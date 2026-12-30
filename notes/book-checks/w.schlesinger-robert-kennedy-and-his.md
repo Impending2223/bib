@@ -806,3 +806,37 @@ National:
 **Batch 10 (Nov. 12, 2026; `inbox/2026-11-12-b10-leads.yaml`): leads of batches 8 and 9 that give a day or month, read on the page.**
 - Lead: Kennedy's remark at his next news conference (398 n.29): entered as `cal.1962-03-29.court` (the twenty-ninth news conference, Mar. 29, 1962, read in the APP text; PPP 274 from the note).
 - Lead: the cigars delivered in February 1961 (482) and the plot's end in February 1963 (485): passed over, already in (`cal.1961-02.cuba-2`, `cal.1963-02.cuba`, each citing the page).
+
+## The rows passed over, read again (Dec. 30, 2026; patch `passed-over-schlesinger-rfk`)
+
+The owner's copy (Drive, 1,110 PDF pages; printed page = PDF page less 24 to p. 524, less 40 from p. 525; the assignment's "plus 40" holds only from p. 525). Read: the pages of the rows from 189 to 234 (189-90, 194, 200-01, 204-05, 209, 212, 233 (its foot), 234) and their notes. Stopped at p. 234: the rows from p. 261 on are not read and stay in `passed-over-for-reader.tsv` (pp. 612 and 764 belong to another reader). Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 258 | 189-90 | added to `cal.1960.robert-kennedy`; Beaverbrook's letter new, `cal.1961-05-11.robert-kennedy-2` |
+| 654, 761 | 194 | pledge cited to `cal.1960-01-05.elections-1960-primaries`; the session, by Bailey's telling, `cal.1960-03-25.elections-1960-kennedy` |
+| 260, 655 | 200-01 | cited to `cal.1960-05.elections-1960-primaries-5`; added to `cal.1960-05.elections-1960-11`; new `cal.1960-01-22.elections-1960-primaries-2` (Lippmann), `cal.1960-04.elections-1960-primaries-4` (payments), `cal.1961.democratic-party-2` (the apology); Rose Kennedy to `cal.1960-04.elections-1960-2`; Humphrey on other candidates' help cited to `cal.1960-04.elections-1960-4` |
+| 261, 328 | 204 | new `cal.1960-07.elections-1960-los-angeles-13` (De Sapio), `-12` (mood), `cal.1960-06-17.elections-1960-kennedy` |
+| 262, 656 | 205 | cited to `cal.1960-07-04.elections-1960-2`, `cal.1960-07-13.elections-1960-5`, `cal.1960-07-13.elections-1960-3`; added to `cal.1960-07-12.elections-1960-2`; new `cal.1960-07.elections-1960-los-angeles-11`, `-14`, `cal.1960-07-12.elections-1960-los-angeles-50` |
+| 657 | 209 | added to `cal.1960-07-14.elections-1960-los-angeles-33` (the same deputation as White's), with the hour |
+| 263, 658 | 212 | White and Jackson were in: added to `cal.1960-07-16.democratic-party`, `cal.1960-07-20.elections-1960-kennedy`, `cal.1960.elections-1960-kennedy-24`; new `cal.1960-10-10.elections-1960-kennedy-7`, `cal.1960.elections-1960-kennedy-32`, `-33` |
+| 264 | 234 | new `cal.1961-01.robert-kennedy-4`, `-5`, `cal.1961-01-09.robert-kennedy` (Bickel); Johnson to Baker added to `cal.1961-01.robert-kennedy`; the press and the Senators to `cal.1961-01-13.robert-kennedy` |
+
+Cites to these pages already made were not rechecked except where an entry above takes them. The day's order: no new `follows:`; the pages show no order among the new entries and others of their days that the existing links do not give. Places left unset where the page gives none (Beaverbrook, Lippmann, Bailey's conference, Eastland's office, Jacksonville, the New York Reform Democrats). The new-york and Jacksonville lines carry `ok:fields-place`. New people row: `richard-wade`. The merge's "a duplicate of" warnings on the new entries (same thread and date or month) were read: each is another act. Witnesses: 26 new rows, none read; edges added to the by-work file.
+
+## Passed over (the rows read again)
+
+The list: the units on the pages above that are neither told nor already in.
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 189 | 1959 | Seigenthaler, a Nieman year ending, helps Robert Kennedy write the book; their walks | outside the span |
+| 190 | 1958-02-22 | Robert Kennedy's speech at Notre Dame | outside the span |
+| 189 | 1957-11-02 | Robert Kennedy's handwritten note on a witness | outside the span |
+
+## Leads (the rows read again)
+
+- p. 194: the day of Robert Kennedy and Bailey's session with DiSalle (the page gives none).
+- p. 234: Johnson's remark on Eastland ("the worst Mississippi flood") is undated on the page.
+- p. 190: Kempton's remarks on Robert Kennedy (interviews of 1969 and 1975) are later comment on the committee years, before the span.
+

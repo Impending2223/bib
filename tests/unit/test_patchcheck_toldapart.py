@@ -16,5 +16,18 @@ def test_refused(tmp_path):
     assert len(run(tmp_path, "The Cabinet meets. The risks are told apart.")) == 1
 
 
+def test_the_other_ways_of_saying_it_are_refused(tmp_path):
+    for tail in ("The letter apart.", "Parts, by hand", "Those present.", "With his answer, in a part.",
+                 "His reply is in a part.", "Berlin and trade, set out in the parts."):
+        want = 0 if tail == "Parts, by hand" else 1
+        assert len(run(tmp_path, f"The Cabinet meets. {tail}")) == want, tail
+
+
+def test_things_that_are_apart_pass(tmp_path):
+    for tail in ("The two sides are far apart.", "Couve keeps the EEC and political union apart.",
+                 "Treat regime and people apart."):
+        assert run(tmp_path, f"The Cabinet meets. {tail}") == [], tail
+
+
 def test_a_plain_line_passes(tmp_path):
     assert run(tmp_path, "The Cabinet meets. The members are told of the risks.") == []

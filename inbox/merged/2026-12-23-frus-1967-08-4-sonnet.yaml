@@ -969,6 +969,8 @@ ops:
         the Soviets await the results of the Arab summit and want no early UN move.
       n: '[FRUS 1964–68, XIX, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v19/d417) (para. 2, as Sisco
         told Dean; "yesterday"). Made public: FRUS 1964–68, XIX (2004).'
+      perhaps:
+      - cal.1967-08-11.middle-east-six-day-war-aftermath
 - add:
     entry:
       id: cal.1967-08-11.middle-east-six-day-war-aftermath-9
@@ -1225,14 +1227,16 @@ ops:
       n: '[FRUS 1964–68, XXVIII, doc. 307](https://history.state.gov/historicaldocuments/frus1964-68v28/d307) (n.2; Sullivan''s
         account in telegram 791 from Vientiane, Aug. 12). Made public: FRUS 1964–68, XXVIII (1998). To check: telegram 791
         from Vientiane, Aug. 12, 1967, Department of State, Central Files, POL 27 VIET S (cited by FRUS 1964–68, XXVIII, doc.
-        307 n.2). Names: Sullivan, Martin, Westmoreland, Momyer. Check: the place; Sullivan wrote on Aug. 10 of talks the
-        next day at Udorn ([FRUS 1964–68, XXVIII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v28/d306)).'
+        307 n.2). Names: Sullivan, Martin, Westmoreland, Momyer. The place from Sullivan''s message of Aug. 10, which foresees
+        the talk the next day at Udorn ([FRUS 1964–68, XXVIII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v28/d306)).'
       tags:
       - name:sullivan-william-h
       - name:martin-graham-a
       - name:westmoreland-william
       - name:momyer-william-w
       place: udorn
+      follows:
+      - cal.1967-08-10.laos
 - add:
     entry:
       id: cal.1967-08-11.laos
@@ -1243,6 +1247,7 @@ ops:
       - vietnam-operations
       follows:
       - cal.1967-08-11.vietnam-barrier
+      - cal.1967-08-10.laos
       c: By Westmoreland's account, he and Sullivan meet privately. He objects that Sullivan's staff, on Sullivan's guidance,
         takes the Prairie Fire coordination line for a barrier never to be crossed. They agree to have representatives trace
         a new line, taking in terrain and roads, for Washington's approval. He proposes urging State and Defense to make it
@@ -1250,8 +1255,8 @@ ops:
         and, though he would keep a veto, that a weaker successor might be overwhelmed.
       n: '[FRUS 1964–68, XXVIII, doc. 307](https://history.state.gov/historicaldocuments/frus1964-68v28/d307) (para. 1, Westmoreland''s
         account; following the Dye Marker discussion). Made public: FRUS 1964–68, XXVIII (1998). Names: Westmoreland, Sullivan.
-        Check: the day, taken from the Dye Marker meeting. Check: the place; Sullivan wrote on Aug. 10 of talks the next day
-        at Udorn ([FRUS 1964–68, XXVIII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v28/d306)).'
+        The day is that of the Dye Marker meeting. The place from Sullivan''s message of Aug. 10, which foresees the talk
+        the next day at Udorn ([FRUS 1964–68, XXVIII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v28/d306)).'
       tags:
       - name:westmoreland-william
       - name:sullivan-william-h
@@ -2034,3 +2039,12 @@ ops:
       to each other than we have ever been before."'
     text: '[FRUS 1964–68, XXXIV, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v34/d97) (paras. 2–4 and
       n.2)'
+- edit:
+    id: cal.1967-08-10.laos
+    base: 887a41c2
+    set:
+      n: '[FRUS 1964–68, XXVIII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v28/d306). Top secret,
+        not sent by State channels; also to Sharp. Sent 1210Z. Made public: FRUS 1964–68, XXVIII (1998). The talk at Udorn:
+        [[cal.1967-08-11.laos]]. Names: Sullivan, Westmoreland, Sharp.'
+    settles:
+    - 'Check: whether the Udorn talk took place.'

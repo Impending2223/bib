@@ -11,7 +11,7 @@ FRUS 1964-68, the 29 documents of notes/frus-reading/1967-08-5.tsv (Aug. 15-18, 
 - cal.1967-08-09.foreign-aid: XXII 225 n.3 holds up the Senate committee's approval of the Church amendment.
 
 ## Patch
-inbox/2026-12-23-frus-1967-08-5-sonnet.yaml: 153 new entries; five primary cites on standing entries; follows added to cal.1964-07-04.middle-east and cal.1967-08-16.vietnam. Witness rows in inbox/witnesses/2026-12-23-frus-1967-08-5-sonnet.yaml.
+inbox/2026-12-23-frus-1967-08-5-sonnet.yaml: 156 new entries; six primary cites on standing entries; follows added to cal.1964-07-04.middle-east and cal.1967-08-16.vietnam. Witness rows in inbox/witnesses/2026-12-23-frus-1967-08-5-sonnet.yaml.
 
 ## Passed over (C9, C10 and C31)
 Made by printing each document again beside its lines and reading every footnote.
@@ -29,7 +29,7 @@ Made by printing each document again beside its lines and reading every footnote
 - XII 169: the date of the Buffalo trial of the B-26 smugglers is not given.
 - XXXI 324: the Colombia memorandum of Aug. 16 is not declassified.
 - V 288 n.3: the sums for the October and November authorizations are not declassified.
-- XXVII 352: "Len", taken to be Leonhart; XXX 278: which Ford and which Stuart.
+- XXVII 352: "Len" is Leonard Unger, who was to succeed Martin in Bangkok (cal.1967-08-11.thailand); XXX 278: which Ford and which Stuart.
 
 ## People rows added (sources/people.yaml)
 cahana, ford, stuart, tuong, yriart.

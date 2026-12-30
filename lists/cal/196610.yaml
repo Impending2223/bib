@@ -4915,6 +4915,15 @@ entries:
     c: 'Brezhnev receives in the morning G. S. Pavlov, Filippov, Tsukanov and Aleksandrov-Agentov; speaks by telephone with Kosygin, Suslov, Polyansky, Shelepin, Kulakov, Kapitonov, Ponomarev, Andropov and others; his callers: Galanshin, Bannikov, Savinkin, Churayev; leaves at 7 p.m.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–51 (Oct. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 150–51 (2016). Names: Brezhnev, G. S. Pavlov, Filippov, Tsukanov, Aleksandrov-Agentov, Kosygin, Suslov, Polyansky, Shelepin, Kulakov, Kapitonov, Ponomarev, Andropov, Galanshin, Bannikov, Savinkin, Churayev.'
     tags: [polity:ussr, name:brezhnev-leonid, name:g-s-pavlov, name:a-n-filippov, name:tsukanov, name:aleksandrov-agentov-andrei-m, name:kosygin-aleksei, name:suslov-mikhail-a, name:polyansky-dmitri-s, name:shelepin-aleksandr-n, name:kulakov, name:kapitonov, name:ponomarev-boris-n, name:andropov-yuriy-vladimirovich, name:galanshin, name:n-v-bannikov, name:savinkin, name:churaev, vis:only:ussr, ok:fields-place, ok:fields-time]
+  - id: cal.1966-10-11.europe-and-the-alliance-2
+    when: Oct. 11
+    date: '1966-10-11'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany, britain]
+    c: Johnson appoints McCloy U.S. Special Representative to the talks of the United States, Britain and West Germany on the defense of Central Europe.
+    n: '[FRUS 1964–68, XV, doc. 223](https://history.state.gov/historicaldocuments/frus1964-68v15/d223) (n.1, the volume''s note on the appointment). Made public: FRUS 1964–68, XV (1999). Names: Johnson, McCloy. Check: the place.'
+    tags: [name:johnson-lyndon-b, name:mccloy-john-j]
   - id: cal.1966-10-12.program
     when: Oct. 12–13
     date: '1966-10-12'
@@ -6564,8 +6573,15 @@ entries:
     place: oakland
     thread: black-nationalism
     also: [civil-rights-organizations]
-    c: 'Oakland. Huey P. Newton and Bobby Seale found the Black Panther Party for Self-Defense. Its ten-point program, "What We Want, What We Believe": among its points, full employment, decent housing, exemption of all black men from military service, "an immediate end to police brutality," freedom for all black men held in prisons and jails.'
-    n: 'To check: [[w.bloom-black-against-empire]]; [[w.newton-revolutionary-suicide]]; [[w.seale-seize-the-time]]; [[w.self-american-babylon]]; [[w.joseph-waiting-til-the-midnight]]. Names: Newton, Seale.'
+    c: 'Oakland. Huey P. Newton and Bobby Seale found the Black Panther Party for Self-Defense.{2} Its ten-point program, "What We Want, What We Believe": among its points, full employment, decent housing, exemption of all black men from military service, "an immediate end to police brutality," freedom for all black men held in prisons and jails.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.churchill-cointelpro-papers]], xv. To check: [[w.bloom-black-against-empire]]; [[w.newton-revolutionary-suicide]]; [[w.seale-seize-the-time]]; [[w.self-american-babylon]]; [[w.joseph-waiting-til-the-midnight]]. Names: Newton, Seale.'
+    src:
+      c: 38e738c1
+      rows:
+        - 'w.churchill-cointelpro-papers xv: 3'
     tags: [name:newton-huey-p, name:seale-bobby, state:ca, city:oakland, a:place:oakland]
     short: the Black Panther Party founded
   - id: cal.1966-10-15.vietnam
