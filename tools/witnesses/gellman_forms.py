@@ -101,16 +101,16 @@ def filed(s, old):
             break
     if not arch and old in OLD:
         arch = ARCH[OLD[old]]
-    bits = [re.sub(r"^(B|R|F|P) (?=\d)", lambda m: CON[m[1]] + " ", b) for b in commas(s)]
+    bits = [re.sub(r"^(B|R|F|P) (?=\d)", lambda m: CON[m[1]] + " ", b) for b in commas(s.replace(";", ","))]
     rank = lambda b: -1 if re.search(r"(mss\b\.?|[Pp]apers)$", b) else 0 if re.match(r"(Series|Collection|Diary)\b", b) else 1 if re.match(r"(Box|Reel|Notebooks?|PPS)\b", b) else 2
-    return ", ".join(([arch] if arch else []) + [opened(b) for b in sorted(bits, key=rank)])
+    return ", ".join(dict.fromkeys(([arch] if arch else []) + [opened(b) for b in sorted(bits, key=rank)]))
 
 
 def place(keep, kind):
     """A `where` that stood already: the archive's name in full; a newspaper has none but a file's."""
     if keep in OLD:
         return ARCH[OLD[keep]]
-    if kind == "press" and not re.search(r"\d|papers|mss|Library", keep):
+    if kind == "press" and not re.search(r"\d|[Pp]apers|mss|Library", keep):
         return ""
     return filed(keep, "") if re.search(r"(?<![\w])(?:[BRF] \d|mss\b|" + "|".join(ARCH) + r"\b)", keep) else keep
 
@@ -124,7 +124,7 @@ def change(r):
         m = None if r["kind"] != "press" else FILE.search(what)
     else:
         m = FILE.search(what)
-    if not m:
+    if not m or what[:m.start()].count("(") > what[:m.start()].count(")"):
         return opened(what, r.get("kind")), place(keep, r.get("kind")), ""
     head, loc = what[:m.start()], what[m.end():]
     if re.search(MON + r" \d{1,2}, \d{4}.* to |\bto [A-Z][\w.]+, " + MON + r" \d| and [^,]*, " + MON + r" \d|;", loc) or \
