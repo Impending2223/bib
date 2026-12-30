@@ -367,6 +367,19 @@ def _ck(x):
     return (x["kind"], x["key"], x["pin"], x.get("label"))
 
 
+REMARK = re.compile(r"(?:<[^>]+>)*(?:The [\w' ]{2,40}|Check|Order|Votes?): ")       # a remark, no cite: "The words: 今天下午 (6)"
+
+
+def _join(parts):
+    """Cites with a semicolon between, a remark a sentence of its own (the owner, Dec. 29, 2026: semicolons "between
+    serial citations")."""
+    out = ""
+    for i, p in enumerate(parts):
+        stop = i and (REMARK.match(p) or REMARK.match(parts[i - 1]))
+        out += (" " if stop and out.endswith(".") else ". " if stop else "; " if i else "") + p
+    return out
+
+
 def _footnote(cites, prev_note, stat_first, printed):
     """One footnote's text (STYLE 3, 4, 7): its cites in order, a label's items a sentence of their own under the label,
     the rest citation sentences, each closed with a full stop."""
@@ -393,7 +406,7 @@ def _footnote(cites, prev_note, stat_first, printed):
                 x = dict(x, text=x["full"] if full else x["short"])
             parts.append(x["text"] if L else _id(x, prev, j == 0))
             prev = None if L else x
-        body = "; ".join(parts)
+        body = _join(parts)
         out.append((f"{L}: " if L else "") + body + ("" if body.endswith(".") else "."))
     return " ".join(out)
 

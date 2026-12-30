@@ -100,3 +100,9 @@ def test_an_edit_that_only_adds_words_marks_them():
     assert "add-words" in cuts.edit_problems(old, more, {"set": {"c": more}})[0]
     marked = "The Council meets on the Congo.{1} Hammarskjold speaks.{2}"
     assert cuts.edit_problems(old, marked, {"set": {"c": marked}}) == []
+
+
+def test_a_remark_in_a_footnote_is_a_sentence_of_its_own():
+    from tools.bib import footnotes
+    assert footnotes._join(["A, 1", "B, 2", "The words: 今天下午 (6)", "C, 3"]) == "A, 1; B, 2. The words: 今天下午 (6). C, 3"
+    assert footnotes._join(["A, 1."]) == "A, 1."
