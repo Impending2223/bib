@@ -1,0 +1,41 @@
+patch: merger-1967-08-4-split
+by: frus-1967-08-4 merger, Dec. 30, 2026
+ops:
+- add:
+    entry:
+      id: cal.1967-08-14.press-3
+      when: Aug. 14
+      date: '1967-08-14'
+      thread: press
+      also:
+      - space
+      place: washington
+      part_of: cal.1967-08-14.press-and-broadcasting
+      c: 'The satellite message: Johnson hopes the Soviets and East Europe will join the 58 members of INTELSAT; the United
+        States seeks no domination, and would consider a formal assembly of all members, a wider part for other nations''
+        representatives in Comsat''s management and wider procurement and sharing of technology. Domestic or regional satellites
+        must not harm INTELSAT''s economy or its reach to developing countries, and members should use them under its supervision;
+        it would help plan joint ground stations for whole regions.'
+      n: '[FRUS 1964–68, XXXIV, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v34/d97) (paras. 2–4, the
+        message''s highlights as State gives them). Made public: FRUS 1964–68, XXXIV (1999). Names: Johnson.'
+      tags:
+      - name:johnson-lyndon-b
+      - ok:fields-time
+- edit:
+    id: cal.1967-08-14.press-and-broadcasting
+    base: 9d60abf6
+    kind: correct
+    set:
+      c: 'Special message on communications policy. A single global system of commercial satellites, open to all nations;
+        INTELSAT continued after its interim agreement ends in 1969, with a ceiling on any one nation''s vote; help to poor
+        nations for ground stations; a domestic satellite system only if compatible with the global one.{1} A task force of
+        officials, Eugene Rostow chairman, to study the whole of communications policy and report within a year (Check the
+        chairman).{2} The message on the satellites: "Who can measure the impact of this live, direct contact between nations
+        and their people? Who can assess the value of our newfound ability to witness the history-making events of this age?
+        This much we know: because communications satellites exist, we are already much closer to each other than we have
+        ever been before."{3}'
+      n: '[FRUS 1964–68, XXXIV, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v34/d97) (n.2, the message
+        quoted). Special Message to the Congress on Communications Policy, [1967 Pub. Papers 763](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=155)
+        (Aug. 14, 1967). [[w.cq-weekly-report]], Aug. 30, 1968, 2333 (the task force, established Aug. 14, 1967, Eugene V.
+        Rostow chairman). To check: [[w.galloway-politics-and-technology-of]]. The message''s points on INTELSAT, with the
+        58 members, are in [[cal.1967-08-14.press-3]]. Names: Rostow.'

@@ -18,7 +18,7 @@ Existing entries that take a cite from these documents: `cal.1967-05-15.vietnam-
 
 ## Passed over
 
-The list was made by going through each document and its footnotes again beside the lines of the patch. No unit within the span that a document dates is left untold on a ground of C10 or C11. Transmittals, drafting and clearance lines, classifications and file numbers are in the cites and notes. Saunders' notes of Sept. 11 with their covering memorandum (XIX doc. 436 n.2) are cited in the note of `cal.1967-09-11.israel`.
+None.
 
 ## Leads (C32)
 
