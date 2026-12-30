@@ -7543,3 +7543,11 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-16.testing-2, cal.1962-01-05.testing: the Bethe report and Macmillan's letter of Jan. 5 are in the volume's Supplement; not read (FRUS 1961-63, VII, doc. 121 and doc. 119 n.1).
 - cal.1962-01-13.vietnam-2: the text of JCSM-33-62 in United States-Vietnam Relations, Book 12, 448-454 (FRUS 1961-63, II, doc. 21).
 - cal.1962-01-12.latin-america-brazil, cal.1962-01-13.latin-america-brazil: what Dantas said on Jan. 12; Valle's and Campos's full names (FRUS 1961-63, XII, doc. 134).
+
+## Wicker, *One of Us*, pp. 265-306 (b18-wicker-2, merged Dec. 30, 2026)
+
+- cal.1966-04-10.opinion: Wicker, 280, Gallup "by mid-1966" (Nixon to Lodge almost two to one). Look: [[w.gallup-poll]], III, mid-1966.
+- cal.1966-10-24.vietnam-asian-trip: the papers that called the Manila communiqué "surrender on the installment plan". Look: the press of Oct. 26-31, 1966.
+- cal.1968.elections-1968-wallace-70: Wicker's columns on Wallace and "the uses of defiance" (p. 292).
+- cal.1968-02.elections-1968-6: Wicker's column on the Concord session with McCarthy. Look: *New York Times*, early Feb. 1968.
+- Sources not held: Wicker's letter from "Fred" and interview notes; William H. Chafe, *The Unfinished Journey* (1986), no card.
