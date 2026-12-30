@@ -1120,6 +1120,13 @@ entries:
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
     c: Moscow.{5} Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail.{6} General Dement'yev, head of the Soviet military mission, raises again the U-2s.{7} He arrived July 2 on a two-week working visit.{2} Raúl Castro spends two weeks in Moscow negotiating a five-year treaty on the Soviet forces.{8} Khrushchev answers too the risk of discovery.{9}
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '1'
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: 'Memorandum prepared in the Office of Current Intelligence, "Cuban Situation" (July 3, 1962), [FRUS 1961–63, X, doc. 349](https://history.state.gov/historicaldocuments/frus1961-63v10/d349). [[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17); [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552; [[w.zubok-failed-empire]], 145. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. To check: Raúl Castro at the plenum of the Cuban Communist Party''s Central Committee, Jan. 23, 1968, in James G. Blight and Philip Brenner, *Sad and Luminous Days*, 43 (cited by [[w.zubok-failed-empire]], 145 n.82). Names: Raúl Castro, Khrushchev.'
     src:
       c: 9212c4c6
@@ -1130,13 +1137,6 @@ entries:
         - 'w.taubman-khrushchev 551–52: 5, 6, 7, 2'
         - 'w.taubman-khrushchev 552: 8'
         - 'w.zubok-failed-empire 145: 5, 6, 7'
-    cut_from:
-      '5': '1'
-      '6': '1'
-      '7': '1'
-      '2': '1'
-      '3': '1'
-      '4': '1'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
     time_range:
       - 1962-07-03T06:00Z
@@ -1798,7 +1798,7 @@ entries:
     part_of: cal.1962-07-03.missile-crisis-anadyr
     c: 'Khrushchev, by Raúl Castro''s recollection in 1968, tells him there is nothing to worry about if the Americans learn of the missiles before the agreement is public: "I am going to grab Kennedy by his balls. If the problem arises I will send you a message—and that will be signal for you to invite the Baltic Fleet to visit Cuba."'
     n: '[[w.zubok-failed-empire]], 145. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Raúl Castro at the plenum of the Cuban Communist Party''s Central Committee, Jan. 23, 1968, in James G. Blight and Philip Brenner, *Sad and Luminous Days*, 43 (cited by [[w.zubok-failed-empire]], 145 n.82). See [[cal.1962-07-03.missile-crisis-anadyr]]. See [[cal.1968-01-23.cuba]]. Names: Khrushchev, Raúl Castro, Kennedy.'
-    tags: [name:khrushchev-nikita-s, name:castro-raul, name:kennedy-john-f]
+    tags: [name:khrushchev-nikita-s, name:castro-raul, name:kennedy-john-f, a:polity:cu]
   - id: cal.1962-07-03.africa-2
     when: July 3
     date: '1962-07-03'
@@ -6306,7 +6306,7 @@ entries:
     part_of: cal.1962-07-10.berlin-and-vienna-2
     c: 'At the World Congress for General Disarmament and Peace Khrushchev says Kennedy at Vienna had called the two sides'' strength equal, but American leaders now claim the balance has shifted to them, "quite without foundation": the Soviet Union leads with its hundred-megaton bombs and a new anti-missile missile.'
     n: '[[w.beschloss-crisis-years]], 407. To check: *Pravda*, July 11, 1962; *New York Times*, July 12, 1962 (cited by [[w.beschloss-crisis-years]], 407). Names: Khrushchev, Kennedy. Check: Beschloss gives July 11.'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:vienna, a:polity:ussr]
   - id: cal.1962-07-10.soviet-union-2
     when: July 10
     date: '1962-07-10'
@@ -6318,7 +6318,7 @@ entries:
     part_of: cal.1962-07-10.berlin-and-vienna-2
     c: 'In the same speech Khrushchev calls McNamara''s proposal on targets "monstrous," "permeated with hatred for human beings"; atom bombs in the suburbs of New York by McNamara''s rules would bring the city fiery death. Some statesmen openly declare willingness to "take the initiative" in a nuclear conflict: hurry and start the war now, or the situation may change.'
     n: '[[w.beschloss-crisis-years]], 407. To check: *Pravda*, July 11, 1962; *New York Times*, July 12, 1962 (cited by [[w.beschloss-crisis-years]], 407). Names: Khrushchev, McNamara, Kennedy. Check: Beschloss gives July 11.'
-    tags: [name:khrushchev-nikita-s, name:mcnamara-robert-s, name:kennedy-john-f]
+    tags: [name:khrushchev-nikita-s, name:mcnamara-robert-s, name:kennedy-john-f, a:place:new-york-city]
   - id: cal.1962-07-10.yugoslavia
     when: July 10
     date: '1962-07-10'
@@ -9021,7 +9021,7 @@ entries:
       rows:
         - 'w.ddf-1962 II, no. 24, 83 n.1: 1'
         - 'w.beschloss-crisis-years 407: 1, 2'
-    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:berlin]
+    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:berlin, a:polity:ussr, a:polity:la, a:polity:th]
     aliases: [cal.1962-07-13.berlin-and-vienna-2]
   - id: cal.1962-07-13.iraq
     when: July 13
@@ -9630,7 +9630,7 @@ entries:
     thread: testing
     c: Arthur Dean, at Geneva, tells reporters that better detection might do away with the need for inspection stations in the Soviet Union. Rusk, reading it in a newspaper, angrily issues a statement that the American position is unchanged; Kennedy is furious that the administration seems so confused.
     n: '[[w.beschloss-crisis-years]], 400. To check: [[w.seaborg-kennedy-khrushchev-and-the]], 162–63; Adrian Fisher, oral history, JFK Library (cited by [[w.beschloss-crisis-years]], 400). Names: Dean, Rusk, Kennedy. Check: the days of Rusk''s statement and Kennedy''s anger.'
-    tags: [name:dean-arthur-h, name:rusk-dean, name:kennedy-john-f]
+    tags: [name:dean-arthur-h, name:rusk-dean, name:kennedy-john-f, a:place:geneva, a:polity:ussr]
   - id: cal.1962-07-14.vatican
     when: July 14
     date: '1962-07-14'
@@ -10673,7 +10673,7 @@ entries:
         - 'w.dobrynin-in-confidence 68–70: 1'
         - 'w.akten-zur-auswartigen-politik no. 299, 1329 and n.6: 1, 2'
         - 'w.beschloss-crisis-years 399–400: 1, 2, 3'
-    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:us, a:polity:ussr]
+    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:us, a:polity:ussr, a:place:berlin]
   - id: cal.1962-07-17.missile-crisis
     when: July 17
     date: '1962-07-17'
@@ -11172,7 +11172,7 @@ entries:
     part_of: cal.1962-07-17.berlin-and-vienna
     c: 'Dobrynin asks Kennedy what Arthur Dean had in mind. Kennedy evades: were the Soviets to renew testing, American scientists would urge more American tests, and a short new Soviet series would help. Dobrynin: the Americans having made many more tests, the Soviet Union intends to resume.'
     n: '[[w.beschloss-crisis-years]], 399–400 (the meeting "at six o''clock in the Oval Office"). Made public: [[w.beschloss-crisis-years]] (1991). To check: Kennedy–Dobrynin memorandum of conversation, July 17, 1962 (cited by [[w.beschloss-crisis-years]], 400). Names: Kennedy, Dobrynin, Dean.'
-    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:dean-arthur-h]
+    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:dean-arthur-h, a:polity:ussr]
   - id: cal.1962-07-17.romania
     when: July 17
     date: '1962-07-17'
@@ -16135,7 +16135,7 @@ entries:
     thread: soviet-union
     c: 'Frost, eighty-eight, asked by Kennedy to represent the United States in a Soviet cultural exchange, replies: "How like you to take the chance of sending anyone like me over there affinitizing with the Russians. . . . Great times to be alive, aren''t they?"'
     n: '[[w.beschloss-crisis-years]], 422. Made public: [[w.beschloss-crisis-years]] (1991). To check: Frost to Kennedy, July 24, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 422). Names: Frost, Kennedy. Check: the place.'
-    tags: [name:frost-robert, name:kennedy-john-f]
+    tags: [name:frost-robert, name:kennedy-john-f, a:polity:us, a:polity:ussr]
   - id: cal.1962-07-24.mali
     when: July 24
     date: '1962-07-24'
@@ -20171,7 +20171,7 @@ entries:
     part_of: cal.1962-07.missile-crisis
     c: 'Raúl Castro and Major Aragonés in Moscow persuade Khrushchev, Mikoyan and Malinovsky that the missiles should come within a formal Soviet-Cuban military accord. Raúl and Malinovsky draft it: Soviet forces to respect Cuban sovereignty and law; five years, renewable, ended on a year''s notice, Soviet installations then Cuban property and the troops leaving with their equipment.'
     n: '[[w.beschloss-crisis-years]], 398. Made public: [[w.beschloss-crisis-years]] (1991). To check: Mikoyan, at the Cambridge conference, and Aragonés, at the Moscow conference (cited by [[w.beschloss-crisis-years]], 398). Names: Raúl Castro, Aragonés, Khrushchev, Mikoyan, Malinovsky.'
-    tags: [name:castro-raul, name:emilio-aragones, name:khrushchev-nikita-s, name:mikoyan-anastas, name:malinovsky-rodion-y]
+    tags: [name:castro-raul, name:emilio-aragones, name:khrushchev-nikita-s, name:mikoyan-anastas, name:malinovsky-rodion-y, a:place:moscow]
   - id: cal.1962-07.missile-crisis-anadyr-2
     when: July, early
     date: 1962-07
@@ -20181,7 +20181,7 @@ entries:
     also: [cuba]
     c: By Jorge Risquet, the Cubans urge Khrushchev to announce the missiles publicly, lest the United States, "led into a blind alley," find a fait accompli and react with violence. Khrushchev refuses; by Aragonés, he wants to buy time and believes they will not be found. If Washington finds them before they are ready, he says, he will still defend them and write Kennedy. The pact to take effect on initialing; Khrushchev and Castro to sign it publicly in Cuba in November.
     n: '[[w.beschloss-crisis-years]], 398–99. Made public: [[w.beschloss-crisis-years]] (1991). To check: Risquet and Aragonés, at the Moscow conference, January 1989 (cited by [[w.beschloss-crisis-years]], 398–99). Names: Risquet, Aragonés, Khrushchev, Fidel Castro, Kennedy.'
-    tags: [name:jorge-risquet, name:emilio-aragones, name:khrushchev-nikita-s, name:castro-fidel, name:kennedy-john-f]
+    tags: [name:jorge-risquet, name:emilio-aragones, name:khrushchev-nikita-s, name:castro-fidel, name:kennedy-john-f, a:polity:us, a:place:washington, a:polity:cu]
   - id: cal.1962-07.missile-crisis-anadyr-3
     when: July, late
     date: 1962-07
@@ -20190,7 +20190,7 @@ entries:
     also: [cuba]
     c: Fidel Castro, given the Soviet-Cuban defense pact, drafts a preface of his own, to be published when he welcomes Khrushchev to Havana in November.
     n: '[[w.beschloss-crisis-years]], 399. Made public: [[w.beschloss-crisis-years]] (1991). Names: Fidel Castro, Khrushchev.'
-    tags: [name:castro-fidel, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:castro-fidel, name:khrushchev-nikita-s, ok:fields-place, a:place:havana]
   - id: cal.1962-07.defense-5
     when: July, after the 10th
     date: 1962-07
@@ -20211,7 +20211,7 @@ entries:
     also: [berlin-and-vienna]
     c: Over lunch Bolshakov tells Frank Holeman Kohler is "no New Frontiersman"; he goes on summer leave at the start of August, having stayed at Dobrynin's asking, and he and Dobrynin agree "that the President wants an accommodation with the Soviet Union." He asks for Kennedy's greetings to a Moscow disarmament meeting; Holeman calls it "just a Communist operation." Signing Congress's Captive Nations Week proclamation, Bolshakov warns, "might affect talks on Berlin."
     n: '[[w.beschloss-crisis-years]], 408–09. Made public: [[w.beschloss-crisis-years]] (1991). To check: Frank Holeman, memorandum, July 11, 1962, JFK Library, and interview with Beschloss (cited by [[w.beschloss-crisis-years]], 408–09). Names: Bolshakov, Holeman, Kohler, Dobrynin, Kennedy. Check: the day; the place.'
-    tags: [name:bolshakov-georgi, name:frank-holeman, name:kohler-foy-d, name:dobrynin-anatoly, name:kennedy-john-f, ok:fields-time]
+    tags: [name:bolshakov-georgi, name:frank-holeman, name:kohler-foy-d, name:dobrynin-anatoly, name:kennedy-john-f, ok:fields-time, a:polity:ussr, a:place:moscow, a:place:berlin]
   - id: cal.1962-07.soviet-union-3
     when: July
     date: 1962-07
@@ -20223,7 +20223,7 @@ entries:
       title: Commentary
       text:
         - 'Beschloss (1991): Mrs. Khrushchev "almost certainly knew of the missiles planned for Cuba" ([[w.beschloss-crisis-years]], 409).'
-    tags: [name:khrushcheva, name:jane-thompson, name:thompson-llewellyn-e, ok:name-untagged]
+    tags: [name:khrushcheva, name:jane-thompson, name:thompson-llewellyn-e, ok:name-untagged, a:place:moscow, a:place:washington]
   - id: cal.1962-07.missile-crisis-anadyr-4
     when: July
     date: 1962-07
@@ -20235,6 +20235,7 @@ entries:
       text:
         - 'Alexander Alekseyev recalled Marshal Biryuzov''s belief that the missiles could go undetected: "but unfortunately our military wanted quickly to fulfill the directive. Instead of ten vessels, they sent so many." ([[w.beschloss-crisis-years]], 413).'
         - 'Sergo Mikoyan: the mistake was "absolutely Russian. We had to do it speedily, so too many ships were used and the Americans noticed." ([[w.beschloss-crisis-years]], 413).'
+    tags: [a:polity:cu, a:polity:ussr]
   - id: cal.1962-07.laos-2
     when: July
     date: 1962-07
@@ -20242,7 +20243,7 @@ entries:
     also: [vietnam]
     c: Diem refuses to sign the Geneva agreement on Laos, complaining that it coddles the Viet Cong and would lead to Vietnam's neutralization; Kennedy turns him around with a private assurance that Laos "will not be used for military or subversive interference in the affairs of other countries."
     n: '[[w.beschloss-crisis-years]], 650. To check: Rust, 75–76 (cited by [[w.beschloss-crisis-years]], 650). Names: Diem, Kennedy. Check: the day.'
-    tags: [name:ngo-dinh-diem, name:kennedy-john-f, ok:fields-place]
+    tags: [name:ngo-dinh-diem, name:kennedy-john-f, ok:fields-place, a:polity:la]
   - id: cal.1962-07.intelligence
     when: July
     date: 1962-07

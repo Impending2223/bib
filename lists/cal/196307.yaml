@@ -70,7 +70,7 @@ entries:
         - 'w.odonnell-johnny-we-hardly-knew 424–26: 1'
         - 'w.beschloss-crisis-years 610: 3'
         - 'w.beschloss-crisis-years 618: 4'
-    tags: [name:kennedy-john-f, a:place:rome, a:place:naples, name:paul-vi, name:leone-giovanni, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:kennedy-john-f, name:paul-vi, name:leone-giovanni, name:khrushchev-nikita-s, ok:fields-place, a:place:rome, a:place:naples, a:polity:it, a:place:east-berlin]
   - id: cal.1963-07-01.africa
     when: July 1
     date: '1963-07-01'
@@ -647,7 +647,7 @@ entries:
     part_of: cal.1963-07-02.testing
     c: Khrushchev, at an East Berlin sports arena, praises the "sober appraisal" of Kennedy's American University speech, says a limited ban with "simultaneous signing of a nonaggression pact" would create a "fresh international climate", drops his demand for an unpoliced moratorium on underground tests and says the Soviet Union would never "open its doors to NATO spies."
     n: '[[w.beschloss-crisis-years]], 618. Names: Khrushchev, Kennedy.'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:east-berlin, a:polity:ussr]
   - id: cal.1963-07-02.intelligence
     when: July 2
     date: '1963-07-02'
@@ -1352,7 +1352,7 @@ entries:
     also: [soviet-union]
     c: 'Moscow. Mikoyan attends the Independence Day reception at Spaso House and tells Kohler: "We are for ending the Cold War."'
     n: '[[w.beschloss-crisis-years]], 618. Names: Mikoyan, Kohler.'
-    tags: [name:mikoyan-anastas, name:kohler-foy-d]
+    tags: [name:mikoyan-anastas, name:kohler-foy-d, a:place:moscow]
   - id: cal.1963-07-04.testing-2
     when: July 4
     date: '1963-07-04'
@@ -1361,7 +1361,7 @@ entries:
     also: [britain, china]
     c: 'Macmillan writes Kennedy that if Khrushchev "really drops the offer of inspection" they should seek the "very big prize" of a limited ban: then they might approach much more effectively "the problems that we have with France, Germany, etc., and Khrushchev also may be able to do something with China."'
     n: '[[w.beschloss-crisis-years]], 619. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Macmillan, Kennedy, Khrushchev. Check: the place; the date from the note to the page (Macmillan to Kennedy, July 4).'
-    tags: [name:macmillan-harold, name:kennedy-john-f, name:khrushchev-nikita-s]
+    tags: [name:macmillan-harold, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:fr, a:polity:prc]
   - id: cal.1963-07-05.goldwater
     when: July 5
     date: '1963-07-05'
@@ -1734,7 +1734,7 @@ entries:
     also: [china-nuclear-diplomacy, west-germany]
     c: 'Kaysen writes Willy Brandt from Washington: though Khrushchev proposed only a limited test ban, it "could go a long way toward helping to close the door to further diffusion of nuclear weapons"; perhaps the Russians are "feeling the same concern" as the United States about China: "The President is sure that it would be unwise for us to ignore the opportunity that this signal might present."'
     n: '[[w.beschloss-crisis-years]], 618. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Kaysen, Brandt, Khrushchev, Kennedy.'
-    tags: [name:kaysen-carl, name:brandt-willy, name:khrushchev-nikita-s, name:kennedy-john-f]
+    tags: [name:kaysen-carl, name:brandt-willy, name:khrushchev-nikita-s, name:kennedy-john-f, a:place:washington, a:polity:us, a:polity:prc]
   - id: cal.1963-07-05.soviet-union
     when: July 5
     date: '1963-07-05'
@@ -1742,7 +1742,7 @@ entries:
     also: [china-polemic]
     c: As the Chinese delegation reaches Moscow for the talks, Khrushchev flies from East Berlin to Kiev without stopping in Moscow.
     n: '[[w.beschloss-crisis-years]], 618. See [[cal.1963-07-05.china-leadership-4]]. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:moscow, a:place:east-berlin, a:place:kiev, a:polity:prc]
   - id: cal.1963-07-06.republican-party
     when: July 6
     date: '1963-07-06'
@@ -4297,7 +4297,7 @@ entries:
     also: [soviet-union, china]
     c: 'Khrushchev produces a draft of a limited test ban to take effect on signature by the Soviets, Americans, British and French; Harriman and Hailsham insist France come out, her later adherence "very important." To Harriman on China he says Peking will not have nuclear weapons "for years". Harriman says a nonaggression pact needs long consultation with the allies and must cover access to West Berlin; Khrushchev: "You conquered the Germans and now you are afraid of them."'
     n: '[[w.beschloss-crisis-years]], 622. See [[cal.1963-07-15.testing]]. Names: Khrushchev, Harriman, Hailsham.'
-    tags: [name:khrushchev-nikita-s, name:harriman-w-averell, name:hailsham-quinton-m-h]
+    tags: [name:khrushchev-nikita-s, name:harriman-w-averell, name:hailsham-quinton-m-h, a:polity:fr, a:polity:prc, a:place:peking, a:place:west-berlin]
   - id: cal.1963-07-15.testing-4
     when: July 15
     date: '1963-07-15'
@@ -4313,7 +4313,7 @@ entries:
     part_of: cal.1963-07-15.testing-2
     c: Kennedy also writes Harriman that he is "right to keep French out of initial treaty, though I continue to be prepared to work on French if Soviets will work on Chinese."
     n: '[[w.beschloss-crisis-years]], 622. Names: Kennedy, Harriman.'
-    tags: [name:kennedy-john-f, name:harriman-w-averell]
+    tags: [name:kennedy-john-f, name:harriman-w-averell, a:polity:fr, a:polity:ussr, a:polity:prc]
   - id: cal.1963-07-15.intelligence
     when: July 15
     date: '1963-07-15'
@@ -6985,7 +6985,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 734: 2, 3'
         - 'w.prezidium-tsk-kpss-1954 I, 1144 n.1: 4'
         - 'w.zubok-failed-empire 152: 2, 5'
-    tags: [name:khrushchev-nikita-s, a:polity:prc]
+    tags: [name:khrushchev-nikita-s, a:place:peking]
     time_range:
       - 1963-07-23T06:00Z
       - 1963-07-23T14:00Z
@@ -7837,7 +7837,7 @@ entries:
     also: [china-nuclear-diplomacy, france, republican-party]
     c: 'Gettysburg. Rusk and McCone, sent by Kennedy, see Eisenhower, who says: "The big stumbling block to the treaty will be China and France." He is not sold on it: "An agreement would favor them," and he dislikes the withdrawal clause. Rusk says the Soviets might impose sanctions on Peking; McCone, that China''s bomb is "several years off."'
     n: '[[w.beschloss-crisis-years]], 628. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: memorandum of conversation, July 24, 1963, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 628). Names: Rusk, McCone, Eisenhower, Kennedy.'
-    tags: [name:rusk-dean, name:mccone-john-a, name:eisenhower-dwight-d, name:kennedy-john-f]
+    tags: [name:rusk-dean, name:mccone-john-a, name:eisenhower-dwight-d, name:kennedy-john-f, a:place:gettysburg, a:polity:prc, a:polity:fr, a:place:peking, a:polity:ussr]
   - id: cal.1963-07-25.testing
     when: July 25
     date: '1963-07-25'
@@ -8333,14 +8333,14 @@ entries:
     also: [britain]
     c: 'Noon at the White House: Ormsby-Gore comes to argue against Harriman''s position as Moscow telephones that a solution is found, each nation signing in association only with those it approves. Kennedy, on the telephone with Macmillan: "Don''t worry. David is right here. It''s been worked out and I''ve told them to go ahead." Macmillan, who had "prayed hard for this, night after night" by his diary, rushes to tell his wife and bursts into tears, and cables Kennedy: "I do understand the high degree of courage and faith which you have shown."'
     n: '[[w.beschloss-crisis-years]], 623–24. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Ormsby-Gore, Harriman, Kennedy, Macmillan.'
-    tags: [name:ormsby-gore-david, name:harriman-w-averell, name:kennedy-john-f, name:macmillan-harold]
+    tags: [name:ormsby-gore-david, name:harriman-w-averell, name:kennedy-john-f, name:macmillan-harold, a:place:moscow]
   - id: cal.1963-07-25.cuba
     when: July 25
     date: '1963-07-25'
     thread: cuba
     c: George Denney of State proposes that some Central American leader "be induced to assume a David role," using ridicule and invective to make Castro an enraged Goliath, and that Radio Havana's broadcasts of Castro's speeches be interrupted by someone mimicking his voice and taunting him, to make him "wilder and more open to terror."
     n: '[[w.beschloss-crisis-years]], 639. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Denney to Crimmins, July 25, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 639). Names: Denney, Castro. Check: the recipient and the day beyond the note''s Denney to Crimmins, July 25.'
-    tags: [name:denney-george-c-jr, name:castro-fidel, ok:fields-place]
+    tags: [name:denney-george-c-jr, name:castro-fidel, ok:fields-place, a:place:havana]
   - id: cal.1963-07-25.france
     when: July 25
     date: '1963-07-25'
@@ -8348,7 +8348,7 @@ entries:
     part_of: cal.1963-07-25.europe-and-the-alliance-france
     c: 'Kennedy had written de Gaulle earlier that a test ban was important to limit the increase in nuclear powers: "I must say frankly, they occupy me considerably"; he offers technical information de Gaulle would otherwise get from atmospheric tests and declares France a nuclear power under the Atomic Energy Act. By the letter of July 25 he asks de Gaulle not to "make an early final decision."'
     n: '[[w.beschloss-crisis-years]], 626. Names: Kennedy, de Gaulle. Check: Beschloss dates the letter after the initialing (by his note, July 24, before the July 25 initialing); it says: "We have always hoped to have the participation of France in banning tests" (626).'
-    tags: [name:kennedy-john-f, name:de-gaulle-charles]
+    tags: [name:kennedy-john-f, name:de-gaulle-charles, a:polity:fr]
   - id: cal.1963-07-26.testing
     when: July 26
     date: '1963-07-26'
@@ -8367,7 +8367,7 @@ entries:
         - 'w.sorensen-kennedy 737: 1'
         - 'w.chang-friends-and-enemies 247: ?'
         - 'w.beschloss-crisis-years 627: 1, 2'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:ussr]
   - id: cal.1963-07-26.civil-rights-the-executive
     when: July 26
     date: '1963-07-26'
@@ -8704,7 +8704,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d201: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d354: 2'
-    tags: [polity:us, polity:ussr, name:harriman-w-averell, name:khrushchev-nikita-s, name:gromyko-andrei, name:dobrynin-anatoly, name:kohler-foy-d, name:kaysen-carl, name:kennedy-john-f, name:de-gaulle-charles, polity:prc, a:polity:prc, a:polity:fr, a:polity:us, a:polity:la, a:polity:cu, a:polity:de]
+    tags: [polity:us, polity:ussr, name:harriman-w-averell, name:khrushchev-nikita-s, name:gromyko-andrei, name:dobrynin-anatoly, name:kohler-foy-d, name:kaysen-carl, name:kennedy-john-f, name:de-gaulle-charles, polity:prc, a:polity:prc, a:polity:fr, a:polity:la, a:polity:cu, a:polity:de]
     aliases: [cal.1963-07.china-nuclear-diplomacy-2]
     time_range:
       - 1963-07-26T12:00Z
@@ -8724,7 +8724,7 @@ entries:
       c: e11a390e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d354: all'
-    tags: [name:khrushchev-nikita-s, polity:us, polity:ussr]
+    tags: [name:khrushchev-nikita-s, polity:us, polity:ussr, a:polity:us]
   - id: cal.1963-07-26.china-nuclear-diplomacy-2
     when: July 26
     date: '1963-07-26'
@@ -9172,7 +9172,7 @@ entries:
     part_of: cal.1963-07-26.berlin-and-vienna
     c: 'At his Kiev dacha Khrushchev tells Spaak that there would be no war, probably none for generations, but that the West must choose whether the line is hard or soft; like Chekhov''s peasant taking bolts from the railway, he would keep taking bolts from Berlin, never too many at a time. Spaak warns him not to link this to a test ban: "You will lose all in an impasse if you adopt this."'
     n: '[[w.beschloss-crisis-years]], 618. Names: Khrushchev, Spaak. Check: Beschloss, 618–19, has the talk at Kiev after July 5; the date here is that of Harriman''s account of July 26.'
-    tags: [name:khrushchev-nikita-s, name:spaak-paul-henri]
+    tags: [name:khrushchev-nikita-s, name:spaak-paul-henri, a:place:kiev, a:place:berlin]
   - id: cal.1963-07-26.testing-12
     when: July 26
     date: '1963-07-26'
@@ -11269,7 +11269,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 241: 1'
         - 'w.beschloss-crisis-years 620: 2'
-    tags: [polity:us, vis:only:us, name:kennedy-john-f, name:harriman-w-averell, ok:fields-place, a:place:moscow, a:polity:prc, name:thompson-llewellyn-e, name:schlesinger-arthur-m-jr]
+    tags: [polity:us, vis:only:us, name:kennedy-john-f, name:harriman-w-averell, ok:fields-place, name:thompson-llewellyn-e, name:schlesinger-arthur-m-jr, a:place:moscow, a:polity:prc, a:polity:tr]
   - id: cal.1963-07.testing-2
     when: July, during the Moscow talks
     date: 1963-07
@@ -12030,7 +12030,7 @@ entries:
     also: [berlin-and-vienna]
     c: 'Khrushchev, in a speech, on Kennedy''s West German tour: read what he said there, especially in West Berlin, against the American University speech and "one would think that the speeches were made by two different Presidents"; Kennedy was "competing with the President of France in courting the old West German widow", who has grown cold and may come to think that world problems depend on her.'
     n: '[[w.beschloss-crisis-years]], 608. Names: Khrushchev, Kennedy. Check: the day; the page says "two weeks later".'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place, a:place:west-berlin, a:polity:fr]
   - id: cal.1963-07.testing-16
     when: July
     date: 1963-07
@@ -12038,7 +12038,7 @@ entries:
     also: [soviet-union]
     c: Khrushchev says that the Soviet Union would no more let inspectors travel about than Orientals would let other men into their harems. Thompson advises that in withdrawing on-site inspections he has probably "yielded to military pressure."
     n: '[[w.beschloss-crisis-years]], 618. See [[cal.1963-07-02.testing]]. Names: Khrushchev, Thompson.'
-    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e]
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, a:polity:ussr]
   - id: cal.1963-07.testing-17
     when: July
     date: 1963-07
@@ -12046,7 +12046,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'Kennedy tells Harriman to use the Multilateral Force as a bargaining chip with Khrushchev if it could buy an understanding on China: with the success of the German trip he has "cash in the bank there" and will "draw on it if you think I should." Other advisers feel he is willing to trade it for a comprehensive ban with an acceptable quota of inspections.'
     n: '[[w.beschloss-crisis-years]], 620. See [[cal.1963-07.testing]]. Names: Kennedy, Harriman, Khrushchev.'
-    tags: [name:kennedy-john-f, name:harriman-w-averell, name:khrushchev-nikita-s]
+    tags: [name:kennedy-john-f, name:harriman-w-averell, name:khrushchev-nikita-s, a:polity:prc]
   - id: cal.1963-07.testing-5
     when: July
     date: 1963-07
@@ -12063,7 +12063,7 @@ entries:
     also: [china-nuclear-diplomacy, britain]
     c: Harriman, stopping in London on his way to Moscow, is taken aside by Macmillan, who agrees the China issue is "so sensitive" that Harriman should raise it with Khrushchev alone, without Hailsham.
     n: '[[w.beschloss-crisis-years]], 624. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Harriman, Macmillan, Khrushchev, Hailsham. Check: the day.'
-    tags: [name:harriman-w-averell, name:macmillan-harold, name:khrushchev-nikita-s, name:hailsham-quinton-m-h]
+    tags: [name:harriman-w-averell, name:macmillan-harold, name:khrushchev-nikita-s, name:hailsham-quinton-m-h, a:place:london, a:place:moscow, a:polity:prc]
   - id: cal.1963-07.testing-7
     when: July
     date: 1963-07
@@ -12080,7 +12080,7 @@ entries:
     also: [soviet-union]
     c: Before Harriman leaves Washington, Alexander Zinchuk of the Soviet Embassy tells an American official that a nonaggression pact is needed to reassure those concerned that a limited test ban would not include a moratorium on underground testing.
     n: '[[w.beschloss-crisis-years]], 622. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Zinchuk, Harriman. Check: the day.'
-    tags: [name:alexander-zinchuk, name:harriman-w-averell, ok:fields-at]
+    tags: [name:alexander-zinchuk, name:harriman-w-averell, ok:fields-at, a:place:washington, a:polity:ussr]
   - id: cal.1963-07.testing-9
     when: July
     date: 1963-07
@@ -12097,7 +12097,7 @@ entries:
     also: [soviet-union, britain]
     c: 'In the sessions Harriman demands better wording where foggy language seems to bar nuclear weapons even in self-defense. An Anglo-American draft would allow peaceful nuclear explosions if all signatories agree, and another clause withdrawal if a country outside sets off an explosion it holds a danger. Gromyko: the one would reduce the treaty''s appeal, the other raise doubts of the signatories'' seriousness; the Soviet Union claims an inherent right to abrogate. Harriman at one point picks up his papers and threatens to leave. The West trades the explosions clause for a weasel-worded withdrawal provision.'
     n: '[[w.beschloss-crisis-years]], 623. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Harriman, Gromyko. Check: the days.'
-    tags: [name:harriman-w-averell, name:gromyko-andrei]
+    tags: [name:harriman-w-averell, name:gromyko-andrei, a:polity:ussr]
   - id: cal.1963-07.testing-11
     when: July
     date: 1963-07
@@ -12106,7 +12106,7 @@ entries:
     also: [soviet-union]
     c: Gromyko demands a nonaggression pact so fiercely that Harriman wonders whether the Russians will walk out; he promises to send the President a sympathetic report on the Soviet position. In Washington Thompson thinks he has gone "a little bit beyond" his instructions, "an unnecessary concession." It works.
     n: '[[w.beschloss-crisis-years]], 623. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Gromyko, Harriman, Thompson, Kennedy. Check: the day.'
-    tags: [name:gromyko-andrei, name:harriman-w-averell, name:thompson-llewellyn-e, name:kennedy-john-f]
+    tags: [name:gromyko-andrei, name:harriman-w-averell, name:thompson-llewellyn-e, name:kennedy-john-f, a:place:washington]
   - id: cal.1963-07.testing-12
     when: July
     date: 1963-07
@@ -12115,7 +12115,7 @@ entries:
     also: [britain, west-germany]
     c: 'The last obstacle: how states not recognized by others, such as East Germany and China, sign without being recognized. Hailsham complains to Macmillan by cable that Harriman''s rigidity on it is in danger of scuttling the talks.'
     n: '[[w.beschloss-crisis-years]], 623. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Hailsham, Macmillan, Harriman. Check: the day.'
-    tags: [name:hailsham-quinton-m-h, name:macmillan-harold, name:harriman-w-averell]
+    tags: [name:hailsham-quinton-m-h, name:macmillan-harold, name:harriman-w-averell, a:polity:ddr, a:polity:prc]
   - id: cal.1963-07.testing-18
     when: July
     date: 1963-07
@@ -12126,7 +12126,7 @@ entries:
       - cal.1963-07.soviet-union-leadership-2
     c: 'At a Moscow reception for Kádár, Khrushchev greets Harriman as "the imperialist"; Harriman: "When you came to my house in New York, you called me a capitalist. Is this a promotion or a demotion?" Khrushchev: a promotion; an imperialist is a capitalist who interferes in other countries, "as you are in South Vietnam." To his "Why don''t we have a nonaggression pact?" Harriman offers to swap commanders, Lemnitzer to Warsaw and Grechko to Paris; Khrushchev calls Grechko over, who shakes his head: "No, let''s have a nonaggression pact."'
     n: '[[w.beschloss-crisis-years]], 624. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Khrushchev, Harriman, Kádár, Lemnitzer, Grechko. Check: the day; the date from the note to the page (Harriman''s memorandum of July 20).'
-    tags: [name:khrushchev-nikita-s, name:harriman-w-averell, name:kadar-janos, name:lemnitzer-lyman-l, name:grechko-andrei-a]
+    tags: [name:khrushchev-nikita-s, name:harriman-w-averell, name:kadar-janos, name:lemnitzer-lyman-l, name:grechko-andrei-a, a:place:moscow, a:place:new-york-city, a:polity:rvn, a:place:warsaw, a:place:paris]
   - id: cal.1963-07.france
     when: July
     date: 1963-07
@@ -12134,7 +12134,7 @@ entries:
     also: [testing, britain]
     c: Ormsby-Gore cables Macmillan that "The President has just heard that the French Ambassador in Moscow was advising de Gaulle to try to do a deal with the Soviet Union to obtain nuclear information in order to rid himself of his hateful Atlantic links." The ambassador is Maurice Dejean.
     n: '[[w.beschloss-crisis-years]], 626. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Bundy to Kennedy, July 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 626). Names: Ormsby-Gore, Macmillan, Kennedy, de Gaulle, Dejean. Check: the day; the note cites Bundy to Kennedy, July 1963.'
-    tags: [name:ormsby-gore-david, name:macmillan-harold, name:kennedy-john-f, name:de-gaulle-charles, name:dejean-maurice, ok:fields-place]
+    tags: [name:ormsby-gore-david, name:macmillan-harold, name:kennedy-john-f, name:de-gaulle-charles, name:dejean-maurice, ok:fields-place, a:place:moscow, a:polity:ussr]
   - id: cal.1963-07.testing-15
     when: July
     date: 1963-07
@@ -12142,7 +12142,7 @@ entries:
     also: [soviet-union]
     c: 'Kennedy abandons the idea of signing the treaty at a Moscow summit with Khrushchev: he does not want to fight off Macmillan, whose presence might encourage pressure for concessions, or to sign in Khrushchev''s lair a document his foes would call a gift to the Russians. He decides to send senators instead.'
     n: '[[w.beschloss-crisis-years]], 628. To check: Seaborg, *Kennedy, Khrushchev and the Test Ban*, 258 (cited by [[w.beschloss-crisis-years]], 628). Names: Kennedy, Khrushchev, Macmillan. Check: the day.'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:macmillan-harold, ok:fields-place]
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:macmillan-harold, ok:fields-place, a:place:moscow]
   - id: cal.1963-07.vietnam
     when: July
     date: 1963-07
