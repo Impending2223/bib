@@ -7600,3 +7600,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
 - cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
 - Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.
+
+## FRUS June 1-3, 1964 (frus-1964-06-1, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-1-sonnet.md)
+
+- cal.1964-06-01.vietnam: the Vietnam parts of the Honolulu plenary and of the June 2 meeting are not printed in the list's documents; FRUS 1964-68, I, doc. 187 and pp. 428-433.
+- cal.1964-06-01.france: Johnson's letter to de Gaulle of June 4 and the reply (Johnson Library, NSF, Head of State Correspondence, France); Ball's report, FRUS 1964-68, I, doc. 202.
+- cal.1964-06-02.middle-east: Johnson's recorded call with McGeorge Bundy, June 2, 3:56 p.m. (x.1964-06-02.johnson-mcgeorge-bundy-telephone-1556), not heard.
+- cal.1964-06-01.laos: Annex H, Milton's report on military action in Laos, not found by the editors (FRUS XXVIII, doc. 69).
