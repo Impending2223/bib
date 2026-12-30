@@ -83,7 +83,7 @@ def numbered(before, a, b):
 
 def _range(m, whole):
     a, b = m.group(1), m.group(2)
-    if numbered(whole[max(0, m.start() - 24):m.start()], a, b):
+    if numbered(whole[max(0, m.start() - 40):m.start()], a, b):
         return m.group(0)
     ia, ib = int(a.replace(",", "")), int(b.replace(",", ""))
     if ib > ia and len(b) <= len(a) + 1:      # "44-38861" is a file's number

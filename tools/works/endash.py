@@ -31,7 +31,7 @@ def fix_text(t):
         if NOT_BEFORE.search(t[max(0, m.start() - 14):m.start()]):
             return m.group(0)
         a, b = m.group(1), m.group(2)
-        if coded(t[max(0, m.start() - 24):m.start()], a):
+        if coded(t[max(0, m.start() - 40):m.start()], a):
             return m.group(0)
         full = a[:max(0, len(a) - len(b))] + b                 # '317-18' is 317 to 318
         if int(full) <= int(a):                                # 'JCS 1284-67', 'HE 8-1': a number, no range
