@@ -7502,3 +7502,12 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-09.vietnam-2: the Lemnitzer talking paper, *United States-Vietnam Relations, 1945-1967*, book 12, 428-439, not read; the day it was written is not given.
 - cal.1962-01-05.berlin-and-vienna-11: memorandum of the Rusk-Ormsby Gore talk, Central Files 762.00/1-562, not read.
 - cal.1962-01-06.laos-9: McCone's memorandum for the record, DCI-McCone Files, not read.
+
+## FRUS documents of Jan. 1-4, 1962 (frus-1962-01-1; notes/book-checks/frus-1962-01-1-sonnet.md)
+
+- cal.1962-01-05.testing-10: Foster's letter and report summary, Seaborg, *Journal*, vol. 3, 22-26, not read.
+- cal.1962-01-04.west-new-guinea: FRUS 1961-63, XXIII, doc. 219 names neither the Indonesian desk officer nor the Jan. 3 staff meeting.
+- cal.1962-01-03.india-and-china-kashmir-2: the Pakistani aide-mémoire is summarized in FRUS 1961-63, XIX, doc. 88 (for that document's reader).
+- cal.1962-01-03.turkey-2: the first Hare-İnönü meeting is in FRUS 1961-63, XVI, doc. 374 n.1 (for that document's reader).
+- cal.1962-01-04.berlin-and-vienna-13: Legere's longer memorandum of Jan. 8 (National Defense University, Taylor Papers, Box 38), not read.
+- cal.1962-01-02.soviet-union-u2: Donovan, *Strangers on a Bridge*, 367-372, not held.

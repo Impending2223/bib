@@ -1626,7 +1626,7 @@ entries:
     also: [andorra]
     c: 'De Gaulle to the syndic general and vice syndic general of the Andorran valleys, Frances Escude and Édouard Rossell, answering their New Year wishes: his visit of 1967 and welcome remembered; may 1968 be a new stage in Andorra''s modernization; it can count on his support.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Jan. 9, 1968, to Escude and Rossell. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Escude, Rossell. Check: the place.'
-    tags: [name:frances-escude, name:edouard-rossell]
+    tags: [name:frances-escude, name:edouard-rossell, a:polity:ad]
   - id: cal.1968-01-09.france-2
     when: Jan. 9
     date: '1968-01-09'
@@ -6473,8 +6473,8 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 256: ?'
         - 'w.buchanan-greatest-comeback 202–03: 1, 2, 3, 4, 5, 6, 7'
         - 'w.farrell-richard-nixon 320: ?'
-        - 'via x.undated.wendt-viet-cong-invade-embassy-adst: A'
-        - 'via x.2008.allison-tet-offensive: A'
+        - 'via x.undated.wendt-viet-cong-invade-embassy-adst: 1'
+        - 'via x.2008.allison-tet-offensive: 1'
     tags: [name:mcnamara-robert-s, name:westmoreland-william, name:johnson-lyndon-b, place:saigon, place:tan-son-nhut, place:hue, ok:note-substance, a:place:saigon, a:place:tan-son-nhut, a:place:hue]
     variants:
       - unit: '1'
@@ -7013,7 +7013,7 @@ entries:
     thread: economy
     also: [britain, france, italy, west-germany]
     c: 'Ackley to Johnson, at his request, on prices abroad: since 1960 the United States has much the best record; since June 1965, Germany, France and the Netherlands better, Britain and Italy as well.'
-    n: '[[w.bernstein-guns-or-butter]], 367. Check: the day; the note lists Okun to Johnson, Jan. 29, 1968, EX FG 11-3 File, LBJ Library (cited by [[w.bernstein-guns-or-butter]], 367 n.5), not a memorandum of Ackley''s. Names: Ackley, Johnson.'
+    n: '[[w.bernstein-guns-or-butter]], 367. Check: the day; the note lists Okun to Johnson, Jan. 29, 1968, EX FG 11–3 File, LBJ Library (cited by [[w.bernstein-guns-or-butter]], 367 n.5), not a memorandum of Ackley''s. Names: Ackley, Johnson.'
     src:
       c: '65826083'
       rows:
@@ -8297,7 +8297,7 @@ entries:
         - 'w.lich-su-khang-chien-chong-my V, 86–87: 2, 3, 4'
         - 'w.farrell-richard-nixon 320: ?'
         - 'w.farrell-richard-nixon 320. Check: the names and the five guards, against two military police at the gate: 5'
-        - 'via x.undated.wendt-viet-cong-invade-embassy-adst: A'
+        - 'via x.undated.wendt-viet-cong-invade-embassy-adst: 2'
     tags: [polity:drv, polity:us, name:westmoreland-william, name:bunker-ellsworth, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
     variants:
@@ -9840,15 +9840,18 @@ entries:
     place: tennessee
     thread: elections-1968-nixon
     also: [broadcasting, press]
-    c: 'Tennessee, a television panel. A reporter asks why Agnew does not go into more ghetto areas. Agnew: "When you''ve seen one slum," "you''ve seen them all."{1} He has been into many of them, Agnew says in a Detroit television appearance, and will not make "showboat appearances" through ghetto areas to prove that he knows the problems of the cities.{2}'
+    c: 'Tennessee, a television panel.{3} A reporter asks why Agnew does not go into more ghetto areas. Agnew: "When you''ve seen one slum," "you''ve seen them all."{4} He has been into many of them, Agnew says in a Detroit television appearance, and will not make "showboat appearances" through ghetto areas to prove that he knows the problems of the cities.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 389; [[w.witcover-white-knight]], 265–66; [[w.ambrose-nixon]], vol. 2, 191. Check: [[w.witcover-white-knight]], 265–66, places "If you''ve seen one city slum, you''ve seen them all" in a Detroit television appearance, Oct. 18, not in Tennessee. Names: Agnew.'
     src:
       c: c730d6db
       rows:
-        - 'w.witcover-resurrection-of-richard-nixon 389: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 389: 3, 4'
         - 'w.witcover-white-knight 265–66: 2'
-        - 'w.ambrose-nixon vol. 2, 191: 1, 2'
-        - 'via w.ambrose-nixon II, 192 n.35: B, C'
+        - 'w.ambrose-nixon vol. 2, 191: 3, 4, 2'
+        - 'via w.ambrose-nixon II, 192 n.35: 4'
     tags: [name:agnew-spiro-t, a:place:tennessee, a:place:detroit]
   - id: cal.1968.elections-1968-nixon-20
     when: 1968, fall
@@ -10781,7 +10784,7 @@ entries:
       c: a7cb57c7
       rows:
         - 'w.ambrose-nixon vol. 2, 164, 165: 1, 2'
-        - 'via w.ambrose-nixon II, 166 n.24: C, D'
+        - 'via w.ambrose-nixon II, 166 n.24: 2'
     tags: [ok:fields-place, name:wallace-george-c, name:nixon-richard-m, name:humphrey-hubert-h, a:place:washington]
   - id: cal.1968.elections-1968-wallace-3
     when: 1968, spring
@@ -11425,14 +11428,21 @@ entries:
     when: 1968, the campaign
     date: '1968'
     thread: elections-1968-nixon
-    c: 'David Eisenhower and Julie Nixon, immensely popular, "America''s newest celebrity sweethearts": young Republicans, Charlotte Curtis reports, hang on their every word; teenaged girls throng David at the St. Louis airport, one crying "I actually touched him." To hecklers on Vietnam Julie: her father wants the talks to succeed so much he thinks he should not speak of the war; as President he will press the Soviet Union, as Eisenhower''s administration got the country out of one war.{1} Nixon makes their schedule himself, instructing Haldeman at length where they should appear, how they should be introduced, what they should wear and talk about; aides and advance men are recruited for them, Nixon, by Ehrlichman''s account, missing no chance to use them.{2}'
+    c: 'David Eisenhower and Julie Nixon, immensely popular, "America''s newest celebrity sweethearts": young Republicans, Charlotte Curtis reports, hang on their every word;{3} teenaged girls throng David at the St. Louis airport, one crying "I actually touched him."{5} To hecklers on Vietnam Julie: her father wants the talks to succeed so much he thinks he should not speak of the war; as President he will press the Soviet Union, as Eisenhower''s administration got the country out of one war.{6} Nixon makes their schedule himself, instructing Haldeman at length where they should appear, how they should be introduced, what they should wear and talk about;{7} aides and advance men are recruited for them, Nixon, by Ehrlichman''s account, missing no chance to use them.{8}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
     n: '[[w.ambrose-nixon]], vol. 2, 189–90. To check: *New York Times*, Oct. 5, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 672 n.24). Names: David Eisenhower, Julie Nixon, Curtis, Nixon, Eisenhower, Haldeman, Ehrlichman.'
     src:
       c: 25283b9d
       rows:
-        - 'w.ambrose-nixon vol. 2, 189–90: 1, 2'
-        - 'via w.ambrose-nixon II, 189 n.24: A, C, D'
-        - 'via w.ambrose-nixon II, 190 n.26: F'
+        - 'w.ambrose-nixon vol. 2, 189–90: 3, 5, 6, 7, 8'
+        - 'via w.ambrose-nixon II, 189 n.24: 3, 6'
+        - 'via w.ambrose-nixon II, 190 n.26: 8'
     tags: [name:eisenhower-david, name:eisenhower-julie-nixon, name:charlotte-curtis, name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-at, name:haldeman-h-r, name:ehrlichman-john-d, a:place:st-louis, a:polity:ussr]
   - id: cal.1968.elections-1968-nixon-58
     when: '1968'

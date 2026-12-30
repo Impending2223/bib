@@ -12,6 +12,10 @@ build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). N
     --reach   how many characters before its mark a note is taken to cover (default 1500; 600 for a book of few notes)
     --min     the share of a unit's weight a match needs (default MIN; 0.6 for a book of few notes)
     --vol     the volume the registry writes before the page ("II, 43 n.10")
+    --paren   the copy prints its marks in parentheses, "Houston. (218)" (the House assassinations report)
+    --matches FILE   every join beside the text it rests on, for a reader to pass or refuse
+    --refuse FILE    the ids of the entries whose join the reader refused: left alone
+    --bare    only the entries whose note has no "To check:" cited by the book yet
     --left    the entries, and the parts of their lines, no note was found for: id, pages, why, the words
 
 STYLE
@@ -24,9 +28,12 @@ STYLE
    four letters or more, each weighed by how rare it is on those pages. It is taken at MIN of the unit's weight or
    more; a quotation of three words or more found in a stretch settles it.
 3. The rows: every letter of the note (n.44a to n.44d) that the registry holds, for the units it carries (`all` where
-   it carries them all). More than MANY of them: those whose date or words touch the line, if any do.
+   it carries them all). More than MANY of them: those whose date or words touch the line, if any do. A row is worked out
+   in the units' letters and written on the numbers of the line's parts, the line cut where the row needs it
+   (letters_to_numbers.with_rows): no word of the line changes, and every source keeps the words it had.
 4. An entry with `via` rows for the card is left alone. An entry with no stored map takes the mechanical map's rows
-   and these; a stored map keeps its rows.
+   and these; a stored map keeps its rows, their numbers renewed where a part is cut in two. An entry whose rows
+   cannot be put on numbers (a stale map; a source that would lose words) is not written, and is listed by --left.
 5. --by-record (no copy): a book whose notes are keyed by page and words, its registry rows "274 n.text". A record of
    the page's notes goes to the parts of a line that share its day and a telling word of its description, or, where it
    has no day, three such words. That leaves most of the book's entries, listed by --left, for a reader.
@@ -40,6 +47,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 from tools.bib import claims, footnotes, store  # noqa: E402
+from tools.witnesses import letters_to_numbers  # noqa: E402
 
 MIN, MANY = 0.45, 5
 STOP = set("""that this with from have been were they their there which would could about after before when what where
@@ -66,8 +74,10 @@ def pages_of(pin):
 
 
 class Book:
-    def __init__(self, card, txt, less, reg, reach=1500, vol=""):
+    def __init__(self, card, txt, less, reg, reach=1500, vol="", paren=False):
         self.reach = reach
+        self.paren = paren
+        self.mark = r"\(\s?{n}\s?\)" if paren else r"(?<=[.,;:?!”\"’')\]—a-z])\s?{n}(?=[\s—]|$)"
         self.card = card
         self.pp = open(txt, encoding="utf-8", errors="replace").read().split("\f")
         self.steps = [(0, int(less.split(",")[0]))] + [tuple(map(int, x.split(":"))) for x in less.split(",")[1:]]
@@ -91,8 +101,19 @@ class Book:
             return self.kept[p]
         t, out, at, lost = self.text(p), [], 0, False        # lost: a mark the copy's text does not show
         body = re.sub(r"\s+", " ", t)
+        if self.paren:                                          # every mark is seen, registered or not: cut at each
+            b2, own = re.sub(r"\s+", " ", self.text(p + 1)), self.notes.get(p, {})
+            for m in re.finditer(r"\(\s?(\d{1,3})\s?\)", body):
+                out.append((body[at:m.start()], p, int(m[1]) if int(m[1]) in own else 0))
+                at = m.end()
+            m = re.search(r"\(\s?(\d{1,3})\s?\)", b2)
+            if m:
+                k = int(m[1]) if int(m[1]) in self.notes.get(p + 1, {}) else 0
+                out.append((body[at:] + " " + b2[:m.start()], p + 1, k))
+            self.kept[p] = out
+            return out
         for n in sorted(self.notes.get(p, {})):
-            m = re.compile(rf"(?<=[.,;:?!”\"’')\]—a-z])\s?{n}(?=[\s—]|$)").search(body, at)
+            m = re.compile(self.mark.replace("{n}", str(n))).search(body, at)
             if m:
                 st = max(at, body.find(" ", max(0, m.start() - self.reach)))
                 if st > at:
@@ -106,7 +127,7 @@ class Book:
         if rest.strip() and nxt:
             n = min(nxt)
             b2 = re.sub(r"\s+", " ", self.text(p + 1))
-            m = re.compile(rf"(?<=[.,;:?!”\"’')\]—a-z])\s?{n}(?=[\s—]|$)").search(b2)
+            m = re.compile(self.mark.replace("{n}", str(n))).search(b2)
             if m:
                 out.append((rest + " " + b2[:m.start()], p + 1, 0 if lost else n))
         self.kept[p] = out
@@ -142,6 +163,19 @@ def touch(w, e):
     return len(set(telling(str(w.get("what") or ""))) & set(telling(str(e.get("c"))))) > 1
 
 
+def put(e, new, n, left, pages=""):
+    """The entry with its new rows, on numbers, counted; None, and listed, where they cannot be written (STYLE 4)."""
+    try:
+        done = letters_to_numbers.with_rows(e, new)
+    except (ValueError, KeyError, IndexError) as x:
+        n["not written"] += 1
+        left.append(f"{e['id']}\t{pages}\tnot written: {x}\t{' / '.join(new)}")
+        return None
+    n["joined"] += 1
+    n["rows"] += len(new)
+    return done
+
+
 def by_record(card, series, a):
     """STYLE 5: a book whose notes are keyed by page and words, not numbers."""
     known, at = footnotes._load(series)[0], collections.defaultdict(list)
@@ -164,7 +198,7 @@ def by_record(card, series, a):
                 for w in dict.fromkeys(at.get(p, [])):
                     if any(r.startswith(f"via {w}:") for r in rows + new) or str(w) in str(e.get("n")):
                         continue
-                    k, on = known[w], sorted(ls if spec == "?" else spec)
+                    k, on = known[w], [l for l in ls if spec == "?" or l in (spec or ())]   # no field: "date"
                     day = str(k.get("date") or "")
                     same = len(day) == 10 and day == str(e.get("date"))
                     own = set(telling(re.sub(r"\b(Nixon|Kennedy|Eisenhower|Johnson|papers|President|interview|OH)\b", "",
@@ -177,12 +211,15 @@ def by_record(card, series, a):
             n["none"] += 1
             left.append(f"{e['id']}\t\tno record matched\t{e['c'][:120]}")
             continue
-        n["joined"] += 1
-        n["rows"] += len(new)
+        done = put(e, new, n, left)
+        if not done:
+            continue
+        new = done["src"]["rows"][-len(new):]
         if "--show" in a:
             print(e["id"], "|", e["c"][:260], "|", [(r, known[r.split(":")[0][4:]].get("what", "")[:110]) for r in new], "\n")
         if "--write" in a:
-            e["src"] = dict(src or {"c": claims.chash(e["c"])}, rows=rows + new)
+            e.clear()
+            e.update(done)
             touched[id(sec)] = sec
     for sec in touched.values():
         series.save_section(sec)
@@ -205,11 +242,15 @@ def main():
     pre = f"{vol}, " if vol else ""
     series = store.Series(ROOT)
     reg, known = footnotes._register(series), footnotes._load(series)[0]
-    book = Book(card, txt, a[a.index("--less") + 1], reg, int(a[a.index("--reach") + 1]) if "--reach" in a else 1500, vol)
+    book = Book(card, txt, a[a.index("--less") + 1], reg, int(a[a.index("--reach") + 1]) if "--reach" in a else 1500, vol, "--paren" in a)
     canon = lambda c: series.works.alias.get(c, c)
     n, left, shown, touched = collections.Counter(), [], [], {}
+    refused = set(open(a[a.index("--refuse") + 1]).read().split()) if "--refuse" in a else set()
     for sec, e in series.lists["cal"].entries():
         if not re.search(re.escape(card) + r"(?![\w-])", str(e.get("n") or "")) or not isinstance(e.get("c"), str):
+            continue
+        if "--bare" in a and re.search(r"To check:.*cited by \[\[" + re.escape(card) + r"\]\]", str(e.get("n")), re.S):
+            n["has its To check"] += 1
             continue
         src = e.get("src") if isinstance(e.get("src"), dict) else None
         rows = [str(r) for r in (src or {}).get("rows") or []]
@@ -235,6 +276,9 @@ def main():
             continue
         got = collections.defaultdict(list)
         cand = [l for l in ls if any(l in v for v in want.values())]
+        if e["id"] in refused:
+            n["refused"] += 1
+            continue
         for l in cand:
             hit = place(us[ls.index(l)], ss, least)
             if hit and ss[hit[0]][2]:
@@ -256,25 +300,26 @@ def main():
                 marks = near or marks
             spec = "all" if len(units) == len(us) else ", ".join(units)
             new += [f"via {card} {pre}{p} n.{m}: {spec}" for m in marks]
-        n["joined"] += 1
-        n["rows"] += len(new)
+        done = put(e, new, n, left, ", ".join(map(str, sorted(want))))
+        if not done:
+            continue
+        new = done["src"]["rows"][-len(new):]
         if miss:
             n["part left"] += 1
             left.append(f"{e['id']}\t{', '.join(map(str, sorted(want)))}\tpart\t{' / '.join(us[ls.index(l)][:80] for l in miss)}")
-        if not src or not rows:
-            m = claims.mechanical(e) or {"rows": []}
-            src = {"c": claims.chash(e["c"]), "rows": list(m["rows"])}
-        else:
-            src = dict(src, rows=rows)
-        src["rows"] = src["rows"] + new
         shown.append((e, new, [s for s in ss if s[1:] in got]))
         if "--write" in a:
-            e["src"] = src
+            e.clear()
+            e.update(done)
             touched[id(sec)] = sec
     for sec in touched.values():
         series.save_section(sec)
     if "--left" in a:
         store.atomic_write(a[a.index("--left") + 1], "id\tpages\twhy\twords\n" + "\n".join(left) + "\n")
+    if "--matches" in a:                                       # every join with the stretch it was made from, to be read
+        store.atomic_write(a[a.index("--matches") + 1], "\n\n".join(
+            f"{e['id']}\nLINE: {e['c']}\n" + "\n".join(new) + "\n" + "\n".join(f"TEXT {s[1]} n.{s[2]}: {s[0].strip()}" for s in ss)
+            for e, new, ss in shown) + "\n")
     k = int(a[a.index("--show") + 1]) if "--show" in a else 0
     for e, new, ss in shown[:: max(1, len(shown) // k)] if k else []:
         print(e["id"], "|", e["c"][:300], "|", new, "|", [s[0][-260:] for s in ss], "\n")

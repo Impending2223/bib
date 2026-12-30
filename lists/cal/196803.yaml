@@ -1751,14 +1751,17 @@ entries:
     date: '1968-03-07'
     thread: civil-disorders
     also: [elections-1968-nixon]
-    c: 'Nixon, radio address: "meet force with force, if necessary, in the cities"; contain and control "the planners of violence"; swift and sure retaliation against its perpetrators; the violence threatened for the summer is "more in the nature of a war than a riot."{1} The broadcast is nationwide; he urges the government to move swiftly to contain the planners before summer.{2}'
+    c: 'Nixon, radio address: "meet force with force, if necessary, in the cities"; contain and control "the planners of violence";{3} swift and sure retaliation against its perpetrators; the violence threatened for the summer is "more in the nature of a war than a riot."{4} The broadcast is nationwide; he urges the government to move swiftly to contain the planners before summer.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.buchanan-greatest-comeback]], 238–39; [[w.ambrose-nixon]], vol. 2, 144–45. Names: Nixon.'
     src:
       c: 7c739912
       rows:
-        - 'w.buchanan-greatest-comeback 238–39: 1'
-        - 'w.ambrose-nixon vol. 2, 144–45: 1, 2'
-        - 'via w.ambrose-nixon II, 145 n.23: C, D'
+        - 'w.buchanan-greatest-comeback 238–39: 3, 4'
+        - 'w.ambrose-nixon vol. 2, 144–45: 3, 4, 2'
+        - 'via w.ambrose-nixon II, 145 n.23: 4'
     tags: [name:nixon-richard-m]
   - id: cal.1968-03-07.canada
     when: Mar. 7
@@ -2483,19 +2486,24 @@ entries:
     date: '1968-03-10'
     thread: elections-1968-nixon
     also: [republican-party, vietnam]
-    c: 'Nixon, to the *New York Times*, before the New Hampshire primary: for "keeping the pressure on militarily," but "too much emphasis" on the military; "Unless you go forward politically and economically in South Vietnam, you could be there another 10 years."{1} The Soviet Union "very possibly the key" to a settlement.{2} Asked what he would give North Vietnam: no one seeking office should give away bargaining positions; "no magic formula"; it is vital to get out honorably.{3} "Under no circumstances should a man say what he will do in January"; he will not be tied to anything Johnson has said except the commitment.{4} He would not seek North Vietnam''s "unconditional surrender", "nor do I want Ho''s head on a plate": an "honorable" bargain ensuring South Vietnam''s self-determination, no defeat for the United States or reward for aggression and no further "wars of liberation" in Asia; Russia to be "enlisted on the side of peace" by military and diplomatic means, offered a carrot, "economic detente" in Europe, and a stick.{5}'
+    c: 'Nixon, to the *New York Times*, before the New Hampshire primary: for "keeping the pressure on militarily," but "too much emphasis" on the military;{6} "Unless you go forward politically and economically in South Vietnam, you could be there another 10 years."{7} The Soviet Union "very possibly the key" to a settlement.{2} Asked what he would give North Vietnam: no one seeking office should give away bargaining positions; "no magic formula"; it is vital to get out honorably.{3} "Under no circumstances should a man say what he will do in January"; he will not be tied to anything Johnson has said except the commitment.{4} He would not seek North Vietnam''s "unconditional surrender", "nor do I want Ho''s head on a plate": an "honorable" bargain ensuring South Vietnam''s self-determination, no defeat for the United States or reward for aggression and no further "wars of liberation" in Asia;{8} Russia to be "enlisted on the side of peace" by military and diplomatic means, offered a carrot, "economic detente" in Europe, and a stick.{9}'
+    cut_from:
+      '6': '1'
+      '7': '1'
+      '8': '5'
+      '9': '5'
     n: '[[w.mann-grand-delusion]], 593; [[w.witcover-resurrection-of-richard-nixon]], 258; [[w.ambrose-nixon]], vol. 2, 143. To check: [*New York Times*, Mar. 11, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/11/issue.html) (cited by [[w.mann-grand-delusion]], 593 n.13). Names: Nixon, Johnson.'
     src:
       c: 4f730793
       rows:
-        - 'w.mann-grand-delusion 593: 1, 2'
-        - 'via w.mann-grand-delusion 593 n.13: 1'
+        - 'w.mann-grand-delusion 593: 6, 7, 2'
+        - 'via w.mann-grand-delusion 593 n.13: 6, 7'
         - 'w.witcover-resurrection-of-richard-nixon 258: 3, 4'
-        - 'w.ambrose-nixon vol. 2, 143: 1, 2, 3, 4, 5'
-        - 'via w.ambrose-nixon II, 144 n.22: B'
-        - 'via w.ambrose-nixon II, 143 n.18: C'
-        - 'via w.ambrose-nixon II, 143 n.20: I'
-        - 'via w.ambrose-nixon II, 143 n.21: J'
+        - 'w.ambrose-nixon vol. 2, 143: 6, 7, 2, 3, 4, 8, 9'
+        - 'via w.ambrose-nixon II, 144 n.22: 7'
+        - 'via w.ambrose-nixon II, 143 n.18: 2'
+        - 'via w.ambrose-nixon II, 143 n.20: 8'
+        - 'via w.ambrose-nixon II, 143 n.21: 9'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:new-hampshire, a:polity:rvn, a:polity:ussr, a:polity:drv, a:polity:us]
   - id: cal.1968-03-10.elections-1968-2
     when: Mar. 10
@@ -3096,7 +3104,11 @@ entries:
     date: '1968-03-12'
     place: new-hampshire
     thread: elections-1968
-    c: 'New Hampshire primary.{1} Republican: Nixon over Rockefeller (write-in), 80,666 to 11,241, 77.6 percent.{2} Democratic: Johnson (write-in) over McCarthy, 27,520 to 23,263, 49.6 percent.{3} Nixon''s 80,667 the largest for any candidate in a New Hampshire primary, with a record number of independents; McCarthy 42 percent to Johnson''s 49; half of McCarthy''s voters said to have wanted a tougher policy in Vietnam.{4} With Republican crossover votes counted, Johnson beats McCarthy by just 230 votes.{5}'
+    c: 'New Hampshire primary.{1} Republican: Nixon over Rockefeller (write-in), 80,666 to 11,241, 77.6 percent.{2} Democratic: Johnson (write-in) over McCarthy, 27,520 to 23,263, 49.6 percent.{3} Nixon''s 80,667 the largest for any candidate in a New Hampshire primary, with a record number of independents;{6} McCarthy 42 percent to Johnson''s 49;{7} half of McCarthy''s voters said to have wanted a tougher policy in Vietnam.{8} With Republican crossover votes counted, Johnson beats McCarthy by just 230 votes.{5}'
+    cut_from:
+      '6': '4'
+      '7': '4'
+      '8': '4'
     n: 'N.H., [*Manual for the General Court*, No. 41 (1969), 318–19, 441](https://archive.org/details/manualforgeneral41newh/page/n350). CQ Guide 6th (2010) 409. [[w.nixon-rn]], 299 (Nixon''s 78 percent; McCarthy''s 42.4); [[w.white-making-of-the-president-1969]], 89, 131 (the primary); [[w.califano-triumph-and-tragedy-of]], 265 (McCarthy''s 42 percent); [[w.branch-at-canaans-edge]], 710 (the Johnson advertisements); [[w.woods-j-william-fulbright-vietnam]], 172 (McCarthy 42.2 percent, twenty of twenty-four delegates); [[w.zelizer-fierce-urgency-of-now]], 285 (McCarthy 42.2 percent, Johnson 49.4); [[w.bernstein-guns-or-butter]], 484, 507 (Johnson 29,021, McCarthy 28,791 with the Republican write-ins; Nixon 84,000, Rockefeller under 12,000); [[w.mann-walls-of-jericho]], 488 (McCarthy a strong second to Johnson); [[w.zaroulis-who-spoke-up]], 157 (McCarthy more than 40 percent of the Democratic vote; run against the incumbent); [[w.clifford-counsel-to-the-president-2]], 502 (Johnson''s write-in campaign wins the Democratic primary, 49 percent to 42 for McCarthy; not the Republican returns or the votes); [[w.obrien-no-final-victories]], 221 (the Johnson people''s radio advertisements in the last days, implying a vote for McCarthy a vote for Hanoi; McCarthy wins more than 40 per cent, losing to Johnson by only a narrow margin; O''Brien "in no way involved" in the primary; not the Republican side or the totals); [[w.witcover-resurrection-of-richard-nixon]], 259; [[w.buchanan-greatest-comeback]], 217 (Nixon''s vote; McCarthy and Johnson); [[w.ambrose-nixon]], vol. 2, 145. [[w.chester-american-melodrama]], 79 (McCarthy 42 percent of the Democratic vote, Johnson 49); [[w.aitken-nixon]], ch. 16 at nn.1, 6 (McCarthy 18,000 votes to Johnson''s 22,000; Nixon 79 percent, Romney fading). [[w.farrell-richard-nixon]], 320. Check: White gives Johnson 27,243, 49.5 percent, McCarthy 23,280, 42.4, and with the Republicans'' write-ins McCarthy 28,791 to Johnson''s 29,021; Nixon 80,667, seven to one over Rockefeller. Check: Bernstein, 484, gives Johnson 29,021 and McCarthy 28,791, counting the Republican write-ins. Check: Mann, 488, puts the primary in February. Check: Witcover gives Nixon 84,005 votes, 79 percent, and Rockefeller 11,691, 11 percent; McCarthy 42.2 percent to Johnson''s 49.4. Check: Ambrose, vol. 2, 145, gives Nixon 79 percent and 84,000 votes, Johnson 22,000, McCarthy 18,000 or 42 percent. Check: Aitken, ch. 16 at n.1, gives 18,000 to 22,000, and Nixon 79 percent at n.6; the state''s canvass gives the figures in the line. To check: Powers, *The WaratHome* (1973), 290–91 (cited by [[w.branch-at-canaans-edge]], 710); transcript of nine LBJ ads run in New Hampshire, McCarthy for President, n.d., March 1968, Lowenstein Papers, Box 54, Folder 106, UNC (cited by [[w.branch-at-canaans-edge]], 710). Names: McCarthy, Johnson, Rockefeller, Nixon.'
     src:
       c: 990fd2a6
@@ -3117,13 +3129,13 @@ entries:
         - 'w.clifford-counsel-to-the-president-2 502: ?'
         - 'w.obrien-no-final-victories 221: ?'
         - 'w.witcover-resurrection-of-richard-nixon 259: 2'
-        - 'w.buchanan-greatest-comeback 217: 4'
-        - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3, 4'
+        - 'w.buchanan-greatest-comeback 217: 6, 7, 8'
+        - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3, 6, 7, 8'
         - 'w.aitken-nixon ch. 16 at nn.1, 6: ?'
         - 'w.farrell-richard-nixon 320: 5'
-        - 'via w.ambrose-nixon II, 145 n.25: C, E'
-        - 'via x.1968-02.nyt-feb-2-mar-13-1968: E'
-        - 'via x.1968-03-13.wp-mar-13-1968: E'
+        - 'via w.ambrose-nixon II, 145 n.25: 3, 7'
+        - 'via x.1968-02.nyt-feb-2-mar-13-1968: 7'
+        - 'via x.1968-03-13.wp-mar-13-1968: 7'
     gloss:
       title: Commentary
       text:
@@ -3477,7 +3489,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 259: 1, 2'
         - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 145 n.25: G'
+        - 'via w.ambrose-nixon II, 145 n.25: 3'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:johnson-lyndon-b, a:place:new-york-city, a:place:new-hampshire]
     time_zone: America/New_York
   - id: cal.1968-03-12.elections-1968-nixon-2
@@ -6587,7 +6599,12 @@ entries:
     date: '1968-03-21'
     place: nyc
     thread: elections-1968-republican-nomination
-    c: 'New York.{1} Rockefeller, at a news conference: he will not campaign, directly or indirectly, for the Republican nomination, but would answer a draft.{2} As Nixon quotes him: "I am not a candidate campaigning directly or indirectly for the presidency of the United States";{3} he will "do nothing in the future by word or deed to encourage" a draft.{4} Agnew, a sponsor of the National Draft Rockefeller Committee, watching in Annapolis: "tremendously surprised and greatly disappointed."{5} The West Ballroom of the New York Hilton, some 300 newsmen. Asked what would make him accept a draft: "I suppose it would have to be the vote of the majority of the delegates."{6} The *New York Times* had reported the day before he would run. A "considerable majority" of the party appears to want Nixon and to fear a divisive contest; he asks, "How should a responsible Republican act in a period of such crisis?" Agnew, giving his own conference, had two sets brought in and is humiliated before the press.{7} Before Kennedy''s entry he had planned to announce that day.{8} Buchanan and Chapin, asked by Nixon to monitor the announcement, report that Rockefeller is not running.{9} Rockefeller has filed an affidavit to take his name off Oregon''s ballot; of the times: "We live in an age when the word of a political leader seems to invite instant and general suspicion."{10} He says he has taken his name off the Oregon ballot, swearing by affidavit: "I am not, and will not be, a candidate for the presidency."{11}'
+    c: 'New York.{1} Rockefeller, at a news conference: he will not campaign, directly or indirectly, for the Republican nomination, but would answer a draft.{2} As Nixon quotes him: "I am not a candidate campaigning directly or indirectly for the presidency of the United States";{3} he will "do nothing in the future by word or deed to encourage" a draft.{4} Agnew, a sponsor of the National Draft Rockefeller Committee, watching in Annapolis: "tremendously surprised and greatly disappointed."{5} The West Ballroom of the New York Hilton, some 300 newsmen. Asked what would make him accept a draft: "I suppose it would have to be the vote of the majority of the delegates."{6} The *New York Times* had reported the day before he would run.{14} A "considerable majority" of the party appears to want Nixon and to fear a divisive contest; he asks, "How should a responsible Republican act in a period of such crisis?" Agnew, giving his own conference, had two sets brought in and is humiliated before the press.{15} Before Kennedy''s entry he had planned to announce that day.{8} Buchanan and Chapin, asked by Nixon to monitor the announcement, report that Rockefeller is not running.{9} Rockefeller has filed an affidavit to take his name off Oregon''s ballot;{12} of the times: "We live in an age when the word of a political leader seems to invite instant and general suspicion."{13} He says he has taken his name off the Oregon ballot, swearing by affidavit: "I am not, and will not be, a candidate for the presidency."{11}'
+    cut_from:
+      '12': '10'
+      '13': '10'
+      '14': '7'
+      '15': '7'
     n: '[*New York Times*, Mar. 22, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/22/issue.html). FRUS 1964–68, VI, doc. [149](https://history.state.gov/historicaldocuments/frus1964-68v06/d149). [[w.nixon-rn]], 299–300 (his words; Agnew); [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Rockefeller not a candidate, Mar. 21). [[w.chester-american-melodrama]], 222–23 (the telecast; Hinman''s calls to Morton, LeVander and Agnew never made; Agnew watching with the press in Annapolis); [[w.kabaservice-rule-and-ruin]], 236 (the news conference, Mar. 21, the day before Oregon''s deadline; "campaign directly or indirectly"; Agnew watching in Annapolis); [[w.white-making-of-the-president-1969]], 231 (the West Ballroom of the New York Hilton, some 300 newsmen; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the Presidency of the United States"; a draft by "the vote of the majority of the delegates"; Agnew, a television set wheeled into his office); [[w.smith-on-his-own-terms]], 517 (the ballroom of the New York Hilton; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the presidency of the United States"; hours before Oregon''s filing deadline; Agnew watching with reporters in his office at Annapolis, not called beforehand; McCall "shocked and dismayed"); [[w.witcover-85-days]], 109 (Rockefeller, to a nationwide television audience: he will not enter any primaries or become an active candidate); [[w.witcover-resurrection-of-richard-nixon]], 264–66; [[w.buchanan-greatest-comeback]], plates after 120, 223–24 (his words; Agnew; the statement as Buchanan and Chapin heard it); [[w.witcover-white-knight]], 3–7; [[w.ambrose-nixon]], vol. 2, 145–46. To check: [[w.persico-imperial-rockefeller]]. Names: Rockefeller, Agnew, Nixon, Buchanan, Chapin. Check: whether he said he would answer a draft; the words Nixon quotes (299) say only that he will do nothing to encourage one. The range is the afternoon: the announcement "that afternoon" (Chester, 222).'
     src:
       c: 3fce328b
@@ -6601,12 +6618,12 @@ entries:
         - 'w.smith-on-his-own-terms 517: 2, 3, 5'
         - 'w.witcover-85-days 109: ?'
         - 'w.white-making-of-the-president-1969 231: 1, 2, 6'
-        - 'w.witcover-resurrection-of-richard-nixon 264–66: 2, 7, 8'
-        - 'w.buchanan-greatest-comeback plates after 120, 223–24: 9, 10'
-        - 'w.witcover-white-knight 3–7: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
-        - 'w.ambrose-nixon vol. 2, 145–46: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
-        - 'via w.ambrose-nixon II, 146 n.28: C, N, P'
-        - 'via w.ambrose-nixon II, 146 n.30: H'
+        - 'w.witcover-resurrection-of-richard-nixon 264–66: 2, 14, 15, 8'
+        - 'w.buchanan-greatest-comeback plates after 120, 223–24: 9, 12, 13'
+        - 'w.witcover-white-knight 3–7: 1, 2, 3, 4, 5, 6, 14, 15, 8, 9, 12, 13'
+        - 'w.ambrose-nixon vol. 2, 145–46: 1, 2, 3, 4, 5, 6, 14, 15, 8, 9, 12, 13, 11'
+        - 'via w.ambrose-nixon II, 146 n.28: 3, 12, 11'
+        - 'via w.ambrose-nixon II, 146 n.30: 14'
     gloss:
       title: Commentary
       text:
@@ -6891,7 +6908,7 @@ entries:
       rows:
         - 'w.witcover-white-knight 5, 7, 10: 1'
         - 'w.ambrose-nixon vol. 2, 145, 146: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 146 n.30: H'
+        - 'via w.ambrose-nixon II, 146 n.30: 3'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:mccall-tom, name:alice-fringer, state:md, a:place:oregon]
     time_range:
       - 1968-03-21T17:00Z
@@ -10383,7 +10400,7 @@ entries:
       rows:
         - 'w.witcover-white-knight 201–02: 1'
         - 'w.ambrose-nixon vol. 2, 146: 1, 2'
-        - 'via w.ambrose-nixon II, 146 n.30: C'
+        - 'via w.ambrose-nixon II, 146 n.30: 2'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:nixon-richard-m, a:place:new-york-city]
   - id: cal.1968-03-30.vietnam-205000
     when: Mar. 30
@@ -12982,14 +12999,17 @@ entries:
     when: Mar.–Apr.
     date: 1968-03
     thread: elections-1968-nixon
-    c: Nixon, through the New Hampshire and Wisconsin primaries, warns that "some of our courts have gone too far in weakening the peace forces as against the criminal forces, and we must restore the balance."{1} The staff find Kennedy's entry frightening to the old hands of 1960; Buchanan thinks him the easiest Democrat to beat.{2}
+    c: Nixon, through the New Hampshire and Wisconsin primaries, warns that "some of our courts have gone too far in weakening the peace forces as against the criminal forces, and we must restore the balance."{1} The staff find Kennedy's entry frightening to the old hands of 1960;{3} Buchanan thinks him the easiest Democrat to beat.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.witcover-white-knight]], 27; [[w.ambrose-nixon]], vol. 2, 145, 154. Names: Nixon.'
     src:
       c: 53be093a
       rows:
         - 'w.witcover-white-knight 27: 1'
-        - 'w.ambrose-nixon vol. 2, 145, 154: 1, 2'
-        - 'via w.ambrose-nixon II, 146 n.28: C'
+        - 'w.ambrose-nixon vol. 2, 145, 154: 1, 3, 4'
+        - 'via w.ambrose-nixon II, 146 n.28: 4'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:place:wisconsin]
   - id: cal.1968-03.maryland-3
     when: Mar., after the Kerner report
