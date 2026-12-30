@@ -9014,25 +9014,66 @@ entries:
     when: Oct. 20, 22
     date: '1962-10-20'
     thread: china-liu
-    also: [china-industry]
-    c: 'Liu Shaoqi presides at the Politburo briefings and hears Bo Yibo on industrial-communications matters and the 1963 plan.{2} Peng Zhen attends, afternoons of Oct. 20 and 22.{4} Heavy industry is to serve agriculture and light industry, not light industry heavy industry, and not agriculture heavy industry. On more kinds of products: the key steels, machines and chemicals the Soviet Union does not give us we must get as we can from the capitalist side, at a price, for we too must spend time and money; the departments of foreign trade are to look to capitalist outlets. On quality: if prices rise with quality, and fall with lower quality, check it; every product from the factory should carry a form guaranteeing its grade and standard, and the unqualified be returned, cut in price or fined; no cheating the using departments and the consumers: socialism''s advantage is to be honest. Capitalism values credit; Soviet goods, consumer goods most, are poor. The investment arrangements are too weak to hold production at its present level: after so bitter a suffering and so great a price we know our ignorance, and need first simple reproduction, then enlargement; building new plants is worse than enlarging old, enlarging old worse than keeping simple reproduction.{3} Zhu De attends.{5}'
+    c: 'Liu Shaoqi presides at the Politburo briefings and hears Bo Yibo on industrial-communications matters and the 1963 plan.{2} Peng Zhen attends, afternoons of Oct. 20 and 22.{4} Liu: heavy industry is to serve agriculture and light industry, not light industry heavy industry, and not agriculture heavy industry.{6} Zhu De attends.{5} On goods from the capitalist countries, on quality and on investment, below.{10}'
     cut_from:
       '2': '1'
       '3': '1'
+      '6': '3'
+      '7': '3'
+      '8': '3'
+      '9': '3'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 563 (Oct. 20, 22, 1962); [[w.yang-shangkun-riji]], II, 218 (Oct. 20, 1962; 3:30 to 6:30 p.m., the "industry and communications sector" 工交口, Oct. 20; Bo Yibo again Oct. 22, 3:30 to 6; Liu Shaoqi not named); [[w.peng-zhen-nianpu-1902]], IV, 221 (Oct. 20, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing the industry and communications sector; Oct. 22, afternoon, again, Bo Yibo on its 1963 plan); [[w.zhu-de-nianpu-xinbian]], III, 1852 (Oct. 20 and 22, 1962; Zhu De 朱德 at the Politburo''s briefings, which hear Bo Yibo 薄一波, Vice-Premier, on the industry and communications sector''s 1963 plan); [[w.peng-zhen-nianpu-1902]], IV, 221; [[w.zhu-de-nianpu-xinbian]], III, 1852. Made public: 1996. Names: Liu Shaoqi, Bo Yibo, Peng Zhen, Zhu De.'
     src:
-      c: 82fe9440
+      c: b9ee7c8f
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 563: ?'
         - 'w.yang-shangkun-riji II, 218: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 221: 4'
         - 'w.zhu-de-nianpu-xinbian III, 1852: 5'
-    tags: [polity:prc, name:liu-shaoqi, name:bo-yibo, vis:only:prc, name:peng-zhen, name:zhu-de, a:polity:ussr]
+    tags: [polity:prc, name:liu-shaoqi, name:bo-yibo, vis:only:prc, name:peng-zhen, name:zhu-de]
     time_range:
       - 1962-10-20T04:00Z
       - 1962-10-20T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-10-20.china-industry
+    when: Oct. 20, 22
+    date: '1962-10-20'
+    thread: china-industry
+    also: [china-foreign]
+    part_of: cal.1962-10-20.china-leadership
+    c: 'Liu Shaoqi, at the Politburo briefings: on more kinds of products: the key steels, machines and chemicals the Soviet Union does not give us we must get as we can from the capitalist side, at a price, for we too must spend time and money; the departments of foreign trade are to look to capitalist outlets.{7}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 563 (Oct. 20, 22, 1962). Made public: 1996. See [[cal.1962-10-20.china-leadership]]. Names: Liu Shaoqi.'
+    src:
+      c: 7749a42f
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 563: ?'
+    tags: [name:liu-shaoqi, polity:prc, vis:only:prc, a:polity:ussr]
+  - id: cal.1962-10-20.china-industry-2
+    when: Oct. 20, 22
+    date: '1962-10-20'
+    thread: china-industry
+    part_of: cal.1962-10-20.china-leadership
+    c: 'Liu Shaoqi, at the Politburo briefings: on quality: if prices rise with quality, and fall with lower quality, check it; every product from the factory should carry a form guaranteeing its grade and standard, and the unqualified be returned, cut in price or fined; no cheating the using departments and the consumers: socialism''s advantage is to be honest. Capitalism values credit; Soviet goods, consumer goods most, are poor.{8}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 563 (Oct. 20, 22, 1962). Made public: 1996. See [[cal.1962-10-20.china-leadership]]. Names: Liu Shaoqi.'
+    src:
+      c: 75efcf60
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 563: ?'
+    tags: [name:liu-shaoqi, polity:prc, vis:only:prc, a:polity:ussr]
+  - id: cal.1962-10-20.china-economy
+    when: Oct. 20, 22
+    date: '1962-10-20'
+    thread: china-economy
+    also: [china-industry]
+    part_of: cal.1962-10-20.china-leadership
+    c: 'Liu Shaoqi, at the Politburo briefings: the investment arrangements are too weak to hold production at its present level: after so bitter a suffering and so great a price we know our ignorance, and need first simple reproduction, then enlargement; building new plants is worse than enlarging old, enlarging old worse than keeping simple reproduction.{9}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 563 (Oct. 20, 22, 1962). Made public: 1996. See [[cal.1962-10-20.china-leadership]]. Names: Liu Shaoqi.'
+    src:
+      c: 5868483c
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 563: ?'
+    tags: [name:liu-shaoqi, polity:prc, vis:only:prc]
   - id: cal.1962-10-20.china-3
     when: Oct. 20
     date: '1962-10-20'
@@ -14601,14 +14642,15 @@ entries:
     when: Oct. 26
     date: '1962-10-26'
     thread: china-liu
-    also: [china-propaganda, china-health]
-    c: 'Liu Shaoqi presides at the Politburo briefing and hears Zhang Jichun, director of the State Council''s Office of Culture and Education, on the 1962 adjustment and execution in culture and education and the 1963 arrangements.{2} Peng Zhen attends.{4} The song-and-dance troupes are to be cut greatly, and are cut too little; they are not good to run, and what is to become of the children dancing and singing half-trained? For dancing there are dancing schools, for singing music schools; the troupes are to be cut. Village health: the rural health work needs a presentable hospital in each county, the hard cases to be treated there, and a part of the funds for village relief may go to medical care.{3} Zhu De attends.{5}'
+    c: Liu Shaoqi presides at the Politburo briefing and hears Zhang Jichun, director of the State Council's Office of Culture and Education, on the 1962 adjustment and execution in culture and education and the 1963 arrangements.{2} Peng Zhen attends.{4} Zhu De attends.{5} Liu on the song-and-dance troupes and on village health, below.{8}
     cut_from:
       '2': '1'
       '3': '1'
+      '6': '3'
+      '7': '3'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 564 (Oct. 26, 1962); [[w.yang-shangkun-riji]], II, 219 (Oct. 26, 1962; 3:30 to 6 p.m., the "culture and education sector" 文教口; Liu Shaoqi and Zhang Jichun not named); [[w.peng-zhen-nianpu-1902]], IV, 223 (Oct. 26, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing Zhang Jichun (the page''s note: director of the State Council''s Office of Culture and Education) on culture and education in 1962 and the plans and targets of 1963); [[w.zhu-de-nianpu-xinbian]], III, 1853 (Oct. 26, 1962; Zhu De 朱德 at the Politburo''s briefing, which hears Zhang Jichun 张际春, director of the State Council''s Office of Culture and Education 国务院文教办公室, on the sector''s readjustment in 1962 and its plans and targets for 1963); [[w.peng-zhen-nianpu-1902]], IV, 223; [[w.zhu-de-nianpu-xinbian]], III, 1853. Made public: 1996. Names: Liu Shaoqi, Zhang Jichun, Peng Zhen, Zhu De.'
     src:
-      c: 0f727d9c
+      c: affc4c1e
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 564: ?'
         - 'w.yang-shangkun-riji II, 219: ?'
@@ -14620,6 +14662,31 @@ entries:
       - 1962-10-26T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-10-26.china-propaganda
+    when: Oct. 26
+    date: '1962-10-26'
+    thread: china-propaganda
+    also: [china-opera]
+    part_of: cal.1962-10-26.china-leadership
+    c: 'Liu Shaoqi, at the Politburo briefing: the song-and-dance troupes are to be cut greatly, and are cut too little; they are not good to run, and what is to become of the children dancing and singing half-trained? For dancing there are dancing schools, for singing music schools; the troupes are to be cut.{6}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 564 (Oct. 26, 1962). Made public: 1996. See [[cal.1962-10-26.china-leadership]]. Names: Liu Shaoqi.'
+    src:
+      c: f21a225e
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 564: ?'
+    tags: [name:liu-shaoqi, polity:prc, vis:only:prc]
+  - id: cal.1962-10-26.china-health
+    when: Oct. 26
+    date: '1962-10-26'
+    thread: china-health
+    part_of: cal.1962-10-26.china-leadership
+    c: 'Liu Shaoqi, at the Politburo briefing: on village health: the rural health work needs a presentable hospital in each county, the hard cases to be treated there, and a part of the funds for village relief may go to medical care.{7}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 564 (Oct. 26, 1962). Made public: 1996. See [[cal.1962-10-26.china-leadership]]. Names: Liu Shaoqi.'
+    src:
+      c: 8243d3c0
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 564: ?'
+    tags: [name:liu-shaoqi, polity:prc, vis:only:prc]
   - id: cal.1962-10-26.china-3
     when: Oct. 26
     date: '1962-10-26'
@@ -15109,34 +15176,50 @@ entries:
     date: '1962-10-27'
     place: washington
     thread: missile-crisis-excomm
-    c: 'Evening, the ExComm, the President and his brother out of the room.{1} Johnson against the Turkish trade: "We''re backing down";{2} the Russians "shot down one plane, and they gave up Turkey"; the U-2''s loss, not the letters, to be answered. Kennedy back about 7:20;{3} Johnson left out of the smaller meeting in the Oval Office after.{4} The record of action: the night reconnaissance with flares held up, then called off. The President''s message to U Thant: is the Soviet Union willing "immediately to cease work on these bases in Cuba and render the weapons inoperable under UN verification so that various solutions can be discussed"? The U-2 over the Soviet Union not to be mentioned unless Moscow does;{5} tomorrow''s day mission without escort, but fighters to attack MIGs that attack it.{6}'
-    n: '[Executive Committee Meeting, 4:00 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10), Tape 41 (Miller Center); [continued](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11), Tape 41A (Miller Center); [FRUS 1961–63, XI, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v11/d94); [FRUS 1961–63, X–XII, microfiche supp., doc. 437](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d437) (record of action, meeting no. 8). [[w.caro-passage-of-power]], 216–21; [[w.schlesinger-robert-kennedy-and-his]], 525 (Johnson, by Robert Kennedy''s memorandum of Nov. 15); [[w.sorensen-kennedy]], 713–14 (the flare-drop flight called off; the letter to U Thant; the Alaska U-2 ignored); [[w.dallek-flawed-giant]], 19 (Johnson silent but this once, the President not present; "the afternoon"). To check: Robert Kennedy, memorandum dictated Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 525, the footnote); LBJ interview, Aug. 12, 1969, with William J. Jorden; [[w.kennedy-tapes]] (cited by [[w.dallek-flawed-giant]], 19 n.32). See [[cal.1962-10-16.missile-crisis]]. Names: Johnson, Robert Kennedy, Bundy, Dillon, Thompson, Kennedy, U Thant.'
+    c: 'Evening, the ExComm, the President and his brother out of the room.{1} Johnson against the Turkish trade: "We''re backing down";{2} the Russians "shot down one plane, and they gave up Turkey"; the U-2''s loss, not the letters, to be answered. Kennedy back about 7:20;{3} Johnson left out of the smaller meeting in the Oval Office after.{4} The record of action, below.{7}'
+    n: '[Executive Committee Meeting, 4:00 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10), Tape 41 (Miller Center); [continued](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11), Tape 41A (Miller Center); [FRUS 1961–63, XI, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v11/d94). [[w.caro-passage-of-power]], 216–21; [[w.schlesinger-robert-kennedy-and-his]], 525 (Johnson, by Robert Kennedy''s memorandum of Nov. 15); [[w.dallek-flawed-giant]], 19 (Johnson silent but this once, the President not present; "the afternoon"). To check: Robert Kennedy, memorandum dictated Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 525, the footnote); LBJ interview, Aug. 12, 1969, with William J. Jorden; [[w.kennedy-tapes]] (cited by [[w.dallek-flawed-giant]], 19 n.32). See [[cal.1962-10-16.missile-crisis]]. Names: Johnson, Robert Kennedy, Bundy, Dillon, Thompson, Kennedy.'
     src:
-      c: 00e98c5a
+      c: 90c272b7
       rows:
-        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10: 1, 2, 3, 4, 5, 6'
-        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11: 1, 2, 3, 4, 5, 6'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d94: 1, 2, 3, 4, 5, 6'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d437: 5, 6'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10: 1, 2, 3, 4'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11: 1, 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d94: 1, 2, 3, 4'
         - 'w.caro-passage-of-power 218–20: 1, 3'
         - 'w.caro-passage-of-power 221: 2, 4'
         - 'via w.caro-passage-of-power 219 n.did-we-get-off: 1, 2, 3'
         - 'w.schlesinger-robert-kennedy-and-his 525: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 525 n.*: 2'
-        - 'w.sorensen-kennedy 713–14: 5'
         - 'w.dallek-flawed-giant 19: 1'
         - 'via w.dallek-flawed-giant 19 n.32c: 1'
-    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:bundy-mcgeorge, name:dillon-c-douglas, name:thompson-llewellyn-e, name:kennedy-john-f, name:u-thant, name:mcnamara-robert-s, name:rusk-dean, name:taylor-maxwell, a:polity:tr, a:polity:ussr, a:polity:cu, a:place:moscow]
+    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:bundy-mcgeorge, name:dillon-c-douglas, name:thompson-llewellyn-e, name:kennedy-john-f, name:mcnamara-robert-s, name:rusk-dean, name:taylor-maxwell, a:polity:tr, a:polity:ussr]
     aliases: [cal.1962-10-27.missile-crisis-10]
+    time_range:
+      - 1962-10-27T21:00Z
+      - 1962-10-28T04:00Z
+    time_zone: America/New_York
+  - id: cal.1962-10-27.missile-crisis-excomm-6
+    when: Oct. 27
+    date: '1962-10-27'
+    place: washington
+    thread: missile-crisis-excomm
+    also: [united-nations]
+    part_of: cal.1962-10-27.missile-crisis-4
+    c: 'At the ExComm on the evening of Oct. 27, by the record of action: the night reconnaissance with flares held up, then called off. The President''s message to U Thant: is the Soviet Union willing "immediately to cease work on these bases in Cuba and render the weapons inoperable under UN verification so that various solutions can be discussed"? The U-2 over the Soviet Union not to be mentioned unless Moscow does;{5} tomorrow''s day mission without escort, but fighters to attack MIGs that attack it.{6}'
+    n: '[Executive Committee Meeting, 4:00 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10), Tape 41 (Miller Center); [continued](https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11), Tape 41A (Miller Center); [FRUS 1961–63, XI, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v11/d94); [FRUS 1961–63, X–XII, microfiche supp., doc. 437](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d437) (record of action, meeting no. 8); [[w.sorensen-kennedy]], 713–14 (the flare-drop flight called off; the letter to U Thant; the Alaska U-2 ignored). See [[cal.1962-10-27.missile-crisis-4]]. Names: U Thant.'
+    src:
+      c: 617b5068
+      rows:
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-10: 5, 6'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/executive-committee-meeting-national-security-council-11: 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d94: 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d437: 5, 6'
+        - 'w.sorensen-kennedy 713–14: 5'
+    tags: [name:u-thant, a:polity:ussr, a:polity:cu, a:place:moscow]
     variants:
       - unit: '6'
         witness: w.sorensen-kennedy
         reads: fighter escorts authorized
         at: 713–14
-    time_range:
-      - 1962-10-27T21:00Z
-      - 1962-10-28T04:00Z
-    time_zone: America/New_York
   - id: cal.1962-10-27.missile-crisis-5
     when: Oct. 27
     date: '1962-10-27'
