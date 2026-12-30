@@ -4468,24 +4468,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 40: all'
         - 'via w.ambrose-nixon II, 40 n.4: 3'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:place:oregon]
-    conflict:
-      - field: src
-        ours:
-          c: a133dce5
-          rows:
-            - 'w.ambrose-nixon vol. 2, 40: all'
-            - 'via w.ambrose-nixon II, 40 n.4: 3'
-        theirs:
-          c: a133dce5
-          rows:
-            - 'w.ambrose-nixon vol. 2, 40: all'
-            - 'via w.ambrose-nixon II, 40 n.4: D, E'
-        base:
-          c: 1b234a0c
-          rows:
-            - 'w.ambrose-nixon vol. 2, 40: all'
-            - 'via w.ambrose-nixon II, 40 n.4: D, E'
-        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-06.amendments-2
     when: By Mar. 6
     date: '1964-03-06'
@@ -7545,33 +7527,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 41: 3, 4, 2'
         - 'via w.ambrose-nixon II, 41 n.6: 3'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:goldwater-barry-m, a:place:new-hampshire, a:place:newark]
-    conflict:
-      - field: src
-        ours:
-          c: 541f739d
-          rows:
-            - 'w.perlstein-before-the-storm 298: 3, 4'
-            - 'via w.perlstein-before-the-storm 298 n.3: 3, 4'
-            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
-            - 'w.ambrose-nixon vol. 2, 41: 3, 4, 2'
-            - 'via w.ambrose-nixon II, 41 n.6: 3'
-        theirs:
-          c: 541f739d
-          rows:
-            - 'w.perlstein-before-the-storm 298: 1'
-            - 'via w.perlstein-before-the-storm 298 n.3: 1'
-            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
-            - 'w.ambrose-nixon vol. 2, 41: 1, 2'
-            - 'via w.ambrose-nixon II, 41 n.6: A'
-        base:
-          c: '84949062'
-          rows:
-            - 'w.perlstein-before-the-storm 298: 1'
-            - 'via w.perlstein-before-the-storm 298 n.3: 1'
-            - 'w.witcover-resurrection-of-richard-nixon 75: 2'
-            - 'w.ambrose-nixon vol. 2, 41: 1, 2'
-            - 'via w.ambrose-nixon II, 41 n.6: A'
-        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-11.succession
     when: Mar. 11
     date: '1964-03-11'
@@ -20185,12 +20140,6 @@ entries:
     thread: vietnam
     also: [elections-1964]
     c: 'Saigon, the American Embassy: Nixon and Lodge confer about two hours.{3} Nixon: besides Vietnam, "everything significant about this political year," nothing about decisions; Lodge: "There really isn''t anything I can say. I''m sorry."{5} Nixon dines with American and Vietnamese officials;{6} asked whether Vietnam will be an issue: "I hope it doesn''t; it will only become an issue if the policy has weaknesses," inconsistency, improvisation and uncertainty, as in the past.{7} On a twenty-four-day tour of Asia, Nixon accuses Johnson of timidity and recommends more bombing of North Vietnam.{2}'
-    cut_from:
-      '3': '1'
-      '4': '1'
-      '5': '4'
-      '6': '4'
-      '7': '4'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 76–77; [[w.ambrose-nixon]], vol. 2, 43. Witcover puts the trip after the New Hampshire primary; see [[cal.1964-02.republican-party-2]]. [[w.farrell-richard-nixon]], 316. Names: Nixon, Lodge.'
     src:
       c: 699f541a
@@ -20198,36 +20147,15 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 76–77: 3, 5, 6, 7'
         - 'w.ambrose-nixon vol. 2, 43: 3, 5, 6, 7'
         - 'w.farrell-richard-nixon 316: 2'
-        - 'via w.ambrose-nixon II, 44 n.13: 3, 6'
-        - 'via w.ambrose-nixon II, 43 n.11: 7'
+        - 'via w.ambrose-nixon II, 44 n.13: 3, 6, 5, 7'
+        - 'via w.ambrose-nixon II, 43 n.11: 7, 3, 5, 6'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '4'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, a:place:saigon, a:polity:drv]
-    conflict:
-      - field: src
-        ours:
-          c: 699f541a
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 76–77: 3, 5, 6, 7'
-            - 'w.ambrose-nixon vol. 2, 43: 3, 5, 6, 7'
-            - 'w.farrell-richard-nixon 316: 2'
-            - 'via w.ambrose-nixon II, 44 n.13: 3, 6'
-            - 'via w.ambrose-nixon II, 43 n.11: 7'
-        theirs:
-          c: 699f541a
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 76–77: 1'
-            - 'w.ambrose-nixon vol. 2, 43: 1'
-            - 'w.farrell-richard-nixon 316: 2'
-            - 'via w.ambrose-nixon II, 44 n.13: 1'
-            - 'via w.ambrose-nixon II, 43 n.11: 1'
-        base:
-          c: edb82583
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 76–77: 1'
-            - 'w.ambrose-nixon vol. 2, 43: 1'
-            - 'w.farrell-richard-nixon 316: 2'
-            - 'via w.ambrose-nixon II, 44 n.13: A, D'
-            - 'via w.ambrose-nixon II, 43 n.11: E'
-        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03.defense-2
     when: Mar., by the 7th
     date: 1964-03

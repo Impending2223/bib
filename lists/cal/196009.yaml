@@ -2411,14 +2411,8 @@ entries:
     thread: finland
     also: [soviet-union]
     c: Khrushchev visits Finland.
-    n: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). [[w.taubman-khrushchev]], 468 (the dates Sept. 2–4). Names: Khrushchev. Check: the places visited.'
+    n: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). [[w.ddf-1960]], II, no. 58, 185 n.1. [[w.taubman-khrushchev]], 468 (the dates Sept. 2–4). Names: Khrushchev. Check: the places visited.'
     tags: [name:khrushchev-nikita-s, ok:fields-place, a:polity:fi]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). [[w.taubman-khrushchev]], 468 (the dates Sept. 2–4). Names: Khrushchev. Check: the places visited.'
-        theirs: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). [[w.ddf-1960]], II, no. 58, 185 n.1. Names: Khrushchev. Check: the places visited.'
-        base: '[FRUS 1961–63, XVI, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v16/d189) (n.1). Names: Khrushchev. Check: the places visited.'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-02.economy
     when: Sept. 2
     date: '1960-09-02'
@@ -6700,51 +6694,12 @@ entries:
         - 'w.cq-weekly-report Oct. 14, 1960, 1713: date'
         - 'w.black-richard-m-nixon 404: ?'
         - 'via w.ambrose-nixon-1987 565 n.25: 7'
+        - 'via w.black-richard-m-nixon 405 n.30: B, C, Q'
     gloss:
       title: Commentary
       text:
         - 'Nixon, a quarter century later: he and Pat often went to Peale''s church in Manhattan and counted him "one of my closest friends"; Peale "was heartbroken when he realized that the statement he endorsed might have caused such a negative uproar against me," and Nixon was upset at how the press had "savaged" Peale ([[w.gellman-campaign-of-the-century]], 186).'
     tags: [name:peale-norman-vincent, name:nixon-richard-m, a:place:washington, name:kennedy-john-f, name:stevenson-adlai-e, name:dewey-thomas-e]
-    conflict:
-      - field: src
-        ours:
-          c: 52868d97
-          rows:
-            - 'w.nixon-six-crises 327–28: 9, 10, 11, 3, 4'
-            - 'w.white-making-of-the-president 259: 9, 10, 11'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 5'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 9, 10, 11, 6'
-            - 'w.ambrose-nixon-1987 564: 7'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1581: 10, 8'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1713: date'
-            - 'w.black-richard-m-nixon 404: ?'
-            - 'via w.ambrose-nixon-1987 565 n.25: 7'
-        theirs:
-          c: e7813735
-          rows:
-            - 'w.nixon-six-crises 327–28: 9, 10, 11, 3, 4'
-            - 'w.white-making-of-the-president 259: 9, 10, 11'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 5'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 9, 10, 11, 6'
-            - 'w.ambrose-nixon-1987 564: 7'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1581: 10, 8'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1713: date'
-            - 'w.black-richard-m-nixon 404: ?'
-            - 'via w.ambrose-nixon-1987 565 n.25: J, K, L, M'
-            - 'via w.black-richard-m-nixon 405 n.30: B, C, Q'
-        base:
-          c: e7813735
-          rows:
-            - 'w.nixon-six-crises 327–28: 9, 10, 11, 3, 4'
-            - 'w.white-making-of-the-president 259: 9, 10, 11'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/08/issue.html: 5'
-            - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 9, 10, 11, 6'
-            - 'w.ambrose-nixon-1987 564: 7'
-            - 'w.cq-weekly-report Sept. 16, 1960, 1581: 10, 8'
-            - 'w.cq-weekly-report Oct. 14, 1960, 1713: date'
-            - 'w.black-richard-m-nixon 404: ?'
-            - 'via w.ambrose-nixon-1987 565 n.25: J, K, L, M'
-        from: git merge lists/cal/196009.yaml
     time_range:
       - 1960-09-07T13:00Z
       - 1960-09-07T21:00Z
@@ -27621,7 +27576,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (Cleveland''s memorandum recalling the proposal and its enlargement of Oct. 3). [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note: Khrushchev''s speech of Sept. 23, A/PV.869). FRUS 1958–60, II, doc. [183](https://history.state.gov/historicaldocuments/frus1958-60v02/d183). [[w.fursenko-khrushchevs-cold-war]], 318 (the troika; "one-sided"); [[w.aapd-1961]], no. 2, 14 n.3. The hour: "the morning" (the editorial note, doc. [185](https://history.state.gov/historicaldocuments/frus1958-60v02/d185): Wadsworth answered "the speech which Chairman Khrushchev had made before the General Assembly that morning"). Split under R17: Wadsworth''s answer that afternoon is [[cal.1960-09-23.soviet-union-un]]. [[w.aapd-1961]], no. 83, 393 n.5. [[w.akten-zur-auswartigen-politik]], no. 23, 147 n.4. [[w.cq-weekly-report]], Sept. 30, 1960, 1634. [[w.prezidium-tsk-kpss-1954]], I, 1077 nn.1, 3 (the editors); [[w.taubman-khrushchev]], 477 (the troika). The order: after [[cal.1960-09-23.congo-4]], FRUS 1958–60, II, doc. 190 n.2: Nkrumah''s address "immediately preceded Khrushchev''s". See [[cal.1960-09-19.soviet-union]]. Names: Khrushchev, Hammarskjöld, Eisenhower.'
+    n: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (Cleveland''s memorandum recalling the proposal and its enlargement of Oct. 3). [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note: Khrushchev''s speech of Sept. 23, A/PV.869). FRUS 1958–60, II, doc. [183](https://history.state.gov/historicaldocuments/frus1958-60v02/d183). [[w.fursenko-khrushchevs-cold-war]], 318 (the troika; "one-sided"); [[w.aapd-1961]], no. 2, 14 n.3. The hour: "the morning" (the editorial note, doc. [185](https://history.state.gov/historicaldocuments/frus1958-60v02/d185): Wadsworth answered "the speech which Chairman Khrushchev had made before the General Assembly that morning"). Split under R17: Wadsworth''s answer that afternoon is [[cal.1960-09-23.soviet-union-un]]. [[w.aapd-1961]], no. 83, 393 n.5. [[w.akten-zur-auswartigen-politik]], no. 23, 147 n.4. [[w.cq-weekly-report]], Sept. 30, 1960, 1634. [[w.prezidium-tsk-kpss-1954]], I, 1077 nn.1, 3 (the editors); [[w.ddf-1960]], II, no. 139, 390 n.2; [[w.ddf-1960]], II, no. 144, 404 n.1 (the meeting and its record); [[w.ddf-1960]], II, no. 155, 439 (the two attacks on Hammarskjöld); [[w.taubman-khrushchev]], 477 (the troika). The order: after [[cal.1960-09-23.congo-4]], FRUS 1958–60, II, doc. 190 n.2: Nkrumah''s address "immediately preceded Khrushchev''s". See [[cal.1960-09-19.soviet-union]]. Names: Khrushchev, Hammarskjöld, Eisenhower.'
     src:
       c: cf7a6f04
       rows:
@@ -27633,53 +27588,14 @@ entries:
         - 'w.cq-weekly-report Sept. 30, 1960, 1634: 3, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1077 nn.1, 3: 3, 4, 6'
         - 'w.taubman-khrushchev 477: ?'
+        - 'w.ddf-1960 II, no. 139, 390 n.2: 3, 4, 2, 5, 6'
+        - 'w.ddf-1960 II, no. 144, 404 n.1: ?'
+        - 'w.ddf-1960 II, no. 155, 439: ?'
     gloss:
       title: Commentary
       text:
         - 'Georgy Kornienko (later) recalled that the troika was Khrushchev''s own idea, a nonstarter the West would never accept, as many in the Foreign Ministry saw it at the time. Khrushchev himself recalled naysayers who said that three heads would paralyze the organization. Taubman (2003): it undercut the forum Khrushchev had chosen and ran against Soviet opposition to revising the Charter ([[w.taubman-khrushchev]], 477).'
     tags: [name:khrushchev-nikita-s, name:hammarskjold-dag, name:eisenhower-dwight-d, a:place:west-berlin, a:polity:us, a:polity:zr, a:polity:ch, a:polity:at, a:polity:ussr]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (Cleveland''s memorandum recalling the proposal and its enlargement of Oct. 3). [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note: Khrushchev''s speech of Sept. 23, A/PV.869). FRUS 1958–60, II, doc. [183](https://history.state.gov/historicaldocuments/frus1958-60v02/d183). [[w.fursenko-khrushchevs-cold-war]], 318 (the troika; "one-sided"); [[w.aapd-1961]], no. 2, 14 n.3. The hour: "the morning" (the editorial note, doc. [185](https://history.state.gov/historicaldocuments/frus1958-60v02/d185): Wadsworth answered "the speech which Chairman Khrushchev had made before the General Assembly that morning"). Split under R17: Wadsworth''s answer that afternoon is [[cal.1960-09-23.soviet-union-un]]. [[w.aapd-1961]], no. 83, 393 n.5. [[w.akten-zur-auswartigen-politik]], no. 23, 147 n.4. [[w.cq-weekly-report]], Sept. 30, 1960, 1634. [[w.prezidium-tsk-kpss-1954]], I, 1077 nn.1, 3 (the editors); [[w.taubman-khrushchev]], 477 (the troika). The order: after [[cal.1960-09-23.congo-4]], FRUS 1958–60, II, doc. 190 n.2: Nkrumah''s address "immediately preceded Khrushchev''s". See [[cal.1960-09-19.soviet-union]]. Names: Khrushchev, Hammarskjöld, Eisenhower.'
-        theirs: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (Cleveland''s memorandum recalling the proposal and its enlargement of Oct. 3). [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note: Khrushchev''s speech of Sept. 23, A/PV.869). FRUS 1958–60, II, doc. [183](https://history.state.gov/historicaldocuments/frus1958-60v02/d183). [[w.fursenko-khrushchevs-cold-war]], 318 (the troika; "one-sided"); [[w.aapd-1961]], no. 2, 14 n.3. The hour: "the morning" (the editorial note, doc. [185](https://history.state.gov/historicaldocuments/frus1958-60v02/d185): Wadsworth answered "the speech which Chairman Khrushchev had made before the General Assembly that morning"). Split under R17: Wadsworth''s answer that afternoon is [[cal.1960-09-23.soviet-union-un]]. [[w.aapd-1961]], no. 83, 393 n.5. [[w.akten-zur-auswartigen-politik]], no. 23, 147 n.4. [[w.cq-weekly-report]], Sept. 30, 1960, 1634. [[w.prezidium-tsk-kpss-1954]], I, 1077 nn.1, 3 (the editors); [[w.ddf-1960]], II, no. 139, 390 n.2. [[w.ddf-1960]], II, no. 144, 404 n.1 (the meeting and its record). [[w.ddf-1960]], II, no. 155, 439 (the two attacks on Hammarskjöld). The order: after [[cal.1960-09-23.congo-4]], FRUS 1958–60, II, doc. 190 n.2: Nkrumah''s address "immediately preceded Khrushchev''s". See [[cal.1960-09-19.soviet-union]]. Names: Khrushchev, Hammarskjöld, Eisenhower.'
-        base: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (Cleveland''s memorandum recalling the proposal and its enlargement of Oct. 3). [FRUS 1958–60, X, pt. 1, doc. 166](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166) (editorial note: Khrushchev''s speech of Sept. 23, A/PV.869). FRUS 1958–60, II, doc. [183](https://history.state.gov/historicaldocuments/frus1958-60v02/d183). [[w.fursenko-khrushchevs-cold-war]], 318 (the troika; "one-sided"); [[w.aapd-1961]], no. 2, 14 n.3. The hour: "the morning" (the editorial note, doc. [185](https://history.state.gov/historicaldocuments/frus1958-60v02/d185): Wadsworth answered "the speech which Chairman Khrushchev had made before the General Assembly that morning"). Split under R17: Wadsworth''s answer that afternoon is [[cal.1960-09-23.soviet-union-un]]. [[w.aapd-1961]], no. 83, 393 n.5. [[w.akten-zur-auswartigen-politik]], no. 23, 147 n.4. [[w.cq-weekly-report]], Sept. 30, 1960, 1634. [[w.prezidium-tsk-kpss-1954]], I, 1077 nn.1, 3 (the editors). The order: after [[cal.1960-09-23.congo-4]], FRUS 1958–60, II, doc. 190 n.2: Nkrumah''s address "immediately preceded Khrushchev''s". See [[cal.1960-09-19.soviet-union]]. Names: Khrushchev, Hammarskjöld, Eisenhower.'
-        from: git merge lists/cal/196009.yaml
-      - field: src
-        ours:
-          c: cf7a6f04
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d183: 3, 4'
-            - 'w.fursenko-khrushchevs-cold-war 318: 3, 4'
-            - 'w.aapd-1961 no. 2, 14 n.3: 2'
-            - 'w.aapd-1961 no. 83, 393 n.5: 2, 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 23, 147 n.4: 2, 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 3, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 nn.1, 3: 3, 4, 6'
-            - 'w.taubman-khrushchev 477: ?'
-        theirs:
-          c: cf7a6f04
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d183: 3, 4'
-            - 'w.fursenko-khrushchevs-cold-war 318: 3, 4'
-            - 'w.aapd-1961 no. 2, 14 n.3: 2'
-            - 'w.aapd-1961 no. 83, 393 n.5: 2, 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 23, 147 n.4: 2, 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 3, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 nn.1, 3: 3, 4, 6'
-            - 'w.ddf-1960 II, no. 139, 390 n.2: 3, 4, 2, 5, 6'
-            - 'w.ddf-1960 II, no. 144, 404 n.1: ?'
-            - 'w.ddf-1960 II, no. 155, 439: ?'
-        base:
-          c: cf7a6f04
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d183: 3, 4'
-            - 'w.fursenko-khrushchevs-cold-war 318: 3, 4'
-            - 'w.aapd-1961 no. 2, 14 n.3: 2'
-            - 'w.aapd-1961 no. 83, 393 n.5: 2, 3, 4'
-            - 'w.akten-zur-auswartigen-politik no. 23, 147 n.4: 2, 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 3, 5'
-            - 'w.prezidium-tsk-kpss-1954 I, 1077 nn.1, 3: 3, 4, 6'
-        from: git merge lists/cal/196009.yaml
     time_band: morning
     time_range:
       - 1960-09-23T10:00Z
@@ -30913,40 +30829,8 @@ entries:
         - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
         - 'w.gellman-campaign-of-the-century 206: 6'
         - 'via w.gellman-campaign-of-the-century 206 n.59: 6'
+        - 'w.taubman-khrushchev 475: 1, 2, 3, 4, 5, 6'
     tags: [name:hammarskjold-dag, name:khrushchev-nikita-s, name:castro-fidel, name:burke-arleigh-a, name:eisenhower-dwight-d, a:polity:cu, a:polity:us, a:place:guantanamo, a:polity:zr]
-    conflict:
-      - field: src
-        ours:
-          c: 19a52aa1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59: 6'
-        theirs:
-          c: 19a52aa1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59: I'
-            - 'w.taubman-khrushchev 475: 1, 2, 3, 4, 5, 6'
-        base:
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59: I'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-26.congo-lumumba
     when: Sept. 26
     date: '1960-09-26'
@@ -32574,6 +32458,7 @@ entries:
         - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
         - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
         - 'via w.gellman-campaign-of-the-century 199 n.24: 7, 10, 13'
+        - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
     gloss:
       title: Commentary
       text:
@@ -32581,30 +32466,6 @@ entries:
         - 'White: Kennedy "calm and nerveless," Nixon "tense, almost frightened" and haggard to the point of sickness (as quoted in [[w.ambrose-nixon-1987]], 571).'
         - White, watching a speech in San Francisco, found Nixon in person "attractively slim" with a smiling face, and on a television monitor glowering darkly, the deep eye wells and heavy brows casting shadow (as quoted in [[w.ambrose-nixon-1987]], 571–72).
     tags: [name:kennedy-john-f, a:place:west-virginia, a:place:new-york-city, a:polity:ussr, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 199 n.24: 7, 10, 13'
-        theirs:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 5'
-            - 'via w.gellman-campaign-of-the-century 199 n.24: L, N, O, P, R, S'
-            - 'w.beschloss-crisis-years 31: 3, 4, 2, 5, 6'
-        base:
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 5'
-            - 'via w.gellman-campaign-of-the-century 199 n.24: L, N, O, P, R, S'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-26.elections-1960-debates-10
     when: Sept. 26
     date: '1960-09-26'
@@ -37296,7 +37157,7 @@ entries:
     c: 'Miami, the week of Sept. 24, by the Inspector General''s report: the Support Chief, Maheu and Rosselli work out the operation, Rosselli as "John Rawlston" among the Cubans.{1} Rosselli brings in "Sam Gold," Giancana, and "Joe," Trafficante.{2} A meeting with exiles on the Venetian Causeway, Varona among them; Orta, in Castro''s office, proposed for the poison.{3} Giancana asks for poison to slip into Castro''s food or drink, something "nice and clean, without getting into any kind of out-and-out ambushing."{4}'
     n: '[S. Rep. No. 94-465, 76–77 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=87). Made public: the Church Committee''s interim report, Nov. 20, 1975. [[w.jones-bay-of-pigs]], 24–26 (the meetings in Miami; the Venetian Causeway); [[w.schlesinger-robert-kennedy-and-his]], 483 (Rosselli brings in Giancana, whose connection is Trafficante; in the fall of 1960 the CIA installs Giancana and Rosselli in a Miami Beach hotel; not the week, the aliases, the exiles or Orta); [[w.beschloss-crisis-years]], 135. To check: Rosselli, testimony, June 24, 1975, 17, 19–25, and Maheu, testimony, July 29, 1975, 40–42, Church Committee (cited by [[w.jones-bay-of-pigs]], 26 n.42). See [[cal.1960-09.cuba]]. Names: Maheu, Rosselli, Giancana, Varona, Castro. Check: the Committee''s report names no meeting with the exiles in September; Jones dates it late September (25).'
     src:
-      c: 089d0095
+      c: cb47af68
       rows:
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=87: 1, 2'
         - 'w.jones-bay-of-pigs 24–26: 2, 3'
@@ -37304,42 +37165,12 @@ entries:
         - 'via w.jones-bay-of-pigs 26 n.42b: 3'
         - 'via w.jones-bay-of-pigs 26 n.42c: 3'
         - 'w.schlesinger-robert-kennedy-and-his 483: ?'
+        - 'w.beschloss-crisis-years 135: 1, 2, 3, 4'
     gloss:
       title: Commentary
       text:
         - 'Bissell (later): hiring gangsters was the "ultimate cover," there being "very little chance that anything the Syndicate tried to do would be traced back" ([[w.beschloss-crisis-years]], 135).'
     tags: [name:maheu-robert-a, name:rosselli-john, name:giancana-sam, name:varona-manuel-antonio-de, name:castro-fidel, a:place:miami]
-    conflict:
-      - field: src
-        ours:
-          c: 089d0095
-          rows:
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=87: 1, 2'
-            - 'w.jones-bay-of-pigs 24–26: 2, 3'
-            - 'via w.jones-bay-of-pigs 26 n.42a: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42b: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42c: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 483: ?'
-        theirs:
-          c: cb47af68
-          rows:
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=87: 1, 2'
-            - 'w.jones-bay-of-pigs 24–26: 2, 3'
-            - 'via w.jones-bay-of-pigs 26 n.42a: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42b: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42c: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 483: ?'
-            - 'w.beschloss-crisis-years 135: 1, 2, 3, 4'
-        base:
-          c: 1f64a48f
-          rows:
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=87: 1, 2'
-            - 'w.jones-bay-of-pigs 24–26: 2, 3'
-            - 'via w.jones-bay-of-pigs 26 n.42a: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42b: 3'
-            - 'via w.jones-bay-of-pigs 26 n.42c: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 483: ?'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09.cuba-3
     when: Sept., late
     date: 1960-09
@@ -37421,39 +37252,6 @@ entries:
       text:
         - 'Goldwater, afterwards: Nixon "lost, but the conservatives won" ([[w.gellman-campaign-of-the-century]], 145).'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:lodge-henry-cabot, name:kennedy-john-f, name:johnson-lyndon-b]
-    conflict:
-      - field: src
-        ours:
-          c: b9d42f67
-          rows:
-            - 'w.white-suite-3505 24: 1, 2'
-            - 'via w.goldberg-barry-goldwater 146 n.160: 1'
-            - 'w.goldberg-barry-goldwater 146: 1, 3'
-            - 'w.gellman-campaign-of-the-century 145–46: 4'
-            - 'w.gellman-campaign-of-the-century 233: ?'
-            - 'via w.gellman-campaign-of-the-century 146 n.13: 1'
-            - 'via w.gellman-campaign-of-the-century 146 n.12: 4'
-        theirs:
-          c: b9d42f67
-          rows:
-            - 'w.white-suite-3505 24: 1, 2'
-            - 'via w.goldberg-barry-goldwater 146 n.160: 1'
-            - 'w.goldberg-barry-goldwater 146: 1, 3'
-            - 'w.gellman-campaign-of-the-century 145–46: 4'
-            - 'w.gellman-campaign-of-the-century 233: ?'
-            - 'via w.gellman-campaign-of-the-century 146 n.13: A'
-            - 'via w.gellman-campaign-of-the-century 146 n.12: E'
-        base:
-          c: a07275ae
-          rows:
-            - 'w.white-suite-3505 24: 1, 2'
-            - 'via w.goldberg-barry-goldwater 146 n.160: 1'
-            - 'w.goldberg-barry-goldwater 146: 1, 3'
-            - 'w.gellman-campaign-of-the-century 145–46: 4'
-            - 'w.gellman-campaign-of-the-century 233: ?'
-            - 'via w.gellman-campaign-of-the-century 146 n.13: A'
-            - 'via w.gellman-campaign-of-the-century 146 n.12: E'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09.elections-1960-5
     when: Sept.
     date: 1960-09
@@ -40012,7 +39810,6 @@ entries:
         - 'Nixon, twenty-three years after the election: the Kennedys were "smart," "rich" and "ruthless" and did "anything to win"; reporters who liked Tuck called the work "fun and games"; Nixon belittled Tuck''s effect but found it "quite irritating to be heckled and to have your schedule screwed up"; the Kennedys hired Tuck to spy, and "played hardball" ([[w.gellman-campaign-of-the-century]], 205).'
         - 'Tuck called the work "not surreptitious," said nothing done had been hidden and that Tuck "never tried to be malicious"; after Nixon resigned: "We drove the rat out" ([[w.gellman-campaign-of-the-century]], 205).'
     tags: [name:dick-tuck, name:paul-corbin, name:nixon-richard-m, name:kennedy-john-f, a:place:wisconsin, a:place:west-virginia, a:place:new-york-city]
-    aliases: [cal.1960.elections-1960-kennedy-24]
   - id: cal.1960-09.cuba-7
     when: Sept., late
     date: 1960-09

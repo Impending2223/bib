@@ -29554,107 +29554,23 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union, belgium]
-    c: 'Moscow, a few days after Reynaud. Khrushchev with Spaak, Belgium''s Foreign Minister, who in July had told the Poles a free West Berlin with guarantees of access might be agreed: Spaak for a free city, but with NATO''s routes kept. Khrushchev: no deadline for negotiations; the UN might move to West Berlin. Spaak to the NATO Council: he "preferred delayed negotiations to a hasty war." He calls Berlin "not too important." He proposes two simultaneous peace treaties and a new status for West Berlin, and offers a mention of reunification.'
-    cuts:
-      -
-        - 33
-        - '5'
-      -
-        - 229
-        - '6'
-      -
-        - 384
-        - '2'
-      -
-        - 421
-        - '3'
-    cut_from:
-      '5': '1'
-      '6': '1'
+    c: 'Moscow, a few days after Reynaud.{5} Khrushchev with Spaak, Belgium''s Foreign Minister, who in July had told the Poles a free West Berlin with guarantees of access might be agreed: Spaak for a free city, but with NATO''s routes kept.{6} Khrushchev: no deadline for negotiations; the UN might move to West Berlin. Spaak to the NATO Council: he "preferred delayed negotiations to a hasty war."{2} He calls Berlin "not too important."{3} He proposes two simultaneous peace treaties and a new status for West Berlin, and offers a mention of reunification.{7}'
     n: '[FRUS 1961–63, V, doc. 131](https://history.state.gov/historicaldocuments/frus1961-63v05/d131) (as Khrushchev told Spaak "last September"). [[w.fursenko-khrushchevs-cold-war]], 393–94; [[w.prezidium-tsk-kpss-1954]], III, 993 n.8 (Khrushchev receives Spaak Sept. 19; *Pravda*, Sept. 20); [[w.aapd-1961]], no. 362, 1463 nn.6–7 (the day). [[w.aapd-1961]], no. 362, 1464–65. Made public: [[w.fursenko-khrushchevs-cold-war]], 393–94 (2006). To check: [[w.spaak-combats-inacheves]], II, 334–42 (cited by [[w.fursenko-khrushchevs-cold-war]], 393 n.26). See [[cal.1961-09-16.berlin-and-vienna]]. Names: Khrushchev, Spaak.'
     src:
-      c: 409bf440
+      c: bb43dd6f
       rows:
         - 'w.fursenko-khrushchevs-cold-war 393–94: 5, 6, 2'
         - 'via w.fursenko-khrushchevs-cold-war 393 n.26: 5, 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d131: 3'
         - 'w.prezidium-tsk-kpss-1954 III, 993 n.8: 6'
+        - 'w.aapd-1961 no. 362, 1463 nn.6–7: ?'
+        - 'w.aapd-1961 no. 362, 1464–65: 7'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '3': '1'
+      '4': '1'
     tags: [name:khrushchev-nikita-s, name:spaak-paul-henri, a:place:moscow, a:polity:be, a:place:west-berlin, a:place:berlin]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 33
-            - '5'
-          -
-            - 229
-            - '6'
-          -
-            - 384
-            - '2'
-          -
-            - 421
-            - '3'
-        theirs:
-          -
-            - 229
-            - '1'
-          -
-            - 384
-            - '2'
-          -
-            - 421
-            - '3'
-          -
-            - 538
-            - '5'
-        base:
-          -
-            - 229
-            - '1'
-          -
-            - 384
-            - '2'
-          -
-            - 421
-            - '3'
-        from: git merge lists/cal/196109.yaml
-      - field: cut_from
-        ours:
-          '5': '1'
-          '6': '1'
-        theirs:
-          '3': '1'
-          '4': '1'
-        base:
-          '3': '1'
-          '4': '1'
-        from: git merge lists/cal/196109.yaml
-      - field: src
-        ours:
-          c: 409bf440
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 393–94: 5, 6, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 393 n.26: 5, 6'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d131: 3'
-            - 'w.prezidium-tsk-kpss-1954 III, 993 n.8: 6'
-        theirs:
-          c: bb43dd6f
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 393–94: 1, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 393 n.26: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d131: 3'
-            - 'w.prezidium-tsk-kpss-1954 III, 993 n.8: 1'
-            - 'w.aapd-1961 no. 362, 1463 nn.6–7: ?'
-            - 'w.aapd-1961 no. 362, 1464–65: 5'
-        base:
-          c: 409bf440
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 393–94: 1, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 393 n.26: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d131: 3'
-            - 'w.prezidium-tsk-kpss-1954 III, 993 n.8: 1'
-        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-19.berlin-and-vienna-24
     when: Sept. 19
     date: '1961-09-19'
