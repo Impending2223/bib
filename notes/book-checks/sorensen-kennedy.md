@@ -136,6 +136,7 @@ How the list was made: the candidate list above. For each dated event not entere
 | 174 | 1960-10 | Wittenberg College speech on ethics in government | entered Nov. 4: cal.1960-10-17.elections-1960-3 (the day from the daybook's APP row) |
 | 179 | 1960-11-03 | "I am going to last about five more days" | private remarks |
 | 185 | 1960-09 | Kennedy on Nixon's hospital; Scott "Truth Squad"; Nixon's "another Truman" | undated |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1960-09.elections-1960-kennedy-11`, `cal.1960.elections-1960-kennedy-31`; "another Truman" cited in `cal.1960-10-02.elections-1960-kennedy-5`. |
 | 187 | 1960-10 | strategy session one October day at Hyannis Port | entered Nov. 4 (R15): cal.1960-10.elections-1960-10 |
 | 187 | 1960 | SAC briefing, Omaha, late summer (p.612 "late in August") | entered Nov. 4 (R15): cal.1960-08.elections-1960-10 ("late in August", 612) |
 | 189 | 1960-09 | Peale withdraws from the group; form letter | entered Nov. 4 (R15): cal.1960-09.elections-1960-4 |
@@ -532,3 +533,11 @@ The two rows the first reading (Oct. 29) passed over as "already in" without cit
 |---|---|---|---|
 | 292–93 | 1961 | the litany of the first eight months: Feb. 13 the Soviet threat in the Congo, Mar. 9 Laos, Mar. 18 Angola, Mar. 21 the troika at Geneva, Apr. 12 Gagarin, Apr. 19 the Bay of Pigs, May 1 the NLF and Hanoi's paper, May 15 the Korean coup, May 30 Trujillo, June 4 Vienna, July 19 Bizerte, Aug. 13 Berlin, Aug. 25 Quadros, Aug. 30 the Soviet tests, Sept. 18 Hammarskjöld | each cited under its entry by page: `cal.1961-02-13.congo` (292, A), `cal.1961-03-09.laos` (292, B), `cal.1961-04-12.space`, `cal.1961-04-19.cuba-2`, `cal.1961-05-16.japan-and-korea` (A-C; Sorensen dates the coup May 15, Washington's day, the entry's sources May 16 before dawn in Seoul: said in the parenthetical), `cal.1961-05-30.latin-america`, `cal.1961-06-03.berlin-and-vienna` (B), `cal.1961-07-19.africa` (A-C), `cal.1961-08-13.berlin-and-vienna`, `cal.1961-08-25.latin-america`, `cal.1961-08-30.berlin-and-vienna` (B), `cal.1961-09-18.congo` (all 293). Three were in no entry after all: entered as `cal.1961-03-18.africa` (Portugal's troops to Angola; Check: the day, Sorensen naming no source), `cal.1961-03-21.testing` (the Geneva conference resumes; the troika demanded, from FRUS VII–IX supp., docs. 7 and 9, read), and `cal.1961-05-01.vietnam-hanoi` (the NLF and the party's paper: the country by the end of the year; Check: the statements and their day). Dean's cable of Mar. 24 on the troika (doc. 9), a paper of government (R8), entered as `cal.1961-03-24.testing` |
 | 308 | 1961-04-20 | the Thursday walk; talks planned with every Republican leader | the walk entered in b6 (`cal.1961-04-20.cuba-bay-of-pigs-2`); the talks planned cited under Nixon's meeting, `cal.1961-04-20.cuba-bay-of-pigs` (A), and Eisenhower's at Camp David, `cal.1961-04-22.cuba` (A) |
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+No note to the pages cited was found in the copy.
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1960-09.elections-1960-kennedy-11`: distinct from `cal.1960-09.elections-1960`, `cal.1960-09.elections-1960-2` and the other 38 listed.
+- `cal.1960.elections-1960-kennedy-31`: distinct from `cal.1960.testing-3`, `cal.1960.elections-1960-kennedy-12` and the other 4 listed.
