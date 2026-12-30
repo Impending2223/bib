@@ -7511,3 +7511,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-03.turkey-2: the first Hare-İnönü meeting is in FRUS 1961-63, XVI, doc. 374 n.1 (for that document's reader).
 - cal.1962-01-04.berlin-and-vienna-13: Legere's longer memorandum of Jan. 8 (National Defense University, Taylor Papers, Box 38), not read.
 - cal.1962-01-02.soviet-union-u2: Donovan, *Strangers on a Bridge*, 367-372, not held.
+
+## Taubman, Khrushchev (Dec. 29, 2026; notes/book-checks/taubmana-sonnet.md, taubmanb-sonnet.md)
+
+- cal.1960-03.europe-and-the-alliance-federal-republic: the "senility" words are not in FRUS 1958-60, IX, doc. 87, which the cited pages print; look in Burr's paper.
+- Eisenhower "once admitted" that nothing would make him "request authority to declare war more quickly than violation of our air space by Soviet aircraft": undated (Taubman, 443, from Bissell, 123); date it from Bissell.
+- Ch. 21: the draft manuscripts and interviews in the witness file, none read.
+- Ch. 19: the dates of Mikoyan's Lenin Hills walk, Gomułka's "summer" talk and the conditions at the Cuban bases are not on the page (flagged "Check:").

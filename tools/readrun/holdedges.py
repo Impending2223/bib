@@ -8,10 +8,15 @@ for p in glob.glob('sources/witnesses/*.yaml')+[f'inbox/witnesses/{s}.yaml' for 
     d=d if isinstance(d,list) else d.get('witnesses') or d.get('rows') or []
     for r in d:
         if isinstance(r,dict) and r.get('id'): ids.add(r['id'])
-def dump(rows): return ''.join(f"- at: {x['at']}\n"+''.join(f"  {k}: {v}\n" for k,v in x.items() if k!='at') for x in rows)
+def q(v):
+    v=str(v)
+    try: plain=str(yaml.safe_load('k: '+v)['k'])==v
+    except Exception: plain=False
+    return v if plain else "'"+v.replace("'","''")+"'"
+def dump(rows): return ''.join(f"- at: {x['at']}\n"+''.join(f"  {k}: {q(v)}\n" for k,v in x.items() if k!='at') for x in rows)
 ok=lambda x: not str(x['of']).startswith('x.') or x['of'] in ids
 h=H+os.path.basename(f); held=yaml.safe_load(open(h)) if os.path.exists(h) else []; held=held or []
-rows=yaml.safe_load(open(f)) or []; head=''.join(l for l in open(f) if l.startswith('#'))
+f = f if "/" in f else f"sources/witnesses/by-work/{f}.yaml"; rows=yaml.safe_load(open(f)) or []; head=''.join(l for l in open(f) if l.startswith('#'))
 if back: rows+= [x for x in held if ok(x)]; keep=rows; held=[x for x in held if not ok(x)]
 else: keep=[x for x in rows if ok(x)]; held+=[x for x in rows if not ok(x)]
 open(f,'w').write(head+dump(keep)); yaml.safe_load(open(f)); open(h,'w').write(dump(held)); print(len(keep),'in the file;',len(held),'held')
