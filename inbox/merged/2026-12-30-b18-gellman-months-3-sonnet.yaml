@@ -1,0 +1,792 @@
+patch: 2026-12-30-b18-gellman-months-3-sonnet
+by: b18-gellman-months-3 (Sonnet reader), Dec. 30, 2026
+ops:
+- check:
+    id: cal.1960-10.elections-1960-king-8
+    text: 'Check: the day.'
+- add-words:
+    id: cal.1960-10-18.elections-1960-nixon-2
+    after: end
+    words: Lodge goes on predicting for the rest of the campaign that Nixon, elected, will name a Negro to the Cabinet.
+    item: '[[w.gellman-campaign-of-the-century]], 237'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-10
+    base: d6cbe893
+    kind: reword
+    set:
+      when: By Oct. 26
+      date: '1960-10-26'
+      c: 'Nixon: Kennedy called America "second-rate in everything," then dropped his criticism of the Paris summit and Quemoy and Matsu, and "in desperation" made "a phony issue" that Nixon feared debating; facing Khrushchev Kennedy would be "mincemeat."'
+    unset:
+    - at
+- check:
+    id: cal.1960-10.elections-1960-nixon-10
+    text: 'Check: the day.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-11
+    base: 092be8aa
+    set:
+      when: By Oct. 23
+      date: '1960-10-23'
+    unset:
+    - at
+- check:
+    id: cal.1960-10.elections-1960-nixon-11
+    text: 'Check: the day.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-12
+    base: 550d8957
+    set:
+      when: By Oct. 29
+      date: '1960-10-29'
+    unset:
+    - at
+- check:
+    id: cal.1960-10.elections-1960-nixon-12
+    text: 'Check: the day.'
+- check:
+    id: cal.1960-10.elections-1960-nixon-12
+    text: 'Check: the same stump line is told of early October; see [[cal.1960-10.elections-1960-nixon-4]].'
+- add-words:
+    id: cal.1960-10-24.elections-1960-nixon-2
+    after: end
+    words: 'Finch gives Peter Edson, Washington columnist of the Newspaper Enterprise Association, a "full explanation": Donald Nixon''s restaurants, a $205,000 loan of December 1956 from Frank Waters, bankruptcy and default a year later; the Vice President, he says, has no interest in the loan or the businesses.'
+    item: '[[w.gellman-campaign-of-the-century]], 239'
+- names:
+    id: cal.1960-10-24.elections-1960-nixon-2
+    add:
+    - Donald Nixon
+    - Edson
+    - Waters
+    tags:
+    - name:donald-nixon
+    - name:peter-edson
+    - name:frank-waters
+- edit:
+    id: cal.1960-10-24.elections-1960-nixon-2
+    base: f8dae5ef
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Phelan: no link between the loan and any favor to Hughes; "There was no verifiable evidence that Nixon personally intervened at the request of Hughes" ([[w.gellman-campaign-of-the-century]], 240).'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-20
+    base: 4432b568
+    set:
+      when: By Oct. 26
+      date: '1960-10-26'
+      follows:
+      - cal.1960-10-24.elections-1960-nixon-2
+    unset:
+    - at
+- check:
+    id: cal.1960-10.elections-1960-nixon-20
+    text: 'Check: the day; Pearson''s column draft is dated Oct. 25. See [[cal.1960-10.elections-1960-3]].'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-21
+    base: 16faa14c
+    kind: reword
+    set:
+      when: By Oct. 27
+      date: '1960-10-27'
+      follows:
+      - cal.1960-10.elections-1960-nixon-20
+      c: Finch says Pearson's column holds "many false allegations," and any charge that Nixon was involved in the loan is "absolute nonsense"; the Associated Press and United Press International lead their stories with his denial.
+    unset:
+    - at
+- check:
+    id: cal.1960-10.elections-1960-nixon-21
+    text: 'Check: the day. See [[cal.1960-10.elections-1960-nixon-3]].'
+- check:
+    id: cal.1960-11.elections-1960-kennedy-6
+    text: 'Check: the day of the conference.'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-14
+    base: e89ef137
+    set:
+      when: Oct., early
+      at: before 1960-10-01
+- edit:
+    id: cal.1960-11.elections-1960-nixon
+    base: fb3dfe38
+    kind: reword
+    set:
+      when: Nov. 3–7
+      date: '1960-11-03'
+      c: 'Nixon, sure the momentum has shifted to him, campaigns from coast to coast on two "hard hitting" issues, Kennedy''s inexperience and the likelihood of high taxes and prices. His secondary points: he is for the "little man . . . the labor man" and for peace through military strength. Americans, he tells audiences, have done far better under Eisenhower''s peace and prosperity than in the Truman years.'
+    unset:
+    - at
+- cite:
+    id: cal.1960-10-27.elections-1960-nixon-4
+    item: '[[w.gellman-campaign-of-the-century]], 246'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-16
+    base: c4275c66
+    kind: correct
+    set:
+      when: Oct., mid
+      at: before 1960-10-11
+      c: Nixon's staff puts out a rumor that the President might "serve as a roving ambassador of goodwill" after leaving the White House.
+      n: '[[w.gellman-campaign-of-the-century]], 246. Check: the day. [[w.gellman-campaign-of-the-century]], 246, has it so. Names: Nixon, Eisenhower.'
+    settles:
+    - 'Check: the day; Gellman gives ten days before the Los Angeles speech.'
+- check:
+    id: cal.1960-11.press-and-broadcasting-3
+    text: 'Check: the day.'
+- edit:
+    id: cal.1961.press-and-broadcasting-7
+    base: d11f2c65
+    set:
+      when: Jan., early
+      at: before 1961-01-01
+- edit:
+    id: cal.1961-01.press-and-broadcasting-5
+    base: eff1bee4
+    kind: reword
+    set:
+      when: Jan., mid
+      at: before 1961-01-11
+      c: 'Publishers tell Nixon "there was never an unfavorable column or editorial written about Kennedy on which they did not get a strong complaint from someone high in his campaign organization"; Nixon: some reporters'' attitude kept his positions from the voters.'
+- edit:
+    id: cal.1961-02.press-and-broadcasting
+    base: 6cc8a801
+    set:
+      when: Jan.–Feb.
+      date: 1961-01
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.press-and-broadcasting-4
+    base: e78c3a57
+    set:
+      when: Nov. 2
+      date: '1960-11-02'
+      n: '[[w.gellman-campaign-of-the-century]], 250. Names: Drummond, Kennedy, Nixon, Eisenhower.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day; in the last six days.'
+- edit:
+    id: cal.1960-11.elections-1960-10-2
+    base: 61280fdf
+    set:
+      when: Nov. 9–10
+      date: '1960-11-09'
+      n: '[[w.gellman-campaign-of-the-century]], 256. See [[cal.1960-11-09.elections-1960-count-11]]. Names: Eisenhower, Lodge, Persons.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960-11.elections-1960-11
+    base: a2075ba5
+    set:
+      when: By Nov. 10
+      date: '1960-11-10'
+    unset:
+    - at
+- edit:
+    id: cal.1960-06.elections-1960-14
+    base: ed104769
+    set:
+      when: By June 24
+      date: '1960-06-24'
+    unset:
+    - at
+- check:
+    id: cal.1960-06.elections-1960-14
+    text: 'Check: the day.'
+- add-words:
+    id: cal.1960-09-01.elections-1960-nixon-4
+    after: end
+    words: He has Nixon ahead in Texas, 52 percent to 48.
+    item: '[[w.gellman-campaign-of-the-century]], 259'
+- edit:
+    id: cal.1960-10.elections-1960-kennedy-10
+    base: a384eafe
+    set:
+      when: By Oct. 7
+      date: '1960-10-07'
+- check:
+    id: cal.1960-10.elections-1960-kennedy-10
+    text: 'Check: the day.'
+- edit:
+    id: cal.1961-01.elections-1960
+    base: 4d12fa08
+    set:
+      when: Jan. 6
+      date: '1961-01-06'
+      n: '[[w.gellman-campaign-of-the-century]], 262. See [[cal.1961-01-06.elections-1960]]. Names: Long, Inouye, Nixon.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1961-02.elections-1960
+    base: 966c4ba5
+    set:
+      when: Feb. 21
+      date: '1961-02-21'
+- check:
+    id: cal.1960-09.elections-1960-religion-4
+    text: 'Check: the day of the column.'
+- edit:
+    id: cal.1960-10.elections-1960-20
+    base: 206c74aa
+    kind: correct
+    set:
+      when: Oct. 29
+      date: '1960-10-29'
+      c: The Cleveland *Call and Post* says that five million Negroes "may" vote.
+      n: '[[w.gellman-campaign-of-the-century]], 266. [[w.gellman-campaign-of-the-century]], 266, has it so.'
+    unset:
+    - at
+- add:
+    list: cal
+    entry:
+      id: cal.1960-11-03.elections-1960-4
+      when: Nov. 3
+      date: '1960-11-03'
+      thread: elections-1960
+      c: The *Los Angeles Sentinel* anticipates a "Record Negro Vote."
+      n: '[[w.gellman-campaign-of-the-century]], 266.'
+- add:
+    list: cal
+    entry:
+      id: cal.1960-11-05.elections-1960-4
+      when: Nov. 5
+      date: '1960-11-05'
+      thread: elections-1960
+      c: The Baltimore *Afro-American* asks, "Has GOP Written Off the Negro Vote?"
+      n: '[[w.gellman-campaign-of-the-century]], 266.'
+      tags:
+      - ok:fields-place
+- edit:
+    id: cal.1960-12.elections-1960-king
+    base: f5cb2da5
+    set:
+      when: Dec. 1–7
+      date: '1960-12-01'
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.economy-2
+    base: b9c679d2
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Nixon thought Kennedy used the downturn; Robert Finch, one of his campaign managers: "We . . . would have won if 400,000 people had not become unemployed during the last thirty days of the campaign"; Senator Hugh Scott felt that without it Nixon would have carried Pennsylvania ([[w.gellman-campaign-of-the-century]], 267).'
+- edit:
+    id: cal.1960-11.elections-1960-count-2
+    base: 1024cf81
+    set:
+      at: after 1960-11-25
+- edit:
+    id: cal.1960-11.elections-1960-count-3
+    base: 947567d8
+    kind: correct
+    set:
+      c: Deputy Attorney General Walsh begins legal research toward investigating election violations in Illinois and Texas; Rogers stops him after Nixon objects.
+      n: '[[w.gellman-campaign-of-the-century]], 275. [[w.gellman-campaign-of-the-century]], 275, has it so. Names: Walsh, Rogers, Nixon. Check: the days; Gellman gives "William Walsh" (the Deputy was Lawrence E. Walsh).'
+- add-words:
+    id: cal.1960-11-17.elections-1960
+    after: end
+    words: Rogers, a close adviser of the campaign, spends several days vacationing with him there.
+    item: '[[w.gellman-campaign-of-the-century]], 275'
+- names:
+    id: cal.1960-11-17.elections-1960
+    add:
+    - Rogers
+    tags:
+    - name:rogers-william-p
+- edit:
+    id: cal.1960-11.elections-1960-chicago-2
+    base: 9075424b
+    set:
+      when: Nov., after the election
+      at: after 1960-11-09
+- edit:
+    id: cal.1960-11.elections-1960-count-5
+    base: 00258db8
+    set:
+      when: Nov., after the election
+      at: after 1960-11-09
+- edit:
+    id: cal.1960-11.elections-1960-count-12
+    base: c6a5b627
+    set:
+      when: Nov., after the election
+      at: after 1960-11-08
+- edit:
+    id: cal.1960-11.elections-1960-count-7
+    base: 027097fe
+    set:
+      when: Nov., after the election
+      at: after 1960-11-08
+- edit:
+    id: cal.1960-11.elections-1960-count-13
+    base: 5221a9ed
+    kind: reword
+    set:
+      when: Nov., after the election
+      at: after 1960-11-08
+      c: 'Shivers too advises against contesting: "It''s an old political axiom in Texas that people don''t like a poor loser." Nixon believes that fraud in Texas is widespread but sees no State law that lets him challenge a presidential result there.'
+- edit:
+    id: cal.1960-11.elections-1960-count-8
+    base: a279e975
+    kind: reword
+    set:
+      when: By Nov. 30
+      date: '1960-11-30'
+      c: J. Ed Connally, Texas Democratic chairman, denounces "headline-hunting" Republicans, who should stop their "picayunish propaganda" and are "prolonging a senseless controversy" by trying their case in the press.{1} They do it, he says, with "irresponsible and childish statements."{2}
+    unset:
+    - at
+- check:
+    id: cal.1960-11.elections-1960-count-8
+    text: 'Check: the day.'
+- edit:
+    id: cal.1960-11.press-and-broadcasting-6
+    base: 9543d0bd
+    set:
+      when: Nov. 10–11
+      date: '1960-11-10'
+- edit:
+    id: cal.1960-11.press-and-broadcasting-7
+    base: 3687a3b8
+    set:
+      when: Nov. 10–11
+      date: '1960-11-10'
+- edit:
+    id: cal.1960-11.elections-1960-count-11
+    base: d4f1cbb6
+    set:
+      when: Nov. 29
+      date: '1960-11-29'
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.elections-1960-count-9
+    base: b86d52ac
+    set:
+      when: Nov., after the election
+      at: after 1960-11-08
+- edit:
+    id: cal.1960-11.elections-1960-count-10
+    base: 0d1f0c54
+    set:
+      when: Dec., early
+      date: 1960-12
+      at: before 1960-12-01
+- add-words:
+    id: cal.1960-11-30.elections-1960-count-2
+    after: end
+    words: He lost to Kerner by 524,000 votes and chairs the board, four Republicans to one Democrat.
+    item: '[[w.gellman-campaign-of-the-century]], 288'
+- edit:
+    id: cal.1960-11.elections-1960-chicago-4
+    base: 40b3e9a5
+    set:
+      when: By Dec. 2
+      date: '1960-12-02'
+      follows:
+      - cal.1960-11-30.elections-1960-count-2
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.elections-1960-chicago-5
+    base: 6a839bdd
+    set:
+      when: By Dec. 2
+      date: '1960-12-02'
+    unset:
+    - at
+- edit:
+    id: cal.1960-11.elections-1960-chicago-6
+    base: 1e58844c
+    set:
+      when: Dec., early
+      date: 1960-12
+      at: before 1960-12-01
+- add-words:
+    id: cal.1960-11-25.white-house
+    after: end
+    words: Reporters camp at 3307 N Street and follow Kennedy to Georgetown University Hospital to see Jacqueline Kennedy and their son, and to the boy's baptism.
+    item: '[[w.gellman-campaign-of-the-century]], 296'
+- names:
+    id: cal.1960-11-25.white-house
+    add:
+    - Jacqueline Kennedy
+    tags:
+    - name:kennedy-jacqueline
+- add-words:
+    id: cal.1960-12-19.transition-and-staff
+    after: end
+    words: Kennedy expects Johnson to keep control of the Senate; Rayburn pledges to help move the House in a liberal direction.
+    item: '[[w.gellman-campaign-of-the-century]], 296'
+- check:
+    id: cal.1960-12-19.transition-and-staff
+    text: 'Check: Gellman puts the talks shortly after the election.'
+- add-words:
+    id: cal.1960-12.rules
+    after: end
+    words: Mansfield takes Johnson's front-row aisle seat; Johnson also takes the Vice President's ornate ceremonial office.
+    item: '[[w.gellman-campaign-of-the-century]], 296–97'
+- edit:
+    id: cal.1960-12.opinion-2
+    base: c38606c0
+    kind: correct
+    set:
+      when: By Dec. 25
+      date: '1960-12-25'
+      c: A Gallup Poll ranks Eisenhower the world's "most admired man."
+      n: '[[w.gellman-campaign-of-the-century]], 297. Check: the day of the poll. [[w.gellman-campaign-of-the-century]], 297, has it so. Names: Eisenhower.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day of each poll, and whether the 99 percent is of Republicans as printed.'
+- add:
+    list: cal
+    entry:
+      id: cal.1960-11-16.opinion
+      when: By Nov. 16
+      date: '1960-11-16'
+      thread: opinion
+      c: 'Gallup: 58 percent approve Eisenhower''s performance as President, 99 percent of Republicans, 38 percent of Democrats and 62 percent of independents.'
+      n: '[[w.gellman-campaign-of-the-century]], 297. Check: the day of the poll, and whether the 99 percent is of Republicans as printed. Names: Eisenhower.'
+      tags:
+      - name:eisenhower-dwight-d
+- edit:
+    id: cal.1960-12.republican-party-4
+    base: 94abc40e
+    set:
+      when: Dec. 15
+      date: '1960-12-15'
+      n: '[[w.gellman-campaign-of-the-century]], 297–98. Check: whom Gellman means by "the president" whom the leaders will need. See [[cal.1960-12-28.elections-1960-count]]. Names: Nixon, Kennedy, Morton.'
+    settles:
+    - 'Check: the day; and whom Gellman means by "the president" whom the leaders will need.'
+- edit:
+    id: cal.1960-11.elections-1960-13
+    base: 1de32448
+    set:
+      at: before 1960-11-21
+- edit:
+    id: cal.1960-11.elections-1960-14
+    base: 51cd53bb
+    kind: reword
+    set:
+      when: By Nov. 21
+      date: '1960-11-21'
+      c: 'In the Virgin Islands, Lodge accepts condolences and answers the charge that his suggestion of a Negro cabinet officer cost Nixon the presidency: it did not lose the ticket "any votes." He praises Rockefeller''s "very remarkable qualifications for high office" and congratulates Kennedy.'
+      n: '[[w.gellman-campaign-of-the-century]], 298–99. Check: the day of the remarks. Names: Lodge, Nixon, Rockefeller, Kennedy.'
+    settles:
+    - 'Check: the day of the remarks and of Kennedy''s reply'
+- add:
+    list: cal
+    entry:
+      id: cal.1961-01-02.elections-1960
+      when: Jan. 2
+      date: '1961-01-02'
+      thread: elections-1960
+      c: Kennedy answers Lodge, who has congratulated him on his win, that he hopes they will work "together for the best interests of the American people."
+      n: '[[w.gellman-campaign-of-the-century]], 299. See [[cal.1960-11.elections-1960-14]]. Names: Kennedy, Lodge.'
+      tags:
+      - name:kennedy-john-f
+      - name:lodge-henry-cabot
+      follows:
+      - cal.1960-11.elections-1960-14
+- edit:
+    id: cal.1960-11.conservative-movement-2
+    base: b4ea9a4e
+    set:
+      when: Nov., after the election
+      at: after 1960-11-08
+- edit:
+    id: cal.1960-12.elections-1960-2
+    base: 84c7739b
+    kind: correct
+    set:
+      c: Rumors among Massachusetts Republicans that Lodge will run in 1962 for his old Senate seat, which Kennedy leaves, Lodge denies; he bears Kennedy no hard feelings and believes Kennedy feels the same. Columnists speculate that Kennedy may offer him a diplomatic post.
+      n: '[[w.gellman-campaign-of-the-century]], 299. [[w.gellman-campaign-of-the-century]], 299, has it so. Names: Lodge, Kennedy. Check: the days.'
+- add:
+    list: cal
+    entry:
+      id: cal.1960-12-12.elections-1960
+      when: Dec. 12
+      date: '1960-12-12'
+      thread: elections-1960
+      also:
+      - transition-and-staff
+      c: Lodge congratulates Rusk on his appointment as Secretary of State, adding to the talk that Kennedy may offer him a diplomatic post.
+      n: '[[w.gellman-campaign-of-the-century]], 299. See [[cal.1960-12-12.transition-and-staff-cabinet]]. Names: Lodge, Rusk.'
+      tags:
+      - name:lodge-henry-cabot
+      - name:rusk-dean
+- edit:
+    id: cal.1960-11-30.republican-party-3
+    base: 5e2c3497
+    kind: correct
+    set:
+      when: By Nov. 30
+      date: '1960-11-30'
+      c: 'Rockefeller would have Morton lead the effort to take the party from minority to majority; he calls Nixon a "vital" force and has no issues with Goldwater: it is all about unity.'
+      n: '[[w.gellman-campaign-of-the-century]], 300. See [[cal.1960-11-29.republican-party]]. [[w.gellman-campaign-of-the-century]], 300, has it so. Names: Rockefeller, Morton, Nixon, Goldwater. Check: the day.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day; Gellman says at the end of the month.'
+- edit:
+    id: cal.1960-11.elections-1960-kennedy-8
+    base: b12e628f
+    set:
+      when: Nov., before the 25th
+      at: before 1960-11-25
+- edit:
+    id: cal.1961-01.congress-3
+    base: 608f6131
+    kind: correct
+    set:
+      when: Jan. 6
+      date: '1961-01-06'
+      c: Eisenhower, born in Rayburn's district and his acquaintance for decades, wishes him a happy seventy-ninth birthday.
+      n: '[[w.gellman-campaign-of-the-century]], 301. [[w.gellman-campaign-of-the-century]], 301, has it so. Names: Eisenhower, Rayburn.'
+    unset:
+    - at
+    settles:
+    - 'Check: the days.'
+- add:
+    list: cal
+    entry:
+      id: cal.1961-01.congress-4
+      when: Jan., before the 20th
+      date: 1961-01
+      at: before 1961-01-20
+      thread: congress
+      c: 'Rayburn, who always calls Eisenhower "Captain Eisenhower," sends him a parting message shortly before he leaves office: "I am glad I can at last call you ''Captain Eisenhower'' again."'
+      n: '[[w.gellman-campaign-of-the-century]], 301. Check: the day. Names: Rayburn, Eisenhower.'
+      tags:
+      - name:rayburn-sam
+      - name:eisenhower-dwight-d
+- edit:
+    id: cal.1961-01.transition-and-staff-6
+    base: 91308a6b
+    set:
+      when: Jan., early
+      at: before 1961-01-01
+- edit:
+    id: cal.1960-12.transition-and-staff-12
+    base: dde7b087
+    kind: correct
+    set:
+      when: Dec., before the 16th
+      at: before 1960-12-16
+      c: Shriver, in charge of the talent hunt, has recommended Dillon for the Treasury as acceptable to the financial community; he took no active part in the campaign but gave Nixon $12,000. Eisenhower at first approves, thinking Dillon will prevent a gold drain and protect the dollar, then reverses, fearing that Kennedy will blame Republicans for any mismanagement of the economy; Nixon disapproves likewise. Many on Kennedy's team think Dillon too conservative.
+      n: '[[w.gellman-campaign-of-the-century]], 302. [[w.gellman-campaign-of-the-century]], 302, has it so. Names: Shriver, Dillon, Eisenhower, Nixon, Kennedy. Check: Gellman, 302, gives Dillon''s gift to Nixon as $12,000; Gore, as in [[cal.1960-12.transition-and-staff-cabinet]], $30,000.'
+- add-words:
+    id: cal.1960-12.transition-and-staff-8
+    after: end
+    words: By Dillon, Eisenhower calls Kennedy "so radical and he'll ruin the country and he just wants you to save face," and Nixon says Kennedy wants "some Republicans in some meaningless jobs."
+    item: '[[w.gellman-campaign-of-the-century]], 302'
+- edit:
+    id: cal.1960-12.transition-and-staff-13
+    base: d73a6108
+    set:
+      when: Dec. 15
+      date: '1960-12-15'
+      n: '[[w.gellman-campaign-of-the-century]], 302. See [[cal.1960-12-28.elections-1960-count]]. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1961-01.republican-party-3
+    base: 47ebdcdf
+    set:
+      when: Jan. 4–13
+      date: '1961-01-04'
+- check:
+    id: cal.1961-01.republican-party-3
+    text: 'Check: the days of the breakfasts.'
+- edit:
+    id: cal.1961-02.republican-party-6
+    base: 4179c7ab
+    kind: correct
+    set:
+      c: Nixon leaves office with a net worth under $50,000 and no stocks or bonds; he has long given his speaking fees to charity and draws no pension, and leaves Washington "a relatively poor man by most standards." His law partners hope that wealthy clients will seek him out; they do, which leaves him time to stay active in the party. He does not know his future but is satisfied with his past.
+      n: '[[w.gellman-campaign-of-the-century]], 307–8. [[w.gellman-campaign-of-the-century]], 307, has it so. Names: Nixon.'
+- check:
+    id: cal.1966.republican-party-2
+    text: 'Check: the day.'
+- check:
+    id: cal.1961-07.press-and-broadcasting-3
+    text: 'Check: the day of the luncheon.'
+- edit:
+    id: cal.1960-01.elections-1960-kennedy-5
+    base: 9cc55154
+    kind: correct
+    set:
+      c: By Burns's memoirs of 2006, his biography leaves out Kennedy's "sexual adventurism," on purpose; Sorensen, who works with him, presses changes about the Kennedy family and the rejection of the claims of Addison's disease. Burns holds that Kennedy "was of high presidential quality and promise."
+      n: '[[w.gellman-campaign-of-the-century]], 310. See [[cal.1960-01.elections-1960-kennedy-2]]. [[w.gellman-campaign-of-the-century]], 310, gives the omission from Burns''s memoirs of 2006. Names: Burns, Sorensen, Kennedy.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Gellman (2021): Burns also left out Kennedy''s mediocre legislative record and his family''s use of money to bribe officials and voters ([[w.gellman-campaign-of-the-century]], 310).'
+- edit:
+    id: cal.1960-11.press-and-broadcasting-9
+    base: 1f529af4
+    set:
+      when: Nov. 30–Dec. 3
+      date: '1960-11-30'
+      follows:
+      - cal.1960-11-30.press-and-broadcasting
+      n: '[[w.gellman-campaign-of-the-century]], 313. See [[cal.1960-11-30.press-and-broadcasting]]. Names: Salinger, Kennedy. Check: the day of the remark.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day'
+- edit:
+    id: cal.1961-01.press-and-broadcasting-8
+    base: 83f371fd
+    set:
+      when: Jan. 13
+      date: '1961-01-13'
+      n: '[[w.gellman-campaign-of-the-century]], 313. Names: Niven, Nixon.'
+    unset:
+    - at
+    settles:
+    - 'Check: the day'
+- edit:
+    id: cal.1961-10.robert-kennedy-2
+    base: d1f43ab4
+    set:
+      when: Oct., before the 19th
+      at: before 1961-10-19
+- follows:
+    id: cal.1961-10-19.robert-kennedy
+    add:
+    - cal.1961-10.robert-kennedy-2
+- add-words:
+    id: cal.1960-11.opinion-3
+    after: end
+    words: 'Polls after the election: Kennedy 84 percent of Democrats, Nixon 96 of Republicans; Catholic Democrats 94 percent for Kennedy, Catholic Republicans 18, independent Catholics 71 to 29. Of the eight most Catholic States five voted Democratic; Kennedy took five of the nine least.'
+    item: '[[w.gellman-campaign-of-the-century]], 316'
+- check:
+    id: cal.1960-11.opinion-3
+    text: 'Check: Nixon''s share of Republicans, 95 percent (268) or 96 (316).'
+- edit:
+    id: cal.1960-11.elections-1960-16
+    base: 4777b81b
+    kind: reword
+    set:
+      when: Nov. 11
+      date: '1960-11-11'
+      c: The *New York Times* says that Negroes gave Kennedy "a powerful assist." Some 10 million of 21 or over are eligible to vote and about half are registered.
+- add:
+    list: cal
+    entry:
+      id: cal.1960-11-19.elections-1960-2
+      when: Nov. 19
+      date: '1960-11-19'
+      thread: elections-1960
+      c: The *Pittsburgh Courier* calls Negroes "the 'power balance' in the political scales" that swung the election to Kennedy.
+      n: '[[w.gellman-campaign-of-the-century]], 319.'
+- add:
+    list: cal
+    entry:
+      id: cal.1960-11-12.elections-1960
+      when: Nov. 12
+      date: '1960-11-12'
+      thread: elections-1960
+      c: The *New York Amsterdam News* says that Negroes "helped to insure Kennedy win."
+      n: '[[w.gellman-campaign-of-the-century]], 319. Check: Nov. 12 or 19.'
+- edit:
+    id: cal.1960-11.elections-1960-17
+    base: 9a6d8185
+    kind: correct
+    set:
+      when: Nov., before the 8th
+      at: before 1960-11-08
+      c: Carl Rowan, after a long interview with Nixon before the election, finds him "formal, in fact cold," not to be trusted, while "millions of black voters saw Kennedy as a friend," who he believes will "make America's Negroes first-class citizens."
+      n: '[[w.gellman-campaign-of-the-century]], 320. [[w.gellman-campaign-of-the-century]], 320, has it so. Names: Rowan, Nixon, Kennedy. Check: whether the words are of Ebony, Nov. 1960, or of Rowan''s memoir.'
+    settles:
+    - 'Check: the month, from Ebony, Nov. 1960.'
+- edit:
+    id: cal.1962-05.republican-party
+    base: cc475128
+    set:
+      when: May 25
+      date: '1962-05-25'
+      n: '[[w.gellman-campaign-of-the-century]], 321. Names: Nixon. Check: the addressee.'
+    settles:
+    - 'Check: the day and addressee; Gellman''s note gives a memorandum of May 25, 1962.'
+- edit:
+    id: cal.1962.civil-rights-the-executive-2
+    base: bc3f60fa
+    set:
+      n: '[[w.gellman-president-and-the-apprentice]], 404; [[w.gellman-president-and-the-apprentice]], 423. To check: Simeon Booker, "What ''Ike'' Thinks About Negroes," *Ebony*, Dec. 1962 (cited by [[w.gellman-president-and-the-apprentice]], 404 n.5). Names: Eisenhower, Booker. Check: the day; Gellman says five years later, counting from 1957.'
+    settles:
+    - 'Check: where Booker writes it.'
+- edit:
+    id: cal.1961-01.jobs-and-wages
+    base: 98cfe479
+    set:
+      when: Jan. 11–12
+      date: '1961-01-11'
+      n: '[[w.gellman-president-and-the-apprentice]], 416–17. Names: Eisenhower, Nixon.'
+    settles:
+    - 'Check: the days of the report and the letter.'
+- edit:
+    id: cal.1960-04.sit-ins
+    base: 59e000d0
+    set:
+      when: By Apr. 18
+      date: '1960-04-18'
+- edit:
+    id: cal.1964-06.civil-rights-the-executive-2
+    base: da770cd5
+    set:
+      when: June 17
+      date: '1964-06-17'
+      n: '[[w.gellman-president-and-the-apprentice]], 424. Names: Eisenhower, Howard Young, John Moaney, Dolores Moaney. Check: the note cites letters of June 17 and Aug. 18, 1964.'
+    settles:
+    - 'Check: the day; Gellman gives no day for the support of Johnson''s measures.'
+- edit:
+    id: cal.1960-04.economy-2
+    base: 62f135d1
+    set:
+      when: By Apr. 17
+      date: '1960-04-17'
+      n: '[[w.gellman-president-and-the-apprentice]], 460. Names: Nixon. Check: the day and where.'
+    settles:
+    - 'Check: the day and where.'
+- edit:
+    id: cal.1960-05.elections-1960-nixon-4
+    base: 58ce8ebb
+    set:
+      when: May, after the 17th
+      at: after 1960-05-17
+- edit:
+    id: cal.1961-05.cuba-bay-of-pigs-8
+    base: 97b33ed2
+    set:
+      when: May, after the 3rd
+      at: after 1961-05-03
+- edit:
+    id: cal.1965-09.cuba-bay-of-pigs
+    base: 85f752cf
+    set:
+      when: Sept. 13
+      date: '1965-09-13'
+      n: '[[w.gellman-president-and-the-apprentice]], 562. To check: Eisenhower to Guggenheim, Sept. 13 and Oct. 23, 1965, B 30, 1965 Principal File, DDE (cited by [[w.gellman-president-and-the-apprentice]], 562). Names: Eisenhower, Guggenheim. Check: the note cites letters of Sept. 13 and Oct. 23, 1965.'
+    settles:
+    - 'Check: which of the two letters.'
+- check:
+    id: cal.1960-07.jobs-and-wages-3
+    text: 'Check: the note cites Ferman to Eisenhower, May 16, 1960.'
+- follows:
+    id: cal.1960-03.sit-ins
+    add:
+    - cal.1960-03-16.sit-ins
+- check:
+    id: cal.1960-03.sit-ins
+    text: 'Check: Gellman, 423, dates the news conference Mar. 17.'
+- check:
+    id: cal.1960-11.opinion-4
+    text: 'Check: the day.'
