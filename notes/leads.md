@@ -7541,3 +7541,12 @@ Each awaits a source that gives its time; the book gives none.
 
 - cal.1962-01-19.iran-6, cal.1962-01-19.foreign-aid: the Lot 70 D 265 record of the NSC Standing Group of Jan. 19 (FRUS 1961-63, XVII, doc. 169; IX, doc. 130); not read.
 - cal.1962-01-03.vietnam-2: Thompson's letter of Jan. 3 to Taylor (NDU, Taylor Papers) and CM-491-62 (FRUS 1961-63, II, docs. 27, 28); not read.
+
+## FRUS documents of Jan. 20-23, 1962 (frus-1962-01-8; notes/book-checks/frus-1962-01-8-sonnet.md)
+
+- cal.1962-01-20.vietnam: Saigon telegram 305 of Sept. 1, 1961, not read (FRUS 1961-63, II, doc. 30 n.3).
+- cal.1962-01-10.iran, cal.1961-09-13.iran: Holmes's telegrams 349 of Nov. 1 and 445 of Dec. 14, 1961, and Rusk's letter of July 25, 1961, not read (FRUS 1961-63, XVII, doc. 172 nn.3-4).
+- cal.1962-01-22.defense-force-levels-2: Taylor's memorandum of FRUS 1961-63, VII-IX supp., doc. 258, may be the one at cal.1962-01.defense-4; not joined.
+- cal.1962-01-22.defense-force-levels: the attachment's list says "960,000 for FY 1962" where its text says 1963 (FRUS 1961-63, VII-IX supp., doc. 257).
+- cal.1962-01-19.laos: FRUS 1961-63, XXIV, doc. 274 n.1 dates Confe 1062 "September 19"; it is the telegram of Jan. 19.
+- cal.1962-01-21.laos: Bangkok telegram 1047 is given as "both" ministries at FRUS 1961-63, XXIII, doc. 424 n.1 and "either" at XXIV, doc. 276 n.2.
