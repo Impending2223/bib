@@ -392,7 +392,7 @@ def cmd_build(series, a):
         return 1
 
 
-PRSTEPS = ("readme", "check", "build", "tests", "pages", "links")
+PRSTEPS = ("tidy", "readme", "check", "build", "tests", "pages", "links")
 
 
 class Tests:
@@ -451,8 +451,11 @@ def _with_parent():
 
 
 def cmd_prcheck(series, a):
-    """The steps before a pull request (rules/running.md, S17): `./bib readme --check`, `./bib check`, `./bib build`, the
-    whole test suite, `./bib pages`, `./bib links`, in that order, stopping at the first that fails. The tests run beside
+    """The steps before a pull request (rules/running.md, S17): `./bib tidy --check`, `./bib readme --check`, `./bib check`,
+    `./bib build`, the whole test suite, `./bib pages`, `./bib links`, in that order, stopping at the first that fails.
+    tidy runs by itself, before the series is read: it writes files. Where it changed a list, a card or a source, the
+    step fails; where only a record of its own (notes/), the run goes on, on the files as they then are (tidied). The
+    tests run beside
     the others (Tests), from the check on, or from the first step after it that is run; their result is recorded when
     they end, and asked for after the build. Each step's result is recorded on the inputs' fingerprint; run again on the
     same inputs, the steps passed are skipped and the run starts at the first that did not pass, the build taking up its
@@ -500,7 +503,18 @@ def cmd_prcheck(series, a):
 
             def passed(step):
                 return (rec["steps"].get(step) or {}).get("result") == "passed"
-            run = {"readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
+
+            def tidied():
+                nonlocal fp
+                before = runstate.fingerprint()
+                rc, now = cmd_tidy(None, ap.Namespace(check=True, only=None)), runstate.fingerprint()
+                if not rc and now != before:      # a pass's list for a reader: the records, and the check's sheets, on
+                    fp = rec["fingerprint"] = now           # the files as they are from here on
+                    a.context = runstate.context()
+                    say("prcheck: tidy wrote a record of its own: commit it (git status)")
+                return rc
+            run = {"tidy": tidied,
+                   "readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
                    "check": lambda: cmd_check(the_series(), ap.Namespace(list=None, quiet=True, limit=None,
                                                                          fingerprint=fp,
                                                                          context=getattr(a, "context", None))),
@@ -509,7 +523,8 @@ def cmd_prcheck(series, a):
                    "tests": lambda: beside[0].result(),
                    "pages": lambda: cmd_pages(the_series(), ap.Namespace(plan=False, all=False)),
                    "links": lambda: cmd_links(the_series(), ap.Namespace())}
-            advice = {"readme": "run ./bib readme, commit README.md",
+            advice = {"tidy": "read what it changed, and commit it",
+                      "readme": "run ./bib readme, commit README.md",
                       "check": "fix the errors",
                       "build": "read the log above",
                       "tests": "read the failures above (all of them: .cache/run/tests.log)",
@@ -528,7 +543,7 @@ def cmd_prcheck(series, a):
                             note(later)
                 if beside and (rec["steps"].get("tests") or {}).get("result") == "failed":
                     first, step = step, "tests"               # they failed already: said now, not after the build
-                if step != "readme" and not beside and not passed("tests"):
+                if step not in ("tidy", "readme") and not beside and not passed("tests"):
                     say("prcheck: tests: begun beside the other steps")
                     beside.append(Tests(begin("tests")))
                 end = begin(step) if step != "tests" else None         # (the tests' record is their own)
@@ -546,7 +561,7 @@ def cmd_prcheck(series, a):
                         + f"; then ./bib prcheck again (it starts at {first or step})")
                     return 1
                 say(f"prcheck: {step} passed ({rec['steps'][step].get('seconds')} s)")
-            say("prcheck: all six steps passed on these inputs; the pull request may be made")
+            say("prcheck: all seven steps passed on these inputs; the pull request may be made")
             return 0
     except runstate.Busy as held:
         print(f"prcheck refused: another build or prcheck is running in this tree ({held})")
@@ -556,6 +571,13 @@ def cmd_prcheck(series, a):
             if t.p.poll() is None:
                 t.stop()
                 note("tests")
+
+
+def cmd_tidy(series, a):
+    """Every permanent cleanup script over the calendar (tools/tidy.py). `series` is not read: each script reads it."""
+    import subprocess
+    args = (["--check"] if a.check else []) + (["--only", a.only] if a.only else [])
+    return subprocess.run([sys.executable, "-I", os.path.join(store.ROOT, "tools", "tidy.py"), *args]).returncode
 
 
 def prcheck_status():
@@ -1388,10 +1410,13 @@ def main(argv=None):
     x.add_argument("--force", action="store_true", help="no check first")
     x.add_argument("--resume", action="store_true", help="skip the stages a build on the same inputs finished, "
                    "and the check where one passed on them (tools/bib/runstate.py)")
-    x = sub.add_parser("prcheck", help="the steps before a pull request (S17): readme --check, check, build, the "
+    x = sub.add_parser("prcheck", help="the steps before a pull request (S17): tidy --check, readme --check, check, build, the "
                        "tests beside them, pages, links; run again, it starts at the first step not passed on the same inputs")
     x.add_argument("--status", action="store_true", help="what is on record; nothing run")
     x.add_argument("--fresh", action="store_true", help="drop the record and the build's, and run every step")
+    x = sub.add_parser("tidy", help="every permanent cleanup script over the calendar, in order (tools/tidy.py)")
+    x.add_argument("--check", action="store_true", help="exit 1 where one still found work")
+    x.add_argument("--only", help="NAME,NAME: some of them")
     x = sub.add_parser("hearings", help="the printed nomination hearings: all | open (a name only, for the hand file)")
     x.add_argument("action", nargs="?", choices=["all", "open"], default="all")
     x = sub.add_parser("executive", help="the Executive Branch roster: check | who NAME | names [cal|part3|daybook] | sources [all]")
@@ -1528,6 +1553,8 @@ def _run(a):
     if a.cmd == "new-id" or a.cmd == "ledger" and a.what == "add":      # these ask only which ids are taken (ids.py)
         from . import ids
         series = ids.Ids()
+    elif a.cmd == "tidy":                # each of its scripts reads the files itself
+        return cmd_tidy(None, a)
     else:
         series = quietly(store.Series)
     fn = globals()["cmd_" + a.cmd.replace("-", "_")]

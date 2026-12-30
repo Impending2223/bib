@@ -9,7 +9,10 @@ STYLE
  2. `words`: a range of numbers takes an en dash, and its end is given by its last two figures where nothing before them
     changes ("2014-2015" is "2014–15"; "312-313", "312–13"; "99-101", "99–101"; "1960-1961" of years, "1960–61"). A span
     of days in a line takes one too ("Apr. 19-29"). A bill or resolution of the Congress takes its periods ("H.R. 5",
-    "S. 8", "S.J. Res. 39"). Never inside a link's address, an entry's or a card's id, a quotation, an italic title, or
+    "S. 8", "S.J. Res. 39"). Then the two older scripts' forms, by their own functions: every other range and span of
+    dates ("Jan. 3, 1939–Jan. 3, 1969"; tools/works/endash.py) and a title's short words ("Telegram from the Embassy";
+    tools/cites/title_case.py). The owner, Dec. 29, 2026: a fix that needs an entry's own words alone is made as the
+    entry is written. Never inside a link's address, an entry's or a card's id, a quotation, an italic title, or
     a number that is no range (NOT_RANGE: a law, a report, a file, a telephone number, a doc. number).
  3. `block`: the source sentences that stand one after another in an undivided citation block are one citation sentence,
     a semicolon between the cites, a full stop at the end. A sentence of prose, or one under a label ("Votes: ..."),
@@ -84,7 +87,24 @@ def _bills(t):
 
 
 # What a text must hold for `words` to have anything to do (a save asks it of every entry of a section).
-TOUCHED = re.compile(r"\d[-–]\d|\bH\.?R\.? ?\d|(?<![\w.])S \d|\bRes\b")
+TOUCHED = re.compile(r"\d[-–]\d|\d-[A-Z]|\bFrom\b|\bH\.?R\.? ?\d|(?<![\w.])S \d|\bRes\b")
+
+
+_OLDER = []
+
+
+def _older(text):
+    """The en dashes and the title case of the two older scripts (STYLE 2)."""
+    if not _OLDER:
+        import importlib.util
+        import os
+        from .markup import title_case_module
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "works", "endash.py")
+        sp = importlib.util.spec_from_file_location("endash", p)
+        m = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(m)
+        _OLDER.extend((m.fix_text, title_case_module().title_case))
+    return _OLDER[1](_OLDER[0](text)[0])
 
 
 def words(text, note=False):
@@ -100,7 +120,7 @@ def words(text, note=False):
     out = _apart(text, fn)
     if note:                                 # a link's own words are a pinpoint as often as a title: "[312-313](…)"
         out = re.sub(r"\[([\d][\d,;. –-]*)\](?=\()", lambda m: "[" + RANGE.sub(lambda x: _range(x, m.group(1)), m.group(1)) + "]", out)
-    return out
+    return _older(out)
 
 
 # ---------------------------------------------------------------- the date a cite sorts by (STYLE 4)

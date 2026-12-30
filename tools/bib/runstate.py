@@ -139,8 +139,8 @@ def fingerprint(root=None):
 # Under the data's root, what the check's kept sheets do not depend on (sheets.py): lists/ (its files' own digests stand
 # for them there), the records and rules of the work, the tests.
 ASIDE = ("lists/", "inbox/merged/", "inbox/superseded/", "inbox/held/", "notes/book-checks/", "notes/aapd-reading/",
-         "notes/ddf-reading/", "notes/frus-reading/", "notes/reread-trial/", "notes/guide/", "rules/", "work/", "archive/",
-         "tests/", "CLAUDE.md", "README.md", "published.yaml")
+         "notes/ddf-reading/", "notes/frus-reading/", "notes/reread-trial/", "notes/places/", "notes/names/", "notes/guide/",
+         "rules/", "work/", "archive/", "tests/", "CLAUDE.md", "README.md", "published.yaml")
 OPENED = ("inbox/", "notes/")                    # the directories with some of it aside: taken a level deeper
 
 

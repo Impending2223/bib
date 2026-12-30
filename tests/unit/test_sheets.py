@@ -66,7 +66,7 @@ def test_the_checks_of_a_line_s_words_kept_with_its_sheet(tmp_path):
     root = fixture_copy(tmp_path / "f")
     one = months(root)[0]
     eid, line = an_entry(root, one)
-    edit(root, one, line, line.replace("c: '", "c: 'H.R. 5 passes, Apr. 3-5. The risks are told apart. ", 1))
+    edit(root, one, line, line.replace("c: '", "c: 'H.R. 5 passes, Apr. 3-5. A Telegram From Moscow. The risks are told apart. ", 1))
     new = bib(root, "check")
     for rule in ("cite-form", "told-apart"):
         assert [x for x in new.split("\n") if f"  {eid}: its line" in x and x.endswith(f"[{rule}]")], rule
@@ -166,7 +166,7 @@ def test_a_sheet_reads_no_other_file_of_the_calendar(series):
     assert alone == whole
 
 
-READINGS = tuple(f"notes/{d}/a.md" for d in ("aapd-reading", "ddf-reading", "frus-reading", "reread-trial"))
+READINGS = tuple(f"notes/{d}/a.md" for d in ("aapd-reading", "ddf-reading", "frus-reading", "reread-trial", "places", "names"))
 
 
 def test_the_key(tmp_path, monkeypatch):

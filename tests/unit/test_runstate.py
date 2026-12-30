@@ -150,10 +150,10 @@ def test_lock(here):
 
 @pytest.fixture
 def steps(here, monkeypatch):
-    """The six steps stubbed: each call recorded, each step's exit status set by the test. The tests' suite (cli.Tests)
+    """The seven steps stubbed: each call recorded, each step's exit status set by the test. The tests' suite (cli.Tests)
     ends as soon as it is begun, unless rc["tests"] is None: then when it is stopped or its result asked for."""
     calls, rc = [], {}
-    for step, fn in (("readme", "cmd_readme"), ("check", "cmd_check"), ("build", "cmd_build"), ("pages", "cmd_pages"),
+    for step, fn in (("tidy", "cmd_tidy"), ("readme", "cmd_readme"), ("check", "cmd_check"), ("build", "cmd_build"), ("pages", "cmd_pages"),
                      ("links", "cmd_links")):
         monkeypatch.setattr(cli, fn, lambda series, a, step=step: calls.append(step) or rc.get(step, 0))
 
@@ -184,7 +184,7 @@ def steps(here, monkeypatch):
     return calls, rc
 
 
-ALL = ["readme", "tests begun", "check", "build", "tests", "pages", "links"]
+ALL = ["tidy", "readme", "tests begun", "check", "build", "tests", "pages", "links"]
 
 
 def prcheck(fp, fresh=False):
@@ -195,14 +195,14 @@ def test_prcheck_starts_at_the_first_step_not_passed(steps, capsys):
     calls, rc = steps
     rc["build"] = 1                                                     # killed, or failed
     assert prcheck("fp1") == 1
-    assert calls == ["readme", "tests begun", "check", "build"]
+    assert calls == ["tidy", "readme", "tests begun", "check", "build"]
     assert "prcheck: build failed" in capsys.readouterr().out
     rc["build"] = 0
     calls.clear()
     assert prcheck("fp1") == 0
     assert calls == ["build", "pages", "links"]                        # readme, check, tests passed on these inputs
     out = capsys.readouterr().out
-    assert "prcheck: readme: passed on these inputs at" in out and "all six steps passed" in out
+    assert "prcheck: readme: passed on these inputs at" in out and "all seven steps passed" in out
     calls.clear()
     assert prcheck("fp1") == 0 and calls == []                          # all passed: nothing again
     assert prcheck("fp2") == 0 and calls == ALL          # other inputs: every step
@@ -215,7 +215,7 @@ def test_prcheck_a_step_again_and_all_after_it(steps):
     rc["pages"] = 1
     assert prcheck("fp1") == 1
     rec = runstate.read_json("prcheck.json")
-    assert {s: r["result"] for s, r in rec["steps"].items()} == {"readme": "passed", "check": "passed",
+    assert {s: r["result"] for s, r in rec["steps"].items()} == {"tidy": "passed", "readme": "passed", "check": "passed",
                                                                  "build": "passed", "tests": "passed", "pages": "failed"}
     rc["pages"] = 0
     calls.clear()
@@ -225,6 +225,7 @@ def test_prcheck_a_step_again_and_all_after_it(steps):
 def test_prcheck_a_killed_step_is_run_again(steps):
     calls, rc = steps
     runstate.write_json("prcheck.json", {"fingerprint": "fp1", "steps": {
+        "tidy": {"result": "passed", "ended": "x"},
         "readme": {"result": "passed", "ended": "x"}, "check": {"result": "passed", "ended": "x"},
         "build": {"result": "running", "started": "x", "pid": 1}}})       # the record a kill leaves
     assert prcheck("fp1") == 0 and calls == ["tests begun", "build", "tests", "pages", "links"]
@@ -239,9 +240,9 @@ def test_prcheck_the_tests_failed(steps, capsys):
     the build. Failed while the build runs: after it."""
     calls, rc = steps
     rc["tests"] = 1
-    assert prcheck("fp1") == 1 and calls == ["readme", "tests begun", "check", "tests"]
+    assert prcheck("fp1") == 1 and calls == ["tidy", "readme", "tests begun", "check", "tests"]
     assert "prcheck: tests failed: read the failures above" in capsys.readouterr().out
-    assert results() == {"readme": "passed", "check": "passed", "tests": "failed"}
+    assert results() == {"tidy": "passed", "readme": "passed", "check": "passed", "tests": "failed"}
     calls.clear()
     rc["tests"] = 0
     assert prcheck("fp1") == 0 and calls == ["tests begun", "build", "tests", "pages", "links"]
@@ -253,11 +254,29 @@ def test_prcheck_the_tests_still_running(steps):
     waits for them after the build."""
     calls, rc = steps
     rc.update(tests=None, check=1)
-    assert prcheck("fp1") == 1 and calls == ["readme", "tests begun", "check", "tests stopped"]
-    assert results() == {"readme": "passed", "check": "failed"}
+    assert prcheck("fp1") == 1 and calls == ["tidy", "readme", "tests begun", "check", "tests stopped"]
+    assert results() == {"tidy": "passed", "readme": "passed", "check": "failed"}
     calls.clear()
     rc["check"] = 0
-    assert prcheck("fp1") == 0 and calls == ALL[1:]
+    assert prcheck("fp1") == 0 and calls == ALL[2:]
+
+
+def test_prcheck_tidy_runs_alone(steps, monkeypatch, capsys):
+    """tidy writes files: before the tests begin and the series is read. Where it failed the run stops; where it wrote
+    only a record of its own, the run goes on, and its results stand on the files as they then are."""
+    calls, rc = steps
+    rc["tidy"] = 1
+    assert prcheck("before") == 1 and calls == ["tidy"] and results() == {"tidy": "failed"}
+    assert "prcheck: tidy failed: read what it changed" in capsys.readouterr().out
+    rc["tidy"] = 0
+    fps, seen = iter(("before", "after")), []
+    monkeypatch.setattr(runstate, "fingerprint", lambda *a: next(fps))
+    monkeypatch.setattr(runstate, "context", lambda *a: "context after")
+    monkeypatch.setattr(cli, "cmd_check", lambda s, a: seen.append((a.fingerprint, a.context)))
+    assert prcheck("before") == 0 and seen == [("after", "context after")]
+    assert runstate.read_json("prcheck.json")["fingerprint"] == "after"
+    calls.clear()
+    assert prcheck("after") == 0 and calls == []
 
 
 def test_the_suite_beside(here, monkeypatch):

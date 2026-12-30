@@ -166,7 +166,7 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
         out.append((WARN, number, docnumber.RULE))
     if unformed:                                   # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f in unformed)
-                          + " not in the stored forms (page ranges, day spans, bill numbers): "
+                          + " not in the stored forms (page ranges, day spans, bill numbers, title case): "
                           "python3 -I tools/calforms.py", "cite-form"))
     if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
         out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
