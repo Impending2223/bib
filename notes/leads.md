@@ -7730,3 +7730,47 @@ Foreign:
 
 Places the sources do not give, left unset:
 - The Nehru talk of Oct. 21 (XXV, doc. 467); the July and Aug. 17 units of XIII, doc. 273; the Nov. 29 Dobrynin talk (XIV, doc. 252 n.5); Hassan with Tasca (XXIV, doc. 140); the June 1967 briefing paper and the May 18, 1966 agreement (XXVI, doc. 359); Giscard's stand and the German proposal of steady pressure (XIII, doc. 272); the July Soviet message to Israel (XIX, doc. 491).
+
+## FRUS Oct. 1967, Oct. 27-31 documents (frus-1967-10-8, merged Dec. 30, 2026; notes/book-checks/frus-1967-10-8-sonnet.md)
+
+Records not reached:
+- cal.1967-10-28.vietnam-buttercup: the text of the NLF letter is with Helms's memorandum of Oct. 30 (V, doc. 369 n.3), not printed there.
+- cal.1967-10-31.egypt: the text of Anderson's message is in the telegram of Oct. 31 (XIX, doc. 495 n.2), attached but not printed.
+
+Points to settle:
+- cal.1967-10-28.saudi-arabia-2: the telegram's sentence on Stewart Crawford does not say who aroused whose apprehensions (XXI, doc. 106).
+- cal.1967-07-24.trade, cal.1967-07-27.trade: the EDAC chairman and Commerce's EDAC member are not named (IX, doc. 190).
+- cal.1967-10-25.vietnam: the cosponsors of S. Res. 180; the Record of Oct. 25 and XXXIII, doc. 422 n.4 differ.
+## FRUS reading list 1967-11-1 (frus-1967-11-1, merged Dec. 30, 2026)
+- Telegrams 65128 and 65129 to Tel Aviv, Nov. 5 (Eugene Rostow to Harman on the Nasser-Anderson talk and Rusk-Kuznetsov), printed only in brief (XIX, doc. 505 n.2).
+- The Nov. 4 meeting with foreign policy advisers on the Bonins, named only as the file of the memorandum (XXIX, pt. 2, doc. 100 n.1; Johnson Library, Meeting Notes File).
+- USUN 1991, Goldberg with Hussein on Nov. 4, and USUN 1987 and 1990 on Riad, not printed in full (XIX, docs. 503 n.3, 507 n.4).
+- The Oct. 31 lunch's talk of the Bonins: no record found beyond the Daily Diary (XXIX, pt. 2, doc. 100 n.6).
+- USNATO telegram 164 of Oct. 31 on recognizing South Arabia, not printed (XXI, doc. 108 n.2).
+- Katzenbach's memorandum of Nov. 1 on the Grains Arrangement, not printed (IX, doc. 354 n.2).
+
+## FRUS reading list 1967-11-2 (frus-1967-11-2, merged Dec. 30, 2026; notes/book-checks/frus-1967-11-2-sonnet.md)
+
+- cal.1967-10-16.europe-and-the-alliance-4: the day and place of the Beaumarchais-Sahm talk (XIII, doc. 274).
+- cal.1967-11-01.middle-east-south-arabia: the day of the British Cabinet's decision, given only as "last week" (XXI, doc. 109).
+- cal.1967-11-06.europe-and-the-alliance: who Wilson, Manfull and Floyd are (XIII, doc. 274).
+- cal.1967-11-16.transition-and-staff-nsc: the day of Bromley Smith's note to Califano and of Califano's mark on it (IX, doc. 356).
+- Thurston's memorandum of Nov. 7 on Somalia: all 11 pages are not declassified (XXIV, doc. 343).
+
+## FRUS reading list 1967-11-3 (frus-1967-11-3, merged Dec. 30, 2026; notes/book-checks/frus-1967-11-3-sonnet.md)
+
+- Pike, *The Bunker Papers*, 234–41: Bunker's telegram of Nov. 8 in full (`To check` on the first line).
+- *Documents on Germany, 1944–1985*, 966–71: the Nov. 21 German reply.
+- Anderson's Cairo errand: telegrams 3908 and 950, and the Nov. 13 instruction to Bergus, not read.
+
+## FRUS reading list 1967-11-4 (frus-1967-11-4, merged Dec. 30, 2026; notes/book-checks/frus-1967-11-4-sonnet.md)
+
+- cal.1967-11-13.korea-4: Choi's talk with William Bundy (RG 59, Central Files 1967-69, POL 7 KOR S), not printed.
+- cal.1967-11-16.korea: Choi's talk with McNamara (RG 330, ISA Files, FRC 72 A 2468, KOREA 091.112), not printed.
+- cal.1967-11-13.korea: the other parts of the Rusk-Choe talks, on the UN, ROK internal developments, Japan, the summit and retaliation (XXIX, pt. 1, doc. 133 n.1), not printed.
+- cal.1967-11-14.middle-east-six-day-war-aftermath-4: Goldberg's comments, USUN telegram 2239 (XIX, doc. 525 n.3).
+- cal.1967-11-11.vietnam-saigon-3: Saigon telegram 10987 on appointments in Thieu's office.
+- cal.1967-11-03.west-germany: Meissner, Die deutsche Ostpolitik, pp. 230-231, and Rapacki's Luxembourg statement of Nov. 4 in the press.
+- cal.1968.trade-world: Stikker's report as printed by the United Nations.
+- cal.1967-11-12.middle-east-six-day-war-aftermath-6: the place and day of Anderson's talk with Metwally on Heikal's article.
+- cal.1967-11-13.trade-world-7: whether the "Miller" of IX, doc. 140, and the "Muller" of the same paragraph are one man.

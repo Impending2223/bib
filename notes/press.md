@@ -251,3 +251,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-09 | (Heikal; paper not named) | article | strategic conclusions from the June war | FRUS 1964–68, XIX, doc. 449 | frus-1967-09-5
 1967-10 | (the press; papers not named) | reports, late Oct. | Yamani advocating an association of Arab oil exporting countries | FRUS 1964–68, XXXIV, doc. 266 | frus-1967-09-5
 1967-10-08 | *New York Times* | editorial | Johnson not panicking before the protectionist lobby | FRUS 1964–68, VIII, doc. 372 | frus-1967-10-3
+1967-11-01 | (Egyptian press; papers not named) | accounts, by Nov. 1 | the Goldberg-Riad talks, misread, as Goldberg says | FRUS 1964–68, XIX, doc. 497 | frus-1967-11-1
+1967-11-03 | *New York Times* | article, by Nov. 3 | Anderson's Cairo talks as an official mission, a "joint declaration" mentioned (Rifa'i's account) | FRUS 1964–68, XIX, doc. 501 | frus-1967-11-1
+1967-11-03 | (Cairo press; papers not named) | ticker reports | severe criticism of American policy | FRUS 1964–68, XIX, doc. 501 | frus-1967-11-1
+1967-11-03 | United Press International | story (not run when noted) | Anderson in Cairo; Rostow asks the Washington bureau chief, who promises to try to kill it | FRUS 1964–68, XIX, doc. 500 n.1 | frus-1967-11-1
+1967-11-03 | *Wireless Bulletin* | item | conferees agree on foreign aid; overseas arms sales program to end June 30, 1968 | FRUS 1964–68, XXII, doc. 241 | frus-1967-11-1
+1967-11-11 | (press; papers not named) | despatches | Thiệu predicts holiday pauses of the lengths proposed | FRUS 1964–68, V, doc. 396 | frus-1967-11-4
+1967-11-11 | *Washington Star* | interview (O'Leary in Lima) | General Doig on the Mirage fighters | FRUS 1964–68, XXXI, doc. 500 n.3 | frus-1967-11-4
+1967-11-12 | *New York Times* | article from Cairo (in the *Herald Tribune*, Nov. 13) | Anderson plans to revisit Nasser soon, seemingly an official leak | FRUS 1964–68, XIX, doc. 525 | frus-1967-11-4
+1967-11-13 | (press; papers not named) | report | a cease-fire around Sanaa | FRUS 1964–68, XXI, doc. 461 | frus-1967-11-4

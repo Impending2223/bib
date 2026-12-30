@@ -4,7 +4,7 @@ Copy: the full text with footnotes (the reading list's text file), no page offse
 
 ## Cites held up (C29)
 
-No document of the list was cited in the calendar before, so no earlier cite was held up. Words and cites added to entries already in (the documents treat their units): XII 278 (cal.1967-11-13.economy), XIV 253 (the Nov. 3, 6 and 7 Soviet leadership entries), XXXIV 98 (cal.1967-08-14.press-and-broadcasting). Those words supplement the entries; no row differs.
+No document of the list was cited in the calendar before, so no earlier cite was held up. Words and cites added to entries already in (the documents treat their units): XII 278 (cal.1967-11-13.economy), XIV 253 (the Nov. 3, 6 and 7 Soviet leadership entries), XXXIV 98 (cal.1967-08-14.press-3, a cite). Those words supplement the entries; no row differs. V 391 and V 396 tell Kỳ on the holiday stand-down as one unit: V 396 is cited on cal.1967-11-07.vietnam-3.
 
 ## Passed over
 
@@ -16,9 +16,6 @@ The list was made by going through each document and its footnotes against the e
 | XIX 525 n.3 | Nov. 24, 1967 | Bergus sends Battle the copy of Nasser's message under cover | covering paper (C10); Battle's Dec. 8 letter is told |
 | XXII 242 n.1 | Nov. 23, 1967 | telegram 74044 transmits the Shah's letter to Tehran | covering paper (C10) |
 | XXXIV 98 n.4 | Aug. 15, 1967 | CA-1299 sends out the President's Aug. 14 message | covering paper (C10); the message is in the calendar |
-| XXIII 561 n.2 | Nov. 14, 1967 | marginal note that the Congo report was asked for the day before | routine (C11) |
-| XXII 242 | Aug. 1967 | the Shah recalls Johnson's words of welcome | recollection of a visit the calendar holds (C11) |
-| XXIX-2 106 | Nov. 15, 1967 | copies of the joint communiqué brought in | routine (C11) |
 | XIX 524 n.3 | 1967 | pointer to the General Assembly text of the summer | a reference to another document (C10, covering matter) |
 
 ## Leads
@@ -35,4 +32,3 @@ The list was made by going through each document and its footnotes against the e
 ### Points to settle
 - cal.1967-11-12.middle-east-six-day-war-aftermath-6: the place and day of Anderson's talk with Metwally on Heikal's article.
 - cal.1967-11-13.trade-world-7: whether the "Miller" of IX, doc. 140, and the "Muller" of the same paragraph are one man.
-- cal.1967-11-14.japan-15: who gave which gift at the Nov. 14 dinner.
