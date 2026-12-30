@@ -1,0 +1,30 @@
+patch: 2026-12-30-merge-aapd-1961-o2d
+by: Sonnet merger
+ops:
+- add-words:
+    id: cal.1961-03-22.austria
+    after: end
+    words: At the sitting the cabinet also decides on the British wish for German part in the Blue Streak launcher.
+    item: '[[w.aapd-1961]], no. 93, 439 n.9'
+- add-words:
+    id: cal.1961-05-18.portugal
+    after: end
+    words: The council also takes up equipment aid to Sudan.
+    item: '[[w.aapd-1961]], no. 111, 521 n.12'
+- add-words:
+    id: cal.1961-06-15.portugal
+    after: end
+    words: The council also takes up the provisions for equipment aid.
+    item: '[[w.aapd-1961]], no. 111, 521 n.14'
+- edit:
+    id: cal.1961-03-22.space-2
+    set:
+      part_of: cal.1961-03-22.austria
+- edit:
+    id: cal.1961-05-18.sudan
+    set:
+      part_of: cal.1961-05-18.portugal
+- edit:
+    id: cal.1961-06-15.west-germany-2
+    set:
+      part_of: cal.1961-06-15.portugal
