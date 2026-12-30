@@ -7794,7 +7794,7 @@ Open questions:
 - cal.1962-02-27.testing-25: W. Y. Smith to Taylor, Feb. 27, National Defense University, Taylor Papers, not reached.
 - cal.1962-02-28.testing-20: the Joint Chiefs' Feb. 28 comments, RG 330, not reached.
 - cal.1962-02-22.china, cal.1962-03-03.china: telegrams 1114 and 1337 and airgram A-496, Central Files 611.93, not reached.
-- cal.1962-07.testing: the Inspection Study Group's report, FRUS 1961-63, VII, doc. 207, on a later reader's list or to be read.
+- cal.1962-07.testing-3: the Inspection Study Group's report, FRUS 1961-63, VII, doc. 207, on a later reader's list or to be read.
 - cal.1962-03-02.testing-7: Kennedy's reply to Macmillan (telegram 4608 to London), and Wright's Feb. 3 memorandum (not found by the editors).
 - cal.1962-03-01.testing-10: Foster's Feb. 28 memorandum and Parker's charts (not found by the editors); Seaborg, Journal, III, and Kaysen's memorandum for the record, Kennedy Library.
 
