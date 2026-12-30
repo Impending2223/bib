@@ -33,8 +33,9 @@ STYLE
     them in the line as it then stands (locate), readies the entry (ensure), and cuts where it must (name).
 10. `add-words` puts new words into the line as a part of their own (add_words), with their own source: no earlier
     source is made to support them, and two readers adding to one entry do not conflict.
-11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses states
-    nothing. One that changes or removes words already in the line states `kind: reword` (no number, no date and no
+11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses is refused
+    unless the new line marks them as a part of their own (the owner, Dec. 29, 2026: new text and citations "separated
+    from the old mechanically, into footnoted blocks"): `add-words` does it. One that changes or removes words already in the line states `kind: reword` (no number, no date and no
     tagged person's name changes), `kind: correct` (the same edit adds to the note the sentence that names the
     settling record), or `kind: expand` (R8a: the line rewritten fuller from the record the note cites first, which
     stays in the note; numbers, dates and names may change, and no sentence is added: the owner, Nov. 30, 2026, of
@@ -393,8 +394,11 @@ def edit_problems(old, new_line, body, names=()):
     kept = [u for u in olds if u in news]
     was = [u for u in olds if u not in news]              # units changed or removed
     now = [u for u in news if u not in olds]              # units changed or new
-    if not was:
-        return []                                         # only new words: an addition (R33a), free
+    if not was:                                           # only new words: a part of their own, with their source
+        if len(strip(new_line)[1]) > len(old.get("cuts") or []):
+            return []
+        return ["the edit only adds words to the line, and nothing parts them or their source from what stood there: "
+                "write add-words (tools/bib/addops.py), which marks them as a part of their own under their own source"]
     kind = body.get("kind")
     if kind not in ("reword", "correct", "expand"):
         return ["the edit changes words already in the line: state kind: reword (the same facts in other words), "

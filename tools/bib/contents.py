@@ -178,7 +178,7 @@ KINDS = {
     "boxscore": lambda k: _boxscore(k),                                        # boxscores.py
     "election": _election,                     # congress.election_day: the electors, Congress, the State elections
     "governors": lambda k: f"Governors, {fmt(k)}",                              # governors.py
-    "legislatures": lambda k: f"State legislatures {k}",                        # legislatures.py
+    "legislatures": lambda k: f"State legislatures {k}" if len(str(k)) == 4 else f"State legislatures, {fmt(k)}",   # legislatures.py
     "statefin": lambda k: f"State finance, fiscal {k}",                         # statefin.py
     "budget": lambda k: f"Budget, fiscal {k}",                                  # budgets.py
     "debt-limits": lambda k: "Debt limit acts",                                 # budgets.py

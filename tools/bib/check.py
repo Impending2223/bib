@@ -103,6 +103,11 @@ def title_case_left(d, path=""):
     return out
 
 
+# "The risks are told apart.": words on where our own entries tell a thing (the owner, Dec. 29, 2026; told_apart.py)
+POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )?parts?)\b|"
+                     r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])")
+
+
 def entry_problems(series, lst, sec, e, idx=None, threads=None):
     """(level, message, rule) for one entry, as `run` holds every entry; tools/bib/patchcheck.py holds the entries a
     patch adds or edits to the same rules, by this function. The order of a section's dates is `run`'s alone."""
@@ -146,6 +151,14 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
     msg = docnumber.finding(e)
     if msg:
         out.append((WARN, msg, docnumber.RULE))
+    from . import citeform                         # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
+    if citeform.problems(e):
+        out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f, _ in citeform.problems(e))
+                          + " not in the stored forms (page ranges, day spans, bill numbers): "
+                          "python3 -I tools/calforms.py", "cite-form"))
+    if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
+        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
+                          "(python3 -I tools/told_apart.py --write)", "told-apart"))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))
@@ -270,12 +283,15 @@ def run(series, only=None):
                 for to in store.as_list(te.get("see_also")):  # a statement's See also line (calsplit.py, STYLE 11)
                     if to not in threads or threads[to].get("see") or to == t:
                         add(ERROR, f"{lst.key}.thread.{t}", f"see_also: {to!r} is not another thread")
+                for to in store.as_list(te.get("inherits")):  # a thread of every country's (threads.py, STYLE 11)
+                    if to not in threads or threads[to].get("see") or t in lst.thread_line(to):
+                        add(ERROR, f"{lst.key}.thread.{t}", f"inherits: {to!r} is not another thread")
             for t, te in threads.items():           # a subthread names a thread that exists, and not itself
                 par = te.get("parent")
                 if par and (par not in threads or t in lst.thread_line(par)):
                     add(ERROR, f"{lst.key}.thread.{t}", f"parent {par!r} is not a thread (or comes round to itself)")
             for t in threads:
-                if t not in members and not threads[t].get("see"):
+                if t not in members and not threads[t].get("see") and not threads[t].get("inherits"):
                     add(WARN, f"{lst.key}.thread.{t}", "thread has no entries", "thread-empty")
             # a thread with more than THREAD_SIZE entries of its own (`thread:` it, not its subthreads') in one part
             # of the calendar (a `split:` part, a year's page): a prompt to split it, never a rule (volume.md, section 2)
@@ -690,7 +706,8 @@ def run(series, only=None):
 BLANKET = re.compile(r"(minor|passed over)[^.\n]{0,40}\bthroughout\b|not listed event by event", re.I)
 
 
-THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert Kennedy": "Kennedy"}
+THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert Kennedy": "Kennedy",
+                  "John Kennedy": "Kennedy, John"}
 
 
 def thread_key(lst, slug):

@@ -647,6 +647,10 @@ def _name_chars(series):
         for k, r in lives.register().items():
             if isinstance(r, dict) and r.get("chars"):
                 out.setdefault(k, r["chars"])
+        from . import nametip                   # and those Wikidata gives (sources/names-native.tsv)
+        for k, (n, lang) in nametip.native().items():
+            if lang in nametip.CJK_LANGS:
+                out.setdefault(k, n.replace(" ", ""))
         series._cjk_names = out
     return series._cjk_names
 
@@ -818,7 +822,7 @@ def page_rows(series, lst):
     return cache[lst.key]
 
 
-_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh", "_first_terms")
+_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh", "_first_terms", "_first_full")
 
 
 @contextlib.contextmanager

@@ -8,8 +8,8 @@ STYLE
  1. The tags. `a:place:<key>` for each row of the gazetteer (sources/places.yaml) the line (`c`) names: a city, a
     U.S. State, a province of China (in Pinyin or in its characters), a region (a Land or Bezirk of the two Germanys, a
     State of India, Viet Bac: rows `kind: region`). `a:polity:<code>` for each nation of sources/polities.yaml the line
-    names by name (its register name less its gloss, and the names of NATION_NAMES); never by an adjective ("Soviet")
-    or an abbreviation ("U.S."), which name an actor more often than a place. The form leaves room for the persons
+    names by name (its register name less its gloss, and the names of NATION_NAMES), or by its adjective or its thread
+    (STYLE 9); never by an abbreviation ("U.S."). The form leaves room for the persons
     (`a:name:<key>`) and for `p:` tags beside them. Stored, never shown on the site.
  2. How a name is found: whole words, case kept, the longest name first over all the names at once ("West Berlin" is
     not also Berlin; "New Mexico" is not Mexico; "Republic of China" is not China); a title's words (italics) and a
@@ -27,6 +27,26 @@ STYLE
     list for the second pass by eye (tools/places/about.py writes it): the eye adds the tag, or leaves it off.
  4. An entry's `a:place:` and `a:polity:` tags are replaced by what its line names now, in the order met; its other tags
     are kept. A second run changes nothing.
+ 5. An agreement, a conference, a plan or a spirit called by a city ("the Geneva Agreements", "the Bandung principles",
+    "the Warsaw Pact") is no naming of the city (CALLED); nor is a man or a street of the name ("Val Washington", "Phố
+    Huế"), nor "ancient Rome" (PART_OF_BEFORE). The owner, Dec. 29, 2026.
+ 6. `i:place:<key>`, `i:polity:<code>`: a place the line does not name but concerns: implied (Capitol Hill, the site of
+    a body named) or addressed (the state a note is sent to). A reader sets them, by patch or by hand; the "Places:" line
+    reads them as `a:` tags (placepages.where), and no run here drops them. `x:place:<key>`, `x:polity:<code>`: a name
+    the line gives that is no place of the entry's; no `a:` tag is made of it. Neither is shown.
+ 7. The seat (seat): an entry of a U.S. thread that tells a sitting, vote or bill of either house of Congress, a
+    committee's hearing or report, or an act on Capitol Hill, and has no place field, lies at Washington: the run adds
+    `i:place:washington`.
+ 8. An exempt name the words beside it settle (settled): "Washington" is the city but as a man's or the State's; a
+    nation or city abroad whose name is a man's too (ABROAD) is itself in another country's thread; one two nations bear
+    (TWO_NATIONS) no preposition settles, nor "in Germany" where the line speaks of the East (EAST); any other after "in",
+    "at", "near" and the like, or alone at the head ("Montgomery. ") or with its State ("Montgomery, Ala."), is the place.
+ 9. A nation implied (the owner, Dec. 29, 2026: "places by necessary implication"; "a mechanical "addressed" tag applied
+    to all entries in relevant threads"): the nation whose name the entry's own thread, or the nearest thread over it,
+    bears ("Burma"; "China: Agriculture"); and the nation of an adjective in the line ("the Congolese negotiators",
+    "Soviet missiles"; NATION_OF), but where the word is part of another thing's name or says a language or a descent
+    (NOT_NATION_AFTER, NOT_NATION_BEFORE). An adjective two nations share ("German", "Korean", "Indian", "Dominican",
+    "Guinean") implies none. They are `a:polity:` tags like the rest, and an `x:` tag takes one off.
 """
 import re
 
@@ -60,10 +80,77 @@ AMBIGUOUS = {"Korea", "Vietnam", "Viet Nam", "Germany", "Jordan", "Chad", "Holla
 EXEMPT_IF_LINE = {"Congo": ("Brazzaville",)}
 NOT_AFTER = {"Guinea": ("New", "Portuguese", "Spanish", "Equatorial", "Papua", "French")}
 # A place's name inside the name of another thing (STYLE 3): the words before it, or after it, that make the longer name.
-PART_OF_BEFORE = {"Columbia": ("District of", "British", "Radio")}
+PART_OF_BEFORE = {"Columbia": ("District of", "British", "Radio"), "Huế": ("Phố", "phố"), "Moscow": ("Warren",),
+                  "Houston": ("Sam",), "Rome": ("ancient", "Treaty of"), "Paris": ("Treaty of",),
+                  "Washington": ("Val", "George", "Martha", "Booker", "Walter", "Bennetta", "T.", "Fort", "Port", "Mount"), "Berlin": ("Isaiah", "Irving"),
+                  "London": ("Kurt", "Jack"), "Lincoln": ("Abraham", "President", "Evelyn", "Mrs.")}
+# A pact, a meeting or a manner of thinking called by the city (STYLE 5).
+CALLED = re.compile(r"^(?:['’]s)? ?(?:\d{4} )?(?:[Aa]greements?|[Aa]ccords?|[Pp]rotocols?|[Pp]rinciples?|[Dd]eclarations?|[Tt]reat(?:y|ies)|[Pp]acts?|"
+                    r"[Ss]pirit|[Ff]ormula|Conferences?|Conventions?|[Cc]ommuniqu[eé]|[Pp]rogram(?:me)?|Club|"
+                    r"Post|Evening|Star|Monument|Daily|News|Times|Herald|Tribune|Street|Avenue|[Ss]ettlement)\b")
 PART_OF_AFTER = {"Independence": ("Day", "Palace", "Hall", "Square", "Avenue", "Party"),
                  "Madison": ("Square", "Avenue"), "Riverside": ("Church", "Drive"), "Mobile": ("Riverine",)}
-PART_OF_ANY_AFTER = ("County", "Parish")
+PART_OF_ANY_AFTER = ("County", "Parish", "Hall", "Street", "Road")
+
+
+# An exempt name the words beside it settle (STYLE 8).
+STATES = (r"Ala\.|Ariz\.|Ark\.|Cal(?:if)?\.|Colo\.|Conn\.|Del\.|Fla\.|Ga\.|Ill\.|Ind\.|Kans?\.|Ky\.|La\.|Me\.|Md\.|Mass\.|Mich\.|Minn\.|Miss\.|Mo\.|Mont\.|"
+          r"Neb\.|Nev\.|N\.H\.|N\.J\.|N\.M\.|N\.Y\.|N\.C\.|N\.D\.|Okla\.|Oreg?\.|Pa\.|R\.I\.|S\.C\.|S\.D\.|Tenn\.|Tex\.|Vt\.|Va\.|Wash\.|W\. ?Va\.|Wisc?\.|Wyo\.|"
+          r"Ohio|Iowa|Utah|Texas|Oregon|Idaho|Maine|Hawaii|Alaska")
+STATE_AFTER = re.compile(rf"^, (?:{STATES})(?=\W|$)")
+AFTER_AT = re.compile(r"^(?:[.,;:)]|$| (?!and\b|[A-Z(]))")
+ABROAD = {"Jordan", "Chad", "Aden", "Goa", "Oran", "Colombo", "Holland"}
+CITY_ALWAYS = {"Washington"}
+TWO_NATIONS = {"Korea", "Vietnam", "Viet Nam", "Punjab"}      # "in Korea" does not say which
+# "in Germany" is the Federal Republic, but where the line speaks of the East, of the Reich, or of Germany as a whole
+EAST = re.compile(r"\bEast|\bUlbricht|\bPankow|\bDDR\b|\bGDR\b|\bHitler|\bNazi|\bReich\b|[Rr]eunifi|\b19[1-4]\d\b|\bboth\b|\btwo Germ"
+                  r"|(?:Soviet|Russian)s?(?:['’]s?)? (?:[Tt]roops|[Ff]orces|[Dd]ivisions|[Aa]rm(?:y|ies)|[Mm]issiles)")
+
+
+
+
+def settled(name, before, after, us):
+    """True where an exempt name is the place (STYLE 8). us: the entry is a U.S. thread's (None: not known)."""
+    if name in TWO_NATIONS or (name == "Germany" and EAST.search(before + name + after)):
+        return False
+    if name in CITY_ALWAYS:
+        return not re.match(r"(?:['’]s)? (?:State|Territory|Gov\.|Irving|Platt)\b", after)
+    if name in ABROAD and us is False:
+        return not re.search(r"[A-Z][\w.]*\s$", before) or bool(re.search(r"[.:;]\s$", before))
+    if STATE_AFTER.match(after) or (not before and after.startswith(". ")):
+        return True
+    m = re.search(r"\b(?:in|at|near|outside|around|visits?|leaves?|reach(?:es)?|northern|southern|eastern|western)\s$", before, re.I)
+    return bool(m) and bool(AFTER_AT.match(after)) and not re.match(r"['’]s\b", after)
+
+
+# A nation's adjective -> its code (STYLE 9).
+NATION_OF = {a: k for k, v in {
+    "af": "Afghan", "al": "Albanian", "dz": "Algerian", "ar": "Argentine", "au": "Australian", "at": "Austrian", "be": "Belgian",
+    "bo": "Bolivian", "br": "Brazilian", "bg": "Bulgarian", "bu": "Burmese", "kh": "Cambodian", "ca": "Canadian", "lk": "Ceylonese",
+    "cl": "Chilean", "co": "Colombian", "zr": "Congolese", "cu": "Cuban", "cy": "Cypriot", "cs": "Czechoslovak|Czechoslovakian",
+    "dk": "Danish", "ec": "Ecuadorean|Ecuadorian", "uar": "Egyptian", "et": "Ethiopian", "fi": "Finnish", "fr": "French", "gh": "Ghanaian",
+    "gr": "Greek", "gt": "Guatemalan", "ht": "Haitian", "hn": "Honduran", "hu": "Hungarian", "id": "Indonesian", "ir": "Iranian",
+    "iq": "Iraqi", "il": "Israeli", "it": "Italian", "jm": "Jamaican", "jp": "Japanese", "jo": "Jordanian", "ke": "Kenyan",
+    "kw": "Kuwaiti", "la": "Lao|Laotian", "lb": "Lebanese", "ly": "Libyan", "ml": "Malian", "mr": "Mauritanian", "mx": "Mexican",
+    "mn": "Mongolian", "ma": "Moroccan", "np": "Nepalese|Nepali", "ni": "Nicaraguan", "ng": "Nigerian", "dprk": "North Korean",
+    "drv": "North Vietnamese", "no": "Norwegian", "pk": "Pakistani", "pa": "Panamanian", "py": "Paraguayan", "pe": "Peruvian",
+    "ph": "Philippine|Filipino", "pl": "Polish", "pt": "Portuguese", "rh": "Rhodesian", "ro": "Rumanian|Romanian", "sa": "Saudi",
+    "sn": "Senegalese", "so": "Somali", "za": "South African", "rok": "South Korean", "rvn": "South Vietnamese", "ussr": "Soviet|Soviets|Russian|Russians",
+    "es": "Spanish", "sd": "Sudanese", "se": "Swedish", "ch": "Swiss", "sy": "Syrian", "th": "Thai", "tn": "Tunisian", "tr": "Turkish",
+    "uk": "British", "uy": "Uruguayan", "ve": "Venezuelan", "de": "West German", "ddr": "East German", "ye": "Yemeni",
+    "yu": "Yugoslav|Yugoslavian", "prc": "Chinese", "nl": "Dutch", "is": "Icelandic", "ie": "Irish", "roc": "Chinese Nationalist|Nationalist Chinese",
+}.items() for a in v.split("|")}
+NATION_ADJ = re.compile(r"(?:(?<![\w-])|(?<=\b[Aa]nti-)|(?<=\b[Pp]ro-))(?:" + "|".join(sorted(map(re.escape, NATION_OF), key=len, reverse=True)) + r")(?![\w-])")
+NOT_NATION_AFTER = re.compile(r"^(?:['’]s? | )?(?:Americans?|Canadians?|Columbia|Honduras|Guiana|Guinea|Togo|Somaliland|Cameroons?|Catholics?|"
+                              r"Quarter|Room|Lick|Hill|Congo|Sudan|Equatorial|Polynesia|Cypriots?|language|speak\w*|text|"
+                              r"restaurant|cuisine|cooking|food|wine|toast|horn|doors?|cheese|accent|descent|origin|ancestry|name|word|gives?|"
+                              r"has|roulette|Tea|Orthodox|prints?|reads?|says?|Harlem|West Indies|Broadcasting|Petroleum|Leyland|Airways|and Creole|Embassy Row|War\b(?! Min| Off))\b")
+NOT_NATION_BEFORE = re.compile(r"(?:\b(?:[Ii]n|into|from|speaks?|speaking|of|knows?|knowing|learn\w*|stud\w+|teach\w*|(?:French|English|German|Spanish) and|good|fluent|perfect|poor|the paper's|Pennsylvania|Overseas|overseas|the|[Aa]nti|pro|ethnic|born)|[\w.]+-) $")
+LANGUAGE_AFTER = re.compile(r"^(?:[.,;:)]|$| (?:and|or|as|by|on|the|a|to|at)\b)")
+
+
+SETTLES = ("a person's name (NAMED_PEOPLE)", "a tagged person's surname", "names two places, or a man", "under four letters")
+CALLED_WHY = "a pact, a meeting or the like called by the city"
 
 
 def part_of(name, before, after):
@@ -136,16 +223,39 @@ def surnames(series):
     return out
 
 
+class Names:
+    """One pattern of all the names, the longest first (STYLE 2), as a compiled pattern's finditer; a word that begins no
+    name is passed over without trying them (some three thousand)."""
+
+    def __init__(self, names):
+        by = {}
+        for n in sorted(names, key=len, reverse=True):
+            by.setdefault(re.match(r"\w+|\W", n).group(0), []).append(n)
+        self.by = {w: re.compile(rf"(?:{'|'.join(map(re.escape, ns))})(?![\w-])") for w, ns in by.items()}
+        self.word = re.compile(r"(?<![\w-])\w+|(?<![\w-])[^\w\s-]")
+
+    def finditer(self, text):
+        at = 0
+        for w in self.word.finditer(text):
+            rx = self.by.get(w.group(0)) if w.start() >= at else None
+            m = rx.match(text, w.start()) if rx else None
+            if m:
+                at = m.end()
+                yield m
+
+
 class Index:
     """The names a line may give a place, one pattern (STYLE 2), and which are exempt (STYLE 3)."""
 
     def __init__(self, series=None, people=None, common=None):
-        from . import placepages
+        from . import placepages, places
         self.of = {}                                     # name -> (namespace, key)
         for n, k in _gazetteer_names().items():
             self.of[n] = (NS_PLACE, k)
         for n, k in _nation_names().items():
-            self.of.setdefault(n, (NS_POLITY, k))
+            r = places.get(self.of[n][1]) if n in self.of else None
+            if r is None or r.get("kind") not in ("state", "region"):      # a nation with a row of its own (Belgium) is the nation
+                self.of[n] = (NS_POLITY, k)
         people = surnames(series) if people is None else set(people)
         self.why = {}                                    # name -> the reason it is exempt
         for n in self.of:
@@ -157,16 +267,42 @@ class Index:
                 self.why[n] = "names two places, or a man"
             elif n in people and self.of[n][0] == NS_PLACE:
                 self.why[n] = "a tagged person's surname"
+        self.cities = {n for n, (ns, k) in self.of.items() if ns == NS_PLACE    # a city's or town's name (STYLE 5)
+                       and (places.get(k) or {}).get("kind") not in ("state", "region")}
         common = common_words(series) if common is None else set(common)
         self.common = {n for n, (ns, _) in self.of.items()       # a place's one word, a word of the language too
                        if ns == NS_PLACE and " " not in n and n.lower() in common and n not in self.why}
-        alts = "|".join(re.escape(a) for a in sorted(self.of, key=len, reverse=True))
-        self.rx = re.compile(rf"(?<![\w-])(?:{alts})(?![\w-])") if self.of else None
+        self.rx = Names(self.of) if self.of else None
         self.provinces = {}                              # a province of China's unit -> its gazetteer key
         from . import cnmap
         for k, p in cnmap.gazetteer().items():
             if p.get("area") and p.get("unit"):
                 self.provinces.setdefault(p["unit"], k)
+
+
+def implied(e, text, nation):
+    """The codes of the nations an entry implies, its thread's (`nation`) and its adjectives' (STYLE 9)."""
+    out = [nation] if nation else []
+    for m in NATION_ADJ.finditer(text):
+        before, after = text[:m.start()], text[m.end():]
+        if NOT_NATION_AFTER.match(after):                          # Greek and Turkish Cypriots are of Cyprus
+            continue
+        if NOT_NATION_BEFORE.search(before) and LANGUAGE_AFTER.match(after) and m.group(0) not in ("Soviets", "Russians"):
+            continue                                                # "in French", "from the Spanish"
+        out.append(NATION_OF[m.group(0)])
+    return [NS_POLITY + k for k in dict.fromkeys(out)]
+
+
+def thread_nations(cal, idx):
+    """{thread: the code of the nation its name, or that of the nearest thread over it, is} (STYLE 9)."""
+    T, out = cal.threads() if hasattr(cal, "threads") else {}, {}
+    for t in T:
+        for x in reversed(cal.thread_line(t)):
+            hit = idx.of.get(str((T.get(x) or {}).get("s")).split(":")[-1].strip())
+            if hit and hit[0] == NS_POLITY:
+                out[t] = hit[1]
+                break
+    return out
 
 
 def _text(c):
@@ -197,7 +333,7 @@ def held(e):
     return out
 
 
-def about(e, idx):
+def about(e, idx, us=None):
     """(tags, exempt): the `a:` tags an entry's line gives, in the order met (STYLE 1, 2, 4), and the exempt names it
     holds that its own places do not settle, [(name, tag, reason, the words around it)]."""
     from . import placepages
@@ -207,12 +343,14 @@ def about(e, idx):
         name = m.group(0)
         ns, k = idx.of[name]
         tag = ns + k
-        if tag in tags:
+        if tag in tags or "x:" + tag[2:] in (e.get("tags") or []):
             continue
         before = text[:m.start()].split()
         if before and before[-1] in NOT_AFTER.get(name, ()):
             continue
         why = idx.why.get(name)
+        if why is None and name in idx.cities and CALLED.match(text[m.end():]):
+            why = CALLED_WHY
         if why is None and part_of(name, text[:m.start()], text[m.end():]):
             why = "a word of a longer name that names another thing"
         if why is None and any(w in text for w in EXEMPT_IF_LINE.get(name, ())):
@@ -220,6 +358,8 @@ def about(e, idx):
         if why is None and name in idx.common and (re.search(r'(?:^|[.!?]["\']?\s+|["(]\s*)$', text[:m.start()])
                                                    or text[:m.start()].count('"') % 2):
             why = "a word of the language, at a sentence's head or in a quotation"
+        if why in SETTLES and settled(name, text[:m.start()], text[m.end():], us):
+            why = None
         if why:
             if have is None:
                 have = held(e)
@@ -234,6 +374,30 @@ def about(e, idx):
         if k and NS_PLACE + k not in tags:
             tags.append(NS_PLACE + k)
     return tags, exempt
+
+
+# STYLE 7: the acts of Congress and its committees, by their usual words.
+_BODY = (r"(?:the )?(?:U\.S\. )?(?:House|Senate|Congress|(?:House|Senate|Joint)(?: [A-Z][\w'’]+| and| on| of| the){1,7}? (?:[Cc]ommittee|[Ss]ubcommittee)|"
+         r"House (?:Rules|Banking|Judiciary|Appropriations|Armed Services|Foreign Affairs|Labor|Commerce|Agriculture)|"
+         r"Senate (?:Rules|Banking|Judiciary|Appropriations|Armed Services|Foreign Relations|Labor|Commerce|Finance|Interior)|Ways and Means)")
+_ACT = (r"(?:passes|passed|rejects?|rejected|adopts?|adopted|votes?|voted|kills?|recommits?|tables?|tabled|approves?|approved|confirms?|confirmed|reports?|"
+        r"reported|orders|clears?|cleared|opens|opened|convenes?|adjourns?|debates?|hears|agrees|sustains|overrides|refuses|sends|resumes|begins|cuts|adds|restores|invokes)")
+SEAT = re.compile(rf"\bCapitol Hill\b|\bthe (?:House|Senate) floor\b|\b{_BODY}(?:,[^.;:]{{0,60}},)? {_ACT}\b|\b(?:House|Senate) hearings?\b|"
+                  r"voteview\.com/rollcall|\bbills? introduced\b|\bCleared: ")
+SEAT_NOT = re.compile(r"(?:Texas|Mississippi|Alabama|Georgia|Virginia|State|New York|California|Louisiana|Maryland|Florida|Carolina|Ohio|Michigan|Illinois|Indiana|Albany|Tennessee"
+                      r"|Arkansas|Kansas|Pennsylvania|Hawaii|Jersey|Philippine|French|Belgian|legislature|Legislature|Assembly)")
+
+
+def seat(e, us):
+    """True where the entry is Congress's, by its line, and has no place of its own (STYLE 7). us: its thread is a U.S. one."""
+    from . import places
+    c = str(e.get("c") or "")
+    if not us or str(e.get("thread")).startswith("elections") or places.keys(e) or re.match(r"(?:The President|Eisenhower|Kennedy|Johnson|Nixon) signs", c) \
+            or not SEAT.search(c) or SEAT_NOT.search(_text(c)[:160]):
+        return False
+    tags = {str(t) for t in e.get("tags") or []}
+    return not any(t.startswith("a:place:") for t in tags) and not tags & {"i:place:washington", "x:place:washington", "city:washington", "place:washington"} \
+        and not any(t.startswith(("city:", "place:")) for t in tags)
 
 
 def apply(e, tags):

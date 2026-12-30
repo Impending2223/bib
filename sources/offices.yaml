@@ -1,0 +1,145 @@
+# Offices a calendar line names without naming the man ("the King", "the Attorney General"), and who held each, 1960-1974.
+# Form: offices.<office>:
+#   words    the words that settle the office by themselves, in any thread
+#   short    words that hold only for an entry whose thread is in `threads`
+#   threads  the threads (lists/cal/th.yaml slugs) where one person held the office and `short` means it
+#   holders  in order: key (the name: key), from, to (both days inclusive; no `to`: still in office after 1974),
+#            acting: true where he only acted, src (where the dates were looked up: wikidata:Q..., wikipedia:en:TITLE,
+#            or a FRUS volume's list of persons as held in sources/frus-names/).
+# A day two men share is a day of succession: read the entry. A line about another country's officer of the same title
+# (a State's Attorney General or Secretary of State, a British Defence Secretary) is not covered: check before tagging.
+# The congo thread is left out for "the King": there it is the King of the Belgians in one line and of Morocco in another.
+offices:
+  un-secretary-general:
+    words: ['the UN Secretary-General', 'the U.N. Secretary-General', 'the Secretary-General of the United Nations']
+    short: ['the Secretary-General', 'the Secretary General']
+    threads: [united-nations, laos, congo, congo-lumumba, cyprus, middle-east-six-day-war, middle-east-six-day-war-aftermath, middle-east-yemen, soviet-union-un, west-new-guinea, india-and-china-kashmir, south-africa]
+    holders:
+      - {key: hammarskjold-dag, from: '1953-04-10', to: '1961-09-18', src: 'wikidata:Q1267'}
+      - {key: u-thant, from: '1961-11-03', to: '1971-12-31', src: 'frus-names: u-thant (acting from Nov. 3, 1961); wikidata:Q1264'}
+      - {key: waldheim-kurt, from: '1972-01-01', src: 'wikidata:Q1260'}
+  king-of-laos:
+    words: ['the King of Laos', 'the Lao King']
+    short: ['the King']
+    threads: [laos]
+    holders:
+      - {key: sisavang-vong, from: '1904-04-28', to: '1959-10-29', src: 'wikidata:Q379794'}
+      - {key: savang-vatthana, from: '1959-10-29', to: '1975-12-02', src: 'wikidata:Q379797'}
+  king-of-cambodia:
+    words: ['the King of Cambodia', 'the Cambodian King']
+    short: ['the King']
+    threads: [cambodia]
+    holders:
+      - {key: suramarit-norodom, from: '1955-03-02', to: '1960-04-03', src: 'wikidata:Q1779614'}
+  king-of-morocco:
+    words: ['the King of Morocco', 'the Moroccan King']
+    short: ['the King']
+    threads: [morocco, africa-algeria-morocco]
+    holders:
+      - {key: mohammed-v, from: '1957-08-14', to: '1961-02-26', src: 'wikipedia:en:Mohammed V of Morocco'}
+      - {key: hassan-ii, from: '1961-02-26', src: 'wikipedia:en:Hassan II of Morocco'}
+  king-of-thailand:
+    words: ['the King of Thailand', 'the Thai King']
+    short: ['the King']
+    threads: [thailand]
+    holders:
+      - {key: bhumibol-adulyadej, from: '1946-06-09', src: 'wikidata:Q855252'}
+  king-of-nepal:
+    words: ['the King of Nepal', 'the Nepalese King']
+    short: ['the King']
+    threads: [nepal]
+    holders:
+      - {key: mahendra-bir-bikram-shah-deva, from: '1955-03-13', to: '1972-01-31', src: 'wikidata:Q313110'}
+      - {key: birendra-bir-bikram-sha-dev, from: '1972-01-31', src: 'wikidata:Q162306'}
+  king-of-jordan:
+    words: ['the King of Jordan', 'the Jordanian King']
+    short: ['the King']
+    threads: [jordan, middle-east-samu, middle-east-six-day-war, middle-east-six-day-war-aftermath]
+    holders:
+      - {key: hussein-ibn-talal, from: '1952-08-11', src: 'wikidata:Q146906'}
+  king-of-belgium:
+    words: ['the King of the Belgians', 'the Belgian King']
+    short: []
+    threads: []
+    holders:
+      - {key: baudouin, from: '1951-07-17', src: 'wikidata:Q12976'}
+  shah-of-iran:
+    words: ['the Shah']
+    short: []
+    threads: []
+    holders:
+      - {key: pahlavi-mohammed-reza, from: '1941-09-16', src: 'wikidata:Q128245'}
+  dalai-lama:
+    words: ['the Dalai Lama']
+    short: []
+    threads: []
+    holders:
+      - {key: dalai-lama, from: '1940-02-22', src: 'wikidata:Q17293'}
+  us-attorney-general:
+    words: ['the U.S. Attorney General']
+    short: ['the Attorney General']
+    threads: [civil-rights-bill, voting-rights, king, civil-rights-the-executive, civil-rights-organizations, robert-kennedy, crime-and-hijacking, crime-and-hijacking-maheu, immigration, court, desegregation-schools, georgia-albany, cuba, intelligence, defense, soviet-union, vietnam, congress, economy, assassination, press, republican-party-congress, elections-1960, baker]
+    holders:
+      - {key: rogers-william-p, from: '1957-10-23', to: '1961-01-20', src: 'wikidata:Q433180'}
+      - {key: kennedy-robert-f, from: '1961-01-20', to: '1964-09-03', src: 'wikidata:Q25310'}
+      - {key: katzenbach-nicholas, from: '1964-09-04', to: '1966-11-28', src: 'wikipedia:en:United States Attorney General (acting until Jan. 28, 1965)'}
+      - {key: clark-ramsey, from: '1966-11-28', to: '1969-01-20', src: 'wikipedia:en:United States Attorney General (acting until Mar. 10, 1967)'}
+      - {key: mitchell-john-n, from: '1969-01-20', to: '1972-02-15', src: 'wikipedia:en:United States Attorney General'}
+      - {key: kleindienst-richard-g, from: '1972-02-15', to: '1973-04-30', src: 'wikipedia:en:United States Attorney General'}
+      - {key: richardson-elliot-l, from: '1973-05-25', to: '1973-10-20', src: 'wikipedia:en:United States Attorney General'}
+      - {key: bork-robert-h, from: '1973-10-20', to: '1974-01-04', acting: true, src: 'wikipedia:en:United States Attorney General'}
+      - {key: saxbe-william-b, from: '1974-01-04', to: '1975-02-02', src: 'wikidata:Q1334578'}
+  us-secretary-of-state:
+    words: ['the U.S. Secretary of State']
+    short: ['the Secretary of State']
+    threads: [foreign-aid, transition-and-staff, transition-and-staff-nsc, testing, latin-america, defense, laos, cuba, cuba-bay-of-pigs, intelligence, antisubversion, berlin-and-vienna, africa, congo, soviet-union-un, soviet-union, trade, west-germany]
+    holders:
+      - {key: herter-christian-a, from: '1959-04-22', to: '1961-01-20', src: 'wikidata:Q240274'}
+      - {key: rusk-dean, from: '1961-01-21', to: '1969-01-20', src: 'wikidata:Q313258'}
+      - {key: rogers-william-p, from: '1969-01-22', to: '1973-09-03', src: 'wikidata:Q433180'}
+      - {key: kissinger-henry-a, from: '1973-09-22', src: 'wikidata:Q66107'}
+  us-secretary-of-defense:
+    words: ['the U.S. Secretary of Defense']
+    short: ['the Secretary of Defense', 'the Defense Secretary']
+    threads: [defense, vietnam, vietnam-macv, vietnam-air-war, intelligence, testing, antisubversion, space, defense-missiles, transition-and-staff-nsc, japan, middle-east, iran, laos, cuba, cuba-bay-of-pigs, korea, yugoslavia, latin-america, latin-america-panama, cities-and-housing, foreign-aid, congo, saudi-arabia, middle-east-six-day-war]
+    holders:
+      - {key: gates-thomas-s-jr, from: '1959-12-02', to: '1961-01-20', src: 'wikidata:Q1361114'}
+      - {key: mcnamara-robert-s, from: '1961-01-21', to: '1968-02-29', src: 'wikidata:Q191999'}
+      - {key: clifford-clark, from: '1968-03-01', to: '1969-01-20', src: 'wikidata:Q386798'}
+      - {key: laird-melvin-r, from: '1969-01-21', to: '1973-01-29', src: 'wikidata:Q499056'}
+      - {key: richardson-elliot-l, from: '1973-01-30', to: '1973-05-24', src: 'wikidata:Q719808'}
+      - {key: schlesinger-james-r, from: '1973-07-02', src: 'wikidata:Q171989'}
+  us-secretary-of-the-treasury:
+    words: ['the U.S. Secretary of the Treasury']
+    short: ['the Secretary of the Treasury', 'the Treasury Secretary']
+    threads: [economy, economy-gold, defense, transition-and-staff-nsc, latin-america-venezuela, latin-america-panama, cuba, foreign-aid, trade, health, africa, berlin-and-vienna]
+    holders:
+      - {key: anderson-robert-b, from: '1957-07-29', to: '1961-01-20', src: 'wikidata:Q1335625'}
+      - {key: dillon-c-douglas, from: '1961-01-21', to: '1965-04-01', src: 'wikidata:Q509225'}
+      - {key: fowler-henry-h, from: '1965-04-01', to: '1968-12-20', src: 'wikidata:Q1385526'}
+      - {key: barr-joseph-w, from: '1968-12-21', to: '1969-01-20', src: 'wikidata:Q1708162'}
+      - {key: kennedy-david-m, from: '1969-01-22', to: '1971-02-11', src: 'wikipedia:en:David M. Kennedy (politician)'}
+      - {key: connally-john, from: '1971-02-11', to: '1972-06-12', src: 'wikidata:Q311293'}
+      - {key: shultz-george-p, from: '1972-06-12', to: '1974-05-08', src: 'wikidata:Q313411'}
+      - {key: simon-william-e, from: '1974-05-09', src: 'wikidata:Q2006144'}
+  director-of-central-intelligence:
+    words: ['the Director of Central Intelligence', 'the DCI']
+    short: []
+    threads: []
+    holders:
+      - {key: dulles-allen-w, from: '1953-02-26', to: '1961-11-29', src: 'wikidata:Q317243'}
+      - {key: mccone-john-a, from: '1961-11-29', to: '1965-04-28', src: 'frus-names: mccone-john-a (from Nov. 29, 1961); raborn-william-f-jr (after Apr. 28, 1965)'}
+      - {key: raborn-william-f-jr, from: '1965-04-28', to: '1966-06-30', src: 'frus-names: raborn-william-f-jr, frus1964-68v11'}
+      - {key: helms-richard, from: '1966-06-30', to: '1973-02-02', src: 'wikidata:Q913848'}
+      - {key: schlesinger-james-r, from: '1973-02-02', to: '1973-07-02', src: 'wikidata:Q171989'}
+      - {key: walters-vernon-a, from: '1973-07-02', to: '1973-09-04', acting: true, src: 'frus-names: walters-vernon-a, frus1969-76v22'}
+      - {key: colby-william-e, from: '1973-09-04', src: 'wikidata:Q482827'}
+  director-of-the-fbi:
+    words: ['the Director of the FBI', 'the FBI Director', 'the FBI director']
+    short: []
+    threads: []
+    holders:
+      - {key: hoover-j-edgar, from: '1935-07-01', to: '1972-05-02', src: 'wikidata:Q210435'}
+      - {key: gray-l-patrick-iii, from: '1972-05-03', to: '1973-04-27', acting: true, src: 'wikidata:Q1247788'}
+      - {key: ruckelshaus-william-d, from: '1973-04-30', to: '1973-07-09', acting: true, src: 'frus-names: ruckelshaus-william-d, frus1969-76v25'}
+      - {key: kelley-clarence-m, from: '1973-07-09', src: 'wikidata:Q447179'}

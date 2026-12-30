@@ -142,3 +142,10 @@ def test_combine_carries_the_parts_and_the_order(root):
     now, _ = _combine(root)
     e = now.get(OTHER)[2]
     assert e["part_of"] == KEEP and e["follows"] == [KEEP]
+
+
+def test_combine_a_part_into_its_own_whole_leaves_no_part_of_itself(root):
+    keep = {"id": KEEP, "date": "1961-01-01", "thread": "x", "c": "The count.", "n": "[[w.a]], 1."}
+    _mini(root, keep, {"id": DROP, "date": "1961-01-01", "thread": "x", "part_of": KEEP, "c": "The count, told again.", "n": "[[w.b]], 2."})
+    now, _ = _combine(root)
+    assert "part_of" not in now.get(KEEP)[2]

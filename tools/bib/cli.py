@@ -88,7 +88,7 @@ def derived_tags(series, lst, sec, e):
     return t
 
 
-STORED_ONLY = ("name:", "a:", "topic:", "status:", "source:", "ok:")      # never derived (derived_tags)
+STORED_ONLY = ("name:", "a:", "i:", "x:", "topic:", "status:", "source:", "ok:")      # never derived (derived_tags)
 
 
 def resolve_list(series, name):

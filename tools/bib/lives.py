@@ -140,7 +140,8 @@ def split_name(name):
 # was matched from characters (rules/languages.md, L5; the owner, Dec. 19, 2026: "I would like to mark what
 # "source/authority" we're relying on"). Nothing else.
 # STYLE, `authority`: one of 'wikidata:Q11626638' (the item), 'wikipedia:ja:野坂参三' (the language and the article),
-# 'w.card-id, 123' (a card of the catalogue, with the page), or a web address. A better authority (the person's own
+# 'w.card-id, 123' (a card of the catalogue, with the page), a web address, or `recalled`: an agent's own knowledge, to
+# check, which any source outweighs (the owner, Dec. 29, 2026). A better authority (the person's own
 # usage, a source of the span, a reference work) takes the place of Wikidata's or Wikipedia's. A name in quotation marks
 # is Pinyin read from the characters and rests on none. A row with an authority may keep a key older than its name (keys
 # are permanent: shukuya-eiichi, Shukutani Eiichi). The names table shows the authority (tools/names/table.py).
@@ -153,7 +154,7 @@ def split_name(name):
 _REG = {}
 REG_KEY = re.compile(r"^[a-z]+(?:-[a-z]+)*(?:-[2-9])?$")
 REG_FIELDS = ("name", "chars", "polity", "apart", "authority")
-AUTHORITY = re.compile(r"^(?:wikidata:Q[1-9]\d*|wikipedia:[a-z][a-z-]+:\S(?:.*\S)?|(?P<card>w\.[a-z0-9-]+), \S.*\d.*"
+AUTHORITY = re.compile(r"^(?:recalled|wikidata:Q[1-9]\d*|wikipedia:[a-z][a-z-]+:\S(?:.*\S)?|(?P<card>w\.[a-z0-9-]+), \S.*\d.*"
                        r"|https?://\S+)$")
 
 
@@ -164,7 +165,7 @@ def authority_problem(row, cards=None):
         return ""
     m = AUTHORITY.match(a) if isinstance(a, str) else None
     if not m:
-        return (f"authority {a!r}: wikidata:Q123, wikipedia:ja:TITLE, w.card-id with its page, or a web address "
+        return (f"authority {a!r}: wikidata:Q123, wikipedia:ja:TITLE, w.card-id with its page, a web address, or recalled "
                 "(rules/languages.md, L5)")
     if m.group("card") and cards is not None and m.group("card") not in cards:
         return f"authority {a!r}: no card {m.group('card')}"
@@ -269,7 +270,7 @@ def register_problems(series):
             yield where, f"{k}: {wrong}"
         own = _plain_key(r["name"])
         quoted = r["name"].startswith('"')      # ruling 77: a Japanese or Korean name known only from characters is quoted Pinyin; its key stays the old Latin one (keys are permanent)
-        if not REG_KEY.match(str(k)) or not (quoted or r.get("authority") or k in (own, settled_keys.get(r["name"])) or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
+        if not REG_KEY.match(str(k)) or not (quoted or r.get("authority") not in (None, "recalled") or k in (own, settled_keys.get(r["name"])) or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
             yield where, f"{k}: the key is the name's own ({own}), or it and -2 for a second man of the name"
         if "," in r["name"] or cjk.HAS.search(r["name"]):
             yield where, f"{k}: the name as the calendar writes it, in its own order, its characters in chars"
@@ -2109,8 +2110,8 @@ def calendar_sentences(ptrs, cal, key=""):
     spans. Each carries the heading of its day block (life_html): the day's, as the calendar's (daybook.day_open), or
     for a span, a month or a loose date its `when` with its year (daybook.block_open). key: the person's, so that an
     entry two persons of one page give has its anchors twice, each its own."""
-    from . import build, daybook, dateline
-    out, renderers = [], {}
+    from . import build, daybook, dateline, nametip
+    out, renderers, seen = [], {}, set()
     own = "|".join(re.escape(k) for k in dict.fromkeys([key] + frus_keys_of(key))) if key else ""
     for e in cal:
         hit = ptrs.series.get(e["id"])
@@ -2129,6 +2130,7 @@ def calendar_sentences(ptrs, cal, key=""):
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
         if own:                          # not a name in its own entry (namelinks): his own in the Names: line plain
             li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y\d+)?">(.*?)</a>', r"\2", li)
+        li = nametip.in_full(ptrs.series, li, seen)
         d = str(e.get("date") or "")
         if len(d) == 10 and daybook.end_of(e) == datetime.date.fromisoformat(d):
             head = daybook.day_open(datetime.date.fromisoformat(d), None, True, None) + "</div>"
@@ -3118,7 +3120,8 @@ def entry_pieces(series, linker, ptrs, p):
     ppp = app_list(name, sur)
     rec = recordings_list(series, name)
     tv, tv_src = tv_list(series, name)
-    out = [f'<section class="lv" id="{key_of(name)}"><h2 id="{key_of(name)}-h" data-crumb="{esc(name)}">{esc(name)}</h2>']   # the top bar: the name as the header gives it (Nov. 22)
+    from . import nametip                    # a Chinese, Japanese or Korean name's characters (nametip.py, STYLE 2)
+    out = [f'<section class="lv" id="{key_of(name)}"><h2 id="{key_of(name)}-h" data-crumb="{esc(name)}">{esc(name)}{esc(nametip.beside(key_of(name), name))}</h2>']   # the top bar: the name as the header gives it (Nov. 22)
     # the keys of the forms joined in this entry (frus_groups) stay anchors on it
     out[0] += "".join(f'<span id="{esc(k)}"></span>' for k in frus_keys_of(key_of(name)) if k != key_of(name))
     if e:
