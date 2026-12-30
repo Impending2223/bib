@@ -1,7 +1,5 @@
-# People rows these entries want in sources/people.yaml when they go in: stephan-lesher: {name: Stephan Lesher}; kandy-stroud: {name: Kandy Stroud}; joan-pemrich: {name: Joan Pemrich}
 patch: 2026-12-23-carter2c-sonnet-janfeb
-by: 'carter2c (Sonnet reader), Dec. 23, 2026; w.carter-politics-of-rage-1995; HELD: the calendar has no section
-  before Mar. 1972'
+by: carter2c (Sonnet reader), Dec. 23, 2026; w.carter-politics-of-rage-1995
 ops:
 - add:
     entry:
@@ -85,9 +83,10 @@ ops:
       c: At a news conference in Tallahassee Wallace shelves his third-party movement and announces for the Democratic
         presidential nomination, greatly helping Nixon's reelection, as he himself recognizes.
       n: '[[w.carter-politics-of-rage-1995]], 412, 422. To check: *Washington Post*, Jan. 14, 1972 (cited by [[w.carter-politics-of-rage-1995]],
-        412 n.190). Names: Wallace.'
+        412 n.190). Names: Wallace, Nixon.'
       tags:
       - name:wallace-george-c
+      - name:nixon-richard-m
       place: tallahassee
 - add:
     entry:
@@ -106,6 +105,7 @@ ops:
       - name:evans-rowland-jr
       - name:novak-robert-d
       - name:wallace-george-c
+      - ok:fields-place
 - add:
     entry:
       id: cal.1972-02-20.elections-1972
@@ -117,12 +117,19 @@ ops:
         Nixon and Julie and David Eisenhower; "If they had anything on me or my family, they''d use that to get
         rid of me, not make no deal."'
       n: '[[w.carter-politics-of-rage-1995]], 414. To check: Wills, "Can Wallace Be Made Respectable?" 35; *New
-        York Times*, Feb. 20, 1972 (cited by [[w.carter-politics-of-rage-1995]], 414 n.199). Names: Wallace, Wills.
-        Check: the day.'
+        York Times*, Feb. 20, 1972 (cited by [[w.carter-politics-of-rage-1995]], 414 n.199). Names: Wallace, Nixon,
+        Dent, Blount, Tricia Nixon, Julie Eisenhower, David Eisenhower, Wills. Check: the day.'
       tags:
       - state:al
       - name:wallace-george-c
       - name:garry-wills
+      - name:nixon-richard-m
+      - name:dent-harry-s
+      - name:blount-winton-m
+      - name:tricia-nixon
+      - name:eisenhower-julie-nixon
+      - name:eisenhower-david
+      - ok:fields-time
 - add:
     entry:
       id: cal.1972-01.press-and-broadcasting
@@ -209,6 +216,7 @@ ops:
       - state:al
       - name:lardner
       - name:wallace-george-c
+      - ok:fields-place
 - add:
     entry:
       id: cal.1972-02.elections-1972
@@ -353,6 +361,7 @@ ops:
         422 n.38, 422 n.39). Names: Bremer. Check: the days.'
       tags:
       - name:arthur-bremer
+      - ok:fields-at
       place: milwaukee
 - add:
     entry:
