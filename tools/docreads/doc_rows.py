@@ -1026,11 +1026,17 @@ CITY = {"Moskau": "Moscow", "Brüssel": "Brussels", "Rom": "Rome", "Den Haag": "
         "Londres": "London", "Moscou": "Moscow", "Bruxelles": "Brussels", "La Haye": "The Hague", "Le Caire": "Cairo", "Vienne": "Vienna", "Varsovie": "Warsaw", "New Delhi": "New Delhi", "New-Delhi": "New Delhi",
         "Athènes": "Athens", "Copenhague": "Copenhagen", "Lisbonne": "Lisbon", "Alger": "Algiers", "Genève": "Geneva", "Bucarest": "Bucharest", "Prague": "Prague", "Mexico": "Mexico City", "Bagdad ": "Baghdad",
         "Téhéran": "Tehran", "Damas": "Damascus", "Beyrouth": "Beirut", "Pékin": "Peking", "Hanoï": "Hanoi", "Tananarive": "Tananarive", "Addis-Abéba": "Addis Ababa", "Tokyo": "Tokyo", "Sofia": "Sofia", "Berne": "Bern",
-        "Djeddah": "Jidda", "Koweït": "Kuwait", "Tel-Aviv": "Tel Aviv", "Rio de Janeiro": "Rio de Janeiro", "La Havane": "Havana", "Buenos-Aires": "Buenos Aires", "Djakarta ": "Jakarta", "Belgrade": "Belgrade", "Léopoldville": "Léopoldville", "Conakry": "Conakry", "Séoul": "Seoul", "Tourane": "Tourane", "Phnom-Penh": "Phnom Penh"}
+        "Djeddah": "Jidda", "Koweït": "Kuwait", "Tel-Aviv": "Tel Aviv", "Rio de Janeiro": "Rio de Janeiro", "La Havane": "Havana", "Buenos-Aires": "Buenos Aires", "Djakarta ": "Jakarta", "Belgrade": "Belgrade", "Léopoldville": "Léopoldville", "Conakry": "Conakry", "Séoul": "Seoul", "Tourane": "Tourane", "Phnom-Penh": "Phnom Penh",
+        "Le Cap": "Cape Town", "Havane": "Havana", "Havanna": "Havana", "Hambourg": "Hamburg", "Hong-Kong": "Hong Kong", "Hongkong": "Hong Kong", "Luxemburg": "Luxembourg", "Manille": "Manila",
+        "Taipeh": "Taipei", "Neu-Delhi": "New Delhi", "Nicosie": "Nicosia", "Nikosia": "Nicosia", "Mogadischu": "Mogadishu", "Mogadiscio": "Mogadishu", "Saint-Domingue": "Santo Domingo",
+        "Addis Abeba": "Addis Ababa", "Addis-Abeba": "Addis Ababa", "Dar es-Salam": "Dar es Salaam", "Élisabethville": "Elisabethville", "Bruxelles-Delfra": "Brussels", "Bruxelles - Delfra": "Brussels",
+        "York": "New York", "Repan": "", "Bad-Godesberg": "Bad Godesberg", "Afoscou": "Moscow", "Aloscou": "Moscow", "Taris": "Paris",                   # the text layer's misreadings
+        "Mannesmann": "", "EWG-Kommission": "", "Arbeitsgemeinschaft Demokratischer Kreise": ""}         # no places: the writer's house
 
 
 def city(p):
     p = re.sub(r"^(?:zur Zeit|z\. ?[ZzT]\.|z\.Z\.) ", "", (p or "").strip(" ,."))
+    p = re.sub(r"^(?:Réservé|Sans diffusion) ", "", p)
     return CITY.get(p, p)
 
 
@@ -1390,6 +1396,8 @@ def ddf(ppl):
         read = heads.get(r["key"], "")
         if kind == "Telegram" and no and not r["no"]:
             r["no"] = ddf_no(no, read)
+        if any(not 0 < int(b) - int(a) <= 120 for a, b in re.findall(r"(\d+)–(\d+)", r["no"])):    # "4797 à 5801": misread
+            r["no"] = ""
         if kind == "Telegram" and not no and (m := re.search(r"\bT\. circulaire\b(?: n° ?(\d+))?", read)):
             r["kind"], r["no"] = "Circular telegram", f"no. {m[1]}" if m[1] else ""
         if kind == "Note" and (m := re.search(r"\bN\. .{0,40}?Paris, (?:le )?(\d+)(?:er)? (" + "|".join(MOIS) + r") (19[67]\d)\b", read)):
