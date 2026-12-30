@@ -7541,3 +7541,9 @@ Each awaits a source that gives its time; the book gives none.
 - No year on the page or its note (pp. 70, 84, 100), not entered: Rusk's wire to envoys to stop using "feel" in cables; Ormsby-Gore tutoring Senator Kennedy on the test ban; Kennedy's visits to Florence Smith's New York apartment; his going up the back stairs to her room at Lenox Hill Hospital; Betty Spalding's recollection of that bond.
 - Alexeyev as Khrushchev's channel to Castro (p. 157): no date given.
 - Khrushchev's "if I go with two bombs" remark on praying for peace in a cathedral (p. 176): undated in the text; its source in the notes, p. 743.
+
+## Beschloss, The Crisis Years, pp. 211-290 (Dec. 30, 2026; notes/book-checks/beschlossc-sonnet.md, beschlossi-sonnet.md)
+
+- Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
+- Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
+- Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).

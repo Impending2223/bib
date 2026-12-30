@@ -96,7 +96,7 @@ entries:
       '4': '1'
     n: '[Speech of Senator John F. Kennedy, Polish-American Congress, Chicago, IL](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-polish-american-congress-chicago-il) (Oct. 1, 1960); [Excerpts from Remarks of Senator John F. Kennedy at the Polish-American Congress, Chicago, IL](https://www.presidency.ucsb.edu/documents/excerpts-from-remarks-senator-john-f-kennedy-the-polish-american-congress-chicago-il) (Oct. 1, 1960). [[w.communications-freedom-of-communications-part]], 419–26 (the speech, 419–24; the prepared excerpts, 424–26); [[w.cq-weekly-report]], Nov. 4, 1960, 1845. [[w.cq-weekly-report]], Jan. 13, 1961, 35–36. Names: Kennedy, Daley, Machrowicz, Pucinski.'
     src:
-      c: fdab3db9
+      c: edb30217
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-polish-american-congress-chicago-il: 3, 4'
         - 'https://www.presidency.ucsb.edu/documents/excerpts-from-remarks-senator-john-f-kennedy-the-polish-american-congress-chicago-il: 3, 4'
@@ -104,6 +104,17 @@ entries:
         - 'w.cq-weekly-report Nov. 4, 1960, 1845: 2'
         - 'w.cq-weekly-report Jan. 13, 1961, 35–36: 4, 5'
     tags: [name:kennedy-john-f, name:daley-richard-j, name:machrowicz-thaddeus-m, name:pucinski-roman-c, state:il, city:chicago, polity:ussr, a:place:chicago, a:polity:pl, a:polity:ussr, a:polity:cs, a:place:warsaw]
+  - id: cal.1960-10-01.elections-1960-kennedy-8
+    when: Oct. 1
+    date: '1960-10-01'
+    place: chicago
+    thread: elections-1960-kennedy
+    also: [soviet-union, poland]
+    follows:
+      - cal.1960-10-01.elections-1960-kennedy-3
+    c: 'In his Chicago speech to the Polish-American Congress, Kennedy says of Germany: "We must eliminate Poland''s fear of the West, fears that are very real, and this includes in particular fear of Germany."'
+    n: '[[w.beschloss-crisis-years]], 243. See [[cal.1960-10-01.elections-1960-kennedy-3]]. Names: Kennedy.'
+    tags: ['name:kennedy-john-f']
   - id: cal.1960-10-01.elections-1960-kennedy-4
     when: Oct. 1
     date: '1960-10-01'
@@ -4574,10 +4585,11 @@ entries:
     follows:
       - cal.1960-10-06.elections-1960-kennedy
     c: 'Cincinnati, the Democratic dinner. Kennedy''s speech on Cuba, "the most glaring failure of American foreign policy today": the Castro revolution''s promises broken, a Communist satellite 90 miles from the coast. He cites the testimony of Ambassadors Gardner and Smith that their warnings were ignored, and finds the administration''s errors fourfold, among them arms to Batista and the end of Spanish-language Voice of America broadcasts. "For the present, Cuba is gone".{2} He speaks too of Batista, and of what he would do about Cuba.{6}'
-    cut_from: {'2': '1'}
+    cut_from:
+      '2': '1'
     n: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–16; [[w.buchanan-greatest-comeback]], 8 (Kennedy''s harder line on Cuba); [[w.cq-weekly-report]], Oct. 14, 1960, 1715 (Niven: "last night"). [[w.gellman-president-and-the-apprentice]], 552 ("glaring failure"; the policies that turned the neighbors); [[w.beschloss-crisis-years]], 99, 101; [[w.beschloss-crisis-years]], 99. The order: after [[cal.1960-10-06.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 508–10). The hour: "I want to talk with you tonight" ([[w.communications-freedom-of-communications-part]], 510): the evening. Names: Kennedy, Castro, Batista, Gardner, Smith.'
     src:
-      c: 'd055773a'
+      c: d055773a
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 2'
         - 'w.communications-freedom-of-communications-part 510–16: 2'
@@ -4599,16 +4611,16 @@ entries:
     thread: cuba
     also: [elections-1960-kennedy, latin-america]
     part_of: cal.1960-10-06.cuba
-    c: 'At Cincinnati, on Cuba, Kennedy says that he has "no basic disagreement with the President''s policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."{3} He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.{4}'
+    c: At Cincinnati, on Cuba, Kennedy says that he has "no basic disagreement with the President's policies of recent months," would work through the OAS, and would defend Guantanamo "under all circumstances."{3} He would resist further Communist encroachment through a stronger OAS, encourage those Cubans resisting Castro, and keep seeking reparation for seized American property.{4}
     n: '[Speech of Senator John F. Kennedy, Cincinnati, Ohio, Democratic Dinner](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner) (Oct. 6, 1960). [[w.communications-freedom-of-communications-part]], 510–16; [[w.cq-weekly-report]], Jan. 13, 1961, 34; [[w.beschloss-crisis-years]], 99, 101. Names: Kennedy, Castro. See [[cal.1960-10-06.cuba]].'
-    tags: [name:kennedy-john-f, name:castro-fidel]
     src:
-      c: 'c3eb923a'
+      c: c3eb923a
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 3'
         - 'w.communications-freedom-of-communications-part 510–16: 3'
         - 'w.cq-weekly-report Jan. 13, 1961, 34: 3, 4'
         - 'w.beschloss-crisis-years 99, 101: 3, 4'
+    tags: [name:kennedy-john-f, name:castro-fidel]
   - id: cal.1960-10-06.cuba-5
     when: Oct. 6
     date: '1960-10-06'
@@ -4616,7 +4628,7 @@ entries:
     thread: cuba
     also: [elections-1960-kennedy, latin-america]
     part_of: cal.1960-10-06.cuba
-    c: 'At Cincinnati Kennedy speaks of Batista''s as "one of the most bloody and repressive dictatorships in the long history of Latin American repression," which had "murdered twenty thousand Cubans in seven years."'
+    c: At Cincinnati Kennedy speaks of Batista's as "one of the most bloody and repressive dictatorships in the long history of Latin American repression," which had "murdered twenty thousand Cubans in seven years."
     n: '[[w.beschloss-crisis-years]], 99. Names: Kennedy, Batista.'
     tags: [name:kennedy-john-f, name:batista-y-zaldivar-fulgencio]
   - id: cal.1960-10-06.elections-1960-kennedy-2
@@ -26453,9 +26465,6 @@ entries:
   - id: cal.1960-10-23.elections-1960-kennedy-5
     when: Oct. 23
     date: '1960-10-23'
-    time_range: [1960-10-24T00:00Z, 1960-10-24T03:00Z]
-    time_band: evening
-    time_zone: America/Chicago
     place: milwaukee
     thread: elections-1960-kennedy
     also: [cuba]
@@ -26471,6 +26480,11 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 32: 2'
         - 'w.beschloss-crisis-years 84–85: 1, 2, 4'
     tags: [name:kennedy-john-f, name:nelson-gaylord-a, name:zablocki-clement-j, name:reuss-henry-s, name:nash-philleo, name:castro-fidel, state:wi, city:milwaukee, a:place:milwaukee, a:place:wisconsin, a:polity:us]
+    time_range:
+      - 1960-10-24T00:00Z
+      - 1960-10-24T03:00Z
+    time_band: evening
+    time_zone: America/Chicago
   - id: cal.1960-10-23.elections-1960-kennedy-7
     when: Oct. 23
     date: '1960-10-23'
@@ -26478,7 +26492,7 @@ entries:
     thread: elections-1960-kennedy
     also: [cuba]
     part_of: cal.1960-10-23.elections-1960-kennedy-5
-    c: 'Kennedy at Milwaukee says that for any hope of an effective arms control agreement "we must act immediately," warns of perhaps twenty nuclear countries by 1964 or 1965, and calls no problem "more vital."'
+    c: Kennedy at Milwaukee says that for any hope of an effective arms control agreement "we must act immediately," warns of perhaps twenty nuclear countries by 1964 or 1965, and calls no problem "more vital."
     n: '[[w.beschloss-crisis-years]], 84–85. Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1960-10-23.elections-1960-debates
