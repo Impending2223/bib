@@ -7554,3 +7554,9 @@ Each awaits a source that gives its time; the book gives none.
 - No time given (pp. 313, 329, 333): Salinger's habits and press relations (Cassini, Lisagor, Pierpoint, White); Alsop on Gilpatric as a "human lubricant"; Kennedy's jokes about Gilpatric; Clay on Robert Kennedy; Bundy on Clay's weekly cables.
 - No time given (pp. 342-347): Adzhubei breaking a bottle's neck, the advice to him on discretion, Crankshaw on him; Enthoven's "rubble bounce"; the dates of the later taping installations; Powers and Lincoln on the system; Bradlee on wiretaps; Walters; the press-room bugging claim.
 - cal.1961-11-22.berlin-and-vienna-17: Beschloss's figures for Adenauer (8 to 12 divisions, p. 341) to be checked against FRUS 1961-63, XIV.
+
+## Beschloss, The Crisis Years, pp. 353-430 (Dec. 30, 2026; notes/book-checks/beschlossk-sonnet.md, beschlosse-sonnet.md)
+
+- Not placed in time by the pages, not entered (pp. 358-360, 372): Rusk and John Paton Davies, Robert Kennedy refusing to intervene; Rusk on the demonstrations asked of American corporations abroad, and Kennedy's "Let Bobby have his say"; Kennedy to O'Donnell and friends on Rusk; Arthur Schlesinger, Sr.'s "Pretty rough on a nice guy!" and Rusk grumbling at Schlesinger; Rusk on note-taking and the White House staff; Arbatov on phony launch sites (p. 372 n.). A source that dates them is needed.
+- cal.1962.laos-3: the book gives no date for the Pathet Lao's leaving the government (p. 398).
+- cal.1962.china-leadership-19: Beschloss (p. 430) has Liu Xiao report a "new way" on Berlin, not the missiles; MacFarquhar's claim to be checked.

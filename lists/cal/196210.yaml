@@ -588,6 +588,14 @@ entries:
         - 'w.black-richard-m-nixon 435: all'
         - 'via w.black-richard-m-nixon 435 n.66: C'
     tags: [name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:nixon-richard-m, name:brown-edmund-g, state:ca]
+  - id: cal.1962-10-01.press-and-broadcasting
+    when: Oct. 1
+    date: '1962-10-01'
+    thread: press
+    also: [cuba]
+    c: 'The *New Republic* gibes that the administration takes its cue on Cuba from *The King and I*: "I hold my head erect / And whistle a happy tune / So no one will suspect / I''m afraid."'
+    n: '[[w.beschloss-crisis-years]], 415. To check: *New Republic*, Oct. 1, 1962 (cited by [[w.beschloss-crisis-years]], 415). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1962-10-02.mayors-cleveland
     when: Oct. 2
     date: '1962-10-02'
@@ -1743,13 +1751,14 @@ entries:
     date: '1962-10-04'
     thread: elections-1962
     also: [mississippi-ole-miss, opinion]
-    c: 'Harris, the President''s pollster, by memorandum: "I have never seen the temper and mood change so drastically as this election outlook." In the Northern industrial States sentiment behind him "2-1/2 to 3-1 on Mississippi"; in New York, the Jewish vote Democratic from 61 to 73 percent in two days, the Negro vote from 65 to 84.'
-    n: '[[w.reeves-president-kennedy]], 364. To check: Harris to Kennedy, Oct. 4, 1962, President''s Office Files, box 105, Kennedy Library (cited by [[w.reeves-president-kennedy]], 364). See [[cal.1962-09-30.mississippi-ole-miss]]. Names: Harris, Kennedy.'
+    c: 'Harris, the President''s pollster, by memorandum: "I have never seen the temper and mood change so drastically as this election outlook." In the Northern industrial States sentiment behind him "2-1/2 to 3-1 on Mississippi"; in New York, the Jewish vote Democratic from 61 to 73 percent in two days, the Negro vote from 65 to 84.{1} Of Cuba he warns that "the vast bulk of public opinion favors doing everything possible short of armed intervention."{2}'
+    n: '[[w.reeves-president-kennedy]], 364; [[w.beschloss-crisis-years]], 379. To check: Harris to Kennedy, Oct. 4, 1962, President''s Office Files, box 105, Kennedy Library (cited by [[w.reeves-president-kennedy]], 364). See [[cal.1962-09-30.mississippi-ole-miss]]. Names: Harris, Kennedy.'
     src:
-      c: 2b68bc73
+      c: eddbe51d
       rows:
-        - 'w.reeves-president-kennedy 364: all'
-        - 'via w.reeves-president-kennedy 364 n.i-am-frank-to-say: all'
+        - 'w.reeves-president-kennedy 364: 1'
+        - 'via w.reeves-president-kennedy 364 n.i-am-frank-to-say: 1'
+        - 'w.beschloss-crisis-years 379: 2'
     tags: [name:harris-louis, name:kennedy-john-f, a:place:mississippi, a:place:new-york-city]
     time_range:
       - 1962-10-04T13:00Z
@@ -3845,16 +3854,43 @@ entries:
     thread: foreign-aid
     c: Congress clears for the President the fiscal 1963 foreign aid appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134–35.'
+  - id: cal.1962-10-08.testing
+    when: Oct. 8
+    date: '1962-10-08'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'Kennedy to Khrushchev: "I am glad that we can continue to use this channel as a means of communicating privately and frankly." They are "within striking distance" of a limited test ban: "we should keep at it."'
+    n: '[[w.beschloss-crisis-years]], 427. Made public: [[w.beschloss-crisis-years]] (1991). To check: Kennedy to Khrushchev, Oct. 8, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 427). Names: Kennedy, Khrushchev.'
+    gloss:
+      title: Commentary
+      text:
+        - Later, after he knew of the missiles, Kennedy compared Khrushchev's duplicity in this correspondence to that of the Japanese negotiators in Washington in December 1941. ([[w.beschloss-crisis-years]], 424–25).
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-10-08.cuba-bay-of-pigs
+    when: Oct. 8
+    date: '1962-10-08'
+    place: washington
+    thread: cuba-bay-of-pigs
+    c: 'In the evening Bundy asks Helms to send word to Donovan, through Robert Kennedy or Carter, that before he signs "another hard effort should be made to include the twenty-two Americans" held by Castro. Helms: "I got the message."'
+    n: '[[w.beschloss-crisis-years]], 428. Made public: [[w.beschloss-crisis-years]] (1991). To check: J. Swift to Bromley Smith, Oct. 9, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 428). Names: Bundy, Helms, Donovan, Robert Kennedy, Carter.'
+    tags: [name:bundy-mcgeorge, name:helms-richard, name:donovan-james-b, name:kennedy-robert-f, name:carter-marshall-s]
+    time_range:
+      - 1962-10-08T22:00Z
+      - 1962-10-09T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-10-09.missile-crisis
     when: Oct. 9
     date: '1962-10-09'
     thread: missile-crisis-warnings
     c: 'Kennedy, whose authorization every U-2 flight needs, approves a mission over western Cuba: the SAMs there, seen first Aug. 29, the likeliest to be operational; and two convoy reports from inside Cuba of a possible medium-range missile site. Bad weather holds it to Oct. 14.'
-    n: '[[w.sorensen-kennedy]], 672. See [[cal.1962-08-29.missile-crisis]]. Names: Kennedy.'
+    n: '[[w.sorensen-kennedy]], 672; [[w.beschloss-crisis-years]], 425. See [[cal.1962-08-29.missile-crisis]]. Names: Kennedy.'
     src:
       c: d36861b5
       rows:
         - 'w.sorensen-kennedy 672: all'
+        - 'w.beschloss-crisis-years 425: all'
     tags: [name:kennedy-john-f, a:polity:cu]
     time_range:
       - 1962-10-09T13:00Z
@@ -4618,6 +4654,23 @@ entries:
     thread: congress
     c: Congress clears for the President the fiscal 1963 State, Justice and Commerce appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134–35.'
+  - id: cal.1962-10-10.soviet-union
+    when: Oct. 10
+    date: '1962-10-10'
+    place: washington
+    thread: soviet-union
+    c: State sends the White House a draft of a presidential note thanking Khrushchev for the wine and drinking horn; Bundy calls it "preposterous," and Kennedy decides to send none.
+    n: '[[w.beschloss-crisis-years]], 427. Made public: [[w.beschloss-crisis-years]] (1991). To check: draft, Oct. 10, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 427). Names: Bundy, Kennedy, Khrushchev. Check: the day is the draft''s.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-10-10.cuba
+    when: Oct. 10
+    date: '1962-10-10'
+    place: washington
+    thread: cuba
+    also: [soviet-union]
+    c: Asked by a reporter why the administration has not discussed the Cuban buildup with the Russians, Rusk says they would raise American nuclear weapons in Turkey and support for Iran, on their border as Cuba is on America's.
+    n: '[[w.beschloss-crisis-years]], 428. Names: Rusk.'
+    tags: [name:rusk-dean]
   - id: cal.1962-10-11.trade
     when: Oct. 11
     date: '1962-10-11'
@@ -5793,13 +5846,33 @@ entries:
         - 'w.farrell-richard-nixon 625 n.: ?'
         - 'via x.1962-10-13.keyes-to-haldeman: all'
     tags: [name:paul-keyes, name:haldeman-h-r]
+  - id: cal.1962-10-13.missile-crisis-warnings
+    when: Oct. 13
+    date: '1962-10-13'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: CIA photointerpreters conclude that ten crates on the decks of the Soviet ship *Kasimov* near Cuba match those of Il-28 light bombers, able to reach Tampa. McCone tries and fails to reach Robert Kennedy.
+    n: '[[w.beschloss-crisis-years]], 428. Made public: [[w.beschloss-crisis-years]] (1991). Names: McCone, Robert Kennedy.'
+    tags: [name:mccone-john-a, name:kennedy-robert-f]
+  - id: cal.1962-10-13.missile-crisis-warnings-2
+    when: Oct. 13
+    date: '1962-10-13'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [soviet-union]
+    follows:
+      - cal.1962-10-13.missile-crisis-warnings
+    c: 'Bowles, leaving for lunch with Dobrynin when his aide Thomas Hughes tells him of the Il-28s, warns him: "If this is true, and I think it is true, it''s absolute folly." Dobrynin insists the report is untrue; Bowles answers that he would not be the first ambassador deceived by his own government.'
+    n: '[[w.beschloss-crisis-years]], 428–29. Made public: [[w.beschloss-crisis-years]] (1991). Names: Bowles, Dobrynin, Hughes. Check: the day is reckoned from "three days later."'
+    tags: [name:bowles-chester, name:dobrynin-anatoly, name:hughes-thomas-l]
   - id: cal.1962-10-14.missile-crisis
     when: Oct. 14
     date: '1962-10-14'
     place: san-cristobal
     thread: missile-crisis
     c: Heyser's U-2 photographs MRBM sites near San Cristóbal.{1} Agents and Cuban exiles have reported Soviet missiles in western Cuba. Kennedy has sent the U-2, its first close look there in five weeks, to assure himself they are wrong; his Sovietologists held that Khrushchev would not secretly put missiles outside the Soviet Union, so near the United States, with Castro.{2}
-    n: '[FRUS 1961–63, XI, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v11/d16). [[w.fursenko-one-hell-of-a]], 221; [[w.rusk-as-i-saw-it-1990]], 230; [[w.sorensen-kennedy]], 672; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 202–4 (Bundy on television the same day; the two U-2s); [[w.macfarquhar-origins-of-the-cultural]], III, 315 (on Oct. 14, the day Khrushchev entertains Liu Xiao, the CIA concludes that film taken over Cuba that morning shows missile silos under construction); [[w.taubman-khrushchev]], 529; [[w.beschloss-crisis-years]], 2. See [[cal.1962-05-24.missile-crisis]]. Names: Heyser, Kennedy, Khrushchev, Castro.'
+    n: '[FRUS 1961–63, XI, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v11/d16). [[w.fursenko-one-hell-of-a]], 221; [[w.rusk-as-i-saw-it-1990]], 230; [[w.sorensen-kennedy]], 672; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 202–4 (Bundy on television the same day; the two U-2s); [[w.macfarquhar-origins-of-the-cultural]], III, 315 (on Oct. 14, the day Khrushchev entertains Liu Xiao, the CIA concludes that film taken over Cuba that morning shows missile silos under construction); [[w.taubman-khrushchev]], 529; [[w.beschloss-crisis-years]], 2; [[w.beschloss-crisis-years]], 430. See [[cal.1962-05-24.missile-crisis]]. Names: Heyser, Kennedy, Khrushchev, Castro.'
     src:
       c: c25e779a
       rows:
@@ -5813,6 +5886,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 315 n.105: ?'
         - 'w.taubman-khrushchev 529: 1'
         - 'w.beschloss-crisis-years 2: 1, 2'
+        - 'w.beschloss-crisis-years 430: 1, 2'
     tags: [name:heyser-richard-s, a:place:san-cristobal, name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel]
   - id: cal.1962-10-14.opinion
     when: Oct. 14
@@ -6113,6 +6187,47 @@ entries:
     c: '*Pravda* prints Yevgeny Yevtushenko''s poem on a Cuban mother by the grave of her son killed at the Bay of Pigs: the sea from which the murderers came, and can come again.'
     n: '[[w.beschloss-crisis-years]], 130. To check: *Pravda*, Oct. 14, 1962 (cited by [[w.beschloss-crisis-years]], 130). Names: Yevtushenko.'
     tags: [name:yevtushenko, ok:fields-place]
+  - id: cal.1962-10-14.missile-crisis-warnings
+    when: Oct. 14
+    date: '1962-10-14'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: On ABC's *Issues and Answers* Bundy says there is "no present evidence," nor any likelihood, that the Soviets and Cubans will try to install a "major offensive capability" in Cuba; what has been delivered falls within aid such as Egypt and Indonesia have had.
+    n: '[[w.beschloss-crisis-years]], 429. To check: transcript, Oct. 14, 1962, ABC-TV (cited by [[w.beschloss-crisis-years]], 429). Names: Bundy.'
+    tags: [name:bundy-mcgeorge]
+    time_range:
+      - 1962-10-14T17:00Z
+      - 1962-10-14T22:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+  - id: cal.1962-10-14.soviet-union-2
+    when: Oct. 14
+    date: '1962-10-14'
+    place: moscow
+    thread: soviet-union
+    also: [china-foreign]
+    c: At the Kremlin, the first snow falling, Khrushchev and most of the Presidium give a farewell dinner to Liu Xiao, the Chinese Ambassador, after eight years; Khrushchev drinks to "unbreakable and eternal Soviet-Chinese friendship." Liu had lately told Peking that Khrushchev had found an ingenious "new way" to solve the Berlin crisis.
+    n: '[[w.beschloss-crisis-years]], 430. Made public: [[w.beschloss-crisis-years]] (1991). Names: Liu, Khrushchev.'
+    tags: [name:liu-xiao, name:khrushchev-nikita-s]
+    time_range:
+      - 1962-10-14T15:00Z
+      - 1962-10-14T19:00Z
+    time_band: evening
+    time_zone: Europe/Moscow
+  - id: cal.1962-10-14.white-house-2
+    when: Oct. 14
+    date: '1962-10-14'
+    place: new-york
+    thread: white-house
+    c: Kennedy, in New York, holds a hastily called meeting with Stevenson on the thirty-fourth floor of the Carlyle and dines privately with his Harvard roommate, Representative Torbert Macdonald, before Air Force One takes him to Washington at midnight.
+    n: '[[w.beschloss-crisis-years]], 430. Names: Kennedy, Stevenson, Macdonald.'
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:macdonald-torbert-h, ok:fields-time]
+    time_range:
+      - 1962-10-14T22:00Z
+      - 1962-10-15T04:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-10-15.africa
     when: Oct. 15
     date: '1962-10-15'
@@ -6167,7 +6282,7 @@ entries:
     when: Oct. 15
     date: '1962-10-15'
     thread: missile-crisis-excomm
-    c: 'Evening. The U-2''s film read; Hilsman telephones Rusk at a party, by Rusk''s account. By midnight the senior advisers know. Bundy lets Kennedy sleep till morning.{1} At the CIA a man cries "Take a look at this!" at San Cristóbal; Arthur Lundahl: "Don''t leave this room." Ray Cline calls Bundy, at a dinner for Charles and Avis Bohlen with French diplomats and a reporter: "it looks as though we''ve really got something." Bundy keeps it from Kennedy overnight, lest the dinner break up and the city learn it.{2}'
+    c: 'Evening. The U-2''s film read; Hilsman telephones Rusk at a party, by Rusk''s account. By midnight the senior advisers know. Bundy lets Kennedy sleep till morning.{1} At the CIA a man cries "Take a look at this!" at San Cristóbal; Arthur Lundahl: "Don''t leave this room." Ray Cline calls Bundy, at a dinner for Charles and Avis Bohlen with French diplomats and a reporter: "it looks as though we''ve really got something." Bundy keeps it from Kennedy overnight, lest the dinner break up and the city learn it.{2} McCone is told too.'
     n: '[[w.rusk-as-i-saw-it-1990]], 230; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (missile sites found, begun some two weeks before); [[w.taubman-khrushchev]], 529; [[w.beschloss-crisis-years]], 3–4. See [[cal.1962-10-14.missile-crisis]]. Names: Hilsman, Rusk, Bundy, Kennedy, Lundahl, Cline, Bohlen.'
     src:
       c: 136f20f1
@@ -6182,6 +6297,15 @@ entries:
       - 1962-10-15T21:00Z
       - 1962-10-16T04:00Z
     time_zone: America/New_York
+
+  - id: cal.1962-10-15.missile-crisis-excomm
+    when: 'Oct. 15'
+    date: '1962-10-15'
+    thread: missile-crisis-excomm
+    part_of: cal.1962-10-15.missile-crisis
+    c: 'Walter Elder, McCone''s executive assistant, telephones McCone: "That which you alone said would happen, did."'
+    n: '[[w.beschloss-crisis-years]], 430. Made public: [[w.beschloss-crisis-years]] (1991). Names: Elder, McCone.'
+    tags: [name:elder-walter, name:mccone-john-a]
   - id: cal.1962-10-15.missile-crisis-2
     when: Oct. 15
     date: '1962-10-15'
@@ -14528,6 +14652,13 @@ entries:
     c: That evening at home Khrushchev walks with Sergei, who fears a compromise would be "national humiliation", and drinks tea over the papers, the morning's *Pravda* headlined against American imperialist designs, before going up to bed.
     n: '[[w.taubman-khrushchev]], 567. To check: Sergei Khrushchev, [[w.khrushchev-nikita-khrushchev]], vol. 2, 297–98 (cited by [[w.taubman-khrushchev]], 567 n.128). Names: Khrushchev, Sergei Khrushchev.'
     tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, ok:fields-time]
+  - id: cal.1962-10-25.missile-crisis-13
+    when: Oct. 25
+    date: '1962-10-25'
+    place: washington
+    thread: missile-crisis
+    c: The CIA estimates the cost of the missile operation at one billion dollars.
+    n: '[[w.beschloss-crisis-years]], 388. Made public: [[w.beschloss-crisis-years]] (1991). To check: CIA, "The Crisis: USSR/Cuba," Oct. 25, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 388).'
   - id: cal.1962-10-26.missile-crisis
     when: Oct. 26
     date: '1962-10-26'
@@ -19938,3 +20069,29 @@ entries:
     c: Kennedy is reading *Fail-Safe*, Eugene Burdick and Harvey Wheeler's thriller on the accidental release of an American nuclear bomber.
     n: '[[w.beschloss-crisis-years]], 12. To check: [[w.sulzberger-last-of-the-giants]], 935 (cited there, n.). Names: Kennedy.'
     tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1962-10.cuba-7
+    when: Oct.
+    date: 1962-10
+    thread: cuba
+    c: 'Rostow tells C. L. Sulzberger, after a private talk: "we are not concerned about Cuba and that it is not an ultimate danger"; despite Russia, Castro is being squeezed out.'
+    n: '[[w.beschloss-crisis-years]], 410. To check: [[w.sulzberger-last-of-the-giants]], 918 (cited by [[w.beschloss-crisis-years]], 410). Names: Rostow, Sulzberger, Castro. Check: the day.'
+    tags: [name:rostow-walt-w, name:sulzberger-c-l, name:castro-fidel]
+  - id: cal.1962-10.missile-crisis-warnings
+    when: Oct.
+    date: 1962-10
+    at: before 1962-10-14
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: Khrushchev evidently orders his forces to speed work on the missile sites in Cuba, even before the SAM defenses are finished.
+    n: '[[w.beschloss-crisis-years]], 429. Made public: [[w.beschloss-crisis-years]] (1991). Names: Khrushchev. Check: Beschloss: "evidently"; the day.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1962-10.cuba-8
+    when: Oct.
+    date: 1962-10
+    at: before 1962-10-14
+    place: new-york
+    thread: cuba
+    also: [missile-crisis-anadyr]
+    c: At a New York hotel Gromyko sees Dorticós, come for the General Assembly; fearing American listening devices, they pass each other slips of paper on the missiles.
+    n: '[[w.beschloss-crisis-years]], 429. Made public: [[w.beschloss-crisis-years]] (1991). Names: Gromyko, Dorticós. Check: the day.'
+    tags: [name:gromyko-andrei, name:dorticos-torrado-osvaldo]

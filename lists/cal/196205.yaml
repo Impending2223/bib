@@ -180,8 +180,13 @@ entries:
     date: '1962-05-01'
     place: washington
     thread: soviet-union
-    c: 'The Soviet Embassy. Salinger lunches with the new ambassador, Dobrynin, four days before leaving for Moscow. Dobrynin: Khrushchev''s letters to Kennedy will now go through him, not Bolshakov and Salinger; he wants the widest relationship with Americans in and out of government. By Salinger''s account.'
-    n: '[[w.salinger-with-kennedy]], 220–21. Check: the day ("four days before my departure" on May 5). Names: Dobrynin, Salinger, Khrushchev, Kennedy, Bolshakov.'
+    c: 'The Soviet Embassy. Salinger lunches with the new ambassador, Dobrynin, four days before leaving for Moscow. Dobrynin: Khrushchev''s letters to Kennedy will now go through him, not Bolshakov and Salinger; he wants the widest relationship with Americans in and out of government. By Salinger''s account.{1} Dobrynin says he knows all about Bolshakov''s service as middleman: "All that will stop now. All further communications from the Chairman to the President will go directly through me."{2}'
+    n: '[[w.salinger-with-kennedy]], 220–21; [[w.beschloss-crisis-years]], 369. Check: the day ("four days before my departure" on May 5). Names: Dobrynin, Salinger, Khrushchev, Kennedy, Bolshakov.'
+    src:
+      c: 03e69b01
+      rows:
+        - 'w.salinger-with-kennedy 220–21: 1'
+        - 'w.beschloss-crisis-years 369: 2'
     tags: [name:salinger-pierre, name:dobrynin-anatoly, name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, a:place:moscow]
   - id: cal.1962-05-01.china-leadership
     when: May 1
@@ -1394,6 +1399,14 @@ entries:
     c: On the eve of the NATO ministers' meeting Rusk and Labouisse talk with Karamanlis, Averoff-Tossizza and Papaligouras.
     n: '[[w.akten-zur-auswartigen-politik]], no. 301, 1335 n.9 (citing FRUS 1961–63, XVI, 639–44). To check: FRUS 1961–63, XVI, 639–44 (cited by [[w.akten-zur-auswartigen-politik]], no. 301, 1335 n.9). Names: Rusk, Labouisse, Karamanlis, Averoff, Papaligouras.'
     tags: [name:rusk-dean, name:labouisse-henry-r-jr, name:karamanlis-constantine-g, name:averoff-tossizza-evangelos, name:papaligouras-panayiotis]
+  - id: cal.1962-05-03.john-kennedy
+    when: May 3
+    date: '1962-05-03'
+    thread: john-kennedy
+    also: [soviet-union]
+    c: 'Acheson to Truman, by letter: watching Kennedy he has "a curious and apprehensive feeling" that the President is an Indian snake charmer, the problems swaying round him, never approaching, never withdrawing, all in suspended life; "Someday one of these snakes will wake up, and no one will be able even to run."'
+    n: '[[w.beschloss-crisis-years]], 410. Made public: [[w.beschloss-crisis-years]] (1991). To check: Acheson to Truman, May 3, 1962, Truman Papers (cited by [[w.beschloss-crisis-years]], 410). Names: Acheson, Truman, Kennedy.'
+    tags: [name:acheson-dean-g, name:truman-harry-s, name:kennedy-john-f]
   - id: cal.1962-05-04.europe-and-the-alliance
     when: May 4–6
     date: '1962-05-04'
@@ -2152,14 +2165,15 @@ entries:
       - washington
       - palm-beach
     thread: laos
-    c: '10:45 a.m. Ball to Kennedy at Palm Beach, by telephone, on Nam Tha: the telegram to Gromyko through Thompson, MacDonald to Souphanouvong, Souvanna in Paris; Harriman reads the attack as a warning to Phoumi. Kennedy wants the Americans evacuated interviewed at once, whether there was fighting; he asks about the *New York Times* story that morning of 200 Chinese in it.{1} Kennedy will be back in Washington that afternoon.{2}'
-    n: '[FRUS 1961–63, XXIV, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v24/d344); [doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v24/d343) (the President at Palm Beach). See [[cal.1962-05-06.laos]]. Names: Ball, Kennedy, Gromyko, Thompson, Souphanouvong, Souvanna Phouma, Harriman, Phoumi Nosavan.'
+    c: '10:45 a.m. Ball to Kennedy at Palm Beach, by telephone, on Nam Tha: the telegram to Gromyko through Thompson, MacDonald to Souphanouvong, Souvanna in Paris; Harriman reads the attack as a warning to Phoumi. Kennedy wants the Americans evacuated interviewed at once, whether there was fighting; he asks about the *New York Times* story that morning of 200 Chinese in it.{1} Kennedy will be back in Washington that afternoon.{2} Rusk, through Thompson, asks Gromyko to "use his influence" on the Pathet Lao.{3}'
+    n: '[FRUS 1961–63, XXIV, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v24/d344); [doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v24/d343) (the President at Palm Beach). [[w.beschloss-crisis-years]], 396. See [[cal.1962-05-06.laos]]. Names: Ball, Kennedy, Gromyko, Thompson, Souphanouvong, Souvanna Phouma, Harriman, Phoumi Nosavan, Rusk.'
     src:
-      c: 957313c3
+      c: 917ecca7
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d343: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d344: 1, 2'
-    tags: [name:ball-george-w, name:kennedy-john-f, name:gromyko-andrei, name:thompson-llewellyn-e, name:souphanouvong, name:souvanna-phouma, name:harriman-w-averell, name:phoumi-nosavan, a:place:palm-beach, a:place:nam-tha, a:place:paris, a:place:washington, a:polity:prc]
+        - 'w.beschloss-crisis-years 396: 1, 2, 3'
+    tags: [name:ball-george-w, name:kennedy-john-f, name:gromyko-andrei, name:thompson-llewellyn-e, name:souphanouvong, name:souvanna-phouma, name:harriman-w-averell, name:phoumi-nosavan, a:place:palm-beach, a:place:nam-tha, a:place:paris, a:place:washington, a:polity:prc, name:rusk-dean]
     time_zone: America/New_York
   - id: cal.1962-05-06.laos-4
     when: May 6
@@ -2242,14 +2256,15 @@ entries:
     place: moscow
     thread: cuba
     also: [soviet-union]
-    c: 'Moscow. Alekseyev, called to Kozlov''s office, is told by Shelepin, with Andropov, "The decision has already been made"; outside Khrushchev''s office Mikoyan to Gromyko: "so this is our new ambassador to Cuba." Then with Khrushchev.'
-    n: '[[w.fursenko-one-hell-of-a]], 173–74 (by Alekseyev''s account); [[w.taubman-khrushchev]], 542. Made public: [[w.fursenko-one-hell-of-a]], 173–74 (1997). See [[cal.1962-05-11.soviet-union-2]]. Names: Kozlov, Shelepin, Mikoyan, Gromyko, Khrushchev.'
+    c: 'Moscow. Alekseyev, called to Kozlov''s office, is told by Shelepin, with Andropov, "The decision has already been made"; outside Khrushchev''s office Mikoyan to Gromyko: "so this is our new ambassador to Cuba." Then with Khrushchev.{1} The choice delights Castro.{2}'
+    n: '[[w.fursenko-one-hell-of-a]], 173–74 (by Alekseyev''s account); [[w.taubman-khrushchev]], 542; [[w.beschloss-crisis-years]], 389. Made public: [[w.fursenko-one-hell-of-a]], 173–74 (1997). To check: Alekseyev, interview for WGBH and in the Moscow conference transcripts, Mikoyan in CCT, and Alekseyev in *Ekho Planety*, Nov. 1988 (cited by [[w.beschloss-crisis-years]], 389); Alexander Alekseyev, in *Argumenty i Fakty*, Mar. 11–17, 1989 (cited by [[w.beschloss-crisis-years]], 389). See [[cal.1962-05-11.soviet-union-2]]. Names: Kozlov, Shelepin, Mikoyan, Gromyko, Khrushchev.'
     src:
-      c: 4bbe5b74
+      c: a109fc88
       rows:
-        - 'w.fursenko-one-hell-of-a 173–74: all'
-        - 'via w.fursenko-one-hell-of-a 173 n.20: all'
-        - 'w.taubman-khrushchev 542: all'
+        - 'w.fursenko-one-hell-of-a 173–74: 1'
+        - 'via w.fursenko-one-hell-of-a 173 n.20: 1'
+        - 'w.taubman-khrushchev 542: 1'
+        - 'w.beschloss-crisis-years 389: 2'
     tags: [name:kozlov-frol-r, name:shelepin-aleksandr-n, name:mikoyan-anastas, name:gromyko-andrei, name:khrushchev-nikita-s, name:alekseyev-aleksandr-i, a:place:moscow, a:polity:cu]
     time_range:
       - 1962-05-07T06:00Z
@@ -3764,15 +3779,16 @@ entries:
     when: May 10
     date: '1962-05-10'
     thread: laos
-    c: 'Eisenhower to McGeorge Bundy and McCone: if troops go to Laos, "he would follow them up with whatever support was necessary to achieve the objectives of the mission, including—if necessary—the use of tactical nuclear weapons."'
-    n: '[[w.bird-color-of-truth]], 217 n.* (Forrestal''s memorandum, May 11, 1962); [[w.rust-before-the-quagmire]], 262–263 (McCone at Gettysburg, Eisenhower on the tactical weapons). Check: Rust, 262–263, has Forrestal, not Bundy, go to Gettysburg with McCone, and gives the words on tactical nuclear weapons by Forrestal''s account. To check: Forrestal, memorandum, May 11, 1962 (cited by [[w.bird-color-of-truth]], 217 n.*). Names: Eisenhower, McGeorge Bundy, McCone.'
+    c: 'Eisenhower to McGeorge Bundy and McCone: if troops go to Laos, "he would follow them up with whatever support was necessary to achieve the objectives of the mission, including—if necessary—the use of tactical nuclear weapons."{1} Kennedy, after Eisenhower''s word to reporters, has asked McCone to "try to get him back onto the track." Eisenhower agrees to support a limited response; unless Phoumi''s forces are disintegrating, a "very splendid move" to reinforce them along South Vietnam''s northern border, "roughly the Seventeenth Parallel."{2}'
+    n: '[[w.bird-color-of-truth]], 217 n.* (Forrestal''s memorandum, May 11, 1962); [[w.rust-before-the-quagmire]], 262–263 (McCone at Gettysburg, Eisenhower on the tactical weapons); [[w.beschloss-crisis-years]], 396. Check: Rust, 262–263, has Forrestal, not Bundy, go to Gettysburg with McCone, and gives the words on tactical nuclear weapons by Forrestal''s account. To check: Forrestal, memorandum, May 11, 1962 (cited by [[w.bird-color-of-truth]], 217 n.*). Names: Eisenhower, McGeorge Bundy, McCone, Kennedy.'
     src:
-      c: f26bbdd2
+      c: 7990da77
       rows:
         - 'w.bird-color-of-truth 217 n.*: ?'
-        - 'via w.bird-color-of-truth 217 n.*: all'
+        - 'via w.bird-color-of-truth 217 n.*: 1'
         - 'w.rust-before-the-quagmire 262–263: ?'
-    tags: [name:eisenhower-dwight-d, name:bundy-mcgeorge, name:mccone-john-a, name:forrestal-michael-v, a:polity:la]
+        - 'w.beschloss-crisis-years 396: 1, 2'
+    tags: [name:eisenhower-dwight-d, name:bundy-mcgeorge, name:mccone-john-a, name:forrestal-michael-v, a:polity:la, name:kennedy-john-f]
     time_range:
       - 1962-05-10T13:00Z
       - 1962-05-10T22:00Z
@@ -3931,9 +3947,16 @@ entries:
     date: '1962-05-10'
     place: washington
     thread: laos
-    c: Kennedy, meeting his advisers on Nam Tha, agrees to send a Seventh Fleet task force toward the Gulf of Siam, as the Joint Chiefs proposed.
-    n: '[[w.gibbons-u-s-government-and]], II, 115 (after Pelz, from Hilsman''s notes dictated May 11); [[w.moyar-triumph-forsaken]], 163 (the Seventh Fleet into the Gulf of Thailand, three thousand American troops already in Thailand to the Thai–Laotian border, "sending a message"; no day); [[w.rust-before-the-quagmire]], 262 and n.19 (the May 10 meeting and State''s proposal of naval moves to the Gulf of Siam; not the agreement). Check: Rust (262, n.19) gives the May 10 meeting as taking up the State proposal of naval moves to the Gulf of Siam, with the important decisions deferred until Rusk, McNamara and Lemnitzer returned; the line has Kennedy agreeing to send the Seventh Fleet task force. To check: [[w.pelz-when-do-i-have]], 215–30 (cited by [[w.gibbons-u-s-government-and]], II, 115 n.107). See [[cal.1962-05-06.laos]]. Names: Kennedy.'
-    tags: [name:kennedy-john-f, a:place:nam-tha]
+    c: 'Kennedy, meeting his advisers on Nam Tha, agrees to send a Seventh Fleet task force toward the Gulf of Siam, as the Joint Chiefs proposed.{1} General Decker, the Army Chief of Staff, objects: "Last spring you made some startling noises and then you had to back down, and I''m just afraid, if you are not prepared to follow through on this, we will look silly again."{2}'
+    n: '[[w.gibbons-u-s-government-and]], II, 115 (after Pelz, from Hilsman''s notes dictated May 11); [[w.moyar-triumph-forsaken]], 163 (the Seventh Fleet into the Gulf of Thailand, three thousand American troops already in Thailand to the Thai–Laotian border, "sending a message"; no day); [[w.rust-before-the-quagmire]], 262 and n.19 (the May 10 meeting and State''s proposal of naval moves to the Gulf of Siam; not the agreement); [[w.beschloss-crisis-years]], 396. Check: Rust (262, n.19) gives the May 10 meeting as taking up the State proposal of naval moves to the Gulf of Siam, with the important decisions deferred until Rusk, McNamara and Lemnitzer returned; the line has Kennedy agreeing to send the Seventh Fleet task force. Check: Beschloss calls Decker, Army Chief of Staff, "Bernard Decker.". To check: [[w.pelz-when-do-i-have]], 215–30 (cited by [[w.gibbons-u-s-government-and]], II, 115 n.107). See [[cal.1962-05-06.laos]]. Names: Kennedy, Decker.'
+    src:
+      c: a9d948d9
+      rows:
+        - 'w.gibbons-u-s-government-and II, 115: ?'
+        - 'w.moyar-triumph-forsaken 163: ?'
+        - 'w.rust-before-the-quagmire 262 and n.19: ?'
+        - 'w.beschloss-crisis-years 396: 1, 2'
+    tags: [name:kennedy-john-f, a:place:nam-tha, name:decker-george-h]
   - id: cal.1962-05-10.china-foreign
     when: May 10
     date: '1962-05-10'
@@ -4229,6 +4252,29 @@ entries:
     thread: conservation
     c: Senate Appropriations reports the fiscal 1963 Interior appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-05-10.laos-4
+    when: May 10
+    date: '1962-05-10'
+    place: washington
+    thread: laos
+    also: [republican-party]
+    c: Eisenhower tells reporters that Kennedy's efforts for a coalition government in Laos are "the way we lost China."
+    n: '[[w.beschloss-crisis-years]], 396. Names: Eisenhower, Kennedy.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1962-05-10.laos-5
+    when: May 10
+    date: '1962-05-10'
+    thread: laos
+    follows:
+      - cal.1962-05-10.laos
+    c: 'Kennedy to Hilsman by telephone, evening: "McCone talked to X. He wants to put troops in there." "X," Eisenhower, had once told him the Royal Laotian forces were "a bunch of homosexuals"; help "politically" from "X" would make a limited display of force "a little less tricky."'
+    n: '[[w.beschloss-crisis-years]], 396–97. Made public: [[w.beschloss-crisis-years]] (1991). Names: Kennedy, Hilsman, McCone, Eisenhower.'
+    tags: [name:kennedy-john-f, name:hilsman-roger, name:eisenhower-dwight-d, name:mccone-john-a]
+    time_range:
+      - 1962-05-10T23:00Z
+      - 1962-05-11T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-05-11.soviet-union
     when: May 11–13
     date: '1962-05-11'
@@ -4852,6 +4898,55 @@ entries:
     c: The Federal Republic signs the International Wheat Agreement of 1962, which most participating states sign in May.
     n: '[[w.akten-zur-auswartigen-politik]], no. 300, 1332 n.4. Check: the place.'
     tags: [a:polity:de]
+  - id: cal.1962-05-11.soviet-union-4
+    when: May 11–13
+    date: '1962-05-11'
+    place: moscow
+    thread: soviet-union
+    also: [radio-and-television]
+    part_of: cal.1962-05-11.soviet-union
+    c: At the airport Thompson says Adzhubei insists on taking Salinger to the government dacha; Salinger insists first on cabling Kennedy, who tells him to avoid substance. Khrushchev thanks Kennedy for receiving his daughter, takes Salinger on a chilly cruise up the Moscow River, skeet shooting and a five-mile walk, and at the pond, when no carp surfaces, says "I guess they don't know the Chairman of the Party is here."
+    n: '[[w.beschloss-crisis-years]], 372–74. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Thompson, Adzhubei, Kennedy, Khrushchev.'
+    tags: [name:salinger-pierre, name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:adzhubei-aleksei, name:kennedy-john-f]
+  - id: cal.1962-05-11.soviet-union-5
+    when: May 11–13
+    date: '1962-05-11'
+    place: moscow
+    thread: soviet-union
+    also: [radio-and-television]
+    part_of: cal.1962-05-11.soviet-union
+    c: Each day a cable goes to Bonn to assure Adenauer that Salinger is not secretly negotiating Germany's future. Khrushchev calls Adenauer a "dangerous and senile old man," and says he offered Harriman the dacha if he would come to the Kremlin as adviser. Khrushchev says that the key is in Kennedy's hands, "because he will have to fire the first shot," and warns that the Soviet Union will not be slow to deliver a retaliatory strike. Khrushchev says almost nothing to Salinger about Cuba.
+    n: '[[w.beschloss-crisis-years]], 372 n.–74. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Khrushchev, Adenauer, Harriman, Kennedy.'
+    tags: [name:salinger-pierre, name:khrushchev-nikita-s, name:adenauer-konrad, name:harriman-w-averell, name:kennedy-john-f]
+  - id: cal.1962-05-11.soviet-union-6
+    when: May 11–13
+    date: '1962-05-11'
+    place: moscow
+    thread: soviet-union
+    also: [radio-and-television]
+    part_of: cal.1962-05-11.soviet-union
+    c: 'After dessert Khrushchev glares at Salinger: "Your President has made a very bad mistake for which he will have to pay. . . . He has said that you will be the first to use the Bomb." Salinger explains that American policy is not to use nuclear weapons first unless the West is attacked massively; Khrushchev answers that he would apply the same policy to East Germany after a peace treaty: Western troops crossing its borders would meet an immediate nuclear attack.'
+    n: '[[w.beschloss-crisis-years]], 373. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Khrushchev, Kennedy.'
+    tags: [name:salinger-pierre, name:khrushchev-nikita-s, name:kennedy-john-f]
+  - id: cal.1962-05-11.soviet-union-7
+    when: May 11–13
+    date: '1962-05-11'
+    place: moscow
+    thread: soviet-union
+    also: [radio-and-television]
+    part_of: cal.1962-05-11.soviet-union
+    c: 'Khrushchev tells an "official state secret": during the tank confrontation at the Wall in October he had Malinovsky pull the Soviet tanks back and hide them, expecting the Americans to move back too; he personally ordered the Wall, a state having to control its borders. In an arbor with only his interpreter he says he wants to be Kennedy''s friend, that it is unwise to threaten with war, and that Adenauer himself says no one wants to fight over West Berlin. The United States needs West Berlin, he says, "like a dog needs five legs."'
+    n: '[[w.beschloss-crisis-years]], 373–74. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Khrushchev, Malinovsky, Adenauer, Kennedy.'
+    tags: [name:salinger-pierre, name:khrushchev-nikita-s, name:malinovsky-rodion-y, name:adenauer-konrad, name:kennedy-john-f]
+  - id: cal.1962-05-11.laos-5
+    when: May 11
+    date: '1962-05-11'
+    place: washington
+    thread: laos
+    also: [soviet-union]
+    c: 'Rusk, urging that Kennedy write Khrushchev, sends the White House a draft: the first step an immediate effective cease-fire, with assurances from Souphanouvong''s side and the territory lately seized restored; else the United States will act, Seventh Fleet elements ordered to the Gulf of Thailand; it will not let Laos be overrun. Kennedy does not send it.'
+    n: '[[w.beschloss-crisis-years]], 397. Made public: [[w.beschloss-crisis-years]] (1991). To check: Rusk, draft letter, Kennedy to Khrushchev, May 11, 1962, Harriman Papers (cited by [[w.beschloss-crisis-years]], 397). Names: Rusk, Kennedy, Khrushchev, Souphanouvong. Check: the place.'
+    tags: [name:rusk-dean, name:kennedy-john-f, name:khrushchev-nikita-s, name:souphanouvong]
   - id: cal.1962-05-12.laos
     when: May 12
     date: '1962-05-12'
@@ -4980,7 +5075,7 @@ entries:
     thread: laos
     also: [thailand]
     c: 'Harriman and Hilsman telephone the White House: no move of the Seventh Fleet before Kennedy decides on landing the Marines; ships alone might tempt the Communists. Kennedy tells Bundy to stop the fleet; Decker: the order to move has already gone out. Within the hour, McCone having told him Eisenhower will back any action in Laos, Kennedy leaves it to Hilsman and Bundy; Hilsman has the recall message torn up and the fleet sent to Thailand.'
-    n: '[[w.reeves-president-kennedy]], 308–09 (by Hilsman''s memorandum, written "that Saturday night"). See [[cal.1962-05-12.laos]]; [[cal.1962-05-10.laos]]. Names: Harriman, Hilsman, Kennedy, Bundy, Decker, McCone, Eisenhower. Check: the day; Reeves has Kennedy order the fleet "the next day" after his news conference of May 9 (308), and Hilsman write of the calls "that Saturday night" (309); the calls themselves are not dated.'
+    n: '[[w.reeves-president-kennedy]], 308–09 (by Hilsman''s memorandum, written "that Saturday night"); [[w.beschloss-crisis-years]], 397. See [[cal.1962-05-12.laos]]; [[cal.1962-05-10.laos]]. Names: Harriman, Hilsman, Kennedy, Bundy, Decker, McCone, Eisenhower. Check: the day; Reeves has Kennedy order the fleet "the next day" after his news conference of May 9 (308), and Hilsman write of the calls "that Saturday night" (309); the calls themselves are not dated.'
     tags: [name:kennedy-john-f, name:harriman-w-averell, name:hilsman-roger, name:bundy-mcgeorge, name:decker-george-h, name:mccone-john-a, name:eisenhower-dwight-d, a:polity:la, a:polity:th]
   - id: cal.1962-05-12.defense-soviet-forces
     when: May 12
@@ -5645,6 +5740,15 @@ entries:
     c: 'Meyer-Lindenberg on the Finance Ministry''s Cabinet paper: amendments to the Compensation Law (some 16 billion marks, plus 4 for long-term pensions) and the Restitution Law (1.9 billion); American and West European opinion on one side, on the other Arab states that watch any widening and any strengthening of Israel. Restitution is capped at 1.5 billion, only claims to 20,000 marks paid in full, the rest at half; keep 75% but pay charitable bodies 100%.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 224, 1010 n.3; 1011 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5658 (V 2) (cited there). Names: Meyer-Lindenberg. Check: the place. Check: 1.9 billion here, 1.5 billion the limit (1011 n.8).'
     tags: [name:hermann-meyer-lindenberg, a:polity:il]
+  - id: cal.1962-05-14.laos-4
+    when: May 14
+    date: '1962-05-14'
+    place: moscow
+    thread: laos
+    also: [soviet-union]
+    c: 'Thompson, from Moscow: "highly significant" that Khrushchev and Gromyko do not publicly complain: "The Soviets are almost encouraging us to demonstrate that the Pathet Lao are following a dangerous policy"; he finds it hard to believe Khrushchev would stay silent if the Soviets meant to oppose seriously. Take the line that the Pathet Lao are out of control or egged on by the Chinese, and tell the Soviets "we are now really going to put the bite on Phoumi."'
+    n: '[[w.beschloss-crisis-years]], 397. Made public: [[w.beschloss-crisis-years]] (1991). To check: Thompson to Rusk, May 14 and 15, 1962, Harriman Papers (cited by [[w.beschloss-crisis-years]], 397). Names: Thompson, Khrushchev, Gromyko. Check: the day; the note gives cables of May 14 and 15.'
+    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:gromyko-andrei]
   - id: cal.1962-05-15.laos
     when: May 15
     date: '1962-05-15'
@@ -5652,10 +5756,10 @@ entries:
     also: [thailand]
     follows:
       - cal.1962-05-15.laos-3
-    c: 'Marines and Army units, with an Air Force and a Marine air squadron, ordered to Thailand: some 1,800 men to land first, the force to reach 5,000 to 6,000 in ten to fourteen days.{1}'
-    n: 'Statement by the President Announcing the Dispatch of Additional U.S. Forces to Thailand, [1962 Pub. Papers 396](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=456) (May 15, 1962). [FRUS 1961–63, XXIV, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v24/d366) (Forrestal to Kennedy, May 14: the plan and its numbers); [doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v24/d360) (JCS 4527 to Felt, May 12: the units ordered, on completion of the diplomatic arrangements). [[w.gibbons-u-s-government-and]], II, 115–16 (the decision of May 12; about 5,000 men); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 254 (5,000 troops in Thailand during May); [[w.poole-joint-chiefs-of-staff]], 136 (the units); [[w.marolda-united-states-navy-and]], 79–80 (the decision of May 15; the units); [[w.anthony-war-in-northern-laos]], 68 (the forces sent, May 15); [[w.fursenko-khrushchevs-cold-war]], 432–33 (May 14 orders; 1,800 Marines and two air squadrons; the Soviets report landings May 16–17); [[w.reeves-president-kennedy]], 309 (troops to the Thai side of the border, May 14, three thousand, units already training in Thailand; not the numbers ordered); [[w.akten-zur-auswartigen-politik]], no. 213, 962 n.11. [[w.sorensen-kennedy]], 647; [[w.akten-zur-auswartigen-politik]], no. 241, 1080 n.10. [[w.ddf-1962]], I, no. 167, 546 n.1 (Kennedy had 5,000 marines landed in Thailand May 16, answering the Pathet Lao advance). Check: the day and the numbers; Reeves, 309, has three thousand troops move to the Thai border on May 14. To check: Hist, CINCPAC, 1962, p 214 (cited by [[w.anthony-war-in-northern-laos]], 68 n.36a); *Department of Defense Annual Report, Fiscal Year 1962*, 49 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 254 n.99). See [[cal.1961-03-23.laos]]. Check: Poole, 136, gives nine thousand troops ordered to Thailand, six thousand there by May 22.'
+    c: 'Marines and Army units, with an Air Force and a Marine air squadron, ordered to Thailand: some 1,800 men to land first, the force to reach 5,000 to 6,000 in ten to fourteen days.{1} Washington has quietly persuaded Bangkok to ask for the aid; contingents from Britain, Australia and New Zealand move with the Americans through Thailand to the Laotian border.{2}'
+    n: 'Statement by the President Announcing the Dispatch of Additional U.S. Forces to Thailand, [1962 Pub. Papers 396](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=456) (May 15, 1962). [FRUS 1961–63, XXIV, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v24/d366) (Forrestal to Kennedy, May 14: the plan and its numbers); [doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v24/d360) (JCS 4527 to Felt, May 12: the units ordered, on completion of the diplomatic arrangements). [[w.gibbons-u-s-government-and]], II, 115–16 (the decision of May 12; about 5,000 men); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 254 (5,000 troops in Thailand during May); [[w.poole-joint-chiefs-of-staff]], 136 (the units); [[w.marolda-united-states-navy-and]], 79–80 (the decision of May 15; the units); [[w.anthony-war-in-northern-laos]], 68 (the forces sent, May 15); [[w.fursenko-khrushchevs-cold-war]], 432–33 (May 14 orders; 1,800 Marines and two air squadrons; the Soviets report landings May 16–17); [[w.reeves-president-kennedy]], 309 (troops to the Thai side of the border, May 14, three thousand, units already training in Thailand; not the numbers ordered); [[w.akten-zur-auswartigen-politik]], no. 213, 962 n.11. [[w.sorensen-kennedy]], 647; [[w.akten-zur-auswartigen-politik]], no. 241, 1080 n.10. [[w.ddf-1962]], I, no. 167, 546 n.1 (Kennedy had 5,000 marines landed in Thailand May 16, answering the Pathet Lao advance). [[w.beschloss-crisis-years]], 397. Check: the day and the numbers; Reeves, 309, has three thousand troops move to the Thai border on May 14. Check: Beschloss dates the move through Thailand four days after May 12. To check: Hist, CINCPAC, 1962, p 214 (cited by [[w.anthony-war-in-northern-laos]], 68 n.36a); *Department of Defense Annual Report, Fiscal Year 1962*, 49 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 254 n.99). See [[cal.1961-03-23.laos]]. Check: Poole, 136, gives nine thousand troops ordered to Thailand, six thousand there by May 22.'
     src:
-      c: 6764aad6
+      c: 1085dd16
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=456: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d366: 1'
@@ -5675,6 +5779,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 213, 962 n.11: 1'
         - 'w.akten-zur-auswartigen-politik no. 241, 1080 n.10: 1'
         - 'w.ddf-1962 I, no. 167, 546 n.1: ?'
+        - 'w.beschloss-crisis-years 397: 1, 2'
     tags: [name:kennedy-john-f, a:polity:th, a:polity:la]
     short: troops to Thailand
     time_range:
@@ -6478,12 +6583,13 @@ entries:
     date: '1962-05-16'
     thread: soviet-union
     c: Varna. Khrushchev 赫魯曉夫, on his visit to Bulgaria, says the Soviet Union must cooperate with Yugoslavia with all its strength and so help it strengthen its socialist position. After this the criticism of Yugoslavia drops out of the Soviet press.{1} At Varna Khrushchev also proposes that all Black Sea states form firm economic and cultural ties, says peoples must force ruling circles to dissolve military alliances and liquidate bases, calls Turkey's policy sterile, welcomes better Soviet-Yugoslav relations, and, while insisting on a disarmament accord, announces that the Soviet Union will resume nuclear tests.{2}
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 332; [[w.ddf-1962]], I, no. 161, 531 n.2. Made public: [[w.qian-xiangli-lishi-de-bianju]], 332 (2008). To check: the speech''s text; the Moscow Embassy communication of May 18, 1962 (cited by [[w.ddf-1962]], I, 531 n.2). Names: Khrushchev.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 332; [[w.ddf-1962]], I, no. 161, 531 n.2. [[w.beschloss-crisis-years]], 387. Made public: [[w.qian-xiangli-lishi-de-bianju]], 332 (2008). To check: the speech''s text; the Moscow Embassy communication of May 18, 1962 (cited by [[w.ddf-1962]], I, 531 n.2). Names: Khrushchev.'
     src:
       c: 4b1de65c
       rows:
         - 'w.qian-xiangli-lishi-de-bianju 332: 1'
         - 'w.ddf-1962 I, no. 161, 531 n.2: 2'
+        - 'w.beschloss-crisis-years 387: 1, 2'
     tags: [polity:ussr, name:khrushchev-nikita-s, a:polity:bg, a:polity:ussr, a:polity:yu, a:place:black-sea, a:polity:tr]
   - id: cal.1962-05-16.west-germany
     when: May 16
@@ -7602,12 +7708,13 @@ entries:
     thread: soviet-union
     also: [defense, bulgaria]
     c: 'Khrushchev at Sofia calls Kennedy''s remark that the United States might in some circumstances be the first to use atomic weapons an "unreasonable statement": pressing the button to start a nuclear war with the Soviet Union would be suicide, and it has the means in ample number to strike back.{1} He is against competing over who will push the button first; the imperialists'' arms race breeds great tension, and the world''s peoples must not put up with a policy that can plunge it into thermonuclear catastrophe.{2}'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1273 n.21 (N. Khrushchev, Den Krieg verhindern, 82; the English is this entry''s from the German). [[w.akten-zur-auswartigen-politik]], no. 259, 1143 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kennedy.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1273 n.21 (N. Khrushchev, Den Krieg verhindern, 82; the English is this entry''s from the German). [[w.akten-zur-auswartigen-politik]], no. 259, 1143 n.5. [[w.beschloss-crisis-years]], 387. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kennedy.'
     src:
       c: 419cd21c
       rows:
         - 'w.akten-zur-auswartigen-politik no. 284, 1273 n.21: ?'
         - 'w.akten-zur-auswartigen-politik no. 259, 1143 n.5: 2'
+        - 'w.beschloss-crisis-years 387: 1, 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, polity:ussr, polity:us, polity:bg, a:place:sofia, a:polity:us, a:polity:ussr]
     aliases: [cal.1962-05-19.soviet-union-2]
   - id: cal.1962-05-19.bulgaria
@@ -7672,7 +7779,7 @@ entries:
     thread: soviet-union
     also: [missile-crisis]
     c: 'Back from Bulgaria, Khrushchev with Gromyko, Mikoyan, Malinovsky, Kozlov and Alekseyev: medium-range missiles with nuclear warheads to Cuba.{1} By Alekseyev''s account: "He will be scared"; Malinovsky shouts him down.{2} A delegation, not a letter, to tell Castro.{3} He tells Gromyko of it on the flight and has word sent to Malinovsky to be ready to back it at the Presidium the next day. Mikoyan objects that the Americans will never accept missiles in Cuba and the plan risks an attack on it.{4} By Dobrynin, from Alekseyev''s notes: Khrushchev tells Alekseyev he is named ambassador, the appointment linked to the decision to site nuclear-tipped missiles in Cuba.{5}'
-    n: '[[w.fursenko-one-hell-of-a]], 179–80; [[w.fursenko-khrushchevs-cold-war]], 435 (May 20, on the flight home with Gromyko; Mikoyan: "with this approach we risk provoking an attack"); [[w.fursenko-khrushchevs-cold-war]], 435; [[w.dobrynin-in-confidence]], 75; [[w.taubman-khrushchev]], 542–44. Check: Dobrynin (75) puts Khrushchev''s talk with Alekseyev the day before a Sunday, the "cup of tea" at the dacha ([[cal.1962-05-27.missile-crisis]]). Check: Taubman, [[w.taubman-khrushchev]], 542–43, has Alekseyev asked about the missiles at a meeting before the Bulgarian visit. To check: [[w.na-krayu-propasti]], 38 (cited by [[w.fursenko-one-hell-of-a]], 179 n.39); interview with Alekseev, Feb. 16, 1994 (cited by [[w.fursenko-one-hell-of-a]], 180 n.40, n.41). Bibliography: [[cal.1962-05-24.missile-crisis]]. Names: Khrushchev, Gromyko, Mikoyan, Malinovsky, Kozlov, Castro.'
+    n: '[[w.fursenko-one-hell-of-a]], 179–80; [[w.fursenko-khrushchevs-cold-war]], 435 (May 20, on the flight home with Gromyko; Mikoyan: "with this approach we risk provoking an attack"); [[w.fursenko-khrushchevs-cold-war]], 435; [[w.dobrynin-in-confidence]], 75; [[w.taubman-khrushchev]], 542–44; [[w.beschloss-crisis-years]], 386–87. Check: Dobrynin (75) puts Khrushchev''s talk with Alekseyev the day before a Sunday, the "cup of tea" at the dacha ([[cal.1962-05-27.missile-crisis]]). Check: Taubman, [[w.taubman-khrushchev]], 542–43, has Alekseyev asked about the missiles at a meeting before the Bulgarian visit. To check: [[w.na-krayu-propasti]], 38 (cited by [[w.fursenko-one-hell-of-a]], 179 n.39); interview with Alekseev, Feb. 16, 1994 (cited by [[w.fursenko-one-hell-of-a]], 180 n.40, n.41). Bibliography: [[cal.1962-05-24.missile-crisis]]. Names: Khrushchev, Gromyko, Mikoyan, Malinovsky, Kozlov, Castro.'
     src:
       c: 0b0b0a61
       rows:
@@ -7683,6 +7790,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 435: 1, 4'
         - 'w.dobrynin-in-confidence 75: 5'
         - 'w.taubman-khrushchev 542–44: 1, 2, 3, 4, 5'
+        - 'w.beschloss-crisis-years 386–87: 1, 2, 3, 4, 5'
     tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:mikoyan-anastas, name:malinovsky-rodion-y, name:kozlov-frol-r, name:castro-fidel, vis:only:ussr, a:polity:bg, a:polity:cu]
     time_range:
       - 1962-05-20T06:00Z
@@ -7790,6 +7898,15 @@ entries:
     c: 'A joint declaration ending a Soviet party and government visit to Bulgaria calls for a very quick settlement of the question of West Berlin: end the occupation regime and make it a demilitarized free city on the basis of a German peace treaty, internationally guaranteed, with small contingents of neutral or United Nations troops there for a set time.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1273 n.17 (DzD IV/8, 537). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the English of the quoted words is this entry''s from the German.'
     tags: [polity:ussr, polity:bg, ok:fields-place, a:polity:bg, a:place:west-berlin]
+  - id: cal.1962-05-20.soviet-union-2
+    when: May 20
+    date: '1962-05-20'
+    thread: soviet-union
+    also: [missile-crisis]
+    part_of: cal.1962-05-20.soviet-union
+    c: 'By Gromyko''s account, on the flight from Sofia Khrushchev asks to speak with him alone: to save Cuba as an independent state it is essential to deploy a certain number of nuclear missiles there; Gromyko replies frankly that they would cause a political explosion in the United States, and fears Khrushchev will "fly into a rage"; Khrushchev says "We don''t need a nuclear war and we have no intention of fighting," and resolves to raise it in the Presidium.'
+    n: '[[w.beschloss-crisis-years]], 387. Made public: [[w.beschloss-crisis-years]] (1991). Names: Gromyko, Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, ok:fields-place]
   - id: cal.1962-05-21.soviet-union
     when: May 21
     date: '1962-05-21'
@@ -9176,7 +9293,7 @@ entries:
     place: moscow
     thread: missile-crisis
     c: 'The Presidium approves Khrushchev''s plan: medium- and intermediate-range missiles to Cuba, in secret.{1} Castro agrees at month''s end.{2} Eleven members of the Presidium, Malinovsky and Gromyko speak; unanimous, Mikoyan for.{3} Rashidov''s delegation, Marshal Biryuzov the real power, reaches Havana late in May; Castro accepts.{4} By Alekseyev''s account, Castro: "May we be the first victims of a showdown with U.S. imperialism!"{5} Malin lists as speaking Khrushchev, Kozlov, Brezhnev, Mikoyan, Suslov, Kuusinen, Kosygin, Polyansky, Voronov, Kirilenko, Shvernik, Gromyko and Malinovsky.{6} Also present, by the editors: Grishin, Mazurov, Mzhavanadze, Rashidov and Shcherbitsky; the secretaries Demichev, Ilyichev, Ponomarev and Shelepin.{7} The Defense Ministry''s memorandum on the operation is before it. By notes on the back of the resolution''s copy, Brezhnev, Kosygin, Kozlov, Mikoyan, Voronov, Polyansky and Kuusinen spoke for the plan. The only copy of the plan stays at the Defense Ministry. It is approved without being confirmed, to be confirmed once Castro''s approval comes. Alekseyev, Rashidov, Biryuzov and Ivanov are named the delegation, to go May 28 or 29.{8} It is not to be carried out before Castro agrees.{9}'
-    n: '[[w.poole-joint-chiefs-of-staff]], 161; [[w.paterson-contesting-castro]], 259 (Soviet and Cuban officials first discuss the missiles in May); [[w.fursenko-khrushchevs-cold-war]], 436 (unanimous, Mikoyan for; Castro''s consent first); [[w.fursenko-khrushchevs-cold-war]], 438–39 (Rashidov''s delegation, Biryuzov the real power; Castro accepts, not believing it is for Cuba''s defense alone); [[w.dobrynin-in-confidence]], 74–76 (Alekseyev named ambassador; Khrushchev''s "cup of tea" at the dacha; Castro: "May we be the first victims of a showdown with U.S. imperialism!"; by Alekseyev''s notes given Dobrynin); [[w.prezidium-tsk-kpss-1954]], I, 556 (Protocol 32, May 21 and 24); [[w.prezidium-tsk-kpss-1954]], I, 1100 n.4 (the editors: the Defense Council decides, May 24, the troops and equipment to move to Cuba in secret; the Presidium''s resolution P 32/1 the same day, unanimous); [[w.macfarquhar-origins-of-the-cultural]], III, 315 (Khrushchev comes up in April–May 1962 with the idea of secretly emplacing missiles in Cuba; the Defence Council takes the final decision May 24, Khrushchev having all present sign the directive); [[w.fursenko-khrushchevs-cold-war]], 436; [[w.fursenko-khrushchevs-cold-war]], 438–39; [[w.dobrynin-in-confidence]], 76; [[w.prezidium-tsk-kpss-1954]], I, 556; [[w.prezidium-tsk-kpss-1954]], I, 1100 n.3; [[w.fursenko-one-hell-of-a]], 181; [[w.akten-zur-auswartigen-politik]], no. 435, 1852 n.9 (the editors'' note, from Gribkov). The tapes. FRUS vols. [6](https://history.state.gov/historicaldocuments/frus1961-63v06), [10](https://history.state.gov/historicaldocuments/frus1961-63v10), [11](https://history.state.gov/historicaldocuments/frus1961-63v11). [[w.fursenko-one-hell-of-a]], 180–82, 186–87 (the Defense Council, May 21, and the Presidium, May 24; Castro''s agreement after the Rashidov–Biryuzov mission, May 29–30); [[w.taubman-khrushchev]], 544–45; [[w.beschloss-crisis-years]], 382, 386. Check: the editors (I, 1100 n.4), from S. P. Ivanov''s recollection as Volkogonov gives it, have Mikoyan object at the Defense Council; they cite the resolution, APRF, f. 3, op. 65, d. 872, l. 49, and do not print it. Check: Beschloss has the idea come in late April, on a walk with Mikoyan (by Sergo Mikoyan''s account), and, by Khrushchev''s memoirs, during May 14–20 in Bulgaria. To check: [[w.dobbs-one-minute-to-midnight]]; [[w.stern-averting-the-final-failure]]; [[w.allison-essence-of-decision]]; [[w.kennedy-thirteen-days]]; [[w.sherwin-gambling-with-armageddon]]; Extract from protocol 32/1, meeting of the Presidium, May 24, 1962, APRF (cited by [[w.fursenko-one-hell-of-a]], 181 n.45); [[w.khrushchev-khrushchev-remembers]], 492–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104a); [[w.khrushchev-khrushchev-remembers-1976]], 583 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104b); [[w.zubok-inside-the-kremlins-cold]], 261–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104d). Names: Khrushchev, Castro, Mikoyan, Rashidov, Malinovsky, Gromyko, Kozlov, Brezhnev, Suslov, Kuusinen, Kosygin, Polyansky, Voronov, Kirilenko, Shvernik, Grishin, Mazurov, Mzhavanadze, Demichev, Ilyichev, Ponomarev, Shelepin, Alekseyev, Biryuzov, Ivanov, Shcherbitsky.'
+    n: '[[w.poole-joint-chiefs-of-staff]], 161; [[w.paterson-contesting-castro]], 259 (Soviet and Cuban officials first discuss the missiles in May); [[w.fursenko-khrushchevs-cold-war]], 436 (unanimous, Mikoyan for; Castro''s consent first); [[w.fursenko-khrushchevs-cold-war]], 438–39 (Rashidov''s delegation, Biryuzov the real power; Castro accepts, not believing it is for Cuba''s defense alone); [[w.dobrynin-in-confidence]], 74–76 (Alekseyev named ambassador; Khrushchev''s "cup of tea" at the dacha; Castro: "May we be the first victims of a showdown with U.S. imperialism!"; by Alekseyev''s notes given Dobrynin); [[w.prezidium-tsk-kpss-1954]], I, 556 (Protocol 32, May 21 and 24); [[w.prezidium-tsk-kpss-1954]], I, 1100 n.4 (the editors: the Defense Council decides, May 24, the troops and equipment to move to Cuba in secret; the Presidium''s resolution P 32/1 the same day, unanimous); [[w.macfarquhar-origins-of-the-cultural]], III, 315 (Khrushchev comes up in April–May 1962 with the idea of secretly emplacing missiles in Cuba; the Defence Council takes the final decision May 24, Khrushchev having all present sign the directive); [[w.fursenko-khrushchevs-cold-war]], 436; [[w.fursenko-khrushchevs-cold-war]], 438–39; [[w.dobrynin-in-confidence]], 76; [[w.prezidium-tsk-kpss-1954]], I, 556; [[w.prezidium-tsk-kpss-1954]], I, 1100 n.3; [[w.fursenko-one-hell-of-a]], 181; [[w.akten-zur-auswartigen-politik]], no. 435, 1852 n.9 (the editors'' note, from Gribkov). The tapes. FRUS vols. [6](https://history.state.gov/historicaldocuments/frus1961-63v06), [10](https://history.state.gov/historicaldocuments/frus1961-63v10), [11](https://history.state.gov/historicaldocuments/frus1961-63v11). [[w.fursenko-one-hell-of-a]], 180–82, 186–87 (the Defense Council, May 21, and the Presidium, May 24; Castro''s agreement after the Rashidov–Biryuzov mission, May 29–30); [[w.taubman-khrushchev]], 544–45; [[w.beschloss-crisis-years]], 382, 386; [[w.beschloss-crisis-years]], 382. Check: the editors (I, 1100 n.4), from S. P. Ivanov''s recollection as Volkogonov gives it, have Mikoyan object at the Defense Council; they cite the resolution, APRF, f. 3, op. 65, d. 872, l. 49, and do not print it. Check: Beschloss has the idea come in late April, on a walk with Mikoyan (by Sergo Mikoyan''s account), and, by Khrushchev''s memoirs, during May 14–20 in Bulgaria. Check: Beschloss gives more than 42,000 Soviet combat troops to guard the sites and serve as a tripwire; the Presidium''s record of June 10 gives 50,874. To check: [[w.dobbs-one-minute-to-midnight]]; [[w.stern-averting-the-final-failure]]; [[w.allison-essence-of-decision]]; [[w.kennedy-thirteen-days]]; [[w.sherwin-gambling-with-armageddon]]; Extract from protocol 32/1, meeting of the Presidium, May 24, 1962, APRF (cited by [[w.fursenko-one-hell-of-a]], 181 n.45); [[w.khrushchev-khrushchev-remembers]], 492–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104a); [[w.khrushchev-khrushchev-remembers-1976]], 583 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104b); [[w.zubok-inside-the-kremlins-cold]], 261–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 315 n.104d). Names: Khrushchev, Castro, Mikoyan, Rashidov, Malinovsky, Gromyko, Kozlov, Brezhnev, Suslov, Kuusinen, Kosygin, Polyansky, Voronov, Kirilenko, Shvernik, Grishin, Mazurov, Mzhavanadze, Demichev, Ilyichev, Ponomarev, Shelepin, Alekseyev, Biryuzov, Ivanov, Shcherbitsky.'
     src:
       c: b89958dc
       rows:
@@ -9207,6 +9324,14 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 435, 1852 n.9: 1'
         - 'w.taubman-khrushchev 544–45: 1, 2, 3, 4, 5, 6, 7, 8, 9'
         - 'w.beschloss-crisis-years 382, 386: 1'
+        - 'w.beschloss-crisis-years 382: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+    gloss:
+      - 'Burlatsky, recalling: Khrushchev "did not necessarily think through all possible permutations"; Georgi Arbatov, later: the missile decisions "were taken in a closed coterie" and not analyzed from all sides ([[w.beschloss-crisis-years]], 391–92).'
+      - 'Burlatsky, recalling: Khrushchev was still a "very emotional man" at this moment of decision ([[w.beschloss-crisis-years]], 393).'
+      - 'Gromyko, years later: "If this measure were not carried out in secrecy, it just would not have worked." ([[w.beschloss-crisis-years]], 392).'
+      - 'Beschloss (1991): Khrushchev may have expected Kennedy to conceal the missiles until the elections or be deterred by fear over Berlin, and could take the failure to warn against missiles as not accidental ([[w.beschloss-crisis-years]], 383–84, 392–93).'
+      - 'Sergei Khrushchev, recalling: such talks were his father''s "usual way to check himself"; Khrushchev wrote that only "after two or three lengthy discussions" did he and his colleagues decide it was worth the risk ([[w.beschloss-crisis-years]], 388).'
+      - 'Khrushchev, in his memoirs: "It was high time America learned what it feels like to have her own land and her own people threatened"; he savored giving the Americans "a little of their own medicine" ([[w.beschloss-crisis-years]], 393).'
     tags: [name:khrushchev-nikita-s, name:castro-fidel, name:mikoyan-anastas, name:rashidov, name:malinovsky-rodion-y, name:gromyko-andrei, name:dobrynin-anatoly, name:kozlov-frol-r, name:brezhnev-leonid, name:suslov-mikhail-a, name:kuusinen-otto-v, name:kosygin-aleksei, name:polyansky-dmitri-s, name:voronov-gennady-i, name:kirilenko-andrei-p, name:shvernik-nikolai-m, name:grishin, name:mazurov-kirill-t, name:mzhavanadze, name:demichev-pyotr-n, name:ilyichev, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:alekseyev-aleksandr-i, name:s-s-biryuzov, name:s-p-ivanov, name:v-v-shcherbitsky, a:polity:cu, a:place:havana]
     short: the Presidium's plan
     time_range:
@@ -10153,7 +10278,7 @@ entries:
     place: zhukovka
     thread: missile-crisis-anadyr
     also: [soviet-union]
-    c: 'Zhukovka, Khrushchev''s dacha, the Presidium with the delegation for Havana, Biryuzov, Rashidov, Alekseyev and Ivanov.{1} Khrushchev, by Alekseyev''s account: the missiles "not in any case" to be used, "to give them back some of their own medicine"; nothing to be disclosed before the elections of Nov. 6; then he will visit the United States and tell Kennedy himself.{2}'
+    c: 'Zhukovka, Khrushchev''s dacha, the Presidium with the delegation for Havana, Biryuzov, Rashidov, Alekseyev and Ivanov.{1} Khrushchev, by Alekseyev''s account: the missiles "not in any case" to be used, "to give them back some of their own medicine"; nothing to be disclosed before the elections of Nov. 6; then he will visit the United States and tell Kennedy himself.{2} He speaks too of equalizing Cuba''s security.'
     n: '[[w.fursenko-one-hell-of-a]], 181–82; [[w.taubman-khrushchev]], 545. Made public: [[w.fursenko-one-hell-of-a]], 181–82 (1997). To check: interviews with Alekseev, Feb. 16, 1994, and Ponomarev, Sept. 1993 (cited by [[w.fursenko-one-hell-of-a]], 181 n.48, 182 n.49). See [[cal.1962-05-24.missile-crisis]]. Names: Khrushchev, Kennedy, Rashidov.'
     src:
       c: 019e9cbe
@@ -10170,6 +10295,17 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Moscow
     range_basis: kind
+
+  - id: cal.1962-05-27.missile-crisis-anadyr
+    when: 'May 27'
+    date: '1962-05-27'
+    place: zhukovka
+    thread: missile-crisis-anadyr
+    also: [soviet-union]
+    part_of: cal.1962-05-27.missile-crisis
+    c: 'At the dacha, with Gromyko and the Presidium, Khrushchev tells the delegation, by Alekseyev: "there is no other path than one which could equalize, so to say, the security of Cuba with the security of the United States . . . only by our nuclear missiles, our long-range missiles. So try and explain it to Fidel."'
+    n: '[[w.beschloss-crisis-years]], 390. Made public: [[w.beschloss-crisis-years]] (1991). Names: Gromyko, Khrushchev, Alekseyev, Castro.'
+    tags: [name:gromyko-andrei, name:khrushchev-nikita-s, name:alekseyev-aleksandr-i, name:castro-fidel, vis:only:ussr]
   - id: cal.1962-05-27.china-leadership
     when: May 27
     date: '1962-05-27'
@@ -10797,16 +10933,17 @@ entries:
     place: havana
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
-    c: 'Havana. The Soviet delegation, Rashidov and Biryuzov ("Engineer Petrov"), arrives; Alekseyev takes Raúl Castro aside; three hours later in Castro''s office. Castro agrees an American attack likely; he will answer the Soviet proposal after talking with his inner circle. Raúl Castro takes notes.{1} Alekseyev''s word to Raúl Castro: "Engineer Petrov" is Marshal Biryuzov, commander of the Soviet rocket forces, who must see Fidel Castro at once.{2}'
-    n: '[[w.fursenko-one-hell-of-a]], 186–87 (by Alekseyev''s account to the authors, 186 n.9–11); [[w.fursenko-one-hell-of-a]], 186; [[w.prezidium-tsk-kpss-1954]], I, 1102 n.3; [[w.taubman-khrushchev]], 545. See [[cal.1962-05-24.missile-crisis]]. Names: Raúl Castro, Castro, Rashidov.'
+    c: 'Havana. The Soviet delegation, Rashidov and Biryuzov ("Engineer Petrov"), arrives; Alekseyev takes Raúl Castro aside; three hours later in Castro''s office. Castro agrees an American attack likely; he will answer the Soviet proposal after talking with his inner circle. Raúl Castro takes notes.{1} Alekseyev''s word to Raúl Castro: "Engineer Petrov" is Marshal Biryuzov, commander of the Soviet rocket forces, who must see Fidel Castro at once.{2} The delegation''s visit is officially announced as one "to study irrigation problems."{3}'
+    n: '[[w.fursenko-one-hell-of-a]], 186–87 (by Alekseyev''s account to the authors, 186 n.9–11); [[w.fursenko-one-hell-of-a]], 186; [[w.prezidium-tsk-kpss-1954]], I, 1102 n.3; [[w.taubman-khrushchev]], 545; [[w.beschloss-crisis-years]], 390. Check: Beschloss has the delegation arriving in early June. See [[cal.1962-05-24.missile-crisis]]. Names: Raúl Castro, Castro, Rashidov.'
     src:
-      c: 0140f179
+      c: e02baf89
       rows:
         - 'w.fursenko-one-hell-of-a 186–87: 1'
         - 'via w.fursenko-one-hell-of-a 186 n.9: 1'
         - 'w.fursenko-one-hell-of-a 186: 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1102 n.3: 1, 2'
         - 'w.taubman-khrushchev 545: 1, 2'
+        - 'w.beschloss-crisis-years 390: 3'
     gloss:
       title: Commentary
       text:
@@ -11209,23 +11346,29 @@ entries:
     date: '1962-05-30'
     place: moscow
     thread: soviet-union
-    c: Benny Goodman's band in Moscow, under the exchanges agreement. Khrushchev, asked by Thompson at a Kremlin reception, comes with his wife and three of the Presidium to the first half of the concert.{1} Khrushchev later recalls telling Thompson that jazz is Negro music.{2}
-    n: 'FRUS 1961–63, V, doc. [199](https://history.state.gov/historicaldocuments/frus1961-63v05/d199). [[w.khrushchev-dva-tsveta-vremeni]], II, 597 (VII, doc. 9). Made public: FRUS 1961–63, V (1998). Check: that the concert Khrushchev recalls is this one. See [[cal.1962-03-08.soviet-union]]. Names: Benny Goodman, Khrushchev, Thompson.'
+    c: Benny Goodman's band in Moscow, under the exchanges agreement. Khrushchev, asked by Thompson at a Kremlin reception, comes with his wife and three of the Presidium to the first half of the concert.{1} Khrushchev later recalls telling Thompson that jazz is Negro music.{2} In his box with the Thompsons and the Adzhubeis he says he only came to drink beer and does not understand this music; he cheers Goodman's vocalist Joya Sherrill, and leaves at intermission, telling Jane Thompson, "It's a little too much." The Thompsons then give a large reception at Spaso House, where the Adzhubeis stay late.{3}
+    n: 'FRUS 1961–63, V, doc. [199](https://history.state.gov/historicaldocuments/frus1961-63v05/d199). [[w.khrushchev-dva-tsveta-vremeni]], II, 597 (VII, doc. 9); [[w.beschloss-crisis-years]], 394. Made public: FRUS 1961–63, V (1998). Check: that the concert Khrushchev recalls is this one. See [[cal.1962-03-08.soviet-union]]. Names: Benny Goodman, Khrushchev, Thompson, Sherrill, Jane Thompson, Adzhubei.'
     src:
-      c: 087e9f32
+      c: c1dfaf5c
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d199: 1'
         - 'w.khrushchev-dva-tsveta-vremeni II, 597: 2'
-    tags: [name:goodman-benny, name:khrushchev-nikita-s, name:thompson-llewellyn-e, a:place:moscow]
+        - 'w.beschloss-crisis-years 394: 1, 2, 3'
+    gloss:
+      title: Commentary
+      text:
+        - Adzhubei later said his father-in-law held jazz "an invention of uncultured people. . . . Although he was a Marxist, and although he understood that blacks and whites are equal, he could still say that." ([[w.beschloss-crisis-years]], 394).
+        - 'Jane Thompson recalled jazz mushrooming all over Moscow in the next two weeks: "It was a wonderful finale to our time in Moscow." ([[w.beschloss-crisis-years]], 395).'
+    tags: [name:goodman-benny, name:khrushchev-nikita-s, name:thompson-llewellyn-e, a:place:moscow, name:joya-sherrill, name:jane-thompson, name:adzhubei-aleksei, name:rada-adzhubei]
   - id: cal.1962-05.laos
     when: May
     date: 1962-05
     thread: laos
     also: [robert-kennedy, soviet-union]
-    c: 'Robert Kennedy summons Bolshakov, with a personal message for Khrushchev: the President, relying on Soviet assurances of no new fighting in Laos, "felt now he had been double-crossed." Days later Khrushchev''s answer: no further armed action.{1} By Robert Kennedy''s memorandum dictated May 29.{2} The answer adds that the Soviet Union, too, wants the Laotian question settled peacefully.{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 500; [[w.fursenko-khrushchevs-cold-war]], 433 (May 17, Khrushchev from Bulgaria: "The trouble in Nam Tha . . . was really isolated"); [[w.reeves-president-kennedy]], 310 (Bolshakov again, May 22, with Khrushchev''s assurances of no more large-scale action); [[w.guan-vietnamese-communists-relations-with]], 225 (by Beschloss: soon after Nam Tha falls, Robert Kennedy''s private message, the President relied on Soviet assurances of no more fighting and feels double-crossed; a few days later Khrushchev''s reply, no more armed action in Laos, the Soviet Union too for a peaceful settlement); [[w.guan-vietnamese-communists-relations-with]], 225; [[w.moyar-triumph-forsaken]], 163 (Kennedy to Khrushchev, decrying the Soviet failure to support Laotian neutrality; Khrushchev: no new large-scale Communist action, the Americans to remove their troops from Thailand). To check: Robert Kennedy, memorandum dictated May 29, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 500 n.10); [[w.beschloss-crisis-years]], 397 (cited by [[w.guan-vietnamese-communists-relations-with]], 225 n.99). Check: the days. Names: Robert Kennedy, Bolshakov, Khrushchev, Kennedy.'
+    c: 'Robert Kennedy summons Bolshakov, with a personal message for Khrushchev: the President, relying on Soviet assurances of no new fighting in Laos, "felt now he had been double-crossed." Days later Khrushchev''s answer: no further armed action.{1} By Robert Kennedy''s memorandum dictated May 29.{2} The answer adds that the Soviet Union, too, wants the Laotian question settled peacefully.{3} Robert Kennedy, after consulting the President, answers that he is "pleased with the message": the United States will do all it can with Souvanna Phouma, but Khrushchev must "also work with his people on the other side."{4}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 500; [[w.fursenko-khrushchevs-cold-war]], 433 (May 17, Khrushchev from Bulgaria: "The trouble in Nam Tha . . . was really isolated"); [[w.reeves-president-kennedy]], 310 (Bolshakov again, May 22, with Khrushchev''s assurances of no more large-scale action); [[w.guan-vietnamese-communists-relations-with]], 225 (by Beschloss: soon after Nam Tha falls, Robert Kennedy''s private message, the President relied on Soviet assurances of no more fighting and feels double-crossed; a few days later Khrushchev''s reply, no more armed action in Laos, the Soviet Union too for a peaceful settlement); [[w.guan-vietnamese-communists-relations-with]], 225; [[w.moyar-triumph-forsaken]], 163 (Kennedy to Khrushchev, decrying the Soviet failure to support Laotian neutrality; Khrushchev: no new large-scale Communist action, the Americans to remove their troops from Thailand); [[w.beschloss-crisis-years]], 397. To check: Robert Kennedy, memorandum dictated May 29, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 500 n.10). Check: the days. Names: Robert Kennedy, Bolshakov, Khrushchev, Kennedy.'
     src:
-      c: 1ec1a5e0
+      c: bbd0e595
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 500: 1, 2'
         - 'via w.schlesinger-robert-kennedy-and-his 500 n.10: 1, 2'
@@ -11233,6 +11376,7 @@ entries:
         - 'w.reeves-president-kennedy 310: 1'
         - 'w.guan-vietnamese-communists-relations-with 225: 3'
         - 'w.moyar-triumph-forsaken 163: ?'
+        - 'w.beschloss-crisis-years 397: 1, 2, 3, 4'
     tags: [name:kennedy-robert-f, name:bolshakov-georgi, name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:la, a:polity:ussr]
   - id: cal.1962-05-30.robert-kennedy
     when: May 30
@@ -11363,13 +11507,19 @@ entries:
     thread: missile-crisis-anadyr
     also: [cuba]
     c: 'Fidel and Raúl Castro with Guevara, Dorticós and Valdés: Cuba will take the Soviet missiles. At his next meeting with Rashidov, Biryuzov and Alekseyev, Castro accepts, if put so as not to offend Cuban pride; Raúl Castro to Moscow in early July for the details.{1} The Soviets get no report of the talk. Castro will not have the Cuban people or the world think the country cannot defend itself; his regime reads the offer as a gesture to strengthen the socialist camp, not a ploy to prevent an American attack.{2} Castro tells Rashidov and Biryuzov the offer flatters him; he does not believe Cuba''s defense is the reason, and the delegates deny any other aim; he accepts the missiles.{3}'
-    n: '[[w.fursenko-one-hell-of-a]], 187 (the Soviets had no report of the talk); [[w.fursenko-one-hell-of-a]], 187; [[w.fursenko-khrushchevs-cold-war]], 438–39; [[w.taubman-khrushchev]], 545. Check: the day of the answer. See [[cal.1962-05-29.missile-crisis]]. Names: Castro, Raúl Castro, Guevara, Dorticós, Rashidov.'
+    n: '[[w.fursenko-one-hell-of-a]], 187 (the Soviets had no report of the talk); [[w.fursenko-one-hell-of-a]], 187; [[w.fursenko-khrushchevs-cold-war]], 438–39; [[w.taubman-khrushchev]], 545; [[w.beschloss-crisis-years]], 390. Check: the day of the answer. Check: Beschloss names Blas Roca and Emilio Aragonés, not Valdés, with Guevara and Dorticós, among those Castro consults. See [[cal.1962-05-29.missile-crisis]]. Names: Castro, Raúl Castro, Guevara, Dorticós, Rashidov.'
     src:
       c: '43138558'
       rows:
         - 'w.fursenko-one-hell-of-a 187: 1, 2'
         - 'w.fursenko-khrushchevs-cold-war 438–39: 3'
         - 'w.taubman-khrushchev 545: 1, 2, 3'
+        - 'w.beschloss-crisis-years 390: 1, 2, 3'
+    gloss:
+      - 'Castro, later: Khrushchev''s proposal "surprised us at first and gave us great pause"; Cuba went along because the Russians convinced it that the United States would not be intimidated by conventional weapons and it could not refuse to share the risks; he "had no right to refuse," and it was better to risk "a great crisis" than wait "impotently" for an invasion ([[w.beschloss-crisis-years]], 391).'
+      - 'Castro, later, complaining that Khrushchev had not told him the truth about Soviet nuclear inferiority: "We really trusted that they, for their part, were acting with knowledge of the entire situation." ([[w.beschloss-crisis-years]], 391).'
+      - 'Alekseyev, on Castro''s assent: "Fidel knew the circumstances with regard to the Americans better than we did"; Sergo Mikoyan: "Fidel believed he could take the risk." ([[w.beschloss-crisis-years]], 390).'
+      - 'Aragonés, recalling: "we six and especially Fidel Castro were sure that we were doing this . . . not so much as to defend Cuba as to change the correlation of forces between capitalism and socialism." ([[w.beschloss-crisis-years]], 390).'
     tags: [name:castro-fidel, name:castro-raul, name:guevara-ernesto, name:dorticos-torrado-osvaldo, name:rashidov, a:polity:cu, a:place:moscow]
     time_range:
       - 1962-05-30T14:00Z
@@ -13569,10 +13719,11 @@ entries:
     at: before 1962-05-01
     place: moscow
     thread: missile-crisis
-    also: [soviet-union]
-    c: 'Khrushchev puts his scheme to Mikoyan, Kozlov, Malinovsky, Gromyko and Biryuzov, and asks Malinovsky how long to take an island 140 kilometers off Soviet shores without nuclear weapons: three to five days, a week at most. Mikoyan repeats his doubts; Khrushchev would send Biryuzov and specialists to gauge secrecy and a letter to ask Castro.'
-    n: '[[w.taubman-khrushchev]], 542. To check: Kornienko in *Kholodnaya voina* (The Cold War), 85 (cited by [[w.taubman-khrushchev]], 542 n.48); Blight and Welch, *On the Brink*, 239 (cited by [[w.taubman-khrushchev]], 542 n.48); Taubman''s interview with Sergo Mikoyan, May 2000 (cited by [[w.taubman-khrushchev]], 542 n.48). Names: Khrushchev, Mikoyan, Kozlov, Malinovsky, Gromyko, Biryuzov, Castro.'
+    also: [soviet-union, soviet-union-leadership]
+    c: 'Khrushchev puts his scheme to Mikoyan, Kozlov, Malinovsky, Gromyko and Biryuzov alone, without note-takers; he has joked that the Voice of America could broadcast the Presidium''s secret meetings within half an hour. He asks Malinovsky how long to take an island 140 kilometers off Soviet shores without nuclear weapons: three to five days, a week at most. Mikoyan repeats his doubts; Khrushchev would send Biryuzov and specialists to gauge secrecy, and a letter to ask Castro. He speaks of Cuba''s danger; Gromyko recalls Malinovsky''s support.'
+    n: '[[w.beschloss-crisis-years]], 388 (the five, no note-takers, the joke, by Sergo Mikoyan); [[w.taubman-khrushchev]], 542. Made public: [[w.beschloss-crisis-years]] (1991). To check: Sergo Mikoyan, in the Cambridge conference and Moscow conference transcripts, at Harvard, Feb. 13–15, 1989, and in conversation with Beschloss (cited by [[w.beschloss-crisis-years]], 388); [[w.khrushchev-khrushchev-remembers]], 493–95, 498–99 (cited by [[w.beschloss-crisis-years]], 388); Kornienko in *Kholodnaya voina* (The Cold War), 85 (cited by [[w.taubman-khrushchev]], 542 n.48); Blight and Welch, *On the Brink*, 239 (cited by [[w.taubman-khrushchev]], 542 n.48); Taubman''s interview with Sergo Mikoyan, May 2000 (cited by [[w.taubman-khrushchev]], 542 n.48). Names: Khrushchev, Mikoyan, Kozlov, Malinovsky, Gromyko, Biryuzov, Castro. Check: Beschloss, 388, has Khrushchev, by his own account, convene a secret meeting on his return from Bulgaria, and gives Malinovsky''s answer, by Sergo Mikoyan, as "Three or four days, a week maybe".'
     tags: [name:castro-fidel, name:gromyko-andrei, name:khrushchev-nikita-s, name:kozlov-frol-r, name:malinovsky-rodion-y, name:mikoyan-anastas, name:s-s-biryuzov]
+    aliases: [cal.1962-05.missile-crisis-anadyr]
   - id: cal.1962-05.bulgaria
     when: May, mid-
     date: 1962-05
@@ -13619,3 +13770,50 @@ entries:
     c: Kennedy, worried that he and Jacqueline Kennedy would seem "a couple of swells," asks Bundy whether it is politically wise to let her go to a Virginia horse show in formal riding clothes; Bundy answers with a poem ending in approval, "All systems go and A-OK."
     n: '[[w.beschloss-crisis-years]], 250–51. To check: Bundy to Kennedy, undated, Kennedy Library; Bundy, interview with Beschloss; *Washington Post*, Jan. 25, 1974 (cited by [[w.beschloss-crisis-years]], 250–51). Names: Kennedy, Jacqueline Kennedy, Bundy.'
     tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:bundy-mcgeorge]
+  - id: cal.1962-05.soviet-union-3
+    when: May, late
+    date: 1962-05
+    at: before 1962-05-21
+    thread: soviet-union
+    also: [missile-crisis]
+    c: By Alekseyev's account of the meeting, Malinovsky asks how a socialist country could refuse Soviet aid when Spain had accepted it, and Khrushchev tells him, "You are going to Cuba—Comrade Rashidov, Biryuzov, and you—and explain to Fidel Castro our concerns"; by Sergo Mikoyan, they are to find whether Castro will accept the missiles and whether these can be deployed in secret.
+    n: '[[w.beschloss-crisis-years]], 389. Made public: [[w.beschloss-crisis-years]] (1991). Names: Alekseyev, Malinovsky, Khrushchev, Rashidov, Biryuzov, Castro, Sergo Mikoyan.'
+    tags: [name:alekseyev-aleksandr-i, name:malinovsky-rodion-y, name:khrushchev-nikita-s, name:castro-fidel, name:sergo-mikoyan, name:rashidov, name:s-s-biryuzov]
+  - id: cal.1962-05.soviet-union-4
+    when: May, late
+    date: 1962-05
+    at: before 1962-05-21
+    thread: soviet-union
+    also: [missile-crisis]
+    part_of: cal.1962-05.missile-crisis
+    c: By Khrushchev's account he warns at a secret meeting on his return that Castro would be crushed if Cuba were invaded again and that only the Soviet Union could prevent it. By Sergo Mikoyan, he reasons that Cuba could not be defended in time, so invasion must be deterred beforehand.
+    n: '[[w.beschloss-crisis-years]], 388. Made public: [[w.beschloss-crisis-years]] (1991). Names: Khrushchev, Castro, Sergo Mikoyan. Check: the day; perhaps the Defense Council of May 21.'
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, name:sergo-mikoyan]
+  - id: cal.1962-05.soviet-union-5
+    when: May, late
+    date: 1962-05
+    at: before 1962-05-21
+    thread: soviet-union
+    also: [missile-crisis]
+    part_of: cal.1962-05.missile-crisis
+    c: Gromyko recalls that Malinovsky's demeanor suggests unconditional support, that questions needing thought are put off to the next discussion, and that he is relieved by Khrushchev's insistence that the Soviet Union should not and would not go so far as to risk a nuclear conflict.
+    n: '[[w.beschloss-crisis-years]], 388–89. Made public: [[w.beschloss-crisis-years]] (1991). Names: Gromyko, Malinovsky, Khrushchev. Check: the day.'
+    tags: [name:gromyko-andrei, name:malinovsky-rodion-y, name:khrushchev-nikita-s]
+  - id: cal.1962-05.laos-6
+    when: May, early
+    date: 1962-05
+    at: before 1962-05-11
+    thread: laos
+    also: [soviet-union]
+    c: 'Ball asks Dobrynin whether the Soviets have scrapped Khrushchev''s Vienna pledge to seek a neutral Laos: the United States has pressed Phoumi, so the Soviets are expected to control Souphanouvong''s "reckless actions." Dobrynin reaffirms the pledge and demands that the Americans force the "Boun Oum–Nosavan clique" to stop sabotaging a coalition government.'
+    n: '[[w.beschloss-crisis-years]], 396. Made public: [[w.beschloss-crisis-years]] (1991). Names: Ball, Dobrynin, Khrushchev, Souphanouvong. Check: the day.'
+    tags: [name:ball-george-w, name:dobrynin-anatoly, name:khrushchev-nikita-s, name:souphanouvong, ok:fields-place]
+  - id: cal.1962-05.soviet-union-2
+    when: May, after the 15th
+    date: 1962-05
+    at: after 1962-05-15
+    thread: soviet-union
+    also: [laos]
+    c: Khrushchev complains to a Western diplomat that Kennedy, moving troops through Thailand to the Laotian border, is playing "a reckless game."
+    n: '[[w.beschloss-crisis-years]], 397. To check: *Newsweek*, June 11, 1962 (cited by [[w.beschloss-crisis-years]], 397). Names: Khrushchev, Kennedy. Check: the day; the place.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
