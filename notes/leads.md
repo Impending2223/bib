@@ -7495,3 +7495,11 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1960.elections-1960-nixon-61: Stewart Alsop, *Nixon and Rockefeller* (1960), 148-49, 192-97, not held; no card.
 - cal.1969-02-03.soviet-union: the President's Handwriting File, box 1, Feb. 3, 1969 (Nixon Records Center).
 - Sources: William Ewald, *Eisenhower the President* (1981), cited by Wicker's chapter at notes 9, 21, 22, 25, 36; no card.
+
+## FRUS reading list 1965-02, part 6 (frus-1965-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-6-sonnet.md)
+
+- XVIII, doc. 155, Rusk's memorandum to Johnson of Feb. 19 (doc. 153 n.2), not on the list: for [[cal.1965-02-18.middle-east]].
+- *Public Papers* 1965, book II, p. 715 n.: the SST appropriation of Oct. 31, 1965 (P.L. 89-309); the calendar has no entry on supersonic transport for October-November 1965.
+- IX, doc. 165 n.6 prints the writer of the Feb. 2 letter to Miller as "Buddy"; the original would settle whether it is Bundy ([[cal.1965-02-02.trade]]).
+- XXXIV, doc. 324 n.2: London's telegram 3370 of Jan. 20 sets out the Foreign Office position, not given there.
+- XXII, doc. 69: the Iranian Ambassador the Shah decides to discharge is not named ([[cal.1965-02-13.iran]]).
