@@ -5,6 +5,9 @@ Dec. 29, 2026). The subentries print under the entry, and "See" links print from
     python3 -I tools/told_apart.py            what it would change
     python3 -I tools/told_apart.py --write    change it
 
+A one-time repair, done on Dec. 29, 2026: `./bib patch-check` refuses the words now (patchcheck.py, STYLE 22). It took the
+only mention of a matter from 114 lines (notes/told-apart-lost-2026-12-29.tsv): read what it would change before running it.
+
 STYLE
 1. Goes whole: a sentence that ends "(is, are) told apart", "told separately" or "told in (a, the, its) part(s)" and
    says nothing else. Its part of the claim map goes with it: where the sentence is a part of its own its number goes,

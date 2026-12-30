@@ -154,7 +154,7 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
     from . import citeform                         # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
     if citeform.problems(e):
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f, _ in citeform.problems(e))
-                          + " not in the stored forms (page ranges, day spans, bill numbers): "
+                          + " not in the stored forms (page ranges, day spans, bill numbers, title case): "
                           "python3 -I tools/calforms.py", "cite-form"))
     if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
         out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
