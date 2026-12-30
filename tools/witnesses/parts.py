@@ -30,7 +30,10 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.path.insert(0, os.path.join(ROOT, "tools", "docreads"))
 import doc_rows  # noqa: E402
 
+from bib import documents  # noqa: E402
+
 OUT = os.path.join(ROOT, "sources", "witnesses", "parts.tsv")
+KNOWN = {x for x, _ in documents.archives()[2]}
 COLS = ("id", "kind", "no", "by", "to", "parties", "body", "title", "date", "undated", "post", "file")
 M = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 MON = r"(?:Jan(?:uary|\.)?|Feb(?:ruary|\.)?|Mar(?:ch|\.)?|Apr(?:il|\.)?|May|June?|July?|Aug(?:ust|\.)?|Sept?(?:ember|\.)?|Oct(?:ober|\.)?|Nov(?:ember|\.)?|Dec(?:ember|\.)?)"
@@ -141,7 +144,8 @@ def row(names, w):
         f = (g.get("file") or "").strip(" .,;")
         if re.search(rf" to [A-Z]|{DATE.replace('?P<date>', '?:')}", f) and re.search(r";| and | to ", f):
             return None                      # a second document
-        r["file"] = "" if re.fullmatch(r"[A-Z]{2,6}|FRUS.*", f) else f
+        known = f in KNOWN or f"{f} Library" in KNOWN                    # "RNL"; "PL1/ST24, Box 81, LBJ"
+        r["file"] = "" if re.fullmatch(r"[A-Z]{2,6}|FRUS.*", f) and not known else f"{f} Library" if known and f not in KNOWN else f
         k = (g.get("k") or g.get("k2") or "").lower()
         if i == 0:
             k = k or {"memorandum": "memorandum", "letter": "letter", "telegram": "telegram"}.get(w.get("kind"), "")

@@ -94,6 +94,12 @@ def file_of(note):
             f = note[last[-1]:].strip().rstrip(".]")
         return (f, True) if HOUSES.match(f) else ("", False)
     t = note[m.end():]
+    s = re.search(r"\. \d+ pp?\.,? (?=[A-Z])", t)            # a supplement's: what the paper is, then its pages, then the file
+    if s and not HOUSES.match(t):
+        f = t[s.end():].strip().rstrip(".]")
+        return (f, True) if HOUSES.match(f) else ("", False)
+    t = re.sub(r"(?<=\d),(?=[A-Z])", ", ", re.sub(r"Files:(?=[A-Z])", "Files: ", t))
+    t = re.sub(r"(?<=[A-Z\d]) (?=(?:Top Secret|Secret|Confidential|Limited Official Use|Unclassified)[;.])", ". ", t)    # "S VIET Confidential; Priority"
     e = ENDS.search(t)
     if e:
         return t[:e.start()].strip().rstrip("."), True

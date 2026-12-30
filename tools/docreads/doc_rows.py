@@ -311,6 +311,7 @@ def party(ppl, phrase, key, date, sender=False):
     p = re.sub(r"^(?:from|to|by|with) ", "", p, flags=re.I)
     out, sure, post = [], True, ""
     p = re.sub(r"\((" + "|".join(NOT_NAME) + r")\)", r"for \1", p)
+    p = re.sub(r"^the (Files?|Record)$", lambda m: "the " + m.group(1).lower(), p)
     p = re.sub(r" \([A-Z]{2,}[^)]*\)", "", p)
     p = re.sub(r",? (?:Jr|Sr)\.,?(?= of\b|$|\))", "", p)
     if re.search(r"\([A-Z]", p) and len(re.findall(r"\([A-Z][^)]*\)", p)) > 1:
@@ -415,7 +416,7 @@ def halves(words):
             at.append(m.start())
     if not at:
         return words, ""
-    i = next((i for i in at if not POSTED.search(words[:i])), at[0] if len(at) == 1 and not POSTED.search(words[:at[0]]) else None)
+    i = next((i for i in at if not POSTED.search(words[:i]) and not re.search(r"Designate$", words[:i])), at[0] if len(at) == 1 and not POSTED.search(words[:at[0]]) else None)
     return (words, "") if i is None else (words[:i], words[i + 4:])
 
 
@@ -525,6 +526,10 @@ def participant(ppl, x, key, date):
     return best if best else (None, False)
 
 
+# "1894. ", "Secto 38. ", "JCS 3385-63. ", "MAGCH–CS 1438. ", "3192/Secto 26. "; not a day and hour ("141726Z. ")
+NUMBER = re.compile(r"((?:[A-Z][A-Za-z/]{1,9}(?:[–-][A-Z]{1,4})? )?(?:[A-Z]{1,3}[–-])?\d{1,6}(?:/\d+|/[A-Z][a-z]+ \d+|-\d\d)?)\. ")
+
+
 def row(ppl, key, heading, date, h):
     """The row of a FRUS document, or None (STYLE 6)."""
     r = dict.fromkeys(COLS, "")
@@ -538,7 +543,8 @@ def row(ppl, key, heading, date, h):
         r["kind"], r["date"] = "Editorial note", ""      # the editors' words: no document (documents.py, STYLE 4)
         return r
     body = re.sub(r"<h3.*?</h3>|<div class=\"opener\">.*?</div>", "", h, flags=re.S)
-    first = text((re.search(r"<p[^>]*>(.*?)</p>", body, re.S) or [None, ""])[1] if "<p" in body else "")
+    firsts = [text(x) for x in re.findall(r'<(?:p(?! class="(?:dl|lh|c)\b)[^>]*|div class="p")>(.*?)(?=</p>|</div>|<ul|<div|<p\b)', body, re.S)[:4]]
+    first = next((x for x in firsts if NUMBER.match(x + " ")), firsts[0] if firsts else "")
     bare = PLACE_DATE.sub("", hd).strip(" ,") or hd
     bare = re.sub(r"^((?:Draft )?Memorandum)s? for (?:the )?(?:[Rr]ecord)\b", r"\1 for the Record", bare)
     m = re.match(r"^Telegram (?P<no>(?:[A-Z][a-z]{3,6} )?\d+) (?P<w>to|from) (?P<c>[A-Z][\w ]+?)(?:, [A-Z][a-z]+ \d+)?$", bare)       # a supplement's
@@ -586,6 +592,9 @@ def row(ppl, key, heading, date, h):
         if r["kind"] in ("Memorandum of meeting", "Record of meeting") and re.search(r"\bMeetings?$|\bConference$", b):
             r["kind"] = r["kind"].split(" of ")[0]
         r["body"] = re.sub(r"^(?:of|at|on) (?:the |a )?", "", b).strip()
+        if r["kind"] == "Memorandum" and re.search(r"Substance of Discussion|Discussion at", bare):
+            r["kind"] = "Memorandum of discussion"
+        r["body"] = r["body"].replace("State-Joint", "State–Joint")
         r["body"] = re.sub(r"^Substance of Discussions? (?:at|of) (?:an? |the )?(?:Meeting of the )?", "", r["body"])
         r["body"] = re.sub(r"^for the Record of (?:Discussion at |a |the )*", "", r["body"]).strip()
         if r["body"].lower() in ("meeting", "meetings"):
@@ -652,8 +661,8 @@ def row(ppl, key, heading, date, h):
             doubt.append("to")
     r["no"] = m.group("no") or ""
     if not r["no"] and re.match(r"(?:Circular )?(?:telegram|airgram)|Telegram|Airgram|Despatch", r["kind"]):
-        n = re.match(r"((?:[A-Z][A-Za-z/]{1,9} )?(?:[A-Z]{1,3}[–-])?\d{1,6}(?:/\d+)?)\. ", first + " ")
-        if n and not re.match(r"[A-Z][a-z]+ \d{1,2}$", n.group(1)) and not (n.group(1).isdigit() and int(n.group(1)) < 3):
+        n = NUMBER.match(first + " ")
+        if n and not re.match(r"(?:" + "|".join(MONTHS) + r"|No|Para|Part|Page|Section) \d{1,2}$", n.group(1)) and not (n.group(1).isdigit() and int(n.group(1)) < 3):
             r["no"] = n.group(1).replace("–", "-")
     r["sure"] = " ".join(doubt)
     return r
@@ -997,7 +1006,7 @@ def ddf(ppl):
         no = re.sub(r"\s+", " ", x["message"])
         m = re.match(r"nos (\d+)(?: à|–|-| ) ?(\d+)$", no) or re.match(r"nos (\d+) et (\d+)$", no)
         if m:
-            r["no"] = f"nos. {m.group(1)}–{m.group(2)}"
+            r["no"] = f"nos. {m.group(1)}–{m.group(2)}" if int(m.group(1)) < int(m.group(2)) else ""       # "168 à 17": misread
         elif re.match(r"nos? ?|n° ?", no):
             v = re.sub(r"^(?:nos|n°s?|no) ?", "", no).strip()
             if re.match(r"^[\w/.-]+$", v) and re.search(r"\d", v) and "nos" not in no:

@@ -44,7 +44,7 @@ SEP = "\x1e"                                # footnotes.SEP: between an entry's 
 FRUS = (r"\[(?P<lab>[^\[\]]*)\]\((?P<url>https?://history\.state\.gov/historicaldocuments/(?P<vol>frus[\w-]+)/(?P<doc>\w[\w-]*))"
         r"(?:#[^)\s]*)?\)")
 CARD = r"\[\[(?P<card>w\.[a-z0-9-]+)(?:\|[^\]]*)?\]\](?:, (?P<tome>I{1,3}))?, no\. (?P<no>\d+[A-Z]?)"
-PIN = r"(?P<pin>(?:,? (?:at |pp?\. |paras?\. )?\d+(?:[–-]\d+)?(?![\w.:/]|, \d{4})(?: n?n\.\d+(?:[–-]\d+)?)?| ¶¶?\d+\w?(?:[–-]\d+\w?)?)*)"
+PIN = r"(?P<pin>(?:,? (?:at |pp?\. |paras?\. )?\d+(?:[–-]\d+)?(?![\w:/–-]|\.\w|, \d{4})(?: n?n\.\d+(?:[–-]\d+)?)?| ¶¶?\d+\w?(?:[–-]\d+\w?)?)*)"
 CITE = re.compile(f"(?:{FRUS}|{CARD}){PIN}")
 EDITORS = re.compile(r"^,? ?\(?(?:at )?(?:nn?\. ?\d|source note|note \d|editors' note|the editors)")      # what follows a cite of the notes (STYLE 4)
 # a citation typed before the link: a kind's word, and no verb that makes it another record than the volume's
@@ -190,8 +190,10 @@ def head(r):
         if how is None:
             m = re.match(r"^((?:meeting|conference|briefing|discussion|session) (?:with|between|on|at|among|in) .+)$", who)
             return (f"{base} of {m.group(1)}" if m else f"{k}, {who}") + end
-        if how.lower() == "meeting":
+        if how.lower() == "meeting" and "–" not in who:
             return f"{k}, {who}{end}"
+        if "–" in who:                       # "Department of State–Joint Chiefs of Staff meeting"
+            return f"{base}, {who} {how}{end}"
         return f"{base}, {how} of the {who}{end}"
     if r["title"]:
         return r["title"] + (f" ({r['translation']})" if r.get("translation") else "") + end
@@ -219,6 +221,8 @@ def tail(r):
         w = NSC.sub("NSC", re.sub(r"^the ", "", who))
         w = "NSC Executive Committee" if re.match(r"Executive Committee of the NSC", w) else w
         m = re.match(r"^((?:\S+ )+\S+?) (?:on|for|of) ", w)
+        if "–" in w:
+            m, w = None, w.replace("Department of State–", "State–")
         w = m.group(1) if how and m and len(m.group(1).split()) > 1 and m.group(1)[0].isupper() else w
         if how is None:
             return re.sub(r" of (?:meeting|conference)$", "", k) + f" of {w}{end}" if re.match("meeting|conference", w) else f"{k}, {w}{end}"
@@ -300,6 +304,12 @@ def named(series, e, text, done):
     return ARCH.sub(sub, text)
 
 
+def one_stop(h):
+    """"See Aug.." and "Names: ..., Jr..": one full stop, where an abbreviation (in a link or a tooltip, perhaps) ends the
+    sentence."""
+    return re.sub(r"(?<=[A-Za-z])\.((?:</\w+>)*)\.(?![.\w])", r".\1", h)
+
+
 def plain(text):
     """The text with its marks as abbreviations, for a caller that prints no page."""
     arch, coll, _ = archives()
@@ -347,7 +357,7 @@ def found(series, text):
         else:
             own = True
         after = text[m.end():]
-        if not key or key not in rows() or rows()[key]["kind"] == "Editorial note" or EDITORS.match(after) and not re.match(r"^ and ", after) or re.search(r"\bn\.", m.group("pin") or ""):
+        if not key or key not in rows() or re.search(r"\bnn?\.\s?\d|note", lab or "") or rows()[key]["kind"] == "Editorial note" or EDITORS.match(after) and not re.match(r"^ and ", after) or re.search(r"\bn\.", m.group("pin") or ""):
             last = m if own else None
             continue
         if own:

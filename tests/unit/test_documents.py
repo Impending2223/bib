@@ -30,6 +30,8 @@ FORMS = [
      "Kennedy–Rusk telephone conversation, Jan. 2, 1962"),
     (r(kind="Memorandum of discussion", body="444th meeting of the National Security Council", date="1960-05-09"),
      "Memorandum of discussion, 444th meeting of the National Security Council (May 9, 1960)", "NSC memorandum of discussion, May 9, 1960"),
+    (r(kind="Memorandum of discussion", body="Department of State–Joint Chiefs of Staff meeting", date="1960-01-15"),
+     "Memorandum of discussion, Department of State–Joint Chiefs of Staff meeting (Jan. 15, 1960)", "State–Joint Chiefs of Staff memorandum of discussion, Jan. 15, 1960"),
     (r(kind="National Security Action Memorandum", no="No. 150", date="1962-04-20"), "National Security Action Memorandum No. 150 (Apr. 20, 1962)", "NSAM 150"),
     (r(title="President's Daily Brief", date="1964-08-01"), "President's Daily Brief (Aug. 1, 1964)", "President's Daily Brief, Aug. 1, 1964"),
 ]
@@ -82,6 +84,16 @@ def test_prior(monkeypatch):
     monkeypatch.setattr(printed, "load", lambda: {"frus:frus1961-63v06/d60": [bulletin], "frus:frus1961-63v06/d87": [annual]})
     assert D.prior("frus1961-63v06/d60") == "*Department of State Bulletin*, Nov. 19, 1973, 635–36"
     assert D.prior("frus1961-63v06/d87") == ""                         # "1310–1212": FRUS's slip
+
+
+def test_one_stop():
+    assert D.one_stop('See <a href="#x">Aug.</a>.') == 'See <a href="#x">Aug.</a>'
+    assert D.one_stop("Walter P. McConaughy, Jr.. Check: x ... y.") == "Walter P. McConaughy, Jr. Check: x ... y."
+
+
+def test_pages():
+    m = D.CITE.search("[[w.aapd-1961]], no. 261, 1119–20. Made public")
+    assert m.group("pin") == ", 1119–20"
 
 
 def test_filed():
