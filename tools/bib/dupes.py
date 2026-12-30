@@ -80,6 +80,20 @@ def president_on(day):
 
 # ---------------------------------------------------------------- an entry's keys
 
+class Item(dict):
+    """What is compared of an entry. Its words and the text shown are worked out when first asked for: of the whole
+    calendar only the entries of a few days are ever compared, and folding every line was most of the command's time."""
+
+    def __missing__(self, k):
+        if k == "words":
+            self[k] = {w for w in store.fold(plain(self["text"])).split() if len(w) > 3 and w not in STOP}
+        elif k == "show":
+            self[k] = plain(self["text"]).replace("\n", " ")[:90]
+        else:
+            raise KeyError(k)
+        return self[k]
+
+
 def item(e, where="tree"):
     """An entry (or a ledger row) as what is compared: its days, threads, names, places and text."""
     d = str(e.get("date") or "")
@@ -91,16 +105,15 @@ def item(e, where="tree"):
         except ValueError:
             first = last = None
     threads = {t for t in [e.get("thread")] + store.as_list(e.get("also")) if t}
-    text = store.fold(plain(str(e.get("c") or e.get("words") or "")))
-    return {"id": str(e.get("id")), "date": d, "first": first, "last": last, "month": d if len(d) == 7 else None,
+    return Item({"id": str(e.get("id")), "date": d, "first": first, "last": last, "month": d if len(d) == 7 else None,
             "year": d if len(d) == 4 else None,
             "thread": e.get("thread"), "threads": threads,
             "names": {str(t) for t in (e.get("tags") or []) if str(t).startswith("name:")},
             "places": set(store.as_list(e.get("place"))),
-            "words": {w for w in text.split() if len(w) > 3 and w not in STOP},
+            "text": str(e.get("c") or e.get("words") or ""),
             "aliases": {str(a) for a in store.as_list(e.get("aliases"))},
             "perhaps": {str(a) for a in store.as_list(e.get("perhaps"))},
-            "show": plain(str(e.get("c") or e.get("words") or "")).replace("\n", " ")[:90], "where": where}
+            "where": where})
 
 
 def window(it):

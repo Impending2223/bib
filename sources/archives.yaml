@@ -1,0 +1,306 @@
+# The archives, and the collections often cited in them: one name and one abbreviation each (the owner, Dec. 29, 2026;
+# notes/guide/documents.md, "The archive's name", in the rules session's PR). Data; no page prints from it yet. Hand edits
+# are welcome.
+#
+#   name    the full name, in the archive's own language, by rules/languages.md
+#   en      the English, where the name is in another language
+#   abbr    the one abbreviation: the archive's own, or one in published use, never made up here. None: the name in full
+#           each time
+#   forms   the other forms that sources and our own rows use; a reader may write any of them
+#   not     a pattern that shows a form to mean another archive
+#   found   where the abbreviation was found; for a name with none, where the name was
+#   check   what is still to be confirmed. A name given from general knowledge says "recalled" (the owner, Dec. 30, 2026:
+#           a register may hold such a name if it is "properly identified ... ('recalled') and properly defeasible by better
+#           evidence")
+
+archives:
+  # The United States: the presidential libraries
+  lbjl:
+    name: Lyndon Baines Johnson Library
+    abbr: LBJL
+    forms: [LBJ Library, Johnson Library, Lyndon B. Johnson Library, Lyndon B. Johnson Presidential Library, LBJ Library and Museum, LBJ Presidential Library]
+    found: "Preston, The War Council (2006), 251, 'Abbreviations'; Gellman, The President and the Apprentice (2015), 577. The full name: National Archives, General Information Leaflet 17, rule 6"
+  jfkl:
+    name: John F. Kennedy Library
+    abbr: JFKL
+    forms: [JFK Library, Kennedy Library, John F. Kennedy Presidential Library, John Fitzgerald Kennedy Library]
+    found: "Preston, The War Council (2006), 251; Gellman, The President and the Apprentice (2015), 577"
+  ddel:
+    name: Dwight D. Eisenhower Library
+    abbr: DDEL
+    forms: [Eisenhower Library, Dwight Eisenhower Library, Dwight D. Eisenhower Presidential Library, Dwight Eisenhower Presidential Library]
+    found: "Gellman, The President and the Apprentice (2015), 577"
+  hstl:
+    name: Harry S. Truman Library
+    abbr: HSTL
+    forms: [Truman Library, Harry S Truman Presidential Library, Harry S. Truman Presidential Library]
+    found: "Gellman, The President and the Apprentice (2015), 577"
+  fdrl:
+    name: Franklin D. Roosevelt Library
+    abbr: FDRL
+    forms: [Roosevelt Library, FDR Library, Franklin Delano Roosevelt Presidential Library]
+    found: "National Archives, General Information Leaflet 17; Gellman, The President and the Apprentice (2015), 577"
+  hhl:
+    name: Herbert Hoover Library
+    abbr: HHL
+    forms: [Hoover Library, Herbert Hoover Presidential Library]
+    found: National Archives, General Information Leaflet 17
+  nixon:
+    name: Richard Nixon Library
+    forms: [Nixon Library, Nixon Presidential Library, Richard Nixon Presidential Library]
+    found: "Gellman, The President and the Apprentice (2015), 578, abbreviates it RNyl, a form met nowhere else"
+    check: an abbreviation in wider published use
+  reagan:
+    name: Ronald Reagan Library
+    forms: [Reagan Library, Ronald Reagan Presidential Library]
+    found: the registry's rows
+
+  # The United States: the National Archives and the agencies
+  nara:
+    name: National Archives and Records Administration
+    abbr: NARA
+    forms: [National Archives, U.S. National Archives, National Archives II, NARA II, NARA-II, NA II, 'National Archives, College Park', National Archives at College Park]
+    not: 'The National Archives|\(UK\)|\bKew\b|of the United Kingdom|of Canada|Vietnam National|Naţionale|Foreign Office|of Australia|of India|of Ireland'
+    found: "Preston, The War Council (2006), 251; FRUS, lists of abbreviations"
+  naln:
+    name: National Archives and Records Administration, Laguna Niguel
+    abbr: NALN
+    forms: ['National Archives, Laguna Niguel', NARA-LN]
+    found: Gifford, The Center Cannot Hold (2009), as our rows from its notes give it
+    check: the book's own list. Fursenko and Naftali, Khrushchev's Cold War (2006), have NARA-LN
+  wnrc:
+    name: Washington National Records Center
+    abbr: WNRC
+    forms: [Washington Federal Records Center, Washington National Record Center]
+    found: Kaplan, Landa and Drea, The McNamara Ascendancy (2006), as our rows from its notes give it
+    check: the book's own list
+  dos:
+    name: Department of State
+    forms: [DOS, U.S. Department of State]
+    found: "FRUS, source notes. The files still held by the Department when a volume was printed; no 'National Archives' is added to them"
+  cia:
+    name: Central Intelligence Agency
+    abbr: CIA
+    forms: [Central Intelligence Agency Files, CIA Files, CIA records, CIA Archives]
+    found: FRUS, lists of abbreviations
+  ndu:
+    name: National Defense University
+    abbr: NDU
+    forms: [National Defense University Library]
+    found: "FRUS 1961–63, VII–IX, Microfiche Supplement, source notes"
+  cmh:
+    name: Center of Military History
+    abbr: CMH
+    forms: [U.S. Army Center of Military History, Center for Military History, U.S. Army Center for Military History]
+    found: Gibbons, The U.S. Government and the Vietnam War, as our rows from its notes give it
+    check: the book's own list
+  nhc:
+    name: Naval Historical Center
+    forms: [Operational Archives, Naval History and Heritage Command]
+    found: FRUS, source notes
+  loc:
+    name: Library of Congress
+    abbr: LOC
+    forms: [Library of Congress Manuscript Division, 'Manuscript Division, Library of Congress', LC]
+    found: "Preston, The War Council (2006), 251; Gellman, The President and the Apprentice (2015), 578"
+  usamhi:
+    name: U.S. Army Military History Institute
+    abbr: USAMHI
+    forms: [U.S. Army Military Historical Institute, Military History Institute]
+    found: FRUS, source notes
+
+  # The United States: libraries, universities, societies
+  mass-hs:
+    name: Massachusetts Historical Society
+    abbr: MHS
+    found: "Preston, The War Council (2006), 251; Gellman, The President and the Apprentice (2015), 578"
+  minn-hs:
+    name: Minnesota Historical Society
+    found: the registry's rows. MHS is the Massachusetts society's; no abbreviation of its own is used
+  king:
+    name: King Library and Archives
+    forms: [King Center, King Center Library and Archives, King Archives, 'Martin Luther King, Jr., Library and Archives', MLK Library]
+    found: the registry's rows
+    check: the full name as the King Center gives it
+  rac:
+    name: Rockefeller Archive Center
+    forms: [Rockefeller Archives, Rockefeller Archives Center]
+    not: 'RAC Material'
+    found: the registry's rows. RAC is not given, since in the Johnson Library's files it is the Remote Archives Capture
+    check: that meaning of RAC (recalled)
+  bancroft: {name: Bancroft Library, found: the registry's rows}
+  bpl: {name: Birmingham Public Library, forms: ['Birmingham Public Library, Archives', Birmingham Public Library Archives], found: the registry's rows}
+  chs: {name: Chicago Historical Society, forms: [Chicago History Museum], found: the registry's rows}
+  shsw: {name: State Historical Society of Wisconsin, forms: [SHSW, Wisconsin Historical Society], found: the registry's rows; SHSW stands in one row only, check: whether SHSW is in published use}
+  russell: {name: Richard B. Russell Library, forms: [Russell Library], found: the registry's rows}
+  nsarch:
+    name: National Security Archive
+    forms: [NSArchive]
+    found: "the registry's rows. NSA is not given: it is the National Security Agency's"
+  dnsa: {name: Digital National Security Archive, abbr: DNSA, found: 'the name recalled', check: a published use}
+
+  # Germany
+  paaa:
+    name: Politisches Archiv des Auswärtigen Amts
+    en: Political Archive of the Foreign Office
+    abbr: PA/AA
+    forms: ['Auswärtiges Amt, Politisches Archiv', Politisches Archiv, Political Archive of the Foreign Office, PAAA, PA AA]
+    found: "AAPD 1961, I, Vorbemerkungen, 'Dokumentenauswahl'"
+  stbkah:
+    name: Stiftung Bundeskanzler-Adenauer-Haus
+    en: Federal Chancellor Adenauer House Foundation
+    found: "AAPD 1961, I, Vorbemerkungen"
+  acdp:
+    name: Archiv für Christlich-Demokratische Politik
+    en: Archive for Christian Democratic Policy
+    abbr: ACDP
+    found: 'the name: AAPD 1963, file lines; the abbreviation: Granieri, The Ambivalent Alliance (2003), as our rows from its notes give it'
+    check: the book's own list
+  adsd: {name: Archiv der sozialen Demokratie, en: Archive of Social Democracy, found: 'AAPD 1967, file lines'}
+  bk: {name: Bundeskanzleramt, en: Federal Chancellery, found: 'AAPD 1963, file lines'}
+  sapmo:
+    name: Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv
+    en: Foundation for the Archive of the Parties and Mass Organizations of the GDR in the Federal Archives
+    abbr: SAPMO-BArch
+    forms: [SAPMO, SAPMO-BA, SAPMO-BARCH]
+    found: "Friedman, Shadow Cold War (2015), 225"
+
+  # Russia. Named as the citing work names it: a work that wrote from TsKhSD is not made to say RGANI
+  rgani:
+    name: Rossiisky gosudarstvenny arkhiv noveishei istorii
+    en: Russian State Archive of Contemporary History
+    abbr: RGANI
+    forms: [Russian State Archive of Contemporary History]
+    found: "Friedman, Shadow Cold War (2015), 225; University of Illinois Library, 'Russian Archives' guide"
+  tskhsd:
+    name: Tsentr khraneniya sovremennoi dokumentatsii
+    en: Center for Preservation of Contemporary Documentation
+    abbr: TsKhSD
+    found: "University of Illinois Library, 'Russian Archives' guide: RGANI's earlier name"
+  aprf:
+    name: Arkhiv Prezidenta Rossiiskoi Federatsii
+    en: Archive of the President of the Russian Federation
+    abbr: APRF
+    forms: [AP RF, 'Archive of the President, Russian Federation', Archives of the President of the Russian Federation]
+    found: "Fursenko and Naftali, Khrushchev's Cold War (2006), 'Abbreviations'; University of Illinois Library, 'Russian Archives' guide"
+  avprf:
+    name: Arkhiv vneshnei politiki Rossiiskoi Federatsii
+    en: Archive of the Foreign Policy of the Russian Federation
+    abbr: AVPRF
+    forms: [AVP RF, Archives of the Foreign Ministry of the Russian Federation]
+    found: "Friedman, Shadow Cold War (2015), 225"
+  garf:
+    name: Gosudarstvenny arkhiv Rossiiskoi Federatsii
+    en: State Archive of the Russian Federation
+    abbr: GARF
+    found: "Friedman, Shadow Cold War (2015), 225"
+  rgaspi:
+    name: Rossiisky gosudarstvenny arkhiv sotsial'no-politicheskoi istorii
+    en: Russian State Archive of Socio-Political History
+    abbr: RGASPI
+    found: "Friedman, Shadow Cold War (2015), 225"
+  svr:
+    name: Sluzhba vneshnei razvedki
+    en: Foreign Intelligence Service
+    abbr: SVR
+    forms: [Archive of the Foreign Intelligence Service, SVR Archive]
+    found: "Fursenko and Naftali, Khrushchev's Cold War (2006), 'Abbreviations', in English only"
+    check: the Russian name (recalled), and whether the archive's own name should stand
+
+  # Britain, France, Canada
+  tna:
+    name: The National Archives (United Kingdom)
+    abbr: NAUK
+    forms: ['Foreign Office, The National Archives', The National Archives (UK), National Archives of the United Kingdom, 'The National Archives, Kew', National Archives-UK, United Kingdom National Archive, The National Archives]
+    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes to ch. 1"
+    check: the archive's own form is TNA (recalled); its guide to citation could not be opened
+  pro:
+    name: Public Record Office
+    abbr: PRO
+    forms: ['Public Record Office, Kew']
+    found: "Preston, The War Council (2006), 251: The National Archives' earlier name, kept where the citing work has it"
+  adf:
+    name: Archives diplomatiques de France
+    en: Diplomatic Archives of France
+    abbr: ADF
+    forms: ['Archives Diplomatiques, La Courneuve', Archives Diplomatiques de France]
+    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes to ch. 1. The archive the DDF's documents come from"
+  lac:
+    name: Library and Archives Canada
+    abbr: LAC
+    forms: [National Archives of Canada, NAC]
+    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes to ch. 1. Preston (2006), 251, has its earlier name, National Archives of Canada [NAC]"
+
+  # China. No characters yet for the provincial and city archives, whose names our rows give in English only
+  cfma:
+    name: Zhonghua renmin gongheguo waijiaobu dang'anguan 中华人民共和国外交部档案馆
+    en: Foreign Ministry Archive of the People's Republic of China
+    abbr: CFMA
+    forms: [Chinese Foreign Ministry Archive, PRC Foreign Ministry Archives, Ministry of Foreign Affairs Archives, PRC FMA, Chinese Foreign Ministry Archives]
+    found: "the abbreviation: Friedman, Shadow Cold War (2015), 225"
+    check: the full name (recalled); Friedman gives a description, "Zhongguo Waijiaobu kaifang dang'an"
+  cca:
+    name: Zhongyang dang'anguan 中央档案馆
+    en: Central Archives
+    forms: [Central Archives, Central Archive, Chinese Central Archive, Chinese Central Archives]
+    found: "the English: the rows from the Mao zedong zhuan and the Mao wengao"
+    check: the characters (recalled)
+
+  # Romania
+  anr:
+    name: Arhivele Naţionale ale României
+    en: National Archives of Romania
+    abbr: ANR
+    forms: [National Archives of Romania, The National Archives of Romania]
+    found: the Wilson Center Digital Archive, as our rows give it
+    check: Friedman (2015), 225, has Arhivele Naţionale Istorice Centrale [ANIC]
+  amae:
+    name: Arhivele Diplomatice ale Ministerului Afacerilor Externe
+    en: Diplomatic Archives of the Ministry of Foreign Affairs
+    abbr: AMAE
+    found: "Friedman, Shadow Cold War (2015), 225"
+    check: the Romanian, which Friedman prints as "Arhive Diplomatice ale Ministerul Afacerilor Externe"
+
+  # Vietnam
+  ttltqg2:
+    name: Trung tâm Lưu trữ Quốc gia II
+    en: National Archives Center II
+    abbr: TTLTQG2
+    forms: [TTLT2]
+    found: the registry's rows
+    check: the work those rows are from
+  vnac3:
+    name: Trung tâm Lưu trữ Quốc gia III
+    en: National Archives Center III
+    abbr: VNAC3
+    forms: ['Vietnam National Archives Center 3, Hanoi', Vietnam National Archives Center 3]
+    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes; the Vietnamese name recalled"
+    check: a Vietnamese abbreviation in published use (TTLTQG3)
+
+collections:
+  nsf:
+    name: National Security File
+    abbr: NSF
+    of: lbjl
+    found: "Preston, The War Council (2006), 251"
+  nsfk:
+    name: National Security Files
+    abbr: NSF
+    of: jfkl
+    found: "FRUS 1961–63, X–XII, Microfiche Supplement, source notes"
+  rg:
+    name: Record Group
+    abbr: RG
+    pattern: 'Record Group (\d+)'
+    found: "National Archives, General Information Leaflet 17; Preston, The War Council (2006), 252"
+  whcf:
+    name: White House Central Files
+    abbr: WHCF
+    of: [lbjl, jfkl, ddel, nixon]
+    found: Nixon Library, finding aids
+  pof:
+    name: President's Office Files
+    abbr: POF
+    of: jfkl
+    found: the registry's rows
+    check: a published use
