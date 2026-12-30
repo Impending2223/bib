@@ -4,7 +4,8 @@ The witness rows cited by Gellman, Campaign of the Century, put into plain words
 fix 'as the note gives it'?"). His short forms are opened from his own list (pp. 325-26); the file a note names goes from
 `what` to `where`, the archive first, then series, box or reel, and folder (notes/guide/documents.md, "The row"); a
 `where` that says only "as the note gives it" or "as cited by w...; not read" goes (`read:` says that already). A
-newspaper keeps all of it in `what`, with its name in full. No id, date or edge changes. Safe to run again. A row whose
+newspaper keeps all of it in `what`, with its name in full. No id, date or edge changes. Safe to run again.
+Any other row's `where` loses the phrase and keeps what followed it ("(Hammarskjold papers, not located)"). A row whose
 file part holds a second document is given its forms opened but is not divided: --left lists it for a reader."""
 import collections
 import glob
@@ -141,6 +142,14 @@ def quoted(s):
     return "'" + s.replace("'", "''") + "'" if re.search(r": | #|^[*\['\"&!%@`{>|-]|^\d|:$", s) else s
 
 
+def unphrased(txt):
+    """Every row's `where` without the phrase, by lines; what it adds is kept."""
+    q = lambda s: "  where: " + quoted(s)
+    txt = re.sub(r"(?m)^(  where: ')as the note gives it: ", r"\1", txt)
+    txt = re.sub(r"(?m)^  where: as the note gives it \((.*)\)$", lambda m: q(m[1]), txt)
+    return re.sub(r"(?m)^  where: as the note gives it\n", "", txt)
+
+
 def main():
     a = sys.argv[1:]
     es = yaml.load(open(os.path.join(ROOT, "sources/witnesses/by-work", CARD + ".yaml")), LOAD)
@@ -170,8 +179,10 @@ def main():
             parts[i] = nb
             n["changed"] += 1
             shown.append((r["kind"], r["what"], r.get("where"), what, where))
-        if "--write" in a and "".join(parts) != txt:
-            open(f, "w").write("".join(parts))
+        new = unphrased("".join(parts))
+        n["phrase"] += new != "".join(parts)
+        if "--write" in a and new != txt:
+            open(f, "w").write(new)
     print(dict(n), "left", len(left))
     if "--left" in a:
         open(a[a.index("--left") + 1], "w").write("".join(f"{x}\t{y}\t{z}\n" for x, y, z in left))
