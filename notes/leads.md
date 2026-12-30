@@ -7536,3 +7536,10 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-11-09.japan: the text of the Liao-Takasaki agreement of Nov. 10, 1962 (w.ddf-1962, II, 390 n.2; Tokyo telegrams 1604-05, 1675-78, 1693-99, not printed).
 - cal.1962-10-23.ethiopia: the day of Honnorat's audience with Abiy Abebe (despatch 121/AL, Asmara, Oct. 26, 1962).
 - cal.1962-11-04.vatican: the despatch 320/EU of Dec. 7, 1962, on the papal candidates, not printed (380 n.3).
+
+## AAPD 1962, nos. 432-463 (aapd-1962-r35, merged Dec. 30, 2026)
+
+- cal.1962-11-17.european-community-2: voting in an enlarged EEC; AAPD 1963, I, docs. 8 and 17, not read.
+- cal.1962-11-13.turkey-4: finance for Turkey; AAPD 1963, I, doc. 139, not read.
+- The unread records cited in the run's notes (PA/AA, B 34, B 63, VS-Bd. and others) stand as witness rows with their pages.
+- cal.1962-11-13.china-india-war: the first name of Vortragender Legationsrat I. Klasse von Randow, head of Referat 709 (w.akten-zur-auswartigen-politik, no. 444, 1900 n.12; the 1962 index of persons has only Elgar von Randow, ambassador at Rangoon).
