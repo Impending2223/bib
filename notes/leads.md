@@ -7740,3 +7740,9 @@ Open questions:
 - cal.1962-02-22.testing: memorandum of conversation on Smirnovsky's delivery of Khrushchev's letter of Feb. 21, FRUS 1961-63, VII, 324-25 (cited by VI, doc. 37 n.0).
 - cal.1962-02-21.italy-4: no copy of Schlesinger's memorandum to Kennedy on the talk with Nenni (XIII, doc. 297); Nenni, *Anni di Centro Sinistra*, 213-14, and *A Thousand Days*, 803-804, not read.
 - cal.1962-02-21.testing-2: *Documents on Disarmament, 1962*, I, 49-57, printing of Khrushchev's letter, not read.
+
+## *Cankao xiaoxi*, Apr. 1 and 2, 1960 (patch `2026-12-29-ckxx-1960-04-01-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-01-sonnet.md)
+
+- cal.1960-03-31.china-economy-3, cal.1960-03.taiwan-2 and -3: the *Renmin ribao* editorial of Mar. 31 and Guillain's March article: the originals, not read.
+- cal.1960-03-29.china-foreign, cal.1960-03-31.china-foreign: Felt's and Parsons's testimony in the published House Foreign Affairs hearing on mutual security, 1960, not read; it is the record for both.
+- Names given only in Chinese (Phillips, Müller, Ahmed, Suwardi, the Renault worker, the village of Anyado): the entries carry Checks or need them.
