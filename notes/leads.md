@@ -7632,3 +7632,8 @@ Each awaits a source that gives its time; the book gives none.
 - Spaak's ten-year NATO plan of July 1960, *Combats inachevés*, vol. 2, 213-214 (no. 157, 446 n.3).
 - `cal.1960-10-13.africa-2`: the volume's note gives 400,000 hectares, the telegram of Oct. 7 100,000 (no. 160, 463 and n.1).
 - The forenames of Maj. Gen. Coulibaly (people key `coulibaly`) and of "M. Hankey" of the British delegation (key `hankey`; no. 157): neither is in the volume's index.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 112-143, the documents put by (aapd-1961-o2e, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-o2e-sonnet.md)
+
+- Etzdorf's Drahtbericht 73 and Carstens's 74 of May 10 on the Oslo afternoon sitting of May 9 (VS-Bd. 547) are not printed (`cal.1961-05-09.europe-and-the-alliance-29`; no. 142, 640 n.30).
+- The annexes to nos. 120 and 135 (B 130, Bd. 2217; B 20-200, Bd. 507) are not printed: the study commission and Lemaignen talks.
