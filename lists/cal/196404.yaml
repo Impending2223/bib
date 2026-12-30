@@ -2307,6 +2307,14 @@ entries:
     c: 'Johnson, on NATO''s 15th anniversary: "We did not make the Iron Curtain. We did not build the Wall," gaps and holes welcome where not "hedged by traps"; the peace of all Europe requires German reunification in freedom.'
     n: '[FRUS 1964–68, XV, doc. 39](https://history.state.gov/historicaldocuments/frus1964-68v15/d39) (text, quoting Public Papers, 1964, I, 433–36). Names: Johnson.'
     tags: [name:johnson-lyndon-b, a:polity:de]
+  - id: cal.1964-04-03.africa
+    when: Apr. 3
+    date: '1964-04-03'
+    place: washington
+    thread: south-africa
+    c: Deputy Secretary of Defense Vance asks the Joint Chiefs to comment on a draft National Security Action Memorandum on policy toward South Africa.
+    n: '[FRUS 1964–68, XXIV, doc. 589](https://history.state.gov/historicaldocuments/frus1964-68v24/d589) (as recalled in JCSM-439-64). Names: Vance. Made public: FRUS 1964–68, XXIV (1999). Check: the place.'
+    tags: [name:vance-cyrus]
   - id: cal.1964-04-04.goldwater
     when: Apr. 4
     date: '1964-04-04'
@@ -4195,8 +4203,10 @@ entries:
     place: washington
     thread: south-africa
     also: [defense]
+    follows:
+      - cal.1964-04-03.africa
     c: 'The Joint Chiefs comment on the proposed National Security Action Memorandum on South Africa: policy is flexible enough to serve diplomacy and keep military interests; sell submarines and other suitable equipment early.'
-    n: '[FRUS 1964–68, XXIV, doc. 583](https://history.state.gov/historicaldocuments/frus1964-68v24/d583) (JCSM-292-64, as recalled in JCSM-309-64). Made public: FRUS 1964–68, XXIV (1999). To check: JCSM-292-64, Apr. 7, Washington National Records Center, RG 330, OSD Files: FRC 69 A 7425, Africa 381 (cited by FRUS 1964–68, XXIV, doc. 583 n.3).'
+    n: '[FRUS 1964–68, XXIV, doc. 583](https://history.state.gov/historicaldocuments/frus1964-68v24/d583) (JCSM-292-64, as recalled in JCSM-309-64). Made public: FRUS 1964–68, XXIV (1999). The order: after [[cal.1964-04-03.africa]], JCSM-292-64 gives the comments the request of Apr. 3 asked ([FRUS 1964–68, XXIV, doc. 589](https://history.state.gov/historicaldocuments/frus1964-68v24/d589)). To check: JCSM-292-64, Apr. 7, Washington National Records Center, RG 330, OSD Files: FRC 69 A 7425, Africa 381 (cited by FRUS 1964–68, XXIV, doc. 583 n.3).'
     tags: [a:polity:za]
   - id: cal.1964-04-07.indonesia
     when: Apr. 7
@@ -16393,8 +16403,13 @@ entries:
     place: washington
     thread: congo
     also: [foreign-aid]
-    c: Johnson approves State's recommendation to lend the Congolese Air Force six T-28s and give it ten H-21 helicopters through military assistance.
-    n: '[FRUS 1964–68, XXIII, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v23/d168). Made public: FRUS 1964–68, XXIII (2013). Names: Johnson.'
+    c: Johnson approves State's recommendation to lend the Congolese Air Force six T-28s and give it ten H-21 helicopters through military assistance.{1} A CIA paper gives the authorization as six T-28s, ten C-47s and six H-21s, with six months' parts and ammunition.{2}
+    n: '[FRUS 1964–68, XXIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v23/d171). [FRUS 1964–68, XXIII, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v23/d168). Made public: FRUS 1964–68, XXIII (2013). Check: the CIA paper of May 22 gives ten C-47s and six H-21s ([FRUS 1964–68, XXIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v23/d171)); the line also gives ten H-21s. Names: Johnson.'
+    src:
+      c: c679dd10
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d168: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d171: 2'
     tags: [name:johnson-lyndon-b, a:polity:zr]
   - id: cal.1964-04-24.king
     when: Apr. 24–26

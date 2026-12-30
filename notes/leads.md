@@ -7501,3 +7501,7 @@ Each awaits a source that gives its time; the book gives none.
 - XV 40 n.5 gives "June 11" for Erhard's policy statement, with Europa Archiv 1964, 318-23; the year is not clear. Check Europa Archiv. Entry: cal.1964-05-18.west-germany-5.
 - XV 40: Khrushchev's remark to the Danish premier about answering a move on Cuba in Berlin; told as Rusk's recall (cal.1964-05-18.west-germany-6). Find the date of the talk.
 - The unread records of the footnotes are in the witnesses file and behind "To check:" on their entries.
+
+## FRUS 1964-68, documents of May 21-22, 1964 (frus-1964-05-7, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-7-sonnet.md)
+
+- The records named in the documents and their notes and not read are behind "To check:" on their entries and in the witness registry: among them the May 18 Angola paper (XXIV 421 n.2), telegram 2318 from Saigon (I 166 n.4), the Vientiane and Paris telegrams of May 21-22 (XXVIII 56), the Nicosia telegrams (XVI 45-47) and FRUS 1964-68, XI, doc. 34 (the June 16 NSC meeting).
