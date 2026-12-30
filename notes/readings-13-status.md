@@ -5,7 +5,8 @@ The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their o
 - **Dec. 30, 2026, afternoon:** set up. No reader started, nothing read. The Drive answers here, and the copies of works 1 to 3 are fetched. The first reader starts after 5 p.m. Pacific.
 - **Running:** nothing.
 - **To resume:** nothing.
-- **Next:** work 1, Li and Xia.
+- **Next:** work 1, Li and Xia. Its merge waits until the queue session says Lüthi is in the queue branch; meanwhile prepare work 2.
+- **Yang's cites:** the 38 second-hand cites stay on the 1999 card until the reader has found the passage in the 2008 text. Before making the 2008 card, see how `works/` holds other works with two editions.
 
 ## The first three works
 
