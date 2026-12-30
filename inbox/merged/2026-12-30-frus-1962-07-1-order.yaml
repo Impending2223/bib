@@ -1,0 +1,78 @@
+patch: frus-1962-07-1-order
+by: 'merger of frus-1962-07-1: the day''s order (C15), from FRUS 1961–63, V, docs. 207, 209; VII, doc. 193'
+ops:
+- follows:
+    id: cal.1962-07-03.testing
+    add:
+    - cal.1962-07-03.european-community-11
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.china-2
+    add:
+    - cal.1962-07-03.testing
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.berlin-and-vienna-2
+    add:
+    - cal.1962-07-03.china-2
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.berlin-and-vienna-3
+    add:
+    - cal.1962-07-03.berlin-and-vienna-2
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.testing-2
+    add:
+    - cal.1962-07-03.berlin-and-vienna-3
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.testing-3
+    add:
+    - cal.1962-07-03.testing-2
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-03.united-nations
+    add:
+    - cal.1962-07-03.testing-3
+    basis: the memorandum's order (FRUS 1961–63, V, doc. 207)
+- follows:
+    id: cal.1962-07-05.testing-3
+    add:
+    - cal.1962-07-05.testing-2
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-05.testing-4
+    add:
+    - cal.1962-07-05.testing-3
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-05.testing-5
+    add:
+    - cal.1962-07-05.testing-4
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-06.testing-7
+    add:
+    - cal.1962-07-06.testing-3
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-06.testing-4
+    add:
+    - cal.1962-07-06.testing-7
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-06.testing-8
+    add:
+    - cal.1962-07-06.testing-4
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-06.testing-5
+    add:
+    - cal.1962-07-06.testing-8
+    basis: the record's order (FRUS 1961–63, VII, doc. 193)
+- follows:
+    id: cal.1962-07-14.testing-2
+    add:
+    - cal.1962-07-14.testing
+    basis: the message sent the same day, answering the remark (FRUS 1961–63, V, doc. 209)
