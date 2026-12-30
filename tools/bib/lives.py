@@ -62,6 +62,7 @@ STYLE:
 """
 import datetime
 import functools
+import glob
 import json
 import sys
 import os
@@ -328,6 +329,23 @@ def register_problems(series):
             yield where, f"{k}: apart: {ok} names no person"
 
 
+def joined_dir():
+    return os.path.join(store.ROOT, "notes", "names")
+
+
+def joined_keys():
+    """[(kept key, dropped key, the dropped name or None)] of the lists tools/names/join.py was run on
+    (notes/names/joined-*.tsv): two keys of one person made one."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(joined_dir(), "joined-*.tsv"))):
+        with open(path, encoding="utf-8") as f:
+            for ln in f:
+                x = ln.rstrip("\n").split("\t")
+                if len(x) > 1 and not ln.startswith("#"):
+                    out.append((x[0], x[1], x[2] if len(x) > 2 else None))
+    return out
+
+
 def everyone(series):
     """people(), and every person FRUS's lists of persons give whom no name entry holds (sources/frus-names/
     persons.json, written by tools/lives/frus_names.py --all): an entry of his own, with each volume's description.
@@ -372,12 +390,22 @@ def everyone(series):
             sur, given = split_name(v["name"])
             ps.append({"name": v["name"], "sur": sur, "given": given, "names": set(v["names"]) | {v["name"]},
                        "ranks": {(v["name"], 3)}, "frus": True})
+        at = {key_of(p["name"]): i for i, p in enumerate(ps)}
+        for k, d, form in joined_keys():         # a register's key joined to another: still his, an old link's or tag's
+            k = alias.get(k, k)
+            if k not in at or d in at or d in alias:
+                continue
+            i = at[k]
+            new = {form} - set(ps[i]["names"]) if form else set()
+            ps[i] = dict(ps[i], names=set(ps[i]["names"]) | new, spelt=ps[i].get("spelt", set()) | new)
+            union.setdefault(k, [k]).append(d)
+            alias[d] = k
         _CACHE["frus-alias"], _CACHE["frus-union"] = alias, union
         from . import cyrillic                   # a surname in Cyrillic, in every spelling of it (cyrillic.py, STYLE 8)
         for i, p in enumerate(ps):               # `spelt`: those no list prints (register_problems leaves them out)
             new = {v for n in p["names"] for v in cyrillic.variants(n)} - set(p["names"])
             if new:
-                ps[i] = dict(p, names=set(p["names"]) | new, spelt=new)
+                ps[i] = dict(p, names=set(p["names"]) | new, spelt=p.get("spelt", set()) | new)
         return sorted(ps, key=lambda p: (fold(p["sur"]), fold(p["given"])))
     return cached("everyone", make)
 
