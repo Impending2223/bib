@@ -5277,22 +5277,59 @@ entries:
     place: warsaw
     thread: china
     also: [taiwan]
-    c: 'Warsaw.{2} The 100th meeting of the Sino-American ambassadorial talks.{3} Wang Bingnan, the Chinese ambassador, says the American side has shown no sincerity to negotiate and refuses to withdraw from Taiwan, so that the dispute between the two countries has long gone unsettled.{4} Wang brings back his Government''s answer to the American proposal for an exchange of newsmen: unacceptable; he offers a proposal of his own, whose preamble says the exchange would "seek to eliminate estrangement between the Chinese and American peoples," make "preliminary improvement in the present relations," and settle peacefully the question of withdrawal of all United States armed forces from Taiwan; Peking asks a guarantee in advance that none of its chosen reporters will be refused entry. Jacob D. Beam speaks for the United States.{6} Beam, on instruction: Peking cannot hold both coexistence and "struggle"; he cites its deception over prisoners, Bishop Walsh among them, the missing Korean War servicemen and its threats in the Taiwan area, and rejects the counterproposal. Each side reserves a public statement. The meeting lasts two hours and 35 minutes.{8} The next meeting is set for Oct. 18.{7}'
+    c: 'Warsaw.{2} The 100th meeting of the Sino-American ambassadorial talks.{3} Wang Bingnan and Beam speak (below).{13} Each side reserves a public statement. The meeting lasts two hours and 35 minutes.{12} The next meeting is set for Oct. 18.{7}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
       '6': '5'
       '7': '5'
+      '9': '6'
+      '10': '6'
+      '11': '8'
+      '12': '8'
     n: '[FRUS 1958–60, XIX, doc. 349](https://history.state.gov/historicaldocuments/frus1958-60v19/d349) (telegram 403 from Warsaw, Sept. 6, 7 p.m.; Central Files 611.93/9–660; Niact; n.3: telegram 402, the text of Wang''s counterproposal). "Deal With Peiping Rejected by U.S.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html). [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 162 (Sept. 6, 1960); [[w.guan-vietnamese-communists-relations-with]], 159. To check: [[w.young-negotiating-with-the-chinese]], 233 (cited by [[w.guan-vietnamese-communists-relations-with]], 159 n.25a); [[w.bingnan-nine-years-of-sino]], 44–45 (cited by [[w.guan-vietnamese-communists-relations-with]], 159 n.25b). Names: Wang Bingnan, Beam.'
     src:
-      c: a28fa104
+      c: f93c6221
       rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 162: 2, 3, 4'
-        - 'w.guan-vietnamese-communists-relations-with 159: 2, 3, 4'
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 3, 6, 7'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d349: 8'
+      - 'w.zhonghua-renmin-gongheguo-waijiao-2001 162: 2, 3'
+      - 'w.guan-vietnamese-communists-relations-with 159: 2, 3'
+      - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 3, 7'
+      - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d349: 12'
     tags: [polity:prc, polity:us, polity:pl, name:wang-bingnan, name:beam-jacob-d, a:place:warsaw, a:polity:roc, a:polity:us, a:place:peking]
+  - id: cal.1960-09-06.china-6
+    when: Sept. 6
+    date: '1960-09-06'
+    place: warsaw
+    thread: china
+    also: [taiwan]
+    part_of: cal.1960-09-06.china-3
+    c: 'Wang Bingnan, the Chinese ambassador, says the American side has shown no sincerity to negotiate and refuses to withdraw from Taiwan, so that the dispute between the two countries has long gone unsettled.{4} Wang brings back his Government''s answer to the American proposal for an exchange of newsmen: unacceptable; he offers a proposal of his own, whose preamble says the exchange would "seek to eliminate estrangement between the Chinese and American peoples," make "preliminary improvement in the present relations," and settle peacefully the question of withdrawal of all United States armed forces from Taiwan; Peking asks a guarantee in advance that none of its chosen reporters will be refused entry.{9}'
+    n: '"Deal With Peiping Rejected by U.S.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 162 (Sept. 6, 1960); [[w.guan-vietnamese-communists-relations-with]], 159. See [[cal.1960-09-06.china-3]]. Names: Wang Bingnan.'
+    tags: [name:wang-bingnan, polity:prc, polity:us, polity:pl]
+    src:
+      c: 7a8ca588
+      rows:
+      - 'w.zhonghua-renmin-gongheguo-waijiao-2001 162: 4'
+      - 'w.guan-vietnamese-communists-relations-with 159: 4'
+      - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 9'
+  - id: cal.1960-09-06.china-7
+    when: Sept. 6
+    date: '1960-09-06'
+    place: warsaw
+    thread: china
+    also: [taiwan]
+    part_of: cal.1960-09-06.china-3
+    follows:
+      - cal.1960-09-06.china-6
+    c: 'Jacob D. Beam speaks for the United States.{10} Beam, on instruction: Peking cannot hold both coexistence and "struggle"; he cites its deception over prisoners, Bishop Walsh among them, the missing Korean War servicemen and its threats in the Taiwan area, and rejects the counterproposal.{11}'
+    n: '[FRUS 1958–60, XIX, doc. 349](https://history.state.gov/historicaldocuments/frus1958-60v19/d349) (telegram 403 from Warsaw, Sept. 6, 7 p.m.; Central Files 611.93/9–660; Niact; n.3: telegram 402, the text of Wang''s counterproposal); "Deal With Peiping Rejected by U.S.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html). See [[cal.1960-09-06.china-3]]. Names: Beam.'
+    tags: [name:beam-jacob-d, polity:prc, polity:us, polity:pl]
+    src:
+      c: a30a52de
+      rows:
+      - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 10'
+      - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d349: 11'
   - id: cal.1960-09-06.china-leadership-3
     when: Sept. 6
     date: '1960-09-06'
@@ -8270,7 +8307,7 @@ entries:
     place: nyc
     thread: latin-america-dominican-republic
     also: [united-nations, soviet-union]
-    c: 'United Nations. The Security Council debates the Soviet request that it approve the OAS sanctions of Aug. 20 against the Trujillo regime. Kuznetsov, under Article 53 of the Charter, revises the Soviet draft to drop its references to the sanctions, while calling the Trujillo Government "a regime of tyranny, corruption and assassination." Wadsworth: no Council endorsement is required, only a report under Article 54; the American republics reject the attempts of Communist China and the Soviet Union to "make use of the political, economic or social situations of any American state." Tsiang of Nationalist China: approval would "expose to the Soviet veto" any regional decision. Argentina (Amadeo), Venezuela (Sosa-Rodriguez) and Britain (Beeley) also speak. The Dominican delegation under Enrique de Marchena watches from the public gallery and takes no seat at the Council table.'
+    c: 'United Nations. The Security Council debates the Soviet request that it approve the OAS sanctions of Aug. 20 against the Trujillo regime. Kuznetsov and Wadsworth speak (below). Tsiang of Nationalist China: approval would "expose to the Soviet veto" any regional decision. Argentina (Amadeo), Venezuela (Sosa-Rodriguez) and Britain (Beeley) also speak. The Dominican delegation under Enrique de Marchena watches from the public gallery and takes no seat at the Council table.'
     n: 'Kathleen Teltsch, "Soviet O.A.S. Role Is Opposed at U.N.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 3; "Excerpts from U.N. Council Debate on Trujillo Regime in Dominican Republic," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 2 (the speeches of Kuznetsov, Amadeo, Wadsworth, Sosa-Rodriguez and Beeley; Beeley''s "this afternoon"). To check: the Security Council''s record, Sept. 8, 1960. See [[cal.1960-08-16.latin-america]]. Names: Kuznetsov, Wadsworth.'
     tags: [name:kuznetsov-vasily-v, name:wadsworth-james-j, polity:ussr, polity:us, polity:oas, polity:do, a:polity:prc, a:polity:ussr, a:polity:roc, a:polity:ar, a:polity:ve, a:polity:uk]
     time_range:
@@ -8278,6 +8315,28 @@ entries:
       - 1960-09-08T22:00Z
     time_band: afternoon
     time_zone: America/New_York
+  - id: cal.1960-09-08.latin-america-dominican-republic-3
+    when: Sept. 8
+    date: '1960-09-08'
+    place: nyc
+    thread: latin-america-dominican-republic
+    also: [united-nations, soviet-union]
+    part_of: cal.1960-09-08.latin-america-dominican-republic-2
+    c: Kuznetsov, under Article 53 of the Charter, revises the Soviet draft to drop its references to the sanctions, while calling the Trujillo Government "a regime of tyranny, corruption and assassination."
+    n: 'Kathleen Teltsch, "Soviet O.A.S. Role Is Opposed at U.N.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 3; "Excerpts from U.N. Council Debate on Trujillo Regime in Dominican Republic," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 2 (the speeches of Kuznetsov, Amadeo, Wadsworth, Sosa-Rodriguez and Beeley; Beeley''s "this afternoon"). See [[cal.1960-09-08.latin-america-dominican-republic-2]]. Names: Kuznetsov.'
+    tags: [name:kuznetsov-vasily-v, polity:ussr, polity:us, polity:oas, polity:do]
+  - id: cal.1960-09-08.latin-america-dominican-republic-4
+    when: Sept. 8
+    date: '1960-09-08'
+    place: nyc
+    thread: latin-america-dominican-republic
+    also: [united-nations, soviet-union]
+    part_of: cal.1960-09-08.latin-america-dominican-republic-2
+    follows:
+      - cal.1960-09-08.latin-america-dominican-republic-3
+    c: 'Wadsworth: no Council endorsement is required, only a report under Article 54; the American republics reject the attempts of Communist China and the Soviet Union to "make use of the political, economic or social situations of any American state."'
+    n: 'Kathleen Teltsch, "Soviet O.A.S. Role Is Opposed at U.N.," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 3; "Excerpts from U.N. Council Debate on Trujillo Regime in Dominican Republic," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 2 (the speeches of Kuznetsov, Amadeo, Wadsworth, Sosa-Rodriguez and Beeley; Beeley''s "this afternoon"). See [[cal.1960-09-08.latin-america-dominican-republic-2]]. Names: Wadsworth.'
+    tags: [name:wadsworth-james-j, polity:ussr, polity:us, polity:oas, polity:do]
   - id: cal.1960-09-08.soviet-union-un
     when: Sept. 8
     date: '1960-09-08'
@@ -17553,19 +17612,36 @@ entries:
     place: vientiane
     thread: laos
     also: [thailand, united-nations]
-    c: At a press conference Souvanna Phouma says the cabinet has decided to ask the King to declare by ordinance that Phoumi and Leuam Insisiengmay, not having taken up their posts, are no longer members of the Government;{2} dismissal is needless, their attitude putting them outside the law. The cabinet has also decided to ask Burma to sell rice and petroleum products, to come by air against shortages from the closing of the Thai frontier; none is imminent, stocks lasting weeks, though slow transport means ordering well ahead; it is too soon to speak of blockade or of international bodies.{3}
+    c: At a press conference Souvanna Phouma says the cabinet has decided to ask the King to declare by ordinance that Phoumi and Leuam Insisiengmay, not having taken up their posts, are no longer members of the Government;{2} dismissal is needless, their attitude putting them outside the law.{4} The request to Burma for rice and fuel, below.{6}
     cut_from:
       '2': '1'
       '3': '1'
+      '4': '3'
+      '5': '3'
     n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file pp. 67–69](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives AFP''s summary of the press conferences of Sept. 15. By Zellweger''s cable 400 of Sept. 20, [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74), the King has not yet issued the ordinance. [[w.keesings-contemporary-archives]], 17719 (the decision to ask removal of Phoumi and Leuam); [[w.dommen-conflict-in-laos-1964]], 153 (Phoumi formally dropped from the Cabinet after Oct. 2; told in [[cal.1960-10.laos-9]]); [[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma, Phoumi, Leuam Insisiengmay, Savang Vatthana.'
     src:
-      c: 53cf8772
+      c: 00bd9cdb
       rows:
-        - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67: 2, 3'
-        - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74: 2, 3'
-        - 'w.dommen-conflict-in-laos-1964 153: ?'
-        - 'w.keesings-contemporary-archives 17719: 2'
+      - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67: 2, 4'
+      - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74: 2, 4'
+      - 'w.dommen-conflict-in-laos-1964 153: ?'
+      - 'w.keesings-contemporary-archives 17719: 2'
     tags: [name:souvanna-phouma, name:phoumi-nosavan, name:leuam-insisiengmay, ok:fields-time, i:polity:la, name:savang-vatthana, a:polity:bu, a:polity:th]
+  - id: cal.1960-09-15.laos-9
+    when: Sept. 15
+    date: '1960-09-15'
+    place: vientiane
+    thread: laos
+    also: [thailand, united-nations]
+    part_of: cal.1960-09-15.laos-6
+    c: 'Souvanna Phouma, at the press conference: The cabinet has also decided to ask Burma to sell rice and petroleum products, to come by air against shortages from the closing of the Thai frontier; none is imminent, stocks lasting weeks, though slow transport means ordering well ahead; it is too soon to speak of blockade or of international bodies.{5}'
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file pp. 67–69](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67) (Hammarskjöld papers, Royal Library, Stockholm); By Zellweger''s cable 400 of Sept. 20, [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74), the King has not yet issued the ordinance. See [[cal.1960-09-15.laos-6]]. Names: Souvanna Phouma.'
+    tags: [name:souvanna-phouma]
+    src:
+      c: 16cb774a
+      rows:
+      - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67: 5'
+      - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74: 5'
   - id: cal.1960-09-15.thailand-2
     when: Sept. 15
     date: '1960-09-15'
@@ -20936,18 +21012,53 @@ entries:
     follows:
       - cal.1960-09-19.china-leadership-6
       - cal.1960-09-19.china-leadership-7
-    c: 'Moscow. Second session. Kozlov speaks first: the Reply is grave and cannot be accepted;{1} the differences are the Chinese Party''s doing; since Bucharest it has attacked parties without naming them, as in *Renmin ribao*, a *Guizhou ribao* article and *Hongqi*''s "Emancipate the mind"; why does it raise old differences and set the Soviets against Poland and Hungary;{2} the Twentieth Congress and Stalin;{3} let China take up the substance: the era, war and peace, disarmament, coexistence.{4} Deng and Peng Zhen answer point by point: do not quibble, face the facts, an error is an error.{5} Andropov and Pospelov break in; Suslov, red in the face, joins them. Deng proposes to adjourn, the Chinese to reply systematically.{6} Kang Sheng 康生 attends.{7}'
+    c: 'Moscow. Second session.{8} Kozlov speaks, and Deng and Peng Zhen answer (below).{10} Andropov and Pospelov break in; Suslov, red in the face, joins them. Deng proposes to adjourn, the Chinese to reply systematically.{6} Kang Sheng 康生 attends.{7}'
+    cut_from:
+      '8': '1'
+      '9': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 360–62 (the second meeting, the 19th); [[w.yang-shangkun-riji]], I, 551–52 (Sept. 19, 1960; from 2 p.m. Moscow time: Kozlov first; after a break, 4:30, Deng; Peng Zhen on Bucharest as Khrushchev''s organized surprise attack; Suslov: Bucharest was called because of the trade-union council in Peking, and the Chinese evade the questions of substance; ends 6:45); [[w.deng-xiaoping-nianpu-1904]], III, 1576 (Sept. 19, 1960; afternoon; Deng after Kozlov: who fabricates is easily checked, black cannot be called white; facts the premise; the steps since Bucharest a worry; Kozlov''s answer unconvincing); [[w.peng-zhen-nianpu-1902]], IV, 60 (Sept. 19, 1960, 2 p.m.; Peng Zhen at the second session; after Kozlov, Deng rebuts; then Peng, from his own experience, shows Bucharest a surprise attack and encirclement planned by Khrushchev); [[w.kang-sheng-nianpu]], 280. Made public: 1999. The order: after [[cal.1960-09-19.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 550, 551–52). The order: after [[cal.1960-09-19.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 550–51, 551–52). See [[cal.1960-09-17.soviet-union]]. Names: Kozlov, Deng Xiaoping, Peng Zhen, Andropov, Suslov, Pospelov, Kang Sheng. Check: the account is the Chinese delegation''s.'
     src:
-      c: 8ea5ddf3
+      c: 0283c6e2
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 360–62: 1, 2, 3, 4, 5, 6'
-        - 'w.yang-shangkun-riji I, 551–52: 1, 3, 5'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1576: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 60: ?'
-        - 'w.kang-sheng-nianpu 280: 7'
+      - 'w.lengxi-shinian-lunzhan-1956-1966 360–62: 8, 6'
+      - 'w.yang-shangkun-riji I, 551–52: 8'
+      - 'w.deng-xiaoping-nianpu-1904 III, 1576: ?'
+      - 'w.peng-zhen-nianpu-1902 IV, 60: ?'
+      - 'w.kang-sheng-nianpu 280: 7'
     tags: [polity:prc, name:kozlov-frol-r, name:deng-xiaoping, name:peng-zhen, name:andropov-yuriy-vladimirovich, name:suslov-mikhail-a, vis:only:prc+ussr, name:pospelov, name:kang-sheng, a:place:moscow, a:place:bucharest, a:polity:pl, a:polity:hu, a:polity:prc, a:place:guizhou]
     time_zone: Europe/Moscow
+  - id: cal.1960-09-19.soviet-union-4
+    when: Sept. 19
+    date: '1960-09-19'
+    place: moscow
+    thread: soviet-union
+    also: [china-leadership]
+    part_of: cal.1960-09-19.soviet-union-2
+    c: 'Kozlov speaks first: the Reply is grave and cannot be accepted;{9} the differences are the Chinese Party''s doing; since Bucharest it has attacked parties without naming them, as in *Renmin ribao*, a *Guizhou ribao* article and *Hongqi*''s "Emancipate the mind"; why does it raise old differences and set the Soviets against Poland and Hungary;{2} the Twentieth Congress and Stalin;{3} let China take up the substance: the era, war and peace, disarmament, coexistence.{4}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 360–62 (the second meeting, the 19th); [[w.yang-shangkun-riji]], I, 551–52 (Sept. 19, 1960; from 2 p.m. Moscow time: Kozlov first; after a break, 4:30, Deng; Peng Zhen on Bucharest as Khrushchev''s organized surprise attack; Suslov: Bucharest was called because of the trade-union council in Peking, and the Chinese evade the questions of substance; ends 6:45). Made public: 1999. Check: the account is the Chinese delegation''s. See [[cal.1960-09-19.soviet-union-2]]. Names: Kozlov.'
+    tags: [name:kozlov-frol-r, polity:prc, vis:only:prc+ussr]
+    src:
+      c: 52fa04e8
+      rows:
+      - 'w.lengxi-shinian-lunzhan-1956-1966 360–62: 9, 2, 3, 4'
+      - 'w.yang-shangkun-riji I, 551–52: 9, 3'
+  - id: cal.1960-09-19.soviet-union-5
+    when: Sept. 19
+    date: '1960-09-19'
+    place: moscow
+    thread: soviet-union
+    also: [china-leadership]
+    part_of: cal.1960-09-19.soviet-union-2
+    follows:
+      - cal.1960-09-19.soviet-union-4
+    c: 'Deng and Peng Zhen answer point by point: do not quibble, face the facts, an error is an error.{5}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 360–62 (the second meeting, the 19th); [[w.yang-shangkun-riji]], I, 551–52 (Sept. 19, 1960; from 2 p.m. Moscow time: Kozlov first; after a break, 4:30, Deng; Peng Zhen on Bucharest as Khrushchev''s organized surprise attack; Suslov: Bucharest was called because of the trade-union council in Peking, and the Chinese evade the questions of substance; ends 6:45). Made public: 1999. Check: the account is the Chinese delegation''s. See [[cal.1960-09-19.soviet-union-2]]. Names: Deng Xiaoping, Peng Zhen.'
+    tags: [name:deng-xiaoping, name:peng-zhen, polity:prc, vis:only:prc+ussr]
+    src:
+      c: 1cc2899d
+      rows:
+      - 'w.lengxi-shinian-lunzhan-1956-1966 360–62: 5'
+      - 'w.yang-shangkun-riji I, 551–52: 5'
   - id: cal.1960-09-19.china-leadership-5
     when: Sept. 19
     date: '1960-09-19'
@@ -28785,9 +28896,27 @@ entries:
     date: '1960-09-26'
     place: washington
     thread: berlin-and-vienna
-    c: 'Washington. Kohler and Ambassador Grewe, with Hillenbrand, on Germany and Berlin at the Assembly. Grewe expects the satellites to lead the attacks on Germany, Novotný and Gomułka first; should the West answer only in speeches? Kohler: one Western statement will refer to NATO, the three delegations coordinating the NATO delegations and the German Observer; nothing should distract from Khrushchev''s attack on the U.N. The U.S. has decided in principle on an omnibus item and a counter-item on Soviet actions raising tensions, Berlin included, with a draft resolution ready. Kohler: the Federal Republic is not doing all it can against East Germany; a crisis now is better than losing Berlin bit by bit. Grewe: West Berlin''s vulnerability is the deterrent.'
-    n: '[FRUS 1958–60, IX, doc. 219](https://history.state.gov/historicaldocuments/frus1958-60v09/d219) (memorandum of conversation, Washington, Sept. 26; Secret; drafted by Hillenbrand; Central Files 320/9–2660). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-09-21.berlin-and-vienna-3]]. Names: Kohler, Grewe, Hillenbrand, Novotný, Gomułka, Khrushchev.'
-    tags: [name:kohler-foy-d, name:grewe-wilhelm, name:hillenbrand-martin-j, name:novotny-antonin, name:gomu-ka-w-adys-aw, name:khrushchev-nikita-s, a:place:washington, a:place:berlin, a:polity:de, a:polity:ddr, a:place:west-berlin]
+    c: 'Washington. Kohler and Ambassador Grewe, with Hillenbrand, on Germany and Berlin at the Assembly. The attacks expected at the Assembly, and pressure on East Germany, below.'
+    n: '[FRUS 1958–60, IX, doc. 219](https://history.state.gov/historicaldocuments/frus1958-60v09/d219) (memorandum of conversation, Washington, Sept. 26; Secret; drafted by Hillenbrand; Central Files 320/9–2660). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-09-21.berlin-and-vienna-3]]. Names: Kohler, Grewe, Hillenbrand.'
+    tags: [name:kohler-foy-d, name:grewe-wilhelm, name:hillenbrand-martin-j, a:place:washington, a:place:berlin, a:polity:de, a:polity:ddr, a:place:west-berlin]
+  - id: cal.1960-09-26.berlin-and-vienna-11
+    when: Sept. 26
+    date: '1960-09-26'
+    place: washington
+    thread: berlin-and-vienna
+    part_of: cal.1960-09-26.berlin-and-vienna-4
+    c: 'Grewe expects the satellites to lead the attacks on Germany, Novotný and Gomułka first; should the West answer only in speeches? Kohler: one Western statement will refer to NATO, the three delegations coordinating the NATO delegations and the German Observer; nothing should distract from Khrushchev''s attack on the U.N. The U.S. has decided in principle on an omnibus item and a counter-item on Soviet actions raising tensions, Berlin included, with a draft resolution ready.'
+    n: '[FRUS 1958–60, IX, doc. 219](https://history.state.gov/historicaldocuments/frus1958-60v09/d219) (memorandum of conversation, Washington, Sept. 26; Secret; drafted by Hillenbrand; Central Files 320/9–2660). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-09-26.berlin-and-vienna-4]]. Names: Kohler, Grewe, Novotný, Gomułka, Khrushchev.'
+    tags: [name:kohler-foy-d, name:grewe-wilhelm, name:novotny-antonin, name:gomu-ka-w-adys-aw, name:khrushchev-nikita-s]
+  - id: cal.1960-09-26.berlin-and-vienna-12
+    when: Sept. 26
+    date: '1960-09-26'
+    place: washington
+    thread: berlin-and-vienna
+    part_of: cal.1960-09-26.berlin-and-vienna-4
+    c: 'Kohler: the Federal Republic is not doing all it can against East Germany; a crisis now is better than losing Berlin bit by bit. Grewe: West Berlin''s vulnerability is the deterrent.'
+    n: '[FRUS 1958–60, IX, doc. 219](https://history.state.gov/historicaldocuments/frus1958-60v09/d219) (memorandum of conversation, Washington, Sept. 26; Secret; drafted by Hillenbrand; Central Files 320/9–2660). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-09-26.berlin-and-vienna-4]]. Names: Kohler, Grewe.'
+    tags: [name:kohler-foy-d, name:grewe-wilhelm]
   - id: cal.1960-09-26.berlin-and-vienna-5
     when: Sept. 26
     date: '1960-09-26'

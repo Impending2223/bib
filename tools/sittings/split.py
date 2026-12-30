@@ -12,7 +12,8 @@ STYLE
    1, 2, 3. `cut: {'4': ['words that open a new unit', ...]}` divides a unit; the pieces are '4.1', '4.2'.
 3. `line`: the sitting's new line, unit names and new sentences (a string that is no unit name) in order. `parts`:
    each {u: [units or words]}; a string that is no unit name is a new word or sentence of the part. Every unit of the
-   old line stands in the sitting's line or in one part, once (the script refuses otherwise).
+   old line stands in the sitting's line or in one part, once (the script refuses otherwise). `sub: [[old, new]]`,
+   for the sitting or a part, changes the few words a divided sentence needs to stand alone.
 4. Cuts. A line that had cuts keeps them: each unit keeps its number, a divided unit's pieces take new numbers
    (`cut_from` records the old), a new sentence takes a new number. Map rows and variants follow their units; the map's
    hash is renewed. A row for a date or a time stays with the sitting; a row for the place goes to both.
@@ -205,6 +206,15 @@ def names_in(text, tokens):
             if has(t) or any(len(w) >= 2 and count[w] == 1 and w[:1].isupper() and has(w)
                              for w in (t.split()[0], t.split()[-1]))]
 
+def subbed(c, pairs):
+    """The line with a word changed where a divided sentence needs it to stand alone (STYLE 3)."""
+    for old, new in pairs or []:
+        if c.count(old) != 1:
+            raise ValueError(f"sub {old!r}: {c.count(old)} places")
+        c = c.replace(old, new)
+    return c
+
+
 def sound(stored):
     """The plain line, its cuts checked (cuts.py, STYLE 2)."""
     from bib import cuts
@@ -269,11 +279,16 @@ def plan(e, spec, tokens_of):
     def numbers(items):
         return {nums[x] for x in items} if had else set()
 
-    newc = join(line, texts, nums, after)
+    for items in [line] + plines:           # a piece ending in a colon has no cut: its rows go with what follows it
+        for x, y in zip(items, items[1:]):
+            if had and texts[x].endswith(":"):
+                for k, v in renamed.items():
+                    renamed[k] = [nums[y] if n_ == nums[x] else n_ for n_ in v]
+    newc = subbed(join(line, texts, nums, after), spec.get("sub"))
     plain = sound(newc)
     parts_out, moved_items, moved_sentences = [], set(), []
     for p, items in zip(spec["parts"], plines):
-        pc = join(items, texts, nums, after)
+        pc = subbed(join(items, texts, nums, after), p.get("sub"))
         pplain = sound(pc)
         ks = numbers(items)
         if "s" in p:
