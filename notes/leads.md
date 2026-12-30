@@ -7695,3 +7695,16 @@ Open questions:
 - cal.1962-02-12.vietnam-2: the circular on civic action is dated Feb. 12 in a footnote and Feb. 13 by Cottrell.
 - cal.1962-02-15.latin-america-mexico: the instruction is dated Feb. 15, before the talk of Feb. 16 whose proposal it answers.
 - cal.1962-02-19.robert-kennedy: XXIII, 428 n.1 and 20 n.1 give different spans for the tour.
+
+## Cankao xiaoxi, Mar. 27 and 29, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-27-sonnet.md)
+
+### Sources not reached
+
+- cal.1960-03-22.defense-3: Acheson's speech at Knox College, Galesburg, about Mar. 22, only UPI's brief report in hand (the college's papers or the Yale papers).
+- The originals of the reprinted articles (People's Age, the Christian Science Monitor's Sabavala, the Scotsman's Bradworth, the Tribune internationale, INRA no. 2, the Canadian Tribune, the Journal of Commerce, Prensa Libre, Sing Pao, Freies Wort, Guillain's article) are not held.
+
+### Events and figures not settled
+
+- Persons known only in Chinese: Burma's Foreign Minister 吴千吞昂 (perhaps U Chan Tun Aung, not checked), L'Humanité's 古达德, the former Iraqi deputy chief of staff 塔吉斯塔尼.
+- cal.1960-03-23.cambodia: the islands Sihanouk names are given in translation only (the Cambodian or French press of Mar. 23-24).
+- cal.1960-03.taiwan: the Paris monthly 晨报 that carried Guillain's article is not identified by its French title.
