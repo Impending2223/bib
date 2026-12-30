@@ -7525,3 +7525,21 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-01-11.vietnam: items 1-2 and the remainder of R. Johnson's study are not printed (S/P Files, Lot 69 D 121, R. Johnson Chron; FRUS 1961-63, II, doc. 12).
 - cal.1962-01-11.cuba, cal.1962-01-11.cuba-3: the print omits the other subjects of the Special Group meeting and of McCone's talk with Robert Kennedy (FRUS 1961-63, X, docs. 286-287).
 - cal.1962-01-06.european-community-2: the Schaetzel-Lee talks on EFTA's neutrals (CW 4872) not found (FRUS 1961-63, XIII, doc. 27).
+
+## DDF 1962, II, nos. 145-216 in part (ddf-1962-2-r14, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r14-sonnet.md)
+
+- cal.1962-11-22.saudi-arabia: the Jeddah telegrams 19-26 and 34-39 (Soulié, Nov. 15 and 18, 1962) are known only by the editors' summary (432 n.2-3).
+- cal.1962-11-15.european-community-12: Boegner's telegrams 1195-99 of Nov. 15 on the German and Dutch tactics over the association convention (473 n.2), not printed.
+- cal.1962-11-22.saudi-arabia-2: who "le défunt roi Séoud" is (no. 159).
+- cal.1962-12-19.european-community-2: who Saller was (no. 204; perhaps Raphaël Saller, not checked).
+
+## DDF 1962, II, nos. 2-49 in part (ddf-1962-2-r11, merged Dec. 30, 2026; notes/book-checks/ddf-1962-2-r11-sonnet.md)
+
+- cal.1962-07-20.romania: the Quai d'Orsay file on Franco-Romanian trade and the Galați rolling mill (the Bucharest telegrams and dispatch 743-AP-SR cited at 92 n.4), not printed.
+- cal.1962-07-01.burundi: Frédéric Max's note on the Mwami is dated only Nov. 21, the year not given (55 n.2).
+
+## FRUS documents of Jan. 13-15, 1962 (frus-1962-01-5; notes/book-checks/frus-1962-01-5-sonnet.md)
+
+- cal.1962-01-16.testing-2, cal.1962-01-05.testing: the Bethe report and Macmillan's letter of Jan. 5 are in the volume's Supplement; not read (FRUS 1961-63, VII, doc. 121 and doc. 119 n.1).
+- cal.1962-01-13.vietnam-2: the text of JCSM-33-62 in United States-Vietnam Relations, Book 12, 448-454 (FRUS 1961-63, II, doc. 21).
+- cal.1962-01-12.latin-america-brazil, cal.1962-01-13.latin-america-brazil: what Dantas said on Jan. 12; Valle's and Campos's full names (FRUS 1961-63, XII, doc. 134).

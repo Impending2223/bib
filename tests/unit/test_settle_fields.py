@@ -62,3 +62,21 @@ def test_both_sides_numbered_the_old_line_is_left():
     a = ([[4, "1"], [9, "2"]], {"c": "a", "rows": []})
     b = ([[4, "1"], [9, "2"], [16, "3"]], {"c": "b", "rows": []})
     assert S.join_cuts(LINE, None, a, b) is None
+
+
+def test_the_numbers_that_stand_keep_their_own_cut_from(monkeypatch, capsys):
+    """A number one side cut in two and the other kept (cuts.py, STYLE 4): `cut_from` is that of the side that stands."""
+    import types
+    from bib import merge, store
+    ours = {"cuts": [[4, "3"], [9, "4"]], "cut_from": {"3": "1", "4": "1"}, "src": {"c": "a", "rows": ["w.f 2: 3"]}}
+    theirs = {"cuts": [[9, "1"], [16, "2"]], "cut_from": None, "src": {"c": "b", "rows": ["w.g 5: 2"]}}
+    for a, b in ((ours, theirs), (theirs, ours)):
+        e = {"id": "cal.1961-01-01.x", "date": "1961-01-01", "c": LINE, "cuts": a["cuts"], "src": a["src"], "conflict":
+             [{"field": f, "ours": a[f], "theirs": b[f], "base": None} for f in ("cuts", "cut_from", "src")]}
+        sec = types.SimpleNamespace(entries=[e], file="x", lst=types.SimpleNamespace(key="cal"))
+        lst = types.SimpleNamespace(entries=lambda: [(sec, x) for x in sec.entries])
+        monkeypatch.setattr(store, "Series", lambda *_: types.SimpleNamespace(lists={"cal": lst}, save_section=lambda s: None))
+        S.main(False)
+        got = sec.entries[0]
+        assert "conflict" not in got and [n for _, n in got["cuts"]] == ["3", "4", "5"]
+        assert got["cut_from"] == {"3": "1", "4": "1"} and set(got["src"]["rows"]) == {"w.f 2: 3", "w.g 5: 5"}

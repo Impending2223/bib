@@ -150,11 +150,16 @@ def main(dry):
                 continue
             eid, new, keep, joined = e["id"], dict(e), [], False
             by = {c.get("field"): c for c in e["conflict"]}
-            if "cuts" in by and "src" in by and not {"c", "cut_from"} & set(by):
+            if "cuts" in by and "src" in by and "c" not in by:
                 j = join_cuts(e["c"], by["src"].get("base"), *((by["cuts"][k], by["src"][k]) for k in ("ours", "theirs")))
                 if j:
-                    e["conflict"] = [c for c in e["conflict"] if c.get("field") not in ("cuts", "src")]
+                    e["conflict"] = [c for c in e["conflict"] if c.get("field") not in ("cuts", "src", "cut_from")]
                     new.update(cuts=j[0], src=j[1])
+                    if "cut_from" in by:                     # that of the side whose numbers stand (cuts.py, STYLE 4)
+                        k = next(k for k in ("ours", "theirs") if j[0][:len(by["cuts"][k])] == [list(x) for x in by["cuts"][k]])
+                        new.pop("cut_from", None)
+                        if by["cut_from"].get(k):
+                            new["cut_from"] = by["cut_from"][k]
                     new["conflict"] = e["conflict"]
                     print(f"settled: {eid}, its numbered parts")
                     joined = True
