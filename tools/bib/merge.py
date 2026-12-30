@@ -24,6 +24,7 @@ import difflib
 import os
 import re
 import subprocess
+import sys
 
 from . import nouns, store
 from . import perhaps as _perhaps
@@ -853,8 +854,29 @@ def resolve(series, eid, take, field=None):
 
 # ---------------------------------------------------------------- git merge driver
 
+def _merge_witnesses(base_path, ours_path, theirs_path):
+    """A witness file, row by row (witmerge.py): 1 where a row is left between conflict marks."""
+    from . import witmerge
+    texts = []
+    for p in (base_path, ours_path, theirs_path):
+        with open(p, encoding="utf-8") as f:
+            texts.append(f.read())
+    try:
+        text, left = witmerge.merge(*texts)
+    except witmerge.Unreadable as x:
+        print(f"witnesses: {x}: merged by lines, read the result", file=sys.stderr)
+        subprocess.run(["git", "merge-file", "-L", "ours", "-L", "base", "-L", "theirs", ours_path, base_path, theirs_path])
+        return 1
+    with open(ours_path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return 1 if left else 0
+
+
 def git_merge_driver(base_path, ours_path, theirs_path, name=""):
     """Called by git as: bib git-merge %O %A %B %P. Writes the result to %A."""
+    if name.startswith("sources/witnesses/"):
+        return _merge_witnesses(base_path, ours_path, theirs_path)
+
     def load(p):
         try:
             return store.load_yaml(p) or {}
