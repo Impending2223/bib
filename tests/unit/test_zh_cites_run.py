@@ -177,3 +177,37 @@ def test_peking_review_list(tmp_path):
     (row,) = p.rows(str(tmp_path))
     assert row[:5] == ("cal.x", "Long Live It", "[[w.peking-review]], no. 36 (Sept. 3, 1965), 9–30", "2", "Peking Review")
     assert row[5] == "[[w.renmin-ribao]], Sept. 3, 1965"
+
+
+MARKS = [  # a text, the same with the marks after italics gone (zh_cites.py, STYLE 12), how many are left for a reader
+    ("sees *Tall Pines* 《高松图》, and *Hongqi* (《红旗》) too.", "sees *Tall Pines* 高松图, and *Hongqi* (红旗) too.", 0),
+    ("Liu Bing 劉冰, *Fengyu suiyue: 1964–1976 de Qinghua* 《風雨歲月——1964-1976年的清華》 (2008), 3.",
+     "Liu Bing 劉冰, *Fengyu suiyue: 1964–1976 de Qinghua* 風雨歲月——1964-1976年的清華 (2008), 3.", 0),
+    ("the *ci* 《满江红》 is read.", None, 1),                       # a kind of poem, not the title
+    ("*Hai Rui* 《海瑞罢官》 at Peking.", None, 1),                   # pinyin, and not the characters'
+    ("*Selected Works* 《毛泽东选集》第四卷.", None, 1),
+    ("*On the Preface* 《〈共产党人〉发刊词》.", None, 1),
+    ("reads *Hongqi* and then 《红旗》; 'A title' 《红旗》.", None, 0),     # not after italics: another rule's
+]
+
+
+@pytest.mark.parametrize("was, now, left", MARKS)
+def test_the_marks_after_italics(was, now, left):
+    new, n, rows = z.unmark(was)
+    assert new == (now or was) and len(rows) == left and bool(n) == bool(now)
+    assert z.unmark(new)[0] == new
+
+
+def test_the_run_of_italics(tmp_path):
+    (tmp_path / "lists/cal").mkdir(parents=True)
+    (tmp_path / "notes/cjk").mkdir(parents=True)
+    line = "Mao sees *Tall Pines* 《高松图》."
+    (tmp_path / "lists/cal/x.yaml").write_text(
+        f"entries:\n  - id: cal.x\n    c: '{line}'\n    n: '*Hongqi* 《红旗》, 1961. \"Other\" 《别的》.'\n    src:\n"
+        f"      c: {claims.chash(line)}\n      rows:\n        - 'w.a 1: all'\n", encoding="utf-8")
+    before = snapshot(tmp_path)
+    assert z.run_italics(str(tmp_path), False)[:3] == (2, 2, 1) and snapshot(tmp_path) == before
+    z.run_italics(str(tmp_path), True)
+    (e,) = yaml.safe_load((tmp_path / "lists/cal/x.yaml").read_text(encoding="utf-8"))["entries"]
+    assert e["c"] == "Mao sees *Tall Pines* 高松图." and str(e["src"]["c"]) == claims.chash(e["c"])
+    assert e["n"] == '*Hongqi* 红旗, 1961. "Other" 《别的》.'

@@ -6,6 +6,7 @@ the pinyin is made from the characters by script.
 
     python3 tools/works/zh_cites.py                 a dry run: the counts, and each change (--quiet: the counts)
     python3 tools/works/zh_cites.py --write         the files rewritten in place, and the list for a reader written
+    python3 tools/works/zh_cites.py --italics       STYLE 12 alone, a dry run (with --write, written; --quiet)
     --root DIR                                      another checkout, or a copy
 
 Needs pypinyin (requirements-dev.txt) and jieba 0.42.1 (word division; `pip install jieba==0.42.1`, or an unpacked
@@ -74,6 +75,14 @@ STYLE
    (place_of); else the entry is listed. The dateline goes to the dating record (DATING), unless a dating record has
    the entry's dateline's day already. What the parser does not read whole goes, unchanged, to
    notes/cjk/xinhua-credits-unsure.tsv (`--unsure` writes that list alone).
+12. `--italics` (a run of its own: nothing else is changed): the 《》 or 〈〉 round a title's characters after the title in
+   italics, '*Gaosong tu* 《高松图》', '*Tall Pines* (《高松图》)', goes: '*Gaosong tu* 高松图' (L7 [775c]: "No brackets or
+   guillemets enclose a title"), in the calendar's notes, glosses and lines. Only the two marks go. Not where any of
+   these is so (_italic_why); then it is a row of notes/cjk/italic-titles-for-reader.tsv, which `--write` writes
+   afresh: the words in italics are pinyin and not the characters' own, or open in lower case ("the *ci* 《满江红》":
+   a kind of poem, not the title); the characters open or close with a title's mark of their own, have no Chinese
+   character, or run on after the closing mark ("《红旗》杂志"); in a line, the line or its citation would print
+   otherwise than now (cjk.walk); the claim map would break.
 """
 import argparse
 import collections
@@ -89,7 +98,7 @@ REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "tools"))
 sys.path.insert(0, HERE)
 
-from bib import claims, cuts, zhcite  # noqa: E402
+from bib import cjk, claims, cuts, zhcite  # noqa: E402
 from newspaper_cites import emit, values  # noqa: E402
 from zh_pinyin import COMPOUND, HAN, SURNAMES, person, pinyin  # noqa: E402
 
@@ -810,6 +819,123 @@ def run(root, write, show=None):
     return res
 
 
+# --- 《》 after italics (STYLE 12) -------------------------------------------------------------------------------------
+
+ITALIC = os.path.join("notes", "cjk", "italic-titles-for-reader.tsv")
+ITALIC_HEAD = ("entry", "field", "why the script leaves it", "the words")
+EMPH = re.compile(r"\*(?P<lab>[^*\n]+)\*")
+ITALIC_AT = re.compile(r" (?P<paren>\()?(?=[《〈])")
+
+
+def _italic_why(lab, zh, after, paren):
+    """Why the marks round zh, after the words lab in italics, are left, or None (STYLE 12)."""
+    if not HAN.search(zh):
+        return "no Chinese characters in the marks"
+    if zh[0] in "《〈" or zh[-1] in "》〉":
+        return "a title that opens or closes with a title's marks"
+    if paren and after[:1] != ")":
+        return "more than the title in the parenthesis"
+    if re.match(r" ?[" + CJK_CH + r"《〈“「『\d]", after):
+        return "characters run on after the title"
+    if lab.lstrip("\"'“‘")[:1].islower():
+        return "the words in italics open in lower case: perhaps not the title"
+    if zhcite.is_pinyin(lab, 1) and not _like(lab, pinyin(zh)):
+        return "the words in italics are not the characters' pinyin"
+    return None
+
+
+def unmark(v):
+    """(the text with the marks round a title after its italics gone, how many, [(why, the words)] left) (STYLE 12)."""
+    out, k, n, left = [], 0, 0, []
+    for m in EMPH.finditer(v):                       # the emphases in their order, so that no closing * opens one
+        a = ITALIC_AT.match(v, m.end())
+        if not a:
+            continue
+        b0 = a.end()
+        b1 = _close(v, b0)
+        if b1 < 0:
+            continue
+        zh = v[b0 + 1:b1]
+        why = _italic_why(m.group("lab"), zh, v[b1 + 1:], a.group("paren"))
+        if why:
+            left.append((why, v[m.start():b1 + 12]))
+            continue
+        out += [v[k:b0], zh]
+        k, n = b1 + 1, n + 1
+    return "".join(out) + v[k:], n, left
+
+
+def _shown(c):
+    w = cjk.walk(cuts.strip(c)[0])
+    return w.line, w.cites, w.terms
+
+
+def run_italics(root, write, show=None):
+    """STYLE 12 over the calendar: (the titles freed, values, files, rows for a reader)."""
+    n = nv = nf = 0
+    rows = []
+    for path in sorted(glob.glob(os.path.join(root, "lists", "cal", "*.yaml"))):
+        text = open(path, encoding="utf-8").read()
+        if "《" not in text and "〈" not in text:
+            continue
+        f, eid = File(path), None
+        todo = [(i, pre, raw, e, fld) for i, pre, raw, e, fld in values(f.lines)]
+        for i, ln in enumerate(f.lines):
+            m = re.match(r"^  - id: (\S+)", ln)
+            eid = m.group(1) if m else eid
+            if ln.startswith("    c: "):
+                todo.append((i, "    c: ", ln[len("    c: "):], eid, "c"))
+        for i, pre, raw, eid, fld in sorted(todo):
+            if "《" not in raw and "〈" not in raw:
+                continue
+            v = yaml.safe_load(raw)
+            if not isinstance(v, str):
+                continue
+            new, k, left = unmark(v)
+            rows += [(eid, fld, *x) for x in left]
+            if new == v:
+                continue
+            e, why = f.ents[eid], None
+            if fld == "c":
+                old_c, new_c = cuts.strip(v)[0], cuts.strip(new)[0]
+                if _shown(v) != _shown(new):
+                    why = "the page would print the line otherwise"
+                elif len(claims.units(old_c)) != len(claims.units(new_c)):
+                    why = "the claim map would break"
+            if e.get("src") and fld in ("c", "n"):
+                was, now = (dict(e, **{fld: cuts.strip(x)[0] if fld == "c" else x}) for x in (v, new))
+                if not _resolves(was) <= _resolves(now):
+                    why = "the claim map would break"
+            if why:
+                rows.append((eid, fld, why, v[:300]))
+                continue
+            f.set(i, pre, raw, new)
+            if fld == "c":
+                rehash(f, eid, old_c, new_c)
+                e["c"] = new
+            elif fld == "n":
+                e["n"] = new
+            n, nv = n + k, nv + 1
+            if show:
+                show(eid, fld, v, new, ["marks after italics"])
+        if f.changed:
+            nf += 1
+            if write:
+                f.write()
+    if write:
+        with open(os.path.join(root, ITALIC), "w", encoding="utf-8") as fh:
+            fh.write("\n".join("\t".join(re.sub(r"\s+", " ", x) for x in r) for r in [ITALIC_HEAD, *rows]) + "\n")
+    return n, nv, nf, rows
+
+
+def rehash(f, eid, old_c, new_c):
+    """The claim map was made against the line: its hash goes with it (claims, STYLE 4)."""
+    a, b = f.span(eid)
+    for j in range(a, b):
+        if f.lines[j] == "    src:" and f.lines[j + 1].strip().strip("'").endswith(claims.chash(old_c)):
+            f.lines[j + 1] = f.lines[j + 1].replace(claims.chash(old_c), claims.chash(new_c))
+
+
 UNSURE_HEAD = ("entry", "what is unsure", "the credit, in its place", "the line's opening")
 
 
@@ -838,10 +964,7 @@ def the_lines(f, res, show):
             res["rows"].append((eid, "c", "the claim map would break: rewrite by hand", v[:300]))
             continue
         f.set(i, "    c: ", raw, new)
-        a, b = f.span(eid)
-        for j in range(a, b):                  # the map was made against this line: its hash goes with it (claims, STYLE 4)
-            if f.lines[j] == "    src:" and f.lines[j + 1].strip().strip("'").endswith(claims.chash(old_c)):
-                f.lines[j + 1] = f.lines[j + 1].replace(claims.chash(old_c), claims.chash(new_c))
+        rehash(f, eid, old_c, new_c)
         res["made"] |= {(zh, py) for zh, py in MADE_NOW if f'"{py}" {zh}' in new}
         res["kinds"]["title in a line"] += n
         res["values"] += 1
@@ -856,7 +979,15 @@ def main():
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--unsure", action="store_true", help="write the list of unsure credits alone (STYLE 11)")
     ap.add_argument("--corporate", action="store_true", help="write the cards' corporate authors list alone (STYLE 7)")
+    ap.add_argument("--italics", action="store_true", help="the marks round a title after its italics, alone (STYLE 12)")
     a = ap.parse_args()
+    if a.italics:
+        n, nv, nf, rows = run_italics(a.root, a.write, None if a.quiet else lambda eid, fld, was, now, kinds: print(
+            f"{eid} [{fld}]\n  - {was}\n  + {now}"))
+        print(f"{n} titles after italics lose their marks, in {nv} values of {nf} files" + ("" if a.write else " (dry run)"))
+        for w, k in collections.Counter(r[2] for r in rows).most_common():
+            print(f"  {k:5d} left: {w}")
+        return
     if a.corporate:
         from bib import store
         rows = sorted(set(zhcite.card_problems(store.Series())), key=lambda r: (r[1], r[0]))
