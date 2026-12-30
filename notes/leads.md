@@ -7595,3 +7595,19 @@ Open questions:
 - Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
 - Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
 - Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
+
+## FRUS documents of Feb. 1-3, 1962 (frus-1962-02-1; notes/book-checks/frus-1962-02-1-sonnet.md)
+
+### Sources not reached
+
+- Embassy telegram 756 (II, doc. 44 n.2; see I, doc. 305 n.4), an earlier monthly report on the joint memorandum; not read.
+- Nolting's letter to Diệm of Feb. 2 (II, doc. 45 n.2; not found) and his message and letter of Jan. 17 (II, doc. 40 n.3; II, doc. 25), for their text.
+- The Joint Chiefs' memorandum and Seaborg's memorandum of Feb. 16 (VII, doc. 128 n.1; Kennedy Library, 497th NSC Meeting).
+- Kohler's letter to Gavin (XIII, doc. 238), not declassified.
+- Salinger, *With Kennedy*, 181, 208-209 (V, doc. 151 n.1); Macmillan, *At the End of the Day*, 148-151 (XIV, doc. 280 n.3); *Documents on Disarmament, 1962*, I, 15-24.
+
+### Open questions
+
+- XXIII, doc. 426: which Johnson reported on Thailand ("Check:" on the entry).
+- VII-IX mf, doc. 79: the "Dr. Gerald W. Sol" and "General Austin W. Bathe" of the list of those present.
+- II, doc. 44: the oppositionist "Dr. Den" ("Check:" on the entry).
