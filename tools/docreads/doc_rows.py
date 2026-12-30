@@ -60,7 +60,7 @@ HELD = {"president": [("1960-01-01", "eisenhower-dwight-d"), ("1961-01-20", "ken
         "secretary of defense": [("1960-01-01", "gates-thomas-s"), ("1961-01-21", "mcnamara-robert-s"), ("1968-03-01", "clifford-clark-m"),
                                  ("1969-01-22", "laird-melvin-r")]}
 # Whom a phrase of these volumes always means: (the office's words, the surname) -> the key. The office alone would leave two.
-FAMOUS = [(r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kennedy", "kennedy-john-f"), (r"External Affairs", "Green", "green-howard-c"), (r"^Colonel", "Legere", "legere-lawrence-j"), (r"^President", "Eisenhower|Elsenhower", "eisenhower-dwight-d"),
+FAMOUS = [(r"Deputy Secretary of Defense", "Douglas", "douglas-james-h-jr"), (r"^President", "Johnson", "johnson-lyndon-b"), (r"^President", "Kennedy", "kennedy-john-f"), (r"External Affairs", "Green", "green-howard-c"), (r"^Colonel", "Legere", "legere-lawrence-j"), (r"^President", "Eisenhower|Elsenhower", "eisenhower-dwight-d"),
           (r"^Vice President", "Johnson", "johnson-lyndon-b"), (r"^Vice President", "Humphrey", "humphrey-hubert-h"), (r"^Vice President", "Nixon", "nixon-richard-m"),
           (r"^(?:Acting |Under |)Secretary of State", "Rusk", "rusk-dean"), (r"^Secretary of Defense", "McNamara", "mcnamara-robert-s"),
           (r"Under Secretary|Acting Secretary", "Ball", "ball-george-w"), (r"^Secretary of State", "Herter", "herter-christian-a"),
@@ -457,7 +457,7 @@ def _who(ppl, n, key, office_="", sender=False):
 
 BOTH = re.compile(r"(?:Couve de Murville|(?:Fornier )?Seydoux de Clausonne|Trützschler von Falkenstein|Herwarth von Bittenfeld|Krafft von Dellmensingen|Girard de Charbonnières?|Courson de la Villeneuve|"
                   r"Leusse de Syon|Lefebvre de Laboulaye|Vyau de Lagarde|Jacquin de Margerie|Sanz de Santamaría|Guillier de Chalvron|Garnier des Garets|Marcotte de Sainte[ -]Marie|Merry [Dd]el Val|"
-                  r"Aguirre de Carcer|Daufresne de la Chevalerie|Robert du Gardier)$")           # surnames of two parts
+                  r"Aguirre de Carcer|Daufresne de la Chevalerie|Robert du Gardier|Souvanna Phouma)$")           # surnames of two parts
 
 
 def bare(s):
@@ -814,7 +814,7 @@ def row(ppl, key, heading, date, h):
     elif m:
         by, to = m.groupdict().get("by") or "", m.group("to") or ""
         if to and re.search(r"\bfor " + re.escape(to) + "$", bare) and re.search(r"\([^)]*\)$", to) and "(" not in by and \
-                re.search(r"\b(?:Assistant|Secretary|Director|Adviser|Advisor|Deputy|Counselor|Representative|Chief|Coordinator|Officer|Office|Bureau|Desk)$", by):
+                re.search(r"\b(?:Assistant|Secretary|Director|Adviser|Advisor|Deputy|Counselor|Representative|Chief|Coordinator|Officer|Office|Bureau|Desk|Secretary of (?:State|Defense))$", by):
             by, to = f"{by} for {to}", ""        # "the President's Special Assistant for National Security Affairs (Bundy)": one person
     if not m:
         if re.fullmatch(r"(?:Draft |Action |Intelligence |Current Intelligence |Research |Briefing |Scope )?(?:Memorandum|Paper|Note|Report|Notes)", bare):
@@ -874,6 +874,9 @@ def finish(ppl, r, h, key):
     if r["kind"] in ("Notes", "Record", "Report") and not any(r[c] for c in ("by", "to", "parties", "body", "title")):
         m = re.match(r"(?:[\w–-]+\. )?(?:Notes|Record|Report) of (?:an? )?(Meetings?|Conference)\b", r.get("_h") or "")
         r["kind"] += f" of {m.group(1).lower()}" if m else ""
+    if r["kind"].startswith("Memorandum for the ") and " by " not in (r.get("_h") or "") and r["by"] and 'class="sg"' in h:      # the name it is signed with, over the index's
+        k = signed(ppl, h, key)
+        r["by"] = k if k and not k.endswith("|") else r["by"]
     if r["sure"].split()[:1] == ["by"] and not r["by"]:
         r["by"] = signed(ppl, h, key)
         if r["by"]:
@@ -882,6 +885,9 @@ def finish(ppl, r, h, key):
         i = h.find("</h3>")
         m = re.match(r"(?:.{0,70}?\b19\d\d ?(?:[—–,.]? ?\d{1,2}(?::\d\d)? ?[ap]\.m\.)?[.,]? )?(?:Airgram )?(?:No\. )?((?:CA|CG|A|G) ?[–-] ?\d+)\b", text(h[i + 5:i + 1500]))
         r["no"] = re.sub(r" ?[–-] ?", "-", m[1]) if m else ""
+    if r["kind"] == "Despatch" and not r["no"]:                      # "No. 497", above or below the dateline
+        m = re.match(r"(?:.{0,60}?\b19\d\d\.? )?No\. (\d+)\b", text(h[h.find("</h3>") + 5:][:1500]))
+        r["no"] = f"no. {m[1]}" if m else ""
     dl = re.search(r'<p class="dl[^"]*">(.*?)</p>', h, re.S)
     d = text(dl.group(1)) if dl else ""
     if re.search(r"\bundated\b", d, re.I):
@@ -1047,6 +1053,7 @@ def german(ppl, words, key):
     w = re.sub(r"^(?:der|dem|den|die|das|des) ", "", w)
     w = re.sub(r"^Staats-Sekretär", "Staatssekretär", w)
     w = re.sub(r"[ií]i(?=[a-zß])", "ü", w)                                         # "Schiitter": the text layer's ü
+    w = w.replace("ζ", "z")
     w = re.sub(r"\bz\. ?[bB]\. ?V\. ", "", w)                                    # "Botschafter z.b. V. Lahr"
     w = re.sub(r"^.*(?:ministerium|Botschaft|Auswärtigen Amt|Kabinett|Außenamt|Präsidenten|VAR|USA|UdSSR|NATO|EWG|Republik|Regierung|Liga|Union|Nationen|Kommission|Gemeinschaften?|Parlaments?|Partei|Staaten|Rates?), (?=(?:von )?[A-Z][a-zäöüß]\w+$)", "", w)        # "Abteilungsleiter im ... Außenministerium, Kohler"
     w = re.sub(r"(?<=\w) in [A-ZÄÖÜ][\w-]+$", "", w) if not DE_BODY.search(w) else w
@@ -1077,6 +1084,8 @@ def german(ppl, words, key):
     while len(rest) > 1 and DE_TITLE.search(rest[0]):              # "Staats-Präsident de Gaulle", "Botschafters z.b.V. Böker"
         rest = rest[1:]
     n = " ".join(rest)
+    if n == "Schroeder":                     # the ambassador in Dar es Salaam: the minister is "Schröder" here
+        return "Schroeder|Schroeder|", post, True
     if n in DE_SPELT:
         return ppl.show(DE_SPELT[n], n), post, True
     given, sur = _split(n)
@@ -1175,6 +1184,9 @@ def _plain(s):
 FR_PLAIN = sorted(((_plain(a), b) for a, b in FR_OFFICE.items()), key=lambda x: -len(x[0]))
 
 
+OTHERS = {"costii.hes": "Costilhes|Costilhes|", "costiihes": "Costilhes|Costilhes|", "bénard": "Bénard|Bénard|", "gorse": "Georges Gorse|Gorse|georges-gorse"}
+
+
 def french(ppl, words, key):
     w = re.sub(r"(?<=\w)- (?=[A-Z])", "-", re.sub(r"\s+", " ", words.replace("’", "'")).strip(" ,.;"))
     m = re.match(r"^l'(Ambassade|Légation|Consulat [Gg]énéral) de France à ([A-ZÉ][\w' -]+?)$", w)
@@ -1208,6 +1220,10 @@ def french(ppl, words, key):
     if re.match(r"(?:[Dd]e|[Dd]u|[Dd]e [Ll]a) [A-ZÉ]\w+(?:-\w+)?$", n):              # "M. de Guiringaud"
         n = n[0].lower() + n[1:]
         b = re.sub(r"^(?:de la|de|du) ", "", n, flags=re.I)
+        if b == "Gardier":                   # Garnier is another ambassador
+            return ppl.show("roger-robert-du-gardier", "du Gardier"), True
+        if b == "Beausse":                   # nor is he Leusse
+            return "Jean de Beausse|Beausse|" if re.search("Ph.?n.?h?om", w) else "de Beausse|Beausse|", True
         for x in (n, b, f"{n[0].upper()}{n[1:]}"):
             k = ppl.find(x, key) or ppl.near(x, key, "ddf")
             if k:
@@ -1215,6 +1231,11 @@ def french(ppl, words, key):
         return f"{n}|{n}|", False
     if re.search(r"Seydoux de [CG]lausonne", n):
         n = "François Seydoux"
+    n = re.sub(r"(?<=[a-z])\.(?=[A-Z][a-z]+$)", "", n) if not re.search(r"[A-Z]\.", n) else n
+    if n.lower() in OTHERS:                  # a letter from another man's name, and not him
+        return OTHERS[n.lower()], True
+    if n == "Souvanna Phouma":
+        return ppl.show("souvanna-phouma", "Souvanna Phouma"), True
     given, sur = _split(n)
     if sur.lower().startswith("couve"):
         given, sur = "Maurice", "Couve de Murville"
@@ -1242,6 +1263,69 @@ def ddf_heads():
     return out
 
 
+def ddf_no(no, read):
+    """A telegram's own number or numbers, whatever the list's column made of them: "nos 79, 80", "n° 266 à 270", "nos
+    2734-2735; 1118-1119" (one text to two posts), "n° 603 0" (a note's mark misread). None where the figures do not run."""
+    m = re.search(r"\bT\. ?n(?:os?|°s?|\.)? ?([\d.][\d.,;à –-]*)", read)
+    w = (m[1] if m else re.sub(r"^\D+", "", no)).strip(" .,;–-à")
+    w = re.sub(r"(?<=\d) [0O]$", "", re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", w))
+    out = []
+    for part in re.split(r" ?; ?", w):
+        n = [int(x) for x in re.findall(r"\d+", part)]
+        if not n or re.search(r"\d \d", part):
+            return ""
+        if len(n) == 1:
+            out.append(str(n[0]))
+        elif len(n) == 2 and n[0] < n[1] <= n[0] + 60:
+            out.append(f"{n[0]}–{n[1]}")
+        elif len(n) == 2 and re.search(r"[àa–-]", part) and n[1] < 100 and n[0] // 100 * 100 + n[1] > n[0]:      # "3460-64"
+            out.append(f"{n[0]}–{n[0] // 100 * 100 + n[1]}")
+        elif len(n) > 2 and all(b == a + 1 for a, b in zip(n, n[1:])):
+            out.append(f"{n[0]}–{n[-1]}")
+        else:
+            return ""
+    if len(out) > 3:                                                  # a circular in all but name: no one number is its own
+        return ""
+    if len(out) == 1:
+        return ("nos. " if "–" in out[0] else "no. ") + out[0]
+    return "nos. " + (" and ".join(out) if len(out) == 2 else ", ".join(out[:-1]) + ", and " + out[-1])
+
+
+FR_TALK = re.compile(r"^(?:\d+ )?(?:Comptes? rendus?:? )?(?:(?:de l'|d'une? |des |de la )?)(?:I )?(Entretiens?|Entrevue|Conversations?)(?: (?:en )?t[êe]te[- ]à[- ]t[êe]te| final| secret)*"
+                  r"(?: du \d+ \w+ 19\d\d)? (?:entre|de|du) (.+?) (?:et|avec) (?:de |du )?(.+)$", re.I)
+ENDS_TALK = re.compile(r",? (?:(?:Le )?(?:samedi|dimanche|lundi|mardi|mercredi|jeudi|vendredi|\d{1,2}(?:er)? ?(?:" + "janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre"
+                       + r")|C\. ?R|CR\b|G\.R|À |à |au [Pp]alais|au [Cc]hâteau|au minist|au sujet|dans |tenue?|\(|\^|®|d\)|[Aa]mbassadeur|Ministre|ministre).*| ?[®^(].*)$|[®^(\d].*$")
+FR_WHO = r"(?:M\. ?|Monsieur |Mme |MM\. ?|A[LIP4]+\. ?|le (?:général|maréchal|président|chancelier|roi|prince|sénateur|baron|vice-président) (?=\S)|Sir ?|l'ambassadeur (?=[A-Z]))"
+
+
+def fr_talk(ppl, read, key):
+    """The two parties of a talk whose heading names two people, or []: a heading that names an office, a side ("Entretiens
+    franco-grecs") or more than two is left to a reader."""
+    h = re.sub(r"\s+", " ", read.replace("’", "'")).strip()
+    m = FR_TALK.match(h[:260])
+    if not m or m[1].lower() == "conversations":
+        return []
+    toks = []
+    for g in m.groups()[1:]:
+        g = ENDS_TALK.sub("", g.split(", ")[0]).strip(" ,.")
+        if re.search(r"\bet\b|^l'ambassadeur d", g, re.I):
+            return []
+        if re.match(r"(?:le )?g[ée]n[ée]ra[lI],? de gaulle$", g, re.I):
+            toks.append(ppl.show("de-gaulle-charles", "de Gaulle"))
+            continue
+        n = re.match(FR_WHO + r"(.+)$", g, re.I)
+        if not n:
+            return []
+        n = n[1]
+        if n.isupper():
+            n = re.sub(r"\b(De|Du|La)\b", lambda x: x[0].lower(), n.title())
+        tok, ok = french(ppl, "M. " + n, key)
+        if not ok or not tok or tok.endswith("|"):
+            return []
+        toks.append(tok)
+    return toks if toks[0] != toks[1] else []
+
+
 def ddf(ppl):
     out, heads = [], ddf_heads()
     for x in csv.DictReader(open(os.path.join(ROOT, "sources", "printed-docs", "ddf.tsv"), encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
@@ -1263,6 +1347,8 @@ def ddf(ppl):
             if re.match(r"^[\w/.-]+$", v) and re.search(r"\d", v) and "nos" not in no:
                 r["no"] = f"no. {v}"
         read = heads.get(r["key"], "")
+        if kind == "Telegram" and no and not r["no"]:
+            r["no"] = ddf_no(no, read)
         if kind == "Telegram" and not no and (m := re.search(r"\bT\. circulaire\b(?: n° ?(\d+))?", read)):
             r["kind"], r["no"] = "Circular telegram", f"no. {m[1]}" if m[1] else ""
         if kind == "Note" and (m := re.search(r"\bN\. .{0,40}?Paris, (?:le )?(\d+)(?:er)? (" + "|".join(MOIS) + r") (19[67]\d)\b", read)):
@@ -1277,7 +1363,9 @@ def ddf(ppl):
                     tok, ok = french(ppl, g if re.match(r"M\.|le général", g) else "", r["key"])
                     if tok:
                         toks.append(tok)
-            if len(toks) == 2 and toks[0] != toks[1]:
+            if len(toks) != 2 or toks[0] == toks[1]:
+                toks = fr_talk(ppl, heads.get(r["key"], ""), r["key"])
+            if toks:
                 r["parties"] = "; ".join(toks)
             else:
                 r["sure"] = "parties"
