@@ -9003,7 +9003,7 @@ entries:
     also: [france, africa-algeria-morocco]
     c: 'Malik, in Rabat''s *L''Opinion*, from Washington, "The Franco-American Struggle for Influence in Africa": it has begun in North and Black Africa and will sharpen, American leaders refusing to see them as France''s sphere alone. A U.S. diplomat with Eisenhower: de Gaulle wanted a firm promise that Americans would limit or drop their aims where France has strategic interest, in exchange for concessions on NATO, economic aims in the Community and new states such as Congo and Cameroon included. A senior State Department official says Eisenhower gave none, Africa being tied to the East-West balance, a vacuum there a danger the Soviets or China would fill; America''s cards matter chiefly because of French and British anti-popular policies.'
     n: '"Fa Mei jiajin zhengduo dui Bei Fei he Xi Fei de kongzhiquan" 法美加紧争夺对北非和西非的控制权 ("France and America Step Up Their Struggle for Control of North and West Africa"), [[w.cankao-xiaoxi]], [Feb. 4, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/04/4/) (*L''Opinion*, Jan. 6). Names: Malik, Eisenhower, de Gaulle. Check: the writer, given as 马利克.'
-    tags: [name:malik, name:eisenhower-dwight-d, name:de-gaulle-charles, a:place:rabat, a:place:washington, a:polity:fr, a:polity:cm, a:polity:prc, i:polity:cg, i:polity:ussr, i:polity:uk, a:polity:cg]
+    tags: [name:malik, name:eisenhower-dwight-d, name:de-gaulle-charles, i:polity:cg, i:polity:ussr, i:polity:uk, a:place:rabat, a:place:washington, a:polity:fr, a:polity:cg, a:polity:cm, a:polity:prc]
   - id: cal.1960-01-06.congress-13
     when: Jan. 6
     date: '1960-01-06'
@@ -27458,7 +27458,7 @@ entries:
         - 'w.lin-yunhui-wutuobang-yundong 529: ?'
         - 'w.lin-yunhui-wutuobang-yundong 547: ?'
         - 'w.lin-yunhui-wutuobang-yundong 571–72 n.116: ?'
-    tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc, a:place:shanghai, a:polity:prc, a:polity:ussr]
+    tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc, a:place:shanghai, a:polity:ussr, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1960-01-17.china-shanghai-1960
     when: Jan. 17
@@ -52685,7 +52685,8 @@ entries:
         - 'w.churchill-cointelpro-papers 342 n.7: 1'
         - 'w.sen-church-final-report-book-ii 180: 2'
         - 'w.sen-church-final-report-book-ii 214 & n.16: 3'
-    tags: [name:edward-heisler, name:ralph-desimone, city:chicago, ok:fields-place, a:place:chicago, a:place:berkeley]
+        - 'via w.sen-church-final-report-book-ii 180 n.78: 2'
+    tags: [name:edward-heisler, name:ralph-desimone, city:chicago, ok:fields-place, a:place:chicago, a:place:berkeley, a:place:angola]
   - id: cal.1960.crime-and-hijacking
     when: '1960'
     date: '1960'
@@ -57591,7 +57592,7 @@ entries:
     c: The FBI Manual has field offices investigate "hate organizations" advocating force to deny constitutional rights, and monitor through "established sources" those that do not qualify. Its "General Racial Matters" reach past race riots to "civil demonstrations" and the proposed or actual activities of officials, committees, legislatures and organizations, the FBI to advise federal and local officials of racial incidents.
     n: '[[w.sen-church-final-report-book-ii]], 50; [[w.sen-church-final-report-book-ii]], 260 n.43. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI Manual (1960), Section 122, 1, 5–6 (cited by [[w.sen-church-final-report-book-ii]], 50 n.143, 147–48). Check: the date of the Manual''s text. Check: the place.'
   - id: cal.1960.intelligence-28
-    when: 1960-74
+    when: 1960–74
     date: '1960'
     place: washington
     thread: intelligence
@@ -57602,7 +57603,7 @@ entries:
       text:
         - 'The Church Committee (1976): the most sweeping domestic intelligence surveillance programs have produced surprisingly few useful returns in view of their extent ([[w.sen-church-final-report-book-ii]], 18).'
   - id: cal.1960.intelligence-29
-    when: 1960-63
+    when: 1960–63
     date: '1960'
     place: washington
     thread: intelligence
@@ -57623,10 +57624,16 @@ entries:
     thread: intelligence
     c: In 1953–73 the CIA opens and photographs nearly a quarter of a million first-class letters in the United States, producing a computer index of nearly one and a half million names.
     n: '[[w.sen-church-final-report-book-ii]], 6. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: James Angleton, testimony, Sept. 17, 1975, 28 (cited by [[w.sen-church-final-report-book-ii]], 6 n.13).'
+    src:
+      c: 9e352ce7
+      rows:
+        - 'w.sen-church-final-report-book-ii 6: all'
+        - 'via w.sen-church-final-report-book-ii 6 n.13: all'
     gloss:
       title: Commentary
       text:
         - 'The Church Committee (1976): the mail opening violates the 1947 act''s ban on internal security functions and the statutes protecting the mails, and beyond officials'' undocumented assumptions no evidence shows that in the fifties and early sixties the President or the Attorney General was told of it ([[w.sen-church-final-report-book-ii]], 58–59).'
+    tags: [a:polity:us]
   - id: cal.1960.intelligence-33
     when: 1960–75
     date: '1960'
@@ -57638,3 +57645,4 @@ entries:
       title: Commentary
       text:
         - 'The Church Committee (1976): the arrangement for cable traffic violates the ban on internal security functions by foreign intelligence agencies and the statutes forbidding the interception of communications ([[w.sen-church-final-report-book-ii]], 58).'
+    tags: [a:polity:us]

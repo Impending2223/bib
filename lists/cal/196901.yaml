@@ -5943,15 +5943,20 @@ entries:
     thread: intelligence
     c: John Ehrlichman, at the White House, later tells the Rockefeller Commission that he learned of a program intercepting mail between the United States and communist countries from reports on the bombings and dissident activities. He cannot recall a White House inquiry or raising it with the President.
     n: '[[w.sen-church-final-report-book-ii]], 160. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: John Ehrlichman, testimony, President''s Commission on CIA Activities, Apr. 17, 1975, 98 (cited by [[w.sen-church-final-report-book-ii]], 160 n.121). Names: Ehrlichman. Check: the year; the report gives none, and Ehrlichman serves in the White House from 1969.'
-    tags: [name:ehrlichman-john-d]
+    tags: [name:ehrlichman-john-d, a:polity:us]
   - id: cal.1969.intelligence-21
     when: '1969'
     date: '1969'
     place: washington
     thread: intelligence
-    c: 'The CIA Inspector General''s office reviews the New York mail opening again, without mention of its legality. Gordon Stewart, the Inspector General, later testifies: "Of course, we knew that this was illegal." He thought it needless to tell Director Helms, since "everybody knew that it was [illegal]."'
+    c: 'The CIA Inspector General''s office reviews the New York mail opening again, without mention of its legality.{1} Gordon Stewart, the Inspector General, later testifies: "Of course, we knew that this was illegal."{2} He thought it needless to tell Director Helms, since "everybody knew that it was [illegal]."{3}'
     n: '[[w.sen-church-final-report-book-ii]], 143, 155. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Blind memorandum, undated, 1969 (cited by [[w.sen-church-final-report-book-ii]], 155 n.95); Gordon Stewart, testimony, Sept. 30, 1975, 28, 32 (cited by [[w.sen-church-final-report-book-ii]], 143 n.20). Names: Stewart, Helms. Check: the place.'
-    tags: [name:gordon-stewart, name:helms-richard]
+    src:
+      c: 6ac9dd4e
+      rows:
+        - 'w.sen-church-final-report-book-ii 143, 155: 1, 2, 3'
+        - 'via w.sen-church-final-report-book-ii 143 n.20: 2'
+    tags: [name:gordon-stewart, name:helms-richard, a:place:new-york-city]
   - id: cal.1969.intelligence-22
     when: '1969'
     date: '1969'
@@ -5986,7 +5991,7 @@ entries:
       title: Commentary
       text:
         - 'The Committee (1976): With vague or non-existent standards, and labels such as "national security" and "foreign intelligence" to shield them, executive branch officials "have been all too willing to unleash these techniques against American citizens with little or no legitimate justification" ([[w.sen-church-final-report-book-ii]], 209).'
-    tags: [name:john-steinbeck, name:edward-albee]
+    tags: [name:john-steinbeck, name:edward-albee, a:place:new-york-city]
   - id: cal.1969.intelligence-24
     when: '1969'
     date: '1969'

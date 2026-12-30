@@ -287,14 +287,18 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: Mitchell approves FBI requests for wiretaps on organizations planning the November March on Washington against the war, the moderate Vietnam Moratorium Committee among them.{1} The first request claims no likely violence, only "concern should violence of any type break out"; the Moratorium Committee's rests on its having endorsed the first group's activities.{2}
+    c: Mitchell approves FBI requests for wiretaps on organizations planning the November March on Washington against the war, the moderate Vietnam Moratorium Committee among them.{1} The first request claims no likely violence, only "concern should violence of any type break out";{3} the Moratorium Committee's rests on its having endorsed the first group's activities.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.sen-church-final-report-book-ii]], 107; [[w.sen-church-final-report-book-ii]], 206. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Mitchell, memoranda, Nov. 5 and 7, 1969 (cited by [[w.sen-church-final-report-book-ii]], 107). Names: Mitchell, Hoover. Check: the place.'
     src:
       c: 2bb52a75
       rows:
         - 'w.sen-church-final-report-book-ii 107: 1'
-        - 'w.sen-church-final-report-book-ii 206: 2'
-    tags: [name:mitchell-john-n, name:hoover-j-edgar]
+        - 'w.sen-church-final-report-book-ii 206: 3, 4'
+        - 'via w.sen-church-final-report-book-ii 206 n.115: 4'
+    tags: [name:mitchell-john-n, name:hoover-j-edgar, a:place:washington]
   - id: cal.1969-11-06.vietnam-hanoi
     when: Nov. 6
     date: '1969-11-06'
@@ -1885,3 +1889,4 @@ entries:
     also: [war-opposition]
     c: CIA stations are asked to report any foreign support, guidance or "inspiration" to protest in the United States.
     n: '[[w.sen-church-final-report-book-ii]], 100. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: CIA headquarters cable to stations, Nov. 1969 (cited by [[w.sen-church-final-report-book-ii]], 100).'
+    tags: [a:polity:us]
