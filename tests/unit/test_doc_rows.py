@@ -53,3 +53,14 @@ def test_talks_of_several_days():
     assert a[:2] == ("1963-01-21", "1963-01-23") and a[3] == "German"
     assert f("Comptes Rendus des entretiens de Gaulle-Kennedy (31 mai-2 juin) I Entretien", "1961")[2][1].startswith("kennedy-john-f")
     assert f("Entretien du général de Gaulle et de M. Kennedy le 2 juin 1961", "1961") is None
+
+
+def test_short_names_keep_their_marks():
+    assert d.surnames("Satō Eisaku|Sato|sato-eisaku").split("|")[1] == "Satō"
+    assert d.surnames("Ngô Đình Diệm|Diem|ngo-dinh-diem").split("|")[1] == "Diệm"
+    assert d.surnames("Chiang Kai-shek|Kai-shek|chiang-kai-shek").split("|")[1] == "Chiang"
+
+
+def test_an_office_run_together():
+    assert d.french(People(), "Direction des Affaires Économiqueset Financières", "")[0].startswith("the Economic and Financial Department|")
+    assert d.french(People(), "M. le Roy, Chargé d'Affaires de France à Rabat", "")[0] == "Le Roy|Le Roy|"

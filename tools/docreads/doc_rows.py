@@ -478,6 +478,20 @@ def bare(s):
 RANK_FIRST = re.compile(r"^(?:Vice Presidential Aide|Major|Colonel|Captain|Commander|Lieutenant|Brigadier|Rear|Vice|General|Admiral|Honorable|Rostow and|Bundy and|Messrs\.|Dr\.|Mr\.|Mrs\.)(?: General| Admiral| Colonel)? (?=[A-Z][\w.]+ [A-Z])")
 
 
+# Short names the headings give otherwise than the name has them.
+SURNAME = {"park-chung-hee": "Park", "gerard-raoul-duval": "Raoul-Duval", "shen-chang-huan": "Shen", "lee-ton-won": "Lee", "rafael-caldera": "Caldera", "chung-il-kwon": "Chung",
+         "nguyen-van-thieu": "Thiệu", "alexander-boker": "Böker", "leon-mba": "M'ba", "maurice-bokanowski": "Bokanowski", "etienne-burin-des-roziers": "Burin des Roziers",
+         "alfred-h-von-klemperer": "Klemperer", "chang-chang-kuk": "Chang",
+           "chiang-kai-shek": "Chiang", "chiang-ching-kuo": "Chiang", "chen-cheng": "Ch’en", "kim-song-un": "Kim", "yen-chia-kan": "Yen", "lee-kuan-yew": "Lee", "norodom-sihanouk": "Sihanouk",
+           "phoumi-nosavan": "Phoumi", "sarit-thanarat": "Sarit", "thanat-khoman": "Thanat", "thanom-kittikachorn": "Thanom", "sarasin-pote": "Pote", "u-thant": "U Thant", "u-nu": "U Nu", "claude-lebel": "Lebel",
+           "etienne-de-crouy-chanel": "Crouy-Chanel", "jean-paul-boncour": "Paul-Boncour", "tran-van-chuong": "Chuong"}
+
+
+def _bare(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).replace("đ", "d").replace("Đ", "D")
+
+
 def surnames(tok):
     """A person's token with the surname as the later citation gives it."""
     p = tok.split("|")
@@ -487,6 +501,15 @@ def surnames(tok):
         return "Maurice Couve de Murville|Couve de Murville|couve-de-murville-maurice"
     if p[1] == "Home":                       # in these volumes always the one man
         return "Alec Douglas-Home|Douglas-Home|douglas-home-alec"
+    if p[2] in SURNAME:
+        p[1] = SURNAME[p[2]]
+        return "|".join(p)
+    if p[1] not in p[0]:                     # the short name keeps its marks: "Satō", "Diệm"
+        a, b = p[0].split(), _bare(p[1]).split()
+        for i in range(len(a) - len(b) + 1):
+            if [_bare(x) for x in a[i:i + len(b)]] == b:
+                p[1] = " ".join(a[i:i + len(b)])
+                break
     m = BOTH.search(p[0])
     if m and (p[1] in m.group(0) or p[1].split()[-1] == m.group(0).split()[-1]):
         p[1] = re.sub(r"^Fornier ", "", m.group(0))
@@ -1185,6 +1208,10 @@ FR_OFFICE = {"Direction d'Amérique": "the Americas Department", "Direction poli
              "Secrétariat d'État aux Relations": "the State Secretariat for Relations with the States of the Community", "Secrétariat d'État États aux Relations": "the State Secretariat for Relations with the States of the Community",
              "Secrétariat d'État aux Affaires Étrangères": "the State Secretariat for Foreign Affairs", "Services du Premier Ministre": "the Prime Minister's Office",
              "Jurisconsulte du Département": "the Legal Adviser", "Conseiller Juridique": "the Legal Adviser", "Directeur Politique": "the Political Director", "Directeur des Affaires Économiques et Financières": "the Director of Economic and Financial Affairs",
+             "État-Major Général de la Défense Nationale": "the General Staff for National Defense", "Gouvernement français": "the French Government", "Premier Ministre": "the Prime Minister",
+             "Délégation Permanente de la France auprès de l'O.T.A.N": "the Permanent Delegation to NATO", "Délégation Permanente de la France auprès de l' O.T.A.N": "the Permanent Delegation to NATO",
+             "Représentation Permanente de la France au Conseil de l'O.T.A.N": "the Permanent Representation to the North Atlantic Council", "Mission Permanente de la France auprès de l'Organisation des Nations Unies": "the Permanent Mission to the United Nations",
+             "Délégation Française à la Conférence du Désarmement": "the Delegation to the Disarmament Conference",
              "Département": "the Foreign Ministry", "Ministère des Affaires Étrangères": "the Foreign Ministry",
              "Ministre des Affaires Étrangères": "the Foreign Minister"}
 
@@ -1225,8 +1252,12 @@ def french(ppl, words, key):
         if c:
             return f"the Embassy in {c}|{c}|@", True
     for a, b in FR_PLAIN:
-        if re.match(re.escape(a) + r"\b", p):
+        if re.match(re.escape(a) + r"\b", p) or len(a) > 20 and p.replace(" ", "").startswith(a.replace(" ", "")):      # "Économiqueset Financières"
             return f"{b}|{b[4:]}|@", True
+    m = re.match(r"^M\. ?(?:([Ll]e) (Roy)|[Dd]'(Harcourt|Aumale))\b", w)
+    if m:
+        n = "Le Roy" if m[2] else "d’" + m[3]
+        return f"{n}|{n}|", False
     m = re.match(r"^(?:M\.|MM\.|Mme|Le [Gg]énéral|Général|le général) ?((?:(?:[Dd]e|[Dd]u|[Dd]e [Ll]a) )?[A-ZÉ][^,(]*?)(?:,|\(|$)", w)
     if not m:
         if re.match(r"^(?:le )?[Gg]énéral de Gaulle", w):
@@ -1439,6 +1470,13 @@ def ddf(ppl):
                 r[c] = tok or ""
                 if not ok:
                     doubt.append(c)
+        if kind == "Note" and not r["by"]:       # the office in the heading alone
+            m = re.match(r"^(?:\d+ )?(?:PROJET DE )?(?:NOTES?|FICHE|COMMUNICATION)(?: D'INFORMATION)? (?:DE |DU )(.+)", re.sub(r"\s+", " ", read).replace("’", "'"))
+            tok = french(ppl, m[1], r["key"])[0] if m else None
+            if tok and tok.endswith("|@"):
+                r["by"], doubt = tok, [d for d in doubt if d != "by"]
+        if kind == "Letter" and not r["to"] and re.search(r"\bau g[ée]n[ée]ral de gaulle\b", h, re.I):
+            r["to"], doubt = ppl.show("de-gaulle-charles", "de Gaulle"), [d for d in doubt if d != "to"]
         if kind in ("Telegram", "Dispatch") and x["place"] and not r["by"].endswith("|@") and x["place"] != "Paris":
             r["post"] = city(x["place"])
         r["sure"] = " ".join(doubt)
@@ -1493,6 +1531,8 @@ def clean(r):
                 r["sure"] = " ".join(dict.fromkeys(r["sure"].split() + [c]))
                 continue
             out.append(f"{n}|{s_}|{k}")
+        if c == "parties" and len([x for x in out if not x.endswith(("|+", "|@"))]) > 1:      # the place of the talk
+            out = [x for x in out if not re.match(r"the (?:Department of State|White House)\|", x)]
         if c == "parties" and len([x for x in out if not x.endswith("|+")]) < 2:
             out = []
         r[c] = "; ".join(out)

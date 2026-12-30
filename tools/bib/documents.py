@@ -224,7 +224,8 @@ def tail(r):
         how, who = _group(r["body"])
         w = NSC.sub("NSC", re.sub(r"^the ", "", who))
         w = "NSC Executive Committee" if re.match(r"Executive Committee of the NSC", w) else w
-        m = re.match(r"^((?:\S+ )+\S+?) (?:on|for|of) ", w)
+        m = re.match(r"^((?:\S+ )+?\S+?) (?:on|for|of) ", w)
+        m = None if m and "," in m.group(1) else m          # "Secretary of State Rusk, Secretary of Defense ..."
         if "–" in w:
             m, w = None, w.replace("Department of State–", "State–")
         w = m.group(1) if how and m and len(m.group(1).split()) > 1 and m.group(1)[0].isupper() else w
