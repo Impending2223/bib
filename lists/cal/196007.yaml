@@ -7205,6 +7205,20 @@ entries:
         - 'w.gellman-president-and-the-apprentice 550: all'
         - 'via w.gellman-president-and-the-apprentice 550 n.29: all'
     tags: [name:hoover-j-edgar, name:nixon-richard-m, a:polity:cu]
+  - id: cal.1960-06.elections-1960-nixon-8
+    when: By July 5
+    date: '1960-07-05'
+    place: washington
+    thread: elections-1960-nixon
+    also: [farm]
+    c: Benson meets Eisenhower on agriculture. Eisenhower is weighing putting to the United Nations the Food-for-Peace proposal Nixon advanced; they agree on no change in the farm policies and on sending Congress a wheat bill.
+    n: '[[w.gellman-campaign-of-the-century]], 116 (citing a memorandum of July 5). Names: Eisenhower, Benson, Nixon. Check: the day of the meeting.'
+    src:
+      c: 87c28bda
+      rows:
+        - 'w.gellman-campaign-of-the-century 116: all'
+        - 'via w.gellman-campaign-of-the-century 116 n.52: C'
+    tags: [name:eisenhower-dwight-d, name:benson-ezra-taft, name:nixon-richard-m]
   - id: cal.1960-07-06.cuba-2
     when: July 6
     date: '1960-07-06'
@@ -21053,6 +21067,25 @@ entries:
     c: Public Law 86-669, [74 Stat. 537](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg537.pdf), establishes the National Capital Transportation Agency, to plan and coordinate a transportation system for metropolitan Washington.
     n: '[[w.cq-weekly-report]], Jan. 20, 1961, 90 (the administrator $19,000, his deputy $18,500, a five-member advisory board). Check: the day is CQ''s "established"; the signing to be checked. Check: the place (the capital of the government whose act it is).'
     tags: [a:place:washington]
+  - id: cal.1960-07-14.elections-1960-los-angeles-90
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Kennedy to his aide Hy Raskin: "Lyndon Johnson forced me to name him"; "we had never considered Lyndon," but Johnson and Rayburn had reminded him that a session of Congress would sit before the election and that without Johnson on the ticket difficulties were likely; Nixon would give problems enough: "There is no sense in inviting more from those Texas bastards."'
+    n: '[[w.beschloss-crisis-years]], 511. To check: Hy Raskin, interview and unpublished manuscript (cited by [[w.beschloss-crisis-years]], 511). Names: Kennedy, Raskin, Johnson, Rayburn. Check: the place; the day, the book giving "that day."'
+    gloss:
+      title: Commentary
+      text:
+        - 'Robert Kennedy, later: the nominee let himself be surprised or tricked into a running mate he did not want, meaning to choose Symington, and would not or could not take back the offer Johnson seized ([[w.beschloss-crisis-years]], 511).'
+    tags: [name:kennedy-john-f, name:hyman-b-raskin, name:johnson-lyndon-b, name:rayburn-sam, a:place:texas]
+  - id: cal.1960-07-14.elections-1960-los-angeles-91
+    when: July 14
+    date: '1960-07-14'
+    thread: elections-1960-los-angeles
+    c: The Kennedy brothers promise each other never to reveal that Johnson was not their first choice. Kennedy turns at once to the choice's virtues and reminds himself it "wouldn't be worth being President" with Johnson still Majority Leader; Robert Kennedy says that from the Senate Johnson would "screw" him "all the time."
+    n: '[[w.beschloss-crisis-years]], 511. To check: Robert Kennedy, oral history, JFK Library (cited by [[w.beschloss-crisis-years]], 511). Names: Kennedy, Robert Kennedy, Johnson. Check: the day, and the place.'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:johnson-lyndon-b]
   - id: cal.1960-07-14.africa-algeria-morocco
     when: July 14
     date: '1960-07-14'
@@ -24884,9 +24917,16 @@ entries:
     also: [intelligence]
     follows:
       - cal.1960-07-18.elections-1960-kennedy-3
-    c: Eisenhower says intelligence briefings will be given Kennedy and Johnson "exclusively for your personal knowledge." CIA Director Dulles sets a briefing with Kennedy for July 23. Since 1940 administrations have offered the other party's nominee confidential security information.
-    n: '[[w.cq-weekly-report]], July 22, 1960, 1307; [[w.cq-weekly-report]], July 22, 1960, iv. See [[cal.1960-07-23.elections-1960]]. Names: Eisenhower, Kennedy, Johnson, Dulles. Check: the place: CQ has Eisenhower vacationing at Newport on July 19, p. 1305.'
+    c: Eisenhower says intelligence briefings will be given Kennedy and Johnson "exclusively for your personal knowledge." CIA Director Dulles sets a briefing with Kennedy for July 23. Since 1940 administrations have offered the other party's nominee confidential security information.{1} Each of the two is asked by telegram whether he wants "to have periodic briefings on the international scene" from the CIA; both accept.{2}
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1307; [[w.cq-weekly-report]], July 22, 1960, iv; [[w.gellman-campaign-of-the-century]], 92. See [[cal.1960-07-23.elections-1960]]. Names: Eisenhower, Kennedy, Johnson, Dulles. Check: the place: CQ has Eisenhower vacationing at Newport on July 19, p. 1305.'
+    src:
+      c: 5f6f68e5
+      rows:
+        - 'w.cq-weekly-report July 22, 1960, 1307: 1'
+        - 'w.cq-weekly-report July 22, 1960, iv: 1'
+        - 'w.gellman-campaign-of-the-century 92: 2'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:johnson-lyndon-b, name:dulles-allen-w]
+    aliases: [cal.1960-07.elections-1960-nomination-2]
   - id: cal.1960-07-18.elections-1960-kennedy-3
     when: By July 18
     date: '1960-07-18'
@@ -39938,8 +39978,13 @@ entries:
     at: before 1960-07-11
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Los Angeles, the convention week. Kennedy makes "one last attempt" to have Stevenson nominate him, as he had Stevenson in 1956; Stevenson: he must remain "neutral." Kennedy, to O''Donnell and Powers: "Neutral for Johnson? He''s got a short memory. He''s forgetting that I was for him in 56 when Johnson and Rayburn were both against him."'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 206 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Stevenson, Johnson, Rayburn, O''Donnell, Powers. Check: the day (before July 13; the book has "no major problems" for the first four days, and Kennedy increasingly annoyed by Stevenson''s reluctance).'
+    c: 'Los Angeles, the convention week. Kennedy makes "one last attempt" to have Stevenson nominate him, as he had Stevenson in 1956; Stevenson: he must remain "neutral." Kennedy, to O''Donnell and Powers: "Neutral for Johnson? He''s got a short memory. He''s forgetting that I was for him in 56 when Johnson and Rayburn were both against him."{1} Nervous about draft-Stevenson demonstrations, Kennedy offers him the nominating speech; told Stevenson is a "helpless pawn with all these forces", he is profane: "If he doesn''t know how to do this, he''s got no business being here."{2}'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 206 (O''Donnell''s and Powers''s account); [[w.beschloss-crisis-years]], 464 (in July). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Stevenson, Johnson, Rayburn, O''Donnell, Powers. Check: the day (before July 13; the book has "no major problems" for the first four days, and Kennedy increasingly annoyed by Stevenson''s reluctance).'
+    src:
+      c: 082f9c77
+      rows:
+        - 'w.odonnell-johnny-we-hardly-knew 206: ?'
+        - 'w.beschloss-crisis-years 464: 2'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:johnson-lyndon-b, name:rayburn-sam, name:odonnell-kenneth-p, name:powers-david-f, city:los-angeles, a:place:los-angeles]
   - id: cal.1960-07.elections-1960-los-angeles-4
     when: July, the Democratic convention
@@ -41017,13 +41062,12 @@ entries:
     when: July
     date: 1960-07
     thread: elections-1960-nixon
-    c: 'Nixon to Dillon Anderson: "the only question in my mind about the Democrats is whether Johnson can be persuaded to be the Vice Presidential nominee."{1} Nixon holds that Johnson on the ticket "would be about as formidable a ticket as they could nominate," though some reporters think Kennedy the easiest Democrat to beat.{2}'
-    n: '[[w.ambrose-nixon-1987]], 545; [[w.gellman-campaign-of-the-century]], 87. To check: Nixon to Dillon Anderson, July 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 545 n.46). Names: Nixon, Dillon Anderson, Johnson. Check: the day.'
+    c: 'Nixon to Dillon Anderson: "the only question in my mind about the Democrats is whether Johnson can be persuaded to be the Vice Presidential nominee."{1} Nixon holds that Johnson on the ticket "would be about as formidable a ticket as they could nominate," though some reporters think Kennedy the easiest Democrat to beat.{2} Of Kennedy he writes: "It will be a tough scrap all the way, because he has unlimited money, a superb organization and a rare ability to project himself effectively on television."{3}'
+    n: '[[w.ambrose-nixon-1987]], 545; [[w.gellman-campaign-of-the-century]], 87. Check: Gellman, 87, has Nixon foresee Kennedy''s victory six months earlier, and his note cites letters of July 6–13. To check: Nixon to Dillon Anderson, July 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 545 n.46). Names: Nixon, Dillon Anderson, Johnson, Kennedy. Check: the day.'
     src:
-      c: 2e902f24
+      c: 6dd6ab0b
       rows:
         - 'w.ambrose-nixon-1987 545: 1'
-        - 'w.gellman-campaign-of-the-century 87: 2'
         - 'via w.gellman-campaign-of-the-century 87 n.60a: 2'
         - 'via w.gellman-campaign-of-the-century 87 n.60b: 2'
         - 'via w.gellman-campaign-of-the-century 87 n.60c: 2'
@@ -41032,7 +41076,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 87 n.60f: 2'
         - 'via w.gellman-campaign-of-the-century 87 n.60g: 2'
         - 'via w.ambrose-nixon-1987 545 n.46: 1'
-    tags: [name:nixon-richard-m, name:anderson-dillon, name:johnson-lyndon-b]
+        - 'w.gellman-campaign-of-the-century 87: 2, 3'
+    tags: [name:nixon-richard-m, name:anderson-dillon, name:johnson-lyndon-b, name:kennedy-john-f]
+    aliases: [cal.1960-01.elections-1960-nixon]
   - id: cal.1960-07.elections-1960-19
     when: July
     date: 1960-07
@@ -41059,6 +41105,7 @@ entries:
   - id: cal.1960-07.elections-1960-22
     when: July
     date: 1960-07
+    at: after 1960-07-14
     thread: elections-1960
     also: [elections-1960-nixon]
     part_of: cal.1960-07.elections-1960-19
@@ -41164,25 +41211,26 @@ entries:
     n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1505. Names: Kennedy, Johnson.'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, a:place:hyannis-port]
   - id: cal.1960-07.elections-1960-kennedy-10
-    when: July
-    date: 1960-07
+    when: July 22
+    date: '1960-07-22'
     thread: elections-1960-kennedy
-    c: Eleanor Roosevelt, mildly enthusiastic for Kennedy and fatalistic about affairs, writes a Mrs. W. E. Degeest that her party, which passed "all forward looking legislation which we have today," governs better than the Republicans; with "young men taking the leadership in nation after nation," perhaps "it is better to have youth to deal with youth."
-    n: '[[w.gellman-campaign-of-the-century]], 134. Names: Roosevelt, Kennedy. Check: the day.'
+    c: Eleanor Roosevelt writes a Mrs. W. E. Degeest that her party, which passed "all forward looking legislation which we have today," governs better than the Republicans. "Young men," Mrs. Roosevelt writes, are "taking the leadership in nation after nation, so perhaps it is better to have youth to deal with youth."
+    n: '[[w.gellman-campaign-of-the-century]], 134 (her letter''s date, 360 n.13). Names: Roosevelt, Kennedy.'
     src:
-      c: 38bae5f4
+      c: 80a83447
       rows:
         - 'w.gellman-campaign-of-the-century 134: all'
         - 'via w.gellman-campaign-of-the-century 135 n.17: all'
     tags: [name:roosevelt-eleanor, name:kennedy-john-f]
   - id: cal.1960-07.elections-1960-kennedy-4
-    when: July
+    when: July, after the convention
     date: 1960-07
+    at: after 1960-07-15
     thread: elections-1960-kennedy
-    c: Schlesinger, drawing closer to Kennedy, writes him that he deserves to win as "a man of first-rate intelligence, authority and decision"; the choice of Johnson was "a wise and brave move."
-    n: '[[w.gellman-campaign-of-the-century]], 137. To check: Schlesinger, *Letters*, 214–16 (cited by [[w.gellman-campaign-of-the-century]], 137 n.26). Names: Schlesinger, Kennedy, Johnson. Check: the day, after the convention.'
+    c: After the convention Schlesinger writes Kennedy that he deserves to win because he is "a man of first-rate intelligence, authority and decision"; the choice of Johnson was "a wise and brave move."
+    n: '[[w.gellman-campaign-of-the-century]], 137. To check: Schlesinger, *Letters*, 214–16 (cited by [[w.gellman-campaign-of-the-century]], 137 n.26). Names: Schlesinger, Kennedy, Johnson. Check: the day.'
     src:
-      c: 8848d9cf
+      c: '32067368'
       rows:
         - 'w.gellman-campaign-of-the-century 137: all'
         - 'via w.gellman-campaign-of-the-century 138 n.28: all'
@@ -41200,46 +41248,10 @@ entries:
         - 'w.gellman-campaign-of-the-century 138: all'
         - 'via w.gellman-campaign-of-the-century 138 n.29: all'
     tags: [name:galbraith-john-kenneth, name:kennedy-john-f, name:nixon-richard-m, name:khrushchev-nikita-s, a:place:moscow]
-  - id: cal.1960-07.elections-1960-nixon-8
-    when: July, before the 11th
-    date: 1960-07
-    at: before 1960-07-11
-    thread: elections-1960-nixon
-    c: 'Eleanor Roosevelt predicts: "If Mr. Nixon is nominated on the Republican ticket you can look for a tough and unscrupulous campaign."'
-    n: '[[w.gellman-campaign-of-the-century]], 139. To check: Lash, *Eleanor*, 289, 299 (cited by [[w.gellman-campaign-of-the-century]], 139 n.37). Names: Roosevelt, Nixon. Check: the day, before the Democratic convention.'
-    src:
-      c: 22cb31b1
-      rows:
-        - 'w.gellman-campaign-of-the-century 139: all'
-        - 'via w.gellman-campaign-of-the-century 140 n.38: all'
-    tags: [name:roosevelt-eleanor, name:nixon-richard-m]
-  - id: cal.1960-07.elections-1960-kennedy-7
-    when: July
-    date: 1960-07
-    thread: elections-1960-kennedy
-    c: 'After the convention Reinhold Niebuhr writes Schlesinger disapproving of the "thinness" of Kennedy''s religious beliefs and personal morality. Henry Van Dusen, president of Union Theological Seminary, writes him of widespread rumors of affairs in Britain: if true, Kennedy''s "dubious morals" make him unfit for the presidency; Niebuhr has told Van Dusen that Kennedy would sleep with anyone.'
-    n: '[[w.gellman-campaign-of-the-century]], 141. Check: Gellman, 185, gives the "dubious morals" words as Niebuhr''s to Van Dusen that summer, if the rumors of philandering were true; 141 has them in Van Dusen''s letter. To check: Schlesinger, *Letters*, 210, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Niebuhr, Schlesinger, Van Dusen, Kennedy. Check: the days.'
-    src:
-      c: ed11ad3f
-      rows:
-        - 'w.gellman-campaign-of-the-century 141: all'
-        - 'via w.gellman-campaign-of-the-century 141 n.43: all'
-    tags: [name:reinhold-niebuhr, name:schlesinger-arthur-m-jr, name:kennedy-john-f, name:henry-p-van-dusen, ok:fields-at, a:polity:uk]
-  - id: cal.1960-07.elections-1960-kennedy-8
-    when: July
-    date: 1960-07
-    thread: elections-1960-kennedy
-    c: 'Schlesinger sends Stevenson Van Dusen''s letter: the gossip is exaggerated; he has heard the like of Franklin Roosevelt, Truman and Stevenson; Kennedy''s philandering was all before 1955, with "no reliable account of any such incident in recent years"; Van Dusen''s stories are "out of date" and "largely unsubstantiated"; and even a womanizer''s habits "do not see how they bear essentially on Kennedy''s capacity to be President," Nixon being the alternative.'
-    n: '[[w.gellman-campaign-of-the-century]], 141. To check: Schlesinger, *Letters*, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Schlesinger, Stevenson, Van Dusen, Kennedy, Nixon, Roosevelt, Truman. Check: the day.'
-    src:
-      c: dcdfee7e
-      rows:
-        - 'w.gellman-campaign-of-the-century 141: all'
-        - 'via w.gellman-campaign-of-the-century 141 n.43: A, C, D, E'
-    tags: [name:schlesinger-arthur-m-jr, name:stevenson-adlai-e, name:henry-p-van-dusen, name:kennedy-john-f, name:nixon-richard-m, name:franklin-d-roosevelt, name:truman-harry-s]
   - id: cal.1960-07.elections-1960-kennedy-9
-    when: July
+    when: July, the convention week
     date: 1960-07
+    at: after 1960-07-09
     thread: elections-1960-kennedy
     also: [elections-1960-los-angeles]
     c: Humphrey at the convention applauds the planks on civil rights and medical care for the elderly that he had championed, does not urge Minnesota's delegates to vote for Kennedy, but backs Johnson strongly for running mate; in the campaign he works to carry Minnesota.
@@ -41283,10 +41295,10 @@ entries:
     place: los-angeles
     thread: elections-1960-los-angeles
     also: [broadcasting]
-    c: The Kennedy campaign books the hotel's whole space so that television cables reach only Kennedy's suite; the other candidates must be interviewed outside.
-    n: '[[w.gellman-campaign-of-the-century]], 86. Names: Kennedy.'
+    c: The Kennedy campaign books all the space in the hotel where Kennedy has his suite, so that television cables reach only the suite; the other candidates must be interviewed outside.
+    n: '[[w.gellman-campaign-of-the-century]], 86. Names: Kennedy. Check: which hotel; the page does not name it.'
     src:
-      c: 768503b9
+      c: 019265ea
       rows:
         - 'w.gellman-campaign-of-the-century 86: all'
         - 'via w.gellman-campaign-of-the-century 86 n.54: all'
@@ -41305,18 +41317,20 @@ entries:
     at: after 1960-07-09
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: Jack Lindquist of Disney, recruiting Democrats to visit Disneyland, seeks a ten-foot booth on the hotel mezzanine. Robert Kennedy approves it if Lindquist brings $5,000 in cash the next day;{3} Lindquist brings it, which he counts a bribe, and gets no receipt.{4} By another telling, Robert Kennedy asks for and receives a bribe from Disneyland's president for the booth.{2}
+    c: Jack Lindquist, a Disney employee recruiting Democrats to visit Disneyland, by his account seeks a ten-foot booth on a hotel mezzanine at the convention. Robert Kennedy approves it if Lindquist brings $5,000 in cash the next day;{3} Lindquist brings it, which he counts a bribe, and gets no receipt.{4}
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.gellman-campaign-of-the-century]], 86, 315. Names: Robert Kennedy, Lindquist.'
+    n: '[[w.gellman-campaign-of-the-century]], 86, 315. Names: Robert Kennedy, Lindquist. Gellman, 315, states the bribe without naming Lindquist.'
     src:
-      c: 0bdf0c67
+      c: ce845624
       rows:
         - 'w.gellman-campaign-of-the-century 86: 3, 4'
-        - 'w.gellman-campaign-of-the-century 315: 2'
         - 'via w.gellman-campaign-of-the-century 86 n.54: 3'
-        - 'via w.gellman-campaign-of-the-century 316 n.29: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): Robert Kennedy "asked for and received a bribe from Disneyland''s president in order to set up a Disney booth at the Democratic convention" ([[w.gellman-campaign-of-the-century]], 315).'
     tags: [name:kennedy-robert-f, name:jack-lindquist]
   - id: cal.1960-07.elections-1960-nomination
     when: July, before the convention
@@ -41374,32 +41388,17 @@ entries:
         - 'via w.gellman-campaign-of-the-century 90 n.73a: all'
         - 'via w.gellman-campaign-of-the-century 90 n.73b: all'
   - id: cal.1960-07.elections-1960-nixon-6
-    when: July
-    date: 1960-07
-    at: after 1960-07-15
+    when: July 18–22
+    date: '1960-07-18'
     thread: elections-1960-nixon
     c: 'Nixon hopes to win Black votes by attacking Kennedy and Johnson on civil rights: Johnson''s votes against civil rights bills, and both men''s 1957 votes to send the bill to Eastland''s Judiciary Committee and for the jury-trial amendment.'
-    n: '[[w.gellman-campaign-of-the-century]], 91. Names: Nixon, Kennedy, Johnson, Eastland. Gellman cites memoranda of July 18 and 22, Finch papers.'
+    n: '[[w.gellman-campaign-of-the-century]], 91 (citing memoranda of July 18 and 22, Finch papers). Names: Nixon, Kennedy, Johnson, Eastland. Check: the day.'
     src:
       c: c04b75db
       rows:
         - 'w.gellman-campaign-of-the-century 91: all'
         - 'via w.gellman-campaign-of-the-century 91 n.76: all'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:johnson-lyndon-b, name:eastland-james-o]
-  - id: cal.1960-07.elections-1960-nomination-2
-    when: July, after the convention
-    date: 1960-07
-    at: after 1960-07-15
-    thread: elections-1960-nomination
-    also: [intelligence]
-    c: Once Kennedy and Johnson are nominated, Eisenhower telegraphs each asking whether they want "periodic briefings on the international scene" from the CIA; they accept.
-    n: '[[w.gellman-campaign-of-the-century]], 92. Names: Eisenhower, Kennedy, Johnson.'
-    src:
-      c: 69d769c6
-      rows:
-        - 'w.gellman-campaign-of-the-century 92: all'
-        - 'via w.gellman-campaign-of-the-century 92 n.82: A'
-    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:johnson-lyndon-b]
   - id: cal.1960-07.elections-1960-nixon-4
     when: July, before the convention
     date: 1960-07
@@ -41438,7 +41437,7 @@ entries:
     thread: elections-1960-nomination
     also: [elections-1960-kennedy]
     c: Sorensen tells Chester Bowles, whose liberal backing Kennedy wants, that he will be named Secretary of State if he comes out for Kennedy before the convention.
-    n: '[[w.gellman-campaign-of-the-century]], 133. Names: Sorensen, Bowles, Kennedy. Check: the time; it may be earlier than July.'
+    n: '[[w.gellman-campaign-of-the-century]], 133. Names: Sorensen, Bowles, Kennedy. Check: the time; Bowles had joined Kennedy in February ([[cal.1960-02-23.elections-1960-kennedy]]), so it may be of January or earlier.'
     src:
       c: 8a65782d
       rows:
@@ -41602,13 +41601,12 @@ entries:
         - 'Gellman (2021): Dallek concluded that Kennedy deceived the public and doubts Kennedy "could have been nominated, much less elected, if the public had known"; Theodore Sorensen, forty-eight years after, said he, Robert Kennedy and the press office "may have obscured the stark truth" but that more disclosure would not have stopped Kennedy winning. Lee Mandel and James Giglio hold that Kennedy was concerned above all with seeming vigorous ([[w.gellman-campaign-of-the-century]], 82–83).'
     tags: [name:eugene-j-cohen, name:kennedy-john-f, name:travell-janet-g]
   - id: cal.1960-07.elections-1960-nixon-9
-    when: July, before the convention
-    date: 1960-07
-    at: before 1960-07-13
+    when: By July 13
+    date: '1960-07-13'
     thread: elections-1960-nixon
     also: [press]
     c: 'A Drew Pearson column says Republicans plan to bring out Kennedy''s $1,000 contribution to help Nixon defeat Helen Gahagan Douglas. Reporters ask Herbert Klein: Nixon has "no knowledge of a contribution from Kennedy in that or any other campaign." The charge does not arise in the campaign.'
-    n: '[[w.gellman-campaign-of-the-century]], 83. Names: Pearson, Nixon, Kennedy, Douglas, Klein.'
+    n: '[[w.gellman-campaign-of-the-century]], 83 (citing the *Chicago Daily News*, July 13, 1960). Names: Pearson, Nixon, Kennedy, Douglas, Klein. Check: the day of the column.'
     src:
       c: bed0e610
       rows:
@@ -41642,7 +41640,7 @@ entries:
     date: 1960-07
     thread: jobs-and-wages
     c: 'In the summer of 1960, Irving Ferman leaves the President''s Committee on Government Contracts, writing in a memorandum: "as a nation, we can no longer afford to tolerate discrimination on grounds of race, religion, or national origin. Discrimination is actually dangerous in these troubled times, as well as morally wrong, for it tends to divide us."'
-    n: '[[w.gellman-president-and-the-apprentice]], 417. Names: Ferman. Check: the day.'
+    n: '[[w.gellman-president-and-the-apprentice]], 417. Check: the note cites Ferman to Eisenhower, May 16, 1960. Names: Ferman. Check: the day.'
     src:
       c: 079569a1
       rows:
@@ -41786,6 +41784,47 @@ entries:
     c: 'Goldwater writes by hand to Johnson: "Sitting here trying to think of how I feel about your taking the nomination and all I can think of is ''nauseated.''" By Goldwater''s account, Johnson for long afterwards asks: "Barry, are you still nauseated?"'
     n: '[[w.young-two-suns-of-the]], 35. See [[cal.1960-07.elections-1960-11]]. Check: whether this is the letter told at [[cal.1960-07.elections-1960-13]]. Names: Goldwater, Johnson.'
     tags: [name:goldwater-barry-m, name:johnson-lyndon-b]
+  - id: cal.1960-07.elections-1960-los-angeles-16
+    when: July
+    date: 1960-07
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'On the weekend before the balloting Joseph Kennedy, fist clenched, tells a Stevenson aide: "Your man must be out of his mind," and "You''ve got twenty-four hours."'
+    n: '[[w.beschloss-crisis-years]], 464. Made public: [[w.beschloss-crisis-years]] (1991). To check: Bartlow Martin, *Adlai Stevenson and the World*, 522 (cited by [[w.beschloss-crisis-years]], 464). Names: Joseph Kennedy, Stevenson. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - Robert Kennedy recalls that Stevenson "wasn't able to decide what he wanted", keeping his options open for Secretary ([[w.beschloss-crisis-years]], 464).
+    tags: [name:kennedy-joseph-p, name:stevenson-adlai-e, ok:fields-at]
+  - id: cal.1960-07.elections-1960-los-angeles-17
+    when: July
+    date: 1960-07
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Symington, sure he will be the vice-presidential candidate, asks his friend Clayton Fritchey to draft an acceptance speech.
+    n: '[[w.beschloss-crisis-years]], 511 n.*. To check: Clayton Fritchey, conversation with Beschloss (cited by [[w.beschloss-crisis-years]], 511 n.*). Names: Symington, Fritchey. Check: the day and place.'
+    tags: [name:symington-stuart-s, name:clayton-fritchey]
+  - id: cal.1960-07.elections-1960-los-angeles-18
+    when: July
+    date: 1960-07
+    thread: elections-1960-los-angeles
+    c: 'Robert Kennedy to Charles Bartlett: "I hear your editor is mad because you thought that Stu Symington was going to be the nominee. . . . Well, you can tell him that I did too."'
+    n: '[[w.beschloss-crisis-years]], 511 n.*. To check: Charles Bartlett, interview and oral history (cited by [[w.beschloss-crisis-years]], 511 n.*). Names: Robert Kennedy, Bartlett, Symington. Check: the day.'
+    tags: [name:kennedy-robert-f, name:bartlett-charles, name:symington-stuart-s]
+  - id: cal.1960-07.elections-1960-los-angeles-19
+    when: July
+    date: 1960-07
+    thread: elections-1960-los-angeles
+    c: 'Robert Kennedy to James Rowe, a New Dealer: "Don''t you think this is a terrible mistake? Don''t you think that Symington should be the candidate for the strength of the ticket?"'
+    n: '[[w.beschloss-crisis-years]], 511 n.*. Names: Robert Kennedy, Rowe, Symington. Check: the day.'
+    tags: [name:kennedy-robert-f, name:rowe-james-h-jr, name:symington-stuart-s]
+  - id: cal.1960-07.elections-1960-los-angeles-20
+    when: July
+    date: 1960-07
+    thread: elections-1960-los-angeles
+    c: 'Flying back to Boston after the convention, Kennedy to newsmen: "Look what states I might be able to carry".'
+    n: '[[w.beschloss-crisis-years]], 511. Names: Kennedy, Johnson. Check: the day.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place, a:place:boston]
   - id: cal.1960-07.elections-1960-los-angeles-12
     when: July, going to the convention
     date: 1960-07

@@ -2692,6 +2692,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
 - cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
 - cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+- *Cankao xiaoxi*, Mar. 25-26, 1960 (`cal.1960-03-22.china-3`, `cal.1960-03-12.india-6` and the rest of the two issues): the originals behind the reprints, not read: *The Times* of London, Mar. 8; *National Guardian*, Mar. 21; *Blitz*, Mar. 12; *Christian Science Monitor*, Mar. 5 and 11; *Le Monde*, Mar. 12; *Combat*, Feb. 25; *New Age*, Feb. 21; Bowles's article in *Foreign Affairs*.
 ### Units not yet compared
 - The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
 ## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
@@ -8037,6 +8038,8 @@ Points to settle:
 - `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
 - `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
 - `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
+- *Cankao xiaoxi*, Mar. 26, 1960, 3: the French chargé the Central News Agency calls 鲍濆裕, his name.
+- `cal.1960-03-02.iraq-3`: the Arabic title of the Baghdad paper called 国家报 (*Cankao xiaoxi*, Mar. 25, 1960, 1).
 
 ## Cankao xiaoxi, Mar. 20 and 22, 1960 (ckxx-1960-03-20, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-20-sonnet.md)
 
@@ -8190,7 +8193,6 @@ Points to settle:
 ## Beschloss, The Crisis Years, pp. 211-290 (Dec. 30, 2026; notes/book-checks/beschlossc-sonnet.md, beschlossi-sonnet.md)
 
 - Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
-- Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
 - Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).
 
 ## AAPD 1962, nos. 432-463 (aapd-1962-r35, merged Dec. 30, 2026)
@@ -8350,3 +8352,161 @@ Points to settle:
 
 - Etzdorf's Drahtbericht 73 and Carstens's 74 of May 10 on the Oslo afternoon sitting of May 9 (VS-Bd. 547) are not printed (`cal.1961-05-09.europe-and-the-alliance-29`; no. 142, 640 n.30).
 - The annexes to nos. 120 and 135 (B 130, Bd. 2217; B 20-200, Bd. 507) are not printed: the study commission and Lemaignen talks.
+
+## Gellman's two Nixon books, the entries dated by the month (b18-gellman-months, merged Dec. 30, 2026)
+
+- Gellman, 133: Bowles meets Kennedy two days after the convention and finds him noncommittal on the appointment; not searched for in the calendar.
+- cal.1960-06-08.elections-1960 runs well past 100 words and its note repeats several cites.
+- Gellman, xiii, has Goldwater chair the Republican senatorial finance committee; 71 and the entry say campaign committee.
+- `notes/leftovers/nixon-quotations-2026-12-29.md`: "the classic type." stands on 72, now cited on `cal.1960-01.elections-1960-kennedy-2`.
+- cal.1960.elections-1960-kennedy-12 (Joseph Kennedy "not going to participate actively"): the press conference's day; *Freedom of Communications*, pt. 1, 77.
+- cal.1960-09.elections-1960-kennedy-9: the day of the Texas Democratic State convention.
+- cal.1960-10.elections-1960-religion-3: the day of Truman's Waco address; *Dallas Morning News*, Oct. 11 and 13, 1960.
+- cal.1960-10.opinion-3 and cal.1960-10-24.opinion: one Harris poll or two.
+- Simeon Booker, "What 'Ike' Thinks About Negroes," *Ebony*, Dec. 1962 (the interview behind cal.1962.civil-rights-the-executive-2).
+- Kater to Robert Kennedy, Oct. 19, 1961, FBI (cal.1961-10-19.robert-kennedy).
+- Ferman to Eisenhower, May 16, 1960 (cal.1960-07.jobs-and-wages-3).
+- Lodge to Rusk, Dec. 12, 1960, and JFK to Lodge, Jan. 2, 1961, Lodge II papers.
+
+## Beschloss, The Crisis Years, pp. 291-352 (Dec. 30, 2026; notes/book-checks/beschlossd-sonnet.md, beschlossj-sonnet.md)
+
+- No time given (pp. 297-299, 303-305): Johnson's "upstart" remarks, Jacqueline Kennedy on the "immigrant side", Billings and Luce on Robert Kennedy; Russell on the appointment (cal.1960-12-16.robert-kennedy); "Second Most Important Man"; "Let Jack be charming"; the Harriman dinner; the pool story; Rusk on Robert Kennedy. A source that dates them is needed.
+- No time given (pp. 313, 329, 333): Salinger's habits and press relations (Cassini, Lisagor, Pierpoint, White); Alsop on Gilpatric as a "human lubricant"; Kennedy's jokes about Gilpatric; Clay on Robert Kennedy; Bundy on Clay's weekly cables.
+- No time given (pp. 342-347): Adzhubei breaking a bottle's neck, the advice to him on discretion, Crankshaw on him; Enthoven's "rubble bounce"; the dates of the later taping installations; Powers and Lincoln on the system; Bradlee on wiretaps; Walters; the press-room bugging claim.
+- cal.1961-11-22.berlin-and-vienna-17: Beschloss's figures for Adenauer (8 to 12 divisions, p. 341) to be checked against FRUS 1961-63, XIV.
+
+## Beschloss, The Crisis Years, pp. 353-430 (Dec. 30, 2026; notes/book-checks/beschlossk-sonnet.md, beschlosse-sonnet.md)
+
+- Not placed in time by the pages, not entered (pp. 358-360, 372): Rusk and John Paton Davies, Robert Kennedy refusing to intervene; Rusk on the demonstrations asked of American corporations abroad, and Kennedy's "Let Bobby have his say"; Kennedy to O'Donnell and friends on Rusk; Arthur Schlesinger, Sr.'s "Pretty rough on a nice guy!" and Rusk grumbling at Schlesinger; Rusk on note-taking and the White House staff; Arbatov on phony launch sites (p. 372 n.). A source that dates them is needed.
+- cal.1962.laos-3: the book gives no date for the Pathet Lao's leaving the government (p. 398).
+- cal.1962.china-leadership-19: Beschloss (p. 430) has Liu Xiao report a "new way" on Berlin, not the missiles; MacFarquhar's claim to be checked.
+
+## Beschloss, The Crisis Years, pp. 431-507 (Dec. 30, 2026; notes/book-checks/beschlossl-sonnet.md, beschlossm-sonnet.md)
+
+- p. 437: check that Khrushchev's public warnings of summer 1960 and April 1961 that missiles might defend Cuba each have their entry.
+- p. 439: William Bundy's memorandum on the Jupiters, Oct. 20, 1962 (JFK Library), cited in the note, its content not told by the book.
+- p. 458 n.: Khrushchev's memoirs on Rusk and the U-2 pictures, against the Soviet record.
+- No time given, not entered (pp. 471, 473-76, 493): Jacqueline Kennedy's small dinners, the "happiness compartment", Billings, Galbraith, Lemnitzer, the letter to Gilpatric, McNamara, Clifton and Ormsby-Gore on her influence, "the wolfhound", her impersonations, her remark on Lleras Camargo; "I trust David as I would my own Cabinet". A source that dates them is needed.
+- cal.1962-10-28.missile-crisis: "To check:" [[w.beschloss-crisis-years]], 431-575 stands until the pages through 575 are read.
+
+## Beschloss, The Crisis Years, pp. 508-602 (Dec. 30, 2026; notes/book-checks/beschlossf-sonnet.md, beschlossh-sonnet.md)
+
+- pp. 551-52: Khrushchev telling Mikoyan it was his bad luck to be born a generation too late, and Harriman struck by "Anastas and myself": the book puts no year on either.
+- p. 578: Phyllis Kohler's edition of Custine: no date given.
+- p. 585 n.: Khrushchev once told Thompson that he and his colleagues may have caused Stalin's death: no date even to the year. Brezhnev may have been conspiring against Khrushchev's life (the book points to its chapter 24).
+- To read: the Aynesworth article (Washington Times, Oct. 26, 1987) and the Leuchtenburg article (American Heritage, May-June 1990); the JFK Library and Harriman Papers items of the witness rows.
+- cal.1963-01-14.cuba-2 and cal.1963-01-01.cuba (perhaps): Castro's "vulgar pirate chief" words, probably one speech; Newsweek, Jan. 14, 1963, and the New York Times, Jan. 2, to settle.
+
+## Beschloss, The Crisis Years, pp. 603-698 (Dec. 30, 2026; notes/book-checks/beschlossg-sonnet.md)
+
+- Plates (PDF 661-676), not numbered: a caption has Khrushchev walking with Kekkonen ten days after Kennedy's murder; no calendar entry for a Soviet-Finnish meeting of early December 1963 was found.
+- To read: the witnesses of pp. 603-698: 366 new rows unread, 205 not held, 161 in closed archives; held works among them go behind "To check:" at their entries.
+
+## FRUS documents of Feb. 15-16, 1962 (frus-1962-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-6-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-15.vietnam-2: the Task Force meeting record at the Johnson Library (II, 63 n.2).
+- cal.1962-02-15.vietnam-macv: Nolting's telegrams 801, 819, 963, 980, 1004 and 1008 (II, 61 n.6).
+- cal.1962-02-15.vietnam: no record found of the evening meeting (II, 62 n.3); the tabs are press pieces and Time-Life reports.
+- cal.1962-02-15.west-new-guinea-5: telegram 921 to Djakarta, Kennedy's letter to Sukarno (XXIII, 235 n.3).
+- The other records behind "To check:" in this run's entries are in the witness registry.
+
+### Events and figures not settled
+
+- cal.1962-02-12.vietnam-2: the circular on civic action is dated Feb. 12 in a footnote and Feb. 13 by Cottrell.
+- cal.1962-02-15.latin-america-mexico: the instruction is dated Feb. 15, before the talk of Feb. 16 whose proposal it answers.
+- cal.1962-02-19.robert-kennedy: XXIII, 428 n.1 and 20 n.1 give different spans for the tour.
+
+## Cankao xiaoxi, Mar. 27 and 29, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-27-sonnet.md)
+
+### Sources not reached
+
+- cal.1960-03-22.defense-3: Acheson's speech at Knox College, Galesburg, about Mar. 22, only UPI's brief report in hand (the college's papers or the Yale papers).
+- The originals of the reprinted articles (People's Age, the Christian Science Monitor's Sabavala, the Scotsman's Bradworth, the Tribune internationale, INRA no. 2, the Canadian Tribune, the Journal of Commerce, Prensa Libre, Sing Pao, Freies Wort, Guillain's article) are not held.
+
+### Events and figures not settled
+
+- Persons known only in Chinese: Burma's Foreign Minister 吴千吞昂 (perhaps U Chan Tun Aung, not checked), L'Humanité's 古达德, the former Iraqi deputy chief of staff 塔吉斯塔尼.
+- cal.1960-03-23.cambodia: the islands Sihanouk names are given in translation only (the Cambodian or French press of Mar. 23-24).
+- cal.1960-03.taiwan: the Paris monthly 晨报 that carried Guillain's article is not identified by its French title.
+
+## FRUS documents of Feb. 15-19, 1962 (frus-1962-02-7, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-7-sonnet.md)
+
+### Sources not reached
+
+- The unprinted records the documents name are rows of the witness registry, none read; those a new entry asks to have checked stand under "To check:".
+- FRUS 1961-63, XII, doc. 263: ten paragraphs and a heading not declassified (Kennedy Library, National Security Files, British Guiana II).
+- FRUS 1961-63, XVI, doc. 214 n.1: Army Attache message C-11, not found by the volume.
+
+### Events and figures not settled
+
+- cal.1962-02-17.press: the volume dates the Washington Post printing of Browne's despatch Feb. 13, before the despatch's Feb. 17 (II, doc. 70 n.4); the newspaper would settle it.
+- cal.1962-02-16.latin-america-brazil: the governor is spelled "Brizzola" in FRUS XII, doc. 221.
+
+## Cankao xiaoxi, Mar. 30 and 31, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-30-sonnet.md)
+
+### Sources not reached
+
+- The originals behind the entries, none held: *Time and Tide*, Feb. 27; *Die Wirtschaft*, Feb. 11 (Reynard on India's farming); *Politika*, Jan. 30; the Hindustan Times, Feb. 7; Sawt al-Ahrar, Mar. 3; Ittihad al-Shaab, Mar. 11; *Journal de Genève*, Mar. 14; *Christian Science Monitor*, Mar. 23; *The Times*, Mar. 29.
+
+### Events and figures not settled
+
+- Names read from characters, carrying Checks: Colonel Samuel Huo'erna (U.S. National War College), George Xilafu (Victorian meat workers), Vice-rector Qiaoerqieweiqi (Belgrade), Nuobu (the Memphis laundryman), the Polish weekly the page calls Shishi, the Indian paper it calls Wenhui bao.
+- cal.1960-03-28.south-africa: White (怀特), director of the South African Institute of Race Relations, perhaps Quintin Whyte (not verified).
+
+## FRUS documents of Feb. 20-21, 1962 (frus-1962-02-8, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-8-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-22.testing: memorandum of conversation on Smirnovsky's delivery of Khrushchev's letter of Feb. 21, FRUS 1961-63, VII, 324-25 (cited by VI, doc. 37 n.0).
+- cal.1962-02-21.italy-4: no copy of Schlesinger's memorandum to Kennedy on the talk with Nenni (XIII, doc. 297); Nenni, *Anni di Centro Sinistra*, 213-14, and *A Thousand Days*, 803-804, not read.
+- cal.1962-02-21.testing-2: *Documents on Disarmament, 1962*, I, 49-57, printing of Khrushchev's letter, not read.
+
+## *Cankao xiaoxi*, Apr. 1 and 2, 1960 (patch `2026-12-29-ckxx-1960-04-01-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-01-sonnet.md)
+
+- cal.1960-03-31.china-economy-3, cal.1960-03.taiwan-2 and -3: the *Renmin ribao* editorial of Mar. 31 and Guillain's March article: the originals, not read.
+- cal.1960-03-29.china-foreign, cal.1960-03-31.china-foreign: Felt's and Parsons's testimony in the published House Foreign Affairs hearing on mutual security, 1960, not read; it is the record for both.
+- Names given only in Chinese (Phillips, Müller, Ahmed, Suwardi, the Renault worker, the village of Anyado): the entries carry Checks or need them.
+
+## FRUS documents of Feb. 22-23, 1962 (frus-1962-02-9, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-9-sonnet.md)
+
+### Sources not reached
+
+- Unprinted records named by the volumes stand under "To check:" in the entries.
+- cal.1962-02-23.laos-2: the addressee of the unnumbered White House telegram to Vientiane is not named; FRUS 1961-63, XXIV, doc. 304, for its delivery on Mar. 6.
+- cal.1962-02-19.testing-10, cal.1962-02-24.testing-7: the substance of Rusk's talks with Gaitskell (Bergesen's memoranda, Lot 65 D 330).
+
+## *Cankao xiaoxi*, Apr. 3 and 5, 1960 (patch `2026-12-29-ckxx-1960-04-03-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-03-sonnet.md)
+
+- cal.1960-03-31.indonesia-6 (Suharto, minister of small industry) and cal.1960-03-31.malaya (Shamsuddin, labor minister): full names; look in the cabinet lists of the day. Shamsuddin is perhaps Bahaman bin Samsudin (recalled, unchecked); no people row until settled.
+- cal.1960-03-30.indonesia-5: the paper called 指南针报 is taken to be Pedoman; check against the Indonesian press of the day.
+- cal.1960-04-05.latin-america-mexico: the date of El Universal's article; look in the World Trade monthly of Mexico, early 1960.
+- cal.1960-04-02.indonesia-2: the AP Baghdad report is printed "8日"; look in the Baghdad press for the days of each act.
+- cal.1960-01-18.latin-america-6: the Harvard Center for International Affairs report to the Senate Foreign Relations Committee on ideology; the committee's print of Jan. 1960.
+
+## FRUS documents of Feb. 24-26, 1962 (frus-1962-02-10, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-10-sonnet.md)
+
+### Sources not reached
+
+- 1962 Public Papers, p. 160, and Documents on Disarmament, 1962, I, 61, for Kennedy's Feb. 24 letter (cal.1962-02-25.testing): govinfo's whole-volume PDF came truncated and was not read.
+- Strong to Macomber, Feb. 12, and Macomber's answer of Mar. 6, NEA/IAI Files, Lot 70 D 229 (cal.1962-02-12.middle-east).
+- The arms control agency paper of Feb. 24, RG 330, OSD Files, FRC 71 A 3470 (cal.1962-02-24.testing-6).
+- McGeorge Bundy's notes of the Special Group (Augmented), Feb. 26, Kennedy Library (cal.1962-02-26.cuba-6).
+- Embassy Vientiane despatch 260 of Apr. 6, 1961 (the young Lao movement), airgram A-78 of Feb. 16, 1962, and the attache's CX-15 (not found by the editors): XXIV 300, n.6 and n.8 (cal.1962-02-26.laos-6, laos-7).
+
+## FRUS documents of Feb. 27-28, 1962 (frus-1962-02-11, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-11-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-27.canada: Department of State Bulletin, Mar. 19, 1962, 457-458 (Rusk on the Commons exchange of Feb. 27; XIII, doc. 430 n.1); House of Commons Debates (Canada), 1962, II, 1250-1251, the exchange itself.
+- cal.1962-03-02.west-new-guinea-3: FRUS 1961-63, XXIII, doc. 244 (Kennedy and Luns, Mar. 2).
+- Kennedy Library, President's Appointment Book: the 22 who attended the NSC of Feb. 27 (cal.1962-02-27.testing-2); the Mar. 1 West New Guinea meeting.
+- Seaborg, *Journal*, III, 225-227: the NSC of Feb. 27.
+- FRUS VII-IX, microfiche supplement: JCSM-127-62 and Bundy's message of Feb. 24 from Taipei.
+
+## Zubok, A Failed Empire, pp. 94-246 (Dec. 30, 2026; notes/book-checks/zubok-sonnet.md)
+
+- Undated on the page, not entered: Sakharov's recollection of Khrushchev, "In 1960 we helped to elect Kennedy" (p. 143); Nekrasov's, Simonov's and Okudzhava's war writing, the complaint in Literaturnaya gazeta and Zhukov in Izvestiya (p. 184); a Novyi mir writer's diary entry on preparation for war (p. 185, note 91c); Andropov's "Nobody wants to talk to the weak" (p. 211); Grechko's Politburo charge against Semyonov (p. 215). A source that dates them is needed.
+- cal.1964.soviet-union-ideology-4: Zubok (pp. 195-96) gives Brezhnev's title of general secretary and the Politburo's name no date; place them by the record.
+- cal.1961-04.soviet-union-space-2: whether the reception of Zubok's photograph (p. 157) is that of Apr. 14.
