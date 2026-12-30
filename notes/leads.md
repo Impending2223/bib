@@ -7778,7 +7778,22 @@ Open questions:
 ### Sources not reached
 
 - cal.1962-02-27.canada: Department of State Bulletin, Mar. 19, 1962, 457-458 (Rusk on the Commons exchange of Feb. 27; XIII, doc. 430 n.1); House of Commons Debates (Canada), 1962, II, 1250-1251, the exchange itself.
-- cal.1962-03-02.west-new-guinea-3: FRUS 1961-63, XXIII, doc. 244 (Kennedy and Luns, Mar. 2).
 - Kennedy Library, President's Appointment Book: the 22 who attended the NSC of Feb. 27 (cal.1962-02-27.testing-2); the Mar. 1 West New Guinea meeting.
 - Seaborg, *Journal*, III, 225-227: the NSC of Feb. 27.
 - FRUS VII-IX, microfiche supplement: JCSM-127-62 and Bundy's message of Feb. 24 from Taipei.
+
+## FRUS documents of Mar. 1-2, 1962 (frus-1962-03-1, merged Dec. 30, 2026; notes/book-checks/frus-1962-03-1-sonnet.md)
+
+### National
+
+- cal.1962-03-02.latin-america-costa-rica and its Feb. 22 entries: the despatch's translation gives Treasury figures in colones in one place and "$" in others, and dates the new drafts "January 2, 1961"; check against the Spanish enclosure (not printed).
+
+### Sources not reached
+
+- cal.1962-03-01.vietnam-6: American Foreign Policy: Current Documents, 1962, 1101 (Rusk's statement), not reached.
+- cal.1962-02-27.testing-25: W. Y. Smith to Taylor, Feb. 27, National Defense University, Taylor Papers, not reached.
+- cal.1962-02-28.testing-20: the Joint Chiefs' Feb. 28 comments, RG 330, not reached.
+- cal.1962-02-22.china, cal.1962-03-03.china: telegrams 1114 and 1337 and airgram A-496, Central Files 611.93, not reached.
+- cal.1962-07.testing: the Inspection Study Group's report, FRUS 1961-63, VII, doc. 207, on a later reader's list or to be read.
+- cal.1962-03-02.testing-7: Kennedy's reply to Macmillan (telegram 4608 to London), and Wright's Feb. 3 memorandum (not found by the editors).
+- cal.1962-03-01.testing-10: Foster's Feb. 28 memorandum and Parker's charts (not found by the editors); Seaborg, Journal, III, and Kaysen's memorandum for the record, Kennedy Library.
