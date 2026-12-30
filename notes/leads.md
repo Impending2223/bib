@@ -7585,3 +7585,9 @@ Each awaits a source that gives its time; the book gives none.
 - XIX, doc. 401 n.2: the doubt State reads into Siddiqui against telegram 296's report that he felt sure of a meeting.
 - XXIV, doc. 5 n.2: Intelligence Note RAF-481 of June 15, 1967, not read.
 - The unread records registered in the run's witnesses file, among them the Geneva, Saigon, Jidda, London, Amman and Seoul telegrams cited and the Ginsburgh and Goodpaster memoranda.
+
+## AAPD 1962, docs. 326-363 in part (aapd-1962-r32, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r32-sonnet.md)
+
+- cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
+- cal.1961-11-14.europe-and-the-alliance: no. 363 dates the state secretaries' meeting Nov. 15, 1961, in the text and Nov. 14 in n.9 (marked "Check").
+- Records cited and not read: *Adenauer, Briefe 1961-1963*, 142-55; *Kabinettsprotokolle* 1962, 355-62 and 445; FRUS 1961-63, XIII, 444-46 and 1081 f.
