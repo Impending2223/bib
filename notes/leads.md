@@ -7772,3 +7772,13 @@ Open questions:
 - The arms control agency paper of Feb. 24, RG 330, OSD Files, FRC 71 A 3470 (cal.1962-02-24.testing-6).
 - McGeorge Bundy's notes of the Special Group (Augmented), Feb. 26, Kennedy Library (cal.1962-02-26.cuba-6).
 - Embassy Vientiane despatch 260 of Apr. 6, 1961 (the young Lao movement), airgram A-78 of Feb. 16, 1962, and the attache's CX-15 (not found by the editors): XXIV 300, n.6 and n.8 (cal.1962-02-26.laos-6, laos-7).
+
+## FRUS documents of Feb. 27-28, 1962 (frus-1962-02-11, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-11-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-27.canada: Department of State Bulletin, Mar. 19, 1962, 457-458 (Rusk on the Commons exchange of Feb. 27; XIII, doc. 430 n.1); House of Commons Debates (Canada), 1962, II, 1250-1251, the exchange itself.
+- cal.1962-03-02.west-new-guinea-3: FRUS 1961-63, XXIII, doc. 244 (Kennedy and Luns, Mar. 2).
+- Kennedy Library, President's Appointment Book: the 22 who attended the NSC of Feb. 27 (cal.1962-02-27.testing-2); the Mar. 1 West New Guinea meeting.
+- Seaborg, *Journal*, III, 225-227: the NSC of Feb. 27.
+- FRUS VII-IX, microfiche supplement: JCSM-127-62 and Bundy's message of Feb. 24 from Taipei.
