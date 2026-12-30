@@ -7676,3 +7676,10 @@ Each awaits a source that gives its time; the book gives none.
 ### Units no source read dates
 - XXXI, doc. 17 n.6: Dungan's later appointment as Ambassador to Chile (see XXXI, doc. 271).
 - XXI, doc. 229: Rusk's meeting with the Saudi deputy foreign minister, "recent", with cal.1964-06-15.saudi-arabia; look in XXI and the Rusk appointment book (perhaps cal.1964-05-15.saudi-arabia).
+## FRUS July 6-9, 1962 (frus-1962-07-2, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-2-sonnet.md)
+- National. FRUS 1961-63, IX, doc. 144 (Funari's record of the June 23 White House staff meeting on aid and the balance of payments; in its notes the June 20 memorandum of Kennedy to Dillon and Hamilton, the June 28 memorandum of Dungan to Hamilton, the July 6 meeting with the President): on no reading list, not read; `sources/frus-text/1962-06.json.xz`: cal.1962-06-21.foreign-aid.
+## FRUS July 10-12, 1962 (frus-1962-07-3, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-3-sonnet.md)
+- IX, docs. 311 and 312 (Rusk's and Hodges's memoranda to the NSC, July 1962), sent with docs. 309 and 310: not in this batch.
+- cal.1962-07-10.defense-soviet-forces now tells the 502d NSC sitting (space-2 of the reading folded into it); VIII, doc. 103, the committee's report, is unread.
+- Pierre Salinger, *With Kennedy*, 191, on Bolshakov.
+- No thread for refugees: the UNHCR entries (XXV, doc. 318) sit in `united-nations`; a refugees thread could be proposed (C4).
