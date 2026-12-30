@@ -4,9 +4,11 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-Set up; nothing read yet. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. First: merge the queue branch, then work 1.
+Set up; nothing read yet. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: merge `origin/main` if it has moved, then work 1.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
+
+**Hold on merging** (the queue session, Dec. 30, on a plan it says the owner approved): readers start at 5:10 p.m., but nothing they read is merged until the queue session says the new patch check is on `main`. It refuses an entry whose older sources are tied to no sentence. At that word, merge `origin/main`, run the new `./bib patch-check` on each waiting patch, then merge. Each reader's assignment says meanwhile (`extra` in `tools/readrun/assign.py`): in an entry of several sentences, name the sentence for every source, the older ones included. Schoultz waits for the merging of LeoGrande. If the hold outlasts the reading of LeoGrande, start Schoultz in LeoGrande's own tree, so that its readers see those entries; the owner's order stands.
 
 ## The first three copies
 
