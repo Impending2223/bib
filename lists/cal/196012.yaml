@@ -1981,6 +1981,35 @@ entries:
     c: Eisenhower by executive order authorizes the Secretary of State to make rules for the Foreign Service Retirement and Disability System.
     n: '[[w.cq-weekly-report]], Jan. 13, 1961, 58. Names: Eisenhower, Herter. Check: the place.'
     tags: [name:eisenhower-dwight-d, ok:fields-place, name:herter-christian-a]
+  - id: cal.1960-11.elections-1960-chicago-4
+    when: By Dec. 2
+    date: '1960-12-02'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    follows:
+      - cal.1960-11-30.elections-1960-count-2
+    c: Daley charges a Republican "conspiracy" to keep Kennedy from Illinois's twenty-seven electoral votes; he has not said there was no fraud, only that there is no proof. The same day Sidney Holzman, Democratic chairman of the Chicago election board, grants that there appears to have been fraud.
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Daley, Kennedy, Holzman. Check: the day.'
+    src:
+      c: 2df27f27
+      rows:
+        - 'w.gellman-campaign-of-the-century 288: all'
+        - 'via w.gellman-campaign-of-the-century 288 n.79: A, C'
+    tags: [name:daley-richard-j, name:kennedy-john-f, name:sidney-holzman, a:place:illinois, a:place:chicago]
+  - id: cal.1960-11.elections-1960-chicago-5
+    when: By Dec. 2
+    date: '1960-12-02'
+    place: chicago
+    thread: elections-1960-chicago
+    c: 'Marie Suthers releases her findings on ward 2, precinct 50: of 22 registered, 84 votes cast, Kennedy 78 and Nixon 4; the ballot applications she asks for have disappeared from the election board''s vault. She asks that the ballots be produced; the four Democratic commissioners refuse, and the ballots disappear.'
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Suthers, Kennedy, Nixon. Check: the day; Gellman, 279, gives 74 votes and 3.'
+    src:
+      c: 6166f221
+      rows:
+        - 'w.gellman-campaign-of-the-century 288: all'
+        - 'via w.gellman-campaign-of-the-century 288 n.79: A, B, D'
+    tags: [name:marie-suthers, name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-12-02.europe-and-the-alliance-federal-republic
     when: Dec. 2
     date: '1960-12-02'
@@ -10103,6 +10132,14 @@ entries:
     c: Mansfield is first, after Byrd's letter, to say that a party-splitting fight over Senate rules would jeopardize the Kennedy program and should wait for a more "propitious" time; Anderson, who led the 1959 fight to amend Rule 22, promptly concurs, and so does Humphrey, who sees "no reason to rush this thing."
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 1995. Names: Byrd, Mansfield, Anderson, Humphrey. Check: the days of Anderson''s and Humphrey''s statements.'
     tags: [name:mansfield-mike, name:anderson-clinton-p, name:humphrey-hubert-h, name:byrd-harry-f]
+  - id: cal.1960-12-12.elections-1960
+    when: Dec. 12
+    date: '1960-12-12'
+    thread: elections-1960
+    also: [transition-and-staff]
+    c: Lodge congratulates Rusk on his appointment as Secretary of State, adding to the talk that Kennedy may offer him a diplomatic post.
+    n: '[[w.gellman-campaign-of-the-century]], 299. See [[cal.1960-12-12.transition-and-staff-cabinet]]. Names: Lodge, Rusk.'
+    tags: [name:lodge-henry-cabot, name:rusk-dean]
   - id: cal.1960-12-13.transition-and-staff-cabinet
     when: Dec. 13
     date: '1960-12-13'
@@ -17144,9 +17181,19 @@ entries:
     place: palm-beach
     thread: transition-and-staff
     also: [congress]
-    c: At Palm Beach Kennedy meets Johnson, Speaker Rayburn and Senate Majority Whip Mansfield on the transition and the problems due before Congress early in 1961, unemployment and the lack of vigor in the economy among them.
-    n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. Names: Kennedy, Johnson, Rayburn, Mansfield.'
+    c: At Palm Beach Kennedy meets Johnson, Speaker Rayburn and Senate Majority Whip Mansfield on the transition and the problems due before Congress early in 1961, unemployment and the lack of vigor in the economy among them.{1} Kennedy expects Johnson to keep control of the Senate; Rayburn pledges to help move the House in a liberal direction.{2}
+    n: '[[w.cq-weekly-report]], Dec. 23, 1960, 1986, iv. [[w.gellman-campaign-of-the-century]], 296. Check: Gellman puts the talks shortly after the election. Names: Kennedy, Johnson, Rayburn, Mansfield.'
+    src:
+      c: c940e881
+      rows:
+        - 'w.cq-weekly-report Dec. 23, 1960, 1986, iv: 1'
+        - 'w.gellman-campaign-of-the-century 296: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): many liberals and partisans were excited that Kennedy represented a new era; he had run behind his party, and the great majority of Democrats who had served with him in Congress thought him mediocre at best and owed him no political debt ([[w.gellman-campaign-of-the-century]], 308).'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:rayburn-sam, name:mansfield-mike, a:place:palm-beach]
+    aliases: [cal.1960-11.transition-and-staff-7, cal.1961-01.transition-and-staff-7]
   - id: cal.1960-12-19.transition-and-staff-2
     when: Dec. 19
     date: '1960-12-19'
@@ -24870,16 +24917,18 @@ entries:
     place: washington
     thread: rules
     also: [democratic-party]
-    c: A private dining room at the Sheraton-Carlton. Johnson tells Kerr, Humphrey, Smathers and Russell he will keep the chairmanship of the Senate Democrats' conference as Vice President;{1} Mansfield, to succeed him as leader, has agreed, and to his keeping the Majority Leader's office.{2}
-    n: '[[w.caro-passage-of-power]], 164–65 (Humphrey''s account); [[w.mann-walls-of-jericho]], 290 (the agreement with Mansfield, by Baker''s account; the office kept). Check the day. [[w.humphrey-education-of-a-public-1976]], 243 (the Sheraton-Carlton; Kerr, Russell, Baker, Smathers; Johnson to stay chairman of the caucus; Humphrey against). Names: Johnson, Kerr, Humphrey, Smathers, Russell, Mansfield. Check: Humphrey puts the meeting after he became whip (243).'
+    c: A private dining room at the Sheraton-Carlton. Johnson tells Kerr, Humphrey, Smathers and Russell he will keep the chairmanship of the Senate Democrats' conference as Vice President;{1} Mansfield, to succeed him as leader, has agreed, and to his keeping the Majority Leader's office.{2} Mansfield takes Johnson's front-row aisle seat; Johnson also takes the Vice President's ornate ceremonial office.{3}
+    n: '[[w.caro-passage-of-power]], 164–65 (Humphrey''s account); [[w.mann-walls-of-jericho]], 290 (the agreement with Mansfield, by Baker''s account; the office kept); [[w.gellman-campaign-of-the-century]], 296–97. Check the day. [[w.humphrey-education-of-a-public-1976]], 243 (the Sheraton-Carlton; Kerr, Russell, Baker, Smathers; Johnson to stay chairman of the caucus; Humphrey against). Names: Johnson, Kerr, Humphrey, Smathers, Russell, Mansfield. Check: Humphrey puts the meeting after he became whip (243).'
     src:
-      c: efac61d7
+      c: 449ded48
       rows:
         - 'w.caro-passage-of-power 164: 1, 2'
         - 'via w.caro-passage-of-power 164 n.probably-hoping: 1'
         - 'w.humphrey-education-of-a-public-1976 243: 1'
         - 'w.mann-walls-of-jericho 290: 2'
+        - 'w.gellman-campaign-of-the-century 296–97: 3'
     tags: [name:johnson-lyndon-b, name:kerr-robert-s, name:humphrey-hubert-h, name:smathers-george-a, name:russell-richard-b, name:mansfield-mike]
+    aliases: [cal.1961-01.congress-2]
     short: Johnson's bid to keep the Democratic conference's chair
   - id: cal.1960-12.goldwater
     when: Dec.
@@ -26574,8 +26623,13 @@ entries:
     date: 1960-12
     at: before 1960-12-16
     thread: transition-and-staff
-    c: Eisenhower, after Dillon has been invited to be Secretary of the Treasury, talks with him several times to discourage him. He opposes Republicans' serving in the new administration, particularly those who might be destined for party leadership.
+    c: Eisenhower, after Dillon has been invited to be Secretary of the Treasury, talks with him several times to discourage him. He opposes Republicans' serving in the new administration, particularly those who might be destined for party leadership.{1} By Dillon, Eisenhower calls Kennedy "so radical and he'll ruin the country and he just wants you to save face," and Nixon says Kennedy wants "some Republicans in some meaningless jobs."{2}
     n: '[[w.eisenhower-white-house-years]], 603; [[w.gellman-campaign-of-the-century]], 302. Made public: [[w.eisenhower-white-house-years]] (1965). See [[cal.1960-11-13.elections-1960-2]]. Names: Eisenhower, Dillon. Check: the days; Eisenhower gives none, nor the day of the invitation. The talks, meant to dissuade Dillon, are placed before the announcement of his appointment on Dec. 16 ([[cal.1960-12-16.robert-kennedy]]); they may have begun in late November ([[cal.1960-11-28.transition-and-staff]]).'
+    src:
+      c: b4a79bca
+      rows:
+        - 'w.eisenhower-white-house-years 603: 1'
+        - 'w.gellman-campaign-of-the-century 302: 1, 2'
     tags: [name:eisenhower-dwight-d, name:dillon-c-douglas]
   - id: cal.1960-12.transition-and-staff-9
     when: Dec.
@@ -27366,9 +27420,8 @@ entries:
         - 'via w.gellman-campaign-of-the-century 86 n.57a: B'
     tags: [name:bowles-chester, name:johnson-lyndon-b, name:kennedy-john-f]
   - id: cal.1960-12.elections-1960-king
-    when: Dec., early
-    date: 1960-12
-    at: before 1960-12-08
+    when: Dec. 1–7
+    date: '1960-12-01'
     thread: elections-1960-king
     c: John Morsell of the NAACP writes to at least forty leaders asking how each Negro precinct voted for president, Congress and governor, and what Negroes were elected; the results are not released.
     n: '[[w.gellman-campaign-of-the-century]], 266–67. Names: Morsell.'
@@ -27400,24 +27453,23 @@ entries:
         - 'via w.gellman-campaign-of-the-century 267 n.80b: 2'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-12.opinion-2
-    when: Dec., late
-    date: 1960-12
-    at: before 1960-12-21
+    when: By Dec. 25
+    date: '1960-12-25'
     thread: opinion
-    c: A Gallup Poll ranks Eisenhower the world's "most admired man"; in an earlier poll 58 percent approve his performance, 99 percent of Republicans, 38 percent of Democrats and 62 percent of independents. He goes on working on the budget, the balance of payments and policy on the Soviet Union, Cuba and Laos.
-    n: '[[w.gellman-campaign-of-the-century]], 297. Names: Eisenhower. Check: the day of each poll, and whether the 99 percent is of Republicans as printed.'
+    c: A Gallup Poll ranks Eisenhower the world's "most admired man."
+    n: '[[w.gellman-campaign-of-the-century]], 297. Check: the day of the poll. Names: Eisenhower.'
     src:
-      c: 233e4b4b
+      c: 963ec2c2
       rows:
         - 'w.gellman-campaign-of-the-century 297: all'
         - 'via w.gellman-campaign-of-the-century 297 n.14: all'
-    tags: [name:eisenhower-dwight-d, a:polity:ussr, a:polity:cu, a:polity:la]
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-12.republican-party-4
-    when: Dec.
-    date: 1960-12
+    when: Dec. 15
+    date: '1960-12-15'
     thread: republican-party
     c: Nixon holds that the congressional leaders will be outspoken at first but soon see their limited constituency and need "the president" for his national following, and that Kennedy, who will try to seize the middle of the road, must be stopped from doing so; he urges Morton to bring in young Republican activists. Morton wants to leave the chairmanship to run for the Senate in 1962 but has no successor, and will name an executive committee of "vigorous, forward-looking Republican leaders" for the 1962 races.
-    n: '[[w.gellman-campaign-of-the-century]], 297–98. Names: Nixon, Kennedy, Morton. Check: the day; and whom Gellman means by "the president" whom the leaders will need.'
+    n: '[[w.gellman-campaign-of-the-century]], 297–98. Check: whom Gellman means by "the president" whom the leaders will need. See [[cal.1960-12-28.elections-1960-count]]. Names: Nixon, Kennedy, Morton.'
     src:
       c: 330e1004
       rows:
@@ -27528,8 +27580,8 @@ entries:
     c: 'The Social Security trust funds hold $22,613,000,000: old-age and survivors $20,324,000,000, disability $2,289,000,000.'
     n: '[[w.cq-weekly-report]], Feb. 24, 1961, 317.'
   - id: cal.1960-12.transition-and-staff-13
-    when: Dec.
-    date: 1960-12
+    when: Dec. 15
+    date: '1960-12-15'
     thread: transition-and-staff
     c: Eisenhower tells Nixon and Morton that McNamara "took the job . . . because he knows nothing about the problems of the Defense Department"; he also cannot understand how Kennedy "let Frank Sinatra and Sammy Davis, Jr. become so prominent in his pre-election activities."
     n: '[[w.gellman-campaign-of-the-century]], 302; [[w.beschloss-crisis-years]], 140–41 n.. Check: Beschloss, 140–41 n., puts Eisenhower''s remark on Sinatra in Jan. 1961. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
@@ -27540,6 +27592,12 @@ entries:
         - 'via w.gellman-campaign-of-the-century 302 n.37: all'
         - 'w.beschloss-crisis-years 140–41 n.: all'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:morton-thruston-b, name:mcnamara-robert-s, name:frank-sinatra, name:sammy-davis-jr]
+    conflict:
+      - field: n
+        ours: '[[w.gellman-campaign-of-the-century]], 302; [[w.beschloss-crisis-years]], 140–41 n.. Check: Beschloss, 140–41 n., puts Eisenhower''s remark on Sinatra in Jan. 1961. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
+        theirs: '[[w.gellman-campaign-of-the-century]], 302. See [[cal.1960-12-28.elections-1960-count]]. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis.'
+        base: '[[w.gellman-campaign-of-the-century]], 302. Names: Eisenhower, Nixon, Morton, McNamara, Sinatra, Davis. Check: the day.'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12.elections-1960-nixon
     when: Dec.
     date: 1960-12
@@ -27586,11 +27644,12 @@ entries:
     n: '[[w.aitken-nixon]], ch. 14 at n.61 (by Donnelly). Made public: Aitken, 1993. Check: the date, and who the confirmed CAB appointee was. To check: Dorothy Cox Donnelly, interview with Jonathan Aitken, Jan. 1990 (cited by [[w.aitken-nixon]], ch. 14 n.61). Names: Nixon, Kennedy, Donnelly.'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:dorothy-cox-donnelly, i:place:washington]
   - id: cal.1960-12.transition-and-staff-12
-    when: Dec.
+    when: Dec., before the 16th
     date: 1960-12
+    at: before 1960-12-16
     thread: transition-and-staff
     part_of: cal.1960-12.transition-and-staff-8
-    c: Shriver, in charge of the talent hunt, has recommended Dillon, acceptable to the financial community, who gave no active part to the campaign but $12,000 to Nixon. Eisenhower at first approves, thinking Dillon will prevent a gold drain and protect the dollar, then reverses, fearing that Kennedy will blame Republicans for any mismanagement of the economy; Nixon disapproves likewise. By Dillon, Eisenhower calls Kennedy "so radical and he'll ruin the country and he just wants you to save face," and Nixon says Kennedy wants "some Republicans in some meaningless jobs." Many on Kennedy's team think Dillon too conservative.
+    c: Shriver, in charge of the talent hunt, has recommended Dillon for the Treasury as acceptable to the financial community; he took no active part in the campaign but gave Nixon $12,000. Eisenhower at first approves, thinking Dillon will prevent a gold drain and protect the dollar, then reverses, fearing that Kennedy will blame Republicans for any mismanagement of the economy; Nixon disapproves likewise. Many on Kennedy's team think Dillon too conservative.
     n: '[[w.gellman-campaign-of-the-century]], 302. Names: Shriver, Dillon, Eisenhower, Nixon, Kennedy. Check: Gellman, 302, gives Dillon''s gift to Nixon as $12,000; Gore, as in [[cal.1960-12.transition-and-staff-cabinet]], $30,000.'
     src:
       c: c6be836a
@@ -27608,6 +27667,34 @@ entries:
     c: Washington. Visiting the President-elect, Brown calls the governorship "the second biggest job in the United States, a rough one but enjoyable."
     n: '[[w.rarick-california-rising]], 224 and n. 54. To check: "Kennedy Asks Stevenson to Head UN Delegation," New York Times, Dec. 9, 1960, 1 (cited by [[w.rarick-california-rising]], 224 n.54). Names: Brown, Kennedy. Check: the day.'
     tags: [state:ca, name:brown-edmund-g, name:kennedy-john-f, a:place:washington, a:polity:us]
+  - id: cal.1960-11.elections-1960-count-10
+    when: Dec., early
+    date: 1960-12
+    at: before 1960-12-01
+    thread: elections-1960-count
+    c: 'Byron Skelton, Texas Democratic national committeeman: Republicans are "running down the prestige of the country with phony claims the election was stolen by the Democratic Party." Leon Jaworski, for the Democrats'' lawyers: the allegations are "baseless," the proof too thin to change the outcome, the suit too late.'
+    n: '[[w.gellman-campaign-of-the-century]], 287. Names: Skelton, Jaworski. Check: the days.'
+    src:
+      c: af3b0594
+      rows:
+        - 'w.gellman-campaign-of-the-century 287: all'
+        - 'via w.gellman-campaign-of-the-century 287 n.73: all'
+    tags: [name:byron-skelton, name:jaworski-leon, a:place:texas]
+  - id: cal.1960-11.elections-1960-chicago-6
+    when: Dec., early
+    date: 1960-12
+    at: before 1960-12-01
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: Republicans allege, without proof, that Nixon votes were erased and replaced by Kennedy votes and that more than ten thousand ballots are invalid, and demand a recount.
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Nixon, Kennedy.'
+    src:
+      c: 8fe9270c
+      rows:
+        - 'w.gellman-campaign-of-the-century 288: all'
+        - 'via w.gellman-campaign-of-the-century 288 n.80: all'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-12.yugoslavia-2
     when: Dec., late
     date: 1960-12

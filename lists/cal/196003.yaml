@@ -20937,8 +20937,9 @@ entries:
     thread: farm
     also: [elections-1960-nixon]
     c: 'Nixon has lately set up an independent advisory committee to develop a farm program. Eisenhower: Nixon was party to the farm program sent to Congress; he has not talked of the committee with him, and suspects it is to bring local campaign problems into focus.'
-    n: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 301; [[w.cq-weekly-report]], Mar. 18, 1960, 450. Names: Nixon, Eisenhower. Check: the day of the committee.'
+    n: 'The President''s News Conference, [1960–61 Pub. Papers 293](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=345) (Mar. 16, 1960), 301; [[w.cq-weekly-report]], Mar. 18, 1960, 450. [[w.gellman-campaign-of-the-century]], 95–96. Check: Gellman, 95–96, has Eisenhower call Nixon''s "desire for an agricultural program of his own" "all right"; the Papers'' text of Mar. 16 lacks the words. Names: Nixon, Eisenhower. Check: the day of the committee.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+    aliases: [cal.1960-03.elections-1960-nixon-3]
   - id: cal.1960-03-16.congress
     when: Mar. 16
     date: '1960-03-16'
@@ -27815,6 +27816,28 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1132: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, 468: 2'
     tags: [name:aspinall-wayne-n]
+  - id: cal.1960-04.press-and-broadcasting
+    when: By Mar. 21
+    date: '1960-03-21'
+    thread: press
+    also: [elections-1960-nixon]
+    c: 'Joseph Kraft, "IKE vs. NIXON," in *Esquire*''s April issue: their upbringings, schooling and careers keep Eisenhower and Nixon from a close bond;{3} Eisenhower keeps Nixon "in the dark about his most important plans" and "allowed circumstances to thrust upon him his heir apparent."{4} Kraft later writes speeches for Kennedy''s campaign.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gellman-campaign-of-the-century]], 99–100. Names: Kraft, Eisenhower, Nixon, Kennedy. Check: the day the April issue appears.'
+    src:
+      c: 34ace8fb
+      rows:
+        - 'w.gellman-campaign-of-the-century 99–100: 3, 4, 2'
+        - 'via w.gellman-campaign-of-the-century 100 n.36a: 4'
+        - 'via w.gellman-campaign-of-the-century 100 n.36b: 4'
+        - 'via w.gellman-campaign-of-the-century 100 n.36c: 4'
+        - 'via w.gellman-campaign-of-the-century 100 n.36d: 4'
+        - 'via w.gellman-campaign-of-the-century 100 n.36e: 4'
+        - 'via w.gellman-campaign-of-the-century 100 n.37a: 2'
+        - 'via w.gellman-campaign-of-the-century 100 n.37b: 2'
+    tags: [name:kraft-joseph, name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-03-21.indonesia
     when: Mar. 21
     date: '1960-03-21'
@@ -40797,30 +40820,15 @@ entries:
     also: [grains]
     c: 'The National Grange, the National Farmers Union and the National Association of Wheat Growers first propose a wheat certificate plan: farmer committees, with the Agriculture Department, to certify each farmer''s share of a national wheat allotment.'
     n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1682.'
-  - id: cal.1960-03.elections-1960-nixon-3
-    when: Mar.
-    date: 1960-03
-    place: washington
-    thread: elections-1960-nixon
-    also: [farm]
-    c: Eisenhower, asked at a press conference whether Nixon will alter the administration's farm program, says Nixon's "desire for an agricultural program of his own" is "all right."
-    n: '[[w.gellman-campaign-of-the-century]], 95–96. Names: Eisenhower, Nixon. Check: the day.'
-    src:
-      c: caf198b3
-      rows:
-        - 'w.gellman-campaign-of-the-century 95–96: all'
-        - 'via w.gellman-campaign-of-the-century 96 n.15a: all'
-        - 'via w.gellman-campaign-of-the-century 96 n.15b: all'
-        - 'via w.gellman-campaign-of-the-century 96 n.15c: all'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-03.elections-1960-nixon-4
-    when: Mar., late
-    date: 1960-03
-    at: before 1960-03-21
+    when: Mar. 21
+    date: '1960-03-21'
     thread: elections-1960-nixon
     also: [press]
+    follows:
+      - cal.1960-04.press-and-broadcasting
     c: 'Herbert Klein writes *Esquire* his first letter of complaint to a magazine, "to set the record straight": shocked at a "hatchet article" full of factual errors and "fallacious conclusions," among them that Eisenhower never gave Nixon "any major assignments," that Eisenhower played football while Nixon watched, and that Eisenhower was cautious with Khrushchev while Nixon had a "verbal brawl with" him.'
-    n: '[[w.gellman-campaign-of-the-century]], 100. Names: Klein, Kraft, Eisenhower, Nixon, Khrushchev. Check: the date; the note cites Klein to Smart, Mar. 21 and 24, and to Hagerty, Mar. 28.'
+    n: '[[w.gellman-campaign-of-the-century]], 100 (citing Klein to Smart, Mar. 21 and 24, and to Hagerty, Mar. 28). Names: Klein, Kraft, Eisenhower, Nixon, Khrushchev. Check: the day of Klein''s letter to *Esquire*.'
     src:
       c: 0dba7e36
       rows:
@@ -40849,12 +40857,13 @@ entries:
         - 'via w.gellman-campaign-of-the-century 103 n.52e: all'
     tags: [name:nixon-richard-m, name:raymond-moley, name:macmillan-harold, a:place:camp-david]
   - id: cal.1960-03.elections-1960-rockefeller-3
-    when: Mar., late
-    date: 1960-03
-    at: before 1960-03-21
+    when: Mar. 21
+    date: '1960-03-21'
     thread: elections-1960-rockefeller
+    follows:
+      - cal.1960-03-16.elections-1960-nixon-4
     c: Eisenhower, who ruled Rockefeller out as a contender in early January but has not spoken to him of it, telephones to say he endorsed Nixon "quite deliberately" because Rockefeller "was no longer in the race."
-    n: '[[w.gellman-campaign-of-the-century]], 108. Names: Eisenhower, Rockefeller, Nixon. Check: the day.'
+    n: '[[w.gellman-campaign-of-the-century]], 108 (citing a telephone call of Mar. 21). The order: after [[cal.1960-03-16.elections-1960-nixon-4]], [[w.gellman-campaign-of-the-century]], 108. Names: Eisenhower, Rockefeller, Nixon.'
     src:
       c: 4b390985
       rows:
@@ -41330,8 +41339,10 @@ entries:
     at: after 1960-03-17
     thread: sit-ins
     also: [press]
+    follows:
+      - cal.1960-03-16.sit-ins
     c: 'Reston in the *New York Times*: Eisenhower at his news conference "dealt with legalities and not the moralities," refused to comment on the *Brown* case and, a conservative favoring the status quo, would not speak of "the Negro trying to eat a hamburger next to a white man"; the next President will need "to use all his powers to meet the problems of the Sixties."'
-    n: '[[w.gellman-president-and-the-apprentice]], 423–24. Names: Reston, Eisenhower. Check: the day of the column.'
+    n: '[[w.gellman-president-and-the-apprentice]], 423–24. Check: Gellman, 423, dates the news conference Mar. 17. Names: Reston, Eisenhower. Check: the day of the column.'
     tags: [name:reston-james, name:eisenhower-dwight-d]
   - id: cal.1960-03-31.africa-algeria-morocco
     when: Mar. 31
@@ -41553,15 +41564,16 @@ entries:
         - 'via w.gellman-campaign-of-the-century 66 n.26j: all'
     tags: [name:kennedy-john-f]
   - id: cal.1960-03.elections-1960-kennedy
-    when: Mar., end
-    date: 1960-03
-    at: before 1960-03-21
+    when: By Mar. 29
+    date: '1960-03-29'
     thread: elections-1960-kennedy
     also: [press]
-    c: A "notorious private investigator" who informs for the FBI says *Confidential* already has signed affidavits from "allegedly" two prostitutes in New York about an "indiscreet party" with Sinatra, Kennedy and Lawford in a hotel room there.
-    n: '[[w.gellman-campaign-of-the-century]], 73. Names: Sinatra, Kennedy, Lawford. The book: "the following week" after Mar. 22. Check: the day.'
+    follows:
+      - cal.1960-03-22.elections-1960-kennedy
+    c: A "notorious private investigator" who informs for the FBI says *Confidential* already has signed affidavits from "allegedly two mulatto prostitutes in New York" about an "indiscreet party" with Sinatra, Kennedy and Lawford in a New York hotel room.
+    n: '[[w.gellman-campaign-of-the-century]], 73. Names: Sinatra, Kennedy, Lawford. Check: the day; Gellman gives the week after Mar. 22, and the FBI report is of Mar. 29.'
     src:
-      c: 40f170f2
+      c: 5bafa560
       rows:
         - 'w.gellman-campaign-of-the-century 73: all'
         - 'via w.gellman-campaign-of-the-century 73 n.60a: all'

@@ -8350,3 +8350,18 @@ Points to settle:
 
 - Etzdorf's Drahtbericht 73 and Carstens's 74 of May 10 on the Oslo afternoon sitting of May 9 (VS-Bd. 547) are not printed (`cal.1961-05-09.europe-and-the-alliance-29`; no. 142, 640 n.30).
 - The annexes to nos. 120 and 135 (B 130, Bd. 2217; B 20-200, Bd. 507) are not printed: the study commission and Lemaignen talks.
+
+## Gellman's two Nixon books, the entries dated by the month (b18-gellman-months, merged Dec. 30, 2026)
+
+- Gellman, 133: Bowles meets Kennedy two days after the convention and finds him noncommittal on the appointment; not searched for in the calendar.
+- cal.1960-06-08.elections-1960 runs well past 100 words and its note repeats several cites.
+- Gellman, xiii, has Goldwater chair the Republican senatorial finance committee; 71 and the entry say campaign committee.
+- `notes/leftovers/nixon-quotations-2026-12-29.md`: "the classic type." stands on 72, now cited on `cal.1960-01.elections-1960-kennedy-2`.
+- cal.1960.elections-1960-kennedy-12 (Joseph Kennedy "not going to participate actively"): the press conference's day; *Freedom of Communications*, pt. 1, 77.
+- cal.1960-09.elections-1960-kennedy-9: the day of the Texas Democratic State convention.
+- cal.1960-10.elections-1960-religion-3: the day of Truman's Waco address; *Dallas Morning News*, Oct. 11 and 13, 1960.
+- cal.1960-10.opinion-3 and cal.1960-10-24.opinion: one Harris poll or two.
+- Simeon Booker, "What 'Ike' Thinks About Negroes," *Ebony*, Dec. 1962 (the interview behind cal.1962.civil-rights-the-executive-2).
+- Kater to Robert Kennedy, Oct. 19, 1961, FBI (cal.1961-10-19.robert-kennedy).
+- Ferman to Eisenhower, May 16, 1960 (cal.1960-07.jobs-and-wages-3).
+- Lodge to Rusk, Dec. 12, 1960, and JFK to Lodge, Jan. 2, 1961, Lodge II papers.

@@ -100,3 +100,28 @@ The words moved or added were set beside their pages again: 66 passages, none co
 | cal.1965.cuba-bay-of-pigs | STAY by year | 1965 | GA 560; a book of 1965; the copy and the calendar give no month of publication |
 | cal.1965.cuba-bay-of-pigs-2 | STAY by year | 1965 | GA 560; a book of 1965; the copy and the calendar give no month of publication |
 | cal.1965.cuba-bay-of-pigs-3 | STAY by year | 1965 | GA 560–61; a book of 1965; the copy and the calendar give no month of publication |
+
+## Entries dated by the month checked (Dec. 30, 2026)
+
+Rows of the third of three Sonnet jobs (the other rows are in [[w.gellman-campaign-of-the-century]]'s file). PDF page less printed: 37.
+
+Counts: 16 entries; rulings by first word: STAND 9, DATE 7; would have misinformed a reader: 0.
+
+| entry | ruling | where it went or its new date | fault, by kind | would the line have misinformed a reader | what shows it |
+|---|---|---|---|---|---|
+| cal.1962.civil-rights-the-executive-2 | STAND, Check settled | Ebony, Dec. 1962, To check | none | no | 404 n.5, 423 |
+| cal.1961-01.jobs-and-wages | DATE | Jan. 11-12 | loose date | no | 416-17, n.60 |
+| cal.1960-05.jobs-and-wages-2 | STAND | existing Check | none | no | 417 |
+| cal.1960-07.jobs-and-wages-3 | STAND | Check: note cites May 16 memo | none | no | 417, n.59 |
+| cal.1960-01.civil-rights-organizations | STAND (mid-Jan.) | existing Check | none | no | 420 |
+| cal.1960-04.sit-ins | DATE | By Apr. 18 | loose date | no | 420, n.70 |
+| cal.1961-10.civil-rights-the-executive | STAND | existing Check | none | no | 422 |
+| cal.1960-03.sit-ins | STAND | follows cal.1960-03-16.sit-ins, Check on 16/17 | none | no | 423-24 |
+| cal.1964-06.civil-rights-the-executive-2 | DATE | June 17 | stray Check | no | 424, n.87 |
+| cal.1960-04.economy-2 | DATE | By Apr. 17 | loose date | no | 460, n.54 |
+| cal.1960-05.elections-1960-nixon-4 | DATE | after May 17 | loose date | no | 542 |
+| cal.1960-01.cuba-6 | STAND (Jan.-Mar.) | existing Check | none | no | 550 |
+| cal.1961-03.transition-and-staff-3 | STAND | existing Check | none | no | 555 |
+| cal.1961-04.cuba-bay-of-pigs-10 | STAND | existing Check | none | no | 557 |
+| cal.1961-05.cuba-bay-of-pigs-8 | DATE | after May 3 | loose date | no | 557 |
+| cal.1965-09.cuba-bay-of-pigs | DATE | Sept. 13, 1965 | loose date | no | 562, n.63 |
