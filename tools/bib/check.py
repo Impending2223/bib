@@ -222,6 +222,17 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
                           "day with the tag ok:loose-at)", "loose-at-differs"))
     return out
 
+def ids_twice(series):
+    """An id two entries hold: a link to it reaches one of them alone, and the index is made whole at every merged op."""
+    held = {}
+    for lst in series.lists.values():
+        for sec, e in lst.entries():
+            if "id" in e:
+                held.setdefault(e["id"], []).append(sec.file or sec.id)
+    return [(ERROR, eid, "general", f"id held by {len(f)} entries ({', '.join(f)}): give the later one its own "
+             "(./bib new-id)") for eid, f in held.items() if len(f) > 1]
+
+
 def run(series, only=None, context=None):
     """Every problem, (level, where, rule, message), in the steps' order (steps()), whatever process found it and
     whether read now or kept. The list files' sheets (sheets.py) are read or made, and the steps that need none of them
@@ -237,7 +248,7 @@ def run(series, only=None, context=None):
             got.update(zip(names, probs))
     finally:
         markup.WORKS = shown
-    out = []
+    out = [] if only else ids_twice(series)
     for name, _, _ in todo:
         for lvl, where, rule, msg in got[name]:
             if not (lvl == WARN and f"ok:{rule}" in tags.get(where, ())):
