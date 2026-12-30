@@ -465,6 +465,14 @@ entries:
     c: 'The move to the Manezh is a setup: Vladimir Serov, head of the Artists'' Union, and Ilyichev have supplied Khrushchev with mocking names that unorthodox artists allegedly used for him, "Ivan-the-fool on the throne," "cornman," "loud mouth." Zhutovsky later overhears Serov crowing to a colleague, "How well we set it up!"'
     n: '[[w.taubman-khrushchev]], 589. Made public: [[w.taubman-khrushchev]], 589 (2003). To check: William Taubman, interviews with Georgy Kunitsyn and Boris Zhutovsky; [[w.burlatsky-khrushchev-and-the-first]], 140 (the mockery) (cited by [[w.taubman-khrushchev]], 589 n.51). Names: Serov, Ilyichev, Zhutovsky, Khrushchev.'
     tags: [name:ilyichev, name:khrushchev-nikita-s, name:serov, name:zhutovsky]
+  - id: cal.1962-12-01.press
+    when: By Dec. 1
+    date: '1962-12-01'
+    thread: press
+    also: [missile-crisis]
+    c: 'Richard Rovere in the *New Yorker*: Kennedy has achieved "perhaps the greatest personal diplomatic victory of any President in our history."'
+    n: '[[w.beschloss-crisis-years]], 568. To check: the *New Yorker*, quoted in the *New Republic*, Dec. 1, 1962 (cited by [[w.beschloss-crisis-years]], 568). Names: Rovere, Kennedy. Check: the day of the *New Yorker*.'
+    tags: [name:rovere-richard-h, name:kennedy-john-f]
   - id: cal.1962-12-01.mali
     when: Dec. 1
     date: '1962-12-01'
@@ -2084,13 +2092,14 @@ entries:
     when: Dec. 5
     date: '1962-12-05'
     thread: missile-crisis-settlement
-    c: 'Kennedy''s letter to Stevenson: his confidence; Stevenson''s work at the UN of "inestimable" importance. Drafted for Stevenson alone, with a passage on Bartlett; the passage cut and the letter given to the press, Kennedy editing it by telephone.'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 569](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d569). [[w.schlesinger-thousand-days-1965]], 837–38. See [[cal.1962-12-03.missile-crisis]]. Names: Kennedy, Stevenson, Bartlett. Check: the day the letter was released.'
+    c: 'Kennedy''s letter to Stevenson: his confidence; Stevenson''s work at the UN of "inestimable" importance. Drafted for Stevenson alone, with a passage on Bartlett; the passage cut and the letter given to the press, Kennedy editing it by telephone.{1} He writes that he did not discuss the Cuban crisis with any newspapermen.{2}'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 569](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d569). [[w.schlesinger-thousand-days-1965]], 837–38; [[w.beschloss-crisis-years]], 569. See [[cal.1962-12-03.missile-crisis]]. Names: Kennedy, Stevenson, Bartlett. Check: the day the letter was released.'
     src:
-      c: 3ce9e07e
+      c: 0fd5fbc7
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d569: all'
-        - 'w.schlesinger-thousand-days-1965 838: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d569: 1'
+        - 'w.schlesinger-thousand-days-1965 838: 1'
+        - 'w.beschloss-crisis-years 569: 2'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:bartlett-charles]
     time_range:
       - 1962-12-05T14:00Z
@@ -2788,7 +2797,7 @@ entries:
     when: Dec.
     date: 1962-12
     thread: missile-crisis-settlement
-    c: 'Alsop and Bartlett, *Saturday Evening Post*, Dec. 8: Stevenson "wanted a Munich." Bartlett a Kennedy friend.{1} Stevenson stays.{2}'
+    c: 'Alsop and Bartlett, *Saturday Evening Post*, Dec. 8: Stevenson "wanted a Munich." Bartlett a Kennedy friend.{1} Stevenson stays.{2} The "nonadmiring" official says that at the Oct. 20 meeting "Adlai wanted a Munich. He wanted to trade the Turkish, Italian, and British missile bases for the Cuban bases." Stevenson had not mentioned Britain.{3}'
     n: 'News Conference, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926) (Dec. 12, 1962). [[w.schlesinger-thousand-days-1965]], 835–38; [[w.thomas-robert-kennedy]], 232 (Forrestal to Bartlett: Stevenson "wanted a Munich"; the article read by the President before it ran); [[w.schlesinger-robert-kennedy-and-his]], 507 n.* (Alsop and Bartlett''s article puts "dove" and "hawk" into circulation). [[w.fursenko-one-hell-of-a]], 321–22 (the article, Kennedy''s reading of the draft). To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-05-24.missile-crisis]]. Names: Alsop, Bartlett, Stevenson.'
     src:
       c: 64c13ef7
@@ -2798,7 +2807,41 @@ entries:
         - 'w.fursenko-one-hell-of-a 321–22: 1'
         - 'w.thomas-robert-kennedy 232: 1'
         - 'w.schlesinger-robert-kennedy-and-his 507 n.*: ?'
-    tags: [name:alsop-stewart, name:stevenson-adlai-e, name:kennedy-john-f, name:bartlett-charles, a:place:munich]
+    gloss:
+      - 'Harwood (1987): "It now appears that Stevenson was not the only ''dove'' at the White House during the crisis." ([[w.beschloss-crisis-years]], 569).'
+    tags: [name:alsop-stewart, name:stevenson-adlai-e, name:kennedy-john-f, name:bartlett-charles, a:place:munich, ok:fields-place]
+    conflict:
+      - field: n
+        ours: 'News Conference, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926) (Dec. 12, 1962). [[w.schlesinger-thousand-days-1965]], 835–38; [[w.thomas-robert-kennedy]], 232 (Forrestal to Bartlett: Stevenson "wanted a Munich"; the article read by the President before it ran); [[w.schlesinger-robert-kennedy-and-his]], 507 n.* (Alsop and Bartlett''s article puts "dove" and "hawk" into circulation). [[w.fursenko-one-hell-of-a]], 321–22 (the article, Kennedy''s reading of the draft). To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-05-24.missile-crisis]]. Names: Alsop, Bartlett, Stevenson.'
+        theirs: 'News Conference, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926) (Dec. 12, 1962). [[w.schlesinger-thousand-days-1965]], 835–38; [[w.thomas-robert-kennedy]], 232 (Forrestal to Bartlett: Stevenson "wanted a Munich"; the article read by the President before it ran); [[w.beschloss-crisis-years]], 569 and n.*; [[w.beschloss-crisis-years]], 569. [[w.fursenko-one-hell-of-a]], 321–22 (the article, Kennedy''s reading of the draft). Check: the date; Beschloss, 569, says the *Saturday Evening Post* published the article on Dec. 1; the issue is dated Dec. 8 (its note, 776). To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-05-24.missile-crisis]]. Names: Alsop, Bartlett, Stevenson.'
+        base: 'News Conference, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926) (Dec. 12, 1962). [[w.schlesinger-thousand-days-1965]], 835–38; [[w.thomas-robert-kennedy]], 232 (Forrestal to Bartlett: Stevenson "wanted a Munich"; the article read by the President before it ran). [[w.fursenko-one-hell-of-a]], 321–22 (the article, Kennedy''s reading of the draft). To check: [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-05-24.missile-crisis]]. Names: Alsop, Bartlett, Stevenson.'
+        from: git merge lists/cal/196212.yaml
+      - field: src
+        ours:
+          c: 64c13ef7
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2'
+            - 'w.schlesinger-thousand-days-1965 835–38: 1, 2'
+            - 'w.fursenko-one-hell-of-a 321–22: 1'
+            - 'w.thomas-robert-kennedy 232: 1'
+            - 'w.schlesinger-robert-kennedy-and-his 507 n.*: ?'
+        theirs:
+          c: 420ec758
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2'
+            - 'w.schlesinger-thousand-days-1965 835–38: 1, 2'
+            - 'w.fursenko-one-hell-of-a 321–22: 1'
+            - 'w.thomas-robert-kennedy 232: 1'
+            - 'w.beschloss-crisis-years 569 and n.*: 3'
+            - 'w.beschloss-crisis-years 569: 1, 2, 3'
+        base:
+          c: 64c13ef7
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2'
+            - 'w.schlesinger-thousand-days-1965 835–38: 1, 2'
+            - 'w.fursenko-one-hell-of-a 321–22: 1'
+            - 'w.thomas-robert-kennedy 232: 1'
+        from: git merge lists/cal/196212.yaml
   - id: cal.1962-12-06.vietnam
     when: Dec. 6
     date: '1962-12-06'
@@ -3174,6 +3217,17 @@ entries:
     also: [coal]
     c: A coal mine disaster; with that of April 25, 1963, it takes 59 lives.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119. CQ gives neither mine nor State.'
+  - id: cal.1962-12-06.missile-crisis-settlement
+    when: Dec. 6
+    date: '1962-12-06'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [press]
+    c: Washington, a black-tie dinner. Stevenson, looking and sounding drugged, introduces Kennedy as "the star of Mr. Khrushchev's new play hit in Moscow, 'A Funny Thing Happened to Me on the Way to Cuba'"; the audience roars; Kennedy, keeping his vow not to gloat in public, barely suppresses a smile and at the lectern ignores Stevenson.
+    n: '[[w.beschloss-crisis-years]], 569–70. To check: Remarks at the Joseph P. Kennedy, Jr., Foundation dinner, Dec. 6, 1962, *Public Papers* (cited by [[w.beschloss-crisis-years]], 569–70); film of the event, National Archives (cited by [[w.beschloss-crisis-years]], 569–70). See [[cal.1962-12.missile-crisis]]. Names: Stevenson, Kennedy, Khrushchev.'
+    gloss:
+      - 'Beschloss (1991): George Ball noticed that after the flap Stevenson went "through the motions, making speeches, yet with a feeling in his heart that it didn''t make any difference to the world if he fell over and had a heart attack". ([[w.beschloss-crisis-years]], 570).'
+    tags: [name:stevenson-adlai-e, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1962-12-06.european-community
     when: By Dec. 6
     date: '1962-12-06'
@@ -3686,6 +3740,14 @@ entries:
     c: 'Léopoldville: the Chamber refuses to lift Gbenye''s parliamentary immunity.'
     n: '[[w.ddf-1962]], II, no. 186, 490 n.2. Names: Gbenye.'
     tags: [name:gbenye-christophe, a:place:leopoldville]
+  - id: cal.1962-12-07.berlin-and-vienna
+    when: Dec. 7
+    date: '1962-12-07'
+    place: washington
+    thread: berlin-and-vienna
+    c: 'Bundy to Kennedy, on Mikoyan''s word that the Russians await "constructive proposals from the U.S." on Berlin: "I suspect he may have to wait quite a while."'
+    n: '[[w.beschloss-crisis-years]], 570. Made public: [[w.beschloss-crisis-years]] (1991). To check: Bundy to Kennedy, Dec. 7, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 570). See [[cal.1962-11-29.missile-crisis]]. Names: Bundy, Kennedy, Mikoyan.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:mikoyan-anastas]
   - id: cal.1962-12-07.middle-east-yemen
     when: Dec. 7
     date: '1962-12-07'
@@ -4952,14 +5014,15 @@ entries:
     place: moscow
     thread: missile-crisis-settlement
     also: [soviet-union, press]
-    c: 'Khrushchev to Kennedy: the commitments to be put in documents in New York;{1} the columnists "widely commenting on the confidential exchange of opinion," no accidental leak; if it goes on, "these channels will cease to be of use and may even cause harm."{2}'
-    n: '[FRUS 1961–63, VI, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v06/d83). [[w.fursenko-one-hell-of-a]], 322 (Dec. 10). Made public: FRUS 1961–63, VI (1996). Check: the day; Fursenko and Naftali give the oral communication as of Dec. 10. See [[cal.1962-12.missile-crisis]]. Names: Khrushchev, Kennedy.'
+    c: 'Khrushchev to Kennedy: the commitments to be put in documents in New York;{1} the columnists "widely commenting on the confidential exchange of opinion," no accidental leak; if it goes on, "these channels will cease to be of use and may even cause harm."{2} In the nine-page letter on Cuba and Berlin he promises to break the deadlock on a test ban.{3}'
+    n: '[FRUS 1961–63, VI, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v06/d83). [[w.fursenko-one-hell-of-a]], 322 (Dec. 10); [[w.beschloss-crisis-years]], 570. Made public: FRUS 1961–63, VI (1996). Check: the day; Fursenko and Naftali give the oral communication as of Dec. 10. See [[cal.1962-12.missile-crisis]]. Names: Khrushchev, Kennedy.'
     src:
-      c: a35569bb
+      c: cd648a4c
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d83: 1, 2'
         - 'w.fursenko-one-hell-of-a 322: 2'
         - 'via w.fursenko-one-hell-of-a 322 n.15: 2'
+        - 'w.beschloss-crisis-years 570: 3'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:new-york-city]
     time_range:
       - 1962-12-11T06:00Z
@@ -5306,6 +5369,15 @@ entries:
     c: 'The three advisers put questions, answered in part orally, a written reply held out, and ask again for a list of the NATO simple and reinforced alarm measures with their legal bases; Haeften will ask the Interior Minister for it. On Dec. 14 Carstens writes: the Allies should be left in no doubt that Bonn expects a formal waiver.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 481, 2057 and n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-12-11.west-germany-2]]. Names: d''Aumale, Darwin, Elbe, Haeften, Höcherl, Carstens. Check: the place.'
     tags: [name:christian-daumale, name:henry-galton-darwin, name:joachim-von-elbe, name:gerrit-von-haeften, name:hermann-hocherl, name:carstens-karl, a:place:bonn]
+  - id: cal.1962-12-11.missile-crisis-settlement
+    when: Dec. 11
+    date: '1962-12-11'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [cuba]
+    c: Rusk cables McCloy to remind the Russians that "if Cuba undertook new acts of aggression, the U.S. and other American republics could not be expected to be bound by no-invasion assurances."
+    n: '[[w.beschloss-crisis-years]], 567 n.*. Made public: [[w.beschloss-crisis-years]] (1991). To check: Rusk to McCloy, Dec. 11, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 567 n.*). Names: Rusk, McCloy.'
+    tags: [name:rusk-dean, name:mccloy-john-j]
   - id: cal.1962-12-11.india
     when: By Dec. 11
     date: '1962-12-11'
@@ -5563,10 +5635,10 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership]
-    c: Moscow.{1} Khrushchev, speaking to the Supreme Soviet, defends his course in the Cuban crisis and attacks China without naming it.{2} By the French editors' note he says the choice is peaceful coexistence or thermonuclear war, criticises the Albanians and Chinese, dogmatism being the chief danger, warns that patience on Berlin is running out and the treaty will be signed even against the West, and presses Kennedy to keep his no-invasion promise, hinting at measures of his own if not. He also asks why China advanced on India and welcomes its initiative.{3}
+    c: Moscow.{1} Khrushchev, speaking to the Supreme Soviet, defends his course in the Cuban crisis and attacks China without naming it.{2} By the French editors' note he says the choice is peaceful coexistence or thermonuclear war, criticises the Albanians and Chinese, dogmatism being the chief danger, warns that patience on Berlin is running out and the treaty will be signed even against the West, and presses Kennedy to keep his no-invasion promise, hinting at measures of his own if not. He also asks why China advanced on India and welcomes its initiative. He retorts on China and the crisis.{3}
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 499, 504 (Khrushchev''s speech to the Supreme Soviet, Dec. 12; Wu reads it as a reversal of his stand of Oct. 13 and of the *Pravda* editorial of Oct. 25, which had backed China, and as the start of a new wave against China); [[w.mao-zedong-zhuan]], V, ch. 71 (Dec. 12: Khrushchev at the Supreme Soviet blames China for its stand in the Sino-Indian conflict and the Caribbean crisis, the signal for another round of attacks on the CCP). [[w.qian-xiangli-lishi-de-bianju]], 341–42 (Khrushchev at the Supreme Soviet, Dec. 12; his hint that China began the Sino-Indian war); [[w.watt-survey-of-international-affairs]], 318 (the first ex cathedra justification of the Cuban venture; Khrushchev "satisfied" with its outcome, a "few score" rockets a defensive move; the sentence runs on to 319, not read); [[w.ddf-1962]], II, no. 197, 526 n.2. [[w.ddf-1962]], II, no. 200, 536 n.4 (Moscow telegrams of Dec. 13, not printed). [[w.taubman-khrushchev]], 578; [[w.taubman-khrushchev]], 578 (the speech: the invasion prevented, the war overcome, "Reason triumphed"). See [[cal.1962-10-13.soviet-union]]. Names: Khrushchev.'
     src:
-      c: 7413cf04
+      c: 8aefead8
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 499, 504: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
@@ -5576,6 +5648,16 @@ entries:
         - 'w.ddf-1962 II, no. 200, 536 n.4: ?'
         - 'w.taubman-khrushchev 578: ?'
     tags: [polity:prc, name:khrushchev-nikita-s, a:place:moscow, a:polity:prc, a:place:berlin, a:polity:in, a:polity:cu, a:polity:fr]
+  - id: cal.1962-12-12.soviet-union-4
+    when: Dec. 12
+    date: '1962-12-12'
+    place: moscow
+    thread: soviet-union
+    also: [china-leadership]
+    part_of: cal.1962-12-12.soviet-union
+    c: To the Chinese Khrushchev retorts that they tolerate "foul-smelling" Hong Kong and Macao; had the "loudmouths" been heeded, a new world war would have killed tens of millions and Cuba ceased to exist. Americans felt "the scorching breath of thermonuclear war", and in the elections blackballed aggressive politicians, first Nixon the "warmonger." Western intelligence reports that 35 to 40 officers boycott the session.
+    n: '[[w.beschloss-crisis-years]], 571. See [[cal.1962-12-12.soviet-union]]. Names: Khrushchev, Nixon.'
+    tags: [name:khrushchev-nikita-s, name:nixon-richard-m]
   - id: cal.1962-12-12.soviet-union-3
     when: Dec. 12
     date: '1962-12-12'
@@ -6626,10 +6708,10 @@ entries:
     place: washington
     thread: missile-crisis-settlement
     also: [soviet-union]
-    c: 'Kennedy to Khrushchev: he values the confidential channels, though "dangerously misleading information" came through them before the crisis; what the papers print is not the government''s policy; "I have some friends among newspapermen, but no spokesmen."{1} Bolshakov''s going: "I am sorry to learn that he is returning to Moscow."{2} On the test ban he asks "what you think about the position of the people in Peking," and he disputes Khrushchev''s view that a Berlin agreement is nearly at hand.{3}'
+    c: 'Kennedy to Khrushchev: he values the confidential channels, though "dangerously misleading information" came through them before the crisis; what the papers print is not the government''s policy; "I have some friends among newspapermen, but no spokesmen."{1} Bolshakov''s going: "I am sorry to learn that he is returning to Moscow."{2} On the test ban he asks "what you think about the position of the people in Peking," and he disputes Khrushchev''s view that a Berlin agreement is nearly at hand. He writes too of channels and testing.{3}'
     n: '[FRUS 1961–63, VI, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v06/d84). [[w.fursenko-one-hell-of-a]], 323 (the words on Bolshakov); [[w.taubman-khrushchev]], 584 (the test ban question put at last, on Dec. 14, after letters of Nov. 3, 6 and 15 that scarcely or not at all raise the wider agenda); [[w.taubman-khrushchev]], 584. Reply to [[cal.1962-12-11.missile-crisis]]. To check: FRUS 1961–63, VI, 233, 238–40 (cited by [[w.taubman-khrushchev]], 584 nn.29–30). Names: Kennedy, Khrushchev, Bolshakov.'
     src:
-      c: 299b0ce7
+      c: 7d7bc0aa
       rows:
         - 'w.fursenko-one-hell-of-a 323: 2'
         - 'via w.fursenko-one-hell-of-a 323 n.18: 2'
@@ -6642,6 +6724,16 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1962-12-14.missile-crisis-settlement
+    when: Dec. 14
+    date: '1962-12-14'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [soviet-union]
+    part_of: cal.1962-12-14.missile-crisis
+    c: Kennedy writes of the "final stage of the Cuban affair"; a Soviet diplomat has used a private television network's representative as a channel, and the press competes for news; he looks forward to proposals on testing.
+    n: '[[w.beschloss-crisis-years]], 572. See [[cal.1962-12-14.missile-crisis]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1962-12-14.congo
     when: Dec. 14
     date: '1962-12-14'
@@ -7390,12 +7482,13 @@ entries:
     date: '1962-12-15'
     thread: cuba
     also: [robert-kennedy]
-    c: 'For the prisoners'' ransom: Agriculture, the Red Cross, Justice and Donovan''s committee confer on milk. Freeman grants the Red Cross up to fifty million pounds of surplus milk, under section 1431 of title 7, and asks the President''s approval. That evening Robert Kennedy reports the President approves.'
-    n: '[[w.navasky-kennedy-justice]], 342–43 (from Katzenbach to Bundy, Jan. 4, 1963). See [[cal.1962-12-23.cuba]]. Names: Donovan, Freeman, Robert Kennedy, Kennedy. Check: the day of Freeman''s letter and of the President''s approval (Katzenbach: "later the same evening").'
+    c: 'For the prisoners'' ransom: Agriculture, the Red Cross, Justice and Donovan''s committee confer on milk. Freeman grants the Red Cross up to fifty million pounds of surplus milk, under section 1431 of title 7, and asks the President''s approval. That evening Robert Kennedy reports the President approves.{1} The Agriculture Department gives nine million dollars in powdered milk.{2}'
+    n: '[[w.navasky-kennedy-justice]], 342–43 (from Katzenbach to Bundy, Jan. 4, 1963); [[w.beschloss-crisis-years]], 574. See [[cal.1962-12-23.cuba]]. Names: Donovan, Freeman, Robert Kennedy, Kennedy. Check: the day of Freeman''s letter and of the President''s approval (Katzenbach: "later the same evening").'
     src:
-      c: e1d1f0a6
+      c: 5c4e84b7
       rows:
-        - 'w.navasky-kennedy-justice 342–43: all'
+        - 'w.navasky-kennedy-justice 342–43: 1'
+        - 'w.beschloss-crisis-years 574: 2'
     tags: [name:donovan-james-b, name:freeman-orville-l, name:kennedy-robert-f, name:kennedy-john-f, a:polity:cu]
     time_range:
       - 1962-12-15T14:00Z
@@ -7427,13 +7520,14 @@ entries:
     date: '1962-12-15'
     thread: transition-and-staff
     also: [press]
-    c: 'Philip Graham of the *Washington Post* to Kennedy, by letter, after the President has spoken to him of superseding Rusk by McNamara: "Defense needs action, movement"; "In State, energy and dynamism can be specious qualities." He has learned "the value of wisdom, slowness and the kind of calm sense owned by a handful of men such as David Bruce."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 441. Check: the day of Kennedy''s talk with Graham ("late in 1962"). To check: Philip L. Graham to Kennedy, Dec. 15, 1962, JFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 441 n.102). Names: Kennedy, Rusk, McNamara, Bruce.'
+    c: 'Philip Graham of the *Washington Post* to Kennedy, by letter, after the President has spoken to him of superseding Rusk by McNamara: "Defense needs action, movement"; "In State, energy and dynamism can be specious qualities." He has learned "the value of wisdom, slowness and the kind of calm sense owned by a handful of men such as David Bruce."{1} Kennedy had spoken with Graham about getting McNamara the 1968 nomination; Graham writes that he "might (just might) be ready to be a Tribune of the People in six (or sixteen) years."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 441; [[w.beschloss-crisis-years]], 643. Check: the day of Kennedy''s talk with Graham ("late in 1962"). To check: Philip L. Graham to Kennedy, Dec. 15, 1962, JFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 441 n.102). Names: Kennedy, Rusk, McNamara, Bruce.'
     src:
-      c: 86e87b6f
+      c: dd6bdd46
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 441: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 441 n.102: all'
+        - 'w.schlesinger-robert-kennedy-and-his 441: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 441 n.102: 1'
+        - 'w.beschloss-crisis-years 643: 2'
     tags: [name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:bruce-david-k-e]
   - id: cal.1962-12-15.china-leadership
     when: Dec. 15
@@ -8168,10 +8262,10 @@ entries:
     place: washington
     thread: broadcasting
     also: [press]
-    c: '"After Two Years."{1} An hour with three network correspondents.{2} Scheske quotes Kennedy, the Americans by his account irritated at European criticism: "So the nuclear age is a very dangerous period, and that is why I frequently read these speeches about who must do this and that. But I think they ought to just look at what we are talking about."{3}'
-    n: 'Television and Radio Interview: "After Two Years—a Conversation with the President", [1962 Pub. Papers 889](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=949) (Dec. 17, 1962). [[w.reeves-president-kennedy]], 436–37; [[w.branch-parting-the-waters]], 684–85; [[w.sorensen-kennedy]], 600 (West Berlin "a vital interest to us"); [[w.odonnell-johnny-we-hardly-knew]], 391 (Kennedy in his office interviewed by the White House correspondents of the three networks, Vanocur, Lawrence and Herman, "two months after the Cuban missile crisis": "I think we ought to be rather pleased with ourselves this Christmas"; not the day, the title or the length); [[w.salinger-with-kennedy]], 114–15 (the hour in his own office with Lawrence of ABC, Herman of CBS and Vanocur of NBC, on all networks, evening; Lawrence''s question and the answer; the title given as "A Conversation with the President"); [[w.chang-friends-and-enemies]], 235 n.12 (Kennedy links the worsening of Sino-Soviet relations to the American stand in the missile crisis; [1962 Pub. Papers 901–2](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf)); [[w.akten-zur-auswartigen-politik]], no. 500, 2118. [[w.sorensen-kennedy]], 328, 416. See [[cal.1961-01-25.press-and-broadcasting]].'
+    c: '"After Two Years."{1} An hour with three network correspondents.{2} Scheske quotes Kennedy, the Americans by his account irritated at European criticism: "So the nuclear age is a very dangerous period, and that is why I frequently read these speeches about who must do this and that. But I think they ought to just look at what we are talking about."{3} Castro gave way on the bombers, the President says, because he "could not permit us to indefinitely continue widespread flights over his island at two hundred feet every day."{4}'
+    n: 'Television and Radio Interview: "After Two Years—a Conversation with the President", [1962 Pub. Papers 889](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=949) (Dec. 17, 1962). [[w.reeves-president-kennedy]], 436–37; [[w.branch-parting-the-waters]], 684–85; [[w.sorensen-kennedy]], 600 (West Berlin "a vital interest to us"); [[w.odonnell-johnny-we-hardly-knew]], 391 (Kennedy in his office interviewed by the White House correspondents of the three networks, Vanocur, Lawrence and Herman, "two months after the Cuban missile crisis": "I think we ought to be rather pleased with ourselves this Christmas"; not the day, the title or the length); [[w.salinger-with-kennedy]], 114–15 (the hour in his own office with Lawrence of ABC, Herman of CBS and Vanocur of NBC, on all networks, evening; Lawrence''s question and the answer; the title given as "A Conversation with the President"); [[w.chang-friends-and-enemies]], 235 n.12 (Kennedy links the worsening of Sino-Soviet relations to the American stand in the missile crisis; [1962 Pub. Papers 901–2](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf)); [[w.akten-zur-auswartigen-politik]], no. 500, 2118. [[w.sorensen-kennedy]], 328, 416; [[w.beschloss-crisis-years]], 560. See [[cal.1961-01-25.press-and-broadcasting]].'
     src:
-      c: 8aa78041
+      c: 5691335a
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=949: 1, 2'
         - 'w.reeves-president-kennedy 436–37: 1, 2'
@@ -8183,6 +8277,7 @@ entries:
         - 'w.salinger-with-kennedy 114–15: 2'
         - 'w.chang-friends-and-enemies 235 n.12: ?'
         - 'w.akten-zur-auswartigen-politik no. 500, 2118: 3'
+        - 'w.beschloss-crisis-years 560: 4'
     tags: [name:kennedy-john-f]
     short: '"After Two Years"'
   - id: cal.1962-12-17.georgia-atlanta
@@ -8543,8 +8638,13 @@ entries:
     follows:
       - cal.1962-12-17.soviet-union-culture-29
     part_of: cal.1962-12-17.soviet-union-leadership
-    c: 'Khrushchev: the miners opposed the Yuzovka pogrom he saw as a child; more Slavs than Jews died, why sow discord; no antisemitism now, though Stalin harboured it; many Jews in leadership would breed it, as he told Bierut; Rakosi erred; Poland and Hungary ended in disaster. Shostakovich''s music to Yevtushenko''s verse may feed it; nations will merge, but time is needed; justice-seeking may be nationalism; Ehrenburg is mistaken to raise it.'
-    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 547–49 (VII, doc. 9). Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-29]], as printed. Names: Khrushchev, Stalin, Bierut, Rakosi, Shostakovich, Yevtushenko, Ehrenburg.'
+    c: 'Khrushchev: the miners opposed the Yuzovka pogrom he saw as a child; more Slavs than Jews died, why sow discord; no antisemitism now, though Stalin harboured it; many Jews in leadership would breed it, as he told Bierut; Rakosi erred; Poland and Hungary ended in disaster. Shostakovich''s music to Yevtushenko''s verse may feed it; nations will merge, but time is needed; justice-seeking may be nationalism; Ehrenburg is mistaken to raise it.{1} At Ilyichev''s denunciation of *Babi Yar*, artists guffaw at the claim of no anti-Semitism.{2}'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 547–49 (VII, doc. 9); [[w.beschloss-crisis-years]], 580. Made public: 2009. See [[cal.1962-12-17.soviet-union-leadership]]. The order: after [[cal.1962-12-17.soviet-union-culture-29]], as printed. Names: Khrushchev, Stalin, Bierut, Rakosi, Shostakovich, Yevtushenko, Ehrenburg, Ilyichev. Check: Beschloss, 580, gives another account of the words: "Too many Jews in power always cause trouble. That is what happened in Hungary in 1956, and we had to go in and straighten out the mess."'
+    src:
+      c: b830dec9
+      rows:
+        - 'w.khrushchev-dva-tsveta-vremeni II, 547–49: ?'
+        - 'w.beschloss-crisis-years 580: 2'
     tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:boleslaw-bierut, name:rakosi-matyas, name:shostakovich, name:yevtushenko, name:ehrenburg, polity:ussr, polity:pl, polity:hu, a:polity:pl, a:polity:hu]
   - id: cal.1962-12-17.soviet-union-culture-31
     when: Dec. 17
@@ -9725,10 +9825,10 @@ entries:
     date: '1962-12-19'
     place: moscow
     thread: testing
-    c: Khrushchev offers two or three on-site inspections a year.{1} Washington wants more.{2} He also proposes, on a Pugwash idea, automatic seismic stations as a further check on underground tests, three in the Soviet Union (East Siberia and Kazakhstan), their equipment changeable with foreign personnel taking part, and three in the United States.{3}
-    n: 'FRUS 1961–63, VI, docs. [85](https://history.state.gov/historicaldocuments/frus1961-63v06/d85) (Khrushchev''s letter); [87](https://history.state.gov/historicaldocuments/frus1961-63v06/d87) (the reply, Dec. 28). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 341; [[w.fursenko-khrushchevs-cold-war]], 507–08 (three inspections, "a concession for the president"; "a very big concession because it allows for spies"); [[w.poole-joint-chiefs-of-staff]], 100; [[w.prezidium-tsk-kpss-1954]], I, 1131–32 n.1; [[w.taubman-khrushchev]], 583–84 (the partway offer on inspections, and Khrushchev''s account of Dean''s three or four). [[w.sorensen-kennedy]], 728. Made public: [[w.sorensen-kennedy]], 728 (1965). To check: [[w.seaborg-kennedy-khrushchev-and-the]]; [[w.cousins-improbable-triumvirate]], 76; Glenn T. Seaborg, *Kennedy, Khrushchev and the Test Ban*, 178–81 (cited by [[w.taubman-khrushchev]], 584 n.27). See [[cal.1961-09-01.testing]]. Names: Khrushchev.'
+    c: 'Khrushchev offers two or three on-site inspections a year.{1} Washington wants more.{2} He also proposes, on a Pugwash idea, automatic seismic stations as a further check on underground tests, three in the Soviet Union (East Siberia and Kazakhstan), their equipment changeable with foreign personnel taking part, and three in the United States.{3} He writes: "Now we have untied our hands to engage closely on other urgent international matters"; time to end testing "once and for all"; the Senate requires inspections, and he meets it halfway; Dean told Kuznetsov two to four.{4}'
+    n: 'FRUS 1961–63, VI, docs. [85](https://history.state.gov/historicaldocuments/frus1961-63v06/d85) (Khrushchev''s letter); [87](https://history.state.gov/historicaldocuments/frus1961-63v06/d87) (the reply, Dec. 28). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 341; [[w.fursenko-khrushchevs-cold-war]], 507–08 (three inspections, "a concession for the president"; "a very big concession because it allows for spies"); [[w.poole-joint-chiefs-of-staff]], 100; [[w.prezidium-tsk-kpss-1954]], I, 1131–32 n.1; [[w.taubman-khrushchev]], 583–84 (the partway offer on inspections, and Khrushchev''s account of Dean''s three or four); [[w.beschloss-crisis-years]], 572. [[w.sorensen-kennedy]], 728. Made public: [[w.sorensen-kennedy]], 728 (1965). To check: [[w.seaborg-kennedy-khrushchev-and-the]]; [[w.cousins-improbable-triumvirate]], 76; Glenn T. Seaborg, *Kennedy, Khrushchev and the Test Ban*, 178–81 (cited by [[w.taubman-khrushchev]], 584 n.27). See [[cal.1961-09-01.testing]]. Names: Khrushchev, Dean, Kuznetsov.'
     src:
-      c: e25a15a1
+      c: f5b86caf
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d85: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 341: 1, 2'
@@ -9741,7 +9841,8 @@ entries:
         - 'w.poole-joint-chiefs-of-staff 100: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1131–32 n.1: 3'
         - 'w.taubman-khrushchev 583–84: ?'
-    tags: [name:khrushchev-nikita-s, a:place:washington, a:place:pugwash, a:polity:ussr, a:place:siberia, a:place:kazakhstan, a:polity:us]
+        - 'w.beschloss-crisis-years 572: 4'
+    tags: [name:khrushchev-nikita-s, a:place:washington, a:place:pugwash, a:polity:ussr, a:place:siberia, a:place:kazakhstan, a:polity:us, name:dean-arthur-h, name:kuznetsov-vasily-v]
     time_range:
       - 1962-12-19T06:00Z
       - 1962-12-19T14:00Z
@@ -11519,7 +11620,7 @@ entries:
     follows:
       - cal.1962-12-23.cuba
     c: After four flights, 426 men out, Castro demands the $2,925,000 pledged for the wounded, by 3 p.m. the next afternoon or the rest stay. It is Sunday, the banks closed.
-    n: '[[w.guthman-we-band-of-brothers]], 136 ("It was Sunday, and all the banks were closed"; the four flights began in the late afternoon of Dec. 23, 135–36); [[w.schlesinger-robert-kennedy-and-his]], 537 (half the remaining prisoners loaded, the Cubans hold the rest until the $2.9 million unpaid for the April release comes; not the flights, the hour or the figure $1,925,000). Check: the hour of the demand: Guthman gives none. Check: O''Donnell, 311–12, has the demand "at the last minute, only a few days before the Christmas Eve deadline," of "another $2,900,000 in cash." Split under R17 and R25b. See [[cal.1962-12-23.cuba]]. Names: Castro.'
+    n: '[[w.guthman-we-band-of-brothers]], 136 ("It was Sunday, and all the banks were closed"; the four flights began in the late afternoon of Dec. 23, 135–36); [[w.schlesinger-robert-kennedy-and-his]], 537 (half the remaining prisoners loaded, the Cubans hold the rest until the $2.9 million unpaid for the April release comes; not the flights, the hour or the figure $1,925,000); [[w.beschloss-crisis-years]], 574. Check: the hour of the demand: Guthman gives none. Check: O''Donnell, 311–12, has the demand "at the last minute, only a few days before the Christmas Eve deadline," of "another $2,900,000 in cash." Split under R17 and R25b. See [[cal.1962-12-23.cuba]]. Names: Castro.'
     tags: [name:castro-fidel, ok:fields-time]
   - id: cal.1962-12-23.mali
     when: Dec. 23
@@ -11550,21 +11651,28 @@ entries:
     thread: cuba
     follows:
       - cal.1962-12-24.cuba-6
-    c: Kennedy calls Cardinal Cushing, who pledges $1 million, and General Clay, who raises the other $1,925,000 and signs a personal note for it.{3} At the President's suggestion, Kennedy asks Cushing for a million before the day is over; by Cushing's account he calls back that afternoon, within three hours, the money to be at the White House before six.{4} Cushing is a sponsor of the Families Committee, Clay head of its fund-raising.{5}
-    n: '[[w.guthman-we-band-of-brothers]], 136; [[w.schlesinger-robert-kennedy-and-his]], 537 (Robert Kennedy turns to Cushing, who raises $1 million in a few hours from Latin American friends; Clay raises the rest on his personal note; not the flights, the hour, the figure $1,925,000 or the calls of Nolan and Williams); [[w.odonnell-johnny-we-hardly-knew]], 311–12 (Cushing''s account: Robert Kennedy telephones him, at the President''s suggestion, to ask for a million dollars before the day is over, to get the prisoners out before Christmas; he calls back in three hours with the money, to be delivered to the White House before six that night; Robert Kennedy had raised $1,900,000 with the help of General Clay; not Nolan and Williams''s calls, the flights, the hour or Katzenbach); [[w.odonnell-johnny-we-hardly-knew]], 311. The order: after [[cal.1962-12-24.cuba-6]], [[w.guthman-we-band-of-brothers]], 136 ("Bob immediately made two phone calls"). To check: Richard Cardinal Cushing, recorded interview by Jean Stein, n.d., 3, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 537 n.16). See [[cal.1962-12-23.cuba]]. Names: Robert Kennedy, Clay, Cushing. Check: the hour of the calls to Cushing and Clay.'
+    c: Kennedy calls Cardinal Cushing, who pledges $1 million, and General Clay, who raises the other $1,925,000 and signs a personal note for it.{3} At the President's suggestion, Kennedy asks Cushing for a million before the day is over; by Cushing's account he calls back that afternoon, within three hours, the money to be at the White House before six.{4} Cushing is a sponsor of the Families Committee, Clay head of its fund-raising.{5} Cushing raises his million from "Latin American friends," promising repayment in three months; Clay helps to raise the rest, and no list of contributors is ever released.{6}
+    n: '[[w.guthman-we-band-of-brothers]], 136; [[w.schlesinger-robert-kennedy-and-his]], 537 (Robert Kennedy turns to Cushing, who raises $1 million in a few hours from Latin American friends; Clay raises the rest on his personal note; not the flights, the hour, the figure $1,925,000 or the calls of Nolan and Williams); [[w.odonnell-johnny-we-hardly-knew]], 311–12 (Cushing''s account: Robert Kennedy telephones him, at the President''s suggestion, to ask for a million dollars before the day is over, to get the prisoners out before Christmas; he calls back in three hours with the money, to be delivered to the White House before six that night; Robert Kennedy had raised $1,900,000 with the help of General Clay; not Nolan and Williams''s calls, the flights, the hour or Katzenbach); [[w.odonnell-johnny-we-hardly-knew]], 311; [[w.beschloss-crisis-years]], 574. The order: after [[cal.1962-12-24.cuba-6]], [[w.guthman-we-band-of-brothers]], 136 ("Bob immediately made two phone calls"). To check: Richard Cardinal Cushing, recorded interview by Jean Stein, n.d., 3, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 537 n.16). See [[cal.1962-12-23.cuba]]. Names: Robert Kennedy, Clay, Cushing. Check: the hour of the calls to Cushing and Clay.'
     src:
-      c: '23091412'
+      c: 156d1cd7
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 537: ?'
         - 'w.odonnell-johnny-we-hardly-knew 311–12: ?'
         - 'w.odonnell-johnny-we-hardly-knew 311: 4'
         - 'w.guthman-we-band-of-brothers 136: 3, 5'
+        - 'w.beschloss-crisis-years 574: 6'
     tags: [name:kennedy-robert-f, name:clay-lucius-d, name:cushing-richard-g, a:polity:cu]
     variants:
       - unit: '3'
         witness: w.odonnell-johnny-we-hardly-knew
         reads: Cushing promises the million at the White House "before six o'clock that night"; General Clay, in the Attorney General's office "the next morning," signs a note for $2,900,000; the prisoners are released "that afternoon" and flown to Miami
         at: 311–12
+    time_range:
+      - 1962-12-24T17:00Z
+      - 1962-12-24T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+    range_basis: record
   - id: cal.1962-12-24.cuba
     when: Dec. 24
     date: '1962-12-24'
@@ -11723,9 +11831,14 @@ entries:
     thread: cuba
     follows:
       - cal.1962-12-24.cuba-5
-    c: Christmas Eve, 9:30 p.m. The last plane of the Bay of Pigs prisoners, with the brigade's leaders Pepe San Roman, Artime and Oliva, lands in Miami.
-    n: '[[w.guthman-we-band-of-brothers]], 136 ("9:30 p.m., Christmas Eve"). The order: after [[cal.1962-12-24.cuba-5]], [[w.guthman-we-band-of-brothers]], 136 (the bank''s word comes before the 3 p.m. deadline, the last plane lands at 9:30 p.m.). See [[cal.1962-12-24.cuba-2]]. Names: San Roman, Artime.'
-    tags: [name:san-roman-jose-perez, name:artime-manuel, a:place:bay-of-pigs, a:place:miami]
+    c: 'Christmas Eve, 9:30 p.m. The last plane of the Bay of Pigs prisoners, with the brigade''s leaders Pepe San Roman, Artime and Oliva, lands in Miami.{1} Robert Kennedy: "All right . . . what about Hoffa?"{2}'
+    n: '[[w.guthman-we-band-of-brothers]], 136 ("9:30 p.m., Christmas Eve"); [[w.beschloss-crisis-years]], 574. The order: after [[cal.1962-12-24.cuba-5]], [[w.guthman-we-band-of-brothers]], 136 (the bank''s word comes before the 3 p.m. deadline, the last plane lands at 9:30 p.m.). See [[cal.1962-12-24.cuba-2]]. Names: San Roman, Artime, Robert Kennedy, Hoffa.'
+    src:
+      c: 2ceff145
+      rows:
+        - 'w.guthman-we-band-of-brothers 136: ?'
+        - 'w.beschloss-crisis-years 574: 2'
+    tags: [name:san-roman-jose-perez, name:artime-manuel, a:place:bay-of-pigs, a:place:miami, name:kennedy-robert-f, name:hoffa-james-r]
     time_zone: America/New_York
   - id: cal.1962-12-24.cuba-5
     when: Dec. 24
@@ -13395,14 +13508,15 @@ entries:
     when: Dec. 28
     date: '1962-12-28'
     thread: testing
-    c: 'Kennedy answers Khrushchev''s Dec. 19 letter: he notes the weight of the proposals for removing the differences and suggests that representatives of both meet; the Soviet government receives the idea well.{1} He informs Khrushchev that the United States still insists on eight to ten on-site inspections a year.{2}'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1132 n.1 (the editors'' note); [[w.taubman-khrushchev]], 584 (eight to ten inspections a year); [[w.taubman-khrushchev]], 584. Names: Kennedy, Khrushchev.'
+    c: 'Kennedy answers Khrushchev''s Dec. 19 letter: he notes the weight of the proposals for removing the differences and suggests that representatives of both meet; the Soviet government receives the idea well.{1} He informs Khrushchev that the United States still insists on eight to ten on-site inspections a year.{2} He writes that there "appears to be some misunderstanding": the only number Dean gave was eight to ten, a "considerable decrease" from twelve to twenty, which he had hoped the Soviet side would "match." Khrushchev is infuriated.{3}'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1132 n.1 (the editors'' note); [[w.taubman-khrushchev]], 584 (eight to ten inspections a year); [[w.taubman-khrushchev]], 584; [[w.beschloss-crisis-years]], 572. Names: Kennedy, Khrushchev, Dean.'
     src:
-      c: 382e958f
+      c: fc025486
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1132 n.1: ?'
         - 'w.taubman-khrushchev 584: 2'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:us]
+        - 'w.beschloss-crisis-years 572: 3'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:us, name:dean-arthur-h]
   - id: cal.1962-12-28.missile-crisis-settlement-2
     when: Dec. 28
     date: '1962-12-28'
@@ -13624,13 +13738,29 @@ entries:
     date: '1962-12-29'
     place: miami
     thread: cuba
-    c: 'Orange Bowl.{1} Kennedy takes the brigade''s flag: "This flag will be returned to this brigade in a free Havana."{2} Aware of the exiles'' bitterness since the Bay of Pigs, Kennedy means to convince them of his loyalty.{4} The 1,200 men of Brigade 2506 he welcomes were ransomed after almost 20 months in prison;{6} some in the cheering crowd resent what they take for political hypocrisy. It is later claimed the feeling nearly stops the flag presentation, and alleged, wrongly, that the flag is a replica.{7}'
+    c: 'Orange Bowl. Kennedy takes the brigade''s flag: "This flag will be returned to this brigade in a free Havana." Aware of the exiles'' bitterness since the Bay of Pigs, Kennedy means to convince them of his loyalty. The 1,200 men of Brigade 2506 he welcomes were ransomed after almost 20 months in prison; some in the cheering crowd resent what they take for political hypocrisy. It is later claimed the feeling nearly stops the flag presentation, and alleged, wrongly, that the flag is a replica. Jacqueline Kennedy speaks to the men in Spanish.'
+    cuts:
+      -
+        - 12
+        - '1'
+      -
+        - 109
+        - '2'
+      -
+        - 211
+        - '4'
+      -
+        - 301
+        - '6'
+      -
+        - 493
+        - '7'
     cut_from:
       '4': '3'
       '5': '3'
       '6': '5'
       '7': '5'
-    n: 'Remarks in Miami at the Presentation of the Flag of the Cuban Invasion Brigade, [1962 Pub. Papers 911](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=971) (Dec. 29, 1962). [[w.schlesinger-robert-kennedy-and-his]], 538 (the promise, not in the script; Rusk, Bundy and O''Donnell against the trip, by O''Donnell''s account); [[w.navasky-kennedy-justice]], 347 (the President at the Orange Bowl); [[w.sorensen-kennedy]], 308 n.4; [[w.branch-parting-the-waters]], 687; [[w.thomas-robert-kennedy]], 238 (the brigade''s flag to be returned "in a free Havana"; Robert Kennedy for the President''s going, Bundy and Rusk against); [[w.odonnell-johnny-we-hardly-knew]], 312–13 (the Orange Bowl; Jackie''s speech in Spanish; the flag: "this flag will be returned to this brigade in a free Havana"; Kennedy came away "in a much happier frame of mind"; the advice to stay away from O''Donnell, Rusk and Bundy, and Robert Kennedy''s to go); [[w.hsca-final-report]], 131; [[w.hsca-final-report]], 28; [[w.prezidium-tsk-kpss-1954]], III, 485. [[w.reeves-president-kennedy]], 444–45. [[w.fursenko-one-hell-of-a]], 319–20. Check: [[w.hsca-final-report]], 28 gives over 1,000 Cubans, and the pledge as the flag''s return in "a free Cuba.". See [[cal.1961-04-15.cuba]].'
+    n: 'Remarks in Miami at the Presentation of the Flag of the Cuban Invasion Brigade, [1962 Pub. Papers 911](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=971) (Dec. 29, 1962). [[w.schlesinger-robert-kennedy-and-his]], 538 (the promise, not in the script; Rusk, Bundy and O''Donnell against the trip, by O''Donnell''s account); [[w.navasky-kennedy-justice]], 347 (the President at the Orange Bowl); [[w.sorensen-kennedy]], 308 n.4; [[w.branch-parting-the-waters]], 687; [[w.thomas-robert-kennedy]], 238 (the brigade''s flag to be returned "in a free Havana"; Robert Kennedy for the President''s going, Bundy and Rusk against); [[w.odonnell-johnny-we-hardly-knew]], 312–13 (the Orange Bowl; Jackie''s speech in Spanish; the flag: "this flag will be returned to this brigade in a free Havana"; Kennedy came away "in a much happier frame of mind"; the advice to stay away from O''Donnell, Rusk and Bundy, and Robert Kennedy''s to go); [[w.hsca-final-report]], 131; [[w.hsca-final-report]], 28; [[w.prezidium-tsk-kpss-1954]], III, 485. [[w.reeves-president-kennedy]], 444–45. [[w.fursenko-one-hell-of-a]], 319–20. Check: [[w.hsca-final-report]], 28 gives over 1,000 Cubans, and the pledge as the flag''s return in "a free Cuba.". See [[cal.1961-04-15.cuba]]. Names: Jacqueline Kennedy.'
     src:
       c: a3e72106
       rows:
@@ -13649,7 +13779,114 @@ entries:
         - 'via w.hsca-final-report 131 n.22: 4'
         - 'via w.hsca-final-report 131 n.23: 6'
         - 'via w.hsca-final-report 131 n.25: 7'
-    tags: [name:kennedy-john-f, a:place:havana, a:place:bay-of-pigs]
+    tags: [name:kennedy-john-f, a:place:havana, a:place:bay-of-pigs, name:kennedy-jacqueline]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 12
+            - '1'
+          -
+            - 109
+            - '2'
+          -
+            - 211
+            - '4'
+          -
+            - 301
+            - '6'
+          -
+            - 493
+            - '7'
+        theirs:
+          -
+            - 12
+            - '1'
+          -
+            - 109
+            - '2'
+          -
+            - 542
+            - '3'
+        base:
+          -
+            - 12
+            - '1'
+          -
+            - 109
+            - '2'
+          -
+            - 493
+            - '3'
+        from: git merge lists/cal/196212.yaml
+      - field: cut_from
+        ours:
+          '4': '3'
+          '5': '3'
+          '6': '5'
+          '7': '5'
+        theirs: null
+        base: null
+        from: git merge lists/cal/196212.yaml
+      - field: src
+        ours:
+          c: a3e72106
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=971: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 538: 2'
+            - 'w.reeves-president-kennedy 444–45: 1, 2'
+            - 'w.fursenko-one-hell-of-a 319–20: 2'
+            - 'w.navasky-kennedy-justice 347: 1'
+            - 'w.sorensen-kennedy 308 n.4: 1, 2'
+            - 'w.branch-parting-the-waters 687: 1, 2'
+            - 'w.thomas-robert-kennedy 238: 1, 2'
+            - 'w.odonnell-johnny-we-hardly-knew 312–13: 1, 2'
+            - 'w.hsca-final-report 131: 4, 6, 7'
+            - 'w.hsca-final-report 28: 1, 2, 4, 6, 7'
+            - 'w.prezidium-tsk-kpss-1954 III, 485: 1, 2'
+            - 'via w.hsca-final-report 131 n.22: 4'
+            - 'via w.hsca-final-report 131 n.23: 6'
+            - 'via w.hsca-final-report 131 n.25: 7'
+        theirs:
+          c: 86fbbc97
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=971: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 538: 2'
+            - 'w.reeves-president-kennedy 444–45: 1, 2'
+            - 'w.fursenko-one-hell-of-a 319–20: 2'
+            - 'w.navasky-kennedy-justice 347: 1'
+            - 'w.sorensen-kennedy 308 n.4: 1, 2'
+            - 'w.branch-parting-the-waters 687: 1, 2'
+            - 'w.thomas-robert-kennedy 238: 1, 2'
+            - 'w.odonnell-johnny-we-hardly-knew 312–13: 1, 2'
+            - 'w.hsca-final-report 131: 3'
+            - 'w.hsca-final-report 28: 1, 2, 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 485: 1, 2'
+        base:
+          c: a3e72106
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=971: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 538: 2'
+            - 'w.reeves-president-kennedy 444–45: 1, 2'
+            - 'w.fursenko-one-hell-of-a 319–20: 2'
+            - 'w.navasky-kennedy-justice 347: 1'
+            - 'w.sorensen-kennedy 308 n.4: 1, 2'
+            - 'w.branch-parting-the-waters 687: 1, 2'
+            - 'w.thomas-robert-kennedy 238: 1, 2'
+            - 'w.odonnell-johnny-we-hardly-knew 312–13: 1, 2'
+            - 'w.hsca-final-report 131: 3'
+            - 'w.hsca-final-report 28: 1, 2, 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 485: 1, 2'
+        from: git merge lists/cal/196212.yaml
+  - id: cal.1962-12-29.cuba-2
+    when: Dec. 29
+    date: '1962-12-29'
+    place: miami
+    thread: cuba
+    part_of: cal.1962-12-29.cuba
+    c: 'Kennedy and Jacqueline Kennedy are driven onto the field in an open white car, forty thousand Americans and Cuban exiles welcoming the veterans. Jacqueline Kennedy says in Spanish that she hopes her son will grow up so brave; Cubans weep and shout "Guerra!" Pepe San Roman gives the President the banner that flew over the invasion site for three days: "We temporarily deposit it with you for your safekeeping."'
+    n: '[[w.beschloss-crisis-years]], 575. See [[cal.1962-12-29.cuba]]. Names: Kennedy, Jacqueline Kennedy, San Roman.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:san-roman-jose-perez]
   - id: cal.1962-12.cities-and-housing-nyc
     when: Dec.
     date: 1962-12
@@ -14066,6 +14303,15 @@ entries:
     c: 'The *San Francisco Chronicle* calls California''s celebration of first place a commemoration of failure: rather than take extra holidays, Californians should work to lessen "the blight and the miseries that planless growth has brought to this golden state."'
     n: '[[w.rarick-california-rising]], 256 and n. 4. To check: "Who''s Biggest in the Land?" San Francisco Chronicle, Dec. 29, 1962, 1 (cited by [[w.rarick-california-rising]], 256 n.4); Schrag, *Paradise Lost*, 50 (cited by [[w.rarick-california-rising]], 256 n.4).'
     tags: [state:ca, a:place:california]
+  - id: cal.1962-12-29.press
+    when: Dec. 29
+    date: '1962-12-29'
+    place: new-york
+    thread: press
+    also: [transition-and-staff]
+    c: 'James Reston complains in the New York Times that the Administration''s records are "poorly kept": its big decisions are often taken in small private meetings, usually without any chronological account.'
+    n: '[[w.beschloss-crisis-years]], 360. To check: *New York Times*, Dec. 29, 1962 (Reston) (cited by [[w.beschloss-crisis-years]], 360); [[w.salinger-with-kennedy]], 208 (cited by [[w.beschloss-crisis-years]], 360). Names: Reston.'
+    tags: [name:reston-james]
   - id: cal.1962-12-29.europe-and-the-alliance-6
     when: Dec. 29
     date: '1962-12-29'
@@ -14516,12 +14762,13 @@ entries:
     date: 1962-12
     place: washington
     thread: cuba
-    c: 'A Sunday. The baby-food makers at Justice, in the Tax Division''s conference room, then Robert Kennedy''s office: his pitch for the ransom. By Nolan''s account, $2.3 to $2.6 million pledged by the day''s end.'
-    n: '[[w.navasky-kennedy-justice]], 338. See [[cal.1962-12-23.cuba]]. Names: Robert Kennedy. Check: the day.'
+    c: 'A Sunday. The baby-food makers at Justice, in the Tax Division''s conference room, then Robert Kennedy''s office: his pitch for the ransom. By Nolan''s account, $2.3 to $2.6 million pledged by the day''s end.{1} He persuades manufacturers to pledge 44 million dollars in drugs, baby food, pharmaceuticals and surgical, dental and veterinary instruments, instant tax rulings letting them deduct at retail prices and so promising windfall profits.{2}'
+    n: '[[w.navasky-kennedy-justice]], 338; [[w.beschloss-crisis-years]], 574. See [[cal.1962-12-23.cuba]]. Names: Robert Kennedy. Check: the day.'
     src:
-      c: a92b1948
+      c: af580d14
       rows:
-        - 'w.navasky-kennedy-justice 338: all'
+        - 'w.navasky-kennedy-justice 338: 1'
+        - 'w.beschloss-crisis-years 574: 2'
     tags: [name:kennedy-robert-f, a:polity:cu]
   - id: cal.1962-12.cuba-2
     when: Dec., after the 11th
@@ -14892,8 +15139,13 @@ entries:
     at: before 1962-12-29
     place: palm-beach
     thread: cuba
-    c: 'Palm Beach, the Christmas holidays, by telephone. The leaders of the Cuban brigade have asked Kennedy to review their troops at the Orange Bowl on Dec. 29. O''Donnell: "Don''t go there. After what you''ve been through with Castro, you can''t make an appearance in the Orange Bowl and pay a tribute to those rebels. It will look as though you''re planning to back them in another invasion of Cuba." Kennedy: "You''re absolutely right. I shouldn''t do it." Rusk and Bundy also advise against it; Robert Kennedy tells him to go.'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 312–13 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: O''Donnell, Kennedy, Rusk, Bundy, Robert Kennedy, Castro. Check: the day (the book gives none before the 29th).'
+    c: 'Palm Beach, the Christmas holidays, by telephone. The leaders of the Cuban brigade have asked Kennedy to review their troops at the Orange Bowl on Dec. 29. O''Donnell: "Don''t go there. After what you''ve been through with Castro, you can''t make an appearance in the Orange Bowl and pay a tribute to those rebels. It will look as though you''re planning to back them in another invasion of Cuba." Kennedy: "You''re absolutely right. I shouldn''t do it." Rusk and Bundy also advise against it; Robert Kennedy tells him to go.{1} Robert: it would ease the President''s Bay of Pigs guilt.{2}'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 312–13 (O''Donnell''s and Powers''s account); [[w.beschloss-crisis-years]], 573–74. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: O''Donnell, Kennedy, Rusk, Bundy, Robert Kennedy, Castro. Check: the day (the book gives none before the 29th).'
+    src:
+      c: aa5775f9
+      rows:
+        - 'w.odonnell-johnny-we-hardly-knew 312–13: ?'
+        - 'w.beschloss-crisis-years 573–74: 2'
     tags: [name:odonnell-kenneth-p, name:kennedy-john-f, name:rusk-dean, name:bundy-mcgeorge, name:kennedy-robert-f, name:castro-fidel, polity:cu, a:place:palm-beach, a:polity:cu]
   - id: cal.1962-12.europe-and-the-alliance-3
     when: Dec., Nassau, the night the pact is agreed
@@ -15691,6 +15943,83 @@ entries:
     c: Kennedy privately tells Cuban exile leaders that Khrushchev's message of April 1961 forced on him a choice between a Berlin confrontation that could touch off a large war and losing fourteen hundred men in Cuba; world peace had to come first.
     n: '[[w.beschloss-crisis-years]], 121. To check: Néstor T. Carbonell, *And the Russians Stayed* (1989), 190 (cited by [[w.beschloss-crisis-years]], 121). Names: Kennedy, Khrushchev. Check: the day.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place, a:place:berlin, a:polity:cu]
+  - id: cal.1962-12.missile-crisis-diplomacy
+    when: Dec.
+    date: 1962-12
+    place: moscow
+    thread: missile-crisis-diplomacy
+    c: Gromyko insists that the weapons in Cuba were defensive and that he said nothing to Kennedy about nuclear missiles.
+    n: '[[w.beschloss-crisis-years]], 456–57. Made public: [[w.beschloss-crisis-years]] (1991). To check: *Pravda*, Jan. 23, 1963 (cited by [[w.beschloss-crisis-years]], 456–57). Names: Gromyko, Kennedy. Check: the day, two months after the talk by Beschloss.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gromyko, 1989: "Why didn''t I mention it? Because President Kennedy—I do not know his concrete line of thought on this—did not ask about it. . . . If he had asked me about it, I would have answered." ([[w.beschloss-crisis-years]], 457).'
+        - 'Gromyko, much later: he warned that the Soviet Union "will not remain a mere spectator" of a major war over Cuba; Kennedy answered that he had "no plans to attack Cuba", was restraining those who support an invasion, and was trying to prevent actions that could lead to war ([[w.beschloss-crisis-years]], 457).'
+    tags: [name:gromyko-andrei, name:kennedy-john-f]
+  - id: cal.1962-12.opinion
+    when: Dec.
+    date: 1962-12
+    thread: opinion
+    also: [soviet-union]
+    c: Kennedy's poll ratings and majority in Congress little more favorable than in the first twenty-one months of the term; after the near-unanimous acclaim of the crisis he feels far more politically self-confident to pursue détente.
+    n: '[[w.beschloss-crisis-years]], 568. To check: *Gallup*, Dec. 5, 1962 (cited by [[w.beschloss-crisis-years]], 568). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1962-12.press
+    when: Dec.
+    date: 1962-12
+    thread: press
+    also: [missile-crisis-settlement]
+    c: 'The *New York Daily News*, on the Alsop–Bartlett article: "Adlai on Skids over Pacifist Stand in Cuba." Stevenson, deeply hurt, is convinced Kennedy inspired the article, perhaps to force him to resign.'
+    n: '[[w.beschloss-crisis-years]], 569. To check: [[w.martin-adlai-stevenson-and-the]], 741–8 (cited by [[w.beschloss-crisis-years]], 569). See [[cal.1962-12.missile-crisis]]. Names: Stevenson, Kennedy, Alsop, Bartlett. Check: the day of the headline.'
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:bartlett-charles, name:alsop-stewart]
+  - id: cal.1962-12.press-2
+    when: Dec.
+    date: 1962-12
+    thread: press
+    also: [missile-crisis-settlement]
+    c: 'Robert Pierpoint of CBS reports that the "nonadmiring" official who told of Stevenson wanting a Munich is Bundy: "It is well known in Washington that Bundy, a Republican, is not a friend of Stevenson''s." Bundy denies it.'
+    n: '[[w.beschloss-crisis-years]], 569 n.†. To check: Robert Pierpoint, conversation with the author (cited by [[w.beschloss-crisis-years]], 569 n.†); the *New York Times*, Dec. 12, 1962 (cited by [[w.beschloss-crisis-years]], 569 n.†). See [[cal.1962-12.missile-crisis]]. Names: Pierpoint, Bundy, Stevenson. Check: the day of the broadcast.'
+    gloss:
+      - 'Beschloss (1991): George Ball thought the official was Nitze, others suspected Acheson, and Ball was amazed that so many officials were leaking after the President''s order "that nobody was supposed to discuss this with anybody". ([[w.beschloss-crisis-years]], 569 n.†).'
+    tags: [name:robert-pierpoint, name:bundy-mcgeorge, name:stevenson-adlai-e, ok:fields-place]
+  - id: cal.1962-12.soviet-union-5
+    when: Dec., after the 12th
+    date: 1962-12
+    at: after 1962-12-12
+    place: washington
+    thread: soviet-union
+    also: [missile-crisis]
+    c: 'Kennedy, reading Khrushchev''s speech to the Supreme Soviet, telephones Schlesinger and reads two well-drawn sentences ("there began to be a smell of burning in the air"; "we are not living in mud huts either"): "Khrushchev certainly has some good writers." Schlesinger: they could do as well for him if he gave two-hour speeches.'
+    n: '[[w.beschloss-crisis-years]], 571, 571 n.†. Made public: [[w.beschloss-crisis-years]] (1991). One of the speech writers was Fyodor Burlatsky ([[w.beschloss-crisis-years]], 571 n.†). To check: Schlesinger, journal, Dec. 25, 1962 (cited by [[w.beschloss-crisis-years]], 571). See [[cal.1962-12-12.soviet-union]]. Names: Kennedy, Schlesinger, Khrushchev, Burlatsky. Check: the day.'
+    tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:khrushchev-nikita-s, name:fedor-burlatsky]
+  - id: cal.1962-12.testing-4
+    when: Dec., after the 19th
+    date: 1962-12
+    at: after 1962-12-19
+    place: washington
+    thread: testing
+    c: Kennedy, exhilarated by Khrushchev's letter of Dec. 19, is puzzled by its report that Dean had told Kuznetsov two to four inspections would do; Dean denies it, and White House staff complain that Dean has a reputation for vagueness.
+    n: '[[w.beschloss-crisis-years]], 572. Made public: [[w.beschloss-crisis-years]] (1991). To check: the letter of Dec. 19 and Bromley Smith to Bundy, Dec. 20, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 572); [[w.seaborg-kennedy-khrushchev-and-the]], 175–82 (cited by [[w.beschloss-crisis-years]], 572). See [[cal.1962-12-19.testing]]. Names: Kennedy, Khrushchev, Dean, Kuznetsov.'
+    gloss:
+      - 'Beschloss (1991): Warren Heckrotte, one of the American negotiators at Geneva, later said that he and most of his colleagues thought Kuznetsov''s report to Khrushchev had been "a correct appraisal of what he thought he had been told"; Thompson said the Chairman "probably thought it was deliberate". ([[w.beschloss-crisis-years]], 572 n.†, 573).'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:dean-arthur-h, name:kuznetsov-vasily-v]
+  - id: cal.1962-12.cuba-bay-of-pigs
+    when: Dec.
+    date: 1962-12
+    thread: cuba-bay-of-pigs
+    also: [robert-kennedy]
+    c: Part of the cash ransom, by the account of Hy Raskin, the President's 1960 campaign aide, comes from "Jake the Barber" Factor, a California Democrat imprisoned for a fraudulent stock deal, in "very substantial" sum. Governor Pat Brown had argued Factor's case for a pardon before the Kennedy brothers, who rejected it; by Raskin's account Kennedy later changed his mind and granted it.
+    n: '[[w.beschloss-crisis-years]], 574. Made public: [[w.beschloss-crisis-years]] (1991). To check: Hyman B. Raskin, interview and unpublished manuscript (cited by [[w.beschloss-crisis-years]], 574). No list of cash contributors was released. Names: Raskin, Factor, Kennedy, Brown, Robert Kennedy. Check: the day of the pardon.'
+    tags: [name:hyman-b-raskin, name:jake-factor, name:kennedy-john-f, name:brown-edmund-g, name:kennedy-robert-f]
+  - id: cal.1962-12-31.soviet-union
+    when: Dec. 31
+    date: '1962-12-31'
+    place: moscow
+    thread: soviet-union
+    also: [missile-crisis-settlement]
+    c: 'Khrushchev to Kennedy: "The year 1962 now passing into history witnessed events whose fatal development was possible to avert, thanks to the fact that both sides showed a sensible approach and reached a compromise."'
+    n: '[[w.beschloss-crisis-years]], 575. Made public: [[w.beschloss-crisis-years]] (1991). To check: Khrushchev to Kennedy, Dec. 31, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 575). Names: Khrushchev, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1962.civil-rights-the-executive-2
     when: Dec.
     date: 1962-12

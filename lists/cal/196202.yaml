@@ -1656,7 +1656,7 @@ entries:
     date: '1962-02-03'
     thread: cuba
     c: Embargo on trade with Cuba proclaimed, in force Feb. 7.{1} Food and medicine excepted.{2}
-    n: '[Proclamation No. 3447](https://www.presidency.ucsb.edu/documents/proclamation-3447-embargo-all-trade-with-cuba), [27 Fed. Reg. 1085](https://www.govinfo.gov/app/details/FR-1962-02-07) (1962). [[w.paterson-contesting-castro]], 259 (most imports banned); [[w.jones-bay-of-pigs]], 159 (the embargo, February 1962); [[w.akten-zur-auswartigen-politik]], no. 61, 298 n.53. See [[cal.1961-04-15.cuba]].'
+    n: '[Proclamation No. 3447](https://www.presidency.ucsb.edu/documents/proclamation-3447-embargo-all-trade-with-cuba), [27 Fed. Reg. 1085](https://www.govinfo.gov/app/details/FR-1962-02-07) (1962). [[w.paterson-contesting-castro]], 259 (most imports banned); [[w.jones-bay-of-pigs]], 159 (the embargo, February 1962); [[w.akten-zur-auswartigen-politik]], no. 61, 298 n.53. [[w.beschloss-crisis-years]], 375. See [[cal.1961-04-15.cuba]].'
     src:
       c: 37a0e3e9
       rows:
@@ -1664,6 +1664,7 @@ entries:
         - 'w.paterson-contesting-castro 259: 1'
         - 'w.jones-bay-of-pigs 159: 1'
         - 'w.akten-zur-auswartigen-politik no. 61, 298 n.53: 1, 2'
+        - 'w.beschloss-crisis-years 375: 1, 2'
     tags: [name:kennedy-john-f, a:polity:cu]
     time_range:
       - 1962-02-03T14:00Z
@@ -4505,6 +4506,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d31: 2'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s, ok:fields-place, a:place:moscow, a:place:geneva]
     aliases: [cal.1962-02-07.testing-5, cal.1962-02-07.testing-7]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, VI, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v06/d31). [FRUS 1961–63, VII, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v07/d125) (n.2: the letter as sent on Feb. 8, with few changes from the draft of Jan. 22). [[w.ddf-1962]], I, no. 50, 149 n.1; no. 54, 154 n.1; [[w.akten-zur-auswartigen-politik]], no. 62, 324–25; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.7; no. 77, 403. Printed: *La Documentation française*, Articles et documents, no. 01210, Feb. 27, 1962. [[w.ddf-1962]], I, no. 58, 177 n.2 (the proposal of Feb. 7). Check: the message as FRUS prints it has the ministers open the disarmament conference and perhaps concert plans before it, with no mention of a test-ban agreement as their task. To check: *Documents on Disarmament* 1962, 25–26 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 325 n.5); Plehwe, Drahtbericht of Feb. 8, 1962, VS-Bd. 4016 (302) (cited by no. 62, 324 n.3). Names: Kennedy, Macmillan, Khrushchev. Check: the place.'
+        theirs: '[[w.ddf-1962]], I, no. 50, 149 n.1; no. 54, 154 n.1; [[w.akten-zur-auswartigen-politik]], no. 62, 324–25; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.7; no. 77, 403. Printed: *La Documentation française*, Articles et documents, no. 01210, Feb. 27, 1962. [[w.ddf-1962]], I, no. 58, 177 n.2 (the proposal of Feb. 7). [[w.beschloss-crisis-years]], 363. To check: *Documents on Disarmament* 1962, 25–26 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 325 n.5); Plehwe, Drahtbericht of Feb. 8, 1962, VS-Bd. 4016 (302) (cited by no. 62, 324 n.3). Names: Kennedy, Macmillan, Khrushchev. Check: the place.'
+        base: '[[w.ddf-1962]], I, no. 50, 149 n.1; no. 54, 154 n.1; [[w.akten-zur-auswartigen-politik]], no. 62, 324–25; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.7; no. 77, 403. Printed: *La Documentation française*, Articles et documents, no. 01210, Feb. 27, 1962. [[w.ddf-1962]], I, no. 58, 177 n.2 (the proposal of Feb. 7). To check: *Documents on Disarmament* 1962, 25–26 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 325 n.5); Plehwe, Drahtbericht of Feb. 8, 1962, VS-Bd. 4016 (302) (cited by no. 62, 324 n.3). Names: Kennedy, Macmillan, Khrushchev. Check: the place.'
+        from: git merge lists/cal/196202.yaml
   - id: cal.1962-02-07.testing-4
     when: Feb. 7
     date: '1962-02-07'
@@ -5529,6 +5536,15 @@ entries:
     c: 'Willie Weisburg tells Angelo Bruno of the Mafia commission that somebody should kill Robert Kennedy. Bruno cautions, with an old Italian tale of a bad king followed by worse, that the next Attorney General might be worse still; Brownell was bad, worse than the man before him. Weisburg answers: not like this one, who will leave nobody alone. Bruno agrees that this one is worse.'
     n: '[[w.hsca-final-report]], 165. Made public: [[w.hsca-final-report]] (1979). To check: JFK Exhibit F-618, V HSCA-JFK Hearings, 443 (cited by [[w.hsca-final-report]], 165 n.215). Names: Bruno, Weisburg, Robert Kennedy, Brownell.'
     tags: [name:angelo-bruno, name:willie-weisburg, name:kennedy-robert-f, name:brownell-herbert-jr, a:polity:it]
+  - id: cal.1962-02-08.defense
+    when: Feb. 8
+    date: '1962-02-08'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'McNamara tells the Senate Foreign Relations Committee in private that American nuclear forces "have a great and growing capacity to survive surprise attack": half the Strategic Air Command''s 1,550 bombers are on fifteen-minute ground alert, ICBM sites are being hardened, Polaris submarines can launch submerged at 1,200 miles or more. The United States has "a clear military superiority" even if the Soviet Union strikes first.'
+    n: '[[w.beschloss-crisis-years]], 370. Made public: [[w.beschloss-crisis-years]] (1991). To check: McNamara to the Senate Foreign Relations Committee, Feb. 8, 1962 (cited by [[w.beschloss-crisis-years]], 370); McNamara, interview for WGBH (cited by [[w.beschloss-crisis-years]], 370); Robert McNamara, interview with Beschloss (cited by [[w.beschloss-crisis-years]], 370). Names: McNamara, Kennedy. Check: the day, from the note''s Feb. 8 testimony.'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f]
   - id: cal.1962-02-08.cuba-2
     when: Feb. 8
     date: '1962-02-08'
@@ -7392,9 +7408,33 @@ entries:
     thread: testing
     also: [soviet-union, britain]
     c: Khrushchev writes Kennedy and Macmillan, proposing that the eighteen-nation disarmament conference open in Geneva on Mar. 14 at the level of heads of state and government, and answers Kennedy's message of Feb. 7 at length; Pravda printed the letters on Feb. 13.
+    cuts:
+      -
+        - 171
+        - '1'
+      -
+        - 414
+        - '2'
     n: '[FRUS 1961–63, VI, doc. 32](https://history.state.gov/historicaldocuments/frus1961-63v06/d32). [FRUS 1961–63, VII, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v07/d125) (n.2: Khrushchev''s reply of Feb. 10). [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.6. The editors'' note: [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4. [FRUS 1964–68, XI, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v11/d31) (n.4). To check: *Documents on Disarmament* 1962, 32–36 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9). Names: Khrushchev, Kennedy, Macmillan.'
+    src:
+      c: 3ba23e0e
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 65, 343 n.9: 1'
+        - 'w.akten-zur-auswartigen-politik no. 73, 372 n.6: 1'
+        - 'w.beschloss-crisis-years 363: 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:macmillan-harold, a:place:geneva, polity:ussr]
     aliases: [cal.1962-02-10.testing-5, cal.1962-02-10.testing-6]
+    conflict:
+      - field: c
+        ours: Khrushchev writes Kennedy and Macmillan, proposing that the eighteen-nation disarmament conference open in Geneva on Mar. 14 at the level of heads of state and government, and answers Kennedy's message of Feb. 7 at length; Pravda printed the letters on Feb. 13.
+        theirs: 'Khrushchev writes Kennedy and Macmillan, proposing that the eighteen-nation disarmament conference open in Geneva on Mar. 14 at the level of heads of state and government. Khrushchev asks why they should limit themselves to foreign ministers when heads of government have the final authority: "Perhaps this idea will appear somewhat unusual but, you will agree, it is fully justified by the greatness of the goal."'
+        base: Khrushchev writes Kennedy and Macmillan, proposing that the eighteen-nation disarmament conference open in Geneva on Mar. 14 at the level of heads of state and government.
+        from: git merge lists/cal/196202.yaml
+      - field: n
+        ours: '[FRUS 1961–63, VI, doc. 32](https://history.state.gov/historicaldocuments/frus1961-63v06/d32). [FRUS 1961–63, VII, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v07/d125) (n.2: Khrushchev''s reply of Feb. 10). [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.6. The editors'' note: [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4. [FRUS 1964–68, XI, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v11/d31) (n.4). To check: *Documents on Disarmament* 1962, 32–36 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9). Names: Khrushchev, Kennedy, Macmillan.'
+        theirs: '[[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.6. [[w.beschloss-crisis-years]], 363. To check: *Documents on Disarmament* 1962, 32–36 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9). Names: Khrushchev, Kennedy, Macmillan.'
+        base: '[[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9; [[w.akten-zur-auswartigen-politik]], no. 73, 372 n.6. To check: *Documents on Disarmament* 1962, 32–36 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9). Names: Khrushchev, Kennedy, Macmillan.'
+        from: git merge lists/cal/196202.yaml
   - id: cal.1962-02-10.testing-7
     when: Feb. 10
     date: '1962-02-10'
@@ -11024,6 +11064,47 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d30: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d155: 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:kennedy-robert-f, a:place:berlin, a:polity:ddr]
+    conflict:
+      - field: c
+        ours: Kennedy, writing Khrushchev, calls the earlier message "the message which you sent me through my brother." He concludes that Berlin negotiations will be protracted but agreement may in time be reached; meanwhile neither side should take a step that could raise tension over Berlin; he raises an international commission with East German participation to supervise access.
+        theirs: Kennedy, writing Khrushchev, calls the earlier message "the message which you sent me through my brother." Kennedy answers that it would be more effective to start with foreign ministers, and that if and when there is progress he would be "quite ready" to see Khrushchev at Geneva.
+        base: Kennedy, writing Khrushchev, calls the earlier message "the message which you sent me through my brother."
+        from: git merge lists/cal/196202.yaml
+      - field: cuts
+        ours:
+          -
+            - 106
+            - '1'
+          -
+            - 371
+            - '2'
+        theirs:
+          -
+            - 106
+            - '1'
+          -
+            - 281
+            - '2'
+        base: null
+        from: git merge lists/cal/196202.yaml
+      - field: n
+        ours: '[FRUS 1961–63, V, doc. 155](https://history.state.gov/historicaldocuments/frus1961-63v05/d155) (editorial note). [FRUS 1961–63, VI, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v06/d30) n.0 (quoting the letter of Feb. 15). Made public: FRUS 1961–63, VI (1996). To check: Kennedy to Khrushchev, Feb. 15, 1962, FRUS 1961–63, VI, doc. 34 (cited by FRUS 1961–63, VI, doc. 30 n.0). Names: Kennedy, Khrushchev, Robert Kennedy.'
+        theirs: '[FRUS 1961–63, VI, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v06/d30) n.0 (quoting the letter of Feb. 15). [[w.beschloss-crisis-years]], 363. Made public: FRUS 1961–63, VI (1996). To check: Kennedy to Khrushchev, Feb. 15, 1962, FRUS 1961–63, VI, doc. 34 (cited by FRUS 1961–63, VI, doc. 30 n.0). Names: Kennedy, Khrushchev, Robert Kennedy.'
+        base: '[FRUS 1961–63, VI, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v06/d30) n.0 (quoting the letter of Feb. 15). Made public: FRUS 1961–63, VI (1996). To check: Kennedy to Khrushchev, Feb. 15, 1962, FRUS 1961–63, VI, doc. 34 (cited by FRUS 1961–63, VI, doc. 30 n.0). Names: Kennedy, Khrushchev, Robert Kennedy.'
+        from: git merge lists/cal/196202.yaml
+      - field: src
+        ours:
+          c: d15c6d26
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d30: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d155: 2'
+        theirs:
+          c: dda05c40
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d30: 1'
+            - 'w.beschloss-crisis-years 363: 2'
+        base: null
+        from: git merge lists/cal/196202.yaml
   - id: cal.1962-02-15.soviet-union-5
     when: Feb. 15
     date: '1962-02-15'
@@ -11719,6 +11800,13 @@ entries:
     c: 'Fechter, from Damascus: Prime Minister Dawalibi told him in confidence that Israel has, finished or at work, an underground diversion of Jordan water in the demilitarized zone, and may have a second canal; if confirmed, a flagrant breach of the armistice by Israel that would put a grave decision before Syria.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1185 n.10 and 1186. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Fechter, Dawalibi.'
     tags: [polity:sy, polity:il, polity:jo, name:rudolf-fechter, name:marouf-dawalibi, a:place:damascus, a:polity:il, a:polity:jo, a:polity:sy]
+  - id: cal.1962-02-16.republican-party-congress
+    when: Feb. 16
+    date: '1962-02-16'
+    thread: republican-party-congress
+    c: Dirksen writes Eisenhower that "the matter which you asked Bryce to talk to me about quite a while back about an individual has been gotten back on track." Eisenhower thanks him "for your effort on behalf of an individual for whom we both have a high regard," delighted that "he seems assured that the matter is indeed on the track."
+    n: '[[w.beschloss-crisis-years]], 635. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Dirksen to Eisenhower, Feb. 16, 1962, and Eisenhower to Dirksen, Feb.–May 1962, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 635). Names: Dirksen, Eisenhower, Harlow. Check: the days; the note cites Dirksen''s of Feb. 16 and Eisenhower''s of Feb. 5 and 21 and May 11, 1962.'
+    tags: [name:dirksen-everett, name:eisenhower-dwight-d, name:harlow-bryce-n]
   - id: cal.1962-02-16.testing-3
     when: Feb. 16
     date: '1962-02-16'
@@ -12422,6 +12510,16 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 266, 1180 n.4: 1, 2'
     tags: [name:walter-weber, name:baghdadi-abdel-latif, polity:uar, polity:de, a:place:alexandria, a:polity:uar]
     aliases: [cal.1962-02-18.egypt-2, cal.1962-02-18.egypt-3]
+  - id: cal.1962-02-18.china-moscow
+    when: Feb. 18
+    date: '1962-02-18'
+    place:
+      - moscow
+      - washington
+    thread: china-moscow
+    c: 'Thompson warns from Moscow that "any indication that we were moving to exploit the quarrel" with China might force Khrushchev to heal it: "The less we discuss the situation in official statements, the better."'
+    n: '[[w.beschloss-crisis-years]], 355. Made public: [[w.beschloss-crisis-years]] (1991). To check: Llewellyn Thompson to Dean Rusk, Feb. 18, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 355). Names: Thompson, Khrushchev.'
+    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s]
   - id: cal.1962-02-19.press-and-broadcasting
     when: Feb. 19
     date: '1962-02-19'
@@ -14859,6 +14957,18 @@ entries:
     c: Martin Fuchs becomes Austria's ambassador in France.
     n: '[[w.ddf-1962]], I, no. 195, 665 n.2. Names: Fuchs. Check: the place.'
     tags: [name:martin-fuchs, a:polity:at, a:polity:fr]
+  - id: cal.1962-02-21.laos-4
+    when: Feb. 21
+    date: '1962-02-21'
+    place: washington
+    thread: laos
+    c: At his press conference, keeping a strong hand at Geneva, Kennedy denies that he has decided to disengage from Laos.
+    n: '[[w.beschloss-crisis-years]], 395. To check: Kennedy, news conference, Feb. 21, 1962 (Public Papers) (cited by [[w.beschloss-crisis-years]], 395). Names: Kennedy. Check: Beschloss says only "a February press conference"; the day is from the note.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Sorensen, years later: on Laos Kennedy "combined bluff with real determination . . . in proportions he made known to no one." ([[w.beschloss-crisis-years]], 395–96).'
+    tags: [name:kennedy-john-f]
   - id: cal.1962-02-21.angola
     when: Feb. 21
     date: '1962-02-21'
@@ -18827,9 +18937,18 @@ entries:
     date: '1962-02-21'
     place: moscow
     thread: testing
-    c: Khrushchev sent Kennedy, and Macmillan, a further message on the Geneva committee; Pravda printed it on Feb. 24 with a summary of their answers to his Feb. 10 message.
+    c: Khrushchev sent Kennedy, and Macmillan, a further message on the Geneva committee; Pravda printed it on Feb. 24 with a summary of their answers to his Feb. 10 message. Khrushchev protests resumed testing.
     n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4. Names: Khrushchev, Kennedy, Macmillan.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:macmillan-harold, polity:ussr, a:place:geneva]
+  - id: cal.1962-02-21.testing-3
+    when: Feb. 21
+    date: '1962-02-21'
+    place: moscow
+    thread: testing
+    part_of: cal.1962-02-21.testing-2
+    c: Khrushchev, in a twenty-page reply to Kennedy, writes that he is "chagrined" by Kennedy's attitude, asks how long they can go on with negotiations and meetings at various levels, endless arguments and disputes, and charges that America and Britain are only trying to "sweeten the bitter pill" of resumed testing; recalling Hemingway's death by an accidental shot while a shotgun was being cleaned, he writes that an accident with rocket and nuclear weapons would kill millions upon millions.
+    n: '[[w.beschloss-crisis-years]], 364. Made public: [[w.beschloss-crisis-years]] (1991). Names: Khrushchev, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1962-02-23.soviet-union-culture-2
     when: Feb. 23
     date: '1962-02-23'
@@ -18845,8 +18964,13 @@ entries:
     when: Feb. 25–26
     date: '1962-02-25'
     thread: testing
-    c: Kennedy, on Feb. 25, and Macmillan, on Feb. 26, sent Khrushchev further messages.
-    n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4. Check: the place. Names: Kennedy, Macmillan, Khrushchev.'
+    c: 'Kennedy, on Feb. 25, and Macmillan, on Feb. 26, sent Khrushchev further messages.{1} Kennedy writes that Rusk could present his views with complete authority and that he hopes progress at Geneva would lead to a summit before June; he asks Robert Kennedy to tell Bolshakov that, Berlin being deadlocked, they must find where the earliest agreement is possible: disarmament and a test ban.{2}'
+    n: 'The editors'' note. [[w.prezidium-tsk-kpss-1954]], III, 1025 n.4; [[w.beschloss-crisis-years]], 364. Check: the place. Names: Kennedy, Macmillan, Khrushchev.'
+    src:
+      c: cec48078
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 III, 1025 n.4: 1'
+        - 'w.beschloss-crisis-years 364: 2'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s, polity:us, polity:uk]
   - id: cal.1962-02.school-aid
     when: Feb.
@@ -19416,6 +19540,52 @@ entries:
     c: A surprised Rusk tells the National Security Council the Soviets are "quite willing to play their long-playing record over and over again" on Berlin.
     n: '[[w.taubman-khrushchev]], 538. To check: *Foreign Relations of the United States*, 1961–63, vol. 15, 72, 91, 114 (cited by [[w.taubman-khrushchev]], 538 n.30). Names: Rusk.'
     tags: [name:rusk-dean, a:place:berlin, a:polity:ussr]
+  - id: cal.1962-02-28.berlin-and-vienna-4
+    when: Feb. 28
+    date: '1962-02-28'
+    place: berlin
+    thread: berlin-and-vienna
+    c: 'Clay writes Eisenhower: "When I reach the President, I get support. Short of the President, it is a different story. I am afraid delegation of authority is a thing of the past."'
+    n: '[[w.beschloss-crisis-years]], 369 n.. Made public: [[w.beschloss-crisis-years]] (1991). To check: Lucius Clay to Eisenhower, Feb. 28, 1962, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 369 n.). Names: Clay, Eisenhower, Kennedy.'
+    tags: [name:clay-lucius-d, name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1962-02.defense-3
+    when: Feb.
+    date: 1962-02
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna]
+    c: By February, McNamara says that after a full nuclear exchange the Soviet Union's nuclear power and social and economic fabric would be virtually destroyed, and that the United States and Western Europe would suffer "very serious damage" but survive. Kennedy and McNamara now feel that Khrushchev is reasonably convinced Kennedy would use nuclear weapons for West Berlin; hard facts would keep him from believing his own talk of hundred-megaton bombs.
+    n: '[[w.beschloss-crisis-years]], 370. Made public: [[w.beschloss-crisis-years]] (1991). To check: McNamara to the Senate Foreign Relations Committee, Feb. 8, 1962 (cited by [[w.beschloss-crisis-years]], 370); [[w.bundy-danger-and-survival]], 419–20 (cited by [[w.beschloss-crisis-years]], 370). Names: McNamara, Kennedy, Khrushchev.'
+    gloss:
+      - 'Beschloss (1991): McNamara gave the recital with Kennedy''s blessing to impress the allies, win support for the conventional buildup, foreclose charges of softness on defense and show that Kennedy would negotiate from strength; Khrushchev and the Russians were another chief audience ([[w.beschloss-crisis-years]], 370).'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-02.defense-4
+    when: Feb.
+    date: 1962-02
+    place: chicago
+    thread: defense
+    also: [europe-and-the-alliance]
+    c: Chicago. McNamara, having weighed that winter a shift to strike Soviet bomber and missile sites, not cities, if a Soviet attack impends, and hoping to ease de Gaulle's doubts that the President would give up New York for Paris, says retaliatory forces may limit damage by knocking out the enemy's bases before a second salvo.
+    n: '[[w.beschloss-crisis-years]], 406. To check: McNamara, Chicago speech, Feb. 1962; [[w.trewhitt-mcnamara]], 122–25 (cited by [[w.beschloss-crisis-years]], 406). Names: McNamara, de Gaulle. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'An aide of McNamara''s (later): "He was listening to his Whiz Kids and accepting too much of what they said at face value. . . . If you''re going to shoot at missiles, you''re talking about first strike." ([[w.beschloss-crisis-years]], 406).'
+        - 'McNamara (1980s): "I don''t know anybody who thinks that a nuclear war, once started today, can be limited. But that was our hope then." ([[w.beschloss-crisis-years]], 406 n.‡).'
+    tags: [name:mcnamara-robert-s, name:de-gaulle-charles, ok:fields-at]
+  - id: cal.1962-02.soviet-union-defense-missiles
+    when: Feb.
+    date: 1962-02
+    place: washington
+    thread: soviet-union-defense-missiles
+    also: [defense]
+    c: McNamara estimates the Soviet ICBMs deployed in 1962 at thirty-five or fifty.
+    n: '[[w.beschloss-crisis-years]], 451. Made public: [[w.beschloss-crisis-years]] (1991). To check: Volkogonov, in Missile Crisis Conference transcript (cited by [[w.beschloss-crisis-years]], 451). Names: McNamara.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Volkogonov, by Beschloss: the Soviets had deployed only twenty, so the Cuban missiles could have quadrupled the warheads that could reach the United States ([[w.beschloss-crisis-years]], 451).'
+    tags: [name:mcnamara-robert-s]
   - id: cal.1962-02.testing-3
     when: Feb.
     date: 1962-02

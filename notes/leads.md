@@ -8190,7 +8190,6 @@ Points to settle:
 ## Beschloss, The Crisis Years, pp. 211-290 (Dec. 30, 2026; notes/book-checks/beschlossc-sonnet.md, beschlossi-sonnet.md)
 
 - Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
-- Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
 - Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).
 
 ## AAPD 1962, nos. 432-463 (aapd-1962-r35, merged Dec. 30, 2026)
@@ -8365,3 +8364,37 @@ Points to settle:
 - Kater to Robert Kennedy, Oct. 19, 1961, FBI (cal.1961-10-19.robert-kennedy).
 - Ferman to Eisenhower, May 16, 1960 (cal.1960-07.jobs-and-wages-3).
 - Lodge to Rusk, Dec. 12, 1960, and JFK to Lodge, Jan. 2, 1961, Lodge II papers.
+
+## Beschloss, The Crisis Years, pp. 291-352 (Dec. 30, 2026; notes/book-checks/beschlossd-sonnet.md, beschlossj-sonnet.md)
+
+- No time given (pp. 297-299, 303-305): Johnson's "upstart" remarks, Jacqueline Kennedy on the "immigrant side", Billings and Luce on Robert Kennedy; Russell on the appointment (cal.1960-12-16.robert-kennedy); "Second Most Important Man"; "Let Jack be charming"; the Harriman dinner; the pool story; Rusk on Robert Kennedy. A source that dates them is needed.
+- No time given (pp. 313, 329, 333): Salinger's habits and press relations (Cassini, Lisagor, Pierpoint, White); Alsop on Gilpatric as a "human lubricant"; Kennedy's jokes about Gilpatric; Clay on Robert Kennedy; Bundy on Clay's weekly cables.
+- No time given (pp. 342-347): Adzhubei breaking a bottle's neck, the advice to him on discretion, Crankshaw on him; Enthoven's "rubble bounce"; the dates of the later taping installations; Powers and Lincoln on the system; Bradlee on wiretaps; Walters; the press-room bugging claim.
+- cal.1961-11-22.berlin-and-vienna-17: Beschloss's figures for Adenauer (8 to 12 divisions, p. 341) to be checked against FRUS 1961-63, XIV.
+
+## Beschloss, The Crisis Years, pp. 353-430 (Dec. 30, 2026; notes/book-checks/beschlossk-sonnet.md, beschlosse-sonnet.md)
+
+- Not placed in time by the pages, not entered (pp. 358-360, 372): Rusk and John Paton Davies, Robert Kennedy refusing to intervene; Rusk on the demonstrations asked of American corporations abroad, and Kennedy's "Let Bobby have his say"; Kennedy to O'Donnell and friends on Rusk; Arthur Schlesinger, Sr.'s "Pretty rough on a nice guy!" and Rusk grumbling at Schlesinger; Rusk on note-taking and the White House staff; Arbatov on phony launch sites (p. 372 n.). A source that dates them is needed.
+- cal.1962.laos-3: the book gives no date for the Pathet Lao's leaving the government (p. 398).
+- cal.1962.china-leadership-19: Beschloss (p. 430) has Liu Xiao report a "new way" on Berlin, not the missiles; MacFarquhar's claim to be checked.
+
+## Beschloss, The Crisis Years, pp. 431-507 (Dec. 30, 2026; notes/book-checks/beschlossl-sonnet.md, beschlossm-sonnet.md)
+
+- p. 437: check that Khrushchev's public warnings of summer 1960 and April 1961 that missiles might defend Cuba each have their entry.
+- p. 439: William Bundy's memorandum on the Jupiters, Oct. 20, 1962 (JFK Library), cited in the note, its content not told by the book.
+- p. 458 n.: Khrushchev's memoirs on Rusk and the U-2 pictures, against the Soviet record.
+- No time given, not entered (pp. 471, 473-76, 493): Jacqueline Kennedy's small dinners, the "happiness compartment", Billings, Galbraith, Lemnitzer, the letter to Gilpatric, McNamara, Clifton and Ormsby-Gore on her influence, "the wolfhound", her impersonations, her remark on Lleras Camargo; "I trust David as I would my own Cabinet". A source that dates them is needed.
+- cal.1962-10-28.missile-crisis: "To check:" [[w.beschloss-crisis-years]], 431-575 stands until the pages through 575 are read.
+
+## Beschloss, The Crisis Years, pp. 508-602 (Dec. 30, 2026; notes/book-checks/beschlossf-sonnet.md, beschlossh-sonnet.md)
+
+- pp. 551-52: Khrushchev telling Mikoyan it was his bad luck to be born a generation too late, and Harriman struck by "Anastas and myself": the book puts no year on either.
+- p. 578: Phyllis Kohler's edition of Custine: no date given.
+- p. 585 n.: Khrushchev once told Thompson that he and his colleagues may have caused Stalin's death: no date even to the year. Brezhnev may have been conspiring against Khrushchev's life (the book points to its chapter 24).
+- To read: the Aynesworth article (Washington Times, Oct. 26, 1987) and the Leuchtenburg article (American Heritage, May-June 1990); the JFK Library and Harriman Papers items of the witness rows.
+- cal.1963-01-14.cuba-2 and cal.1963-01-01.cuba (perhaps): Castro's "vulgar pirate chief" words, probably one speech; Newsweek, Jan. 14, 1963, and the New York Times, Jan. 2, to settle.
+
+## Beschloss, The Crisis Years, pp. 603-698 (Dec. 30, 2026; notes/book-checks/beschlossg-sonnet.md)
+
+- Plates (PDF 661-676), not numbered: a caption has Khrushchev walking with Kekkonen ten days after Kennedy's murder; no calendar entry for a Soviet-Finnish meeting of early December 1963 was found.
+- To read: the witnesses of pp. 603-698: 366 new rows unread, 205 not held, 161 in closed archives; held works among them go behind "To check:" at their entries.

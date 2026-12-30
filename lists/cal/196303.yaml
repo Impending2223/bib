@@ -1595,16 +1595,20 @@ entries:
   - id: cal.1963-03-07.soviet-union
     when: Mar. 7
     date: '1963-03-07'
+    place:
+      - washington
+      - moscow
     thread: soviet-union
     also: [robert-kennedy]
-    c: 'Robert Kennedy to Bolshakov in Moscow, a handwritten note: "There is still peace even though you have been gone from the United States for more than two months." He hopes Bolshakov is telling his Communist friends "what nice people we are over here."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 527. To check: Robert Kennedy to Bolshakov, Mar. 7, 1963, photocopy, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 527 n.130). See [[cal.1962-11-05.press-and-broadcasting]]. Names: Robert Kennedy, Bolshakov.'
+    c: 'Robert Kennedy to Bolshakov in Moscow, a handwritten note: "There is still peace even though you have been gone from the United States for more than two months." He hopes Bolshakov is telling his Communist friends "what nice people we are over here."{1} He adds, "Give my best wishes to my friend Maya. Why don''t you two jump into one of those brand new luxurious jet liners and fly over and see us. She could dance, I could sing, and you could make a speech."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 527; [[w.beschloss-crisis-years]], 573. To check: Robert Kennedy to Bolshakov, Mar. 7, 1963, photocopy, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 527 n.130). See [[cal.1962-11-05.press-and-broadcasting]]. Names: Robert Kennedy, Bolshakov, Plisetskaya.'
     src:
-      c: f367b236
+      c: 4ef257cc
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 527: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 527 n.130a: all'
-    tags: [name:kennedy-robert-f, name:bolshakov-georgi, a:place:moscow, a:polity:us]
+        - 'w.schlesinger-robert-kennedy-and-his 527: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 527 n.130a: 1'
+        - 'w.beschloss-crisis-years 573: 2'
+    tags: [name:kennedy-robert-f, name:bolshakov-georgi, a:place:moscow, a:polity:us, name:maya-plisetskaya]
   - id: cal.1963-03-07.soviet-union-2
     when: Mar. 7
     date: '1963-03-07'
@@ -3903,6 +3907,13 @@ entries:
     c: De Gaulle receives Tsiranana, President of Madagascar, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 423. Names: de Gaulle, Tsiranana.'
     tags: [name:de-gaulle-charles, name:tsiranana-philibert, a:polity:mg]
+  - id: cal.1963-03-15.transition-and-staff
+    when: Mar. 15
+    date: '1963-03-15'
+    thread: transition-and-staff
+    c: 'Jacqueline Kennedy writes Marie Harriman: "Isn''t it marvelous about Averell—everybody is so happy. Now that he has had more government jobs than anyone else since John Quincy Adams, don''t you think we should hang his picture in the Green Room?"'
+    n: '[[w.beschloss-crisis-years]], 591. Made public: [[w.beschloss-crisis-years]] (1991). To check: Jacqueline Kennedy to Marie Harriman, Mar. 15, 1963, Harriman Papers (cited by [[w.beschloss-crisis-years]], 591). Names: Jacqueline Kennedy, Marie Harriman, Harriman.'
+    tags: [name:kennedy-jacqueline, name:marie-harriman, name:harriman-w-averell, ok:fields-place]
   - id: cal.1963-03-16.japan-and-korea
     when: Mar. 16
     date: '1963-03-16'
@@ -4218,7 +4229,31 @@ entries:
     thread: latin-america
     c: 'San José, Kennedy''s hotel room, the night of arrival; Goodwin there with O''Donnell and Powers. Kennedy, jacket off, goes to the window to wave to the crowd in the street: "If we could only move them all to Ohio, just for the election. I might carry the damn state." Of cables from Southeast Asia: "Think of all the energy and time we''re putting in over there. This is where we should be putting our attention. It''s all going to be decided down here. ... It''s going to be the biggest foreign-policy issue in the election, Latin America."'
     n: '[[w.goodwin-remembering-america]], 221 (Goodwin''s account). See [[cal.1963-03-18.latin-america]]. Names: Kennedy, Goodwin, O''Donnell, Powers.'
+    src:
+      c: a709a04d
+      rows:
+        - 'w.goodwin-remembering-america 221: ?'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, name:odonnell-kenneth-p, name:powers-david-f, city:san-jose-cr, a:place:san-jose-cr, a:place:ohio]
+    time_range:
+      - 1963-03-19T02:00Z
+      - 1963-03-19T06:00Z
+    time_band: night
+    time_zone: America/Costa_Rica
+    range_basis: record
+  - id: cal.1963-03-18.latin-america-3
+    when: Mar. 18
+    date: '1963-03-18'
+    place: san-jose-cr
+    thread: latin-america
+    c: 'Looking down from the high floor, Kennedy calls Goodwin''s eye to a woman by the cars: "that''s one hell of a woman. . . . Why don''t you . . .," and trails off.'
+    n: '[[w.beschloss-crisis-years]], 522 n.*. See [[cal.1963-03-18.latin-america-2]]. Names: Kennedy, Goodwin.'
+    tags: [name:kennedy-john-f, name:goodwin-richard-n]
+    time_range:
+      - 1963-03-19T02:00Z
+      - 1963-03-19T06:00Z
+    time_band: night
+    time_zone: America/Costa_Rica
+    range_basis: record
   - id: cal.1963-03-18.china-leadership
     when: Mar. 18
     date: '1963-03-18'
@@ -4849,14 +4884,15 @@ entries:
     place: washington
     thread: cuba
     also: [testing, civil-rights-the-executive]
-    c: 'News conference: the raiders "do not have a connection with the United States Government."{1} On the test ban: "we test and test and test, and you finally get weapons which are increasingly sophisticated." "Personally I am haunted by the feeling that by 1970, unless we are successful, there may be 10 nuclear powers instead of 4, and by 1975, 15 or 20."{2} The Civil Rights Commission''s hearing in Mississippi: "any hearing that they feel advances the cause or meets their responsibility ... then they should go ahead and hold it."{3}'
-    n: 'The President''s News Conference, [1963 Pub. Papers 273](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=331) (Mar. 21, 1963). [[w.reeves-president-kennedy]], 311, 469 (testing, 311; the Commission, 469); [[w.dittmer-local-people]], 196 (the Commission''s hearings in Mississippi not to be delayed any longer). See [[cal.1963-03-17.cuba]]. Names: Kennedy. Check: Reeves gives the first words as of the news conference of May 17, 1962 (311).'
+    c: 'News conference: the raiders "do not have a connection with the United States Government."{1} On the test ban: "we test and test and test, and you finally get weapons which are increasingly sophisticated." "Personally I am haunted by the feeling that by 1970, unless we are successful, there may be 10 nuclear powers instead of 4, and by 1975, 15 or 20."{2} The Civil Rights Commission''s hearing in Mississippi: "any hearing that they feel advances the cause or meets their responsibility ... then they should go ahead and hold it."{3} By mid-March 4,000 more Soviet troops have left.{4}'
+    n: 'The President''s News Conference, [1963 Pub. Papers 273](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=331) (Mar. 21, 1963). [[w.reeves-president-kennedy]], 311, 469 (testing, 311; the Commission, 469); [[w.dittmer-local-people]], 196 (the Commission''s hearings in Mississippi not to be delayed any longer); [[w.beschloss-crisis-years]], 583. See [[cal.1963-03-17.cuba]]. Names: Kennedy. Check: Reeves gives the first words as of the news conference of May 17, 1962 (311).'
     src:
-      c: 1774575e
+      c: 880da8e9
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=331: 1, 2, 3'
         - 'w.reeves-president-kennedy 311, 469: 2, 3'
         - 'w.dittmer-local-people 196: 3'
+        - 'w.beschloss-crisis-years 583: 4'
     tags: [name:kennedy-john-f, a:polity:us, a:place:mississippi, a:polity:cu]
   - id: cal.1963-03-21.soviet-union-space
     when: Mar. 21
@@ -5467,6 +5503,15 @@ entries:
     c: '*Pravda*: Tursun-Zade and Maksudov of the Soviet Afro-Asian Solidarity Committee, on the Moshi conference''s decisions: strengthen unity in the struggle for national independence and peace.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1131 n.9 (the editors'' note). Names: Tursun-Zade, Maksudov.'
     tags: [name:m-tursun-zade, name:l-maksudov, polity:ussr, ok:fields-place, a:place:moshi]
+  - id: cal.1963-03-23.middle-east-dimona
+    when: Mar. 23
+    date: '1963-03-23'
+    place: washington
+    thread: middle-east-dimona
+    also: [egypt]
+    c: Bundy gives the President a CIA report on "what we know at this moment on nuclear capabilities in the UAR and Israel. It is clearly not enough and we are pushing ahead on arranging for another inspection of the Israeli activities."
+    n: '[[w.beschloss-crisis-years]], 648. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Bundy to Kennedy, Mar. 23, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 648). Names: Bundy, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f]
   - id: cal.1963-03-24.foreign-aid
     when: Mar. 24
     date: '1963-03-24'
@@ -6596,6 +6641,15 @@ entries:
     c: House Judiciary reports H.R. 1049, the bankruptcy claims bill. Schwengel introduces H.R. 5244, changing the Mississippi River project at Muscatine, Iowa, to permit park use of certain property.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2143. Names: Schwengel.'
     tags: [name:schwengel-frederick-d, a:place:mississippi, a:place:iowa]
+  - id: cal.1963-03-28.cuba
+    when: Mar. 28
+    date: '1963-03-28'
+    place: washington
+    thread: cuba
+    also: [soviet-union]
+    c: 'Rusk tells Kennedy that the exile raids "may complicate our relations with the U.S.S.R. without net advantage to us": "Better if they are going to be done that we do it."'
+    n: '[[w.beschloss-crisis-years]], 594. Made public: [[w.beschloss-crisis-years]] (1991). To check: Rusk to Kennedy, Mar. 28, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 594). Names: Rusk, Kennedy.'
+    tags: [name:rusk-dean, name:kennedy-john-f]
   - id: cal.1963-03-29.desegregation-public-places-md
     when: Mar. 29
     date: '1963-03-29'
@@ -6938,15 +6992,16 @@ entries:
     when: Mar. 30
     date: '1963-03-30'
     thread: cuba
-    c: State and Justice announce they will stop raids from American soil.{1}
-    n: 'FRUS 1961–63, XI, docs. [303](https://history.state.gov/historicaldocuments/frus1961-63v11/d303) (the Executive Committee, Mar. 29), [304](https://history.state.gov/historicaldocuments/frus1961-63v11/d304). [[w.schlesinger-robert-kennedy-and-his]], 540 ("take every step necessary"); [[w.sorensen-kennedy]], 722 (the crackdown on the raids); [[w.prezidium-tsk-kpss-1954]], III, 485. Check: the announcement. See [[cal.1963-03-17.cuba]].'
+    c: State and Justice announce they will stop raids from American soil.{1} The statement, which the President authorized, says the United States will "take every step necessary" to stop raids from its territory; exiles are detained and speedboats impounded.{2}
+    n: 'FRUS 1961–63, XI, docs. [303](https://history.state.gov/historicaldocuments/frus1961-63v11/d303) (the Executive Committee, Mar. 29), [304](https://history.state.gov/historicaldocuments/frus1961-63v11/d304). [[w.schlesinger-robert-kennedy-and-his]], 540 ("take every step necessary"); [[w.sorensen-kennedy]], 722 (the crackdown on the raids); [[w.prezidium-tsk-kpss-1954]], III, 485; [[w.beschloss-crisis-years]], 594. Check: the announcement. See [[cal.1963-03-17.cuba]].'
     src:
-      c: b4bf083e
+      c: 160083cc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d303: 1'
         - 'w.schlesinger-robert-kennedy-and-his 540: 1'
         - 'w.sorensen-kennedy 722: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 485: 1'
+        - 'w.beschloss-crisis-years 594: 2'
     tags: [a:polity:cu]
     time_range:
       - 1963-03-30T14:00Z
@@ -8094,6 +8149,25 @@ entries:
     c: Back on the defensive over agriculture, though the 1962 harvest beat that of 1961, Khrushchev lashes out at so-called experts who "can't tell an ear from a snout."
     n: '[[w.taubman-khrushchev]], 587–88. To check: *Pravda*, Mar. 14, 1963, 3; CIA Office of Research and Reports, "Setbacks in Soviet Agriculture", Jan. 4, 1963 (cited by [[w.taubman-khrushchev]], 587 nn.44, 45). Names: Khrushchev. Check: the day.'
     tags: [name:khrushchev-nikita-s]
+  - id: cal.1963-03.cuba-5
+    when: Mar.
+    date: 1963-03
+    place: washington
+    thread: cuba
+    also: [elections-1964]
+    c: 'Kennedy tells aides that unless there is some great change in Soviet strategy the Cuban issue will be unimportant by 1964: not even the cleverest politician could easily revive an issue once the people have put it aside.'
+    n: '[[w.beschloss-crisis-years]], 583. Made public: [[w.beschloss-crisis-years]] (1991). Names: Kennedy. Check: the day.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-03.cuba-6
+    when: Mar., late
+    date: 1963-03
+    at: before 1963-03-21
+    place: moscow
+    thread: cuba
+    also: [soviet-union, missile-crisis-settlement]
+    c: The Soviet government complains that American "encouragement of such actions" as the exile raids violates the settlement of the missile crisis.
+    n: '[[w.beschloss-crisis-years]], 594. Made public: [[w.beschloss-crisis-years]] (1991). To check: Soviet Foreign Ministry to the U.S. Embassy in Moscow, Mar. 27 and 29, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 594). Check: the day.'
+    tags: [polity:cu]
   - id: cal.1963-03.antarctica
     when: Mar., early
     date: 1963-03
