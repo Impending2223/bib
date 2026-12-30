@@ -17,3 +17,15 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `postmerge.sh PATTERN [BYWORK]`: the quick checks after a merger, before the commit; it finds most of what the full check would call an error.
 - `fixjoin.py [--fix]`: the claim rows that lost their card when a note's cites were joined, and mends them.
 - `rehash.py`: claim maps whose hash an agent made of the line with its `{n}` marks get the right one; maps stale here and not on `main` are listed. Run after each merge.
+
+## Joining the reading sessions' branches
+
+How the ten branches of Dec. 22 to 24, 2026, were joined. Run in a worktree of its own, detached, one branch at a time.
+
+- `join.sh BRANCH...`: merges, settles by script, commits, and says what the tree has lost; it stops where something is left for the session.
+- `bothlines.py`: for each entry left with two versions of its line, the sentences only one side has (O ours, T theirs, B- those a side took out). Settle them with `tools/settle_lines.py --choices FILE`; `srcunion.py` joins the claim maps `settle_fields.py` leaves open.
+- `swapped.py M^1 M^2`: ids both sides gave to different entries. `totwin.py M ID=TWIN ...`: moves the entries of a swapped id to their right one; every entry of the section must have valid cuts first.
+- `lost.py OURS THEIRS`: ids gone without an alias, and lines unlike what a side had. `trunc.py REV`: lines new since REV that end in the middle or say a thing twice. `outcheck.py CARD ID...`: a cite that fell into a "Check:" sentence, moved out.
+- Then `idsame.py origin/main` (no published id may change its entry), `python3 -I tools/witnesses/fold.py`, `./bib check`.
+- `toldtwice.py`: meetings of 1960 to 1963 told once from FRUS and once from the AAPD or DDF, 12 of them printed.
+- `memwatch.sh OUT PATTERN`: the free memory and each Python process's share, every 5 seconds, while a command runs.
