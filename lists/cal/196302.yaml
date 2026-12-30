@@ -210,6 +210,14 @@ entries:
     thread: space
     c: The Communications Satellite Corporation is incorporated in the District of Columbia.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912.'
+  - id: cal.1963-02-01.africa-rhodesia
+    when: Feb. 1
+    date: '1963-02-01'
+    place: zomba
+    thread: africa-rhodesia
+    c: Nyasaland receives self-government, with Hastings Banda as prime minister.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 441, 1886 n.28. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Banda. Check: the place.'
+    tags: [name:banda-hastings-k, a:polity:rh]
   - id: cal.1963-02-02.china-leadership
     when: Feb. 2–3
     date: '1963-02-02'
@@ -1041,14 +1049,15 @@ entries:
     date: '1963-02-05'
     thread: west-germany
     also: [middle-east-syria, foreign-aid-world, syria]
-    c: 'The Federal Republic and Syria sign a preliminary contract on the Euphrates dam: an advance credit of DM 20 million for the foreign-exchange costs of planning and advice; the Kreditanstalt für Wiederaufbau to examine the project.{1} It is signed at Bonn.{2}'
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP D, n.17. [[w.ddf-1962]], II, no. 201, 559 n.2. To check: the agreement of Feb. 5, 1963, PA AA B 66, vol. 362 and B 136/2996 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place.'
+    c: 'The Federal Republic and Syria sign a preliminary contract on the Euphrates dam: an advance credit of DM 20 million for the foreign-exchange costs of planning and advice; the Kreditanstalt für Wiederaufbau to examine the project.{1} It is signed at Bonn.{2} By the agreement Bonn will secure the financing of the foreign-exchange share of the first stage at Tabqa up to DM 350 million: a dam to 300 m above sea level, a power station of 200,000 kW to start, a high-voltage line and canals. Keiser tells the embassies that day that Reinhardt has concluded the talks.{3}'
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP D, n.17. [[w.ddf-1962]], II, no. 201, 559 n.2. [[w.akten-zur-auswartigen-politik]], no. 470, 2025 n.5. To check: the agreement of Feb. 5, 1963, PA AA B 66, vol. 362 and B 136/2996 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place. Names: Keiser, Reinhardt.'
     src:
-      c: f1bdbf69
+      c: 6dd4bb06
       rows:
         - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 1'
         - 'w.ddf-1962 II, no. 201, 559 n.2: 2'
-    tags: [polity:de, polity:sy, a:polity:de, a:polity:sy, a:place:bonn]
+        - 'w.akten-zur-auswartigen-politik no. 470, 2025 n.5: 3'
+    tags: [polity:de, polity:sy, a:polity:de, a:polity:sy, a:place:bonn, name:rolf-von-keiser, name:hermann-reinhardt]
   - id: cal.1963-02-05.france
     when: Feb. 5
     date: '1963-02-05'
@@ -1360,9 +1369,14 @@ entries:
     place: lausanne
     thread: west-germany
     also: [europe-and-the-alliance]
-    c: Lausanne. The two German National Olympic Committees, in talks with the IOC taking part, agree on sending a joint Olympic team to the 1964 Games; a final protocol is drawn.
-    n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 3, n.9. To check: *Dokumente zur Deutschlandpolitik* IV 9/1, 101 (the final protocol, cited there). See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]], [[cal.1962-12-08.west-germany]].'
-    tags: [polity:de, polity:ddr, a:place:lausanne]
+    c: Lausanne. The two German National Olympic Committees, in talks with the IOC taking part, agree on sending a joint Olympic team to the 1964 Games; a final protocol is drawn.{1} Two teams are to compete, at the Innsbruck Winter Games (Jan. 29–Feb. 9, 1964) and in Tokyo (Oct. 10–25, 1964), with common flag, emblem and anthem.{2}
+    n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 3, n.9. [[w.akten-zur-auswartigen-politik]], no. 484, 2063–64 n.7. To check: *Dokumente zur Deutschlandpolitik* IV 9/1, 101 (the final protocol, cited there). See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]], [[cal.1962-12-08.west-germany]].'
+    src:
+      c: ad75ffb6
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96: 1'
+        - 'w.akten-zur-auswartigen-politik no. 484, 2063–64 n.7: 1, 2'
+    tags: [polity:de, polity:ddr, a:place:lausanne, a:place:innsbruck, a:place:tokyo]
   - id: cal.1963-02-06.korea-leadership
     when: Feb. 6
     date: '1963-02-06'
@@ -3511,7 +3525,7 @@ entries:
       - cal.1962-11-06.finland
     c: Böx reports that the GDR's head of trade mission now appears in the diplomatic list as envoy extraordinary and minister plenipotentiary, and that Finns take Thiele for the German envoy in charge of German political interests and Böx, as consul general, for a lesser post, which in the long run must upgrade the Zone; he proposes that his title be changed to ambassador, which Finland would welcome.
     n: '[[w.akten-zur-auswartigen-politik]], no. 401, 1732 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Böx, report of Feb. 15, 1963 (cited there). Names: Böx, Thiele. Check: the place.'
-    tags: [name:heinrich-box, name:wilhelm-thiele]
+    tags: [name:heinrich-box, name:wilhelm-thiele, a:polity:fi]
   - id: cal.1963-02-16.vietnam-hanoi
     when: Feb. 16
     date: '1963-02-16'

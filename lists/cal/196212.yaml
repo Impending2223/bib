@@ -550,6 +550,45 @@ entries:
     c: A French note records the first exchange of views among the deputies on applying article 234 to Britain's EFTA ties.
     n: '[[w.ddf-1962]], II, no. 182, 478 and n.4. Note 224/CE, probably 223/CE, not printed. Made public: [[w.ddf-1962]] (1999). Check: the note''s number and the place.'
     tags: [a:polity:uk]
+  - id: cal.1962-12-01.west-germany
+    when: Dec. 1
+    date: '1962-12-01'
+    place: bonn
+    thread: west-germany
+    also: [berlin-and-vienna, france, soviet-union]
+    c: 'Reinkemeyer: the French threat might interest the Soviets more in an access arrangement the West can accept, as the lesser evil beside the atomic cooperation they impute to Bonn and Paris. But they could counter with a great propaganda campaign against a "Franco-German atomic armament", with success even in parts of the free world, announce countermeasures, and if a separate treaty came with the threat unfulfilled, turn it into a western diplomatic defeat.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 443, 1897 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). VS-Bd. 3944 (Abteilung II). Names: Reinkemeyer. Check: the place.'
+    tags: [name:hans-albert-reinkemeyer, polity:de, polity:fr, a:place:bonn, a:place:paris, a:polity:ussr]
+  - id: cal.1962-12-01.turkey
+    when: By Dec. 1
+    date: '1962-12-01'
+    place: washington
+    thread: turkey
+    also: [european-community, west-germany]
+    c: The ambassadors of the six EEC states make a joint approach at the State Department, which asks for a clear plan of association showing how the burden would fall on the EEC, Turkey and third countries, Yugoslavia among them, and what special terms tobacco and raisins would get.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1925 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Knappstein, telegram 3621 of Dec. 1.'
+    tags: [polity:us, polity:tr, polity:eec, a:polity:tr, a:polity:yu]
+  - id: cal.1962-12-01.west-germany-2
+    when: Dec. 1
+    date: '1962-12-01'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid-world]
+    follows:
+      - cal.1962-11-26.west-germany-5
+    c: Lahr writes Schröder that many questions with the Economic Cooperation Ministry are still disputed, the basic principles of development policy too, and the differences badly hamper joint work. The new cabinet is the time to settle them. That ministry keeps expanding, with 35 new posts from the Budget Committee in recent days. Unless stopped politically, something like a "dismantling of foreign policy" threatens.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1998 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 2 (Büro Staatssekretär), Bd. 88 (cited there). See [[cal.1962-11-26.west-germany-5]]. Names: Lahr, Schröder. Check: the place.'
+    tags: [name:lahr-rolf, name:schroder-gerhard]
+  - id: cal.1962-12-01.india-and-china-kashmir
+    when: Dec. 1
+    date: '1962-12-01'
+    place: new-delhi
+    thread: india-and-china-kashmir
+    follows:
+      - cal.1962-11-30.india-and-china-kashmir
+    c: A second statement by Nehru concedes that the talks with Pakistan are to be without prior conditions or limits on their subjects.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2043 n.1 (the statement was at hand in Karachi on the morning of Dec. 1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Nehru.'
+    tags: [name:nehru-jawaharlal, ok:fields-time, a:polity:pk]
   - id: cal.1962-12-02.goldwater
     when: Dec. 2
     date: '1962-12-02'
@@ -1188,9 +1227,15 @@ entries:
     date: '1962-12-03'
     thread: turkey
     also: [european-community]
-    c: The EEC Council of Ministers, at its meeting of Dec. 3 and 4, reaches a basic understanding on the general framework of an association treaty with Turkey.
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP C, n.11. To check: B 136/2554; PA AA B 20–200, vols. 608–10; B 102/65204–65210 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place; the note gives the meeting of Dec. 3 and 4.'
-    tags: [polity:eec, polity:tr, a:polity:tr]
+    part_of: cal.1962-12-03.european-community-11
+    c: The EEC Council of Ministers, at its meeting of Dec. 3 and 4, reaches a basic understanding on the general framework of an association treaty with Turkey.{1} On Dec. 4 it resolves to propose a preparatory period of five years, then a review of one to one and a half years of whether the transition can begin, the period to be lengthened by four years if not, with tariff quotas no better than Greece's.{2}
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP C, n.11. [[w.akten-zur-auswartigen-politik]], no. 448, 1924 n.9. To check: B 136/2554; PA AA B 20–200, vols. 608–10; B 102/65204–65210 (cited there). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place; the note gives the meeting of Dec. 3 and 4.'
+    src:
+      c: 3722f4cf
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 1'
+        - 'w.akten-zur-auswartigen-politik no. 448, 1924 n.9: 2'
+    tags: [polity:eec, polity:tr, a:polity:tr, a:polity:gr]
   - id: cal.1962-12-03.missile-crisis-settlement
     when: Dec. 3
     date: '1962-12-03'
@@ -1276,7 +1321,7 @@ entries:
     thread: china-india-war
     also: [west-germany, pakistan, india-and-china-kashmir]
     c: 'Carstens gives the embassy in London Bonn''s reading: China meant above all to humble India, upset its plans, sharpen India''s quarrel with Pakistan and win prestige among the nonaligned; its aims were limited, and it broke off at the height of success on Nov. 22; it means to keep Ladakh and give up much in the North-East Frontier Agency. No sign of Soviet pressure; Moscow did not like the war and tries to stay out. Renewed tension serves Peking and Moscow. No early Pakistani exit from CENTO or SEATO is expected, though there is concern.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 456, 1967–68 n.18 (instruction 564); [[w.akten-zur-auswartigen-politik]], no. 462, 1987 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 456, 1967–68 n.18 (instruction 564); [[w.akten-zur-auswartigen-politik]], no. 462, 1987 n.12. [[w.akten-zur-auswartigen-politik]], no. 477, 2046 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
     tags: [polity:de, polity:prc, polity:in, polity:pk, name:carstens-karl, a:place:london, a:place:bonn, a:polity:prc, a:polity:in, a:polity:pk, a:place:ladakh, a:place:nefa, a:place:moscow, a:place:peking]
   - id: cal.1962-12-03.europe-and-the-alliance
     when: Dec. 3
@@ -1439,6 +1484,91 @@ entries:
     c: 'The head of the French delegation shares the weariness, but goodwill must be mutual, and Britain''s position on fundamentals is unchanged: the question is on what terms an accord can be made. Freeing each delegation has drawbacks, but the method is poor, as separate British talks run alongside. A deadline is risky. The Community''s work cannot stop, and farm regulations, dairy for New Zealand''s case among them, should go fast. The Six settle only on two sessions in January.'
     n: '[[w.ddf-1962]], II, no. 182, 482. The dates of the January sessions are not fixed. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:polity:uk, a:polity:nz, a:polity:fr]
+  - id: cal.1962-12-03.west-germany-2
+    when: Dec. 3–4
+    date: '1962-12-03'
+    place: brussels
+    thread: west-germany
+    also: [poland, european-community]
+    part_of: cal.1962-12-03.european-community-11
+    c: Allardt is in Brussels for the EEC Council, which takes up the Commission's proposal of May 29 to keep quantitative limits and coordinate imports from the East bloc for products under the Jan. 14 farm rules.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 463, 1992 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Frankfurter Allgemeine, Dec. 11, "Allardt again in Warsaw". Names: Allardt.'
+    tags: [name:helmut-allardt, polity:de, polity:eec, a:place:brussels]
+  - id: cal.1962-12-03.romania
+    when: Dec. 3
+    date: '1962-12-03'
+    place: bonn
+    thread: romania
+    also: [west-germany]
+    c: An interdepartmental meeting agrees that private buyouts should be avoided so as not to endanger an overall action, that the legal protection office and Garlepp should keep on for the suffering prisoners despite the risk, and that all Romanian Germans who wish to return must be able to, at federal cost if need be, in one centrally run action. The German Red Cross is asked to find out whether its family-reunion talks, given it in 1956, could be widened to a general repatriation, if need be for a ransom.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 467, 2007–08 n.6 (Meyer-Lindenberg to Carstens, Dec. 19). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 85 (Referat 513/V 6), Bd. 953 (cited there). Names: Garlepp. Check: the place.'
+    tags: [name:ewald-garlepp, a:polity:ro]
+  - id: cal.1962-12-03.yugoslavia
+    when: Dec. 3
+    date: '1962-12-03'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    c: At a French ambassador's reception Drndić tells Bock of regret that Bock's position too is made harder by the attack.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2033 (four days after the attack). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Drndić, Bock.'
+    tags: [name:ljubo-drndic, name:hans-bock, a:polity:fr]
+  - id: cal.1962-12-03.india-and-china-kashmir
+    when: Dec. 3
+    date: '1962-12-03'
+    place: karachi
+    thread: india-and-china-kashmir
+    c: Trützschler reports that the Americans and British do not expect India to give up the Kashmir valley, but think rather of free access from both sides, autonomy, a condominium or the like. Ayub has refused India a pledge to stand still on Kashmir, but has privately assured the Americans that Pakistan will not move in Kashmir during the fighting with China.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2043 n.1 (report 308). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2212 (I B 5) (cited there). Names: Trützschler, Ayub Khan.'
+    tags: [name:heinz-trutzschler-von-falkenstein, name:ayub-khan-mohammad, a:polity:in, a:polity:pk, a:polity:prc, a:polity:uk]
+  - id: cal.1962-12-03.european-community-10
+    when: Dec. 3–5
+    date: '1962-12-03'
+    place: brussels
+    thread: european-community
+    also: [poland, west-germany]
+    part_of: cal.1962-12-03.european-community-11
+    c: At the EEC Council Lahr, in restricted session, argues for keeping farm quotas against the state-trading countries as a matter of the common trade policy, quotas being no guaranteed purchase. Wormser for France opposes them, as the states concerned take them as guaranteed import volumes and a precedent for all third states would follow.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 490, 2079 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the draft record the Council sent May 13, 1963, B 20–200, Bd. 652 (cited there). See [[cal.1962-11-16.european-community-4]]. Names: Lahr, Wormser. Check: the day.'
+    tags: [name:lahr-rolf, name:wormser-olivier-b, a:polity:fr]
+  - id: cal.1962-12-03.european-community-11
+    when: Dec. 3–5
+    date: '1962-12-03'
+    place: brussels
+    thread: european-community
+    also: [west-germany]
+    c: The EEC Council meets in Brussels, Dec. 3–5. It takes up farm quotas against the state-trading countries, hearings for Spain and Portugal, association with Turkey, associated states that recognize East Germany and talks with Yugoslavia.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 490, 2079 n.4, 2081 nn.12–13; [[w.akten-zur-auswartigen-politik]], no. 499, 2113 n.13; [[w.akten-zur-auswartigen-politik]], no. 472, 2032 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-12-04.european-community-2]].'
+    tags: [a:place:brussels, a:polity:es, a:polity:pt, a:polity:tr, a:polity:ddr, a:polity:yu]
+  - id: cal.1962-12-03.spain
+    when: Dec. 3–4
+    date: '1962-12-03'
+    place: brussels
+    thread: spain
+    also: [european-community, west-germany]
+    part_of: cal.1962-12-03.european-community-11
+    c: At the EEC Council the German and French representatives speak for hearing Spain on its application for association; the Benelux states are strongly reserved, Belgium most of all.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 490, 2081 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlass Nr. 4250, VS-Bd. 2119 (I A 2) (cited there). Check: the day.'
+    tags: [a:polity:es, a:polity:be, a:polity:fr]
+  - id: cal.1962-12-03.portugal
+    when: Dec. 3–5
+    date: '1962-12-03'
+    place: brussels
+    thread: portugal
+    also: [european-community]
+    part_of: cal.1962-12-03.european-community-11
+    c: The EEC Council, in restricted session, decides to invite Portugal on Feb. 11–12, 1963, to be heard on its application of May 28, 1962, for association, the hearing not to count as the opening of negotiations.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 490, 2081 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 20–200, Bd. 652 (cited there). Check: the day.'
+    tags: [a:polity:pt]
+  - id: cal.1962-12-03.east-germany
+    when: Dec. 3–4
+    date: '1962-12-03'
+    place: brussels
+    thread: east-germany
+    also: [european-community, africa, west-germany, luxembourg]
+    part_of: cal.1962-12-03.european-community-11
+    c: The German delegation asks the EEC Council for a statement that if an associated state recognizes East Germany the Council will review the case and decide unanimously on continuing financial and technical aid. It wants a more flexible answer than the termination clause, which itself needs unanimity, where some members' economic interest might outweigh the German one. Met by the others' doubts, it offers to leave East Germany out and speak only of an end of the friendly relations that are the basis of the agreement. The others find it psychologically undesirable to tie the convention to an air of political pressure.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2113 n.13 (Harkort, Dec. 10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 1500, B 20–200, Bd. 892 (cited there). Borschette said for the others that Bonn could trust all members to decide together. See [[cal.1962-11-26.east-germany]]. Names: Harkort, Borschette. Check: the day.'
+    tags: [name:harkort-gunther, name:albert-borschette, a:polity:ddr]
   - id: cal.1962-12-04.laos
     when: Dec. 4
     date: '1962-12-04'
@@ -1839,6 +1969,88 @@ entries:
     also: [france]
     c: Sud-Aviation and Finnair conclude a contract for six new Caravelles in exchange for four old ones.
     n: '[[w.ddf-1962]], II, no. 119, 330 n.1. Made public: [[w.ddf-1962]] (1999). Quioc reports on it in a note of Dec. 8, not retained in the volume.'
+    tags: [a:polity:fi]
+  - id: cal.1962-12-04.west-germany-4
+    when: By Dec. 4
+    date: '1962-12-04'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid-world]
+    c: Sonnenhol of the Economic Cooperation Ministry proposes to Carstens that development aid be organized as in the United States, in one federal agency under a state secretary, attached to the Foreign Office, and lets it show that Scheel favors this. Carstens at once telephones Globke, as the FDP talks are under way, calling it a unique chance. Globke does not think it wise to inform Adenauer while it is open whether the coalition will be with the SPD or the FDP, and demands now could block the talks. Globke will keep an eye on the matter.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1999 n.7 (Carstens''s note of Dec. 4). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 2 (Büro Staatssekretär), Bd. 70 (cited there). Names: Sonnenhol, Carstens, Scheel, Globke, Adenauer. Check: the days of the proposal and the call. Check: the place.'
+    tags: [name:gustav-adolf-sonnenhol, name:carstens-karl, name:scheel-walter, name:globke-hans, name:adenauer-konrad, a:polity:us]
+  - id: cal.1962-12-04.west-germany-5
+    when: Dec. 4
+    date: '1962-12-04'
+    place: bonn
+    thread: west-germany
+    c: The CDU and CSU hold a first talk with the FDP on a new coalition.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Krone, *Tagebücher*, II, 119–31 (cited there). Check: the place.'
+  - id: cal.1962-12-04.european-community-2
+    when: Dec. 4
+    date: '1962-12-04'
+    place: brussels
+    thread: european-community
+    also: [yugoslavia, west-germany]
+    c: 'EEC Council of Ministers. Lahr says Bonn does not reject technical soundings by the Commission with Yugoslavia in principle, but this is not the moment: others have waited long for talks, and Moscow may raise Berlin and Germany again in spring, when the Community would be embarrassed to negotiate with a Yugoslavia that agreed to a separate Soviet peace treaty with the Soviet zone. The Council authorizes the Commission to tell the Yugoslav mission the idea was well received and agrees to examine the timing in the first quarter of 1963.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2032 n.10 (Harkort, Dec. 5, report 1463). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5067 (III A 5) (cited there). Names: Lahr, Harkort.'
+    tags: [name:lahr-rolf, name:gunther-harkort, a:place:bonn, a:polity:yu, a:place:moscow, a:place:berlin]
+  - id: cal.1962-12-04.yugoslavia-2
+    when: Dec. 4
+    date: '1962-12-04'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    c: Yugoslavia releases early Walter Haug, a German sentenced to five and a half years for espionage, after not quite half the term.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2033 (five days after the attack). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Haug. Check: the day.'
+    tags: [name:walter-haug, a:polity:yu]
+  - id: cal.1962-12-04.india-and-china-kashmir-2
+    when: Dec. 4
+    date: '1962-12-04'
+    place: bonn
+    thread: india-and-china-kashmir
+    also: [west-germany]
+    c: Schirmer forwards to Karachi Carstens's instruction of Dec. 3 to the London embassy and asks for a report on the form in which the Federal Republic could add to the Western efforts to lessen the tension between India and Pakistan.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2046 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2328 (I B 5) (cited there). See [[cal.1962-12-03.china-india-war]]. Names: Schirmer, Carstens.'
+    tags: [name:carstens-karl, name:hans-schirmer, a:place:karachi, a:place:london, a:polity:de, a:polity:in, a:polity:pk]
+  - id: cal.1962-12-04.israel
+    when: Dec. 4
+    date: '1962-12-04'
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    c: Weber reports that the UAR's highest circles followed Gerstenmaier's visit to Israel and its press echo with attention, even distrust, and that the Egyptian press, plainly on higher orders, writes of growing pressure on Bonn to open relations with Tel Aviv. The UAR reacts most sensitively to any sign of change, new German benefits to Israel included, and would not only open relations with East Berlin but break with Bonn if it opened relations with Israel. The moment is not good, the Arabs having held together on Israel through their quarrels.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2052 n.2 (report 909). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 12 (Referat 708), Bd. 1031 (cited there). Names: Weber, Gerstenmaier.'
+    tags: [name:walter-weber, name:gerstenmaier-eugen-k-a, a:polity:il, a:place:bonn, a:place:tel-aviv, a:place:east-berlin]
+  - id: cal.1962-12-04.israel-2
+    when: Dec. 4
+    date: '1962-12-04'
+    place: bonn
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1962-11-29.israel
+    c: Gerstenmaier says in a talk at Bonn that he will pursue relations with Israel with emphasis and press for a date.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Deutsch-israelischer Dialog, VI, 214; "Gerstenmaier: Termin für Israel", Frankfurter Allgemeine Zeitung, Dec. 5, 1962, 5 (cited there). Names: Gerstenmaier.'
+    tags: [name:gerstenmaier-eugen-k-a, a:place:bonn, a:polity:il]
+  - id: cal.1962-12-04.united-nations
+    when: Dec. 4
+    date: '1962-12-04'
+    place: new-york
+    thread: united-nations
+    also: [egypt, israel]
+    c: Zulfikar Sabri, the UAR's deputy foreign minister, speaks on Palestine in the Special Political Committee of the General Assembly.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: General Assembly, 17th session, Special Political Committee, 181 f. (cited there). Names: Sabri.'
+    tags: [name:sabri-zulficar]
+  - id: cal.1962-12-04.space
+    when: Dec. 4
+    date: '1962-12-04'
+    place: paris
+    thread: space
+    also: [europe-and-the-alliance, united-nations]
+    c: At the NATO Political Committee the American representative says the legal subcommittee at the United Nations has dealt mainly with liability for damage by spacecraft, which the United States would settle now, their return, and rules on use. Washington can accept none of the Soviet draft's ideas, a ban on war propaganda, prior consultation, states alone as users and no reconnaissance, since every craft both researches and observes. It sees no reason to stop its atmosphere and space nuclear tests without a general ban.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 488, 2073 n.4 (Grewe''s report). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2167 (I B 1) (cited there). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:polity:us, a:place:washington, a:polity:ussr]
   - id: cal.1962-12-04.intelligence
     when: Dec. 4
     date: '1962-12-04'
@@ -2518,9 +2730,14 @@ entries:
     place: bonn
     thread: west-germany
     also: [france]
-    c: Jansen writes a note in preparation of the foreign ministers' meeting of Dec. 16–17.
-    n: '[[w.aapd-1963]], no. 6, 20 n.6. Made public: [[w.aapd-1963]] (1994). To check: Jansen, note, Dec. 5, 1962, preparing the Dec. 16–17 meeting (cited by [[w.aapd-1963]], no. 6, 20 n.6). Names: Jansen. Check: the content, not given; the place.'
-    tags: [name:josef-jansen]
+    c: Jansen writes a note in preparation of the foreign ministers' meeting of Dec. 16–17.{1} On closer cooperation with France, development aid among it, Jansen names building the Euphrates dam in Syria as the joint project that would work best politically, an idea the French Foreign Ministry has taken up favorably.{2}
+    n: '[[w.aapd-1963]], no. 6, 20 n.6. [[w.akten-zur-auswartigen-politik]], no. 490, 2082 n.18. Made public: [[w.aapd-1963]] (1994). To check: Jansen, note, Dec. 5, 1962, preparing the Dec. 16–17 meeting (cited by [[w.aapd-1963]], no. 6, 20 n.6). Names: Jansen. Check: the content, not given; the place.'
+    src:
+      c: 7032d5ea
+      rows:
+        - 'w.aapd-1963 no. 6, 20 n.6: 1'
+        - 'w.akten-zur-auswartigen-politik no. 490, 2082 n.18: 2'
+    tags: [name:josef-jansen, a:polity:fr, a:polity:sy]
   - id: cal.1962-12-05.european-community-2
     when: By Dec. 5
     date: '1962-12-05'
@@ -2530,6 +2747,23 @@ entries:
     c: 'Jansen records a long talk in Paris with Maillard, the Quai d''Orsay''s man at the Élysée: on balance British entry into the Common Market is not desirable, endangering both the Community and the Commonwealth; from it Jansen reads de Gaulle''s view fairly surely.'
     n: '[[w.aapd-1963]], no. 21, 68 n.2. Made public: [[w.aapd-1963]] (1994). To check: Jansen, note, Dec. 5, 1962, on his talk with Maillard in Paris (cited by [[w.aapd-1963]], no. 21, 68 n.2). Names: Jansen, Maillard, de Gaulle. Check: the day of the talk.'
     tags: [name:josef-jansen, name:pierre-maillard, name:de-gaulle-charles, a:place:paris, a:polity:uk]
+  - id: cal.1962-12-05.west-germany-23
+    when: By Dec. 5
+    date: '1962-12-05'
+    place: bonn
+    thread: west-germany
+    c: Ollenhauer, Wehner and Erler negotiate with the CDU/CSU at the Palais Schaumburg.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "Ollenhauer, Wehner und Erler verhandeln im Palais Schaumburg", Frankfurter Allgemeine Zeitung, Dec. 5, 1962, 1 (cited there). Names: Ollenhauer, Wehner, Erler. Check: the day.'
+    tags: [name:ollenhauer-erich, name:wehner-herbert, name:erler-fritz]
+  - id: cal.1962-12-05.israel
+    when: Dec. 5
+    date: '1962-12-05'
+    place: bonn
+    thread: israel
+    also: [west-germany, egypt]
+    c: Asked by a journalist whether diplomatic relations with Israel are to be expected, State Secretary von Hase, head of the Press and Information Office, gives as a personal opinion that no change in the status quo and no official negotiations with Israel are intended for now.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2052 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "Bonn und Israel", Frankfurter Allgemeine Zeitung, Dec. 6, 1962, 5 (cited there). Names: Hase. Check: the day; Weber''s telegram dates the statement Dec. 4 (2052).'
+    tags: [name:karl-gunther-von-hase, a:polity:il]
   - id: cal.1962-12-06.press-and-broadcasting
     when: Dec. 6
     date: '1962-12-06'
@@ -2976,6 +3210,245 @@ entries:
     c: The permanent representatives are to resume that afternoon, for the president to show the African ambassadors texts next day, the rest going to the ministers on Dec. 17–18. The Dutch and German delegations doubt an initialing on Dec. 19, which the others want. Boegner warned them on Dec. 5 that each government would then have to explain the delay, its apparent and real reasons, to the Africans.
     n: '[[w.ddf-1962]], II, no. 180, 474. The last lines of the document are erased. Made public: [[w.ddf-1962]] (1999). Names: Boegner.'
     tags: [name:boegner-jean-marc, a:polity:nl]
+  - id: cal.1962-12-06.west-germany-3
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: west-germany
+    follows:
+      - cal.1962-12-05.west-germany-23
+    c: The CDU/CSU's coalition talks with the SPD are broken off. The Social Democrats raise the question of who is to be Chancellor.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4 (the article "Die Sozialdemokraten werfen die Kanzlerfrage auf", Frankfurter Allgemeine Zeitung, Dec. 6, 1962, 1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-12-05.west-germany-23]], the dates of the reports ([[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4). Check: the place. Check: the day the question was raised.'
+  - id: cal.1962-12-06.west-germany-4
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: west-germany
+    also: [syria, foreign-aid-world]
+    c: Scheel, taking up the Chancellor's remark at the last Cabinet that Scheel could talk with the Syrians, means to go to Damascus on the Euphrates dam. Lahr asks Vialon to advise Scheel against it. The Syrians would likely take the trip as a search for a way out of the project, a suspicion some federal departments' conduct helped to raise, a failure would be more spectacular there than in Bonn, and it would strain the already tense talks. Vialon seems to understand, but sends word that day that Scheel holds to the plan.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 470, 2024. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Schröder saw it on Dec. 7 (2025 n.6). See [[cal.1962-11-29.west-germany-7]]. Names: Scheel, Lahr, Vialon, Schröder, Adenauer. Check: the day of the request.'
+    tags: [name:scheel-walter, name:lahr-rolf, name:friedrich-karl-vialon, name:schroder-gerhard, name:adenauer-konrad, a:place:damascus, a:place:bonn]
+  - id: cal.1962-12-06.west-germany-5
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: west-germany
+    also: [syria, foreign-aid-world]
+    part_of: cal.1962-12-06.west-germany-4
+    c: Lahr writes that Scheel's idea of making the dam a World Bank project with German participation has little chance with the Syrians, who have firmly refused such moves. They recall the Bank dropping the Aswan project, see it as an American enterprise tied to colonialism and dollar imperialism, and fear it would draw in Turkey and Iraq, with disputes and delays. For Germany the Bank requires international tenders, so it would be hard to make sure the money comes back to German industry.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 470, 2024–25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Scheel.'
+    tags: [name:lahr-rolf, name:scheel-walter, a:place:aswan, a:polity:tr, a:polity:iq]
+  - id: cal.1962-12-06.west-germany-6
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: west-germany
+    also: [syria, foreign-aid-world]
+    follows:
+      - cal.1962-12-06.west-germany-5
+    part_of: cal.1962-12-06.west-germany-4
+    c: Lahr writes that the case shows the state of development policy. Reinhardt of the Economics Ministry is named to lead the German negotiation, Westrick and Foreign Office men, Lahr among them, have talked with the Syrians without divergence, and now the head of a third ministry, whose views differ markedly from the Foreign Office's, is suddenly charged with it. That cannot help an already difficult matter.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 470, 2025. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Reinhardt, Westrick.'
+    tags: [name:lahr-rolf, name:hermann-reinhardt, name:westrick-ludger]
+  - id: cal.1962-12-06.vatican
+    when: Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    c: Scherpenberg, Bonn's ambassador to the Holy See, sends Schröder Prelate Höfer's paper on the opposed currents in the Vatican and the Council, which matches Scherpenberg's own impressions on almost all points, and leaves it to Schröder whether the Chancellor should see it. The reactionary circles are more useful to Germany in politics but hold on religion a view dangerous to a confessionally balanced Germany, while the progressives are too soft in politics for Bonn's taste but on religion suit German interests much better.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2026. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Schröder saw it on Dec. 10 and asked for a talk with Carstens; Carstens, on Dec. 20, sent it on to Jansen under lock (2026 n.1). Names: Scherpenberg, Höfer, Schröder, Carstens, Jansen. Check: the place of writing.'
+    tags: [name:scherpenberg-albert-h-van, name:josef-hofer, name:schroder-gerhard, name:carstens-karl, name:josef-jansen, a:place:bonn, a:polity:va]
+  - id: cal.1962-12-06.vatican-2
+    when: By Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    part_of: cal.1962-12-06.vatican
+    c: Cunial, second deputy vicar of the diocese of Rome, says at a lunch with Höfer and others that the Pope's illness is surely made worse by his anger and worry at the Curia and the Lateran men. By Cunial the Pope lets no chance pass to say that the theological commission's dated, juridical statement of doctrine, with censures on dissenters, goes wholly against his intentions, and is deeply hurt by open resistance to his instructions that the Council show the saving character of Catholic teaching and a Church that helps and does not punish.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2027 (Höfer''s paper, annexed). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Cunial, Höfer, Hengsbach, John XXIII. Check: the day of the lunch.'
+    tags: [name:ettore-cunial, name:josef-hofer, name:franz-hengsbach, name:john-xxiii, ok:fields-time, a:place:rome, a:polity:va]
+  - id: cal.1962-12-06.vatican-6
+    when: By Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.vatican-2
+    part_of: cal.1962-12-06.vatican
+    c: Archbishop Heim, apostolic delegate in Scandinavia, back from a visit to the Pope, confirms Cunial's account to Höfer and asks that the authorities hear of it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2027. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Heim, Cunial, Höfer, John XXIII. Check: the day of the visit.'
+    tags: [name:bruno-heim, name:ettore-cunial, name:josef-hofer, name:john-xxiii, a:polity:va]
+  - id: cal.1962-12-06.vatican-3
+    when: By Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    part_of: cal.1962-12-06.vatican
+    c: 'Monsignor Pavan, sociology professor at the Lateran, tells Höfer of his long tour of South America last summer and autumn: he found everywhere hatred of the Roman Curia and its nuncios, sent from the Secretariat of State without knowing the countries and acting as the bishops'' superiors, and told the Pope. CELAM, the bishops'' conference, has tried to resist the authoritarian direction of Undersecretary Samorè. At the Council the South Americans, often almost as one, opposed curial tendencies, and Pavan says it needed no German influence or money, which some try to blame.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2027–28. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Höfer calls Pavan an honest northern Italian free of careerism (2028). Names: Pavan, Höfer, Samorè.'
+    tags: [name:pietro-pavan, name:josef-hofer, name:antonio-samore, name:john-xxiii]
+  - id: cal.1962-12-06.vatican-4
+    when: By Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.vatican-3
+    part_of: cal.1962-12-06.vatican
+    c: Pavan says the fight against the methods of the Biblical Institute and several professors of the Gregorian comes from the Lateran, its circle including Monsignor Romeo of the Congregation of Studies and Professor Spadafora of the Lateran, author of the latest attacks. They want the Roman universities uniform under the Lateran and use scholarship to form minds alike in future professors and bishops, rule the Congregation of Studies and most others, and resist the Pope's efforts in teaching and pastoral care as the curialists do.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2028–29. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Pavan, Romeo, Spadafora, John XXIII.'
+    tags: [name:pietro-pavan, name:antonino-romeo, name:francesco-spadafora, name:john-xxiii, a:polity:va]
+  - id: cal.1962-12-06.vatican-5
+    when: By Dec. 6
+    date: '1962-12-06'
+    place: rome
+    thread: vatican
+    also: [west-germany]
+    part_of: cal.1962-12-06.vatican
+    c: Höfer writes that the Vatican is divided. The curialists and Lateran men are sharp foes of communism and of the opening to the left, yet foes of any organic growth of doctrine and pastoral care, their model a clerical world state on Ottaviani's canon law, and by Cardinal Ruffini, their ablest speaker, Franco's state. The Pope is much hindered by a lack of officials trained in Curia and diplomacy, which the Council cannot cure, though it must try to set up regular world conferences of bishops.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2029. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Höfer, Ottaviani, Ruffini, Franco, John XXIII.'
+    tags: [name:josef-hofer, name:alfredo-ottaviani, name:ernesto-ruffini, name:franco-y-bahamonde-francisco, name:john-xxiii, a:polity:va]
+  - id: cal.1962-12-06.yugoslavia-2
+    when: Dec. 6
+    date: '1962-12-06'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    follows:
+      - cal.1962-11-26.yugoslavia-2
+    c: Bock writes Krapf that Bonn can neither now nor later simply refuse Yugoslavia's request for compensation talks by note without poisoning the climate, and the agreement with neutral Switzerland makes a refusal harder to justify. Bock proposes a positive answer on economic talks, on the level chosen for Poland, taking up compensation within them for form and letting it run into a dead end, which the hard question of telling persecution from war damage makes easy. Belgrade wants hard currency and would swallow it. Economic talks are the only and smoothest way to kill or at least freeze the request.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2030–33. Bock thanks Krapf for his letter of Oct. 25, which reached Belgrade on Nov. 20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-10-25.yugoslavia]]. Names: Bock, Krapf. Check: the place.'
+    tags: [name:hans-bock, name:krapf-franz, a:place:bonn, a:polity:yu, a:polity:ch, a:polity:pl, a:place:belgrade]
+  - id: cal.1962-12-06.yugoslavia-3
+    when: Dec. 6
+    date: '1962-12-06'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    part_of: cal.1962-12-06.yugoslavia-2
+    c: 'Bock: Yugoslavia wants above all talks with the Federal Republic, to it much the most important country of western and central Europe. It cares for the politics of them more than the economics, hardly means to get round the Hallstein doctrine, and seeks to be acceptable to, and finally a partner of, the EEC. Having held bilateral talks this year with all the other members, it lacks the core of Europe and the key to the EEC.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2031–32. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bock.'
+    tags: [name:hans-bock, a:polity:yu, a:polity:de]
+  - id: cal.1962-12-06.yugoslavia-4
+    when: Dec. 6
+    date: '1962-12-06'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    part_of: cal.1962-12-06.yugoslavia-2
+    c: 'Bock: apart from one April talk with Drndić at the Foreign Ministry, Bock keeps contacts to receptions, where Drndić leaves the Western and Scandinavian ambassadors to pin Bock down for the rest of the evening, so Bock goes to only every second or third. Bock listens, and corrects Yugoslav ideas of how fast a parliamentary government can answer a note. The talks have served as a valve and lengthened Yugoslav patience. Bock means to take ski leave in Carinthia from Jan. 7 to Feb. 2.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2030, 2033. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bock, Drndić.'
+    tags: [name:hans-bock, name:ljubo-drndic, ok:fields-time]
+  - id: cal.1962-12-06.yugoslavia-5
+    when: Dec. 6
+    date: '1962-12-06'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    part_of: cal.1962-12-06.yugoslavia-2
+    c: 'Bock: after the attack at Mehlem Yugoslavia makes no reproaches or demonstrations and, unasked, adds quiet guards at the German buildings in Belgrade and Zagreb, its protocol office saying unofficially this is to stop anything organized "by an interested party", which could only mean East Germany. It behaves with marked generosity and correctness.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2033. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bock. See [[cal.1962-11-29.yugoslavia]].'
+    tags: [name:hans-bock, a:polity:yu, a:place:belgrade, a:place:zagreb, a:polity:ddr]
+  - id: cal.1962-12-06.yugoslavia-6
+    when: Dec. 6
+    date: '1962-12-06'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    c: Yugoslavia frees a Hungarian refugee family of German descent, held for weeks, to go to the Federal Republic.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2033 (seven days after the attack). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the day.'
+    tags: [a:polity:yu, a:polity:de, a:polity:hu]
+  - id: cal.1962-12-06.west-germany-7
+    when: Dec. 6
+    date: '1962-12-06'
+    place: buenos-aires
+    thread: west-germany
+    also: [latin-america-argentina]
+    follows:
+      - cal.1962-11-30.west-germany-6
+    c: Junker reports that the head of Siemens Argentina confirms in confidence that Schwammberger is employed there.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 483, 2060 n.4 (report 218). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5672 (V 4) (cited there). Names: Junker, Schwammberger.'
+    tags: [name:werner-junker, name:josef-schwammberger, a:polity:ar]
+  - id: cal.1962-12-06.somalia
+    when: Dec. 6–7
+    date: '1962-12-06'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-11-28.somalia
+    c: At the Foreign Office, Müller-Roschach presiding, Prime Minister Shermarke and a Somali delegation talk with the Foreign Office and the Defense Ministry on equipment aid. The talks end with a German offer of a second five-year agreement, taken as secret and to be discussed only with the Americans.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2064–67 (Stechow''s record of Dec. 14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Müller-Roschach, Shermarke, Stechow.'
+    tags: [name:herbert-muller-roschach, name:abdirashid-ali-shermarke, name:johann-von-stechow, a:polity:so]
+  - id: cal.1962-12-06.somalia-2
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    part_of: cal.1962-12-06.somalia
+    c: Shermarke asks equipment for the army, the police and their services, about 12,000 men after the planned build-up, the need put by General Daud in 1960 at 250 million somali (about DM 160 million). Somalia means to attack no one, has had from Italy and Britain only 8 million somali in recent years, ending in 1963, and can pay no share of German aid, which Shermarke says must go back to the police equipment agreement of July 30 too.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2065. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Shermarke spoke in Italian and English. Names: Shermarke, Daud.'
+    tags: [name:abdirashid-ali-shermarke, name:abdullah-daud, a:polity:so, a:polity:it, a:polity:uk]
+  - id: cal.1962-12-06.somalia-3
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.somalia-2
+    part_of: cal.1962-12-06.somalia
+    c: Knieper answers that Germany will make further agreements despite the July 30 one, but Somalia must pay a share or the parliamentary committees will not agree, and Somalis would plan more carefully with their own money. The first agreement's 15 percent runs over six years, further ones might get eight years' credit. The head of department 3 backs a longer credit and Stechow the Somali share, to avoid trouble at home.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2065. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Knieper, Stechow.'
+    tags: [name:werner-knieper, name:johann-von-stechow, a:polity:so]
+  - id: cal.1962-12-06.somalia-4
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.somalia-3
+    part_of: cal.1962-12-06.somalia
+    c: 'In a German session afterwards Becker rejects the Somali figures as unrealistic, resting on dealers'' inflated prices: 12,000 men need at most DM 60 million, and in talks with Daud he had put a battalion at about DM 8 million at Bundeswehr prices. Keller says the Americans, British and Italians must carry part of the 60 million. Kopf puts the excessive demands down to inexperience and ignorance, and Steltzer says the Somalis deliberately understate the Italian, British and American offers.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2065–66. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Becker, Daud, Keller, Kopf, Steltzer.'
+    tags: [name:herbert-becker, name:abdullah-daud, name:dietrich-w-keller, name:wilhelm-kopf, name:hans-georg-steltzer, a:polity:so, a:polity:uk]
+  - id: cal.1962-12-06.somalia-5
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.somalia-4
+    part_of: cal.1962-12-06.somalia
+    c: Stechow recalls that about DM 40 million, with the Somali share on six years' credit, is more than any state but Sudan has had. Knieper puts the floor at DM 40 million with the DM 7 million already promised counted in, and the ceiling of German pledges at about DM 40 million without them. Becker proposes a 15 percent share on twelve years' credit, if the deputies agree. The head of department 3 suggests coordinating with the American, British and Italian ambassadors. Becker sees trade gains, warns against coordinating with the British, and agrees with Kopf that neither they nor the Italians have supplied much.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2066. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow, Knieper, Becker, Kopf.'
+    tags: [name:johann-von-stechow, name:werner-knieper, name:herbert-becker, name:wilhelm-kopf, a:polity:sd, a:polity:so, a:polity:uk, a:polity:it]
+  - id: cal.1962-12-06.tanzania
+    when: Dec. 6
+    date: '1962-12-06'
+    place: bonn
+    thread: tanzania
+    also: [west-germany]
+    c: At a meeting in the Foreign Office Knieper, given the haste with Republic Day near, states the Defense Ministry's consent to give Tanganyika free two 50-ton coast guard boats with a 40 mm gun and train their crews.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 486, 2069. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Knieper.'
+    tags: [name:werner-knieper]
+  - id: cal.1962-12-06.japan-and-korea
+    when: Dec. 6
+    date: '1962-12-06'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, trade]
+    c: About two weeks before Dec. 20, by what Groepper hears from the Japanese embassy, Japan has contracted to sell the Soviet Union 5,000 tons of large pipe, and has since turned down Soviet requests for further large quantities, probably because of American intervention.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2090. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The telegram of Dec. 20 puts the contract about two weeks back. Check: the day; the place.'
+    tags: [a:polity:jp, a:polity:ussr]
   - id: cal.1962-12-07.middle-east-johnson-plan
     when: Dec. 7
     date: '1962-12-07'
@@ -3248,7 +3721,118 @@ entries:
     also: [italy]
     c: The French embassy at the Holy See sends portraits of the chief members of the Sacred College who could be elected pope if John XXIII died.
     n: '[[w.ddf-1962]], II, no. 143, 380 n.3. Made public: [[w.ddf-1962]] (1999). Names: John XXIII.'
-    tags: [name:john-xxiii]
+    tags: [name:john-xxiii, a:polity:va, a:polity:fr]
+  - id: cal.1962-12-07.west-germany-5
+    when: Dec. 7
+    date: '1962-12-07'
+    place: bonn
+    thread: west-germany
+    follows:
+      - cal.1962-12-04.west-germany-5
+    c: Coalition negotiations between the CDU/CSU and the FDP begin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-12-11.europe-and-the-alliance-federal-republic]]. Check: the place.'
+  - id: cal.1962-12-07.yugoslavia-2
+    when: Dec. 7
+    date: '1962-12-07'
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany]
+    follows:
+      - cal.1962-11-29.yugoslavia
+    c: Krapf writes that the attackers of Nov. 29 claim to belong to the Croatian Crusaders' Brotherhood, that the law must be applied to the authors of the attack on the Yugoslav protecting-power mission in all its severity, and that only thorough control of the émigrés has a fair chance of preventing repeats.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2031 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2095 (D I/Dg I A) (cited there). Names: Krapf.'
+    tags: [name:krapf-franz, a:polity:yu]
+  - id: cal.1962-12-07.india-and-china-kashmir
+    when: Dec. 7
+    date: '1962-12-07'
+    place: karachi
+    thread: india-and-china-kashmir
+    c: Dehlavi, Secretary of Pakistan's Foreign Ministry, on Ayub's order briefs the non-communist ambassadors in groups on how the Kashmir communiqué came about and asks support in the coming talks. To the free European states, neutrals among them, he speaks of Western arms to India, the Anglo-American pressure behind the communiqué, and help in New Delhi. A frank discussion follows.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2043–45. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dehlavi, Ayub Khan.'
+    tags: [name:dehlavi-s-k, name:ayub-khan-mohammad, a:polity:pk, a:polity:in, a:place:new-delhi]
+  - id: cal.1962-12-07.india-and-china-kashmir-2
+    when: Dec. 7
+    date: '1962-12-07'
+    place: karachi
+    thread: india-and-china-kashmir
+    part_of: cal.1962-12-07.india-and-china-kashmir
+    c: 'Dehlavi: Pakistan still opposes Western arms to India, which would only encourage India to refuse a negotiated border settlement with China and to fight on. American and British generals told the President that India''s troops lacked fighting power: the right wing at Tezpur was wide open, one division crossed into Bhutan and was disarmed, and the Tezpur administration ran, so renewed fighting could only bring new Indian setbacks and endanger the subcontinent. India asks equipment for 15 divisions although the valleys take four or five at most, as allied generals concede, so the plans are aimed at Pakistan too.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2044. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dehlavi.'
+    tags: [name:dehlavi-s-k, a:polity:pk, a:polity:in, a:polity:prc, a:polity:uk]
+  - id: cal.1962-12-07.india-and-china-kashmir-3
+    when: Dec. 7
+    date: '1962-12-07'
+    place: karachi
+    thread: india-and-china-kashmir
+    follows:
+      - cal.1962-12-07.india-and-china-kashmir-2
+    part_of: cal.1962-12-07.india-and-china-kashmir
+    c: 'Dehlavi: Sandys and Harriman let Delhi know help would follow only Indian efforts, since British and American opinion could not bear the bulk of India''s army standing idle on the Pakistan border, whence India''s readiness to talk. Sandys brought a draft and reported a change of heart, and Ayub accepted talks on Kashmir "and other related matters" soon. Despite Nehru''s and Shastri''s disappointing words Pakistan will negotiate ready to settle Kashmir, but will fight diversion to unrelated side questions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2044. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dehlavi, Sandys, Harriman, Ayub Khan, Nehru, Shastri.'
+    tags: [name:dehlavi-s-k, name:sandys-duncan-e, name:harriman-w-averell, name:ayub-khan-mohammad, name:nehru-jawaharlal, name:shastri-lal-bahadur, a:place:new-delhi, a:polity:in, a:polity:pk]
+  - id: cal.1962-12-07.india-and-china-kashmir-4
+    when: Dec. 7
+    date: '1962-12-07'
+    place: karachi
+    thread: india-and-china-kashmir
+    follows:
+      - cal.1962-12-07.india-and-china-kashmir-3
+    part_of: cal.1962-12-07.india-and-china-kashmir
+    c: Dehlavi asks the governments to press Delhi morally and, where they can, materially for a bearable result, the talks being perhaps the last chance to pacify the subcontinent. Spaak has told Pakistan's ambassador in Brussels he may raise it at the next NATO meeting, and Sandys and Harriman, though declining to join the talks, promise continued interest and pressure. He confirms two Indian divisions withdrawn from the West Pakistan border, thinks the reinforcements in Tripura perhaps unwarranted Indian nervousness, and leaves Pakistan's opening position unsaid.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2044–45. Ayub''s own remark, that self-determination comes first but other workable solutions will be weighed, confirms it (2045). Spaak''s word went to Abdur Rahman Khan. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dehlavi, Spaak, Abdur Rahman Khan, Sandys, Harriman, Ayub Khan.'
+    tags: [name:dehlavi-s-k, name:spaak-paul-henri, name:abdur-rahman-khan, name:sandys-duncan-e, name:harriman-w-averell, name:ayub-khan-mohammad, a:place:new-delhi, a:polity:pk, a:place:brussels, a:place:tripura]
+  - id: cal.1962-12-07.somalia
+    when: Dec. 7
+    date: '1962-12-07'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.somalia
+    c: 'Shermarke says he put the Americans in Washington before the choice of stopping arms to Ethiopia or arming Somalia too, and has their promise in principle of military aid. Knieper offers: the July 30 agreement covers this year; a second for 1962–67 at about DM 7.5 million a year, the Somali share 15 percent in twelve yearly instalments from a year after delivery, free of interest, making about DM 45 million in all, with German efforts to have the Americans cover the rest of the DM 60 million.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2066–67. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Shermarke, Knieper.'
+    tags: [name:abdirashid-ali-shermarke, name:werner-knieper, a:place:washington, a:polity:et, a:polity:so]
+  - id: cal.1962-12-07.somalia-2
+    when: Dec. 7
+    date: '1962-12-07'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    part_of: cal.1962-12-07.somalia
+    c: Shermarke hints that Somalia might have to turn to other countries for the difference. Müller-Roschach asks that, in view of the German offer, it keep to the Western democracies for more equipment aid, and Shermarke agrees.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2067. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Shermarke, Müller-Roschach.'
+    tags: [name:abdirashid-ali-shermarke, name:herbert-muller-roschach, a:polity:so]
+  - id: cal.1962-12-07.space
+    when: Dec. 7
+    date: '1962-12-07'
+    place: paris
+    thread: space
+    also: [europe-and-the-alliance, united-nations]
+    c: 'At the Americans'' wish legal experts of the NATO states meet in Paris under Guilleaume, the Secretariat''s legal adviser, on observation satellites. Chayes of the State Department says Washington gives them the greatest military and political weight: they give excellent reconnaissance and may make the Soviets more yielding on inspection. The Soviets fight them mostly on law, as breaking the peaceful use of space affirmed by Resolution 1721. To the United States they are lawful under common use of space, also serve civil ends and involve no force or threat.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 488, 2072–73 (Meyer-Lindenberg''s record of Dec. 15). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Guilleaume, Chayes.'
+    tags: [name:gilbert-guilleaume, name:chayes-abram, a:place:paris, a:place:washington, a:polity:us, a:polity:ussr]
+  - id: cal.1962-12-07.space-2
+    when: Dec. 7
+    date: '1962-12-07'
+    place: paris
+    thread: space
+    also: [europe-and-the-alliance, united-nations]
+    part_of: cal.1962-12-07.space
+    c: Chayes asks the allies, above all U.N. members, to back the American view in the Outer Space Committee and its legal subcommittee, where only Britain has wholly done so, and to keep the debate with experts to give the Soviets little chance for propaganda. The United States registers every satellite with the Secretary-General once in space, in general terms. The Eastern bloc, Japan and others want observation satellites registered and even inspected before launch, unacceptable, as foreknowledge would let the other side hinder or foil them.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 488, 2073–74. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Chayes.'
+    tags: [name:chayes-abram, a:polity:uk, a:polity:us, a:polity:jp, a:polity:ussr]
+  - id: cal.1962-12-07.space-3
+    when: Dec. 7
+    date: '1962-12-07'
+    place: paris
+    thread: space
+    also: [europe-and-the-alliance, united-nations]
+    follows:
+      - cal.1962-12-07.space-2
+    part_of: cal.1962-12-07.space
+    c: The experts agree in principle with Chayes. Only France doubts that photographing military objects from space is lawful, barred if the law of the high seas applies; it is answered that the analogy is not binding and that peaceful military use of the seas, as in the Pacific nuclear tests, is practice. Further expert talks in NATO are foreseen, also on liability for damage and on satellites crossing national airspace.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 488, 2074. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Chayes.'
+    tags: [name:chayes-abram, a:polity:fr]
   - id: cal.1962-12-08.press-and-broadcasting
     when: Dec. 8
     date: '1962-12-08'
@@ -3445,7 +4029,7 @@ entries:
     thread: tanzania
     also: [africa]
     c: Tanganyika becomes a republic.
-    n: '[[w.ddf-1962]], I, no. 43, 111 n.2. Check: the day; Dec. 9 is the date commonly given.'
+    n: '[[w.ddf-1962]], I, no. 43, 111 n.2. [[w.akten-zur-auswartigen-politik]], no. 486, 2069 n.4. Check: the day; Dec. 9 is the date commonly given, and AAPD 1962, no. 486, 2069 n.4, dates the proclamation of the republic and Nyerere''s taking office Dec. 9.'
   - id: cal.1962-12-08.africa-algeria-morocco
     when: By Dec. 8
     date: '1962-12-08'
@@ -3493,6 +4077,57 @@ entries:
     c: 'Wesel. Schröder to the CDU Rhineland''s party conference on British entry into the Common Market: understanding between Germany and France is a first step, the next toward England. On Dec. 10 the *Frankfurter Allgemeine* reports it: Schröder presses for quick agreement of the EEC with England.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 478, 2047 and n.5. To check: *Frankfurter Allgemeine Zeitung*, Dec. 10, 1962, 1 ("Schröder dringt auf schnelle Einigung der EWG mit England"; cited by [[w.akten-zur-auswartigen-politik]], no. 478, 2047 n.5). Names: Schröder.'
     tags: [name:schroder-gerhard, a:place:wesel, a:polity:fr, a:polity:de, a:polity:uk]
+  - id: cal.1962-12-08.israel
+    when: Dec. 8
+    date: '1962-12-08'
+    place: bonn
+    thread: israel
+    also: [west-germany, foreign-aid-world]
+    c: Lahr records that Adenauer, asked by Lahr, agrees to do nothing more on aid to Israel this year and to take it up at the start of 1963, so that only DM 100 million will have been paid in 1962. If Israel presses before the year ends, the time lost to the government crisis is to be pointed to.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 476, 2042–43. Lahr sent the record to Globke that day (2042 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Adenauer, Globke. Check: the day of the talk with Adenauer.'
+    tags: [name:lahr-rolf, name:adenauer-konrad, name:globke-hans, a:polity:il]
+  - id: cal.1962-12-08.india-and-china-kashmir
+    when: Dec. 8
+    date: '1962-12-08'
+    time: 1962-12-08T08:50Z
+    place: karachi
+    thread: india-and-china-kashmir
+    follows:
+      - cal.1962-12-07.india-and-china-kashmir
+    c: 'Trützschler cannot share the British press''s and State Department''s optimism: the talks will soon stick unless the Anglo-Saxon powers press Delhi steadily, and the lull with China lessens India''s will to give. Failure would weaken Ayub at home, draw Pakistan toward China and in the end endanger India too. Trützschler holds a joint approach in Delhi with the Western allies defensible, and says that leave to tell Dehlavi so in confidence later would help in urging patience on Kashmir.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2045–46. Sent 1:50 p.m., received Dec. 9, 8:52 a.m. (2043). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Trützschler, Ayub Khan, Dehlavi.'
+    tags: [name:heinz-trutzschler-von-falkenstein, name:ayub-khan-mohammad, name:dehlavi-s-k, a:place:new-delhi, a:polity:prc, a:polity:in, a:polity:pk, a:polity:uk]
+  - id: cal.1962-12-08.israel-2
+    when: Dec. 8
+    date: '1962-12-08'
+    place: bonn
+    thread: israel
+    also: [west-germany, egypt]
+    c: Hille asks the Cairo embassy to answer journalists' questions about Gerstenmaier's remarks by pointing to von Hase's statement.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2052 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 12 (Referat 708), Bd. 1031 (cited there). Names: Hille, Gerstenmaier, Hase.'
+    tags: [name:hans-joachim-hille, name:gerstenmaier-eugen-k-a, name:karl-gunther-von-hase, a:place:cairo, a:polity:il]
+  - id: cal.1962-12-08.west-germany-3
+    when: Dec. 8
+    date: '1962-12-08'
+    place: lausanne
+    thread: west-germany
+    also: [east-germany]
+    part_of: cal.1962-12-08.west-germany
+    c: At Lausanne the East German side asks that all-German trials be held elsewhere than in West and East Berlin where conditions suit, Leipzig for swimming, that only existing teams compete in them, and that the "discrimination" of East German athletes, the break in inner-German sport and the bans on their travel to third countries, be ended. After heated argument the IOC puts forward two wholly separate teams bound only by common emblems and anthem, which Daume, by his account, did not accept.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 484, 2062–63. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Daume.'
+    tags: [name:daume, a:place:lausanne, a:place:east-berlin, a:place:leipzig]
+  - id: cal.1962-12-08.west-germany-4
+    when: Dec. 8
+    date: '1962-12-08'
+    place: lausanne
+    thread: west-germany
+    also: [east-germany]
+    follows:
+      - cal.1962-12-08.west-germany-3
+    part_of: cal.1962-12-08.west-germany
+    c: After the talks Daume, President of the West German committee, tells the press that separate teams with a common emblem are the best solution, the sports world being slowly fed up with the East-West German quarrel.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 484, 2063 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "Daume gibt den Kampf um die gesamtdeutsche Mannschaft auf", Frankfurter Allgemeine Zeitung, Dec. 10, 1962, 7 (cited there). Names: Daume. Check: Lahr gives it that Daume did not accept the proposal (2063).'
+    tags: [name:daume]
   - id: cal.1962-12-09.opinion-5
     when: Dec. 9
     date: '1962-12-09'
@@ -4251,6 +4886,34 @@ entries:
     c: Britain is to tell the Maltese that relations with the Community could be set by a protocol to the accession act, the partners having accepted the French view. The Six agree that the Federation of Malaysia's exports may get a softened phasing-in on entering Britain, with a trade agreement possible later if it asks. British questions on the draft association convention are answered among the deputies.
     n: '[[w.ddf-1962]], II, no. 195, 524. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:polity:uk, a:polity:my, a:polity:fr]
+  - id: cal.1962-12-10.india-and-china-kashmir
+    when: Dec. 10
+    date: '1962-12-10'
+    place: washington
+    thread: india-and-china-kashmir
+    c: Galbraith, the American ambassador in New Delhi, arrives in Washington.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 477, 2045 n.8. Galbraith and McConaughy, ambassador in Karachi, both called to Washington by the press of Dec. 8 (2045), took part in the talks of Kennedy and Macmillan at Nassau on Dec. 20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Galbraith, McConaughy, Kennedy, Macmillan.'
+    tags: [name:galbraith-john-kenneth, name:mcconaughy-walter-p-jr, a:place:new-delhi, a:place:washington]
+  - id: cal.1962-12-10.united-nations
+    when: Dec. 10
+    date: '1962-12-10'
+    place: new-york
+    thread: united-nations
+    also: [lebanon, israel]
+    c: Lebanon's representative Dimechkié tells the Special Political Committee that on the Israel question all Arab nations are one great family with common vital interests to defend.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: General Assembly, 17th session, Special Political Committee, 200–03 (cited there). Names: Dimechkié. Check: that the quoted words are Dimechkié''s, Weber giving them as the Lebanese representative''s.'
+    tags: [name:dimechkie-nadim, a:polity:lb, a:polity:il]
+  - id: cal.1962-12-10.spain
+    when: Dec. 10
+    date: '1962-12-10'
+    place: bonn
+    thread: spain
+    also: [european-community, west-germany, netherlands]
+    follows:
+      - cal.1962-12-03.spain
+    c: Jansen asks Ambassador Welck in Madrid to tell the Spanish, as occasion allows, that better treatment of Protestants in Spain matters greatly for getting its EEC association through, the Dutch having said it would much ease their position.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 490, 2081 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Welck. Check: the place.'
+    tags: [name:josef-jansen, name:wolfgang-freiherr-von-welck, a:place:madrid, a:polity:es, a:polity:nl]
   - id: cal.1962-12-11.europe-and-the-alliance
     when: Dec. 11
     date: '1962-12-11'
@@ -4432,7 +5095,7 @@ entries:
     date: '1962-12-11'
     thread: west-germany
     c: CDU/CSU and FDP agree to form a coalition government again.
-    n: '[[w.deutschland-chronik]] ([bpb.de](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/)) ("einigen sich CDU /CSU und FDP am 11. 12."); [[w.ddf-1962]], II, no. 192, 504 n.2. [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: the talks end, after Adenauer''s announcement of Dec. 7, in the coalition''s continuation; no day). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]]. Check: the day and the form of the agreement, and whether it is the "Koalitionspapier mit der FDP" the *Deutschland Chronik* names under Oct. 15, 1963, with no day; Dollinger, in a letter to Adenauer of Jan. 11, 1963, recalls "die Koalitionsvereinbarung vom November 1962," as the editors of [[w.kabinettsprotokolle-1963]] give it (62nd session, Jan. 30, 1963, n.11).'
+    n: '[[w.deutschland-chronik]] ([bpb.de](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/)) ("einigen sich CDU /CSU und FDP am 11. 12."); [[w.ddf-1962]], II, no. 192, 504 n.2. [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: the talks end, after Adenauer''s announcement of Dec. 7, in the coalition''s continuation; no day). [[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4. See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]]. Check: the day and the form of the agreement, and whether it is the "Koalitionspapier mit der FDP" the *Deutschland Chronik* names under Oct. 15, 1963, with no day; Dollinger, in a letter to Adenauer of Jan. 11, 1963, recalls "die Koalitionsvereinbarung vom November 1962," as the editors of [[w.kabinettsprotokolle-1963]] give it (62nd session, Jan. 30, 1963, n.11).'
     tags: [polity:de]
   - id: cal.1962-12-11.europe-and-the-alliance-federal-republic-2
     when: Dec. 11
@@ -4528,7 +5191,7 @@ entries:
     thread: berlin-and-vienna
     also: [europe-and-the-alliance, britain]
     c: Washington. The military subgroup of the Ambassadorial Group adopts the paper BQD-M-24 on maritime countermeasures of the four powers; Britain agrees with a reservation that such measures harm the West more than the Soviets, its merchant shipping being open to submarines.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 469, 2023 n.30 (Ritter, Dec. 13). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Ritter: the Cuba crisis shows Britain overrates the Soviet submarine danger. Names: Ritter.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 469, 2023 n.30 (Ritter, Dec. 13). [[w.akten-zur-auswartigen-politik]], no. 432, 1838 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Ritter: the Cuba crisis shows Britain overrates the Soviet submarine danger. Names: Ritter.'
     tags: [polity:us, polity:uk, polity:de, polity:fr, name:joachim-friedrich-ritter, a:place:washington, a:polity:uk, a:polity:ussr]
   - id: cal.1962-12-11.ghana
     when: Dec. 11
@@ -4694,7 +5357,118 @@ entries:
     thread: european-community
     c: Jansen instructs the mission in Brussels to argue that neither enlargement nor the link between joining the Communities and a political union is to be studied, and the institutional questions of accession only as far as rationalizing, chiefly the executives' merger, requires; this is to be agreed with Boegner first.
     n: '[[w.akten-zur-auswartigen-politik]], no. 414, 1781 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Jansen, instruction 243 of Dec. 11 (cited there). Names: Jansen, Boegner. Check: the place.'
-    tags: [name:josef-jansen, name:boegner-jean-marc]
+    tags: [name:josef-jansen, name:boegner-jean-marc, a:place:brussels]
+  - id: cal.1962-12-11.poland
+    when: By Dec. 11
+    date: '1962-12-11'
+    place: warsaw
+    thread: poland
+    also: [west-germany]
+    c: The Frankfurter Allgemeine reports that Allardt is back in Warsaw for the economic talks.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 463, 1992 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt. Check: the day.'
+    tags: [name:helmut-allardt, polity:de, polity:pl, a:place:warsaw]
+  - id: cal.1962-12-11.israel
+    when: Dec. 11
+    date: '1962-12-11'
+    time: 1962-12-11T12:00Z
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1962-12-04.israel
+    c: Weber reports that von Hase's statement, being only personal, has not lessened in Cairo the weight of Gerstenmaier's, which unlike earlier German remarks says it is no mere demonstration and that Gerstenmaier will press for a fixed date with the Bundestag's support. The press holds back from open polemic but gives prominence to the unbreakable Arab unity on Israel.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2052–53. Received 2 p.m. (2052). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Weber, Hase, Gerstenmaier.'
+    tags: [name:walter-weber, name:karl-gunther-von-hase, name:gerstenmaier-eugen-k-a, a:place:cairo, a:polity:il]
+  - id: cal.1962-12-11.israel-2
+    when: Dec. 11
+    date: '1962-12-11'
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    part_of: cal.1962-12-11.israel
+    c: 'Weber: many signs, hints from other Arab missions among them, show that if Bonn opened relations with Israel the UAR would do all to draw the widest reaction from the Arab states and take up the spokesman''s role again. The Federal Republic would thus give pan-Arabism a fillip in the somewhat stuck Yemen affair, surely unwelcome to Israel.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Weber.'
+    tags: [name:walter-weber, a:place:bonn, a:polity:il, a:polity:de, a:polity:ye]
+  - id: cal.1962-12-11.israel-3
+    when: Dec. 11
+    date: '1962-12-11'
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1962-12-11.israel-2
+    part_of: cal.1962-12-11.israel
+    c: Weber asks whether a German step now would serve the West or even Israel. The UAR, likely soon to draw back in Yemen before British and American interests, will resent the West. Bonn has earned credit by recognizing the Yemen Republic fast, by years of economic and technical help and as the one Western power without a colonial past. Weighing this, Weber asks whether relations are worth leaving these positions to East Germany and silencing the one trusted voice for moderation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053–54. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Weber.'
+    tags: [name:walter-weber, a:polity:il, a:polity:ye, a:place:bonn, a:polity:ddr, a:polity:uk]
+  - id: cal.1962-12-11.israel-4
+    when: Dec. 11
+    date: '1962-12-11'
+    place: cairo
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1962-12-11.israel-3
+    part_of: cal.1962-12-11.israel
+    c: Weber takes it from the instructions so far that no change is intended. Should one be weighed after Gerstenmaier's step, Weber asks to set out its many effects in person, among them for the duty to protect German nationals and staff.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2054. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Weber, Gerstenmaier.'
+    tags: [name:walter-weber, name:gerstenmaier-eugen-k-a, a:polity:il]
+  - id: cal.1962-12-11.israel-5
+    when: Dec. 11
+    date: '1962-12-11'
+    place: bonn
+    thread: israel
+    also: [west-germany, egypt]
+    follows:
+      - cal.1962-12-11.israel
+    c: 'Dohms writes by hand on Weber''s telegram that, after a talk with Schirmer, it should be left alone: a veil of imprecision is better than knowing the exact wording.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2052 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dohms, Weber, Schirmer.'
+    tags: [name:gerhard-dohms, name:walter-weber, name:hans-schirmer, a:polity:il]
+  - id: cal.1962-12-11.poland-4
+    when: By Dec. 11
+    date: '1962-12-11'
+    place: warsaw
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1962-11.west-germany
+    c: Allardt tells Trampczyński, Poland's foreign trade minister, that despite open problems Bonn holds a clearing of the air possible and at least desirable, and sees closer cultural work, Polish concessions on reuniting families and the like, and a German trade mission as means. The talks have shown Bonn ready to concede much in trade, and signing should go with agreement in principle on the main side questions.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 480, 2054–55. Reported Dec. 11, received Dec. 12 at 6:10 p.m. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt, Trampczyński. Check: the day of the talk.'
+    tags: [name:helmut-allardt, name:witold-trampczynski, a:polity:pl, a:place:bonn]
+  - id: cal.1962-12-11.poland-2
+    when: By Dec. 11
+    date: '1962-12-11'
+    place: warsaw
+    thread: poland
+    also: [west-germany]
+    part_of: cal.1962-12-11.poland-4
+    c: Trampczyński welcomes every approach between the Federal Republic and Poland, above all the idea of a trade mission, and thinks it can soon come about on the basis of fitting economic relations. Trampczyński hopes to give the government's first official answer by the weekend.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 480, 2055 (the weekend is Dec. 15–16). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Trampczyński. Check: the day of the talk.'
+    tags: [name:witold-trampczynski, a:polity:de, a:polity:pl]
+  - id: cal.1962-12-11.comecon
+    when: By Dec. 11
+    date: '1962-12-11'
+    place: warsaw
+    thread: comecon
+    also: [poland, european-community]
+    follows:
+      - cal.1962-12-11.poland-2
+    part_of: cal.1962-12-11.poland-4
+    c: Trampczyński, well briefed on Freeman's very unsatisfying visit to Brussels, tells Allardt that alarming news of the protectionist trend of West European integration greatly strengthens the latent pull to integration in Comecon, an unwelcome to some but unavoidable other side of the West's development, to be at the center of the coming Comecon conference.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 480, 2055. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Trampczyński, Freeman, Allardt.'
+    tags: [name:witold-trampczynski, name:freeman-orville-l, name:helmut-allardt, a:place:brussels]
+  - id: cal.1962-12-11.poland-3
+    when: Dec. 11
+    date: '1962-12-11'
+    place: warsaw
+    thread: poland
+    also: [west-germany]
+    follows:
+      - cal.1962-12-11.poland-2
+    part_of: cal.1962-12-11.poland-4
+    c: Allardt is trying to have a draft trade agreement ready for initialing and the Council of Ministers by the weekend, with a formula including Berlin, on which agreement is showing. Whether the package can be carried through will likely show only at the close of the talks in January.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 480, 2055. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt.'
+    tags: [name:helmut-allardt, a:place:berlin]
   - id: cal.1962-12-12.opinion-5
     when: Dec. 12
     date: '1962-12-12'
@@ -4948,7 +5722,7 @@ entries:
     thread: west-germany
     part_of: cal.1962-12-12.europe-and-the-alliance-federal-republic
     c: Lahr reports that a vice-president's leaving raises whether the High Authority of the Coal and Steel Community should have two vice-presidents; the Foreign Office would propose a German, or leave the post empty. The Economics Minister holds it intolerable to leave it empty when Germany's turn comes, and the Cabinet notes this.
-    n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), TOP C, n.18. Names: Lahr.'
+    n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), TOP C, n.18. [[w.akten-zur-auswartigen-politik]], no. 490, 2083 n.20. Names: Lahr.'
     tags: [polity:de, name:lahr-rolf, a:polity:de]
   - id: cal.1962-12-12.europe-and-the-alliance-federal-republic-8
     when: Dec. 12
@@ -5643,7 +6417,7 @@ entries:
     thread: europe-and-the-alliance
     also: [berlin-and-vienna, missile-crisis-settlement, west-germany]
     c: 'Paris, the NATO ministers in session, Rusk among them: East–West relations and Berlin, no decisions asked. All speak of the alliance strengthened by the American action on Cuba. Rusk: the allies'' solidarity helped make the Soviets give way; he proposes better consultation for later crises, many welcoming it; the Greek Foreign Minister: action without consultation better than consultation without action. Also Rusk on Berlin and on crisis communications, Couve de Murville on Cuba, Green and Spaak on talks with Moscow, and Asia, Africa and Latin America.'
-    n: '[[w.ddf-1962]], II, no. 192, 504 n.1. [[w.akten-zur-auswartigen-politik]], no. 496, 2096 (Carstens''s circular, Dec. 21). [[w.ddf-1962]], II, no. 200, 535 n.6. [[w.akten-zur-auswartigen-politik]], no. 359, 1545 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *NATO Final Communiques*, 148 (the communiqué of Dec. 13–15; cited by [[w.akten-zur-auswartigen-politik]], no. 496, 2100 n.30); La Documentation française, Dec. 22, 1962, the communiqué (cited by [[w.ddf-1962]], II, 538 n.1). Names: Rusk, Averoff.'
+    n: '[[w.ddf-1962]], II, no. 192, 504 n.1. [[w.akten-zur-auswartigen-politik]], no. 496, 2096 (Carstens''s circular, Dec. 21). [[w.ddf-1962]], II, no. 200, 535 n.6. [[w.akten-zur-auswartigen-politik]], no. 359, 1545 n.8. [[w.akten-zur-auswartigen-politik]], no. 458, 1971 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *NATO Final Communiques*, 148 (the communiqué of Dec. 13–15; cited by [[w.akten-zur-auswartigen-politik]], no. 496, 2100 n.30); La Documentation française, Dec. 22, 1962, the communiqué (cited by [[w.ddf-1962]], II, 538 n.1). Names: Rusk, Averoff.'
     tags: [name:rusk-dean, name:averoff-tossizza-evangelos, a:place:paris, a:place:berlin, a:polity:cu, a:place:moscow]
     aliases: [cal.1962-12-13.europe-and-the-alliance-6, cal.1962-12-13.europe-and-the-alliance-7]
   - id: cal.1962-12-13.berlin-and-vienna-4
@@ -5741,6 +6515,48 @@ entries:
     c: De Gaulle answers Badr's message in the sense the note proposed. Prince Abdul Rahman having left for Rabat, the letter goes to the French ambassador at Jeddah to be delivered to its addressee.
     n: '[[w.ddf-1962]], II, no. 183, 483 n.3. Made public: [[w.ddf-1962]] (1999). Names: Abdul Rahman ibn Yahya, Badr, de Gaulle.'
     tags: [name:abdul-rahman-ibn-yahya, name:al-badr-mohammed, name:de-gaulle-charles, ok:name-untagged, a:place:rabat]
+  - id: cal.1962-12-13.west-germany-6
+    when: Dec. 13
+    date: '1962-12-13'
+    place: buenos-aires
+    thread: west-germany
+    also: [latin-america-argentina]
+    follows:
+      - cal.1962-12-06.west-germany-7
+    c: Junker reports to the Foreign Office that the consul at Bariloche found Schwammberger had moved away five years ago, supposedly to Buenos Aires. Von Neurath, head of Siemens Argentina, says Schwammberger has worked there twelve years, a specialist in coaxial cable now on sites in Buenos Aires province, promises strict confidence and notice of any change, and is very worried, the man being badly needed on a cable network still years from done, which Junker says should weigh in deciding on extradition.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 483, 2060–61. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Junker, Schwammberger, von Neurath. Check: the place.'
+    tags: [name:werner-junker, name:josef-schwammberger, name:konstantin-von-neurath, a:place:buenos-aires, a:polity:ar]
+  - id: cal.1962-12-13.west-germany-7
+    when: Dec. 13
+    date: '1962-12-13'
+    place: buenos-aires
+    thread: west-germany
+    also: [latin-america-argentina]
+    part_of: cal.1962-12-13.west-germany-6
+    c: Junker writes that an Argentine court might refuse extradition because the crimes were done in a third country and are time-barred, murder generally lapsing there after fifteen years, that an opinion from a criminal-law scholar or lawyer could be had, and recommends telling the Stuttgart prosecutors of the possible factual and legal difficulties.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 483, 2061. The prosecutors hold that Schwammberger, as a member of the Gestapo and SD and head of the Przemysl labor ghetto in 1942/43, carried out shootings (2061). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Junker, Schwammberger.'
+    tags: [name:werner-junker, name:josef-schwammberger, a:place:stuttgart]
+  - id: cal.1962-12-13.west-germany-8
+    when: Dec. 13
+    date: '1962-12-13'
+    place: bonn
+    thread: west-germany
+    also: [east-germany]
+    follows:
+      - cal.1962-12-08.west-germany
+    c: Höcherl, the state secretaries Schäfer, Thedieck and Lahr talk with Daume. The government side agrees that the IOC's new proposal of two separate teams is no all-German team and must be refused as meeting Ulbricht's two-states theory. Thedieck thinks it worse than full separation, as Ulbricht's confederation idea. The old solution is to be sought again, with concessions on where trials are held and how teams are chosen, but none on ending the alleged discrimination. Daume promises to speak with the West German committee in this sense.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 484, 2062–63. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Höcherl, Schäfer, Thedieck, Lahr, Daume, Ulbricht. Check: the place.'
+    tags: [name:hermann-hocherl, name:hans-schafer, name:thedieck-franz, name:lahr-rolf, name:daume, name:ulbricht-walter]
+  - id: cal.1962-12-13.west-germany-9
+    when: Dec. 13
+    date: '1962-12-13'
+    place: bonn
+    thread: west-germany
+    also: [east-germany]
+    part_of: cal.1962-12-13.west-germany-8
+    c: Daume judges the chances in the IOC not bad, President Brundage and Vice-President the Marquess of Exeter having always held to the all-German team. The West German committee must answer by Jan. 15, the IOC decides Feb. 8, and Daume will keep the government informed.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 484, 2063. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Daume, Brundage, Exeter.'
+    tags: [name:daume, name:brundage-avery, name:marquess-of-exeter]
   - id: cal.1962-12-14.economy
     when: Dec. 14
     date: '1962-12-14'
@@ -5899,6 +6715,30 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Paris
     range_basis: kind
+  - id: cal.1962-12-14.europe-and-the-alliance-4
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense-missiles]
+    follows:
+      - cal.1962-12-14.europe-and-the-alliance
+    part_of: cal.1962-12-14.defense
+    c: 'McNamara: NATO''s problems in the 1960s differ radically from those of the late 1940s. Berlin is the most exposed point, the flanks and central Europe also possible targets, and limited fighting could grow into a larger Soviet attack, even with local nuclear support. Tactical nuclear weapons stay in Europe and will grow, but McNamara doubts they make up the non-nuclear weakness. The forces of MC 26/4 would suffice for a non-nuclear forward defense.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2075–76. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: McNamara.'
+    tags: [name:mcnamara-robert-s, a:place:berlin, a:polity:ussr]
+  - id: cal.1962-12-14.europe-and-the-alliance-5
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense-missiles]
+    follows:
+      - cal.1962-12-14.europe-and-the-alliance-4
+    part_of: cal.1962-12-14.defense
+    c: 'McNamara: few M-day units are ready, more American troops than the present 400,000 would not cure it, and NATO stands between two strategies, its forces too weak to hold at the start and too costly for a tripwire. It should carry out these theses with the highest urgency, or review forces, budgets and strategy, first testing in the Council and with the military authorities whether five years'' resources can be found.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2076. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: McNamara.'
+    tags: [name:mcnamara-robert-s]
   - id: cal.1962-12-14.mayors
     when: Dec. 14
     date: '1962-12-14'
@@ -6091,13 +6931,15 @@ entries:
     date: '1962-12-14'
     thread: west-germany
     c: 'Adenauer''s cabinet re-formed, without Strauss. New ministers: von Hassel, Defense, from mid-January; Bucher, Justice; Dahlgrün, Finance; Barzel, All-German Affairs; Niederalt, Bundesrat and Länder; Heck, Family and Youth; Dollinger, Federal Treasury.{1} Lenz moves to the new Ministry of Scientific Research. Out of the cabinet, Stammberger, Starke, Lemmer, von Merkatz, Balke and Wuermeling; Strauss keeps the Defense Ministry''s business until von Hassel''s appointment, Jan. 9, 1963.{2}'
-    n: '[Bundestag, Plenarprotokoll 4/53](https://dserver.bundestag.de/btp/04/04053.pdf) (Dec. 14, 1962), 2331 D–2332 (Adenauer''s letter to the Bundestag''s president, read at the sitting: the government "umgebildet," the list of its ministers; von Hassel to take up his office about mid-January 1963). [[w.borowsky-das-ende-der-ara]] ([online](https://www.bpb.de/izpb/10093/das-ende-der-aera-adenauer?p=all), Apr. 5, 2002) (the day; Strauss out). [[w.kabinettsprotokolle-1962]], 57th session, n.21 (the new ministers; the day of their oath); [[w.kabinettsprotokolle-1962]], 57th session, n.21. Check: the editors of [[w.kabinettsprotokolle-1962]] write that the re-forming was done on Dec. 14 (56th session, Dec. 5, 1962, n.22), the new members sworn that day (57th session, n.21); the editors of the CDU Bundesvorstand''s protocols, 1961–65, write that it was complete on Dec. 13 ([introduction](https://www.kas.de/documents/252038/253252/Bundesvorstandsprotokolle_1961-1965_Einleitung.pdf/84528b67-59c4-86ee-d523-dd8e161d04a9), XXIII). Check: DDF 1962 dates the new government''s formation at Bonn Dec. 11 ([[w.ddf-1962]], II, no. 201, 561 n.2 and 565 n.1). To check: [[w.bulletin-des-presse-und-informationsamtes]], no. 231 (Dec. 14, 1962), 1961–62, and no. 232 (Dec. 15, 1962), 1969–70 (cited by [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.21). Names: Adenauer, Strauss, von Hassel, Barzel, Heck, Stammberger, Lemmer, von Merkatz, Balke, Wuermeling. Check: the day of the appointments; the letter, read at the sitting of Dec. 14, gives the cabinet as already re-formed.'
+    n: '[Bundestag, Plenarprotokoll 4/53](https://dserver.bundestag.de/btp/04/04053.pdf) (Dec. 14, 1962), 2331 D–2332 (Adenauer''s letter to the Bundestag''s president, read at the sitting: the government "umgebildet," the list of its ministers; von Hassel to take up his office about mid-January 1963). [[w.borowsky-das-ende-der-ara]] ([online](https://www.bpb.de/izpb/10093/das-ende-der-aera-adenauer?p=all), Apr. 5, 2002) (the day; Strauss out); [[w.akten-zur-auswartigen-politik]], no. 465, 1997 n.4. [[w.kabinettsprotokolle-1962]], 57th session, n.21 (the new ministers; the day of their oath); [[w.kabinettsprotokolle-1962]], 57th session, n.21; [[w.akten-zur-auswartigen-politik]], no. 502, 2129 n.7. Check: the editors of [[w.kabinettsprotokolle-1962]] write that the re-forming was done on Dec. 14 (56th session, Dec. 5, 1962, n.22), the new members sworn that day (57th session, n.21); the editors of the CDU Bundesvorstand''s protocols, 1961–65, write that it was complete on Dec. 13 ([introduction](https://www.kas.de/documents/252038/253252/Bundesvorstandsprotokolle_1961-1965_Einleitung.pdf/84528b67-59c4-86ee-d523-dd8e161d04a9), XXIII). Check: DDF 1962 dates the new government''s formation at Bonn Dec. 11 ([[w.ddf-1962]], II, no. 201, 561 n.2 and 565 n.1). To check: [[w.bulletin-des-presse-und-informationsamtes]], no. 231 (Dec. 14, 1962), 1961–62, and no. 232 (Dec. 15, 1962), 1969–70 (cited by [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.21). Names: Adenauer, Strauss, von Hassel, Barzel, Heck, Stammberger, Lemmer, von Merkatz, Balke, Wuermeling. Check: the day of the appointments; the letter, read at the sitting of Dec. 14, gives the cabinet as already re-formed.'
     src:
       c: 46711efd
       rows:
         - 'https://dserver.bundestag.de/btp/04/04053.pdf: 1'
         - 'https://www.bpb.de/izpb/10093/das-ende-der-aera-adenauer?p=all: 1'
         - 'w.kabinettsprotokolle-1962 57th session, n.21: 2'
+        - 'w.akten-zur-auswartigen-politik no. 465, 1997 n.4: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 502, 2129 n.7: 1, 2'
     tags: [polity:de, name:adenauer-konrad, name:strauss-franz-josef, name:von-hassel-kai-uwe, name:barzel-rainer, name:heck-bruno, name:stammberger-wolfgang, name:lemmer-ernst, name:merkatz-hans-joachim-von, name:siegfried-balke, name:franz-josef-wuermeling]
   - id: cal.1962-12-14.europe-and-the-alliance-federal-republic
     when: Dec. 14
@@ -6159,9 +7001,14 @@ entries:
     place: bonn
     thread: west-germany
     also: [trade-world, europe-and-the-alliance]
-    c: Carstens tells Schröder that the Cabinet, by circulation, has now rejected the pipe deal for 202,000 tons approved on Dec. 5, after the economic cabinet took it up again.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 474, 2038 n.13 (instruction 856). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The Cabinet took it up again on Jan. 9, 1963. Names: Carstens, Schröder. Check: the day of the decision, not later than Dec. 14. Check: the place.'
-    tags: [polity:de, polity:ussr, name:carstens-karl, name:schroder-gerhard, ok:polity-tag]
+    c: Carstens tells Schröder that the Cabinet, by circulation, has now rejected the pipe deal for 202,000 tons approved on Dec. 5, after the economic cabinet took it up again.{1} Groepper hears from the American embassy that the Cabinet has banned pipe over 19 inches to the Soviet Union under section 7 of the Foreign Trade Act, following the NATO Council's resolution of Nov. 21.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 474, 2038 n.13 (instruction 856). [[w.akten-zur-auswartigen-politik]], no. 493, 2090. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The Cabinet took it up again on Jan. 9, 1963. Names: Carstens, Schröder. Check: the day of the decision, not later than Dec. 14. Check: the place.'
+    src:
+      c: 0010901d
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 474, 2038 n.13: 1'
+        - 'w.akten-zur-auswartigen-politik no. 493, 2090: 1, 2'
+    tags: [polity:de, polity:ussr, name:carstens-karl, name:schroder-gerhard, ok:polity-tag, a:polity:ussr]
   - id: cal.1962-12-14.africa-algeria-morocco
     when: Dec. 14
     date: '1962-12-14'
@@ -6239,9 +7086,14 @@ entries:
     place: paris
     thread: defense-sea
     also: [europe-and-the-alliance, defense-missiles]
-    c: 'Paris, the NATO ministers, morning. The Military Committee''s chairman, General de Cumont: units unfilled, matériel partly old, logistics short, gaps in air defense, submarines and anti-submarine war, forward defense much impaired. The commanders, Norstad, Dennison and Bingley, say their demands are unmet and they cannot do their tasks. The Standing Group''s chairman, Strother, on the growing threat of Soviet missile submarines; Norstad asks five more divisions, full strength for those he has, and medium-range missiles. Then the ministers: McNamara and Rusk, the other defense ministers and Merkatz.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 496, 2098–99 and n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schröder and Merkatz, Delegationsbericht Nr. 5, VS-Bd. 8489 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 496, 2098 n.15). See [[cal.1962-12-13.europe-and-the-alliance]]. Names: Cumont, Norstad, Dennison, Bingley, Strother.'
-    tags: [name:charles-de-cumont, name:norstad-lauris, name:dennison-robert-l, name:alexander-bingley, name:strother-dean-c, a:place:paris, a:polity:ussr]
+    c: 'Paris, the NATO ministers, morning. The Military Committee''s chairman, General de Cumont: units unfilled, matériel partly old, logistics short, gaps in air defense, submarines and anti-submarine war, forward defense much impaired. The commanders, Norstad, Dennison and Bingley, say their demands are unmet and they cannot do their tasks. The Standing Group''s chairman, Strother, on the growing threat of Soviet missile submarines; Norstad asks five more divisions, full strength for those he has, and medium-range missiles. Then the ministers: McNamara and Rusk, the other defense ministers and Merkatz.{1} Merkatz and Schröder represent Bonn, Merkatz standing in for the Defense Minister designate von Hassel, not yet sworn.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 496, 2098–99 and n.15. [[w.akten-zur-auswartigen-politik]], no. 489, 2075 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schröder and Merkatz, Delegationsbericht Nr. 5, VS-Bd. 8489 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 496, 2098 n.15). See [[cal.1962-12-13.europe-and-the-alliance]]. Names: Cumont, Norstad, Dennison, Bingley, Strother, Schröder, von Hassel.'
+    src:
+      c: 99d217f8
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 496, 2098–99 and n.15: 1'
+        - 'w.akten-zur-auswartigen-politik no. 489, 2075 n.2: 2'
+    tags: [name:charles-de-cumont, name:norstad-lauris, name:dennison-robert-l, name:alexander-bingley, name:strother-dean-c, a:place:paris, a:polity:ussr, name:schroder-gerhard, name:von-hassel-kai-uwe, a:place:bonn]
     time_band: morning
     time_zone: Europe/Paris
     time_range:
@@ -6269,9 +7121,49 @@ entries:
     thread: defense-missiles
     also: [europe-and-the-alliance, west-germany]
     part_of: cal.1962-12-14.defense
-    c: 'Paris, the NATO ministers. Thorneycroft, Visser, Harkness and Segers, defense ministers of Britain, the Netherlands, Canada and Belgium, doubt, for home politics, that budgets can rise much. Merkatz backs McNamara: the Council to settle differences soon, above all whether forward defense with conventional means is possible, and the medium-range missile question. Rusk renews the offer to help form a multinational NATO missile force, not discussed, experts having it in the Council.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 496, 2100. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Thorneycroft, Visser, Harkness, Segers, Merkatz, McNamara, Rusk.'
-    tags: [name:thorneycroft-peter, name:sim-visser, name:douglas-scott-harkness, name:paul-willem-segers, name:merkatz-hans-joachim-von, name:mcnamara-robert-s, name:rusk-dean, a:place:paris, a:polity:uk, a:polity:nl, a:polity:ca, a:polity:be]
+    c: 'Paris, the NATO ministers. Thorneycroft, Visser, Harkness and Segers, defense ministers of Britain, the Netherlands, Canada and Belgium, doubt, for home politics, that budgets can rise much. Merkatz backs McNamara: the Council to settle differences soon, above all whether forward defense with conventional means is possible, and the medium-range missile question. Rusk renews the offer to help form a multinational NATO missile force, not discussed, experts having it in the Council.{1}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 496, 2100. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Thorneycroft, Visser, Harkness, Segers, Merkatz, McNamara, Rusk, Norstad, Cumont.'
+    src:
+      c: e09e168b
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 496, 2100: 1'
+    tags: [name:thorneycroft-peter, name:sim-visser, name:douglas-scott-harkness, name:paul-willem-segers, name:merkatz-hans-joachim-von, name:mcnamara-robert-s, name:rusk-dean, a:place:paris, a:polity:uk, a:polity:nl, a:polity:ca, a:polity:be, name:norstad-lauris, name:charles-de-cumont]
+  - id: cal.1962-12-14.defense-5
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, britain, belgium]
+    follows:
+      - cal.1962-12-14.defense-4
+    part_of: cal.1962-12-14.defense
+    c: Thorneycroft calls a defense effort of 15 percent of national product from every ally impossible, Britain meaning to spend 7 1/4 percent and hoping it will rise no further, and asks that planning count only forces actually available, not wished-for ones, the Standing Group's study to show whether MC 26/4 remains the basis. Belgium's minister backs Thorneycroft.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2077, 2078. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Thorneycroft.'
+    tags: [name:thorneycroft-peter, a:polity:uk, a:polity:be]
+  - id: cal.1962-12-14.defense-6
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, netherlands, canada]
+    follows:
+      - cal.1962-12-14.defense-5
+    part_of: cal.1962-12-14.defense
+    c: 'The Netherlands'' speaker welcomes Thorneycroft''s proposals: a general rise in defense effort needs careful study, Holland wishing to keep its economic strength; countries with a higher national product could give a higher share, though that measure is no good guide. Canada''s speaker adds that last summer''s financial crisis, costing Canada half its reserves, forced cuts in defense, and asks that the medium-range missile question be taken up in the Council soon.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2077, 2078. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Thorneycroft.'
+    tags: [name:thorneycroft-peter, a:polity:nl, a:polity:ca]
+  - id: cal.1962-12-14.defense-8
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, west-germany]
+    follows:
+      - cal.1962-12-14.defense-6
+    part_of: cal.1962-12-14.defense
+    c: Merkatz thanks General Norstad for services above all to Berlin, and stresses de Cumont's and Norstad's finding that planning for after 1964 cannot go on while the missile question is open, so an alternative is needed to strike critical targets.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2077–78. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Merkatz, Norstad, Cumont.'
+    tags: [name:merkatz-hans-joachim-von, name:norstad-lauris, name:charles-de-cumont, a:place:berlin]
   - id: cal.1962-12-14.greece
     when: Dec. 14
     date: '1962-12-14'
@@ -6403,6 +7295,72 @@ entries:
     c: 'Rohal-Ilkiv to Garnier: he no longer sees why two symbolic MiGs should not be delivered to India, above all if the cease-fire holds; clumsy American press attacks on non-alignment should help Nehru, who prizes Soviet friendship and counts on it for a frontier settlement respecting both views; India has gained more from non-alignment than Pakistan from CENTO and SEATO. Rawalpindi cannot get its way on Kashmir for now; Nehru will little like British and American moves and would be glad always to have the Soviet veto at the Security Council.'
     n: '[[w.ddf-1962]], II, no. 199, 534–35. Made public: [[w.ddf-1962]] (1999). Names: Garnier, Rohal-Ilkiv, Nehru.'
     tags: [name:jean-paul-garnier, name:rohal-ilkiv-ivan, name:nehru-jawaharlal, a:polity:in, a:polity:pk, a:place:rawalpindi, a:polity:ussr, a:polity:uk]
+  - id: cal.1962-12-14.poland
+    when: Dec. 14
+    date: '1962-12-14'
+    place: bonn
+    thread: poland
+    c: Krafft von Dellmensingen, who heads the Foreign Office's Polish and Czech section, reads Allardt's memorandum and marks it with question marks and exclamation marks, asking what "cause" means.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 442, 1887–90 and nn.1, 5–6, 11, 13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt, Krafft von Dellmensingen. Check: the day of the marks; the place.'
+    tags: [name:leopold-krafft-von-dellmensingen, name:helmut-allardt, polity:de, a:polity:pl]
+  - id: cal.1962-12-14.european-community
+    when: Dec. 14
+    date: '1962-12-14'
+    place: brussels
+    thread: european-community
+    also: [britain]
+    c: In the Permanent Representatives Deniau of the EEC Commission says a seven-member Community would not change the majority rules much, and with ten there is agreement that Britain weigh as much as a large member, four large states carry a proposal of the Commission and one large state can be outvoted. The Commission should not exceed 14.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 452, 1949 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). By Harkort''s telegram 1565 of Dec. 18. Names: Deniau.'
+    tags: [name:jean-deniau, polity:eec, a:polity:uk]
+  - id: cal.1962-12-14.comecon
+    when: Dec. 14–20
+    date: '1962-12-14'
+    place: bucharest
+    thread: comecon
+    c: The 17th session of the Council of Comecon meets in Bucharest.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 480, 2055 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [a:place:bucharest]
+  - id: cal.1962-12-14.tanzania
+    when: Dec. 14
+    date: '1962-12-14'
+    place: bonn
+    thread: tanzania
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.tanzania
+    c: Lahr writes State Secretary Hopf that Tanganyika is now a focus of stepped-up Communist activity in East Africa where the Eastern bloc tries by all means to get a footing, that patrol boats would help watch the coasts against unwanted elements, that a Western presence would strengthen Nyerere's circle against hidden currents, and that the aid would serve relations and economic ties with a traditionally friendly state. Lahr thanks Defense for its quick consent, details to be agreed early in the new year, when the further wishes can be discussed.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 486, 2068–69. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Hopf, Nyerere.'
+    tags: [name:lahr-rolf, name:hopf-volkmar, name:nyerere-julius-k]
+  - id: cal.1962-12-14.defense-3
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, italy]
+    part_of: cal.1962-12-14.defense
+    c: Andreotti says Italy supports in principle a multilateral NATO nuclear force and agrees with the Secretary-General's proposals on the annual review.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2077. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Andreotti, Stikker.'
+    tags: [name:andreotti-giulio, name:stikker-dirk-u, a:polity:it]
+  - id: cal.1962-12-14.defense-7
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, turkey]
+    part_of: cal.1962-12-14.defense
+    c: The Turkish spokesman stresses Turkey's urgent need of modern weapons and spare parts.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2078. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [a:polity:tr]
+  - id: cal.1962-12-14.defense-9
+    when: Dec. 14
+    date: '1962-12-14'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-12-14.defense
+    c: The ministers adopt without discussion the Secretary-General's resolution on defense.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2078 and n.9 (CM (62) 124 revised). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker.'
+    tags: [name:stikker-dirk-u]
   - id: cal.1962-12-15.mississippi
     when: Dec. 15
     date: '1962-12-15'
@@ -6751,6 +7709,25 @@ entries:
     c: 'Macmillan: agriculture raises no great difficulty, Britain having accepted the common external tariff, only dates remaining; unless entry is settled in two or three months, the chance is gone and only he and his party can bring it off. De Gaulle: the Market''s experts, Hallstein first, think British entry, with Denmark, Norway, Ireland, soon Spain and Portugal, would change its institutions. Macmillan: one must take the Europeans to make Europe. De Gaulle offers to take precise questions at the next sitting.'
     n: '[[w.ddf-1962]], II, no. 200, 544. De Gaulle: trade between Britain and Europe has not fallen since the Market began; the Market is no citadel and does not tend to autarky. Made public: [[w.ddf-1962]] (1999). Names: Macmillan, de Gaulle, Hallstein.'
     tags: [name:macmillan-harold, name:de-gaulle-charles, name:hallstein-walter, a:polity:uk, a:polity:dk, a:polity:no, a:polity:ie, a:polity:es, a:polity:pt]
+  - id: cal.1962-12-15.hungary
+    when: By Dec. 15
+    date: '1962-12-15'
+    place: bonn
+    thread: hungary
+    also: [west-germany, east-germany]
+    c: 'Buzás, Hungary''s trade representative in Frankfurt, back from Budapest, tells Krapf that the government wants to go on with the talks on trade missions and will receive Krapf in Budapest at any time. His impression is that the political formula Bonn proposed, and the one Hungary''s delegation leader Beck floated in Bonn, are not enough, and that Budapest wants its second draft''s: the missions seen by both as the start of step-by-step improvement up to full normalization.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 487, 2070. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Buzás, Krapf, Beck. Check: the day of the visit.'
+    tags: [name:jozsef-buzas, name:krapf-franz, name:istvan-beck, a:polity:hu, a:place:frankfurt, a:place:budapest, a:place:bonn]
+  - id: cal.1962-12-15.hungary-2
+    when: Dec. 15
+    date: '1962-12-15'
+    place: bonn
+    thread: hungary
+    also: [west-germany, east-germany]
+    part_of: cal.1962-12-15.hungary
+    c: Krapf holds that formula unacceptable, as third countries would think Bonn can see normal relations with a state that has them with East Germany, but would accept a mere hope that the relationship and the general situation will allow gradual normalization. Hungary, like the Soviet-zone regime in the credit talks, raises its price once German interest shows. Krapf proposes holding firm, sending Beck a draft through Buzás with an offer to sign in Budapest, and asks the Minister to decide.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 487, 2070–71. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Krapf does not wholly share the legal department''s doubts, though East Germany would try to use the formula. Names: Krapf, Beck, Buzás, Schröder. Check: the place.'
+    tags: [name:krapf-franz, name:istvan-beck, name:jozsef-buzas, name:schroder-gerhard, a:place:bonn, a:polity:ddr, a:polity:hu, a:place:budapest]
   - id: cal.1962-12-15.soviet-union-culture-2
     when: Dec. 15
     date: '1962-12-15'
@@ -6835,7 +7812,7 @@ entries:
     thread: west-germany
     also: [europe-and-the-alliance, franco-german-relations]
     c: Paris, the foreign ministers of France and Germany meet and discuss the topics of the Franco-German protocol on foreign, defense and education policy and youth exchange. They prepare a further meeting of de Gaulle and Adenauer in January, at which the ministers who would carry out the protocol can join.{1} Sunday evening, Schroeder and Couve de Murville alone take up trade with Poland and Hungary, East Germany and the associated African states, British territories and the association, Yugoslavia and the Community, the financial regulation, the Euphrates dam, a German vice-president of the High Authority, the French memorandum and a January meeting of de Gaulle and Adenauer.{2} They examine the French and German memoranda and charge Jansen and Lucet, their political directors, to lay a summary of the exchange jointly before the January conference;{3} a joint instruction to both states' missions lies before them.{4}
-    n: '[[w.mayer-adenauer-and-kennedy]], 89; [[w.ddf-1962]], II, no. 201, 554–61; [[w.aapd-1963]], no. 6, 20, 21 n.8, no. 25, 82–83; [[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP A, n.1 (the spokesman''s account of Schröder''s report, Dec. 19). To check: the text, B 145 I F/130 (cited there). See [[cal.1962-12-19.west-germany-8]]. Check: who attended, Mayer naming the ministers by office only; the hour. Check: the French minutes ([[w.ddf-1962]], II, no. 201, 554–71) give a tête-à-tête on Sunday evening, Dec. 16, and the sitting on the two memoranda on Dec. 17 at 10 a.m. Check: whether the first sentences tell the sitting of Dec. 17 ([[cal.1962-12-17.west-germany-4]]). Names: Schroeder, Couve de Murville, Jansen, Lucet, Adenauer, de Gaulle.'
+    n: '[[w.mayer-adenauer-and-kennedy]], 89; [[w.ddf-1962]], II, no. 201, 554–61; [[w.aapd-1963]], no. 6, 20, 21 n.8, no. 25, 82–83; [[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP A, n.1 (the spokesman''s account of Schröder''s report, Dec. 19). [[w.akten-zur-auswartigen-politik]], no. 490, 2079–83 (the two talk after dinner at the Quai d''Orsay). [[w.akten-zur-auswartigen-politik]], no. 490, 2079. To check: the text, B 145 I F/130 (cited there). See [[cal.1962-12-19.west-germany-8]]. Check: who attended, Mayer naming the ministers by office only; the hour. Check: the French minutes ([[w.ddf-1962]], II, no. 201, 554–71) give a tête-à-tête on Sunday evening, Dec. 16, and the sitting on the two memoranda on Dec. 17 at 10 a.m. Check: whether the first sentences tell the sitting of Dec. 17 ([[cal.1962-12-17.west-germany-4]]). Names: Schroeder, Couve de Murville, Jansen, Lucet, Adenauer, de Gaulle.'
     src:
       c: 4a1addde
       rows:
@@ -6845,6 +7822,7 @@ entries:
         - 'w.aapd-1963 no. 6, 21 n.8: 3'
         - 'w.aapd-1963 no. 25, 82–83: 4'
         - 'w.aapd-1963 no. 6, 20: 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 490, 2079–83: 1, 2, 3, 4'
     tags: [polity:de, polity:fr, name:schroder-gerhard, name:couve-de-murville-maurice, name:josef-jansen, name:lucet-charles-e, name:adenauer-konrad, name:de-gaulle-charles, a:place:paris, a:polity:fr, a:polity:de, a:polity:pl, a:polity:hu, a:polity:ddr, a:polity:yu, a:polity:uk]
     aliases: [cal.1962-12-16.europe-and-the-alliance-2]
     time_range:
@@ -7096,7 +8074,7 @@ entries:
     also: [poland, hungary, european-community]
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: 'Schroeder asks French help with Poland: Bonn wants human, cultural and economic relations short of recognizing frontiers, a longer trade agreement, and a farm quota to loosen Warsaw from the bloc; it seeks a trade mission or consulate in Hungary. Couve grants that the common farm policy conflicts with dealing with communist states, will see what he can do at Brussels on quotas next week, and favors German relations with Poland and Hungary so they are not left alone with Russia.'
-    n: '[[w.ddf-1962]], II, no. 201, 554–55. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
+    n: '[[w.ddf-1962]], II, no. 201, 554–55. [[w.akten-zur-auswartigen-politik]], no. 490, 2079–80. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, a:polity:pl, a:place:bonn, a:place:warsaw, a:polity:hu, a:place:brussels, a:polity:ussr]
   - id: cal.1962-12-16.west-germany-3
     when: Dec. 16
@@ -7108,7 +8086,7 @@ entries:
       - cal.1962-12-16.west-germany-2
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: 'Schroeder proposes an unwritten French-German understanding outside the convention: if an associated African state recognizes East Germany, both cut it off from the convention''s aid. Couve has thought the same: a gentlemen''s agreement that credits stop for Mali, Senegal or another that does so, their two votes blocking credits at Brussels.'
-    n: '[[w.ddf-1962]], II, no. 201, 555–56. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
+    n: '[[w.ddf-1962]], II, no. 201, 555–56. [[w.akten-zur-auswartigen-politik]], no. 490, 2080. [[w.akten-zur-auswartigen-politik]], no. 499, 2113 n.14. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, a:polity:ddr, a:polity:ml, a:polity:sn, a:place:brussels]
   - id: cal.1962-12-16.european-community-9
     when: Dec. 16
@@ -7120,7 +8098,7 @@ entries:
       - cal.1962-12-16.west-germany-3
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: 'Schroeder would have the Six agree now that British territories wishing association later join on reasonable terms. Couve: no difficulty; France has offered it on the terms of the other associates, most refused for political reasons, and Nigeria, Sierra Leone or Tanganyika can ask at any time, the African associates consulted only, not their consent, with Ghana and Rhodesia the two cases of difficulty; he would tell the African states next week.'
-    n: '[[w.ddf-1962]], II, no. 201, 556–57. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
+    n: '[[w.ddf-1962]], II, no. 201, 556–57. [[w.akten-zur-auswartigen-politik]], no. 490, 2080. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, a:polity:fr, a:polity:ng, a:polity:sl, a:polity:gh, a:polity:rh]
   - id: cal.1962-12-16.european-community-10
     when: Dec. 16
@@ -7131,8 +8109,14 @@ entries:
     follows:
       - cal.1962-12-16.european-community-9
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
-    c: 'Schroeder is in no hurry to set a date for the Community''s talks with Yugoslavia, with which Bonn has broken relations for its policy toward Pankow, and would take up Portugal and Spain first; Couve: if Bonn does not want it now, they will see later. On the financial regulation Schroeder fears an excessive German share and asks bilateral contacts and a joint proposal beside the Commission''s; Couve agrees, holds that levy and sharing of charges can be combined and wants it settled before Britain enters.'
-    n: '[[w.ddf-1962]], II, no. 201, 558–59. Couve: a formula was drawn up with Lahr last January (Jan. 14, 1962) and Lahr and Wormser have talked; the German figures given at Brussels last week gave absurd results. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Lahr, Wormser.'
+    c: 'Schroeder is in no hurry to set a date for the Community''s talks with Yugoslavia, with which Bonn has broken relations for its policy toward Pankow, and would take up Portugal and Spain first; Couve: if Bonn does not want it now, they will see later. On the financial regulation Schroeder fears an excessive German share and asks bilateral contacts and a joint proposal beside the Commission''s; Couve agrees, holds that levy and sharing of charges can be combined and wants it settled before Britain enters.{1} Couve sees no urgency over Yugoslavia and holds that the two must agree beforehand on all important questions.{2}'
+    n: '[[w.ddf-1962]], II, no. 201, 558–59. Couve: a formula was drawn up with Lahr last January (Jan. 14, 1962) and Lahr and Wormser have talked; the German figures given at Brussels last week gave absurd results. [[w.akten-zur-auswartigen-politik]], no. 490, 2080–82. [[w.akten-zur-auswartigen-politik]], no. 490, 2081, 2082. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Lahr, Wormser.'
+    src:
+      c: 8bb776da
+      rows:
+        - 'w.ddf-1962 II, no. 201, 558–59: 1'
+        - 'w.akten-zur-auswartigen-politik no. 490, 2080–82: 1'
+        - 'w.akten-zur-auswartigen-politik no. 490, 2081, 2082: 2'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:lahr-rolf, name:wormser-olivier-b, a:polity:yu, a:place:bonn, a:place:pankow, a:polity:pt, a:polity:es, a:polity:uk]
   - id: cal.1962-12-16.west-germany-4
     when: Dec. 16
@@ -7144,7 +8128,7 @@ entries:
       - cal.1962-12-16.european-community-10
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: 'Schroeder asks whether France will join the Euphrates dam, discussed when the UAR held Syria, for which Bonn thought of capital aid and France perhaps only credit insurance, and would probably not build it alone. Couve: heard of it only weeks ago from Elias, the Syrian public works minister, has not studied it, and doing it together is not impossible; they will study it.'
-    n: '[[w.ddf-1962]], II, no. 201, 559–61. Schroeder recalls de Gaulle and Adenauer raising Middle East cooperation in 1958 or 1959; Bonn has said nothing to Damascus. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Elias.'
+    n: '[[w.ddf-1962]], II, no. 201, 559–61. Schroeder recalls de Gaulle and Adenauer raising Middle East cooperation in 1958 or 1959; Bonn has said nothing to Damascus. [[w.akten-zur-auswartigen-politik]], no. 490, 2082–83. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Elias.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:robert-elias, a:polity:fr, a:polity:sy, a:place:bonn]
   - id: cal.1962-12-16.european-community-11
     when: Dec. 16
@@ -7156,7 +8140,7 @@ entries:
       - cal.1962-12-16.west-germany-4
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: Hellwig wants to be a vice-president of the High Authority; Couve, told by Lahr and yesterday by Luns, says it has two Belgian and Dutch vice-presidents in fact, Linthorst Homan seeking Spierenburg's place, and suggests leaving one, Coppé, until the end of 1963, though Germany's claim is natural. Lahr had proposed three, one for France. Schroeder will consider it.
-    n: '[[w.ddf-1962]], II, no. 201, 560–61. Schroeder: seniority and competence weigh against the weight of the states represented. Couve calls the present Italian president and Belgian and Dutch vice-presidents, none of them great coal or steel producers, "a little ridiculous". Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, Hellwig, Lahr, Luns, Linthorst Homan, Spierenburg, Coppé. Check: the minutes have Couve, having suggested leaving one vice-president until the end of 1963, then say he continues to think that would not be the best solution (560).'
+    n: '[[w.ddf-1962]], II, no. 201, 560–61. Schroeder: seniority and competence weigh against the weight of the states represented. Couve calls the present Italian president and Belgian and Dutch vice-presidents, none of them great coal or steel producers, "a little ridiculous". [[w.akten-zur-auswartigen-politik]], no. 490, 2083. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, Hellwig, Lahr, Luns, Linthorst Homan, Spierenburg, Coppé. Check: the minutes have Couve, having suggested leaving one vice-president until the end of 1963, then say he continues to think that would not be the best solution (560).'
     tags: [name:couve-de-murville-maurice, name:schroder-gerhard, name:fritz-hellwig, name:lahr-rolf, name:luns-joseph-m-a-h, name:johannes-linthorst-homan, name:spierenburg-dirk-p, name:coppe-albert, a:polity:fr, a:polity:be]
   - id: cal.1962-12-16.west-germany-5
     when: Dec. 16
@@ -7168,7 +8152,7 @@ entries:
       - cal.1962-12-16.european-community-11
     part_of: cal.1962-12-16.europe-and-the-alliance-federal-republic
     c: 'Schroeder says they might look next day at what of the French memorandum can start in practice, and for the Chancellor asks whether de Gaulle wants to meet in January. Couve: de Gaulle does, with ministers of defense, economy and education beside; he proposes Jan. 21 and 22, since France is at Brussels with the British Jan. 14–18. Schroeder expects Adenauer to agree; Germany has no federal education minister, and von Hassel will take up Defense by mid-January.'
-    n: '[[w.ddf-1962]], II, no. 201, 561. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Adenauer, de Gaulle, von Hassel.'
+    n: '[[w.ddf-1962]], II, no. 201, 561. [[w.akten-zur-auswartigen-politik]], no. 490, 2083. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville, Adenauer, de Gaulle, von Hassel.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:adenauer-konrad, name:de-gaulle-charles, name:von-hassel-kai-uwe, a:polity:fr, a:place:brussels, a:polity:de, a:polity:uk]
   - id: cal.1962-12-16.cuba-2
     when: Dec. 16
@@ -8089,7 +9073,7 @@ entries:
     thread: west-germany
     also: [france, europe-and-the-alliance, european-community]
     c: 'Quai d''Orsay, 10 a.m.: the French and German foreign ministers with officials take the memoranda of Sept. 18 and Nov. 8 as the basis for cooperation, on procedure and meetings, information and education, consultation and aid, Brussels, a joint tank, the January meeting and political union. Couve: it serves the whole West; Schroeder: close cooperation is a condition of solving world problems.'
-    n: '[[w.ddf-1962]], II, no. 201, 562, 570–71. Present for France: Couve de Murville, de Margerie, Seydoux, Lucet, Basdevant, de Beaumarchais, de La Grandville, Lebel, Bernard Durand, Toffin; for Germany: Schroeder, Carstens, Ophüls, Knoke, Jansen, Lang, Simon, Hille. Its parts follow. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, de Margerie, Seydoux, Lucet, Basdevant, de Beaumarchais, de La Grandville, Lebel, Bernard Durand, Toffin, Schroeder, Carstens, Ophüls, Knoke, Jansen, Lang, Simon, Hille.'
+    n: '[[w.ddf-1962]], II, no. 201, 562, 570–71. Present for France: Couve de Murville, de Margerie, Seydoux, Lucet, Basdevant, de Beaumarchais, de La Grandville, Lebel, Bernard Durand, Toffin; for Germany: Schroeder, Carstens, Ophüls, Knoke, Jansen, Lang, Simon, Hille. Its parts follow. [[w.akten-zur-auswartigen-politik]], no. 494, 2091–92. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, de Margerie, Seydoux, Lucet, Basdevant, de Beaumarchais, de La Grandville, Lebel, Bernard Durand, Toffin, Schroeder, Carstens, Ophüls, Knoke, Jansen, Lang, Simon, Hille.'
     tags: [name:couve-de-murville-maurice, name:jacquin-de-margerie-roland, name:seydoux-de-clausonne-francois-fornier, name:lucet-charles-e, name:basdevant-jean-d, name:beaumarchais-jacques-de, name:jean-de-la-chevardiere-de-la-grandville, name:claude-lebel, name:bernard-durand, name:jean-louis-toffin, name:schroder-gerhard, name:carstens-karl, name:carl-friedrich-ophuls, name:karl-hermann-knoke, name:josef-jansen, name:robert-lang, name:klaus-simon, name:hans-joachim-hille, a:place:brussels]
     time_zone: Europe/Paris
   - id: cal.1962-12-17.west-germany-5
@@ -8100,7 +9084,7 @@ entries:
     also: [france, defense]
     part_of: cal.1962-12-17.west-germany-4
     c: 'Schroeder accepts an interministerial commission, meeting every two or three weeks, but wants technical ministries'' contacts to pass through the Foreign Office; Couve: France has the same problem, and both commissions should organize the contacts. Regular summit and foreign ministers'' meetings pose no difficulty, defense ministers'' quarterly; chiefs of staff every two months would be hard unless a responsible representative may stand in; youth ministers can meet, education being the Länder''s.'
-    n: '[[w.ddf-1962]], II, no. 201, 563–64. Couve suggests the French stand-in be the general officer for foreign armies. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
+    n: '[[w.ddf-1962]], II, no. 201, 563–64. Couve suggests the French stand-in be the general officer for foreign armies. [[w.akten-zur-auswartigen-politik]], no. 494, 2091–92. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, a:polity:fr]
   - id: cal.1962-12-17.west-germany-6
     when: Dec. 17
@@ -8124,7 +9108,7 @@ entries:
       - cal.1962-12-17.west-germany-6
     part_of: cal.1962-12-17.west-germany-4
     c: 'Couve: consult on all problems, seeking a common position, between ministers and embassies. Schroeder suggests each defend the other''s interests where it has no mission; Couve agrees between themselves but would not say so publicly, and stresses coordinating where both have relations. Schroeder: aid to developing countries, the Euphrates among it, is handled case by case; each might take a group of countries. Couve: fix a common field of action, with Wormser and Lahr and others to follow it.'
-    n: '[[w.ddf-1962]], II, no. 201, 566–68. Germany: Lahr for economic and technical aid, Sachs in his stead. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, Wormser, Lahr, Sachs.'
+    n: '[[w.ddf-1962]], II, no. 201, 566–68. Germany: Lahr for economic and technical aid, Sachs in his stead. [[w.akten-zur-auswartigen-politik]], no. 494, 2091–92. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, Wormser, Lahr, Sachs.'
     tags: [name:couve-de-murville-maurice, name:schroder-gerhard, name:wormser-olivier-b, name:lahr-rolf, name:hans-georg-sachs]
   - id: cal.1962-12-17.european-community
     when: Dec. 17
@@ -8160,7 +9144,7 @@ entries:
       - cal.1962-12-17.west-germany-8
     part_of: cal.1962-12-17.west-germany-4
     c: 'Couve: the January meeting (Jan. 21–22 proposed, not fixed) should settle the organization of cooperation and the program''s main lines, with some concrete decisions, a joint record and a communiqué. To the press today: the talks went further, meetings are planned; Schroeder would not yet mention ministers attending, and Couve would issue no communiqué now. Lucet and Jansen are to work up the joint draft at Bonn days before the meeting.'
-    n: '[[w.ddf-1962]], II, no. 201, 569–71. French ministers foreseen: foreign affairs, defense, education, perhaps finance and economic affairs. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, de Gaulle, Adenauer, Lucet, Jansen.'
+    n: '[[w.ddf-1962]], II, no. 201, 569–71. French ministers foreseen: foreign affairs, defense, education, perhaps finance and economic affairs. [[w.akten-zur-auswartigen-politik]], no. 494, 2091–92. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Schroeder, de Gaulle, Adenauer, Lucet, Jansen.'
     tags: [name:couve-de-murville-maurice, name:schroder-gerhard, name:de-gaulle-charles, name:adenauer-konrad, name:lucet-charles-e, name:josef-jansen, a:place:bonn]
   - id: cal.1962-12-17.european-community-2
     when: Dec. 17
@@ -8172,7 +9156,7 @@ entries:
       - cal.1962-12-17.west-germany-9
     part_of: cal.1962-12-17.west-germany-4
     c: 'Schroeder would keep presenting political union as a goal while settling for forecasts, British entry being already a hard step. Couve: the talks were suspended for Britain''s application, with a tacit accord to resume only when that is settled; inform the Six of the bilateral program without letting it replace union, open to partners; he has no objection to resuming meetings of the six foreign ministers as in October at Brussels.'
-    n: '[[w.ddf-1962]], II, no. 201, 570. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
+    n: '[[w.ddf-1962]], II, no. 201, 570. [[w.akten-zur-auswartigen-politik]], no. 494, 2092. Made public: [[w.ddf-1962]] (1999). Names: Schroeder, Couve de Murville.'
     tags: [name:schroder-gerhard, name:couve-de-murville-maurice, a:polity:uk, a:place:brussels]
   - id: cal.1962-12-17.european-community-3
     when: Dec. 17
@@ -8180,13 +9164,14 @@ entries:
     place: brussels
     thread: european-community
     also: [africa]
-    c: The Six's Council of Ministers settles the last points of the new association convention with the overseas states.{1} Boegner reports that the Six's last differences are settled on Monday and Tuesday without great difficulty.{2}
-    n: '[[w.ddf-1962]], II, no. 201, 556 n.1. Initialled Dec. 20. [[w.ddf-1962]], II, no. 204, 576..'
+    c: The Six's Council of Ministers settles the last points of the new association convention with the overseas states.{1} Boegner reports that the Six's last differences are settled on Monday and Tuesday without great difficulty.{2} It adopts a statement for its minutes on associated states that endanger the friendly relations the association rests on.{3}
+    n: '[[w.ddf-1962]], II, no. 201, 556 n.1. Initialled Dec. 20. [[w.ddf-1962]], II, no. 204, 576. [[w.akten-zur-auswartigen-politik]], no. 499, 2113–14.'
     src:
-      c: 8c267997
+      c: a64b69fb
       rows:
         - 'w.ddf-1962 II, no. 201, 556 n.1: 1'
-        - 'w.ddf-1962 II, no. 204, 576.: 2'
+        - 'w.ddf-1962 II, no. 204, 576: 2'
+        - 'w.akten-zur-auswartigen-politik no. 499, 2113–14: 3'
   - id: cal.1962-12-17.soviet-union-leadership-3
     when: Dec. 17
     date: '1962-12-17'
@@ -8195,6 +9180,28 @@ entries:
     c: Serdyuk of the Party Commission advised Khrushchev that it was not expedient to restore Shepilov to the party; Shepilov had asked it in a statement of Dec. 12, ahead of the commission's sitting on Dec. 14.
     n: '[[w.prezidium-tsk-kpss-1954]], III, 1019 n.2 (the statement and the note are still closed). Made public: 2008. See [[cal.1963-01-09.soviet-union-leadership]]. Names: Serdyuk, Khrushchev, Shepilov. Check: the place.'
     tags: [name:z-t-serdyuk, name:shepilov-dmitrii-trofimovich, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1962-12-17.east-germany
+    when: Dec. 17
+    date: '1962-12-17'
+    place: brussels
+    thread: east-germany
+    also: [european-community, africa, west-germany]
+    part_of: cal.1962-12-17.european-community-3
+    c: 'The EEC Council in restricted session adopts without discussion a statement for its minutes: if an associated state takes measures against the Community or a member that could seriously endanger the friendly relations the association rests on, the Council will examine relations with that state and any measures under the agreement.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2113–14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The German delegation accepted it on Couve de Murville''s promise that France would vote with the Federal Republic; together they can stop development fund money to a state that recognizes East Germany. The others had refused an internal protocol fixing such measures now, fearing it could not be hidden from the young states and might set off rash reactions endangering the agreement (2113). To check: VS-Bd. 2235 (I A 1/I A 2) (cited there). See [[cal.1962-12-03.east-germany]]. Names: Couve de Murville.'
+    tags: [name:couve-de-murville-maurice, a:polity:ddr]
+  - id: cal.1962-12-17.east-germany-2
+    when: Dec. 17
+    date: '1962-12-17'
+    place: brussels
+    thread: east-germany
+    also: [european-community, africa, west-germany]
+    follows:
+      - cal.1962-12-17.east-germany
+    part_of: cal.1962-12-17.european-community-3
+    c: Lahr affirms, on the statement, that the Federal Government trusts in the solidarity of the Community.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2114 n.15 (Harkort, Dec. 18). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 1561, B 20–200, Bd. 593 (cited there). Names: Lahr.'
+    tags: [name:lahr-rolf, a:polity:ddr]
   - id: cal.1962-12-17.john-kennedy
     when: Dec. 17, 1962
     date: '1962-12-17'
@@ -8702,6 +9709,62 @@ entries:
     c: 'Léopoldville. The central government publishes its second White Paper on the Katanga secession: the Kitona talks, the two series of talks at Léopoldville to the final break, and 101 annexes of declarations, letters and communiqués.'
     n: '[[w.ddf-1962]], I, no. 190, 653 n.1. To check: the White Paper.'
     tags: [ok:fields-place, a:place:leopoldville, a:place:katanga, a:place:kitona]
+  - id: cal.1962-12-18.european-community
+    when: Dec. 18
+    date: '1962-12-18'
+    place: brussels
+    thread: european-community
+    also: [britain, netherlands]
+    c: Harkort writes that Lahr's ideas of Nov. 17 cannot be carried and advises dropping them before the Netherlands, and Belgium too, are annoyed by an official proposal that cannot be met.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 452, 1949 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Telegram 1565. Names: Harkort, Lahr.'
+    tags: [name:gunther-harkort, name:lahr-rolf, polity:de, polity:eec, polity:nl, polity:be, a:polity:nl, a:polity:be]
+  - id: cal.1962-12-18.yugoslavia-3
+    when: Dec. 18
+    date: '1962-12-18'
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany]
+    c: Meyer-Lindenberg tells the German interests section at the French embassy in Belgrade that even a settlement below the likely maximum claim of DM 400 million would be a budget burden far harder to bear now than the lump sums once agreed with Western states, that the Finance Ministry has the gravest doubts against opening talks for fear of precedent and of still unforeseeable claims by other Eastern states, and that giving way would hardly decisively change Yugoslavia's political stance in the long run.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2032–33 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3076 (II 5) (cited there). Names: Meyer-Lindenberg.'
+    tags: [name:hermann-meyer-lindenberg, a:place:belgrade, a:polity:yu, a:polity:fr]
+  - id: cal.1962-12-18.defense
+    when: Dec. 18
+    date: '1962-12-18'
+    place: bonn
+    thread: defense
+    also: [west-germany, defense-missiles]
+    c: Carstens writes that Schröder wants a list of questions for an early talk with the Defense Ministry on the Federal Republic's defense in NATO, and suggests them. They ask whether America has enough strategic weapons, whether Europe needs its own force for political or military reasons, what to make of the American sea-based missile project (multinational control, mixed crews, common ownership, a land-based force, cost, Bonn's share if Britain and France stay out, its chances) and of the French and British plans, whether to take part and whether a fair share is conceivable.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 492, 2086–87. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Schröder. Check: the place.'
+    tags: [name:carstens-karl, name:schroder-gerhard, a:polity:de, a:place:bonn, a:polity:uk, a:polity:fr]
+  - id: cal.1962-12-18.defense-2
+    when: Dec. 18
+    date: '1962-12-18'
+    place: bonn
+    thread: defense
+    also: [west-germany, defense-missiles]
+    part_of: cal.1962-12-18.defense
+    c: Carstens's suggested questions also ask about Soviet tactical weapons, who gains more by using such weapons, escalation, conventional forces and their size, and a fitting German defense payment and troop number.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 492, 2086–87. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    tags: [name:carstens-karl, a:polity:ussr]
+  - id: cal.1962-12-18.trade
+    when: Dec. 18
+    date: '1962-12-18'
+    place: moscow
+    thread: trade
+    also: [soviet-union, west-germany]
+    c: Borisov, Soviet Deputy Foreign Trade Minister, asks Ambassador Groepper on a courtesy call whether Bonn means to go on trading and keep the trade agreement, German pipe suppliers having said Bonn will ban welded pipe on NATO's demand. The Soviet Union had not meant to buy many pipes and took them only on Scherpenberg's urging; worse economic relations would add to bad political ones, German workers would be laid off and others would deliver. Borisov cannot think the Germans will bow to a NATO dictate. Groepper says he is not informed on the pipes.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2088–89. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Scherpenberg denies it (see [[cal.1962-12-21.trade]]). Names: Borisov, Groepper, Scherpenberg.'
+    tags: [name:borisov-sergei-a, name:groepper-horst, name:scherpenberg-albert-h-van, a:place:bonn, a:polity:ussr]
+  - id: cal.1962-12-18.trade-2
+    when: Dec. 18
+    date: '1962-12-18'
+    place: moscow
+    thread: trade
+    also: [soviet-union, west-germany]
+    part_of: cal.1962-12-18.trade
+    c: Borisov then attacks the old generals, Foertsch by name, as backed by Adenauer and members of the Foreign Office, and names Scherpenberg as one who raised his hand especially high in Nazi times. Groepper answers that Adenauer's love of peace is beyond doubt, the generals have been vetted and are blameless, and Scherpenberg was a decided opponent of the regime, arrested in 1944. Borisov says there is little point in going on, this being the Foreign Ministry's business, and hopes trade will develop with Groepper's help.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2089. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Borisov, Foertsch, Adenauer, Scherpenberg, Groepper.'
+    tags: [name:borisov-sergei-a, name:foertsch-friedrich, name:adenauer-konrad, name:scherpenberg-albert-h-van, name:groepper-horst]
   - id: cal.1962-12-19.testing
     when: Dec. 19
     date: '1962-12-19'
@@ -8736,13 +9799,14 @@ entries:
     thread: middle-east-yemen
     also: [egypt]
     c: 'Washington recognizes the Yemen Arab Republic. The YAR''s statement of Dec. 18, written to an American text: it will honor the treaties of previous governments. The UAR''s of Dec. 19: a phased withdrawal of its troops as Saudi and Jordanian support of the royalists ends.{1} The U.A.R.''s statement "confirms and supports the full contents of the communique released by the Government of the YAR"; the communique hopes to "live in peace and harmony with our neighbors to the extent that they share our hope".{2}'
-    n: '[FRUS 1964–68, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v21/d54). [FRUS 1964–68, XXI, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v21/d411) (normal relations since the recognition). FRUS 1961–63, XVIII, docs. [96](https://history.state.gov/historicaldocuments/frus1961-63v18/d96), [114](https://history.state.gov/historicaldocuments/frus1961-63v18/d114), [116](https://history.state.gov/historicaldocuments/frus1961-63v18/d116) (editorial note: the statements and the recognition). Check: FRUS 1964–68, XXI, doc. 54 calls it the U.A.R. statement of Dec. 18; FRUS 1961–63, XVIII, doc. 116 dates the U.A.R. statement Dec. 19. See [[cal.1962-09-26.middle-east]].'
+    n: '[FRUS 1964–68, XXI, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v21/d54). [FRUS 1964–68, XXI, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v21/d411) (normal relations since the recognition). FRUS 1961–63, XVIII, docs. [96](https://history.state.gov/historicaldocuments/frus1961-63v18/d96), [114](https://history.state.gov/historicaldocuments/frus1961-63v18/d114), [116](https://history.state.gov/historicaldocuments/frus1961-63v18/d116) (editorial note: the statements and the recognition). [[w.akten-zur-auswartigen-politik]], no. 454, 1957 n.9. Check: FRUS 1964–68, XXI, doc. 54 calls it the U.A.R. statement of Dec. 18; FRUS 1961–63, XVIII, doc. 116 dates the U.A.R. statement Dec. 19. See [[cal.1962-09-26.middle-east]].'
     src:
       c: 89e76715
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d411: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v18/d96: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d54: 2'
+        - 'w.akten-zur-auswartigen-politik no. 454, 1957 n.9: 1, 2'
     tags: [a:place:washington, a:polity:ye, a:polity:sa, a:polity:jo]
     short: the Yemen republic recognized
     time_range:
@@ -9114,6 +10178,47 @@ entries:
     c: König, the GDR's Deputy Foreign Minister, writes Brandt proposing direct negotiations between government organs of the GDR and the West Berlin Senate on questions of interest to both, with the head of the GDR Foreign Ministry's legal department as contact for a first approach.
     n: '[[w.aapd-1963]], no. 15, 50; [[w.aapd-1963]], no. 3, 9 n.3. Made public: [[w.aapd-1963]] (1994). To check: König, Deputy Foreign Minister of the GDR, to Governing Mayor Brandt, Dec. 19, 1962 (cited by [[w.aapd-1963]], no. 15, 9 n.3). Names: König, Brandt.'
     tags: [name:johannes-konig, name:brandt-willy, ok:fields-place, a:place:west-berlin]
+  - id: cal.1962-12-19.middle-east-2
+    when: Dec. 19
+    date: '1962-12-19'
+    place: rome
+    thread: middle-east-yemen
+    also: [italy]
+    c: Italy, with the United States, recognizes the Yemen Arab Republic, leaving Britain and Ethiopia the only states with missions in Yemen that have not.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 454, 1957 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Montfort, telegram 100 of Dec. 20. Check: the place.'
+    tags: [polity:it, polity:ye, a:polity:it, a:polity:us, a:polity:ye, a:polity:uk, a:polity:et]
+  - id: cal.1962-12-19.romania
+    when: Dec. 19
+    date: '1962-12-19'
+    place: bonn
+    thread: romania
+    also: [west-germany]
+    follows:
+      - cal.1962-12-03.romania
+    c: 'Meyer-Lindenberg reports the meeting to Carstens, who writes on it: what numbers are to be reckoned with, and will the Romanians agree?'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 467, 2007–08 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Meyer-Lindenberg, Carstens. Check: the place.'
+    tags: [name:hermann-meyer-lindenberg, name:carstens-karl, a:polity:ro]
+  - id: cal.1962-12-19.west-germany-9
+    when: Dec. 19
+    date: '1962-12-19'
+    place: bonn
+    thread: west-germany
+    also: [syria, foreign-aid-world]
+    follows:
+      - cal.1962-12-06.west-germany-4
+    perhaps:
+      - cal.1962-12-17.west-germany
+    c: Sante notes Reinhardt's information that Scheel has signaled to the Syrian ambassador, Istuany, a positive attitude to the dam and announced a visit. Sante writes that on the way to Damascus Saul has turned into Paul, that it is good if the miracle repeats itself in Scheel, and that the trip should be approved and supported. He warns that the Economic Cooperation Ministry is apparently preparing a legend that only a visit by its minister was needed to untangle a wholly stalled situation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 470, 2025 n.5 (VS-Bd. 5068). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5068 (III B 6) (cited there). Names: Sante, Reinhardt, Scheel, Istuany.'
+    tags: [name:hans-heinrich-sante, name:hermann-reinhardt, name:scheel-walter, name:ibrahim-istuany, a:place:damascus]
+  - id: cal.1962-12-19.west-germany-10
+    when: Dec. 19
+    date: '1962-12-19'
+    place: bonn
+    thread: west-germany
+    c: A second copy of Junker's report on Schwammberger goes to the Federal Ministry of Justice.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 483, 2060 n.1 (Winnefeld''s note). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Winnefeld, Junker, Schwammberger.'
+    tags: [name:josef-schwammberger, name:werner-junker]
   - id: cal.1962-12-19.intelligence
     when: Dec. 19
     date: '1962-12-19'
@@ -9298,7 +10403,7 @@ entries:
     thread: european-community
     also: [africa]
     c: The new association convention of the Common Market with the 18 African and Malagasy states is initialled at Brussels by representatives of all 24 parties, Couve de Murville himself for France.
-    n: '[[w.aapd-1963]], no. 31, 98 n.5; [[w.ddf-1962]], II, no. 201, 556 n.1; [[w.ddf-1962]], II, no. 204, 576 and n.3 (the hour, "ce matin, à midi trente", the signatories and the count: Madagascar is one of the 18). Names: Couve de Murville.'
+    n: '[[w.aapd-1963]], no. 31, 98 n.5; [[w.ddf-1962]], II, no. 201, 556 n.1; [[w.ddf-1962]], II, no. 204, 576 and n.3 (the hour, "ce matin, à midi trente", the signatories and the count: Madagascar is one of the 18). [[w.akten-zur-auswartigen-politik]], no. 490, 2080 n.8. [[w.akten-zur-auswartigen-politik]], no. 499, 2109 n.2. Names: Couve de Murville.'
     tags: [name:couve-de-murville-maurice, a:place:brussels, a:polity:fr]
     aliases: [cal.1962-12-20.european-community-3]
     time_zone: Europe/Brussels
@@ -9424,6 +10529,48 @@ entries:
     c: No date or place is set for signing the association convention, and Boegner doubts it can come before early February. Cameroon, Madagascar and Senegal each put forward their capitals.
     n: '[[w.ddf-1962]], II, no. 204, 577. Made public: [[w.ddf-1962]] (1999). Names: Boegner.'
     tags: [name:boegner-jean-marc, a:polity:cm, a:polity:mg, a:polity:sn]
+  - id: cal.1962-12-20.israel
+    when: Dec. 20
+    date: '1962-12-20'
+    place: bonn
+    thread: israel
+    also: [west-germany, foreign-aid-world]
+    follows:
+      - cal.1962-12-08.israel
+    c: Vialon thanks Korff of the Finance Ministry for consenting in time to the spending, which allows a solution for the "business friend" that suits all. The friend has already raised further wishes, put off to the new year, and the departments have held back DM 61.325 million, at least 46.325, of the 1962 commitment authority to meet them in 1963.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 476, 2043 n.4 (copied to Lahr). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 444 (Büro Staatssekretär) (cited there). Names: Vialon, Korff, Lahr. Check: the place.'
+    tags: [name:friedrich-karl-vialon, name:korff, name:lahr-rolf, a:polity:il]
+  - id: cal.1962-12-20.somalia
+    when: Dec. 20
+    date: '1962-12-20'
+    place: bonn
+    thread: somalia
+    also: [west-germany]
+    follows:
+      - cal.1962-12-06.somalia
+    c: Stechow tells Dunnigan, a secretary at the American embassy, of the arrangements with Somalia, to be set out in a secret agreement, probably early in 1963, after a close look at its wish list. Dunnigan says the Americans are in principle ready to give equipment aid and a program is in preparation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2067 n.13 (Stechow''s note of Dec. 21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2291 (I B 3) (cited there). Names: Stechow, Dunnigan.'
+    tags: [name:johann-von-stechow, name:thomas-j-dunnigan, a:polity:so]
+  - id: cal.1962-12-20.trade
+    when: Dec. 20
+    date: '1962-12-20'
+    place: moscow
+    thread: trade
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1962-12-18.trade
+    c: Groepper reports to Schröder that Borisov's outburst, apart from a marked resentment, comes mainly from anger at the likely stop to pipe deliveries, so that the Soviets will bring up heavy guns and react sharply to a final ban. He does not yet take it for an official step, which would have to come through the Soviet embassy in Bonn.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2089–90. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 8395 (III A 6) (cited there). Names: Groepper, Borisov, Schröder.'
+    tags: [name:groepper-horst, name:borisov-sergei-a, name:schroder-gerhard, a:place:bonn]
+  - id: cal.1962-12-20.west-germany
+    when: Dec. 20
+    date: '1962-12-20'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: Carstens marks on Groepper's telegram Borisov's claim that Scherpenberg had urged the Soviets to take the pipes and writes, "Is that right? Please ask Mr. von Scherpenberg by telephone." Beside the naming of Scherpenberg as one who had raised his hand especially high in Nazi times he writes, "Unbelievable." He asks Department 4 to keep Moscow informed.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2088 nn.2, 5; 2089 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Borisov, Scherpenberg, Groepper. Check: the day Carstens wrote; the place.'
+    tags: [name:carstens-karl, name:scherpenberg-albert-h-van, name:borisov-sergei-a, name:groepper-horst, a:place:moscow]
   - id: cal.1962-12-20.intelligence
     when: Dec. 20
     date: '1962-12-20'
@@ -9886,6 +11033,26 @@ entries:
     c: Pierson Dixon, the British ambassador, hands de Gaulle a personal letter from Macmillan that accompanies and comments on the Nassau agreement.
     n: '[[w.ddf-1962]], II, no. 209, 584 n.5. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Dixon, Macmillan.'
     tags: [name:de-gaulle-charles, name:dixon-pierson-john, name:macmillan-harold]
+  - id: cal.1962-12-21.trade
+    when: Dec. 21
+    date: '1962-12-21'
+    place: bonn
+    thread: trade
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1962-12-18.trade
+    c: Keller reports that Scherpenberg cannot recall urging the Soviets to take large pipes, though they may have come up in a subcommittee when Bonn said more Soviet purchases of finished goods would be needed for more pig iron. Blumenfeld, then in the talks, says the wish was the Soviets', who also insisted on allowing compensation deals in the agreement, which the Germans refused, and the Economics Ministry knows of no German wish.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2088–89 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 313 (Büro Staatssekretär) (cited there). Names: Keller, Scherpenberg, Blumenfeld. Check: the place.'
+    tags: [name:dietrich-w-keller, name:scherpenberg-albert-h-van, name:alfred-blumenfeld, a:place:bonn, a:polity:ussr]
+  - id: cal.1962-12-21.france-3
+    when: Dec. 21
+    date: '1962-12-21'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    c: Jansen circulates to the missions the line on the Dec. 16–17 Paris talks, held in a very friendly atmosphere. Both ministers call closer French-German cooperation important for the two states and for world and above all European problems, and hold that where the two agree on a middle solution in Brussels, the others usually accept it. Couve stresses that it is not to replace a future European Political Union, and the agreement reached makes concrete decisions by the heads of state and government possible in January.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 494, 2091–92 (circular of Dec. 20, sent Dec. 21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2105 (I A 1) (cited there). Names: Jansen, Couve de Murville, Schröder. Check: the place.'
+    tags: [name:josef-jansen, name:couve-de-murville-maurice, name:schroder-gerhard, a:place:paris, a:place:brussels]
   - id: cal.1962-12-21.intelligence
     when: Dec. 21
     date: '1962-12-21'
@@ -10246,6 +11413,15 @@ entries:
     c: Heath asks for Britain the treatment of France, Germany and Italy in votes, institutions and posts, and accepts that it then pays the same share of Community spending. Britain suggests a qualified majority of two thirds, counting other possible members; the Six take note and the deputies are to prepare a reply.
     n: '[[w.ddf-1962]], II, no. 210, 588. Names: Heath. Made public: [[w.ddf-1962]] (1999).'
     tags: [name:heath-edward-r-g, a:polity:uk, a:polity:fr, a:polity:it]
+  - id: cal.1962-12-22.east-germany
+    when: By Dec. 22
+    date: '1962-12-22'
+    place: abidjan
+    thread: east-germany
+    also: [european-community, africa, west-germany, ivory-coast]
+    c: President Houphouët-Boigny tells Legation Counselor von Arnsberg that he and other African heads of state understood Bonn to expect all aid to the associated states to stop if even one recognized East Germany, one for all and all for one, and that sovereign states cannot be made to answer for a colleague's follies and be treated like naughty schoolboys. Arnsberg easily persuades him that this was never intended.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2112–13 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The false press reports had caused the annoyance. To check: Schriftbericht 995, B 20–200, Bd. 593 (cited there). Names: Houphouët-Boigny, Arnsberg. Check: the day of the talk.'
+    tags: [name:houphouet-boigny-felix, name:claus-von-arnsberg, ok:name-untagged, a:place:bonn, a:polity:ddr]
   - id: cal.1962-12-23.robert-kennedy
     when: Dec. 23
     date: '1962-12-23'
@@ -11742,14 +12918,15 @@ entries:
     place: rawalpindi
     thread: india-and-china-kashmir
     also: [india, pakistan]
-    c: India and Pakistan hold talks to settle their differences.{1} The talks, on Kashmir, open at Rawalpindi; the final communiqué has them resume Jan. 15 at New Delhi, and the ministers call on their peoples to help make an atmosphere favorable to them.{2}
-    n: '[[w.ddf-1962]], II, no. 187, 496 n.3. [[w.ddf-1962]], II, no. 202, 571 n.3. [[w.ddf-1962]], II, no. 188, 496 n.3.'
+    c: India and Pakistan hold talks to settle their differences.{1} The talks, on Kashmir, open at Rawalpindi; the final communiqué has them resume Jan. 15 at New Delhi, and the ministers call on their peoples to help make an atmosphere favorable to them.{2} The first round runs Dec. 27–29.{3}
+    n: '[[w.ddf-1962]], II, no. 187, 496 n.3. [[w.ddf-1962]], II, no. 202, 571 n.3. [[w.ddf-1962]], II, no. 188, 496 n.3. [[w.akten-zur-auswartigen-politik]], no. 477, 2045 n.9.'
     src:
-      c: 6d787f65
+      c: 60be8d28
       rows:
         - 'w.ddf-1962 II, no. 187, 496 n.3: 1'
         - 'w.ddf-1962 II, no. 202, 571 n.3: 2'
         - 'w.ddf-1962 II, no. 188, 496 n.3: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 477, 2045 n.9: 1, 2, 3'
     tags: [a:polity:in, a:polity:pk, a:place:rawalpindi, a:place:new-delhi]
     aliases: [cal.1962-12-26.india-and-china-kashmir]
   - id: cal.1962-12-26.west-germany
@@ -12110,6 +13287,17 @@ entries:
     c: M. Vanderstraet, a double agent who seems to have been the source of leaks that alarmed Tshombe, is assassinated on a road in Rhodesia; Katangan papers call it a traffic accident, though the body was found riddled with bullets. Mme Vermeulen, Tshombe's secretary, whose transfer to another post had been announced, was in the car, wounded, and reportedly left for France for treatment.
     n: '[[w.ddf-1962]], II, no. 213, 593. Made public: [[w.ddf-1962]] (1999). Check: the place, the page saying only a road in Rhodesia. Names: Vanderstraet, Tshombe, Vermeulen. Check: the day.'
     tags: [name:vanderstraet, name:tshombe-moise, name:mme-vermeulen, a:polity:rh, a:polity:fr]
+  - id: cal.1962-12-27.space
+    when: Dec. 27
+    date: '1962-12-27'
+    place: bonn
+    thread: space
+    also: [europe-and-the-alliance, united-nations]
+    follows:
+      - cal.1962-12-07.space
+    c: Meyer-Lindenberg holds that photographing military objects from the high seas, its airspace included, is lawful, that doing so by satellite is no espionage, and that even if it were, espionage is lawful in war and peace, so the United States would break no international law with observation satellites.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 488, 2074 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5730 (V) (cited there). Names: Meyer-Lindenberg. Check: the place.'
+    tags: [name:hermann-meyer-lindenberg, a:polity:us]
   - id: cal.1962-12-28.congo
     when: Dec. 28
     date: '1962-12-28'
@@ -13013,6 +14201,17 @@ entries:
     c: The note judges that the plan, joining national forces, has solved Britain's need ahead of the German problem, and asks whether Bonn will again seek a truly multinational force. It asks the place of other allies, whether Franco-British strategic and arms cooperation suffers, and how the offer fits non-proliferation; American experts had said multinational forces were held apart from dissemination but admitted the point unclear.
     n: '[[w.ddf-1962]], II, no. 215, 601. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:polity:uk, a:place:bonn]
+  - id: cal.1962-12-29.defense
+    when: Dec. 29
+    date: '1962-12-29'
+    place: paris
+    thread: defense
+    also: [europe-and-the-alliance, west-germany]
+    follows:
+      - cal.1962-12-14.defense
+    c: 'Grewe, sending a summary of McNamara''s speech, calls it a basic statement of American strategic doctrine. It turns the old "shield and sword" formula about, past massive retaliation and graduated deterrence: nuclear weapons, tactical ones too, become a shield over policy and conventional operations, effective as a "fleet in being" but used only in the last extremity, which comes near to accepting a localized conventional war in Europe, always rejected by NATO until now.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 489, 2075 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 8419 (Ministerbüro) (cited there). Names: Grewe, McNamara.'
+    tags: [name:grewe-wilhelm, name:mcnamara-robert-s]
   - id: cal.1962-12-30.middle-east-yemen
     when: Dec. 30
     date: '1962-12-30'
@@ -14609,3 +15808,79 @@ entries:
     c: Britain, Caccia ends, will develop Blue Steel to prolong its bombers, mostly under purely British control, and will study how to go on building a national deterrent, which Nassau does not bar. Courcel finds Caccia, a firm supporter of the national deterrent, sincerely anxious to show Nassau the best solution available, and hoping France will not reject it without thought.
     n: '[[w.ddf-1962]], II, no. 216, 603–04. Caccia says the question is only means and money. Names: Caccia, Courcel. Made public: [[w.ddf-1962]] (1999).'
     tags: [name:caccia-harold-a, name:de-courcel-geoffrey-chodron, a:polity:uk, a:place:nassau, a:polity:fr]
+  - id: cal.1962-12-31.europe-and-the-alliance-5
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Stikker gives Ambassador Grewe to understand that the Chancellor of course sets who takes part in his talks in Bonn, but that he would welcome the Foreign Minister and the new Defense Minister at his talk with Adenauer, for which he proposes Friday, Jan. 4.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2129 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 1263, VS-Bd. 543 (II 7) (cited there). Grewe adds that he will be in Bonn early that day. Names: Stikker, Grewe, Adenauer, von Hassel.'
+    tags: [name:stikker-dirk-u, name:grewe-wilhelm, name:adenauer-konrad, name:von-hassel-kai-uwe, a:place:bonn]
+  - id: cal.1962-12-31.defense
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    c: Grewe sends Schröder, at his request, a draft list of questions for a basic discussion of NATO's future strategy with German interests in mind, taken to be meant for a top group of the Foreign Office and the Defense Ministry, and written in haste as the Nassau agreement, Schröder's visit to England and Stikker's visit had seemed to bring the deadline forward.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2128–29. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, Schröder, Stikker.'
+    tags: [name:grewe-wilhelm, name:schroder-gerhard, name:stikker-dirk-u]
+  - id: cal.1962-12-31.defense-2
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    part_of: cal.1962-12-31.defense
+    c: 'Grewe asks first what threat NATO should meet over about ten years, deterrence first and defense if it fails: what forces the Soviets have for an attack in central Europe, estimates differing again at the December ministers'', and which attacks are likeliest, from surprise nuclear strike or broad attack to limited strikes such as seizing West Berlin or removing the missiles in Turkey, coups or a Berlin blockade, and Soviet answers to Western counteraction. NATO''s undisputed view is that limited attacks, not big ones, are what to prepare for.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2129–30. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:place:west-berlin, a:polity:tr, a:place:berlin, a:polity:ussr]
+  - id: cal.1962-12-31.defense-3
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    follows:
+      - cal.1962-12-31.defense-2
+    part_of: cal.1962-12-31.defense
+    c: 'Grewe asks next whether McNamara''s non-nuclear forward defense against a limited Soviet attack in central Europe can work: whether Soviet and NATO forward forces suit purely conventional fighting and, if only the Soviet ones do, whether refitting NATO''s, the Bundeswehr''s too, is possible and desirable. If not, what forward defense would not most probably escalate at once to general war: whether one at the Iron Curtain on the thirty M-day divisions sought, with tactical air forces and limited use of tactical nuclear weapons, can succeed, perhaps only with Norstad''s medium-range missiles.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2130–32. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, McNamara, Norstad.'
+    tags: [name:grewe-wilhelm, name:mcnamara-robert-s, name:norstad-lauris, a:polity:ussr]
+  - id: cal.1962-12-31.defense-5
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    follows:
+      - cal.1962-12-31.defense-3
+    part_of: cal.1962-12-31.defense
+    c: 'Grewe asks, if that too fails, how to deter any attack: whether America''s strategic force stays credible where the United States is not directly threatened, whether British and French national forces deter unless their own soil is threatened and whether German interest welcomes them, and which Western nuclear defense would deter best and be politically possible: medium-range missiles under SACEUR with American custody of warheads, or a multilateral force under an American veto or a European authority alone.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2131–32. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:polity:us, a:polity:uk]
+  - id: cal.1962-12-31.defense-4
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    follows:
+      - cal.1962-12-31.defense-5
+    part_of: cal.1962-12-31.defense
+    c: 'Grewe asks last what the German position requires. Large conventional operations could be catastrophic, Hamburg and Munich quickly lost and panic and refugees in so narrow a country, yet refusing them all would in some crises paralyze action and in a new Berlin crisis could mean political surrender: can Bonn approve them, and of what kind and size?'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2132–33. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:place:hamburg, a:place:munich, a:place:berlin, a:place:bonn]
+  - id: cal.1962-12-31.defense-6
+    when: Dec. 31
+    date: '1962-12-31'
+    place: paris
+    thread: defense
+    also: [west-germany, defense-missiles, europe-and-the-alliance]
+    follows:
+      - cal.1962-12-31.defense-4
+    part_of: cal.1962-12-31.defense
+    c: Grewe asks, if not, whether Bonn should propose tactical nuclear operations, far worse in effect, a destroyed city with hundreds of thousands dead against its temporary loss; whether strategy must aim above all at preventing war by deterrence; how to keep the enemy's risk incalculable; and, Bonn having no prospect of its own nuclear weapons, whether to leave nuclear defense to the Americans and conventional tasks to the allies, seek a multilateral force, or find another way.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2132–33. Made public: [[w.akten-zur-auswartigen-politik]] (2010). A footnote of the original names the interests a multilateral force might serve: better deterrence if the most threatened share the decision, no discrimination, more political weight, and no fall in the technical and scientific level of states shut out of nuclear weapons production. Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:place:bonn]

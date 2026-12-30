@@ -186,7 +186,7 @@ entries:
     also: [east-germany]
     c: Brandt, speaking of the Three Powers' guarantees, says no Western statesman has ever guaranteed the four-power status of all Berlin, which the USSR has broken while wanting a share of what remains; that status is good for all Berlin, bad for West Berlin alone, and the Russians have no more say there than the Western three have in East Berlin. The demand to restore four-power responsibility stands, the reality being the guarantees for West Berlin.
     n: '[[w.akten-zur-auswartigen-politik]], no. 411, 1771 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: DzD IV/8, 991–93 (cited there). Names: Brandt.'
-    tags: [name:brandt-willy]
+    tags: [name:brandt-willy, a:place:berlin, a:place:west-berlin, a:place:east-berlin, a:polity:ussr]
   - id: cal.1962-09-02.press-and-broadcasting
     when: Sept. 2
     date: '1962-09-02'
@@ -1188,7 +1188,7 @@ entries:
       - cal.1962-09-01.berlin-and-vienna-2
     c: Von Hase tells the press that Bonn, like the Western powers, has no doubt that the four-power status of Greater Berlin still holds; asked if Brandt proposed a three-power status, he says Bonn and Berlin agree, with some differences of accent on legal points.
     n: '[[w.akten-zur-auswartigen-politik]], no. 411, 1771 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: DzD IV/8, 1012 f. (cited there). Names: von Hase, Brandt. Check: the place.'
-    tags: [name:karl-gunther-von-hase, name:brandt-willy]
+    tags: [name:karl-gunther-von-hase, name:brandt-willy, a:place:bonn, a:place:berlin]
   - id: cal.1962-09-06.soviet-union
     when: Sept. 6
     date: '1962-09-06'
@@ -1541,7 +1541,7 @@ entries:
     also: [east-germany]
     c: Brandt speaks on the matter of Berlin's four-power status before the West Berlin House of Representatives.
     n: '[[w.akten-zur-auswartigen-politik]], no. 411, 1771 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: DzD IV/8, 1023 f., 1032 f. (cited there). Names: Brandt. Check: what he said.'
-    tags: [name:brandt-willy]
+    tags: [name:brandt-willy, a:place:berlin, a:place:west-berlin]
   - id: cal.1962-09-07.soviet-union
     when: Sept. 7–9
     date: '1962-09-07'
@@ -1841,12 +1841,18 @@ entries:
     date: '1962-09-07'
     place: bonn
     thread: european-community
-    also: [east-germany]
+    also: [east-germany, africa, west-germany]
     follows:
       - cal.1962-08-21.european-community-2
-    c: A meeting in the Foreign Office agrees that if an associated state recognizes East Germany, the other EEC states could not legally or practically keep the association without Bonn, and the Community must end it under the six months' notice clause of article 60. No clause should be written into the treaty, since it could be taken as neocolonial interference; the preamble should name friendly relations and self-determination, and an internal protocol among the members should provide for notice.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Jansen, memorandum of Sept. 10, 1962 (VS-Bd. 2235 (I A 1/I A 2), cited by [[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6). The order: after [[cal.1962-08-21.european-community-2]], the record''s sequence.'
+    c: A meeting in the Foreign Office agrees that if an associated state recognizes East Germany, the other EEC states could not legally or practically keep the association without Bonn, and the Community must end it under the six months' notice clause of article 60. No clause should be written into the treaty, since it could be taken as neocolonial interference; the preamble should name friendly relations and self-determination, and an internal protocol among the members should provide for notice.{1} The protocol would bind new members too.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6. [[w.akten-zur-auswartigen-politik]], no. 499, 2110–11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Jansen, memorandum of Sept. 10, 1962 (VS-Bd. 2235 (I A 1/I A 2), cited by [[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6). The order: after [[cal.1962-08-21.european-community-2]], the record''s sequence. Check: the day; no. 499 gives the department''s note of Sept. 10.'
+    src:
+      c: 75247d7f
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 334, 1457 n.6: 1'
+        - 'w.akten-zur-auswartigen-politik no. 499, 2110–11: 2'
     tags: [a:polity:ddr, a:place:bonn]
+    aliases: [cal.1962-09-10.east-germany]
   - id: cal.1962-09-07.africa-algeria-morocco-2
     when: Sept. 7
     date: '1962-09-07'
@@ -1897,6 +1903,15 @@ entries:
     c: The capital aid committee hears that Ghana has withdrawn its request to finance the Accra–Tema road and asks instead for about 20 million marks for a bridge over the lower Volta, on the trunk road to Lomé, Dahomey and Lagos. It judges the project worthy and orders an appraisal by the Kreditanstalt für Wiederaufbau.
     n: '[[w.akten-zur-auswartigen-politik]], no. 379, 1638 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
     tags: [a:polity:gh, a:place:accra, a:place:tema, a:place:lome, a:polity:dy, a:place:lagos]
+  - id: cal.1962-09-07.west-germany
+    when: Sept. 7
+    date: '1962-09-07'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union-culture]
+    c: Lahr says no German-Soviet cultural agreement can be expected for long, since Berlin cannot be brought in. He would admit only performances Bonn wants, refuse Soviet artists visas but for conditions such as full reciprocity, and have the legality of published visa rules examined.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1973 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Ostermann von Roth''s note of Sept. 14. Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de, polity:ussr, a:place:berlin, a:place:bonn]
   - id: cal.1962-09-08.vietnam-hanoi
     when: Sept. 8
     date: '1962-09-08'
@@ -2132,7 +2147,7 @@ entries:
     thread: testing
     also: [united-nations]
     c: The eighteen-power conference adjourns to Nov. 12.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. To check: *Documents on Disarmament 1962*, 865–71 (the interim report) (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. [[w.akten-zur-auswartigen-politik]], no. 443, 1895 n.11. To check: *Documents on Disarmament 1962*, 865–71 (the interim report) (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8).'
     aliases: [cal.1962-09-08.testing-2]
   - id: cal.1962-09-08.africa-algeria-morocco
     when: Sept. 8
@@ -2729,7 +2744,7 @@ entries:
     thread: africa
     also: [france]
     c: The African and Malagasy Union's heads of state at Libreville, with Rwanda's Prime Minister, Congo-Léopoldville's Bomboko and Burundi's Niyougabo as observers and Guinea's ambassador at Lagos sent by Sékou Touré. On relations with France, Senghor and Tsiranana for a flexible but structured organization, Ahidjo and Ould Daddah against periodic meetings; Houphouët-Boigny, to avoid a split, has the question put off to Ouagadougou, March 1963. The communiqué is silent on it.
-    n: '[[w.ddf-1962]], II, no. 94, 265–66. Made public: the final communiqué, La Documentation française, *Articles et documents*, no. 01297, Oct. 2, 1962; the debate, [[w.ddf-1962]] (1999). To check: L''Année politique 1962, 354–56 (cited by [[w.ddf-1962]], II, 265 n.3). Names: Kayibanda, Bomboko, Niyougabo, Sékou Touré, Senghor, Tsiranana, Ahidjo, Ould Daddah, Houphouët-Boigny.'
+    n: '[[w.ddf-1962]], II, no. 94, 265–66. [[w.akten-zur-auswartigen-politik]], no. 441, 1882 n.10. Made public: the final communiqué, La Documentation française, *Articles et documents*, no. 01297, Oct. 2, 1962; the debate, [[w.ddf-1962]] (1999). To check: L''Année politique 1962, 354–56 (cited by [[w.ddf-1962]], II, 265 n.3). Names: Kayibanda, Bomboko, Niyougabo, Sékou Touré, Senghor, Tsiranana, Ahidjo, Ould Daddah, Houphouët-Boigny.'
     tags: [name:kayibanda-gregoire, name:bomboko-justin-marie, name:niyougabo, name:toure-ahmed-sekou, name:senghor-leopold-sedar, name:tsiranana-philibert, name:ahmadou-ahidjo, name:daddah-moktar-ould, name:houphouet-boigny-felix, a:place:libreville, a:polity:rw, a:polity:bi, a:polity:gn, a:place:lagos, a:polity:fr, a:place:ouagadougou]
   - id: cal.1962-09-10.africa-2
     when: Sept. 10–13
@@ -5813,7 +5828,7 @@ entries:
     also: [france]
     c: 'The French embassy at Tokyo telegraphs on Sato''s journey to Europe and the United States: its chief stages are to be London, Bonn, Berlin, Amsterdam, Brussels, Rome, Geneva and Washington.'
     n: '[[w.ddf-1962]], II, no. 144, 392 n.2. Made public: [[w.ddf-1962]] (1999). The paper is not printed. Names: Sato.'
-    tags: [name:sato-eisaku]
+    tags: [name:sato-eisaku, a:place:tokyo, a:polity:us, a:place:london, a:place:bonn, a:place:berlin, a:place:amsterdam, a:place:brussels, a:place:rome, a:place:geneva, a:place:washington, a:polity:fr]
   - id: cal.1962-09-18.elections-1962
     when: Sept. 18
     date: '1962-09-18'
@@ -6192,12 +6207,13 @@ entries:
     thread: europe-and-the-alliance
     also: [defense-missiles]
     c: 'De Staercke puts to the NATO Council his thoughts on a NATO medium-range missile force.{1} These are the ones he gave Walther on Sept. 11: Belgium would help set up a multinational NATO missile force, studied first by working groups.{2}'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 376, 1628. [[w.akten-zur-auswartigen-politik]], no. 357, 1538 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 910, Sept. 18, 1962. Names: de Staercke.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 376, 1628. [[w.akten-zur-auswartigen-politik]], no. 357, 1538 n.7. [[w.akten-zur-auswartigen-politik]], no. 432, 1839 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 910, Sept. 18, 1962. Names: de Staercke.'
     src:
       c: 5d3e8ee6
       rows:
         - 'w.akten-zur-auswartigen-politik no. 376, 1628: 1'
         - 'w.akten-zur-auswartigen-politik no. 357, 1538 n.7: 2'
+        - 'w.akten-zur-auswartigen-politik no. 432, 1839 n.15: 1, 2'
     tags: [name:de-staercke-andre-marie, polity:be, a:polity:be]
   - id: cal.1962-09-18.congo
     when: Sept. 18
@@ -6346,6 +6362,7 @@ entries:
       - cal.1962-09-14.europe-and-the-alliance-3
     c: The Federal Republic applies to WEU to amend the limit to read "Submarines of more than 450 tons displacement. However, six units of up to 1000 tons displacement are permitted."
     n: '[[w.akten-zur-auswartigen-politik]], no. 402, 1734. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: application to the WEU Council (cited there). Check: the place.'
+    tags: [a:polity:de]
   - id: cal.1962-09-19.trade
     when: Sept. 19
     date: '1962-09-19'
@@ -6780,8 +6797,13 @@ entries:
     thread: france
     also: [west-germany]
     part_of: cal.1962-09-19.france
-    c: The French memorandum proposes cooperation at once in every field where it is feasible, by a detailed program and procedure and without formal agreements. In foreign affairs no decision on matters of common interest is to be taken without prior consultation, even where views cannot be matched, covering relations with the Soviets, European political cooperation, enlargement of the Communities, development aid, especially for Africa, export credit and energy and industry in the Common Market.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1556–57. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. See [[cal.1962-09-19.france]]. See [[cal.1962-09-19.france]].'
+    c: The French memorandum proposes cooperation at once in every field where it is feasible, by a detailed program and procedure and without formal agreements. In foreign affairs no decision on matters of common interest is to be taken without prior consultation, even where views cannot be matched, covering relations with the Soviets, European political cooperation, enlargement of the Communities, development aid, especially for Africa, export credit and energy and industry in the Common Market.{1} Export credit insurance is to be coordinated as well, and industrial development within the Common Market reviewed.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1556–57. [[w.akten-zur-auswartigen-politik]], no. 466, 2001–02. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. See [[cal.1962-09-19.france]].'
+    src:
+      c: 20395ba7
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 363, 1556–57: 1'
+        - 'w.akten-zur-auswartigen-politik no. 466, 2001–02: 2'
     tags: [a:polity:ussr]
   - id: cal.1962-09-19.france-5
     when: Sept. 19
@@ -6792,8 +6814,14 @@ entries:
     follows:
       - cal.1962-09-19.france-4
     part_of: cal.1962-09-19.france
-    c: In defense the French propose joint conclusions on strategy and tactics through Franco-German study centres, more exchange of officer cadets and teachers, French companies serving for a time in German battalions and the reverse, joint study centres for armaments research and production, and mixed committees to set common criteria for new weapons.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1557–58. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. See [[cal.1962-09-19.france]]. The order: after [[cal.1962-09-19.france-4]], the record''s sequence.'
+    c: In defense the French propose joint conclusions on strategy and tactics through Franco-German study centres, more exchange of officer cadets and teachers, French companies serving for a time in German battalions and the reverse, joint study centres for armaments research and production, and mixed committees to set common criteria for new weapons.{1} The exchanges are mainly of younger men, with joint courses and frequent contests; the helicopters, tanks and aircraft already studied are to be completed early.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1557–58. [[w.akten-zur-auswartigen-politik]], no. 466, 2002–03. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. See [[cal.1962-09-19.france]]. The order: after [[cal.1962-09-19.france-4]], the record''s sequence.'
+    src:
+      c: e3a60048
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 363, 1557–58: 1'
+        - 'w.akten-zur-auswartigen-politik no. 466, 2002–03: 2'
+    aliases: [cal.1962-09-19.france-10]
   - id: cal.1962-09-19.france-6
     when: Sept. 19
     date: '1962-09-19'
@@ -6828,9 +6856,15 @@ entries:
     follows:
       - cal.1962-09-19.france-6
     part_of: cal.1962-09-19.france
-    c: On schooling and youth the French memorandum also proposes modern teaching methods, aligned school and university courses, and ties between youth clubs, adult education colleges and sports schools. France’s youth and sports commissioner would meet a German counterpart regularly, and foreign affairs would use the normal diplomatic channel, with closer contact between departments.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1558. Check: the place. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-19.france]]. The order: after [[cal.1962-09-19.france-6]], the record''s sequence.'
+    c: On schooling and youth the French memorandum also proposes modern teaching methods, aligned school and university courses, and ties between youth clubs, adult education colleges and sports schools. France’s youth and sports commissioner would meet a German counterpart regularly, and foreign affairs would use the normal diplomatic channel, with closer contact between departments.{1} It also proposes audiovisual teaching, holiday exchanges, training for youth leaders, support for youth associations, adult-education exchanges and joint training of athletes.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 363, 1558. [[w.akten-zur-auswartigen-politik]], no. 466, 2004–05. Check: the place. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-19.france]]. The order: after [[cal.1962-09-19.france-6]], the record''s sequence.'
+    src:
+      c: 339a07cf
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 363, 1558: 1'
+        - 'w.akten-zur-auswartigen-politik no. 466, 2004–05: 2'
     tags: [a:polity:fr]
+    aliases: [cal.1962-09-19.france-11]
   - id: cal.1962-09-19.britain
     when: Sept. 19
     date: '1962-09-19'
@@ -6858,6 +6892,26 @@ entries:
     c: Lüders reports that after the Aug. 1 attempt on Nkrumah at Kulungugu the "eastern-oriented" politicians were arrested first; Radio Ghana and the Ghanaian Times now say outright that the attackers worked with Western imperialists, naming Britain and France, then tying American imperialists to the Foreign Minister, Ako Adjei, and at last attacking the Federal Republic, saying its embassy may have known of the plot.
     n: '[[w.akten-zur-auswartigen-politik]], no. 379, 1637 n.2 (report no. 888). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lüders, Nkrumah, Adjei.'
     tags: [name:carl-heinz-luders, name:nkrumah-kwame, name:ako-adjei, a:polity:gh, a:polity:uk, a:polity:fr, a:polity:de]
+  - id: cal.1962-09-19.france-9
+    when: Sept. 19
+    date: '1962-09-19'
+    place: paris
+    thread: france
+    also: [west-germany]
+    part_of: cal.1962-09-19.france
+    c: The French memorandum asks that the ministries get directives to reach results soon, the foreign ministers reviewing the whole in the second half of November and the heads of state or government at the end of the year. Education ministers would meet every three months, youth and sport officers every two and officials continuously.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 466, 2000–01, 2006. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+  - id: cal.1962-09-19.east-germany
+    when: Sept. 19
+    date: '1962-09-19'
+    place: paris
+    thread: east-germany
+    also: [european-community, africa, west-germany]
+    follows:
+      - cal.1962-09-07.european-community
+    c: Bonn instructs its Paris embassy to ask the French government to back the German concern before any discussion in Brussels.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2111 and n.7 (Drahterlaß 540, drafted Sept. 18 by Lahr to Blankenhorn). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2235 (I A 1/I A 2) (cited there). Names: Lahr, Blankenhorn.'
+    tags: [name:lahr-rolf, name:blankenhorn-herbert, a:place:bonn, a:place:paris, a:place:brussels, a:polity:ddr]
   - id: cal.1962-09-20.school-aid
     when: Sept. 20
     date: '1962-09-20'
@@ -7525,7 +7579,7 @@ entries:
       - cal.1962-08-21.east-germany
     c: Forster holds with the Three Powers' embassies that the travel rules could be changed only for members of all-German teams or delegations, scholars included; the American representative undertakes to recommend that Washington drop its proposal.
     n: '[[w.akten-zur-auswartigen-politik]], no. 405, 1749 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Weber, note of Sept. 24 (cited there). Names: Forster. Check: the place.'
-    tags: [name:hermann-w-forster]
+    tags: [name:hermann-w-forster, a:place:washington, a:polity:ddr]
   - id: cal.1962-09-20.nigeria
     when: Sept. 20
     date: '1962-09-20'
@@ -7534,6 +7588,7 @@ entries:
     also: [france, european-community]
     c: A French information note is written in Paris on Nigeria's foreign trade and the Common Market.
     n: '[[w.ddf-1962]], II, no. 122, 338 n.1. Made public: [[w.ddf-1962]] (1999). Check: the year, which the note does not give.'
+    tags: [a:place:paris, a:polity:ng]
   - id: cal.1962-09-21.middle-east-johnson-plan
     when: Sept. 21
     date: '1962-09-21'
@@ -7871,6 +7926,7 @@ entries:
     also: [britain, france, trade]
     c: The French commercial counsellor in Japan writes to the Minister of Finance on the trade agreement Britain and Japan are to sign.
     n: '[[w.ddf-1962]], II, no. 144, 384 n.1. Made public: [[w.ddf-1962]] (1999). The paper is not printed. Check: the place.'
+    tags: [a:polity:jp, a:polity:uk, a:polity:fr]
   - id: cal.1962-09-22.civil-rights-the-executive
     when: Sept. 22
     date: '1962-09-22'
@@ -8897,8 +8953,9 @@ entries:
     thread: vatican
     also: [poland, west-germany]
     c: 'Jansen: Bonn''s legal case on a new Bishop of Danzig is weak, and holding the Vatican until a peace treaty needs political arguments. The demand, said to come from Wyszyński and the Polish bishops, has no pastoral ground: Danzig has two bishops, Nowicki as coadjutor for Splett and the auxiliary Kaczmarek, as never before. The aim is to remove the German Splett and mark Danzig as Polish ahead of political decisions, so Poland''s government puts the bishops forward. Wyszyński can hardly resist and perhaps hopes to ease pressure on the Church.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 364, 1560–61. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Wyszyński, Nowicki, Splett, Kaczmarek. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 364, 1560–61. [[w.akten-zur-auswartigen-politik]], no. 449, 1926 and n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Wyszyński, Nowicki, Splett, Kaczmarek. Check: the place.'
     tags: [polity:va, polity:pl, polity:de, name:josef-jansen, name:wyszynski-stefan-cardinal, name:edmund-nowicki, name:carl-maria-splett, name:lech-kaczmarek, a:place:bonn, a:polity:va, a:polity:pl]
+    aliases: [cal.1962-09-24.vatican-3]
   - id: cal.1962-09-24.vatican-2
     when: Sept. 24
     date: '1962-09-24'
@@ -8934,7 +8991,7 @@ entries:
     also: [france, trade]
     c: Louis Moreau, of the economic and financial directorate, writes notes on Japan's economic problems, Franco-Japanese economic relations since 1958 and France's application of Article 35 of GATT.
     n: '[[w.ddf-1962]], II, no. 144, 393 n.1. Made public: [[w.ddf-1962]] (1999). The paper is not printed. Check: the place. Names: Moreau.'
-    tags: [name:louis-moreau]
+    tags: [name:louis-moreau, a:polity:jp, a:polity:fr]
   - id: cal.1962-09-25.mississippi-ole-miss
     when: Sept. 25
     date: '1962-09-25'
@@ -9492,7 +9549,7 @@ entries:
     also: [west-germany]
     c: Scheel and Black, president of the World Bank, discuss the Euphrates dam among other things in Washington.
     n: '[[w.akten-zur-auswartigen-politik]], no. 397, 1709 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Scheel, Black. Check: the place.'
-    tags: [name:scheel-walter, name:black-eugene-r]
+    tags: [name:scheel-walter, name:black-eugene-r, a:place:washington, a:polity:sy]
   - id: cal.1962-09-25.european-community-2
     when: Sept. 25
     date: '1962-09-25'
@@ -9501,6 +9558,7 @@ entries:
     also: [britain]
     c: The Consultative Assembly of the Council of Europe, sitting at Strasbourg Sept. 19–25 after a joint sitting with the European Parliament, adopts Recommendation 338, urging that the EEC's accession talks with Britain be speeded up.
     n: '[[w.akten-zur-auswartigen-politik]], no. 403, 1737 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Europa-Archiv 1962, D 540 (cited there).'
+    tags: [a:place:strasbourg, a:polity:uk]
   - id: cal.1962-09-25.japan-2
     when: Sept. 25
     date: '1962-09-25'
@@ -9509,7 +9567,16 @@ entries:
     also: [china, trade]
     c: The French embassy at Tokyo telegraphs on Takasaki's mission to Peking and the five-year Sino-Japanese barter agreement.
     n: '[[w.ddf-1962]], II, no. 144, 393 n.1. Made public: [[w.ddf-1962]] (1999). The paper is not printed. Its telegrams 1431–33. Names: Takasaki.'
-    tags: [name:takasaki-tatsunosuke]
+    tags: [name:takasaki-tatsunosuke, a:place:tokyo, a:place:peking, a:polity:fr]
+  - id: cal.1962-09-25.turkey
+    when: Sept. 25
+    date: '1962-09-25'
+    place: brussels
+    thread: turkey
+    also: [european-community, foreign-aid]
+    c: The EEC economics and finance ministers agree in Brussels that the Six's share in the OECD consortium for Turkey be given as Community aid, with its sum and division settled before the consortium meets on Oct. 3–4.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1925 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Bömcke, telegram 1059.'
+    tags: [polity:tr, polity:eec, a:place:brussels, a:polity:tr]
   - id: cal.1962-09-26.mississippi-ole-miss
     when: Sept. 26
     date: '1962-09-26'
@@ -9555,7 +9622,7 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[FRUS 1964–68, XXI, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v21/d270) (the revolution, September 1962). FRUS 1961–63, XVIII, docs. [58](https://history.state.gov/historicaldocuments/frus1961-63v18/d58), [59](https://history.state.gov/historicaldocuments/frus1961-63v18/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v18/d60). [[w.poole-joint-chiefs-of-staff]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (dates a rising fomented by Egypt Sept. 27); [[w.prezidium-tsk-kpss-1954]], III, 1006 n.3; [[w.ddf-1962]], II, no. 154, 421 n.1 (the rising dated Sept. 27; the Imam announced dead, in fact gone to Saudi Arabia). [[w.ddf-1962]], II, no. 154, 421 n.1. [[w.akten-zur-auswartigen-politik]], no. 393, 1691 n.5. [[w.ddf-1962]], II, no. 123, 339 n.1 (the revolution, put at the end of August). Check: the 1986 chronology of the *Lettres, notes et carnets* dates the Yemeni rising Sept. 27. Check: [[w.ddf-1962]], II, 339 n.1 puts the Yemen revolution at the end of August. To check: [[w.schmidt-yemen]]; [[w.kerr-arab-cold-war]]; [[w.badeau-middle-east-remembered]]; [[w.gerges-superpowers-and-the-middle]]; [[w.bass-support-any-friend]]; [[w.jones-britain-and-the-yemen]]; [[w.ferris-nassers-gamble]]; [[w.orkaby-beyond-the-arab-cold]]. Names: Sallal, al-Badr, Hassan, Nasser.'
+    n: '[FRUS 1964–68, XXI, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v21/d270) (the revolution, September 1962). FRUS 1961–63, XVIII, docs. [58](https://history.state.gov/historicaldocuments/frus1961-63v18/d58), [59](https://history.state.gov/historicaldocuments/frus1961-63v18/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v18/d60). [[w.poole-joint-chiefs-of-staff]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (dates a rising fomented by Egypt Sept. 27); [[w.prezidium-tsk-kpss-1954]], III, 1006 n.3; [[w.ddf-1962]], II, no. 154, 421 n.1 (the rising dated Sept. 27; the Imam announced dead, in fact gone to Saudi Arabia). [[w.ddf-1962]], II, no. 154, 421 n.1. [[w.akten-zur-auswartigen-politik]], no. 393, 1691 n.5. [[w.ddf-1962]], II, no. 123, 339 n.1 (the revolution, put at the end of August). [[w.akten-zur-auswartigen-politik]], no. 454, 1954 n.3. Check: the 1986 chronology of the *Lettres, notes et carnets* dates the Yemeni rising Sept. 27. Check: [[w.ddf-1962]], II, 339 n.1 puts the Yemen revolution at the end of August. To check: [[w.schmidt-yemen]]; [[w.kerr-arab-cold-war]]; [[w.badeau-middle-east-remembered]]; [[w.gerges-superpowers-and-the-middle]]; [[w.bass-support-any-friend]]; [[w.jones-britain-and-the-yemen]]; [[w.ferris-nassers-gamble]]; [[w.orkaby-beyond-the-arab-cold]]. Names: Sallal, al-Badr, Hassan, Nasser.'
     src:
       c: 4451d264
       rows:
@@ -9567,6 +9634,7 @@ entries:
         - 'w.ddf-1962 II, no. 154, 421 n.1: 6'
         - 'w.akten-zur-auswartigen-politik no. 393, 1691 n.5: 1, 3, 4, 5, 6'
         - 'w.ddf-1962 II, no. 123, 339 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 454, 1954 n.3: 1, 3, 4, 5, 6'
     tags: [name:sallal-abdullah-al, name:al-badr-mohammed, a:place:sanaa, a:polity:ye, a:polity:sa, a:polity:jo, a:place:washington, a:polity:uk, a:polity:uar, name:hassan-ibn-yahya, name:nasser-gamal-abdel]
     short: the Yemen revolution and the Egyptian army
   - id: cal.1962-09-26.middle-east-johnson-plan
@@ -9823,6 +9891,15 @@ entries:
     c: 'Schroeder to Globke: the EEC faces hard talks on grain prices whether or not Britain joins. He and Schwarz differ on Germany''s price policy, he having foreign and trade aspects to weigh besides its farmers. On the voting mode in an enlarged Community, raised repeatedly by the Chancellor and left to a later stage, the new members should be kept from any blocking minority against the old six; that is no problem for Britain and Denmark, and with Norway and Ireland only needs finer weighting. The Six need not always vote as one; the point is that newcomers cannot force new paths or stop the Rome treaties'' course.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 368, 1585 n.65; [[w.akten-zur-auswartigen-politik]], no. 382, 1649 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schroeder, Globke, Schwarz. Check: the place.'
     tags: [name:schroder-gerhard, name:globke-hans, name:werner-schwarz, a:polity:uk, a:polity:dk, a:polity:no, a:polity:ie]
+  - id: cal.1962-09-26.yugoslavia
+    when: Sept. 26
+    date: '1962-09-26'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    c: Bock reports that until May Yugoslavia's attitude to the EEC was set by constant polemical attacks, and that leading Yugoslavs have since taken a more realistic view, visible even before the Cairo conference and Comecon's recent talks on West European integration.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 472, 2032 n.10 (report 855). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2119 (I A 2) (cited there). Names: Bock.'
+    tags: [name:hans-bock, a:polity:yu, a:place:cairo]
   - id: cal.1962-09-27.program
     when: Sept. 27
     date: '1962-09-27'
@@ -10279,7 +10356,7 @@ entries:
       - cal.1962-09-25.syria-2
     c: Sonnenhol reports from Washington that Knapp, a World Bank director, expects to come to Frankfurt and Bonn between Oct. 8 and 10 after visiting Berlin and wants to talk further about the Euphrates dam.
     n: '[[w.akten-zur-auswartigen-politik]], no. 397, 1709 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sonnenhol, telegram 2830 of Sept. 27 (cited there). Names: Sonnenhol, Knapp. Check: the place.'
-    tags: [name:gustav-adolf-sonnenhol, name:knapp-j-burke]
+    tags: [name:gustav-adolf-sonnenhol, name:knapp-j-burke, a:place:washington, a:place:frankfurt, a:place:bonn, a:place:berlin, a:polity:sy]
   - id: cal.1962-09-28.middle-east-johnson-trip
     when: Sept. 28
     date: '1962-09-28'
@@ -10819,7 +10896,7 @@ entries:
     also: [france]
     part_of: cal.1962-09-28.africa-algeria-morocco-5
     c: 'Ben Bella''s foreign policy in the programme speech: neutralism; Algeria''s Maghreb, Arab and African vocation; the U.N. Charter without reserve; thanks to the "brothers of the Middle East and the Maghreb" for their support since Nov. 1, 1954. On Évian: "the Algerian government solemnly undertakes to respect them", but they must yield cooperation "as equals". No word of the French of Algeria.'
-    n: '[[w.ddf-1962]], II, no. 93, 264. To check: L''Année politique 1962, 327–28 (cited by [[w.ddf-1962]], II, 262 n.2). Names: Ben Bella.'
+    n: '[[w.ddf-1962]], II, no. 93, 264. [[w.akten-zur-auswartigen-politik]], no. 441, 1881 n.8. To check: L''Année politique 1962, 327–28 (cited by [[w.ddf-1962]], II, 262 n.2). Names: Ben Bella.'
     tags: [name:ben-bella-ahmed, polity:dz, a:polity:dz, a:place:evian]
   - id: cal.1962-09-28.berlin-and-vienna-3
     when: Sept. 28–Oct. 1
@@ -11015,7 +11092,25 @@ entries:
     thread: middle-east-yemen
     c: Sallal takes office as prime minister and chairman of the military revolutionary council in Yemen.
     n: '[[w.akten-zur-auswartigen-politik]], no. 393, 1691 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Sallal. Check: the place.'
-    tags: [name:sallal-abdullah-al]
+    tags: [name:sallal-abdullah-al, a:polity:ye]
+  - id: cal.1962-09-28.turkey
+    when: Sept. 28
+    date: '1962-09-28'
+    place: bonn
+    thread: turkey
+    also: [west-germany, foreign-aid]
+    c: Matzke of the Foreign Office notes that Turkey will need about $350 million a year for its five-year plan of 1963 to 1967, the idea being that the United States carry about half and the Federal Republic a quarter, DM 350 million. Bonn wants its share no larger than France's and Britain's.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1925 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Matzke. Check: the place.'
+    tags: [name:otto-matzke, polity:tr, polity:de, a:polity:tr, a:polity:us, a:polity:de, a:place:bonn, a:polity:fr, a:polity:uk]
+  - id: cal.1962-09-28.greece
+    when: Sept. 28
+    date: '1962-09-28'
+    place: bonn
+    thread: greece
+    also: [west-germany, foreign-aid-world]
+    c: Matzke notes that the OECD consortium for Greece meets first in Paris on Oct. 5–6, with the United States, Canada and the EEC states but not Britain, Riddleberger in the chair, and finds Greek aid modest. Bonn has already given its share amply with DM 200 million pledged for the Megalopolis project.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 458, 1972 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Matzke, Riddleberger. Check: the place.'
+    tags: [name:otto-matzke, name:riddleberger-james-w, polity:de, polity:gr, a:polity:gr, a:place:paris, a:polity:us, a:polity:ca, a:polity:uk, a:place:bonn]
   - id: cal.1962-09-29.mississippi-ole-miss
     when: Sept. 29
     date: '1962-09-29'
@@ -11447,12 +11542,18 @@ entries:
     date: '1962-09-29'
     place: paris
     thread: european-community
-    also: [france, east-germany]
+    also: [france, east-germany, africa, west-germany]
     follows:
       - cal.1962-09-07.european-community
-    c: 'Laloy tells Ambassador Blankenhorn that a positive French answer to the German proposal would be very hard: it touches decisive French interests in France''s African sphere of influence, and he does not think Paris will meet the wish in this form.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Blankenhorn, telegram no. 1149, Sept. 29, 1962 (VS-Bd. 2235 (I A 1/I A 2), cited by [[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6). The order: after [[cal.1962-09-07.european-community]], the record''s sequence. Names: Laloy, Blankenhorn. Check: the day of Laloy’s answer.'
-    tags: [name:laloy-jean-leonard, name:blankenhorn-herbert, a:polity:fr, a:place:paris]
+    c: 'Laloy tells Ambassador Blankenhorn that a positive French answer to the German proposal would be very hard: it touches decisive French interests in France''s African sphere of influence, and he does not think Paris will meet the wish in this form.{1} A formula is being sought by which the Six would consult at once if a state recognized East Germany.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6. [[w.akten-zur-auswartigen-politik]], no. 499, 2111. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Blankenhorn, telegram no. 1149, Sept. 29, 1962 (VS-Bd. 2235 (I A 1/I A 2), cited by [[w.akten-zur-auswartigen-politik]], no. 334, 1457 n.6). The order: after [[cal.1962-09-07.european-community]], the record''s sequence. Names: Laloy, Blankenhorn. Check: the day of Laloy’s answer. The embassy''s report of Sept. 29 had no formal French answer yet.'
+    src:
+      c: 0946d0ab
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 334, 1457 n.6: 1'
+        - 'w.akten-zur-auswartigen-politik no. 499, 2111: 2'
+    tags: [name:laloy-jean-leonard, name:blankenhorn-herbert, a:polity:fr, a:place:paris, a:polity:ddr]
+    aliases: [cal.1962-09-29.east-germany]
   - id: cal.1962-09-29.vatican
     when: Sept. 29
     date: '1962-09-29'

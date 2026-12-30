@@ -8192,3 +8192,19 @@ Points to settle:
 - Undated, not entered: critics' ridicule of Kennedy's inaction on Laos (p. 231); Bolshakov later telling Robert Kennedy that Khrushchev had "changed his mind" on inspections before the summit (p. 233).
 - Judgments wanting a gloss by an edit: Beschloss on Vienna (pp. 217, 231-233) and on the Wall, the July 25 speech and the crisis (pp. 250, 254, 263-264, 279-283, 286-287); McNamara and Bundy later on the July 19 meeting (p. 259); Sorensen on what most Americans knew (p. 282); Khrushchev's later recollections of Kennedy at Vienna (pp. 224, 233).
 - Not held: an unsent draft of June 10 from Kennedy to Khrushchev on the gifts, Kennedy Library (p. 746); the Jane Thompson and Geyelin conversations and Schlesinger's journal of Aug. 23, 1962 (pp. 746-752).
+
+## AAPD 1962, nos. 432-463 (aapd-1962-r35, merged Dec. 30, 2026)
+
+- cal.1962-11-17.european-community-2: voting in an enlarged EEC; AAPD 1963, I, docs. 8 and 17, not read.
+- cal.1962-11-13.turkey-4: finance for Turkey; AAPD 1963, I, doc. 139, not read.
+- The unread records cited in the run's notes (PA/AA, B 34, B 63, VS-Bd. and others) stand as witness rows with their pages.
+- cal.1962-11-13.china-india-war: the first name of Vortragender Legationsrat I. Klasse von Randow, head of Referat 709 (w.akten-zur-auswartigen-politik, no. 444, 1900 n.12; the 1962 index of persons has only Elgar von Randow, ambassador at Rangoon).
+
+## AAPD 1962, nos. 465-502 (aapd-1962-r36, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r36-sonnet.md)
+
+- AAPD 1963, I, Dok. 12 (Schröder and Home at Chequers, Jan. 8), Dok. 14, 29, 37-39, 43, 44 and 169; AAPD 1963, II, Dok. 248 and 369 (development aid competence); III, Dok. 433 (equipment aid to Somalia withdrawn).
+- AAPD 1964, II, Dok. 228 (the Tanganyika training agreement).
+- FRUS 1961-63, XIX, 405-458 (Kashmir talks) and XXI, 450-455 (Shermarke in Washington).
+- DDF 1962, II, 437 f., 473 f., 480 f. and 554-571.
+- Krone, *Tagebücher*, II, 119-131 (the coalition talks of December 1962).
+- Osterheld, *Kanzleijahre*, 176 f., and Stikker, *Bausteine*, 436-438 (Stikker in Bonn, January 1963).
