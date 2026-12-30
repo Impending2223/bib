@@ -1,0 +1,413 @@
+patch: mend-settle-sonnet
+by: 'mend-settle-sonnet: HSCA Final Report, Carter, Church Committee bk. III, COINTELPRO Papers'
+ops:
+- add:
+    entry:
+      id: cal.1965.king-8
+      when: 1965, early
+      date: '1965'
+      at: before 1965-01
+      thread: king
+      c: King suggests that SCLC campaign in Northern cities for better housing for Blacks and fair hiring.
+      n: '[[w.hsca-final-report]], 274. Check: the day and the place. Names: King.'
+      tags:
+      - name:king-martin-luther-jr
+- add:
+    entry:
+      id: cal.1967.black-nationalism-11
+      when: 1967, late
+      date: '1967'
+      at: before 1967-09
+      thread: black-nationalism
+      c: The Black Panther Party begins free breakfasts for Black children and free health care for ghetto residents.
+      n: '[[w.churchill-cointelpro-papers]], 123; [[w.churchill-cointelpro-papers]], xv (Brian Glick''s preface: free food and health care; not the date). To check: Marable, *Race, Reform and Rebellion*, 122 (cited by [[w.churchill-cointelpro-papers]], 356 n.65). Check: the day and the place.'
+- add:
+    entry:
+      id: cal.1968.black-nationalism
+      when: 1968, by summer
+      date: '1968'
+      at: before 1968-06-21
+      thread: black-nationalism
+      c: By summer the Black Panther Party has added a community education project and a campaign against heroin to its free breakfasts and health care.
+      n: '[[w.churchill-cointelpro-papers]], 123; [[w.churchill-cointelpro-papers]], xv (Brian Glick''s preface: the fight against hard drugs; not the date). See [[cal.1967.black-nationalism-11]]. Check: the day and the place.'
+- add:
+    entry:
+      id: cal.1967.civil-disorders-5
+      when: 1967, spring
+      date: '1967'
+      at: before 1967-03-20
+      thread: civil-disorders
+      place:
+      - omaha
+      - louisville
+      - cleveland
+      - chicago
+      - san-francisco
+      - wichita
+      - houston
+      c: Minor disturbances break out in Omaha, Louisville, Cleveland, Chicago, San Francisco, Wichita and Houston.
+      n: '[[w.hsca-final-report]], 276. Check: the days.'
+      tags:
+      - state:ne
+      - state:ky
+      - state:oh
+      - state:il
+      - state:ca
+      - state:ks
+      - state:tx
+- add:
+    entry:
+      id: cal.1967-06.civil-disorders-2
+      when: June
+      date: 1967-06
+      thread: civil-disorders
+      place: boston
+      c: Serious disorders break out in Boston.
+      n: '[[w.hsca-final-report]], 276. Check: the day.'
+      tags:
+      - state:ma
+- add:
+    entry:
+      id: cal.1967.civil-disorders-6
+      when: 1967, after Detroit
+      date: '1967'
+      at: after 1967-07-23
+      thread: civil-disorders
+      place:
+      - phoenix
+      - washington
+      - new-haven
+      c: Rioting breaks out after Detroit's in Phoenix, Washington and New Haven among other cities.
+      n: '[[w.hsca-final-report]], 276. See [[cal.1967-07-24.civil-disorders-detroit]]. Check: the days.'
+      tags:
+      - state:az
+      - state:ct
+- edit:
+    id: cal.1963-06-11.alabama
+    base: 26a7adec
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Buchanan (2014): Wallace told Buchanan, years later, that he accepted federal supremacy but not the judges'' power over states'' rights, and would have acted differently had Congress passed, and Kennedy signed, a law ordering the university desegregated ([[w.buchanan-greatest-comeback]], 290).'
+        - 'Carter (1995): Wallace would always insist that his words and actions were designed to take the issue from the streets to the courts, a safe and nonviolent legal outlet for white Southern resistance. Bill Jones, Wallace''s press secretary: the people of Alabama, and to a great degree of the South, felt that Wallace was doing everything that could be done to prevent the integration of the schools, and as the only figure of any consequence fighting it in the courts, "he kept it [the battle] out of the streets" ([[w.carter-politics-of-rage-1995]], 174).'
+- to-check:
+    id: cal.1963-06-11.alabama
+    add:
+    - Bill Jones, interview with Carter (cited by [[w.carter-politics-of-rage-1995]], 174 n.60)
+- names:
+    id: cal.1963-06-11.alabama
+    add:
+    - Bill Jones
+    tags:
+    - name:bill-jones
+- combine:
+    keep: cal.1963-06-11.alabama
+    drop: cal.1963.alabama-3
+- edit:
+    id: cal.1964-04-07.elections-1964-wallace
+    base: badaea5f
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - Theodore White judged Wallace, in an assessment of 1964, a "narrow-minded grotesquely provincial man" ([[w.carter-politics-of-rage-1995]], 415).
+- to-check:
+    id: cal.1964-04-07.elections-1964-wallace
+    add:
+    - White, *America in Search of Itself*, 288 (cited by [[w.carter-politics-of-rage-1995]], 415 n.1)
+    - White, *The Making of the President, 1964*, 233 (cited by [[w.carter-politics-of-rage-1995]], 415 n.1)
+- names:
+    id: cal.1964-04-07.elections-1964-wallace
+    add:
+    - White
+    tags:
+    - name:white-theodore-h
+- tag:
+    id: cal.1964.elections-1964-7
+    remove:
+    - state:al
+- combine:
+    keep: cal.1964-04-07.elections-1964-wallace
+    drop: cal.1964.elections-1964-7
+- edit:
+    id: cal.1968-08-29.elections-1968
+    base: 8f6be8da
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Theodore White (*The Making of the President, 1968*): Muskie "had proven himself an almost immeasurable asset to the [Democratic] campaign. ... Muskie, a low-key, extraordinarily effective speaker in the New England style, had made trust—trust of people for government, trust of black for white and white for black, trust of Americans in Americans—his keynote" ([[w.carter-politics-of-rage-1995]], 384).'
+- to-check:
+    id: cal.1968-08-29.elections-1968
+    add:
+    - White, *The Making of the President, 1968*, 359 (cited by [[w.carter-politics-of-rage-1995]], 384 n.52)
+- names:
+    id: cal.1968-08-29.elections-1968
+    add:
+    - White
+    tags:
+    - name:white-theodore-h
+- combine:
+    keep: cal.1968-08-29.elections-1968
+    drop: cal.1969.elections-1968
+- edit:
+    id: cal.1964.alabama-birmingham-2
+    base: f8836f37
+    set:
+      at: after 1964-09-15
+      n: '[[w.carter-politics-of-rage-1995]], 191–92. Made public: Carter, *The Politics of Rage* (1995). Check: the date, given only as a little more than a year after the bombing ([[w.carter-politics-of-rage-1995]], 191). To check: Oral history interview, Robert Kennedy and Burke Marshall by Anthony Lewis, John F. Kennedy Library (cited by [[w.carter-politics-of-rage-1995]], 192 n.124). Names: Robert Kennedy, Marshall, Lewis, Lingo, Wallace.'
+    settles:
+    - 'Check: the date, given only as a little over a year after the bombing.'
+- add-words:
+    id: cal.1964.alabama-birmingham-2
+    after: end
+    words: For the bombing, Kennedy lays the responsibility on Barnett, Wallace and political and business leaders and newspapers, and says none of Russell, Talmadge, Eastland, Smathers or Holland did anything to counter it.
+    item: '[[w.carter-politics-of-rage-1995]], 180'
+- to-check:
+    id: cal.1964.alabama-birmingham-2
+    add:
+    - Robert F. Kennedy and Burke Marshall, John F. Kennedy Library interview, 595 (cited by [[w.carter-politics-of-rage-1995]], 180 n.87)
+- names:
+    id: cal.1964.alabama-birmingham-2
+    add:
+    - Barnett
+    - Russell
+    - Talmadge
+    - Eastland
+    - Smathers
+    - Holland
+    tags:
+    - name:barnett-ross-r
+    - name:russell-richard-b
+    - name:talmadge-herman-e
+    - name:eastland-james-o
+    - name:smathers-george-a
+    - name:holland-spessard-l
+- combine:
+    keep: cal.1964.alabama-birmingham-2
+    drop: cal.1964.civil-rights-the-executive-3
+- cite:
+    id: cal.1963-06-11.alabama
+    item: '[[w.carter-politics-of-rage-1995]], 174 (Wallace and Jones, in the commentary)'
+- cite:
+    id: cal.1964-04-07.elections-1964-wallace
+    item: '[[w.carter-politics-of-rage-1995]], 415 (White, in the commentary)'
+- cite:
+    id: cal.1968-08-29.elections-1968
+    item: '[[w.carter-politics-of-rage-1995]], 384 (White, in the commentary)'
+- edit:
+    id: cal.1960.intelligence-11
+    base: a677db61
+    set:
+      n: '[[w.churchill-cointelpro-papers]], 304; [[w.sen-church-final-report-book-iii]], 8, 15, 28, 40. Mail openings the same years: 2,342; 3,520; 3,017; 4,167; 5,396; 4,503; 5,984; 5,863; 5,322; 5,384. Made public: the Senate committee''s Hearings on Intelligence Activities, vol. 6 (1975), as cited at [[w.churchill-cointelpro-papers]], 41. To check: as cited at [[w.churchill-cointelpro-papers]], 303 n.1. Check: the book gives 2,218 actions, 2,305 taps and 697 bugs for 1956–71 in all (303).'
+- to-check:
+    id: cal.1960.intelligence-11
+    add:
+    - Hearings on Intelligence Activities, vol. 6, 601 (cited by [[w.churchill-cointelpro-papers]], 341 n.45)
+- combine:
+    keep: cal.1960.intelligence-11
+    drop: cal.1964.intelligence
+- add-words:
+    id: cal.1960.intelligence-15
+    after: end
+    words: Slightly more than a quarter of all approved actions are to split groups and set them against each other, and about as many to spread propaganda; others send derogatory information to targets' families and friends, or turn hostile groups against targets.
+    item: '[[w.sen-church-final-report-book-iii]], 34'
+- check:
+    id: cal.1960.intelligence-15
+    text: 'Check: p. 40 gives 28 percent for factionalism.'
+- combine:
+    keep: cal.1960.intelligence-15
+    drop: cal.1960.intelligence-18
+- edit:
+    id: cal.1963.opinion-2
+    base: a0b1c8cd
+    set:
+      c: Détente with the Soviet Union, helped by the Sino-Soviet split, sparks optimism about world peace; cultural exchange programs are begun. Many praise the steps away from dangerous nuclear diplomacy; some doubt that Kennedy's policy will contain communism or keep the United States strong.
+    kind: reword
+- cite:
+    id: cal.1963-08-30.testing
+    item: '[[w.hsca-final-report]], 30'
+    'on': The hot line in operation.
+- edit:
+    id: cal.1961.program
+    base: b4bb64e1
+    set:
+      c: Congress, dominated by a conservative bloc of Republicans and Southern Democrats, resists the New Frontier and does not pass the wide social legislation sought. Some revile Kennedy, an enmity tied to the policies; Kennedy relies on the counsel of some of the foremost thinkers of the age.
+    kind: reword
+- cite:
+    id: cal.1961-07-18.school-aid
+    item: '[[w.hsca-final-report]], 30'
+    'on': House Rules Committee votes 8–7 to hold the school bills.
+- edit:
+    id: cal.1961.economy-3
+    base: c024a8ca
+    set:
+      c: 'Kennedy''s Keynesian, New Deal policies bring conflict with business: he advocates deficit spending in a time of growth to overcome persistent high unemployment, proposes costly welfare programs for the poor, and is determined to enforce the voluntary wage-price guidelines.'
+      n: '[[w.hsca-final-report]], 32–33. See [[cal.1962-01-22.economy]]. Names: Kennedy.'
+    kind: reword
+- edit:
+    id: cal.1961.crime-and-hijacking-11
+    base: e17b5af0
+    set:
+      c: 'Robert Kennedy, the President''s surrogate, leads a campaign against organized crime, enlarging the Organized Crime Section; syndicate operations are disrupted and leading figures worry. Schlesinger: Morgenthau prosecutes syndicate leaders, the Patriarca and De Cavalcante gangs are smashed, convictions of racketeers rise from 96 in 1961 to 101 and then 373.'
+    kind: reword
+- edit:
+    id: cal.1961.crime-and-hijacking-7
+    base: 243e58c4
+    set:
+      c: The FBI has comprehensive electronic coverage of the major underworld figures, the commission's members above all; La Cosa Nostra members and others show they know of the Kennedy administration's drive and lay it directly on President Kennedy and Robert Kennedy.
+    kind: reword
+- edit:
+    id: cal.1961-04.crime-and-hijacking
+    base: 0b860232
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'The House Select Committee on Assassinations (1979): the Kennedy administration''s effort against organized crime was unprecedented, the strongest the Federal Government had ever coordinated ([[w.hsca-final-report]], 33, 161).'
+- edit:
+    id: cal.1965.king-3
+    base: 3ef32115
+    set:
+      c: King speaks several times in the North. In 1965 he first ties Vietnam war spending to cuts in aid to the poor. Militants call his nonviolence a tool of the white power structure.
+      n: '[[w.hsca-final-report]], 274. See [[cal.1965.king-8]]. Names: Martin Luther King.'
+    kind: reword
+- edit:
+    id: cal.1967.black-nationalism
+    base: 7ac57593
+    set:
+      c: The Black Panther Party, with chapters across the country, forms legal armed street patrols against the Klan and police brutality, helps build a "rainbow coalition" against intervention abroad and for community control of police and schools, and puts out a weekly, *The Black Panther*, that reaches more than 100,000 readers.{1}
+      n: '[[w.churchill-cointelpro-papers]], xv-xvi (Brian Glick''s preface); [[w.churchill-cointelpro-papers]], 123. See [[cal.1967.black-nationalism-11]]; [[cal.1968.black-nationalism]]; [[cal.1966-10-15.black-nationalism]].'
+      src:
+        rows:
+        - 'w.churchill-cointelpro-papers xv-xvi: 1'
+        - 'w.churchill-cointelpro-papers 123: 1'
+    kind: correct
+- cite:
+    id: cal.1966-10-15.black-nationalism
+    item: '[[w.churchill-cointelpro-papers]], xv'
+    'on': 'Its ten-point program, "What We Want, What We Believe": among its points, full employment, decent housing, exemption of all black men from military service, "an immediate end to police brutality," freedom for all black men held in prisons and jails.'
+- edit:
+    id: cal.1967.civil-disorders-2
+    base: 0a5b20be
+    set:
+      c: Racial violence breaks out in more than 100 cities, sanctioned by some militants and abhorred by moderates; many civil-rights leaders think upheaval inevitable.{1} By the end of the summer riots in 127 cities have left 77 dead, over 4,000 arrested and nearly half a billion dollars in damage.{2}
+      n: '[[w.hsca-final-report]], 275–76; [[w.carter-politics-of-rage-1995]], 302. See [[cal.1967.civil-disorders-5]]; [[cal.1967-06.civil-disorders-2]]; [[cal.1967-06-11.civil-disorders]]; [[cal.1967.civil-disorders-6]].'
+    kind: correct
+- tag:
+    id: cal.1967.civil-disorders-2
+    remove:
+    - state:ne
+    - state:ky
+    - state:oh
+    - state:il
+    - state:ca
+    - state:ks
+    - state:tn
+    - state:tx
+    - state:ma
+    - state:fl
+    - state:mi
+    - state:az
+    - state:ct
+- cite:
+    id: cal.1967-04-08.civil-disorders
+    item: '[[w.hsca-final-report]], 276'
+    'on': fighting with police by Fisk and Tennessee A&I for two nights; injuries, arrests, damage (Check the days and the numbers).
+- to-check:
+    id: cal.1960.alabama
+    add:
+    - '[[w.chester-american-melodrama]], 666 (cited by [[w.carter-politics-of-rage-1995]], 336 n.46)'
+- to-check:
+    id: cal.1963.civil-rights-organizations-4
+    add:
+    - '[[w.oreilly-racial-matters-the-fbis]], 114 (cited by [[w.carter-politics-of-rage-1995]], 193 n.129)'
+- to-check:
+    id: cal.1963-01.intelligence
+    add:
+    - '[[w.raines-my-soul-is-rested]], 170–71 (cited by [[w.carter-politics-of-rage-1995]], 230 n.15)'
+- to-check:
+    id: cal.1963-03.alabama-birmingham-2
+    add:
+    - '[[w.lesher-george-wallace]], 195 (cited by [[w.carter-politics-of-rage-1995]], 117 n.30)'
+- to-check:
+    id: cal.1963-05-03.alabama-birmingham
+    add:
+    - '[[w.nunnelley-bull-connor]], 147 (cited by [[w.carter-politics-of-rage-1995]], 124 n.49)'
+- to-check:
+    id: cal.1963-05-07.civil-rights-the-executive
+    add:
+    - '[[w.raines-my-soul-is-rested]], 165 (cited by [[w.carter-politics-of-rage-1995]], 125 n.51)'
+- to-check:
+    id: cal.1963-05-18.alabama
+    add:
+    - '[[w.jones-wallace-story]], 83–84 (cited by [[w.carter-politics-of-rage-1995]], 128 n.63)'
+- to-check:
+    id: cal.1963-09-15.king
+    add:
+    - '[[w.garrow-bearing-the-cross]], 292 (cited by [[w.carter-politics-of-rage-1995]], 178 n.81)'
+- to-check:
+    id: cal.1963-09-28.alabama-birmingham
+    add:
+    - '[[w.oreilly-racial-matters-the-fbis]], 114 (cited by [[w.carter-politics-of-rage-1995]], 193 n.129)'
+- to-check:
+    id: cal.1964-02-19.elections-1964-wallace-2
+    add:
+    - '[[w.frady-wallace]], 172 (cited by [[w.carter-politics-of-rage-1995]], 203 n.32)'
+- to-check:
+    id: cal.1964-03.elections-1964-wallace-4
+    add:
+    - '[[w.watson-expanding-vista]], 131 (cited by [[w.carter-politics-of-rage-1995]], 206 n.45)'
+- to-check:
+    id: cal.1964-04-01.elections-1964-wallace
+    add:
+    - '[[w.watson-expanding-vista]], 131 (cited by [[w.carter-politics-of-rage-1995]], 206 n.45)'
+- to-check:
+    id: cal.1964-04.civil-rights-bill-5
+    add:
+    - '[[w.johnson-vantage-point]], 159 (cited by [[w.carter-politics-of-rage-1995]], 211 n.67)'
+- to-check:
+    id: cal.1965-03-13.voting-rights
+    add:
+    - '[[w.jones-wallace-story]], 377, 380 (cited by [[w.carter-politics-of-rage-1995]], 252 n.100)'
+- to-check:
+    id: cal.1966.king-4
+    add:
+    - '[[w.garrow-bearing-the-cross]], 475–524 (cited by [[w.carter-politics-of-rage-1995]], 303 n.31)'
+- to-check:
+    id: cal.1961.crime-and-hijacking-11
+    add:
+    - '[[w.schlesinger-robert-kennedy-and-his]], 278 (cited by [[w.hsca-final-report]], 34 n.10)'
+- to-check:
+    id: cal.1963.assassination-18
+    add:
+    - '[[w.schlesinger-thousand-days-1965]], 98 (cited by [[w.hsca-final-report]], 36 n.15)'
+- to-check:
+    id: cal.1963-08-12.assassination
+    add:
+    - '[[w.report-of-the-presidents-1964]], 729 (cited by [[w.hsca-final-report]], 141 n.166)'
+- to-check:
+    id: cal.1963-08-17.assassination
+    add:
+    - '[[w.report-of-the-presidents-1964]], 729 (cited by [[w.hsca-final-report]], 141 n.176)'
+- to-check:
+    id: cal.1963-10.press-and-broadcasting-4
+    add:
+    - '[[w.schlesinger-thousand-days-1965]], 755 (cited by [[w.hsca-final-report]], 35 n.14)'
+- to-check:
+    id: cal.1963-11.assassination-12
+    add:
+    - '[[w.report-of-the-presidents-1964]], 658–59 (cited by [[w.hsca-final-report]], 103 n.1)'
+- to-check:
+    id: cal.1964-09-24.assassination-5
+    add:
+    - '[[w.report-of-the-presidents-1964]], 147–49 (cited by [[w.hsca-final-report]], 58 n.117)'
+- to-check:
+    id: cal.1966.crime-and-hijacking
+    add:
+    - '[[w.sen-church-final-report-book-v]] (cited by [[w.hsca-final-report]], 114 n.99)'
+- to-check:
+    id: cal.1967.vietnam
+    add:
+    - '[[w.lewis-king]], 358–64 (cited by [[w.hsca-final-report]], 277 n.5)'
