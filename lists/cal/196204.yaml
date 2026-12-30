@@ -1537,13 +1537,13 @@ entries:
     time: 1962-04-06T00:00Z
     thread: cuba
     also: [robert-kennedy]
-    c: 'The President calls Schlesinger at 7 p.m. to ask what the Food-for-Prisoners deal is: approved by the Special Group, Robert Kennedy behind it, the President not told; Stevenson had mentioned it to him that morning. Schlesinger calls Robert Kennedy, who is to bring his brother up to date. By Schlesinger''s journal.'
+    c: 'The President calls Schlesinger at 7 p.m. to ask what the Food-for-Prisoners deal is: approved by the Special Group, Robert Kennedy behind it, the President not told; Stevenson had mentioned it to him that morning. Schlesinger calls Robert Kennedy, who is to bring his brother up to date. By Schlesinger''s journal.{1} The exchange, $28 million in farm products, is peculiarly Robert Kennedy''s initiative. Kennedy''s mood at not knowing of it, Schlesinger notes, is wistfulness rather than indignation; Robert Kennedy seems surprised and chagrined.{2}'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 469–70. To check: Schlesinger, journal, Apr. 5, 1962 (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.6). See [[cal.1961-04-15.cuba]]. Names: Kennedy, Schlesinger, Robert Kennedy, Stevenson.'
     src:
-      c: e9609b12
+      c: 574afe86
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 469–70: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 470 n.6: all'
+        - 'via w.schlesinger-robert-kennedy-and-his 470 n.6: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 469–70: 1, 2'
     tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:kennedy-robert-f, name:stevenson-adlai-e, a:polity:cu]
   - id: cal.1962-04-05.goldwater
     when: Apr. 5
@@ -5459,9 +5459,13 @@ entries:
     date: '1962-04-14'
     thread: cuba
     also: [robert-kennedy]
-    c: 'Sanchez of the Cuban Families Committee calls Robert Kennedy after the sixty prisoners reach Miami. Kennedy: "I saw you on TV ... I watched everything." The government cannot pay the ransom; he advises the exiles to form a fund-raising committee.'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy.'
-    tags: [ok:fields-place, name:kennedy-robert-f, a:place:miami, a:polity:cu]
+    c: 'Sanchez of the Cuban Families Committee calls Robert Kennedy after the sixty prisoners reach Miami. Kennedy: "I saw you on TV ... I watched everything." The government cannot pay the ransom; he advises the exiles to form a fund-raising committee.{1} He recommends James B. Donovan, once general counsel of OSS, who had exchanged Rudolf Abel for Francis Gary Powers in February; Donovan takes the case unpaid, not knowing of the Attorney General''s interest. The idea of ransom has drawn a bad press; forget about a sponsoring chairman, Robert Kennedy says, "what you need is a man who knows how to deal with Castro."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
+    src:
+      c: c029db4c
+      rows:
+        - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2'
+    tags: [ok:fields-place, name:kennedy-robert-f, a:place:miami, a:polity:cu, name:donovan-james-b, name:abel-rudolf, name:powers-francis-gary]
   - id: cal.1962-04-14.france
     when: Apr. 14
     date: '1962-04-14'
@@ -10544,14 +10548,15 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     also: [robert-kennedy]
-    c: 'After the sentences, Roberto San Roman of the brigade, put off at State, comes unannounced to Robert Kennedy''s office. Kennedy in shirtsleeves in the waiting room asks after the prisoners'' families: call him "ten times a day if you have to." By San Roman''s account.'
-    n: '[[w.thomas-robert-kennedy]], 176. To check: [[w.johnson-bay-of-pigs]], 274 (cited by [[w.thomas-robert-kennedy]], 176). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy. Check: the day.'
+    c: 'After the sentences, Roberto San Roman of the brigade, put off at State, comes unannounced to Robert Kennedy''s office. Kennedy in shirtsleeves in the waiting room asks after the prisoners'' families: call him "ten times a day if you have to." By San Roman''s account.{1} Robert Kennedy: "I give you my word we will do everything possible to keep them from being shot"; he sends San Roman to Richard Goodwin at the White House, who gets President João Goulart to ask Castro to spare them.{2}'
+    n: '[[w.thomas-robert-kennedy]], 176; [[w.schlesinger-robert-kennedy-and-his]], 469. To check: [[w.johnson-bay-of-pigs]], 274 (cited by [[w.thomas-robert-kennedy]], 176). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Goodwin, Goulart, Castro. Check: the day.'
     src:
-      c: 3f07399b
+      c: e5687dc0
       rows:
-        - 'w.thomas-robert-kennedy 176: all'
-        - 'via x.undated.roberto-san-roman-interview-thomas: all'
-    tags: [name:kennedy-robert-f, a:polity:cu]
+        - 'w.thomas-robert-kennedy 176: 1'
+        - 'via x.undated.roberto-san-roman-interview-thomas: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 469: 2'
+    tags: [name:kennedy-robert-f, a:polity:cu, name:goodwin-richard-n, name:goulart-joao, name:castro-fidel]
   - id: cal.1962-04.china
     when: Apr., mid
     date: 1962-04

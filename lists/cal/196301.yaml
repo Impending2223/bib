@@ -12136,15 +12136,16 @@ entries:
     date: '1963'
     place: illinois
     thread: crime-and-hijacking
-    c: The federal penitentiary at Marion, Illinois, opens in place of Alcatraz, grown too costly to keep.{1}
-    n: '[[w.churchill-cointelpro-papers]], 322; [[w.churchill-cointelpro-papers]], 376 n.100.'
+    c: The federal penitentiary at Marion, Illinois, opens in place of Alcatraz, grown too costly to keep.{1} Robert Kennedy and James V. Bennett, director of the Bureau of Prisons, close Alcatraz over Hoover's opposition.{2}
+    n: '[[w.churchill-cointelpro-papers]], 322; [[w.churchill-cointelpro-papers]], 376 n.100; [[w.schlesinger-robert-kennedy-and-his]], 393. Names: Robert Kennedy, Bennett, Hoover.'
     src:
-      c: 67add100
+      c: 48a5d25e
       rows:
         - 'w.churchill-cointelpro-papers 322: 1'
         - 'w.churchill-cointelpro-papers 376 n.100: 1'
         - 'via w.churchill-cointelpro-papers 376 n.100: 1'
-    tags: [city:illinois, a:place:illinois]
+        - 'w.schlesinger-robert-kennedy-and-his 393: 2'
+    tags: [city:illinois, a:place:illinois, name:kennedy-robert-f, name:bennett-james-v, name:hoover-j-edgar]
   - id: cal.1963.alabama-birmingham-5
     when: 1963, spring
     date: '1963'
@@ -13284,8 +13285,13 @@ entries:
     place: washington
     thread: goldwater
     also: [elections-1964]
-    c: Washington, a hotel. Kitchel lunches with Leonard Hall to offer the post of campaign staff director; each waits for the other, and nothing is decided. There is no second lunch.
-    n: '[[w.novak-agony-of-the-g]], 245–46. Names: Kitchel, Hall, Goldwater.'
+    c: 'Washington, a hotel. Kitchel lunches with Leonard Hall to offer the post of campaign staff director; each waits for the other, and nothing is decided. There is no second lunch.{1} Kitchel blusters: "I want you to understand, Mr. Hall, that we''re not asking you to work for us."{2}'
+    n: '[[w.novak-agony-of-the-g]], 245–46; [[w.perlstein-before-the-storm]], 258. Names: Kitchel, Hall, Goldwater.'
+    src:
+      c: 415145fd
+      rows:
+        - 'w.novak-agony-of-the-g 245–46: 1'
+        - 'w.perlstein-before-the-storm 258: 2'
     tags: [name:kitchel-denison, name:hall-leonard-w, name:goldwater-barry-m]
   - id: cal.1963.goldwater-8
     when: 1963, fall
@@ -13384,3 +13390,151 @@ entries:
     c: An article signed by Hoover for the *Reader's Digest*, a quick reference to La Cosa Nostra in its middle, reaches Guthman for clearance. Guthman demands the deletion of the two paragraphs, which by his later account Hoover wanted printed so that he could say "The FBI knew all along"; Hoover withdraws the article.
     n: '[[w.schlesinger-robert-kennedy-and-his]], 268. To check: [[w.navasky-kennedy-justice]], 32 (cited by [[w.schlesinger-robert-kennedy-and-his]], 268 n.26). See [[cal.1963-05-23.crime-and-hijacking]]. Names: Hoover, Guthman.'
     tags: [name:hoover-j-edgar, name:guthman-edwin-o]
+  - id: cal.1963.court-6
+    when: 1963, early
+    date: '1963'
+    at: before 1963-03
+    thread: court
+    also: [robert-kennedy, poverty]
+    c: 'The committee on the poor in federal courts, under Professor Francis Allen of Chicago, reports "Poverty and the Administration of Federal Criminal Justice": the United States in fact has two systems of criminal law; counsel, evidence, witnesses, jury and the presumption of innocence serve only those who can pay; bail the most visible case.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 392–93. See [[cal.1961-04-07.robert-kennedy]]. Names: Allen. Check: the day; the page says early in 1963.'
+    tags: [name:francis-a-allen]
+  - id: cal.1963.intelligence-9
+    when: '1963'
+    date: '1963'
+    thread: intelligence
+    also: [robert-kennedy, china]
+    c: A scholar of Sino-Soviet affairs, once of the CIA's research side, applies to have his passport validated for mainland China; the CIA and FBI scent espionage, he having taken copies of his own studies to RAND against regulations. Robert Kennedy, sure any violation technical and unwilling to see a man ruined on flimsy evidence though the FBI presses for criminal action, asks Abba Schwartz of State to look; Schwartz agrees, and they persuade the security agencies that administrative reprimand at most is due.
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 395–96. To check: Abba Schwartz, memorandum to Schlesinger (1976), with material of 1963 (cited by [[w.schlesinger-robert-kennedy-and-his]], 396 n.18). Names: Robert Kennedy, Schwartz. Check: the year, which the page gives only by the supporting material.'
+    tags: [name:kennedy-robert-f, name:schwartz-abba-p]
+  - id: cal.1963.antitrust
+    when: '1963'
+    date: '1963'
+    thread: antitrust
+    also: [robert-kennedy, radio-and-television]
+    c: Robert Kennedy, who told Loevinger antitrust was "a strange field of law" for him, moves a reluctant Lee Loevinger from the Anti-Trust Division to the Federal Communications Commission; William Orrick takes his place.
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 401–02. Schlesinger: Loevinger spent too much time, for the Attorney General''s comfort, speaking and too little running the division. To check: John Seigenthaler, interview by R. J. Grele, Feb. 22, 1966, 276, JFK Oral History Program (cited by [[w.schlesinger-robert-kennedy-and-his]], 401 n.50). Names: Robert Kennedy, Loevinger, Orrick. Check: the day.'
+    tags: [name:kennedy-robert-f, name:loevinger-lee, name:orrick-william-h-jr]
+  - id: cal.1963.goldwater-10
+    when: '1963'
+    date: '1963'
+    thread: goldwater
+    also: [elections-1964]
+    c: 'Robert Snowden of Arkansas, who ran an independent elector scheme in 1960, offers Kitchel to raise $3 million for a Goldwater campaign. Goldwater to Kitchel, laughing it off: "A great guy and a fine gentleman [who] talks a little more than he produces."'
+    n: '[[w.perlstein-before-the-storm]], 192. Made public: [[w.perlstein-before-the-storm]], 192 (2001). Names: Snowden, Kitchel, Goldwater. Check: the day.'
+    tags: [name:robert-snowden, name:kitchel-denison, name:goldwater-barry-m, state:ar]
+  - id: cal.1963.republican-party-28
+    when: '1963'
+    date: '1963'
+    thread: republican-party
+    also: [elections-1964, women]
+    c: The National Federation of Republican Women's convention. Rockefeller comes into the ballroom with Happy on his arm to stony silence; a whole table of matrons rises and walks out. The same women raise the roof for Barry and Peggy Goldwater.
+    n: '[[w.perlstein-before-the-storm]], 196. Names: Rockefeller, Happy Rockefeller, Goldwater, Peggy Goldwater. Check: whether the Chicago convention of Sept. ([[cal.1963-09-11.goldwater]]).'
+    tags: [name:rockefeller-nelson, name:rockefeller-margaretta-fitler, name:goldwater-barry-m, name:peggy-goldwater]
+  - id: cal.1963.republican-party-29
+    when: '1963'
+    date: '1963'
+    thread: republican-party
+    also: [goldwater, elections-1964]
+    c: 'Thruston Morton to *Fortune*: the party''s power center is "out there beyond the Appalachians, and its heart belongs to Barry."'
+    n: '[[w.perlstein-before-the-storm]], 198. Names: Morton, Goldwater. Check: the month.'
+    tags: [name:morton-thruston-b, name:goldwater-barry-m]
+  - id: cal.1963.press
+    when: 1963, spring
+    date: '1963'
+    at: before 1963-03-21
+    thread: press
+    also: [elections-1964]
+    c: 'Rowland Evans and Robert Novak start a column, "Inside Report," in the *New York Herald Tribune*. In one of its first pieces: the President''s program stalled, his European Common Market on hold, he cannot coast on image forever, and a race with Goldwater could prove very competitive.'
+    n: '[[w.perlstein-before-the-storm]], 198. Names: Evans, Novak, Kennedy, Goldwater. Check: the dates.'
+    tags: [name:evans-rowland-jr, name:novak-robert-d, name:kennedy-john-f, name:goldwater-barry-m]
+  - id: cal.1963.goldwater-11
+    when: '1963'
+    date: '1963'
+    thread: goldwater
+    also: [elections-1964]
+    c: 'A rumor in the South: Goldwater has sent to H. L. Hunt for a million dollars for the California primary. It is false.'
+    n: '[[w.perlstein-before-the-storm]], 198. Names: Goldwater, Hunt. Check: the month.'
+    tags: [name:goldwater-barry-m, name:h-l-hunt]
+  - id: cal.1963.republican-party-30
+    when: '1963'
+    date: '1963'
+    thread: republican-party
+    also: [elections-1964]
+    c: Nixon's people try to hire Clif White to run his presidential explorations; White refuses out of hand.
+    n: '[[w.perlstein-before-the-storm]], 198–99. Made public: [[w.perlstein-before-the-storm]], 198–99 (2001). Names: Nixon, White. Check: the month.'
+    tags: [name:nixon-richard-m, name:white-f-clifton]
+  - id: cal.1963.elections-1964-21
+    when: 1963, spring
+    date: '1963'
+    at: before 1963-03-21
+    thread: elections-1964
+    also: [republican-party]
+    c: 'Craig Truax, Pennsylvania''s national committeeman, and Keisling, a gubernatorial aide, start a Draft Scranton movement behind Scranton''s back. Thomas McCabe of Scott Paper writes Scranton that his son thinks him presidential timber; Scranton, tartly: tell him "I hope he makes it as president, not me." Scranton has turned down four thousand speaking invitations since November.'
+    n: '[[w.perlstein-before-the-storm]], 199. Made public: [[w.perlstein-before-the-storm]], 199 (2001). See [[cal.1963-10.elections-1964-3]]. Names: Truax, Keisling, Scranton, McCabe. Check: the month.'
+    tags: [name:craig-truax, name:william-keisling, name:scranton-william-w, name:thomas-b-mccabe-sr, state:pa, ok:fields-place]
+  - id: cal.1963.press-2
+    when: '1963'
+    date: '1963'
+    thread: press
+    c: 'Irving Kristol in *Harper''s*, of big government: "only in rare instances ... can a large-scale plan encompass all the factors on which its success or failure depends."'
+    n: '[[w.perlstein-before-the-storm]], 200. Names: Kristol. Check: the issue.'
+    tags: [name:irving-kristol]
+  - id: cal.1963.right-and-the-military
+    when: '1963'
+    date: '1963'
+    thread: right-and-the-military
+    c: Representative Utt of California prints in his newsletter the rumor that UN troops, under a Russian colonel, rehearse in the Georgia swamps a martial-law takeover of the United States; it spreads like wildfire.
+    n: '[[w.perlstein-before-the-storm]], 210. See [[cal.1963-05-02.right-and-the-military]]. Names: Utt. Check: the month.'
+    tags: [name:utt-james-b, state:ca]
+  - id: cal.1963.press-4
+    when: 1963, after the editors' speech
+    date: '1963'
+    at: after 1963-04-20
+    thread: press
+    c: 'Marshall McLuhan: had Nixon shown on television in 1960 the same unhurried ease, "coolness," as before the editors, he would now be President.'
+    n: '[[w.perlstein-before-the-storm]], 198. See [[cal.1963-04.republican-party-3]]. Names: McLuhan, Nixon. Check: the month.'
+    tags: [name:marshall-mcluhan, name:nixon-richard-m]
+  - id: cal.1963.poverty
+    when: '1963'
+    date: '1963'
+    at: before 1963-09
+    thread: poverty
+    also: [new-york]
+    c: 'By year''s end, its first appropriation running out, the President''s delinquency committee has made seventeen grants for demonstration projects in sixteen cities, and with the National Institute of Mental Health and New York City funds Mobilization for Youth on the Lower East Side. Hackett''s staff come to see delinquency as a cover word for poverty and racial discrimination, to be met by local planning through new public and private structures; they hold that welfare bureaucracies have a vested interest in treating delinquency apart from poverty and race, that the poor can challenge them, and that "community action" would mobilize them; the watchword, "institutional change". Ohlin, later: dismayed by the slum communities'' lack of indigenous leadership.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 411–12. To check: Lloyd Ohlin to Schlesinger, Jan. 14, 1977 (cited by [[w.schlesinger-robert-kennedy-and-his]], 411 n.103); David Hackett, interview by Schlesinger, Jan. 27, 1975 (cited by [[w.schlesinger-robert-kennedy-and-his]], 411 n.100). Names: Hackett, Ohlin.'
+    tags: [name:david-hackett, name:lloyd-ohlin, ok:fields-place]
+  - id: cal.1963.poverty-2
+    when: '1963'
+    date: '1963'
+    at: after 1963-04-01
+    place: washington
+    thread: poverty
+    c: 'Robert Kennedy to the House Education and Labor subcommittee, for a National Service Corps: on a bright April day at a state hospital for the mentally retarded, children shut in a bare room, the floor covered with urine; migratory farm workers in squalor, a family three months in its car; the Indians, the Alaskans, the illiterates. "Every sixth citizen in the United States needs our help; there are five of us who should help him."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 413–14. To check: Robert F. Kennedy, *The Pursuit of Justice*, 26–33 (cited by [[w.schlesinger-robert-kennedy-and-his]], 414 n.109). See [[cal.1963-02-14.program]]. Names: Robert Kennedy. Check: the day of the testimony, after the April visit.'
+    tags: [name:kennedy-robert-f, city:washington]
+  - id: cal.1963.immigration
+    when: 1963, autumn
+    date: '1963'
+    at: before 1963-09-23
+    thread: immigration
+    also: [japan]
+    c: Yasui Kaoru, Japanese winner of the Lenin Peace Prize, is invited to the United States; his visa is refused at first. Schwartz takes it up with the President and Attorney General; Robert Kennedy issues the waiver, and Yasui makes the visit.
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 435. To check: [[w.schwartz-open-society]], 40–44 (cited by [[w.schlesinger-robert-kennedy-and-his]], 435 n.81). Names: Yasui, Schwartz, Robert Kennedy, Kennedy. Check: the day.'
+    tags: [name:yasui-kaoru, name:schwartz-abba-p, name:kennedy-robert-f, name:kennedy-john-f]
+  - id: cal.1963.intelligence-10
+    when: '1963'
+    date: '1963'
+    thread: intelligence
+    also: [defense, robert-kennedy]
+    c: 'Harriman becomes chairman of the Counterinsurgency Group. By Harriman''s account, Robert Kennedy cross-examines those who come before it: who knows what he is after gets sympathetic questions; who does not is treated like a witness on the stand, "not a very pleasant experience."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 465. To check: Harriman, recorded interview by L. J. Hackman, Mar. 13, 1970, 10, RFK Oral History Program (cited by [[w.schlesinger-robert-kennedy-and-his]], 465 n.81). Names: Harriman, Robert Kennedy.'
+    tags: [name:harriman-w-averell, name:kennedy-robert-f]
+  - id: cal.1963.latin-america
+    when: '1963'
+    date: '1963'
+    thread: latin-america
+    also: [cuba]
+    c: 'Robert Kennedy: if the Alliance for Progress goes fully into operation, "if reforms, social, economic and political, are put into effect, then Communism and Castroism will collapse in Latin America."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 473–74. Names: Robert Kennedy. Check: the occasion and the day.'
+    tags: [name:kennedy-robert-f]
