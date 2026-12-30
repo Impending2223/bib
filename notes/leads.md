@@ -2692,6 +2692,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
 - cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
 - cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+- *Cankao xiaoxi*, Mar. 25-26, 1960 (`cal.1960-03-22.china-3`, `cal.1960-03-12.india-6` and the rest of the two issues): the originals behind the reprints, not read: *The Times* of London, Mar. 8; *National Guardian*, Mar. 21; *Blitz*, Mar. 12; *Christian Science Monitor*, Mar. 5 and 11; *Le Monde*, Mar. 12; *Combat*, Feb. 25; *New Age*, Feb. 21; Bowles's article in *Foreign Affairs*.
 ### Units not yet compared
 - The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
 ## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
@@ -8037,6 +8038,8 @@ Points to settle:
 - `cal.1962-01-31.thailand`: the day and the telegram's number are matched from two notes.
 - `cal.1962-02-07.vietnam-macv-2`: that Harkins's promotion went to the Senate on Feb. 8 as planned is not yet read.
 - `cal.1962-02-07.united-nations-2`: whether Truman held the Kansas City press conference.
+- *Cankao xiaoxi*, Mar. 26, 1960, 3: the French chargé the Central News Agency calls 鲍濆裕, his name.
+- `cal.1960-03-02.iraq-3`: the Arabic title of the Baghdad paper called 国家报 (*Cankao xiaoxi*, Mar. 25, 1960, 1).
 
 ## Cankao xiaoxi, Mar. 20 and 22, 1960 (ckxx-1960-03-20, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-20-sonnet.md)
 
@@ -8398,3 +8401,106 @@ Points to settle:
 
 - Plates (PDF 661-676), not numbered: a caption has Khrushchev walking with Kekkonen ten days after Kennedy's murder; no calendar entry for a Soviet-Finnish meeting of early December 1963 was found.
 - To read: the witnesses of pp. 603-698: 366 new rows unread, 205 not held, 161 in closed archives; held works among them go behind "To check:" at their entries.
+
+## FRUS documents of Feb. 15-16, 1962 (frus-1962-02-6, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-6-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-15.vietnam-2: the Task Force meeting record at the Johnson Library (II, 63 n.2).
+- cal.1962-02-15.vietnam-macv: Nolting's telegrams 801, 819, 963, 980, 1004 and 1008 (II, 61 n.6).
+- cal.1962-02-15.vietnam: no record found of the evening meeting (II, 62 n.3); the tabs are press pieces and Time-Life reports.
+- cal.1962-02-15.west-new-guinea-5: telegram 921 to Djakarta, Kennedy's letter to Sukarno (XXIII, 235 n.3).
+- The other records behind "To check:" in this run's entries are in the witness registry.
+
+### Events and figures not settled
+
+- cal.1962-02-12.vietnam-2: the circular on civic action is dated Feb. 12 in a footnote and Feb. 13 by Cottrell.
+- cal.1962-02-15.latin-america-mexico: the instruction is dated Feb. 15, before the talk of Feb. 16 whose proposal it answers.
+- cal.1962-02-19.robert-kennedy: XXIII, 428 n.1 and 20 n.1 give different spans for the tour.
+
+## Cankao xiaoxi, Mar. 27 and 29, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-27-sonnet.md)
+
+### Sources not reached
+
+- cal.1960-03-22.defense-3: Acheson's speech at Knox College, Galesburg, about Mar. 22, only UPI's brief report in hand (the college's papers or the Yale papers).
+- The originals of the reprinted articles (People's Age, the Christian Science Monitor's Sabavala, the Scotsman's Bradworth, the Tribune internationale, INRA no. 2, the Canadian Tribune, the Journal of Commerce, Prensa Libre, Sing Pao, Freies Wort, Guillain's article) are not held.
+
+### Events and figures not settled
+
+- Persons known only in Chinese: Burma's Foreign Minister 吴千吞昂 (perhaps U Chan Tun Aung, not checked), L'Humanité's 古达德, the former Iraqi deputy chief of staff 塔吉斯塔尼.
+- cal.1960-03-23.cambodia: the islands Sihanouk names are given in translation only (the Cambodian or French press of Mar. 23-24).
+- cal.1960-03.taiwan: the Paris monthly 晨报 that carried Guillain's article is not identified by its French title.
+
+## FRUS documents of Feb. 15-19, 1962 (frus-1962-02-7, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-7-sonnet.md)
+
+### Sources not reached
+
+- The unprinted records the documents name are rows of the witness registry, none read; those a new entry asks to have checked stand under "To check:".
+- FRUS 1961-63, XII, doc. 263: ten paragraphs and a heading not declassified (Kennedy Library, National Security Files, British Guiana II).
+- FRUS 1961-63, XVI, doc. 214 n.1: Army Attache message C-11, not found by the volume.
+
+### Events and figures not settled
+
+- cal.1962-02-17.press: the volume dates the Washington Post printing of Browne's despatch Feb. 13, before the despatch's Feb. 17 (II, doc. 70 n.4); the newspaper would settle it.
+- cal.1962-02-16.latin-america-brazil: the governor is spelled "Brizzola" in FRUS XII, doc. 221.
+
+## Cankao xiaoxi, Mar. 30 and 31, 1960 (merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-03-30-sonnet.md)
+
+### Sources not reached
+
+- The originals behind the entries, none held: *Time and Tide*, Feb. 27; *Die Wirtschaft*, Feb. 11 (Reynard on India's farming); *Politika*, Jan. 30; the Hindustan Times, Feb. 7; Sawt al-Ahrar, Mar. 3; Ittihad al-Shaab, Mar. 11; *Journal de Genève*, Mar. 14; *Christian Science Monitor*, Mar. 23; *The Times*, Mar. 29.
+
+### Events and figures not settled
+
+- Names read from characters, carrying Checks: Colonel Samuel Huo'erna (U.S. National War College), George Xilafu (Victorian meat workers), Vice-rector Qiaoerqieweiqi (Belgrade), Nuobu (the Memphis laundryman), the Polish weekly the page calls Shishi, the Indian paper it calls Wenhui bao.
+- cal.1960-03-28.south-africa: White (怀特), director of the South African Institute of Race Relations, perhaps Quintin Whyte (not verified).
+
+## FRUS documents of Feb. 20-21, 1962 (frus-1962-02-8, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-8-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-22.testing: memorandum of conversation on Smirnovsky's delivery of Khrushchev's letter of Feb. 21, FRUS 1961-63, VII, 324-25 (cited by VI, doc. 37 n.0).
+- cal.1962-02-21.italy-4: no copy of Schlesinger's memorandum to Kennedy on the talk with Nenni (XIII, doc. 297); Nenni, *Anni di Centro Sinistra*, 213-14, and *A Thousand Days*, 803-804, not read.
+- cal.1962-02-21.testing-2: *Documents on Disarmament, 1962*, I, 49-57, printing of Khrushchev's letter, not read.
+
+## *Cankao xiaoxi*, Apr. 1 and 2, 1960 (patch `2026-12-29-ckxx-1960-04-01-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-01-sonnet.md)
+
+- cal.1960-03-31.china-economy-3, cal.1960-03.taiwan-2 and -3: the *Renmin ribao* editorial of Mar. 31 and Guillain's March article: the originals, not read.
+- cal.1960-03-29.china-foreign, cal.1960-03-31.china-foreign: Felt's and Parsons's testimony in the published House Foreign Affairs hearing on mutual security, 1960, not read; it is the record for both.
+- Names given only in Chinese (Phillips, Müller, Ahmed, Suwardi, the Renault worker, the village of Anyado): the entries carry Checks or need them.
+
+## FRUS documents of Feb. 22-23, 1962 (frus-1962-02-9, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-9-sonnet.md)
+
+### Sources not reached
+
+- Unprinted records named by the volumes stand under "To check:" in the entries.
+- cal.1962-02-23.laos-2: the addressee of the unnumbered White House telegram to Vientiane is not named; FRUS 1961-63, XXIV, doc. 304, for its delivery on Mar. 6.
+- cal.1962-02-19.testing-10, cal.1962-02-24.testing-7: the substance of Rusk's talks with Gaitskell (Bergesen's memoranda, Lot 65 D 330).
+
+## *Cankao xiaoxi*, Apr. 3 and 5, 1960 (patch `2026-12-29-ckxx-1960-04-03-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-03-sonnet.md)
+
+- cal.1960-03-31.indonesia-6 (Suharto, minister of small industry) and cal.1960-03-31.malaya (Shamsuddin, labor minister): full names; look in the cabinet lists of the day. Shamsuddin is perhaps Bahaman bin Samsudin (recalled, unchecked); no people row until settled.
+- cal.1960-03-30.indonesia-5: the paper called 指南针报 is taken to be Pedoman; check against the Indonesian press of the day.
+- cal.1960-04-05.latin-america-mexico: the date of El Universal's article; look in the World Trade monthly of Mexico, early 1960.
+- cal.1960-04-02.indonesia-2: the AP Baghdad report is printed "8日"; look in the Baghdad press for the days of each act.
+- cal.1960-01-18.latin-america-6: the Harvard Center for International Affairs report to the Senate Foreign Relations Committee on ideology; the committee's print of Jan. 1960.
+
+## FRUS documents of Feb. 24-26, 1962 (frus-1962-02-10, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-10-sonnet.md)
+
+### Sources not reached
+
+- 1962 Public Papers, p. 160, and Documents on Disarmament, 1962, I, 61, for Kennedy's Feb. 24 letter (cal.1962-02-25.testing): govinfo's whole-volume PDF came truncated and was not read.
+- Strong to Macomber, Feb. 12, and Macomber's answer of Mar. 6, NEA/IAI Files, Lot 70 D 229 (cal.1962-02-12.middle-east).
+- The arms control agency paper of Feb. 24, RG 330, OSD Files, FRC 71 A 3470 (cal.1962-02-24.testing-6).
+- McGeorge Bundy's notes of the Special Group (Augmented), Feb. 26, Kennedy Library (cal.1962-02-26.cuba-6).
+- Embassy Vientiane despatch 260 of Apr. 6, 1961 (the young Lao movement), airgram A-78 of Feb. 16, 1962, and the attache's CX-15 (not found by the editors): XXIV 300, n.6 and n.8 (cal.1962-02-26.laos-6, laos-7).
+
+## FRUS documents of Feb. 27-28, 1962 (frus-1962-02-11, merged Dec. 30, 2026; notes/book-checks/frus-1962-02-11-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-02-27.canada: Department of State Bulletin, Mar. 19, 1962, 457-458 (Rusk on the Commons exchange of Feb. 27; XIII, doc. 430 n.1); House of Commons Debates (Canada), 1962, II, 1250-1251, the exchange itself.
+- cal.1962-03-02.west-new-guinea-3: FRUS 1961-63, XXIII, doc. 244 (Kennedy and Luns, Mar. 2).
+- Kennedy Library, President's Appointment Book: the 22 who attended the NSC of Feb. 27 (cal.1962-02-27.testing-2); the Mar. 1 West New Guinea meeting.
+- Seaborg, *Journal*, III, 225-227: the NSC of Feb. 27.
+- FRUS VII-IX, microfiche supplement: JCSM-127-62 and Bundy's message of Feb. 24 from Taipei.
