@@ -548,3 +548,144 @@ helene-drown, francis-x-connell, marie-suthers, frank-durham, james-q-wilson, cl
 ### Leads
 
 - Books not yet read that the pages rest on: Kallina, *Courthouse over White House*; the Jaworski oral memoir; White, *In Search of History*, 454-525; Klein, *Making It Perfectly Clear*, 85-86, 372-75.
+
+## Entries dated by the year checked (Dec. 30, 2026)
+
+The job b18-gellman-years (Dec. 29, 2026), merged Dec. 30, 2026. Rows whose page is in *The President and the Apprentice* are in that book's check file.
+
+### Copy and page offsets
+
+Gellman, *Campaign of the Century*: printed page = PDF page less 22 to about p. 170, less 30 from p. 172 on. The book's own check file gives 22 and was checked only to p. 138. Gellman, *The President and the Apprentice*: printed page = PDF page less 37.
+
+### Pages read
+
+Campaign: x, xii-xv, 24, 56, 62-64, 66, 73-74, 82, 93-94, 96, 98, 108-110, 137, 139-141, 144-147, 149, 163, 169, 172-174, 178, 188, 191-192, 217-218, 220, 223, 227-230, 233-238, 241, 247-249, 260-261, 265-269, 274, 276-279, 289, 292, 294, 299, 307-308, 310-311, 314-316, 320-321, with their notes. Apprentice: 404, 413, 417, 423, 459-461, 486, 495, 550, 559-561.
+
+### Cites held up (C29)
+
+The words moved or added were set beside their pages again: 66 passages, none corrected at that step. Three points where the book disagrees with itself or with another source are written on the entries as "Check:": the founding of New Yorkers for Nixon (October 1959 at 191, mid-November 1959 at 108); Nixon's share on the labor count (268 against *CQ Weekly Report*); the end of Johnson's train (already on the entry).
+
+### Rulings
+
+| Entry | Ruling | Where it went, or its new date | What shows it |
+|---|---|---|---|
+| cal.1960.civil-rights-the-executive-3 | FOLD (words) | cal.1960-02-06.elections-1960-nixon-2 | GC 98; same matter told there |
+| cal.1960.elections-1960-13-2 | FOLD (words) | cal.1960-08.labor | GC 268; same matter told there |
+| cal.1960.elections-1960-14-2 | FOLD (words) | cal.1960-11-09.elections-1960-count-12 | GC 260; same matter told there |
+| cal.1960.elections-1960-15-2 | FOLD (words) | cal.1960.elections-1960-2 | GC 145; same matter told there |
+| cal.1960.elections-1960-2 | SPLIT | cal.1960-10-11.elections-1960-4 (new); the rest stays after the convention | GC 145: meeting of Oct. 11 |
+| cal.1960.elections-1960-chicago | STAY by year | 1960 | GC 276; a study of how the ward organizations work, a state of affairs through the year |
+| cal.1960.elections-1960-chicago-2 | SPLIT | cal.1960-10.elections-1960-chicago (gloss to cal.1960-12-09.elections-1960-chicago) | GC 276; same matter told there |
+| cal.1960.elections-1960-chicago-3 | STAY by year | 1960 | GC 278–79; census figures, a state of affairs through the year |
+| cal.1960.elections-1960-kennedy-10 | FOLD (words) | cal.1960.press-and-broadcasting-3 | GC xv; same matter told there |
+| cal.1960.elections-1960-kennedy-11 | FOLD (words) | cal.1960-09-23.elections-1960-kennedy-15 | GC 24; same matter told there |
+| cal.1960.elections-1960-kennedy-12 | DATE | Aug., late (1960-08) | GC 137; Freedom of Communications p. 77 stands between pp. 75 (Aug. 24) and 78 (Sept. 2) |
+| cal.1960.elections-1960-kennedy-13 | FOLD (words) | cal.1960.elections-1960-kennedy-6 | GC 139–40; same matter told there |
+| cal.1960.elections-1960-kennedy-14 | FOLD (gloss) | cal.1960.press-and-broadcasting-3 | GC 163; same matter told there |
+| cal.1960.elections-1960-kennedy-15 | SPLIT, rest STAY | cal.1960-08-19.elections-1960-kennedy-2 takes the assignment of States | GC 223, 230; Johnson's manner with Southern supporters ran through the whole campaign |
+| cal.1960.elections-1960-kennedy-16 | FOLD (words) | cal.1960-03.elections-1960-primaries-2 | GC 234–35; same matter told there |
+| cal.1960.elections-1960-kennedy-17 | FOLD (words) | cal.1960-11-08.elections-1960-10 | GC 260; same matter told there |
+| cal.1960.elections-1960-kennedy-18 | STAY by year | 1960 | GC 314–15; a course of treatment running from 1953 through the year |
+| cal.1960.elections-1960-kennedy-19 | FOLD (words) | cal.1960-05.elections-1960-4 | GC 217; same matter told there |
+| cal.1960.elections-1960-kennedy-20 | FOLD (gloss) | cal.1960-07.elections-1960 | GC 218; same matter told there |
+| cal.1960.elections-1960-kennedy-21 | FOLD (words) | cal.1960.elections-1960-kennedy-5 | GC 227; same matter told there |
+| cal.1960.elections-1960-kennedy-22 | SPLIT | cal.1960.elections-1960-kennedy-6 and cal.1960-11-05.press-and-broadcasting, cal.1960-07.elections-1960 | GC 229–30; same matter told there |
+| cal.1960.elections-1960-kennedy-23 | STAY by year | 1960 | GC 292; a teenager campaigning across the campaign; the page gives no day |
+| cal.1960.elections-1960-kennedy-24 | FOLD (words) | cal.1960-09.elections-1960-nixon-3 | GC 316; same matter told there |
+| cal.1960.elections-1960-kennedy-25 | STAY by year | 1960 | GC 315–16; the airplane and the money serve the whole campaign |
+| cal.1960.elections-1960-kennedy-26 | DATE | 1960, early (1960) | GC 62; the page places it in the first months, after mid-February's organization |
+| cal.1960.elections-1960-kennedy-6 | STAY, placed | 1960, summer | GC xiii, 73; the line is already placed by season or event |
+| cal.1960.elections-1960-kennedy-7 | FOLD (gloss) | cal.1960-08-19.elections-1960-kennedy-2 | GC 73; same matter told there |
+| cal.1960.elections-1960-kennedy-8 | STAY, placed | 1960, the primaries | GC 74; the line is already placed by season or event |
+| cal.1960.elections-1960-kennedy-9 | FOLD (words) | cal.1960.press-and-broadcasting-3 | GC xv; same matter told there |
+| cal.1960.elections-1960-king | DATE | Feb.–May (1960-02) | GC 220; GA 413; Tyler in the post while the 1960 civil-rights bill was before Congress |
+| cal.1960.elections-1960-king-2 | STAY by year | 1960 | GC 266; registration counts, a state of affairs through the year |
+| cal.1960.elections-1960-nixon | DATE | By Apr. (1960-04) | GC 94; Club newsletter no. 2 is of April (note) |
+| cal.1960.elections-1960-nixon-10 | DATE | 1960, fall (1960) | GC x; "At the height of the 1960 race" |
+| cal.1960.elections-1960-nixon-11 | DATE | Sept.–Oct. (1960-09) | GC xii; White boards the Nixon train; a California train trip in September and the October train both fit |
+| cal.1960.elections-1960-nixon-12 | STAY, placed | 1960, fall | GC 56; the line is already placed by season or event |
+| cal.1960.elections-1960-nixon-13 | FOLD (words) | cal.1960-02-07.elections-1960-nixon | GC 56; same matter told there |
+| cal.1960.elections-1960-nixon-14 | FOLD (words) | cal.1960-02-07.elections-1960-nixon | GC 56; same matter told there |
+| cal.1960.elections-1960-nixon-15 | DATE | 1960, the primaries (1960) | GC 82, 169; "During the primaries" |
+| cal.1960.elections-1960-nixon-16 | DATE | Jan.–Feb. (1960-01) | GC 93; notes cite January and February 1960 items |
+| cal.1960.elections-1960-nixon-17 | DATE | Feb. 6 (1960-02-06) | GC 94; GA 550; GA 550: February; news conference of Feb. 6 in the note |
+| cal.1960.elections-1960-nixon-18 | STAY, placed | 1960, spring | GC 96; the line is already placed by season or event |
+| cal.1960.elections-1960-nixon-19 | DATE | By Feb. 24 (1960-02-24) | GC 98; note cites the Washington Post of Feb. 24 |
+| cal.1960.elections-1960-nixon-20 | DATE | 1960, before the convention (1960) | GC 109; told while Nixon gathers delegates, before the convention |
+| cal.1960.elections-1960-nixon-21 | FOLD (words) | cal.1960-09-02.elections-1960-nixon-3 | GC 233; same matter told there |
+| cal.1960.elections-1960-nixon-22 | FOLD (words) | cal.1960-07-31.elections-1960-nixon-2 | GC 146–47; same matter told there |
+| cal.1960.elections-1960-nixon-23 | FOLD (words) | cal.1960-03.elections-1960-nixon-5 | GC 147; same matter told there |
+| cal.1960.elections-1960-nixon-24 | DATE | By Jan. 11 (1960-01-11) | GC 147; note cites New York World-Telegram, Jan. 11 |
+| cal.1960.elections-1960-nixon-25 | STAY by year | 1960 | GC 149; a restraint kept through the whole campaign; no day for Hoffa's offer |
+| cal.1960.elections-1960-nixon-26 | STAY by year | 1960 | GC 321; a practice of both parties through the campaign, told from Nixon's recollection |
+| cal.1960.elections-1960-nixon-27 | FOLD (words) | cal.1960-07.elections-1960-nixon-2 | GC 191–92; same matter told there |
+| cal.1960.elections-1960-nixon-28 | FOLD (words) | cal.1960-09-14.elections-1960-2 | GC 236–37; same matter told there |
+| cal.1960.elections-1960-nixon-29 | STAY by year | 1960 | GC 230; the Democrats' line of attack through the whole campaign |
+| cal.1960.elections-1960-nixon-3 | FOLD (words) | cal.1960.press-and-broadcasting-13 | GC 227; same matter told there |
+| cal.1960.elections-1960-nixon-30 | FOLD (words) | cal.1960-06.elections-1960-nixon-13 | GC 261; same matter told there |
+| cal.1960.elections-1960-nixon-31 | DATE | Dec. 6 (1960-12-06) | GC 274; the letter is of Dec. 6 (note) |
+| cal.1960.elections-1960-nomination-3 | DATE | By Feb. 22 (1960-02-22) | GC 63–64; note cites Washington Post to Feb. 22 |
+| cal.1960.elections-1960-primaries-2 | STAY, placed | 1960, before the Wisconsin filing | GC 66; the line is already placed by season or event |
+| cal.1960.elections-1960-religion-3 | STAY, placed | 1960, after the conventions | GC 188; the line is already placed by season or event |
+| cal.1960.elections-1960-religion-5 | FOLD (words) | cal.1960-10.elections-1960-religion-4 | GC 269; same matter told there |
+| cal.1960.elections-1960-religion-6 | DATE | By Sept. 12 (1960-09-12) | GC 173; Time of Sept. 12 is the latest thing cited |
+| cal.1960.elections-1960-religion-7 | DATE | By Apr. 18 (1960-04-18) | GC 174; note cites Time, Apr. 18 |
+| cal.1960.elections-1960-religion-8 | DATE | Aug. 25–Sept. 8 (1960-08-25) | GC 178; memos of Aug. 25 to Sept. 8 |
+| cal.1960.elections-1960-religion-9 | STAY by year | 1960 | GC 265; the Jewish vote and population, a state of affairs through the campaign |
+| cal.1960.elections-1960-rockefeller | FOLD (words) | cal.1960-05.elections-1960-rockefeller-4 | GC 108; same matter told there |
+| cal.1960.labor-3 | FOLD (words) | cal.1960.robert-kennedy | GC 140; same matter told there |
+| cal.1960.opinion | DATE | Aug. (1960-08) | GC 144; the poll is taken before Lodge leaves the UN |
+| cal.1960.press-and-broadcasting | STAY by year | 1960 | GC 137, 139–41; what the press showed and hid through the whole campaign |
+| cal.1960.press-and-broadcasting-10 | FOLD (gloss) | cal.1960.press-and-broadcasting-12 | GC 248; same matter told there |
+| cal.1960.press-and-broadcasting-11 | FOLD (gloss) | cal.1960.press-and-broadcasting-12 | GC 248; same matter told there |
+| cal.1960.press-and-broadcasting-12 | STAY by year | 1960 | GC 249; how reporters stood with Nixon through the whole campaign |
+| cal.1960.press-and-broadcasting-13 | DATE | 1960, after the convention (1960) | GC 227; "after the convention" |
+| cal.1960.press-and-broadcasting-3 | STAY by year | 1960 | GC 227; how reporters stood with Kennedy through the whole campaign |
+| cal.1960.press-and-broadcasting-4 | FOLD (gloss) | cal.1960.press-and-broadcasting-3 | GC 227–28; same matter told there |
+| cal.1960.press-and-broadcasting-5 | FOLD (gloss) | cal.1960.press-and-broadcasting-12 | GC 228; same matter told there |
+| cal.1960.press-and-broadcasting-6 | FOLD (words) | cal.1960.press-and-broadcasting-12 | GC 228; same matter told there |
+| cal.1960.press-and-broadcasting-7 | DATE | 1960, the campaign (1960) | GC 247; endorsements are of the campaign |
+| cal.1960.press-and-broadcasting-8 | FOLD (words) | cal.1960.press-and-broadcasting-7 | GC 247–48; same matter told there |
+| cal.1960.press-and-broadcasting-9 | FOLD (words) | cal.1960.press-and-broadcasting-7 | GC 248; same matter told there |
+| cal.1960.transition-and-staff | FOLD (words) | cal.1960-07-01.transition-and-staff-2 | GC 294; same matter told there |
+| cal.1961.economy-4 | FOLD (gloss) | cal.1960-03.economy | GC 267; same matter told there |
+| cal.1961.elections-1960-nixon | DATE | By May 6 (1961-05-06) | GC 289; note cites Chicago Tribune, May 6, 1961 |
+| cal.1961.elections-1960-nixon-2 | DATE | Apr. (1962-04) | GC 320; Booker, Ebony, Apr. 1962 |
+| cal.1961.elections-1960-religion | DATE | 1961, spring (1961) | GC 265; "Several months after the campaign" |
+| cal.1961.press-and-broadcasting-5 | DATE | Oct. 11 (1961-10-11) | GC xiv; Lasky to the editor, Oct. 11, 1961 |
+| cal.1961.press-and-broadcasting-6 | FOLD (gloss) | cal.1960.press-and-broadcasting-13 | GC 227; same matter told there |
+| cal.1961.press-and-broadcasting-7 | DATE | Jan. (1961-01) | GC 247; "Early in 1961", letters of the Eisenhower term |
+| cal.1961.white-house | STAY by year | 1961 | GC 308; Johnson's standing as Vice President through the year |
+| cal.1963.conservative-movement | FOLD (words) | cal.1964-04.conservative-movement | GC 299; same matter told there |
+| cal.1963.elections-1960 | DATE | 1965–67 (1965) | GC 289; Ellsberg served in Saigon 1965-67 while Lodge was ambassador; public fact, not on the page |
+| cal.1965.press-and-broadcasting-2 | FOLD (words) | cal.1965.cuba-bay-of-pigs-2 | GC 310–11; same matter told there |
+| cal.1966.republican-party-2 | DATE | Nov. (1966-11) | GC 307; Eisenhower to Hagerty, November 1966 (note) |
+| cal.1967.civil-rights-the-executive | DATE | July 13 (1967-07-13) | GC 321; note cites the oral history of July 13, 1967 |
+| cal.1967.transition-and-staff-3 | FOLD (words) | cal.1967.civil-rights-the-executive | GC 307; same matter told there |
+| cal.1968.press-and-broadcasting-6 | STAY by year | 1968 | GC 314; the feeling Germond recalls ran through the 1968 campaign |
+
+### Kinds of fault found
+
+1. The same matter already told by a dated or fuller entry, or a detail that belongs on one: 35 entries folded or split with their words.
+2. A judgment or characterization (a reporter's, a friend's, an author's) made its own entry: 10 entries turned into glosses.
+3. Datable from the page, its note or a neighbouring entry but left at the year: 35 entries dated.
+4. Rightly by the year, being true of the whole campaign or year: 19 entries (the Check on each says why).
+5. Already placed by season or event: 7 entries.
+The test for the other Nixon books: take each year-long entry, ask what it describes (a habit, a manner, a view, a count) and search the calendar for the thing; then read the page's note for a date.
+
+### Passed over
+
+Nothing was passed over (C31): every one of the 107 entries has a ruling above. No new matter was entered from the pages beyond the lines the entries already held, except the Oct. 11 entry split out of an existing one.
+
+### Witnesses
+
+None registered. The records the pages cite (Kistiakowsky's diary, Pearson's diary, staff memos, oral histories) were not opened; they stand under "To check:".
+
+### Day order (C15)
+
+No "follows" set: the newly dated entries have no order on their days that the sources show.
+
+### At the merge
+
+- Lines the folds took past 100 words were divided; five entries made: cal.1960.foreign-aid-11 (from cal.1960-05-10.program), cal.1960-09.elections-1960-nixon-8 (from cal.1960-09-14.elections-1960-2), cal.1960.elections-1960-kennedy-38 (from cal.1960.elections-1960-kennedy-5), cal.1960.elections-1960-kennedy-39 (from cal.1960.elections-1960-kennedy-6), cal.1960.elections-1960-52 (from cal.1960.elections-1960-2).
+- cal.1960-11-09.elections-1960-26 (Wicker, 255; DiSalle's one remark) folded into cal.1960-11-09.elections-1960-count-12.

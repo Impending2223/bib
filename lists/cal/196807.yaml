@@ -2181,6 +2181,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 208: 6'
         - 'w.farrell-richard-nixon 342: ?'
         - 'w.black-richard-m-nixon 552: ?'
+        - 'via w.black-richard-m-nixon 553 n.32: B, D'
     tags: [name:chennault-anna, name:bui-diem, name:nixon-richard-m, name:mitchell-john-n, state:ny, city:nyc, a:place:new-york-city, a:polity:rvn]
     short: Chennault and Bùi Diễm
     time_range:
@@ -2688,6 +2689,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 160: 3, 4, 2'
         - 'via w.ambrose-nixon II, 161 n.13: 4, 2'
         - 'w.black-richard-m-nixon 532: 5'
+        - 'via w.black-richard-m-nixon 532 n.18: F'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
     time_range:
       - 1968-07-15T13:00Z
@@ -3671,6 +3673,7 @@ entries:
         - 'via w.ambrose-nixon II, 161 n.14: 7, 5'
         - 'via w.ambrose-nixon II, 163 n.19: 6'
         - 'w.black-richard-m-nixon 532: ?'
+        - 'via w.black-richard-m-nixon 532 n.18: G'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us, name:rockefeller-nelson]
     time_range:
       - 1968-07-18T13:00Z
@@ -8474,7 +8477,12 @@ entries:
         - 'w.chester-american-melodrama 485: 1, 2, 3'
         - 'via x.undated.sears-to-chester-hodgson-page-agnew: 1'
         - 'w.nixon-rn 311–12: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'A close Nixon lieutenant, later: Nixon may have decided on Agnew as early as June; toward its end he stopped thinking of someone from the liberal or conservative wing and came to Miami Beach figuring whom he wanted, and that was Agnew ([[w.witcover-white-knight]], 220).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:sears-john-p, ok:thread-first]
+    aliases: [cal.1968.elections-1968-nixon-33]
   - id: cal.1968-07-31.vietnam-air-war
     when: July 31
     date: '1968-07-31'
@@ -9117,6 +9125,7 @@ entries:
     at: before 1968-07-01
     place: annapolis
     thread: elections-1968-nixon
+    also: [maryland]
     c: 'Annapolis.{5} Nixon meets the Maryland delegation and dines with Agnew: "That guy Agnew is really an impressive fellow. He''s got guts. He''s got a good attitude."{6} Leaving dinner at the governor''s mansion, Nixon: "If I''m elected, I assure you there will be two piano players in the White House." The dinner brings out J. Walter Jones''s "Executive Assembly," $1,000 gifts for Agnew''s political expenses, $35,000 by one report.{2} John Mitchell, Nixon''s old law partner, goes with him.{3} At dinner Mitchell asks Agnew to place Nixon''s name in nomination, implying that a good job would bring serious consideration for the second place; Agnew accepts, and afterwards Nixon and Mitchell agree he would make an excellent running mate.{4}'
     cut_from:
       '5': '1'
@@ -9156,7 +9165,12 @@ entries:
     thread: elections-1968-nixon
     c: 'Nixon writes some 300 Republican leaders for "advice" on a running mate: who would give geographic and philosophic balance; who would campaign best in person and on television; who is best qualified to be President.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 322. Check: the day. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Aides, later: the letters were intraparty public relations; "he just wants to substantiate his own views" and "had no intention of taking that advice"; it is Nixon''s way of making people feel involved, "it doesn''t cost anything, and some people eat it up"; that they got whom they did proves he was not coming at it with an open mind ([[w.witcover-white-knight]], 219).'
     tags: [name:nixon-richard-m]
+    aliases: [cal.1968-07.elections-1968-nixon-18]
   - id: cal.1968-07.elections-1968-republican-nomination-4
     when: July, late
     date: 1968-07
@@ -9407,8 +9421,14 @@ entries:
     place: annapolis
     thread: elections-1968-nixon
     also: [maryland]
-    c: 'The stir brings reporters: Agnew: looters should not be shot if they surrender, but a policeman must stop a fleeing suspect by any means, including shooting; he produces a year-old release to show his views are old, and calls crime a major campaign issue.'
+    follows:
+      - cal.1968-07-30.elections-1968-nixon
+    c: 'The stir brings reporters: Agnew: looters should not be shot if they surrender, but a policeman must stop a fleeing suspect by any means, including shooting; he produces a year-old release to show his views are old, and calls crime a major campaign issue.{1} Candidates are flocking to the crime issue "in droves", he says, knowing the people will no longer put up with a soft line.{2}'
     n: '[[w.witcover-white-knight]], 214–15. Names: Agnew. Check: the day.'
+    src:
+      c: f80922be
+      rows:
+        - 'w.witcover-white-knight 214–15: 1, 2'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-07.elections-1968-nixon-16
     when: July
@@ -9445,36 +9465,24 @@ entries:
         - 'via w.ambrose-nixon II, 163 n.19: 4'
         - 'via w.ambrose-nixon II, 164 n.22: 5'
     tags: [name:nixon-richard-m]
-  - id: cal.1968-07.elections-1968-nixon-18
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: 'By aides, the letters Nixon asked for on running mates are public relations: "He just wants to substantiate his own views," "he had no intention of taking that advice."'
-    n: '[[w.witcover-white-knight]], 219. Names: Nixon.'
-    tags: [name:nixon-richard-m]
   - id: cal.1968-07.elections-1968-nixon-20
     when: July
     date: 1968-07
     thread: elections-1968-nixon
     also: [maryland]
+    follows:
+      - cal.1968-07.elections-1968-nixon-3
     c: 'State Chairman Joseph Dukert will not disclose the members of Agnew''s fund: the information, like military classified data, "could be of help to the other side."'
     n: '[[w.witcover-white-knight]], 220. Names: Dukert, Agnew. Check: the day.'
     tags: [name:joseph-dukert, name:agnew-spiro-t]
-  - id: cal.1968-07.elections-1968-nixon-21
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: 'By an insider, Nixon likes to "discover" strong men: Agnew, "a guy out of nowhere" he had never thought of, strikes him fresh as "a good, strong, tough guy."'
-    n: '[[w.witcover-white-knight]], 221. Names: Nixon, Agnew.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1968-07.elections-1968-nixon-22
     when: July, mid
     date: 1968-07
     at: before 1968-07-11
     thread: elections-1968-nixon
     also: [maryland]
-    c: By Agnew's later account he is approached about placing Nixon's name in nomination; a Nixon staffer reads it as a sign he is "in the finals" and expects him to drop his favorite-son candidacy.
-    n: '[[w.witcover-white-knight]], 222. Names: Agnew, Nixon. Check: the day.'
+    c: By Agnew, later, he is approached in mid-July about placing Nixon's name in nomination; a Nixon staffer takes this as one of the tip-offs that Agnew is "in the finals", and says later they would have been greatly disappointed had he not given up his favorite-son candidacy and supported them.
+    n: '[[w.witcover-white-knight]], 222. Names: Agnew, Nixon.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1968-07.elections-1968-nixon-23
     when: July, before Aug. 2
@@ -9482,11 +9490,11 @@ entries:
     at: before 1968-07-31
     thread: elections-1968-nixon
     also: [maryland]
-    c: Doubtful whether nominating Nixon is wise, with Maryland delegates still for Rockefeller, Agnew asks Democratic Speaker Marvin Mandel, who says that if Nixon will surely win, he had better not slight him.
+    c: Doubtful whether nominating Nixon is politically wise, with important Maryland delegates still for Rockefeller, Agnew asks Democratic Speaker Marvin Mandel, who says that if Agnew is convinced Nixon will be nominated he had better not slight him by refusing.
     n: '[[w.witcover-white-knight]], 222–23. Names: Agnew, Mandel, Rockefeller. Check: the day.'
     tags: [name:agnew-spiro-t, name:mandel-marvin, name:rockefeller-nelson, a:place:maryland]
   - id: cal.1968-07.elections-1968-miami-2
-    when: July
+    when: July, late
     date: 1968-07
     at: before 1968-07-31
     thread: elections-1968-miami
@@ -9511,7 +9519,12 @@ entries:
       - cal.1968-07.elections-1968-nixon-3
     c: 'Nixon, meeting Agnew, likes Agnew''s big, square-jawed confidence: a sort of smarter George Romney.'
     n: '[[w.black-richard-m-nixon]], 534. Names: Nixon, Agnew, Romney.'
+    gloss:
+      title: Commentary
+      text:
+        - 'An insider, later: Nixon liked to "discover" people; he had an impression of Reagan, Volpe or Lindsay, and here was "a guy out of nowhere" he had never thought of, whom he saw with a fresh outlook as "a good, strong, tough guy" ([[w.witcover-white-knight]], 221).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:romney-george-w]
+    aliases: [cal.1968-07.elections-1968-nixon-21]
   - id: cal.1968.elections-1968-nixon-24
     when: July, after the 10th
     date: 1968-07

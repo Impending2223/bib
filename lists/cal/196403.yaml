@@ -6424,6 +6424,7 @@ entries:
         - 'w.black-richard-m-nixon 458–59: ?'
         - 'w.black-richard-m-nixon 459: 8'
         - 'w.wicker-one-of-us 273: ?'
+        - 'via w.black-richard-m-nixon 460 n.22: A, F'
     tags: [primary:1964-03-10, name:lodge-henry-cabot, name:johnson-lyndon-b, name:kennedy-robert-f, name:goldwater-barry-m, name:rockefeller-nelson, name:nixon-richard-m, name:cronkite-walter, name:lodge-george-c, name:stassen-harold-e, name:cotton-norris-h, a:place:new-hampshire]
     short: the primaries, Mar. 10 to June 2 (CQ's returns)
   - id: cal.1964-03-10.specials
@@ -20082,6 +20083,33 @@ entries:
         - 'via w.ambrose-nixon II, 44 n.13: 3, 6'
         - 'via w.ambrose-nixon II, 43 n.11: 7'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, a:place:saigon, a:polity:drv]
+    conflict:
+      - field: src
+        ours:
+          c: 699f541a
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 76–77: 3, 5, 6, 7'
+            - 'w.ambrose-nixon vol. 2, 43: 3, 5, 6, 7'
+            - 'w.farrell-richard-nixon 316: 2'
+            - 'via w.ambrose-nixon II, 44 n.13: 3, 6'
+            - 'via w.ambrose-nixon II, 43 n.11: 7'
+        theirs:
+          c: 699f541a
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 76–77: 1'
+            - 'w.ambrose-nixon vol. 2, 43: 1'
+            - 'w.farrell-richard-nixon 316: 2'
+            - 'via w.ambrose-nixon II, 44 n.13: 1'
+            - 'via w.ambrose-nixon II, 43 n.11: 1'
+        base:
+          c: edb82583
+          rows:
+            - 'w.witcover-resurrection-of-richard-nixon 76–77: 1'
+            - 'w.ambrose-nixon vol. 2, 43: 1'
+            - 'w.farrell-richard-nixon 316: 2'
+            - 'via w.ambrose-nixon II, 44 n.13: A, D'
+            - 'via w.ambrose-nixon II, 43 n.11: E'
+        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03.defense-2
     when: Mar., by the 7th
     date: 1964-03
@@ -20321,8 +20349,8 @@ entries:
     date: 1964-03
     place: towson
     thread: maryland
-    c: Towson. Agnew presses the county council to replace Charles Steinbock on the board of appeals with another Republican; at a private dinner he tells them, some report, that Steinbock rules "by plebescite," yielding to crowds of protesters.
-    n: '[[w.witcover-white-knight]], 111. Names: Agnew, Steinbock.'
+    c: Towson. Agnew presses the county council into replacing Charles Steinbock on the board of appeals with another Republican; at a private dinner he tells them, some report, that Steinbock rules "by plebescite," yielding to crowds of protesters. By the *Sun*, charges that Agnew telephoned Steinbock circulate then, and Agnew concedes he called, he says only to learn future hearing dates.
+    n: '[[w.witcover-white-knight]], 111–12. Names: Agnew, Steinbock.'
     tags: [ok:fields-time, name:agnew-spiro-t, name:charles-steinbock-jr, state:md]
   - id: cal.1964-03.california
     when: Mar., late

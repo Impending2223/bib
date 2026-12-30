@@ -7215,6 +7215,23 @@ entries:
       text:
         - 'HSCA (1979): the committee concluded, from the FBI files and its own field investigation, that the Alton bank robbery was Ray''s most likely source of money while a fugitive before the assassination ([[w.hsca-final-report]], 450).'
     tags: [name:ray-james-earl, state:il, a:place:alton-il]
+  - id: cal.1967.civil-rights-the-executive
+    when: July 13
+    date: '1967-07-13'
+    thread: civil-rights-the-executive
+    also: [transition-and-staff]
+    c: 'Eisenhower, for an oral history: "the worst enemies of the Civil Rights thing have been a great group or section of the Democratic Party, and yet most of our Negroes go and vote Democratic. It''s a strange thing."{1} Kennedy, he says, ignored several problems in the transition, "but there was no unpleasantness of any kind"; as President he did not do his "job well" and never took the "job seriously," taking himself "seriously, and to hell with the job."{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 321; [[w.gellman-campaign-of-the-century]], 307. Check: [[w.gellman-campaign-of-the-century]], 307, gives the summer of 1967 for these remarks and 321 cites the oral history of July 13, 1967; the two are taken for one sitting. Names: Eisenhower, Kennedy.'
+    src:
+      c: 25031c73
+      rows:
+        - 'w.gellman-campaign-of-the-century 321: 1'
+        - 'via w.gellman-campaign-of-the-century 321 n.49: 1'
+        - 'w.gellman-campaign-of-the-century 307: 2'
+        - 'w.gellman-campaign-of-the-century 307: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 307 n.60: 2'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+    aliases: [cal.1967.transition-and-staff-3]
   - id: cal.1967-07-13.saudi-arabia
     when: July 13
     date: '1967-07-13'
@@ -14305,8 +14322,8 @@ entries:
     place: cambridge-md
     thread: civil-disorders
     also: [maryland]
-    c: 'Brown, invited by the Black Action Federation, speaks some forty minutes to several hundred, mostly the young, till nearly ten: "get your guns," take the stores, they should have burned the black elementary school long ago.'
-    n: '[[w.witcover-white-knight]], 159–60. See [[cal.1967-07-24.civil-disorders]]. Names: Brown. Check: the Post''s report, as Witcover quotes it.'
+    c: By the *Washington Post*, Brown, invited by the Black Action Federation, speaks some forty minutes to several hundred, mostly teenagers and young adults, till shortly before ten. He tells them to "get your guns," that "you gotta take over these stores," and, pointing to the black elementary school, that they should have burned it long ago.
+    n: '[[w.witcover-white-knight]], 159–60. See [[cal.1967-07-24.civil-disorders]]. Names: Brown. Check: the Post''s report itself.'
     tags: [name:brown-h-rap]
   - id: cal.1967-07-24.civil-disorders-3
     when: July 24, night
@@ -14319,16 +14336,6 @@ entries:
     n: '[[w.witcover-white-knight]], 160. Names: Brown, Yates, Wroten.'
     tags: [name:brown-h-rap, name:william-b-yates-ii, name:russell-wroten]
     time_zone: America/New_York
-  - id: cal.1967-07-24.civil-disorders-4
-    when: July 24–26
-    date: '1967-07-24'
-    place: cambridge-md
-    thread: civil-disorders
-    also: [maryland]
-    part_of: cal.1967-07-24.civil-disorders
-    c: Agnew's order brings the charges against Brown, of inciting a riot and inciting to burn; the FBI takes him up at the airport as a "fugitive felon."
-    n: '[[w.witcover-white-knight]], 161. Names: Agnew, Rap Brown.'
-    tags: [name:agnew-spiro-t, name:brown-h-rap]
   - id: cal.1967.elections-1968-nixon-5
     when: July 24
     date: '1967-07-24'
@@ -14967,7 +14974,7 @@ entries:
     also: [maryland]
     follows:
       - cal.1967-07-25.civil-disorders-6
-    c: 'Elaine Adams of the Black Action Federation: "They don''t care if we all die." Attorney General Burch climbs on a fire truck and urges it into the burning; the fire is under control by five.'
+    c: 'Elaine Adams, chairwoman of the Black Action Federation: "They don''t care if we all die." Attorney General Burch climbs on a fire truck and urges it into the burning area; the fire is brought under control by five. "This is what they do. They won''t help us," she says.'
     n: '[[w.witcover-white-knight]], 161. Names: Adams, Burch.'
     tags: [name:elaine-adams, name:francis-b-burch]
   - id: cal.1967-07-25.civil-disorders-8
@@ -14978,9 +14985,14 @@ entries:
     also: [maryland]
     follows:
       - cal.1967-07-25.civil-disorders-6
-    c: Agnew, in touch with Colonel Lally, arrives in Cambridge, surveys the damage and blames Brown, "a professional agitator"; he orders Brown's arrest.
+    c: Agnew, in touch with Colonel Lally, arrives in Cambridge, surveys the damage and blames Brown, "a professional agitator"; he orders Brown's arrest.{1} Intelligent citizens of both races, he says, share his grief and perplexity at the senseless destruction.{2} Brown is charged with inciting a riot and inciting to burn, and in a few days the FBI picks him up at Washington National Airport as a "fugitive felon."{3}
     n: '[[w.witcover-white-knight]], 161. See [[cal.1967-07-24.civil-disorders]]. Names: Agnew, Lally, Brown.'
-    tags: [name:agnew-spiro-t, name:robert-j-lally, name:brown-h-rap]
+    src:
+      c: 18136fd4
+      rows:
+        - 'w.witcover-white-knight 161: 1, 2, 3'
+    tags: [name:agnew-spiro-t, name:robert-j-lally, name:brown-h-rap, a:place:washington]
+    aliases: [cal.1967-07-24.civil-disorders-4]
     time_range:
       - 1967-07-25T04:00Z
       - 1967-07-25T10:00Z
@@ -17698,6 +17710,7 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.65: 2'
         - 'via w.ambrose-nixon II, 115 n.29: 3'
         - 'w.black-richard-m-nixon 498: ?'
+        - 'via w.black-richard-m-nixon 499 n.60: A, B'
     gloss:
       title: Commentary
       text:
@@ -19592,22 +19605,34 @@ entries:
     n: '[[w.witcover-white-knight]], 159. Names: Agnew, Wilkins.'
     tags: [name:agnew-spiro-t, name:wilkins-roy]
   - id: cal.1967-07.civil-disorders-2
-    when: July, late
+    when: July, after the 26th
     date: 1967-07
-    at: after 1967-07-24
+    at: after 1967-07-26
     thread: civil-disorders
     also: [maryland]
+    follows:
+      - cal.1967-07-24.civil-disorders
     c: Released on bond, Brown praises Cambridge blacks for "their offensive action" and disappears again.
     n: '[[w.witcover-white-knight]], 161. See [[cal.1967-07-24.civil-disorders]]. Names: Brown.'
     tags: [name:brown-h-rap]
   - id: cal.1967-07.maryland-3
-    when: July–Aug.
+    when: July–Aug., after the riot
     date: 1967-07
+    at: after 1967-07-24
     thread: maryland
     also: [civil-disorders]
-    c: 'Agnew supports "legitimate pressure" by vote and organized action, not crime: burning under the banner of civil rights is arson; the violent may not "sneak" to the conference table, reserved for the Wilkinses, Kings, Youngs and Randolphs, not the Carmichaels, Joneses and Browns.'
+    c: 'Agnew supports "legitimate pressure" by vote and organized action, not crime: burning under the banner of civil rights is arson; the violent may not "sneak" to the conference table, reserved for the Wilkinses, Kings, Youngs and Randolphs, not the Carmichaels, Joneses and Browns.{1} Nor will violence be later forgiven, he says, because the criminal adopts a more reasonable attitude; he commends those of both races who act with restraint and pities the "confused and weak" who excuse the criminals.{2}'
     n: '[[w.witcover-white-knight]], 161–62. Names: Agnew, Wilkins, King, Young, Randolph, Carmichael, Jones, Brown.'
-    tags: [name:agnew-spiro-t, name:wilkins-roy, name:king-martin-luther-jr, name:young-whitney-m-jr, name:randolph-a-philip, name:carmichael-stokely, name:rudolph-t-jones, name:brown-h-rap]
+    src:
+      c: cf989b25
+      rows:
+        - 'w.witcover-white-knight 161–62: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Mandel, Agnew''s successor (Witcover, 1972): "I don''t think there''s a prejudiced bone in his body. . . . I never knew him to be prejudiced about anybody or anything." ([[w.witcover-white-knight]], 162).'
+    tags: [name:agnew-spiro-t, name:wilkins-roy, name:king-martin-luther-jr, name:young-whitney-m-jr, name:randolph-a-philip, name:carmichael-stokely, name:rudolph-t-jones, name:brown-h-rap, name:mandel-marvin]
+    aliases: [cal.1967.maryland-26]
   - id: cal.1967-07.civil-disorders-3
     when: July
     date: 1967-07
@@ -19648,6 +19673,7 @@ entries:
         - 'via w.ambrose-nixon II, 118 n.1: 1'
         - 'via w.ambrose-nixon II, 118 n.2: 2'
         - 'w.black-richard-m-nixon 500, 501: 3, 4'
+        - 'via w.black-richard-m-nixon 502 n.61: D, E'
     tags: [name:goldwater-barry-m, name:tower-john-g, name:kirk-claude-r-jr, name:reagan-ronald, name:nixon-richard-m, a:place:bohemian-grove]
   - id: cal.1967-07.elections-1968-6
     when: July
@@ -19712,6 +19738,11 @@ entries:
       - cal.1967-07.elections-1968
     c: Bohemian Grove. Nixon gives the Lakeside Speech in honor of Hoover, long its speaker, who died in 1964, and concludes that the United States can certainly lead the world to a durable peace if its people have the will.
     n: '[[w.black-richard-m-nixon]], 498. Names: Nixon, Hoover.'
+    src:
+      c: d0323748
+      rows:
+        - 'w.black-richard-m-nixon 498: all'
+        - 'via w.black-richard-m-nixon 499 n.60: B'
     tags: [name:nixon-richard-m, name:herbert-hoover, a:place:bohemian-grove, a:polity:us]
   - id: cal.1967.civil-disorders
     when: July, after the riots

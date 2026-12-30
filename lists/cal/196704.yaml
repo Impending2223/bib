@@ -4397,6 +4397,8 @@ entries:
     date: '1967-04-11'
     thread: elections-1968
     also: [republican-party]
+    follows:
+      - cal.1967-04.elections-1968-republican-nomination-2
     c: 'Rockefeller to McCall, Oregon''s governor, by letter: "if we moderates want to preserve any chance of nominating a candidate who can win, we''d better stay united behind George Romney."{1} His answer to McCall: "I''m out of it"; Romney still runs 10 points ahead of Johnson, and any move to undercut him or spread moderate support would hand the nomination to the other side "on a silver platter." To McCall and Agnew: "under no circumstances will I run."{2}'
     n: '[[w.kabaservice-rule-and-ruin]], 210; [[w.witcover-white-knight]], 184–85. To check: Rockefeller to Tom McCall, Apr. 11, 1967, George Romney Papers, University of Michigan, RA 45 (cited by [[w.kabaservice-rule-and-ruin]], 210 n.78). See [[cal.1967-03-22.elections-1968]]. Names: Rockefeller, McCall, Romney.'
     src:
@@ -15447,8 +15449,13 @@ entries:
     when: Apr.
     date: 1967-04
     thread: elections-1968-republican-nomination
-    c: At the Yale Republican Club Agnew announces he will ask Rockefeller to run, "I think he can win"; nothing against Romney; Rockefeller should not wait like Scranton, and his remarriage "will not have any effect," as his third-term victory proved.
-    n: '[[w.witcover-white-knight]], 183–84. Names: Agnew, Rockefeller, Romney, Scranton. Check: the day.'
+    c: At the Yale Republican Club Agnew announces he will ask Rockefeller to run, "I think he can win"; nothing against Romney; Rockefeller should not wait like Scranton, and his remarriage "will not have any effect," as his third-term victory proved.{1} Rockefeller, he says, is "a tremendously able person" who has done a job "greatly underrated", and he is "tremendously impressed" with him.{2}
+    n: '[[w.witcover-white-knight]], 183–84; [[w.witcover-white-knight]], 184. Names: Agnew, Rockefeller, Romney, Scranton. Check: the day.'
+    src:
+      c: fcf9f0dc
+      rows:
+        - 'w.witcover-white-knight 183–84: 1'
+        - 'w.witcover-white-knight 184: 2'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:romney-george-w, name:scranton-william-w]
   - id: cal.1967-04.elections-1968-republican-nomination-2
     when: Apr., before the 11th
@@ -15460,11 +15467,14 @@ entries:
     n: '[[w.witcover-white-knight]], 184. See [[cal.1967-04-11.elections-1968]]. Names: McCall, Rockefeller.'
     tags: [name:mccall-tom, name:rockefeller-nelson]
   - id: cal.1967-04.elections-1968-republican-nomination-3
-    when: Apr.
+    when: Apr., after the 11th
     date: 1967-04
+    at: after 1967-04-11
     thread: elections-1968-republican-nomination
+    follows:
+      - cal.1967-04-11.elections-1968
     c: 'Agnew will take the case to Rockefeller: he "could be persuaded if there is substantial evidence of a wave"; if convinced he would never run, "I would be rather foolish to continue."'
-    n: '[[w.witcover-white-knight]], 185. Names: Agnew, Rockefeller.'
+    n: '[[w.witcover-white-knight]], 185. The order: after [[cal.1967-04-11.elections-1968]], the order of telling ([[w.witcover-white-knight]], 184–85). Names: Agnew, Rockefeller.'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson]
   - id: cal.1967-04.africa-rhodesia
     when: Apr., late
@@ -15512,3 +15522,26 @@ entries:
     c: Carl Rowan attacks King in *Reader's Digest*. Buckley writes that King is becoming "the Harold Stassen of the civil rights movement."
     n: '[[w.buchanan-greatest-comeback]], 239–40. Names: Rowan, King, Buckley. Check: the year of each; Buchanan gives no date, speaking of King''s standing by the spring of 1968.'
     tags: [name:rowan-carl-t, name:king-martin-luther-jr, name:buckley-william-f-jr]
+  - id: cal.1967.maryland-21
+    when: Apr., after the 23rd
+    date: 1967-04
+    at: after 1967-04-23
+    place: annapolis
+    thread: maryland
+    also: [king, war-opposition]
+    follows:
+      - cal.1967-04-23.war-opposition
+    c: When King announces a summer campaign against the war, Agnew tells a press conference he has completely lost confidence in King; never having had any in Carmichael, "I really haven't lost any."
+    n: '[[w.witcover-white-knight]], 159. Names: Agnew, King, Carmichael. Check: the day.'
+    tags: [name:agnew-spiro-t, name:king-martin-luther-jr, name:carmichael-stokely]
+  - id: cal.1967.maryland-22
+    when: Apr., after the 23rd
+    date: 1967-04
+    at: after 1967-04-23
+    thread: maryland
+    also: [civil-rights-organizations]
+    follows:
+      - cal.1967.maryland-21
+    c: The Interdenominational Alliance wires Agnew that his "intemperate and inconsistent pronouncements" affront and disserve those who backed him when extremism was close to victory; black suspicion mounts of his commitment to civil rights.
+    n: '[[w.witcover-white-knight]], 159. Names: Agnew. Check: the day.'
+    tags: [name:agnew-spiro-t]

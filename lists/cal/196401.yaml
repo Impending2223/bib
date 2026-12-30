@@ -24478,19 +24478,6 @@ entries:
         - 'w.farrell-richard-nixon 318: all'
         - 'via x.1964.nyt-nixon-vietnam-1964-1966: A, B'
     tags: [name:nixon-richard-m, a:place:saigon]
-  - id: cal.1964.civil-rights-the-executive-5
-    when: '1964'
-    date: '1964'
-    thread: civil-rights-the-executive
-    also: [press]
-    c: Simeon Booker writes that Eisenhower's steps (desegregating the capital, bringing a few Negroes into high posts, sending troops to Little Rock) were isolated events in an administration that, unconcerned, "slipped into disfavor with my people."
-    n: '[[w.gellman-president-and-the-apprentice]], 423. Names: Booker, Eisenhower. Check: where Booker writes it.'
-    src:
-      c: 331e81fe
-      rows:
-        - 'w.gellman-president-and-the-apprentice 423: all'
-        - 'via w.gellman-president-and-the-apprentice 423 n.82: all'
-    tags: [name:simeon-booker, name:eisenhower-dwight-d, ok:fields-place, a:place:little-rock]
   - id: cal.1964.alabama-birmingham-2
     when: 1964, late
     date: '1964'
@@ -24716,7 +24703,7 @@ entries:
     place: towson
     thread: maryland
     c: Agnew passes Holofcener over for reappointment to the human relations commission.
-    n: '[[w.witcover-white-knight]], 96. Names: Agnew, Holofcener.'
+    n: '[[w.witcover-white-knight]], 96. Check: the day; the page (96) and the calendar give none closer. Names: Agnew, Holofcener.'
     tags: [name:agnew-spiro-t, name:michael-g-holofcener, state:md]
   - id: cal.1964.maryland-2
     when: 1964 or later
@@ -24724,8 +24711,8 @@ entries:
     place: baltimore-county-md
     thread: maryland
     also: [desegregation-public-places, crime-and-hijacking]
-    c: 'Catonsville. CORE demonstrates nightly at a roller rink and telegraphs Agnew that police are brutal; he has the commission investigate, then withdraws the matter, and within days says there is no evidence: by Iglehart''s account the police expected him to back them.'
-    n: '[[w.witcover-white-knight]], 97. Names: Agnew, Iglehart. Check: the year.'
+    c: Catonsville. By Iglehart's account, CORE demonstrates nightly at a roller rink and telegraphs Agnew that police are brutal; he has the commission investigate, then withdraws the matter, and within days says there is no evidence. The police had expected him to back them.
+    n: '[[w.witcover-white-knight]], 97. Names: Iglehart, Agnew. Check: the year.'
     tags: [name:agnew-spiro-t, name:francis-iglehart, state:md]
   - id: cal.1964.maryland-3
     when: 1964 or later
@@ -24733,6 +24720,8 @@ entries:
     place: baltimore-county-md
     thread: maryland
     also: [desegregation-public-places]
+    follows:
+      - cal.1964.maryland-2
     c: Agnew charges that King encouraged arrested rink demonstrators to "go limp"; King calls it "a bald lie." A week later Agnew faults him for passing to police a complaint of brutality he had not seen. The commission finds for King. Agnew cites a $25 gift to CORE, which King says was his sons'.
     n: '[[w.witcover-white-knight]], 98–99. Names: Agnew, King. Check: the year.'
     gloss:
@@ -24746,20 +24735,20 @@ entries:
     place: towson
     thread: maryland
     also: [desegregation-public-places]
-    c: Towson. On word that Dundalk black students will demonstrate at the courthouse, the county office building is filled with uniformed police and two vans stand by; Agnew sits Iglehart outside his office to mediate. About a dozen youths of 14 to 17 parade quietly with signs.
+    c: Towson. By Iglehart's account, on word that Dundalk black students will demonstrate at the courthouse, the county office building fills with uniformed police and two vans stand by; Agnew has Iglehart sit outside his office to mediate. About a dozen high-school youths, about 14 to 17, parade quietly with signs.
     n: '[[w.witcover-white-knight]], 98. Names: Agnew, Iglehart. Check: the year; toward the end of Iglehart''s term.'
     tags: [name:agnew-spiro-t, name:francis-iglehart, state:md]
   - id: cal.1964.elections-1964-5
-    when: 1964, spring
+    when: 1964, before the May primary
     date: '1964'
-    at: before 1964-03-20
+    at: before 1964-05-19
     place: maryland
     thread: elections-1964
     also: [desegregation-public-places, maryland]
-    c: 'Disturbed by Wallace''s threat in the Democratic primary, Agnew speaks at a testimonial dinner for Senator Brewster: many Marylanders angry at lie-ins and false charges of police brutality threaten to turn to Wallace; do not encourage bigotry by backing him; vote Brewster and show displeasure with Johnson in November. Calm moderates of both races are needed.{1} He is on the winning side only just, Wallace taking 43 percent.{2}'
-    n: '[[w.witcover-white-knight]], 103, 119. Names: Agnew, Brewster, Wallace, Johnson. Check: the day; before the May 19 primary.'
+    c: 'Disturbed by Wallace''s threat in the Democratic primary, Agnew speaks at a testimonial dinner for Senator Brewster: many Marylanders angry at lie-ins and false charges of police brutality threaten to turn to Wallace; do not encourage bigotry by backing him; vote Brewster and show displeasure with Johnson in November. Calm moderates of both races are needed.{1} Brewster wins the May 19 primary.{2}'
+    n: '[[w.witcover-white-knight]], 103, 119. Names: Agnew, Brewster, Wallace, Johnson. Check: the day, between Wallace''s entry and the May 19 primary.'
     src:
-      c: 739bd418
+      c: 790167c4
       rows:
         - 'w.witcover-white-knight 103: 1'
         - 'w.witcover-white-knight 119: 2'
@@ -24788,8 +24777,8 @@ entries:
     place: baltimore-county-md
     thread: maryland
     also: [conservative-movement]
-    c: Baltimore County. Wallace states-rights groups and the Birch Society crusade against urban renewal, old-line Democrats joining. Agnew raises money from his campaign givers for it and spends it on it, by Moore's account; a Democrat calls to him, "Agnew, we're going to get you on this one."
-    n: '[[w.witcover-white-knight]], 104–05. Names: Agnew, Moore, Wallace.'
+    c: Baltimore County. Wallace states-rights groups and the Birch Society crusade against urban renewal, old-line Democrats joining. By Scott Moore, Agnew raises money from his campaign givers for it and spends it on it. By Dutch Moore, a prominent Democrat calls to Agnew outside the courthouse, "Agnew, we're going to get you on this one."
+    n: '[[w.witcover-white-knight]], 104–05. Names: Agnew, Scott Moore, Dutch Moore, Wallace. Check: the day; the page (104–05) and the calendar give none closer.'
     tags: [name:agnew-spiro-t, name:e-scott-moore, name:ormsby-s-moore, state:md, name:wallace-george-c]
   - id: cal.1964.maryland-7
     when: 1964, by November
@@ -24817,14 +24806,14 @@ entries:
     follows:
       - cal.1964.maryland-8
     c: 'Agnew denounces the meeting''s "veiled threats, fearmongering and appeals to bias": Cockey reached "a new pinnacle of bigotry" on Wahbe''s ancestry; "I congratulate Mr. Cockey on being able to be born in the United States."'
-    n: '[[w.witcover-white-knight]], 105–06. Names: Agnew, Cockey, Wahbe.'
+    n: '[[w.witcover-white-knight]], 105–06. Check: the day; the page (105–06) and the calendar give none closer. Names: Agnew, Cockey, Wahbe.'
     tags: [name:agnew-spiro-t, name:joshua-a-cockey, name:vladimir-a-wahbe, state:md, a:polity:us]
   - id: cal.1964.maryland-10
     when: '1964'
     date: '1964'
     place: towson
     thread: maryland
-    c: State Representative Bernard J. Medairy of Towson writes Agnew against urban renewal, on property rights and taxpayers paying developers' cost, and that the land could be developed privately; he owns property subject to sale. Agnew answers that he sees nothing wrong with the program.
+    c: State Representative Bernard J. Medairy of Towson, by his later account, writes Agnew against urban renewal, on property rights and taxpayers paying developers' cost, the land being open to private development; Agnew answers that he sees nothing wrong with the program. Medairy owns property subject to sale.
     n: '[[w.witcover-white-knight]], 106. Names: Medairy, Agnew. Check: the year.'
     tags: [name:bernard-j-medairy, name:agnew-spiro-t, state:md]
   - id: cal.1964.maryland-11
@@ -24832,8 +24821,8 @@ entries:
     date: '1964'
     place: baltimore-county-md
     thread: maryland
-    c: Baltimore County voters reject Agnew's urban renewal bond issue of $3.8 million, three to two. Agnew, in New York with Scott Moore, rants at the voters' stupidity and next morning at the New York Hilton raises hell with them to the press; for two weeks he blasts opponents.
-    n: '[[w.witcover-white-knight]], 105–07. Names: Agnew, Moore. Check: the day of the vote.'
+    c: Baltimore County voters reject Agnew's urban renewal bond issue of $3.8 million, three to two. By Scott Moore, with him in New York that night, Agnew rants at the voters' stupidity, next morning at the New York Hilton raises hell with them to the press, and for two weeks blasts opponents.
+    n: '[[w.witcover-white-knight]], 105–07. Names: Agnew, Scott Moore. Check: the day of the vote.'
     tags: [name:agnew-spiro-t, name:e-scott-moore, state:md, a:place:new-york-city]
   - id: cal.1964.maryland-12
     when: '1964'
@@ -24842,7 +24831,7 @@ entries:
     thread: maryland
     also: [desegregation-public-places]
     c: Agnew presses a public-accommodations bill in the county council in return for CORE's pledge to suspend picketing of segregated places; the council postpones, and Agnew charges it with "breaking faith." He also endorses the statewide law referred to the voters as justice and "high principle." The county bill passes narrowly, then loses in a referendum conservative groups force.
-    n: '[[w.witcover-white-knight]], 108–09. Names: Agnew.'
+    n: '[[w.witcover-white-knight]], 108–09. Check: the day; the page (108–09) and the calendar give none closer. Names: Agnew.'
     tags: [name:agnew-spiro-t, state:md]
   - id: cal.1964.maryland-13
     when: 1964, mid
@@ -24852,7 +24841,7 @@ entries:
     thread: maryland
     also: [open-housing]
     c: 'Towson. The human relations commission, under Iglehart, unanimously asks Agnew and the council for a committee with Baltimore city to study open housing. Agnew refuses: occupancy cannot be legislated without invading constitutional privacy. Councilman Wallace A. Williams praises it: if he sticks to it he can be elected governor.'
-    n: '[[w.witcover-white-knight]], 108. Names: Agnew, Iglehart, Williams.'
+    n: '[[w.witcover-white-knight]], 108. Check: the day; the page (108) and the calendar give none closer. Names: Agnew, Iglehart, Williams.'
     tags: [name:agnew-spiro-t, name:francis-iglehart, name:wallace-a-williams, state:md, a:place:baltimore]
   - id: cal.1964-01.elections-1964-14
     when: Jan.
@@ -24882,7 +24871,7 @@ entries:
     thread: maryland
     also: [elections-1964, republican-party]
     c: Against Fife Symington's Goldwater delegation Agnew plans a $25-a-plate testimonial dinner for early May to fund the primary for delegates; tickets sold, he cancels it on winning from Symington a coalition delegation uncommitted to any candidate.
-    n: '[[w.witcover-white-knight]], 118. Names: Agnew, Symington.'
+    n: '[[w.witcover-white-knight]], 118. Check: the day; the page (118) and the calendar give none closer. Names: Agnew, Symington.'
     tags: [name:agnew-spiro-t, name:symington-j-fife-jr]
   - id: cal.1964.maryland-15
     when: 1964, after the dinner
@@ -24893,27 +24882,9 @@ entries:
     also: [republican-party]
     follows:
       - cal.1964.maryland-14
-    c: Hurd resigns as county chairman, charging that Agnew builds a liberal organization around the regular party and that the canceled dinner took in an estimated $30,000, "his war chest in 1966." He demands to know where the money went.
-    n: '[[w.witcover-white-knight]], 119. Names: Hurd, Agnew.'
+    c: Hurd resigns as county chairman, charging that Agnew builds a liberal organization around the regular party. He puts the canceled dinner's take at $30,000, says it "is being used for his [Agnew's] war chest in 1966," and demands to know where the money went.
+    n: '[[w.witcover-white-knight]], 119. Check: the day; the page (119) and the calendar give none closer. Names: Hurd, Agnew.'
     tags: [name:eliot-p-hurd, name:agnew-spiro-t, ok:fields-time]
-  - id: cal.1964.elections-1968-wallace
-    when: 1964, after the convention, to 1968
-    date: '1964'
-    at: after 1964-08-01
-    thread: elections-1968-wallace
-    also: [maryland]
-    c: 'Wallace long afterward claims that only chicanery denied him the Maryland primary of 1964; in the 1968 campaign he tells crowds again and again of election night: "any time they say they gonna re-cap-it-u-late on you, you better watch out!"'
-    n: '[[w.witcover-white-knight]], 119. Names: Wallace.'
-    tags: [name:wallace-george-c, a:place:maryland]
-  - id: cal.1964.elections-1964-primaries-2
-    when: 1964, after the Cleveland governors
-    date: '1964'
-    at: after 1964-06-01
-    thread: elections-1964-primaries
-    also: [republican-party]
-    c: Nixon, professing disinterest, quietly fuels stop-Goldwater efforts in hope the party will turn to him, and antagonizes everybody.
-    n: '[[w.witcover-white-knight]], 119. Names: Nixon. Check: the time within the year.'
-    tags: [name:nixon-richard-m]
   - id: cal.1964.elections-1964-primaries-3
     when: 1964, spring
     date: '1964'
@@ -25041,9 +25012,13 @@ entries:
     at: after 1964-11-01
     place: towson
     thread: maryland
-    c: 'Agnew''s county future looks dim: urban renewal beaten, the public-accommodations bill barely passed and headed to a referendum it loses, integrationists and segregationists on him, dump-site protests, an income-tax grouse, a county still heavily Democratic with its split easing.'
-    n: '[[w.witcover-white-knight]], 121. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
+    c: Agnew's plan to replace the county's three landfill dumps with incinerators meets sharp neighborhood protest in all three areas; his bid for a State law letting localities levy an income tax has taxpayers grousing. Mike Birmingham has died, easing the Democrats' split.
+    n: '[[w.witcover-white-knight]], 121. Names: Agnew, Birmingham. Check: the day of Birmingham''s death.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): by the end of 1964 Agnew''s future in the county looked dim: urban renewal beaten, the public-accommodations bill barely passed and facing a referendum, integrationists and segregationists both on him, the county still heavily Democratic. ([[w.witcover-white-knight]], 121).'
+    tags: [name:agnew-spiro-t, name:michael-j-birmingham, a:place:birmingham]
   - id: cal.1964.maryland-17
     when: 1964, end
     date: '1964'
@@ -25060,7 +25035,7 @@ entries:
     place: saigon
     thread: elections-1968-nixon
     c: 'Nixon and Lodge, cool since 1960, first talk in over two years in Lodge''s Saigon office: Lodge says the stories of afternoon naps in the 1960 campaign "weren''t true"; Nixon only stares, a long silence, by an aide present.'
-    n: '[[w.witcover-white-knight]], 218–19. Names: Nixon, Lodge. Check: the year, between 1963 and 1967, Lodge ambassador.'
+    n: '[[w.witcover-white-knight]], 218–19. Names: Nixon, Lodge. See [[cal.1964-04.vietnam-8]]. Check: the year, between 1963 and 1967, Lodge ambassador; whether this is the talk of spring 1964.'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, ok:fields-time, a:place:saigon]
   - id: cal.1964.elections-1964-8
     when: '1964'
@@ -25357,6 +25332,15 @@ entries:
     c: The Romanian leadership in effect wrecks the holding of a meeting of the Warsaw Treaty's Political Consultative Committee; by the mid-1960s its sabotage has paralyzed the body.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1139 n.5 (the editors'' note). Made public: 2003.'
     tags: [polity:ro, ok:fields-place]
+  - id: cal.1965.elections-1968-republican-nomination-4
+    when: 1964, after Nov. 5
+    date: '1964'
+    at: after 1964-11-05
+    thread: elections-1968-republican-nomination
+    also: [republican-party]
+    c: 'Murray Kempton, the columnist, on Nixon''s calling Rockefeller a "spoilsport" and "party divider": Nixon seeks "to bind up the wounds of the Republican Party with a tourniquet around the neck of Nelson Rockefeller."'
+    n: '[[w.witcover-white-knight]], 182. Names: Nixon, Rockefeller, Kempton. See [[cal.1964-11-05.republican-party]]. Check: the day of the column.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:kempton-murray]
   - id: cal.1964.white-house
     when: 1964, early
     date: '1964'

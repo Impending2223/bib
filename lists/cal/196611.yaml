@@ -445,7 +445,7 @@ entries:
     place: essex-md
     thread: maryland
     also: [elections-1966]
-    c: 'Essex, a week out. Agnew, hoarse: his only goal is "to expose George P. Mahoney for the fraud he is"; the State must not be ruled by "a devil" with a pitchfork of bigotry and hatred. By Wilner, appalled, it was mean, and some walk out.'
+    c: 'Essex, a week before the election. Agnew, hoarse: his only goal is "to expose George P. Mahoney for the fraud he is"; the State must not be controlled by "a devil" holding a pitchfork of bigotry and hatred. By Ron Wilner''s later account he is appalled: it is mean, and some walk out, one saying, "I didn''t come here to hear that."'
     n: '[[w.witcover-white-knight]], 147. Names: Agnew, Mahoney, Wilner. Check: the day.'
     tags: [name:agnew-spiro-t, name:mahoney-george-p, name:ron-wilner, a:place:essex-md]
   - id: cal.1966-11-01.elections-1966-2
@@ -875,8 +875,12 @@ entries:
     also: [elections-1966]
     follows:
       - cal.1966-11-01.maryland
-    c: 'Agnew regrets "devil" but explains a devil as a tempter of mankind: Mahoney tempts men to their baser impulses; he is not a force of evil but misguided. Quoting reports of Mahoney''s racial accent in speeches, he asks, "Whose accent will he use next?"'
+    c: 'Agnew regrets "devil" but explains a devil as a tempter of mankind: Mahoney tempts men to their baser impulses; he is not a force of evil but misguided. Quoting reports of Mahoney''s racial accent in speeches, he asks, "Whose accent will he use next?"{1} Mahoney, he says, would have man retreat into himself and forget his duties to his fellow-men and community.{2}'
     n: '[[w.witcover-white-knight]], 147. Names: Agnew, Mahoney. Check: the day.'
+    src:
+      c: 4038c92c
+      rows:
+        - 'w.witcover-white-knight 147: 1, 2'
     tags: [name:agnew-spiro-t, name:mahoney-george-p]
   - id: cal.1966-11-02.elections-1966-2
     when: Nov. 2
@@ -3070,7 +3074,7 @@ entries:
     date: '1966-11-07'
     thread: maryland
     also: [elections-1966]
-    c: After Mahoney's taped talk Agnew, live on television ("I'm not reading from any idiot card"), regrets the personal attacks of the final weeks, necessary to jar the electorate from lethargy.
+    c: After Mahoney's taped talk Agnew, live on television ("I'm not reading from any idiot card"), regrets the personal attacks of the final weeks but says they were necessary to jar the electorate out of its lethargy.
     n: '[[w.witcover-white-knight]], 148. Names: Agnew, Mahoney.'
     tags: [name:agnew-spiro-t, name:mahoney-george-p]
   - id: cal.1966-11-06.elections-1966-6
@@ -3638,7 +3642,12 @@ entries:
         - 'w.buchanan-greatest-comeback 249: ?'
         - 'w.witcover-white-knight 149: 1, 2, 3'
         - 'w.carter-politics-of-rage-1995 330–31: 4'
-    tags: [state:md, city:baltimore, name:agnew-spiro-t, name:mahoney-george-p, name:pressman-hyman-a, a:place:maryland, a:place:baltimore]
+    gloss:
+      title: Commentary
+      text:
+        - 'Agnew (as Vice-President, in Witcover, 1972): the anti-Mahoney vote was critical for him, with liberals who probably would not have backed him against Sickles, though he is not at all sure he would not have beaten Sickles by joining Mahoney''s voters to the Republicans; Mahoney "demagogued it up," avoided the debates and was feared as a bigot ([[w.witcover-white-knight]], 149).'
+    tags: [state:md, city:baltimore, name:agnew-spiro-t, name:mahoney-george-p, name:pressman-hyman-a, a:place:maryland, a:place:baltimore, name:sickles-carlton-r]
+    aliases: [cal.1969.maryland]
     time_range:
       - 1966-11-09T00:00Z
       - 1966-11-09T07:00Z
@@ -5306,7 +5315,7 @@ entries:
     also: [elections-1966]
     follows:
       - cal.1966-11-08.maryland
-    c: 'His 48th birthday. Agnew, at a press conference: not to say his election has national significance, "I have difficulty imagining myself as a national leader." At a luncheon Bud Hammerman presents him as a man someday to be introduced "as President."'
+    c: 'Agnew''s 48th birthday. At a press conference he says he would not want to say his election has national significance: "I have difficulty imagining myself as a national leader, and sometimes I have difficulty imagining myself as a state leader." At a luncheon Bud Hammerman presents him as a man someday to be introduced "as President."'
     n: '[[w.witcover-white-knight]], 149. Names: Agnew, Hammerman.'
     tags: [name:agnew-spiro-t, name:i-h-hammerman, ok:fields-time]
   - id: cal.1966-11-09.elections-1968
@@ -5906,7 +5915,6 @@ entries:
     when: Nov. 10
     date: '1966-11-10'
     thread: press
-    aliases: [cal.1966.press-and-broadcasting-6]
     c: Witcover, who traveled with Nixon in 1966 when no other reporter did, tells Buchanan he is owed one last interview; Buchanan persuades Nixon to let him ride to the airport.
     n: '[[w.buchanan-greatest-comeback]], 111. Made public: 2014 ([[w.buchanan-greatest-comeback]], 111). Names: Witcover, Buchanan, Nixon.'
     gloss:
@@ -5914,6 +5922,7 @@ entries:
       text:
         - 'Buchanan (2014): persuading Nixon to give Witcover the ride was a decision Nixon made at his urging that "came back to bite us." ([[w.buchanan-greatest-comeback]], 111).'
     tags: [name:witcover-jules, name:buchanan-patrick-j, name:nixon-richard-m]
+    aliases: [cal.1966.press-and-broadcasting-6]
   - id: cal.1966-11-11.vietnam
     when: Nov. 11
     date: '1966-11-11'
@@ -14955,12 +14964,12 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 216. Check: the date. Names: Goldwater, Nixon, Reagan.'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:reagan-ronald]
   - id: cal.1966-11.maryland
-    when: Nov., before the 8th
+    when: Nov., the last week
     date: 1966-11
-    at: before 1966-11-08
+    at: after 1966-11-01
     thread: maryland
     also: [elections-1966]
-    c: In the last week Agnew adds the Minutemen to the Klan behind Mahoney, showing their mailed flyer, "Don't let George do it alone," which holds those against forced housing no bigots and lets Pressman and Spiro fight over the liberal and Negro vote.
+    c: In the last week Agnew adds the Minutemen to the Klan behind Mahoney, showing a mailed flyer, "Don't let George do it alone," that tells those against forced housing not to be put off by being called bigots and says to let Pressman and Spiro fight over the liberal and Negro vote.
     n: '[[w.witcover-white-knight]], 147. Names: Agnew, Mahoney, Pressman.'
     tags: [name:agnew-spiro-t, name:mahoney-george-p, name:pressman-hyman-a]
   - id: cal.1966-11.maryland-2
@@ -14980,7 +14989,7 @@ entries:
     also: [elections-1966, crime-and-hijacking]
     follows:
       - cal.1966-11.maryland-2
-    c: 'Mahoney to an all-white audience: police told to go easy on "certain people" will be told to "hit first, fire first"; Baltimore is so crime-ridden people fear going to church; judges soft on rape destroy the State, and he will talk to them.'
+    c: Mahoney tells an all-white audience that police have been told to treat certain people "with kid gloves" and will be told to "hit first, fire first." Of Baltimore he says people are afraid to go to church on Sundays, and that judges who give small sentences for rape are destroying the State, and he will talk to them. He says he will take care of those who think they can do anything they want, and that police are told not to protect themselves and to wait until they are shot before they move.
     n: '[[w.witcover-white-knight]], 147–48. Names: Mahoney.'
     tags: [name:mahoney-george-p, a:place:baltimore]
   - id: cal.1966-11-08.elections-1968-nixon-2
@@ -15047,7 +15056,6 @@ entries:
     date: 1966-11
     at: after 1966-11-08
     thread: press
-    aliases: [cal.1966.press-and-broadcasting-5]
     also: [elections-1968-nixon]
     c: From the election into February, letters signed by Nixon thank publishers, editorial editors, columnists and reporters for coverage of the campaign; many local newsmen outside the big cities write Nixon private encouragement.
     n: '[[w.buchanan-greatest-comeback]], 104. Made public: 2014 ([[w.buchanan-greatest-comeback]], 104). Names: Nixon, Buchanan.'
@@ -15056,3 +15064,16 @@ entries:
       text:
         - 'Buchanan (2014): "Beneath the gaze of the national press, we were seeding the ground of what we would come to call Middle America." ([[w.buchanan-greatest-comeback]], 104).'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+    aliases: [cal.1966.press-and-broadcasting-5]
+  - id: cal.1966.republican-party-2
+    when: Nov.
+    date: 1966-11
+    thread: republican-party
+    c: Six years after the election Eisenhower criticizes the new "personality cult" that belittles his administration's achievements; Hagerty holds that he is deeply distressed by the partisan tendency to "equate oratorical strength with editorial bombast" and "achievement with exaggerated use of the vertical pronoun."
+    n: '[[w.gellman-campaign-of-the-century]], 307. Names: Eisenhower, Hagerty.'
+    src:
+      c: 63ffe3e6
+      rows:
+        - 'w.gellman-campaign-of-the-century 307: all'
+        - 'via w.gellman-campaign-of-the-century 307 n.59: all'
+    tags: [name:eisenhower-dwight-d, name:hagerty-james-c]

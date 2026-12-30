@@ -13731,16 +13731,22 @@ entries:
     date: '1960-08-19'
     thread: elections-1960-kennedy
     also: [democratic-party]
-    c: 'Kennedy announces that Smathers, his friend, will be assistant to the Democratic National Chairman and campaign manager for "11 Southern states plus Texas and Oklahoma." He: accepting "does not in any way mean that I express approval of the Democratic platform nor indirect support of the Republican platform. Both of them are obnoxious and unrepresentative."'
-    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. [[w.gellman-campaign-of-the-century]], 136. Names: Smathers, Kennedy.'
+    c: 'Kennedy announces that Smathers, his friend, will be assistant to the Democratic National Chairman and campaign manager for "11 Southern states plus Texas and Oklahoma."{1} He: accepting "does not in any way mean that I express approval of the Democratic platform nor indirect support of the Republican platform. Both of them are obnoxious and unrepresentative."{2} The campaign lets Johnson run Texas and puts Smathers in charge of the other Southern States; Johnson has one joint appearance with Kennedy outside Texas.{3}'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. [[w.gellman-campaign-of-the-century]], 136; [[w.gellman-campaign-of-the-century]], 230; [[w.gellman-campaign-of-the-century]], 73. Names: Smathers, Kennedy, Pearson, Douglas.'
     src:
-      c: 73b1266c
+      c: 6f11d243
       rows:
-        - 'w.cq-weekly-report Sept. 2, 1960, 1524: all'
-        - 'w.gellman-campaign-of-the-century 136: A'
-        - 'via w.gellman-campaign-of-the-century 136 n.22: A'
-    tags: [name:smathers-george-a, state:fl, name:kennedy-john-f, a:place:texas, a:place:oklahoma]
-    aliases: [cal.1960-08-19.elections-1960-kennedy-3]
+        - 'w.cq-weekly-report Sept. 2, 1960, 1524: 1, 2'
+        - 'w.gellman-campaign-of-the-century 136: 1'
+        - 'via w.gellman-campaign-of-the-century 136 n.22: 1'
+        - 'w.gellman-campaign-of-the-century 230: 3'
+        - 'w.gellman-campaign-of-the-century 73: 1, 2, 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Drew Pearson, in his diary, noted: "When Kennedy wants a girl in Miami, [Senator George] Smathers produces her"; Justice Douglas, as Pearson records him, called Smathers a good-time boy who had a bad influence on Kennedy, worth something only for getting a girl in Miami ([[w.gellman-campaign-of-the-century]], 73).'
+    tags: [name:smathers-george-a, state:fl, name:kennedy-john-f, a:place:texas, a:place:oklahoma, name:pearson-drew, name:douglas-william-o, ok:fields-place]
+    aliases: [cal.1960-08-19.elections-1960-kennedy-3, cal.1960.elections-1960-kennedy-7]
   - id: cal.1960-08-19.georgia
     when: Aug. 19
     date: '1960-08-19'
@@ -17800,6 +17806,7 @@ entries:
         - 'w.aitken-nixon ch. 14 at n.32: 2'
         - 'w.black-richard-m-nixon 401: 3'
         - 'via w.gellman-campaign-of-the-century 155 n.59: 3, 4'
+        - 'via w.black-richard-m-nixon 401 n.28: A'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:hess-stephen, name:eisenhower-john-s-d, name:whitman-ann-c, name:woods-rose-mary]
   - id: cal.1960-08-25.elections-1960-nixon-3
     when: Aug. 25
@@ -17945,6 +17952,18 @@ entries:
     c: The Saigon embassy proposes encouraging France to approach Sihanouk on border controls, the first of a series of cables.
     n: '[FRUS 1961–63, XXIII, doc. 71](https://history.state.gov/historicaldocuments/frus1961-63v23/d71) (the telegram''s last paragraph and n.6: cable 466). Made public: FRUS 1961–63, XXIII (1994). To check: FRUS 1958–60, I, 541–44 (cited by FRUS 1961–63, XXIII, doc. 71 n.6). Names: Sihanouk.'
     tags: [name:norodom-sihanouk, a:place:saigon, a:polity:fr]
+  - id: cal.1960.elections-1960-religion-8
+    when: Aug. 25–Sept. 8
+    date: '1960-08-25'
+    thread: elections-1960-religion
+    c: 'Nixon works quietly to have prominent Catholics serve on his campaign committees and to have that known: his public relations advisers are to give out, to the Catholic press above all, the names of Catholics on his staff, even stenographers such as the receptionist Betty McVey.'
+    n: '[[w.gellman-campaign-of-the-century]], 178. To check: Woods to Irwin, Aug. 25, and memo, Aug. 29, B 371, Series 320, Nixon Library; memo, Sept. 8, 1960, Finch papers (cited by [[w.gellman-campaign-of-the-century]], 178 n.36). Names: McVey, Nixon.'
+    src:
+      c: d38b7c51
+      rows:
+        - 'w.gellman-campaign-of-the-century 178: all'
+        - 'via w.gellman-campaign-of-the-century 178 n.36: all'
+    tags: [name:nixon-richard-m, name:betty-mcvey]
   - id: cal.1960-08-26.latin-america
     when: Aug. 26
     date: '1960-08-26'
@@ -24436,10 +24455,20 @@ entries:
     when: Aug.
     date: 1960-08
     thread: labor
-    also: [elections-1960]
-    c: 'The AFL-CIO''s political committee releases its count of the candidates'' votes since 1947: Kennedy "right" 91.6 percent of 131 votes labor held crucial, Nixon 13 percent of 77; on strictly labor issues Kennedy all 22, Nixon none of eight.'
-    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy, Nixon.'
-    tags: [name:kennedy-john-f, name:nixon-richard-m]
+    also: [elections-1960-kennedy]
+    c: 'The AFL-CIO''s political committee releases its count of the candidates'' votes since 1947: Kennedy "right" 91.6 percent of 131 votes labor held crucial, Nixon 13 percent of 77; on strictly labor issues Kennedy all 22, Nixon none of eight.{1} Walter Reuther often speaks at Kennedy''s rallies, and the AFL-CIO''s Committee on Political Education registers voters, distributes pamphlets, raises money and turns out votes.{2}'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. [[w.gellman-campaign-of-the-century]], 268. Check: [[w.gellman-campaign-of-the-century]], 268, has Nixon "wrong" 76.6 percent of the time; CQ has him right 13 percent. Names: Kennedy, Nixon, Reuther.'
+    src:
+      c: '94169676'
+      rows:
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 1'
+        - 'w.gellman-campaign-of-the-century 268: 2'
+        - 'w.gellman-campaign-of-the-century 268: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 268 n.84a: 2'
+        - 'via w.gellman-campaign-of-the-century 268 n.84b: 2'
+        - 'via w.gellman-campaign-of-the-century 268 n.84c: 2'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:reuther-walter]
+    aliases: [cal.1960.elections-1960-13-2]
   - id: cal.1960-08-31.latin-america-12
     when: Aug. 31
     date: '1960-08-31'
@@ -25076,3 +25105,28 @@ entries:
     c: 'Senate Finance, after rejecting three plans built on social security, votes 12–4 for a grant program akin to the Administration''s: federal payments of 50 to 80 percent for medical benefits to people on public assistance and a new class of the ''medically indigent.'''
     n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12. Check: the day; CQ dates the report to the Senate Aug. 19.'
     tags: [i:place:washington]
+  - id: cal.1960.elections-1960-kennedy-12
+    when: Aug., late
+    date: 1960-08
+    at: after 1960-08-24
+    thread: elections-1960-kennedy
+    c: Asked whether his father, who has stayed out of sight, has withdrawn from the campaign as too "controversial," Kennedy says he is "not going to participate actively in the campaign. . . . But I will be talking to him, frequently." It is his last comment on the subject.
+    n: '[[w.gellman-campaign-of-the-century]], 137. To check: *Freedom of Communications*, I, 77 (cited by [[w.gellman-campaign-of-the-century]], 137 n.25). Names: John F. Kennedy, Joseph Kennedy. Check: the day of the press conference, before Sept. 12.'
+    src:
+      c: 8cec45b5
+      rows:
+        - 'w.gellman-campaign-of-the-century 137: all'
+        - 'via w.gellman-campaign-of-the-century 137 n.25: all'
+    tags: [name:kennedy-john-f, name:kennedy-joseph-p, ok:loose-at]
+  - id: cal.1960.opinion
+    when: Aug.
+    date: 1960-08
+    thread: opinion
+    c: 'Gallup''s "enthusiasm quotients": Nixon 43, Kennedy 42; Lodge 45, Johnson 30. Gallup concludes that Lodge adds more to the Republican ticket than Johnson to the Democratic.'
+    n: '[[w.gellman-campaign-of-the-century]], 144. Names: Nixon, Kennedy, Lodge, Johnson. Check: the date of the poll.'
+    src:
+      c: a876c2c3
+      rows:
+        - 'w.gellman-campaign-of-the-century 144: all'
+        - 'via w.gellman-campaign-of-the-century 144 n.5: all'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:lodge-henry-cabot, name:johnson-lyndon-b]
