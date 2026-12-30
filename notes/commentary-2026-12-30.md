@@ -21,7 +21,7 @@ All 834 gloss paragraphs that cite the Nixon books, on 548 entries, by five read
 - Each part found facts of the time in glosses, and moved them to lines, parts of entries or new entries, or found them told already.
 - **One reading was not enough.** Told the definition, readers still passed mixed paragraphs whole. Asked a second time one question only (does it state what someone did, said, saw, felt, knew or was, or what a count or condition was, at the time?), part 1 found a fact in 30 of the 92 it had kept, and part 2 went from 118 kept whole to 74. The later parts moved less on their second pass.
 - **The cure made the opposite fault.** Facts with no date became loose entries dated by the year, some stringing several people's views together. Sent back, most found a home on an entry that already told the matter.
-- About 45 paragraphs or parts of paragraphs were ruled of no value: compliments, figures of speech, restatements. The session put back about ten of them on the owner's test (Colson on Haldeman; Rebozo, who never asked Nixon for anything; Johnson on Nixon).
+- Some 58 paragraphs or parts of paragraphs were first ruled of no value: compliments, figures of speech, restatements. About a third were put back, or moved to a line as facts, on the session's review by the owner's test (Colson on Haldeman; Rebozo, who never asked Nixon for anything; Johnson on Nixon). About 40 come out.
 
 ## 4. Faults in our wording
 
