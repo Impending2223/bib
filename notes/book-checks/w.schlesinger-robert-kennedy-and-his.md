@@ -840,3 +840,51 @@ The list: the units on the pages above that are neither told nor already in.
 - p. 234: Johnson's remark on Eastland ("the worst Mississippi flood") is undated on the page.
 - p. 190: Kempton's remarks on Robert Kennedy (interviews of 1969 and 1975) are later comment on the committee years, before the span.
 
+
+
+## The rows passed over, read again, second run (Dec. 30, 2026; patch `passed-over-schlesinger-rfk-2`)
+
+The same copy (Drive; printed page = PDF page less 24, checked on pp. 261, 400, 700). Read: the pages of the rows from 261 to 353 and their notes (the text layer). Stopped at p. 353: the rows from p. 358 on are not read and stay in `passed-over-for-reader.tsv`. The calendar was searched by words and dates over `lists/cal/` and each new id put to `./bib dupes`. The cites already made to the book were not rechecked except where a row takes them. Line numbers below are the old rows above.
+
+| old rows | page | what came of them |
+|---|---|---|
+| 265 | 261 | added to `cal.1961-01-10.intelligence` (the same letter) |
+| 266 | 262-63 | added to `cal.1961-03.crime-and-hijacking` |
+| 267 | 267 | new `cal.1961.crime-and-hijacking-14`; the meeting added to `cal.1961-02.crime-and-hijacking` (Check: one meeting with Navasky's) |
+| 268 | 268 | new `cal.1963.crime-and-hijacking-13` |
+| 606 | 268 | already in and citing the page (`cal.1961-04.crime-and-hijacking`, `cal.1961-09-13.crime-and-hijacking`) |
+| 269 | 271 | new `cal.1962.crime-and-hijacking-3` |
+| 271 | 274 | new `cal.1961.intelligence-20` |
+| 272 | 276 | Katzenbach and the Las Vegas bug: a lead (no date) |
+| 388 | 278 | cited to `cal.1961.crime-and-hijacking-11` |
+| 273 | 279 | cited to `cal.1960-12-07.labor`; new `cal.1960.labor-4`, `cal.1961-01-04.labor`, `cal.1960-12-21.labor` |
+| 274 | 279 | new `cal.1961.labor-3` |
+| 389 | 279 | new `cal.1961-10.labor` |
+| 390 | 281 | new `cal.1963-05.labor` |
+| 275 | 283 | added to `cal.1961-02-24.crime-and-hijacking` |
+| 762 | 288 | new `cal.1961-02.civil-rights-commission`, `cal.1961.civil-rights-the-executive-13`; Wofford's memorandum added to `cal.1960-12.civil-rights-the-executive` |
+| 276 | 289 | new `cal.1961-02-09.civil-rights-the-executive-2` |
+| 277 | 289 | added to `cal.1961-02-16.desegregation-schools` |
+| 278 | 292 | new `cal.1962.civil-rights-the-executive-10` |
+| 279 | 295 | already in (`cal.1961-05.freedom-rides-2`, citing the book) |
+| 282 | 312 | new `cal.1962.civil-rights-the-executive-11`; a Check on `cal.1962-05.civil-rights-the-executive` (Taylor) |
+| 283 | 314 | new `cal.1961.civil-rights-commission`; Hesburgh's addendum added to `cal.1961.civil-rights-the-executive-3`; the unpleasant meeting with Robert Kennedy a lead |
+| 284 | 326 | new `cal.1962-10-03.mississippi`; also from the page `cal.1963-04-16.mississippi-9` |
+| 763 | 340 | already in (`cal.1963-05-21.alabama-schools`, citing the book) |
+| 285 | 345-46 | already in (`cal.1963-06-14.civil-rights-the-executive-2`, citing the book) |
+| 360 | 352-53 | already in (`cal.1963-08-23.king`, `cal.1963-08-26.king`, `cal.1963-08-30.king`) |
+
+Duplicates named by patch-check were read: each tells another unit. No new `follows:`: the pages show no order among these days' entries. Places are set where the page or a government paper gives them (Washington with a Check for a paper with none); the other entries leave the place unset, the page giving none, the Justice Department's own acts among them. Witnesses: new rows in `inbox/witnesses/`, none read; edges added to the by-work file. New people rows: `james-dowd`, `paul-healy`, `nathan-lewin`, `robert-troutman-jr`, `h-m-ray`, `karl-wiesenburg`, `budd-schulberg`.
+
+## Passed over (the rows read again, second run)
+
+The list: the rows' units above that are neither told nor already in.
+
+No unit of these rows is passed over on a ground of C10 or C11.
+
+## Leads (the rows read again, second run)
+
+- p. 276: Katzenbach takes an FBI report on Las Vegas casinos showing bugging to Robert Kennedy, who says to have it stopped: the page gives no year (Katzenbach, Hackman interview, 53).
+- p. 314: the commission's "very unpleasant meeting" with Robert Kennedy: no date (Wofford, Hackman interview, Feb. 3, 1969, 147).
+- p. 288: the Southern Regional Council's reminder that the Presidency is "the center of American energy": no date on the page (Brauer).
+- p. 268: the Senate Judiciary hearing of June 6, 1961 on the racketeering bills (the old row's lead, from the Digest, not from this book): not read.
