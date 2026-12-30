@@ -251,3 +251,11 @@ Foreign:
 ## What remains
 
 Nothing of the book unread. For the next reader: 45 of the cites carry a parenthetical but no units (their map rows seed as `?`, chiefly the California and Cleveland entries of May–July 1964), to be lettered; the witnesses' `open` are filled.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1964-05.elections-1964-goldwater`: distinct from `cal.1964-05.republican-party-congress`, `cal.1964-05.goldwater-2` and the other 4 listed (`cal.1964-05.elections-1964-primaries-5` may be the same call: a "Check:" in the entry).

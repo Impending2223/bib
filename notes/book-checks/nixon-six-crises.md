@@ -248,3 +248,8 @@ The Executive roster:
 
 **Batch 10 (Nov. 12, 2026; `inbox/2026-11-12-b10-leads.yaml`): leads of batches 8 and 9 that give a day or month, read on the page.**
 - Lead: the newspapers' declarations for Kennedy, 383 (Herald Tribune 9:45, Sun-Times ten, Times 10:15, Pacific): entered as `cal.1960-11-08.elections-1960-count-9`, `-10`, `-11`. The commentators on the 12:20 statement (390–91) not read this run.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+

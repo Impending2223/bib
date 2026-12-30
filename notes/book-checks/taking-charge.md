@@ -158,3 +158,13 @@ Coverage the book dates, a line each (date | outlet | item | page):
 - Press figures the book treats in exchanges with Johnson, for Part III entries where none exists: Marshall McNeil (Scripps-Howard), Walker Stone (Scripps-Howard), Gould Lincoln (*Washington Star*), Isabelle Shelton (*Washington Star*), Frances Lewine (AP), Marianne Means (Hearst), Doug Cornell (AP), Tom Collins (*Newsday*), Louis Kohlmeier (*Wall Street Journal*), John Barron (*Washington Star*); the publishers John S. Knight (*Miami Herald*), Houston Harte (*San Angelo Standard-Times*), Amon Carter Jr. (*Fort Worth Star-Telegram*), Paul Miller (Gannett), John Jones (*Houston Chronicle*); and Henry Luce, Clare Boothe Luce, Katharine Graham, Frank Stanton.
 - Persons the entries name who seem to have no name entry (not tagged): Richard Maguire, Jesse Kellam, A. W. Moursund, Rose Kennedy, Nellie Connally, John Bailey, Frank Erwin, Elmer Staats, Cliff Carter, Gerri Whittington, Andrew Hatcher (tagged once), Edwin Weisl Sr., B. Everett Jordan.
 - Batch 6: persons its entries name who seem to have no name entry (not tagged): Nellie Connally, Lindy Boggs, Ethel Kennedy, Frances Lewine, Marianne Means, Ann Gargan, John Bailey, Carl Phinney, George Parr, Coke Stevenson, Fredric March, Philip Potter, Lucia Johnson Alexander.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1963-11-30.white-house`: distinct from `cal.1963-11-30.assassination`.
+- `cal.1963-12-17.white-house`: distinct from `cal.1963-12-17.china-leadership-4`, `cal.1963-12-17.china-leadership-3`, `cal.1963-12-17.states-and-cities`.
+- `cal.1963-12-23.white-house`: distinct from `cal.1963-12-23.press-and-broadcasting`, `cal.1963-12-23.transition-and-staff`, `cal.1963-12-23.foreign-aid-6`.
+- `cal.1964-06-17.white-house`: distinct from `cal.1964-06-17.robert-kennedy-3`.
+- `cal.1964-08-04.white-house`: distinct from `cal.1964-08-04.vietnam-tonkin-7`, `cal.1964-08-04.vietnam-tonkin-15`.

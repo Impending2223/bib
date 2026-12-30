@@ -152,11 +152,11 @@ The second run ruled none. This run's list (pp. 90-239), made as the chapters we
 | 178 | 1961-05 | San Roman at a Hickory Hill pool party; Ethel Kennedy's question on air cover | minor (social); re-ruled (b6): entered as `cal.1961-05.cuba-bay-of-pigs-3` |
 | 178 | 1962-04 | San Roman: "ruthless" a compliment | minor (a private remark); re-ruled (b6): entered as `cal.1962-04.robert-kennedy` |
 | 179 | 1962 | The skating party; Hickory Hill's parties; the push-ups and Bolshakov's arm-wrestling | minor (social); re-ruled (b6): entered as `cal.1962-07.robert-kennedy`; passed over, minor: a family and social matter with no bearing on public business (the skating party, the Kennedys, Bundy and McNamara with their children, San Roman watching; Thomas, 179, undated) |
-| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): the skating party entered as `cal.1963.robert-kennedy`. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): the skating party entered as `cal.1963.robert-kennedy`. It stands in 1963, the page giving no year, because San Román, who was there, was a Bay of Pigs prisoner until December 1962. |
 | 181-82 | 1962-02 | The tour: the Tokyo elevator; the Charleston at the Djakarta state dinner; Grove's cufflinks | minor (social; the tour's stops are in); re-ruled (b6): entered as `cal.1962-02.robert-kennedy-2`; passed over, minor: personal matters on the tour with no bearing on its business (the Tokyo hotel elevator, a girl polishing Kennedy's shoes; Grove packing Mrs. Kennedy's things at Djakarta; the cufflinks at a later reunion; Thomas, 181-82) |
 | 182 | 1962 | Robert Kennedy to Harriman: "get on it, Averell"; Brumus and Rusk | minor (social); re-ruled (b6): a lead: undated (Thomas, 182: "Well, get on it, Averell. See that you do it tomorrow," at a social gathering, "some minor matter"); Brumus pawing Rusk in his office passed over: minor, a social matter with no bearing on public business (Robert Rusk's account) |
 | 183-84 | 1962 | The Kennedys' cruises on the Maine coast | minor (social); re-ruled (b6): passed over, minor: family and social matters with no bearing on public business (the summer cruises up the Maine coast, Dillon's and Kay Evans's and Forrestal's accounts; Thomas, 183-84, undated) |
-| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1962.robert-kennedy-2`. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1961.robert-kennedy-4`, dated 1961–64 by Dillon's years at the Treasury (the page: every summer). |
 | 185 | 1961-62 | The pool at Dunbar High School: Robert Kennedy raises $30,000 | lead (undated; Prettyman OH) |
 | 185 | 1963 | Hackett's contingent of minorities, Indians among them, in Robert Kennedy's office (Haddad) | lead (undated) |
 | 186 | 1962-08 | Brumus at the Justice Department; the *Times*, Aug. 4 | the press (below) |
@@ -676,3 +676,15 @@ Chief new entries: Joseph Kennedy's "Bobby is like me" and the Caribbean after W
 - National: Kennedy's cuts in Fay's manuscript (330), 1966, still undated: the manuscript, Myrick Land Papers, Boston University.
 
 Where the run stopped: done; every row in the three Passed over tables ruled minor, private, social, family, trivia or a draft has its b6 ruling.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1962.robert-kennedy-3`: distinct from `cal.1962.testing`, `cal.1962.testing-3`.
+- `cal.1963-11-05.robert-kennedy`: distinct from `cal.1963-11-05.white-house`.
+- `cal.1963-11-22.robert-kennedy-6`: distinct from `cal.1963-11-22.succession-8`, `cal.1963-11-22.assassination-64`.
+- `cal.1963-11-23.robert-kennedy-4`: distinct from `cal.1963-11-23.press-and-broadcasting`, `cal.1963-11-23.succession-10`.
+- `cal.1963-11-27.robert-kennedy-2`: distinct from `cal.1963-11-27.succession`, `cal.1963-11-27.robert-kennedy`, `cal.1963-11-27.king`, `cal.1963-11-27.congress-7`.
+- `cal.1963-12-04.robert-kennedy-2`: distinct from `cal.1963-12-04.georgia-albany`, `cal.1963-12-04.china-leadership`, `cal.1963-12-04.farm`, `cal.1963-12-04.assassination`.
+- `cal.1968-04.robert-kennedy-3`: distinct from `cal.1968-04.robert-kennedy-campaign-2`, `cal.1968-04.robert-kennedy-campaign-primaries`, `cal.1968-04.robert-kennedy-campaign-4`, `cal.1968-04.robert-kennedy-campaign-primaries-5`.

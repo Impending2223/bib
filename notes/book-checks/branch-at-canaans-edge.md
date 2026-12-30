@@ -124,3 +124,9 @@ States and cities:
 ## Not read
 
 Nothing of the text in the span. The notes for pp. 421–771 are logged where the entries cite them; notes the parser could not split (five duplicate lead phrases, pp. 386 and others) were left.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1966-01-31.white-house`: distinct from `cal.1966-01-31.vietnam`, `cal.1966-01-31.vietnam-congress-2` and the other 9 listed.

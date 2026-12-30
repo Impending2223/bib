@@ -91,3 +91,8 @@ Foreign:
 ## Where the run stopped
 
 The book read through; the patch and this file written. Owed: the items listed above under "Not passed over but owed."
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+

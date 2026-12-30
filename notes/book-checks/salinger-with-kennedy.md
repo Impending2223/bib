@@ -22,7 +22,7 @@ Read on the page: pp. 1-11 (Nov. 19-23, 1963), 29-80 (the 1960 campaign to the I
 | Cited (46) | Oct. 1960 to Mar. 1964, units by the card: partial pages get `?` and a parenthetical. |
 | Variants (13), checks (7) | The day of the Connally-Edwards press conference (the first day of the convention, July 11, against July 4); Nov. 9, 1960 (Sorensen in the bathtub, Minnesota, 8:30); Nov. 17 for Nov. 18, 1960; the Sept. 1961 Carlyle meeting (Sept. 23 against Sept. 24); Izvestia's one changed answer; the Jan. 30, 1962 talk after, not before, the lunch; the date of the call-off (Apr. 5); Feb. 14, 1962 on three networks; Oct. 19-20, 1962 wordings; Van Zandt; Mar. 18 against Mar. 19 for the resignation, Mar. 17 for Robert Kennedy's talk; Panama "late in 1964"; Engle's death heard Aug. 3; the 174,000 margin (against the vote totals of the entry); Trujillo (O'Donnell's call, not Rusk's) |
 | Passed over (family, no bearing on public business) | The birth of John Jr. (Nov. 25, 1960); Joseph Kennedy's stroke (Dec. 1961); the death of Patrick Bouvier Kennedy (Aug. 1963); Tom Kitten (Jan. 1961); the chef Verdon and the starlings (1961-62); Mrs. Kennedy's dogs; the Salinger children's violin and photographs; the Austrian opera box and the Irish dung heap (advance trips) |
-| | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-08-09.john-kennedy`, `cal.1961-01.white-house`, `cal.1961.white-house-3`, `cal.1965.white-house`, `cal.1962.white-house`, `cal.1963.white-house`, `cal.1961.white-house-4`, `cal.1961.robert-kennedy-3`, `cal.1961.berlin-and-vienna-3`, `cal.1963.europe-and-the-alliance-kennedy-in-europe`; added to `cal.1961-12-19.transition-and-staff`, `cal.1961-06-25.soviet-union`, `cal.1961-11-20.soviet-union`; John Jr.'s birth already in `cal.1960-11-25.white-house`. |
+| | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-08-09.john-kennedy`, `cal.1961-01.white-house`, `cal.1961.white-house-3`, `cal.1965.white-house`, `cal.1962.white-house`, `cal.1963.white-house`, `cal.1961.robert-kennedy-3`, `cal.1961.berlin-and-vienna-3`, `cal.1963.europe-and-the-alliance-kennedy-in-europe`; added to `cal.1961-12-19.transition-and-staff`, `cal.1961-06-25.soviet-union`, `cal.1961-11-20.soviet-union`; John Jr.'s birth already in `cal.1960-11-25.white-house`. The Pushinka puppies (314) a lead, under Leads: the page gives no year. The book has no notes. |
 | Not borne out | None |
 
 ## Leads (undated, or dated to the month at best)
@@ -32,3 +32,17 @@ Kennedy's order before Vienna, "Let's not build this up into something it isn't"
 ## Where batch 11 stopped
 
 At the end of the epilogue (p. 378), with the read-by-search pages above unread in full and the 1950s chapter not read. Rows not settled: the six pinpoints marked "Check: the day" on the new entries (no day in the book), and the day of Mar. 18 against Mar. 19 for Salinger's resignation, left as a variant on `cal.1964-03-19.transition-and-staff` for the auditor.
+
+## Leads (passed-over-first, Dec. 30, 2026)
+
+- 314: Pushinka and Charlie have puppies; one to the Lawfords, two given in a letter contest of more than 10,000 entries. No year on the page.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1961.berlin-and-vienna-3`: distinct from `cal.1961.china-leadership-34`, `cal.1961.china-famine-8`, `cal.1961.civil-rights-the-executive-4`, `cal.1961.open-housing-9`.
+- `cal.1961.robert-kennedy-3`: distinct from `cal.1961.economy-4`.
+- `cal.1961.white-house-3`: distinct from `cal.1961.jobs-and-wages-9`, `cal.1961.economy-4`, `cal.1961.congress-2`, `cal.1961.civil-rights-bill`.
+- `cal.1963.europe-and-the-alliance-kennedy-in-europe`: distinct from `cal.1963.crime-and-hijacking-11`.
+- `cal.1963.white-house`: distinct from `cal.1963.france-5`.

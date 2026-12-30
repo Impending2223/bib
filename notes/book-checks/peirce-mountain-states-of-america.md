@@ -188,3 +188,8 @@ The owner's copy again (Drive 1-FPhvqcuZahJv3r0s1Ic_IEjcYICMYTU, by the direct r
 ### The Executive roster
 
 - None.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+

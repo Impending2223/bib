@@ -151,3 +151,8 @@ Made from notes kept page by page for the pages read in full this run.
 - National: the days of the Department of Justice's count of demonstrations (171); the National Independent Committee for Johnson and Humphrey, Scientists and Engineers for Johnson-Humphrey and Spock's joining (351–53); the Ripon Society's *Election '64* (380 n.3); HARYOU's takeover (230 n.1); Calvin Gross's dismissal (305); Goldwater's official Social Security statement (302); the auto workers' settlement of 1964 (306); Herbert Hoover's death and funeral, Oct. 20 and 22, 1964, not in the calendar (335); the Columbia River Treaty's U.S.T. and U.N.T.S. cites (`cal.1964-09-16.conservation`); the days of the Goldwater whistle-stop's Indiana and Illinois stops (324–29) and of Humphrey's Doland trip (308–13), from the papers.
 - Threads: a Canada thread, for the Columbia River Treaty (filed under Conservation, also 1964 elections).
 - Part III (R13): Charles Mohr (*New York Times*), Inez Robb (Scripps-Howard).
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+

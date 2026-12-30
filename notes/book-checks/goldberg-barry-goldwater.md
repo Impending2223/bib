@@ -158,3 +158,9 @@ Persons named without a name entry: Stephen Shadegg's correspondents Dan Smoot a
 ## What remains
 
 Goldberg's pages 258-338 (1969 on) are out of the span. The State convention entries of 1964 (Oklahoma, North Carolina, Texas) and Nixon's acceptance (Aug. 8, 1968) await their cites.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1967.goldwater`: distinct from `cal.1967.china-leadership-75`, `cal.1967.china-leadership-76` and the other 3 listed.

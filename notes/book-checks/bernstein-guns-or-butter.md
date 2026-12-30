@@ -742,3 +742,9 @@ The calendar's notes said these things about the copy read; by the rule against 
 ## Dec. 30, 2026 (passed-over-first)
 
 - p. 5: entered as `cal.1960.elections-1960-51`.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1966.war-opposition`: distinct from `cal.1966.elections-1966-31`.

@@ -196,3 +196,8 @@ The copy: the same Drive file (1cSYO3uxBPW3hJnQlueDMCJn6m_LXjVij), by the direct
 The same-day warnings patch-check prints ("one event?", "a duplicate of") are the series' other entries of those days in the same threads; each new entry is a distinct act, to be kept at the merge.
 
 Not taken here (not this batch's grounds, for a later run under R15): the trip of June 12–July 1963 (Franco, de Gaulle, the Wall, Nasser at Cairo, 248–49), dated to the trip only; Reagan's Southern tour three weeks before the convention (309).
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+

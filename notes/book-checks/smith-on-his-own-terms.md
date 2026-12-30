@@ -255,7 +255,7 @@ Made by reading each page for every dated event and setting each against the cal
 | 398-99 | Jan. 1962 | the deficiency appropriation, $33 million | in cal.1962-03-27 |
 | 401-02 | 1962-63 | the DNA Group; Kissinger and Ronan on a Vietnam speech | a lead: no days |
 | 403-04 | 1960-63 | Kykuit and the family's division of its contents; the Eyrie razed, Jan. 1963 | minor: family |
-| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-01.elections-1964`, `cal.1963.elections-1964-5`. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-01.elections-1964`, `cal.1962.elections-1964-2`. |
 | 408 | May-June 1963 | Rusher, Knebel, Niebuhr, TRB ("He is through"), the Pulitzer board, Prescott Bush | press; Bush already in (June 1963) |
 | 409 | May-June 1963 | the fence-mending dinners and cookouts | a lead: the days; b5: entered (see "Batch 5") |
 | 411 | early 1963 | Chapman's appeal for $50,000 against the Birchers in the Young Republicans | a lead: no day; b5: entered (see "Batch 5") |

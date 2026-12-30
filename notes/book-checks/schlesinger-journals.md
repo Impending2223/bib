@@ -374,3 +374,15 @@ Cites held up: `cal.1960-01-23.elections-1960-nomination` (the rewriting of Hump
 No new unit on printed 65 beyond those entered. Passed over: none on 65. Left: printed 66 onward, not read in this pass.
 
 Witnesses: the card's edges are not written in this pass.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1961-04-11.robert-kennedy`: distinct from `cal.1961-04-11.cuba`.
+- `cal.1962-06.press`: distinct from `cal.1962-06.goldwater-2`.
+- `cal.1962-09-04.white-house`: distinct from `cal.1962-09-04.missile-crisis-2`, `cal.1962-09-04.soviet-union`.
+- `cal.1962-10-31.white-house`: distinct from `cal.1962-10-31.europe-and-the-alliance-5`.
+- `cal.1964-03-11.transition-and-staff`: distinct from `cal.1964-03-11.press-and-broadcasting`, `cal.1964-03-11.elections-1964-5` and the other 3 listed.
