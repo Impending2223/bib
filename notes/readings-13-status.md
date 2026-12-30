@@ -6,7 +6,8 @@ The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their o
 - **Rules:** `origin/main` at 127b4aaf1 merged on Dec. 30 (Zubok; the new C10, C16, C27, C31, the reader's brief, S14 and S17). In `tools/readrun/assign.py` leave `hist` off: its line on glosses is older than C16 [89cb], and an assignment has only the brief's fields (S12).
 - **Running:** nothing.
 - **To resume:** nothing.
-- **Next:** work 1, Li and Xia. Its merge waits until the queue session says Lüthi is in the queue branch; meanwhile prepare work 2.
+- **Next:** work 1, Li and Xia. Its merge waits for two things, each of which the queue session will report: Lüthi in the queue branch, and the new patch check on `main` (it refuses a source tied to no sentence, `?` in the claim map). Meanwhile prepare work 2.
+- **For each assignment, on form only:** in an entry of several sentences, name the sentence for every source, the older ones included (`on:`, or a `src` op; C25), so that no `?` is left in its claim map.
 - **Yang's cites:** the 38 second-hand cites stay on the 1999 card until the reader has found the passage in the 2008 text. Before making the 2008 card, see how `works/` holds other works with two editions.
 
 ## The first three works
