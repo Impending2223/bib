@@ -66,7 +66,7 @@ You wrote: "all citations sourcing a footnote or an undivided citation block mus
 - C8 [05d4]: "and the line names each part" becomes "and the line still names each item".
 - C9, after "go in the cite, never in the line.": "Nor does the line speak of the calendar's entries or of the page read ("told apart", "as the page gives them", "as listed")."
 
-The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In 114 lines that sentence was the only place the line named the item (`notes/told-apart-lost-2026-12-29.tsv`). You ruled on Dec. 29: "Name the item in plain words in all 114." Done on Dec. 30, 2026. In eight the item lies in another part of the same record, so the parent names it. About 90 more lines use the bare word ("The letter apart."): `notes/leftovers/apart-fragments-2026-12-30.tsv`, not yet mended.
+The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In 114 lines that sentence was the only place the line named the item (`notes/told-apart-lost-2026-12-29.tsv`). You ruled on Dec. 29: "Name the item in plain words in all 114." Done on Dec. 30, 2026. In eight the item lies in another part of the same record, so the parent names it. About 90 more lines used the bare word ("The letter apart.") and about 100 the head "Parts:"; both were mended on Dec. 30, 2026.
 
 ### D. A condition recalled is not commentary (C16)
 
