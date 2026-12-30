@@ -155,7 +155,7 @@ def tag_entries(series, dry, drop_exempt=False, by_hand=False):
         tags, exempt = about.about(e, idx, us)
         eye = [] if drop_exempt else [str(g) for g in e.get("tags") or []       # STYLE 5: the eye's, kept
                                       if str(g).startswith((about.NS_PLACE, about.NS_POLITY))
-                                      and str(g) not in tags and any(x[1] == str(g) and x[2] != about.CALLED_WHY for x in exempt)]
+                                      and str(g) not in tags and any(x[1] == str(g) and x[2] not in (about.CALLED_WHY, about.TAGGED_WHY) for x in exempt)]
         tags = tags + eye
         cur = [str(g) for g in e.get("tags") or []]
         more = [g for g in about.implied(e, about._text(e["c"]), nations.get(e.get("thread")))         # about.py, STYLE 9
