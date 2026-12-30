@@ -310,7 +310,7 @@ class People:
 
 CITIES = {}
 PLACES_ALONE = {"USUN", "CIA", "Moscow", "London", "Paris", "Bonn", "Rome", "Vienna", "Ankara", "Mexico", "Caracas", "Bogota", "Lima", "Santiago", "Buenos Aires",
-                "Ottawa", "Brussels", "Tokyo", "Athens", "Belgrade", "Warsaw", "Oslo", "New Delhi", "Lisbon", "Madrid", "Copenhagen", "The Hague"}      # the supplements': "Telegram 1524 from Bonn"
+                "Ottawa", "San Salvador", "Brussels", "Tokyo", "Athens", "Belgrade", "Warsaw", "Oslo", "New Delhi", "Lisbon", "Madrid", "Copenhagen", "The Hague"}      # the supplements': "Telegram 1524 from Bonn"
 SHORT = [("the Department of State", "State"), ("the Department of Defense", "Defense"), ("the Central Intelligence Agency", "CIA"),
          ("the Joint Chiefs of Staff", "Joint Chiefs of Staff"), ("the National Security Council", "NSC"), ("the White House", "White House")]
 
@@ -549,6 +549,8 @@ def participants(ppl, h, key, date):
     lists = [[text(x) for x in re.findall(r"<li>(.*?)(?=</li>|<li>|$)", g, re.S)] for g in groups] if groups else \
         [[text(x) for x in re.findall(r"<li>(.*?)</li>", body, re.S)]]
     lists = [[x for x in g if x] for g in lists if g]
+    lists = [[x for x in g if not re.fullmatch(r"(?:State|Defense|Treasury|CIA|White House|Agriculture|Commerce|AID|JCS):?", x)] for g in lists]
+    lists = [g for g in lists if g]
     flat = [x for g in lists for x in g]
     if not flat or any(re.search(r"\[|Tab |[Ss]ee |list", x) for x in flat[:2]):
         same = re.search(r"same (?:list|participants).{0,40}?Document (\d+)", " ".join(flat[:3]))
@@ -625,7 +627,7 @@ def participant(ppl, x, key, date):
         if not m:
             continue
         n = m.group("n").strip()
-        if re.search(r"\b(?:Department|State|Office|Embassy|Ministry|Affairs|Secretary|Minister|Ambassador|House|Bureau|Staff|Desk|Director|Division|Adviser|Chief|Country|Counselor|EUR|UNP|NASA|President|Council)\b", n) or n.isupper():
+        if re.search(r"\b(?:Department|State|Office|Embassy|Ministry|Affairs|Secretary|Minister|Ambassador|House|Bureau|Staff|Desk|Director|Division|Adviser|Chief|Country|Counselor|EUR|UNP|NASA|President|Council)\b|^General$", n) or n.isupper():
             continue
         rank = re.sub(r"^the ", "", q[:m.start("n")].strip())
         k = next((k for o, s, k in FAMOUS if rank and re.fullmatch(s, n) and re.search(o, rank)), None)        # "Prime Minister Nehru"
@@ -964,10 +966,29 @@ def city(p):
     return CITY.get(p, p)
 
 
+DE_TITLE = re.compile(r"(?:[Pp]räsident|[Ss]ekretärs?|[Bb]otschafter\w*|[Kk]ommissar|[Bb]erater|[Bb]ewahrer|[Vv]orsitzenden?r?|[Cc]hef|[Mm]inistern?|genten|[Jj]ournalisten?|Hohen|Staatsseke\w+|"
+                      r"^D\.|^[zb]\. ?[bBV]\.?.*|^V\.)$|sz\.b")
+
+
+# Persons these headings spell otherwise than the series, each one man in these volumes: (the name printed) -> the key.
+DE_SPELT = {"Smirnow": "smirnov-andrei-a", "Zarapkin": "tsarapkin-semen-k", "Chruschtschow": "khrushchev-nikita-s", "Semjonow": "semenov-vladimir-s", "Kossygin": "kosygin-aleksei",
+            "Strauß": "strauss-franz-josef", "U Thant": "u-thant", "Pompidou": "pompidou-georges-j-r", "Pearson": "pearson-lester-b", "Erlander": "erlander-tage", "Harlech": "ormsby-gore-david",
+            "Lord Harlech": "ormsby-gore-david", "Gordon Walker": "gordon-walker-patrick-c"}
+
+
 def german(ppl, words, key):
     """A person or an office of a German heading: (token, post, sure?), or (None, "", False)."""
     w = re.sub(r"\s+", " ", words).strip(" ,.;")
-    w = re.sub(r"(?<=[a-zäöü])(?=von )", " ", w)
+    w = re.sub(r"\bBen (Natan|Gurion|Salah) Ben$", r"Ben \1", w)
+    m = re.search(r"(Außenminister|Botschafter|Vertreter)n? der Drei Mächte", w)
+    if m:
+        who = {"Außenminister": "foreign ministers", "Botschafter": "ambassadors", "Vertreter": "representatives"}[m[1]]
+        return f"the {who} of the Three Powers|Three Powers|@", "", True
+    if re.search(r"Oberbefehlshaber der NATO-Streitkräfte", w):
+        return "the Supreme Allied Commander, Europe|SACEUR|@", "", True
+    if re.search(r"Vorsitzenden der CDU/CSU-Fraktion$", w):
+        return "the Chairman of the CDU/CSU Group|CDU/CSU Group Chairman|@", "", True
+    w = re.sub(r"(?<=[a-zäöü])(?=v[oa]n )", " ", w)
     w = re.sub(r"^(?:der|dem|den|die|das|des) ", "", w)
     w = re.sub(r"^Staats-Sekretär", "Staatssekretär", w)
     w = re.sub(r"[ií]i(?=[a-zß])", "ü", w)                                         # "Schiitter": the text layer's ü
@@ -998,8 +1019,14 @@ def german(ppl, words, key):
         rest = rest[:-1]
     if any(x in ("Schröder", "Adenauer", "Erhard", "Brandt") for x in rest[1:]) or "und" in rest:
         rest = rest[:1]
+    while len(rest) > 1 and DE_TITLE.search(rest[0]):              # "Staats-Präsident de Gaulle", "Botschafters z.b.V. Böker"
+        rest = rest[1:]
     n = " ".join(rest)
+    if n in DE_SPELT:
+        return ppl.show(DE_SPELT[n], n), post, True
     given, sur = _split(n)
+    if re.match(r"Ben [NGS]", n):
+        given, sur = "", n
     k = ppl.find(sur, key, "", False, given) or bare(sur) != sur and ppl.find(bare(sur), key, "", False, given) or ppl.near(sur, key, "aapd", given) or ppl.near(re.sub("^van ", "", bare(sur)), key, "aapd", given)
     return (ppl.show(k, sur) if k else f"{n}|{sur}|"), post, bool(k)
 
