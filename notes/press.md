@@ -259,3 +259,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-15 | *Washington Post* (Bonn correspondent) | news report | "Bonn Balks at New U.S. Germany Policy" | FRUS 1964-68, XV, doc. 57 (not read in the paper) | frus-1964-06-6
 1964-06 (June 9-14) | New York press | coverage | the Shah's visit, not overly sensational, favorable in tone | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
 1964-06 (June 10-12) | Los Angeles press | coverage | sensational on the "dogfight" over UCLA and the Empress's shopping, on balance not harmful | FRUS 1964-68, XXII, doc. 44 | frus-1964-06-6
+1964-06-16 | *Izvestiya* | article | attempted rebuttal of a Chinese charge on the Soviet-East German treaty | FRUS 1964-68, XV, doc. 58 (not read in the paper) | frus-1964-06-7

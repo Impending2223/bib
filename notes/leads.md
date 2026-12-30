@@ -7676,3 +7676,13 @@ Each awaits a source that gives its time; the book gives none.
 ### Units no source read dates
 - XXXI, doc. 17 n.6: Dungan's later appointment as Ambassador to Chile (see XXXI, doc. 271).
 - XXI, doc. 229: Rusk's meeting with the Saudi deputy foreign minister, "recent", with cal.1964-06-15.saudi-arabia; look in XXI and the Rusk appointment book (perhaps cal.1964-05-15.saudi-arabia).
+
+## FRUS June 17-18, 1964 (frus-1964-06-7, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-7-sonnet.md)
+
+### Sources not reached or not read
+- Lodge's and Johnson's letters on the resignation, *Department of State Bulletin*, July 13, 1964, 46-47; the day of Johnson's acceptance is not given: cal.1964-06-19.vietnam-2.
+- Stevenson's statement of June 16, *American Foreign Policy: Current Documents, 1964*, 798-802: cal.1964-06-16.south-africa.
+
+### To check
+- Whether the Joint Chiefs' "22 June" (their paper of 1966) is the day Johnson's letter to Thanom was delivered: cal.1964-06.thailand.
+- cal.1964-06-17.defense-2 and -3 are still claimed in the ledger by frus-1966-05-2-sonnet for McDermott's letter: cal.1964-06-17.defense.
