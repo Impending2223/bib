@@ -7594,3 +7594,9 @@ Each awaits a source that gives its time; the book gives none.
 - The debt of July 1960 (p. 178 n. 175): settle Wu Lengxi's figure against "Soviet-Chinese Trade Relations," Nov. 3, 1964, AVPRF, or Wang, *Zhonghua*, II, 256-58 (`cal.1960-07.china-leadership`).
 - `cal.1962.soviet-union-agriculture`: the first grain imports since the October Revolution (p. 199); Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
 - `cal.1961.soviet-union-34`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.
+
+## Lüthi, The Sino-Soviet Split, pp. 246-352 (Dec. 30, 2026; notes/book-checks/luthic-sonnet.md, luthid-sonnet.md)
+
+- The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
+- FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
+- The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
