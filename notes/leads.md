@@ -7797,3 +7797,11 @@ Open questions:
 - cal.1962-07.testing: the Inspection Study Group's report, FRUS 1961-63, VII, doc. 207, on a later reader's list or to be read.
 - cal.1962-03-02.testing-7: Kennedy's reply to Macmillan (telegram 4608 to London), and Wright's Feb. 3 memorandum (not found by the editors).
 - cal.1962-03-01.testing-10: Foster's Feb. 28 memorandum and Parker's charts (not found by the editors); Seaborg, Journal, III, and Kaysen's memorandum for the record, Kennedy Library.
+
+## FRUS documents of Mar. 3-5, 1962 (frus-1962-03-2, merged Dec. 30, 2026; notes/book-checks/frus-1962-03-2-sonnet.md)
+
+- cal.1962-03-03.berlin-and-vienna: the annex to the Berlin Command's Internal Security Directive (FRUS 1961-63, XIV, doc. 311), a paper to obtain; USCINCEUR's instructions under BQD-EG-2 (not found by the editors).
+- cal.1962-03-03.defense-2: Robert Good's statement taken up by Hilsman (FRUS 1961-63, VIII, doc. 73, n.2; not found by the editors).
+- cal.1962-03-03.west-new-guinea-2: Komer's draft NSAM (FRUS 1961-63, XXIII, doc. 245; not printed).
+- cal.1962-03-04.congo-4: which Roundtable conference of 1960 is meant (FRUS 1961-63, XX, doc. 212, n.5).
+- cal.1962-02.latin-america-costa-rica and cal.1961-12.latin-america-costa-rica: enclosures 1-8 of San José despatch 442 (FRUS 1961-63, X-XII microfiche supp., doc. 74; not printed).

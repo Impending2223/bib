@@ -247,3 +247,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
 1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
 1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
+1962 | *Saturday Evening Post* | article (day not given; before Mar. 3) | INR to be Devil's Advocate | FRUS 1961-63, VIII, doc. 73 | frus-1962-03-2
