@@ -1049,3 +1049,5 @@ Every "a duplicate of" and same-day or same-month entry patch-check named for th
 
 - p. 501: Bolshakov to Salinger on a rainy night, "Every man has his Russian, and I'm yours": no date on the page (Salinger, *With Kennedy*).
 - p. 517: Ronald Steel's argument on the deadline ("Endgame", in *Imperialists and Other Heroes*): the page gives no date; the first printing to be found.
+
+Second comparison finished (pp. 489, 495 and the words added for pp. 501-524): pp. 489-90 also cited to `cal.1961-10.cuba`, `cal.1960-12-29.latin-america-dominican-republic`, `cal.1961-01-12.latin-america`.
