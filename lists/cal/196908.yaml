@@ -592,7 +592,7 @@ entries:
       c: 2b2c1564
       rows:
         - 'w.zhou-enlai-waijiao-huodong 537: all'
-    tags: [polity:prc, name:zhou-enlai, polity:cg, a:polity:cg, a:place:brazzaville]
+    tags: [polity:prc, name:zhou-enlai, polity:cg, a:place:brazzaville, a:polity:cg]
     time_range:
       - 1969-08-16T11:00Z
       - 1969-08-16T14:00Z
@@ -1262,8 +1262,16 @@ entries:
     place: cleveland
     thread: students
     also: [war-opposition]
-    c: Bill Ayers, SDS education secretary, gives "A Strategy to Win" at the Midwest National Action Conference in Cleveland; *New Left Notes* prints it Sept. 12.
+    c: Bill Ayers, SDS education secretary, gives "A Strategy to Win" at the Midwest National Action Conference in Cleveland;{2} *New Left Notes* prints it Sept. 12.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.churchill-cointelpro-papers]], 377 n.126. Names: Bill Ayers. Check: the day of the speech.'
+    src:
+      c: 52e4cc48
+      rows:
+        - 'w.churchill-cointelpro-papers 377 n.126: 2, 3'
+        - 'via w.churchill-cointelpro-papers 377 n.126: 2'
     tags: [name:bill-ayers, city:cleveland, a:place:cleveland]
   - id: cal.1969-08-30.china-leadership
     when: Aug. 30

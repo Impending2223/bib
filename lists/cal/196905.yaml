@@ -1394,8 +1394,13 @@ entries:
     date: '1969-05-22'
     place: new-haven
     thread: black-nationalism
-    c: The *New Haven Register* reports eight Black Panthers held in a murder plot.
+    c: The *New Haven Register* reports eight Black Panthers held in a murder plot.{1}
     n: '[[w.churchill-cointelpro-papers]], 360 n.115. Made public: at the time, by the paper.'
+    src:
+      c: c7cf0b86
+      rows:
+        - 'w.churchill-cointelpro-papers 360 n.115: 1'
+        - 'via w.churchill-cointelpro-papers 360 n.115: 1'
     tags: [state:ct]
   - id: cal.1969-05-23.china-leadership
     when: May 23
@@ -1634,8 +1639,16 @@ entries:
     date: '1969-05-26'
     place: memphis
     thread: king
-    c: Memphis. The court denies Ray's petition for a new trial at the end of its hearing.
+    c: Memphis.{2} The court denies Ray's petition for a new trial at the end of its hearing.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 316. Names: Ray.'
+    src:
+      c: 476ba170
+      rows:
+        - 'w.hsca-final-report 316: 2, 3'
+        - 'via w.hsca-final-report 316 n.192: 3'
     tags: [name:ray-james-earl, a:place:memphis]
   - id: cal.1969-05-27.china-leadership
     when: May 27

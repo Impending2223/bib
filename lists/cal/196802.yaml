@@ -7368,12 +7368,13 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence, press]
-    c: 'Headquarters lets Boston furnish derogatory information on the Nation of Islam to an established media source: stress its "predilection for violence," preaching of race hatred and hypocrisy; material public or widely known, the Bureau''s interest completely protected.'
-    n: '[[w.sen-church-final-report-book-iii]], 35–36. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Boston Field Office, memorandum, Feb. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 35–36). See [[cal.1967-08-25.black-nationalism]]. Check: the place.'
-    gloss:
-      title: Commentary
-      text:
-        - 'The Church Committee (1976): Bureau witnesses testified that the Nation of Islam was not, in fact, involved in organizational violence ([[w.sen-church-final-report-book-iii]], 36 n.159).'
+    c: 'Headquarters lets Boston furnish derogatory information on the Nation of Islam to an established media source: stress its "predilection for violence," preaching of race hatred and hypocrisy; material public or widely known, the Bureau''s interest completely protected.{1} By their later testimony to the committee, Bureau witnesses say the Nation of Islam is not in fact involved in organizational violence.{2}'
+    n: '[[w.sen-church-final-report-book-iii]], 35–36; [[w.sen-church-final-report-book-iii]], 36 n.159. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Boston Field Office, memorandum, Feb. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 35–36). See [[cal.1967-08-25.black-nationalism]]. Check: the place.'
+    src:
+      c: c515589c
+      rows:
+        - 'w.sen-church-final-report-book-iii 35–36: 1'
+        - 'w.sen-church-final-report-book-iii 36 n.159: 2'
     tags: [city:washington, a:place:boston]
   - id: cal.1968-02-27.elections-1968-3
     when: Feb. 27
@@ -9306,10 +9307,14 @@ entries:
     date: 1968-02
     place: seattle
     thread: right-and-the-military
-    c: DePugh, indicted by a federal grand jury at Seattle for conspiracy to commit bank robbery, disappears.
+    c: DePugh, indicted by a federal grand jury at Seattle for conspiracy to commit bank robbery, disappears.{1} By the later account of Mary Tollerton, his secretary until late 1967, he has trouble holding the organization together in 1968 while avoiding capture.{2}
     n: '[[w.hsca-final-report]], 376. Names: DePugh.'
+    src:
+      c: 2e6ff74e
+      rows:
+        - 'w.hsca-final-report 376: 1, 2'
+        - 'via w.hsca-final-report 376 n.5: 1'
     gloss:
-      - Mary Tollerton, DePugh's secretary until late 1967, told a House committee in 1978 that DePugh had trouble holding the organization together in 1968 while avoiding capture ([[w.hsca-final-report]], 376).
       - Jerry Brooks, DePugh's associate for at least twelve years, told the committee of other Minutemen assassination plots and of intelligence files on King and other "subversives" ([[w.hsca-final-report]], 376).
     tags: [name:robert-b-depugh, state:wa, city:seattle, a:place:seattle]
   - id: cal.1968-02.king
@@ -9318,12 +9323,16 @@ entries:
     at: after 1968-02-20
     place: los-angeles
     thread: king
-    c: Ray, as Galt, asks Marie Martin, a waitress at the Sultan Room, to keep his barbells; by telephone the same day, asked for money, he says he is broke but will leave her $10, and is waiting for money from his brother.
+    c: Ray, as Galt, asks Marie Martin, a waitress at the Sultan Room, to keep his barbells; by telephone the same day, asked for money, he says he is broke but will leave her $10, and is waiting for money from his brother.{1} Martin later recalls that he receives money by mail from a brother and seems every now and then to be waiting for an envelope.{2}
     n: '[[w.hsca-final-report]], 354. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Martin. Check: Martin told the FBI on May 14, 1968.'
+    src:
+      c: dc05fd31
+      rows:
+        - 'w.hsca-final-report 354: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): Martin testified that every now and then he waited for an envelope in the mail; her account was the first sign of contact with a brother near the assassination ([[w.hsca-final-report]], 354).'
+        - 'HSCA (1979): her account was the first sign of contact with a brother near the assassination ([[w.hsca-final-report]], 354).'
     tags: [name:ray-james-earl, name:marie-martin]
   - id: cal.1968-02.alabama
     when: Feb., late
@@ -9354,6 +9363,7 @@ entries:
   - id: cal.1968-02.black-nationalism
     when: Feb.
     date: 1968-02
+    place: washington
     thread: black-nationalism
     also: [intelligence, king]
     c: Hoover adds King himself to the targets of the FBI's program against black nationalist groups, among whose primary targets his SCLC has stood from the start.

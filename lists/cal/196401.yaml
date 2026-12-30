@@ -311,6 +311,7 @@ entries:
   - id: cal.1964-01-01.assassination
     when: Jan. 1
     date: '1964-01-01'
+    place: houston
     thread: assassination
     c: Lonnie Hudkins in the *Houston Post*, "Oswald Rumored As Informant for U.S.". The matter began, Hudkins later says, with a telephone talk in which he and another newsman used a mythical FBI payroll number for Oswald to test whether they were under FBI surveillance; the FBI then asks him what he knows, and a newspaper soon carries the FBI's denial of any tie to Oswald.
     n: '[[w.hsca-final-report]], 186. To check: *Houston Post*, Jan. 1, 1964, 1; interview of Alonzo Hudkins, Mar. 15, 1978, JFK Document 007998 (cited by [[w.hsca-final-report]], 186 n.6–7). See [[cal.1963-11-22.assassination]]. Names: Hudkins, Oswald. Check: the days of the telephone talk, the FBI''s question and the denial.'
@@ -6431,6 +6432,9 @@ entries:
         - 'via w.kotz-judgment-days 85 n.84: 3'
         - 'w.sen-church-final-report-book-iii 124–25: 5'
         - 'w.sen-church-final-report-book-iii 140: 1, 2, 3, 4, 5'
+        - 'via w.sen-church-final-report-book-iii 124 n.188: 4'
+        - 'via w.sen-church-final-report-book-iii 140 n.250: 4'
+        - 'via w.sen-church-final-report-book-iii 125 n.189: 5'
     gloss:
       title: Commentary
       text:
@@ -18522,6 +18526,7 @@ entries:
         - 'via w.kotz-judgment-days 103 n.56: 2'
         - 'w.report-of-the-department 125: 1, 2, 3'
         - 'w.sen-church-final-report-book-iii 140: 1, 2, 3, 4'
+        - 'via w.sen-church-final-report-book-iii 140 n.253: 4'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr]
     time_range:
       - 1964-01-29T14:00Z
@@ -21165,6 +21170,7 @@ entries:
         - 'w.hsca-final-report 433: 1, 2'
         - 'w.sen-church-final-report-book-iii 83: 1, 2'
         - 'w.sen-church-final-report-book-iii 135: 1, 2'
+        - 'via w.hsca-final-report 433 n.20: 1'
     tags: [name:king-martin-luther-jr, name:hoover-j-edgar]
   - id: cal.1964-01.latin-america-panama-2
     when: Jan.
@@ -23147,17 +23153,26 @@ entries:
     thread: king
     perhaps:
       - cal.1964-01-08.king
-    c: Sullivan proposes that the FBI promote a new Negro leader. From the Dec. 23 meeting and this proposal the Bureau speeds its spreading of derogatory information, with its own characterizations of King, to people and bodies placed to affect him, in a program of 1964 to 1968.{1} He would have a new "national Negro leader" developed to overshadow King; an acquaintance has given him a name. Hoover writes "o.k."{2} Baumgardner also recommends examining King's tax returns, which might help discredit him or neutralize him, with "optimum security" lest King learn of it.{3} The FBI never contacts the man Sullivan proposes, he later tells the Senate committee.{4}
+    c: Sullivan proposes that the FBI promote a new Negro leader.{5} From the Dec. 23 meeting and this proposal the Bureau speeds its spreading of derogatory information, with its own characterizations of King, to people and bodies placed to affect him, in a program of 1964 to 1968.{6} He would have a new "national Negro leader" developed to overshadow King;{7} an acquaintance has given him a name.{9} Hoover writes "o.k."{10} Baumgardner also recommends examining King's tax returns, which might help discredit him or neutralize him, with "optimum security" lest King learn of it.{3} The FBI never contacts the man Sullivan proposes, he later tells the Senate committee.{4}
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '2'
+      '8': '2'
+      '9': '8'
+      '10': '8'
     n: '[[w.report-of-the-department]], 132–33; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 97; [[w.sen-church-final-report-book-iii]], 136–37, 145; [[w.sen-church-final-report-book-iii]], 137 (his man never contacted). Made public: [[w.report-of-the-department]] (1977). Names: Sullivan, King, Hoover, Baumgardner.'
     src:
       c: 811fba93
       rows:
-        - 'w.report-of-the-department 132–33: 1'
-        - 'w.hsca-final-report 435: 1'
-        - 'w.churchill-cointelpro-papers 97: 1'
-        - 'w.sen-church-final-report-book-iii 136–37: 1, 2'
+        - 'w.report-of-the-department 132–33: 5, 6'
+        - 'w.hsca-final-report 435: 5, 6'
+        - 'w.churchill-cointelpro-papers 97: 5, 6'
+        - 'w.sen-church-final-report-book-iii 136–37: 5, 6, 7, 9, 10'
         - 'w.sen-church-final-report-book-iii 145: 3'
         - 'w.sen-church-final-report-book-iii 137: 4'
+        - 'via w.sen-church-final-report-book-iii 136 n.231: 5, 7'
+        - 'via w.sen-church-final-report-book-iii 137 n.234: 4'
     tags: [name:sullivan-william-c, name:king-martin-luther-jr, name:hoover-j-edgar, name:f-j-baumgardner]
   - id: cal.1964-10.elections-1964-polls
     when: 1964, fall
@@ -23898,8 +23913,17 @@ entries:
     place: washington
     thread: assassination
     also: [cuba]
-    c: 'Warren Commission staff attorneys W. David Slawson and William Coleman speculate that Oswald, for all his public sympathy with Castro, may have been an agent of anti-Castro exiles, and write a memorandum pressing for inquiry: exiles knowing his views and bent to violence might have deceived him into killing Kennedy at Dallas, to have Castro''s government blamed and its forceful overthrow demanded. The Commission does not take up their recommendation: it holds his anti-Castro contacts insignificant or probably not made, or does not know of them.'
+    c: 'Warren Commission staff attorneys W. David Slawson and William Coleman speculate that Oswald, for all his public sympathy with Castro, may have been an agent of anti-Castro exiles, and write a memorandum pressing for inquiry: exiles knowing his views and bent to violence might have deceived him into killing Kennedy at Dallas, to have Castro''s government blamed and its forceful overthrow demanded.{2} The Commission does not take up their recommendation: it holds his anti-Castro contacts insignificant or probably not made, or does not know of them.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 130, 134. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Slawson, Coleman, Oswald. Check: the place.'
+    src:
+      c: b5e33594
+      rows:
+        - 'w.hsca-final-report 130, 134: 2, 3'
+        - 'via w.hsca-final-report 130 n.3: 2'
+        - 'via w.hsca-final-report 130 n.4: 2'
     gloss:
       title: Commentary
       text:
@@ -23910,15 +23934,39 @@ entries:
     date: '1964'
     thread: assassination
     also: [cuba]
-    c: Odio testifies to the Warren Commission, in a deposition taken by assistant counsel J. Wesley Liebeler, that three men came to her Dallas home late in September 1963; she fixes the visit on Sept. 26 or 27, and is positive it was before Oct. 1.
+    c: Odio testifies to the Warren Commission, in a deposition taken by assistant counsel J. Wesley Liebeler, that three men came to her Dallas home late in September 1963;{2} she fixes the visit on Sept. 26 or 27, and is positive it was before Oct. 1.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 137–38. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-09-26.assassination-2]]. Names: Odio, Liebeler. Check: the day.'
+    src:
+      c: 1257a0f0
+      rows:
+        - 'w.hsca-final-report 137–38: 2, 3'
+        - 'via w.hsca-final-report 138 n.109: 2'
+        - 'via w.hsca-final-report 137 n.94: 2'
+        - 'via w.hsca-final-report 137 n.103: 3'
+        - 'via w.hsca-final-report 137 n.104: 3'
     tags: [name:silvia-odio, name:j-wesley-liebeler, ok:fields-at, ok:fields-place]
   - id: cal.1964.assassination-3
     when: '1964'
     date: '1964'
     thread: assassination
-    c: Banister dies, leaving extensive files; later in the year the Louisiana State Police buy them from his widow. By Joseph Cambre of the State Police, no file is on Oswald, but the Fair Play for Cuba Committee file holds newspaper clippings and the transcript of a radio program Oswald appeared on. The files are later destroyed, the State Police superintendent ordering all files burned that are not public record or pertinent to open criminal inquiries.
+    c: Banister dies, leaving extensive files;{2} later in the year the Louisiana State Police buy them from his widow.{4} By Joseph Cambre of the State Police, no file is on Oswald, but the Fair Play for Cuba Committee file holds newspaper clippings and the transcript of a radio program Oswald appeared on.{5} The files are later destroyed, the State Police superintendent ordering all files burned that are not public record or pertinent to open criminal inquiries.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.hsca-final-report]], 146. Made public: [[w.hsca-final-report]] (1979). Names: Banister, Cambre, Oswald.'
+    src:
+      c: af3f4a4d
+      rows:
+        - 'w.hsca-final-report 146: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 146 n.238: 2'
+        - 'via w.hsca-final-report 146 n.240: 5'
+        - 'via w.hsca-final-report 146 n.241: 5'
     tags: [name:guy-banister, name:joseph-cambre, name:oswald-lee-harvey, state:la, ok:fields-place, a:place:louisiana, a:polity:cu]
   - id: cal.1964.crime-and-hijacking
     when: '1964'
@@ -23926,6 +23974,11 @@ entries:
     thread: crime-and-hijacking
     c: Ferrie allegedly operates a service station, its franchise reportedly paid for by Marcello.
     n: '[[w.hsca-final-report]], 147. Made public: [[w.hsca-final-report]] (1979). See [[cal.1969-08-29.assassination-garrison]]. Names: Ferrie, Marcello. Check: an allegation.'
+    src:
+      c: 2da059b7
+      rows:
+        - 'w.hsca-final-report 147: all'
+        - 'via w.hsca-final-report 147 n.246: all'
     tags: [name:ferrie-david-w, name:carlos-marcello, state:la]
   - id: cal.1964.intelligence
     when: 1964–68
@@ -23944,13 +23997,20 @@ entries:
     n: '[[w.churchill-cointelpro-papers]], 41–42; the official is William Albertson, 341 n.46. Made public: by 1978, Donner''s article, as [[w.churchill-cointelpro-papers]], 341 n.46, cites it. To check: Donner, "Let Him Wear a Wolf''s Head: What the FBI Did to William Albertson," *Civil Liberties Review* 3 (Apr./May 1978), 12–22 (cited by [[w.churchill-cointelpro-papers]], 341 n.46). Names: Albertson. Check: the day.'
     tags: [name:william-albertson, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1964.intelligence-3
-    when: '1964'
+    when: 1964, by Oct. 28
     date: '1964'
+    at: before 1964-10-28
     place: cleveland
     thread: intelligence
     also: [antisubversion]
-    c: The FBI targets the entire Unitarian Society of Cleveland, because the minister and some members circulated a petition to abolish the House Un-American Activities Committee and the church gave office space to a group the Bureau did not like.
+    c: The FBI targets the entire Unitarian Society of Cleveland, because the minister and some members circulated a petition to abolish the House Un-American Activities Committee and the church gave office space to a group the Bureau did not like.{1}
     n: '[[w.churchill-cointelpro-papers]], 42–43; [[w.sen-church-final-report-book-iii]], 49, 49 nn.204–6. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the day.'
+    src:
+      c: b9167288
+      rows:
+        - 'w.churchill-cointelpro-papers 42–43: 1'
+        - 'w.sen-church-final-report-book-iii 49, 49 nn.204–6: 1'
+        - 'via w.sen-church-final-report-book-iii 49 n.204: 1'
     tags: [state:oh, city:cleveland, a:place:cleveland]
   - id: cal.1964.intelligence-4
     when: '1964'
@@ -23990,8 +24050,14 @@ entries:
     date: '1964'
     thread: intelligence
     also: [antisubversion]
-    c: COINTELPRO against the Communist Party continues under Johnson with such tactics as telling the news media that a party couple's son had been arrested for drugs, or that a party leader's wife had bought a new car, as an example of the leadership's "prosperity."
-    n: '[[w.churchill-cointelpro-papers]], 41. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Johnson. Check: the years.'
+    c: COINTELPRO against the Communist Party continues under Johnson with such tactics as telling the news media that a party couple's son had been arrested for drugs, or that a party leader's wife had bought a new car, as an example of the leadership's "prosperity."{1}
+    n: '[[w.churchill-cointelpro-papers]], 41; [[w.churchill-cointelpro-papers]], 341 n.46. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Johnson. Check: the years.'
+    src:
+      c: 0a41ff30
+      rows:
+        - 'w.churchill-cointelpro-papers 41: 1'
+        - 'w.churchill-cointelpro-papers 341 n.46: 1'
+        - 'via w.churchill-cointelpro-papers 341 n.46: 1'
     tags: [name:johnson-lyndon-b]
   - id: cal.1964.alabama-birmingham
     when: '1964'
@@ -24024,12 +24090,16 @@ entries:
     date: '1964'
     place: dallas
     thread: assassination
-    c: Dallas police withhold from the Warren Commission that Sergeant Patrick Dean, responsible for basement security and the first to hear Ruby explain how he got in, is given a polygraph test.
+    c: Dallas police withhold from the Warren Commission that Sergeant Patrick Dean, responsible for basement security and the first to hear Ruby explain how he got in, is given a polygraph test.{1} By his later account to the committee, Dean "fails" the test.{2}
     n: '[[w.hsca-final-report]], 158. Made public: [[w.hsca-final-report]] (1979). To check: HSCA appendix, vol. IX (organized crime), ¶558–59 (cited by [[w.hsca-final-report]], 158 n.131–33). See [[cal.1963-11-22.assassination]]. Names: Dean, Ruby.'
+    src:
+      c: 7c496f76
+      rows:
+        - 'w.hsca-final-report 158: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): Dean told the committee he "failed" the test; no copy of its questions and results was found ([[w.hsca-final-report]], 158).'
+        - 'HSCA (1979): no copy of the questions and results of Dean''s polygraph test is found ([[w.hsca-final-report]], 158).'
     tags: [name:dean-patrick, name:ruby-jack, a:place:dallas]
   - id: cal.1964.assassination-9
     when: '1964'
@@ -24063,12 +24133,16 @@ entries:
     when: '1964'
     date: '1964'
     thread: assassination
-    c: Orest Pena, a New Orleans bar owner and, by deBrueys, an occasional informal source in the early 1960s, testifies to the Warren Commission. By his account deBrueys, a few days before he testifies, threatens him physically and warns him against accusing deBrueys, and staff counsel Wesley Liebeler will not let him talk freely, so he decides to keep his mouth shut.
-    n: '[[w.hsca-final-report]], 192–93. To check: deposition of Pena, June 23, 1978, JFK Document 010136, 10, 18–20; executive session testimony of deBrueys (cited by [[w.hsca-final-report]], 193 n.60–63). See [[cal.1963-11-29.assassination]]. Names: Pena, deBrueys, Liebeler. Check: the day; Pena''s account, the threat denied by deBrueys.'
+    c: Orest Pena, a New Orleans bar owner and, by deBrueys, an occasional informal source in the early 1960s, testifies to the Warren Commission. By his account deBrueys, a few days before he testifies, threatens him physically and warns him against accusing deBrueys, and staff counsel Wesley Liebeler will not let him talk freely, so he decides to keep his mouth shut.{1} Pena later tells the committee that in the early 1960s he is an FBI informant, that on several occasions he sees Oswald in a restaurant with deBrueys and other government agents, believing the two know each other very well, and that deBrueys goes to Dallas before the assassination.{2}
+    n: '[[w.hsca-final-report]], 192–93. Check: deBrueys denies that Oswald was his informant; FBI files put deBrueys in Dallas only from Nov. 23 ([[w.hsca-final-report]], 193). To check: deposition of Pena, June 23, 1978, JFK Document 010136, 10, 18–20; executive session testimony of deBrueys (cited by [[w.hsca-final-report]], 193 n.60–63). See [[cal.1963-11-29.assassination]]. Names: Pena, deBrueys, Liebeler. Check: the day; Pena''s account, the threat denied by deBrueys.'
+    src:
+      c: 95de065d
+      rows:
+        - 'w.hsca-final-report 192–93: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): Pena told it that he was an FBI informant and saw Oswald with deBrueys and other government agents, and that deBrueys went to Dallas before the assassination; the committee found him not credible, the allegation first made in 1975 ([[w.hsca-final-report]], 192–93).'
+        - 'HSCA (1979): the committee finds Pena not credible, the allegation first made in 1975 ([[w.hsca-final-report]], 192–93).'
     tags: [name:orest-pena, name:warren-d-debrueys, name:j-wesley-liebeler, ok:fields-place, ok:fields-at, a:place:new-orleans]
   - id: cal.1964.king
     when: 1964–65
@@ -24096,14 +24170,21 @@ entries:
       c: 17c4d33a
       rows:
         - 'w.hsca-final-report 255–56: 2'
+        - 'via w.hsca-final-report 255 n.57: 2'
     tags: [name:yuri-nosenko, name:oswald-lee-harvey, state:va, a:place:virginia]
   - id: cal.1964.assassination-15
     when: '1964'
     date: '1964'
     thread: assassination
     also: [intelligence]
-    c: The CIA withholds from the Warren Commission information on the attempted assassination of Premier Castro that could have been relevant to it.
+    c: The CIA withholds from the Warren Commission information on the attempted assassination of Premier Castro that could have been relevant to it.{1}
     n: '[[w.hsca-final-report]], 503 (Sawyer''s dissent, agreeing); [[w.hsca-final-report]], 253. Made public: [[w.hsca-final-report]] (1979). Names: Castro.'
+    src:
+      c: d2922a54
+      rows:
+        - 'w.hsca-final-report 503: ?'
+        - 'w.hsca-final-report 253: 1'
+        - 'via w.hsca-final-report 503 n.12: 1'
     tags: [name:castro-fidel]
   - id: cal.1964-01-31.civil-rights-bill-6
     when: Jan. 31
@@ -24232,8 +24313,18 @@ entries:
     date: '1964'
     thread: assassination
     also: [press]
-    c: 'The Warren Commission decides not to view the autopsy X-rays and photographs, or let others: it is committed to publishing all the evidence it examines, and fears publication would invade the family''s privacy. It relies on the testimony of the Parkland and Bethesda doctors alone. Critics later charge that its members do not question Billy Lovelady and publish no photograph of Lovelady.'
+    c: 'The Warren Commission decides not to view the autopsy X-rays and photographs, or let others: it is committed to publishing all the evidence it examines, and fears publication would invade the family''s privacy.{2} It relies on the testimony of the Parkland and Bethesda doctors alone. Critics later charge that its members do not question Billy Lovelady and publish no photograph of Lovelady.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 41, 58. Made public: [[w.hsca-final-report]] (1979). Names: Lovelady.'
+    src:
+      c: 62f29454
+      rows:
+        - 'w.hsca-final-report 41, 58: 2, 3'
+        - 'via w.hsca-final-report 41 n.5: 2'
+        - 'via w.hsca-final-report 41 n.6: 2'
+        - 'via w.hsca-final-report 41 n.4: 2'
     tags: [name:billy-lovelady]
   - id: cal.1964.assassination-13
     when: '1964'
@@ -24253,6 +24344,11 @@ entries:
     also: [soviet-union]
     c: Nosenko, identifying himself as a KGB officer, seeks asylum in the United States.
     n: '[[w.hsca-final-report]], 101. Made public: [[w.hsca-final-report]] (1979). Names: Nosenko.'
+    src:
+      c: 4bbf9527
+      rows:
+        - 'w.hsca-final-report 101: all'
+        - 'via w.hsca-final-report 101 n.23: all'
     tags: [name:yuri-nosenko, a:polity:us]
   - id: cal.1964.assassination-16
     when: '1964'
@@ -24274,6 +24370,7 @@ entries:
   - id: cal.1964.intelligence-8
     when: '1964'
     date: '1964'
+    at: before 1964-09-24
     thread: intelligence
     also: [assassination]
     c: By a CIA records expert's recollection, only in the life of the Warren Commission does the CIA find its records system has no provision for indexing an American defector such as Oswald; it revises its records manual and makes a computer code for the category. The expert presumes "AG" was added to Oswald's opening sheet then, and says the rules for such codes forbade marking anyone as an agency employee or user.
@@ -24318,6 +24415,7 @@ entries:
     when: 1964, early
     date: '1964'
     at: before 1964-01
+    place: washington
     thread: assassination
     c: 'Early in its life the Warren Commission works to internal deadlines: March or April for the investigation, June 1 for a draft, June 30 for a final report. Johnson and others in the administration want it done before the conventions lest the assassination become an issue. Most staff lawyers are told the work will take no more than three or four months, and some are part-time.'
     n: '[[w.hsca-final-report]], 258. Made public: [[w.hsca-final-report]] (1979). To check: "The Warren Commission", HSCA-JFK appendix, vol. XI, ¶113–276 (cited by [[w.hsca-final-report]], 258 n.8–10). See [[cal.1963-11-22.assassination]]. Names: Johnson.'
@@ -24326,6 +24424,7 @@ entries:
     when: 1964, early summer
     date: '1964'
     at: before 1964-06-21
+    place: washington
     thread: assassination
     c: A number of senior Warren Commission counsel who directed important areas leave their jobs by early summer, more than four months before the investigation ends.
     n: '[[w.hsca-final-report]], 258. Made public: [[w.hsca-final-report]] (1979). To check: "The Warren Commission", HSCA-JFK appendix, vol. XI, ¶1–112 (cited by [[w.hsca-final-report]], 258 n.11). See [[cal.1963-11-22.assassination]]. Check: the report was given the President on Sept. 24; the page counts four months from early summer to the official end.'
@@ -24383,11 +24482,12 @@ entries:
     when: 1964, late
     date: '1964'
     at: before 1964-09
+    place: virginia
     thread: alabama-birmingham
     also: [civil-rights-the-executive, intelligence]
     c: 'At Robert Kennedy''s Virginia house, to Anthony Lewis, Kennedy and Marshall say Wallace and Lingo sabotaged the case. Marshall: the bombers "got themselves arrested, really, by the state highway patrol", for dynamite, to head off murder. Lewis: does Wallace think churches may be bombed? Kennedy: he has not had to face it; Marshall: they "must have known that they blew a chance."'
     n: '[[w.carter-politics-of-rage-1995]], 191–92. Made public: Carter, *The Politics of Rage* (1995). Check: the date, given only as a little over a year after the bombing. To check: Oral history interview, Robert Kennedy and Burke Marshall by Anthony Lewis, John F. Kennedy Library (cited by [[w.carter-politics-of-rage-1995]], 192 n.124). Names: Robert Kennedy, Marshall, Lewis, Lingo, Wallace.'
-    tags: [name:kennedy-robert-f, name:marshall-burke, name:lewis-anthony, name:lingo-albert-j, name:wallace-george-c]
+    tags: [name:kennedy-robert-f, name:marshall-burke, name:lewis-anthony, name:lingo-albert-j, name:wallace-george-c, a:place:virginia]
   - id: cal.1964-01.elections-1964-wallace-2
     when: Jan.
     date: 1964-01
@@ -24648,8 +24748,9 @@ entries:
         - 'w.witcover-white-knight 119: 2'
     tags: [ok:fields-time, name:agnew-spiro-t, name:brewster-daniel-b, name:wallace-george-c, name:johnson-lyndon-b, state:md]
   - id: cal.1964.elections-1964-5-2
-    when: '1964'
+    when: 1964, to Nov. 3
     date: '1964'
+    at: before 1964-11-04
     thread: elections-1964
     also: [open-housing, conservative-movement]
     c: Shearer, 31, a consultant and San Francisco publisher, directs the California Real Estate Association's Proposition 14 campaign against fair housing; it carries every county, with 70 percent of white voters.
@@ -24880,8 +24981,9 @@ entries:
     c: A year on, the Dallas County Improvement Association invites SCLC and SNCC to help organize marches.
     n: '[[w.carter-politics-of-rage-1995]], 240.'
   - id: cal.1964.alabama
-    when: '1964'
+    when: 1964, spring
     date: '1964'
+    at: before 1964-06-03
     thread: alabama
     also: [elections-1964]
     c: Wallace backs the White Citizens' Council, the John Birch Society and the Klan in their campaign, successful, to block Elliott's re-election to Congress as "soft on the nigger question."
@@ -24895,6 +24997,12 @@ entries:
     also: [elections-1968-wallace]
     c: Kent Courtney, a former Bircher, publisher of the *Citizen* and head of the new Conservative Society of America, embraces Wallace after Goldwater's defeat as the nation's redeemer.
     n: '[[w.carter-politics-of-rage-1995]], 295. Names: Courtney, Wallace. Check: the month.'
+    src:
+      c: caea773c
+      rows:
+        - 'w.carter-politics-of-rage-1995 295: all'
+        - 'via w.carter-politics-of-rage-1995 295 n.4a: all'
+        - 'via w.carter-politics-of-rage-1995 295 n.4b: all'
     tags: [name:kent-courtney, name:wallace-george-c]
   - id: cal.1964.conservative-movement-2
     when: '1964'

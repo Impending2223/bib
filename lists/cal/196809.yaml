@@ -1109,8 +1109,14 @@ entries:
     when: Sept. 8
     date: '1968-09-08'
     thread: black-nationalism
-    c: Hoover, in the *New York Times*, calls the Black Panthers "the greatest [single] threat to the internal security of the country."
-    n: '[[w.churchill-cointelpro-papers]], 123. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover.'
+    c: Hoover, in the *New York Times*, calls the Black Panthers "the greatest [single] threat to the internal security of the country."{1}
+    n: '[[w.churchill-cointelpro-papers]], 123; [[w.churchill-cointelpro-papers]], 356 n.61. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover.'
+    src:
+      c: 944c1c5c
+      rows:
+        - 'w.churchill-cointelpro-papers 123: 1'
+        - 'w.churchill-cointelpro-papers 356 n.61: 1'
+        - 'via w.churchill-cointelpro-papers 356 n.61: 1'
     tags: [name:hoover-j-edgar]
   - id: cal.1968-09-09.soviet-union
     when: Sept. 9
@@ -1486,8 +1492,26 @@ entries:
     date: '1968-09-09'
     thread: elections-1968-wallace
     part_of: cal.1968-09-09.elections-1968-2
-    c: By early September the choice leaks, reporters calling it a "done deal." Wallace's Kentucky chairman calls Chandler an "out-and-out integrationist" and resigns, seven electors with him; Birchers protest; Bunker Hunt telephones, having wanted Benson, whom Mormon leaders barred. Wallace panics at contributors' calls; Trammell and Turnipseed say Hunt's veto alone decided it. Morgan, Jackson and Trammell fly to Kentucky, under 36 hours before the planned Washington announcement, to say Wallace must renege.
+    c: By early September the choice leaks, reporters calling it a "done deal."{2} Wallace's Kentucky chairman calls Chandler an "out-and-out integrationist" and resigns, seven electors with him; Birchers protest; Bunker Hunt telephones, having wanted Benson, whom Mormon leaders barred.{4} Wallace panics at contributors' calls;{5} Trammell and Turnipseed say Hunt's veto alone decided it.{7} Morgan, Jackson and Trammell fly to Kentucky, under 36 hours before the planned Washington announcement, to say Wallace must renege.{8}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
+      '7': '6'
+      '8': '6'
     n: '[[w.carter-politics-of-rage-1995]], 356. See [[cal.1968-09-09.elections-1968-2]]. Names: Chandler, George Wallace, Bunker Hunt, Benson, Trammell, Turnipseed, Earl Morgan, Cecil Jackson. Check: Carter has the aides fly to drop Chandler; [[w.chester-american-melodrama]], 697, has them ask him to disown his record.'
+    src:
+      c: 1945fd92
+      rows:
+        - 'w.carter-politics-of-rage-1995 356: 2, 4, 5, 7, 8'
+        - 'via w.carter-politics-of-rage-1995 356 n.112: 2'
+        - 'via w.carter-politics-of-rage-1995 356 n.113a: 5'
+        - 'via w.carter-politics-of-rage-1995 356 n.113b: 5'
+        - 'via w.carter-politics-of-rage-1995 356 n.113c: 5'
+        - 'via w.carter-politics-of-rage-1995 356 n.113d: 5'
+        - 'via w.carter-politics-of-rage-1995 356 n.114: 8'
     tags: [name:chandler-a-b, name:wallace-george-c, name:nelson-bunker-hunt, name:benson-ezra-taft, name:seymore-trammell, name:tom-turnipseed, name:earl-morgan, name:cecil-jackson, ok:fields-place, a:place:kentucky, a:place:washington]
   - id: cal.1968-09-09.intelligence
     when: Sept. 9
@@ -1772,8 +1796,13 @@ entries:
     place: flint
     thread: labor
     also: [elections-1968-wallace]
-    c: Flint, Mich. UAW Local 326, one of the union's largest, overwhelmingly endorses Wallace, a jolt to the AFL-CIO leadership.
+    c: Flint, Mich. UAW Local 326, one of the union's largest, overwhelmingly endorses Wallace, a jolt to the AFL-CIO leadership.{1}
     n: '[[w.carter-politics-of-rage-1995]], 351–52. Names: George Wallace.'
+    src:
+      c: a882aa44
+      rows:
+        - 'w.carter-politics-of-rage-1995 351–52: 1'
+        - 'via w.carter-politics-of-rage-1995 352 n.95: 1'
     tags: [name:wallace-george-c, a:place:flint]
   - id: cal.1968.elections-1968-wallace-27
     when: By Sept. 10
@@ -2016,8 +2045,14 @@ entries:
     thread: elections-1968-nixon
     also: [desegregation-schools]
     part_of: cal.1968-09-11.elections-1968-nixon-3
-    c: 'Charlotte, the same interview. Of busing "slum" children to richer areas: "All you do is destroy their ability to compete"; the first time he publicly says desegregation hurts blacks. Local television misses the shift, the *Charlotte Observer* buries it; Nixon refuses Dent excerpts for regional ads; "freedom of choice" the best solution, he suggests. Dent waits for a reaction that never comes.'
+    c: 'In the same Charlotte interview the Republican candidate says of busing "slum" children to richer areas: "All you do is destroy their ability to compete"; it is the first time he publicly says desegregation hurts blacks. Local television misses the shift, and the *Charlotte Observer* buries it. Nixon refuses Dent excerpts for regional ads. He suggests that "freedom of choice" is the best solution. Dent waits for a reaction that never comes.'
     n: '[[w.carter-politics-of-rage-1995]], 350. See [[cal.1968-09-11.elections-1968-nixon-3]]. Names: Nixon, Dent.'
+    src:
+      c: c60084ab
+      rows:
+        - 'w.carter-politics-of-rage-1995 350: all'
+        - 'via w.carter-politics-of-rage-1995 350 n.91: all'
+        - 'via w.carter-politics-of-rage-1995 350 n.93: all'
     tags: [name:nixon-richard-m, name:dent-harry-s, a:place:charlotte]
   - id: cal.1968-09-11.elections-1968-nixon-7
     when: Sept. 11
@@ -2438,6 +2473,9 @@ entries:
   - id: cal.1968-09-13.elections-1968-wallace
     when: Sept. 13
     date: '1968-09-13'
+    place:
+      - los-angeles
+      - new-york-city
     thread: elections-1968-wallace
     also: [conservative-movement]
     c: Jack Nelson and Nicholas Chriss of the *Los Angeles Times* and Peter Kihss of the *New York Times* document the Wallace movement's ties to right-wing, even neo-fascist, extremists; it little moves voters.
@@ -3297,8 +3335,16 @@ entries:
     place: memphis
     thread: king
     also: [court]
-    c: Memphis. Arthur Hanes Sr., for Ray, moves before Judge W. Preston Battle to change the conditions of Ray's confinement.
+    c: Memphis.{2} Arthur Hanes Sr., for Ray, moves before Judge W. Preston Battle to change the conditions of Ray's confinement.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 456. Made public: [[w.hsca-final-report]] (1979). Names: Hanes, Ray, Battle.'
+    src:
+      c: 90202c78
+      rows:
+        - 'w.hsca-final-report 456: 2, 3'
+        - 'via w.hsca-final-report 456 n.153: 3'
     tags: [name:arthur-hanes-sr, name:ray-james-earl, name:w-preston-battle, city:memphis, state:tn, a:place:memphis]
   - id: cal.1968-09-19.elections-1968
     when: Sept. 19
@@ -4814,10 +4860,10 @@ entries:
     date: '1968-09-27'
     place: chicago
     thread: elections-1968-wallace
-    c: 'Chicago. LeMay meets Wallace, ex-sergeant and old Pacific commander: Wallace denies being a racist, promises him a free hand on defense, admits they can hardly win but would educate on Communism; he is "damn sure going to try to keep Humphrey from being elected" and a deadlocked college could. LeMay proud to serve. Jones schedules the announcement for 10 a.m. Oct. 3 in Pittsburgh.{1} Trammell, Jackson and Jones are optimistic about Florida in late September.{2}'
+    c: 'In Chicago, LeMay meets Wallace, ex-sergeant and old Pacific commander: Wallace denies being a racist, promises him a free hand on defense, admits they can hardly win but would educate on Communism; he is "damn sure going to try to keep Humphrey from being elected" and a deadlocked college could. LeMay says he is proud to serve. Jones schedules the announcement for 10 a.m. Oct. 3 in Pittsburgh.{1} Trammell, Jackson and Jones are optimistic about Florida in late September.{2}'
     n: '[[w.carter-politics-of-rage-1995]], 358; [[w.carter-politics-of-rage-1995]], 369. To check: Thomas M. Coffey, Iron Eagle, 445 (cited by [[w.carter-politics-of-rage-1995]], 513 n.119). See [[cal.1968-10-03.elections-1968]]. Names: LeMay, George Wallace, Humphrey, Trammell.'
     src:
-      c: ee540f5a
+      c: a0ed2eaa
       rows:
         - 'w.carter-politics-of-rage-1995 358: 1'
         - 'w.carter-politics-of-rage-1995 369: 2'
@@ -4828,7 +4874,7 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence]
-    c: 'George Moore asks Sullivan to approve a letter telling field offices with Black Panther activity to accelerate the program against the party, "the most violence-prone organization of all the extremist groups": factions among leaders, suspicion over money, spouses and informers, ghetto opposition. No action without Bureau authority. Approved.'
+    c: 'George Moore asks Sullivan to approve a letter telling field offices with Black Panther activity to accelerate the program against the party, "the most violence-prone organization of all the extremist groups": factions among leaders, suspicion over money, spouses and informers, ghetto opposition. No action is to be taken without Bureau authority. The letter is approved.'
     n: 'Moore to Sullivan, "(Black Panther Party)," Sept. 27, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 124–25). [[w.churchill-cointelpro-papers]], 124–25. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Moore, Sullivan. Check: the authors, 123, have Sullivan send it to Moore; the facsimile has Moore to Sullivan.'
     tags: [name:moore-george-c, name:sullivan-william-c]
   - id: cal.1968-09-28.vietnam-paris
@@ -6669,9 +6715,15 @@ entries:
   - id: cal.1968-09.king
     when: Sept.
     date: 1968-09
+    place: memphis
     thread: king
     c: Ray and Hanes amend their contract, limiting Hanes's share to $20,000 plus expenses.
     n: '[[w.hsca-final-report]], 318. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Hanes.'
+    src:
+      c: 05a3214d
+      rows:
+        - 'w.hsca-final-report 318: all'
+        - 'via w.hsca-final-report 318 n.203: all'
     tags: [name:ray-james-earl, name:arthur-hanes-sr, ok:fields-place]
   - id: cal.1968-09-30.king
     when: Sept. 30
@@ -6679,7 +6731,7 @@ entries:
     place: memphis
     thread: king
     also: [court]
-    c: 'Memphis. Evidentiary hearing before Battle. For the sheriff, Capt. Billie J. Smith: Ray''s mail is read and censored; papers between him and his lawyer are perused for security only. Battle rules their written notes privileged, the sheriff or his agent to peruse them only for attempts on jail security, not to ascertain their full contents. The FBI''s Memphis office teletypes the ruling to Washington.'
+    c: Memphis. Evidentiary hearing before Battle. Capt. Billie J. Smith testifies for the sheriff that Ray's mail is read and censored and that papers between him and his lawyer are perused for security only. Battle rules their written notes privileged; the sheriff or his agent may peruse them only for attempts on jail security, not to ascertain their full contents. The FBI's Memphis office teletypes the ruling to Washington.
     n: '[[w.hsca-final-report]], 456. Made public: [[w.hsca-final-report]] (1979). To check: testimony of Capt. Billie J. Smith, hearing on the defense motion, MLK Document 110337, and FBI teletype, Memphis to Director, Sept. 30, 1968, MURKIN file 44-38861-5209 (cited by [[w.hsca-final-report]], 456 nn.153–54). Names: Smith, Ray, Battle. Check: the report''s note dates Smith''s testimony Sept. 30, 1978.'
     tags: [name:billie-j-smith, name:ray-james-earl, name:w-preston-battle, city:memphis, state:tn, a:place:memphis, a:place:washington]
   - id: cal.1968-09.elections-1968-wallace-2
@@ -6737,10 +6789,11 @@ entries:
     when: Sept., mid
     date: 1968-09
     at: before 1968-09-11
+    place: webster-ma
     thread: elections-1968-wallace
     c: Near Webster, Mass. Arranging a rally at a Polish-American club, Turnipseed is told by its president that the members are all for Wallace, then asked whether Wallace would round up the blacks (his slur) and shoot them; told no, only worry about agitators, the man says he does not know whether he is for him.
     n: '[[w.carter-politics-of-rage-1995]], 362. To check: Tom Turnipseed, interview by Carter, July 21, 1988 (cited by [[w.carter-politics-of-rage-1995]], 513 n.131). Names: Turnipseed, George Wallace.'
-    tags: [name:tom-turnipseed, name:wallace-george-c]
+    tags: [name:tom-turnipseed, name:wallace-george-c, a:place:webster-ma]
   - id: cal.1968-09.elections-1968-nixon-14
     when: Sept., mid
     date: 1968-09

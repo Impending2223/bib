@@ -1161,7 +1161,7 @@ entries:
     also: [war-opposition]
     part_of: cal.1967-04-04.king
     c: King warns that the nation nears "spiritual death" and says the high share of Black deaths in Vietnam shows a "cruel manipulation of the poor." The press takes the address as his public break with the war, though he had urged a negotiated settlement since early 1965.
-    n: '[[w.hsca-final-report]], 277–78. Names: Martin Luther King.'
+    n: '[[w.hsca-final-report]], 277–78. To check: [[w.lewis-king]] (cited by [[w.hsca-final-report]], 277 n.5, 278 n.6). Names: Martin Luther King.'
     tags: [name:king-martin-luther-jr, city:nyc, state:ny, i:place:new-york-city]
     time_zone: America/New_York
   - id: cal.1967-04-04.japan
@@ -10717,8 +10717,17 @@ entries:
     date: '1967-04-22'
     place: jefferson-city
     thread: king
-    c: John Ray visits James Earl Ray at the Missouri State Penitentiary, the day before the escape, the last of at least nine visits or attempts. Their brother Jerry had visited three or four times and at least once borrowed money from James.
+    c: John Ray visits James Earl Ray at the Missouri State Penitentiary, the day before the escape, the last of at least nine visits or attempts.{2} Their brother Jerry had visited three or four times and at least once borrowed money from James.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.report-of-the-department]], 102; [[w.hsca-final-report]], 339 (the visitor records). Made public: [[w.report-of-the-department]] (1977). Names: John Ray, Ray, Jerry Ray.'
+    src:
+      c: 5d05d3ea
+      rows:
+        - 'w.report-of-the-department 102: 2, 3'
+        - 'w.hsca-final-report 339: ?'
+        - 'via w.hsca-final-report 339 n.73: 2'
     gloss:
       title: Commentary
       text:
@@ -11114,12 +11123,23 @@ entries:
     place: jefferson-city
     thread: king
     part_of: cal.1967-04-23.king
-    c: Jefferson City. The 5 p.m. prisoner count misses Ray and police are alerted to a "possible escape." Lieutenant William R. Turner, the yard officer, by his later account hears from an inmate about 9 that morning that he has escaped, possibly in a breadbox, tells his supervisor and alerts both farms. Officers are still searching inside the walls three days later.{1}
+    c: Jefferson City.{2} The 5 p.m. prisoner count misses Ray and police are alerted to a "possible escape."{3} Lieutenant William R. Turner, the yard officer, by his later account hears from an inmate about 9 that morning that he has escaped, possibly in a breadbox, tells his supervisor and alerts both farms.{5} Officers are still searching inside the walls three days later.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 429. Made public: [[w.hsca-final-report]] (1979). See [[cal.1967-04-23.king]]. Names: Ray, Turner.'
     src:
       c: 39d42de0
       rows:
-        - 'w.hsca-final-report 429: 1'
+        - 'w.hsca-final-report 429: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 429 n.197a: 3'
+        - 'via w.hsca-final-report 429 n.197b: 3'
+        - 'via w.hsca-final-report 429 n.198: 5'
+        - 'via w.hsca-final-report 429 n.196a: 6'
+        - 'via w.hsca-final-report 429 n.196b: 6'
     tags: [name:ray-james-earl, name:william-r-turner]
     time_range:
       - 1967-04-23T15:00Z

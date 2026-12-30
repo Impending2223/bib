@@ -19863,6 +19863,11 @@ entries:
     thread: assassination-garrison
     c: Sightings of Oswald at Clinton first surface publicly, as evidence in District Attorney Jim Garrison's assassination inquiry at New Orleans.
     n: '[[w.hsca-final-report]], 142. See [[cal.1967-02-17.assassination]]. Names: Oswald, Garrison.'
+    src:
+      c: dc3cb529
+      rows:
+        - 'w.hsca-final-report 142: all'
+        - 'via w.hsca-final-report 142 n.184: all'
     tags: [name:oswald-lee-harvey, name:garrison-jim, state:la, city:new-orleans, ok:fields-place, a:place:new-orleans]
   - id: cal.1967.civil-disorders-2
     when: '1967'
@@ -19887,8 +19892,16 @@ entries:
     when: '1967'
     date: '1967'
     thread: vietnam
-    c: American forces in Vietnam grow past 500,000 and more than 6,000 Americans have died; opposition to the war intensifies, King among those calling for disengagement and a settlement.
+    c: American forces in Vietnam grow past 500,000 and more than 6,000 Americans have died;{2} opposition to the war intensifies, King among those calling for disengagement and a settlement.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 277. Names: Martin Luther King. Check: the figures; the House committee gives them "by 1967".'
+    src:
+      c: 77a3b2f6
+      rows:
+        - 'w.hsca-final-report 277: 2, 3'
+        - 'via w.hsca-final-report 277 n.4: 2'
     tags: [name:king-martin-luther-jr, polity:us]
   - id: cal.1967.vietnam-3
     when: '1967'
@@ -19909,18 +19922,23 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 85 n.4: ?'
         - 'w.hsca-final-report 114: 1'
         - 'w.hsca-final-report 116: 2'
+        - 'via w.hsca-final-report 116 n.111: 2'
     tags: [name:rosselli-john, name:harvey-william-k]
   - id: cal.1967.black-nationalism
     when: 1967, the late 1960s
     date: '1967'
     thread: black-nationalism
     c: The Black Panther Party, with chapters across the country and a ten-point program for black self-determination, forms legal armed street patrols against the Klan and police brutality, gives out free food and health care, fights hard drugs, helps build a "rainbow coalition" against intervention abroad and for community control of police and schools, and its weekly, *The Black Panther*, reaches more than 100,000 readers.{1} The free breakfasts and free health care begin late in 1967, and by summer 1968 a community education project is added.{2}
-    n: '[[w.churchill-cointelpro-papers]], xv-xvi (Brian Glick''s preface); [[w.churchill-cointelpro-papers]], 123.'
+    n: '[[w.churchill-cointelpro-papers]], xv-xvi (Brian Glick''s preface); [[w.churchill-cointelpro-papers]], 123; [[w.churchill-cointelpro-papers]], 356 n.63; [[w.churchill-cointelpro-papers]], 356 n.65.'
     src:
       c: '17243589'
       rows:
         - 'w.churchill-cointelpro-papers xv-xvi: ?'
         - 'w.churchill-cointelpro-papers 123: 2'
+        - 'w.churchill-cointelpro-papers 356 n.63: 1, 2'
+        - 'w.churchill-cointelpro-papers 356 n.65: 1, 2'
+        - 'via w.churchill-cointelpro-papers 356 n.63: 1'
+        - 'via w.churchill-cointelpro-papers 356 n.65: 2'
     gloss:
       title: Commentary
       text:
@@ -19992,11 +20010,15 @@ entries:
     date: '1967'
     place: louisville
     thread: king
-    c: Louisville. By Charles Lee Bell's account, Albert Ridley and Bishop Eubanks Tucker tell him in 1967 and 1968 that the city is a fallback site to kill King if Memphis fails, Ridley to pass Cuban money from a man named Cordova to police and an FBI agent to withdraw his protection.
-    n: '[[w.hsca-final-report]], 400–01. To check: Statement of Charles Lee Bell to the House Select Committee on Assassinations, received Oct. 11, 1977 (MLK document 210221) (cited by [[w.hsca-final-report]], 400 n.332). Made public: [[w.hsca-final-report]] (1979). Names: Bell, Ridley, Tucker, King. Check: a House committee found the story not credible; Bell gave contradictory versions.'
+    c: Louisville. By Charles Lee Bell's account, Albert Ridley and Bishop Eubanks Tucker tell him in 1967 and 1968 that the city is a fallback site to kill King if Memphis fails, Ridley to pass Cuban money from a man named Cordova to police and an FBI agent to withdraw his protection.{1} Tucker, Bell says, has it from King's brother A. D. King, who has it from a Black director of safety of the city, and Huey Newton and Stokely Carmichael know of the plot.{2}
+    n: '[[w.hsca-final-report]], 400–01. To check: Statement of Charles Lee Bell to the House Select Committee on Assassinations, received Oct. 11, 1977 (MLK document 210221) (cited by [[w.hsca-final-report]], 400 n.332). Made public: [[w.hsca-final-report]] (1979). Names: Bell, Ridley, Tucker, King, A. D. King, Carmichael. Check: a House committee found the story not credible; Bell gave contradictory versions.'
+    src:
+      c: 7f2f3f87
+      rows:
+        - 'w.hsca-final-report 400–01: 1, 2'
     gloss:
-      - Bell said Tucker had it from King's brother, A. D. King, who had it from a Black Louisville director of safety, and that Huey Newton and Stokely Carmichael knew of the plot; A. Wilson Edwards, the only Black director of safety, denied knowing Bell ([[w.hsca-final-report]], 400–01).
-    tags: [name:charles-lee-bell, name:albert-ridley, name:eubanks-tucker, name:king-martin-luther-jr, state:ky, city:louisville, a:place:louisville, a:place:memphis, a:polity:cu]
+      - A. Wilson Edwards, the only Black director of safety, denied knowing Bell ([[w.hsca-final-report]], 400–01).
+    tags: [name:charles-lee-bell, name:albert-ridley, name:eubanks-tucker, name:king-martin-luther-jr, state:ky, city:louisville, a:place:louisville, a:place:memphis, a:polity:cu, name:a-d-king, name:carmichael-stokely]
   - id: cal.1967.king-3
     when: 1967, fall
     date: '1967'
@@ -20028,16 +20050,37 @@ entries:
     date: '1967'
     at: before 1967-06-21
     thread: king
-    c: Canada. By Huie, a woman companion of Ray says that at dinner he said something like "You got to live near niggers to know 'em." To the Royal Canadian Mounted Police she says he showed no hatred of blacks and never spoke of King.
+    c: Canada.{2} By Huie, a woman companion of Ray says that at dinner he said something like "You got to live near niggers to know 'em."{3} To the Royal Canadian Mounted Police she says he showed no hatred of blacks and never spoke of King.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 328. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Huie, King. Check: the day of the police interview.'
+    src:
+      c: dbcf163e
+      rows:
+        - 'w.hsca-final-report 328: 2, 3, 4'
+        - 'via w.hsca-final-report 328 n.7: 3'
     tags: [name:ray-james-earl, name:william-bradford-huie, name:king-martin-luther-jr, ok:fields-place, ok:fields-time, a:polity:ca]
   - id: cal.1967.king-10
     when: '1967'
     date: '1967'
     place: imperial-mo
     thread: king
-    c: At Kauffmann's Buff Acres Motel it is often said, when money is short, that one can always make $20,000 or $30,000 killing King, "the big nigger", "for John", Kauffmann. So an unnamed informant of the Jefferson County sheriff later swears. By him Kauffmann takes stolen goods for room rent and runs prostitution and drugs there; he gives this to two officers and pursues it no further.
+    c: At Kauffmann's Buff Acres Motel it is often said, when money is short, that one can always make $20,000 or $30,000 killing King, "the big nigger", "for John", Kauffmann.{2} So an unnamed informant of the Jefferson County sheriff later swears.{4} By him Kauffmann takes stolen goods for room rent and runs prostitution and drugs there;{5} he gives this to two officers and pursues it no further.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.hsca-final-report]], 363, 372; [[w.hsca-final-report]], 455. Made public: [[w.hsca-final-report]] (1979). Names: King, Kauffmann. Check: who; he is "witness A", an informant in 1967 and 1968, and Imperial is given here, "Barnhardt, Mo." at 364.'
+    src:
+      c: 18f588bb
+      rows:
+        - 'w.hsca-final-report 363, 372: 2, 4, 5, 6'
+        - 'w.hsca-final-report 455: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 363 n.235: 2, 5'
     gloss:
       title: Commentary
       text:
@@ -20085,13 +20128,17 @@ entries:
     when: '1967'
     date: '1967'
     thread: king
-    c: Witnesses in Mexico and California confirm Ray's interest in marihuana and his occasional use of it; William Bradford Huie writes that he leaves Mexico with "his Mustang loaded" with it, and Ronald Dennino swears, from what Marie Martin told him, that Ray once had a kilo. Martin denies knowing of substantial trafficking.
+    c: Witnesses in Mexico and California confirm Ray's interest in marihuana and his occasional use of it; William Bradford Huie writes that he leaves Mexico with "his Mustang loaded" with it, and Ronald Dennino swears, from what Marie Martin told him, that Ray once had a kilo. Martin denies knowing of substantial trafficking.{1} Ray later acknowledges discussing marihuana with some "hippies" and a bartender in Puerto Vallarta, and of smuggling says, "I was thinking about it one time."{2}
     n: '[[w.hsca-final-report]], 342–43. Made public: [[w.hsca-final-report]] (1979). To check: interviews of Irma Morales and others in Mexico, and Sharon Rhodes and Tomas Lau to the FBI, 1968 (cited by [[w.hsca-final-report]], 655 nn.31, 33). Names: Ray, Huie, Dennino, Martin.'
+    src:
+      c: b670c285
+      rows:
+        - 'w.hsca-final-report 342–43: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): Ray acknowledged discussing marihuana with "hippies" and a bartender in Puerto Vallarta and, asked about smuggling, said he was thinking about it one time; the committee found no evidence it was a main source of his money ([[w.hsca-final-report]], 342–43 and n.23).'
-    tags: [name:ray-james-earl, name:william-bradford-huie, name:ronald-dennino, name:marie-martin, ok:fields-place, a:polity:mx, a:place:california]
+        - 'HSCA (1979): the committee found no evidence that marihuana was a main source of his money ([[w.hsca-final-report]], 342–43 and n.23).'
+    tags: [name:ray-james-earl, name:william-bradford-huie, name:ronald-dennino, name:marie-martin, ok:fields-place, a:polity:mx, a:place:california, a:place:puerto-vallarta]
   - id: cal.1967.king-memphis
     when: 1967, late
     date: '1967'
@@ -20125,16 +20172,32 @@ entries:
     at: before 1967-07
     place: jefferson-city
     thread: king
-    c: The old posters ordered destroyed once the mistake is found, corrected posters of Ray are printed and distributed.
+    c: The old posters ordered destroyed once the mistake is found, corrected posters of Ray are printed and distributed.{1}
     n: '[[w.hsca-final-report]], 428. Made public: [[w.hsca-final-report]] (1979). Names: Ray. Check: the day.'
+    src:
+      c: d6be07fe
+      rows:
+        - 'w.hsca-final-report 428: 1'
+        - 'via w.hsca-final-report 428 n.183: 1'
     tags: [name:ray-james-earl]
   - id: cal.1967.assassination
     when: '1967'
     date: '1967'
     thread: assassination
     also: [press]
-    c: Sylvia Meagher, in *Accessories After the Fact*, argues that the Mannlicher-Carcano's chain of possession is meaningless, other rifles bearing the serial number C2766; that the photograph of Oswald with the rifle is fake and the palmprint planted; that police first called it a 7.5 mm German Mauser; and disputes that Oswald shot at Walker.
+    c: Sylvia Meagher, in *Accessories After the Fact*, argues that the Mannlicher-Carcano's chain of possession is meaningless, other rifles bearing the serial number C2766;{2} that the photograph of Oswald with the rifle is fake and the palmprint planted; that police first called it a 7.5 mm German Mauser;{4} and disputes that Oswald shot at Walker.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
     n: '[[w.hsca-final-report]], 51, 54, 60. Names: Meagher, Oswald, Walker.'
+    src:
+      c: a68e53ea
+      rows:
+        - 'w.hsca-final-report 51, 54, 60: 2, 4, 5'
+        - 'via w.hsca-final-report 54 n.89: 2'
+        - 'via w.hsca-final-report 60 n.134: 5'
     tags: [name:sylvia-meagher, name:oswald-lee-harvey, name:walker-edwin-a]
   - id: cal.1967.assassination-2
     when: '1967'
@@ -20304,6 +20367,10 @@ entries:
     thread: elections-1968-wallace
     c: 'Business supporters pay operatives at headquarters: Oscar Harper keeps Asa Carter''s salary going, Klan leader Robert Shelton draws a sinecure from highway contractors and publisher Jimmy Faulkner lends Jack House for campaign literature.'
     n: '[[w.carter-politics-of-rage-1995]], 300. Made public: Carter, *The Politics of Rage* (1995). Names: Harper, Asa Carter, Shelton, Faulkner, House.'
+    src:
+      c: e272af03
+      rows:
+        - 'w.carter-politics-of-rage-1995 300: all'
     tags: [state:al, name:oscar-harper, name:carter-asa, name:robert-shelton, name:jimmy-faulkner, name:jack-house]
   - id: cal.1967.elections-1968-wallace-8
     when: 1967, early fall
@@ -20377,8 +20444,12 @@ entries:
     date: '1967'
     thread: alabama
     also: [health]
-    c: The governor presses her husband to raise money for Bryce and Partlow.
+    c: The governor presses her husband to raise money for Bryce and Partlow.{1}
     n: '[[w.carter-politics-of-rage-1995]], 321. Made public: Carter, *The Politics of Rage* (1995). Names: Lurleen Wallace, Wallace. Check: the months.'
+    src:
+      c: 216fd682
+      rows:
+        - 'w.carter-politics-of-rage-1995 321: 1'
     tags: [state:al, name:wallace-lurleen-b, name:wallace-george-c, ok:fields-at]
   - id: cal.1967.elections-1968-wallace-13
     when: '1967'
@@ -20410,8 +20481,10 @@ entries:
     n: '[[w.churchill-cointelpro-papers]], 106. Made public: at the time, by the President''s own announcement, as [[w.churchill-cointelpro-papers]], 106, reports it. To check: Goldstein, *Political Repression in Modern America*, 450 (cited by [[w.churchill-cointelpro-papers]], 354 n.46). Names: Johnson.'
     tags: [name:johnson-lyndon-b, ok:fields-place, a:place:detroit, a:place:newark]
   - id: cal.1967.black-nationalism-2
-    when: '1967'
+    when: 1967, after July
     date: '1967'
+    at: after 1967-07-31
+    place: washington
     thread: black-nationalism
     also: [intelligence, civil-disorders]
     c: Attorney General Ramsey Clark tells Hoover by memorandum to use the FBI's "maximum resources" to learn whether any group plans, promotes or aggravates riots, and suggests that it find or place "sources or informants" in "black nationalist organizations" such as SNCC, CORE "and other less publicized groups."
@@ -20427,6 +20500,7 @@ entries:
   - id: cal.1967.black-nationalism-4
     when: '1967'
     date: '1967'
+    place: washington
     thread: black-nationalism
     also: [intelligence]
     c: Hoover has Sullivan compile a Rabble Rouser Index of "individuals who have demonstrated a potential for fomenting racial discord," finer than the Security Index, to help choose targets for the black nationalist program; the listing is computerized.
@@ -20472,11 +20546,18 @@ entries:
     date: '1967'
     thread: black-nationalism
     also: [intelligence]
-    c: Over the program's first year the FBI builds a network of some 4,000 members from its TOPLEV and BLACPRO efforts and new recruits, the Ghetto Informant Program.
-    n: '[[w.churchill-cointelpro-papers]], 110. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the year runs from August 1967; the authors give about 3,248 informants by summer 1968 elsewhere.'
+    c: Over the program's first year the FBI builds a network of some 4,000 members from its TOPLEV and BLACPRO efforts and new recruits, the Ghetto Informant Program.{1}
+    n: '[[w.churchill-cointelpro-papers]], 110; [[w.churchill-cointelpro-papers]], 354 n.50. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the year runs from August 1967; the authors give about 3,248 informants by summer 1968 elsewhere.'
+    src:
+      c: c9519b00
+      rows:
+        - 'w.churchill-cointelpro-papers 110: 1'
+        - 'w.churchill-cointelpro-papers 354 n.50: 1'
+        - 'via w.churchill-cointelpro-papers 354 n.50: 1'
   - id: cal.1967.mississippi
-    when: '1967'
+    when: 1967, after Oct. 21
     date: '1967'
+    at: after 1967-10-21
     thread: mississippi
     also: [court]
     c: 'Judge Harold Cox, at the sentencing of those convicted over Neshoba: "They killed one nigger, one Jew, and a white man. I gave them what I thought they deserved." Sentences of three to ten years.'
@@ -20716,8 +20797,14 @@ entries:
     at: before 1967-06
     thread: war-opposition
     also: [students, draft]
-    c: Over the summer more than 30,000 students go into northern cities in Vietnam Summer, teaching against the war and the draft in local communities.
-    n: '[[w.churchill-cointelpro-papers]], 174. See [[cal.1967-04-23.war-opposition]].'
+    c: Over the summer more than 30,000 students go into northern cities in Vietnam Summer, teaching against the war and the draft in local communities.{1}
+    n: '[[w.churchill-cointelpro-papers]], 174; [[w.churchill-cointelpro-papers]], 371 n.57. See [[cal.1967-04-23.war-opposition]].'
+    src:
+      c: f3ca096c
+      rows:
+        - 'w.churchill-cointelpro-papers 174: 1'
+        - 'w.churchill-cointelpro-papers 371 n.57: 1'
+        - 'via w.churchill-cointelpro-papers 371 n.57: 1'
   - id: cal.1967.vietnam-2
     when: '1967'
     date: '1967'

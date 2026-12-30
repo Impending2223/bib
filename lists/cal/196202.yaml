@@ -1154,7 +1154,12 @@ entries:
     date: '1962-02-03'
     thread: king
     also: [antisubversion, communist-parties-abroad]
-    c: 'Bland to Sullivan, on White''s request for Levison''s file: the information on Levison''s party ties some five years old, from two informants in the party.{1} Hoover''s notation: "King is no good any way. Under no circumstances should our informant be endangered."{2} The file not to be shown, being too important.{3} Bland asks whether King should be warned of the adviser''s Communist background; Hoover rejects it. The Bureau passes the information to Justice, which tells King.{4}'
+    c: 'Bland to Sullivan, on White''s request for Levison''s file: the information on Levison''s party ties some five years old, from two informants in the party.{1} Hoover''s notation: "King is no good any way. Under no circumstances should our informant be endangered."{2} The file not to be shown, being too important.{3} Bland asks whether King should be warned of the adviser''s Communist background;{5} Hoover rejects it.{7} The Bureau passes the information to Justice, which tells King.{8}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[[w.branch-parting-the-waters]], 564–65; [[w.kotz-judgment-days]], 77 (Hoover''s notation); [[w.hsca-final-report]], 433; [[w.sen-church-final-report-book-iii]], 89; [[w.sen-church-final-report-book-iii]], 154 n.324. To check: Bland to Sullivan, Feb. 3, 1962, with Hoover''s notation, FBI file 100-392452, serial 135 (cited by [[w.branch-parting-the-waters]], 565 n.2); [[w.garrow-fbi-and-martin-luther]] (the informants, cited by [[w.branch-parting-the-waters]], 565 n.1). See [[cal.1962-02-02.king]]. Names: Sullivan, Byron White, Levison, Hoover, Martin Luther King, Bland.'
     src:
       c: 1d0ca142
@@ -1163,9 +1168,10 @@ entries:
         - 'via w.branch-parting-the-waters 565 n.2: 1, 2, 3'
         - 'w.kotz-judgment-days 77: 2'
         - 'via w.kotz-judgment-days 77 n.46: 2'
-        - 'w.hsca-final-report 433: 4'
-        - 'w.sen-church-final-report-book-iii 89: 1, 2, 3, 4'
-        - 'w.sen-church-final-report-book-iii 154 n.324: 1, 2, 3, 4'
+        - 'w.hsca-final-report 433: 5, 7, 8'
+        - 'w.sen-church-final-report-book-iii 89: 1, 2, 3, 5, 7, 8'
+        - 'w.sen-church-final-report-book-iii 154 n.324: 1, 2, 3, 5, 7, 8'
+        - 'via w.hsca-final-report 433 n.19: 1, 2, 3, 5, 7'
     tags: [name:sullivan-william-c, name:white-byron-r, name:levison-stanley-d, name:hoover-j-edgar, name:king-martin-luther-jr, name:j-f-bland]
     time_range:
       - 1962-02-03T14:00Z
@@ -2125,6 +2131,7 @@ entries:
         - 'w.branch-parting-the-waters 565: 1'
         - 'via w.branch-parting-the-waters 565 n.3: 1'
         - 'w.sen-church-final-report-book-iii 95: 2'
+        - 'via w.sen-church-final-report-book-iii 95 n.64: 2'
     tags: [name:evans-courtney-a, name:white-byron-r, name:hoover-j-edgar, name:levison-stanley-d, name:king-martin-luther-jr, name:kennedy-robert-f]
     time_range:
       - 1962-02-06T14:00Z
@@ -3682,7 +3689,7 @@ entries:
     date: '1962-02-08'
     thread: crime-and-hijacking
     also: [robert-kennedy]
-    c: 'Willie Weisburg to Angelo Bruno of the Mafia commission, of Robert Kennedy: somebody should kill him. Bruno cautions, with an old Italian tale of a bad king followed by worse, that the next Attorney General might be worse still; Brownell was bad, worse than the man before him. Weisburg: not like this one, who will leave nobody alone. Bruno agrees: this one is worse.'
+    c: 'Willie Weisburg tells Angelo Bruno of the Mafia commission that somebody should kill Robert Kennedy. Bruno cautions, with an old Italian tale of a bad king followed by worse, that the next Attorney General might be worse still; Brownell was bad, worse than the man before him. Weisburg answers: not like this one, who will leave nobody alone. Bruno agrees that this one is worse.'
     n: '[[w.hsca-final-report]], 165. Made public: [[w.hsca-final-report]] (1979). To check: JFK Exhibit F-618, V HSCA-JFK Hearings, 443 (cited by [[w.hsca-final-report]], 165 n.215). Names: Bruno, Weisburg, Robert Kennedy, Brownell.'
     tags: [name:angelo-bruno, name:willie-weisburg, name:kennedy-robert-f, name:brownell-herbert-jr, a:polity:it]
   - id: cal.1962-02-08.yugoslavia
@@ -13878,8 +13885,13 @@ entries:
     place: albany-ga
     thread: georgia-albany
     also: [king]
-    c: 'In Albany, King''s trial opens: he and seven hundred other demonstrators are charged with parading without a permit.'
+    c: 'In Albany, King''s trial opens: he and seven hundred other demonstrators are charged with parading without a permit.{1}'
     n: '[[w.sen-church-final-report-book-iii]], 88 n. (*Atlanta Constitution*, Feb. 28, 1962, p. 1). Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: King.'
+    src:
+      c: f848cb07
+      rows:
+        - 'w.sen-church-final-report-book-iii 88 n.: ?'
+        - 'via w.sen-church-final-report-book-iii 88 n.27: 1'
     tags: [name:king-martin-luther-jr, state:ga, city:albany-ga]
   - id: cal.1962-02-27.west-germany-3
     when: Feb. 27
@@ -15036,6 +15048,11 @@ entries:
       - cal.1961-04.crime-and-hijacking-2
     c: By an unconfirmed U.S. Border Patrol report, Ferrie flies Marcello back into the United States after his ouster.
     n: '[[w.hsca-final-report]], 143 n.26. Made public: [[w.hsca-final-report]] (1979). See [[cal.1961-04.crime-and-hijacking-2]]. Names: Ferrie, Marcello. Check: Marcello denies it, saying he flew commercial airlines.'
+    src:
+      c: 18981cd9
+      rows:
+        - 'w.hsca-final-report 143 n.26: all'
+        - 'via w.hsca-final-report 143 n.202: all'
     tags: [name:ferrie-david-w, name:carlos-marcello, a:polity:us]
   - id: cal.1962-02-28.vietnam-3
     when: Feb. 28

@@ -329,6 +329,7 @@ entries:
         - 'w.whalen-longest-debate 33: ?'
         - 'w.renmin-ribao [Sept. 10, 1963, 3]: 3'
         - 'w.carter-politics-of-rage-1995 170: 2, 3'
+        - 'via w.carter-politics-of-rage-1995 170 n.42: 3'
     tags: [name:wallace-george-c, a:place:alabama]
   - id: cal.1963-09-02.vietnam-saigon
     when: Sept. 2
@@ -522,9 +523,15 @@ entries:
   - id: cal.1963-09-02.assassination
     when: Sept. 2
     date: '1963-09-02'
+    place: new-orleans
     thread: assassination
     c: Oswald and Marina visit the Murrets on Labor Day.
     n: '[[w.hsca-final-report]], 142. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Oswald, Marina Oswald, Murret.'
+    src:
+      c: 760f4df5
+      rows:
+        - 'w.hsca-final-report 142: all'
+        - 'via w.hsca-final-report 142 n.180: all'
     tags: [name:oswald-lee-harvey, name:oswald-marina, name:lillian-murret, name:charles-murret]
   - id: cal.1963-09-02.alabama-birmingham
     when: Sept. 2
@@ -885,7 +892,7 @@ entries:
     place: tuskegee
     thread: alabama-schools
     also: [desegregation-schools, alabama]
-    c: At dawn a state trooper wakes Superintendent Pruitt with Wallace's executive order closing Tuskegee High School "to preserve the peace ... and to protect the lives and property of all citizens."
+    c: At dawn a state trooper wakes Superintendent Pruitt with Wallace's executive order closing Tuskegee High School to "preserve the peace ... and to protect the lives and property of all citizens."
     n: '[[w.carter-politics-of-rage-1995]], 170. To check: Norrell, *Reaping the Whirlwind*, 144–45; *Birmingham News*, Sept. 3, 1963 (cited by [[w.carter-politics-of-rage-1995]], 170 n.42). Names: Pruitt, Wallace.'
     tags: [name:c-a-pruitt, name:wallace-george-c]
   - id: cal.1963-09-03.alabama-schools-2
@@ -1477,6 +1484,7 @@ entries:
         - 'w.paterson-contesting-castro 261: 1'
         - 'w.sen-church-alleged-assassination-plots 86–87: 3'
         - 'w.hsca-final-report 112: 4'
+        - 'via w.hsca-final-report 112 n.77: 4'
     tags: [a:place:porto-alegre, a:polity:br, a:polity:cu]
   - id: cal.1963-09-05.king
     when: Sept. 5
@@ -1770,6 +1778,11 @@ entries:
     also: [alabama-birmingham, alabama]
     c: Police come to protect the integrated schools and find them closed and ringed by troopers in battle gear; Lingo has not told Moore he is no longer in charge of the city's safety.
     n: '[[w.carter-politics-of-rage-1995]], 173. Names: Lingo, Moore.'
+    src:
+      c: 55ae8c6a
+      rows:
+        - 'w.carter-politics-of-rage-1995 173: all'
+        - 'via w.carter-politics-of-rage-1995 173 n.53: all'
     tags: [name:lingo-albert-j, name:jamie-moore]
   - id: cal.1963-09-05.alabama
     when: Sept. 5
@@ -2369,6 +2382,7 @@ entries:
         - 'w.shesol-mutual-contempt 126: 1'
         - 'w.hsca-final-report 106, 126–27: 1'
         - 'w.hsca-final-report 106: 2'
+        - 'via w.hsca-final-report 106 n.32: 2'
     tags: [name:castro-fidel, a:place:havana, a:polity:us, a:polity:cu, a:polity:br]
   - id: cal.1963-09-07.republican-party
     when: Sept. 7
@@ -6715,8 +6729,13 @@ entries:
     place: birmingham
     thread: alabama-birmingham
     also: [crime-and-hijacking]
-    c: Afternoon. A young black man reaches into a van at a traffic light and cuts the arm of a friend of Elizabeth Hood's with a pocket knife; the newspaper reports it.
+    c: Afternoon.{1} A young black man reaches into a van at a traffic light and cuts the arm of a friend of Elizabeth Hood's with a pocket knife;{2} the newspaper reports it.{3}
     n: '[[w.carter-politics-of-rage-1995]], 175. Names: Hood.'
+    src:
+      c: 5f61b617
+      rows:
+        - 'w.carter-politics-of-rage-1995 175: 1, 2, 3'
+        - 'via w.carter-politics-of-rage-1995 175 n.62: 2'
     tags: [name:elizabeth-hood-cobbs]
   - id: cal.1963-09-13.alabama
     when: Sept. 13
@@ -6894,6 +6913,8 @@ entries:
         - 'w.hsca-final-report 32: 7'
         - 'w.carter-politics-of-rage-1995 176–78: 1, 2, 3, 4, 5, 6, 7'
         - 'w.ambrose-nixon vol. 2, 36: 1, 2, 3, 4, 5, 6'
+        - 'via w.carter-politics-of-rage-1995 178 n.79: 4'
+        - 'via w.carter-politics-of-rage-1995 178 n.80: 4'
     tags: [name:collins-addie-mae, name:mcnair-denise, name:robertson-carole, name:wesley-cynthia, name:marshall-burke, name:kennedy-john-f, a:place:birmingham]
     time_range:
       - 1963-09-15T11:00Z
@@ -7162,6 +7183,10 @@ entries:
     also: [opinion]
     c: Dozens in a white Methodist church drop to their knees at the news; silent whites bring covered dishes to the girls' homes; a white drugstore clerk weeps, "I'm so sorry," to a black hospital worker the next morning.
     n: '[[w.carter-politics-of-rage-1995]], 180.'
+    src:
+      c: 1f395d8a
+      rows:
+        - 'w.carter-politics-of-rage-1995 180: all'
   - id: cal.1963-09-15.alabama-3
     when: Sept. 15
     date: '1963-09-15'
@@ -7243,15 +7268,20 @@ entries:
     when: Sept. 16
     date: '1963-09-16'
     thread: king
-    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries; Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{2} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
+    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries;{4} Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{5} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.branch-pillar-of-fire]], 150–51; [[w.report-of-the-department]], 117–18, 167; [[w.sen-church-final-report-book-iii]], 108–09. To check: Sullivan to Belmont, Sept. 25, 1963, quoted in Garrow, The FBI and Martin, p. 71 (cited by [[w.branch-pillar-of-fire]], 151). Made public: Check. Names: Sullivan, Hoover, Baumgardner, Hall. Check: Branch''s note for the words cites Sullivan to Belmont, Sept. 25, 1963.'
     src:
       c: 4e79b805
       rows:
         - 'w.branch-pillar-of-fire 150–51: 1'
         - 'via w.branch-pillar-of-fire 151 n.engaged-in-a-form: 1'
-        - 'w.report-of-the-department 117–18, 167: 2, 3'
-        - 'w.sen-church-final-report-book-iii 108–09: 1, 2, 3'
+        - 'w.report-of-the-department 117–18, 167: 4, 5, 3'
+        - 'w.sen-church-final-report-book-iii 108–09: 1, 4, 5, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.122: 5'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 3'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, a:place:birmingham]
     time_range:
       - 1963-09-16T13:00Z
@@ -7320,7 +7350,10 @@ entries:
     place: birmingham
     thread: king
     also: [alabama-birmingham, civil-rights-the-executive]
-    c: 'Birmingham.{1} King''s statement: "What murdered these four girls? The apathy and the complacency of many Negroes who will sit down on their stools and do nothing."{2} King and others wire the President for an "emergency audience."{3} Burke Marshall, sent by the President, is run to John Drew''s house face down in a car, a white helmet on his head; he finds no demonstrations planned; the FBI in full force on the bombing.{4} Marshall to Robert Kennedy: it is "much worse than last May." FBI and city officials, knowing Black residents are armed, would not drive him.{5}'
+    c: 'Birmingham.{1} King''s statement: "What murdered these four girls? The apathy and the complacency of many Negroes who will sit down on their stools and do nothing."{2} King and others wire the President for an "emergency audience."{3} Burke Marshall, sent by the President, is run to John Drew''s house face down in a car, a white helmet on his head; he finds no demonstrations planned; the FBI in full force on the bombing.{4} Marshall to Robert Kennedy: it is "much worse than last May."{6} FBI and city officials, knowing Black residents are armed, would not drive him.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.branch-parting-the-waters]], 891–92; [[w.carter-politics-of-rage-1995]], 178–79 n.82. To check: King, statement, Sept. 16, 1963, King Papers, KS5; King et al. to Kennedy, telegram, Sept. 16, 1963, KP14, folder 4 (cited by [[w.branch-parting-the-waters]], 891 n.3); interviews: Burke Marshall, Sept. 26, 1984 (cited by [[w.branch-parting-the-waters]], 891 n.2). Check: the day of Marshall''s trip. See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Kennedy, Burke Marshall.'
     src:
       c: 7634b45d
@@ -7329,7 +7362,8 @@ entries:
         - 'via w.branch-parting-the-waters 891 n.3a: 1'
         - 'via w.branch-parting-the-waters 891 n.3c: 2'
         - 'via w.branch-parting-the-waters 891 n.2: 3'
-        - 'w.carter-politics-of-rage-1995 178–79 n.82: 5'
+        - 'w.carter-politics-of-rage-1995 178–79 n.82: 6, 7'
+        - 'via w.carter-politics-of-rage-1995 179 n.82: 6'
     tags: [name:king-martin-luther-jr, name:kennedy-john-f, name:marshall-burke, state:al, city:birmingham, a:place:birmingham]
   - id: cal.1963-09-16.indonesia
     when: Sept. 16
@@ -7500,6 +7534,7 @@ entries:
   - id: cal.1963-09-16.press-and-broadcasting
     when: Sept. 16
     date: '1963-09-16'
+    place: nashville
     thread: press
     also: [alabama-birmingham]
     c: 'Tom Little of the *Nashville Tennessean* shows his editors a cartoon of Wallace at the church door, arms dripping with blood: "I told you I''d stand in the door for you."'
@@ -7702,6 +7737,7 @@ entries:
       rows:
         - 'w.hsca-final-report 142: 1'
         - 'w.hsca-final-report 218–19: 2'
+        - 'via w.hsca-final-report 219 n.177: 2'
     tags: [name:oswald-lee-harvey, ok:fields-place, name:william-g-gaudet, a:polity:mx]
   - id: cal.1963-09-18.cuba
     when: Sept. 18
@@ -7847,7 +7883,10 @@ entries:
     also: [king]
     follows:
       - cal.1963-09-18.civil-rights-organizations
-    c: 'The funeral of three of the four girls, Porter''s church overflowing, eight thousand;{1} eight hundred pastors of both races, no elected official.{2} King: "At times, life is hard, as hard as crucible steel."{3} Carole Robertson''s parents keep her funeral apart, "her loss was personal to us," Shuttlesworth preaching; King had pleaded an hour for one funeral.{4} King: the girls "did not die in vain"; their innocent blood may serve as a redemptive force, and "we must not lose faith in our white brothers."{5}'
+    c: 'The funeral of three of the four girls, Porter''s church overflowing, eight thousand;{1} eight hundred pastors of both races, no elected official.{2} King: "At times, life is hard, as hard as crucible steel."{3} Carole Robertson''s parents keep her funeral apart, "her loss was personal to us," Shuttlesworth preaching; King had pleaded an hour for one funeral.{4} King: the girls "did not die in vain";{6} their innocent blood may serve as a redemptive force, and "we must not lose faith in our white brothers."{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.branch-parting-the-waters]], 892; [[w.carter-politics-of-rage-1995]], 179 n.84. To check: King, eulogy, King Papers, KS5; funeral program, Birmingham Public Library (cited by [[w.branch-parting-the-waters]], 892 n.4); John Cross, oral history (cited by [[w.branch-parting-the-waters]], 892 n.1); *Jet*, Oct. 3, 1963, at 26 (cited by [[w.branch-parting-the-waters]], 892 n.2); *Birmingham World*, Sept. 21, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 892 n.3). See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Shuttlesworth, Robertson.'
     src:
       c: 29c47651
@@ -7857,7 +7896,8 @@ entries:
         - 'via w.branch-parting-the-waters 892 n.4b: 1'
         - 'via w.branch-parting-the-waters 892 n.2: 3'
         - 'via w.branch-parting-the-waters 892 n.3: 3'
-        - 'w.carter-politics-of-rage-1995 179 n.84: 5'
+        - 'w.carter-politics-of-rage-1995 179 n.84: 6, 7'
+        - 'via w.carter-politics-of-rage-1995 179 n.84: 7'
     tags: [name:king-martin-luther-jr, name:shuttlesworth-fred, state:al, city:birmingham, name:robertson-carole]
   - id: cal.1963-09-18.king
     when: Sept. 18
@@ -8022,8 +8062,17 @@ entries:
     date: '1963-09-18'
     place: washington
     thread: king
-    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct." Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.'
+    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct."{2} Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.report-of-the-department]], 118, 169; [[w.sen-church-final-report-book-iii]], 109. (Tolson to Hoover, Exhibit 10.) Made public: [[w.report-of-the-department]] (1977). Names: Hoover, Tolson, Sullivan, Belmont.'
+    src:
+      c: 53943ad4
+      rows:
+        - 'w.report-of-the-department 118, 169: 2, 3'
+        - 'w.sen-church-final-report-book-iii 109: 2, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 2'
     gloss:
       title: Commentary
       text:
@@ -8083,6 +8132,7 @@ entries:
         - 'via w.branch-parting-the-waters 894 n.1: 1, 2'
         - 'w.purdum-idea-whose-time-has-2014 125–26: 1'
         - 'w.carter-politics-of-rage-1995 183: 1, 2'
+        - 'via w.carter-politics-of-rage-1995 183 n.101: 1'
     tags: [name:kennedy-john-f, name:king-martin-luther-jr, name:royall-kenneth-c, name:blaik-earl-h, a:place:birmingham]
   - id: cal.1963-09-19.goldwater
     when: Sept. 19
@@ -9278,8 +9328,13 @@ entries:
     thread: alabama-birmingham
     also: [civil-rights-the-executive]
     part_of: cal.1963-09-23.alabama-birmingham
-    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.
+    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.{1}
     n: '[[w.carter-politics-of-rage-1995]], 184–85. Check: the announcement is put here by Carter; Kennedy had named Royall and Blaik on Sept. 19 ([[cal.1963-09-19.alabama]]). Names: Kennedy, Royall, Blaik.'
+    src:
+      c: af3ba9c1
+      rows:
+        - 'w.carter-politics-of-rage-1995 184–85: 1'
+        - 'via w.carter-politics-of-rage-1995 184 n.102: 1'
     tags: [name:kennedy-john-f, name:royall-kenneth-c, name:blaik-earl-h]
   - id: cal.1963-09-23.intelligence
     when: Sept. 23
@@ -10313,6 +10368,7 @@ entries:
   - id: cal.1963-09-25.crime-and-hijacking
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: crime-and-hijacking
     also: [robert-kennedy]
     part_of: cal.1963-09-25.robert-kennedy
@@ -10335,11 +10391,17 @@ entries:
     place: birmingham
     thread: alabama-birmingham
     part_of: cal.1963-09-25.alabama-birmingham
-    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.'
+    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.{1}'
     n: '[[w.carter-politics-of-rage-1995]], 189.'
+    src:
+      c: 23cb549a
+      rows:
+        - 'w.carter-politics-of-rage-1995 189: 1'
+        - 'via w.carter-politics-of-rage-1995 189 n.113: 1'
   - id: cal.1963-09-25.king-2
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: king
     also: [antisubversion]
     follows:
@@ -10692,8 +10754,12 @@ entries:
     date: '1963-09-26'
     place: dallas
     thread: assassination
-    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.
+    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.{1}
     n: '[[w.hsca-final-report]], 132. See [[cal.1963-11-22.assassination]]. Names: Kennedy.'
+    src:
+      c: 5c5d1cac
+      rows:
+        - 'w.hsca-final-report 132: 1'
     tags: [name:kennedy-john-f, state:tx, city:dallas, a:place:texas]
   - id: cal.1963-09-26.assassination-2
     when: Sept. 26 or 27
@@ -10701,8 +10767,24 @@ entries:
     place: dallas
     thread: assassination
     also: [cuba]
-    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause; they say they have come from New Orleans and are about to leave on a trip. Her sister Annie, answering the door, sees them too; both take the American for Lee Harvey Oswald.'
+    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause;{2} they say they have come from New Orleans and are about to leave on a trip.{4} Her sister Annie, answering the door, sees them too;{5} both take the American for Lee Harvey Oswald.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.hsca-final-report]], 137, 139. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Silvia Odio, Annie Odio, Oswald. Check: the day; the committee allows the 24th, more likely the 25th to 27th ([[w.hsca-final-report]], 139).'
+    src:
+      c: 6afa861b
+      rows:
+        - 'w.hsca-final-report 137, 139: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 137 n.94: 2'
+        - 'via w.hsca-final-report 137 n.95: 2'
+        - 'via w.hsca-final-report 137 n.96: 2'
+        - 'via w.hsca-final-report 137 n.97: 2'
+        - 'via w.hsca-final-report 137 n.102: 5'
+        - 'via w.hsca-final-report 137 n.101: 6'
     gloss:
       title: Commentary
       text:
@@ -11160,8 +11242,14 @@ entries:
     also: [cuba]
     follows:
       - cal.1963-09-26.assassination-2
-    c: 'By Odio''s account, one of the Cubans telephones her: introducing the American to the underground was his idea, "because he is great, he is kind of nuts"; the American, an ex-Marine and an excellent shot, had said that Cubans "don''t have any guts", that Kennedy should have been assassinated after the Bay of Pigs and some Cubans should have done it, "because he was the one that was holding the freedom of Cuba actually."'
+    c: 'By Odio''s account, one of the Cubans telephones her: introducing the American to the underground was his idea, "because he is great, he is kind of nuts";{1} the American, an ex-Marine and an excellent shot, had said that Cubans "don''t have any guts", that Kennedy should have been assassinated after the Bay of Pigs and some Cubans should have done it, "because he was the one that was holding the freedom of Cuba actually."{2}'
     n: '[[w.hsca-final-report]], 137. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Odio, Kennedy. Check: the day, the next after the visit.'
+    src:
+      c: f19d0b41
+      rows:
+        - 'w.hsca-final-report 137: 1, 2'
+        - 'via w.hsca-final-report 137 n.99: 1'
+        - 'via w.hsca-final-report 137 n.100: 2'
     tags: [name:silvia-odio, name:oswald-lee-harvey, name:kennedy-john-f, ok:fields-place, a:place:bay-of-pigs, a:polity:cu]
   - id: cal.1963-09-27.assassination-2
     when: Sept. 27
@@ -12849,6 +12937,11 @@ entries:
     also: [intelligence]
     c: Early that night, an unsigned police report has it, Lingo and a top aide meet half a dozen Klansmen, Shelton among them; Don Luna goes with state investigator Posey to knock on Chambliss's door "in a joint operation."
     n: '[[w.carter-politics-of-rage-1995]], 191. Made public: Carter, *The Politics of Rage* (1995). To check: Unsigned Birmingham police surveillance report, Birmingham Public Library. See [[cal.1963-09-29.alabama-birmingham-4]] (Elizabeth Hood''s recollection of the call). Names: Lingo, Shelton, Chambliss, Luna. Check: the report''s hour and whether the meeting was before the arrest.'
+    src:
+      c: e09fb39c
+      rows:
+        - 'w.carter-politics-of-rage-1995 191: all'
+        - 'via w.carter-politics-of-rage-1995 191 n.119: all'
     tags: [name:lingo-albert-j, name:robert-chambliss, name:don-luna, name:shelton-robert-m]
   - id: cal.1963-09-29.voting-rights
     when: Sept. 29
@@ -14820,8 +14913,13 @@ entries:
     at: before 1963-09-15
     place: birmingham
     thread: alabama-birmingham
-    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.
+    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.{1}
     n: '[[w.hsca-final-report]], 377. Made public: [[w.hsca-final-report]] (1979). Names: Barnes, Gale, Carden, Crommelin. Check: Crommelin''s initial; the calendar has John G. Crommelin.'
+    src:
+      c: 4a5adf7f
+      rows:
+        - 'w.hsca-final-report 377: 1'
+        - 'via w.hsca-final-report 377 n.16: 1'
     gloss:
       - 'A source deep in Southern racial violence, interviewed by a House committee in 1978: met Barnes in 1963, an independent rightwinger never involved in violence; in contact with Barnes and Carden in March and April 1968, saw no sign of a plot to kill King ([[w.hsca-final-report]], 377).'
     tags: [name:sidney-barnes, name:william-p-gale, name:noah-jefferson-carden, name:john-g-crommelin, state:al, city:birmingham, a:place:birmingham]
@@ -14902,6 +15000,8 @@ entries:
       rows:
         - 'w.hsca-final-report 53, 62: 1'
         - 'w.hsca-final-report 124: 2'
+        - 'via w.hsca-final-report 124 n.175a: 2'
+        - 'via w.hsca-final-report 124 n.175b: 2'
     tags: [name:oswald-lee-harvey, a:place:mexico-city, a:polity:cu, a:polity:ussr]
   - id: cal.1963-09.assassination-2
     when: Sept., late
@@ -14919,8 +15019,13 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.
+    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.{1}
     n: '[[w.hsca-final-report]], 122–23. Made public: [[w.hsca-final-report]] (1979). Check: the day of the report, not given. Cuban consulate employees denied it (123). Names: Oswald.'
+    src:
+      c: 7e3e2cb3
+      rows:
+        - 'w.hsca-final-report 122–23: 1'
+        - 'via w.hsca-final-report 122 n.158: 1'
     gloss:
       - 'Committee (1979): the source, however reliable, was in error here; Oswald voiced no threat to Cuban officials ([[w.hsca-final-report]], 123).'
     tags: [name:oswald-lee-harvey, a:polity:cu]
@@ -14930,8 +15035,15 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.
+    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.{1}
     n: '[[w.hsca-final-report]], 124–25. Made public: [[w.hsca-final-report]] (1979). Check: Contreras told this later, to Mexican authorities and in 1967; the report sets it in September 1963. Names: Contreras, Oswald.'
+    src:
+      c: 08ef49c6
+      rows:
+        - 'w.hsca-final-report 124–25: 1'
+        - 'via w.hsca-final-report 125 n.177a: 1'
+        - 'via w.hsca-final-report 125 n.177b: 1'
+        - 'via w.hsca-final-report 125 n.177c: 1'
     tags: [name:oscar-contreras, name:oswald-lee-harvey, a:polity:mx]
   - id: cal.1963-09.alabama-birmingham-6
     when: Sept.
@@ -14948,8 +15060,13 @@ entries:
     at: after 1963-09-05
     thread: civil-rights-the-executive
     also: [alabama-schools, alabama-birmingham]
-    c: Shuttlesworth warns the administration it errs in playing "cat and mouse with George Wallace"; Justice sets up another command center.
+    c: Shuttlesworth warns the administration it errs in playing "cat and mouse with George Wallace";{1} Justice sets up another command center.{2}
     n: '[[w.carter-politics-of-rage-1995]], 173. Names: Shuttlesworth, Wallace.'
+    src:
+      c: 4d8daf0a
+      rows:
+        - 'w.carter-politics-of-rage-1995 173: 1, 2'
+        - 'via w.carter-politics-of-rage-1995 173 n.54: 1'
     tags: [name:shuttlesworth-fred, name:wallace-george-c]
   - id: cal.1963-09.alabama-schools
     when: Sept., by the 20th
@@ -14972,6 +15089,10 @@ entries:
     also: [alabama-birmingham]
     c: '*Time*''s cover sets a stern profile of Wallace over the church''s shattered window, Christ''s face blown out.'
     n: '[[w.carter-politics-of-rage-1995]], 179. Names: Wallace.'
+    src:
+      c: 4661bfba
+      rows:
+        - 'w.carter-politics-of-rage-1995 179: all'
     tags: [name:wallace-george-c]
   - id: cal.1963-09.opinion-2
     when: Sept., after the 15th
@@ -15027,6 +15148,10 @@ entries:
     also: [press, alabama-birmingham]
     c: Wallace, in a run of news conferences and releases, accuses the national media of deliberately misleading the country about Birmingham and Alabama.
     n: '[[w.carter-politics-of-rage-1995]], 185. Names: Wallace.'
+    src:
+      c: b865b905
+      rows:
+        - 'w.carter-politics-of-rage-1995 185: all'
     tags: [name:wallace-george-c, a:place:birmingham, a:place:alabama]
   - id: cal.1963-09.alabama-birmingham-3
     when: Sept., after the 15th
@@ -15122,6 +15247,11 @@ entries:
     also: [alabama, alabama-birmingham]
     c: A substantial minority of white Alabamians, probably a majority, believe the bombing a miscalculation by civil rights "fanatics" who set the bomb for a time when the church was empty, to drum up support.
     n: '[[w.carter-politics-of-rage-1995]], 182. Check: no survey was made.'
+    src:
+      c: fdf0251f
+      rows:
+        - 'w.carter-politics-of-rage-1995 182: all'
+        - 'via w.carter-politics-of-rage-1995 183 n.98: all'
   - id: cal.1963-09.intelligence-5
     when: Sept., before the 29th
     date: 1963-09
@@ -15131,6 +15261,10 @@ entries:
     also: [alabama-birmingham]
     c: Deputy Hancock has persuaded two prime suspects to come in for questioning without a lawyer, and one of Chambliss's close friends has taken a lie detector test and failed; Hancock and Sheriff Bailey are sure paranoia will bring one of the men in.
     n: '[[w.carter-politics-of-rage-1995]], 190. Names: Hancock, Bailey, Chambliss.'
+    src:
+      c: 0387f398
+      rows:
+        - 'w.carter-politics-of-rage-1995 190: all'
     tags: [name:james-hancock, name:mel-bailey, name:robert-chambliss]
   - id: cal.1963-09.elections-1964-wallace
     when: Sept., early

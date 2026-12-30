@@ -2186,8 +2186,13 @@ entries:
     date: '1964-11-03'
     thread: elections-1964
     also: [mississippi]
-    c: Goldwater takes over 90 percent of Mississippi's white vote; Republican House members from the five Deep South States he carries go from none to seven.
+    c: Goldwater takes over 90 percent of Mississippi's white vote; Republican House members from the five Deep South States he carries go from none to seven.{1}
     n: '[[w.carter-politics-of-rage-1995]], 224–25. Names: Goldwater.'
+    src:
+      c: e6d57575
+      rows:
+        - 'w.carter-politics-of-rage-1995 224–25: 1'
+        - 'via w.carter-politics-of-rage-1995 225 n.122: 1'
     tags: [name:goldwater-barry-m, a:place:mississippi]
   - id: cal.1964-11-03.king
     when: Nov. 3
@@ -7879,19 +7884,23 @@ entries:
     date: '1964-11-19'
     place: bimini
     thread: king
-    c: 'Bimini, the Big Game Fisherman''s Lodge.{1} King to reporters: Hoover "has apparently faltered under the awesome burden, complexities and responsibilities of his office"; "nothing but sympathy for this man."{2} In New York Wachtel and Rustin draft a sharper reply.{3} In an interview at Bimini: the FBI under Hoover "following the path of appeasement of political powers in the South."{4} Advisers had drafted a reply to have "blown Hoover out of the water"; King issues his own before they can release it.{5}'
+    c: 'Bimini, the Big Game Fisherman''s Lodge.{1} King to reporters: Hoover "has apparently faltered under the awesome burden, complexities and responsibilities of his office";{6} "nothing but sympathy for this man."{7} In New York Wachtel and Rustin draft a sharper reply.{3} In an interview at Bimini: the FBI under Hoover "following the path of appeasement of political powers in the South."{4} Advisers had drafted a reply to have "blown Hoover out of the water"; King issues his own before they can release it.{5}'
+    cut_from:
+      '6': '2'
+      '7': '2'
     n: '[[w.branch-pillar-of-fire]], 527; [[w.kotz-judgment-days]], 230 (Powell''s house at Bimini; the press release; the interview, "following the path of appeasement"); [[w.young-easy-burden]], 315 (the Bimini lodge, its one telephone; the press conference); [[w.sen-church-final-report-book-iii]], 157. Check: the day; the Times reports the statement Nov. 20, 1. Check: Young, 315, gives King''s answer as Hoover''s remarks "inconceivable," not to be answered. To check: Baumgardner to Sullivan, Nov. 19, 1964, FK-537 (cited by [[w.branch-pillar-of-fire]], 527); [*New York Times*, Nov. 20, 1964](https://timesmachine.nytimes.com/timesmachine/1964/11/20/issue.html), at 1 (cited by [[w.branch-pillar-of-fire]], 527; by [[w.kotz-judgment-days]], 230 n.5); [[w.garrow-bearing-the-cross]], 360 (cited by [[w.branch-pillar-of-fire]], 527). See [[cal.1964-11-18.civil-rights-the-executive]]. Names: King, Hoover, Rustin.'
     src:
       c: 60b5789a
       rows:
-        - 'w.branch-pillar-of-fire 527: 1, 2'
-        - 'via w.branch-pillar-of-fire 527 n.while-i-resent: 1, 2'
-        - 'via w.branch-pillar-of-fire 527 n.i-cannot-conceive.a: 1, 2'
-        - 'w.kotz-judgment-days 230: 1, 2, 3'
-        - 'via x.1964-11-19.washington-evening-star-p1: 2'
+        - 'w.branch-pillar-of-fire 527: 1, 6, 7'
+        - 'via w.branch-pillar-of-fire 527 n.while-i-resent: 1, 6, 7'
+        - 'via w.branch-pillar-of-fire 527 n.i-cannot-conceive.a: 1, 6, 7'
+        - 'w.kotz-judgment-days 230: 1, 6, 7, 3'
+        - 'via x.1964-11-19.washington-evening-star-p1: 6, 7'
         - 'w.young-easy-burden 315: 1'
         - 'via w.kotz-judgment-days 230 n.5: 3'
-        - 'w.sen-church-final-report-book-iii 157: 1, 2, 3, 4, 5'
+        - 'w.sen-church-final-report-book-iii 157: 1, 6, 7, 3, 4, 5'
+        - 'via w.sen-church-final-report-book-iii 157 n.333: 6'
     tags: [name:king-martin-luther-jr, name:hoover-j-edgar, name:rustin-bayard, a:place:bimini, a:place:new-york-city]
     time_range:
       - 1964-11-19T14:00Z
@@ -8179,8 +8188,13 @@ entries:
     place: washington
     thread: king
     also: [intelligence]
-    c: Headquarters calls in the Willard Hotel tape from the Washington field office.
-    n: 'the Committee infers that the decision to mail it was made earlier, probably because of the "notorious liar" quarrel, as in [[w.sen-church-final-report-book-iii]], 158 n.338. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: King, Hoover. Check: the place.'
+    c: Headquarters calls in the Willard Hotel tape from the Washington field office.{1}
+    n: '[[w.sen-church-final-report-book-iii]], 158 n.338: the Committee infers that the decision to mail it was made earlier, probably because of the "notorious liar" quarrel. Made public: [[w.sen-church-final-report-book-iii]] (1976). Names: King, Hoover. Check: the place.'
+    src:
+      c: eea24616
+      rows:
+        - 'w.sen-church-final-report-book-iii 158 n.338: the Committee infers that the decision to mail it was made earlier, probably because of the "notorious liar" quarrel: 1'
+        - 'via w.sen-church-final-report-book-iii 158 n.338: 1'
     tags: [name:king-martin-luther-jr, name:hoover-j-edgar, a:place:washington]
   - id: cal.1964-11-20.vietnam
     when: Nov. 20
@@ -8206,7 +8220,10 @@ entries:
     date: '1964-11-20'
     thread: civil-rights-the-executive
     also: [king]
-    c: 'Rosen to Belmont: no reply to King''s telegram. Hoover on it: "We are never taking the aggressive, but allow lies to remain unanswered." DeLoach: "Being handled-11/20/64."{1} The Domestic Intelligence Division analyzed the telegram''s charges, stressing what it took for King''s refusal of an interview two years before. Sullivan had advised against replying or meeting; Hoover wrote "O.K. But I can''t understand why we are unable to get the true facts before the public"; on another paper: "I have no intention of seeing King. I gave him that opportunity once and he ignored it."{2}'
+    c: 'Rosen to Belmont: no reply to King''s telegram. Hoover on it: "We are never taking the aggressive, but allow lies to remain unanswered." DeLoach: "Being handled-11/20/64."{1} The Domestic Intelligence Division analyzed the telegram''s charges, stressing what it took for King''s refusal of an interview two years before. Sullivan had advised against replying or meeting; Hoover wrote "O.K. But I can''t understand why we are unable to get the true facts before the public";{3} on another paper: "I have no intention of seeing King. I gave him that opportunity once and he ignored it."{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.branch-pillar-of-fire]], 528; [[w.kotz-judgment-days]], 246; [[w.sen-church-final-report-book-iii]], 158; [[w.sen-church-final-report-book-iii]], 91 (the words on the lost opportunity, noted on Baumgardner to Sullivan, Nov. 20). Made public: [[w.sen-church-final-report-book-iii]] (1976). Check: Book III, 158, has Hoover pen his agreement on Sullivan''s memorandum; its n.337 gives the words on Rosen''s of Nov. 20. To check: Rosen to Belmont, Nov. 20, 1964, FK-581 (cited by [[w.branch-pillar-of-fire]], 528); Hoover note on Rosen to Belmont, Nov. 20, 1964, FK-581 (cited by [[w.branch-pillar-of-fire]], 528); [[w.garrow-fbi-and-martin-luther]], 125 (cited by [[w.branch-pillar-of-fire]], 528); [[w.garrow-fbi-and-martin-luther]], 124 (cited by [[w.branch-pillar-of-fire]], 528). See [[cal.1964-11-18.civil-rights-the-executive]]. Names: Rosen, Belmont, Hoover, DeLoach, King, Sullivan.'
     src:
       c: 778526c4
@@ -8215,8 +8232,9 @@ entries:
         - 'via w.branch-pillar-of-fire 528 n.king-kept-the-agent: 1'
         - 'via w.branch-pillar-of-fire 528 n.o-k-but-i: 1'
         - 'w.kotz-judgment-days 246: 1'
-        - 'w.sen-church-final-report-book-iii 158: 1, 2'
-        - 'w.sen-church-final-report-book-iii 91: 2'
+        - 'w.sen-church-final-report-book-iii 158: 1, 3, 4'
+        - 'w.sen-church-final-report-book-iii 91: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 159 n.340: 4'
     tags: [name:rosen-alex, name:belmont-alan-h, name:hoover-j-edgar, name:deloach-cartha, name:king-martin-luther-jr, name:sullivan-william-c]
     aliases: [cal.1964-11-20.king]
     time_range:
@@ -9912,7 +9930,10 @@ entries:
     date: '1964-11-27'
     thread: civil-rights-the-executive
     also: [king, civil-rights-organizations]
-    c: 'DeLoach with Wilkins, by DeLoach''s report: the Director did not mean to destroy the movement, but "if King wanted war we certainly would give it to him"; King to retire, "president of Morehouse College or something."{1} Wilkins phoned for the meeting after reporters asked whether Hoover meant King. DeLoach: the ammunition against King was plentiful; Wilkins promised to tell King he "can''t win" and had best retire.{2}'
+    c: 'DeLoach with Wilkins, by DeLoach''s report: the Director did not mean to destroy the movement, but "if King wanted war we certainly would give it to him"; King to retire, "president of Morehouse College or something."{1} Wilkins phoned for the meeting after reporters asked whether Hoover meant King.{3} DeLoach: the ammunition against King was plentiful; Wilkins promised to tell King he "can''t win" and had best retire.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.branch-pillar-of-fire]], 531; [[w.churchill-cointelpro-papers]], 98; [[w.sen-church-final-report-book-iii]], 162–63. To check: DeLoach to Mohr, Nov. 27, 1964, FRW-16 (cited by [[w.branch-pillar-of-fire]], 531); Int. Cartha DeLoach, June 1, 1984 (cited by [[w.branch-pillar-of-fire]], 531). See [[cal.1964-11-18.civil-rights-the-executive]]. Names: DeLoach, Wilkins, King, Hoover.'
     src:
       c: 628e929a
@@ -9921,7 +9942,8 @@ entries:
         - 'via w.branch-pillar-of-fire 531 n.i-interrupted-wilkins: 1'
         - 'via w.branch-pillar-of-fire 531 n.president-of-morehouse-college: 1'
         - 'w.churchill-cointelpro-papers 98: 1'
-        - 'w.sen-church-final-report-book-iii 162–63: 1, 2'
+        - 'w.sen-church-final-report-book-iii 162–63: 1, 3, 4'
+        - 'via w.sen-church-final-report-book-iii 162 n.357: 3'
     gloss:
       title: Commentary
       text:
@@ -11788,6 +11810,12 @@ entries:
     also: [alabama]
     c: Blount switches officially to the Republican Party; a racial moderate, unlike many Goldwater Republicans.
     n: '[[w.carter-politics-of-rage-1995]], 385. Made public: Carter, *The Politics of Rage* (1995). Names: Blount. Check: the time; the book says after the 1964 election.'
+    src:
+      c: a5e9415d
+      rows:
+        - 'w.carter-politics-of-rage-1995 385: all'
+        - 'via w.carter-politics-of-rage-1995 385 n.61a: all'
+        - 'via w.carter-politics-of-rage-1995 385 n.61b: all'
     tags: [name:blount-winton-m]
   - id: cal.1964-11.republican-party-16
     when: Nov.

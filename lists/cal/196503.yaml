@@ -1412,11 +1412,13 @@ entries:
     place: selma
     thread: king
     also: [voting-rights-selma]
-    c: Through the evening King, Young and Abernathy weigh the march with local leaders; Justice Department warnings of a Klan plot to kill King; it stays open, Hosea Williams to decide Sunday.
-    n: '[[w.carter-politics-of-rage-1995]], 246. To check: Ralph Abernathy, *And the Walls Came Tumbling Down* (1989), 325–26 (cited by [[w.carter-politics-of-rage-1995]], 246 n.75). Names: King, Young, Abernathy, Williams.'
-    gloss:
-      - Abernathy recalled bitterly that troopers could kill a young man in Marion and Wallace still not be blamed ([[w.carter-politics-of-rage-1995]], 246).
-    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr, name:abernathy-ralph-david, name:williams-hosea, ok:fields-time]
+    c: Through the evening King, Young and Abernathy weigh the march with local leaders; Justice Department warnings of a Klan plot to kill King; it stays open, Hosea Williams to decide Sunday.{1} By Abernathy's later, bitter account, "State troopers could kill a young man in Marion and still Wallace would not be blamed."{2}
+    n: '[[w.carter-politics-of-rage-1995]], 246. To check: Ralph Abernathy, *And the Walls Came Tumbling Down* (1989), 325–26 (cited by [[w.carter-politics-of-rage-1995]], 246 n.75). Names: King, Young, Abernathy, Williams, Wallace.'
+    src:
+      c: 54d14819
+      rows:
+        - 'w.carter-politics-of-rage-1995 246: 1, 2'
+    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr, name:abernathy-ralph-david, name:williams-hosea, ok:fields-time, name:wallace-george-c]
   - id: cal.1965-03-03.trade
     when: Mar. 3
     date: '1965-03-03'
@@ -2370,19 +2372,22 @@ entries:
     date: '1965-03-05'
     place: montgomery
     thread: voting-rights-selma
-    c: 'Through Friday Wallace hears Black Belt legislators, then tells Lingo and aides: "I''m not going to have a bunch of niggers walking along a highway in this state as long as I''m governor."'
-    n: '[[w.carter-politics-of-rage-1995]], 247. To check: Greenhaw, *Watch Out for George Wallace*, 169 (cited by [[w.carter-politics-of-rage-1995]], 247 n.80). Made public: Carter, *The Politics of Rage* (1995). Names: Wallace, Lingo.'
+    c: 'Through Friday Wallace hears Black Belt legislators, then tells Lingo and aides: "I''m not going to have a bunch of niggers walking along a highway in this state as long as I''m governor."{1} By Jones''s later account, fear of violence changes the governor''s mind. Lingo, sworn before Judge Johnson the next week, says the governor is emphatic: "There was to be no march."{2}'
+    n: '[[w.carter-politics-of-rage-1995]], 247. To check: Greenhaw, *Watch Out for George Wallace*, 169 (cited by [[w.carter-politics-of-rage-1995]], 247 n.80); *Williams v. Wallace*, trial transcript, 99–101 (cited by [[w.carter-politics-of-rage-1995]], 247). Made public: Carter, *The Politics of Rage* (1995). Names: Wallace, Lingo, Frank Johnson.'
+    src:
+      c: bb6328aa
+      rows:
+        - 'w.carter-politics-of-rage-1995 247: 1, 2'
     gloss:
-      - Lingo, sworn before Judge Johnson the next week, said the governor was emphatic that there was to be no march ([[w.carter-politics-of-rage-1995]], 247, *Williams v. Wallace* transcript, 99–101).
-      - Jones believed fear of violence changed Wallace's mind; Carter judges that he could not bear seeming to give in ([[w.carter-politics-of-rage-1995]], 247).
-    tags: [name:wallace-george-c, name:lingo-albert-j]
+      - 'Carter (1995): Wallace could not bear seeming to give in to the demonstrators ([[w.carter-politics-of-rage-1995]], 247).'
+    tags: [name:wallace-george-c, name:lingo-albert-j, name:johnson-frank-m-jr]
   - id: cal.1965-03-05.mississippi
     when: Mar. 5
     date: '1965-03-05'
     place: washington
     thread: mississippi
     also: [court]
-    c: The Justice Department's "Supplemental Summary" no. 1822 on the Neshoba case.
+    c: The Justice Department's "Supplemental Summary" no. 1822 on the Neshoba case is dated.
     n: '[[w.churchill-cointelpro-papers]], 369 n.30. To check: U.S. Department of Justice, "Supplemental Summary," no. 1822, Mar. 5, 1965 (cited by [[w.churchill-cointelpro-papers]], 369 n.30). See [[cal.1964-12-19.mississippi]]. Check: the place.'
     tags: [city:washington]
   - id: cal.1965-03-06.vietnam
@@ -3282,8 +3287,16 @@ entries:
     thread: voting-rights-selma
     follows:
       - cal.1965-03-07.press-and-broadcasting-4
-    c: Wallace blusters to aides that he will fire Lingo and suspend Major Cloud. He never says a word of public criticism.
+    c: Wallace blusters to aides that he will fire Lingo and suspend Major Cloud.{2} He never says a word of public criticism.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.carter-politics-of-rage-1995]], 249. Made public: Carter, *The Politics of Rage* (1995). The order: after [[cal.1965-03-07.press-and-broadcasting-4]], [[w.carter-politics-of-rage-1995]], 249. Names: Wallace, Lingo, Cloud.'
+    src:
+      c: 44e41fc5
+      rows:
+        - 'w.carter-politics-of-rage-1995 249: 2, 3'
+        - 'via w.carter-politics-of-rage-1995 249 n.85: 3'
     tags: [name:wallace-george-c, name:lingo-albert-j, name:john-cloud]
   - id: cal.1965-03-07.voting-rights-selma-8
     when: Mar. 7
@@ -3661,6 +3674,7 @@ entries:
         - 'w.kotz-judgment-days 291: 2, 3'
         - 'via x.1965-03-09.nyt-wallace-says-police-saved-negro-lives: 2, 3'
         - 'w.carter-politics-of-rage-1995 249: 2'
+        - 'via w.carter-politics-of-rage-1995 249 n.85: 2'
     tags: [name:wallace-george-c]
   - id: cal.1965-03-08.voting-rights-selma-8
     when: Mar. 8
@@ -4139,6 +4153,7 @@ entries:
         - 'w.califano-triumph-and-tragedy-of 55–56: ?'
         - 'w.hsca-final-report 273: 6'
         - 'w.carter-politics-of-rage-1995 250: 4'
+        - 'via w.carter-politics-of-rage-1995 250 n.90: 4'
     tags: [name:johnson-frank-m-jr, name:king-martin-luther-jr, name:collins-leroy, name:clark-james-g-jr, name:lingo-albert-j, name:reeb-james-j, name:johnson-lyndon-b, ok:note-substance, a:place:selma, a:place:boston, a:place:birmingham]
     variants:
       - unit: '3'
@@ -7519,6 +7534,7 @@ entries:
         - 'w.bernstein-guns-or-butter 230: 1, 2'
         - 'w.carter-politics-of-rage-1995 255: 3, 4'
         - 'w.fbi-liuzzo-file part 14, PDF p. 132: ?'
+        - 'via w.carter-politics-of-rage-1995 255 n.114: 3, 4'
     tags: [name:johnson-frank-m-jr, name:wallace-george-c, name:lingo-albert-j, name:clark-james-g-jr, a:place:montgomery]
     time_range:
       - 1965-03-17T15:00Z
@@ -8793,6 +8809,7 @@ entries:
   - id: cal.1965-03-19.press-and-broadcasting
     when: Mar. 19
     date: '1965-03-19'
+    place: birmingham
     thread: press
     also: [voting-rights-selma]
     c: '"Wallace Has Finest Hour Before Solons," the *Birmingham News* headlines; Bob Ingram of the *Advertiser* finds several women in tears.'
@@ -11644,6 +11661,7 @@ entries:
         - 'w.garrow-bearing-the-cross 413: 2, 3'
         - 'w.branch-at-canaans-edge 164–65, 170: ?'
         - 'w.carter-politics-of-rage-1995 257: 3'
+        - 'via w.carter-politics-of-rage-1995 257 n.121: 3'
     tags: [name:king-martin-luther-jr, name:johnson-lyndon-b, a:place:montgomery]
     time_range:
       - 1965-03-25T18:00Z
@@ -11882,6 +11900,10 @@ entries:
     also: [civil-rights-the-executive]
     c: 'Within hours federal officials know Liuzzo''s killers: the FBI informant Gary Rowe rode in the car and pretended to take part.'
     n: '[[w.carter-politics-of-rage-1995]], 258. Names: Rowe, Liuzzo. Check: the book says within hours of the shooting; FBI records as told on Mar. 26.'
+    src:
+      c: 203db4a9
+      rows:
+        - 'w.carter-politics-of-rage-1995 258: all'
     tags: [name:gary-thomas-rowe, name:liuzzo-viola]
   - id: cal.1965-03-25.alabama-35
     when: Mar. 25
@@ -16014,6 +16036,11 @@ entries:
     also: [civil-rights-the-executive]
     c: Alabama police, with Roton, bend their efforts to discrediting Liuzzo; Clark has Warren, Mich., commissioner Marvin Lane get a Detroit detective to investigate her and her family.
     n: '[[w.carter-politics-of-rage-1995]], 258. Made public: Carter, *The Politics of Rage* (1995). Names: Clark, Roton, Lane, Liuzzo.'
+    src:
+      c: 1ec7e36c
+      rows:
+        - 'w.carter-politics-of-rage-1995 258: all'
+        - 'via w.carter-politics-of-rage-1995 259 n.127: all'
     tags: [name:clark-james-g-jr, name:ralph-roton, name:marvin-g-lane, name:liuzzo-viola, a:place:alabama, a:place:warren-mi, a:place:detroit]
   - id: cal.1965-03-25.press-and-broadcasting
     when: Mar.
@@ -16041,6 +16068,10 @@ entries:
     also: [voting-rights]
     c: From his bedroom Johnson hears over 600 pickets in Lafayette Park through the night.
     n: '[[w.carter-politics-of-rage-1995]], 251. See [[cal.1965-03-11.civil-rights-the-executive]]. Names: Johnson. Check: the night.'
+    src:
+      c: 957b3912
+      rows:
+        - 'w.carter-politics-of-rage-1995 251: all'
     tags: [name:johnson-lyndon-b, ok:fields-time]
   - id: cal.1965-03.elections-1968-wallace
     when: Mar.
