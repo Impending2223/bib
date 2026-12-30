@@ -689,3 +689,324 @@ No "follows" set: the newly dated entries have no order on their days that the s
 
 - Lines the folds took past 100 words were divided; five entries made: cal.1960.foreign-aid-11 (from cal.1960-05-10.program), cal.1960-09.elections-1960-nixon-8 (from cal.1960-09-14.elections-1960-2), cal.1960.elections-1960-kennedy-31 (from cal.1960.elections-1960-kennedy-5), cal.1960.elections-1960-kennedy-32 (from cal.1960.elections-1960-kennedy-6), cal.1960.elections-1960-51 (from cal.1960.elections-1960-2).
 - cal.1960-11-09.elections-1960-26 (Wicker, 255; DiSalle's one remark) folded into cal.1960-11-09.elections-1960-count-12.
+
+## Entries dated by the month checked (Dec. 30, 2026)
+
+Three Sonnet jobs set each entry dated by the month and resting on one of Gellman's two books alone beside its page (317 entries in all). The pages of the *Apprentice* and its rows are in that book's file. PDF page less printed: 22 to p. 172, 30 from p. 173.
+
+Counts: 301 entries; rulings by first word: STAND 129, DATE 127, FOLD 19, RETELL 12, SPLIT 10, OUT 2, GLOSS 1, receives 1; would have misinformed a reader: 39.
+
+| entry | ruling | where it went or its new date | fault, by kind | would the line have misinformed a reader | what shows it |
+|---|---|---|---|---|---|
+| cal.1960.elections-1960-nixon-11 | STAND | campaign-time, day not fixed | none | no | xii, xiv; note 23 |
+| cal.1961-07.press-and-broadcasting-2 | SPLIT | Pulitzer to cal.1962-05.press; sales to gloss | two times run into one | yes | xii |
+| cal.1962-03.press-and-broadcasting | DATE | By Feb. 11, 1962 | wrong month | yes | note 16: New York Post, Feb. 11, 1962 |
+| cal.1960-01.elections-1960-kennedy-3 | STAND | day of the tour unknown | none | no | 24; note 35 (the announcement day) |
+| cal.1960-01.elections-1960-kennedy-4 | STAND | state from the announcement | none | no | 26 |
+| cal.1960-01.elections-1960-6 | STAND | mood at the start of 1960 | none | no | 47 |
+| cal.1960-06.elections-1960-nixon | STAND | month only; Check added for the issues | none | no | 56 |
+| cal.1960-01.elections-1960-kennedy | STAND | polling through January | none | no | 62 |
+| cal.1960-02.elections-1960-kennedy | DATE | Feb. 15 | loose date | no | 62 note 7: Time, Feb. 15, 1960 |
+| cal.1960-01.elections-1960-kennedy-2 | DATE | Jan., by the 29th (at); 'classic type' pinpoint 72 added | wrong pinpoint | no | CQ Jan. 29 lists the book; 72 |
+| cal.1960-02.elections-1960-nomination | RETELL | 'later calls himself' | later words told as of February | yes | 63 n.14: "Some observations," Dec. 31, 1960 |
+| cal.1960-01.elections-1960-nomination-5 | DATE | Jan., early (at) | loose date | no | 65: draft clubs by the start of 1960 |
+| cal.1960-05.elections-1960-nomination-5 | DATE | May 13 | loose date | no | her "My Day" of May 13; "mature person" not in it (Check) |
+| cal.1960-03.elections-1960-nomination | STAND | day of the poll unknown | none | no | 66 |
+| cal.1960-02.elections-1960-primaries-3 | DATE | Feb., after the 4th; follows Feb. 4; wording mended | loose date; wording bent | yes | cal.1960-02-04.elections-1960; 69 |
+| cal.1960-05.elections-1960-primaries-5 | FOLD | cal.1960-04.elections-1960-3 (words) | repeat | no | 69; same two quotations |
+| cal.1960-05.elections-1960-primaries-6 | RETELL | told as Goldwater's | one man's claim told as fact | yes | 71 n.51: With No Apologies |
+| cal.1960-05.elections-1960-primaries-7 | STAND | Check added for the day | none | no | 71 n.52: FBI memorandum of July 13 |
+| cal.1960-05.elections-1960-nomination-6 | STAND | day of the letter unknown | none | no | 72 |
+| cal.1960-03.elections-1960-kennedy | DATE | By Mar. 29; quotation restored; follows Mar. 22 | quotation shortened unmarked | no | 73: the FBI report of Mar. 29 |
+| cal.1960-04.elections-1960-kennedy-3 | STAND | start of April | none | no | 73 |
+| cal.1960-05.elections-1960-kennedy-2 | STAND | after the May 14 rally | none | no | 74 |
+| cal.1960-05.elections-1960-kennedy-3 | STAND | the page says only "some time later" | none | no | 74 |
+| cal.1960-07.elections-1960-kennedy-6 | STAND | after the convention | none | no | 75 |
+| cal.1960-06.elections-1960-nomination-7 | STAND | start of summer | none | no | 76 |
+| cal.1960-06.opinion | STAND | late June; the line's "of Democrats" left, its Check asks the population | none | no | 76 |
+| cal.1960-05.elections-1960-nomination-8 | FOLD | cal.1960-05-17.soviet-union-u2-20 (words; motive to gloss) | repeat | no | 77; the same telegram of May 17 |
+| cal.1960-06.elections-1960-nomination-5 | STAND | day unknown | none | no | 78 |
+| cal.1960-06.elections-1960-nomination-8 | STAND | state of early June | none | no | 78 |
+| cal.1960-03.elections-1960-primaries-2 | STAND | March to April 5; Check stands | none | no | 83, 234–35 |
+| cal.1960-05.elections-1960-nomination-7 | STAND | late May, as the page says | none | no | 83 |
+| cal.1960-07.elections-1960-nixon-9 | DATE | By July 13 | loose date | no | 83 n.36: Chicago Daily News, July 13 |
+| cal.1960-07.elections-1960-los-angeles-6 | RETELL | 'the hotel' made plain; Check which hotel | no sense read alone | no | 85–86 |
+| cal.1960-07.elections-1960-los-angeles-7 | RETELL | told as Lindquist's; Gellman's charge to gloss | author's charge told as a second telling | yes | 86, 315 |
+| cal.1960-01.elections-1960-nixon | FOLD | cal.1960-07.elections-1960-nixon-3 (words, Check) | repeat; wrong month | yes | 87 n.60: letters of July 6–13 |
+| cal.1960-07.elections-1960-los-angeles-8 | STAND | after the choice | none | no | 88 |
+| cal.1960-03.elections-1960-nixon-5 | STAND | March talk; closeness a state | none | no | 90, 147 |
+| cal.1960-04.elections-1960-nixon-2 | STAND | mid-April | none | no | 90 |
+| cal.1960-06.elections-1960-nixon-2 | STAND | June poll | none | no | 90 |
+| cal.1960-07.elections-1960-nixon-5 | STAND | mid-July poll | none | no | 90 |
+| cal.1960-07.elections-1960-nixon-6 | DATE | July 18–22 | loose date | no | 91 n.76: memoranda of July 18 and 22 |
+| cal.1960-07.elections-1960-nomination-2 | FOLD | cal.1960-07-18.elections-1960-2 (words) | repeat | no | 92; July 23 entry gives the offer as of July 18 |
+| cal.1960-01.elections-1960-nixon-2 | STAND | early January | none | no | 93 |
+| cal.1960-01.elections-1960-nixon-3 | STAND | state at the year's start | none | no | 93–94 |
+| cal.1960.elections-1960-nixon-16 | STAND | Jan.–Feb. as the notes give | none | no | 93 |
+| cal.1960-02.elections-1960-nixon | STAND | mid-February | none | no | 94 |
+| cal.1960-04.elections-1960-nixon-3 | DATE | Apr. 11 | loose date | no | 95 n.10: questions and answers of Apr. 11 |
+| cal.1960-01.elections-1960-nixon-4 | STAND | second week of January | none | no | 95 |
+| cal.1960-02.elections-1960-nixon-2 | STAND | mid-February; Check stands | none | no | 95 |
+| cal.1960-03.elections-1960-nixon-3 | FOLD | cal.1960-03-16.farm (cite, Check) | repeat | no | 95–96; 1960–61 Pub. Papers 301 |
+| cal.1960-04.elections-1960-nixon-4 | STAND | April only | none | no | 96 |
+| cal.1960-01.elections-1960-nixon-6 | STAND | mid-January | none | no | 98 |
+| cal.1960-06.elections-1960-nixon-3 | DATE | By June 15; line says where; follows June 10 | loose date; thin line | no | 98; note 25: New York Post, June 3, 10, 15 |
+| cal.1960-04.press-and-broadcasting | DATE | By Mar. 21 | loose date | no | 99–100: Klein answers it Mar. 21 |
+| cal.1960-05.elections-1960-nixon | STAND | two letters, May 25 in the line | none | no | 99; Apprentice 460 |
+| cal.1960-03.elections-1960-nixon-4 | DATE | Mar. 21; follows Kraft | loose date | no | 100 n.36 |
+| cal.1960-01.elections-1960-5 | STAND | January only | none | no | 101 |
+| cal.1960-02.elections-1960 | DATE | Feb. 3 | wrong part of month | yes | 101 n.44: memorandum of Feb. 3 |
+| cal.1960-04.elections-1960-12 | DATE | Apr. 29 | loose date | no | 101 n.44: Scranton to Nixon, Apr. 29 |
+| cal.1960-05.elections-1960-nomination-9 | STAND | before May 27 | none | no | 101 |
+| cal.1960-05.republican-party | STAND | May | none | no | 101–02 |
+| cal.1960-06.elections-1960-nixon-4 | STAND | habit of May and June; Check stands | none | no | 101 |
+| cal.1960-04.elections-1960-nixon-5 | DATE | Apr. 10–14 | wrong part of month | yes | 102 n.48: memoranda of Apr. 10 and 14 |
+| cal.1960-05.elections-1960-nixon-2 | DATE | By May 30 | wrong part of month | yes | 102 n.49: O'Brien to Woods, May 30 |
+| cal.1960-06.elections-1960-nixon-5 | RETELL | Gellman's summing up to gloss | author's summary in the line | no | 103–04 |
+| cal.1960-05.elections-1960-nomination-10 | STAND | May | none | no | 104 |
+| cal.1960-06.elections-1960-nixon-6 | DATE | June 15 | loose date | no | 104 n.56: Nixon to Robinson, June 15 |
+| cal.1960-04.elections-1960-nixon-6 | DATE | By Apr. 9 | loose date | no | 105 n.62: New York Times, Apr. 9 |
+| cal.1960-01.elections-1960-rockefeller-2 | STAND | January rumors | none | no | 106 |
+| cal.1960-01.elections-1960-rockefeller-3 | FOLD | cal.1960-01-27.republican-party-6 (words) | repeat | no | 106; the same dinner |
+| cal.1960-02.elections-1960-rockefeller | STAND | start of February | none | no | 106 |
+| cal.1960-05.elections-1960-rockefeller-4 | RETELL | Gellman's judgment to gloss | author's view told as fact | yes | 107 |
+| cal.1960-03.elections-1960-rockefeller-3 | DATE | Mar. 21; follows Mar. 16 | loose date | no | 108 n.12: telephone call of Mar. 21 |
+| cal.1960-01.elections-1960-rockefeller-4 | STAND | January | none | no | 109 |
+| cal.1960-05.elections-1960-nixon-3 | STAND | May poll | none | no | 109–10 |
+| cal.1960-05.elections-1960-rockefeller-2 | DATE | May 15; See the mid-May entry | wrong part of month | yes | 109 n.17: New York Times, May 16; its line stays apart, the other passing 100 words |
+| cal.1960-05.elections-1960-rockefeller-3 | DATE | By May 24 | loose date | no | 109 n.18: memorandum of May 24 |
+| cal.1960-06.elections-1960-rockefeller | DATE | By June 9 | loose date | no | 109 n.18: New York Times, June 9 |
+| cal.1960-02.elections-1960-nixon-3 | DATE | Feb. 15 | loose date | no | 110 n.20: remarks of Feb. 15 |
+| cal.1960-06.elections-1960-rockefeller-2 | DATE | June 3; follows June 2 | loose date | no | 111: near the trip's end |
+| cal.1960-06.elections-1960-rockefeller-3 | DATE | By June 7; June 8 follows it | loose date | no | 111–12; Smith, 339, differs (Check) |
+| cal.1960-06.elections-1960-rockefeller-4 | STAND | late June | none | no | 112 |
+| cal.1960-06.elections-1960-rockefeller-5 | STAND | after the statement | none | no | 112 |
+| cal.1960-06.elections-1960-nixon-7 | DATE | By June 15 | loose date | no | 113 n.38: Nixon to Pinkley, June 15 |
+| cal.1960-06.elections-1960-rockefeller-6 | STAND | after June 8 | none | no | 115 |
+| cal.1960-06.elections-1960-rockefeller-7 | FOLD | cal.1960-06-17.specials-2 (words; dilemma to gloss) | repeat | no | 115–16 |
+| cal.1960-06.elections-1960-nixon-8 | DATE | By July 5 | wrong month | yes | 116 n.52: memorandum of July 5 |
+| cal.1960-06.elections-1960-nixon-9 | DATE | By June 20 | loose date | no | 117: the tour ends at St. Louis June 20 |
+| cal.1960-06.elections-1960-rockefeller-8 | STAND | after June 20; follows added | none | no | 117 |
+| cal.1960-06.elections-1960-rockefeller-9 | STAND | after June 16 | none | no | 117 |
+| cal.1960-06.elections-1960-nixon-10 | DATE | June 30 | loose date | no | 118 n.59: press conference of June 30 |
+| cal.1960-07.elections-1960-nixon-4 | STAND | before the convention | none | no | 118 |
+| cal.1960-07.elections-1960-nixon-7 | STAND | before the 22nd | none | no | 121 |
+| cal.1960-04.goldwater | STAND | April | none | no | 122 |
+| cal.1960-04.goldwater-2 | DATE | By Apr. 25 | loose date | no | 122 n.13: U.S. News & World Report, Apr. 25 |
+| cal.1960-01.elections-1960-nixon-7 | STAND | January | none | no | 127 |
+| cal.1960-04.elections-1960-nixon-7 | DATE | By Apr. 7 | loose date | no | 127 n.37: memoranda of Mar. 9 and Apr. 7 |
+| cal.1960-06.elections-1960-nixon-11 | STAND | June | none | no | 127 |
+| cal.1960-08.elections-1960-kennedy-4 | STAND | early August | none | no | 131–32 |
+| cal.1960-08.elections-1960-kennedy-5 | FOLD | cal.1960-08-26.labor (cite) | repeat; loose date | no | 132; the board's vote of Aug. 26 |
+| cal.1960-08.elections-1960-kennedy-7 | RETELL | Gellman's summing up to gloss | author's summary in the line | no | 132–33 |
+| cal.1960-08.elections-1960-kennedy-8 | DATE | Aug. 22–31 | loose date | no | 132 n.5: Dulles to Salinger, Aug. 22 on |
+| cal.1960-08.farm | STAND | August, a month's campaign | none | no | 132 |
+| cal.1960-07.elections-1960-kennedy-9 | DATE | July, the convention week | loose date | no | 133 |
+| cal.1960-07.elections-1960-nomination-3 | STAND | Check now names February | none | no | 133; cal.1960-02-23.elections-1960-kennedy |
+| cal.1960-08.elections-1960-kennedy-10 | STAND | first week of August | none | no | 133 |
+| cal.1960-08.elections-1960-kennedy-9 | DATE | By Aug. 2 | loose date | no | 133 n.7: New York Times, Aug. 2 |
+| cal.1960-07.elections-1960-kennedy-10 | DATE | July 22 | loose date where the note has the day; two quoted pieces run into one; author's judgment in line | yes | 360 n.13: Roosevelt to Degeest, July 22, 1960; p. 134 |
+| cal.1960-08.elections-1960-kennedy-11 | DATE | Aug., after the 14th; follows the Aug. 14 visit | loose date not bound by the event it answers | no | p. 135: "Having decided to back him" |
+| cal.1960-08.elections-1960-kennedy-12 | STAND | mid-Aug.: the page says no more; Check already gives the note's July 25 | none | no | p. 136, 361 n.21 |
+| cal.1960-07.elections-1960-kennedy-4 | DATE | July, after the 15th | "as" for "because"; author's judgment ("drawing closer"); loose date not bound | yes | p. 137 |
+| cal.1960-08.elections-1960-kennedy-13 | FOLD | cal.1960-08-27.elections-1960-2 | repeat of the board's endorsement; "some sixty" for "almost sixty" | no | p. 137; CQ Weekly Sept. 2, 1960, 1534 on that entry |
+| cal.1960-08.elections-1960-kennedy-14 | STAND | late Aug.: the page says no more | none | no | p. 137–38 |
+| cal.1960-11.elections-1960-kennedy-4 | STAND | after the election, as the page puts it | none | no | p. 137; 137 n.24 gives no day |
+| cal.1960.elections-1960-kennedy-12 | STAND | no press conference of these words found in the calendar or by an APP search; the note names the volume | none | no | p. 137, 361 n.25 |
+| cal.1960-07.elections-1960-kennedy-5 | STAND | late July, as the page; Check gives the note's Aug. 25 | none | no | p. 138, 361 n.29 |
+| cal.1960-08.congress-3 | DATE | by Aug. 11; follows the Aug. 9 tabling vote | month alone for a dated report | no | p. 138, 361 n.31 |
+| cal.1960-09.elections-1960-kennedy-5 | RETELL | early Sept. | read as Schlesinger angry at the column | yes | p. 138: "Kennedy, angry about this thesis" |
+| cal.1960-01.elections-1960-nixon-8 | STAND | mid-Jan., as the page | none | no | p. 139 |
+| cal.1960-07.elections-1960-nixon-8 | DATE | 1960, before July | a month the page does not give | yes | p. 139: "Before the Democratic convention" |
+| cal.1960-08.congress-2 | DATE | late Aug. | position in the month not given | no | p. 139: "As the session was drawing to an end" |
+| cal.1960-09.congress-3 | DATE | by Sept. 5 (the issue of *Time*) | month alone for a dated report | no | p. 139, 361 n.33 |
+| cal.1960-07.elections-1960-kennedy-7 | DATE | 1960, after the convention | July not given by the page | yes | pp. 141, 185 |
+| cal.1960-07.elections-1960-kennedy-8 | DATE | 1960, after the convention; follows kennedy-7 | July not given; order not set | yes | p. 141 |
+| cal.1960-01.elections-1960-nixon-9 | STAND | a standing view dated "since the beginning of 1960"; the entry that could take it (July 27) is over 100 words | no link to the convention-night talk | no | p. 144 |
+| cal.1960-08.elections-1960-nixon-5 | STAND | Aug.: the piece's day not in the calendar; Check now names where to look | none | no | p. 144, 362 n.5 |
+| cal.1960-08.elections-1960-nixon-6 | STAND | early Aug., as the page ("shortly after the convention") | Gellman's gloss ("meaning his own") in the line | yes | p. 144 |
+| cal.1960.opinion | STAND | Aug.: after both tickets were named; no release found in the calendar | none | no | p. 144 |
+| cal.1960-07.elections-1960-22 | STAND | July, after the ticket was chosen (bound set) | none | no | p. 145 |
+| cal.1960-06.elections-1960-nixon-12 | STAND | June: "two months" before Aug. 8, as Check says | none | no | p. 146 |
+| cal.1960-08.republican-party | STAND | Aug.: after the convention; Check names the releases | none | no | p. 146, 362 n.13 |
+| cal.1960-08.elections-1960-nixon-15 | STAND | Aug.: the staff as it stood; a part of nixon-4 | none | no | p. 147 |
+| cal.1960-08.elections-1960-nixon-16 | STAND | Aug.: a part of nixon-4; adds the frog men and Ehrlichman to the Sept. 23 report of the team | none | no | p. 148 |
+| cal.1960-08.elections-1960-nixon-7 | STAND | Aug.: "starting in August" | none | no | p. 148, 362 n.23 |
+| cal.1960-08.elections-1960-nixon-8 | DATE | by Aug. 1 | August assumed for a memorandum the note may date April | yes | p. 148, 362 n.24 |
+| cal.1960-08-27.elections-1960-nixon-2 | DATE | Aug. 27 (the memorandum) | month alone where the note has the day | no | p. 149, 362 n.29 |
+| cal.1960-08.elections-1960-nixon-9 | DATE | Aug., during the session (from Aug. 8) | bound not set | no | p. 151 |
+| cal.1960-06.elections-1960-kennedy-2 | DATE | June 16 | month alone for a broadcast with a public date | no | p. 152; Wikipedia search result |
+| cal.1960-08.elections-1960-nixon-10 | STAND | Aug.: "five months to go"; letter's day not given | none | no | p. 153 |
+| cal.1960-08.elections-1960-nixon-11 | DATE | by Aug. 29 (Roberts's letter) | month alone where the note has a date | no | p. 154, 364 n.53 |
+| cal.1960-06.elections-1960-nixon-13 | DATE | by early June | "by the start of June" not set | no | p. 157, 364 n.66 |
+| cal.1960-08.elections-1960-nixon-12 | FOLD (gloss) | cal.1960-08-02.elections-1960-nixon-2 | the author's summing up of a month told as an act | no | p. 156 |
+| cal.1960-08.elections-1960-nixon-13 | DATE | by Aug. 10 (the State convention, as cal.1960-08-10.california) | month alone for a dated event | no | p. 157; [[w.rarick-california-rising]] on that entry |
+| cal.1960-09.elections-1960-nixon-5 | DATE | by Sept. 9 (Klein's letter) | month alone where the note has days | no | p. 160, note 16 |
+| cal.1960-09.elections-1960-11-2 | DATE | by Oct. 15 (the *Post* report the note names) | a count of early October under September | yes | pp. 162, 202 |
+| cal.1960-09.elections-1960-kennedy-6 | FOLD (gloss) | cal.1960-09-02.elections-1960 | a manner of campaigning told as a dated act, the stops already told day by day | no | pp. 162–63 |
+| cal.1960-08.elections-1960-kennedy-6 | STAND | Aug.: Attwood at work from August; the speech drafted for late September is named as such | none | no | p. 163 |
+| cal.1960-09.opinion | STAND | Sept.: "throughout September"; Check names the three polls | none | no | p. 163 |
+| cal.1960-09.opinion-2 | STAND | early Sept. | none | no | p. 163 |
+| cal.1960-09.elections-1960-kennedy-10 | RETELL | after Sept. 13 | a supporter's later recollection told as fact in the line | yes | p. 166 |
+| cal.1960-09.elections-1960-kennedy-7 | STAND | Sept.: the state of Texas at the swing | none | no | p. 165 |
+| cal.1960-09.elections-1960-kennedy-8 | STAND | early Sept., before the Sept. 11 arrival | none | no | p. 165 |
+| cal.1960-09.elections-1960-kennedy-9 | STAND | Sept.: the convention's day not given; Check says so | none | no | p. 165 |
+| cal.1960-09.opinion-3 | DATE | by Sept. 11 | month alone where the page bounds it | no | p. 165, note 37 |
+| cal.1960-08.elections-1960-nixon-14 | STAND | late Aug.: "the last week of August", as Check says | none | no | p. 166 |
+| cal.1960-08.press-and-broadcasting | DATE | by Aug. 8 (*Newsweek*) | month alone for a dated report | no | p. 166, note 42 |
+| cal.1960-08.elections-1960-religion-2 | STAND | first week of Aug., as Check and bound say | none | no | p. 176 |
+| cal.1960-08.elections-1960-religion-3 | STAND | late Aug. ("toward the end of the month") | none | no | p. 176 |
+| cal.1960-09.elections-1960-religion-3 | STAND | early Sept., as the page | none | no | p. 177 |
+| cal.1960-08.elections-1960-religion | STAND | Aug.: the conference's days not given; Check says so | none | no | pp. 180–81 |
+| cal.1960-08.elections-1960-religion-4 | STAND | late Aug. ("toward the end of August") | none | no | p. 183 |
+| cal.1960-10.elections-1960-religion | STAND | mid-Oct., as the page | none | no | p. 188 |
+| cal.1960-10.elections-1960-religion-2 | STAND | early Oct.: the later of the two polls | none | no | pp. 189–90 |
+| cal.1960-10.elections-1960-religion-3 | STAND | second week of Oct.: the day not in the calendar | none | no | p. 190 |
+| cal.1960-10.elections-1960-religion-5 | STAND | Oct., before the Smith dinner of Oct. 19 | none | no | p. 190 |
+| cal.1960-10.elections-1960-religion-6 | STAND | late Oct., "the closing days" | none | no | p. 191 |
+| cal.1960-09.elections-1960-debates | DATE | by Sept. 15 | month alone where the note has the day | no | p. 197, note 13 |
+| cal.1960-09.elections-1960-nixon-3 | STAND | Sept., before the first debate | none | no | pp. 204–5 |
+| cal.1960-09.cuba-7 | DATE | by Oct. 1 (the *Post* report) | September for a speech reported Oct. 1 with no day | no | p. 206, note 59 |
+| cal.1960-10.elections-1960-19-2 | STAND | first week of Oct. (bound set) | none | no | p. 206 |
+| cal.1960-10.elections-1960-nixon-4 | STAND | early Oct.: a different occasion from the late-October remark in much the same words | none | no | p. 207 |
+| cal.1960-10.elections-1960-nixon-5 | DATE | Oct. 1 (Nixon at Evansville that day) | a day the calendar already gives | no | p. 207; cal.1960-09-28.elections-1960 |
+| cal.1960-10.elections-1960-nixon-6 | DATE | by Oct. 5 | early Oct. where the note has days | no | p. 207, note 65 |
+| cal.1960-10.elections-1960-debates | STAND | after the second debate (bound set) | none | no | p. 209 |
+| cal.1960-10.elections-1960-debates-2 | STAND | after the second debate (bound set) | none | no | p. 209 |
+| cal.1960-10.elections-1960-kennedy-13 | DATE | Oct. 8–12, between the second and third debates | a swing dated by the month | no | p. 210 |
+| cal.1960-10.opinion-2 | STAND | after the second debate (bound set) | none | no | p. 210 |
+| cal.1960-10.elections-1960-kennedy-4 | DATE | Oct. 14–20, between the third and fourth debates | a week dated by the month | no | p. 213 |
+| cal.1960-10.elections-1960-kennedy-5 | SPLIT | the Alliance stays here, Oct. 18; the White House pledges go to cal.1960-10-17.elections-1960-5 (cite) | two speeches' matter run into one month entry; both told by dated entries | yes | p. 213; APP, Wittenberg (Oct. 17); cal.1960-10-18.latin-america |
+| cal.1960-10.elections-1960-nixon-7 | DATE | Oct. 14–20 | a week dated by the month | no | p. 213 |
+| cal.1961-01.elections-1960-debates | STAND | Jan. 1961: a monthly bulletin, dated by its issue | none | no | p. 216, note 103 |
+| cal.1960-11.elections-1960-king-2 | DATE | Nov., after the 1st; follows cal.1960-11-01.king | "before the 1st" though it answers the Nov. 1 statement | yes | p. 220; cal.1960-11-01.king |
+| cal.1960.elections-1960-king | STAND | Feb.–May: a standing practice, set by the months of the 1960 bill | none | no | p. 220; Apprentice 413 |
+| cal.1960-10.elections-1960-king-2 | DATE | Oct., end | bound "before the 21st" against "at the end of the month" | yes | p. 221 |
+| cal.1960-08.elections-1960-nixon-17 | STAND | Aug., after the convention, as the page | none | no | p. 224 |
+| cal.1960-10.elections-1960-kennedy-7 | DATE | Oct., second half | bound "before the 11th" against "the middle of October until the end" | yes | p. 224 |
+| cal.1960-10.elections-1960-kennedy-8 | STAND | Oct.: "beginning in October" | none | no | p. 224 |
+| cal.1960-10.elections-1960-nixon-17 | DATE | By Oct. 11 | month alone where the day or bound is given | no | p. 224, note 28 (Baltimore Sun, Oct. 11) |
+| cal.1960-10.elections-1960-nixon-18 | DATE | By Oct. 23 | month alone where the day or bound is given | no | p. 224, note 28 (Times-Picayune, Oct. 23) |
+| cal.1960-11.elections-1960-kennedy-7 | DATE | By Nov. 3 | bound "before Nov. 1" not given | no | p. 225, note 32 |
+| cal.1960-10.opinion-3 | STAND | Oct., late: "at the end of the month"; variant against Oct. 24 noted | none | no | pp. 226, 259 |
+| cal.1960-10.opinion-4 | DATE | Oct. 18 | month alone where the note has the day | no | p. 226, note 38 (Belden Poll, Oct. 18) |
+| cal.1960-10.press-and-broadcasting-2 | STAND | Oct., late: in the closing race | none | no | p. 226 |
+| cal.1960-11.elections-1960-kennedy-5 | DATE | Nov. 2–3 | a swing of two days dated by the month | no | p. 226–27; cal.1960-11-03.elections-1960-kennedy-6 (Amarillo) |
+| cal.1960-06.elections-1960-kennedy-3 | DATE | June 14 | "before June" for a letter of June 14 | yes | p. 227, note 42 (Alsop to Devens, June 14) |
+| cal.1960-08.press-and-broadcasting-3 | DATE | Aug. 4 | month alone where the note has the day | no | p. 227, note 42 (letter of Aug. 4) |
+| cal.1960-03.press-and-broadcasting-2 | STAND | Mar.: "the previous March" | none | no | p. 229 |
+| cal.1960-10.elections-1960-kennedy-9 | FOLD (gloss) | cal.1960-08-20.elections-1960-kennedy | the author's summing up of a campaign told as a late-October act | yes | p. 230 |
+| cal.1960-10.elections-1960-religion-7 | DATE | Oct., second week | "early Oct., before the 1st" though Graham returns in the second week | yes | p. 231 |
+| cal.1960-10.elections-1960-religion-8 | DATE | By Oct. 16 | month alone where the note has the article's date | no | p. 231, note 2 (Life article, Oct. 16) |
+| cal.1960-10.elections-1960-religion-9 | DATE | Oct., after the 16th | "mid-Oct., before the 11th" for a call after the article was written | yes | pp. 231–32 |
+| cal.1960-10.elections-1960-nixon-19 | DATE | Oct. 31 | month alone where the note has the day | no | p. 232, note 6 (Rockefeller to Republicans, Oct. 31) |
+| cal.1961-07.elections-1960-religion | DATE | Aug. 18 | July for a reply of Aug. 18 | yes | p. 232, note 4 (Nixon to Graham, Aug. 18, 1961) |
+| cal.1960-01.elections-1960-nixon-10 | DATE | By Jan. 15 | month alone where the note has a date | no | p. 234, note 14 (Morrow diary, Jan. 15) |
+| cal.1960-05.elections-1960-king | STAND | May: the columns of the month | none | no | p. 235 |
+| cal.1960-10.elections-1960-king-4 | DATE | Oct. 4 | "before Oct. 1" for an early-October rally | yes | p. 235; cal.1960-10-03.elections-1960 (Nixon at Newark Oct. 4) |
+| cal.1960-10.elections-1960-king-5 | STAND | Oct.: no day in page or calendar | none | no | p. 235 |
+| cal.1960-10.elections-1960-king-6 | STAND | Oct., late: "toward the end of the month" | none | no | p. 235 |
+| cal.1960-10.elections-1960-king-7 | STAND | Oct., late | none | no | p. 235 |
+| cal.1960-09.elections-1960-nixon-4 | STAND | late Sept., as the page | none | no | p. 236 |
+| cal.1960-09.elections-1960-nixon-6 | DATE | By Sept. 5 | "before Sept. 1" for a call reported Sept. 5 | no | p. 236, note 22 (memorandum of Sept. 5) |
+| cal.1960-10.elections-1960-nixon-8 | STAND | early Oct.: "the first week" | none | no | p. 236 |
+| cal.1960-10.press-and-broadcasting-3 | DATE | Oct. 6 | month alone for a dated issue | no | p. 236, note 25 (Jet, Oct. 6) |
+| cal.1960-10.elections-1960-king-8 | STAND (late Oct. already) | Check: the day | none | no | 237 |
+| cal.1960-10.elections-1960-nixon-9 | FOLD | cal.1960-10-18.elections-1960-nixon-2 | repeat | no | 237 |
+| cal.1960-10.elections-1960-nixon-10 | DATE, RETELL | By Oct. 26 | loose date; unsupported scene (the train) | yes | 238, n.33 |
+| cal.1960-10.elections-1960-nixon-11 | DATE | By Oct. 23 | loose date | no | 238, n.34 |
+| cal.1960-10.elections-1960-nixon-12 | DATE | By Oct. 29 | loose date | no | 238, n.35 |
+| cal.1960-10.elections-1960-nixon-13 | FOLD | cal.1960-10-24.elections-1960-nixon-2 (with its gloss) | repeat | no | 239 |
+| cal.1960-10.elections-1960-nixon-20 | DATE | By Oct. 26, follows the Finch account | loose date | no | 239, n.39 |
+| cal.1960-10.elections-1960-nixon-21 | DATE, RETELL | By Oct. 27, follows nixon-20 | loose date; part repeat | no | 240, n.40 |
+| cal.1960-11.elections-1960-kennedy-6 | STAND (after election) | Check: the day | none | no | 240, n.44 |
+| cal.1960-10.elections-1960-nixon-14 | DATE | Oct., early | loose date | no | 241 |
+| cal.1960-11.elections-1960-nixon | DATE, RETELL | Nov. 3-7 | loose date; muddled sentence | no | 244, n.63 |
+| cal.1960-10.elections-1960-nixon-16 | RETELL (rumor only) | Oct., mid |  announcement cited on cal.1960-10-27.elections-1960-nixon-4;two facts in one | no | 246 |
+| cal.1960-11.press-and-broadcasting-3 | STAND (last week of Nov.) | Check: the day | none | no | 247 |
+| cal.1961.press-and-broadcasting-7 | DATE | Jan., early | loose date | no | 247 |
+| cal.1961-01.press-and-broadcasting-4 | STAND | existing Check | none | no | 248 |
+| cal.1961-01.press-and-broadcasting-5 | DATE, RETELL (quotation restored) | Jan., mid | shortened quotation | no | 248, n.80 |
+| cal.1961-02.press-and-broadcasting | DATE | Jan.-Feb. | loose date | no | 248, n.81 |
+| cal.1960-11.opinion | STAND | existing Check | none | no | 250-51 |
+| cal.1960-11.press-and-broadcasting-4 | DATE | Nov. 2 | loose date | no | 250, n.1 |
+| cal.1960-11.elections-1960-10-2 | DATE | Nov. 9-10 | loose date | no | 256, n.30 |
+| cal.1960-11.elections-1960-11 | DATE | By Nov. 10 | loose date | no | 257, n.37 |
+| cal.1960-06.elections-1960-14 | DATE | By June 24 | loose date | no | 258, n.39 |
+| cal.1960-09.elections-1960-12 | STAND (late Sept.) | existing Check | none | no | 258 |
+| cal.1960-09.opinion-4 | FOLD | cal.1960-09-01.elections-1960-nixon-4 | repeat (Robinson's Sept. 1 letter) | no | 259, n.45 |
+| cal.1960-10.elections-1960-kennedy-10 | DATE | By Oct. 7 | loose date | no | 261, n.58 |
+| cal.1961-01.elections-1960 | DATE | Jan. 6, See the count | loose date | no | 262 |
+| cal.1961-02.elections-1960 | DATE | Feb. 21 | loose date | no | 262, n.60 |
+| cal.1960-09.elections-1960-religion-4 | STAND | Check: day of column | none | no | 265 |
+| cal.1960-10.elections-1960-20 | SPLIT | Oct. 29 (Call and Post) |  new cal.1960-11-03.elections-1960-4, cal.1960-11-05.elections-1960-4;three papers in one | no | 266, n.76 |
+| cal.1960-12.elections-1960-king | DATE | Dec. 1-7 | loose date | no | 267 |
+| cal.1960-11.elections-1960-nixon-2 | GLOSS | gloss on cal.1960-11.economy-2 | judgments as an entry | no | 267 |
+| cal.1960-11.opinion-3 | receives opinion-5 | same entry | none | no | 267-68, 316 |
+| cal.1960-11.opinion-4 | STAND | Check: the day | none | no | 268-69 |
+| cal.1960-11.press-and-broadcasting-5 | STAND | existing Check | none | no | 268 |
+| cal.1960-11.elections-1960-count-4 | STAND | existing Check | none | no | 272-73 |
+| cal.1960-11.elections-1960-count-2 | DATE | end of Nov. (after the 25th) | loose date | no | 275 |
+| cal.1960-11.elections-1960-count-3 | SPLIT | Nassau holiday to cal.1960-11-17.elections-1960 | two facts in one | no | 275 |
+| cal.1960-11.elections-1960-chicago-2 | DATE | after Nov. 9 | loose date | no | 278 |
+| cal.1960-11.elections-1960-chicago-7 | STAND (subentry of the Chicago entry, month) | none | none | no | 278 |
+| cal.1960-11.elections-1960-count-5 | DATE | after Nov. 9 | loose date | no | 278, 288 |
+| cal.1960-11.elections-1960-count-12 | DATE | after Nov. 8 | loose date | no | 283 |
+| cal.1960-11.elections-1960-count-7 | DATE | after Nov. 8 | loose date | no | 283, n.60 |
+| cal.1960-11.elections-1960-count-8 | DATE, RETELL | By Nov. 30 | sentence doubled | no | 284-85, n.67 |
+| cal.1960-11.press-and-broadcasting-6 | DATE | Nov. 10-11 | loose date | no | 285, n.68 |
+| cal.1960-11.press-and-broadcasting-7 | DATE | Nov. 10-11 | loose date | no | 285, n.68 |
+| cal.1960-11.elections-1960-count-11 | DATE | Nov. 29, existing Check | loose date | no | 286, n.72 |
+| cal.1960-11.elections-1960-count-9 | DATE | after Nov. 8 | loose date | no | 286 |
+| cal.1960-11.elections-1960-count-10 | DATE | Dec., early | loose date | no | 287 |
+| cal.1960-11.elections-1960-chicago-3 | FOLD | cal.1960-11-30.elections-1960-count-2 | repeat | no | 288 |
+| cal.1960-11.elections-1960-chicago-4 | DATE | By Dec. 2, follows count-2 | loose date | no | 288, n.78-79 |
+| cal.1960-11.elections-1960-chicago-5 | DATE | By Dec. 2 | loose date | no | 288, n.79 |
+| cal.1960-11.elections-1960-chicago-6 | DATE | Dec., early | loose date | no | 288, n.80 |
+| cal.1960-11.elections-1960-count-13 | DATE, RETELL | after the election | Gellman's claim of Nixon's knowledge told as fact | yes | 289-90 |
+| cal.1960-11.elections-1960-kennedy-9 | OUT (judgment |  "press did not question" contradicted at 285) |  reporters' fact folded;cal.1960-11-25.white-house;author's view; false statement | yes | 285, 296 |
+| cal.1960-11.transition-and-staff-7 | FOLD | cal.1960-12-19.transition-and-staff | repeat | no | 296 |
+| cal.1961-01.congress-2 | FOLD | cal.1960-12.rules | repeat | no | 296-97 |
+| cal.1960-11.transition-and-staff-8 | STAND | existing Check | none | no | 297 |
+| cal.1960-12.opinion-2 | SPLIT | By Dec. 25 |  new cal.1960-11-16.opinion;two polls in one; summary | no | 297, n.14 |
+| cal.1960-12.republican-party-4 | DATE | Dec. 15, See the session | loose date | no | 297-98, n.15 |
+| cal.1960-11.elections-1960-13 | DATE (third week's bound) | Nov., third week (before the 21st) | none | no | 298 |
+| cal.1960-11.elections-1960-14 | SPLIT | By Nov. 21 |  reply new cal.1961-01-02.elections-1960;Kennedy's January letter told with November remarks | yes | 298-99, n.20 |
+| cal.1960-11.conservative-movement | STAND | existing Check | none | no | 299 |
+| cal.1960-11.conservative-movement-2 | DATE | after the election | loose date (quotation is correct, across 299-300) | no | 299-300 |
+| cal.1960-12.elections-1960-2 | SPLIT | Rusk to new cal.1960-12-12.elections-1960 | two facts in one | no | 299, n.21 |
+| cal.1961-01.elections-1960-2 | STAND | existing Check | none | no | 299 |
+| cal.1960-11-30.republican-party-3 | DATE, RETELL | By Nov. 30, See cal.1960-11-29.republican-party | part repeat | no | 300 |
+| cal.1960-11.elections-1960-kennedy-8 | DATE | before Nov. 25 | loose date | no | 301 |
+| cal.1961-01.congress-3 | SPLIT | Jan. 6 |  new cal.1961-01.congress-4;two occasions in one | no | 301 |
+| cal.1961-01.transition-and-staff-6 | DATE | Jan., early | loose date | no | 301-2, n.37 |
+| cal.1960-12.transition-and-staff-12 | SPLIT, DATE | before Dec. 16 |  Dillon's quotations to cal.1960-12.transition-and-staff-8;two facts in one | no | 302 |
+| cal.1960-12.transition-and-staff-13 | DATE | Dec. 15 | loose date | no | 302, n.37 |
+| cal.1961-01.republican-party-3 | DATE | Jan. 4-13 | loose date | no | 303, n.42 |
+| cal.1961-02.republican-party-6 | RETELL (names Nixon |  month kept, subentry) | Feb.;line does not say who | yes | 307-8 |
+| cal.1966.republican-party-2 | STAND | Check: the day | none | no | 307 |
+| cal.1961-01.transition-and-staff-7 | OUT | - | author's summing up | no | 308 |
+| cal.1961-07.press-and-broadcasting-3 | STAND | Check: day of luncheon | none | no | 309 |
+| cal.1960-01.elections-1960-kennedy-5 | RETELL (as Burns's later account) | See kennedy-2 | later account told unmarked | yes | 310 |
+| cal.1960-10.press-and-broadcasting-5 | STAND | existing Check (month) | none | no | 313-14 |
+| cal.1960-11.press-and-broadcasting-9 | DATE | Nov. 30-Dec. 3, follows the convention | loose date | no | 313 |
+| cal.1961-01.press-and-broadcasting-8 | DATE | Jan. 13 | loose date | no | 313, n.18 |
+| cal.1961-10.robert-kennedy-2 | DATE | before Oct. 19 |  Kater's letter follows it;loose date | no | 315, n.27 |
+| cal.1960-11.opinion-5 | FOLD | cal.1960-11.opinion-3 | repeat | no | 316 |
+| cal.1961-03.elections-1960-2 | STAND (March issue) | - | none | no | 317 |
+| cal.1960-11.elections-1960-16 | SPLIT | Nov. 11 |  new cal.1960-11-12.elections-1960, cal.1960-11-19.elections-1960-2;three papers in one | no | 319, n.38 |
+| cal.1961-01.elections-1960-4 | STAND (January issue) | - | none | no | 319 |
+| cal.1960-11.elections-1960-17 | DATE, RETELL | before Nov. 8 | later fact in the line | no | 320, n.44 |
+| cal.1961-01.elections-1960-5 | STAND (January issue) | - | none | no | 320 |
+| cal.1962-05.republican-party | DATE | May 25, 1962 | loose date | no | 321, n.50 |
+
+### At the merge
+
+Patches b18-gellman-months-1, -2, -3 and b18-gellman-months-merge (Sonnet, Dec. 30, 2026). 23 entries in this book's and the *Apprentice*'s tables were folded or taken out, and one more than the readers listed in part 1 and part 2:
+
+- cal.1960-06.elections-1960-rockefeller-9 (ruled STAND above) is a repeat of cal.1960-06-24.japan-and-korea-treaty-6 and was folded into it.
+- cal.1960-10.elections-1960-kennedy-5 (ruled SPLIT) is one speech with cal.1960-10-18.latin-america and was folded into it.
+- cal.1960-11.elections-1960-kennedy-9 and cal.1961-01.transition-and-staff-7 (ruled OUT): Gellman's account of them (296, 308) stands as glosses on cal.1960-11-25.white-house and cal.1960-12-19.transition-and-staff, their ids kept as aliases there; the sentence that the press did not ask about a recount is left out (285 has otherwise).
+- perhaps: cal.1960-06.elections-1960-nomination-5 with cal.1960-06-01.elections-1960-nomination (the Scripps-Howard backing of Johnson; the days differ); cal.1960-09.elections-1960-kennedy-4 with cal.1960-07.elections-1960-kennedy-6 (the speech coach).
+- cal.1960-05.republican-party (Stassen's questionnaire) now points to cal.1960-05-25.elections-1960-4 (his statement); whether they are two acts is not settled (CQ Weekly Report, June 3, 1960, 964, not read by the merger).
+- cal.1962-05.press-and-broadcasting-5 entered as cal.1962-05.press.

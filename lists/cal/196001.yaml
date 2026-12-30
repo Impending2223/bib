@@ -26345,6 +26345,22 @@ entries:
     c: 'The Taiwan *Central Daily News* describes the sleep therapy of Dr. ''Pi''er'' 皮尔, at a sanatorium near Berchtesgaden set up a few years ago: patients are given sedative injections every six or seven hours and sleep ten days, given no food or drink and fed by vein, and wake cured of many stubborn diseases; the method has drawn wide medical notice and New York has a sleep hospital.'
     n: '"Jiang bang ''Zhongyang ribao'' tan: Xi De yisheng de shuimian liaofa" 蒋帮“中央日报”谈：西德医生的睡眠疗法 ("The Chiang Gang''s ''Central Daily News'' on a West German Doctor''s Sleep Therapy"), [[w.cankao-xiaoxi]], [Mar. 16, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/16/4/) (*Central Daily News*, Taipei, Jan. 15). Names: Pi''er. Check: the doctor''s name in Latin letters.'
     tags: [ok:fields-place, a:polity:roc, a:place:new-york-city, a:polity:de]
+  - id: cal.1960-01.elections-1960-nixon-10
+    when: By Jan. 15
+    date: '1960-01-15'
+    thread: elections-1960-nixon
+    also: [elections-1960-king]
+    c: Nixon decides that E. Frederic Morrow, who has complained that the party muffs "simple opportunities" with Negroes, should make speeches, and asks Eisenhower to assign him to his campaign staff.
+    n: '[[w.gellman-campaign-of-the-century]], 234. Names: Nixon, Morrow, Eisenhower. Check: the day; the note names Morrow''s diary, Jan. 15, 1960.'
+    src:
+      c: e688ff49
+      rows:
+        - 'w.gellman-campaign-of-the-century 234: all'
+        - 'via w.gellman-campaign-of-the-century 234 n.14a: all'
+        - 'via w.gellman-campaign-of-the-century 234 n.14b: all'
+        - 'via w.gellman-campaign-of-the-century 234 n.14c: all'
+        - 'via w.gellman-campaign-of-the-century 234 n.14d: all'
+    tags: [name:nixon-richard-m, name:morrow-e-frederic, name:eisenhower-dwight-d]
   - id: cal.1960-01-16.china-leadership
     when: Jan. 16
     date: '1960-01-16'
@@ -42859,13 +42875,15 @@ entries:
     place: washington
     thread: republican-party
     also: [elections-1960-rockefeller]
-    c: Rockefeller, speaking before the "Dinner with Ike" broadcast as "a Republican who is seriously concerned about the future vigor and purpose of my party," praises the Eisenhower record and says the party needs more "crusaders" to broaden the base the President has given it.{1} Rockefeller speaks in Washington.{2}
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. Names: Rockefeller, Eisenhower.'
+    c: Rockefeller, speaking before the "Dinner with Ike" broadcast as "a Republican who is seriously concerned about the future vigor and purpose of my party," praises the Eisenhower record and says the party needs more "crusaders" to broaden the base the President has given it.{1} Rockefeller speaks in Washington.{2} He does not mention Nixon, and calls on the party to move from the status quo to innovations.{3}
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. [[w.gellman-campaign-of-the-century]], 106. Names: Rockefeller, Eisenhower, Nixon.'
     src:
-      c: 1b616ab8
+      c: 096442cf
       rows:
         - 'w.cq-weekly-report Jan. 29, 1960, 141: 1, 2'
-    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, a:place:washington]
+        - 'w.gellman-campaign-of-the-century 106: 3'
+    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, a:place:washington, name:nixon-richard-m]
+    aliases: [cal.1960-01.elections-1960-rockefeller-3]
   - id: cal.1960-01-27.labor
     when: Jan. 27
     date: '1960-01-27'
@@ -52251,24 +52269,6 @@ entries:
       text:
         - 'Nixon, about 23 years later: "A campaign is more difficult than being president and anybody that can go through a presidential campaign is healthy enough to be president" ([[w.gellman-campaign-of-the-century]], 169).'
     tags: [name:nixon-richard-m, name:john-lungren, name:kennedy-john-f]
-  - id: cal.1960-01.elections-1960-nixon
-    when: Jan.
-    date: 1960-01
-    thread: elections-1960-nixon
-    c: 'Nixon foresees Kennedy''s victory: "It will be a tough scrap all the way, because he has unlimited money, a superb organization and a rare ability to project himself effectively on television."'
-    n: '[[w.gellman-campaign-of-the-century]], 87. Names: Nixon, Kennedy. Check: the date; Gellman puts it six months before the convention.'
-    src:
-      c: fd735d52
-      rows:
-        - 'w.gellman-campaign-of-the-century 87: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60a: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60b: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60c: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60d: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60e: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60f: all'
-        - 'via w.gellman-campaign-of-the-century 87 n.60g: all'
-    tags: [name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-01.elections-1960-nixon-2
     when: Jan., early
     date: 1960-01
@@ -52530,22 +52530,6 @@ entries:
         - 'via w.gellman-campaign-of-the-century 106 n.2c: C'
         - 'via w.gellman-campaign-of-the-century 106 n.2d: C'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, ok:fields-at, a:place:california]
-  - id: cal.1960-01.elections-1960-rockefeller-3
-    when: Jan., late
-    date: 1960-01
-    at: before 1960-01-21
-    thread: elections-1960-rockefeller
-    c: At a "Salute to Eisenhower" dinner Rockefeller lavishes praise on Eisenhower, does not mention Nixon, and calls on the Republicans to recruit more "crusaders" and move from the status quo to innovations.
-    n: '[[w.gellman-campaign-of-the-century]], 106. Names: Rockefeller, Eisenhower, Nixon. Check: the day and place.'
-    src:
-      c: 0e062513
-      rows:
-        - 'w.gellman-campaign-of-the-century 106: all'
-        - 'via w.gellman-campaign-of-the-century 106 n.2a: all'
-        - 'via w.gellman-campaign-of-the-century 106 n.2b: all'
-        - 'via w.gellman-campaign-of-the-century 106 n.2c: all'
-        - 'via w.gellman-campaign-of-the-century 106 n.2d: all'
-    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-01-31.elections-1960-nixon
     when: Jan. 31
     date: '1960-01-31'
@@ -53012,7 +52996,7 @@ entries:
     date: 1960-01
     thread: elections-1960-nixon
     c: Eisenhower favors a Nixon-Lodge ticket; he has worked closely with both and thinks a Republican victory central to his legacy.
-    n: '[[w.gellman-campaign-of-the-century]], 144 ("since the beginning of 1960"). Names: Eisenhower, Nixon, Lodge.'
+    n: '[[w.gellman-campaign-of-the-century]], 144 ("since the beginning of 1960"). See [[cal.1960-07-27.elections-1960]]. Names: Eisenhower, Nixon, Lodge.'
     src:
       c: a7a05e4d
       rows:
@@ -53324,22 +53308,6 @@ entries:
         - 'Gellman (2021): the campaign''s handling of Johnson was a harbinger of how Kennedy as President would treat him ([[w.gellman-campaign-of-the-century]], 230).'
         - 'Gellman (2021): Johnson knew better than to belittle Nixon''s part in the administration, but returned to the theme when it suited ([[w.gellman-campaign-of-the-century]], 230).'
     tags: [name:johnson-lyndon-b, name:smathers-george-a, name:kennedy-john-f, name:robert-parker, name:russell-richard-b]
-  - id: cal.1960-01.elections-1960-nixon-10
-    when: Jan.
-    date: 1960-01
-    thread: elections-1960-nixon
-    also: [elections-1960-king]
-    c: Nixon decides that E. Frederic Morrow, who has complained that the party muffs "simple opportunities" with Negroes, should make speeches, and asks Eisenhower to assign him to his campaign staff.
-    n: '[[w.gellman-campaign-of-the-century]], 234. Names: Nixon, Morrow, Eisenhower.'
-    src:
-      c: e688ff49
-      rows:
-        - 'w.gellman-campaign-of-the-century 234: all'
-        - 'via w.gellman-campaign-of-the-century 234 n.14a: all'
-        - 'via w.gellman-campaign-of-the-century 234 n.14b: all'
-        - 'via w.gellman-campaign-of-the-century 234 n.14c: all'
-        - 'via w.gellman-campaign-of-the-century 234 n.14d: all'
-    tags: [name:nixon-richard-m, name:morrow-e-frederic, name:eisenhower-dwight-d]
   - id: cal.1960.press-and-broadcasting-7
     when: 1960, the campaign
     date: '1960'
@@ -53635,8 +53603,9 @@ entries:
         - 'via x.1988.goodwin-remembering-america: A'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, a:polity:cu, a:polity:prc]
   - id: cal.1960-01.elections-1960-kennedy-2
-    when: Jan.
+    when: Jan., by the 29th
     date: 1960-01
+    at: before 1960-01-29
     thread: elections-1960-kennedy
     also: [press, john-kennedy-health]
     c: 'James MacGregor Burns''s *John Kennedy: A Political Profile*, the first biography to treat the Senator as a serious presidential aspirant, comes out to excellent reviews;{3} its preface says Kennedy gave him "full access to past and current files," though Burns has seen no medical records and leaves out Kennedy''s gift to his 1958 campaign;{5} it allows that some doctors might call the adrenal insufficiency a mild Addison''s disease, not "the classic type."{6} Sorensen had asked Burns to write it; after meeting Kennedy and Sorensen, Burns made at least two dozen changes to his draft of September 1959.{2}'
@@ -53645,7 +53614,7 @@ entries:
       '4': '1'
       '5': '4'
       '6': '4'
-    n: '[[w.gellman-campaign-of-the-century]], 63. Names: Burns, Kennedy.'
+    n: '[[w.gellman-campaign-of-the-century]], 63, 72. See [[cal.1960-01-29.press-and-broadcasting]]. Names: Burns, Kennedy. Check: the day of publication.'
     src:
       c: 5fa0a4fa
       rows:
@@ -53833,14 +53802,18 @@ entries:
     thread: elections-1960-kennedy
     also: [press, john-kennedy-health]
     part_of: cal.1960-01.elections-1960-kennedy-2
-    c: Burns leaves out Kennedy's "sexual adventurism," mediocre legislative record and family money spent on officials and voters; Sorensen, who works with him, presses changes on the family and against the claims of Addison's disease; Burns holds that Kennedy is "of high presidential quality and promise."
-    n: '[[w.gellman-campaign-of-the-century]], 310. Names: Burns, Sorensen, Kennedy.'
+    c: By Burns's memoirs of 2006, his biography leaves out Kennedy's "sexual adventurism," on purpose; Sorensen, who works with him, presses changes about the Kennedy family and the rejection of the claims of Addison's disease. Burns holds that Kennedy "was of high presidential quality and promise."
+    n: '[[w.gellman-campaign-of-the-century]], 310. See [[cal.1960-01.elections-1960-kennedy-2]]. [[w.gellman-campaign-of-the-century]], 310, gives the omission from Burns''s memoirs of 2006. Names: Burns, Sorensen, Kennedy.'
     src:
       c: 3f574667
       rows:
         - 'w.gellman-campaign-of-the-century 310: all'
         - 'via w.gellman-campaign-of-the-century 310 n.8: A, C'
         - 'via w.gellman-campaign-of-the-century 311 n.10: B'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): Burns also left out Kennedy''s mediocre legislative record and his family''s use of money to bribe officials and voters ([[w.gellman-campaign-of-the-century]], 310).'
     tags: [name:sorensen-theodore-c, name:kennedy-john-f]
   - id: cal.1960.transportation
     when: '1960'
@@ -54647,8 +54620,9 @@ entries:
     n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield, Johnson.'
     tags: [name:mansfield-mike, name:johnson-lyndon-b]
   - id: cal.1960-01.elections-1960-nomination-5
-    when: Jan.
+    when: Jan., early
     date: 1960-01
+    at: before 1960-01-01
     thread: elections-1960-nomination
     c: Stevenson draft clubs are open in five States and supporters seek a million signatures urging him to run, though Stevenson says he is no candidate but would accept a draft; Kennedy, deeply concerned that the others may deal to stop him, fears Stevenson most.
     n: '[[w.gellman-campaign-of-the-century]], 65. Names: Stevenson, Kennedy. The book: "by the start of 1960." Check: the day.'
@@ -56575,3 +56549,44 @@ entries:
         - 'w.gellman-campaign-of-the-century 145: all'
         - 'via w.gellman-campaign-of-the-century 145 n.10: all'
     tags: [name:eisenhower-dwight-d, name:ellis-slater, name:kennedy-john-f]
+  - id: cal.1960-07.elections-1960-nixon-8
+    when: 1960, before July
+    date: '1960'
+    at: before 1960-07
+    thread: elections-1960-nixon
+    c: 'Eleanor Roosevelt predicts: "If Mr. Nixon is nominated on the Republican ticket you can look for a tough and unscrupulous campaign."'
+    n: '[[w.gellman-campaign-of-the-century]], 139. To check: Lash, *Eleanor*, 289, 299 (cited by [[w.gellman-campaign-of-the-century]], 139 n.37). Names: Roosevelt, Nixon. Check: the day and month, before the Democratic convention of July 11.'
+    src:
+      c: 22cb31b1
+      rows:
+        - 'w.gellman-campaign-of-the-century 139: all'
+        - 'via w.gellman-campaign-of-the-century 140 n.38: all'
+    tags: [name:roosevelt-eleanor, name:nixon-richard-m]
+  - id: cal.1960-07.elections-1960-kennedy-7
+    when: 1960, summer, after the convention
+    date: '1960'
+    at: after 1960-07-15
+    thread: elections-1960-kennedy
+    c: 'After the convention Reinhold Niebuhr writes Schlesinger disapproving of the "thinness" of Kennedy''s religious beliefs and personal morality. Henry Van Dusen, president of Union Theological Seminary, writes him of widespread rumors of affairs in Britain: if true, Kennedy''s "dubious morals" make him unfit for the presidency; Niebuhr has told Van Dusen that Kennedy would sleep with anyone.'
+    n: '[[w.gellman-campaign-of-the-century]], 141. Check: Gellman, 185, gives the "dubious morals" words as Niebuhr''s to Van Dusen that summer, if the rumors of philandering were true; 141 has them in Van Dusen''s letter. To check: Schlesinger, *Letters*, 210, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Niebuhr, Schlesinger, Van Dusen, Kennedy. Check: the days and months; the page says only after the convention, and Gellman, 185, "that summer".'
+    src:
+      c: ed11ad3f
+      rows:
+        - 'w.gellman-campaign-of-the-century 141: all'
+        - 'via w.gellman-campaign-of-the-century 141 n.43: all'
+    tags: [name:reinhold-niebuhr, name:schlesinger-arthur-m-jr, name:kennedy-john-f, name:henry-p-van-dusen, ok:fields-at, a:polity:uk]
+  - id: cal.1960-07.elections-1960-kennedy-8
+    when: 1960, after the convention
+    date: '1960'
+    at: after 1960-07-15
+    thread: elections-1960-kennedy
+    follows:
+      - cal.1960-07.elections-1960-kennedy-7
+    c: 'Schlesinger sends Stevenson Van Dusen''s letter: the gossip is exaggerated; he has heard the like of Franklin Roosevelt, Truman and Stevenson; Kennedy''s philandering was all before 1955, with "no reliable account of any such incident in recent years"; Van Dusen''s stories are "out of date" and "largely unsubstantiated"; and even a womanizer''s habits "do not see how they bear essentially on Kennedy''s capacity to be President," Nixon being the alternative.'
+    n: '[[w.gellman-campaign-of-the-century]], 141. The order: after [[cal.1960-07.elections-1960-kennedy-7]], [[w.gellman-campaign-of-the-century]], 141. To check: Schlesinger, *Letters*, 223–25 (cited by [[w.gellman-campaign-of-the-century]], 141 n.43). Names: Schlesinger, Stevenson, Van Dusen, Kennedy, Nixon, Roosevelt, Truman. Check: the day and month, after the convention.'
+    src:
+      c: dcdfee7e
+      rows:
+        - 'w.gellman-campaign-of-the-century 141: all'
+        - 'via w.gellman-campaign-of-the-century 141 n.43: A, C, D, E'
+    tags: [name:schlesinger-arthur-m-jr, name:stevenson-adlai-e, name:henry-p-van-dusen, name:kennedy-john-f, name:nixon-richard-m, name:franklin-d-roosevelt, name:truman-harry-s]

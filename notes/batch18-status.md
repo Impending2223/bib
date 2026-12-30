@@ -73,7 +73,7 @@ The owner lets every merge go on through the pause; readers and OCR stop. Stoppe
 
 Done, Dec. 30, 2026:
 
-1. Gellman, the 107 entries dated by the year: 46 folded into entries we had, 19 kept by the year. The 317 dated by the month: being checked from Dec. 30, begun in the daytime by a misreading, let go on by the owner; the hours of S1 stand (`b18-gellman-months-1` to `-3`). Not checked: 579 dated by the day.
+1. Gellman, the 107 entries dated by the year: 46 folded into entries we had, 19 kept by the year. The 317 dated by the month, checked Dec. 30: 134 dated closer, 22 folded, 2 taken out into glosses, 9 new. Not checked: 579 dated by the day.
 2. Buchanan, the 485 on the book alone: 51 folded, 14 divided off, 1 taken out. Not checked: about 395 that cite Buchanan with others.
 3. *White Knight*, all 555: of the 508 on the book alone read after the sample, 205 stood, 303 corrected, 40 folded.
 
