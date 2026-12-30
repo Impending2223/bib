@@ -8954,8 +8954,10 @@ entries:
     place: california
     thread: elections-1962
     also: [republican-party, california]
+    follows:
+      - cal.1962-06.elections-1962-3
     c: California. At midnight at Henry Salvatori's house Nixon and Shell meet; Shell agrees to endorse Nixon, but the bitterness lasts, and late in the race conservatives start a write-in for Shell.
-    n: '[[w.rarick-california-rising]], 235 and n. 19. Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
+    n: '[[w.rarick-california-rising]], 235 and n. 19. The order: after [[cal.1962-06.elections-1962-3]], the demands come before the agreement ([[w.buchanan-greatest-comeback]], 12). Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
     tags: [ok:fields-time, state:ca, name:henry-salvatori, name:nixon-richard-m, name:shell-joseph-c, a:place:california]
     time_zone: America/Los_Angeles
   - id: cal.1962-06-19.africa-algeria-morocco-5
@@ -11211,10 +11213,10 @@ entries:
     when: June 23
     date: '1962-06-23'
     thread: laos
-    c: Souvanna Phouma's coalition formed, with Souphanouvong and Phoumi.{1} Souvanna Phouma also holds Defense; Souphanouvong has Economics, Phoumi Finance.{2}
-    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan.'
+    c: Souvanna Phouma's coalition formed, with Souphanouvong and Phoumi.{1} Souvanna Phouma also holds Defense; Souphanouvong has Economics, Phoumi Finance.{2} Nixon opposes the coalition, when it is agreed in 1962, as "communist victory on the installment plan through the fraud of neutrality."{3}
+    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). [[w.black-richard-m-nixon]], 570 (the coalition; Nixon''s opposition; Nixon opposes the coalition, when it …). Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan, Nixon.'
     src:
-      c: f819d562
+      c: d98058c2
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539: 1'
         - 'w.sorensen-kennedy 647: 1'
@@ -11226,7 +11228,8 @@ entries:
         - 'w.ddf-1962 II, no. 21, 79 n.6: ?'
         - 'w.ddf-1962 II, no. 151, 416 n.3: 1, 2'
         - 'w.ddf-1962 II, no. 218, 610 n.1: 1'
-    tags: [name:souvanna-phouma, name:souphanouvong, name:phoumi-nosavan]
+        - 'w.black-richard-m-nixon 570: 3'
+    tags: [name:souvanna-phouma, name:souphanouvong, name:phoumi-nosavan, name:nixon-richard-m]
     short: the coalition
   - id: cal.1962-06-23.king
     when: June 23
@@ -14838,9 +14841,17 @@ entries:
     date: 1962-06
     place: st-louis
     thread: press
-    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.
-    n: '[[w.buchanan-greatest-comeback]], 24. Names: Buchanan.'
-    tags: [name:buchanan-patrick-j, a:place:columbia]
+    also: [conservative-movement]
+    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.{1} Soon *Human Events* and Loeb's Manchester *Union Leader* reprint his editorials.{2} He spends three years writing on city, county and State issues and Kennedy's and Johnson's domestic policies, his main interest the Cold War.{3}
+    n: '[[w.buchanan-greatest-comeback]], 24; [[w.buchanan-greatest-comeback]], 196; [[w.buchanan-greatest-comeback]], 188. Names: Buchanan, Loeb.'
+    src:
+      c: d4f650ae
+      rows:
+        - 'w.buchanan-greatest-comeback 24: 1'
+        - 'w.buchanan-greatest-comeback 196: 2'
+        - 'w.buchanan-greatest-comeback 188: 3'
+    tags: [name:buchanan-patrick-j, a:place:columbia, name:william-loeb, ok:fields-place]
+    aliases: [cal.1962.press-and-broadcasting-4]
   - id: cal.1962-06.soviet-union
     when: June
     date: 1962-06
@@ -15069,6 +15080,23 @@ entries:
     also: [transition-and-staff]
     c: The interdepartmental committee on foreign economic policy, meeting regularly until late June, recesses, expecting to resume in the fall; it stays inactive six months.
     n: '[FRUS 1961–63, IX, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v09/d5) (the editorial note). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-07-31.trade]]. Check: the place.'
+  - id: cal.1962.elections-1962-12
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    c: Senator Kuchel (R), named to Nixon's seat by Governor Warren, refuses to endorse Nixon for governor.
+    n: '[[w.buchanan-greatest-comeback]], 12, 147. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Kuchel, Nixon. Check: the day.'
+    tags: [name:kuchel-thomas-h, name:nixon-richard-m]
+  - id: cal.1962.elections-1962-13
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    also: [california]
+    c: 'Governor Brown: Nixon wants to "double-park in Sacramento" before running again for President.'
+    n: '[[w.buchanan-greatest-comeback]], 12. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Brown, Nixon. Check: the day.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, ok:fields-place, a:place:sacramento]
   - id: cal.1962-06-30.burundi
     when: June 30
     date: '1962-06-30'

@@ -54,3 +54,52 @@ Calendar:
 - Macmillan's comparison of the Kennedys to a medieval Italian clan taking over a town (421): the book gives no date; look for it in Macmillan's diaries or Horne.
 - Black, 405, 424: the glosses written rest on the book's judgments; 443 on Kennedy and Warren joking cites note 70, not followed.
 - cal.1966-10-12.republican-party: Eisenhower's letter to Robinson itself (Eisenhower Library).
+
+## Pp. 489-576 (Dec. 29, 2026)
+
+Copy: PDF, text by page. Printed page = PDF page less 11.
+
+Read and entered: printed 489-508 (end of chapter 8) and chapter 9 from 511 to 576 (to Jan. 20-21, 1969, the chapter's end). Pages 547-576 were read by the second reader; 489-546 were set against the page a second time. Merged Dec. 30, 2026 (b18-black-2).
+
+Chapter notes: chapter 8's notes 12-45 (pp. 452-488) were already registered; pp. 456, 457, 462, 466, 467, 469, 470 and 473-481 carry no note mark. Notes 46-65 of chapter 8 and 1-48 of chapter 9 are registered (sources/witnesses/by-work/black-richard-m-nixon.yaml; new x. rows folded, none read).
+
+Cites already made (C29): none of the calendar entries cited on these pages before this run.
+
+Rows added to sources/people.yaml: allen-ginsberg, michael-foot, hans-morgenthau, stanley-hoffmann.
+
+Differences from the record the calendar has are Check sentences on the entries (Harvard's occupation, Nebraska/Oregon figures, the telethon, the Champs-Élysées march's day, the motorcade's day, the Czech invasion's forces, Agnew's vote, the first meeting with King, Kissinger's visit, the election's totals, the date of Nixon's offer to Kissinger, the MacArthur note's words, Black's 320,000 Chinese).
+
+### Passed over
+
+Made from the page readings of 489-576; it is not a sentence-by-sentence audit. The Jan. 20 survey of issues (568) is entered (cal.1969-01.transition-and-staff-10).
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 495 | 1952 | Adenauer rejects Stalin's offer of a neutral, reunited Germany | outside the span |
+| 497 | 1945 | Argentina's standard of living equal to Canada's | outside the span |
+| 498 | about 1940 | Nixon first meets Lou Hoover as a Whittier trustee | outside the span |
+| 499 | 1952 | the Warren "native son" canard; Nixon had exposed it | outside the span |
+| 500 | 1952, 1956 | Nixon's fight to stay on the ticket | outside the span |
+| 505-507 | 1929-1960 | the sketch of Hoover, Roosevelt, Truman, Eisenhower | outside the span |
+| 515 | 1944 | Eisenhower's request for reinforcements in the Ardennes battle | outside the span |
+| 521 | 1930s | Nixon and friends climb into the Duke law dean's office | outside the span |
+| 533 n. | 1928-1960 | the Democrats' southern and border running mates | outside the span |
+| 536 n. | before 1961 | earlier candidates renominated after defeat | outside the span |
+| 541 | 1956 | John Kennedy loses the vice-presidential nomination | outside the span |
+| 524 | 1960 | Eisenhower advises Rockefeller not to be on again, off again | outside the span |
+| 545 | 1938-1960s | Kissinger's emigration, first job, war service and Harvard career | outside the span |
+| 563-564 | 1942 and earlier | Robert Murphy's career | outside the span |
+| 564 | 1952 | Blount's "expendable" remark | outside the span |
+| 565 | 1952, 1960 | the Eisenhower-Nixon relationship retold | outside the span |
+| 574 | 1953 | Nixon asks for the Wilson desk | outside the span |
+| 571-572 | before 1961 | the history of the draft and Truman's and Eisenhower's deterrence | outside the span |
+
+### Cites held up
+
+Entries the calendar already had took the cite, with what the page adds as words, a Check or a gloss.
+
+### Leads
+
+- Elmer Bobst as a long-standing influence on Nixon for opening relations with China (p. 499, footnote, undated): cal.1967-10.elections-1968. Source not reached.
+- Fortas's consulting fees and retirement from the bench (p. 532; Black gives no day, May 1969): the calendar has no May 1969 Fortas entry. Look: the press of May 1969.
+- Muggeridge on Eisenhower as an indulgent nanny putting America to bed (p. 506, undated): look for the date and place in Muggeridge's writings.

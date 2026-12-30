@@ -14070,33 +14070,42 @@ entries:
     place: newport
     thread: republican-party
     also: [elections-1968-nixon, conservative-movement]
-    c: Newport, R.I. Flown there by private plane, Nixon meets another cast of conservative writers and leaders at the estate of Wiley Buchanan, Eisenhower's chief of protocol; Phil Crane of Illinois flies back with them. Before the fall campaign Nixon has working relations with the organized Right, many of it signalling support for 1968.
-    n: '[[w.buchanan-greatest-comeback]], 42–43. Names: Nixon, Buchanan, Wiley Buchanan, Crane.'
+    c: Newport, R.I. Flown there by private plane, Nixon meets another cast of conservative writers and leaders at the estate of Wiley Buchanan, Eisenhower's chief of protocol; Phil Crane of Illinois flies back with them.
+    n: '[[w.buchanan-greatest-comeback]], 42–43. The summing up of the two meetings is Buchanan''s, in the gloss. Names: Nixon, Buchanan, Wiley Buchanan, Crane.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "Before Nixon set off on the campaign of 1966, we had working relations with the entire organizational leadership of the Right. And many had signaled their support for ''68." ([[w.buchanan-greatest-comeback]], 42–43).'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:buchanan-wiley-t-jr, name:crane-philip-m, a:place:newport, a:place:illinois]
   - id: cal.1966-09.press-and-broadcasting
     when: Sept.
     date: 1966-09
     thread: press
     also: [conservative-movement, elections-1968-nixon]
+    follows:
+      - cal.1966-09.republican-party-2
     c: 'Evans and Novak on Huston''s part and the Newport gathering: the key figure Nixon''s new "research assistant," Buchanan, unknown in national politics, a thorough-going conservative close to Young Americans for Freedom; the Shoreham meeting a blunder, giving "the Republican left bountiful ammunition to use in painting Nixon as the Goldwater candidate in 1968."'
-    n: '[[w.buchanan-greatest-comeback]], 43–44. Names: Evans, Novak, Huston, Buchanan, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 43–44. The order: after [[cal.1966-09.republican-party-2]], the column mentions the Newport gathering ([[w.buchanan-greatest-comeback]], 43). Names: Evans, Novak, Huston, Buchanan, Nixon.'
     tags: [name:evans-rowland-jr, name:novak-robert-d, name:huston-tom-charles, name:buchanan-patrick-j, name:nixon-richard-m]
   - id: cal.1966-09.press-and-broadcasting-2
     when: Sept.
     date: 1966-09
     thread: press
     also: [republican-party]
+    follows:
+      - cal.1966-09.press-and-broadcasting
     c: Buchanan's long letter to the *Washington Post*, listing Nixon's meetings in Washington over the two days he met the conservatives; the *Post* prints it in full.
-    n: '[[w.buchanan-greatest-comeback]], 44. Names: Buchanan, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 44. The order: after [[cal.1966-09.press-and-broadcasting]], "That column elicited a long letter" ([[w.buchanan-greatest-comeback]], 44). Names: Buchanan, Nixon.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-place, a:place:washington]
   - id: cal.1966-09.elections-1966-2
-    when: Sept.
+    when: Sept., before the 21st
     date: 1966-09
+    at: before 1966-09-21
     place: fairbanks
     thread: elections-1966
     also: [conservative-movement, elections-1968-nixon]
     c: Fairbanks. Nixon, speaking for the State ticket under Hickel, refuses at a press conference to endorse McKinley, the Senate nominee and a Bircher, and leaves his name out of his speech; McKinley walks out as Nixon sits down. The *Washington Post* heads it "Nixon Rebuff to Bircher Jolts Alaskan Alliance."
-    n: '[[w.buchanan-greatest-comeback]], 58. Names: Nixon, Hickel, McKinley.'
+    n: '[[w.buchanan-greatest-comeback]], 58. Nixon''s "first trip out in September" (Buchanan, 58); Witcover''s tour through Alaska runs before September 21 ([[cal.1966-09.elections-1966-5]]). Names: Nixon, Hickel, McKinley.'
     tags: [name:nixon-richard-m, name:hickel-walter-j, name:lee-mckinley, a:place:fairbanks]
   - id: cal.1966-09.elections-1968-nixon
     when: Sept.
@@ -14112,9 +14121,15 @@ entries:
     date: 1966-09
     thread: elections-1966
     also: [elections-1968-nixon]
-    c: 'On the road in September, Nixon leaves Buchanan in New York to do the political advance, calling each district''s candidate and manager for what to stress and avoid, local news and feuds, the price of milk and bread as inflation becomes an issue, a college''s nickname; three or four districts a day. At the end of the first week Woods calls him out to write speech inserts; he flies to Milwaukee and hands the advance to Sears, who phones him what goes on in each district, conflicts, rumors and scandals. The traveling staff is small: Davies, Woods, at times McWhorter, and Hillings.'
-    n: '[[w.buchanan-greatest-comeback]], 58–60. Made public: 2014 ([[w.buchanan-greatest-comeback]], 58–60). Names: Nixon, Buchanan, Woods, Sears, Davies, McWhorter, Hillings.'
+    c: On the road in September, Nixon leaves Buchanan in New York to do the political advance, calling each district's candidate and manager for what to stress and avoid, local news and feuds, the price of milk and bread as inflation becomes an issue, a college's nickname; three or four districts a day.{1}
+    n: '[[w.buchanan-greatest-comeback]], 58–60; [[w.buchanan-greatest-comeback]], 59. Made public: 2014 ([[w.buchanan-greatest-comeback]], 58–60). Names: Nixon, Buchanan, Woods, Sears, Davies, McWhorter, Hillings.'
+    src:
+      c: a2d5ef2d
+      rows:
+        - 'w.buchanan-greatest-comeback 58–60: 1'
+        - 'w.buchanan-greatest-comeback 59: ?'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary, name:sears-john-p, name:john-davies, name:hillings-patrick-j, ok:fields-place, name:charlie-mcwhorter, a:place:new-york-city, a:place:milwaukee]
+    aliases: [cal.1960.elections-1960-6]
   - id: cal.1966-09.elections-1966-4
     when: Sept., after the 28th
     date: 1966-09
@@ -14581,3 +14596,33 @@ entries:
     c: The Congolese government formally charges Tshombe, in exile in Madrid, with high treason for endangering the Congo's security.
     n: '[FRUS 1964–68, XXIII, doc. 491](https://history.state.gov/historicaldocuments/frus1964-68v23/d491) (n.2). Names: Tshombe.'
     tags: [name:tshombe-moise, ok:fields-place, a:place:madrid, a:polity:zr]
+  - id: cal.1966.elections-1968-nixon-11
+    when: Sept. or after
+    date: 1966-09
+    at: after 1966-09-01
+    thread: elections-1968-nixon
+    c: Nixon asks Sears to call Bliss; Sears talks to "Ray" as to a boy taking a burger order. Reminded by Buchanan that this is the Republican National Committee's chairman, Sears answers that Bliss had been an insurance salesman.
+    n: '[[w.buchanan-greatest-comeback]], 59. Made public: 2014 ([[w.buchanan-greatest-comeback]], 59). Names: Nixon, Sears, Bliss, Buchanan.'
+    tags: [name:nixon-richard-m, name:sears-john-p, name:bliss-ray-c, name:buchanan-patrick-j]
+  - id: cal.1966.elections-1960
+    when: Sept., by the 9th
+    date: 1966-09
+    at: before 1966-09-09
+    thread: elections-1960
+    also: [press]
+    c: Eisenhower, in an interview with Tobin of the *Saturday Review*, confirms that Mamie Eisenhower and his physician Snyder had Nixon ask him not to campaign in 1960 for fear of his heart; Ted Lewis of the *Daily News* relates it Sept. 9.
+    n: '[[w.buchanan-greatest-comeback]], 158. Names: Eisenhower, Tobin, Mamie Eisenhower, Lewis, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:richard-tobin, name:mamie-eisenhower, name:ted-lewis, name:nixon-richard-m]
+  - id: cal.1966-09.elections-1966-10
+    when: Sept.
+    date: 1966-09
+    thread: elections-1966
+    also: [elections-1968-nixon]
+    c: 'At the end of the first week Woods calls Buchanan out to write speech inserts; he flies to Milwaukee and hands the advance to Sears, who phones him what goes on in each district, conflicts, rumors and scandals. The traveling staff is small: Davies, Woods, at times McWhorter, and Hillings.{1} Sears, at Nixon, Mudge by 1965, took a Georgetown law degree after Notre Dame, which he finished in 1960 at twenty.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 58–60; [[w.buchanan-greatest-comeback]], 59. Made public: 2014 ([[w.buchanan-greatest-comeback]], 59). See [[cal.1966-09.elections-1966-3]]. Names: Nixon, Buchanan, Woods, Sears, Davies, McWhorter, Hillings.'
+    src:
+      c: 8f1c9b56
+      rows:
+        - 'w.buchanan-greatest-comeback 58–60: 1'
+        - 'w.buchanan-greatest-comeback 59: 2'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary, name:sears-john-p, name:john-davies, name:charlie-mcwhorter, name:hillings-patrick-j, ok:fields-place]

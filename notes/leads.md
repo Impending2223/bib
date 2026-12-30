@@ -7583,6 +7583,7 @@ Each awaits a source that gives its time; the book gives none.
 - XIX, doc. 401 n.2: the doubt State reads into Siddiqui against telegram 296's report that he felt sure of a meeting.
 - XXIV, doc. 5 n.2: Intelligence Note RAF-481 of June 15, 1967, not read.
 - The unread records registered in the run's witnesses file, among them the Geneva, Saigon, Jidda, London, Amman and Seoul telegrams cited and the Ginsburgh and Goodpaster memoranda.
+
 ## AAPD 1962, docs. 326-363 in part (aapd-1962-r32, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r32-sonnet.md)
 
 - cal.1962-10-04.greece: no. 356, n.15, has the Cabinet approving the Greek aid paper on Oct. 4, and a teletype of Nov. 5 says "the day before" (marked "Check").
@@ -7694,3 +7695,18 @@ Open questions:
 - Seaborg, *Journal*, III, 159 (VII 126): not read; Keeny's summary of the 497th NSC meeting, Kennedy Library.
 - Records of Kennedy's talk with Adoula after lunch on Feb. 5 (XX 200, 201): another reading list's.
 - Akalovsky's summary for Moscow (XIV 277 n.3), telegram 1780: not read.
+
+## Black, *Richard M. Nixon*, pp. 489-576 (b18-black-2, merged Dec. 30, 2026)
+
+- cal.1967-10.elections-1968: Elmer Bobst as a long-standing influence on Nixon for opening relations with China (Black, 499 n., undated). Source not reached.
+- Fortas's consulting fees and retirement from the bench, May 1969 (Black, 532; no day): the calendar has no entry. Look: the press of May 1969.
+- Muggeridge on Eisenhower as an indulgent nanny putting America to bed (Black, 506, undated): the date and place in Muggeridge's writings.
+
+## Buchanan, *The Greatest Comeback*, the entries resting on it alone (b18-buchanan, merged Dec. 30, 2026)
+
+- People and offices: cal.1969.civil-rights-the-executive, the month of Farmer's appointment at HEW (the Senate confirmation record).
+- Days: cal.1966.elections-1966-5 to -8, the day of the Fort Smith and Evansville stops and whether they follow the May 6 Jackson dinner (Arkansas and Indiana papers, May 1966 and the fall). cal.1967.war-opposition, the Communist Party convention of 1967 (the press). Dates of the pieces named in the Check sentences (Reston, Alsop, the Firing Line broadcast, Buckley, Rusher, Sperling, Newsweek, O'Neill, Forbes, Kraft, Humphrey's North Dakota text). Hoover's Firing Line archive answered 403 and Wikipedia's search 429; presidency.ucsb.edu's search gave nothing usable for Humphrey. cal.1961.congo-2, the day Moscow named the university.
+- Buchanan's cover memo on the Southern Project Report and Nixon's "I agree. File the report" (pp. 76-77) seem to be nowhere in the calendar.
+- Sept. 9, 1968: Nixon's shift on Israel, in a television show in Chicago, an interview and a speech to B'nai B'rith (341–42). Belongs before `cal.1968-09.elections-1968-nixon-28`.
+- Aug. 31, 1968: Buchanan's second memorandum to Nixon, on the Chicago visit: the demonstrators as a foil, the Silent Majority (328). Belongs after `cal.1968-08.elections-1968-nixon-27`.
+- July 1968: Hunter Thompson in *Pageant* calls Buchanan "a rude sort of geek with a Southern accent" (214).
