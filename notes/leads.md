@@ -7509,3 +7509,10 @@ Each awaits a source that gives its time; the book gives none.
 - XXV, doc. 88: the day of Zhou Enlai's visit to Trombay, which Bhabha places only "some years ago" (Zhou's chronology, the Indian press); the unnamed Indonesian at the Bombay plutonium plant's opening ([[cal.1965-02-22.india-5]]).
 - II, doc. 144: China's ambassador in Paris is given by office only; taken as Huang Zhen ([[cal.1965-02-13.vietnam-diplomacy-2]]).
 - Unprinted records the footnotes cite (witnesses): McNamara to Healey on the F-111 ([[cal.1965-02-11.britain-2]]); the State circulars of Feb. 7, 8 and 11 on Vietnam.
+
+## FRUS reading list 1965-02, part 8 (frus-1965-02-8, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-8-sonnet.md)
+
+- XXVI, doc. 111: Jones's press statement after the Sukarno talk, TOUSI 195, FRUS says not found ([[cal.1965-02-24.indonesia]]).
+- II, doc. 160: no record of the Rowan–Johnson talk of Feb. 19 found beyond the Daily Diary ([[cal.1965-02-19.vietnam-9]]).
+- II, doc. 158: whether a copy of CIA's Feb. 23 memorandum reached the White House before the 5:30 meeting is not determined ([[cal.1965-02-23.vietnam-diplomacy-10]]).
+- The unread telegrams, memoranda and minutes the footnotes cite are under "To check:" on their entries and in the witnesses file.
