@@ -7754,3 +7754,11 @@ Open questions:
 - Unprinted records named by the volumes stand under "To check:" in the entries.
 - cal.1962-02-23.laos-2: the addressee of the unnumbered White House telegram to Vientiane is not named; FRUS 1961-63, XXIV, doc. 304, for its delivery on Mar. 6.
 - cal.1962-02-19.testing-10, cal.1962-02-24.testing-7: the substance of Rusk's talks with Gaitskell (Bergesen's memoranda, Lot 65 D 330).
+
+## *Cankao xiaoxi*, Apr. 3 and 5, 1960 (patch `2026-12-29-ckxx-1960-04-03-sonnet`, merged Dec. 30, 2026; notes/book-checks/cankao-xiaoxi-1960-04-03-sonnet.md)
+
+- cal.1960-03-31.indonesia-6 (Suharto, minister of small industry) and cal.1960-03-31.malaya (Shamsuddin, labor minister): full names; look in the cabinet lists of the day. Shamsuddin is perhaps Bahaman bin Samsudin (recalled, unchecked); no people row until settled.
+- cal.1960-03-30.indonesia-5: the paper called 指南针报 is taken to be Pedoman; check against the Indonesian press of the day.
+- cal.1960-04-05.latin-america-mexico: the date of El Universal's article; look in the World Trade monthly of Mexico, early 1960.
+- cal.1960-04-02.indonesia-2: the AP Baghdad report is printed "8日"; look in the Baghdad press for the days of each act.
+- cal.1960-01-18.latin-america-6: the Harvard Center for International Affairs report to the Senate Foreign Relations Committee on ideology; the committee's print of Jan. 1960.
