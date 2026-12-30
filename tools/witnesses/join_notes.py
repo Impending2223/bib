@@ -28,9 +28,12 @@ STYLE
    four letters or more, each weighed by how rare it is on those pages. It is taken at MIN of the unit's weight or
    more; a quotation of three words or more found in a stretch settles it.
 3. The rows: every letter of the note (n.44a to n.44d) that the registry holds, for the units it carries (`all` where
-   it carries them all). More than MANY of them: those whose date or words touch the line, if any do.
+   it carries them all). More than MANY of them: those whose date or words touch the line, if any do. A row is worked out
+   in the units' letters and written on the numbers of the line's parts, the line cut where the row needs it
+   (letters_to_numbers.with_rows): no word of the line changes, and every source keeps the words it had.
 4. An entry with `via` rows for the card is left alone. An entry with no stored map takes the mechanical map's rows
-   and these; a stored map keeps its rows.
+   and these; a stored map keeps its rows, their numbers renewed where a part is cut in two. An entry whose rows
+   cannot be put on numbers (a stale map; a source that would lose words) is not written, and is listed by --left.
 5. --by-record (no copy): a book whose notes are keyed by page and words, its registry rows "274 n.text". A record of
    the page's notes goes to the parts of a line that share its day and a telling word of its description, or, where it
    has no day, three such words. That leaves most of the book's entries, listed by --left, for a reader.
@@ -44,6 +47,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 from tools.bib import claims, footnotes, store  # noqa: E402
+from tools.witnesses import letters_to_numbers  # noqa: E402
 
 MIN, MANY = 0.45, 5
 STOP = set("""that this with from have been were they their there which would could about after before when what where
@@ -159,6 +163,19 @@ def touch(w, e):
     return len(set(telling(str(w.get("what") or ""))) & set(telling(str(e.get("c"))))) > 1
 
 
+def put(e, new, n, left, pages=""):
+    """The entry with its new rows, on numbers, counted; None, and listed, where they cannot be written (STYLE 4)."""
+    try:
+        done = letters_to_numbers.with_rows(e, new)
+    except (ValueError, KeyError, IndexError) as x:
+        n["not written"] += 1
+        left.append(f"{e['id']}\t{pages}\tnot written: {x}\t{' / '.join(new)}")
+        return None
+    n["joined"] += 1
+    n["rows"] += len(new)
+    return done
+
+
 def by_record(card, series, a):
     """STYLE 5: a book whose notes are keyed by page and words, not numbers."""
     known, at = footnotes._load(series)[0], collections.defaultdict(list)
@@ -181,7 +198,7 @@ def by_record(card, series, a):
                 for w in dict.fromkeys(at.get(p, [])):
                     if any(r.startswith(f"via {w}:") for r in rows + new) or str(w) in str(e.get("n")):
                         continue
-                    k, on = known[w], sorted(ls if spec == "?" else spec)
+                    k, on = known[w], [l for l in ls if spec == "?" or l in (spec or ())]   # no field: "date"
                     day = str(k.get("date") or "")
                     same = len(day) == 10 and day == str(e.get("date"))
                     own = set(telling(re.sub(r"\b(Nixon|Kennedy|Eisenhower|Johnson|papers|President|interview|OH)\b", "",
@@ -194,12 +211,15 @@ def by_record(card, series, a):
             n["none"] += 1
             left.append(f"{e['id']}\t\tno record matched\t{e['c'][:120]}")
             continue
-        n["joined"] += 1
-        n["rows"] += len(new)
+        done = put(e, new, n, left)
+        if not done:
+            continue
+        new = done["src"]["rows"][-len(new):]
         if "--show" in a:
             print(e["id"], "|", e["c"][:260], "|", [(r, known[r.split(":")[0][4:]].get("what", "")[:110]) for r in new], "\n")
         if "--write" in a:
-            e["src"] = dict(src or {"c": claims.chash(e["c"])}, rows=rows + new)
+            e.clear()
+            e.update(done)
             touched[id(sec)] = sec
     for sec in touched.values():
         series.save_section(sec)
@@ -280,20 +300,17 @@ def main():
                 marks = near or marks
             spec = "all" if len(units) == len(us) else ", ".join(units)
             new += [f"via {card} {pre}{p} n.{m}: {spec}" for m in marks]
-        n["joined"] += 1
-        n["rows"] += len(new)
+        done = put(e, new, n, left, ", ".join(map(str, sorted(want))))
+        if not done:
+            continue
+        new = done["src"]["rows"][-len(new):]
         if miss:
             n["part left"] += 1
             left.append(f"{e['id']}\t{', '.join(map(str, sorted(want)))}\tpart\t{' / '.join(us[ls.index(l)][:80] for l in miss)}")
-        if not src or not rows:
-            m = claims.mechanical(e) or {"rows": []}
-            src = {"c": claims.chash(e["c"]), "rows": list(m["rows"])}
-        else:
-            src = dict(src, rows=rows)
-        src["rows"] = src["rows"] + new
         shown.append((e, new, [s for s in ss if s[1:] in got]))
         if "--write" in a:
-            e["src"] = src
+            e.clear()
+            e.update(done)
             touched[id(sec)] = sec
     for sec in touched.values():
         series.save_section(sec)
