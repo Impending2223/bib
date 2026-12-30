@@ -20,6 +20,9 @@ STYLE
  3. The summary: the legislatures each party held, the divided, the parties' two-thirds of both chambers, the
     changes from the session before.
  4. The table: by State, each chamber's Democrats, Republicans and others; control; the override proportion; a note.
+ 5. A printed list (elections/legislatures-printed.yaml, by hand): where an entry gives a source's own figures for a
+    day, tag legislatures:<key>, the map and the table are drawn from those figures, open and by State's name, the
+    source's page beneath (the owner, Dec. 29, 2026); the override proportion alone is Klarner's.
 """
 import json
 import math
@@ -29,6 +32,7 @@ import re
 from . import contents, store
 
 PATH = os.path.join(store.ROOT, "elections", "legislatures.yaml")
+PRINTED = os.path.join(store.ROOT, "elections", "legislatures-printed.yaml")
 PARTY = {"D": "Democratic", "R": "Republican"}
 _C = {}
 
@@ -45,6 +49,23 @@ def load():
 
 def sessions():
     return {int(k): v for k, v in (load().get("sessions") or {}).items()}
+
+
+def printed():
+    """STYLE 5: {key: (its row of the file, {State: a record as a session's})}."""
+    if "p" not in _C:
+        d = (store.load_yaml(PRINTED) if os.path.exists(PRINTED) else None) or {}
+        _C["p"] = {str(k): (v, _records(v)) for k, v in d.items()}
+    return _C["p"]
+
+
+def _records(v):
+    k, out = sessions().get(v.get("session")) or {}, {}
+    ch = lambda x: {"R": x[0], "D": x[1], "O": x[2], "V": 0, "T": sum(x)}
+    for st, r in v["states"].items():
+        out[st] = {"sen": ch(r["senate"]) if "senate" in r else {"T": r["members"]}, "hs": ch(r["house"]) if "house" in r else None,
+                   "governor": r["governor"], "note": r.get("note"), **{f: (k.get(st) or {}).get(f) for f in ("override", "of")}}
+    return out
 
 
 def need(prop, tot):
@@ -148,7 +169,12 @@ def record(st, rec, y):
     from .smart import smarten
     from .congress import STATE
     p, lv = level(rec)
-    t = f'{STATE.get(st, st)}, {y}: Senate {chamber(rec.get("sen"))}; House {chamber(rec.get("hs"))}; {control_text(rec)}'
+    if isinstance(y, str):
+        from .boxscores import fmt_date
+        day = fmt_date(y)
+    else:
+        day = y
+    t = f'{STATE.get(st, st)}, {day}: Senate {chamber(rec.get("sen"))}; House {chamber(rec.get("hs"))}; {control_text(rec)}'
     return {"id": f"lg{y}-{st}", "f": fill(p, lv), "mg": 0, "t": smarten(t)}
 
 
@@ -168,7 +194,7 @@ def row(st, rec, y):
 
 def block(y, head=None):
     """The session's block; head, the heading in its place inside another block (congress.election_day)."""
-    cur = sessions().get(y)
+    given, cur = printed().get(y) or (None, sessions().get(y))
     if not cur:
         return ""
     q = {st: record(st, r, y) for st, r in cur.items()}
@@ -184,17 +210,24 @@ def block(y, head=None):
                'State Governments\' <i>Book of the States</i> and the States\' manuals; the override proportions, the '
                'States\' constitutions as of 1956. Two-thirds of both chambers is the federal proportion for proposing an '
                'amendment (Art. V); the States\' own rules for proposing amendments are not yet in the data.')
-    return (f'<div class="cg el pq lg" data-cg="lg{y}" id="lg{y}">{_head(head, f"The State legislatures in session, {y}")}'
-            + "".join(f'<p class="elsum">{esc(s)}</p>' for s in summary(y))
+    from .congress import STATE
+    title, order = f"The State legislatures in session, {y}", sorted(cur)
+    if given:                                   # STYLE 5
+        from .boxscores import fmt_date
+        title, order = given["title"], sorted(cur, key=lambda st: STATE.get(st, st))
+        srcline = (f'<i>CQ Weekly Report</i>, {fmt_date(str(given["issue"]))}, {given["page"]}, compiled by {esc(given["by"])}. '
+                   f'The override proportions: <a href="{esc(src.get("url", ""))}">{esc(src.get("title", ""))}</a>.')
+    return (f'<div class="cg el pq lg" data-cg="lg{y}" id="lg{y}">{_head(head, title)}'
+            + "".join(f'<p class="elsum">{esc(s)}</p>' for s in ([] if given else summary(y)))
             + f'<script type="application/json" class="cgseats">{seats}</script>'
             f'<div class="cgmaps"><figure class="cgmap" data-chamber="q" data-none="no data" '
             f'data-info="Click a State for its seats." data-rows="Seats \u2193">'
-            f'<figcaption>Control of the legislatures {y}</figcaption>'
+            f'<figcaption>Control of the legislatures {fmt_date(y) if given else y}</figcaption>'
             f'<div class="cgv" style="aspect-ratio:960/660"></div></figure></div><span data-views="r"></span>{key}'
-            f'<details class="cgr er esp"><summary>Legislatures, {len(cur)}, by State</summary>'
+            f'<details class="cgr er esp"{" open" if given else ""}><summary>Legislatures, {len(cur)}, by State</summary>'
             '<table><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>'
             '<thead><tr><th>State</th><th>Senate</th><th>House</th><th>Control</th></tr></thead>'
-            + "".join(row(st, r, y) for st, r in sorted(cur.items()))
+            + "".join(row(st, cur[st], y) for st in order)
             + f'</table></details><p class="elsrc">{srcline}</p></div>')
 
 
@@ -210,9 +243,9 @@ def tagged(series):
             continue
         for sec, e in lst.entries():
             for t in e.get("tags", []):
-                m = re.match(r"^legislatures:(\d{4})$", t)
+                m = re.match(r"^legislatures:(\d{4})(-\d\d-\d\d)?$", t)
                 if m:
-                    out[int(m.group(1))] = e["id"]
+                    out[m.group(1) + m.group(2) if m.group(2) else int(m.group(1))] = e["id"]
     return out
 
 
@@ -252,6 +285,6 @@ def problems(series=None):
                     out.append(("elections/legislatures.yaml", f"{y} {st} {ch}: the seats do not add to {c['T']}"))
     if series is not None:
         for y, eid in tagged(series).items():
-            if y not in sessions():
+            if y not in sessions() and y not in printed():
                 out.append((eid, f"legislatures:{y}: no such session"))
     return out

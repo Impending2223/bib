@@ -103,6 +103,11 @@ def title_case_left(d, path=""):
     return out
 
 
+# "The risks are told apart.": words on where our own entries tell a thing (the owner, Dec. 29, 2026; told_apart.py)
+POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )?parts?)\b|"
+                     r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])")
+
+
 def entry_problems(series, lst, sec, e, idx=None, threads=None):
     """(level, message, rule) for one entry, as `run` holds every entry; tools/bib/patchcheck.py holds the entries a
     patch adds or edits to the same rules, by this function. The order of a section's dates is `run`'s alone."""
@@ -151,6 +156,9 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f, _ in citeform.problems(e))
                           + " not in the stored forms (page ranges, day spans, bill numbers): "
                           "python3 -I tools/calforms.py", "cite-form"))
+    if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
+        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
+                          "(python3 -I tools/told_apart.py --write)", "told-apart"))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))

@@ -6,7 +6,7 @@ is a reading job and is not done here.
     python3 -I tools/times/from_lines.py              dry run: the counts, a sample, the rows left (nothing written)
     python3 -I tools/times/from_lines.py --list       every row, set or left, tab-separated
     python3 -I tools/times/from_lines.py --write      the patch written (inbox/2026-12-08-times-from-lines.yaml),
-                                                      and the rows left (notes/times/from-lines-left-2026-12-08.tsv)
+                                                      and the rows left (notes/times/from-lines-left-2026-12-30.tsv)
 
 The entries: dated to a day, with no `time`, and with no `time_range` unless that range was placed by the event's kind
 (`range_basis: kind`, which "gives way to any record found later": dayorder STYLE 5). Not the entries the clock-time
@@ -58,8 +58,8 @@ sys.path.insert(0, ROOT)
 from tools.bib import dayorder, places, store  # noqa: E402
 from tools.times import propose, propose_ranges as pr  # noqa: E402
 
-PATCH = "inbox/2026-12-08-times-from-lines.yaml"
-LEFT = "notes/times/from-lines-left-2026-12-08.tsv"           # the rows with a cue the script left
+PATCH = "inbox/2026-12-30-times-from-lines.yaml"
+LEFT = "notes/times/from-lines-left-2026-12-30.tsv"           # the rows with a cue the script left
 READ = ["notes/times/clock-pass-2026-11-25.tsv", "notes/times/audit-clock-pass-a.md",
         "notes/times/audit-clock-pass-b.md", "notes/times/audit-clock-pass-c.md", "notes/times/clock-pass-a.md",
         "notes/times/clock-pass-b.md", "notes/times/clock-pass-c.md"]

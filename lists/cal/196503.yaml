@@ -2921,7 +2921,7 @@ entries:
       title: Commentary
       text:
         - 'HSCA (1979): violence against demonstrators at Selma, with harassment by state and local authorities, aroused sentiment for voting-rights legislation ([[w.hsca-final-report]], 273).'
-        - 'Wallace to John Lewis, at a meeting Lewis dates to 1979: "John, if I hadn''t ordered the troopers to stop you, there were people waiting on the other side of the bridge to kill you" ([[w.carter-politics-of-rage-1995]], 461-462).'
+        - 'Wallace to John Lewis, at a meeting Lewis dates to 1979: "John, if I hadn''t ordered the troopers to stop you, there were people waiting on the other side of the bridge to kill you" ([[w.carter-politics-of-rage-1995]], 461–462).'
     tags: [name:williams-hosea, name:lewis-john, name:lingo-albert-j, name:wallace-george-c, name:clark-james-g-jr, a:place:selma, a:place:montgomery]
     short: Bloody Sunday
   - id: cal.1965-03-07.opinion
@@ -5393,7 +5393,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Mar. 11, 1965: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1850: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 405: 1, 2'
-    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:peng-zhen, ok:note-substance, a:place:fujian, a:place:moscow]
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:peng-zhen, ok:note-substance, a:place:moscow, a:place:fujian]
     variants:
       - unit: '1'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -11790,6 +11790,10 @@ entries:
     c: Montgomery. Early in the afternoon, near the American service station two blocks from the capitol, four or five Negro men and four or five rough-looking white men trade insults and are about to fight; a city officer and a uniformed policeman order them off, and they walk away.
     n: '[[w.fbi-liuzzo-file]], part 12, PDF p. 68 (Mobile FD-302, Nov. 23, dictated Nov. 24, of the officer, name struck); p. 64 (Mobile report, Nov. 24, synopsis). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d.'
     tags: [ok:fields-time, ok:fields-place, a:place:montgomery]
+    time_range:
+      - 1965-03-25T18:00Z
+      - 1965-03-25T21:00Z
+    time_zone: America/Chicago
   - id: cal.1965-03-25.transition-and-staff
     when: Mar. 25
     date: '1965-03-25'
@@ -12540,8 +12544,8 @@ entries:
     follows:
       - cal.1965-03-26.civil-rights-the-executive-10
     c: 'Belmont reports a night''s work to find the killers from the informant''s account, meaning to arrest that day. Hoover writes on the memorandum that nothing is to come out from Alabama: the Attorney General and he will see the President, who will announce it.'
-    n: '[[w.fbi-liuzzo-file]], part 2, PDF p. 10 (Belmont to Tolson, memorandum, Mar. 26, 1965, Hoover''s handwritten note: "No information is to come out from Alabama. The A.G. & I will see the President & when something can be said & President will announce it. Put all speed possible on this."; agents told to "keep their mouths shut"). Made public: Check. See [[cal.1965-03-25.alabama]]. Names: Belmont, Hoover.'
-    tags: [name:belmont-alan-h, name:hoover-j-edgar, a:place:alabama]
+    n: '[[w.fbi-liuzzo-file]], part 2, PDF p. 10 (Belmont to Tolson, memorandum, Mar. 26, 1965, Hoover''s handwritten note: "No information is to come out from Alabama. The A.G. & I will see the President & when something can be said & President will announce it. Put all speed possible on this."; agents told to "keep their mouths shut"). Made public: Check. See [[cal.1965-03-25.alabama]]. Names: Belmont, Hoover, Katzenbach.'
+    tags: [name:belmont-alan-h, name:hoover-j-edgar, a:place:alabama, name:katzenbach-nicholas]
   - id: cal.1965-03-26.alabama-17
     when: Mar. 26
     date: '1965-03-26'
@@ -12733,8 +12737,8 @@ entries:
     follows:
       - cal.1965-03-26.civil-rights-the-executive-5
     c: The FBI sends the White House and the Attorney General a memorandum giving only the shooting and the autopsy. Headquarters tells its inspector at Selma to open an all-out investigation, which gets top priority. Over Mar. 26–27 a laboratory examiner searches Liuzzo's Oldsmobile at the Alabama Highway Patrol's radio shop in Montgomery and takes specimens.
-    n: '[[w.fbi-liuzzo-file]], part 5a, PDF p. 16 (Rosen to Belmont, memorandum, Mar. 26, 1965); [[w.fbi-liuzzo-file]], part 5a, PDF p. 68 (FBI Laboratory report, Mar. 29, 1965); [[w.fbi-liuzzo-file]], part 5a, PDF p. 17 (Rosen to Belmont, memorandum, Mar. 26, 1965). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. See [[cal.1965-03-25.alabama]]. Names: Liuzzo.'
-    tags: [name:liuzzo-viola, a:place:selma, a:place:alabama, a:place:montgomery]
+    n: '[[w.fbi-liuzzo-file]], part 5a, PDF p. 16 (Rosen to Belmont, memorandum, Mar. 26, 1965); [[w.fbi-liuzzo-file]], part 5a, PDF p. 68 (FBI Laboratory report, Mar. 29, 1965); [[w.fbi-liuzzo-file]], part 5a, PDF p. 17 (Rosen to Belmont, memorandum, Mar. 26, 1965). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. See [[cal.1965-03-25.alabama]]. Names: Liuzzo, Katzenbach.'
+    tags: [name:liuzzo-viola, a:place:selma, a:place:alabama, a:place:montgomery, name:katzenbach-nicholas]
   - id: cal.1965-03-26.civil-rights-the-executive-7
     when: Mar. 26
     date: '1965-03-26'
@@ -12854,11 +12858,14 @@ entries:
   - id: cal.1965-03-26.alabama-24
     when: Mar. 26
     date: '1965-03-26'
+    time: 1965-03-26T22:30Z
+    time_approx: true
     place: birmingham
     thread: alabama
     c: 'Eugene Thomas, to FBI agent Lawrence Gettings after his arrest at Lorene''s Cafe, affirms his activities but denies knowing of the slaying: he had only watched people and speeches in Montgomery, left about 4:30 p.m. for Selma, went straight back to Birmingham, reaching Lorene''s about 9:30, did not murder her, and had a permit for his .38.'
     n: '[[w.fbi-liuzzo-file]], part 13, PDF p. 86 (Brief for Appellants, Wilkins v. United States, 5th Cir. No. 23289, filed June 20, 1966, statement of the case, pp. 36–37: Gettings). Check: the place of the statement, not given; Birmingham, where Gettings is stationed. Names: Gettings, Thomas.'
     tags: [name:eugene-thomas, name:lawrence-gettings, state:al, ok:fields-time, ok:name-untagged, a:place:montgomery, a:place:selma, a:place:birmingham]
+    time_zone: America/Chicago
   - id: cal.1965-03-26.alabama-4
     when: Mar. 26
     date: '1965-03-26'
@@ -12915,11 +12922,14 @@ entries:
   - id: cal.1965-03-26.alabama-23
     when: Mar. 26
     date: '1965-03-26'
+    time: 1965-03-26T12:00Z
+    time_approx: true
     place: birmingham
     thread: alabama
     c: Birmingham. By Rowe's testimony, Shanahan meets Rowe about 6 a.m., drives to the FBI office and about 9 or 9:30 takes Rowe to Selma with agents Downey and Alexander. Rowe points out not the gas stop but, returning, St. Francis Motel; they glance at the Silver Moon about 11 a.m., look at the church and slow at the scene, both ways, without stopping. By Shanahan's, they retrace the route with agent Riley, Rowe pointing to about where the casings were thrown out. Back about 3 or 4 p.m., Rowe is jailed, and bonded out that night.
     n: '[[w.fbi-liuzzo-file]], part 13, PDF p. 82 (Brief for Appellants, Wilkins v. United States, 5th Cir. No. 23289, filed June 20, 1966, statement of the case, p. 29: Rowe, cross); [[w.fbi-liuzzo-file]], part 13, PDF p. 74 (the same brief, pp. 12–13: Shanahan). See [[cal.1965-03-26.alabama-10]]. Names: Alexander, Downey, Riley, Rowe, Shanahan.'
     tags: [name:gary-thomas-rowe-jr, name:neil-shanahan, state:al, ok:fields-time, ok:fields-place, name:archibald-riley, name:agent-alexander, name:agent-downey, a:place:birmingham, a:place:selma]
+    time_zone: America/Chicago
   - id: cal.1965-03-27.vietnam-operations
     when: Mar. 27
     date: '1965-03-27'
@@ -13207,8 +13217,8 @@ entries:
     thread: civil-rights-the-executive
     also: [alabama]
     c: The Bureau sends Marvin Watson at the White House, and the Attorney General, a memorandum of Wallace's call about the killing.
-    n: '[[w.fbi-liuzzo-file]], part 3, PDF p. 28 (abstract of the outgoing letter to Watson, Special Assistant to the President, Mar. 27, 1965). Made public: Check. See [[cal.1965-03-25.alabama]]. Names: Wallace, Watson.'
-    tags: [name:watson-w-marvin, name:wallace-george-c]
+    n: '[[w.fbi-liuzzo-file]], part 3, PDF p. 28 (abstract of the outgoing letter to Watson, Special Assistant to the President, Mar. 27, 1965). Made public: Check. See [[cal.1965-03-25.alabama]]. Names: Wallace, Watson, Katzenbach.'
+    tags: [name:watson-w-marvin, name:wallace-george-c, name:katzenbach-nicholas]
   - id: cal.1965-03-27.alabama-6
     when: Mar. 27
     date: '1965-03-27'
@@ -13226,7 +13236,7 @@ entries:
     n: '[[w.fbi-liuzzo-file]], part 5a, PDF pp. 10–13 (Mobile to headquarters, teletype, Mar. 27, 1965). [[w.fbi-liuzzo-file]], part 7b, PDF p. 89 (a State investigator, Mar. 26: Moton held in the Dallas County jail as a material witness). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. See [[cal.1965-03-25.alabama]]. Names: Moton, Gamble, Wilson Baker.'
     tags: [name:leroy-jerome-moton, name:arthur-e-gamble-jr, name:baker-wilson, ok:fields-time, a:place:selma, a:place:canton-ms]
   - id: cal.1965-03-27.alabama-5
-    when: Mar. 27-28
+    when: Mar. 27–28
     date: '1965-03-27'
     place: birmingham
     thread: alabama
@@ -13967,7 +13977,7 @@ entries:
     n: '[[w.fbi-liuzzo-file]], part 5b, PDF p. 15 (Birmingham airtel, Mar. 29, 1965). Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. See [[cal.1965-03-25.alabama]]. Names: Shelton, Murphy.'
     tags: [name:shelton-robert-m, name:matt-h-murphy-jr, a:place:birmingham]
   - id: cal.1965-03-29.civil-rights-the-executive-3
-    when: Mar. 29-30
+    when: Mar. 29–30
     date: '1965-03-29'
     place: cleveland
     thread: civil-rights-the-executive
@@ -13998,8 +14008,8 @@ entries:
     place: washington
     thread: congress
     c: Representative Cleveland protests concrete in place of stone on four new federal buildings in Washington, the FBI's among them, at $120 million. The House receives the Attorney General's draft bill to amend 18 U.S.C. § 4082 for the rehabilitation of prisoners and refers it to Judiciary.
-    n: '[[w.fbi-liuzzo-file]], part 5a, PDF p. 54 (Callahan to Hoover, memorandum on the Congressional Record of Mar. 29). To check: the Congressional Record, Mar. 29, 1965. Names: Cleveland. Check: the pages as printed.'
-    tags: [name:cleveland-james-c, a:place:washington]
+    n: '[[w.fbi-liuzzo-file]], part 5a, PDF p. 54 (Callahan to Hoover, memorandum on the Congressional Record of Mar. 29). To check: the Congressional Record, Mar. 29, 1965. Names: Cleveland, Katzenbach. Check: the pages as printed.'
+    tags: [name:cleveland-james-c, a:place:washington, name:katzenbach-nicholas]
   - id: cal.1965-03-29.civil-rights-the-executive-9
     when: Mar. 29
     date: '1965-03-29'
