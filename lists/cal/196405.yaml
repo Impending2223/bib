@@ -354,15 +354,15 @@ entries:
     thread: balance-of-payments
     follows:
       - cal.1964-04-28.economy
-    c: The Cabinet Committee's balance of payments report goes to the President. Dillon sends members copies, a Secret sentence in the summary cut from all but the President's and members', and a separate memorandum with the less sensitive version.{1} Dillon also sends a memorandum on the May 4 meeting.{2}
-    n: '[FRUS 1964–68, VIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v08/d5) (the report); [FRUS 1964–68, VIII, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v08/d4) (the memorandum). [FRUS 1964–68, VIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v08/d2). Made public: FRUS 1964–68, VIII (1998). Names: Dillon.'
+    c: The Cabinet Committee's balance of payments report goes to the President. Dillon sends members copies, a Secret sentence in the summary cut from all but the President's and members', and a separate memorandum with the less sensitive version.{1} The report gives the 1963 deficit, $3.3 billion on regular transactions, Kennedy's targets, its recommendations and further military savings. Dillon also sends a memorandum on the May 4 meeting.{2}
+    n: '[FRUS 1964–68, VIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v08/d5) (the report); [FRUS 1964–68, VIII, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v08/d4) (the memorandum). [FRUS 1964–68, VIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v08/d2). Made public: FRUS 1964–68, VIII (1998). Names: Dillon, Kennedy.'
     src:
-      c: 9b52f675
+      c: b03627dc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d2: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d5: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d4: 2'
-    tags: [name:dillon-c-douglas]
+    tags: [name:dillon-c-douglas, name:kennedy-john-f]
   - id: cal.1964-05-01.civil-rights-bill-5
     when: May 1
     date: '1964-05-01'
@@ -1045,7 +1045,7 @@ entries:
     thread: china-army
     also: [defense]
     c: Off Wenling 温岭 County, Zhejiang 浙江, morning. Fishermen and militia of the Gaoyan brigade 高岩大队, Goupeng 钩硼 commune, in four motor sailing boats, Nos. 501 to 504, come on a small boat of three men dressed as fishermen about three nautical miles off. They close on it twice and hook it, hold it, and call for help; fishing boats Nos. 2 and 103 and a pair from the commune's Gehai brigade come up, and the militia fire on it. They take four agents of the Chiang Kai-shek regime's "Ministry of Defense special military intelligence office" prisoner, kill one, and capture the boat, which was carrying armed agents to raid and sabotage. The action takes two or three hours. The paper says the same fishermen and militia destroyed an armed American-Chiang agent group on Sansuan Island 三蒜岛 in August 1963.
-    n: '[[w.renmin-ribao]], [July 4, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/04/2/). The words: 五月二日早晨 (July 4, 1964, 2). Guo Shiqi 郭世启, "Yumin haishang jiandi ji" 渔民海上歼敌记 ("Fishermen destroy the enemy at sea"), Xinhua, Hangzhou, the 3rd. Check: the hour; the Taiwan side''s record; the day of the August 1963 action.'
+    n: 'Guo Shiqi 郭世启, "Yumin haishang jiandi ji" 渔民海上歼敌记 ("Fishermen destroy the enemy at sea"), [[w.renmin-ribao]], [July 4, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/04/2/). The words: 五月二日早晨 (July 4, 1964, 2). Check: the hour; the Taiwan side''s record; the day of the August 1963 action.'
     tags: [polity:prc, polity:roc, a:place:zhejiang]
     time_range:
       - 1964-05-01T22:00Z
@@ -3343,7 +3343,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the foreign guests come for May Day, the Burmese May Day delegation led by "Bo Mu Bo Kun" 波木波昆 of the Burma Railways among them, Indonesian trade unionists, the general secretary of the Congo (Brazzaville) state employees' union and the Zanzibar Revolutionary Trade Union Federation's delegation led by *Luoyimei'er Sale* 罗伊梅尔·萨勒.
     n: '[[w.chen-yi-nianpu]], 1026. The words: 下午 (1026). Made public: [[w.chen-yi-nianpu]], 1026 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:bu, polity:id, polity:cg, polity:tz, name:chen-yi, ok:fields-place, a:polity:bu, a:place:brazzaville, a:place:zanzibar]
+    tags: [polity:prc, polity:bu, polity:id, polity:cg, polity:tz, name:chen-yi, ok:fields-place, a:polity:bu, a:polity:cg, a:place:brazzaville, a:place:zanzibar]
     time_range:
       - 1964-05-06T04:00Z
       - 1964-05-06T10:00Z
@@ -6326,7 +6326,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 122: all'
         - 'via x.1964-05-11.prc-embassy-congo-brazzaville-mfa-may-11: ?'
-    tags: [polity:prc, vis:only:prc, polity:cg, a:place:brazzaville]
+    tags: [polity:prc, vis:only:prc, polity:cg, a:polity:cg, a:place:brazzaville]
   - id: cal.1964-05-11.china-leadership-5
     when: May 11
     date: '1964-05-11'
@@ -6954,6 +6954,15 @@ entries:
     c: As Wallace's support nears 40 percent Bill Jones urges the Cambridge invitation; Wallace puts off deciding until the afternoon, then goes so as not to seem afraid.
     n: '[[w.carter-politics-of-rage-1995]], 213–14. To check: [[w.jones-wallace-story]], 279–81 (cited by [[w.carter-politics-of-rage-1995]], 214 n.76). Made public: Carter, *The Politics of Rage* (1995). Names: Wallace, Jones.'
     tags: [name:wallace-george-c, name:bill-jones, ok:fields-time]
+  - id: cal.1964-05-11.romania
+    when: May 11
+    date: '1964-05-11'
+    place: bucharest
+    thread: romania
+    also: [france]
+    c: Bouffanais reports at the end of the mission on Romania and Franco-Romanian relations, 1960–64.
+    n: '[[w.ddf-1962]], II, no. 26, 92 n.3. To check: report no. 334/E.U., May 11, 1964 (cited by [[w.ddf-1962]], II, 92 n.3). Names: Bouffanais. Check: the place.'
+    tags: [name:pierre-bouffanais, a:polity:ro]
   - id: cal.1964-05-12.elections-1964
     when: May 12
     date: '1964-05-12'

@@ -18,7 +18,7 @@ STYLE
  3. Exempt names, which may name no place here (the reason for each): placepages.NAMED_PEOPLE; a name of fewer
     than four letters (but SHORT_SAFE: "DMZ", "Huế"); a name that is the surname of a person the calendar tags (the first word of a `name:` tag's
     key: "Jackson", a gazetteer place's only); a nation's name that names two nations or a man (AMBIGUOUS); "Congo"
-    where the line names Brazzaville (EXEMPT_IF_LINE); a place's one word that the calendar writes in lower case three
+    where the line names Brazzaville and nothing settles which (STYLE 10); a place's one word that the calendar writes in lower case three
     times or more ("Split", "Mobile"), at a sentence's head or inside a quotation ("Negro Leaders Split."). "Guinea"
     after "New" is no name (NOT_AFTER). A place's name inside the name of another thing (PART_OF: "District of
     Columbia", "Independence Day", "Madison Square Garden", "Riverside Church", "Mobile Riverine Force"; and any name
@@ -47,6 +47,16 @@ STYLE
     "Soviet missiles"; NATION_OF), but where the word is part of another thing's name or says a language or a descent
     (NOT_NATION_AFTER, NOT_NATION_BEFORE). An adjective two nations share ("German", "Korean", "Indian", "Dominican",
     "Guinean") implies none. They are `a:polity:` tags like the rest, and an `x:` tag takes one off.
+    Three groups take no nation from their thread (the owner, Dec. 29, 2026: "Keep them, but take off those three
+    groups"; thread_lends): the threads "Hong Kong" (it lent the People's Republic) and "West New Guinea" (it lent
+    Indonesia), and an entry of the general thread "China" whose line concerns Taiwan, the offshore islands or Hong Kong
+    (NOT_OF_CHINA, settled on the 186 such entries of that day). A reader tags those by hand, `i:polity:` (the list:
+    notes/places/thread-nations-off-2026-12-30.tsv).
+10. The two Congos (congo): "Congo" and "Congolese" are Congo (Brazzaville) where the word is so marked ("Congo
+    (Brazzaville)", "Congo-Brazzaville", "Youlou's Congo", "Youlou of the Congo"); and, unmarked, where the entry's
+    thread is congo-brazzaville, or the line marks the one Congo and not the other, or names Youlou, or the entry's own
+    tags hold that Congo alone, but never in a thread of the other Congo. Else they are the register's Congo
+    (Léopoldville); outside its threads, where the line names Brazzaville with none of these, "Congo" is exempt.
 """
 import re
 
@@ -75,9 +85,20 @@ NATION_NAMES = {
 # Names that name two nations, or a man as often as a nation (STYLE 3): exempt, to the list.
 AMBIGUOUS = {"Korea", "Vietnam", "Viet Nam", "Germany", "Jordan", "Chad", "Holland", "Punjab",
              "Brandenburg"}                          # the Gate
-# Names the line's own words settle (STYLE 3): "Congo" is the register's Congo (Leopoldville) but where the line names
-# Brazzaville, then exempt; "Guinea" after one of these words is another place, and no name at all.
-EXEMPT_IF_LINE = {"Congo": ("Brazzaville",)}
+# The two Congos (STYLE 10): the words that mark the one, and the other, after "Congo" or "Congolese" or before it.
+CONGO_CG = re.compile(r"\s?[(–-]\s?(?:the )?Brazzaville")
+CONGO_ZR = re.compile(r"\s?[(–-]\s?(?:the )?(?:L[ée]opoldville|Kinshasa)")
+CONGO_CG_BEFORE = re.compile(r"Youlou(?:['’]s|,?(?: [\w-]+){0,3} of the(?: Republic of(?: the)?)?)\s$")
+CONGO_WORD = re.compile(r"\bCongo(?:lese)?\b")
+# The threads that lend no nation, and the words by which an entry of the general China thread is not the People's
+# Republic's (STYLE 9): Taiwan, its government and men, its policy papers (NSC 5723), the offshore islands, the
+# irregulars, Hong Kong and its papers (NSC 5717, 6007).
+LENDS_NONE = {"hong-kong", "west-new-guinea"}
+NOT_OF_CHINA = re.compile(
+    r"Taiwan|台湾|臺灣|Taip|Formosa|[Oo]ffshore [Ii]sland|(?<!People's )(?<!People’s )Republic of China|\bthe Republic\b(?! of)|\bGRC\b|"
+    r"Nationalist|Kuomintang|\bKMT\b|Chiang|Lei Chen|Chen Cheng|\bYeh\b|Tsiang|Drumright|McConaughy|irregulars|Quemoy|"
+    r"\bMatsu\b|Pescadores|Penghu|Hong Kong|香港|Kowloon|\bNSC (?:5717|5723|6007)\b")
+# "Guinea" after one of these words is another place, and no name at all (STYLE 3).
 NOT_AFTER = {"Guinea": ("New", "Portuguese", "Spanish", "Equatorial", "Papua", "French")}
 # A place's name inside the name of another thing (STYLE 3): the words before it, or after it, that make the longer name.
 PART_OF_BEFORE = {"Columbia": ("District of", "British", "Radio"), "Huế": ("Phố", "phố"), "Moscow": ("Warren",),
@@ -280,16 +301,44 @@ class Index:
                 self.provinces.setdefault(p["unit"], k)
 
 
+def thread_lends(e, text):
+    """False where the entry's thread is to lend it no nation (STYLE 9)."""
+    t = str(e.get("thread"))
+    return not (t in LENDS_NONE or (t == "china" and NOT_OF_CHINA.search(text)))
+
+
+def congo(e, text, m):
+    """The code of the Congo a match of "Congo" or "Congolese" in the line names, or None where nothing settles it
+    (STYLE 10)."""
+    def mark(x):
+        after = text[x.end():]
+        return "cg" if CONGO_CG.match(after) or CONGO_CG_BEFORE.search(text[:x.start()]) else "zr" if CONGO_ZR.match(after) else None
+    own = mark(m)
+    if own:
+        return own
+    t, stored = str(e.get("thread")), {str(g).split(":", 1)[-1] for g in e.get("tags") or [] if str(g).startswith(("polity:", "i:polity:"))}
+    if t == "congo-brazzaville":
+        return "cg"
+    if t == "congo" or t.startswith("congo-"):
+        return "zr"
+    marks = {mark(x) for x in CONGO_WORD.finditer(text)} - {None}
+    held = {g.split(":")[-1] for g in stored} & {"cg", "zr"}
+    if marks == {"cg"} or held == {"cg"} or (not marks and "Youlou" in text):
+        return "cg"
+    return None if "Brazzaville" in text and not marks else "zr"
+
+
 def implied(e, text, nation):
     """The codes of the nations an entry implies, its thread's (`nation`) and its adjectives' (STYLE 9)."""
-    out = [nation] if nation else []
+    out = [nation] if nation and thread_lends(e, text) else []
     for m in NATION_ADJ.finditer(text):
         before, after = text[:m.start()], text[m.end():]
         if NOT_NATION_AFTER.match(after):                          # Greek and Turkish Cypriots are of Cyprus
             continue
         if NOT_NATION_BEFORE.search(before) and LANGUAGE_AFTER.match(after) and m.group(0) not in ("Soviets", "Russians"):
             continue                                                # "in French", "from the Spanish"
-        out.append(NATION_OF[m.group(0)])
+        k = NATION_OF[m.group(0)]
+        out.append((congo(e, text, m) or k) if m.group(0) == "Congolese" else k)
     return [NS_POLITY + k for k in dict.fromkeys(out)]
 
 
@@ -298,7 +347,7 @@ def thread_nations(cal, idx):
     T, out = cal.threads() if hasattr(cal, "threads") else {}, {}
     for t in T:
         for x in reversed(cal.thread_line(t)):
-            hit = idx.of.get(str((T.get(x) or {}).get("s")).split(":")[-1].strip())
+            hit = (NS_POLITY, "cg") if x == "congo-brazzaville" else idx.of.get(str((T.get(x) or {}).get("s")).split(":")[-1].strip())
             if hit and hit[0] == NS_POLITY:
                 out[t] = hit[1]
                 break
@@ -342,7 +391,8 @@ def about(e, idx, us=None):
     for m in (idx.rx.finditer(text) if idx.rx is not None and text else []):
         name = m.group(0)
         ns, k = idx.of[name]
-        tag = ns + k
+        which = congo(e, text, m) if name == "Congo" else k
+        tag = ns + (which or k)
         if tag in tags or "x:" + tag[2:] in (e.get("tags") or []):
             continue
         before = text[:m.start()].split()
@@ -353,7 +403,7 @@ def about(e, idx, us=None):
             why = CALLED_WHY
         if why is None and part_of(name, text[:m.start()], text[m.end():]):
             why = "a word of a longer name that names another thing"
-        if why is None and any(w in text for w in EXEMPT_IF_LINE.get(name, ())):
+        if why is None and which is None:
             why = "the line names another place of the name"
         if why is None and name in idx.common and (re.search(r'(?:^|[.!?]["\']?\s+|["(]\s*)$', text[:m.start()])
                                                    or text[:m.start()].count('"') % 2):

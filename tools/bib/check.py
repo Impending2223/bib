@@ -779,6 +779,11 @@ def cuts_step(w):
         if cf is not None and (not isinstance(cf, dict) or not e.get("cuts") or
                                any(not re.fullmatch(r"\d+", str(k)) or not re.fullmatch(r"\d+", str(v)) for k, v in cf.items())):
             out.append((ERROR, e["id"], "cuts", "cut_from: {new number: the number it was cut from}, on a line with cuts"))
+        else:
+            for new, old in cuts.live_olds(e):
+                out.append((ERROR, e["id"], "cuts", f"cut_from: {new} is said to be cut from {old}, and {old} is still in "
+                            "the line, so a row that names it takes in both: take the cut_from line out, once each such "
+                            "row names the numbers of its own words (cuts.py, STYLE 4)"))
     return out
 
 
