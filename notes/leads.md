@@ -7512,3 +7512,49 @@ Each awaits a source that gives its time; the book gives none.
 - XIX, doc. 401 n.2: the doubt State reads into Siddiqui against telegram 296's report that he felt sure of a meeting.
 - XXIV, doc. 5 n.2: Intelligence Note RAF-481 of June 15, 1967, not read.
 - The unread records registered in the run's witnesses file, among them the Geneva, Saigon, Jidda, London, Amman and Seoul telegrams cited and the Ginsburgh and Goodpaster memoranda.
+
+## FRUS documents of Aug. 9-10, 1967 (frus-1967-08-3, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-3-sonnet.md)
+
+- Unprinted records named in the footnotes are registered in the run's witnesses file. Printed FRUS documents named and not on this list: X, 183 (NIE 11-4-67); XIX, 34 and 392; XXVIII, 295; XXVI, 241; VIII, 137; XXIX, pt. 2, 91.
+- V, doc. 274 n.3: telegram 2686 from Saigon is printed in full in Pike, The Bunker Papers, 111-17, not read.
+- X, doc. 188: volumes II and III and the annexes of JSOP 70-77 were not found by FRUS.
+- cal.1967-08-02.vietnam: whether it is telegram MAC 7180 (V, doc. 275 n.2).
+- XXIII, doc. 535: whether "2 a.m." is Washington time or Z; "Deptel 18800" is presumably 18100 (XXIII, doc. 533).
+- VIII, doc. 139: whether the meeting of Aug. 12 was held, and whether Fowler's note refers to the morning meeting of Aug. 10.
+- XXVIII, doc. 305: General Wheeler's proposal of July 5, and East Asia's memorandum of July 5, not read.
+
+## FRUS Aug. 11-14, 1967 (frus-1967-08-4, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-4-sonnet.md)
+
+- To check: Alfred Friendly's *Washington Post* articles on the villages near Latrun, and the Israeli group's mimeographed account; their days (cal.1967-08-11.middle-east-six-day-war-aftermath-5).
+- To check: the *New York Times* editorial of Aug. 3 (cal.1967-08-03.vietnam-elections-9).
+- To check: Gilpatric's article in "the Sunday Times" (which paper, which day) (cal.1967-08-11.europe-and-the-alliance-5).
+- To check: parts 1 and 2 of the Rusk-Spühler memorandum (the printed text is "Part 3 of 3") (cal.1967-08-14.europe-and-the-alliance-2).
+- Charles Muller, Counselor of the Swiss Embassy, is untagged: the register takes no second row of one name without characters (apart: does not lift it), and `charles-muller` is a Belgian (cal.1967-08-14.europe-and-the-alliance-2).
+
+## FRUS Aug. 15-18, 1967 (frus-1967-08-5, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-5-sonnet.md)
+
+- Records cited and not held, each a "To check" on its entry: Saigon telegrams 2945, 2970, 3150 and 3824; State telegrams 13009, 19238, 22031, 23821 and 24437; Mogadiscio 405; Tel Aviv 526; the Komer, Saunders-Bundy, Gaud-Rostow, Ball, Rostow-Walsh and MacDonald-Denney memoranda; the Aug. 22 record of the 303 Committee; the Israeli examining judge's decision of July 21; Holt's letter delivered Aug. 3.
+- XII, doc. 169: the date of the Buffalo trial of the B-26 smugglers is not given.
+- XXX, doc. 278: which Ford and which Stuart.
+
+## FRUS Aug. 19-23, 1967 (frus-1967-08-6, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-6-sonnet.md)
+
+- The other four parts of Rusk's talk with the Shah, Aug. 23, 1967 (XXII 231 n.1): in S/S Files, Lot 68 D 475, not printed.
+- The record of Johnson's private talk with the Shah, Aug. 22 (XXII 228 n.3): none found; XXII 236 to be read for it (`cal.1967-08-22.iran-5`).
+- Rusk's memorandum to Johnson of Aug. 15 on the Shah's visit (XXII 218), whose talking point Harriman questions (`cal.1967-08-21.middle-east-iran-arms`): cited on `cal.1967-08-22.middle-east`, its own unit not told in an entry.
+- The Embassy at Seoul's periodic reports on the 1966 commitments (XXIX pt. 1 126): no copy read; RG 59, DEF 19 US-KOR S and DEF 19-3 US KOR S.
+- The attachment to Warnke's memorandum, the training program worked out with the Iranian staff (XXII 232 n.2): no copy read (`cal.1967-08-23.middle-east-iran-arms`).
+- XII 133: agenda items 1 and 3-5 of the 303 Committee, Aug. 22, not printed.
+
+## FRUS Aug. 24-26, 1967 (frus-1967-08-7, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-7-sonnet.md)
+
+- Records cited and not held, each a "To check" on its entry: State telegram 188 to Djakarta (Aug. 21, 1964); Hong Kong 1126; Cairo 247, 316 and 333; Kinshasa 3251 and 3286; Geneva 615; Akins to Bergsten (Aug. 9) and Battle to Eugene Rostow (Aug. 23); the "Blueprint for Vietnam" and the papers of Sept. 2-12 on it; Muller to Rusk (June 1) and Vorster's speech of Feb. 17, 1967; JCSM-461-67 and the appendices of JCSM-474-67.
+- IX, doc. 348: the day of the cocoa meeting is taken as Aug. 25 from the Saturday meeting it looks forward to.
+
+## FRUS Aug. 27-31, 1967 (frus-1967-08-8, merged Dec. 30, 2026; notes/book-checks/frus-1967-08-8-sonnet.md)
+
+- [[w.bunker-papers]], 138-146: Bunker's eighteenth weekly telegram in full (V, doc. 299 n.1).
+- *American Foreign Policy: Current Documents, 1967*, 765-766: the White House statement of Sept. 1 on wheat for India (XXV, doc. 456 n.3).
+- *Documents on Disarmament, 1966*, 562-567, and *1967*, 5-24 and 382-394: Fisher, McNamara (XI, docs. 202-203).
+- *U.S. Commitments to Foreign Powers* (Senate Foreign Relations hearings, 1967), 49-71: Macomber's letter and attachments (XIX, doc. 431 n.2).
+- The unprinted records cited, each a "To check" on its entry.

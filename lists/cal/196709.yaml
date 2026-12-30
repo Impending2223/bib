@@ -44,17 +44,20 @@ entries:
     date: '1967-09-01'
     place: khartoum
     thread: middle-east-six-day-war-aftermath
-    c: 'Khartoum. The Arab heads of state end their summit, begun Aug. 29.{2} Resolution 3: their political efforts united "to eliminate the effects of the aggression" and to ensure the withdrawal of Israel''s forces from the lands occupied since June 5, within "no peace with Israel, no recognition of Israel, no negotiations with it, and insistence on the rights of the Palestinian people in their own country."{3} Oil pumping to resume, its revenue to help the States that lost resources in the war.{4}'
+    c: 'Khartoum.{5} The Arab heads of state end their summit, begun Aug. 29.{6} Resolution 3: their political efforts united "to eliminate the effects of the aggression" and to ensure the withdrawal of Israel''s forces from the lands occupied since June 5, within "no peace with Israel, no recognition of Israel, no negotiations with it, and insistence on the rights of the Palestinian people in their own country."{3} Oil pumping to resume, its revenue to help the States that lost resources in the war.{4}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: 'FRUS 1964–68, XIX, doc. [434](https://history.state.gov/historicaldocuments/frus1964-68v19/d434) (State to Bergus, Sept. 8; Resolution 3). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 28, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 28, 1967, dates the Khartoum conference Aug. 28 and counts eight heads of state, Syria absent. To check: [[w.quandt-peace-process]]; [[w.oren-six-days-of-war]]. See [[cal.1967-06-05.middle-east]].'
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1964–68, XIX, doc. 426](https://history.state.gov/historicaldocuments/frus1964-68v19/d426) (n.2). FRUS 1964–68, XIX, doc. [434](https://history.state.gov/historicaldocuments/frus1964-68v19/d434) (State to Bergus, Sept. 8; Resolution 3). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 28, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 28, 1967, dates the Khartoum conference Aug. 28 and counts eight heads of state, Syria absent. To check: [[w.quandt-peace-process]]; [[w.oren-six-days-of-war]]. See [[cal.1967-06-05.middle-east]].'
     src:
       c: 2552c791
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d434: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d434: 5, 6, 3, 4'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Aug. 28, 1967: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d426: 6'
     tags: [a:place:khartoum, a:polity:il]
     short: Khartoum
   - id: cal.1967-09-01.vietnam-2
@@ -239,6 +242,23 @@ entries:
     c: Brezhnev rests at Yalta; Ukhin (Kursk) telephones.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 209 (Sept. 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 209 (2016). Names: Brezhnev, Ukhin.'
     tags: [polity:ussr, name:brezhnev-leonid, name:yu-t-ukhin, vis:only:ussr, a:place:yalta, a:place:kursk]
+  - id: cal.1967-09-01.vietnam-elections
+    when: Sept. 1
+    date: '1967-09-01'
+    thread: vietnam-elections
+    c: The National Liberation Front announces a pledge to hold free elections and create a democratically-oriented constitution, as a means of establishing a "national union democratic government."
+    n: '[FRUS 1964–68, V, doc. 299](https://history.state.gov/historicaldocuments/frus1964-68v05/d299) (n.2, from INR Intelligence Note 720, Sept. 6). Made public: FRUS 1964–68, V (2002). To check: INR Intelligence Note 720, Sept. 6, 1967, POL 27 VIET S (cited by FRUS 1964–68, V, doc. 299 n.2).'
+  - id: cal.1967-09-01.india-and-china-food
+    when: Sept. 1
+    date: '1967-09-01'
+    place: washington
+    thread: india-and-china-food
+    also: [india, foreign-aid, farm]
+    follows:
+      - cal.1967-08-31.india-and-china-food
+    c: A White House statement confirms Johnson's authorization of a further million tons of wheat for India. Ambassador Nehru, told, says, "thank God."
+    n: '[FRUS 1964–68, XXV, doc. 456](https://history.state.gov/historicaldocuments/frus1964-68v25/d456) (n.3). Made public: FRUS 1964–68, XXV (2000). To check: *American Foreign Policy: Current Documents, 1967*, 765–66; Rostow to Johnson, Sept. 1, 1967, NSF Memos to the President, vol. 40 (cited by FRUS 1964–68, XXV, doc. 456 n.3). Names: Johnson, Nehru.'
+    tags: [name:johnson-lyndon-b, name:nehru-braj-kumar]
   - id: cal.1967-09-02.health-ca
     when: Sept. 2
     date: '1967-09-02'
@@ -389,6 +409,16 @@ entries:
       - 1967-09-02T09:40Z
       - 1967-09-02T11:00Z
     time_zone: Europe/Moscow
+  - id: cal.1967-09-02.vietnam
+    when: Sept. 2
+    date: '1967-09-02'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-08-26.vietnam
+    c: State asks that Locke return for a week's review of the Blueprint.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: telegram 31484 to Saigon, Sept. 2, 1967, POL 15 VIET S (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Locke.'
+    tags: [name:locke-eugene-m]
   - id: cal.1967-09-03.vietnam
     when: Sept. 3
     date: '1967-09-03'
@@ -668,6 +698,14 @@ entries:
     c: 'Telephoned Brezhnev: N. N. Rodionov (Chelyabinsk), Chelomei, Ryabikov, Yunak (Tula), Drygin (Vologda), Ukhin and N. S. Ryzhov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 209 (Sept. 4). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 209 (2016). Names: Brezhnev, N. N. Rodionov, Chelomei, Ryabikov, Yunak, Drygin, Ukhin, N. S. Ryzhov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:n-n-rodionov, name:chelomei, name:ryabikov, name:i-kh-yunak, name:a-s-drygin, name:yu-t-ukhin, vis:only:ussr, name:n-s-ryzhov]
+  - id: cal.1967-09-04.japan-and-korea-korean-troops
+    when: Sept. 4
+    date: '1967-09-04'
+    place: seoul
+    thread: japan-and-korea-korean-troops
+    c: 'President Park tells Porter that Korea will attempt to fill Johnson''s request for more troops for Vietnam, the size awaiting a report from his Defense Minister. Park sets out domestic problems: public concern over Korea''s own security and defense as incidents rise along the DMZ and North Korean infiltration grows. A final decision also depends on how far the equipment and anti-infiltration support promised with the 1966 troops have been furnished. The Embassy, Sept. 5, believes he means to send up to another division.'
+    n: '[FRUS 1964–68, XXIX, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d126). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). To check: telegrams 1120 and 1121 from Seoul, Sept. 5, 1967 (cited by FRUS 1964–68, XXIX, pt. 1, doc. 126). Names: Park, Porter, Johnson.'
+    tags: [name:park-chung-hee, name:porter-william-j, name:johnson-lyndon-b]
   - id: cal.1967-09-05.vietnam-air-war
     when: Sept. 5
     date: '1967-09-05'
@@ -943,6 +981,16 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (Sept. 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (2016). Names: Brezhnev, Podgorny, Suslov, Gorkin, G. S. Pavlov, Chernenko, Polyansky, Gromyko, Drygin, N. N. Rodionov, Baibakov, Andropov, Demichev, Kochinyan, Yunak, Lukich, Chazov, Kuznetsov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:gorkin, name:g-s-pavlov, name:chernenko-konstantin-u, name:polyansky-dmitri-s, name:gromyko-andrei, name:a-s-drygin, name:n-n-rodionov, name:baibakov-nikolai-k, name:andropov-yuriy-vladimirovich, name:demichev-pyotr-n, name:a-ye-kochinyan, name:i-kh-yunak, name:lukich, name:e-i-chazov, name:kuznetsov-vasily-v, vis:only:ussr]
     time_zone: Europe/Moscow
+  - id: cal.1967-09-05.vietnam-2
+    when: Sept. 5
+    date: '1967-09-05'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-08-26.vietnam
+    c: Walt Rostow advises Johnson to tell Locke that any decision on the Blueprint's recommendations will follow review by Rusk and McNamara.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: Rostow to Johnson, Sept. 5, 1967, NSF, Vietnam, Memos to the President, vol. 4 (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Rostow, Johnson, Locke, Rusk, McNamara.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:locke-eugene-m, name:rusk-dean, name:mcnamara-robert-s]
   - id: cal.1967-09-06.states-and-cities
     when: Sept. 6
     date: '1967-09-06'
@@ -1131,6 +1179,28 @@ entries:
     c: 'Budapest. Kádár, as Brezhnev notes him: the situation in Hungary good; the party congress, the elections, the youth and consumer-cooperative congresses; the land question and the economic reform; a 44-hour week by 1970; writers'' fees; a request for talks on further economic relations in December, between Fock and Kosygin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 234 (№ 63), 285 nn.220–225 (the editors: a jottings of Kádár''s speech at the talks of Sept. 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kádár, Kosygin, Fock.'
     tags: [polity:ussr, polity:hu, name:brezhnev-leonid, name:kadar-janos, name:kosygin-aleksei, name:fock-jeno, vis:only:ussr+hu, a:place:budapest, a:polity:hu]
+  - id: cal.1967-09-06.vietnam
+    when: Sept. 6
+    date: '1967-09-06'
+    time: 1967-09-06T14:15Z
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-09-05.vietnam-2
+    c: Locke briefs Johnson, Rusk, McNamara and Walt Rostow on the Blueprint at the White House.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). 10:15–11:02 a.m., by the Daily Diary. No record of the meeting has been found. Made public: FRUS 1964–68, V (2002). To check: President''s Daily Diary, Sept. 6, 1967 (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Locke, Johnson, Rusk, McNamara, Rostow.'
+    tags: [name:locke-eugene-m, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:rostow-walt-w]
+    time_zone: America/New_York
+  - id: cal.1967-09-06.latin-america-ecuador
+    when: Sept. 6
+    date: '1967-09-06'
+    thread: latin-america-ecuador
+    also: [farm]
+    follows:
+      - cal.1967-08-29.latin-america-ecuador
+    c: 'Rostow, who apparently has not raised it since, returns the Ecuador paper, with "Disapprove" and "See me" checked, to Johnson for guidance. Johnson dictates aboard Air Force One: "I don''t want to agree to that Ecuador thing. Hold up on it. They can argue with me about it, but I am not going to force this. I haven''t forgotten Punta del Este." Jones informs Rostow of the decision on Sept. 7.'
+    n: '[FRUS 1964–68, XXXI, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v31/d332) (n.3). Made public: FRUS 1964–68, XXXI (2004). To check: Rostow to Johnson, Sept. 6, 1967, NSF Country File, Ecuador (cited by FRUS 1964–68, XXXI, doc. 332 n.3). Names: Rostow, Johnson, Jim Jones.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:jones-james-r, ok:fields-place]
   - id: cal.1967-09-07.vietnam
     when: Sept. 7
     date: '1967-09-07'
@@ -1245,6 +1315,16 @@ entries:
     c: 'De Gaulle to Cardinal Wyszyński: what the Cardinal says of the old ties matches his feeling; he visits the millennial Poland that knew with France so many greatnesses and trials, hoping the friendship will come out strengthened; wishes for him and the Church of Poland.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 7, 1967, to Wyszyński. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). See [[cal.1967-09-06.poland]]. Names: de Gaulle, Wyszyński. Check: the place.'
     tags: [name:de-gaulle-charles, name:wyszynski-stefan-cardinal, a:polity:pl, a:polity:fr]
+  - id: cal.1967-09-07.vietnam-3
+    when: Sept. 7
+    date: '1967-09-07'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-08-26.vietnam
+    c: Ginsburgh, of the NSC staff, notes staffing and priority problems in the Blueprint but calls it "most useful" for showing U.S. plans and policy and guiding the embassy.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: Ginsburgh memorandum, Sept. 7, 1967, NSF, Vietnam (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Ginsburgh. Check: the place, the capital taken.'
+    tags: [name:ginsburgh-robert-n]
   - id: cal.1967-09-08.elections-1968
     when: Sept. 8
     date: '1967-09-08'
@@ -1479,6 +1559,16 @@ entries:
     c: 'De Gaulle to Daniel Johnson: Quebec''s national advent is well under way, evolution leading to a Quebec disposing of itself in all respects; time to push cooperation: France will soon make precise financial, economic, scientific and technical proposals, and Peyrefitte, carrying the letter, what it will do at once in culture and education.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 8, 1967, to Daniel Johnson, and 1967 n.77. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Daniel Johnson, Peyrefitte. Check: the place; he was then on his visit to Poland.'
     tags: [name:de-gaulle-charles, name:daniel-johnson, name:alain-peyrefitte, a:place:quebec, a:polity:fr]
+  - id: cal.1967-09-08.japan-and-korea-korean-troops
+    when: Sept. 8
+    date: '1967-09-08'
+    place: seoul
+    thread: japan-and-korea-korean-troops
+    follows:
+      - cal.1967-09-04.japan-and-korea-korean-troops
+    c: Park writes to Johnson of the domestic problems that affect his ability to send more troops abroad, public concern over Korea's own security and defense among them.
+    n: '[FRUS 1964–68, XXIX, pt. 1, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d126). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). To check: Park to Johnson, Sept. 8, 1967 (cited by FRUS 1964–68, XXIX, pt. 1, doc. 126). See [[cal.1967-09-04.japan-and-korea-korean-troops]]. Names: Park, Johnson. Check: the place.'
+    tags: [name:park-chung-hee, name:johnson-lyndon-b]
   - id: cal.1967-09-09.vietnam-order-of-battle
     when: Sept. 9
     date: '1967-09-09'
@@ -1595,6 +1685,17 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (Sept. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (2016). Names: Brezhnev.'
     tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, a:place:budapest, a:place:zavidovo]
     time_zone: Europe/Moscow
+  - id: cal.1967-09-09.india-and-china-food
+    when: Sept. 9
+    date: '1967-09-09'
+    place: new-delhi
+    thread: india-and-china-food
+    also: [india, foreign-aid, farm]
+    follows:
+      - cal.1967-09-01.india-and-china-food
+    c: Jagjivan Ram, India's Minister for Food and Agriculture, writes Freeman of his government's gratitude for the grain.
+    n: '[FRUS 1964–68, XXV, doc. 456](https://history.state.gov/historicaldocuments/frus1964-68v25/d456) (n.3). Made public: FRUS 1964–68, XXV (2000). To check: Jagjivan Ram to Freeman, Sept. 9, 1967, NSF Memos to the President, vol. 41 (cited by FRUS 1964–68, XXV, doc. 456 n.3). Names: Jagjivan Ram, Freeman. Check: the place.'
+    tags: [name:ram-jagjivan, name:freeman-orville-l]
   - id: cal.1967-09-10.opinion
     when: Sept. 10
     date: '1967-09-10'
@@ -1997,6 +2098,31 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (Sept. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (2016). Names: Brezhnev, Beisebayev, Yunak, Nuriyev, Panyushkin, Tsarapkin, Rakhmatov, L. V. Smirnov, Kulakov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:beisebaev, name:i-kh-yunak, name:nuriyev, name:panyushkin, name:tsarapkin-semen-k, name:m-r-rakhmatov, name:smirnov-leonid-vasilyevich, name:kulakov, vis:only:ussr]
     time_zone: Europe/Moscow
+  - id: cal.1967-09-11.vietnam-2
+    when: Sept. 11
+    date: '1967-09-11'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-09-06.vietnam
+    c: 'Locke to Walt Rostow: the Blueprint is "not a strategy statement or an action plan" but an outline of the means to American goals in Vietnam, which required priorities, time-phasing and costing.'
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: Locke to Rostow, Sept. 11, 1967, NSF, Vietnam, vol. 3A (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Locke, Rostow. Check: the place, the capital taken.'
+    tags: [name:locke-eugene-m, name:rostow-walt-w]
+  - id: cal.1967-09-11.vietnam-3
+    when: Sept. 11
+    date: '1967-09-11'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-09-06.vietnam
+    c: Locke and Johnson discuss the Blueprint in depth over a late dinner.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). No record of the talk has been found. The editors presume Locke sought approval for the programs. Made public: FRUS 1964–68, V (2002). To check: President''s Daily Diary, Sept. 11, 1967 (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Locke, Johnson.'
+    tags: [name:locke-eugene-m, name:johnson-lyndon-b]
+    time_range:
+      - 1967-09-11T23:00Z
+      - 1967-09-12T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1967-09-12.congress
     when: Sept. 12
     date: '1967-09-12'
@@ -2046,10 +2172,10 @@ entries:
     time: 1967-09-12T17:25Z
     place: washington
     thread: vietnam-pennsylvania
-    c: 'Tuesday lunch, 1:25 to 3:10 p.m., Johnson with Rusk, McNamara, Rostow, Christian, Harold Johnson and Jim Jones, on Hanoi''s rejection of Sept. 11.{1} Is Kissinger "a dove and a critic of our policy"?{2} Rusk: he "is for us."{3} Johnson: "why shouldn''t we quit explaining so much and just say we will stop bombing, if a conference is arranged"?{4} The words in question dropped; the channel kept.{5} Of Mansfield''s plan for the UN, Rusk: "a nose count at the UN indicated that it just won''t work."{6} Harold Johnson to have the Chiefs "search for imaginative ideas" to end the war, not more men or the atom bomb.{7}'
-    n: 'Jones''s notes, [FRUS 1964–68, V, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v05/d317). [[w.gibbons-u-s-government-and]], IV, 780–81, 917, 925; [[w.herring-lbj-and-vietnam]], 58, 116 (the acting chairman to "search for imaginative ideas," not more men or nuclear weapons; Kissinger a dove?); [[w.mcnamara-in-retrospect]], ch. 10 at n.30 (Johnson: why not stop the bombing if it led to prompt and productive discussions; Rusk: "Are we prepared to go through with a series of talks that may not be productive?"). Made public: FRUS 1964–68, V (2002). [[w.mann-grand-delusion]], 555 (the order); [[w.berman-lyndon-johnsons-war]], 78 ("search for imaginative ideas to put pressure to bring this war to a conclusion"; not more men, not "the Atom bomb"); [[w.gibbons-u-s-government-and]], IV, 925 (Johnson asks Harold Johnson to have the Joint Chiefs "search for imaginative ideas to put pressure to bring this war to a conclusion," not more men or "the atom bomb"); [[w.drea-mcnamara-clifford-and-the-2011]], 173 (Johnson tells Harold K. Johnson, the acting chairman, to bring imaginative new ideas to end the war); [[w.dallek-flawed-giant]], 480 (Sept. 12 Tuesday lunch, Kissinger''s advice to treat the message as a first step; Johnson: "Why shouldn''t we quit explaining so much . . . and just say we will stop bombing, if a conference is arranged"; not the hours, the attendees or the other units). See [[cal.1967-09-08.vietnam]]. Names: Johnson, Rusk, McNamara, Rostow, Christian, Harold K. Johnson, Jim Jones, Kissinger, Mansfield.'
+    c: 'Tuesday lunch, 1:25 to 3:10 p.m., Johnson with Rusk, McNamara, Rostow, Christian, Harold Johnson and Jim Jones, on Hanoi''s rejection of Sept. 11.{1} Is Kissinger "a dove and a critic of our policy"?{2} Rusk: he "is for us."{3} Johnson: "why shouldn''t we quit explaining so much and just say we will stop bombing, if a conference is arranged"?{4} The words in question dropped; the channel kept.{5} Of Mansfield''s plan for the UN, Rusk: "a nose count at the UN indicated that it just won''t work."{6} Harold Johnson to have the Chiefs "search for imaginative ideas" to end the war, not more men or the atom bomb.{7} The lunch also takes up the Saigon embassy''s "Blueprint for Vietnam."{8}'
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note; no record of this, or of formal Presidential approval, has been found). Jones''s notes, [FRUS 1964–68, V, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v05/d317). [[w.gibbons-u-s-government-and]], IV, 780–81, 917, 925; [[w.herring-lbj-and-vietnam]], 58, 116 (the acting chairman to "search for imaginative ideas," not more men or nuclear weapons; Kissinger a dove?); [[w.mcnamara-in-retrospect]], ch. 10 at n.30 (Johnson: why not stop the bombing if it led to prompt and productive discussions; Rusk: "Are we prepared to go through with a series of talks that may not be productive?"). Made public: FRUS 1964–68, V (2002). [[w.mann-grand-delusion]], 555 (the order); [[w.berman-lyndon-johnsons-war]], 78 ("search for imaginative ideas to put pressure to bring this war to a conclusion"; not more men, not "the Atom bomb"); [[w.gibbons-u-s-government-and]], IV, 925 (Johnson asks Harold Johnson to have the Joint Chiefs "search for imaginative ideas to put pressure to bring this war to a conclusion," not more men or "the atom bomb"); [[w.drea-mcnamara-clifford-and-the-2011]], 173 (Johnson tells Harold K. Johnson, the acting chairman, to bring imaginative new ideas to end the war); [[w.dallek-flawed-giant]], 480 (Sept. 12 Tuesday lunch, Kissinger''s advice to treat the message as a first step; Johnson: "Why shouldn''t we quit explaining so much . . . and just say we will stop bombing, if a conference is arranged"; not the hours, the attendees or the other units). See [[cal.1967-09-08.vietnam]]. Names: Johnson, Rusk, McNamara, Rostow, Christian, Harold K. Johnson, Jim Jones, Kissinger, Mansfield.'
     src:
-      c: 412e2f44
+      c: 777c5b99
       rows:
         - 'w.gibbons-u-s-government-and IV, 780: 1, 2, 3, 4, 5'
         - 'w.gibbons-u-s-government-and IV, 781: 5'
@@ -2069,6 +2195,7 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 925: 1'
         - 'w.drea-mcnamara-clifford-and-the-2011 173: ?'
         - 'w.dallek-flawed-giant 480: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d296: 8'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:rostow-walt-w, name:christian-george, name:johnson-harold-k, name:kissinger-henry-a, name:mansfield-mike, name:jones-jim, a:place:hanoi]
   - id: cal.1967-09-12.civil-disorders-kerner
     when: Sept. 12
@@ -2376,6 +2503,26 @@ entries:
       - 1967-09-12T07:00Z
       - 1967-09-12T08:10Z
     time_zone: Europe/Moscow
+  - id: cal.1967-09-12.vietnam-3
+    when: Sept. 12
+    date: '1967-09-12'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-08-26.vietnam
+    c: Warnke advises McNamara against endorsing the Blueprint, which omits any discussion of the South Vietnamese government's serious weaknesses. In any case, Warnke holds, Locke needs only general approval for the mission to carry out its courses of action.
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: Warnke to McNamara, Sept. 12, 1967, OSD Files, FRC 71 A 4546 (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Warnke, McNamara, Locke. Check: the place, the capital taken.'
+    tags: [name:warnke-paul, name:mcnamara-robert-s, name:locke-eugene-m]
+  - id: cal.1967-09-12.vietnam-4
+    when: Sept. 12
+    date: '1967-09-12'
+    place: washington
+    thread: vietnam
+    follows:
+      - cal.1967-08-26.vietnam
+    c: 'Jorden tells Walt Rostow that he has some concern at Presidential endorsement of the Blueprint: "a good deal more work needs to be done" before the President is asked to sign off.'
+    n: '[FRUS 1964–68, V, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v05/d296) (editorial note). Made public: FRUS 1964–68, V (2002). To check: Jorden to Rostow, Sept. 12, 1967, NSF, Vietnam, vol. 4 (cited by FRUS 1964–68, V, doc. 296). See [[cal.1967-08-26.vietnam]]. Names: Jorden, Rostow. Check: the place, the capital taken.'
+    tags: [name:jorden-william-j, name:rostow-walt-w]
   - id: cal.1967-09-13.defense
     when: Sept. 13
     date: '1967-09-13'
@@ -2474,15 +2621,16 @@ entries:
     place: washington
     thread: vietnam
     also: [vietnam-congress]
-    c: 'National Security Council.{1} Goldberg on the Security Council: "Our friends are timid and reluctant"; still, "I would go," to "show to the Mansfields and that group that we at least tried." McNamara: a rebuff blamed on the bombing, on balance a loss; Katzenbach with him; Humphrey: not without the votes.{2}'
-    n: '[FRUS 1964–68, V, doc. 319](https://history.state.gov/historicaldocuments/frus1964-68v05/d319) (Bromley Smith''s summary). [[w.gibbons-u-s-government-and]], IV, 917–18 (Jim Jones''s notes: the words quoted). To check: Jim Jones''s notes of the NSC meeting, Sept. 13, 1967, Meetings Notes File, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 918 n.41). Made public: FRUS 1964–68, V (2002). See [[cal.1967-08-28.vietnam-congress-2]]. Names: Goldberg, Mansfield, McNamara, Katzenbach, Humphrey.'
+    c: 'National Security Council.{1} Goldberg on the Security Council: "Our friends are timid and reluctant"; still, "I would go," to "show to the Mansfields and that group that we at least tried." McNamara: a rebuff blamed on the bombing, on balance a loss; Katzenbach with him; Humphrey: not without the votes.{2} Goldberg also sums up the major issues of the coming General Assembly session, South Africa among them.{3}'
+    n: '[FRUS 1964–68, XXIV, doc. 643](https://history.state.gov/historicaldocuments/frus1964-68v24/d643) (editorial note). [FRUS 1964–68, V, doc. 319](https://history.state.gov/historicaldocuments/frus1964-68v05/d319) (Bromley Smith''s summary). [[w.gibbons-u-s-government-and]], IV, 917–18 (Jim Jones''s notes: the words quoted). To check: Jim Jones''s notes of the NSC meeting, Sept. 13, 1967, Meetings Notes File, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 918 n.41). Made public: FRUS 1964–68, V (2002). See [[cal.1967-08-28.vietnam-congress-2]]. Names: Goldberg, Mansfield, McNamara, Katzenbach, Humphrey.'
     src:
-      c: ee259d28
+      c: '90502541'
       rows:
         - 'w.gibbons-u-s-government-and IV, 917: 1'
         - 'w.gibbons-u-s-government-and IV, 918: 2'
         - 'via w.gibbons-u-s-government-and IV, 918 n.41: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d319: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d643: 3'
     tags: [name:goldberg-arthur-j, name:mansfield-mike, name:mcnamara-robert-s, name:katzenbach-nicholas, name:humphrey-hubert-h, name:johnson-lyndon-b]
   - id: cal.1967-09-13.elections-1968
     when: Sept. 13
@@ -2688,6 +2836,27 @@ entries:
       - 1967-09-13T08:00Z
       - 1967-09-13T11:45Z
     time_zone: Europe/Moscow
+  - id: cal.1967-09-13.south-africa
+    when: Sept. 13
+    date: '1967-09-13'
+    time: 1967-09-13T16:00Z
+    place: washington
+    thread: south-africa
+    also: [united-nations]
+    part_of: cal.1967-09-13.vietnam
+    c: 'Goldberg states forcefully to the National Security Council a view he admits has not prevailed in the administration: U.S. dealings with South Africa are over-extensive, do not advance national security, bring no diplomatic gain and will hurt relations with other African states. The U.S. should disengage. He predicts that business leaders will later ask a more liberal Africa policy, U.S. investments in Africa being many times its holdings in South Africa, and argues that the military gains are growing less meaningful.'
+    n: '[FRUS 1964–68, XXIV, doc. 643](https://history.state.gov/historicaldocuments/frus1964-68v24/d643) (editorial note). Made public: FRUS 1964–68, XXIV (1999). To check: NSC Meetings, vol. 4, tab 57, "Major Issues of the 22nd UN General Assembly," Sept. 13, 1967 (cited by FRUS 1964–68, XXIV, doc. 643). See [[cal.1967-09-13.vietnam]]. Names: Goldberg.'
+    tags: [name:goldberg-arthur-j]
+    time_zone: America/New_York
+  - id: cal.1967-09-13.japan
+    when: Sept. 13–15
+    date: '1967-09-13'
+    place: washington
+    thread: japan
+    also: [trade]
+    c: Miki heads Japan's delegation to the sixth meeting of the U.S.–Japan Joint Cabinet Committee on Trade and Economic Affairs in Washington.
+    n: '[FRUS 1964–68, XXIX, pt. 2, doc. 93](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d93) (n.2). Made public: FRUS 1964–68, XXIX, pt. 2 (2006). Names: Miki.'
+    tags: [name:miki-takeo]
   - id: cal.1967-09-14.jobs-and-wages
     when: Sept. 14
     date: '1967-09-14'
@@ -4118,6 +4287,14 @@ entries:
     c: 'Brezhnev speaks by telephone with Podgorny, Kirilenko and Voss (Riga). Telephoned him: Lobachev, N. S. Ryzhov, Leonov (Yuzhno-Sakhalinsk), Yeshtokin (Kemerovo), Rusakov, Grishin, Lapin, Matskevich, Yezhevsky, Kunaev, Vatchenko and A. N. Smirnov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 213 (Sept. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 213 (2016). Names: Brezhnev, Podgorny, Kirilenko, Voss, Lobachev, N. S. Ryzhov, Leonov, Yeshtokin, Rusakov, Grishin, Lapin, Matskevich, Yezhevsky, Kunaev, Vatchenko, A. N. Smirnov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:a-e-voss, name:n-f-lobachev, name:leonov, name:a-f-yeshtokin, name:rusakov, name:grishin, name:lapin-sergei-g, name:matskevich-vladimir-v, name:yezhevsky, name:kunaev, name:vatchenko, name:a-n-smirnov, vis:only:ussr, name:n-s-ryzhov, a:place:riga]
+  - id: cal.1967-09-21.ghana
+    when: Sept. 21
+    date: '1967-09-21'
+    place: washington
+    thread: ghana
+    c: Melbourne, director for West Africa, recommends to Palmer that the President tell Ankrah the United States prefers to keep its aid to the economic field, and that Williams try to dissuade Ankrah from raising military aid with him.
+    n: '[FRUS 1964–68, XXIV, doc. 269](https://history.state.gov/historicaldocuments/frus1964-68v24/d269) (n.5). Made public: FRUS 1964–68, XXIV (1999). To check: Melbourne to Palmer, Sept. 21, 1967, Department of State, Central Files, DEF 12–5 GHANA (cited by FRUS 1964–68, XXIV, doc. 269 n.5). See [[cal.1967-08-11.ghana]]. Names: Melbourne, Palmer, Ankrah, Williams, Johnson. Check: the place.'
+    tags: [name:melbourne-roy-m, name:palmer-joseph-ii, name:ankrah-joseph-a, name:williams-franklin-h, name:johnson-lyndon-b]
   - id: cal.1967-09-22.vietnam-force-levels
     when: Sept. 22
     date: '1967-09-22'
