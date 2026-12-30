@@ -522,6 +522,7 @@ entries:
   - id: cal.1963-09-02.assassination
     when: Sept. 2
     date: '1963-09-02'
+    place: new-orleans
     thread: assassination
     c: Oswald and Marina visit the Murrets on Labor Day.
     n: '[[w.hsca-final-report]], 142. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Oswald, Marina Oswald, Murret.'
@@ -6892,6 +6893,8 @@ entries:
         - 'w.hsca-final-report 32: 7'
         - 'w.carter-politics-of-rage-1995 176–78: 1, 2, 3, 4, 5, 6, 7'
         - 'w.ambrose-nixon vol. 2, 36: 1, 2, 3, 4, 5, 6'
+        - 'via w.carter-politics-of-rage-1995 178 n.79: 4'
+        - 'via w.carter-politics-of-rage-1995 178 n.80: 4'
     tags: [name:collins-addie-mae, name:mcnair-denise, name:robertson-carole, name:wesley-cynthia, name:marshall-burke, name:kennedy-john-f, a:place:birmingham]
     time_range:
       - 1963-09-15T11:00Z
@@ -7241,15 +7244,20 @@ entries:
     when: Sept. 16
     date: '1963-09-16'
     thread: king
-    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries; Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{2} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
+    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries;{4} Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{5} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.branch-pillar-of-fire]], 150–51; [[w.report-of-the-department]], 117–18, 167; [[w.sen-church-final-report-book-iii]], 108–09. To check: Sullivan to Belmont, Sept. 25, 1963, quoted in Garrow, The FBI and Martin, p. 71 (cited by [[w.branch-pillar-of-fire]], 151). Made public: Check. Names: Sullivan, Hoover, Baumgardner, Hall. Check: Branch''s note for the words cites Sullivan to Belmont, Sept. 25, 1963.'
     src:
       c: 4e79b805
       rows:
         - 'w.branch-pillar-of-fire 150–51: 1'
         - 'via w.branch-pillar-of-fire 151 n.engaged-in-a-form: 1'
-        - 'w.report-of-the-department 117–18, 167: 2, 3'
-        - 'w.sen-church-final-report-book-iii 108–09: 1, 2, 3'
+        - 'w.report-of-the-department 117–18, 167: 4, 5, 3'
+        - 'w.sen-church-final-report-book-iii 108–09: 1, 4, 5, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.122: 5'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 3'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, a:place:birmingham]
     time_range:
       - 1963-09-16T13:00Z
@@ -7499,6 +7507,7 @@ entries:
   - id: cal.1963-09-16.press-and-broadcasting
     when: Sept. 16
     date: '1963-09-16'
+    place: nashville
     thread: press
     also: [alabama-birmingham]
     c: 'Tom Little of the *Nashville Tennessean* shows his editors a cartoon of Wallace at the church door, arms dripping with blood: "I told you I''d stand in the door for you."'
@@ -8021,8 +8030,17 @@ entries:
     date: '1963-09-18'
     place: washington
     thread: king
-    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct." Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.'
+    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct."{2} Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.report-of-the-department]], 118, 169; [[w.sen-church-final-report-book-iii]], 109. (Tolson to Hoover, Exhibit 10.) Made public: [[w.report-of-the-department]] (1977). Names: Hoover, Tolson, Sullivan, Belmont.'
+    src:
+      c: 53943ad4
+      rows:
+        - 'w.report-of-the-department 118, 169: 2, 3'
+        - 'w.sen-church-final-report-book-iii 109: 2, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 2'
     gloss:
       title: Commentary
       text:
@@ -9275,8 +9293,13 @@ entries:
     thread: alabama-birmingham
     also: [civil-rights-the-executive]
     part_of: cal.1963-09-23.alabama-birmingham
-    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.
+    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.{1}
     n: '[[w.carter-politics-of-rage-1995]], 184–85. Check: the announcement is put here by Carter; Kennedy had named Royall and Blaik on Sept. 19 ([[cal.1963-09-19.alabama]]). Names: Kennedy, Royall, Blaik.'
+    src:
+      c: af3ba9c1
+      rows:
+        - 'w.carter-politics-of-rage-1995 184–85: 1'
+        - 'via w.carter-politics-of-rage-1995 184 n.102: 1'
     tags: [name:kennedy-john-f, name:royall-kenneth-c, name:blaik-earl-h]
   - id: cal.1963-09-23.intelligence
     when: Sept. 23
@@ -10308,6 +10331,7 @@ entries:
   - id: cal.1963-09-25.crime-and-hijacking
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: crime-and-hijacking
     also: [robert-kennedy]
     part_of: cal.1963-09-25.robert-kennedy
@@ -10330,11 +10354,17 @@ entries:
     place: birmingham
     thread: alabama-birmingham
     part_of: cal.1963-09-25.alabama-birmingham
-    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.'
+    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.{1}'
     n: '[[w.carter-politics-of-rage-1995]], 189.'
+    src:
+      c: 23cb549a
+      rows:
+        - 'w.carter-politics-of-rage-1995 189: 1'
+        - 'via w.carter-politics-of-rage-1995 189 n.113: 1'
   - id: cal.1963-09-25.king-2
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: king
     also: [antisubversion]
     follows:
@@ -10687,8 +10717,13 @@ entries:
     date: '1963-09-26'
     place: dallas
     thread: assassination
-    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.
+    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.{1}
     n: '[[w.hsca-final-report]], 132. See [[cal.1963-11-22.assassination]]. Names: Kennedy.'
+    src:
+      c: 5c5d1cac
+      rows:
+        - 'w.hsca-final-report 132: 1'
+        - 'via w.hsca-final-report 133 n.39: 1'
     tags: [name:kennedy-john-f, state:tx, city:dallas, a:place:texas]
   - id: cal.1963-09-26.assassination-2
     when: Sept. 26 or 27
@@ -10696,8 +10731,24 @@ entries:
     place: dallas
     thread: assassination
     also: [cuba]
-    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause; they say they have come from New Orleans and are about to leave on a trip. Her sister Annie, answering the door, sees them too; both take the American for Lee Harvey Oswald.'
+    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause;{2} they say they have come from New Orleans and are about to leave on a trip.{4} Her sister Annie, answering the door, sees them too;{5} both take the American for Lee Harvey Oswald.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.hsca-final-report]], 137, 139. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Silvia Odio, Annie Odio, Oswald. Check: the day; the committee allows the 24th, more likely the 25th to 27th ([[w.hsca-final-report]], 139).'
+    src:
+      c: 6afa861b
+      rows:
+        - 'w.hsca-final-report 137, 139: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 137 n.94: 2'
+        - 'via w.hsca-final-report 137 n.95: 2'
+        - 'via w.hsca-final-report 137 n.96: 2'
+        - 'via w.hsca-final-report 137 n.97: 2'
+        - 'via w.hsca-final-report 137 n.102: 5'
+        - 'via w.hsca-final-report 137 n.101: 6'
     gloss:
       title: Commentary
       text:
@@ -14788,8 +14839,13 @@ entries:
     at: before 1963-09-15
     place: birmingham
     thread: alabama-birmingham
-    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.
+    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.{1}
     n: '[[w.hsca-final-report]], 377. Made public: [[w.hsca-final-report]] (1979). Names: Barnes, Gale, Carden, Crommelin. Check: Crommelin''s initial; the calendar has John G. Crommelin.'
+    src:
+      c: 4a5adf7f
+      rows:
+        - 'w.hsca-final-report 377: 1'
+        - 'via w.hsca-final-report 377 n.16: 1'
     gloss:
       - 'A source deep in Southern racial violence, interviewed by a House committee in 1978: met Barnes in 1963, an independent rightwinger never involved in violence; in contact with Barnes and Carden in March and April 1968, saw no sign of a plot to kill King ([[w.hsca-final-report]], 377).'
     tags: [name:sidney-barnes, name:william-p-gale, name:noah-jefferson-carden, name:john-g-crommelin, state:al, city:birmingham, a:place:birmingham]
@@ -14887,8 +14943,13 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.
+    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.{1}
     n: '[[w.hsca-final-report]], 122–23. Made public: [[w.hsca-final-report]] (1979). Check: the day of the report, not given. Cuban consulate employees denied it (123). Names: Oswald.'
+    src:
+      c: 7e3e2cb3
+      rows:
+        - 'w.hsca-final-report 122–23: 1'
+        - 'via w.hsca-final-report 122 n.158: 1'
     gloss:
       - 'Committee (1979): the source, however reliable, was in error here; Oswald voiced no threat to Cuban officials ([[w.hsca-final-report]], 123).'
     tags: [name:oswald-lee-harvey, a:polity:cu]
@@ -14898,8 +14959,15 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.
+    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.{1}
     n: '[[w.hsca-final-report]], 124–25. Made public: [[w.hsca-final-report]] (1979). Check: Contreras told this later, to Mexican authorities and in 1967; the report sets it in September 1963. Names: Contreras, Oswald.'
+    src:
+      c: 08ef49c6
+      rows:
+        - 'w.hsca-final-report 124–25: 1'
+        - 'via w.hsca-final-report 125 n.177a: 1'
+        - 'via w.hsca-final-report 125 n.177b: 1'
+        - 'via w.hsca-final-report 125 n.177c: 1'
     tags: [name:oscar-contreras, name:oswald-lee-harvey, a:polity:mx]
   - id: cal.1963-09.alabama-birmingham-6
     when: Sept.

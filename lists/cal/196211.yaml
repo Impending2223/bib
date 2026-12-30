@@ -4254,6 +4254,7 @@ entries:
   - id: cal.1962-11-07.elections-1962-7
     when: Nov. 7
     date: '1962-11-07'
+    place: california
     thread: elections-1962
     part_of: cal.1962-11-07.elections-1962
     c: 'Nixon, exhausted, hung over and shaking with rage, speaks ten minutes to newsmen who sit in silent embarrassment. As aides Herbert Klein and H. R. Haldeman pull him from the press room, Nixon, unrepentant: "I finally told those bastards off, and every Goddamned thing I said was true."'
@@ -9494,7 +9495,12 @@ entries:
     thread: missile-crisis
     also: [press]
     part_of: cal.1962-11-20.press-and-broadcasting-2
-    c: Quarantine lifted.{1} The no-invasion pledge is conditional on U.N. inspection, which Castro never allows, so that the pledge is never officially made.{2} Anti-Castro exiles, learning Kennedy has agreed to stop the raids, consider the deal another betrayal; most observers hold Kennedy to have won.{3} The lifting takes effect at 11 p.m. Greenwich time.{4}
+    c: Quarantine lifted.{1} The no-invasion pledge is conditional on U.N. inspection, which Castro never allows, so that the pledge is never officially made.{2} Anti-Castro exiles, learning Kennedy has agreed to stop the raids, consider the deal another betrayal;{5} most observers hold Kennedy to have won.{6} The lifting takes effect at 11 p.m.{7} Greenwich time.{8}
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '4'
+      '8': '4'
     n: '[1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
     src:
       c: db0362e9
@@ -9504,8 +9510,11 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 503: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 217: 1'
         - 'w.khrushchev-dva-tsveta-vremeni II, 773: ?'
-        - 'w.hsca-final-report 106: 2, 3'
-        - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 4'
+        - 'w.hsca-final-report 106: 2, 5, 6'
+        - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 7, 8'
+        - 'via w.hsca-final-report 106 n.28: 1, 2, 5'
+        - 'via w.hsca-final-report 106 n.29: 1, 2, 5'
+        - 'via w.hsca-final-report 106 n.27: 6, 7'
     tags: [name:kennedy-john-f]
     aliases: [cal.1962-11-20.press-and-broadcasting]
   - id: cal.1962-11-20.civil-rights-the-executive
@@ -11992,6 +12001,7 @@ entries:
   - id: cal.1962-11-26.king
     when: Nov. 26
     date: '1962-11-26'
+    place: washington
     thread: king
     also: [antisubversion]
     c: 'Belmont to Tolson: DeLoach and Sullivan are both to contact King, "in order that there will be a witness and there can be no charge of provincialism," DeLoach coming from the South and Sullivan from the North.'
@@ -13606,6 +13616,7 @@ entries:
   - id: cal.1962-11-29.king
     when: Nov. 29
     date: '1962-11-29'
+    place: washington
     thread: king
     also: [press]
     c: DeLoach writes to a newspaper publisher, one of those the FBI contacts to set them "straight" on King's criticism; the record calls him "impressed with the Director" and on the "Special Correspondents List."

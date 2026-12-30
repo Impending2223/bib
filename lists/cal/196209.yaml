@@ -9170,13 +9170,17 @@ entries:
     place: washington
     thread: king
     also: [antisubversion, civil-rights-organizations]
-    c: The New York office proposes to Hoover that SCLC be made a target of the FBI's program against the Communist Party. On Oct. 8 Assistant Director Sullivan and his aide Fred Baumgardner approve the operation by memorandum.{1} The Oct. 8 memorandum sums up newspaper accounts of O'Dell's alleged Communist background and goes to DeLoach for "possible use by his contacts in the news media field" in Southern states such as Alabama, the next target of King's integration campaign; a notation reads "handled, Augusta (illegible), Atlanta, 1-/19."{2}
+    c: The New York office proposes to Hoover that SCLC be made a target of the FBI's program against the Communist Party. On Oct. 8 Assistant Director Sullivan and his aide Fred Baumgardner approve the operation by memorandum.{1} The Oct. 8 memorandum sums up newspaper accounts of O'Dell's alleged Communist background and goes to DeLoach for "possible use by his contacts in the news media field" in Southern states such as Alabama, the next target of King's integration campaign;{3} a notation reads "handled, Augusta (illegible), Atlanta, 1-/19."{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.churchill-cointelpro-papers]], 96; [[w.sen-church-final-report-book-iii]], 95–96. Made public: [[w.churchill-cointelpro-papers]] (1990). To check: SAC, New York, to Director, Sept. 28, 1962; the Oct. 8 exchange of Sullivan and Baumgardner (cited by [[w.churchill-cointelpro-papers]], 351 n.23). See [[cal.1962-10-26.king]]. Names: Hoover, Sullivan, Baumgardner, Martin Luther King, DeLoach.'
     src:
       c: 95d1cbef
       rows:
         - 'w.churchill-cointelpro-papers 96: 1'
-        - 'w.sen-church-final-report-book-iii 95–96: 2'
+        - 'w.sen-church-final-report-book-iii 95–96: 3, 4'
+        - 'via w.sen-church-final-report-book-iii 96 n.68: 3, 4'
     tags: [name:hoover-j-edgar, name:sullivan-william-c, name:f-j-baumgardner, name:king-martin-luther-jr, name:deloach-cartha, a:place:new-york-city, a:place:alabama, a:place:atlanta]
   - id: cal.1962-09-28.congress
     when: Sept. 28
@@ -10957,12 +10961,17 @@ entries:
     date: 1962-09
     thread: crime-and-hijacking
     also: [assassination]
-    c: By José Aleman's later account, Trafficante tells him in private that President Kennedy is "going to be hit" and will "get what is coming to him" for his efforts to prosecute Hoffa; Trafficante, Aleman understands, not himself the planner, Hoffa to be chiefly involved. Aleman says in 1976 that he reported the remarks to FBI agents in 1962 and 1963; the FBI reports show none, and his contact agent denies being told.
-    n: '[[w.hsca-final-report]], 173–75. To check: JFK Exhibits F-601, F-602 and F-603, V HSCA-JFK Hearings, 311–17; JFK Document 012007 (cited by [[w.hsca-final-report]], 173–75 n.312–24). See [[cal.1963-11-22.assassination]]. Names: Trafficante, Aleman, Kennedy, Hoffa. Check: the day. Made public by the Washington Post in 1976, which [[w.hsca-final-report]], 174 names without its day.'
+    c: By José Aleman's later account, Trafficante tells him in private that President Kennedy is "going to be hit" and will "get what is coming to him" for his efforts to prosecute Hoffa; Trafficante, Aleman understands, not himself the planner, Hoffa to be chiefly involved. Aleman says in 1976 that he reported the remarks to FBI agents in 1962 and 1963; the FBI reports show none, and his contact agent denies being told.{1} Testifying in 1978, afraid of reprisal, Aleman says Trafficante may mean only that Kennedy will be hit by Republican votes in 1964.{2}
+    n: '[[w.hsca-final-report]], 173–75; [[w.hsca-final-report]], 174. To check: JFK Exhibits F-601, F-602 and F-603, V HSCA-JFK Hearings, 311–17; JFK Document 012007 (cited by [[w.hsca-final-report]], 173–75 n.312–24). See [[cal.1963-11-22.assassination]]. Names: Trafficante, Aleman, Kennedy, Hoffa. Check: the day. Made public by the Washington Post in 1976, which [[w.hsca-final-report]], 174 names without its day.'
+    src:
+      c: 7d510b18
+      rows:
+        - 'w.hsca-final-report 173–75: 1'
+        - 'w.hsca-final-report 174: 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): testifying in 1978, Aleman, afraid of reprisal, says Trafficante may have meant only that Kennedy would be hit by Republican votes in 1964; Trafficante denies the account. The committee doubts Trafficante would have hinted at a plot to Aleman, and holds that the talk, if it occurred, was such underworld talk as no specific plan lay behind ([[w.hsca-final-report]], 174–75).'
+        - 'HSCA (1979): Trafficante denies Aleman''s account. The committee doubts Trafficante would have hinted at a plot to Aleman, and holds that the talk, if it occurred, was such underworld talk as no specific plan lay behind ([[w.hsca-final-report]], 174–75).'
     tags: [name:santos-trafficante, name:jose-aleman, name:kennedy-john-f, name:hoffa-james-r]
   - id: cal.1962-09.west-germany
     when: Sept.
@@ -11004,6 +11013,7 @@ entries:
   - id: cal.1962-09.alabama-2
     when: Sept.
     date: 1962-09
+    place: jasper-al
     thread: alabama
     also: [elections-1962]
     c: 'Jasper, into the early hours, Elliott rebuffs Wallace''s threats and offers: "George, you don''t want me because I don''t want you"; "don''t piss on my leg [and tell me it''s raining]."'

@@ -1542,8 +1542,17 @@ entries:
     place: los-angeles
     thread: black-nationalism
     follows: cal.1969-01-17.black-nationalism
-    c: Seventy-five to a hundred armed police raid the home of Ericka Huggins, Jon Huggins's widow, to "avert further violence"; during the raid, by the authors' account, an officer puts a loaded gun to her six-month-old daughter's head and says "You're next."
-    n: '[[w.churchill-cointelpro-papers]], 133. Made public: [[w.churchill-cointelpro-papers]] (1990), 133, after its sources. See [[cal.1969-01-17.black-nationalism]]. Names: Ericka Huggins, Jon Huggins.'
+    c: Seventy-five to a hundred armed police raid the home of Ericka Huggins, Jon Huggins's widow, to "avert further violence";{2} during the raid, by the authors' account, an officer puts a loaded gun to her six-month-old daughter's head and says "You're next."{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.churchill-cointelpro-papers]], 133; [[w.churchill-cointelpro-papers]], 358 n.84. Made public: [[w.churchill-cointelpro-papers]] (1990), 133, after its sources. See [[cal.1969-01-17.black-nationalism]]. Names: Ericka Huggins, Jon Huggins.'
+    src:
+      c: d5e0353d
+      rows:
+        - 'w.churchill-cointelpro-papers 133: 2, 3'
+        - 'w.churchill-cointelpro-papers 358 n.84: 2, 3'
+        - 'via w.churchill-cointelpro-papers 358 n.84: 2, 3'
     tags: [name:ericka-huggins, name:jon-huggins, state:ca, city:los-angeles]
     time_range:
       - 1969-01-18T02:00Z
@@ -1553,6 +1562,7 @@ entries:
   - id: cal.1969-01-17.king
     when: Jan. 17
     date: '1969-01-17'
+    place: washington
     thread: king
     also: [intelligence, civil-rights-the-executive]
     c: Two days before leaving office, Ramsey Clark refuses the FBI's request to wiretap SCLC's telephones.
@@ -2962,8 +2972,14 @@ entries:
     place: washington
     thread: black-nationalism
     also: [intelligence]
-    c: 'Hoover authorizes an anonymous letter to Jeff Fort, care of a Presbyterian church, as from "A black brother you don''t know": the Panthers blame him for blocking their way "and there''s supposed to be a hit out for you."'
+    c: 'Hoover authorizes an anonymous letter to Jeff Fort, care of a Presbyterian church, as from "A black brother you don''t know": the Panthers blame him for blocking their way "and there''s supposed to be a hit out for you."{1}'
     n: 'Director to SAC, Chicago, Jan. 30, 1969 (facsimile in [[w.churchill-cointelpro-papers]], 138). [[w.churchill-cointelpro-papers]], 138; [[w.sen-church-final-report-book-iii]], 42, 42 n.169. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the report''s text has "blocking their thing.". Names: Hoover, Fort, Hampton. Check: the facsimile names no Hampton; the authors, 135, say the letter warned that Hampton had the "hit."'
+    src:
+      c: 2cad9329
+      rows:
+        - 'w.churchill-cointelpro-papers 138: 1'
+        - 'w.sen-church-final-report-book-iii 42, 42 n.169: 1'
+        - 'via w.sen-church-final-report-book-iii 42 n.169b: 1'
     tags: [name:hoover-j-edgar, name:fort-jeff, name:fred-hampton]
   - id: cal.1969-01-30.black-nationalism-2
     when: Jan. 30
@@ -5011,8 +5027,13 @@ entries:
     date: '1969'
     place: new-orleans
     thread: assassination-garrison
-    c: Clay L. Shaw is acquitted.
+    c: Clay L. Shaw is acquitted.{1}
     n: '[[w.hsca-final-report]], 142. See [[cal.1967-03-01.assassination]]. Names: Shaw.'
+    src:
+      c: a764c543
+      rows:
+        - 'w.hsca-final-report 142: 1'
+        - 'via w.hsca-final-report 142 n.185: 1'
     tags: [name:shaw-clay, state:la, city:new-orleans]
   - id: cal.1969.latin-america-chile
     when: '1969'
@@ -5027,12 +5048,13 @@ entries:
     at: before 1969-01
     thread: intelligence
     also: [antisubversion]
-    c: The Bureau learns that the Soviet Union plans to send Gus Hall a gift of stallions and mares, which Hall means to ship to his brother's farm in Minnesota to breed and sell colts for the party; one of Sullivan's men proposes to have them sterilized, Hoover quickly approves, and a veterinarian, not told why, agrees to inject them before they leave the ship in New York.
-    n: '[[w.churchill-cointelpro-papers]], 48, quoting Sullivan; the plan was never carried out, the Soviets never shipping the horses (341 n.49). Made public: Sullivan and Brown, *The Bureau* (1979), as [[w.churchill-cointelpro-papers]], 341 n.49, cites it. To check: Sullivan and Brown, *The Bureau*, 149 (cited by [[w.churchill-cointelpro-papers]], 341 n.49). Names: Hall, Sullivan, Hoover.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Sullivan (1979): "Even though the CPUSA was finished we kept after them" (quoted, [[w.churchill-cointelpro-papers]], 48).'
+    c: The Bureau learns that the Soviet Union plans to send Gus Hall a gift of stallions and mares, which Hall means to ship to his brother's farm in Minnesota to breed and sell colts for the party; one of Sullivan's men proposes to have them sterilized, Hoover quickly approves, and a veterinarian, not told why, agrees to inject them before they leave the ship in New York.{1} By Sullivan's later account, the Bureau keeps after the Communist Party although the party is finished.{2}
+    n: '[[w.churchill-cointelpro-papers]], 48, quoting Sullivan; the plan was never carried out, the Soviets never shipping the horses (341 n.49). [[w.churchill-cointelpro-papers]], 48. Made public: Sullivan and Brown, *The Bureau* (1979), as [[w.churchill-cointelpro-papers]], 341 n.49, cites it. To check: Sullivan and Brown, *The Bureau*, 149 (cited by [[w.churchill-cointelpro-papers]], 341 n.49). Names: Hall, Sullivan, Hoover.'
+    src:
+      c: 630a8d8d
+      rows:
+        - 'w.churchill-cointelpro-papers 48, quoting Sullivan: 1'
+        - 'w.churchill-cointelpro-papers 48: 2'
     tags: [name:gus-hall, name:sullivan-william-c, name:hoover-j-edgar, state:mn, ok:fields-place, a:polity:ussr, a:place:minnesota, a:place:new-york-city]
   - id: cal.1969.students
     when: '1969'
@@ -5083,8 +5105,19 @@ entries:
     date: '1969'
     at: before 1969-03
     thread: king
-    c: By Ray's later charges, the FBI threatens to return his father to a prison he escaped 40 years before and burglarizes his sister Carol Pepper's home, and Foreman tells him Jerry Ray will be arrested for conspiracy unless he pleads and tries to get the family to persuade him. Ray later says he pleads chiefly to be rid of Foreman, trusting neither him nor the public defender.
+    c: By Ray's later charges, the FBI threatens to return his father to a prison he escaped 40 years before and burglarizes his sister Carol Pepper's home, and Foreman tells him Jerry Ray will be arrested for conspiracy unless he pleads and tries to get the family to persuade him.{2} Ray later says he pleads chiefly to be rid of Foreman, trusting neither him nor the public defender.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 322–23. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Pepper, Foreman, Jerry Ray. Check: the days.'
+    src:
+      c: 315c8ffe
+      rows:
+        - 'w.hsca-final-report 322–23: 2, 3'
+        - 'via w.hsca-final-report 322 n.249: 2'
+        - 'via w.hsca-final-report 322 n.250: 2'
+        - 'via w.hsca-final-report 323 n.253: 2'
+        - 'via w.hsca-final-report 323 n.260: 3'
     gloss:
       title: Commentary
       text:
@@ -5095,8 +5128,13 @@ entries:
     date: '1969'
     at: before 1969-03
     thread: king
-    c: Ray later alleges Foreman told him to plead even if innocent, that John J. Hooker Jr., next Governor, would pardon him, that the prosecution would bribe a key witness, that Foreman would try less hard at a trial and that Battle would not let him change lawyers.
+    c: Ray later alleges Foreman told him to plead even if innocent, that John J. Hooker Jr., next Governor, would pardon him, that the prosecution would bribe a key witness, that Foreman would try less hard at a trial and that Battle would not let him change lawyers.{1}
     n: '[[w.hsca-final-report]], 321. Made public: [[w.hsca-final-report]] (1979). Names: Ray, Foreman, Hooker, Battle. Check: the days; the district court, by the Sixth Circuit, found none proved.'
+    src:
+      c: 56455b91
+      rows:
+        - 'w.hsca-final-report 321: 1'
+        - 'via w.hsca-final-report 321 n.241: 1'
     tags: [name:ray-james-earl, name:percy-foreman, name:w-preston-battle, ok:fields-place, name:hooker-john-jay]
   - id: cal.1969.king-7
     when: 1969 and after
@@ -5115,6 +5153,7 @@ entries:
   - id: cal.1969-01.civil-rights-the-executive
     when: Jan.
     date: 1969-01
+    place: washington
     thread: civil-rights-the-executive
     c: With the change of administrations, Jerris Leonard replaces Stephen Pollak as Assistant Attorney General for Civil Rights.
     n: '[[w.hsca-final-report]], 458. Made public: [[w.hsca-final-report]] (1979). Names: Leonard, Pollak.'
@@ -5151,8 +5190,14 @@ entries:
     place: chicago
     thread: black-nationalism
     also: [intelligence]
-    c: Chicago's letter-writing campaign works against the alliances Fred Hampton is building, with the Mau Maus, the Young Lords, the Young Patriots and SDS, his city-wide "Rainbow Coalition."
-    n: '[[w.churchill-cointelpro-papers]], 139. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hampton.'
+    c: Chicago's letter-writing campaign works against the alliances Fred Hampton is building, with the Mau Maus, the Young Lords, the Young Patriots and SDS, his city-wide "Rainbow Coalition."{1}
+    n: '[[w.churchill-cointelpro-papers]], 139; [[w.churchill-cointelpro-papers]], 358 n.90. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hampton.'
+    src:
+      c: 922d9b83
+      rows:
+        - 'w.churchill-cointelpro-papers 139: 1'
+        - 'w.churchill-cointelpro-papers 358 n.90: 1'
+        - 'via w.churchill-cointelpro-papers 358 n.90: 1'
     tags: [name:fred-hampton, state:il, a:place:chicago]
   - id: cal.1969.black-nationalism-3
     when: '1969'
@@ -5232,8 +5277,13 @@ entries:
     at: before 1969-01-20
     thread: welfare
     also: [transition-and-staff]
-    c: 'Before Nixon takes the oath Moynihan lays out an agenda playing to Nixon''s contempt for the welfare bureaucracy: not to abandon the poor but to get past the "service" approach, which he had likened to "feeding the sparrows by feeding the horses".'
+    c: 'Before Nixon takes the oath Moynihan lays out an agenda playing to Nixon''s contempt for the welfare bureaucracy: not to abandon the poor but to get past the "service" approach, which he had likened to "feeding the sparrows by feeding the horses".{1}'
     n: '[[w.carter-politics-of-rage-1995]], 373–74. Made public: Carter, *The Politics of Rage* (1995). Names: Moynihan, Nixon. Check: the month; the book says before the inauguration.'
+    src:
+      c: 70dc8d20
+      rows:
+        - 'w.carter-politics-of-rage-1995 373–74: 1'
+        - 'via w.carter-politics-of-rage-1995 373 n.9: 1'
     tags: [name:moynihan-daniel-patrick, name:nixon-richard-m]
   - id: cal.1969.welfare
     when: '1969'
@@ -5464,8 +5514,14 @@ entries:
     date: '1969'
     thread: students
     also: [war-opposition, black-nationalism]
-    c: The New Left consciously takes up anti-imperialist analysis, joining support of black liberation, opposition to the war and remaking American society, and turns to Marxist theory and alliances with the Black Panthers.
-    n: '[[w.churchill-cointelpro-papers]], 208.'
+    c: The New Left consciously takes up anti-imperialist analysis, joining support of black liberation, opposition to the war and remaking American society, and turns to Marxist theory and alliances with the Black Panthers.{1}
+    n: '[[w.churchill-cointelpro-papers]], 208; [[w.churchill-cointelpro-papers]], 377 n.126.'
+    src:
+      c: e917dad5
+      rows:
+        - 'w.churchill-cointelpro-papers 208: 1'
+        - 'w.churchill-cointelpro-papers 377 n.126: 1'
+        - 'via w.churchill-cointelpro-papers 377 n.126: 1'
   - id: cal.1969.civil-disorders-2
     when: 1969 (to Apr. 1970)
     date: '1969'
@@ -5571,22 +5627,45 @@ entries:
     when: '1969'
     date: '1969'
     thread: students
-    c: A South Carolina Law Enforcement Division agent works up to co-chairman of the SDS chapter in Columbia, S.C., and a Texas state police infiltrator becomes chairman of the University of Texas chapter.
-    n: '[[w.churchill-cointelpro-papers]], 225. Check: the year; the book gives none.'
+    c: A South Carolina Law Enforcement Division agent works up to co-chairman of the SDS chapter in Columbia, S.C., and a Texas state police infiltrator becomes chairman of the University of Texas chapter.{1}
+    n: '[[w.churchill-cointelpro-papers]], 225; [[w.churchill-cointelpro-papers]], 379 n.174; [[w.churchill-cointelpro-papers]], 379 n.175. Check: the year; the book gives none.'
+    src:
+      c: ff18271b
+      rows:
+        - 'w.churchill-cointelpro-papers 225: 1'
+        - 'w.churchill-cointelpro-papers 379 n.174: 1'
+        - 'w.churchill-cointelpro-papers 379 n.175: 1'
+        - 'via w.churchill-cointelpro-papers 379 n.174: 1'
+        - 'via w.churchill-cointelpro-papers 379 n.175: 1'
     tags: [a:place:south-carolina, a:place:columbia, a:place:texas]
   - id: cal.1969.intelligence-11
     when: '1969'
     date: '1969'
     thread: intelligence
-    c: One Chicago police undercover operative admits having given explosives to Weatherman; another, posing as a Weatherman, acknowledges leading an assault on a uniformed sergeant at a demonstration widely publicized as proof of New Left violence.
-    n: '[[w.churchill-cointelpro-papers]], 225. Check: the year; the book gives none.'
+    c: One Chicago police undercover operative admits having given explosives to Weatherman;{2} another, posing as a Weatherman, acknowledges leading an assault on a uniformed sergeant at a demonstration widely publicized as proof of New Left violence.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.churchill-cointelpro-papers]], 225; [[w.churchill-cointelpro-papers]], 379 n.177. Check: the year; the book gives none.'
+    src:
+      c: 2bd31c5d
+      rows:
+        - 'w.churchill-cointelpro-papers 225: 2, 3'
+        - 'w.churchill-cointelpro-papers 379 n.177: 2, 3'
+        - 'via w.churchill-cointelpro-papers 379 n.177: 2, 3'
     tags: [a:place:chicago]
   - id: cal.1969.intelligence-12
     when: '1969'
     date: '1969'
     thread: intelligence
-    c: A Chicago policeman who infiltrated New Left groups admits before a grand jury that he used his high position in one to advocate shooting police, and showed where snipers in downtown Chicago could cause the most police casualties.
-    n: '[[w.churchill-cointelpro-papers]], 225. Check: the year; the book gives none.'
+    c: A Chicago policeman who infiltrated New Left groups admits before a grand jury that he used his high position in one to advocate shooting police, and showed where snipers in downtown Chicago could cause the most police casualties.{1}
+    n: '[[w.churchill-cointelpro-papers]], 225; [[w.churchill-cointelpro-papers]], 379 n.178. Check: the year; the book gives none.'
+    src:
+      c: 7dc2cfab
+      rows:
+        - 'w.churchill-cointelpro-papers 225: 1'
+        - 'w.churchill-cointelpro-papers 379 n.178: 1'
+        - 'via w.churchill-cointelpro-papers 379 n.178: 1'
     tags: [a:place:chicago]
   - id: cal.1969.intelligence-13
     when: '1969'
@@ -5601,13 +5680,14 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition]
-    c: During the inaugural demonstrations the Washington office, finding the National Mobilization Committee's marshals on walkie-talkies, feeds them misinformation on the same citizen band and, posing as a Mobilization unit, countermands their orders.
-    n: '[[w.sen-church-final-report-book-iii]], 31–32 & n.138. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Washington Field Office, memorandum, Jan. 10, 1969 (cited by [[w.sen-church-final-report-book-iii]], 31–32 & n.138). Check: the day.'
-    gloss:
-      title: Commentary
-      text:
-        - Egil Krogh told the Committee staff (1975) that he coordinated law enforcement in the District and had the marshals' cooperation for an orderly demonstration, through the same walkie-talkies the Bureau was disrupting ([[w.sen-church-final-report-book-iii]], 32 n.138).
-    tags: [city:washington, a:place:washington]
+    c: During the inaugural demonstrations the Washington office, finding the National Mobilization Committee's marshals on walkie-talkies, feeds them misinformation on the same citizen band and, posing as a Mobilization unit, countermands their orders.{1} By Egil Krogh's later account to the committee staff, Krogh coordinates law enforcement in the District and gains the marshals' cooperation for an orderly demonstration, through the same walkie-talkies the Bureau is disrupting.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 31–32 & n.138; [[w.sen-church-final-report-book-iii]], 32 n.138. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Washington Field Office, memorandum, Jan. 10, 1969 (cited by [[w.sen-church-final-report-book-iii]], 31–32 & n.138). Check: the day. Names: Krogh.'
+    src:
+      c: 0d13ca0a
+      rows:
+        - 'w.sen-church-final-report-book-iii 31–32 & n.138: 1'
+        - 'w.sen-church-final-report-book-iii 32 n.138: 2'
+    tags: [city:washington, a:place:washington, name:krogh-egil]
   - id: cal.1969-01.intelligence-3
     when: Jan.
     date: 1969-01

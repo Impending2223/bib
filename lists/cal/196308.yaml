@@ -665,6 +665,7 @@ entries:
   - id: cal.1963-08-02.king
     when: Aug. 2
     date: '1963-08-02'
+    place: washington
     thread: king
     also: [antisubversion, robert-kennedy]
     c: Hoover resubmits the report with a letter citing his letters of Feb. 14, 1962, and July 17, 1963, which, he writes, show that Levison has characterized King (the words deleted by the FBI).
@@ -2437,15 +2438,27 @@ entries:
     place: new-orleans
     thread: assassination
     also: [cuba]
-    c: Canal Street, New Orleans. Oswald carries a pro-Castro sign and hands out literature; Bringuier, with his own anti-Castro sign, Hernandez and Cruz demonstrates against him, shouting that he is a traitor and a Communist, in a city whose Cubans are mostly anti-Castro. A scuffle; police arrest all, and Oswald spends the night in jail. Frank Bartes, delegate of the Cuban Revolutionary Council, is there too.{1} A man connected to Charles Murret, an associate of two of Marcello's syndicate deputies, Nofio Pecora one, arranges his bail.{2}
+    c: Canal Street, New Orleans.{3} Oswald carries a pro-Castro sign and hands out literature;{4} Bringuier, with his own anti-Castro sign, Hernandez and Cruz demonstrates against him, shouting that he is a traitor and a Communist, in a city whose Cubans are mostly anti-Castro.{6} A scuffle; police arrest all, and Oswald spends the night in jail.{8} Frank Bartes, delegate of the Cuban Revolutionary Council, is there too.{9} A man connected to Charles Murret, an associate of two of Marcello's syndicate deputies, Nofio Pecora one, arranges his bail.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '7'
+      '9': '7'
     n: '[[w.hsca-final-report]], 141; [[w.hsca-final-report]], 170; [[w.hsca-final-report]], 53; [[w.hsca-final-report]], 98. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bringuier, Hernandez, Cruz, Bartes, Murret, Marcello, Pecora.'
     src:
       c: 8a69b665
       rows:
-        - 'w.hsca-final-report 141: 1'
+        - 'w.hsca-final-report 141: 3, 4, 6, 8, 9'
         - 'w.hsca-final-report 170: 2'
-        - 'w.hsca-final-report 53: 1, 2'
-        - 'w.hsca-final-report 98: 1, 2'
+        - 'w.hsca-final-report 53: 3, 4, 6, 8, 9, 2'
+        - 'w.hsca-final-report 98: 3, 4, 6, 8, 9, 2'
+        - 'via w.hsca-final-report 141 n.161: 4'
+        - 'via w.hsca-final-report 141 n.162: 6'
+        - 'via w.hsca-final-report 141 n.163: 6'
+        - 'via w.hsca-final-report 141 n.168: 9'
     tags: [name:oswald-lee-harvey, name:carlos-bringuier, name:celso-hernandez, name:miguel-cruz, name:frank-bartes, state:la, city:new-orleans, ok:fields-time, ok:fields-place, name:charles-murret, name:carlos-marcello, name:nofio-pecora, a:place:new-orleans, a:polity:cu]
   - id: cal.1963-08-10.republican-party
     when: Aug. 10
@@ -3157,8 +3170,19 @@ entries:
     also: [cuba]
     follows:
       - cal.1963-08-09.assassination
-    c: Oswald pleads guilty to disturbing the peace and is fined $10; the anti-Castro Cubans are not charged. Bartes appears in court with Bringuier; by Bartes's account the reporters surround Oswald for a statement after the hearing, and Bartes argues with them and Oswald that the Cubans get no chance to give their views.
+    c: Oswald pleads guilty to disturbing the peace and is fined $10; the anti-Castro Cubans are not charged.{2} Bartes appears in court with Bringuier;{3} by Bartes's account the reporters surround Oswald for a statement after the hearing, and Bartes argues with them and Oswald that the Cubans get no chance to give their views.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 141. See [[cal.1963-11-22.assassination]]. Names: Oswald, Bartes, Bringuier.'
+    src:
+      c: 1e1c5050
+      rows:
+        - 'w.hsca-final-report 141: 2, 3, 4'
+        - 'via w.hsca-final-report 141 n.169: 3'
+        - 'via w.hsca-final-report 141 n.170: 4'
+        - 'via w.hsca-final-report 141 n.171: 4'
     tags: [name:oswald-lee-harvey, name:frank-bartes, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
   - id: cal.1963-08-13.king
     when: Aug. 13
@@ -5290,6 +5314,7 @@ entries:
   - id: cal.1963-08-20.king
     when: Aug. 20
     date: '1963-08-20'
+    place: washington
     thread: king
     also: [robert-kennedy, antisubversion]
     c: 'Evans to Belmont: Robert Kennedy asks to be kept closely informed of O''Dell''s contact with King. Justice advisers differ: the Civil Rights Division thinks nothing need be done; Andrew Oehmann, his executive assistant, that there is ample evidence of a continuing relationship King is trying to conceal.'
@@ -5573,11 +5598,21 @@ entries:
   - id: cal.1963-08-21.assassination-2
     when: Aug. 21–Sept. 17
     date: '1963-08-21'
+    place: new-orleans
     thread: assassination
     follows:
       - cal.1963-08-21.assassination
-    c: Oswald largely drops from sight; he writes to left-wing political organizations, and by Marina Oswald's account spends his free time reading and practicing with his rifle.
+    c: Oswald largely drops from sight;{2} he writes to left-wing political organizations, and by Marina Oswald's account spends his free time reading and practicing with his rifle.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 142. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at p. 730, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Marina Oswald. Check: the days.'
+    src:
+      c: a2577502
+      rows:
+        - 'w.hsca-final-report 142: 2, 3'
+        - 'via w.hsca-final-report 142 n.180: 3'
+        - 'via w.hsca-final-report 142 n.181: 3'
     tags: [name:oswald-lee-harvey, name:oswald-marina, ok:fields-place]
   - id: cal.1963-08-22.open-housing
     when: Aug. 22
@@ -9793,8 +9828,17 @@ entries:
       - clinton-la
     thread: assassination
     also: [civil-rights-organizations]
-    c: By six Clinton, La., witnesses, Oswald seeks work at East Louisiana State Hospital at nearby Jackson and, apparently told the job turns on his registering to vote, goes to Clinton to register, with no record that he does; he calls himself "Oswald" and shows his Marine discharge papers. Some say two older men with him are Ferrie and Clay Shaw.
+    c: By six Clinton, La., witnesses, Oswald seeks work at East Louisiana State Hospital at nearby Jackson and, apparently told the job turns on his registering to vote, goes to Clinton to register, with no record that he does;{2} he calls himself "Oswald" and shows his Marine discharge papers. Some say two older men with him are Ferrie and Clay Shaw.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 142–43, 145. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Oswald, Ferrie, Shaw.'
+    src:
+      c: '51409278'
+      rows:
+        - 'w.hsca-final-report 142–43, 145: 2, 3'
+        - 'via w.hsca-final-report 142 n.188: 2'
+        - 'via w.hsca-final-report 142 n.189: 2'
     gloss:
       title: Commentary
       text:

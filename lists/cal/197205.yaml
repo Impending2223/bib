@@ -114,6 +114,7 @@ entries:
   - id: cal.1972-05-10.assassination
     when: May 10
     date: '1972-05-10'
+    place: cadillac-mi
     thread: assassination
     also: [elections-1972]
     c: At a flat rally in Cadillac Bremer stands and shouts to stir the crowd, but with the front rows roped off he is some 35 feet away, "Too far to risk."
@@ -138,13 +139,14 @@ entries:
   - id: cal.1972-05-15.elections-1972-2
     when: May 15
     date: '1972-05-15'
+    place: wheaton-md
     thread: elections-1972
     also: [assassination]
     follows:
       - cal.1972-05-15.elections-1972
     c: At Wheaton students throw pennies, soap and tomatoes, and a young woman shouts obscenities; Wallace jokes them off. Bremer cheers and asks a policeman to get Wallace to shake his hand; Laurens Pierce of CBS asks if he has not filmed him before, and Bremer shakes his head and walks off.
     n: '[[w.carter-politics-of-rage-1995]], 435–36. To check: Wallace, *Stand Up for America*, 5–6; *Newsweek*, May 29, 1972, 21; *Milwaukee Journal*, May 17, 1972 (cited by [[w.carter-politics-of-rage-1995]], 436 n.96, 436 n.97, 436 n.98). Names: Wallace, Bremer, Pierce.'
-    tags: [state:al, name:wallace-george-c, name:arthur-bremer, name:laurens-pierce]
+    tags: [state:al, name:wallace-george-c, name:arthur-bremer, name:laurens-pierce, ok:state-tag]
   - id: cal.1972-05-15.assassination
     when: May 15
     date: '1972-05-15'
@@ -161,6 +163,7 @@ entries:
   - id: cal.1972-05-15.assassination-2
     when: May 15
     date: '1972-05-15'
+    place: hyattsville-md
     thread: assassination
     follows:
       - cal.1972-05-15.assassination
@@ -580,8 +583,10 @@ entries:
     when: May
     date: 1972-05
     thread: assassination
-    c: Cornelia Wallace first blames the attempt on a "very Communist liberal element" among McGovern's supporters.
+    c: Cornelia Wallace first blames the attempt on a "very Communist liberal element" among McGovern's supporters.{1} By her later account, watching the Eagleton debacle and the collapse of the Democratic campaign, she comes to think that "McGovern in a sense was done in, too. And the man that ended up President was Richard Nixon. So I don't know."{2}
     n: '[[w.carter-politics-of-rage-1995]], 452. To check: *Christian Science Monitor*, Nov. 24, 1975 (cited by [[w.carter-politics-of-rage-1995]], 452 n.5). See [[cal.1972-05.elections-1972]]. Names: Cornelia Wallace, McGovern. Check: the date; the book says at first, by a later interview.'
-    gloss:
-      - 'Cornelia Wallace (1975): watching Eagleton''s debacle and McGovern''s collapse, she came to think McGovern was "done in, too", the man who ended up President being Richard Nixon: "So I don''t know" ([[w.carter-politics-of-rage-1995]], 452).'
+    src:
+      c: 11f1ccb8
+      rows:
+        - 'w.carter-politics-of-rage-1995 452: 1, 2'
     tags: [state:al, name:cornelia-wallace, name:mcgovern-george]

@@ -4228,6 +4228,7 @@ entries:
         - 'w.report-of-the-department 123: 1, 2, 3'
         - 'w.churchill-cointelpro-papers 96: 1, 2, 3'
         - 'w.sen-church-final-report-book-iii 95: 4'
+        - 'via w.sen-church-final-report-book-iii 95 n.62: 4'
     tags: [name:kennedy-robert-f, name:levison-stanley-d, name:king-martin-luther-jr, name:hoover-j-edgar]
     time_range:
       - 1962-01-08T14:00Z
@@ -22289,8 +22290,16 @@ entries:
     when: 1962–63
     date: '1962'
     thread: cuba
-    c: Army intelligence takes an operational interest in Veciana as a source on Alpha 66; he complies, hoping for funds and weapons in return. By his account their only tie to Bishop is that he keeps Bishop informed of the contacts.
+    c: Army intelligence takes an operational interest in Veciana as a source on Alpha 66; he complies, hoping for funds and weapons in return.{2} By his account their only tie to Bishop is that he keeps Bishop informed of the contacts.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 136. Made public: [[w.hsca-final-report]] (1979). Names: Veciana. Check: the years, taken from Alpha 66''s.'
+    src:
+      c: f627ef19
+      rows:
+        - 'w.hsca-final-report 136: 2, 3'
+        - 'via w.hsca-final-report 136 n.87: 3'
     tags: [name:antonio-veciana-blanch, name:maurice-bishop, a:polity:cu]
   - id: cal.1962.cuba-2
     when: '1962'
@@ -22305,8 +22314,19 @@ entries:
     at: before 1962-01
     place: new-orleans
     thread: cuba
-    c: Arcacha is relieved of his Council post and leaves New Orleans; Luis Rabel succeeds him, holding it from January to October; by Rabel's account he goes to the Newman Building only to remove materials Arcacha left there.
+    c: Arcacha is relieved of his Council post and leaves New Orleans;{2} Luis Rabel succeeds him, holding it from January to October;{4} by Rabel's account he goes to the Newman Building only to remove materials Arcacha left there.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
     n: '[[w.hsca-final-report]], 144 (by Arcacha''s and Rabel''s accounts). Made public: [[w.hsca-final-report]] (1979). Names: Arcacha, Rabel.'
+    src:
+      c: 3b8caeb4
+      rows:
+        - 'w.hsca-final-report 144: ?'
+        - 'via w.hsca-final-report 144 n.210: 2'
+        - 'via w.hsca-final-report 144 n.208: 4'
     tags: [name:sergio-arcacha-smith, name:luis-rabel, state:la, city:new-orleans, a:place:new-orleans, a:polity:cu]
   - id: cal.1962.congo-lumumba
     when: '1962'
@@ -22406,8 +22426,9 @@ entries:
     n: '[[w.akten-zur-auswartigen-politik]], no. 99, 502. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the Israeli memorandum, B 81 (Referat V 2), Bd. 518 (cited there). Names: Starke. Check: the place.'
     tags: [name:heinz-starke, ok:fields-place, a:polity:il, a:place:bonn]
   - id: cal.1962.africa-6
-    when: '1962'
+    when: 1962, before Sept.
     date: '1962'
+    at: before 1962-09
     thread: africa
     also: [tunisia]
     c: The conference of independent African states at Tunis, due in September 1962, is put off to January 1963.
@@ -22544,8 +22565,17 @@ entries:
     date: '1962'
     thread: alabama
     also: [governors, elections-1962]
-    c: 'In the governor''s race Wallace turns to Asa Carter, radio announcer and Klan organizer, when he wants a stir: "write me something a little fiery." Carter keeps out of sight but speaks to Klan rallies.'
+    c: 'In the governor''s race Wallace turns to Asa Carter, radio announcer and Klan organizer, when he wants a stir: "write me something a little fiery."{2} Carter keeps out of sight but speaks to Klan rallies.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.carter-politics-of-rage-1995]], 10, 106–07. Names: Wallace, Carter, Shelton.'
+    src:
+      c: 792b6370
+      rows:
+        - 'w.carter-politics-of-rage-1995 10, 106–07: 2, 3'
+        - 'via w.carter-politics-of-rage-1995 107 n.158a: 3'
+        - 'via w.carter-politics-of-rage-1995 107 n.158b: 3'
     gloss:
       - 'Robert Shelton (recollection): Carter "would get the crowds all churned up. He was really good at doing that" ([[w.carter-politics-of-rage-1995]], 107).'
     tags: [name:wallace-george-c, name:carter-asa, name:shelton-robert-m, state:al]
@@ -22705,8 +22735,17 @@ entries:
     when: 1962–63
     date: '1962'
     thread: civil-rights-the-executive
-    c: 'The administration''s civil rights policies draw the dogged opposition of Southern segregationists; Black leaders criticize the President for not pressing change harder. King: "This administration has outstepped all previous ones in the breadth of its civil rights activity. Yet the movement, instead of breaking out into the open plains of progress, remains constricted and confirmed. A sweeping revolutionary force is pressed into a narrow tunnel."'
+    c: 'The administration''s civil rights policies draw the dogged opposition of Southern segregationists;{2} Black leaders criticize the President for not pressing change harder.{3} King: "This administration has outstepped all previous ones in the breadth of its civil rights activity. Yet the movement, instead of breaking out into the open plains of progress, remains constricted and confirmed. A sweeping revolutionary force is pressed into a narrow tunnel."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 32. Names: King, Kennedy. Check: the date and place of King''s statement, which the page does not give; "confirmed" is as printed.'
+    src:
+      c: 4b8921e6
+      rows:
+        - 'w.hsca-final-report 32: 2, 3, 4'
+        - 'via w.hsca-final-report 32 n.7: 3'
     tags: [name:king-martin-luther-jr, name:kennedy-john-f]
   - id: cal.1962.elections-1962-22
     when: '1962'
@@ -22790,6 +22829,7 @@ entries:
   - id: cal.1962.assassination-2
     when: 1962–63
     date: '1962'
+    at: after 1962-06-14
     thread: assassination
     c: Back in the United States, Oswald subscribes to *The Worker* and *The Militant*, corresponds openly with the Communist Party and the Socialist Workers Party and with the Fair Play for Cuba Committee's national office, and presses Marxist views even on those likely to oppose them.
     n: '[[w.hsca-final-report]], 62. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at the report''s note, prints it. Names: Oswald.'
@@ -22855,6 +22895,7 @@ entries:
   - id: cal.1962.assassination-4
     when: '1962'
     date: '1962'
+    at: before 1962-06-14
     place: moscow
     thread: assassination
     also: [soviet-union]

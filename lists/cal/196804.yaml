@@ -760,13 +760,17 @@ entries:
     when: Apr. 2
     date: '1968-04-02'
     thread: king
-    c: The FBI asks Ramsey Clark again to tap or bug King, the last of repeated requests; refused, by Clark's account to Navasky.{1} The request is for surveillance of SCLC's headquarters in Atlanta.{2}
+    c: The FBI asks Ramsey Clark again to tap or bug King, the last of repeated requests;{3} refused, by Clark's account to Navasky.{4} The request is for surveillance of SCLC's headquarters in Atlanta.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.navasky-kennedy-justice]], 147; [[w.hsca-final-report]], 414 fn.7, 416. Names: Clark, Martin Luther King. Check: the day; Navasky: "two days before Dr. King''s murder."'
     src:
       c: 0536a711
       rows:
-        - 'w.navasky-kennedy-justice 147: 1'
+        - 'w.navasky-kennedy-justice 147: 3, 4'
         - 'w.hsca-final-report 414 fn.7, 416: 2'
+        - 'via w.hsca-final-report 416 n.46: 4, 2'
     tags: [name:clark-ramsey, name:king-martin-luther-jr, a:place:atlanta]
     time_range:
       - 1968-04-02T14:00Z
@@ -1669,14 +1673,19 @@ entries:
     time_approx: true
     place: memphis
     thread: king-memphis
-    c: 'Memphis. Inspector G. P. Tines sends two black plainclothes officers, Detective Edward E. Redditt and Patrolman Willie B. Richmond, to the airport to keep King under surveillance; Assistant Chief W. P. Huston orders a four-man security detail under Inspector Don H. Smith. At the airport Mrs. Thomas Matthews, come to meet King, points at Redditt and says she will get him. Asked where the party is going, Lawson tells Smith: "We have not fully made up our minds."{1}'
-    n: '[[w.report-of-the-department]], 26–27 (the four-man detail followed King to the Lorraine about 11:20 and to Centenary Methodist Church about 12:05); [[w.hsca-final-report]], 281 (King, Abernathy and Lee arrive Apr. 3; not the police detail); [[w.hsca-final-report]], 289, 298 (King returns Apr. 3; Kyles hears room 306 on the radio); [[w.hsca-final-report]], 417–18. Made public: [[w.report-of-the-department]] (1977). To check: G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 26). Names: Tines, Redditt, Richmond, Huston, Don Smith, Thomas Matthews, James Lawson, King.'
+    c: 'Memphis. Inspector G. P. Tines sends two black plainclothes officers, Detective Edward E. Redditt and Patrolman Willie B. Richmond, to the airport to keep King under surveillance;{2} Assistant Chief W. P. Huston orders a four-man security detail under Inspector Don H. Smith.{3} At the airport Mrs. Thomas Matthews, come to meet King, points at Redditt and says she will get him. Asked where the party is going, Lawson tells Smith: "We have not fully made up our minds."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.report-of-the-department]], 26–27 (the four-man detail followed King to the Lorraine about 11:20 and to Centenary Methodist Church about 12:05); [[w.hsca-final-report]], 281 (King, Abernathy and Lee arrive Apr. 3; not the police detail); [[w.hsca-final-report]], 289, 298 (King returns Apr. 3; Kyles hears room 306 on the radio); [[w.hsca-final-report]], 417–18. Made public: [[w.report-of-the-department]] (1977). Check: [[w.hsca-final-report]], 417, calls Huston Chief of Detectives. To check: G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 26). Names: Tines, Redditt, Richmond, Huston, Don Smith, Thomas Matthews, James Lawson, King.'
     src:
       c: a4122624
       rows:
         - 'w.report-of-the-department 26–27: ?'
         - 'w.hsca-final-report 289, 298: ?'
-        - 'w.hsca-final-report 417–18: 1'
+        - 'w.hsca-final-report 417–18: 2, 3, 4'
+        - 'via w.hsca-final-report 417 n.48: 3'
     tags: [name:lawson-james-m-jr, name:king-martin-luther-jr, name:mrs-thomas-matthews, name:g-p-tines, name:edward-e-redditt, name:w-p-huston, name:don-h-smith, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-03.king-memphis-6
@@ -1783,8 +1792,21 @@ entries:
     date: '1968-04-03'
     place: memphis
     thread: king
-    c: Memphis. By Ray's account Raoul meets him at the New Rebel Motel at night; he gives Raoul the rifle, and they agree he is to rent a room on South Main Street as John Willard. He writes the name on a slip for Raoul, who may take the room if he arrives first, or be in the grill downstairs.
+    c: Memphis.{2} By Ray's account Raoul meets him at the New Rebel Motel at night;{3} he gives Raoul the rifle, and they agree he is to rent a room on South Main Street as John Willard.{5} He writes the name on a slip for Raoul, who may take the room if he arrives first, or be in the grill downstairs.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 294, 306, 309. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-03.king-2]]. Names: Ray, Raoul.'
+    src:
+      c: 15ec9e0b
+      rows:
+        - 'w.hsca-final-report 294, 306, 309: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 294 n.37: 5'
+        - 'via w.hsca-final-report 309 n.148: 3, 5'
+        - 'via w.hsca-final-report 309 n.149: 6'
     tags: [name:ray-james-earl, name:raoul, a:place:memphis]
     time_range:
       - 1968-04-04T04:00Z
@@ -1804,8 +1826,22 @@ entries:
     place: memphis
     thread: king-memphis
     part_of: cal.1968-04-03.king-memphis-5
-    c: Memphis. The police offer the security detail, apparently on their own, after the violence of Mar. 28; neither King nor his party, so far as appears, asks for it. Mrs. Matthews tells the police none was requested, and Redditt is told the party does not want protection.
+    c: Memphis.{2} The police offer the security detail, apparently on their own, after the violence of Mar. 28;{3} neither King nor his party, so far as appears, asks for it.{5} Mrs. Matthews tells the police none was requested, and Redditt is told the party does not want protection.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 417. Made public: [[w.hsca-final-report]] (1979). Names: Redditt, Matthews, King.'
+    src:
+      c: 5f3add55
+      rows:
+        - 'w.hsca-final-report 417: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 417 n.49a: 3, 5'
+        - 'via w.hsca-final-report 417 n.49b: 3, 5'
+        - 'via w.hsca-final-report 417 n.52a: 6'
+        - 'via w.hsca-final-report 417 n.52b: 6'
     tags: [name:edward-e-redditt, name:mrs-thomas-matthews, name:king-martin-luther-jr, city:memphis, state:tn, a:place:memphis]
   - id: cal.1968-04-03.maryland
     when: Apr. 3
@@ -2501,13 +2537,17 @@ entries:
     time_approx: true
     place: memphis
     thread: king-memphis
-    c: 'Memphis. Police Tactical Unit 10, three cars and twelve men under Lieutenant Judson E. Ghormley, resting at Fire Station No. 2 from about 5:50 p.m., run toward the shot. A deputy finds at Canipe''s Amusement, 424 South Main Street, a blanket-wrapped bundle: a blue suitcase and a Browning rifle box with a foot of barrel showing. Guy Canipe says a white man dropped it a minute or two before and ran south; a white Mustang then drove off fast.{1} The radio traffic from 6:03.{2}'
+    c: 'Memphis. Police Tactical Unit 10, three cars and twelve men under Lieutenant Judson E. Ghormley, resting at Fire Station No. 2 from about 5:50 p.m., run toward the shot. A deputy finds at Canipe''s Amusement, 424 South Main Street, a blanket-wrapped bundle: a blue suitcase and a Browning rifle box with a foot of barrel showing. Guy Canipe says a white man dropped it a minute or two before and ran south;{3} a white Mustang then drove off fast.{4} The radio traffic from 6:03.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.report-of-the-department]], 40–46 (38 police units in the area, ten police cars near the Lorraine; a white man at the bathroom window of the rooming house; two footprints in the alley, cast and never identified); [[w.hsca-final-report]], 425–26. Made public: [[w.report-of-the-department]] (1977). To check: Interview of former Inspector Nevelyn E. Zachary, Sept. 15, 1976 (cited by [[w.report-of-the-department]], 46). Names: Ghormley, Canipe, King.'
     src:
       c: cd64fbad
       rows:
-        - 'w.report-of-the-department 40–46: 1'
-        - 'w.hsca-final-report 425–26: 1, 2'
+        - 'w.report-of-the-department 40–46: 3, 4'
+        - 'w.hsca-final-report 425–26: 3, 4, 2'
+        - 'via w.hsca-final-report 426 n.161: 4, 2'
     tags: [name:king-martin-luther-jr, name:judson-e-ghormley, a:place:memphis, name:guy-canipe]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-memphis-8
@@ -2798,13 +2838,32 @@ entries:
     time_approx: true
     place: memphis
     thread: king
-    c: Memphis. By Ray's account he meets Raoul at Jim's Grill; between 3 and 4 p.m. he parks in a commercial lot, asks the way at least three times, stops in the tavern and registers as John Willard, and they go to the room, the last he sees of Raoul. Raoul has him buy binoculars with infrared attachments; the York Arms clerk has none and suggests an Army surplus store; he buys ordinary ones and takes them to Raoul.
-    n: '[[w.hsca-final-report]], 306, 309–10. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-04.king-2]]. Names: Ray, Raoul.'
+    c: Memphis.{2} By Ray's account he meets Raoul at Jim's Grill;{3} between 3 and 4 p.m. he parks in a commercial lot, asks the way at least three times, stops in the tavern and registers as John Willard, and they go to the room, the last he sees of Raoul.{5} Raoul has him buy binoculars with infrared attachments;{7} the York Arms clerk has none and suggests an Army surplus store;{9} he buys ordinary ones and takes them to Raoul.{10} The York Arms clerk, Ralph Carpenter, tells the committee later that Ray says nothing about infrared attachments.{11}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
+      '9': '8'
+      '10': '8'
+    n: '[[w.hsca-final-report]], 306, 309–10; [[w.hsca-final-report]], 310. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-04.king-2]]. Names: Ray, Raoul, Ralph Carpenter.'
+    src:
+      c: 90fe300c
+      rows:
+        - 'w.hsca-final-report 306, 309–10: 2, 3, 5, 7, 9, 10'
+        - 'via w.hsca-final-report 306 n.123: 3'
+        - 'via w.hsca-final-report 309 n.150: 5'
+        - 'via w.hsca-final-report 310 n.152: 7'
+        - 'via w.hsca-final-report 310 n.153: 9, 10'
+        - 'w.hsca-final-report 310: 11'
     gloss:
       title: Commentary
       text:
-        - 'The House committee (1979): the York Arms clerk says Ray said nothing of infrared attachments; the story that he went in without asking after Raoul is illogical ([[w.hsca-final-report]], 310).'
-    tags: [name:ray-james-earl, name:raoul, a:place:memphis]
+        - 'The House committee (1979): the story that he went in without asking after Raoul is illogical ([[w.hsca-final-report]], 310).'
+    tags: [name:ray-james-earl, name:raoul, a:place:memphis, name:ralph-carpenter]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-20
     when: Apr. 4
@@ -2813,8 +2872,24 @@ entries:
     time_approx: true
     place: memphis
     thread: king
-    c: Memphis. By Ray's account, finding a police roadblock by the rooming house, he leaves in fear of police and of trouble with Raoul's gunrunning, south for New Orleans to telephone Raoul's associates. South of Memphis the radio tells of an attempt on King, to which he pays little heed; some 15 minutes later, that police seek a man in a white Mustang. He turns east for Atlanta, throws out everything in the car, camera gear too, and drives on without stopping.
+    c: Memphis.{2} By Ray's account, finding a police roadblock by the rooming house, he leaves in fear of police and of trouble with Raoul's gunrunning, south for New Orleans to telephone Raoul's associates.{3} South of Memphis the radio tells of an attempt on King, to which he pays little heed;{5} some 15 minutes later, that police seek a man in a white Mustang.{7} He turns east for Atlanta, throws out everything in the car, camera gear too, and drives on without stopping.{8}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[[w.hsca-final-report]], 300–01. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-05.king-6]]. Names: Ray, Raoul, King.'
+    src:
+      c: 159456f5
+      rows:
+        - 'w.hsca-final-report 300–01: 2, 3, 5, 7, 8'
+        - 'via w.hsca-final-report 300 n.84: 3'
+        - 'via w.hsca-final-report 300 n.85: 5'
+        - 'via w.hsca-final-report 301 n.86: 7'
+        - 'via w.hsca-final-report 301 n.87: 8'
     gloss:
       title: Commentary
       text:
@@ -2844,8 +2919,20 @@ entries:
     time_approx: true
     place: memphis
     thread: king
-    c: 'Memphis. At the rooming house after the shot: a dresser pushed from before the window of Room 5-B and a chair drawn up to it; a slight indentation in the bathroom windowsill, which police take for a rifle barrel''s and the FBI cannot confirm; scuff marks in the bathtub, apparently from shoes.'
+    c: 'Memphis.{2} At the rooming house after the shot: a dresser pushed from before the window of Room 5-B and a chair drawn up to it;{3} a slight indentation in the bathroom windowsill, which police take for a rifle barrel''s and the FBI cannot confirm;{5} scuff marks in the bathtub, apparently from shoes.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 292, 299. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-04.king-2]].'
+    src:
+      c: ce84d6ce
+      rows:
+        - 'w.hsca-final-report 292, 299: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 299 n.80: 3'
+        - 'via w.hsca-final-report 292 n.31: 5'
     gloss:
       title: Commentary
       text:
@@ -2860,8 +2947,22 @@ entries:
     place: memphis
     thread: king
     also: [king-memphis]
-    c: Canipe's Amusement Co., 424 South Main. Bernell Finley, shopping, hears a sound like a backfire, sees a man pass, a bundle in the entrance, his profile hurrying off, then tires screech and a white Mustang leave the curb. Julius Graham sees a white Mustang pass north; Guy Canipe hears a thud and glimpses a dark-skinned white man.
+    c: Canipe's Amusement Co., 424 South Main.{2} Bernell Finley, shopping, hears a sound like a backfire and sees a man pass, a bundle in the entrance and the man's profile hurrying off; then he hears tires screech and sees a white Mustang leave the curb.{3} Julius Graham sees a white Mustang pass north;{5} Guy Canipe hears a thud and glimpses a dark-skinned white man.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 294–95. Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-04.king-2]]. Names: Finley, Graham, Canipe.'
+    src:
+      c: da4dc473
+      rows:
+        - 'w.hsca-final-report 294–95: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 294 n.41: 3'
+        - 'via w.hsca-final-report 294 n.42: 3'
+        - 'via w.hsca-final-report 295 n.46: 5'
+        - 'via w.hsca-final-report 295 n.43: 6'
     tags: [name:bernell-finley, name:julius-graham, name:guy-canipe]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-12
@@ -2883,8 +2984,22 @@ entries:
     place: memphis
     thread: king
     also: [king-memphis]
-    c: 'Memphis. Soon after the shot Lieutenant Glynn King and Captain R. L. Williams question Grace Walden, Stephens''s common-law wife, in 6-B: the man in 5-B went back and forth to the bathroom, was in it two minutes before the shot and ran to the front; sick in bed, she did not see him. That evening at headquarters, and to the FBI on Apr. 5 and 24, she does not claim to have seen anyone flee. She has arrests and convictions since 1942.'
+    c: 'Memphis.{2} Soon after the shot Lieutenant Glynn King and Captain R. L. Williams question Grace Walden, Stephens''s common-law wife, in 6-B: the man in 5-B went back and forth to the bathroom, was in it two minutes before the shot and ran to the front;{3} sick in bed, she did not see him.{5} That evening at headquarters, and to the FBI on Apr. 5 and 24, she does not claim to have seen anyone flee.{7} She has arrests and convictions since 1942.{8}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[[w.hsca-final-report]], 311–12. Made public: [[w.hsca-final-report]] (1979). Names: Walden, King, Williams, Stephens. Check: the arrests are for drunkenness, drunk driving and other offenses.'
+    src:
+      c: d8305609
+      rows:
+        - 'w.hsca-final-report 311–12: 2, 3, 5, 7, 8'
+        - 'via w.hsca-final-report 312 n.162: 3, 5'
+        - 'via w.hsca-final-report 312 n.163: 7'
     gloss:
       title: Commentary
       text:
@@ -2896,8 +3011,20 @@ entries:
     date: '1968-04-04'
     place: memphis
     thread: king
-    c: Memphis. By the account of Wayne Chastain, a newspaper reporter, Walden that night tells him she saw a man come out of the bathroom with "a military jacket with a box." An account given the committee has her describing him as short and wiry, salt-and-pepper hair, plaid shirt and army jacket, before the police come. No Memphis paper prints it in the days after.
-    n: '[[w.hsca-final-report]], 311. Made public: [[w.hsca-final-report]] (1979). Names: Chastain, Walden. Check: the second is testimony of Duncan Ragsdale (649 n.158).'
+    c: Memphis.{2} By the account of Wayne Chastain, a newspaper reporter, Walden that night tells him she saw a man come out of the bathroom with "a military jacket with a box."{3} An account given the committee has her describing him as short and wiry, salt-and-pepper hair, plaid shirt and army jacket, before the police come.{5} No Memphis paper prints it in the days after.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+    n: '[[w.hsca-final-report]], 311. Made public: [[w.hsca-final-report]] (1979). To check: testimony of Duncan Ragsdale, Nov. 14, 1978, V HSCA-MLK hearings, 250, and interview with Wayne Chastain, Oct. 6, 1977 (MLK document 190167) (cited by [[w.hsca-final-report]], 311 nn.158–59). Names: Chastain, Walden. Check: the second account is Duncan Ragsdale''s.'
+    src:
+      c: 196cf181
+      rows:
+        - 'w.hsca-final-report 311: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 311 n.159: 3'
+        - 'via w.hsca-final-report 311 n.158: 5'
     gloss:
       title: Commentary
       text:
@@ -2914,8 +3041,17 @@ entries:
     place: memphis
     thread: press
     also: [king-memphis]
-    c: The Memphis *Commercial Appeal* carries a front-page story on King that places him at the Lorraine for lunch on Apr. 3. A copy with Ray's fingerprint on the front page is in the bundle left at Canipe's.
+    c: The Memphis *Commercial Appeal* carries a front-page story on King that places him at the Lorraine for lunch on Apr. 3.{2} A copy with Ray's fingerprint on the front page is in the bundle left at Canipe's.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 298. Names: King, Ray. Check: the report, 295, calls the bundle''s copy the "April 18 edition."'
+    src:
+      c: eba8f3d7
+      rows:
+        - 'w.hsca-final-report 298: 2, 3'
+        - 'via w.hsca-final-report 298 n.73: 2'
+        - 'via w.hsca-final-report 298 n.74: 3'
     gloss:
       title: Commentary
       text:
@@ -2929,8 +3065,20 @@ entries:
     place: memphis
     thread: king
     part_of: cal.1968-04-04.king-2
-    c: Memphis. The first room Bessie Brewer shows "Willard," No. 8, at the front, has no view of the Lorraine; he says he wants only a sleeping room. Charles Stephens and Bertie Reeves see a man of Ray's general description as he rents.
+    c: Memphis.{2} The first room Bessie Brewer shows "Willard," No. 8, at the front, has no view of the Lorraine;{3} he says he wants only a sleeping room.{5} Charles Stephens and Bertie Reeves see a man of Ray's general description as he rents.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 294, 299–300. Made public: [[w.hsca-final-report]] (1979). Names: Brewer, Stephens, Reeves, Ray.'
+    src:
+      c: f229f754
+      rows:
+        - 'w.hsca-final-report 294, 299–300: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 299 n.77: 3, 5'
+        - 'via w.hsca-final-report 294 n.40: 6'
     tags: [name:bessie-brewer, name:charles-stephens, name:bertie-reeves, name:ray-james-earl, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-16
@@ -2941,8 +3089,21 @@ entries:
     place: memphis
     thread: king
     also: [king-memphis]
-    c: Memphis. No white Mustang enters the Texaco station at Linden and Second late in the afternoon, by its owners, Larce and Phillip McFall. Thomas I. Wilson, named to vouch for Ray's alibi, is at a store blocks away, by his friend Harvey Locke; Coy Dean Cowden, also named, is in Port Naches, Tex., 400 miles off.
+    c: Memphis.{2} No white Mustang enters the Texaco station at Linden and Second late in the afternoon, by its owners, Larce and Phillip McFall.{3} Thomas I. Wilson, named to vouch for Ray's alibi, is at a store blocks away, by his friend Harvey Locke;{5} Coy Dean Cowden, also named, is in Port Naches, Tex., 400 miles off.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 304. Made public: [[w.hsca-final-report]] (1979). Names: McFall, Wilson, Locke, Cowden, Ray. Check: the accounts were given in 1978.'
+    src:
+      c: c06ca804
+      rows:
+        - 'w.hsca-final-report 304: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 304 n.101: 3'
+        - 'via w.hsca-final-report 304 n.100: 5'
+        - 'via w.hsca-final-report 304 n.98: 6'
     tags: [name:larce-mcfall, name:phillip-mcfall, name:thomas-i-wilson, name:harvey-locke, name:coy-dean-cowden, name:ray-james-earl, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-04.king-22
@@ -3007,8 +3168,29 @@ entries:
     place: memphis
     thread: king-memphis
     part_of: cal.1968-04-04.king-memphis-7
-    c: Memphis. At the shot 53 to 66 officers are within a mile of the Lorraine, six tactical units among them. Most of Tactical Unit 10's men drop over a ten-foot wall toward the motel; the lead car radios the news and pulls out south; two officers reach South Main seconds after the Mustang leaves it. Richmond, seeing King hit, runs to a telephone to tell police intelligence.
+    c: Memphis.{2} At the shot 53 to 66 officers are within a mile of the Lorraine, six tactical units among them.{3} Most of Tactical Unit 10's men drop over a ten-foot wall toward the motel;{5} the lead car radios the news and pulls out south;{7} two officers reach South Main seconds after the Mustang leaves it.{9} Richmond, seeing King hit, runs to a telephone to tell police intelligence.{10}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
+      '9': '8'
+      '10': '8'
     n: '[[w.hsca-final-report]], 424–26. Made public: [[w.hsca-final-report]] (1979). Names: Richmond, King.'
+    src:
+      c: 4aac7fc4
+      rows:
+        - 'w.hsca-final-report 424–26: 2, 3, 5, 7, 9, 10'
+        - 'via w.hsca-final-report 424 n.145b: 3'
+        - 'via w.hsca-final-report 425 n.156: 5'
+        - 'via w.hsca-final-report 425 n.159a: 7'
+        - 'via w.hsca-final-report 425 n.159b: 7'
+        - 'via w.hsca-final-report 426 n.160a: 9'
+        - 'via w.hsca-final-report 426 n.160b: 9'
+        - 'via w.hsca-final-report 425 n.151: 10'
     tags: [name:willie-b-richmond, name:king-martin-luther-jr, city:memphis, state:tn, a:place:memphis]
   - id: cal.1968-04-04.king-memphis-19
     when: Apr. 4, after 6:10 p.m.
@@ -3018,8 +3200,21 @@ entries:
     thread: king-memphis
     follows:
       - cal.1968-04-04.king-memphis-7
-    c: 'Memphis. Ward cars stop at least three white Mustangs, but no tactical unit joins the search, the rioting, firebombing and looting after the news their concern: 49 to 110 patrol vehicles and 186 to 440 officers never answer the broadcast. No roadblocks go up and no bulletin for the car is sent to Arkansas, Mississippi or Alabama. The officer in charge of communications later blames his own negligence: loop lights red for emergency vehicles, radio silence, no signal Y in the flood of traffic, and no practice of sending bulletins to Mississippi, which had not cooperated before.'
+    c: 'Memphis.{2} Ward cars stop at least three white Mustangs, but no tactical unit joins the search, the rioting, firebombing and looting after the news their concern: 49 to 110 patrol vehicles and 186 to 440 officers never answer the broadcast.{3} No roadblocks go up and no bulletin for the car is sent to Arkansas, Mississippi or Alabama.{5} The officer in charge of communications later blames his own negligence: loop lights red for emergency vehicles, radio silence, no signal Y in the flood of traffic, and no practice of sending bulletins to Mississippi, which had not cooperated before.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 426–27. Made public: [[w.hsca-final-report]] (1979).'
+    src:
+      c: 1ec6895f
+      rows:
+        - 'w.hsca-final-report 426–27: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 427 n.168: 3'
+        - 'via w.hsca-final-report 427 n.170: 5'
+        - 'via w.hsca-final-report 427 n.172: 6'
     tags: [city:memphis, state:tn, a:place:memphis, a:place:arkansas, a:place:mississippi, a:place:alabama]
   - id: cal.1968-04-04.king-memphis-20
     when: Apr. 4
@@ -3412,8 +3607,13 @@ entries:
     date: '1968-04-05'
     place: laurel-ms
     thread: king
-    c: Words attributed to Samuel H. Bowers, imperial wizard of the White Knights, at John's Restaurant in Laurel raise the possibility of his part in the killing.
+    c: Words attributed to Samuel H. Bowers, imperial wizard of the White Knights, at John's Restaurant in Laurel raise the possibility of his part in the killing.{1}
     n: '[[w.hsca-final-report]], 378. Made public: [[w.hsca-final-report]] (1979). Names: Bowers. Check: what Bowers said; the report does not give it.'
+    src:
+      c: b685a153
+      rows:
+        - 'w.hsca-final-report 378: 1'
+        - 'via w.hsca-final-report 378 n.23: 1'
     tags: [name:bowers-sam, state:ms, city:laurel-ms, a:place:laurel]
   - id: cal.1968-04-05.king-8
     when: Apr. 5
@@ -3715,8 +3915,18 @@ entries:
     date: '1968-04-06'
     place: oakland
     thread: black-nationalism
-    c: Oakland. In a shootout between Black Panthers and police, Bobby Hutton, 17, is shot in the back and killed as he comes out of a building with Cleaver, arms raised; Cleaver, wounded in the leg, is taken to hospital, the courthouse, San Quentin and then Vacaville.
-    n: '[[w.churchill-cointelpro-papers]], 128–29. Made public: at the time, by the press; [[w.churchill-cointelpro-papers]] (1990), 128–29. Names: Hutton, Cleaver. Check: the account of the shooting is the book''s, quoting another; 357 n.78 gives its source.'
+    c: Oakland.{2} In a shootout between Black Panthers and police, Bobby Hutton, 17, is shot in the back and killed as he comes out of a building with Cleaver, arms raised;{3} Cleaver, wounded in the leg, is taken to hospital, the courthouse, San Quentin and then Vacaville.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.churchill-cointelpro-papers]], 128–29; [[w.churchill-cointelpro-papers]], 357 n.78. Made public: at the time, by the press; [[w.churchill-cointelpro-papers]] (1990), 128–29. Names: Hutton, Cleaver. Check: the account of the shooting is the book''s, quoting another; 357 n.78 gives its source.'
+    src:
+      c: f4efa928
+      rows:
+        - 'w.churchill-cointelpro-papers 128–29: 2, 3, 4'
+        - 'w.churchill-cointelpro-papers 357 n.78: 2, 3, 4'
+        - 'via w.churchill-cointelpro-papers 357 n.78: 3, 4'
     tags: [name:bobby-hutton, name:cleaver-eldridge, state:ca, a:place:oakland]
   - id: cal.1968-04-06.civil-disorders-king-2
     when: Apr. 6
@@ -3990,8 +4200,18 @@ entries:
     date: '1968-04-07'
     place: memphis
     thread: king
-    c: Memphis. William Anschutz, a tenant, tells FBI interviewers that twice on the afternoon of Apr. 4 he found the bathroom occupied, and that Charles Stephens told him through the door of 6-B that the new tenant in 5-B was using it. By his own 1977 account he hears the shot, opens his door and sees a man fleeing down the hall.
+    c: Memphis.{2} William Anschutz, a tenant, tells FBI interviewers that twice on the afternoon of Apr. 4 he found the bathroom occupied, and that Charles Stephens told him through the door of 6-B that the new tenant in 5-B was using it.{3} By his own 1977 account he hears the shot, opens his door and sees a man fleeing down the hall.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 291, 311. Made public: [[w.hsca-final-report]] (1979). Names: Anschutz, Stephens. Check: the day of the interview is from the report''s note (646 n.22).'
+    src:
+      c: 351a82e6
+      rows:
+        - 'w.hsca-final-report 291, 311: 2, 3, 4'
+        - 'via w.hsca-final-report 291 n.22: 3'
+        - 'via w.hsca-final-report 291 n.25: 4'
     tags: [name:william-anschutz, name:charles-stephens, ok:fields-time, a:place:memphis]
   - id: cal.1968-04-08.vietnam
     when: Apr. 8
@@ -5166,8 +5386,18 @@ entries:
     date: '1968-04-10'
     place: memphis
     thread: king
-    c: Memphis. Bernell Finley tells the FBI the man at Canipe's was white, of average build, in a dark suit; Guy Canipe, white, 5 feet 10 to 6 feet, chunky, in a dark suit and neat, and that a small white car pulled from the curb moments after the bundle fell.
+    c: Memphis.{2} Bernell Finley tells the FBI the man at Canipe's was white, of average build, in a dark suit;{3} Guy Canipe, white, 5 feet 10 to 6 feet, chunky, in a dark suit and neat, and that a small white car pulled from the curb moments after the bundle fell.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 294–95. Made public: [[w.hsca-final-report]] (1979). Names: Finley, Canipe. Check: the day is from the report''s notes (647 nn.42, 44).'
+    src:
+      c: c73ac2ea
+      rows:
+        - 'w.hsca-final-report 294–95: 2, 3, 4'
+        - 'via w.hsca-final-report 294 n.42: 3'
+        - 'via w.hsca-final-report 295 n.44: 4'
     tags: [name:bernell-finley, name:guy-canipe, a:place:memphis]
   - id: cal.1968-04-10.king-memphis
     when: Apr. 10
@@ -6438,14 +6668,18 @@ entries:
     date: '1968-04-17'
     place: birmingham
     thread: king
-    c: Birmingham. To get a warrant and publicity, the government files with the U.S. Commissioner a complaint charging Eric S. Galt "and an individual alleged to be his brother" with conspiracy to interfere with King's constitutional rights; a fugitive press release goes with it, its distribution with the photograph encouraged.
-    n: '[[w.hsca-final-report]], 444. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Rosen to DeLoach, Apr. 18, 1968, MURKIN file 44-38861-1367 (cited by [[w.hsca-final-report]], 444 n.99); FBI teletype, Director to all SACs, Apr. 18, 1968 (printed 1969), MURKIN file 44-38861-1271 (cited by [[w.hsca-final-report]], 444 n.100). Names: King.'
+    c: Birmingham. To get a warrant and publicity, the government files with the U.S. Commissioner a complaint charging Eric S. Galt "and an individual alleged to be his brother" with conspiracy to interfere with King's constitutional rights; a fugitive press release goes with it, its distribution with the photograph encouraged.{1} Ramsey Clark later tells a House committee that he agrees with Hoover, instinctively holding King's death the act of an eccentric racist loner, and that Ray's reference to a brother seems to him an excuse made on the spur of the moment.{2}
+    n: '[[w.hsca-final-report]], 444; [[w.hsca-final-report]], 449. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Rosen to DeLoach, Apr. 18, 1968, MURKIN file 44-38861-1367 (cited by [[w.hsca-final-report]], 444 n.99); FBI teletype, Director to all SACs, Apr. 18, 1968 (printed 1969), MURKIN file 44-38861-1271 (cited by [[w.hsca-final-report]], 444 n.100). Names: King, Ramsey Clark, Hoover, Ray.'
+    src:
+      c: a250af52
+      rows:
+        - 'w.hsca-final-report 444: 1'
+        - 'w.hsca-final-report 449: 2'
     gloss:
       title: Commentary
       text:
-        - 'HSCA (1979): Ramsey Clark told the committee in 1978 that he agreed with Hoover, instinctively holding King''s death the act of an eccentric racist loner, and that Ray''s reference to a brother at the rifle exchange, which grounded this complaint, seemed to him an excuse made on the spur of the moment ([[w.hsca-final-report]], 449).'
         - 'HSCA (1979): speculation that the FBI, or members of it, highly placed officials among them, had a part in the assassination originated in the early 1970s, as the public learned of COINTELPRO ([[w.hsca-final-report]], 407).'
-    tags: [name:king-martin-luther-jr, city:birmingham, state:al, a:place:birmingham]
+    tags: [name:king-martin-luther-jr, city:birmingham, state:al, a:place:birmingham, name:clark-ramsey, name:hoover-j-edgar, name:ray-james-earl]
   - id: cal.1968-04-18.defense
     when: Apr. 18–19
     date: '1968-04-18'
@@ -6569,10 +6803,14 @@ entries:
     date: '1968-04-18'
     place: memphis
     thread: king
-    c: McFerren passes over every Bureau photograph, Ray's among them; only when Ray's picture is pointed out does he say Ray closely resembles the man at the market. He tells investigators Ray worked there in fall or early winter 1967.
+    c: McFerren passes over every Bureau photograph, Ray's among them; only when Ray's picture is pointed out does he say Ray closely resembles the man at the market. He tells investigators Ray worked there in fall or early winter 1967.{1} Ray, he later tells committee staff, then has "jungle rot" on his cheek and neck.{2}
     n: '[[w.hsca-final-report]], 387. To check: FBI Memphis Office interview of John McFerren, Apr. 18, 1968 (MLK document 040082) (cited by [[w.hsca-final-report]], 387 n.147). Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-08.king-3]]. Names: McFerren, Ray. Check: the day of the memorandum''s telling; the FBI named Ray on Apr. 19, and the report cites the interview of Apr. 18.'
+    src:
+      c: e56efc79
+      rows:
+        - 'w.hsca-final-report 387: 1, 2'
     gloss:
-      - McFerren also told the committee staff that Ray then had "jungle rot" on his cheek and neck; the committee found no evidence Ray was in Memphis then, and those who saw him recalled no such disease ([[w.hsca-final-report]], 387).
+      - The House committee (1979) found no evidence Ray was in Memphis then, and those who saw him recalled no such disease ([[w.hsca-final-report]], 387).
     tags: [name:john-mcferren, name:ray-james-earl, state:tn, city:memphis]
   - id: cal.1968-04-18.king-2
     when: Apr. 18
@@ -7149,12 +7387,13 @@ entries:
     date: '1968-04-22'
     place: st-louis
     thread: king
-    c: 'John Ray, at first uncooperative with the FBI: "What''s all the excitement about? He only killed a nigger. If he had killed a white man you wouldn''t be here. King should have been killed 10 years ago." He says he saw James two to four years before, at the Missouri State Penitentiary, and not for some fifteen years before that.'
-    n: '[[w.hsca-final-report]], 337, 358. Made public: [[w.hsca-final-report]] (1979). To check: John Ray''s FBI interviews of Apr. 1968 (named by [[w.hsca-final-report]], 337, 358). Names: John Ray, Ray, King. Check: the report gives the remark to Apr. 22 and the visit to an April interview.'
-    gloss:
-      title: Commentary
-      text:
-        - 'John Ray to the House committee (1978): "I was probably drunk"; he ran a tavern in a racial neighborhood where everybody made such statements ([[w.hsca-final-report]], 358 n.51).'
+    c: 'John Ray, at first uncooperative with the FBI: "What''s all the excitement about? He only killed a nigger. If he had killed a white man you wouldn''t be here. King should have been killed 10 years ago." He says he saw James two to four years before, at the Missouri State Penitentiary, and not for some fifteen years before that.{1} By his later account to a House committee, "I was probably drunk," and he runs a tavern in "a racial neighborhood," where "everybody makes these statements."{2}'
+    n: '[[w.hsca-final-report]], 337, 358; [[w.hsca-final-report]], 358. Made public: [[w.hsca-final-report]] (1979). To check: John Ray''s FBI interviews of Apr. 1968 (named by [[w.hsca-final-report]], 337, 358). Names: John Ray, Ray, King. Check: the report gives the remark to Apr. 22 and the visit to an April interview.'
+    src:
+      c: b17082cc
+      rows:
+        - 'w.hsca-final-report 337, 358: 1'
+        - 'w.hsca-final-report 358: 2'
     tags: [name:john-ray, name:ray-james-earl, name:king-martin-luther-jr, a:place:missouri]
   - id: cal.1968-04-22.king-2
     when: Apr. 22
@@ -7836,18 +8075,27 @@ entries:
     date: '1968-04-25'
     place: miami
     thread: king
-    c: Sapp writes a memorandum on Somersett's account of the threat.
+    c: Sapp writes a memorandum on Somersett's account of the threat.{1} By his later testimony he has the information on Apr. 3, the day before the assassination, and writes an earlier memorandum.{2}
     n: '[[w.hsca-final-report]], 403. To check: Memorandum of Detective Sergeant Charles Sapp, Apr. 25, 1968, Miami Police Department (cited by [[w.hsca-final-report]], 403 n.374). Made public: [[w.hsca-final-report]] (1979). See [[cal.1968-04-16.king-4]]. Names: Sapp, Somersett.'
+    src:
+      c: 4854dbc4
+      rows:
+        - 'w.hsca-final-report 403: 1, 2'
     gloss:
-      - Sapp testified that he had the information on Apr. 3, the day before the assassination, and had written an earlier memorandum; none was found, and other officers recalled no such account ([[w.hsca-final-report]], 403).
+      - No earlier memorandum was found, and other officers recalled no such account ([[w.hsca-final-report]], 403).
     tags: [name:charles-sapp, name:william-somersett, state:fl, city:miami]
   - id: cal.1968-04-25.king-2
     when: Apr. 25
     date: '1968-04-25'
     place: memphis
     thread: king
-    c: 'Ralph Carpenter, clerk at York Arms, picks Ray from FBI photographs: Ray asked to see binoculars in the window, learned the price and bought a cheaper pair.'
+    c: 'Ralph Carpenter, clerk at York Arms, picks Ray from FBI photographs: Ray asked to see binoculars in the window, learned the price and bought a cheaper pair.{1}'
     n: '[[w.hsca-final-report]], 310. Made public: [[w.hsca-final-report]] (1979). Names: Carpenter, Ray. Check: the day is from the report''s note (649 n.154).'
+    src:
+      c: e871a4be
+      rows:
+        - 'w.hsca-final-report 310: 1'
+        - 'via w.hsca-final-report 310 n.155: 1'
     tags: [name:ralph-carpenter, name:ray-james-earl]
   - id: cal.1968-04-25.king-3
     when: Apr. 25
@@ -9808,7 +10056,7 @@ entries:
     place: memphis
     thread: king-memphis
     also: [civil-disorders]
-    c: Memphis. Lieutenant E. H. Arkin's report for Frank Holloman, the director of fire and police, "Civil Disorders; Memphis, Tenn. Feb. 12–Apr. 16, 1968."
+    c: Memphis. Lieutenant E. H. Arkin reports to Frank Holloman, the director of fire and police, in "Civil Disorders; Memphis, Tenn. Feb. 12–Apr. 16, 1968."
     n: '[[w.hsca-final-report]], 417, 671 n.52. Made public: [[w.hsca-final-report]] (1979). To check: "Civil Disorders; Memphis, Tenn. Feb. 12–Apr. 16, 1968," report by Lieutenant Arkin for Holloman (MLK Document 030198; portions, MLK exhibit F-186) (cited by [[w.hsca-final-report]], 417 n.52). Names: Arkin, Holloman. Check: the day, on or after Apr. 16, the report''s last day.'
     tags: [name:e-h-arkin, name:frank-holloman, city:memphis, state:tn, a:place:memphis]
   - id: cal.1968-04.king-6
@@ -9817,8 +10065,21 @@ entries:
     at: after 1968-04-04
     place: washington
     thread: king
-    c: 'The investigation''s chain: the General Investigative Division under Alex Rosen, its Civil Rights Section and a headquarters case agent, up to DeLoach, Tolson and Hoover, major developments at least daily; Memphis the office of origin, with 57 other offices; Attorney General Clark ultimately responsible, the Civil Rights Division formally so. The FBI is in ten divisions.'
+    c: 'The investigation''s chain: the General Investigative Division under Alex Rosen, its Civil Rights Section and a headquarters case agent, up to DeLoach, Tolson and Hoover, major developments at least daily;{2} Memphis the office of origin, with 57 other offices;{4} Attorney General Clark ultimately responsible, the Civil Rights Division formally so.{6} The FBI is in ten divisions.{7}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
     n: '[[w.hsca-final-report]], 442. Made public: [[w.hsca-final-report]] (1979). Names: Rosen, DeLoach, Tolson, Hoover, Clark.'
+    src:
+      c: e8d4e813
+      rows:
+        - 'w.hsca-final-report 442: 2, 4, 6, 7'
+        - 'via w.hsca-final-report 442 n.83: 2, 4, 6'
+        - 'via w.hsca-final-report 442 n.81: 7'
     tags: [name:rosen-alex, name:deloach-cartha, name:tolson-clyde-a, name:hoover-j-edgar, name:clark-ramsey, a:place:memphis]
   - id: cal.1968-04.king-7
     when: Apr.
@@ -9826,8 +10087,17 @@ entries:
     at: before 1968-04-11
     place: washington
     thread: king
-    c: 'The FBI, without written guidelines for an assassination, treats the case as a major one: more clerks and agents to Memphis, an accountant for the nationwide cost among them; all field offices to check leads within 24 hours, headquarters keeping a reminder system.'
+    c: 'The FBI, without written guidelines for an assassination, treats the case as a major one: more clerks and agents to Memphis, an accountant for the nationwide cost among them;{2} all field offices to check leads within 24 hours, headquarters keeping a reminder system.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 443. Made public: [[w.hsca-final-report]] (1979).'
+    src:
+      c: 2e8b930d
+      rows:
+        - 'w.hsca-final-report 443: 2, 3'
+        - 'via w.hsca-final-report 443 n.90: 2'
+        - 'via w.hsca-final-report 443 n.91: 3'
     tags: [a:place:memphis]
   - id: cal.1968-04.king-8
     when: Apr., by the 26th
@@ -9850,6 +10120,7 @@ entries:
   - id: cal.1968-04.alabama-2
     when: Apr., spring
     date: 1968-04
+    place: montgomery
     thread: alabama
     also: [women]
     c: 'Peggy Sue, 17, at Sidney Lanier High School goes through parties, prom, play and exams, never letting herself think her mother will die: "I just tried to block her illness out of my mind."'

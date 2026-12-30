@@ -4079,14 +4079,18 @@ entries:
     date: '1965-08-14'
     thread: king
     also: [congress]
-    c: 'DeLoach briefs McCormack on King: his dissent on Vietnam, the Communists said to control him, his personal life. By DeLoach''s report, the Speaker "was quite calm ... stated that he now recognized the gravity of the situation and that something must be done about it."'
+    c: 'DeLoach briefs McCormack on King: his dissent on Vietnam, the Communists said to control him, his personal life.{2} By DeLoach''s report, the Speaker "was quite calm ... stated that he now recognized the gravity of the situation and that something must be done about it."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.branch-at-canaans-edge]], 369 (by DeLoach''s report); [[w.sen-church-final-report-book-iii]], 178. To check: DeLoach to Mohr, Aug. 14, 1965, FBI file 100-106670-1782 (cited by [[w.branch-at-canaans-edge]], 369). Check: the day of the briefing; Branch gives the memorandum''s. Made public: Check. Names: DeLoach, McCormack, Martin Luther King.'
     src:
       c: 4f68ea98
       rows:
-        - 'w.branch-at-canaans-edge 369: all'
-        - 'via w.branch-at-canaans-edge 369 n.was-quite-calm: all'
-        - 'w.sen-church-final-report-book-iii 178: all'
+        - 'w.branch-at-canaans-edge 369: 2, 3'
+        - 'via w.branch-at-canaans-edge 369 n.was-quite-calm: 2, 3'
+        - 'w.sen-church-final-report-book-iii 178: 2, 3'
+        - 'via w.sen-church-final-report-book-iii 178 n.426: 2'
     tags: [name:deloach-cartha, name:mccormack-john-w, name:king-martin-luther-jr]
     time_range:
       - 1965-08-14T13:00Z
@@ -4094,6 +4098,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '3'
+        witness: w.sen-church-final-report-book-iii
+        reads: '"something obviously must be done about it"'
+        at: '178'
   - id: cal.1965-08-14.civil-disorders-watts
     when: Aug. 14
     date: '1965-08-14'
@@ -8632,6 +8641,7 @@ entries:
   - id: cal.1965-08-27.voting-rights
     when: By Aug. 27
     date: '1965-08-27'
+    place: washington
     thread: voting-rights
     also: [civil-rights-the-executive]
     c: The Justice Department moves to suspend literacy tests and like devices in several Southern States; Johnson announces that federal examiners have registered more than 27,000 Negroes in three States.
@@ -8776,8 +8786,18 @@ entries:
     place: washington
     thread: assassination
     also: [crime-and-hijacking]
-    c: 'Public Law 89-141, [79 Stat. 580](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg580.pdf), signed: killing, kidnapping, attempting or conspiring against, or assaulting the President or those next in line a federal crime; rewards to $100,000, not $25,000; the military''s help allowed the FBI. No general federal statute covered the President on Nov. 22, 1963, nor any Member of Congress when Robert Kennedy was killed in June 1968.'
+    c: 'Public Law 89-141, [79 Stat. 580](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg580.pdf), signed: killing, kidnapping, attempting or conspiring against, or assaulting the President or those next in line a federal crime;{1} rewards to $100,000, not $25,000;{3} the military''s help allowed the FBI. No general federal statute covered the President on Nov. 22, 1963, nor any Member of Congress when Robert Kennedy was killed in June 1968.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: 'An Act to amend title 18 (H.R. 6097), [79 Stat. 580](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg580.pdf) (Aug. 28, 1965). [[w.hsca-final-report]], 465–66, 468–69. Names: Robert Kennedy. Check: the House committee, 468, gives 1964 once; the place.'
+    src:
+      c: 2cec2c12
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg580.pdf: 1, 3, 4'
+        - 'w.hsca-final-report 465–66, 468–69: 1, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg580.pdf: 1'
+        - 'via w.hsca-final-report 469 n.46: 3'
     tags: [name:kennedy-robert-f, city:washington, state:dc]
   - id: cal.1965-08-29.transition-and-staff
     when: Aug. 29

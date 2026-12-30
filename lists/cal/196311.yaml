@@ -2382,6 +2382,9 @@ entries:
   - id: cal.1963-11-05.press-and-broadcasting-2
     when: Nov. 5
     date: '1963-11-05'
+    place:
+      - birmingham
+      - huntsville
     thread: press
     also: [opinion]
     c: '"Wallace Wins Harvard!" the *Birmingham News* headlines; the *Huntsville Times*, usually critical, calls the Ivy League tour a triumph (Nov. 8).'
@@ -5960,15 +5963,19 @@ entries:
     date: 1963-11
     at: before 1963-11-21
     thread: elections-1964
-    c: 'Kennedy includes Dallas, beside San Antonio, Houston, Austin and Fort Worth, for fear that leaving it out would harm his image in Texas, and to win over business. To Connally, of a feeling that Kennedy is hostile to business: "If these people are silly enough to think that I am going to dismantle this free enterprise system, they are crazy." The year''s other trips, Florida''s among them, have gone well.'
-    n: '[[w.hsca-final-report]], 36–37. Made public: [[w.hsca-final-report]] (1979). Names: Kennedy, Connally. Check: the date; the page puts it before the November trip.'
-    gloss:
-      - 'Connally, to the committee (1978): Texas was crucial to a Kennedy victory in 1964, and Kennedy came to raise money and to better Kennedy''s political prospects there ([[w.hsca-final-report]], 37).'
+    c: 'Kennedy includes Dallas, beside San Antonio, Houston, Austin and Fort Worth, for fear that leaving it out would harm his image in Texas, and to win over business. To Connally, of a feeling that Kennedy is hostile to business: "If these people are silly enough to think that I am going to dismantle this free enterprise system, they are crazy." The year''s other trips, Florida''s among them, have gone well.{1} By his later testimony to the committee, Connally holds Texas a State crucial to a Kennedy victory in 1964, and Kennedy comes to raise money and to better his political prospects there.{2}'
+    n: '[[w.hsca-final-report]], 36–37; [[w.hsca-final-report]], 37. Made public: [[w.hsca-final-report]] (1979). Names: Kennedy, Connally. Check: the date; the page puts it before the November trip.'
+    src:
+      c: 179a7239
+      rows:
+        - 'w.hsca-final-report 36–37: 1'
+        - 'w.hsca-final-report 37: 2'
     tags: [name:kennedy-john-f, name:connally-john, ok:fields-place, a:place:san-antonio, a:place:fort-worth, a:place:texas, a:place:florida]
   - id: cal.1963-11.assassination
     when: Nov.
     date: 1963-11
     at: after 1963-11-22
+    place: bethesda
     thread: assassination
     also: [intelligence]
     c: The Navy doctor in charge of the autopsy at Bethesda destroys the autopsy notes.
@@ -6015,8 +6022,14 @@ entries:
     date: 1963-11
     thread: assassination
     also: [soviet-union]
-    c: The Soviet government turns over to the Warren Commission the first of two sets of documents, routine official papers on Oswald's residence.
+    c: The Soviet government turns over to the Warren Commission the first of two sets of documents, routine official papers on Oswald's residence.{1}
     n: '[[w.hsca-final-report]], 100. Made public: [[w.hsca-final-report]] (1979). Check: the two sets, about 140 pages, hold no KGB files, no interviews and no surveillance reports; their officials'' signatures are illegible, so authenticity is unproven. See [[cal.1964-05.assassination]]. Names: Oswald.'
+    src:
+      c: 6a829ecb
+      rows:
+        - 'w.hsca-final-report 100: 1'
+        - 'via w.hsca-final-report 100 n.15: 1'
+        - 'via w.hsca-final-report 100 n.14: 1'
     tags: [name:oswald-lee-harvey, a:polity:ussr]
   - id: cal.1963-11.assassination-10
     when: Nov.
@@ -9669,10 +9682,12 @@ entries:
     date: '1963-11-18'
     place: montgomery
     thread: alabama-schools
-    c: University vice president Jeff Bennett asks Wallace in Montgomery to stop the bombing; by Bennett's account Wallace asks how long it will take to get "the nigger bitch out of the dormitory."
-    n: '[[w.carter-politics-of-rage-1995]], 238. To check: Clark, *Segregation''s Last Stand*, 246 (cited by [[w.carter-politics-of-rage-1995]], 238 n.40). Made public: Carter, *The Politics of Rage* (1995). Names: Bennett, Wallace, Malone.'
-    gloss:
-      - Three decades later Wallace told his biographer that he had ordered round-the-clock surveillance of Malone's dormitory (Lesher, *George Wallace*, 237, cited by [[w.carter-politics-of-rage-1995]], 238).
+    c: University vice president Jeff Bennett asks Wallace in Montgomery to stop the bombing; by Bennett's account Wallace asks how long it will take to get "the nigger bitch out of the dormitory."{1} Three decades later Wallace tells his biographer that he has "ordered round-the-clock surveillance of Vivian Malone's dormitory."{2}
+    n: '[[w.carter-politics-of-rage-1995]], 238. To check: Clark, *Segregation''s Last Stand*, 246 (cited by [[w.carter-politics-of-rage-1995]], 238 n.40); [[w.lesher-george-wallace]], 237 (cited by [[w.carter-politics-of-rage-1995]], 238). Made public: Carter, *The Politics of Rage* (1995). Names: Bennett, Wallace, Malone.'
+    src:
+      c: 65478aab
+      rows:
+        - 'w.carter-politics-of-rage-1995 238: 1, 2'
     tags: [name:jeff-bennett, name:wallace-george-c, name:malone-vivian, a:place:montgomery]
   - id: cal.1963-11-18.states-and-cities
     when: Nov. 18
@@ -12281,6 +12296,7 @@ entries:
       rows:
         - 'w.hsca-final-report 133–34: 1'
         - 'w.hsca-final-report 236: 2'
+        - 'via w.hsca-final-report 133 n.44: 1'
     gloss:
       title: Commentary
       text:
@@ -14489,8 +14505,16 @@ entries:
     time_approx: true
     place: dallas
     thread: assassination
-    c: Dallas. About five minutes before the shots, Charles L. Bronson films Dealey Plaza in 8-millimeter color, the area around the Depository's sixth-floor window among it.
+    c: Dallas.{2} About five minutes before the shots, Charles L. Bronson films Dealey Plaza in 8-millimeter color, the area around the Depository's sixth-floor window among it.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 480–81, 485, 487 (the film; recommendations that it be analyzed). Names: Bronson.'
+    src:
+      c: 7f6a4e1e
+      rows:
+        - 'w.hsca-final-report 480–81, 485, 487: ?'
+        - 'via w.hsca-final-report 481 n.117: 3'
     tags: [name:charles-l-bronson, city:dallas, state:tx, a:place:dallas]
   - id: cal.1963-11-22.assassination-35
     when: Nov. 22
@@ -14599,8 +14623,17 @@ entries:
     date: '1963-11-22'
     place: dallas
     thread: assassination
-    c: 'Amateur film and photographs record the scene: Abraham Zapruder''s film of the motorcade at the moment of the shooting; Charles L. Bronson''s, several minutes before, with motion in the sixth-floor depository window that some researchers take for figures; and two photographs within minutes showing boxes there rearranged. A radio transmission at the time of the shooting is recorded on tape.'
+    c: 'Amateur film and photographs record the scene: Abraham Zapruder''s film of the motorcade at the moment of the shooting; Charles L. Bronson''s, several minutes before, with motion in the sixth-floor depository window that some researchers take for figures;{2} and two photographs within minutes showing boxes there rearranged.{3} A radio transmission at the time of the shooting is recorded on tape.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 41, 46, 49. Made public: [[w.hsca-final-report]] (1979). Names: Zapruder, Bronson.'
+    src:
+      c: 3ed0d8aa
+      rows:
+        - 'w.hsca-final-report 41, 46, 49: 2, 3, 4'
+        - 'via w.hsca-final-report 49 n.63: 3'
     tags: [name:abraham-zapruder, name:charles-l-bronson]
   - id: cal.1963-11-22.assassination-31
     when: Nov. 22
@@ -14610,8 +14643,17 @@ entries:
     thread: assassination
     follows:
       - cal.1963-11-22.assassination-49
-    c: Deputy Sheriff Luke Mooney finds three spent rifle shells by the sixth-floor southeast window of the depository, about 1 p.m., with boxes stacked as if for a rest; Deputy Sheriff Eugene Boone finds a rifle between two rows of boxes at 1:22. A police photograph and a television station's film record the rifle as found, and police are photographed carrying it out. Several Dealey Plaza witnesses say they saw a rifle or a man with a rifle at the window.
+    c: Deputy Sheriff Luke Mooney finds three spent rifle shells by the sixth-floor southeast window of the depository, about 1 p.m., with boxes stacked as if for a rest;{2} Deputy Sheriff Eugene Boone finds a rifle between two rows of boxes at 1:22.{3} A police photograph and a television station's film record the rifle as found, and police are photographed carrying it out. Several Dealey Plaza witnesses say they saw a rifle or a man with a rifle at the window.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.hsca-final-report]], 50–52. Names: Mooney, Boone.'
+    src:
+      c: 20bef1bc
+      rows:
+        - 'w.hsca-final-report 50–52: 2, 3, 4'
+        - 'via w.hsca-final-report 50 n.71: 3'
     tags: [name:luke-mooney, name:eugene-boone]
   - id: cal.1963-11-22.assassination-32
     when: Nov. 22
@@ -14653,7 +14695,7 @@ entries:
     follows:
       - cal.1963-11-22.assassination-34
     c: Arrested Nov. 22, Oswald at once asks that a New York lawyer prominent for defending Communists be retained. In the Dallas police's custody he denies owning a rifle and says the photographs showing him with one are composites, his head set on another body.
-    n: '[[w.hsca-final-report]], 55, 63; [[w.hsca-final-report]], 509 (Sawyer''s proposed findings). Made public: [[w.report-of-the-presidents-1964]] (1964). Names: Oswald. Check: that the Warren Report, cited at the report''s note, prints it.'
+    n: '[[w.hsca-final-report]], 55, 63; [[w.hsca-final-report]], 509 (Sawyer''s proposed findings). Made public: [[w.report-of-the-presidents-1964]] (1964). To check: [[w.report-of-the-presidents-1964]] (cited by [[w.hsca-final-report]], 55 n.96). Names: Oswald. Check: that the Warren Report, cited at the report''s note, prints it.'
     tags: [name:oswald-lee-harvey, city:dallas, state:tx, a:place:new-york-city, a:place:dallas]
     aliases: [cal.1963-11-22.assassination-51]
   - id: cal.1963-11-22.assassination-52
@@ -14728,8 +14770,16 @@ entries:
     date: '1963-11-22'
     place: dallas
     thread: assassination
-    c: 'Others record the scene: Mary Moorman, a bystander, takes a Polaroid of the grassy knoll at about the moment of the fatal head shot; Philip Willis and Orville Nix photograph the knoll; Robert Hughes films the depository moments before the first shot; Tom Dillard and James Powell photograph it shortly after.'
+    c: 'Others record the scene: Mary Moorman, a bystander, takes a Polaroid of the grassy knoll at about the moment of the fatal head shot;{2} Philip Willis and Orville Nix photograph the knoll; Robert Hughes films the depository moments before the first shot; Tom Dillard and James Powell photograph it shortly after.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.hsca-final-report]], 84–87. Made public: [[w.hsca-final-report]] (1979). Names: Moorman, Willis, Nix, Hughes, Dillard, Powell.'
+    src:
+      c: 5818f041
+      rows:
+        - 'w.hsca-final-report 84–87: 2, 3'
+        - 'via w.hsca-final-report 84 n.128: 2'
     gloss:
       - 'Committee (1979): its photographic panel found no puff of smoke or flash on the knoll, and Nix''s apparent gunman not a human being ([[w.hsca-final-report]], 86).'
     tags: [name:mary-moorman, name:philip-willis, name:orville-nix, name:robert-hughes, name:tom-dillard, name:james-powell, ok:name-untagged]
@@ -14807,6 +14857,7 @@ entries:
   - id: cal.1963-11-22.alabama
     when: Nov. 22
     date: '1963-11-22'
+    place: haleyville-al
     thread: alabama
     also: [elections-1964-wallace]
     c: Dedicating a high school at Haleyville, Wallace hears by radio that Kennedy has been shot; he asks what the country is coming to when a President is shot down on a city street.
@@ -14818,8 +14869,13 @@ entries:
     when: Nov. 22
     date: '1963-11-22'
     thread: alabama
-    c: Wallace orders the State flag to half-staff, proclaims thirty days of mourning, writes Jacqueline Kennedy and speaks again and again of his regard for the President.
+    c: Wallace orders the State flag to half-staff, proclaims thirty days of mourning, writes Jacqueline Kennedy and speaks again and again of his regard for the President.{1}
     n: '[[w.carter-politics-of-rage-1995]], 199. Names: Wallace, Kennedy.'
+    src:
+      c: e7568d96
+      rows:
+        - 'w.carter-politics-of-rage-1995 199: 1'
+        - 'via w.carter-politics-of-rage-1995 199 n.20: 1'
     gloss:
       - Despite political hostility Wallace had secretly admired Kennedy ([[w.carter-politics-of-rage-1995]], 199).
     tags: [name:wallace-george-c, name:kennedy-jacqueline]
@@ -15864,8 +15920,14 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: A Cubana flight leaves Mexico City for Havana at 8:30 p.m., after about four hours and ten minutes on the ground, about an hour before a private twin-engined aircraft arrives.
+    c: A Cubana flight leaves Mexico City for Havana at 8:30 p.m., after about four hours and ten minutes on the ground, about an hour before a private twin-engined aircraft arrives.{1}
     n: '[[w.hsca-final-report]], 117–18. Made public: [[w.hsca-final-report]] (1979). Check: it had been alleged that the flight was held five hours for the aircraft, whose passenger boarded without clearing customs; the Senate committee gave the departure as 10 p.m.'
+    src:
+      c: b44adb32
+      rows:
+        - 'w.hsca-final-report 117–18: 1'
+        - 'via w.hsca-final-report 117 n.116: 1'
+        - 'via w.hsca-final-report 117 n.117: 1'
     gloss:
       - 'Committee (1979): no transfer of a passenger occurred ([[w.hsca-final-report]], 118).'
     tags: [a:place:mexico-city, a:place:havana]
@@ -15873,8 +15935,13 @@ entries:
     when: Nov. 23
     date: '1963-11-23'
     thread: assassination
-    c: Lopez enters Mexico at Laredo, Texas, by automobile.
+    c: Lopez enters Mexico at Laredo, Texas, by automobile.{1}
     n: '[[w.hsca-final-report]], 118, 120. Made public: [[w.hsca-final-report]] (1979). Check: one CIA message gives entry at Nuevo Laredo on Nov. 27 (118), and a March 1964 message has one "Gilberto Lopes" on foot on Nov. 13 (119). Names: Lopez.'
+    src:
+      c: 7aa06796
+      rows:
+        - 'w.hsca-final-report 118, 120: 1'
+        - 'via w.hsca-final-report 120 n.142: 1'
     tags: [name:gilberto-policarpo-lopez, a:polity:mx, a:place:texas]
   - id: cal.1963-11-23.intelligence
     when: Nov. 23
@@ -16346,6 +16413,7 @@ entries:
   - id: cal.1963-11-24.assassination-13
     when: Nov. 24
     date: '1963-11-24'
+    place: washington
     thread: assassination
     follows:
       - cal.1963-11-24.assassination
@@ -16398,8 +16466,20 @@ entries:
     follows:
       - cal.1963-11-22.assassination-23
       - cal.1963-11-23.assassination-15
-    c: Ferrie goes on to Galveston and back toward New Orleans. Gill tells him by telephone that Martin has implicated him, and of rumors that he and Oswald were together in the Civil Air Patrol and Oswald had his library card when arrested. Ferrie sends Alvin Beauboeuf into his house in his place; district attorney's officers detain Beauboeuf and Layton Martens, Ferrie's roommate; Ferrie drives to Hammond, La., and spends the night with a friend.
+    c: Ferrie goes on to Galveston and back toward New Orleans.{2} Gill tells him by telephone that Martin has implicated him, and of rumors that he and Oswald were together in the Civil Air Patrol and Oswald had his library card when arrested.{4} Ferrie sends Alvin Beauboeuf into his house in his place; district attorney's officers detain Beauboeuf and Layton Martens, Ferrie's roommate; Ferrie drives to Hammond, La., and spends the night with a friend.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
     n: '[[w.hsca-final-report]], 144. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Ferrie, Gill, Martin, Oswald, Beauboeuf, Martens. Check: the day of each.'
+    src:
+      c: 6d3fe345
+      rows:
+        - 'w.hsca-final-report 144: 2, 4, 5'
+        - 'via w.hsca-final-report 144 n.218: 2'
+        - 'via w.hsca-final-report 144 n.219: 4'
+        - 'via w.hsca-final-report 144 n.220: 4'
     tags: [name:ferrie-david-w, name:g-wray-gill, name:jack-s-martin, name:oswald-lee-harvey, name:alvin-beauboeuf, name:layton-martens, state:la, state:tx, ok:fields-time, ok:fields-place, a:place:new-orleans, a:place:hammond-la]
   - id: cal.1963-11-25.assassination
     when: Nov. 25
@@ -17571,6 +17651,7 @@ entries:
     thread: assassination
     follows:
       - cal.1963-11-25.assassination-9
+      - cal.1963-11-23.assassination-15
     c: The FBI tells the Secret Service that Martin has admitted his information was a "figment of his imagination."
     n: '[[w.hsca-final-report]], 145. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-25.assassination-13]]. Names: Martin. Check: the committee holds the FBI overstates Martin''s recantation ([[w.hsca-final-report]], 145 n.28).'
     tags: [name:jack-s-martin]
@@ -18509,8 +18590,14 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Lopez leaves Mexico City for Havana, the only passenger on Cubana flight 465, using a U.S. passport and a Cuban courtesy visa.
+    c: Lopez leaves Mexico City for Havana, the only passenger on Cubana flight 465, using a U.S. passport and a Cuban courtesy visa.{1}
     n: '[[w.hsca-final-report]], 118, 120. Made public: [[w.hsca-final-report]] (1979). Names: Lopez.'
+    src:
+      c: d2ca959c
+      rows:
+        - 'w.hsca-final-report 118, 120: 1'
+        - 'via w.hsca-final-report 118 n.127: 1'
+        - 'via w.hsca-final-report 118 n.128: 1'
     gloss:
       - 'Committee (1979): Lopez''s Florida contacts appear innocent; no evidence he or the Tampa chapter was in touch with Oswald, but the timing and reports of suspicion remain troublesome ([[w.hsca-final-report]], 121).'
     tags: [name:gilberto-policarpo-lopez, a:place:mexico-city, a:place:havana]
