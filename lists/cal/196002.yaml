@@ -40,7 +40,7 @@ entries:
     thread: soviet-union-leadership
     also: [testing]
     c: 'The Presidium.{1} Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead."{2} The dismantling of NATO, SEATO and CENTO "our most sacred dream."{3} The press against his speech: "the journalists write about what the government thinks."{4} Endorsed;{5} Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. Resolved: the Foreign and Defense Ministries to redraft the delegation''s directives within a week, with a first and a second Soviet position.{6}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 255–56; [[w.prezidium-tsk-kpss-1954]], I, 422–35 (Protocol 262 and the stenogram); [[w.prezidium-tsk-kpss-1954]], III, 83–96 (P 262/I: Khrushchev''s proposals agreed, the Foreign and Defense Ministries to draft the directives; their note of Jan. 26, the draft directives of Jan. 25 and the principles of general and complete disarmament); [[w.prezidium-tsk-kpss-1954]], III, 83–84 (P 262/I); [[w.prezidium-tsk-kpss-1954]], III, 977 n.2; [[w.prezidium-tsk-kpss-1954]], III, 977, 979 (the notes to no. 210). Check: the stenogram (I, 435) has Khrushchev: "Now they themselves think we are stronger, and we propose this"; the words in c are Fursenko and Naftali''s. Check: the stenogram (I, 435) has the journalists write what the governments (правительства) think, plural. See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Brezhnev, Gromyko, de Gaulle.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 255–56; [[w.prezidium-tsk-kpss-1954]], I, 422–35 (Protocol 262 and the stenogram); [[w.prezidium-tsk-kpss-1954]], III, 83–96 (P 262/I: Khrushchev''s proposals agreed, the Foreign and Defense Ministries to draft the directives; their note of Jan. 26, the draft directives of Jan. 25 and the principles of general and complete disarmament); [[w.prezidium-tsk-kpss-1954]], III, 83–84 (P 262/I); [[w.prezidium-tsk-kpss-1954]], III, 977 n.2; [[w.prezidium-tsk-kpss-1954]], III, 977, 979 (the notes to no. 210); [[w.zubok-failed-empire]], 102–3, 134. Check: the stenogram (I, 435) has Khrushchev: "Now they themselves think we are stronger, and we propose this"; the words in c are Fursenko and Naftali''s. Check: the stenogram (I, 435) has the journalists write what the governments (правительства) think, plural. To check: stenogram of the Presidium of the Central Committee on the directives for the Soviet delegation to the Ten-Nation Disarmament Committee, Feb. 1, 1960, in Fursenko et al., eds., *Prezidium TsK KPSS*, I (cited by [[w.zubok-failed-empire]], 134 n.40). See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Brezhnev, Gromyko, de Gaulle.'
     src:
       c: 8c07c19e
       rows:
@@ -51,6 +51,101 @@ entries:
         - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
         - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:gromyko-andrei, name:de-gaulle-charles, vis:only:ussr]
+    conflict:
+      - field: c
+        ours: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. Resolved: the Foreign and Defense Ministries to redraft the delegation''s directives within a week, with a first and a second Soviet position.'
+        theirs: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. The resolution apart. Those present. Khrushchev speaks too of the missiles and his terms.'
+        base: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. The resolution apart. Those present.'
+        from: git merge lists/cal/196002.yaml
+      - field: cuts
+        ours:
+          -
+            - 14
+            - '1'
+          -
+            - 154
+            - '2'
+          -
+            - 220
+            - '3'
+          -
+            - 308
+            - '4'
+          -
+            - 318
+            - '5'
+          -
+            - 540
+            - '6'
+        theirs:
+          -
+            - 14
+            - '1'
+          -
+            - 154
+            - '2'
+          -
+            - 220
+            - '3'
+          -
+            - 308
+            - '4'
+          -
+            - 318
+            - '5'
+          -
+            - 488
+            - '6'
+        base:
+          -
+            - 14
+            - '1'
+          -
+            - 154
+            - '2'
+          -
+            - 220
+            - '3'
+          -
+            - 308
+            - '4'
+          -
+            - 318
+            - '5'
+          -
+            - 435
+            - '6'
+        from: git merge lists/cal/196002.yaml
+      - field: src
+        ours:
+          c: 8c07c19e
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
+            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
+        theirs:
+          c: 5c93fae9
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
+            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
+            - 'w.zubok-failed-empire 102–3, 134: 3'
+        base:
+          c: d4869dbe
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
+            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
+            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
+        from: git merge lists/cal/196002.yaml
     time_range:
       - 1960-02-01T06:00Z
       - 1960-02-01T14:00Z
@@ -1858,6 +1953,16 @@ entries:
       rows:
         - 'w.cq-weekly-report Feb. 12, 1960, 230: 1, 2'
     tags: [name:aspinall-wayne-n, name:kee-maude-e, name:morris-thomas-g]
+  - id: cal.1960-02-01.soviet-union-leadership-25
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    part_of: cal.1960-02-01.soviet-union
+    c: Khrushchev says at the Presidium that the intercontinental missiles make an agreement with the United States possible, because "main-street Americans have begun to shake from fear for the first time in their lives"; his condition, that the Americans give up their bases around the Soviet Union and their strategic bombers.
+    n: '[[w.zubok-failed-empire]], 131; [[w.zubok-failed-empire]], 134. Made public: 2007 ([[w.zubok-failed-empire]]). To check: stenogram of the Presidium of the Central Committee on the directives for the Soviet delegation to the Ten-Nation Disarmament Committee, Feb. 1, 1960, in Fursenko et al., eds., *Prezidium TsK KPSS*, I (cited by [[w.zubok-failed-empire]], 131 n.31); stenogram of the Presidium of the Central Committee on the directives for the Soviet delegation to the Ten-Nation Disarmament Committee, Feb. 1, 1960, in Fursenko et al., eds., *Prezidium TsK KPSS*, I (cited by [[w.zubok-failed-empire]], 134 n.40). See [[cal.1960-02-01.soviet-union]]. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-02-02.states-and-cities
     when: Feb. 2
     date: '1960-02-02'
@@ -5211,7 +5316,7 @@ entries:
     thread: cuba
     also: [soviet-union]
     c: Mikoyan in Havana, to open the Soviet exhibition.{1} Mikoyan reports to the Kremlin that Castro is "a genuine revolutionary—completely like us."{2} Mikoyan's turboprop from Gander lands at José Martí airport at 21:15 GMT after nearly seven hours; Castro, just arrived, Roa and other officials greet Mikoyan, and the motorcade goes a roundabout way into Havana. After forty minutes with President Dorticós, Mikoyan walks two blocks to the exhibition hall rather than ride, cheered on a downtown street in the evening, and is to open the fair next day.{3} American officials at Washington think Mikoyan is using the low in U.S.-Cuban relations; the exhibition is 750 tons of propaganda, by the AP.{4} The visit is given as one of a week.{5} Presiding at the exhibition's opening, Mikoyan attacks capitalism as unbalanced and wasteful, unable to develop its productive forces as wished, and asks why America wastes vast sums rather than aid underdeveloped states such as South America's; the Soviet Union owes its brilliant achievements to socialism, its people will never export revolution, and others will be drawn as communism's building succeeds.{6}
-    n: '[FRUS 1958–60, VI: Cuba, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v06/d425) (Dulles to the NSC, Jan. 21: the exhibition to move from Mexico City to Havana about Jan. 30, Mikoyan expected to open it); [doc. 456](https://history.state.gov/historicaldocuments/frus1958-60v06/d456) (Dulles to the NSC, Feb. 18: the visit, the trade agreement); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (United Press International, Havana, Feb. 4–5). [[w.hsca-final-report]], 25. [[w.gellman-president-and-the-apprentice]], 548 (Mikoyan in Havana early in February on a trade mission). [[w.akten-zur-auswartigen-politik]], no. 455, 1963 n.23. Check: the day; neither gives Feb. 4. [[w.watson-into-the-missile-age]], 763 (the visit, February 1960); [[w.fursenko-khrushchevs-cold-war]], 296 (Mikoyan to the Kremlin: "[Fidel] is a genuine revolutionary—completely like us"); [[w.fursenko-khrushchevs-cold-war]], 296; [[w.cankao-xiaoxi]], [Feb. 10, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/10/3/) (Agence France-Presse, Havana, Feb. 6). [[w.fursenko-one-hell-of-a]], 38 (Castro at the airport, Feb. 4); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (Associated Press, Havana, Feb. 4). Check: [[w.hsca-final-report]], 25 puts a visit by Gromyko, as deputy premier, to arrange economic and military aid in February 1961, with the break following; the visit was Mikoyan''s in February 1960. Names: Mikoyan, Castro, Roa, Dorticós. Check: Fursenko and Naftali give Feb. 4, the arrival (38).'
+    n: '[FRUS 1958–60, VI: Cuba, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v06/d425) (Dulles to the NSC, Jan. 21: the exhibition to move from Mexico City to Havana about Jan. 30, Mikoyan expected to open it); [doc. 456](https://history.state.gov/historicaldocuments/frus1958-60v06/d456) (Dulles to the NSC, Feb. 18: the visit, the trade agreement); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (United Press International, Havana, Feb. 4–5). [[w.hsca-final-report]], 25; [[w.zubok-failed-empire]], 182. [[w.gellman-president-and-the-apprentice]], 548 (Mikoyan in Havana early in February on a trade mission). [[w.akten-zur-auswartigen-politik]], no. 455, 1963 n.23. Check: the day; neither gives Feb. 4. [[w.watson-into-the-missile-age]], 763 (the visit, February 1960); [[w.fursenko-khrushchevs-cold-war]], 296 (Mikoyan to the Kremlin: "[Fidel] is a genuine revolutionary—completely like us"); [[w.fursenko-khrushchevs-cold-war]], 296; [[w.cankao-xiaoxi]], [Feb. 10, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/10/3/) (Agence France-Presse, Havana, Feb. 6). [[w.fursenko-one-hell-of-a]], 38 (Castro at the airport, Feb. 4); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (Associated Press, Havana, Feb. 4). Check: [[w.hsca-final-report]], 25 puts a visit by Gromyko, as deputy premier, to arrange economic and military aid in February 1961, with the break following; the visit was Mikoyan''s in February 1960. To check: Nikolai S. Leonov, *Likholet''ye* (The Troubled Years) (1995) (cited by [[w.zubok-failed-empire]], 182 n.82). Names: Mikoyan, Castro, Roa, Dorticós. Check: Fursenko and Naftali give Feb. 4, the arrival (38).'
     src:
       c: da29e8c8
       rows:
@@ -5227,6 +5332,7 @@ entries:
         - 'w.gellman-president-and-the-apprentice 548: ?'
         - 'w.akten-zur-auswartigen-politik no. 455, 1963 n.23: 1'
         - 'via w.gellman-president-and-the-apprentice 549 n.21: 1'
+        - 'w.zubok-failed-empire 182: 1'
     tags: [name:mikoyan-anastas, name:castro-fidel, ok:note-substance, name:roa-y-garcia-raul, name:dorticos-torrado-osvaldo, a:place:havana, a:place:gander, a:place:washington, a:polity:ussr]
     short: Mikoyan in Havana
   - id: cal.1960-02-04.soviet-union
@@ -6721,6 +6827,15 @@ entries:
     c: 'Radio Moscow: Soviet Georgia has over 10,000 people aged 90 to 110, women 65% of those over 100; its health ministry keeps in touch with men of 132 and 125; the director of its institute of labor hygiene says living to 100 is not hard, by a special way of life and diet without drugs.'
     n: '"Sulian Gelujiya gongheguo changshou laoren shu da wan ming" 苏联格鲁吉亚共和国长寿老人数达万名 ("Ten Thousand Long-Lived in Soviet Georgia"), [[w.cankao-xiaoxi]], [Mar. 16, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/16/4/) (AP, London, Feb. 4).'
     tags: [a:place:moscow]
+  - id: cal.1960-02-04.cuba-8
+    when: Feb. 4
+    date: '1960-02-04'
+    place: havana
+    thread: cuba
+    also: [soviet-union]
+    c: Mikoyan has spent the whole flight to Cuba reading Hemingway's novels, expecting to see the writer, who lives on the island.
+    n: '[[w.zubok-failed-empire]], 182. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Nikolai S. Leonov, *Likholet''ye* (The Troubled Years) (1995) (cited by [[w.zubok-failed-empire]], 182 n.82). See [[cal.1960-02-04.cuba]]. Names: Mikoyan, Hemingway.'
+    tags: [name:mikoyan-anastas, name:ernest-hemingway]
   - id: cal.1960-02-04.space-5
     when: Feb. 4
     date: '1960-02-04'
@@ -39955,6 +40070,14 @@ entries:
     c: 'Lodge tells Khrushchev there is "always a minimum of flexibility" in American foreign relations in an election year, and that once in the White House Nixon will, he is certain, preserve and perhaps improve relations: campaign speeches are "just political statements."'
     n: '[[w.beschloss-crisis-years]], 35, 66 n.. See [[cal.1960-02-07.soviet-union]]. Names: Lodge, Khrushchev, Nixon. Check: the day of the talk.'
     tags: [name:lodge-henry-cabot, name:khrushchev-nikita-s, name:nixon-richard-m]
+  - id: cal.1960-02.testing-2
+    when: Feb.
+    date: 1960-02
+    thread: testing
+    also: [soviet-union-defense]
+    c: Igor Kurchatov, who has lobbied hard since the late 1950s for a moratorium on nuclear testing, dies.
+    n: '[[w.zubok-failed-empire]], 151. To check: Andrei Sakharov, *Memoirs* (1990); Yuri Smirnov and Vladislav Zubok, "Nuclear Weapons after Stalin''s Death: Moscow Enters the H-Bomb Age", *CWIHP Bulletin*, no. 4 (Fall 1994); Matthew Evangelista, "Soviet Scientists and Nuclear Testing, 1954–1963", paper at Moscow, Jan. 12–15, 1993; Lawrence S. Wittner, *Resisting the Bomb: A History of the World Nuclear Disarmament Movement, 1954–1970* (1997) (cited by [[w.zubok-failed-empire]], 151 n.108). Names: Kurchatov.'
+    tags: [name:igor-kurchatov, ok:fields-place]
   - id: cal.1960-02.burma
     when: Feb., early
     date: 1960-02

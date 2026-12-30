@@ -6799,10 +6799,10 @@ entries:
     date: '1961-04-12'
     thread: soviet-union
     also: [space]
-    c: Gagarin orbits the earth.{1}
-    n: 'Statement by the President on the Orbiting of a Soviet Astronaut, [1961 Pub. Papers 257](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=315). Message to Chairman Khrushchev Concerning the Flight of the Soviet Astronaut, [1961 Pub. Papers 257](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=315). [[w.sorensen-kennedy]], 524; [[w.fursenko-khrushchevs-cold-war]], 346 (Gagarin''s flight; the May 1 date refused; the celebration); [[w.sorensen-kennedy]], 293 (Apr. 12, the first man in orbit); [[w.reeves-president-kennedy]], 85–86 (Gagarin''s flight, detected at 1:35 a.m., Washington time); [[w.yang-shangkun-riji]], I, 675 (Apr. 12, 1961; the day''s heading; Yang hears the news of Gagarin''s return on the radio at Xushui); [[w.akten-zur-auswartigen-politik]], no. 284, 1270 n.5; [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.aapd-1961]], no. 162, 723 n.7. [[w.aapd-1961]], no. 175, 781 n.7; [[w.prezidium-tsk-kpss-1954]], I, 1091 n.4 (the editors). To check: [[w.logsdon-decision-to-go-to]]; [[w.logsdon-john-f-kennedy-and]]; [[w.mcdougall-heavens-and-the-earth]]; [[w.lambright-powering-apollo]]; [[w.dallek-johnson-project-apollo-and]]. Names: Webb, Wiesner, Johnson, Gagarin.'
+    c: Gagarin orbits the earth.{1} Millions of Soviet citizens greet the flight with pride and hope, and patriotic demonstrations break out spontaneously in Moscow and Leningrad.{2}
+    n: 'Statement by the President on the Orbiting of a Soviet Astronaut, [1961 Pub. Papers 257](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=315). Message to Chairman Khrushchev Concerning the Flight of the Soviet Astronaut, [1961 Pub. Papers 257](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=315). [[w.sorensen-kennedy]], 524; [[w.fursenko-khrushchevs-cold-war]], 346 (Gagarin''s flight; the May 1 date refused; the celebration); [[w.sorensen-kennedy]], 293 (Apr. 12, the first man in orbit); [[w.reeves-president-kennedy]], 85–86 (Gagarin''s flight, detected at 1:35 a.m., Washington time); [[w.yang-shangkun-riji]], I, 675 (Apr. 12, 1961; the day''s heading; Yang hears the news of Gagarin''s return on the radio at Xushui); [[w.akten-zur-auswartigen-politik]], no. 284, 1270 n.5; [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.aapd-1961]], no. 162, 723 n.7. [[w.aapd-1961]], no. 175, 781 n.7; [[w.prezidium-tsk-kpss-1954]], I, 1091 n.4 (the editors). [[w.zubok-failed-empire]], 179. To check: [[w.logsdon-decision-to-go-to]]; [[w.logsdon-john-f-kennedy-and]]; [[w.mcdougall-heavens-and-the-earth]]; [[w.lambright-powering-apollo]]; [[w.dallek-johnson-project-apollo-and]]. Names: Webb, Wiesner, Johnson, Gagarin.'
     src:
-      c: b3329182
+      c: 9d38bcf5
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=315: 1'
         - 'w.sorensen-kennedy 524: 1'
@@ -6815,7 +6815,8 @@ entries:
         - 'w.aapd-1961 no. 162, 723 n.7: 1'
         - 'w.aapd-1961 no. 175, 781 n.7: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 1091 n.4: ?'
-    tags: [name:gagarin-yuri, name:webb-james-e, name:wiesner-jerome-b, name:johnson-lyndon-b]
+        - 'w.zubok-failed-empire 179: 1, 2'
+    tags: [name:gagarin-yuri, name:webb-james-e, name:wiesner-jerome-b, name:johnson-lyndon-b, ok:fields-place]
     short: Gagarin
   - id: cal.1961-04-12.cuba
     when: Apr. 12
@@ -26379,6 +26380,16 @@ entries:
     c: Ellen Rometsch, born in East Germany, twenty-seven in 1963, and her husband, Sergeant Rolf Rometsch of the West German military mission, arrive in Washington. She later works as a hostess at Bobby Baker's Quorum Club, tells friends she is a model, and goes to his parties; her acquaintances on Capitol Hill, Embassy Row and in the executive branch include at least one member of the Soviet Embassy and, by the FBI's account, the President.
     n: '[[w.beschloss-crisis-years]], 615–16. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Rometsch, Rolf Rometsch, Baker, Kennedy.'
     tags: [name:ellen-rometsch, name:rolf-rometsch, name:baker-robert-g, name:kennedy-john-f]
+  - id: cal.1961-04.soviet-union-space-2
+    when: Apr.
+    date: 1961-04
+    thread: soviet-union-space
+    also: [soviet-union]
+    perhaps:
+      - cal.1961-04-14.soviet-union-space
+    c: Yuri Gagarin, the first cosmonaut, is at a reception with Khrushchev and Marshals Malinovsky, Grechko and Zakharov, Moskalenko of the Strategic Rocket Forces, and Batitsky, commander of Moscow's air defense.
+    n: '[[w.zubok-failed-empire]], 157. Names: Batitsky, Gagarin, Grechko, Khrushchev, Malinovsky, Moskalenko, Zakharov.'
+    tags: [name:gagarin-yuri, name:khrushchev-nikita-s, name:malinovsky-rodion-y, name:grechko-andrei-a, name:zakharov-matvei-vasileevich, name:moskalenko, name:batitsky-pavel, ok:fields-place]
   - id: cal.1961-04.robert-kennedy
     when: Apr.
     date: 1961-04

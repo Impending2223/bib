@@ -7663,8 +7663,17 @@ entries:
     thread: testing
     also: [soviet-union]
     follows: cal.1963-04-25.testing-6
-    c: 'Khrushchev: answer politely but refuse, never writing "refusal": national means suffice, inspection a political demand, not a technical one; no Soviet interest in sending inspectors; welcome a meeting of ministers and of the three. Two or three inspections would give nothing, "like a louse over the country". For the ministers: a ban in the air and under water, leaving underground; the military need no large atmospheric charges for years, underground blasts may serve oil work and defense.'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 705–07 (the stenogram). See [[cal.1963-04-25.testing]]. The order: after [[cal.1963-04-25.testing-6]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 705–07). Made public: 2003. Names: Khrushchev.'
+    c: 'Khrushchev: answer politely but refuse, never writing "refusal": national means suffice, inspection a political demand, not a technical one; no Soviet interest in sending inspectors; welcome a meeting of ministers and of the three.{2} Two or three inspections would give nothing, "like a louse over the country".{3} For the ministers: a ban in the air and under water, leaving underground; the military need no large atmospheric charges for years, underground blasts may serve oil work and defense.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 705–07 (the stenogram); [[w.zubok-failed-empire]], 152. See [[cal.1963-04-25.testing]]. The order: after [[cal.1963-04-25.testing-6]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 705–07). Made public: 2003. Names: Khrushchev.'
+    src:
+      c: 5d3013e7
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 705–07: ?'
+        - 'w.zubok-failed-empire 152: 3'
     tags: [name:khrushchev-nikita-s, polity:ussr]
   - id: cal.1963-04-25.testing-5
     when: Apr. 25
@@ -7984,14 +7993,15 @@ entries:
       - murmansk
     thread: cuba
     also: [soviet-union, missile-crisis]
-    c: Castro leaves Havana on an unannounced nonstop flight to Murmansk; his itinerary a state secret. More than a month in the Soviet Union.{1} The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations. Khrushchev fetes him and talks of the missiles.{2}
-    n: '[[w.fursenko-one-hell-of-a]], 330; [[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11. To check: American Embassy Moscow, WEEKA no. 18, May 3, 1963, RG 59, POL 2-1, National Archives (cited by [[w.fursenko-one-hell-of-a]], 330 n.51). See [[cal.1963-05-05.cuba]]. Names: Castro, Khrushchev, Kennedy, Stalin, Lenin.'
+    c: Castro leaves Havana on an unannounced nonstop flight to Murmansk; his itinerary a state secret. More than a month in the Soviet Union.{1} The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations. Khrushchev fetes him and talks of the missiles. Khrushchev's slip and the crowds too.{2}
+    n: '[[w.fursenko-one-hell-of-a]], 330; [[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11; [[w.zubok-failed-empire]], 183. To check: American Embassy Moscow, WEEKA no. 18, May 3, 1963, RG 59, POL 2-1, National Archives (cited by [[w.fursenko-one-hell-of-a]], 330 n.51); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-05-05.cuba]]. Names: Castro, Khrushchev, Kennedy, Stalin, Lenin.'
     src:
-      c: e7677fc1
+      c: d209ec4d
       rows:
         - 'w.fursenko-one-hell-of-a 330: 1'
         - 'via w.fursenko-one-hell-of-a 330 n.51: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 1137 n.1, 1138 nn.6, 11: 2'
+        - 'w.zubok-failed-empire 183: 1'
     tags: [name:castro-fidel, a:place:havana, a:place:murmansk, a:polity:ussr, a:place:moscow, a:place:leningrad, a:place:kiev, a:place:tashkent, a:place:volgograd, a:place:sverdlovsk, a:place:irkutsk, a:place:tbilisi, a:place:black-sea, name:khrushchev-nikita-s]
   - id: cal.1963-04-26.cuba-3
     when: Apr. 26
@@ -8185,6 +8195,18 @@ entries:
     c: State and AID authorize Ambassador Jones to review the U.S. position on stabilization with Sukarno, Subandrio and Djuanda, with guidelines.
     n: '[FRUS 1961–63, XXIII, doc. 305](https://history.state.gov/historicaldocuments/frus1961-63v23/d305). Made public: FRUS 1961–63, XXIII (1994). To check: Aidto 1345, Apr. 26, Department of State, Central Files (cited by FRUS 1961–63, XXIII, doc. 305 n.1). Names: Jones, Sukarno, Subandrio, Djuanda. Check: the place.'
     tags: [name:jones-howard-p, name:sukarno, name:subandrio, name:djuanda-kartawidjaja]
+  - id: cal.1963-04-26.cuba-4
+    when: Apr. 26
+    date: '1963-04-26'
+    place:
+      - havana
+      - murmansk
+    thread: cuba
+    also: [soviet-union, missile-crisis]
+    part_of: cal.1963-04-26.cuba
+    c: During Castro's visit Khrushchev accidentally lets out the trade of the missiles with Kennedy, and Castro is livid with fury and humiliation; wherever he goes, cheering crowds greet him.
+    n: '[[w.zubok-failed-empire]], 151; [[w.zubok-failed-empire]], 183. Made public: 2007 ([[w.zubok-failed-empire]]). To check: William Taubman, *Khrushchev: The Man and His Era* (2003); Fidel Castro''s recollection of his trip to the USSR, in Blight and Brenner, *Sad and Luminous Days*, 63–65; Author''s notes from the Cuban conference, Havana, Oct. 11–13, 2002 (cited by [[w.zubok-failed-empire]], 151 n.107); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-04-26.cuba]]. Names: Castro, Khrushchev, Kennedy.'
+    tags: [name:castro-fidel, name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1963-04-27.middle-east
     when: Apr. 27
     date: '1963-04-27'
@@ -8491,6 +8513,10 @@ entries:
     thread: republican-party
     also: [cuba]
     c: 'Nixon on Kennedy''s Cuba policy: "we have goofed an invasion, paid tribute to Castro for the prisoners, then given the Soviets squatters'' rights in our backyard";{2} he asks a "command decision" to get the Russians out;{3} he puts the case to the American Society of Newspaper Editors.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45; [[w.ambrose-nixon]], vol. 2, 19–20. [[w.black-richard-m-nixon]], 445 (the attack on the Cuban settlement); [[w.beschloss-crisis-years]], 583. To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
     src:
       c: 6d5ff334
@@ -8502,10 +8528,6 @@ entries:
         - 'w.black-richard-m-nixon 445: ?'
         - 'via w.ambrose-nixon II, 20 n.20: 3'
         - 'w.beschloss-crisis-years 583: 2, 3, 4'
-    cut_from:
-      '2': '1'
-      '3': '1'
-      '4': '1'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu, a:polity:ussr]
   - id: cal.1963-04.republican-party-5
     when: Apr.
