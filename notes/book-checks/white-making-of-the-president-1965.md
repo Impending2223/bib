@@ -108,6 +108,7 @@ Made from notes kept page by page for the pages read in full this run.
 | 69–70 | 1964, after the convention | Eisenhower to White: "I was never trained in politics" | passed-over paper: private remarks to White Re-ruled: now the informal record, but dated to no month ("after the San Francisco convention"): a lead, the month (White's note 2). |
 | 74 | 1963 | Rockefeller's gifts to SCLC ($5,000, $10,000) and the $20,000 loan to SNCC through the Chase | lead (no month) |
 | 79 | summer 1964 | Mrs. Rockefeller goes to court again on custody | minor (family) Re-ruled: passed over: a family matter (the children's custody), with no bearing on public business or politics. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): cited in `cal.1964-07-17.elections-1964-4`. |
 | 80 | spring 1963 | Hinman and Hughes, then McManus and Ronan, warn Rockefeller against remarrying | lead (no month) |
 | 81 | spring 1963 | Hinman's survey of the Rockefeller machinery, State by State | lead (no month) |
 | 171 | May–Aug. 1963 | the Department of Justice's count: 758 demonstrations in ten weeks; 13,786 arrests in seventy-five Southern cities | lead (a count; the Department's release, its day) |

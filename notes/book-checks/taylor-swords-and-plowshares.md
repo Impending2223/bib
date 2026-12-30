@@ -62,6 +62,7 @@ Made by reading pp. 175-398 page by page and noting every dated event; each even
 | 274 | Oct. 22, 1962 | Taylor sleeps in his Pentagon office | minor: private Re-ruled: entered as cal.1962-10-22.missile-crisis-32 (done in private on public business: the night watch, and why). |
 | 302 | Nov. 13, 1963 | The Black Watch at the White House, Taylor behind the President | minor: a ceremony, nothing of public business Re-ruled: entered as cal.1963-11-13.europe-and-the-alliance: the President's remarks are in the Public Papers (1963 Pub. Papers 843), the public record (R6). |
 | 332 | Jan. 1965 | Robert and Ethel Kennedy telephone Taylor of their son named for him | minor: family and social Re-ruled: passed over: family and social matters (a son named for Taylor) with no bearing on public business or politics. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1965-01.robert-kennedy-3`. |
 | 354 | July 1965 | Taylor's departure calls; a decoration from Thiệu | minor: ceremony Re-ruled: entered as cal.1965-07.vietnam-6 (an ambassador's calls on the government at the end of his mission; Check: the day). |
 | 359 | 1965 | A State Department officer telephones Taylor, under siege in San Francisco, of a student demonstration in Huế | minor: the call itself nothing; the demonstration a lead below Re-ruled: within cal.1965-08.war-opposition-2, which cites 358-59; the call itself passed over: a report of news, no act of its own (the Huế demonstration stays a lead). |
 

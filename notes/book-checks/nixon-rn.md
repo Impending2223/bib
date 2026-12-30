@@ -142,6 +142,7 @@ Made by reading the span page by page and listing every dated event; "already in
 | 324, 328 | Oct. 9, Nov. 2, 1968 | Hanoi's public call; Thiệu's refusal | already in |
 | 326 | Oct. 1968 | Dirksen confronts Johnson | undated; to leads |
 | 333–35 | Nov. 6, 1968 | Nixon's calls to Agnew and Rockefeller; Mitchell; the visit to Eisenhower at Walter Reed | minor (social) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): the calls to Agnew and Rockefeller and Mitchell already in `cal.1968-11-06.elections-1968-5`, `-6`; the visit added to `cal.1968-11-06.transition-and-staff`. |
 | 336 | Nov. 6–11, 1968 | Opa-locka: Humphrey and Muskie, the UN offered | undated; to leads |
 | 338–42 | Nov.–Dec. 1968 | refusals of Humphrey, Jackson, Shriver, Brooke, Young; Agnew's office; Moynihan, Burns; the Cabinet | undated, to leads; the Cabinet already in (`cal.1968-12-11`) |
 | 349 | Dec. 1968–Jan. 1969 | Hanoi's reply through Sainteny, Nixon's second message | undated; to leads |

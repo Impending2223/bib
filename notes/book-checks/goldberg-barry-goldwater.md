@@ -124,6 +124,7 @@ Made by reading pp. 136-257 page by page and listing every dated event; those al
 | 245 | 1967 | Goldwater's MARS station, 200,000 calls | a lead: no day |
 | 246 | 1966 | Goldwater on King, "ninety miles an hour toward anarchy"; his role-play | a lead: the days (notes 29-30) |
 | 248 | 1966-67 | his mother's death; his retirement from the Air Force Reserve; CBS's *Barry Goldwater's Arizona*; Camelback Mountain | minor (family), or a lead (the special's day) Re-ruled: the mother's death passed over: a family matter with no bearing on public business; the retirement from the Reserve passed over: a personal career matter, undated within the year, with no bearing on public business or politics; the CBS special stays a lead (no day). |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1966-12.goldwater`, `cal.1967.goldwater`, `cal.1967.goldwater-2`; Camelback Mountain a lead (no year on the page). |
 | 248 | 1967-68 | Southern Rhodesia and South Africa; his words on apartheid | a lead: the dates |
 | 251 | 1966-67 | Nixon's endorsements by Tower, Thurmond, Buckley, Ashbrook and O'Donnell | a lead: their days |
 | 252 | Aug. 1968 | Nixon to Goldwater: "Barry, if there is ever anything you want, just ask it" | a lead: the day Re-ruled: entered as cal.1968-08.elections-1968-nixon-2 (said in private about the campaign; Check: the day). |

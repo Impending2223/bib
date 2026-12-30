@@ -533,6 +533,7 @@ Re-ruled Nov. 6, 2026, under R18 as amended: the rows ruled private, private rem
 | 407 | 1966–67 | Reagan's campaign on Berkeley; Kerr dismissed | a lead (the days) |
 | 407 | 1966 | Heller's memorandum on the war's end; McPherson's comment | a lead (the day) |
 | 408 | 1966 | McNamara's and Rusk's children against the war; Rusk at an Army hospital in Saigon | Rusk's son and McNamara's children: private (b5, R18); Rusk at the Army hospital (1966, a year only): a lead — **re-ruled Nov. 6, 2026 (R18 as amended):** the children's and Richard Rusk's opposition to the war: undated, a lead (below); Rusk at the Army hospital, 1966: a lead, as ruled |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): p. 408: entered as `cal.1966.war-opposition`, `cal.1966.vietnam-saigon`. |
 | 408 | 1966 | McPherson's two weeks in Vietnam; his memorandum on the bombing | a lead (the days) |
 | 409 | Oct. 1966 | Mansfield's formula: the bombing ended, a cease-fire, 30,000 out | settled (b5): cited, Oct. 13, 1966 |
 | 409 | 1966 | Cater on the college loan fund; Mayor Lee to Cater | a lead (the days) |
@@ -737,3 +738,7 @@ National: the Hirshhorn act's Statutes cite (Nov. 7, 1966); Reuss's guidepost he
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
 
 - `cal.1964-02.program` (445): read off the page image; the text layer drops the line.
+
+## Dec. 30, 2026 (passed-over-first)
+
+- p. 5: entered as `cal.1960.elections-1960-51`.

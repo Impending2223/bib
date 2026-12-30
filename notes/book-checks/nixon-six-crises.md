@@ -98,6 +98,7 @@ Made from the whole chapter, page by page, against the calendar's entries for 19
 | 316–17 | July 26–27 | Eisenhower's address; Hatfield nominates Nixon, "by acclamation" | already in as `cal.1960-07-26.elections-1960` (see Disagreements) |
 | 318 | July 28 | Goldwater's and Rockefeller's speeches; the acceptance | already in (`cal.1960-07-27.conservative-movement`, `cal.1960-07-28.elections-1960`) |
 | 327 | Aug. 29–Sept. 9 | the girls' evening visits to the hospital | re-ruled, still passed over: family and social matters with no bearing on public business |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): added to `cal.1960-08-29.elections-1960`. |
 | 341 | Sept. 26 | his mother's call | re-ruled: entered in cal.1960-09-26.elections-1960-3 (an edit: her call after the broadcast, asking whether he was "feeling all right," added to `c`, the debate's reception; 340–41 already cited) |
 | 360–61, 363–64, 370 | Oct. 24–Nov. 5 | the last weeks' attacks on Kennedy's "rash" statements | minor: repetitions of positions entered (the places in the swing entries) |
 | 371 | Nov. 6 | the taped half hour from Los Angeles | already in as `cal.1960-11-06.elections-1960` |

@@ -114,6 +114,7 @@ Made by reading each page read this run (405-7, 413-19, 446-47, 451-53, 487-94, 
 | page | date | event | why |
 |---|---|---|---|
 | 405-6 | 1961-62 | Happy Murphy on the governor's staff; the courtship | minor: private |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): added to `cal.1961-05.elections-1964`, `cal.1962-04.press-and-broadcasting`; *Time* and *Confidential* already in. |
 | 406 | early 1962; Apr. 1962 | *Time* on the rumors of a marriage; *Confidential*'s account | a lead: the issues (press); b5: entered (see "Batch 5") |
 | 407 | May 4, 1963 | Rockefeller telephones Goldwater after the wedding, sorry to miss a dinner in his honor | minor: social |
 | 413 | Aug. 1963 | an editorial: "spare the nation his cynical moralizing" | a lead: the paper and day (p. 412, not read); b5: entered (see "Batch 5") |
@@ -129,6 +130,7 @@ Made by reading each page read this run (405-7, 413-19, 446-47, 451-53, 487-94, 
 | 447 | May 29, 1964 | Clif White predicts a fifty-thousand-vote margin | not entered this run (R9): the next reader |
 | 452 | Aug. 3, 1964; Aug. 28, 1964 | Scranton to Rockefeller; Rockefeller to Hugh Scott, "returning our Party to sanity" (RAC) | not entered this run (R7): the next reader |
 | 453 | July 17, 1964 | Happy Rockefeller petitions for custody of her children | minor: family |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-07-17.elections-1964-4`, `cal.1964-09-02.elections-1964`, `cal.1964-10-01.elections-1964-3`. |
 | 487-88 | summer 1966 | the television campaign; $500,000 from his stepmother; the field organizers | a lead: no days; b5: entered (see "Batch 5") |
 | 488 | spring 1965 | O'Connor on the Selma-to-Montgomery march | a lead: the day; b5: entered (see "Batch 5") |
 | 490 | Sept.-Oct. 1966 | the Bundy commission on aid to private colleges; the Croton Aqueduct; the Erie County pollution study three days before Johnson at Buffalo; Johnson in Manhattan, early Oct., not meeting O'Connor | a lead: the days; b5: entered; Johnson in Manhattan passed over (see "Batch 5") |
@@ -253,6 +255,7 @@ Made by reading each page for every dated event and setting each against the cal
 | 398-99 | Jan. 1962 | the deficiency appropriation, $33 million | in cal.1962-03-27 |
 | 401-02 | 1962-63 | the DNA Group; Kissinger and Ronan on a Vietnam speech | a lead: no days |
 | 403-04 | 1960-63 | Kykuit and the family's division of its contents; the Eyrie razed, Jan. 1963 | minor: family |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-01.elections-1964`, `cal.1963.elections-1964-5`. |
 | 408 | May-June 1963 | Rusher, Knebel, Niebuhr, TRB ("He is through"), the Pulitzer board, Prescott Bush | press; Bush already in (June 1963) |
 | 409 | May-June 1963 | the fence-mending dinners and cookouts | a lead: the days; b5: entered (see "Batch 5") |
 | 411 | early 1963 | Chapman's appeal for $50,000 against the Birchers in the Young Republicans | a lead: no day; b5: entered (see "Batch 5") |
@@ -436,6 +439,7 @@ Made by reading each page above for every dated event, then setting each against
 | 513 | early 1968 | Hinman, "Our Dilemma—Its Possible Resolution," undated | a lead: no day (registered, x.undated.hinman-our-dilemma); b5: entered (see "Batch 5") |
 | 514 | Feb.-Mar. 1968 | Braun's plan of speeches from May; Ronan's doubts | a lead: no day; b5: entered (see "Batch 5") |
 | 518 | 1960s | the rumors of Rockefeller's women; Capote, Vanderbilt | minor: private |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1968-03.elections-1968-republican-nomination-16`; Capote, Vanderbilt and the other names undated, a lead; the Dec. 1967 talk already in `cal.1967-12-19.press-and-broadcasting`. |
 | 519 | Dec. 19, 1967 | a pre-Christmas dinner, Pearson, Bradlee, Kraft: the rumors (Pearson's diary) | minor: private (gossip) |
 | 519 | June 1967 | Happy Rockefeller's birthday party at Pocantico (*Times*, Jan. 10, 1967, for the quotation) | minor: social |
 | 519 | 1968 | the Westchester Republicans' dinner, Excalibur | minor: social |

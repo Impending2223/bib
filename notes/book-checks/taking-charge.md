@@ -58,9 +58,12 @@ Made from the conversations as the book prints them, each one read and ruled; ev
 | 42–44 | Nov. 27, 1963, 1:35 p.m. | Nellie Connally: family and social. After the address to Congress, the Johnsons, Luci and Lynda by telephone to Nellie Connally: the Governor's recovery; their son John III at the funeral. | minor | entered, `cal.1963-11-27.succession-2`: the Governor's condition and her word on the address |
 | 48 | Nov. 29, 1963, 11:35 a.m. | Hale Boggs: social. Boggs on the address; Lindy Boggs to help Mrs. Johnson. | minor | entered, `cal.1963-11-29.succession`: a member's word on the Thanksgiving address |
 | 78–79 | Nov. 30, 1963, 3:16 p.m. | Lucia Alexander: family. Johnson to his sister Lucia Alexander. | minor | passed over: family; his sister on the reporters who call her, no bearing on public business. The headnote's Kennedy at the Hotel Texas, Nov. 22 ("carry two states next year"), not in the calendar: entered, `cal.1963-11-22.elections-1964-4` |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-11-30.white-house`. |
 | 104 | Dec. 17, 1963, 6:04 p.m. | Office conversation: Johnson with aides over the newspapers' photographs in the Baker affair. | passed-over paper (private remarks) | entered, `cal.1963-12-17.baker`: said in private about public business |
 | 105 | Dec. 17, 1963, 7:30 p.m. | Lady Bird Johnson: family. Mrs. Johnson asks the President home from the office. | minor | passed over: family, no bearing on public business |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-12-17.white-house`. |
 | 115–116 | Dec. 23, 1963, 11:38 a.m. | Eddie Senz: social. A New York hairdresser to fly down for Mrs. Johnson, the daughters and the secretaries. | minor | passed over: social and family, no bearing on public business |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-12-23.white-house`. |
 | 124–126 | Dec. 23, 1963, 9:45 p.m. | Pierre Salinger: arrangements for the flights to Green's funeral, O'Donnell and Ethel Kennedy on the President's plane. | minor | entered, `cal.1963-12-23.press-and-broadcasting-3`: the call also carries Lewine's story of the call to Jacqueline Kennedy, "good politics" |
 | 131–132 | Dec. 25, 1963, 1:16 p.m. | Dwight Eisenhower: social. Christmas greetings to the Eisenhowers at Palm Desert. | minor | entered, `cal.1963-12-25.economy`: the call carries the first message, the budget and the space program |
 | 134 | Dec. 25, 1963, 8:27 p.m. | Robert McNamara: social. Christmas greetings to McNamara. | minor | passed over: social, greetings with nothing of public business said |
@@ -75,6 +78,7 @@ Made from the conversations as the book prints them, each one read and ruled; ev
 | 193 | Jan. 29, 1964, 12:25 p.m. | Walter Jenkins: as at 11:45 a.m. | minor | entered, `cal.1964-01-29.baker-3` (one entry with 11:45 a.m.) |
 | 197–198 | Jan. 30, 1964, 6:00 p.m. | Office conversation: Johnson to Clifford and Jenkins on Humphrey, "full of grits." | passed-over paper (private remarks) | entered, `cal.1964-01-30.baker-3`, with the call to Reedy on Hayden |
 | 200–201 | Jan. 31, 1964, 6:47 p.m. | Jack Brooks: social; an invitation to a drink and the pool. | minor | passed over: social, nothing of a pending matter said |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-01-31.white-house`. |
 | 214 | Feb. 3, 1964, 5:57 p.m. | Everett Dirksen: social; Dirksen in Sibley Hospital with an ulcer, Johnson's banter. | minor | entered, `cal.1964-02-03.republican-party-congress`: the Minority Leader in hospital during the session |
 | 236 | Feb. 10, 1964, 10:55 p.m. | Walter Jenkins: Johnson to Jenkins against scheduling "little tinhorn Ambassadors." | minor | entered, `cal.1964-02-10.transition-and-staff`, 10:55 a.m. by the Miller Center, Check |
 | 245 | Feb. 19, 1964, 6:34 p.m. | Marianne Means: social. Means back from Texas, interviews with Johnson's family. | minor | entered, `cal.1964-02-19.press-and-broadcasting`: a correspondent's interviews the President arranged |
@@ -93,6 +97,7 @@ Made from the conversations as the book prints them, each one read and ruled; ev
 | 302–303 | Mar. 30, 1964, 11:55 a.m. | Joseph Kennedy: social. Johnson to Joseph Kennedy, paralyzed, at Palm Beach. | minor | entered, `cal.1964-03-30.robert-kennedy-2`: on Edward Kennedy and "the program" |
 | 303 | Mar. 30, 1964, 8:00 p.m. | George Reedy: a man following his car at the Ranch. | minor | entered, `cal.1964-03-30.states-and-cities`: the Air Force's briefing on the Alaska earthquake |
 | 304–305 | Mar. 31, 1964, 3:10 p.m. | Rodney White: family. Furnishing the family house at Johnson City with his nephew. | minor | passed over: family, the furniture of the family house |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-03-31.white-house`. |
 | 311 | Apr. 8, 1964, 12:13 p.m. | Office conversation: Johnson to aides, a wedding and the cherry blossoms. | minor | passed over: remarks with no bearing on public business |
 | 320 | Apr. 17, 1964, 3:52 p.m. | Harry Truman: social. Blair House offered for Truman's visit to Washington. | minor | entered, `cal.1964-04-17.democratic-party`: a favour granted to a former President |
 | 321 | Apr. 20, 1964, 6:45 p.m. | Jack Brooks: social. Brooks back from Texas, Connally's hand. | minor | entered, `cal.1964-04-20.democratic-party`: a member's word on the Governor; Mrs. Johnson's plane struck by lightning |
@@ -100,6 +105,7 @@ Made from the conversations as the book prints them, each one read and ruled; ev
 | 341 | May 2, 1964, 4:30 p.m. | McGeorge Bundy: social. Golf or tennis. | minor | passed over: social, an invitation to golf declined |
 | 345–346 | May 11, 1964, 12:45 p.m. | Joseph Kennedy: social. Johnson to Joseph Kennedy at Hyannis Port, through Ann Gargan. | minor | entered, `cal.1964-05-11.robert-kennedy-2`: on Edward and Robert Kennedy's work |
 | 414–415 | June 17, 1964, 8:58 p.m. | Lady Bird Johnson: family. | minor | passed over: family, the daughters, no bearing on public business |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-06-17.white-house`. |
 | 422–423 | June 20, 1964, 6:46 p.m. | Jacqueline Kennedy: | part of the call of 6:45 p.m., entered there. | unchanged: part of the call entered |
 | 440 | June 25, 1964, 4:52 p.m. | Office conversation: Johnson to Valenti, "I imagine they're in that lake." | passed-over paper (private remarks) | entered, `cal.1964-06-25.mississippi-2` |
 | 440–441 | June 25, 1964, 7:45 p.m. | Chester Clifton: the Secret Service men on his plane. | minor | entered, `cal.1964-06-25.elections-1964-johnson`: the political trip to Detroit and Minneapolis |
@@ -108,6 +114,7 @@ Made from the conversations as the book prints them, each one read and ruled; ev
 | 452 | July 3, 1964, 12:43 p.m. | Jesse Kellam: social. A boat ride on Lake Wirtz. | minor | passed over: social, no bearing on public business |
 | 457 | July 17, 1964, 1:57 p.m. | A.W. Moursund: social. A boat and a fish dinner at the Ranch. | minor | passed over: social, no bearing on public business |
 | 502 | Aug. 4, 1964, 8:35 p.m. | Lady Bird Johnson: family. Mrs. Johnson before his address. | minor | passed over: a repetition; his calls to reach Goldwater before the address are entered, `cal.1964-08-04.goldwater` (the book cited there, 504) |
+| | | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-08-04.white-house`. |
 | 511 | Aug. 9, 1964, 1:16 p.m. | Joseph Haggar Jr.: private. Slacks ordered. | minor | passed over: personal, clothes ordered |
 | 514 | Aug. 13, 1964, 1:10 p.m. | Edward Kennedy: social. Edward Kennedy recovering. | minor | entered, `cal.1964-08-13.elections-1964-atlantic-city`: the reception for Jacqueline Kennedy at the convention |
 | 99 | Dec. 12, 1963, 2:37 p.m. | Office conversation: office routine; Johnson wants texts edited so he can read them, and his office kept clear. | minor | entered, `cal.1963-12-12.transition-and-staff`: the text of a principal's remarks; Check: the place (the Papers: the State Dining Room) |

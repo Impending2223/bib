@@ -126,6 +126,7 @@ Made page by page as the text was read: each dated event within the span Branch 
 | 616 | July 23, 1962 | C. B. King refuses a civil suit against the Camilla officers | minor (a decision not to act; noted in the entry's Check) |
 | 620 | July 1962 | the New York Times's profile of Pritchett | lead (the day not given) |
 | 623 | July 29, 1962 | the President's sloop aground in Lewis Bay, Jacqueline Kennedy's birthday | re-ruled: passed over, family and social (a birthday sail; no bearing on public business) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1962-07-29.john-kennedy`. |
 | 626 | Aug. 1962 | King's devotions in jail; work on *Strength to Love*; Elliott's hearings attended | re-ruled: the book entered, cal.1962-08.king (a principal's publication drafted, R18 as amended); the devotions passed over (religious observance, no bearing on public business); Elliott's hearings in the Albany entries |
 | 626–27 | Aug. 4–5, 1962 | Marilyn Monroe's death; Robert Kennedy at Mass at Gilroy, Calif. | out of the brief (no bearing as Branch gives it) |
 | 627 | Aug. 6, 1962 | Schlesinger's journal on Monroe | re-ruled: passed over, social (Monroe at the birthday party of May; no bearing on public business) |
@@ -150,6 +151,7 @@ Made page by page as the text was read: each dated event within the span Branch 
 | 700–702 | Mar. 3 and 10, 1963 | King's sermons at Ebenezer on evil; "Segregation After Death" | minor (the sermon of Mar. 3 entered; Mar. 10 repeats) |
 | 703 | Mar. 3, 1963 | King preaches in Birmingham for the Reverend Nelson Smith | minor (no word given) |
 | 705 | Mar. 27–29, 1963 | Bernice King born; King back in Birmingham Mar. 29 | re-ruled: passed over, family (the return named in the campaign's entries) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-03-27.king`. |
 | 713–14 | winter 1962–63 | Leflore and Sunflower counties stop distributing the surplus food | lead (Branch gives no day; Dittmer to read) |
 | 717 | Feb. 21, 1963 | Andrew Young to the Bevels against a citizenship center in Mississippi; Annell Ponder to Greenwood, Bernice Robinson to the State | re-ruled: entered, cal.1963-02-21.mississippi (the letter) and cal.1963-03.mississippi (Ponder and Robinson into Mississippi, "within a week" of Feb. 28) |
 | 725 | Apr. 1963 | Doar and Moses in Greenwood after the settlement; Walker turns Forman away in Birmingham; Mayor Sampson's bus to the registrar | lead (no days given) |
@@ -215,6 +217,7 @@ Made page by page as the text was read: each dated event within the span Branch 
 | 857 | July 24, 1963 | Levison, overheard, chuckling at the President's fear of him | re-ruled: entered, cal.1963-07-24.king-2 |
 | 859 | Aug. 1963 | King asks Jones whether Levison understands why he does not call: "he would be rather upset if you did" | re-ruled: entered, cal.1963-08.king-2 (the drafting of the book itself in cal.1963-08-05.king) |
 | 860 | Aug. 1963 | King's private life as Jones knew it | re-ruled: passed over, private (no bearing on public business) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): added to `cal.1963-08-05.king`. |
 | 862-63 | Nov. 11, 1963 | Niebuhr to Scarlett: "Your former choir boy, Barry Goldwater, is cutting a wide swath" | re-ruled: entered, cal.1963-11-11.elections-1964 (a private letter on the Republican race) |
 | 863 | 1963 | King to Jones, overheard: "the Goldwater surge pushes Kennedy more and more to the right" | re-ruled: entered, cal.1963-10-30.king (dated by the memorandum; Check: the day of the talk) |
 | 864 | Aug. 1963 | Stories that the President would send Johnson to Scandinavia during the march | lead (New York Times, Aug. 5, 1963; Johnson's trip to check) |
@@ -234,6 +237,7 @@ Made page by page as the text was read: each dated event within the span Branch 
 | 914 | May-Nov. 1963 | Hue, Quang Duc, the coup of Nov. 1 and Diệm's death | in the calendar (the Vietnam entries); Branch's paragraph a summary, not cited |
 | 916 | Nov. 1963 | Danville's planning: Greenberg to King, Nov. 7; Chase and King to W. J. Irwin of Dan River Mills, Nov. 18; Shuttlesworth to King, Nov. 7 | lead (letters only cited; the Danville thread to check) |
 | 916 | Nov. 16, 1963 | King to Jones: perpetual hiccoughs | re-ruled: passed over, private |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1963-11-16.king`. |
 | 917 | Nov. 20, 1963 | Robert Kennedy's birthday party at Justice | re-ruled: cited under cal.1963-11-20.robert-kennedy, the Kotz reader's pending entry (b6-kotz-judgment-days): a cite for unit A, a Check giving Branch's version of the talk, and its witness |
 | 917-18 | Nov. 24-26, 1963 | Levison, overheard, on the funeral, Ruby and Oswald, and Johnson | re-ruled: entered, cal.1963-11-24.king and cal.1963-11-26.king |
 | 921-22 | Oct.-Dec. 1963 | SCLC's credit cards canceled; Mahalia Jackson's dentist bill | re-ruled: passed over, housekeeping (a dentist's bill private) |

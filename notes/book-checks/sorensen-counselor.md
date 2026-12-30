@@ -73,6 +73,7 @@ Chapters 14 (pp. 156–66), 15 (167–97), 16 (198–202), 17 (203–14), 18 (21
 ## Passed over (the card's grounds)
 
 - Family and social matters with no bearing on public business: the Murrow dinner hoax (p. 307); the sons' softball games and visits (207, 273); Sorensen's second marriage and its end (383–84); Johnson's joining his sons at the White House mess table in Dec. 1963 (379; no business said); the Chaikin dinner planned for Nov. 22, 1963 (363).
+  - Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1962.white-house-2`, `cal.1963-11.transition-and-staff-3`, `cal.1963-12.transition-and-staff-3`, `cal.1963-11-22.transition-and-staff-2`, `cal.1961.transition-and-staff-9`; the softball added to `cal.1963-05-12.civil-rights-the-executive`; no softball found on p. 273.
 - Anecdotes told as examples of method or character with no dated event: the reversible raincoat, quotation and rhyme (pp. 138–41); the Khalil Gibran Society and the sources of "Ask not" (224–25); the Nixon joke at the Jaycees banquet (191–92); the French poultry joke (343).
 - Repetitions of what the calendar holds in full: the missile crisis days of Oct. 16–28, 1962 (cited, not re-entered); the Dallas week (entered only the acts Sorensen's own page dates).
 

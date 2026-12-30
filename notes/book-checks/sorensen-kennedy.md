@@ -136,6 +136,7 @@ How the list was made: the candidate list above. For each dated event not entere
 | 174 | 1960-10 | Wittenberg College speech on ethics in government | entered Nov. 4: cal.1960-10-17.elections-1960-3 (the day from the daybook's APP row) |
 | 179 | 1960-11-03 | "I am going to last about five more days" | private remarks |
 | 185 | 1960-09 | Kennedy on Nixon's hospital; Scott "Truth Squad"; Nixon's "another Truman" | undated |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1960-09.elections-1960-kennedy-11`, `cal.1960.elections-1960-kennedy-31`; "another Truman" cited in `cal.1960-10-02.elections-1960-kennedy-5`. |
 | 187 | 1960-10 | strategy session one October day at Hyannis Port | entered Nov. 4 (R15): cal.1960-10.elections-1960-10 |
 | 187 | 1960 | SAC briefing, Omaha, late summer (p.612 "late in August") | entered Nov. 4 (R15): cal.1960-08.elections-1960-10 ("late in August", 612) |
 | 189 | 1960-09 | Peale withdraws from the group; form letter | entered Nov. 4 (R15): cal.1960-09.elections-1960-4 |

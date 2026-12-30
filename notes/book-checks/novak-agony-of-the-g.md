@@ -215,6 +215,7 @@ Made page by page as the book was read: every dated event in the span the book t
 | 395 | 1964-05 | Stassen's petitions ruled invalid; off the ballot | lead (the day) |
 | 398-99 | 1964-05, early | Eisenhower to Gettysburg by train; Humphrey and Harlow keeping him neutral | lead (undated) |
 | 404-5 | 1964-05/06 | Nixon telephones Goldwater his regrets for Peggy Goldwater's wedding | minor (social) |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1964-05.elections-1964-goldwater`. |
 | 410 n.15-16 | 1964-05 | Hannah Nixon and a Goldwater rally; Rockefeller to reporters, May 28: "They are all ambitious" | minor (social); lead (the remark, May 28) |
 | 420 | 1964-06 | McCabe pledges a large sum to Keisling for any Scranton effort | lead (undated) |
 | 425-26 | 1963 | Romney absent from the Republican governors' caucus at Miami Beach and the founding meeting of the Republican Governors Association at Denver | lead (undated) |

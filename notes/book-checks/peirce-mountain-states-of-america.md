@@ -101,6 +101,7 @@ Made by reading each State's political, economic and governmental sections in fu
 | 204 | Nov. 5, 1968 | Benson votes for Wallace | minor: a private vote |
 | 225 | 1968 | Arizona's State hospital accredited | minor: an administrative act with no policy the book treats |
 | 237 | 1962 | Goldwater's store sold by the family | minor: private |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1962.goldwater`. |
 | 238 | Dec. 1969 | Phoenix's eleven days of smog | out of the brief: after the span |
 | 250 | 1968 | Dedera's report on the Havasupai's income | minor: a newspaper figure, no act |
 | 278 | July 1967 | the Santa Fe Opera's house burns | out of the brief: no bearing on politics or policy |
