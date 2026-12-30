@@ -7525,3 +7525,8 @@ Each awaits a source that gives its time; the book gives none.
 
 - The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
 - *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
+
+## AAPD 1962, docs. 388-427 in part (aapd-1962-r34, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r34-sonnet.md)
+
+- cal.1962-09-06.berlin-and-vienna-3: what Brandt said; DzD IV/8, 1023 f., 1032 f.
+- cal.1962-10-19.berlin-and-vienna-2: the text of point 3 of the SPD's Twelve Points and the place; DzD IV/8, 1317.
