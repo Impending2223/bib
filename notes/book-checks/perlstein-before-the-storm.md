@@ -460,7 +460,7 @@ The rows of `passed-over-for-reader.tsv` for this book, pp. 109-499, in page ord
 - p. 139, Business Week, Newsweek covers; Time cover (old note, line 125): new cal.1961-03-25.press, cal.1961-04-10.press, cal.1961-05-05.press, cal.1961-06.press; words added to cal.1961-06-23.goldwater.
 - p. 148, Goldwater on Walker: "namby-pambies as our generals" (old note, line 127): new cal.1961.right-and-the-military-2, cal.1961.right-and-the-military-3.
 - p. 151, National Indignation Convention, Dallas; Haley "hanging him" (old note, line 130): new cal.1961-11.right-and-the-military-5, cal.1961-11-18.right-and-the-military; words added to cal.1961-11.conservative-movement.
-- p. 152, Eisenhower to Cronkite: extremes always wrong (old note, line 131): new cal.1961-11.right-and-the-military-6, cal.1961-12-04.right-and-the-military, cal.1961-11-26.press, cal.1961-12-01.press, cal.1961.right-and-the-military-5.
+- p. 152, Eisenhower to Cronkite: extremes always wrong (old note, line 131): new cal.1961-11.right-and-the-military-6, cal.1961-12-04.right-and-the-military, cal.1961-11-26.press, cal.1961-12-01.press, cal.1961-12.right-and-the-military-2.
 - p. 155, YAF board fight, Caddy vs Franke (old note, line 133): new cal.1961.conservative-movement-4.
 - p. 160, Morhouse to press: urban programs (old note, line 138): new cal.1960.republican-party-8, cal.1962-01.republican-party-2.
 - p. 161, Shadegg's meeting; Milliken, Cotton urge Goldwater (old note, line 140): new cal.1960-11.goldwater-3, cal.1961.goldwater-5, cal.1961-09.goldwater-2.
@@ -476,7 +476,7 @@ The rows of `passed-over-for-reader.tsv` for this book, pp. 109-499, in page ord
 - p. 200, brain trust meeting, Florida (old note, line 184): new cal.1963-05.goldwater-7, cal.1963.press-2.
 - p. 204, Rockefeller authorizes Chase bail funds (old note, line 187): cite added to cal.1963-05-10.alabama-birmingham.
 - p. 210, Utt newsletter on UN troops (old note, line 192): new cal.1963.right-and-the-military, cal.1963-05.school-aid.
-- p. 226, Goldwater to Stewart Alsop SEP: sell TVA; Fulton letter & reply released (old note, line 203): new cal.1963-06-14.press, cal.1963.press-3; words added to cal.1963-10.goldwater-3; cite added to cal.1963-11.goldwater-2.
+- p. 226, Goldwater to Stewart Alsop SEP: sell TVA; Fulton letter & reply released (old note, line 203): new cal.1963-06-14.press, cal.1963-07-22.press; words added to cal.1963-10.goldwater-3; cite added to cal.1963-11.goldwater-2.
 - p. 232, Goldwater calls White, sends him to SF for convention prep (old note, line 210): words added to cal.1963-10.goldwater-2.
 - p. 238, Pennsylvania Republican rally: Scranton, Scott puns (old note, line 215): words added to cal.1963-10-10.goldwater; new cal.1963-10-21.press, cal.1963-11-18.press, cal.1963-09-27.press; cite added to cal.1963-11-01.goldwater.
 - p. 255, Baroody's AEI men join Kitchel (old note, line 222): words added to cal.1963-10.goldwater-4, cal.1963-09.goldwater-2.
@@ -512,16 +512,16 @@ The rows of `passed-over-for-reader.tsv` for this book, pp. 109-499, in page ord
 - p. 366, Scranton in Utah, Seattle, Oregon (old note, line 329): words added to cal.1964-07.elections-1964-9; new cal.1964.elections-1964-24; Maddox is in cal.1964-07.republican-party-2.
 - p. 375, Scott-Morton deal: three amendments to the floor (old note, line 338): new cal.1964-07.elections-1964-8; the Schorr report is in cal.1964-07-11.elections-1964.
 - p. 397, Johnson to Reedy; RFK "civil rights around our neck" (old note, line 350): new cal.1964-07-20.elections-1964-johnson, cal.1964-07.elections-1964-johnson-2; the meeting is in cal.1964-07-24.elections-1964.
-- p. 415, Burch and Grenier purge RNC staff; campaign at Eye Street (old note, line 355): new cal.1964-08.republican-party-3, cal.1964-08.goldwater-3.
+- p. 415, Burch and Grenier purge RNC staff; campaign at Eye Street (old note, line 355): new cal.1964-07.republican-party-3, cal.1964-08.goldwater-3.
 - p. 426, newspapers' endorsements; Episcopal statement (old note, line 361): new cal.1964-09-19.elections-1964-2, cal.1964-10.press, cal.1964-10.elections-1964-8.
 - p. 435, Case on Opinion in the Capital savaging Goldwater (old note, line 365): new cal.1964.elections-1964-26, cal.1964-09-24.elections-1964.
 - p. 443, Goldwater upper Midwest: "Can my opponent talk?"; Humphrey "socialistic radical" (old note, line 371): new cal.1964-09.elections-1964-9.
 - p. 445, FBI report on NYC riots (old note, line 373): cite added to cal.1964-09-26.states-and-cities; the FBI report is in cal.1964-09-26.states-and-cities.
-- p. 456, Toledo: refunds of school property taxes; Moline: Social Security friends/enemies; Hammond (old note, line 377): new cal.1964.elections-1964-27, cal.1964.elections-1964-28; words added to cal.1964-09.goldwater-3, cal.1964-09-29.goldwater.
-- p. 458, Nixon Milwaukee rally not televised; Luce on TV (old note, line 383): new cal.1964-10.republican-party, cal.1964-10.elections-1964-9, cal.1964-10.elections-1964-10; words added to cal.1960-06-08.right-and-the-military.
-- p. 458, Allen Zoll on speakers' bureau payroll (old note, line 385): new cal.1964-10.republican-party, cal.1964-10.elections-1964-9, cal.1964-10.elections-1964-10; words added to cal.1960-06-08.right-and-the-military.
-- p. 459, Cooper tips to Johnson on Kentucky (old note, line 381): new cal.1964-10.elections-1964-11, cal.1964-09-30.elections-1964-johnson-2, cal.1964.elections-1964-29, cal.1964-10.elections-1964-12, cal.1964.elections-1964-30, cal.1964-10.elections-1964-13, cal.1964-10.elections-1964-14.
-- p. 459, Romney skips Midland County Fair ox roast; Rhodes's late endorsement; Scranton joins Goldw (old note, line 382): new cal.1964-10.elections-1964-11, cal.1964-09-30.elections-1964-johnson-2, cal.1964.elections-1964-29, cal.1964-10.elections-1964-12, cal.1964.elections-1964-30, cal.1964-10.elections-1964-13, cal.1964-10.elections-1964-14.
+- p. 456, Toledo: refunds of school property taxes; Moline: Social Security friends/enemies; Hammond (old note, line 377): new cal.1964-09.elections-1964-12, cal.1964-10.elections-1964-8; words added to cal.1964-09.goldwater-3, cal.1964-09-29.goldwater.
+- p. 458, Nixon Milwaukee rally not televised; Luce on TV (old note, line 383): new cal.1964-09.republican-party-2, cal.1964-09.elections-1964-13, cal.1964-10.elections-1964-10; words added to cal.1960-06-08.right-and-the-military.
+- p. 458, Allen Zoll on speakers' bureau payroll (old note, line 385): new cal.1964-09.republican-party-2, cal.1964-09.elections-1964-13, cal.1964-10.elections-1964-10; words added to cal.1960-06-08.right-and-the-military.
+- p. 459, Cooper tips to Johnson on Kentucky (old note, line 381): new cal.1964-09.elections-1964-14, cal.1964-09-30.elections-1964-johnson-2, cal.1964.elections-1964-29, cal.1964-10.elections-1964-12, cal.1964.elections-1964-30, cal.1964-10.elections-1964-13, cal.1964-10.elections-1964-14.
+- p. 459, Romney skips Midland County Fair ox roast; Rhodes's late endorsement; Scranton joins Goldw (old note, line 382): new cal.1964-09.elections-1964-14, cal.1964-09-30.elections-1964-johnson-2, cal.1964.elections-1964-29, cal.1964-10.elections-1964-12, cal.1964.elections-1964-30, cal.1964-10.elections-1964-13, cal.1964-10.elections-1964-14.
 - p. 480, NY Republicans at Harvard Club: Goldwater network fight (old note, line 391): new cal.1964-07.elections-1964-10.
 - p. 492, Mardian on plane; Goldwater: "lose it my way" (old note, line 397): new cal.1964-10.elections-1964-15, cal.1964-10.goldwater-5, cal.1964-10.goldwater-6.
 - p. 494, White's memo; Goldwater: "Agree completely on morality issue" (old note, line 402): new cal.1964-10.goldwater-7.
