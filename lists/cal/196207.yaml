@@ -1119,23 +1119,17 @@ entries:
     place: moscow
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
-    c: Moscow. Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail. General Dement'yev, head of the Soviet military mission, raises again the U-2s. He arrived July 2 on a two-week working visit. Raúl Castro spends two weeks in Moscow negotiating a five-year treaty on the Soviet forces. Khrushchev answers too the risk of discovery.
-    cuts:
-      -
-        - 7
-        - '5'
-      -
-        - 129
-        - '6'
-      -
-        - 209
-        - '7'
-      -
-        - 256
-        - '2'
-      -
-        - 348
-        - '8'
+    c: Moscow.{5} Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail.{6} General Dement'yev, head of the Soviet military mission, raises again the U-2s.{7} He arrived July 2 on a two-week working visit.{2} Raúl Castro spends two weeks in Moscow negotiating a five-year treaty on the Soviet forces.{8} Khrushchev answers too the risk of discovery.{9}
+    n: 'Memorandum prepared in the Office of Current Intelligence, "Cuban Situation" (July 3, 1962), [FRUS 1961–63, X, doc. 349](https://history.state.gov/historicaldocuments/frus1961-63v10/d349). [[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17); [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552; [[w.zubok-failed-empire]], 145. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. To check: Raúl Castro at the plenum of the Cuban Communist Party''s Central Committee, Jan. 23, 1968, in James G. Blight and Philip Brenner, *Sad and Luminous Days*, 43 (cited by [[w.zubok-failed-empire]], 145 n.82). Names: Raúl Castro, Khrushchev.'
+    src:
+      c: 9212c4c6
+      rows:
+        - 'w.fursenko-khrushchevs-cold-war 444: 5, 6, 7'
+        - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 6'
+        - 'w.taubman-khrushchev 551–52: 5, 6, 7, 2'
+        - 'w.taubman-khrushchev 552: 8'
+        - 'w.zubok-failed-empire 145: 5, 6, 7'
     cut_from:
       '5': '1'
       '6': '1'
@@ -1143,104 +1137,7 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: 'Memorandum prepared in the Office of Current Intelligence, "Cuban Situation" (July 3, 1962), [FRUS 1961–63, X, doc. 349](https://history.state.gov/historicaldocuments/frus1961-63v10/d349). [[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17); [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
-    src:
-      c: a2344220
-      rows:
-        - 'w.fursenko-khrushchevs-cold-war 444: 5, 6, 7'
-        - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
-        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 6'
-        - 'w.taubman-khrushchev 551–52: 5, 6, 7, 2'
-        - 'w.taubman-khrushchev 552: 8'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 7
-            - '5'
-          -
-            - 129
-            - '6'
-          -
-            - 209
-            - '7'
-          -
-            - 256
-            - '2'
-          -
-            - 348
-            - '8'
-        theirs:
-          -
-            - 209
-            - '1'
-          -
-            - 256
-            - '2'
-          -
-            - 394
-            - '5'
-        base:
-          -
-            - 209
-            - '1'
-          -
-            - 256
-            - '2'
-          -
-            - 348
-            - '5'
-        from: git merge lists/cal/196207.yaml
-      - field: cut_from
-        ours:
-          '5': '1'
-          '6': '1'
-          '7': '1'
-          '2': '1'
-          '3': '1'
-          '4': '1'
-        theirs:
-          '2': '1'
-          '3': '1'
-          '4': '1'
-        base:
-          '2': '1'
-          '3': '1'
-          '4': '1'
-        from: git merge lists/cal/196207.yaml
-      - field: n
-        ours: 'Memorandum prepared in the Office of Current Intelligence, "Cuban Situation" (July 3, 1962), [FRUS 1961–63, X, doc. 349](https://history.state.gov/historicaldocuments/frus1961-63v10/d349). [[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17); [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
-        theirs: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552; [[w.zubok-failed-empire]], 145. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. To check: Raúl Castro at the plenum of the Cuban Communist Party''s Central Committee, Jan. 23, 1968, in James G. Blight and Philip Brenner, *Sad and Luminous Days*, 43 (cited by [[w.zubok-failed-empire]], 145 n.82). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
-        base: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.prezidium-tsk-kpss-1954]], III, 1002 n.8; [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). [[w.taubman-khrushchev]], 551–52; [[w.taubman-khrushchev]], 552. Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). Check: Taubman, [[w.taubman-khrushchev]], 551, has Dementyev try to raise the U-2s before the Presidium approved the missiles, Malinovsky kicking him. See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
-        from: git merge lists/cal/196207.yaml
-      - field: src
-        ours:
-          c: a2344220
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 444: 5, 6, 7'
-            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
-            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 6'
-            - 'w.taubman-khrushchev 551–52: 5, 6, 7, 2'
-            - 'w.taubman-khrushchev 552: 8'
-        theirs:
-          c: 9212c4c6
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 444: 1'
-            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
-            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 1'
-            - 'w.taubman-khrushchev 551–52: 1, 2'
-            - 'w.taubman-khrushchev 552: 5'
-            - 'w.zubok-failed-empire 145: 1'
-        base:
-          c: a2344220
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 444: 1'
-            - 'w.prezidium-tsk-kpss-1954 III, 1002 n.8: 2'
-            - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 1'
-            - 'w.taubman-khrushchev 551–52: 1, 2'
-            - 'w.taubman-khrushchev 552: 5'
-        from: git merge lists/cal/196207.yaml
     time_range:
       - 1962-07-03T06:00Z
       - 1962-07-03T14:00Z

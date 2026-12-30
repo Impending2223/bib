@@ -39,113 +39,19 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [testing]
-    c: 'The Presidium.{1} Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead."{2} The dismantling of NATO, SEATO and CENTO "our most sacred dream."{3} The press against his speech: "the journalists write about what the government thinks."{4} Endorsed;{5} Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. Resolved: the Foreign and Defense Ministries to redraft the delegation''s directives within a week, with a first and a second Soviet position.{6}'
+    c: 'The Presidium.{1} Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead."{2} The dismantling of NATO, SEATO and CENTO "our most sacred dream."{3} The press against his speech: "the journalists write about what the government thinks."{4} Endorsed;{5} Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. Resolved: the Foreign and Defense Ministries to redraft the delegation''s directives within a week, with a first and a second Soviet position.{6} Khrushchev speaks too of the missiles and his terms.{7}'
     n: '[[w.fursenko-khrushchevs-cold-war]], 255–56; [[w.prezidium-tsk-kpss-1954]], I, 422–35 (Protocol 262 and the stenogram); [[w.prezidium-tsk-kpss-1954]], III, 83–96 (P 262/I: Khrushchev''s proposals agreed, the Foreign and Defense Ministries to draft the directives; their note of Jan. 26, the draft directives of Jan. 25 and the principles of general and complete disarmament); [[w.prezidium-tsk-kpss-1954]], III, 83–84 (P 262/I); [[w.prezidium-tsk-kpss-1954]], III, 977 n.2; [[w.prezidium-tsk-kpss-1954]], III, 977, 979 (the notes to no. 210); [[w.zubok-failed-empire]], 102–3, 134. Check: the stenogram (I, 435) has Khrushchev: "Now they themselves think we are stronger, and we propose this"; the words in c are Fursenko and Naftali''s. Check: the stenogram (I, 435) has the journalists write what the governments (правительства) think, plural. To check: stenogram of the Presidium of the Central Committee on the directives for the Soviet delegation to the Ten-Nation Disarmament Committee, Feb. 1, 1960, in Fursenko et al., eds., *Prezidium TsK KPSS*, I (cited by [[w.zubok-failed-empire]], 134 n.40). See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Brezhnev, Gromyko, de Gaulle.'
     src:
-      c: 8c07c19e
+      c: 55c32f2b
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
+        - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6, 7'
         - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
-        - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
-        - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
+        - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6, 7'
+        - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6, 7'
         - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
+        - 'w.zubok-failed-empire 102–3, 134: 3'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:gromyko-andrei, name:de-gaulle-charles, vis:only:ussr]
-    conflict:
-      - field: c
-        ours: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. Resolved: the Foreign and Defense Ministries to redraft the delegation''s directives within a week, with a first and a second Soviet position.'
-        theirs: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. The resolution apart. Those present. Khrushchev speaks too of the missiles and his terms.'
-        base: 'The Presidium. Khrushchev proposes offering to destroy the strategic delivery systems: "Now let''s call for cuts in an area where they think we are ahead." The dismantling of NATO, SEATO and CENTO "our most sacred dream." The press against his speech: "the journalists write about what the government thinks." Endorsed; Brezhnev for saving it for de Gaulle in March, Gromyko for waiting; no day set. The resolution apart. Those present.'
-        from: git merge lists/cal/196002.yaml
-      - field: cuts
-        ours:
-          -
-            - 14
-            - '1'
-          -
-            - 154
-            - '2'
-          -
-            - 220
-            - '3'
-          -
-            - 308
-            - '4'
-          -
-            - 318
-            - '5'
-          -
-            - 540
-            - '6'
-        theirs:
-          -
-            - 14
-            - '1'
-          -
-            - 154
-            - '2'
-          -
-            - 220
-            - '3'
-          -
-            - 308
-            - '4'
-          -
-            - 318
-            - '5'
-          -
-            - 488
-            - '6'
-        base:
-          -
-            - 14
-            - '1'
-          -
-            - 154
-            - '2'
-          -
-            - 220
-            - '3'
-          -
-            - 308
-            - '4'
-          -
-            - 318
-            - '5'
-          -
-            - 435
-            - '6'
-        from: git merge lists/cal/196002.yaml
-      - field: src
-        ours:
-          c: 8c07c19e
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
-            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
-        theirs:
-          c: 5c93fae9
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
-            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
-            - 'w.zubok-failed-empire 102–3, 134: 3'
-        base:
-          c: d4869dbe
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 255–56: 1, 2, 3, 4, 5, 6'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.47: 1, 2'
-            - 'via w.fursenko-khrushchevs-cold-war 255 n.46: 4'
-            - 'w.prezidium-tsk-kpss-1954 I, 422–35: 1, 2, 3, 4, 5, 6'
-            - 'via x.1960-02-01.presidium-stenogram: 1, 2, 3, 4, 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 III, 83–96: 1, 5'
-        from: git merge lists/cal/196002.yaml
     time_range:
       - 1960-02-01T06:00Z
       - 1960-02-01T14:00Z
