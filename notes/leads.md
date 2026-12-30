@@ -7629,3 +7629,11 @@ Each awaits a source that gives its time; the book gives none.
 - Department of State Bulletin, June 15, 1964, 924-26: the Romanian joint declaration, cal.1964-06-01.romania.
 - The United Nations' record of the June 4 resolution (not reached).
 - XVIII 62, the earlier instruction to Cairo on the UAR missile program (Deptel 5567): cal.1964-05-30.egypt.
+
+## FRUS June 6-8, 1964 (frus-1964-06-3, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-06-3-sonnet.md)
+
+- XXVIII 79 prints the first missing pilot "Krusmann"; "Klusmann" in the calendar: cal.1964-06-07.laos-7.
+- XXVIII 80 and 81: the order of the planes in the strike proposed; whether the meeting is the 12:30 National Security Council of cal.1964-06-07.laos-2: cal.1964-06-07.laos-8.
+- XXVIII 81: 1 1/2 lines not declassified in the Harriman and McCone exchange: cal.1964-06-07.laos-10.
+- XXIX pt. 1, 17: McNamara's "decide now" in Rusk's draft against his wish of June 5 to put the matter off (n.4): cal.1964-06-08.korea.
+- XXXII 7 and 8: a name withheld (the first attaché with Reid); no record of Mann's meeting with Bonilla of June 8: cal.1964-06-07.latin-america-dominican-republic, cal.1964-06-06.latin-america-dominican-republic-3.
