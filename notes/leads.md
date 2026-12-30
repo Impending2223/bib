@@ -7520,3 +7520,8 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1968-02.elections-1968-6: Wicker's column on the Concord session with McCarthy. Look: *New York Times*, early Feb. 1968.
 - Sources not held: Wicker's letter from "Fred" and interview notes; William H. Chafe, *The Unfinished Journey* (1986), no card.
 
+## Black, *Richard M. Nixon*, pp. 489-576 (b18-black-2, merged Dec. 30, 2026)
+
+- cal.1967-10.elections-1968: Elmer Bobst as a long-standing influence on Nixon for opening relations with China (Black, 499 n., undated). Source not reached.
+- Fortas's consulting fees and retirement from the bench, May 1969 (Black, 532; no day): the calendar has no entry. Look: the press of May 1969.
+- Muggeridge on Eisenhower as an indulgent nanny putting America to bed (Black, 506, undated): the date and place in Muggeridge's writings.
