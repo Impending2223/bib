@@ -7516,3 +7516,10 @@ Each awaits a source that gives its time; the book gives none.
 - II, doc. 160: no record of the Rowan–Johnson talk of Feb. 19 found beyond the Daily Diary ([[cal.1965-02-19.vietnam-9]]).
 - II, doc. 158: whether a copy of CIA's Feb. 23 memorandum reached the White House before the 5:30 meeting is not determined ([[cal.1965-02-23.vietnam-diplomacy-10]]).
 - The unread telegrams, memoranda and minutes the footnotes cite are under "To check:" on their entries and in the witnesses file.
+
+## FRUS reading list 1965-02, part 9 (frus-1965-02-9, merged Dec. 30, 2026; notes/book-checks/frus-1965-02-9-sonnet.md)
+
+- X, doc. 52 n.2: Vance's Aug. 21, 1964 memorandum to the Joint Chiefs on the underground command center, not in the calendar.
+- X, doc. 77: the study "Department of Defense Command and Control Support to the President"; a copy to be sought ([[cal.1965-02-26.defense]]).
+- XVIII, doc. 166 n.1: the Johnson–Rusk recordings, Tape F65.09, would settle the day of the two calls ([[cal.1965-02-27.jordan-7]]).
+- II, doc. 169: the full names of Do, Tuyen, Diem, Thuan and the rest of the Quát cabinet; the diacritics of Tran Van An, Tran Thanh Ben and Pham Van Dong ([[cal.1965-02-27.vietnam-saigon-3]]).
