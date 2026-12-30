@@ -20,10 +20,10 @@ b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | merged Dec. 24 (58 added)
 b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | merged Dec. 24 (145 added)
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | merged Dec. 24 (92 added); cited by chapter and note
-b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 376-488 merged Dec. 24 (60 added); left: 489-508, the notes from ch. 8 n. 12, then -2
-b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: 207-264 merged Dec. 24 (27 added); left: 265-386
+b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 376-488 merged Dec. 24 (60 added); -2, 489-576: reading from Dec. 29
+b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: 207-264 merged Dec. 24 (27 added); -2, 265-386: reading from Dec. 29
 b18-price | `w.price-with-nixon` | 1-66, and the rest searched | 18 | stopped at the start, Dec. 24; nothing entered
-(Dec. 24, the owner: finish the merging of what is read, and only that; no reading until they say.)
+(Reading stopped Dec. 24, begun again Dec. 29, 10 p.m., on the owner's word to the queue session.)
 then | Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
 b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 added; the thread `maryland`)
@@ -51,6 +51,7 @@ cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | merged Dec. 24 (402 added)
 cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | merged Dec. 24 (334 added)
 cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | merged Dec. 24 (212 added)
 cq-1963-12-d | Dec. 27, 1963 | 2241 on | merged Dec. 24 (225 added); CQ paused here
+cq-1964-01-a | *CQ Weekly* | Jan. 3, 1964 | | not begun: the owner paused the CQ readers Dec. 23, and has not lifted that by name; asked Dec. 29
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
 

@@ -1,6 +1,6 @@
 """massign1.py NAME 'SOURCE' 'PAGES' [DATE]: the merger's assignment for a source with one reader"""
 import sys,os
-import os; S=os.environ['READS']+'/'; HERE=os.path.dirname(os.path.abspath(__file__))+'/'; n,src,pages=sys.argv[1:4]; date=sys.argv[4] if len(sys.argv)>4 else '2026-12-23'
+import os; S=os.environ['READS']+'/'; HERE=os.path.dirname(os.path.abspath(__file__))+'/'; n,src,pages=sys.argv[1:4]; date=sys.argv[4] if len(sys.argv)>4 else os.environ['DATE']
 rd=lambda p: open(p).read().strip() if os.path.exists(p) else ''
 os.makedirs(S+'runs/merge-'+n,exist_ok=True)
 open(f'{S}runs/merge-{n}.md','w').write(f"""# Assignment: merger of {n}
