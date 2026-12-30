@@ -2,10 +2,10 @@
 the build's design, step 4).
 
 STYLE
- 1. Five kinds: a work's long citation (works.py, FIRST CITE), a statute's (footnotes.py, STYLE 9), a person's
-    characters (cjk.py, STYLE 3), a term's (cjk.py, STYLE 8b), a Chinese paper's item (zhcite.py, STYLE 3). Each
-    module says what of its kind an entry holds (its `_held`); keys() keeps the answer, which depends on the entry
-    and not on the page.
+ 1. Six kinds: a work's long citation (works.py, FIRST CITE), a statute's (footnotes.py, STYLE 9), a person's
+    characters (cjk.py, STYLE 3), a term's (cjk.py, STYLE 8b), a Chinese paper's item (zhcite.py, STYLE 3),
+    a person's full name in "Names:" (nametip.py, STYLE 4). Each module says what of its kind an entry holds (its
+    `_held`); keys() keeps the answer, which depends on the entry and not on the page.
  2. A page's firsts: its entries in their order (cjk.page_rows; a thread's or a place's page, cjk.as_page), each key
     first where no entry before it has it: a walk over the kept keys. {(entry id, key)}, by kind.
  3. signature(): the entry's keys that are first on the page being built. Two pages on which it has the same print the
@@ -13,13 +13,13 @@ STYLE
 """
 import contextlib
 
-KINDS = ("_first_cites", "_stat_firsts", "_first_cjk", "_first_terms", "_first_zh")
+KINDS = ("_first_cites", "_stat_firsts", "_first_cjk", "_first_terms", "_first_zh", "_first_full")
 
 
 def _holders():
-    from . import cjk, footnotes, works, zhcite
+    from . import cjk, footnotes, nametip, works, zhcite
     return {"_first_cites": works.held, "_stat_firsts": footnotes.held, "_first_cjk": cjk.held_names,
-            "_first_terms": cjk.held_terms, "_first_zh": zhcite.held}
+            "_first_terms": cjk.held_terms, "_first_zh": zhcite.held, "_first_full": nametip.persons}
 
 
 def keys(series, e):

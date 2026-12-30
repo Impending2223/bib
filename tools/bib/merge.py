@@ -12,6 +12,7 @@ The rules, field by field (three-way: base = what the editor started from):
     unchanged on one side      -> take the other side's change
     same change on both sides  -> take it
     tags / also / aliases      -> set merge: keep both sides' additions, honor removals
+    cut_from                   -> goes with the cuts: a conflict wherever they are one (cuts.py, STYLE 4)
     different text changes     -> CONFLICT: ours stays in place; both versions are
                                   recorded in the entry's `conflict:` list
 A conflict never blocks the merge. It is data: `./bib conflicts` lists them,
@@ -46,6 +47,7 @@ def three_way(base, ours, theirs, source):
     """Merge one entry. base may be None (unknown). Returns the merged entry."""
     out = {"id": ours.get("id") or theirs.get("id")}
     conflicts = list(ours.get("conflict", [])) + [c for c in theirs.get("conflict", []) if c not in ours.get("conflict", [])]
+    had = len(conflicts)
     fields = [f for f in store.ENTRY_FIELDS if f not in SKIP]
     fields += [f for f in list(ours) + list(theirs) if f not in fields and f not in SKIP]
     for f in fields:
@@ -53,6 +55,9 @@ def three_way(base, ours, theirs, source):
         o, t = ours.get(f), theirs.get(f)
         if o == t:
             v = o
+        elif f == "cut_from" and any(c.get("field") == "cuts" for c in conflicts[had:]):
+            v = o                   # ours, with our cuts: theirs alone would say a number of our line had been cut
+            conflicts.append({"field": f, "ours": o, "theirs": t, "base": b, "from": source})
         elif f in SET_FIELDS:
             v = _set_merge(b if base else [], o, t) or None
         elif base is not None and b == o:
@@ -271,6 +276,27 @@ class Report:
         self.lines.append(f"{status:9} {eid}{': ' + msg if msg else ''}")
 
 
+def _prefetch_bases(series, ops):
+    """The versions the patch's `base:` revs name, found together before any op runs: the entry as it stands where the rev is
+    its own (a later op of the same patch may change it first), else one walk of the history for all of them. find_base
+    gives the same answers as one search for each."""
+    from . import basefind
+    pairs = []
+    for op in ops:
+        for body in op.values() if isinstance(op, dict) else []:
+            eid, rev = (body.get("id"), body.get("base")) if isinstance(body, dict) else (None, None)
+            if not (isinstance(eid, str) and rev):
+                continue
+            rev = _base(rev)
+            hit = series.get(eid)
+            if hit and store.rev(hit[2]) == rev:
+                basefind.keep(eid, rev, hit[2])
+            else:
+                pairs.append((eid, rev))
+    if pairs:
+        basefind.prefetch(pairs)
+
+
 def apply_patch(series, patch, source, report, dry=False):
     """The patch's ops applied to the series in memory, then written: all or nothing. If any op errors, no file is
     written (no section, no deferred op), so the patch can be fixed and merged again as if never tried. Returns the
@@ -298,6 +324,7 @@ def apply_patch(series, patch, source, report, dry=False):
         hit = series.get((body or {}).get("id")) if isinstance(body, dict) else None
         if hit and hit[2].get("id") not in _addops.START:
             _addops.START[hit[2]["id"]] = (store.rev(hit[2]), _claims.chash(hit[2].get("c")))
+    _prefetch_bases(series, ops)
     errors = report.errors
     for op in ops:
         (kind, body), = op.items()
@@ -478,7 +505,8 @@ def op_edit(series, body, source, report, touched):
     if not body.get("base"):
         # No base: the editor did not say which version they changed. Apply,
         # and say so; use a base whenever two hands may be at work.
-        merged = theirs
+        from . import cuts as _cuts
+        merged = _cuts.drop_live(theirs)      # its line may have a number since cut in two (cuts.py, STYLE 4)
         note = "applied without a base (last writer wins)"
     else:
         base = find_base(series, eid, _base(body["base"]))
@@ -490,6 +518,8 @@ def op_edit(series, body, source, report, touched):
             for k in named:
                 base[k] = "\x00unknown"
             note = f"base {_base(body['base'])} not found"
+        from . import citeform                 # a form the save sets is no change of either side's (citeform.py, STYLE 2)
+        base, theirs = citeform.in_form(base), citeform.in_form(theirs)
         merged = three_way(base, cur, theirs, source)
         for c in merged.get("conflict", []):
             if c.get("base") == "\x00unknown":
@@ -709,7 +739,7 @@ def combine(series, keep_id, drop_id, source, report, touched):
         if f in SKIP or f in SET_FIELDS or f in line:
             continue
         a, b = keep.get(f), drop.get(f)
-        if b is None or a == b:
+        if b is None or a == b or (f == "part_of" and str(b) == keep_id):      # a part folded into its own whole
             continue
         if a is None:
             new[f] = b
@@ -808,6 +838,9 @@ def resolve(series, eid, take, field=None):
     else:
         new.pop("conflict", None)
     new = store.normalize_entry(new)
+    if not any(c.get("field") in LINE_FIELDS[:3] for c in left):
+        from . import cuts as _cuts
+        _cuts.drop_live(new)                  # the line taken may have a number the other side cut (cuts.py, STYLE 4)
     if new.get("c") != cur.get("c"):
         # The line settled to another text: renew the map's hash where its parts are all still in the line, as
         # op_edit does on a clean merge (cuts.py, STYLE 12; Dec. 18, 2026: 41 maps left stale by tools/threeway.py).

@@ -16,6 +16,10 @@ STYLE
  3. A number is unique in its entry, never changed and never used again. A new part takes the highest number the entry
     has used, plus one (next_id: the line's numbers and those `cut_from` records). The numbers need not be in order.
  4. When a part is cut in two, both halves take new numbers, and `cut_from` records the old: {'5': '2', '6': '2'}.
+    The old number no longer stands in the line. Where it does (live_olds), a row that names it would take in the
+    halves' words too: a merge of two branches, one of which had cut the line, left 53 such entries (Dec. 24, 2026).
+    So `cut_from` goes with the cuts it was made with (merge.three_way), a settled line drops what does not fit it
+    (drop_live), and `./bib check` refuses what is left.
  5. In memory the line is plain: store.normalize_entry takes the marks out of a calendar entry's `c` (strip) and keeps
     them as `cuts`, a list of [place, number], the place an offset into the plain line (the mark stood after
     line[:place]). store.stored_form puts them back (insert) and leaves `cuts` out. The rev is of the stored form.
@@ -33,8 +37,9 @@ STYLE
     them in the line as it then stands (locate), readies the entry (ensure), and cuts where it must (name).
 10. `add-words` puts new words into the line as a part of their own (add_words), with their own source: no earlier
     source is made to support them, and two readers adding to one entry do not conflict.
-11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses states
-    nothing. One that changes or removes words already in the line states `kind: reword` (no number, no date and no
+11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses is refused
+    unless the new line marks them as a part of their own (the owner, Dec. 29, 2026: new text and citations "separated
+    from the old mechanically, into footnoted blocks"): `add-words` does it. One that changes or removes words already in the line states `kind: reword` (no number, no date and no
     tagged person's name changes), `kind: correct` (the same edit adds to the note the sentence that names the
     settling record), or `kind: expand` (R8a: the line rewritten fuller from the record the note cites first, which
     stays in the note; numbers, dates and names may change, and no sentence is added: the owner, Nov. 30, 2026, of
@@ -143,6 +148,24 @@ def units_of(e):
             if new in out:
                 out[old] = sorted(set(out.get(old, [])) | set(out[new]))
     return out
+
+
+def live_olds(e):
+    """[(new number, old number)] of `cut_from` whose old number still stands in the line (STYLE 4): never right."""
+    live = {str(n) for _, n in e.get("cuts") or []}
+    return [(str(new), str(old)) for new, old in (e.get("cut_from") or {}).items() if str(old) in live]
+
+
+def drop_live(e):
+    """`cut_from` less the lines whose old number still stands in the line, changed in place; the entry."""
+    gone = {new for new, _ in live_olds(e)}
+    if gone:
+        left = {k: v for k, v in e["cut_from"].items() if str(k) not in gone}
+        if left:
+            e["cut_from"] = left
+        else:
+            del e["cut_from"]
+    return e
 
 
 def next_id(e):
@@ -393,8 +416,11 @@ def edit_problems(old, new_line, body, names=()):
     kept = [u for u in olds if u in news]
     was = [u for u in olds if u not in news]              # units changed or removed
     now = [u for u in news if u not in olds]              # units changed or new
-    if not was:
-        return []                                         # only new words: an addition (R33a), free
+    if not was:                                           # only new words: a part of their own, with their source
+        if len(strip(new_line)[1]) > len(old.get("cuts") or []):
+            return []
+        return ["the edit only adds words to the line, and nothing parts them or their source from what stood there: "
+                "write add-words (tools/bib/addops.py), which marks them as a part of their own under their own source"]
     kind = body.get("kind")
     if kind not in ("reword", "correct", "expand"):
         return ["the edit changes words already in the line: state kind: reword (the same facts in other words), "

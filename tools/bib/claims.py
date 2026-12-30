@@ -667,10 +667,16 @@ def problems(series):
     """(errors, warnings): errors are rows that do not parse or name nothing the note prints; warnings are counts
     (a stale map, unmapped rows, a source with no row, a unit no source covers), one line each, the entries listed by
     `./bib claims stats`."""
+    return tally([part(series, (e for _, e in calendar(series)))])
+
+
+def part(series, entries):
+    """(errors, counts, [the ids whose "Made public:" is untied]) for some of the calendar's entries, each by itself
+    (sheets.py keeps them a file at a time); tally() makes problems() of the parts."""
     errors, counts = [], collections.Counter()
     reg = register(series)
     untied = []
-    for _, e in calendar(series):
+    for e in entries:
         if "Made public" in (e.get("n") or "") and public_untied(e):
             untied.append(e["id"])
         if e.get("src") is not None:
@@ -703,6 +709,8 @@ def problems(series):
             if kind in ("card", "via") and pin:
                 k = item_key(item)
                 have, want = _pages(k[2] if k[0] == "card" else ""), _pages(pin)
+                if kind == "via" and have:          # a sentence cited at p. 47 may carry its note over, on p. 48
+                    have = have | {p + 1 for p in have}
                 if have is not None and want is not None and not want <= have:
                     errors.append((e["id"], f"src row's pages {pin} not among the note's ({k[2]}): {r!r}"))
             if u is None:
@@ -729,6 +737,16 @@ def problems(series):
             if (k[0] == "card" and k[2] and ("card", k[1]) not in mapped) or (k[0] == "url" and ("url", k[1]) not in mapped):
                 counts["unrowed"] += 1
                 break
+    return errors, counts, untied
+
+
+def tally(parts):
+    """problems(), from the parts in the calendar's order."""
+    errors, counts, untied = [], collections.Counter(), []
+    for e, c, u in parts:
+        errors += e
+        counts.update(c)
+        untied += u
     warns = []
     words = {"stale": "readers' maps made against an earlier `c` (map again; write the new hash)",
              "unmapped": "rows not yet mapped to units (`?`: the note's parenthetical, to be turned into letters)",

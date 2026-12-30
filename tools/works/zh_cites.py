@@ -6,6 +6,8 @@ the pinyin is made from the characters by script.
 
     python3 tools/works/zh_cites.py                 a dry run: the counts, and each change (--quiet: the counts)
     python3 tools/works/zh_cites.py --write         the files rewritten in place, and the list for a reader written
+    python3 tools/works/zh_cites.py --uncarded      STYLE 13 alone, the counts (with --write, the list)
+    python3 tools/works/zh_cites.py --italics       STYLE 12 alone, a dry run (with --write, written; --quiet)
     --root DIR                                      another checkout, or a copy
 
 Needs pypinyin (requirements-dev.txt) and jieba 0.42.1 (word division; `pip install jieba==0.42.1`, or an unpacked
@@ -74,9 +76,35 @@ STYLE
    (place_of); else the entry is listed. The dateline goes to the dating record (DATING), unless a dating record has
    the entry's dateline's day already. What the parser does not read whole goes, unchanged, to
    notes/cjk/xinhua-credits-unsure.tsv (`--unsure` writes that list alone).
+12. `--italics` (a run of its own: nothing else is changed): the 《》 or 〈〉 round a title's characters after the title in
+   italics, '*Gaosong tu* 《高松图》', '*Tall Pines* (《高松图》)', goes: '*Gaosong tu* 高松图' (L7 [775c]: "No brackets or
+   guillemets enclose a title"), in the calendar's notes, glosses and lines. Only the two marks go. Not where any of
+   these is so (_italic_why); then it is a row of notes/cjk/italic-titles-for-reader.tsv, which `--write` writes
+   afresh: the words in italics are pinyin and not the characters' own, or open in lower case ("the *ci* 《满江红》":
+   a kind of poem, not the title); the characters open or close with a title's mark of their own, have no Chinese
+   character, or run on after the closing mark ("《红旗》杂志"); in a line, the line or its citation would print
+   otherwise than now (cjk.walk); the claim map would break.
+13. `--uncarded`: the Chinese works the calendar's notes cite in words, with no card, page by page, against L7 [775c]:
+   the list notes/cjk/uncarded-cites-for-reader.tsv, written afresh with `--write` (without it, the counts); no entry
+   is changed. A carded work needs no such check: its card has the long form and the build shortens it (works.py).
+   a. What is read (`uncarded_cites`): in a note (not its "Names:", its "The words:" or its "Check: the Latin form
+      ..."), a title in italics that is pinyin (whole syllables, two words or more, a capital first), or that has characters after it; a quoted title
+      with characters after it, its pinyin or six characters or more; a title in 《》 or 〈〉 with nothing before it.
+      Not a paper of PAPERS or its item (the [zh-cite] check has them), nor a quoted name (every word a capital).
+      A gloss is not read.
+   b. The page is the page of the calendar, its entries in the page's order (cjk.page_rows). One work is one pinyin,
+      its letters alone; a title given in characters or in English is matched by the script's pinyin of its characters.
+   c. A row for each work on each page whose first cite there lacks any of the title's pinyin, characters or English,
+      or its author's characters or transliteration (AUTHORS), or keeps 《》 round it. With it: how many later cites on
+      the page repeat the characters (L7 gives there the transliteration alone; a card makes the build do so), and
+      what the tree has of the title in another cite, or the script's pinyin, marked "(script)", for a reader to
+      check. The English is only what a reader wrote.
+   d. A title that a card has already (by its `title` or `script`) says so: the cite wants the card's link, no more.
+   e. The rows are sorted by the work, so that a reader settles a work once for all its pages.
 """
 import argparse
 import collections
+import functools
 import glob
 import os
 import re
@@ -89,7 +117,7 @@ REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "tools"))
 sys.path.insert(0, HERE)
 
-from bib import claims, cuts, zhcite  # noqa: E402
+from bib import cjk, claims, cuts, zhcite  # noqa: E402
 from newspaper_cites import emit, values  # noqa: E402
 from zh_pinyin import COMPOUND, HAN, SURNAMES, person, pinyin  # noqa: E402
 
@@ -810,6 +838,236 @@ def run(root, write, show=None):
     return res
 
 
+# --- 《》 after italics (STYLE 12) -------------------------------------------------------------------------------------
+
+ITALIC = os.path.join("notes", "cjk", "italic-titles-for-reader.tsv")
+ITALIC_HEAD = ("entry", "field", "why the script leaves it", "the words")
+EMPH = re.compile(r"\*(?P<lab>[^*\n]+)\*")
+ITALIC_AT = re.compile(r" (?P<paren>\()?(?=[《〈])")
+
+
+def _italic_why(lab, zh, after, paren):
+    """Why the marks round zh, after the words lab in italics, are left, or None (STYLE 12)."""
+    if not HAN.search(zh):
+        return "no Chinese characters in the marks"
+    if zh[0] in "《〈" or zh[-1] in "》〉":
+        return "a title that opens or closes with a title's marks"
+    if paren and after[:1] != ")":
+        return "more than the title in the parenthesis"
+    if re.match(r" ?[" + CJK_CH + r"《〈“「『\d]", after):
+        return "characters run on after the title"
+    if lab.lstrip("\"'“‘")[:1].islower():
+        return "the words in italics open in lower case: perhaps not the title"
+    if zhcite.is_pinyin(lab, 1) and not _like(lab, pinyin(zh)):
+        return "the words in italics are not the characters' pinyin"
+    return None
+
+
+def unmark(v):
+    """(the text with the marks round a title after its italics gone, how many, [(why, the words)] left) (STYLE 12)."""
+    out, k, n, left = [], 0, 0, []
+    for m in EMPH.finditer(v):                       # the emphases in their order, so that no closing * opens one
+        a = ITALIC_AT.match(v, m.end())
+        if not a:
+            continue
+        b0 = a.end()
+        b1 = _close(v, b0)
+        if b1 < 0:
+            continue
+        zh = v[b0 + 1:b1]
+        why = _italic_why(m.group("lab"), zh, v[b1 + 1:], a.group("paren"))
+        if why:
+            left.append((why, v[m.start():b1 + 12]))
+            continue
+        out += [v[k:b0], zh]
+        k, n = b1 + 1, n + 1
+    return "".join(out) + v[k:], n, left
+
+
+def _shown(c):
+    w = cjk.walk(cuts.strip(c)[0])
+    return w.line, w.cites, w.terms
+
+
+def run_italics(root, write, show=None):
+    """STYLE 12 over the calendar: (the titles freed, values, files, rows for a reader)."""
+    n = nv = nf = 0
+    rows = []
+    for path in sorted(glob.glob(os.path.join(root, "lists", "cal", "*.yaml"))):
+        text = open(path, encoding="utf-8").read()
+        if "《" not in text and "〈" not in text:
+            continue
+        f, eid = File(path), None
+        todo = [(i, pre, raw, e, fld) for i, pre, raw, e, fld in values(f.lines)]
+        for i, ln in enumerate(f.lines):
+            m = re.match(r"^  - id: (\S+)", ln)
+            eid = m.group(1) if m else eid
+            if ln.startswith("    c: "):
+                todo.append((i, "    c: ", ln[len("    c: "):], eid, "c"))
+        for i, pre, raw, eid, fld in sorted(todo):
+            if "《" not in raw and "〈" not in raw:
+                continue
+            v = yaml.safe_load(raw)
+            if not isinstance(v, str):
+                continue
+            new, k, left = unmark(v)
+            rows += [(eid, fld, *x) for x in left]
+            if new == v:
+                continue
+            e, why = f.ents[eid], None
+            if fld == "c":
+                old_c, new_c = cuts.strip(v)[0], cuts.strip(new)[0]
+                if _shown(v) != _shown(new):
+                    why = "the page would print the line otherwise"
+                elif len(claims.units(old_c)) != len(claims.units(new_c)):
+                    why = "the claim map would break"
+            if e.get("src") and fld in ("c", "n"):
+                was, now = (dict(e, **{fld: cuts.strip(x)[0] if fld == "c" else x}) for x in (v, new))
+                if not _resolves(was) <= _resolves(now):
+                    why = "the claim map would break"
+            if why:
+                rows.append((eid, fld, why, v[:300]))
+                continue
+            f.set(i, pre, raw, new)
+            if fld == "c":
+                rehash(f, eid, old_c, new_c)
+                e["c"] = new
+            elif fld == "n":
+                e["n"] = new
+            n, nv = n + k, nv + 1
+            if show:
+                show(eid, fld, v, new, ["marks after italics"])
+        if f.changed:
+            nf += 1
+            if write:
+                f.write()
+    if write:
+        with open(os.path.join(root, ITALIC), "w", encoding="utf-8") as fh:
+            fh.write("\n".join("\t".join(re.sub(r"\s+", " ", x) for x in r) for r in [ITALIC_HEAD, *rows]) + "\n")
+    return n, nv, nf, rows
+
+
+def rehash(f, eid, old_c, new_c):
+    """The claim map was made against the line: its hash goes with it (claims, STYLE 4)."""
+    a, b = f.span(eid)
+    for j in range(a, b):
+        if f.lines[j] == "    src:" and f.lines[j + 1].strip().strip("'").endswith(claims.chash(old_c)):
+            f.lines[j + 1] = f.lines[j + 1].replace(claims.chash(old_c), claims.chash(new_c))
+
+
+# --- the works cited with no card, page by page (STYLE 13) ----------------------------------------------------------
+
+UNCARDED = os.path.join("notes", "cjk", "uncarded-cites-for-reader.tsv")
+UNCARDED_HEAD = ("the work", "what is wanting", "page", "entry", "cites on the page", "later cites there with characters",
+                 "pinyin", "characters", "English", "the words")
+NOT_CITES = re.compile(r"(?:The words|Names|Check: the Latin forms?\b[^:.]*):?.*?"
+                       r"(?=(?:To check|Check|Made public|Printed for internal circulation|Circulated in China|See|Names|The words)\b|$)")
+ENGLISH_WORD = re.compile(r"\b(?:the|of|and|in|to|a|for|on|with|from|by|at)\b", re.I)
+_MARKED = r"(?P<m>《(?:[^《》]|《[^《》]*》)*》|〈(?:[^〈〉]|〈[^〈〉]*〉)*〉)"
+_BARE = r"(?P<zh>[" + CJK_CH + r"「『“][^A-Za-z(){}\[\]*\"《》〈〉;,.]*(?:\([" + CJK_CH + r"、，]+\))?)"
+TITLE_CITE = re.compile(r"(?:\*(?P<i>[^*\n]+)\*|\"(?P<q>[^\"\n]+)\")(?: \(?(?:" + _MARKED + "|" + _BARE + r"))?"
+                        r"|(?<![" + CJK_CH + r"「『“”」』》〉])" + _MARKED.replace("<m>", "<alone>"))
+NOT_PINYIN = {"One Canada", "Long Time Coming"}        # English titles whose words are all pinyin syllables
+GIVEN_EN = re.compile(r"\)? ?(?:\(\"(?P<e>[^\"]*[A-Za-z][^\"]*)\"|\(\*(?P<f>[^*]*[A-Za-z][^*]*)\*|\[(?P<g>[A-Z][^\]]+)\](?!\())")
+
+
+@functools.lru_cache(None)
+def _syllable_rx():
+    """A word of whole pinyin syllables, by pypinyin's own table: a name with no characters to tell it by (STYLE 13a)."""
+    from pypinyin import lazy_pinyin
+    from pypinyin.constants import PINYIN_DICT
+    known = {s for k in PINYIN_DICT for s in lazy_pinyin(chr(k), v_to_u=True) if re.fullmatch("[a-zü]+", s)}
+    known -= {"n", "ng", "m", "hm", "hng", "ê", "o", "io", "yo"}
+    return re.compile("(?:" + "|".join(sorted(known, key=len, reverse=True)) + ")+")
+
+
+def _all_pinyin(name):
+    if name in NOT_PINYIN or not re.fullmatch(r"[A-Za-zü0-9\s'’\"“”.,:;()!?·•–—-]+", name):
+        return False
+    return all(_syllable_rx().fullmatch(w) for w in re.findall("[a-zü]+", name.lower()))
+
+
+class Cite:
+    def __init__(self, py, zh, en, wants, words):
+        self.py, self.zh, self.en, self.wants, self.words = py, zh, en, wants, words
+        self.key = _letters(py or pinyin(zh))
+
+
+def uncarded_cites(note):
+    """The Chinese works a note cites in words: [Cite] (STYLE 13a)."""
+    v = NOT_CITES.sub(lambda m: "\0" * len(m.group(0)), note or "")
+    papers = [(m.start(), m.end()) for m, _ in zhcite.items(v)]
+    out = []
+    for m in TITLE_CITE.finditer(v):
+        if "\0" in m.group(0) or any(a <= m.start() < b for a, b in papers):
+            continue
+        name, marked = m.group("i") or m.group("q"), m.group("m") or m.group("alone")
+        zh = (marked[1:-1] if marked else m.group("zh") or "").strip()
+        after = v[m.end():]
+        if zh and (not HAN.search(zh) or HAN.match(after)):
+            continue
+        if name and (name in zhcite.PAPERS or name in zhcite.PAPER_ALT):
+            continue
+        is_py = bool(name) and not ENGLISH_WORD.search(name) and zhcite.is_pinyin(name, 1 if zh else 2)
+        if name and not zh and (m.group("q") or not is_py or name[:1].islower() or not _all_pinyin(name)):
+            continue
+        if m.group("q") and (len(HAN.findall(zh)) < 6 and not (is_py and _like(name, pinyin(zh)))
+                             or name[:1].islower() or (is_py or len(name.split()) < 4)
+                             and all(w[:1].isupper() for w in name.split())):
+            continue
+        if is_py and zh and not _like(name, pinyin(zh)):
+            is_py = False
+        en = GIVEN_EN.match(after) if zh or is_py else None
+        en = next((x for x in en.groups() if x), None) if en else None
+        if name and not is_py:
+            en = en or name
+        wants = [w for w, no in (("pinyin", not is_py), ("characters", not zh), ("English", not en),
+                                 ("the marks taken off", bool(marked))) if no]
+        au = AUTHORS.search(v[:m.start()].rsplit("\0", 1)[-1])
+        if au and not re.match(r"(?:In|On|See|The|As|From|By|Also|Check|Made|To|At|After|Before|" + zhcite.MON + r")\b",
+                               au.group("au")):
+            aw = []
+            author_text(au.group("au"), aw)
+            wants += [re.sub(r"^the (characters|transliteration) of the author", r"\1 of the author", w) for w in aw]
+        out.append(Cite(name if is_py else "", zh, en or "", wants, v[max(0, m.start() - 40):m.end() + 50].replace("\0", " ").strip()))
+    return out
+
+
+def run_uncarded(series):
+    """The rows of the list (STYLE 13c to e)."""
+    carded = {}
+    for cid, c in series.works.cards.items():
+        for x in (c.get("title"), c.get("script")):
+            if isinstance(x, str) and x:
+                k = _letters(pinyin(x)) if HAN.search(x) else _letters(x) if zhcite.is_pinyin(x, 1) else ""
+                if len(k) > 5:
+                    carded.setdefault(k, cid)
+    pages, dates, given = {}, collections.defaultdict(list), collections.defaultdict(lambda: ["", "", ""])
+    for lst in series.lists.values():
+        if lst.kind != "calendar":
+            continue
+        for h, e in cjk.page_rows(series, lst):
+            dates[h].append(str(e.get("date") or "")[:7])
+            for v in cjk.store_list(e.get("n")):
+                for x in uncarded_cites(v) if isinstance(v, str) else ():
+                    pages.setdefault((x.key, h), []).append((e["id"], x))
+                    g = given[x.key]
+                    for i, val in enumerate((x.py, x.zh, x.en)):
+                        g[i] = g[i] or val
+    rows = []
+    for (key, h), cites in pages.items():
+        eid, x = cites[0]
+        py, zh, en = given[key]
+        months = sorted(d for d in dates[h] if len(d) == 7)
+        card = carded.get(key)
+        wants = [f"the link to its card, {card}"] if card else x.wants
+        if wants:
+            rows.append((py or zh, "; ".join(wants), "–".join(dict.fromkeys((months[0], months[-1]))) if months else str(h),
+                         eid, str(len(cites)), str(sum(1 for _, y in cites[1:] if y.zh)),
+                         py or f"{pinyin(zh)} (script)", zh, en, x.words))
+    return sorted(rows, key=lambda r: (_letters(r[6]), r[2], r[3])), len(pages), len({k for k, _ in pages})
+
+
 UNSURE_HEAD = ("entry", "what is unsure", "the credit, in its place", "the line's opening")
 
 
@@ -838,10 +1096,7 @@ def the_lines(f, res, show):
             res["rows"].append((eid, "c", "the claim map would break: rewrite by hand", v[:300]))
             continue
         f.set(i, "    c: ", raw, new)
-        a, b = f.span(eid)
-        for j in range(a, b):                  # the map was made against this line: its hash goes with it (claims, STYLE 4)
-            if f.lines[j] == "    src:" and f.lines[j + 1].strip().strip("'").endswith(claims.chash(old_c)):
-                f.lines[j + 1] = f.lines[j + 1].replace(claims.chash(old_c), claims.chash(new_c))
+        rehash(f, eid, old_c, new_c)
         res["made"] |= {(zh, py) for zh, py in MADE_NOW if f'"{py}" {zh}' in new}
         res["kinds"]["title in a line"] += n
         res["values"] += 1
@@ -856,7 +1111,35 @@ def main():
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--unsure", action="store_true", help="write the list of unsure credits alone (STYLE 11)")
     ap.add_argument("--corporate", action="store_true", help="write the cards' corporate authors list alone (STYLE 7)")
+    ap.add_argument("--italics", action="store_true", help="the marks round a title after its italics, alone (STYLE 12)")
+    ap.add_argument("--uncarded", action="store_true", help="the works cited with no card, page by page, alone (STYLE 13)")
     a = ap.parse_args()
+    if a.italics:
+        n, nv, nf, rows = run_italics(a.root, a.write, None if a.quiet else lambda eid, fld, was, now, kinds: print(
+            f"{eid} [{fld}]\n  - {was}\n  + {now}"))
+        print(f"{n} titles after italics lose their marks, in {nv} values of {nf} files" + ("" if a.write else " (dry run)"))
+        for w, k in collections.Counter(r[2] for r in rows).most_common():
+            print(f"  {k:5d} left: {w}")
+        return
+    if a.uncarded:
+        from bib import store
+        rows, n, works = run_uncarded(store.Series())
+        if a.write:
+            path, why = os.path.join(a.root, UNCARDED), {}
+            if os.path.exists(path):                     # a reader's "why left" stays with its work and entry
+                with open(path, encoding="utf-8") as fh:
+                    why = {(r[0], r[3]): r[10] for r in (x.rstrip("\n").split("\t") for x in fh) if len(r) > 10 and r[10]}
+            rows = [(*r, why.get((re.sub(r"\s+", " ", r[0]), r[3]), "")) for r in rows]
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write("\n".join("\t".join(re.sub(r"\s+", " ", x) for x in r)
+                                   for r in [(*UNCARDED_HEAD, "why left"), *rows]) + "\n")
+        print(f"{works} works with no link to a card, first cited {n} times on a page; {len(rows)} of these lack something, "
+              f"of {len({_letters(r[6]) for r in rows})} works" + (f": {UNCARDED}" if a.write else " (nothing written)"))
+        for w, k in collections.Counter(re.sub(r" (?:the author .*|w\..*)$", lambda m: " an author" if "author" in m.group(0)
+                                                else "", w) for r in rows for w in r[1].split("; ")).most_common():
+            print(f"  {k:5d} {w}")
+        print(f"  {sum(int(r[5]) for r in rows):5d} later cites on a page that repeat the characters")
+        return
     if a.corporate:
         from bib import store
         rows = sorted(set(zhcite.card_problems(store.Series())), key=lambda r: (r[1], r[0]))

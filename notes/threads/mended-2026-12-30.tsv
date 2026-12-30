@@ -1,0 +1,578 @@
+# The thread tags tools/threads/by_words.py wrote wrongly (commit 187a211b7), found by reading a sample or the whole of each
+# of its rules, Dec. 30, 2026: an entry a row, its id, then +SLUG added, -SLUG taken off, ^SLUG made its first thread.
+# Applied with: python3 -I tools/threads/by_words.py --list notes/threads/mended-2026-12-30.tsv
+1960-01-01.china-agriculture-3	-china-collectivization
+1960-01-03.africa	-radio-and-television
+1960-01-04.south-asia-3	-radio-and-television
+1960-01-06.africa-6	-radio-and-television
+1960-01-06.crime-and-hijacking	-automobiles
+1960-01-06.defense-2	-defense-sea ^defense
+1960-01-06.south-asia	-fisheries
+1960-01-07.defense-7	-defense-sea +defense-air
+1960-01-07.europe-and-the-alliance-turkey	-defense-force-levels +defense
+1960-01-07.press-and-broadcasting-4	-antitrust
+1960-01-07.transportation	-defense-sea
+1960-01-08.south-asia-9	+press-world -press
+1960-01-09.soviet-union-space	-soviet-union-space-cooperation ^soviet-union-space
+1960-01-10.east-germany	-iron-and-steel
+1960-01-11.africa-5	+press -press-world
+1960-01-11.middle-east-6	+press -press-world
+1960-01-12.china-foreign-11	+press -press-world -taiwan
+1960-01-13.cuba-2	-radio-and-television
+1960-01-14.foreign-aid	-taiwan
+1960-01-14.soviet-union-10	+press -press-world
+1960-01-15.china-tibet	-radio-and-television
+1960-01-15.soviet-union-2	-radio-and-television
+1960-01-15.soviet-union-3	-radio-and-television
+1960-01-15.soviet-union-space	-radio-and-television
+1960-01-15.west-germany	-taiwan
+1960-01-16.japan	-grains-rice
+1960-01-18.economy	-waters
+1960-01-18.japan-5	+press-world -press
+1960-01-19.middle-east-2	-defense-force-levels +defense
+1960-01-19.portugal	-iron-and-steel
+1960-01-19.trade	-antitrust
+1960-01-19.transportation	-defense-sea
+1960-01-22.china-foreign-4	-grains-rice
+1960-01-22.soviet-union-space	-soviet-union-space-cooperation ^soviet-union-space
+1960-01-22.testing-4	-radio-and-television
+1960-01-23.defense	-defense-missiles
+1960-01-23.europe-and-the-alliance-france-2	-defense-sea +defense
+1960-01-24.burma-3	-broadcasting +press-world -press
+1960-01-24.taiwan	-overseas-chinese
+1960-01-25.soviet-union	-soviet-union-space-cooperation ^soviet-union +soviet-union-space
+1960-01.cuba-5	-radio-and-television
+1960-02-02.south-asia-15	-overseas-chinese
+1960-02-05.japan	-iron-and-steel
+1960-02-05.yugoslavia	-overseas-chinese
+1960-02-07.britain	-radio-and-television
+1960-02-07.taiwan-3	-grains-rice
+1960-02-08.economy-2	-fisheries
+1960-02-09.japan-2	-grains-rice
+1960-02-14.indonesia-3	-radio-and-television
+1960-02-14.latin-america	+press -press-world
+1960-02-16.foreign-aid	-taiwan
+1960-02-16.foreign-aid-4	-taiwan
+1960-02-16.india-17	-overseas-chinese
+1960-02-16.indonesia-4	+press-world -press -broadcasting
+1960-02-17.africa-algeria-morocco-3	-radio-and-television
+1960-02-17.burma	-radio-and-television
+1960-02-17.consumers	-coal
+1960-02-17.india-12	+press -press-world
+1960-02-17.latin-america-2	-radio-and-television
+1960-02-17.transportation-2	-defense-sea +defense
+1960-02-19.soviet-union-culture	-taiwan
+1960-02-20.india-4	-radio-and-television
+1960-02-22.china-leadership-3	-china-collectivization
+1960-02-23.transportation	-fisheries
+1960-02-24.india-3	+press-world -press
+1960-02-28.cuba-2	+press -press-world
+1960-02-28.india	-broadcasting +press-world -press
+1960-02-28.indonesia-6	-fisheries
+1960-02-29.india-7	-overseas-chinese
+1960-03-03.congress-4	-antitrust
+1960-03-03.defense-2	-defense-missiles
+1960-03-03.indonesia	-radio-and-television
+1960-03-04.west-germany	-defense-force-levels +defense
+1960-03-05.west-germany	-defense-force-levels +defense
+1960-03-07.indonesia-9	-radio-and-television
+1960-03-08.congo-2	-broadcasting
+1960-03-08.cuba-bay-of-pigs-2	-radio-and-television
+1960-03-10.iraq-2	-radio-and-television
+1960-03-11.tunisia	-defense-force-levels +defense
+1960-03-14.turkey	-defense-sea +defense
+1960-03-15.britain-2	-defense-force-levels +defense
+1960-03-15.defense	-defense-sea ^defense
+1960-03-15.foreign-aid-8	-banking
+1960-03-19.congress	-banking
+1960-03-21.oil	+press -press-world
+1960-03-23.soviet-union-3	+press -press-world
+1960-03-25.farm	-banking
+1960-04-04.defense-2	-defense-sea
+1960-04-05.cuba-2	-radio-and-television
+1960-04-07.foreign-aid-6	-waters
+1960-04-12.defense-2	-defense-sea +defense-air
+1960-04-15.program-13	-antitrust
+1960-04-18.conservation-2	-banking
+1960-04-18.soviet-union	-radio-and-television
+1960-04-21.china-economy	-china-industry-steel
+1960-04-21.foreign-aid-2	-waters
+1960-04-21.foreign-aid-3	-waters
+1960-04-21.foreign-aid-6	-waters
+1960-04-22.cuba	-radio-and-television
+1960-04-22.testing-5	+press -press-world
+1960-04-23.europe-and-the-alliance-france	+press -press-world
+1960-04-28.health	-antitrust
+1960-05-14.congress	-state-and-local-taxes
+1960-05-17.consumers	-antitrust
+1960-05-19.congress-3	-electric-power
+1960-05-23.cuba-2	-radio-and-television
+1960-05-23.hungary-2	-radio-and-television
+1960-05-23.morocco-2	-radio-and-television
+1960-05-25.farm-2	-defense-sea +defense
+1960-05-25.soviet-union	-radio-and-television
+1960-05-26.china-economy-2	-china-industry-steel
+1960-05-26.farm	-defense-sea +defense
+1960-05-26.farm-3	-defense-sea +defense
+1960-05-26.space-2	-defense-air +defense
+1960-05-31.thailand-6	-overseas-chinese
+1960-05.vietnam	-defense-force-levels +defense
+1960-06-01.europe-and-the-alliance-4	-defense-force-levels
+1960-06-10.china-economy-6	-china-industry-steel
+1960-06-15.consumers-2	-coal
+1960-06-15.states-and-cities	-antitrust
+1960-06-18.china-leadership-7	-china-collectivization
+1960-06-27.japan-and-korea-far-east	-radio-and-television
+1960-07-01.soviet-union	-defense-force-levels +defense
+1960-07-03.crime-and-hijacking-2	-defense-force-levels +defense
+1960-07-04.berlin-and-vienna	-radio-and-television
+1960-07-04.middle-east-2	-radio-and-television
+1960-07-06.china-economy	-automobiles
+1960-07.foreign-aid-2	-electric-power
+1960-08-25.laos-7	-radio-and-television
+1960-08-29.china-organization-4	-china-collectivization
+1960-09-07.congo-8	-radio-and-television
+1960-09-08.thailand	-radio-and-television
+1960-09-12.congo-4	-radio-and-television
+1960-09-17.laos	-grains-rice
+1960-09-23.congress-5	-electric-power
+1960-09-26.china-leadership-4	-china-collectivization
+1960-09.china-leadership-6	-china-collectivization
+1960-09.europe-and-the-alliance-britain	-radio-and-television
+1960-10-01.china-leadership-4	-radio-and-television
+1960-10-08.africa-3	-radio-and-television
+1960-10-08.china	-china-collectivization
+1960-10-13.latin-america-9	-radio-and-television
+1960-10-17.cuba-2	-radio-and-television
+1960-10-24.latin-america-3	-radio-and-television
+1960-10-31.economy-2	-defense-force-levels +defense
+1960-11-22.consumers	-coal
+1960-11-28.states-and-cities	-antitrust
+1960-12-03.china-organization	-overseas-chinese
+1960-12-08.defense-4	-defense-sea ^defense
+1960-12-16.foreign-aid-10	-taiwan
+1960-12-18.europe-and-the-alliance-3	-radio-and-television
+1960-12-30.china-economy	-china-industry-steel
+1960-12-30.china-leadership-9	-china-industry-steel
+1960-12.china-2	-china-collectivization
+1960.china	-china-collectivization
+1960.china-leadership-42	-automobiles
+1960.europe-and-the-alliance-britain	+foreign-aid -foreign-aid-world
+1960.foreign-aid-4	-electric-power
+1961-01-02.congo-3	-radio-and-television
+1961-01-03.congress-10	-banking
+1961-01-11.congress-2	-banking
+1961-01-12.china-propaganda-3	-overseas-chinese
+1961-01-16.defense-4	-defense-sea ^defense
+1961-01-17.economy-3	-antitrust
+1961-01-19.defense	-defense-force-levels ^defense
+1961-01-25.congress-11	-coal
+1961-01-25.press-and-broadcasting	-grains-rice
+1961-01-27.china	-china-collectivization
+1961-01-30.vietnam-4	-radio-and-television
+1961-02-06.china-economy	-overseas-chinese
+1961-02-06.defense-11	-defense-sea ^defense
+1961-02-07.china-leadership-10	-china-industry-steel
+1961-02-14.soviet-union-7	-soviet-union-space-cooperation ^soviet-union +soviet-union-space
+1961-02-16.economy-gold-3	-banking
+1961-02-23.latin-america	-defense-force-levels +defense
+1961-02-24.albania	-radio-and-television
+1961-03-09.berlin-and-vienna-3	+press -press-world
+1961-03-09.press-and-broadcasting	^press -press-world
+1961-03-10.berlin-and-vienna-3	+press -press-world
+1961-03-10.foreign-aid-3	-waters
+1961-03-20.economy-2	-banking
+1961-03-20.economy-4	-federal-taxes
+1961-03-23.press-and-broadcasting	-broadcasting
+1961-04-01.cuba	+press -press-world
+1961-04-03.taiwan	-overseas-chinese
+1961-04-06.press-and-broadcasting	^press -press-world
+1961-04-08.west-germany	-defense-force-levels +defense
+1961-04-11.cuba-bay-of-pigs-6	+press -press-world
+1961-04-11.cuba-bay-of-pigs-8	+press -press-world
+1961-04-12.health	-antitrust
+1961-04-15.cuba-bay-of-pigs-11	-radio-and-television
+1961-04-17.cuba-bay-of-pigs-16	+press -press-world
+1961-04-17.cuba-bay-of-pigs-19	+press -press-world
+1961-04-19.laos-4	-radio-and-television
+1961-04-20.indonesia-2	-taiwan
+1961-04-23.cuba-bay-of-pigs	-radio-and-television
+1961-04-23.cuba-bay-of-pigs-5	-radio-and-television
+1961-04-24.berlin-and-vienna-4	-defense-force-levels +defense
+1961-04-25.africa-algeria-morocco-6	-defense-force-levels +defense
+1961-04-28.right-and-the-military	-defense-sea +defense
+1961-04.africa	-defense-force-levels +defense
+1961-04.cuba-bay-of-pigs-15	+press -press-world
+1961-05-06.press-and-broadcasting	^press-world -press
+1961-05-23.berlin-and-vienna-2	+press -press-world
+1961-05-25.korea-leadership	-fisheries
+1961-05.china-4	+press -press-world
+1961-06-03.latin-america-dominican-republic-3	+press -press-world
+1961-06-09.west-germany	+press -press-world
+1961-06-15.berlin-and-vienna	-radio-and-television
+1961-06-26.health	-electric-power
+1961-06-26.united-nations-2	+press -press-world
+1961-06-28.consumers	-antitrust
+1961-06-29.china-leadership-3	-radio-and-television
+1961-06-30.israel	-radio-and-television
+1961-06.china	-fisheries
+1961-07-10.berlin-and-vienna-2	+press -press-world
+1961-07-12.congress	-antitrust
+1961-07-14.soviet-union-2	+press -press-world
+1961-07-27.american-indians	-banking
+1961-07-27.press-and-broadcasting-6	^press -press-world
+1961-07-31.united-nations-2	-overseas-chinese
+1961-08-03.europe-and-the-alliance	-defense-force-levels +defense
+1961-08-07.berlin-and-vienna	-radio-and-television
+1961-08-07.transportation	-defense-sea +defense
+1961-08-10.laos	-defense-force-levels +defense
+1961-08-11.mongolia	+press -press-world
+1961-08-14.berlin-and-vienna-22	+press -press-world
+1961-08-15.berlin-and-vienna-16	+press -press-world
+1961-08-28.health	-banking
+1961-08-30.cuba-bay-of-pigs	+press -press-world
+1961-08-30.cuba-bay-of-pigs-2	+press -press-world
+1961-08-30.press-and-broadcasting	^press -press-world
+1961-08-31.economy-gold-3	-federal-taxes
+1961-08.china-3	-china-collectivization
+1961-09-04.testing	+broadcasting -radio-and-television
+1961-09-12.cuba-bay-of-pigs	+press -press-world
+1961-09-22.press-and-broadcasting	^press -press-world
+1961-09-23.defense-7	-defense-sea
+1961-09-28.latin-america-2	+press -press-world
+1961-09-29.laos	-defense-force-levels +defense
+1961-09.cuba-bay-of-pigs	+press -press-world
+1961-10-02.defense	-defense-force-levels
+1961-10-20.africa-algeria-morocco	-defense-force-levels +defense
+1961-10.cuba-bay-of-pigs-27	-grains-rice
+1961-10.cuba-bay-of-pigs-99	-grains-rice
+1961-11-22.berlin-and-vienna-15	+press -press-world
+1961-11-22.elections-1964	-defense-sea +defense
+1961-11-28.economy-2	-banking
+1961-12-20.vietnam-5	+press -press-world
+1961-12.economy-gold	-banking
+1961.cuba-bay-of-pigs-2	-radio-and-television
+1962-01-05.europe-and-the-alliance-2	-defense-force-levels +defense
+1962-01-08.china-famine-2	-overseas-chinese
+1962-01-17.berlin-and-vienna-3	-radio-and-television
+1962-01-19.berlin-and-vienna-8	-radio-and-television
+1962-01.defense-soviet-forces	-defense-air
+1962-01.press-and-broadcasting	^press -press-world
+1962-02-07.berlin-and-vienna-5	-fisheries
+1962-02-16.cuba-2	+press -press-world
+1962-02-19.cuba-2	-radio-and-television
+1962-02-21.jobs-and-wages-31	-antitrust
+1962-02-21.soviet-union-culture	+press -press-world
+1962-02-27.west-germany-2	-radio-and-television
+1962-02-27.west-germany-6	-radio-and-television
+1962-03-02.testing	-radio-and-television
+1962-03-07.west-germany-14	-radio-and-television
+1962-03-10.africa-algeria-morocco	-radio-and-television
+1962-03-28.defense-2	-defense-sea ^defense
+1962-04-10.press-and-broadcasting	^press -press-world
+1962-04-13.berlin-and-vienna-13	-radio-and-television
+1962-04-13.berlin-and-vienna-20	+press -press-world
+1962-04-15.berlin-and-vienna	-radio-and-television
+1962-05-13.berlin-and-vienna	+press -press-world +broadcasting -radio-and-television
+1962-05-15.west-germany-2	-defense-force-levels +defense
+1962-05-28.europe-and-the-alliance-7	+press -press-world
+1962-05-29.vietnam	+press -press-world
+1962-06-01.france	-radio-and-television
+1962-06-02.guinea	-radio-and-television
+1962-06-20.france-3	-defense-force-levels +defense
+1962-06.france	-defense-force-levels +defense
+1962-07-01.berlin-and-vienna-3	-defense-force-levels +defense
+1962-07-06.africa-algeria-morocco-7	-defense-force-levels +defense
+1962-07-19.china-leadership-11	-radio-and-television
+1962-07-20.defense-2	-defense-force-levels ^defense
+1962-07-22.china-center-2	-radio-and-television
+1962-07.press-and-broadcasting	^press -press-world
+1962-08-29.cuba	-radio-and-television
+1962-08-30.cuba	-fisheries
+1962-09-20.france	-radio-and-television
+1962-09-25.missile-crisis	-defense-air +defense
+1962-10-04.france	-radio-and-television
+1962-10-14.africa-algeria-morocco	-radio-and-television
+1962-10-15.africa-algeria-morocco-4	-radio-and-television
+1962-10-16.africa-algeria-morocco-2	-radio-and-television
+1962-10-18.france	-radio-and-television
+1962-10-19.missile-crisis-3	+press -press-world
+1962-10-23.missile-crisis-10	-defense-air +defense
+1962-10-26.france	-radio-and-television
+1962-10-26.missile-crisis-5	-defense-air +defense
+1962-10-26.missile-crisis-6	+press -press-world
+1962-10-27.missile-crisis-12	-defense-sea +defense
+1962-10-27.missile-crisis-14	-defense-air
+1962-10-27.missile-crisis-diplomacy-8	-radio-and-television
+1962-10-30.press-and-broadcasting	^press -press-world
+1962-11-07.france	-radio-and-television
+1962-11-15.china-bomb	-taiwan
+1962-11-20.missile-crisis	+press -press-world
+1962-11-24.vietnam-hanoi	+press -press-world
+1962-12-04.defense-3	-defense-force-levels
+1962-12-11.missile-crisis	+press -press-world
+1962-12-14.europe-and-the-alliance	-defense-missiles +defense
+1962-12-31.france	-radio-and-television
+1963-01-18.berlin-and-vienna	-radio-and-television
+1963-01-19.west-germany-3	-radio-and-television
+1963-02-19.china-leadership-5	-overseas-chinese
+1963-03-17.vietnam	-radio-and-television
+1963-03-30.press-and-broadcasting-2	-electric-power
+1963-03-30.press-and-broadcasting-3	-electric-power
+1963-03.cuba-4	+press -press-world +broadcasting -radio-and-television
+1963-04-19.france	-radio-and-television
+1963-05-08.middle-east	+press -press-world
+1963-05-08.vietnam	-radio-and-television
+1963-05-09.soviet-union	+press-world -press
+1963-05-22.taiwan	+press -press-world
+1963-05-30.china-leadership-2	-sugar
+1963-06-04.cuba	-radio-and-television
+1963-06-16.soviet-union-space	-soviet-union-space-cooperation ^soviet-union-space +soviet-union
+1963-07-12.march-on-washington	-press +broadcasting
+1963-07-15.press-and-broadcasting	^press -press-world
+1963-08-15.vietnam	+press -press-world
+1963-08-22.vietnam	+press -press-world
+1963-09-02.testing	+press -press-world
+1963-09-04.vietnam	+broadcasting -radio-and-television
+1963-09-09.korea-5	-overseas-chinese
+1963-09-10.china-foreign	-overseas-chinese
+1963-09-26.west-germany	-radio-and-television
+1963-09-28.yugoslavia-7	-radio-and-television
+1963-09-30.china-foreign-26	-overseas-chinese
+1963-10-01.china-foreign-34	-overseas-chinese
+1963-10-02.press-and-broadcasting	^press -press-world
+1963-10-03.china-foreign-19	-radio-and-television
+1963-10-08.cuba	-radio-and-television
+1963-10-22.welfare	-automobiles
+1963-11-13.vietnam-2	+press -press-world
+1963-11-19.press-and-broadcasting	^press -press-world
+1963-11-20.trade-2	-banking
+1963-11-25.economy	-waters
+1963-12-07.press-and-broadcasting	^press -press-world
+1963-12-21.defense	-electric-power
+1963-12-31.france	-radio-and-television
+1964-01-15.latin-america-panama-5	-radio-and-television
+1964-01-20.china-leadership-7	-radio-and-television
+1964-01-21.foreign-aid	-taiwan
+1964-01-31.latin-america	+press -press-world
+1964-02-06.vietnam	+press -press-world
+1964-02-07.cuba-15	+press -press-world
+1964-02-07.cuba-16	+press -press-world
+1964-02-19.latin-america	+press -press-world
+1964-02-29.berlin-and-vienna	-radio-and-television
+1964-02-29.cuba	+press -press-world
+1964-02-29.vietnam	+press -press-world
+1964-03-04.vietnam-5	+press -press-world +broadcasting -radio-and-television
+1964-03-12.soviet-union-leadership-2	-iron-and-steel
+1964-03-17.press-and-broadcasting-2	^press -press-world
+1964-03-17.vietnam-4	+broadcasting -radio-and-television
+1964-03-20.africa-wheelus-3	+press -press-world
+1964-03-30.latin-america-brazil-4	+press -press-world
+1964-03-31.latin-america-brazil-8	+press -press-world
+1964-04-01.latin-america-3	+press -press-world
+1964-04-02.latin-america-brazil	+press -press-world
+1964-04-20.vietnam	+press -press-world
+1964-04-22.vietnam-4	+press -press-world
+1964-04.vietnam-9	+press -press-world
+1964-04.vietnam-congress	-radio-and-television
+1964-05-02.china-army	-fisheries
+1964-05.soviet-union-2	+press -press-world
+1964-06-12.laos	-overseas-chinese
+1964-06-15.china-leadership-5	-radio-and-television
+1964-06-19.china-leadership-4	-radio-and-television
+1964-06-23.press-and-broadcasting	^press -press-world
+1964-06-27.press-and-broadcasting	^radio-and-television -press-world
+1964-07-14.vietnam-2	+press -press-world
+1964-08-07.china-leadership-2	-radio-and-television
+1964-08-07.china-leadership-4	-radio-and-television
+1964-09-20.vietnam-hanoi	-radio-and-television
+1964-10-01.vietnam	+press -press-world
+1964-10-15.east-germany	-radio-and-television
+1964-10-28.soviet-union-leadership-4	-radio-and-television
+1964-11-05.china-leadership-14	-radio-and-television
+1964-11.cuba-bay-of-pigs-3	-radio-and-television
+1964-12-31.france-2	-radio-and-television
+1964-12.press-and-broadcasting-3	^press -press-world
+1964-12.press-and-broadcasting-5	^press -press-world
+1964-12.soviet-union-leadership-10	-radio-and-television
+1964-12.soviet-union-leadership-8	-radio-and-television
+1965-01-06.cambodia	+press -press-world
+1965-01-06.cambodia-2	+press -press-world
+1965-01-06.vietnam-11	+press -press-world
+1965-01-07.soviet-union	-radio-and-television
+1965-01-07.vietnam-2	+press -press-world
+1965-01-23.china-leadership-8	-sugar
+1965-01-25.china-leadership-6	-radio-and-television
+1965-01-26.vietnam-6	+press -press-world
+1965-01-29.vietnam	+press -press-world
+1965-02-02.congo	+press -press-world
+1965-02-04.vietnam-3	+press -press-world
+1965-02-06.vietnam-3	+press -press-world
+1965-02-07.vietnam-3	+press -press-world
+1965-02-08.vietnam-2	+press -press-world
+1965-02-15.defense	^france -defense-sea
+1965-02-16.vietnam-5	+press -press-world
+1965-02-16.vietnam-6	+press -press-world
+1965-02-19.vietnam	-radio-and-television
+1965-03-02.economy	-coal
+1965-03-08.press-and-broadcasting	^press -press-world
+1965-03-17.consumers	-electric-power
+1965-04-09.vietnam-2	+press -press-world
+1965-04-25.china-leadership-3	-radio-and-television
+1965-06-14.vietnam-congress-3	+press -press-world
+1965-06-21.vietnam-support	-radio-and-television
+1965-07-01.vietnam-diplomacy	+press -press-world
+1965-07-03.press-and-broadcasting	^press -press-world
+1965-07-08.consumers	-electric-power
+1965-07-25.vietnam-congress	+press -press-world
+1965-08-05.press-and-broadcasting	^press -press-world +broadcasting -radio-and-television
+1965-08-30.vietnam-support	-radio-and-television
+1965-09-23.soviet-union-leadership-3	-fisheries
+1965-10-04.vietnam-2	+press -press-world
+1965-10-13.soviet-union-leadership	-iron-and-steel
+1965-11-03.vietnam-3	+press -press-world
+1965-11.latin-america	+press -press-world
+1965-12-03.press-and-broadcasting	^press -press-world
+1965-12-11.elections-1965	-radio-and-television
+1965-12-13.elections-1965	-radio-and-television
+1965-12-17.elections-1965	-radio-and-television
+1965-12-17.vietnam-2	+press -press-world
+1966-01-21.press-and-broadcasting	^press -press-world
+1966-01-21.spain-5	+press-world -press
+1966-01-23.press-and-broadcasting	^press -press-world
+1966-01-31.vietnam-4	+press -press-world
+1966-02-13.vietnam-hearings	+press -press-world
+1966-02-19.vietnam-support-2	-radio-and-television
+1966-02-21.press-and-broadcasting	^press -press-world
+1966-02-22.latin-america-peru-2	+press -press-world
+1966-02-23.latin-america-peru-3	+press -press-world
+1966-02-28.ghana	-radio-and-television
+1966-02.vietnam-rfk-front	+press -press-world
+1966-03-25.economy-gold-4	-taiwan
+1966-04-04.vietnam-struggle-9	-radio-and-television
+1966-04-11.australia-new-zealand-2	-overseas-chinese
+1966-04.press-and-broadcasting	^press -press-world
+1966-05-05.india-2	+broadcasting -radio-and-television
+1966-05-10.economy-12	-banking
+1966-05-16.vietnam-struggle-3	+press -press-world
+1966-05-20.china	-taiwan
+1966-05-30.vietnam-2	+press -press-world
+1966-06-13.china	-radio-and-television
+1966-06-16.china-7	-overseas-chinese
+1966-06-21.trade-2	-banking
+1966-06-30.soviet-union-4	-radio-and-television
+1966-07-11.vietnam-diplomacy	-radio-and-television
+1966-07-19.laos-3	+press -press-world
+1966-07-20.laos	+press -press-world
+1966-07-25.vietnam-saigon	+press -press-world
+1966-08-08.west-germany	+press -press-world +defense-force-levels
+1966-09-12.trade	-antitrust
+1966-09-14.china-leadership-7	-china-collectivization
+1966-09-17.foreign-aid-3	-waters
+1966-09-22.china-leadership	-overseas-chinese
+1966-09-25.indonesia-4	-grains-rice
+1966-09-30.laos-2	+press -press-world
+1966-10-03.laos-2	+press -press-world
+1966-10-03.laos-4	+press -press-world
+1966-10-05.china-leadership-9	-radio-and-television
+1966-10-10.vietnam-congress	+press -press-world
+1966-10-13.press-and-broadcasting	^press -press-world
+1966-10-14.thailand-4	-defense-force-levels +defense
+1966-10-26.consumers	-antitrust
+1966-11-15.foreign-aid	-banking
+1966-11-15.foreign-aid-3	-banking
+1966-11-25.canada-3	+press -press-world
+1966-12-08.india-and-china-food	+press -press-world
+1966-12-09.india-and-china-food	+press -press-world
+1966-12-22.china	-fisheries
+1966-12-25.vietnam	+press -press-world
+1966-12-31.vietnam-air-war	+press -press-world
+1967-01-06.china-leadership-13	-radio-and-television
+1967-01-25.china-9	-fisheries
+1967-02-02.israel-2	-defense-force-levels
+1967-02-05.middle-east-yemen	-radio-and-television
+1967-02-06.latin-america-argentina	-defense-sea +defense
+1967-02-11.vietnam-air-war-5	+press -press-world
+1967-02-18.latin-america-4	+press -press-world
+1967-03-01.vietnam-air-war	+press -press-world +broadcasting -radio-and-television
+1967-03-03.nigeria	-radio-and-television
+1967-03-05.press-and-broadcasting	^press -press-world
+1967-03-07.cuba	+press -press-world
+1967-03-28.vatican	+press -press-world
+1967-04-03.vietnam	+press -press-world
+1967-04-04.latin-america-7	+press -press-world
+1967-04-04.latin-america-9	+press -press-world
+1967-04-07.china-leadership-3	-radio-and-television
+1967-04.afghanistan	+press -press-world
+1967-05-01.israel-7	-defense-sea
+1967-05-17.india-and-china-food-4	+press -press-world
+1967-05-18.middle-east-yemen	-radio-and-television
+1967-05-20.middle-east-yemen	+press -press-world
+1967-05-30.middle-east-six-day-war-6	+press -press-world
+1967-05.soviet-union-leadership-2	-radio-and-television
+1967-06-09.middle-east-six-day-war-14	+press -press-world
+1967-06-13.atomic-power	-waters
+1967-06-13.saudi-arabia-4	-radio-and-television
+1967-06-19.soviet-union	+broadcasting -radio-and-television
+1967-07-18.press-and-broadcasting	^broadcasting -radio-and-television
+1967-07-23.china-leadership-5	-radio-and-television
+1967-08-07.press-and-broadcasting	^press -press-world
+1967-08-08.vietnam-2	+press -press-world
+1967-08-11.china-leadership-4	-radio-and-television
+1967-08-12.vietnam-2	+press -press-world
+1967-08-13.press-and-broadcasting	^press -press-world
+1967-08-24.vietnam	+press -press-world
+1967-09-02.vietnam-macv	+press -press-world
+1967-09-11.france-2	-radio-and-television
+1967-09-22.vietnam	+press -press-world
+1967-09-24.vietnam-macv	+press -press-world
+1967-10-03.china-leadership-5	-radio-and-television
+1967-10-05.china-leadership-2	-china-collectivization
+1967-10-19.press-and-broadcasting-3	^press -press-world
+1967-11-09.vietnam	+press -press-world
+1967-11-13.vietnam-2	+press -press-world
+1967-11-17.vietnam-2	-radio-and-television
+1967-11-19.vietnam	+press -press-world +broadcasting -radio-and-television
+1967-11-21.vietnam-2	+press -press-world
+1967-11-24.vietnam	+press -press-world
+1967-11-26.economy	-banking
+1967-11-26.vietnam-2	-radio-and-television
+1967-11-28.vietnam-2	-radio-and-television
+1967-11-30.economy	-banking
+1967-11-30.vietnam-order-of-battle	+press -press-world
+1967-12-10.economy-gold	-banking
+1967-12-11.economy-gold	-banking
+1967-12-23.press-and-broadcasting	^press -press-world
+1968-01-03.japan-and-korea-pueblo	-fisheries
+1968-01-03.vietnam	-radio-and-television
+1968-01-30.vietnam-tet-10	-radio-and-television
+1968-02-02.vietnam-khe-sanh	+press -press-world
+1968-02-26.press-and-broadcasting	^press -press-world
+1968-02-26.press-and-broadcasting-2	^press -press-world
+1968-02-27.press-and-broadcasting-2	^broadcasting -radio-and-television
+1968-02.vietnam-congress	+press -press-world +broadcasting -radio-and-television
+1968-03-09.vietnam-205000-2	+press -press-world
+1968-03-10.economy-gold	-banking
+1968-03-17.press-and-broadcasting	^press -press-world
+1968-04-12.press-and-broadcasting	^press -press-world
+1968-04-12.press-and-broadcasting-4	^press -press-world
+1968-04-18.press-and-broadcasting	^press -press-world
+1968-05-03.vietnam-may-offensive	-radio-and-television
+1968-05-06.soviet-union-leadership-4	-radio-and-television
+1968-05-18.comecon-2	-radio-and-television
+1968-05-26.press-and-broadcasting	^press -press-world
+1968-05-30.vietnam-hanoi	-overseas-chinese
+1968-06-25.china-leadership	-sugar
+1968-07-11.press-and-broadcasting	^press -press-world
+1968-08-22.vietnam-hanoi-2	-radio-and-television
+1968-08-23.press-and-broadcasting-2	^press -press-world
+1968-08-25.elections-1968-chicago-10	-defense-sea +defense
+1968-08-26.elections-1968-chicago-5	-defense-sea +defense
+1968-08.vietnam-paris-2	+press -press-world
+1968-10-29.turkey	-radio-and-television
+1968.american-indians	-banking
+1968.press-and-broadcasting	^press -press-world
+1969-02-13.france-3	-radio-and-television
+1969-04.france	-radio-and-television
+1970-11-09.france-5	-radio-and-television
+1976-04-07.china-leadership-2	-radio-and-television

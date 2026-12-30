@@ -560,7 +560,7 @@ def code_ok(ref, tail):
 # ---------------------------------------------------------------- the interface: the catalogue and its questions
 
 CARD_FIELDS = ["id", "kind", "author", "editor", "translator", "director", "title", "script", "trans", "volume", "journal", "vol", "page", "link",
-               "paren", "year", "place", "publisher", "online", "c", "in", "edition_of", "translates", "short", "files_under", "also_under", "n",
+               "paren", "year", "years", "place", "publisher", "online", "c", "in", "edition_of", "translates", "short", "files_under", "also_under", "n",
                "tags", "aliases"]
 
 
@@ -1111,6 +1111,8 @@ def problems(series):
             out.append(("error", where, f"{cid}: a card is structured (title) or verbatim (c), not both"))
         if not c.get("c") and not c.get("year") and not c.get("paren") and not c.get("in"):
             out.append(("error", where, f"{cid}: a structured card needs a year"))
+        if not short_form(cid, cat).replace("*", "").strip(" ,"):      # it would print as "**" (Dec. 29, 2026)
+            out.append(("error", where, f"{cid}: no short form can be made from its citation; give it `short:`"))
         for k in ("in", "edition_of", "translates"):
             if c.get(k) and cat.get(c[k]) is None:
                 out.append(("error", where, f"{cid}: {k}: {c[k]} is no card"))
@@ -1172,6 +1174,8 @@ def translations(series):
     out = []
     if not orig:
         return out
+    cards_in = lambda s: {cat.alias.get(m.group(1).strip(), m.group(1).strip())
+                          for m in re.finditer(r"\[\[(w\.[^\]|]+)", s)}
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
@@ -1179,9 +1183,9 @@ def translations(series):
             n = e.get("n") if isinstance(e.get("n"), str) else ""
             if "[[w." not in n:
                 continue
+            if not cards_in(n) & set(orig):      # no translation in the note at all: nothing read to ask about
+                continue
             srcs, other = claims.note_parts(n)
-            cards_in = lambda s: {cat.alias.get(m.group(1).strip(), m.group(1).strip())
-                                  for m in re.finditer(r"\[\[(w\.[^\]|]+)", s)}
             read = set().union(*(cards_in(s) for s in srcs)) if srcs else set()
             flagged = set().union(*(cards_in(s) for s in other if s.startswith("Check:") or "Not in [[" in s)) \
                 if other else set()
@@ -1383,7 +1387,7 @@ def combine(series, keep, drop):
 # the title ends in a numeral, Arabic or Roman); 'Andrew L. Johns, *Vietnam's Second Front: ...* 139 (2010)'; an
 # article's or chapter's after its first page, '1, 15'; a set's volume after the title in Roman, as the short form
 # has it, not Bluebook's '3 *The Gallup Poll ...*, at 1862' (the owner, Nov. 13, 2026): '*The Gallup Poll ...*, III,
-# 1862 (1972)'. Distinct pinpoints with parentheticals of their own after a semicolon, '; *Id*. at 260 (the count)'.
+# 1862 (1972)'. Distinct pinpoints with parentheticals of their own after a semicolon, '; *id*. at 260 (the count)'.
 # A pinpoint that is no page (a document, a chapter) stays after the year. The data keeps one form, '[[w.x]], 257
 # (paren)', which the claims read; the short forms after the first are as they were. with_first_cites, split_full.
 
@@ -1424,19 +1428,10 @@ def ordered(series, text):
     ('[[w.a]]; [[w.b]], 290; [[w.c]]') by the year of publication, then the first author's surname (or the short
     title, for a work without an author), then the short title. Each keeps its pinpoint; the rest of the note is
     left as written."""
-    cat = series.works
-
-    def key(item):
-        cid = re.match(r"\[\[(w\.[^\]|]+)", item).group(1).strip()
-        cid = cat.alias.get(cid, cid)
-        f = cat.fields(cid) or {}
-        y = str(f.get("year") or "9999")[:4]
-        _, k = filing(series, cid)
-        return (y, k[0], k[-1])
+    from . import citeform                  # sets together, by the date (citeform.py, STYLE 4)
 
     def sub(m):
-        items = re.findall(WORK_ITEM, m.group(0))
-        return "; ".join(sorted(items, key=key))
+        return "; ".join(citeform.order(series, re.findall(WORK_ITEM, m.group(0))))
     return WORK_RUN.sub(sub, text or "")
 
 
@@ -1514,7 +1509,7 @@ def bluebook_pin(head, pin):
 def with_first_cites(series, e, text):
     """The entry's note with its first citations marked to print in full (FIRST CITE), the pinpoint and its
     parenthetical in Bluebook's places (BLUEBOOK FIRST CITE): 'Author, *Title* 257 (1998) (the vote)'; a second
-    pinpoint with a parenthetical of its own after a semicolon, '*Id*. at 260 (the count)'. A pinpoint not a page
+    pinpoint with a parenthetical of its own after a semicolon, '*id*. at 260 (the count)'. A pinpoint not a page
     (a document, a chapter, a note alone) keeps the old form, after the year: 'Author, *Title* (1972), doc. 4'; a
     volume of a set and its page as the short form has them, not Bluebook's '3 *Title* 1862': 'III, 1862' ->
     '*Title*, III, 1862 (1972)' (the owner, Nov. 13, 2026)."""
@@ -1542,7 +1537,7 @@ def with_first_cites(series, e, text):
         at = f", {vol}, {pin}" if vol else bluebook_pin(head, pin)
         out = f"[[{m.group(1)}|{HEAD}]]" + at + tail + (" " + par if par else "")
         for x in re.finditer(r",\s*(" + PIN + r")\s*(" + _PAREN + r")", rest):
-            out += f"; *Id*. at {x.group(1).strip()} {x.group(2)}"
+            out += f"; *id*. at {x.group(1).strip()} {x.group(2)}"
         return out
     def run(t):
         return re.sub(r"\[\[(w\.[^\]|]+)(\|[^\]]*)?\]\](,\s*" + PIN + r")?(\s*" + _PAREN + r")?((?:,\s*" + PIN

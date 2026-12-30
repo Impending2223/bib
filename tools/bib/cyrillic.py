@@ -363,13 +363,25 @@ def write_in(text, prose=True, line=False):
 
 def line_problems(series):
     """check [cyrillic-form]: one message a form, with its count and its first entries (STYLE 10)."""
-    found = {}
-    for _, e in series.lists["cal"].entries():
+    return line_messages(line_part(e for _, e in series.lists["cal"].entries()))
+
+
+def line_part(entries):
+    """[(the form written, the settled form, id)] in the calendar entries given, each by itself (sheets.py)."""
+    out = []
+    for e in entries:
         for f in ("c", "n"):
             t = e.get(f)
             if isinstance(t, str):
-                for a, b, new in spans(t, line=f == "c")[0]:
-                    found.setdefault((t[a:b], new), []).append(e["id"])
+                out += [(t[a:b], new, e["id"]) for a, b, new in spans(t, line=f == "c")[0]]
+    return out
+
+
+def line_messages(rows):
+    """line_problems, from line_part's rows for the whole calendar."""
+    found = {}
+    for old, new, eid in rows:
+        found.setdefault((old, new), []).append(eid)
     for (old, new), ids in sorted(found.items()):
         some = list(dict.fromkeys(ids))
         yield some[0], (f"writes {old!r} for {new!r} (L9 to L11; sources/cyrillic-names.tsv), {len(ids)} times in "

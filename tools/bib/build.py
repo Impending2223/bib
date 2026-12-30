@@ -58,11 +58,14 @@ def attr(t):
 US_PREFIX = "U.S.: "
 
 
-def thread_label(s):
+def thread_label(s, shown=None):
     """A thread's own name as the site shows it: the stored 'U.S.: ' prefix (th.yaml; tools/threads/us_prefix.py)
     is a mark for the data and is not shown (the owner, Dec. 16, 2026: "on the site, the tags should read
-    'defense,' 'economy,' etc., everywhere")."""
+    'defense,' 'economy,' etc., everywhere"). A row with `us: shown` keeps it, where a thread of every country's has the
+    same name: "U.S.: Trade" beside "Trade" (the owner, Dec. 29, 2026)."""
     s = plain(str(s))
+    if shown == "shown":
+        return s
     return s[len(US_PREFIX):] if s.startswith(US_PREFIX) else s
 
 
@@ -72,7 +75,8 @@ def thread_name(lst, slug):
     if not t:
         return slug
     par = t.get("parent")
-    return f"{thread_name(lst, par)}: {thread_label(t['s'])}" if par and par != slug else thread_label(t["s"])
+    return f"{thread_name(lst, par)}: {thread_label(t['s'], t.get('us'))}" if par and par != slug \
+        else thread_label(t["s"], t.get("us"))
 
 
 def entry_threads(lst, e):
@@ -92,7 +96,7 @@ def entry_subject(lst, e):
     if lst.kind == "calendar" and e.get("parent") and e["id"].startswith(f"{lst.key}.thread."):
         return thread_name(lst, e["id"].split(".", 2)[2])   # a subthread in the index by its full name
     if lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.") and e.get("s"):
-        return thread_label(e["s"])                        # a top-level thread, without the stored 'U.S.: '
+        return thread_label(e["s"], e.get("us"))                        # a top-level thread, without the stored 'U.S.: '
     return e.get("s")
 
 
@@ -233,8 +237,16 @@ def year_qualified(series, text, year):
             return m.group(0)
         e = hit[2]
         label = date_label(e, year)
+        if m.start() and OPENS_LABEL.match(label) and not text[:m.start()].rstrip().endswith((".", SEP_NOTES)):
+            label = label[0].lower() + label[1:]
         return m.group(0) if label == e["when"] else f"[[{m.group(1)}|{label}]]"
     return REF_RE.sub(sub, text) if text and year else text
+
+
+# A date that opens on a common word keeps its capital at the head of an entry, and takes a small letter in a sentence
+# ("See by Mar. 4; after Apr. 1"; the owner, Dec. 29, 2026).
+OPENS_LABEL = re.compile(r"(?:By|After|Before|About|Between|During|Since|Until|From|Early|Late|Mid|Spring|Summer|Fall|Autumn|Winter|Within|On|In)\b")
+SEP_NOTES = "\n\n"
 
 
 def label_of(series, eid):
@@ -480,6 +492,16 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     if lst.kind == "calendar" and e.get("polls_close"):   # "Polls close 6 p.m. CST: …" (tools/bib/dayorder.py, STYLE 7)
         parts.append(f'<span class="n">{text_html(e["polls_close"], "n")}</span>')
     n = e.get("n")
+
+    def note_html(t):                   # "De Gaulle" where a citation opens its sentence (citeform.py, STYLE 6)
+        h = text_html(t, "n")
+        if lst.kind != "calendar":
+            return h
+        from . import citeform
+        return citeform.opening(h)
+    if lst.kind == "calendar" and not is_thread and n and not fns:   # its cites in one run, by date (citeform.py, 3-5)
+        from . import citeform
+        n = citeform.block(series, n)
     if lst.kind == "calendar" and not is_thread and n:   # the unread records behind "To check:" (footnotes.py, STYLE 7)
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
@@ -499,11 +521,11 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             bare = zhcite.page_form(series, e, bare, zh_done)
         joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
-        fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, lambda t: text_html(t, "n"))
+        fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, note_html)
         n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
-        bare = works.ordered(series, n) if n else ""
+        bare = (works.ordered(series, n) if fns or is_thread else n) if n else ""
         printed |= cjk.printed_by(bare, works.with_first_cites(series, e, bare) if bare else "")
         n = cj.tail(n, printed)
     if n and lst.kind == "calendar" and not is_thread:   # a Chinese paper's item cited again: short (zhcite.py)
@@ -511,7 +533,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         n = zhcite.page_form(series, e, n, zh_done)
     if n and lst.kind == "calendar":    # a work's first citation in full (tools/bib/works.py, FIRST CITE)
         from . import works
-        n = works.with_first_cites(series, e, works.ordered(series, n))
+        n = works.with_first_cites(series, e, works.ordered(series, n) if fns or is_thread else n)   # (citeform.block)
     if is_thread:                       # the dates by year, and across the divide (tools/bib/calsplit.py)
         dates = calsplit.thread_dates_html(lst, slug, index_members(lst).get(slug, []), esc)   # its own (STYLE 15)
         if dates:
@@ -527,8 +549,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             from . import placepages
             where = placepages.line(e)
         if n or where:
-            parts.append(f'<span class="n">{placepages.into_note(text_html(n, "n") if n else "", where)}</span>'
-                         if where else f'<span class="n">{text_html(n, "n")}</span>')
+            parts.append(f'<span class="n">{placepages.into_note(note_html(n) if n else "", where)}</span>'
+                         if where else f'<span class="n">{note_html(n)}</span>')
         if lst.kind == "calendar":          # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
             from . import perhaps
             maybe = perhaps.line(lst, e)
@@ -911,6 +933,10 @@ def name_words(name):
     return None, store.fold(sur).split(), [w for w in gw if w not in suf], suf
 
 
+PARTICLE = {"de", "di", "da", "du", "des", "von", "van", "der", "la", "le", "el", "al", "ben", "bin", "ibn"}
+HONOR = re.compile(r"^(?:Mrs\.?|Mme\.?|Madame|Miss|Lady|Lord|Sir|Queen|King|Prince|Princess|Dr\.?|Gen\.?|General) (?=\w)")
+
+
 class Linker:
     """Turns the prose conventions into links for the compiled reader."""
 
@@ -1162,7 +1188,8 @@ class Linker:
             return False
         f, sw, gw, suf = name_words(name)
         if sw is None:
-            return words == f or (len(words) == 1 and words[0] in (f[0], f[-1])) or f[:len(words)] == words
+            return (words == f or (len(words) == 1 and words[0] in (f[0], f[-1])) or f[:len(words)] == words
+                    or f[-len(words):] == words and bool(PARTICLE & set(words)))   # 'de Toledano' of Ralph de Toledano
         if words[-1] in ("jr", "sr", "ii", "iii", "iv"):
             if [words[-1]] != suf:
                 return False
@@ -1173,11 +1200,15 @@ class Linker:
         return all(i < len(gw) and (a == gw[i] or (len(a) == 1 and gw[i].startswith(a)) or (len(gw[i]) == 1 and a.startswith(gw[i])))
                    for i, a in enumerate(lead))
 
-    def tagged_named(self, token, tags=()):
+    def tagged_named(self, token, tags=(), taken=()):
         """The person a 'Names:' token means among those the entry tags, found through every name entry, not Part
         III alone: (None, address), or None where no tagged person or several fit."""
         tn = self._tag_names()
+        token = HONOR.sub("", token)                           # 'Mrs. Lodge', beside 'Lodge', her husband
         fits = [k for k in (tags or ()) if k in tn and any(self._token_fits(token, n) for n in tn[k][1])]
+        if len(fits) > 1:
+            left = {_u.rsplit("#", 1)[-1] for _u in taken}
+            fits = [k for k in fits if k not in left] or fits
         return (None, tn[fits[0]][0]) if len(fits) == 1 else None
 
     def who_named(self, token, tags=(), taken=()):
@@ -1188,7 +1219,7 @@ class Linker:
         tags = set(tags or ())
         hits = self._named_hits(token)
         if not hits or not any(u.rsplit("#", 1)[-1] in tags for u in hits):
-            th = self.tagged_named(token, tags)
+            th = self.tagged_named(token, tags, taken)
             if th and th[1] not in hits:
                 return th
         if not hits:
@@ -1235,7 +1266,7 @@ class Linker:
         if not parts:
             return chunk
         head, body, tail = chunk[:parts[0]], parts[1], parts[2]
-        from . import cjk, namelinks
+        from . import cjk, namelinks, nametip
         toks = names_tokens(body)
         cjs = [cjk.peel(t)[1] for t, _ in toks]            # a name's characters after it (cjk.py, STYLE 3)
         toks = [(cjk.peel(t)[0], r) for t, r in toks]
@@ -1247,10 +1278,11 @@ class Linker:
                 if scanned:
                     x = self.find_person(tok, scanned[0][2], [c for _, _, k, c in scanned if c], tags)
                     u = self.name_url(x, tok) if x else None
+            shown_ = nametip.shown(self.series, entry, u, tok, cjs_) if u else tok + cjs_     # in full at his first
             u = namelinks.at_entry(self.series, u, entry, self)
             # the characters inside the link, with the name (the owner, Dec. 16, 2026: "link and underline both
             # transliteration and CJK in Names: links")
-            out.append(f"[[§nmx:{u}|{tok}{cjs_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
+            out.append(f"[[§nmx:{u}|{shown_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
                        else tok + cjs_)
         return head + ", ".join(out) + tail
 
@@ -2027,6 +2059,8 @@ def _run(series, which=None, state=None):
     def marks_file():                    # every entry's version and the pages' groups (readmarks.py, STYLE 2)
         nonlocal written
         written += readmarks.write(OUT, series)
+        from . import nametip
+        written += nametip.files(series, OUT)          # the names behind the "Names:" links (nametip.py, STYLE 3)
     has_cal = cal is not None
     for name, fn, on in (("indochina", indochina_page, ("indochina",)), ("china", china_page, ("china",)),
                          ("maps", maps_page, ("maps", "indochina", "china")), ("indicators", indicators_page, ("indicators",)),

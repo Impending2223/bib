@@ -1,0 +1,158 @@
+# The 1965 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1965-01-03.china-leadership
+  line: ['1', '10', '11', '12', '13', 'Mao against the "sea of men" method, and Liu and Mao on the documents (below).']
+  parts:
+  - u: ['Mao, to the enlarged Politburo Standing Committee on Jan. 3:', '2', '3', '4', '5', '6', '7', '8', '9']
+    mv: ['Check: MacFarquhar (III, 426)', 'To check: Mao Zedong, talk']
+    t: [china-four-cleanups, china-mao]
+    sub:
+    - ['Jan. 3: Against', 'Jan. 3: against']
+  - u: ['At the enlarged Politburo Standing Committee on Jan. 3:', '14']
+    t: [china-four-cleanups, china-liu, china-mao]
+  order: false
+- id: cal.1965-01-15.king
+  cut:
+    '5': ['Johnson presses the Medicare']
+  line: ['1', '2', '3', '4', '5.1', 'Johnson on voting rights and the education bills (below).']
+  parts:
+  - u: ['To King by telephone, Jan. 15:', '5.2', '6', '7', '8', '9']
+    t: [voting-rights, king, school-aid]
+    sub:
+    - ['Jan. 15: Johnson presses', 'Jan. 15, Johnson presses']
+  order: false
+- id: cal.1965-01-22.republican-party
+  line: ['1', '2', '3', '5', '6', '7', 'The Coordinating Committee, and the executive committee of Jan. 21 (below).']
+  parts:
+  - u: ['At Chicago on Jan. 22:', '4']
+    mv: ['Check: the Coordinating Committee']
+    t: [republican-party]
+    sub:
+    - ['Jan. 22: The committee approves', 'Jan. 22, the Republican National Committee approves']
+  - u: ['8', '9']
+    mv: ['To check: Transcript of the executive session']
+    t: [republican-party]
+    sub:
+    - ['In the executive committee, Jan. 21,', 'In the Republican National Committee''s executive committee, Jan. 21,']
+  order: false
+- id: cal.1965-02-05.china-leadership
+  line: ['1', '4', '2', '6', 'Zhou''s six proposals, and the other talks of the visit (below).']
+  parts:
+  - u: ['3']
+    t: [china-moscow, soviet-union]
+    sub:
+    - ['Of the four talks of Feb. 5–6, by the Nianpu:', 'Of the four talks of Zhou Enlai and Kosygin in Peking, Feb. 5–6, by the Nianpu:']
+  - u: ['At the talks in Peking with Kosygin''s party, Feb. 5–6:', '5']
+    t: [china-moscow, china-polemic, soviet-union, vietnam-hanoi]
+    sub:
+    - ['Feb. 5–6: By the record''s summary', 'Feb. 5–6, by the record''s summary']
+  order: false
+  also: [soviet-union, vietnam-hanoi, china-foreign]
+- id: cal.1965-05-11.china-leadership
+  line: ['2', '3', '4', 'Zhou on the four guarantees and Zhu De on the cooperatives (below).']
+  parts:
+  - u: ['1']
+    s: [0, 4]
+    mv: ['Check: [[w.jian-zhou-enlai]], 526', 'To check: Comrade Duan Yun']
+    t: [china-third-front, china-zhou, china-economy]
+  - u: ['At the Politburo on May 11:', '5']
+    t: [china-agriculture]
+  order: false
+  also: [china-industry]
+- id: cal.1965-07-28.vietnam
+  line: ['1', '2', '3', '4', '5', '6', '8', '9', '11', 'Fortas named to the Court and Chancellor to the Voice of America (below).']
+  parts:
+  - u: ['At his news conference of July 28, Johnson:', '7']
+    mv: ['To check: [[w.murphy-fortas]]']
+    t: [court]
+  - u: ['At his news conference of July 28, Johnson:', '10']
+    t: [broadcasting]
+  order: false
+  also: []
+- id: cal.1965-09-18.china-leadership
+  line: ['1', '2', '3', '4', '5', 'Mao on war (below).']
+  parts:
+  - u: ['At the opening of the Central Work Conference:', '6', '7']
+    t: [china-mao, china-army, vietnam]
+- id: cal.1965-10-12.china-leadership
+  line: ['1', '2', 'What Mao, Peng Zhen, Zhu De and Zhou say, below.']
+  parts:
+  - u: ['At the second plenary session of the Central Work Conference on Oct. 12:', '3', '4', '5', '6']
+    mv: ['To check: Mao Zedong']
+    t: [china-mao, china-industry-steel]
+  - u: ['At the second plenary session of the Central Work Conference on Oct. 12:', '7']
+    t: [china-organization, china-four-cleanups]
+  - u: ['At the second plenary session of the Central Work Conference on Oct. 12:', '8']
+    mv: ['Check: whether the 1986 edition']
+    t: [china-organization, china-propaganda]
+  - u: ['At the second plenary session of the Central Work Conference on Oct. 12:', '9']
+    t: [china-zhou-foreign, indonesia]
+    sub:
+    - ['Zhou, on the world, by Jian', 'Zhou Enlai, on the world, by Jian']
+  - u: ['At the second plenary session of the Central Work Conference on Oct. 12:', '10']
+    t: [china-mao, china-organization]
+  order: false
+  also: []
+- id: cal.1965-11-05.china-leadership-6
+  cut:
+    '2': ['Peng''s six points']
+  line: ['1', '2.1', 'Peng Zhen''s six points on the third front (below).']
+  parts:
+  - u: ['At the Secretariat on Nov. 5:', '2.2']
+    t: [china-third-front, china-industry]
+    sub:
+    - ['Peng''s six points', 'Peng Zhen''s six points']
+- id: cal.1965-11-15.china-leadership-4
+  cut:
+    '4': ['The meeting decides']
+  line: ['1', '4.2', 'Zhou on half-work, half-study and on the national plan (below).']
+  parts:
+  - u: ['At the enlarged Politburo meeting:', '2']
+    s: [0]
+    t: [china-zhou, china-propaganda]
+    sub:
+    - ['Nov. 16: not to let', 'Nov. 16, Zhou Enlai: not to let']
+  - u: ['At the enlarged Politburo meeting:', '3', '4.1']
+    s: [0, 2]
+    t: [china-zhou, china-economy, china-third-front, china-agriculture]
+    sub:
+    - ['Nov. 17–18, on the national', 'Nov. 17–18, Zhou Enlai on the national']
+  order: true
+- id: cal.1965-12-08.china-leadership
+  cut:
+    '14': ['Liu Shaoqi, Zhou and Deng are cautious']
+  line: ['1', '2', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14.2', '16', 'The charges of Ye Qun and Wu Faxian, below.']
+  parts:
+  - u: ['At the enlarged Politburo Standing Committee on Luo Ruiqing at Shanghai:', '3', '15', '14.1']
+    t: [china-luo-ruiqing, china-army]
+  order: false
+leave:
+  cal.1965-01-04.china-leadership: 'not split: one sitting, its items a line each'
+  cal.1965-01-05.china-leadership: 'not split: one speech'
+  cal.1965-01-23.china-leadership: 'not split: one item of business'
+  cal.1965-02-08.vietnam-congress-3: 'not split: one debate on one question, its speakers a line each'
+  cal.1965-02-22.china-leadership: 'not split: one speech'
+  cal.1965-02-22.china-leadership-8: 'not split: one item of business'
+  cal.1965-03-01.vietnam-congress: 'not split: one debate on one question, its speakers a line each'
+  cal.1965-03-05.china-leadership: 'not split: one speech'
+  cal.1965-03-14.civil-rights-the-executive: 'not split: one item of business'
+  cal.1965-03-18.china-leadership: 'not split: one speech'
+  cal.1965-03-23.china-leadership-10: 'not split: one item of business'
+  cal.1965-03-30.china-leadership-7: 'not split: one speech'
+  cal.1965-06-01.china-leadership-9: 'not split: one speech'
+  cal.1965-07-05.china-leadership-3: 'not split: one speech'
+  cal.1965-07-06.china-leadership: 'not split: one speech'
+  cal.1965-08-11.china-leadership: 'not split: one item of business'
+  cal.1965-09-07.china-leadership-8: 'not split: one speech'
+  cal.1965-09-12.china-leadership-2: 'not split: one speech'
+  cal.1965-09-15.latin-america: 'not split: one speech, the House vote of Sept. 20 a sentence'
+  cal.1965-09-16.china-leadership-4: 'not split: one item of business'
+  cal.1965-09-29.china-leadership-5: 'not split: one press conference, one speaker'
+  cal.1965-10-12.china-leadership-4: 'not split: one item of business, one speaker'
+  cal.1965-11-13.china-leadership-2: 'not split: one item of business'
+  cal.1965-11-24.china-leadership-2: 'not split: one speech'
+  cal.1965-12-07.china-leadership-6: 'not split: one speech'
+  cal.1965-12-14.china-leadership-3: 'not split: one speech'
+  cal.1965-12-27.china-leadership-4: 'not split: one speech'
+  cal.1965-12-29.china-leadership: 'not split: one item of business'
+  cal.1965-12.china-leadership-8: 'not split: one speech'

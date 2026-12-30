@@ -31,6 +31,8 @@ then-current U.S. Code pincites (positive law or otherwise)")
     statute's footnote ("(codified at …)", footnotes.py, STYLE 9), or, where the note is one block, as the block's first
     sentence: "Codified at [22 U.S.C. §§ 2151–2406](…) (1958 Supp. III)."; for several laws, each by its page: "82 Stat.
     906 codified at …; 82 Stat. 919 at …".
+ 8. A cite looked up by hand in the edition of the day (sources/public-laws-hand.yaml) stands in place of the script's,
+    where no section is named.
 """
 import json
 import os
@@ -39,6 +41,13 @@ import re
 from . import store
 
 _D = {}
+# STYLE 8. A law before 1958 known by its number alone (the owner, Dec. 29, 2026, on "PL 480"): the row make_laws.py would
+#    make, read from the act's own file on govinfo, and the chapter of the 1958 edition that holds it. BARE: the number
+#    with no Congress, which names this law and no other.
+OLD = {"83-480": ["1954-07-10", 68, 454, 459, "STATUTE-68-Pg454-2", "Agricultural Trade Development and Assistance Act of 1954",
+                  "S. 2475"]}
+OLD_CODE = {"83-480": [["1", "454", "7", "1691-1724", ""]]}
+BARE = {"480": "83-480"}
 SEC = re.compile(r"(\d+)([a-z]*)((?:-\d+)?)([a-z]*)")
 
 
@@ -46,6 +55,8 @@ def data():
     if not _D:
         p = os.path.join(store.ROOT, "sources", "public-laws.json")
         _D.update(json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"laws": {}, "code": {}, "moved": {}})
+        _D["laws"] = {**OLD, **_D["laws"]}
+        _D["code"] = {**OLD_CODE, **_D["code"]}
         _D["at"] = {}
         for n, a in _D["laws"].items():
             _D["at"].setdefault((a[1], a[2]), []).append(n)
@@ -133,8 +144,18 @@ def section_at(before):
     return m[1] if m else None
 
 
+def hand(pl):
+    """The cite looked up by hand, or None (STYLE 8)."""
+    if "hand" not in _D:
+        p = os.path.join(store.ROOT, "sources", "public-laws-hand.yaml")
+        data()["hand"] = {k: v["code"] for k, v in (store.load_yaml(p) or {}).items() if v.get("code")} if os.path.exists(p) else {}
+    return _D["hand"].get(pl)
+
+
 def rewritten(pl):
-    """Whether Table III no longer tells what the act was codified as (STYLE 5)."""
+    """Whether Table III no longer tells what the act was codified as (STYLE 5) and no one has looked it up (STYLE 8)."""
+    if hand(pl):
+        return False
     d = data()["code"]
     if pl not in d:
         return False
@@ -264,7 +285,9 @@ def _parts(g):
 
 
 def code(pl, sec=None):
-    """'[15 U.S.C. §§ 636, 671](…) (1958 Supp. II)', or None (STYLE 2-5)."""
+    """'[15 U.S.C. §§ 636, 671](…) (1958 Supp. II)', or None (STYLE 2-5, 8)."""
+    if not sec and hand(pl):
+        return hand(pl)
     if not sec and rewritten(pl):
         return None
     rs, _ = rows(pl, sec)

@@ -18,6 +18,7 @@ TABLE = {
     "关于紧急调运粮食的几项措施的报告": ("Guanyu jinji diaoyun liangshi de ji xiang cuoshi de baogao", ""),
     "安特威": ("Anteway", "name"), "上邪": ("Shang ye", "term"), "人民日报": ("Renmin ribao", ""), "某公三哭": ("Mougong sanku", "term"),
     "下午": ("xiawu", ""), "上午 下午": ("shangwu xiawu", ""), "上午9时到12时": ("shangwu 9 shi dao 12 shi", ""), "长" * 41: ("chang", ""),
+    "念奴娇·鸟儿问答": ("Niannujiao: niao'er wenda", "cite"), "七律·洪都": ("Qilü: Hongdu", "cite"),
 }
 
 
@@ -52,6 +53,12 @@ LINES = [  # (the line in the data, as shown, "The words:" of the citation block
     ('to the team: "必须有破有立"; and', 'to the team: "Bixu you po you li 必须有破有立"; and', ""),
     ("The slogan 三面红旗 rang out.", "The slogan Sanmian hongqi 三面红旗 rang out.", ""),
     ("led by 莫纳·孟杜 and 帕里夫蒂.", "led by 莫纳·孟杜 and 帕里夫蒂.", ""),
+    # the dot is a name's, but for a run whose kind a reader has set: a poem's title (STYLE 8e)
+    ('the poem "Birds, to the tune Niannujiao" 念奴娇·鸟儿问答: the roc.', 'the poem "Birds, to the tune Niannujiao": the roc.',
+     "Niannujiao: niao'er wenda 念奴娇·鸟儿问答"),
+    ('the poem "Hongdu in Verse" 七律·洪都.', 'the poem "Hongdu in Verse".', "Qilü: Hongdu 七律·洪都"),
+    ('the poem "Birds, to the tune Dielianhua" 蝶恋花·鸟.', 'the poem "Birds, to the tune Dielianhua".', ""),
+    ('receives "Mengna Mengdu" 莫纳·孟杜.', 'receives "Mengna Mengdu" 莫纳·孟杜.', ""),
     # the pinyin with more than its English after it
     ('"Mougong sanku" 某公三哭 ("A gentleman weeps": Khrushchev), read out.',
      '"Mougong sanku" 某公三哭 ("A gentleman weeps": Khrushchev), read out.', ""),
@@ -155,3 +162,8 @@ def test_the_table_is_made_once(tmp_path, monkeypatch):
     assert rows["不夜城"] == ("Bu ye cheng", "", "entry") and rows["双十条"] == ("Shuangshi tiao", "", "script")
     z.write_tsv(path, z.HEAD, [(k, *r) for k, r in sorted(rows.items())], z.NOTE)
     assert z.build_table(s, str(tmp_path), lambda k, title=True: make(k) or "X") == rows == z.read_table(path)
+    # the reader's pinyin out of the entry (its English in the line now): the row stays while a line needs it
+    ents[0]["n"] = ""
+    assert z.build_table(s, str(tmp_path), lambda k, title=True: make(k) or "X") == rows
+    ents[0]["c"] = "the sentry 哨兵."
+    assert set(z.build_table(s, str(tmp_path), lambda k, title=True: make(k) or "X")) == {"哨兵"}

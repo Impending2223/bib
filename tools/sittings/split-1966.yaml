@@ -1,0 +1,76 @@
+# The 1966 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1966-03-18.china-leadership
+  line: ['1', '2', '3', '4', '5', 'On the 23rd Congress and on the *Renmin ribao*, below.']
+  parts:
+  - u: ['At the enlarged Standing Committee at Hangzhou on Mar. 18, Mao:', '6']
+    mv: ['Check: Wu Lengxi (937–39)']
+    t: [china-mao-foreign, soviet-union]
+  - u: ['At the close of the enlarged Standing Committee at Hangzhou on Mar. 18:', '7', '8', '10']
+    t: [china-propaganda, china-mao]
+    sub:
+    - ['To Wu Lengxi at the close:', 'Mao to Wu Lengxi:']
+  order: false
+  also: [china-mao]
+- id: cal.1966-03-31.transition-and-staff
+  cut:
+    '6': ['Asked whether Mexican']
+  line: ['1', '2', '5', '7', '6.1', '8', '9', '10', 'On Mexican Americans, below.']
+  parts:
+  - u: ['At his news conference of Mar. 31, Johnson:', '6.2', '4']
+    t: [civil-rights-the-executive]
+    sub:
+    - ['Asked whether Mexican Americans feel they should have more attention: they', 'asked whether Mexican Americans feel they should have more attention, says they']
+  also: []
+- id: cal.1966-08-01.china-leadership
+  line: ['1', '2', '3', '4', '5', '8', '9', 'Mao on the work groups, below.']
+  parts:
+  - u: ['At the Eleventh Plenum''s opening on Aug. 1:', '6', '7', '10']
+    t: [china-red-guards, china-mao-cr]
+  order: false
+- id: cal.1966-08-12.china-leadership
+  line: ['1', '2', '3', '4', '11', '5', '6', '7', '10', '12', 'Mao''s closing words, below.']
+  parts:
+  - u: ['At the Eleventh Plenum''s last session on Aug. 12:', '8', '13', '14', '15']
+    t: [china-red-guards, china-mao]
+    sub:
+    - ['Aug. 12: Mao, closing:', 'Aug. 12, Mao, closing:']
+  order: false
+leave:
+  cal.1966-01-08.china-leadership-2: 'not split: one item of business'
+  cal.1966-01-12.program: 'not split: one speech'
+  cal.1966-01-25.vietnam: 'not split: one debate on one question, its speakers a line each'
+  cal.1966-02-02.china-leadership: 'not split: one forum on one matter'
+  cal.1966-02-04.vietnam: 'not split: one hearing on one question'
+  cal.1966-02-25.women: 'not split: one speech'
+  cal.1966-02.vietnam-hanoi: 'not split: one resolution'
+  cal.1966-03-10.china-leadership-6: 'not split: one speech'
+  cal.1966-03-17.china-leadership: 'not split: one item of business'
+  cal.1966-03-20.china-leadership: 'not split: one speech'
+  cal.1966-04-09.china-leadership: 'not split: one item of business'
+  cal.1966-04-15.china-leadership-3: 'not split: one item of business'
+  cal.1966-04-16.china-leadership: 'not split: one item of business'
+  cal.1966-04.vietnam-hanoi-2: 'not split: one resolution'
+  cal.1966-05-04.china-leadership: 'not split: one item of business'
+  cal.1966-05-18.china-leadership: 'not split: one speech'
+  cal.1966-05-21.china-leadership-2: 'not split: one speech'
+  cal.1966-06.china-leadership-42: 'not split: one item of business'
+  cal.1966-06.china-leadership-48: 'not split: one item of business'
+  cal.1966-06.vietnam-hanoi-3: 'not split: one session on one matter'
+  cal.1966-07-19.china-leadership: 'not split: one debate on one question, its speakers a line each'
+  cal.1966-07-20.war-opposition: 'not split: one item of business'
+  cal.1966-07-25.china-leadership-7: 'not split: one rally on one matter'
+  cal.1966-08-02.china-leadership: 'not split: one speech'
+  cal.1966-08-04.china-leadership: 'not split: one item of business'
+  cal.1966-08-04.china-leadership-4: 'not split: one speech'
+  cal.1966-08-08.china-leadership-2: 'not split: one item of business'
+  cal.1966-08-24.china-leadership-8: 'not a sitting: an account of one day''s events'
+  cal.1966-09-11.vietnam: 'not a sitting: an election and its reports'
+  cal.1966-10-16.china-leadership-4: 'not split: one speech'
+  cal.1966-10-25.china-leadership: 'not split: one speech'
+  cal.1966-11-04.elections-1966: 'not split: one item of business'
+  cal.1966-11-08.china-leadership: 'not split: one talk on one matter'
+  cal.1966-11-08.elections-1966: 'not a sitting: election returns'
+  cal.1966-11-14.china-leadership: 'not split: one item of business'
+  cal.1966-12-06.china-leadership-5: 'not split: one speech'
+  cal.1966-12-16.china-leadership-5: 'not split: one speech'

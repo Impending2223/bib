@@ -1,11 +1,12 @@
 """mkaapd.py NAME YEAR FIRST LAST 'SPAN' 'DONE' 'BESIDE': list, run folder (each page headed by its printed page) and assignments"""
-import os;ORD=os.environ.get('ORD','all')
+import os;ORD=os.environ.get('ORD','all');DATE=os.environ['DATE']
 import sys,subprocess,os,re
 import os; S=os.environ['READS']+'/'; HERE=os.path.dirname(os.path.abspath(__file__))+'/'; n,y,a,b,span,done,beside=sys.argv[1:8]; R=S+'runs/'+n
 ids=dict(tuple(l.split()[1:3]) for l in open(HERE+'lists.sh') if l.startswith('aapd '))
 rows=open(f'/home/user/bib/notes/aapd-reading/{y}.tsv').read().rstrip('\n').split('\n')
 def num(r): return int(re.match(r'\d+',r.split('\t')[0])[0])
-sel=[r for r in rows[1:] if (ORD=='all' or r.split('\t')[5]==ORD) and int(a)<=num(r)<=int(b)]
+FREE={l.split('\t')[1] for l in open('/home/user/bib/notes/aapd-reading/put-by.tsv') if l.split('\t')[0]=='aapd-'+y and l.rstrip().endswith('free')}  # put by once, free now: read whatever its order
+sel=[r for r in rows[1:] if (ORD=='all' or r.split('\t')[5]==ORD or r.split('\t')[0] in FREE) and int(a)<=num(r)<=int(b)]
 _pb={tuple(l.split('\t')[:2]) for l in open('/home/user/bib/notes/aapd-reading/put-by.tsv') if l.rstrip().endswith('waits')}; _k='aapd-'+str(y); print('put by:',[r.split('\t')[0] for r in sel if (_k,r.split('\t')[0]) in _pb]); sel=[r for r in sel if (_k,r.split('\t')[0]) not in _pb]
 os.makedirs(R,exist_ok=True); open(R+'/list.tsv','w').write('\n'.join([rows[0]]+sel)+'\n')
 subprocess.run(['python3',HERE+'mkrun.py',n,ids[y],R+'/list.tsv'],check=True)
@@ -23,9 +24,9 @@ print('pages without a number:',t.count('printed p. ?'))
 if os.path.exists(S+f'runs/persons-{y}.txt'): subprocess.run(['cp',S+f'runs/persons-{y}.txt',R+'/persons.txt'])
 f=[r.split('\t') for r in sel]
 src=f"""`w.aapd-{y}`, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland {y}*. Read the {len(sel)} documents of the list `{R}/list.tsv` (nos. {f[0][0]} to {f[-1][0]}{'' if ORD=='all' else ', those of order '+ORD}; {span}), each whole, with its notes. The other documents are read in other runs; {done} Their text: `{R}/text.txt`, each page headed by its page in the PDF and its printed page (the PDF leaves out blank pages, so the difference is not one number: cite the printed page the head gives); the PDF: `{R}/book.pdf` (born digital). The volume's index of persons, for first names: `{R}/persons.txt`. Cite by the card, the document's number and the printed page: "[[w.aapd-{y}]], no. 83, 392-395". A talk is told in entries by subject, each a unit of its own; a bare detail stays with the part of the talk it belongs to. A dated act of 1960 or after that only a note tells is told like any other. Drive id, for the book-check file: {ids[y]}."""
-oth=f"the queue session and others read other sources (Laos and politics of January 1960, FRUS of 1961, the Soviet and Chinese leaderships, *Cankao xiaoxi*, Cuba, civil rights, Nixon). Beside you in this session: {beside}."
-subprocess.run(['python3',HERE+'assign.py',n,src,oth,'2026-12-23'],check=True)
-for w in('sonnet',): open(f'{S}runs/{n}-{w}.md','a').write('- The threads `belgium`, `east-germany`, `india`, `tanzania`, `uganda` and many other nations now stand in lists/cal/th.yaml: look there first; a sovereign state that has none may be named as the thread (plain name; latin-america-<name>), with a line in your note for the merger to make it; make no other, and name in your note an entry that wants a thread there is not.\n')
+oth=f"the queue session and others read other sources (FRUS from 1962 on, *Cankao xiaoxi*, Cuba, the Soviet and Chinese leaderships, civil rights, *CQ*, Nixon). Beside you in this session: {beside}."
+subprocess.run(['python3',HERE+'assign.py',n,src,oth,DATE],check=True)
+for w in('sonnet',): open(f'{S}runs/{n}-{w}.md','a').write('- Threads: take every slug from lists/cal/th.yaml, never from memory or an old note; a unit no thread fits is filed under the nearest one, and the patch proposes the new thread (C4); a sovereign state that has none may be named as the thread at once (plain name; latin-america-<name>), with a line in your note for the merger to make it.\n')
 open(f"{S}runs/{n}-sonnet.md","a").write("- A subentry (`part_of:`) never `follows:` its own parent, only its siblings.\n- One sitting, one parent (C8): the units told at one talk, conference or session are parts (`part_of:`) of one entry for that sitting, which gives its place, hour and people and names each part; two sittings are two parents. Use the entry the calendar has for the meeting where it has one. Never a chain of `follows:` with no parent.\n")
 print(sum(int(x[4] or 1) for x in f),'pages of documents')
 

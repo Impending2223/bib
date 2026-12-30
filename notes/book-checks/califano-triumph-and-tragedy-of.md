@@ -109,6 +109,7 @@ Pages are printed pages. How the list was made: each dated event the text treats
 | 277 | Apr. 19, 1967 | the FBI's report on King to the President | lead: the document (LBJ Library) |
 | 282 | Apr. 8, 1968 | threats against the President reported | in `cal.1968-04-09.king` (cited) |
 | 294 | Oct. 1968 | Johnson on Mrs. Kennedy's marriage to Onassis | Re-ruled Nov. 6: passed over still: a remark on a family matter (Mrs. Kennedy's marriage), no bearing on public business |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1968-10.white-house`. |
 | 304 | Dec. 1969 | the violence commission's report | out of the brief: after the span |
 | 326 | Apr. 30, 1968 | the Pope's invitation delivered by Raimondi | in `cal.1968-04-27.vietnam-paris-2` |
 | 328–29 | 1976 | Humphrey's memoir; Califano's letter | out of the brief: after the span |

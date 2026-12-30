@@ -73,6 +73,7 @@ Chapters 14 (pp. 156–66), 15 (167–97), 16 (198–202), 17 (203–14), 18 (21
 ## Passed over (the card's grounds)
 
 - Family and social matters with no bearing on public business: the Murrow dinner hoax (p. 307); the sons' softball games and visits (207, 273); Sorensen's second marriage and its end (383–84); Johnson's joining his sons at the White House mess table in Dec. 1963 (379; no business said); the Chaikin dinner planned for Nov. 22, 1963 (363).
+  - Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1962.white-house-2`, `cal.1963-11.transition-and-staff-3`, `cal.1963-12.transition-and-staff-3`, `cal.1963-11-22.transition-and-staff-2`, `cal.1961.transition-and-staff-9`; the softball added to `cal.1963-05-12.civil-rights-the-executive`; no softball found on p. 273.
 - Anecdotes told as examples of method or character with no dated event: the reversible raincoat, quotation and rhyme (pp. 138–41); the Khalil Gibran Society and the sources of "Ask not" (224–25); the Nixon joke at the Jaycees banquet (191–92); the French poultry joke (343).
 - Repetitions of what the calendar holds in full: the missile crisis days of Oct. 16–28, 1962 (cited, not re-entered); the Dallas week (entered only the acts Sorensen's own page dates).
 
@@ -89,3 +90,14 @@ Chapters 14 (pp. 156–66), 15 (167–97), 16 (198–202), 17 (203–14), 18 (21
 ## Where batch 11 stopped
 
 Stopped at the end of the share (chapter 32's account of 1968, p. 469) at about 3 a.m. Pacific, Nov. 12, 2026. Not done: the rest of chapters 29–31 read only by search; the Prologue (pp. 1–11) unread; the calendar entries for the Oct. 1962 missile crisis cited by page but the page's other lines (the Dillon note, Rusk's exhaustion, the Western Union boy) left as leads; chapter 24's Peace Corps and space passages were read, the Peace Corps address of Nov. 2, 1960 and the Ann Arbor steps of Oct. 14, 1960 (p. 329) not cited under their calendar entries; the auditor should check units on every cite (all are `?`).
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+The pages cited have no note.
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1961.transition-and-staff-9`: distinct from `cal.1961.defense`.
+- `cal.1963-11-22.transition-and-staff-2`: distinct from `cal.1963-11-22.assassination-16`, `cal.1963-11-22.elections-1964-5`, `cal.1963-11-22.succession-30`.
+- `cal.1963-11.transition-and-staff-3`: distinct from `cal.1963-11.assassination-11`.
+- `cal.1963-12.transition-and-staff-3`: distinct from `cal.1963-12.economy-3`, `cal.1963-12.transition-and-staff`, `cal.1963-12.program-2`, `cal.1963-12.latin-america-brazil`.

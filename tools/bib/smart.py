@@ -83,8 +83,8 @@ def smarten(page):
 def write(path, page):
     """Write a built page, its quotation marks curled; its tags must come out as they went in (STYLE 1). A page that
     shows calendar entries or links that count them takes the read marks' style and script (readmarks.py)."""
-    from . import readmarks
-    page = readmarks.inject(page, os.path.dirname(path))
+    from . import nametip, readmarks
+    page = nametip.inject(readmarks.inject(page, os.path.dirname(path)), os.path.dirname(path))
     out = smarten(page)
     if TAGS.findall(out) != TAGS.findall(page):
         a, b = TAGS.findall(page), TAGS.findall(out)

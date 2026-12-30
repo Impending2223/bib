@@ -51,7 +51,9 @@ A table by State, congress/boxscores/<date>-states.yaml, tag boxscore:<date>-sta
     groups: [{name: Old-age assistance, columns: [New federal, ...]}, ...]     # CQ's columns, in its order
     total: [null, 121714, ...]             # CQ's totals, a figure a column; null for none
     over: {9: 75}                          # a column (from 0) whose rows come to this much more than CQ's total; say it in `note`
-    states: {Alabama: [80, 4155, 0, ...], ...}
+    averages: [0, 2]                       # columns whose figure for the whole is an average: not summed
+    last: United States                    # the last row's name, where it is not "All"
+    states: {Alabama: [80, 4155, 0, ...], ...}                                  # a figure, or words in quotation marks
 
 STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a bill's course, bills.py):
  1. A row a bill, its numbers under its name; House and Senate, two steps each, and Status, ruled off from one another.
@@ -240,16 +242,16 @@ def _states(D):
     n = [len(g["columns"]) for g in D["groups"]]
     first = {sum(n[:k]) for k in range(len(n))}
     cell = lambda k, v: (f'<td class="{"bxs" if k in first else ""}">'
-                         + ("" if v is None else "–" if not v else f"{v:,}") + "</td>")
+                         + ("" if v is None else esc(v) if isinstance(v, str) else "–" if not v else f"{v:,}") + "</td>")
     row = lambda name, vs, cls="": f'<tr{cls}><td class="bxb">{esc(name)}</td>{"".join(cell(k, v) for k, v in enumerate(vs))}</tr>'
     head = "".join(f'<th colspan="{len(g["columns"])}" class="bxs">{esc(smarten(g["name"]))}</th>' for g in D["groups"])
     cols = [c for g in D["groups"] for c in g["columns"]]
     sub = "".join(f'<th{" class=bxs" if k in first else ""}>{esc(smarten(c))}</th>' for k, c in enumerate(cols))
-    rows = "".join(row(s, v) for s, v in D["states"].items()) + row("All", D["total"], ' class="bxsum"')
+    rows = "".join(row(s, v) for s, v in D["states"].items()) + row(D.get("last") or "All", D["total"], ' class="bxsum"')
     note = f'<p class="bln">{esc(smarten(D["note"].rstrip()))}</p>' if D.get("note") else ""
     return (f'<div class="bl"><div class="blw"><table class="bxt bxz"><thead><tr><th rowspan="2">State</th>{head}</tr><tr>{sub}</tr></thead>'
             f'<tbody>{rows}</tbody></table></div>{note}<p class="blsrc"><i>CQ Weekly Report</i>, {fmt_date(str(D["issue"]))}, '
-            f'{esc(str(D["page"]))}. In {esc(smarten(D["unit"]))}.</p></div>')
+            f'{esc(str(D["page"]))}. {esc(smarten(D["unit"] if D["unit"][:1].isupper() else "In " + D["unit"]))}.</p></div>')
 
 
 def block(key):
@@ -337,8 +339,10 @@ def problems(series=None):
                 if len(v) != n:
                     out.append((where, f"{s}: {len(v)} figures for {n} columns"))
             for k, t in enumerate(D["total"]):
+                if k in (D.get("averages") or []) or t is None:
+                    continue
                 got = sum(v[k] or 0 for v in D["states"].values() if len(v) > k)
-                if t is not None and got - t != {int(c): x for c, x in (D.get("over") or {}).items()}.get(k, 0):
+                if got - t != {int(c): x for c, x in (D.get("over") or {}).items()}.get(k, 0):
                     out.append((where, f"column {k + 1}: the rows come to {got:,}, the total is {t:,}"))
             continue
         for ch in ("Senate", "House"):

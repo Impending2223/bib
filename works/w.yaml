@@ -1,21 +1,36 @@
 # The works catalogue: cards whose id begins w.w. The fields: tools/bib/works.py. Run ./bib check after editing.
 cards:
+  - id: w.waga-gaiko-no-kinkyo
+    kind: periodical
+    script: わが外交の近況
+    trans: The recent state of our diplomacy
+    c: '*Waga gaikō no kinkyō* わが外交の近況'
+    short: '*Waga gaikō no kinkyō*'
+    n: The Foreign Ministry's annual Diplomatic Bluebook, from 1957. CiNii Books NCID AA11265556.
+    access: mofa
   - id: w.wagner-contemporary-chinese-historical-drama
     author:
       - Rudolf G. Wagner
     title: The Contemporary Chinese Historical Drama
     year: '1990'
   - id: w.wagy-governor-leroy-collins-of
+    n: Then the broadcasters' president and the Community Relations Service; at the Pettus Bridge, Mar. 9, 1965.
     author:
       - Tom R. Wagy
     title: 'Governor LeRoy Collins of Florida: Spokesman of the New South'
     year: '1985'
-    n: Then the broadcasters' president and the Community Relations Service; at the Pettus Bridge, Mar. 9, 1965.
   - id: w.wakeman-spymaster
     author:
       - Frederic Wakeman Jr.
     title: 'Spymaster: Dai Li and the Chinese Secret Service'
     year: '2003'
+  - id: w.walder-agents-of-disorder
+    author:
+      - Andrew G. Walder
+    title: 'Agents of Disorder: Inside China''s Cultural Revolution'
+    year: '2019'
+    place: Cambridge, Mass.
+    publisher: Harvard University Press
   - id: w.walder-anatomy-of-an-inquisition
     author:
       - Andrew G. Walder
@@ -33,6 +48,20 @@ cards:
       - Andrew G. Walder
     title: Chang Ch'un-ch'iao and Shanghai's January Revolution
     year: '1978'
+  - id: w.walder-china-under-mao
+    author:
+      - Andrew G. Walder
+    title: 'China Under Mao: A Revolution Derailed'
+    year: '2015'
+    place: Cambridge, Mass.
+    publisher: Harvard University Press
+  - id: w.walder-civil-war-in-guangxi
+    author:
+      - Andrew G. Walder
+    title: 'Civil War in Guangxi: The Cultural Revolution on China''s Southern Periphery'
+    year: '2023'
+    place: Stanford, Calif.
+    publisher: Stanford University Press
   - id: w.walder-communist-neo-traditionalism
     author:
       - Andrew G. Walder
@@ -57,12 +86,31 @@ cards:
     title: '"Factional Conflict at Beijing University, 1966–1968"'
     paren: manuscript, Fairbank Center Library
     year: n.d.
+  - id: w.walder-fractured-rebellion
+    author:
+      - Andrew G. Walder
+    title: 'Fractured Rebellion: The Beijing Red Guard Movement'
+    year: '2009'
+    place: Cambridge, Mass.
+    publisher: Harvard University Press
   - id: w.walder-tan-lifu
     author:
       - Andrew G. Walder
     title: 'Tan Lifu: A "Reactionary" Red Guard in Historical Perspective'
     paren: 180 China Q. 965
     year: '2004'
+  - id: w.walder-tuogui-de-geming
+    author:
+      - Wei Angde 魏昂德 [Andrew G. Walder]
+    translator:
+      - Yan Yu 閆宇
+    title: 'Tuogui de geming: Mao Zedong shidai de Zhongguo'
+    script: 脫軌的革命：毛澤東時代的中國
+    trans: 'A derailed revolution: China in the age of Mao Zedong'
+    year: '2019'
+    place: Hong Kong
+    publisher: Xianggang Zhongwen Daxue chubanshe 香港中文大學出版社
+    translates: w.walder-china-under-mao
   - id: w.walker-country-in-the-city
     author:
       - Richard Walker
@@ -74,22 +122,28 @@ cards:
     title: Food Grain Procurement and Consumption in China
     year: n.d.
   - id: w.walker-meridian
+    n: A movement volunteer in the South after 1964. From inside.
     author:
       - Alice Walker
     title: Meridian
     year: '1976'
-    n: A movement volunteer in the South after 1964. From inside.
   - id: w.wall-france-the-united-states
     author:
       - Irwin M. Wall
     title: France, the United States, and the Algerian War
     year: '2001'
+  - id: w.wallace-hear-me-out
+    tags: [source:second-hand]
+    author:
+      - George C. Wallace
+    title: '"Hear Me Out"'
+    year: '1968'
   - id: w.wallace-man
+    n: A Black senator becomes President through the line of succession. The impeachment trial is the set piece.
     author:
       - Irving Wallace
     title: The Man
     year: '1964'
-    n: A Black senator becomes President through the line of succession. The impeachment trial is the set piece.
   - id: w.wallenstein-race-sex-and-the
     author:
       - Peter Wallenstein
@@ -106,31 +160,32 @@ cards:
     title: 'The Harlem Fox: J. Raymond Jones and Tammany, 1920–1970'
     year: '1989'
   - id: w.walters-silent-missions
+    n: Carried Kissinger to the secret Paris talks. Also Wg.
     author:
       - Vernon A. Walters
     title: Silent Missions
     year: '1978'
-    n: Carried Kissinger to the secret Paris talks. Also Wg.
   - id: w.walth-fire-at-edens-gate
+    n: Also Cong.
     author:
       - Brent Walth
     title: 'Fire at Eden''s Gate: Tom McCall and the Oregon Story'
     year: '1994'
-    n: Also Cong.
   - id: w.walton-myth-of-inevitable-u
     author:
       - C. Dale Walton
     title: The Myth of Inevitable U.S. Defeat in Vietnam
     year: '2002'
   - id: w.wang-1966-1976-nian-zhong
-    kind: article
     c: Wang Yongqin 王永欽, *1966–1976 nian zhong Mei Su guanxi jishi* 1966–1976年中美蘇關係紀事 [A chronicle of Sino-American-Soviet relations, 1966–1976], Dangdai Zhongguoshi yanjiu 當代中國史研究, no. 4 (1997)
     tags: [source:second-hand]
-  - id: w.wang-1969-nian-zhong-mei
     kind: article
+  - id: w.wang-1969-nian-zhong-mei
     c: 'Wang Yongqin 王永欽, *1969 nian—Zhong Mei guanxi de zhuanzhedian* 1969年——中美關係的轉折點 [1969: the turning point in Sino-American relations], Dang de wenxian 黨的文獻, no. 6 (1995)'
     tags: [source:second-hand]
+    kind: article
   - id: w.wang-5-16-fangeming-an
+    tags: [source:second-hand]
     kind: chapter
     author:
       - Wang Guangyu 王廣宇
@@ -138,47 +193,55 @@ cards:
     script: 「5•16」反革命案發生的真相
     trans: The truth of how the "May 16" counterrevolutionary case arose
     in: w.yan-wenshi-qiuxin-ji
-    tags: [source:second-hand]
   - id: w.wang-7-20-shijian-hou
-    kind: article
     c: Wang Guangyu 王廣宇, *"7·20" shijian hou zhongyang wenge xiaozu de jijianshi* 「7·20」事件後中央文革小組的幾件事 [Several doings of the Central Cultural Revolution Group after the "July 20" incident], Jiyi 記憶, no. 16
     tags: [source:second-hand, lacks:year]
+    kind: article
   - id: w.wang-baofu-de-zuie
+    n: 'Nanjing. Translation of the title: Criminal Words and Deeds of Wang Baofu.'
     title: Wang Baofu de zuie yanxing
     year: '1967'
-    n: 'Nanjing. Translation of the title: Criminal Words and Deeds of Wang Baofu.'
   - id: w.wang-beijing-shi-wenhua-da
+    n: 'Characters: CiNii Books NCID BN09782034.'
     author:
       - Ding Wang 丁望
     title: Beijing Shi Wenhua Da Geming Yundong (The Great Cultural Revolution movement in Beijing city)
     script: 北京市文化大革命運動
     year: '1970'
-    n: 'Characters: CiNii Books NCID BN09782034.'
   - id: w.wang-bingnan-zhongmei-huitan-jiunian-huigu
+    n: 'Beijing: Shijie zhishi, 1985. A memoir of the ambassador at the Warsaw talks. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.37.'
     author:
       - Wang Bingnan 王炳南
     title: Zhongmei huitan jiunian huigu
     trans: Nine years of Chinese-American negotiations
     year: '1985'
-    n: 'Beijing: Shijie zhishi, 1985. A memoir of the ambassador at the Warsaw talks. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.37.'
   - id: w.wang-chairman-mao-badges
+    tags: [source:second-hand]
     author:
       - Helen Wang
     title: Chairman Mao Badges
     year: '2008'
-    tags: [source:second-hand]
   - id: w.wang-chongqing-zalan-gong-jian
+    tags: [source:second-hand]
     author:
       - Wang Chenglin
     title: Chongqing zalan gong, jian, fa qinli ji
     trans: A personal account of the smashing of the public security, procuratorial and judicial organs in Chongqing
     year: '2003'
-    tags: [source:second-hand]
+  - id: w.wang-dabin-huiyilu
+    author:
+      - Wang Dabin 王大賓
+    title: Wang Dabin huiyilu
+    script: 王大賓回憶錄
+    trans: Wang Dabin's memoirs
+    year: '2015'
+    place: Hong Kong
+    publisher: Zhongguo wenge lishi chubanshe 中國文革歷史出版社
   - id: w.wang-dayuejin-he-tiaozheng-shiqi
-    kind: chapter
     c: Wang Ping 王平, *Dayuejin he tiaozheng shiqi de renmin shenghuo* 大躍進和調整時期的人民生活 [The people's life in the period of the Great Leap Forward and the readjustment], *in* Liu Suinian 柳隨年, *Liushi niandai guomin jingji tiaozheng de huigu* 六十年代國民經濟調整回顧 [A look back at the readjustment of the national economy in the 1960s]
-    in: w.liu-liushi-niandai-guomin-jingji
     tags: [source:second-hand]
+    kind: chapter
+    in: w.liu-liushi-niandai-guomin-jingji
   - id: w.wang-dongxing-huiyi
     author:
       - Wang Dongxing 汪东兴
@@ -189,29 +252,30 @@ cards:
     year: '2004'
     edition_of: w.dongxing-mao-zedong-yu-lin
   - id: w.wang-dongxing-mao-zedong-yu-lin-biao-2010
+    n: 'Beijing: Dangdai zhongguo, 2010. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 27 n.21. The author''s characters from the calendar''s citations of his work and acts (Yang Jisheng''s *Tiandi fanfu*).'
     author:
       - Wang Dongxing 汪東興
     title: Mao Zedong yu Lin Biao fangeming jituan de douzheng
     trans: Mao's struggles against Lin Biao's counterrevolution clique
     year: '2010'
     edition_of: w.dongxing-mao-zedong-yu-lin
-    n: 'Beijing: Dangdai zhongguo, 2010. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 27 n.21. The author''s characters from the calendar''s citations of his work and acts (Yang Jisheng''s *Tiandi fanfu*).'
   - id: w.wang-guangmei-lishi-yingyou-renmin-lai
+    n: 'Hong Kong: Tiandi, 1999. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.15.'
     author:
       - Wang Guangmei 王光美
       - Liu Yuan
     title: 'Lishi yingyou renmin lai xie: ni suo buzhidao de Liu Shaoqi'
     trans: 'History should be written by the people: The Liu Shaoqi you do not know'
     year: '1999'
-    n: 'Hong Kong: Tiandi, 1999. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.15.'
   - id: w.wang-haiguang-shiguo-jing-weiqian
+    n: 'Chengdu: Sichuan renmin, 2014. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 21 n.85.'
     author:
       - Wang Haiguang
     title: 'Shiguo jing weiqian: Zhongguo dangdai shi caiwei'
     trans: 'Times have changed but not the circumstances: Revisiting episodes of modern Chinese history'
     year: '2014'
-    n: 'Chengdu: Sichuan renmin, 2014. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 21 n.85.'
   - id: w.wang-huapo-yemu-de-yunxing
+    tags: [source:second-hand]
     kind: chapter
     author:
       - Wang Chen 王晨
@@ -220,7 +284,6 @@ cards:
     script: 劃破夜幕的隕星
     trans: The falling star that cleft the night
     in: w.lishi-zai-zheli-chensi-1986-89
-    tags: [source:second-hand]
   - id: w.wang-jiaxiang-nianpu-1906
     editor:
       - Xu Zehao 徐则浩
@@ -238,35 +301,36 @@ cards:
     year: '2006'
     edition_of: w.zehao-wang-jiaxiang-zhuan
   - id: w.wang-kongbu-de-hong-bayue
-    kind: article
     c: Wang Youqin 王友琴, *Kongbu de hong bayue* 恐怖的紅八月 [The terrible Red August], Yanhuang chunqiu 炎黃春秋, no. 10 (2010)
     tags: [source:second-hand]
+    kind: article
   - id: w.wang-li-memoirs-of-a-year-and-two-months
+    n: 'As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 25 n.7 (Chinese Law and Government, no. 6, 1994, 27): a part of the issue of Wang Li''s memoirs in translation.'
     author:
       - Wang Li 王力
     title: Memoirs of a Year and Two Months, June 1966–August 1967
     page: '27'
     year: '1994'
     in: w.li-insiders-account-of-the
-    n: 'As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 25 n.7 (Chinese Law and Government, no. 6, 1994, 27): a part of the issue of Wang Li''s memoirs in translation.'
   - id: w.wang-lily-theater
     author:
       - Lulu Wang
     title: The Lily Theater
     year: '2000'
   - id: w.wang-lin-riji-zhaichao
-    kind: article
     c: '*Wang Lin riji zhaichao* 王林日記摘抄 [Excerpts from Wang Lin''s diary], Zuotian 昨天, no. 1 (2012)'
     tags: [source:second-hand]
-  - id: w.wang-mantan-wenge
     kind: article
+  - id: w.wang-mantan-wenge
     c: Wang Nianyi 王年一, *Mantan wenge* 漫談文革 [Informal talk on the Cultural Revolution], Ershiyi shiji 二十一世紀, Oct. 2006
     tags: [source:second-hand]
-  - id: w.wang-mao-zedong-tongzhi-fadong
     kind: article
+  - id: w.wang-mao-zedong-tongzhi-fadong
     c: Wang Nianyi 王年一, *Mao Zedong tongzhi fadong "wenhua dageming" shi dui xingshi de guji* 毛澤東同志發動「文化大革命」時對形勢的估計 [Comrade Mao Zedong's estimate of the situation when he launched the "Great Cultural Revolution"], Dangshi yanjiu ziliao 黨史研究資料, no. 4 (1982)
     tags: [source:second-hand]
+    kind: article
   - id: w.wang-ni-suo-bu-zhidao
+    tags: [source:second-hand]
     author:
       - Wang Guangmei 王光美
       - Liu Yuan 劉源
@@ -275,8 +339,8 @@ cards:
     trans: The Liu Shaoqi you do not know
     year: '2000'
     publisher: Henan renmin chubanshe
-    tags: [source:second-hand]
   - id: w.wang-nianyi-some-materials-about-the-may
+    n: 'Dangshi yanjiu ziliao (Party history research materials), no. 1 (2002): 31–45. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.31 (the title in English as printed).'
     kind: article
     author:
       - Wang Nianyi 王年一
@@ -285,56 +349,56 @@ cards:
     vol: no. 1
     page: '31'
     year: '2002'
-    n: 'Dangshi yanjiu ziliao (Party history research materials), no. 1 (2002): 31–45. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.31 (the title in English as printed).'
   - id: w.wang-qingshi-nanyin
+    tags: [source:second-hand]
     author:
       - Wang Guangyu
     title: 'Qingshi nanyin: Zuihou yici jiaodai'
     year: '2011'
-    tags: [source:second-hand]
   - id: w.wang-shan-state-council-in-communist
     author:
       - Chang Wang-Shan
     title: 'The State Council in Communist China: A Structural and Functional Analysis, 1954–1965'
     year: n.d.
   - id: w.wang-shangrong-jiangjun
+    n: 'Translation of the title: General Wang Shangrong. Characters: CiNii Books NCID BA83197427.'
     editor:
       - '"Wang Shangrong jiangjun" bianxiezu'
     title: Wang Shangrong jiangjun
     script: 王尚荣将军
     paren: 'Beijing: Dangdai Zhongguo chubanshe'
     year: '2000'
-    n: 'Translation of the title: General Wang Shangrong. Characters: CiNii Books NCID BA83197427.'
   - id: w.wang-taiping-dangdai-zhongguo-shijie-waijiao-1996
+    n: 'Beijing: Shijie zhishi, 1996. A volume of the series whose first volume (1995) is [[w.yanjiushi-dangdai-zhongguo-shijie-waijiao]]; the book gives no volume number. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 28 n.46.'
     editor:
       - Wang Taiping
     title: Dangdai zhongguo shijie waijiao shengya
     trans: The diplomatic careers of contemporary Chinese envoys
     year: '1996'
-    n: 'Beijing: Shijie zhishi, 1996. A volume of the series whose first volume (1995) is [[w.yanjiushi-dangdai-zhongguo-shijie-waijiao]]; the book gives no volume number. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 28 n.46.'
   - id: w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi
+    n: 'Beijing: Shijie zhishi, 1998. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 23 n.25 (Wang Taiping et al.); cited by volume and page.'
     author:
       - Wang Taiping et al.
     title: Zhonghua renmin gongheguo waijiaoshi
     trans: A diplomatic history of the PRC
     year: '1998'
-    n: 'Beijing: Shijie zhishi, 1998. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 23 n.25 (Wang Taiping et al.); cited by volume and page.'
   - id: w.wang-tianjin-wenge-qinliji
     c: Wang Hui 王輝, *Tianjin wenge qinliji* 天津文革親歷記 [A personal account of the Cultural Revolution in Tianjin]
     tags: [source:second-hand, lacks:year]
   - id: w.wang-wenge-fengbao-zhong-de
-    kind: article
     c: Wang Shengze, *"Wenge" fengbao zhong de Ye Fei shangjiang* [General Ye Fei in the storm of the "Cultural Revolution"], Dangshi bolan, no. 12, Dec. 2008
     tags: [source:second-hand]
+    kind: article
   - id: w.wang-wenyao-wenge-qianhou-shiqi-de-chen-boda
+    n: 'Hong Kong: Tiandi tushu, 2014. By Chen Boda''s secretaries. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 27 n.2. Cited in the calendar from Yang Jisheng''s *Tiandi fanfu* as text (Wang Wenyao 王文耀 and Wang Baochun 王保春).'
     author:
       - Wang Wenyao 王文耀
       - Wang Baochun 王保春
     title: 'Wenge qianhou shiqi de Chen Boda: mishu de zhengyan'
     trans: 'Chen Boda in late Cultural Revolution years: Secretaries'' testimony'
     year: '2014'
-    n: 'Hong Kong: Tiandi tushu, 2014. By Chen Boda''s secretaries. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 27 n.2. Cited in the calendar from Yang Jisheng''s *Tiandi fanfu* as text (Wang Wenyao 王文耀 and Wang Baochun 王保春).'
   - id: w.wang-wo-shi-eryue-niliu
+    tags: [source:second-hand]
     kind: chapter
     author:
       - Wang Guangyu 王廣宇
@@ -342,8 +406,8 @@ cards:
     script: 我是「二月逆流」會議記錄稿的唯一見證人
     trans: I am the only witness to the record of the "February countercurrent" meeting
     in: w.yan-wenshi-qiuxin-ji
-    tags: [source:second-hand]
   - id: w.wang-wo-suo-zhidao-de
+    tags: [source:second-hand]
     kind: chapter
     author:
       - Wang Guangyu 王廣宇
@@ -351,21 +415,31 @@ cards:
     script: 我所知道的陳伯達
     trans: The Chen Boda I knew
     in: w.yan-wenshi-qiuxin-ji
-    tags: [source:second-hand]
   - id: w.wang-xianggen-zhongguo-mimi-da-fabing
+    n: 'Jinan: Jinan chubanshe, 1992. As cited by Nicholas Khoo, *Collateral Damage* (2011), ch. 2 n.1.'
     author:
       - Wang Xianggen
     title: 'Zhongguo mimi da fabing: Yuan Yue kang Mei shilu'
     year: '1992'
-    n: 'Jinan: Jinan chubanshe, 1992. As cited by Nicholas Khoo, *Collateral Damage* (2011), ch. 2 n.1.'
+  - id: w.wang-xizhe-zizhuan
+    author:
+      - Wang Xizhe 王希哲
+    title: 'Wang Xizhe zizhuan: zouxiang hei''an'
+    script: 王希哲自傳：走向黑暗
+    trans: 'Wang Xizhe''s autobiography: toward darkness'
+    year: '1996'
+    place: Hong Kong
+    publisher: Minzhu daxue 民主大學
   - id: w.wang-yige-hongweibing-de-riji
+    tags: [source:second-hand]
     author:
       - Wang Duanyang
     title: Yige hongweibing de riji
     trans: A Red Guard's diary
     year: '2007'
-    tags: [source:second-hand]
+    script: 一个红卫兵的日记
   - id: w.wang-zhonggong-hunan-jianshi-1921
+    tags: [source:second-hand]
     author:
       - Wang Bifeng 王碧峰
     title: Zhonggong Hunan jianshi (1921–2000)
@@ -373,24 +447,26 @@ cards:
     trans: A concise history of the CCP in Hunan (1921–2000)
     year: '2001'
     publisher: Hunan renmin chubanshe 湖南人民出版社
-    tags: [source:second-hand]
   - id: w.wang-zhou-enlai-yu-yida
-    kind: article
     c: Wang Rui 王銳, *Zhou Enlai yu "yida sanfan" yundong* 周恩來與「一打三反」運動 [Zhou Enlai and the "One Strike, Three Antis" movement], Jiyi 記憶, no. 16 (2010)
     tags: [source:second-hand]
+    kind: article
   - id: w.wannian-xianzhi
+    tags: [source:second-hand]
     title: Wannian xianzhi
     script: 萬年縣志
     trans: Wannian county gazetteer
     year: '1982'
-    tags: [source:second-hand]
   - id: w.wanshan-hongbian
+    n: 'Beijing: East City District Department Stores'' Management Office, no. 1 (1967). Translation of the title: Mountains and Rivers Awash in Red.'
     title: Wanshan hongbian
     year: '1967'
-    n: 'Beijing: East City District Department Stores'' Management Office, no. 1 (1967). Translation of the title: Mountains and Rivers Awash in Red.'
   - id: w.wanxian-zhi
-    c: '*Wanxian zhi* 萬縣志 [Wan county gazetteer]'
-    tags: [source:second-hand, lacks:year]
+    tags: [source:second-hand]
+    title: Wanxian zhi
+    script: 萬縣志
+    trans: Wan county gazetteer
+    year: '1995'
   - id: w.war-experiences-recapitulation-committee
     title: 'War Experiences Recapitulation Committee of the High-Level Military Institute, The Anti-U.S. Resistance War for National Salvation 1954–1975: Military Events'
     year: '1980'
@@ -411,18 +487,18 @@ cards:
     title: The Arkansas Rockefeller
     year: '1978'
   - id: w.ward-vietnam-war
+    n: Companion to the PBS series (I.B).
     author:
       - Geoffrey C. Ward
       - Ken Burns
     title: 'The Vietnam War: An Intimate History'
     year: '2017'
-    n: Companion to the PBS series (I.B).
   - id: w.warner-last-confucian
+    n: By an Australian correspondent.
     author:
       - Denis Warner
     title: The Last Confucian
     year: '1963'
-    n: By an Australian correspondent.
   - id: w.warner-last-confucian-1964
     author:
       - Denis Ashton Warner
@@ -449,25 +525,28 @@ cards:
     title: 'Phase Line Green: The Battle for Hue, 1968'
     year: '1997'
   - id: w.warren-all-the-kings-men
+    n: A historian digs up the dirt that kills a judge. Includes an embedded Civil War diary.
     author:
       - Robert Penn Warren
     title: All the King's Men
     year: '1946'
-    n: A historian digs up the dirt that kills a judge. Includes an embedded Civil War diary.
   - id: w.warren-battle-for-the-presidency
-    c: Warren, *Battle for the Presidency*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
-  - id: w.warren-king-came-preaching
+    tags: [source:second-hand]
     author:
-      - Warren
+      - Sidney Warren
+    title: Battle for the Presidency
+    year: '1968'
+  - id: w.warren-king-came-preaching
+    tags: [source:second-hand]
+    author:
+      - Mervyn A. Warren
     title: King Came Preaching
     year: '2001'
-    tags: [source:second-hand, lacks:given-name]
   - id: w.washington
+    n: From Ehrlichman's novel. Jason Robards as the Nixon figure.
     title: 'Washington: Behind Closed Doors'
     paren: ABC 1977
     year: '1977'
-    n: From Ehrlichman's novel. Jason Robards as the Nixon figure.
   - id: w.washington-merry-go-round
     editor:
       - Peter Hannaford
@@ -475,9 +554,9 @@ cards:
     year: '2015'
     files_under: Drew Pearson
   - id: w.washington-post-national-weekly
-    kind: periodical
     c: '*Washington Post National Weekly Edition*'
     n: Cited by date and page.
+    kind: periodical
   - id: w.washington-report-to-the-congress
     author:
       - Export-Import Bank of Washington
@@ -489,22 +568,22 @@ cards:
     title: Report to the Congress for the Twelve Months Ending June 30, 1960
     year: '1960'
   - id: w.watergate
+    n: Documentary with tape reenactments. Four hours.
     kind: film
     director:
       - Charles Ferguson
     title: Watergate
     year: '2018'
-    n: Documentary with tape reenactments. Four hours.
   - id: w.watergate-special-prosecution-force
     title: 'Watergate Special Prosecution Force: Report'
     year: '1975'
   - id: w.watson-chief-of-staff
+    n: Also in the 1968 list.
     author:
       - W. Marvin Watson
       - Sherwin Markman
     title: 'Chief of Staff: Lyndon Johnson and His Presidency'
     year: '2004'
-    n: Also in the 1968 list.
   - id: w.watson-columbia-book-of-chinese
     author:
       - Burton Watson
@@ -527,22 +606,22 @@ cards:
     year: '1997'
     online: https://history.defense.gov/Portals/70/Documents/secretaryofdefense/OSDSeries_Vol4.pdf
   - id: w.watson-lion-in-the-lobby
+    tags: [source:second-hand]
     author:
       - Denton L. Watson
     title: Lion in the Lobby
     year: '1990'
-    tags: [source:second-hand]
   - id: w.watson-voices-from-the-rear
     author:
       - George Watson, Jr.
     title: 'Voices from the Rear: Vietnam 1969–1970'
     year: '2001'
   - id: w.watt-china-spy
+    tags: [source:second-hand]
     author:
       - George Watt
     title: China "Spy"
     year: '1972'
-    tags: [source:second-hand]
   - id: w.watt-survey-of-international-affairs
     author:
       - Donald C. Watt
@@ -565,11 +644,18 @@ cards:
     title: 'This U.S.A.: An Unexpected Family Portrait of 194,067,296 Americans Drawn from the Census'
     year: '1965'
   - id: w.watters-climbing-jacobs-ladder
-    c: Watters & Cleghorn, *Climbing Jacob's Ladder*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Pat Watters
+      - Reese Cleghorn
+    title: Climbing Jacob's Ladder
+    year: '1967'
   - id: w.watters-down-to-now
-    c: Watters, *Down to Now*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Pat Watters
+    title: Down to Now
+    year: '1971'
   - id: w.watts-rhodesias-unilateral-declaration-of
     author:
       - Carl Peter Watts
@@ -587,21 +673,24 @@ cards:
     title: 'The Vietnam War: A Military History'
     year: '2024'
   - id: w.we-were-soldiers
+    n: From Moore & Galloway (II.C.4).
     kind: film
     director:
       - Randall Wallace
     title: We Were Soldiers
     year: '2002'
-    n: From Moore & Galloway (II.C.4).
   - id: w.webb-fields-of-fire
+    n: A Marine platoon, An Hòa, 1969. Webb later Navy Secretary.
     author:
       - James Webb
     title: Fields of Fire
     year: '1978'
-    n: A Marine platoon, An Hòa, 1969. Webb later Navy Secretary.
   - id: w.webb-fight-against-fear
-    c: Webb, *Fight Against Fear*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Clive Webb
+    title: Fight Against Fear
+    year: '2001'
   - id: w.webb-joint-chiefs-of-staff
     author:
       - Willard J. Webb
@@ -618,8 +707,8 @@ cards:
   - id: w.webb-single-manager-for-air
     c: Willard J. Webb, *The Single Manager for Air in Vietnam*, Joint Forces Q., Winter 1993/94, at 88
   - id: w.wehr-sit-down-protests
-    kind: thesis
     c: 'Paul Ernest Wehr, The Sit-down Protests: A Study of a Passive Resistance Movement in North Carolina (1960) (M.A. thesis, University of North Carolina)'
+    kind: thesis
   - id: w.wehrle-good-bad-deal-john
     kind: article
     author:
@@ -636,13 +725,13 @@ cards:
     title: 'The Chinese Staff System: A Mechanism for Bureaucratic Control and Integration'
     year: '1994'
   - id: w.wei-dong
-    kind: periodical
     c: '*Wei Dong*'
     n: A Red Guard paper; cited by date and page.
+    kind: periodical
   - id: w.wei-mao-zhuxi-yulu-bianfa
-    kind: article
     c: Wei Meiya 韋梅雅, *"Mao zhuxi yulu" bianfa quancheng xingzong* 《毛主席語錄》編發全程行蹤 [Following the whole course of the compiling and issuing of Quotations from Chairman Mao], Yanhuang chunqiu 炎黃春秋, no. 8 (1993)
     tags: [source:second-hand]
+    kind: article
   - id: w.wei-nie-rongzhen-zhuan
     c: Wei et al., *Nie Rongzhen zhuan* [A biography of Nie Rongzhen]
     tags: [source:second-hand, lacks:given-name, lacks:year]
@@ -652,37 +741,37 @@ cards:
     title: The Security Service for Chinese Central Leaders
     year: n.d.
   - id: w.wei-wo-xin-tian-zonghui
-    kind: article
     c: 'Wei Xiaolan, *"Wo xin tian zonghui liang": Kang Sheng mishu tan "Sha Tao shijian"*, Bainianchao, no. 9, Sept. 2007'
     tags: [source:second-hand]
+    kind: article
   - id: w.weicker-maverick
     c: 'Lowell P. Weicker Jr. with Barry Sussman, *Maverick: A Life in Politics* (1995)'
     n: Also Cong.
   - id: w.weida-de-jiaodao-guanghui
+    n: 'Translation of the title: Great Teachings and Brilliant Truths: Chairman Mao Inspects the North, Central-South, and East China Regions.'
     title: 'Weida de jiaodao guanghui de zhenli: Mao zhuxi shicha Huabei, Zhongnan he Huadong diqu'
     paren: 'Nanchang: Jiangxi ribao she Jinggangshan hongqi huoju'
     year: '1967'
-    n: 'Translation of the title: Great Teachings and Brilliant Truths: Chairman Mao Inspects the North, Central-South, and East China Regions.'
   - id: w.weigley-philadelphia
     editor:
       - Russell F. Weigley
     title: 'Philadelphia: A 300-Year History'
     year: '1982'
   - id: w.weihan-huiyi-yu-yanjiu-vol
+    n: 'Characters: CiNii Books NCID BA49821118.'
     author:
       - Li Weihan 李维汉
     title: Huiyi yu Yanjiu, vol. 2
     script: 回忆与研究
     trans: Memories and researches
     year: '1986'
-    n: 'Characters: CiNii Books NCID BA49821118.'
   - id: w.weihua-beijing-hongweibing-yundong-dashiji
+    n: 'Translation of the title: Record of Important Events in the Beijing Red Guard Movement.'
     author:
       - Bu Weihua
     title: '"Beijing hongweibing yundong dashiji"'
     paren: Beijing dangshi yanjiu, no. 1 (1994)
     year: '1994'
-    n: 'Translation of the title: Record of Important Events in the Beijing Red Guard Movement.'
   - id: w.weikel-decade-of-medicaid
     kind: article
     author:
@@ -714,34 +803,34 @@ cards:
     page: '2403'
     year: '1991'
   - id: w.weimin-nei-menggu-zizhiqu-shi
+    n: 'Characters: CiNii Books NCID BN11727403.'
     author:
       - Hao Weimin
     title: Nei Menggu Zizhiqu Shi (A history of the Inner Mongolian Autonomous Region)
     script: 内蒙古自治区史
     year: '1991'
-    n: 'Characters: CiNii Books NCID BN11727403.'
   - id: w.weinberg-black-victory
     author:
       - Kenneth G. Weinberg
     title: 'Black Victory: Carl Stokes and the Winning of Cleveland'
     year: '1968'
   - id: w.weinberger-in-the-arena
+    n: OMB and HEW.
     author:
       - Caspar W. Weinberger
     title: 'In the Arena: A Memoir of the 20th Century'
     year: '2001'
-    n: OMB and HEW.
   - id: w.weiner-enemies
     author:
       - Tim Weiner
     title: 'Enemies: A History of the FBI'
     year: '2012'
   - id: w.weiner-one-man-against-the
+    n: War and secrecy. Much of it Watergate.
     author:
       - Tim Weiner
     title: 'One Man Against the World: The Tragedy of Richard Nixon'
     year: '2015'
-    n: War and secrecy. Much of it Watergate.
   - id: w.weiren-jia-tuofu-zhuan-a
     author:
       - Zhou Weiren
@@ -763,12 +852,12 @@ cards:
     title: American Foreign Policy in the Congo, 1960–1964
     year: '1974'
   - id: w.weixun-wo-suo-zhidaode-ye
+    n: 'Translation of the title: The Ye Qun I Knew. Characters: National Library of China catalogue (中国文学出版社, 1993).'
     author:
       - Guan Weixun 官伟勋
     title: Wo suo zhidaode Ye Qun
     script: 我所知道的叶群
     year: '1993'
-    n: 'Translation of the title: The Ye Qun I Knew. Characters: National Library of China catalogue (中国文学出版社, 1993).'
   - id: w.weiyuanhui-deng-xiaoping-da-cidian
     author:
       - '''Deng Xiaoping Da Cidian'' Bianji Weiyuanhui'
@@ -776,20 +865,20 @@ cards:
     trans: A compendium on Deng Xiaoping
     year: '1994'
   - id: w.weiyuanhui-deng-zihui-wenji-collected
+    n: 'Characters: CiNii Books NCID BA33339949.'
     author:
       - '''Deng Zihui Wenji'' Bianji Weiyuanhui'
     title: Deng Zihui Wenji (Collected works of Deng Zihui)
     script: 邓子恢文集
     year: '1996'
-    n: 'Characters: CiNii Books NCID BA33339949.'
   - id: w.weiyuanhui-deng-zihui-zhuan
+    n: 'Characters: CiNii Books NCID BA70461759.'
     author:
       - '''Deng Zihui Zhuan'' Bianji Weiyuanhui'
     title: Deng Zihui Zhuan
     script: 邓子恢传
     trans: A life of Deng Zihui
     year: '1996'
-    n: 'Characters: CiNii Books NCID BA70461759.'
   - id: w.weiyuanhui-guizhou-sheng-zhi
     author:
       - Guizhou Difang Zhi Bianzuan Weiyuanhui
@@ -801,22 +890,22 @@ cards:
     title: 'Hubei Sheng Zhi: Dashiji (Hubei provincial gazetteer: chronology)'
     year: '1990'
   - id: w.weiyuanhui-jiangsu-sheng-dashiji-1949
+    n: 'Characters: National Library of China catalogue (江苏人民出版社, 1988).'
+    aliases: [w.jiangsu-sheng-dashiji-1949]
     author:
       - '''Dangdai Zhongguode Jiangsu'' Weiyuanhui'
       - Jiangsu Sheng Dang'anju
     title: Jiangsu Sheng Dashiji, 1949–1985 (A chronology of Jiangsu province, 1949–1985)
     script: 江苏省大事记：1949-1985
     year: '1988'
-    n: 'Characters: National Library of China catalogue (江苏人民出版社, 1988).'
-    aliases: [w.jiangsu-sheng-dashiji-1949]
   - id: w.weiyuanhui-mao-zedong-zai-jiangsu
+    n: 'Characters: CiNii Books NCID BA33385899.'
     author:
       - Zhonggong Jiangsu Shengwei Dangshi Gongzuo Weiyuanhui 中共江苏省委党史工作委员会
     title: Mao Zedong zai Jiangsu
     script: 毛泽东在江苏
     trans: Mao Zedong in Jiangsu
     year: '1993'
-    n: 'Characters: CiNii Books NCID BA33385899.'
   - id: w.weiyuanhui-zhonggong-renming-lu
     author:
       - '''Zhonggong Renming Lu'' Bianxiu Weiyuanhui'
@@ -844,11 +933,11 @@ cards:
     title: 'Bundeskanzler Ludwig Erhard: Außenpolitiker im Schatten Adenauers?'
     year: '2018'
   - id: w.wells-war-within
+    n: The antiwar movement and the government's response, month by month.
     author:
       - Tom Wells
     title: 'The War Within: America''s Battle over Vietnam'
     year: '1994'
-    n: The antiwar movement and the government's response, month by month.
   - id: w.welsh-view-from-the-state
     author:
       - Matthew E. Welsh
@@ -860,34 +949,45 @@ cards:
     title: 'A Social History of Maoist China: Conflict and Change, 1949–1976'
     year: '2019'
   - id: w.wen-cangmang-dadi-shei
+    tags: [source:second-hand]
     editor:
       - Tsinghua fuzhong hongweibing 清華附中紅衛兵
     title: Wen cangmang dadi, shei zhu chenfu?
     script: 問蒼茫大地、誰主沉浮?
     trans: I ask the boundless earth, who rules over man's destiny?
     year: '1966'
-    tags: [source:second-hand]
   - id: w.wen-feng-shentanxia-de-lin-biao
     author:
       - Wen Feng
     title: Shentanxia de Lin Biao
     trans: Lin Biao Down to Earth
     year: '1993'
+  - id: w.wenge-da-tusha
+    editor:
+      - Song Yongyi 宋永毅
+    title: Wenge da tusha
+    script: 文革大屠殺
+    trans: The massacres of the Cultural Revolution
+    year: '2002'
+    place: Hong Kong
+    publisher: Kaifang zazhishe 開放雜誌社
   - id: w.wenge-fengyun
-    kind: periodical
     c: '*Wenge Fengyun*'
     n: Cited by number, date and page.
+    kind: periodical
   - id: w.wenge-jimi-dangan
-    publisher: Mingjing chubanshe 明鏡出版社
     c: '*Wenge jimi dang''an: Guangxi baogao* 文革機密檔案——廣西報告 [Secret files of the Cultural Revolution: the Guangxi report]'
     tags: [source:second-hand, lacks:year]
+    publisher: Mingjing chubanshe 明鏡出版社
   - id: w.wenge-qian-de-deng
+    place: Hong Kong
     author:
       - Zhong Yanlin 鍾延麟
     title: 'Wenge qian de Deng Xiaoping: Mao Zedong de "fushuai", 1956–1966'
     script: 文革前的鄧小平：毛澤東的「副帥」，1956-1966
     trans: 'Deng Xiaoping before the Cultural Revolution: Mao Zedong''s "deputy commander"'
     year: '2013'
+    publisher: 香港中文大學出版社
   - id: w.wenge-qianye-de-zhongguo
     author:
       - Luo Pinghan 罗平汉
@@ -895,14 +995,46 @@ cards:
     script: “文革”前夜的中国
     trans: China on the eve of the "Cultural Revolution"
     year: '2007'
+  - id: w.wenge-qunzhong-yundong-de
+    author:
+      - Qiao Xihua 乔晞华
+    title: 'Wenge qunzhong yundong de dongyuan, fenlie he miewang: yi shehui yundongxue shijiao'
+    script: 文革群众运动的动员、分裂和灭亡：以社会运动学视角
+    trans: The mobilization, split and end of the mass movement of the Cultural Revolution, seen through social-movement studies
+    year: '2020'
+    place: Austin, Tex.
+    publisher: Meiguo Huayi chubanshe 美国华忆出版社
+  - id: w.wenge-shihua
+    author:
+      - Liu Chaoju 刘朝驹
+    title: Wenge shihua
+    script: 文革史话
+    trans: Tales from the history of the Cultural Revolution
+    paren: 11 vols.
+    year: 2015–18
+    place: Hong Kong
+    publisher: Zhongguo wenhua chubanshe 中国文化出版社
   - id: w.wenge-shinian-ziliao-xuanbian
+    n: 'Translation of the title: Selected Materials on the Ten-Year "Cultural Revolution".'
     editor:
       - Zhonggong zhongyang wenxian yanjiushi
     title: '"Wenge" shinian ziliao xuanbian'
     paren: 3 vols., Beijing
     year: '1981'
-    n: 'Translation of the title: Selected Materials on the Ten-Year "Cultural Revolution".'
+  - id: w.wenge-shiqi-zhongguo-nongcun
+    author:
+      - Su Yang 蘇陽
+    translator:
+      - Song Xi 宋熙
+    title: Wenge shiqi Zhongguo nongcun de jiti shalu
+    script: 文革時期中國農村的集體殺戮
+    trans: Collective killings in rural China in the Cultural Revolution
+    year: '2017'
+    place: Hong Kong
+    publisher: Zhongwen daxue chubanshe 中文大學出版社
+    translates: w.su-collective-killings-in-rural
   - id: w.wenge-xiyuan-lu
+    tags: [source:second-hand]
     editor:
       - Han Shangyu 韓尚於
     title: Wenge xiyuan lu
@@ -910,17 +1042,34 @@ cards:
     trans: Records of wrongs redressed from the Cultural Revolution
     year: '1993'
     publisher: Tuanjie chubanshe 團結出版社
-    tags: [source:second-hand]
+  - id: w.wenge-yubi-chenfu-lu
+    author:
+      - Fan Daren 范達人
+    title: '"Wenge" yubi chenfu lu: "Liang Xiao" wangshi'
+    script: 「文革」御筆沉浮錄：「梁效」往事
+    trans: 'The rise and fall of the imperial brush in the "Cultural Revolution": the story of "Liang Xiao"'
+    year: '1999'
+    place: Hong Kong
+    publisher: Mingbao chubanshe 明報出版社
+  - id: w.wenge-zaofanpai-zhenxiang
+    author:
+      - Zhou Lunzuo 周倫佐
+    title: '"Wenge" zaofanpai zhenxiang'
+    script: 「文革」造反派真相
+    trans: The truth about the "Cultural Revolution" rebels
+    year: '2006'
+    place: Hong Kong
+    publisher: Tianyuan shuwu 田園書屋
   - id: w.wenge-zhong-de-jiantaoshu
+    place: Taipei
+    tags: [source:second-hand]
     editor:
       - Shi Shi 史實
     title: Wenge zhong de jiantaoshu
     script: 文革中的檢討書
     trans: Self-criticisms in the Cultural Revolution
     year: '2011'
-    place: Taipei
     publisher: Shiying chubanshe 時英出版社
-    tags: [source:second-hand]
   - id: w.wenge-zhong-gongmin-yiyi
     editor:
       - Song Yongyi 宋永毅
@@ -930,9 +1079,9 @@ cards:
     paren: 2 vols., Song Yongyi 宋永毅 ed., 2018
     year: '2018'
   - id: w.wenge-zhong-jundui-xiang
-    kind: article
     c: '*"Wenge" zhong jundui xiang xuesheng kai de diyiqiang* 「文革」中軍隊向學生開的第一槍 [The first shot fired by the army at students during the "Cultural Revolution"], Dangdai Zhongguo yanjiu 當代中國研究, no. 3 (2002)'
     tags: [source:second-hand]
+    kind: article
   - id: w.wenger-crisis-and-opportunity
     kind: article
     author:
@@ -943,6 +1092,7 @@ cards:
     page: '22'
     year: '2004'
   - id: w.wenhua-dageming
+    tags: [source:second-hand]
     editor:
       - Song Yongyi 宋永毅
     title: 'Wenhua dageming: lishi zhenxiang he jiti jiyi'
@@ -950,21 +1100,29 @@ cards:
     trans: 'The Great Cultural Revolution: historical truth and collective memory'
     year: '2010'
     publisher: Tianyuan shuwu 田園書屋
-    tags: [source:second-hand]
+  - id: w.wenhua-dageming-1996
+    editor:
+      - Liu Qingfeng 劉青峰
+    title: 'Wenhua dageming: shishi yu yanjiu'
+    script: 文化大革命：史實與研究
+    trans: 'The Great Cultural Revolution: facts and studies'
+    year: '1996'
+    place: Hong Kong
+    publisher: Zhongwen daxue chubanshe 中文大學出版社
   - id: w.wenhua-dageming-bowuguan-2
+    n: 'Translation of the title: Museum of the Great Cultural Revolution. Characters: CiNii Books NCID BN14118376.'
     editor:
       - Yang Kelin 楊克林
     title: Wenhua dageming bowuguan, 2 vols.
     script: 文化大革命博物館
     year: '1995'
-    n: 'Translation of the title: Museum of the Great Cultural Revolution. Characters: CiNii Books NCID BN14118376.'
   - id: w.wenhua-dageming-dashiji-1965
+    n: 'Translation of the title: A Chronology of the "Great Cultural Revolution" in Beijing, 1965–1967.'
     editor:
       - Zhonggong Beijing shiwei dangshi ziliao zhengji weiyuanhui
     title: Beijing shi "Wenhua dageming" dashiji, 1965–1967
     paren: Beijing dangshi ziliao tongxun, extra issue, no. 17 (May 1987)
     year: '1987'
-    n: 'Translation of the title: A Chronology of the "Great Cultural Revolution" in Beijing, 1965–1967.'
   - id: w.wenhua-dageming-he-tade
     author:
       - Song Yongyi 宋永毅
@@ -973,67 +1131,76 @@ cards:
     script: 文化大革命和它的異端思潮
     trans: The Cultural Revolution and its heterodox currents
     year: '1997'
+  - id: w.wenhua-dageming-shiqi-shige
+    author:
+      - Wang Jiaping 王家平
+    title: Wenhua dageming shiqi shige yanjiu
+    script: 文化大革命时期诗歌研究
+    trans: A study of the poetry of the Great Cultural Revolution
+    year: '2004'
+    place: Kaifeng
+    publisher: Henan daxue chubanshe 河南大学出版社
   - id: w.wenhua-dageming-shiqi-ziliao
+    n: 'Translation of the title: Selected Materials concerning the "Great Cultural Revolution" Era. Characters: CiNii Books NCID BD01152531.'
     editor:
       - Zhonggong Zhejiang shengwei dangxiao dangshi jiaoyanshi 中共浙江省委党校党史教研室
     title: '"Wenhua dageming" shiqi ziliao xuanji'
     script: “文化大革命”时期资料选辑
     paren: Hangzhou
     year: '1984'
-    n: 'Translation of the title: Selected Materials concerning the "Great Cultural Revolution" Era. Characters: CiNii Books NCID BD01152531.'
   - id: w.wenhua-dageming-yanjiu-ziliao
+    n: 'Translation of the title: Research Materials on the "Great Cultural Revolution". Beijing: Guofang daxue (the card joined to this one, w.wenhua-da-geming-yanjiu, gave "vols. 25–27"; the compilers there in full, Zhongguo Renmin Jiefang Jun Guofang Daxue Dangshi Dangjian Zhenggong Jiaoyanshi 中国人民解放军国防大学党史党建政工教研室). Characters: CiNii Books NCID BB23948970. Chen Jian, *Zhou Enlai: A Life* (2024), cites it as WGYJZL, by volume and page.'
+    aliases: [w.wenhua-da-geming-yanjiu]
     editor:
       - Guofang daxue dangshi dangjian zhenggong jiaoyanshi
     title: '"Wenhua dageming" yanjiu ziliao, 3 vols.'
     script: “文化大革命”研究资料
     year: '1988'
-    n: 'Translation of the title: Research Materials on the "Great Cultural Revolution". Beijing: Guofang daxue (the card joined to this one, w.wenhua-da-geming-yanjiu, gave "vols. 25–27"; the compilers there in full, Zhongguo Renmin Jiefang Jun Guofang Daxue Dangshi Dangjian Zhenggong Jiaoyanshi 中国人民解放军国防大学党史党建政工教研室). Characters: CiNii Books NCID BB23948970. Chen Jian, *Zhou Enlai: A Life* (2024), cites it as WGYJZL, by volume and page.'
-    aliases: [w.wenhua-da-geming-yanjiu]
   - id: w.wenhua-geming-de-weida
+    n: A Red Guard pamphlet of the Cultural Revolution.
     title: Wenhua geming de weida qishou
     script: 文化革命的偉大旗手
     year: n.d.
-    n: A Red Guard pamphlet of the Cultural Revolution.
   - id: w.wenhui-bao
-    kind: periodical
-    script: 文汇报
     c: '*Wenhui Bao* 文汇报'
     n: 'Shanghai daily. Cited by date and page. Characters: CiNii Books NCID AA1288427X.'
+    kind: periodical
+    script: 文汇报
   - id: w.wenping-zhenli-yu-mingyun-truth
     author:
       - Jia Wenping
     title: Zhenli yu Mingyun (Truth and destiny)
     year: n.d.
   - id: w.wenqian-wannian-zhou-enlai
+    n: 'Translation of the title: Zhou Enlai''s Later Years. Characters: CiNii Books NCID BA63016188.'
     author:
       - Gao Wenqian 高文謙
     title: Wannian Zhou Enlai
     script: 晚年周恩來
     paren: 'New York: Mingjing chubanshe'
     year: '2003'
-    n: 'Translation of the title: Zhou Enlai''s Later Years. Characters: CiNii Books NCID BA63016188.'
   - id: w.wentian-zhang-wentian-wenji-vol
     author:
       - Zhang Wentian
     title: Zhang Wentian wenji, vol. 4
     year: '1995'
   - id: w.wenxian-he-yanjiu
-    kind: periodical
-    script: 文献和研究
     c: '*Wenxian he Yanjiu* 文献和研究'
     n: 'Cited by number, date and page. Characters: CiNii Books NCID BB15052687.'
+    kind: periodical
+    script: 文献和研究
   - id: w.wenyao-guanyu-chen-boda-qicao
+    n: 'Translation of the title: The Ins and Outs of Chen Boda''s Drafting of the Report of the Ninth Party Congress.'
     author:
       - Wang Wenyao
       - Wang Baochun
     title: '"Guanyu Chen Boda qicao jiuda baogao de qianqian houhou"'
     paren: Zhonggong dangshi yanjiu, no. 2 (2003), 88–91
     year: '2003'
-    n: 'Translation of the title: The Ins and Outs of Chen Boda''s Drafting of the Report of the Ninth Party Congress.'
   - id: w.wenyi-zhan-bao
-    kind: periodical
     c: '*Wenyi Zhan Bao*'
     n: Cited by date and page.
+    kind: periodical
   - id: w.wenzao-guanyu-qiqian-ren-dahuide
     author:
       - Teng Wenzao
@@ -1066,14 +1233,17 @@ cards:
     page: '107'
     in: w.turley-vietnamese-communism-in-comparative
   - id: w.werrell-evolution-of-the-cruise
-    c: Werrell, *The Evolution of the Cruise Missile*
-    tags: [source:second-hand, lacks:given-name, lacks:year]
+    tags: [source:second-hand]
+    author:
+      - Kenneth P. Werrell
+    title: The Evolution of the Cruise Missile
+    year: '1985'
   - id: w.west-ambassador
+    n: Lodge and Diệm, renamed.
     author:
       - Morris L. West
     title: The Ambassador
     year: '1965'
-    n: Lodge and Diệm, renamed.
   - id: w.west-upstairs-at-the-white
     author:
       - J. B. West
@@ -1126,29 +1296,33 @@ cards:
     title: A Soldier Reports
     year: '1976'
   - id: w.whalen-catch-the-falling-flag
+    n: A Nixon speechwriter who quit.
     author:
       - Richard J. Whalen
     title: 'Catch the Falling Flag: A Republican''s Challenge to His Party'
     year: '1972'
-    n: A Nixon speechwriter who quit.
   - id: w.whalen-longest-debate
+    n: By a Republican congressman from Ohio and his wife. McCulloch's role in full.
     author:
       - Charles Whalen
       - Barbara Whalen
     title: 'The Longest Debate: A Legislative History of the 1964 Civil Rights Act'
     year: '1985'
-    n: By a Republican congressman from Ohio and his wife. McCulloch's role in full.
   - id: w.wheeler-big-red-one
     author:
       - James Scott Wheeler
     title: 'The Big Red One: America''s Legendary 1st Infantry Division from World War I to Desert Storm'
     year: '2007'
+  - id: w.where-martin-luther-king
+    c: 'David J. Garrow, *Where Martin Luther King, Jr., Was Going: Where Do We Go from Here and the Traumas of the Post-Selma Movement*, 75 Ga. Hist. Q., no. 4 (Winter 1991)'
+    tags: [source:second-hand]
+    kind: article
   - id: w.whitaker-striking-a-balance
+    n: By the White House staffer who ran it.
     author:
       - John C. Whitaker
     title: 'Striking a Balance: Environment and Natural Resources Policy in the Nixon-Ford Years'
     year: '1976'
-    n: By the White House staffer who ran it.
   - id: w.white-book-on-the
     title: The White Book on the Vietnamese-Chinese Relations
     paren: Socialist Republic of Vietnam Ministry of Foreign Affairs ed., Hanoi, 1982
@@ -1159,20 +1333,20 @@ cards:
     title: 'Breach of Faith: The Fall of Richard Nixon'
     year: '1975'
   - id: w.white-citadel
+    n: The "inner club."
     author:
       - William S. White
     title: 'Citadel: The Story of the U.S. Senate'
     year: '1957'
-    n: The "inner club."
   - id: w.white-for-president-kennedy
     c: 'Theodore H. White, *For President Kennedy: An Epilogue*, [Life](https://www.life.com), Dec. 6, 1963'
     n: Camelot, from his interview with Jacqueline Kennedy at Hyannis Port.
     aliases: [w.white-for-president-kennedy-1963]
   - id: w.white-house-plumbers
+    n: Hunt and Liddy as farce.
     title: White House Plumbers
     paren: HBO 2023
     year: '2023'
-    n: Hunt and Liddy as farce.
   - id: w.white-kennedy
     kind: volume
     editor:
@@ -1185,17 +1359,17 @@ cards:
     title: The Making of the President 1960
     year: '1961'
   - id: w.white-making-of-the-president-1965
+    n: The Cow Palace chapters.
     author:
       - Theodore H. White
     title: The Making of the President 1964
     year: '1965'
-    n: The Cow Palace chapters.
   - id: w.white-making-of-the-president-1969
+    n: White on the campaign itself.
     author:
       - Theodore H. White
     title: The Making of the President 1968
     year: '1969'
-    n: White on the campaign itself.
   - id: w.white-making-of-the-president-1973
     author:
       - Theodore H. White
@@ -1207,42 +1381,42 @@ cards:
     title: 'Policies of Chaos: The Organizational Causes of Violence in China''s Cultural Revolution'
     year: '1989'
   - id: w.white-politics-as-a-noble
+    n: 'Ottawa, Ill.: Jameson Books, 1994.'
     author:
       - F. Clifton White
       - Jerome Tuccille
     title: Politics as a Noble Calling
     year: '1994'
-    n: 'Ottawa, Ill.: Jameson Books, 1994.'
   - id: w.white-professional
+    n: A friend's portrait, the election year.
     author:
       - William S. White
     title: 'The Professional: Lyndon B. Johnson'
     year: '1964'
-    n: A friend's portrait, the election year.
   - id: w.white-suite-3505
     c: 'F. Clifton White with William J. Gill, *Suite 3505: The Story of the Draft Goldwater Movement* (1967)'
     n: The delegate hunt, 1961–64, told by its organizer. Read for method.
   - id: w.whitehead-attack-on-terror
+    tags: [source:second-hand]
     author:
-      - Whitehead
+      - Don Whitehead
     title: Attack on Terror
     year: '1970'
-    tags: [source:second-hand, lacks:given-name]
   - id: w.whitelaw-whitelaw-memoirs
     author:
       - William Whitelaw
     title: The Whitelaw Memoirs
     year: n.d.
   - id: w.whiteside-corridor-of-mirrors
-    kind: article
     c: 'Thomas Whiteside, *Corridor of Mirrors: The Television Editorial Process, Chicago*, Colum. Journalism Rev., Winter 1969'
     tags: [source:second-hand]
+    kind: article
   - id: w.whiting-chinas-role-in-the
+    n: In Jayne S. Werner and David Hunt, eds., *The American War in Vietnam* (1993), 71–76.
     author:
       - Allen S. Whiting
     title: China's Role in the Vietnam War
     year: '1993'
-    n: In Jayne S. Werner and David Hunt, eds., *The American War in Vietnam* (1993), 71–76.
   - id: w.whiting-chinese-calculus-of-deterrence
     author:
       - Allen S. Whiting
@@ -1260,8 +1434,8 @@ cards:
     year: '1977'
     online: https://www.usmcu.edu/Portals/218/U_S_%20Marines%20in%20Vietnam_The%20Advisory%20and%20Combat%20Assistance%20Era%201954-1964%20%20PCN%2019000306400.pdf
   - id: w.whitlow-united-states-military-in
-    kind: thesis
     c: Robert H. Whitlow, The United States Military in South Vietnam, 1954–1960 (1972) (M.A. thesis, University of Kentucky)
+    kind: thesis
   - id: w.whitson-chinese-high-command
     author:
       - William W. Whitson
@@ -1274,10 +1448,14 @@ cards:
     title: '"The Field Army in Chinese Communist Military Politics"'
     paren: China Quarterly, no. 37 (1969)
     year: '1969'
-  - id: w.whos-playing-politics-on
+  - id: w.who-ousted-nikita-sergeyevich
+    c: Werner Hahn, *Who Ousted Nikita Sergeyevich*, Problems of Communism, May–June 1991
+    tags: [source:second-hand]
     kind: article
+  - id: w.whos-playing-politics-on
     c: '*Who''s Playing Politics on Civil Rights?*, Advance Notice, no. 7, July 25, 1963'
     tags: [source:second-hand]
+    kind: article
   - id: w.why-the-north-won
     editor:
       - Marc Jason Gilbert
@@ -1290,44 +1468,44 @@ cards:
     paren: 'Cambridge, Mass.: Council on East Asian Studies, Harvard University'
     year: '1980'
   - id: w.wicker-jfk-and-lbj
+    n: Why Kennedy's program stalled and Johnson's passed, by the *Times* White House correspondent.
     author:
       - Tom Wicker
     title: 'JFK and LBJ: The Influence of Personality upon Politics'
     year: '1968'
-    n: Why Kennedy's program stalled and Johnson's passed, by the *Times* White House correspondent.
   - id: w.wicker-one-of-us
+    n: A liberal's appreciation of the domestic record.
     author:
       - Tom Wicker
     title: 'One of Us: Richard Nixon and the American Dream'
     year: '1991'
-    n: A liberal's appreciation of the domestic record.
   - id: w.wicker-time-to-die
+    n: Attica, by an observer-negotiator.
     author:
       - Tom Wicker
     title: A Time to Die
     year: '1975'
-    n: Attica, by an observer-negotiator.
   - id: w.wiest-vietnam-war-1956-1975
     author:
       - Andrew Wiest
     title: The Vietnam War, 1956–1975
     year: '2003'
   - id: w.wiest-vietnams-forgotten-army
+    n: Two classmates; one went over.
     author:
       - Andrew Wiest
     title: 'Vietnam''s Forgotten Army: Heroism and Betrayal in the ARVN'
     year: '2008'
-    n: Two classmates; one went over.
   - id: w.wilbur-mills-talks-on
-    kind: article
     c: '*Wilbur Mills Talks on Taxes*, Nation''s Bus., Aug. 1964'
     tags: [source:second-hand]
+    kind: article
   - id: w.wild-cards-vi
+    n: Shared-world novel. As I recall, set at the 1988 Democratic convention, with a candidate hiding a monstrous secret.
     editor:
       - George R.R. Martin
     title: 'Wild Cards VI: Ace in the Hole'
     year: '1990'
-    n: Shared-world novel. As I recall, set at the 1988 Democratic convention, with a candidate hiding a monstrous secret.
   - id: w.wildavsky-politics-of-the-budgetary
     author:
       - Aaron Wildavsky
@@ -1339,11 +1517,11 @@ cards:
     title: 'The Mighty Wurlitzer: How the CIA Played America'
     year: '2008'
   - id: w.wilke-der-weg-zur-mauer
+    n: The decision of August 1961 from the SED and Soviet files. Translated as *The Path to the Berlin Wall* (2014).
     author:
       - Manfred Wilke
     title: 'Der Weg zur Mauer: Stationen der Teilungsgeschichte'
     year: '2011'
-    n: The decision of August 1961 from the SED and Soviet files. Translated as *The Path to the Berlin Wall* (2014).
   - id: w.wilkins-grab-their-belts-to
     author:
       - Warren K. Wilkins
@@ -1362,12 +1540,12 @@ cards:
   - id: w.wilkins-standing-fast
     c: Roy Wilkins with Tom Mathews, *Standing Fast* (1982)
   - id: w.wilkinson-chinese-history-new-manual
+    n: The Pleco ebook of the seventh edition. Chapter 39, section 39.2, Table 43, gives the 24 solar terms and the day each opens in the Western calendar (lichun, Feb. 4; lixia, May 6; liqiu, Aug. 7; lidong, Nov. 7; the date "could vary one day either way").
     author:
       - Endymion Wilkinson
     title: 'Chinese History: A New Manual'
     paren: 7th ed. 2025
     year: '2025'
-    n: The Pleco ebook of the seventh edition. Chapter 39, section 39.2, Table 43, gives the 24 solar terms and the day each opens in the Western calendar (lichun, Feb. 4; lixia, May 6; liqiu, Aug. 7; lidong, Nov. 7; the date "could vary one day either way").
   - id: w.wilkinson-harry-byrd-and-the
     author:
       - J. Harvie Wilkinson III
@@ -1395,11 +1573,11 @@ cards:
     year: '1993'
     online: https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/thiet-giap-the-battle-of-an-loc-april-1972.pdf
   - id: w.willens-history-will-prove-us
+    n: By a member of the commission's staff. Holds by the findings.
     author:
       - Howard P. Willens
     title: 'History Will Prove Us Right: Inside the Warren Commission Report on the Assassination of John F. Kennedy'
     year: '2013'
-    n: By a member of the commission's staff. Holds by the findings.
   - id: w.williams-adenauer
     author:
       - Charles Williams
@@ -1411,11 +1589,11 @@ cards:
     title: 'Hugh Gaitskell: A Political Biography'
     year: '1979'
   - id: w.williams-king-god-didnt-save
+    tags: [source:second-hand]
     author:
-      - Williams
+      - John A. Williams
     title: The King God Didn't Save
     year: '1970'
-    tags: [source:second-hand, lacks:given-name]
   - id: w.williams-medgar-evers
     author:
       - Michael Vinson Williams
@@ -1453,23 +1631,29 @@ cards:
     title: 'The Kennedy Imprisonment: A Meditation on Power'
     year: '1982'
   - id: w.wills-nixon-agonistes
+    n: The 1968 campaign and the first year. Also in the 1968 list.
     author:
       - Garry Wills
     title: 'Nixon Agonistes: The Crisis of the Self-Made Man'
     year: '1970'
-    n: The 1968 campaign and the first year. Also in the 1968 list.
   - id: w.wills-second-civil-war
+    n: Police and riot control after Detroit.
     author:
       - Garry Wills
     title: 'The Second Civil War: Arming for Armageddon'
     year: '1968'
-    n: Police and riot control after Detroit.
+  - id: w.wilmore-black-religion-and-black
+    tags: [source:second-hand]
+    author:
+      - Gayraud S. Wilmore
+    title: Black Religion and Black Radicalism
+    year: '1972'
   - id: w.wilson-amateur-democrat
+    n: New York, Chicago, Los Angeles reformers. Cal.
     author:
       - James Q. Wilson
     title: 'The Amateur Democrat: Club Politics in Three Cities'
     year: '1962'
-    n: New York, Chicago, Los Angeles reformers. Cal.
   - id: w.wilson-grain-marketing-in-canada
     author:
       - Wilson
@@ -1477,11 +1661,11 @@ cards:
     trans: Canadian International Grains Institute
     year: '1979'
   - id: w.wilson-labour-government-1964-1970
+    n: Vietnam, and the sterling devaluation of 1967.
     author:
       - Harold Wilson
     title: 'The Labour Government, 1964–1970: A Personal Record'
     year: '1971'
-    n: Vietnam, and the sterling devaluation of 1967.
   - id: w.winand-eisenhower-kennedy-and-the
     author:
       - Pascaline Winand
@@ -1498,16 +1682,16 @@ cards:
     title: 'The Last Valley: Dien Bien Phu and the French Defeat in Vietnam'
     year: '2004'
   - id: w.winds-of-war
+    n: Miniseries.
     title: The Winds of War
     paren: ABC 1983
     year: '1983'
-    n: Miniseries.
   - id: w.wine-banks-watergate-girl
+    n: The prosecutor who cross-examined Rose Mary Woods.
     author:
       - Jill Wine-Banks
     title: 'The Watergate Girl: My Fight for Truth and Justice Against a Criminal President'
     year: '2020'
-    n: The prosecutor who cross-examined Rose Mary Woods.
   - id: w.winkler-gunfight
     author:
       - Adam Winkler
@@ -1545,11 +1729,11 @@ cards:
     title: The Invisible Government
     year: '1964'
   - id: w.wise-politics-of-lying
+    tags: [source:second-hand]
     author:
       - David Wise
     title: The Politics of Lying
     year: '1973'
-    tags: [source:second-hand]
   - id: w.wise-u-2-affair
     author:
       - David Wise
@@ -1572,11 +1756,11 @@ cards:
     title: 'Marathon: The Pursuit of the Presidency, 1972–1976'
     year: '1977'
   - id: w.witcover-resurrection-of-richard-nixon
+    n: 1962 to 1968, by a reporter who followed it.
     author:
       - Jules Witcover
     title: The Resurrection of Richard Nixon
     year: '1970'
-    n: 1962 to 1968, by a reporter who followed it.
   - id: w.witcover-very-strange-bedfellows
     author:
       - Jules Witcover
@@ -1608,12 +1792,30 @@ cards:
     title: The Politics and Development of the Federal Income Tax
     year: '1985'
   - id: w.wo-de-rensheng
+    n: 'Beijing: Huayi chubanshe, 2000. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 244 n.89, citing it.'
     author:
       - Hao Ran 浩然
     title: Wo de rensheng
     script: 我的人生
     year: '2000'
-    n: 'Beijing: Huayi chubanshe, 2000. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 244 n.89, citing it.'
+  - id: w.wo-de-zaofan-shengya
+    author:
+      - Luo Chengsheng 羅成勝
+    title: 'Wo de zaofan shengya: Chongqing Fuling Zhongshibing zong fuzeren de huiyi'
+    script: 我的造反生涯：重慶涪陵忠實兵總負責人的回憶
+    trans: 'My life as a rebel: recollections of the head of the Loyal Soldiers of Fuling, Chongqing'
+    year: '2015'
+    place: Hong Kong
+    publisher: Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社
+  - id: w.wo-qinli-de-guofang
+    author:
+      - Yun Renxiang 惲仁祥
+    title: Wo qinli de Guofang Kewei wenge
+    script: 我親歷的國防科委文革
+    trans: The Cultural Revolution at the Defense Science Commission as I saw it
+    year: '2012'
+    place: Hong Kong
+    publisher: Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社
   - id: w.wo-yi-deng-xiaoping
     author:
       - Yu Guangyuan 于光远
@@ -1622,41 +1824,41 @@ cards:
     trans: My recollections of Deng Xiaoping
     year: '2018'
   - id: w.wo-yu-mao-zedong
+    n: 'Translation of the title: My Dealings with Mao Zedong. Characters: the notes of [[w.mao-zedong-zhuan]], VI, ch. 74 n.41; the note names no author or editor.'
     title: Wo yu Mao Zedong de jiaowang
     script: 我与毛泽东的交往
     trans: My Dealings with Mao Zedong
     year: '1993'
-    n: 'Translation of the title: My Dealings with Mao Zedong. Characters: the notes of [[w.mao-zedong-zhuan]], VI, ch. 74 n.41; the note names no author or editor.'
   - id: w.wo-zai-renmin-jundui
+    n: 'Beijing: Junshi kexue chubanshe, 1997. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 123 n.64, citing it.'
     author:
       - Liang Biye 梁必業
     title: Wo zai renmin jundui
     script: 我在人民軍隊
     trans: I in the people's army
     year: '1997'
-    n: 'Beijing: Junshi kexue chubanshe, 1997. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 123 n.64, citing it.'
   - id: w.wode-fuqin-luo-ruiqing
+    n: 'Hohhot: Neimenggu renmin chubanshe, 1999; with Tian Yanning 田雁宁.'
     author:
       - Luo Diandian 罗点点
     title: Wode fuqin Luo Ruiqing
     script: 我的父亲罗瑞卿
     trans: My father Luo Ruiqing
     year: '1999'
-    n: 'Hohhot: Neimenggu renmin chubanshe, 1999; with Tian Yanning 田雁宁.'
   - id: w.wode-heibai-rensheng
+    n: 'Beijing: Shenghuo shudian, 2014.'
     author:
       - Cong Weixi 从维熙
     title: Wode heibai rensheng
     script: 我的黑白人生
     trans: My black-and-white life
     year: '2014'
-    n: 'Beijing: Shenghuo shudian, 2014.'
   - id: w.wofford-of-kennedys-and-kings
+    n: Civil rights in the White House, 1961–62; then the Peace Corps.
     author:
       - Harris Wofford
     title: 'Of Kennedys and Kings: Making Sense of the Sixties'
     year: '1980'
-    n: Civil rights in the White House, 1961–62; then the Peace Corps.
   - id: w.woguo-jin-qishi-nian
     editor:
       - Wang Yanqian 王延謙
@@ -1673,52 +1875,52 @@ cards:
     title: 'William Warren Scranton: Pennsylvania Statesman'
     year: '1981'
   - id: w.wolfe-radical-chic-and-mau
+    n: The Bernstein party for the Panthers.
     author:
       - Tom Wolfe
     title: Radical Chic & Mau-Mauing the Flak Catchers
     year: '1970'
-    n: The Bernstein party for the Panthers.
   - id: w.wolfe-right-stuff
+    n: The Mercury astronauts, from Glenn to Cooper.
     author:
       - Tom Wolfe
     title: The Right Stuff
     year: '1979'
-    n: The Mercury astronauts, from Glenn to Cooper.
   - id: w.wolff-minutes-of-the-senate
+    c: '*Minutes of the Senate Republican Conference: Sixty-second Congress Through Eighty-eighth Congress, 1911–1964*, S. Doc. No. 105-19 (Wendy Wolff & Donald A. Ritchie eds., 1999)'
+    n: U.S. Senate Historical Office. The conference's minutes as kept, with attachments. Jan. 1960–May 1964 read (pp. 846–984).
     kind: report
     year: '1999'
-    c: '*Minutes of the Senate Republican Conference: Sixty-second Congress Through Eighty-eighth Congress, 1911–1964*, S. Doc. No. 105-19 (Wendy Wolff & Donald A. Ritchie eds., 1999)'
     short: '*Senate Republican Conf. Minutes*'
-    n: U.S. Senate Historical Office. The conference's minutes as kept, with attachments. Jan. 1960–May 1964 read (pp. 846–984).
   - id: w.wolfinger-politics-of-progress
     author:
       - Raymond E. Wolfinger
     title: The Politics of Progress
     year: '1974'
   - id: w.wolpert-nehru
+    n: 'New York: Oxford University Press, 1996.'
     author:
       - Stanley Wolpert
     title: 'Nehru: A Tryst with Destiny'
     year: '1996'
-    n: 'New York: Oxford University Press, 1996.'
   - id: w.women-american-women
     c: President's Commission on the Status of Women, *American Women* (1963)
   - id: w.women-dou-jingliguo-de
+    n: 'Beijing: Beijing shiyue wenyi chubanshe, 2001. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 81 n.6, citing it.'
     editor:
       - Ji Xianlin 季羨林
     title: Women dou jingliguo de rizi
     script: 我們都經歷過的日子
     trans: The days we all lived through
     year: '2001'
-    n: 'Beijing: Beijing shiyue wenyi chubanshe, 2001. Characters: Bu Weihua, *Zalan jiu shijie* (2008), 81 n.6, citing it.'
   - id: w.womende-zhou-zongli
+    n: 'Characters: CiNii Books NCID BN11049120.'
     editor:
       - '''Womende Zhou Zongli'' Bianjizu'
     title: Womende Zhou Zongli
     script: 我们的周总理
     trans: Our Premier Zhou
     year: '1990'
-    n: 'Characters: CiNii Books NCID BN11049120.'
   - id: w.wood-preserving-new-york
     author:
       - Anthony C. Wood
@@ -1745,29 +1947,29 @@ cards:
     title: 'LBJ: Architect of American Ambition'
     year: '2006'
   - id: w.woodward-brethren
+    n: The Court 1969–76, from clerks.
     author:
       - Bob Woodward
       - Scott Armstrong
     title: 'The Brethren: Inside the Supreme Court'
     year: '1979'
-    n: The Court 1969–76, from clerks.
   - id: w.woodward-final-days
+    n: The last fifteen months, from interviews. The Nixon family objected.
     author:
       - Bob Woodward
       - Carl Bernstein
     title: The Final Days
     year: '1976'
-    n: The last fifteen months, from interviews. The Nixon family objected.
   - id: w.woodward-last-of-the-presidents
+    n: The office outside the Oval Office. The taping system's revelation is in Wg.
     author:
       - Bob Woodward
     title: The Last of the President's Men
     year: '2015'
-    n: The office outside the Oval Office. The taping system's revelation is in Wg.
   - id: w.woodward-rural-campaigns
-    kind: article
     c: 'Dennis Woodward, *Rural Campaigns: Continuity and Change in the Chinese Countryside — The Early Post-Cultural Revolution Experience (1969–1972)*, Austl. J. Chinese Affs., no. 6, July 1981'
     tags: [source:second-hand]
+    kind: article
   - id: w.woodward-secret-man
     author:
       - Bob Woodward
@@ -1778,21 +1980,25 @@ cards:
       - W. Woody
     title: 'The Cultural Revolution in Inner Mongolia: Extracts from an Unpublished History'
     year: '1993'
+  - id: w.work-of-the-civil
+    c: John Doar, *The Work of the Civil Rights Division in Enforcing Voting Rights Under the Civil Rights Acts of 1957 and 1960*, Fla. St. U. L. Rev. (Fall 1997)
+    tags: [source:second-hand]
+    kind: article
   - id: w.world-scope-and-distribution-of
     c: Committee to Strengthen the Security of the Free World, *The Scope and Distribution of United States Military and Economic Assistance Programs* (1963)
     n: The Clay report, Mar. 20, 1963.
   - id: w.wouk-war-and-remembrance
+    n: Sequel to *The Winds of War*.
     author:
       - Herman Wouk
     title: War and Remembrance
     year: '1978'
-    n: Sequel to *The Winds of War*.
   - id: w.wouk-winds-of-war
+    n: A fictional naval family in rooms with Roosevelt, Churchill, and Hitler. A German general's memoir is interleaved.
     author:
       - Herman Wouk
     title: The Winds of War
     year: '1971'
-    n: A fictional naval family in rooms with Roosevelt, Churchill, and Hitler. A German general's memoir is interleaved.
   - id: w.wright-balance-of-power
     author:
       - Jim Wright
@@ -1820,6 +2026,7 @@ cards:
     title: 'Communication and Imperial Control in China: Evolution of the Palace Memorial System, 1693–1735'
     year: '1970'
   - id: w.wu-cong-xueshu-taolun-dao
+    tags: [source:second-hand]
     kind: chapter
     author:
       - Wu Lengxi 吳冷西
@@ -1827,197 +2034,197 @@ cards:
     script: 從學術討論到「文化大革命」
     trans: From academic discussion to the "Great Cultural Revolution"
     in: w.huishou-wenge-2-vols
-    tags: [source:second-hand]
   - id: w.wu-cultural-revolution-at-the
     author:
       - Yiching Wu
     title: 'The Cultural Revolution at the Margins: Chinese Socialism in Crisis'
     year: '2014'
   - id: w.wu-de-koushu
+    place: Beijing
+    tags: [source:second-hand]
+    aliases: [w.shinian-fengyu-jishi]
+    author:
+      - Wu De 吳德
     editor:
       - Zhu Yuanshi 朱元石
-    title: 'Wu De koushu: shinian fengyu jishi'
-    script: 吳德口述:十年風雨紀事
-    trans: 'Wu De''s oral account: a record of ten years of storms'
+    title: 'Wu De koushu: shinian fengyu jishi: wo zai Beijing gongzuo de yixie jingli'
+    script: 吳德口述：十年風雨紀事——我在北京工作的一些經歷
+    trans: 'Wu De''s oral account: a record of ten years of storms: some of my experiences of work in Peking'
     year: '2004'
     publisher: Dangdai Zhongguo chubanshe 當代中國出版社
-    tags: [source:second-hand]
   - id: w.wu-economic-development-and-the
     author:
       - Yuan-li Wu
     title: Economic Development and the Use of Energy Resources in Communist China
     year: '1963'
   - id: w.wu-faxian-huiyilu
-    title: Wu Faxian huiyilu
-    script: 吳法憲回憶錄
-    trans: Wu Faxian's memoirs
-    year: '2008'
     place: Hong Kong
-    publisher: Beixing chubanshe 北星出版社
+    n: 'Cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.65, in the printing of 2007; elsewhere in the calendar in the 3rd edition (Beixing, 2011), as text.'
     tags: [source:second-hand]
-  - id: w.wu-faxian-suiyue-jianan
+    aliases: [w.wu-faxian-suiyue-jianan]
     author:
       - Wu Faxian 吳法憲
     title: 'Suiyue jianan: Wu Faxian huiyilu'
+    script: 歲月艱難：吳法憲回憶錄
     trans: 'Difficult times: Wu Faxian''s memoirs'
-    year: '2007'
-    n: 'Hong Kong: Beixing, 2007. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.65. Cited elsewhere in the calendar in its 3rd edition (Beixing, 2011), as text. The author''s characters from the calendar''s citations of his work and acts (Yang Jisheng''s *Tiandi fanfu*).'
+    year: '2008'
+    publisher: Beixing chubanshe 北星出版社
   - id: w.wu-han-yu-hai
+    n: 'Translation of the title: The affair of Wu Han and ''Hai Rui dismissed from office''. Hong Kong: Ming Bao yuekan she.'
     editor:
       - Ding Wang
     title: Wu Han yu 'Hai Rui Ba Guan' Shijian
     year: '1969'
-    n: 'Translation of the title: The affair of Wu Han and ''Hai Rui dismissed from office''. Hong Kong: Ming Bao yuekan she.'
   - id: w.wu-he-tian-jiaying-gongshi
-    kind: article
     c: Wu Lengxi 吳冷西, *He Tian Jiaying gongshi de rizi* 和田家英共事的日子 [My days working with Tian Jiaying], Dangde wenxian 黨的文獻, no. 5 (1996)
     tags: [source:second-hand]
+    kind: article
   - id: w.wu-hui-wu-dizhou-xianggang-wencun
+    n: 'Hong Kong: Oxford University Press, 2022. Wu Dizhou''s work notes among them. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.52.'
     editor:
       - Wu Hui
     title: Wu Dizhou Xianggang wencun
     trans: Wu Dizhou's Hong Kong manuscripts
     year: '2022'
-    n: 'Hong Kong: Oxford University Press, 2022. Wu Dizhou''s work notes among them. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.52.'
   - id: w.wu-qingtong-zhou-enlai-zai-wenhua-dageming-zhong
+    n: 'Beijing: Zhonggong dangshi, 2013. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.26 (the subtitle printed "lian''ge fangeming jituan de touzheng").'
     author:
       - Wu Qingtong
     title: 'Zhou Enlai zai wenhua dageming zhong: huiyi Zhou zongli tong Lin Biao Jiang Qing liang ge fangeming jituan de douzheng'
     trans: 'Zhou Enlai in the Cultural Revolution: Recalling the premier''s struggles against Lin Biao and Jiang Qing antiparty cliques'
     year: '2013'
-    n: 'Beijing: Zhonggong dangshi, 2013. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 26 n.26 (the subtitle printed "lian''ge fangeming jituan de touzheng").'
   - id: w.wu-ruilin-shiliao
+    n: 'Self-published, n.p., n.d. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.49; cited by volume and page.'
     editor:
       - Geng Zhonglin
     title: Wu Ruilin shiliao
     trans: Historical material of Wu Ruilin
     year: n.d.
-    n: 'Self-published, n.p., n.d. As cited by Chen Jian, *Zhou Enlai: A Life* (2024), ch. 22 n.49; cited by volume and page.'
   - id: w.wu-sishisan-nian-wangzhong-youji
     c: Wu Yanjin 吳焱金, *Sishisan nian wangzhong youji* 四十三年望中猶記 [Forty-three years on, I still remember as I gaze]
     tags: [source:second-hand, lacks:year]
   - id: w.wuchan-jieji-bixu-laolao
-    kind: article
     c: '*Wuchan jieji bixu laolao zhangwo qianggunzi* [The proletariat must firmly grasp the gun], Hongqi, Aug. 1, 1967'
     tags: [source:second-hand]
+    kind: article
   - id: w.wuchanjieji-wenhua-dageming-bufen
+    n: 'Translation of the title: Partial Collection of Material from the Great Proletarian Cultural Revolution III.'
     editor:
       - Zhejiang shifan xueyuan Hongdonghai zhandoudui
     title: Wuchanjieji wenhua dageming bufen ziliao huibian III
     year: '1967'
-    n: 'Translation of the title: Partial Collection of Material from the Great Proletarian Cultural Revolution III.'
   - id: w.wuchanjieji-wenhua-dageming-cankao
+    n: 'Translation of the title: Reference Materials on the Great Proletarian Cultural Revolution.'
     editor:
       - Beijing jingji xueyuan wuchanjieji geming zaofantuan et al.
     title: Wuchanjieji wenhua dageming cankao ziliao, 4 vols.
     year: '1967'
-    n: 'Translation of the title: Reference Materials on the Great Proletarian Cultural Revolution.'
   - id: w.wuchanjieji-wenhua-dageming-cankao-1966
+    n: Compiled with the Peking No. 3 Cotton Mill and others, Nov. 1966; a note to readers is dated Feb. 23, 1967. Internal material (neibu ziliao). Not the compilations of the same title on other cards.
     editor:
       - Beijing qiche fengongsi wenge dazibao bangongshi 北京汽车分公司文革大字报办公室
     title: Wuchanjieji wenhua dageming cankao ziliao
     script: 无产阶级文化大革命参考资料
     trans: Reference materials on the Great Proletarian Cultural Revolution
     year: '1966'
-    n: Compiled with the Peking No. 3 Cotton Mill and others, Nov. 1966; a note to readers is dated Feb. 23, 1967. Internal material (neibu ziliao). Not the compilations of the same title on other cards.
   - id: w.wuchanjieji-wenhua-dageming-cankao-1967
+    n: 'Translation of the title: Great Proletarian Cultural Revolution Reference Materials. Not the 4-vol. Beijing jingji xueyuan compilation of the same title.'
     editor:
       - Beijing daxue wenhua geming weiyuanhui ziliaozu
     title: Wuchanjieji wenhua dageming cankao ziliao
     year: '1967'
-    n: 'Translation of the title: Great Proletarian Cultural Revolution Reference Materials. Not the 4-vol. Beijing jingji xueyuan compilation of the same title.'
   - id: w.wuchanjieji-wenhua-dageming-cankao-2
+    n: 'Translation of the title: Great Proletarian Cultural Revolution Reference Materials. Not the 4-vol. Beijing jingji xueyuan compilation of the same title.'
     editor:
       - Beijing hongse yeyu wenyi gongzuozhe geming zaofan zongbu
     title: Wuchanjieji wenhua dageming cankao ziliao, 6 vols.
     paren: Beijing
     year: '1967'
-    n: 'Translation of the title: Great Proletarian Cultural Revolution Reference Materials. Not the 4-vol. Beijing jingji xueyuan compilation of the same title.'
   - id: w.wuchanjieji-wenhua-dageming-dazibao
+    n: 'Translation of the title: Selection of Big-Character Posters of the Great Proletarian Cultural Revolution.'
     editor:
       - Guojia kewei jiguan
     title: Wuchanjieji wenhua dageming dazibao xuanbian
     year: '1968'
-    n: 'Translation of the title: Selection of Big-Character Posters of the Great Proletarian Cultural Revolution.'
   - id: w.wuchanjieji-wenhua-dageming-gaishu-jianlun
+    n: Six parts (pian), typeset, with no publisher; the compiler a pen name. Part 1 is dated June and July 2011 (drafted June 21, 2011); the short edition (*jianyao ben*) is dated Aug. 31, 2012, with no author named.
     author:
       - Shuiluzhou 水陆洲
     title: 'Wuchanjieji wenhua dageming gaishu: jianlun'
     script: 无产阶级文化大革命概述·简论
     trans: 'Outline of the Great Proletarian Cultural Revolution: a brief discussion'
     year: '2011'
-    n: 'Six parts (pian), typeset, with no publisher; the compiler a pen name. Part 1 is dated June and July 2011 (drafted June 21, 2011); the short edition (*jianyao ben*) is dated Aug. 31, 2012, with no author named.'
   - id: w.wuchanjieji-wenhua-dageming-shouzhang
+    n: 'Translation of the title: Collected Speeches Made by Central Leaders in the Great Proletarian Cultural Revolution (January 1967).'
     editor:
       - Beijing hangkong xueyuan "Hongqi"
     title: Wuchanjieji wenhua dageming shouzhang jianghua huiji (1967.1)
     year: '1967'
-    n: 'Translation of the title: Collected Speeches Made by Central Leaders in the Great Proletarian Cultural Revolution (January 1967).'
   - id: w.wuchanjieji-wenhua-dageming-wan
+    n: 'Translation of the title: Long Live the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23598948, by 中共北京市建材局组织处); this compilation''s own record not found.'
     editor:
       - Zong houqinbu jiguan
     title: Wuchanjieji wenhua dageming wan sui, 2 vols.
     script: 无产阶级文化大革命万岁
     paren: Beijing
     year: '1967'
-    n: 'Translation of the title: Long Live the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23598948, by 中共北京市建材局组织处); this compilation''s own record not found.'
   - id: w.wuchanjieji-wenhua-dageming-wenjian
+    n: 'Kunming. Translation of the title: Collected Documents of the Great Proletarian Cultural Revolution.'
     editor:
       - Yunnan sheng geming weiyuanhui
     title: Wuchanjieji wenhua dageming wenjian huibian, 2 vols.
     year: '1969'
-    n: 'Kunming. Translation of the title: Collected Documents of the Great Proletarian Cultural Revolution.'
   - id: w.wuchanjieji-wenhua-dageming-wenjian-1967
+    n: 'n.p. Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution.'
     title: Wuchanjieji wenhua dageming wenjian huiji
     year: '1967'
-    n: 'n.p. Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution.'
   - id: w.wuchanjieji-wenhua-dageming-wenjian-1968-69
+    n: 'Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23623014, by the Henan provincial revolutionary committee); this compilation''s own record not found.'
     editor:
       - Hubei sheng geming weiyuanhui
     title: Wuchanjieji wenhua dageming wenjian huibian, 3 vols.
     script: 无产阶级文化大革命文件汇编
     paren: 'Wuhan: Hubei sheng geming weiyuanhui'
     year: 1968–69
-    n: 'Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23623014, by the Henan provincial revolutionary committee); this compilation''s own record not found.'
   - id: w.wuchanjieji-wenhua-dageming-zhong
+    n: 'Translation of the title: Special Collection of Documents Studied in the Great Proletarian Cultural Revolution.'
     editor:
       - Beijing dizhi xueyuan geming weiyuanhui ziliaozu
     title: Wuchanjieji wenhua dageming zhong xuexi wenjian teji
     paren: Beijing
     year: '1967'
-    n: 'Translation of the title: Special Collection of Documents Studied in the Great Proletarian Cultural Revolution.'
   - id: w.wuchanjieji-wenhua-dageming-zhongde
+    n: 'Translation of the title: The Two Lines in the Great Proletarian Cultural Revolution: Chen Boda''s Talk at the Central Work Conference on October 16, 1966.'
     title: Wuchanjieji wenhua dageming zhongde liangtiao luxian—Chen Boda 1966 nian 10 yue 16 ri zai zhongyang gongzuo huiyi shangde jianghua
     paren: 'Beijing: Zhonggong zhongyang bangongting mishuju'
     year: '[1966]'
-    n: 'Translation of the title: The Two Lines in the Great Proletarian Cultural Revolution: Chen Boda''s Talk at the Central Work Conference on October 16, 1966.'
   - id: w.wuchanjieji-wenhua-dageming-ziliao
+    n: 'Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23799393, no compiler named); this compilation''s own record not found.'
     editor:
       - Hebei Beijing shifan xueyuan Douzheng shenghuo bianjibu
     title: Wuchanjieji wenhua dageming ziliao huibian
     script: 无产阶级文化大革命资料汇编
     year: '1967'
-    n: 'Translation of the title: Collected Documents from the Great Proletarian Cultural Revolution. Characters: the title as another compilation of that name carries it (CiNii Books NCID BB23799393, no compiler named); this compilation''s own record not found.'
   - id: w.wuchanjieji-wenhua-dageming-ziliao-1966
+    n: 'Translation of the title: Materials on the Great Proletarian Cultural Revolution. Characters: CiNii Books NCID BD12814605.'
     editor:
       - Beijing shi huaxue gongyeju jiguan Hongse xuanchuanzhan 北京市化学工业局机关红色宣传站
     title: Wuchanjieji wenhua dageming ziliao, 4 vols.
     script: 无产阶级文化大革命资料
     year: '1966'
-    n: 'Translation of the title: Materials on the Great Proletarian Cultural Revolution. Characters: CiNii Books NCID BD12814605.'
   - id: w.wuchanjieji-wenhua-dageming-ziliao-1967
+    n: 'Translation of the title: Materials on the Great Proletarian Cultural Revolution: June.'
     title: Wuchanjieji wenhua dageming ziliao 6
     paren: 2 vols., 1967
     year: '1967'
-    n: 'Translation of the title: Materials on the Great Proletarian Cultural Revolution: June.'
   - id: w.wuchanjieji-wenhua-dageming-ziliao-2012
+    n: Five parts (pian), the second and third in several volumes; typeset, with no publisher; the compiler a pen name; parts dated 2011 and 2012.
     editor:
       - Shuiluzhou 水陆洲
     title: Wuchanjieji wenhua dageming ziliao huibian
     script: 无产阶级文化大革命资料汇编
     trans: Collected materials on the Great Proletarian Cultural Revolution
     year: '2012'
-    n: Five parts (pian), the second and third in several volumes; typeset, with no publisher; the compiler a pen name; parts dated 2011 and 2012.
   - id: w.wuhan-qi-er-ling
     author:
       - Xu Hailiang 徐海亮
@@ -2030,39 +2237,39 @@ cards:
     c: Zhonggong Wuhan shiwei dangshi bangongshi 中共武漢市委黨史辦公室, *Wuhan wenhua dageming shiqi dashiji (1966 nian 5 yue–1976 nian 10 yue)* 武漢文化大革命時期大事記(1966年5月-1976年10月) [A chronology of the Cultural Revolution period in Wuhan (May 1966 to October 1976)]
     tags: [source:second-hand]
   - id: w.wulanfu-nianpu-2-vols
+    n: 'Translation of the title: A Chronicle of the Life of Ulanfu.'
     editor:
       - Neimenggu Wulanfu yanjiuhui
     title: Wulanfu nianpu, 2 vols.
     year: '1996'
-    n: 'Translation of the title: A Chronicle of the Life of Ulanfu.'
   - id: w.wuxian-fengguang-zai-xianfeng
+    n: 'Translation of the title: A limitless vista from the perilous peak: Comrade Jiang Qing''s speeches on literature and the arts. Tianjin (?).'
     editor:
       - Nankai Daxue Weidong Pipan Wenyi Heixian Liangezhan [yu] 'Hong Hai Yan'
     title: 'Wuxian Fengguang zai Xianfeng: Jiang Qing Tongzhi Guanyu Wenyi Gemingde Jianghua'
     year: '1968'
-    n: 'Translation of the title: A limitless vista from the perilous peak: Comrade Jiang Qing''s speeches on literature and the arts. Tianjin (?).'
   - id: w.wuxuan-shi-wenge-da
+    tags: [source:second-hand]
     title: Wuxuan shi "wenge" da shijian
     trans: Major events of the "Cultural Revolution" in Wuxuan city
     year: '1987'
-    tags: [source:second-hand]
   - id: w.wyatt-paper-soldiers
     author:
       - Clarence R. Wyatt
     title: 'Paper Soldiers: The American Press and the Vietnam War'
     year: '1993'
   - id: w.wyden-bay-of-pigs
+    n: Interviews with nearly everyone, Bissell included.
     author:
       - Peter Wyden
     title: 'Bay of Pigs: The Untold Story'
     year: '1979'
-    n: Interviews with nearly everyone, Bissell included.
   - id: w.wyden-wall
+    tags: [source:second-hand]
     author:
       - Peter Wyden
     title: 'Wall: The Inside Story of Divided Berlin'
     year: '1989'
-    tags: [source:second-hand]
   - id: w.wylie-emergence-of-maoism
     author:
       - Raymond F. Wylie

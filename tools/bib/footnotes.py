@@ -67,6 +67,7 @@ STYLE
     check:" (STYLE 7). VIA_PRINTS restores the old form ("88 & n.32 (citing the record)", STYLE 3) for comparison.
 """
 import collections
+import datetime
 import functools
 import re
 
@@ -356,6 +357,8 @@ def _id(cur, prev, head):
     pv, _ = _vol(prev["pin"])
     if not cur["pin"]:
         return cur["text"]
+    if re.match(r"(?:nos?|docs?|tit|ch)\b\.?", cp):      # "*id*., no. 138, 653 n.9"
+        return f"{I}, {cur['pin'] if cv != pv else cp}{paren}"
     if cv == pv or cv is None:
         return f"{I} at {cp}{paren}"
     return f"{I}, {cur['pin']}{paren}"
@@ -363,6 +366,19 @@ def _id(cur, prev, head):
 
 def _ck(x):
     return (x["kind"], x["key"], x["pin"], x.get("label"))
+
+
+REMARK = re.compile(r"(?:<[^>]+>)*(?:The [\w' ]{2,40}|Check|Order|Votes?): ")       # a remark, no cite: "The words: 今天下午 (6)"
+
+
+def _join(parts):
+    """Cites with a semicolon between, a remark a sentence of its own (the owner, Dec. 29, 2026: semicolons "between
+    serial citations")."""
+    out = ""
+    for i, p in enumerate(parts):
+        stop = i and (REMARK.match(p) or REMARK.match(parts[i - 1]))
+        out += (" " if stop and out.endswith(".") else ". " if stop else "; " if i else "") + p
+    return out
 
 
 def _footnote(cites, prev_note, stat_first, printed):
@@ -391,9 +407,17 @@ def _footnote(cites, prev_note, stat_first, printed):
                 x = dict(x, text=x["full"] if full else x["short"])
             parts.append(x["text"] if L else _id(x, prev, j == 0))
             prev = None if L else x
-        body = "; ".join(parts)
+        body = _join(parts)
         out.append((f"{L}: " if L else "") + body + ("" if body.endswith(".") else "."))
     return " ".join(out)
+
+
+def _in_order(series, cites):
+    """A footnote's cites by date (citeform.py, STYLE 4); "Sources cited *supra*" first, a label's items where they are."""
+    from . import citeform
+    head = [x for x in cites if x["kind"] == "supra"]
+    plain = [x for x in cites if x["kind"] != "supra" and not x.get("label")]
+    return head + citeform.order(series, plain, text=lambda x: x["text"]) + [x for x in cites if x.get("label")]
 
 
 def shared(runs, mode=REPEAT, k=COMMON):
@@ -444,6 +468,7 @@ def build(series, e, _probe=False):
     printed = set()
     groups, notes, prev_note, stats = [], [], None, set()
     for key, last, cites in runs:
+        cites = _in_order(series, cites)
         stats |= {x["stat"] for x in cites if x.get("stat")}
         notes.append(_footnote(cites, prev_note, lambda st: _probe or (e["id"], st) in firsts, printed))
         groups.append((last, len(notes)))
@@ -635,7 +660,7 @@ class Cited:
         for m in re.finditer(r"FRUS (\d{4})[–-](\d{2}),\s*([IVXL]+)\b([^.;]*(?:;\s*docs?\.[^.;]*)*)", n):
             for d in re.findall(r"\b(\d+)\b", re.sub(r"\]\([^)]*\)", "]", m.group(4))):
                 self.frus.add((m.group(1), m.group(2), witnesses._roman(m.group(3)), d))
-        self.segs = []
+        self.segs, self.told = [], set()     # told: the items that name records, those behind "To check:"
         for s in sentences(n):
             if s.startswith(("Names: ", "See [[")):
                 continue
@@ -643,6 +668,8 @@ class Cited:
                 its = [m.group(2) for m in claims.LINK.finditer(it)]
                 bare = _CITED_BY.sub("", claims.markup.strip_links(_LABEL.sub("", it)))
                 bare = re.sub(r"\[\[w\.[^\]]*\]\]", " ", bare)
+                if s.startswith("To check:") or _CITED_BY.search(it):
+                    self.told.add(len(self.segs))
                 self.segs.append((set(_toks(bare)), fold(claims.markup.strip_links(it)), its, it))
         self.ptrs = []                    # (card, volume, its pages, its note numbers, the item): a work at a page and note
         for i, (_, _, _, raw) in enumerate(self.segs):
@@ -659,7 +686,8 @@ class Cited:
         self.read_cards = [cn(m.group(1)) for m in re.finditer(r"\[\[(w\.[^\]|]+)", n[:tc] if tc >= 0 else n)]
         self.pages = collections.defaultdict(set)     # card -> the pages the note cites it at
         for m in re.finditer(r"\[\[(w\.[^\]|]+)[^\]]*\]\],\s*(?:([IVXL]+), )?([^;()\[\]]*)", n):
-            for pg in claims._pages(re.sub(r"\bnn?\.\s*\d+[a-z]?(?:[–-]\d+)?", "", m.group(3))) or ():
+            for pg in claims._pages(re.sub(r"\bnn?\.\s*\d+[a-z]?(?:[–-]\d+)?|\b(?:nos?|docs?)\. \d+(?:[–-]\d+)?,?", "",
+                                           m.group(3))) or ():
                 self.pages[cn(m.group(1))].add((m.group(2) or "", pg))
 
     def words(self, what, where=""):
@@ -796,8 +824,10 @@ class Cited:
 
     def pointed(self, recs):
         """The records (of [(id, card, at, what)]) the note names by their place, the same card at that page and note
-        (the note's letter aside): where the note's items there are as many as the records, all; else each item
-        takes the record whose words it shares most."""
+        (the note's letter aside): where the note's items behind "To check:" there are as many as the records, all;
+        else each such item takes the record whose words it shares most. A cite of the note itself ("893 n.15")
+        names no record: its words must say which (two telling words of it, or its number: "720 n.1 (Parodi's telegram
+        2355 of May 6)"). Before Dec. 30, 2026 a bare cite counted, and hid the record of every note so cited."""
         groups = collections.defaultdict(list)
         for x, card, at, what in recs:
             m = witnesses.AT.match(at or "")
@@ -809,6 +839,17 @@ class Cited:
         for (card, vol, pg, num), xs in groups.items():
             hit = {i: many for c, v, pages, nums, i, many in self.ptrs
                    if c == card and v == vol and pg in pages and num in nums}
+            for i in [i for i in hit if i not in self.told]:
+                toks = self.segs[i][0]
+                for x, what in xs:
+                    ts = {t for t in _toks(what) if t not in _STOP}
+                    if any(t.isdigit() and len(t) > 2 and t in toks and not re.fullmatch(r"(?:19|20)\d\d", t)
+                           for t in ts) or sum(1 for t in ts if not t.isdigit() and _has(t, toks)) > 1:
+                        out.add(x)
+                del hit[i]
+            xs = [xw for xw in xs if xw[0] not in out]
+            if not xs or not hit:
+                continue
             items = sorted(hit)
             if sum(hit.values()) >= len(xs):
                 out |= {x for x, _ in xs}
@@ -927,7 +968,113 @@ def _at(at):
     return f"{m.group('page')} nn.{m.group('note')}" if num else m.group("page")
 
 
+# STYLE 7, by the note's number (the owner, Dec. 29, 2026: "I am troubled by how frequently the records underlying the
+# AAPD, DDF, and CPSU series don't make it into our citation block, as a "To check:" or otherwise"). A cite that names
+# a work's note ("no. 195, 893 n.15") rests on what that note names. Where the registry holds the note (a by-work row
+# at that page and number) its record is the entry's, though no `via` row says so: worked out here each time, for
+# every work, so that no script need write it into the entries and no later row of the registry is missed. A stored
+# `via` row for the note says more, and stands alone (it may take one of a note's records and leave the rest). Of a
+# note's several records (n.5a, n.5b) those are taken that fit the line: its day, or two telling words of it; so too
+# the one record of a note in a work whose notes begin again at 1 within a page (RESTART). A record made before the
+# event cannot be its source (a telegram of Jan. 2 on an accord signed Feb. 17): it is left out, a day allowed for
+# the clocks. A record wrongly given to an entry is put off by the tag `x:via:<witness id>`.
+RESTART = {"w.prezidium-tsk-kpss-1954", "w.ideologicheskiye-komissii-tsk-kpss"}
+_DULL = {x[:6] for x in """soviet union central committee presidium foreign ministry office political archive
+         president minister ministry government department state telegram drahtbericht drahterlass record talk talks
+         meeting conversation printed reproduced french france german germany american united states moscow paris bonn
+         washington london khrushchev kennedy adenauer gaulle johnson""".split()}
+_PIN = re.compile(r"\b(?P<vol>[IVXL]+), |\b(?:nos?|docs?|vols?|pts?|chs?)\. \d+(?:[–-]\d+)?"
+                  r"|\bnn?\.\s?(?P<n>\d+)(?:[a-z](?![a-z]))?(?:[–-](?P<to>\d+))?(?P<more>(?:, \d+(?![\d–-])(?= |,|;|$|\)))*"
+                  r"(?:,? and \d+)?)|(?P<page>\d+)(?:[–-]\d+)?")
+_ANCHORS = {}
+
+
+def anchors(pin):
+    """The notes a pinpoint names, [(volume and page, number)]: "II, no. 4, 20 n.1, 21 nn.3-4" gives ("II, 20", 1),
+    ("II, 21", 3), ("II, 21", 4). What a parenthesis says of the note is no pinpoint; "(n.3)" is one."""
+    vol, page, out = "", None, []
+    for m in _PIN.finditer(re.sub(r"\((?!nn?\.)[^()]*\)", "", str(pin or ""))):
+        if m["vol"]:
+            vol = m["vol"] + ", "
+        elif m["page"]:
+            page = m["page"]
+        elif m["n"] and page:
+            a = int(m["n"])
+            b = int(m["to"]) if m["to"] else a
+            ns = list(range(a, min(b, a + 30) + 1)) or [a]
+            if m[0].startswith("nn"):
+                ns += [int(x) for x in re.findall(r"\d+", m["more"] or "")]
+            out += [(vol + page, n) for n in ns]
+    return list(dict.fromkeys(out))
+
+
+def _by_anchor(series):
+    """{(card, volume and page, number): [witness id]} of the registry's numbered notes."""
+    _register(series)
+    if _ANCHORS.get("of") is not _REG["reg"]:
+        idx = collections.defaultdict(list)
+        for (c, p, n), r in _REG["reg"].items():
+            m = re.match(r"(\d+)[a-z]*$", str(n))
+            if m and r.get("id"):
+                k = idx[(series.works.alias.get(c, c), str(p), int(m[1]))]
+                if r["id"] not in k:
+                    k.append(r["id"])
+        _ANCHORS["of"], _ANCHORS["idx"] = _REG["reg"], idx
+    return _ANCHORS["idx"]
+
+
+def _fits(w, e):
+    """Whether a record's day is the entry's, or two telling words of it stand in the line."""
+    day = str(w.get("date") or "")
+    if len(day) == 10 and day == str(e.get("date") or ""):
+        return True
+    words = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
+    return len(words(str(w.get("what") or "")) & words(str(e.get("c") or ""))) > 1
+
+
+def _before(w, e):
+    """Whether a record was made before the entry's event, more than a day."""
+    a, b = str(w.get("date") or ""), str(e.get("date") or "")
+    if len(a) == 10 and len(b) == 10:
+        try:
+            return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days > 1
+        except ValueError:
+            return False
+    k = min(len(a), len(b))
+    return k >= 4 and a[:k] < b[:k]
+
+
+def by_note(series, e):
+    """[(witness id, card, volume and page, number, whether it is the entry's)]: the
+    records of the notes the entry's cites name, but those a stored `via` row speaks for."""
+    n = str(e.get("n") or "")
+    if "n." not in n or "[[w." not in n:
+        return []
+    canon, idx, rows = series.works.alias.get, _by_anchor(series), _load(series)[0]
+    src = e.get("src") if isinstance(e.get("src"), dict) else {}
+    said = set()
+    for r in src.get("rows") or []:
+        p = claims.parse_row(r)
+        if p and p[0] == "via" and re.match(r"\d+", str(p[3])):
+            said.add((canon(p[1], p[1]), str(p[2]), int(re.match(r"\d+", str(p[3]))[0])))
+    off = {str(t)[6:] for t in e.get("tags") or [] if str(t).startswith("x:via:")}
+    out = []
+    for it in claims.note_parts(n)[0]:
+        k = claims.item_key(it)
+        if k[0] != "card":
+            continue
+        c = canon(k[1], k[1])
+        for page, num in anchors(k[2]):
+            if (c, page, num) in said:
+                continue
+            ids = [x for x in idx.get((c, page, num)) or [] if x in rows and x not in off]
+            out += [(x, c, page, num, not _before(rows[x], e) and
+                     (len(ids) == 1 and c not in RESTART or _fits(rows[x], e))) for x in ids]
+    return out
+
+
 _UNREAD = {}
+_IBID = re.compile(r"(?:^|[,;] )ibid\b\.?(?:, (?:pp?\. )?\d[\d–-]*)?(?=$|[,;])", re.I)
 
 
 def unread(series, e):
@@ -935,7 +1082,7 @@ def unread(series, e):
     item)], in the map's order; left, [(witness id, the class of double, DOUBLES)]. Once per entry and note a run
     (first_cites asks, then the page)."""
     _register(series)
-    key = (e.get("id"), e.get("n"), repr(e.get("src")))
+    key = (e.get("id"), e.get("n"), repr(e.get("src")), str(e.get("tags")), e.get("date"), str(e.get("c")))
     if _UNREAD.get("of") is not _REG.get("load"):
         _UNREAD.clear()
         _UNREAD["of"] = _REG.get("load")
@@ -945,9 +1092,9 @@ def unread(series, e):
 
 
 def _unread(series, e):
-    src = e.get("src")
-    if not isinstance(src, dict) or not e.get("n"):
+    if not e.get("n"):
         return [], []
+    src = e.get("src") if isinstance(e.get("src"), dict) else {}
     rows = _load(series)[0]
     ids = []
     reg = _register(series)
@@ -959,6 +1106,11 @@ def _unread(series, e):
             rec = reg.get((p[1], str(p[2]), str(p[3])))
             if rec and rec.get("id") and rec["id"] not in ids:
                 ids.append(rec["id"])
+    own = {}                                # a record met by the note's number: that note is its place
+    for x, c, page, num, fit in by_note(series, e):
+        if fit:
+            own.setdefault(x, (c, f"{page} n.{num}"))
+    ids += [x for x in own if x not in ids]
     ids = [x for x in ids if x in rows and not rows[x].get("read")]
     if not ids:
         return [], []
@@ -970,15 +1122,17 @@ def _unread(series, e):
     for x in ids:
         es = [(canon(c), a) for c, a in _edges_to(series, x) if canon(c) in cited.cards]
         es.sort(key=lambda ca: (not cited.at_page(*ca), ca[0] not in cited.read_cards, cited.cards.index(ca[0])))
+        es = [own[x]] if x in own else es
         if es:
             recs.append((x, es[0][0], es[0][1], str(rows[x].get("what") or "")))
     pointed = cited.pointed(recs)
     added, left, seen = [], [], []
     for x in ids:
         w = rows[x]
-        what = str(w.get("what") or "").strip()
+        what = re.sub(r",? not read$", "", str(w.get("what") or "").strip())       # "To check:" says so
         es = [(canon(c), a) for c, a in _edges_to(series, x) if canon(c) in cited.cards]
         es.sort(key=lambda ca: (not cited.at_page(*ca), ca[0] not in cited.read_cards, cited.cards.index(ca[0])))
+        es = [own[x]] if x in own else es
         edge = es[0] if es else None
         part = w.get("part_of")
         wh0 = str(w.get("where") or "")
@@ -1036,6 +1190,10 @@ def _unread(series, e):
             wh = re.sub(r"\s*\(([^()]*)\)", lambda m: "" if any(
                 t and len(t.split()) >= 2 and f" {t} " in f" {fold(m.group(1))} " for t in cited.titles.values())
                 else m.group(0), wh).strip() if edge else wh
+            wh = re.sub(r"(?:^|[,;] )not read(?=$|[,;])", "", wh).strip(",; ")
+            if wh and what and fold(wh).startswith(fold(what)):        # "FRUS IX, doc. 161, FRUS IX, doc. 161, pp. 417-23"
+                what, wh = wh, ""
+            what, wh = (_IBID.sub("", x) for x in (what, wh))          # the book's "ibid." points at the book's own note
             text = what + (f", {wh}" if wh else "")
             if edge:
                 text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"

@@ -20,7 +20,6 @@ why:
   fill: 'A split packs its parts to 70 percent of the budget: room to grow before the next split.'
   works: 'The owner, Nov. 19, 2026: "Do we need to split Works? ... I think we do." A page a letter, as Names.'
 exempt:
-  executive-1965-departments.html: 'one department, State, 5.2 MB (Dec. 24, 2026): no split between departments divides it; its size is the links to the calendar under each officer (Rusk''s row 0.7 MB); held until the queue''s item on those links'
   series.html: the one-page reader, all of the series by design; its days' blocks already load when opened (lazydays.py)
 works:
   by: letter
@@ -197,9 +196,12 @@ names:
   - page: names-chiangk-christi
     from: chiang-k
     label: Chiang, K–Christi
-  - page: names-christo-cliff
+  - page: names-christo-clarkp
     from: christo
-    label: Christo–Cliff
+    label: Christo–Clark, P
+  - page: names-clarkr-cliff
+    from: clark-r
+    label: Clark, R–Cliff
   - page: names-cliffo-collinsjf
     from: cliffo
     label: Cliffo–Collins, J F
@@ -277,9 +279,12 @@ names:
   - page: names-dongbiw-douglasl
     from: dong-biw
     label: Dong, Biw–Douglas, L
-  - page: names-douglasp-dullese
+  - page: names-douglasp-duk
     from: douglas-p
-    label: Douglas, P–Dulles, E
+    label: Douglas, P–Duk
+  - page: names-dul-dullese
+    from: dul
+    label: Dul–Dulles, E
   - page: names-dullesj-dz
     from: dulles-j
     label: Dulles, J–Dz
@@ -377,9 +382,12 @@ names:
   - page: names-hammar-hard
     from: hammar
     label: Hammar–Hard
-  - page: names-hare-harrish
+  - page: names-hare-harri
     from: hare
-    label: Hare–Harris, H
+    label: Hare–Harri
+  - page: names-harrim-harrish
+    from: harrim
+    label: Harrim–Harris, H
   - page: names-harrisl-hayer
     from: harris-l
     label: Harris, L–Hayer
@@ -421,6 +429,15 @@ names:
     from: humphrey-hubert-h
     label: Humphrey, Hubert H.
     only: humphrey-hubert-h
+    years:
+    - page: names-humphreyhuberth-1911-67
+      from: 1911
+      to: 1967
+      label: Humphrey, Hubert H., 1911–67
+    - page: names-humphreyhuberth-1968-77
+      from: 1968
+      to: 1977
+      label: Humphrey, Hubert H., 1968–77
   - page: names-humphry-hz
     from: humphry
     label: Humphry–Hz
@@ -540,10 +557,14 @@ names:
     label: Kennedy, Robert F.
     only: kennedy-robert-f
     years:
-    - page: names-kennedyrobertf-1925-66
+    - page: names-kennedyrobertf-1925-62
       from: 1925
+      to: 1962
+      label: Kennedy, Robert F., 1925–62
+    - page: names-kennedyrobertf-1963-66
+      from: 1963
       to: 1966
-      label: Kennedy, Robert F., 1925–66
+      label: Kennedy, Robert F., 1963–66
     - page: names-kennedyrobertf-1967-69
       from: 1967
       to: 1969
@@ -746,10 +767,14 @@ names:
     label: McNamara, Robert S.
     only: mcnamara-robert-s
     years:
-    - page: names-mcnamararoberts-1960-65
+    - page: names-mcnamararoberts-1960-63
       from: 1960
+      to: 1963
+      label: McNamara, Robert S., 1960–63
+    - page: names-mcnamararoberts-1964-65
+      from: 1964
       to: 1965
-      label: McNamara, Robert S., 1960–65
+      label: McNamara, Robert S., 1964–65
     - page: names-mcnamararoberts-1966-69
       from: 1966
       to: 1969
@@ -912,7 +937,17 @@ names:
     label: Ronni–Rostow, E
   - page: names-rostoww-ros
     from: rostow-w
-    label: Rostow, W–Ros
+    label: Rostow, Walt W.
+    only: rostow-walt-w
+    years:
+    - page: names-rostowwaltw-1916-66
+      from: 1916
+      to: 1966
+      label: Rostow, Walt W., 1916–66
+    - page: names-rostowwaltw-1967-2003
+      from: 1967
+      to: 2003
+      label: Rostow, Walt W., 1967–2003
   - page: names-rot-rouf
     from: rot
     label: Rot–Rouf
@@ -970,9 +1005,12 @@ names:
   - page: names-seld-shari
     from: seld
     label: Seld–Shari
-  - page: names-shark-shoo
+  - page: names-shark-shell
     from: shark
-    label: Shark–Shoo
+    label: Shark–Shell
+  - page: names-shelt-shoo
+    from: shelt
+    label: Shelt–Shoo
   - page: names-shor-sle
     from: shor
     label: Shor–Sle
@@ -1580,7 +1618,10 @@ threads:
     label: '1960'
   - page: threads-cuba-1961
     from: '1961-01-01'
-    label: 1961–1968
+    label: 1961–1962
+  - page: threads-cuba-1963
+    from: '1963-01-01'
+    label: 1963–1969
   defense:
   - page: threads-defense-1960
     from: '1960-01-01'
@@ -1634,6 +1675,19 @@ threads:
   - page: threads-foreign-aid-1963
     from: '1963-01-01'
     label: 1963–1968
+  foreign-aid-world:
+  - page: threads-foreign-aid-world-1960
+    from: '1960-01-01'
+    label: '1960'
+  - page: threads-foreign-aid-world-1961
+    from: '1961-01-01'
+    label: 1961–1962
+  - page: threads-foreign-aid-world-1963
+    from: '1963-01-01'
+    label: 1963–1966
+  - page: threads-foreign-aid-world-1967
+    from: '1967-01-01'
+    label: 1967–1968
   france:
   - page: threads-france-1960
     from: '1960-01-01'
@@ -1641,9 +1695,12 @@ threads:
   - page: threads-france-1961
     from: '1961-01-01'
     label: '1961'
-  - page: threads-france-1962
+  - page: threads-france-1962Q1
     from: '1962-01-01'
-    label: '1962'
+    label: Jan.–June 1962
+  - page: threads-france-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: threads-france-1963
     from: '1963-01-01'
     label: 1963–1965
@@ -1660,6 +1717,13 @@ threads:
   - page: threads-india-1963
     from: '1963-01-01'
     label: 1963–1970
+  intelligence:
+  - page: threads-intelligence-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: threads-intelligence-1966
+    from: '1966-01-01'
+    label: 1966–1976
   laos:
   - page: threads-laos-1960Q1
     from: '1960-01-01'
@@ -1676,11 +1740,25 @@ threads:
   - page: threads-laos-1964
     from: '1964-01-01'
     label: 1964–1969
+  press:
+  - page: threads-press-1960
+    from: '1960-01-01'
+    label: 1960–1964
+  - page: threads-press-1965
+    from: '1965-01-01'
+    label: 1965–1976
   press-and-broadcasting:
   - page: threads-press-and-broadcasting-1960
     from: '1960-01-01'
     label: 1960–1962
   - page: threads-press-and-broadcasting-1963
+    from: '1963-01-01'
+    label: 1963–1976
+  press-world:
+  - page: threads-press-world-1960
+    from: '1960-01-01'
+    label: 1960–1962
+  - page: threads-press-world-1963
     from: '1963-01-01'
     label: 1963–1976
   soviet-union:
@@ -1732,6 +1810,13 @@ threads:
   - page: threads-trade-1963
     from: '1963-01-01'
     label: 1963–1969
+  trade-world:
+  - page: threads-trade-world-1960
+    from: '1960-01-01'
+    label: 1960–1961
+  - page: threads-trade-world-1962
+    from: '1962-01-01'
+    label: 1962–1969
   united-nations:
   - page: threads-united-nations-1960Q1
     from: '1960-01-01'
@@ -1741,7 +1826,10 @@ threads:
     label: Oct.–Dec. 1960
   - page: threads-united-nations-1961
     from: '1961-01-01'
-    label: 1961–1965
+    label: '1961'
+  - page: threads-united-nations-1962
+    from: '1962-01-01'
+    label: 1962–1965
   - page: threads-united-nations-1966
     from: '1966-01-01'
     label: 1966–1969
@@ -1783,11 +1871,41 @@ threads:
     label: Jan.–Mar. 1962
   - page: threads-west-germany-1962Q2
     from: '1962-04-01'
-    label: Apr.–Dec. 1962
+    label: Apr.–June 1962
+  - page: threads-west-germany-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: threads-west-germany-1963
     from: '1963-01-01'
     label: 1963–1969
 places:
+  alabama:
+  - page: places-alabama-1960
+    from: '1960-01-01'
+    label: 1960–1964
+  - page: places-alabama-1965
+    from: '1965-01-01'
+    label: 1965–1976
+  be:
+  - from: '1960-01-01'
+    label: 1960–1961
+    page: places-be-1960
+  - from: '1962-01-01'
+    label: 1962–1969
+    page: places-be-1962
+  berlin:
+  - from: '1960-01-01'
+    label: Jan. 1960–June 1961
+    page: places-berlin-1960
+  - from: '1961-07-01'
+    label: July–Dec. 1961
+    page: places-berlin-1961Q3
+  - from: '1962-01-01'
+    label: 1962–1966
+    page: places-berlin-1962
+  - from: '1967-01-01'
+    label: 1967–1969
+    page: places-berlin-1967
   bonn:
   - from: '1960-01-01'
     label: 1960–1961
@@ -1805,6 +1923,16 @@ places:
   - from: '1964-01-01'
     label: 1964–1976
     page: places-california-1964
+  ch:
+  - from: '1960-01-01'
+    label: '1960'
+    page: places-ch-1960
+  - from: '1961-01-01'
+    label: '1961'
+    page: places-ch-1961
+  - from: '1962-01-01'
+    label: 1962–1969
+    page: places-ch-1962
   cu:
   - from: '1960-01-01'
     label: '1960'
@@ -1814,10 +1942,20 @@ places:
     label: '1961'
   - page: places-cu-1962
     from: '1962-01-01'
-    label: 1962–1967
+    label: '1962'
+  - page: places-cu-1963
+    from: '1963-01-01'
+    label: 1963–1967
   - from: '1968-01-01'
     label: 1968–1969
     page: places-cu-1968
+  ddr:
+  - from: '1960-01-01'
+    label: 1960–1961
+    page: places-ddr-1960
+  - from: '1962-01-01'
+    label: 1962–1969
+    page: places-ddr-1962
   de:
   - page: places-de-1960
     from: '1960-01-01'
@@ -1856,28 +1994,47 @@ places:
   - from: '1965-01-01'
     label: 1965–1966
     page: places-drv-1965
-  - from: '1967-01-01'
-    label: 1967–1970
-    page: places-drv-1967
+  - page: places-drv-1967
+    from: '1967-01-01'
+    label: '1967'
+  - page: places-drv-1968
+    from: '1968-01-01'
+    label: 1968–1972
+  dz:
+  - from: '1960-01-01'
+    label: 1960–1961
+    page: places-dz-1960
+  - from: '1962-01-01'
+    label: 1962–1969
+    page: places-dz-1962
   fr:
   - page: places-fr-1960Q1
     from: '1960-01-01'
     label: Jan.–Mar. 1960
-  - page: places-fr-1960Q2
+  - page: places-fr-1960-04
     from: '1960-04-01'
-    label: Apr.–Sept. 1960
+    label: Apr.–May 1960
+  - page: places-fr-1960-06
+    from: '1960-06-01'
+    label: June–Sept. 1960
   - page: places-fr-1960Q4
     from: '1960-10-01'
     label: Oct.–Dec. 1960
-  - page: places-fr-1961
+  - page: places-fr-1961Q1
     from: '1961-01-01'
-    label: '1961'
+    label: Jan.–June 1961
+  - page: places-fr-1961Q3
+    from: '1961-07-01'
+    label: July–Dec. 1961
   - page: places-fr-1962Q1
     from: '1962-01-01'
     label: Jan.–Mar. 1962
   - page: places-fr-1962Q2
     from: '1962-04-01'
-    label: Apr.–Dec. 1962
+    label: Apr.–June 1962
+  - page: places-fr-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: places-fr-1963
     from: '1963-01-01'
     label: '1963'
@@ -1890,6 +2047,16 @@ places:
   - page: places-fr-1967
     from: '1967-01-01'
     label: 1967–1970
+  geneva:
+  - from: '1960-01-01'
+    label: '1960'
+    page: places-geneva-1960
+  - from: '1961-01-01'
+    label: 1961–1963
+    page: places-geneva-1961
+  - from: '1964-01-01'
+    label: 1964–1968
+    page: places-geneva-1964
   hanoi:
   - from: '1960-01-01'
     label: 1960–1966
@@ -1904,13 +2071,63 @@ places:
   - from: '1964-01-01'
     label: 1964–1967
     page: places-id-1964
+  il:
+  - from: '1960-01-01'
+    label: 1960–1965
+    page: places-il-1960
+  - from: '1966-01-01'
+    label: Jan. 1966–Mar. 1967
+    page: places-il-1966
+  - from: '1967-04-01'
+    label: Apr.–June 1967
+    page: places-il-1967Q2
+  - from: '1967-07-01'
+    label: July 1967–Dec. 1969
+    page: places-il-1967Q3
+  illinois:
+  - from: '1960-01-01'
+    label: 1960–1963
+    page: places-illinois-1960
+  - from: '1964-01-01'
+    label: 1964–1976
+    page: places-illinois-1964
   in:
   - from: '1960-01-01'
     label: 1960–1961
     page: places-in-1960
+  - page: places-in-1962
+    from: '1962-01-01'
+    label: 1962–1965
+  - page: places-in-1966
+    from: '1966-01-01'
+    label: 1966–1970
+  it:
+  - from: '1960-01-01'
+    label: 1960–1961
+    page: places-it-1960
   - from: '1962-01-01'
-    label: 1962–1969
-    page: places-in-1962
+    label: 1962–1966
+    page: places-it-1962
+  - from: '1967-01-01'
+    label: 1967–1970
+    page: places-it-1967
+  jp:
+  - from: '1960-01-01'
+    label: '1960'
+    page: places-jp-1960
+  - from: '1961-01-01'
+    label: 1961–1965
+    page: places-jp-1961
+  - from: '1966-01-01'
+    label: 1966–1972
+    page: places-jp-1966
+  kh:
+  - page: places-kh-1960
+    from: '1960-01-01'
+    label: 1960–1963
+  - page: places-kh-1964
+    from: '1964-01-01'
+    label: 1964–1970
   la:
   - from: '1960-01-01'
     label: Jan.–Sept. 1960
@@ -1918,22 +2135,41 @@ places:
   - page: places-la-1960Q4
     from: '1960-10-01'
     label: Oct.–Dec. 1960
-  - page: places-la-1961
+  - page: places-la-1961Q1
     from: '1961-01-01'
-    label: '1961'
+    label: Jan.–June 1961
+  - page: places-la-1961Q3
+    from: '1961-07-01'
+    label: July–Dec. 1961
   - page: places-la-1962
     from: '1962-01-01'
     label: '1962'
   - from: '1963-01-01'
     label: 1963–1970
     page: places-la-1963
-  moscow:
-  - page: places-moscow-1960
-    from: '1960-01-01'
+  london:
+  - from: '1960-01-01'
     label: 1960–1961
+    page: places-london-1960
+  - from: '1962-01-01'
+    label: 1962–1970
+    page: places-london-1962
+  moscow:
+  - page: places-moscow-1960Q1
+    from: '1960-01-01'
+    label: Jan.–Sept. 1960
+  - page: places-moscow-1960Q4
+    from: '1960-10-01'
+    label: Oct. 1960–June 1961
+  - page: places-moscow-1961Q3
+    from: '1961-07-01'
+    label: July–Dec. 1961
   - page: places-moscow-1962
     from: '1962-01-01'
-    label: 1962–1963
+    label: '1962'
+  - page: places-moscow-1963
+    from: '1963-01-01'
+    label: '1963'
   - page: places-moscow-1964
     from: '1964-01-01'
     label: 1964–1965
@@ -1944,22 +2180,34 @@ places:
     from: '1968-01-01'
     label: 1968–1970
   new-york-city:
-  - page: places-new-york-city-1960
+  - page: places-new-york-city-1960Q1
     from: '1960-01-01'
-    label: '1960'
+    label: Jan.–Sept. 1960
+  - page: places-new-york-city-1960Q4
+    from: '1960-10-01'
+    label: Oct.–Dec. 1960
   - page: places-new-york-city-1961
     from: '1961-01-01'
     label: 1961–1963
-  - from: '1964-01-01'
-    label: 1964–1976
-    page: places-new-york-city-1964
+  - page: places-new-york-city-1964
+    from: '1964-01-01'
+    label: 1964–1966
+  - page: places-new-york-city-1967
+    from: '1967-01-01'
+    label: 1967–1976
   new-york-state:
-  - from: '1960-01-01'
-    label: '1960'
-    page: places-new-york-state-1960
+  - page: places-new-york-state-1960Q1
+    from: '1960-01-01'
+    label: Jan.–Sept. 1960
+  - page: places-new-york-state-1960Q4
+    from: '1960-10-01'
+    label: Oct.–Dec. 1960
   - page: places-new-york-state-1961
     from: '1961-01-01'
-    label: 1961–1964
+    label: 1961–1962
+  - page: places-new-york-state-1963
+    from: '1963-01-01'
+    label: 1963–1964
   - page: places-new-york-state-1965
     from: '1965-01-01'
     label: 1965–1967
@@ -1980,9 +2228,12 @@ places:
     label: 1963–1969
     page: places-paris-1963
   peking:
-  - from: '1960-01-01'
-    label: '1960'
-    page: places-peking-1960
+  - page: places-peking-1960Q1
+    from: '1960-01-01'
+    label: Jan.–June 1960
+  - page: places-peking-1960Q3
+    from: '1960-07-01'
+    label: July–Dec. 1960
   - from: '1961-01-01'
     label: '1961'
     page: places-peking-1961
@@ -2010,6 +2261,13 @@ places:
   - from: '1968-01-01'
     label: 1968–1970
     page: places-peking-1968
+  pk:
+  - page: places-pk-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: places-pk-1966
+    from: '1966-01-01'
+    label: 1966–1969
   prc:
   - from: '1960-01-01'
     label: Jan.–Feb. 1960
@@ -2194,26 +2452,52 @@ places:
   - from: '1969-10-01'
     label: Oct. 1969–Dec. 1970
     page: places-prc-1969Q4
+  roc:
+  - from: '1960-01-01'
+    label: 1960–1963
+    page: places-roc-1960
+  - from: '1964-01-01'
+    label: 1964–1970
+    page: places-roc-1964
   rvn:
   - page: places-rvn-1960
     from: '1960-01-01'
-    label: 1960–1962
+    label: '1960'
+  - page: places-rvn-1961
+    from: '1961-01-01'
+    label: 1961–1962
   - page: places-rvn-1963
     from: '1963-01-01'
     label: 1963–1964
-  - from: '1965-01-01'
-    label: 1965–1966
-    page: places-rvn-1965
-  - from: '1967-01-01'
-    label: 1967–1969
-    page: places-rvn-1967
+  - page: places-rvn-1965
+    from: '1965-01-01'
+    label: '1965'
+  - page: places-rvn-1966
+    from: '1966-01-01'
+    label: '1966'
+  - page: places-rvn-1967
+    from: '1967-01-01'
+    label: '1967'
+  - page: places-rvn-1968
+    from: '1968-01-01'
+    label: 1968–1972
   saigon:
   - page: places-saigon-1960
     from: '1960-01-01'
-    label: 1960–1965
+    label: 1960–1963
+  - page: places-saigon-1964
+    from: '1964-01-01'
+    label: 1964–1965
   - page: places-saigon-1966
     from: '1966-01-01'
     label: 1966–1969
+  th:
+  - from: '1960-01-01'
+    label: 1960–1961
+    page: places-th-1960
+  - from: '1962-01-01'
+    label: 1962–1969
+    page: places-th-1962
   uar:
   - from: '1960-01-01'
     label: 1960–1965
@@ -2228,22 +2512,37 @@ places:
   - page: places-uk-1960Q2
     from: '1960-04-01'
     label: Apr.–Dec. 1960
-  - page: places-uk-1961
+  - page: places-uk-1961Q1
     from: '1961-01-01'
-    label: '1961'
+    label: Jan.–June 1961
+  - page: places-uk-1961Q3
+    from: '1961-07-01'
+    label: July–Dec. 1961
   - page: places-uk-1962
     from: '1962-01-01'
     label: '1962'
   - page: places-uk-1963
     from: '1963-01-01'
-    label: 1963–1966
+    label: '1963'
+  - page: places-uk-1964
+    from: '1964-01-01'
+    label: 1964–1965
+  - page: places-uk-1966
+    from: '1966-01-01'
+    label: '1966'
   - page: places-uk-1967
     from: '1967-01-01'
     label: 1967–1976
   us:
-  - page: places-us-1960-01
+  - page: places-us-1960-01-early
     from: '1960-01-01'
-    label: Jan. 1960
+    label: Early Jan. 1960
+  - page: places-us-1960-01-mid
+    from: '1960-01-11'
+    label: Mid-Jan. 1960
+  - page: places-us-1960-01-late
+    from: '1960-01-21'
+    label: Late Jan. 1960
   - page: places-us-1960-01x
     from: '1960-02-01'
     label: Feb. 1960
@@ -2295,9 +2594,15 @@ places:
   - page: places-us-1960-12
     from: '1960-12-01'
     label: Dec. 1960
-  - page: places-us-1961-01
+  - page: places-us-1961-01-early
     from: '1961-01-01'
-    label: Jan. 1961
+    label: Early Jan. 1961
+  - page: places-us-1961-01-mid
+    from: '1961-01-11'
+    label: Mid-Jan. 1961
+  - page: places-us-1961-01-late
+    from: '1961-01-21'
+    label: Late Jan. 1961
   - page: places-us-1961-02
     from: '1961-02-01'
     label: Feb. 1961
@@ -2327,10 +2632,22 @@ places:
     label: Oct. 1961
   - page: places-us-1961-11
     from: '1961-11-01'
-    label: Nov.–Dec. 1961
-  - page: places-us-1962Q1
+    label: Nov. 1961
+  - page: places-us-1961-12
+    from: '1961-12-01'
+    label: Dec. 1961
+  - page: places-us-1962-01-early
     from: '1962-01-01'
-    label: Jan.–Mar. 1962
+    label: Early Jan. 1962
+  - page: places-us-1962-01-mid
+    from: '1962-01-11'
+    label: Mid-Jan. 1962
+  - page: places-us-1962-01-late
+    from: '1962-01-21'
+    label: Late Jan. 1962
+  - page: places-us-1962-02
+    from: '1962-02-01'
+    label: Feb.–Mar. 1962
   - page: places-us-1962Q2
     from: '1962-04-01'
     label: Apr.–June 1962
@@ -2364,9 +2681,12 @@ places:
   - page: places-us-1964-03
     from: '1964-03-01'
     label: Mar. 1964
-  - from: '1964-04-01'
-    label: Apr.–May 1964
-    page: places-us-1964-04
+  - page: places-us-1964-04
+    from: '1964-04-01'
+    label: Apr. 1964
+  - page: places-us-1964-05
+    from: '1964-05-01'
+    label: May 1964
   - from: '1964-06-01'
     label: June–July 1964
     page: places-us-1964-06
@@ -2433,9 +2753,12 @@ places:
   - page: places-us-1967-06
     from: '1967-06-01'
     label: June 1967
-  - from: '1967-07-01'
-    label: July–Sept. 1967
-    page: places-us-1967Q3
+  - page: places-us-1967-07
+    from: '1967-07-01'
+    label: July 1967
+  - page: places-us-1967-08
+    from: '1967-08-01'
+    label: Aug.–Sept. 1967
   - from: '1967-10-01'
     label: Oct.–Dec. 1967
     page: places-us-1967Q4
@@ -2458,21 +2781,42 @@ places:
     label: Oct. 1968–Dec. 1976
     page: places-us-1968Q4
   ussr:
-  - page: places-ussr-1960Q1
+  - page: places-ussr-1960-01
     from: '1960-01-01'
-    label: Jan.–June 1960
+    label: Jan.–Feb. 1960
+  - page: places-ussr-1960-03
+    from: '1960-03-01'
+    label: Mar.–Apr. 1960
+  - page: places-ussr-1960-05
+    from: '1960-05-01'
+    label: May–June 1960
   - page: places-ussr-1960Q3
     from: '1960-07-01'
-    label: July–Dec. 1960
+    label: July–Sept. 1960
+  - page: places-ussr-1960Q4
+    from: '1960-10-01'
+    label: Oct.–Dec. 1960
   - page: places-ussr-1961Q1
     from: '1961-01-01'
-    label: Jan.–June 1961
-  - page: places-ussr-1961Q3
+    label: Jan.–Mar. 1961
+  - page: places-ussr-1961Q2
+    from: '1961-04-01'
+    label: Apr.–June 1961
+  - page: places-ussr-1961-07
     from: '1961-07-01'
-    label: July–Dec. 1961
+    label: July–Aug. 1961
+  - page: places-ussr-1961-09
+    from: '1961-09-01'
+    label: Sept. 1961
+  - page: places-ussr-1961Q4
+    from: '1961-10-01'
+    label: Oct.–Dec. 1961
   - page: places-ussr-1962Q1
     from: '1962-01-01'
-    label: Jan.–Sept. 1962
+    label: Jan.–Mar. 1962
+  - page: places-ussr-1962Q2
+    from: '1962-04-01'
+    label: Apr.–Sept. 1962
   - page: places-ussr-1962Q4
     from: '1962-10-01'
     label: Oct.–Dec. 1962
@@ -2485,12 +2829,18 @@ places:
   - page: places-ussr-1965
     from: '1965-01-01'
     label: '1965'
-  - page: places-ussr-1966
+  - page: places-ussr-1966Q1
     from: '1966-01-01'
-    label: '1966'
+    label: Jan.–June 1966
+  - page: places-ussr-1966Q3
+    from: '1966-07-01'
+    label: July–Dec. 1966
   - page: places-ussr-1967Q1
     from: '1967-01-01'
-    label: Jan.–Sept. 1967
+    label: Jan.–Mar. 1967
+  - page: places-ussr-1967Q2
+    from: '1967-04-01'
+    label: Apr.–Sept. 1967
   - page: places-ussr-1967Q4
     from: '1967-10-01'
     label: Oct. 1967–Dec. 1968
@@ -2539,16 +2889,22 @@ places:
     label: July 1961
   - page: places-washington-1961-08
     from: '1961-08-01'
-    label: Aug.–Sept. 1961
+    label: Aug. 1961
+  - page: places-washington-1961-09
+    from: '1961-09-01'
+    label: Sept. 1961
   - page: places-washington-1961-10
     from: '1961-10-01'
     label: Oct.–Nov. 1961
   - page: places-washington-1961-12
     from: '1961-12-01'
     label: Dec. 1961
-  - from: '1962-01-01'
-    label: '1962'
-    page: places-washington-1962
+  - page: places-washington-1962Q1
+    from: '1962-01-01'
+    label: Jan.–June 1962
+  - page: places-washington-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: places-washington-1963Q1
     from: '1963-01-01'
     label: Jan.–Sept. 1963
@@ -2567,9 +2923,12 @@ places:
   - page: places-washington-1964Q3
     from: '1964-07-01'
     label: July–Dec. 1964
-  - from: '1965-01-01'
-    label: '1965'
-    page: places-washington-1965
+  - page: places-washington-1965Q1
+    from: '1965-01-01'
+    label: Jan.–Mar. 1965
+  - page: places-washington-1965Q2
+    from: '1965-04-01'
+    label: Apr.–Dec. 1965
   - page: places-washington-1966Q1
     from: '1966-01-01'
     label: Jan.–Mar. 1966
@@ -2590,7 +2949,10 @@ places:
     label: Apr.–May 1967
   - page: places-washington-1967-06
     from: '1967-06-01'
-    label: June–Dec. 1967
+    label: June 1967
+  - page: places-washington-1967Q3
+    from: '1967-07-01'
+    label: July–Dec. 1967
   - from: '1968-01-01'
     label: 1968–1972
     page: places-washington-1968
@@ -2598,9 +2960,12 @@ places:
   - from: '1960-01-01'
     label: '1960'
     page: places-zr-1960
-  - from: '1961-01-01'
-    label: 1961–1969
-    page: places-zr-1961
+  - page: places-zr-1961
+    from: '1961-01-01'
+    label: '1961'
+  - page: places-zr-1962
+    from: '1962-01-01'
+    label: 1962–1969
 retired:
 - executive-1961-agenciesx
 - names-aa-aden
@@ -2636,6 +3001,7 @@ retired:
 - names-chenyu-christi
 - names-chenyu-cliff
 - names-chenyun-chiangc
+- names-christo-cliff
 - names-collinsjl-cout
 - names-collinsjl-cz
 - names-couv-cz
@@ -2649,6 +3015,7 @@ retired:
 - names-dir-dongbia
 - names-dir-douglasl
 - names-dir-dz
+- names-douglasp-dullese
 - names-douglasp-dz
 - names-eisenhowerj-ez
 - names-fa-fleminga
@@ -2666,6 +3033,7 @@ retired:
 - names-ha-hard
 - names-ha-harrish
 - names-ha-henn
+- names-hare-harrish
 - names-harrisl-head
 - names-harrisl-henn
 - names-henr-hofe
@@ -2685,6 +3053,7 @@ retired:
 - names-katze-kennedyja
 - names-kennedyjohnf-1917-60
 - names-kennedyjos-kho
+- names-kennedyrobertf-1925-66
 - names-khr-kh
 - names-khr-killh
 - names-khr-kissic
@@ -2712,6 +3081,7 @@ retired:
 - names-mar-mcgi
 - names-mccarthye-mcelroyn
 - names-mcgo-med
+- names-mcnamararoberts-1960-65
 - names-mee-millss
 - names-mee-mono
 - names-mee-mossf
@@ -2748,6 +3118,7 @@ retired:
 - names-savangvatt-schub
 - names-schul-shari
 - names-schul-shoo
+- names-shark-shoo
 - names-shor-smithhowardk
 - names-shor-songq
 - names-shor-stend
@@ -2777,19 +3148,30 @@ retired:
 - places-bonn-1962
 - places-de-1962
 - places-fr-1960
+- places-fr-1960Q2
+- places-fr-1961
 - places-fr-1962
 - places-fr-1965x
+- places-la-1961
+- places-moscow-1960
+- places-new-york-city-1960
+- places-new-york-state-1960
+- places-peking-1960
 - places-uk-1960
+- places-uk-1961
+- places-us-1960-01
 - places-us-1960-02
 - places-us-1960-07
 - places-us-1960-09
 - places-us-1960Q1
 - places-us-1960Q1x
 - places-us-1960Q4
+- places-us-1961-01
 - places-us-1961Q1x
 - places-us-1961Q2
 - places-us-1961Q3
 - places-us-1961Q4
+- places-us-1962Q1
 - places-us-1964Q1
 - places-us-1966Q1
 - places-us-1966Q2
@@ -2797,20 +3179,27 @@ retired:
 - places-us-1966Q4
 - places-us-1967Q1
 - places-us-1967Q2
+- places-us-1967Q3
 - places-ussr-1960
+- places-ussr-1960Q1
 - places-ussr-1961
+- places-ussr-1961Q3
 - places-ussr-1962
 - places-ussr-1962x
+- places-ussr-1966
 - places-washington-1960
 - places-washington-1960Q1
 - places-washington-1960Q2
 - places-washington-1961Q1
 - places-washington-1961Q3
+- places-washington-1962
 - places-washington-1963
 - places-washington-1964
+- places-washington-1965
 - places-washington-1966
 - places-washington-1967
 - threads-berlin-and-vienna-1961
+- threads-france-1962
 - threads-laos-1960Q4
 - threads-laos-1961
 - threads-soviet-union-1960

@@ -146,7 +146,7 @@ def test_names_entry_as_calendar(series):
     html = lives.life_html(got)
     assert html.count('<div class="day') == 1 and html.count('<span class="dn">Saturday, Apr. 1, 1961</span>') == 1
     assert re.search(r'<span class="rubrow"><span class="s rub"><a class="rt" href="[^"]+">', got[0]["text"])
-    assert re.search(r'Names: Schlesinger, <a class="nm" href="[^"]+#kennedy-john-f">Kennedy</a>', got[0]["text"])
+    assert re.search(r'Names: (?:Arthur M. )?Schlesinger(?:, Jr\.)?, <a class="nm" href="[^"]+#kennedy-john-f">John F. Kennedy</a>', got[0]["text"])
     assert permalink.mark("cal.1961-04-01.cuba") in got[0]["text"] and '<li id="schlesinger-arthur-m-jr~cal.1961-04-01.cuba"' in html
     assert "Cal. " not in html and "Apr. 1, 1961:" not in html and 'class="rt"' in html
     assert 'class="tn"' not in html and 'class="tnl"' not in html and "data-threads" not in html

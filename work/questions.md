@@ -22,6 +22,6 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 
 The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.
 
-## The German and French documents after 1961
+## The foreign economic figures: the layout, and the reading of the first figures
 
-The fourth session reads the AAPD and the DDF of its years after 1961 as well: about 6,130 pages, about $800. All of it, in stages with a report of cost after each year, or only the documents marked most important? Default meanwhile: every document of both series, as you ruled of 1962 and the fourth session on Dec. 23. Applies to: the fourth session. Asked: 2026-12-23 (with the questions session, for the night).
+Asked: 2026-12-30, through "Questions for you". The proposal, with August 1961 as the example: `notes/proposals/foreign-indicators-layout.md`. (1) The full table, the short one, or neither? (2) Are the 495 pages of the *Federal Reserve Bulletin* read first (about $50), after the table shows, or not at all? Default: the figures stay off the site and nothing is read.
