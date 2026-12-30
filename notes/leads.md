@@ -7641,3 +7641,7 @@ Each awaits a source that gives its time; the book gives none.
 - Foreign. Khrushchev's July 2 speech on China (Moscow telegram 12, quoted in XXII, doc. 139 n.2) and the July 3 McCloy lunch: Soviet records not read: cal.1962-07-02.soviet-union, cal.1962-07-03.soviet-union.
 - Foreign. Khrushchev's message to Harriman at the Geneva conference on Laos (Confe 1176), not printed in FRUS 1961-63, XXIV: cal.1962-07-02.laos-3.
 - National. ACDA's fifth revision of the comprehensive test ban draft (June 18), WNRC, RG 383 (VII, doc. 193 n.2); the two other ACDA papers not found: cal.1962-06-18.testing, cal.1962-07-05.testing.
+
+## FRUS July 6-9, 1962 (frus-1962-07-2, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1962-07-2-sonnet.md)
+
+- National. FRUS 1961-63, IX, doc. 144 (Funari's record of the June 23 White House staff meeting on aid and the balance of payments; in its notes the June 20 memorandum of Kennedy to Dillon and Hamilton, the June 28 memorandum of Dungan to Hamilton, the July 6 meeting with the President): on no reading list, not read; `sources/frus-text/1962-06.json.xz`: cal.1962-06-21.foreign-aid.
