@@ -104,6 +104,8 @@ STYLE
     marks as a line prints one (a life of him is no title where the line has "Robert Kennedy"). A periodical's title is
     none, since a paper of the time may be what the line tells of; a news digest's is (_DIGESTS). A name the line held
     before as often is not the patch's. The tag ok:names-source silences an entry.
+22. A line the patch adds or changes that says other matters are "told apart" (check.POINTER) is refused: it speaks of
+    our own division of the record, and the parts print under the entry (the owner, Dec. 29, 2026).
 """
 import collections
 import os
@@ -310,6 +312,12 @@ def check(series, path, legacy=False, tags=None):
             msg = docnumber.new_finding(dn_before.get(eid), hit[2])
             if msg:
                 errors.append(f"{eid}: {msg} [{docnumber.RULE}]")
+    for eid in touched:                                   # STYLE 22
+        hit = series.get(eid)
+        if hit and lst is not None and hit[0] is lst and hit[2].get("c") != sbefore.get(eid, (None,))[0] \
+                and chk.POINTER.search(str(hit[2].get("c") or "")):
+            errors.append(f"{eid}: its line says other matters are \"told apart\": take the words out, or name the "
+                          "matters in plain words [told-apart]")
     errors += name_tag_errors(series, lst, nbefore, kbefore)  # STYLE 13
     warnings += untagged_warnings(series, ops, lst, ubefore)  # STYLE 14
     for eid in touched:                                   # STYLE 20, 21
