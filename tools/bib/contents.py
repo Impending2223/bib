@@ -24,7 +24,7 @@ STYLE (the owner's rules, Oct. 21, 2026):
  1. The months in a grid: a year cell spanning the year's rows, then six months a row, Jan to Jun and Jul to Dec, each
     month its three-letter form ("Sep", not "Sept.": here only; the Bluebook's forms elsewhere), linked to its section,
     the section's own title on hover; the year linked to its heading over its first month (daybook.py, STYLE 17). A month the page does not hold leaves its cell empty and the columns stand. A year
-    takes only the rows it has months in (1969: one row; 1972, Mar.-Aug.: two). A year not following the one before
+    takes only the rows it has months in (1969: one row; 1972, Jan.-Aug.: two). A year not following the one before
     (1969, then the primary seasons of 1972) takes a little space above. January 1966 is two sections (196601, Jan. 1-9;
     196601b, from the session's opening), one cell: the first's. The threads section keeps its place, first,
     a line of its own in the contents' type.

@@ -152,7 +152,7 @@ def test_lock(here):
 def steps(here, monkeypatch):
     """The five steps stubbed: each call recorded, each step's exit status set by the test."""
     calls, rc = [], {}
-    for step, fn in (("readme", "cmd_readme"), ("check", "cmd_check"), ("build", "cmd_build"), ("pages", "cmd_pages"),
+    for step, fn in (("tidy", "cmd_tidy"), ("readme", "cmd_readme"), ("check", "cmd_check"), ("build", "cmd_build"), ("pages", "cmd_pages"),
                      ("links", "cmd_links")):
         monkeypatch.setattr(cli, fn, lambda series, a, step=step: calls.append(step) or rc.get(step, 0))
     return calls, rc
@@ -166,14 +166,14 @@ def test_prcheck_starts_at_the_first_step_not_passed(steps, capsys):
     calls, rc = steps
     rc["build"] = 1                                                     # killed, or failed
     assert prcheck("fp1") == 1
-    assert calls == ["readme", "check", "build"]
+    assert calls == ["tidy", "readme", "check", "build"]
     assert "prcheck: build failed" in capsys.readouterr().out
     rc["build"] = 0
     calls.clear()
     assert prcheck("fp1") == 0
     assert calls == ["build", "pages", "links"]                        # readme and check passed on these inputs
     out = capsys.readouterr().out
-    assert "prcheck: readme: passed on these inputs at" in out and "all five steps passed" in out
+    assert "prcheck: readme: passed on these inputs at" in out and "all six steps passed" in out
     calls.clear()
     assert prcheck("fp1") == 0 and calls == []                          # all passed: nothing again
     assert prcheck("fp2") == 0 and calls == list(cli.PRSTEPS)          # other inputs: every step
@@ -186,7 +186,7 @@ def test_prcheck_a_step_again_and_all_after_it(steps):
     rc["pages"] = 1
     assert prcheck("fp1") == 1
     rec = runstate.read_json("prcheck.json")
-    assert {s: r["result"] for s, r in rec["steps"].items()} == {"readme": "passed", "check": "passed",
+    assert {s: r["result"] for s, r in rec["steps"].items()} == {"tidy": "passed", "readme": "passed", "check": "passed",
                                                                  "build": "passed", "pages": "failed"}
     rc["pages"] = 0
     calls.clear()
@@ -196,8 +196,8 @@ def test_prcheck_a_step_again_and_all_after_it(steps):
 def test_prcheck_a_killed_step_is_run_again(steps):
     calls, rc = steps
     runstate.write_json("prcheck.json", {"fingerprint": "fp1", "steps": {
-        "readme": {"result": "passed", "ended": "x"}, "check": {"result": "passed", "ended": "x"},
-        "build": {"result": "running", "started": "x", "pid": 1}}})       # the record a kill leaves
+        "tidy": {"result": "passed", "ended": "x"}, "readme": {"result": "passed", "ended": "x"},
+        "check": {"result": "passed", "ended": "x"}, "build": {"result": "running", "started": "x", "pid": 1}}})       # the record a kill leaves
     assert prcheck("fp1") == 0 and calls == ["build", "pages", "links"]
 
 
