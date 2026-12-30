@@ -7528,6 +7528,11 @@ Each awaits a source that gives its time; the book gives none.
 
 ## FRUS documents of Jan. 13-15, 1962 (frus-1962-01-5; notes/book-checks/frus-1962-01-5-sonnet.md)
 
-- cal.1962-01-16.testing-2, cal.1962-01-05.testing: the Bethe report and Macmillan's letter of Jan. 5 are in the volume's Supplement; not read (FRUS 1961-63, VII, doc. 121 and doc. 119 n.1).
+- cal.1962-01-05.testing: Macmillan's letter of Jan. 5 is in the volume's Supplement; not read (FRUS 1961-63, VII, doc. 119 n.1).
 - cal.1962-01-13.vietnam-2: the text of JCSM-33-62 in United States-Vietnam Relations, Book 12, 448-454 (FRUS 1961-63, II, doc. 21).
 - cal.1962-01-12.latin-america-brazil, cal.1962-01-13.latin-america-brazil: what Dantas said on Jan. 12; Valle's and Campos's full names (FRUS 1961-63, XII, doc. 134).
+
+## FRUS documents of Jan. 16-17, 1962 (frus-1962-01-6; notes/book-checks/frus-1962-01-6-sonnet.md)
+
+- cal.1962-01-17.congo: State's telegram 1208 to Léopoldville, the preparatory work FRUS 1961-63, XX, doc. 192 asks to have finished, not reached (cited at XX, doc. 185 n.3).
+- The other records behind "To check:" in this run's entries are in the witness registry, open ("not held" or "not found").
