@@ -1,0 +1,156 @@
+patch: merge-frus-1962-02-1-fix
+by: Claude (merger of frus-1962-02-1-sonnet), 2026-12-30
+ops:
+- edit:
+    id: cal.1962-01-17.vietnam
+    base: 30c5b3ae
+    set:
+      n: '[FRUS 1961–63, II, doc. 25](https://history.state.gov/historicaldocuments/frus1961-63v02/d25) (telegram
+        from Honolulu over Nolting''s name, Eyes Only for Rusk; a note on it gives U. Alexis Johnson action and
+        no other distribution, pending his recommendations to Rusk; the letter was never submitted to the President
+        (n.1)). [FRUS 1961–63, II, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v02/d40) (Rusk’s
+        letter of Jan. 20 in it, on the message, and n.2: Nolting’s telegram 993 of Feb. 1). Made public: FRUS 1961–63,
+        II (1990). To check: Nolting''s interview of June 1, 1984, Office of the Historian (cited by FRUS 1961–63,
+        II, doc. 25, n.3). Names: Nolting, Kennedy, Rusk, McNamara.'
+- edit:
+    id: cal.1962-01-28.soviet-union-2
+    base: bb87440c
+    set:
+      c: 'Paris, night, the cocktail party at Minister Cecil Lyon''s, with Mowinkle and Hedges of USIS and Kondrashev,
+        the Soviet press attaché. Salinger and Kharlamov, as agreed, say nothing of the television exchange. Kharlamov
+        denies a Kremlin crisis, Khrushchev having vacationed and Mikoyan been in Africa; calls Molotov "a political
+        cadaver"; and says Molotov will not return to Vienna, a report born of a ticket someone there bought him:
+        Molotov remains in Moscow. Baraduc of the French Foreign Office, who had tipped the press, eavesdrops and
+        quarrels with Kharlamov over the expulsions of correspondents, unhappy at the barring of Sascha Simon of
+        Le Figaro from the USSR; Kharlamov answers that exclusions are not only Communist, citing French government
+        statements on excluding NBC''s John Rich from Paris. By Salinger''s account.'
+      n: '[FRUS 1961–63, V, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v05/d151) (Salinger
+        to Kennedy, Feb. 1; the first meeting). [[w.salinger-with-kennedy]], 211. Made public: [[w.salinger-with-kennedy]]
+        (1966); FRUS 1961–63, V (1998). Check: the day. Check: [[w.ddf-1962]], I, no. 27, 64 n.3, dates a Salinger–Kharlamov
+        meeting in Paris Jan. 29; perhaps another occasion than this one. See [[cal.1962-01-28.soviet-union]]. Names:
+        Lyon, Mowinkle, Hedges, Kondrashev, Salinger, Kharlamov, Khrushchev, Mikoyan, Molotov, Baraduc, Simon, Rich.'
+    kind: expand
+- add-words:
+    id: cal.1962-02-01.vietnam
+    after: end
+    words: 'U. Alexis Johnson reports on Thailand: insurgency a potential, not actual, threat within a broad political
+      and economic problem, the projected U.S. program a workable long-term answer, the Northeast needing quicker
+      steps, some under way. Thailand has fears about SEATO, is uneasy with Cambodia, and is basically stable and
+      fiscally fairly conservative.'
+    text: '[FRUS 1961–63, XXIII, doc. 426](https://history.state.gov/historicaldocuments/frus1961-63v23/d426) (minutes
+      drafted by Parrott; present: Taylor, Johnson, Gilpatric, Parker, Helms, and for items 1 and 2 Hamilton, Bundy,
+      Harriman and Heinz; Hilsman’s report is FRUS 1961–63, II, 73–90).'
+- names:
+    id: cal.1962-02-01.vietnam
+    add:
+    - Johnson
+    - Taylor
+    - Gilpatric
+    - Helms
+    - Hamilton
+    - Bundy
+    - Harriman
+    - Heinz
+    tags: []
+- check:
+    id: cal.1962-02-01.vietnam
+    text: 'Check: the Johnson who reported; the persons list of FRUS gives Briard P. Johnson.'
+- edit:
+    id: cal.1962-02-01.vietnam
+    base: ec203740
+    set:
+      also:
+      - defense
+      - intelligence
+      - thailand
+- edit:
+    id: cal.1962-02-03.vietnam-2
+    base: b0397c7a
+    unset:
+    - also
+- edit:
+    id: cal.1962-02-03.vietnam-3
+    base: c2e53ee2
+    unset:
+    - also
+- edit:
+    id: cal.1962-02-03.vietnam-4
+    base: e947ca10
+    unset:
+    - also
+- edit:
+    id: cal.1962-02-03.vietnam-operations
+    base: 3cca4991
+    unset:
+    - also
+- edit:
+    id: cal.1962-02.testing-5
+    base: 86c8e0e8
+    set:
+      also:
+      - defense-missiles
+- edit:
+    id: cal.1962-02-03.laos-2
+    base: 72c7912c
+    set:
+      when: Feb. 3
+      time_range:
+      - 1962-02-03T03:00Z
+      - 1962-02-03T09:00Z
+      time_band: morning
+      time_zone: Europe/Moscow
+      n: '[FRUS 1961–63, V, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v05/d148) (Moscow
+        telegram 2109, Feb. 3). Made public: FRUS 1961–63, V (1998). [FRUS 1961–63, XXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1961-63v24/d287)
+        dates it Feb. 3 and has the talk that morning. See [[cal.1962-02-01.laos-2]]. Names: Thompson, Pushkin.'
+    kind: correct
+- add-words:
+    id: cal.1962-02-01.laos-2
+    after: end
+    words: The attacks endanger the negotiations between the Princes; the U.S. cannot put strong enough pressure
+      on Boun Oum and Phoumi to negotiate in good faith while their forces are under attack.
+    text: '[FRUS 1961–63, XXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1961-63v24/d287) (n.1:
+      circular telegram 1348).'
+- add-words:
+    id: cal.1962-02-03.laos-2
+    after: end
+    words: 'Pushkin calls Nam Tha merely a reply to Royal Lao offensive actions, unconnected with the Princes''
+      negotiations: Phoumi launches actions whenever progress looms, as U.S. military on the spot must know; Moscow
+      wants the cease-fire strictly kept, but Phoumi understands only greater force, breaks agreements as soon as
+      made and refused to negotiate even before Nam Tha; Chiang Kai-shek''s troops remain despite the U.S. undertaking.
+      Thompson: initiatives from the other side are known; pressing the Lao government during a publicized offensive
+      is hard. Pushkin: U.S. means are far greater than it appears to realize, citing the $4 million check to get
+      Boun Oum to Geneva. Thompson hopes for Soviet help; Pushkin, already helped possibly more than they should,
+      gives no undertaking, though Thompson believes the public-opinion argument impressed him. Roberts is to see
+      Pushkin next.'
+    text: '[FRUS 1961–63, XXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1961-63v24/d287) (Moscow
+      telegram 2109).'
+- add-words:
+    id: cal.1962-01-29.soviet-union
+    after: end
+    words: Laos and the jamming of the Voice of America are argued.
+    text: '[FRUS 1961–63, V, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v05/d151).'
+- add-words:
+    id: cal.1962-02-02.testing-3
+    after: end
+    words: The effects tests are described.
+    text: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d79).'
+- names:
+    id: cal.1962-02-03.laos-2
+    add:
+    - Chiang
+    - Phoumi
+    - Boun Oum
+    - Roberts
+    tags:
+    - name:chiang-kai-shek
+    - name:phoumi-nosavan
+    - name:boun-oum-na-champassak
+    - name:frank-k-roberts
+- names:
+    id: cal.1962-02-01.laos-2
+    add:
+    - Boun Oum
+    - Phoumi
+    tags:
+    - name:boun-oum-na-champassak
+    - name:phoumi-nosavan
