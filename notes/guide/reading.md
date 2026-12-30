@@ -138,6 +138,7 @@ A source is cited for the whole line or for a part of it (C25).
 - Name a part by its words: `cite: {id, item, on: 'first words … last words'}`. The words as the line has them, found in the line once: a short part whole, a long one by its first and last words with three dots between.
 - A part begins where a sentence or a semicolon clause begins and ends where one ends; never inside a quotation, parentheses or brackets.
 - With no `on:`, the source is for the whole line as it stands when the patch merges.
+- When you add a sentence, tie every source already on the entry to the part it supports, with `src: {id, row: '…', on: '…'}`; a source the map shows as `?` is tied to nothing, and the page prints it as the last sentence's.
 - A source for the date, the hour or the place names the field: `on: date`, `on: time`, `on: place`.
 - `primary`, `variant` and `src` take `on:` the same way.
 
