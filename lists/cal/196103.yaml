@@ -377,9 +377,15 @@ entries:
     place: washington
     thread: congo
     also: [egypt]
-    c: Kennedy replies to Nasser's letter on the Congo.
-    n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (n.2); [FRUS 1961–63, XVII, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v17/d58) (n.3). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-20.congo-10]]. Names: Kennedy, Nasser.'
-    tags: [name:kennedy-john-f, name:nasser-gamal-abdel, a:polity:zr]
+    c: 'Kennedy replies to Nasser''s letter on the Congo.{1} To Nasser, who has written reproaching the American government for the part he is sure it had in Lumumba''s murder, Kennedy writes: "Political assassination ... should be ... vigorously investigated and condemned."{2}'
+    n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (n.2); [FRUS 1961–63, XVII, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v17/d58) (n.3). [[w.schlesinger-robert-kennedy-and-his]], 490 and n.81 (Heikal dates the letter Mar. 2). Made public: FRUS 1961–63, XVII (1994). Check: whether the letter quoted by Schlesinger from Heikal, dated Mar. 2, is this reply. See [[cal.1961-02-20.congo-10]]. Names: Kennedy, Nasser, Lumumba.'
+    src:
+      c: 4304be6a
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v17/d9: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v17/d58: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 490 and n.81: 2'
+    tags: [name:kennedy-john-f, name:nasser-gamal-abdel, a:polity:zr, name:lumumba-patrice]
   - id: cal.1961-03-01.africa-algeria-morocco
     when: By Mar. 1
     date: '1961-03-01'
@@ -18684,6 +18690,14 @@ entries:
     c: 'Khrushchev: Siberia cannot meet its tasks without machines and power; better lorries; revise egg and meat plans, feed them on maize; milking machines; more limestone, phosphorite, peat and potash, microbiology the future; vitamin B12, beans, seed, irrigation; criticize Williams''s grass system but recommend; move agricultural institutes out of big cities, train irrigators; building lags, two years'' housing plan missed; make pipes from Kazakhstan''s asbestos.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 496 (Malin''s notes). Made public: 2003. Names: Khrushchev. Check: the place.'
     tags: [name:khrushchev-nikita-s, polity:ussr, a:place:siberia, a:place:kazakhstan]
+  - id: cal.1961-03-25.press
+    when: Mar. 25
+    date: '1961-03-25'
+    thread: press
+    also: [goldwater]
+    c: '*Business Week*: the most sought-after man on Capitol Hill for speaking used to be a glamorous liberal Senator named John F. Kennedy; "Today he is a glamorous, conservative senator named Barry Goldwater." *Conscience of a Conservative* at three-quarters of a million copies.'
+    n: '[[w.perlstein-before-the-storm]], 139. Names: Kennedy, Goldwater.'
+    tags: [name:kennedy-john-f, name:goldwater-barry-m]
   - id: cal.1961-03-26.laos
     when: Mar. 26
     date: '1961-03-26'
@@ -19621,13 +19635,15 @@ entries:
     date: '1961-03-28'
     thread: robert-kennedy
     also: [civil-rights-the-executive]
-    c: 'Robert Kennedy to Peter Maas, *Look*, "Robert Kennedy Speaks Out": "I don''t think we would ever come to the point of sending troops. ... I cannot conceive of this administration''s letting such a situation deteriorate to that level."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 294. To check: [[w.maas-robert-kennedy-speaks-out]] (cited by [[w.schlesinger-robert-kennedy-and-his]], 294 n.39). Check: the issue''s date. Names: Robert Kennedy.'
+    c: 'Robert Kennedy to Peter Maas, *Look*, "Robert Kennedy Speaks Out": "I don''t think we would ever come to the point of sending troops. ... I cannot conceive of this administration''s letting such a situation deteriorate to that level."{1} The law, especially in criminal cases, "favors the rich man over the poor" in bail, the cost of counsel, appeals and so on.{2} "Too much power scares me, whether we find it in a trade union or in a corporation."{3}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 294; [[w.schlesinger-robert-kennedy-and-his]], 392; [[w.schlesinger-robert-kennedy-and-his]], 401. To check: [[w.maas-robert-kennedy-speaks-out]] (cited by [[w.schlesinger-robert-kennedy-and-his]], 294 n.39). Check: the issue''s date. Names: Robert Kennedy.'
     src:
-      c: 844e48b0
+      c: b6778cbf
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 294: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 294 n.39: all'
+        - 'w.schlesinger-robert-kennedy-and-his 294: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 294 n.39: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 392: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 401: 3'
     tags: [name:kennedy-robert-f]
   - id: cal.1961-03-28.berlin-and-vienna
     when: Mar. 28
@@ -21529,13 +21545,14 @@ entries:
     at: before 1961-03-20
     thread: conservative-movement
     also: [peace-corps]
-    c: A national conference on the Peace Corps. Young Americans for Freedom's members arrive unannounced and spread through its discussion groups; a front of theirs, the Committee for an Effective Peace Corps, no mention of YAF. By Hayden's account.
-    n: '[[w.kabaservice-rule-and-ruin]], 50–51. Check the day and place: Kabaservice, "a spring 1961 meeting." To check: [[w.hayden-reunion]], 334 (cited by [[w.kabaservice-rule-and-ruin]], 51 n.63). Names: Hayden.'
+    c: A national conference on the Peace Corps. Young Americans for Freedom's members arrive unannounced and spread through its discussion groups; a front of theirs, the Committee for an Effective Peace Corps, no mention of YAF. By Hayden's account.{1} The conference the National Student Association's, "Youth Service Abroad," three hundred delegates in Washington. Eight YAF operatives under Schuchman, a mimeograph nearby, work up a show of support for calling it the Anti-Communist Freedom Corps and screening every volunteer for his anticommunism; YAF monopolizes the microphones.{2}
+    n: '[[w.kabaservice-rule-and-ruin]], 50–51; [[w.perlstein-before-the-storm]], 109. Check the day and place: Kabaservice, "a spring 1961 meeting." To check: [[w.hayden-reunion]], 334 (cited by [[w.kabaservice-rule-and-ruin]], 51 n.63). Names: Hayden, Schuchman.'
     src:
-      c: 876c496d
+      c: 2ebe0854
       rows:
-        - 'w.kabaservice-rule-and-ruin 50–51: all'
-    tags: [name:hayden-tom]
+        - 'w.kabaservice-rule-and-ruin 50–51: 1'
+        - 'w.perlstein-before-the-storm 109: 2'
+    tags: [name:hayden-tom, name:robert-schuchman]
   - id: cal.1961-03.transition-and-staff
     when: Mar.
     date: 1961-03

@@ -91,13 +91,14 @@ entries:
     when: June 1
     date: '1961-06-01'
     thread: latin-america-dominican-republic
-    c: 'Robert Kennedy dictates four pages of notes on the Dominican Republic: "The great problem now is that we don''t know what to do because we don''t (sic) what the situation is and this shouldn''t be true, particularly when we have known that this situation was pending for some period of time."{1} Several high-level meetings on the crisis follow in Washington, Kennedy, Johnson, Rusk, McNamara and Robert Kennedy among those attending; a State memorandum of June 1 has the passing of carbines discussed at one.{2}'
-    n: '[[w.sen-church-alleged-assassination-plots]], 214–15 (the notes quoted; the report finds no concern in them for the propriety of the American part; a State memorandum for the files of June 1 records the meetings of the days after the killing, with Kennedy, Johnson, Rusk, McNamara and Robert Kennedy); [[w.sen-church-alleged-assassination-plots]], 214. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Notes dictated by Robert F. Kennedy, June 1, 1961; State Department memorandum for the files, June 1, 1961 (cited by [[w.sen-church-alleged-assassination-plots]], 215). See [[cal.1961-05-30.latin-america]]. Names: Robert Kennedy.'
+    c: 'Robert Kennedy dictates four pages of notes on the Dominican Republic: "The great problem now is that we don''t know what to do because we don''t (sic) what the situation is and this shouldn''t be true, particularly when we have known that this situation was pending for some period of time."{1} Several high-level meetings on the crisis follow in Washington, Kennedy, Johnson, Rusk, McNamara and Robert Kennedy among those attending; a State memorandum of June 1 has the passing of carbines discussed at one.{2} Also: "We had been in contact with some of the generals who were anti-Trujillo. They had been asking for some arms and it had been decided in the last week or so that we wouldn''t furnish them. I was quite surprised that the extent of their requests were for sub-machine guns. ... We still don''t know how much popular support this anti-Trujillo group has. We don''t know who is involved in it; we have at the present time no contact of any kind with them; we haven''t received a report from the consul indicating that he has any contact with them."{3}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 214–15 (the notes quoted; the report finds no concern in them for the propriety of the American part; a State memorandum for the files of June 1 records the meetings of the days after the killing, with Kennedy, Johnson, Rusk, McNamara and Robert Kennedy); [[w.sen-church-alleged-assassination-plots]], 214; [[w.schlesinger-robert-kennedy-and-his]], 492 and n.86. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Notes dictated by Robert F. Kennedy, June 1, 1961; State Department memorandum for the files, June 1, 1961 (cited by [[w.sen-church-alleged-assassination-plots]], 215). See [[cal.1961-05-30.latin-america]]. Names: Robert Kennedy.'
     src:
-      c: b74e0292
+      c: 6e9cd194
       rows:
         - 'w.sen-church-alleged-assassination-plots 214–15: ?'
         - 'w.sen-church-alleged-assassination-plots 214: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 492 and n.86: 3'
     tags: [name:kennedy-robert-f, a:polity:do, a:place:washington]
   - id: cal.1961-06-01.vietnam-hanoi
     when: June 1
@@ -789,6 +790,14 @@ entries:
     c: The Embassy tells Taipei's Foreign Ministry that the United States is opening talks in Moscow on possible diplomatic relations with Outer Mongolia.
     n: '[FRUS 1961–63, XXII, doc. 32](https://history.state.gov/historicaldocuments/frus1961-63v22/d32) (n.3). Made public: FRUS 1961–63, XXII (1996).'
     tags: [a:place:taipei, a:polity:us, a:place:moscow, a:polity:mn]
+  - id: cal.1961-06-01.cuba
+    when: June 1
+    date: '1961-06-01'
+    thread: cuba
+    also: [robert-kennedy, latin-america]
+    c: 'Robert Kennedy dictates: "The Cuba matter is being allowed to slide. Mostly because nobody really has the answer to Castro." Not many are ready to send American troops now, but maybe that is the answer. Bowles has not contributed a great deal; he had thought John Connally would do as Assistant Secretary of State for Latin America, not an expert but a man of action.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 472–73. To check: Robert F. Kennedy, memorandum dictated June 1, 1961, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 473 n.18). See [[cal.1961-04-19.cuba-5]]. Names: Robert Kennedy, Castro, Bowles, Connally.'
+    tags: [name:kennedy-robert-f, name:castro-fidel, name:bowles-chester, name:connally-john]
   - id: cal.1961-06-02.opinion
     when: June 2
     date: '1961-06-02'
@@ -3430,6 +3439,34 @@ entries:
         - 'w.civil-rights-rules-hearings-hr-7152 398: 3'
         - 'w.sen-church-final-report-book-ii 41 n.82, n.86, 48 n.127: 2'
     tags: [name:william-kunstler, name:black-hugo-l]
+    conflict:
+      - field: n
+        ours: '[[w.civil-rights-rules-hearings-hr-7152]], 398; [[w.sen-church-final-report-book-ii]], 41 n.82, n.86, 48 n.127. See [[cal.1961-01-23.court]]. Kennedy had to decide whether to enforce registration. Names: Kunstler, Black.'
+        theirs: '[[w.civil-rights-rules-hearings-hr-7152]], 398; [[w.schlesinger-robert-kennedy-and-his]], 436 (the Internal Security Act upheld and its passport bar brought into play). See [[cal.1961-01-23.court]]. Kennedy had to decide whether to enforce registration. Names: Kunstler, Black.'
+        base: '[[w.civil-rights-rules-hearings-hr-7152]], 398. See [[cal.1961-01-23.court]]. Kennedy had to decide whether to enforce registration. Names: Kunstler, Black.'
+        from: git merge lists/cal/196106.yaml
+      - field: src
+        ours:
+          c: 0311d5ba
+          rows:
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367001/usrep367001.pdf: 1'
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367203/usrep367203.pdf: 1'
+            - 'w.civil-rights-rules-hearings-hr-7152 398: 3'
+            - 'w.sen-church-final-report-book-ii 41 n.82, n.86, 48 n.127: 2'
+        theirs:
+          c: 0311d5ba
+          rows:
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367001/usrep367001.pdf: 1'
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367203/usrep367203.pdf: 1'
+            - 'w.civil-rights-rules-hearings-hr-7152 398: 3'
+            - 'w.schlesinger-robert-kennedy-and-his 436: ?'
+        base:
+          c: 0311d5ba
+          rows:
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367001/usrep367001.pdf: 1'
+            - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep367/usrep367203/usrep367203.pdf: 1'
+            - 'w.civil-rights-rules-hearings-hr-7152 398: 3'
+        from: git merge lists/cal/196106.yaml
     time_range:
       - 1961-06-05T13:00Z
       - 1961-06-05T21:00Z
@@ -8481,10 +8518,10 @@ entries:
     date: '1961-06-13'
     place: washington
     thread: cuba
-    c: The Cuba Study Group reports.{1} Blame shared;{2} the CIA's covert role to be reduced;{3} the Joint Chiefs to advise on such operations.{4}
-    n: '[FRUS 1961–63, VIII, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v08/d33) (n.1: NSAM 56''s paragraph drawn from the report''s Recommendation No. 3). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231) (Memorandum No. 1 from the Cuba Study Group to the President, June 13, 1961). FRUS 1961–63, X, docs. [230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230), [233](https://history.state.gov/historicaldocuments/frus1961-63v10/d233), [234](https://history.state.gov/historicaldocuments/frus1961-63v10/d234). Memorandum from Taylor to the President. [[w.poole-joint-chiefs-of-staff]], 117–18 (the report; the Chiefs'' share); [[w.bissell-reflections-of-a-cold]], 192–93 (the "proximate cause," shortage of ammunition); [[w.thomas-robert-kennedy]], 125 (the report: "There can be no long-term living with Castro"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 186–88; [[w.taylor-swords-and-plowshares]], 186, 190–92 (the report, June 13, a single copy; its conclusions: a failure of government, the operation too large to be covert, to have gone to Defense; the Chiefs to answer for the cold war as for war); [[w.reeves-president-kennedy]], 180–81 (the report received June 13; its conclusion on the organization of the Executive); [[w.schlesinger-robert-kennedy-and-his]], 448 (the report''s conclusion: the Eisenhower administration should have seen by November 1960 that the American hand could not be kept secret and made the project an overt operation under Defense, or abandoned it; Taylor: the cancelled air strike not decisive; not the day, the shared blame, the CIA''s role or the Chiefs'' advising); [[w.sen-church-alleged-assassination-plots]], 121, 135 (the "Taylor Report," issued June 13, 1961, makes no mention of the assassination plot; its conclusion that "there can be no long-term living with Castro as a neighbor" and its recommendation that the Cuban situation be "reappraised"; not B–D); [[w.aapd-1961]], no. 164, 738 n.10. [[w.jones-bay-of-pigs]], 146–48 (the findings; the recommendations). To check: [[w.operation-zapata]].'
+    c: 'The Cuba Study Group reports.{1} Blame shared;{2} the CIA''s covert role to be reduced;{3} the Joint Chiefs to advise on such operations.{4} The Group: "There can be no long-term living with Castro as a neighbor"; either wait for time and discontent to end the threat or act to force the regime''s removal, "neither ... attractive", its own leaning to action, mindful of the Cold War''s wider setting. It asks a governmentwide reorganization: "We are in a life and death struggle"; a national emergency considered, treaties and emergency powers reviewed, a strategic resources group over "critical" situations. Kennedy rejects nearly all; Rusk sees Taylor bidding for control of foreign policy; Robert Kennedy endorses it.{5}'
+    n: '[FRUS 1961–63, VIII, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v08/d33) (n.1: NSAM 56''s paragraph drawn from the report''s Recommendation No. 3). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231) (Memorandum No. 1 from the Cuba Study Group to the President, June 13, 1961). FRUS 1961–63, X, docs. [230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230), [233](https://history.state.gov/historicaldocuments/frus1961-63v10/d233), [234](https://history.state.gov/historicaldocuments/frus1961-63v10/d234). Memorandum from Taylor to the President. [[w.poole-joint-chiefs-of-staff]], 117–18 (the report; the Chiefs'' share); [[w.bissell-reflections-of-a-cold]], 192–93 (the "proximate cause," shortage of ammunition); [[w.thomas-robert-kennedy]], 125 (the report: "There can be no long-term living with Castro"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 186–88; [[w.taylor-swords-and-plowshares]], 186, 190–92 (the report, June 13, a single copy; its conclusions: a failure of government, the operation too large to be covert, to have gone to Defense; the Chiefs to answer for the cold war as for war); [[w.reeves-president-kennedy]], 180–81 (the report received June 13; its conclusion on the organization of the Executive); [[w.schlesinger-robert-kennedy-and-his]], 448 (the report''s conclusion: the Eisenhower administration should have seen by November 1960 that the American hand could not be kept secret and made the project an overt operation under Defense, or abandoned it; Taylor: the cancelled air strike not decisive; not the day, the shared blame, the CIA''s role or the Chiefs'' advising); [[w.sen-church-alleged-assassination-plots]], 121, 135 (the "Taylor Report," issued June 13, 1961, makes no mention of the assassination plot; its conclusion that "there can be no long-term living with Castro as a neighbor" and its recommendation that the Cuban situation be "reappraised"; not B–D); [[w.aapd-1961]], no. 164, 738 n.10. [[w.jones-bay-of-pigs]], 146–48 (the findings; the recommendations); [[w.schlesinger-robert-kennedy-and-his]], 459, 473. To check: [[w.operation-zapata]]. Names: Castro, Kennedy, Rusk, Taylor, Robert Kennedy.'
     src:
-      c: 8903a49e
+      c: 598a1654
       rows:
         - 'w.poole-joint-chiefs-of-staff 117–18: 1, 2'
         - 'via w.poole-joint-chiefs-of-staff 118 n.45: 1, 2'
@@ -8501,11 +8538,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d230: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d233: 2'
         - 'w.aapd-1961 no. 164, 738 n.10: 1, 2, 3, 4'
+        - 'w.schlesinger-robert-kennedy-and-his 459, 473: 5'
     gloss:
       title: Commentary
       text:
         - 'Gordon Gray (September 1970, to Jackson): the reservations Dulles had about the report probably concerned its want of an adequate discussion of the airstrikes and of air cover; air cover had been understood since the planning began in 1960 to be essential to success, and Taylor, he thinks, left it out because it was so sensitive ([[w.jackson-allen-welsh-dulles-as]], 144–45).'
-    tags: [a:polity:cu]
+    tags: [a:polity:cu, name:castro-fidel, name:kennedy-john-f, name:rusk-dean, name:taylor-maxwell, name:kennedy-robert-f]
     short: the Taylor inquiry
     time_range:
       - 1961-06-13T13:00Z
@@ -14738,12 +14776,13 @@ entries:
     date: '1961-06-23'
     thread: goldwater
     also: [elections-1964]
-    c: '*Time*: Goldwater "the hottest political figure this side of Jack Kennedy"; since March more than 650 written invitations to speak, 800 letters a day. On the Presidency: "I have no plans for it. I have no staff for it, no program for it and no ambition for it."'
-    n: '[[w.white-suite-3505]], 31. To check: *Time*, June 23, 1961. Names: Goldwater.'
+    c: '*Time*: Goldwater "the hottest political figure this side of Jack Kennedy"; since March more than 650 written invitations to speak, 800 letters a day. On the Presidency: "I have no plans for it. I have no staff for it, no program for it and no ambition for it."{1} The cover line "Salesman for a Cause." His column, in 26 newspapers in April, in 104 by summer; "goldwater in 1964" bumper stickers appear, "in 1864" soon after.{2}'
+    n: '[[w.white-suite-3505]], 31; [[w.perlstein-before-the-storm]], 139. To check: *Time*, June 23, 1961. Names: Goldwater.'
     src:
-      c: a91f5a93
+      c: b1a71d53
       rows:
-        - 'w.white-suite-3505 31: all'
+        - 'w.white-suite-3505 31: 1'
+        - 'w.perlstein-before-the-storm 139: 2'
     tags: [name:goldwater-barry-m]
   - id: cal.1961-06-23.economy-gold
     when: June 23–29
@@ -20658,12 +20697,13 @@ entries:
     at: after 1961-06-13
     thread: cuba
     also: [robert-kennedy]
-    c: 'After the Taylor inquiry, Robert Kennedy: "We will take action against Castro. It might be tomorrow, it might be in five days or ten days, or not for months. But it will come."'
-    n: '[[w.thomas-robert-kennedy]], 125. To check: [[w.reeves-president-kennedy]], 181 (cited by [[w.thomas-robert-kennedy]], 125). See [[cal.1961-06-13.cuba]]. Names: Robert Kennedy, Castro. Check: the day and the hearer.'
+    c: 'After the Taylor inquiry, Robert Kennedy: "We will take action against Castro. It might be tomorrow, it might be in five days or ten days, or not for months. But it will come."{1} Robert Kennedy, in notes after the Cuba Study Group meetings of May 24 and June 11: "[we] never would have tried this operation" had they known Castro''s forces were as good as they were and would fight.{2}'
+    n: '[[w.thomas-robert-kennedy]], 125; [[w.schlesinger-robert-kennedy-and-his]], 453. To check: [[w.reeves-president-kennedy]], 181 (cited by [[w.thomas-robert-kennedy]], 125). See [[cal.1961-06-13.cuba]]. Names: Robert Kennedy, Castro. Check: the day and the hearer.'
     src:
-      c: 0c52aa75
+      c: d69e738c
       rows:
-        - 'w.thomas-robert-kennedy 125: all'
+        - 'w.thomas-robert-kennedy 125: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 453: 2'
     tags: [name:kennedy-robert-f, name:castro-fidel]
   - id: cal.1961-06-30.berlin-and-vienna
     when: June 30
@@ -22503,3 +22543,11 @@ entries:
     c: The German mission under Schlitter visits Senegal, Niger, Dahomey and Mali.
     n: '[[w.ddf-1962]], II, no. 99, 279 n.1. Made public: [[w.ddf-1962]] (1999). To check: Paris''s telegram 605–13 to Bonn and 56–64 to Brazzaville of Jan. 27 (cited by [[w.ddf-1962]], II, 279 n.1). Names: Schlitter.'
     tags: [name:oskar-schlitter, a:polity:sn, a:polity:ne, a:polity:dy, a:polity:ml]
+  - id: cal.1961-06.press
+    when: June
+    date: 1961-06
+    thread: press
+    also: [goldwater]
+    c: 'Gore Vidal in *Life*, "A Liberal Meets Mr. Conservative": Goldwater a fascist. Vidal comes off the crank and Goldwater affable.'
+    n: '[[w.perlstein-before-the-storm]], 139. Names: Vidal, Goldwater.'
+    tags: [name:vidal-gore, name:goldwater-barry-m]
