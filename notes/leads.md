@@ -7576,3 +7576,8 @@ Each awaits a source that gives its time; the book gives none.
 - p. 585 n.: Khrushchev once told Thompson that he and his colleagues may have caused Stalin's death: no date even to the year. Brezhnev may have been conspiring against Khrushchev's life (the book points to its chapter 24).
 - To read: the Aynesworth article (Washington Times, Oct. 26, 1987) and the Leuchtenburg article (American Heritage, May-June 1990); the JFK Library and Harriman Papers items of the witness rows.
 - cal.1963-01-14.cuba-2 and cal.1963-01-01.cuba (perhaps): Castro's "vulgar pirate chief" words, probably one speech; Newsweek, Jan. 14, 1963, and the New York Times, Jan. 2, to settle.
+
+## Beschloss, The Crisis Years, pp. 603-698 (Dec. 30, 2026; notes/book-checks/beschlossg-sonnet.md)
+
+- Plates (PDF 661-676), not numbered: a caption has Khrushchev walking with Kekkonen ten days after Kennedy's murder; no calendar entry for a Soviet-Finnish meeting of early December 1963 was found.
+- To read: the witnesses of pp. 603-698: 366 new rows unread, 205 not held, 161 in closed archives; held works among them go behind "To check:" at their entries.

@@ -1584,6 +1584,9 @@ entries:
   - id: cal.1963-03-07.soviet-union
     when: Mar. 7
     date: '1963-03-07'
+    place:
+      - washington
+      - moscow
     thread: soviet-union
     also: [robert-kennedy]
     c: 'Robert Kennedy to Bolshakov in Moscow, a handwritten note: "There is still peace even though you have been gone from the United States for more than two months." He hopes Bolshakov is telling his Communist friends "what nice people we are over here."{1} He adds, "Give my best wishes to my friend Maya. Why don''t you two jump into one of those brand new luxurious jet liners and fly over and see us. She could dance, I could sing, and you could make a speech."{2}'
@@ -1595,9 +1598,6 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 527 n.130a: 1'
         - 'w.beschloss-crisis-years 573: 2'
     tags: [name:kennedy-robert-f, name:bolshakov-georgi, a:place:moscow, a:polity:us, name:maya-plisetskaya]
-    place:
-    - washington
-    - moscow
   - id: cal.1963-03-07.soviet-union-2
     when: Mar. 7
     date: '1963-03-07'
@@ -4217,18 +4217,18 @@ entries:
     c: 'San José, Kennedy''s hotel room, the night of arrival; Goodwin there with O''Donnell and Powers. Kennedy, jacket off, goes to the window to wave to the crowd in the street: "If we could only move them all to Ohio, just for the election. I might carry the damn state." Of cables from Southeast Asia: "Think of all the energy and time we''re putting in over there. This is where we should be putting our attention. It''s all going to be decided down here. ... It''s going to be the biggest foreign-policy issue in the election, Latin America."'
     n: '[[w.goodwin-remembering-america]], 221 (Goodwin''s account). See [[cal.1963-03-18.latin-america]]. Names: Kennedy, Goodwin, O''Donnell, Powers.'
     src:
-      c: 'a709a04d'
+      c: a709a04d
       rows:
-      - 'w.goodwin-remembering-america 221: ?'
+        - 'w.goodwin-remembering-america 221: ?'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, name:odonnell-kenneth-p, name:powers-david-f, city:san-jose-cr, a:place:san-jose-cr, a:place:ohio]
     time_range:
-    - 1963-03-19T02:00Z
-    - 1963-03-19T06:00Z
-    time_band: 'night'
-    time_zone: 'America/Costa_Rica'
-    range_basis: 'record'
+      - 1963-03-19T02:00Z
+      - 1963-03-19T06:00Z
+    time_band: night
+    time_zone: America/Costa_Rica
+    range_basis: record
   - id: cal.1963-03-18.latin-america-3
-    when: 'Mar. 18'
+    when: Mar. 18
     date: '1963-03-18'
     place: san-jose-cr
     thread: latin-america
@@ -4236,11 +4236,11 @@ entries:
     n: '[[w.beschloss-crisis-years]], 522 n.*. See [[cal.1963-03-18.latin-america-2]]. Names: Kennedy, Goodwin.'
     tags: [name:kennedy-john-f, name:goodwin-richard-n]
     time_range:
-    - 1963-03-19T02:00Z
-    - 1963-03-19T06:00Z
-    time_band: 'night'
-    time_zone: 'America/Costa_Rica'
-    range_basis: 'record'
+      - 1963-03-19T02:00Z
+      - 1963-03-19T06:00Z
+    time_band: night
+    time_zone: America/Costa_Rica
+    range_basis: record
   - id: cal.1963-03-18.china-leadership
     when: Mar. 18
     date: '1963-03-18'
@@ -4873,7 +4873,7 @@ entries:
     c: 'News conference: the raiders "do not have a connection with the United States Government."{1} On the test ban: "we test and test and test, and you finally get weapons which are increasingly sophisticated." "Personally I am haunted by the feeling that by 1970, unless we are successful, there may be 10 nuclear powers instead of 4, and by 1975, 15 or 20."{2} The Civil Rights Commission''s hearing in Mississippi: "any hearing that they feel advances the cause or meets their responsibility ... then they should go ahead and hold it."{3} By mid-March 4,000 more Soviet troops have left.{4}'
     n: 'The President''s News Conference, [1963 Pub. Papers 273](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=331) (Mar. 21, 1963). [[w.reeves-president-kennedy]], 311, 469 (testing, 311; the Commission, 469); [[w.dittmer-local-people]], 196 (the Commission''s hearings in Mississippi not to be delayed any longer); [[w.beschloss-crisis-years]], 583. See [[cal.1963-03-17.cuba]]. Names: Kennedy. Check: Reeves gives the first words as of the news conference of May 17, 1962 (311).'
     src:
-      c: '880da8e9'
+      c: 880da8e9
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=331: 1, 2, 3'
         - 'w.reeves-president-kennedy 311, 469: 2, 3'
@@ -5469,6 +5469,15 @@ entries:
     c: '*Pravda*: Tursun-Zade and Maksudov of the Soviet Afro-Asian Solidarity Committee, on the Moshi conference''s decisions: strengthen unity in the struggle for national independence and peace.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1131 n.9 (the editors'' note). Names: Tursun-Zade, Maksudov.'
     tags: [name:m-tursun-zade, name:l-maksudov, polity:ussr, ok:fields-place, a:place:moshi]
+  - id: cal.1963-03-23.middle-east-dimona
+    when: Mar. 23
+    date: '1963-03-23'
+    place: washington
+    thread: middle-east-dimona
+    also: [egypt]
+    c: Bundy gives the President a CIA report on "what we know at this moment on nuclear capabilities in the UAR and Israel. It is clearly not enough and we are pushing ahead on arranging for another inspection of the Israeli activities."
+    n: '[[w.beschloss-crisis-years]], 648. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Bundy to Kennedy, Mar. 23, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 648). Names: Bundy, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f]
   - id: cal.1963-03-24.foreign-aid
     when: Mar. 24
     date: '1963-03-24'
