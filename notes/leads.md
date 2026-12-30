@@ -8549,3 +8549,11 @@ Points to settle:
 - *White Knight*, 248, puts King's bricks and bottles at Norridge; the calendar has Marquette Park (variant on cal.1966-08-05.open-housing).
 - Black, 530, puts an anti-Gaullist parade earlier on May 30; the calendar's is the CGT march of May 29 (variant on cal.1968-05-29.france-2).
 - Farrell, 333, has Brock call himself Nixon's Southern chairman; Buchanan, 297, gives the post to Howard Callaway (cal.1968-08-02.elections-1968-miami-4).
+
+## Lüthi, The Sino-Soviet Split, pp. 146-245 (Dec. 30, 2026; notes/book-checks/luthia-sonnet.md, luthib-sonnet.md)
+
+- The archive documents of the notes are unread (AVPRF, SAPMO-BArch, RGANI, PAAA, AMVnR, AAN, Fondazione Istituto Gramsci, MOL): rows in the witnesses, under the entries of pp. 160-191.
+- Li Danhui on the World Federation of Trade Unions meeting at shenzhihua.net (p. 169 n. 97), not tried; concerns the `cal.1960-06` entries on the Peking council.
+- The debt of July 1960 (p. 178 n. 175): settle Wu Lengxi's figure against "Soviet-Chinese Trade Relations," Nov. 3, 1964, AVPRF, or Wang, *Zhonghua*, II, 256-58 (`cal.1960-07.china-leadership`).
+- `cal.1962.soviet-union-agriculture`: the first grain imports since the October Revolution (p. 199); Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
+- `cal.1961.soviet-union-36`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.

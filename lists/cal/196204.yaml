@@ -2396,6 +2396,9 @@ entries:
   - id: cal.1962-04-07.soviet-union
     when: Apr. 7
     date: '1962-04-07'
+    place:
+      - peking
+      - moscow
     thread: soviet-union
     also: [china-leadership, comecon]
     c: 'The Chinese Central Committee''s reply to the CPSU letter of Feb. 22 is handed to the Soviet ambassador at Peking and, the same day, by the Chinese ambassador at Moscow to the CPSU Central Committee.{1} It proposes a conference of the brother parties in five steps: CPSU–CCP talks, CPSU–Albanian talks, a meeting of the CPSU, Albania and the CCP, the twelve ruling parties, then the 81.{2} The reply refuses to stop the polemics, charges the CPSU with breaking the 1960 Statement and fostering a "cult of the party," and demands a new meeting soon.{3}'
@@ -2408,7 +2411,14 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 222: ?'
         - 'w.qian-xiangli-lishi-de-bianju 264: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 996 n.6: 3'
+        - 'w.luthi-sino-soviet-split 212: ?'
     tags: [polity:prc, vis:only:prc+ussr, a:place:peking, a:place:moscow, a:polity:al]
+    conflict:
+      - field: n
+        ours: '[[w.lengxi-shinian-lunzhan-1956-1966]], 494 (the Standing Committee settled the text in early April after a week of drafting; "formally sent" Apr. 7, to the Soviet ambassador in China and by the Chinese ambassador in the USSR to the CPSU Central Committee); [[w.brothers-in-arms]], 375 (the letter of Apr. 7: the two parties must close ranks and settle their problems in unity); [[w.guan-vietnamese-communists-relations-with]], 222 (proposing a conference to settle the differences); [[w.qian-xiangli-lishi-de-bianju]], 264; [[w.prezidium-tsk-kpss-1954]], III, 996 n.6. Made public: 1998 ([[w.brothers-in-arms]], 375, the Soviet record of Apr. 9, 1962). To check: Wu Xiuquan 伍修权, "Zai yi ci huyu xiongdi dang pingdeng xieshang xiaochu fenqi jiaqiang tuanjie" 再一次呼吁兄弟党平等协商消除分歧加强团结 ("Another appeal to the fraternal parties to consult as equals, remove differences and strengthen unity"), [[w.renmin-ribao]], [Jan. 19, 1963, 3](https://cn.govopendata.com/renminribao/1963/01/19/3/); Wu Xiuquan''s speech at the Sixth Congress of the Socialist Unity Party of Germany, Jan. 18, 1963, Peking Review no. 4, 1963 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82a); [[w.dallin-diversity-in-international-communism]] (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82b); [[w.hoxha-reflections-on-china-vol]], I, 7–29 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82d). See [[cal.1962-04-07.china-leadership]]. Check: the hour and the Chinese ambassador at Moscow are not named; the nianpu does not date the delivery.'
+        theirs: '[[w.lengxi-shinian-lunzhan-1956-1966]], 494 (the Standing Committee settled the text in early April after a week of drafting; "formally sent" Apr. 7, to the Soviet ambassador in China and by the Chinese ambassador in the USSR to the CPSU Central Committee); [[w.brothers-in-arms]], 375 (the letter of Apr. 7: the two parties must close ranks and settle their problems in unity); [[w.guan-vietnamese-communists-relations-with]], 222 (proposing a conference to settle the differences); [[w.qian-xiangli-lishi-de-bianju]], 264; [[w.prezidium-tsk-kpss-1954]], III, 996 n.6; [[w.luthi-sino-soviet-split]], 212 (the letter). Made public: 1998 ([[w.brothers-in-arms]], 375, the Soviet record of Apr. 9, 1962). To check: Wu Xiuquan''s speech at the Sixth Congress of the Socialist Unity Party of Germany, Jan. 18, 1963, Peking Review no. 4, 1963 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82a); [[w.dallin-diversity-in-international-communism]] (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82b); [[w.hoxha-reflections-on-china-vol]], I, 7–29 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82d). See [[cal.1962-04-07.china-leadership]]. Check: the hour and the Chinese ambassador at Moscow are not named; the nianpu does not date the delivery.'
+        base: '[[w.lengxi-shinian-lunzhan-1956-1966]], 494 (the Standing Committee settled the text in early April after a week of drafting; "formally sent" Apr. 7, to the Soviet ambassador in China and by the Chinese ambassador in the USSR to the CPSU Central Committee); [[w.brothers-in-arms]], 375 (the letter of Apr. 7: the two parties must close ranks and settle their problems in unity); [[w.guan-vietnamese-communists-relations-with]], 222 (proposing a conference to settle the differences); [[w.qian-xiangli-lishi-de-bianju]], 264; [[w.prezidium-tsk-kpss-1954]], III, 996 n.6. Made public: 1998 ([[w.brothers-in-arms]], 375, the Soviet record of Apr. 9, 1962). To check: Wu Xiuquan''s speech at the Sixth Congress of the Socialist Unity Party of Germany, Jan. 18, 1963, Peking Review no. 4, 1963 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82a); [[w.dallin-diversity-in-international-communism]] (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82b); [[w.hoxha-reflections-on-china-vol]], I, 7–29 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82d). See [[cal.1962-04-07.china-leadership]]. Check: the hour and the Chinese ambassador at Moscow are not named; the nianpu does not date the delivery.'
+        from: git merge lists/cal/196204.yaml
     variants:
       - unit: '1'
         witness: w.yang-shangkun-riji
@@ -6154,7 +6164,7 @@ entries:
     thread: china-united-front
     also: [soviet-union]
     c: Sixty thousand Kazakhs in three counties along the Soviet border, Tacheng, Yumin and Huocheng, start moving into the Soviet Union.{1}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 239; [[w.yang-jisheng-mubei]], II, 1174–75 (spring–summer 1962: over 60,000 border people of the counties directly under the Ili Kazakh Autonomous Prefecture and of the Tacheng district, with children, herds, tools and carts, flee to the Soviet Union; no day); [[w.dikotter-maos-great-famine]], 239 n.46, n.47 (some 64,000 had crossed into the Soviet Union by May; half the population of Tacheng marched to the border); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (in 1961–62 at least 60,000 Chinese Muslims cross the Sino-Soviet border, fleeing violence and famine); [[w.dikotter-cultural-revolution]], 209 n.7 (in 1962 more than 64,000 people, families with children among them, flee from Xinjiang across the border into the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 516 (Apr. 16: over 60,000 flee to the Soviet Union from Tacheng, Yumin and Huocheng); [[w.qian-xiangli-lishi-de-bianju]], 332 (the flight of border people from Ili and Tacheng, Apr. 22 to June 1962; some 67,000 said to have gone over to the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 438 and 466 (the Yili and Tacheng border flight of 1962 to the Soviet Union, after the first clash of Aug. 1960); [[w.qian-xiangli-lishi-de-bianju]], 137 (the flight of the border people of Ili and Tacheng, 伊、塔邊民外逃, "not long after" the conference; no day, no figure). Made public: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a for the flight). Check: the start and the number: [[w.qian-xiangli-lishi-de-bianju]], 332, dates the flights from Apr. 22 to June and gives over 67,000, "said to"; the book''s own chronology, 516, has Apr. 16 and over 60,000, as the entry does. To check: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a); [[w.dreyer-pla-and-regionalism-in]], 43–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34c); RGANI, Moscow, May 22, 1962, 5-30-401, p. 39; Ministry of Foreign Affairs Archives, Peking, May 10, 1962, 118-1100-9, pp. 71–9; RGANI, Moscow, Apr. 28, 1962, 3-18-53, pp. 2–3 and 8–12 (cited by [[w.dikotter-maos-great-famine]], 239 n.46, n.47, n.48); Political letter of the USSR embassy in the PRC for the second quarter of 1962, 37 (cited by [[w.pleshakov-nikita-khrushchev-and-sino]], 239 n.59). Check: the number; Dreyer, quoting one Chinese account, has as many as 70,000 fled ([[w.dreyer-pla-and-regionalism-in]], 43–44).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 239; [[w.yang-jisheng-mubei]], II, 1174–75 (spring–summer 1962: over 60,000 border people of the counties directly under the Ili Kazakh Autonomous Prefecture and of the Tacheng district, with children, herds, tools and carts, flee to the Soviet Union; no day); [[w.dikotter-maos-great-famine]], 239 n.46, n.47 (some 64,000 had crossed into the Soviet Union by May; half the population of Tacheng marched to the border); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (in 1961–62 at least 60,000 Chinese Muslims cross the Sino-Soviet border, fleeing violence and famine); [[w.dikotter-cultural-revolution]], 209 n.7 (in 1962 more than 64,000 people, families with children among them, flee from Xinjiang across the border into the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 516 (Apr. 16: over 60,000 flee to the Soviet Union from Tacheng, Yumin and Huocheng); [[w.qian-xiangli-lishi-de-bianju]], 332 (the flight of border people from Ili and Tacheng, Apr. 22 to June 1962; some 67,000 said to have gone over to the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 438 and 466 (the Yili and Tacheng border flight of 1962 to the Soviet Union, after the first clash of Aug. 1960); [[w.qian-xiangli-lishi-de-bianju]], 137 (the flight of the border people of Ili and Tacheng, 伊、塔邊民外逃, "not long after" the conference; no day, no figure); [[w.luthi-sino-soviet-split]], 214–16 (the flight of 67,000). Made public: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a for the flight). Check: the start and the number: [[w.qian-xiangli-lishi-de-bianju]], 332, dates the flights from Apr. 22 to June and gives over 67,000, "said to"; the book''s own chronology, 516, has Apr. 16 and over 60,000, as the entry does. To check: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a); [[w.dreyer-pla-and-regionalism-in]], 43–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34c); RGANI, Moscow, May 22, 1962, 5-30-401, p. 39; Ministry of Foreign Affairs Archives, Peking, May 10, 1962, 118-1100-9, pp. 71–9; RGANI, Moscow, Apr. 28, 1962, 3-18-53, pp. 2–3 and 8–12 (cited by [[w.dikotter-maos-great-famine]], 239 n.46, n.47, n.48); Political letter of the USSR embassy in the PRC for the second quarter of 1962, 37 (cited by [[w.pleshakov-nikita-khrushchev-and-sino]], 239 n.59). Check: the number; Dreyer, quoting one Chinese account, has as many as 70,000 fled ([[w.dreyer-pla-and-regionalism-in]], 43–44).'
     src:
       c: 776b7bea
       rows:
@@ -6170,7 +6180,8 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 332: ?'
         - 'w.qian-xiangli-lishi-de-bianju 438 and 466: ?'
         - 'w.qian-xiangli-lishi-de-bianju 137: ?'
-    tags: [polity:prc, a:place:yumin, a:polity:ussr]
+        - 'w.luthi-sino-soviet-split 214–16: ?'
+    tags: [polity:prc, a:place:yumin, a:polity:ussr, ok:fields-place]
   - id: cal.1962-04-16.china-leadership-5
     when: Apr. 16
     date: '1962-04-16'
@@ -8527,7 +8538,7 @@ entries:
     thread: china
     also: [soviet-union]
     c: Zhang Hanfu, Vice-Minister of Foreign Affairs, gives the Soviet ambassador, Chervonenko, an aide-memoire on the flight of people from the Xinjiang border. Some 20,000 people, with livestock and property, have crossed illegally into the Soviet Union; Soviet frontier authorities, against custom, neither stopped them nor told the Chinese side, and gave them reception and settlement. China expresses surprise and asks the Soviet side to take measures to restore the normal condition of the border.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 224 (Apr. 24, 1962); [[w.qian-xiangli-lishi-de-bianju]], 332–33 (the Foreign Ministry''s representation to the Soviet side: "subversion" by the Soviet authorities; a protest at the sheltering of those who crossed). Made public: 2001. Check: whether this aide-memoire is the note [[w.qian-xiangli-lishi-de-bianju]], 332–33, gives with no day, in which the Foreign Ministry charges the Soviet authorities with "subversion" and protests their sheltering of those who crossed; the line has neither word. Names: Chervonenko, Zhang Hanfu. Check: when the aide-memoire was first published.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 224 (Apr. 24, 1962); [[w.qian-xiangli-lishi-de-bianju]], 332–33 (the Foreign Ministry''s representation to the Soviet side: "subversion" by the Soviet authorities; a protest at the sheltering of those who crossed); [[w.luthi-sino-soviet-split]], 215 (the notes of Apr. 24). Made public: 2001. Check: whether this aide-memoire is the note [[w.qian-xiangli-lishi-de-bianju]], 332–33, gives with no day, in which the Foreign Ministry charges the Soviet authorities with "subversion" and protests their sheltering of those who crossed; the line has neither word. To check: "Record of Conversation with Zhang Hanfu," Apr. 24, 1962, AVPRF f. 0100, op. 55, d. 6, ll. 119–20; "Statement of the Government of the PRC," Apr. 24, 1962, d. 2, ll. 37–39; "Statement of MID USSR," Apr. 24, 1962, d. 1, l. 3 (cited by [[w.luthi-sino-soviet-split]], 215 n.174, n.175, n.176). Names: Chervonenko, Zhang Hanfu. Check: when the aide-memoire was first published.'
     src:
       c: 31f720ab
       rows:
@@ -8772,6 +8783,15 @@ entries:
     c: Lahr notes that a new agreement, to have the political effect wanted, should be of longer term, three years at most under the EEC commitments, and well above the last in volume; Stalmann could open talks at the Poznan fair in June.
     n: '[[w.akten-zur-auswartigen-politik]], no. 223, 1008 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5028 (III A 6) (cited there). Names: Lahr, Stalmann. Check: the place.'
     tags: [name:lahr-rolf, name:otto-stalmann, a:polity:pl]
+  - id: cal.1962-04-24.china-2
+    when: Apr. 24
+    date: '1962-04-24'
+    place: peking
+    thread: china
+    also: [soviet-union]
+    c: Peking. Chervonenko, who had asked that day for an urgent meeting, is only read a prepared note by Zhang Hanfu, charging the Soviet side with failing to guard its border and easing the exit of 20,000 people; he takes it to be meant to show that China raised the matter first. The Soviet memorandum says the border guards could not stop such numbers.
+    n: '[[w.luthi-sino-soviet-split]], 215. Made public: [[w.luthi-sino-soviet-split]], 215 (2008). See [[cal.1962-04-24.china]]. Names: Chervonenko, Zhang Hanfu.'
+    tags: [polity:prc, polity:ussr, name:chervonenko-stepan-v, name:zhang-hanfu]
   - id: cal.1962-04-24.europe-and-the-alliance
     when: Apr. 24
     date: '1962-04-24'
@@ -10445,8 +10465,13 @@ entries:
     date: '1962-04-29'
     place: moscow
     thread: china
-    c: The Soviet government replies to the Chinese government on the Xinjiang crossings. It blames China for not taking measures to stop the large-scale crossing of the border.
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 333. Made public: [[w.qian-xiangli-lishi-de-bianju]], 333 (2008). To check: the note''s text. See [[cal.1962-04-24.china]].'
+    c: The Soviet government replies to the Chinese government on the Xinjiang crossings. It blames China for not taking measures to stop the large-scale crossing of the border.{1} Moscow says it met Zhang's charges with "serious perplexity and surprise".{2}
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 333; [[w.luthi-sino-soviet-split]], 215 (the Soviet reply); [[w.luthi-sino-soviet-split]], 215. Made public: [[w.qian-xiangli-lishi-de-bianju]], 333 (2008). To check: the note''s text; "Memorandum of the Government of the USSR," Apr. 29, 1962, AVPRF f. 0100, op. 55, d. 1, ll. 4–8 (cited by [[w.luthi-sino-soviet-split]], 215 n.177). See [[cal.1962-04-24.china]].'
+    src:
+      c: 98f9c7ce
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 333: 1'
+        - 'w.luthi-sino-soviet-split 215: 2'
     tags: [polity:ussr, polity:prc, ok:fields-place, a:place:xinjiang, a:polity:prc]
   - id: cal.1962-04-29.france
     when: Apr. 29
