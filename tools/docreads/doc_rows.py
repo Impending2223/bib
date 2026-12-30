@@ -25,11 +25,15 @@ STYLE
    its country, as the heading has it.
 5. A conversation's parties: its list of participants. Two persons: both. More: the first of each country's list where the
    list is by country, else the first two, "and others".
+6. An editorial note is no document: its row says so and nothing else. No row has a document whose heading the script cannot read: it is
+   listed (--report), and is cited by its volume alone until a row is written for it.
 7. AAPD: from sources/printed-docs/aapd.tsv. A message to or from a post is a telegram; between two persons in Bonn, a letter. The
-   surnames are found among the persons the calendar tags on the entries that cite the document, then the volumes.
-8. DDF: from ddf.tsv, the same way. The minister's own number(s) are kept: "nos. 12–21".
-6. An editorial note is no document: its row says so and nothing else. No row has a document whose heading the script cannot read: it is listed
-   (--report), and is cited by its volume alone until a row is written for it.
+   surnames are found among the persons the calendar tags on the entries that cite the document, then the volumes;
+   failing that, the one person of the surname whom two in three of the entries citing the AAPD or the DDF tag.
+8. DDF: from ddf.tsv, the same way. The minister's own number(s) are kept: "nos. 12–21". An office is given
+   in English (FR_OFFICE). A circular's number, and a note's own day, come from the heading as notes/ddf-reading has it.
+9. The surname a later citation gives goes without "von" or "de" ("Etzdorf", "La Tournelle"; but "de Gaulle", "du Gardier",
+   "van Scherpenberg"); a surname of two parts is given whole ("Couve de Murville", BOTH).
 """
 import argparse
 import collections
@@ -236,7 +240,7 @@ class People:
             for d, ks in self.tags.items():
                 if d.startswith(series):
                     for k in ks:
-                        names = {self.fold(self.surname(n)) for n in {self.rows[k]["name"]} | set(self.rows[k].get("names") or ())} if k in self.rows else set()
+                        names = {self.fold(x) for n in {self.rows[k]["name"]} | set(self.rows[k].get("names") or ()) for x in (self.surname(n), bare(n.split(",")[0] if "," in n else _split(n)[1]))} if k in self.rows else set()
                         for s in names:
                             c[s][k] += 1
         c = self.by_series[series][self.fold(sur)].most_common(2)
@@ -283,6 +287,8 @@ class People:
         full = re.sub(r"^([A-Z][\w'’-]+) ((?:[A-Z][\w'’-]+ )*[A-Z]\.)$", r"\2 \1", full)      # "Sullivan William H."
         p = self.rows.get(key)
         s = p["name"].split(",")[0] if p and "," in p["name"] else re.sub(r"^von (?=[A-Z])", "", sur)
+        if re.match(r"Chargé |Ambassador ", full):                    # a row that gives an office for the given name
+            return f"{sur}|{sur}|"
         return f"{full}|{s}|{key}"
 
 
@@ -407,9 +413,38 @@ def _who(ppl, n, key, office_="", sender=False):
     return k, sur
 
 
+BOTH = re.compile(r"(?:Couve de Murville|(?:Fornier )?Seydoux de Clausonne|Trützschler von Falkenstein|Herwarth von Bittenfeld|Krafft von Dellmensingen|Girard de Charbonnières?|Courson de la Villeneuve|"
+                  r"Leusse de Syon|Lefebvre de Laboulaye|Vyau de Lagarde|Jacquin de Margerie|Sanz de Santamaría|Guillier de Chalvron|Garnier des Garets|Marcotte de Sainte[ -]Marie|Merry [Dd]el Val|"
+                  r"Aguirre de Carcer|Daufresne de la Chevalerie|Robert du Gardier)$")           # surnames of two parts
+
+
+def bare(s):
+    """A surname without its "von" or "de": "Etzdorf", "La Tournelle"; "de Gaulle", "du Gardier", "van Scherpenberg" stand (STYLE 2)."""
+    if re.fullmatch(r"de Gaulle|de Zulueta", s):
+        return s
+    s = re.sub(r"^[Dd]e [Ll]a (?=[A-ZÉ])", "La ", s)
+    return re.sub(r"^(?:von|de) (?=[A-ZÉ])", "", s)
+
+
+def surnames(tok):
+    """A person's token with the surname as the later citation gives it."""
+    p = tok.split("|")
+    if len(p) != 3 or p[2] in ("@", "+"):
+        return tok
+    m = BOTH.search(p[0])
+    if m and (p[1] in m.group(0) or p[1].split()[-1] == m.group(0).split()[-1]):
+        p[1] = re.sub(r"^Fornier ", "", m.group(0))
+    elif re.match(r"(?:von|de|de la) ", p[1], re.I) and p[1] != "De Rose":
+        p[1] = bare(p[1])
+    return "|".join(p)
+
+
 def _split(n):
     """(given, surname) of a name in running order."""
     n = re.sub(r",? (?:Jr|Sr)\.?$|,? (?:II|III|IV)$", "", n.strip(" ,"))
+    m = BOTH.search(n)
+    if m:
+        return n[:m.start()].strip(), m.group(0)
     w = n.split()
     i = len(w) - 1
     while i > 0 and w[i - 1].lower() in ("de", "van", "von", "der", "den", "la", "le", "du", "al", "el", "ben", "bin", "di"):
@@ -934,7 +969,7 @@ def german(ppl, words, key):
         rest = rest[:1]
     n = " ".join(rest)
     given, sur = _split(n)
-    k = ppl.find(sur, key, "", False, given) or ppl.near(sur, key, "aapd")
+    k = ppl.find(sur, key, "", False, given) or bare(sur) != sur and ppl.find(bare(sur), key, "", False, given) or ppl.near(sur, key, "aapd") or ppl.near(re.sub("^van ", "", bare(sur)), key, "aapd")
     return (ppl.show(k, sur) if k else f"{n}|{sur}|"), post, bool(k)
 
 
@@ -1000,7 +1035,31 @@ FR_OFFICE = {"Direction d'Amérique": "the Americas Department", "Direction poli
              "Secrétariat Général": "the Secretariat General", "Sous-direction d'Europe Centrale": "the Central Europe Section", "Service du Levant": "the Levant Service", "Service d'Europe Orientale": "the Eastern Europe Service", "Service des Affaires Atomiques": "the Atomic Affairs Service",
              "Direction des Nations Unies et Organisations Internationales": "the United Nations and International Organizations Department", "Direction des Nations Unies": "the United Nations Department",
              "Délégation Permanente de la France auprès des Communautés Européennes": "the Permanent Delegation to the European Communities", "Sous-direction d'Asie-Océanie": "the Asia and Oceania Section",
-             "Direction des Affaires Politiques": "the Political Department", "Service des Pactes": "the Pacts Service", "Service des Affaires Générales": "the General Affairs Service"}
+             "Direction des Affaires Politiques": "the Political Department", "Service des Pactes": "the Pacts Service", "Service des Affaires Générales": "the General Affairs Service",
+             "Sous-direction d'Europe Méridionale": "the Southern Europe Section", "Sous-direction d'Europe Occidentale": "the Western Europe Section", "Direction d'Europe Occidentale": "the Western Europe Section",
+             "Sous-direction d'Afrique du Nord": "the North Africa Section", "Direction d'Afrique du Nord": "the North Africa Department", "Sous-direction d'Afrique-Levant": "the Africa and Levant Section", "Sous-direction d'Afrique": "the Africa Section",
+             "Sous-direction du Maroc": "the Morocco Section", "Sous-direction de Tunisie": "the Tunisia Section", "Sous-direction des Affaires de la Communauté": "the Community Affairs Section",
+             "Service d'Europe Centrale": "the Central Europe Service", "Service des Pactes et des Affaires Spatiales": "the Pacts and Space Affairs Service",
+             "Direction Afrique-Levant": "the Africa and Levant Department", "Direction Économique et Financière": "the Economic and Financial Department", "Direction des Affaires Économiques": "the Economic Department", "Direction Économique": "the Economic Department",
+             "Direction Générale des Affaires Marocaines et Tunisiennes": "the Moroccan and Tunisian Affairs Department", "Direction des Affaires Marocaines et Tunisiennes": "the Moroccan and Tunisian Affairs Department",
+             "Direction Générale des Affaires Culturelles et Techniques": "the Cultural and Technical Affairs Department", "Direction des Affaires Culturelles et Techniques": "the Cultural and Technical Affairs Department",
+             "Direction des Affaires Administratives et Sociales": "the Administrative and Social Affairs Department", "Direction des Nations Unies et des Organisations Internationales": "the United Nations and International Organizations Department",
+             "Ministère d'État chargé des Affaires Algériennes": "the Ministry of State for Algerian Affairs", "Secrétariat d'État aux Affaires Algériennes": "the State Secretariat for Algerian Affairs", "Mission pour les Affaires Algériennes": "the Mission for Algerian Affairs",
+             "Secrétariat d'État aux Relations": "the State Secretariat for Relations with the States of the Community", "Secrétariat d'État États aux Relations": "the State Secretariat for Relations with the States of the Community",
+             "Secrétariat d'État aux Affaires Étrangères": "the State Secretariat for Foreign Affairs", "Services du Premier Ministre": "the Prime Minister's Office",
+             "Jurisconsulte du Département": "the Legal Adviser", "Conseiller Juridique": "the Legal Adviser", "Directeur Politique": "the Political Director", "Directeur des Affaires Économiques et Financières": "the Director of Economic and Financial Affairs",
+             "Département": "the Foreign Ministry", "Ministère des Affaires Étrangères": "the Foreign Ministry"}
+
+
+def _plain(s):
+    """A French office's words without accents, capitals or the text layer's slips ("Aefaires", "Aerique")."""
+    import unicodedata
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower().replace("’", "'")
+    s = re.sub(r"a[ef]+[ef]?aires", "affaires", s).replace("aerique", "afrique")
+    return re.sub(r"[ -]+", " ", re.sub(r"^(?:[lt]a|ea|i,a) ", "", s))
+
+
+FR_PLAIN = sorted(((_plain(a), b) for a, b in FR_OFFICE.items()), key=lambda x: -len(x[0]))
 
 
 def french(ppl, words, key):
@@ -1018,8 +1077,14 @@ def french(ppl, words, key):
             return "French missions abroad|French missions|@", True
         s = ps[0] if len(ps) == 1 else ", ".join(ps[:-1]) + (", and " if len(ps) > 2 else " and ") + ps[-1]
         return f"the missions in {s}|{ps[0]}{' and others' if len(ps) > 1 else ''}|@", True
-    for a, b in FR_OFFICE.items():
-        if re.match(re.escape(a) + r"\b", w, re.I):
+    p = _plain(w)
+    m = re.match(r"^ambassade de france (?:a|au) (\w[\w' -]+)$", p)
+    if m:
+        c = city(re.sub(r"^.*?\b(?:à|au) ", "", w)) if " à " in w else ""
+        if c:
+            return f"the Embassy in {c}|{c}|@", True
+    for a, b in FR_PLAIN:
+        if re.match(re.escape(a) + r"\b", p):
             return f"{b}|{b[4:]}|@", True
     m = re.match(r"^(?:M\.|MM\.|Mme|Le [Gg]énéral|Général|le général) ?((?:(?:[Dd]e|[Dd]u|[Dd]e [Ll]a) )?[A-ZÉ][^,(]*?)(?:,|\(|$)", w)
     if not m:
@@ -1050,8 +1115,22 @@ def french(ppl, words, key):
     return (ppl.show(k, sur) if k else f"{n}|{sur}|"), bool(k)
 
 
+MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+
+
+def ddf_heads():
+    """The documents' headings as the reading lists have them (notes/ddf-reading): a circular's number, and the day a note bears
+    where its title names another (a meeting's)."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "notes", "ddf-reading", "196?-?.tsv"))):
+        y, t = re.search(r"(196\d)-(\d)\.tsv$", f).groups()
+        for x in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
+            out[f"ddf-{y}/{'I' * int(t)}/{x['number']}"] = x["heading"]
+    return out
+
+
 def ddf(ppl):
-    out = []
+    out, heads = [], ddf_heads()
     for x in csv.DictReader(open(os.path.join(ROOT, "sources", "printed-docs", "ddf.tsv"), encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
         y, tome = re.match(r"DDF (\d{4}), ?(\w+)", x["volume"]).groups()
         r = dict.fromkeys(COLS, "")
@@ -1068,6 +1147,11 @@ def ddf(ppl):
             v = re.sub(r"^(?:nos|n°s?|no) ?", "", no).strip()
             if re.match(r"^[\w/.-]+$", v) and re.search(r"\d", v) and "nos" not in no:
                 r["no"] = f"no. {v}"
+        read = heads.get(r["key"], "")
+        if kind == "Telegram" and not no and (m := re.search(r"\bT\. circulaire\b(?: n° ?(\d+))?", read)):
+            r["kind"], r["no"] = "Circular telegram", f"no. {m[1]}" if m[1] else ""
+        if kind == "Note" and (m := re.search(r"\bN\. .{0,40}?Paris, (?:le )?(\d+)(?:er)? (" + "|".join(MOIS) + r") (19[67]\d)\b", read)):
+            r["date"] = f"{m[3]}-{MOIS.index(m[2]) + 1:02}-{int(m[1]):02}"
         if kind == "Record":
             m = re.match(r"^(?:Compte Rendu|Entretien)\b.*?(?:de l'|de |du |d'un |d'|)?(?:Compte Rendu )?(?:Entretien|Conversation)s? (?:entre|de|du) (.+?) (?:et|avec) (.+?)(?:, le \d.*| le \d.*|\. .*|$)", h, re.I)
             r["kind"] = "Record of conversation"
@@ -1159,6 +1243,7 @@ def write(rows):
     whose = collections.defaultdict(collections.Counter)         # a surname only one person of these volumes bears
     for r in rows:
         for c in ("by", "to", "parties"):
+            r[c] = "; ".join(surnames(tok) for tok in r[c].split("; "))
             for tok in filter(None, r[c].split("; ")):
                 n, s_, k = tok.split("|")
                 if k not in ("", "@", "+"):
