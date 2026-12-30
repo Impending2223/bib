@@ -52,3 +52,7 @@ All 834 gloss paragraphs that cite the Nixon books, on 548 entries, by five read
 - **"Of value"** to other matters has no edge a reader can test. "In doubt, it goes in" follows the owner's two corrections, both of which put matter back.
 - C16 grows by the draft; whether it stays within the file's limit is not checked.
 - The glosses that cite other books are not tested. The fault is in the rule, so they likely have it too.
+
+## 7. The ruling
+
+Adopted by the owner on Dec. 30, 2026, as C16, C27 and C31, with the rules session's amendments; the open points of section 6 are settled in `notes/guide/entries.md`, *Commentary*. The glosses that cite other books (some 600) are not tested yet.
