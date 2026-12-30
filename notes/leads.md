@@ -7520,3 +7520,8 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1962-09-25.france: the note dates the official visit Sept. 26-28 (275 n.1), against the entry's Sept. 25 welcome (marked "Check").
 - cal.1962-01-05.niger: the year of Niamey dispatch 006/DAM (246 n.1), and who the Northern Nigerian premier was.
 - Records named by the footnotes and not read: the French telegrams, dispatches and notes in the witness registry's rows; *L'Année politique 1962*, 522-524 and 537-539; La Documentation française, *Articles et documents*, no. 01301.
+
+## AAPD 1962, docs. 364-387 in part (aapd-1962-r33, merged Dec. 30, 2026; notes/book-checks/aapd-1962-r33-sonnet.md)
+
+- The records behind the notes (VS-Bd., B 2, B 34, B 66, B 81, B 110 and others): registered as witnesses, none held.
+- *Kabinettsprotokolle* 1962 for the Euphrates sitting of Oct. 10 (464 f.) and the Cabinet of July (313-16), cited by the editors and not read.
