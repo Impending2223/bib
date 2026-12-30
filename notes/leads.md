@@ -7584,3 +7584,51 @@ Each awaits a source that gives its time; the book gives none.
 - American record of the Grewe-Rusk talk of Oct. 4 (FRUS 1961-63, Berlin microfiche supplement, doc. 193), not read (`cal.1961-10-04.berlin-and-vienna-13` and its parts).
 - NATO Archives, https://www.nato.int/cps/en/natohq/73532.htm, 73537.htm and 71083.htm: the directive to the commanders, Norstad's analysis and the replies to the Plan of Action (`cal.1961-10-06.europe-and-the-alliance-2`).
 - Home's UN speech of Sept. 27 (DzD IV/7, 590) and Reynaud's account of Khrushchev (DzD IV/7, 505), not read (`cal.1961-09-27.berlin-and-vienna-14`, `cal.1961-09-23.berlin-and-vienna-6`).
+
+## Documents diplomatiques français 1961, tome I, nos. 55-74 (ddf-1961-1d, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1d-sonnet.md)
+
+- DDF 1961, I, nos. 75 and 88 (de Gaulle and Macmillan, Feb. 15-21) and *Lettres, notes et carnets*, IX, 42: outside the set.
+- The telegrams, notes and dispatches the footnotes of nos. 55-74 name and the volume does not print: registered as witnesses, not read.
+- U.N. document S/4688 (Dayal's report of Feb. 12 on Lumumba's death), not read (`cal.1961-02-12.congo`).
+
+## DDF 1960, II, nos. 129-148 (ddf-1960-2h, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2h-sonnet.md)
+
+- II, no. 149 (the general staff's study of the Algerian provisional government, Sept. 29), from p. 418: outside the run's set.
+- The volume spells Yassıada "Yassiada", and the editors' note on the Kano telegram (II, 374 n.1) has "opinion publique nigérienne" where Nigerian opinion seems meant.
+- The unprinted telegrams the editors' notes name stand behind "To check:" in their entries; the originals are in the French diplomatic archives.
+
+## Documents diplomatiques français 1961, tome I, nos. 75-97 (ddf-1961-1e, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1e-sonnet.md)
+
+- The French telegrams, dispatches and notes the footnotes of nos. 75-97 name and the volume does not print: registered as witnesses, not read.
+- *L'Année politique*, 1961, 378-79 (Lumumba), 381-82 (the German treaty), 391 (Seno, Mar. 13), cited by the volume and not read (the February plane incident entries; `cal.1961-03-13.laos-2`).
+- La Documentation française, *Articles et documents*, no. 0.1077 (Mar. 30, 1961), 3-6: the French text of the Soviet memorandum of Feb. 17, which would settle its date (DDF 1961, I, no. 85, 227 n.5) (`cal.1961-02-17.berlin-and-vienna`).
+- U.N. documents S/4706, S/4722, S/4733/Rev.1, S/4741, S/4745 and S/4752: the drafts, the resolution and the Secretary-General's report, not read (the Security Council entries of Feb. 14-27).
+
+## AAPD 1961, nos. 412-426 (aapd-1961-16, Sonnet, merged Dec. 30, 2026; notes/book-checks/aapd-1961-16-sonnet.md)
+
+- Records the volume names in its notes and does not print (Grewe's cables nos. 2662, 2703, 2719, 2755, 2781; Drahterlasse nos. 1385, 1471, 3287, 3373; B 130, Bd. 7008 A, the Carstens papers): each entry resting on them says "To check".
+- Brentano's marks on Grewe's cable (no. 426): no day given (the entry says "Check: the day").
+- Several government papers give no place and take Bonn, with "Check: the place".
+
+## Documents diplomatiques français 1961, tome I, nos. 116-136 (ddf-1961-1g, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1g-sonnet.md)
+
+- DDF 1961, I, no. 137 (p. 355, not on the run's list): de Gaulle's answer to Tunis, Paris, Mar. 16, 1961, 19 h 20; it would date `cal.1961-03.africa-algeria-morocco`.
+- Rabat telegrams 5143 (Oct. 15, 1960) and 6027 (Nov. 29, 1960) on Mohammed V's turn against France, printed as DDF 1960, II, nos. 171 and 238 (no. 131, 341 n.1); not read.
+- *Lettres, notes et carnets*, IX, 54-55 (named at no. 124, 322 n.4; `cal.1961-03-09.europe-and-the-alliance-2`), not read.
+
+## Documents diplomatiques français 1961, tome I, nos. 98-115 (ddf-1961-1f, Sonnet, merged Dec. 30, 2026; notes/book-checks/ddf-1961-1f-sonnet.md)
+
+- Tunis telegram 799 of Feb. 20 (the *Afrique Action* interview with the Entente heads at Niamey) and Niamey telegrams 86-89 and 103-110 (no. 105 notes): not reproduced; the communiqué of Feb. 19 is quoted only in part (`cal.1961-02-18.africa`, `cal.1961-02-20.africa`).
+- Washington telegrams 952-959 of Feb. 25 (McCloy and Ormsby-Gore, Feb. 23) and 989-991 of Feb. 28 (the *Star* leak): not retained (`cal.1961-02-23.testing`, `cal.1961-02-28.defense-7`).
+- Telegram 683 to Rabat of Mar. 4 (de Gaulle's answer on Ben Bella): not retained (`cal.1961-03-04.morocco`).
+- Olivier Long, *Le dossier secret*; Bernard Tricot, *Les sentiers de la paix*, 225-233; Redha Malek, *L'Algérie à Évian* (no. 114 n.1): the Lucerne and Neuchâtel talks (`cal.1961-03-05.africa-algeria-morocco`).
+- Note 37 of the U.N. directorate, Mar. 31 (no. 110 notes): the French stand on the Congo costs (`cal.1961-03-02.congo-14`).
+- Mitterrand's articles in *L'Express* on China (no. 99).
+
+## DDF 1960, II, nos. 149-161 (ddf-1960-2i, merged Dec. 30, 2026; notes/book-checks/ddf-1960-2i-sonnet.md)
+
+- No. 162 (Bonn, Oct. 7-8, Debré and Adenauer) starts on p. 467, outside the run.
+- New York telegrams 2189-2203 and 2193 (Oct. 3 and 8; no. 155, 439 n.3 and 441 n.1) and the Tunis telegrams with the text of the land protocol and its annexes (no. 160, 462 nn.1-4, 465 n.1): unread, at the French diplomatic archives.
+- Spaak's ten-year NATO plan of July 1960, *Combats inachevés*, vol. 2, 213-214 (no. 157, 446 n.3).
+- `cal.1960-10-13.africa-2`: the volume's note gives 400,000 hectares, the telegram of Oct. 7 100,000 (no. 160, 463 and n.1).
+- The forenames of Maj. Gen. Coulibaly (people key `coulibaly`) and of "M. Hankey" of the British delegation (key `hankey`; no. 157): neither is in the volume's index.
