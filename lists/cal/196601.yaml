@@ -2640,11 +2640,12 @@ entries:
     thread: vietnam-diplomacy
     also: [soviet-union, vietnam-hanoi]
     c: Shelepin leads a five-man Soviet mission to Hanoi, Ustinov and the rocket expert Tolubko among them; in tough speeches there he does not join the Vietnamese in calling the American peace offensive a "lying campaign" and "fraud" (Moscow Embassy).{1} The mission is in Hanoi Jan. 7–12.{2}
-    n: '[FRUS 1964–68, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v14/d146) (paras 5, 8; n.3). Names: Shelepin, Ustinov, Tolubko.'
+    n: '[FRUS 1964–68, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v14/d146) (paras 5, 8; n.3). [[w.luthi-sino-soviet-split]], 333 n.218. Names: Shelepin, Ustinov, Tolubko.'
     src:
       c: 3c446a12
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d146: 1, 2'
+        - 'w.luthi-sino-soviet-split 333 n.218: 1, 2'
     tags: [name:shelepin-aleksandr-n, name:ustinov-dmitriy-f, name:tolubko, a:place:hanoi, a:place:moscow]
   - id: cal.1966-01-07.india-and-china-food
     when: Jan. 7
@@ -6169,7 +6170,7 @@ entries:
     thread: china-border-war
     also: [soviet-union]
     c: The Soviet Union and Mongolia sign a military agreement under which Soviet troops may lawfully enter and be stationed in the Mongolian People's Republic, near China.
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 373. Made public: [[w.qian-xiangli-lishi-de-bianju]], 373 (2008). See [[cal.1966.china-leadership-41]]. Check: the day, and whether this is the treaty of mutual assistance of Brezhnev''s visit to Ulan Bator in January ([[cal.1966-01-07.soviet-union-leadership]], citing Dikötter), which [[cal.1966.china-leadership-41]] calls the Soviet–Mongolian treaty; [[w.qian-xiangli-lishi-de-bianju]], 373, names a military agreement and gives the year only.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 373; [[w.luthi-sino-soviet-split]], 340 n.1. Made public: [[w.qian-xiangli-lishi-de-bianju]], 373 (2008). See [[cal.1966.china-leadership-41]]. Check: the day, and whether this is the treaty of mutual assistance of Brezhnev''s visit to Ulan Bator in January ([[cal.1966-01-07.soviet-union-leadership]], citing Dikötter), which [[cal.1966.china-leadership-41]] calls the Soviet–Mongolian treaty; [[w.qian-xiangli-lishi-de-bianju]], 373, names a military agreement and gives the year only.'
     tags: [polity:ussr, polity:prc, polity:mn, a:polity:ussr, a:polity:mn, a:polity:prc]
   - id: cal.1966-01-09.china-hai-rui
     when: By Jan. 9
@@ -7203,9 +7204,14 @@ entries:
     at: before 1966-01-11
     thread: vietnam-diplomacy
     also: [poland]
-    c: A Polish delegation under Michałowski, secretary general of the foreign ministry, visits the DRV unofficially.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 131 (the editors'' n.147). Names: Michałowski.'
-    tags: [name:michalowski-jerzy, polity:ussr, ok:polity-tag]
+    c: 'A Polish delegation under Michałowski, secretary general of the foreign ministry, visits the DRV unofficially.{1} Michałowski finds the leaders divided: Phạm Văn Đồng says they "day and night think[ing] about how to end the war"; Hồ Chí Minh and Nguyễn Duy Trinh refuse the Fourteen Points, demanding another Dien Bien Phu.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 131 (the editors'' n.147); [[w.luthi-sino-soviet-split]], 332 n.210. Names: Michałowski, Phạm Văn Đồng, Hồ Chí Minh, Nguyễn Duy Trinh.'
+    src:
+      c: fce19a98
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 131: ?'
+        - 'w.luthi-sino-soviet-split 332 n.210: 2'
+    tags: [name:michalowski-jerzy, polity:ussr, ok:polity-tag, name:pham-van-dong, name:ho-chi-minh, name:nguyen-duy-trinh]
   - id: cal.1966.soviet-union-6
     when: '1966'
     date: '1966'
@@ -8583,6 +8589,98 @@ entries:
     c: 'After 1966 Kosygin is the chief Soviet spokesman on arms control, carrying out his duties in foreign affairs stoically but without enthusiasm. The split with China chagrins him, and for a while he will not accept it as final; in a close circle he says: "We are communists and they are communists. It is hard to believe we will not be able to reach an agreement if we meet face to face."'
     n: '[[w.zubok-failed-empire]], 194–95. Made public: 2007 ([[w.zubok-failed-empire]]). To check: A. M. Aleksandrov-Agentov, *Ot Kollontai do Gorbacheva* (From Kollontai to Gorbachev) (1994) (cited by [[w.zubok-failed-empire]], 195 n.10). Names: Kosygin.'
     tags: [name:kosygin-aleksei, ok:fields-at, ok:fields-place, a:polity:prc]
+  - id: cal.1966.china-foreign
+    when: 1966, early
+    date: '1966'
+    at: before 1966-01
+    thread: china-foreign
+    also: [china-moscow, vietnam-hanoi]
+    c: China allows selected Soviet air transports to North Vietnam.
+    n: '[[w.luthi-sino-soviet-split]], 319. Made public: 2008 ([[w.luthi-sino-soviet-split]], 319). To check: "Chronicle of Soviet-Chinese Relations (for April 1966)," May 5, 1966, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.0100, o.59, d.16, p.526, 24 (cited by [[w.luthi-sino-soviet-split]], 319 n.117).'
+  - id: cal.1966.china-foreign-2
+    when: '1966'
+    date: '1966'
+    thread: china-foreign
+    also: [vietnam-hanoi, vietnam-air-war]
+    c: China says it "has not enough air power to help defend Ha Noi."
+    n: '[[w.luthi-sino-soviet-split]], 325. Made public: 1979 ([[w.truth-about-vietnamo-chinese]], 33). To check: [[w.truth-about-vietnamo-chinese]], 33 (cited by [[w.luthi-sino-soviet-split]], 325 n.167). Check: the day.'
+  - id: cal.1966.soviet-union-10
+    when: 1966, by mid-year
+    date: '1966'
+    at: before 1966-07
+    thread: soviet-union
+    also: [vietnam-hanoi, vietnam-air-war]
+    c: Soviet specialists have helped to form ten Vietnamese antiaircraft missile regiments, three radio communication regiments and two fighter regiments.
+    n: '[[w.luthi-sino-soviet-split]], 325. Made public: 2008 ([[w.luthi-sino-soviet-split]], 325). To check: Viktor Zolotarev, ed., *Rossiya (SSSR) v lokalnykh voinakh i voennykh konfliktakh vtoroi poloviny XX veka* (2000), pp. 80–86 (cited by [[w.luthi-sino-soviet-split]], 325 n.171).'
+  - id: cal.1966-01.china-foreign
+    when: Jan., early
+    date: 1966-01
+    at: before 1966-01-01
+    place: peking
+    thread: china-foreign
+    also: [poland, vietnam-diplomacy, vietnam-pause]
+    c: Wang Bingnan 王炳南, newly a vice foreign minister, and Yu Zhan 余湛 receive Michałowski. The Chinese call the Fourteen Points Johnson's "new trick"; Wang says "peaceful negotiations are possible in principle, but only after a military victory, because nobody has ever won 'at the green table.'" When Wang grows abusive, the Pole ends the talk. The Central Committee then writes the Polish party that Poland cooperates with imperialism and isolates China, which can never attend a conference on Indochina.
+    n: '[[w.luthi-sino-soviet-split]], 331–32. Made public: 1998 ([[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 272). To check: Soviet record, "Reception for Michałowski," Jan. 15, 1966, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.0100, o.59, d.5, p.525, 2–4 (cited by [[w.luthi-sino-soviet-split]], 332 n.208); [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 272 (cited by [[w.luthi-sino-soviet-split]], 332 n.209). Names: Wang Bingnan, Michałowski. Check: the day of the talk and of the letter.'
+    tags: [name:wang-bingnan, name:michalowski-jerzy]
+  - id: cal.1966-01.china-moscow
+    when: Jan., early
+    date: 1966-01
+    at: before 1966-01-01
+    place: peking
+    thread: china-moscow
+    also: [soviet-union, vietnam-diplomacy]
+    c: 'On the way to Hanoi the Shelepin mission stops fifty minutes at Peking to refuel: Li Xiannian and some Foreign Ministry officials meet it, no one for the party. The same day the Chinese party answers Brezhnev''s letter, charging the Soviets with "clinging firmly to Khrushchev''s policy of appeasing the American aggressors," seeking "a right of control" over the Vietnam question, and great-power chauvinism that splits the movement.'
+    n: '[[w.luthi-sino-soviet-split]], 333–34. Made public: 2008 ([[w.luthi-sino-soviet-split]], 333). To check: "Soviet-Chinese Relations (January-June 1966)," Oct. 13, 1966, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.0100, o.59, d.16, p.526, 72 (cited by [[w.luthi-sino-soviet-split]], 333 n.218); *Survey of China Mainland Press*, no. 3615, 33 (cited by [[w.luthi-sino-soviet-split]], 333 n.218); Chinese Central Committee to the CPSU Central Committee, Jan. 1, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3611 (cited by [[w.luthi-sino-soviet-split]], 334 n.219). Names: Shelepin, Li Xiannian. Check: the day.'
+    tags: [name:shelepin-aleksandr-n, name:li-xiannian]
+  - id: cal.1966-01.vietnam-diplomacy-6
+    when: Jan., early
+    date: 1966-01
+    at: after 1966-01-07
+    place: hanoi
+    thread: vietnam-diplomacy
+    also: [vietnam-hanoi, soviet-union, vietnam-pause]
+    c: Shelepin confers mainly with Phạm Văn Đồng, Lê Duẩn, Hồ Chí Minh and Lê Đức Thọ staying back; some in the Workers' Party take the visit as an attempt to "detach the DRV from the PR China," but the leaders say "it was now the moment . . . to demonstrate a close relationship with the Soviet comrades." Both hold the Four Points the only basis of talks; Đồng says Hanoi is not inflexible and is weighing "the advantageous moment" for a settlement. The Soviets urge it to explain the points to the world.
+    n: '[[w.luthi-sino-soviet-split]], 334. Made public: 2008 ([[w.luthi-sino-soviet-split]], 334). To check: Winzer to Ulbricht, Stoph, Honecker and Axen, Mar. 8, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3667, 197–204 (cited by [[w.luthi-sino-soviet-split]], 334 n.220); "Note on Two Talks with the Minister Counselor of the DRV Embassy, Comrade Huon Muoi," Jan. 26 and 27, 1966, in Pyongyang, Politisches Archiv des Auswärtigen Amtes, Bestand: Ministerium für Auswärtige Angelegenheiten [Political Archive of the Office for Foreign Affairs, Files of the Ministry for Foreign Affairs] (PAAA-MfAA), VS-Hauptstelle, Microfiche G-A 332, 46–47 (cited by [[w.luthi-sino-soviet-split]], 334 n.221). Names: Shelepin, Phạm Văn Đồng, Lê Duẩn, Hồ Chí Minh, Lê Đức Thọ.'
+    tags: [name:shelepin-aleksandr-n, name:pham-van-dong, name:le-duan, name:ho-chi-minh, name:le-duc-tho]
+  - id: cal.1966-01.vietnam-hanoi-2
+    when: Jan., early
+    date: 1966-01
+    at: after 1966-01-07
+    place: hanoi
+    thread: vietnam-hanoi
+    also: [soviet-union, china-moscow, vietnam-diplomacy]
+    c: The North Vietnamese hold that the National Liberation Front has thwarted big American operations but admit its fighters "were unable to create a Dien Bien Phu." Urged to stand up to China, whose stand damages their cause, they answer that the DRV is too small and too dependent on Chinese aid; Hồ Chí Minh says privately that China's "military aid . . . was insignificant." They ask the Soviets to mend relations with China, admitting China's objections to Soviet aid unjustified, and "agreed completely with the Soviet policy toward America."
+    n: '[[w.luthi-sino-soviet-split]], 334. Made public: 2008 ([[w.luthi-sino-soviet-split]], 334). To check: Winzer to Ulbricht, Stoph, Honecker and Axen, Mar. 8, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3667, 197–204 (cited by [[w.luthi-sino-soviet-split]], 334 n.222); "Note on Two Talks with the Minister Counselor of the DRV Embassy, Comrade Huon Muoi," Jan. 26 and 27, 1966, in Pyongyang, Politisches Archiv des Auswärtigen Amtes, Bestand: Ministerium für Auswärtige Angelegenheiten [Political Archive of the Office for Foreign Affairs, Files of the Ministry for Foreign Affairs] (PAAA-MfAA), VS-Hauptstelle, Microfiche G-A 332, 46–47 (cited by [[w.luthi-sino-soviet-split]], 334 n.224). Names: Hồ Chí Minh, Shelepin.'
+    tags: [name:ho-chi-minh, name:shelepin-aleksandr-n]
+  - id: cal.1966-01.china-moscow-2
+    when: Jan., by the 19th
+    date: 1966-01
+    at: before 1966-01-19
+    place: peking
+    thread: china-moscow
+    also: [press-world, vietnam-diplomacy]
+    c: '*Renmin ribao* says the Soviet leaders "have actively peddled the peace talks swindle."'
+    n: '[[w.luthi-sino-soviet-split]], 335. To check: [[w.new-york-times]], Jan. 19, 1966, 9 (cited by [[w.luthi-sino-soviet-split]], 335 n.227).'
+  - id: cal.1966.vietnam-hanoi-6
+    when: 1966, after Apr.
+    date: '1966'
+    at: after 1966-04-30
+    place: hanoi
+    thread: vietnam-hanoi
+    also: [china-foreign]
+    c: The Workers' Party decides not to send its first secretary to Peking for further negotiations, lest China's attitude toward the DRV grow worse.
+    n: '[[w.luthi-sino-soviet-split]], 337. Made public: 2008 ([[w.luthi-sino-soviet-split]], 337). To check: "Note of Conversation by Bergold with Siedliecky," Nov. 10, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3667, 213 (cited by [[w.luthi-sino-soviet-split]], 337 n.243). Names: Lê Duẩn. Check: the day.'
+    tags: [name:le-duan]
+  - id: cal.1966.vietnam-hanoi-7
+    when: 1966, by July
+    date: '1966'
+    at: before 1966-07-08
+    place: hanoi
+    thread: vietnam-hanoi
+    also: [china, soviet-union]
+    c: Hồ Chí Minh, frustrated by China's radicalization in the run-up to the Cultural Revolution, "expressed disagreement with the developments in China" to Shcherbakov.
+    n: '[[w.luthi-sino-soviet-split]], 337. Made public: 2008 ([[w.luthi-sino-soviet-split]], 337). To check: Vasil Dimitrov, report, July 8, 1966, Arkhiv na Ministerstvoto na Vnshnite Raboti [Archive of the Ministry of Foreign Relations] (AMVnR), o.22, a.e.779, 58–61 (cited by [[w.luthi-sino-soviet-split]], 337 n.244). Names: Hồ Chí Minh, Shcherbakov. Check: the day; the report is of July 8.'
+    tags: [name:ho-chi-minh, name:shcherbakov]
   - id: cal.1966.war-opposition
     when: '1966'
     date: '1966'
