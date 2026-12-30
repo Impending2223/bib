@@ -642,7 +642,7 @@ entries:
     also: [soviet-union]
     c: FBI agents arrest two alleged Soviet illegal agents using the names Robert and Joy Ann Baltch.
     n: '[[w.sen-church-final-report-book-iii]], 663. Names: Robert Baltch, Joy Ann Baltch. Check: the place of the arrest.'
-    tags: [name:robert-baltch, name:joy-ann-baltch]
+    tags: [name:robert-baltch, name:joy-ann-baltch, a:polity:ussr]
   - id: cal.1963-07-03.king
     when: July 3
     date: '1963-07-03'
@@ -7209,8 +7209,14 @@ entries:
     also: [federal-taxes, right-and-the-military]
     follows:
       - cal.1963-07-11.intelligence-2
-    c: Kennedy telephones the Commissioner, urging an aggressive program against groups on both sides of center and noting that Congress's hearings are set for Jan. 19, 1964. Within the next month IRS officials meet twice with White House staff and once with the Attorney General.
+    c: Kennedy telephones the Commissioner, urging an aggressive program against groups on both sides of center and noting that Congress's hearings are set for Jan. 19, 1964.{1} Within the next month IRS officials meet twice with White House staff and once with the Attorney General.{2}
     n: '[[w.sen-church-final-report-book-iii]], 894 & nn.207–8. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Handwritten notes on the July 11, 1963 memorandum from the Commissioner to Feldman (cited by [[w.sen-church-final-report-book-iii]], 894 n.207). The order: after [[cal.1963-07-11.intelligence-2]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 894). Names: Kennedy, Caplin, Robert Kennedy. Check: the report does not name the Commissioner; Caplin holds the office.'
+    src:
+      c: 9ab7b5f5
+      rows:
+        - 'w.sen-church-final-report-book-iii 894 & nn.207–8: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 894 n.207: 1'
+        - 'via w.sen-church-final-report-book-iii 894 n.210: 2'
     tags: [name:kennedy-john-f, name:caplin-mortimer-m, name:kennedy-robert-f]
   - id: cal.1963-07-24.opinion-5
     when: July 24
@@ -9699,6 +9705,11 @@ entries:
     also: [civil-rights-the-executive]
     c: 'Evans to Belmont: he has shown Marshall the danger of giving King "complete clearance" when Marshall had the full details of his association with Levison and O''Dell; Marshall, "most appreciative," says he will be guided accordingly and asks to be kept informed of Communist activity in the Negro movement.'
     n: '[[w.sen-church-final-report-book-iii]], 103. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Courtney Evans to Alan Belmont, memorandum, July 29, 1963 (cited by [[w.sen-church-final-report-book-iii]], 103). Names: Evans, Belmont, Burke Marshall, King, Levison, O''Dell.'
+    src:
+      c: 6e908dcb
+      rows:
+        - 'w.sen-church-final-report-book-iii 103: all'
+        - 'via w.sen-church-final-report-book-iii 103 n.100: all'
     tags: [name:evans-courtney-a, name:belmont-alan-h, name:marshall-burke, name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h]
   - id: cal.1963-07-29.king-2
     when: July 29
@@ -9707,6 +9718,11 @@ entries:
     also: [robert-kennedy]
     c: 'Hoover sends the Justice Department the New York office''s report of July 22, "Martin Luther King, Jr.: Affiliation with the Communist Movement."'
     n: '[[w.sen-church-final-report-book-iii]], 103 (the entry on "Evidence of Communist Party Sympathies" is deleted from the Committee''s copy). Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI report of special agent, July 22, 1963 (cited by [[w.sen-church-final-report-book-iii]], 103). Names: Hoover, King.'
+    src:
+      c: 9733a4d3
+      rows:
+        - 'w.sen-church-final-report-book-iii 103: ?'
+        - 'via w.sen-church-final-report-book-iii 103 n.101: all'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr, ok:fields-place, a:place:new-york-city]
   - id: cal.1963-07-30.defense
     when: July 30

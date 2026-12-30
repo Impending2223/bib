@@ -718,7 +718,7 @@ entries:
       - cal.1969-08-29.black-nationalism
     c: San Diego reports that Curran has been moved from the diocese to "somewhere in the State of New Mexico for permanent assignment", so that he "has now been completely neutralized", and that the Panthers' breakfast program has not been renewed in the area. After the calls it had reported the Bishop "quite concerned."
     n: '[[w.sen-church-final-report-book-iii]], 211. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Diego Field Office to FBI Headquarters, memorandum, Sept. 18, 1969 (cited by [[w.sen-church-final-report-book-iii]], 211 n.117); San Diego Field Office to FBI Headquarters, memorandum, Oct. 6, 1969 (cited by [[w.sen-church-final-report-book-iii]], 211 n.118). Names: Curran.'
-    tags: [name:curran-frank, state:ca, city:san-diego]
+    tags: [name:curran-frank, state:ca, city:san-diego, a:place:san-diego, a:place:new-mexico]
   - id: cal.1969-10-06.black-nationalism-2
     when: Oct. 6
     date: '1969-10-06'
@@ -727,7 +727,7 @@ entries:
     also: [intelligence]
     c: San Francisco, learning that Garry means to represent Seale at the Chicago trial, sends Chicago transcripts of House Committee on Un-American Activities hearings and a California Senate report said to show Garry connected with the Communist Party, to be given "to cooperative news media in that city."
     n: '[[w.sen-church-final-report-book-iii]], 212. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: San Francisco Field Office to FBI Headquarters, memorandum, Oct. 6, 1969 (cited by [[w.sen-church-final-report-book-iii]], 212 n.126). Names: Garry, Seale.'
-    tags: [name:charles-garry, name:seale-bobby, state:ca, city:san-francisco]
+    tags: [name:charles-garry, name:seale-bobby, state:ca, city:san-francisco, a:place:san-francisco, a:place:chicago, a:place:california]
   - id: cal.1969-10-06.intelligence-2
     when: Oct. 6
     date: '1969-10-06'
@@ -735,8 +735,13 @@ entries:
     thread: intelligence
     follows:
       - cal.1969-09.intelligence
-    c: The TSD chief approves a second, larger survey of the East Asian mail for censorship techniques and formally institutes the project, insisting that Thomas Karamessines, and "possibly [the] Attorney General or even the President," concur before it is fully implemented. The Far East Division joins to collect postal and positive intelligence.
+    c: The TSD chief approves a second, larger survey of the East Asian mail for censorship techniques and formally institutes the project, insisting that Thomas Karamessines, and "possibly [the] Attorney General or even the President," concur before it is fully implemented.{1} The Far East Division joins to collect postal and positive intelligence.{2}
     n: '[[w.sen-church-final-report-book-iii]], 612, 616, 620. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA memorandum, "Chronology of Authority for MKSOURDOUGH," undated (cited by [[w.sen-church-final-report-book-iii]], 612 nn.234-235, 616 n.258). Names: Karamessines. Check: the place. Check: the report gives "early October" for the survey approval.'
+    src:
+      c: f12ce852
+      rows:
+        - 'w.sen-church-final-report-book-iii 612, 616, 620: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 616 n.258: 1'
     tags: [name:karamessines-thomas-h]
   - id: cal.1969-10-07.china-leadership
     when: Oct. 7
@@ -2341,7 +2346,7 @@ entries:
       - cal.1969-10.intelligence
     c: TSD and Far East officers brief Howard Osborn, the Director of Security, on the San Francisco project; he approves on condition the Director clears it, and, by the TSD diary, warns "to avoid preparing or exchanging any formal communications in writing re project."
     n: '[[w.sen-church-final-report-book-iii]], 616, 617. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA memorandum, "Chronology of Authority for MKSOURDOUGH," undated (cited by [[w.sen-church-final-report-book-iii]], 617 n.268). Names: Osborn. Check: the day of the warning; the report gives Oct. 1969. Check: the place.'
-    tags: [name:howard-j-osborn]
+    tags: [name:howard-j-osborn, a:place:san-francisco]
   - id: cal.1969-10-24.vietnam-hanoi
     when: Oct. 24
     date: '1969-10-24'
@@ -3041,9 +3046,14 @@ entries:
     thread: intelligence
     follows:
       - cal.1969-10-06.intelligence-2
-    c: Karamessines agrees "in principle" to the San Francisco project but asks that the CI Staff and Howard Osborn concur before he approaches the Director. The deputy chief of the CI Staff concurs and, by the TSD diary, is to clear it with Angleton, apparently never done; Angleton later does not recall being told of it.
+    c: Karamessines agrees "in principle" to the San Francisco project but asks that the CI Staff and Howard Osborn concur before he approaches the Director. The deputy chief of the CI Staff concurs and, by the TSD diary, is to clear it with Angleton, apparently never done;{1} Angleton later does not recall being told of it.{2}
     n: '[[w.sen-church-final-report-book-iii]], 616. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: James Angleton, testimony, Sept. 17, 1975, 101 (cited by [[w.sen-church-final-report-book-iii]], 616 n.259); CIA memorandum, "Chronology of Authority for MKSOURDOUGH," undated (cited by [[w.sen-church-final-report-book-iii]], 616 n.260). Names: Karamessines, Osborn, Angleton. Check: the day. Check: the place.'
-    tags: [name:karamessines-thomas-h, name:howard-j-osborn, name:angleton-james-j]
+    src:
+      c: da917612
+      rows:
+        - 'w.sen-church-final-report-book-iii 616: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 616 n.259: 1'
+    tags: [name:karamessines-thomas-h, name:howard-j-osborn, name:angleton-james-j, a:place:san-francisco]
   - id: cal.1969-10.intelligence-3
     when: Oct.
     date: 1969-10
@@ -3071,3 +3081,4 @@ entries:
       - cal.1969-10-02.intelligence
     c: After Oct. 15 the Army intelligence chief recommends to the General Counsel that the Army seek legislative authority for future radio monitoring, though he writes that the intelligence obtained "was of marginal value" and continued covert monitoring "could prove harmful to the United States Army if compromised."
     n: '[[w.sen-church-final-report-book-iii]], 813–14. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from ACSI to the Army General Counsel, undated (cited by [[w.sen-church-final-report-book-iii]], 814 n.192-193). The order: after [[cal.1969-10-02.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 813–14).'
+    tags: [a:polity:us]

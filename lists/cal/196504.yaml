@@ -5823,6 +5823,7 @@ entries:
       rows:
         - 'w.sen-church-final-report-book-ii 180: 1'
         - 'w.sen-church-final-report-book-iii 483 n.432: 2'
+        - 'via w.sen-church-final-report-book-iii 483 n.432: 2'
     tags: [ok:fields-place, a:place:new-york-city]
   - id: cal.1965-04-15.intelligence-2
     when: Apr. 15
@@ -5832,6 +5833,12 @@ entries:
     also: [civil-rights-organizations]
     c: The FBI's Detroit office relies on six informants to "follow and report on all efforts by the Communist Party to infiltrate the NAACP."
     n: '[[w.sen-church-final-report-book-iii]], 483 n.431. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Detroit Field Office to FBI Headquarters, memorandum, Apr. 15, 1965 (cited by [[w.sen-church-final-report-book-iii]], 483 n.431).'
+    src:
+      c: de6e12ad
+      rows:
+        - 'w.sen-church-final-report-book-iii 483 n.431: all'
+        - 'via w.sen-church-final-report-book-iii 483 n.431: all'
+    tags: [a:place:detroit]
   - id: cal.1965-04-16.opinion
     when: Apr. 16
     date: '1965-04-16'
@@ -8672,9 +8679,14 @@ entries:
     place: washington
     thread: intelligence
     part_of: cal.1965-04-23.intelligence
-    c: Karamessines, after the CIA drops informing Postmaster General Gronouski, suggests that the President would be more inclined to go along with the New York project, and instructs that arrangements be made to tell him through McGeorge Bundy after the Long subcommittee ends its inquiry, which cools in 1966. This is apparently not done; Bundy later does not recall being told.
+    c: Karamessines, after the CIA drops informing Postmaster General Gronouski, suggests that the President would be more inclined to go along with the New York project, and instructs that arrangements be made to tell him through McGeorge Bundy after the Long subcommittee ends its inquiry, which cools in 1966.{1} This is apparently not done;{2} Bundy later does not recall being told.{3}
     n: '[[w.sen-church-final-report-book-iii]], 588, 595, 609. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA officer, memorandum "for the Files," Apr. 23, 1965 (cited by [[w.sen-church-final-report-book-iii]], 595 nn.139-140); Senate Select Committee staff summary of McGeorge Bundy interview, Apr. 19, 1976 (cited by [[w.sen-church-final-report-book-iii]], 595 n.140a); Richard Helms, testimony, Oct. 22, 1975, *Hearings*, vol. 4, 115; Thomas Karamessines, testimony, Oct. 8, 1975, 7 (cited by [[w.sen-church-final-report-book-iii]], 595 n.141). Names: Karamessines, Gronouski, Bundy, Long, Johnson. Check: the month; the report says "September 1965" for the consideration of Gronouski, the memorandum is Apr. 23. Check: the place.'
-    tags: [name:karamessines-thomas-h, name:gronouski-john-a, name:bundy-mcgeorge, name:long-edward-v, name:johnson-lyndon-b]
+    src:
+      c: 6fcf2905
+      rows:
+        - 'w.sen-church-final-report-book-iii 588, 595, 609: 1, 2, 3'
+        - 'via w.sen-church-final-report-book-iii 595 n.141: 2'
+    tags: [name:karamessines-thomas-h, name:gronouski-john-a, name:bundy-mcgeorge, name:long-edward-v, name:johnson-lyndon-b, a:place:new-york-city]
   - id: cal.1965-04-24.latin-america
     when: Apr. 24
     date: '1965-04-24'
@@ -10230,7 +10242,8 @@ entries:
         - 'w.sen-church-final-report-book-ii 251 & n.154: 1'
         - 'via w.sen-church-final-report-book-ii 251 n.154: 1'
         - 'w.sen-church-final-report-book-iii 485 n.439: 2'
-    tags: [name:hoover-j-edgar, name:johnson-lyndon-b]
+        - 'via w.sen-church-final-report-book-iii 485 n.439: 2'
+    tags: [name:hoover-j-edgar, name:johnson-lyndon-b, a:place:berkeley, a:place:ohio]
   - id: cal.1965-04-28.intelligence-2
     when: Apr. 28
     date: '1965-04-28'
@@ -10251,7 +10264,7 @@ entries:
       title: Commentary
       text:
         - 'Church Committee (1976): the Bureau made Communist efforts sound like Communist success, and the exaggeration could only have reinforced Johnson''s tendency, shared by Nixon, to discount dissent against the war as "Communist inspired" ([[w.sen-church-final-report-book-ii]], 251–52).'
-    tags: [name:hoover-j-edgar, name:bundy-mcgeorge, a:polity:us]
+    tags: [name:hoover-j-edgar, name:bundy-mcgeorge, a:polity:us, a:place:washington]
   - id: cal.1965-04-29.africa
     when: Apr. 29
     date: '1965-04-29'
@@ -12037,7 +12050,8 @@ entries:
         - 'w.sen-church-final-report-book-ii 251 & nn.152-153: 1, 2'
         - 'via w.sen-church-final-report-book-ii 251 n.153: 2'
         - 'w.sen-church-final-report-book-iii 484 n.439: 3'
-    tags: [name:johnson-lyndon-b, name:hoover-j-edgar]
+        - 'via w.sen-church-final-report-book-iii 485 n.439: 3'
+    tags: [name:johnson-lyndon-b, name:hoover-j-edgar, a:place:hanoi, a:place:peking]
   - id: cal.1965-04-30.intelligence-2
     when: By Apr. 30
     date: '1965-04-30'
@@ -12046,6 +12060,7 @@ entries:
     also: [antisubversion, war-opposition]
     c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, reports on the party's part in a march on Washington against the Vietnam War. In a single operation it photographs as many as 220 documents, regularly over 100; its burglaries also yield members' publishing plans, finances, foreign travel, legal strategy and party quarrels.
     n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, Apr. 30, 1965 (cited by [[w.sen-church-final-report-book-iii]], 364 n.61, 65); FBI Headquarters to New York Field Office, July 10, 1964; May 14 and July 16, 1965 (cited by [[w.sen-church-final-report-book-iii]], 364 n.64).'
+    tags: [a:place:washington]
   - id: cal.1965-04.intelligence-2
     when: Apr.
     date: 1965-04

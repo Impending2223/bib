@@ -326,9 +326,15 @@ entries:
     place: washington
     thread: intelligence
     also: [war-opposition, civil-rights-organizations, defense]
-    follows: [cal.1967-11.intelligence-2]
-    c: 'An annex to the Army''s Civil Disturbance Plan, its intelligence collection plan, says the movements it calls "dissident elements" are "supporting the stated objectives of foreign elements which are detrimental to the USA," and orders commands to report the causes of disorders and the names of instigators and participants. It is circulated to the Justice Department, whose officials also make specific oral requests of Army intelligence officers.'
+    follows:
+      - cal.1967-11.intelligence-2
+    c: An annex to the Army's Civil Disturbance Plan, its intelligence collection plan, says the movements it calls "dissident elements" are "supporting the stated objectives of foreign elements which are detrimental to the USA," and orders commands to report the causes of disorders and the names of instigators and participants.{1} It is circulated to the Justice Department, whose officials also make specific oral requests of Army intelligence officers.{2}
     n: '[[w.sen-church-final-report-book-iii]], 501 n.483a, 798. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: 1971 *Hearings*, 1119–22 (cited by [[w.sen-church-final-report-book-iii]], 798 n.62-64); a military report (cited by [[w.sen-church-final-report-book-iii]], 501 n.483a). Check: the report does not date the oral requests. The order: after [[cal.1967-11.intelligence-2]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 798).'
+    src:
+      c: ab202078
+      rows:
+        - 'w.sen-church-final-report-book-iii 501 n.483a, 798: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 798 n.63: 1'
     aliases: [cal.1968-02-01.intelligence]
   - id: cal.1968-02-02.vietnam-tet
     when: Feb. 2
@@ -9708,4 +9714,4 @@ entries:
     also: [king, war-opposition]
     c: 'Early in the year the Army plans its second concerted domestic operation against a civilian demonstration, the Washington Spring Project: King has announced that he will bring the nation''s poor to the capital in April, and antiwar groups mean to use the occasion. King is assassinated, and the project does not go ahead as planned.'
     n: '[[w.sen-church-final-report-book-iii]], 798. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
-    tags: [ok:fields-at]
+    tags: [ok:fields-at, a:place:washington]
