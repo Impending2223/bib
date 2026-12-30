@@ -388,7 +388,7 @@ ops:
       - vietnam-diplomacy
       place: saigon
       follows:
-      - cal.1967-09-12.vietnam-saigon-2
+      - cal.1967-09-12.vietnam-saigon
       c: Bunker cautions Washington that any overture by the Saigon government to Hanoi has to be taken in close
         cooperation with the United States.
       n: '[FRUS 1964–68, V, doc. 320](https://history.state.gov/historicaldocuments/frus1964-68v05/d320) (n.6).
@@ -1468,7 +1468,7 @@ ops:
       thread: vietnam-pennsylvania
       place: washington
       follows:
-      - cal.1967-09-15.vietnam-pennsylvania-4
+      - cal.1967-09-15.vietnam-pennsylvania-2
       c: 'State accepts Kissinger''s addition. It fears that the warning that Hanoi does not want talks, even as
         Marcovich''s and Aubrac''s own view, may sound to Bộ like an ultimatum from Washington despite their disclaimer.
         Nor must they or Bộ think Washington has renewed any assurance against bombing near Hanoi: no bombing there
@@ -2013,6 +2013,15 @@ ops:
       - name:bundy-william
       - name:thanom-kittikachorn
       - name:martin-graham-a
+- edit:
+    id: cal.1967-09-15.thailand
+    base: 12495e46
+    set:
+      n: '[FRUS 1964–68, XXVII, doc. 353](https://history.state.gov/historicaldocuments/frus1964-68v27/d353). "7:27
+        p.m. on September 15" (doc. 353 n.2); see docs. 357 and 358. Made public: FRUS 1964–68, XXVII (2000). Names:
+        Johnson, Rusk, McNamara, Rostow.'
+    settles:
+    - 'Check: the place.'
 - add-words:
     id: cal.1967-09-15.thailand
     after: end
@@ -2030,11 +2039,13 @@ ops:
     - Thanom
     - Thanat
     - Pote Sarasin
+    - Martin
     tags:
     - name:unger-leonard
     - name:thanom-kittikachorn
     - name:thanat-khoman
     - name:sarasin-pote
+    - name:martin-graham-a
 - add:
     entry:
       id: cal.1967-09-15.thailand-7
@@ -2286,6 +2297,11 @@ ops:
       before the message was passed'
 - edit:
     id: cal.1967-09-13.vietnam
-    base: a4c8b228
+    base: 16f4a2a9
+    set:
+      time: 1967-09-13T16:32Z
+- edit:
+    id: cal.1967-09-13.south-africa
+    base: dbfd6484
     set:
       time: 1967-09-13T16:32Z

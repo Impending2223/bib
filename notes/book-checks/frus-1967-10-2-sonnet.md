@@ -10,9 +10,9 @@ Rows that are not a plain "supports":
 
 | entry | difference |
 | --- | --- |
-| cal.1960-07-16.trade | XVII, doc. 128 n.2 dates the Polish claims agreement Apr. 16, 1960; the calendar (FRUS 1958-60, X) has July 16. Check added. |
-| cal.1967-10-09.space | XXXIV, doc. 61 gives Welsh's signature "E.C. Welsh"; the old "Check: Welsh, named by title only" can now be struck. |
-| cal.1964-01-16.poland | thanks Ball for most-favored-nation status in Jan. 1964, before the Mar. 26, 1964 restoration XVII, doc. 128 n.2 gives. |
+| cal.1960-07-16.trade | XVII, doc. 128 n.2 gives Apr. 16, 1960 for the signing; the 11 UST text and Herter's memorandum (FRUS 1958-60, X, pt. 2, doc. 109) give July 16. Settled: July 16 stands; noted with the cite. |
+| cal.1967-10-09.space | XXXIV, doc. 61 gives Welsh's signature "E.C. Welsh"; the old Check is settled by the merger's edit. |
+| cal.1964-01-16.poland | The thanks are for the authorization in section 402 of the Foreign Assistance Act of Dec. 16, 1963 (XVII, doc. 116 n.3), not the Mar. 26, 1964 direction (doc. 117 n.4). Line mended. |
 
 ## Passed over
 
@@ -39,4 +39,4 @@ The list was made by going through each document and its footnotes against the e
 
 ### Points to settle
 - cal.1967-10-06.angola: the matter of the 303 Committee memorandum (two pages withheld).
-- The Thai troop figures: 8,500, 10,000, 10,800 (documents 362-364).
+- The Thai troop figures (documents 362-364) agree with the September entries: a 10,800-man brigade counts the 2,300 already going, so 8,500 are added; Johnson asks 10,000 added.

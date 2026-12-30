@@ -7593,3 +7593,63 @@ Each awaits a source that gives its time; the book gives none.
 - *Documents on Disarmament, 1966*, 562-567, and *1967*, 5-24 and 382-394: Fisher, McNamara (XI, docs. 202-203).
 - *U.S. Commitments to Foreign Powers* (Senate Foreign Relations hearings, 1967), 49-71: Macomber's letter and attachments (XIX, doc. 431 n.2).
 - The unprinted records cited, each a "To check" on its entry.
+
+## FRUS Sept. 1-6, 1967 (frus-1967-09-1, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-1-sonnet.md)
+
+- Sources not reached: the unprinted records named in the footnotes, registered as witnesses; among them Manila airgram A-127, La Paz telegram 408 and the 303 Committee minutes of Sept. 8.
+- cal.1968-02-12.testing-npt: FRUS 1964-68, XI, doc. 226 (Rusk's advice on Protocol II), not in this list, behind "To check:".
+- cal.1967-08.latin-america-bolivia: XXXI, 168 n.2 dates the five caches early August, 167 n.3 the capture late August.
+- cal.1967-09-06.latin-america-bolivia-2: 168 (Sept. 6) reports the 303 Committee's decision that n.4 dates Sept. 8.
+- cal.1967-09-19.congress: the place of the leadership breakfast is not given.
+
+## FRUS Sept. 7-12, 1967 (frus-1967-09-2, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-2-sonnet.md)
+
+- Guevara's capture and death: XXXI doc. 63 n.2 points to docs. 170–173, not read.
+- `cal.1967-09-06.vietnam-pennsylvania`: notes of the McNamara–Rusk telephone call, Rusk Files, Lot 72 D 192, Telcons (V doc. 307 n.2).
+- `cal.1967-09-11.vietnam-pennsylvania`: Kissinger's report, V doc. 315, not read.
+- `cal.1967-09-12.vietnam`: the report "Implications of an Unfavorable Outcome in Vietnam" itself, Country File, Vietnam, Outcome CIA Study (V doc. 316).
+- `cal.1967-09-15.thailand`: XXVII docs. 357 and 358, not read.
+- The Vietnam discussion at the Sept. 12 lunch, which XXVIII doc. 310 leaves to volume V; the rest of Locke's memorandum (items 2–5).
+- `cal.1967-09-15.israel`: the joint State–Defense message to Tel Aviv and the transcript of the Weizman talks (XIX doc. 436 n.2).
+- Johnson's reply of Sept. 25 to Faisal, to be printed in XIX (XXI doc. 301 n.3), not read.
+- XXIII doc. 545 and its n.2 (cited by doc. 548 n.2), not read.
+- New Delhi airgram A-14 of July 6 (XXV doc. 457 n.5), not read.
+- Telegram 2555 from Bonn, Sept. 7, on Brandt and Tsarapkin (XV doc. 229 n.3).
+
+## FRUS Sept. 13-15, 1967 (frus-1967-09-3, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-3-sonnet.md)
+
+- Telegrams 3383 and 3486 from Paris, Sept. 14 and 16 (vietnam-pennsylvania).
+- "Blueprint" and the Bunker Papers, pages on the Sept. 13 report (V doc. 320).
+- Telegram 2794 from Bangkok, Sept. 6, and Tab B to Bundy's Sept. 15 memorandum (thailand).
+- Telegrams 37916 and 38829 to New Delhi, Sept. 15-16, and the memoranda of Desai's talks (india).
+- Telegram 4201 from Kinshasa, Sept. 15 (congo).
+- INR Research Memorandum REA-40, Sept. 17 (korea).
+- Jorden's May 9 and Wright's Sept. 14 memoranda on rubber (malaya).
+- XXVI doc. 283: the day Johnson saw Malaysia's Finance Minister is to be settled.
+
+## FRUS Sept. 16-20, 1967 (frus-1967-09-4, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-4-sonnet.md)
+
+- Telegrams 3318-3320 from Bangkok, Sept. 19, the Embassy's report on the Thai offer (POL 27 VIET S; thailand); not printed.
+- Bunker's telegram 6460 in full, with the parts the volume omits (Senate and House elections, pacification, economy, Chieu Hoi, casualties): [[w.bunker-papers]], 168-75.
+- The Department's statement of Sept. 18 on the Ashmore contacts, *American Foreign Policy: Current Documents, 1967*, 990-92.
+- Goldberg's General Assembly speech of Sept. 21, same volume, 992-95.
+- Thalmann's findings on Jerusalem, UN document S/8146.
+- Paris telegrams 3341, 3415 and 3492 and Aubrac's notes of the Bộ interview (vietnam-pennsylvania); not printed.
+
+## FRUS Sept. 21-25, 1967 (frus-1967-09-5, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-5-sonnet.md)
+
+- XXI doc. 102: whether Eagleton met Ali Nasser on Sept. 21 or before; Aden telegram 344 not read (middle-east-south-arabia).
+- XXIV doc. 644: whether Jonathan's call of Sept. 22 and Assembly speech of Sept. 25 took place (lesotho).
+- XIII doc. 266: the date of Fontaine's Le Monde article on French withdrawal from the North Atlantic Treaty.
+- XIX doc. 446: who the Yugoslav Foreign Minister was; the volume's list of persons does not name him.
+- McPherson's memorandum of Sept. 20; Bonn telegrams 3237, 2681, 2737 and 2964; Tel Aviv telegrams 31492 and 37827; Hong Kong telegram 1786; Kiesinger's letter of Dec. 8; the Sisco message of Sept. 19: not read.
+- Johnson's letter of Sept. 25 to Faisal, listed above as not read, is now read (XIX doc. 447; cal.1967-09-25.saudi-arabia).
+
+## FRUS Sept. 26-30, 1967 (frus-1967-09-6, merged Dec. 30, 2026; notes/book-checks/frus-1967-09-6-sonnet.md)
+
+- Rusk's talks with Gromyko of Sept. 25, 27 and 28, Kohler Files, Lot 71 D 460, and telegram Secto 5 (XIV doc. 247 n.2).
+- The other portions of Rusk's talks with Kyprianou and Economou-Gouras, Conference Files, Lot 68 D 453, CF 216 (XVI docs. 305, 306), and with Caglayangil (XVI doc. 305 n.2).
+- Bunker's weekly telegram of Sept. 27 in Pike, *The Bunker Papers*, 176-84 (V doc. 338 n.3).
+- The Humphrey-Seda memorandum of Oct. 3 (XXVI doc. 245 n.2) and the Rusk-Miki memoranda of Sept. 14 and 16 (XXIX, pt. 2, doc. 97 n.2).
+- The other parts of the Rusk-Muller talk (XXIV doc. 645, part 6 of 8).
+- The paper of May 20, 1966, on 303 Committee submissions, not found (XXXIII doc. 269 n.2).

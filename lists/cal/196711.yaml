@@ -2287,6 +2287,16 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (Nov. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (2016). Names: Brezhnev, Chernenko.'
     tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, vis:only:ussr]
     time_zone: Europe/Moscow
+  - id: cal.1967-11-09.intelligence
+    when: Nov. 9
+    date: '1967-11-09'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967-10.intelligence-3
+    c: Hughes forwards State's intelligence report to Clifford for the President's Foreign Intelligence Advisory Board.
+    n: '[FRUS 1964–68, XXXIII, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v33/d270) (n.1). Made public: FRUS 1964–68, XXXIII (2004). Names: Hughes, Clifford. Check: the place.'
+    tags: [name:hughes-thomas-l, name:clifford-clark]
   - id: cal.1967-11-10.governors-tx
     when: Nov. 10
     date: '1967-11-10'
@@ -3145,8 +3155,13 @@ entries:
     when: Nov. 15
     date: '1967-11-15'
     thread: cyprus
-    c: Cyprus. Grivas's National Guard attacks the Turkish Cypriot villages of Ayios Theodoros and Kophinou; fighting stops on orders from Athens. Turkey readies an invasion and demands the Greek troops on the island withdrawn and Grivas out.
-    n: 'FRUS 1964–68, XVI, doc. [308](https://history.state.gov/historicaldocuments/frus1964-68v16/d308). To check: [[w.nicolet-united-states-policy-towards]]; [[w.miller-united-states-and-the]]. See [[cal.1964-01-25.europe-and-the-alliance]]. Names: Grivas.'
+    c: Cyprus. Grivas's National Guard attacks the Turkish Cypriot villages of Ayios Theodoros and Kophinou; fighting stops on orders from Athens. Turkey readies an invasion and demands the Greek troops on the island withdrawn and Grivas out.{1} On Nov. 16 Turkey demands that the Greek Cypriots stop their attacks at once and threatens to intervene; its note to Greece of Nov. 17 also asks compensation for the victims and an end to restrictions on the Turkish Cypriots.{2}
+    n: 'FRUS 1964–68, XVI, doc. [308](https://history.state.gov/historicaldocuments/frus1964-68v16/d308). [[w.foreign-relations-of-the]], [FRUS 1964–68, XVI, doc. 307](https://history.state.gov/historicaldocuments/frus1964-68v16/d307) (editorial note). To check: [[w.nicolet-united-states-policy-towards]]; [[w.miller-united-states-and-the]]. See [[cal.1964-01-25.europe-and-the-alliance]]. Names: Grivas.'
+    src:
+      c: 167e8884
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v16/d308: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v16/d307: 2'
     tags: [name:grivas-george, a:polity:cy, a:place:athens, a:polity:tr]
   - id: cal.1967-11-15.poverty
     when: Nov. 15
@@ -3386,6 +3401,13 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 222 (Nov. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 222 (2016). Names: Brezhnev, Khalid Bakdash, Suslov, Ponomarev. The log writes Bogdash; the editors give Bakdash.'
     tags: [polity:ussr, name:brezhnev-leonid, name:bakdash-khalid, name:suslov-mikhail-a, name:ponomarev-boris-n, a:polity:sy]
     time_zone: Europe/Moscow
+  - id: cal.1967-11-15.singapore
+    when: Nov. 15
+    date: '1967-11-15'
+    thread: singapore
+    c: Galbraith, ambassador to Singapore, writes Rostow that he does not know what Lee and Johnson said but concludes from later talks with Lee that the meeting left him with a deeply favorable impression of the President and a desire to help him.
+    n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284) (n.1). Made public: FRUS 1964–68, XXVI (2000). To check: Galbraith to Rostow, Nov. 15, 1967, Central Files, POL 7 SINGAPORE (cited by FRUS 1964–68, XXVI, doc. 284 n.1). Names: Galbraith, Rostow, Lee Kuan Yew, Johnson. Check: the place.'
+    tags: [name:galbraith-francis-j, name:rostow-walt-w, name:lee-kuan-yew, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1967-11-16.vietnam
     when: Nov. 16
     date: '1967-11-16'
@@ -4640,6 +4662,16 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 223 (Nov. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 223 (2016). Names: Brezhnev, Povaly, Tsukanov, Ustinov, Gromyko, G. S. Zolotukhin, Akhundov, L. N. Yefremov, Kirilenko, I. T. Novikov, Barmin, N. S. Ryzhov, Mesyatsev, Shchelokov, Limarev.'
     tags: [polity:ussr, name:brezhnev-leonid, name:povaly, name:tsukanov, name:ustinov-dmitriy-f, name:gromyko-andrei, name:g-s-zolotukhin, name:akhundov, name:l-n-yefremov, name:kirilenko-andrei-p, name:i-t-novikov, name:barmin, name:n-n-mesyatsev, name:shchelokov, name:v-m-limarev, vis:only:ussr, name:n-s-ryzhov, a:place:krasnodar, a:place:baku, a:place:stavropol]
     time_zone: Europe/Moscow
+  - id: cal.1967-11-21.middle-east-six-day-war-aftermath
+    when: Nov. 21
+    date: '1967-11-21'
+    thread: middle-east-six-day-war-aftermath
+    also: [soviet-union]
+    perhaps:
+      - cal.1967-11-21.soviet-union-leadership-2
+    c: Johnson and Kosygin exchange letters on the Middle East again, their second exchange before the Security Council adopts Resolution 242.
+    n: 'Editorial note, [FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251). Made public: FRUS 1964–68, XIV (2001). To check: the letters, FRUS 1964–68, XIX (cited by FRUS 1964–68, XIV, doc. 251). Names: Johnson, Kosygin. Check: who wrote first.'
+    tags: [name:johnson-lyndon-b, name:kosygin-aleksei]
   - id: cal.1967-11-22.middle-east
     when: Nov. 22
     date: '1967-11-22'
@@ -4650,7 +4682,7 @@ entries:
     cut_from:
       '7': '6'
       '8': '6'
-    n: '[FRUS 1964–68, XIV, doc. 217](https://history.state.gov/historicaldocuments/frus1964-68v14/d217). [FRUS 1964–68, XXXIII, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v33/d417) (Resolution 242). Security Council Resolution [242 (1967)](https://undocs.org/S/RES/242(1967)). [FRUS 1964–68, XIX, doc. 534](https://history.state.gov/historicaldocuments/frus1964-68v19/d534); [doc. 535](https://history.state.gov/historicaldocuments/frus1964-68v19/d535); [doc. 541](https://history.state.gov/historicaldocuments/frus1964-68v19/d541); [doc. 542](https://history.state.gov/historicaldocuments/frus1964-68v19/d542). [[w.drea-mcnamara-clifford-and-the-2011]], 450 (the resolution, the British draft, withdrawal); [[w.dobrynin-in-confidence]], 166–67 (Kosygin''s message; the resolution and its day); [[w.dallek-flawed-giant]], 431–32 (Resolution 242 passed Nov. 22: "just and lasting peace," "secure and recognized boundaries," Israeli withdrawal "from territories occupied in the recent conflict"; not the British draft or the vote); [[w.gaulle-discours-et-messages-5]], chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 22, 1967. [[w.rusk-as-i-saw-it-1990]], 388–89 (Resolution 242); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 343 n.105 (the editors: Resolution 242). To check: [[w.quandt-peace-process]]; [[w.spiegel-other-arab-israeli-conflict]]. See [[cal.1967-06-05.middle-east]]. Names: Kosygin, U Thant, Jarring, Johnson.'
+    n: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251) (the exchange of Nov. 19). [FRUS 1964–68, XIV, doc. 217](https://history.state.gov/historicaldocuments/frus1964-68v14/d217). [FRUS 1964–68, XXXIII, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v33/d417) (Resolution 242). Security Council Resolution [242 (1967)](https://undocs.org/S/RES/242(1967)). [FRUS 1964–68, XIX, doc. 534](https://history.state.gov/historicaldocuments/frus1964-68v19/d534); [doc. 535](https://history.state.gov/historicaldocuments/frus1964-68v19/d535); [doc. 541](https://history.state.gov/historicaldocuments/frus1964-68v19/d541); [doc. 542](https://history.state.gov/historicaldocuments/frus1964-68v19/d542). [[w.drea-mcnamara-clifford-and-the-2011]], 450 (the resolution, the British draft, withdrawal); [[w.dobrynin-in-confidence]], 166–67 (Kosygin''s message; the resolution and its day); [[w.dallek-flawed-giant]], 431–32 (Resolution 242 passed Nov. 22: "just and lasting peace," "secure and recognized boundaries," Israeli withdrawal "from territories occupied in the recent conflict"; not the British draft or the vote); [[w.gaulle-discours-et-messages-5]], chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 22, 1967. [[w.rusk-as-i-saw-it-1990]], 388–89 (Resolution 242); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 343 n.105 (the editors: Resolution 242). To check: [[w.quandt-peace-process]]; [[w.spiegel-other-arab-israeli-conflict]]. See [[cal.1967-06-05.middle-east]]. Names: Kosygin, U Thant, Jarring, Johnson.'
     src:
       c: bcbc6e00
       rows:
@@ -4668,6 +4700,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 22, 1967: 1, 2, 3, 4, 5, 7, 8'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 343 n.105: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d217: 9'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d251: 1'
     tags: [name:kosygin-aleksei, name:johnson-lyndon-b, name:u-thant, name:jarring-gunnar-v, name:goldberg-arthur-j, a:polity:il, a:polity:uk]
     short: Resolution 242
   - id: cal.1967-11-22.welfare
@@ -4695,9 +4728,14 @@ entries:
     when: Nov. 22
     date: '1967-11-22'
     thread: cyprus
-    c: 'Cyprus. Vance sent as Johnson''s emissary: Ankara, Athens, Nicosia. Brosio and Rolz-Bennett for NATO and the UN.'
-    n: 'FRUS 1964–68, XVI, doc. [318](https://history.state.gov/historicaldocuments/frus1964-68v16/d318) (Nov. 23). See [[cal.1967-11-15.europe-and-the-alliance]]. Names: Vance, Brosio, Rolz-Bennett, Johnson.'
-    tags: [name:vance-cyrus, name:brosio-manlio-g, name:rolz-bennett-jose, name:johnson-lyndon-b, a:polity:cy, a:place:ankara, a:place:athens, a:place:nicosia]
+    c: 'Cyprus. Vance sent as Johnson''s emissary: Ankara, Athens, Nicosia. Brosio and Rolz-Bennett for NATO and the UN.{1} The U.S. decides on the envoy after consulting the states concerned and at the UN, to support UN and NATO efforts to avert a military clash. U Thant announces Rolz-Bennett''s mission on Nov. 22 with an "urgent appeal for utmost restraint". Vance reaches Ankara at noon on Nov. 23 and shuttles among Ankara, Athens and Nicosia until Dec. 4, seeking a peaceful settlement.{2}'
+    n: 'FRUS 1964–68, XVI, doc. [318](https://history.state.gov/historicaldocuments/frus1964-68v16/d318) (Nov. 23). [[w.foreign-relations-of-the]], [FRUS 1964–68, XVI, doc. 307](https://history.state.gov/historicaldocuments/frus1964-68v16/d307) (editorial note). See [[cal.1967-11-15.europe-and-the-alliance]]. Names: Vance, Brosio, Rolz-Bennett, Johnson, U Thant.'
+    src:
+      c: 5ca799ae
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v16/d318: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v16/d307: 2'
+    tags: [name:vance-cyrus, name:brosio-manlio-g, name:rolz-bennett-jose, name:johnson-lyndon-b, a:polity:cy, a:place:ankara, a:place:athens, a:place:nicosia, name:u-thant]
   - id: cal.1967-11-22.opinion
     when: Nov. 22
     date: '1967-11-22'
@@ -5146,6 +5184,23 @@ entries:
     c: De Gaulle condoles with Mme Jacques Pigeonneau on the death of Pigeonneau, a diplomat of great merit whom de Gaulle esteemed, who served France in exemplary fashion, above all in the years of trial, with determination and courage; he and Mme de Gaulle share her great grief and ask her to tell her family so.
     n: '[[w.gaulle-lettres-notes-et-carnets-1997]], Nov. 24, 1967, to Mme Pigeonneau. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Mme Pigeonneau, Pigeonneau, Mme de Gaulle.'
     tags: [name:de-gaulle-charles, name:mme-jacques-pigeonneau, name:jacques-pigeonneau, name:yvonne-de-gaulle, a:polity:fr]
+  - id: cal.1967-11-24.trade-world
+    when: Nov. 24
+    date: '1967-11-24'
+    place: geneva
+    thread: trade-world
+    also: [trade]
+    c: GATT's Contracting Parties end their 24th session at Geneva, sitting since Nov. 9 to review the Kennedy Round and plan future work. With the Kennedy Round just ended, they judge that no new major initiative for a multilateral and comprehensive move to freer trade can reasonably be expected in the near future. They set up a committee on industrial trade, agree to one on agriculture, and have the Secretariat analyze tariffs as they will stand after the concessions and list nontariff barriers. They reach numerous conclusions in favor of more trade for developing countries.
+    n: '[FRUS 1964–68, VIII, doc. 373](https://history.state.gov/historicaldocuments/frus1964-68v08/d373). To check: the U.S. delegation''s report, *American Foreign Policy: Current Documents, 1967*, 1130–33 (cited by FRUS 1964–68, VIII, doc. 373). Check: the day of the communiqué.'
+  - id: cal.1967-11-24.trade-world-2
+    when: Nov. 24
+    date: '1967-11-24'
+    place: geneva
+    thread: trade-world
+    also: [trade]
+    c: 'The GATT session''s final communiqué names the major problems left after the Kennedy Round: barriers to trade in industrial goods, trade in farm products, and the trade of the developing countries. Henry Brodie, the U.S. delegation''s chairman, sends its report to Rusk.'
+    n: '[FRUS 1964–68, VIII, doc. 373](https://history.state.gov/historicaldocuments/frus1964-68v08/d373). See [[cal.1967-11-24.trade-world]]. Names: Brodie, Rusk. Check: the days of the communiqué and the report.'
+    tags: [name:brodie, name:rusk-dean]
   - id: cal.1967-11-25.vietnam-barrier
     when: Nov. 25
     date: '1967-11-25'
@@ -5420,8 +5475,13 @@ entries:
     when: Nov. 27
     date: '1967-11-27'
     thread: trade
-    c: 'The Kennedy Round. Johnson sends Congress the agreement signed at Geneva June 30, as the Trade Expansion Act requires: concessions on $7½ to $8 billion of American exports, cuts on about as much of its imports.'
-    n: 'Special Message to the Congress Transmitting Multilateral Trade Agreement Concluding the Kennedy Round of Trade Negotiations, [1967 Pub. Papers 1072](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=464) (Nov. 27, 1967). To check: [[w.preeg-traders-and-diplomats]]; [[w.zeiler-american-trade-and-power]]. See [[cal.1964-05-04.trade]]. Names: Johnson.'
+    c: 'The Kennedy Round. Johnson sends Congress the agreement signed at Geneva June 30, as the Trade Expansion Act requires: concessions on $7½ to $8 billion of American exports, cuts on about as much of its imports.{1} He reports that the standards set for the negotiators, reciprocity and safeguards for vulnerable industries, have been met, outlines the agreement, and refers Congress to the report on the concessions, which each member has received. A report of what the other major participants granted by commodity group will follow.{2} He says he will shortly proclaim the U.S. cuts from Jan. 1, 1968, and will seek the Senate''s consent to the World Grains Arrangement reached at Rome. He will send a trade bill to carry out the American Selling Price agreement, revise adjustment assistance for firms and workers and authorize efforts to make further progress in world trade.{3}'
+    n: '[FRUS 1964–68, VIII, doc. 374](https://history.state.gov/historicaldocuments/frus1964-68v08/d374). Special Message to the Congress Transmitting Multilateral Trade Agreement Concluding the Kennedy Round of Trade Negotiations, [1967 Pub. Papers 1072](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=464) (Nov. 27, 1967). To check: [[w.preeg-traders-and-diplomats]]; [[w.zeiler-american-trade-and-power]]. See [[cal.1964-05-04.trade]]. Names: Johnson.'
+    src:
+      c: cafddf87
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=464: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d374: 2, 3'
     tags: [name:johnson-lyndon-b, a:place:geneva]
     short: the agreements sent to Congress
     time_range:
@@ -7285,8 +7345,14 @@ entries:
     date: 1967-11
     thread: trade
     also: [farm, grains]
-    c: The International Grains Arrangement, negotiated in the Kennedy Round, is signed, comprising a wheat trade convention and a food aid convention with interpretations and understandings; it supersedes the wheat agreement of 1962.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 300, 1332 n.4. Check: the day and the place.'
+    c: The International Grains Arrangement, negotiated in the Kennedy Round, is signed, comprising a wheat trade convention and a food aid convention with interpretations and understandings; it supersedes the wheat agreement of 1962.{1} John A. Schnittker signs it for the United States on Nov. 8.{2}
+    n: '[FRUS 1964–68, VIII, doc. 374](https://history.state.gov/historicaldocuments/frus1964-68v08/d374). [[w.akten-zur-auswartigen-politik]], no. 300, 1332 n.4. Check: the day and the place. Names: Schnittker.'
+    src:
+      c: e9ac43a6
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 300, 1332 n.4: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d374: 2'
+    tags: [name:schnittker-john-a]
   - id: cal.1967-11.civil-disorders
     when: Nov.
     date: 1967-11
@@ -7533,3 +7599,11 @@ entries:
     c: The 303 Committee approves money, the sum not declassified, for political parties in Vietnam, to be run by Bunker and directed to nascent parties and individual Assembly members.
     n: '[FRUS 1964–68, V, doc. 288 n.3](https://history.state.gov/historicaldocuments/frus1964-68v05/d288). Made public: FRUS 1964–68, V (2002). To check: memorandum from MacDonald to Denney, July 26, 1968, INR Historical Files (cited by FRUS 1964–68, V, doc. 288). Names: Bunker. Check: the day. Check: the place.'
     tags: [name:bunker-ellsworth]
+  - id: cal.1967-11.transition-and-staff
+    when: Nov.
+    date: 1967-11
+    thread: transition-and-staff
+    follows:
+      - cal.1967-10-05.transition-and-staff
+    c: The *Foreign Service Journal* prints the Career Principals Committee's interim report as a supplement to its November issue, pages 30A–30D.
+    n: '[FRUS 1964–68, XXXIII, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v33/d128). Made public: FRUS 1964–68, XXXIII (2004).'

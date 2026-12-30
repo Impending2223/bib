@@ -120,6 +120,15 @@ entries:
     thread: europe-and-the-alliance
     c: NATO's decision to establish a Standing Naval Force takes effect.
     n: '[FRUS 1964–68, XII, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v12/d168) (n.5, the editors'' reading of the "proposed Maritime Declaration"). Made public: FRUS 1964–68, XII (2001). Check: the decision and its day. Check: that the force took effect then.'
+  - id: cal.1968-01-01.trade
+    when: Jan. 1
+    date: '1968-01-01'
+    thread: trade
+    follows:
+      - cal.1967-12-16.trade
+    c: The Geneva (1967) Protocol to GATT enters into force for the U.S. The Tariff Schedules are modified from this day as Proclamation 3822 provides.
+    n: '[FRUS 1964–68, VIII, doc. 375](https://history.state.gov/historicaldocuments/frus1964-68v08/d375); [82 Stat. 1455](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg1455.pdf). To check: GATT, *Basic Instruments and Selected Documents*, Fifteenth Supplement (1968), 5–8 (cited by FRUS 1964–68, VIII, doc. 375).'
+    tags: [ok:fields-place]
   - id: cal.1968-01-02.welfare
     when: Jan. 2
     date: '1968-01-02'
@@ -2612,6 +2621,16 @@ entries:
     c: 'Vincent DePalma, a close associate of the Minutemen''s founder Robert B. DePugh, tells a Denver Alcohol, Tobacco and Firearms agent he has left them: nineteen strike teams are to assassinate prominent persons, King among them, if DePugh is ever imprisoned; the Minutemen plan race riots in the summer of 1968. The FBI, told by ATF, fails to find him and looks no further until after King''s death; he had said he was moving to Oregon.'
     n: '[[w.hsca-final-report]], 375–76. To check: Report of FBI Special Agent William Booth, Feb. 15, 1968, FBI headquarters Vincent DePalma file (cited by [[w.hsca-final-report]], 375 n.1); FBI airtel, Director to Denver, Feb. 6, 1968, FBI headquarters Vincent DePalma file (cited by [[w.hsca-final-report]], 376 n.4). Made public: [[w.hsca-final-report]] (1979). Names: DePalma, DePugh, King.'
     tags: [name:vincent-depalma, name:robert-b-depugh, name:king-martin-luther-jr, ok:fields-place, a:place:oregon]
+  - id: cal.1968-01-15.trade
+    when: Jan. 15
+    date: '1968-01-15'
+    thread: trade
+    also: [textiles-and-fibers]
+    follows:
+      - cal.1967-10-04.trade
+    c: Johnson receives the Tariff Commission's report on textiles and apparel.
+    n: 'Statement by the President on Asking for a Report on the Economic Condition of the Textile and Apparel Industries, [1967 Pub. Papers 891](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=283) (Oct. 4, 1967) (the editors'' note). Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1968-01-16.europe-and-the-alliance
     when: Jan. 16
     date: '1968-01-16'
@@ -12033,3 +12052,16 @@ entries:
     c: 'On the offensive, Walter Cronkite of CBS is quoted: "What the hell is going on? I thought we were winning this war." Senator John Stennis, chairman of Armed Services and a strong supporter of the war, calls the attacks "embarrassing" and "humiliating to the Johnson Administration," and the enemy''s "a victory of surprise" if not "in a military sense."'
     n: '[[w.wicker-one-of-us]], 288. Names: Cronkite, Stennis, Johnson. Check: the days of the two remarks.'
     tags: [name:cronkite-walter, name:stennis-john-c, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1968.trade-3
+    when: '1968'
+    date: '1968'
+    thread: trade
+    follows:
+      - cal.1967-11-27.trade
+    c: The legal instruments of the Kennedy Round are printed in five volumes as House Document 184.
+    n: '[FRUS 1964–68, VIII, doc. 374](https://history.state.gov/historicaldocuments/frus1964-68v08/d374) (House Document 184, 90th Cong., 2d sess.). See [[cal.1967-11-27.trade]]. Check: the month.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1968.elections-1968-wallace-70
+        from: frus-1967-10-3-sonnet

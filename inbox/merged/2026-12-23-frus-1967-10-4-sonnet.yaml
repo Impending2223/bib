@@ -1,16 +1,17 @@
 patch: frus-1967-10-4-sonnet
-by: 'frus-1967-10-4 (Sonnet reader), Dec. 23, 2026'
+by: frus-1967-10-4 (Sonnet reader), Dec. 23, 2026
 ops:
 - place-key:
     key: scarborough
     name: Scarborough
     zone: Europe/London
-    in: gb
-    authority: recalled
+    in: uk
+    part: Great Britain
+    authority: wikidata:Q743521
 - add:
     entry:
       id: cal.1967-10-11.foreign-aid-5
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       time: '1967-10-11T16:10:00Z'
       thread: foreign-aid
@@ -47,10 +48,12 @@ ops:
       - name:smith-bromley-k
       - name:pierson-devier
       - name:hamilton-edward-k
+      follows:
+      - cal.1967-10-11.foreign-aid
 - add:
     entry:
       id: cal.1967-10-11.foreign-aid-2
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       time: '1967-10-11T16:10:00Z'
       thread: foreign-aid
@@ -62,11 +65,7 @@ ops:
       time_zone: America/New_York
       c: 'Gaud: PL-480 has gone from disposing of surpluses on very easy terms, through tougher conditions,
         to shortages in which "we were unable to do what we wanted to". Now surpluses are used while recipients''
-        specific self-help is still required. Four issues are put. The first is whether to insist on marketing
-        clauses or keep them flexible, and flexibility is recommended. The others are whether food aid
-        can fill, without risk to long-term aims, the gap Congress''s cut in AID funds leaves for Ceylon,
-        Colombia and Chile, whether to build buffer stocks in recipient countries, and whether to soften
-        terms and down payments, chiefly for Brazil and Colombia.'
+        specific self-help is still required.'
       n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
         [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463).
         Made public: FRUS 1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Gaud.'
@@ -74,8 +73,35 @@ ops:
       - name:gaud-william-s
 - add:
     entry:
+      id: cal.1967-10-11.foreign-aid-6
+      when: Oct. 11
+      date: '1967-10-11'
+      time: '1967-10-11T16:10:00Z'
+      thread: foreign-aid
+      also:
+      - farm
+      - india-and-china-food
+      place: washington
+      part_of: cal.1967-10-11.foreign-aid-5
+      time_zone: America/New_York
+      c: Four issues are put to the National Security Council. The first is whether to insist on specific
+        marketing clauses or decide case by case; stretching the requirements and keeping the clauses
+        flexible is recommended. The second is whether to raise food aid, without risk to long-term aims,
+        to fill the gap Congress's cut in AID funds leaves for Ceylon, Colombia and Chile. The others
+        are whether to build buffer stocks in recipient countries, and whether to soften the terms and
+        down payments of existing agreements, chiefly for Brazil and Colombia.
+      n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
+        [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463).
+        Made public: FRUS 1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]].'
+      tags:
+      - a:polity:br
+      - a:polity:co
+      - a:polity:cl
+      - a:polity:lk
+- add:
+    entry:
       id: cal.1967-10-11.foreign-aid-3
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       time: '1967-10-11T16:10:00Z'
       thread: foreign-aid
@@ -87,13 +113,7 @@ ops:
       part_of: cal.1967-10-11.foreign-aid-5
       time_zone: America/New_York
       c: 'Johnson asks why Brazil does not want U.S. wheat. Gaud and Freeman: Brazil thinks the terms
-        too high and the wheat too costly. Freeman: the wheat situation has turned around, and supplies
-        may well be down if crop estimates are right. Food agreements are tighter to force self-help,
-        and exports fell because the world harvest is good. The market overreacted, the fall in price
-        is now checked, and a bushel may be $1.50. The policy should be to move PL-480 wheat rather than
-        force commercial sales. The present estimate is that 400 million bushels must move to get a home
-        price of $1.40 to $1.50, against current sales of 300 million, and the only place to sell more
-        is India.'
+        too high and the wheat too costly.'
       n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
         [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463).
         Made public: FRUS 1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Johnson, Gaud,
@@ -105,8 +125,34 @@ ops:
       - a:polity:br
 - add:
     entry:
+      id: cal.1967-10-11.foreign-aid-7
+      when: Oct. 11
+      date: '1967-10-11'
+      time: '1967-10-11T16:10:00Z'
+      thread: foreign-aid
+      also:
+      - farm
+      - india-and-china-food
+      - grains
+      place: washington
+      part_of: cal.1967-10-11.foreign-aid-5
+      time_zone: America/New_York
+      c: 'Freeman: the wheat situation has turned around, and supplies may well be down if crop estimates
+        are right. Food agreements are tighter to force self-help, and exports fell because the world
+        harvest is good. The market overreacted, the fall in price is now checked, and a bushel may be
+        $1.50. The policy should be to move PL-480 wheat rather than force commercial sales. The present
+        estimate is that 400 million bushels must move to get a home price of $1.40 to $1.50, against
+        current sales of 300 million, and the only place to sell more is India.'
+      n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
+        [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463).
+        Made public: FRUS 1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Freeman.'
+      tags:
+      - name:freeman-orville-l
+      - a:polity:in
+- add:
+    entry:
       id: cal.1967-10-11.india-and-china-food
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       time: '1967-10-11T16:10:00Z'
       thread: india-and-china-food
@@ -121,24 +167,42 @@ ops:
         the question is India. Pushing wheat sales risks eroding the self-help terms and hurting the commercial
         market. He puts an option not listed in the Freeman–Gaud paper, to make the sale depend on India''s
         buying 500,000 tons of U.S. wheat, with other countries to match. Food aid should count in the
-        total for matching, and the domestic supply problem should not weaken matching in later years.
-        Walt Rostow: there is a chance to break India''s zonal bars on moving food, worth a try. At November''s
-        consortium, U.S. food aid should be counted in the U.S. contribution.'
+        total for matching, and the domestic supply problem should not weaken matching in later years.'
       n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
         [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463)
         (the paper, n.2: Freeman and Gaud to Johnson, "Food Aid for India in 1968"). Made public: FRUS
-        1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Johnson, Fowler, Freeman, Gaud,
-        Rostow.'
+        1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Johnson, Fowler, Freeman, Gaud.'
       tags:
       - name:johnson-lyndon-b
       - name:fowler-henry-h
       - name:freeman-orville-l
       - name:gaud-william-s
+- add:
+    entry:
+      id: cal.1967-10-11.india-and-china-food-2
+      when: Oct. 11
+      date: '1967-10-11'
+      time: '1967-10-11T16:10:00Z'
+      thread: india-and-china-food
+      also:
+      - farm
+      - foreign-aid
+      - grains
+      place: washington
+      part_of: cal.1967-10-11.foreign-aid-5
+      time_zone: America/New_York
+      c: 'Walt Rostow: there is a chance to break India''s zonal bars on moving food, worth a try. At
+        November''s consortium, the U.S. should try to get its food aid counted in its contribution.'
+      n: '[FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68);
+        [FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463)
+        (the paper, n.2: Freeman and Gaud to Johnson, "Food Aid for India in 1968"). Made public: FRUS
+        1964–68, IX (1997). See [[cal.1967-10-11.foreign-aid-5]]. Names: Rostow.'
+      tags:
       - name:rostow-walt-w
 - add:
     entry:
       id: cal.1967-10-11.foreign-aid-4
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       time: '1967-10-11T16:10:00Z'
       thread: foreign-aid
@@ -159,28 +223,8 @@ ops:
       - name:johnson-lyndon-b
 - add:
     entry:
-      id: cal.1967-10-10.india-and-china-food-15
-      when: 'Oct. 10'
-      date: '1967-10-10'
-      thread: india-and-china-food
-      also:
-      - farm
-      - foreign-aid
-      place: washington
-      c: 'Freeman and Gaud send Johnson a memorandum, "Food Aid for India in 1968", which lays out options.'
-      n: '[FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463)
-        (n.2); [FRUS 1964–68, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v09/d68)
-        (the paper''s options, as Fowler takes them up). Made public: FRUS 1964–68, XXV (2000). To check:
-        Freeman and Gaud to Johnson, Oct. 10, 1967 (cited by FRUS 1964–68, XXV, doc. 463 n.2). Names:
-        Freeman, Gaud, Johnson. Check: the place.'
-      tags:
-      - name:freeman-orville-l
-      - name:gaud-william-s
-      - name:johnson-lyndon-b
-- add:
-    entry:
       id: cal.1967-10-10.ghana-5
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: ghana
       also:
@@ -191,13 +235,13 @@ ops:
       - 1967-10-10T22:00Z
       time_band: afternoon
       time_zone: America/New_York
-      c: 'After the White House luncheon, Katzenbach, with Palmer and Ambassador Williams, calls on Ankrah
+      c: After the White House luncheon, Katzenbach, with Palmer and Ambassador Williams, calls on Ankrah
         at Blair House for some 45 minutes, in an excellent atmosphere. Ankrah repeats his thanks for
-        U.S. help in Ghana''s need. Next year, he expects, stabilization will be over, Ghana can plan
-        for progress and a civilian government will take over, and he hopes no military coup will ever
-        be needed again. Unemployment is the economic problem; donors'' help is too little and anything
-        the U.S. could do would be welcome. PL-480 helped at the start of the military regime, but real
-        development is needed to put people to work.'
+        U.S. help in Ghana's need. Next year, he expects, stabilization will be over, Ghana can plan for
+        progress and a civilian government will take over, and he hopes no military coup will ever be
+        needed again. Unemployment is the economic problem; donors' help is too little and anything the
+        U.S. could do would be welcome. PL-480 helped at the start of the military regime, but real development
+        is needed to put people to work.
       n: 'Department of State to Accra, [FRUS 1964–68, XXIV, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v24/d272)
         (from an uncleared memorandum of conversation, subject to revision). Made public: FRUS 1964–68,
         XXIV (1999). Names: Katzenbach, Palmer, Williams, Ankrah.'
@@ -209,7 +253,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.ghana-2
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: ghana
       also:
@@ -236,7 +280,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.ghana-3
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: ghana
       also:
@@ -263,12 +307,11 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.ghana-4
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: ghana
       also:
       - foreign-aid
-      - africa
       place: washington
       part_of: cal.1967-10-10.ghana-5
       time_range:
@@ -277,32 +320,53 @@ ops:
       time_band: afternoon
       time_zone: America/New_York
       c: 'Ankrah: Ghana is in the vanguard of African countries and should not slip back. The military
-        council judged that by the hand-over to civilians the country could make a go of it. Others copy
-        other regimes, but Ghana''s place is unique, and other states of the Organization of African Unity
-        are now convinced the council aims to help Ghanaians'' liberties. The U.S. should not prefer other
-        African states. Work with French-speaking neighbors would make them more independent and so more
-        democratic, and Ghana will soon be out of the woods but needs help. Katzenbach: PL-480 has some
-        possibilities. Ankrah welcomes it but says rigid PL-480 requirements would cause problems, and
-        urges flexible terms. Katzenbach: the U.S. will seek to do what it can.'
+        council, preparing to hand over to civilians, judged that by then the country could make a go
+        of it. Others copy other regimes, but Ghana''s place is unique, and other states of the Organization
+        of African Unity are now convinced the council aims to help Ghanaians'' liberties. The U.S., weighing
+        what the council does, should not put other African states before Ghana. Work with French-speaking
+        neighbors would make them more independent and so more democratic, and Ghana will soon be out
+        of the woods but needs help.'
       n: 'Department of State to Accra, [FRUS 1964–68, XXIV, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v24/d272)
         (from an uncleared memorandum of conversation, subject to revision). Made public: FRUS 1964–68,
-        XXIV (1999). See [[cal.1967-10-10.ghana-5]]. Names: Ankrah, Katzenbach.'
+        XXIV (1999). See [[cal.1967-10-10.ghana-5]]. Names: Ankrah.'
       tags:
       - name:ankrah-joseph-a
+- add:
+    entry:
+      id: cal.1967-10-10.ghana-6
+      when: Oct. 10
+      date: '1967-10-10'
+      thread: ghana
+      also:
+      - foreign-aid
+      place: washington
+      part_of: cal.1967-10-10.ghana-5
+      time_range:
+      - 1967-10-10T16:00Z
+      - 1967-10-10T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
+      c: 'Katzenbach: PL-480 has some possibilities. Ankrah welcomes it but says rigid PL-480 requirements
+        would cause problems, and urges flexible terms. Katzenbach: the U.S. will seek to do what it can.'
+      n: 'Department of State to Accra, [FRUS 1964–68, XXIV, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v24/d272)
+        (from an uncleared memorandum of conversation, subject to revision). Made public: FRUS 1964–68,
+        XXIV (1999). See [[cal.1967-10-10.ghana-5]]. Names: Katzenbach, Ankrah.'
+      tags:
       - name:katzenbach-nicholas
+      - name:ankrah-joseph-a
 - add:
     entry:
       id: cal.1967-10-11.space
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: space
       also:
       - soviet-union
       place: washington
-      c: 'Welsh, the Space Council''s Executive Secretary, writes Rusk that Humphrey has urged him to
-        send Rusk and Webb word of the need for more emphasis on international cooperation in space, with
-        both the Soviet Union and the noncommunist countries. He calls the remarks of the President and
-        Rusk at the Space Treaty ceremony an excellent foundation, and he is writing Webb separately.'
+      c: Welsh, the Space Council's Executive Secretary, writes Rusk that Humphrey has urged him to send
+        Rusk and Webb word of the need for more emphasis on international cooperation in space, with both
+        the Soviet Union and the noncommunist countries. He calls the remarks of the President and Rusk
+        at the Space Treaty ceremony an excellent foundation, and he is writing Webb separately.
       n: 'Letter from Welsh to Rusk, [FRUS 1964–68, XXXIV, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v34/d62)
         (a copy to Humphrey). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1967-10-10.space]]. Names:
         Welsh, Rusk, Humphrey, Webb.'
@@ -311,22 +375,24 @@ ops:
       - name:rusk-dean
       - name:humphrey-hubert-h
       - name:webb-james-e
+      follows:
+      - cal.1967-10-10.space
 - add:
     entry:
       id: cal.1967-10-12.west-germany
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: west-germany
       also:
       - europe-and-the-alliance
       place: bonn
-      c: 'McGhee sends Rusk an Embassy study, "To What Extent Should We Be Concerned about German Dealings
-        with The East?" The U.S. has generally endorsed German initiatives and set no limit on procedure
-        or substance. Misunderstanding is possible if German contacts reach discussion or agreement touching
-        U.S. and NATO interests, so it seems prudent to define where the U.S. expects to be consulted
-        in advance. The Embassy foresees no difficulty in West Germany''s seeking closer relations with
-        East Germany, the smaller East European states or the Soviet Union, which serve U.S. aims, and
-        thinks present consultation adequate.'
+      c: McGhee sends Rusk an Embassy study, "To What Extent Should We Be Concerned about German Dealings
+        with The East?" The U.S. has generally endorsed German initiatives and has so far tried to set
+        no limit on procedure or substance. Misunderstanding is possible if German contacts reach discussion
+        or agreement touching U.S. and NATO interests, so it seems prudent to define where the U.S. expects
+        to be consulted in advance. The Embassy foresees no present difficulty in West Germany's seeking
+        closer relations with East Germany, the smaller East European states or the Soviet Union, which
+        serve U.S. aims, and thinks present consultation adequate.
       n: 'Letter from McGhee to Rusk, [FRUS 1964–68, XV, doc. 232](https://history.state.gov/historicaldocuments/frus1964-68v15/d232)
         (the study is airgram A–459; McGhee recalls an earlier telegram, Bonn 2654). Made public: FRUS
         1964–68, XV (1999). To check: airgram A–459 from Bonn, Oct. 12, 1967, Department of State, Central
@@ -337,7 +403,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.west-germany-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: west-germany
       also:
@@ -345,15 +411,16 @@ ops:
       place: bonn
       part_of: cal.1967-10-12.west-germany
       c: 'McGhee: misunderstanding may lie in multilateral matters, above all European security, where
-        Kiesinger''s and Brandt''s government shows particular interest. Views so far agree, but the Germans
-        might some day feel compelled to push faster than circumstances call for, as on mutual cuts of
-        foreign troops in Germany, which both endorse in principle, or to consider communist proposals
-        such as the Rapacki Plan, likely to be disadvantageous to the West. The U.S. should make its views
-        clear on fit occasions. Copies go to the Under Secretary, Leddy, Kohler, Thompson and Cleveland;
-        he expects Leddy to gather comments, and will then draw a plan of action.'
+        Kiesinger''s and Brandt''s government shows particular interest. The proposals touch U.S. and
+        NATO interests. Views so far mostly agree, but the Germans might some day feel compelled to push
+        faster than circumstances call for. That could be on mutual cuts of foreign troops in Germany,
+        which both endorse in principle. They might also consider communist proposals such as the Rapacki
+        Plan, which would be disadvantageous to the West under foreseeable circumstances. The U.S. should
+        make its views clear on fit occasions. He sends the airgram to Katzenbach, Leddy, Kohler, Thompson
+        and Cleveland. He expects Leddy to gather comments, and will then draw a plan of action.'
       n: 'Letter from McGhee to Rusk, [FRUS 1964–68, XV, doc. 232](https://history.state.gov/historicaldocuments/frus1964-68v15/d232).
         Made public: FRUS 1964–68, XV (1999). See [[cal.1967-10-12.west-germany]]. Names: McGhee, Kiesinger,
-        Brandt, Leddy, Kohler, Thompson, Cleveland.'
+        Brandt, Katzenbach, Leddy, Kohler, Thompson, Cleveland.'
       tags:
       - name:mcghee-george-c
       - name:kiesinger-kurt-georg
@@ -362,10 +429,11 @@ ops:
       - name:kohler-foy-d
       - name:thompson-llewellyn-e
       - name:cleveland-harland
+      - name:katzenbach-nicholas
 - add:
     entry:
       id: cal.1967-10-27.west-germany
-      when: 'Oct. 27'
+      when: Oct. 27
       date: '1967-10-27'
       thread: west-germany
       also:
@@ -386,7 +454,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -395,9 +463,10 @@ ops:
       c: 'Battle meets Mahmoud Riad, the U.A.R.''s Foreign Minister, in Riad''s suite at the Waldorf,
         in a relaxed, friendly but somewhat inconclusive talk. Riad: the U.A.R. broke relations with the
         U.S. because of the confusion of the first day''s fighting, made worse by false reports from its
-        air force commanders, Syria and Jordan. The military, unwilling to admit the unreadiness that
-        lost the air force on June 5, misled the civilians and alleged American planes and pilots as the
-        excuse. The Department: this is as near an apology as the U.A.R. is likely to come.'
+        air force commanders, Syria and Jordan. The military, unwilling to admit the scandalous unreadiness
+        that lost the air force on June 5, misled the civilian leaders and alleged American planes and
+        pilots to cover its disgrace. The Department: this is as near an apology as the U.A.R. is likely
+        to come.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). To check: memorandum of conversation, Oct. 10, 1967 (cited
         by FRUS 1964–68, XIX, doc. 466 n.2). Names: Battle, Riad.'
@@ -409,19 +478,19 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-2
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
       - middle-east-six-day-war-aftermath
       place: new-york-city
       part_of: cal.1967-10-10.egypt
-      c: 'Riad also says that even the President was given wrong information, the command having "deliberately
+      c: Riad also says that even the President was given wrong information, the command having "deliberately
         misled Nasser in order to cover up its own errors." On June 4 and 5 the air force generals were
         quarreling. Radar and antiaircraft were shut down on the morning of June 5 because Amer and the
         air commander, Sidqi Mahmoud, were to leave for Sinai at 9. Not one Egyptian fighter was in the
         air when the Israelis came. The generals, unwilling to admit unreadiness, invented that Israel
-        had twice its planes and so had outside help.'
+        had twice as many planes as it did and so must have had outside help.
       n: '[FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466)
         (n.2, the memorandum of conversation). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]].
         Names: Riad, Nasser, Amer, Sidqi Mahmoud.'
@@ -434,7 +503,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-3
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -443,10 +512,11 @@ ops:
       part_of: cal.1967-10-10.egypt
       c: 'Riad: a chain of circumstances drew the U.A.R. into confrontation. Kosygin or Brezhnev told
         Anwar Sadat in Moscow that Israel was massing troops and would attack Syria on a set day, information
-        that seemed solid. The Soviets gave Jordan much the same, and Egypt had no choice but to take
-        it seriously and move into Sinai. The Sinai commander found the U.N. force between him and Israel
-        in the central sector and asked it withdrawn from that sector only, with no thought of Gaza or
-        Sharm ash-Shaykh. U Thant answered all or nothing, and one thing led to another.'
+        that seemed solid and well founded, no mere attaché speculation. The Soviets gave Jordan much
+        the same, and Egypt had no choice but to take it seriously and move into Sinai. The Sinai commander
+        found the U.N. force between him and Israel in the central sector and asked it withdrawn from
+        that sector only, with no thought of Gaza or Sharm ash-Shaykh. U Thant answered all or nothing,
+        and one thing led to another.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad, Kosygin, Brezhnev,
         Sadat, U Thant.'
@@ -463,7 +533,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-4
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -485,19 +555,19 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-5
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
       - middle-east-six-day-war-aftermath
       place: new-york-city
       part_of: cal.1967-10-10.egypt
-      c: 'Battle: U.S. efforts all went to preventing war. He had been glad of Zakaria Mohieddin''s visit
-        to Washington, had been immersed in plans for it, and had hoped talks would let something be worked
-        out. The U.S. too had been placed in difficulty: Israel''s 1957 withdrawal rested on U.S. assurances
-        of free passage in Tiran, and the Egyptians "pulled rug out from under us." The future will not
-        be easy, but a more permanent solution is imperative, though the U.S. does not know the answer.
-        The Middle East cannot face war every ten years.'
+      c: 'Battle: U.S. efforts all went to preventing war. He had been very glad Zakaria Mohieddin was
+        coming to Washington, had been immersed in plans for the visit, and had hoped talks would let
+        something be worked out. The U.S. too had been placed in difficulty: Israel''s 1957 withdrawal
+        rested on U.S. assurances of free passage in Tiran, and the Egyptians "pulled rug out from under
+        us." The future will not be easy. All have a duty to find a more permanent solution. It is imperative,
+        though the U.S. does not know the answer. The Middle East cannot face war every ten years.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Battle, Mohieddin.'
       tags:
@@ -507,7 +577,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-6
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -515,13 +585,29 @@ ops:
       place: new-york-city
       part_of: cal.1967-10-10.egypt
       c: 'Riad: the U.A.R. faces aggression and must remove its traces. Palestine, the main problem, will
-        cause trouble until solved; he has worked on it 20 years, and another 20 are nothing. The victorious
-        Israelis see no reason to compromise. Settlement means an Israeli state with borders, and the
-        quarrel is over the borders, not Israel''s existence. Arabs erred in talking of Israel''s destruction,
-        being unable to destroy its people even by beating its army, and should have stressed refugees
-        and partition. They were ready to settle, as Shukairy showed by signing the Lausanne protocol
-        and calling at the U.N. for the partition resolution to be carried out. Settlement is hard to
-        discuss while Israeli forces hold U.A.R. soil, and they must be removed, hard as that will be.'
+        cause trouble until solved; he has worked on it 20 years, and another 20 are nothing. The Israelis,
+        having beaten the Arabs, are not ready to compromise, and why should they be?'
+      n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
+        Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad.'
+      tags:
+      - name:riad-mahmoud
+      - a:polity:il
+- add:
+    entry:
+      id: cal.1967-10-10.egypt-11
+      when: Oct. 10
+      date: '1967-10-10'
+      thread: egypt
+      also:
+      - middle-east-six-day-war-aftermath
+      place: new-york-city
+      part_of: cal.1967-10-10.egypt
+      c: 'Riad: settlement means an Israeli state with borders, and the quarrel is over the borders, not
+        Israel''s existence. Arabs erred in talking of Israel''s destruction, being unable to destroy
+        its people even by beating its army, and should have stressed refugees and partition. The Arabs
+        are ready to settle, as Shukairy showed by signing the Lausanne protocol and calling at the U.N.
+        for the partition resolution to be carried out. Settlement is hard to discuss while Israeli forces
+        hold U.A.R. soil, and they must be removed, hard as that will be.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad, Shukairy.'
       tags:
@@ -531,7 +617,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-7
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -539,12 +625,12 @@ ops:
       place: new-york-city
       part_of: cal.1967-10-10.egypt
       c: 'Battle: hostilities offer no solution, and Israel''s position is more flexible than the Arabs
-        think, as it wants a contractual basis for its existence. The U.S. wants Israel to withdraw but
-        can hardly press until the parties come to terms on belligerency. That would create a basis for
-        settlement, Suez, Tiran and the refugees all being tied to it. Riad asks whether one word would
-        change things, since the German–Soviet nonaggression pact stopped no aggression. No word or paper
-        makes peace, non-belligerency is not the starting point, and the Arabs took "belligerency" from
-        international law as a basis for a political stand.'
+        seem to think, as it wants a contractual basis for its existence. The U.S. wants Israel to withdraw,
+        but pressing is very awkward until the parties come to terms on belligerency. That would create
+        a basis for settlement, Suez, Tiran and the refugees all being tied to it. Riad asks whether one
+        word would change things, since the German–Soviet nonaggression pact stopped no aggression. No
+        word or paper makes peace, non-belligerency is not the starting point, and the Arabs took "belligerency"
+        from international law as a basis for a political stand.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Battle, Riad.'
       tags:
@@ -554,19 +640,20 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-8
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
       - middle-east-six-day-war-aftermath
       place: new-york-city
       part_of: cal.1967-10-10.egypt
-      c: 'Riad: the U.A.R. expects no miracle of the U.S. and no forcing of any country, but it does expect
-        correct analysis and a clear stand on refugees, aggression and the Canal, accepted by Egypt or
-        not. Egypt is set on getting Israel to withdraw: "There is war today; there is firing on our cities
-        and soldiers." The Security Council does nothing, but nerves must be controlled; a U.N. resolution
-        is a start, not a solution, and "no UAR government can grant passage through Suez to Israeli ships
-        and survive."'
+      c: 'Riad: the U.A.R. expects no miracle of the U.S. and no forcing of any country. It does expect
+        correct analysis and a clear stand on refugees and aggression, and a statement of any position
+        on the Canal, whether Egypt accepts it or not. For its part Egypt must make clear its determination
+        to get the Israelis to withdraw: "There is war today; there is firing on our cities and soldiers."
+        The Security Council does nothing and is not expected to, but nerves must be controlled. A U.N.
+        resolution is a start, not a solution, and "no UAR government can grant passage through Suez to
+        Israeli ships and survive."'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad.'
       tags:
@@ -575,21 +662,16 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.egypt-9
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
       - middle-east-six-day-war-aftermath
       place: new-york-city
       part_of: cal.1967-10-10.egypt
-      c: 'Battle asks whether Egypt means only Israeli-flag ships or Israeli cargo and ownership too.
-        Riad, puzzled, has not considered it. He says he told Goldberg the U.A.R. accepted Johnson''s
-        five points, and that with something done on the refugees nothing would stand between it and Israel.
-        Battle: what is happening to the Canal is heartbreaking, as supertankers make it obsolete and
-        its closure hurts Egypt, not the world. Riad: closure is a political measure, the U.A.R. seeks
-        to hurt no one and has no designs on territory, and once Israel withdraws can have peace. To Battle''s
-        word that this seems a welcome change, Riad says past Arab propaganda was wrong and a Palestine
-        settlement is in Egypt''s interest.'
+      c: Battle asks whether Egypt means only Israeli-flag ships or Israeli cargo and ownership too. Riad,
+        puzzled, has not considered it. He says he told Goldberg the U.A.R. accepted Johnson's five points,
+        and that with something done on the refugees nothing would stand between it and Israel.
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Battle, Riad, Goldberg,
         Johnson.'
@@ -601,8 +683,29 @@ ops:
       - a:polity:il
 - add:
     entry:
+      id: cal.1967-10-10.egypt-12
+      when: Oct. 10
+      date: '1967-10-10'
+      thread: egypt
+      also:
+      - middle-east-six-day-war-aftermath
+      place: new-york-city
+      part_of: cal.1967-10-10.egypt
+      c: 'Battle: what is happening to the Canal is heartbreaking, as supertankers make it obsolete and
+        its closure hurts Egypt, not the world. Riad: closure is a political measure, the U.A.R. seeks
+        to hurt no one and has no designs on territory: let the Israelis withdraw and they can have peace.
+        To Battle''s word that this seems a welcome change, Riad says past Arab propaganda was wrong and
+        a Palestine settlement is in Egypt''s interest.'
+      n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
+        Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Battle, Riad.'
+      tags:
+      - name:battle-lucius-d
+      - name:riad-mahmoud
+      - a:polity:il
+- add:
+    entry:
       id: cal.1967-10-10.egypt-10
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: egypt
       also:
@@ -610,23 +713,38 @@ ops:
       place: new-york-city
       part_of: cal.1967-10-10.egypt
       c: 'Riad: relations need restoring and normalizing, and there are many things, not of protocol,
-        to settle; the telegram takes this to mean restoration awaits some progress on the crisis. The
-        U.A.R. knows the U.S. cannot give Israel orders, and the U.S. should not be angry at its standing
-        up for its rights. Battle: the U.S. did not seek the break and is ready to end it, the initiative
-        being Cairo''s, and each side has its dignity. Property must be paid for and something done about
-        the Big Lie, without legalism but with history corrected. The U.S. has no fixed ideas and wants
-        to be fair, and wants a just and permanent settlement. Riad no longer knows when he will leave
-        for Cairo. Battle offers to see him in Washington at any time.'
+        to settle. The Department takes this to mean restoration awaits some progress on the crisis. The
+        U.A.R. knows the U.S. cannot give Israel orders and should not be angry that it does not. The
+        U.S. should not be angry at the U.A.R.''s standing up for its rights.'
       n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
-        Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad, Battle.'
+        Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Riad.'
       tags:
       - name:riad-mahmoud
-      - name:battle-lucius-d
       - a:polity:il
 - add:
     entry:
+      id: cal.1967-10-10.egypt-13
+      when: Oct. 10
+      date: '1967-10-10'
+      thread: egypt
+      also:
+      - middle-east-six-day-war-aftermath
+      place: new-york-city
+      part_of: cal.1967-10-10.egypt
+      c: 'Battle: the U.S. did not seek the break and is ready to end it, the initiative being Cairo''s,
+        and each side has its dignity. Property must be paid for and something done about the Big Lie,
+        without legalism but with history corrected. The U.S. has no fixed ideas and wants to be fair,
+        and wants a just and permanent settlement. Riad no longer knows when he will leave for Cairo.
+        Battle offers himself or others to see him in Washington at any time.'
+      n: 'Department of State to the U.S. Interests Section in Cairo, [FRUS 1964–68, XIX, doc. 466](https://history.state.gov/historicaldocuments/frus1964-68v19/d466).
+        Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-10.egypt]]. Names: Battle, Riad.'
+      tags:
+      - name:battle-lucius-d
+      - name:riad-mahmoud
+- add:
+    entry:
       id: cal.1967-10-10.middle-east-six-day-war-aftermath-9
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -650,7 +768,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-11.middle-east-six-day-war-aftermath-2
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -660,8 +778,8 @@ ops:
       - 1967-10-11T18:00Z
       time_band: workday midday
       time_zone: America/New_York
-      c: 'Under Secretary Eugene Rostow and the Soviet minister Chernyakov talk about the Middle East
-        at lunch and again later in the afternoon.'
+      c: Under Secretary Eugene Rostow and the Soviet minister Chernyakov talk about the Middle East at
+        lunch and again later in the afternoon.
       n: '[FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
         (n.2). Made public: FRUS 1964–68, XIX (2004). To check: memoranda of conversation, Oct. 11, 1967,
         Central Files, POL 27 ARAB–ISR (cited by FRUS 1964–68, XIX, doc. 467 n.2). Names: Rostow, Chernyakov.'
@@ -672,7 +790,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-six-day-war-aftermath
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -697,7 +815,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-six-day-war-aftermath-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -721,7 +839,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-six-day-war-aftermath-3
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -729,12 +847,12 @@ ops:
       - soviet-union
       place: washington
       part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
-      c: 'Rostow''s attachment: most hold, as Rusk said that morning, that time is not working for a peaceful
-        settlement, and do not want to miss a chance while positions are fluid. Even the Arabs hurry,
-        knowing that the longer Israel holds the West Bank the harder she is to dislodge, and the Soviets
-        want to seem to help them. Britain is the itchiest, the Canal''s closure costing it dear. Only
-        Israel is in no hurry: Eban feels the Arabs will not face reality and deal with Israel until no
-        one else will solve their problems for them, and would be readier to negotiate if the U.N. failed.'
+      c: 'Rostow: most hold, as Rusk said that morning, that time is not working for a peaceful settlement,
+        and do not want to miss a chance while positions are fluid. Even the Arabs hurry, knowing that
+        the longer Israel holds the West Bank the harder she is to dislodge, and the Soviets want to seem
+        to help them. Britain is the itchiest, the Canal''s closure costing it dear. Only Israel is in
+        no hurry: Eban feels the Arabs will not face reality and deal with Israel until no one else will
+        solve their problems for them, and would be readier to negotiate if the U.N. failed.'
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
         (the attachment, I). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
         Names: Rusk, Wilson, Eban.'
@@ -749,7 +867,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-six-day-war-aftermath-4
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -757,15 +875,13 @@ ops:
       - soviet-union
       place: washington
       part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
-      c: 'The attachment: the Arabs and Soviets now want tougher language, such as withdrawal to the June
-        4 lines rather than to negotiated final boundaries. Goldberg told Dobrynin the July draft was
-        acceptable if its meaning were agreed in advance, and that was as far as the U.S. could go, which
-        Israel strongly opposed. If the Soviets let the Arabs change it, the U.S. might reconsider too.
-        No resolution should pass that each side can later read to suit itself. The great powers and the
-        chief belligerents must share its meaning, ending belligerency to mean opening the Suez Canal
-        to Israeli shipping.'
+      c: Rostow reports that the Arabs and Soviets now want tougher language, such as withdrawal to the
+        June 4 lines rather than to negotiated final boundaries. Goldberg told Dobrynin the July draft
+        was acceptable if its meaning were agreed in advance, and that was as far as the U.S. could go,
+        which Israel strongly opposed. If the Soviets let the Arabs change it, the U.S. should be free
+        to reconsider too.
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
-        (the attachment, II–III). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
+        (II–III). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
         Names: Goldberg, Dobrynin.'
       tags:
       - name:goldberg-arthur-j
@@ -774,8 +890,8 @@ ops:
       - a:polity:ussr
 - add:
     entry:
-      id: cal.1967-10-12.middle-east-six-day-war-aftermath-5
-      when: 'Oct. 12'
+      id: cal.1967-10-12.middle-east-six-day-war-aftermath-9
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -783,27 +899,71 @@ ops:
       - soviet-union
       place: washington
       part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
-      c: 'The attachment: the Arabs and Soviets now avoid specific interpretation, saying the U.S. is
-        writing a peace treaty before letting a resolution pass. They likely want one they can cite as
-        calling for withdrawal while giving as little as they can, yet have a point in asking why give
-        up belligerency and the Canal before knowing Israel will meet them on refugees. The U.S. and Britain
-        agree an Arab act must show belligerency renounced, and Goldberg would require Tiran and the Canal
-        opened to Israeli shipping. Eugene Rostow has told the Soviets the U.S. would consider two steps:
-        withdrawal and an end of belligerency accepted as guides to talks, with no withdrawal until the
-        talks end.'
+      c: Rostow reports that the U.S. cannot see passing a resolution each side can later read to suit
+        itself. Goldberg told Dobrynin the great powers must agree on its meaning before it passes, and
+        the chief belligerents must share it, ending belligerency to mean opening the Suez Canal to Israeli
+        shipping.
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
-        (the attachment, III–IV). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
-        Names: Goldberg, Rostow.'
+        (II–III). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
+        Names: Goldberg, Dobrynin.'
+      tags:
+      - name:goldberg-arthur-j
+      - name:dobrynin-anatoly
+      - a:polity:il
+- add:
+    entry:
+      id: cal.1967-10-12.middle-east-six-day-war-aftermath-5
+      when: Oct. 12
+      date: '1967-10-12'
+      thread: middle-east-six-day-war-aftermath
+      also:
+      - united-nations
+      - soviet-union
+      place: washington
+      part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
+      c: Rostow reports that the Arabs and Soviets now avoid specific interpretation, arguing that the
+        U.S. is writing a peace treaty before letting a resolution pass. They likely want one they can
+        cite as calling for withdrawal while giving as little as they can. They have a point in asking
+        why they should give up belligerency and the Canal before knowing Israel will meet them on basic
+        issues such as refugees.
+      n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
+        (III.B). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].'
+      tags:
+      - a:polity:il
+      - a:polity:ussr
+- add:
+    entry:
+      id: cal.1967-10-12.middle-east-six-day-war-aftermath-6
+      when: Oct. 12
+      date: '1967-10-12'
+      thread: middle-east-six-day-war-aftermath
+      also:
+      - united-nations
+      - soviet-union
+      place: washington
+      part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
+      c: 'Rostow reports that the U.S. and Britain agree some affirmative Arab act must show belligerency
+        is really renounced. Goldberg would require, among other things, advance agreement that Tiran
+        and the Suez Canal be opened to Israeli shipping. Eugene Rostow has told the Soviets the U.S.
+        would consider two steps: withdrawal and an end of belligerency accepted as guides to talks, with
+        no withdrawal until the talks end. The Soviets and Arabs would leave the Canal, with the refugees,
+        to a later stage. Nasser holds ending belligerency as his ace, and neither he nor Faisal sees
+        why to give it up before gaining aims such as a refugee settlement.'
+      n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
+        (IV). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
+        Names: Goldberg, Rostow, Nasser, Faisal.'
       tags:
       - name:goldberg-arthur-j
       - name:rostow-eugene
+      - name:nasser-gamal-abdel
+      - name:faisal-ibn-abd-al-aziz-al-saud
       - a:polity:il
       - a:polity:ussr
       - a:polity:uk
 - add:
     entry:
-      id: cal.1967-10-12.middle-east-six-day-war-aftermath-6
-      when: 'Oct. 12'
+      id: cal.1967-10-12.middle-east-six-day-war-aftermath-8
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -811,19 +971,15 @@ ops:
       - soviet-union
       place: washington
       part_of: cal.1967-10-12.middle-east-six-day-war-aftermath
-      c: 'The attachment: the Soviets and Arabs would leave the Canal, with the refugees, to a later stage.
-        Nasser holds ending belligerency as his ace, and neither he nor Faisal sees why to give it up
-        before gaining aims such as a refugee settlement. Israel publicly rejects mediation, direct talks
-        being the only believable sign of an end to belligerency. Privately Eban would take a U.N. mediator
-        without a set mandate but sees no point until the U.S. and Soviets are known to agree or not.
-        The Arabs refuse direct talks. The U.S. and Britain think a mediator needed, but if the powers
-        cannot agree on meaning, a very general resolution and a U.N. representative may be all.'
+      c: Rostow reports that Israel publicly rejects mediation, holding direct talks the only believable
+        sign that the Arabs are ending belligerency. Privately Eban would take a U.N. mediator without
+        a set mandate but sees no point until the U.S. and Soviets are known to agree or not. The Arabs
+        refuse direct talks. The U.S. and Britain think a mediator needed in any case, but if the powers
+        cannot agree on meaning, a very general resolution and a U.N. representative may be all.
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
-        (the attachment, IV–V). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
-        Names: Nasser, Faisal, Eban.'
+        (V). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.middle-east-six-day-war-aftermath]].
+        Names: Eban.'
       tags:
-      - name:nasser-gamal-abdel
-      - name:faisal-ibn-abd-al-aziz-al-saud
       - name:eban-abba-s
       - a:polity:il
       - a:polity:ussr
@@ -831,7 +987,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-six-day-war-aftermath-7
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -839,12 +995,12 @@ ops:
       - soviet-union
       follows:
       - cal.1967-10-12.middle-east-six-day-war-aftermath
-      c: 'Bundy notes on his copy beside the memo''s points. On the clash with Israel he writes "Nothing
-        in it", and on urgency, "U.S. need not be in a hurry. Agree with Eban". By Goldberg''s word to
-        Dobrynin he writes "Goldberg is no longer the ideal negotiator". On agreeing the meaning first
-        it is "This won''t happen". On the Arabs'' point it is "Nonsense—refugees and Canal were not [illegible—tied?]
+      c: McGeorge Bundy writes in the margins of his copy. On a clash with Israel he puts "Nothing in
+        it", and on urgency, "U.S. need not be in a hurry. Agree with Eban". Beside Goldberg's stand with
+        Dobrynin he puts "Goldberg is no longer the ideal negotiator". On agreeing the meaning first it
+        is "This won't happen". On the Arabs' point it is "Nonsense—refugees and Canal were not [illegible—tied?]
         till Nasser tied them". On leaving the Canal to later, "Nonsense". On Eban and a mediator, "U.S.
-        and USSR cannot come to terms." On a U.N. mediator, "Correct."'
+        and USSR cannot come to terms." On a U.N. mediator, "Correct."
       n: '[FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
         (nn.4, 6–12; McGeorge Bundy''s handwriting on his copy). Made public: FRUS 1964–68, XIX (2004).
         To check: the copy, Johnson Library, NSF, NSC Special Committee Files, UN Resolutions (cited by
@@ -859,19 +1015,19 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.israel
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: israel
       also:
       - foreign-aid
       - jordan
-      c: 'McNamara meets Eban and, as Rostow reports McNamara''s view, works out a course. The U.S. moves
-        at once on items Israel has on order and the military aid freeze has held, with parallel shipments
-        to moderate Arab states, Jordan excepted. The Skyhawks of the 1966 contract come on schedule from
-        December, which needs a decision on shipping before the weekend. McNamara will write Eban, in
-        delicate words, explaining this and his understanding that Israel does not object. He presses
-        the Israelis to work on the aid bill''s conferees and warns that shipments to Jordan may well
-        come in about a month.'
+      c: McNamara meets Eban and, Rostow reports, feels he has worked out a course with him. The U.S.
+        moves at once on items Israel has on order and the military aid freeze has held, with parallel
+        shipments to moderate Arab states, Jordan excepted. The Skyhawks of the 1966 contract come on
+        schedule from December, which needs a decision on shipping before the weekend. McNamara will write
+        Eban, in delicate words, explaining this and his understanding that Israel does not object. He
+        presses the Israelis to work on the aid bill's conferees and warns that shipments to Jordan may
+        well come in about a month.
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 468](https://history.state.gov/historicaldocuments/frus1964-68v19/d468).
         Made public: FRUS 1964–68, XIX (2004). To check: memorandum of the conversation, Oct. 12, 1967,
         Central Files, POL ISR–US (cited by FRUS 1964–68, XIX, doc. 468 n.3). Names: McNamara, Eban, Rostow.'
@@ -884,7 +1040,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.israel-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: israel
       also:
@@ -892,11 +1048,12 @@ ops:
       place: washington
       follows:
       - cal.1967-10-12.israel
-      c: 'Rostow tells Johnson of McNamara''s agreement with Eban, noting by hand "as per my barber-shop
-        conversation". He will send the formal recommendation from Rusk and McNamara, who did not want
-        to sign until after today''s meeting, and they will presumably want to consult Congress once Johnson
-        gives a tentative approval. Johnson checks that he will hold his decision for the formal paper.
-        Rostow adds by hand that Johnson should still speak directly to McNamara and check with Rusk.'
+      c: Rostow tells Johnson of McNamara's agreement with Eban, noting by hand "as per my barber-shop
+        conversation". He will send the formal recommendation from Rusk and McNamara, spelling out the
+        equipment to be moved, who did not want to sign until after today's meeting, and they will presumably
+        want to consult Congress once Johnson gives a tentative approval. Johnson checks that he will
+        hold his decision for the formal paper. Rostow adds by hand that Johnson should still speak directly
+        to McNamara and check with Rusk.
       n: 'Memorandum from Walt Rostow to Johnson, [FRUS 1964–68, XIX, doc. 468](https://history.state.gov/historicaldocuments/frus1964-68v19/d468).
         Made public: FRUS 1964–68, XIX (2004). Names: Rostow, Johnson, McNamara, Eban, Rusk. Check: the
         day of Johnson''s mark.'
@@ -909,7 +1066,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.israel-3
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: israel
       also:
@@ -917,11 +1074,11 @@ ops:
       place: washington
       follows:
       - cal.1967-10-12.israel
-      c: 'McNamara writes Eban that the U.S. can release the backlog of spare parts, components and other
+      c: McNamara writes Eban that the U.S. can release the backlog of spare parts, components and other
         items and go ahead on schedule with the 48 A-4H aircraft and their support. Since answering Congress
         is vital to keeping the power to sell on credit, the U.S. plans to say it has reviewed with Israel
-        its intent to resume some shipments under existing commitments to moderate Arab states, and that
-        Israel does not regard those to states that did not fight as against its interests.'
+        its intent to resume some shipments under existing commitments to moderate Arab states. It will
+        also say that Israel does not regard those to states that did not fight as against its interests.
       n: '[FRUS 1964–68, XIX, doc. 468](https://history.state.gov/historicaldocuments/frus1964-68v19/d468)
         (n.5). Made public: FRUS 1964–68, XIX (2004). To check: McNamara to Eban, Oct. 12, 1967, Central
         Files, DEF 12–5 ISR (cited by FRUS 1964–68, XIX, doc. 468 n.5). Names: McNamara, Eban. Check:
@@ -933,7 +1090,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.egypt
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: egypt
       also:
@@ -943,10 +1100,11 @@ ops:
         be on the way out, but he appears likely to remain leader at least for the immediate future. He
         could once almost wholly count on the military, but much of that loyalty is gone since Sinai.
         He first took the blame, which soon passed to the army, reportedly embittering officers, and mass
-        dismissals alienated those hit, while others, unhappy at corruption, find the purges too shallow.
-        Amer''s arrest probably embittered his large following and his suicide deepened it. The purges
-        have probably ended an immediate military move, though a coup by some little-known junior officer
-        remains possible.'
+        dismissals alienated those hit, while others, unhappy at corruption, reportedly find the purges
+        too shallow. Amer''s arrest probably embittered his large following, on which Nasser had relied
+        as the mainstay of his military support, and his suicide deepened it. Amer''s death and the purges
+        have probably ended the threat of an immediate military move, though a coup by some little-known
+        junior officer remains possible.'
       n: 'Intelligence memorandum No. 1392/67, Directorate of Intelligence, [FRUS 1964–68, XIX, doc. 469](https://history.state.gov/historicaldocuments/frus1964-68v19/d469)
         (prepared by the Office of Current Intelligence). Made public: FRUS 1964–68, XIX (2004). Names:
         Nasser, Amer.'
@@ -956,7 +1114,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.egypt-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: egypt
       also:
@@ -965,11 +1123,12 @@ ops:
       part_of: cal.1967-10-12.egypt
       c: 'The CIA: the masses still back Nasser, but some middle- and upper-class civilians reportedly
         would not mind seeing him go. Western-leaning business and intellectual groups, and lately even
-        some middle officials, have reportedly turned against him. Factions appear to be maneuvering and
-        some of the ruling clique have fallen out. Salah Nasr''s arrest, with others of General Intelligence,
-        may have weakened his grip on security. Nasser has reportedly said he wants to step down, at least
-        for a time; he seems truly depressed by the defeat and Amer''s death, has health problems, and
-        is said to talk now and then of retiring altogether.'
+        some middle officials, have reportedly turned against him. There is little doubt that factions
+        are maneuvering for predominance, and some of the ruling clique have fallen out. Salah Nasr''s
+        arrest, with others of General Intelligence, may have weakened his grip on security. Nasser has
+        reportedly said he wants to step down, at least for a time; he seems truly depressed by the defeat
+        and Amer''s death, reportedly has health problems too, and is said to talk now and then of retiring
+        altogether.'
       n: 'Intelligence memorandum No. 1392/67, Directorate of Intelligence, [FRUS 1964–68, XIX, doc. 469](https://history.state.gov/historicaldocuments/frus1964-68v19/d469)
         (four and a half lines not declassified). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.egypt]].
         Names: Nasser, Nasr, Amer.'
@@ -980,7 +1139,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.egypt-3
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: egypt
       also:
@@ -989,10 +1148,10 @@ ops:
       part_of: cal.1967-10-12.egypt
       c: 'The CIA: there is a distinct possibility Nasser''s days as working head are numbered. A military
         move seems unlikely now, but pressures may in time make him step down, though reportedly not before
-        he can get at least an Israeli withdrawal from Egyptian soil. No likely successor would take on
-        a settlement with Israel, which helps keep him. Zakaria Mohieddin seems the front runner; a bid
-        now by Ali Sabry, alleged head of a left faction, is doubtful. Nasser probably stays until Sinai
-        is resolved, his prestige and influence likely to go on declining.'
+        he can get at least an Israeli withdrawal from Egyptian soil. No likely successor appears willing
+        to take on a settlement with Israel, which helps keep him. Zakaria Mohieddin seems the front runner;
+        a bid now by Ali Sabry, alleged head of a left faction, is doubtful. Nasser probably stays until
+        Sinai is resolved, his prestige and influence likely to go on declining.'
       n: 'Intelligence memorandum No. 1392/67, Directorate of Intelligence, [FRUS 1964–68, XIX, doc. 469](https://history.state.gov/historicaldocuments/frus1964-68v19/d469).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-12.egypt]]. Names: Nasser, Mohieddin,
         Sabry.'
@@ -1004,19 +1163,19 @@ ops:
 - add:
     entry:
       id: cal.1967-10-11.taiwan
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: taiwan
       also:
       - china
       place: taipei
-      c: 'Chiang Ching-kuo, Defense Minister, calls on McConaughy at his own request. A thorough U.S.–Chinese
-        Nationalist exchange of views on the mainland is now needed. Mao may regain control for a short
-        time, but it will not last; he expects a long struggle, the regime in worse trouble than ever,
-        and Taipei should see how to weaken it. The two should share thinking more closely, the Chinese
-        Communists being the greatest threat to both. Political action against the mainland matters most,
-        as President Chiang made clear in his Oct. 10 Double Ten speech, a significant statement of current
-        policy.'
+      c: Chiang Ching-kuo, Defense Minister, calls on McConaughy at his own request. He holds that recent
+        changes make a thorough U.S.–Chinese Nationalist exchange of views on the mainland particularly
+        necessary. Mao may regain control for a short time, but it will not last; he expects a long struggle,
+        the regime in worse trouble than ever, and Taipei should see how to weaken it. The two should
+        share thinking more closely, the Chinese Communists being the greatest threat to both. Political
+        action against the mainland matters most, as President Chiang made clear in his Oct. 10 Double
+        Ten speech, a significant statement of current policy.
       n: 'Embassy Taipei (McConaughy), [FRUS 1964–68, XXX, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v30/d282)
         (sent Oct. 12). Made public: FRUS 1964–68, XXX (1998). To check: memorandum of conversation, airgram
         A–274, Oct. 14, 1967 (cited by FRUS 1964–68, XXX, doc. 282 n.3). Names: Chiang Ching-kuo, McConaughy,
@@ -1026,10 +1185,12 @@ ops:
       - name:mcconaughy-walter-p-jr
       - name:mao-zedong
       - name:chiang-kai-shek
+      follows:
+      - cal.1967-10-10.taiwan
 - add:
     entry:
       id: cal.1967-10-11.taiwan-2
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: taiwan
       also:
@@ -1037,23 +1198,39 @@ ops:
       place: taipei
       part_of: cal.1967-10-11.taiwan
       c: 'Chiang Ching-kuo: short of military action, the two should see how to stir change on the mainland
-        and unrest in its forces to hasten collapse, by political warfare and chiefly political steps.
-        He has no proposal to offer yet. If things stay as they are, Mao will have spells of stability
-        and grow stronger. In any political warfare Taipei would take responsibility and not involve the
-        U.S. Its information on the mainland is inadequate, and it wants closer intelligence cooperation.
-        It has run no major operation there and would consult before any. It hopes to join anti-Maoists,
-        making use of the Chinese people''s dislike of Russia and goodwill to Americans.'
+        and unrest in its forces, which might hasten collapse, by political warfare and chiefly political
+        steps. He has no proposal to offer yet. If things stay as they are, Mao will have spells of stability
+        and grow stronger. In any political warfare against the mainland, Taipei would take responsibility
+        and not involve the U.S.'
       n: 'Embassy Taipei (McConaughy), [FRUS 1964–68, XXX, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v30/d282).
         Made public: FRUS 1964–68, XXX (1998). See [[cal.1967-10-11.taiwan]]. Names: Chiang Ching-kuo,
         Mao.'
       tags:
       - name:chiang-ching-kuo
       - name:mao-zedong
+- add:
+    entry:
+      id: cal.1967-10-11.taiwan-4
+      when: Oct. 11
+      date: '1967-10-11'
+      thread: taiwan
+      also:
+      - china
+      place: taipei
+      part_of: cal.1967-10-11.taiwan
+      c: 'Chiang Ching-kuo: Taipei''s information on the mainland is inadequate, and it wants closer intelligence
+        cooperation with the U.S., recognizing that it must do more itself. It has run no major intelligence
+        operation there and would consult the U.S. before any. It hopes to join with anti-Maoists and
+        to use the Chinese people''s traditional dislike of Russia and goodwill to Americans.'
+      n: 'Embassy Taipei (McConaughy), [FRUS 1964–68, XXX, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v30/d282).
+        Made public: FRUS 1964–68, XXX (1998). See [[cal.1967-10-11.taiwan]]. Names: Chiang Ching-kuo.'
+      tags:
+      - name:chiang-ching-kuo
       - a:polity:ussr
 - add:
     entry:
       id: cal.1967-10-11.taiwan-3
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: taiwan
       also:
@@ -1066,8 +1243,8 @@ ops:
         there would make a new situation needing full assessment. Short of massive open intervention,
         U.S. policy and opinion would not accept anything on the mainland that looked like adventurism.
         Chiang: he understands, and so stressed no U.S. military action. Taipei''s rule is not to go against
-        U.S. policy, and his words are only preliminary. McConaughy sends his comments by separate telegram
-        on Oct. 12.'
+        U.S. policy, and his words are only preliminary. McConaughy sends Washington his comments on Oct.
+        12.'
       n: 'Embassy Taipei (McConaughy), [FRUS 1964–68, XXX, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v30/d282)
         (McConaughy''s comments are a separate telegram, 1053 of Oct. 12, not printed). Made public: FRUS
         1964–68, XXX (1998). See [[cal.1967-10-11.taiwan]]. Names: McConaughy, Chiang Ching-kuo.'
@@ -1077,18 +1254,18 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.latin-america-ecuador
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: latin-america-ecuador
       also:
       - foreign-aid
       place: washington
-      c: 'Oliver proposes to Katzenbach a course for the Quito embassy, Ambassador Coerr having been recalled
-        and the aid policy approved. The chargé would head it, probably until Arosemena''s term ends in
-        September 1968, and an officer would be added only on definite need. The AID director would move
-        once he has reviewed the loans with Ecuador, in some six to eight weeks, and would not be replaced
-        unless a new active aid strategy is foreseen. Other AID cuts and changes are expected but cannot
-        yet be named.'
+      c: Oliver proposes to Katzenbach a course for the Quito embassy, Ambassador Coerr having been recalled
+        and the aid policy approved. The chargé would head it, probably until Arosemena's term ends in
+        September 1968, and an added officer would be considered only if a definite need appeared. The
+        AID director would move once he has reviewed the loans with Ecuador, a review expected to take
+        six to eight weeks, and would not be replaced unless a new active aid strategy is foreseen. Other
+        AID cuts and changes are expected but cannot yet be named.
       n: 'Action memorandum from Oliver to Katzenbach, [FRUS 1964–68, XXXI, doc. 339](https://history.state.gov/historicaldocuments/frus1964-68v31/d339)
         (cleared in draft by Gaud and Rimestad). Made public: FRUS 1964–68, XXXI (2004). Names: Oliver,
         Katzenbach, Coerr, Arosemena. Check: the day of the recall.'
@@ -1100,7 +1277,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-16.latin-america-ecuador
-      when: 'Oct. 16'
+      when: Oct. 16
       date: '1967-10-16'
       thread: latin-america-ecuador
       also:
@@ -1108,7 +1285,7 @@ ops:
       place: washington
       follows:
       - cal.1967-10-12.latin-america-ecuador
-      c: 'Katzenbach approves Oliver''s line on the Quito embassy.'
+      c: Katzenbach approves Oliver's line on the Quito embassy.
       n: '[FRUS 1964–68, XXXI, doc. 339](https://history.state.gov/historicaldocuments/frus1964-68v31/d339)
         (n.2). Made public: FRUS 1964–68, XXXI (2004). Names: Katzenbach, Oliver. Check: the place.'
       tags:
@@ -1117,20 +1294,14 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.latin-america-nicaragua
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: latin-america-nicaragua
-      also:
-      - latin-america
       place: washington
-      c: 'A Special National Intelligence Estimate, concurred in by the U.S. Intelligence Board, finds
-        Somoza''s health uncertain, but the odds are better than even that he stays alive and active through
+      c: A Special National Intelligence Estimate, concurred in by the U.S. Intelligence Board, finds
+        Somoza's health uncertain, but the odds are better than even that he stays alive and active through
         the next year or so. He is unlikely to change foreign policy much, though his rule may grow somewhat
-        more authoritarian, and the incipient friction with the U.S. is likely to grow. Should he die,
-        the family, propertied interests, the Nationalist Liberal Party and the National Guard would probably
-        work for a constitutional succession with excellent prospects. The result would likely be more
-        flexible and easier for the U.S. Incapacity while he clung to office, or rash moves before death,
-        are possible but not probable, and would be more unsettling.'
+        more authoritarian, and the incipient friction with the U.S. is likely to grow.
       n: 'SNIE 83.3–67, "Political Prospects in Nicaragua over the Next Year or So", [FRUS 1964–68, XXXI,
         doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v31/d97) (the discussion omitted;
         the Intelligence Board concurred Oct. 12). Made public: FRUS 1964–68, XXXI (2004). To check: the
@@ -1140,20 +1311,39 @@ ops:
       - name:somoza-debayle-anastasio
 - add:
     entry:
+      id: cal.1967-10-12.latin-america-nicaragua-2
+      when: Oct. 12
+      date: '1967-10-12'
+      thread: latin-america-nicaragua
+      place: washington
+      c: A Special National Intelligence Estimate holds that should Somoza die within the next year or
+        so, those of the inner circle from the family, other propertied interests, the Nationalist Liberal
+        Party and the National Guard would probably work for a constitutional succession with excellent
+        prospects. The result would probably be more flexible at home and easier for the U.S. to deal
+        with. Incapacity while he clung to office, or rash moves before death, are possible but not probable,
+        and would be more unsettling.
+      n: 'SNIE 83.3–67, "Political Prospects in Nicaragua over the Next Year or So", [FRUS 1964–68, XXXI,
+        doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v31/d97) (the discussion omitted;
+        the Intelligence Board concurred Oct. 12). Made public: FRUS 1964–68, XXXI (2004). To check: the
+        whole estimate, CIA, Job 79–R01012A, O/DDI Registry (cited by FRUS 1964–68, XXXI, doc. 97). See
+        [[cal.1967-10-12.latin-america-nicaragua]]. Names: Somoza.'
+      tags:
+      - name:somoza-debayle-anastasio
+      part_of: cal.1967-10-12.latin-america-nicaragua
+- add:
+    entry:
       id: cal.1967-10-12.latin-america-guatemala
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: latin-america-guatemala
-      also:
-      - latin-america
       place: washington
-      c: 'Burrows writes Oliver, who is to meet Broe of the CIA today, that the Agency sees the Guatemalan
+      c: Burrows writes Oliver, who is to meet Broe of the CIA today, that the Agency sees the Guatemalan
         threat more strongly than the Department. In recent briefings of key officials it has said President
         Méndez has given all power to the military and is in the hands of the extreme right. Burrows holds
         that Méndez has given the military wide latitude, but matters are not out of hand. Méndez agrees
         in principle that communists and insurgents be eliminated by clandestine means, but sees the danger
         to his government from counterterrorists. Their targets include members of his Revolutionary Party,
-        labor and peasant leaders and intellectuals.'
+        labor and peasant leaders and intellectuals.
       n: 'Memorandum from Burrows to Oliver, [FRUS 1964–68, XXXI, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v31/d98).
         No record of the meeting was found (n.2). Made public: FRUS 1964–68, XXXI (2004). Names: Burrows,
         Oliver, Broe, Méndez. Check: whether Oliver and Broe met.'
@@ -1165,11 +1355,9 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.latin-america-guatemala-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: latin-america-guatemala
-      also:
-      - latin-america
       place: washington
       part_of: cal.1967-10-12.latin-america-guatemala
       c: 'Burrows: the Embassy now feels that, the insurgency being relatively well handled, further counterterror
@@ -1191,21 +1379,21 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-iran-oil
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-iran-oil
       also:
       - iran
       - oil
       place: washington
-      c: 'Solomon recommends that Eugene Rostow tell Ambassador Ansary that the U.S. cannot dictate to
-        the Consortium''s American companies. They take their pledges seriously, and there is every reason
+      c: Solomon recommends that Eugene Rostow tell Ambassador Ansary that the U.S. cannot dictate to
+        the Consortium's American companies. They take their pledges seriously, and there is every reason
         to believe they will do all they can to get Iran its share of Middle East increases. The Consortium
         appears set to exceed its 1967 pledge substantially, but absolute promises to 1970 are hard and
-        probably impossible. Some buying from before the crisis has come back since the boycott ended,
+        probably impossible. Some pre-crisis buying has inevitably come back since the boycott ended,
         so Iran cannot expect to keep all its gain. The London talks apparently ended amicably. Kuwait
         and Saudi Arabia, whose oil incomes lag, are moderate governments the U.S. and Iran have an interest
-        in supporting.'
+        in supporting.
       n: 'Action memorandum from Solomon to Eugene Rostow, [FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)
         (drafted by Akins). Made public: FRUS 1964–68, XXXIV (1999). Names: Solomon, Rostow, Ansary.'
       tags:
@@ -1217,7 +1405,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-iran-oil-2
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-iran-oil
       also:
@@ -1227,11 +1415,28 @@ ops:
       part_of: cal.1967-10-12.middle-east-iran-oil
       c: 'Solomon: under the December 1966 agreement the Consortium would at least match Middle East growth,
         about 10.5 percent a year, in 1967 and 1968, do its best after, and try for about 2.1 million
-        barrels a day in 1967 and 2.35 million in 1968. With the IPC pipeline shut two months and Arab
-        cutoffs to the U.S. and Britain in June and July, Iran has averaged over 2.4 million in nine months;
-        the Consortium expects 2.25 million or more for the year, up 17 percent, against 7 percent for
-        the Arab Middle East. The Department thinks that estimate low on purpose, for bargaining, and
-        2.35 million nearer.'
+        barrels a day in 1967 and 2.35 million in 1968.'
+      n: 'Action memorandum from Solomon to Eugene Rostow, [FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212).
+        Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1967-10-12.middle-east-iran-oil]]. Names: Solomon.'
+      tags:
+      - name:solomon-anthony-m
+- add:
+    entry:
+      id: cal.1967-10-12.middle-east-iran-oil-5
+      when: Oct. 12
+      date: '1967-10-12'
+      thread: middle-east-iran-oil
+      also:
+      - iran
+      - oil
+      place: washington
+      part_of: cal.1967-10-12.middle-east-iran-oil
+      c: 'Solomon: with the IPC pipeline shut two months and Arab cutoffs to the U.S. and Britain in June
+        and July, Iran has averaged over 2.4 million barrels a day in nine months. Output will probably
+        drop for the rest of the year, but the Consortium expects 2.25 million or more for 1967. That
+        is up 17 percent, against an estimated 7 percent for the Arab Middle East without North Africa.
+        The Department thinks that estimate low on purpose, for bargaining, and about 2.35 million probably
+        nearer.'
       n: 'Action memorandum from Solomon to Eugene Rostow, [FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212).
         Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1967-10-12.middle-east-iran-oil]]. Names: Solomon.'
       tags:
@@ -1240,7 +1445,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-iran-oil-3
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-iran-oil
       also:
@@ -1264,16 +1469,16 @@ ops:
 - add:
     entry:
       id: cal.1967-10-05.middle-east-iran-oil
-      when: 'By Oct. 5'
+      when: By Oct. 5
       date: '1967-10-05'
       thread: middle-east-iran-oil
       also:
       - iran
       - oil
       place: tehran
-      c: 'Prime Minister Hoveyda tells the Embassy in Tehran he realizes there is little the U.S. can
-        do to sway the American companies'' policy, the Iranians having raised their oil demands with
-        the Consortium, the British and the Embassy.'
+      c: Prime Minister Hoveyda tells the Embassy in Tehran he realizes there is little the U.S. can do
+        to sway the American companies' policy, the Iranians having raised their oil demands with the
+        Consortium, the British and the Embassy.
       n: '[FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)
         (the Embassy''s telegram 1534, dated Oct. 5). Made public: FRUS 1964–68, XXXIV (1999). To check:
         telegram 1534 from Tehran, Oct. 5, 1967 (cited by FRUS 1964–68, XXXIV, doc. 212). Names: Hoveyda.
@@ -1283,14 +1488,15 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.middle-east-iran-oil
-      when: 'By Oct. 9'
+      when: By Oct. 9
       date: '1967-10-09'
       thread: middle-east-iran-oil
       also:
       - iran
       - oil
       place: london
-      c: 'Talks in London between the Consortium and an Iranian team end amicably.'
+      c: Talks in London between the Consortium and an Iranian team end amicably, the State Department
+        understands.
       n: '[FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)
         (London''s telegram 2768, dated Oct. 9; details of the decisions not had). Made public: FRUS 1964–68,
         XXXIV (1999). To check: telegram 2768 from London, Oct. 9, 1967 (cited by FRUS 1964–68, XXXIV,
@@ -1300,16 +1506,16 @@ ops:
 - add:
     entry:
       id: cal.1967-10-11.middle-east-iran-oil
-      when: 'By Oct. 11'
+      when: By Oct. 11
       date: '1967-10-11'
       thread: middle-east-iran-oil
       also:
       - iran
       - oil
       - britain
-      c: 'The British Minister of State tells the Iranians their demands are unrealistic, the companies''
+      c: The British Minister of State tells the Iranians their demands are unrealistic, the companies'
         plans reasonable as trade now stands, and that the companies could not favor Iran on political
-        grounds without provoking her Arab neighbors.'
+        grounds without provoking its Arab neighbors.
       n: '[FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)
         (n.2, telegram 2851 from London, dated Oct. 11). Made public: FRUS 1964–68, XXXIV (1999). To check:
         telegram 2851 from London, Oct. 11, 1967 (cited by FRUS 1964–68, XXXIV, doc. 212 n.2). Check:
@@ -1320,7 +1526,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-12.middle-east-iran-oil-4
-      when: 'Oct. 12'
+      when: Oct. 12
       date: '1967-10-12'
       thread: middle-east-iran-oil
       also:
@@ -1330,7 +1536,7 @@ ops:
       place: washington
       follows:
       - cal.1967-10-11.middle-east-iran-oil
-      c: 'Britain gives the State Department a memorandum on its concern over Iran''s demands.'
+      c: Britain gives the State Department a memorandum on its concern over Iran's demands.
       n: '[FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)
         (n.2). Made public: FRUS 1964–68, XXXIV (1999). To check: the British memorandum, Oct. 12, 1967,
         Central Files, PET 6 IRAN (cited by FRUS 1964–68, XXXIV, doc. 212 n.2). See [[cal.1967-10-11.middle-east-iran-oil]].
@@ -1341,18 +1547,17 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.balance-of-payments
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: balance-of-payments
       also:
-      - economy
       - trade
-      c: 'The Balance of Payments Advisory Committee accepts the "target", subject to a promise to try
+      c: The Balance of Payments Advisory Committee accepts the "target", subject to a promise to try
         to squeeze $200 million from holdout companies, a task for Commerce and not the Committee. It
         rejects the suggested "goal" as resting largely on what it thought too sanguine an estimate of
         1968 exports, and will take whatever goal comes from polling the 50 or so largest exporters and
         using their average expected rise. There will be no advisory group on foreign borrowing. Exports
-        in kind get no credit but will be encouraged and informally recognized.'
+        in kind get no credit but will be encouraged and informally recognized.
       n: 'Memorandum to Secretary Trowbridge from his assistant Simpich, a summary made Oct. 13, [FRUS
         1964–68, VIII, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v08/d146). Made
         public: FRUS 1964–68, VIII (1998). Check: the place.'
@@ -1361,7 +1566,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.soviet-union
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: soviet-union
       also:
@@ -1372,14 +1577,12 @@ ops:
       - 1967-10-13T09:00Z
       time_band: morning
       time_zone: Europe/Moscow
-      c: 'Deputy Foreign Minister Vinogradov, with Korniyenko present, hands Thompson an oral statement
-        on Igor Ivanov, a Soviet convicted of espionage in 1964 and on bail pending appeal. The U.S. has
-        kept him from leaving for over four years. Moscow has raised the case repeatedly, between Gromyko
-        and Rusk too, and his aged parents wrote to Johnson in February. On Oct. 6 the appeals court ruled
-        against him. His detention further complicates relations that leave much to be desired, and Moscow
-        counts on steps soon to send him home. Vinogradov understands that an appeal can be made within
-        30 days of Oct. 6, and it will be unless Ivanov is freed first. Korniyenko: State had held it
-        could not step in while an appeal was pending.'
+      c: Deputy Foreign Minister Vinogradov, with Korniyenko present, hands Thompson an oral statement
+        on Igor Ivanov, a Soviet convicted of espionage in 1964 and on bail pending appeal. It says the
+        U.S. has kept him from leaving for over four years. Moscow has raised the case repeatedly, between
+        Gromyko and Rusk too, and his aged parents wrote to Johnson in February. On Oct. 6 the appeals
+        court ruled against him. His detention further complicates relations that leave much to be desired,
+        and Moscow counts on steps soon to send him home.
       n: 'Embassy Moscow (Thompson), [FRUS 1964–68, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1964-68v14/d250)
         (the telegram prints "Imamv Ivanov"). Who Ivanov is: [FRUS 1964–68, XIV, doc. 207](https://history.state.gov/historicaldocuments/frus1964-68v14/d207)
         (n.4). Made public: FRUS 1964–68, XIV (2001). Names: Vinogradov, Korniyenko, Thompson, Ivanov,
@@ -1394,8 +1597,33 @@ ops:
       - name:johnson-lyndon-b
 - add:
     entry:
+      id: cal.1967-10-13.soviet-union-3
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: soviet-union
+      also:
+      - intelligence
+      place: moscow
+      time_range:
+      - 1967-10-13T03:00Z
+      - 1967-10-13T09:00Z
+      time_band: morning
+      time_zone: Europe/Moscow
+      c: 'Vinogradov understands that an appeal can be made within 30 days of Oct. 6, and it will be unless
+        Ivanov is freed first. Korniyenko: State had held it could not step in while an appeal was pending.'
+      n: 'Embassy Moscow (Thompson), [FRUS 1964–68, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1964-68v14/d250)
+        (the telegram prints "Imamv Ivanov"). Who Ivanov is: [FRUS 1964–68, XIV, doc. 207](https://history.state.gov/historicaldocuments/frus1964-68v14/d207)
+        (n.4). Made public: FRUS 1964–68, XIV (2001). See [[cal.1967-10-13.soviet-union]]. Names: Vinogradov,
+        Korniyenko, Ivanov.'
+      tags:
+      - name:vinogradov-vladimir-m
+      - name:kornienko-georgi-m
+      - name:ivanov-igor-a
+      part_of: cal.1967-10-13.soviet-union
+- add:
+    entry:
       id: cal.1967-10-13.soviet-union-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: soviet-union
       also:
@@ -1415,7 +1643,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-20.soviet-union
-      when: 'Oct. 20'
+      when: Oct. 20
       date: '1967-10-20'
       thread: soviet-union
       also:
@@ -1423,9 +1651,9 @@ ops:
       place: washington
       follows:
       - cal.1967-10-13.soviet-union-2
-      c: 'The Department answers Thompson that it is weighing the recommendation but would avoid giving
-        the false impression that Ivanov''s release is part of a trade, as for Stephen Zipper, an American
-        held on drug-smuggling charges.'
+      c: The Department answers Thompson that it is weighing the recommendation but would avoid giving
+        the false impression that Ivanov's release is part of a trade, such as for that of Stephen Zipper,
+        an American held on drug-smuggling charges.
       n: '[FRUS 1964–68, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1964-68v14/d250)
         (n.3, telegram 57130 to Moscow). Made public: FRUS 1964–68, XIV (2001). To check: telegram 57130
         to Moscow, Oct. 20, 1967, Central Files, POL 23–4 US (cited by FRUS 1964–68, XIV, doc. 250 n.3).
@@ -1437,11 +1665,11 @@ ops:
 - add:
     entry:
       id: cal.1967-09.soviet-union
-      when: 'Sept., late'
-      date: '1967-09'
+      when: Sept., late
+      date: 1967-09
       at: before 1967-09-21
       thread: soviet-union
-      c: 'The Soviets arrest Stephen Zipper, a U.S. citizen, and hold him on drug-smuggling charges.'
+      c: The Soviets arrest Stephen Zipper, a U.S. citizen, and hold him on drug-smuggling charges.
       n: '[FRUS 1964–68, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1964-68v14/d250)
         (n.3, "in late September"). Made public: FRUS 1964–68, XIV (2001). Names: Zipper. Check: the day.'
       tags:
@@ -1450,7 +1678,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.israel
-      when: 'By Oct. 13'
+      when: By Oct. 13
       date: '1967-10-13'
       thread: israel
       also:
@@ -1459,10 +1687,10 @@ ops:
       place: tel-aviv
       c: 'Through Bitan, as Yom Kippur nears, Eshkol gives Dale his answer on surface-to-surface missiles:
         Israel is developing one with France, not to be done for at least two or three more years. Views
-        on Egypt''s program may differ, but within a month Egypt has rebuilt its air force with 250 to
-        300 planes and it has 25 Komar missile boats able to shell coastal towns; when and how it will
-        get a ground-to-ground rocket cannot be determined. He will not be drawn further, holding detail
-        premature. Dale: the reference to France may mean Israel gives more than money.'
+        on Egypt''s program may differ, but within the past month Egypt has rebuilt its air force with
+        250 to 300 planes and it has 25 Komar missile boats able to shell coastal towns; when and how
+        it will get a ground-to-ground rocket cannot be determined. He will not be drawn further, holding
+        detail premature. Dale: the reference to France may mean Israel gives more than money.'
       n: 'Embassy Tel Aviv (Dale), [FRUS 1964–68, XIX, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v19/d470).
         Made public: FRUS 1964–68, XIX (2004). Names: Bitan, Eshkol, Dale. Check: the day Bitan passed
         it.'
@@ -1475,7 +1703,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.israel-2
-      when: 'By Oct. 13'
+      when: By Oct. 13
       date: '1967-10-13'
       thread: israel
       also:
@@ -1499,14 +1727,15 @@ ops:
 - add:
     entry:
       id: cal.1967-09-26.israel
-      when: 'Sept. 26'
+      when: Sept. 26
       date: '1967-09-26'
       thread: israel
       place: washington
       c: 'The Department asks Barbour to approach Eshkol to confirm its reading of points on the MD-620
-        missile: what the Weizman talks gave was fragmentary; some U.S. intelligence suggests a decision
-        on production would seem needed very soon, but Weizman said an Israeli one was "definitely not"
-        near and the thinking on deployment "not very serious."'
+        missile: what the Weizman talks gave was fragmentary. Some U.S. intelligence indicates MD-620
+        development might have reached the stage where a production decision would seem needed very soon,
+        but Weizman said an Israeli one was "definitely not" near and the thinking on deployment "not
+        very serious."'
       n: '[FRUS 1964–68, XIX, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v19/d470)
         (n.2, telegram 44235 to Tel Aviv). Made public: FRUS 1964–68, XIX (2004). To check: telegram 44235
         to Tel Aviv, Sept. 26, 1967 (cited by FRUS 1964–68, XIX, doc. 470 n.2). Names: Barbour, Eshkol,
@@ -1519,14 +1748,14 @@ ops:
 - add:
     entry:
       id: cal.1967-09-28.israel
-      when: 'Sept. 28'
+      when: Sept. 28
       date: '1967-09-28'
       thread: israel
       place: tel-aviv
       follows:
       - cal.1967-09-26.israel
-      c: 'The chargé in Tel Aviv is trying to arrange an early approach to Eshkol for his reactions on
-        the missile questions.'
+      c: The chargé in Tel Aviv is trying to arrange an early approach to Eshkol for his reactions on
+        the missile questions.
       n: '[FRUS 1964–68, XIX, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v19/d470)
         (n.2, telegram 971 from Tel Aviv). Made public: FRUS 1964–68, XIX (2004). To check: telegram 971
         from Tel Aviv, Sept. 28, 1967 (cited by FRUS 1964–68, XIX, doc. 470 n.2). See [[cal.1967-09-26.israel]].
@@ -1536,7 +1765,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-six-day-war-aftermath
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -1569,7 +1798,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-six-day-war-aftermath-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       time: '1967-10-13T14:15:00Z'
       thread: middle-east-six-day-war-aftermath
@@ -1580,20 +1809,20 @@ ops:
       follows:
       - cal.1967-10-13.middle-east-six-day-war-aftermath
       time_zone: America/New_York
-      c: 'Rostow tells Johnson that another country would table the draft, perhaps Finland and Sweden
-        or Britain, and Goldberg would tell the Soviets it does what they urged, letting each side read
-        it its own way until a go-between has them negotiating. Johnson''s five points are in it because
-        Riad has said the Egyptians have "no objection"; Israel, Rostow thinks, will buy it, and perhaps
-        the Arabs, who have said the U.S. stand was hardening. The "arms race" phrase is unlikely to survive.
-        An unsigned, undated memorandum of Rusk''s recommends that Goldberg consult Britain and others.'
+      c: Rostow tells Johnson that another country would table the draft, perhaps Finland and Sweden or
+        Britain, and Goldberg would tell the Soviets it does what they urged, letting each side read it
+        its own way for the time being, until a go-between has them negotiating. Johnson's five points
+        are in it because Riad has said the Egyptians have "no objection"; Israel, Rostow thinks, will
+        buy it, and perhaps the Arabs, who have said the U.S. stand was hardening, though "we shall see".
+        The "arms race" phrase is unlikely to survive, and the paragraph beginning "affirming" may be
+        changed or dropped.
       n: 'Memorandum from Walt Rostow to Johnson, 10:15 a.m., [FRUS 1964–68, XIX, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v19/d471).
-        Made public: FRUS 1964–68, XIX (2004). Names: Rostow, Johnson, Goldberg, Riad, Rusk. See [[cal.1967-10-13.middle-east-six-day-war-aftermath]].'
+        Made public: FRUS 1964–68, XIX (2004). Names: Rostow, Johnson, Goldberg, Riad. See [[cal.1967-10-13.middle-east-six-day-war-aftermath]].'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
       - name:goldberg-arthur-j
       - name:riad-mahmoud
-      - name:rusk-dean
       - a:polity:il
       - a:polity:fi
       - a:polity:se
@@ -1601,7 +1830,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-six-day-war-aftermath-3
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       time: '1967-10-13T14:15:00Z'
       thread: middle-east-six-day-war-aftermath
@@ -1624,7 +1853,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-six-day-war-aftermath-4
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east-six-day-war-aftermath
       also:
@@ -1632,35 +1861,57 @@ ops:
       - soviet-union
       place: washington
       part_of: cal.1967-10-13.middle-east-six-day-war-aftermath-2
-      c: 'The attached draft has the Security Council affirm its duty to bring a just, lasting peace with
-        security for every state. It recalls the Charter''s sovereign equality, peaceful settlement and
-        ban on force. These require peace resting on every state''s right to national life, justice for
-        refugees, free and innocent sea passage, limits on a wasteful arms race and all states'' independence
-        and territory. No state should keep forces on another''s soil against its will, claim belligerency
-        or deny another''s existence and security. The Secretary General is to name a special representative
-        to work with the parties and report.'
+      c: The draft has the Security Council affirm its duty to bring a just and durable peace with security
+        for every state. It recalls the Charter's sovereign equality, peaceful settlement and ban on force.
+        These require peace resting on every state's right to national life, justice for refugees, free
+        and innocent sea passage, limits on a wasteful and destructive arms race and all states' independence
+        and territory. No state should keep forces on another's soil against its will or refuse to withdraw
+        them, claim belligerency or deny another's existence and security. The Secretary General is to
+        name a special representative to work with the parties and report.
       n: 'Memorandum from Walt Rostow to Johnson, 10:15 a.m., [FRUS 1964–68, XIX, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v19/d471)
-        (the attachment; a handwritten "For 11 a.m. meeting"). Made public: FRUS 1964–68, XIX (2004).
+        (the draft and n.2; a handwritten "For 11 a.m. meeting"). Made public: FRUS 1964–68, XIX (2004).
         See [[cal.1967-10-13.middle-east-six-day-war-aftermath]].'
       tags:
       - a:polity:us
 - add:
     entry:
+      id: cal.1967-10-13.middle-east-six-day-war-aftermath-6
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: middle-east-six-day-war-aftermath
+      also:
+      - united-nations
+      - soviet-union
+      place: washington
+      part_of: cal.1967-10-13.middle-east-six-day-war-aftermath-2
+      c: An unsigned, undated memorandum from Rusk recommends that Johnson authorize Goldberg to consult
+        Britain and others on a draft resolution that puts the Mideast negotiation in a mediator's hands.
+      n: '[FRUS 1964–68, XIX, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v19/d471)
+        (n.2, the memorandum attached to Walt Rostow\''s of Oct. 13). Made public: FRUS 1964–68, XIX (2004).
+        See [[cal.1967-10-13.middle-east-six-day-war-aftermath]]. Names: Rusk, Johnson, Goldberg. Check:
+        the day; the memorandum is undated.'
+      tags:
+      - name:rusk-dean
+      - name:johnson-lyndon-b
+      - name:goldberg-arthur-j
+      - a:polity:uk
+- add:
+    entry:
       id: cal.1967-10-13.middle-east-six-day-war-aftermath-5
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       time: '1967-10-13T15:05:00Z'
       thread: middle-east-six-day-war-aftermath
       also:
       - united-nations
-      - israel
       place: washington
       follows:
+      - cal.1967-10-13.middle-east
       - cal.1967-10-13.middle-east-six-day-war-aftermath-2
       time_zone: America/New_York
-      c: 'Johnson meets Bundy, Rusk, Goldberg, Rostow, Battle, Sisco and Pedersen, 11:05 to 11:32 a.m.,
+      c: Johnson meets Bundy, Rusk, Goldberg, Rostow, Battle, Sisco and Pedersen, 11:05 to 11:32 a.m.,
         to discuss a possible draft resolution on the Middle East. He approves there the exceptions to
-        the arms freeze that Rusk and McNamara recommend.'
+        the arms freeze that Rusk and McNamara recommend.
       n: '[FRUS 1964–68, XIX, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v19/d471)
         (n.1: the President''s Daily Diary; no record of the meeting found). [FRUS 1964–68, XIX, doc.
         472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472) (n.1). Made public: FRUS
@@ -1680,20 +1931,19 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
       - foreign-aid
       - congress
       place: washington
-      c: 'Rusk and McNamara ask Johnson to authorize, after satisfactory consultation with key members
+      c: Rusk and McNamara ask Johnson to authorize, after satisfactory consultation with key members
         of Congress, a selective easing of the freeze on arms to Israel and the moderate Arab states.
         The curbs set in June are ever harder to hold, as Israel and the friendly Arabs press to meet
         legitimate defense needs. The Soviets have slowed rearming the radical states, the U.A.R. among
         them, but go on, and surely want easy-term sales to moderates who have held off. The freeze has
-        served, but with time it needs easing. They had hoped to wait for the foreign aid act, but Congress''s
-        delays say not.'
+        served, but with time it needs easing.
       n: 'Memorandum from Rusk and McNamara to Johnson, [FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). Neither approve nor disapprove is checked. Names: Rusk,
         McNamara, Johnson.'
@@ -1706,11 +1956,10 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
-      - israel
       - foreign-aid
       place: washington
       part_of: cal.1967-10-13.middle-east
@@ -1718,9 +1967,10 @@ ops:
         helped briefly, but arms maintenance and defense industry are badly hampered, and Israel fears
         a long suspension may lead France not to send 50 Mirage Vs due from November. They would confirm
         the 48 A-4Hs of the 1966 agreements, the first four in December, and approve some $30 million
-        in spares, components and supplies, with no major end items, mostly for cash. The $14 million
-        credit and 100 personnel carriers authorized in May, and the newer request for aircraft, would
-        still wait. Senators, Representatives and the public''s letters voice sharp concern.'
+        in spares, components and supplies, with no major end items, mostly for cash. The new $14 million
+        spare parts credit program and 100 personnel carriers authorized in May, and the newer request
+        for aircraft, would still wait. Senators, Representatives and the public''s letters voice sharp
+        concern.'
       n: 'Memorandum from Rusk and McNamara to Johnson, [FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.middle-east]]. Names: Rusk, McNamara,
         Harman.'
@@ -1733,21 +1983,20 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-3
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
-      - lebanon
-      - saudi-arabia
       - foreign-aid
       place: washington
       part_of: cal.1967-10-13.middle-east
-      c: 'Rusk and McNamara: with Israel''s freeze eased, the moderate Arabs must be protected, since
-        failing to carry out agreements would be dangerous if Israel''s deliveries got out. Nothing goes
-        beyond what is agreed, and no new credit until Congress''s doubts are settled. Lebanon gets communications
-        and air navigation gear, under $4 million cash. Saudi Arabia gets its air defense and transport-communications
-        programs, about $130 million over years, with police pistols and spares. Neither shows much politically,
-        and both would confirm the U.S. wish for good relations.'
+      c: 'Rusk and McNamara: with Israel''s freeze eased, U.S. interests in the moderate Arab world must
+        be protected, since failing to carry out agreements would be dangerous if Israel''s deliveries
+        got out. Nothing goes beyond what is agreed, and no new credit until Congress''s doubts are settled.
+        Lebanon gets communications and air navigation gear, under $4 million cash. Saudi Arabia gets
+        its air defense and transport-communications programs, about $130 million over years, with police
+        pistols and spares. Neither shows much politically, and both would confirm the U.S. wish for good
+        relations.'
       n: 'Memorandum from Rusk and McNamara to Johnson, [FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.middle-east]]. Names: Rusk, McNamara.'
       tags:
@@ -1758,11 +2007,10 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-4
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
-      - jordan
       - foreign-aid
       place: washington
       part_of: cal.1967-10-13.middle-east
@@ -1781,7 +2029,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-5
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
@@ -1791,11 +2039,11 @@ ops:
       - foreign-aid
       place: washington
       part_of: cal.1967-10-13.middle-east
-      c: 'Rusk and McNamara would go on with agreed programs for the moderate North African states. Morocco
+      c: Rusk and McNamara would go on with agreed programs for the moderate North African states. Morocco
         and Tunisia say they need a deterrent against large Soviet arms to Algeria, and for Libya supply
         is vital to the Wheelus talks. Morocco has six F-5s still due under a 1965 agreement, partly grant
         and partly sale. Libya is to buy ten F-5s under a contract signed May 1, 1967, and Tunisia would
-        begin F-86 training ahead of twelve aircraft agreed under military aid in April 1967.'
+        begin F-86 training ahead of twelve aircraft agreed under military aid in April 1967.
       n: 'Memorandum from Rusk and McNamara to Johnson, [FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.middle-east]]. Names: Rusk, McNamara.'
       tags:
@@ -1806,19 +2054,18 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-6
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
-      - israel
-      - jordan
       - congress
       place: washington
       part_of: cal.1967-10-13.middle-east
       c: 'Rusk and McNamara: officials have told Harman the Arab exceptions in mind. He put first lifting
         Israel''s suspension, showed particular concern over arms to Jordan, not now considered, and will
         pass on any Israeli comments; they believe Israel will make no trouble if the Arab exceptions
-        are approved. Given the delicate state of Congress, they would explain to its leaders and then
+        are approved. They had hoped to wait for the foreign aid act, but its delays in Congress mean
+        they should not. Given the delicate state of Congress, they would explain to its leaders and then
         move promptly.'
       n: 'Memorandum from Rusk and McNamara to Johnson, [FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.middle-east]]. Names: Rusk, McNamara,
@@ -1832,7 +2079,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.israel-3
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: israel
       also:
@@ -1867,7 +2114,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.israel-4
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: israel
       also:
@@ -1880,19 +2127,18 @@ ops:
       - 1967-10-13T18:00Z
       time_band: workday midday
       time_zone: America/New_York
-      c: 'Rostow presses that the U.S. cannot have an Israel policy without a Middle East policy, nor
-        that without a global one that sees its commitments through in Southeast Asia. He has heard nothing
-        more dangerous in months than the idea that Israel''s arms could be looked after while living
-        with the Church amendment. Evron agrees and asks for a clearer common strategy for the region,
-        not agreement on every detail. Israel''s unease began with the Goldberg–Gromyko draft, on which
-        it could comment only at virtually the 12th hour. Evron suggests frank talks while Eban is here.'
+      c: Rostow presses that the U.S. cannot have an Israel policy without a Middle East policy, nor that
+        without a global one that sees its commitments through in Southeast Asia. He has heard nothing
+        more dangerous in months than the idea that Israel's arms could be looked after while living with
+        the Church amendment. Evron agrees and asks for a clearer common strategy for the region, not
+        agreement on every detail. Israel's unease began with the Goldberg–Gromyko draft, on which it
+        could comment only at virtually the 12th hour. Evron suggests frank talks while Eban is here.
       n: 'Memorandum of conversation (Walt Rostow), [FRUS 1964–68, XIX, doc. 473](https://history.state.gov/historicaldocuments/frus1964-68v19/d473).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.israel-3]]. Names: Rostow, Evron,
-        Church, Goldberg, Gromyko, Eban.'
+        Goldberg, Gromyko, Eban.'
       tags:
       - name:rostow-walt-w
       - name:evron-ephraim
-      - name:church-frank
       - name:goldberg-arthur-j
       - name:gromyko-andrei
       - name:eban-abba-s
@@ -1900,7 +2146,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.israel-5
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: israel
       also:
@@ -1913,48 +2159,102 @@ ops:
       - 1967-10-13T18:00Z
       time_band: workday midday
       time_zone: America/New_York
-      c: 'Rostow takes out Eban''s aide-mémoire of Aug. 30 and, as his own view, calls it a most dangerous
+      c: Rostow takes out Eban's aide-mémoire of Aug. 30 and, as his own view, calls it a most dangerous
         illusion that Israel could rely on itself for security without regard to outside factors. The
-        crisis required not merely Israeli feats of arms but a U.S. policy that kept the Soviets out and
-        a working General Assembly majority. An Israel ringed by hostile Soviet-run Arab states, or without
-        world support, would be no answer. Evron notes this with some sympathy and is sure Israel''s American
-        friends will make a maximum effort in the week ahead to strike the Church amendment. Harry, presumably
-        McPherson, tells Rostow that after lunch Evron feels a bit easier.'
+        crisis required not merely Israeli feats of arms but a U.S. policy that kept the Soviets from
+        engaging in the Middle East and held a working General Assembly majority. An Israel ringed by
+        hostile Soviet-run Arab states, whatever the U.S. arms supply, or without world support, would
+        be no answer.
       n: 'Memorandum of conversation (Walt Rostow), [FRUS 1964–68, XIX, doc. 473](https://history.state.gov/historicaldocuments/frus1964-68v19/d473)
         (Rostow sent it to Johnson that afternoon with a covering memorandum; a handwritten "L": Johnson
         saw it). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.israel-3]]. Names: Rostow,
-        Eban, Evron, Church, McPherson.'
+        Eban.'
       tags:
       - name:rostow-walt-w
       - name:eban-abba-s
-      - name:evron-ephraim
-      - name:church-frank
-      - name:mcpherson-harry
       - a:polity:il
       - a:polity:ussr
 - add:
     entry:
+      id: cal.1967-10-13.israel-6
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: israel
+      also:
+      - jordan
+      - foreign-aid
+      place: washington
+      part_of: cal.1967-10-13.israel-3
+      time_range:
+      - 1967-10-13T16:00Z
+      - 1967-10-13T18:00Z
+      time_band: workday midday
+      time_zone: America/New_York
+      c: Evron notes this with some sympathy and is sure Israel's American friends will make a maximum
+        effort in the week ahead to strike the Church amendment. Harry, presumably McPherson, tells Rostow
+        that after lunch Evron feels a bit easier.
+      n: 'Memorandum of conversation (Walt Rostow), [FRUS 1964–68, XIX, doc. 473](https://history.state.gov/historicaldocuments/frus1964-68v19/d473)
+        (Rostow sent it to Johnson that afternoon with a covering memorandum; a handwritten "L": Johnson
+        saw it). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-10-13.israel-3]]. Names: Evron,
+        Rostow, McPherson.'
+      tags:
+      - name:evron-ephraim
+      - name:rostow-walt-w
+      - name:mcpherson-harry
+      - a:polity:il
+- add:
+    entry:
       id: cal.1967-10-13.middle-east-7
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       place: washington
       c: 'Brewer tells Sober what answers the Holmes Study in the Arabian Peninsula, though it suggests
-        no major course there now. The Export-Import Bank has approved a $50 million loan to the Kuwait
-        National Petroleum Company toward a refinery, a sign of support for a key Gulf state. Planning
-        goes on to raise the Aden consulate general to an embassy at South Arabian independence, possibly
-        before the end of 1967, assuming a viable government the U.S. would find it in its interest to
-        recognize.'
+        no major course there now: even with present limited resources, some actions are under way and
+        others bear on it.'
       n: 'Memorandum from Brewer to Sober, [FRUS 1964–68, XXI, doc. 104](https://history.state.gov/historicaldocuments/frus1964-68v21/d104).
         Made public: FRUS 1964–68, XXI (2000). Names: Brewer, Sober.'
       tags:
       - name:brewer-william-d
       - name:sober-sidney
+- add:
+    entry:
+      id: cal.1967-10-13.middle-east-kuwait
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: middle-east-kuwait
+      place: washington
+      c: 'Brewer: the Export-Import Bank has approved a $50 million loan to the Kuwait National Petroleum
+        Company toward a refinery, a further sign of U.S. support for a small but important Gulf state
+        whose development is key to the area''s stability.'
+      n: 'Memorandum from Brewer to Sober, [FRUS 1964–68, XXI, doc. 104](https://history.state.gov/historicaldocuments/frus1964-68v21/d104).
+        Made public: FRUS 1964–68, XXI (2000). Names: Brewer.'
+      tags:
+      - name:brewer-william-d
       - a:polity:kw
+      also:
+      - oil
+      part_of: cal.1967-10-13.middle-east-7
+- add:
+    entry:
+      id: cal.1967-10-13.middle-east-south-arabia
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: middle-east-south-arabia
+      place: washington
+      c: 'Brewer: the U.S. is going ahead with plans to raise the Aden consulate general to an embassy
+        when South Arabia becomes independent after Britain leaves, possibly before the end of 1967. This
+        assumes a viable government that the U.S. would find it in its interest to recognize.'
+      n: 'Memorandum from Brewer to Sober, [FRUS 1964–68, XXI, doc. 104](https://history.state.gov/historicaldocuments/frus1964-68v21/d104).
+        Made public: FRUS 1964–68, XXI (2000). Names: Brewer.'
+      tags:
+      - name:brewer-william-d
+      - a:polity:uk
+      part_of: cal.1967-10-13.middle-east-7
 - add:
     entry:
       id: cal.1967-10-13.middle-east-8
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east
       also:
@@ -1975,15 +2275,15 @@ ops:
 - add:
     entry:
       id: cal.1967-09-22.middle-east
-      when: 'Sept. 22'
+      when: Sept. 22
       date: '1967-09-22'
       thread: middle-east
       also:
       - africa
       place: washington
-      c: 'Sober tells the Near East interdepartmental group that the chairman of the Senior Interdepartmental
+      c: Sober tells the Near East interdepartmental group that the chairman of the Senior Interdepartmental
         Group has asked it and the African group to propose steps that could start at once in the Holmes
-        Study area, even with present limited means.'
+        Study area, even with present limited means.
       n: '[FRUS 1964–68, XXI, doc. 104](https://history.state.gov/historicaldocuments/frus1964-68v21/d104)
         (n.3). Made public: FRUS 1964–68, XXI (2000). To check: Sober to IRG/NEA, Sept. 22, 1967, NEA/RA
         Files, Lot 71 D 218 (cited by FRUS 1964–68, XXI, doc. 104 n.3). Names: Sober. Check: the place.'
@@ -1992,7 +2292,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-yemen
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east-yemen
       also:
@@ -2000,10 +2300,10 @@ ops:
       place: sanaa
       c: 'Sallal announces a reorganized government: he drops the most discredited U.A.R. followers, brings
         in well-known moderates and conservatives, and takes the posts of Prime Minister and Foreign Minister
-        besides President and Commander-in-Chief. A man on cordial terms with the American Embassy and
-        acceptable to the tribes becomes Adviser for Presidential Affairs. Several outgoing U.A.R. loyalists
-        are believed gone to Egypt. The Egyptians have announced they will be out of Sanaa by Oct. 15
-        and of Yemen by Dec. 15.'
+        besides President and Commander-in-Chief. A man who had fairly close and cordial relations with
+        the American Embassy and is acceptable to the tribes becomes Adviser for Presidential Affairs.
+        Several outgoing U.A.R. loyalists are believed gone to Egypt. The Egyptians have announced they
+        will be out of Sanaa by Oct. 15 and of Yemen by Dec. 15.'
       n: 'Information memorandum from Battle to Rusk, [FRUS 1964–68, XXI, doc. 459](https://history.state.gov/historicaldocuments/frus1964-68v21/d459).
         Made public: FRUS 1964–68, XXI (2000). Names: Sallal. Check: who the Adviser was; the place.'
       tags:
@@ -2012,7 +2312,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.middle-east-yemen-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: middle-east-yemen
       also:
@@ -2020,11 +2320,11 @@ ops:
       place: washington
       follows:
       - cal.1967-10-13.middle-east-yemen
-      c: 'Battle tells Rusk that Sallal is plainly trimming his sails as the Egyptians near leaving, dropping
-        their most thoroughly discredited stooges. Hard-bitten Royalists will not be mollified, will go
-        on insisting on his ouster and may bring it about. Yet he is showing he can win over a few major
-        tribal leaders and hold the army; whether he has more courage than good judgment is too early
-        to say.'
+      c: Battle tells Rusk that Sallal is plainly trimming his sails as the Egyptians near leaving, dropping
+        the most thoroughly discredited Egyptian stooges. Hard-bitten Royalists will not be mollified,
+        will go on insisting on his ouster and may bring it about. Yet he is showing he can win over a
+        few major tribal leaders and hold the army; whether he has more courage than good judgment is
+        too early to say.
       n: 'Information memorandum from Battle to Rusk, [FRUS 1964–68, XXI, doc. 459](https://history.state.gov/historicaldocuments/frus1964-68v21/d459)
         (drafted by Dinsmore). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-10-13.middle-east-yemen]].
         Names: Battle, Rusk, Sallal.'
@@ -2035,7 +2335,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-07.pakistan
-      when: 'Oct. 7'
+      when: Oct. 7
       date: '1967-10-07'
       thread: pakistan
       also:
@@ -2046,14 +2346,10 @@ ops:
       - 1967-10-07T07:00Z
       time_band: morning
       time_zone: Asia/Karachi
-      c: 'Defense Minister Admiral Khan, who asked him at a social function the day before, has Oehlert
-        call, with Defense Secretary Ghias Uddin Ahmed. They say they and the military are, after Ayub,
-        America''s best friends in Pakistan and offer help with any Embassy problem. They do not know
-        U.S. wishes on keeping Peshawar but want to meet them. They badly need 200 tanks, citing agreed
-        force levels, war losses, obsolescence and India''s "mad arms build up", and the need to hold
-        30 days against an attack until the U.N. and friends can stop it. The request has risen from 100:
-        Pakistan really needs 600 to 700, and yearly limits of 50 are now 100. Ayub still puts development
-        first.'
+      c: Oehlert calls on Defense Minister Admiral Khan, who asked him the day before at a social function,
+        and finds Defense Secretary Ghias Uddin Ahmed with him. They say they and the military are, after
+        Ayub, America's best friends in Pakistan and offer help with any Embassy problem. They do not
+        know U.S. wishes on keeping Peshawar but want to meet them.
       n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464).
         Made public: FRUS 1964–68, XXV (2000). Names: Khan, Oehlert, Ahmed, Ayub. Check: the place.'
       tags:
@@ -2061,24 +2357,52 @@ ops:
       - name:oehlert-benjamin-h
       - name:ghias-uddin-ahmed
       - name:ayub-khan-mohammad
+- add:
+    entry:
+      id: cal.1967-10-07.pakistan-4
+      when: Oct. 7
+      date: '1967-10-07'
+      thread: pakistan
+      also:
+      - india
+      place: rawalpindi
+      time_range:
+      - 1967-10-07T01:00Z
+      - 1967-10-07T07:00Z
+      time_band: morning
+      time_zone: Asia/Karachi
+      c: 'Admiral Khan and Ghias Uddin Ahmed tell Oehlert that Pakistan badly needs 200 tanks, citing
+        agreed force levels, war losses, obsolescence and India''s "mad arms build up", and the need to
+        hold 30 days against an attack until the U.N. and friends can stop it. The request has risen from
+        100: Pakistan really needs 600 to 700, and the yearly limits of 50 are now 100. Ayub still puts
+        development first.'
+      n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464).
+        Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-10-07.pakistan]]. Names: Khan, Ahmed, Oehlert,
+        Ayub. Check: the place.'
+      tags:
+      - name:khan-a-r
+      - name:ghias-uddin-ahmed
+      - name:oehlert-benjamin-h
+      - name:ayub-khan-mohammad
       - a:polity:in
+      part_of: cal.1967-10-07.pakistan
 - add:
     entry:
       id: cal.1967-10-07.pakistan-2
-      when: 'Oct. 7'
+      when: Oct. 7
       date: '1967-10-07'
       thread: pakistan
       also:
       - india
       place: rawalpindi
       part_of: cal.1967-10-07.pakistan
-      c: 'Oehlert sets out U.S. arms policy, overall and for the subcontinent, and the state of Congress.
-        When he praises the small drop in both countries'' arms share of budgets, they say India''s budget
+      c: Oehlert sets out U.S. arms policy, overall and for the subcontinent, and the state of Congress.
+        When he praises the small drop in both countries' arms share of budgets, they say India's budget
         means nothing, India arming feverishly and buying in many countries, Czechoslovakia among them,
-        all aimed at Pakistan, China having no thought of attacking India across such terrain. He says
-        they know more than he of India''s build-up, and they offer documented figures. He notes no solid
-        word from Pakistan of the Chinese tanks it has got or may yet get, and no assurance it would not
-        buy elsewhere if given American ones.'
+        all aimed at Pakistan, China having no thought of attacking India across such terrain. He remarks
+        that they seem to know more than he of India's build-up, and they offer documented figures. He
+        notes no solid word from Pakistan of the Chinese tanks it has got or may yet get, and no assurance
+        it would not buy elsewhere if given American ones.
       n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464).
         Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-10-07.pakistan]]. Names: Oehlert.'
       tags:
@@ -2089,7 +2413,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-07.pakistan-3
-      when: 'Oct. 7'
+      when: Oct. 7
       date: '1967-10-07'
       thread: pakistan
       also:
@@ -2099,8 +2423,8 @@ ops:
       c: 'Khan and Ghias Uddin Ahmed: a technical team would be welcome to see what Pakistan has and needs,
         and given the 200 tanks Pakistan would firmly promise to seek no more elsewhere. While they prepare
         a report on India, Oehlert should take both points to Ayub, "in cool of evening over couple of
-        scotch-and-sodas"; they will arrange 7:30 on Oct. 11, to be confirmed with Ayub''s Military Secretary,
-        General Rafi.'
+        scotch-and-sodas"; they will arrange 7:30 p.m. on Oct. 11, to be confirmed with Ayub''s Military
+        Secretary, General Rafi.'
       n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464).
         Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-10-07.pakistan]]. Names: Khan, Ahmed, Ayub,
         Oehlert, Rafi.'
@@ -2113,12 +2437,12 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.pakistan
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: pakistan
       place: rawalpindi
-      c: 'The Embassy asks the Department for a rundown of the Washington talks with Pakistan''s Foreign
-        Minister Pirzada.'
+      c: The Embassy asks the Department for a rundown of the Washington talks with Pakistan's Foreign
+        Minister Pirzada.
       n: '[FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464)
         (n.2, telegram 1197 from Rawalpindi). Made public: FRUS 1964–68, XXV (2000). To check: telegram
         1197 from Rawalpindi, Oct. 9, 1967 (cited by FRUS 1964–68, XXV, doc. 464 n.2). Names: Pirzada.'
@@ -2127,15 +2451,15 @@ ops:
 - add:
     entry:
       id: cal.1967-10-11.pakistan
-      when: 'Oct. 11'
+      when: Oct. 11
       date: '1967-10-11'
       thread: pakistan
       place: rawalpindi
       follows:
       - cal.1967-10-07.pakistan
-      c: 'Oehlert''s tentative meeting with Ayub that evening is put off: Rafi, back from Lahore only
-        on the evening of Oct. 9, later tells him Ayub was engaged and will see him after returning from
-        France, Romania and Turkey on Oct. 31.'
+      c: 'Oehlert''s tentative meeting with Ayub that evening is put off: Rafi was in Lahore until the
+        evening of Oct. 9, and Oehlert is later told that Ayub was engaged and will see him after returning
+        from France, Romania and Turkey on Oct. 31.'
       n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464)
         (paragraph 8; n.3, telegram 1241 of Oct. 11). Made public: FRUS 1964–68, XXV (2000). To check:
         telegram 1241 from Rawalpindi, Oct. 11, 1967 (cited by FRUS 1964–68, XXV, doc. 464 n.3). See [[cal.1967-10-07.pakistan-3]].
@@ -2148,7 +2472,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.pakistan
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: pakistan
       also:
@@ -2156,13 +2480,14 @@ ops:
       place: rawalpindi
       follows:
       - cal.1967-10-11.pakistan
-      c: 'Oehlert sees pregnant possibilities. This may be an opening move to tie U.S. arms to Peshawar,
-        the bid likely to grow to all pending requests, aircraft, artillery and rifles among them, and
-        to replacement against India. Ayub may have come back from Russia empty-handed on Soviet arms
-        for Pakistan and less aid to India, though perhaps with some promise of help short of need, and
-        wants to see what the U.S. will do. The postponement suggests he wishes to try France first. Oehlert
-        expects firmer ground after seeing Ayub and asks Washington''s views first. Washington may wish
-        to weigh Pakistan''s apparent leaning to link arms and Peshawar.'
+      c: Oehlert sees several possibilities in the approach by Pakistan's Defense Minister and Defense
+        Secretary. This may be an opening move to tie U.S. arms to Peshawar, the bid likely to grow to
+        all pending requests, aircraft, artillery and rifles among them, and to replacement against India.
+        Ayub may have come back from Russia empty-handed on Soviet arms for Pakistan and less aid to India,
+        though perhaps with some promise of help short of need, and wants to see what the U.S. will do.
+        The postponement suggests he wishes to try France first. Oehlert expects firmer ground after seeing
+        Ayub and asks Washington's views first. Washington may wish to weigh Pakistan's apparent leaning
+        to link arms and Peshawar.
       n: 'Embassy Rawalpindi (Oehlert), [FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464).
         Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-10-07.pakistan]]. Names: Oehlert, Ayub.'
       tags:
@@ -2174,7 +2499,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-18.pakistan
-      when: 'Oct. 18'
+      when: Oct. 18
       date: '1967-10-18'
       thread: pakistan
       also:
@@ -2182,8 +2507,8 @@ ops:
       place: washington
       follows:
       - cal.1967-10-13.pakistan
-      c: 'The Department, weighing Pakistan''s request for tanks, stresses to Oehlert that the vital factor
-        is the number China has supplied or committed to Pakistan.'
+      c: The Department, weighing Pakistan's request for tanks, stresses to Oehlert that the vital factor
+        is the number China has supplied or committed to Pakistan.
       n: '[FRUS 1964–68, XXV, doc. 464](https://history.state.gov/historicaldocuments/frus1964-68v25/d464)
         (n.4, telegram 55550 to Rawalpindi). Made public: FRUS 1964–68, XXV (2000). To check: telegram
         55550 to Rawalpindi, Oct. 18, 1967, Central Files, POL 12–5 PAK (cited by FRUS 1964–68, XXV, doc.
@@ -2195,7 +2520,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.singapore
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       also:
@@ -2206,37 +2531,74 @@ ops:
         talk frankly of Southeast Asia''s future and size up U.S. policy. He backs U.S. action in Vietnam
         and regional cooperation yet stays independent and non-aligned. Able and English-trained, he knows
         the British and their Labour government well. Seeing Britain pull out, he holds that a continuing
-        U.S. role is vital while the region uses the time bought in Vietnam to grow stronger and cooperate
-        more. He wants to know if the U.S. has the stamina to see Vietnam through and the subtlety and
-        will for a role important but over time diminishing. Bundy sends Rusk a longer paper than usual,
-        Lee being "such an exceptional individual" who has not met Johnson.'
-      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
-        (n.1, Bundy''s covering memorandum). Made public: FRUS 1964–68, XXVI (2000). Names: Rusk, Johnson,
-        Lee Kuan Yew, Ne Win, Bundy.'
+        U.S. role in Vietnam and in economic development is vital while the region uses the time bought
+        in Vietnam to grow stronger and cooperate more. He wants to know if the U.S. has the stamina to
+        see Vietnam through and the subtlety and will for a role important but over time diminishing.'
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
+        Made public: FRUS 1964–68, XXVI (2000). Names: Rusk, Johnson, Lee Kuan Yew, Ne Win.'
       tags:
       - name:rusk-dean
       - name:johnson-lyndon-b
       - name:lee-kuan-yew
       - name:ne-win
-      - name:bundy-william
       - a:polity:uk
 - add:
     entry:
+      id: cal.1967-10-13.singapore-10
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: singapore
+      also:
+      - vietnam
+      - britain
+      place: washington
+      c: William Bundy tells Rusk that Lee, "such an exceptional individual" and new to Johnson, warrants
+        a fuller brief for the President than usual.
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
+        (n.1, Bundy''s covering memorandum to Rusk). Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]].
+        Names: Bundy, Rusk, Lee Kuan Yew, Johnson.'
+      tags:
+      - name:bundy-william
+      - name:rusk-dean
+      - name:lee-kuan-yew
+      - name:johnson-lyndon-b
+      part_of: cal.1967-10-13.singapore
+- add:
+    entry:
       id: cal.1967-10-13.singapore-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       also:
       - vietnam
       place: washington
-      c: 'Rusk suggests talking with Lee largely privately and without staff; he may be tense at first
-        but is direct and frank, has no requests of weight and no wish to raise the frictions of two years
-        ago. A quiet thanks for his statements on Vietnam, the latest at the Labour conference at Scarborough,
-        would not be amiss. Johnson might ask what he would do in his place. Lee has no special knowledge
-        of Hanoi but knows Communists from long experience, and would likely urge a middle course: all
-        possible in the South, pressure and bombing unless stopping buys something very concrete, and
-        no seeming threat to China or North Vietnam. His joining India in a "stop the bombing" communiqué
-        seems, as with Indonesia''s, done for his non-aligned image and not from deep belief.'
+      c: Rusk suggests talking with Lee largely privately and without staff. He may be tense at first
+        but is direct and frank, has no significant requests and no wish to raise the frictions of two
+        years ago, the past being dead to him. A quiet thanks for his statements on Vietnam, the latest
+        at the Labour conference at Scarborough, would not be amiss, though he does not expect it. He
+        has just come from England, and his view of Britain's situation would be worth hearing.
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
+        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
+        Yew.'
+      tags:
+      - name:rusk-dean
+      - name:lee-kuan-yew
+- add:
+    entry:
+      id: cal.1967-10-13.singapore-7
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: singapore
+      also:
+      - vietnam
+      place: washington
+      c: 'Rusk suggests Johnson ask what Lee would do in his place. Lee has no special knowledge of Hanoi
+        but knows Communists from long experience and counts himself something of an expert on China.
+        He would probably urge a middle course: all possible in the South, pressure and bombing unless
+        stopping buys something very concrete, and no seeming threat to China or North Vietnam. Like the
+        Indonesians, he seems to have joined one "stop the bombing" communiqué, with India, for his non-aligned
+        image and not from deep belief. He would be deeply interested in Johnson''s view of dissent at
+        home and his handling of it, and confidences are safe with him.'
       n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
         Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
         Yew, Johnson.'
@@ -2245,40 +2607,57 @@ ops:
       - name:lee-kuan-yew
       - name:johnson-lyndon-b
       - a:polity:in
+      - a:polity:id
 - add:
     entry:
       id: cal.1967-10-13.singapore-3
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       also:
       - indonesia
-      - malaya
-      - vietnam
       place: washington
-      c: 'Rusk: Lee would be deeply interested in Johnson''s view of dissent at home and his handling
-        of it, and confidences are safe with him. Eugene Black''s trip last fall won Lee to regional cooperation,
-        and he helped form ASEAN, which he would have take up more concrete projects. The Department believes
-        ASEAN could lessen friction between Indonesia and its neighbors and help against aggression. Lee
-        wholly backs multilateral aid to Indonesia, doubting that it can stay stable but holding it essential.
-        With the Tunku he is oil and water, thinking Malays sloppy, though he knows both must get along
-        and will not mind being told so quietly but firmly. Low-key U.S. policy and arms sales to Singapore
-        have eased his fear of a U.S. taking Britain''s place in Malaysia.'
+      c: 'Rusk: Eugene Black''s trip last fall did much to win Lee to regional cooperation, and Lee then
+        helped form ASEAN. Lee would have liked it to take on more concrete economic projects but accepts
+        it as a first step. The Department holds that ASEAN could reduce friction between Indonesia and
+        its neighbors and, though it has no security provisions, could give morale and backing against
+        aggression. Lee wholly backs multilateral aid to Indonesia. He is not all that sure it can stay
+        stable but holds that essential.'
       n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
         Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
-        Yew, Johnson, Black, Tunku Abdul Rahman.'
+        Yew, Black.'
       tags:
       - name:rusk-dean
       - name:lee-kuan-yew
-      - name:johnson-lyndon-b
       - name:black-eugene-r
-      - name:abdul-rahman-tunku-ibni-al-marhum
       - a:polity:id
+- add:
+    entry:
+      id: cal.1967-10-13.singapore-8
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: singapore
+      also:
+      - malaya
+      place: washington
+      c: 'Rusk: Lee and the Tunku are oil and water. Lee, "a bright Chinese", thinks Malays sloppy and
+        at times says so destructively, though Rusk doubts he would to Johnson. He knows the two must
+        get along and will not mind being told so quietly but firmly. Low-key U.S. policy in Malaysia
+        and arms sales to Singapore have allayed his fear that the U.S. would step into Britain''s shoes
+        and give Malaysia extensive military support.'
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
+        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Johnson, Rusk,
+        Lee Kuan Yew, Tunku Abdul Rahman.'
+      tags:
+      - name:rusk-dean
+      - name:lee-kuan-yew
+      - name:abdul-rahman-tunku-ibni-al-marhum
       - a:polity:malaysia
+      - name:johnson-lyndon-b
 - add:
     entry:
       id: cal.1967-10-13.singapore-4
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       also:
@@ -2288,12 +2667,12 @@ ops:
       c: 'Rusk: Lee fought last spring''s fight with the British beside the U.S., Australia and New Zealand,
         perhaps the most effective of all, and wants Britain held to its timetable. He will join them
         in a review early in 1968. He has said publicly that U.S. ships and planes may use Singapore on
-        a commercial basis, and may urge it privately. Defense and the Chiefs are loath to change arrangements
-        soon, so send him to McNamara. He will likely raise nothing economic, his chief concern being
-        more American investment.'
+        a commercial basis, and may urge it privately. Defense and the Chiefs are loath to change arrangements,
+        at least for the short term. Johnson should say the U.S. has had a hard look and send him to McNamara.
+        Rusk doubts he will raise economics, his chief concern being more American investment.'
       n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
-        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
-        Yew, McNamara.'
+        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Johnson, Rusk,
+        Lee Kuan Yew, McNamara.'
       tags:
       - name:rusk-dean
       - name:lee-kuan-yew
@@ -2301,35 +2680,53 @@ ops:
       - a:polity:uk
       - a:polity:au
       - a:polity:nz
+      - name:johnson-lyndon-b
 - add:
     entry:
       id: cal.1967-10-13.singapore-5
-      when: 'Oct. 13'
+      when: Oct. 13
+      date: '1967-10-13'
+      thread: singapore
+      also:
+      - overseas-chinese
+      place: washington
+      c: 'Rusk: Lee holds that the future of Southeast Asia''s overseas Chinese lies in their own countries,
+        with Singapore a model. If Lee raises it, Johnson should leave no doubt that the U.S. does not
+        take them for a Communist fifth column. Lee would doubtless like a word of congratulation and
+        a request for his comment on his government: Asia''s second highest living standard, model housing,
+        civil service and honesty, the chauvinist Chinese weakened by the mainland''s disorder.'
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
+        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
+        Yew, Johnson.'
+      tags:
+      - name:rusk-dean
+      - name:lee-kuan-yew
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1967-10-13.singapore-9
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       also:
       - china
-      - overseas-chinese
       place: washington
-      c: 'Rusk: Lee holds that the future of Southeast Asia''s overseas Chinese lies in their own countries,
-        with Singapore a model. Johnson should leave no doubt that the U.S. does not take them for a Communist
-        fifth column, and should praise Lee''s government: Asia''s second highest living standard, model
-        housing, civil service and honesty, the chauvinist Chinese weakened by the mainland''s disorder.
-        On China Lee is as uncertain as the Americans, expecting gradual unraveling unless Mao calls off
-        the Cultural Revolution. In 2, 5 or 10 years a united China will not invade but will press hard
-        and build subversion unless Southeast Asia has grown stronger.'
+      c: 'Rusk: Lee is as uncertain as the Americans about China, probably expecting gradual unraveling
+        unless Mao calls off the Cultural Revolution. His concern is that Southeast Asia be strong enough
+        to be let alone when China pulls itself together in 2, 5 or 10 years. He is clear that China plans
+        no military aggression, but that if united and determined it will press hard and build subversive
+        assets unless the region has grown stronger.'
       n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
         Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
-        Yew, Mao, Johnson.'
+        Yew, Mao.'
       tags:
       - name:rusk-dean
       - name:lee-kuan-yew
       - name:mao-zedong
-      - name:johnson-lyndon-b
 - add:
     entry:
       id: cal.1967-10-13.singapore-6
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: singapore
       place: washington
@@ -2338,9 +2735,9 @@ ops:
         and Senate committees. Elsewhere he has public speeches and is to appear on "Meet the Press" on
         Oct. 22. Johnson should give him no advice on these unless asked, and then only in low key, since
         he is an articulate, tough politician who knows what he wants to say.'
-      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
-        (Check: that the appearances took place as planned). Made public: FRUS 1964–68, XXVI (2000). See
-        [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan Yew, Johnson.'
+      n: 'Memorandum from Rusk to Johnson (drafted by William Bundy), [FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
+        Made public: FRUS 1964–68, XXVI (2000). See [[cal.1967-10-13.singapore]]. Names: Rusk, Lee Kuan
+        Yew, Johnson. Check: that the appearances took place as planned.'
       tags:
       - name:rusk-dean
       - name:lee-kuan-yew
@@ -2349,11 +2746,11 @@ ops:
 - add:
     entry:
       id: cal.1967-09.singapore
-      when: 'Sept., late'
-      date: '1967-09'
+      when: Sept., late
+      date: 1967-09
       at: before 1967-09-21
       thread: singapore
-      c: 'Lee gives a television interview on his thoughts and intentions.'
+      c: Lee gives a television interview on his thoughts and intentions.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
         (its excerpts enclosed, not printed). Made public: FRUS 1964–68, XXVI (2000). Names: Lee Kuan
         Yew. Check: the day; the program.'
@@ -2362,13 +2759,13 @@ ops:
 - add:
     entry:
       id: cal.1967-10-17.singapore
-      when: 'Oct. 17'
+      when: Oct. 17
       date: '1967-10-17'
       time: '1967-10-17T16:03:00Z'
       thread: singapore
       place: washington
       time_zone: America/New_York
-      c: 'Johnson meets Lee Kuan Yew alone in the White House, 12:03 to 1:22 p.m.; no record is made.'
+      c: Johnson meets Lee Kuan Yew alone in the White House, 12:03 to 1:22 p.m.; no record is made.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
         (n.1: the Daily Diary). Made public: FRUS 1964–68, XXVI (2000). To check: Johnson''s Daily Diary,
         Oct. 17, 1967 (cited by FRUS 1964–68, XXVI, doc. 284 n.1). Names: Johnson, Lee Kuan Yew.'
@@ -2378,7 +2775,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-18.singapore
-      when: 'Oct. 18'
+      when: Oct. 18
       date: '1967-10-18'
       thread: singapore
       also:
@@ -2389,10 +2786,10 @@ ops:
       - 1967-10-19T02:00Z
       time_band: evening
       time_zone: America/New_York
-      c: 'In the evening McNamara meets Lee. Lee is confident that Singapore''s repair yards and military
-        airfield will keep the British Navy there despite Wilson''s plan to withdraw east of Suez, and
+      c: In the evening McNamara meets Lee. Lee is confident that Singapore's repair yards and military
+        airfield will keep the British Navy there despite Wilson's plan to withdraw east of Suez, and
         hopes the U.S. will weigh using Singapore too; McNamara agrees to look into it. In a long talk
-        on Vietnam, Lee argues that the U.S. puts military considerations ahead of political ones.'
+        on Vietnam, Lee argues that the U.S. puts military considerations ahead of political ones.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
         (n.3). Made public: FRUS 1964–68, XXVI (2000). To check: memorandum of conversation, Oct. 18,
         1967, RG 330, FRC 72 A 2468; Galbraith to Rostow, Nov. 15, 1967 (cited by FRUS 1964–68, XXVI,
@@ -2407,11 +2804,11 @@ ops:
 - add:
     entry:
       id: cal.1967-10-18.singapore-2
-      when: 'Oct. 18'
+      when: Oct. 18
       date: '1967-10-18'
       thread: singapore
       place: washington
-      c: 'The United States and Singapore issue a joint statement on Lee''s visit.'
+      c: The United States and Singapore issue a joint statement on Lee's visit.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
         (n.4). Made public: FRUS 1964–68, XXVI (2000). To check: American Foreign Policy: Current Documents,
         1967, 806–7 (cited by FRUS 1964–68, XXVI, doc. 284 n.4). Names: Lee Kuan Yew.'
@@ -2421,12 +2818,12 @@ ops:
 - add:
     entry:
       id: cal.1967-11-15.singapore
-      when: 'Nov. 15'
+      when: Nov. 15
       date: '1967-11-15'
       thread: singapore
-      c: 'Galbraith, ambassador to Singapore, writes Rostow that he does not know what Lee and Johnson
+      c: Galbraith, ambassador to Singapore, writes Rostow that he does not know what Lee and Johnson
         said but concludes from later talks with Lee that the meeting left him with a deeply favorable
-        impression of the President and a desire to help him.'
+        impression of the President and a desire to help him.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284)
         (n.1). Made public: FRUS 1964–68, XXVI (2000). To check: Galbraith to Rostow, Nov. 15, 1967, Central
         Files, POL 7 SINGAPORE (cited by FRUS 1964–68, XXVI, doc. 284 n.1). Names: Galbraith, Rostow,
@@ -2440,7 +2837,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.australia-new-zealand-7
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: australia-new-zealand
       also:
@@ -2453,17 +2850,20 @@ ops:
         war. The short-term need may not be great, no outside threat showing but perhaps insurgency in
         southern Thailand, yet the case for staying is strong: Malaysia and Singapore expect it, morale
         needs it, it may build their self-defence, and once out Australia would probably be out for good.
-        In the long run, alone as white troops on the mainland would be hard, and so for the U.S. elsewhere
-        in Asia if Australia quit Malaysia. It seeks consultation and understanding rather than commitments.'
+        In the long run it would be hard to stay as the only white troops on the mainland, and hard for
+        the U.S. to stay elsewhere in Asia if Australia quit Malaysia. It seeks consultation and understanding
+        rather than commitments.'
       n: 'Paper presented by Hasluck, "Memorandum on the Defence of Malaysia", enclosed with [FRUS 1964–68,
         XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32). Made public:
         FRUS 1964–68, XXVII (2000).'
       tags:
       - a:polity:au
+      follows:
+      - cal.1967-10-09.australia-new-zealand
 - add:
     entry:
       id: cal.1967-10-09.australia-new-zealand-8
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: australia-new-zealand
       also:
@@ -2472,13 +2872,13 @@ ops:
       - britain
       place: washington
       part_of: cal.1967-10-09.australia-new-zealand-7
-      c: 'The memorandum holds that Australia cannot take over from Britain but can play a role up to
-        its capacity, side by side with New Zealand, it hopes, and asks whether the U.S. agrees. Announced
+      c: The memorandum holds that Australia cannot take over from Britain but can play a role up to its
+        capacity, side by side with New Zealand, it hopes, and asks whether the U.S. agrees. Announced
         defence aid is $20 million (Australian) over three years, $16 million to Malaysia and $4 million
         to Singapore, and it asks what else will come, from Britain or others. A presence not yet decided
-        would likely be of today''s size, a battalion, an antiaircraft battery, some aircraft and ships,
-        while New Zealand''s battalion may shrink further. It asks whether that is enough and whether
-        other logistic support will be needed.'
+        would likely be of today's size, a battalion, an antiaircraft battery, some aircraft and ships,
+        while New Zealand's battalion may shrink further. It asks whether that is enough and whether other
+        logistic support will be needed.
       n: 'Paper presented by Hasluck, "Memorandum on the Defence of Malaysia", enclosed with [FRUS 1964–68,
         XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32) (D, 1–4). Made
         public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-09.australia-new-zealand-7]].'
@@ -2489,7 +2889,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.australia-new-zealand-9
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: australia-new-zealand
       also:
@@ -2499,11 +2899,12 @@ ops:
       place: washington
       part_of: cal.1967-10-09.australia-new-zealand-7
       c: 'The memorandum: it has been tacitly understood that Australia would consult the U.S. before
-        taking positions where ANZUS might be engaged. If it stays, further understanding is needed, and
-        a formula that lets Holt assure Parliament without a new U.S. commitment abroad that Congress
-        would dislike. Malaysia and Singapore may seek guarantees or set conditions; Australia''s presence
-        rests only on a letter tying it to the Anglo-Malaysian Defence Agreement, good to about 1970,
-        and with most forces in Vietnam it could give none resting on its own resources.'
+        taking positions where ANZUS might be engaged. It asks whether further understanding is needed
+        if Australia and New Zealand stay, and whether a formula can be found that lets Holt assure Parliament
+        without a new U.S. commitment abroad, awkward with Congress. Malaysia and Singapore may seek guarantees
+        or set conditions; Australia''s presence rests only on a letter tying it to the Anglo-Malaysian
+        Defence Agreement, good to about 1970, and with most forces in Vietnam it would be hard to give
+        any resting on its own resources.'
       n: 'Paper presented by Hasluck, "Memorandum on the Defence of Malaysia", enclosed with [FRUS 1964–68,
         XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32) (D, 5–6). Made
         public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-09.australia-new-zealand-7]]. Names: Holt.'
@@ -2513,7 +2914,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.australia-new-zealand-10
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: australia-new-zealand
       also:
@@ -2522,11 +2923,12 @@ ops:
       - britain
       place: washington
       part_of: cal.1967-10-09.australia-new-zealand-7
-      c: 'The memorandum says Australia would hope to commit the same forces to SEATO''s Thailand plans
-        without losing the right to return. The Tunku''s proposed five-power (or four-power) talks may
-        raise these matters, and Australia keeps its options open, asking U.S. comment. Aid to Malaysia''s
-        defence must not alarm Indonesia or seem to arm Malaysia against it. Australia wants future cooperation
-        with Indonesia, but a deterrent if hopes of its peaceful course fail.'
+      c: The memorandum says Australia would hope to commit the same forces to SEATO's Thailand plans
+        without losing the right to return. The Tunku's proposed five-power (or four-power) talks may
+        raise these matters, and Australia keeps its options open, asking U.S. comment. Aid to Malaysia's
+        defence must not alarm Indonesia or seem to arm Malaysia against it. It hopes Indonesia will see
+        such aid as part of the answer to Chinese expansion. Australia wants future cooperation with Indonesia,
+        but a deterrent if hopes of its peaceful course fail.
       n: 'Paper presented by Hasluck, "Memorandum on the Defence of Malaysia", enclosed with [FRUS 1964–68,
         XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32) (D, 7–9). Made
         public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-09.australia-new-zealand-7]]. Names: Tunku
@@ -2538,7 +2940,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-09.australia-new-zealand-11
-      when: 'Oct. 9'
+      when: Oct. 9
       date: '1967-10-09'
       thread: australia-new-zealand
       also:
@@ -2547,13 +2949,14 @@ ops:
       - britain
       place: washington
       part_of: cal.1967-10-09.australia-new-zealand-7
-      c: 'The memorandum sums up its wants. It seeks as much British effort in the East as can be had,
-        though it is not optimistic, and early Malaysian and Singaporean self-defence. It wants a credible
-        SEATO, to reassure Thailand, give the U.S. President a treaty''s freedom to act and Australia
-        a legal basis in Asia, ANZUS kept as its chief guarantee, and the closest understanding with the
-        U.S. It asks for British plans for the run-down, aid and commitments, Malaysia''s and Singapore''s
-        proposals, and American thinking before and after the war''s end. The timing of moves runs through
-        all.'
+      c: The memorandum sums up its wants. It seeks as much British effort in the East as can be had,
+        though it is not optimistic, and early Malaysian and Singaporean self-defence, in which its confidence
+        is qualified by many doubts. It wants a credible SEATO, to reassure Thailand, give the U.S. President
+        a treaty's freedom to act and Australia a legal basis in Asia, ANZUS kept as its chief guarantee,
+        and the closest understanding with the U.S. It asks for British plans for the run-down, aid and
+        commitments, Malaysia's and Singapore's proposals on their relations, defences, a legal basis
+        and their attitudes to the U.S., and American thinking before and after the war's end, which depends
+        on how it ends. The timing of moves runs through all.
       n: 'Paper presented by Hasluck, "Memorandum on the Defence of Malaysia", enclosed with [FRUS 1964–68,
         XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32) (the summary;
         part of the text is missing in print). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-09.australia-new-zealand-7]].'
@@ -2563,36 +2966,8 @@ ops:
       - a:polity:th
 - add:
     entry:
-      id: cal.1967-10-10.australia-new-zealand-7
-      when: 'Oct. 10'
-      date: '1967-10-10'
-      thread: australia-new-zealand
-      also:
-      - malaya
-      - singapore
-      - britain
-      place: washington
-      follows:
-      - cal.1967-10-09.australia-new-zealand-7
-      c: 'Hasluck, Australia''s Minister for External Affairs, calls on McNamara and gives him the memorandum
-        on Malaysia''s defence, also given to Rusk. Holt wishes, within four to eight weeks, to tell Parliament
-        his government''s intentions on forces in Malaysia and Singapore after Britain leaves, and first
-        to know how far the U.S. would back Australia if it stays. Hasluck asks that the matter be closely
-        held.'
-      n: 'Memorandum from Warnke to Wheeler, [FRUS 1964–68, XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32)
-        (the call recited; see Document 30 for its record). Made public: FRUS 1964–68, XXVII (2000). To
-        check: FRUS 1964–68, XXVII, doc. 30 (cited by FRUS 1964–68, XXVII, doc. 32 n.2). Names: Hasluck,
-        McNamara, Rusk, Holt. Check: the place.'
-      tags:
-      - name:hasluck-paul-m-c
-      - name:mcnamara-robert-s
-      - name:rusk-dean
-      - name:holt-harold-e
-      - a:polity:my
-- add:
-    entry:
       id: cal.1967-10-13.australia-new-zealand
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: australia-new-zealand
       also:
@@ -2601,15 +2976,16 @@ ops:
       - britain
       place: washington
       follows:
-      - cal.1967-10-10.australia-new-zealand-7
-      c: 'Warnke asks Wheeler for the Joint Chiefs'' views by Nov. 6, so Rusk and McNamara can answer
-        Australia''s request to consult. The questions are the Malacca Strait''s strategic value to the
-        U.S., and the military case for and against urging Australia and New Zealand to take the chief
-        responsibility for Malaysia''s and Singapore''s security after Britain leaves. He also asks how
-        far U.S. services could use facilities there under their control, if that served the U.S. The
-        Australian paper''s circulation is to be tightly held.'
+      - cal.1967-10-10.australia-new-zealand
+      c: Warnke asks Wheeler for the Joint Chiefs' views and recommendations on the memorandum's strategic
+        and military implications by Nov. 6, so Rusk and McNamara can answer Australia's request to consult.
+        The questions are the Malacca Strait's strategic value to the U.S., and the military case for
+        and against urging Australia and New Zealand to take the chief responsibility for Malaysia's and
+        Singapore's security after Britain leaves. He also asks how far U.S. services could use facilities
+        there under their control, if that served the U.S. The Australian paper's circulation is to be
+        tightly held.
       n: 'Memorandum from Warnke to Wheeler, [FRUS 1964–68, XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32)
-        (drafted by Nuechterlein). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-10.australia-new-zealand-7]].
+        (drafted by Nuechterlein). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-10-10.australia-new-zealand]].
         Names: Warnke, Wheeler, Rusk, McNamara.'
       tags:
       - name:warnke-paul
@@ -2623,7 +2999,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.japan
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: japan
       also:
@@ -2635,8 +3011,8 @@ ops:
         settled without acrimony. Satō comes with strong political cards and a booming economy, his position
         and friendly conservatives'' threatened only by mishandling that issue; a major swing through
         East Asia has shown Japan''s claim to regional leadership, mindful of fears of a revived "co-prosperity
-        sphere", with stronger support for U.S. Vietnam policy and visits to Taiwan and South Vietnam,
-        both politically sensitive at home.'
+        sphere", with stronger support for U.S. Vietnam policy. By then he will also have visited Taiwan
+        and South Vietnam, both politically sensitive at home.'
       n: 'Memorandum from Read to Walt Rostow, [FRUS 1964–68, XXIX, pt. 2, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d98)
         (drafted by Sneider, signed by Walker for Read; Cabinet-level talks had prepared objectives).
         Made public: FRUS 1964–68, XXIX, pt. 2 (2006). Names: Read, Rostow, Satō.'
@@ -2647,7 +3023,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.japan-2
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: japan
       also:
@@ -2655,13 +3031,13 @@ ops:
       - united-nations
       place: washington
       part_of: cal.1967-10-13.japan
-      c: 'Read''s objectives are to reaffirm Japan as the chief partner in Asia and to share regional
-        burdens more fully. He seeks a greater commitment to free-world interests, a more responsible
-        view of the Chinese Communist threat and more regional leadership. He also wants support at the
+      c: Read states the U.S. aims as to reaffirm Japan as the chief partner in Asia and to share regional
+        burdens more fully. The U.S. seeks a greater commitment to free-world interests, a more responsible
+        view of the Chinese Communist threat and more regional leadership. It also wants support at the
         U.N., perhaps peacekeeping in the Middle East, and steady support on Vietnam with more economic
         aid to Saigon. Last come adherence to the nonproliferation treaty, more for East Asian development,
-        the Asian Development Bank''s special funds among them, and a much smaller bilateral payments
-        deficit, due in part to war spending in Japan.'
+        the Asian Development Bank's special funds among them, and a much smaller bilateral payments deficit,
+        due in part to war spending in Japan.
       n: 'Memorandum from Read to Walt Rostow, [FRUS 1964–68, XXIX, pt. 2, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d98).
         Made public: FRUS 1964–68, XXIX, pt. 2 (2006). See [[cal.1967-10-13.japan]]. Names: Read.'
       tags:
@@ -2670,7 +3046,7 @@ ops:
 - add:
     entry:
       id: cal.1967-10-13.japan-3
-      when: 'Oct. 13'
+      when: Oct. 13
       date: '1967-10-13'
       thread: japan
       also:
@@ -2678,10 +3054,11 @@ ops:
       - united-nations
       place: washington
       part_of: cal.1967-10-13.japan
-      c: 'Read''s problems: get firmer Japanese pledges on a greater share of regional aid and on the
-        payments imbalance; and find a formula on the territories. The Japanese apparently see that no
-        firm commitment on the Ryukyus can be made now but want a "step forward", its terms unsettled,
-        and a commitment on early return of the Bonins, still to be resolved within the U.S. government.'
+      c: 'Read names the visit''s problems: to get firmer Japanese pledges on a greater share of regional
+        aid and on the payments imbalance; and to find a formula to tide over the territorial issues.
+        The Japanese apparently see that no firm commitment on the Ryukyus can be made now but want a
+        "step forward", its terms unsettled, and a commitment on early return of the Bonins, still to
+        be resolved within the U.S. government.'
       n: 'Memorandum from Read to Walt Rostow, [FRUS 1964–68, XXIX, pt. 2, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d98).
         Made public: FRUS 1964–68, XXIX, pt. 2 (2006). See [[cal.1967-10-13.japan]]. Names: Read.'
       tags:
@@ -2690,14 +3067,14 @@ ops:
 - add:
     entry:
       id: cal.1967-10-16.japan
-      when: 'Oct. 16'
+      when: Oct. 16
       date: '1967-10-16'
       time: '1967-10-16T20:00:00Z'
       thread: japan
       place: washington
       time_zone: America/New_York
-      c: 'The White House meeting on preparations for Satō''s visit is set for 4 p.m.; neither Johnson
-        nor Rusk attends. Johnson is given Read''s paper with Alfred Jenkins''s short summary of it.'
+      c: The White House meeting on preparations for Satō's visit is set for 4 p.m.; neither Johnson nor
+        Rusk attends. Johnson is given Read's paper with Alfred Jenkins's short summary of it.
       n: '[FRUS 1964–68, XXIX, pt. 2, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d98)
         (n.2; the Daily Diary and Rusk''s appointment book). Made public: FRUS 1964–68, XXIX, pt. 2 (2006).
         See [[cal.1967-10-13.japan]]. Names: Johnson, Rusk, Jenkins, Satō, Read. Check: the day Johnson
@@ -2711,16 +3088,16 @@ ops:
 - add:
     entry:
       id: cal.1967-10-05.japan
-      when: 'Oct. 5'
+      when: Oct. 5
       date: '1967-10-05'
       thread: japan
       also:
       - vietnam
       place: tokyo
-      c: 'Miki speaks to the America-Japan Society in Tokyo, by the Embassy''s account perhaps the most
+      c: Miki speaks to the America-Japan Society in Tokyo, by the Embassy's account perhaps the most
         forthright public statement to date by a high Japanese official in support of U.S. Vietnam policy;
-        with Satō''s supportive words in Bangkok, the Embassy says, it lifts Japan''s stance to a "new
-        high level of moral support."'
+        with Satō's supportive words in Bangkok, the Embassy says, it lifts Japan's stance to a "new high
+        level of moral support."
       n: '[FRUS 1964–68, XXIX, pt. 2, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d98)
         (n.3, telegrams 2289 and 2300 from Tokyo). Made public: FRUS 1964–68, XXIX, pt. 2 (2006). To check:
         telegrams 2289 and 2300 from Tokyo, Oct. 5, 1967 (cited by FRUS 1964–68, XXIX, pt. 2, doc. 98
@@ -2731,15 +3108,15 @@ ops:
 - add:
     entry:
       id: cal.1967-11-21.middle-east-six-day-war-aftermath
-      when: 'Nov. 21'
+      when: Nov. 21
       date: '1967-11-21'
       thread: middle-east-six-day-war-aftermath
       also:
       - soviet-union
       perhaps:
       - cal.1967-11-21.soviet-union-leadership-2
-      c: 'Johnson and Kosygin exchange letters on the Middle East again, their second exchange before
-        the Security Council adopts Resolution 242.'
+      c: Johnson and Kosygin exchange letters on the Middle East again, their second exchange before the
+        Security Council adopts Resolution 242.
       n: 'Editorial note, [FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251).
         Made public: FRUS 1964–68, XIV (2001). To check: the letters, FRUS 1964–68, XIX (cited by FRUS
         1964–68, XIV, doc. 251). Names: Johnson, Kosygin. Check: who wrote first.'
@@ -2749,14 +3126,14 @@ ops:
 - add:
     entry:
       id: cal.1967-10-10.taiwan
-      when: 'Oct. 10'
+      when: Oct. 10
       date: '1967-10-10'
       thread: taiwan
       also:
       - china
       place: taipei
-      c: 'President Chiang Kai-shek, in his Double Ten speech, makes clear that political action against
-        the mainland is the most important, as Chiang Ching-kuo tells McConaughy the next day.'
+      c: President Chiang Kai-shek, in his Double Ten speech, makes clear that political action against
+        the mainland is the most important, as Chiang Ching-kuo tells McConaughy the next day.
       n: '[FRUS 1964–68, XXX, doc. 282](https://history.state.gov/historicaldocuments/frus1964-68v30/d282).
         Made public: FRUS 1964–68, XXX (1998). To check: the speech''s text, Oct. 10, 1967. See [[cal.1967-10-11.taiwan]].
         Names: Chiang Kai-shek, Chiang Ching-kuo, McConaughy.'
@@ -2767,15 +3144,15 @@ ops:
 - add:
     entry:
       id: cal.1967-10.singapore
-      when: 'Oct., before the 13th'
-      date: '1967-10'
+      when: Oct., before the 13th
+      date: 1967-10
       at: before 1967-10-13
       thread: singapore
       also:
       - vietnam
       place: scarborough
-      c: 'Lee Kuan Yew, at the British Labour Party conference in Scarborough, makes the latest of his
-        strong and helpful statements of the past nine months on Vietnam, Rusk writes.'
+      c: Lee Kuan Yew, at the British Labour Party conference in Scarborough, makes the latest of his
+        strong and helpful statements of the past nine months on Vietnam, Rusk writes.
       n: '[FRUS 1964–68, XXVI, doc. 284](https://history.state.gov/historicaldocuments/frus1964-68v26/d284).
         Made public: FRUS 1964–68, XXVI (2000). To check: the speech and its day. Names: Lee Kuan Yew,
         Rusk.'
@@ -2785,12 +3162,10 @@ ops:
 - add:
     entry:
       id: cal.1967-05-01.libya
-      when: 'May 1'
+      when: May 1
       date: '1967-05-01'
       thread: libya
-      also:
-      - middle-east-six-day-war-aftermath
-      c: 'The United States and Libya sign a contract for the cash sale of ten F-5 aircraft.'
+      c: The United States and Libya sign a contract for the cash sale of ten F-5 aircraft.
       n: '[FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). To check: the contract, May 1, 1967.'
       tags:
@@ -2798,19 +3173,19 @@ ops:
 - add:
     entry:
       id: cal.1967-04.tunisia
-      when: 'Apr.'
-      date: '1967-04'
+      when: Apr.
+      date: 1967-04
       thread: tunisia
-      c: 'The United States agrees to a military aid program that would give Tunisia twelve aircraft.'
+      c: The United States agrees to a military aid program that would give Tunisia twelve aircraft.
       n: '[FRUS 1964–68, XIX, doc. 472](https://history.state.gov/historicaldocuments/frus1964-68v19/d472).
         Made public: FRUS 1964–68, XIX (2004). See [[cal.1966-10-05.tunisia]].'
       tags:
       - a:polity:tn
 - add-words:
     id: cal.1967-10-12.vietnam
-    after: 'within a decade or two, "a billion Chinese on the mainland, armed with nuclear weapons," "with
-      no certainty about what their attitude toward the rest of Asia will be."'
-    words: 'On the Middle East, he holds that time is not working for a peaceful settlement.'
+    after: within a decade or two, "a billion Chinese on the mainland, armed with nuclear weapons," "with
+      no certainty about what their attitude toward the rest of Asia will be."
+    words: Rusk also says time is not working for a peaceful settlement in the Middle East.
     text: '[FRUS 1964–68, XIX, doc. 467](https://history.state.gov/historicaldocuments/frus1964-68v19/d467)
       (n.5; Department of State Bulletin, Oct. 30, 1967, 561)'
 - also:
@@ -2819,31 +3194,55 @@ ops:
     - middle-east-six-day-war-aftermath
 - add-words:
     id: cal.1967-10-10.space
-    after: 'end'
-    words: 'He notes that the space age began a decade ago, on Oct. 4, 1957.'
+    after: end
+    words: Johnson notes that the space age began just a decade ago, on Oct. 4, 1957.
     text: '[FRUS 1964–68, XXXIV, doc. 62](https://history.state.gov/historicaldocuments/frus1964-68v34/d62)
       (n.2)'
 - add-words:
     id: cal.1967-10-21.middle-east
-    after: 'end'
-    words: 'Kosygin calls for "resolute steps" toward a political settlement.'
+    after: end
+    words: Kosygin calls for "resolute steps" toward a political settlement.
     text: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251)'
 - primary:
     id: cal.1967-10-23.middle-east
     text: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251)'
 - add-words:
     id: cal.1967-10-24.middle-east
-    after: 'Dobrynin proposes confidential consultations.'
-    words: 'His oral message supplements Kosygin''s Oct. 20 letter.'
+    after: Dobrynin proposes confidential consultations.
+    words: His oral message supplements Kosygin's Oct. 20 letter.
     text: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251)'
 - primary:
     id: cal.1967-11-22.middle-east
-    text: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251)'
+    text: '[FRUS 1964–68, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v14/d251)
+      (the exchange of Nov. 19)'
     'on': 'Kosygin to Johnson, Nov. 19: the American representatives to act on the withdrawal of Israeli
       troops.'
 - add-words:
     id: cal.1967-03-03.middle-east-iran-oil
-    after: 'end'
+    after: end
     words: 'Rusk: there is no reason to believe the American companies would not meet the 1967 and 1968
-      goals, so the U.S. will not raise the matter with them, and there is no sign that Iran is dissatisfied.'
+      goals, so the U.S. is not willing to raise the matter with them, and there is no sign Iran is dissatisfied.'
     text: '[FRUS 1964–68, XXXIV, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v34/d212)'
+- primary:
+    id: cal.1967-10-10.india-and-china-food
+    text: '[FRUS 1964–68, XXV, doc. 463](https://history.state.gov/historicaldocuments/frus1964-68v25/d463)
+      (n.2, the paper''s title)'
+- add-words:
+    id: cal.1967-10-10.australia-new-zealand
+    after: end
+    words: Warnke writes that Holt wants first to know how far the U.S. would back Australia if it stays.
+    text: '[FRUS 1964–68, XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32)'
+- primary:
+    id: cal.1967-10-09.australia-new-zealand
+    text: '[FRUS 1964–68, XXVII, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v27/d32)
+      (the memorandum, attached)'
+- add-words:
+    id: cal.1967-10-10.ghana
+    after: end
+    words: Ankrah thanks him for what the U.S. did in Ghana's time of need.
+    text: '[FRUS 1964–68, XXIV, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v24/d272)
+      (the luncheon held)'
+- check:
+    id: cal.1967-10-10.pakistan
+    text: 'Check: FRUS 1964–68, XXV, doc. 464 has Oehlert''s meeting with Ayub set for the evening of
+      Oct. 11 put off until Ayub''s return.'

@@ -247,3 +247,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
 1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
 1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
+1967-09 | *Le Monde* | article (André Fontaine; day not given, by Sept. 25) | French withdrawal from the North Atlantic Treaty | FRUS 1964–68, XIII, doc. 266 | frus-1967-09-5
+1967-09 | (Heikal; paper not named) | article | strategic conclusions from the June war | FRUS 1964–68, XIX, doc. 449 | frus-1967-09-5
+1967-10 | (the press; papers not named) | reports, late Oct. | Yamani advocating an association of Arab oil exporting countries | FRUS 1964–68, XXXIV, doc. 266 | frus-1967-09-5
