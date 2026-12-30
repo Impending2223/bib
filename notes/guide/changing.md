@@ -57,3 +57,9 @@ A pull request that changes nothing outside `rules/`, `work/`, `archive/`, `note
 **Seeing a patch** (the owner, Dec. 22, 2026): `patches.html` on the site shows each patch of `inbox/merged/` as calendar entries with what it changed marked, and marks what is read there. `tools/bib/patchpages.py` makes it on a machine of its own beside the build (`.github/workflows/pages.yml`; the whole history is needed): both versions of each entry printed by the calendar's own code, as today's calendar would print them, then marked (its `STYLE`). `tools/patchview.html` is the page that shows them. A few patches alone, to look at: `PYTHONPATH=tools python3 -m bib.patchpages OUT --only NAME.yaml ...`.
 
 **Splitting an entry** (Nov. 27, 2026): the old entry's `edit` may drop a work read from its note when the same patch adds the entry the work moves to, citing it there; patch-check counts that a move, not a drop. A split's old note does not keep the moved cites, nor point forward to the new entry: the new entry points back ("See [[old id]]").
+
+## After a run of merges
+
+`python3 -I tools/after_merge.py` runs, in order, every pass a script can make over the calendar: citation forms, dashes, title case, "as in" cites, "told apart", public laws' pages, a person named by the office alone, the places a line names, threads by an entry's words. It prints what each changed, takes about three minutes, and changes nothing on a second run. `--check` exits with 1 where a pass still found work; `--only NAME,...` runs some. A pass whose output wants a reader's eye is not in it: `tools/places/from_openings.py` (the place a line opens with), `tools/names/join.py --twice` (one person under two keys), `tools/times/from_lines.py` (the hour a line gives).
+
+Serial cites are joined and put in date order by the build (`tools/bib/citeform.py`); nothing in the data sets an order.
