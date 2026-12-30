@@ -8,7 +8,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 The hand-off of Dec. 29: `notes/handoff-2026-12-29.md`.
 
-- **PAUSED on the owner's word**, until the owner says otherwise (the 5 p.m. resume does not end it): since Dec. 23 the third session, the AAPD and DDF, *CQ* and *Cankao xiaoxi*; since Dec. 24, about 9 a.m., every reading session: "Please finish all work needed to merge your work to the site, but only that work". What was read is merged and on `main`. From: the owner, 2026-12-23. Last worked: 2026-12-24.
+- **HELD, the whole queue and all reading**: the pause runs to 10 p.m. Pacific, Dec. 29, and nothing starts, then or later, without the go-ahead of the owner or of the session fixing the problems the owner found; reading starts with the queue. From: the owner, 2026-12-29. Last worked: 2026-12-29.
 - **When reading resumes**: (1) of 1962, read and in the tree: the AAPD and DDF but for 163 documents of July to December (`notes/aapd-reading/1962-where-it-stopped.md`); (2) The second session starts FRUS January 1962. (3) Meetings told from both FRUS and the AAPD or DDF made one; the Biafran entries (`cal.1967-05-30.africa-2`) a thread: the owner's word first. From: the session, 2026-12-24. Last worked: 2026-12-24.
 - **The reading sessions, second to eleventh** (the owner, Dec. 22 to 24), branches `claude/readings-2` to `-8-from-2026-12-22`, `-9` and `-10-from-2026-12-23`, `-11-from-2026-12-24`, each with its own batch (the second: FRUS January to June 1962, then *Cankao xiaoxi*, After the chronologies, the Center documents, Chertok). They report here; this session merges them in. Last worked: 2026-12-24.
 
