@@ -63,13 +63,14 @@ entries:
     date: '1961-06-01'
     place: versailles
     thread: berlin-and-vienna
-    c: 'Versailles, the dinner in the Hall of Mirrors. Harriman, placed three seats from Kennedy through Eunice Shriver, on Khrushchev: do not let him rattle you; laugh, don''t fight.'
-    n: '[[w.reeves-president-kennedy]], 152–53; [[w.taubman-khrushchev]], 494. Check: the day; Reeves: "That night," after the embassy. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Harriman, Kennedy, Khrushchev.'
+    c: 'Versailles, the dinner in the Hall of Mirrors. Harriman, placed three seats from Kennedy through Eunice Shriver, on Khrushchev: do not let him rattle you; laugh, don''t fight.{1} The dinner is followed by ballet and fireworks. Kennedy tells aides, "De Gaulle and I are hitting it off all right, probably because I have such a charming wife," and murmurs of Jacqueline with the General, "God, she''s really laying it on, isn''t she?"{2}'
+    n: '[[w.reeves-president-kennedy]], 152–53; [[w.taubman-khrushchev]], 494; [[w.beschloss-crisis-years]], 186. Check: the day; Reeves: "That night," after the embassy. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Harriman, Kennedy, Khrushchev.'
     src:
-      c: 4fb86f52
+      c: 92c4d05a
       rows:
-        - 'w.reeves-president-kennedy 152–53: all'
-        - 'w.taubman-khrushchev 494: all'
+        - 'w.reeves-president-kennedy 152–53: 1'
+        - 'w.taubman-khrushchev 494: 1'
+        - 'w.beschloss-crisis-years 186: 1, 2'
     tags: [name:harriman-w-averell, name:kennedy-john-f, a:place:versailles]
     time_range:
       - 1961-06-01T16:00Z
@@ -80,14 +81,19 @@ entries:
     date: '1961-06-01'
     thread: laos
     also: [robert-kennedy]
-    c: 'Robert Kennedy, in a memorandum: but for Cuba, "we would have sent troops to Laos," and probably had them destroyed; after Cuba the President found the Communists could send five men for every one of ours, cut off the airports, and that the only way to win was the atomic bomb, a major war with China and Russia.'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 702. To check: Robert Kennedy, memorandum dictated June 1, 1961, 3, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 702 n.7). See [[cal.1961-04-29.cuba-bay-of-pigs]]. Names: Robert Kennedy.'
+    c: 'Robert Kennedy, in a memorandum: but for Cuba, "we would have sent troops to Laos," and probably had them destroyed; after Cuba the President found the Communists could send five men for every one of ours, cut off the airports, and that the only way to win was the atomic bomb, a major war with China and Russia.{1} The President, grateful for the Bay of Pigs for making him more skeptical of military advice, says that without Cuba "we would be into Laos up to our necks."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 702; [[w.beschloss-crisis-years]], 161. To check: Robert Kennedy, memorandum dictated June 1, 1961, 3, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 702 n.7). See [[cal.1961-04-29.cuba-bay-of-pigs]]. Names: Robert Kennedy.'
     src:
-      c: f0e8a54e
+      c: '25842567'
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 702: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 702 n.7: all'
-    tags: [name:kennedy-robert-f, name:kennedy-john-f, a:polity:cu, a:polity:la, a:polity:prc, a:polity:ussr]
+        - 'w.schlesinger-robert-kennedy-and-his 702: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 702 n.7: 1'
+        - 'w.beschloss-crisis-years 161: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Robert Kennedy (later): the head of the Army said forces sent in would take forty percent casualties, as he recalled within thirty days, from disease; after one briefing Robert Kennedy said, "If the Marines aren''t willing to go in, even *I''m* against it" ([[w.beschloss-crisis-years]], 161).'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, a:polity:cu, a:polity:la, a:polity:prc, a:polity:ussr, ok:fields-place]
   - id: cal.1961-06-01.latin-america-dominican-republic
     when: June 1
     date: '1961-06-01'
@@ -337,7 +343,7 @@ entries:
     thread: europe-and-the-alliance
     also: [france]
     c: 'Kennedy and de Gaulle at the Élysée, on NATO; de Gaulle: the Alliance is needed and would hold in any war, anywhere, but its organization rests on a vanished U.S. nuclear monopoly and weak Europe; Europe''s powers, France first, now have some strength; with the Soviets and Americans able to destroy each other, U.S. first use is doubtful; integration under U.S. command is unacceptable to France, and lost national defense helped cause the generals'' revolt, though not NATO directly.'
-    n: '[FRUS 1961–63, XIII, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v13/d107) (US/MC/4, 3:30 p.m.; Secret; drafted by Glenn; NATO the afternoon''s subject; Angola and Latin America, de Gaulle recalls, taken up in the morning). Made public: FRUS 1961–63, XIII (1994). Names: Kennedy, de Gaulle.'
+    n: '[FRUS 1961–63, XIII, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v13/d107) (US/MC/4, 3:30 p.m.; Secret; drafted by Glenn; NATO the afternoon''s subject; Angola and Latin America, de Gaulle recalls, taken up in the morning). [[w.beschloss-crisis-years]], 185. Made public: FRUS 1961–63, XIII (1994). Names: Kennedy, de Gaulle.'
     tags: [name:kennedy-john-f, name:de-gaulle-charles, a:polity:fr, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1961-06-01.europe-and-the-alliance-2
@@ -362,8 +368,13 @@ entries:
     follows:
       - cal.1961-06-01.europe-and-the-alliance-2
     part_of: cal.1961-06-01.europe-and-the-alliance
-    c: 'Kennedy: Europe''s defense and America''s are one, its loss certain U.S. defeat; separate national establishments cannot solve integration''s problems, only Germany, France and Britain could afford nuclear arms and others would turn neutral; some weapons may pass to NATO control, de Gaulle perhaps Europe''s spokesman on their command; France''s own force is decided, and may add her guarantee, if trusted.'
-    n: '[FRUS 1961–63, XIII, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v13/d107) (US/MC/4; passages not declassified). Made public: FRUS 1961–63, XIII (1994). Names: Kennedy, de Gaulle.'
+    c: 'Kennedy: Europe''s defense and America''s are one, its loss certain U.S. defeat; separate national establishments cannot solve integration''s problems, only Germany, France and Britain could afford nuclear arms and others would turn neutral; some weapons may pass to NATO control, de Gaulle perhaps Europe''s spokesman on their command; France''s own force is decided, and may add her guarantee, if trusted.{1} De Gaulle: "Since you say so, Mr. President, I believe you," but how can anyone be certain; Russia, with perhaps "ten times the killing power of France," might not attack if it knew France could "tear off an arm."{2}'
+    n: '[FRUS 1961–63, XIII, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v13/d107) (US/MC/4; passages not declassified). [[w.beschloss-crisis-years]], 185–86. Made public: FRUS 1961–63, XIII (1994). Names: Kennedy, de Gaulle.'
+    src:
+      c: d883c68b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d107: 1'
+        - 'w.beschloss-crisis-years 185–86: 1, 2'
     tags: [name:kennedy-john-f, name:de-gaulle-charles, a:polity:fr, a:polity:uk]
     time_zone: Europe/Paris
   - id: cal.1961-06-01.europe-and-the-alliance-4
@@ -790,6 +801,32 @@ entries:
     c: The Embassy tells Taipei's Foreign Ministry that the United States is opening talks in Moscow on possible diplomatic relations with Outer Mongolia.
     n: '[FRUS 1961–63, XXII, doc. 32](https://history.state.gov/historicaldocuments/frus1961-63v22/d32) (n.3). Made public: FRUS 1961–63, XXII (1996).'
     tags: [a:place:taipei, a:polity:us, a:place:moscow, a:polity:mn]
+  - id: cal.1961-06-01.cuba-bay-of-pigs-2
+    when: June 1
+    date: '1961-06-01'
+    thread: cuba-bay-of-pigs
+    also: [robert-kennedy]
+    c: 'Robert Kennedy writes that the President "never would have tried this operation if he knew that Cuba forces were as good as they were and would fight." The operation, he writes, had materially affected the President''s "standing as President and the standing of the United States in public opinion throughout the world"; "The United States couldn''t be trusted. The United States had blundered." The Cuban matter "is being allowed to slide," mostly because nobody has the answer to Castro: not many would send American troops now, "but maybe that is the answer. Only time will tell."'
+    n: '[[w.beschloss-crisis-years]], 133, 143, 148. To check: Robert Kennedy, memorandum of June 1, 1961, Robert Kennedy Papers (cited by [[w.beschloss-crisis-years]], 133,). Names: Robert Kennedy, Kennedy.'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f]
+  - id: cal.1961-06-01.laos-5
+    when: June 1
+    date: '1961-06-01'
+    thread: laos
+    also: [robert-kennedy, vietnam]
+    follows:
+      - cal.1961-06-01.laos
+    c: Robert Kennedy, who has consulted Bolshakov about an American-Soviet effort to wind down the war, fears that a Laos settlement will give "the Russians and the Communists a tunnel right into the heart of South Vietnam."
+    n: '[[w.beschloss-crisis-years]], 161–62. To check: Robert Kennedy, memorandum of June 1, 1961, Robert Kennedy Papers (cited by [[w.beschloss-crisis-years]], 161–62). Names: Robert Kennedy, Bolshakov.'
+    tags: [name:kennedy-robert-f, name:bolshakov-georgi]
+  - id: cal.1961-06-01.france
+    when: June 1
+    date: '1961-06-01'
+    thread: france
+    also: [john-kennedy]
+    c: Jacqueline Kennedy tours Josephine Bonaparte's house with André Malraux, the Minister of Culture, and does not object when he says her husband speaks French "with a bad Cuban accent."
+    n: '[[w.beschloss-crisis-years]], 186. To check: *New York Times*, June 2, 1961; Kitty Kelley, *Jackie*, 170 (cited by [[w.beschloss-crisis-years]], 186). Names: Jacqueline Kennedy, Malraux, Josephine Bonaparte. Check: the day of the tour.'
+    tags: [name:kennedy-jacqueline, name:malraux-andre]
   - id: cal.1961-06-02.opinion
     when: June 2
     date: '1961-06-02'
@@ -1031,13 +1068,14 @@ entries:
     place: vienna
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: Khrushchev arrives in Vienna.{1} He comes by train. Molotov, his old rival, now at the International Atomic Energy Agency, is among those greeting him, a reminder that it is past time to get concrete results.{2}
-    n: '[FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note ("the previous day")). [[w.taubman-khrushchev]], 494. Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Molotov.'
+    c: Khrushchev arrives in Vienna.{1} He comes by train. Molotov, his old rival, now at the International Atomic Energy Agency, is among those greeting him, a reminder that it is past time to get concrete results.{2} His train takes an Austrian locomotive at the border and arrives at five; Molotov is in the welcoming party. Khrushchev says, "We must get together," and Molotov, "Nice weather we're having." He calls on President Schärf; his aides call Kennedy's Paris talks "a militaristic exercise and poor preparation for the meeting here."{3}
+    n: '[FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note ("the previous day")). [[w.taubman-khrushchev]], 494; [[w.beschloss-crisis-years]], 191–92. Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Molotov.'
     src:
-      c: 1827d0d3
+      c: 147e46b8
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d82: 1'
         - 'w.taubman-khrushchev 494: 1, 2'
+        - 'w.beschloss-crisis-years 191–92: 1, 2, 3'
     tags: [name:khrushchev-nikita-s, a:place:vienna, name:molotov-vyacheslav-mikhailovich]
   - id: cal.1961-06-02.laos
     when: June 2
@@ -1490,6 +1528,24 @@ entries:
     c: The Foreign Office lays before the Cabinet a paper on economic talks with Poland.
     n: '[[w.akten-zur-auswartigen-politik]], no. 33, 186 n.8 (B 63 (Referat III A 6), Bd. 173). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     tags: [a:polity:pl]
+  - id: cal.1961-06-02.france
+    when: June 2
+    date: '1961-06-02'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance]
+    c: 'Before the talks end Kennedy asks de Gaulle, "You''ve studied being head of a country for fifty years. Have you found out anything I should know?" De Gaulle: do not pay too much attention to advisers or inherited policies; what counts for every man is his own judgment. At the end of the visit he says, "I have more confidence in your country now."'
+    n: '[[w.beschloss-crisis-years]], 186. To check: William Manchester, *One Brief Shining Moment*, 186; Bohlen, notes (cited by [[w.beschloss-crisis-years]], 186). Names: de Gaulle, Kennedy.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f]
+  - id: cal.1961-06-02.berlin-and-vienna-10
+    when: June 2
+    date: '1961-06-02'
+    place: paris
+    thread: berlin-and-vienna
+    also: [laos]
+    c: 'Paris. At a quiet dinner at the Quai d''Orsay with Rusk, Bundy, Sorensen, Thompson, Bohlen and Kohler, Harriman, come from Geneva with a late report on the deadlock over Laos, advises the President to speak gently with Khrushchev: "Go in and relax and take it easy and be humorous and funny and open."'
+    n: '[[w.beschloss-crisis-years]], 186. To check: *New York Times*, June 2, 1961; Halberstam, *The Best and the Brightest*, 74–75 (cited by [[w.beschloss-crisis-years]], 186). Names: Kennedy, Harriman, Rusk, Bundy, Sorensen, Thompson, Bohlen, Kohler.'
+    tags: [name:kennedy-john-f, name:harriman-w-averell, name:rusk-dean, name:bundy-mcgeorge, name:sorensen-theodore-c, name:thompson-llewellyn-e, name:bohlen-charles-e, name:kohler-foy-d, ok:fields-time]
   - id: cal.1961-06-03.berlin-and-vienna
     when: June 3–4
     date: '1961-06-03'
@@ -1497,7 +1553,7 @@ entries:
     place: vienna
     thread: berlin-and-vienna
     c: 'Vienna summit.{1} Khrushchev hands over an aide-mémoire: a German peace treaty within six months, and an end to Western rights in Berlin.{2} Kennedy to Reston afterward: the worst thing in his life.{3} Laos the only agreement.{4} Khrushchev: the treaty "in December of this year." Kennedy: "Then it will be a cold winter."{5} Vietnam is scarcely mentioned.{6} On June 4, urging a test ban, Kennedy cites the proverb of the thousand-mile journey''s first step; Khrushchev: he too knows the Chinese quite well.{7}'
-    n: '[FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum; it dates the exchange June 4). [FRUS 1961–63, V, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v05/d78) (editorial note). [FRUS 1961–63, XIV, doc. 138](https://history.state.gov/historicaldocuments/frus1961-63v14/d138) (the Soviet hope of a peace treaty by the end of the year, as recalled). FRUS 1961–63, V, docs. [83](https://history.state.gov/historicaldocuments/frus1961-63v05/d83)–[89](https://history.state.gov/historicaldocuments/frus1961-63v05/d89); XIV, docs. [32](https://history.state.gov/historicaldocuments/frus1961-63v14/d32), [33](https://history.state.gov/historicaldocuments/frus1961-63v14/d33) (the memoranda of conversation); XXIV, docs. [107](https://history.state.gov/historicaldocuments/frus1961-63v24/d107), [108](https://history.state.gov/historicaldocuments/frus1961-63v24/d108) (Laos). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 150–51 (the meeting; the aide-mémoire, a treaty by December); [[w.schulimson-joint-chiefs-of-staff]], 87 (Laos the only agreement); [[w.rusk-as-i-saw-it-1990]], 220–21 (the summit; Berlin; the aide-mémoire; Laos); [[w.sorensen-kennedy]], 543–50 (the summit; the aide-mémoire); [[w.fursenko-khrushchevs-cold-war]], 360–64 (the garden walk; three inspections a year, a veto; the aide-mémoire; "Then it will be a cold winter"); [[w.dobrynin-in-confidence]], 45–47 ("the most tense"; a treaty with East Germany "not later than in December"; three inspections a year; by Dobrynin''s account); [[w.sorensen-kennedy]], 646–47 (Laos at Vienna: a verified cease-fire, a neutral and independent Laos; Rusk and Gromyko to be locked in a room); [[w.prezidium-tsk-kpss-1954]], III, 171–215, 214, I, 1089 n.3, III, 492 (III, 171–215: the Soviet record of the four talks: Laos, 182–84, 191–94; six months, 209; the treaty "in December of this year," Kennedy''s "cold winter," 214; I, 1089 n.3: the editors); [[w.humphrey-education-of-a-public-1976]], 248 (the summit, June 1961; by Humphrey''s account Kennedy went inadequately briefed, Humphrey, Stevenson and Eleanor Roosevelt not asked their views of Khrushchev); [[w.sorensen-kennedy]], 293 (June 4, Khrushchev: a peace treaty with East Germany before the end of the year, ending Western access rights); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (Vienna: Khrushchev''s terms on Berlin; "a cold winter"); [[w.guan-vietnamese-communists-relations-with]], 194 (Laos: Khrushchev not much interested, no Soviet wish for responsibilities so far away; both to press their clients to work with the Commission; Khrushchev to do his utmost for a truly neutral government. Vietnam not discussed); [[w.chang-friends-and-enemies]], 231–32 (Khrushchev firm for China''s U.N. seat and Taiwan; Kennedy''s proverb of the long journey''s first step; Khrushchev: Kennedy knows the Chinese well, so does he; Kennedy: the Soviets may get to know them "even better"; the day not given); [[w.fursenko-khrushchevs-cold-war]], 362; [[w.chang-friends-and-enemies]], 231–32; [[w.guan-vietnamese-communists-relations-with]], 194; [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.ddf-1962]], I, no. 19, 43 n.2. [[w.schlesinger-thousand-days-1965]], 358–74; [[w.akten-zur-auswartigen-politik]], no. 2, 12 n.4; [[w.gaulle-discours-et-messages-3]], chronology, 1961. [[w.reeves-president-kennedy]], 156–72 (the talks; the aides-mémoire; Reston); [[w.akten-zur-auswartigen-politik]], no. 140, 668 n.9 and 669 (the aide-mémoire Khrushchev hands Kennedy, and Kennedy''s word that America will not be driven from Berlin). [[w.fursenko-one-hell-of-a]], 129–31 (the talks, Berlin and the treaty by December; Laos); [[w.ddf-1962]], I, no. 172, 570 n.1 (the Vienna meeting). [[w.ddf-1962]], I, no. 193, 663 n.1 (the meeting of June 3–4). [[w.ddf-1962]], II, no. 41, 117 n.2. [[w.ddf-1962]], II, no. 75, 199 and n.2 (the ultimatum at Vienna). [[w.hsca-final-report]], 26; [[w.taubman-khrushchev]], plates after 588 (caption). [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.31. [[w.ddf-1962]], I, no. 195, 670 n.2. [[w.akten-zur-auswartigen-politik]], no. 378, 1635 n.7. [[w.ddf-1962]], II, no. 200, 537 n.1. Check: Dobrynin dates the summit July 3–4 (44–45). Check: Schulimson (87) has Kennedy and Khrushchev on Laos at Vienna June 2 and 3. The time is the first day''s. Check: FRUS 1961–63, V, doc. 83 (June 3, 12:45 p.m.) bears the meeting only; XIV, doc. 32 (June 4, 10:15 a.m.) has the treaty ending occupation rights and access and Kennedy''s "now he wants a peace treaty in six months," the aide-mémoire said to have been prepared, not handed over; XXIV, doc. 107 and V, doc. 87 have agreement on Laos, not that it was the only one; Reston''s remark is in none. To check: [[w.beschloss-crisis-years]]; [[w.kempe-berlin-1961]]; [[w.catudal-kennedy-and-the-berlin]]; [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.khrushchev-vremya-lyudi-vlast]]; [[w.thompson-kremlinologist]]; [[w.bohlen-witness-to-history-1929]]; [[w.reston-deadline]]; [[w.documents-on-international-affairs]], 277–80 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.10); [[w.foreign-relations-of-the]], XXIV, 225–36 (memoranda of the Vienna conversations, June 3–4, 1961) (cited by [[w.guan-vietnamese-communists-relations-with]], 194 n.58a); [[w.hilsman-to-move-a-nation]], 136 (cited by [[w.guan-vietnamese-communists-relations-with]], 194 n.58c). Names: Khrushchev, Gromyko, Menshikov, Thompson, Kohler, Reston.'
+    n: '[FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum; it dates the exchange June 4). [FRUS 1961–63, V, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v05/d78) (editorial note). [FRUS 1961–63, XIV, doc. 138](https://history.state.gov/historicaldocuments/frus1961-63v14/d138) (the Soviet hope of a peace treaty by the end of the year, as recalled). FRUS 1961–63, V, docs. [83](https://history.state.gov/historicaldocuments/frus1961-63v05/d83)–[89](https://history.state.gov/historicaldocuments/frus1961-63v05/d89); XIV, docs. [32](https://history.state.gov/historicaldocuments/frus1961-63v14/d32), [33](https://history.state.gov/historicaldocuments/frus1961-63v14/d33) (the memoranda of conversation); XXIV, docs. [107](https://history.state.gov/historicaldocuments/frus1961-63v24/d107), [108](https://history.state.gov/historicaldocuments/frus1961-63v24/d108) (Laos). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 150–51 (the meeting; the aide-mémoire, a treaty by December); [[w.schulimson-joint-chiefs-of-staff]], 87 (Laos the only agreement); [[w.rusk-as-i-saw-it-1990]], 220–21 (the summit; Berlin; the aide-mémoire; Laos); [[w.sorensen-kennedy]], 543–50 (the summit; the aide-mémoire); [[w.fursenko-khrushchevs-cold-war]], 360–64 (the garden walk; three inspections a year, a veto; the aide-mémoire; "Then it will be a cold winter"); [[w.dobrynin-in-confidence]], 45–47 ("the most tense"; a treaty with East Germany "not later than in December"; three inspections a year; by Dobrynin''s account); [[w.sorensen-kennedy]], 646–47 (Laos at Vienna: a verified cease-fire, a neutral and independent Laos; Rusk and Gromyko to be locked in a room); [[w.prezidium-tsk-kpss-1954]], III, 171–215, 214, I, 1089 n.3, III, 492 (III, 171–215: the Soviet record of the four talks: Laos, 182–84, 191–94; six months, 209; the treaty "in December of this year," Kennedy''s "cold winter," 214; I, 1089 n.3: the editors); [[w.humphrey-education-of-a-public-1976]], 248 (the summit, June 1961; by Humphrey''s account Kennedy went inadequately briefed, Humphrey, Stevenson and Eleanor Roosevelt not asked their views of Khrushchev); [[w.sorensen-kennedy]], 293 (June 4, Khrushchev: a peace treaty with East Germany before the end of the year, ending Western access rights); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (Vienna: Khrushchev''s terms on Berlin; "a cold winter"); [[w.guan-vietnamese-communists-relations-with]], 194 (Laos: Khrushchev not much interested, no Soviet wish for responsibilities so far away; both to press their clients to work with the Commission; Khrushchev to do his utmost for a truly neutral government. Vietnam not discussed); [[w.chang-friends-and-enemies]], 231–32 (Khrushchev firm for China''s U.N. seat and Taiwan; Kennedy''s proverb of the long journey''s first step; Khrushchev: Kennedy knows the Chinese well, so does he; Kennedy: the Soviets may get to know them "even better"; the day not given); [[w.fursenko-khrushchevs-cold-war]], 362; [[w.chang-friends-and-enemies]], 231–32; [[w.guan-vietnamese-communists-relations-with]], 194; [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.ddf-1962]], I, no. 19, 43 n.2. [[w.schlesinger-thousand-days-1965]], 358–74; [[w.akten-zur-auswartigen-politik]], no. 2, 12 n.4; [[w.gaulle-discours-et-messages-3]], chronology, 1961. [[w.reeves-president-kennedy]], 156–72 (the talks; the aides-mémoire; Reston); [[w.akten-zur-auswartigen-politik]], no. 140, 668 n.9 and 669 (the aide-mémoire Khrushchev hands Kennedy, and Kennedy''s word that America will not be driven from Berlin). [[w.fursenko-one-hell-of-a]], 129–31 (the talks, Berlin and the treaty by December; Laos); [[w.ddf-1962]], I, no. 172, 570 n.1 (the Vienna meeting). [[w.ddf-1962]], I, no. 193, 663 n.1 (the meeting of June 3–4). [[w.ddf-1962]], II, no. 41, 117 n.2. [[w.ddf-1962]], II, no. 75, 199 and n.2 (the ultimatum at Vienna). [[w.hsca-final-report]], 26; [[w.taubman-khrushchev]], plates after 588 (caption); [[w.beschloss-crisis-years]], 193–205. [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.31. [[w.ddf-1962]], I, no. 195, 670 n.2. [[w.akten-zur-auswartigen-politik]], no. 378, 1635 n.7. [[w.ddf-1962]], II, no. 200, 537 n.1. Check: Dobrynin dates the summit July 3–4 (44–45). Check: Schulimson (87) has Kennedy and Khrushchev on Laos at Vienna June 2 and 3. The time is the first day''s. Check: FRUS 1961–63, V, doc. 83 (June 3, 12:45 p.m.) bears the meeting only; XIV, doc. 32 (June 4, 10:15 a.m.) has the treaty ending occupation rights and access and Kennedy''s "now he wants a peace treaty in six months," the aide-mémoire said to have been prepared, not handed over; XXIV, doc. 107 and V, doc. 87 have agreement on Laos, not that it was the only one; Reston''s remark is in none. To check: [[w.kempe-berlin-1961]]; [[w.catudal-kennedy-and-the-berlin]]; [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.khrushchev-vremya-lyudi-vlast]]; [[w.thompson-kremlinologist]]; [[w.bohlen-witness-to-history-1929]]; [[w.reston-deadline]]; [[w.documents-on-international-affairs]], 277–80 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.10); [[w.foreign-relations-of-the]], XXIV, 225–36 (memoranda of the Vienna conversations, June 3–4, 1961) (cited by [[w.guan-vietnamese-communists-relations-with]], 194 n.58a); [[w.hilsman-to-move-a-nation]], 136 (cited by [[w.guan-vietnamese-communists-relations-with]], 194 n.58c). Names: Khrushchev, Gromyko, Menshikov, Thompson, Kohler, Reston.'
     src:
       c: 0bec962e
       rows:
@@ -1552,6 +1608,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 378, 1635 n.7: 1, 2, 3, 4, 5, 6, 7'
         - 'w.ddf-1962 II, no. 200, 537 n.1: 1'
         - 'w.taubman-khrushchev plates after 588: ?'
+        - 'w.beschloss-crisis-years 193–205: 1'
     gloss:
       title: Commentary
       text:
@@ -1566,7 +1623,11 @@ entries:
     follows:
       - cal.1961-06-03.berlin-and-vienna
     c: 'Vienna, the American Embassy residence, after the first day''s talks. Kennedy, in the bathtub, to O''Donnell and Powers, of Khrushchev when Kennedy spoke of the danger of miscalculation: "He started yelling, ''Miscalculation! Miscalculation! Miscalculation! ... You ought to take that word and bury it in cold storage and never use it again! I''m sick of it!''" Kennedy: "So I''m trying to remind myself, the next time I''m talking to Khrushchev, don''t mention ''miscalculation.''"'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 334–35 (O''Donnell''s and Powers''s account); [[w.taubman-khrushchev]], 497. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, O''Donnell, Powers, Khrushchev.'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 334–35 (O''Donnell''s and Powers''s account); [[w.taubman-khrushchev]], 497; [[w.beschloss-crisis-years]], 205. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, O''Donnell, Powers, Khrushchev.'
+    gloss:
+      title: Commentary
+      text:
+        - Charles Bartlett said years later, from a talk with Kennedy, that "his problem at Vienna was his damned back" and that he was not in top shape when he reached the city ([[w.beschloss-crisis-years]], 206).
     tags: [name:kennedy-john-f, name:odonnell-kenneth-p, name:powers-david-f, name:khrushchev-nikita-s, polity:ussr, a:place:vienna]
   - id: cal.1961-06-03.berlin-and-vienna-3
     when: June 3
@@ -1579,11 +1640,12 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-4
       - cal.1961-06-03.berlin-and-vienna
     c: 'Vienna, Kennedy''s luncheon for Khrushchev at the U.S. residence: talk mostly social; Khrushchev: the Laos conference of 1954 found a good solution for Vietnam, perhaps again; Soviet farming needs far more chemicals, 25 to 30% on the land, he implies a line to Garst, who denied Rusk''s word on dwarf corn; on Gagarin, controls given him despite fears, the instructions coded and sealed, and he sang in orbit; on the moon, caution for its military side, then "all right, why not?" to going together. Kennedy jokes over Khrushchev''s medal, and Khrushchev envies his youth.{1}'
-    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum; Secret, Eyes Only; drafted by Akalovsky; present also Matthews, Thompson, Bundy, Bohlen, Kohler, Nitze, Salinger, Gromyko, Menshikov, Avilov, Troyanovsky, Dobrynin, Kharlamov and others). [[w.odonnell-johnny-we-hardly-knew]], 335 (O''Donnell''s and Powers''s account). After [[cal.1961-06-03.berlin-and-vienna|the first talk]]: the leaders talk for an hour in the embassy and then come in to lunch ([[w.salinger-with-kennedy]], 177–78; [[w.odonnell-johnny-we-hardly-knew]], 333–35). Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev, Rusk, Garst, Gagarin, Gromyko. Check: Salinger gives the remark on the medal as "I hope you do nothing to make them take it away from you."'
+    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum; Secret, Eyes Only; drafted by Akalovsky; present also Matthews, Thompson, Bundy, Bohlen, Kohler, Nitze, Salinger, Gromyko, Menshikov, Avilov, Troyanovsky, Dobrynin, Kharlamov and others). [[w.odonnell-johnny-we-hardly-knew]], 335 (O''Donnell''s and Powers''s account); [[w.beschloss-crisis-years]], 197–98. After [[cal.1961-06-03.berlin-and-vienna|the first talk]]: the leaders talk for an hour in the embassy and then come in to lunch ([[w.salinger-with-kennedy]], 177–78; [[w.odonnell-johnny-we-hardly-knew]], 333–35). Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev, Rusk, Garst, Gagarin, Gromyko. Check: Salinger gives the remark on the medal as "I hope you do nothing to make them take it away from you."'
     src:
       c: f24afbce
       rows:
         - 'w.odonnell-johnny-we-hardly-knew 335: ?'
+        - 'w.beschloss-crisis-years 197–98: 1'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, polity:ussr, name:rusk-dean, name:garst, name:gagarin-yuri, name:gromyko-andrei, a:place:vienna, a:polity:la]
     variants:
       - unit: '1'
@@ -1632,13 +1694,15 @@ entries:
   - id: cal.1961-06-03.berlin-and-vienna-5
     when: June 3
     date: '1961-06-03'
+    time: '1961-06-03T17:45Z'
+    time_approx: true
     place: vienna
     thread: berlin-and-vienna
     also: [press]
     follows:
       - cal.1961-06-03.berlin-and-vienna
     c: 'Vienna. After the first day''s talks, which break up at 6:45 p.m., Salinger and Kharlamov reduce the communiqué to two paragraphs: "frank, courteous, and wide-ranging." At the joint briefing at the Hofburg, to more than 1,200 reporters, Salinger reads it; Kharlamov has "nothing to add," so the next day''s meeting may be as "fruitful." Chalmers Roberts asks if Salinger accepts that word: "I will stand with the statement I made at the outset." By Salinger''s account.'
-    n: '[[w.salinger-with-kennedy]], 179–80. Names: Salinger, Kharlamov.'
+    n: '[[w.salinger-with-kennedy]], 179–80; [[w.beschloss-crisis-years]], 206–7. Names: Salinger, Kharlamov.'
     tags: [name:salinger-pierre, name:kharlamov-mikhail-a, a:place:vienna]
   - id: cal.1961-06-03.korea-leadership
     when: June 3
@@ -1809,6 +1873,9 @@ entries:
   - id: cal.1961-06-03.china-2
     when: June 3
     date: '1961-06-03'
+    time_range: [1961-06-03T11:00Z, 1961-06-03T17:00Z]
+    time_band: afternoon
+    time_zone: Europe/Vienna
     place: vienna
     thread: china
     also: [berlin-and-vienna, taiwan]
@@ -1816,17 +1883,21 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-21
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Vienna, only interpreters by. Khrushchev, not speaking for China: relations cannot improve until the occupation of Taiwan ends; recognize Peking and seat it; it would never join with Chiang there, and will some day take Taiwan, as Moscow would have long since, and backs China''s reunification; the U.S. once recognized Taiwan as Chinese; relations of Chiang and Mao China''s affair; glad some Americans ask a change.{1}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (the memorandum of the afternoon talk). [FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum of conversation); [[w.prezidium-tsk-kpss-1954]], III, 187–88 (the Soviet record). Made public: FRUS 1961–63, XXII (1996); the Soviet record, 2008. The order: after [[cal.1961-06-03.berlin-and-vienna-21]], [FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85). Names: Khrushchev, Chiang Kai-shek, Mao Zedong.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (the memorandum of the afternoon talk). [FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum of conversation); [[w.prezidium-tsk-kpss-1954]], III, 187–88 (the Soviet record). [[w.beschloss-crisis-years]], 202–3. Made public: FRUS 1961–63, XXII (1996); the Soviet record, 2008. The order: after [[cal.1961-06-03.berlin-and-vienna-21]], [FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85). Names: Khrushchev, Chiang Kai-shek, Mao Zedong.'
     src:
       c: db85c361
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 187–88: 1'
+        - 'w.beschloss-crisis-years 202–3: 1'
     tags: [name:khrushchev-nikita-s, name:chiang-kai-shek, name:mao-zedong, name:kennedy-john-f, a:place:vienna, a:polity:prc, a:polity:roc, a:place:peking, a:place:moscow]
     aliases: [cal.1961-06-03.berlin-and-vienna-45]
   - id: cal.1961-06-03.china-3
     when: June 3
     date: '1961-06-03'
+    time_range: [1961-06-03T11:00Z, 1961-06-03T17:00Z]
+    time_band: afternoon
+    time_zone: Europe/Vienna
     place: vienna
     thread: china
     also: [berlin-and-vienna, taiwan, africa]
@@ -1835,12 +1906,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-22
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy: China has attacked the U.S. and him since before he took office, while Moscow was cordial (Khrushchev: its policy to capitalist states is non-interference, no word against the President, better ties wished); forceful, a quarter of mankind, growing; bad relations hurt the world''s, but leaving Taiwan would confine the U.S. to its shores. Khrushchev calls it a "strange" argument: China will not accept bases there; the U.S. stays and force will be used; recognize China and support Chiang morally; a policy of strength is Dulles''s and doomed; like Russia''s Civil War fight, "holy wars".{1} By the Soviet record, Kennedy says China has attacked him since January 20. Kennedy: leaving Taiwan would help China spread.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (the memorandum of the afternoon talk). [FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum); [[w.prezidium-tsk-kpss-1954]], III, 188 (the Soviet record). Made public: FRUS 1961–63, XXII (1996); the Soviet record, 2008. The order: FRUS 1961–63, XXII, doc. 29. The order: after [[cal.1961-06-03.berlin-and-vienna-22]], [FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85). Names: Kennedy, Khrushchev, Chiang Kai-shek, Dulles.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (the memorandum of the afternoon talk). [FRUS 1961–63, XXII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v22/d29) (the editorial note, quoting Akalovsky''s memorandum); [[w.prezidium-tsk-kpss-1954]], III, 188 (the Soviet record). [[w.beschloss-crisis-years]], 203. Made public: FRUS 1961–63, XXII (1996); the Soviet record, 2008. The order: FRUS 1961–63, XXII, doc. 29. The order: after [[cal.1961-06-03.berlin-and-vienna-22]], [FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85). Names: Kennedy, Khrushchev, Chiang Kai-shek, Dulles.'
     src:
       c: 61a813de
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 188: 1, 2'
+        - 'w.beschloss-crisis-years 203: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:chiang-kai-shek, name:dulles-john-foster, a:polity:prc, a:place:moscow, a:polity:roc, a:polity:ussr]
   - id: cal.1961-06-03.laos
     when: June 3
@@ -1866,13 +1938,14 @@ entries:
     place: vienna
     thread: berlin-and-vienna
     c: 'Kennedy reaches Vienna from Paris at 10:45 a.m., calls on President Schärf, and goes with Rusk to the U.S. residence for the first talk; it ends at 1:30 p.m., and Kennedy gives Khrushchev lunch; in the afternoon the two meet again while Rusk and Gromyko confer, until shortly before 7; the Austrian government''s state dinner follows.{1} In the talks Khrushchev boasts that by holding the captured American fliers until after the election the Soviets helped beat "that son-of-a-bitch Nixon"; to Kennedy''s joke on Gromyko''s dour looks: "People say Gromyko looks like your Richard Nixon."{2}'
-    n: '[FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note). [[w.farrell-richard-nixon]], 622; [[w.taubman-khrushchev]], 494 (the handshake shortly after noon). Made public: FRUS 1961–63, V (1998). Check: the day and sitting of the boast and the Gromyko joke; Farrell, note to 270, says only that they were at Khrushchev''s meeting with Kennedy in 1961. To check: [[w.reeves-president-kennedy]] (cited by [[w.farrell-richard-nixon]], 622). Names: Kennedy, Rusk, Schärf, Khrushchev, Gromyko, Nixon.'
+    n: '[FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note). [[w.farrell-richard-nixon]], 622; [[w.taubman-khrushchev]], 494 (the handshake shortly after noon); [[w.beschloss-crisis-years]], 192. Made public: FRUS 1961–63, V (1998). Check: the day and sitting of the boast and the Gromyko joke; Farrell, note to 270, says only that they were at Khrushchev''s meeting with Kennedy in 1961. To check: [[w.reeves-president-kennedy]] (cited by [[w.farrell-richard-nixon]], 622). Names: Kennedy, Rusk, Schärf, Khrushchev, Gromyko, Nixon.'
     src:
       c: 51c9ffa4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d82: 1'
         - 'w.farrell-richard-nixon 622: 2'
         - 'w.taubman-khrushchev 494: ?'
+        - 'w.beschloss-crisis-years 192: 1, 2'
     tags: [name:kennedy-john-f, name:rusk-dean, name:schaerf-adolf, name:khrushchev-nikita-s, name:gromyko-andrei, name:nixon-richard-m, a:place:vienna, a:place:paris]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-31
@@ -1883,7 +1956,7 @@ entries:
     follows: cal.1961-06-03.berlin-and-vienna-52
     part_of: cal.1961-06-03.berlin-and-vienna
     c: 'Khrushchev: the West, Dulles above all, denied communism''s right to exist; recognize two systems de facto. Kennedy: what worries him is the wish to remove the free system elsewhere. Khrushchev: we oppose imposing any system by force; a country''s order is its people''s business; history moves on as capitalism once replaced feudalism; our disarmament proposals show it.'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 173–74 (first talk); [[w.taubman-khrushchev]], 496 (the ideology exchange). Made public: 2008. Names: Khrushchev, Kennedy.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 173–74 (first talk); [[w.taubman-khrushchev]], 496 (the ideology exchange); [[w.beschloss-crisis-years]], 195. Made public: 2008. Names: Khrushchev, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1961-06-03.berlin-and-vienna-8
     when: June 3
@@ -1904,7 +1977,7 @@ entries:
     follows: cal.1961-06-03.berlin-and-vienna-31
     part_of: cal.1961-06-03.berlin-and-vienna
     c: 'Kennedy: a small group may seize a country and turn hostile, so such changes are no historical necessity; the question for the decade is how to act without a clash. Khrushchev: you would dam the human mind; the Inquisition could not burn ideas; let history judge the two systems by the goods each gives its people.'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 174–75 (first talk); [[w.taubman-khrushchev]], 496 (the ideology exchange). Made public: 2008. Names: Khrushchev, Kennedy.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 174–75 (first talk); [[w.taubman-khrushchev]], 496 (the ideology exchange); [[w.beschloss-crisis-years]], 195–96. Made public: 2008. Names: Khrushchev, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1961-06-03.berlin-and-vienna-30
     when: June 3
@@ -1914,7 +1987,7 @@ entries:
     thread: berlin-and-vienna
     part_of: cal.1961-06-03.berlin-and-vienna-3
     c: 'Kennedy''s toast: glad to have Khrushchev at the embassy; recalls his U.S. visit; admires his vigor and devotion, while not always agreeing; hopes the two days bring better understanding and fruitful talks.'
-    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). [[w.beschloss-crisis-years]], 197. Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-9
@@ -1928,7 +2001,7 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-30
     part_of: cal.1961-06-03.berlin-and-vienna-3
     c: 'Khrushchev''s reply: the two powers together could stop any war others start; the Soviet people want to live and prosper; he respected Eisenhower, blames the U-2, which he is almost sure Eisenhower did not know of but took on himself chivalrously, for the souring; regrets not receiving him; Kennedy welcome when time is ripe; only Nixon could have thought a dream kitchen would convert Soviets to capitalism; the President free to see everything, the system sound.'
-    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Eisenhower, Nixon, Kennedy.'
+    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). [[w.beschloss-crisis-years]], 198. Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Eisenhower, Nixon, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:nixon-richard-m, name:kennedy-john-f]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-54
@@ -1948,7 +2021,7 @@ entries:
     follows: cal.1961-06-03.berlin-and-vienna-32
     part_of: cal.1961-06-03.berlin-and-vienna
     c: 'Kennedy: each side has vital interests, and struggle elsewhere must not touch them. Khrushchev: you blame us for communism''s spread; no vaccine stops ideas, and even if I renounced communism they would remain. Recognize both ideologies de facto and renounce imposing either by force; the Soviet Union will never spread its ideas by war.'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 175–76 (first talk). Made public: 2008. Names: Khrushchev, Kennedy.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 175–76 (first talk); [[w.beschloss-crisis-years]], 196. Made public: 2008. Names: Khrushchev, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:ussr]
   - id: cal.1961-06-03.berlin-and-vienna-10
     when: June 3
@@ -1961,7 +2034,7 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-9
     part_of: cal.1961-06-03.berlin-and-vienna-3
     c: 'Khrushchev: no bargaining away a lump of peace; he knows no leaders of Communist movements, no concession where "you give in and we will" is asked; blame Marx and Engels, so the Germans (a joke); admires American technology, recalls Cooper at Dneprostroi and Morgan''s Moscow subway, then Morgan building bases in Turkey; ideological opposites can still give their peoples a better future; envies Kennedy''s youth; at 67 he does not give up the competition; they met well and will part better.'
-    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Kennedy.'
+    n: '[FRUS 1961–63, V, doc. 84](https://history.state.gov/historicaldocuments/frus1961-63v05/d84) (memorandum). [[w.beschloss-crisis-years]], 198. Made public: FRUS 1961–63, V (1998). Names: Khrushchev, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:moscow, a:polity:tr]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-34
@@ -1972,12 +2045,13 @@ entries:
     follows: cal.1961-06-03.berlin-and-vienna-33
     part_of: cal.1961-06-03.berlin-and-vienna
     c: 'Kennedy asks whether Mao did not say power comes on bayonets; Khrushchev: no Marxist could. Kennedy: misunderstanding breeds tension, and war would ruin both. Khrushchev: we will not sit like schoolboys with hands on the desk; as Plekhanov once embraced Katayama; ''miscalculation'' should go into a safe; we will meet any attack on our interests; action breeds reaction. Kennedy cites Korea; both want better relations.{1} Kennedy''s account to O''Donnell that evening has Khrushchev yelling at the word; the American note taker downplayed the reply.{2}'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 176–77 (first talk); [[w.taubman-khrushchev]], 497. Made public: 2008. Names: Khrushchev, Kennedy, Mao Zedong, O''Donnell.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 176–77 (first talk); [[w.taubman-khrushchev]], 497; [[w.beschloss-crisis-years]], 196–97. Made public: 2008. Names: Khrushchev, Kennedy, Mao Zedong, O''Donnell.'
     src:
       c: 9609485b
       rows:
         - 'w.prezidium-tsk-kpss-1954 III, 176–77: ?'
         - 'w.taubman-khrushchev 497: 1, 2'
+        - 'w.beschloss-crisis-years 196–97: 1, 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:mao-zedong, name:odonnell-kenneth-p, ok:fields-time]
   - id: cal.1961-06-03.berlin-and-vienna-11
     when: June 3
@@ -1989,11 +2063,9 @@ entries:
     follows:
       - cal.1961-06-03.berlin-and-vienna-3
     c: 'After lunch, in the residence garden, Kennedy asks how Khrushchev found time for long talks with Humphrey and Lippmann; Khrushchev: administration has gone to the republics, the Union keeping over-all planning; Kennedy: his own consultations with the branches take time; Khrushchev: "why don''t you switch to our system?"'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum; Secret; drafted by Akalovsky; interpreters only). Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev, Humphrey, Lippmann.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum; Secret; drafted by Akalovsky; interpreters only). [[w.beschloss-crisis-years]], 199. Made public: FRUS 1961–63, V (1998). Names: Kennedy, Khrushchev, Humphrey, Lippmann.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:humphrey-hubert-h, name:lippmann-walter]
     aliases: [cal.1961-06-03.berlin-and-vienna-59]
-    time_zone: Europe/Vienna
-    time_band: afternoon
   - id: cal.1961-06-03.berlin-and-vienna-12
     when: June 3
     date: '1961-06-03'
@@ -2004,12 +2076,13 @@ entries:
     follows:
       - cal.1961-06-03.berlin-and-vienna-11
     c: 'Vienna, the private talk, 3 p.m. to 6:45. Kennedy: systems in transition and modern arms call for care; the powers must compete without direct contact; he misjudged Cuba; meeting is to make each side''s judgments of the other more precise, against miscalculation. Khrushchev: patience and understanding, quoting Kennedy''s message to Congress on living standards; but Washington sees Moscow behind every rising, which it does not foment.{1} Kennedy: the passage from feudalism and the Reformation brought wars. Khrushchev calls for non-interference.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 177–78 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 177–78 (the Soviet record). [[w.beschloss-crisis-years]], 199. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
     src:
       c: a452a31c
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 177–78: 1, 2'
+        - 'w.beschloss-crisis-years 199: 1, 2'
     gloss:
       title: Commentary
       text:
@@ -2026,12 +2099,13 @@ entries:
     also: [iran, cuba, cuba-bay-of-pigs, middle-east]
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: Moscow does not promote revolution in Iran, but the Shah will certainly be overthrown, and U.S. support turns Iranians against America; Castro overthrew Batista, whom U.S. capital backed, the landing strengthened him, and U.S. policy can make him Communist; how can six million threaten the U.S.? If Turkey and Iran host U.S. rockets, what of the precedent? he himself was made a Communist by capitalists; glad Kennedy called Cuba a mistake.{1} Khrushchev: a great power that attacks neighbors it dislikes invites miscalculation.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 178–80 (the Soviet record); [[w.prezidium-tsk-kpss-1954]], III, 1011 n.11. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Castro, the Shah, Batista.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 178–80 (the Soviet record); [[w.prezidium-tsk-kpss-1954]], III, 1011 n.11. [[w.beschloss-crisis-years]], 200–1. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Castro, the Shah, Batista.'
     src:
       c: 18f5eefe
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 178–80: 1, 2'
+        - 'w.beschloss-crisis-years 200–1: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, name:pahlavi-mohammed-reza, name:batista-y-zaldivar-fulgencio, a:place:moscow, a:polity:ir, a:polity:tr, a:polity:cu]
     aliases: [cal.1961-06-03.berlin-and-vienna-36]
     time_zone: Europe/Vienna
@@ -2046,12 +2120,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-13
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy: unless Iran''s Prime Minister betters his people''s lives, important changes there; no brief for Batista; the quarrel is Castro''s intent to act from Cuba; Turkey and Iran too weak to threaten Moscow; what would it do if Poland''s government joined the West? Free choice for all; Guinea''s and Mali''s elected governments let be; governments serving only a few doomed; change to be peaceful, without the powers in direct contact.{1} Kennedy: Castro holds no free elections.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 180 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Castro, Batista.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 180 (the Soviet record). [[w.beschloss-crisis-years]], 201. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Castro, Batista.'
     src:
       c: 53f90a53
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 180: 1, 2'
+        - 'w.beschloss-crisis-years 201: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, name:batista-y-zaldivar-fulgencio, a:polity:ir, a:polity:cu, a:polity:tr, a:place:moscow, a:polity:pl, a:polity:gn, a:polity:ml]
     aliases: [cal.1961-06-03.berlin-and-vienna-37]
     time_zone: Europe/Vienna
@@ -2066,12 +2141,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-14
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: agrees; on Cuba still differs, free choice the people''s alone, Castro removed if he denies freedom; U.S. support of the Shah, whose court plunders U.S. money, and of Franco discredits it; aid under U.S. pressure may turn Castro Communist, which he cannot foretell; hopes U.S.–Cuban trade returns; Moscow stayed out of Turkey''s change and Korea''s, the Seoul government will not last, and it would back the North if attacked.{1} Khrushchev: without elections there is still no right to interfere; with America so inconsistent, Soviet policy wins the peoples.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 180–81 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Castro, Franco, the Shah.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 180–81 (the Soviet record). [[w.beschloss-crisis-years]], 201. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Castro, Franco, the Shah.'
     src:
       c: 19c569c7
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 180–81: 1, 2'
+        - 'w.beschloss-crisis-years 201: 1, 2'
     tags: [name:khrushchev-nikita-s, name:castro-fidel, name:franco-francisco, name:pahlavi-mohammed-reza, name:kennedy-john-f, a:polity:cu, a:place:moscow, a:polity:tr, a:place:seoul]
     aliases: [cal.1961-06-03.berlin-and-vienna-38]
     time_zone: Europe/Vienna
@@ -2086,12 +2162,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-15
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: the U.S. overthrew Souvanna; both arm Laos, the Soviet side prevailing since the people will not take American arms; as Chiang''s American arms went to Mao; revolutions win with the people; guerrillas sent from outside without them fail; the powers to leave peoples to choose, each able to destroy the other.{1} Khrushchev: the intervention in Siberia failed too.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum; Khrushchev recalls Graves''s book on the American adventure in Siberia); [[w.prezidium-tsk-kpss-1954]], III, 181–82 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Souvanna Phouma, Chiang Kai-shek, Mao Zedong.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum; Khrushchev recalls Graves''s book on the American adventure in Siberia); [[w.prezidium-tsk-kpss-1954]], III, 181–82 (the Soviet record). [[w.beschloss-crisis-years]], 202. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Souvanna Phouma, Chiang Kai-shek, Mao Zedong.'
     src:
       c: 00105f02
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 181–82: 1, 2'
+        - 'w.beschloss-crisis-years 202: 1, 2'
     tags: [name:khrushchev-nikita-s, name:souvanna-phouma, name:chiang-kai-shek, name:mao-zedong, name:kennedy-john-f, a:polity:la, a:place:siberia]
     aliases: [cal.1961-06-03.berlin-and-vienna-39]
     time_zone: Europe/Vienna
@@ -2106,13 +2183,18 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-16
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy: the balance between Sino-Soviet and Western power roughly even (Khrushchev agrees); he wants free choice, strategy (hence Spain) and no upset in the next decade, China''s arms included; U.S. bases in Spain are passing into history (Khrushchev: still there); a Franco successor joining Moscow would shift Europe''s balance; Yugoslavia supported too; Laos, little in strategy, is under SEATO; U.S. policy there not always wise; 9,000 to 10,000 Pathet Lao, with change and Viet Minh help on their side.{1} Kennedy wants free choice in Cuba and Spain alike. By the Soviet record, Kennedy says Franco''s Spain adds nothing to Western power.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 182–83 (the Soviet record). [[w.taubman-khrushchev]], 498 (the balance of power). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 182–83 (the Soviet record). [[w.taubman-khrushchev]], 498 (the balance of power); [[w.beschloss-crisis-years]], 202. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
     src:
       c: 270a10dc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 182–83: 1, 2'
         - 'w.taubman-khrushchev 498: ?'
+        - 'w.beschloss-crisis-years 202: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - Khrushchev, dictating in the late 1960s, praises Kennedy for understanding that the United States and its allies could no longer seriously consider war on the Soviet bloc ([[w.beschloss-crisis-years]], 202).
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:es, a:polity:prc, a:place:moscow, a:polity:yu, a:polity:la, a:polity:pathet-lao, a:polity:cu]
     aliases: [cal.1961-06-03.berlin-and-vienna-40]
     time_zone: Europe/Vienna
@@ -2127,12 +2209,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-17
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy asks what Moscow means by neutral and independent, Cambodia and Burma his models; Khrushchev holds the same of them; Kennedy: each side charges cease-fire violations, the Padong area chiefly, so let the ICC find out, the U.S. taking responsibility if its side is at fault.{1} Kennedy: he cannot tell what Laotians want.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 183–84 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 183–84 (the Soviet record). [[w.beschloss-crisis-years]], 203. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
     src:
       c: e23ef2b6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 183–84: 1, 2'
+        - 'w.beschloss-crisis-years 203: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:place:moscow, a:polity:kh, a:polity:bu]
     aliases: [cal.1961-06-03.berlin-and-vienna-41]
     time_zone: Europe/Vienna
@@ -2147,12 +2230,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-18
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: Western support of military regimes, Ayub''s seizure in Pakistan among them, invites upheaval called Communist; patience needed; once a leader for freedom, which the Tsar long would not recognize, the U.S. now backs colonial powers, Portugal on Angola, and will not recognize New China. Kennedy: the two voted alike at the U.N., Portugal bitter; the U.S. has backed African liberation and hopes for more new states.{1} Khrushchev: let peoples overthrow bad governments themselves; America''s talk of guerrilla war means intervention, and outsiders'' partisans will be destroyed, as he knows from the Civil War.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 184–85 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Ayub Khan.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 184–85 (the Soviet record). [[w.beschloss-crisis-years]], 203. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Ayub Khan.'
     src:
       c: fb0c666b
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 184–85: 1, 2'
+        - 'w.beschloss-crisis-years 203: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:ayub-khan-mohammad, a:polity:pk, a:polity:pt, a:place:angola, a:polity:prc]
     aliases: [cal.1961-06-03.berlin-and-vienna-42]
     time_zone: Europe/Vienna
@@ -2167,12 +2251,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-19
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev raises Algeria and the Congo. Kennedy: the U.S. backed U.N. action against Belgian interests, in Katanga above all, where Belgium relied on Tshombe; though allied to colonial powers, the trend is clear, some 25 African states now free. Khrushchev: the U.S. voice for colonial freedom is timid; together they could end colonialism, the freed left to choose, Moscow pleased if for socialism.{1} Khrushchev: join against Portugal. Kennedy: some 25 new states have arisen in 15 years.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 185–86 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Tshombe.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 185–86 (the Soviet record). [[w.beschloss-crisis-years]], 203. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, Tshombe.'
     src:
       c: c727d549
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 185–86: 1, 2'
+        - 'w.beschloss-crisis-years 203: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:tshombe-moise, a:polity:dz, a:polity:zr, a:place:katanga, a:polity:be, a:place:moscow, a:polity:pt]
     aliases: [cal.1961-06-03.berlin-and-vienna-43]
     time_zone: Europe/Vienna
@@ -2187,12 +2272,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-20
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy asks how to read Khrushchev''s January three kinds of war, above all wars of liberation, naming 7,000 to 15,000 guerrillas in South Vietnam and Laos; Khrushchev: they understand them differently; wars against colonialism, as in Angola and Algeria, are sacred and the Soviet Union supports them, as the U.S. once rose against Britain; de Gaulle would do more but for his generals; Moscow is against all wars, ahead of a U.S. that accepts local ones.{1} Kennedy: small armed groups seize power, and Vietnamese fight in Laos. Khrushchev: the Geneva ministers can treat Laos. By the Soviet record, Khrushchev says the Soviet Union itself stays out of such wars.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 186–87 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, de Gaulle.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 186–87 (the Soviet record). [[w.beschloss-crisis-years]], 203–4. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev, de Gaulle.'
     src:
       c: 66aea2ac
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 186–87: 1, 2'
+        - 'w.beschloss-crisis-years 203–4: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:de-gaulle-charles, a:polity:rvn, a:polity:la, a:place:angola, a:polity:dz, a:polity:ussr, a:polity:uk, a:place:moscow, a:place:geneva]
     aliases: [cal.1961-06-03.berlin-and-vienna-44]
     time_zone: Europe/Vienna
@@ -2227,12 +2313,13 @@ entries:
       - cal.1961-06-03.china-3
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: Kennedy''s neutrality means followers only; Moscow sympathizes with socialist paths but recognizes capitalist states; Somalia''s Prime Minister, lately in Moscow, wants socialism, but what socialism is Nasser''s with Communists jailed? nor does Nehru favor India''s Communists; Soviet help to them shows non-interference; a socialist African state adds only drops to the bucket, and interference would bring war.{1} Khrushchev: Somalia''s premier asks for aid; bases around the Soviet Union breed revolt.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 188–89 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Nasser, Nehru, Abdirashid Ali Shermarke, Nkrumah, Sukarno.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 188–89 (the Soviet record). [[w.beschloss-crisis-years]], 204. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Nasser, Nehru, Abdirashid Ali Shermarke, Nkrumah, Sukarno.'
     src:
       c: c31af1f8
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 188–89: 1, 2'
+        - 'w.beschloss-crisis-years 204: 1, 2'
     tags: [name:khrushchev-nikita-s, name:nasser-gamal-abdel, name:nehru-jawaharlal, name:abdirashid-ali-shermarke, name:nkrumah-kwame, name:sukarno, name:kennedy-john-f, a:place:moscow, a:polity:so, a:polity:in, a:polity:ussr]
     aliases: [cal.1961-06-03.berlin-and-vienna-47]
     time_zone: Europe/Vienna
@@ -2247,12 +2334,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-23
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: U.S. bases ring the Soviet Union and leave host peoples paupers; keep forces at home, as Kennedy himself speaks of reviewing bases; he may turn out wrong about Kennedy and have to criticize him.{1} Khrushchev: if Taiwan is not returned, China must take it by force, which he would regret.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Kennedy.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190 (the Soviet record). [[w.beschloss-crisis-years]], 204. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Kennedy.'
     src:
       c: 5a409fef
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 190: 1, 2'
+        - 'w.beschloss-crisis-years 204: 1, 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:ussr, a:polity:roc, a:polity:prc]
     aliases: [cal.1961-06-03.berlin-and-vienna-48]
     time_zone: Europe/Vienna
@@ -2267,12 +2355,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-24
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy: Yugoslavia, India and Burma satisfy him; a Poland that joined the West would concern Moscow as Communist gains concern Washington; asked freely, Poles might not choose their government; he hopes to talk of Laos and nuclear tests in more detail.{1}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190–91 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190–91 (the Soviet record). [[w.beschloss-crisis-years]], 204. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
     src:
       c: ddf84016
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 190–91: 1'
+        - 'w.beschloss-crisis-years 204: 1'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:yu, a:polity:in, a:polity:bu, a:polity:pl, a:place:moscow, a:place:washington, a:polity:la]
     aliases: [cal.1961-06-03.berlin-and-vienna-49]
     time_zone: Europe/Vienna
@@ -2287,12 +2376,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-25
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Khrushchev: Kennedy''s word on Poland disrespects a recognized government, whose elections are fairer than America''s; U.S. parties differ only to delude; withdraw both sides'' troops and let peoples decide; a public debate would settle it; (Kennedy: Poland offers one group); Soviet troops few in Poland, gone from Hungary; a seized Crimea would improve U.S. strategy too; no ICC superior government over Laos.{1} Khrushchev: over Taiwan, Moscow would back China.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190–91 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Kennedy.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 190–91 (the Soviet record). [[w.beschloss-crisis-years]], 204–5. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Khrushchev, Kennedy.'
     src:
       c: 00e89ede
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 190–91: 1, 2'
+        - 'w.beschloss-crisis-years 204–5: 1, 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:pl, a:polity:hu, a:place:crimea, a:polity:la, a:polity:roc, a:place:moscow, a:polity:prc]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-27
@@ -2306,12 +2396,13 @@ entries:
       - cal.1961-06-03.berlin-and-vienna-26
     part_of: cal.1961-06-03.berlin-and-vienna-12
     c: 'Kennedy: the ICC should only determine whether there is a cease-fire, within days, then a neutral independent Laos; Khrushchev denies Viet Minh in Laos, military action was begun from Thailand by the U.S.; the three Laotian forces must agree; both to use their influence toward that, Kennedy asking free access for the ICC.{1} Kennedy accepts a neutral coalition even if its system displeases America.{2}'
-    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 191–92 (the Soviet record). Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v05/d85) (memorandum); [[w.prezidium-tsk-kpss-1954]], III, 191–92 (the Soviet record). [[w.beschloss-crisis-years]], 205. Made public: FRUS 1961–63, V (1998); the Soviet record, 2008. Names: Kennedy, Khrushchev.'
     src:
       c: 95bc38f9
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d85: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 191–92: 1, 2'
+        - 'w.beschloss-crisis-years 205: 1, 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:la, a:polity:th]
     aliases: [cal.1961-06-03.berlin-and-vienna-50]
     time_zone: Europe/Vienna
@@ -2343,7 +2434,7 @@ entries:
     also: [soviet-union]
     part_of: cal.1961-06-03.berlin-and-vienna
     c: 'Vienna, the first talk, at the American residence, 12:45. Kennedy and Khrushchev recall meeting in Washington and joke about age. Kennedy wants two powers with many allies to live in peace; Khrushchev wants peaceful relations, no deal at allies'' or third states'' expense, and says economics gives no ground for conflict: the Soviet Union, still poorer, will grow richer peacefully.'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 171–73 (Sukhodrev''s record of the first talk). Made public: 2008. Names: Khrushchev, Kennedy.'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 171–73 (Sukhodrev''s record of the first talk); [[w.beschloss-crisis-years]], 193–95. Made public: 2008. Names: Khrushchev, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:vienna, a:place:washington, a:polity:ussr]
   - id: cal.1961-06-03.testing
     when: June 3
@@ -2636,18 +2727,40 @@ entries:
     time: '1961-06-03T17:45:00Z'
     place: vienna
     thread: berlin-and-vienna
-    c: 6:45 p.m. Kennedy sees Khrushchev to his car and looks "dazed" to Henry Brandon of the *Sunday Times*. "Is it always like this?" he asks Thompson; "Par for the course", says Thompson, himself "very upset" that Kennedy ignored his advice to steer clear of ideology.
-    n: '[[w.taubman-khrushchev]], 498. Made public: [[w.taubman-khrushchev]], 498 (2003). Names: Kennedy, Khrushchev, Brandon, Thompson.'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:brandon-henry, name:thompson-llewellyn-e]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-28
+    c: 6:45 p.m. Kennedy sees Khrushchev to his car and looks "dazed" to Henry Brandon of the *Sunday Times*. "Is it always like this?" he asks Thompson; "Par for the course", says Thompson, himself "very upset" that Kennedy ignored his advice to steer clear of ideology.{1} In his quarters he paces the floor, and tells Evelyn Lincoln that the meetings have gone "Not too well."{2}
+    n: '[[w.taubman-khrushchev]], 498; [[w.beschloss-crisis-years]], 205. Made public: [[w.taubman-khrushchev]], 498 (2003). To check: Henry Brandon, 169; Llewellyn Thompson, oral history; Evelyn Lincoln, *My Twelve Years*, 268–75 (cited by [[w.beschloss-crisis-years]], 205). Names: Kennedy, Khrushchev, Brandon, Thompson, Lincoln.'
+    src:
+      c: 0ff6bdc8
+      rows:
+        - 'w.taubman-khrushchev 498: 1'
+        - 'w.beschloss-crisis-years 205: 2'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:brandon-henry, name:thompson-llewellyn-e, name:lincoln-evelyn]
+    aliases: [cal.1961-06-03.berlin-and-vienna-71]
     time_zone: Europe/Vienna
   - id: cal.1961-06-03.berlin-and-vienna-58
     when: June 3
     date: '1961-06-03'
     place: vienna
     thread: berlin-and-vienna
-    c: State dinner at Schönbrunn, with opera and ballet. Jacqueline Kennedy, beside Khrushchev, finds his patter like Abbott and Costello, and when he boasts of Ukraine's teachers says, "Oh, Mr. Chairman, don't bore me with statistics"; she concludes that Mrs. Khrushchev is "hard and tough" and that, though Adzhubei is said to have great influence, "Khrushchev doesn't really like him." Khrushchev finds her "quick with her tongue." He recalled her as young and pleasant, "but without any special brilliance."
-    n: '[[w.taubman-khrushchev]], 498, 498 n.82. Made public: [[w.taubman-khrushchev]], 498, 498 n.82 (2003). To check: [[w.graham-personal-history]], 287; [[w.khrushchev-khrushchev-remembers-1974]], 498–99 (cited by [[w.taubman-khrushchev]], 498 nn.81–82). Names: Khrushchev, Jacqueline Kennedy, Nina Khrushcheva, Adzhubei.'
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-62
+    c: State dinner at Schönbrunn, with opera and ballet. Jacqueline Kennedy, beside Khrushchev, finds his patter like Abbott and Costello, and when he boasts of Ukraine's teachers says, "Oh, Mr. Chairman, don't bore me with statistics";{3} she concludes that Mrs. Khrushchev is "hard and tough" and that, though Adzhubei is said to have great influence, "Khrushchev doesn't really like him."{4} Khrushchev finds her "quick with her tongue." He recalled her as young and pleasant, "but without any special brilliance."{5} She asks him to send her one of the puppies of a Soviet space dog.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.taubman-khrushchev]], 498, 498 n.82; [[w.beschloss-crisis-years]], 208–9; [[w.beschloss-crisis-years]], 208. Made public: [[w.taubman-khrushchev]], 498, 498 n.82 (2003). To check: [[w.graham-personal-history]], 287; [[w.khrushchev-khrushchev-remembers-1974]], 498–99 (cited by [[w.taubman-khrushchev]], 498 nn.81–82). Names: Khrushchev, Jacqueline Kennedy, Nina Khrushcheva, Adzhubei.'
+    src:
+      c: 97f412a3
+      rows:
+        - 'w.taubman-khrushchev 498, 498 n.82: 3, 4, 5'
+        - 'w.beschloss-crisis-years 208–9: 2'
+        - 'w.beschloss-crisis-years 208: 4'
     tags: [name:khrushchev-nikita-s, name:kennedy-jacqueline, name:khrushcheva, name:adzhubei-aleksei]
+    aliases: [cal.1961-06-03.john-kennedy-3]
     time_band: evening
     time_range:
       - 1961-06-03T16:00Z
@@ -2658,9 +2771,177 @@ entries:
     date: '1961-06-03'
     place: vienna
     thread: berlin-and-vienna
-    c: Mrs. Khrushchev, "with little pig eyes", Jacqueline Kennedy later recalled, "grabbed my hand and held it aloft before I could stop her" when the two went out on a balcony to answer the crowds; de Gaulle had warned her in Paris that Mrs. Khrushchev was "wilier" than her husband.
-    n: '[[w.taubman-khrushchev]], 498 n.81. Made public: [[w.taubman-khrushchev]], 498 n.81 (2003). To check: [[w.graham-personal-history]], 287 (cited by [[w.taubman-khrushchev]], 498 n.81). Names: Jacqueline Kennedy, Nina Khrushcheva, de Gaulle.'
+    c: Mrs. Khrushchev, "with little pig eyes", Jacqueline Kennedy later recalled, "grabbed my hand and held it aloft before I could stop her" when the two went out on a balcony to answer the crowds;{2} de Gaulle had warned her in Paris that Mrs. Khrushchev was "wilier" than her husband.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.taubman-khrushchev]], 498 n.81; [[w.beschloss-crisis-years]], 208. Made public: [[w.taubman-khrushchev]], 498 n.81 (2003). To check: [[w.graham-personal-history]], 287 (cited by [[w.taubman-khrushchev]], 498 n.81). Names: Jacqueline Kennedy, Nina Khrushcheva, de Gaulle.'
+    src:
+      c: 1ff5687c
+      rows:
+        - 'w.taubman-khrushchev 498 n.81: 2, 3'
+        - 'w.beschloss-crisis-years 208: 3'
     tags: [name:kennedy-jacqueline, name:khrushcheva, name:de-gaulle-charles, ok:name-untagged]
+  - id: cal.1961-06-03.berlin-and-vienna-65
+    when: June 3
+    date: '1961-06-03'
+    thread: berlin-and-vienna
+    also: [press]
+    c: 'Richard Rovere in the *New Yorker*: "Mr. Khrushchev may not see in our young President quite all that Theodore Sorensen and Charles Bohlen see in him."'
+    n: '[[w.beschloss-crisis-years]], 164. To check: *New Yorker*, June 3, 1961 (cited by [[w.beschloss-crisis-years]], 164). Names: Rovere, Khrushchev, Sorensen, Bohlen.'
+    tags: [name:rovere-richard-h, name:khrushchev-nikita-s, name:sorensen-theodore-c, name:bohlen-charles-e]
+  - id: cal.1961-06-03.berlin-and-vienna-66
+    when: June 3
+    date: '1961-06-03'
+    place: orly
+    thread: berlin-and-vienna
+    c: 'Saturday morning, Orly. A Secret Service man cries "Stop that plane!" as a station wagon careens up with Mrs. Kennedy''s maid, social secretary and luggage. In the air Kennedy looks over his papers and, over rolls and orange juice, takes Thompson''s last warning: "Avoid ideology, because Khrushchev will talk circles around you."'
+    n: '[[w.beschloss-crisis-years]], 186. To check: Abram Chayes, oral history; Sidey, 192 (cited by [[w.beschloss-crisis-years]], 186). Names: Kennedy, Thompson, Jacqueline Kennedy, Khrushchev.'
+    tags: [name:kennedy-john-f, name:thompson-llewellyn-e, name:kennedy-jacqueline, name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1961-06-03.berlin-and-vienna-67
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    c: 'Vienna, in the rain. Placards greet Air Force One: "Give ''em hell, Jack!", "Help Berlin," "Lift the Iron Curtain"; Austrians hand out leaflets, "Mr. Kennedy, Europe does not forget Yalta." The Soviets had suggested no parades; the Americans add limousines and flags, and the CIA station works to make the welcome warm. Billings sees more people than he has ever seen, "all of them roaring with enthusiasm."'
+    n: '[[w.beschloss-crisis-years]], 192. To check: *New York Times*, June 4, 1961; Sidey, 191–92; Billings, oral history (cited by [[w.beschloss-crisis-years]], 192). Names: Kennedy, Jacqueline Kennedy, Billings. Check: the landing is put at 10:50, and elsewhere at 10:45.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:lemoyne-billings]
+  - id: cal.1961-06-03.john-kennedy-health
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: john-kennedy-health
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-67
+    c: Vienna, the American residence, a mansion once taken by the Nazis from a Jewish merchant. Pacing upstairs, Kennedy wonders whether Khrushchev will remember meeting him in 1959; by Jacobson's account he says, "Khrushchev is supposedly on his way. You'd better give me something for my back."
+    n: '[[w.beschloss-crisis-years]], 192–93. To check: C. David Heymann, *A Woman Named Jackie*, 305; Jane Thompson, the author''s interview (cited by [[w.beschloss-crisis-years]], 192–93). Names: Kennedy, Khrushchev, Jacobson. Check: the words are Jacobson''s.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:max-jacobson]
+  - id: cal.1961-06-03.berlin-and-vienna-68
+    when: June 3
+    date: '1961-06-03'
+    time: 1961-06-03T11:45Z
+    place: vienna
+    thread: berlin-and-vienna
+    follows:
+      - cal.1961-06-03.john-kennedy-health
+    c: 'Vienna, 12:45. Kennedy, held straight by a tight corset, meets Khrushchev on the residence steps: "How are you? Glad to see you." Photographers call for another handshake, and Kennedy has his interpreter say it is all right if it is with the Chairman; Menshikov stamps on Rusk''s foot. Kennedy, hands in his pockets, looks Khrushchev up and down.'
+    n: '[[w.beschloss-crisis-years]], 193. To check: *New York Times*, June 4, 1961; *Newsweek*, June 12, 1961; [[w.odonnell-johnny-we-hardly-knew]], 292–94 (cited by [[w.beschloss-crisis-years]], 193). Names: Kennedy, Khrushchev, Menshikov, Rusk.'
+    gloss:
+      title: Commentary
+      text:
+        - O'Donnell has Kennedy say later that after all the studying and talking done on Khrushchev, one could not blame him for wanting a look at him ([[w.beschloss-crisis-years]], 193).
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:menshikov-mikhail, name:rusk-dean]
+  - id: cal.1961-06-03.press-and-broadcasting
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: press
+    also: [berlin-and-vienna, intelligence]
+    c: Vienna. Frank Holeman of the New York *Daily News* is telephoned by his old Soviet contact Yuri Gvozdev; the two meet in one place after another, each trying to learn the other side's position at the summit. "Neither of us struck oil," Holeman recalls.
+    n: '[[w.beschloss-crisis-years]], 193. To check: Frank Holeman, the author''s interview (cited by [[w.beschloss-crisis-years]], 193). Names: Holeman, Gvozdev. Check: the days.'
+    tags: [name:frank-holeman, name:yuri-gvozdev]
+  - id: cal.1961-06-03.berlin-and-vienna-69
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-68
+    c: Vienna, the residence. Kennedy introduces the Chairman to his staff; O'Donnell glares, and Kennedy says later, "He must have thought you were a spy from the IRA." The two sit side by side on a rose-colored sofa in the music room, over the entrance to an SS escape tunnel, and Kennedy says Khrushchev knows "our Ambassador to Moscow"; "You mean *our* Ambassador," says Khrushchev, to laughter.
+    n: '[[w.beschloss-crisis-years]], 194. To check: [[w.odonnell-johnny-we-hardly-knew]], 293 (cited by [[w.beschloss-crisis-years]], 194). Names: Kennedy, Khrushchev, O''Donnell, Thompson.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:odonnell-kenneth-p, name:thompson-llewellyn-e]
+  - id: cal.1961-06-03.berlin-and-vienna-70
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    c: Vienna, the residence gardens, the sun out. From a window, over an Austrian beer, O'Donnell watches Khrushchev shake his finger and go "snapping" at the President "like a terrier." Kennedy's account is that he opens by saying each should tell the other what he can and cannot do; Khrushchev's is that Kennedy speaks of his narrow election and weakness in Congress and asks him not to demand too much.
+    n: '[[w.beschloss-crisis-years]], 198–99. To check: [[w.odonnell-johnny-we-hardly-knew]], 296; [[w.sorensen-kennedy]], 544–45 (cited by [[w.beschloss-crisis-years]], 198–99). Names: Kennedy, Khrushchev, O''Donnell. Check: the exchange on Germany, with Khrushchev''s son and Kennedy''s brother, is put here; the memorandum of June 4 records the brother''s death in the last talk.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:odonnell-kenneth-p]
+  - id: cal.1961-06-03.john-kennedy-health-2
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: john-kennedy-health
+    c: 'Vienna, in an intermission of the afternoon talks, by Jacobson''s account: asked how he feels, Kennedy asks, "May I be permitted to take a leak before I respond?" and returns to say he is "fine" and that Jacobson may retire to his hotel.'
+    n: '[[w.beschloss-crisis-years]], 205. To check: C. David Heymann, *A Woman Named Jackie*, 305 (cited by [[w.beschloss-crisis-years]], 205). Names: Kennedy, Jacobson. Check: the account is Jacobson''s.'
+    tags: [name:kennedy-john-f, name:max-jacobson, ok:fields-time]
+  - id: cal.1961-06-03.press-and-broadcasting-2
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: press
+    also: [berlin-and-vienna]
+    c: Vienna, the Hofburg. After the joint statement, Randolph Churchill of the London *Evening Standard* declares himself "bored" with the two spokesmen, is stopped at the door by a guard, and, once released, holds his own news conference.
+    n: '[[w.beschloss-crisis-years]], 207. To check: *New York Times*, June 4, 1961; *New Yorker*, June 17, 1961 (cited by [[w.beschloss-crisis-years]], 207). Names: Randolph Churchill, Salinger, Kharlamov.'
+    tags: [name:randolph-churchill, name:salinger-pierre, name:kharlamov-mikhail-a]
+  - id: cal.1961-06-03.john-kennedy
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: john-kennedy
+    also: [berlin-and-vienna]
+    c: Vienna. Someone at the Austrian Foreign Ministry sends Jacqueline Kennedy to a factory and Nina Khrushchev to a Cézanne exhibition. Jacqueline stops traffic; at her candlelit lunch the maître d'hôtel tells the crowd she has "come to the dessert"; in the afternoon she begs off a monastery tour to rest.
+    n: '[[w.beschloss-crisis-years]], 207. To check: *New York Times*, June 4, 1961; *New Yorker*, June 17, 1961 (cited by [[w.beschloss-crisis-years]], 207). Names: Jacqueline Kennedy, Nina Khrushchev.'
+    tags: [name:kennedy-jacqueline, name:khrushcheva, ok:fields-time]
+  - id: cal.1961-06-03.berlin-and-vienna-62
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    also: [john-kennedy]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-57
+    c: Vienna, the state dinner at Schönbrunn. A voice at the gates cries, "The American princess!"; the President apologizes for being five minutes late. Khrushchev, who has ordered business dress for his delegation, is asked to shake Kennedy's hand for the photographers and says, looking at the First Lady, "I'd like to shake her hand first."
+    n: '[[w.beschloss-crisis-years]], 207. To check: *New York Times*, June 4, 1961 (cited by [[w.beschloss-crisis-years]], 207). Names: Kennedy, Jacqueline Kennedy, Khrushchev.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Khrushchev (later): "She didn''t impress me as having that special, brilliant beauty which can haunt men, but she was youthful, energetic, and pleasant" ([[w.beschloss-crisis-years]], 207–8).'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:khrushchev-nikita-s]
+  - id: cal.1961-06-03.john-kennedy-2
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: john-kennedy
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-62
+    c: Schönbrunn. Kennedy presents his mother, who writes that Nina Khrushchev is "strong, sturdy" and "the kind of woman you'd ask in perfect confidence to baby-sit." Jacqueline likes the daughter, Rada Adzhubei, but cannot stand Adzhubei.
+    n: '[[w.beschloss-crisis-years]], 208. To check: Rose Kennedy, 404–5, from her diary; C. L. Sulzberger, *The Last of the Giants*, 914–16 (cited by [[w.beschloss-crisis-years]], 208). Names: Rose Kennedy, Jacqueline Kennedy, Nina Khrushchev, Adzhubei.'
+    tags: [name:rose-kennedy, name:kennedy-jacqueline, name:khrushcheva, name:adzhubei-aleksei]
+  - id: cal.1961-06-03.john-kennedy-4
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: john-kennedy
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-62
+    c: Schönbrunn. Eunice Shriver, by Billings, makes Khrushchev roar with laughter; Gromyko asks her whether her brother is hard to live with, and at her "Very" says, "I hadn't noticed." Dr. Travell writes that she never dreamed she would sit at dinner with Khrushchev.
+    n: '[[w.beschloss-crisis-years]], 208. To check: Billings, oral history; Janet Travell, *Office Hours*, 401 (cited by [[w.beschloss-crisis-years]], 208). Names: Eunice Shriver, Gromyko, Khrushchev, Travell, Billings.'
+    tags: [name:shriver-eunice-kennedy, name:gromyko-andrei, name:travell-janet-g, name:lemoyne-billings, ok:fields-time]
+  - id: cal.1961-06-03.berlin-and-vienna-63
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    also: [john-kennedy]
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-62
+    c: 'Vienna, the residence, after dinner, opera and ballet. Bohlen finds the President "a little depressed" that he could not persuade Khrushchev to keep the balance of power: "The Soviets always talk tough." He privately thinks Kennedy was "quiet" but "perfectly firm," and was drawn too far into ideology.'
+    n: '[[w.beschloss-crisis-years]], 209. To check: [[w.bohlen-witness-to-history-1929]], 482–83; Charles Bohlen, oral history (cited by [[w.beschloss-crisis-years]], 209). Names: Bohlen, Kennedy, Khrushchev.'
+    tags: [name:bohlen-charles-e, name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1961-06-03.berlin-and-vienna-64
+    when: June 3
+    date: '1961-06-03'
+    place: vienna
+    thread: berlin-and-vienna
+    follows:
+      - cal.1961-06-03.berlin-and-vienna-63
+    c: 'Vienna. Kohler wonders whether Kennedy should have met Khrushchev so soon after the Bay of Pigs. Bohlen, Thompson and Kohler urge concrete issues for Sunday, and Rusk suggests: "You aren''t going to make a Communist out of me and I don''t expect to make a capitalist out of you."'
+    n: '[[w.beschloss-crisis-years]], 209. To check: Llewellyn Thompson, oral history; Foy Kohler, the author''s interview; Dean Rusk, the author''s interview (cited by [[w.beschloss-crisis-years]], 209). Names: Thompson, Kohler, Bohlen, Rusk, Kennedy.'
+    tags: [name:thompson-llewellyn-e, name:kohler-foy-d, name:bohlen-charles-e, name:rusk-dean, name:kennedy-john-f]
   - id: cal.1961-06-04.opinion
     when: June 4
     date: '1961-06-04'
@@ -3542,6 +3823,26 @@ entries:
     c: Prime Minister Sarit sends Kennedy a cordial message.
     n: '[FRUS 1961–63, XXIII, doc. 414](https://history.state.gov/historicaldocuments/frus1961-63v23/d414) (the President''s thanks for it; n.2 not found). Made public: FRUS 1961–63, XXIII (1994). Names: Sarit, Kennedy. Check: its text. Check: the place.'
     tags: [name:sarit-thanarat, name:kennedy-john-f]
+  - id: cal.1961-06-04.john-kennedy
+    when: June 4
+    date: '1961-06-04'
+    place: vienna
+    thread: john-kennedy
+    also: [berlin-and-vienna]
+    c: 'Sunday morning, Vienna. The Kennedys hear early Mass and the Vienna Boys'' Choir at St. Stephen''s Cathedral; Khrushchev lays a wreath at the Soviet war memorial, and, asked how he liked his counterpart, says, "That is for the American public to say," and invites the reporter to Moscow: "And bring your President with you."'
+    n: '[[w.beschloss-crisis-years]], 209–10. To check: *Newsweek*, June 12, 1961; [[w.odonnell-johnny-we-hardly-knew]], 297 (cited by [[w.beschloss-crisis-years]], 209–10). Names: Kennedy, Jacqueline Kennedy, Khrushchev.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1961-06-04.berlin-and-vienna-52
+    when: June 4
+    date: '1961-06-04'
+    place: vienna
+    thread: berlin-and-vienna
+    also: [john-kennedy]
+    follows:
+      - cal.1961-06-04.john-kennedy
+    c: Vienna. Thousands waiting at the Soviet Embassy to see the First Lady find only Rusk beside the President, who says, "Rusk, you make a hell of a substitute for Jackie!" Khrushchev greets Kennedy "on a small piece of Soviet territory."
+    n: '[[w.beschloss-crisis-years]], 210. To check: *New York Times*, June 5, 1961; Rusk, 220 (cited by [[w.beschloss-crisis-years]], 210). Names: Kennedy, Rusk, Khrushchev.'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:khrushchev-nikita-s]
   - id: cal.1961-06-05.berlin-and-vienna
     when: June 5
     date: '1961-06-05'
@@ -8582,10 +8883,10 @@ entries:
     date: '1961-06-13'
     place: washington
     thread: cuba
-    c: The Cuba Study Group reports.{1} Blame shared;{2} the CIA's covert role to be reduced;{3} the Joint Chiefs to advise on such operations.{4}
-    n: '[FRUS 1961–63, VIII, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v08/d33) (n.1: NSAM 56''s paragraph drawn from the report''s Recommendation No. 3). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231) (Memorandum No. 1 from the Cuba Study Group to the President, June 13, 1961). FRUS 1961–63, X, docs. [230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230), [233](https://history.state.gov/historicaldocuments/frus1961-63v10/d233), [234](https://history.state.gov/historicaldocuments/frus1961-63v10/d234). Memorandum from Taylor to the President. [[w.poole-joint-chiefs-of-staff]], 117–18 (the report; the Chiefs'' share); [[w.bissell-reflections-of-a-cold]], 192–93 (the "proximate cause," shortage of ammunition); [[w.thomas-robert-kennedy]], 125 (the report: "There can be no long-term living with Castro"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 186–88; [[w.taylor-swords-and-plowshares]], 186, 190–92 (the report, June 13, a single copy; its conclusions: a failure of government, the operation too large to be covert, to have gone to Defense; the Chiefs to answer for the cold war as for war); [[w.reeves-president-kennedy]], 180–81 (the report received June 13; its conclusion on the organization of the Executive); [[w.schlesinger-robert-kennedy-and-his]], 448 (the report''s conclusion: the Eisenhower administration should have seen by November 1960 that the American hand could not be kept secret and made the project an overt operation under Defense, or abandoned it; Taylor: the cancelled air strike not decisive; not the day, the shared blame, the CIA''s role or the Chiefs'' advising); [[w.sen-church-alleged-assassination-plots]], 121, 135 (the "Taylor Report," issued June 13, 1961, makes no mention of the assassination plot; its conclusion that "there can be no long-term living with Castro as a neighbor" and its recommendation that the Cuban situation be "reappraised"; not B–D); [[w.aapd-1961]], no. 164, 738 n.10. [[w.jones-bay-of-pigs]], 146–48 (the findings; the recommendations). To check: [[w.operation-zapata]].'
+    c: 'The Cuba Study Group reports.{1} Blame shared;{2} the CIA''s covert role to be reduced;{3} the Joint Chiefs to advise on such operations.{4} The board: "There can be no long-term living with Castro as a neighbor," the United States being in a "life-and-death struggle" with the Soviet Union "which we may be losing."{5}'
+    n: '[FRUS 1961–63, VIII, doc. 33](https://history.state.gov/historicaldocuments/frus1961-63v08/d33) (n.1: NSAM 56''s paragraph drawn from the report''s Recommendation No. 3). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231) (Memorandum No. 1 from the Cuba Study Group to the President, June 13, 1961). FRUS 1961–63, X, docs. [230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230), [233](https://history.state.gov/historicaldocuments/frus1961-63v10/d233), [234](https://history.state.gov/historicaldocuments/frus1961-63v10/d234). Memorandum from Taylor to the President. [[w.poole-joint-chiefs-of-staff]], 117–18 (the report; the Chiefs'' share); [[w.bissell-reflections-of-a-cold]], 192–93 (the "proximate cause," shortage of ammunition); [[w.thomas-robert-kennedy]], 125 (the report: "There can be no long-term living with Castro"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 186–88; [[w.taylor-swords-and-plowshares]], 186, 190–92 (the report, June 13, a single copy; its conclusions: a failure of government, the operation too large to be covert, to have gone to Defense; the Chiefs to answer for the cold war as for war); [[w.reeves-president-kennedy]], 180–81 (the report received June 13; its conclusion on the organization of the Executive); [[w.schlesinger-robert-kennedy-and-his]], 448 (the report''s conclusion: the Eisenhower administration should have seen by November 1960 that the American hand could not be kept secret and made the project an overt operation under Defense, or abandoned it; Taylor: the cancelled air strike not decisive; not the day, the shared blame, the CIA''s role or the Chiefs'' advising); [[w.sen-church-alleged-assassination-plots]], 121, 135 (the "Taylor Report," issued June 13, 1961, makes no mention of the assassination plot; its conclusion that "there can be no long-term living with Castro as a neighbor" and its recommendation that the Cuban situation be "reappraised"; not B–D); [[w.aapd-1961]], no. 164, 738 n.10. [[w.jones-bay-of-pigs]], 146–48 (the findings; the recommendations); [[w.beschloss-crisis-years]], 147–48. To check: [[w.operation-zapata]].'
     src:
-      c: 8903a49e
+      c: ab5f7561
       rows:
         - 'w.poole-joint-chiefs-of-staff 117–18: 1, 2'
         - 'via w.poole-joint-chiefs-of-staff 118 n.45: 1, 2'
@@ -8602,6 +8903,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d230: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d233: 2'
         - 'w.aapd-1961 no. 164, 738 n.10: 1, 2, 3, 4'
+        - 'w.beschloss-crisis-years 147–48: 1, 2, 3, 4, 5'
     gloss:
       title: Commentary
       text:
@@ -14769,6 +15071,13 @@ entries:
     c: Rusk reports to Kennedy, by memorandum, on the background of U.S. assistance programs to Poland since 1957.
     n: '[FRUS 1961–63, XVI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v16/d39) (Rusk''s memorandum of July 27 and n.2; the June 22 memorandum not printed, 785.5-MSP/6-2261). Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Kennedy. Check: the place.'
     tags: [name:rusk-dean, name:kennedy-john-f, a:polity:pl]
+  - id: cal.1961-06-22.space
+    when: June 22
+    date: '1961-06-22'
+    thread: space
+    c: Eisenhower writes a friend that Kennedy's moon decision is "almost hysterical" and "a bit immature."
+    n: '[[w.beschloss-crisis-years]], 166. To check: Eisenhower, draft letter of June 22, 1961, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 166). Names: Eisenhower, Kennedy. Check: the note has it a draft.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1961-06-23.opinion
     when: June 23
     date: '1961-06-23'

@@ -1,7 +1,7 @@
-"""holdedges.py BYWORK.yaml PATCH-STEM...: take out of the by-work file the edges whose witness no registry and none of the named patches' witness files has; keep them in work/held/ (appended). restore: holdedges.py --restore BYWORK.yaml puts back those whose witness now stands."""
+"""holdedges.py BYWORK.yaml PATCH-STEM...: take out of the by-work file the edges whose witness no registry and none of the named patches' witness files has; keep them in work/held/ (appended). restore: holdedges.py --restore BYWORK.yaml [STEM...] puts back those whose witness now stands."""
 import sys,glob,yaml,os
 H=os.environ['READRUN'].rstrip('/')+'/work/held/'; os.chdir('/home/user/bib')
-a=sys.argv[1:]; back=a[0]=='--restore'; f=a[1] if back else a[0]; stems=[] if back else a[1:]
+a=sys.argv[1:]; back=a[0]=='--restore'; f=a[1] if back else a[0]; stems=a[2:] if back else a[1:]
 ids=set()
 for p in glob.glob('sources/witnesses/*.yaml')+[f'inbox/witnesses/{s}.yaml' for s in stems]:
     d=yaml.safe_load(open(p)) or []

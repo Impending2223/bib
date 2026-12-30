@@ -7535,3 +7535,9 @@ Each awaits a source that gives its time; the book gives none.
 - Undated even to the year, not entered (pp. 3, 5, 9-11): Kennedy on Goulart having had his wife's lover shot (Bradlee, 151); Robert Kennedy to Helms, "You can't trust the Jesuits"; Spalding, Manchester and Rostow on Kennedy's temperament, Smathers on how best to die, "Cook County, Illinois", the Honey Fitz, the pantomimed death at Newport, "best job in the world if it weren't for the Russians", the Vidal horse show (Smathers interview; Vidal, 273; Manchester, *Death of a President*, 121).
 - Undated or before 1960 on the page (pp. 32, 34, 50, 52): Menshikov's Georgetown toast; Khrushchev's "You all went to great schools"; his anger at the German ambassador's inner tube and Bohlen's "little fat friend"; Thompson's sheep-herding joke, milk and crackers, refusal of memoirs; Khrushchev's dressing-down of Thompson at a reception, "letting off steam", the toasting cups and "either way up here or way down there". A source that dates them is needed.
 - The records behind "To check:", chiefly Thompson's cables of Jan. 21, 24 and Feb. 2, 1961, Harriman's memoranda of Nov. 21 and Dec. 14, 1960, and the Estabrook memorandum of Mar. 20, 1961.
+
+## Beschloss, The Crisis Years, pp. 68-210 (Dec. 30, 2026; notes/book-checks/beschlosso-sonnet.md, beschlossb-sonnet.md)
+
+- No year on the page or its note (pp. 70, 84, 100), not entered: Rusk's wire to envoys to stop using "feel" in cables; Ormsby-Gore tutoring Senator Kennedy on the test ban; Kennedy's visits to Florence Smith's New York apartment; his going up the back stairs to her room at Lenox Hill Hospital; Betty Spalding's recollection of that bond.
+- Alexeyev as Khrushchev's channel to Castro (p. 157): no date given.
+- Khrushchev's "if I go with two bombs" remark on praying for peace in a cathedral (p. 176): undated in the text; its source in the notes, p. 743.
