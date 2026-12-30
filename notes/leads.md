@@ -7505,3 +7505,14 @@ Each awaits a source that gives its time; the book gives none.
 ## FRUS 1964-68, documents of May 21-22, 1964 (frus-1964-05-7, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-7-sonnet.md)
 
 - The records named in the documents and their notes and not read are behind "To check:" on their entries and in the witness registry: among them the May 18 Angola paper (XXIV 421 n.2), telegram 2318 from Saigon (I 166 n.4), the Vientiane and Paris telegrams of May 21-22 (XXVIII 56), the Nicosia telegrams (XVI 45-47) and FRUS 1964-68, XI, doc. 34 (the June 16 NSC meeting).
+
+## FRUS May 23-25, 1964 (frus-1964-05-8, Sonnet reader, merged Dec. 30, 2026; notes/book-checks/frus-1964-05-8-sonnet.md)
+
+- The unread records of the footnotes are in the witness registry and behind "To check:" on their entries: among them the Bangkok telegrams of May 21 (POL 27 LAOS), Bundy to Johnson, May 6 (NSF, UAR, vol. I), Chayes to William Bundy, May 21, Rusk to Butler, May 22, and Butler to Rusk, May 23.
+- CINCPAC OPLAN 32-64 (Bundy Files): cal.1963-11-06.vietnam-2.
+- Stevenson's Security Council speech of May 21 (S/PV record; Department of State Bulletin): cal.1964-05-21.cambodia.
+- Souvanna Phouma's statement of May 24, read only through Johnson's letter: cal.1964-05-24.laos-2.
+- The amount of the Soviet credits announced May 24 (XVIII 60), and the joint communiqué in Pravda: cal.1964-05-24.egypt.
+- The "Hairy" project (XXVIII 57 n.7): cal.1964-05-23.laos-3.
+- Helms's China memorandum of May 25 (XXX 32), not declassified: cal.1964-05-25.intelligence-2.
+- XV 43 n.2 dates Bonn telegram 4310 May 10, though the body says the other subjects of May 23 are being reported separately: find the telegram (POL GER W-US): cal.1964-05-23.west-germany.
