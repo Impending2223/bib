@@ -17219,15 +17219,18 @@ entries:
     place: bohemian-grove
     thread: elections-1968
     also: [soviet-union]
-    c: 'The Bohemian Grove, the Lakeside Speech, off the record. Nixon: a world of new leaders and new ideas; trade with the Soviet Union and Eastern Europe, talks at all levels, reciprocity: "I believe in building bridges but we should build only our end of the bridge."{1} Nixon prepares a week in a motel room, John Davies bringing fried chicken for dinner each night, outlines at length and speaks without notes, to a roaring standing ovation; Tower, Kirk and other party power brokers hold that there is no contest with Reagan and that Nixon alone sounds ready to lead.{2}'
+    c: 'The Bohemian Grove, the Lakeside Speech, off the record. Nixon: a world of new leaders and new ideas;{3} trade with the Soviet Union and Eastern Europe, talks at all levels, reciprocity: "I believe in building bridges but we should build only our end of the bridge."{4} Nixon prepares a week in a motel room, John Davies bringing fried chicken for dinner each night, outlines at length and speaks without notes, to a roaring standing ovation; Tower, Kirk and other party power brokers hold that there is no contest with Reagan and that Nixon alone sounds ready to lead.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.nixon-rn]], 284–85; [[w.ambrose-nixon]], vol. 2, 114. [[w.aitken-nixon]], ch. 15 at n.65. Names: Nixon, Davies, Tower, Kirk, Reagan. Check: the day.'
     src:
       c: f8a87120
       rows:
-        - 'w.nixon-rn 284–85: 1'
-        - 'w.ambrose-nixon vol. 2, 114: 1'
+        - 'w.nixon-rn 284–85: 3, 4'
+        - 'w.ambrose-nixon vol. 2, 114: 3, 4'
         - 'w.aitken-nixon ch. 15 at n.65: 2'
-        - 'via w.ambrose-nixon II, 115 n.29: A, B'
+        - 'via w.ambrose-nixon II, 115 n.29: 3'
     tags: [name:nixon-richard-m, a:place:bohemian-grove, a:polity:ussr, name:john-davies, name:tower-john-g, name:kirk-claude-r-jr, name:reagan-ronald]
   - id: cal.1967-07.elections-1968-2
     when: July
@@ -17235,15 +17238,19 @@ entries:
     place: bohemian-grove
     thread: elections-1968
     also: [republican-party]
-    c: 'The Bohemian Grove. Nixon with Reagan and George Murphy, by Nixon''s account: Nixon''s tentative plan to enter the primaries, to run against Johnson only, not other Republicans. Reagan: a favorite son, if he must, for California''s unity; not a candidate in the primaries.{1} Nixon pledges he will not challenge Reagan in California.{2} Reagan confesses surprise, flattery and some concern at the talk about a presidential candidacy.{3}'
+    c: 'The Bohemian Grove. Nixon with Reagan and George Murphy, by Nixon''s account: Nixon''s tentative plan to enter the primaries, to run against Johnson only, not other Republicans.{4} Reagan: a favorite son, if he must, for California''s unity;{5} not a candidate in the primaries.{6} Nixon pledges he will not challenge Reagan in California.{2} Reagan confesses surprise, flattery and some concern at the talk about a presidential candidacy.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
     n: '[[w.nixon-rn]], 285–86; [[w.witcover-resurrection-of-richard-nixon]], 216 (the favorite son); [[w.ambrose-nixon]], vol. 2, 118. Names: Nixon, Reagan, Murphy, Johnson. Check: the day.'
     src:
       c: 8a47b9c9
       rows:
-        - 'w.nixon-rn 285–86: 1'
+        - 'w.nixon-rn 285–86: 4, 5, 6'
         - 'w.witcover-resurrection-of-richard-nixon 216: 2'
-        - 'w.ambrose-nixon vol. 2, 118: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 118 n.1: C, F'
+        - 'w.ambrose-nixon vol. 2, 118: 4, 5, 6, 2, 3'
+        - 'via w.ambrose-nixon II, 118 n.1: 5, 3'
     tags: [name:nixon-richard-m, name:reagan-ronald, name:murphy-george, name:johnson-lyndon-b, a:place:bohemian-grove, a:place:california]
   - id: cal.1967-07.democratic-party
     when: July, end
@@ -19199,7 +19206,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 121: 1, 2'
         - 'w.ambrose-nixon vol. 2, 121–22: 3'
-        - 'via w.ambrose-nixon II, 121 n.9: B, C'
+        - 'via w.ambrose-nixon II, 121 n.9: 2'
     tags: [name:nixon-richard-m, name:witcover-jules]
   - id: cal.1967-07.elections-1968-nixon-7
     when: July

@@ -1,0 +1,86 @@
+# Entries whose source rows are still in letters (Dec. 29, 2026)
+
+`tools/witnesses/letters_to_numbers.py` left these. The first list's claim maps were made against an earlier line: map each again (`notes/guide/reading.md`, the claim map), then run the script. The second list's rows could not be put on numbers without a source losing words: by hand.
+
+## Stale maps (72)
+- cal.1960-01-09.governors-la
+- cal.1960-01-26.defense
+- cal.1960-01-27.republican-party-2
+- cal.1960-06-28.specials
+- cal.1960-07-10.elections-1960-3
+- cal.1960-07-11.elections-1960-3
+- cal.1960-07-14.elections-1960
+- cal.1960-07-15.elections-1960-los-angeles-13
+- cal.1960-07-19.elections-1960-2
+- cal.1960-07-25.elections-1960-chicago-2
+- cal.1960-07-27.elections-1960-chicago-6
+- cal.1960-08-26.elections-1960-kennedy
+- cal.1960-09-02.elections-1960-kennedy-4
+- cal.1960-09-03.elections-1960-kennedy-2
+- cal.1960-09-05.elections-1960
+- cal.1960-09-05.elections-1960-religion
+- cal.1960-09-07.elections-1960
+- cal.1960-09-07.press-and-broadcasting
+- cal.1960-09-07.elections-1960-religion
+- cal.1960-09-08.elections-1960-kennedy-13
+- cal.1960-09-09.elections-1960-religion
+- cal.1960-09-12.elections-1960
+- cal.1960-09-25.opinion
+- cal.1960-09-25.elections-1960-kennedy
+- cal.1960-09-26.soviet-union-un
+- cal.1960-09-26.elections-1960
+- cal.1960-09-26.elections-1960-5
+- cal.1960-09-26.elections-1960-debates-7
+- cal.1960-09-27.elections-1960-2
+- cal.1960-09.goldwater
+- cal.1960-10-01.elections-1960-kennedy-4
+- cal.1960-10-02.elections-1960-kennedy-5
+- cal.1960-10-07.elections-1960-debates-3
+- cal.1960-10-10.elections-1960-2
+- cal.1960-10-13.elections-1960-2
+- cal.1960-10-16.elections-1960
+- cal.1960-10-18.elections-1960-4
+- cal.1960-10-25.elections-1960-5
+- cal.1960-11-06.elections-1960-3
+- cal.1960-11-08.elections-1960-chicago
+- cal.1960-11-08.elections-1960-25-2
+- cal.1960-12.elections-1960-nixon-2
+- cal.1961-02.republican-party-2
+- cal.1961-04-20.cuba-bay-of-pigs
+- cal.1962-10-01.elections-1962-4
+- cal.1963-04.republican-party
+- cal.1963-11-22.assassination-20
+- cal.1963-11-23.assassination-5
+- cal.1964-01-09.elections-1964-2
+- cal.1964.republican-party
+- cal.1964-03-06.amendments
+- cal.1964-03-11.elections-1964-primaries
+- cal.1964-04.vietnam-8
+- cal.1964-04.elections-1964-5
+- cal.1964-06.elections-1964
+- cal.1964-08.elections-1964
+- cal.1964-08.elections-1964-goldwater-2
+- cal.1964-11-05.republican-party
+- cal.1964-11.cuba-bay-of-pigs-2
+- cal.1964-11.republican-party-12
+- cal.1965-04.soviet-union-6
+- cal.1965-10-28.republican-party
+- cal.1966.elections-1966-18
+- cal.1966.elections-1966-31
+- cal.1966-05.republican-party
+- cal.1966-06.students-2
+- cal.1966-08.vietnam
+- cal.1966-11-03.elections-1966
+- cal.1966-11-06.elections-1966-2
+- cal.1967-04-17.vietnam
+- cal.1967.elections-1968-nixon-2
+- cal.1968-06-04.elections-1968-nixon
+
+## By hand (7)
+- cal.1960-04-26.elections-1960
+- cal.1960-04-27.elections-1960
+- cal.1960-05-03.elections-1960
+- cal.1960-05-10.elections-1960
+- cal.1960-05.elections-1960-2
+- cal.1960-11-03.elections-1960-kennedy-6
+- cal.1961-01-19.laos

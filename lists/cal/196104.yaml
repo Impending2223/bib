@@ -10347,7 +10347,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 1009 n.7, 1011 n.14: 1, 2, 3, 4'
         - 'w.gellman-president-and-the-apprentice 555–56: 6'
         - 'w.ddf-1962 II, no. 206, 579 n.1: ?'
-        - 'via w.gellman-president-and-the-apprentice 556 n.45: G'
+        - 'via w.gellman-president-and-the-apprentice 556 n.45: 6'
     tags: [name:castro-fidel, a:place:bay-of-pigs, a:place:san-blas]
   - id: cal.1961-04-17.cuba-bay-of-pigs-54
     when: Apr. 17
@@ -13083,19 +13083,25 @@ entries:
     also: [republican-party]
     follows:
       - cal.1961-04-19.cuba-2
-    c: 'Washington, Nixon''s house, after 7:30 p.m., by Nixon''s account. Allen Dulles, come to brief him for a speech: "Everything is lost. The Cuban invasion is a total failure." Two of the three air strikes canceled at the last. Dulles: he should have told the President "that we must not fail"; "It was the greatest mistake of my life."{1} Nixon had asked for and been granted the briefing for the speeches of his tour. Offered a drink, Dulles answers, "I certainly would—I really need one. This is the worst day of my life!" He blames Kennedy''s last-minute cancellation of the air strikes the CIA counted on to knock out Castro''s air force, and says he should have told the President "that we must not fail," and came very close to doing so.{2} By Nixon''s article of 1964, Dulles says: "This is the worst day of my life!"{3}'
+    c: 'Washington, Nixon''s house, after 7:30 p.m., by Nixon''s account. Allen Dulles, come to brief him for a speech: "Everything is lost. The Cuban invasion is a total failure." Two of the three air strikes canceled at the last.{6} Dulles: he should have told the President "that we must not fail";{7} "It was the greatest mistake of my life."{8} Nixon had asked for and been granted the briefing for the speeches of his tour.{4} Offered a drink, Dulles answers, "I certainly would—I really need one. This is the worst day of my life!" He blames Kennedy''s last-minute cancellation of the air strikes the CIA counted on to knock out Castro''s air force, and says he should have told the President "that we must not fail," and came very close to doing so.{5} By Nixon''s article of 1964, Dulles says: "This is the worst day of my life!"{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '1'
+      '7': '1'
+      '8': '1'
     n: '[[w.nixon-rn]], 232–33; [[w.ambrose-nixon-1987]], 631–32; [[w.gellman-president-and-the-apprentice]], 558–59 (the Allen Dulles visit the evening of Apr. 19); [[w.farrell-richard-nixon]], 303 (the Bay of Pigs); [[w.black-richard-m-nixon]], 429 (Dulles''s briefing and Tricia''s message). After the beachhead fell: [[w.nixon-rn]], 232–33. To check: [[w.nixon-rn]], 233 (cited by [[w.ambrose-nixon-1987]], 632 n.20). See [[cal.1960-03-17.cuba]]. Names: Nixon, Dulles, Kennedy.'
     src:
       c: 2d72d677
       rows:
-        - 'w.nixon-rn 232–33: 1'
-        - 'w.ambrose-nixon-1987 631–32: 2'
+        - 'w.nixon-rn 232–33: 6, 7, 8'
+        - 'w.ambrose-nixon-1987 631–32: 4, 5'
         - 'w.gellman-president-and-the-apprentice 558–59: 3'
         - 'w.farrell-richard-nixon 303: ?'
         - 'w.black-richard-m-nixon 429: ?'
-        - 'via w.ambrose-nixon-1987 633 n.23: G, H'
-        - 'via w.gellman-president-and-the-apprentice 559 n.54: I'
-        - 'via w.black-richard-m-nixon 430 n.64: D, F'
+        - 'via w.ambrose-nixon-1987 633 n.23: 5'
+        - 'via w.gellman-president-and-the-apprentice 559 n.54: 3'
+        - 'via w.black-richard-m-nixon 430 n.64: 7, 4'
     tags: [name:nixon-richard-m, name:dulles-allen-w, name:kennedy-john-f, a:place:washington, a:polity:cu]
     time_range:
       - 1961-04-20T00:30Z
@@ -14085,7 +14091,7 @@ entries:
         - 'w.ambrose-nixon-1987 632–33: 3'
         - 'w.aapd-1961 no. 162, 724 n.16: 4'
         - 'w.hsca-final-report 105: 1, 5, 2, 3, 4'
-        - 'via w.ambrose-nixon-1987 633 n.23: D'
+        - 'via w.ambrose-nixon-1987 633 n.23: 3'
     tags: [name:kennedy-john-f, a:polity:cu, a:polity:us]
     time_range:
       - 1961-04-20T17:00Z
@@ -14211,7 +14217,7 @@ entries:
         - 'w.ambrose-nixon-1987 632: 2'
         - 'w.gellman-campaign-of-the-century xvii: ?'
         - 'w.aitken-nixon ch. 14 at n.68: ?'
-        - 'via w.ambrose-nixon-1987 633 n.23: D'
+        - 'via w.ambrose-nixon-1987 633 n.23: 2'
     tags: [name:nixon-richard-m, name:tricia-nixon, name:kennedy-john-f]
     time_range:
       - 1961-04-20T11:00Z
@@ -14391,15 +14397,18 @@ entries:
     date: '1961-04-20'
     place: washington
     thread: cuba-bay-of-pigs
-    c: 'The South Lawn, Thursday morning. Kennedy with Sorensen, "a depressed and lonely man": a speech to the editors that afternoon and talks with every Republican leader planned. Privately: many of the leaders most anxious to see Castro removed were the first to assail the United States. By Sorensen''s account.{1} Kennedy asks him, "How could I have been so stupid to let them go ahead?"; Sorensen assures him he could never be thought stupid.{2}'
+    c: 'The South Lawn, Thursday morning. Kennedy with Sorensen, "a depressed and lonely man": a speech to the editors that afternoon and talks with every Republican leader planned. Privately: many of the leaders most anxious to see Castro removed were the first to assail the United States. By Sorensen''s account.{1} Kennedy asks him, "How could I have been so stupid to let them go ahead?";{3} Sorensen assures him he could never be thought stupid.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.sorensen-kennedy]], 308; [[w.sorensen-counselor]], 316–17 (Sorensen''s account, written in 2008: their first real talk of the operation, after its failure, walking the White House driveway behind the West Wing; Kennedy "anguished and fatigued": "How could I have been so far off base? All my life I have known better than to depend on the experts. How could I have been so stupid, to let them go ahead?"; "the worst week of his public life"; not the day, the South Lawn, the speech or the Republican leaders); [[w.gellman-president-and-the-apprentice]], 556. Check: Gellman, 556, puts the words to Sorensen on Apr. 18, the day of the meeting with Gore. To check: Sorensen, *Kennedy*, 294 (cited by [[w.gellman-president-and-the-apprentice]], 556). See [[cal.1961-04-20.cuba]]. Names: Kennedy, Sorensen, Castro.'
     src:
       c: 514eb5e0
       rows:
         - 'w.sorensen-kennedy 308: 1'
         - 'w.sorensen-counselor 316–17: ?'
-        - 'w.gellman-president-and-the-apprentice 556: 2'
-        - 'via w.gellman-president-and-the-apprentice 556 n.44: E'
+        - 'w.gellman-president-and-the-apprentice 556: 3, 4'
+        - 'via w.gellman-president-and-the-apprentice 556 n.44: 3'
     tags: [name:kennedy-john-f, name:sorensen-theodore-c, name:castro-fidel, a:polity:us]
   - id: cal.1961-04-20.school-aid
     when: Apr. 20
@@ -15035,17 +15044,21 @@ entries:
     thread: cuba-bay-of-pigs
     also: [laos]
     part_of: cal.1961-04-20.cuba-bay-of-pigs
-    c: 'Kennedy curses his advisers: "I was assured by every son of a bitch I checked with—all the military experts and the CIA—that the plan would succeed"; Nixon thinks he feels himself "the innocent victim." Nixon offers justifications, protecting Americans in Cuba and defending Guantanamo; Khrushchev would "probe and prod" but back down, so act in Cuba and Laos, which Nixon will support "to the hilt" and "never make that a political issue." Kennedy urges him to write a book: "every public man should write a book at some time in his life."{1} Pacing the Oval Office, Kennedy curses the CIA, the Chairman of the Joint Chiefs and his own staff; Nixon heads his notes of the talk: "He said ''shit'' six times!"{2} Nixon dismisses the risk that Khrushchev would move on Berlin.{3}'
+    c: 'Kennedy curses his advisers: "I was assured by every son of a bitch I checked with—all the military experts and the CIA—that the plan would succeed"; Nixon thinks he feels himself "the innocent victim." Nixon offers justifications, protecting Americans in Cuba and defending Guantanamo;{4} Khrushchev would "probe and prod" but back down, so act in Cuba and Laos, which Nixon will support "to the hilt" and "never make that a political issue."{5} Kennedy urges him to write a book: "every public man should write a book at some time in his life."{6} Pacing the Oval Office, Kennedy curses the CIA, the Chairman of the Joint Chiefs and his own staff; Nixon heads his notes of the talk: "He said ''shit'' six times!"{2} Nixon dismisses the risk that Khrushchev would move on Berlin.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
     n: '[[w.ambrose-nixon-1987]], 632–33, 637; [[w.gellman-president-and-the-apprentice]], 559 (the pretext for invasion that Kennedy rejects); [[w.aitken-nixon]], ch. 14 at n.69. [[w.black-richard-m-nixon]], 430, 431. To check: Nixon, notes of conversation with Kennedy, Apr. 20, 1961, Box 33 (cited by [[w.aitken-nixon]], ch. 14 nn.69, 74). Names: Kennedy, Nixon, Khrushchev.'
     src:
       c: b15c1bde
       rows:
-        - 'w.ambrose-nixon-1987 632–33, 637: 1'
+        - 'w.ambrose-nixon-1987 632–33, 637: 4, 5, 6'
         - 'w.gellman-president-and-the-apprentice 559: ?'
         - 'w.aitken-nixon ch. 14 at n.69: 2'
-        - 'via w.ambrose-nixon-1987 634 n.26: D'
-        - 'via w.ambrose-nixon-1987 637 n.44: E'
-        - 'w.black-richard-m-nixon 430, 431: 1, 3'
+        - 'via w.ambrose-nixon-1987 634 n.26: 5'
+        - 'via w.ambrose-nixon-1987 637 n.44: 6'
+        - 'w.black-richard-m-nixon 430, 431: 4, 5, 6, 3'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:khrushchev-nikita-s, a:polity:cu, a:polity:la, ok:note-substance, a:place:berlin]
     aliases: [cal.1961-04-20.cuba-bay-of-pigs-23]
     time_range:
@@ -16445,7 +16458,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d258: 3'
         - 'w.aapd-1961 no. 164, 738 n.10: 1, 2, 3'
         - 'w.gellman-president-and-the-apprentice 558: 4'
-        - 'via w.gellman-president-and-the-apprentice 558 n.51: J, K'
+        - 'via w.gellman-president-and-the-apprentice 558 n.51: 4'
     tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:taylor-maxwell, name:kennedy-robert-f, name:dulles-allen-w, name:burke-arleigh-a, a:place:camp-david, a:polity:cu]
     aliases: [cal.1961-04-22.cuba-bay-of-pigs-7]
     time_range:
@@ -18799,14 +18812,17 @@ entries:
     when: Apr. 25
     date: '1961-04-25'
     thread: republican-party
-    c: Eisenhower writes Nixon that he does not want to meddle and is embarrassed to raise it, but "a number of substantial contributors to your campaign have told me that they have received no word of thanks from you"; contributions support a cause rather than a man, "even though in principle I realize that this should not be necessary," he has written hundreds of such letters himself. Over the next months Nixon gets out dozens, finishing only a full year after the election.{1} Nixon signs 160,000 letters of thanks to campaign workers and answers thousands of personal letters.{2}
+    c: Eisenhower writes Nixon that he does not want to meddle and is embarrassed to raise it, but "a number of substantial contributors to your campaign have told me that they have received no word of thanks from you"; contributions support a cause rather than a man, "even though in principle I realize that this should not be necessary," he has written hundreds of such letters himself.{3} Over the next months Nixon gets out dozens, finishing only a full year after the election.{4} Nixon signs 160,000 letters of thanks to campaign workers and answers thousands of personal letters.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.ambrose-nixon-1987]], 627–28; [[w.black-richard-m-nixon]], 423. To check: DE to RN, Apr. 25, 1961, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 627 n.5); RN to Bruce Barton, Sept. 15, 1961, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 628 n.6). Names: Eisenhower, Nixon. Check: the day; Ambrose says April, note 5 is of Apr. 25. Check: the quotation "even though in principle I realize" against the letter.'
     src:
       c: d2066411
       rows:
-        - 'w.ambrose-nixon-1987 627–28: 1'
-        - 'w.black-richard-m-nixon 423: 1, 2'
-        - 'via w.ambrose-nixon-1987 627 n.5: A, B'
+        - 'w.ambrose-nixon-1987 627–28: 3, 4'
+        - 'w.black-richard-m-nixon 423: 3, 4, 2'
+        - 'via w.ambrose-nixon-1987 627 n.5: 3'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1961-04-25.testing-4
     when: Apr. 25
