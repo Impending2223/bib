@@ -7568,3 +7568,17 @@ Open questions:
 
 - XXIII, doc. 107: who the two unnamed identities are.
 - cal.1962-01-24.foreign-aid-5 to -10: the identification of "Hansen", "Ioanes" and "Kaplan" (FRUS 1961–63, IX, doc. 194; not in the volume's list of persons).
+
+## FRUS documents of Jan. 26-27, 1962 (frus-1962-01-10; notes/book-checks/frus-1962-01-10-sonnet.md)
+
+Sources not reached:
+
+- The records these documents name and do not print are witness rows with `read: false`; none read.
+- XXIII, doc. 223: item 1 and items 3-13 of Kaysen's memorandum of Jan. 28 are not printed (Kennedy Library, National Security Files, Meetings and Memoranda, Staff Memos, Kaysen; `cal.1962-01-28.west-new-guinea`).
+- Stevenson's statement in the Security Council, Department of State *Bulletin*, Feb. 19, 1962, 304, not read (`cal.1962-01-30.congo-2`).
+
+Open questions:
+
+- XXIV, doc. 279 n.2 gives Bangkok telegram 1079 as Jan. 28, but the Jan. 27 instruction cites it (`cal.1962-01-28.laos`).
+- XXIII, doc. 223 dates Djakarta telegram 1297 Jan. 5 in the text and Jan. 24 in the note (`cal.1962-01-28.west-new-guinea`).
+- XXIV, doc. 281 n.3 gives "Kuznetzov" alone; taken as Vasily V. Kuznetsov (`cal.1962-01-29.laos`).
