@@ -140,3 +140,17 @@ def test_parts(what, kind, date, want):
 def test_a_span_of_days():
     assert D.day("1960-03-23/1960-04-02") == "Mar. 23–Apr. 2, 1960" and D.day("1962-07-03/1962-07-05") == "July 3–5, 1962"
     assert D.day("1961-12-30/1962-01-02") == "Dec. 30, 1961–Jan. 2, 1962"
+
+
+def test_no_document_from_a_man_to_himself():
+    import csv
+    seen = {}
+    for f in ("rows", "rows-fixed"):
+        with open(os.path.join(ROOT, "sources", "printed-docs", f + ".tsv"), encoding="utf-8") as h:
+            seen.update({r["key"]: r for r in csv.DictReader(h, delimiter="\t", quoting=csv.QUOTE_NONE)})
+    assert not [k for k, r in seen.items() if r["by"] and r["by"] == r["to"] and not r["by"].endswith("|@")]
+
+
+def test_two_of_one_surname_by_their_full_names():
+    r = D.row("frus1961-63v10/d157")
+    assert D.tail(r) == "Robert F. Kennedy to John F. Kennedy, Apr. 19, 1961"

@@ -83,7 +83,7 @@ NAME = r"(?:(?:[A-Z][\w'’.-]*|de|van|von|al-?\w*|bin|U|el|du|der|den|la|le|ben
 
 def text(x):
     x = re.sub(r"<sup.*?</sup>", "", x or "", flags=re.S)
-    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", x))).replace("­", "").strip()
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", x))).replace("­", "").replace("ʼ", "’").strip()
 
 
 def docs():
@@ -870,6 +870,9 @@ def row(ppl, key, heading, date, h):
         n = next(filter(None, n.groups())) if n else ""
         if n and not re.match(r"(?:" + "|".join(MONTHS) + r"|No|Para|Part|Page|Section) \d{1,2}$", n) and not (n.isdigit() and int(n) < 3):
             r["no"] = n.replace("–", "-")
+    if r["by"] and r["by"] == r["to"] and not r["by"].endswith("|@"):      # two of one name read as one man: Robert Kennedy to the President
+        r["by"] = ""
+        doubt.append("by")
     r["sure"] = " ".join(doubt)
     return r
 

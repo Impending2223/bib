@@ -210,8 +210,22 @@ def head(r):
     return k + end
 
 
+def _apart(r):
+    """The row with two people of one surname by their full names: "Robert F. Kennedy to John F. Kennedy"."""
+    full = {}
+    for c in ("by", "to", "parties"):
+        for t in _toks(r[c]):
+            if t[2] not in ("@", "+"):
+                full.setdefault(t[1], set()).add(t[0])
+    two = {k for k, v in full.items() if len(v) > 1}
+    if not two:
+        return r
+    return dict(r, **{c: "; ".join("|".join((t[0], t[0] if t[1] in two and t[2] not in ("@", "+") else t[1], t[2])) for t in _toks(r[c])) for c in ("by", "to", "parties")})
+
+
 def tail(r):
     """The later citation as far as the volume."""
+    r = _apart(r)
     k, no, by, to = r["kind"], r["no"], _names(r["by"], 1), _names(r["to"], 1)
     d = undated(r)
     end = f", {d}" if d else ""
@@ -263,7 +277,7 @@ def filed(text, house=None):
     """A file with its archive, and its collection or record group, as marks (STYLE 7). house: the archive of a series that
     names it once for all its documents."""
     arch, coll, forms = archives()
-    t = re.sub(r"\s+", " ", (text or "").strip(" .,;"))
+    t = re.sub(r"\s+", " ", (text or "").replace("ʼ", "’").strip(" .,;"))
     if not t:
         return ""
     who = None
