@@ -1021,3 +1021,31 @@ The list: the units of these pages that are neither told, already in, nor among 
 - p. 474: Ethel Kennedy's daily comfort through the fatal illness of McCone's wife: no date on the page.
 - p. 478: Hunt says Bissell offered him Task Force W and he declined: no year on the page (Hunt, *Give Us This Day*).
 - p. 495: Giancana under heavy FBI surveillance, his message to Robert Kennedy by Charles English, his suit and the judge's order, immunity, contempt, prison, Cuernavaca; "I'm working for the government" to Edward Bennett Williams: no year on the page (Gage, *New York Times*, Apr. 13-14, 1976).
+
+### Fifth run, second batch (pp. 501-524)
+
+| old rows | page | what came of them |
+|---|---|---|
+| 317 | 501 | new `cal.1962.soviet-union-8` (the ambassadorship, Kohler); the President's word added to `cal.1962-01-19.robert-kennedy-2`; cited to `cal.1962-01-18.soviet-union-2`, `cal.1962-06-14.soviet-union` |
+| 364 | 501 | new `cal.1962-06-09.soviet-union` (Za Rubezhom) |
+| 627 | 502 | new `cal.1962-10-24.soviet-union`, `cal.1963-11.cuba-3` (Castro to Daniel); Mikoyan added to `cal.1962-10-04.soviet-union` |
+| 316 | 507 | already in (`cal.1962-10-17.missile-crisis-2`, cited); new `cal.1962-10-31.missile-crisis-3`, `cal.1969.missile-crisis`, `cal.1969-02.missile-crisis`; added to `cal.1962-10-16.missile-crisis-3` and (Rusk, Feb. 27, 1965) `cal.1965-02-27.robert-kennedy`; cited to `cal.1962-10.missile-crisis-4`, `cal.1962-12.missile-crisis` |
+| 628 | 512 | new `cal.1962-10-14.missile-crisis-warnings` (Bundy), `cal.1962-10.missile-crisis-7` |
+| 630 | 516-18 | the calls were already in: words added to `cal.1962-10-24.missile-crisis-diplomacy` and `cal.1962-10-25.missile-crisis-diplomacy-3`; new `cal.1962-10-24.missile-crisis-11`, `cal.1962-10-23.missile-crisis-22`, `cal.1966.missile-crisis`, `cal.1969.missile-crisis-2` |
+| 451 | 524 | new `cal.1962-10-29.missile-crisis-settlement-5`, `cal.1962-11-30.missile-crisis-settlement-2`, `cal.1962-10-28.cuba-2`, `cal.1967.cuba-2`, `cal.1962-11.missile-crisis-settlement-3`, `cal.1968.missile-crisis-settlement`; cited to `cal.1962-10-28.missile-crisis`, `cal.1962-10-29.missile-crisis-settlement` |
+
+Every "a duplicate of" and same-day or same-month entry patch-check named for these was looked at (the opening of its line) and is distinct: `cal.1962.soviet-union`, `-3`, `-6`, `-7`, `.testing`, `-3`; `cal.1963-11.cuba`, `-2`; `cal.1962-10-31.europe-and-the-alliance-5`, `.missile-crisis-2`; the `cal.1962-10.`, `1962-10-23.`, `-24.`, `-28.` and `-29.` missile-crisis, cuba and other entries it lists; `cal.1962-11-30.missile-crisis-settlement`, `.oil`, `.robert-kennedy`; the `cal.1962-11.` entries; `cal.1965.press-and-broadcasting-2`; `cal.1967.cuba`. New people rows: `n-karev`, `michel-tatu`, `lee-lockwood`, `jean-daniel`.
+
+### Passed over (second batch; same method)
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 507 | 1972 | Taylor, "a twofold hawk from start to finish" | outside the span |
+| 507 | 1971-04-08 | Acheson to Kenneth Harris | outside the span |
+| 512 | 1970-12, 1972 | Khrushchev's memoirs on why he sent the missiles; R. J. Walton's judgment | outside the span |
+| 517-18 | 1976 | Bernstein's argument that the deadline had passed | outside the span |
+
+### Leads (second batch)
+
+- p. 501: Bolshakov to Salinger on a rainy night, "Every man has his Russian, and I'm yours": no date on the page (Salinger, *With Kennedy*).
+- p. 517: Ronald Steel's argument on the deadline ("Endgame", in *Imperialists and Other Heroes*): the page gives no date; the first printing to be found.
