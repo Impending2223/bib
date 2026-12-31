@@ -37,6 +37,14 @@ def test_the_claim_map_and_other_data_show_nothing():
     assert P.modes(OLD, new(src={"rows": ["x"]}, tags=["topic:cuba"])) is None
 
 
+def test_a_record_a_row_brings_is_shown(monkeypatch):
+    brings = lambda s, e: ([("x.1", "Bundy to Johnson, Feb. 7, 1965")] if e.get("src") else [], [])  # noqa: E731
+    monkeypatch.setattr(P.footnotes, "unread", brings)
+    m = P.modes(OLD, new(src={"rows": ["via x.1: all"]}), object())
+    assert (m["grey"], m["underline"], m["strike"]) == (True, False, False)
+    assert P.modes(OLD, new(tags=["topic:cuba"]), object()) is None
+
+
 def test_marks_on_rendered_words():
     before = '<li><span class="c">Planes strike three fields.</span></li>'
     after = '<li><span class="c">Planes strike <i>four</i> fields. Now.</span></li>'

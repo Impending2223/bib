@@ -173,6 +173,10 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     from . import docnumber                        # C9: a document's form and number go in the cite (docnumber.py)
     if number:
         out.append((WARN, number, docnumber.RULE))
+    from . import documents                        # what the template needs of a cited document (documents.py, STYLE 1)
+    for key, what in documents.lacking(series, e):
+        out.append((WARN, f"{key}: its row lacks {' and '.join(what)} (notes/guide/documents.md; put right in "
+                          "sources/printed-docs/rows-fixed.tsv)", "doc-row"))
     if unformed:                                   # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f in unformed)
                           + " not in the stored forms (page ranges, day spans, bill numbers, title case): "

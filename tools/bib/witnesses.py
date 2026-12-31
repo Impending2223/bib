@@ -20,6 +20,16 @@ A witness:
       from: [{of: x.…, kind: recollection}]     # upstream edges (EDGES); none: a root, which says why in `open`
       open: closed archive                      # OPEN: why the branch ends here
       copies: [FRUS 1964–68, II, doc. 84]       # a copy the series can read (FRUS, the Papers, a recording, a scan)
+      doc: telegram                             # what the citation prints it as, where `kind` is too broad (the template,
+      no: '1108'                                # notes/guide/documents.md, "The row"; tools/bib/documents.py, STYLE 9): its
+      by: [name:grewe-wilhelm]                  # number, writers, recipients (`name:` tags, or the words: "the Department
+      to: [the Foreign Office]                  # of State"), the two sides of a conversation, a meeting's body, the
+      parties: [name:rusk-dean, U Thant]        # document's own title and its English, the post it was sent from, and
+      body: National Security Council           # whether it bears no date. With none of these, `what` is printed as it
+      title: ...                                # stands, or as tools/witnesses/parts.py reads it
+      translation: ...
+      post: Washington
+      undated: true
       read: false                               # read and cited as an entry's primary record
       local: prc                                # a printing that circulated in that polity only (R27: a Red Guard
                                                 # tabloid, poster, leaflet, faction's compilation): public there alone
@@ -282,6 +292,10 @@ def problems(series):
         for k, allowed in (("form", FORMS), ("made", MADE), ("open", OPEN)):
             if r.get(k) is not None and r[k] not in allowed:
                 errors.append((at, f"{k} {r[k]!r} not in {sorted(allowed)}"))
+        for k in ("by", "to", "parties"):          # the template's fields (documents.py, STYLE 9)
+            for x in store.as_list(r.get(k) or []):
+                if not isinstance(x, str) or x.startswith("name:") and not re.match(r"name:[a-z0-9-]+$", x):
+                    errors.append((at, f"{k} {x!r}: a `name:` tag, or the words"))
         for f in r.get("from") or []:
             if f.get("kind") not in EDGES:
                 errors.append((at, f"edge kind {f.get('kind')!r} not in EDGES"))

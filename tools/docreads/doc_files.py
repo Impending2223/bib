@@ -55,6 +55,9 @@ ENDS = re.compile(r"\.\]? (?=" + CLASS + r"(?:[;.,\]]|$| [A-Za-z]+[;.,\]]| (?:ma
                   r"According|Attached|Initialed|Repeated|Received|Transmitted|Handwritten|Undated|Dated|Typed|Extracts?|Written|"
                   r"Signed|Marked|There|For |Rusk|McGeorge|Bundy|Kennedy (?:saw|initial|approv)|Johnson (?:saw|initial|approv)|"
                   r"Published|Reprinted|See |Another|Text|Priority|Immediate|Niact|Flash|Exdis|Nodis|Limdis|Presidential Handling)\b)")
+SAYS = r"(?:was|were|is|are|reads|indicates?|enclosed|submitted|spoke|asked|suggests?|appears?|initials)"
+LEFT = re.compile(r"[.,:]? (?:Literally |Top )?(?:Secret|secret|Eyes Only|Confidential|Limited Official Use)(?=$|[;:/.-]| Drafted| Official-Informal).*$|(?<=[.”]) (?:Cabinet Paper|Co-drafted|Drafted)\b.*$|"
+                  r"(?<=[a-z0-9)”])\. (?=[A-Z][^.:]*? " + SAYS + r"\b).*$", re.S)
 GAPS = [("withheld", re.compile(r"\[[^\[\]]{0,160}?not declassified[^\[\]]{0,80}?\]|\[(?:text|name|names) deleted\]|\[Identity \d+\]|"
                                 r"\[This \w+ has not been declassified[^\[\]]*\]")),
         ("passages", re.compile(r"\[(?:Here follow|Omitted here|Here is omitted|Here (?:the|a) |The remainder|Remainder of)[^\[\]]{0,300}?\]?"))]
@@ -77,6 +80,10 @@ def parts(t):
     return head, plain(re.sub(r"<sup.*?</sup>", "", body, flags=re.S)), notes
 
 
+HOUSES = re.compile(r"(?:(?<=\. )|(?<=^))(?:DOS|DOD|NARA|WNRC|NDU|CIA|OSD|JCS|USUN|USAMHI|NYFRC|Department of|Central Intelligence|National|Washington National|Naval|Center|Library|Yale|Princeton|Columbia|"
+                    r"Eisenhower|Kennedy|Johnson|Truman|Seaborg|U\.S\. Army|Harriman|University|Hoover|Minnesota|Michigan)\b(?=[^.]*(?:Files?|Library|Papers|Records?|RG|Center|CF|INR|Lot|Office|S/S|University|Project))")
+
+
 def file_of(note):
     """(the file, whether its end was found) from a source note's text."""
     m = re.match(r"\[?Source: ?", note)
@@ -84,12 +91,29 @@ def file_of(note):
         m = re.search(r"\b\d+ pp?\.,? (?=[A-Z][A-Za-z.]+)", note)
         if not m:
             return "", False
-        return note[m.end():].strip().rstrip(".]"), True
+        f = note[m.end():].strip().rstrip(".]")
+        last = [x.start() for x in HOUSES.finditer(note)]         # a summary of the paper may stand between
+        if last and not HOUSES.match(f):
+            f = note[last[-1]:].strip().rstrip(".]")
+        return (f, True) if HOUSES.match(f) else ("", False)
     t = note[m.end():]
+    s = re.search(r"\. \d+ pp?\.,? (?=[A-Z])", t)            # a supplement's: what the paper is, then its pages, then the file
+    if s and not HOUSES.match(t):
+        f = t[s.end():].strip().rstrip(".]")
+        return (f, True) if HOUSES.match(f) else ("", False)
+    t = re.sub(r"(?<=\d)\.(?=(?:Top Secret|Secret|Confidential|Unclassified|Limited)\b)", ". ", t)
+    t = re.sub(r"(?<=Administration) (?=RG \d)", ", ", t)
+    t = re.sub(r"(?<=\d),(?=[A-Z])", ", ", re.sub(r"Files:(?=[A-Z])", "Files: ", t))
+    t = re.sub(r"(?<=[A-Z\d]) (?=(?:Top Secret|Secret|Confidential|Limited Official Use|Unclassified)[;.])", ". ", t)    # "S VIET Confidential; Priority"
     e = ENDS.search(t)
-    if e:
-        return t[:e.start()].strip().rstrip("."), True
-    return t.strip().rstrip(".]"), not re.search(r"[a-z)]\. [A-Z]", t)
+    f, end = (t[:e.start()], True) if e else (t, not re.search(r"[a-z)]\. [A-Z]", t))
+    f = f.strip().rstrip(".")
+    g = re.sub(r"(?:[.,;] Official[–-]Informal|\. The \w+ \w+ is)$", "", LEFT.sub("", f).strip().rstrip(".,;"))              # what the rule above leaves of the classification, or of a sentence about the copy
+    if len(g) < 8 and (last := [x.start() for x in HOUSES.finditer(t)]):        # "Top Secret. 5 pp. Kennedy Library, ..."
+        g = re.split(r"\. \d+ pages? ", t[last[-1]:])[0].strip().rstrip(".]")
+    if g != f:
+        f, end = g, True
+    return f if end or f.count("[") >= f.count("]") and f.count("]") else f.rstrip("]"), end
 
 
 def heading_only(note, body):
@@ -100,18 +124,19 @@ def frus():
     vols = collections.defaultdict(dict)
     for f in sorted(glob.glob(os.path.join(ROOT, "sources", "frus-text", "*.json.xz"))):
         for k, t in json.load(lzma.open(f))["docs"].items():
-            v, d = re.match(r"frus:(\S+)/d(\d+)$", k).groups() if re.match(r"frus:(\S+)/d(\d+)$", k) else (None, None)
-            if v:
-                vols[v][int(d)] = t
+            m = re.match(r"frus:(\S+)/(?:d(\d+)|(\w+_d(\d+)))$", k)    # "cr_d28": the supplement numbered by country
+            if m:
+                vols[m[1]][(m[3] or "").split("_d")[0], int(m[2] or m[4])] = t
     for v in sorted(vols):
         last = (None, "")
-        for d in sorted(vols[v]):
-            head, body, notes = parts(vols[v][d])
+        for part, d in sorted(vols[v]):
+            head, body, notes = parts(vols[v][part, d])
+            name = f"{part}_d{d}" if part else str(d)
             if re.search(r"\bEditorial Note\b", head):
                 continue
             sup = "Supp" in v
             src = next((n for n in notes if re.match(r"\[?Source:", n)), notes[0] if sup and notes else "")
-            own = re.search(r"\[(Source: [^\[\]]+?)\]?$", body) if not src else None    # withheld whole: the note is the text
+            own = re.search(r"\[(Source: (?:[^\[\]]|\[[^\[\]]*\])+?)\]?$", body) if not src else None    # withheld whole: the note is the text
             if own:
                 src = own[1]
             f, end = file_of(src) if src else ("", False)
@@ -138,7 +163,7 @@ def frus():
                 printed, gap = "part", "; ".join(WORDS[k] for k, _ in gaps)
             else:
                 printed, gap = "whole", ""
-            yield [v, str(d), f, printed, gap, sure]
+            yield [v, name, f, printed, gap, sure]
 
 
 AAPD_FILE = re.compile(r"^(?:VS-Bd\.|B ?\d+(?: ?\([^)]*\))?,|Stiftung|Willy-Brandt-Archiv|Bundesarchiv|BArch|Nachla[sß]|ACDP|AdsD|Archiv|Politisches Archiv|"
