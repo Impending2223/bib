@@ -8607,7 +8607,7 @@ Points to settle:
 
 ## Documents diplomatiques français, 1961, I, nos. 203-224 (ddf-1961-1k, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1k-sonnet.md)
 
-- cal.1961-04-27.cuba-6: Dorticós's message of Apr. 27 is not given (no. 223, 543 n.3); Havana telegram 264 and the Cuban record would give it.
+- cal.1961-04-27.cuba-7: Dorticós's message of Apr. 27 is not given (no. 223, 543 n.3); Havana telegram 264 and the Cuban record would give it.
 - cal.1961-04-28.cuba-bay-of-pigs-7: Mario García Kohly's denunciation to a Senate internal security subcommittee is undated (no. 224); the subcommittee's hearings would give it.
 - No. 224, 548 n.2: Varona's exile is dated only by Castro's rapprochement with the Soviet Union.
 - cal.1961-04-22.press-and-broadcasting-3: "Lieutenant Zunica" is perhaps the exile pilot Mario Zúñiga (from memory, not checked); Szulc, *New York Times*, Apr. 22, 1961, not read.
