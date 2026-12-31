@@ -739,15 +739,16 @@ entries:
     when: Apr. 3
     date: '1963-04-03'
     thread: cuba
-    c: 'At a meeting on Cuba, Bundy: no sabotage operations under way, the Special Group having decided such activity "not worth the effort expended on it."'
-    n: '[S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) n.1 (the Memorandum of Meeting on Cuba, Apr. 3). [[w.schlesinger-robert-kennedy-and-his]], 540. Check: Thomas has Robert Kennedy suggest a raid of five hundred men on a Cuban beach at the meeting (239). See [[cal.1963-01-08.cuba]]. Names: Bundy.'
+    c: 'At a meeting on Cuba, Bundy: no sabotage operations under way, the Special Group having decided such activity "not worth the effort expended on it."{1} To Kennedy he writes that the exile leaders "generally shoot at whatever is the biggest object within reach," then rush to Miami to hold a press conference.{2}'
+    n: '[S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) n.1 (the Memorandum of Meeting on Cuba, Apr. 3). [[w.schlesinger-robert-kennedy-and-his]], 540; [[w.schoultz-that-infernal-little-cuban]], 191. Check: Thomas has Robert Kennedy suggest a raid of five hundred men on a Cuban beach at the meeting (239). See [[cal.1963-01-08.cuba]]. Names: Bundy.'
     src:
-      c: a9c0cbf0
+      c: 3bac534e
       rows:
-        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184: all'
-        - 'w.schlesinger-robert-kennedy-and-his 540: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 540 n.32: all'
-    tags: [name:bundy-mcgeorge, a:polity:cu]
+        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 540: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 540 n.32: 1'
+        - 'w.schoultz-that-infernal-little-cuban 191: 2'
+    tags: [name:bundy-mcgeorge, a:polity:cu, a:place:miami]
     time_range:
       - 1963-04-03T14:00Z
       - 1963-04-03T22:00Z
@@ -1088,6 +1089,13 @@ entries:
     c: Moscow says on a test ban that an American effort "would of course meet a positive response from us," but with no inspections and no West German access to nuclear weapons through the multilateral force.
     n: '[[w.luthi-sino-soviet-split]], 256. Made public: [[w.luthi-sino-soviet-split]], 256 (2008). To check: "Message from the Soviet Ministry of Foreign Affairs to the Soviet Ambassador to the United States," Apr. 1, 1963, FRUS 1961–63, VI, 250–62 (cited by [[w.luthi-sino-soviet-split]], 256 n.69). See [[cal.1963-04-03.soviet-union]].'
     tags: [a:place:moscow, a:polity:de]
+  - id: cal.1963-04-03.cuba-2
+    when: Apr. 3
+    date: '1963-04-03'
+    thread: cuba
+    c: 'Chase, preparing Bundy: "I like an active covert program"; sabotage is one of the few tools to "really hurt Castro economically." He reports the new coordinating committee''s endorsement of harassing shipping with timed incendiaries, abrasives in ships'' machinery and attacks on Soviet ships; "the risks are not as great as they seem." He reports Helms''s warning that once raiders go "you can never really be sure what they will do."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 189. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Bundy, "Cuba Coordinating Committee—Covert Operations in Cuba," Apr. 3, 1963, Box 1, Gordon Chase Papers (cited by [[w.schoultz-that-infernal-little-cuban]], 189 n.66, n.68). Names: Chase, McGeorge Bundy, Castro, Helms.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel, name:helms-richard, a:polity:ussr]
   - id: cal.1963-04-04.program
     when: Apr. 4
     date: '1963-04-04'
@@ -2932,9 +2940,24 @@ entries:
     date: '1963-04-11'
     place: washington
     thread: cuba
-    c: 'Chase to Bundy: a "quiet policy turn-around" should be weighed: so far only "ways to hurt Castro by varying degrees of overt and covert nastiness"; "quietly enticing Castro over to us" might end the missile and subversion worries, though the obstacles "may be immense."'
-    n: '[[w.leogrande-back-channel-to-cuba]], 70–71. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 70–71. To check: Chase to Bundy, Apr. 11, 1963, top secret/eyes only (cited by [[w.leogrande-back-channel-to-cuba]], 70–71). Names: Chase, Bundy, Castro.'
+    c: 'Chase to Bundy: a "quiet policy turn-around" should be weighed: so far only "ways to hurt Castro by varying degrees of overt and covert nastiness";{2} "quietly enticing Castro over to us" might end the missile and subversion worries, though the obstacles "may be immense."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 70–71; [[w.schoultz-that-infernal-little-cuban]], 209. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 70–71. To check: Chase to Bundy, Apr. 11, 1963, top secret/eyes only (cited by [[w.leogrande-back-channel-to-cuba]], 70–71). Names: Chase, Bundy, Castro.'
+    src:
+      c: 7eafda91
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 70–71: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 209: 2'
     tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel]
+  - id: cal.1963-04-11.cuba-3
+    when: Apr. 11
+    date: '1963-04-11'
+    thread: cuba
+    c: In the Special Group McCone voices "great skepticism about the desirability of proceeding with sabotage operations."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 189. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 758 (cited by [[w.schoultz-that-infernal-little-cuban]], 189 n.66). Names: McCone.'
+    tags: [name:mccone-john-a, a:polity:cu]
   - id: cal.1963-04-12.alabama
     when: Apr. 12
     date: '1963-04-12'
@@ -4354,6 +4377,14 @@ entries:
     c: Wallace, hearing that business leaders plan secret talks with the movement, calls them "white renegades."
     n: '[[w.carter-politics-of-rage-1995]], 119. To check: *Birmingham Post-Herald*, Apr. 17, 1963 (cited by [[w.carter-politics-of-rage-1995]], 119 n.37). Names: Wallace.'
     tags: [name:wallace-george-c, state:al]
+  - id: cal.1963-04-17.trade
+    when: Apr. 17
+    date: '1963-04-17'
+    thread: trade
+    also: [cuba]
+    c: Chase, seeing a month's rise in non-bloc shipping, asks State to warn the shipowners' governments that the United States is "contemplating further action"; State answers that tighter orders would not cut shipping and the ships now in the trade are "beyond our control."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 206. Made public: FRUS 1961–63, X–XII microfiche supplement (1998). Check: the day of State''s answer. To check: Chase to Bundy, Apr. 17, 1963, and the memorandum for the Standing Group''s Apr. 23 meeting, FRUS 1961–63, X–XII, microfiche supplement, docs. 654, 660 (cited by [[w.schoultz-that-infernal-little-cuban]], 206 n.122). Names: Chase.'
+    tags: [name:chase-gordon, a:polity:us]
   - id: cal.1963-04-18.middle-east
     when: Apr. 18
     date: '1963-04-18'
@@ -5934,15 +5965,19 @@ entries:
     date: '1963-04-22'
     time: 1963-04-22T05:45Z
     thread: cuba
-    c: 'Lisa Howard interviews Castro, 12:45 to 5:30 a.m., about ten hours in all. Castro seems to seek a rapprochement, aware, it appears to Howard, of economic chaos that the October blockade worsened: Kennedy must move first; perhaps he, Kennedy and Khrushchev should discuss a return to the revolution''s aims; steps already under way, the curb on exile raids one. He asks what kind of man Kennedy and Robert Kennedy are and what weight Stevenson has, calls Donovan good, and nods at Howard''s saying the Soviets will discard him.{1} Donovan got her the interview, telling Castro of a beautiful blonde reporter.{2} Castro ignores her for several weeks first.{3}'
-    n: 'Memorandum from Helms to McCone, May 1, [FRUS 1961–63, X–XII, microfiche supplement, doc. 671](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671) (paragraphs 1–3, 9; the date of her return to Miami and her affiliation not declassified); memorandum from Cottrell to Martin, May 2, [FRUS 1961–63, X–XII, microfiche supplement, doc. 672](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672). [[w.beschloss-crisis-years]], 638; [[w.leogrande-back-channel-to-cuba]], 68. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Howard, Castro, Kennedy, Khrushchev, Robert Kennedy, Stevenson, Donovan. Check: the place.'
+    c: 'Lisa Howard interviews Castro, 12:45 to 5:30 a.m., about ten hours in all.{4} Castro seems to seek a rapprochement, aware, it appears to Howard, of economic chaos that the October blockade worsened: Kennedy must move first; perhaps he, Kennedy and Khrushchev should discuss a return to the revolution''s aims; steps already under way, the curb on exile raids one. He asks what kind of man Kennedy and Robert Kennedy are and what weight Stevenson has, calls Donovan good, and nods at Howard''s saying the Soviets will discard him.{5} Donovan got her the interview, telling Castro of a beautiful blonde reporter.{2} Castro ignores her for several weeks first.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'Memorandum from Helms to McCone, May 1, [FRUS 1961–63, X–XII, microfiche supplement, doc. 671](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671) (paragraphs 1–3, 9; the date of her return to Miami and her affiliation not declassified); memorandum from Cottrell to Martin, May 2, [FRUS 1961–63, X–XII, microfiche supplement, doc. 672](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672). [[w.beschloss-crisis-years]], 638; [[w.leogrande-back-channel-to-cuba]], 68; [[w.schoultz-that-infernal-little-cuban]], 210. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Howard, Castro, Kennedy, Khrushchev, Robert Kennedy, Stevenson, Donovan. Check: the place.'
     src:
       c: 361554a2
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672: 1'
-        - 'w.beschloss-crisis-years 638: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671: 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672: 4, 5'
+        - 'w.beschloss-crisis-years 638: 4, 5'
         - 'w.leogrande-back-channel-to-cuba 68: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 210: 4'
     tags: [name:howard-lisa, name:castro-fidel, name:kennedy-john-f, name:khrushchev-nikita-s, name:kennedy-robert-f, name:stevenson-adlai-e, name:donovan-james-b]
     time_zone: America/Havana
   - id: cal.1963-04-22.cuba-3
@@ -7978,6 +8013,14 @@ entries:
     also: [coal]
     c: A coal mine disaster, the second in five months.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2119. CQ gives 59 lives for this and the Dec. 6, 1962, disaster together, and neither mine nor State.'
+  - id: cal.1963-04-25.cuba
+    when: Apr. 25
+    date: '1963-04-25'
+    thread: cuba
+    also: [sugar]
+    c: 'McCone''s memorandum: the CIA proposes that "the United States should break the sugar market"; the answer is that it could not be disguised as anything but "economic warfare waged by the U.S. against a small country" and that a 4-cent price would harm friendly producers.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 206. Made public: FRUS 1961–63, X–XII microfiche supplement (1998). Check: which paper gives which words. To check: McCone, "Memorandum on Cuban Policy," Apr. 25, 1963, FRUS 1961–63, X–XII, microfiche supplement, doc. 670 (cited by [[w.schoultz-that-infernal-little-cuban]], 207 n.126). Names: McCone.'
+    tags: [name:mccone-john-a, a:polity:us, a:polity:cu]
   - id: cal.1963-04-26.laos
     when: Apr. 26
     date: '1963-04-26'
@@ -8092,15 +8135,19 @@ entries:
       - murmansk
     thread: cuba
     also: [soviet-union, missile-crisis]
-    c: Castro leaves Havana on an unannounced nonstop flight to Murmansk; his itinerary a state secret. More than a month in the Soviet Union.{1} The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations. Khrushchev fetes him and talks of the missiles. Khrushchev's slip and the crowds too.{2}
-    n: '[[w.fursenko-one-hell-of-a]], 330; [[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11; [[w.zubok-failed-empire]], 183. To check: American Embassy Moscow, WEEKA no. 18, May 3, 1963, RG 59, POL 2-1, National Archives (cited by [[w.fursenko-one-hell-of-a]], 330 n.51); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-05-05.cuba]]. Names: Castro, Khrushchev, Kennedy, Stalin, Lenin.'
+    c: Castro leaves Havana on an unannounced nonstop flight to Murmansk; his itinerary a state secret.{3} More than a month in the Soviet Union.{4} The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations. Khrushchev fetes him and talks of the missiles. Khrushchev's slip and the crowds too.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.fursenko-one-hell-of-a]], 330; [[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11; [[w.zubok-failed-empire]], 183; [[w.schoultz-that-infernal-little-cuban]], 185. To check: American Embassy Moscow, WEEKA no. 18, May 3, 1963, RG 59, POL 2-1, National Archives (cited by [[w.fursenko-one-hell-of-a]], 330 n.51); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-05-05.cuba]]. Names: Castro, Khrushchev, Kennedy, Stalin, Lenin.'
     src:
       c: d209ec4d
       rows:
-        - 'w.fursenko-one-hell-of-a 330: 1'
-        - 'via w.fursenko-one-hell-of-a 330 n.51: 1'
+        - 'w.fursenko-one-hell-of-a 330: 3, 4'
+        - 'via w.fursenko-one-hell-of-a 330 n.51: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 I, 1137 n.1, 1138 nn.6, 11: 2'
-        - 'w.zubok-failed-empire 183: 1'
+        - 'w.zubok-failed-empire 183: 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 185: 4'
     tags: [name:castro-fidel, a:place:havana, a:place:murmansk, a:polity:ussr, a:place:moscow, a:place:leningrad, a:place:kiev, a:place:tashkent, a:place:volgograd, a:place:sverdlovsk, a:place:irkutsk, a:place:tbilisi, a:place:black-sea, name:khrushchev-nikita-s]
   - id: cal.1963-04-26.cuba-3
     when: Apr. 26
@@ -8306,6 +8353,15 @@ entries:
     c: During Castro's visit Khrushchev accidentally lets out the trade of the missiles with Kennedy, and Castro is livid with fury and humiliation; wherever he goes, cheering crowds greet him.
     n: '[[w.zubok-failed-empire]], 151; [[w.zubok-failed-empire]], 183. Made public: 2007 ([[w.zubok-failed-empire]]). To check: William Taubman, *Khrushchev: The Man and His Era* (2003); Fidel Castro''s recollection of his trip to the USSR, in Blight and Brenner, *Sad and Luminous Days*, 63–65; Author''s notes from the Cuban conference, Havana, Oct. 11–13, 2002 (cited by [[w.zubok-failed-empire]], 151 n.107); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-04-26.cuba]]. Names: Castro, Khrushchev, Kennedy.'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, name:kennedy-john-f]
+  - id: cal.1963-04-26.cuba-5
+    when: Apr. 26
+    date: '1963-04-26'
+    place: washington
+    thread: cuba
+    also: [republican-party]
+    c: 'Chase to Sorensen: a good case can be made that the troubles with Communist Cuba began with the Republicans; the Democrats have a 38-page list of Republican leaders'' favorable words on the revolution before 1961.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 224–25. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Sorensen, "Cuba and the Republicans," and "Analysis of a Series of Public Statements on Cuba, 1959–1960," Apr. 26, 1963, Box 38, National Security File, Kennedy Library (cited by [[w.schoultz-that-infernal-little-cuban]], 224 n.43). Names: Chase, Sorensen. Check: the place; the day of the list.'
+    tags: [name:chase-gordon, name:sorensen-theodore-c, a:polity:cu]
   - id: cal.1963-04-27.middle-east
     when: Apr. 27
     date: '1963-04-27'
@@ -10756,3 +10812,18 @@ entries:
     c: Persuaded, Castro says he will take a chance on Donovan's prophecy, frees the nine skin divers and a missionary at once, and promises the rest if Donovan comes back on Apr. 22.
     n: '[[w.leogrande-back-channel-to-cuba]], 67. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 67. Names: Castro, Donovan.'
     tags: [name:castro-fidel, name:donovan-james-b, ok:fields-at]
+  - id: cal.1963-04-23.cuba-2
+    when: Apr.
+    date: 1963-04
+    thread: cuba
+    c: The Special Group (Augmented) is told that Cuba's per capita gross national product has fallen 30 percent, largely with the loss of trade with the West. Chase concludes that isolating Cuba from the Free World "is not going to bust Castro."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 207. Made public: FRUS 1961–63, X–XII microfiche supplement (1998). Check: the date and paper of Chase''s conclusion. To check: annex 6 of the memorandum for the Standing Group''s Apr. 23, 1963, meeting, FRUS 1961–63, X–XII, microfiche supplement, doc. 660 (cited by [[w.schoultz-that-infernal-little-cuban]], 207 n.127). Names: Chase, Castro.'
+    tags: [name:chase-gordon, name:castro-fidel, a:polity:cu]
+  - id: cal.1963-04.cuba-9
+    when: Apr.
+    date: 1963-04
+    place: washington
+    thread: cuba
+    c: A Standing Group paper on the problems of the exiles; the exile groups are estimated at four hundred.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 216 n.12. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: "Memorandum for the National Security Council Standing Group, Annex 7, Exile Problems," Apr. 1963, Box 38, National Security File, Kennedy Library (cited by [[w.schoultz-that-infernal-little-cuban]], 216 n.12). Check: the place; whether the paper itself gives the count.'
+    tags: [a:polity:cu]

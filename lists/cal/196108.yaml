@@ -19337,8 +19337,16 @@ entries:
     place: washington
     thread: foreign-aid
     also: [cuba, yugoslavia, poland]
-    c: 'House accepts amendments to H.R. 8400 on Cuba and Communism: Fascell, a total U.S.–Cuban embargo authorized; Meader (substitute for Rogers), no aid to the Castro government; Rogers, no aid to countries assisting Cuba unless the President finds it in the national interest; Casey, no aid to 18 listed Communist-dominated governments, Cuba, Yugoslavia and Poland among them, standing 124–86; Hosmer, Communist countries named members of the Communist conspiracy.'
-    n: '[[w.cq-weekly-report]], Aug. 25, 1961, 1470, 1472. Names: Fascell, Meader, Rogers, Casey, Hosmer.'
+    c: 'House accepts amendments to H.R. 8400 on Cuba and Communism: Fascell, a total U.S.–Cuban embargo authorized;{2} Meader (substitute for Rogers), no aid to the Castro government; Rogers, no aid to countries assisting Cuba unless the President finds it in the national interest; Casey, no aid to 18 listed Communist-dominated governments, Cuba, Yugoslavia and Poland among them, standing 124–86; Hosmer, Communist countries named members of the Communist conspiracy.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Aug. 25, 1961, 1470, 1472. [[w.schoultz-that-infernal-little-cuban]], 202. Names: Fascell, Meader, Rogers, Casey, Hosmer.'
+    src:
+      c: e6c0fb9d
+      rows:
+        - 'w.cq-weekly-report Aug. 25, 1961, 1470, 1472: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 202: 2'
     tags: [name:fascell-dante-b, name:meader-george, name:rogers-paul-g, name:casey-robert-r, name:hosmer-craig, a:polity:cu, a:polity:yu, a:polity:pl]
   - id: cal.1961-08-18.foreign-aid-9
     when: Aug. 18
@@ -22532,14 +22540,18 @@ entries:
     place: washington
     thread: latin-america
     also: [cuba]
-    c: Goodwin to Kennedy, a memorandum of his talk with Guevara at Montevideo, from his notes; Larretta had called him the next morning to say Guevara thought the talk profitable.{1} Goodwin, writing years later, judges a deal would then have been politically difficult, perhaps impossible, and says nobody will ever know; by his account the emotion around Cuba is heightened by the defeat.{2}
-    n: '[FRUS 1961–63, X, doc. 257](https://history.state.gov/historicaldocuments/frus1961-63v10/d257). [[w.goodwin-remembering-america]], 202–03 (the memorandum, from the notes made that morning, sent to the President''s advisers at the White House, State and the Pentagon); [[w.leogrande-back-channel-to-cuba]], 47. See [[cal.1961-08-18.latin-america]]. Names: Goodwin, Kennedy, Guevara.'
+    c: 'Goodwin to Kennedy, a memorandum of his talk with Guevara at Montevideo, from his notes;{4} Larretta had called him the next morning to say Guevara thought the talk profitable.{5} Goodwin, writing years later, judges a deal would then have been politically difficult, perhaps impossible, and says nobody will ever know; by his account the emotion around Cuba is heightened by the defeat.{2} Che thanks Goodwin for the invasion: a great political victory, which let the revolution consolidate and turned Cuba from an aggrieved little country into an equal.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[FRUS 1961–63, X, doc. 257](https://history.state.gov/historicaldocuments/frus1961-63v10/d257). [[w.goodwin-remembering-america]], 202–03 (the memorandum, from the notes made that morning, sent to the President''s advisers at the White House, State and the Pentagon); [[w.leogrande-back-channel-to-cuba]], 47; [[w.schoultz-that-infernal-little-cuban]], 168. See [[cal.1961-08-18.latin-america]]. Names: Goodwin, Kennedy, Guevara.'
     src:
-      c: e62dd1d6
+      c: e41b5f3a
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d257: 1'
-        - 'w.goodwin-remembering-america 202–03: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d257: 4, 5'
+        - 'w.goodwin-remembering-america 202–03: 4, 5'
         - 'w.leogrande-back-channel-to-cuba 47: 2'
+        - 'w.schoultz-that-infernal-little-cuban 168: 3'
     tags: [ok:fields-time, name:goodwin-richard-n, name:kennedy-john-f, name:guevara-ernesto, a:place:montevideo, a:polity:cu]
   - id: cal.1961-08-22.latin-america-2
     when: Aug. 22
@@ -22919,13 +22931,17 @@ entries:
     follows:
       - cal.1961-08-22.cuba-3
     part_of: cal.1961-08.cuba
-    c: Goodwin would step up covert destruction of economic units and draw resources into anti-underground work, by Cubans of groups with political aims, and propaganda on Cuba's sacrifice to communism and its economic failures; form a Caribbean security pact, strictly defensive, to counter Castro's peaceful-coexistence line and screen some US activities; and keep up Che's below-ground dialogue, offering help if Cuba cut communist ties and began democratization, probing for a split at the top.{1} He sets the CIA to devise a "precise, covert procedure" for the dialogue.{2}
-    n: '[FRUS 1961–63, X, doc. 256](https://history.state.gov/historicaldocuments/frus1961-63v10/d256). [[w.leogrande-back-channel-to-cuba]], 47. Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-08-22.cuba-3]], the printed order alone (FRUS 1961–63, X, doc. 256). Names: Goodwin, Guevara, Castro.'
+    c: Goodwin would step up covert destruction of economic units and draw resources into anti-underground work, by Cubans of groups with political aims, and propaganda on Cuba's sacrifice to communism and its economic failures; form a Caribbean security pact, strictly defensive, to counter Castro's peaceful-coexistence line and screen some US activities;{3} and keep up Che's below-ground dialogue, offering help if Cuba cut communist ties and began democratization, probing for a split at the top.{4} He sets the CIA to devise a "precise, covert procedure" for the dialogue.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, X, doc. 256](https://history.state.gov/historicaldocuments/frus1961-63v10/d256). [[w.leogrande-back-channel-to-cuba]], 47; [[w.schoultz-that-infernal-little-cuban]], 173. Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-08-22.cuba-3]], the printed order alone (FRUS 1961–63, X, doc. 256). Names: Goodwin, Guevara, Castro.'
     src:
       c: 7cf3f75e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d256: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d256: 3, 4'
         - 'w.leogrande-back-channel-to-cuba 47: 2'
+        - 'w.schoultz-that-infernal-little-cuban 173: 4'
     tags: [name:goodwin-richard-n, name:guevara-ernesto, name:castro-fidel, a:polity:cu, a:place:caribbean]
   - id: cal.1961-08-22.defense
     when: Aug. 22
@@ -31084,6 +31100,13 @@ entries:
     c: Haeften notes that Pripoltsev was stopped from swallowing a paper with military data, which Pripoltsev says had appeared in the German trade press, as is partly true.
     n: '[[w.aapd-1961]], no. 400, 1591 n.6. Made public: [[w.aapd-1961]] (2018). Names: Haeften, Pripoltsev. Check: the place, taken from the government.'
     tags: [name:gerrit-von-haeften, name:valentin-pripoltsev]
+  - id: cal.1961-08-30.press
+    when: Aug. 30
+    date: '1961-08-30'
+    thread: press
+    c: 'The *New York Times*: "Shortages Deepen Austerity in Cuba."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 201. To check: *New York Times*, Aug. 30, 1961, 1 (cited by [[w.schoultz-that-infernal-little-cuban]], 201 n.105).'
+    tags: [a:polity:cu]
   - id: cal.1961-08-31.rules
     when: Aug. 31
     date: '1961-08-31'

@@ -166,16 +166,17 @@ entries:
     place: guantanamo
     thread: cuba
     also: [defense]
-    c: Guantánamo. Construction begins on the base's own desalination plant, after Cuba's cutting off of the water; finished by early December.{2} The Cuban work force, 2,000, released within the year.{3}
+    c: Guantánamo. Construction begins on the base's own desalination plant, after Cuba's cutting off of the water; finished by early December.{2} The Cuban work force, 2,000, released within the year.{3} One desalination plant is running by August, two more by the year's end.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.johnson-vantage-point]], 186; [[w.leogrande-back-channel-to-cuba]], 91. Check: LeoGrande and Kornbluh (91) have Johnson dismiss in phases most of the 2,500 Cubans working at the base. See [[cal.1964-02-06.cuba]].'
+    n: '[[w.johnson-vantage-point]], 186; [[w.leogrande-back-channel-to-cuba]], 91; [[w.schoultz-that-infernal-little-cuban]], 217 n.16. Check: LeoGrande and Kornbluh (91) have Johnson dismiss in phases most of the 2,500 Cubans working at the base. See [[cal.1964-02-06.cuba]].'
     src:
-      c: aa84bf99
+      c: fffdf906
       rows:
         - 'w.johnson-vantage-point 186: 2, 3'
         - 'w.leogrande-back-channel-to-cuba 91: 3'
+        - 'w.schoultz-that-infernal-little-cuban 217 n.16: 4'
     tags: [a:place:guantanamo, a:polity:cu]
   - id: cal.1964-04-01.civil-rights-bill
     when: Apr. 1
@@ -1727,6 +1728,13 @@ entries:
     c: 'The Policy Planning Staff''s paper ''The United States and German Unity: A Policy of Movement'', setting a policy of movement beside stabilization and force majeure.'
     n: '[FRUS 1964–68, XV, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v15/d59) (n.3, and the text). Made public: FRUS 1964–68, XV (1999). To check: the S/P paper of Apr. 2, 1964, German Desk Files, Lot 76 D 170 (cited by FRUS 1964–68, XV, doc. 59 n.3). Check: the alternatives, from Kitchen''s June 19 comment on the paper.'
     tags: [a:polity:us]
+  - id: cal.1964-04-02.cuba-2
+    when: Apr. 2
+    date: '1964-04-02'
+    thread: cuba
+    c: Cuba withdraws from the International Monetary Fund, ahead of a board meeting of Apr. 5 that would have declared it ineligible to use it, and so loses World Bank development loans; it had not repaid Batista's $25 million borrowing or ended exchange restrictions.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 229. To check: Robert V. Roosa to Johnson, Apr. 3, 1964, White House Central File, International Organizations, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 229 n.56). Names: Batista.'
+    tags: [name:batista-y-zaldivar-fulgencio, a:polity:cu]
   - id: cal.1964-04-03.latin-america
     when: Apr. 3
     date: '1964-04-03'
@@ -3568,6 +3576,16 @@ entries:
     c: 'Brown to Johnson by telephone: "One of these days I''ll tell you what I did to get Mosk out of it"; not over the telephone. Johnson: "Yeah, but I know." On Salinger, "making some real headway": causing Brown embarrassment; liking him, Brown thinks it selfish of him to come into the State.'
     n: '[[w.rarick-california-rising]], 280–81 and nn. 30, 32. To check: Conversation 2860/2861, Apr. 6, 1964, tape WH6404.03, LBJ Library (cited by [[w.rarick-california-rising]], 280 n.30). Names: Brown, Johnson, Mosk, Salinger.'
     tags: [state:ca, name:brown-edmund-g, name:johnson-lyndon-b, name:mosk-stanley, name:salinger-pierre]
+  - id: cal.1964-04-06.cuba-3
+    when: Apr. 6
+    date: '1964-04-06'
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1964-04-02.cuba-2
+    c: 'Chase writes of Cuba''s leaving the IMF: "the Cubans have saved us the trouble of kicking them out," having withdrawn when the Fund was about to act.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 229. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Bundy, "Caribbean—Miscellaneous," Apr. 6, 1964, Box 20, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 229 n.56). Names: Chase. Check: the place.'
+    tags: [name:chase-gordon, a:polity:cu]
   - id: cal.1964-04-07.elections-1964
     when: Apr. 7
     date: '1964-04-07'
@@ -3662,15 +3680,21 @@ entries:
     date: '1964-04-07'
     place: washington
     thread: cuba
-    c: 'The White House, on the covert program against Cuba: Johnson, Rusk, McNamara, Vance, Taylor, McCone, Helms, FitzGerald, Bundy and others.{1} Bundy''s paper: intelligence, propaganda, economic denial, contacts with dissidents and indirect sabotage to go on; CIA-controlled raids and autonomous operations for discussion.{2} The CIA''s briefing paper: some 7,000 Soviet troops still in Cuba, the SA-2 sites soon to be handed over.{3}'
-    n: 'FRUS 1964–68, XXXII, docs. [259](https://history.state.gov/historicaldocuments/frus1964-68v32/d259); [258](https://history.state.gov/historicaldocuments/frus1964-68v32/d258) (the briefing paper). [[w.jones-bay-of-pigs]], 166 (FitzGerald on a penetration of the army); [[w.sen-church-alleged-assassination-plots]], 177 (Special Group meeting, Apr. 7, 1964: Johnson "decided to discontinue the use of CIA-controlled sabotage raids against Cuba"; Rusk opposed them, a "high noise level"; McCone disagreed; Bundy''s memorandum of Apr. 7 lists seven aspects of the program "in effect"; not C or D). See [[cal.1963-11-22.cuba]]. Names: Johnson, Rusk, McNamara, Vance, Taylor, McCone, Helms, FitzGerald, McGeorge Bundy.'
+    follows:
+      - cal.1964-04-07.cuba-3
+    c: 'The White House, on the covert program against Cuba: Johnson, Rusk, McNamara, Vance, Taylor, McCone, Helms, FitzGerald, Bundy and others.{1} Bundy''s paper: intelligence, propaganda, economic denial, contacts with dissidents and indirect sabotage to go on;{4} CIA-controlled raids and autonomous operations for discussion.{5} The CIA''s briefing paper: some 7,000 Soviet troops still in Cuba, the SA-2 sites soon to be handed over.{3} A Senate committee reports in 1975 that Johnson then "decided to discontinue the use of CIA-controlled sabotage raids against Cuba."{6}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: 'FRUS 1964–68, XXXII, docs. [259](https://history.state.gov/historicaldocuments/frus1964-68v32/d259); [258](https://history.state.gov/historicaldocuments/frus1964-68v32/d258) (the briefing paper). [[w.jones-bay-of-pigs]], 166 (FitzGerald on a penetration of the army); [[w.sen-church-alleged-assassination-plots]], 177 (Special Group meeting, Apr. 7, 1964: Johnson "decided to discontinue the use of CIA-controlled sabotage raids against Cuba"; Rusk opposed them, a "high noise level"; McCone disagreed; Bundy''s memorandum of Apr. 7 lists seven aspects of the program "in effect"; not C or D); [[w.schoultz-that-infernal-little-cuban]], 219. See [[cal.1963-11-22.cuba]]. Names: Johnson, Rusk, McNamara, Vance, Taylor, McCone, Helms, FitzGerald, McGeorge Bundy.'
     src:
-      c: 8a683e42
+      c: 19142ced
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d259: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d259: 1, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d258: 3'
         - 'w.jones-bay-of-pigs 166: 1'
         - 'w.sen-church-alleged-assassination-plots 177: ?'
+        - 'w.schoultz-that-infernal-little-cuban 219: 5, 6'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:vance-cyrus, name:taylor-maxwell, name:mccone-john-a, name:helms-richard, name:fitzgerald-desmond, name:bundy-mcgeorge, a:polity:cu, a:polity:ussr]
     time_range:
       - 1964-04-07T14:00Z
@@ -4286,6 +4310,41 @@ entries:
         - Theodore White judged Wallace, in an assessment of 1964, a "narrow-minded grotesquely provincial man" ([[w.carter-politics-of-rage-1995]], 415).
     tags: [name:wallace-george-c, a:place:milwaukee, a:place:washington, name:white-theodore-h]
     aliases: [cal.1964.elections-1964-7]
+  - id: cal.1964-04-07.cuba-2
+    when: Apr. 7
+    date: '1964-04-07'
+    place: washington
+    thread: cuba
+    part_of: cal.1964-04-07.cuba
+    c: Three kinds of sabotage before the meeting. All the Special Group endorses indirect economic sabotage of low visibility, against Cuban ships abroad and, not in food, contaminating sensitive imports; it is divided on CIA raids, and on funding the freelance groups, which, the CIA warns, will soon act unless stopped.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 219. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: "Memorandum for Discussion of Covert Program against Cuba," Apr. 7, 1964, Box 24, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 219 n.21).'
+    tags: [a:polity:cu]
+  - id: cal.1964-04-07.cuba-3
+    when: Apr. 7
+    date: '1964-04-07'
+    place: washington
+    thread: cuba
+    c: 'Chase briefs Bundy for the meeting: an attack tolerable in 1963 or 1965 is intolerable in the spring and summer of 1964; he does not favor using the Florida raiding apparatus now, and if it cannot be kept on the shelf, favors ending it.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 219. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Bundy, "Cuban Covert Program," Apr. 7, 1964, Box 24, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 219 n.22). See [[cal.1964-04-07.cuba]]. Names: Chase, Bundy.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, a:place:florida, a:polity:cu]
+  - id: cal.1964-04-07.cuba-4
+    when: Apr. 7
+    date: '1964-04-07'
+    place: washington
+    thread: cuba
+    part_of: cal.1964-04-07.cuba
+    c: 'Mann opposes, not for the election but thinking none of the options would work; McNamara and Rusk agree, McNamara: "The covert program has no present chance of success." Taylor, after listening in silence: the Joint Chiefs favor the CIA''s whole program, never fairly tested, to make Castro''s life as hard as possible.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 219. Made public: FRUS 1964–68, XXXII (2005). To check: CIA, "Meeting at the White House 7 April 1964," FRUS 1964–68, XXXII, 626–29 (cited by [[w.schoultz-that-infernal-little-cuban]], 219 n.23). Names: Mann, McNamara, Rusk, Taylor, Castro.'
+    tags: [name:mann-thomas-c, name:mcnamara-robert-s, name:rusk-dean, name:taylor-maxwell, name:castro-fidel]
+  - id: cal.1964-04-07.cuba-5
+    when: Apr. 7
+    date: '1964-04-07'
+    place: washington
+    thread: cuba
+    part_of: cal.1964-04-07.cuba
+    c: Rusk recommends that a question, withheld, be taken up again after the OAS business and Cuba's use of its surface-to-air missile sites; Johnson accepts.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 219–20 (The bracketed matter in the minutes is still classified). Made public: FRUS 1964–68, XXXII (2005). To check: CIA, "Meeting at the White House 7 April 1964," FRUS 1964–68, XXXII, 626–29 (cited by [[w.schoultz-that-infernal-little-cuban]], 220 n.24). Names: Rusk, Johnson.'
+    tags: [name:rusk-dean, name:johnson-lyndon-b, a:polity:cu]
   - id: cal.1964-04-08.farm
     when: Apr. 8
     date: '1964-04-08'
@@ -11969,6 +12028,15 @@ entries:
         - 'w.sen-church-final-report-book-iii 244: 1, 2'
         - 'via w.sen-church-final-report-book-iii 244 n.83: 1'
     tags: [name:gary-thomas-rowe, a:place:birmingham]
+  - id: cal.1964-04-17.cuba
+    when: Apr. 17
+    date: '1964-04-17'
+    place: washington
+    thread: cuba
+    also: [trade, britain]
+    c: 'Bundy reports the Joint Chiefs'' view to Johnson: keep on despite the British rebuff, with steady pressure on "friends" like the British "not to give us the knife."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 232. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Bundy to Johnson, "JCS Views on Cuba," Apr. 17, 1964, Box 29, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 232 n.67). Names: Bundy, Johnson. Check: the place.'
+    tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, a:polity:cu, a:polity:uk]
   - id: cal.1964-04-18.defense
     when: Apr. 18
     date: '1964-04-18'
@@ -16029,6 +16097,15 @@ entries:
     c: Sullivan reports to Belmont that King quoted the Attorney General against Hoover; another FBI memorandum holds that someone "high in the Administration not known to us" apparently agreed with King's release.
     n: '[[w.sen-church-final-report-book-iii]], 155 n.326. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1964-04-23.king]], Sullivan''s report of the statement ([[w.sen-church-final-report-book-iii]], 155 n.326). To check: William Sullivan to Alan Belmont, Apr. 23, 1964, and a second FBI memorandum (cited by [[w.sen-church-final-report-book-iii]], 155 n.326). Names: Sullivan, Belmont, King, Hoover, Robert Kennedy. Check: the place.'
     tags: [name:sullivan-william-c, name:belmont-alan-h, name:king-martin-luther-jr, name:hoover-j-edgar, name:kennedy-robert-f]
+  - id: cal.1964-04-23.cuba
+    when: Apr. 23
+    date: '1964-04-23'
+    place: roanoke
+    thread: cuba
+    also: [trade, britain]
+    c: 'Ball to a Roanoke audience: without the British buses Cuban morale would be further impaired. Denying the Soviets wheat would make little sense, their imports from the free world being about half of 1 percent of their gross national product; Cuba, a small island of meager resources and little industry, is another case.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 232–33. To check: George Ball, "Principles of Our Policy toward Cuba," Apr. 23, 1964, *Department of State Bulletin*, May 11, 1964, 741–43 (cited by [[w.schoultz-that-infernal-little-cuban]], 232 n.67, 233 n.69). Names: Ball.'
+    tags: [name:ball-george-w, a:place:roanoke, a:polity:cu, a:polity:uk, a:polity:ussr]
   - id: cal.1964-04-24.poverty
     when: Apr. 24
     date: '1964-04-24'
@@ -21217,3 +21294,20 @@ entries:
     c: Howard, pursuing delivery of Castro's message, often telephones Chase late at night on her ABC special and her talks with Castro and Vallejo about the message not delivered, seeing in him an ally of normalization.
     n: '[[w.leogrande-back-channel-to-cuba]], 93–94. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). Names: Howard, Chase, Castro, Vallejo.'
     tags: [name:howard-lisa, name:chase-gordon, name:castro-fidel, name:rene-vallejo, ok:fields-time]
+  - id: cal.1964-04.cuba-2
+    when: Apr.
+    date: 1964-04
+    thread: cuba
+    c: 'Later accounts of April: Halpern, sabotage was finally stopped completely; Shackley, Johnson put a stop to boom-and-bang operations, and "There would be no popular uprising, no pretext American invasion of Cuba, no coup, and no assassination of Castro. The bearded devil had won."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213, 221 n.32, 226. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: James G. Blight and Peter Kornbluh, *Politics of Illusion* (1998), 117 (cited by [[w.schoultz-that-infernal-little-cuban]], 221 n.32); Ted Shackley with Richard A. Finney, *Spymaster* (2005), 76 (cited by [[w.schoultz-that-infernal-little-cuban]], 221 n.32, 226 n.47). See [[cal.1964-04-07.cuba]]. Names: Halpern, Shackley, Johnson, Castro. Check: Schoultz says the flawed memory of some CIA officials overstates the stop.'
+    tags: [name:samuel-halpern, name:shackley-theodore-g, name:johnson-lyndon-b, name:castro-fidel, a:polity:cu]
+  - id: cal.1964-04.cuba-3
+    when: Apr., late
+    date: 1964-04
+    at: after 1964-04-20
+    place: washington
+    thread: cuba
+    also: [britain, trade]
+    c: 'Johnson to Butler at the White House: "We just, by god, don''t want to be open to this charge that our friends are selling anything to Cuba"; Nixon is raising hell, and "you just find some way to avoid it," by Johnson''s account to Fulbright.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 232. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Johnson to Fulbright, telephone, Apr. 29, 1964, Recordings and Transcripts of Telephone Conversations, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 232 n.68). See [[cal.1964-04-27.cuba]]. Names: Johnson, Butler, Nixon, Fulbright. Check: the day, by Apr. 29.'
+    tags: [name:johnson-lyndon-b, name:butler-richard-a, name:nixon-richard-m, name:fulbright-j-william, a:polity:cu]

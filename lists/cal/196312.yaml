@@ -207,6 +207,15 @@ entries:
     c: 'During her last fortnight in the White House Mrs. Kennedy writes Khrushchev by hand that her husband cared about peace and that his relation with Khrushchev was central to that care: "The danger which troubled my husband was that war might be started not so much by the big men as by the little ones," and that Johnson will continue a policy of "control and restraint."'
     n: '[[w.beschloss-crisis-years]], 688–89. To check: Jacqueline Kennedy to Khrushchev, Dec. 1, 1963, JFK Library; Manchester, *Death of a President*, 653–54 (cited by [[w.beschloss-crisis-years]], 689). Names: Jacqueline Kennedy, Khrushchev, Johnson, Thompson.'
     tags: [name:kennedy-jacqueline, name:khrushchev-nikita-s, name:johnson-lyndon-b, name:thompson-llewellyn-e]
+  - id: cal.1963-12-01.cuba
+    when: Dec. 1
+    date: '1963-12-01'
+    place: washington
+    thread: cuba
+    also: [latin-america-british-guiana]
+    c: 'A CIA briefing for McCone, by Chester Cooper: continue the present policy with some intensification, to keep Castro''s regime in "a high state of anxiety" about U.S. intentions; offshore maneuvers to force frequent Cuban alerts; further collaboration with Britain to bring down Jagan in British Guiana.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213 n.3, 214. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Cooper to McCone, "Considerations for U.S. Policy toward Cuba and Latin America," Dec. 1, 1963, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.3). Names: Cooper, McCone, Castro, Jagan. Check: the place.'
+    tags: [name:cooper-chester-l, name:mccone-john-a, name:castro-fidel, name:jagan-cheddi-b, a:polity:uk]
   - id: cal.1963-12-02.africa
     when: Dec. 2
     date: '1963-12-02'
@@ -870,8 +879,18 @@ entries:
     thread: cuba
     follows:
       - cal.1963-11.cuba-5
-    c: 'Attwood runs into Lechuga at lunch in the UN Delegates'' Lounge; Lechuga confirms he is authorized to have a preliminary talk and asks how things stand; Attwood says he will let him know, and they agree Howard is no longer needed. Chase to McGeorge Bundy the same day: the ball is in the U.S. court; Attwood sees nothing to lose in listening, no commitment; Chase would not have hesitated two weeks ago, but with the Oswald business things are different and he would think it over.'
-    n: '[FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382) (at lunch); [[w.leogrande-back-channel-to-cuba]], 81. Made public: FRUS 1961–63, XI (1996). The order: after [[cal.1963-11.cuba-5]], [FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382) (the letter Lechuga had told Howard of). Names: Attwood, Lechuga, Howard, Chase, McGeorge Bundy, Oswald.'
+    c: 'Attwood runs into Lechuga at lunch in the UN Delegates'' Lounge; Lechuga confirms he is authorized to have a preliminary talk and asks how things stand; Attwood says he will let him know, and they agree Howard is no longer needed.{2} Chase to McGeorge Bundy the same day: the ball is in the U.S. court;{3} Attwood sees nothing to lose in listening, no commitment; Chase would not have hesitated two weeks ago, but with the Oswald business things are different and he would think it over.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382) (at lunch); [[w.leogrande-back-channel-to-cuba]], 81. [[w.schoultz-that-infernal-little-cuban]], 223. Made public: FRUS 1961–63, XI (1996). The order: after [[cal.1963-11.cuba-5]], [FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382) (the letter Lechuga had told Howard of). Names: Attwood, Lechuga, Howard, Chase, McGeorge Bundy, Oswald.'
+    src:
+      c: d0b27dcd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d382: 2, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 81: 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 223: 3'
     tags: [name:attwood-william, name:lechuga-carlos, name:howard-lisa, name:chase-gordon, name:bundy-mcgeorge, name:oswald-lee-harvey]
     time_band: workday midday
     time_range:
@@ -884,9 +903,56 @@ entries:
     thread: cuba
     perhaps:
       - cal.1963-12-02.vietnam-congress
-    c: 'Johnson to Senator Fulbright by telephone, on his secret taping system: no repeat of the Bay of Pigs; "I''m just asking you what we ought to be doing to pinch their nuts more than we''re doing."'
-    n: '[[w.leogrande-back-channel-to-cuba]], 80. To check: Schoultz, [[w.schoultz-that-infernal-little-cuban]], 214 (cited by [[w.leogrande-back-channel-to-cuba]], 80 n.4). Names: Johnson, Fulbright.'
+    c: 'Johnson to Senator Fulbright by telephone, on his secret taping system: no repeat of the Bay of Pigs;{2} "I''m just asking you what we ought to be doing to pinch their nuts more than we''re doing."{3} Fulbright warns against doing anything dramatic.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 80; [[w.schoultz-that-infernal-little-cuban]], 214. To check: Schoultz, [[w.schoultz-that-infernal-little-cuban]], 214 (cited by [[w.leogrande-back-channel-to-cuba]], 80 n.4). Names: Johnson, Fulbright.'
+    src:
+      c: 24c02d08
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 80: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 214: 3, 4'
     tags: [name:johnson-lyndon-b, name:fulbright-j-william, ok:fields-place, a:place:bay-of-pigs]
+  - id: cal.1963-12-02.cuba-3
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: cuba
+    c: Chase, asking to attend the day's Cuba meeting, is let in as note taker by Bundy, then uninvited, Johnson not liking large meetings. To Bundy he urges "a vigorous, tough, and nasty policy" to make life difficult for Castro and costly for the Soviets; the isolation measures, he notes, are exceedingly hard to carry out.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213–14, 229. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase, memorandum for Bundy, and "U.S. Policy towards Cuba," Dec. 2, 1963, Box 1, Chase Papers, Kennedy Library (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.2, 229 n.55). Names: Chase, Bundy, Johnson, Castro. Check: the place.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:johnson-lyndon-b, name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1963-12-02.cuba-4
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: cuba
+    c: 'Edwin Martin''s brief for Rusk: recommend every means short of military force to bring disorganization, uncertainty and discontent in Cuba, sabotage of Cuban ships outside Cuban waters and hit-and-run strikes on chosen targets; the present program has had success, the covert one has not yet had time to show it can use internal opposition.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213 n.3, 214. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: Martin to Rusk, "Your Meeting with the President on Cuba," Dec. 2, 1963, FRUS 1961–63, X–XII, microfiche supplement, doc. 721 (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.3). Names: Martin, Rusk. Check: the place.'
+    tags: [name:martin-edwin-m, name:rusk-dean, a:polity:cu]
+  - id: cal.1963-12-02.cuba-5
+    when: Dec. 2
+    date: '1963-12-02'
+    time: '1963-12-02T23:00:00Z'
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1963-12-02.cuba-3
+      - cal.1963-12-02.cuba-4
+    c: 'Johnson with advisers on Cuba in the Cabinet Room, no minutes taken: their briefing notes show all came to advocate the same course. He asks the Standing Group to widen the options.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213–14 (The schedule gives 6 p.m.; no minutes are found). Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: President''s schedule, Dec. 2, 1963, "6:00 P.M. Cuba—Cabinet Room (Mr. Bundy)," President''s Appointment File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.2); FRUS 1961–63, XI, 898 (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.2). Names: Johnson, Bundy.'
+    tags: [name:johnson-lyndon-b, name:bundy-mcgeorge, a:polity:cu]
+    time_zone: America/New_York
+  - id: cal.1963-12-02.cuba-6
+    when: Dec. 2
+    date: '1963-12-02'
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1963-12-02.cuba-5
+    c: The Standing Group instructs Crimmins, State's coordinator of Cuban affairs, to set out the pluses and minuses of every option, from doing nothing to full invasion; the CIA prepares a fresh analysis of conditions in Cuba.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 214. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). Names: Crimmins. Check: the day, "as LBJ was talking with Fulbright".'
+    tags: [name:crimmins-john-h, a:polity:cu]
   - id: cal.1963-12-03.state-constitutions-ok
     when: Dec. 3
     date: '1963-12-03'
@@ -1460,6 +1526,14 @@ entries:
       - 1963-12-03T13:00Z
       - 1963-12-03T17:00Z
     time_zone: America/New_York
+  - id: cal.1963-12-03.cuba-2
+    when: Dec. 3
+    date: '1963-12-03'
+    place: washington
+    thread: cuba
+    c: 'The mood Chase proposes toward Castro: content to let events run and raise pressure until he falls, no second Cuba in the hemisphere; but neither his head nor his people''s suffering wanted; if he can allay the Soviet tie and subversion, "we can probably work out a way to live amicably together and to build a prosperous Cuba"; if not, forget it.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 223. Made public: FRUS 1961–63, XI (1996). To check: Chase to Bundy, Dec. 3, 1963, FRUS 1961–63, XI, 899 (cited by [[w.schoultz-that-infernal-little-cuban]], 223 n.38). Names: Chase, Castro.'
+    tags: [name:chase-gordon, name:castro-fidel, a:polity:cu, a:polity:ussr]
   - id: cal.1963-12-04.africa
     when: Dec. 4
     date: '1963-12-04'
@@ -3382,8 +3456,16 @@ entries:
     date: '1963-12-06'
     place: washington
     thread: foreign-aid
-    c: The conference bill cuts off all aid to countries that within 60 days take no appropriate steps to stop their ships or planes carrying goods to or from Castro's Cuba, possibly affecting Italy, Britain, Morocco, Norway, Spain and Lebanon; and bars aid or a sugar quota to any Cuban government until it takes appropriate steps to return or compensate for American property seized since Jan. 1, 1959,, waivable by the President.
-    n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2155, 2156.'
+    c: The conference bill cuts off all aid to countries that within 60 days take no appropriate steps to stop their ships or planes carrying goods to or from Castro's Cuba, possibly affecting Italy, Britain, Morocco, Norway, Spain and Lebanon;{2} and bars aid or a sugar quota to any Cuban government until it takes appropriate steps to return or compensate for American property seized since Jan. 1, 1959,, waivable by the President.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2155, 2156. [[w.schoultz-that-infernal-little-cuban]], 231 n.63.'
+    src:
+      c: 712577b4
+      rows:
+        - 'w.cq-weekly-report Dec. 13, 1963, 2155, 2156: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 231 n.63: 2'
     tags: [name:castro-fidel, a:polity:cu, a:polity:it, a:polity:uk, a:polity:ma, a:polity:no, a:polity:es, a:polity:lb]
   - id: cal.1963-12-06.foreign-aid-6
     when: Dec. 6
@@ -4687,6 +4769,14 @@ entries:
     c: 'Attwood to Stevenson, for Johnson, "Latest Cuban Developments": Kennedy authorized the contact in September; Castro, not perhaps his Communist advisers, reportedly ready to go far; on Oct. 31 Castro invited him to Cuba, on Nov. 18 Vallejo said an agenda was coming, on Dec. 2 Lechuga spoke of Castro''s letter; Attwood sees nothing to lose in finding out what Castro wants.'
     n: '[FRUS 1961–63, XI, doc. 387](https://history.state.gov/historicaldocuments/frus1961-63v11/d387) (attachment; Attwood''s memorandum); [[w.leogrande-back-channel-to-cuba]], 82. Made public: FRUS 1961–63, XI (1996). Names: Attwood, Stevenson, Johnson, Kennedy, Castro, Vallejo, Lechuga.'
     tags: [name:attwood-william, name:stevenson-adlai-e, name:johnson-lyndon-b, name:kennedy-john-f, name:castro-fidel, name:rene-vallejo, name:lechuga-carlos, a:polity:cu]
+  - id: cal.1963-12-09.cuba-2
+    when: Dec. 9
+    date: '1963-12-09'
+    place: washington
+    thread: cuba
+    c: Chase to Bundy, still seeking an answer on whether Attwood may call Lechuga.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 223 n.37. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Bundy, "Cuba-Standing Group Meeting," Dec. 9, 1963, Box 24, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 223 n.37). Names: Chase, Bundy, Attwood, Lechuga. Check: the place.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:attwood-william, name:lechuga-carlos]
   - id: cal.1963-12-10.alabama-al
     when: Dec. 10
     date: '1963-12-10'
@@ -6483,6 +6573,14 @@ entries:
     c: 'Robert Kennedy to Rusk on travel to Cuba: there is no way really to stop it, and Justice would have to prosecute hundreds of young Americans; restricting travel goes against the freedoms he has sworn to protect; lifting the ban would be "more consistent with our views as a free society", in contrast with the Berlin Wall and Communist controls.'
     n: '[[w.leogrande-back-channel-to-cuba]], 104. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Kennedy to Rusk, "Travel to Cuba," Dec. 12, 1963, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 104 n.81). See [[cal.1963-12-13.robert-kennedy]]. Names: Robert Kennedy, Rusk.'
     tags: [name:kennedy-robert-f, name:rusk-dean, ok:fields-place, a:polity:cu, a:place:berlin]
+  - id: cal.1963-12-12.cuba
+    when: Dec. 12
+    date: '1963-12-12'
+    place: washington
+    thread: cuba
+    c: 'A CIA status report: Castro''s position seems to be eroding, yet he grows better at stifling dissent and countering exile raids; only invasion or blockade is sure to end his government, at the price of a crisis with the USSR and strain with allies and neutrals. Widen sabotage and harassment; lift the ban on exile raids and air strikes not run by the CIA; the economic noose can be tightened.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 214, 232. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: CIA, "Cuba—A Status Report," Dec. 12, 1963, FRUS 1961–63, X–XII, microfiche supplement, doc. 725 (cited by [[w.schoultz-that-infernal-little-cuban]], 214 n.5). Names: Castro. Check: the place.'
+    tags: [name:castro-fidel]
   - id: cal.1963-12-13.opinion-5
     when: Dec. 13
     date: '1963-12-13'
@@ -7187,6 +7285,14 @@ entries:
     c: 'Abba Schwartz and Chayes to the acting Secretary of State: the present travel restrictions are "inconsistent with traditional American liberties". Other State officials oppose lifting the ban, lest the United States seem hypocritical in isolating Castro.'
     n: '[[w.leogrande-back-channel-to-cuba]], 104. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Schwartz and Chayes, "Travel Regulations," Dec. 13, 1963, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 104 n.82). See [[cal.1963-12-13.robert-kennedy]]. Names: Schwartz, Chayes, Castro.'
     tags: [name:schwartz-abba-p, name:chayes-abram, name:castro-fidel, a:polity:us]
+  - id: cal.1963-12-13.cuba-2
+    when: Dec. 13
+    date: '1963-12-13'
+    place: washington
+    thread: cuba
+    c: The NSC Standing Group advises against resuming freelance exile raids and recommends intensifying CIA-controlled sabotage.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 215. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 901–2 (cited by [[w.schoultz-that-infernal-little-cuban]], 215 n.7). Check: the place.'
+    tags: [a:polity:cu]
   - id: cal.1963-12-14.latin-america
     when: Dec. 14
     date: '1963-12-14'
@@ -7774,6 +7880,15 @@ entries:
     c: '*Pravda* prints the builders'' report that the first stage of phosphorus and phosphoric acid and the second of synthetic alcohol are in operation at the Stavropol chemical works.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 1101 n.3 (the editors). To check: *Pravda*, Dec. 15, 1963 (cited by [[w.prezidium-tsk-kpss-1954]], I, 1101 n.3).'
     tags: [polity:ussr, a:place:stavropol]
+  - id: cal.1963-12-15.cuba
+    when: Dec. 15
+    date: '1963-12-15'
+    place: washington
+    thread: cuba
+    also: [trade]
+    c: 'Bundy gives Johnson a 22-page paper on the options. Two pages on unleashing the exiles find the disadvantages "over-riding": the public position since Mar. 30, 1963, is that violations of the neutrality laws will not be tolerated, and amateur raiders, homed in Florida, do not want to move abroad. Some thirty Free World ships a month are still in the Cuban trade.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 215–16, 230. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: "Meeting on Cuba—December 19, 1963," Dec. 15, 1963, Box 1, Chase Papers, Kennedy Library (cited by [[w.schoultz-that-infernal-little-cuban]], 215 n.8, 216 n.10, 230 n.60). Names: Bundy, Johnson. Check: the place; LeoGrande and Kornbluh''s entry dates the paper to Dec. 19.'
+    tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, a:place:florida, a:polity:cu]
   - id: cal.1963-12-16.school-aid
     when: Dec. 16
     date: '1963-12-16'
@@ -9903,15 +10018,25 @@ entries:
     thread: cuba
     follows:
       - cal.1963-12-19.cuba-3
-    c: 'The White House, 10:55 a.m.: Johnson briefed on Cuba by FitzGerald and Bundy, Ball, Vance, Wheeler, Helms and others present. No attack on the Matanzas power plant for now, low-risk sabotage to go on; Artime''s and Ray''s groups to operate from outside the United States.{1} Bundy: the "very tenuous, sensitive, and marginal contacts" with Castro, at his initiative; Kennedy''s speech of Nov. 18 meant to encourage revolt within Cuba and to warn there would be no other Cuba.{2} Bundy: Washington must decide whether to listen to what Castro has to say. Ball: U.S. contacts could unsettle Cuba''s relations with the Soviets. No one else speaks for or against going on; Johnson shelves the back-channel talks.{3}'
-    n: '[FRUS 1964–68, XXXII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v32/d227) (n.2). [FRUS 1961–63, XI, doc. 388](https://history.state.gov/historicaldocuments/frus1961-63v11/d388) (Chase''s memorandum, drafted Dec. 27; n. 3: Carter''s and FitzGerald''s memoranda give the decision on Matanzas as Johnson''s). [[w.paterson-contesting-castro]], 261–62 nn.49, 54 (Bundy on the speech of Nov. 18; the contacts "tenuous" and "marginal"); [[w.leogrande-back-channel-to-cuba]], 83–84. Made public: [[w.paterson-contesting-castro]] (1994), from the National Security File; FRUS 1961–63, XI. The order: after [[cal.1963-12-19.cuba-3]], [[w.leogrande-back-channel-to-cuba]], 82 (the memorandum written in preparation for the meeting). To check: [[w.attwood-reds-and-the-blacks]], 146 (the contacts put "on ice"; cited by [[w.paterson-contesting-castro]], 262 n.54). See [[cal.1963-11-18.cuba]]. Names: Johnson, FitzGerald, Bundy, Ball, Vance, Wheeler, Helms, Artime, Ray, Castro, Kennedy.'
+    c: 'The White House, 10:55 a.m.: Johnson briefed on Cuba by FitzGerald and Bundy, Ball, Vance, Wheeler, Helms and others present.{4} No attack on the Matanzas power plant for now, low-risk sabotage to go on;{5} Artime''s and Ray''s groups to operate from outside the United States.{6} Bundy: the "very tenuous, sensitive, and marginal contacts" with Castro, at his initiative;{9} Kennedy''s speech of Nov. 18 meant to encourage revolt within Cuba and to warn there would be no other Cuba.{10} Bundy: Washington must decide whether to listen to what Castro has to say.{7} Ball: U.S. contacts could unsettle Cuba''s relations with the Soviets. No one else speaks for or against going on; Johnson shelves the back-channel talks.{8}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+      '7': '3'
+      '8': '3'
+      '9': '2'
+      '10': '2'
+    n: '[FRUS 1964–68, XXXII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v32/d227) (n.2). [FRUS 1961–63, XI, doc. 388](https://history.state.gov/historicaldocuments/frus1961-63v11/d388) (Chase''s memorandum, drafted Dec. 27; n. 3: Carter''s and FitzGerald''s memoranda give the decision on Matanzas as Johnson''s). [[w.paterson-contesting-castro]], 261–62 nn.49, 54 (Bundy on the speech of Nov. 18; the contacts "tenuous" and "marginal"); [[w.leogrande-back-channel-to-cuba]], 83–84; [[w.schoultz-that-infernal-little-cuban]], 215; [[w.schoultz-that-infernal-little-cuban]], 223. Made public: [[w.paterson-contesting-castro]] (1994), from the National Security File; FRUS 1961–63, XI. The order: after [[cal.1963-12-19.cuba-3]], [[w.leogrande-back-channel-to-cuba]], 82 (the memorandum written in preparation for the meeting). To check: [[w.attwood-reds-and-the-blacks]], 146 (the contacts put "on ice"; cited by [[w.paterson-contesting-castro]], 262 n.54). See [[cal.1963-11-18.cuba]]. Names: Johnson, FitzGerald, Bundy, Ball, Vance, Wheeler, Helms, Artime, Ray, Castro, Kennedy.'
     src:
       c: 171b41e0
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d388: 1, 2'
-        - 'w.paterson-contesting-castro 261–62 nn.49, 54: 2'
-        - 'via x.1963-12-19.meeting-with-the-president-cuba: 1, 2'
-        - 'w.leogrande-back-channel-to-cuba 83–84: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d388: 4, 5, 6, 9, 10'
+        - 'w.paterson-contesting-castro 261–62 nn.49, 54: 9, 10'
+        - 'via x.1963-12-19.meeting-with-the-president-cuba: 4, 5, 6, 9, 10'
+        - 'w.leogrande-back-channel-to-cuba 83–84: 7, 8'
+        - 'w.schoultz-that-infernal-little-cuban 215: 5'
+        - 'w.schoultz-that-infernal-little-cuban 223: 9, 7'
     gloss:
       title: Commentary
       text:
@@ -10517,8 +10642,16 @@ entries:
     date: '1963-12-19'
     place: washington
     thread: cuba
-    c: 'McGeorge Bundy briefs Johnson in a memorandum for the day''s meeting: the minimum aim is to keep Cuba from being a Soviet satellite or a threat to neighbors; the Soviets are pressed to withdraw most troops, Latin American states enlisted against subversion, and the Venezuelan arms cache gives ground for OAS isolation; CIA operations, with autonomous exile infiltration and sabotage from January 1964, might bring such disorganization and discontent that Castro is overthrown.'
-    n: '[[w.leogrande-back-channel-to-cuba]], 82–83. To check: "Meeting on Cuba—December 19, 1963," memorandum for the President, 8, National Security File, Johnson Library (cited by [[w.leogrande-back-channel-to-cuba]], 82 n.14, 83 n.15). Made public: [[w.leogrande-back-channel-to-cuba]] (2014). See [[cal.1963-12-19.cuba]]. Names: McGeorge Bundy, Johnson, Castro.'
+    c: 'McGeorge Bundy briefs Johnson in a memorandum for the day''s meeting: the minimum aim is to keep Cuba from being a Soviet satellite or a threat to neighbors;{2} the Soviets are pressed to withdraw most troops, Latin American states enlisted against subversion, and the Venezuelan arms cache gives ground for OAS isolation; CIA operations, with autonomous exile infiltration and sabotage from January 1964, might bring such disorganization and discontent that Castro is overthrown.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 82–83; [[w.schoultz-that-infernal-little-cuban]], 215. Check: Schoultz, 215, dates Bundy''s paper to Dec. 15. To check: "Meeting on Cuba—December 19, 1963," memorandum for the President, 8, National Security File, Johnson Library (cited by [[w.leogrande-back-channel-to-cuba]], 82 n.14, 83 n.15). Made public: [[w.leogrande-back-channel-to-cuba]] (2014). See [[cal.1963-12-19.cuba]]. Names: McGeorge Bundy, Johnson, Castro.'
+    src:
+      c: 7631d904
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 82–83: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 215: 2'
     tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, name:castro-fidel, a:polity:cu, a:polity:ussr, a:polity:ve]
   - id: cal.1963-12-19.cuba-4
     when: Dec. 19
@@ -10529,6 +10662,36 @@ entries:
     c: 'Bundy, same memorandum: "Accommodation with Castro on U.S. Terms"; U.S. operations, isolation and distrust of Moscow may leave Castro "no choice," and his recent accommodation noises could indicate he is willing to go a long way to meet U.S. terms. A message might say the U.S. will keep up pressure until he falls but does not want his head or the people''s suffering: allay the Soviet connection and the subversion and both can live amicably, or forget it. Arguments against coming to terms can be rebutted; accommodation remains "a distinct possibility, if not now then for later."'
     n: '[[w.leogrande-back-channel-to-cuba]], 83. To check: the same memorandum, 17 (cited by [[w.leogrande-back-channel-to-cuba]], 83 n.16). Made public: [[w.leogrande-back-channel-to-cuba]] (2014). The words of the message are nearly those of Chase''s memorandum of Dec. 3 ([FRUS 1961–63, XI, doc. 384](https://history.state.gov/historicaldocuments/frus1961-63v11/d384)). See [[cal.1963-12-03.cuba]]. Names: McGeorge Bundy, Castro.'
     tags: [name:bundy-mcgeorge, name:castro-fidel, a:place:moscow]
+  - id: cal.1963-12-19.cuba-6
+    when: Dec. 19
+    date: '1963-12-19'
+    place: washington
+    thread: cuba
+    part_of: cal.1963-12-19.cuba
+    c: FitzGerald reports four sabotage operations and a plan for CIA-run exiles to blow up a Matanzas power plant open to attack from the sea. Vance and Wheeler favor it, freelance pilots to bomb it; Bundy would lie low while Cuba's arms to Venezuela are condemned; Rusk fears a slower Soviet withdrawal, Alexis Johnson a downed U-2. Johnson's decision takes in planning toward an air strike capability.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 215. Made public: FRUS 1961–63, XI (1996). To check: Chase, memorandum of meeting with President Johnson, Dec. 19, 1963, FRUS 1961–63, XI, 904–9 (cited by [[w.schoultz-that-infernal-little-cuban]], 215 n.9). Names: FitzGerald, Vance, Wheeler, Bundy, Rusk, Alexis Johnson, Johnson.'
+    tags: [name:fitzgerald-desmond, name:vance-cyrus, name:wheeler-earle, name:bundy-mcgeorge, name:rusk-dean, name:johnson-u-alexis, name:johnson-lyndon-b, a:polity:cu, a:polity:ve, a:polity:ussr]
+  - id: cal.1963-12-19.cuba-7
+    when: Dec. 19
+    date: '1963-12-19'
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1963-12-19.cuba-6
+    part_of: cal.1963-12-19.cuba
+    c: 'FitzGerald reopens support for freelance exile sabotage; Johnson asks only what the autonomous groups cost, five million dollars a year, FitzGerald answers; Bundy: "we cannot expect too much effect from their raids." No decision: the groups are not unleashed, but stay on the CIA''s payroll.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 215–16. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 904–9 (cited by [[w.schoultz-that-infernal-little-cuban]], 215 n.9). Names: FitzGerald, Johnson, Bundy.'
+    tags: [name:fitzgerald-desmond, name:johnson-lyndon-b, name:bundy-mcgeorge, a:polity:cu]
+  - id: cal.1963-12-19.cuba-8
+    when: Dec. 19
+    date: '1963-12-19'
+    place: washington
+    thread: cuba
+    also: [trade, spain, britain]
+    part_of: cal.1963-12-19.cuba
+    c: 'Johnson returns several times to economic denial ("Promote greater economic blockade"). FitzGerald: equipment Cuba needs comes via Canada and Britain. Johnson orders a memorandum naming companies and goods for talks with Home and Pearson. Crimmins would use the new aid ban; Bundy warns the Soviets can carry all Cuba''s shipping, and calls Spain a high priority target.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 226, 231, 232, 233. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 904–9 (cited by [[w.schoultz-that-infernal-little-cuban]], 226 n.48, 231 n.63, 232 n.65, 233 n.71); Carter and FitzGerald, memoranda of the meeting, FRUS 1961–63, X–XII, microfiche supplement, doc. 733 (cited by [[w.schoultz-that-infernal-little-cuban]], 226 n.48); Wheeler, "Meeting with President on Cuba, 1100 hrs. 19 Dec 1963," Califano Papers, National Archives (cited by [[w.schoultz-that-infernal-little-cuban]], 226 n.48). Names: Johnson, FitzGerald, Douglas-Home, Pearson, Crimmins, Bundy.'
+    tags: [name:johnson-lyndon-b, name:fitzgerald-desmond, name:douglas-home-alec, name:pearson-lester-b, name:crimmins-john-h, name:bundy-mcgeorge, a:polity:cu, a:polity:ca, a:polity:uk, a:polity:es, a:polity:ussr]
   - id: cal.1963-12-20.opinion-5
     when: Dec. 20
     date: '1963-12-20'
@@ -10854,8 +11017,13 @@ entries:
     also: [trade]
     follows:
       - cal.1963-12-19.cuba
-    c: NSAM 274, out of the Cuba meeting of Dec. 19, calls for a study of free-world economic ties with Cuba.
-    n: '[FRUS 1964–68, XXXII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v32/d227) (n.2; NSAM 274 printed in FRUS 1961–63, XI, doc. 389). Made public: FRUS 1964–68, XXXII (2005). Names: Johnson.'
+    c: NSAM 274, out of the Cuba meeting of Dec. 19, calls for a study of free-world economic ties with Cuba.{1}
+    n: '[FRUS 1964–68, XXXII, doc. 227](https://history.state.gov/historicaldocuments/frus1964-68v32/d227) (n.2; NSAM 274 printed in FRUS 1961–63, XI, doc. 389). [[w.schoultz-that-infernal-little-cuban]], 226 n.48. Made public: FRUS 1964–68, XXXII (2005). Names: Johnson.'
+    src:
+      c: d98b6eb8
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d227: 1'
+        - 'w.schoultz-that-infernal-little-cuban 226 n.48: 1'
     tags: [name:johnson-lyndon-b, a:polity:cu]
   - id: cal.1963-12-20.trade-2
     when: Dec. 20
@@ -11070,6 +11238,16 @@ entries:
     c: A Bulgarian report records that the Chinese formally reject the proposal to stop polemics on the ground that Khrushchev's was "personal" and not "issued in the name of the [Soviet] party."
     n: '[[w.luthi-sino-soviet-split]], 278. To check: "Information," Dec. 20, 1963, Arkhiv na Ministerstvoto na Vnshnite Raboti [Archive of the Ministry of Foreign Relations] (AMVnR), o. 20a, a.e. 1083, 2 (cited by [[w.luthi-sino-soviet-split]], 278 n.36). Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, polity:bg, polity:prc, polity:ussr]
+  - id: cal.1963-12-20.cuba-5
+    when: Dec. 20
+    date: '1963-12-20'
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1963-12-19.cuba
+    c: 'Chase: from the tenor of the President''s meeting of the day before, his reaction to talking with Castro was somewhere between lukewarm and cool.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 223. Made public: FRUS 1961–63, XI (1996). To check: Chase to Bundy, Dec. 20, 1963, FRUS 1961–63, XI, 908 n. (cited by [[w.schoultz-that-infernal-little-cuban]], 223 n.39). Names: Chase, Johnson, Castro. Check: the place.'
+    tags: [name:chase-gordon, name:johnson-lyndon-b, name:castro-fidel]
   - id: cal.1963-12-21.vietnam
     when: Dec. 21
     date: '1963-12-21'
@@ -17526,3 +17704,50 @@ entries:
     c: Venezuela formally asks a meeting of consultation of the OAS to sanction Cuba, after the arms cache traced back to Cuba.
     n: '[[w.leogrande-back-channel-to-cuba]], 99. See [[cal.1963-11-28.latin-america-venezuela]]. Names: none. Check: the day; the book dates the tracing of the cache to December.'
     tags: [ok:fields-place, a:polity:ve, a:polity:cu]
+  - id: cal.1963-12.cuba-2
+    when: Dec., by the 12th
+    date: 1963-12
+    at: before 1963-12-12
+    place: washington
+    thread: cuba
+    c: 'Crimmins''s paper sets out sabotage options without agreeing or disagreeing: selective covert relaxation of controls on Florida exile groups wishing to sabotage and infiltrate, and air attacks on chosen economic installations by autonomous exile groups from bases outside the United States.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 214–15. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: "Possible Further Unilateral and Bilateral Actions to Increase Pressure on Cuba (Short of Use of Force)," FRUS 1961–63, X–XII, microfiche supplement, doc. 727 (cited by [[w.schoultz-that-infernal-little-cuban]], 214 n.6). Names: Crimmins. Check: the place.'
+    tags: [name:crimmins-john-h, a:place:florida, a:polity:us, a:polity:cu]
+  - id: cal.1963-12.cuba-3
+    when: Dec., mid
+    date: 1963-12
+    at: after 1963-12-13
+    place: washington
+    thread: cuba
+    c: In a meeting with Johnson and Moyers, Bromley Smith recommends that any contact between Attwood and a representative of Castro be avoided.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 223 n.38. Made public: FRUS 1961–63, XI (1996). To check: Bromley Smith, memorandum for the record, after Dec. 13, 1963, FRUS 1961–63, XI, 902, 907–8 (cited by [[w.schoultz-that-infernal-little-cuban]], 223 n.38). Names: Smith, Johnson, Moyers, Attwood, Castro. Check: the day.'
+    tags: [name:smith-bromley-k, name:johnson-lyndon-b, name:moyers-bill, name:attwood-william, name:castro-fidel]
+  - id: cal.1963-12.cuba-4
+    when: Dec., by the 16th
+    date: 1963-12
+    at: before 1963-12-16
+    place: washington
+    thread: cuba
+    also: [latin-america-venezuela]
+    c: State's first statement on Cuba under Johnson, seconding Venezuela's call for an OAS meeting, condemns Castro's government for "fomenting violence in other American Republics."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 227. To check: *Department of State Bulletin*, Dec. 16, 1963, 913 (cited by [[w.schoultz-that-infernal-little-cuban]], 227 n.50). See [[cal.1963-11-28.latin-america-venezuela]]. Names: Castro, Johnson. Check: the day.'
+    tags: [name:castro-fidel, name:johnson-lyndon-b, a:polity:cu, a:polity:ve]
+  - id: cal.1963-12.cuba-5
+    when: Dec.
+    date: 1963-12
+    at: after 1963-12-01
+    place: washington
+    thread: cuba
+    also: [latin-america-venezuela]
+    c: The OAS Council names a team of five states, the United States among them, to look into the arms shipment to Venezuela.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 228. Check: the day; the place.'
+    tags: [a:polity:us, a:polity:ve, a:polity:cu]
+  - id: cal.1963-12.cuba-6
+    when: Dec., by the 19th
+    date: 1963-12
+    at: before 1963-12-19
+    thread: cuba
+    also: [spain, trade]
+    c: Madrid signs a three-year agreement to buy Cuban sugar well above the world price, Cuba to buy a broad range of Spanish goods.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 233. Check: the month; "shortly" before the Dec. 19 meeting.'
+    tags: [a:place:madrid, a:polity:cu]

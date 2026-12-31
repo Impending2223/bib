@@ -441,8 +441,16 @@ entries:
     place: new-york
     thread: cuba
     also: [oil]
-    c: Rubottom and Mann go to New York to meet representatives of Esso (New Jersey), Texas and Shell on the Cuban demand to process Russian crude. The companies take Anderson's five points as the groundwork for a decision against Cuba. Rubottom judges that the companies reached their decisions independently.
-    n: '[FRUS 1958–60, VI, doc. 525](https://history.state.gov/historicaldocuments/frus1958-60v06/d525) (memorandum, Rubottom to Herter, June 2; Secret; marked "Not forwarded. Hold for record purposes"). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-05-31.cuba-2]]. Names: Rubottom, Mann, Anderson.'
+    c: Rubottom and Mann go to New York to meet representatives of Esso (New Jersey), Texas and Shell on the Cuban demand to process Russian crude.{2} The companies take Anderson's five points as the groundwork for a decision against Cuba. Rubottom judges that the companies reached their decisions independently.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VI, doc. 525](https://history.state.gov/historicaldocuments/frus1958-60v06/d525) (memorandum, Rubottom to Herter, June 2; Secret; marked "Not forwarded. Hold for record purposes"). [[w.schoultz-that-infernal-little-cuban]], 120. Made public: FRUS 1958–60, VI (1991). See [[cal.1960-05-31.cuba-2]]. Names: Rubottom, Mann, Anderson.'
+    src:
+      c: fc1f3690
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d525: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 120: 2'
     tags: [name:rubottom-roy-r-jr, name:mann-thomas-c, name:anderson-robert-b, a:place:new-york-city, a:place:new-jersey, a:place:texas, a:polity:cu, a:polity:ussr]
   - id: cal.1960-06-01.testing
     when: June 1
@@ -21709,18 +21717,23 @@ entries:
     place: washington
     thread: cuba
     also: [sugar]
-    c: 'NSC, special meeting on Cuba. After Cabell''s briefing, Herter: few Latin American heads of state will take a strong anti-Castro line, fearing pro-Castro elements at home. Nixon, troubled that Cuba''s economy has not worsened since Batista fell, asks for more pressure. Anderson and Dillon: cut Cuba''s sugar quota 20 to 25 percent; apply the Trading with the Enemy Act; keep the refineries refusing Soviet oil, deny tankers. Anderson: agree first to go the whole way. Herter: the OAS Charter makes it hard to do openly. Gates suggests bonuses for cooperative states; Nixon wants no more arms there. Anderson fears a Soviet–Cuban pact from a Castro visit to Moscow; Nixon: the President should call one an "intrusion." Herter would keep Khrushchev from Cuba by denying him other invitations. The Frente not to be played up.{1} Cabell: the paramilitary plan is a force of 500 in 25 teams of 20 to organize and train dissident groups, which depends on dissident forces that "have not emerged in strength"; "sterile" aircraft held by Defense for the CIA; a Cuban "foreign legion" of troops from Communist nations, mainly the eastern satellites, would hurt a purely clandestine plan; he raises "volunteers" from U.S. Special Forces. Nixon asks the State Department about OAS support and the economic pressures, sugar, oil and tariffs, and urges "strong, positive action" to avoid being labeled "Uncle Sucker."{2} By the survey the paper for the briefing sets a force of at least 500 in some 25 teams with radio operators to lead dissident groups, an exile air force in preparation and boats sought, and doubts a purely clandestine effort can cope with Castro''s growing forces, no willing dissidents having emerged in strength.{3} At NSC meetings Nixon holds the United States better prepared to face communism in Cuba than in Guatemala in 1954, worries that the OAS responds weakly and says Cuba must not become a Soviet satellite.{4}'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 28–29). [FRUS 1958–60, VI, doc. 532](https://history.state.gov/historicaldocuments/frus1958-60v06/d532) (notes by Esterline, in his memorandum to Gray of June 25; Secret; Eisenhower Library, Project "Clean Up" Records, NSC Special Meetings; n.1: the time and place from an unsigned memorandum of the decisions; n.2: only two of the three measures printed; the visit to Moscow Fidel Castro''s in the text, "Raúl?" the editors''; n.5: Gray to Lay, June 29, his own account of the passage on Khrushchev''s invitation, Mexico the concern, King reassuring). [[w.pfeiffer-official-history-of-the]], III, 259–62, and 260 n.17, 261 n.18, 262 nn.18a, 19 (Cabell''s briefing; Nixon presiding); [[w.pfeiffer-official-history-of-the]], III, 260–62, and 261 n.18, 262 nn.18a, 19; [[w.gellman-president-and-the-apprentice]], 551 (the intrusion and Uncle Sucker; Nixon''s words at NSC meetings); [[w.leogrande-back-channel-to-cuba]], 36. Made public: FRUS 1958–60, VI (1991). Check: Gellman, 551, gives Nixon''s words as said at NSC meetings, without days. To check: Esterline, memorandum for Gray, June 25, 1960, "Notes on Policy Discussion which Followed the CIA Briefing of the NSC on Cuba, 22 Jun 60"; Lay, memorandum for Esterline, June 29, 1960 (cited by [[w.pfeiffer-official-history-of-the]], III, 262 n.19). See [[cal.1960-06-22.transition-and-staff-nsc]]. Names: Cabell, Herter, Castro, Nixon, Batista, Robert Anderson, Dillon, Gates, Khrushchev. Check: the 448th meeting is put at the same hour ([[cal.1960-06-22.transition-and-staff-nsc]]).'
+    c: 'NSC, special meeting on Cuba. After Cabell''s briefing, Herter: few Latin American heads of state will take a strong anti-Castro line, fearing pro-Castro elements at home. Nixon, troubled that Cuba''s economy has not worsened since Batista fell, asks for more pressure. Anderson and Dillon: cut Cuba''s sugar quota 20 to 25 percent; apply the Trading with the Enemy Act;{5} keep the refineries refusing Soviet oil, deny tankers.{6} Anderson: agree first to go the whole way. Herter: the OAS Charter makes it hard to do openly. Gates suggests bonuses for cooperative states; Nixon wants no more arms there. Anderson fears a Soviet–Cuban pact from a Castro visit to Moscow; Nixon: the President should call one an "intrusion." Herter would keep Khrushchev from Cuba by denying him other invitations. The Frente not to be played up.{7} Cabell: the paramilitary plan is a force of 500 in 25 teams of 20 to organize and train dissident groups, which depends on dissident forces that "have not emerged in strength"; "sterile" aircraft held by Defense for the CIA; a Cuban "foreign legion" of troops from Communist nations, mainly the eastern satellites, would hurt a purely clandestine plan; he raises "volunteers" from U.S. Special Forces. Nixon asks the State Department about OAS support and the economic pressures, sugar, oil and tariffs, and urges "strong, positive action" to avoid being labeled "Uncle Sucker."{2} By the survey the paper for the briefing sets a force of at least 500 in some 25 teams with radio operators to lead dissident groups, an exile air force in preparation and boats sought, and doubts a purely clandestine effort can cope with Castro''s growing forces, no willing dissidents having emerged in strength.{3} At NSC meetings Nixon holds the United States better prepared to face communism in Cuba than in Guatemala in 1954, worries that the OAS responds weakly and says Cuba must not become a Soviet satellite.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '1'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 28–29). [FRUS 1958–60, VI, doc. 532](https://history.state.gov/historicaldocuments/frus1958-60v06/d532) (notes by Esterline, in his memorandum to Gray of June 25; Secret; Eisenhower Library, Project "Clean Up" Records, NSC Special Meetings; n.1: the time and place from an unsigned memorandum of the decisions; n.2: only two of the three measures printed; the visit to Moscow Fidel Castro''s in the text, "Raúl?" the editors''; n.5: Gray to Lay, June 29, his own account of the passage on Khrushchev''s invitation, Mexico the concern, King reassuring). [[w.pfeiffer-official-history-of-the]], III, 259–62, and 260 n.17, 261 n.18, 262 nn.18a, 19 (Cabell''s briefing; Nixon presiding); [[w.pfeiffer-official-history-of-the]], III, 260–62, and 261 n.18, 262 nn.18a, 19; [[w.gellman-president-and-the-apprentice]], 551 (the intrusion and Uncle Sucker; Nixon''s words at NSC meetings); [[w.leogrande-back-channel-to-cuba]], 36; [[w.schoultz-that-infernal-little-cuban]], 120. Made public: FRUS 1958–60, VI (1991). Check: Gellman, 551, gives Nixon''s words as said at NSC meetings, without days. To check: Esterline, memorandum for Gray, June 25, 1960, "Notes on Policy Discussion which Followed the CIA Briefing of the NSC on Cuba, 22 Jun 60"; Lay, memorandum for Esterline, June 29, 1960 (cited by [[w.pfeiffer-official-history-of-the]], III, 262 n.19). See [[cal.1960-06-22.transition-and-staff-nsc]]. Names: Cabell, Herter, Castro, Nixon, Batista, Robert Anderson, Dillon, Gates, Khrushchev. Check: the 448th meeting is put at the same hour ([[cal.1960-06-22.transition-and-staff-nsc]]).'
     src:
       c: 08741062
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d532: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d532: 5, 6, 7'
         - 'w.pfeiffer-official-history-of-the III, 259–62, and 260 n.17, 261 n.18, 262 nn.18a, 19: ?'
         - 'w.pfeiffer-official-history-of-the III, 260–62, and 261 n.18, 262 nn.18a, 19: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
         - 'w.gellman-president-and-the-apprentice 551: 4'
         - 'via w.gellman-president-and-the-apprentice 551 n.31: 4'
-        - 'w.leogrande-back-channel-to-cuba 36: 1, 2, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 36: 5, 6, 7, 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 120: 6'
     tags: [name:cabell-charles-p, name:herter-christian-a, name:castro-fidel, name:nixon-richard-m, name:batista-y-zaldivar-fulgencio, name:anderson-robert-b, name:dillon-c-douglas, name:gates-thomas-s-jr, name:khrushchev-nikita-s, name:gray-gordon, a:polity:cu, a:place:moscow, a:polity:us, a:polity:gt]
     time_range:
       - 1960-06-22T18:30Z
@@ -22297,6 +22310,14 @@ entries:
     also: [jewish-diaspora]
     c: The federal government decides to make payments also to victims of Nazi medical experiments living in states with which it has no diplomatic relations, and who so have no claim under the Federal Compensation Act of June 29, 1956.
     n: '[[w.aapd-1961]], no. 90, 431 n.5. Made public: [[w.aapd-1961]]. To check: *Die Kabinettsprotokolle der Bundesregierung* 1960, 231 (cited by [[w.aapd-1961]], no. 90, 431 n.5). Check: the place.'
+  - id: cal.1960-06-22.cuba-5
+    when: June 22
+    date: '1960-06-22'
+    thread: cuba
+    part_of: cal.1960-06-22.cuba-2
+    c: At the special NSC meeting Nixon argues that U.S. airlines serving Cuba should be ordered not to use the Soviet oil, and is adamant when Herter seems lukewarm.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 121. Made public: FRUS 1958–60, VI (1991). To check: Notes on the discussion at the special meeting of the NSC, June 22, 1960, FRUS 1958–60, VI, 951 (cited by [[w.schoultz-that-infernal-little-cuban]], 603 n.37). Names: Nixon, Herter. Check: Schoultz sets the meeting three days before the Republican convention.'
+    tags: [name:nixon-richard-m, name:herter-christian-a, a:polity:cu, a:polity:ussr]
   - id: cal.1960-06-23.medicare
     when: June 23
     date: '1960-06-23'
@@ -23425,6 +23446,13 @@ entries:
     c: 'FBI headquarters sends the New York office a plan to burglarize the Young Socialist Alliance''s headquarters between midnight and 4 a.m. on June 30: floor, lock, lighting and street, to get the national organization''s records and members.'
     n: '[[w.sen-church-final-report-book-iii]], 361–62. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, June 23, 1960 (cited by [[w.sen-church-final-report-book-iii]], 362 n.41). Check: whether the entry took place as planned. Check: the place.'
     tags: [ok:fields-time, a:place:new-york-city]
+  - id: cal.1960-06-23.cuba-3
+    when: June 23–24
+    date: '1960-06-23'
+    thread: cuba
+    c: Castro warns that "they are adopting there a law against our economy," and on radio and television that if Cuba loses part or all of its quota, the Americans can lose part or all of their investments; he will act the day the quota is cut.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 124. To check: Castro, speeches, June 23–24 and 24, 1960 (cited by [[w.schoultz-that-infernal-little-cuban]], 124 n.49). Names: Castro.'
+    tags: [name:castro-fidel, a:polity:cu]
   - id: cal.1960-06-24.latin-america
     when: June 24
     date: '1960-06-24'
@@ -26947,8 +26975,16 @@ entries:
     place: washington
     thread: cuba
     part_of: cal.1960-06-27.cuba-5
-    c: 'Anderson: go the whole way under the Trading with the Enemy Act, freezing Cuban public accounts and accepting sugar rationing, or not at all; time favors Castro; the President should warn against any Cuban–Soviet security pact.'
-    n: '[FRUS 1958–60, VI, doc. 536](https://history.state.gov/historicaldocuments/frus1958-60v06/d536) (memorandum of a conference, Department of State, June 27; Secret; Limit Distribution; drafted by Stevenson, approved July 26; the attachment, Gray''s questions; the afternoon from [FRUS 1958–60, VI, doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v06/d539)). Made public: FRUS 1958–60, VI (1991). The order: after [[cal.1960-06-27.cuba-4]], by the hours: the President''s meeting ended at 11:14 a.m. and this was in the afternoon. See [[cal.1960-06-27.cuba-5]]. Names: Castro, Anderson.'
+    c: 'Anderson: go the whole way under the Trading with the Enemy Act, freezing Cuban public accounts and accepting sugar rationing, or not at all;{2} time favors Castro; the President should warn against any Cuban–Soviet security pact.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VI, doc. 536](https://history.state.gov/historicaldocuments/frus1958-60v06/d536) (memorandum of a conference, Department of State, June 27; Secret; Limit Distribution; drafted by Stevenson, approved July 26; the attachment, Gray''s questions; the afternoon from [FRUS 1958–60, VI, doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v06/d539)). [[w.schoultz-that-infernal-little-cuban]], 127. Made public: FRUS 1958–60, VI (1991). The order: after [[cal.1960-06-27.cuba-4]], by the hours: the President''s meeting ended at 11:14 a.m. and this was in the afternoon. See [[cal.1960-06-27.cuba-5]]. Names: Castro, Anderson.'
+    src:
+      c: 2f7be988
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d536: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 127: 2'
     tags: [name:castro-fidel, name:anderson-robert-b, a:polity:ussr]
   - id: cal.1960-06-27.cuba-21
     when: June 27
@@ -27990,6 +28026,14 @@ entries:
     c: Kennedy asks Theodore White, "Teddy, tell me why the Jews in Israel are so different from the Jews in this country. They are so tough." White, a Jew, notes that he was "disappointed" by the suggestion that "Jews in this country aren't tough"; Kennedy goes on, "there [are] all these brilliant N[egro] leaders.… In no other people is the gap between the [leaders] and the led so [great]."
     n: '[[w.beschloss-crisis-years]], 647–48. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: White notes, June 27, 1960, Schlesinger Papers (cited by [[w.beschloss-crisis-years]], 647). Names: Kennedy, White.'
     tags: [name:kennedy-john-f, name:white-theodore-h, a:polity:il]
+  - id: cal.1960-06-27.cuba-25
+    when: June 27
+    date: '1960-06-27'
+    thread: cuba
+    also: [oil]
+    c: Anderson and Dillon suggest that the airlines could claim the Soviet oil is "of improper grade or not adequate in terms of octane."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 603 n.37. Made public: FRUS 1958–60, VI (1991). To check: "Questions Concerning a Program of Economic Pressures against Castro," June 27, 1960, FRUS 1958–60, VI, 958–66 (cited by [[w.schoultz-that-infernal-little-cuban]], 603 n.37). Names: Anderson, Dillon.'
+    tags: [name:anderson-robert-b, name:dillon-c-douglas, a:polity:cu, a:polity:ussr]
   - id: cal.1960-06-28.specials
     when: June 28
     date: '1960-06-28'
@@ -28379,8 +28423,16 @@ entries:
     date: '1960-06-28'
     place: havana
     thread: cuba
-    c: 'Bonsal to Rubottom, Eyes Only: the situation is "pretty hopeless," each side retaliating by unilateral acts with little or no prior discussion. Before any decision fixing Cuban sugar quotas under the proposed legislation, he asks an instruction to discuss the action and its reasons with the Cubans at the highest level, so their views may modify it. Havana is already talking of Cuba''s quota additions diverted to meet electoral commitments in the United States. He doubts the United States wants "a good solid slap at Cuba"; it should act in defense of its interests in a way convincing to opinion in Cuba, at home and in the other republics.'
-    n: '[FRUS 1958–60, VI, doc. 538](https://history.state.gov/historicaldocuments/frus1958-60v06/d538) (letter, Havana, June 28; Secret; Eyes Only; Central Files 611.37/6–2860). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-06-10.cuba-6]]. Names: Bonsal, Rubottom.'
+    c: 'Bonsal to Rubottom, Eyes Only: the situation is "pretty hopeless," each side retaliating by unilateral acts with little or no prior discussion.{2} Before any decision fixing Cuban sugar quotas under the proposed legislation, he asks an instruction to discuss the action and its reasons with the Cubans at the highest level, so their views may modify it. Havana is already talking of Cuba''s quota additions diverted to meet electoral commitments in the United States. He doubts the United States wants "a good solid slap at Cuba"; it should act in defense of its interests in a way convincing to opinion in Cuba, at home and in the other republics.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VI, doc. 538](https://history.state.gov/historicaldocuments/frus1958-60v06/d538) (letter, Havana, June 28; Secret; Eyes Only; Central Files 611.37/6–2860). [[w.schoultz-that-infernal-little-cuban]], 121. Made public: FRUS 1958–60, VI (1991). See [[cal.1960-06-10.cuba-6]]. Names: Bonsal, Rubottom.'
+    src:
+      c: 8f48c707
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d538: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 121: 2'
     tags: [name:bonsal-philip-w, name:rubottom-roy-r-jr, a:place:havana, a:polity:cu, a:polity:us]
   - id: cal.1960-06-28.europe-and-the-alliance-2
     when: June 28
@@ -29180,13 +29232,21 @@ entries:
     c: Scheske reports from Strasbourg that Malvestiti, president of the ECSC High Authority, and Hallstein, president of the EEC Commission, have spoken before the European Parliament for merging the three executives, to applause.
     n: '[[w.akten-zur-auswartigen-politik]], no. 407, 1756 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Scheske, telegram 44 of June 28, 1960 (cited there). Names: Malvestiti, Hallstein, Scheske.'
     tags: [name:piero-malvestiti, name:hallstein-walter, name:ulrich-scheske, a:place:strasbourg]
+  - id: cal.1960-06-28.cuba-4
+    when: June 28
+    date: '1960-06-28'
+    thread: cuba
+    also: [oil]
+    c: Castro signs Decree 188 ordering Texaco to process the waiting Soviet oil.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 121. To check: Bonsal to Rubottom, June 28, 1960, FRUS 1958–60, VI, 969 (cited by [[w.schoultz-that-infernal-little-cuban]], 121 n.38). See [[cal.1960-06-29.cuba]]. Names: Castro. Check: Schoultz dates the signing June 28.'
+    tags: [name:castro-fidel, a:polity:ussr]
   - id: cal.1960-06-29.cuba
     when: June 29
     date: '1960-06-29'
     place: santiago-de-cuba
     thread: cuba
     c: 'Cuba seizes Texaco''s refinery at Santiago.{1} It would not refine Soviet crude; nor would Esso''s or Shell''s, on Washington''s advice.{2} The State Department calls it "a naked seizure of property."{3} Alexeyev: "Castro asked us for oil and bought our oil—and paid much less."{4}'
-    n: 'FRUS 1958–60, VI, docs. [527](https://history.state.gov/historicaldocuments/frus1958-60v06/d527) (the companies at State, June 7), [532](https://history.state.gov/historicaldocuments/frus1958-60v06/d532) (special NSC meeting, June 22), [536](https://history.state.gov/historicaldocuments/frus1958-60v06/d536) (economic pressures, June 27), [537](https://history.state.gov/historicaldocuments/frus1958-60v06/d537) (Dillon to the President, June 27). Check: the advice, and whose. [[w.fursenko-one-hell-of-a]], 48 (the companies'' refusal; Anderson''s assurance to them, May 31); [[w.cq-weekly-report]], July 1, 1960, 1171; [[w.beschloss-crisis-years]], 97; [[w.leogrande-back-channel-to-cuba]], 36. Check: Fursenko and Naftali have the refineries nationalized June 10 (304, citing Shelepin to the Central Committee, June 18, 1960, SVR, n.54). To check: [[w.bonsal-cuba-castro-and-the]]; [[w.rabe-eisenhower-and-latin-america]]. Check: Fursenko and Naftali have Treasury Secretary Anderson tell the companies, May 31, that Washington would support a refusal (48), citing Rubottom to Herter, June 2, 1960 (FRUS 1958–60, VI, 934–35).'
+    n: 'FRUS 1958–60, VI, docs. [527](https://history.state.gov/historicaldocuments/frus1958-60v06/d527) (the companies at State, June 7), [532](https://history.state.gov/historicaldocuments/frus1958-60v06/d532) (special NSC meeting, June 22), [536](https://history.state.gov/historicaldocuments/frus1958-60v06/d536) (economic pressures, June 27), [537](https://history.state.gov/historicaldocuments/frus1958-60v06/d537) (Dillon to the President, June 27). Check: the advice, and whose. [[w.fursenko-one-hell-of-a]], 48 (the companies'' refusal; Anderson''s assurance to them, May 31); [[w.cq-weekly-report]], July 1, 1960, 1171; [[w.beschloss-crisis-years]], 97; [[w.leogrande-back-channel-to-cuba]], 36; [[w.schoultz-that-infernal-little-cuban]], 121. Check: Fursenko and Naftali have the refineries nationalized June 10 (304, citing Shelepin to the Central Committee, June 18, 1960, SVR, n.54). To check: [[w.bonsal-cuba-castro-and-the]]; [[w.rabe-eisenhower-and-latin-america]]. Check: Fursenko and Naftali have Treasury Secretary Anderson tell the companies, May 31, that Washington would support a refusal (48), citing Rubottom to Herter, June 2, 1960 (FRUS 1958–60, VI, 934–35).'
     src:
       c: b2191048
       rows:
@@ -29196,6 +29256,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1171: 1, 3'
         - 'w.beschloss-crisis-years 97: 1, 2, 3, 4'
         - 'w.leogrande-back-channel-to-cuba 36: 1, 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 121: 1'
     tags: [a:polity:cu, a:place:santiago, a:place:washington, a:polity:ussr]
     short: the refineries seized
   - id: cal.1960-06-29.congress
@@ -31545,8 +31606,17 @@ entries:
     when: By June 30
     date: '1960-06-30'
     thread: cuba
-    c: 'The Committee of Consultants on Latin America of the Business Advisory Council reports on Cuba, not for publication, approved by its 21 members and seen by the Council''s chairman, without the Council''s endorsement. Eight recommendations: expose Cuba''s Communist orientation with other hemisphere countries; send a strong note on expropriation without just compensation; step up radio "truth" broadcasts; consult Latin American countries on taking Cuba to the OAS; end at once the premium paid for Cuban sugar, perhaps with Commodity Credit Corporation purchases; impose exchange and trade controls, perhaps under the Trading with the Enemy Act; aid and encourage opposition to overthrow Castro; issue a "White Paper" on Cuban aggression.'
-    n: '[FRUS 1958–60, VI, doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v06/d541) (as Strauss outlines it to the Department, June 30; the report not found, n.2). Made public: FRUS 1958–60, VI (1991). To check: the Committee''s report. Names: Castro. Check: the day.'
+    c: 'The Committee of Consultants on Latin America of the Business Advisory Council reports on Cuba, not for publication, approved by its 21 members and seen by the Council''s chairman, without the Council''s endorsement.{2} Eight recommendations: expose Cuba''s Communist orientation with other hemisphere countries;{3} send a strong note on expropriation without just compensation; step up radio "truth" broadcasts; consult Latin American countries on taking Cuba to the OAS; end at once the premium paid for Cuban sugar, perhaps with Commodity Credit Corporation purchases; impose exchange and trade controls, perhaps under the Trading with the Enemy Act; aid and encourage opposition to overthrow Castro; issue a "White Paper" on Cuban aggression.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, VI, doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v06/d541) (as Strauss outlines it to the Department, June 30; the report not found, n.2). [[w.schoultz-that-infernal-little-cuban]], 119. Made public: FRUS 1958–60, VI (1991). To check: the Committee''s report. Names: Castro. Check: the day.'
+    src:
+      c: 5c6718f3
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d541: 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 119: 3'
     tags: [name:castro-fidel, a:polity:cu]
   - id: cal.1960-06-30.cuba-3
     when: June 30
@@ -31556,8 +31626,16 @@ entries:
     also: [sugar]
     follows:
       - cal.1960-06-30.cuba-2
-    c: 'Strauss, chairman of the Business Advisory Council''s consultants on Latin America, with Baggett, Tonneson and Mitchell, presents the Cuba report to Dillon, Rubottom, Mann and Hager: radio propaganda its chief recommendation. Dillon: radio under serious study, commercial stations a complication; WRUL''s shortwave from Boston is heard in Cuba; the Senate will likely give the President power to cut the sugar quota by resolution until Congress returns after the conventions. Baggett: Cuban sugar interests accept ending the premium. Rubottom: the report may go to Anderson and other agencies. Mann fears the call to overthrow Castro would harm the Council and the United States if public; recalling copies to be considered. Baggett asks a letter that a promise of payment is not payment for seized property; Hager will consider it.'
-    n: '[FRUS 1958–60, VI, doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v06/d541) (memorandum of conversation, Department of State, June 30; Secret; drafted by Torrey, cleared July 25). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-06-30.cuba-2]]. Names: Baggett, Dillon, Rubottom, Mann, Hager, Anderson, Castro.'
+    c: 'Strauss, chairman of the Business Advisory Council''s consultants on Latin America, with Baggett, Tonneson and Mitchell, presents the Cuba report to Dillon, Rubottom, Mann and Hager: radio propaganda its chief recommendation.{2} Dillon: radio under serious study, commercial stations a complication; WRUL''s shortwave from Boston is heard in Cuba; the Senate will likely give the President power to cut the sugar quota by resolution until Congress returns after the conventions. Baggett: Cuban sugar interests accept ending the premium. Rubottom: the report may go to Anderson and other agencies. Mann fears the call to overthrow Castro would harm the Council and the United States if public; recalling copies to be considered. Baggett asks a letter that a promise of payment is not payment for seized property; Hager will consider it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VI, doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v06/d541) (memorandum of conversation, Department of State, June 30; Secret; drafted by Torrey, cleared July 25). [[w.schoultz-that-infernal-little-cuban]], 119. Made public: FRUS 1958–60, VI (1991). See [[cal.1960-06-30.cuba-2]]. Names: Baggett, Dillon, Rubottom, Mann, Hager, Anderson, Castro.'
+    src:
+      c: 2ab8e9df
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d541: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 119: 2'
     tags: [name:baggett-samuel-g, name:dillon-c-douglas, name:rubottom-roy-r-jr, name:mann-thomas-c, name:hager-eric-h, name:castro-fidel, name:anderson-robert-b, a:polity:cu, a:place:boston, a:polity:us]
   - id: cal.1960-06-30.africa-algeria-morocco
     when: June 30
@@ -32266,8 +32344,16 @@ entries:
     when: June
     date: 1960-06
     thread: cuba-bay-of-pigs
-    c: Bissell decides that Esterline will run the project with direct access to him, not through King, the division chief, by Bissell's recollection some such date as June, not as early as March. King is kept fully informed and consulted.
-    n: '[[w.pfeiffer-official-history-of-the]], III, 38–39, 39 n.10 (Bissell''s oral history interview). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: oral history interview, Bissell by Pfeiffer, Oct. 17, 1975, tape 1, 2–3 (cited by [[w.pfeiffer-official-history-of-the]], III, 39 n.10). Names: Bissell, Esterline, King. Check: the day.'
+    c: 'Bissell decides that Esterline will run the project with direct access to him, not through King, the division chief, by Bissell''s recollection some such date as June, not as early as March.{3} King is kept fully informed and consulted.{4} Esterline, by his later account: King "was sort of gently eased out of things"; "Our orders came directly from Bissell."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 38–39, 39 n.10 (Bissell''s oral history interview); [[w.schoultz-that-infernal-little-cuban]], 149. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: oral history interview, Bissell by Pfeiffer, Oct. 17, 1975, tape 1, 2–3 (cited by [[w.pfeiffer-official-history-of-the]], III, 39 n.10). Names: Bissell, Esterline, King. Check: the day.'
+    src:
+      c: 2189d7c6
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 149: 2'
+        - 'w.pfeiffer-official-history-of-the III, 38–39, 39 n.10: 3'
     gloss:
       title: Commentary
       text:
@@ -32731,8 +32817,9 @@ entries:
     also: [trade, sugar]
     follows:
       - cal.1960-06-30.cuba-9
+      - cal.1960-06-30.cuba-10
     c: The House passes the sugar bill, H.R. 12311, [396–0](https://voteview.com/rollcall/RH0860164), with the committee amendment, under a closed rule.{1} The rule, H. Res. 588, allows one hour's debate and only the committee's amendments, adopted by voice.{2} By party, Democrats 252–0, Republicans 143–0, a yea as the President wished.{3}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1220; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. Check: CQ gives 395–0. The order: after [[cal.1960-06-30.cuba-9]], the debate before the vote ([[w.cq-weekly-report]], July 8, 1960, 1182). Check: CQ (Sept. 23, 1960, pt. II, 4) gives the vote as 395–0.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1220; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. [[w.schoultz-that-infernal-little-cuban]], 124. Check: CQ gives 395–0. The order: after [[cal.1960-06-30.cuba-9]], the debate before the vote ([[w.cq-weekly-report]], July 8, 1960, 1182). Check: CQ (Sept. 23, 1960, pt. II, 4) gives the vote as 395–0. The order: after [[cal.1960-06-30.cuba-10]], [[w.schoultz-that-infernal-little-cuban]], 124.'
     src:
       c: 3f69b0f6
       rows:
@@ -32747,6 +32834,7 @@ entries:
         - 'w.cq-weekly-report July 22, 1960, ii: 1, 2, 3'
         - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
+        - 'w.schoultz-that-infernal-little-cuban 124: 1'
     tags: [a:polity:cu]
   - id: cal.1960-06-30.congress-2
     when: June 30
@@ -33871,3 +33959,54 @@ entries:
     c: The European Parliament's committee on political affairs and institutions appoints Faure rapporteur on the merger of the executives.
     n: '[[w.akten-zur-auswartigen-politik]], no. 407, 1756 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Faure.'
     tags: [name:faure-maurice]
+  - id: cal.1960-06.cuba-6
+    when: June
+    date: 1960-06
+    thread: cuba
+    also: [oil]
+    c: Castro tells a television audience that the oil companies' refusal to refine the Soviet crude is "a concrete act of aggression."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 120. See [[cal.1960-06-01.cuba-3]]. Names: Castro. Check: the day.'
+    tags: [name:castro-fidel, a:polity:ussr]
+  - id: cal.1960-06-30.cuba-8
+    when: June 30
+    date: '1960-06-30'
+    thread: cuba
+    also: [congress, sugar]
+    part_of: cal.1960-06-30.cuba-7
+    c: 'House debate on the sugar bill: Sikes of Florida says the State can expand its cane; a second Floridian would not "sit idly by" before a "Communist puppet" and would enlarge the home industry; a third asks hard sanctions; Thomson of Wyoming: "speak softly but carry a big stick"; Conte: the quota feeds communism "at our very doorstep."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 123. To check: *Congressional Record*, June 30, 1960, 15227–48 (cited by [[w.schoultz-that-infernal-little-cuban]], 123–24 nn.46–47). Names: Sikes, Thomson, Conte. Check: who the two other Florida members are; Schoultz spells the Wyoming member Thompson.'
+    tags: [name:sikes-robert-l, name:thomson-keith, name:conte-silvio-o, a:place:florida, a:place:wyoming, a:polity:cu]
+  - id: cal.1960-06-30.cuba-10
+    when: June 30
+    date: '1960-06-30'
+    thread: cuba
+    also: [congress]
+    follows:
+      - cal.1960-06-30.cuba-8
+    part_of: cal.1960-06-30.cuba-7
+    c: Rivers would have the United States occupy Cuba if need be; O'Hara of Illinois alone objects, "Good neighbors do not invade the neighbors' homes"; a Delaware member says Cubans must sell their sugar or deal with their misleaders; McCormack has Quie say not one Agriculture Committee member was soft on Castro.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 123–24. To check: *Congressional Record*, June 30, 1960, 15227–48 (cited by [[w.schoultz-that-infernal-little-cuban]], 123–24 n.47). Names: Rivers, O''Hara, McCormack, Quie, Castro. Check: who the Delaware member is.'
+    tags: [name:rivers-l-mendel, name:ohara-barratt, name:mccormack-john-w, name:quie-albert-h, name:castro-fidel, a:polity:us, a:polity:cu, a:place:illinois, a:place:delaware]
+  - id: cal.1960-06.cuba-7
+    when: June
+    date: 1960-06
+    thread: cuba
+    also: [latin-america-dominican-republic]
+    c: The Administration decides to propose two meetings of foreign ministers in succession, one on the Dominican Republic, then one on Cuba.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 129. See [[cal.1960-06-30.cuba]]. Check: the day.'
+    tags: [a:polity:do, a:polity:cu]
+  - id: cal.1960.cuba-23
+    when: June–Oct.
+    date: 1960-06
+    thread: cuba
+    c: 'Letters to Eisenhower and Hagerty ask action against Castro: a Texan demands the barbaric thievery be avenged; a Texan in a wheelchair asks a rifle and the first place into Havana; a supporter of 1952 and 1956 heading a Nixon-Lodge group says he cannot go on unless Eisenhower disposes of the enemy.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 138. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Brooks Hamilton to James Hagerty, June 30, 1960; Thomas O. Wilson to the President, Oct. 17, 1960; Felix H. Savoie Jr. to the President, Oct. 17, 1960, Eisenhower Library, General File 122 (cited by [[w.schoultz-that-infernal-little-cuban]], 138 n.92). Names: Eisenhower, Castro, Hamilton, Wilson, Savoie, Hagerty. Check: which letter says which.'
+    tags: [ok:fields-place, name:eisenhower-dwight-d, name:castro-fidel, name:brooks-hamilton, name:thomas-o-wilson, name:felix-h-savoie-jr, name:hagerty-james-c, a:place:havana]
+  - id: cal.1960-06-30.cuba-11
+    when: June 30
+    date: '1960-06-30'
+    thread: cuba
+    part_of: cal.1960-06-30.cuba-3
+    c: Rubottom, not ready for such drastic action as overthrowing Castro, agrees that "we should plan to throw the economic book at the Cubans."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 119. To check: Memorandum of a conversation, June 30, 1960, meeting of June 7 (cited by [[w.schoultz-that-infernal-little-cuban]], 119 n.31). Names: Rubottom, Castro.'
+    tags: [name:rubottom-roy-r-jr, name:castro-fidel]

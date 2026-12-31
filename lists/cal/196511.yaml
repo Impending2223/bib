@@ -1906,8 +1906,22 @@ entries:
     place: havana
     thread: cuba
     also: [immigration]
-    c: 'Cuban refugees. Notes exchanged through the Swiss Embassy in Havana set procedures for Cubans to come to the United States. Johnson: "those who seek refuge here will find it." The airlift from Varadero to Miami begins Dec. 1 (Check). Nov. 18, a task force on the program''s burden on Miami.'
-    n: Statement by the President on the Agreement Covering Movement of Cuban Refugees to the United States, [1965 Pub. Papers 1101](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575) (Nov. 6, 1965); Letter Establishing a Task Force on the Impact of the Cuban Refugee Program, [1965 Pub. Papers 1119](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593) (Nov. 18, 1965). [[w.leogrande-back-channel-to-cuba]], 107 (the agreement and the airlift). See [[cal.1965-09-28.cuba]].
+    c: 'Cuban refugees.{5} Notes exchanged through the Swiss Embassy in Havana set procedures for Cubans to come to the United States.{6} Johnson: "those who seek refuge here will find it."{7} The airlift from Varadero to Miami begins Dec. 1 (Check).{3} Nov. 18, a task force on the program''s burden on Miami.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+    n: Statement by the President on the Agreement Covering Movement of Cuban Refugees to the United States, [1965 Pub. Papers 1101](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575) (Nov. 6, 1965); Letter Establishing a Task Force on the Impact of the Cuban Refugee Program, [1965 Pub. Papers 1119](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593) (Nov. 18, 1965). [[w.leogrande-back-channel-to-cuba]], 107 (the agreement and the airlift); [[w.schoultz-that-infernal-little-cuban]], 238. See [[cal.1965-09-28.cuba]].
+    src:
+      c: 9912bcd2
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575: 5, 6, 7, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593: 5, 6, 7, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 238: 3'
+        - 'w.leogrande-back-channel-to-cuba 107: 6, 3'
     tags: [name:johnson-lyndon-b, a:place:havana, a:polity:us, a:place:miami, a:polity:ch]
     time_range:
       - 1965-11-06T14:00Z
@@ -5287,6 +5301,13 @@ entries:
       - 1965-11-17T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965-11-17.latin-america-uruguay
+    when: By Nov. 17
+    date: '1965-11-17'
+    thread: latin-america-uruguay
+    c: A Uruguayan spits in the face of Rusk, visiting after the OAS foreign ministers' meeting at Rio; the *New York Times* prints the picture on page one.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 237. To check: *New York Times*, Nov. 17, 1965, 1, 14, 15 (cited by [[w.schoultz-that-infernal-little-cuban]], 237 n.82). Names: Rusk. Check: the day.'
+    tags: [name:rusk-dean, a:polity:uy]
   - id: cal.1965-11-18.economy
     when: Nov. 18
     date: '1965-11-18'
@@ -9015,13 +9036,14 @@ entries:
     place: concepcion
     thread: robert-kennedy
     also: [latin-america]
-    c: Concepción, Chile, the university, though warned the communists will shout him down. Garbage and eggs as he enters; he goes to the communist students to shake hands; one spits in his face.
-    n: '[[w.thomas-robert-kennedy]], 309. To check: *New York Times*, Nov. 12–28, 1965 (cited by [[w.thomas-robert-kennedy]], 458). See [[cal.1965-11-10.robert-kennedy]]. Names: Robert Kennedy. Check: the day.'
+    c: Concepción, Chile, the university, though warned the communists will shout him down. Garbage and eggs as he enters; he goes to the communist students to shake hands; one spits in his face.{1} By the *New York Times*, students "threw eggs, rocks and money," some try to kick him, others spit, others burn a U.S. flag.{2}
+    n: '[[w.thomas-robert-kennedy]], 309; [[w.schoultz-that-infernal-little-cuban]], 237. To check: *New York Times*, Nov. 12–28, 1965 (cited by [[w.thomas-robert-kennedy]], 458). See [[cal.1965-11-10.robert-kennedy]]. Names: Robert Kennedy. Check: the day.'
     src:
-      c: a7ba5689
+      c: bca6b65e
       rows:
-        - 'w.thomas-robert-kennedy 309: all'
-        - 'via w.thomas-robert-kennedy 309 n.rfk-in-south-america: all'
+        - 'w.thomas-robert-kennedy 309: 1'
+        - 'via w.thomas-robert-kennedy 309 n.rfk-in-south-america: 1'
+        - 'w.schoultz-that-infernal-little-cuban 237: 2'
     tags: [name:kennedy-robert-f, a:place:concepcion, a:polity:cl]
   - id: cal.1965-11.robert-kennedy-3
     when: Nov.
