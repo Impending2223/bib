@@ -5809,16 +5809,20 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [china, comecon, albania]
-    c: 'The Presidium, out of the protocol.{1} Albania: the congress report a little softer, a hope of better relations. Molotov''s note: without naming it, he is to be taken apart at the congress; perhaps recalled from Vienna and, if he persists, expelled from the party;{2} no decision.{3}'
+    c: 'The Presidium, out of the protocol.{1} Albania: the congress report a little softer, a hope of better relations.{4} Molotov''s note: without naming it, he is to be taken apart at the congress;{5} perhaps recalled from Vienna and, if he persists, expelled from the party;{6} no decision.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 529 (Protocol 349, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 220 (doc. 239.1: out of the protocol, Molotov''s note, "Состоялся обмен мнениями" (an exchange of views took place); I, 1092 n.2, the editors: Molotov expelled by his primary organization, February 1962); [[w.taubman-khrushchev]], 515 (Molotov''s letter); [[w.luthi-sino-soviet-split]], 207 (Molotov''s note). Made public: 2003. See [[cal.1961-05-17.soviet-union]].'
     src:
       c: 78aed9d0
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 529: 1, 2, 3'
-        - 'via x.1961-10-07.presidium-protocol-349: 1, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 I, 529: 1, 4, 5, 6, 3'
+        - 'via x.1961-10-07.presidium-protocol-349: 1, 4, 5, 6, 3'
         - 'w.prezidium-tsk-kpss-1954 III, 220: 1, 3'
-        - 'w.taubman-khrushchev 515: 2'
-        - 'w.luthi-sino-soviet-split 207: ?'
+        - 'w.taubman-khrushchev 515: 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 207: 5'
     tags: [a:polity:al, a:place:vienna]
     time_range:
       - 1961-10-07T06:00Z
@@ -17774,14 +17778,13 @@ entries:
     thread: soviet-union
     also: [comecon, albania]
     c: 'Khrushchev, in his second speech to the Twenty-second Congress, with Zhou Enlai gone: the Chinese delegation''s "anxiety" over the open discussion of Soviet-Albanian relations is shared, and no one could do more to normalize them than the Communist Party of China.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129; [[w.taubman-khrushchev]], 514 (the second speech); [[w.luthi-sino-soviet-split]], 208 (the closing remarks). Made public: [[w.griffith-albania-and-the-sino]], 98 (1963). To check: [[w.floyd-mao-against-khrushchev]], 319 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58a); [[w.griffith-albania-and-the-sino]], 98 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58b). Names: Khrushchev, Zhou Enlai. Check: whether [[w.griffith-albania-and-the-sino]] prints the act; if not, the next in line is [[w.floyd-mao-against-khrushchev]], 319 (1964).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129; [[w.luthi-sino-soviet-split]], 208 (the closing remarks). Made public: [[w.griffith-albania-and-the-sino]], 98 (1963). To check: [[w.floyd-mao-against-khrushchev]], 319 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58a); [[w.griffith-albania-and-the-sino]], 98 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58b). Names: Khrushchev, Zhou Enlai. Check: whether [[w.griffith-albania-and-the-sino]] prints the act; if not, the next in line is [[w.floyd-mao-against-khrushchev]], 319 (1964).'
     src:
       c: '28057920'
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 129: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.58a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.58b: all'
-        - 'w.taubman-khrushchev 514: ?'
         - 'w.luthi-sino-soviet-split 208: all'
     tags: [polity:ussr, polity:al, name:khrushchev-nikita-s, name:zhou-enlai, a:polity:prc]
   - id: cal.1961-10-27.china-leadership
