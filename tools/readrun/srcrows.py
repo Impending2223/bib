@@ -65,6 +65,7 @@ for f in sorted(glob.glob('lists/cal/19*.yaml')):
             r=[z for y in inv.get(x,[]) for z in spl(y)]
             return sorted(r,key=lambda z:c.index('{'+z+'}') if '{'+z+'}' in c else 0) or [x]
         same=lambda p,q:sorted({y for x in p for y in spl(x)})==sorted({y for x in q for y in spl(x)})
+        ln=lambda x:re.sub(r'\{[\d,\s–-]+\}','',str(x)); other_line=th.get('c')!=hashlib.sha1(ln(c).encode()).hexdigest()[:8]
         out=collections.OrderedDict(); bad=[]
         for key in list(O)+[x for x in T if x not in O]:
             o,t,bb=O.get(key),T.get(key),B.get(key)
@@ -78,6 +79,8 @@ for f in sorted(glob.glob('lists/cal/19*.yaml')):
             else: u=o if o is not None else t
             u=[y for x in u for y in spl(x)]; u=list(dict.fromkeys(u))
             if not u: bad.append(('nothing left',key,bb,o,t)); u=o or t
+            if any(x.isdigit() for x in u) and any(re.fullmatch('[A-Z]+',x) for x in u): bad.append(('letters and numbers mixed',key,bb,o,t))
+            if u==t!=o and any(re.fullmatch('[A-Z]+',x) for x in u) and other_line: bad.append(('letters of their line, not ours',key,t))
             for x in u:
                 if x.isdigit():
                     if x not in cl: bad.append(('no such mark',key,x))
