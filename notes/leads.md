@@ -8631,3 +8631,11 @@ Points to settle:
 - Names printed only in characters: 阿滇 (cal.1960-04-07.malaya), 盖耳 (cal.1960-04-09.defense-sea), 玛丽亚摩伦诺 (cal.1960-03-17.jobs-and-wages-farm-workers), 路易斯·维格 (cal.1960-03-11.latin-america-2), 哈里·西奇罗夫斯基 (cal.1960-04-02.austria, entered as Harry Sichrowsky).
 - Originals not read: *Time and Tide*, Apr. 2; *Business Week*, Mar. 5; *I. F. Stone's Weekly*, Apr. 4; *The New York Times*, Apr. 6; the *Foreign Affairs* articles of Bowles and Stevenson; the Loyalty Day proclamation; the Sukarno–Tito and Nasser–Nehru communiqués.
 - cal.1960-04-07.malaya, cal.1960-04-07.iraq-2, cal.1960-04-09.philippines: Parsons (2nd Field Regiment, Royal Artillery), Jawahiri and Brig. Gen. Molina, named by surname only; no people row.
+
+## Cankao xiaoxi, Apr. 13 and 14, 1960 (ckxx-1960-04-13, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-13-sonnet.md)
+
+- Names the paper gives only in Chinese, each under a Check in its entry: the Cuban ambassador at Cairo, Japan's vice-consul at Singapore, Iraq's first ambassador to China, the chairman of the Iraqi-Chinese Friendship Association, the Iraqi railways' general, the Philippine press secretary, the British doctor on the contraceptive pill.
+- The Apr. 3 Chinese note on the boundary: the printed note is the primary witness of the PTI and Lok Sabha accounts.
+- The State Department's "Background of Heads of Government Conferences 1960": the publication itself.
+- Basil Davidson (*Guardian*, Apr. 8), Michael Edwardes (*Guardian*, Mar. 19) and James Cameron (*News Chronicle*, Mar. 29): the originals.
+- AFP's referendum in Cameroon on Apr. 26: the date needs a record.
