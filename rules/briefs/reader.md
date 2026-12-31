@@ -44,13 +44,12 @@ Check your patch against each before you report.
 2. Calling a unit "not found" without a search by date, name and thread.
 3. Words the page does not give: a guessed reading of a foreign name, a place, an hour, a figure, the author's judgment.
 4. "No name entry" or "no card" without a search in pinyin and in characters.
-5. `Names:` and the `name:` tags out of step with the line.
-6. A person the line names left untagged, or off `Names:`, because he has no name entry yet: tag him and give him a register row (C13).
-7. A place given where the record gives none (C15 allows only one exception: a government's paper with no place takes its capital, with a Check).
-8. "Made public:" copied from another entry instead of taken from the work cited.
-9. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "analysis", "minor", a list of kinds of event to look for.
-10. A writer or a book named in the line as the source of a fact the writer did not do, see or hear (C27).
-11. A fact left in a gloss because it was told later (C16). Go through your glosses again: is this what someone did, said, felt, knew or was, or how things stood?
+5. `Names:` and the `name:` tags out of step with the line, or a person left off both because he has no name entry: give him a register row (C13).
+6. A place given where the record gives none (C15 allows only one exception: a government's paper with no place takes its capital, with a Check).
+7. "Made public:" copied from another entry instead of taken from the work cited.
+8. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "analysis", "minor", a list of kinds of event to look for.
+9. A writer or a book named in the line as the source of a fact the writer did not do, see or hear (C27).
+10. A fact left in a gloss, or dropped, because it was told later, or is general or a summary (C16). Go through your glosses again: is this what someone did, said, felt, knew or was, or how things stood?
 
 ## Assignment (written by `./bib assign`; these fields only)
 

@@ -209,3 +209,18 @@ def test_pin_pages():
 def test_the_day_is_pacific():
     now = datetime.datetime.now(datetime.timezone.utc)
     assert A.today() in ((now - datetime.timedelta(hours=8)).date(), (now - datetime.timedelta(hours=7)).date())
+
+
+def test_new_glosses_and_dropped_entries_are_printed():
+    from bib import patchcheck
+    lst = object()
+    e = {"id": "cal.a", "gloss": {"title": "Commentary", "text": ["Black (2007): an old one.", "Black (2007): he cannot sleep."]}}
+
+    class S:
+        def get(self, eid):
+            return (lst, None, e) if eid == "cal.a" else None
+    out = patchcheck.gloss_lines(S(), ["cal.a", "cal.gone"], lst, {"cal.a": ["Black (2007): an old one."]},
+                                 [("cal.b", "One."), ("cal.c", "Two.")])
+    assert out[0].startswith("1 new gloss paragraph:") and out[0].endswith("\n           cal.a: Black (2007): he cannot sleep.")
+    assert out[1].startswith("2 dropped entries:") and out[1].endswith("cal.b: One.\n           cal.c: Two.")
+    assert patchcheck.gloss_lines(S(), ["cal.a"], lst, {"cal.a": e["gloss"]["text"]}, []) == []

@@ -119,6 +119,9 @@ STYLE
     nothing in the entry ties one of that page's records (a `via` row, the note cited by its number, "To check: ...
     (cited by ...)", or the record itself cited): the entries are listed in one warning, [notes-untied]. Not refused, for
     some notes give no record of the words cited. A shared tree's edges are read from notes/book-checks/<run>-edges.yaml.
+27. The glosses and the drops (C16; gloss_lines): each gloss paragraph the patch brings, and the line of each calendar entry
+    it deletes, are printed whole, in one warning each, [gloss-new] and [dropped], for the merger to put back in a line
+    whatever was a fact.
 """
 import collections
 import os
@@ -288,6 +291,10 @@ def check(series, path, legacy=False, tags=None):
     import copy
     kept = [str(b.get("keep")) for op in ops if isinstance(op, dict) for k, b in op.items() if k == "combine" and isinstance(b, dict)]
     dn_before = {eid: copy.deepcopy(series.get(eid)[2]) for eid in touched + kept if series.get(eid)}
+    gbefore = {eid: gloss_paragraphs(series.get(eid)[2]) for eid in touched if series.get(eid)}   # STYLE 27
+    dropped = [(b.get("id"), str(series.get(b.get("id"))[2].get("c") or "")) for op in ops if isinstance(op, dict)
+               for k, b in op.items() if k == "delete" and isinstance(b, dict) and series.get(b.get("id"))
+               and lst is not None and series.get(b.get("id"))[0] is lst]
     held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
@@ -350,6 +357,7 @@ def check(series, path, legacy=False, tags=None):
             warnings += [f"{eid}: {m}" for m in cankao_sources(hit[2], old_n) + names_source(series, hit[2], old_c)]
     warnings += thread_words(series, ops, lst)            # STYLE 23
     warnings += notes_untied(series, path, d.get("by"), touched, lst, sbefore)   # STYLE 26
+    warnings += gloss_lines(series, touched, lst, gbefore, dropped)              # STYLE 27
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
     warnings += pw
     if tags is not None:
@@ -833,6 +841,28 @@ def subentry_problems(series, ops):
                     if ents.get(f, {}).get("part_of"):
                         warn.append(f"{x['id']}: follows {f}, a subentry of {ents[f]['part_of']}: follow the parent?")
     return sorted(set(out)), sorted(set(warn))
+
+
+def gloss_paragraphs(e):
+    g = e.get("gloss")
+    return [str(p) for p in store.as_list(g.get("text") if isinstance(g, dict) else g)]
+
+
+def gloss_lines(series, touched, lst, before, dropped):
+    """STYLE 27: the gloss paragraphs the patch brings, and the lines of the entries it drops."""
+    new = []
+    for eid in touched:
+        hit = series.get(eid)
+        if hit and lst is not None and hit[0] is lst:
+            new += [(eid, p) for p in gloss_paragraphs(hit[2]) if p not in before.get(eid, [])]
+    out = []
+    for got, what, rule in ((new, "gloss paragraph", "gloss-new"), (dropped, "dropped entry", "dropped")):
+        if got:
+            many = {"gloss paragraph": "gloss paragraphs", "dropped entry": "dropped entries"}[what]
+            out.append(f"{len(got)} {'new ' if rule == 'gloss-new' else ''}{what if len(got) == 1 else many}: whatever here "
+                       f"someone did, said, felt or thought, or was so, belongs in a line (C16) [{rule}]\n"
+                       + "\n".join(f"           {i}: {p}" for i, p in got))
+    return out
 
 
 def pin_pages(pin):
