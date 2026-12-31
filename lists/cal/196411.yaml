@@ -11997,78 +11997,21 @@ entries:
     date: 1964-11
     thread: republican-party
     also: [press]
-    c: 'The *New York Times*, page one, about a week after the election. Nixon: the party needs "moderation" above all; the conservative and liberal wings each deserve a voice, "but neither can dominate or dictate—the center must lead." He puts Romney "slightly to the left of center, but primarily a centrist" and himself "perhaps at dead center." To McCandlish Phillips, Nixon says the leadership must "make a place for all responsible points of view"; "The center does not try to read anybody out of the party," and the farther one goes either way the more one reads others out, a "political cannibalism"; Nixon will give all his spare time to politics; the party is "through forever with any illusions" of profit in white backlash; "extremism—peace at any cost or victory at any price—will destroy freedom because it will destroy the world."'
-    cuts:
-      -
-        - 64
-        - '2'
-      -
-        - 340
-        - '3'
-    cut_from:
-      '2': '1'
-      '3': '1'
+    c: 'The *New York Times*, page one, about a week after the election.{2} Nixon: the party needs "moderation" above all; the conservative and liberal wings each deserve a voice, "but neither can dominate or dictate—the center must lead." He puts Romney "slightly to the left of center, but primarily a centrist" and himself "perhaps at dead center."{3} To McCandlish Phillips, Nixon says the leadership must "make a place for all responsible points of view"; "The center does not try to read anybody out of the party," and the farther one goes either way the more one reads others out, a "political cannibalism"; Nixon will give all his spare time to politics; the party is "through forever with any illusions" of profit in white backlash; "extremism—peace at any cost or victory at any price—will destroy freedom because it will destroy the world."{4}'
+    cut_from: {'2': '1', '3': '1'}
     n: '[[w.witcover-resurrection-of-richard-nixon]], 105–6; [[w.ambrose-nixon]], vol. 2, 57. [[w.ambrose-nixon]], vol. 2, 57–58. Names: Nixon, Romney. Check: the day.'
     src:
-      c: 8e81fb5d
+      c: 92c9f2ea
       rows:
-        - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
-        - 'w.ambrose-nixon vol. 2, 57: all'
-        - 'via w.ambrose-nixon II, 57 n.40: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 105–6: 2, 3'
+        - 'w.ambrose-nixon vol. 2, 57: 2, 3'
+        - 'w.ambrose-nixon vol. 2, 57–58: 4'
     gloss:
       title: Commentary
       text:
         - 'Witcover (1970): the theme obliged Nixon to soften a combative image; talk of a "new Nixon" was heard more and more after the Goldwater defeat and into 1965 and 1966 ([[w.witcover-resurrection-of-richard-nixon]], 106).'
     tags: [name:nixon-richard-m, name:romney-george-w, name:mccandlish-phillips]
     aliases: [cal.1964-11.republican-party-16]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 64
-            - '2'
-          -
-            - 340
-            - '3'
-        theirs:
-          -
-            - 340
-            - '1'
-          -
-            - 837
-            - '2'
-        base:
-          -
-            - 340
-            - '1'
-        from: git merge lists/cal/196411.yaml
-      - field: cut_from
-        ours:
-          '2': '1'
-          '3': '1'
-        theirs: null
-        base: null
-        from: git merge lists/cal/196411.yaml
-      - field: src
-        ours:
-          c: 8e81fb5d
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
-            - 'w.ambrose-nixon vol. 2, 57: all'
-            - 'via w.ambrose-nixon II, 57 n.40: 2'
-        theirs:
-          c: 92c9f2ea
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 105–6: 1'
-            - 'w.ambrose-nixon vol. 2, 57: 1'
-            - 'w.ambrose-nixon vol. 2, 57–58: 2'
-        base:
-          c: b0f6d51e
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 105–6: all'
-            - 'w.ambrose-nixon vol. 2, 57: all'
-            - 'via w.ambrose-nixon II, 57 n.40: A'
-        from: git merge lists/cal/196411.yaml
   - id: cal.1964-11.republican-party-13
     when: Nov.
     date: 1964-11

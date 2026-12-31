@@ -17639,32 +17639,8 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 155: 3, 4'
         - 'w.ambrose-nixon vol. 2, 85: 3, 4'
-        - 'w.black-richard-m-nixon 484: ?'
-        - 'via w.black-richard-m-nixon 485 n.41: 3, 2'
+        - 'w.black-richard-m-nixon 484: 2'
     tags: [name:nixon-richard-m, city:saigon, ok:fields-place, name:johnson-lyndon-b, a:place:saigon]
-    conflict:
-      - field: src
-        ours:
-          c: f48e121b
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 155: 3, 4'
-            - 'w.ambrose-nixon vol. 2, 85: 3, 4'
-            - 'w.black-richard-m-nixon 484: ?'
-            - 'via w.black-richard-m-nixon 485 n.41: 3, 2'
-        theirs:
-          c: ba50d1aa
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 155: all'
-            - 'w.ambrose-nixon vol. 2, 85: all'
-            - 'w.black-richard-m-nixon 484: 2'
-        base:
-          c: ba50d1aa
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 155: all'
-            - 'w.ambrose-nixon vol. 2, 85: all'
-            - 'w.black-richard-m-nixon 484: ?'
-            - 'via w.black-richard-m-nixon 485 n.41: A, C'
-        from: git merge lists/cal/196608.yaml
   - id: cal.1966-08.maryland
     when: Aug.
     date: 1966-08

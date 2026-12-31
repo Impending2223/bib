@@ -7804,39 +7804,12 @@ entries:
         - 'w.ambrose-nixon vol. 2, 80: 2'
         - 'w.ambrose-nixon vol. 2, 84: 3'
         - 'via w.ambrose-nixon II, 85 n.14: 3'
-        - 'w.wicker-one-of-us 280: ?'
+        - 'w.wicker-one-of-us 280: 2, 3'
     gloss:
       title: Commentary
       text:
         - 'Wicker (1991): the campaign so financed gave Nixon all but official status as the top Republican leader, in place of Goldwater, the titular head; Romney, Rockefeller and Reagan were preoccupied with their own State races ([[w.wicker-one-of-us]], 280).'
     tags: [name:flanigan-peter-m, name:stans-maurice-h, name:nixon-richard-m, name:wilson-bob, name:buchanan-patrick-j, name:goldwater-barry-m, name:eisenhower-dwight-d, name:dewey-thomas-e, name:dewitt-wallace, name:elmer-bobst, name:bill-lear, name:william-lear]
-    conflict:
-      - field: src
-        ours:
-          c: 51f5dc57
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 124: 1'
-            - 'w.ambrose-nixon vol. 2, 80: 2'
-            - 'w.ambrose-nixon vol. 2, 84: 3'
-            - 'via w.ambrose-nixon II, 85 n.14: 3'
-            - 'w.wicker-one-of-us 280: ?'
-        theirs:
-          c: a7b5d22e
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 124: 1'
-            - 'w.ambrose-nixon vol. 2, 80: 2'
-            - 'w.ambrose-nixon vol. 2, 84: 3'
-            - 'via w.ambrose-nixon II, 85 n.14: E, F'
-            - 'w.wicker-one-of-us 280: 2, 3'
-        base:
-          c: a7b5d22e
-          rows:
-            - 'w.witcover-resurrection-of-richard-nixon 124: 1'
-            - 'w.ambrose-nixon vol. 2, 80: 2'
-            - 'w.ambrose-nixon vol. 2, 84: 3'
-            - 'via w.ambrose-nixon II, 85 n.14: E, F'
-            - 'w.wicker-one-of-us 280: ?'
-        from: git merge lists/cal/196601.yaml
   - id: cal.1966.elections-1966-18-2
     when: '1966'
     date: '1966'
@@ -8245,28 +8218,7 @@ entries:
       rows:
         - 'w.aitken-nixon ch. 15 at n.47: 1'
         - 'w.black-richard-m-nixon 485–86: 3, 4'
-        - 'via w.black-richard-m-nixon 486 n.42: 4'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-at, name:mcnamara-robert-s, name:rusk-dean, name:richard-burton, name:elizabeth-taylor]
-    conflict:
-      - field: src
-        ours:
-          c: 88a5799c
-          rows:
-            - 'w.aitken-nixon ch. 15 at n.47: 1'
-            - 'w.black-richard-m-nixon 485–86: 3, 4'
-            - 'via w.black-richard-m-nixon 486 n.42: 4'
-        theirs:
-          c: e56500b1
-          rows:
-            - 'w.aitken-nixon ch. 15 at n.47: 1'
-            - 'w.black-richard-m-nixon 485–86: 2'
-        base:
-          c: e56500b1
-          rows:
-            - 'w.aitken-nixon ch. 15 at n.47: 1'
-            - 'w.black-richard-m-nixon 485–86: 2'
-            - 'via w.black-richard-m-nixon 486 n.42: E'
-        from: git merge lists/cal/196601.yaml
   - id: cal.1966.elections-1968-nixon-40
     when: 1966, early
     date: '1966'

@@ -971,31 +971,9 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
         - 'w.buchanan-greatest-comeback 86: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
-        - 'w.witcover-resurrection-of-richard-nixon 162: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 162: 2, 3'
       c: 44c4c056
     tags: [name:johnson-lyndon-b, name:burkley-george-g, a:place:texas]
-    conflict:
-      - field: src
-        ours:
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
-            - 'w.buchanan-greatest-comeback 86: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
-            - 'w.witcover-resurrection-of-richard-nixon 162: ?'
-          c: 44c4c056
-        theirs:
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
-            - 'w.buchanan-greatest-comeback 86: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
-            - 'w.witcover-resurrection-of-richard-nixon 162: 2, 3'
-        base:
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
-            - 'w.buchanan-greatest-comeback 86: 2'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
-            - 'w.witcover-resurrection-of-richard-nixon 162: ?'
-        from: git merge lists/cal/196611.yaml
   - id: cal.1966-11-03.middle-east-iran-oil
     when: Nov. 3
     date: '1966-11-03'
