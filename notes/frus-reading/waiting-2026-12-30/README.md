@@ -1,1 +1,0 @@
-A safe copy of the six lists read on Dec. 30, 2026 and not yet merged (the weekday pause). To be merged after 5 p.m. Pacific from the readers' trees; if those are lost, from here: the patch, witnesses, note, ledger lines, people rows and the commit each reader began from. Each folder is deleted when its list is merged.
