@@ -439,7 +439,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d46: 1'
         - 'w.ddf-1961 I, no. 155, 396 n.4: 2'
-    tags: [name:khrushchev-nikita-s, name:kuznetsov-vasily-v, name:dobrynin-anatoly, name:thompson-llewellyn-e, name:souvanna-phouma, a:place:moscow, a:polity:la, a:polity:us, a:polity:cs, a:polity:yu, a:polity:af, a:place:london]
+    tags: [name:khrushchev-nikita-s, name:kuznetsov-vasily-v, name:dobrynin-anatoly, name:thompson-llewellyn-e, name:souvanna-phouma, a:place:moscow, a:polity:la, a:polity:us, a:polity:cs, a:polity:yu, a:place:london, a:polity:af]
     time_zone: Europe/Moscow
   - id: cal.1961-04-01.laos-8
     when: Apr. 1
@@ -1438,6 +1438,8 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     c: 'The State Department, 6 p.m.{1} Kennedy polls his advisers on Zapata.{2} Fulbright, invited, speaks against it;{3} Rusk opposed;{4} Berle, Mann, McNamara for.{5} Hawkins: groups of 200 too small.{6} Kennedy still wants it to look like a rising from inside.{7} A decision is promised for the morning of Apr. 6.{8} The press is told the meeting is on Laos.{10}'
+    cut_from:
+      '10': '9'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v10/d80) (Gray''s notes). [[w.reeves-president-kennedy]], 79–82 (the meeting at State; the vote; Fulbright); [[w.jones-bay-of-pigs]], 66; [[w.bissell-reflections-of-a-cold]], 174–75 (the poll; Berle''s "Let ''er rip"; Nitze on Fulbright); [[w.rusk-as-i-saw-it-1990]], 213 (the advisers polled; Rusk''s reservation); [[w.sorensen-kennedy]], 305, 307 (the advisers polled; Fulbright''s objection); [[w.mcnamara-in-retrospect]], ch. 1 (the meeting at State, some twenty present; Fulbright alone against; McNamara for). [[w.fursenko-one-hell-of-a]], 88 (Kennedy''s wish for less "noise"); [[w.woods-j-william-fulbright-vietnam]], 28; [[w.woods-fulbright]], 266–68 (Kennedy''s invitation on the plane back, Apr. 4; Fulbright against it, after Dulles); [[w.poole-joint-chiefs-of-staff]], 113; [[w.wofford-of-kennedys-and-kings]], 346 (the afternoon, the State Department: Kennedy asks Fulbright to come; around the room asking each official yes or no; Bissell, Rusk, McNamara and the Chiefs present); [[w.schlesinger-journals]], 108 (the "penultimate Cuba meeting" Tuesday late afternoon in a small conference room beside Rusk''s office at State: Fulbright, not at earlier meetings, denounces the operation as excessive and hazardous, "an excellent old-American speech"; McNamara favors it; not the hour, Rusk''s position, the others'' votes, Hawkins or the President''s wish); [[w.beschloss-crisis-years]], 108; [[w.freedman-kennedys-wars]], 133; [[w.freedman-kennedys-wars]], 134; [[w.freedman-kennedys-wars]], 139; [[w.schoultz-that-infernal-little-cuban]], 155. Made public: FRUS 1961–63, X (1997). [[w.schlesinger-thousand-days-1965]], 251–52 (Rusk''s part he calls "mild disclaimers"). Check: McNamara has Rusk, "though not enthusiastic," say yes, as he did, and all the Joint Chiefs endorse the plan (ch. 1). Check: Wofford, 346, has only Fulbright speak out clearly against the landing, and puts the session "that afternoon.". Check: Beschloss, 108, has Rusk willing to endorse the plan if Kennedy forswears American military intervention. See [[cal.1961-03-29.cuba]]. Names: Kennedy, Fulbright, Rusk, Berle, Mann, McNamara, Hawkins. Check: Rusk places the poll in his own office after a press conference at the State Department, he the only one there to voice a reservation (213).'
     src:
       c: e6c2e099
@@ -1473,9 +1475,7 @@ entries:
       title: Commentary
       text:
         - 'Bundy (later): Kennedy "really wanted to do this ... when he came to the moment of truth, the decision to go or not go, he had made up his mind and *told* us. He didn''t *ask* us" ([[w.beschloss-crisis-years]], 107).'
-    tags: [name:kennedy-john-f, name:fulbright-j-william, name:rusk-dean, name:berle-adolf-a, name:mann-thomas-c, name:mcnamara-robert-s, name:hawkins-jack, a:polity:la, a:place:florida, a:polity:cu]
-    cut_from:
-      '10': '9'
+    tags: [name:kennedy-john-f, name:fulbright-j-william, name:rusk-dean, name:berle-adolf-a, name:mann-thomas-c, name:mcnamara-robert-s, name:hawkins-jack, a:polity:la, a:polity:cu]
   - id: cal.1961-04-04.cuba-bay-of-pigs-2
     when: Apr. 4
     date: '1961-04-04'
@@ -1492,7 +1492,7 @@ entries:
         - 'w.freedman-kennedys-wars 133: 2'
         - 'w.freedman-kennedys-wars 134: 3'
         - 'w.freedman-kennedys-wars 139: 4'
-    tags: [name:kennedy-john-f, name:rusk-dean, name:schlesinger-arthur-m-jr]
+    tags: [name:kennedy-john-f, name:rusk-dean, name:schlesinger-arthur-m-jr, a:place:florida, a:polity:cu]
   - id: cal.1961-04-04.mayors-los-angeles
     when: Apr. 4
     date: '1961-04-04'
@@ -1581,7 +1581,7 @@ entries:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 147: 1'
         - 'via x.1961-04-03.acheson-to-kennedy-apr-3-1961: 1'
         - 'w.freedman-kennedys-wars 63: 1, 3'
-    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:acheson-dean-g, a:place:berlin]
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:acheson-dean-g, a:place:berlin, a:polity:uk]
     time_range:
       - 1961-04-04T14:00Z
       - 1961-04-04T22:00Z
@@ -2169,7 +2169,7 @@ entries:
     also: [soviet-union]
     c: Moscow, seeming ready to back the British and American call for an international conference, demands that it begin without waiting for a cease-fire.
     n: '[[w.freedman-kennedys-wars]], 297. To check: Telegram and memorandum on the Soviet reply, FRUS 1961–63, XXIV (cited by [[w.freedman-kennedys-wars]], 473 n.9).'
-    tags: [ok:fields-place]
+    tags: [ok:fields-place, a:place:moscow, a:polity:la]
   - id: cal.1961-04-04.angola
     when: Apr. 4
     date: '1961-04-04'
@@ -2749,7 +2749,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d14: 2, 3'
         - 'w.freedman-kennedys-wars 63: 2'
-    tags: [name:douglas-home-alec, name:macmillan-harold, name:acheson-dean-g, name:khrushchev-nikita-s, name:norstad-lauris, a:polity:ddr]
+    tags: [name:douglas-home-alec, name:macmillan-harold, name:acheson-dean-g, name:khrushchev-nikita-s, name:norstad-lauris]
   - id: cal.1961-04-05.berlin-and-vienna-9
     when: Apr. 5
     date: '1961-04-05'
@@ -2763,7 +2763,7 @@ entries:
       c: b76e614c
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d14: all'
-    tags: [name:acheson-dean-g]
+    tags: [name:acheson-dean-g, a:place:berlin, a:polity:ddr, a:polity:ussr]
   - id: cal.1961-04-05.berlin-and-vienna-6
     when: Apr. 5
     date: '1961-04-05'
@@ -2984,7 +2984,7 @@ entries:
     thread: cuba
     c: Kennedy publicly discounts a blockade of Cuba, which would give Khrushchev an excuse for a counterblockade of Berlin.
     n: '[[w.freedman-kennedys-wars]], 132. Made public: [[w.freedman-kennedys-wars]] (2000). To check: Higgins, *The Perfect Failure*, 116 (cited by [[w.freedman-kennedys-wars]], 132). Names: Kennedy, Khrushchev. Check: the day and occasion: Freedman, 132, puts it at a press conference of Apr. 5; the 1961 Public Papers have no news conference of that day and no such remark.'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place, a:polity:cu, a:place:berlin]
   - id: cal.1961-04-05.congo-2
     when: Apr. 5
     date: '1961-04-05'
@@ -3688,7 +3688,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d381: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d72: 2'
         - 'w.ddf-1961 I, no. 177, 439 n.1: 3'
-    tags: [name:johnson-lyndon-b, name:kohler-foy-d, a:place:paris, a:polity:sn, a:polity:uk, a:place:orly, a:place:geneva, a:place:washington]
+    tags: [name:johnson-lyndon-b, name:kohler-foy-d, a:place:paris, a:polity:sn, a:place:orly, a:place:geneva, a:place:washington, a:polity:uk]
   - id: cal.1961-04-06.congo-13
     when: Apr. 6
     date: '1961-04-06'
@@ -4585,7 +4585,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d59: 1'
         - 'w.beschloss-mayday 344: 1'
-    tags: [name:igor-y-melekh, polity:ussr, ok:fields-place, a:polity:us, a:place:moscow, a:place:bremen]
+    tags: [name:igor-y-melekh, polity:ussr, ok:fields-place, a:polity:us, a:place:bremen, a:place:moscow]
   - id: cal.1961-04-07.congo
     when: Apr. 7–8
     date: '1961-04-07'
@@ -5799,7 +5799,7 @@ entries:
         - 'w.ddf-1962 I, no. 38, 97 and 97 n.2: 1'
         - 'w.ddf-1961 I, no. 192, 480: 2'
         - 'w.ddf-1961 I, no. 251, 628–29: 3'
-    tags: [name:tito-josip-broz, ok:fields-place, a:polity:tn, a:place:tunis, a:polity:yu, a:polity:dz, name:lalovitch, name:claude-arnaud, name:abbas-ferhat, a:place:belgrade]
+    tags: [name:tito-josip-broz, ok:fields-place, name:lalovitch, name:claude-arnaud, name:abbas-ferhat, a:polity:tn, a:place:tunis, a:polity:yu, a:place:belgrade, a:polity:dz]
   - id: cal.1961-04-09.yugoslavia-2
     when: Apr. 9–14
     date: '1961-04-09'
@@ -8442,7 +8442,7 @@ entries:
       rows:
         - 'w.beschloss-crisis-years 241: 1'
         - 'w.freedman-kennedys-wars 64: 2'
-    tags: [name:adenauer-konrad, name:kennedy-john-f, name:brandt-willy, a:place:washington, a:place:berlin, a:polity:de]
+    tags: [name:adenauer-konrad, name:kennedy-john-f, name:brandt-willy, a:place:washington, a:place:berlin, a:polity:de, a:place:moscow, a:polity:uk, a:polity:fr]
     aliases: [cal.1961-04.berlin-and-vienna-4]
     time_zone: America/New_York
   - id: cal.1961-04-12.europe-and-the-alliance-2
@@ -9051,7 +9051,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: 'Couve de Murville to France''s missions abroad: several allied governments have lately tended to treat the FLN leaders and their would-be representatives with new consideration, a grave impropriety toward France while its forces fight the rebellion, a public disregard of its policy and an unwarranted gain of prestige for them. Where the host government has leaned to the FLN, protest at once and with particular force; use these instructions whenever it seems useful.'
-    n: '[[w.ddf-1961]], I, no. 181, 454–55 (circular no. 58, 10 p.m.). Made public: [[w.ddf-1961]] (1997). Names: Couve de Murville.'
+    n: '[[w.ddf-1961]], I, no. 181, 454–55 (10 p.m.). Made public: [[w.ddf-1961]] (1997). Names: Couve de Murville.'
     tags: [name:couve-de-murville-maurice, a:polity:fr]
     time_zone: Europe/Paris
   - id: cal.1961-04-12.tunisia
@@ -9076,7 +9076,7 @@ entries:
     follows:
       - cal.1961-03-30.european-community-2
     c: Rey reports to the permanent representatives on the conditions in which the Commission closed the Greek negotiation. Pressed by Battista, chairman of the Parliamentary Assembly's special committee, to send it the initialled text at once, Rey holds that the Council must lay it before the Assembly but should do so immediately, for a May vote; Athens wishes to begin ratification before the summer recess.
-    n: '[[w.ddf-1961]], I, no. 183, 457–58 (Gorse''s telegram of Apr. 13). Made public: [[w.ddf-1961]] (1997). Names: Rey, Battista.'
+    n: '[[w.ddf-1961]], I, no. 183, 457–58. Made public: [[w.ddf-1961]] (1997). Names: Rey, Battista.'
     tags: [name:rey-jean, name:battista, a:place:athens]
   - id: cal.1961-04-12.european-community-3
     when: Apr. 12
@@ -9757,7 +9757,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d52: 2, 3'
         - 'w.freedman-kennedys-wars 297: 2'
-    tags: [name:rostow-walt-w, name:kennedy-john-f, name:phoumi-nosavan, i:polity:us, i:polity:uk, i:polity:th, i:polity:ph, name:savang-vatthana, a:polity:la, a:place:paksane, a:place:thakhek, a:polity:lb, a:place:london, a:polity:ussr]
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:phoumi-nosavan, i:polity:us, i:polity:uk, i:polity:th, i:polity:ph, name:savang-vatthana, a:polity:la, a:place:paksane, a:place:thakhek, a:polity:ussr]
   - id: cal.1961-04-13.laos-6
     when: Apr. 13
     date: '1961-04-13'
@@ -9766,12 +9766,12 @@ entries:
     also: [thailand]
     part_of: cal.1961-04-13.laos-3
     c: 'The Laos task force''s consensus, by Rostow to Kennedy: Kennedy, Rusk and McNamara should urgently weigh a SEATO move on the Lebanon pattern, under Plan 5/61, the B-26s being escalation without clear overt cause and the paper''s other steps inadequate; if agreed, consult the British, get the King''s request, alert forces; consider now whether, if London refuses or delay goes on, to do it with Thai and Philippine units.'
-    n: '[FRUS 1961–63, XXIV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v24/d52) (Phoumi seeking a place for himself in a neutral Laos; Communist positioning toward Paksane and Thakhek, whose fall would cut Laos in half; the President, Rusk and McNamara to consider it urgently). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-04-13.laos-3]]. Names: Rostow, Kennedy, Rusk, McNamara.'
+    n: '[FRUS 1961–63, XXIV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v24/d52) (Phoumi seeking a place for himself in a neutral Laos; Communist positioning toward Paksane and Thakhek, whose fall would cut Laos in half; the President, Rusk and McNamara to consider it urgently). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-04-13.laos-3]]. Names: Rostow, Kennedy, Rusk, McNamara, Savang Vatthana.'
     src:
       c: 75c56a69
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d52: all'
-    tags: [name:rostow-walt-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s]
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:savang-vatthana, a:polity:la, a:polity:lb, a:place:london, a:polity:th, a:polity:ph]
   - id: cal.1961-04-13.laos-4
     when: Apr. 13
     date: '1961-04-13'
@@ -11489,7 +11489,7 @@ entries:
       c: '95982108'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d180: all'
-    tags: [ok:fields-place]
+    tags: [ok:fields-place, a:polity:cu]
     time_range:
       - 1961-04-15T09:00Z
       - 1961-04-15T13:00Z
@@ -12472,7 +12472,7 @@ entries:
       rows:
         - 'w.freedman-kennedys-wars 141: 1'
         - 'w.freedman-kennedys-wars 142: 2'
-    tags: [name:bissell-richard-m-jr, ok:fields-place]
+    tags: [name:bissell-richard-m-jr, ok:fields-place, a:polity:cu]
   - id: cal.1961-04-16.cuba-5
     when: Apr. 16
     date: '1961-04-16'
@@ -12754,7 +12754,7 @@ entries:
       rows:
         - 'via x.1961-04.swb-su-616-621-souvanna-phouma-moscow: 1'
         - 'w.freedman-kennedys-wars 303: 2'
-    tags: [polity:la, polity:pathet-lao, polity:ussr, name:souvanna-phouma, name:souphanouvong, name:quinim-pholsena, a:polity:ussr, a:polity:la]
+    tags: [polity:la, polity:pathet-lao, polity:ussr, name:souvanna-phouma, name:souphanouvong, name:quinim-pholsena, a:polity:ussr, a:polity:la, a:place:peking, a:place:hanoi]
   - id: cal.1961-04-16.china-leadership-11
     when: Apr. 16
     date: '1961-04-16'
@@ -13143,6 +13143,7 @@ entries:
         - 'w.jones-bay-of-pigs 106–7: 2, 3, 4'
         - 'w.freedman-kennedys-wars 142: 3, 4'
         - 'w.freedman-kennedys-wars 143: 5'
+    tags: [a:place:washington]
   - id: cal.1961-04-17.cuba-6
     when: Apr. 17
     date: '1961-04-17'
@@ -16424,7 +16425,7 @@ entries:
         - 'via w.jones-bay-of-pigs 133 n.5b: 3'
         - 'w.thomas-robert-kennedy 121–22: 1, 2, 3'
         - 'w.beschloss-crisis-years 124: 1, 2, 3'
-    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:odonnell-kenneth-p, a:polity:cu, a:place:guantanamo, a:polity:ussr]
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:odonnell-kenneth-p, a:polity:cu, a:place:guantanamo]
     time_range:
       - 1961-04-19T14:00Z
       - 1961-04-19T22:00Z
@@ -16453,7 +16454,7 @@ entries:
         - 'w.thomas-robert-kennedy 121–22: 1'
         - 'w.beschloss-crisis-years 124: 1'
         - 'w.freedman-kennedys-wars 148: all'
-    tags: [name:kennedy-robert-f, name:kennedy-john-f]
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, a:polity:ussr, a:polity:cu, a:polity:la, a:polity:zr]
     time_range:
       - 1961-04-19T14:00Z
       - 1961-04-19T22:00Z
@@ -17995,6 +17996,9 @@ entries:
     thread: cuba
     also: [vietnam]
     c: 'The Cabinet, 11 a.m. to noon, by Bowles''s notes: "about as grim as any meeting";{1} Kennedy "quite shattered."{4} Goldberg: not to be undertaken without readiness to send troops.{6} Robert Kennedy and Bell the angriest.{5} Schlesinger, in 1996: "concern for the domestic political implications" of Castro and Cuba was driving both Kennedys.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[FRUS 1961–63, X, doc. 158](https://history.state.gov/historicaldocuments/frus1961-63v10/d158) (Bowles''s notes, written in May; the appointment book: the Cabinet). [[w.jones-bay-of-pigs]], 133–34 (the Cabinet); [[w.mann-grand-delusion]], 232 (the task force and McNamara''s program, on their own entries); [[w.preston-war-council]], 80 (the Cabinet); [[w.thomas-robert-kennedy]], 122 (Robert Kennedy at the Oval Office, on its own entry); [[w.freedman-kennedys-wars]], 148; [[w.schoultz-that-infernal-little-cuban]], 173; [[w.schoultz-that-infernal-little-cuban]], 170. Made public: FRUS 1961–63, X (1997) (Bowles''s notes). See [[cal.1961-04-15.cuba]]. The task force, the Oval Office meeting and McNamara''s program that afternoon are their own entries. Names: Bowles, Kennedy, Goldberg, Robert Kennedy, Bell, Schlesinger, Castro.'
     src:
       c: c958157d
@@ -18009,9 +18013,6 @@ entries:
         - 'w.freedman-kennedys-wars 148: 5'
     tags: [name:bowles-chester, name:kennedy-john-f, name:goldberg-arthur-j, name:kennedy-robert-f, name:bell-david-e, a:polity:cu, name:schlesinger-arthur-m-jr, name:castro-fidel]
     aliases: [cal.1961-04-20.vietnam]
-    cut_from:
-      '4': '2'
-      '5': '2'
   - id: cal.1961-04-20.cuba-3
     when: Apr. 20
     date: '1961-04-20'
@@ -22472,6 +22473,9 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     c: 'The Taylor board''s second meeting, the Green Study Group, 10:20 a.m. to 5 p.m. at the CIA.{3} Bissell''s chronology: by early January the 300 men for infiltration become a strike force, no paper recording the shift; 38 Special Forces officers at the camp, Jan. 12; the President briefed Jan. 28, no opinion offered; a meeting about Feb. 17, D-Day of Mar. 5 let slip a month.{4} Gray: Cubans cannot keep quiet.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.schoultz-that-infernal-little-cuban]], 157; [[w.schoultz-that-infernal-little-cuban]], 147. Made public: FRUS 1961–63, X (1997). FRUS 1961–63, X, docs. [174](https://history.state.gov/historicaldocuments/frus1961-63v10/d174). See [[cal.1961-04-22.cuba]]. Names: Bissell, Taylor, Robert Kennedy, Burke, Dulles, Kennedy.'
     src:
       c: c3e6b175
@@ -22480,9 +22484,6 @@ entries:
         - 'w.schoultz-that-infernal-little-cuban 157: 3'
         - 'w.schoultz-that-infernal-little-cuban 147: 5'
     tags: [name:bissell-richard-m-jr, name:taylor-maxwell, name:kennedy-robert-f, name:burke-arleigh-a, name:dulles-allen-w, name:kennedy-john-f, a:polity:cu]
-    cut_from:
-      '3': '1'
-      '4': '1'
   - id: cal.1961-04-24.cuba-bay-of-pigs-2
     when: Apr. 24
     date: '1961-04-24'
@@ -22497,6 +22498,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d173: 1'
         - 'w.freedman-kennedys-wars 136: 2'
+    tags: [a:polity:cu]
   - id: cal.1961-04-24.laos
     when: Apr. 24
     date: '1961-04-24'
@@ -23136,7 +23138,7 @@ entries:
       rows:
         - 'w.aapd-1961 no. 124, 564: 1'
         - 'w.ddf-1961 I, no. 226, 556: 2'
-    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, a:place:moscow, a:polity:de, a:place:berlin, a:polity:cs, a:place:west-berlin, a:polity:ddr]
+    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, a:place:moscow, a:polity:de, a:place:berlin, a:place:west-berlin, a:polity:ddr, a:polity:cs]
   - id: cal.1961-04-24.testing
     when: Apr. 24
     date: '1961-04-24'
@@ -26391,7 +26393,7 @@ entries:
       c: dee8a042
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d182: all'
-    tags: [name:castro-fidel]
+    tags: [name:castro-fidel, a:polity:cu]
   - id: cal.1961-04-27.cuba-5
     when: Apr. 27
     date: '1961-04-27'
@@ -28595,7 +28597,7 @@ entries:
     part_of: cal.1961-04-29.laos
     c: 'At Rusk''s meeting on Laos, Burke, sitting for Lemnitzer, argues that "each time you give ground it is harder to stand next time", and that a later stand in Vietnam and Thailand would take "the works"; Decker, that "we cannot win a conventional war in Southeast Asia; if we go in, we should go in to win, and that means bombing Hanoi, China and maybe even using nuclear weapons." Decker would move troops into Thailand and South Vietnam to see whether that brings a cease-fire. McNamara closes: the situation is "worsening by the hour".'
     n: '[[w.freedman-kennedys-wars]], 302. See [[cal.1961-04-29.laos]]. Names: Burke, Lemnitzer, Decker, McNamara, Rusk.'
-    tags: [name:burke-arleigh-a, name:decker-george-h, name:mcnamara-robert-s, name:rusk-dean, name:lemnitzer-lyman-l]
+    tags: [name:burke-arleigh-a, name:decker-george-h, name:mcnamara-robert-s, name:rusk-dean, name:lemnitzer-lyman-l, a:polity:la, a:polity:th, a:place:hanoi, a:polity:prc, a:polity:rvn]
   - id: cal.1961-04-29.portugal
     when: Apr. 29
     date: '1961-04-29'
@@ -30558,7 +30560,7 @@ entries:
     thread: cuba
     c: By April Cuba has 125 Soviet-bloc tanks, 167,000 rifles, 7,250 machine guns and much antiaircraft and antitank support, though none of the promised MiG fighters; Dulles fears they will come soon.
     n: '[[w.freedman-kennedys-wars]], 128. To check: Fursenko and Naftali, *One Hell of a Gamble*, 92; Bissell, *Reflections of a Cold Warrior*, 163; CIA Briefing Paper, Cuba, Feb. 17, 1961 (cited by [[w.freedman-kennedys-wars]], 128 n.21). Names: Dulles.'
-    tags: [name:dulles-allen-w]
+    tags: [name:dulles-allen-w, a:polity:cu]
   - id: cal.1961-04.laos-3
     when: Apr., late
     date: 1961-04
@@ -30567,7 +30569,7 @@ entries:
     also: [press]
     c: Kennedy lets it be known through James Reston of the *New York Times* that he will not follow "military moves which would transform the fiasco in Cuba into a disaster in Laos."
     n: '[[w.freedman-kennedys-wars]], 302. To check: Michael R. Beschloss, *The Crisis Years*, 161; David Kaiser, *American Tragedy*, 51 (cited by [[w.freedman-kennedys-wars]], 474 n.27). Names: Kennedy, Reston.'
-    tags: [name:kennedy-john-f, name:reston-james]
+    tags: [name:kennedy-john-f, name:reston-james, a:polity:cu, a:polity:la]
   - id: cal.1961-04.cuba-6
     when: Apr.
     date: 1961-04
