@@ -3,12 +3,11 @@
 The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their order: `notes/reading-orders-2026-12-30.md`, "The thirteenth session". Branch `claude/readings-13-from-2026-12-30`.
 
 - **Dec. 30, 2026, afternoon:** set up. No reader started, nothing read. The Drive answers here, and the copies of works 1 to 3 are fetched. The first reader starts after 5 p.m. Pacific.
-- **HOLD, Dec. 30, 4:22 p.m. Pacific:** merge no branch into this one, `main` and the queue branch included, until the queue session writes again (about an hour). Git's line merges of `sources/witnesses/*.yaml` slid fields between rows; a row-by-row driver is coming. This goes before the merge step in the 5:12 p.m. resume; the readers start on time from the tree as it is. On the word: merge `origin/main` (Lüthi and the patch check will be in it), run `./bib setup` once, then merge new reading.
+- **Merging is open** (the queue session's word, Dec. 30, evening; `main` at 254994baa, with Lüthi, is in this branch). One merger at a time.
 - **Rules:** `origin/main` at d53a9350f merged on Dec. 30 (C25 and the briefs on naming the part each older source supports; L2 on citing *Cankao xiaoxi* and FBIS; Zubok; the new C10, C16, C27, C31, the reader's brief, S14 and S17). In `tools/readrun/assign.py` leave `hist` off: its line on glosses is older than C16 [89cb], and an assignment has only the brief's fields (S12).
-- **Running (Dec. 30, 5:20 p.m. Pacific):** three Sonnet readers on Li and Xia in one tree, made from `origin/main` at e8e36b1c: lixiaa (ix-xiv, 1-44), lixiab (45-92), lixiac (93-130). Then lixiad (131-190) from about 5:45 p.m.; to follow, lixiae (191-232) and lixiaf (233-288).
-- **Read, waiting to be merged** (safe copies in `notes/readings-13-waiting/`, deleted when merged): lixiab, 74 new entries, 136 cites, 28 add-words; it goes in after lixiaa, whose entry `cal.1961-01-05.china-moscow-1960` it adds to. lixiaa: 46 new entries, 53 cites, 39 add-words. lixiac: 76 new entries, 50 cites, 23 add-words. Still reading: lixiad, lixiae (from 5:57 p.m.), lixiaf (from 5:58 p.m.).
-- **To resume:** nothing.
-- **Next:** work 1, Li and Xia. Its merge waits for two things, each of which the queue session will report: Lüthi in the queue branch, and the new patch check on `main` (it refuses a source tied to no sentence, `?` in the claim map). Meanwhile prepare work 2.
+- **With the merger:** lixiaa, lixiab, lixiac. All of Li and Xia is read; lixiad, lixiae, lixiaf are waiting, to be merged in that order. Safe copies in `notes/readings-13-waiting/`.
+- **STOP, Dec. 30, 7:02 p.m. Pacific (the queue session; the weekly budget):** start no new reader, chapter or book until it writes again. This goes before the 5:12 p.m. resume. Finish Li and Xia: merge, one full check, push.
+- **Next, on the word:** work 2, Yang, in three spans: 400-434, 435-458 with the foreword, 459-511.
 - **Yang's cites:** the 38 second-hand cites stay on the 1999 card until the reader has found the passage in the 2008 text. 
 
 ## The first three works

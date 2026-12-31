@@ -8562,3 +8562,28 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## Li and Xia, Mao and the Sino-Soviet Split, chapters 1-3 (Dec. 30, 2026; notes/book-checks/lixiaa-sonnet.md, lixiab-sonnet.md, lixiac-sonnet.md)
+
+
+China and the Soviet Union
+
+- Li and Xia cite Tokyo News, Mar. 13, 1960, and the Times, Apr. 17, 1960 (n.25) for the Soviet offence at the printing of Kang Sheng's speech, which neither date can plainly bear; read both (cal.1960-02-06.soviet-union-2).
+- Peng Zhen's report of Feb. 3, 1961, and Chen Yi's of Jan. 5, 1961 (Jilin Provincial Archives 1/1-17/249), not held (cal.1961-02-03, cal.1961-01-05).
+- Kozlov's draft report of July 13, 1960 (RGANI f. 2, op. 1, d. 458), not held: it would date and settle the Bucharest particulars (cal.1960-07-13).
+
+Foreign
+
+- The Polish, Bulgarian, Czechoslovak and Hungarian records Li and Xia cite (CFMA 109-02311-01 and others, nn. 46-53) are not held; `cal.1961.poland`, `cal.1962-03.czechoslovakia`.
+- The day of the Northeast Bureau circular's distribution and of the Sixth Foreign Affairs Work Conference (November 1962) from a source held.
+- Soviet and Chinese accounts differ on the Yining riot (May 25 or 29, 1962): `cal.1962-05-25.china-leadership`; Li Danhui, in *Beijing yu Mosike* (2002), 480-509, not held.
+
+Records named in the notes, not reached
+
+- The Chinese memoranda of Mao's talks with foreign guests (Mao Zedong yu waibin tanhua jilu huibian; nn.12, 26, 37–43, 92), for the talks of 1964 told here by year only (cal.1964.china-mao-foreign-4, cal.1964-09.china-moscow, cal.1964.china-mao-foreign).
+- Provincial archive files (Jilin 1/19–1/243; Ili 11/1/29 and 11/1/129; Fujian 101/12/120; Guangxi X1/35/116; nn.6, 9, 11, 18, 21, 28) for the days of the reports and the Third Front definition.
+- The CFMA files of nn.95–118, 139, 142, 146, for the Moscow visit and Chervonenko's calls.
+
+A day or date no source read gives
+
+- The days of Xie Fuzhi's northeastern tour (cal.1963.china-border-war), the Soviet-Mongolian agreement (cal.1963-07.mongolia), Zeng Yongquan's purge (cal.1966.china-center).
