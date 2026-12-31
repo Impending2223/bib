@@ -8574,3 +8574,15 @@ Points to settle:
 - Castro's "dagger at our throat," "early on" (LeoGrande and Kornbluh, 406): no year on the page; wants a dated source.
 - FRUS 1964-68, XXXII, doc. 276 n.2: State's telegram 61 of July 9, 1964, on the Castro interview. Not read.
 - FRUS 1964-68, XXXII, doc. 324 notes: Drew Pearson's column of July 18, 1968, Oliver's statement of Mar. 15, the Gould approach of Aug. 6. Not read.
+
+## FRUS June 26-30, 1964 (frus-1964-06-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1964-06-10-sonnet.md)
+
+### Foreign
+
+- FRUS 1964-68, XXXII, doc. 383 (with doc. 384 n.2, Georgetown telegram 440): whether the abortive Canadian attempt at a PPP-PNC coalition has a Canadian record; `cal.1964-06-27.latin-america-british-guiana-2`.
+- XII, doc. 156: the Portuguese dossier on the Angolan rebels that Garin asks after is not identified; `cal.1964-06-30.portugal`.
+
+### National
+
+- XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
+- XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
