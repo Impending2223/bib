@@ -8587,3 +8587,40 @@ Records named in the notes, not reached
 A day or date no source read gives
 
 - The days of Xie Fuzhi's northeastern tour (cal.1963.china-border-war), the Soviet-Mongolian agreement (cal.1963-07.mongolia), Zeng Yongquan's purge (cal.1966.china-center).
+
+## Li and Xia, Mao and the Sino-Soviet Split, chapters 4-6 and epilogue (Dec. 31, 2026; notes/book-checks/lixiad-sonnet.md, lixiae-sonnet.md, lixiaf-sonnet.md)
+
+Chapter 4
+
+Foreign
+- Soviet embassy and ministry reports on Vietnam named only in the notes (AVPRF f. 079; p. 133 n.9, p. 134 n.10): Oct. 17, 1960, Dec. 22, 1961, Sept. 23, 1963, Oct. 17, 1961, not held; `cal.1960.vietnam-hanoi`.
+- Records of Mao's talks with the Japanese and Indonesian parties (1961-64), not held: the days and hours of the entries dated by the chapter's notes.
+- The Chinese Embassy's telegrams from Hanoi of Oct. and Nov. 1964 (CFMA 109-03518-06, 106-01161-03), not held: the day of each response to Khrushchev's fall.
+
+Chapter 5
+
+Records named in the notes, not reached
+
+- The Chinese memoranda of Mao's talks with foreign guests (Mao Zedong yu waibin tanhua jilu huibian; nn.2, 52, 54, 113, 114, 117, 131, 135–138), for the talks of 1964–68 told here from the book alone.
+- AVPRF and CFMA memoranda of 1965 (nn.34, 37–39, 49, 59, 64, 66, 67, 89), for hours and exact words.
+- Jilin and Changchun files (nn.31, 32, 40, 42, 45, 65, 70, 77, 134), for the days of the circulars and speeches.
+- CIA studies, ESAU 17 and 23 and EASU 34–36, and the Japanese-relations report (nn.2, 12, 55, 118).
+- CPSU Presidium resolutions and minutes of January 1965 (nn.15–17) and Brezhnev's plenum report of Dec. 12, 1966 (n.116).
+
+Items the book does not date
+
+- p. 215: the chairman of the Indonesian Peace Supporters tells Pravda's editor that Asia and Africa stand with China (n.108).
+- n.119: a Xinhua delegation's report on Latin America; n.100: an AVPRF file cited through Friedman.
+
+Chapter 6 and epilogue
+
+Records named in the notes, not reached
+
+- Xie Fuzhi's northeastern report of Sept. 25, 1963 (251 n.81; Jilin Provincial Archives, 1/19-1/243), which could date cal.1963.china-border-war.
+- The KGB report of Dec. 24, 1966 on Soviet broadcasting (237 n.23): its figures.
+- Jiang Jieshi's diary, Oct. 24 and 26, 1968 (the Hoover Institution), on the Louis contacts (n.51).
+- The other archival documents of the chapter's notes (RGANI, AVPRF, provincial archives), registered as witnesses, not held.
+
+A day or date no source read gives
+
+- The day of Kosygin's speech on the Seven-Year Plan at the 23rd Congress (284).

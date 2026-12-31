@@ -3253,7 +3253,7 @@ entries:
     thread: soviet-union
     also: [ghana]
     c: Brezhnev sends greetings by telegram to the Fourth Afro-Asian Peoples' Solidarity Conference at Winneba, Ghana (May 10–16).
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 120 (the editors'' n.31). Names: Brezhnev.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 120 (the editors'' n.31); [[w.danhui-1959-1973]], 218. Names: Brezhnev.'
     tags: [name:brezhnev-leonid, polity:ussr, a:polity:gh]
   - id: cal.1965-05-09.alabama
     when: May 9
@@ -5435,13 +5435,14 @@ entries:
     also: [soviet-union, china-foreign]
     follows:
       - cal.1965-05-15.china-leadership
-    c: 'Zhou receives the new Soviet ambassador Lapin and tells him of the six proposals he made Kosygin in Beijing on Feb. 5: the Chinese government does not withdraw what it said because of the grave new disputes since February;{1} "the Chinese keep their word." He will see the ambassador when he asks, on his state''s big questions; talk must touch both how to improve relations and, with it, the political disagreements; talk of abstract friendship alone solves nothing.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 731 (May 15, 1965); [[w.zhou-enlai-waijiao-huodong]], 455 (May 15, 1965; 10 a.m., Fujian Hall, Great Hall of the People; the six proposals of Kosygin''s Feb. visit reaffirmed). Made public: 1993. The order: after [[cal.1965-05-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 730–31, its order on the page; the Soviet ambassador''s reception is timed 10 a.m., so it is not set after the afternoon Politburo meeting). Names: Zhou Enlai, Lapin.'
+    c: 'Zhou receives the new Soviet ambassador Lapin and tells him of the six proposals he made Kosygin in Beijing on Feb. 5: the Chinese government does not withdraw what it said because of the grave new disputes since February;{1} "the Chinese keep their word." He will see the ambassador when he asks, on his state''s big questions; talk must touch both how to improve relations and, with it, the political disagreements; talk of abstract friendship alone solves nothing.{2} He calls the March Conference "a blank wall set up by the CPSU between our two parties."{3}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 731 (May 15, 1965); [[w.zhou-enlai-waijiao-huodong]], 455 (May 15, 1965; 10 a.m., Fujian Hall, Great Hall of the People; the six proposals of Kosygin''s Feb. visit reaffirmed); [[w.danhui-1959-1973]], 199, 199 n.37. Made public: 1993. The order: after [[cal.1965-05-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 730–31, its order on the page; the Soviet ambassador''s reception is timed 10 a.m., so it is not set after the afternoon Politburo meeting). Names: Zhou Enlai, Lapin.'
     src:
-      c: 8337f071
+      c: 0b93057c
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 731: ?'
         - 'w.zhou-enlai-waijiao-huodong 455: 1'
+        - 'w.danhui-1959-1973 199, 199 n.37: 3'
     tags: [name:zhou-enlai, polity:prc, polity:ussr, vis:only:prc+ussr, a:place:peking, name:lapin-sergei-g]
     time_zone: Asia/Shanghai
   - id: cal.1965-05-15.china-leadership-4
@@ -8733,6 +8734,15 @@ entries:
     also: [court]
     c: Customs ends its help to the FBI's mail-opening Survey No. 5 because of the Supreme Court's *Lamont v. Postmaster General*, which voided the law under which it inspected propaganda mail.
     n: '[[w.sen-church-final-report-book-iii]], 643–44. Made public: [[w.sen-church-final-report-book-iii]] (1976). See [[cal.1965-05-24.court]]. Check: the report prints May 26; the Court decided *Lamont* on May 24.'
+  - id: cal.1965-05-26.vietnam-hanoi-2
+    when: May 26
+    date: '1965-05-26'
+    place: moscow
+    thread: vietnam-hanoi
+    also: [soviet-union, china-foreign]
+    c: Moscow. The Soviet Union and North Vietnam sign another agreement for further supplies, whose transit China is asked to help.
+    n: '[[w.danhui-1959-1973]], 206.'
+    tags: [polity:ussr, polity:drv]
   - id: cal.1965-05-27.desegregation-schools
     when: May 27
     date: '1965-05-27'
@@ -10591,3 +10601,19 @@ entries:
     c: The Ossola study group on the creation of reserve assets reports to the Group of Ten Deputies.
     n: '[FRUS 1964–68, VIII, doc. 9](https://history.state.gov/historicaldocuments/frus1964-68v08/d9) (n.4). Made public: FRUS 1964–68, VIII (1998). To check: Report of the Study Group to the Deputies, May 31, 1965, RG 56, OASIA Files, FRC 75 A 101 (cited by FRUS 1964–68, VIII, doc. 9 n.4). Names: Ossola. Check: the place.'
     tags: [name:ossola-rinaldo]
+  - id: cal.1965-05.soviet-union
+    when: May
+    date: 1965-05
+    thread: soviet-union
+    also: [africa, china-afro-asian]
+    c: By the Soviet Foreign Ministry's count, about 24 to 26 of the 50-odd states to attend the second Afro-Asian conference back Soviet participation, and their number grows.
+    n: '[[w.danhui-1959-1973]], 219. Made public: [[w.danhui-1959-1973]], 219 (2018).'
+    tags: [polity:ussr, ok:fields-place]
+  - id: cal.1965-05-31.yugoslavia
+    when: May 31
+    date: '1965-05-31'
+    thread: yugoslavia
+    also: [soviet-union]
+    c: Vidic, at the Yugoslav embassy in Moscow, on Soviet international policy and Yugoslav–Soviet relations.
+    n: '[[w.danhui-1959-1973]], 217 n.124. Made public: [[w.danhui-1959-1973]], 217 n.124 (2018). Names: Vidic.'
+    tags: [polity:yu, polity:ussr, name:vidic-dobrivoje, ok:fields-place]

@@ -8152,8 +8152,13 @@ entries:
     date: '1966-02-19'
     place: moscow
     thread: soviet-union-leadership
-    c: Moscow. Brezhnev presides over the Central Committee's plenum, 10 to 1:30.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (Feb. 19) (Feb. 19: the plenum 10 to 1:30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (2016). Names: Brezhnev. Check: The record gives neither agenda nor business.'
+    c: Moscow. Brezhnev presides over the Central Committee's plenum, 10 to 1:30.{1} Brezhnev proposes that the 23rd Congress not debate or criticize the CCP leaders, since all members agree with the party's line on the CCP, and the CPSU means to keep to its restrained, moderate policy.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (Feb. 19) (Feb. 19: the plenum 10 to 1:30); [[w.danhui-1959-1973]], 233. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 110 (2016). Names: Brezhnev. Check: The record gives neither agenda nor business.'
+    src:
+      c: 2217e964
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 110: 1'
+        - 'w.danhui-1959-1973 233: 2'
     tags: [name:brezhnev-leonid, polity:ussr, a:place:moscow]
   - id: cal.1966-02-19.china-leadership
     when: Feb. 19
@@ -12744,12 +12749,13 @@ entries:
     at: before 1966-02-11
     thread: japan
     also: [china-leadership, vietnam-diplomacy, communist-parties-abroad]
-    c: Miyamoto Kenji, general secretary of the Japanese Communist Party, arrives in China, seeking an "international united front of assisting Vietnam and resisting America."
-    n: '[[w.jian-zhou-enlai]], 535 (then meetings with Peng Zhen at Shanghai and Guangzhou before he goes on to Hanoi). Check: the day. Names: Miyamoto Kenji.'
+    c: Miyamoto Kenji, general secretary of the Japanese Communist Party, arrives in China, seeking an "international united front of assisting Vietnam and resisting America."{1} The party is in China Feb. 9–17, Feb. 28–Mar. 11 and Mar. 21–Apr. 4, visiting North Vietnam and North Korea between, to promote a socialist united front against the United States in Indochina.{2}
+    n: '[[w.jian-zhou-enlai]], 535 (then meetings with Peng Zhen at Shanghai and Guangzhou before he goes on to Hanoi); [[w.danhui-1959-1973]], 201. Check: the day. Names: Miyamoto Kenji.'
     src:
-      c: 7a6a626d
+      c: 0854b96c
       rows:
-        - 'w.jian-zhou-enlai 535: all'
+        - 'w.jian-zhou-enlai 535: 1'
+        - 'w.danhui-1959-1973 201: 2'
     tags: [polity:jp, polity:prc, ok:fields-place, name:miyamoto-kenji, a:polity:prc]
   - id: cal.1966-02.china-leadership-8
     when: Feb.
@@ -13340,14 +13346,23 @@ entries:
     c: The Joint Staff's J-5 reports to the Joint Chiefs on the military strategy for fiscal 1968–75, later revised, with pages revised by decision Mar. 1, 3, 4 and 7.
     n: 'Memorandum from the Joint Chiefs of Staff to McNamara, [FRUS 1964–68, X, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v10/d118) (n.1; JCS 2143/268–2). Made public: FRUS 1964–68, X (2001). See [[cal.1966-03-07.defense]].'
   - id: cal.1966-02.china-moscow-2
-    when: Feb., late
-    date: 1966-02
-    at: before 1966-02-19
+    when: Feb. 24
+    date: '1966-02-24'
     place: moscow
     thread: china-moscow
-    c: The CPSU writes to the Chinese inviting a delegation to its Twenty-third Congress in April. Its line, by an East German note of Feb. 17, is to start "no polemics against the Chinese leaders before and during the congress" and to keep open the chance for the Chinese to send a delegation and talk.
-    n: '[[w.luthi-sino-soviet-split]], 296–97. To check: [[w.survey-of-china-mainland-2]], no. 3666, 37–38, and "Note on a Talk by Knobbe with Senin," Feb. 17, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3518, 22–26 (cited by [[w.luthi-sino-soviet-split]], 296 n.162, 297 n.163).'
-    tags: [polity:ussr, polity:prc, polity:ddr]
+    also: [soviet-union-leadership]
+    c: The CPSU writes to the Chinese inviting a delegation to its Twenty-third Congress in April.{3} Its line, by an East German note of Feb. 17, is to start "no polemics against the Chinese leaders before and during the congress" and to keep open the chance for the Chinese to send a delegation and talk.{4} After the plenum of Feb. 19 Brezhnev writes to the Chinese Central Committee and Mao 毛泽东, inviting the CCP to send a delegation as guest.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.luthi-sino-soviet-split]], 296–97; [[w.danhui-1959-1973]], 233–34. To check: [[w.survey-of-china-mainland-2]], no. 3666, 37–38, and "Note on a Talk by Knobbe with Senin," Feb. 17, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3518, 22–26 (cited by [[w.luthi-sino-soviet-split]], 296 n.162, 297 n.163). Names: Brezhnev, Mao Zedong.'
+    src:
+      c: bc179ee0
+      rows:
+        - 'w.luthi-sino-soviet-split 296–97: 3, 4'
+        - 'w.danhui-1959-1973 233–34: 2'
+    tags: [polity:ussr, polity:prc, polity:ddr, name:brezhnev-leonid, name:mao-zedong]
+    aliases: [cal.1966-02-24.soviet-union-leadership-2]
   - id: cal.1966-02.vietnam-hanoi-4
     when: Feb., late
     date: 1966-02

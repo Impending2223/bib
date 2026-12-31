@@ -2736,6 +2736,19 @@ entries:
       - 1967-12-13T13:00Z
       - 1967-12-13T15:00Z
     time_zone: Europe/Moscow
+  - id: cal.1967-12-13.china-mao-foreign-2
+    when: Dec. 13
+    date: '1967-12-13'
+    thread: china-mao-foreign
+    also: [india, communist-parties-abroad]
+    c: Mao urges a study group of the Indian Communist Party (Left) from Darjeeling to seize power by armed revolution, promising weapons and equipment for peasant risings and help to the tribal peoples to break from Indian rule.{1} Mao also discusses with Kang Sheng and Zhou Enlai an exchange of visits between Soviet and East European leaders, the West German question and the reshuffle of Romania's government and its relations with Moscow; Zhou says the Soviet bloc is beset with difficulties.{2}
+    n: '[[w.danhui-1959-1973]], 219; [[w.danhui-1959-1973]], 246. Made public: [[w.danhui-1959-1973]], 219 (2018). Names: Mao Zedong.'
+    src:
+      c: '22816249'
+      rows:
+        - 'w.danhui-1959-1973 219: 1'
+        - 'w.danhui-1959-1973 246: 2'
+    tags: [polity:prc, polity:in, name:mao-zedong, ok:fields-place]
   - id: cal.1967-12-14.consumers
     when: Dec. 14
     date: '1967-12-14'
@@ -2875,14 +2888,15 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china, comecon]
-    c: 'Moscow. The international departments of the Warsaw Pact parties, Mongolia''s in Romania''s place, meet to coordinate their anti-China propaganda: the founding meeting of Interkit, which meets nearly every year after.'
-    n: '[[w.friedman-shadow-cold-war]], 163. Made public: 2015. To check: GDR SED Department of International Ties (AIV) proposal to Politburo, "Beratung über Probleme der Politik der gegenwärtigen Führungsgruppe der KP Chinas vom 14–21.12.1967 in Moskau," November 30, 1967, SAPMO-BArch DY 30/IV A 2/20 1132 (cited by [[w.friedman-shadow-cold-war]], 163 n.69). See [[cal.1967-11-30.soviet-union]]. Check: the days, the SED''s proposal''s (163 n.69).'
+    c: 'Moscow. The international departments of the Warsaw Pact parties, Mongolia''s in Romania''s place, meet to coordinate their anti-China propaganda: the founding meeting of Interkit, which meets nearly every year after.{1} O. B. Rakhmanin, first deputy head of the department for socialist-country parties, is host; the Chinese render Interkit duihua guoji 对华国际; an item of the agenda is further counteraction against the Mao group''s policy and the coordination of research and information.{2}'
+    n: '[[w.friedman-shadow-cold-war]], 163; [[w.danhui-1959-1973]], 242. Made public: 2015. To check: GDR SED Department of International Ties (AIV) proposal to Politburo, "Beratung über Probleme der Politik der gegenwärtigen Führungsgruppe der KP Chinas vom 14–21.12.1967 in Moskau," November 30, 1967, SAPMO-BArch DY 30/IV A 2/20 1132 (cited by [[w.friedman-shadow-cold-war]], 163 n.69). See [[cal.1967-11-30.soviet-union]]. Check: the days, the SED''s proposal''s (163 n.69). Names: Rakhmanin.'
     src:
-      c: ae8b73d1
+      c: a22e548b
       rows:
-        - 'w.friedman-shadow-cold-war 163: all'
+        - 'w.friedman-shadow-cold-war 163: 1'
         - 'via x.1967-11-30.gdr-sed-department-international-ties-aiv-proposal-politburo: ?'
-    tags: [polity:ussr, polity:ddr, polity:bg, polity:hu, polity:cs, polity:pl, polity:mn, vis:only:ussr+ddr+bg+hu+cs+pl+mn, a:place:moscow, a:polity:mn, a:polity:ro]
+        - 'w.danhui-1959-1973 242: 2'
+    tags: [polity:ussr, polity:ddr, polity:bg, polity:hu, polity:cs, polity:pl, polity:mn, vis:only:ussr+ddr+bg+hu+cs+pl+mn, a:place:moscow, a:polity:mn, a:polity:ro, name:o-b-rakhmanin]
   - id: cal.1967-12-14.china-leadership-2
     when: Dec. 14
     date: '1967-12-14'

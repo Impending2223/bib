@@ -669,12 +669,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
-    c: Peking, the Jingxi Hotel. Zhou Enlai receives the Indonesian Minister and presidential military adviser, Air Marshal Suryadarma, and his wife.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 418 (Oct. 2, 1964; 下午2时35分). Made public: [[w.zhou-enlai-waijiao-huodong]], 418 (1993; marking not seen). The book gives the name as 苏里亚达马; FRUS 1958–60, XVII, list of persons, has Suryadarma, Indonesian Air Marshal. Names: Zhou Enlai, Suryadarma.'
+    c: 'Peking, the Jingxi Hotel.{2} Zhou Enlai receives the Indonesian Minister and presidential military adviser, Air Marshal Suryadarma, and his wife.{3} Zhou tells him: "Your President mobilizes the people to struggle against ''Malaysia'' . . . we fully support you."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 418 (Oct. 2, 1964; 下午2时35分); [[w.danhui-1959-1973]], 173. Made public: [[w.zhou-enlai-waijiao-huodong]], 418 (1993; marking not seen). The book gives the name as 苏里亚达马; FRUS 1958–60, XVII, list of persons, has Suryadarma, Indonesian Air Marshal. Names: Zhou Enlai, Suryadarma.'
     src:
-      c: bd8ed7b4
+      c: 941e1b9d
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 418: all'
+        - 'w.zhou-enlai-waijiao-huodong 418: 2, 3'
+        - 'w.danhui-1959-1973 173: 3, 4'
     tags: [polity:prc, polity:id, name:zhou-enlai, name:suryadarma, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1964-10-02.china-leadership-5
@@ -2760,6 +2764,15 @@ entries:
     c: In Asunción de Gaulle is received by President Stroessner and the mayor, who gives him the city's key, greets Paraguayans from the palace balcony, and at the Government Palace says Paraguay's history of struggle makes it akin to France, which offers it scientific and technical help, holding Latin America's rise necessary to peace.
     n: '[[w.gaulle-discours-et-messages-vol]], 291–95. Names: de Gaulle, Stroessner.'
     tags: [name:de-gaulle-charles, name:stroessner-alfredo, a:place:asuncion, a:polity:py, a:polity:fr]
+  - id: cal.1964-10-06.indonesia
+    when: Oct. 6
+    date: '1964-10-06'
+    place: cairo
+    thread: indonesia
+    also: [china-foreign]
+    c: At the conference of non-aligned countries Sukarno declares that newly emerging forces should rely on their own efforts to win true independence, that no country can coexist peacefully with one that tries to control its policy, and that coexistence must not be imposed. Partly through China's and the party's efforts Indonesia is becoming China's ally.
+    n: '[[w.danhui-1959-1973]], 173, 173 n.225. Names: Sukarno. Check: the place; the book says Geneva for the second conference of non-aligned countries, which met at Cairo.'
+    tags: [name:sukarno]
   - id: cal.1964-10-07.foreign-aid
     when: Oct. 7
     date: '1964-10-07'
@@ -4286,12 +4299,13 @@ entries:
     date: '1964-10-12'
     thread: china-polemic
     also: [soviet-union]
-    c: The *Renmin ribao* prints the joint statement of the Indonesian and Ceylonese parties asking full preparation and agreement for any conference of the parties.
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 827 (Oct. 12).'
+    c: The *Renmin ribao* prints the joint statement of the Indonesian and Ceylonese parties asking full preparation and agreement for any conference of the parties.{1}
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 827 (Oct. 12); [[w.danhui-1959-1973]], 173.'
     src:
       c: cac05d3f
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 827: all'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 827: 1'
+        - 'w.danhui-1959-1973 173: 1'
     tags: [polity:prc, a:polity:lk]
   - id: cal.1964-10-12.china-leadership-6
     when: Oct. 12
@@ -6411,6 +6425,17 @@ entries:
       - 1964-10-15T09:55Z
       - 1964-10-15T12:25Z
     time_zone: Europe/Berlin
+  - id: cal.1964-10-15.japan
+    when: Oct. 15
+    date: '1964-10-15'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, china-polemic]
+    follows:
+      - cal.1964-10-15.soviet-union
+    c: At a press conference the day the news of Khrushchev's fall reaches Japan, Miyamoto censures Shiga Yoshio, held the head of an anti-party clique, backer of the Soviet call for a conference, as a "splittist"; the book has him expelled later.
+    n: '[[w.danhui-1959-1973]], 162, 162 nn.159, 160. The order: after [[cal.1964-10-15.soviet-union]], Miyamoto speaks on the news of the removal ([[w.danhui-1959-1973]], 162). Names: Miyamoto, Shiga, Khrushchev. Check: the day. Check: "Later, he was expelled" as the book has it; the party expelled Shiga in May 1964 ([[cal.1964-05-21.japan]]).'
+    tags: [name:miyamoto-kenji, name:shiga-yoshio, name:khrushchev-nikita-s]
   - id: cal.1964-10-16.testing
     when: Oct. 16
     date: '1964-10-16'
@@ -7285,6 +7310,15 @@ entries:
     c: The *New York Times* asks what "Khrushchevism Sans Khrushchev" means.
     n: '[[w.luthi-sino-soviet-split]], 286. To check: *New York Times*, Oct. 17, 1964, 28 (cited by [[w.luthi-sino-soviet-split]], 286 n.86). Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, polity:us, source:nyt]
+  - id: cal.1964-10-17.indonesia
+    when: Oct. 17 and 24
+    date: '1964-10-17'
+    place: jakarta
+    thread: indonesia
+    also: [soviet-union, china-polemic]
+    c: Aidit calls Khrushchev's fall a good thing for the CPSU and the movement.
+    n: '[[w.danhui-1959-1973]], 173. Names: Aidit, Khrushchev.'
+    tags: [name:aidit-dipa-nusantara, name:khrushchev-nikita-s]
   - id: cal.1964-10-18.soviet-union
     when: Oct. 18
     date: '1964-10-18'
@@ -9365,6 +9399,15 @@ entries:
     c: Scali publicizes his meetings with Fomin in *Family Weekly*.
     n: '[[w.beschloss-crisis-years]], 515. To check: *Family Weekly*, Oct. 25, 1964 (cited by [[w.beschloss-crisis-years]], 515). Names: Scali, Feklisov.'
     tags: [name:scali-john-a, name:feklisov-aleksandr]
+  - id: cal.1964-10-25.japan
+    when: Oct. 25
+    date: '1964-10-25'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, china-polemic]
+    c: Doki Tsuyoshi, of the Central Committee secretariat, tells reporters that relations with the CPSU depend on whether it changes its big-party chauvinism and stops its subversion, and that the party opposes a unilateral decision to hold an international conference, which would split the movement for good.
+    n: '[[w.danhui-1959-1973]], 162, 162 n.161. Names: Doki Tsuyoshi. Check: the name; the book spells it Dori Tsuyoshi.'
+    tags: [name:doki-tsuyoshi]
   - id: cal.1964-10-26.elections-1964
     when: Oct. 26
     date: '1964-10-26'
@@ -13786,3 +13829,46 @@ entries:
     c: The new Soviet leaders hope to mend relations, trusting in class solidarity against imperialism and laying the break to Khrushchev's awkward policy and rude conduct. Brezhnev welcomes China's proposal as a boost to the new leadership and to his own standing in the socialist camp; Kosygin is much excited that Zhou is coming. They count on a good outcome, are pleased that Zhou, a moderate, leads China's side, and want constructive talks face to face.
     n: '[[w.danhui-1959-1973]], 112–13. Made public: [[w.danhui-1959-1973]], 112–13 (2018). Names: Brezhnev, Kosygin, Khrushchev, Zhou Enlai.'
     tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:khrushchev-nikita-s, name:zhou-enlai]
+  - id: cal.1964-10.vietnam-diplomacy
+    when: Oct.
+    date: 1964-10
+    thread: vietnam-diplomacy
+    also: [china-polemic, soviet-union]
+    c: China and the Vietnam Workers' Party greet Khrushchev's fall with joy. Mao would first praise the CPSU Central Committee for removing Khrushchev and wait to see what Brezhnev does; Phạm Văn Đồng and others call the fall "definitely a good thing" but want to see the new leaders' steps.
+    n: '[[w.danhui-1959-1973]], 140, 140 n.47. Made public: [[w.danhui-1959-1973]], 140 (2018). To check: Chinese Embassy in Vietnam, responses to the fall of Khrushchev, Oct. 21 and 24, 1964, CFMA, 109-03518-06, 93, 97 (cited by [[w.danhui-1959-1973]], 140 n.47). Names: Khrushchev, Mao, Brezhnev, Phạm Văn Đồng.'
+    tags: [name:khrushchev-nikita-s, name:mao-zedong, name:brezhnev-leonid, name:pham-van-dong, ok:fields-place]
+  - id: cal.1964-10.vietnam-diplomacy-2
+    when: Oct.
+    date: 1964-10
+    thread: vietnam-diplomacy
+    also: [soviet-union, china-polemic, laos]
+    c: Lê Đức Thọ and Phạm Văn Đồng call Khrushchev's revisionism "very bad" for not backing anti-imperialism and national liberation; to the Vietnamese the core was Khrushchev's refusal of armed reunification and of the Laotian revolution, and they watch whether the new leaders change Khrushchev's Vietnam policy, the Chinese watching which party proves truly Marxist-Leninist.
+    n: '[[w.danhui-1959-1973]], 141, 141 n.48. Made public: [[w.danhui-1959-1973]], 141 (2018). To check: Chinese Embassy in Vietnam, responses to the fall of Khrushchev, Oct. 16 and 21, 1964, CFMA, 109-03518-06, 79, 93 (cited by [[w.danhui-1959-1973]], 141 n.48). Names: Lê Đức Thọ, Phạm Văn Đồng, Khrushchev.'
+    tags: [name:le-duc-tho, name:pham-van-dong, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1964-10.vietnam-diplomacy-3
+    when: Oct., late
+    date: 1964-10
+    at: before 1964-10-21
+    thread: vietnam-diplomacy
+    also: [china-foreign, soviet-union]
+    c: Before Mao has suggested it, Hồ Chí Minh proposes that the Vietnamese and Chinese parties send delegations to the Soviet Union at the October Revolution anniversary to exchange views; learning of the Chinese proposal, the Vietnamese leaders are pleased, seeing in it a chance to seek more aid from the camp.
+    n: '[[w.danhui-1959-1973]], 141, 141 n.49. Made public: [[w.danhui-1959-1973]], 141 (2018). To check: Chinese Embassy in Vietnam, responses no. 11, Oct. 27, 1964, CFMA, 109-02679-01, 9–10; Pham Van Dong to lead a delegation, Nov. 1, and Vietnam decides to send one, Nov. 2, CFMA, 106-01161-03 (cited by [[w.danhui-1959-1973]], 141 n.49). Names: Mao, Hồ Chí Minh. Check: the day; the note''s cables run Oct. 27 to Nov. 2.'
+    tags: [name:mao-zedong, name:ho-chi-minh, ok:fields-place]
+  - id: cal.1964-10-21.soviet-union
+    when: Oct.
+    date: 1964-10
+    place: moscow
+    thread: soviet-union
+    also: [japan, china-polemic]
+    c: 'After Khrushchev''s fall the new Soviet leaders reconsider their Far Eastern ties: they propose further formal meetings and visits with Japan, hold that the polemics "had had a negative effect on fraternal party relations" and weigh contacts with fraternal leaders on common concerns.'
+    n: '[[w.danhui-1959-1973]], 162, 162 n.158. Made public: [[w.danhui-1959-1973]], 162 (2018). To check: Sudarikov''s report on relations with the Far Eastern countries, Oct. 21, 1964, AVPRF, f. 0100, op. 57, p. 510, l. 209–16 (cited by [[w.danhui-1959-1973]], 162 n.158). Names: Khrushchev. Check: the day and whose proposal; the book''s note cites Sudarikov''s report of Oct. 21 and plenum records of Nov.'
+    tags: [name:khrushchev-nikita-s, ok:fields-at]
+  - id: cal.1964-10.indonesia-2
+    when: Oct., late
+    date: 1964-10
+    at: before 1964-10-21
+    place: jakarta
+    thread: indonesia
+    c: At the Youth Oath rally the president of the Indonesian Youth Front proposes eliminating "all forms of imperialist cultural influence" and demands the closing of the U.S. Information Agency's office; Sukarno, anti-American feeling rising, appeals to the youth to "shatter imperialism and neo-colonialism."
+    n: '[[w.danhui-1959-1973]], 173–74, 174 n.227. Names: Sukarno.'
+    tags: [name:sukarno]

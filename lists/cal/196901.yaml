@@ -2843,6 +2843,15 @@ entries:
       - 1969-01-25T04:00Z
     time_band: evening
     time_zone: America/Chicago
+  - id: cal.1969-01-24.china-army
+    when: Jan. 24
+    date: '1969-01-24'
+    place: peking
+    thread: china-army
+    also: [china-border-war, soviet-union]
+    c: 'The Central Military Commission cables the Shenyang and Beijing military regions to choose a time and place to strike back, fighting only when there is a big chance to win: the frontier fight is mainly political and diplomatic, every act to heed the whole situation, with instructions asked and reports made to superiors. From early 1968 the troops had held back under the Center''s strict control.'
+    n: '[[w.danhui-1959-1973]], 249. Made public: [[w.danhui-1959-1973]], 249 (2018).'
+    tags: [polity:prc, polity:ussr]
   - id: cal.1969-01-25.china-leadership
     when: Jan. 25
     date: '1969-01-25'
@@ -3654,12 +3663,13 @@ entries:
     at: after 1969-06-30
     thread: china-border-war
     also: [soviet-union, vietnam]
-    c: Washington warns Moscow that it would take a Soviet attack on China as a threat to the peace, Nixon and Kissinger having concluded that the Soviets will not or cannot move Hanoi.
-    n: '[[w.macfarquhar-maos-last-revolution]], 313. Made public: 1999 ([[w.tyler-great-wall]], 54–71). To check: [[w.tyler-great-wall]], 54–71 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25a); [[w.kissinger-white-house-years]], 184 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25b); [[w.mann-about-face]], 20 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25c); [[w.kuisong-mao-zedong-yu-mosikede]], 496 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25d). See [[cal.1969.china]]. Names: Nixon, Kissinger. Check: the day; the book (313) says by mid-1969. Check: the note (313 n.25) follows Tyler against Kissinger''s memoir ([[w.kissinger-white-house-years]], 184), which suggests the White House never considered anything but opposing a Soviet strike.'
+    c: Washington warns Moscow that it would take a Soviet attack on China as a threat to the peace, Nixon and Kissinger having concluded that the Soviets will not or cannot move Hanoi.{1} Kissinger records that Soviet leaders considered a preemptive nuclear strike against China.{2}
+    n: '[[w.macfarquhar-maos-last-revolution]], 313; [[w.danhui-1959-1973]], 254. Made public: 1999 ([[w.tyler-great-wall]], 54–71). To check: [[w.tyler-great-wall]], 54–71 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25a); [[w.kissinger-white-house-years]], 184 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25b); [[w.mann-about-face]], 20 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25c); [[w.kuisong-mao-zedong-yu-mosikede]], 496 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.25d). See [[cal.1969.china]]. Names: Nixon, Kissinger. Check: the day; the book (313) says by mid-1969. Check: the note (313 n.25) follows Tyler against Kissinger''s memoir ([[w.kissinger-white-house-years]], 184), which suggests the White House never considered anything but opposing a Soviet strike.'
     src:
-      c: 0438bc84
+      c: 2d48e2e4
       rows:
-        - 'w.macfarquhar-maos-last-revolution 313: all'
+        - 'w.macfarquhar-maos-last-revolution 313: 1'
+        - 'w.danhui-1959-1973 254: 2'
     tags: [polity:us, name:nixon-richard-m, name:kissinger-henry-a, vis:only:us+ussr, a:place:washington, a:place:moscow, a:polity:prc, a:place:hanoi]
   - id: cal.1969.china-3
     when: '1969'
@@ -4785,7 +4795,7 @@ entries:
     follows:
       - cal.1969.china-mao-5
     c: 'Li Zhisui, after a day, has no answer. Mao: beyond Japan is the United States; the ancestors counseled negotiating with faraway countries while fighting near ones. The United States never occupied Chinese territory. Nixon, a longtime rightist and anti-communist, says what he thinks; Mao likes to deal with rightists. Li asks how they could negotiate with the United States. By Li Zhisui''s account.'
-    n: '[[w.zhisui-private-life-of-chairman]], 514. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Nixon. Check: the day; Li has it the day after the riddle.'
+    n: '[[w.zhisui-private-life-of-chairman]], 514; [[w.danhui-1959-1973]], 257. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the month; [[w.danhui-1959-1973]], 257, puts Mao''s words in August 1969, in the war scare. Names: Mao Zedong, Li Zhisui, Nixon. Check: the day; Li has it the day after the riddle.'
     gloss:
       title: Commentary
       text:
@@ -6561,8 +6571,13 @@ entries:
     thread: transition-and-staff
     follows:
       - cal.1969-01-20.transition-and-staff
-    c: As President, Nixon's chief concern is Vietnam, then rebuilding the Western alliance, arms control, a possible relationship with China and a Middle East peace process, and at home crime, inflation, desegregation and welfare reform. From the start Nixon means to show that, unlike Johnson, Nixon goes where Nixon wishes and is well received.
-    n: '[[w.black-richard-m-nixon]], 568. Names: Nixon, Johnson.'
+    c: As President, Nixon's chief concern is Vietnam, then rebuilding the Western alliance, arms control, a possible relationship with China and a Middle East peace process, and at home crime, inflation, desegregation and welfare reform. From the start Nixon means to show that, unlike Johnson, Nixon goes where Nixon wishes and is well received.{1} By another account he makes withdrawal from Vietnam a top priority and sees better relations with China as one of the best chances to end the war.{2}
+    n: '[[w.black-richard-m-nixon]], 568; [[w.danhui-1959-1973]], 257. Names: Nixon, Johnson.'
+    src:
+      c: 91e434c4
+      rows:
+        - 'w.black-richard-m-nixon 568: 1'
+        - 'w.danhui-1959-1973 257: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:polity:prc]
   - id: cal.1967.maryland-14
     when: '1969'
@@ -6574,3 +6589,53 @@ entries:
     c: The parallel-span site is selected and the bridge begun, after Agnew has disposed of his share of the land.
     n: '[[w.witcover-white-knight]], 154; [Wikipedia, "Chesapeake Bay Bridge"](https://en.wikipedia.org/wiki/Chesapeake_Bay_Bridge) (construction began in 1969). Names: Agnew.'
     tags: [name:agnew-spiro-t]
+  - id: cal.1969-01.china-transport
+    when: Jan.–Mar.
+    date: 1969-01
+    thread: china-transport
+    also: [soviet-union, vietnam-hanoi]
+    c: Soviet trains of missile equipment for Vietnam are put off again and again; by East German records, over 500 freight cars of surface-to-air missile weapons are periodically reloaded, sent to the Sino-Soviet border and sent back to the loading depots.
+    n: '[[w.danhui-1959-1973]], 210. Made public: [[w.danhui-1959-1973]], 210 (2018).'
+    tags: [polity:ussr, polity:prc, polity:drv, ok:fields-place]
+  - id: cal.1969.china-transport
+    when: '1969'
+    date: '1969'
+    thread: china-transport
+    also: [soviet-union, vietnam-hanoi]
+    c: China halts overland transit of Soviet aid to Vietnam; for a while Moscow ships only by sea, and opens air routes over Laos, Burma and India.
+    n: '[[w.danhui-1959-1973]], 210. Made public: [[w.danhui-1959-1973]], 210 (2018).'
+    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place]
+  - id: cal.1969-01.china-border-war
+    when: Jan.
+    date: 1969-01
+    thread: china-border-war
+    c: A Soviet tank runs over Qiliqin island, killing four Chinese inhabitants.
+    n: '[[w.danhui-1959-1973]], 249.'
+    tags: [polity:prc, polity:ussr]
+  - id: cal.1969.china-border-war-5
+    when: 1969, early
+    date: '1969'
+    at: before 1969-03-02
+    thread: china-border-war
+    also: [china-mao, soviet-union]
+    c: Weighing restraint, limited fighting or striking the Soviet troops who stop Chinese landings, Mao 毛泽东 chooses the third. Peking expects a strike at Zhenbao to rouse the Soviets but not to bring a massive invasion; Mao hopes it will highlight anti-revisionism at the Ninth Congress, unite the country and end factionalism, and to show Moscow's color and undermine its world conference.
+    n: '[[w.danhui-1959-1973]], 249–50. Made public: [[w.danhui-1959-1973]], 249–50 (2018). Names: Mao Zedong.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place]
+  - id: cal.1969.china-border-war-6
+    when: 1969, after Mar. 2
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-border-war
+    also: [china-zhou]
+    c: Zhou Enlai 周恩来 tells a meeting that the Soviet Union will not invade China on a massive scale, not having developed its eastern part and having no reliable base for attack.
+    n: '[[w.danhui-1959-1973]], 250. Made public: [[w.danhui-1959-1973]], 250 (2018). Names: Zhou Enlai. Check: the day.'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai]
+  - id: cal.1969.china-army-2
+    when: 1969, after Aug. 28
+    date: '1969'
+    at: after 1969-08-28
+    thread: china-army
+    also: [china-border-war, soviet-union]
+    c: 'After the Aug. 28 directive China enters a period of high-level war preparedness, while seeking to lower tension on the Soviet border: by the book the leaders wish to avoid a two-front war and keep Soviet-American collusion down, and Zhou Enlai 周恩来 means to use the occasion to stir American interest in rapprochement. China accepts the Soviet proposal of a high-level meeting.'
+    n: '[[w.danhui-1959-1973]], 254. Made public: [[w.danhui-1959-1973]], 254 (2018). Names: Zhou Enlai.'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai]

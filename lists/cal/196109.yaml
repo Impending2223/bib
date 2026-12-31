@@ -9449,13 +9449,18 @@ entries:
     place: pyongyang
     thread: china-foreign
     also: [korea]
-    c: Pyongyang 平壤. The Korean Workers' Party's Fourth Congress opens; Deng Xiaoping 邓小平 there.{1} Kang Sheng with him.{2}
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1659 (Sept. 11, 1961); [[w.kang-sheng-nianpu]], 296. Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1659 (2009; marking not seen). Names: Deng Xiaoping, Kang Sheng.'
+    c: Pyongyang 平壤.{3} The Korean Workers' Party's Fourth Congress opens;{4} Deng Xiaoping 邓小平 there.{5} Kang Sheng with him.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1659 (Sept. 11, 1961); [[w.kang-sheng-nianpu]], 296; [[w.danhui-1959-1973]], 150. Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1659 (2009; marking not seen). Names: Deng Xiaoping, Kang Sheng.'
     src:
       c: 59a7499a
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1659: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1659: 3, 4, 5'
         - 'w.kang-sheng-nianpu 296: 2'
+        - 'w.danhui-1959-1973 150: 4'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, a:place:pyongyang]
   - id: cal.1961-09-11.china-leadership-6
     when: Sept. 11
@@ -32013,3 +32018,11 @@ entries:
     c: 'Mao and his colleagues hold the CPSU close to turning from a proletarian, Marxist party into a bourgeois, revisionist one, still avoid polemics, Mao ready to compromise short of principle, and settle on a roundabout answer at the Twenty-second Congress: no open criticism of the program, a firm defence of Albania''s party, reopening the ideological struggle.'
     n: '[[w.danhui-1959-1973]], 47, 48 n.15, 48 n.16. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Mao Zedong.'
     tags: [name:mao-zedong, polity:prc]
+  - id: cal.1961-09.korea
+    when: Sept.
+    date: 1961-09
+    place: pyongyang
+    thread: korea
+    also: [china-foreign, soviet-union]
+    c: The Fourth Congress of the Korean Workers' Party highlights the achievements of reconstruction and the prospects of the Seven-Year Plan and says the aim of strengthening friendship and solidarity with the socialist camp headed by the Soviet Union and China has been achieved.
+    n: '[[w.danhui-1959-1973]], 150, 150 n.100.'
