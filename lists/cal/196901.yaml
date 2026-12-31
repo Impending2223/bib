@@ -5013,9 +5013,9 @@ entries:
     date: '1969'
     at: before 1969-01
     thread: elections-1968-nixon
-    c: Within a year, in the new administration's first months, the Dixie chairmen howl over patronage. LaRue, at the White House, busies himself soothing them; Dent is moved in as the chief political contact, taking over from Sears. Callaway fails to get a job in the administration.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 311, 320. Names: LaRue, Dent, Sears, Callaway.'
-    tags: [name:larue-frederick-c, name:dent-harry-s, name:sears-john-p, name:callaway-howard-h]
+    c: Within a year, in the new administration's first months, the Dixie chairmen howl over patronage. LaRue, at the White House, busies himself soothing them; Dent is eventually moved in as the chief political contact, taking over from Sears.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 311 (Dent moved in "eventually"). See [[cal.1969.elections-1968-nixon-4]]. Names: LaRue, Dent, Sears.'
+    tags: [name:larue-frederick-c, name:dent-harry-s, name:sears-john-p]
   - id: cal.1969.vietnam
     when: '1969'
     date: '1969'
@@ -5023,11 +5023,16 @@ entries:
     also: [press-world]
     c: Hoopes, a former Under Secretary of the Air Force, one of the Pentagon's "hidden doves," publishes *The Limitations of Intervention*, an inside account of March 1968.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 277. Names: Hoopes.'
+    src:
+      c: c2dfb06e
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 277: all'
+        - 'via x.1969.hoopes-limitations-of-intervention: A'
     tags: [name:hoopes-townsend-w]
   - id: cal.1969.press-and-broadcasting
-    when: '1969'
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-04
+    at: after 1969-01-20
     thread: broadcasting
     c: Nixon, on first reaching the White House, telephones Howard K. Smith to compliment him on a broadcast.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 39. Names: Nixon, Smith.'
@@ -5170,9 +5175,9 @@ entries:
     tags: [polity:ussr, name:brezhnev-leonid, name:shelest-petro-y, name:chervonenko-stepan-v, vis:only:ussr, a:place:barvikha, a:place:zavidovo, a:place:prague]
     time_zone: Europe/Moscow
   - id: cal.1969.republican-party-2
-    when: 1969, early
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-01
+    at: after 1969-01-20
     thread: republican-party
     also: [transition-and-staff]
     c: Chotiner asks to be the new Republican national chairman. Mitchell, organizing the administration's political structure, and Haldeman agree instead to move him into the national committee to run it behind the scenes, Nixon being unable to have him "out front."
@@ -5200,20 +5205,25 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 366 n.. Names: Whalen.'
     tags: [name:whalen-richard-j]
   - id: cal.1969.vietnam-2
-    when: '1969'
+    when: 1969, by October
     date: '1969'
+    at: before 1969-10
     thread: vietnam
     also: [war-opposition]
-    c: Nixon asks "the great silent majority" to raise its voice to drown out the clamor; the "forgotten Americans" of the campaign take that name, and Agnew calls for "positive polarization."
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 462–63. Names: Nixon, Agnew. Check: the days.'
+    c: Agnew, Nixon's newly assigned surrogate, encourages the campaign's "forgotten Americans," by then "the great silent majority," to raise their voices, through what Agnew himself calls "positive polarization."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 462–63. See [[cal.1969-11-03.vietnam]]. Names: Nixon, Agnew. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1970): Agnew was to help not bring Americans together but drive them more clearly apart ([[w.witcover-resurrection-of-richard-nixon]], 462).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1969.war-opposition
     when: '1969'
     date: '1969'
     thread: war-opposition
     also: [press]
-    c: Agnew speaks of the "effete corps of impudent snobs"; a fortress mentality and a persecution complex about protesters, the Eastern press and "the shouters and the demonstrators" grows in the administration.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 460. Names: Agnew, Nixon. Check: the day.'
+    c: 'Within the first year of the new administration, the campaign''s fortress mentality grows into a collective persecution complex about "them": the protesters, the Eastern press, "the shouters and the demonstrators" and, in Agnew''s phrase, the "effete corps of impudent snobs."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 460 (the complex in the administration''s first year; Agnew''s words). Names: Agnew, Nixon. Check: the day.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1969.civil-rights-the-executive
     when: 1969, early
@@ -5654,17 +5664,10 @@ entries:
     c: Richard Kleindienst, Deputy Attorney General, calls an "epidemic" of like talk across the country "a national subversive activity"; SDS and other New Left activists "should be rounded up and put in a detention camp," and that if SDS "or any group was organized on a national basis to subvert our society," Congress should pass laws to suppress that activity.
     n: '[[w.churchill-cointelpro-papers]], 165 (the epigraph). Names: Kleindienst Richard G.'
     tags: [name:kleindienst-richard-g]
-  - id: cal.1969.governors
-    when: '1969'
-    date: '1969'
-    thread: governors
-    c: Holton becomes the first Republican governor of Virginia in the twentieth century; Nixon, now President, pays another campaign visit.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 116. Names: Holton, Nixon.'
-    tags: [name:holton-linwood, name:nixon-richard-m, state:va, a:place:virginia]
   - id: cal.1969.elections-1968-nixon-2
-    when: 1969, early
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-01
+    at: after 1969-01-20
     place: new-hampshire
     thread: elections-1968-nixon
     c: David Sterling, Nixon's 1968 New Hampshire leader, dies in an auto accident in New Hampshire, shortly after Nixon's inauguration.
@@ -6616,3 +6619,14 @@ entries:
         - 'via x.1969.haldeman-diaries-1969: 1'
         - 'w.nixon-rn 369: 2'
     tags: [name:nixon-richard-m, name:haldeman-h-r, name:johnson-lyndon-b, ok:name-untagged, a:polity:ie]
+  - id: cal.1969.elections-1968-nixon-4
+    when: '1969'
+    date: '1969'
+    thread: elections-1968-nixon
+    c: Callaway, Nixon's Southern coordinator in 1968, regarded after his flaps as a lightweight in the inner circle, later fails to get a job in the administration; in the campaign Mitchell at one point wanted to fire him, and Nixon demurred.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 320 n. See [[cal.1969.elections-1968-nixon]]. Names: Callaway, Nixon, Mitchell.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1970): Callaway''s shortcomings were key factors in that failure ([[w.witcover-resurrection-of-richard-nixon]], 320).'
+    tags: [name:callaway-howard-h, name:nixon-richard-m, name:mitchell-john-n]
