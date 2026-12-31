@@ -110,7 +110,11 @@ POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )
                      r"(?:^|(?<=[.;!?”\"}]) )(?:(?:The|Its|His|Her|Their|Other)\b(?![^.;:]*\b(?:far|poles|yards|miles|fall\w*|fell|"
                      r"gr[eo]w\w*|drift\w*|c[ao]m\w+|sta(?:y|nd)\w*|keeps?|kept|pull\w*|t[eo]r[en]\w*)\b)[^.;:]{2,90}?,? apart\.|Parts: |"
                      r"Those present\.|[^.;:]{2,100}(?:, in a part|set out in the parts|\b(?:is|are) in (?:a|the|its|their) "
-                     r"(?:own )?(?:parts?|entry|entries))[.;])")
+                     r"(?:own )?(?:parts?|entry|entries))[.;])|"
+                     # "Told apart: cotton; wheat.", "In parts: the terms.", "(in part: the reply)", "The parts give the rest."
+                     # (the owner, Dec. 31, 2026); "says, in part: ..." before words quoted is no pointer
+                     r"\b[Tt]old apart\b|\b[Tt]old (?:separately|in (?:a |the )?parts?):|\b[Ii]n parts: |(?:(?<=[.!?”\"}]) |^)In part: |"
+                     r"\(in part: |\b[Tt]he parts give\b")
 
 
 def text_findings(lst, e):
@@ -169,13 +173,17 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     from . import docnumber                        # C9: a document's form and number go in the cite (docnumber.py)
     if number:
         out.append((WARN, number, docnumber.RULE))
+    from . import documents                        # what the template needs of a cited document (documents.py, STYLE 1)
+    for key, what in documents.lacking(series, e):
+        out.append((WARN, f"{key}: its row lacks {' and '.join(what)} (notes/guide/documents.md; put right in "
+                          "sources/printed-docs/rows-fixed.tsv)", "doc-row"))
     if unformed:                                   # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
         out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f in unformed)
                           + " not in the stored forms (page ranges, day spans, bill numbers, title case): "
                           "python3 -I tools/calforms.py", "cite-form"))
     if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
-        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
-                          "(python3 -I tools/told_apart.py --write)", "told-apart"))
+        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already; name "
+                          "the matters in a plain sentence (where a source sets two things apart: \"distinguished\")", "told-apart"))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))

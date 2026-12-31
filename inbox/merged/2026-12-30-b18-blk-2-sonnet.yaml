@@ -1,0 +1,438 @@
+patch: b18-blk-2-sonnet
+by: b18-blk-2 (Sonnet reader), Dec. 30, 2026
+ops:
+- src:
+    id: cal.1965-11-28.vietnam-support
+    base: 87dddc19
+    rows:
+    - 'via x.1965-11-29.nyt-nixon-1965-11-29: 1, 5'
+- src:
+    id: cal.1967-03.republican-party-2
+    base: 6c5bbcc5
+    rows:
+    - 'via x.1967-03-06.nyt-nixon-kennedy-airport: A'
+- src:
+    id: cal.1968-04.elections-1968-nixon-2
+    base: ed7e2ee9
+    rows:
+    - 'via x.1968-04-23.eisenhower-to-nixon: 7'
+- src:
+    id: cal.1965-11.maryland
+    base: d1b90f96
+    rows:
+    - 'via x.undated.nixon-ppf-box-20-rmw-file-a: 2'
+- src:
+    id: cal.1966-04-17.maryland
+    base: ed20f33a
+    rows:
+    - 'via x.undated.nixon-ppf-box-20-rmw-file-a: 2'
+- to-check:
+    id: cal.1968-04-04.robert-kennedy-campaign-5
+    add:
+    - '[[w.wicker-one-of-us]], 327 (cited by [[w.black-richard-m-nixon]], 523 n.13)'
+- to-check:
+    id: cal.1968-05-28.elections-1968-12
+    add:
+    - '[[w.wicker-one-of-us]], 333 (cited by [[w.black-richard-m-nixon]], 525 n.16)'
+- to-check:
+    id: cal.1968-08.elections-1968-miami-16
+    add:
+    - '[[w.isaacson-kissinger]], 127 (cited by [[w.black-richard-m-nixon]], 548 n.25)'
+- to-check:
+    id: cal.1968-09.elections-1968-chennault-2
+    add:
+    - '[[w.isaacson-kissinger]], 131 (cited by [[w.black-richard-m-nixon]], 549 n.28)'
+- to-check:
+    id: cal.1969-01-20.transition-and-staff-12
+    add:
+    - '[[w.nixon-rn]], 365–66 (cited by [[w.black-richard-m-nixon]], 567 n.44)'
+- to-check:
+    id: cal.1969-01-20.transition-and-staff-13
+    add:
+    - '[[w.kissinger-white-house-years]], 3 (cited by [[w.black-richard-m-nixon]], 567 n.45)'
+- to-check:
+    id: cal.1966.elections-1966-18
+    add:
+    - '[[w.aitken-nixon]], 323 (cited by [[w.black-richard-m-nixon]], 484 n.38)'
+- to-check:
+    id: cal.1967-04.elections-1968-nixon
+    add:
+    - '[[w.price-with-nixon]], 21–25 (cited by [[w.black-richard-m-nixon]], 496 n.53)'
+- edit:
+    id: cal.1966-10.elections-1966-90
+    base: 1c687449
+    set:
+      src:
+        c: 551bcd87
+        rows:
+        - 'w.black-richard-m-nixon 487: all'
+- edit:
+    id: cal.1967.elections-1968-nixon-47
+    base: 386f7afe
+    set:
+      src:
+        c: eadb2579
+        rows:
+        - 'w.black-richard-m-nixon 502: all'
+- add-words:
+    id: cal.1966.elections-1966-30
+    after: end
+    words: DeWitt Wallace and Elmer Bobst are among the old supporters who give most of the money.
+    item: '[[w.black-richard-m-nixon]], 484'
+- add-words:
+    id: cal.1966.elections-1966-30
+    after: end
+    words: William Lear lends Nixon the airplane used in *Goldfinger*.
+    item: '[[w.black-richard-m-nixon]], 484'
+- add-words:
+    id: cal.1966-09.elections-1966-6
+    after: end
+    words: Nixon calls the campaign a war for the survival of the Republican party and the two-party system.
+    item: '[[w.black-richard-m-nixon]], 485'
+- add-words:
+    id: cal.1966-11-04.elections-1966-2
+    after: end
+    words: Nixon answers coolly and smiling that the President may be tired and irritable after a long trip, but that no epithets will change Nixon's concern for the soldiers and the cause in Vietnam.
+    item: '[[w.black-richard-m-nixon]], 489'
+- add-words:
+    id: cal.1966-11-13.elections-1966
+    after: end
+    words: Nixon draws more press attention and money to the candidates he backs and praises them all lavishly before their electors. By another count, 70 percent of the candidates for whom Nixon appeared won, against 45 percent of those for whom Nixon did not appear.
+    item: '[[w.black-richard-m-nixon]], 490'
+- edit:
+    id: cal.1966-11-13.elections-1966
+    base: 2a1edf9b
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Black (2007): Nixon earned the party''s gratitude as no one else had ([[w.black-richard-m-nixon]], 490).'
+- add-words:
+    id: cal.1968-03-31.elections-1968-2
+    after: end
+    words: Buchanan brings Nixon the news at La Guardia. Nixon predicts that Humphrey will enter the race early and, probably, that Rockefeller will come in at last.
+    item: '[[w.black-richard-m-nixon]], 519 (the address deferred; La Guardia, "the year of the drop-out")'
+- add-words:
+    id: cal.1968-04-03.robert-kennedy
+    after: end
+    words: Kennedy praises Johnson for taking charge of the shaken nation after John Kennedy's assassination, and lauds Johnson's achievements for civil rights and public education.
+    item: '[[w.black-richard-m-nixon]], 520 (the visit; "You are a brave and dedicated man")'
+- add-words:
+    id: cal.1967-03.soviet-union
+    after: end
+    words: At Alma-Ata the war amputee, bemedalled and uniformed, is pushed forward to debate Nixon; an attempt to restage the 1959 debate at Sokolniki Park, with an engineer, does not come off.
+    item: '[[w.black-richard-m-nixon]], 495'
+- add-words:
+    id: cal.1967-04.elections-1968-nixon
+    after: end
+    words: Several Asian leaders tell Nixon it may be time to change American policy toward China, now that China and the Soviet Union quarrel openly and bitterly. Price finds Nixon always gracious and knowledgeable.
+    item: '[[w.black-richard-m-nixon]], 496'
+- add-words:
+    id: cal.1967-05.latin-america
+    after: end
+    words: Rebozo doubles as translator. The South American leaders say they are disappointed in Kennedy's Alliance for Progress, which raised expectations and has not met them. Nixon has been investing with Rebozo in Key Biscayne real estate; the two spend much time together without saying a great deal.
+    item: '[[w.black-richard-m-nixon]], 496–97'
+- add-words:
+    id: cal.1967-07.elections-1968
+    after: end
+    words: 'Nixon speaks in honor of Herbert Hoover, long the Lakeside speaker, who died in 1964, and concludes that the United States can certainly lead the world to a durable peace if its people have the will. Nixon later describes the setting: a natural amphitheater built up around a platform on the shore of a small lake, redwoods towering above the scene.'
+    item: '[[w.black-richard-m-nixon]], 498 (the Lakeside Speech; the warm reception)'
+- add-words:
+    id: cal.1967.elections-1968-nixon-39
+    after: end
+    words: 'In speeches Nixon says the same: "Far from becoming a Great Society, we are becoming a lawless society."'
+    item: '[[w.black-richard-m-nixon]], 502'
+- src:
+    id: cal.1967.elections-1968-nixon-39
+    row: via x.1967-10.nixon-what-has-happened-readers-digest
+    true: 'In speeches Nixon says the same: "Far from becoming a Great Society, we are becoming a lawless society."'
+- add-words:
+    id: cal.1968.elections-1968-wallace-70
+    after: end
+    words: Wallace's security men throw out hecklers loud enough to drown him, and his rough, working-class crowds love the ripostes.
+    item: '[[w.black-richard-m-nixon]], 542 ("pointy-headed liberals"; the car)'
+- cite:
+    id: cal.1968.elections-1968-wallace-70
+    item: '[[w.black-richard-m-nixon]], 517'
+    true: 'He complains: "Why, you can''t even walk in the shadow of the White House in Washington, D.C., lessen you got two police dogs with you."'
+- add-words:
+    id: cal.1968-09-04.elections-1968
+    after: end
+    words: The crowd along the motorcade is cheerful and polite, without much enthusiasm, and there are no incidents.
+    item: '[[w.black-richard-m-nixon]], 540 (the Chicago motorcade)'
+- add-words:
+    id: cal.1968-09.elections-1968-nixon-50
+    after: end
+    words: Young men with short hair and girls in miniskirts abound at the rallies. Police engaged by Ehrlichman's organization also tear up offensive placards and rough up, but do not injure, protesters; where hecklers do make themselves heard, Nixon rebuts them with little trouble.
+    item: '[[w.black-richard-m-nixon]], 542 (tickets; longhairs screened; off-duty police)'
+- add-words:
+    id: cal.1968-06-08.robert-kennedy
+    after: end
+    words: 'Edward Kennedy ends on Robert Kennedy''s words: "Some men see things as they are and say ''Why?'' I dream things that never were and say ''Why not?''" Robert Kennedy leaves a widow and ten children, one born some months later.'
+    item: '[[w.black-richard-m-nixon]], 526 (the Mass; the eulogy; At the casket besides: Romney, Rockefeller …)'
+- add-words:
+    id: cal.1968-05-30.europe-and-the-alliance-france
+    after: end
+    words: 'The broadcast runs under five minutes; state television, its technicians on strike, shows only a still picture of him. The BBC World Service begins its news that day: "Day by day, the proud facade of Gaullism can be seen, crumbling into dust."'
+    item: '[[w.black-richard-m-nixon]], 529'
+- add-words:
+    id: cal.1968-08-01.elections-1968-miami-2
+    after: end
+    words: Nixon also urges comprehensive talks with China as well as the Soviet Union and repeats that he will not undercut the American negotiators; the call for talks with China draws almost no notice, though the Democrats say nothing like it.
+    item: '[[w.black-richard-m-nixon]], 535'
+- add-words:
+    id: cal.1968-08-10.elections-1968
+    after: end
+    words: Nixon suspects Johnson of trying to resolve or de-escalate the war just before the election and argues that he stands closer to Johnson's Vietnam policy than the Democrats are likely to; Johnson promises no more preemptive concessions.
+    item: '[[w.black-richard-m-nixon]], 537 (the Texas briefing)'
+- add-words:
+    id: cal.1968-11-25.transition-and-staff-nsc
+    after: end
+    words: Kissinger finds Nixon nervous and the talk somewhat disjointed; Nixon hints at wanting Kissinger in the administration, and Kissinger hints at being interested.
+    item: '[[w.black-richard-m-nixon]], 561 (the first meeting at the Pierre)'
+- add-words:
+    id: cal.1968-09.elections-1968-humphrey-12
+    after: end
+    words: Humphrey, without so tight an organization, is often kept from speaking in the early weeks. Muskie makes a good impression from the start. The antiwar movement soon loses the support it won from the police violence in Chicago, and Humphrey begins to draw support.
+    item: '[[w.black-richard-m-nixon]], 542'
+- edit:
+    id: cal.1966-02.elections-1966-3-2
+    base: 08790682
+    kind: correct
+    set:
+      c: Nixon attacks the Democrats as divided on Vietnam between Johnson's ineffectual prosecutors of the war and the "appeasers and defeatists" led by people like Fulbright, with Robert Kennedy starting to waffle, and says the war will be an issue only if Johnson does not fight it vigorously enough; the Democrats are united only in extravagance, bureaucracy and overbearing government at home. McCarthy is becoming vocally critical of the war, and friends of Humphrey are stirring.
+      n: '[[w.black-richard-m-nixon]], 482 (the attack on a divided Democratic party, its terms). See [[cal.1966-02.elections-1966]]. Names: Nixon, Johnson, Fulbright, Robert Kennedy, McCarthy, Humphrey.'
+      src:
+        c: 78722c61
+        rows:
+        - 'w.black-richard-m-nixon 482: all'
+- edit:
+    id: cal.1966-05.republican-party-7
+    base: bad8d6d6
+    kind: correct
+    set:
+      when: 1966, the fall campaign
+      date: '1966'
+      c: In the fall campaign Nixon's appeal to Southern whites is an insistence that the North stop its hypocritical lecturing of the South, that rioting, violence and crime be cracked down on, and that Vietnam be won with stern measures.
+      n: '[[w.black-richard-m-nixon]], 485. Names: Nixon.'
+      src:
+        c: 7711dae4
+        rows:
+        - 'w.black-richard-m-nixon 485: all'
+    unset:
+    - place
+    - part_of
+- edit:
+    id: cal.1967-01-07.elections-1968-4
+    base: 006d4c7a
+    set:
+      when: Jan.
+      date: 1967-01
+- check:
+    id: cal.1967-01-07.elections-1968-4
+    text: 'Check: the day; the book puts the plan shortly after the 1966 elections.'
+- edit:
+    id: cal.1967-03.republican-party-2
+    base: 6c5bbcc5
+    settles:
+    - 'Check: the day.'
+    set:
+      when: Mar. 5
+      date: '1967-03-05'
+- edit:
+    id: cal.1968-03-12.elections-1968-4
+    base: 088f464d
+    kind: reword
+    set:
+      c: Before New Hampshire votes, Johnson has not taken McCarthy's candidacy seriously, assuming that an incumbent President can ignore such a challenge.
+- edit:
+    id: cal.1968-10.elections-1968-nixon-49
+    base: bf6c814f
+    set:
+      when: Oct.
+    unset:
+    - at
+- check:
+    id: cal.1968-10.elections-1968-nixon-49
+    text: 'Check: the day.'
+- edit:
+    id: cal.1968-09.elections-1968-nixon-57
+    base: 324b836c
+    set:
+      when: Oct., early
+      date: 1968-10
+- check:
+    id: cal.1968-09.elections-1968-nixon-57
+    text: 'Check: the day; five weeks before the election.'
+- edit:
+    id: cal.1968-09-27.elections-1968-nixon-3
+    base: cb3f3697
+    set:
+      when: Sept.
+      date: 1968-09
+    unset:
+    - place
+- edit:
+    id: cal.1968-11-05.elections-1968-nixon-12
+    base: e1259f6d
+    set:
+      when: Nov. 6
+      date: '1968-11-06'
+- edit:
+    id: cal.1968-11-04.elections-1968-nixon-11
+    base: 4f7a6684
+    set:
+      n: '[[w.black-richard-m-nixon]], 555–56. Names: Nixon, Johnson.'
+- check:
+    id: cal.1968-06.elections-1968-nixon-15
+    text: 'Check: whether Strauss goes to Gettysburg (Ambrose) or to Walter Reed (Black, 532), and whether Harlow writes or calls.'
+- check:
+    id: cal.1968-04-09.king-4
+    text: 'Check: whether Nixon walks part of the way; see [[cal.1968-04-09.king-3]].'
+- check:
+    id: cal.1967-03.elections-1968-nixon-3
+    text: 'Check: the day.'
+- check:
+    id: cal.1967.elections-1968-nixon-47
+    text: 'Check: the day.'
+- check:
+    id: cal.1968-02.elections-1968-nixon-14
+    text: 'Check: the day.'
+- check:
+    id: cal.1968-09.elections-1968-chennault
+    text: 'Check: the day.'
+- check:
+    id: cal.1968-09.elections-1968-chennault-2
+    text: 'Check: the day.'
+- check:
+    id: cal.1969-01.transition-and-staff-10
+    text: 'Check: the day.'
+- check:
+    id: cal.1968-09.elections-1968-nixon-55
+    text: 'Check: the day.'
+- edit:
+    id: cal.1966.elections-1966-18
+    base: b193ae4b
+    set:
+      c: The Flanigan-Stans group raises $60,000 for Nixon's political travel and Wilson's committee adds $30,000; before November Nixon covers 30,000 miles and 86 Congressional districts in 35 states, Buchanan the only full-time paid political aide, some thirty "Nixon men" of past years ready to help.{1} Nixon chooses for the most part districts traditionally Republican but lost to the Democrats in 1964, so as to appear the maker of the victory; Goldwater, discredited, stays away from the national scene, and Eisenhower and Dewey are in retirement.{2} Stans raises $70,000 from a handful of old supporters, DeWitt Wallace of *Reader's Digest* ($8,500) and Elmer Bobst ($5,000) leading; William Lear lends Nixon a six-seat Lear Jet.{3} Nixon begins campaigning for the most promising Republican candidates in January 1966.{4}
+      src:
+        c: e6d6322c
+        rows:
+        - 'w.witcover-resurrection-of-richard-nixon 124: 1'
+        - 'w.ambrose-nixon vol. 2, 80: 2'
+        - 'w.ambrose-nixon vol. 2, 84: 3'
+        - 'w.wicker-one-of-us 280: 2, 3'
+        - 'w.black-richard-m-nixon 482: 4'
+      n: '[[w.witcover-resurrection-of-richard-nixon]], 124; [[w.ambrose-nixon]], vol. 2, 80, 84. [[w.black-richard-m-nixon]], 482, 484, 485 (the campaigning from January; Stans and Flanigan raise the money for the 1966 tour; 35 states); [[w.wicker-one-of-us]], 280 (Flanigan and Stans raise $60,000, the Republican Congressional Campaign Committee adds $30,000; the standing in the party; the other leaders'' races). Check: [[w.ambrose-nixon]], vol. 2, 84, has $70,000 raised by Stans, where the line has $60,000 and $30,000. Check: Black, 484, has Stans and Flanigan raise the $100,000 Nixon needed. Names: Flanigan, Stans, Nixon, Wilson, Buchanan, Goldwater, Eisenhower, Dewey, Wallace, Bobst, Lear, DeWitt Wallace.'
+- edit:
+    id: cal.1966-02.elections-1966
+    base: aa952ca8
+    set:
+      c: Washington, a Lincoln Day fund-raiser.{2} Nixon expects the Republicans to recapture forty House seats, four in the Senate, five or six governorships and 600 to 700 State legislative seats, and keeps to the forecast all year, though many politicians and pundits take it for a pipe dream.{3}
+      src:
+        c: 4b5eb559
+        rows:
+        - 'w.witcover-resurrection-of-richard-nixon 124–25: 2, 3'
+        - 'w.black-richard-m-nixon 482: 3'
+      n: '[[w.witcover-resurrection-of-richard-nixon]], 124–25; [[w.black-richard-m-nixon]], 482. Names: Nixon.'
+- edit:
+    id: cal.1967-06.middle-east-six-day-war-aftermath
+    base: 16270bee
+    set:
+      c: 'Israel, after the June war. Nixon with Rabin, by Nixon''s account: Israel''s stake in Vietnam; defeat there could turn Americans isolationist, unwilling to aid small nations.{1} Nixon, with Buchanan, at the home of Ben-Gurion.{2} Rabin asks what America will do if Soviet pilots fly the new MiGs into Cairo; Israel stopped short of Damascus for fear of the Russians. Buchanan finds him the most impressive figure met.{3} Nixon and Buchanan return from Israel the day Johnson meets Kosygin at Glassboro.{4} Nixon is impressed "by the courage and toughness of the Israeli leaders and people," most after talking with Rabin, but fears the easy victory has made them overconfident and detects "an attitude of total intransigence."{5}'
+      src:
+        c: ba04f4d0
+        rows:
+        - 'w.nixon-rn 283: 1'
+        - 'w.buchanan-greatest-comeback plates after 120, 185–86, 319: 1, 2, 3, 4'
+        - 'w.black-richard-m-nixon 498: 2, 3, 4, 5'
+      n: '[[w.nixon-rn]], 283; [[w.buchanan-greatest-comeback]], plates after 120, 185–86, 319; [[w.black-richard-m-nixon]], 498. Check: the return; Buchanan has it the day Johnson meets Kosygin, June 23 or 25. Names: Nixon, Rabin, Buchanan, Ben-Gurion, Johnson, Kosygin. Check: the day.'
+- add-words:
+    id: cal.1967-10.elections-1968
+    after: end
+    words: It predicts American victory in South Vietnam reasonably soon, and proposes a wider successor to SEATO, perhaps reaching "even" India, and an end to Japan's constitutional limits on arms.
+    item: '[[w.black-richard-m-nixon]], 499'
+- edit:
+    id: cal.1967-10.elections-1968-nixon-6
+    base: 27071a1b
+    set:
+      c: 'On the flight out to Hannah Nixon''s funeral Nixon is racked with guilt over neglecting her, and at the church incensed at the reporters asking how Nixon feels, so many that neighbors stand outside. Nixon breaks down at the open coffin, a choice the family had made unknown to him; Graham, who preaches, says: "Let it all out." Hannah is buried at Rose Hills beside Frank, the two sons and a sister. Unable to sleep on the overnight flight back, Nixon dwells on Hannah''s words at their last visit: "Don''t let anybody tell you you are through."{1} Their last exchange came two years before, as Hannah faced an operation: to Nixon''s "Don''t give up" she sat up with a great effort and answered, "Richard, don''t you give up."{2}'
+      src:
+        c: fa57c58e
+        rows:
+        - 'w.aitken-nixon ch. 15 at n.85: 1'
+        - 'w.black-richard-m-nixon 503: 2'
+        - 'via x.1983.nixon-historic-video-transcripts-folio-12: 1'
+      n: '[[w.aitken-nixon]], ch. 15 at n.85. [[w.black-richard-m-nixon]], 503 (the funeral at the Friends'' Church in Whittier; Graham). Made public: Aitken, 1993. To check: [[w.nixon-rn]], 288 (cited by [[w.aitken-nixon]], ch. 15 n.83). See [[cal.1967-10.elections-1968-nixon]]. Names: Hannah Nixon, Nixon, Graham.'
+- edit:
+    id: cal.1968-02.elections-1968-nixon-11
+    base: 060700f9
+    set:
+      c: 'Nixon campaigns New Hampshire at a stately pace: no factory gates, shopping centers, handshaking or high-school gyms, only auditoriums of 1,000 to 2,500, speaking without notes. His staff comes up with the button and poster slogan "Nixon''s the One".{1} Romney three times in the first week demands a "plan for peace"; Nixon: Republicans should not fight among themselves, the American presence in Vietnam "is the cork in the bottle of Chinese expansion in Asia", and if elected he would bring diplomacy enough to prevent future Vietnams.{2} Opponents put the slogan on a poster under a photograph of a heavily pregnant young woman in a Girl Scout uniform.{3}'
+      src:
+        c: c8e09299
+        rows:
+        - 'w.ambrose-nixon vol. 2, 137: 1, 2'
+        - 'via w.ambrose-nixon II, 137 n.11: 2'
+        - 'w.black-richard-m-nixon 514: 1, 3'
+      n: '[[w.ambrose-nixon]], vol. 2, 137 (twenty appearances in all). [[w.black-richard-m-nixon]], 514 (the slogan). To check: *New York Times*, Feb. 18, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 670 n.11). Names: Nixon, Romney.'
+- edit:
+    id: cal.1968-08-28.elections-1968-chicago
+    base: 2e6bde6e
+    set:
+      c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3} White, from the Blackstone''s third floor, counts between 2,000 and 3,000 people; the police charge at about 7:55, the first melee lasts until 8:05, more police arrive at 8:10, and by 8:30 the violence has cooled.{4} Hundreds of mild, nondemonstrating McCarthy and Kennedy supporters outraged and "radicalized"; McCarthy had feared the fight would be misdirected into the streets.{5} Abbie Hoffman calls it "the greatest military blunder since Waterloo."{6}'
+      src:
+        c: 1b9a2d7e
+        rows:
+        - 'w.rights-in-conflict-convention-week 2, 8, 233, 236, 255, 261, 356: 1, 2, 3'
+        - 'via w.white-making-of-the-president-1969 299 n.7: ?'
+        - 'w.cohen-american-pharaoh 476–77: 1, 2'
+        - 'w.nixon-rn 317: 2'
+        - 'w.zaroulis-who-spoke-up 193–94: 2'
+        - 'w.white-making-of-the-president-1969 295–99: 4'
+        - 'w.buchanan-greatest-comeback 126, 325–26: 1, 2'
+        - 'w.witcover-resurrection-of-richard-nixon 372: 5'
+        - 'w.black-richard-m-nixon 539: 2, 6'
+      n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15); [[w.buchanan-greatest-comeback]], 126, 325–26 (126: Viet Cong flags and chants at Grant Park; 325–26: the attack seen from the 19th floor); [[w.witcover-resurrection-of-richard-nixon]], 372 (the police clubs, McCarthy and Kennedy supporters, McCarthy''s fear); [[w.black-richard-m-nixon]], 539 (the police riot). Check: [[w.debenedetti-american-ordeal]], 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); [[w.whiteside-corridor-of-mirrors]] (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]]. Names: Abbie Hoffman.'
+      tags:
+      - state:il
+      - city:chicago
+      - ok:note-substance
+      - a:place:chicago
+      - a:place:michigan
+      - name:hoffman-abbie
+- edit:
+    id: cal.1968-05-31.elections-1968
+    base: 2b5c594b
+    set:
+      c: 'Atlanta, the Southern Republican State chairmen: two days with Nixon, singly and in groups.{1} Thurmond, after months of talks with Nixon on defense and textile imports, pledges his support, by Nixon''s account;{2} Nixon to seek voluntary limits on Japan''s textile exports before tariffs.{3} Flying to Key Biscayne on May 29 and to Atlanta on May 31, Nixon spends the day with Tower, Thurmond and others against a Southern surge for Reagan; he would slow the pace of integration, resist forced busing, not make the South a whipping boy, use tariffs to protect South Carolina''s textile mills and back a strong defense.{4} Tower and Thurmond promise to resist the Reagan forces.{5}'
+      src:
+        c: 6ad81a87
+        rows:
+        - 'w.nixon-rn 304–5: 1, 2, 3'
+        - 'w.cq-weekly-report June 7, 1968, 1382: 1'
+        - 'w.chester-american-melodrama 446–47: 1, 2'
+        - 'w.white-making-of-the-president-1969 137–38: 1, 4'
+        - 'w.witcover-resurrection-of-richard-nixon 310–12: 1, 2'
+        - 'w.ambrose-nixon vol. 2, 155: 1, 2, 3, 4'
+        - 'w.black-richard-m-nixon 526: 4, 5'
+      n: '[[w.nixon-rn]], 304–5; [[w.cq-weekly-report]], June 7, 1968, 1382 (the meeting, May 31); [[w.chester-american-melodrama]], 446–47 (the meeting of May 31 at the Marriott, three hours; Thurmond flown in for another, June 1, won by Nixon''s promise of an antiballistic missile system); [[w.white-making-of-the-president-1969]], 137–38 (O''Donnell presiding; "all deliberate speed" to be reinterpreted, strict construction, busing; consultation on patronage); [[w.witcover-resurrection-of-richard-nixon]], 310–12 (Atlanta; Thurmond''s support, "after months of talks," in the background; the Atlanta meeting; Thurmond on June 1); [[w.ambrose-nixon]], vol. 2, 155. [[w.black-richard-m-nixon]], 526 (Atlanta; desegregation, tariffs, defense). Check: White dates the meeting June 1. Names: Nixon, Thurmond.'
+- add-words:
+    id: cal.1968-11-06.transition-and-staff
+    after: end
+    words: At Key Biscayne the Secret Service and the national press are with the Nixons in strength for the first time, and privacy is harder than ever.
+    item: '[[w.black-richard-m-nixon]], 560'
+- check:
+    id: cal.1968-03-16.robert-kennedy-campaign-4
+    text: 'Check: the day; the book tells it of the whole campaign, not of Mar. 16.'
+- check:
+    id: cal.1968-03-31.elections-1968-12
+    text: 'Check: the day; the book tells it of the spring of 1968, not of Mar. 31.'
+- edit:
+    id: cal.1968-09.elections-1968-humphrey-12
+    base: 5577ee91
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Black (2007): the antiwar movement lost support by its nastiness, and Humphrey gained it by pluck and decency ([[w.black-richard-m-nixon]], 542).'

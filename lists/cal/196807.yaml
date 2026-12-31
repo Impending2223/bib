@@ -496,7 +496,7 @@ entries:
     src:
       c: '62932668'
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 342 n.87: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 342 n.87: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 269: 2'
     tags: [polity:ussr, polity:cs, vis:only:ussr, name:brezhnev-leonid, a:polity:cs]
     time_zone: Europe/Moscow
@@ -1941,8 +1941,8 @@ entries:
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
         - 'w.buchanan-greatest-comeback 286, 292, 304: 5'
         - 'w.ambrose-nixon vol. 2, 164: 1, 2, 3, 4, 5'
-        - 'via w.ambrose-nixon II, 164 n.23: 3'
         - 'w.buchanan-greatest-comeback 286: 6'
+        - 'via x.1968-07-25.nyt-nixon-ambrose-1968-07-25: 1'
     tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson, name:mccarthy-eugene-j]
   - id: cal.1968-07-11.conservation
     when: July 11
@@ -2182,7 +2182,7 @@ entries:
         - 'via w.dallek-flawed-giant 587 n.105a: 1, 2, 3, 4'
         - 'w.longley-lbjs-1968 234–35: 2, 3, 4'
         - 'w.clifford-counsel-to-the-president-2 581: 1, 2, 4, 5'
-        - 'w.bernstein-guns-or-butter 519: ?'
+        - 'w.bernstein-guns-or-butter 519: 2, 4, date'
         - 'w.solberg-hubert-humphrey 394: 2, 3, 4'
         - 'w.ambrose-nixon vol. 2, 208: 6'
         - 'w.farrell-richard-nixon 342: 6'
@@ -2216,7 +2216,6 @@ entries:
         - 'w.gallup-poll III, 2143–47: 1, 5, 6, 3, 4'
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
         - 'w.ambrose-nixon vol. 2, 164: 1, 5, 6, 3, 4'
-        - 'via w.ambrose-nixon II, 164 n.23: 5, 3'
     tags: [name:mccarthy-eugene-j, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson]
   - id: cal.1968-07-12.health
     when: July 12
@@ -2558,7 +2557,7 @@ entries:
       c: f13c4ca3
       rows:
         - 'w.buchanan-greatest-comeback 283–87: 1, 2'
-        - 'w.buchanan-greatest-comeback 286: ?'
+        - 'w.buchanan-greatest-comeback 286: 1, 2'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
     aliases: [cal.1968-07.elections-1968-nixon-14]
   - id: cal.1968-07-13.elections-1968-nixon-2
@@ -2690,10 +2689,10 @@ entries:
       c: 1fa0ac37
       rows:
         - 'w.nixon-rn 307: 3, 4'
-        - 'w.witcover-resurrection-of-richard-nixon 322: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 322: 3, 4'
         - 'w.ambrose-nixon vol. 2, 160: 3, 4, 2'
-        - 'via w.ambrose-nixon II, 161 n.13: 4, 2'
         - 'w.black-richard-m-nixon 532: 5'
+        - 'via x.1968-07-15.nixon-to-eisenhower: 2'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
     time_range:
       - 1968-07-15T13:00Z
@@ -2940,6 +2939,60 @@ entries:
         - 'via w.ambrose-nixon II, 161 n.13: 1'
         - 'w.black-richard-m-nixon 532: 2'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:agnew-spiro-t, name:rhodes-james-a, name:percy-charles-h]
+  - id: cal.1968-07-15.cuba
+    when: July 15
+    date: '1968-07-15'
+    thread: cuba
+    also: [spain]
+    follows:
+      - cal.1967-11.cuba-3
+    c: 'Castiella and Martín-Gamero brief Rusk: Castro was pleased with the information but would wait for some signs from the U.S., none specified; nothing since. Rusk suggests Spain find out whether the Cubans "consider this issue still alive."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 111. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: memorandum of conversation, "Cuba (Part 7 of 9)," July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 111 n.112). Names: Castiella, Martín-Gamero, Rusk, Castro.'
+    tags: [name:castiella-y-maiz-fernando-maria, name:adolfo-martin-gamero, name:rusk-dean, name:castro-fidel, a:polity:es]
+  - id: cal.1968-07-15.cuba-2
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    c: 'The Policy Planning Council''s final draft National Policy Paper on Cuba, from the group under Vaky: Castro in full control, a one-man show; little public interest in exporting revolution since Guevara''s failure; Soviet relations poor, Castro rejecting Soviet discipline; his fear of the U.S. ties him to Moscow. Preconditions that Cuba cut those ties and end revolutionary support have no chance; short of force, punishment should give way to a better policy.'
+    n: '[FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322) (editorial note: the draft of July 15); [[w.leogrande-back-channel-to-cuba]], 113 (the analysis; the working group of State, CIA, NSC and Defense, chaired by Vaky). Made public: FRUS 1964–68, XXXII (2005). To check: "National Policy Paper—Cuba: United States Policy," July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 113 n.119). See [[cal.1967-05-15.cuba]]. Names: Vaky, Castro, Guevara.'
+    tags: [name:vaky-viron-p, name:castro-fidel, name:guevara-ernesto, a:polity:cu, a:place:moscow]
+  - id: cal.1968-07-15.cuba-3
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'The paper asks five questions and answers: Castro''s overthrow is "not indispensible" to U.S. interests, Cuba no mortal threat; forcing him out is self-evidently unwise, sabotage risking war and a confrontation with the Soviets, the Cubans rallying to the revolution. That leaves perpetual hostility or a modus vivendi; U.S. power to isolate Cuba has diminished and will further, the political cost of discouraging trade growing.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 114–15; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: Castro.'
+    tags: [name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-4
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'The paper recommends "positive containment" over "passive containment": lower the threat, engage and offer carrots, keep the embargo as a bargaining chip and the effort against subversion, add controlled relaxation and people-to-people contact; drop the preconditions on Soviet ties and Latin revolution, which become longer goals reached by quid pro quos, parallel steps each side takes on its own.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 115–16; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: none.'
+    tags: [ok:fields-place, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-5
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'Steps the paper offers: Cuba to repatriate Americans, tone down propaganda, release political prisoners, stop backing insurgents and training guerrillas, talk on compensation and break the Soviet military tie; the U.S. to license drugs, tone down its own, relax travel, allow subsidiary and drug trade, pledge nonintervention, then consumer trade, renewed OAS relations, unfrozen assets, a nonaggression pact and arms.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 115–16; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322) (the example of repatriation and pharmaceuticals). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: none.'
+    tags: [ok:fields-place, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-6
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: The paper tasks CIA, Defense, State and AID to create the atmosphere for probes and avoid abrasiveness, to carry by subtle propaganda that Washington opposes only Cuba's external conduct, to assure Castro through foreign channels of a reasonable accommodation, and to plan for lifting the embargo and bringing Cuba back into the OAS; to reach, if needed, top men around him with the thaw's terms.
+    n: '[[w.leogrande-back-channel-to-cuba]], 116–17. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). See [[cal.1968-07-15.cuba-2]]. Names: Castro.'
+    tags: [name:castro-fidel, a:place:washington, a:polity:cu]
   - id: cal.1968-07-16.court-fortas
     when: July 16–20
     date: '1968-07-16'
@@ -3020,7 +3073,7 @@ entries:
     date: '1968-07-16'
     thread: elections-1968-nixon
     c: Nixon in Philadelphia, July 16; Baltimore, July 17; Los Angeles, July 18–22; then Laguna Beach, Calif., no appearances before the convention. He will not bargain with Wallace.{1} "Under no circumstances would I negotiate with Mr. Wallace, nor would Hubert Humphrey"; Wallace is "cultivating a myth" that he can force the election into the House.{2}
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1998; [[w.witcover-resurrection-of-richard-nixon]], 320–22; [[w.ambrose-nixon]], vol. 2, 166. Names: Nixon, Wallace.'
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1998; [[w.witcover-resurrection-of-richard-nixon]], 320–22; [[w.ambrose-nixon]], vol. 2, 166. Check: Ambrose, vol. 2, 166, has Nixon fly to Los Angeles on July 21 and stay at Newport Beach. Names: Nixon, Wallace.'
     src:
       c: b2c062b1
       rows:
@@ -3257,6 +3310,16 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (July 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (2016). Names: Brezhnev, Puzanov, Rusakov, Kunayev, Mukhamedzhanov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:puzanov, name:rusakov, name:kunaev, name:m-v-mukhamedzhanov, vis:only:ussr, a:place:sofia, a:place:alma-ata]
     time_zone: Europe/Moscow
+  - id: cal.1968-07-16.cuba
+    when: July 16
+    date: '1968-07-16'
+    thread: cuba
+    also: [spain]
+    follows:
+      - cal.1968-07-15.cuba
+    c: Sayre, an aide to Rusk, tells the Spanish official Aguirre de Cárcer that the United States does not believe further Spanish conversations or approaches to Cuba would be useful at this time.
+    n: '[[w.leogrande-back-channel-to-cuba]], 111. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: memorandum of conversation, July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 111 n.113). Names: Sayre, Rusk, Aguirre de Cárcer.'
+    tags: [name:sayre-robert-m, name:nuno-aguirre-de-carcer, name:rusk-dean, a:polity:us, a:polity:cu]
   - id: cal.1968-07-17.foreign-aid
     when: July 17
     date: '1968-07-17'
@@ -3510,7 +3573,7 @@ entries:
     src:
       c: 0b0cf1cf
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: 1, 2'
         - 'w.schattenberg-brezhnev 275: 2'
     tags: [name:brezhnev-leonid, polity:ussr, a:place:moscow]
     time_range:
@@ -3659,24 +3722,24 @@ entries:
     date: '1968-07-18'
     place: washington
     thread: elections-1968-nixon
-    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness";{7} a cameraman films it.{8} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4} He reads it in a bathrobe in a wheelchair: his "admiration of his personal qualities: his intellect, acuity, decisiveness, warmth, and above all, his integrity"; that he never particularly admired Nixon "a mere misapprehension". Did David and Julie sway him: "I think they tried to." Nixon: it will give his preconvention drive a "great lift."{5} Eisenhower thinks a half-dozen men better qualified for the Presidency than Nixon, none with a chance of the nomination; among the real choices Nixon is far and away his first.{6}'
+    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness";{7} a cameraman films it.{8} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4} He reads it in a bathrobe in a wheelchair: his "admiration of his personal qualities: his intellect, acuity, decisiveness, warmth, and above all, his integrity"; that he never particularly admired Nixon "a mere misapprehension". Did David and Julie sway him: "I think they tried to." Nixon: it will give his preconvention drive a "great lift."{5} Eisenhower thinks a half-dozen men better qualified for the Presidency than Nixon, none with a chance of the nomination; among the real choices Nixon is far and away his first.{9}'
     cut_from:
       '7': '3'
       '8': '3'
-    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller.'
+    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller. The half-dozen men thought better qualified are Ambrose''s judgment, not Eisenhower''s word of the day.'
     src:
       c: 56f3f7d6
       rows:
         - 'w.nixon-rn 307: 1, 2'
         - 'via w.nixon-rn 307 n.text: 2'
         - 'w.cq-weekly-report July 26, 1968, 1991: 1, 2'
-        - 'w.cq-weekly-report Aug. 16, 1968, 2189: ?'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2189: 1, 2'
         - 'w.witcover-resurrection-of-richard-nixon 321–22: 7, 8'
         - 'w.buchanan-greatest-comeback 299: 4'
-        - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 6'
+        - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 9'
         - 'via w.ambrose-nixon II, 161 n.14: 7, 5'
-        - 'via w.ambrose-nixon II, 163 n.19: 6'
-        - 'w.black-richard-m-nixon 532: 7, 8, 4, 5, 6, 3'
+        - 'w.black-richard-m-nixon 532: 7, 8, 4, 5, 3'
+        - 'via w.black-richard-m-nixon 532 n.18: 1, 2, 5'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us, name:rockefeller-nelson]
     time_range:
       - 1968-07-18T13:00Z
@@ -3887,7 +3950,7 @@ entries:
       c: 3e790b53
       rows:
         - 'w.gaulle-discours-et-messages-5 July 18, 1968, allocution at the Butte Chalmont: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 18, 1968: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 18, 1968: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 the year''s introduction, 1968: 2'
     tags: [name:de-gaulle-charles, name:ferdinand-foch, name:charles-mangin, name:philippe-petain, name:georges-clemenceau, name:raymond-poincare, a:place:butte-chalmont, a:polity:fr]
   - id: cal.1968-07-18.soviet-union-leadership
@@ -4162,7 +4225,7 @@ entries:
     src:
       c: 7592bd06
       rows:
-        - 'w.schattenberg-brezhnev 276: ?'
+        - 'w.schattenberg-brezhnev 276: 2, 3'
         - 'w.khoo-collateral-damage 47: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: 4'
         - 'w.zubok-failed-empire 208: 2, 5'
@@ -4190,7 +4253,7 @@ entries:
     src:
       c: 0e5d8b0f
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 241–42: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 241–42: 1'
         - 'w.zhou-enlai-waijiao-huodong 526–27: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 198–99: 1'
         - 'w.chen-yi-nianpu 1206: ?'
@@ -5292,7 +5355,7 @@ entries:
         - 'via w.macv-command-history-1968 54 n.38: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 243: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 198: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 2'
     tags: [name:zhou-enlai, name:chen-yi, name:le-thanh-nghi, a:place:peking, a:place:hanoi, a:polity:prc]
     time_range:
       - 1968-07-23T01:00Z
@@ -5330,9 +5393,9 @@ entries:
     src:
       c: 92d8ee27
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 243: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 243: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 527: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 1'
     tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:le-thanh-nghi, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1968-07-23.china-2
@@ -6072,7 +6135,7 @@ entries:
     src:
       c: 1f4281b1
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 243–44: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 243–44: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 199: 1'
         - 'w.chen-yi-nianpu 1206: ?'
@@ -6216,7 +6279,6 @@ entries:
         - 'w.nixon-rn 307–8: 1, 3, 5'
         - 'w.ambrose-nixon vol. 2, 166: 1, 2, 3, 4, 5, 8, 9, 7'
         - 'via w.ambrose-nixon II, 166 n.24: 9'
-        - 'via w.ambrose-nixon II, 167 n.26: 7'
         - 'w.black-richard-m-nixon 535: 8, 9, 7, 6'
     tags: [name:rusk-dean, name:wallace-george-c, name:nixon-richard-m, name:rostow-walt-w, name:johnson-lyndon-b, a:place:paris, a:place:hanoi, a:polity:prc, a:polity:ussr]
     time_range:
@@ -6526,7 +6588,7 @@ entries:
     src:
       c: b9e2e540
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274: 2, 3, 4'
         - 'w.zubok-failed-empire 208: 3, 5'
     tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:s-n-antonov, name:tsukanov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:katushev-konstantin-f, name:chervonenko-stepan-v, name:konev-ivan-stepanovich, name:ye-f-loginov, name:tolstikov, name:v-a-liventsov, name:matskevich-vladimir-v, name:shelest-petro-y, vis:only:ussr, a:polity:cs]
     time_range:
@@ -6684,7 +6746,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 244: 1, 3'
         - 'w.macfarquhar-maos-last-revolution 249–50: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 325–26: ?'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1146: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1146: 1'
         - 'w.yang-jisheng-tiandi-fanfu I, 323, 325–26: ?'
         - 'w.jian-zhou-enlai 586: ?'
         - 'w.dikotter-cultural-revolution 177 n.36: ?'
@@ -6978,7 +7040,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d75: 1'
         - 'w.schattenberg-brezhnev 276–78: 1'
-        - 'w.khoo-collateral-damage 47: ?'
+        - 'w.khoo-collateral-damage 47: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 274–75: 3'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.123: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 275: 5'
@@ -7062,7 +7124,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2097: 1, 2'
         - 'w.cq-weekly-report Aug. 2, 1968, 2066–67: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 325: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 325: 1'
     tags: [name:dirksen-everett, state:fl, a:place:miami-beach, a:place:washington]
     time_range:
       - 1968-07-29T13:00Z
@@ -8433,10 +8495,19 @@ entries:
   - id: cal.1968-07.elections-1968-3
     when: July
     date: 1968-07
+    place: miami-beach
     thread: elections-1968-nixon
-    c: 'Nixon to Finch by telephone, several weeks before the convention: the Vice Presidency. Finch declines, not ready, and suggests John Gardner; Nixon thinks of Franklin Murphy, of UCLA. Nixon''s private polls: no name adds or takes more than a point or two.'
-    n: '[[w.white-making-of-the-president-1969]], 249–50 (Bob Wilson''s poll of House Republicans, Lindsay three to one); [[w.witcover-resurrection-of-richard-nixon]], 351–52 (John Gardner). Check: the day. Names: Nixon, Finch, Gardner.'
+    also: [republican-party]
+    c: 'Nixon to Finch by telephone, several weeks before the convention: the Vice Presidency. Finch declines, not ready, and suggests John Gardner; Nixon thinks of Franklin Murphy, of UCLA. Nixon''s private polls: no name adds or takes more than a point or two.{1} Nixon presses Finch two or three times in the weeks before the convention; Finch later gives the loss of family privacy and the look of nepotism as reasons.{2} William F. Buckley, Jr., recommends Gardner too, through Buchanan; Nixon: "Gardner? Buckley said that?"{3}'
+    n: '[[w.white-making-of-the-president-1969]], 249–50 (Bob Wilson''s poll of House Republicans, Lindsay three to one); [[w.witcover-resurrection-of-richard-nixon]], 351–52 (John Gardner); [[w.aitken-nixon]], ch. 16 at n.18. [[w.witcover-resurrection-of-richard-nixon]], 351–52. Check: the day. Names: Nixon, Finch, Gardner.'
+    src:
+      c: bafee0d3
+      rows:
+        - 'w.white-making-of-the-president-1969 249–50: 1'
+        - 'w.aitken-nixon ch. 16 at n.18: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 351–52: 3'
     tags: [name:nixon-richard-m, name:finch-robert-h, name:gardner-john-w]
+    aliases: [cal.1968-08-08.elections-1968-miami-39]
   - id: cal.1968-07.elections-1968-chicago
     when: July, early
     date: 1968-07
@@ -9164,7 +9235,7 @@ entries:
     cut_from:
       '5': '1'
       '6': '1'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220; [[w.black-richard-m-nixon]], 534 (Mitchell asks Agnew to nominate; Agnew, irritated at Rockefeller, agrees). [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. Names: Nixon, Agnew, Jones, John Mitchell.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220; [[w.black-richard-m-nixon]], 534 (Mitchell asks Agnew to nominate; Agnew, irritated at Rockefeller, agrees). [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. To check: [[w.nixon-rn]], 311–12 (cited by [[w.ambrose-nixon]], II, 163 n.18). Names: Nixon, Agnew, Jones, John Mitchell.'
     src:
       c: 38c2c0b7
       rows:
@@ -9172,7 +9243,6 @@ entries:
         - 'w.witcover-white-knight 220: 5, 6, 2'
         - 'w.carter-politics-of-rage-1995 330: 3'
         - 'w.ambrose-nixon vol. 2, 162–63: 5, 6, 2, 4'
-        - 'via w.ambrose-nixon II, 163 n.19: 6, 4'
         - 'w.black-richard-m-nixon 534: 2, 3, 4'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:j-walter-jones, name:mitchell-john-n, a:place:maryland]
   - id: cal.1968-07.elections-1968-nixon-4
@@ -9191,14 +9261,13 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 322: 1'
         - 'w.ambrose-nixon vol. 2, 166: 3, 4'
-        - 'via w.ambrose-nixon II, 166 n.24: 4'
     tags: [name:nixon-richard-m, name:thurmond-clarke, a:place:los-angeles, a:place:newport-beach, a:place:paris, a:place:hanoi]
   - id: cal.1968-07.elections-1968-nixon-5
     when: July
     date: 1968-07
     thread: elections-1968-nixon
     c: 'Nixon writes some 300 Republican leaders for "advice" on a running mate: who would give geographic and philosophic balance; who would campaign best in person and on television; who is best qualified to be President.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 322. Check: the day. Names: Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 322; [[w.ambrose-nixon]], vol. 2, 158. Check: the day. Names: Nixon.'
     gloss:
       title: Commentary
       text:
@@ -9385,11 +9454,11 @@ entries:
         - 'via w.carter-politics-of-rage-1995 342 n.66c: 3'
     tags: [name:wallace-george-c, name:seymore-trammell, name:cecil-jackson, a:place:montgomery]
   - id: cal.1968-07.elections-1968-nixon-25
-    when: July
-    date: 1968-07
+    when: July 3
+    date: '1968-07-03'
     thread: elections-1968-nixon
     c: 'Nixon, as Haldeman notes his private thoughts at a meeting: "RN has emotional access to lower middle class white—not fair [to call them] racist—but concerned re crime & violence, law & order"; the Irish, Italian, Polish and Mexican Catholics, "afraid of Negroes," to be targeted after the convention: "Must dry up Wallace vote."'
-    n: '[[w.farrell-richard-nixon]], 330. To check: Haldeman notes, July 3, 1968, White House Special Files, Returned, Nixon Library (cited by [[w.farrell-richard-nixon]], 635 n.). Check: the day of the meeting. Names: Nixon, Haldeman.'
+    n: '[[w.farrell-richard-nixon]], 330. To check: Haldeman notes, July 3, 1968, White House Special Files, Returned, Nixon Library (cited by [[w.farrell-richard-nixon]], 635 n.). Names: Nixon, Haldeman.'
     src:
       c: 848c059e
       rows:
@@ -9397,16 +9466,17 @@ entries:
         - 'via x.1968-07-03.haldeman-notes-july-3-1968: A, B'
     tags: [name:nixon-richard-m, name:haldeman-h-r, a:polity:it, a:polity:pl]
   - id: cal.1968-07.elections-1968-wallace-3
-    when: July
-    date: 1968-07
+    when: By July 25
+    date: '1968-07-25'
     thread: elections-1968-wallace
     c: The July polls give Wallace 20 percent of the vote whoever the major parties nominate; Nixon trails Humphrey, 35 percent to 40, and McCarthy by four points.
-    n: '[[w.ambrose-nixon]], vol. 2, 164. To check: *New York Times*, July 21 and 25, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 671 nn.22–23). Names: Wallace, Nixon, Humphrey, McCarthy. Check: the polls and their days.'
+    n: '[[w.ambrose-nixon]], vol. 2, 164. Check: which polls; Gallup of June 26–July 1 has Humphrey 40 and Nixon 35, but McCarthy 39 to Nixon''s 36 ([[cal.1968-07-11.opinion]], [[cal.1968-07-12.opinion]]). To check: *New York Times*, July 21 and 25, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 671 nn.22–23). Names: Wallace, Nixon, Humphrey, McCarthy. Check: the polls and their days.'
     src:
       c: d8a412ac
       rows:
         - 'w.ambrose-nixon vol. 2, 164: all'
-        - 'via w.ambrose-nixon II, 164 n.23: all'
+        - 'via x.1968-07-21.nyt-nixon-ambrose-1968-07-21: A'
+        - 'via x.1968-07-25.nyt-nixon-ambrose-1968-07-25: B'
     tags: [name:wallace-george-c, name:nixon-richard-m, name:humphrey-hubert-h, name:mccarthy-eugene-j]
   - id: cal.1968-07.elections-1968-wallace-2
     when: July, mid
@@ -9443,6 +9513,7 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 302: 1'
         - 'w.ambrose-nixon vol. 2, 167: 1, 2'
+        - 'via x.1968-08-04.nyt-nixon-ambrose-1968-08-04: 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place, a:place:miami-beach]
   - id: cal.1968-07.maryland
     when: July, early
@@ -9495,14 +9566,13 @@ entries:
     cut_from:
       '4': '2'
       '5': '2'
-    n: '[[w.witcover-white-knight]], 219; [[w.ambrose-nixon]], vol. 2, 162, 163. Names: Nixon.'
+    n: '[[w.witcover-white-knight]], 219; [[w.ambrose-nixon]], vol. 2, 162, 163. To check: [[w.witcover-resurrection-of-richard-nixon]], 351 (cited by [[w.ambrose-nixon]], II, 163 n.20). Names: Nixon.'
     src:
       c: 30bd76d8
       rows:
         - 'w.witcover-white-knight 219: 1'
         - 'w.ambrose-nixon vol. 2, 162, 163: 1, 4, 5, 3'
         - 'via w.ambrose-nixon II, 163 n.19: 4'
-        - 'via w.ambrose-nixon II, 164 n.22: 5'
     tags: [name:nixon-richard-m]
   - id: cal.1968-07.elections-1968-nixon-20
     when: July

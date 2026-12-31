@@ -210,17 +210,17 @@ entries:
     src:
       c: b345497d
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 661: ?'
-        - 'w.mao-zedong-zhuan VI, ch. 73: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 661: 1'
+        - 'w.mao-zedong-zhuan VI, ch. 73: 1'
         - 'w.yang-jisheng-mubei II, 1134–35 n.49: 1'
         - 'w.yang-jisheng-mubei II, 1135 n.51: 1'
         - 'via w.yang-jisheng-mubei II, 1135 n.49: 1'
         - 'via w.yang-jisheng-mubei II, 1135 n.51: 1'
-        - 'w.dikotter-cultural-revolution 24 n.29: ?'
+        - 'w.dikotter-cultural-revolution 24 n.29: 3'
         - 'via x.2008.li-xin-siqing-ji: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 597–98: 2'
         - 'w.yang-jisheng-tiandi-fanfu I, 85: 3'
-        - 'w.qian-xiangli-lishi-de-bianju 322: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 322: 1'
     tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, vis:only:prc, name:wang-guangmei, a:place:peking]
   - id: cal.1964-08-01.china-leadership-2
     when: Aug. 1
@@ -374,6 +374,15 @@ entries:
     c: Registration for the 1964 primary closes Aug. 1 in Idaho; Aug. 3 in Wyoming.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:id, state:wy, ok:fields-place, a:place:idaho, a:place:wyoming]
+  - id: cal.1964-08-01.japan
+    when: Aug. 1
+    date: '1964-08-01'
+    place: tokyo
+    thread: japan
+    also: [china-foreign, china-border-war]
+    c: '*Asahi* and *Yomiuri* print Zhou Enlai''s talks with members of the Japan Socialist Party: China has consistently supported Japan''s request to recover lost territory.'
+    n: '[[w.danhui-1959-1973]], 97. Names: Zhou Enlai. Check: the day of the talks.'
+    tags: [polity:jp, name:zhou-enlai, a:polity:jp, a:polity:prc]
   - id: cal.1964-08-02.vietnam
     when: Aug. 2–3
     date: '1964-08-02'
@@ -608,13 +617,17 @@ entries:
     place: jakarta
     thread: soviet-union
     also: [indonesia, china, communist-parties-abroad]
-    c: 'The Soviet Embassy in Indonesia to the Central Committee, on ideological work in Indonesia: "in the recent period the positions of the PKI and CCP on a number of contemporary issues have merged and become identical"; the leaders of the republic and of the PKI in effect of one position, if for the time, on international questions.'
-    n: '[[w.friedman-shadow-cold-war]], 142–43. Made public: 2015. To check: Embassy Indonesia to CC, report on certain questions of ideological work in Indonesia, August 2, 1964, RGANI f.5 o.55 d.116, 453 (cited by [[w.friedman-shadow-cold-war]], 142 n.198); Embassy Indonesia to CC, report on certain questions of ideological work in Indonesia, August 2, 1964, RGANI f.5 o.55 d.116, 459 (cited by [[w.friedman-shadow-cold-war]], 143 n.202). Check: the day; the text has the report "in mid-1964" (142).'
+    c: 'The Soviet Embassy in Indonesia to the Central Committee, on ideological work in Indonesia: "in the recent period the positions of the PKI and CCP on a number of contemporary issues have merged and become identical";{2} the leaders of the republic and of the PKI in effect of one position, if for the time, on international questions.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.friedman-shadow-cold-war]], 142–43; [[w.danhui-1959-1973]], 171. Made public: 2015. To check: Embassy Indonesia to CC, report on certain questions of ideological work in Indonesia, August 2, 1964, RGANI f.5 o.55 d.116, 453 (cited by [[w.friedman-shadow-cold-war]], 142 n.198); Embassy Indonesia to CC, report on certain questions of ideological work in Indonesia, August 2, 1964, RGANI f.5 o.55 d.116, 459 (cited by [[w.friedman-shadow-cold-war]], 143 n.202). Check: the day; the text has the report "in mid-1964" (142).'
     src:
       c: e0e4a95e
       rows:
-        - 'w.friedman-shadow-cold-war 142–43: all'
+        - 'w.friedman-shadow-cold-war 142–43: 2, 3'
         - 'via x.1964-08-02.soviet-embassy-indonesia-august-2-1964-5: ?'
+        - 'w.danhui-1959-1973 171: 2'
     tags: [polity:ussr, polity:id, vis:only:ussr, a:polity:id]
   - id: cal.1964-08-02.china-leadership-6
     when: Aug. 2
@@ -1157,7 +1170,6 @@ entries:
         - 'w.churchill-cointelpro-papers 169: 4'
         - 'w.ambrose-nixon vol. 2, 55: 1, 2'
         - 'w.black-richard-m-nixon 466: ?'
-        - 'via w.ambrose-nixon II, 56 n.38: 2'
     tags: [name:chaney-james-e, name:goodman-andrew, name:schwerner-michael, a:place:philadelphia]
     time_zone: America/New_York
   - id: cal.1964-08-04.congress
@@ -1215,7 +1227,7 @@ entries:
       rows:
         - 'https://mdh.contentdm.oclc.org/digital/collection/bluebook/id/38212: 1, 2, 3'
         - 'w.peirce-great-plains-states-of 42: 2'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1970–71: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–71: 1, 2, 3'
     tags: [state:mo, name:hearnes-warren-e, name:bush-hilary-a, name:shepley-ethan-a-h, a:place:missouri]
     time_range:
       - 1964-08-05T01:00Z
@@ -1868,7 +1880,7 @@ entries:
     thread: congo
     also: [belgium]
     c: Stanleyville falls to the Simba rebels; Consul Hoyt and his staff held. Harriman to Brussels; Spaak will send no Belgian troops (Check the date).
-    n: '[FRUS 1964–68, XXIII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v23/d199) (Aug. 6). See [[cal.1964-07-10.congo]]. Names: Hoyt, Harriman, Spaak.'
+    n: '[FRUS 1964–68, XXIII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v23/d199). See [[cal.1964-07-10.congo]]. Names: Hoyt, Harriman, Spaak.'
     tags: [name:hoyt-michael-p-e, name:harriman-w-averell, name:spaak-paul-henri, a:place:stanleyville, a:place:brussels]
   - id: cal.1964-08-05.opinion
     when: Aug. 5
@@ -1893,7 +1905,7 @@ entries:
         - 'w.zhai-china-and-the-vietnam 132: 1, 2'
         - 'via x.1989.li-ke-hao-shengzhang-wenhua-dageming-408: 2'
         - 'via x.1989.qu-aiguo-chinese-supporters-40: 2'
-        - 'w.jian-zhou-enlai 496: ?'
+        - 'w.jian-zhou-enlai 496: 2'
     tags: [name:zhou-enlai, name:ho-chi-minh, name:pham-van-dong, name:luo-ruiqing, name:van-tien-dung, a:place:peking, a:place:gulf-of-tonkin]
     time_range:
       - 1964-08-05T01:00Z
@@ -2366,7 +2378,7 @@ entries:
     src:
       c: c488f407
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 662–63: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 662–63: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 415: 1'
     tags: [name:zhou-enlai, polity:prc, polity:kh, vis:only:prc+kh, name:zhang-gang, a:polity:kh, a:place:geneva]
     time_zone: Asia/Shanghai
@@ -2460,6 +2472,24 @@ entries:
     c: The Soviet government denounces the "aggressive actions of the United States" in the Gulf of Tonkin, without announcing further steps, and joins Washington's call to take Vietnam to the Security Council. Peking sharply criticizes it.
     n: '[[w.luthi-sino-soviet-split]], 309. To check: [[w.new-york-times]], Aug. 5, 1964, 8 (cited by [[w.luthi-sino-soviet-split]], 309 n.42); [[w.gittings-survey-of-the-sino]], 254 (cited by [[w.luthi-sino-soviet-split]], 309 n.43). Check: the day Peking''s criticism was made.'
     tags: [a:polity:us, a:place:gulf-of-tonkin, a:place:washington, a:place:peking]
+  - id: cal.1964-08-05.cuba
+    when: Aug. 5
+    date: '1964-08-05'
+    place: havana
+    thread: cuba
+    also: [britain]
+    c: 'Watson, in an eight-page dispatch: Castro seems ready to negotiate a modus vivendi and is preparing to swallow as much of the American terms as he can, "bitter though they may be"; not a treaty or pact, which could hardly be negotiated or verified, but parallel unilateral actions, as Khrushchev and Johnson proceed, until each side''s activities against the other have substantially ceased. The Foreign Office forwards it to Washington, where it reaches McGeorge Bundy''s desk; the National Security Council staff and State discount it.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 98–99; [[w.leogrande-back-channel-to-cuba]], 436 n.61. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: British Embassy, Havana, dispatch no. 38, Aug. 5, 1964, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 99 n.61). Names: Watson, Castro, Khrushchev, Johnson, McGeorge Bundy. Check: [[w.leogrande-back-channel-to-cuba]], 436 n.61, calls it Whitehead''s report.'
+    tags: [name:adam-watson, name:castro-fidel, name:khrushchev-nikita-s, name:johnson-lyndon-b, name:bundy-mcgeorge, a:place:washington]
+  - id: cal.1964-08-05.cuba-2
+    when: Aug. 5
+    date: '1964-08-05'
+    place: paris
+    thread: cuba
+    also: [france, trade]
+    c: 'The embassy at Paris: the French were apologetic about the locomotives but said the firm needed the business.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 233. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Embassy at Paris to State, "French Credits for Cuba," Aug. 5, 1964, Box 16, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 233 n.69).'
+    tags: [a:place:paris, a:polity:cu]
   - id: cal.1964-08-06.mississippi
     when: Aug. 6
     date: '1964-08-06'
@@ -2875,7 +2905,7 @@ entries:
     thread: china-mao-foreign
     also: [vietnam-hanoi, vietnam-tonkin, china-foreign]
     c: 'Mao, Beidaihe, morning: reads the draft Chinese government statement condemning U.S. aggression against the Democratic Republic of Vietnam (the Aug. 5 naval air raids on Nghệ An, Hòn Gai, Thanh Hóa): an attack on Vietnam is an attack on China, the Chinese people will not sit by.{1} At 6 a.m. instructs Wang Dongxing: read, then to Jiang Qing;{2} "war is coming, my plans for movement must be reconsidered" (his planned ride along the Yellow and Yangtze rivers).{3} The statement published that day.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 6, 1964. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 353 (Aug. 6, 1964; the Chinese government''s statement on the sudden U.S. aircraft attack on Vietnam on Aug. 5: the U.S. has started a war of aggression, and the DRV and China have won the right to resist aggression; all countries that uphold the Geneva agreement have won the right to support the DRV and oppose the aggression; the U.S. invasion of the DRV is an invasion of China, and the Chinese people will not sit by and not save); [[w.jianguo-yilai-mao-zedong]], XVII, 309–10 (Aug. 6, 1964; Mao''s note dated 6 a.m. Aug. 6 (八月六日上午六时), on the draft statement; note 1: the statement printed in *Renmin ribao* that day; note 3: his plan to ride along the Yellow and Yangtze rivers); [[w.mao-zedong-zhuan]], VI, ch. 73 (Aug. 6 Mao reads the draft government statement warning the United States after the Aug. 5 bombing of the DRV; his note: Wang Dongxing to read, then Jiang Qing; "war is coming, my plans for movement must be reconsidered," he gives up the ride along the Yellow River (n.6)). [[w.khoo-collateral-damage]], 30 (the government''s declaration of Aug. 6, 1964: aggression against the DRV is aggression against China); [[w.zhou-enlai-nianpu-1949]], II, 663 (Aug. 6, 1964: the Chinese government''s statement: the DRV "as close as lips and teeth"; U.S. aggression against it is aggression against China; the Chinese people will not sit by); [[w.qian-xiangli-lishi-de-bianju]], 523 (the government statement of Aug. 6); [[w.qian-xiangli-lishi-de-bianju]], 452 n.31 (the Chinese government''s statement of Aug. 7, 1964: American aggression against the DRV is aggression against China, and the Chinese people will not sit idle; [[w.renmin-ribao]], Aug. 7, 1964); [[w.luthi-sino-soviet-split]], 306 n.18. Made public: Mao''s reading of the draft and his note, [[w.mao-zedong-zhuan]], VI, ch. 73 (2011; copyright page of the 2012 printing seen: no 内部 mark). The statement public: People''s Daily, Aug. 6, 1964. To check: Mao Zedong 毛泽东, note on the draft statement of the Chinese government protesting the American aggression against Vietnam (manuscript 手稿), Aug. 6, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.6); [[w.xie-yixian-zhongguo-dangdai-waijiaoshi]], 229 (cited by [[w.khoo-collateral-damage]], 30 n.154); [[w.xianzhi-mao-zedong-zhuan-1949]] (the first edition, 2003). See [[cal.1964-08-05.china]]. Names: Mao Zedong, Jiang Qing, Wang Dongxing. Check: whether the first edition (2003) prints Mao''s note; if so, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen). The 2001 and 1997 chronologies cited here give the statement, which was public, not Mao''s reading of it. Check: whether the first edition of the Wengao ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed the note, and in which volume.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 6, 1964. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 353 (Aug. 6, 1964; the Chinese government''s statement on the sudden U.S. aircraft attack on Vietnam on Aug. 5: the U.S. has started a war of aggression, and the DRV and China have won the right to resist aggression; all countries that uphold the Geneva agreement have won the right to support the DRV and oppose the aggression; the U.S. invasion of the DRV is an invasion of China, and the Chinese people will not sit by and not save); [[w.jianguo-yilai-mao-zedong]], XVII, 309–10 (Aug. 6, 1964; Mao''s note dated 6 a.m. Aug. 6 (八月六日上午六时), on the draft statement; note 1: the statement printed in *Renmin ribao* that day; note 3: his plan to ride along the Yellow and Yangtze rivers); [[w.mao-zedong-zhuan]], VI, ch. 73 (Aug. 6 Mao reads the draft government statement warning the United States after the Aug. 5 bombing of the DRV; his note: Wang Dongxing to read, then Jiang Qing; "war is coming, my plans for movement must be reconsidered," he gives up the ride along the Yellow River (n.6)). [[w.khoo-collateral-damage]], 30 (the government''s declaration of Aug. 6, 1964: aggression against the DRV is aggression against China); [[w.zhou-enlai-nianpu-1949]], II, 663 (Aug. 6, 1964: the Chinese government''s statement: the DRV "as close as lips and teeth"; U.S. aggression against it is aggression against China; the Chinese people will not sit by); [[w.qian-xiangli-lishi-de-bianju]], 523 (the government statement of Aug. 6); [[w.qian-xiangli-lishi-de-bianju]], 452 n.31 (the Chinese government''s statement of Aug. 7, 1964: American aggression against the DRV is aggression against China, and the Chinese people will not sit idle; [[w.renmin-ribao]], Aug. 7, 1964); [[w.luthi-sino-soviet-split]], 306 n.18; [[w.danhui-1959-1973]], 139. Made public: Mao''s reading of the draft and his note, [[w.mao-zedong-zhuan]], VI, ch. 73 (2011; copyright page of the 2012 printing seen: no 内部 mark). The statement public: People''s Daily, Aug. 6, 1964. To check: Mao Zedong 毛泽东, note on the draft statement of the Chinese government protesting the American aggression against Vietnam (manuscript 手稿), Aug. 6, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.6); [[w.xie-yixian-zhongguo-dangdai-waijiaoshi]], 229 (cited by [[w.khoo-collateral-damage]], 30 n.154); [[w.xianzhi-mao-zedong-zhuan-1949]] (the first edition, 2003). See [[cal.1964-08-05.china]]. Names: Mao Zedong, Jiang Qing, Wang Dongxing. Check: whether the first edition (2003) prints Mao''s note; if so, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen). The 2001 and 1997 chronologies cited here give the statement, which was public, not Mao''s reading of it. Check: whether the first edition of the Wengao ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed the note, and in which volume.'
     src:
       c: a64179d3
       rows:
@@ -2884,11 +2914,12 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 309–10: 2, 3, 4'
         - 'w.mao-zedong-zhuan VI, ch. 73: 3, 4'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.6: 3, 4'
-        - 'w.khoo-collateral-damage 30: ?'
+        - 'w.khoo-collateral-damage 30: 1'
         - 'w.zhou-enlai-nianpu-1949 II, 663: 4'
-        - 'w.qian-xiangli-lishi-de-bianju 523: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 523: 1'
         - 'w.qian-xiangli-lishi-de-bianju 452 n.31: ?'
         - 'w.luthi-sino-soviet-split 306 n.18: 1, 2, 3, 4'
+        - 'w.danhui-1959-1973 139: 1'
     tags: [name:mao-zedong, name:jiang-qing, polity:prc, polity:drv, polity:us, vis:only:prc, name:wang-dongxing, a:place:beidaihe, a:polity:drv, a:place:hon-gai, a:place:thanh-hoa, a:polity:prc, a:place:yangtze]
     variants:
       - unit: '4'
@@ -2908,8 +2939,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 6, 1964: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 811–12: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1823: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 349: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1823: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 349: 1'
         - 'w.kang-sheng-nianpu 350–51: 2'
     tags: [name:mao-zedong, name:deng-xiaoping, name:peng-zhen, name:khrushchev-nikita-s, polity:prc, vis:only:prc, a:place:beidaihe, a:polity:prc, name:kang-sheng]
     time_range:
@@ -3100,7 +3131,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 55: 1, 2, 3'
         - 'w.farrell-richard-nixon 315: ?'
         - 'w.black-richard-m-nixon 466: ?'
-        - 'via w.ambrose-nixon II, 56 n.38: 1, 3'
     gloss:
       title: Commentary
       text:
@@ -3175,7 +3205,7 @@ entries:
         - 'w.gibbons-u-s-government-and II, 308–10: 1, 2'
         - 'via w.gibbons-u-s-government-and II, 308 n.91: 1, 2'
         - 'w.zelizer-fierce-urgency-of-now 150: 1'
-        - 'w.albert-little-giant-1990 296: ?'
+        - 'w.albert-little-giant-1990 296: 2'
     tags: [name:albert-carl, name:halleck-charles-a, name:morgan-thomas-e, name:laird-melvin-r, name:ford-gerald-r, name:alger-bruce-r, name:powell-adam-clayton-jr, name:siler-eugene]
     time_range:
       - 1964-08-07T04:00Z
@@ -3458,7 +3488,7 @@ entries:
         - 'w.asselin-hanois-road-to-the 178–79: 1'
         - 'w.asselin-hanois-road-to-the 192: 1'
         - 'via x.1964-08-07.chi-thi-81-ct-tw: 1'
-        - 'w.van-kien-dang-toan XXV, 184–200: ?'
+        - 'w.van-kien-dang-toan XXV, 184–200: 2'
     time_range:
       - 1964-08-07T02:00Z
       - 1964-08-07T10:00Z
@@ -4323,7 +4353,7 @@ entries:
     place: saigon
     thread: vietnam
     c: 'Taylor''s first mission report from the embassy: the Khánh government "has about a 50-50 chance of lasting out the year." Defeatism; a public "confused and apathetic." Pressure to come from Saigon to win "by direct attack on Hanoi."'
-    n: '[FRUS 1964–68, I, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v01/d306) (Saigon 377, Aug. 10, 1964, 9 p.m.). [[w.logevall-choosing-war]], 214 (its n.43 cites the archival copy, Taylor to State, Aug. 10, 1964, box 8, NSF VN, LBJ Library). Names: Taylor, Nguyễn Khánh.'
+    n: '[FRUS 1964–68, I, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v01/d306) (9 p.m.). [[w.logevall-choosing-war]], 214 (its n.43 cites the archival copy, Taylor to State, Aug. 10, 1964, box 8, NSF VN, LBJ Library). Names: Taylor, Nguyễn Khánh.'
     tags: [name:taylor-maxwell, name:nguyen-khanh, a:place:saigon, a:place:hanoi]
   - id: cal.1964-08-10.congress
     when: Aug. 10
@@ -4677,7 +4707,7 @@ entries:
     thread: elections-1964-goldwater
     also: [goldwater]
     c: 'Hershey, Pa.{1} Goldwater meets Eisenhower, Nixon, Scranton, Rockefeller, Romney, and the party''s governors and leaders: "I seek the support of no extremist—of the left or the right."{2} Romney not yet for him.{3} Goldwater moderates his words; Nixon promises to campaign energetically for him and William E. Miller, his running mate.{4} By Broder''s account, Goldwater that August assures Romney he will "lean over backward" to avoid any tinge of racism or appeal to backlash; Romney seems assuaged, then refuses to back him, saying he has not made the "strong clarifying statements" asked.{5} Eisenhower says Goldwater has done all he had been asked to do.{6}'
-    n: '[[w.perlstein-before-the-storm]], 505 (the meeting, Nixon''s doing); [[w.nixon-rn]], 261–62 (the meeting, Nixon''s suggestion; those present; Goldwater''s statement); [[w.white-making-of-the-president-1965]], 321 (put off by Goldwater for weeks); [[w.goldberg-barry-goldwater]], 220–21 (nearly three hours, closed; Goldwater''s pledges, "an immediate return to the proven Eisenhower-Dulles policy of peace through strength," "faithful execution of the Civil Rights Act," "the support of no extremist"; Eisenhower: "I am right on Senator Goldwater''s team as much as he wants me"; Romney and Rockefeller unsatisfied; the transcript in the White House''s hands; Eisenhower, by Nixon''s account, "just plain dumb"); [[w.bernstein-guns-or-butter]], 147 ("Shortly thereafter," a dozen leaders at Hershey); [[w.novak-agony-of-the-g]], 4–5 (an "abortive Republican ''summit'' meeting in Hershey"; no real effort at unity); [[w.ambrose-nixon]], vol. 2, 54. [[w.young-two-suns-of-the]], 157–61 (those present; the words); [[w.black-richard-m-nixon]], 465; [[w.buchanan-greatest-comeback]], 105. Check: Black, 465, puts the Hershey meeting at the end of July. Check: whether Goldwater''s assurance to Romney was given at Hershey; Broder, as Buchanan quotes him, says August 1964. To check: Nixon and Goldwater, exchange of letters (the extremism lines), Denison Kitchel Papers, Hoover Institution, box 3/Nixon (cited by [[w.perlstein-before-the-storm]], 505 n.1); Confidential Proceedings of Closed Session Meeting of Republican Unity Conference, Aug. 12, 1964, PL 6-3 Republican Party, box 117, WHCF, LBJ Library (cited by [[w.young-two-suns-of-the]], 159 n.48). See [[cal.1964-07-13.elections-1964]]. Names: Goldwater, Eisenhower, Nixon, Scranton, Rockefeller, Romney, Miller, Broder. Check: Young, 159, from the meeting''s transcript, gives "of the left or of the right."'
+    n: '[[w.perlstein-before-the-storm]], 505 (the meeting, Nixon''s doing); [[w.nixon-rn]], 261–62 (the meeting, Nixon''s suggestion; those present; Goldwater''s statement); [[w.white-making-of-the-president-1965]], 321 (put off by Goldwater for weeks); [[w.goldberg-barry-goldwater]], 220–21 (nearly three hours, closed; Goldwater''s pledges, "an immediate return to the proven Eisenhower-Dulles policy of peace through strength," "faithful execution of the Civil Rights Act," "the support of no extremist"; Eisenhower: "I am right on Senator Goldwater''s team as much as he wants me"; Romney and Rockefeller unsatisfied; the transcript in the White House''s hands; Eisenhower, by Nixon''s account, "just plain dumb"); [[w.bernstein-guns-or-butter]], 147 ("Shortly thereafter," a dozen leaders at Hershey); [[w.novak-agony-of-the-g]], 4–5 (an "abortive Republican ''summit'' meeting in Hershey"; no real effort at unity); [[w.ambrose-nixon]], vol. 2, 54. [[w.young-two-suns-of-the]], 157–61 (those present; the words); [[w.black-richard-m-nixon]], 465; [[w.buchanan-greatest-comeback]], 105. Check: Black, 465, puts the Hershey meeting at the end of July. Check: whether Goldwater''s assurance to Romney was given at Hershey; Broder, as Buchanan quotes him, says August 1964. To check: Nixon and Goldwater, exchange of letters (the extremism lines), Denison Kitchel Papers, Hoover Institution, box 3/Nixon (cited by [[w.perlstein-before-the-storm]], 505 n.1); Confidential Proceedings of Closed Session Meeting of Republican Unity Conference, Aug. 12, 1964, PL 6-3 Republican Party, box 117, WHCF, LBJ Library (cited by [[w.young-two-suns-of-the]], 159 n.48); [[w.witcover-resurrection-of-richard-nixon]], 100–01 (cited by [[w.ambrose-nixon]], II, 54 n.36). See [[cal.1964-07-13.elections-1964]]. Names: Goldwater, Eisenhower, Nixon, Scranton, Rockefeller, Romney, Miller, Broder. Check: Young, 159, from the meeting''s transcript, gives "of the left or of the right."'
     src:
       c: 154c5b0c
       rows:
@@ -4694,7 +4724,6 @@ entries:
         - 'w.novak-agony-of-the-g 4–5: 1'
         - 'w.ambrose-nixon vol. 2, 54: 1, 2, 3'
         - 'w.black-richard-m-nixon 465: 1, 2, 3, 4'
-        - 'via w.ambrose-nixon II, 54 n.35: 2'
         - 'w.buchanan-greatest-comeback 105: 5, 6'
     gloss:
       title: Commentary
@@ -5262,8 +5291,8 @@ entries:
         - 'w.jian-zhou-enlai 497 n.20: time'
         - 'w.qian-xiangli-lishi-de-bianju 469 and n.77: 5'
         - 'w.kang-sheng-nianpu 351: 6'
-        - 'w.luthi-sino-soviet-split 284: ?'
-        - 'w.luthi-sino-soviet-split 307 n.25: 1, 2, 3, 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 284: 1, 6'
+        - 'w.luthi-sino-soviet-split 307 n.25: 1, 3'
     tags: [name:mao-zedong, name:le-duan, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, polity:prc, polity:drv, vis:only:prc+drv, name:wu-xiuquan, a:place:beidaihe, a:polity:prc, a:place:washington, a:place:hanoi, a:place:peking]
     time_range:
       - 1964-08-13T08:00Z
@@ -5326,12 +5355,11 @@ entries:
     thread: soviet-union-agriculture
     also: [britain]
     c: Roy Thomson, the British newspaper owner, on the virgin lands with Khrushchev, asks where the people live and, by Khrushchev's account, calls the sea of wheat Khrushchev's "failure" the West writes of. A young British correspondent with him fears dismissal if he writes the truth. Khrushchev reserves a right to correct distortions in his own press; Thomson wants to write as he likes.{1} *Pravda* on Aug. 17 carries the *Sunday Times* account of the talk.{2}
-    n: '[[w.khrushchev-1964-stenogrammy]], 90 (Khrushchev to the Presidium, Aug. 19; he spells him Thompson), 454 n.56 (the day, Aug. 13). [[w.prezidium-tsk-kpss-1954]], I, 1166 n.9; [[w.taubman-khrushchev]], plates after 588 (caption). Made public: 2003. To check: Pravda, Aug. 17, 1964, the Sunday Times account of the talk (cited by [[w.khrushchev-1964-stenogrammy]], 454 n.56). See [[cal.1964-08-19.soviet-union-leadership]]. Names: Khrushchev, Thomson.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 90 (Khrushchev to the Presidium, Aug. 19; he spells him Thompson), 454 n.56 (the day, Aug. 13). [[w.prezidium-tsk-kpss-1954]], I, 1166 n.9. Made public: 2003. To check: Pravda, Aug. 17, 1964, the Sunday Times account of the talk (cited by [[w.khrushchev-1964-stenogrammy]], 454 n.56). See [[cal.1964-08-19.soviet-union-leadership]]. Names: Khrushchev, Thomson.'
     src:
       c: a3e49dc2
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1166 n.9: 1, 2'
-        - 'w.taubman-khrushchev plates after 588: ?'
     tags: [name:khrushchev-nikita-s, name:roy-thomson, polity:ussr, ok:fields-place, a:polity:uk]
   - id: cal.1964-08-13.california
     when: By Aug. 13
@@ -5367,6 +5395,37 @@ entries:
     c: Lê Duẩn complains that "the Soviet revisionists want to use us as a bargaining chip."
     n: '[[w.luthi-sino-soviet-split]], 309 n.45. Made public: [[w.luthi-sino-soviet-split]], 309 (2008). To check: Chen Jian, "Personal-Historical Puzzles about China and the Vietnam War," Westad, "77 Conversations," 30 (cited by [[w.luthi-sino-soviet-split]], 309 n.45). See [[cal.1964-08-13.china-leadership]]. Names: Lê Duẩn.'
     tags: [polity:prc, polity:drv, name:le-duan, a:polity:ussr]
+  - id: cal.1964-08-13.intelligence
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    c: 'Eisenhower, near the end of *Waging Peace*, telephones McCone, 10:10 a.m.: McCone says Powers''s report was pretty well made public, that Powers felt a burst astern and a wing came off, that the plane was not destroyed, and offers to send the sequence of events.'
+    n: '[[w.beschloss-mayday]], 403–5 (the CIA''s transcript; source: Richard Bissell Private Papers). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 403–5, n.). Names: Eisenhower, McCone, Powers.'
+    tags: [name:eisenhower-dwight-d, name:mccone-john-a, name:powers-francis-gary]
+  - id: cal.1964-08-13.intelligence-2
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1964-08-13.intelligence
+    c: Eisenhower tells McCone that Bissell and Allen Dulles assured him no live pilot would ever come back and the cover story was built on that; McCone answers that it was absolutely wrong, three other pilots having lived after like failures.
+    n: '[[w.beschloss-mayday]], 404. The order: after [[cal.1964-08-13.intelligence]], the printed order alone ([[w.beschloss-mayday]], 403–4). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 404, n.). Names: Eisenhower, McCone, Bissell, Allen Dulles.'
+    tags: [name:eisenhower-dwight-d, name:mccone-john-a, name:bissell-richard-m-jr, name:dulles-allen-w]
+  - id: cal.1964-08-13.intelligence-3
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1964-08-13.intelligence-2
+    c: McCone tells Eisenhower the destruct mechanism would have wrecked camera and film, not the plane; the switch was not pushed, and experts felt Powers could not reach the button from his spinning plane.
+    n: '[[w.beschloss-mayday]], 404. The order: after [[cal.1964-08-13.intelligence-2]], the printed order alone ([[w.beschloss-mayday]], 404). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 404, n.). Names: McCone, Eisenhower, Powers.'
+    tags: [name:mccone-john-a, name:eisenhower-dwight-d, name:powers-francis-gary]
   - id: cal.1964-08-14.congress
     when: Aug. 14
     date: '1964-08-14'
@@ -5496,15 +5555,16 @@ entries:
     date: '1964-08-14'
     thread: king
     also: [elections-1964]
-    c: 'The FBI reports to the White House, from its tap, King''s instructions to Rustin for his talk with Lee White: "Lyndon Johnson needs the Negro vote. He feels we have no way to go, but we can certainly stay home." Rustin to White: Negro voters might "sit on their hands" in November.{1} The FBI also taps a friend''s home where King stays, from Aug. 14 to Sept. 8.{2}'
-    n: '[[w.kotz-judgment-days]], 191; [[w.sen-church-final-report-book-iii]], 116. To check: "Communist Influence in Racial Matters," FBI Bufile 100-3-116 (cited by [[w.kotz-judgment-days]], 191 n.11). Check: the day of Rustin''s talk with White. See [[cal.1964-08-13.king]]. Names: Martin Luther King, Rustin, White.'
+    c: 'The FBI reports to the White House, from its tap, King''s instructions to Rustin for his talk with Lee White: "Lyndon Johnson needs the Negro vote. He feels we have no way to go, but we can certainly stay home." Rustin to White: Negro voters might "sit on their hands" in November.{1} The FBI also taps a friend''s home where King stays, from Aug. 14 to Sept. 8.{2} The friends are Louis and Justine Smadbeck, long-time acquaintances of Coretta King, at whose New York apartment King and his family stay.{3}'
+    n: '[[w.kotz-judgment-days]], 191; [[w.sen-church-final-report-book-iii]], 116; [[w.garrow-fbi-and-martin-luther]], 118. To check: "Communist Influence in Racial Matters," FBI Bufile 100-3-116 (cited by [[w.kotz-judgment-days]], 191 n.11). Check: the day of Rustin''s talk with White. See [[cal.1964-08-13.king]]. Names: Martin Luther King, Rustin, White, Louis Smadbeck, Justine Smadbeck.'
     src:
-      c: 4dcaef3f
+      c: '61950951'
       rows:
         - 'w.kotz-judgment-days 191: 1'
         - 'via x.1964-08-14.fbi-report-king-instructions-to-rustin: 1'
         - 'w.sen-church-final-report-book-iii 116: 2'
-    tags: [name:king-martin-luther-jr, name:rustin-bayard, name:white-lee-c]
+        - 'w.garrow-fbi-and-martin-luther 118: 3'
+    tags: [name:king-martin-luther-jr, name:rustin-bayard, name:white-lee-c, name:louis-smadbeck, name:justine-smadbeck, a:place:new-york-city]
     time_range:
       - 1964-08-14T13:00Z
       - 1964-08-14T21:00Z
@@ -5753,6 +5813,19 @@ entries:
     c: Registration for the 1964 primary closes Aug. 14 in Massachusetts; Aug. 15 in Washington; Aug. 19 in Colorado.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:co, state:ma, state:wa, ok:fields-place, a:place:massachusetts, a:place:washington, a:place:colorado]
+  - id: cal.1964-08-14.king-2
+    when: Aug. 14
+    date: '1964-08-14'
+    thread: king
+    also: [elections-1964, intelligence]
+    part_of: cal.1964-08-14.king
+    c: An FBI memorandum on the new wiretaps on King says the Bureau has been able to keep "the White House and others very currently informed concerning King and these important" Freedom Democratic matters, and that the recommended extension of the coverage will let it go on doing so.
+    n: '[[w.garrow-fbi-and-martin-luther]], 118. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Baumgardner to Sullivan, "Martin Luther King, Jr.," Aug. 13, 1964 (cited by [[w.garrow-fbi-and-martin-luther]], 266 n.31). Names: King.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Garrow (1981): the FBI''s intensified coverage of King and others in the Mississippi challenge was undoubtedly prompted by Johnson''s insatiable interest in developments at Atlantic City (118).'
+    tags: [name:king-martin-luther-jr]
   - id: cal.1964-08-15.desegregation-schools
     when: Aug. 15
     date: '1964-08-15'
@@ -6027,6 +6100,17 @@ entries:
     c: Johnson announces at a news conference that he has signed a joint resolution, P.L. 88-416, [78 Stat. 388](https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg388-2.pdf), and issued Proclamation 3607, "See the United States in 1964 and 1965," asking citizens to "see more of our country, to visit and to enjoy our historic shrines and our scenic wonders."
     n: '[FRUS 1964–68, VIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v08/d5) (n.7; [78 Stat. 388], 29 Fed. Reg. 11883). Announcement, 1963–64 Pub. Papers, II, 964–65. Names: Johnson.'
     tags: [name:johnson-lyndon-b, a:polity:us]
+  - id: cal.1964-08-15.china-border-war
+    when: Aug. 15
+    date: '1964-08-15'
+    place: peking
+    thread: china-border-war
+    also: [soviet-union]
+    follows:
+      - cal.1964-07-30.china-border-war
+    c: 'Last plenary. The Soviets, provoked by Mao''s talk, take a hard line: the talks to move to Moscow, and Heixiazi settled before the rest of the eastern sector. They refuse China''s request that the documents already agreed be signed.'
+    n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018). Names: Mao Zedong.'
+    tags: [polity:prc, name:mao-zedong, a:place:moscow, a:polity:prc]
   - id: cal.1964-08-16.vietnam
     when: Aug. 16
     date: '1964-08-16'
@@ -6095,7 +6179,7 @@ entries:
     src:
       c: 403fa9b6
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 599–600: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 599–600: 1, 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 405 n.39a: 1, 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 405 n.39b: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVII, 323–25: 1, 2, 3'
@@ -6493,6 +6577,16 @@ entries:
     c: At a Central Secretariat conference Mao warns that "we must prepare for the possibility that imperialism starts an aggressive war."
     n: '[[w.luthi-sino-soviet-split]], 308. Made public: 2008 ([[w.luthi-sino-soviet-split]], 308). To check: Sun Dongsheng, "Woguo jingji jianshe zhanlüe buju de da zhuanbian" (The great change in the strategic layout of our country''s economic construction), *Dangde wenxian*, 1995, no. 3, 44–45 (cited by [[w.luthi-sino-soviet-split]], 308 n.31). Names: Mao Zedong. Check: the day, and the occasion; [[w.deng-xiaoping-nianpu-1904]], III, 1824, has the Secretariat of Aug. 17 hear Mao''s instructions from Luo Ruiqing.'
     tags: [name:mao-zedong]
+  - id: cal.1964-08-17.indonesia-2
+    when: Aug. 17
+    date: '1964-08-17'
+    place: jakarta
+    thread: indonesia
+    also: [china-foreign, vietnam, china-polemic]
+    part_of: cal.1964-08-17.indonesia
+    c: Sukarno condemns the American invasion of Vietnam, calls for anti-imperialist unity with North Korea, Vietnam and Cambodia, names Mao, Hồ Chí Minh and Kim Il Sung as comrades-in-arms, in effect Aidit's proposed axis of Djakarta, Phnom Penh, Hanoi, Peking and Pyongyang, and says "revisionism is a source of hypocrisy."
+    n: '[[w.danhui-1959-1973]], 172, 172 n.219. Names: Sukarno, Mao, Hồ Chí Minh, Kim Il Sung, Aidit.'
+    tags: [name:sukarno, name:mao-zedong, name:ho-chi-minh, name:kim-il-sung, name:aidit-dipa-nusantara, a:polity:dprk, a:polity:kh, a:place:jakarta, a:place:phnom-penh, a:place:hanoi, a:place:peking, a:place:pyongyang]
   - id: cal.1964-08-18.elections-1964
     when: Aug. 18
     date: '1964-08-18'
@@ -7025,16 +7119,17 @@ entries:
     place: beidaihe
     thread: china-polemic
     also: [soviet-union, japan, china-mao-foreign]
-    c: 'Mao, Beidaihe, calls Deng Xiaoping, Peng Zhen and others again: the Party will not attend the CPSU''s 26-party preparatory meeting even if only China and Albania hold out; the Japanese party to be told, to decide for itself.{1} Aug. 30: the Central Committee''s reply to the CPSU says so.{2} Kang Sheng attends.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 19, 1964. [[w.lengxi-shinian-lunzhan-1956-1966]], 812–13 (Aug. 19: refuse the 26-party meeting even if only China and Albania are left; the Japanese party had written to ask China''s view and seemed inclined to go in and fight; to be told China''s stand and left to decide); [[w.deng-xiaoping-nianpu-1904]], III, 1825 (Aug. 19, 1964; Deng at Mao''s meeting, which decides not to take part in the preparatory meeting of twenty-six parties the CPSU calls); [[w.peng-zhen-nianpu-1902]], IV, 351 (Aug. 19, 1964, afternoon; Peng Zhen, with Deng Xiaoping and others, at Mao''s meeting, which decides again not to attend the CPSU''s preparatory meeting of 26 parties); [[w.kang-sheng-nianpu]], 353–54. Made public: 1999. Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Kang Sheng 康生.'
+    c: 'Mao, Beidaihe, calls Deng Xiaoping, Peng Zhen and others again: the Party will not attend the CPSU''s 26-party preparatory meeting even if only China and Albania hold out; the Japanese party to be told, to decide for itself.{1} Aug. 30: the Central Committee''s reply to the CPSU says so.{2} Kang Sheng attends.{3} Mao: "Our party adopts such a firm position so that the left-leaning fraternal parties would be firmer."{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 19, 1964. [[w.lengxi-shinian-lunzhan-1956-1966]], 812–13 (Aug. 19: refuse the 26-party meeting even if only China and Albania are left; the Japanese party had written to ask China''s view and seemed inclined to go in and fight; to be told China''s stand and left to decide); [[w.deng-xiaoping-nianpu-1904]], III, 1825 (Aug. 19, 1964; Deng at Mao''s meeting, which decides not to take part in the preparatory meeting of twenty-six parties the CPSU calls); [[w.peng-zhen-nianpu-1902]], IV, 351 (Aug. 19, 1964, afternoon; Peng Zhen, with Deng Xiaoping and others, at Mao''s meeting, which decides again not to attend the CPSU''s preparatory meeting of 26 parties); [[w.kang-sheng-nianpu]], 353–54; [[w.danhui-1959-1973]], 193. Made public: 1999. Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Kang Sheng 康生.'
     src:
-      c: 9e68ce4c
+      c: 4fa7f8df
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 19, 1964: 1, 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 812–13: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1825: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 351: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1825: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 351: 1'
         - 'w.kang-sheng-nianpu 353–54: 3'
+        - 'w.danhui-1959-1973 193: 4'
     tags: [name:mao-zedong, name:deng-xiaoping, name:peng-zhen, polity:prc, vis:only:prc, name:kang-sheng, a:place:beidaihe, a:polity:prc, a:polity:al, a:polity:jp]
     time_range:
       - 1964-08-19T04:00Z
@@ -7059,7 +7154,7 @@ entries:
     src:
       c: 5b8b2421
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 600: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 600: 1, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 405–6: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 406 n.40a: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 406 n.40b: 1, 3'
@@ -7082,11 +7177,11 @@ entries:
     src:
       c: e7d37a45
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 600–01: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 600–01: 1, 7, 8, 3, 4, 5, 6'
         - 'w.macfarquhar-origins-of-the-cultural III, 404–5: 3, 6'
         - 'w.jianguo-yilai-mao-zedong XVII, 336–37: 3, 5, 6'
         - 'w.yang-jisheng-mubei II, 1137 n.55: 1, 3, 4, 5'
-        - 'w.yang-jisheng-tiandi-fanfu I, 88: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 88: 3, 4, 5'
         - 'w.qian-xiangli-lishi-de-bianju 323–24: 1, 8'
     tags: [polity:prc, name:liu-shaoqi, name:mao-zedong, name:chen-boda, vis:only:prc, name:wang-guangmei, a:place:hebei, a:place:taoyuan-hebei]
   - id: cal.1964-08-19.china-2
@@ -7246,7 +7341,7 @@ entries:
     src:
       c: b85289c0
       rows:
-        - 'w.khrushchev-1964-stenogrammy 93–97: ?'
+        - 'w.khrushchev-1964-stenogrammy 93–97: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 836, 840–41: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 836–37: 2'
     tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:brezhnev-leonid, name:v-n-starovsky, polity:ussr, vis:only:ussr, a:polity:us]
@@ -7284,7 +7379,7 @@ entries:
     src:
       c: 8239e717
       rows:
-        - 'w.khrushchev-1964-stenogrammy 104–07: ?'
+        - 'w.khrushchev-1964-stenogrammy 104–07: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 848–51: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 848–49: 2'
     tags: [name:khrushchev-nikita-s, name:andropov-yuriy-vladimirovich, name:gromyko-andrei, name:mao-zedong, polity:ussr, vis:only:ussr, a:polity:prc, a:polity:ro, a:polity:bg, a:polity:mn, a:polity:ussr]
@@ -7300,7 +7395,7 @@ entries:
     src:
       c: 107b6fe5
       rows:
-        - 'w.khrushchev-1964-stenogrammy 107: ?'
+        - 'w.khrushchev-1964-stenogrammy 107: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 852: 1, 2'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:professor-longo, name:gromyko-andrei, polity:ussr, vis:only:ussr, a:polity:it]
   - id: cal.1964-08-19.soviet-union-leadership-7
@@ -7315,7 +7410,7 @@ entries:
     src:
       c: a97a3e14
       rows:
-        - 'w.khrushchev-1964-stenogrammy 88–89: ?'
+        - 'w.khrushchev-1964-stenogrammy 88–89: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 831: 1, 2'
     tags: [name:khrushchev-nikita-s, name:v-g-savostin, name:a-i-barayev, name:kandykhan, name:khvan, polity:ussr, vis:only:ussr]
   - id: cal.1964-08-19.soviet-union-leadership-8
@@ -7369,7 +7464,7 @@ entries:
     src:
       c: c179b7cd
       rows:
-        - 'w.khrushchev-1964-stenogrammy 94–97: ?'
+        - 'w.khrushchev-1964-stenogrammy 94–97: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 838, 840–41: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 838: 2'
     tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:shelepin-aleksandr-n, name:voronov-gennady-i, name:l-n-yefremov, polity:ussr, vis:only:ussr]
@@ -7396,7 +7491,7 @@ entries:
     src:
       c: f55f4bc4
       rows:
-        - 'w.khrushchev-1964-stenogrammy 99–103: ?'
+        - 'w.khrushchev-1964-stenogrammy 99–103: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 845–48: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 846: 2'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr, vis:only:ussr, ok:fields-place, a:place:kazakhstan, a:place:moscow]
@@ -7413,7 +7508,7 @@ entries:
     src:
       c: 517004a9
       rows:
-        - 'w.khrushchev-1964-stenogrammy 103–07: ?'
+        - 'w.khrushchev-1964-stenogrammy 103–07: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 848–52: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 848: 2'
     tags: [name:khrushchev-nikita-s, name:kadar-janos, name:johnson-lyndon-b, polity:ussr, vis:only:ussr, a:polity:prc, a:polity:cy]
@@ -7440,7 +7535,7 @@ entries:
     src:
       c: 1c43ab83
       rows:
-        - 'w.khrushchev-1964-stenogrammy 91–93: ?'
+        - 'w.khrushchev-1964-stenogrammy 91–93: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 834–36: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 834: 2'
     tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, polity:ussr, vis:only:ussr, ok:fields-place]
@@ -8003,7 +8098,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 413: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 413 n.75: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 73: ?'
+        - 'w.mao-zedong-zhuan VI, ch. 73: 1'
         - 'w.qian-xiangli-lishi-de-bianju 323: 1, 2'
         - 'w.qian-xiangli-lishi-de-bianju 74 and n.36: 3'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, vis:only:prc, name:li-xuefeng, name:wang-guangmei, a:polity:prc, a:place:taoyuan-hebei, a:place:beidaihe, a:place:hebei]
@@ -8678,7 +8773,7 @@ entries:
     cut_from:
       '6': '4'
       '7': '4'
-    n: '[[w.sen-church-final-report-book-ii]], 117–19; [[w.sen-church-final-report-book-iii]], 346–47; [[w.sen-church-final-report-book-iii]], 335. [[w.dittmer-local-people]], 291–93; [[w.schlesinger-robert-kennedy-and-his]], 662–64; [[w.garrow-bearing-the-cross]], 346–47; [[w.dallek-flawed-giant]], 161–63; [[w.branch-pillar-of-fire]], 460–61; [[w.kotz-judgment-days]], 206–07 (King''s Claridge suite, rooms 1901, 1902 and 1923, tapped; the storefront at 2414 Atlantic Avenue; DeLoach, Aug. 23, with twenty-seven agents; agents with NBC credentials; reports to Jenkins and Moyers); [[w.thomas-robert-kennedy]], 295 (Hoover''s team of agents and wiretappers to Atlantic City to watch Kennedy); [[w.young-two-suns-of-the]], 133 (the FBI for Johnson: a wiretap in King''s hotel room; SNCC and CORE watched; agents with NBC passes; the Gem Motel); [[w.churchill-cointelpro-papers]], 171; [[w.churchill-cointelpro-papers]], 171, 369 n.40 (the 31-man task force); [[w.sen-church-final-report-book-iii]], 123; [[w.farrell-richard-nixon]], 628 (n.: bugging of civil rights groups at the 1964 convention). To check: [[w.oreilly-racial-matters-the-fbis]]; M. A. Jones to DeLoach, "MFDP Request from White House," July 22, 1964, and Hoover to the Deputy Attorney General, Aug. 21, 1964, MFDP file, FBI Archives (cited by [[w.dittmer-local-people]], 292 n.51); DeLoach to "Dear Bishop" [Moyers], Sept. 10, 1964, WHCF, name file, box 117, LBJ Library (cited by [[w.dittmer-local-people]], 292 n.52); Russell''s notes of a call with Johnson, Aug. 20, 1964, Russell Papers; Church Committee hearings, vol. 6, 495–507 (1975) (cited by [[w.dallek-flawed-giant]], 162); Church committee, Hearings, vol. 6, *Federal Bureau of Investigation*, 495–96, 509–10 (1975) (cited by [[w.schlesinger-robert-kennedy-and-his]], 663 n.87); William C. Sullivan, interview, in David Wise, *The American Police State* (cited by [[w.schlesinger-robert-kennedy-and-his]], 663 n.87); DeLoach to Mohr, Aug. 25, 1964, FBI file 100-106670-NR; DeLoach to Walter Jenkins, Aug. 25, 1964; DeLoach to Mohr, Aug. 29, 1964, printed in Intelligence Activities Hearings—FBI, Senate Select Committee, 94th Cong., 1st Sess. (1976), 714–17, 495–502; Bassett to Callahan, "Special Squad at Democratic National Convention . . .," Jan. 29, 1975, printed in Intelligence Activities Hearings—FBI (1976), 503–09 (cited by [[w.garrow-bearing-the-cross]], 347 n.63); Turner to Branigan, Aug. 23, 1964, FK-440 (cited by [[w.branch-pillar-of-fire]], 460–61); *Washington Post*, Jan. 26, 1975, at 1 (cited by [[w.branch-pillar-of-fire]], 461); [[w.deloach-hoovers-fbi]], 5 (cited by [[w.branch-pillar-of-fire]], 461); [[w.garrow-fbi-and-martin-luther]], 118–19 (cited by [[w.branch-pillar-of-fire]], 461); H. N. Bassett to Callahan, Jan. 29, 1975, reprinted in Church, Hearings Before the Select Committee, p. 634 (cited by [[w.branch-pillar-of-fire]], 461). See [[cal.1964-08-22.mississippi]]. Made public: the Church Committee''s report, Apr. 1976. Names: DeLoach, King, Jenkins.'
+    n: '[[w.sen-church-final-report-book-ii]], 117–19; [[w.sen-church-final-report-book-iii]], 346–47; [[w.sen-church-final-report-book-iii]], 335; [[w.garrow-fbi-and-martin-luther]], 118–19. [[w.dittmer-local-people]], 291–93; [[w.schlesinger-robert-kennedy-and-his]], 662–64; [[w.garrow-bearing-the-cross]], 346–47; [[w.dallek-flawed-giant]], 161–63; [[w.branch-pillar-of-fire]], 460–61; [[w.kotz-judgment-days]], 206–07 (King''s Claridge suite, rooms 1901, 1902 and 1923, tapped; the storefront at 2414 Atlantic Avenue; DeLoach, Aug. 23, with twenty-seven agents; agents with NBC credentials; reports to Jenkins and Moyers); [[w.thomas-robert-kennedy]], 295 (Hoover''s team of agents and wiretappers to Atlantic City to watch Kennedy); [[w.young-two-suns-of-the]], 133 (the FBI for Johnson: a wiretap in King''s hotel room; SNCC and CORE watched; agents with NBC passes; the Gem Motel); [[w.churchill-cointelpro-papers]], 171; [[w.churchill-cointelpro-papers]], 171, 369 n.40 (the 31-man task force); [[w.sen-church-final-report-book-iii]], 123; [[w.farrell-richard-nixon]], 628 (n.: bugging of civil rights groups at the 1964 convention). To check: [[w.oreilly-racial-matters-the-fbis]]; M. A. Jones to DeLoach, "MFDP Request from White House," July 22, 1964, and Hoover to the Deputy Attorney General, Aug. 21, 1964, MFDP file, FBI Archives (cited by [[w.dittmer-local-people]], 292 n.51); DeLoach to "Dear Bishop" [Moyers], Sept. 10, 1964, WHCF, name file, box 117, LBJ Library (cited by [[w.dittmer-local-people]], 292 n.52); Russell''s notes of a call with Johnson, Aug. 20, 1964, Russell Papers; Church Committee hearings, vol. 6, 495–507 (1975) (cited by [[w.dallek-flawed-giant]], 162); Church committee, Hearings, vol. 6, *Federal Bureau of Investigation*, 495–96, 509–10 (1975) (cited by [[w.schlesinger-robert-kennedy-and-his]], 663 n.87); William C. Sullivan, interview, in David Wise, *The American Police State* (cited by [[w.schlesinger-robert-kennedy-and-his]], 663 n.87); DeLoach to Mohr, Aug. 25, 1964, FBI file 100-106670-NR; DeLoach to Walter Jenkins, Aug. 25, 1964; DeLoach to Mohr, Aug. 29, 1964, printed in Intelligence Activities Hearings—FBI, Senate Select Committee, 94th Cong., 1st Sess. (1976), 714–17, 495–502; Bassett to Callahan, "Special Squad at Democratic National Convention . . .," Jan. 29, 1975, printed in Intelligence Activities Hearings—FBI (1976), 503–09 (cited by [[w.garrow-bearing-the-cross]], 347 n.63); Turner to Branigan, Aug. 23, 1964, FK-440 (cited by [[w.branch-pillar-of-fire]], 460–61); *Washington Post*, Jan. 26, 1975, at 1 (cited by [[w.branch-pillar-of-fire]], 461); [[w.deloach-hoovers-fbi]], 5 (cited by [[w.branch-pillar-of-fire]], 461); H. N. Bassett to Callahan, Jan. 29, 1975, reprinted in Church, Hearings Before the Select Committee, p. 634 (cited by [[w.branch-pillar-of-fire]], 461). See [[cal.1964-08-22.mississippi]]. Made public: the Church Committee''s report, Apr. 1976. Names: DeLoach, King, Jenkins.'
     src:
       c: 5424b2d7
       rows:
@@ -8713,6 +8808,7 @@ entries:
         - 'via x.1976.church-committee-findings: 2, 3, 6, 7, 5'
         - 'w.sen-church-final-report-book-ii 117–19: 1, 2, 3, 6, 7, 5'
         - 'w.sen-church-final-report-book-iii 335: 1, 2, 3, 6, 7, 5'
+        - 'w.garrow-fbi-and-martin-luther 118–19: 1, 2, 3, 6, 7, 5'
     tags: [name:deloach-cartha, name:king-martin-luther-jr, name:jenkins-walter-w, a:place:atlantic-city]
   - id: cal.1964-08-22.king-2
     when: Aug. 22
@@ -8946,7 +9042,7 @@ entries:
       c: f4f67a0b
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1825: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 351: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 351: 1'
         - 'w.kang-sheng-nianpu 354: 2'
         - 'via w.kang-sheng-nianpu 354 n.1693: 2'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:peng-zhen, name:kang-sheng, a:polity:nz, a:polity:prc, a:place:gulf-of-tonkin]
@@ -9042,6 +9138,17 @@ entries:
     part_of: cal.1964-08-22.king
     c: At the Democratic National Convention the FBI keeps no record of its approval of a microphone that an Assistant Director authorized.
     n: '[[w.sen-church-final-report-book-ii]], 61 n.235. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI memorandum, Jan. 30, 1975, "Special Squad at Democratic National Convention" (cited by [[w.sen-church-final-report-book-ii]], 61 n.235). See [[cal.1964-08-22.king]]. Check: which microphone.'
+  - id: cal.1964-08-22.china-border-war
+    when: Aug. 22
+    date: '1964-08-22'
+    place: peking
+    thread: china-border-war
+    also: [soviet-union]
+    follows:
+      - cal.1964-08-15.china-border-war
+    c: The Soviet border delegation leaves China; the talks have broken down. Moscow afterward increases its forces in the Far East against China's wish to recover lost land.
+    n: '[[w.danhui-1959-1973]], 108, 109.'
+    tags: [polity:ussr, a:polity:prc, a:place:moscow]
   - id: cal.1964-08-23.opinion
     when: Aug. 23
     date: '1964-08-23'
@@ -9181,8 +9288,8 @@ entries:
       c: b2eec678
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1825: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 351: ?'
-        - 'w.chen-yi-nianpu 1045: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 351: 1'
+        - 'w.chen-yi-nianpu 1045: 1'
         - 'w.kang-sheng-nianpu 354: 2'
         - 'via w.kang-sheng-nianpu 354 n.1694: 2'
     tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:peng-zhen, name:kang-sheng, name:chen-yi, a:place:peking]
@@ -9938,6 +10045,15 @@ entries:
     c: Galbraith would keep open contact with the NU and others opposed to Sukarno's anti-U.S. policies, and will soon send an assessment of these contacts. The U.S. should watch for dissidence, above all in the outer islands and West Java, and be ready to move quickly to back the army if pressure from Sukarno and the PKI on its leaders, or other events, drive it to revolt against Sukarno. He offers detailed recommendations if State finds these useful.
     n: '[FRUS 1964–68, XXVI, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v26/d63). Part of a sentence on the contacts is not declassified. Made public: FRUS 1964–68, XXVI (2000). See [[cal.1964-08-24.indonesia]]. Names: Galbraith, Sukarno.'
     tags: [name:galbraith-francis-j, name:sukarno, a:place:west-java]
+  - id: cal.1964-08-24.china-foreign
+    when: Aug. 24
+    date: '1964-08-24'
+    place: jakarta
+    thread: china-foreign
+    also: [indonesia, china-polemic]
+    c: The Chinese Embassy in Djakarta reports that the Aug. 17 speech aligns with the left against the right at home and with the leftist countries abroad, a major leftist step toward China's anti-imperialist, anti-revisionist united front; the Indonesian party instructs all members to study it, to mobilize the masses and win the middle.
+    n: '[[w.danhui-1959-1973]], 172, 172 n.219. Made public: [[w.danhui-1959-1973]], 172 (2018). To check: Chinese Embassy in Indonesia, views on Sukarno''s Aug. 17 speech, Aug. 24, 1964, CFMA, 105-01233-02, 39–42 (cited by [[w.danhui-1959-1973]], 172 n.219). Names: Sukarno.'
+    tags: [name:sukarno, a:place:jakarta, a:polity:prc]
   - id: cal.1964-08-25.mississippi
     when: Aug. 25
     date: '1964-08-25'
@@ -10424,7 +10540,7 @@ entries:
       c: 52e5aaec
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1826: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 352: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 352: 1'
         - 'w.kang-sheng-nianpu 354: 2'
         - 'via w.kang-sheng-nianpu 354 n.1695: 2'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:peng-zhen, name:kang-sheng, a:polity:ve]
@@ -10979,10 +11095,10 @@ entries:
     date: '1964-08-26'
     place: atlantic-city
     thread: elections-1964-atlantic-city
-    c: 'Atlantic City, the hall hung with pictures of Jefferson, Jackson, Wilson, Franklin Roosevelt and Kennedy. James A. Farley eulogizes Rayburn: "Mr. Sam of Texas, farewell!" Adlai Stevenson eulogizes Eleanor Roosevelt, who "would rather light a candle than curse the darkness"; warmly received, he congratulates the convention on "nominating my old friends Lyndon Johnson and Hubert Humphrey": his seventh national campaign with them, two of which he led "in days when its fortunes were less promising than they are tonight."'
-    n: '[[w.black-richard-m-nixon]], 467. Names: Farley, Rayburn, Stevenson, Eleanor Roosevelt, Johnson, Humphrey. Check: the day; Black puts the eulogies on the evening before the finale.'
+    c: 'Atlantic City, the hall hung with pictures of Jefferson, Jackson, Wilson, Franklin Roosevelt and Kennedy. James A. Farley eulogizes Rayburn: "Mr. Sam of Texas, farewell!" Adlai Stevenson eulogizes Eleanor Roosevelt, who "would rather light a candle than curse the darkness"; warmly received, he congratulates the convention on "nominating my old friends Lyndon Johnson and Hubert Humphrey" and says this is the seventh time he has been with the convention in a national campaign, twice as leader of the party "in days when its fortunes were less promising than they are tonight."'
+    n: '[[w.black-richard-m-nixon]], 467. Black, 467, quotes Stevenson: "with you in a national campaign," said to the convention. Names: Farley, Rayburn, Stevenson, Eleanor Roosevelt, Johnson, Humphrey. Check: the day; Black puts the eulogies on the evening before the finale.'
     src:
-      c: 2074c191
+      c: 7387b353
       rows:
         - 'w.black-richard-m-nixon 467: all'
         - 'via w.black-richard-m-nixon 468 n.30: all'
@@ -11014,6 +11130,15 @@ entries:
       text:
         - 'The Committee (1976): though meant to prevent violence, the Atlantic City coverage undeniably gave the President useful political intelligence ([[w.sen-church-final-report-book-iii]], 349).'
     tags: [name:deloach-cartha, name:jenkins-walter-w, name:king-martin-luther-jr, name:humphrey-hubert-h, name:muskie-edmund-s]
+  - id: cal.1964-08-26.japan
+    when: Aug. 26
+    date: '1964-08-26'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, china-polemic]
+    c: The Japanese reply to the CPSU letter of Apr. 18 sets out why relations have worsened, the role of the socialist system, the partial test ban, coexistence and the parties' strategies in the democratic revolution, and refutes the Soviet criticism.
+    n: '[[w.danhui-1959-1973]], 161.'
+    tags: [a:polity:ussr]
   - id: cal.1964-08-27.elections-1964
     when: Aug. 27
     date: '1964-08-27'
@@ -11570,20 +11695,30 @@ entries:
     place: washington
     thread: intelligence
     also: [king, antisubversion]
-    c: 'Headquarters tells Atlanta to broaden its work on Communist influence in the racial field, "communist" to mean also splinter groups such as the Socialist Workers Party and Progressive Labor.{2} Hoover: the news media show civil rights "probably the number one domestic issue," a "social revolution with the racial movement as its core," of which the Bureau is an integral part.{3} The June special unit is made permanent.{4}'
+    c: 'Headquarters tells Atlanta to broaden its work on Communist influence in the racial field, "communist" to mean also splinter groups such as the Socialist Workers Party and Progressive Labor.{2} Hoover: the news media show civil rights "probably the number one domestic issue," a "social revolution with the racial movement as its core," of which the Bureau is an integral part.{3} The June special unit is made permanent.{4} The word "Communist" is to be "interpreted in its broadest sense," headquarters suggesting that the enemy is more numerous and harder to identify than had been thought.{5}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.sen-church-final-report-book-iii]], 139 (the report does not date the unit''s permanence); [[w.sen-church-final-report-book-iii]], 479 n.414. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Director, FBI, to SAC, Atlanta, Aug. 28, 1964, pp. 1–2 and 6 (cited by [[w.sen-church-final-report-book-iii]], 139). Names: Hoover. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 139 (the report does not date the unit''s permanence); [[w.sen-church-final-report-book-iii]], 479 n.414; [[w.garrow-fbi-and-martin-luther]], 119–20; [[w.garrow-fbi-and-martin-luther]], 211. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Director, FBI, to SAC, Atlanta, Aug. 28, 1964, pp. 1–2 and 6 (cited by [[w.sen-church-final-report-book-iii]], 139). Names: Hoover. Check: the place.'
     src:
-      c: d99703ea
+      c: e5cabae3
       rows:
-        - 'w.sen-church-final-report-book-iii 139: ?'
         - 'w.sen-church-final-report-book-iii 479 n.414: 3'
         - 'via w.sen-church-final-report-book-iii 139 n.248: 2'
         - 'via w.sen-church-final-report-book-iii 139 n.249: 3'
+        - 'w.garrow-fbi-and-martin-luther 119–20: 5'
+        - 'w.sen-church-final-report-book-iii 139: 2, 3, 4'
+        - 'w.garrow-fbi-and-martin-luther 211: 2, 3, 4, 5'
     tags: [name:hoover-j-edgar, a:place:atlanta]
+  - id: cal.1964-08-28.cuba
+    when: Aug. 28
+    date: '1964-08-28'
+    place: washington
+    thread: cuba
+    c: McNamara writes Johnson on the Guantánamo base. Cubans employed there, 3,244 in late 1962 and 2,257 at the fishing-boat incident, numbered 753 six months later.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 217 n.16. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: McNamara to Johnson, "Guantanamo Base," Aug. 28, 1964, Box 23, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 217 n.16); "Guantanamo Water Crisis," Office Files of Bill Moyers, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 217 n.16). See [[cal.1964-04-01.cuba]]. Names: McNamara, Johnson. Check: the place; which figures McNamara''s paper gives.'
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, a:place:guantanamo, a:polity:cu]
   - id: cal.1964-08-29.vietnam-saigon
     when: Aug. 29
     date: '1964-08-29'
@@ -11725,10 +11860,10 @@ entries:
     date: '1964-08-29'
     thread: china-mao-foreign
     also: [china-foreign]
-    c: 'Mao Zedong, receiving the Nepalese education delegation, says that China and Nepal are friendly countries.{1} A big country must not practice great-power chauvinism and must not look down on a small one; to say the small cannot do it is wrong. On the other hand, a small country should have confidence in itself too. Big countries have the shortcomings of big countries, and small ones the strong points of small countries; your country has not yielded to imperialism in its history.{2} On education: the main problem of China''s universities is dogmatism; the school years too long and the courses too many; students bury themselves in textbooks and know concepts and nothing else, "the four limbs not toiling, the five grains not told apart"; the arts above all too far from reality.{3}'
+    c: 'Mao Zedong, receiving the Nepalese education delegation, says that China and Nepal are friendly countries.{1} A big country must not practice great-power chauvinism and must not look down on a small one; to say the small cannot do it is wrong. On the other hand, a small country should have confidence in itself too. Big countries have the shortcomings of big countries, and small ones the strong points of small countries; your country has not yielded to imperialism in its history.{2} On education: the main problem of China''s universities is dogmatism; the school years too long and the courses too many; students bury themselves in textbooks and know concepts and nothing else, "the four limbs not toiling, the five grains not distinguished"; the arts above all too far from reality.{3}'
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 355 (Aug. 29, 1964); [[w.jianguo-yilai-mao-zedong]], XVII, 341–42 (Aug. 29, 1964; two extracts of the talk of the afternoon of Aug. 29 (note 1), printed from *Mao zhuxi lun jiaoyu geming* (Renmin Chubanshe, Dec. 1967): teachers must first be pupils and learn from the masses; the arts and humanities to take society as their factory); [[w.qian-xiangli-lishi-de-bianju]], 505–06 (the talk not dated by the book). Made public: 2001. Check: the Wengao prints this talk from *Mao zhuxi lun jiaoyu geming* (Renmin Chubanshe, Dec. 1967), which Mao checked before it came out ([[w.jianguo-yilai-mao-zedong]], XVII, 341–42); if that printing was open, it was made public in 1967, not 2001. Names: Mao Zedong. Check: the head is 柯沙·罗加·潘迪 in the book; the Latin form is back-converted. Whether the talk was reported then.'
     src:
-      c: ff86377b
+      c: 3addaafe
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 355: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVII, 341–42: 1'
@@ -11795,6 +11930,16 @@ entries:
     c: '1964 election dates: Louisiana runoff.'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:la, ok:fields-place, a:place:louisiana]
+  - id: cal.1964-08-29.king
+    when: Aug. 29
+    date: '1964-08-29'
+    place: atlantic-city
+    thread: king
+    also: [elections-1964, intelligence]
+    part_of: cal.1964-08-29.civil-rights-the-executive
+    c: DeLoach, summing up for John Mohr the FBI squad he took to Atlantic City, writes that "we were able to keep the White House fully apprised of all major developments during the Convention's course" and "to advise the President in advance regarding major plans of the MFDP delegates. The White House considered this of prime importance."
+    n: '[[w.garrow-fbi-and-martin-luther]], 119. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: DeLoach to Mohr, Aug. 29, 1964, Church Committee Hearings, vol. 6, 495–502 (cited by [[w.garrow-fbi-and-martin-luther]], 267 n.31). Names: DeLoach, Mohr, Johnson.'
+    tags: [name:deloach-cartha, name:mohr-john-p, name:johnson-lyndon-b, ok:fields-place, a:place:atlantic-city]
   - id: cal.1964-08-30.transportation
     when: Aug. 30
     date: '1964-08-30'
@@ -12720,7 +12865,6 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 110: all'
         - 'w.ambrose-nixon vol. 2, 55: all'
-        - 'via w.ambrose-nixon II, 56 n.38: all'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:gulf-of-tonkin, a:polity:us]
   - id: cal.1964-08.elections-1964-6-2
     when: Aug.
@@ -12860,3 +13004,52 @@ entries:
     c: By a 1975 Bureau report, one agent says of the Atlantic City operation that "it was obvious that DeLoach wanted to impress Jenkins and Moyers," and another recalls DeLoach saying that a talk with Jenkins about the President's "image" "may have sounded a little political."
     n: '[[w.sen-church-final-report-book-ii]], 238 & n.86. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Bassett to Callahan, memorandum, Jan. 29, 1975 (cited by [[w.sen-church-final-report-book-ii]], 238 & n.86). Names: DeLoach, Jenkins, Moyers.'
     tags: [name:deloach-cartha, name:jenkins-walter-w, name:moyers-bill, a:place:atlantic-city]
+  - id: cal.1964-08.cuba
+    when: Aug. or after
+    date: 1964-08
+    thread: cuba
+    also: [latin-america-bolivia, latin-america-chile, latin-america-mexico]
+    c: Bolivia and Chile, having voted against the OAS sanctions, soon sever relations with Cuba, leaving Mexico alone with diplomatic and economic ties.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 229. See [[cal.1964-07-26.latin-america]]. Check: the days.'
+    tags: [a:polity:bo, a:polity:cl, a:polity:cu, a:polity:mx]
+  - id: cal.1964-08.cuba-2
+    when: Aug.
+    date: 1964-08
+    thread: cuba
+    also: [elections-1964]
+    c: 'The Democratic platform: "The Cuban economy is deteriorating."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 235–36. Check: the day.'
+    tags: [a:polity:cu]
+  - id: cal.1964-08.china-army-2
+    when: Aug.
+    date: 1964-08
+    at: after 1964-08-05
+    thread: china-army
+    also: [vietnam-diplomacy, vietnam-tonkin]
+    c: After the Gulf of Tonkin incident China raises its aid to Vietnam, plans to send air force and antiaircraft gun divisions to Kunming and Nanning and strengthens its frontline forces; China and Vietnam begin to negotiate new military-aid agreements.
+    n: '[[w.danhui-1959-1973]], 140, 140 n.42. Made public: [[w.danhui-1959-1973]], 140 (2018). To check: Main Intelligence Directorate memorandum, July 14, 1967, SCCD, f. 5, op. 59, d. 416, 119–22, cited in Gaiduk (cited by [[w.danhui-1959-1973]], 140 n.42). Check: the day.'
+    tags: [polity:prc, polity:drv, ok:fields-place, a:place:gulf-of-tonkin, a:polity:prc, a:place:kunming, a:place:nanning]
+  - id: cal.1964-08.vietnam-hanoi-2
+    when: Aug.
+    date: 1964-08
+    thread: vietnam-hanoi
+    also: [vietnam-diplomacy, soviet-union, china-foreign]
+    c: Vietnamese not satisfied with Chinese equipment seek economic and military aid from the Soviet Union and Eastern Europe. The party ceases internally to stress balance, shows some public support for the CPSU and, after the Tonkin incident, names Soviet support beside China's, mostly putting Soviet aid first; China takes this as belittling its own.
+    n: '[[w.danhui-1959-1973]], 140, 140 n.46. Made public: [[w.danhui-1959-1973]], 140 (2018). To check: The main situation and problems in the work of aiding Vietnam, May 25, 1963, CFMA, 203-00477-03, 125–30; Chinese-Vietnamese relations, Sept. 10, 1964, 29 (cited by [[w.danhui-1959-1973]], 140 n.46). Check: the dating; the book puts the change after the Tonkin incident of August 1964.'
+    tags: [polity:drv, ok:fields-place, a:polity:ussr, a:polity:prc]
+  - id: cal.1964-08-31.china-polemic
+    when: Aug. 31
+    date: '1964-08-31'
+    thread: china-polemic
+    also: [soviet-union]
+    c: '*Renmin ribao* prints the CPSU Central Committee''s letter of July 30.'
+    n: '[[w.danhui-1959-1973]], 193 n.5.'
+    tags: [polity:prc, polity:ussr, ok:fields-place]
+  - id: cal.1964-08.vietnam-hanoi-3
+    when: Aug.
+    date: 1964-08
+    thread: vietnam-hanoi
+    also: [soviet-union, china-foreign]
+    c: At the Gulf of Tonkin incident Soviet–North Vietnamese relations, worsening since the Bucharest meeting of July 1960, are on the verge of total collapse; the Vietnamese Workers' Party openly backs China on imperialism, nuclear war, the test ban, the role of the CPSU, the cult of personality, Albania, Yugoslavia, South Vietnam and the Sino-Indian border.
+    n: '[[w.danhui-1959-1973]], 216–17.'
+    tags: [polity:drv, polity:ussr, polity:prc, ok:fields-place, a:place:gulf-of-tonkin, a:place:bucharest, a:polity:prc, a:polity:al, a:polity:yu, a:polity:rvn]

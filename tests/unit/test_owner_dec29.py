@@ -56,6 +56,19 @@ def test_told_apart_goes_out_of_the_line():
     assert s is None or "told apart" not in s
 
 
+def test_pointers_that_open_a_sentence_are_refused_and_source_senses_reworded():
+    from tools.bib import check
+    for bad in ("They meet. Told apart: cotton; new exchanges.", "It asks aid. In parts: the terms; the reply.",
+                "They agree. In part: the reply.", "He writes (in part: the terms).", "He calls. The parts give the rest.",
+                "War and peace are to be told apart."):
+        assert check.POINTER.search(bad), bad
+    for good in ("He sends a message, in part: the evidence is indisputable.", "It is in part a matter of law.",
+                 "They stand far apart."):
+        assert not check.POINTER.search(good), good
+    assert A.uses("Liu and Deng are to be told apart.") == "Liu and Deng are to be distinguished."
+    assert A.uses("Who could tell us apart?") == "Who could tell us apart?"
+
+
 def test_a_volume_in_a_page_cite_is_the_registrys_volume():
     from tools.bib import notescov
     assert notescov._pages("vol. 2, 186") == [("II", 186)]

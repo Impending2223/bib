@@ -17,7 +17,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=379: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 489: 1, 3'
-        - 'w.witcover-resurrection-of-richard-nixon 277: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 277: 1'
     tags: [name:clifford-clark, name:mcnamara-robert-s, name:johnson-lyndon-b, name:warren-earl, ok:note-substance]
   - id: cal.1968-03-01.open-housing
     when: Mar. 1
@@ -308,7 +308,7 @@ entries:
       c: 029f95b0
       rows:
         - 'w.white-making-of-the-president-1969 160: 1, 2'
-        - 'w.witcover-85-days 53: ?'
+        - 'w.witcover-85-days 53: 1'
     tags: [name:unruh-jesse-m, name:kennedy-robert-f, name:mccarthy-eugene-j, ok:result-form, a:place:california]
     variants:
       - unit: '1'
@@ -374,7 +374,7 @@ entries:
       c: dd6ade35
       rows:
         - 'w.report-of-the-department 77, 158: 1, 2'
-        - 'w.hsca-final-report 331: ?'
+        - 'w.hsca-final-report 331: 1'
     tags: [name:ray-james-earl, name:william-bradford-huie, a:place:alabama]
   - id: cal.1968-03-03.opinion
     when: Mar. 3
@@ -420,14 +420,15 @@ entries:
     date: '1968-03-03'
     place: atlanta
     thread: king
-    c: 'Atlanta, Ebenezer. King preaches "Unfulfilled Dreams," on David and the temple: "I want you to know this morning that I am a sinner like all of God''s children."'
-    n: '[[w.branch-at-canaans-edge]], 707. To check: MLK sermon at Ebenezer Baptist Church, March 3, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 707); Carson and Holloran, eds., Knock, p. 191 ff. "You did well that it was in your heart": I Kings 8:18 (cited by [[w.branch-at-canaans-edge]], 707). Names: King.'
+    c: 'Atlanta, Ebenezer. King preaches "Unfulfilled Dreams," on David and the temple: "I want you to know this morning that I am a sinner like all of God''s children."{1} King also says, "We are constantly trying to finish that which is unfinishable," that life "is a continual story of shattered dreams," that there "is a schizophrenia ... within all of us," and that there "is a Mr. Hyde and a Dr. Jekyl in us." King: "God does not judge us by the separate incidents or the separate mistakes that we make, but by the total bent of our lives."{2}'
+    n: '[[w.branch-at-canaans-edge]], 707; [[w.garrow-fbi-and-martin-luther]], 219. To check: MLK sermon at Ebenezer Baptist Church, March 3, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 707); Carson and Holloran, eds., Knock, p. 191 ff. "You did well that it was in your heart": I Kings 8:18 (cited by [[w.branch-at-canaans-edge]], 707). Names: King.'
     src:
-      c: 0cc448aa
+      c: 792e4be4
       rows:
-        - 'w.branch-at-canaans-edge 707: all'
-        - 'via x.1968-03-03.mlk-sermon-at-ebenezer-baptist-church: all'
-        - 'via x.undated.carson-and-holloran-eds-knock-p-2: all'
+        - 'w.branch-at-canaans-edge 707: 1'
+        - 'via x.1968-03-03.mlk-sermon-at-ebenezer-baptist-church: 1'
+        - 'via x.undated.carson-and-holloran-eds-knock-p-2: 1'
+        - 'w.garrow-fbi-and-martin-luther 219: 2'
     tags: [name:king-martin-luther-jr, state:ga, city:atlanta, a:place:atlanta]
     time_range:
       - 1968-03-03T11:00Z
@@ -546,17 +547,21 @@ entries:
         - 'via x.1984.rusk-interviews-with-richard-rusk: 7, 8'
         - 'w.woods-j-william-fulbright-vietnam 171: 6'
         - 'via x.1968-03-04.notes-of-meeting-mar-4-1968: 6'
-        - 'w.berman-lyndon-johnsons-war 179–80: ?'
+        - 'w.berman-lyndon-johnsons-war 179–80: 1, 2, 3, 6'
         - 'w.woods-fulbright 481: ?'
         - 'w.bernstein-guns-or-butter 479: 1, 2, 3, 4'
-        - 'w.drea-mcnamara-clifford-and-the-2011 187: ?'
-        - 'w.drea-mcnamara-clifford-and-the-2011 223: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 187: 2, 3'
+        - 'w.drea-mcnamara-clifford-and-the-2011 223: 1, 7'
         - 'w.barrett-uncertain-warriors 129–32: 2, 3'
         - 'w.barrett-uncertain-warriors 133: 7, 8'
         - 'w.dallek-flawed-giant 509–10: 4, 7'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d104: 1, 6, 7, 8, 9, 10'
         - 'w.ambrose-nixon vol. 2, 147: 11'
         - 'w.black-richard-m-nixon 515: 11'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1989): the failings of Thieu''s government were built into the situation, the flow of American money making corruption inevitable ([[w.ambrose-nixon]], vol. 2, 147).'
     tags: [name:clifford-clark, name:westmoreland-william, name:rusk-dean, name:johnson-lyndon-b, name:nitze-paul, name:fowler-henry-h, name:wheeler-earle, ok:note-substance]
     short: Clifford's group
     variants:
@@ -598,7 +603,7 @@ entries:
         - 'https://voteview.com/rollcall/RS0900324: 2'
         - 'w.mann-walls-of-jericho 491: 1'
         - 'w.kotz-judgment-days 391: 1'
-        - 'w.bernstein-guns-or-butter 499: ?'
+        - 'w.bernstein-guns-or-butter 499: 1'
         - 'w.johnson-white-house-diary 634: ?'
     tags: [name:dirksen-everett]
     short: cloture on the substitute
@@ -616,7 +621,7 @@ entries:
     cut_from:
       '5': '4'
       '6': '4'
-    n: '[[w.sen-church-final-report-book-iii]], 21–22; [[w.sen-church-final-report-book-ii]], 71, 87–88; [[w.sen-church-final-report-book-ii]], 177; [[w.sen-church-final-report-book-ii]], 12 n.70; [[w.sen-church-final-report-book-ii]], 223 & n.81; [[w.sen-church-final-report-book-iii]], 477 n.402. Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11). [[w.branch-at-canaans-edge]], 708–9 (eighteen offices added to the twenty-three; "prevent the rise of a ''messiah''"); [[w.kotz-judgment-days]], 387 (the "messiah," King among those named); [[w.hsca-final-report]], 409; [[w.churchill-cointelpro-papers]], 108–12 (108–11 the airtel in facsimile); [[w.sen-church-final-report-book-iii]], 180; [[w.sen-church-final-report-book-iii]], 21–22. Made public: the Church Committee, *Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans*, Book III (1976). Check: Kotz dates the expansion February 1968 (386–87). Check: the House committee has 44 field offices. Check: [[w.churchill-cointelpro-papers]], 149, facsimile of May 14, 1970, has the program grow from 27 to 42 field divisions. To check: Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 6 (cited by [[w.branch-at-canaans-edge]], 708); Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 3 (cited by [[w.branch-at-canaans-edge]], 709); [[w.mcknight-last-crusade]], 96 (cited by [[w.branch-at-canaans-edge]], 709); [[w.carson-in-struggle]], 260–62 (cited by [[w.branch-at-canaans-edge]], 709); [[w.garrow-fbi-and-martin-luther]], 188 (cited by [[w.branch-at-canaans-edge]], 709); [[w.powers-secrecy-and-power]], 425–26 (cited by [[w.branch-at-canaans-edge]], 709); [[w.oreilly-racial-matters-the-fbis]], 80–86 (cited by [[w.branch-at-canaans-edge]], 709); Memorandum, FBI Headquarters to the field offices, Mar. 4, 1968 (cited by [[w.sen-church-final-report-book-iii]], 21–22). See [[cal.1967-08-25.black-nationalism]]. Names: Carmichael, Hoover, King, Malcolm X, Elijah Muhammad.'
+    n: '[[w.sen-church-final-report-book-iii]], 21–22; [[w.sen-church-final-report-book-ii]], 71, 87–88; [[w.sen-church-final-report-book-ii]], 177; [[w.sen-church-final-report-book-ii]], 12 n.70; [[w.sen-church-final-report-book-ii]], 223 & n.81; [[w.sen-church-final-report-book-iii]], 477 n.402; [[w.garrow-fbi-and-martin-luther]], 187. Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11). [[w.branch-at-canaans-edge]], 708–9 (eighteen offices added to the twenty-three; "prevent the rise of a ''messiah''"); [[w.kotz-judgment-days]], 387 (the "messiah," King among those named); [[w.hsca-final-report]], 409; [[w.churchill-cointelpro-papers]], 108–12 (108–11 the airtel in facsimile); [[w.sen-church-final-report-book-iii]], 180; [[w.sen-church-final-report-book-iii]], 21–22. Made public: the Church Committee, *Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans*, Book III (1976). Check: Kotz dates the expansion February 1968 (386–87). Check: the House committee has 44 field offices. Check: [[w.churchill-cointelpro-papers]], 149, facsimile of May 14, 1970, has the program grow from 27 to 42 field divisions. To check: Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 6 (cited by [[w.branch-at-canaans-edge]], 708); Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 3 (cited by [[w.branch-at-canaans-edge]], 709); [[w.mcknight-last-crusade]], 96 (cited by [[w.branch-at-canaans-edge]], 709); [[w.carson-in-struggle]], 260–62 (cited by [[w.branch-at-canaans-edge]], 709); [[w.powers-secrecy-and-power]], 425–26 (cited by [[w.branch-at-canaans-edge]], 709); [[w.oreilly-racial-matters-the-fbis]], 80–86 (cited by [[w.branch-at-canaans-edge]], 709); Memorandum, FBI Headquarters to the field offices, Mar. 4, 1968 (cited by [[w.sen-church-final-report-book-iii]], 21–22). See [[cal.1967-08-25.black-nationalism]]. Names: Carmichael, Hoover, King, Malcolm X, Elijah Muhammad.'
     src:
       c: ecb3d135
       rows:
@@ -635,6 +640,7 @@ entries:
         - 'w.sen-church-final-report-book-ii 12 n.70: 2'
         - 'w.sen-church-final-report-book-ii 223 & n.81: 1, 2, 3, 5, 6'
         - 'w.sen-church-final-report-book-iii 477 n.402: 1, 2, 3, 5, 6'
+        - 'w.garrow-fbi-and-martin-luther 187: 1, 2, 3, 5, 6'
     gloss:
       title: Commentary
       text:
@@ -991,9 +997,11 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 258: 2'
         - 'w.buchanan-greatest-comeback 215: 2'
         - 'w.ambrose-nixon vol. 2, 142: 1, 2, 3'
-        - 'w.aitken-nixon ch. 16 at n.7: ?'
-        - 'w.wicker-one-of-us 304: ?'
-        - 'w.black-richard-m-nixon 516: ?'
+        - 'w.aitken-nixon ch. 16 at n.7: 2'
+        - 'w.wicker-one-of-us 304: 1, 2'
+        - 'w.black-richard-m-nixon 516: 2, 3'
+        - 'via x.1968-03-06.nyt-nixon-ambrose-1968-03-06: 2, 3'
+        - 'via x.1968-03-06.new-york-times: 2, 3'
     gloss:
       title: Commentary
       text:
@@ -1111,7 +1119,7 @@ entries:
       c: 600a58ad
       rows:
         - 'w.barrett-uncertain-warriors 133–34: 1, 2, 3'
-        - 'w.dallek-flawed-giant 510–11: ?'
+        - 'w.dallek-flawed-giant 510–11: 2'
     tags: [name:johnson-lyndon-b, name:rusk-dean, a:polity:drv, a:place:hanoi]
     variants:
       - unit: '2'
@@ -1186,7 +1194,7 @@ entries:
     place: new-hampshire
     thread: elections-1968-nixon
     c: 'New Hampshire: Herbert Brownell, among others, has egged Nixon to say he would end the war; Buchanan in Washington is alarmed; the press reports a "secret plan", which Nixon repeatedly denies.{1} The adjective "secret" comes from a questioner; a UPI staffer in Boston puts the words in Nixon''s mouth, acknowledged only much later. Rockefeller asks scornfully how Nixon can keep a plan to himself "while hundreds of Americans die each week in Vietnam."{2}'
-    n: '[[w.buchanan-greatest-comeback]], 215; [[w.aitken-nixon]], ch. 16 at n.8. [[w.black-richard-m-nixon]], 516 (the "secret plan" never claimed). Names: Nixon, Brownell, Buchanan, Rockefeller.'
+    n: '[[w.buchanan-greatest-comeback]], 215; [[w.aitken-nixon]], ch. 16 at n.8. [[w.black-richard-m-nixon]], 516 (the "secret plan" never claimed). To check: [[w.parmet-richard-nixon-and-his]], 508 (cited by [[w.aitken-nixon]], ch. 16 n.8). Names: Nixon, Brownell, Buchanan, Rockefeller.'
     src:
       c: 4c193cb8
       rows:
@@ -1211,8 +1219,9 @@ entries:
     src:
       c: ffa04bd0
       rows:
-        - 'w.ambrose-nixon vol. 2, 142–43: ?'
+        - 'w.ambrose-nixon vol. 2, 142–43: 1'
         - 'w.black-richard-m-nixon 516: 2'
+        - 'via x.1968-03-06.nyt-nixon-ambrose-1968-03-06: 1'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:polity:ussr, a:polity:us]
     time_range:
       - 1968-03-05T23:00Z
@@ -1231,6 +1240,7 @@ entries:
       rows:
         - 'w.aitken-nixon ch. 16 at n.7: 1'
         - 'w.black-richard-m-nixon 516: 2'
+        - 'via x.1968-03-06.new-york-times: 1'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:polity:ussr, a:polity:rvn]
   - id: cal.1968-03-06.transition-and-staff
     when: Mar. 6
@@ -1439,7 +1449,7 @@ entries:
     src:
       c: 90ce5b1b
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 244: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 244: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 302: 2'
     tags: [polity:ussr, polity:bg, polity:pl, polity:ro, name:brezhnev-leonid, name:kosygin-aleksei, name:grechko-andrei-a, name:suslov-mikhail-a, name:zhivkov-todor, name:gomu-ka-w-adys-aw, name:ceausescu-nicolae, polity:cs, polity:ddr, polity:hu, vis:only:ussr+bg+cs+ddr+hu+pl+ro, name:puzanov, name:rusakov, ok:fields-time, a:place:sofia]
   - id: cal.1968-03-06.china-leadership
@@ -1454,7 +1464,7 @@ entries:
     src:
       c: 569d28e6
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 218: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 218: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 523: 1'
         - 'w.zhou-enlai-waijiao-huodong 522–23: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 189: 1'
@@ -1555,7 +1565,7 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 843–44: 1, 2'
         - 'w.mann-grand-delusion 583–84: 2'
         - 'via w.mann-grand-delusion 584 n.34: 2'
-        - 'w.shesol-mutual-contempt 415–16: ?'
+        - 'w.shesol-mutual-contempt 415–16: 2'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt5/pdf/GPO-CRECB-1968-pt5-2-1.pdf#page=18: 2'
         - 'w.witcover-85-days 59–60: 3, 2'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, name:fulbright-j-william, ok:note-substance, a:place:saigon, a:place:beaumont, a:place:texas]
@@ -1827,6 +1837,26 @@ entries:
     c: Élysée, de Gaulle receives Chapdelaine, Quebec's delegate general.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 7, 1968. Names: de Gaulle, Chapdelaine.'
     tags: [name:de-gaulle-charles, name:jean-chapdelaine, a:place:quebec]
+  - id: cal.1968.elections-1968-nixon-56
+    when: Mar. 7
+    date: '1968-03-07'
+    thread: elections-1968-nixon
+    c: 'Nixon, in a national radio address: "Are we to become two nations, one black, one white, poised for irrepressible conflict?" "The answer is no": only "if we can light hope" can there be peace; "we must move with both compassion and conviction to bring the American dream to the ghetto."'
+    n: '[[w.farrell-richard-nixon]], 332. To check: Nixon radio address, Mar. 7, 1968, White House Special Files, Returned, Nixon Library (cited by [[w.farrell-richard-nixon]], 636 n.). Names: Nixon.'
+    src:
+      c: 18c56c05
+      rows:
+        - 'w.farrell-richard-nixon 332: all'
+        - 'via x.1968-03-07.nixon-radio-address-mar-7-1968: A, B, C'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-03-07.intelligence
+    when: Mar. 7
+    date: '1968-03-07'
+    thread: intelligence
+    also: [king]
+    c: 'A heavily deleted CIA summary report on King, part of a stepped-up collection that early March, holds glaring errors: it has King on foreign trips in January on days he was in Atlanta, and apparently misses his early 1968 trip to Acapulco.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 294 n.23. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, ok:fields-place, a:place:atlanta, a:place:acapulco]
   - id: cal.1968-03-08.conservation
     when: Mar. 8
     date: '1968-03-08'
@@ -2029,14 +2059,15 @@ entries:
     when: Mar. 8
     date: '1968-03-08'
     thread: king-poor-peoples
-    c: 'Marian Logan, of SCLC''s board, to King, six pages, copies to the board: give up the campaign in Washington.'
-    n: '[[w.branch-at-canaans-edge]], 726. To check: Marian Logan to King, Mar. 8, 1968, SCLC Papers, King Center (cited by [[w.branch-at-canaans-edge]], 726); Marian Logan to MLK, March 8, 1968, A/SCA40f3 (cited by [[w.branch-at-canaans-edge]], 726). Names: King.'
+    c: 'Marian Logan, of SCLC''s board, to King, six pages, copies to the board: give up the campaign in Washington.{1} King presses Mrs. Logan almost daily to withdraw her objections, and she does not; nor do staff members James Bevel and Jesse Jackson give up theirs.{2}'
+    n: '[[w.branch-at-canaans-edge]], 726; [[w.garrow-fbi-and-martin-luther]], 191. To check: Marian Logan to King, Mar. 8, 1968, SCLC Papers, King Center (cited by [[w.branch-at-canaans-edge]], 726); Marian Logan to MLK, March 8, 1968, A/SCA40f3 (cited by [[w.branch-at-canaans-edge]], 726). Names: King, Marian Logan, James Bevel, Jesse Jackson.'
     src:
-      c: '91578109'
+      c: a0389c93
       rows:
-        - 'w.branch-at-canaans-edge 726: all'
-        - 'via x.1968-03-08.marian-logan-to-mlk-march-8: all'
-    tags: [name:king-martin-luther-jr, a:place:washington]
+        - 'w.branch-at-canaans-edge 726: 1'
+        - 'via x.1968-03-08.marian-logan-to-mlk-march-8: 1'
+        - 'w.garrow-fbi-and-martin-luther 191: 2'
+    tags: [name:king-martin-luther-jr, a:place:washington, name:marian-logan, name:james-bevel, name:jesse-jackson]
     time_range:
       - 1968-03-08T14:00Z
       - 1968-03-08T22:00Z
@@ -2125,7 +2156,7 @@ entries:
     thread: economy-gold
     also: [balance-of-payments]
     c: 'New York. Fowler''s advisory committee, informally, on gold and the balance of payments: Dillon, Roosa, Heller, Gordon, David Rockefeller, Bernstein, Wilde, Mayer, Bator. The tax bill a must; "unanimously opposed to an increase in the price of gold"; the pool cannot be held without arrangements the Europeans will not accept, so close it and let the market price go, with the partners, within thirty days. Heller to Walt Rostow, who reports to Johnson Mar. 9.'
-    n: '[FRUS 1964–68, VIII: International Monetary and Trade Policy, doc. 187](https://history.state.gov/historicaldocuments/frus1964-68v08/d187) (Rostow to Johnson, Mar. 9, 4:45 p.m.). Made public: FRUS 1964–68, VIII (1998). See [[cal.1968-02-14.economy-gold]]. Names: Fowler, Dillon, Roosa, Heller, Gordon, David Rockefeller, Bator, Walt Rostow, Johnson.'
+    n: '[FRUS 1964–68, VIII: International Monetary and Trade Policy, doc. 187](https://history.state.gov/historicaldocuments/frus1964-68v08/d187) (4:45 p.m.). Made public: FRUS 1964–68, VIII (1998). See [[cal.1968-02-14.economy-gold]]. Names: Fowler, Dillon, Roosa, Heller, Gordon, David Rockefeller, Bator, Walt Rostow, Johnson.'
     src:
       c: b3b25b73
       rows:
@@ -2239,8 +2270,17 @@ entries:
         - 'w.ambrose-nixon vol. 2, 143: all'
         - 'via w.ambrose-nixon II, 143 n.19: A'
         - 'via w.ambrose-nixon II, 143 n.20: C'
-        - 'w.wicker-one-of-us 304: ?'
+        - 'w.wicker-one-of-us 304: A'
+        - 'via x.1968-03-11.nyt-nixon-ambrose-1968-03-11: B'
     tags: [name:nixon-richard-m]
+  - id: cal.1968-03-08.black-nationalism
+    when: Mar. 8–21
+    date: '1968-03-08'
+    thread: black-nationalism
+    also: [king, intelligence]
+    c: 'Field offices answer the Mar. 4 counterintelligence order on SCLC: Baltimore sees Black Muslim literature at SCLC''s new office there and asks whether the link could embarrass either. Chicago says it would not trouble the Nation of Islam. Atlanta says it would be nice to tar King with the Muslims'' violent, antiwhite reputation.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 188; [[w.garrow-fbi-and-martin-luther]], 294 n.24. To check: SAC Baltimore to Director, Mar. 8, 1968; SAC Atlanta to Director, Mar. 18, 1968, 100-448006-40; SAC Chicago to Director, Mar. 21, 1968, 100-448006-39 (cited by [[w.garrow-fbi-and-martin-luther]], 188 n.24). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, ok:fields-place, a:place:baltimore, a:place:chicago, a:place:atlanta]
   - id: cal.1968-03-09.robert-kennedy
     when: Mar. 9
     date: '1968-03-09'
@@ -2567,10 +2607,8 @@ entries:
         - 'via w.mann-grand-delusion 593 n.13: 6, 7'
         - 'w.witcover-resurrection-of-richard-nixon 258: 3, 4'
         - 'w.ambrose-nixon vol. 2, 143: 6, 7, 2, 3, 4, 8, 9'
-        - 'via w.ambrose-nixon II, 144 n.22: 7'
         - 'via w.ambrose-nixon II, 143 n.18: 2'
         - 'via w.ambrose-nixon II, 143 n.20: 8'
-        - 'via w.ambrose-nixon II, 143 n.21: 9'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:new-hampshire, a:polity:rvn, a:polity:ussr, a:polity:drv, a:polity:us]
   - id: cal.1968-03-10.elections-1968-2
     when: Mar. 10
@@ -3143,9 +3181,14 @@ entries:
     date: '1968-03-11'
     place: washington
     thread: king
-    c: G. C. Moore to Sullivan, a memorandum on King, security matter, one of the lengthy monographs on him given to officials that month.
-    n: '[[w.hsca-final-report]], 437, 678 n.61. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, G. C. Moore to W. C. Sullivan, Mar. 11, 1968, Martin Luther King, Jr., security matter, file 100-106670-3526 (cited by [[w.hsca-final-report]], 437 n.61). Names: Moore, Sullivan, King. Check: the memorandum, not read; the place.'
-    tags: [name:moore-george-c, name:sullivan-william-c, name:king-martin-luther-jr]
+    c: G. C. Moore to Sullivan, a memorandum on King, security matter, one of the lengthy monographs on him given to officials that month.{1} A new twenty-one-page report, "Martin Luther King, Jr., A Current Analysis," is done by Mar. 12, goes to the President and Ramsey Clark on Mar. 14, and to State, the CIA and military offices on Mar. 19.{2}
+    n: '[[w.hsca-final-report]], 437, 678 n.61; [[w.garrow-fbi-and-martin-luther]], 186. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, G. C. Moore to W. C. Sullivan, Mar. 11, 1968, Martin Luther King, Jr., security matter, file 100-106670-3526 (cited by [[w.hsca-final-report]], 437 n.61). Names: Moore, Sullivan, King, Clark. Check: the memorandum, not read; the place.'
+    src:
+      c: 609f9144
+      rows:
+        - 'w.hsca-final-report 437, 678 n.61: 1'
+        - 'w.garrow-fbi-and-martin-luther 186: 2'
+    tags: [name:moore-george-c, name:sullivan-william-c, name:king-martin-luther-jr, name:clark-ramsey]
   - id: cal.1968-03-11.soviet-union-leadership
     when: Mar. 11
     date: '1968-03-11'
@@ -3159,12 +3202,16 @@ entries:
     when: Mar. 11
     date: '1968-03-11'
     thread: vietnam-205000
-    c: Johnson, on the eve of the New Hampshire primary, tells Westmoreland, who asks for 206,000 more troops, that at best he could send another 35,000, and is reluctant to do even that.{1} The growing strength of the antiwar movement is a major factor in his decision.{2}
+    c: Johnson, on the eve of the New Hampshire primary, tells Westmoreland, who asks for 206,000 more troops, that at best he could send another 35,000, and is reluctant to do even that.{1}
     n: '[[w.ambrose-nixon]], vol. 2, 144. Names: Johnson, Westmoreland. Check: the day, the channel and the figure.'
     src:
-      c: 7063fdf4
+      c: 2d9132cb
       rows:
-        - 'w.ambrose-nixon vol. 2, 144: 1, 2'
+        - 'w.ambrose-nixon vol. 2, 144: 1'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1989): a major factor in Johnson''s decision was the growing strength of the antiwar movement in the United States ([[w.ambrose-nixon]], vol. 2, 144).'
     tags: [name:johnson-lyndon-b, name:westmoreland-william, a:place:new-hampshire]
   - id: cal.1968-03-11.black-nationalism
     when: By Mar. 11
@@ -3205,27 +3252,27 @@ entries:
         - 'w.nixon-rn 299: 1, 2, 3'
         - 'w.chester-american-melodrama 79: 1, 3'
         - 'w.white-making-of-the-president-1969 89, 131: 1'
-        - 'w.califano-triumph-and-tragedy-of 265: ?'
+        - 'w.califano-triumph-and-tragedy-of 265: 7'
         - 'w.branch-at-canaans-edge 710: ?'
         - 'via x.1973.powers-thomas-the-warathome-1973: 1, 2, 3'
         - 'via x.1968-03.transcript-of-nine-lbj-ads-run: 1, 2, 3'
         - 'w.woods-j-william-fulbright-vietnam 172: 3'
-        - 'w.zelizer-fierce-urgency-of-now 285: ?'
+        - 'w.zelizer-fierce-urgency-of-now 285: 3, 7'
         - 'w.bernstein-guns-or-butter 484, 507: 1'
         - 'w.mann-walls-of-jericho 488: 1, 3'
-        - 'w.zaroulis-who-spoke-up 157: ?'
-        - 'w.clifford-counsel-to-the-president-2 502: ?'
-        - 'w.obrien-no-final-victories 221: ?'
+        - 'w.zaroulis-who-spoke-up 157: 7'
+        - 'w.clifford-counsel-to-the-president-2 502: 3, 7'
+        - 'w.obrien-no-final-victories 221: 3, 7'
         - 'w.witcover-resurrection-of-richard-nixon 259: 2'
         - 'w.buchanan-greatest-comeback 217: 6, 7, 8'
-        - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3, 6, 7, 8'
-        - 'w.aitken-nixon ch. 16 at nn.1, 6: ?'
+        - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3, 7'
+        - 'w.aitken-nixon ch. 16 at nn.1, 6: 2, 3'
         - 'w.farrell-richard-nixon 320: 5'
         - 'via w.ambrose-nixon II, 145 n.25: 3, 7'
         - 'via x.1968-02.nyt-feb-2-mar-13-1968: 7'
         - 'via x.1968-03-13.wp-mar-13-1968: 7'
         - 'w.wicker-one-of-us 304–6: 7, 9'
-        - 'w.black-richard-m-nixon 517: ?'
+        - 'w.black-richard-m-nixon 517: 2'
     gloss:
       title: Commentary
       text:
@@ -3421,7 +3468,7 @@ entries:
       c: c68a4d8f
       rows:
         - 'w.white-making-of-the-president-1969 147–48: 2, 3'
-        - 'w.ambrose-nixon vol. 2, 150: 1, 2, 3, 4'
+        - 'w.ambrose-nixon vol. 2, 150: 1, 4'
         - 'w.farrell-richard-nixon 634: 5'
         - 'via x.1968-03-12.white-nixon-interview-mar-12-1968: all'
     tags: [name:nixon-richard-m, name:white-theodore-h, name:johnson-lyndon-b, state:ny, city:nyc, name:rockefeller-nelson, ok:note-substance, a:place:new-york-city, a:polity:prc, a:place:oregon]
@@ -3649,7 +3696,7 @@ entries:
     thread: elections-1968
     follows:
       - cal.1968-03-12.elections-1968
-    c: Until the New Hampshire vote Johnson has not taken McCarthy's candidacy seriously, assuming that an incumbent President can ignore such a challenge.
+    c: Before New Hampshire votes, Johnson has not taken McCarthy's candidacy seriously, assuming that an incumbent President can ignore such a challenge.
     n: '[[w.black-richard-m-nixon]], 514. Names: Johnson, McCarthy.'
     tags: [name:johnson-lyndon-b, name:mccarthy-eugene-j, a:place:new-hampshire]
   - id: cal.1968-03-13.opinion
@@ -3674,8 +3721,8 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 850: 1, 2, 3, 4'
         - 'via w.schlesinger-robert-kennedy-and-his 850 n.35: 2'
-        - 'w.cq-weekly-report Aug. 16, 1968, 2187: ?'
-        - 'w.shesol-mutual-contempt 418: ?'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2187: 1, 2, 3, 4'
+        - 'w.shesol-mutual-contempt 418: 1'
         - 'w.thomas-robert-kennedy 360: 1'
         - 'w.goodwin-remembering-america 517: ?'
         - 'w.schlesinger-journals 281–82: 4'
@@ -4492,6 +4539,15 @@ entries:
     c: The FBI's Memphis office answers headquarters' memorandum of Mar. 4 on the counterintelligence program, with no mention of King or SCLC.
     n: '[[w.hsca-final-report]], 409. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, SAC Memphis to Director, Mar. 14, 1968 (MLK exhibit F-459) (cited by [[w.hsca-final-report]], 409 n.8). Names: King.'
     tags: [name:king-martin-luther-jr, city:memphis, state:tn, a:place:memphis]
+  - id: cal.1968-03-14.king-memphis
+    when: Mar. 14
+    date: '1968-03-14'
+    place: memphis
+    thread: king-memphis
+    also: [labor-disputes]
+    c: Memphis. Roy Wilkins speaks at the rally for the sanitation strikers, on a visit arranged by Jesse Turner of the NAACP. Bayard Rustin, by chance, appears too. The strike committee of Community on the Move for Equality, led by Lawson and H. Ralph Jackson, has decided to bring in national figures, the press having given the strike little helpful notice.
+    n: '[[w.garrow-fbi-and-martin-luther]], 188–89. Names: Roy Wilkins, Jesse H. Turner, Rustin, Lawson, H. Ralph Jackson.'
+    tags: [name:wilkins-roy, name:jesse-h-turner, name:rustin-bayard, name:lawson-james-m-jr, name:h-ralph-jackson, a:place:memphis]
   - id: cal.1968-03-15.open-housing-ky
     when: Mar. 15
     date: '1968-03-15'
@@ -4945,7 +5001,7 @@ entries:
         - 'via x.1968-03-17.new-york-times-march-17-1968: 1, 2, 3, 4'
         - 'w.macv-command-history-1968 1038: 1, 4'
         - 'w.zaroulis-who-spoke-up 159: ?'
-        - 'w.witcover-resurrection-of-richard-nixon 263: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 263: 2'
     tags: [name:calley-william-l-jr, name:thompson-hugh-jr, place:son-my-my-lai, a:place:quang-ngai]
     short: Mỹ Lai
     variants:
@@ -5019,7 +5075,7 @@ entries:
         - 'w.palermo-in-his-own-right 142–43: 1'
         - 'via w.palermo-in-his-own-right 142 n.55: 1'
         - 'w.chester-american-melodrama 132–34: 2'
-        - 'w.white-making-of-the-president-1969 165: ?'
+        - 'w.white-making-of-the-president-1969 165: 3'
         - 'w.witcover-85-days 85–86: ?'
     tags: [name:kennedy-edward-m, name:goodwin-richard-n, name:mccarthy-eugene-j, name:kennedy-robert-f, state:wi, a:place:green-bay, a:place:wisconsin, a:place:louisiana, a:place:florida, a:place:west-virginia]
     variants:
@@ -5439,7 +5495,6 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 145: 1'
         - 'w.farrell-richard-nixon 320: 1'
-        - 'via w.ambrose-nixon II, 146 n.28: 1'
         - 'w.black-richard-m-nixon 518: 2'
     tags: [name:nixon-richard-m, name:kennedy-robert-f, name:ehrlichman-john-d, a:place:portland, a:place:oregon]
   - id: cal.1968-03-16.soviet-union-leadership
@@ -5469,7 +5524,7 @@ entries:
     thread: robert-kennedy-campaign
     part_of: cal.1968-03-16.robert-kennedy-campaign-2
     c: In the campaign Kennedy speaks vaguely of "finishing what President Kennedy tried to do."
-    n: '[[w.black-richard-m-nixon]], 527. Black does not date the words. Names: Robert Kennedy.'
+    n: '[[w.black-richard-m-nixon]], 527. Black does not date the words. Check: the day; the book tells it of the whole campaign, not of Mar. 16. Names: Robert Kennedy.'
     tags: [name:kennedy-robert-f]
   - id: cal.1968-03-17.opinion
     when: Mar. 17
@@ -5806,7 +5861,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 143: all'
         - 'via w.ambrose-nixon II, 143 n.21: all'
-        - 'w.black-richard-m-nixon 516: ?'
+        - 'w.black-richard-m-nixon 516: A, B'
         - 'via w.black-richard-m-nixon 516 n.4: all'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1968-03-18.vietnam
@@ -5856,7 +5911,7 @@ entries:
       '7': '3'
       '8': '4'
       '9': '4'
-    n: '[[w.garrow-bearing-the-cross]], 605; [[w.branch-at-canaans-edge]], 718–20 (Lawson''s call to Los Angeles; fifteen thousand at Mason Temple; "a general work stoppage"); [[w.kotz-judgment-days]], 401 (fifteen thousand; a one-day citywide strike pledged); [[w.bernstein-guns-or-butter]], 493 (10,000 at Mason Temple); [[w.young-easy-burden]], 450 (more than ten thousand; a march promised for Mar. 22; not the general strike); [[w.report-of-the-department]], 16; [[w.hsca-final-report]], 280 (Mar. 18, the address at Mason Temple and the march set for Friday, Mar. 22; not the general stoppage''s words). Check: the House committee, 280, gives 17,000 present. To check: [[w.beifuss-at-the-river-i]]; [[w.honey-going-down-jericho-road]]; King, "Address at Mason Temple," Mar. 18, 1968, King Papers, King Center; *Memphis Commercial Appeal*, Mar. 19, 1968, at 15; *Memphis Press-Scimitar*, Mar. 19, 1968, at 17 (cited by [[w.garrow-bearing-the-cross]], 605 n.34); Wiretap transcript of telephone call between Stanley Levison and William Rutherford, 4:15 p.m., March 23, 1968, FLNY-9-1618a (cited by [[w.branch-at-canaans-edge]], 718); Int; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 16). James Lawson, Nov. 9, 1983 (Branch) (cited by [[w.branch-at-canaans-edge]], 718); Blackside, Inc., Eyes on the Prize II—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967—68)" (cited by [[w.branch-at-canaans-edge]], 718); James Lawson oral history, July 1, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 718); itinerary for MLK and Andrew Young, March 14–18, 1968, A/SC48f12 (cited by [[w.branch-at-canaans-edge]], 718); [[w.fairclough-to-redeem-the-soul]], 371 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–17 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–18 (cited by [[w.branch-at-canaans-edge]], 718); [[w.young-easy-burden]], 450 (cited by [[w.branch-at-canaans-edge]], 718); Goulden, *Atheneum, 1982.* (n.d.), 173 (cited by [[w.branch-at-canaans-edge]], 718); SAC, Memphis, to Director, March 19, 1968, FK-NR (cited by [[w.branch-at-canaans-edge]], 718); MLK address at Mason Temple, March 18, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 719); [[w.garrow-fbi-and-martin-luther]], 189 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 18, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/18/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 720). See [[cal.1968-02-12.king]]. The range is the evening: Lawson meets King''s plane "that evening" (Branch, 718). Names: King, Lawson, Martin Luther King.'
+    n: '[[w.garrow-bearing-the-cross]], 605; [[w.branch-at-canaans-edge]], 718–20 (Lawson''s call to Los Angeles; fifteen thousand at Mason Temple; "a general work stoppage"); [[w.kotz-judgment-days]], 401 (fifteen thousand; a one-day citywide strike pledged); [[w.bernstein-guns-or-butter]], 493 (10,000 at Mason Temple); [[w.young-easy-burden]], 450 (more than ten thousand; a march promised for Mar. 22; not the general strike); [[w.report-of-the-department]], 16; [[w.hsca-final-report]], 280 (Mar. 18, the address at Mason Temple and the march set for Friday, Mar. 22; not the general stoppage''s words); [[w.garrow-fbi-and-martin-luther]], 189. Check: the House committee, 280, gives 17,000 present. To check: [[w.beifuss-at-the-river-i]]; [[w.honey-going-down-jericho-road]]; King, "Address at Mason Temple," Mar. 18, 1968, King Papers, King Center; *Memphis Commercial Appeal*, Mar. 19, 1968, at 15; *Memphis Press-Scimitar*, Mar. 19, 1968, at 17 (cited by [[w.garrow-bearing-the-cross]], 605 n.34); Wiretap transcript of telephone call between Stanley Levison and William Rutherford, 4:15 p.m., March 23, 1968, FLNY-9-1618a (cited by [[w.branch-at-canaans-edge]], 718); Int; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 16). James Lawson, Nov. 9, 1983 (Branch) (cited by [[w.branch-at-canaans-edge]], 718); Blackside, Inc., Eyes on the Prize II—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967—68)" (cited by [[w.branch-at-canaans-edge]], 718); James Lawson oral history, July 1, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 718); itinerary for MLK and Andrew Young, March 14–18, 1968, A/SC48f12 (cited by [[w.branch-at-canaans-edge]], 718); [[w.fairclough-to-redeem-the-soul]], 371 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–17 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–18 (cited by [[w.branch-at-canaans-edge]], 718); [[w.young-easy-burden]], 450 (cited by [[w.branch-at-canaans-edge]], 718); Goulden, *Atheneum, 1982.* (n.d.), 173 (cited by [[w.branch-at-canaans-edge]], 718); SAC, Memphis, to Director, March 19, 1968, FK-NR (cited by [[w.branch-at-canaans-edge]], 718); MLK address at Mason Temple, March 18, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 719); [[w.garrow-fbi-and-martin-luther]], 189 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 18, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/18/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 720). See [[cal.1968-02-12.king]]. The range is the evening: Lawson meets King''s plane "that evening" (Branch, 718). Names: King, Lawson, Martin Luther King.'
     src:
       c: 0c984ca2
       rows:
@@ -5874,10 +5929,11 @@ entries:
         - 'via x.1968-03-18.mlk-address-at-mason-temple-march: 1, 2'
         - 'via x.1968-03-18.new-york-times-march-18-1968-2: 1, 2'
         - 'w.kotz-judgment-days 401: 1'
-        - 'w.bernstein-guns-or-butter 493: ?'
+        - 'w.bernstein-guns-or-butter 493: 2'
         - 'w.young-easy-burden 450: 1, 2'
         - 'w.branch-at-canaans-edge 718–20: 6, 7, 8, 9'
         - 'w.report-of-the-department 16: 5'
+        - 'w.garrow-fbi-and-martin-luther 189: 1, 2, 6, 7, 8, 9, 5'
     tags: [name:king-martin-luther-jr, state:tn, city:memphis, name:lawson-james-m-jr, ok:note-substance, a:place:memphis]
     time_range:
       - 1968-03-19T01:00Z
@@ -6226,6 +6282,16 @@ entries:
     c: King had agreed to come to Memphis to discourage further violence, rearranging his schedule, and sees the garbage workers as epitomizing the problems of the American poor.
     n: '[[w.hsca-final-report]], 280. Names: King.'
     tags: [name:king-martin-luther-jr, city:memphis, state:tn, a:place:memphis]
+  - id: cal.1968-03-18.king-memphis-2
+    when: Mar. 18
+    date: '1968-03-18'
+    place: memphis
+    thread: king-memphis
+    follows:
+      - cal.1968-03-18.king
+    c: Memphis. After the rally King and his aides, with Judge Benjamin Hooks and the Rev. Samuel Kyles, talk at the Lorraine Motel of the Memphis movement and the Poor People's Campaign, King giving his dilemma whether to go ahead with it. A girls' choir staying there sings to King. FBI agents Lawrence and Lowe have been in the audience.
+    n: '[[w.garrow-fbi-and-martin-luther]], 189. The order: after [[cal.1968-03-18.king]], [[w.garrow-fbi-and-martin-luther]], 189. Names: Martin Luther King, Benjamin Hooks, Billy Kyles, William H. Lawrence, Howell S. Lowe.'
+    tags: [name:king-martin-luther-jr, name:ben-f-hooks, name:billy-kyles, name:william-h-lawrence, name:howell-s-lowe, a:place:memphis]
   - id: cal.1968-03-19.students
     when: Mar. 19–23
     date: '1968-03-19'
@@ -6420,7 +6486,7 @@ entries:
       rows:
         - 'w.shesol-mutual-contempt 428: 1, 2'
         - 'via x.1968-03-19.obrien-to-johnson-loyalty-oaths: 1, 2'
-        - 'w.obrien-no-final-victories 222–23: ?'
+        - 'w.obrien-no-final-victories 222–23: 1'
     tags: [name:obrien-lawrence-f, name:johnson-lyndon-b, name:rowe-james-h-jr, name:mcpherson-harry, name:kennedy-robert-f, a:place:washington]
     time_range:
       - 1968-03-19T14:00Z
@@ -6790,11 +6856,11 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1968/03/22/issue.html: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d149: 1, 2, 3, 4, 5'
         - 'w.nixon-rn 299–300: 3, 4, 5'
-        - 'w.cq-weekly-report Aug. 16, 1968, 2187: ?'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2187: 2'
         - 'w.chester-american-melodrama 222–23: 1, 2, 5'
         - 'w.kabaservice-rule-and-ruin 236: 2, 3, 5'
         - 'w.smith-on-his-own-terms 517: 2, 3, 5'
-        - 'w.witcover-85-days 109: ?'
+        - 'w.witcover-85-days 109: 2'
         - 'w.white-making-of-the-president-1969 231: 1, 2, 6'
         - 'w.witcover-resurrection-of-richard-nixon 264–66: 2, 14, 15, 8'
         - 'w.buchanan-greatest-comeback plates after 120, 223–24: 9, 12, 13'
@@ -6872,7 +6938,7 @@ entries:
         - 'via w.palermo-in-his-own-right 172 n.55: 2'
         - 'w.shesol-mutual-contempt 425: ?'
         - 'w.witcover-85-days 109: ?'
-        - 'w.witcover-resurrection-of-richard-nixon 268: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 268: 1'
     tags: [name:kennedy-robert-f, name:wallace-lurleen-b, state:al, a:place:tuscaloosa, a:place:alabama, a:place:new-york-city, a:place:chicago, a:place:boston]
   - id: cal.1968-03-21.robert-kennedy-3
     when: Mar. 21
@@ -7092,7 +7158,6 @@ entries:
       rows:
         - 'w.witcover-white-knight 5, 7, 10: 1'
         - 'w.ambrose-nixon vol. 2, 145, 146: 1, 2, 3'
-        - 'via w.ambrose-nixon II, 146 n.30: 3'
         - 'w.black-richard-m-nixon 518: 2, 3'
         - 'via w.black-richard-m-nixon 519 n.7: 1, 2'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:mccall-tom, name:alice-fringer, state:md, a:place:oregon]
@@ -7405,13 +7470,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.branch-at-canaans-edge]], 722; [[w.report-of-the-department]], 17; [[w.hsca-final-report]], 280 (the snowstorm puts the march off to Thursday, Mar. 28); [[w.hsca-final-report]], 280. To check: [[w.beifuss-at-the-river-i]], 203–4 (cited by [[w.branch-at-canaans-edge]], 722); [[w.beifuss-at-the-river-i]], 203–04 (cited by [[w.branch-at-canaans-edge]], 722); [[w.garrow-fbi-and-martin-luther]], 191 (cited by [[w.branch-at-canaans-edge]], 722); [[w.mcknight-last-crusade]], 52 (cited by [[w.branch-at-canaans-edge]], 722); FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17). See [[cal.1968-03-18.king]]. Names: Lawson, King, Loeb.'
+    n: '[[w.branch-at-canaans-edge]], 722; [[w.report-of-the-department]], 17; [[w.hsca-final-report]], 280 (the snowstorm puts the march off to Thursday, Mar. 28); [[w.hsca-final-report]], 280; [[w.garrow-fbi-and-martin-luther]], 191. Check: [[w.garrow-fbi-and-martin-luther]], 191, has a foot of snow. To check: [[w.beifuss-at-the-river-i]], 203–4 (cited by [[w.branch-at-canaans-edge]], 722); [[w.beifuss-at-the-river-i]], 203–04 (cited by [[w.branch-at-canaans-edge]], 722); [[w.mcknight-last-crusade]], 52 (cited by [[w.branch-at-canaans-edge]], 722); FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17). See [[cal.1968-03-18.king]]. Names: Lawson, King, Loeb.'
     src:
       c: 6c245c5d
       rows:
         - 'w.branch-at-canaans-edge 722: 2, 3'
         - 'w.report-of-the-department 17: 2'
         - 'w.hsca-final-report 280: 4'
+        - 'w.garrow-fbi-and-martin-luther 191: 2, 3, 4'
     tags: [name:lawson-james-m-jr, name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis, name:loeb-henry]
   - id: cal.1968-03-22.elections-1968-2
     when: Mar. 22
@@ -7526,7 +7592,7 @@ entries:
     src:
       c: 0ed35563
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 246–47: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 246–47: 1, 2'
         - 'w.schattenberg-brezhnev 273–74: 1'
         - 'w.khoo-collateral-damage 47: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 300: 3'
@@ -8066,6 +8132,15 @@ entries:
     c: The Politburo resolves to send party officials down to the district committees an information paper, "On the events in Czechoslovakia"; further ones follow May 7, June 18, July 27, Aug. 8 and 30 and Sept. 5.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 347 n.158 (the editors). Made public: 2016. Check: the place.'
     tags: [polity:ussr, polity:cs, vis:only:ussr, a:polity:cs]
+  - id: cal.1968-03-23.black-nationalism
+    when: Mar. 23
+    date: '1968-03-23'
+    place: detroit
+    thread: black-nationalism
+    also: [king-poor-peoples, intelligence]
+    c: 'The FBI''s Detroit office proposes to hinder the city''s Poor People''s Campaign contingent: an agent posing as a supporter would promise the buses, then vanish.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 188; [[w.garrow-fbi-and-martin-luther]], 294 n.24. To check: SAC Detroit to Director, "COINTELPRO, BNHG, RI," Mar. 23, 1968, 100-448006-84; Director to SAC Detroit, Apr. 4, 1968 (cited by [[w.garrow-fbi-and-martin-luther]], 188 n.24).'
+    tags: [a:place:detroit]
   - id: cal.1968-03-24.middle-east
     when: Mar. 24
     date: '1968-03-24'
@@ -8101,7 +8176,7 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 863–64: 1'
         - 'w.white-making-of-the-president-1969 167: 1'
-        - 'w.shesol-mutual-contempt 425: ?'
+        - 'w.shesol-mutual-contempt 425: 1'
         - 'w.thomas-robert-kennedy 364: 1'
         - 'w.witcover-85-days 115–16: 1, 2'
         - 'w.witcover-85-days 118: 3'
@@ -8133,7 +8208,7 @@ entries:
       rows:
         - 'w.westmoreland-soldier-reports 358–59: 1, 2'
         - 'w.westmoreland-soldier-reports 361: 1, 3'
-        - 'w.drea-mcnamara-clifford-and-the-2011 188: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 188: 1, 2, 3'
     tags: [name:wheeler-earle, name:westmoreland-william, name:johnson-lyndon-b, name:mcnamara-robert-s, a:place:clark-air-base, a:polity:ph, a:polity:rvn]
     time_range:
       - 1968-03-24T01:00Z
@@ -8189,15 +8264,16 @@ entries:
     thread: king
     follows:
       - cal.1968-03-24.congress-powell
-    c: 'Harlem. King preaches at the installation of Wyatt Tee Walker at his new church. To Powell''s "nonviolent protest is dead": "I think it is just arriving."'
-    n: '[[w.branch-at-canaans-edge]], 723–24. To check: [[w.garrow-bearing-the-cross]], 608 (cited by [[w.branch-at-canaans-edge]], 723); Int. Wyatt Tee Walker, Aug. 20, 1984 (Branch) (cited by [[w.branch-at-canaans-edge]], 723); Dora McDonald to Wyatt Tee Walker, Dec. 6, 1967, A/K P36f4 (cited by [[w.branch-at-canaans-edge]], 723); [*New York Times*, March 25, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/25/issue.html), at 46 (cited by [[w.branch-at-canaans-edge]], 724). See [[cal.1968-03-24.congress-powell]]. Names: King, Powell.'
+    c: 'Harlem. King preaches at the installation of Wyatt Tee Walker at his new church. To Powell''s "nonviolent protest is dead": "I think it is just arriving."{1} The sermon, "A Knock at Midnight," closes on the refrain that God "promised never to leave me, never to leave me alone."{2}'
+    n: '[[w.branch-at-canaans-edge]], 723–24; [[w.garrow-fbi-and-martin-luther]], 218. To check: [[w.garrow-bearing-the-cross]], 608 (cited by [[w.branch-at-canaans-edge]], 723); Int. Wyatt Tee Walker, Aug. 20, 1984 (Branch) (cited by [[w.branch-at-canaans-edge]], 723); Dora McDonald to Wyatt Tee Walker, Dec. 6, 1967, A/K P36f4 (cited by [[w.branch-at-canaans-edge]], 723); [*New York Times*, March 25, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/25/issue.html), at 46 (cited by [[w.branch-at-canaans-edge]], 724). See [[cal.1968-03-24.congress-powell]]. Names: King, Powell.'
     src:
-      c: 84a6e113
+      c: bd983220
       rows:
-        - 'w.branch-at-canaans-edge 723–24: all'
-        - 'via x.1984-08-20.int-wyatt-tee-walker-aug-20: all'
-        - 'via x.1967-12-06.dora-mcdonald-to-wyatt-tee-walker: all'
-        - 'via x.1968-03-25.new-york-times-march-25-1968-2: all'
+        - 'w.branch-at-canaans-edge 723–24: 1'
+        - 'via x.1984-08-20.int-wyatt-tee-walker-aug-20: 1'
+        - 'via x.1967-12-06.dora-mcdonald-to-wyatt-tee-walker: 1'
+        - 'via x.1968-03-25.new-york-times-march-25-1968-2: 1'
+        - 'w.garrow-fbi-and-martin-luther 218: 2'
     tags: [name:king-martin-luther-jr, name:powell-adam-clayton-jr, state:ny, city:nyc, a:place:harlem]
   - id: cal.1968-03-24.economy-surcharge
     when: Mar. 24
@@ -8385,7 +8461,7 @@ entries:
       c: f2ecbdce
       rows:
         - 'w.gaulle-discours-et-messages-5 March 24, 1968, opening of the Lyon fair, and 1968 n.12, n.13: 1, 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 23–24, 1968: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 23–24, 1968: 1'
     tags: [name:de-gaulle-charles, name:louis-pradel, name:pinay-antoine, a:place:lyon, a:place:mediterranean, a:place:rhine]
   - id: cal.1968-03-24.france-2
     when: Mar. 24
@@ -8649,10 +8725,10 @@ entries:
       c: 71c27c2e
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Mar. 25, 1968: 1'
-        - 'w.yang-jisheng-tiandi-fanfu I, 448: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 448: 1'
         - 'via x.1984-10.nie-rongzhen-several-questions-concerning-lin-biao: ?'
-        - 'w.chen-yi-nianpu 1201: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 163: ?'
+        - 'w.chen-yi-nianpu 1201: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 163: 1'
         - 'w.zhu-de-nianpu-xinbian III, 1965: 2'
         - 'w.teiwes-tragedy-of-lin-biao 102: 3'
     tags: [polity:prc, name:mao-zedong, name:lin-biao, name:huang-yongsheng, name:wu-faxian, name:ye-qun, name:li-zuopeng, name:qiu-huizuo, vis:only:prc, a:place:peking]
@@ -8785,7 +8861,7 @@ entries:
     thread: king
     also: [black-nationalism, king-poor-peoples]
     c: 'The FBI''s Mobile office proposes to use an unwitting Selma minister somewhat hostile to King: an anonymous letter saying King uses Blacks for personal aggrandizement, that marchers would be left without food or shelter and that there might be violence, a copy to the *Selma Times Journal*, with a suggestion that it interview him.'
-    n: '[[w.hsca-final-report]], 413–14; [[w.sen-church-final-report-book-iii]], 181. Made public: [[w.hsca-final-report]] (1979). Check: Book III, 181, says the Bureau approved the plan Mar. 25 and that no indication shows the letter mailed; its n.444 cites the Mobile memorandum of Mar. 25 and the Director''s of Apr. 2. To check: FBI airtel, SAC Mobile to Director, Mar. 25, 1968, racial intelligence, file 100-448006-63 (cited by [[w.hsca-final-report]], 413 n.29). Names: King.'
+    n: '[[w.hsca-final-report]], 413–14; [[w.sen-church-final-report-book-iii]], 181; [[w.garrow-fbi-and-martin-luther]], 188. Made public: [[w.hsca-final-report]] (1979). Check: Book III, 181, says the Bureau approved the plan Mar. 25 and that no indication shows the letter mailed; its n.444 cites the Mobile memorandum of Mar. 25 and the Director''s of Apr. 2. To check: FBI airtel, SAC Mobile to Director, Mar. 25, 1968, racial intelligence, file 100-448006-63 (cited by [[w.hsca-final-report]], 413 n.29). Names: King.'
     tags: [name:king-martin-luther-jr, state:al, a:place:mobile, a:place:selma]
   - id: cal.1968-03-26.economy
     when: Mar. 26
@@ -8801,7 +8877,7 @@ entries:
         - 'https://voteview.com/rollcall/RS0900369: 3'
         - 'https://voteview.com/rollcall/RS0900368: 4'
         - 'w.zelizer-taxing-america 273: 2'
-        - 'w.bernstein-guns-or-butter 374: ?'
+        - 'w.bernstein-guns-or-butter 374: 2'
     tags: [name:smathers-george-a, name:williams-john-j]
     time_range:
       - 1968-03-26T17:00Z
@@ -9497,7 +9573,7 @@ entries:
     date: '1968-03-27'
     thread: elections-1968-nixon
     c: 'Nixon''s headquarters announces a nationwide radio talk on Vietnam for Mar. 31. Asked whether he would wait for the nomination to say how he would end the war, Nixon: no "gimmicks or secret plans"; "If I had any way to end the war, I would pass it on to President Johnson." After a speech in Milwaukee, Mar. 28, to New York, two days with his writers on the talk.{1} With his writers he weighs a speech to pull him back to "a less vulnerable posture": political and diplomatic energy turned to a settlement, above all by persuading the Soviet Union that a continued war is against its interest in detente; some strategists would have him seem less rigid on the war.{2} After the Milwaukee speech Nixon works with Price, Safire and Whalen on the text: a unified command of South Vietnamese and American forces is considered and dropped; it presses the air and sea war, cuts "search and destroy" missions and uses diplomacy and promises to the Soviets and Chinese toward an honorable end.{3}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 274–75; [[w.ambrose-nixon]], vol. 2, 146–47. Names: Nixon, Johnson, Price, Safire, Whalen.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 274–75; [[w.ambrose-nixon]], vol. 2, 146–47. To check: [[w.safire-before-the-fall]], 47–48 (cited by [[w.ambrose-nixon]], II, 147 n.31). Names: Nixon, Johnson, Price, Safire, Whalen.'
     src:
       c: f8c11c18
       rows:
@@ -9624,13 +9700,13 @@ entries:
     also: [civil-disorders]
     follows:
       - cal.1968-03-28.king-memphis-5
-    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets;{5} the police with clubs, tear gas and Mace; a youth of sixteen shot dead by a policeman;{6} some sixty hurt and nearly three hundred arrested (Check the counts); Ellington sends the Guard; Loeb a curfew.{3} King, led away, says he will lead another march.{4} His hours in the march and the day's toll.{8}
+    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets;{5} the police with clubs, tear gas and Mace; a youth of sixteen shot dead by a policeman;{6} some sixty hurt and nearly three hundred arrested (Check the counts); Ellington sends the Guard; Loeb a curfew.{3} King, led away, says he will lead another march.{4}
     cut_from:
       '5': '2'
       '6': '2'
-    n: '[*New York Times*, Mar. 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html). [[w.garrow-bearing-the-cross]], 609–11 (the march, the windows and the looting on Beale, the police, a young man shot dead, King led away); [[w.branch-at-canaans-edge]], 730–34 (I AM A MAN; King taken to the Rivermont; a youth of sixteen killed; the legislature''s emergency, 3,800 Guardsmen; King to Levison, of calling off the campaign); [[w.kotz-judgment-days]], 401–02 (from Clayborn Temple, more than five thousand; the sticks through the windows; King to the Holiday Inn Rivermont under motorcycle escort; the Invaders; Larry Payne killed, 3,500 Guardsmen, 150 fires, 300 arrested); [[w.bernstein-guns-or-butter]], 493 (the Invaders; one youth dead, 60 clubbed, almost 300 arrested; a curfew); [[w.young-easy-burden]], 451–55 (Young in Washington; the march as he pieced it together later: some twenty thousand at Clayborn Temple); [[w.report-of-the-department]], 17–18; [[w.hsca-final-report]], 280 (the march from Clayborn Temple, the windows on Beale, King led away, tear gas, the youth killed, sixty hurt, curfew and the Guard); [[w.hsca-final-report]], 289 (the march ends in a riot); [[w.hsca-final-report]], 411. The order: after [[cal.1968-03-28.king-memphis-5]], [[w.hsca-final-report]], 412 (the report one or two hours before the march). To check: *Memphis Commercial Appeal*, Mar. 29, 1968, at 1, 10, 25; *Washington Post*, Mar. 31, 1968, at A1; James Turner to Stephen Pollak, "Memphis Disturbance . . .," Apr. 1, 1968, Civil Rights Division, 144-72-658; FBI file 157-9146-45, 47, Mar. 29, 1968 (cited by [[w.garrow-bearing-the-cross]], 610 n.40); [[w.beifuss-at-the-river-i]], 211–42 (cited by [[w.branch-at-canaans-edge]], 730); [[w.garrow-fbi-and-martin-luther]], 191–93 (cited by [[w.branch-at-canaans-edge]], 730); [[w.frank-american-death]], 22–27 (cited by [[w.branch-at-canaans-edge]], 730); [[w.mcknight-last-crusade]], 53–55 (cited by [[w.branch-at-canaans-edge]], 730); [[w.fairclough-to-redeem-the-soul]], 372–75 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Commercial Appeal*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); *Atlanta Constitution*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Tri-State Defender*, April 6, 1968, at 1, 12 (cited by [[w.branch-at-canaans-edge]], 730, 733); [[w.honey-black-workers-remember]], 307–8 (cited by [[w.branch-at-canaans-edge]], 730); Goulden, *Atheneum, 1982.* (n.d.), 174 (cited by [[w.branch-at-canaans-edge]], 730); [[w.bailey-mine-eyes-have-seen]], 80–81 (cited by [[w.branch-at-canaans-edge]], 730); David Caywood oral history, May 20, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 731); "Day''s Log of Police Calls," MCA, March 29, 1968, p. 25 (cited by [[w.branch-at-canaans-edge]], 731); [[w.abernathy-and-the-walls-came]], 417–18 (cited by [[w.branch-at-canaans-edge]], 731); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, pp. 15—16 (cited by [[w.branch-at-canaans-edge]], 731); *Memphis Commercial Appeal*, March 29, 1968, at 25 (cited by [[w.branch-at-canaans-edge]], 732); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 29 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 66 (cited by [[w.branch-at-canaans-edge]], 732); Lux testimony in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17–18). No. C-68-80, April 4, 1968, p. 106, transcript courtesy of Charles F.Newman (cited by [[w.branch-at-canaans-edge]], 732); Stokes, *Report* (n.d.), 361–62 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 60–61 (cited by [[w.branch-at-canaans-edge]], 732); SAC, Memphis, to Director, 12:56 a.m., March 29, 1968, FBI File 157-1094, Serial 1405 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 68–69 (cited by [[w.branch-at-canaans-edge]], 733); Garrow, Bearing, p611 (cited by [[w.branch-at-canaans-edge]], 733); [[w.frank-american-death]], 27–29 (cited by [[w.branch-at-canaans-edge]], 733); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, p. 16 (cited by [[w.branch-at-canaans-edge]], 733); Wiretap transcript of telephone call between Stanley Levison and Andrew Young, 8:10 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); Wiretap transcript of telephone call between MLK and Stanley Levison, 9:15 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); New York LHM dated March 29, 1968, FK-3272 (cited by [[w.branch-at-canaans-edge]], 734). Check: [[w.garrow-bearing-the-cross]], 611, 613, has the second march resolved that night at the Holiday Inn Rivermont and announced at King''s press conference, Mar. 29. See [[cal.1968-03-18.king]]. Names: King, Ellington, Loeb.'
+    n: '[*New York Times*, Mar. 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html). [[w.garrow-bearing-the-cross]], 609–11 (the march, the windows and the looting on Beale, the police, a young man shot dead, King led away); [[w.branch-at-canaans-edge]], 730–34 (I AM A MAN; King taken to the Rivermont; a youth of sixteen killed; the legislature''s emergency, 3,800 Guardsmen; King to Levison, of calling off the campaign); [[w.kotz-judgment-days]], 401–02 (from Clayborn Temple, more than five thousand; the sticks through the windows; King to the Holiday Inn Rivermont under motorcycle escort; the Invaders; Larry Payne killed, 3,500 Guardsmen, 150 fires, 300 arrested); [[w.bernstein-guns-or-butter]], 493 (the Invaders; one youth dead, 60 clubbed, almost 300 arrested; a curfew); [[w.young-easy-burden]], 451–55 (Young in Washington; the march as he pieced it together later: some twenty thousand at Clayborn Temple); [[w.report-of-the-department]], 17–18; [[w.hsca-final-report]], 280 (the march from Clayborn Temple, the windows on Beale, King led away, tear gas, the youth killed, sixty hurt, curfew and the Guard); [[w.hsca-final-report]], 289 (the march ends in a riot); [[w.hsca-final-report]], 411. The order: after [[cal.1968-03-28.king-memphis-5]], [[w.hsca-final-report]], 412 (the report one or two hours before the march). To check: *Memphis Commercial Appeal*, Mar. 29, 1968, at 1, 10, 25; *Washington Post*, Mar. 31, 1968, at A1; James Turner to Stephen Pollak, "Memphis Disturbance . . .," Apr. 1, 1968, Civil Rights Division, 144-72-658; FBI file 157-9146-45, 47, Mar. 29, 1968 (cited by [[w.garrow-bearing-the-cross]], 610 n.40); [[w.beifuss-at-the-river-i]], 211–42 (cited by [[w.branch-at-canaans-edge]], 730); [[w.frank-american-death]], 22–27 (cited by [[w.branch-at-canaans-edge]], 730); [[w.mcknight-last-crusade]], 53–55 (cited by [[w.branch-at-canaans-edge]], 730); [[w.fairclough-to-redeem-the-soul]], 372–75 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Commercial Appeal*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); *Atlanta Constitution*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Tri-State Defender*, April 6, 1968, at 1, 12 (cited by [[w.branch-at-canaans-edge]], 730, 733); [[w.honey-black-workers-remember]], 307–8 (cited by [[w.branch-at-canaans-edge]], 730); Goulden, *Atheneum, 1982.* (n.d.), 174 (cited by [[w.branch-at-canaans-edge]], 730); [[w.bailey-mine-eyes-have-seen]], 80–81 (cited by [[w.branch-at-canaans-edge]], 730); David Caywood oral history, May 20, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 731); "Day''s Log of Police Calls," MCA, March 29, 1968, p. 25 (cited by [[w.branch-at-canaans-edge]], 731); [[w.abernathy-and-the-walls-came]], 417–18 (cited by [[w.branch-at-canaans-edge]], 731); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, pp. 15—16 (cited by [[w.branch-at-canaans-edge]], 731); *Memphis Commercial Appeal*, March 29, 1968, at 25 (cited by [[w.branch-at-canaans-edge]], 732); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 29 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 66 (cited by [[w.branch-at-canaans-edge]], 732); Lux testimony in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17–18). No. C-68-80, April 4, 1968, p. 106, transcript courtesy of Charles F.Newman (cited by [[w.branch-at-canaans-edge]], 732); Stokes, *Report* (n.d.), 361–62 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 60–61 (cited by [[w.branch-at-canaans-edge]], 732); SAC, Memphis, to Director, 12:56 a.m., March 29, 1968, FBI File 157-1094, Serial 1405 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 68–69 (cited by [[w.branch-at-canaans-edge]], 733); Garrow, Bearing, p611 (cited by [[w.branch-at-canaans-edge]], 733); [[w.frank-american-death]], 27–29 (cited by [[w.branch-at-canaans-edge]], 733); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, p. 16 (cited by [[w.branch-at-canaans-edge]], 733); Wiretap transcript of telephone call between Stanley Levison and Andrew Young, 8:10 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); Wiretap transcript of telephone call between MLK and Stanley Levison, 9:15 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); New York LHM dated March 29, 1968, FK-3272 (cited by [[w.branch-at-canaans-edge]], 734). Check: [[w.garrow-bearing-the-cross]], 611, 613, has the second march resolved that night at the Holiday Inn Rivermont and announced at King''s press conference, Mar. 29. See [[cal.1968-03-18.king]]. Names: King, Ellington, Loeb, Bernard Lee, M. E. Nichols.'
     src:
-      c: 00190e4c
+      c: 98380fcc
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html: 1, 5, 6, 3, 4'
         - 'w.garrow-bearing-the-cross 609–11: 5, 6, 4'
@@ -9663,12 +9739,22 @@ entries:
         - 'w.young-easy-burden 451–55: 1, 5, 6, 4'
         - 'w.report-of-the-department 17–18: 1, 5'
         - 'w.hsca-final-report 289: ?'
-        - 'w.hsca-final-report 411: 1, 5, 6, 3, 4, 8'
+        - 'w.hsca-final-report 411: 1, 5, 6, 3, 4'
     gloss:
       title: Commentary
       text:
         - 'HSCA (1979): Jesse Jackson and Andrew Young told the committee that King would not have returned to Memphis had the march been peaceful ([[w.hsca-final-report]], 281).'
-    tags: [name:king-martin-luther-jr, name:ellington-buford, name:loeb-henry, state:tn, city:memphis, a:place:memphis]
+    tags: [name:king-martin-luther-jr, name:ellington-buford, name:loeb-henry, state:tn, city:memphis, a:place:memphis, name:bernard-lee, name:m-e-nichols]
+  - id: cal.1968-03-28.king-memphis-8
+    when: Mar. 28
+    date: '1968-03-28'
+    place: memphis
+    thread: king-memphis
+    also: [civil-disorders]
+    part_of: cal.1968-03-28.king-memphis
+    c: Memphis. As the march breaks up, Bernard Lee flags down a white Pontiac driven by two Negro women, with King and Abernathy aboard, and Police Lieutenant M. E. Nichols leads it to the Holiday Inn Rivermont, after Abernathy proposes the Sheraton Peabody, back across the disorder, and King the Lorraine, also the wrong way. The flight home that evening is cancelled. King fears the press will use the violence against the Washington protests.
+    n: '[[w.garrow-fbi-and-martin-luther]], 192–93. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, Abernathy, Bernard Lee, M. E. Nichols.'
+    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, a:place:memphis, a:place:pontiac, a:place:washington]
   - id: cal.1968-03-28.students-los-angeles
     when: Mar. 28
     date: '1968-03-28'
@@ -9691,14 +9777,15 @@ entries:
     also: [king-memphis, king-poor-peoples]
     follows:
       - cal.1968-03-28.king-memphis
-    c: King, from Memphis, on the march with Hosea Williams in Atlanta.{1} Williams tells Jim Harrison, SCLC's comptroller and a paid FBI informant; Harrison tells his control agent. FBI headquarters orders full information on King's part in the march, for leaks to cooperative reporters against the Poor People's Campaign.{2}
-    n: '[[w.garrow-bearing-the-cross]], 611. Order: on the march, from Memphis. To check: FBI file 157-9146-38, 1390, and Memphis file 157-1092-167, 168, Mar. 28, 1968; 157-1092-173, Mar. 29, 1968, FBI file 157-9146; Memphis 157–1092 (cited by [[w.garrow-bearing-the-cross]], 611 n.41). See [[cal.1968-03-28.king-memphis]]. Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: King, Williams.'
+    c: King, from Memphis, on the march with Hosea Williams in Atlanta.{1} Williams tells Jim Harrison, SCLC's comptroller and a paid FBI informant; Harrison tells his control agent. FBI headquarters orders full information on King's part in the march, for leaks to cooperative reporters against the Poor People's Campaign.{2} Williams says Lee and Abernathy report King extremely dejected and certain the disruption was planned by black elements hostile to King. About 4:30 p.m. Harrison calls Agent Sentinella, who passes their fear for King's safety to Agent C. O. Halter in Memphis, for the police, and to headquarters.{3}
+    n: '[[w.garrow-bearing-the-cross]], 611; [[w.garrow-fbi-and-martin-luther]], 193. Order: on the march, from Memphis. To check: FBI file 157-9146-38, 1390, and Memphis file 157-1092-167, 168, Mar. 28, 1968; 157-1092-173, Mar. 29, 1968, FBI file 157-9146; Memphis 157–1092 (cited by [[w.garrow-bearing-the-cross]], 611 n.41). See [[cal.1968-03-28.king-memphis]]. Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: King, Williams, Bernard Lee, Abernathy, Sentinella, Halter.'
     src:
-      c: f2a8d67d
+      c: 713a666d
       rows:
         - 'w.garrow-bearing-the-cross 611: 1, 2'
         - 'via w.garrow-bearing-the-cross 611 n.41: 2'
-    tags: [name:king-martin-luther-jr, name:williams-hosea, state:tn, city:memphis, a:place:memphis, a:place:atlanta]
+        - 'w.garrow-fbi-and-martin-luther 193: 3'
+    tags: [name:king-martin-luther-jr, name:williams-hosea, state:tn, city:memphis, a:place:memphis, a:place:atlanta, name:bernard-lee, name:abernathy-ralph-david, name:alan-g-sentinella, name:c-o-halter]
   - id: cal.1968-03-28.robert-kennedy
     when: Mar. 28
     date: '1968-03-28'
@@ -9813,14 +9900,15 @@ entries:
     also: [king-poor-peoples]
     follows:
       - cal.1968-03-28.king-memphis
-    c: 'King to Levison by telephone from the Rivermont, the FBI''s tap on Levison: he thinks of calling off the Poor People''s Campaign. Levison: stress that most marchers were peaceful.{1} To Abernathy: "Maybe we just have to admit that the day of violence is here."{2}'
-    n: '[[w.kotz-judgment-days]], 402–03. Order: from the Rivermont, after the march broke up (Kotz, 402–03). To check: the FBI''s wiretaps of Levison, Mar. 28, 1968; [[w.abernathy-and-the-walls-came]], 420 (cited by [[w.kotz-judgment-days]], 403 n.48). See [[cal.1968-03-28.king-memphis]]. Names: Martin Luther King, Levison, Abernathy.'
+    c: 'King to Levison by telephone from the Rivermont, the FBI''s tap on Levison: he thinks of calling off the Poor People''s Campaign. Levison: stress that most marchers were peaceful.{1} To Abernathy: "Maybe we just have to admit that the day of violence is here."{2} Abernathy later calls it the most restless night: King, greatly disturbed, does not know what the press will say, and sleeps only at 5 or 6 a.m. Lee and Abernathy are angry that the local leaders let King be trapped.{3}'
+    n: '[[w.kotz-judgment-days]], 402–03; [[w.garrow-fbi-and-martin-luther]], 194. Order: from the Rivermont, after the march broke up (Kotz, 402–03). To check: the FBI''s wiretaps of Levison, Mar. 28, 1968; [[w.abernathy-and-the-walls-came]], 420 (cited by [[w.kotz-judgment-days]], 403 n.48). See [[cal.1968-03-28.king-memphis]]. Names: Martin Luther King, Levison, Abernathy, Bernard Lee.'
     src:
-      c: 8d8f5648
+      c: 3881738c
       rows:
         - 'w.kotz-judgment-days 402–03: 1, 2'
         - 'via x.1968-03-28.levison-fbi-wiretap: 1'
-    tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:abernathy-ralph-david]
+        - 'w.garrow-fbi-and-martin-luther 194: 3'
+    tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:abernathy-ralph-david, name:bernard-lee]
     time_range:
       - 1968-03-28T15:00Z
       - 1968-03-28T23:00Z
@@ -9925,7 +10013,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Mar. 28, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 222–23: 1'
         - 'w.yang-jisheng-tiandi-fanfu I, 449: ?'
-        - 'w.jian-zhou-enlai 585: ?'
+        - 'w.jian-zhou-enlai 585: 1'
         - 'w.chen-yi-nianpu 1201: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 976: ?'
     tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:huang-yongsheng, name:wu-faxian, vis:only:prc, name:chen-zaidao, name:liu-xianquan, name:nie-fengzhi, name:wen-yucheng]
@@ -10027,10 +10115,23 @@ entries:
     place: memphis
     thread: king-memphis
     part_of: cal.1968-03-28.king-memphis
-    c: Larry Payne, 16, is the youth killed by police gunfire. King reaches Clayborn Temple about 11 a.m., two hours late; some 6,000 wait, rumor having it that police used clubs and Mace to keep high school students from joining. King and Abernathy are mid-column when the glass breaks; King asks Lawson to call off the march. Black youths break windows with signpost clubs; Lawson pleads with the marchers to return to Clayborn Temple; youths meet police with picket signs and rocks, and police end with guns. Much of the violence is laid to the Invaders.
-    n: '[[w.hsca-final-report]], 280. Names: Payne, King, Abernathy, Lawson.'
-    tags: [name:larry-payne, name:king-martin-luther-jr, name:abernathy-ralph-david, name:lawson-james-m-jr, city:memphis, state:tn, i:place:memphis]
+    c: Larry Payne, 16, is the youth killed by police gunfire. King reaches Clayborn Temple about 11 a.m., two hours late; some 6,000 wait, rumor having it that police used clubs and Mace to keep high school students from joining. King and Abernathy are mid-column when the glass breaks; King asks Lawson to call off the march. Black youths break windows with signpost clubs; Lawson pleads with the marchers to return to Clayborn Temple; youths meet police with picket signs and rocks, and police end with guns. Much of the violence is laid to the Invaders.{1}
+    n: '[[w.hsca-final-report]], 280. Names: Payne, King, Abernathy, Lawson, Billy Kyles.'
+    src:
+      c: 182e980b
+      rows:
+        - 'w.hsca-final-report 280: 1'
+    tags: [name:larry-payne, name:king-martin-luther-jr, name:abernathy-ralph-david, name:lawson-james-m-jr, city:memphis, state:tn, i:place:memphis, name:billy-kyles]
     time_zone: America/Chicago
+  - id: cal.1968-03-28.king-memphis-9
+    when: Mar. 28
+    date: '1968-03-28'
+    place: memphis
+    thread: king-memphis
+    part_of: cal.1968-03-28.king-memphis
+    c: Memphis, before the march. The Invaders' leaders stay away. Many high school youths come angry at a girl's severe injury in a police clash at Hamilton High School that morning. Kyles urges Lawson to start without the late King. Lawson waits. The ministers named as marshals crowd to the front, leaving the flanks and rear all but unwatched.
+    n: '[[w.garrow-fbi-and-martin-luther]], 192. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, Kyles, Lawson.'
+    tags: [name:king-martin-luther-jr, name:lawson-james-m-jr, a:place:memphis]
   - id: cal.1968-03-28.king-memphis-5
     when: Mar. 28
     date: '1968-03-28'
@@ -10111,6 +10212,27 @@ entries:
     c: King always stays at the Lorraine in Memphis, Abernathy later says, save on Mar. 28, when police bring him to the Holiday Inn after the riot.
     n: '[[w.sen-church-final-report-book-iii]], 182. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Ralph Abernathy interview, Nov. 19, 1975 (cited by [[w.sen-church-final-report-book-iii]], 182). Names: King, Abernathy.'
     tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, a:place:memphis]
+  - id: cal.1968-03-28.king-memphis-6
+    when: Mar. 28
+    date: '1968-03-28'
+    place: washington
+    thread: king-memphis
+    also: [intelligence]
+    follows:
+      - cal.1968-03-28.king-memphis
+    c: 'FBI section chief George C. Moore tells C. O. Halter, second in command in Memphis, that Assistant Director Sullivan wants a long teletype on King''s part in the march: why King was there, whether he set off the violence, whether he tried to control it. Halter notes that Sullivan says violence occurs "just about everywhere he goes." Accounts go to Washington within hours.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 195–96. The order: after [[cal.1968-03-28.king-memphis]], [[w.garrow-fbi-and-martin-luther]], 195–96. To check: ASAC C. O. Halter, note to file 157-1092, Mar. 28, 1968, Memphis serial 157-1092-167 (cited by [[w.garrow-fbi-and-martin-luther]], 197 n.31). Names: George C. Moore, C. O. Halter, Sullivan, Martin Luther King.'
+    tags: [name:moore-george-c, name:c-o-halter, name:sullivan-william-c, name:king-martin-luther-jr, a:place:memphis, a:place:washington]
+  - id: cal.1968-03-28.king-memphis-7
+    when: Mar. 28
+    date: '1968-03-28'
+    place: memphis
+    thread: king-memphis
+    follows:
+      - cal.1968-03-28.king-memphis
+    c: Memphis. Local leaders come to the Rivermont to explain and apologize, King on the bed under the covers, smoking. Kyles later says King is "very disturbed, [but] he wasn't angry ... just upset." King wants another march soon. Lawson blames the Invaders and vows a march next day, but King is not to join one until there is more planning.
+    n: '[[w.garrow-fbi-and-martin-luther]], 194. The order: after [[cal.1968-03-28.king-memphis]], [[w.garrow-fbi-and-martin-luther]], 194. Names: Billy Kyles, Lawson, Martin Luther King, Abernathy.'
+    tags: [name:billy-kyles, name:lawson-james-m-jr, name:king-martin-luther-jr, name:abernathy-ralph-david, a:place:memphis]
   - id: cal.1968-03-29.king-memphis
     when: Mar. 29
     date: '1968-03-29'
@@ -10229,7 +10351,7 @@ entries:
     thread: king-memphis
     also: [king]
     c: 'Memphis, the Rivermont. King with three leaders of the Black Organizing Project, Charles Cabbage their spokesman, on the Invaders.{1} To the press: the violence partly planned; "Nonviolence can be as contagious as violence"; "We are fully determined to go to Washington." Lawson leads the strikers back to City Hall.{2} Three Invaders acknowledge their part; King says he cannot support a group that condones violence. He announces he will return the following week to lead a peaceful march, and leaves for Atlanta with Abernathy at 3 p.m.{3} The Invaders say they only wanted a meaningful part in the strike.{4}'
-    n: '[[w.branch-at-canaans-edge]], 737–40; [[w.young-easy-burden]], 456–57; [[w.hsca-final-report]], 280–81 (Mar. 29, the Invaders'' visit and the press conference; not Cabbage); [[w.hsca-final-report]], 280–81; [[w.hsca-final-report]], 280; [[w.hsca-final-report]], 396, 665 n.271 (his announced return) (the *Memphis Commercial Appeal*, Mar. 30, p. A-1, headed "King Disappointed in March—He''ll Try Again Next Week"). To check: [[w.frank-american-death]], 30–33 (cited by [[w.branch-at-canaans-edge]], 737); [[w.garrow-bearing-the-cross]], 612–13 (cited by [[w.branch-at-canaans-edge]], 737); [[w.abernathy-and-the-walls-came]], 420–21 (cited by [[w.branch-at-canaans-edge]], 737); [[w.garrow-fbi-and-martin-luther]], 194–95 (cited by [[w.branch-at-canaans-edge]], 737); [[w.mcknight-last-crusade]], 65—66 (cited by [[w.branch-at-canaans-edge]], 738); [[w.beifuss-at-the-river-i]], 253–55 (cited by [[w.branch-at-canaans-edge]], 738); [[w.abernathy-and-the-walls-came]], 421–22 (cited by [[w.branch-at-canaans-edge]], 738); Hearings, *House Select Committee on Assassinations* (n.d.), 17 (cited by [[w.branch-at-canaans-edge]], 738); *Atlanta Constitution*, March 30, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 738); *Memphis Commercial Appeal*, March 30, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 738, 740); [*New York Times*, March 30, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/30/issue.html), at 31 (cited by [[w.branch-at-canaans-edge]], 738); videotape outtakes, March 29, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 738); NBC, Huntley-Brinkley Report, March 29, 1968, VTR 236-A, LBJ (cited by [[w.branch-at-canaans-edge]], 738, 740); Wiretap transcript oftelephone call between MLK and Stanley Levison, 3:30 p.m., March 28, 1968, FLNY-9-1624a (cited by [[w.branch-at-canaans-edge]], 739); New York LHM dated April 1, 1968, FK-3291 (cited by [[w.branch-at-canaans-edge]], 739); Goulden, *Atheneum, 1982.* (n.d.), 154, 175—76 (cited by [[w.branch-at-canaans-edge]], 740); [[w.beifuss-at-the-river-i]], 256–59 (cited by [[w.branch-at-canaans-edge]], 740); news script, WMC-TV Channel Five, March 29, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 740). See [[cal.1968-03-28.king-memphis]]. Names: King, Lawson, Abernathy.'
+    n: '[[w.branch-at-canaans-edge]], 737–40; [[w.young-easy-burden]], 456–57; [[w.hsca-final-report]], 280–81 (Mar. 29, the Invaders'' visit and the press conference; not Cabbage); [[w.hsca-final-report]], 280–81; [[w.hsca-final-report]], 280; [[w.hsca-final-report]], 396, 665 n.271 (his announced return) (the *Memphis Commercial Appeal*, Mar. 30, p. A-1, headed "King Disappointed in March—He''ll Try Again Next Week"). To check: [[w.frank-american-death]], 30–33 (cited by [[w.branch-at-canaans-edge]], 737); [[w.garrow-bearing-the-cross]], 612–13 (cited by [[w.branch-at-canaans-edge]], 737); [[w.abernathy-and-the-walls-came]], 420–21 (cited by [[w.branch-at-canaans-edge]], 737); [[w.mcknight-last-crusade]], 65—66 (cited by [[w.branch-at-canaans-edge]], 738); [[w.beifuss-at-the-river-i]], 253–55 (cited by [[w.branch-at-canaans-edge]], 738); [[w.abernathy-and-the-walls-came]], 421–22 (cited by [[w.branch-at-canaans-edge]], 738); Hearings, *House Select Committee on Assassinations* (n.d.), 17 (cited by [[w.branch-at-canaans-edge]], 738); *Atlanta Constitution*, March 30, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 738); *Memphis Commercial Appeal*, March 30, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 738, 740); [*New York Times*, March 30, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/30/issue.html), at 31 (cited by [[w.branch-at-canaans-edge]], 738); videotape outtakes, March 29, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 738); NBC, Huntley-Brinkley Report, March 29, 1968, VTR 236-A, LBJ (cited by [[w.branch-at-canaans-edge]], 738, 740); Wiretap transcript oftelephone call between MLK and Stanley Levison, 3:30 p.m., March 28, 1968, FLNY-9-1624a (cited by [[w.branch-at-canaans-edge]], 739); New York LHM dated April 1, 1968, FK-3291 (cited by [[w.branch-at-canaans-edge]], 739); Goulden, *Atheneum, 1982.* (n.d.), 154, 175—76 (cited by [[w.branch-at-canaans-edge]], 740); [[w.beifuss-at-the-river-i]], 256–59 (cited by [[w.branch-at-canaans-edge]], 740); news script, WMC-TV Channel Five, March 29, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 740). See [[cal.1968-03-28.king-memphis]]. Names: King, Lawson, Abernathy, Calvin Taylor, Charles Cabbage, Charles Harrington.'
     src:
       c: e3c2cccf
       rows:
@@ -10248,7 +10370,7 @@ entries:
         - 'w.young-easy-burden 456–57: 1'
         - 'w.hsca-final-report 280–81: 3'
         - 'w.hsca-final-report 280: 4'
-    tags: [name:king-martin-luther-jr, name:lawson-james-m-jr, state:tn, city:memphis, name:abernathy-ralph-david, ok:fields-place, a:place:memphis, a:place:washington, a:place:atlanta]
+    tags: [name:king-martin-luther-jr, name:lawson-james-m-jr, state:tn, city:memphis, name:abernathy-ralph-david, ok:fields-place, a:place:memphis, a:place:washington, a:place:atlanta, name:calvin-taylor, name:charles-cabbage, name:charles-harrington]
     aliases: [cal.1968-03-29.king-memphis-6]
     time_range:
       - 1968-03-29T15:00Z
@@ -10256,6 +10378,16 @@ entries:
     time_band: workday daytime
     time_zone: America/Chicago
     range_basis: kind
+  - id: cal.1968-03-29.king-memphis-10
+    when: Mar. 29
+    date: '1968-03-29'
+    place: memphis
+    thread: king-memphis
+    also: [king]
+    part_of: cal.1968-03-29.king-memphis-2
+    c: Memphis, the Rivermont. The Invader Calvin Taylor later says that Abernathy insists the group disrupted the march, until King comes out. Cabbage says Lawson kept them from King on Mar. 18 and shut them out of the strike. King promises them a real part. The Invaders' leaders, told that the march's disruption is being laid to them, see that not denying it too hard can gain them something.
+    n: '[[w.garrow-fbi-and-martin-luther]], 194–95; [[w.garrow-fbi-and-martin-luther]], 195. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, Abernathy, Cabbage, Calvin Taylor, Lawson.'
+    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, name:lawson-james-m-jr, a:place:memphis]
   - id: cal.1968-03-29.king-poor-peoples
     when: Mar. 29
     date: '1968-03-29'
@@ -10348,7 +10480,7 @@ entries:
     thread: press
     also: [king-memphis]
     c: 'The *St. Louis Globe-Democrat* and the Memphis *Commercial Appeal*, on the lines of the FBI''s items. The *Commercial Appeal*: "Dr. King''s pose as a leader of a nonviolent movement has been shattered"; a cartoon, "Chicken a la King."{1} The *Commercial Appeal* also reports that many of the looters were black power advocates, several in "Invaders" jackets; police officers say many high-school students had put the name on their jackets for effect.{2}'
-    n: '[[w.kotz-judgment-days]], 404; [[w.report-of-the-department]], 18–19; [[w.hsca-final-report]], 280 (the press on King and nonviolence; not the papers named); [[w.sen-church-final-report-book-iii]], 182 n.445. To check: Church committee, Final Report, bk; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 18–19); G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 19). Check: the day ("the following day''s"). See [[cal.1968-03-28.king-2]]. Names: Martin Luther King.'
+    n: '[[w.kotz-judgment-days]], 404; [[w.report-of-the-department]], 18–19; [[w.hsca-final-report]], 280 (the press on King and nonviolence; not the papers named); [[w.sen-church-final-report-book-iii]], 182 n.445. To check: Church committee, Final Report, bk; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 18–19); G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 19). Check: the day ("the following day''s"); [[w.garrow-fbi-and-martin-luther]], 298 n.32, dates the *Commercial Appeal*''s editorial Mar. 30 ([[cal.1968-03-30.press]]). See [[cal.1968-03-28.king-2]]. Names: Martin Luther King.'
     src:
       c: b28442d3
       rows:
@@ -10545,7 +10677,7 @@ entries:
       c: d71b093f
       rows:
         - 'w.gaulle-discours-et-messages-5 March 29, 1968, toast to Fock: 1, 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 30, 1968: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 30, 1968: 1'
     tags: [name:de-gaulle-charles, name:fock-jeno]
   - id: cal.1968-03-29.soviet-union-culture
     when: Mar. 29
@@ -10729,13 +10861,12 @@ entries:
     date: '1968-03-29'
     thread: elections-1968-nixon
     c: 'Some Nixon lieutenants think the meeting caught Agnew at the right moment, unburdening himself of Rockefeller as an ingrate; one: "so boiled" that "he had some vengeance in him."{1} Nixon, meeting Agnew in New York, is "impressed by his intelligence and poise", likes the big, good-looking, self-confident governor, asks no pledge and gets none, and is satisfied that Agnew praises him to reporters.{2} From then on Nixon calls Agnew now and then with his latest moves and asks his advice; Nixon''s staff takes up some of Agnew''s ideas, on new towns, welfare and job training, and John Ehrlichman and Martin Anderson visit him.{3}'
-    n: '[[w.witcover-white-knight]], 201–02; [[w.ambrose-nixon]], vol. 2, 146. [[w.witcover-white-knight]], 202. Names: Agnew, Rockefeller, Nixon, Ehrlichman, Martin Anderson.'
+    n: '[[w.witcover-white-knight]], 201–02; [[w.ambrose-nixon]], vol. 2, 146. [[w.witcover-white-knight]], 202. To check: [[w.nixon-rn]], 300 (cited by [[w.ambrose-nixon]], II, 146 n.29). Names: Agnew, Rockefeller, Nixon, Ehrlichman, Martin Anderson.'
     src:
       c: cfb45bc2
       rows:
         - 'w.witcover-white-knight 201–02: 1'
         - 'w.ambrose-nixon vol. 2, 146: 1, 2'
-        - 'via w.ambrose-nixon II, 146 n.30: 2'
         - 'w.witcover-white-knight 202: 3'
     gloss:
       title: Commentary.
@@ -10751,6 +10882,17 @@ entries:
     c: 'By a Nixon hand, later, being seen with Agnew is meant to make those who had been behind Rockefeller think twice and to buy time: whoever the Nixon people can be seen talking to, or take out of that camp, helps to beat him.'
     n: '[[w.witcover-white-knight]], 202. Names: Nixon, Agnew, Rockefeller.'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:rockefeller-nelson]
+  - id: cal.1968-03-29.king-memphis-9
+    when: Mar. 29, early
+    date: '1968-03-29'
+    place: memphis
+    thread: king-memphis
+    also: [intelligence]
+    follows:
+      - cal.1968-03-28.king-memphis-6
+    c: 'Sullivan calls Halter in Memphis: he is most interested in King''s activities, official and personal, and any improper conduct, had hoped for coverage that would show it, and asks that everything possible be got and agents stay on King until he leaves. Halter has Agent Lowe check with the Memphis police for "improper action" at the Rivermont.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 196. The order: after [[cal.1968-03-28.king-memphis-6]], [[w.garrow-fbi-and-martin-luther]], 196. To check: Halter to SAC Robert G. Jensen, "Sanitation Workers Strike, Memphis," Mar. 29, 1968, Memphis serial 157-1092-173 (cited by [[w.garrow-fbi-and-martin-luther]], 197 n.31). Names: Sullivan, C. O. Halter, Howell S. Lowe, Martin Luther King.'
+    tags: [name:sullivan-william-c, name:c-o-halter, name:howell-s-lowe, name:king-martin-luther-jr, a:place:memphis]
   - id: cal.1968-03-30.vietnam-205000
     when: Mar. 30
     date: '1968-03-30'
@@ -10876,7 +11018,7 @@ entries:
     place: atlanta
     thread: king-poor-peoples
     c: 'Atlanta, Ebenezer, SCLC''s emergency meeting on the riot.{1} King: "Memphis is the Washington campaign in miniature."{2} Young, Bevel and Jesse Jackson against; King leaves: "Jesse, everything''s not going to be all right!" Eight hours.{3} Recriminations over King''s leadership.{6} Hosea Williams, for his voter-registration work, argues with them that the Washington campaign will fail; C. T. Vivian, Randolph Blackwell and Bernard Lafayette back Washington but oppose the return to Memphis as a wasteful diversion. King: "I''m the one that''s going to get killed."{5} The staff agrees: to Washington through Memphis, a second march.{4}'
-    n: '[[w.branch-at-canaans-edge]], 741–44; [[w.kotz-judgment-days]], 405–07 (ten hours; Bevel, Jackson and Williams against, with Andrew Young; Vivian, Blackwell and Lafayette for Washington, not Memphis; King: "I''m the one that''s going to get killed"; to Jackson on the stairs; with Dorothy Cotton; Lowery: "The Holy Spirit is in this room"); [[w.young-easy-burden]], 457–59 (the conference room at Ebenezer; "Memphis is the Washington campaign in miniature"; the staff''s decision to return to Memphis); [[w.kotz-judgment-days]], 406; [[w.hsca-final-report]], 281 (Mar. 30, the staff decides Memphis must be settled before Washington). Check: Young, 457, writes that he did not join the staff''s criticism of King; Hosea Williams, Bevel and Jesse Jackson pressing their own projects (458). Check: the length: Kotz, 407 (read), has "the ten-hour meeting," King returning to it after his walkout; Branch, 743 (read), "Recriminations wore on for eight hours" after King left, the line''s "Eight hours." To check: [[w.garrow-bearing-the-cross]], 616–17 (cited by [[w.branch-at-canaans-edge]], 741); [[w.garrow-bearing-the-cross]], 615 (cited by [[w.branch-at-canaans-edge]], 741); Account of the meeting on March 30, 1968, drawn from Garrow, Bearing, pp. 616–17 (cited by [[w.branch-at-canaans-edge]], 741); [[w.frady-jesse]], 224–25 (cited by [[w.branch-at-canaans-edge]], 741); [[w.fairclough-to-redeem-the-soul]], 378 (cited by [[w.branch-at-canaans-edge]], 741); [[w.abernathy-and-the-walls-came]], 424–27 (cited by [[w.branch-at-canaans-edge]], 741); [[w.raines-my-soul-is-rested]], 520–21 (cited by [[w.branch-at-canaans-edge]], 741); [[w.beifuss-at-the-river-i]], 255–56 (cited by [[w.branch-at-canaans-edge]], 741); [[w.reynolds-jesse-jackson]], 85 (cited by [[w.branch-at-canaans-edge]], 741); [[w.frank-american-death]], 72 (cited by [[w.branch-at-canaans-edge]], 741); Jesse Epps oral history, pp. 37–38, MVC (cited by [[w.branch-at-canaans-edge]], 741); Int. Hosea Williams, Oct. 29, 1991 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Int. William Rutherford, Dec. 7, 2004 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Int. Bernard Lafayette, May 28, 1990 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Wiretap transcript of telephone call between Stanley Levison and Adele Kanter, 1:52 p.m., April 1, 1968, FLNY-9-1627a (cited by [[w.branch-at-canaans-edge]], 742, 744); Wiretap transcript of telephone call between Stanley Levison and Alice Loewi, 4:03 p.m., March 31, 1968, FLNY-9-1626a (cited by [[w.branch-at-canaans-edge]], 743); Tom Offenburger staff memo, April 1, 1968, A/K P34f15 (cited by [[w.branch-at-canaans-edge]], 744). Divided, Dec. 24, 2026 (C8). Names: King, Young, Williams.'
+    n: '[[w.branch-at-canaans-edge]], 741–44; [[w.kotz-judgment-days]], 405–07 (ten hours; Bevel, Jackson and Williams against, with Andrew Young; Vivian, Blackwell and Lafayette for Washington, not Memphis; King: "I''m the one that''s going to get killed"; to Jackson on the stairs; with Dorothy Cotton; Lowery: "The Holy Spirit is in this room"); [[w.young-easy-burden]], 457–59 (the conference room at Ebenezer; "Memphis is the Washington campaign in miniature"; the staff''s decision to return to Memphis); [[w.kotz-judgment-days]], 406; [[w.hsca-final-report]], 281 (Mar. 30, the staff decides Memphis must be settled before Washington). Check: Young, 457, writes that he did not join the staff''s criticism of King; Hosea Williams, Bevel and Jesse Jackson pressing their own projects (458). Check: the length: Kotz, 407 (read), has "the ten-hour meeting," King returning to it after his walkout; Branch, 743 (read), "Recriminations wore on for eight hours" after King left, the line''s "Eight hours." To check: [[w.garrow-bearing-the-cross]], 616–17 (cited by [[w.branch-at-canaans-edge]], 741); [[w.garrow-bearing-the-cross]], 615 (cited by [[w.branch-at-canaans-edge]], 741); Account of the meeting on March 30, 1968, drawn from Garrow, Bearing, pp. 616–17 (cited by [[w.branch-at-canaans-edge]], 741); [[w.frady-jesse]], 224–25 (cited by [[w.branch-at-canaans-edge]], 741); [[w.fairclough-to-redeem-the-soul]], 378 (cited by [[w.branch-at-canaans-edge]], 741); [[w.abernathy-and-the-walls-came]], 424–27 (cited by [[w.branch-at-canaans-edge]], 741); [[w.raines-my-soul-is-rested]], 520–21 (cited by [[w.branch-at-canaans-edge]], 741); [[w.beifuss-at-the-river-i]], 255–56 (cited by [[w.branch-at-canaans-edge]], 741); [[w.reynolds-jesse-jackson]], 85 (cited by [[w.branch-at-canaans-edge]], 741); [[w.frank-american-death]], 72 (cited by [[w.branch-at-canaans-edge]], 741); Jesse Epps oral history, pp. 37–38, MVC (cited by [[w.branch-at-canaans-edge]], 741); Int. Hosea Williams, Oct. 29, 1991 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Int. William Rutherford, Dec. 7, 2004 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Int. Bernard Lafayette, May 28, 1990 (Branch) (cited by [[w.branch-at-canaans-edge]], 741); Wiretap transcript of telephone call between Stanley Levison and Adele Kanter, 1:52 p.m., April 1, 1968, FLNY-9-1627a (cited by [[w.branch-at-canaans-edge]], 742, 744); Wiretap transcript of telephone call between Stanley Levison and Alice Loewi, 4:03 p.m., March 31, 1968, FLNY-9-1626a (cited by [[w.branch-at-canaans-edge]], 743); Tom Offenburger staff memo, April 1, 1968, A/K P34f15 (cited by [[w.branch-at-canaans-edge]], 744). Divided, Dec. 24, 2026 (C8). Names: King, Young, Williams, James Orange, Jesse Jackson, Bevel.'
     src:
       c: 277f16e9
       rows:
@@ -10897,13 +11039,22 @@ entries:
         - 'w.young-easy-burden 457–59: 1, 2, 4'
         - 'w.kotz-judgment-days 406: 5'
         - 'w.branch-at-canaans-edge 742–43: 6'
-    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr, state:ga, city:atlanta, name:williams-hosea, a:place:atlanta, a:place:memphis, a:place:washington]
+    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr, state:ga, city:atlanta, name:williams-hosea, a:place:atlanta, a:place:memphis, a:place:washington, name:james-orange, name:jesse-jackson, name:james-bevel]
     time_range:
       - 1968-03-30T14:00Z
       - 1968-03-30T22:00Z
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1968-03-30.king-poor-peoples-4
+    when: Mar. 30
+    date: '1968-03-30'
+    place: atlanta
+    thread: king-poor-peoples
+    part_of: cal.1968-03-30.king-poor-peoples
+    c: By the staff's decision at Ebenezer, James Orange, Jesse Jackson, James Bevel and Andrew Young are to be in Memphis by Monday, to work with the Invaders against another youth disruption.
+    n: '[[w.garrow-fbi-and-martin-luther]], 197. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Orange, Jesse Jackson, Bevel, Andrew Young.'
+    tags: [a:place:memphis]
   - id: cal.1968-03-30.vietnam-force-levels
     when: Mar. 30
     date: '1968-03-30'
@@ -11275,6 +11426,15 @@ entries:
     c: Like the students, the troopers conduct themselves in a restrained and responsible way while the talks go on in Myers's office.
     n: '[[w.witcover-white-knight]], 167. Names: Myers.'
     tags: [name:myers-samuel-l]
+  - id: cal.1968-03-30.press
+    when: Mar. 30
+    date: '1968-03-30'
+    place: memphis
+    thread: press
+    also: [king-memphis]
+    c: 'The Memphis *Commercial Appeal*''s editorial "King''s Credibility Gap": "King''s pose as leader of a nonviolent movement has been shattered." King "fled the melee" and "wrecked his reputation as a leader as he took off at high speed when violence occurred, instead of trying to use his persuasive prestige to stop it." King later "issued statements attempting to disassociate himself from the violence he had instigated."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 298 n.32. Check: [[cal.1968-03-29.press-and-broadcasting]] gives the first sentence under Mar. 29. To check: "King''s Credibility Gap," Memphis *Commercial Appeal*, Mar. 30, 1968, 6 (cited by [[w.garrow-fbi-and-martin-luther]], 197 n.32). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, a:place:memphis]
   - id: cal.1968-03-31.elections-1968
     when: Mar. 31
     date: '1968-03-31'
@@ -11288,7 +11448,7 @@ entries:
       - cal.1968-03-31.elections-1968-johnson-5
       - cal.1968-03-31.elections-1968-johnson-16
     c: 'Address to the nation, 9 p.m.{1} No attacks on North Vietnam, "unilaterally, and at once," but in "the area north of the demilitarized zone" where the enemy''s buildup threatens allied positions;{2} Clifford''s order to the Joint Chiefs, effective 7 p.m.: no strikes north of the 20th parallel.{3} Harriman to represent the United States at talks, Thompson to join him "at Geneva or any other suitable place."{4} About 13,500 more support troops in five months, some from reserve units called up;{5} $2.5 billion more in fiscal 1968, $2.6 billion in 1969;{6} the surcharge urged.{7} "I shall not seek, and I will not accept, the nomination of my party for another term as your President."{8} "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year."{9} The Oval Office: Lady Bird Johnson, Lynda, Clifford and Busby there.{10} The text given out an hour before, without the withdrawal.{11} By Califano''s account Johnson''s final edit of the draft changes "would not accept" to "will not accept."{12} Johnson ends the address: "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President."{13}'
-    n: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–72 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–01 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270; [[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.witcover-resurrection-of-richard-nixon]], 276, 279; [[w.buchanan-greatest-comeback]], plates after 120, 232 (after McCarthy in New Hampshire and Robert Kennedy''s entry; the closing words, as Buchanan hears them on the radio); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 30, 1968 (Johnson''s bombing halt and withdrawal, given under Mar. 30). [[w.longley-lbjs-1968]], 99–103 (the address; the news conference); [[w.hsca-final-report]], 281 (that evening Johnson announces he will not seek reelection); [[w.ambrose-nixon]], vol. 2, 149. [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending); [[w.aitken-nixon]], ch. 16 at n.2 (the closing words). [[w.farrell-richard-nixon]], 321 (the speech); [[w.black-richard-m-nixon]], 519 (the de-escalation, the bombing halt, Paris and Harriman; the withdrawal). Check: the Lettres'' chronology gives Mar. 30 for Johnson''s announcement. Check: Harvard''s University Hall was occupied in April 1969. To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
+    n: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–72 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–01 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270; [[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.witcover-resurrection-of-richard-nixon]], 276, 279; [[w.buchanan-greatest-comeback]], plates after 120, 232 (after McCarthy in New Hampshire and Robert Kennedy''s entry; the closing words, as Buchanan hears them on the radio); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 30, 1968 (Johnson''s bombing halt and withdrawal, given under Mar. 30). [[w.longley-lbjs-1968]], 99–103 (the address; the news conference); [[w.hsca-final-report]], 281 (that evening Johnson announces he will not seek reelection); [[w.ambrose-nixon]], vol. 2, 149. [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending); [[w.aitken-nixon]], ch. 16 at n.2 (the closing words). [[w.farrell-richard-nixon]], 321 (the speech); [[w.black-richard-m-nixon]], 519 (the de-escalation, the bombing halt, Paris and Harriman; the withdrawal); [[w.schoultz-that-infernal-little-cuban]], 240. Check: the Lettres'' chronology gives Mar. 30 for Johnson''s announcement. Check: Harvard''s University Hall was occupied in April 1969. To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749); [[w.wicker-one-of-us]], 317 (cited by [[w.aitken-nixon]], ch. 16 n.2). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
     src:
       c: df7b1a4a
       rows:
@@ -11328,26 +11488,27 @@ entries:
         - 'w.shesol-mutual-contempt 435–37: ?'
         - 'w.kotz-judgment-days 410–11: 1, 8, 10'
         - 'w.zelizer-fierce-urgency-of-now 293: 1, 11'
-        - 'w.bernstein-guns-or-butter 490–91: ?'
+        - 'w.bernstein-guns-or-butter 490–91: 1, 8, 13'
         - 'via x.1968-03-31.the-presidents-address-mar-31-1968: 8'
         - 'w.taylor-swords-and-plowshares 391–92: 1, 2, 8'
         - 'w.mann-walls-of-jericho 488: 1, 8'
         - 'w.nixon-rn 300: 1, 8'
-        - 'w.zaroulis-who-spoke-up 162: ?'
-        - 'w.rusk-as-i-saw-it-1990 483: ?'
+        - 'w.zaroulis-who-spoke-up 162: 1, 2, 8'
+        - 'w.rusk-as-i-saw-it-1990 483: 2, 5, 8'
         - 'w.johnson-white-house-diary 642, 645–46: 1, 8, 9, 10'
         - 'w.witcover-85-days 128: 8'
-        - 'w.khoo-collateral-damage 39, 41: ?'
+        - 'w.khoo-collateral-damage 39, 41: 2'
         - 'w.califano-triumph-and-tragedy-of 270: 12'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 8'
         - 'w.witcover-resurrection-of-richard-nixon 276, 279: 13'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 30, 1968: 13'
         - 'w.buchanan-greatest-comeback plates after 120, 232: 13'
         - 'w.hsca-final-report 281: 13'
-        - 'w.ambrose-nixon vol. 2, 149: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13'
+        - 'w.ambrose-nixon vol. 2, 149: 2, 4, 8, 13'
         - 'w.aitken-nixon ch. 16 at n.2: 13'
         - 'w.farrell-richard-nixon 321: 13'
         - 'w.black-richard-m-nixon 519: 13'
+        - 'w.schoultz-that-infernal-little-cuban 240: 8'
     gloss:
       title: Commentary
       text:
@@ -11422,7 +11583,7 @@ entries:
         - 'via x.1968-04-01.atlanta-constitution-april-1-1968-p: 1, 2, 3'
         - 'w.kotz-judgment-days 409: 1'
         - 'w.hsca-final-report 281: ?'
-        - 'w.hsca-final-report 297: ?'
+        - 'w.hsca-final-report 297: 1'
     tags: [name:king-martin-luther-jr, name:johnson-lyndon-b, name:young-andrew-j-jr, name:conyers-john-jr, name:hatcher-richard-g, a:place:washington]
   - id: cal.1968-03-31.robert-kennedy
     when: Mar. 31
@@ -11485,25 +11646,26 @@ entries:
     thread: elections-1968-nixon
     follows:
       - cal.1968-03-31.elections-1968
-    c: 'Nixon''s radio address on Vietnam, set for the evening, put off on Mar. 30 when Johnson asks the networks for time. Nixon campaigning in Milwaukee; at La Guardia, told of Johnson''s withdrawal: "the year of the dropouts," Romney, Rockefeller, Johnson.{1} He had not expected Johnson to quit; Kennedy is now the favorite, Humphrey the administration''s candidate, and Rockefeller may have to decide again. Before Wisconsin he gives the Associated Press an interview: "Had it not been for events, I would have been dead."{2} Nixon''s talk, set for two and a half hours before the President''s, is canceled "in deference to the President''s plans."{3}'
-    n: '[[w.nixon-rn]], 300; [[w.white-making-of-the-president-1969]], 119, 372; [[w.witcover-resurrection-of-richard-nixon]], 275–76, 280–81; [[w.buchanan-greatest-comeback]], 231–33 (the cancelled talk; "the year of the dropouts"; the canceled talk; the remark at La Guardia); [[w.ambrose-nixon]], vol. 2, 147. [[w.aitken-nixon]], ch. 16 at n.3 (on a radio in Abplanalp''s private jet nearing La Guardia). [[w.black-richard-m-nixon]], 519 (the address deferred; La Guardia, "the year of the drop-out"); [[w.buchanan-greatest-comeback]], 232–33. Check: White has the radio time booked for Saturday, Mar. 30. Check: the place of the remark. Witcover has Nixon on his chartered plane when Johnson speaks, his comment given when the plane lands (280); this entry has him told at La Guardia. Check: Aitken, ch. 16 at n.3, has Nixon hear the speech on the radio of Abplanalp''s private jet; Witcover has a chartered plane. See [[cal.1968-03-31.elections-1968]]. Names: Nixon, Johnson, Romney, Rockefeller, Robert Kennedy, Humphrey, Buchanan.'
+    c: 'Nixon''s radio address on Vietnam, set for the evening, put off on Mar. 30 when Johnson asks the networks for time. Nixon campaigning in Milwaukee; at La Guardia, told of Johnson''s withdrawal: "the year of the dropouts," Romney, Rockefeller, Johnson.{1} He had not expected Johnson to quit; Kennedy is now the favorite, Humphrey the administration''s candidate, and Rockefeller may have to decide again. Before Wisconsin he gives the Associated Press an interview: "Had it not been for events, I would have been dead."{2} Nixon''s talk, set for two and a half hours before the President''s, is canceled "in deference to the President''s plans."{3} Buchanan brings Nixon the news at La Guardia. Nixon predicts that Humphrey will enter the race early and, probably, that Rockefeller will come in at last.{4}'
+    n: '[[w.nixon-rn]], 300; [[w.white-making-of-the-president-1969]], 119, 372; [[w.witcover-resurrection-of-richard-nixon]], 275–76, 280–81; [[w.buchanan-greatest-comeback]], 231–33 (the cancelled talk; "the year of the dropouts"; the canceled talk; the remark at La Guardia); [[w.ambrose-nixon]], vol. 2, 147. [[w.aitken-nixon]], ch. 16 at n.3 (on a radio in Abplanalp''s private jet nearing La Guardia). [[w.black-richard-m-nixon]], 519 (the address deferred; La Guardia, "the year of the drop-out"); [[w.buchanan-greatest-comeback]], 232–33. Check: White has the radio time booked for Saturday, Mar. 30. Check: the place of the remark. Witcover has Nixon on his chartered plane when Johnson speaks, his comment given when the plane lands (280); this entry has him told at La Guardia. Check: Aitken, ch. 16 at n.3, has Nixon hear the speech on the radio of Abplanalp''s private jet; Witcover has a chartered plane. To check: [[w.wicker-one-of-us]], 319 (cited by [[w.aitken-nixon]], ch. 16 n.3). See [[cal.1968-03-31.elections-1968]]. Names: Nixon, Johnson, Romney, Rockefeller, Robert Kennedy, Humphrey, Buchanan.'
     src:
-      c: dbb53bbd
+      c: 1f67f165
       rows:
         - 'w.nixon-rn 300: 1'
         - 'w.white-making-of-the-president-1969 119, 372: 1'
         - 'w.witcover-resurrection-of-richard-nixon 275–76, 280–81: 2, 3'
-        - 'w.buchanan-greatest-comeback 231–33: ?'
+        - 'w.buchanan-greatest-comeback 231–33: 1, 3'
         - 'w.ambrose-nixon vol. 2, 147: 1, 2, 3'
-        - 'w.aitken-nixon ch. 16 at n.3: ?'
-        - 'w.black-richard-m-nixon 519: ?'
-        - 'w.buchanan-greatest-comeback 232–33: ?'
+        - 'w.aitken-nixon ch. 16 at n.3: 1'
+        - 'w.buchanan-greatest-comeback 232–33: 1'
+        - 'via x.1968-04-02.nyt-nixon-ambrose-1968-04-02: 1, 2'
+        - 'w.black-richard-m-nixon 519: 1, 4'
     gloss:
       title: Commentary
       text:
         - 'Buchanan (2014): Nixon, in his memoirs, would regret "the year of the dropouts" as flippant and unfair to Johnson. ([[w.buchanan-greatest-comeback]], 232–233).'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:romney-george-w, name:rockefeller-nelson, name:kennedy-robert-f, name:humphrey-hubert-h, name:buchanan-patrick-j, city:nyc, a:place:milwaukee, a:place:wisconsin]
-    aliases: [cal.1968-03-31.elections-1968-nixon]
+    aliases: [cal.1968-03-31.elections-1968-nixon, cal.1968-03-31.elections-1968-nixon-3]
   - id: cal.1968-03-31.elections-1968-3
     when: Mar. 31
     date: '1968-03-31'
@@ -11921,7 +12083,7 @@ entries:
       c: 6f26d8f7
       rows:
         - 'w.berman-lyndon-johnsons-war 200: 1, 3'
-        - 'w.branch-at-canaans-edge 748: ?'
+        - 'w.branch-at-canaans-edge 748: 3'
         - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 3'
         - 'w.mcpherson-political-education 438–39: 2, time'
     tags: [name:johnson-lyndon-b, name:mcpherson-harry, a:place:hanoi]
@@ -13206,7 +13368,7 @@ entries:
     thread: elections-1968-nixon
     also: [robert-kennedy]
     c: Many in Nixon's camp, remembering 1960, fear Robert Kennedy, the name and the magic; Buchanan does not, preferring him as the Democratic nominee and doubting he can take it from Johnson or unite his party. If he heads the ticket, Buchanan expects Johnson's silent support and perhaps Governor Connally's in Texas.
-    n: '[[w.buchanan-greatest-comeback]], 220–21; [[w.ambrose-nixon]], vol. 2, 145. Names: Nixon, Robert Kennedy, Buchanan, Johnson, Connally. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 220–21; [[w.ambrose-nixon]], vol. 2, 145. To check: [[w.eisenhower-pat-nixon]], 238 (cited by [[w.ambrose-nixon]], II, 145 n.27). Names: Nixon, Robert Kennedy, Buchanan, Johnson, Connally. Check: the day.'
     tags: [name:nixon-richard-m, name:kennedy-robert-f, name:buchanan-patrick-j, name:johnson-lyndon-b, name:connally-john, a:place:texas]
   - id: cal.1968-03.press-and-broadcasting-5
     when: Mar., after the 21st
@@ -13464,13 +13626,12 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.witcover-white-knight]], 27; [[w.ambrose-nixon]], vol. 2, 145, 154. Names: Nixon.'
+    n: '[[w.witcover-white-knight]], 27; [[w.ambrose-nixon]], vol. 2, 145, 154. To check: [[w.eisenhower-pat-nixon]], 238 (cited by [[w.ambrose-nixon]], II, 145 n.27). Names: Nixon.'
     src:
       c: 53be093a
       rows:
         - 'w.witcover-white-knight 27: 1'
         - 'w.ambrose-nixon vol. 2, 145, 154: 1, 3, 4'
-        - 'via w.ambrose-nixon II, 146 n.28: 4'
     tags: [name:nixon-richard-m, a:place:new-hampshire, a:place:wisconsin]
   - id: cal.1968-03.elections-1968-nixon-14
     when: Mar., early
@@ -13582,7 +13743,6 @@ entries:
       c: b1e6106d
       rows:
         - 'w.ambrose-nixon vol. 2, 140: all'
-        - 'via w.ambrose-nixon II, 141 n.15: all'
     tags: [name:stans-maurice-h, name:nixon-richard-m]
   - id: cal.1968-03.elections-1968-7
     when: Mar.
@@ -13636,15 +13796,6 @@ entries:
       rows:
         - 'w.sen-church-final-report-book-ii 147: 1'
         - 'w.sen-church-final-report-book-iii 809: 2'
-  - id: cal.1968-03-31.elections-1968-nixon-3
-    when: Mar. 31
-    date: '1968-03-31'
-    thread: elections-1968-nixon
-    follows:
-      - cal.1968-03-31.elections-1968-2
-    c: At La Guardia it is Buchanan who brings Nixon word of Johnson's withdrawal; Nixon predicts that Humphrey will enter the race early and, probably, that Rockefeller will come in at last.
-    n: '[[w.black-richard-m-nixon]], 519. Names: Buchanan, Nixon, Johnson, Humphrey, Rockefeller.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:johnson-lyndon-b, name:humphrey-hubert-h, name:rockefeller-nelson]
   - id: cal.1968-03.open-housing
     when: Mar., after the 22nd
     date: 1968-03
@@ -13699,8 +13850,16 @@ entries:
     thread: elections-1968
     part_of: cal.1968-03-31.elections-1968
     c: The campuses and the Negro areas are seething, hecklers and demonstrators harass Johnson wherever he goes, a hundred thousand draft dodgers or deserters have fled the country and go on stirring politics from outside, and young people complain noisily.
-    n: '[[w.black-richard-m-nixon]], 521. Names: Johnson.'
+    n: '[[w.black-richard-m-nixon]], 521. Check: the day; the book tells it of the spring of 1968, not of Mar. 31. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1968-03.king-5
+    when: Mar., late
+    date: 1968-03
+    at: before 1968-03-21
+    thread: king
+    c: King tells Hosea Williams, less than a week before his death, "Truly America is much, much sicker, Hosea, than I realized when I first began working in 1955."
+    n: '[[w.garrow-fbi-and-martin-luther]], 215. Check: the day. To check: "Some Friends of Martin Luther King," CBS television transcript, Apr. 7, 1968 (cited by [[w.garrow-fbi-and-martin-luther]], 215 n.32). Names: Martin Luther King, Hosea Williams.'
+    tags: [name:king-martin-luther-jr, name:williams-hosea]
   - id: cal.1968.elections-1968-nixon-54
     when: Mar.
     date: 1968-03

@@ -533,7 +533,7 @@ def op_edit(series, body, source, report, touched):
     if merged.get("c") != cur.get("c") and "src" not in named and isinstance(cur.get("src"), dict) \
             and not merged.get("conflict"):
         from . import claims as _cl, cuts as _cuts
-        if cur["src"].get("c") == _cl.chash(cur.get("c")):    # the map was good before the edit: its numbers hold
+        if _cl.current(cur["src"], cur.get("c")):    # the map was good before the edit: its numbers hold
             _cuts.renew(merged)                               # (cuts.py, STYLE 12)
     if merged.get("c") != cur.get("c") and not merged.get("conflict"):
         from . import cuts as _cuts                           # the older sources stay with the older sentence (STYLE 13)

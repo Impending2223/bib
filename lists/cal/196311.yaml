@@ -64,8 +64,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 37: 7'
         - 'w.farrell-richard-nixon 315: 7'
         - 'w.black-richard-m-nixon 450: 7'
-        - 'via w.ambrose-nixon II, 38 n.1: 7'
-        - 'w.beschloss-crisis-years 656: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.beschloss-crisis-years 656: 1, 2, 3, 4, 5'
     tags: [name:duong-van-minh, name:tran-van-don, name:conein-lucien, name:ngo-dinh-diem, name:lodge-henry-cabot, name:ngo-dinh-nhu, place:saigon, place:cholon, a:place:saigon, a:place:cholon, a:polity:us]
     short: the coup
     time_range:
@@ -107,15 +106,17 @@ entries:
         - 'via x.1963-11-01.lodge-to-depstate-nov-1-1963: 1, 5'
         - 'w.schulimson-joint-chiefs-of-staff 393: 1, 5'
         - 'via w.schulimson-joint-chiefs-of-staff 393 n.163: 1, 5'
-        - 'w.beschloss-crisis-years 656: 1, 2, 3, 4, 5'
+        - 'w.beschloss-crisis-years 656: 1'
     tags: [name:ngo-dinh-diem, name:felt-harry-d, name:lodge-henry-cabot, name:colby-william-e, name:nolting-frederick-e-jr, name:kennedy-john-f, place:saigon]
   - id: cal.1963-11-01.civil-rights-bill
     when: Nov. 1
     date: '1963-11-01'
     thread: civil-rights-bill
     also: [king]
+    follows:
+      - cal.1963-10-31.civil-rights-bill-3
     c: 'Russell''s letter asking the Attorney General about King and Communism unanswered since July. The President rejects four drafts of Robert Kennedy''s reply, Hoover refusing the FBI''s name to any that clears King; Katzenbach and Evans call on Russell instead. Russell: he knows King is no Communist and will make no speech on it. "You and I are a mile apart on civil rights, but I''ll tell you I''m a hundred miles away from George Wallace."'
-    n: '[[w.branch-pillar-of-fire]], 159–62; [[w.sen-church-final-report-book-iii]], 100; [[w.schlesinger-robert-kennedy-and-his]], 364 (Katzenbach briefs Russell; "You and I are a mile apart on civil rights"). Check: Schlesinger puts Russell''s question in the midst of the civil rights debate and names Katzenbach alone, with Russell "just wasn''t interested.". To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Evans to Belmont, Nov. 1, 1963, 100-3-116-518, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Katzenbach Oral History, Oct. 8, 1969, JFK (cited by [[w.branch-pillar-of-fire]], 161). Names: Russell, Kennedy, Robert Kennedy, Hoover, Katzenbach, Evans, Wallace.'
+    n: '[[w.branch-pillar-of-fire]], 159–62; [[w.sen-church-final-report-book-iii]], 100; [[w.schlesinger-robert-kennedy-and-his]], 364 (Katzenbach briefs Russell; "You and I are a mile apart on civil rights"); [[w.garrow-fbi-and-martin-luther]], 76–77. Check: Schlesinger puts Russell''s question in the midst of the civil rights debate and names Katzenbach alone, with Russell "just wasn''t interested.". The order: after [[cal.1963-10-31.civil-rights-bill-3]], [[w.garrow-fbi-and-martin-luther]], 76–77. To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Evans to Belmont, Nov. 1, 1963, 100-3-116-518, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Katzenbach Oral History, Oct. 8, 1969, JFK (cited by [[w.branch-pillar-of-fire]], 161). Names: Russell, Kennedy, Robert Kennedy, Hoover, Katzenbach, Evans, Wallace.'
     src:
       c: 4f0898e5
       rows:
@@ -125,6 +126,7 @@ entries:
         - 'via w.branch-pillar-of-fire 161 n.you-and-j-are: all'
         - 'w.sen-church-final-report-book-iii 100: all'
         - 'w.schlesinger-robert-kennedy-and-his 364: ?'
+        - 'w.garrow-fbi-and-martin-luther 76–77: all'
     tags: [name:russell-richard-b, name:kennedy-john-f, name:kennedy-robert-f, name:hoover-j-edgar, name:katzenbach-nicholas, name:evans-courtney-a, name:wallace-george-c]
   - id: cal.1963-11-01.vietnam-3
     when: Nov. 1
@@ -262,7 +264,7 @@ entries:
     src:
       c: 1673c7d9
       rows:
-        - 'w.sen-church-alleged-assassination-plots 222: ?'
+        - 'w.sen-church-alleged-assassination-plots 222: 1'
         - 'w.beschloss-crisis-years 656: 2'
     tags: [name:conein-lucien, name:tran-van-don, a:place:saigon, name:duong-van-minh]
   - id: cal.1963-11-01.vietnam-saigon-5
@@ -347,7 +349,7 @@ entries:
     src:
       c: 1893c034
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 592: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 592: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 375: 1'
         - 'w.chen-yi-nianpu 993: ?'
     tags: [polity:prc, polity:fr, polity:roc, name:zhou-enlai, name:chen-yi, name:faure-edgar-jean, name:de-gaulle-charles, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc+fr, a:place:shanghai, a:polity:fr, a:polity:prc]
@@ -648,6 +650,46 @@ entries:
     also: [economy]
     c: 'The Tariff Commission''s annual report on stainless steel flatware: domestic conditions generally good in 1962–63, imports about half their volume before the escape clause.'
     n: '[FRUS 1964–68, VIII, doc. 237](https://history.state.gov/historicaldocuments/frus1964-68v08/d237) (para. 3; n.2).'
+  - id: cal.1963-11-01.intelligence
+    when: Nov. 1
+    date: '1963-11-01'
+    thread: intelligence
+    also: [cuba, latin-america]
+    c: A CIA study, "The Sino-Soviet Struggle in Cuba and the Latin American Communist Movement".
+    n: '[[w.danhui-1959-1973]], 216 n.118. Made public: [[w.danhui-1959-1973]], 216 n.118 (2018).'
+    tags: [polity:us, ok:fields-place, a:polity:cu]
+  - id: cal.1963-11-01.civil-rights-bill-3
+    when: Nov. 1
+    date: '1963-11-01'
+    place: washington
+    thread: civil-rights-bill
+    also: [king, robert-kennedy]
+    part_of: cal.1963-11-01.civil-rights-bill
+    c: Marshall shows Evans the reply to Russell. Evans objects that telling how the FBI knows of O'Dell's ties from secret sources among the Communists risks one. The President, telephoned by the Attorney General, is not satisfied. Kennedy and Marshall redraft it three times, until the President says an innocuous letter should go, delivered by Marshall and Evans, with Russell told orally of O'Dell and the administration's efforts to have King break with people of Communist backgrounds.
+    n: '[[w.garrow-fbi-and-martin-luther]], 76–77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Evans to Belmont, Nov. 1, 1963, 100-3-116-518 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.114). Names: Burke Marshall, Evans, Russell, Robert Kennedy, Kennedy, O''Dell, Martin Luther King.'
+    tags: [name:marshall-burke, name:evans-courtney-a, name:russell-richard-b, name:kennedy-robert-f, name:kennedy-john-f, name:odell-jack-h, name:king-martin-luther-jr]
+  - id: cal.1963-11-01.civil-rights-bill-4
+    when: Nov. 1
+    date: '1963-11-01'
+    time: 1963-11-01T22:00Z
+    place: washington
+    thread: civil-rights-bill
+    also: [king]
+    follows:
+      - cal.1963-11-01.civil-rights-bill-3
+    part_of: cal.1963-11-01.civil-rights-bill
+    c: At 5 p.m. Evans and Katzenbach, in place of Marshall, take the letter to Russell. Russell says he had not meant a major incident. Communists would surely try to join the movement, but even he, a conservative Southerner, does not believe King one, and such allegations have no proper place in the debate on the bill.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517; the author''s conversations with Katzenbach (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.114). Names: Evans, Katzenbach, Russell, Martin Luther King.'
+    tags: [name:evans-courtney-a, name:katzenbach-nicholas, name:russell-richard-b, name:king-martin-luther-jr]
+  - id: cal.1963-11-01.king-2
+    when: Nov. 1
+    date: '1963-11-01'
+    place: nyc
+    thread: king
+    also: [intelligence, antisubversion]
+    c: The FBI's New York office reports that wiretaps on three lines at SCLC's office there were completed on Oct. 30, two having been on since Oct. 24, and asks headquarters to consider tapping Rustin and Levison's brother, Roy Bennett, too.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC New York to Director, Oct. 25, Oct. 31 and Nov. 1, 1963, 100-106670-246 and 249 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.115). Names: Rustin, Roy Bennett, Levison, Martin Luther King.'
+    tags: [name:rustin-bayard, name:levison-stanley-d, name:king-martin-luther-jr, name:roy-bennett, a:place:new-york-city]
   - id: cal.1963-11-02.mississippi-ms
     when: Nov. 2–4
     date: '1963-11-02'
@@ -808,9 +850,9 @@ entries:
       c: e38c09ec
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Nov. 2, 1963: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 593: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 593: 2'
         - 'w.zhou-enlai-waijiao-huodong 375–76: 1'
-        - 'w.chen-yi-nianpu 993: ?'
+        - 'w.chen-yi-nianpu 993: 2'
     tags: [polity:prc, polity:fr, name:mao-zedong, name:faure-edgar-jean, name:zhou-enlai, name:chen-yi, vis:only:prc+fr, a:place:shanghai, a:polity:fr, a:polity:jp, a:polity:uk]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-02.china-leadership-3
@@ -823,7 +865,7 @@ entries:
     src:
       c: 5d890ee7
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 593: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 593: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 375: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 304: 1'
         - 'w.jian-zhou-enlai 507: ?'
@@ -1644,6 +1686,14 @@ entries:
     c: Kennedy visits the FBI's New York office again and is briefed on espionage, the briefing agent later testifying he may have mentioned its mail intercepts.
     n: '[[w.sen-church-final-report-book-iii]], 663. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: New York Field Office to FBI headquarters, memorandum, Nov. 4, 1963 (cited by [[w.sen-church-final-report-book-iii]], 663 n.511); C. A. Evans to Belmont, memorandum, Nov. 4, 1963 (cited by [[w.sen-church-final-report-book-iii]], 663 n.511). Names: Kennedy.'
     tags: [name:kennedy-robert-f, a:place:new-york-city]
+  - id: cal.1963-11-04.cuba
+    when: Nov. 4, 1963
+    date: '1963-11-04'
+    thread: cuba
+    also: [oil]
+    c: 'Gordon Chase of the White House staff, looking back on the 1960 seizures: "We forced the Russians to pick up the tab in Cuba [and] the consequences of the decision may not have been thought out."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 121. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Plank, "1960 Cuban Intervention of American Oil Companies—Post Mortem," Nov. 4, 1963, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 121 n.39). Names: Chase.'
+    tags: [name:chase-gordon, a:polity:cu, a:polity:ussr]
   - id: cal.1963-11-05.states-and-cities
     when: Nov. 5
     date: '1963-11-05'
@@ -1886,10 +1936,10 @@ entries:
     place: washington
     thread: cuba
     also: [robert-kennedy]
-    c: 'Special meeting of the Special Group, Robert Kennedy present for the sabotage items and for "Cuba — Peace Feelers": Bundy, Castro would like a talk toward some "arrangement";{1} Attwood, in touch with Lechuga, a likely man for it.{2} The same day Bundy tells Attwood the President more interested than State in exploring the overtures.{3} The overtures enrage anti-Castro exiles in the United States.{4}'
-    n: 'Minutes, [FRUS 1961–63, XI, doc. 373](https://history.state.gov/historicaldocuments/frus1961-63v11/d373). [[w.schlesinger-robert-kennedy-and-his]], 553 (Bundy to Attwood); [[w.hsca-final-report]], 30; [[w.hsca-final-report]], 127. [[w.preston-war-council]], 70 (Bundy and Attwood''s initiative). See [[cal.1963-09-18.cuba]]. Names: Robert Kennedy, Bundy, Castro, Attwood, Lechuga, Kennedy.'
+    c: 'Special meeting of the Special Group, Robert Kennedy present for the sabotage items and for "Cuba — Peace Feelers": Bundy, Castro would like a talk toward some "arrangement";{1} Attwood, in touch with Lechuga, a likely man for it.{2} The same day Bundy tells Attwood the President more interested than State in exploring the overtures.{3} The overtures enrage anti-Castro exiles in the United States.{4} Bundy, in 1996: "We wanted to make a reality check on what could or could not be done with Fidel Castro"; with "no department of ''peaceful tricks,''" the task is a way "secret, secure and reliable."{7}'
+    n: 'Minutes, [FRUS 1961–63, XI, doc. 373](https://history.state.gov/historicaldocuments/frus1961-63v11/d373). [[w.schlesinger-robert-kennedy-and-his]], 553 (Bundy to Attwood); [[w.hsca-final-report]], 30; [[w.hsca-final-report]], 127; [[w.leogrande-back-channel-to-cuba]], 43–44. [[w.preston-war-council]], 70 (Bundy and Attwood''s initiative). See [[cal.1963-09-18.cuba]]. Names: Robert Kennedy, Bundy, Castro, Attwood, Lechuga, Kennedy.'
     src:
-      c: 0ca08eb7
+      c: 19ebf5d3
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d373: 1'
         - 'w.schlesinger-robert-kennedy-and-his 553: 2'
@@ -1897,6 +1947,7 @@ entries:
         - 'via w.preston-war-council 70 n.44c: 1'
         - 'w.hsca-final-report 30: 4'
         - 'w.hsca-final-report 127: 1, 2, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 43–44: 7'
     tags: [name:kennedy-robert-f, name:bundy-mcgeorge, name:castro-fidel, name:attwood-william, name:lechuga-carlos, name:kennedy-john-f, name:mccone-john-a, name:vance-cyrus, name:johnson-u-alexis, name:helms-richard, a:polity:cu, a:polity:us]
     time_range:
       - 1963-11-05T14:00Z
@@ -2515,6 +2566,21 @@ entries:
     c: Janet Travell, White House physician, writes to Robert Kennedy suggesting Sustagen, a protein supplement, late in the afternoon against fatigue.
     n: '[[w.thomas-robert-kennedy]], 274–75. To check: Janet Travell to Robert Kennedy, Nov. 5, 1963, Robert Kennedy Papers (cited by [[w.thomas-robert-kennedy]], 275 n.). Names: Robert Kennedy, Janet Travell.'
     tags: [name:kennedy-robert-f, name:travell-janet-g, ok:fields-time]
+  - id: cal.1963-11-05.cuba-2
+    when: Nov. 5
+    date: '1963-11-05'
+    place: washington
+    thread: cuba
+    also: [robert-kennedy]
+    c: 'On Attwood''s approach to Cuba: Bundy, though wary of one so close to the government, notes that Attwood knows Castro; Kennedy asks how he could get in and out unnoticed, and they weigh a cover story and retiring him from the UN first. Robert Kennedy holds that before any serious talk of détente the United States must require fundamental steps: an end of subversion in Latin America and removal of the Soviet troops.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 74, 75. See [[cal.1963-11-05.cuba]].'
+    tags: [name:attwood-william, name:bundy-mcgeorge, name:castro-fidel, name:kennedy-john-f, name:kennedy-robert-f, a:polity:cu, a:polity:us, a:polity:ussr]
+    time_range:
+      - 1963-11-05T14:00Z
+      - 1963-11-05T22:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
   - id: cal.1963-11-06.vietnam
     when: Nov. 6
     date: '1963-11-06'
@@ -2522,7 +2588,7 @@ entries:
     place: saigon
     thread: vietnam-saigon
     c: 'Lodge to Kennedy, eyes only, the last weekly report: the coup "a Vietnamese and a popular affair," but "the ground in which the coup seed grew into a robust plant was prepared by us." Prospects of victory "much improved, provided the Generals stay united."{1} Kennedy''s reply: "we necessarily faced and accepted the possibility that our position might encourage a change of government."{2}'
-    n: '[FRUS 1961–63, IV, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v04/d302) (telegram 949); [doc. 304](https://history.state.gov/historicaldocuments/frus1961-63v04/d304) (the reply). [[w.reeves-president-kennedy]], 651–52. Made public: FRUS 1961–63, IV (1991). See [[cal.1963-11-01.vietnam]]. Names: Lodge, Kennedy.'
+    n: '[FRUS 1961–63, IV, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v04/d302); [doc. 304](https://history.state.gov/historicaldocuments/frus1961-63v04/d304) (the reply). [[w.reeves-president-kennedy]], 651–52. Made public: FRUS 1961–63, IV (1991). See [[cal.1963-11-01.vietnam]]. Names: Lodge, Kennedy.'
     src:
       c: bc2e3ff3
       rows:
@@ -2904,7 +2970,7 @@ entries:
       c: 62ad0430
       rows:
         - 'w.cq-weekly-report Nov. 22, 1963, 2030–31: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: 1, 2'
   - id: cal.1963-11-06.congress-6
     when: Nov. 6
     date: '1963-11-06'
@@ -4307,6 +4373,15 @@ entries:
     c: A three-judge court in Indianapolis orders the Indiana General Assembly of 1965 to reapportion or face a court's redistricting, rejects a pending constitutional amendment, effective only in 1973, as "undue delay," and declines to draw districts itself at once.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260. CQ prints "the 1956 Indiana General Assembly". Check: the year of the Assembly meant.'
     tags: [state:in, a:place:indianapolis, a:place:indiana]
+  - id: cal.1963-11-08.king
+    when: Nov. 8
+    date: '1963-11-08'
+    place: atlanta
+    thread: king
+    also: [intelligence]
+    c: Taps on the one line at King's home and four at SCLC headquarters in Atlanta are completed. The FBI's Atlanta office takes an apartment at 300 West Peachtree Street, across from the Bureau's office, where agents or clerks monitor and record all five lines around the clock, seven days a week.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC Atlanta to Director, Nov. 27, 1963, 100-438794-43 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.115). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, a:place:atlanta]
   - id: cal.1963-11-09.state-constitutions-tx
     when: Nov. 9
     date: '1963-11-09'
@@ -4880,7 +4955,7 @@ entries:
     src:
       c: 0cfaa97d
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 768–69: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 768–69: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 762–63: 2'
     tags: [name:khrushchev-nikita-s, name:baibakov-nikolai-k, name:lomako, name:demichev-pyotr-n, name:polyansky-dmitri-s, name:a-p-rudakov, polity:ussr]
   - id: cal.1963-11-10.soviet-union-leadership-11
@@ -4960,7 +5035,7 @@ entries:
     src:
       c: 58926cce
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 773: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 773: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 762–63: 2'
     tags: [name:khrushchev-nikita-s, name:ustinov-dmitriy-f, name:mikoyan-anastas, name:kosygin-aleksei, polity:ussr]
   - id: cal.1963-11-10.soviet-union-leadership-26
@@ -5411,18 +5486,24 @@ entries:
     place: washington
     thread: cuba
     also: [robert-kennedy]
-    c: 'Morning, the President with Rusk, McNamara, Robert Kennedy, Bundy, McCone and others on Cuban operations: the CIA''s sabotage to proceed that weekend;{1} ninety days of patrols to catch Castro shipping arms.{2} Afternoon, Bundy to Attwood, orally at the President''s instruction: Vallejo to come to the United States first; the "flatly unacceptable" points, submission to external Communist influence and subversion in the hemisphere.{3}'
-    n: '[FRUS 1961–63, XI, doc. 376](https://history.state.gov/historicaldocuments/frus1961-63v11/d376) (the morning); [FRUS 1961–63, XI, doc. 377](https://history.state.gov/historicaldocuments/frus1961-63v11/d377) (Bundy''s record). [[w.schlesinger-robert-kennedy-and-his]], 553–54; [[w.thomas-robert-kennedy]], 449 (Thomas''s note: the President questions the sabotage program; Rusk against it; FitzGerald only hints at AMLASH, "in touch with three persons who are in the military"). See [[cal.1963-09-18.cuba]]. Names: Kennedy, Rusk, McNamara, Robert Kennedy, Bundy, McCone, Attwood, Castro.'
+    c: 'Morning, the President with Rusk, McNamara, Robert Kennedy, Bundy, McCone and others on Cuban operations: the CIA''s sabotage to proceed that weekend;{1} ninety days of patrols to catch Castro shipping arms.{2} Afternoon, Bundy to Attwood, orally at the President''s instruction: Vallejo to come to the United States first;{5} the "flatly unacceptable" points, submission to external Communist influence and subversion in the hemisphere.{6} FitzGerald reports four recent strikes, on a power plant, oil storage, a sawmill and a floating crane; asked about an air strike, the consensus is that the CIA plan on, looking toward January.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: '[FRUS 1961–63, XI, doc. 376](https://history.state.gov/historicaldocuments/frus1961-63v11/d376) (the morning); [FRUS 1961–63, XI, doc. 377](https://history.state.gov/historicaldocuments/frus1961-63v11/d377). [[w.schlesinger-robert-kennedy-and-his]], 553–54; [[w.thomas-robert-kennedy]], 449 (Thomas''s note: the President questions the sabotage program; Rusk against it; FitzGerald only hints at AMLASH, "in touch with three persons who are in the military"); [[w.leogrande-back-channel-to-cuba]], 75; [[w.schoultz-that-infernal-little-cuban]], 191; [[w.schoultz-that-infernal-little-cuban]], 211. See [[cal.1963-09-18.cuba]]. Names: Kennedy, Rusk, McNamara, Robert Kennedy, Bundy, McCone, Attwood, Castro, FitzGerald.'
     src:
-      c: 798dee58
+      c: 306648dd
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d376: 1, 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d377: 3'
-        - 'w.schlesinger-robert-kennedy-and-his 553–54: 3'
-        - 'via w.schlesinger-robert-kennedy-and-his 554 n.84: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d377: 5, 6'
+        - 'w.schlesinger-robert-kennedy-and-his 553–54: 5, 6'
+        - 'via w.schlesinger-robert-kennedy-and-his 554 n.84: 5, 6'
         - 'w.thomas-robert-kennedy 449: 1'
         - 'via w.thomas-robert-kennedy 449 n.minutes-of-the-meeting: 1'
-    tags: [name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:kennedy-robert-f, name:bundy-mcgeorge, name:mccone-john-a, name:attwood-william, name:castro-fidel, a:polity:us]
+        - 'w.leogrande-back-channel-to-cuba 75: 1, 2, 5, 6'
+        - 'w.schoultz-that-infernal-little-cuban 191: 1, 4'
+        - 'w.schoultz-that-infernal-little-cuban 211: 5'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:kennedy-robert-f, name:bundy-mcgeorge, name:mccone-john-a, name:attwood-william, name:castro-fidel, a:polity:us, name:fitzgerald-desmond]
     time_range:
       - 1963-11-12T11:00Z
       - 1963-11-12T17:00Z
@@ -5701,6 +5782,18 @@ entries:
     c: The Soviets announce that Barghoorn has been "arrested as a spy." Kohler cables Rusk that it was probably "retaliation" for the FBI's arrest of the Soviet agent Igor Ivanov in New York, the Russians wanting "trading material"; Kennedy, furious, has Bundy check, and Helms reports the professor had "no ties to the CIA or Army."
     n: '[[w.beschloss-crisis-years]], 660–61. To check: Bromley Smith to Bundy, Nov. 12, 1963; Kohler to Bundy and to Rusk, Nov. 13, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 661). Names: Barghoorn, Kohler, Rusk, Ivanov, Kennedy, Bundy, Helms.'
     tags: [name:barghoorn-frederick-c, name:kohler-foy-d, name:rusk-dean, name:ivanov-igor-a, name:kennedy-john-f, name:bundy-mcgeorge, name:helms-richard, a:place:new-york-city]
+  - id: cal.1963-11-12.cuba-2
+    when: Nov. 12
+    date: '1963-11-12'
+    thread: cuba
+    c: Chase writes "Some Arguments against Accommodation—A Rebuttal."{1} He lists the "numerous advantages which accrue from a discreet approach to Castro."{2}
+    n: '[[w.schoultz-that-infernal-little-cuban]], 209; [[w.schoultz-that-infernal-little-cuban]], 223. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase, "Some Arguments against Accommodation—A Rebuttal," Nov. 12, 1963, Box 39A, NSFK (cited by [[w.schoultz-that-infernal-little-cuban]], 209 n.135). Names: Chase.'
+    src:
+      c: af176c05
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 209: 1'
+        - 'w.schoultz-that-infernal-little-cuban 223: 2'
+    tags: [name:chase-gordon, a:polity:cu]
   - id: cal.1963-11-13.opinion
     when: Nov. 13
     date: '1963-11-13'
@@ -5936,7 +6029,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=545: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2019–20: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: 1, 2'
         - 'w.cq-weekly-report Dec. 13, 1963, 2159: 1, 2'
   - id: cal.1963-11-13.congress-2
     when: Nov. 13
@@ -5979,8 +6072,8 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=546: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2035–37: 1, 2'
-        - 'w.cq-weekly-report Nov. 22, 1963, ii: ?'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2110: ?'
+        - 'w.cq-weekly-report Nov. 22, 1963, ii: 1, 2'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2110: 1, 2'
     tags: [name:morrison-james-h]
   - id: cal.1963-11-13.congress-5
     when: Nov. 13
@@ -6104,6 +6197,19 @@ entries:
     c: Bundy cables Kohler that the President authorizes him to cancel a Soviet group's American visas, identified against another Autobahn incident, if that would help show it "wholly inappropriate to retaliate for real spies against bona fide scholars." Kohler sees Zorin and Smirnovsky to express "grave concern" at the "unwarranted arrest."
     n: '[[w.beschloss-crisis-years]], 661. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Bundy to Kohler, JFK Library; Kohler to Rusk, Nov. 13 and 14, 1963 (cited by [[w.beschloss-crisis-years]], 661). Names: Bundy, Kohler, Kennedy, Zorin, Smirnovsky. Check: the day of the call on Zorin.'
     tags: [name:bundy-mcgeorge, name:kohler-foy-d, name:kennedy-john-f, name:zorin-valerian, name:smirnovsky-mikhail-n]
+  - id: cal.1963-11-14.cuba-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: new-york-city
+    thread: cuba
+    c: Howard tells Vallejo Washington wants a preliminary meeting in New York to set the agenda before any talk in Havana.{1}
+    n: '[[w.leogrande-back-channel-to-cuba]], 75; [[w.schoultz-that-infernal-little-cuban]], 211. Made public: FRUS 1961–63, XI (1996). To check: Attwood chronology, FRUS 1961–63, XI, doc. 374 (cited by [[w.leogrande-back-channel-to-cuba]], 75). Names: Howard, Vallejo.'
+    src:
+      c: e08f9550
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 75: 1'
+        - 'w.schoultz-that-infernal-little-cuban 211: 1'
+    tags: [name:howard-lisa, name:rene-vallejo, a:place:washington, a:place:new-york-city, a:place:havana]
   - id: cal.1963-11-15.soviet-union-2
     when: Nov. 15
     date: '1963-11-15'
@@ -6168,6 +6274,20 @@ entries:
     c: 'Helms and the CIA''s Hershel Peake call on Robert Kennedy with evidence that Cuba is exporting revolution: a three-ton arms cache on a Venezuelan beach and blueprints for a coup against Betancourt before the Dec. 1 elections. Robert sends them over; at 6:15 p.m. they hand the President a rifle from the cache, its Cuban arms sanded off. Kennedy: "Great work.… I think maybe we''ve got him now."'
     n: '[[w.beschloss-crisis-years]], 666–67. To check: Helms interview; Helms–Peake visit, Nov. 19, 1963 (cited by [[w.beschloss-crisis-years]], 667). Names: Helms, Peake, Robert Kennedy, Kennedy, Betancourt, Castro.'
     tags: [name:helms-richard, name:hershel-peake, name:kennedy-robert-f, name:kennedy-john-f, name:betancourt-romulo, name:castro-fidel, a:polity:cu]
+  - id: cal.1963-11-19.cuba-3
+    when: Nov. 19
+    date: '1963-11-19'
+    thread: cuba
+    c: The Los Angeles Times heads its report of Kennedy's Miami speech "Kennedy Urges Cuban Revolt," the olive branch hidden in tough words.
+    n: '[[w.leogrande-back-channel-to-cuba]], 76. To check: "Kennedy Urges Cuban Revolt," *Los Angeles Times*, Nov. 19, 1963 (cited by [[w.leogrande-back-channel-to-cuba]], 76). Names: Kennedy.'
+    tags: [name:kennedy-john-f, ok:fields-place, a:place:miami, a:polity:cu]
+  - id: cal.1963-11-19.cuba-4
+    when: Nov. 19
+    date: '1963-11-19'
+    thread: cuba
+    c: 'Chase to Bundy: Attwood "agreed that this might be a good way for the Cubans to convey what was on their mind"; when Lechuga calls to set up the talk on an agenda, Attwood will get in touch.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 211. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Chase to Bundy, "Approach to Castro," Nov. 19, 1963, Box 1, Gordon Chase Papers (cited by [[w.schoultz-that-infernal-little-cuban]], 211 n.140). Names: Chase, Attwood, Lechuga, McGeorge Bundy.'
+    tags: [name:chase-gordon, name:attwood-william, name:lechuga-carlos, name:bundy-mcgeorge]
   - id: cal.1963-11-20.soviet-union
     when: Nov. 20
     date: '1963-11-20'
@@ -6209,6 +6329,14 @@ entries:
     c: 'Kennedy reminds George Ball by telephone that Lodge is flying back from Saigon: "I''ll be back from Texas Sunday. Come out to Camp David. Cabot Lodge will be there and we can go over these things."'
     n: '[[w.beschloss-crisis-years]], 669. To check: Ball, 310–15 (cited by [[w.beschloss-crisis-years]], 669). Names: Kennedy, Ball, Lodge. Check: compare [[cal.1963-11-20.trade]].'
     tags: [name:kennedy-john-f, name:ball-george-w, name:lodge-henry-cabot, ok:fields-place, a:place:saigon, a:place:texas, a:place:camp-david]
+  - id: cal.1963-11-20.cuba-2
+    when: Nov. 20
+    date: '1963-11-20'
+    place: havana
+    thread: cuba
+    c: Daniel gives Castro Kennedy's message at their first meeting. "He was drinking my words," Daniel recalls; Castro says at times, "Maybe he has changed. Maybe things are possible with this man." Kennedy could be "the greatest president," Castro says, one to understand coexistence, and sends back that all can return to normal on "mutual respect of sovereignty."
+    n: '[[w.leogrande-back-channel-to-cuba]], 78. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 78. Check: the calendar has Castro at Daniel''s hotel on the night of Nov. 19. To check: Daniel, interview for "Kennedy and Castro: The Secret History," 2003 (cited by [[w.leogrande-back-channel-to-cuba]], 78). Names: Daniel, Castro, Kennedy.'
+    tags: [name:jean-daniel, name:castro-fidel, name:kennedy-john-f]
   - id: cal.1963-11-21.soviet-union
     when: Nov. 21
     date: '1963-11-21'
@@ -6474,6 +6602,28 @@ entries:
     c: 'In the helicopter from Andrews Johnson says, "It was an awful thing.… That little woman was brave.… You fellows know I never aspired to this.… Kennedy could do things I know I couldn''t," and asks, "Any important matters pending?" McNamara describes the Pentagon''s worldwide alert. Bundy, walking toward the West Wing, says locked files belong to the family and Mrs. Kennedy will handle the funeral; Johnson: "That''s correct."'
     n: '[[w.beschloss-crisis-years]], 675. Names: Jacqueline Kennedy, Johnson, McNamara, Bundy.'
     tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:bundy-mcgeorge, name:kennedy-jacqueline]
+  - id: cal.1963-11-22.cuba-3
+    when: Nov. 22
+    date: '1963-11-22'
+    thread: cuba
+    follows:
+      - cal.1963-11-22.assassination
+    c: The Cuban diplomatic pouch is on its way to New York as Kennedy lies dying at Dallas, with Castro's agenda for a secret meeting on rapprochement, as the White House had asked. By Attwood's recollection, Castro's reply, proposing an agenda and suggesting talks, comes through the day after; no channel to the Oval Office and no U.S. policy team is ready to take it.
+    n: '[[w.leogrande-back-channel-to-cuba]], 80. To check: William Attwood, oral history, Nov. 8, 1965, 10, Kennedy Library (cited by [[w.leogrande-back-channel-to-cuba]], 80 n.5). See [[cal.1963-11-19.cuba]]. The order: after [[cal.1963-11-22.assassination]], [[w.leogrande-back-channel-to-cuba]], 80 (as Kennedy lay dying). Names: Castro, Kennedy, Attwood.'
+    tags: [name:castro-fidel, name:kennedy-john-f, name:attwood-william, ok:fields-place, a:place:new-york-city, a:place:dallas]
+  - id: cal.1963-11-22.cuba-4
+    when: Nov. 22
+    date: '1963-11-22'
+    place: varadero
+    thread: cuba
+    also: [press-world]
+    c: 'At Varadero, where a Florida station brings the reports of the assassination, Castro rails at the "disgusting" details. Daniel: without Kennedy there is no mission. By his estimate both men seemed ready to make peace. Local fishermen, he recalls, had brought a big, fresh fish for lunch as "a homage to Fidel." Castro, years later, calls Kennedy''s message "a gesture," a wish "to establish a certain kind of communication."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 42, 78. To check: Daniel, interview for "Kennedy and Castro: The Secret History," 2003 (cited by [[w.leogrande-back-channel-to-cuba]], 78). See [[cal.1963-11-22.cuba-2]].'
+    tags: [name:castro-fidel, name:jean-daniel, name:kennedy-john-f, a:place:florida]
+    time_range:
+      - 1963-11-22T16:00Z
+      - 1963-11-22T21:00Z
+    time_zone: America/Havana
   - id: cal.1963-11-23.republican-party-2
     when: Nov. 23
     date: '1963-11-23'
@@ -6555,6 +6705,15 @@ entries:
     c: 'Johnson, keeping the dead President''s appointment with Lodge, tells him: "Tell those generals in Saigon that Lyndon Johnson intends to stand by our word."'
     n: '[[w.beschloss-crisis-years]], 680. To check: Manchester, *Death of a President*, 543; Halberstam, 298–99 (cited by [[w.beschloss-crisis-years]], 680). Names: Johnson, Lodge.'
     tags: [name:johnson-lyndon-b, name:lodge-henry-cabot, a:place:saigon]
+  - id: cal.1963-11-24.cuba
+    when: Nov. 24
+    date: '1963-11-24'
+    place: havana
+    thread: cuba
+    also: [assassination]
+    c: 'Castro, seriously alarmed, in a televised speech, in a decidedly moderate tone as the leaders gather in Washington for the funeral: the President''s death "can have very negative repercussions for the interests of our country"; but the question is the interest of the whole world, not Cuba''s alone.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 81. To check: "Excerpts from Castro''s Talk," *New York Times*, Nov. 25, 1963 (cited by [[w.leogrande-back-channel-to-cuba]], 81 n.7). Names: Castro, Kennedy.'
+    tags: [name:castro-fidel, name:kennedy-john-f, a:place:washington, a:polity:cu]
   - id: cal.1963-11-25.assassination-21
     when: Nov. 25
     date: '1963-11-25'
@@ -6601,6 +6760,28 @@ entries:
     c: At the reception Mikoyan trembles, "terrified"; as Jacqueline Kennedy speaks to him of her husband's work for peace, he covers his face with both hands.
     n: '[[w.beschloss-crisis-years]], 681. To check: Manchester, *Death of a President*, 609–10; Rusk interview (cited by [[w.beschloss-crisis-years]], 681). Names: Mikoyan, Jacqueline Kennedy, Kennedy.'
     tags: [name:mikoyan-anastas, name:kennedy-jacqueline, name:kennedy-john-f]
+  - id: cal.1963-11-25.cuba
+    when: Nov. 25
+    date: '1963-11-25'
+    place: washington
+    thread: cuba
+    c: 'Chase, not knowing Castro''s reply has arrived, to McGeorge Bundy: the assassination makes accommodation with Castro more doubtful;{2} Kennedy could have gotten away with it at a minimum of domestic heat, but Johnson, with no record of being nasty to Castro, would risk the charge of "going soft," and Oswald''s pro-Castro label makes rapprochement harder.{3} Yet let Attwood meet Lechuga if the Cubans start it: little to lose, a reading of what Castro holds negotiable, the Soviet tie among it, and of how November 22 looks to him.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XI, doc. 378](https://history.state.gov/historicaldocuments/frus1961-63v11/d378) (course 3(c): schedule a meeting, do not initiate it). [[w.leogrande-back-channel-to-cuba]], 79, 81; [[w.schoultz-that-infernal-little-cuban]], 223. Made public: FRUS 1961–63, XI (1996). Names: Chase, McGeorge Bundy, Castro, Johnson, Kennedy, Oswald, Attwood, Lechuga.'
+    src:
+      c: '51468665'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d378: 2, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 79, 81: 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 223: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'LeoGrande and Kornbluh (2014): only Chase, McGeorge Bundy''s aide, seemed able to focus on the opening left by the last days of the Kennedy administration ([[w.leogrande-back-channel-to-cuba]], 81).'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel, name:johnson-lyndon-b, name:kennedy-john-f, name:oswald-lee-harvey, name:attwood-william, name:lechuga-carlos, a:polity:ussr]
   - id: cal.1963-11-26.assassination-5
     when: Nov. 26
     date: '1963-11-26'
@@ -6824,6 +7005,33 @@ entries:
     c: The Security Index names 10,519 people, 1,967 of them marked for the Detcom program of priority apprehension because "their training, violent tendencies and prominence in subversive activity" make them the greatest threat in a national emergency.
     n: '[[w.sen-church-final-report-book-iii]], 468 n.378. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. C. Sullivan to A. H. Belmont, memorandum, Nov. 26, 1963 (cited by [[w.sen-church-final-report-book-iii]], 468 n.378). Names: William C. Sullivan, Alan H. Belmont. Check: the place.'
     tags: [name:sullivan-william-c, name:belmont-alan-h]
+  - id: cal.1963-11-28.cuba
+    when: Nov. 28
+    date: '1963-11-28'
+    place: washington
+    thread: cuba
+    c: 'Johnson to McCone, at the President''s residence: Cuba is a situation "we could not live with," more aggressive policies must be evolved, no repetition of the 1961 fiasco;{2} he asks how effective the policy and economic denial are and how Castro is to be disposed of, and looks to the CIA for firm recommendations.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XI, doc. 381](https://history.state.gov/historicaldocuments/frus1961-63v11/d381) (editorial note: McCone''s memorandum for the record, Nov. 29; half an hour); [[w.leogrande-back-channel-to-cuba]], 80. [[w.schoultz-that-infernal-little-cuban]], 213. Made public: FRUS 1961–63, XI (1996). To check: McCone, memorandum for the record, Nov. 29, 1963, CIA (cited by FRUS 1961–63, XI, doc. 381). Names: Johnson, McCone, Castro.'
+    src:
+      c: 1e881659
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d381: 2, 3'
+        - 'w.leogrande-back-channel-to-cuba 80: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 213: 3'
+    tags: [name:johnson-lyndon-b, name:mccone-john-a, name:castro-fidel, a:polity:cu]
+  - id: cal.1963-11-28.latin-america-venezuela-2
+    when: Nov. 28
+    date: '1963-11-28'
+    place: caracas
+    thread: latin-america-venezuela
+    also: [cuba]
+    part_of: cal.1963-11-28.latin-america-venezuela
+    c: Venezuela traces the three tons of arms to Cuba through the serial numbers of Belgian rifles sold to the Cuban army and through the captured boat's outboard motor, lately shipped from Montreal to Cuba's agrarian reform institute.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 227.'
+    tags: [a:polity:ve, a:polity:cu, a:place:montreal, a:polity:be]
   - id: cal.1963-11-29.intelligence-2
     when: By Nov. 29
     date: '1963-11-29'
@@ -7381,7 +7589,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=549: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2031: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2131, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2131, 2134: 1, 2'
     tags: [a:place:key-west, a:polity:cu, a:place:aberdeen]
   - id: cal.1963-11-14.trade-2
     when: Nov. 14
@@ -7964,7 +8172,7 @@ entries:
       c: 7737a363
       rows:
         - 'w.dobrynin-in-confidence 110–11: all'
-        - 'w.taubman-khrushchev 604: ?'
+        - 'w.taubman-khrushchev 604: all'
     tags: [name:kennedy-robert-f, name:dobrynin-anatoly, name:khrushchev-nikita-s, name:kennedy-john-f, a:polity:ussr]
     time_range:
       - 1963-11-15T14:00Z
@@ -8040,7 +8248,7 @@ entries:
     src:
       c: 81ef148c
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 595: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 595: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 585: 1'
         - 'w.yang-shangkun-riji II, 327: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1778: ?'
@@ -10119,7 +10327,7 @@ entries:
     src:
       c: 3e4148d2
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 596: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 596: 1, 2, 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 585: 1'
         - 'w.yang-shangkun-riji II, 327: 1, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1778: ?'
@@ -10165,7 +10373,7 @@ entries:
       c: '56817776'
       rows:
         - 'w.chen-yi-nianpu 995: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 300: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 300: 1'
         - 'w.kang-sheng-nianpu 328–29 n.1532: 2'
     tags: [polity:prc, name:chen-yi, name:kang-sheng, name:peng-zhen, name:zhou-enlai, a:place:peking]
     time_zone: Asia/Shanghai
@@ -10363,7 +10571,7 @@ entries:
     thread: japan
     also: [economy]
     c: 'The Consultative Task Force on the interest equalization tax at State: Yamashita for Japan; Daane of the Treasury, Barnett and Trezise for the United States. The Japanese worry at the delay and at budgeting for foreign capital; Europe''s markets disappointing. The Americans: the bill unchanged, delayed by "legislative glue"; the House perhaps in December, the Senate in January; no backing for the *Post*''s and the *Times*''s capital issues committee.'
-    n: '[FRUS 1961–63, IX: Foreign Economic Policy, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v09/d83) (State to Tokyo, telegram 1317, Nov. 20). Made public: FRUS 1961–63, IX (1995). See [[cal.1963-07-29.japan-and-korea]]. Names: Daane, Trezise.'
+    n: '[FRUS 1961–63, IX: Foreign Economic Policy, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v09/d83). Made public: FRUS 1961–63, IX (1995). See [[cal.1963-07-29.japan-and-korea]]. Names: Daane, Trezise.'
     src:
       c: 140cb5f7
       rows:
@@ -10380,7 +10588,7 @@ entries:
     date: '1963-11-18'
     thread: cuba
     c: 'Attwood, by his testimony in 1975, telephones a member of Castro''s staff in Cuba. On White House instructions: the United States favors preliminary negotiations at the United Nations, not in Cuba as the Cubans proposed, and wants to work out an agenda.'
-    n: '[[w.sen-church-alleged-assassination-plots]], 174 (Atwood, testimony, July 10, 1975, 8–9; the report spells Atwood); [[w.beschloss-crisis-years]], 659. Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1963-10-24.cuba]]. Names: Attwood, Castro.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 174 (Atwood, testimony, July 10, 1975, 8–9; the report spells Atwood); [[w.beschloss-crisis-years]], 659; [[w.leogrande-back-channel-to-cuba]], 75–76. Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1963-10-24.cuba]]. Names: Attwood, Castro.'
     tags: [name:attwood-william, name:castro-fidel, a:polity:cu, a:polity:us]
   - id: cal.1963-11-18.china-leadership
     when: Nov. 18
@@ -10570,7 +10778,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2031, 2062: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2131, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2131, 2134: 1, 2'
         - 'w.cq-weekly-report Dec. 13, 1963, 2152: 1, 2'
     tags: [name:sheppard-harry-r, name:vinson-carl, a:place:iowa, a:place:minnesota]
   - id: cal.1963-11-18.defense-2
@@ -10705,7 +10913,7 @@ entries:
     also: [latin-america, elections-1964]
     part_of: cal.1963-11-18.cuba
     c: 'Kennedy at Miami: the Alliance is no external aid program but a battle for progress and freedom; the United States has committed $2.3 billion; 10 of 19 countries beat 2.5 percent growth a head last year; privilege must yield to the nation''s needs. Latin America''s 200 million will be 400 million by the 1980s, half its children without schools; aid takes under 1 percent of the federal budget, and Latin Americans must do the reshaping. He backs the new Inter-American Committee for the Alliance. Private capital is essential; its net inflow fell almost $250 million.'
-    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052. See [[cal.1963-11-18.cuba]]. Names: Kennedy.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052. [[w.leogrande-back-channel-to-cuba]], 76. See [[cal.1963-11-18.cuba]]. Names: Kennedy.'
     tags: [name:kennedy-john-f, a:place:miami, a:polity:us, a:polity:cu]
   - id: cal.1963-11-18.cuba-4
     when: Nov. 18
@@ -10714,9 +10922,19 @@ entries:
     thread: cuba
     also: [latin-america, elections-1964]
     part_of: cal.1963-11-18.cuba
-    c: 'Kennedy at Miami. Four fronts: social justice, his civil rights legislation included; economic welfare; constitutional democracy, which the United States will support; and halting Communist subversion, with help to any government that asks against a foreign-linked takeover, and no second Cuba. Castroism has far fewer followers. A sovereign Cuba will have American friendship and aid. Doubters of the Marshall Plan were wrong.'
-    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052, 2053. See [[cal.1963-11-18.cuba]]. Names: Kennedy.'
-    tags: [name:kennedy-john-f, a:place:miami, a:polity:us, a:polity:cu]
+    c: 'Kennedy at Miami. Four fronts: social justice, his civil rights legislation included; economic welfare; constitutional democracy, which the United States will support;{4} and halting Communist subversion, with help to any government that asks against a foreign-linked takeover, and no second Cuba.{5} Castroism has far fewer followers. A sovereign Cuba will have American friendship and aid. Doubters of the Marshall Plan were wrong.{6} He calls Cuba a tool of outside powers for subverting the other republics: "This and this alone divides us."{2} Schlesinger, who helps write the speech, later says its words are meant to tell Castro that normalization is possible.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052, 2053. [[w.leogrande-back-channel-to-cuba]], 76; [[w.schoultz-that-infernal-little-cuban]], 212. To check: Schlesinger, interview with the authors (cited by [[w.leogrande-back-channel-to-cuba]], 76). See [[cal.1963-11-18.cuba]]. Names: Kennedy, Schlesinger, Castro.'
+    src:
+      c: 6f3696e9
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2052, 2053: 4, 5, 6'
+        - 'w.leogrande-back-channel-to-cuba 76: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 212: 5'
+    tags: [name:kennedy-john-f, a:place:miami, a:polity:us, a:polity:cu, name:schlesinger-arthur-m-jr, name:castro-fidel]
   - id: cal.1963-11-18.medicare-2
     when: Nov. 18
     date: '1963-11-18'
@@ -10858,14 +11076,16 @@ entries:
     when: Nov. 19
     date: '1963-11-19'
     thread: cuba
-    c: 'Bundy to Attwood: the President wants to see him as soon as he has talked with Lechuga; he will not leave Washington again but for a brief trip to Dallas. That night, in Havana, Castro comes to Jean Daniel''s hotel and talks till four: "I believe Kennedy is sincere."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 554–56; [[w.hsca-final-report]], 127; [[w.beschloss-crisis-years]], 659. To check: [[w.attwood-reds-and-the-blacks]], 144 (cited by [[w.schlesinger-robert-kennedy-and-his]], 554 n.87). See [[cal.1963-09-18.cuba]]. Names: Bundy, Attwood, Kennedy, Lechuga, Castro.'
+    c: 'Bundy to Attwood: the President wants to see him as soon as he has talked with Lechuga; he will not leave Washington again but for a brief trip to Dallas. That night, in Havana, Castro comes to Jean Daniel''s hotel and talks till four: "I believe Kennedy is sincere."{1} By Daniel''s account, Castro suggests Kennedy could be the greatest President, understanding at last that capitalists and socialists can coexist.{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 554–56; [[w.hsca-final-report]], 127; [[w.beschloss-crisis-years]], 659; [[w.leogrande-back-channel-to-cuba]], 78; [[w.leogrande-back-channel-to-cuba]], 84 (the suggestion). To check: [[w.attwood-reds-and-the-blacks]], 144 (cited by [[w.schlesinger-robert-kennedy-and-his]], 554 n.87). See [[cal.1963-09-18.cuba]]. Names: Bundy, Attwood, Kennedy, Lechuga, Castro.'
     src:
-      c: 8fabc91b
+      c: f597468e
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 554–56: all'
-        - 'w.hsca-final-report 127: all'
-        - 'w.beschloss-crisis-years 659: all'
+        - 'w.schlesinger-robert-kennedy-and-his 554–56: 1'
+        - 'w.hsca-final-report 127: 1'
+        - 'w.beschloss-crisis-years 659: 1'
+        - 'w.leogrande-back-channel-to-cuba 78: 1'
+        - 'w.leogrande-back-channel-to-cuba 84: 2'
     tags: [name:bundy-mcgeorge, name:attwood-william, name:kennedy-john-f, name:lechuga-carlos, name:castro-fidel, a:place:washington, a:place:havana, a:place:dallas]
     time_range:
       - 1963-11-19T14:00Z
@@ -11033,7 +11253,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-bomb]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the fifth commentary, "The two lines on the question of war and peace."{2} It sets Khrushchev in the line of the Second International, of Bernstein and Kautsky; lists the American arms drive against the Soviet Union;{3} and calls his "nuclear fetishism and nuclear blackmail" the ground of modern revisionism on war and peace.{4}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1963 (printed Nov. 19). [[w.lengxi-shinian-lunzhan-1956-1966]], 653–55 (Nov. 19; before Wu left for Korea, Mao asked that the article carry new matter, the false peace and real arms drive of the United States and the Soviet Union, the American above all, and China''s own peace diplomacy (the Korean armistice talks, Geneva in 1954, the Warsaw talks), not Khrushchev''s Caribbean course, "adventurism, then capitulation"; Qiao Guanhua, deputy head of the drafting group since the July talks, finished the revision; Khrushchev''s two speeches of late October and early November, attacking China and asking an end to the polemic, the Central Committee judged insincere and decided to ignore); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the fifth group''s topic, the two lines on war and peace, assigned to the People''s Daily group); [[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 19 the fifth commentary, "The two lines on the question of war and peace," six parts; the Second International; "nuclear fetishism"). [[w.qian-xiangli-lishi-de-bianju]], 359 (the fifth commentary); [[w.kang-sheng-nianpu]], 329. To check: the commentary, [[w.renmin-ribao]], Nov. 19, 1963, and [[w.hongqi]], no. 22 (1963); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). See [[cal.1963-11-18.china-leadership-4]]. Names: Khrushchev.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1963 (printed Nov. 19). [[w.lengxi-shinian-lunzhan-1956-1966]], 653–55 (Nov. 19; before Wu left for Korea, Mao asked that the article carry new matter, the false peace and real arms drive of the United States and the Soviet Union, the American above all, and China''s own peace diplomacy (the Korean armistice talks, Geneva in 1954, the Warsaw talks), not Khrushchev''s Caribbean course, "adventurism, then capitulation"; Qiao Guanhua, deputy head of the drafting group since the July talks, finished the revision; Khrushchev''s two speeches of late October and early November, attacking China and asking an end to the polemic, the Central Committee judged insincere and decided to ignore); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the fifth group''s topic, the two lines on war and peace, assigned to the People''s Daily group); [[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 19 the fifth commentary, "The two lines on the question of war and peace," six parts; the Second International; "nuclear fetishism"). [[w.qian-xiangli-lishi-de-bianju]], 359 (the fifth commentary); [[w.kang-sheng-nianpu]], 329; [[w.danhui-1959-1973]], 77 n.185. To check: the commentary, [[w.renmin-ribao]], Nov. 19, 1963, and [[w.hongqi]], no. 22 (1963); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). See [[cal.1963-11-18.china-leadership-4]]. Names: Khrushchev.'
     src:
       c: e03fddf3
       rows:
@@ -11044,6 +11264,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: 2, 4'
         - 'w.qian-xiangli-lishi-de-bianju 359: 2'
         - 'w.kang-sheng-nianpu 329: 1, 2, 3, 4'
+        - 'w.danhui-1959-1973 77 n.185: 1, 2, 3, 4'
     tags: [polity:prc, name:khrushchev-nikita-s, a:place:peking, a:polity:ussr]
   - id: cal.1963-11-19.china-leadership-2
     when: Nov. 19
@@ -11107,7 +11328,7 @@ entries:
     thread: china-polemic
     also: [china-border-war]
     c: 'A second Foreign Ministry note to the Soviet government: "the whole Sino-Soviet border has many questions needing discussion."'
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 467. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: [[w.danhui-1969-nian-zhong-su]], 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). See [[cal.1963-09-27.china-polemic]].'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 467; [[w.danhui-1959-1973]], 105. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: [[w.danhui-1969-nian-zhong-su]], 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). See [[cal.1963-09-27.china-polemic]].'
     tags: [polity:prc, polity:ussr]
   - id: cal.1963-11-19.africa
     when: Nov. 19
@@ -11155,7 +11376,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=557: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2023–24: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: 1, 2'
         - 'w.cq-weekly-report Dec. 13, 1963, 2151: 1, 2'
     tags: [name:kirwan-michael-j, name:westland-alfred-j]
   - id: cal.1963-11-19.atomic-power
@@ -11760,12 +11981,12 @@ entries:
     also: [soviet-union, china-zhou-foreign, comecon, albania]
     follows:
       - cal.1963-11-20.china-leadership-3
-    c: 'Zhou Enlai receives the new Albanian Ambassador, Nesti Nase: two dogmatisms, one to spread revisionism as dogma, the other not applying the general truths of Marxism-Leninism to one''s own conditions, no attention to ways of struggle, the same for all;{1} truth or error alike, only in practice are they told apart.{2}'
+    c: 'Zhou Enlai receives the new Albanian Ambassador, Nesti Nase: two dogmatisms, one to spread revisionism as dogma, the other not applying the general truths of Marxism-Leninism to one''s own conditions, no attention to ways of struggle, the same for all;{1} truth or error alike, only in practice are they distinguished.{2}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 596 (Nov. 20, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 20, 1963; 下午2时, 中南海西花厅). Continues 597. Made public: 1993. The order: after [[cal.1963-11-20.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 376, its order on the page). Names: Zhou Enlai, Nesti Nase.'
     src:
-      c: 8769a1ce
+      c: 37cded8f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 596: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 596: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 376: 1'
     tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al, name:nesti-nase]
     time_zone: Asia/Shanghai
@@ -11783,7 +12004,7 @@ entries:
     src:
       c: bfe03f51
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 597: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 597: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 376: 1'
     tags: [polity:prc, polity:hu, name:zhou-enlai, vis:only:prc+hu, a:polity:hu]
   - id: cal.1963-11-20.china-leadership-3
@@ -12201,7 +12422,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2019–21: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2134: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2134: 1, 2'
     tags: [name:young-stephen-m, name:webb-james-e]
   - id: cal.1963-11-20.congress-3
     when: Nov. 20
@@ -12224,7 +12445,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=561: 1'
         - 'w.cq-weekly-report Nov. 22, 1963, 2021–22, 2062: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2143: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2143: 1, 2'
     tags: [name:hosmer-craig, name:lipscomb-glenard-p, name:gross-h-r]
   - id: cal.1963-11-20.testing-2
     when: Nov. 20
@@ -12889,9 +13110,9 @@ entries:
     src:
       c: e182306a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 597: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 597: 1, 2'
         - 'w.yang-shangkun-riji II, 329: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1778: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1778: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 300: ?'
         - 'w.qian-xiangli-lishi-de-bianju 485: 1'
     tags: [polity:prc, name:zhou-enlai, name:nie-rongzhen, vis:only:prc]
@@ -13542,8 +13763,11 @@ entries:
     date: '1963-11-22'
     place: paris
     thread: cuba
-    c: 'Paris.{1} FitzGerald and the case officer meet Cubela: a cache with high-powered rifles to be dropped in Cuba;{2} "everything he needed (telescopic sight, silencer, all the money he wanted)";{3} a ball-point pen with a hypodermic needle, Blackleaf-40 recommended.{4} Leaving, they learn the President has been shot.{5} Cubela, given a ballpoint pen holding a poison needle, thinks it fit for an amateur and asks instead for rifles with telescopic sights and explosives; after the news from Dallas the meeting adjourns.{6}'
-    n: '[S. Rep. No. 94-465, 88–89 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=99). [[w.schlesinger-robert-kennedy-and-his]], 548; [[w.paterson-contesting-castro]], 261–62 n.51 (Paris; the pen with a poisonous hypodermic needle); [[w.jones-bay-of-pigs]], 165 (Paris; the poison pen, which Cubela rejects; leaving, they learn of the President''s death); [[w.hsca-final-report]], 112; [[w.beschloss-crisis-years]], 674. Made public: the Church Committee''s interim report, Nov. 20, 1975. Check: Thomas: on Nov. 19 the CIA sent back word it would provide a cache of arms, the rifle among them, on the island (271). Check: Thomas has the case officer offer Cubela the poison pen (273); CIA officials: for self-defense; Cubela rejected it (Thomas, 450). To check: the CIA Inspector General''s report, 1967, 90, 93a–94; Sanchez testimony, July 29, 1975, 114–15, 117, and Feb. 11, 1976, 76, 84–85, Church Committee (cited by [[w.jones-bay-of-pigs]], 165 n.31). See [[cal.1963-10-29.cuba]].'
+    c: 'Paris.{1} FitzGerald and the case officer meet Cubela: a cache with high-powered rifles to be dropped in Cuba;{2} "everything he needed (telescopic sight, silencer, all the money he wanted)";{3} a ball-point pen with a hypodermic needle, Blackleaf-40 recommended.{4} Leaving, they learn the President has been shot.{5} Cubela, given a ballpoint pen holding a poison needle, thinks it fit for an amateur and asks instead for rifles with telescopic sights and explosives;{7} after the news from Dallas the meeting adjourns.{8}'
+    cut_from:
+      '7': '6'
+      '8': '6'
+    n: '[S. Rep. No. 94-465, 88–89 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=99). [[w.schlesinger-robert-kennedy-and-his]], 548; [[w.paterson-contesting-castro]], 261–62 n.51 (Paris; the pen with a poisonous hypodermic needle); [[w.jones-bay-of-pigs]], 165 (Paris; the poison pen, which Cubela rejects; leaving, they learn of the President''s death); [[w.hsca-final-report]], 112; [[w.beschloss-crisis-years]], 674; [[w.leogrande-back-channel-to-cuba]], 43; [[w.schoultz-that-infernal-little-cuban]], 194; [[w.schoultz-that-infernal-little-cuban]], 199. Made public: the Church Committee''s interim report, Nov. 20, 1975. Check: Thomas: on Nov. 19 the CIA sent back word it would provide a cache of arms, the rifle among them, on the island (271). Check: Thomas has the case officer offer Cubela the poison pen (273); CIA officials: for self-defense; Cubela rejected it (Thomas, 450). To check: the CIA Inspector General''s report, 1967, 90, 93a–94; Sanchez testimony, July 29, 1975, 114–15, 117, and Feb. 11, 1976, 76, 84–85, Church Committee (cited by [[w.jones-bay-of-pigs]], 165 n.31). See [[cal.1963-10-29.cuba]].'
     src:
       c: 625925b5
       rows:
@@ -13556,7 +13780,10 @@ entries:
         - 'via w.jones-bay-of-pigs 165 n.31d: 1, 4, 5'
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=99: 2, 3, 4, 5'
         - 'w.hsca-final-report 112: 1, 2, 3, 4, 5'
-        - 'w.beschloss-crisis-years 674: 6'
+        - 'w.beschloss-crisis-years 674: 7, 8'
+        - 'w.leogrande-back-channel-to-cuba 43: 1, 2, 3, 4, 5, 7, 8'
+        - 'w.schoultz-that-infernal-little-cuban 194: 4'
+        - 'w.schoultz-that-infernal-little-cuban 199: 7'
     tags: [a:place:paris, a:polity:cu]
     variants:
       - unit: '2'
@@ -13616,6 +13843,7 @@ entries:
         - 'w.black-richard-m-nixon 452: 1, 2, 3, 5, 6'
         - 'via w.ambrose-nixon II, 32 n.64: 2'
         - 'w.wicker-one-of-us 267–68: 5, 6, 4'
+        - 'via x.1990-09.nixon-interview-aitken: 5, 6, 2, 3'
     tags: [name:nixon-richard-m, name:hoover-j-edgar, a:place:new-york-city, a:place:dallas, name:oswald-marina, name:oswald-lee-harvey]
   - id: cal.1963-11-22.right-and-the-military
     when: Nov. 22
@@ -13878,7 +14106,7 @@ entries:
     follows:
       - cal.1963-11-22.assassination
     c: 'Havana.{1} Jean Daniel with Castro, on the chances of an understanding, when the news of the President''s assassination reaches them. Castro, again and again: "Es una mala noticia."{2} Told the President is wounded, Castro says that if he can be saved he is "already reelected"; told he is dead, "Everything is going to change.… At least Kennedy was an enemy to whom we had become accustomed," and later, "They will try to put the blame on us for this thing." He cancels his engagements, fearing a pretext for invasion.{3}'
-    n: '[[w.paterson-contesting-castro]], 261 n.50; [[w.schlesinger-robert-kennedy-and-his]], 556 (lunch at Castro''s villa at the beach; "Es una mala noticia"; later, questions on Johnson: "What authority does he exercise over the CIA?"); [[w.beschloss-crisis-years]], 678. To check: [[w.daniel-when-castro-heard-the]], 7 (cited by [[w.paterson-contesting-castro]], 261 n.50); Daniel, *New Republic*, Dec. 21, 1963 (cited by [[w.beschloss-crisis-years]], 678). See [[cal.1963-10-24.cuba]]. Names: Castro.'
+    n: '[[w.paterson-contesting-castro]], 261 n.50; [[w.schlesinger-robert-kennedy-and-his]], 556 (lunch at Castro''s villa at the beach; "Es una mala noticia"; later, questions on Johnson: "What authority does he exercise over the CIA?"); [[w.beschloss-crisis-years]], 678. Check: the line places the lunch in Havana; LeoGrande and Kornbluh put it at Varadero Beach (42, 78). To check: [[w.daniel-when-castro-heard-the]], 7 (cited by [[w.paterson-contesting-castro]], 261 n.50); Daniel, *New Republic*, Dec. 21, 1963 (cited by [[w.beschloss-crisis-years]], 678). See [[cal.1963-10-24.cuba]]. Names: Castro, Daniel, Kennedy.'
     src:
       c: df660ed9
       rows:
@@ -13887,7 +14115,7 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 556: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 556 n.89: 2'
         - 'w.beschloss-crisis-years 678: 3'
-    tags: [name:castro-fidel, a:place:havana]
+    tags: [name:castro-fidel, a:place:havana, name:jean-daniel, name:kennedy-john-f]
     time_range:
       - 1963-11-22T16:00Z
       - 1963-11-22T21:00Z
@@ -14595,7 +14823,7 @@ entries:
     src:
       c: 0afaafe6
       rows:
-        - 'w.johnson-white-house-diary 4–5: ?'
+        - 'w.johnson-white-house-diary 4–5: 1'
         - 'w.odonnell-johnny-we-hardly-knew 33–34: ?'
         - 'w.beschloss-crisis-years 672: 2'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:odonnell-kenneth-p, name:thornberry-william-h, name:brooks-jack-b, name:kennedy-jacqueline, name:kilduff-malcolm, name:nellie-connally]
@@ -14715,7 +14943,7 @@ entries:
     src:
       c: 1416914e
       rows:
-        - 'w.odonnell-johnny-we-hardly-knew 26: ?'
+        - 'w.odonnell-johnny-we-hardly-knew 26: 1'
         - 'w.hsca-final-report 38: 2'
     tags: [name:odonnell-kenneth-p, state:tx, a:place:fort-worth, a:place:texas, a:place:dallas]
   - id: cal.1963-11-22.democratic-party-6
@@ -14757,7 +14985,7 @@ entries:
     src:
       c: 26bd1fc0
       rows:
-        - 'w.odonnell-johnny-we-hardly-knew 37–38: ?'
+        - 'w.odonnell-johnny-we-hardly-knew 37–38: 3'
         - 'w.obrien-no-final-victories 163: 1'
     tags: [name:odonnell-kenneth-p, name:johnson-lyndon-b, name:kennedy-robert-f, name:hughes-sarah-t, state:tx, city:dallas, a:place:dallas]
     variants:
@@ -14910,8 +15138,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 376: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 585: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 306: 2'
-        - 'w.chen-yi-nianpu 996: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 301: ?'
+        - 'w.chen-yi-nianpu 996: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 301: 2'
         - 'w.zhu-de-nianpu-xinbian III, 1892: ?'
         - 'w.qian-xiangli-lishi-de-bianju 333: ?'
     tags: [polity:prc, polity:af, name:zhou-enlai, a:place:peking, a:polity:prc, a:polity:af]
@@ -16467,7 +16695,7 @@ entries:
     place: nyc
     thread: assassination
     also: [republican-party]
-    c: 'New York, written through the night, by Nixon''s account.{3} Nixon to Jacqueline Kennedy, by letter: "While the hand of fate made Jack and me political opponents I always cherished the fact that we were personal friends from the time we came to the Congress together in 1947";{5} the nation "forever grateful for your service as First Lady."{6} Of "the hand of fate" that brought them together, he also writes of the "mystique of the young at heart" that Mrs. Kennedy showed in the White House.{2}'
+    c: 'New York, written through the night, by Nixon''s account.{3} Nixon to Jacqueline Kennedy, by letter: "While the hand of fate made Jack and me political opponents I always cherished the fact that we were personal friends from the time we came to the Congress together in 1947";{5} the nation "forever grateful for your service as First Lady."{6} Of "the hand of fate" that brought them together, he also writes of the "mystique of the young at heart" that Mrs. Kennedy showed in the White House.{2} He recalls gratitude that Kennedy invited the Nixons to the wedding, writes that "Nothing I could say now could add to the splendid tributes which have come from throughout the world to him," and that she brought the White House "charm, beauty, and elegance."{7}'
     cut_from:
       '3': '1'
       '4': '1'
@@ -16475,7 +16703,7 @@ entries:
       '6': '4'
     n: '[[w.nixon-rn]], 253 (the letter printed, dated Nov. 23); [[w.witcover-resurrection-of-richard-nixon]], 62; [[w.ambrose-nixon]], vol. 2, 33. Her reply: [[cal.1963-12.republican-party-2]]. [[w.aitken-nixon]], ch. 15 at n.26 (the letter in full; Nixon sits up into the small hours lamenting the dead rival). [[w.farrell-richard-nixon]], 312; [[w.black-richard-m-nixon]], 453. Check: Aitken, ch. 15 n.26, dates the letter Nov. 23, 1964; its text and Nixon''s memoirs give 1963. To check: [[w.nixon-rn]], 253–55 (cited by [[w.black-richard-m-nixon]], 453 n.15). Names: Nixon, Jacqueline Kennedy.'
     src:
-      c: 1ec99d5c
+      c: e7110bdf
       rows:
         - 'w.nixon-rn 253: 3, 5, 6'
         - 'via x.1963-11-23.nixon-to-jacqueline-kennedy: 3, 5, 6, 2'
@@ -16483,8 +16711,9 @@ entries:
         - 'w.ambrose-nixon vol. 2, 33: 3, 5, 6'
         - 'w.aitken-nixon ch. 15 at n.26: 3, 5, 6, 2'
         - 'w.farrell-richard-nixon 312: 2'
-        - 'w.black-richard-m-nixon 453: 3, 5, 6, 2'
-    tags: [name:nixon-richard-m, name:kennedy-jacqueline, a:place:new-york-city]
+        - 'w.black-richard-m-nixon 453: 3, 5, 6, 2, 7'
+    tags: [name:nixon-richard-m, name:kennedy-jacqueline, a:place:new-york-city, name:kennedy-john-f]
+    aliases: [cal.1963-11-23.assassination-16]
   - id: cal.1963-11-23.assassination-6
     when: Nov. 23
     date: '1963-11-23'
@@ -16608,7 +16837,7 @@ entries:
       c: bc3b3b5e
       rows:
         - 'w.zhou-enlai-waijiao-huodong 377: 1'
-        - 'w.chen-yi-nianpu 997: ?'
+        - 'w.chen-yi-nianpu 997: 1'
         - 'w.kang-sheng-nianpu 329: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking, a:polity:prc, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
     time_range:
@@ -16838,20 +17067,6 @@ entries:
       text:
         - 'HSCA (1979): with Friday night''s encounter the sightings could indicate that Ruby was pursuing Oswald''s movements through the weekend ([[w.hsca-final-report]], 158).'
     tags: [name:ruby-jack, name:oswald-lee-harvey, a:place:dallas]
-  - id: cal.1963-11-23.assassination-16
-    when: Nov. 23
-    date: '1963-11-23'
-    place: nyc
-    thread: assassination
-    also: [republican-party]
-    part_of: cal.1963-11-23.assassination-5
-    c: 'Nixon''s letter to Jacqueline Kennedy recalls gratitude for Kennedy''s inviting the Nixons to the wedding: "Nothing I could say now could add to the splendid tributes which have come from throughout the world to him"; she brought the White House "charm, beauty, and elegance."'
-    n: '[[w.black-richard-m-nixon]], 453. To check: [[w.nixon-rn]], 253–55 (cited by [[w.black-richard-m-nixon]], 453 n.15). See [[cal.1963-11-23.assassination-5]]. Names: Nixon, Jacqueline Kennedy, Kennedy.'
-    src:
-      c: e9cdffc2
-      rows:
-        - 'w.black-richard-m-nixon 453: all'
-    tags: [name:nixon-richard-m, name:kennedy-jacqueline, name:kennedy-john-f]
   - id: cal.1963-11-23.assassination-9
     when: Nov. 23
     date: '1963-11-23'
@@ -17918,6 +18133,7 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.27: 2'
         - 'w.black-richard-m-nixon 454: 1'
         - 'w.wicker-one-of-us 270: 1'
+        - 'via x.1991-03.patrick-hillings-interview-aitken: 2'
     tags: [name:nixon-richard-m, name:nixon-pat, name:nicole-alphand, name:johnson-lyndon-b, name:cushing-richard-g, ok:fields-time, name:hillings-patrick-j]
   - id: cal.1963-11-25.czechoslovakia
     when: Nov. 25–28
@@ -20071,12 +20287,13 @@ entries:
     follows:
       - cal.1963-11-03.latin-america
     c: Venezuela announces that its inquiry finds the arms cache found on the Paraguaná Peninsula Cuban, meant for a guerrilla seizure of Caracas before the Dec. 1 elections, and that it will take the evidence to the OAS to justify measures under the Rio Treaty.{1} At the end of November Betancourt demands a partial air and naval blockade of Cuba to stop the export of weapons; Castro charges the CIA with "faking" the evidence and warns that invaders "would not last twenty-four hours."{2}
-    n: '[FRUS 1964–68, XXXI, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v31/d3) (n.3). [[w.beschloss-crisis-years]], 692. Check: the place. To check: *New York Times*, Nov. 30 and Dec. 4, 7, 10, 1963 (cited by [[w.beschloss-crisis-years]], 692).'
+    n: '[FRUS 1964–68, XXXI, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v31/d3) (n.3). [[w.beschloss-crisis-years]], 692; [[w.schoultz-that-infernal-little-cuban]], 227. Check: the place. To check: *New York Times*, Nov. 30 and Dec. 4, 7, 10, 1963 (cited by [[w.beschloss-crisis-years]], 692).'
     src:
       c: '96222179'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d3: 1'
         - 'w.beschloss-crisis-years 692: 2'
+        - 'w.schoultz-that-infernal-little-cuban 227: 1'
     tags: [a:polity:ve, a:place:caracas, a:polity:cu]
   - id: cal.1963-11-28.soviet-union-leadership-6
     when: Nov. 28
@@ -20343,7 +20560,7 @@ entries:
         - 'w.kotz-judgment-days 23–24: 1'
         - 'w.whalen-longest-debate 80–81: 1'
         - 'via x.1963-11-29.lbj-diary-backup-box-1: 1'
-        - 'w.purdum-idea-whose-time-has-2014 163: ?'
+        - 'w.purdum-idea-whose-time-has-2014 163: 1'
         - 'w.whalen-longest-debate 80: 3'
     tags: [name:wilkins-roy, name:johnson-lyndon-b, name:obrien-lawrence-f, name:white-lee-c, name:reedy-george-e]
     time_zone: America/New_York
@@ -20353,10 +20570,10 @@ entries:
     time: 1963-11-29T19:30Z
     place: washington
     thread: assassination
-    c: 'The commission''s members.{1} Katzenbach and Cox to Warren at the Court, 2:30 p.m.: he will not serve.{2} Johnson to Russell, 4:05 p.m.: Russell refuses;{3} Warren''s name kept from him.{4} Warren to the Oval Office;{5} Johnson: "39 million in an hour";{6} Warren accepts.{7} Robert Kennedy''s names, Dulles and McCloy, taken.{8} The list to the press;{9} to Russell, 8:55 p.m.: "I couldn''t serve there with Chief Justice Warren."{10}'
-    n: '[Johnson and Russell, 4:05 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-29-1963), Tape K6311.05, PNO 7 (Miller Center); [8:55 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-30-1963), Tape K6311.06, PNOs 14–16 (Miller Center). [[w.caro-passage-of-power]], 442–48; [[w.branch-pillar-of-fire]], 180–81; [[w.mann-walls-of-jericho]], 386–87 (the call of 8:55 p.m.); [[w.bernstein-guns-or-butter]], 23 (Warren''s account: "I must respectfully decline the honor"; the "treatment"); [[w.taking-charge]], 58–61; [[w.taking-charge]], 66–72. [[w.mcpherson-political-education]], 215 (Johnson''s account to McPherson, Dec. 1: Warren reminded that he had put on the uniform in the First War). Check: Bernstein, 23, after Warren''s memoirs, has Johnson get the other six''s assent first, and speak of a first strike taking 40 million lives. Check: [[w.taking-charge]], 67, prints "forty million Americans in an hour" and "I couldn''t serve on it with Chief Justice Warren.". See [[cal.1963-11-29.assassination]]. Names: Katzenbach, Cox, Warren, Johnson, Russell, Robert Kennedy, Dulles, McCloy.'
+    c: 'The commission''s members.{1} Katzenbach and Cox to Warren at the Court, 2:30 p.m.: he will not serve.{2} Johnson to Russell, 4:05 p.m.: Russell refuses;{3} Warren''s name kept from him.{4} Warren to the Oval Office;{5} Johnson: "39 million in an hour";{6} Warren accepts.{7} Robert Kennedy''s names, Dulles and McCloy, taken.{8} The list to the press;{9} to Russell, 8:55 p.m.: "I couldn''t serve there with Chief Justice Warren."{10} Johnson tells Warren that "wild people are charging Khrushchev killed Kennedy and Castro killed Kennedy," and that the world has got to know who killed him and why.{11}'
+    n: '[Johnson and Russell, 4:05 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-29-1963), Tape K6311.05, PNO 7 (Miller Center); [8:55 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-30-1963), Tape K6311.06, PNOs 14–16 (Miller Center). [[w.caro-passage-of-power]], 442–48; [[w.branch-pillar-of-fire]], 180–81; [[w.mann-walls-of-jericho]], 386–87 (the call of 8:55 p.m.); [[w.bernstein-guns-or-butter]], 23 (Warren''s account: "I must respectfully decline the honor"; the "treatment"); [[w.taking-charge]], 58–61; [[w.taking-charge]], 66–72; [[w.leogrande-back-channel-to-cuba]], 79–80 (the words to Warren). [[w.mcpherson-political-education]], 215 (Johnson''s account to McPherson, Dec. 1: Warren reminded that he had put on the uniform in the First War). Check: Bernstein, 23, after Warren''s memoirs, has Johnson get the other six''s assent first, and speak of a first strike taking 40 million lives. Check: [[w.taking-charge]], 67, prints "forty million Americans in an hour" and "I couldn''t serve on it with Chief Justice Warren.". See [[cal.1963-11-29.assassination]]. Names: Katzenbach, Cox, Warren, Johnson, Russell, Robert Kennedy, Dulles, McCloy.'
     src:
-      c: 34f922c2
+      c: b6bc48fb
       rows:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-29-1963: 3, 4'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-russell-november-30-1963: 10'
@@ -20379,6 +20596,7 @@ entries:
         - 'via x.1963-11-29.johnson-richard-russell-telephone-1605: 3, 4'
         - 'w.taking-charge 66–72: 6, 10'
         - 'via x.1963-11-29.johnson-richard-russell-telephone-2055: 6, 10'
+        - 'w.leogrande-back-channel-to-cuba 79–80: 11'
     tags: [name:katzenbach-nicholas, name:cox-archibald, name:warren-earl, name:johnson-lyndon-b, name:russell-richard-b, name:kennedy-robert-f, name:dulles-allen-w, name:mccloy-john-j]
   - id: cal.1963-11-29.south-asia
     when: Nov. 29
@@ -20576,13 +20794,14 @@ entries:
     time: 1963-11-29T23:52Z
     thread: assassination
     c: 'Johnson to Ford by telephone, 6:52 p.m.: Warren, McCloy and Dulles on the commission;{1} Boggs and Ford from the House, Ford for his knowledge of the CIA on Appropriations. Ford: "honored."{2}'
-    n: '[Johnson and Gerald Ford, 6:52 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-gerald-ford-november-29-1963), Tape K6311.06 (Miller Center). [[w.taking-charge]], 64–65. Names: Johnson, Ford, Warren, McCloy, Dulles, Boggs.'
+    n: '[Johnson and Gerald Ford, 6:52 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-gerald-ford-november-29-1963), Tape K6311.06 (Miller Center). [[w.taking-charge]], 64–65; [[w.beschloss-mayday]], 390. Names: Johnson, Ford, Warren, McCloy, Dulles, Boggs.'
     src:
       c: 8585f0f1
       rows:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-gerald-ford-november-29-1963: 1'
         - 'w.taking-charge 64–65: 1, 2'
         - 'via x.1963-11-29.johnson-gerald-ford-telephone-1852: 1, 2'
+        - 'w.beschloss-mayday 390: 1'
     tags: [name:johnson-lyndon-b, name:ford-gerald-r, name:warren-earl, name:mccloy-john-j, name:dulles-allen-w, name:boggs-hale]
   - id: cal.1963-11-29.intelligence
     when: Nov. 29
@@ -20994,7 +21213,7 @@ entries:
     src:
       c: 2028ac37
       rows:
-        - 'w.black-richard-m-nixon 455: ?'
+        - 'w.black-richard-m-nixon 455: all'
     gloss:
       text:
         - 'Black (2007): White later regretted his part in propagating "the Camelot canard"; Jacqueline Kennedy showed "an amazing and instant talent" as a mythmaker ([[w.black-richard-m-nixon]], 455).'
@@ -21635,7 +21854,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 29–30: all'
         - 'w.black-richard-m-nixon 451: ?'
         - 'via w.ambrose-nixon II, 30 n.55: B, C'
-        - 'via w.ambrose-nixon II, 30 n.56: D, E'
     tags: [name:nixon-richard-m, name:mundt-karl-e, name:byrnes-james-f, name:otepka-otto-f]
   - id: cal.1963-11.civil-rights-bill
     when: Nov., after the 22nd
@@ -22224,28 +22442,28 @@ entries:
     n: '[[w.hsca-final-report]], 189. Made public: [[w.hsca-final-report]] (1979). To check: Hosty deposition, HSCA, 5–7, 34–36 (cited by [[w.hsca-final-report]], 189 n.27–33). See [[cal.1963-11-22.assassination]]. Names: Hosty, Oswald, Marina Oswald, Paine. Check: the place.'
     tags: [name:james-p-hosty-jr, name:oswald-lee-harvey, name:oswald-marina, name:ruth-paine, a:polity:ussr]
   - id: cal.1963-11.assassination-17
-    when: Nov.
-    date: 1963-11
+    when: Nov. 22
+    date: '1963-11-22'
     thread: assassination
     c: 'Chief Justice Warren: the President has been "martyred as a result of the hatred and bitterness that has been injected into the life of our nation by bigots." Most comment takes that line.'
-    n: '[[w.black-richard-m-nixon]], 453–54 (Oswald, Black writes, had nothing to do with the right-wing extremists). Names: Warren. Check: the day.'
+    n: '[[w.black-richard-m-nixon]], 453–54 (Oswald, Black writes, had nothing to do with the right-wing extremists). Names: Warren. Check: that the words are from Warren''s statement of Nov. 22; Black gives no day.'
     src:
       c: 01438925
       rows:
-        - 'w.black-richard-m-nixon 453–54: ?'
+        - 'w.black-richard-m-nixon 453–54: all'
         - 'via w.black-richard-m-nixon 454 n.16: all'
     tags: [name:warren-earl, name:kennedy-john-f]
   - id: cal.1963-11.press-and-broadcasting
-    when: Nov.
-    date: 1963-11
+    when: Nov. 23
+    date: '1963-11-23'
     thread: press
     also: [assassination]
     c: 'James Reston in the *New York Times*: Kennedy "was a victim of the violent streak he tried to curb in the nation"; two days later, "A portion of guilt for all." From the start much of the liberal left is slow to accept that one man, a communist, murdered the President, and much of the liberal press portrays the death as a collective crime of national violence and hatred.'
-    n: '[[w.black-richard-m-nixon]], 454 (the headlines; the liberal left and press on Black''s reading). Names: Reston, Kennedy. Check: the days.'
+    n: '[[w.black-richard-m-nixon]], 454 (the headlines; the liberal left and press on Black''s reading). Names: Reston, Kennedy. Check: that the columns are of Nov. 23 and 25; Black gives no day.'
     src:
       c: 37b35ded
       rows:
-        - 'w.black-richard-m-nixon 454: ?'
+        - 'w.black-richard-m-nixon 454: all'
         - 'via w.black-richard-m-nixon 454 n.16: all'
     tags: [name:reston-james, name:kennedy-john-f]
   - id: cal.1963-11.assassination-4
@@ -22745,3 +22963,60 @@ entries:
       - cal.1962.intelligence-17
     c: With interest in protecting the President intensified by Kennedy's assassination, NSA's joint efforts with the Secret Service are expanded.
     n: '[[w.sen-church-final-report-book-iii]], 745. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1962.intelligence-17]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 745).'
+  - id: cal.1963.california-2
+    when: By Nov.
+    date: 1963-11
+    place: california
+    thread: california
+    also: [open-housing]
+    c: California. A Berkeley-based group's referendum to repeal the Rumford act falls 60,000 signatures short. The Real Estate Association withholds support (a referendum, it later explains, would not bar new laws or local ordinances) and, with the Apartment Owners' Association and the national Realtors' backing, drafts a broader constitutional amendment; the national board judges that beating fair housing laws in California could reverse their spread.
+    n: '[[w.hosang-racial-propositions]], 63–64, 63 n.48. Check: the day. To check: Edward Rutledge memorandum on Proposition 14 (cited by [[w.hosang-racial-propositions]], 63 n.48).'
+    src:
+      c: 0035267d
+      rows:
+        - 'w.hosang-racial-propositions 63–64, 63 n.48: all'
+        - 'via x.1963-10-29.lat-brown-calls-on-aides: A, B'
+        - 'via x.undated.casstevens-politics-housing: C'
+        - 'via x.1963-11.crem-november-1963: C'
+        - 'via x.1967.denton-apartheid-american-style: D'
+        - 'via x.undated.rutledge-memorandum-proposition-14: D'
+    tags: [state:ca, a:place:california]
+  - id: cal.1963-11.king-6
+    when: Nov., mid
+    date: 1963-11
+    at: after 1963-11-09
+    place: new-york-city
+    thread: king
+    also: [intelligence]
+    c: 'FBI headquarters authorizes the wiretaps on SCLC''s New York office for another term only month by month: they add almost nothing to what is heard on Levison''s and Jones''s taps, New York reports that King and his advisers still have no one to head the office, so little happens there, and the New York Telephone Company''s "technical difficulties" at times put the taps out.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 101–2. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Bland (by Forsyth) to Sullivan, Dec. 20, 1963, and SAC, New York, to Director, Dec. 12 and Nov. 22, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 259 n.1). Names: King, Sullivan, Levison, Clarence B. Jones.'
+    tags: [name:king-martin-luther-jr, name:sullivan-william-c, name:levison-stanley-d, name:clarence-b-jones, a:place:new-york-city]
+  - id: cal.1963-11.king-7
+    when: Nov.–Dec.
+    date: 1963-11
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1963-10-10.king
+    c: 'Reports from the taps in Atlanta and New York flow to FBI headquarters, many of them on to Robert Kennedy: King''s continued contact with Levison, SCLC''s finances, differences among King''s advisers, arrangements for King''s next book and SCLC''s protest plans for 1964, some garbled, as one that SCLC owes $16,000 to the "Sixteenth Street Baptist Church of Atlanta."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 102. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director and Hoover to the Attorney General, Nov. 21–Dec. 30, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 259 n.2). Names: King, Robert Kennedy, Levison.'
+    tags: [name:king-martin-luther-jr, name:kennedy-robert-f, name:levison-stanley-d, ok:fields-place, a:place:atlanta, a:place:new-york-city]
+  - id: cal.1963-11.cuba-5
+    when: Nov., late
+    date: 1963-11
+    at: after 1963-11-22
+    place: nyc
+    thread: cuba
+    follows:
+      - cal.1963-11-22.assassination
+    c: Lechuga tells Lisa Howard at New York that he has a letter of authorization to discuss an agenda for talks with Attwood; asked whether things still stand, she says she knows nothing, and passes the word to Attwood and her contacts in the new administration.
+    n: '[FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382); [[w.leogrande-back-channel-to-cuba]], 81. Made public: FRUS 1961–63, XI (1996). The order: after [[cal.1963-11-22.assassination]], [FRUS 1961–63, XI, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v11/d382) (after Kennedy''s death). Names: Lechuga, Howard, Attwood. Check: the day; Chase (doc. 382) has it "last week," after Kennedy''s death.'
+    tags: [name:lechuga-carlos, name:howard-lisa, name:attwood-william, a:place:new-york-city]
+  - id: cal.1963-11-30.cuba
+    when: Nov. 30
+    date: '1963-11-30'
+    place: washington
+    thread: cuba
+    c: 'McCone, back at the Oval Office: Johnson again raises what the United States is going to do in Cuba, and is promised a presentation of policy options in forty-eight hours.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 213. Made public: FRUS 1961–63, XI (1996). To check: McCone, memoranda of conversations, Nov. 28 and 30, 1963, FRUS 1961–63, XI, 896 (cited by [[w.schoultz-that-infernal-little-cuban]], 213 n.1). Names: McCone, Johnson.'
+    tags: [name:mccone-john-a, name:johnson-lyndon-b, a:polity:us, a:polity:cu]

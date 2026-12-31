@@ -33,3 +33,15 @@ def test_church_links_become_cards():
     assert B.church("[S. Rep. No. 94-755, Book III, 132–33 (1976)](https://e.gov/94755-iii.pdf#page=147) (Sullivan).") \
         == f"{BK}, 132–33 (Sullivan)."
     assert B.church_rows(["https://e.gov/94755-iii.pdf#page=147: 1, 2"]) == ["w.sen-church-final-report-book-iii: 1, 2"]
+
+
+def test_a_document_at_a_frus_note_goes_behind_to_check():
+    d = "[FRUS 1964–68, XV, doc. 91](https://history.state.gov/historicaldocuments/frus1964-68v15/d91)"
+    f = lambda t, note="", date="1965-01-22": B.as_in_frus(t, note or t, date)
+    assert f(f"JCSM-512-61, Jan. 22, as summarized in {d} (n.4).") == (f"{d} n.4.", ["JCSM-512-61, Jan. 22, 1965 (cited by FRUS 1964–68, XV, doc. 91 n.4)"])
+    assert f(f"Jorden to Rostow, as given in {d} (para. 4; n.3).") == (f"{d} n.3 (para. 4).", ["Jorden to Rostow, Jan. 22, 1965 (cited by FRUS 1964–68, XV, doc. 91 n.3)"])
+    t = f"Telegram 2750 from Bonn, Jan. 22, as told in {d} n.2."
+    assert f(t, t + " To check: telegram 2750 from Bonn (cited by FRUS 1964–68, XV, doc. 91 n.2).") == (f"{d} n.2.", [])
+    t = f"Fields's memorandum to Helms, Jan. 25, as told in {d} n.3 (part not declassified)."
+    assert f(t, t + " To check: Fields to Helms, Jan. 25, 1965, CIA Files (cited by x).") == (f"{d} n.3 (part not declassified).", [])
+    assert f('"A Story," *Star*, May 27, 1968, as printed in [114 Cong. Rec. 16,021](https://x.gov/a) (1968).') is None

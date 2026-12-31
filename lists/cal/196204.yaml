@@ -126,7 +126,6 @@ entries:
         - 'w.ambrose-nixon-1987 638–40: 4, 5, 7, 9, 10'
         - 'w.gellman-campaign-of-the-century xvi, xvii: 2'
         - 'w.farrell-richard-nixon 302: 3'
-        - 'via w.ambrose-nixon-1987 639 n.55: 5'
         - 'via w.ambrose-nixon-1987 640 n.56: 7'
         - 'via w.ambrose-nixon-1987 640 n.58: 9'
         - 'via w.ambrose-nixon-1987 640 n.59: 10'
@@ -150,12 +149,13 @@ entries:
     thread: king
     also: [antisubversion, court]
     c: 'Hoover to Robert Kennedy, from the Levison wiretap: Judge Hastie "connected" with ten organizations cited as Communist fronts; King had asked Levison''s strategy "in attempting to influence the President to appoint Judge Hastie to the Supreme Court."'
-    n: '[[w.branch-parting-the-waters]], 584. To check: Hoover to Robert Kennedy, Apr. 2, 1962, FBI file 100-392452 (cited by [[w.branch-parting-the-waters]], 584 n.3). See [[cal.1962-03-30.king]]. Names: Hoover, Robert Kennedy, Martin Luther King, Levison.'
+    n: '[[w.branch-parting-the-waters]], 584; [[w.garrow-fbi-and-martin-luther]], 47 n.59. To check: Hoover to Robert Kennedy, Apr. 2, 1962, FBI file 100-392452 (cited by [[w.branch-parting-the-waters]], 584 n.3). See [[cal.1962-03-30.king]]. Names: Hoover, Robert Kennedy, Martin Luther King, Levison.'
     src:
       c: 2b77811e
       rows:
         - 'w.branch-parting-the-waters 584: all'
         - 'via w.branch-parting-the-waters 584 n.3: all'
+        - 'w.garrow-fbi-and-martin-luther 47 n.59: all'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:king-martin-luther-jr, name:levison-stanley-d]
     time_range:
       - 1962-04-02T14:00Z
@@ -226,9 +226,9 @@ entries:
     src:
       c: '56943581'
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 469: ?'
-        - 'w.macfarquhar-origins-of-the-cultural III, 199: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 132: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 469: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 199: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 132: 1'
         - 'w.jin-chongji-chen-yun-zhuan III, 1327: 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-04-02.china-leadership-3
@@ -774,10 +774,10 @@ entries:
     src:
       c: d9da5659
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Mar. 29, 1962: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Mar. 29, 1962: 1, 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 494: 2'
         - 'w.yang-shangkun-riji II, 139: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1699: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1699: 2'
         - 'w.mao-zedong-zhuan V, ch. 70: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
@@ -1077,7 +1077,7 @@ entries:
         - 'via w.preston-war-council 111 n.28a: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d141: 1, 2, 4'
         - 'w.schlesinger-robert-kennedy-and-his 709: 3, 5'
-        - 'w.beschloss-crisis-years 649: 1, 2, 4, 3, 5'
+        - 'w.beschloss-crisis-years 649: 1'
     tags: [name:galbraith-john-kenneth, name:harriman-w-averell, name:mcnamara-robert-s, name:kennedy-john-f, name:forrestal-michael-v, name:lemnitzer-lyman-l, a:place:washington, a:polity:ussr, a:place:hanoi, a:polity:us]
   - id: cal.1962-04-04.conservation
     when: Apr. 4
@@ -1292,7 +1292,7 @@ entries:
         - 'w.ddf-1962 II, no. 4, 10 and 10 n.2: 4'
         - 'w.gaulle-discours-et-messages-3 chronology, 1962: 2'
         - 'w.akten-zur-auswartigen-politik no. 114, 555 n.7: 1, 2, 3, 4'
-        - 'w.akten-zur-auswartigen-politik no. 222, 1002 n.13: ?'
+        - 'w.akten-zur-auswartigen-politik no. 222, 1002 n.13: 5'
     tags: [name:de-gaulle-charles, name:fanfani-amintore, name:couve-de-murville-maurice, name:palewski-gaston, name:etienne-burin-des-roziers, name:lucet-charles-e, name:jean-marie-soutou, name:pierre-maillard, name:bernard-durand, name:segni-antonio, name:brosio-manlio-g, name:giovanni-fornari, name:carlo-marchiori, name:sensi-federico, name:marchioni, name:hombert-bianchi, name:cattani-attilio, a:place:turin, a:place:bonn]
   - id: cal.1962-04-04.west-germany
     when: Apr. 4
@@ -1573,6 +1573,23 @@ entries:
     c: The Cabinet takes up the 1962 financing of the program to settle expellees and refugees from East Germany in farming.
     n: '[[w.akten-zur-auswartigen-politik]], no. 368, 1585 n.64. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     tags: [a:polity:ddr]
+  - id: cal.1962-04-04.transition-and-staff
+    when: Apr. 4
+    date: '1962-04-04'
+    place: washington
+    thread: transition-and-staff
+    c: 'Bundy sends Brubeck a cleaned draft of Kennedy''s Mar. 30 remarks: Kennedy does not now want it circulated, or else informal comments must go, leaving it "a bit dull"; a summary for ambassadors might be allowed. In Bundy''s hand: no copying without Kennedy''s further consent.'
+    n: '[FRUS 1961–63, XXV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v25/d52) (editorial note). Made public: FRUS 1961–63, XXV (2001). Names: Bundy, Brubeck, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:brubeck-william-h, name:kennedy-john-f]
+  - id: cal.1962-04-04.bulgaria
+    when: Apr. 4
+    date: '1962-04-04'
+    place: sofia
+    thread: bulgaria
+    also: [china-foreign]
+    c: 'Sofia, the Hungarian embassy''s national day reception: Yugov makes a point of warmth to Ambassador Zhu Qiwen, toasting "delegates from the Soviet Union, China, Poland" as united and friendly, says ganbei and "Cheers for China". Rabotnichesko Delo soon prints a short essay on China''s work to control the Yellow River.'
+    n: '[[w.danhui-1959-1973]], 54 n.49. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Yugov, Zhu Qiwen.'
+    tags: [name:yugov, name:zhu-qiwen, polity:bg, polity:prc, polity:hu, a:place:sofia, a:polity:ussr, a:polity:prc, a:polity:pl]
   - id: cal.1962-04-05.transportation
     when: Apr. 5
     date: '1962-04-05'
@@ -2091,7 +2108,7 @@ entries:
         - 'via w.selverstone-kennedy-withdrawal 65 n.65: 1, 3, 5'
         - 'w.preston-war-council 105: 1, 2, 3, 4, 5'
         - 'via w.preston-war-council 105 n.12a: 1, 2, 3, 4, 5'
-        - 'w.beschloss-crisis-years 649: 1, 2, 3, 4, 5'
+        - 'w.beschloss-crisis-years 649: 5'
     tags: [name:kennedy-john-f, name:harriman-w-averell, name:galbraith-john-kenneth, name:mcnamara-robert-s, name:ngo-dinh-diem, name:forrestal-michael-v, a:place:hanoi]
   - id: cal.1962-04-06.defense
     when: Apr. 6
@@ -2123,7 +2140,7 @@ entries:
     src:
       c: 7ef6e46a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 469: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 469: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 330: 1'
         - 'w.chen-yi-nianpu 913: ?'
     tags: [polity:prc, polity:cu, name:zhou-enlai, name:ignacio-villa, a:polity:prc]
@@ -2359,11 +2376,11 @@ entries:
     thread: china-foreign
     also: [soviet-union, comecon]
     c: 'The enlarged Politburo adopts the Central Committee''s reply to the Soviet Central Committee''s letter of Feb. 22.{1} To the Soviet charges (a "special position," a line apart from the other parties'', support for Albania) it answers with a proposal: a conference of fraternal parties to settle the common line and the Soviet–Albanian question.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 29, 1962 (Apr. 7). [[w.zhou-enlai-nianpu-1949]], II, 470 (Apr. 7, 1962: Zhou Enlai attends the enlarged Politburo; it also goes on to the topics of the Supreme State Conference of Mar. 21); [[w.macfarquhar-origins-of-the-cultural]], III, 271 (the Central Committee''s letter of Apr. 7 to the CPSU indicates a readiness for bilateral talks, after a group of neutral parties'' proposal that polemics cease); [[w.yang-shangkun-riji]], II, 140 (Apr. 7, 1962; 3:30 p.m., the back hall of Huairen Hall, over 80 present; the replies to the CPSU and the Indonesian party adopted); [[w.deng-xiaoping-nianpu-1904]], III, 1699 (Apr. 7, 1962; Deng at Liu''s enlarged Politburo, which adopts the reply. Deng: the banner of unity; the charges answered, centered on the independence, equality and consensus of brother parties and countries in the Moscow Declaration and Statement, the base of all unity; a meeting proposed, to be prepared, the reasons put more fully); [[w.mao-zedong-zhuan]], V, ch. 70 (Apr. 7: the enlarged Politburo adopts the reply). [[w.peng-zhen-nianpu-1902]], IV, 186 (Apr. 7, 1962, afternoon; Peng Zhen at Liu Shaoqi''s enlarged Politburo, which adopts the replies to the CPSU and to the PKI); [[w.zhu-de-nianpu-xinbian]], III, 1834 (Apr. 7, 1962; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议, which takes up again the questions of the Supreme State Conference of Mar. 21 and adopts the Central Committee''s reply to the CPSU Central Committee''s letter 《中共中央对苏共中央来信的复信》); [[w.qian-xiangli-lishi-de-bianju]], 264 (the reply: end the open polemic; the common ground is the main thing; talks first between parties; the Soviet party to restore normal relations with Albania). Made public: 1997. To check: the reply as sent (the nianpu, Mar. 20, dates a revision to Apr. 2) and its delivery; [[w.dallin-diversity-in-international-communism]], 650–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 271 n.58). See [[cal.1962-04-03.china-leadership]]. Check: The nianpu does not date the delivery.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 29, 1962 (Apr. 7). [[w.zhou-enlai-nianpu-1949]], II, 470 (Apr. 7, 1962: Zhou Enlai attends the enlarged Politburo; it also goes on to the topics of the Supreme State Conference of Mar. 21); [[w.macfarquhar-origins-of-the-cultural]], III, 271 (the Central Committee''s letter of Apr. 7 to the CPSU indicates a readiness for bilateral talks, after a group of neutral parties'' proposal that polemics cease); [[w.yang-shangkun-riji]], II, 140 (Apr. 7, 1962; 3:30 p.m., the back hall of Huairen Hall, over 80 present; the replies to the CPSU and the Indonesian party adopted); [[w.deng-xiaoping-nianpu-1904]], III, 1699 (Apr. 7, 1962; Deng at Liu''s enlarged Politburo, which adopts the reply. Deng: the banner of unity; the charges answered, centered on the independence, equality and consensus of brother parties and countries in the Moscow Declaration and Statement, the base of all unity; a meeting proposed, to be prepared, the reasons put more fully); [[w.mao-zedong-zhuan]], V, ch. 70 (Apr. 7: the enlarged Politburo adopts the reply). [[w.peng-zhen-nianpu-1902]], IV, 186 (Apr. 7, 1962, afternoon; Peng Zhen at Liu Shaoqi''s enlarged Politburo, which adopts the replies to the CPSU and to the PKI); [[w.zhu-de-nianpu-xinbian]], III, 1834 (Apr. 7, 1962; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议, which takes up again the questions of the Supreme State Conference of Mar. 21 and adopts the Central Committee''s reply to the CPSU Central Committee''s letter 《中共中央对苏共中央来信的复信》); [[w.qian-xiangli-lishi-de-bianju]], 264 (the reply: end the open polemic; the common ground is the main thing; talks first between parties; the Soviet party to restore normal relations with Albania); [[w.danhui-1959-1973]], 51 n.43. Made public: 1997. To check: the reply as sent (the nianpu, Mar. 20, dates a revision to Apr. 2) and its delivery; [[w.dallin-diversity-in-international-communism]], 650–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 271 n.58). See [[cal.1962-04-03.china-leadership]]. Check: The nianpu does not date the delivery.'
     src:
       c: 1014e39b
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Mar. 29, 1962: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Mar. 29, 1962: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 470: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 271: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 271 n.58: 1'
@@ -2374,6 +2391,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 186: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1834: ?'
         - 'w.qian-xiangli-lishi-de-bianju 264: ?'
+        - 'w.danhui-1959-1973 51 n.43: 1, 2'
     tags: [polity:prc, vis:only:prc, a:polity:al, a:polity:ussr]
     time_range:
       - 1962-04-07T04:00Z
@@ -2402,7 +2420,7 @@ entries:
     thread: soviet-union
     also: [china-leadership, comecon]
     c: 'The Chinese Central Committee''s reply to the CPSU letter of Feb. 22 is handed to the Soviet ambassador at Peking and, the same day, by the Chinese ambassador at Moscow to the CPSU Central Committee.{1} It proposes a conference of the brother parties in five steps: CPSU–CCP talks, CPSU–Albanian talks, a meeting of the CPSU, Albania and the CCP, the twelve ruling parties, then the 81.{2} The reply refuses to stop the polemics, charges the CPSU with breaking the 1960 Statement and fostering a "cult of the party," and demands a new meeting soon.{3}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 494 (the Standing Committee settled the text in early April after a week of drafting; "formally sent" Apr. 7, to the Soviet ambassador in China and by the Chinese ambassador in the USSR to the CPSU Central Committee); [[w.brothers-in-arms]], 375 (the letter of Apr. 7: the two parties must close ranks and settle their problems in unity); [[w.guan-vietnamese-communists-relations-with]], 222 (proposing a conference to settle the differences); [[w.qian-xiangli-lishi-de-bianju]], 264; [[w.prezidium-tsk-kpss-1954]], III, 996 n.6; [[w.luthi-sino-soviet-split]], 212 (the letter). Made public: 1998 ([[w.brothers-in-arms]], 375, the Soviet record of Apr. 9, 1962). To check: Wu Xiuquan 伍修权, "Zai yi ci huyu xiongdi dang pingdeng xieshang xiaochu fenqi jiaqiang tuanjie" 再一次呼吁兄弟党平等协商消除分歧加强团结 ("Another appeal to the fraternal parties to consult as equals, remove differences and strengthen unity"), [[w.renmin-ribao]], [Jan. 19, 1963, 3](https://cn.govopendata.com/renminribao/1963/01/19/3/); Wu Xiuquan''s speech at the Sixth Congress of the Socialist Unity Party of Germany, Jan. 18, 1963, Peking Review no. 4, 1963 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82a); [[w.dallin-diversity-in-international-communism]] (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82b); [[w.hoxha-reflections-on-china-vol]], I, 7–29 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82d). See [[cal.1962-04-07.china-leadership]]. Check: the hour and the Chinese ambassador at Moscow are not named; the nianpu does not date the delivery.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 494 (the Standing Committee settled the text in early April after a week of drafting; "formally sent" Apr. 7, to the Soviet ambassador in China and by the Chinese ambassador in the USSR to the CPSU Central Committee); [[w.brothers-in-arms]], 375 (the letter of Apr. 7: the two parties must close ranks and settle their problems in unity); [[w.guan-vietnamese-communists-relations-with]], 222 (proposing a conference to settle the differences); [[w.qian-xiangli-lishi-de-bianju]], 264; [[w.prezidium-tsk-kpss-1954]], III, 996 n.6; [[w.luthi-sino-soviet-split]], 212 (the letter). Made public: 1998 ([[w.brothers-in-arms]], 375, the Soviet record of Apr. 9, 1962). Check: Lüthi, 212, has the Chinese make an end to all polemics a condition of the meeting. To check: Wu Xiuquan 伍修权, "Zai yi ci huyu xiongdi dang pingdeng xieshang xiaochu fenqi jiaqiang tuanjie" 再一次呼吁兄弟党平等协商消除分歧加强团结 ("Another appeal to the fraternal parties to consult as equals, remove differences and strengthen unity"), [[w.renmin-ribao]], [Jan. 19, 1963, 3](https://cn.govopendata.com/renminribao/1963/01/19/3/); Wu Xiuquan''s speech at the Sixth Congress of the Socialist Unity Party of Germany, Jan. 18, 1963, Peking Review no. 4, 1963 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82a); [[w.dallin-diversity-in-international-communism]] (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82b); [[w.hoxha-reflections-on-china-vol]], I, 7–29 (cited by [[w.guan-vietnamese-communists-relations-with]], 222 n.82d). See [[cal.1962-04-07.china-leadership]]. Check: the hour and the Chinese ambassador at Moscow are not named; the nianpu does not date the delivery.'
     src:
       c: 29ce1f39
       rows:
@@ -2411,7 +2429,7 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 222: ?'
         - 'w.qian-xiangli-lishi-de-bianju 264: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 996 n.6: 3'
-        - 'w.luthi-sino-soviet-split 212: ?'
+        - 'w.luthi-sino-soviet-split 212: 1, 2'
     tags: [polity:prc, vis:only:prc+ussr, a:place:peking, a:place:moscow, a:polity:al]
     variants:
       - unit: '1'
@@ -2913,17 +2931,22 @@ entries:
     when: Apr. 8
     date: '1962-04-08'
     thread: cuba
-    c: 'Bay of Pigs prisoners sentenced: thirty years, or $62 million.{1} Castro says the ransom has risen from $28 million to $62 million; the most seriously wounded may go, $2.9 million to be paid for them later.{5} The Cuban military tribunal''s verdict covers 1,179 prisoners, for treason, at hard labor.{4} Sixty wounded freed on credit, Apr. 14.{2} The sixty reach Miami exactly one year after the brigade left Nicaragua for the Bay of Pigs.{6} Check the release date.{3}'
-    n: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
+    c: 'Bay of Pigs prisoners sentenced: thirty years, or $62 million.{1} Castro says the ransom has risen from $28 million to $62 million;{7} the most seriously wounded may go, $2.9 million to be paid for them later.{8} The Cuban military tribunal''s verdict covers 1,179 prisoners, for treason, at hard labor.{4} Sixty wounded freed on credit, Apr. 14.{2} The sixty reach Miami exactly one year after the brigade left Nicaragua for the Bay of Pigs.{6} Check the release date.{3}'
+    cut_from:
+      '7': '5'
+      '8': '5'
+    n: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428; [[w.leogrande-back-channel-to-cuba]], 51; [[w.schoultz-that-infernal-little-cuban]], 169. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
     src:
       c: 1426772b
       rows:
         - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
         - 'w.thomas-robert-kennedy 176: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-        - 'w.guthman-we-band-of-brothers 130: 5'
+        - 'w.guthman-we-band-of-brothers 130: 7, 8'
         - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-        - 'w.beschloss-crisis-years 428: 1, 5, 4, 2, 6, 3'
+        - 'w.beschloss-crisis-years 428: 1, 4, 2, 7, 8'
+        - 'w.leogrande-back-channel-to-cuba 51: 1, 7, 8, 4, 2, 6, 3'
+        - 'w.schoultz-that-infernal-little-cuban 169: 1, 7'
     tags: [name:castro-fidel, ok:note-substance, a:place:bay-of-pigs, a:place:miami, a:polity:ni]
   - id: cal.1962-04-08.opinion
     when: Apr. 8
@@ -2937,8 +2960,17 @@ entries:
     date: '1962-04-08'
     place: nyc
     thread: cuba
-    c: New York. Harvey, the Support Chief and Rosselli meet, their second meeting. By the Inspector General's report Apr. 8–9; by Edwards's memorandum of May 14, set for Apr. 9.
-    n: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962). Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
+    c: New York.{2} Harvey, the Support Chief and Rosselli meet, their second meeting.{3} By the Inspector General's report Apr. 8–9; by Edwards's memorandum of May 14, set for Apr. 9.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962); [[w.schoultz-that-infernal-little-cuban]], 194. Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
+    src:
+      c: fac6ad2d
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 194: 3'
+        - 'w.sen-church-alleged-assassination-plots 84, 134: 2, 3, 4'
     tags: [name:harvey-william-k, name:rosselli-john, name:edwards-sheffield, a:place:new-york-city, a:polity:cu]
   - id: cal.1962-04-08.china-leadership
     when: Apr. 8
@@ -3099,8 +3131,8 @@ entries:
       c: c643c0f4
       rows:
         - 'w.yang-shangkun-riji II, 142: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1699–1700: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70 n.3: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1699–1700: 1'
+        - 'w.mao-zedong-zhuan V, ch. 70 n.3: 1'
         - 'via x.1962-04-09.chervonenko-deng-record-avprf: ?'
         - 'w.brothers-in-arms 375: 2'
     tags: [polity:prc, name:deng-xiaoping, name:chervonenko-stepan-v, name:gromyko-andrei, name:rusk-dean, vis:only:prc+ussr, name:yang-shangkun]
@@ -3426,12 +3458,13 @@ entries:
     date: '1962-04-10'
     place: washington
     thread: cuba
-    c: 'The Joint Chiefs answer yes to both: the Cuban problem "must be solved in the near future," invasion the only way, "as soon as possible," before the Berlin reservists go home; no risk of general war, by the Board of National Estimates'' new study.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 161. See [[cal.1962-04-05.cuba-2]]. Check: the place.'
+    c: 'The Joint Chiefs answer yes to both: the Cuban problem "must be solved in the near future," invasion the only way, "as soon as possible," before the Berlin reservists go home; no risk of general war, by the Board of National Estimates'' new study.{1} The first two weeks of October are too late; they "see no prospect of early success" through internal uprisings or outside pressure and ask a national policy of early military intervention.{2}'
+    n: '[[w.poole-joint-chiefs-of-staff]], 161; [[w.schoultz-that-infernal-little-cuban]], 180. See [[cal.1962-04-05.cuba-2]]. Check: the place.'
     src:
-      c: 9a1b143b
+      c: a3cc1b11
       rows:
-        - 'w.poole-joint-chiefs-of-staff 161: all'
+        - 'w.poole-joint-chiefs-of-staff 161: 1'
+        - 'w.schoultz-that-infernal-little-cuban 180: 2'
     tags: [a:place:berlin, a:polity:cu]
     time_range:
       - 1962-04-10T14:00Z
@@ -3443,9 +3476,15 @@ entries:
     when: Apr. 10
     date: '1962-04-10'
     thread: cuba
-    c: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone.'
-    tags: [name:harvey-william-k, name:mccone-john-a, a:polity:cu]
+    c: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying."{1} He reminds McCone that Lansdale''s plan rests on frustration building in Cuba and that Mongoose will take too long, and asks why not trigger the climactic moment directly or, failing that, create a provocation and intervene with force enough "to eliminate organized military opposition."{2}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42); [[w.schoultz-that-infernal-little-cuban]], 180. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone, Lansdale.'
+    src:
+      c: 4128d473
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 145: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 479: 1'
+        - 'w.schoultz-that-infernal-little-cuban 180: 2'
+    tags: [name:harvey-william-k, name:mccone-john-a, a:polity:cu, name:lansdale-edward-g]
   - id: cal.1962-04-10.china-leadership
     when: Apr. 10–15
     date: '1962-04-10'
@@ -3494,9 +3533,14 @@ entries:
     date: '1962-04-10'
     place: havana
     thread: cuba
-    c: Havana. The Cuban Families Committee, led by Alvaro Sanchez Jr., arrives with pledges of $28 million in agricultural products for the Bay of Pigs prisoners; Castro holds to his $62 million.
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("Two days later" than the sentence of Apr. 8). See [[cal.1962-04-08.cuba]]. Names: Castro.'
-    tags: [name:castro-fidel, a:place:havana, a:place:bay-of-pigs]
+    c: Havana. The Cuban Families Committee, led by Alvaro Sanchez Jr., arrives with pledges of $28 million in agricultural products for the Bay of Pigs prisoners; Castro holds to his $62 million.{1} At Berta Barreto's house Castro tells the committee he would probably accept $26 million in food and medicine and the rest in cash, confident of agreement within 90 days.{2}
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("Two days later" than the sentence of Apr. 8); [[w.leogrande-back-channel-to-cuba]], 51. See [[cal.1962-04-08.cuba]]. Names: Castro, Barreto.'
+    src:
+      c: 27d5a088
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 51: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 470: 1'
+    tags: [name:castro-fidel, a:place:havana, a:place:bay-of-pigs, name:berta-barreto-de-los-heros]
   - id: cal.1962-04-10.intelligence
     when: Apr. 10
     date: '1962-04-10'
@@ -3791,6 +3835,31 @@ entries:
     c: 'Ritter sends Globke the legal office''s view: the Western clearing of Saxony, Thuringia and Mecklenburg for West Berlin in 1945 was no exchange but the 1944 zonal agreements carried out, and should not be called reversible; the London Protocol binds Moscow.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 447, 1920 n.14 (the editors quote or cite Ritter to Globke, note of Referat 500 on the 1945 withdrawals, April 10, 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter to Globke, note of Referat 500 on the 1945 withdrawals, April 10, 1962. Names: Ritter, Globke. Check: the place.'
     tags: [polity:de, name:joachim-friedrich-ritter, name:globke-hans, a:place:saxony, a:place:thuringia, a:place:mecklenburg, a:place:west-berlin, a:place:moscow]
+  - id: cal.1962-04-10.cuba-6
+    when: Apr. 10
+    date: '1962-04-10'
+    place: washington
+    thread: cuba
+    also: [intelligence]
+    c: 'Sherman Kent sends McCone an estimate, "Probable Reactions to a US Military Intervention in Cuba": the USSR could not intervene effectively with its own forces and almost certainly would not go to general war for Castro; it would use every political and psychological pressure to win universal condemnation and, if possible, restoration, perhaps hinting at missile power, China and the bloc backing it; a first-class war scare likely, with neutralists panicked and NATO highly alarmed.{1} "A prolonged US military occupation of Cuba would probably be necessary."{2}'
+    n: '[FRUS 1961–63, V, doc. 172](https://history.state.gov/historicaldocuments/frus1961-63v05/d172) (editorial note, quoting the estimate); [[w.schoultz-that-infernal-little-cuban]], 181 (the occupation). Made public: FRUS 1961–63, X (1997); FRUS 1961–63, V (1998). To check: FRUS 1961–63, X, 783–85 (cited by FRUS 1961–63, V, doc. 172, and by [[w.schoultz-that-infernal-little-cuban]], 181 n.33). Names: Sherman Kent, McCone, Castro. Check: Schoultz calls the sentence the NIE''s warning.'
+    src:
+      c: 'a5877833'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d172: 1'
+        - 'w.schoultz-that-infernal-little-cuban 181: 2'
+    tags: [name:kent-sherman, name:mccone-john-a, name:castro-fidel, a:polity:cu, a:polity:prc]
+    aliases: [cal.1962-04-10.cuba-5]
+  - id: cal.1962-04-10.morocco
+    when: Apr. 10
+    date: '1962-04-10'
+    place: washington
+    thread: morocco
+    follows:
+      - cal.1962-03-23.morocco-2
+    c: Bonsal is told to inform Hassan II that Kennedy would be pleased to receive him on a state visit at a date to be agreed.
+    n: 'Memorandum from George W. Ball to John F. Kennedy (Mar. 15, 1962), [FRUS 1961–63, XXI, doc. 132](https://history.state.gov/historicaldocuments/frus1961-63v21/d132) (words withheld) (n.1). Made public: FRUS 1961–63, XXI (1995). The order: after [[cal.1962-03-23.morocco-2]], the note: the instruction after the approval. Names: Bonsal, Hassan II, Kennedy. Check: the place.'
+    tags: [name:bonsal-philip-w, name:hassan-ii, name:kennedy-john-f]
   - id: cal.1962-04-11.steel
     when: Apr. 11
     date: '1962-04-11'
@@ -3997,7 +4066,7 @@ entries:
       c: 542e8101
       rows:
         - 'w.ddf-1962 I, no. 134, 438 n.4: 1'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: ?'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
         - 'w.akten-zur-auswartigen-politik no. 163, 771 n.16: 2'
         - 'w.beschloss-crisis-years 369: 3'
     tags: [name:kennedy-john-f, name:clay-lucius-d, a:place:berlin, a:place:washington]
@@ -4848,6 +4917,14 @@ entries:
     c: Iceland's economics and education minister Gíslason says in strict confidence that his government has decided to send him, with officials, to the five other members to sound the EEC link, and to come to Bonn in July.
     n: '[[w.akten-zur-auswartigen-politik]], no. 222, 1004 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Hirschfeld, report no. 299, B 23 (Referat 203), vol. 196 (cited there). Names: Gíslason. Check: the day. Check: the place.'
     tags: [name:gylfi-gislason, a:polity:is, a:place:bonn]
+  - id: cal.1962-04-12.india
+    when: Apr. 12
+    date: '1962-04-12'
+    thread: india
+    also: [pakistan]
+    c: Rusk discusses Kashmir with Zafrullah.
+    n: 'Memorandum from Phillips Talbot and Harlan Cleveland to George W. Ball (Mar. 16, 1962), [FRUS 1961–63, XIX, doc. 111](https://history.state.gov/historicaldocuments/frus1961-63v19/d111) (from Department of State, NEA/INC Files: Lot 66 D 415) (n.2). Made public: FRUS 1961–63, XIX (1996). To check: FRUS 1961–63, XIX, doc. 114 (cited by doc. 111 n.2). Names: Rusk, Zafrullah. Check: the place.'
+    tags: [name:rusk-dean, name:zafrullah-khan-chaudhri-sir-muhammad, a:polity:in]
   - id: cal.1962-04-13.steel
     when: Apr. 13
     date: '1962-04-13'
@@ -4963,12 +5040,13 @@ entries:
     thread: king
     also: [antisubversion]
     c: 'Hoover to Johnson, by courier, on his meeting with King at the Justice Department: "I thought you would be interested in knowing that King is a close associate of Levison and ... O''Dell." The Bureau''s summaries of the two attached.'
-    n: '[[w.branch-parting-the-waters]], 585. To check: Hoover to Johnson, Apr. 13, 1962, FBI files 100-106670, serial 41, and 100-392452 (cited by [[w.branch-parting-the-waters]], 585 n.1). See [[cal.1962-04-09.king]]. Names: Hoover, Johnson, Martin Luther King, Levison, O''Dell.'
+    n: '[[w.branch-parting-the-waters]], 585; [[w.garrow-fbi-and-martin-luther]], 47 n.59. To check: Hoover to Johnson, Apr. 13, 1962, FBI files 100-106670, serial 41, and 100-392452 (cited by [[w.branch-parting-the-waters]], 585 n.1). See [[cal.1962-04-09.king]]. Names: Hoover, Johnson, Martin Luther King, Levison, O''Dell.'
     src:
       c: b47c4d4c
       rows:
         - 'w.branch-parting-the-waters 585: all'
         - 'via w.branch-parting-the-waters 585 n.1: all'
+        - 'w.garrow-fbi-and-martin-luther 47 n.59: all'
     tags: [name:hoover-j-edgar, name:johnson-lyndon-b, name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h]
     time_range:
       - 1962-04-13T14:00Z
@@ -5411,7 +5489,7 @@ entries:
     thread: king
     also: [antisubversion]
     c: An FBI report from New York counts as "subversive" information that King was one of 350 signers of a petition to abolish the House Committee on Un-American Activities.
-    n: '[[w.sen-church-final-report-book-iii]], 88. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI report, New York, Apr. 13, 1962 (cited by [[w.sen-church-final-report-book-iii]], 88). Names: King.'
+    n: '[[w.sen-church-final-report-book-iii]], 88; [[w.garrow-fbi-and-martin-luther]], 46 n.58. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI report, New York, Apr. 13, 1962 (cited by [[w.sen-church-final-report-book-iii]], 88). Names: King.'
     tags: [name:king-martin-luther-jr, a:place:new-york-city, ok:fields-place]
   - id: cal.1962-04-13.west-germany-2
     when: Apr. 13
@@ -5574,11 +5652,12 @@ entries:
     thread: cuba
     also: [robert-kennedy]
     c: 'Sanchez of the Cuban Families Committee calls Robert Kennedy after the sixty prisoners reach Miami. Kennedy: "I saw you on TV ... I watched everything." The government cannot pay the ransom; he advises the exiles to form a fund-raising committee.{1} He recommends James B. Donovan, once general counsel of OSS, who had exchanged Rudolf Abel for Francis Gary Powers in February; Donovan takes the case unpaid, not knowing of the Attorney General''s interest. The idea of ransom has drawn a bad press; forget about a sponsoring chairman, Robert Kennedy says, "what you need is a man who knows how to deal with Castro."{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470; [[w.leogrande-back-channel-to-cuba]], 51. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). Check: LeoGrande and Kornbluh put Robert Kennedy''s advice to Ruiz-Williams in June 1962 (51). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
     src:
       c: c029db4c
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2'
+        - 'w.leogrande-back-channel-to-cuba 51: 1, 2'
     tags: [ok:fields-place, name:kennedy-robert-f, a:place:miami, a:polity:cu, name:donovan-james-b, name:abel-rudolf, name:powers-francis-gary]
   - id: cal.1962-04-14.france
     when: Apr. 14
@@ -5792,7 +5871,7 @@ entries:
       c: 6b232c9d
       rows:
         - 'w.schulimson-joint-chiefs-of-staff 194–95: 1'
-        - 'w.guan-vietnamese-communists-relations-with 223: ?'
+        - 'w.guan-vietnamese-communists-relations-with 223: 1'
         - 'w.ddf-1962 I, no. 146, 473–74: 2'
     tags: [place:soc-trang, a:place:soc-trang, a:polity:jp, a:polity:fr]
   - id: cal.1962-04-15.china-leadership
@@ -6103,7 +6182,7 @@ entries:
     src:
       c: 08e6088c
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 553: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 553: 1, 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 69 n.41: 2'
         - 'via w.mao-zedong-zhuan V, ch.69 n.41: 2'
         - 'w.chen-yun-nianpu-xiuding III, 132: ?'
@@ -6154,24 +6233,25 @@ entries:
     date: '1962-04-16'
     thread: china-united-front
     also: [soviet-union]
-    c: Sixty thousand Kazakhs in three counties along the Soviet border, Tacheng, Yumin and Huocheng, start moving into the Soviet Union.{1}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 239; [[w.yang-jisheng-mubei]], II, 1174–75 (spring–summer 1962: over 60,000 border people of the counties directly under the Ili Kazakh Autonomous Prefecture and of the Tacheng district, with children, herds, tools and carts, flee to the Soviet Union; no day); [[w.dikotter-maos-great-famine]], 239 n.46, n.47 (some 64,000 had crossed into the Soviet Union by May; half the population of Tacheng marched to the border); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (in 1961–62 at least 60,000 Chinese Muslims cross the Sino-Soviet border, fleeing violence and famine); [[w.dikotter-cultural-revolution]], 209 n.7 (in 1962 more than 64,000 people, families with children among them, flee from Xinjiang across the border into the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 516 (Apr. 16: over 60,000 flee to the Soviet Union from Tacheng, Yumin and Huocheng); [[w.qian-xiangli-lishi-de-bianju]], 332 (the flight of border people from Ili and Tacheng, Apr. 22 to June 1962; some 67,000 said to have gone over to the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 438 and 466 (the Yili and Tacheng border flight of 1962 to the Soviet Union, after the first clash of Aug. 1960); [[w.qian-xiangli-lishi-de-bianju]], 137 (the flight of the border people of Ili and Tacheng, 伊、塔邊民外逃, "not long after" the conference; no day, no figure); [[w.luthi-sino-soviet-split]], 214–16 (the flight of 67,000). Made public: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a for the flight). Check: the start and the number: [[w.qian-xiangli-lishi-de-bianju]], 332, dates the flights from Apr. 22 to June and gives over 67,000, "said to"; the book''s own chronology, 516, has Apr. 16 and over 60,000, as the entry does. To check: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a); [[w.dreyer-pla-and-regionalism-in]], 43–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34c); RGANI, Moscow, May 22, 1962, 5-30-401, p. 39; Ministry of Foreign Affairs Archives, Peking, May 10, 1962, 118-1100-9, pp. 71–9; RGANI, Moscow, Apr. 28, 1962, 3-18-53, pp. 2–3 and 8–12 (cited by [[w.dikotter-maos-great-famine]], 239 n.46, n.47, n.48); Political letter of the USSR embassy in the PRC for the second quarter of 1962, 37 (cited by [[w.pleshakov-nikita-khrushchev-and-sino]], 239 n.59). Check: the number; Dreyer, quoting one Chinese account, has as many as 70,000 fled ([[w.dreyer-pla-and-regionalism-in]], 43–44).'
+    c: Sixty thousand Kazakhs in three counties along the Soviet border, Tacheng, Yumin and Huocheng, start moving into the Soviet Union.{1} Soviet consular officers urge residents to go, the Association of Soviet Nationals recruiting most; by late May 61,361 have fled.{2}
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 239; [[w.yang-jisheng-mubei]], II, 1174–75 (spring–summer 1962: over 60,000 border people of the counties directly under the Ili Kazakh Autonomous Prefecture and of the Tacheng district, with children, herds, tools and carts, flee to the Soviet Union; no day); [[w.dikotter-maos-great-famine]], 239 n.46, n.47 (some 64,000 had crossed into the Soviet Union by May; half the population of Tacheng marched to the border); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (in 1961–62 at least 60,000 Chinese Muslims cross the Sino-Soviet border, fleeing violence and famine); [[w.dikotter-cultural-revolution]], 209 n.7 (in 1962 more than 64,000 people, families with children among them, flee from Xinjiang across the border into the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 516 (Apr. 16: over 60,000 flee to the Soviet Union from Tacheng, Yumin and Huocheng); [[w.qian-xiangli-lishi-de-bianju]], 332 (the flight of border people from Ili and Tacheng, Apr. 22 to June 1962; some 67,000 said to have gone over to the Soviet Union); [[w.qian-xiangli-lishi-de-bianju]], 438 and 466 (the Yili and Tacheng border flight of 1962 to the Soviet Union, after the first clash of Aug. 1960); [[w.qian-xiangli-lishi-de-bianju]], 137 (the flight of the border people of Ili and Tacheng, 伊、塔邊民外逃, "not long after" the conference; no day, no figure); [[w.luthi-sino-soviet-split]], 214–16 (the flight of 67,000); [[w.danhui-1959-1973]], 56 n.55. Made public: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a for the flight). Check: the start and the number: [[w.qian-xiangli-lishi-de-bianju]], 332, dates the flights from Apr. 22 to June and gives over 67,000, "said to"; the book''s own chronology, 516, has Apr. 16 and over 60,000, as the entry does. Check: Lüthi, 215, has the first groups leave in March. To check: [[w.dangdai-zhongguo-minzu-gongzuo]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34a); [[w.dreyer-pla-and-regionalism-in]], 43–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 239 n.34c); RGANI, Moscow, May 22, 1962, 5-30-401, p. 39; Ministry of Foreign Affairs Archives, Peking, May 10, 1962, 118-1100-9, pp. 71–9; RGANI, Moscow, Apr. 28, 1962, 3-18-53, pp. 2–3 and 8–12 (cited by [[w.dikotter-maos-great-famine]], 239 n.46, n.47, n.48); Political letter of the USSR embassy in the PRC for the second quarter of 1962, 37 (cited by [[w.pleshakov-nikita-khrushchev-and-sino]], 239 n.59). Check: the number; Dreyer, quoting one Chinese account, has as many as 70,000 fled ([[w.dreyer-pla-and-regionalism-in]], 43–44).'
     src:
-      c: 776b7bea
+      c: a55cd959
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 239: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 239 n.34a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 239 n.34c: 1'
         - 'w.yang-jisheng-mubei II, 1174–75: 1'
-        - 'w.dikotter-maos-great-famine 239 n.46, n.47: ?'
-        - 'w.pleshakov-nikita-khrushchev-and-sino 239: ?'
-        - 'via x.1962.soviet-embassy-prc-political-letter-second-quarter: ?'
-        - 'w.dikotter-cultural-revolution 209 n.7: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 516: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 332: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 438 and 466: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 137: ?'
-        - 'w.luthi-sino-soviet-split 214–16: ?'
+        - 'w.dikotter-maos-great-famine 239 n.46, n.47: 1'
+        - 'w.pleshakov-nikita-khrushchev-and-sino 239: 1'
+        - 'via x.1962.soviet-embassy-prc-political-letter-second-quarter: 1'
+        - 'w.dikotter-cultural-revolution 209 n.7: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 516: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 332: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 438 and 466: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 137: 1'
+        - 'w.luthi-sino-soviet-split 214–16: 1'
+        - 'w.danhui-1959-1973 56 n.55: 2, 1'
     tags: [polity:prc, a:place:yumin, a:polity:ussr, ok:fields-place]
   - id: cal.1962-04-16.china-leadership-5
     when: Apr. 16
@@ -6432,9 +6512,16 @@ entries:
     place: geneva
     thread: testing
     also: [india]
-    c: 'Geneva: India and the other neutral members table a memorandum on a test ban.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
-    tags: [a:place:geneva, a:polity:in]
+    c: 'Geneva: India and the other neutral members table a memorandum on a test ban.{1} The eight are Brazil, Burma, Ethiopia, India, Mexico, Nigeria, Sweden and the United Arab Republic;{3} members of neither NATO nor the Warsaw Pact, they would rest a ban on nationally run seismic stations, and their words on on-site inspection can be read as obligatory or invitational.{2}'
+    n: 'Memorandum from Foster to Kennedy (July 30, 1962), [FRUS 1961–63, VII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v07/d205). Made public: FRUS 1961–63, VII (1995). [[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure); [[w.foreign-relations-of-the]], [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153) (U.N. doc. ENDC/28). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
+    src:
+      c: ab82c7c4
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 191, 866 n.21: 1'
+        - 'w.luthi-sino-soviet-split 249: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d205: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d153: 3'
+    tags: [a:place:geneva, a:polity:in, a:polity:br, a:polity:bu, a:polity:et, a:polity:mx, a:polity:ng, a:polity:se, a:polity:uar]
   - id: cal.1962-04-16.austria
     when: Apr. 16
     date: '1962-04-16'
@@ -6585,6 +6672,14 @@ entries:
     c: The *New York Times* prints a letter from prominent Americans on the Vietnam policy, by Wang Bingnan's account at Warsaw showing the people do not back it.
     n: '[FRUS 1961–63, XXII, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v22/d143) (par. 3). To check: *New York Times*, Apr. 16, 1962, the letter (cited by FRUS 1961–63, XXII, doc. 143). Names: Wang Bingnan. Check: the letter''s signers and words.'
     tags: [name:wang-bingnan, polity:us, ok:fields-place, a:place:warsaw]
+  - id: cal.1962-04-16.vietnam-pacification
+    when: Apr. 16
+    date: '1962-04-16'
+    place: saigon
+    thread: vietnam-pacification
+    c: The embassy sends Washington the two decrees, describing some changes made in the Delta Plan between Thompson's draft and Diệm's approval.
+    n: 'Decree No. 1/QP by Ngô Đình Diệm, Special Instructions on the plan to restore security in the Third Tactical Zone (Mar. 16, 1962), [FRUS 1961–63, II, doc. 113](https://history.state.gov/historicaldocuments/frus1961-63v02/d113) (from Department of State, Central Files, 751K.5/4-1662) (n.1). Made public: FRUS 1961–63, II (1990). Names: Thompson, Diệm. Check: the place.'
+    tags: [name:thompson-robert, name:ngo-dinh-diem, a:place:washington]
   - id: cal.1962-04-17.european-community
     when: Apr. 17
     date: '1962-04-17'
@@ -6684,7 +6779,7 @@ entries:
     src:
       c: 2af50c4c
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 471: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 471: 1, 2'
         - 'w.yang-shangkun-riji II, 145–46: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-04-17.china-leadership-2
@@ -6699,7 +6794,7 @@ entries:
     src:
       c: 830d1430
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 471: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 471: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 330: 1'
         - 'w.ddf-1962 I, no. 161, 528: 3'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, vis:only:prc+ussr]
@@ -7105,7 +7200,7 @@ entries:
     place: geneva
     thread: testing
     c: 'The American "Outline of Basic Provisions" presented at Geneva: in Stage I a 30 percent cut in "illustrative" types, missiles, aircraft over 40,000 kilograms, ABMs, tanks, artillery and warships over 400 tons; zones declared; an International Disarmament Organization with access to an agreed number of zones.{1} Under its section on non-transfer, states without nuclear weapons would also renounce making them from their own research.{2}'
-    n: '[[w.poole-joint-chiefs-of-staff]], 85–86; [[w.akten-zur-auswartigen-politik]], no. 244, 1098 n.2 and 1100 n.13. [[w.akten-zur-auswartigen-politik]], no. 264, 1169 n.28. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.14. See [[cal.1962-04-12.testing]].'
+    n: '[[w.poole-joint-chiefs-of-staff]], 85–86; [[w.akten-zur-auswartigen-politik]], no. 244, 1098 n.2 and 1100 n.13. [[w.akten-zur-auswartigen-politik]], no. 264, 1169 n.28. [[w.akten-zur-auswartigen-politik]], no. 230, 1032 n.14. [[w.foreign-relations-of-the]], [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153) (the outline, U.N. doc. ENDC/30). See [[cal.1962-04-12.testing]].'
     src:
       c: 3c16dccc
       rows:
@@ -7113,6 +7208,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 244, 1098 n.2 and 1100 n.13: 2'
         - 'w.akten-zur-auswartigen-politik no. 264, 1169 n.28: 1, 2'
         - 'w.akten-zur-auswartigen-politik no. 230, 1032 n.14: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d153: 1'
     tags: [a:place:geneva]
     time_range:
       - 1962-04-18T08:00Z
@@ -7142,12 +7238,13 @@ entries:
     date: '1962-04-18'
     thread: cuba
     c: Four poison pills given to the Support Chief, by a notation in the files of the CIA's Technical Services Division; passed to Harvey.{1} In April Harvey hands four poison pills to John Roselli in Miami.{2}
-    n: '[[w.sen-church-alleged-assassination-plots]], 84 (I.G. Report, 46–47); [[w.beschloss-crisis-years]], 376. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Inspector General''s Report, 1967, 46–47 (cited by [[w.sen-church-alleged-assassination-plots]], 84). See [[cal.1962-04-08.cuba-2]]. Names: Harvey, Rosselli.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 84 (I.G. Report, 46–47); [[w.beschloss-crisis-years]], 376; [[w.schoultz-that-infernal-little-cuban]], 194. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Inspector General''s Report, 1967, 46–47 (cited by [[w.sen-church-alleged-assassination-plots]], 84). See [[cal.1962-04-08.cuba-2]]. Names: Harvey, Rosselli.'
     src:
       c: dd4dc9e3
       rows:
-        - 'w.sen-church-alleged-assassination-plots 84: ?'
+        - 'w.sen-church-alleged-assassination-plots 84: 1'
         - 'w.beschloss-crisis-years 376: 2'
+        - 'w.schoultz-that-infernal-little-cuban 194: 2'
     tags: [name:harvey-william-k, name:rosselli-john, a:place:miami, a:polity:cu]
   - id: cal.1962-04-18.china-leadership
     when: Apr. 18
@@ -7163,7 +7260,7 @@ entries:
     src:
       c: d2bb5cb6
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 471: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 471: 1, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 240: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 240 n.40: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 240 n.42: 1, 2'
@@ -7382,6 +7479,15 @@ entries:
     c: Louw, after attacking Rusk and Plimpton, the U.S. delegate at New York, tells the House it was most disappointing, even depressing, that a number of Western delegates attacked South Africa at the last session of the United Nations, France's among them. He was the more surprised, he says, after his long, friendly talk with de Gaulle three weeks before, and South Africa has always backed France without reserve on Algeria at the United Nations, once as the only other vote with it.
     n: '[[w.ddf-1962]], I, no. 139, 450–51. Made public: [[w.ddf-1962]] (1998). Names: Louw, Rusk, Plimpton, de Gaulle. See [[cal.1962-05-02.south-africa]].'
     tags: [name:louw-eric-h, name:rusk-dean, name:plimpton-francis-t-p, name:de-gaulle-charles, a:place:new-york-city, a:polity:za, a:polity:fr, a:polity:dz]
+  - id: cal.1962-04-18.korea
+    when: Apr. 18
+    date: '1962-04-18'
+    place: pyongyang
+    thread: korea
+    also: [china-foreign, china-polemic]
+    c: 'Pak Sŏng-ch''ŏl relays an oral message from Kim Il Sung to Ambassador Hao Deqing: "We hope that China and the Soviet Union will achieve unity. We will march forward along our own established road. We do not care what others have to say."'
+    n: '[[w.danhui-1959-1973]], 151, 151 n.109. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: CFMA, 106-00645-01, 97–98 (cited by [[w.danhui-1959-1973]], 151 n.109). Names: Pak Song-chol, Kim Il Sung, Hao Deqing.'
+    tags: [name:pak-song-chol, name:kim-il-sung, name:hao-deqing, a:polity:prc, a:polity:ussr]
   - id: cal.1962-04-19.laos
     when: Apr. 19
     date: '1962-04-19'
@@ -7413,11 +7519,11 @@ entries:
     src:
       c: eb0ef643
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 472: ?'
-        - 'w.jian-zhou-enlai 464–65: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 131: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 472: 1'
+        - 'w.jian-zhou-enlai 464–65: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 131: 1'
         - 'w.qian-xiangli-lishi-de-bianju 166: 1, 2'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1321: ?'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1321: 1'
     tags: [polity:prc, name:zhou-enlai, name:chen-yun, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, name:luo-ruiqing, vis:only:prc, name:cheng-zihua, name:gu-mu, name:xue-muqiao, name:yao-yilin, name:liu-shaoqi, a:polity:prc]
     variants:
       - field: date
@@ -7724,15 +7830,16 @@ entries:
     date: '1962-04-20'
     thread: king
     also: [robert-kennedy]
-    c: 'Hoover to Robert Kennedy: Levison, "a secret member of the Communist Party," is forming in King''s name a Gandhi Society for Human Rights, with a luncheon in Washington May 17; the Attorney General and the President among those who may be asked.{1} In Hoover''s hand: "This is a very sensitive source. I assume the White House knows about Levison."{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 353–54; [[w.branch-parting-the-waters]], 585 (the same matter, by letter to O''Donnell). Check: Branch, 585, gives a letter of Apr. 20 from Hoover to O''Donnell at the White House, "a secret member of the Communist Party," the "Ghandi [sic] Society for Human Rights," the luncheon of May 17 (citing Hoover to O''Donnell, Apr. 20, 1962, FBI file 100-392452). To check: Hoover to Robert Kennedy, Apr. 20, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 354 n.49). The dinner: [[cal.1962-05-17.civil-rights-the-executive]]. See [[cal.1962-01-08.king]]. Names: Hoover, Robert Kennedy, Levison, Martin Luther King.'
+    c: 'Hoover to Robert Kennedy: Levison, "a secret member of the Communist Party," is forming in King''s name a Gandhi Society for Human Rights, with a luncheon in Washington May 17; the Attorney General and the President among those who may be asked.{1} In Hoover''s hand: "This is a very sensitive source. I assume the White House knows about Levison."{2} Hoover also names Senators Clifford Case and Eugene McCarthy and former Attorney General William P. Rogers among those who may be invited.{3}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 353–54; [[w.branch-parting-the-waters]], 585 (the same matter, by letter to O''Donnell); [[w.garrow-fbi-and-martin-luther]], 46–47. Check: Branch, 585, gives a letter of Apr. 20 from Hoover to O''Donnell at the White House, "a secret member of the Communist Party," the "Ghandi [sic] Society for Human Rights," the luncheon of May 17 (citing Hoover to O''Donnell, Apr. 20, 1962, FBI file 100-392452). To check: Hoover to Robert Kennedy, Apr. 20, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 354 n.49). The dinner: [[cal.1962-05-17.civil-rights-the-executive]]. See [[cal.1962-01-08.king]]. Names: Hoover, Robert Kennedy, Levison, Martin Luther King.'
     src:
-      c: c8e72579
+      c: 9812da69
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 353–54: 1, 2'
         - 'via w.schlesinger-robert-kennedy-and-his 354 n.49: 1, 2'
         - 'w.branch-parting-the-waters 585: 1'
         - 'via w.branch-parting-the-waters 585 n.2: 1'
+        - 'w.garrow-fbi-and-martin-luther 46–47: 1, 2, 3'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:levison-stanley-d, name:king-martin-luther-jr, a:place:washington]
     time_range:
       - 1962-04-20T14:00Z
@@ -7765,7 +7872,7 @@ entries:
     src:
       c: 01eb9483
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 472: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 472: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 330: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 224: 1'
         - 'via x.1962-04-20.zhou-remarks-soviet-trade-delegation-avprf: ?'
@@ -8175,6 +8282,14 @@ entries:
     c: Sihanouk tells Bassler the East German consulate-general is a compromise forced on him and no recognition, offers only an unpublished exchange of letters to confirm it and a press statement, and refuses to withhold the exequatur, which after a published declaration would be merely technical.
     n: '[[w.akten-zur-auswartigen-politik]], no. 166, 783 n.8. To check: Drahtbericht of Apr. 25, Referat 710, vol. 1552 (cited by AAPD at 783 n.8); Bassler, Bangkok, Drahtbericht no. 52, Apr. 25, 1962, B 12 (Referat 710), Bd. 1552 (cited by AAPD at 783 n.8); Schweinitz, Bangkok, Schriftbericht, May 7, 1962, B 12 (Referat 709/710), Bd. 802 (cited by AAPD at 783 n.8). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Sihanouk, Bassler.'
     tags: [name:norodom-sihanouk, name:hilmar-bassler, a:polity:ddr]
+  - id: cal.1962-04-22.cuba
+    when: Apr. 22
+    date: '1962-04-22'
+    place: havana
+    thread: cuba
+    c: Brazil's ambassador, Luis Bastian Pinto, urges Castro to draw off from Moscow and offers to mediate with the United States, calling Brazil Cuba's only significant channel to the West. Castro thanks him and promises concrete suggestions that never come.
+    n: '[[w.leogrande-back-channel-to-cuba]], 54. Made public: FRUS 1961–63, X (1997). To check: FRUS 1961–63, X, doc. 335 (cited by [[w.leogrande-back-channel-to-cuba]], 54). Names: Bastian Pinto, Castro.'
+    tags: [name:luis-bastian-pinto, name:castro-fidel, a:polity:br, a:place:moscow, a:polity:us, a:polity:cu]
   - id: cal.1962-04-23.china-leadership
     when: Apr. 23
     date: '1962-04-23'
@@ -8189,7 +8304,7 @@ entries:
     src:
       c: c767e6e3
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 553: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 553: 1, 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 69 n.42: 2'
         - 'via w.mao-zedong-zhuan V, ch.69 n.42: 2'
         - 'w.yang-shangkun-riji II, 149–50: 1, 4'
@@ -8381,7 +8496,7 @@ entries:
         - 'w.ddf-1962 I, no. 134, 438 n.3: 1'
         - 'w.ddf-1962 I, no. 172, 569 n.3: 1'
         - 'w.ddf-1962 I, no. 193, 661 n.4: 1'
-        - 'w.akten-zur-auswartigen-politik no. 208, 946 n.14: ?'
+        - 'w.akten-zur-auswartigen-politik no. 208, 946 n.14: 1'
         - 'w.akten-zur-auswartigen-politik no. 237, 1061 n.13: 1'
         - 'w.akten-zur-auswartigen-politik no. 187, 843: 2'
         - 'w.ddf-1962 I, no. 195, 671 n.2: 1, 2'
@@ -8454,7 +8569,7 @@ entries:
     thread: king
     also: [antisubversion]
     c: 'Eastland''s Internal Security Subcommittee subpoenas Levison, to appear Apr. 27. FBI officials object: premature, a warning to Levison.{1} The Bureau gets a three-day postponement, secrecy, and the Senators'' word not to ask of King unless Levison admits something.{2}'
-    n: '[[w.branch-parting-the-waters]], 585–86. To check: SAC New York to Director, Apr. 26, 1962, FBI file 100-392452, serial 152; [[w.garrow-fbi-and-martin-luther]], 47 (cited by [[w.branch-parting-the-waters]], 585 n.4). See [[cal.1962-01-24.antisubversion]]. Names: Eastland, Levison, Martin Luther King.'
+    n: '[[w.branch-parting-the-waters]], 585–86. Check: [[w.garrow-fbi-and-martin-luther]], 47, has Sourwine issue the subpoena on Apr. 25, for an appearance five days later. To check: SAC New York to Director, Apr. 26, 1962, FBI file 100-392452, serial 152; [[w.garrow-fbi-and-martin-luther]], 47 (cited by [[w.branch-parting-the-waters]], 585 n.4). See [[cal.1962-01-24.antisubversion]]. Names: Eastland, Levison, Martin Luther King.'
     src:
       c: fef70dda
       rows:
@@ -8529,12 +8644,13 @@ entries:
     thread: china
     also: [soviet-union]
     c: Zhang Hanfu, Vice-Minister of Foreign Affairs, gives the Soviet ambassador, Chervonenko, an aide-memoire on the flight of people from the Xinjiang border. Some 20,000 people, with livestock and property, have crossed illegally into the Soviet Union; Soviet frontier authorities, against custom, neither stopped them nor told the Chinese side, and gave them reception and settlement. China expresses surprise and asks the Soviet side to take measures to restore the normal condition of the border.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 224 (Apr. 24, 1962); [[w.qian-xiangli-lishi-de-bianju]], 332–33 (the Foreign Ministry''s representation to the Soviet side: "subversion" by the Soviet authorities; a protest at the sheltering of those who crossed); [[w.luthi-sino-soviet-split]], 215 (the notes of Apr. 24). Made public: 2001. Check: whether this aide-memoire is the note [[w.qian-xiangli-lishi-de-bianju]], 332–33, gives with no day, in which the Foreign Ministry charges the Soviet authorities with "subversion" and protests their sheltering of those who crossed; the line has neither word. To check: "Record of Conversation with Zhang Hanfu," Apr. 24, 1962, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF) f. 0100, op. 55, d. 6, ll. 119–20; "Statement of the Government of the PRC," Apr. 24, 1962, AVPRF f. 0100, op. 55, d. 2, ll. 37–39; "Statement of MID USSR," Apr. 24, 1962, AVPRF f. 0100, op. 55, d. 1, l. 3 (cited by [[w.luthi-sino-soviet-split]], 215 n.174, n.175, n.176). Names: Chervonenko, Zhang Hanfu. Check: when the aide-memoire was first published.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 224 (Apr. 24, 1962); [[w.qian-xiangli-lishi-de-bianju]], 332–33 (the Foreign Ministry''s representation to the Soviet side: "subversion" by the Soviet authorities; a protest at the sheltering of those who crossed); [[w.luthi-sino-soviet-split]], 215 (the notes of Apr. 24); [[w.danhui-1959-1973]], 57 n.59. Made public: 2001. Check: whether this aide-memoire is the note [[w.qian-xiangli-lishi-de-bianju]], 332–33, gives with no day, in which the Foreign Ministry charges the Soviet authorities with "subversion" and protests their sheltering of those who crossed; the line has neither word. To check: "Record of Conversation with Zhang Hanfu," Apr. 24, 1962, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF) f. 0100, op. 55, d. 6, ll. 119–20; "Statement of the Government of the PRC," Apr. 24, 1962, AVPRF f. 0100, op. 55, d. 2, ll. 37–39; "Statement of MID USSR," Apr. 24, 1962, AVPRF f. 0100, op. 55, d. 1, l. 3 (cited by [[w.luthi-sino-soviet-split]], 215 n.174, n.175, n.176). Names: Chervonenko, Zhang Hanfu. Check: when the aide-memoire was first published.'
     src:
       c: 31f720ab
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 224: all'
         - 'w.qian-xiangli-lishi-de-bianju 332–33: ?'
+        - 'w.danhui-1959-1973 57 n.59: all'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr, name:chervonenko-stepan-v, name:zhang-hanfu, a:place:xinjiang, a:polity:ussr, a:polity:prc]
   - id: cal.1962-04-24.china-leadership-5
     when: Apr. 24
@@ -8829,7 +8945,7 @@ entries:
     src:
       c: 5d8a522f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 473: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 473: 1, 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 69 n.45: 1'
         - 'via w.mao-zedong-zhuan V, ch.69 n.45: 1'
     tags: [polity:prc, name:zhou-enlai, name:li-xiannian, name:mao-zedong, vis:only:prc]
@@ -8963,7 +9079,7 @@ entries:
     thread: king
     also: [antisubversion]
     c: The FBI's Atlanta office, the "office of origin," reports to headquarters that no significant Communist influence is being exerted on King.
-    n: '[[w.hsca-final-report]], 434. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Atlanta to Director, Apr. 25, 1962, file 100-5586, 1-5-16670 (cited by [[w.hsca-final-report]], 434 n.29). Names: King.'
+    n: '[[w.hsca-final-report]], 434; [[w.garrow-fbi-and-martin-luther]], 48, 48 n.61. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Atlanta to Director, Apr. 25, 1962, file 100-5586, 1-5-16670 (cited by [[w.hsca-final-report]], 434 n.29). Names: King.'
     tags: [name:king-martin-luther-jr, city:atlanta, state:ga, a:place:atlanta]
   - id: cal.1962-04-25.west-germany
     when: Apr. 25
@@ -9075,6 +9191,22 @@ entries:
     c: The *Frankfurter Allgemeine Zeitung* article "Belgrads Türen stehen offen" hints that the Yugoslavs may ask to call at the Foreign Office in turn.
     n: '[[w.akten-zur-auswartigen-politik]], no. 210, 953 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3076 (II 5); Frankfurter Allgemeine Zeitung, Apr. 25, 1962, 4 (cited there).'
     tags: [a:polity:yu]
+  - id: cal.1962-04-25.testing-2
+    when: Apr. 25
+    date: '1962-04-25'
+    thread: testing
+    c: The United States issues a correction to its Apr. 18 outline of a disarmament treaty.
+    n: 'Editorial note, [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153). Made public: FRUS 1961–63, VII (1995). To check: U.N. doc. ENDC/30/Corr.1 (cited by FRUS 1961–63, VII, doc. 153).'
+    tags: [a:polity:us]
+  - id: cal.1962-04-25.king-2
+    when: Apr. 25
+    date: '1962-04-25'
+    place: new-york-city
+    thread: king
+    also: [antisubversion, congress]
+    c: Levison, subpoenaed by the Senate Internal Security Subcommittee, tells friends of fearing the closed session is the start of a conservative attack on King. Levison asks the lawyer Arthur Kinoy to name counsel, and Kinoy strongly recommends Kinoy's law partner William M. Kunstler, then little known. Levison goes to Washington with Kunstler for the Apr. 30 appearance.
+    n: '[[w.garrow-fbi-and-martin-luther]], 47. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). See [[cal.1962-04-30.king]]. Names: Levison, Martin Luther King, Kinoy, Kunstler. Check: the place.'
+    tags: [name:levison-stanley-d, name:king-martin-luther-jr, name:kinoy-arthur, name:william-kunstler, a:place:washington]
   - id: cal.1962-04-26.robert-kennedy
     when: Apr. 26
     date: '1962-04-26'
@@ -9470,7 +9602,7 @@ entries:
     follows:
       - cal.1962-04-26.berlin-and-vienna-2
     part_of: cal.1962-04-26.berlin-and-vienna
-    c: 'The paper''s objections: it says nothing on Western forces in Berlin or Berlin''s ties with the Federal Republic, which a unilateral statement or a clearer note of no agreement should cover; the deputy ministers should set up any mixed commissions; the electoral committee may be dropped, lest it look a step to talks of "the two German states"; state frontiers, demarcation lines and sector borders should be told apart; security should be linked to Berlin and Germany; "and prerogatives" should be struck.'
+    c: 'The paper''s objections: it says nothing on Western forces in Berlin or Berlin''s ties with the Federal Republic, which a unilateral statement or a clearer note of no agreement should cover; the deputy ministers should set up any mixed commissions; the electoral committee may be dropped, lest it look a step to talks of "the two German states"; state frontiers, demarcation lines and sector borders should be distinguished; security should be linked to Berlin and Germany; "and prerogatives" should be struck.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 187, 848–49. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
     tags: [a:place:berlin, a:polity:de]
   - id: cal.1962-04-26.spain
@@ -9539,6 +9671,24 @@ entries:
     c: The Seoul embassy proposes sending a high-level envoy.
     n: '[FRUS 1961–63, XXII, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v22/d267) (para. 12 and n.1). Made public: FRUS 1961–63, XXII (1996). To check: Seoul to State, Apr. 26, 1962, telegram 1126, Central Files, 694.95B/4-2662 (cited by FRUS 1961–63, XXII, doc. 267 n.1). Check: the proposal''s terms.'
     tags: [a:place:seoul]
+  - id: cal.1962-04-26.united-nations
+    when: Apr. 26
+    date: '1962-04-26'
+    place: new-york-city
+    thread: united-nations
+    also: [japan]
+    c: Okazaki, Japan's U.N. representative, tells the U.S. Mission he is a candidate for President of the Seventeenth General Assembly, but never circulates a formal announcement.
+    n: 'Brubeck to Bundy, July 26, 1962, [FRUS 1961–63, XXV, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v25/d214). Made public: FRUS 1961–63, XXV (2001). Names: Okazaki.'
+    tags: [name:okazaki-katsuo, a:polity:jp]
+  - id: cal.1962-04-26.china-moscow-2
+    when: Apr. 26
+    date: '1962-04-26'
+    place: peking
+    thread: china-moscow
+    also: [china-foreign]
+    c: The Foreign Ministry instructs the embassy in Moscow that the Party has adopted a policy of relaxation matching relaxation (以缓和对缓和的方针) toward the Soviet Union.
+    n: '[[w.danhui-1959-1973]], 51 n.44. Made public: 2018 ([[w.danhui-1959-1973]]).'
+    tags: [polity:prc, polity:ussr, a:place:moscow, a:polity:ussr]
   - id: cal.1962-04-27.opinion
     when: Apr. 27
     date: '1962-04-27'
@@ -9919,7 +10069,7 @@ entries:
       c: c55369f4
       rows:
         - 'w.akten-zur-auswartigen-politik no. 271, 1202 n.29: 1'
-        - 'w.akten-zur-auswartigen-politik no. 206, 936 n.51: ?'
+        - 'w.akten-zur-auswartigen-politik no. 206, 936 n.51: 1'
         - 'w.akten-zur-auswartigen-politik no. 243, 1085 n.13: 1'
         - 'w.akten-zur-auswartigen-politik no. 370, 1604 and n.51: 2'
     tags: [name:macmillan-harold, name:kennedy-john-f, polity:uk, polity:us, a:place:washington, a:polity:ch, a:polity:at, a:polity:se]
@@ -9972,7 +10122,7 @@ entries:
     follows:
       - cal.1962-04-27.berlin-and-vienna-8
     part_of: cal.1962-04-27.berlin-and-vienna-7
-    c: 'Schröder: thought must go to the unmentioned Western presence and Berlin''s ties, perhaps as Dowling proposed; the deputy ministers should handle the commissions, none for elections, and freedom of movement, which the access authority does not cover, replace cultural and technical contacts; borders, demarcation lines and sector borders should be told apart, the proposals be a package the Soviets cannot pick apart, and no "prerogatives" of the Zone be spoken of.'
+    c: 'Schröder: thought must go to the unmentioned Western presence and Berlin''s ties, perhaps as Dowling proposed; the deputy ministers should handle the commissions, none for elections, and freedom of movement, which the access authority does not cover, replace cultural and technical contacts; borders, demarcation lines and sector borders should be distinguished, the proposals be a package the Soviets cannot pick apart, and no "prerogatives" of the Zone be spoken of.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 188, 850–51. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Dowling.'
     tags: [name:schroder-gerhard, name:dowling-walter-c, a:place:berlin, a:polity:ussr]
   - id: cal.1962-04-27.berlin-and-vienna-10
@@ -10107,7 +10257,7 @@ entries:
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 553–54: 1'
         - 'via x.1962-04-28.presidium-protocol-28: 1'
-        - 'w.prezidium-tsk-kpss-1954 III, 278–79: ?'
+        - 'w.prezidium-tsk-kpss-1954 III, 278–79: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 553: 2'
         - 'w.prezidium-tsk-kpss-1954 III, 1026 n.3: 1, 2'
     tags: [name:gromyko-andrei, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:de, a:polity:dk, a:polity:no, a:polity:nl, a:polity:be, a:polity:pl, a:polity:cs]
@@ -10138,7 +10288,7 @@ entries:
     src:
       c: a8c49156
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 475: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 475: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 330: 1'
     tags: [polity:prc, polity:pl, name:zhou-enlai, vis:only:prc+pl, a:polity:pl, a:polity:jp, a:polity:prc]
     time_zone: Asia/Shanghai
@@ -10528,7 +10678,7 @@ entries:
     thread: king
     also: [congress]
     c: 'Levison, subpoenaed, before Eastland''s Internal Security Subcommittee in executive session, Kunstler his counsel: "I am not now and never have been a member of the Communist Party"; then the Fifth Amendment.{1} Eastland: "Isn''t it true that you are a spy for the Communist apparatus in this country?"{2} McClellan ends the hearing, "one of the shabbiest performances I have ever heard before a Senate Committee by any witness."{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 354; [[w.branch-parting-the-waters]], 586; [[w.wofford-of-kennedys-and-kings]], 216. To check: Senate Judiciary Committee, Internal Security Subcommittee, Levison hearing, Apr. 30, 1962, transcript in RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 354 n.51). See [[cal.1962-04-20.king]]. Names: Levison, Eastland, McClellan.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 354; [[w.branch-parting-the-waters]], 586; [[w.wofford-of-kennedys-and-kings]], 216; [[w.garrow-fbi-and-martin-luther]], 48. To check: Senate Judiciary Committee, Internal Security Subcommittee, Levison hearing, Apr. 30, 1962, transcript in RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 354 n.51). See [[cal.1962-04-20.king]]. Names: Levison, Eastland, McClellan.'
     src:
       c: 70a4e1fc
       rows:
@@ -10536,6 +10686,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 354 n.51: 1, 2, 3'
         - 'w.branch-parting-the-waters 586: 1'
         - 'w.wofford-of-kennedys-and-kings 216: 1, 2'
+        - 'w.garrow-fbi-and-martin-luther 48: 1, 2, 3'
     tags: [name:levison-stanley-d, name:eastland-james-o, name:mcclellan-john-l]
     time_range:
       - 1962-04-30T13:00Z
@@ -10714,7 +10865,7 @@ entries:
     at: before 1962-04-11
     thread: cuba
     c: Harvey approaches Rosselli for another try at Castro, cutting out Maheu.{1} Harvey, on "explicit orders" from Helms by his testimony, asks Edwards to put him in touch with Rosselli; the Support Chief introduces them in Miami. Harvey tells Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus."{2}
-    n: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
+    n: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83; [[w.schoultz-that-infernal-little-cuban]], 194. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
     src:
       c: d2f993bf
       rows:
@@ -10727,6 +10878,7 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 485: 1'
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94: 1'
         - 'w.sen-church-alleged-assassination-plots 83: 1, 2'
+        - 'w.schoultz-that-infernal-little-cuban 194: 1'
     tags: [name:harvey-william-k, name:rosselli-john, name:castro-fidel, name:maheu-robert-a, name:edwards-sheffield, name:helms-richard, name:giancana-sam, ok:note-substance, a:place:miami]
   - id: cal.1962-04.cuba-bay-of-pigs
     when: Apr., early
@@ -10750,15 +10902,16 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     also: [robert-kennedy]
-    c: 'After the sentences, Roberto San Roman of the brigade, put off at State, comes unannounced to Robert Kennedy''s office. Kennedy in shirtsleeves in the waiting room asks after the prisoners'' families: call him "ten times a day if you have to." By San Roman''s account.{1} Robert Kennedy: "I give you my word we will do everything possible to keep them from being shot"; he sends San Roman to Richard Goodwin at the White House, who gets President João Goulart to ask Castro to spare them.{2}'
-    n: '[[w.thomas-robert-kennedy]], 176; [[w.schlesinger-robert-kennedy-and-his]], 469. To check: [[w.johnson-bay-of-pigs]], 274 (cited by [[w.thomas-robert-kennedy]], 176). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Goodwin, Goulart, Castro. Check: the day.'
+    c: 'After the sentences, Roberto San Roman of the brigade, put off at State, comes unannounced to Robert Kennedy''s office. Kennedy in shirtsleeves in the waiting room asks after the prisoners'' families: call him "ten times a day if you have to." By San Roman''s account.{1} Robert Kennedy: "I give you my word we will do everything possible to keep them from being shot"; he sends San Roman to Richard Goodwin at the White House, who gets President João Goulart to ask Castro to spare them.{2} Before that, neither the brigade''s CIA contacts in Miami nor State''s Cuba desk will help the families'' committee.{3}'
+    n: '[[w.thomas-robert-kennedy]], 176; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.leogrande-back-channel-to-cuba]], 50. Check: LeoGrande and Kornbluh put the pledge before Goodwin''s paper of March (50). To check: [[w.johnson-bay-of-pigs]], 274 (cited by [[w.thomas-robert-kennedy]], 176). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Goodwin, Goulart, Castro. Check: the day.'
     src:
-      c: e5687dc0
+      c: 0f89bbad
       rows:
         - 'w.thomas-robert-kennedy 176: 1'
         - 'via x.undated.roberto-san-roman-interview-thomas: 1'
         - 'w.schlesinger-robert-kennedy-and-his 469: 2'
-    tags: [name:kennedy-robert-f, name:goodwin-richard-n, name:goulart-joao, name:castro-fidel]
+        - 'w.leogrande-back-channel-to-cuba 50: 1, 2, 3'
+    tags: [name:kennedy-robert-f, name:goodwin-richard-n, name:goulart-joao, name:castro-fidel, a:place:miami, a:polity:cu]
   - id: cal.1962-04.china
     when: Apr., mid
     date: 1962-04
@@ -10978,7 +11131,7 @@ entries:
     src:
       c: 18f2bf06
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 475: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 475: 1, 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 494–95: 1'
         - 'w.yang-shangkun-riji II, 155: ?'
         - 'w.mao-zedong-zhuan V, ch. 70 n.5: 1'
@@ -11148,7 +11301,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, china-propaganda]
     c: 'Mao, on Xinhua''s 新华社 *Neibu cankao* 内部参考 no. 430 (supplement) of Apr. 4, a translation of Chalmers Roberts''s article in the *Washington Post* of Mar. 25 on the West''s slowly grasping the effects of the Communist split: beside its section on the West''s course (eight proposals, as the editors sum them: Kennedy''s offer of cooperation in space; the leaders'' television addresses; a Kennedy visit to the Soviet Union; recognizing Outer Mongolia; no nuclear arms for West Germany; restraining Yugoslavia or Greece from pressing Albania; assuring Poland and Czechoslovakia of their German borders; economic aid to Eastern Europe): "All eight are offensives, exposing revisionism before the world." Beside the passage that a strong West gives Khrushchev his argument to Mao on the danger of world war: "Contradiction."'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 282–83 (Apr. 1962; Mao''s two annotations; printed from the manuscript; note 1: the issue, the article and the eight points; Roberts: the United States to seek common interests with Communist regimes, tell them apart, pursue friendship with the Soviet Union "on a firm basis" and keep China isolated). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Xinhua, Neibu cankao no. 430 (supplement), Apr. 4, 1962, with a translation of Chalmers Roberts''s Washington Post article of Mar. 25 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 282 n.1a); Chalmers M. Roberts, article in the Washington Post, Mar. 25, 1962, on the West''s slowly grasping the effects of the Communist split (in Chinese: 西方在逐渐明白共产党的分裂的影响) (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 282 n.1b). Names: Mao Zedong, Roberts, Kennedy, Khrushchev. Check: the day; the Wengao gives April, the issue of Apr. 4. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 282–83 (Apr. 1962; Mao''s two annotations; printed from the manuscript; note 1: the issue, the article and the eight points; Roberts: the United States to seek common interests with Communist regimes, distinguish them, pursue friendship with the Soviet Union "on a firm basis" and keep China isolated). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Xinhua, Neibu cankao no. 430 (supplement), Apr. 4, 1962, with a translation of Chalmers Roberts''s Washington Post article of Mar. 25 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 282 n.1a); Chalmers M. Roberts, article in the Washington Post, Mar. 25, 1962, on the West''s slowly grasping the effects of the Communist split (in Chinese: 西方在逐渐明白共产党的分裂的影响) (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 282 n.1b). Names: Mao Zedong, Roberts, Kennedy, Khrushchev. Check: the day; the Wengao gives April, the issue of Apr. 4. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: 46e2c46a
       rows:
@@ -11328,7 +11481,7 @@ entries:
       c: 22c513d2
       rows:
         - 'w.chen-yun-nianpu-xiuding III, 132: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 167: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 167: 1'
         - 'w.qian-xiangli-lishi-de-bianju 168–69: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1962-04.china-leadership-9
@@ -11472,8 +11625,7 @@ entries:
     src:
       c: 1e569641
       rows:
-        - 'w.farrell-richard-nixon 302: ?'
-        - 'via w.ambrose-nixon-1987 643 n.68: 1'
+        - 'w.farrell-richard-nixon 302: 1'
         - 'w.ambrose-nixon-1987 642: 1, 2'
     gloss:
       title: Commentary
@@ -11488,7 +11640,13 @@ entries:
     place: los-angeles
     thread: republican-party
     c: The Nixons move into the new house, its completion, due in early December, long put back; most of the furnishings are gifts, all expensive.
-    n: '[[w.ambrose-nixon-1987]], 653. To check: RN to Frank Jameson and to Abplanalp, Apr. 2, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 653 n.10). Names: Nixon, Pat Nixon.'
+    n: '[[w.ambrose-nixon-1987]], 653. Check: the day. To check: RN to Frank Jameson and to Abplanalp, Apr. 2, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 653 n.10). Names: Nixon, Pat Nixon.'
+    src:
+      c: 6ec594fc
+      rows:
+        - 'w.ambrose-nixon-1987 653: all'
+        - 'via x.1962-04-02.nixon-to-jameson: A, B'
+        - 'via x.1962-04-02.nixon-to-abplanalp: A, B'
     tags: [name:nixon-richard-m, name:nixon-pat, state:ca]
   - id: cal.1962-04.elections-1962-2
     when: Apr.
@@ -11509,6 +11667,8 @@ entries:
         - 'w.black-richard-m-nixon 434: 3'
         - 'via w.ambrose-nixon-1987 657 n.24: 5'
         - 'via w.ambrose-nixon-1987 657 n.25: 6'
+        - 'via x.1962-04.chotiner-file: 4'
+        - 'via x.1962-04-18.moscow-to-nixon: 2'
     tags: [name:howard-jarvis, name:lloyd-wright, name:reagan-ronald, name:chotiner-murray-m, name:woods-rose-mary, name:nixon-richard-m, name:alvin-moscow, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-04.soviet-union-2
     when: Apr.
@@ -11903,13 +12063,92 @@ entries:
     date: 1962-04
     thread: elections-1960-nixon
     also: [king]
-    c: 'Booker quotes Nixon, who has "great respect" for King: the Democrats "unethically" used the King case to woo Negro voters and paint "my unconcern" in the big cities; weak locally, eight years of racial progress were erased; Negroes, Nixon believed, "would examine our record and not be swayed by one particular thing." Nixon, Booker holds, missed how well Democrats pushed the case and that silence could swing an election.'
-    n: '[[w.gellman-campaign-of-the-century]], 320; [[w.farrell-richard-nixon]], 299 (Nixon angry at the black voters who left him). Names: Booker, Nixon, King. Check: the date of Booker''s article, "What Republicans Must Do".'
+    c: 'Booker quotes Nixon, who has "great respect" for King: the Democrats "unethically" used the King case to woo Negro voters and paint "my unconcern" in the big cities;{1} weak locally, eight years of racial progress were erased; Negroes, Nixon believed, "would examine our record and not be swayed by one particular thing."{2} Nixon, Booker holds, missed how well Democrats pushed the case and that silence could swing an election.{3} "I could have become president. I needed only 5 percent more votes in the Negro areas," Nixon says;{5} the party had only a handful of Negro Republicans and no organization there, and Nixon might have campaigned harder in Negro neighborhoods.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+    n: '[[w.gellman-campaign-of-the-century]], 320; [[w.farrell-richard-nixon]], 299 (Nixon angry at the black voters who left him); [[w.farrell-richard-nixon]], 288–89. Names: Booker, Nixon, King. Check: the date of Booker''s article, "What Republicans Must Do".'
     src:
-      c: 132aaae7
+      c: 7b911bab
       rows:
-        - 'w.gellman-campaign-of-the-century 320: all'
-        - 'w.farrell-richard-nixon 299: ?'
-        - 'via w.gellman-campaign-of-the-century 320 n.43: all'
-        - 'via x.undated.booker-what-republicans-must-do: D'
+        - 'w.gellman-campaign-of-the-century 320: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 320 n.43: 1, 2, 3'
+        - 'via x.undated.booker-what-republicans-must-do: 3'
+        - 'w.farrell-richard-nixon 299: 2'
+        - 'w.farrell-richard-nixon 288–89: 5, 6'
+        - 'via x.1962-04.ebony-april-1962: 5'
     tags: [name:simeon-booker, name:nixon-richard-m, name:king-martin-luther-jr]
+    aliases: [cal.1962.elections-1960-nixon]
+  - id: cal.1962-04.china-5
+    when: Apr.–Aug.
+    date: 1962-04
+    thread: china
+    also: [china-foreign]
+    c: The Xinjiang Party committee tightens border defence, adding 58 border stations and setting up Production and Construction Corps state farms; by the end of June the mass migration has largely stopped, and by August order on the frontier is largely restored.
+    n: '[[w.danhui-1959-1973]], 57 n.58. Made public: 2018 ([[w.danhui-1959-1973]]).'
+    tags: [polity:prc, a:place:xinjiang]
+  - id: cal.1962-04.korea
+    when: Apr.
+    date: 1962-04
+    place: pyongyang
+    thread: korea
+    also: [soviet-union]
+    c: By a Hungarian Embassy report, college students in North Korea are warned against corresponding with foreign, fraternal countries, and several local party organs "voluntarily" cancel their subscriptions to *Pravda*.
+    n: '[[w.danhui-1959-1973]], 153, 153 n.115. Made public: [[w.danhui-1959-1973]], 153 (2018). To check: Hungarian Embassy in North Korea to the Foreign Ministry, Apr. 5, 1962, CWIHP Bulletin 14–15, 124 (cited by [[w.danhui-1959-1973]], 153 n.115).'
+    tags: [polity:dprk, a:polity:dprk, a:polity:hu]
+  - id: cal.1962-04.intelligence
+    when: Apr., before the 25th
+    date: 1962-04
+    at: before 1962-04-25
+    place: washington
+    thread: intelligence
+    also: [king, antisubversion]
+    c: Hoover apparently mentions the FBI's strong new interest in Levison to Senator James Eastland, chairman of the Internal Security Subcommittee, and may even give Eastland a copy of an FBI report on Levison. Bureau executives learn of it only when Eastland's staff move on Levison.
+    n: '[[w.garrow-fbi-and-martin-luther]], 47. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Hoover, Eastland, Levison.'
+    tags: [name:hoover-j-edgar, name:eastland-james-o, name:levison-stanley-d]
+  - id: cal.1962-04-30.king-2
+    when: Apr. 30
+    date: '1962-04-30'
+    place: washington
+    thread: king
+    also: [intelligence, congress]
+    part_of: cal.1962-04-30.king
+    c: 'At Levison''s closed hearing before Eastland and Senator John McClellan, Kunstler reads a statement defending the Fifth Amendment, giving his client''s name wrong. J. G. Sourwine tries to draw Levison out: the committee "has received information that you have been a party to and are aware of certain financial dealings of the Communist Party." Eastland asks whether Levison has had funds from the Soviet Union for the party. Nothing reaches the press. The FBI at once tells Robert Kennedy and Kenneth O''Donnell that Levison refused to answer.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 48. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: transcript of the hearing of Apr. 30, 1962, still classified, Robert F. Kennedy Papers, John F. Kennedy Library; SAC, New York, to Director, Apr. 26 and May 3, 1962, FBI file 100-392452-152 and -153; James F. Bland to William C. Sullivan, May 7, 1962, -154; memoranda to Robert Kennedy, May 4 and 8, and to O''Donnell, May 4 (cited by [[w.garrow-fbi-and-martin-luther]], 48 n.60). Names: Levison, Eastland, McClellan, Kunstler, Sourwine, Robert Kennedy, O''Donnell.'
+    tags: [name:levison-stanley-d, name:eastland-james-o, name:mcclellan-john-l, name:william-kunstler, name:j-g-sourwine, name:kennedy-robert-f, name:odonnell-kenneth-p, a:polity:ussr]
+  - id: cal.1962-04-30.king-3
+    when: Apr. 30
+    date: '1962-04-30'
+    place: washington
+    thread: king
+    also: [congress]
+    follows:
+      - cal.1962-04-30.king-2
+    part_of: cal.1962-04-30.king
+    c: Levison, much to his surprise, hears no mention of King at the hearing. Levison later tells friends and relatives of taking the Fifth partly to avoid being questioned about King and partly on Kunstler's strong recommendation, and believes it went as well as it could, though the thought that Kunstler was not an impressive counsel grows with the years.
+    n: '[[w.garrow-fbi-and-martin-luther]], 48. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: author''s conversations with Roy Bennett and Andrew Levison (cited by [[w.garrow-fbi-and-martin-luther]], 48 n.60). Names: Levison, Martin Luther King, Kunstler.'
+    tags: [name:levison-stanley-d, name:king-martin-luther-jr, name:william-kunstler]
+  - id: cal.1962-04.cuba-5
+    when: Apr.
+    date: 1962-04
+    place: washington
+    thread: cuba
+    c: 'Goulart, in Washington, has his foreign minister, San Tiago Dantas, offer Rusk an approach to Castro, urging that he is in a struggle with hard-line Communists, and ask whether a Caribbean Tito would do;{2} Rusk: Cuba''s ties with Moscow and its subversion are not negotiable, but a break with Moscow would create a new situation.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 54; [[w.schoultz-that-infernal-little-cuban]], 209. Made public: FRUS 1961–63, XII (1996). Check: the day. To check: FRUS 1961–63, XII, doc. 146 (cited by [[w.leogrande-back-channel-to-cuba]], 54). Names: Goulart, Dantas, Rusk, Castro.'
+    src:
+      c: f937b4df
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 54: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 209: 2'
+    tags: [name:goulart-joao, name:dantas-francisco-clementino-san-tiago, name:rusk-dean, name:castro-fidel, ok:fields-at, a:place:washington, a:place:caribbean, a:polity:cu, a:place:moscow]
+  - id: cal.1962-04.cuba-6
+    when: Apr.
+    date: 1962-04
+    place: washington
+    thread: cuba
+    c: 'Rusk assures McCone, who leads the opposition to any rapprochement, that Brazil can try without commitment: it may be important some day to be able to reach Castro.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 54. Made public: FRUS 1961–63, XII (1996). Check: the date. To check: FRUS 1961–63, XII, doc. 226 (cited by [[w.leogrande-back-channel-to-cuba]], 54). Names: Rusk, McCone, Castro.'
+    tags: [name:rusk-dean, name:mccone-john-a, name:castro-fidel, a:polity:br]
