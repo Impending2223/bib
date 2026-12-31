@@ -85,3 +85,4 @@ To do:
 5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
 6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
 7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.
+8. The passed-over lists of the other books were made before the owner settled what commentary is (C16): look there for later statements passed over only for their date, as was done for *The President and the Apprentice* on Dec. 31, 2026. Not to start without the owner's word.
