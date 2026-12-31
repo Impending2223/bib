@@ -174,6 +174,8 @@ LANGUAGE_AFTER = re.compile(r"^(?:[.,;:)]|$| (?:and|or|as|by|on|the|a|to|at)\b)"
 SETTLES = ("a person's name (NAMED_PEOPLE)", "a tagged person's surname", "names two places, or a man", "under four letters")
 TAGGED_WHY = "the surname of a person tagged on the entry"
 SETTLES += (TAGGED_WHY,)
+# a thread's code name that is a place's too: no place in the thread's entries, or in those it is also in
+CODE_NAMES = {("Pennsylvania", "vietnam-pennsylvania")}       # the channel to Hanoi through Kissinger, 1967
 CALLED_WHY = "a pact, a meeting or the like called by the city"
 
 
@@ -413,6 +415,8 @@ def about(e, idx, us=None):
             continue
         before = text[:m.start()].split()
         if before and before[-1] in NOT_AFTER.get(name, ()):
+            continue
+        if any((name, t) in CODE_NAMES for t in [e.get("thread"), *(e.get("also") or [])]):
             continue
         why = idx.why.get(name)
         if why is None and name in idx.cities and CALLED.match(text[m.end():]):

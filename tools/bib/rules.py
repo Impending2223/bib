@@ -219,6 +219,21 @@ def _hard_wraps(rel):
     return bad
 
 
+# a heading "Assignment" that opens a form, in a file or in a string a script writes
+FORM_RE = re.compile(r"(?m)#{1,3} Assignment(?=[ \t]*$|:| \(|\\n)")
+FORM_DIRS = ["rules", "work", "tools", "notes/guide", ".claude"]
+FORM_APART = ("rules/briefs/", "rules/owner-words/", "tools/bib/assign.py", "tools/runs/")   # and all outside FORM_DIRS
+
+
+def _forms():
+    out = []
+    for d in FORM_DIRS:
+        for f in _files_under(d):
+            if f.endswith((".md", ".py", ".sh", ".txt")) and not f.startswith(FORM_APART) and FORM_RE.search(_read(f)):
+                out.append(f)
+    return out
+
+
 def _dated(line, label):
     m = re.search(label + r":\s*(\d{4}-\d\d-\d\d)", line)
     return datetime.date.fromisoformat(m.group(1)) if m else None
@@ -280,6 +295,10 @@ def check():
                     if rel.startswith("notes/guide/") and not re.search(r"\b[%s]\d" % GUIDE_PREFIXES, line):
                         continue
                     errors.append("%s:%d: %s%s names no rule" % (rel, i, m.group(1), m.group(2)))
+
+    # a form for an assignment, kept anywhere but the role briefs and the one command that fills it (S12)
+    for f in _forms():
+        errors.append("%s: has a form for an assignment: ./bib assign writes every one (S12)" % f)
 
     # the quotation of C1
     c1 = _c1_text()

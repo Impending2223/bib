@@ -5766,7 +5766,7 @@ entries:
         - 'w.macv-command-history-1965 184, 191: 1'
         - 'via w.macv-command-history-1965 184 n.88: 1'
         - 'w.ambrose-nixon vol. 2, 64: 1, 2'
-        - 'w.black-richard-m-nixon 472: ?'
+        - 'w.black-richard-m-nixon 472: 2'
         - 'via w.ambrose-nixon II, 65 n.19: 2'
     tags: [a:place:war-zone-c, name:nixon-richard-m]
   - id: cal.1965-04-15.vietnam-air-war
@@ -12079,22 +12079,6 @@ entries:
     c: Agnew says he might accept a law requiring developers to open large new subdivisions "over a certain size" to minorities, but opposes forcing an individual owner to sell; at one point he says he is "very much in favor of open housing voluntarily achieved."
     n: '[[w.witcover-white-knight]], 109. Names: Agnew.'
     tags: [name:agnew-spiro-t, state:md]
-  - id: cal.1965-04.soviet-union-7
-    when: Apr.
-    date: 1965-04
-    place: moscow
-    thread: soviet-union
-    also: [elections-1968-nixon]
-    part_of: cal.1965-04.soviet-union-6
-    c: 'Nixon goes on the client John Shaheen''s business, a pulp mill; a Canadian reporter gives Khrushchev''s address. At dinner Nixon slips out a back door from the two Intourist guides and takes a cab to the apartment; two housekeepers say Khrushchev is not home; Nixon leaves a note, never answered.{1} The deputy rector of Moscow State University, asked by students, he says, how a President could be killed in a freedom-loving country; Nixon: "What happened to Beria? Why was he killed? Trotsky, what happened to him?" The rector: Trotsky was killed on American territory. Nixon: then talk of Soviet action against the freedom fighters in Hungary.{2}'
-    n: '[[w.ambrose-nixon]], vol. 2, 64, 65. Names: Nixon, Khrushchev, Shaheen.'
-    src:
-      c: 5255676f
-      rows:
-        - 'w.ambrose-nixon vol. 2, 64: 1'
-        - 'w.ambrose-nixon vol. 2, 65: 2'
-        - 'via w.ambrose-nixon II, 65 n.19: 2'
-    tags: [name:nixon-richard-m, name:khrushchev-nikita-s, name:john-shaheen, a:place:moscow, a:polity:hu, a:polity:ca]
   - id: cal.1965-04.students
     when: Apr.
     date: 1965-04
@@ -12110,9 +12094,16 @@ entries:
     thread: soviet-union
     also: [elections-1968-nixon]
     part_of: cal.1965-04.soviet-union-6
-    c: Nixon leaves Khrushchev a handwritten message, never answered. At Moscow University the deputy rector keeps Nixon out of a lecture hall; before the American press the Russian raises the Klan, the Birch Society and the Kennedy assassination, and Nixon answers with Beria, Trotsky's murder and Hungary, 1956, holding his own. The trip brings favorable publicity at home.
-    n: '[[w.black-richard-m-nixon]], 473, 473–74. See [[cal.1965-04.soviet-union-6]]. Names: Nixon, Khrushchev, Trotsky.'
-    tags: [name:nixon-richard-m, name:khrushchev-nikita-s, name:trotsky, ok:fields-time, a:place:moscow, a:polity:hu]
+    c: 'Nixon leaves Khrushchev a handwritten message, never answered. At Moscow University the deputy rector keeps Nixon out of a lecture hall; before the American press the Russian raises the Klan, the Birch Society and the Kennedy assassination, and Nixon answers with Beria, Trotsky''s murder and Hungary, 1956, holding his own. The trip brings favorable publicity at home.{1} Nixon, on the client John Shaheen''s business, a pulp mill, has the address from a Canadian reporter and slips out a back door from two Intourist guides to take a cab there; two housekeepers say Khrushchev is not home. The rector asks what to tell students who ask how a President could be killed in a freedom-loving country; Nixon: "What happened to Beria? Why was he killed? Trotsky, what happened to him?" The rector: Trotsky was killed on American territory.{2}'
+    n: '[[w.black-richard-m-nixon]], 473, 473–74; [[w.ambrose-nixon]], vol. 2, 64–65. See [[cal.1965-04.soviet-union-6]]. Names: Nixon, Khrushchev, Trotsky.'
+    src:
+      c: f2507aec
+      rows:
+        - 'w.black-richard-m-nixon 473, 473–74: 1'
+        - 'w.ambrose-nixon vol. 2, 64–65: 2'
+        - 'via w.ambrose-nixon II, 65 n.19: 2'
+    tags: [name:nixon-richard-m, name:khrushchev-nikita-s, name:trotsky, ok:fields-time, a:place:moscow, a:polity:hu, name:john-shaheen, a:polity:ca]
+    aliases: [cal.1965-04.soviet-union-7]
   - id: cal.1965-04-30.china-foreign
     when: Apr. 30
     date: '1965-04-30'

@@ -3,7 +3,9 @@ rules/owner-words/2026-12.md, "the Nixon book runs": "their read and cited pages
 pages, and their witnesses/ultimate sources identified, named, and put behind a "To check:""). The book's notes must
 be in the registry already (sources/witnesses/by-work/<card>.yaml: page and note to witness); this finds which note
 each part of an entry's line rests on, and writes the `via <card> PAGE n.NOTE` rows of its claim map, from which the
-build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). No reader is needed.
+build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). It ties by shared words, so its rows are a
+draft: a reader who had no part in it checks them against the pages before they go in (S14). For a book read before its
+records were tied; a reader now ties each record while reading (C30; notes/guide/reading.md, "The notes pass").
 
     pdftotext COPY.pdf COPY.txt                                   (the copy stays in the scratchpad)
     python3 -I tools/witnesses/join_notes.py CARD COPY.txt --less 22,170:30 [--write] [--left FILE] [--show N]

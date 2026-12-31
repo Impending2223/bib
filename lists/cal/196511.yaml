@@ -274,7 +274,6 @@ entries:
         - 'w.witcover-white-knight 121: 1, 2, 3'
         - 'w.black-richard-m-nixon 480: 4'
         - 'w.black-richard-m-nixon 481: 6, 8, 9'
-        - 'via w.black-richard-m-nixon 482 n.33: 6, 9'
     tags: [name:lindsay-john-v, name:beame-abraham-d, name:buckley-william-f-jr, state:ny, city:nyc, a:place:new-york-city, a:place:washington, a:place:moscow]
     short: Lindsay over Beame and Buckley
     time_range:
@@ -6229,6 +6228,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 75–76: all'
         - 'via w.ambrose-nixon II, 76 n.41: B, C, D, E, F'
+        - 'via x.1965-11-22.nyt-nixon-1965-11-22: A'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:ford-gerald-r, a:place:hanoi, a:polity:prc, a:place:haiphong, a:polity:drv, a:polity:ussr]
   - id: cal.1965-11-22.civil-rights-organizations-charlotte
     when: Nov. 22
@@ -7187,7 +7187,6 @@ entries:
       c: 9a9536a9
       rows:
         - 'w.ambrose-nixon vol. 2, 75: all'
-        - 'via w.ambrose-nixon II, 76 n.41: all'
   - id: cal.1965-11-24.civil-disorders-watts
     when: Nov. 24
     date: '1965-11-24'
@@ -8156,7 +8155,7 @@ entries:
         - 'via w.gibbons-u-s-government-and IV, 100 n.66: 1, 2'
         - 'w.wells-war-within 62: 1'
         - 'w.ambrose-nixon vol. 2, 77: 4, 5'
-        - 'w.black-richard-m-nixon 481–82: ?'
+        - 'w.black-richard-m-nixon 481–82: 4, 5, 3'
         - 'via w.ambrose-nixon II, 77 n.43: 5'
     tags: [name:nixon-richard-m, name:acheson-dean-g, name:clay-lucius-d, name:conant-james-b, name:dillon-c-douglas, name:george-field, a:place:munich]
     short: Freedom House's statement
@@ -8379,7 +8378,6 @@ entries:
       c: 815a5d62
       rows:
         - 'w.ambrose-nixon vol. 2, 75: all'
-        - 'via w.ambrose-nixon II, 76 n.41: all'
     tags: [a:place:moscow, a:place:peking]
   - id: cal.1965-11-28.china-moscow
     when: Nov. 28
@@ -8665,7 +8663,6 @@ entries:
       c: cc5e93dc
       rows:
         - 'w.ambrose-nixon vol. 2, 75: all'
-        - 'via w.ambrose-nixon II, 76 n.41: all'
     tags: [a:place:peking, a:polity:ussr]
   - id: cal.1965-11-29.king
     when: Nov. 29–30
@@ -9700,7 +9697,6 @@ entries:
         - 'w.jian-zhou-enlai 529: all'
         - 'w.kang-sheng-nianpu 371 n.1839: ?'
         - 'w.black-richard-m-nixon 493: all'
-        - 'via w.black-richard-m-nixon 494 n.49: all'
     tags: [polity:id]
   - id: cal.1965-11.china-leadership-18
     when: Nov., mid
@@ -10255,7 +10251,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 75: 2'
         - 'w.black-richard-m-nixon 481: 3'
         - 'via w.ambrose-nixon II, 75 n.39: 2'
-        - 'via w.black-richard-m-nixon 482 n.33: 3'
     tags: [name:nixon-richard-m, name:larue-frederick-c, city:albuquerque, ok:fields-place, name:benson-ezra-taft, name:eisenhower-dwight-d, a:place:albuquerque, a:place:mississippi]
   - id: cal.1965-11.maryland
     when: Nov.
@@ -10271,8 +10266,8 @@ entries:
         - 'w.black-richard-m-nixon 534 n.: 2'
     tags: [name:agnew-spiro-t, name:nixon-richard-m, name:ormsby-s-moore, a:polity:nl]
   - id: cal.1965-11.republican-party-5
-    when: Nov.
-    date: 1965-11
+    when: Nov. 8
+    date: '1965-11-08'
     thread: republican-party
     also: [war-opposition]
     c: 'Nixon writes Eisenhower after the New Jersey election: "I think an increasing number of people throughout the country are beginning to resent the arrogant tactics of the so-called intellectuals who are demonstrating against our Viet Nam policy."'
@@ -10284,12 +10279,17 @@ entries:
         - 'via w.ambrose-nixon II, 74 n.38: all'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, a:place:new-jersey]
   - id: cal.1965-11.congress
-    when: Nov.
-    date: 1965-11
+    when: By Nov. 25
+    date: '1965-11-25'
     thread: congress
     also: [vietnam]
     c: Ford tells the press he had not meant to support a declaration of war on North Vietnam.
     n: '[[w.ambrose-nixon]], vol. 2, 76–77. To check: *New York Times*, Nov. 25, 1965 (cited by [[w.ambrose-nixon]], vol. 2, 77 n.42). Names: Ford. Check: the day.'
+    src:
+      c: 2446d42e
+      rows:
+        - 'w.ambrose-nixon vol. 2, 76–77: all'
+        - 'via x.1965-11-25.nyt-nixon-1965-11-25: A'
     tags: [name:ford-gerald-r, a:polity:drv]
   - id: cal.1965-11-30.california
     when: Nov. 30
