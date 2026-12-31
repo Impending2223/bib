@@ -8574,3 +8574,16 @@ Points to settle:
 
 - XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
 - XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
+
+## FRUS of July 1962, list 5 (frus-1962-07-5, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-5-sonnet.md)
+
+### National
+
+- Home's note to Rusk of July 15, 1962 (`cal.1962-07-15.testing-2`), told from Rusk's reply only: Presidential Correspondence, Lot 66 D 204.
+
+### Foreign
+
+- "Crawford (acting as successor to Sir Roger Stevens)" (FRUS XX, doc. 259; `cal.1962-07-17.congo-10`): the given name is not given; the Foreign Office List.
+- Porter, chargé at Vienna (FRUS XXIII, doc. 53; `cal.1962-07-17.burma`): the given name; the Foreign Service List.
+- The Bolivian confidential letter, the "Wise Men" report and the Tannenbaum report (FRUS X-XII, microfiche supp., doc. 9; `cal.1962-07-19.latin-america-bolivia`): the document gives no dates for them; not read.
+- Telegram 232 to New Delhi, July 21, 1962 (FRUS XIX, doc. 156 n.3), its text not read.
