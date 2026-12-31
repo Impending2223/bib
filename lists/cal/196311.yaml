@@ -2180,6 +2180,24 @@ entries:
         - 'w.cq-weekly-report Nov. 8, 1963, 1895, 1926: 1, 2'
         - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
     tags: [name:morse-wayne, name:ellender-allen-j, name:holland-spessard-l]
+    conflict:
+      - field: src
+        ours:
+          c: 77ac5101
+          rows:
+            - 'w.cq-weekly-report Nov. 8, 1963, 1895, 1926: 1, 2'
+            - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
+        theirs:
+          c: 9d111777
+          rows:
+            - 'w.cq-weekly-report Nov. 8, 1963, 1895, 1926: ?'
+            - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
+        base:
+          c: 77ac5101
+          rows:
+            - 'w.cq-weekly-report Nov. 8, 1963, 1895, 1926: ?'
+            - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
+        from: git merge lists/cal/196311.yaml
   - id: cal.1963-11-05.foreign-aid-3
     when: Nov. 5
     date: '1963-11-05'
@@ -2411,7 +2429,7 @@ entries:
     c: 'Virginia General Assembly: Democrats keep control; Republicans go from 2 to 3 in the Senate and 5 to 10 in the House, 37–3 and 90-10, gaining in central and southern Virginia. In Lynchburg, Burruss, a Goldwater supporter, faults Dodson for backing Kennedy in 1960; in the Staunton area Curry Carter, an ally of Byrd, holds off a Republican by 212 votes.{1} The Republicans lose a House seat in Northern Virginia; Dodson had beaten a segregationist incumbent in the primary.{2}'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1919. Names: Burruss, Dodson, Carter, Byrd, Goldwater, Kennedy.'
     src:
-      c: 817dc1a0
+      c: bf234b06
       rows:
         - 'w.cq-weekly-report Nov. 8, 1963, 1919: 1, 2'
     tags: [name:robert-s-burruss, name:b-f-dodson, name:curry-carter, name:byrd-harry-f, name:goldwater-barry-m, name:kennedy-john-f, a:place:virginia, a:place:staunton]

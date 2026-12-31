@@ -1577,7 +1577,7 @@ entries:
     follows:
       - cal.1961-02-01.thailand
     c: Sihanouk writes de Gaulle reporting the Thai Premier's answer to his conference proposal.
-    n: '[[w.ddf-1961]], I, no. 69, 199 n.2 (the editor''s note; the volume notes that de Gaulle''s letter dates it Feb. 2). The order: after [[cal.1961-02-01.thailand]], the letter reporting the answer (DDF no. 69, 199 n.2, 200 n.1). Made public: [[w.ddf-1961]]. Names: Sihanouk, de Gaulle, Sarit Thanarat. Check: the day, de Gaulle''s answer dating it Feb. 2.'
+    n: '[[w.ddf-1961]], I, no. 69, 199 n.2 (the editor''s note; the volume notes that de Gaulle''s letter dates it Feb. 2). [[w.ddf-1961]], I, no. 232, 575 n.2. The order: after [[cal.1961-02-01.thailand]], the letter reporting the answer (DDF no. 69, 199 n.2, 200 n.1). Made public: [[w.ddf-1961]]. Names: Sihanouk, de Gaulle, Sarit Thanarat. Check: the day, de Gaulle''s answer dating it Feb. 2.'
     tags: [name:norodom-sihanouk, name:de-gaulle-charles, name:sarit-thanarat]
   - id: cal.1961-02-01.thailand
     when: By Feb. 1
@@ -2634,6 +2634,15 @@ entries:
     c: 'Thompson warns from Moscow that Khrushchev''s praise of communism is not just words: "He really believes it."'
     n: '[[w.beschloss-crisis-years]], 206. To check: Thompson to Rusk, Feb. 2, 1961, Kennedy Library (cited by [[w.beschloss-crisis-years]], 206). Names: Thompson, Khrushchev, Rusk. Check: the wording is the book''s; it gives the cable only in the note.'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:rusk-dean, a:place:moscow]
+  - id: cal.1961-02-02.mali
+    when: Feb. 2–3
+    date: '1961-02-02'
+    place: bamako
+    thread: mali
+    also: [guinea, ghana]
+    c: President Sékou Touré stays at Bamako, Feb. 2–3, where the structures of a Guinea–Ghana–Mali union are set up.
+    n: '[[w.ddf-1961]], I, no. 164, 416 and 416 n.2. Made public: [[w.ddf-1961]] (1997). A trade agreement and a payments agreement are signed on Feb. 8 after the stay (see [[cal.1961-02-08.mali]]). Names: Touré.'
+    tags: [name:toure-ahmed-sekou, a:place:bamako, a:polity:gn, a:polity:gh, a:polity:ml]
   - id: cal.1961-02-03.immigration
     when: Feb. 3
     date: '1961-02-03'
@@ -3749,6 +3758,24 @@ entries:
     c: The United States is rumored to be planning to shift ownership of its Jupiters in Turkey, perhaps even some access to atomic weapons, to the Turkish government.
     n: '[[w.beschloss-crisis-years]], 65. See [[cal.1961-02-03.europe-and-the-alliance-turkey]]. Names: none. Check: the day.'
     tags: [a:polity:us, a:polity:tr]
+  - id: cal.1961-02-03.israel
+    when: Feb. 3
+    date: '1961-02-03'
+    place: bonn
+    thread: israel
+    also: [west-germany]
+    c: 'Raab sends Gagern, a Cologne lawyer, Eichmann''s suit against the Federal Republic and the Foreign Office for the costs of the trial in Israel, asking him to represent the Office before the Cologne administrative court: the plaintiff has so far been able to name no legal ground for the claim.'
+    n: '[[w.aapd-1961]], no. 144, 649 n.6. Made public: [[w.aapd-1961]] (2018). Names: Raab, Eichmann. Check: the place.'
+    tags: [name:paul-raab, name:adolf-eichmann, a:place:cologne, a:polity:de, a:polity:il]
+  - id: cal.1961-02-03.cambodia
+    when: Feb. 3
+    date: '1961-02-03'
+    place: phnom-penh
+    thread: cambodia
+    also: [laos, france]
+    c: Sihanouk writes de Gaulle of his doubts about what reactivating the International Control Commission would achieve.
+    n: '[[w.ddf-1961]], I, no. 232, 575 n.2 (Phnom Penh telegrams 163–165, not printed). Made public: [[w.ddf-1961]], I (1997). To check: Phnom Penh telegrams 163–165, Feb. 3, 1961 (cited by [[w.ddf-1961]], I, no. 232, 575 n.2). Names: Sihanouk, de Gaulle.'
+    tags: [name:norodom-sihanouk, name:de-gaulle-charles]
   - id: cal.1961-02-03.china-moscow-1960
     when: Feb. 3
     date: '1961-02-03'
@@ -4412,8 +4439,17 @@ entries:
     date: '1961-02-04'
     thread: space
     also: [soviet-union-space]
-    c: The Soviet Union puts a seven-ton satellite into orbit at the weekend, calling it a test of a new rocket; there is worldwide speculation that a man was aboard.
-    n: 'The President''s News Conference of February 8, 1961, [1961 Pub. Papers 71](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=129) (Feb. 8, 1961). [[w.cq-weekly-report]], Feb. 10, 1961, 250. Check: the day of the launch; the question of Feb. 8 says last weekend.'
+    c: The Soviet Union puts a seven-ton satellite into orbit at the weekend, calling it a test of a new rocket;{2} there is worldwide speculation that a man was aboard.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'The President''s News Conference of February 8, 1961, [1961 Pub. Papers 71](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=129) (Feb. 8, 1961). [[w.cq-weekly-report]], Feb. 10, 1961, 250. [[w.ddf-1961]], I, no. 188, 471 n.2 (the editors: 6.5 tons, Feb. 4). Check: the day of the launch; the question of Feb. 8 says last weekend.'
+    src:
+      c: 19eb15a0
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=129: 2, 3'
+        - 'w.cq-weekly-report Feb. 10, 1961, 250: 2, 3'
+        - 'w.ddf-1961 I, no. 188, 471 n.2: 2'
     tags: [a:polity:ussr]
   - id: cal.1961-02-04.economy
     when: Feb. 4
@@ -4800,9 +4836,14 @@ entries:
     place: warsaw
     thread: poland
     also: [west-germany, press]
-    c: '*Trybuna Ludu* writes that the demand for revising the Oder–Neisse borders, officially made by Bonn, is an aggressive act against Poland and the GDR, and that only giving up these claims and revanchist aims offers a platform for a real rapprochement; it prints Gomułka''s words that an open declaration by Adenauer and his government that the border is finally fixed could help, and that normalization cannot be had by substitute measures, such as trade missions with consular powers or consulates, but needs full diplomatic relations.'
-    n: '[[w.aapd-1961]], no. 95, 451 and nn.29–32. Made public: [[w.aapd-1961]]. To check: *Trybuna Ludu*, Feb. 5, 1961, 3 (cited by [[w.aapd-1961]], no. 95, 451 n.29). Names: Gomułka, Adenauer.'
-    tags: [name:gomulka-wladyslaw, name:adenauer-konrad, a:place:bonn, a:polity:pl]
+    c: '*Trybuna Ludu* writes that the demand for revising the Oder–Neisse borders, officially made by Bonn, is an aggressive act against Poland and the GDR, and that only giving up these claims and revanchist aims offers a platform for a real rapprochement; it prints Gomułka''s words that an open declaration by Adenauer and his government that the border is finally fixed could help, and that normalization cannot be had by substitute measures, such as trade missions with consular powers or consulates, but needs full diplomatic relations.{1} The French embassy reports that the Polish government habitually has such statements printed, and that the question was said to be raised only for international politics, to prove to Kennedy it was not "the last Mohican of the cold war".{2}'
+    n: '[[w.aapd-1961]], no. 95, 451 and nn.29–32. [[w.ddf-1961]], I, no. 172, 430 n.1. Made public: [[w.aapd-1961]]. To check: *Trybuna Ludu*, Feb. 5, 1961, 3 (cited by [[w.aapd-1961]], no. 95, 451 n.29). Names: Gomułka, Adenauer, Kennedy.'
+    src:
+      c: 0dfc506a
+      rows:
+        - 'w.aapd-1961 no. 95, 451 and nn.29–32: 1'
+        - 'w.ddf-1961 I, no. 172, 430 n.1: 2'
+    tags: [name:gomulka-wladyslaw, name:adenauer-konrad, a:place:bonn, a:polity:pl, name:kennedy-john-f, a:polity:fr]
   - id: cal.1961-02-06.defense
     when: Feb. 6
     date: '1961-02-06'
@@ -6663,7 +6704,7 @@ entries:
     date: '1961-02-07'
     thread: china-foreign
     c: Chen Yi 陈毅 receives François Mitterrand 密特朗, French senator and president of the Democratic and Socialist Union of the Resistance.
-    n: '[[w.chen-yi-nianpu]], 858. The words: 上午 (858). Made public: [[w.chen-yi-nianpu]], 858 (1995; marking not seen). Names: Chen Yi, Mitterrand.'
+    n: '[[w.chen-yi-nianpu]], 858; [[w.ddf-1961]], I, no. 274, 740 n.2. The words: 上午 (858). Made public: [[w.chen-yi-nianpu]], 858 (1995; marking not seen). Names: Chen Yi, Mitterrand.'
     tags: [polity:prc, polity:fr, name:chen-yi, name:mitterrand-francois]
     time_range:
       - 1961-02-06T22:00Z
@@ -7803,6 +7844,24 @@ entries:
     c: 'The day after McNamara tells reporters that each side has about the same small number of missiles in the field, the Republicans ask, as he later recalls, perhaps tongue in cheek, that the election be rerun. McNamara has not revealed that the United States has roughly 6,000 warheads against roughly 300 Soviet. He says he knew almost at once he had made a "terrible mistake": "They broke the damn door down." Kennedy reads the columns and articles, suggesting he had won by exploiting a fraudulent issue, with rising anger.'
     n: '[[w.beschloss-crisis-years]], 65–66. To check: Jack Raymond''s memorandum, Feb. 6, 1961, Krock Papers; McNamara, interview for WGBH; McNamara, interview with Beschloss; Taylor, *Swords and Plowshares*, 205 (cited by [[w.beschloss-crisis-years]], 731, 732). Names: McNamara, Kennedy. Check: the day of the Republicans'' demand.'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f, a:polity:us, a:polity:ussr]
+  - id: cal.1961-02-07.czechoslovakia
+    when: Feb. 7–10
+    date: '1961-02-07'
+    thread: czechoslovakia
+    also: [africa-algeria-morocco]
+    c: Ahmed Francis, with Saad Dahlab, secretary general of the GPRA's Ministry of Foreign Affairs, stays in Czechoslovakia and negotiates the accord of economic cooperation signed on Mar. 25.
+    n: '[[w.ddf-1961]], I, no. 245, 602 n.2. Names: Francis, Dahlab.'
+    gloss:
+      - 'The editors of the *Documents diplomatiques français* (1997): in concluding such an accord, and revealing it a few days before the Évian talks opened, Prague seems to urge the GPRA to hold an intransigent position against the French delegation ([[w.ddf-1961]], I, no. 245, 602 n.2).'
+    tags: [name:ahmed-francis, name:saad-dahlab, a:polity:cs]
+  - id: cal.1961-02-07.yugoslavia-7
+    when: Feb. 7
+    date: '1961-02-07'
+    thread: yugoslavia
+    also: [morocco]
+    c: Yugoslavia and Morocco conclude a trade agreement, before Tito's visit.
+    n: '[[w.ddf-1961]], I, no. 251, 628. Names: Tito. Check: the place.'
+    tags: [name:tito-josip-broz, a:polity:yu, a:polity:ma]
   - id: cal.1961-02-08.cuba
     when: Feb. 8
     date: '1961-02-08'
@@ -9139,9 +9198,14 @@ entries:
     date: '1961-02-08'
     thread: mali
     also: [guinea]
-    c: Guinea and Mali sign a payments agreement.
-    n: '[[w.ddf-1961]], I, no. 58, 167 n.1 (the editor''s note). To check: Conakry''s telegrams nos. 114–15 of Feb. 10 and Bamako''s nos. 115–17 of Feb. 11 (cited by [[w.ddf-1961]], I, no. 58, 167 n.1). Check: the place.'
-    tags: [a:polity:gn, a:polity:ml]
+    c: Guinea and Mali sign a payments agreement.{1} A trade agreement is signed with it, after President Touré's stay at Bamako.{2}
+    n: '[[w.ddf-1961]], I, no. 58, 167 n.1 (the editor''s note). [[w.ddf-1961]], I, no. 164, 416 n.2. To check: Conakry''s telegrams nos. 114–15 of Feb. 10 and Bamako''s nos. 115–17 of Feb. 11 (cited by [[w.ddf-1961]], I, no. 58, 167 n.1). Check: the place. Names: Touré.'
+    src:
+      c: e6b0ba86
+      rows:
+        - 'w.ddf-1961 I, no. 58, 167 n.1: 1'
+        - 'w.ddf-1961 I, no. 164, 416 n.2: 2'
+    tags: [a:polity:gn, a:polity:ml, name:toure-ahmed-sekou, a:place:bamako]
   - id: cal.1961-02-08.robert-kennedy
     when: Feb. 8
     date: '1961-02-08'
@@ -9243,13 +9307,14 @@ entries:
     date: '1961-02-09'
     thread: soviet-union-leadership
     also: [africa]
-    c: 'Brezhnev, off on his first foreign tour, to Africa for ten days. His plane comes under fire from French fighter jets before it reaches Algeria. France: warning shots, the plane off its course; the Soviet Union and Morocco suspect deliberate sabotage.{1} France: the Soviet authorities had given the Ilyushin''s flight plan and Algiers was informed, but it strayed well from it and made contact very late; a French aircraft ordered it out of a military control zone over international waters, two calls on the international frequency went unanswered, and two warning shots never endangered it, so it was not "attacked".{2}'
-    n: '[[w.schattenberg-brezhnev]], 159 (the incident; n.330), 153–54 (the departure by the Presidium''s custom; *Izvestia*, Feb. 9, 1961, "Schastlivogo puti," 154 n.296). [[w.ddf-1961]], I, no. 76, 209–10. To check: GARF, f. R-7523, op. 78, d. 76 (press survey of the trip to Guinea, Ghana and Morocco), l. 3, 5, 10 (cited by [[w.schattenberg-brezhnev]], 159 n.330). Names: Brezhnev. Check: the work puts the tour "in the January" at 161 and "early 1961" at 159; "before it reached Algeria" for a tour begun in Morocco.'
+    c: 'Brezhnev, off on his first foreign tour, to Africa for ten days. His plane comes under fire from French fighter jets before it reaches Algeria. France: warning shots, the plane off its course; the Soviet Union and Morocco suspect deliberate sabotage.{1} France: the Soviet authorities had given the Ilyushin''s flight plan and Algiers was informed, but it strayed well from it and made contact very late; a French aircraft ordered it out of a military control zone over international waters, two calls on the international frequency went unanswered, and two warning shots never endangered it, so it was not "attacked".{2} Brezhnev visits Accra and Conakry, stops at Rabat on the way back and returns to Moscow on Feb. 21.{3}'
+    n: '[[w.schattenberg-brezhnev]], 159 (the incident; n.330), 153–54 (the departure by the Presidium''s custom; *Izvestia*, Feb. 9, 1961, "Schastlivogo puti," 154 n.296). [[w.ddf-1961]], I, no. 76, 209–10. [[w.ddf-1961]], I, no. 251, 627 n.1. To check: GARF, f. R-7523, op. 78, d. 76 (press survey of the trip to Guinea, Ghana and Morocco), l. 3, 5, 10 (cited by [[w.schattenberg-brezhnev]], 159 n.330). Names: Brezhnev. Check: the work puts the tour "in the January" at 161 and "early 1961" at 159; "before it reached Algeria" for a tour begun in Morocco.'
     src:
-      c: 23d20038
+      c: aa4c0327
       rows:
         - 'w.ddf-1961 I, no. 76, 209–10: 2'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:fr, polity:ma, a:polity:dz, a:polity:fr, a:polity:ussr, a:polity:ma, a:place:algiers]
+        - 'w.ddf-1961 I, no. 251, 627 n.1: 3'
+    tags: [name:brezhnev-leonid, polity:ussr, polity:fr, polity:ma, a:polity:dz, a:polity:fr, a:polity:ussr, a:polity:ma, a:place:algiers, a:place:accra, a:place:conakry, a:place:rabat, a:place:moscow]
   - id: cal.1961-02-09.china-leadership
     when: Feb. 9
     date: '1961-02-09'
@@ -10976,6 +11041,33 @@ entries:
     c: 'Robert Kennedy takes Burke Marshall to Eastland, chairman of the Senate Judiciary Committee: "He''s going to put the Negroes in your white schools in Mississippi." Eastland snorts that he does not want to see him, sees him, and says afterwards that he will not hold up the appointment but will vote against it: "Ed vote against Jesus Christ if he was nominated for that position." Before, at their interview, Marshall, terribly nervous by Seigenthaler, and Robert Kennedy, as little adept at small talk, sat through painful silences; Marshall left sure he had lost his chance and Robert Kennedy wondered whether he could ever communicate with him, but gave him the job on White''s say-so.'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 289. To check: Robert Kennedy, memorandum, Feb. 9, 1961, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 289 n.12). Names: Robert Kennedy, Marshall, Eastland, Seigenthaler, White. Check: the day of the visit; the memorandum is of Feb. 9.'
     tags: [name:kennedy-robert-f, name:marshall-burke, name:eastland-james-o, state:ms, name:seigenthaler-john, name:white-byron-r, a:place:mississippi]
+  - id: cal.1961-02-09.jordan
+    when: Feb. 9
+    date: '1961-02-09'
+    place: amman
+    thread: jordan
+    also: [iraq]
+    c: 'Schubert reports from Amman that since Jordan recognized Iraq''s revolutionary regime relations have steadily grown: traffic and communications restored in October and November, a Jordanian ambassador to Baghdad in December, the Iraqi embassy opened in Amman at the end of January.'
+    n: '[[w.aapd-1961]], no. 163, 730 n.2. Made public: [[w.aapd-1961]] (2018). Names: Schubert, Qassim.'
+    tags: [name:konrad-von-schubert, name:qassim-abdul-karim, a:place:amman, a:polity:jo, a:polity:iq, a:place:baghdad]
+  - id: cal.1961-02-09.berlin-and-vienna
+    when: Feb. 9
+    date: '1961-02-09'
+    place: washington
+    thread: berlin-and-vienna
+    also: [defense, france]
+    c: The paper BERCON TRI D-18 on non-military countermeasures if the Berlin crisis worsens is dated; the French delegation, not wishing to reach military measures before other means are spent, holds that it acts too late, and the Washington group drafts D-18a, bringing some measures forward.
+    n: '[[w.ddf-1961]], I, no. 215, 533 n.2. Made public: [[w.ddf-1961]] (1997). Check: the date of the French criticism and of D-18a, undated in the note.'
+    tags: [a:place:berlin, a:place:washington, a:polity:fr]
+  - id: cal.1961-02-09.congo-18
+    when: Feb. 9
+    date: '1961-02-09'
+    place: leopoldville
+    thread: congo
+    also: [france]
+    c: Léopoldville telegraphs on the aid France is said to give the Elisabethville government and on the Katanga army's recruiting center set up in Paris around Colonel Trinquier.
+    n: '[[w.ddf-1961]], I, no. 246, 604 n.3. Made public: [[w.ddf-1961]] (1997). To check: Léopoldville telegram 490, Feb. 9, 1961, and a Paris letter of Jan. 21 on recruiting French officers for the Katangese forces (cited by [[w.ddf-1961]], I, no. 246, 604 n.3). Names: Trinquier.'
+    tags: [name:roger-trinquier, a:place:leopoldville, a:polity:fr, a:place:elisabethville, a:place:katanga, a:place:paris]
   - id: cal.1961-02-10.opinion
     when: Feb. 10–15
     date: '1961-02-10'
@@ -11360,7 +11452,7 @@ entries:
     place: paris
     thread: european-community
     c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.{1} The draft communiqué: the six heads of state or government aim at a political construction that may lead to a European confederation; this Europe, open to other states ready for the same commitments, to keep and develop trade with them, Britain first; they are to meet every three or four months, the next on May [date left blank], a study group to propose arrangements for their and ministers'' meetings and a permanent secretariat; culture to be cooperated on, education ministers to meet on exchanges and a university at Florence.{2} The study commission is to be chaired by Christian Fouchet and to draft an accord on political cooperation.{3} The six are to meet again at Bonn on May 19, a commission sitting at Paris meanwhile to report on putting the cooperation into effect. De Gaulle opens with France''s plan, most accept it, Luns objects, and an afternoon argument follows.{4}'
-    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. [[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 39–41; [[w.gaulle-discours-et-messages-vol]], 229 n.2; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.akten-zur-auswartigen-politik]], no. 19, 127 and n.10; [[w.aapd-1961]], no. 47, 195–97. [[w.aapd-1961]], no. 76, 352 n.1. [[w.ddf-1961]], I, no. 65, 192. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts. Names: de Gaulle, Fouchet.'
+    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. [[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 39–41; [[w.gaulle-discours-et-messages-vol]], 229 n.2; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.akten-zur-auswartigen-politik]], no. 19, 127 and n.10; [[w.aapd-1961]], no. 47, 195–97. [[w.aapd-1961]], no. 76, 352 n.1. [[w.ddf-1961]], I, no. 65, 192. [[w.ddf-1961]], I, no. 231, 573 n.5. [[w.ddf-1961]], I, no. 249, 619 n.1. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts. Names: de Gaulle, Fouchet.'
     src:
       c: 52c0aa28
       rows:
@@ -11375,6 +11467,50 @@ entries:
         - 'w.aapd-1961 no. 76, 352 n.1: 1, 2, 3'
         - 'w.ddf-1961 I, no. 65, 192: 4'
     tags: [name:de-gaulle-charles, name:fouchet-christian, a:place:paris, a:polity:uk, a:place:florence, a:place:bonn, a:polity:fr]
+    conflict:
+      - field: src
+        ours:
+          c: 52c0aa28
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d278: 1'
+            - 'w.gaulle-discours-et-messages-5 May 16, 1967, press conference: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 39–41: 2'
+            - 'w.gaulle-discours-et-messages-vol 229 n.2: 1, 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 19, 127 and n.10: 1, 2'
+            - 'w.aapd-1961 no. 47, 195–97: 1, 2, 3'
+            - 'w.aapd-1961 no. 76, 352 n.1: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 65, 192: 4'
+        theirs:
+          c: 8a00b5bf
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d278: 1'
+            - 'w.gaulle-discours-et-messages-5 May 16, 1967, press conference: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 39–41: 2'
+            - 'w.gaulle-discours-et-messages-vol 229 n.2: 1, 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 19, 127 and n.10: 1, 2'
+            - 'w.aapd-1961 no. 47, 195–97: 1, 2, 3'
+            - 'w.aapd-1961 no. 76, 352 n.1: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 65, 192: 4'
+            - 'w.ddf-1961 I, no. 231, 573 n.5: 1, 2, 3, 4'
+            - 'w.ddf-1961 I, no. 249, 619 n.1: 1, 2, 3, 4'
+        base:
+          c: 8a00b5bf
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d278: 1'
+            - 'w.gaulle-discours-et-messages-5 May 16, 1967, press conference: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 39–41: 2'
+            - 'w.gaulle-discours-et-messages-vol 229 n.2: 1, 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 19, 127 and n.10: 1, 2'
+            - 'w.aapd-1961 no. 47, 195–97: 1, 2, 3'
+            - 'w.aapd-1961 no. 76, 352 n.1: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 65, 192: 4'
+        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-10.defense
     when: By Feb. 10
     date: '1961-02-10'
@@ -12685,6 +12821,14 @@ entries:
     c: Hoover volunteers to Attorney General Robert Kennedy a summary of FBI file material on a prominent entertainer, thinking it "may be of interest."
     n: '[[w.sen-church-final-report-book-ii]], 52; [[w.sen-church-final-report-book-ii]], 238 & n.81. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to R. F. Kennedy, Feb. 10, 1961, "Personal," John F. Kennedy Library (cited by [[w.sen-church-final-report-book-ii]], 52 n.172). Names: Hoover, Robert Kennedy. Check: the place.'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f]
+  - id: cal.1961-02-10.berlin-and-vienna-2
+    when: Feb. 10
+    date: '1961-02-10'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'The four-power working group''s report on Germany and Berlin is dated: its measures should the Soviet Union make a separate peace treaty with East Germany, among them notes to the Soviet government and press statements. Its six annexes examine the treaty, share out the approaches to invited governments, draft notes for the three powers and the Federal Republic answering a Soviet proposal of a peace conference, give comments for the Western press and draft a joint declaration; the first and weightiest, nine pages, weighs the treaty''s effects in law and in fact and the measures to take.'
+    n: '[[w.ddf-1961]], I, no. 215, 532 and 532 n.1. Made public: [[w.ddf-1961]] (1997). To check: Report of the four-power working group on Germany and Berlin, Feb. 10, 1961 (cited by [[w.ddf-1961]], I, no. 215, 532 n.1).'
+    tags: [a:place:berlin, a:polity:ussr, a:polity:ddr, a:polity:de]
   - id: cal.1961-02-11.soviet-union
     when: Feb. 11–13
     date: '1961-02-11'
@@ -13496,6 +13640,15 @@ entries:
     c: 'Thompson notes Khrushchev has talked of flying to the UN in March to meet the President. The four ambassadors endorse an informal meeting, not a full summit; Bohlen dreads another UN show and says to move fast, perhaps telling Khrushchev he looks forward to seeing him but not at the Assembly; Harriman: say the British, French and Germans come first. Thompson closes: make our system work, keep the West united, find new relations with nationalism and anticolonialism, and make plain America stands for the future.'
     n: '[[w.beschloss-crisis-years]], 69–70. To check: Memorandum of conversation, Feb. 11, 1961, JFK Library (cited by [[w.beschloss-crisis-years]], 69–70). Names: Thompson, Bohlen, Harriman, Kennedy, Khrushchev.'
     tags: [name:thompson-llewellyn-e, name:bohlen-charles-e, name:harriman-w-averell, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:fr]
+  - id: cal.1961-02-11.congo-7
+    when: Feb. 11
+    date: '1961-02-11'
+    place: paris
+    thread: congo
+    also: [france]
+    c: Paris tells New York that France opposes the recruiting centers for the Katangese forces.
+    n: '[[w.ddf-1961]], I, no. 246, 604 n.3. Made public: [[w.ddf-1961]] (1997). To check: Paris to New York telegram 1050, Feb. 11, 1961, not retained (cited by [[w.ddf-1961]], I, no. 246, 604 n.3). Check: the place.'
+    tags: [a:place:paris, a:place:new-york-city, a:polity:fr, a:polity:zr]
   - id: cal.1961-02-12.opinion
     when: Feb. 12
     date: '1961-02-12'
@@ -13755,7 +13908,7 @@ entries:
     place: katanga
     thread: congo
     c: 'Katanga announces Lumumba''s death.{1} Munongo: villagers killed him and his two associates the day before.{3} Feb. 15: demonstrators break up the Security Council during Stevenson''s first speech there.{2}'
-    n: '[FRUS 1961–63, XX, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v20/d6) (editorial note). [FRUS vol. 20](https://history.state.gov/historicaldocuments/frus1961-63v20). S. Rep. No. 94-465 on the CIA''s earlier plot. translated as *The Assassination of Lumumba* (2001); it led to the Belgian parliamentary inquiry of 2000–01. [[w.rusk-as-i-saw-it-1990]], 277 (the death); [[w.sorensen-kennedy]], 636; [[w.sorensen-kennedy]], 636 (the Soviets demand the UN''s and Hammarskjöld''s removal, and recognize Gizenga); [[w.poole-joint-chiefs-of-staff]], 257; [[w.sorensen-kennedy]], 292 (Lumumba''s assassination; Feb. 13, the Soviets threaten new intervention in the Congo); [[w.ball-past-has-another-pattern]], 228 (Feb. 13, 1961, the Katangese authorities confirm the killing of Lumumba; not the Security Council); [[w.sen-church-alleged-assassination-plots]], 50 (Feb. 13, Katanga''s government "reported that Lumumba and his two companions escaped the previous day and died at the hands of hostile villagers"; the UN commission "not convinced"); [[w.ddf-1961]], I, no. 52, 151 n.3; [[w.ddf-1961]], I, no. 66, 194 n.2; [[w.ddf-1961]], I, no. 78, 213 n.4 (the announcement); [[w.beschloss-crisis-years]], 79. Check: Rusk has Lumumba killed on Feb. 13 (277); see [[cal.1961-01-17.congo]]. To check: [[w.witte-de-moord-op-lumumba]]; [[w.kalb-congo-cables]]; [[w.martin-adlai-stevenson-and-the]]. Names: Lumumba, Stevenson, Munongo.'
+    n: '[FRUS 1961–63, XX, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v20/d6) (editorial note). [FRUS vol. 20](https://history.state.gov/historicaldocuments/frus1961-63v20). S. Rep. No. 94-465 on the CIA''s earlier plot. translated as *The Assassination of Lumumba* (2001); it led to the Belgian parliamentary inquiry of 2000–01. [[w.rusk-as-i-saw-it-1990]], 277 (the death); [[w.sorensen-kennedy]], 636; [[w.sorensen-kennedy]], 636 (the Soviets demand the UN''s and Hammarskjöld''s removal, and recognize Gizenga); [[w.poole-joint-chiefs-of-staff]], 257; [[w.sorensen-kennedy]], 292 (Lumumba''s assassination; Feb. 13, the Soviets threaten new intervention in the Congo); [[w.ball-past-has-another-pattern]], 228 (Feb. 13, 1961, the Katangese authorities confirm the killing of Lumumba; not the Security Council); [[w.sen-church-alleged-assassination-plots]], 50 (Feb. 13, Katanga''s government "reported that Lumumba and his two companions escaped the previous day and died at the hands of hostile villagers"; the UN commission "not convinced"); [[w.ddf-1961]], I, no. 52, 151 n.3; [[w.ddf-1961]], I, no. 66, 194 n.2; [[w.ddf-1961]], I, no. 78, 213 n.4 (the announcement); [[w.beschloss-crisis-years]], 79. [[w.ddf-1961]], I, no. 143, 367 n.3. Check: Rusk has Lumumba killed on Feb. 13 (277); see [[cal.1961-01-17.congo]]. To check: [[w.witte-de-moord-op-lumumba]]; [[w.kalb-congo-cables]]; [[w.martin-adlai-stevenson-and-the]]. Names: Lumumba, Stevenson, Munongo.'
     src:
       c: 065238b0
       rows:
@@ -13772,6 +13925,7 @@ entries:
         - 'w.ddf-1961 I, no. 52, 151 n.3: 1'
         - 'w.ddf-1961 I, no. 66, 194 n.2: 1, 3, 2'
         - 'w.ddf-1961 I, no. 78, 213 n.4: ?'
+        - 'w.ddf-1961 I, no. 143, 367 n.3: 1'
     tags: [name:stevenson-adlai-e, name:lumumba-patrice, name:munongo-godefroid, a:place:katanga]
     short: Lumumba's death
   - id: cal.1961-02-13.vietnam
@@ -14065,13 +14219,14 @@ entries:
     thread: soviet-union-space
     also: [space, soviet-union]
     c: The Soviet Union launches a space vehicle to Venus.{1} It announces on Feb. 12 a rocket launched toward the planet from a satellite in orbit.{2}
-    n: 'Telegram from President Kennedy to Chairman Khrushchev, [FRUS 1961–63, VI, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v06/d5) (Kennedy: "the launching of your space vehicle to Venus"). [[w.cq-weekly-report]], Feb. 17, 1961, 260 (the Soviet announcement, Feb. 12). Made public: [[w.cq-weekly-report]], Feb. 17, 1961, 260. Check: the day and the place of the launch. [FRUS 1961–63, XXV, doc. 386](https://history.state.gov/historicaldocuments/frus1961-63v25/d386) (Wiesner, Feb. 20: "the Russian Venus shot"). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-02-20.space]]. Check: the day and the place.'
+    n: 'Telegram from President Kennedy to Chairman Khrushchev, [FRUS 1961–63, VI, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v06/d5) (Kennedy: "the launching of your space vehicle to Venus"). [[w.cq-weekly-report]], Feb. 17, 1961, 260 (the Soviet announcement, Feb. 12). [[w.ddf-1961]], I, no. 188, 471 n.2 (the Venus probe, Feb. 12). Made public: [[w.cq-weekly-report]], Feb. 17, 1961, 260. Check: the day and the place of the launch. [FRUS 1961–63, XXV, doc. 386](https://history.state.gov/historicaldocuments/frus1961-63v25/d386) (Wiesner, Feb. 20: "the Russian Venus shot"). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-02-20.space]]. Check: the day and the place.'
     src:
       c: 3e2cefec
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d5: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d386: 1'
         - 'w.cq-weekly-report Feb. 17, 1961, 260: 2'
+        - 'w.ddf-1961 I, no. 188, 471 n.2: 2'
     tags: [ok:fields-place, a:polity:ussr]
     aliases: [cal.1961-02-20.space-3]
   - id: cal.1961-02-13.soviet-union
@@ -14594,7 +14749,7 @@ entries:
     thread: yugoslavia
     also: [africa]
     c: Tito sets out on a journey through Africa.
-    n: '[[w.aapd-1961]], no. 63, 282 n.2. Made public: [[w.aapd-1961]]. Names: Tito. Check: the place.'
+    n: '[[w.aapd-1961]], no. 63, 282 n.2. [[w.ddf-1961]], I, no. 251, 627. Made public: [[w.aapd-1961]]. Names: Tito. Check: the place.'
     tags: [name:tito-josip-broz]
   - id: cal.1961-02-13.assassination
     when: Feb. 13
@@ -15020,6 +15175,24 @@ entries:
     c: 'Thompson tells the Senate Foreign Relations Committee, in private: "I have built up a relationship with Khrushchev which is, I think, something we can exploit, to some extent at least."'
     n: '[[w.beschloss-crisis-years]], 51, 66. See [[cal.1961-02-11.soviet-union]]. Names: Thompson, Khrushchev.'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s]
+  - id: cal.1961-02-13.egypt
+    when: Feb. 13
+    date: '1961-02-13'
+    place: cairo
+    thread: egypt
+    also: [africa, iraq]
+    c: Weber reports great UAR activity in Africa in 1960 with an eye to becoming the leading African power; the lack of spectacular success and little Arab understanding, above all in Syria, turned Nasser suddenly back to the Arab question at the year's end.
+    n: '[[w.aapd-1961]], no. 163, 732 n.13. Made public: [[w.aapd-1961]] (2018). Names: Weber, Nasser.'
+    tags: [name:walter-weber, name:nasser-gamal-abdel, a:polity:sy]
+  - id: cal.1961-02-13.egypt-2
+    when: Feb. 13
+    date: '1961-02-13'
+    place: cairo
+    thread: egypt
+    part_of: cal.1961-02-13.egypt
+    c: 'Weber: in his Port Said speech of Dec. 23, 1960, Nasser said plainly that he can conceive Arab unity only if the other states take over the UAR''s foreign policy principles and economic and social order without conditions, in effect demanding the end of all governments that do not fit his ideas, and showed too clearly the UAR''s interest in some states'' oil revenues.'
+    n: '[[w.aapd-1961]], no. 163, 732 n.13. Made public: [[w.aapd-1961]] (2018). Names: Weber, Nasser.'
+    tags: [name:walter-weber, name:nasser-gamal-abdel, a:place:port-said]
   - id: cal.1961-02-14.state-and-city-finance-wv
     when: Feb. 14
     date: '1961-02-14'
@@ -17943,8 +18116,13 @@ entries:
     place: london
     thread: europe-and-the-alliance
     also: [france, defense]
-    c: France declares in the WEU Council that it has studied whether the treaty's rules on atomic stocks and their control affect its own production, and finds that the storage of atomic weapons in Europe has been wholly transformed; the Council takes note without debate.
-    n: '[[w.aapd-1961]], no. 60, 261–62 and n.2. Made public: [[w.aapd-1961]]. To check: the statement and Caspari, Drahtbericht Nr. 168, VS-Bd. 419 (cited by [[w.aapd-1961]], no. 60, 261 n.2). Names: Caspari.'
+    c: France declares in the WEU Council that it has studied whether the treaty's rules on atomic stocks and their control affect its own production, and finds that the storage of atomic weapons in Europe has been wholly transformed; the Council takes note without debate.{1}
+    n: '[[w.aapd-1961]], no. 60, 261–62 and n.2. [[w.aapd-1961]], no. 212, 908–09. Made public: [[w.aapd-1961]]. To check: the statement and Caspari, Drahtbericht Nr. 168, VS-Bd. 419 (cited by [[w.aapd-1961]], no. 60, 261 n.2). Names: Caspari.'
+    src:
+      c: 9546d480
+      rows:
+        - 'w.aapd-1961 no. 60, 261–62 and n.2: 1'
+        - 'w.aapd-1961 no. 212, 908–09: 1'
     tags: [name:fritz-caspari, a:polity:fr]
   - id: cal.1961-02-15.west-germany-2
     when: Feb. 15
@@ -18222,6 +18400,15 @@ entries:
         - 'The Church Committee (1976): there is no evidence that Attorney General Kennedy or Deputy Attorney General White was specifically informed of this surveillance, though Kennedy received what the microphone yielded ([[w.sen-church-final-report-book-ii]], 60–61).'
         - 'The Committee (1976): the Sugar Lobby record reveals no genuine "internal security" or "national safety" justification for the Cooley bug, though law enforcement or foreign intelligence might arguably have supported it ([[w.sen-church-final-report-book-iii]], 334).'
     tags: [name:cooley-harold-d, name:hoover-j-edgar]
+  - id: cal.1961-02-15.mali-2
+    when: Feb. 15
+    date: '1961-02-15'
+    place: rabat
+    thread: mali
+    also: [morocco]
+    c: 'Madeira Keita, Mali''s minister of the Interior and Information, and Boucetta sign at Rabat, before King Mohammed V, Moroccan–Malian conventions: a general one on cooperation and technical assistance and others for the ministries of defense, education, commerce and industry, public works, information, tourism and posts.'
+    n: '[[w.ddf-1961]], I, no. 164, 417 n.1. Made public: [[w.ddf-1961]] (1997). The delegation stayed a week in Morocco early in February. To check: Rabat telegram nos. 923–25, Feb. 16, 1961, not reproduced (cited by [[w.ddf-1961]], I, no. 164, 417 n.1). Names: Madeira Keita, Boucetta, Mohammed V.'
+    tags: [name:madeira-keita, name:omar-boucetta, name:mohammed-v, a:polity:ml, a:place:rabat]
   - id: cal.1961-02-15.cuba-bay-of-pigs-5
     when: Feb. 15
     date: '1961-02-15'
@@ -21327,6 +21514,23 @@ entries:
       - 1961-02-17T17:00Z
     time_band: morning
     time_zone: America/New_York
+  - id: cal.1961-02-17.mali
+    when: Feb. 17–18
+    date: '1961-02-17'
+    place: tunis
+    thread: mali
+    also: [tunisia]
+    c: Madeira Keita's delegation stays at Tunis, Feb. 17–18, where, by the secretariat's note, it signs financial, economic and cultural agreements, as in each capital of its tour.
+    n: '[[w.ddf-1961]], I, no. 164, 417 n.2. Made public: [[w.ddf-1961]] (1997). To check: Tunis telegram no. 823, Feb. 22, 1961, not reproduced (cited by [[w.ddf-1961]], I, no. 164, 417 n.2). Names: Madeira Keita.'
+    tags: [name:madeira-keita, a:place:tunis, a:polity:ml]
+  - id: cal.1961-02-17.cameroon-3
+    when: Feb. 17–19
+    date: '1961-02-17'
+    place: yaounde
+    thread: cameroon
+    c: Demonstrations at Yaoundé protest the results of the referendum in British North Cameroons.
+    n: '[[w.ddf-1961]], I, no. 180, 450 n.4. Made public: [[w.ddf-1961]] (1997).'
+    tags: [a:place:yaounde, a:polity:uk]
   - id: cal.1961-02-18.transition-and-staff
     when: Feb. 18
     date: '1961-02-18'
@@ -21778,9 +21982,14 @@ entries:
     place: yaounde
     thread: cameroon
     also: [nigeria, britain]
-    c: Ahidjo, President of Cameroon, demands the annulment of the referendum in British Northern Cameroons.
-    n: '[[w.ddf-1961]], I, no. 82, 221 n.1. Names: Ahidjo. Check: the place.'
-    tags: [name:ahmadou-ahidjo, a:polity:cm, a:polity:uk]
+    c: Ahidjo, President of Cameroon, demands the annulment of the referendum in British Northern Cameroons.{1} His government asks it in a communication to the U.N. Secretary-General.{2}
+    n: '[[w.ddf-1961]], I, no. 82, 221 n.1. [[w.ddf-1961]], I, no. 180, 450 n.4. Names: Ahidjo, Hammarskjöld. Check: the place.'
+    src:
+      c: 1a1025b7
+      rows:
+        - 'w.ddf-1961 I, no. 82, 221 n.1: 1'
+        - 'w.ddf-1961 I, no. 180, 450 n.4: 2'
+    tags: [name:ahmadou-ahidjo, a:polity:cm, a:polity:uk, name:hammarskjold-dag]
   - id: cal.1961-02-18.congo-2
     when: Feb. 18
     date: '1961-02-18'
@@ -22195,6 +22404,14 @@ entries:
     c: 'Paris sends Washington its objections to the American plan on Laos: tripartite talks on it are useful, but France is not disposed to have them serve to finish the plan, to which it has fundamental objections.'
     n: '[[w.ddf-1961]], I, no. 84, 224 n.3 (the editors, summarizing telegram 2900–01, not printed). Made public: [[w.ddf-1961]], I (1997). Check: the place.'
     tags: [a:place:paris, a:place:washington, a:polity:la, a:polity:fr]
+  - id: cal.1961-02-19.yugoslavia-2
+    when: Feb. 19
+    date: '1961-02-19'
+    thread: yugoslavia
+    also: [ghana]
+    c: Yugoslavia and Ghana sign a treaty of commerce, an economic aid agreement and an equipment agreement, before Tito's visit.
+    n: '[[w.ddf-1961]], I, no. 251, 628. Names: Tito. Check: the place.'
+    tags: [name:tito-josip-broz, a:polity:yu, a:polity:gh]
   - id: cal.1961-02-20.school-aid
     when: Feb. 20
     date: '1961-02-20'
@@ -23496,7 +23713,7 @@ entries:
     also: [west-germany]
     c: Etzdorf notes that Maurice Donatien, from Martinique and expelled from Guinea, offered Assalé business contacts, went to north Germany in summer 1960, was very active in Bremen, set up there a 'trade representation of the Republic of Cameroon' unknown to Cameroon and a German-Cameroonian trading company with Bremen businessmen, and has since left Bremen with large debts (at least 53,000 marks), part covered by a cocoa shipment for which the Cameroonian farmers are said to have had no advance and will get nothing.
     n: '[[w.aapd-1961]], no. 65, 293–94 n.15. Made public: [[w.aapd-1961]]. To check: Etzdorf, note of Feb. 20, 1961, on Maurice Donatien, B 130, Bd. 2179 A (I B 3), PA/AA (cited by [[w.aapd-1961]], no. 65, 293 n.15). Names: Etzdorf, Donatien, Assalé. Check: the place.'
-    tags: [name:hasse-von-etzdorf, name:maurice-donatien, name:prime-minister-assale, a:polity:gn, a:polity:cm]
+    tags: [name:hasse-von-etzdorf, name:maurice-donatien, name:prime-minister-assale, a:polity:gn, a:polity:cm, a:place:bremen]
   - id: cal.1961-02-20.europe-and-the-alliance-3
     when: Feb. 20
     date: '1961-02-20'
@@ -24928,6 +25145,27 @@ entries:
     c: Paris tells Washington that the Americans are using the Lao authorities' enforced idling of the French military mission to take over, step by step, the French instructors' tasks, breaking both the Geneva accords and the French-American agreement of May 29, 1959; the encroachment can only encourage the Lao to go on evicting France just as its presence at Seno is in question, and contradicts the King's Feb. 19 message for neutrality and non-intervention.
     n: '[[w.ddf-1961]], I, no. 91, 243 n.4 (the editors, summarizing telegram 3010–17, not printed). Made public: [[w.ddf-1961]], I (1997). Names: Savang Vatthana. Check: the place.'
     tags: [name:savang-vatthana, a:place:paris, a:place:washington, a:polity:fr, a:place:seno]
+  - id: cal.1961-02-21.vietnam-saigon
+    when: By Feb. 21
+    date: '1961-02-21'
+    place: saigon
+    thread: vietnam-saigon
+    also: [france]
+    c: Saigon's government gives its agreement to Frederick Nolting as U.S. ambassador, to succeed Durbrow.
+    n: '[[w.ddf-1961]], I, no. 147, 377 n.1 (Saigon telegram 134 of Feb. 21, not reproduced). Made public: [[w.ddf-1961]] (1997). Names: Nolting, Durbrow.'
+    src:
+      c: b59ce6a2
+      rows:
+        - 'w.ddf-1961 I, no. 147, 377 n.1: all'
+    tags: [name:nolting-frederick-e-jr, name:durbrow-elbridge, a:place:saigon]
+  - id: cal.1961-02-21.soviet-union-4
+    when: Feb. 21
+    date: '1961-02-21'
+    thread: soviet-union
+    also: [france]
+    c: 'The Soviet review *International Affairs* (no. 3) prints extracts of the third volume of de Gaulle''s War Memoirs, with commentary by L. Vidiassova, who was Mrs Khrushchev''s interpreter on the visit to France, under the heading "Charles de Gaulle: I wanted our forces to take part in the fighting on an equal footing with the coalition''s." The French edition omits the commentary.'
+    n: '[[w.ddf-1961]], I, no. 211, 519–20 and 519 n.2. Names: de Gaulle, Vidiassova, Khrushcheva.'
+    tags: [name:de-gaulle-charles, name:l-vidiassova, name:khrushcheva, a:polity:fr]
   - id: cal.1961-02-22.berlin-and-vienna
     when: Feb. 22
     date: '1961-02-22'
@@ -25932,6 +26170,24 @@ entries:
     c: 'The Directorate doubts Rey''s proposal: the Council must not repeat the errors with Greece, debating ill-prepared drafts; the Turks themselves granted in October that their ideas were not always precise. The Six have never examined at any level the problems of an association that would aggravate the Greek agreement''s economic drawbacks and add new ones, so a new round of exploratory talks should come first. Under a decision of February 1960 the Commission alone negotiates, assisted by a special committee of governments, and experience shows a closer link is needed: members of the committee might help in the talks, and failing a decision the permanent representatives should be charged to find a formula.'
     n: '[[w.ddf-1961]], I, no. 90, 242. Made public: [[w.ddf-1961]], I (1997). See [[cal.1961-02-22.european-community-7]]. Names: Rey. Check: the place.'
     tags: [name:jean-rey, a:polity:gr]
+  - id: cal.1961-02-22.mali
+    when: Feb. 22
+    date: '1961-02-22'
+    place: tripoli
+    thread: mali
+    also: [libya]
+    c: Madeira Keita's mission reaches Tripoli and stays two days in Libya; the secretariat's note has agreements signed in each capital of its tour.
+    n: '[[w.ddf-1961]], I, no. 164, 417 n.3. Made public: [[w.ddf-1961]] (1997). Names: Madeira Keita.'
+    tags: [name:madeira-keita, a:place:tripoli, a:polity:ly, a:polity:ml]
+  - id: cal.1961-02-22.romania
+    when: By Feb. 22
+    date: '1961-02-22'
+    place: paris
+    thread: romania
+    also: [france]
+    c: 'A new Franco-Romanian commercial accord for 1961–63 is signed at Paris, with trade to rise 30 percent this year: Romania to add to its oil, chemical and machine exports tobacco, cellulose, phenol, textiles and steel semi-products; France machinery, plants, steel and chemical goods, potash fertilizers, calculators, flax and breeding stock.'
+    n: '[[w.ddf-1961]], I, no. 257, 652 n.1. To check: Bucharest dispatch 120/EU, Feb. 22, 1961 (cited by [[w.ddf-1961]], I, no. 257, 652 n.1). Check: the day, given by the dispatch of Feb. 22.'
+    tags: [a:place:paris, a:polity:ro, a:polity:fr]
   - id: cal.1961-02-23.conservation
     when: Feb. 23
     date: '1961-02-23'
@@ -28519,6 +28775,31 @@ entries:
     c: Wibaux talks with Keita, chiefly on the military bases and Mali's recognition of the Algerian provisional government on Feb. 18.
     n: '[[w.ddf-1961]], I, no. 116, 306 n.2 (Bamako telegrams 161–165 of Feb. 24, not reproduced). Made public: [[w.ddf-1961]] (1997). To check: Bamako telegrams 161–165, Feb. 24, 1961 (cited by [[w.ddf-1961]], I, no. 116, 306 n.2). Names: Wibaux, Keita.'
     tags: [name:fernand-wibaux, name:keita-modibo, a:polity:ml, a:polity:dz]
+  - id: cal.1961-02-24.hungary
+    when: By Feb. 24
+    date: '1961-02-24'
+    place: washington
+    thread: hungary
+    also: [united-nations]
+    c: Washington has conceived a plan to take the Hungarian affair off the United Nations' agenda and clear the international air.
+    n: '[[w.ddf-1961]], I, no. 143, 366 n.6 (Paris telegrams 3259–3261 to Washington of Feb. 24, not reproduced; Washington telegrams 933–934 of the same day on the best way to approach the problem, not reproduced; London telegrams 649–652 of Feb. 27 on the British attitude, not retained). Made public: [[w.ddf-1961]] (1997). Check: the day.'
+    src:
+      c: 9fc8e08d
+      rows:
+        - 'w.ddf-1961 I, no. 143, 366 n.6: all'
+    tags: [a:place:washington, a:polity:hu]
+  - id: cal.1961-02-24.gabon
+    when: Feb. 24
+    date: '1961-02-24'
+    thread: gabon
+    also: [france]
+    c: France officially hands Gabon its first Broussard aircraft.
+    n: '[[w.ddf-1961]], I, no. 144, 370. Made public: [[w.ddf-1961]] (1997).'
+    src:
+      c: f9ab35bf
+      rows:
+        - 'w.ddf-1961 I, no. 144, 370: all'
+    tags: [a:polity:fr, a:polity:ga]
   - id: cal.1961-02-25.vietnam
     when: Feb. 25
     date: '1961-02-25'
@@ -29265,8 +29546,11 @@ entries:
     when: Feb. 26
     date: '1961-02-26'
     thread: morocco
-    c: Mohamed V dies; Hassan II King of Morocco.{1} Mohammed V dies about 3:30 p.m. after an apparently minor operation, decided the month before and done by a professor of the Lausanne faculty; the government is to invest Moulay Hassan as Hassan II.{2}
-    n: 'FRUS 1961–63, XXI, doc. [111](https://history.state.gov/historicaldocuments/frus1961-63v21/d111). [[w.gaulle-discours-et-messages-vol]], 110 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 324 n.4; [[w.akten-zur-auswartigen-politik]], no. 142, 677 n.10; [[w.aapd-1961]], no. 63, 285 n.23. [[w.ddf-1961]], I, no. 12, 27 n.4 (Mohammed V''s death, succeeded by Moulay Hassan). [[w.ddf-1961]], I, no. 98, 256 n.1. See [[cal.1961-02-21.africa]]. Names: Mohamed V, Hassan II.'
+    c: Mohamed V dies;{3} Hassan II King of Morocco.{4} Mohammed V dies about 3:30 p.m. after an apparently minor operation, decided the month before and done by a professor of the Lausanne faculty; the government is to invest Moulay Hassan as Hassan II.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'FRUS 1961–63, XXI, doc. [111](https://history.state.gov/historicaldocuments/frus1961-63v21/d111). [[w.gaulle-discours-et-messages-vol]], 110 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 324 n.4; [[w.akten-zur-auswartigen-politik]], no. 142, 677 n.10; [[w.aapd-1961]], no. 63, 285 n.23. [[w.ddf-1961]], I, no. 12, 27 n.4 (Mohammed V''s death, succeeded by Moulay Hassan). [[w.ddf-1961]], I, no. 98, 256 n.1. [[w.ddf-1961]], I, no. 180, 450 n.3. [[w.ddf-1960]], II, no. 279, 758 n.2 (the death). See [[cal.1961-02-21.africa]]. Names: Mohamed V, Hassan II.'
     src:
       c: a6ce7399
       rows:
@@ -29279,6 +29563,44 @@ entries:
         - 'w.ddf-1961 I, no. 12, 27 n.4: 1'
         - 'w.ddf-1961 I, no. 98, 256 n.1: 2'
     tags: [name:mohamed-v, name:hassan-ii, a:polity:ma, a:place:lausanne]
+    conflict:
+      - field: src
+        ours:
+          c: a6ce7399
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d111: 1'
+            - 'w.gaulle-discours-et-messages-vol 110 n.3: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: 1'
+            - 'w.gaulle-discours-et-messages-3 324 n.4: 1'
+            - 'w.akten-zur-auswartigen-politik no. 142, 677 n.10: 1'
+            - 'w.aapd-1961 no. 63, 285 n.23: 1'
+            - 'w.ddf-1961 I, no. 12, 27 n.4: 1'
+            - 'w.ddf-1961 I, no. 98, 256 n.1: 2'
+        theirs:
+          c: a6ce7399
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d111: 3, 4'
+            - 'w.gaulle-discours-et-messages-vol 110 n.3: 3, 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-discours-et-messages-3 324 n.4: 3, 4'
+            - 'w.akten-zur-auswartigen-politik no. 142, 677 n.10: 3, 4'
+            - 'w.aapd-1961 no. 63, 285 n.23: 3, 4'
+            - 'w.ddf-1961 I, no. 12, 27 n.4: ?'
+            - 'w.ddf-1961 I, no. 98, 256 n.1: 2'
+            - 'w.ddf-1961 I, no. 180, 450 n.3: 3, 4'
+            - 'w.ddf-1960 II, no. 279, 758 n.2: 3'
+        base:
+          c: a6ce7399
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d111: 1'
+            - 'w.gaulle-discours-et-messages-vol 110 n.3: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-discours-et-messages-3 324 n.4: 1'
+            - 'w.akten-zur-auswartigen-politik no. 142, 677 n.10: 1'
+            - 'w.aapd-1961 no. 63, 285 n.23: 1'
+            - 'w.ddf-1961 I, no. 12, 27 n.4: ?'
+            - 'w.ddf-1961 I, no. 98, 256 n.1: 2'
+        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-26.opinion
     when: Feb. 26
     date: '1961-02-26'
@@ -30146,7 +30468,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france, tunisia]
     c: De Gaulle and Bourguiba meet at Rambouillet.{1} Their communiqué has the problems reviewed "in a spirit of frankness and reciprocal cooperation".{4} Through Masmoudi's visits to Paris and then Bourguiba's, Tunisia obtains France's assurance that it will leave the Bizerte base once there is peace in Algeria and its international responsibilities in the Strait of Sicily are cleared up.{2} By de Gaulle's account on Sept. 5, he told Bourguiba that France could not and would not leave Bizerte, and Bourguiba seemed to accept it; Bourguiba asked a Sahara frontier rectification against Algeria, with access toward the Edjélé oil field, which France declined to study.{3}
-    n: 'Telegram from the Department of State to the Embassy in France, [FRUS 1961–63, XXI, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v21/d40) (Feb. 15, 1961, n.2: "De Gaulle and President Bourguiba met in Rambouillet, France, February 27–28") Made public: FRUS 1961–63, XXI (1995). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 12; [[w.gaulle-discours-et-messages-3]], 368; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.ddf-1961]], I, no. 106, 274 n.1. [[w.ddf-1961]], I, no. 106, 273–74. See [[cal.1961-02-14.africa-algeria-morocco-2]]. Names: de Gaulle, Bourguiba. Check: the day or days: the note gives Feb. 27–28.'
+    n: 'Telegram from the Department of State to the Embassy in France, [FRUS 1961–63, XXI, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v21/d40) (Feb. 15, 1961, n.2: "De Gaulle and President Bourguiba met in Rambouillet, France, February 27–28") Made public: FRUS 1961–63, XXI (1995). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 12; [[w.gaulle-discours-et-messages-3]], 368; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.ddf-1961]], I, no. 106, 274 n.1. [[w.ddf-1961]], I, no. 106, 273–74. [[w.ddf-1961]], I, no. 237, 588 n.3. See [[cal.1961-02-14.africa-algeria-morocco-2]]. Names: de Gaulle, Bourguiba. Check: the day or days: the note gives Feb. 27–28.'
     src:
       c: aa63c57d
       rows:
@@ -30158,6 +30480,40 @@ entries:
         - 'w.ddf-1961 I, no. 106, 274 n.1: 4'
         - 'w.ddf-1961 I, no. 106, 273–74: 1'
     tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali, a:place:rambouillet, a:place:paris, a:polity:tn, a:polity:fr, a:place:bizerte, a:polity:dz, a:place:sahara]
+    conflict:
+      - field: src
+        ours:
+          c: aa63c57d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d40: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 12: 2'
+            - 'w.gaulle-discours-et-messages-3 368: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 106, 274 n.1: 4'
+            - 'w.ddf-1961 I, no. 106, 273–74: 1'
+        theirs:
+          c: aa63c57d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d40: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 12: 2'
+            - 'w.gaulle-discours-et-messages-3 368: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 106, 274 n.1: 4'
+            - 'w.ddf-1961 I, no. 106, 273–74: 1'
+            - 'w.ddf-1961 I, no. 237, 588 n.3: 1, 4, 2, 3'
+        base:
+          c: aa63c57d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d40: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 12: 2'
+            - 'w.gaulle-discours-et-messages-3 368: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+            - 'w.ddf-1961 I, no. 106, 274 n.1: 4'
+            - 'w.ddf-1961 I, no. 106, 273–74: 1'
+        from: git merge lists/cal/196102.yaml
   - id: cal.1961-02-27.soviet-union
     when: Feb. 27
     date: '1961-02-27'
@@ -31034,12 +31390,13 @@ entries:
     also: [european-community, europe-and-the-alliance]
     part_of: cal.1961-02-27.europe-and-the-alliance
     c: 'Heath opens the WEU Ministers'' talk in Paris: Britain is "ready and anxious" to take its part in European unity, fears two trade blocs, EEC and EFTA, would harm it, and seeks the grounds of a solution all can accept before formal talks; after Macmillan''s talks with de Gaulle, Segni and Adenauer, EFTA and the Commonwealth finance ministers, the general feeling is that something must happen. Britain would take a common or harmonized tariff on raw materials and manufactures from outside if the Six allow for Commonwealth and farm difficulties.{1} By Paris''s circular, Heath rejects the idea of participation and would add special agreements on tropical products and negotiations between the Six and Commonwealth members on reducing or ending the preferences the latter give Britain.{2}'
-    n: '[[w.aapd-1961]], no. 64, 287–88. [[w.ddf-1961]], I, no. 108, 277. Made public: [[w.aapd-1961]]. To check: Halter from Paris, Drahtbericht Nr. 164, the content of Heath''s statement to the WEU Council, Feb. 27, 1961, VS-Bd. 2361 (I A 1), B 150, PA/AA (cited by [[w.aapd-1961]], no. 64, 287 n.6); WEU''s published summary of Heath''s statement, Europa-Archiv 1961, D 201–05 (cited by [[w.aapd-1961]], no. 64, 287 n.6). See [[cal.1961-02-27.europe-and-the-alliance]]. Names: Heath, Macmillan, de Gaulle, Segni, Adenauer.'
+    n: '[[w.aapd-1961]], no. 64, 287–88. [[w.ddf-1961]], I, no. 108, 277. [[w.ddf-1961]], I, no. 279, 753. Made public: [[w.aapd-1961]]. To check: Halter from Paris, Drahtbericht Nr. 164, the content of Heath''s statement to the WEU Council, Feb. 27, 1961, VS-Bd. 2361 (I A 1), B 150, PA/AA (cited by [[w.aapd-1961]], no. 64, 287 n.6); WEU''s published summary of Heath''s statement, Europa-Archiv 1961, D 201–05 (cited by [[w.aapd-1961]], no. 64, 287 n.6). See [[cal.1961-02-27.europe-and-the-alliance]]. Names: Heath, Macmillan, de Gaulle, Segni, Adenauer.'
     src:
       c: '83356947'
       rows:
         - 'w.aapd-1961 no. 64, 287–88: 1'
         - 'w.ddf-1961 I, no. 108, 277: 2'
+        - 'w.ddf-1961 I, no. 279, 753: 1, 2'
     tags: [name:heath-edward-r-g, name:macmillan-harold, name:de-gaulle-charles, name:segni-antonio, name:adenauer-konrad, a:place:paris, a:polity:uk]
   - id: cal.1961-02-27.britain-3
     when: Feb. 27
@@ -31254,9 +31611,14 @@ entries:
     thread: tunisia
     also: [france, africa-algeria-morocco]
     part_of: cal.1961-02-27.africa-algeria-morocco
-    c: 'De Gaulle and Bourguiba find Franco-Tunisian relations satisfactory, none of the problems acute: at Bizerte France will go on handing Tunisia installations no longer needed, and the conversion of the Sidi Abdallah arsenal''s plant seems on a good path; Tunisia asks a southern frontier rectification and a share in developing the Sahara; French-owned land, with the Oct. 13, 1960, accord transferring 100,000 hectares under way. These should be solved in due course; ambassadors will be exchanged once the La Marsa wall affair is settled.'
-    n: '[[w.ddf-1961]], I, no. 106, 273. Made public: [[w.ddf-1961]] (1997). Names: de Gaulle, Bourguiba.'
-    tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali, a:place:bizerte, a:polity:fr, a:polity:tn, a:place:sahara, a:place:la-marsa]
+    c: 'De Gaulle and Bourguiba find Franco-Tunisian relations satisfactory, none of the problems acute: at Bizerte France will go on handing Tunisia installations no longer needed, and the conversion of the Sidi Abdallah arsenal''s plant seems on a good path; Tunisia asks a southern frontier rectification and a share in developing the Sahara; French-owned land, with the Oct. 13, 1960, accord transferring 100,000 hectares under way. These should be solved in due course; ambassadors will be exchanged once the La Marsa wall affair is settled.{1} At Rambouillet the La Marsa wall was raised: failing its moving, it was envisaged that Tunisia would express regrets to Paris that the works of the year before were done without French agreement and, besides paying for the expropriated land and demolished buildings, bear the works France would make for a new construction to offset the new line of the wall.{2}'
+    n: '[[w.ddf-1961]], I, no. 106, 273. [[w.ddf-1961]], I, no. 163, 413 n.1. Made public: [[w.ddf-1961]] (1997). Names: de Gaulle, Bourguiba.'
+    src:
+      c: f7ea5c0c
+      rows:
+        - 'w.ddf-1961 I, no. 106, 273: 1'
+        - 'w.ddf-1961 I, no. 163, 413 n.1: 2'
+    tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali, a:place:bizerte, a:polity:fr, a:polity:tn, a:place:sahara, a:place:la-marsa, a:place:rambouillet, a:place:paris]
   - id: cal.1961-02-27.africa-algeria-morocco-3
     when: Feb. 27
     date: '1961-02-27'
@@ -31330,6 +31692,17 @@ entries:
     c: France's Post and Telecommunications administration signs with NASA to join intercontinental experiments in satellite communications in May 1962, each side free to use its installations with third countries. Britain had signed a like agreement shortly before.
     n: '[[w.ddf-1962]], II, no. 73, 193. Made public: [[w.ddf-1962]] (1999). Check: the place.'
     tags: [a:polity:fr, a:polity:uk]
+  - id: cal.1961-02-27.india
+    when: Feb. 27
+    date: '1961-02-27'
+    place: paris
+    thread: india
+    also: [testing-npt, france]
+    follows:
+      - cal.1960-05-03.india
+    c: 'Couve de Murville to Guillaumat: control must be imposed after the nuclear plant is sold; the danger of giving India the means of a bomb is patent; if France imposes none Britain will match its terms, Pakistan may copy, Israel and the UAR profit, and proliferation begin.'
+    n: '[[w.ddf-1961]], I, no. 233, 576 n.2 (Couve de Murville''s letter not printed). Made public: [[w.ddf-1961]], I (1997). To check: Couve de Murville to Guillaumat, Feb. 27, 1961 (cited by [[w.ddf-1961]], I, no. 233, 576 n.2). Names: Couve de Murville, Guillaumat.'
+    tags: [name:couve-de-murville-maurice, name:guillaumat-pierre, a:polity:in, a:polity:fr, a:polity:uk, a:polity:pk, a:polity:il]
   - id: cal.1961-02-28.open-housing-pa
     when: Feb. 28
     date: '1961-02-28'
@@ -31796,14 +32169,23 @@ entries:
     n: '[[w.schattenberg-brezhnev]], 159–60 (nn.333–38). To check: GARF, f. R-7523, op. 78, d. 76, l. 15, 17 f., 21; d. 77, l. 3, 10 f., 14 f. (cited by [[w.schattenberg-brezhnev]], 159–60 nn.333–35). Names: Brezhnev, Sékou Touré, Lumumba. Check: the days.'
     tags: [name:brezhnev-leonid, name:lumumba-patrice, polity:ussr, polity:gn, name:toure-ahmed-sekou, polity:dz, a:polity:gn, a:place:conakry, a:place:labe, a:place:kankan, a:polity:ussr, a:polity:be]
   - id: cal.1961-02.soviet-union-leadership-3
-    when: Feb., after the 9th
-    date: 1961-02
-    at: after 1961-02-09
+    when: Feb. 16–19
+    date: '1961-02-16'
+    place: accra
     thread: soviet-union-leadership
-    also: [ghana]
-    c: Ghana. Brezhnev meets Nkrumah, who proves the most open to the Soviet overtures and accepts a return invitation for the summer of 1961. Brezhnev promises 80 million dollars in loans and technological and military help.
-    n: '[[w.schattenberg-brezhnev]], 160 (nn.340–42). Made public: [[w.schattenberg-brezhnev]], 160 (2021). To check: GARF, f. R-7523, op. 78, d. 76; d. 77 (cited by [[w.schattenberg-brezhnev]], 160 nn.340–42). Names: Brezhnev, Nkrumah. Check: the days.'
-    tags: [name:brezhnev-leonid, name:nkrumah-kwame, polity:ussr, polity:gh, a:polity:gh]
+    also: [ghana, yugoslavia]
+    c: Ghana.{3} Brezhnev meets Nkrumah, who proves the most open to the Soviet overtures and accepts a return invitation for the summer of 1961.{4} Brezhnev promises 80 million dollars in loans and technological and military help.{5} Eichborn reports that the surprise visit cost Tito, by a nose, the honor of being the first non-African head of state to visit Ghana.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.schattenberg-brezhnev]], 160 (nn.340–42); [[w.aapd-1961]], no. 461, 1828 n.9. Made public: [[w.schattenberg-brezhnev]], 160 (2021). To check: GARF, f. R-7523, op. 78, d. 76; d. 77 (cited by [[w.schattenberg-brezhnev]], 160 nn.340–42); Schriftbericht no. 131 from Eichborn, Accra (Feb. 21, 1961), B 34 (Referat 307), Bd. 237, PA/AA (cited by [[w.aapd-1961]], no. 461, 1828 n.9). The editors of AAPD 1961 date the visit Feb. 16–19. Names: Brezhnev, Nkrumah, Eichborn, Tito.'
+    src:
+      c: 6e094af9
+      rows:
+        - 'w.aapd-1961 no. 461, 1828 n.9: 2'
+        - 'w.schattenberg-brezhnev 160: 3, 4, 5'
+    tags: [name:brezhnev-leonid, name:nkrumah-kwame, polity:ussr, polity:gh, a:polity:gh, name:wilfried-von-eichborn, name:tito-josip-broz]
   - id: cal.1961-02.soviet-union-leadership-4
     when: Feb., end
     date: 1961-02
@@ -33438,7 +33820,7 @@ entries:
     thread: africa-algeria-morocco
     also: [africa]
     c: Mali recognizes the Algerian Provisional Government.
-    n: '[[w.ddf-1961]], I, no. 113, 286 n.2. [[w.ddf-1961]], I, no. 116, 306 n.2 (Feb. 18); [[w.ddf-1962]], I, no. 2, 4. See [[cal.1961-01-03.africa-3]]. Check: DDF 1961, I, 286 n.2, dates the decision Feb. 19; 306 n.2, Feb. 18.'
+    n: '[[w.ddf-1961]], I, no. 113, 286 n.2. [[w.ddf-1961]], I, no. 116, 306 n.2 (Feb. 18); [[w.ddf-1962]], I, no. 2, 4. [[w.ddf-1961]], I, no. 164, 416. See [[cal.1961-01-03.africa-3]]. Check: DDF 1961, I, 286 n.2, dates the decision Feb. 19; 306 n.2, Feb. 18.'
     tags: [a:polity:ml, a:polity:dz]
   - id: cal.1961-02.africa-2
     when: Feb.
@@ -33471,8 +33853,14 @@ entries:
     date: '1961-02-28'
     thread: yugoslavia
     also: [ghana]
-    c: Tito visits Ghana.
-    n: '[[w.aapd-1961]], no. 63, 282 n.2. Made public: [[w.aapd-1961]]. Names: Tito.'
+    c: Tito visits Ghana.{1} Tito stays to Mar. 4.{2}
+    n: '[[w.aapd-1961]], no. 63, 282 n.2. [[w.aapd-1961]], no. 461, 1828 n.9. [[w.ddf-1961]], I, no. 251, 627. Made public: [[w.aapd-1961]]. Names: Tito.'
+    src:
+      c: be221dd7
+      rows:
+        - 'w.aapd-1961 no. 63, 282 n.2: 1'
+        - 'w.aapd-1961 no. 461, 1828 n.9: 2'
+        - 'w.ddf-1961 I, no. 251, 627: 1, 2'
     tags: [name:tito-josip-broz, a:polity:gh]
   - id: cal.1961-02-28.cameroon
     when: Feb. 28
@@ -33492,7 +33880,7 @@ entries:
     part_of: cal.1961-02-28.cameroon
     c: 'Etzdorf traces the sharpness to a domestic power struggle: Prime Minister Assalé, ever weaker, turns to private interests, and the contacts made on his German trip were to benefit firms he has a stake in; the private promises are unkept, he seems to blame Bonn, the Embassy and the Consul, and is shamed after trumpeting a "triumphal" tour. Foreign Minister Okala accuses the two without proof, having tried through an intermediary to have the Ambassador press the President to make him Prime Minister; he still wants it and seeks to remove Assalé, first getting Assalé''s man Donatien, head of the Bremen trade delegation, expelled.'
     n: '[[w.aapd-1961]], no. 65, 292–93. Made public: [[w.aapd-1961]]. See [[cal.1961-02-28.cameroon]]. Names: Etzdorf, Assalé, Okala, Donatien, Thomsen, Monnier, Ahidjo. Check: the place. Check: the day of the expulsion.'
-    tags: [name:hasse-von-etzdorf, name:prime-minister-assale, name:okala, name:maurice-donatien, name:henning-thomsen, name:magdalena-monnier, name:ahmadou-ahidjo, a:place:bonn]
+    tags: [name:hasse-von-etzdorf, name:prime-minister-assale, name:okala, name:maurice-donatien, name:henning-thomsen, name:magdalena-monnier, name:ahmadou-ahidjo, a:place:bonn, a:place:bremen]
   - id: cal.1961-02-28.cameroon-3
     when: Feb. 28
     date: '1961-02-28'
@@ -34803,6 +35191,15 @@ entries:
     c: Moscow names a university for the murdered Lumumba.
     n: '[[w.buchanan-greatest-comeback]], 174. Check: the day. Names: Lumumba.'
     tags: [name:lumumba-patrice, a:place:moscow]
+  - id: cal.1961-02.jordan
+    when: Feb.
+    date: 1961-02
+    at: before 1961-02-01
+    thread: jordan
+    also: [egypt]
+    c: The radio war between Jordan and the UAR is stopped. On March 3 Voigt tells the NATO mission that relations, always a specially important and critical part of Jordan's foreign policy, have on the whole grown somewhat calmer.
+    n: '[[w.aapd-1961]], no. 163, 730–31 n.3. Made public: [[w.aapd-1961]] (2018). Names: Voigt. Check: the day.'
+    tags: [name:hermann-voigt, a:polity:jo]
   - id: cal.1961-02.china-moscow
     when: Feb.
     date: 1961-02

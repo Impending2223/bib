@@ -27823,6 +27823,15 @@ entries:
     c: '*Nihon Keizai Shimbun* gives a full page to its special correspondent Anami''s news and pictures from New Delhi of the World Agriculture Fair, chiefly of the Chinese, Soviet and American pavilions; under "Communist China''s Warm Exhibits" Anami tells of an Indian near the Chinese pavilion saying that much must be learned from the United States and the Soviet Union but that what interests Indians is how China does things in conditions like their own, a sense of kinship in the Chinese show; there stand two hand-powered rice transplanters, the last stage in mechanizing planting, hard to make, Japan still trying them in university laboratories, its first having had a field trial only last year, and though not yet widespread in China they should interest Japan''s rice people greatly.'
     n: '"Riben jizhe baodao shijie nongye bolanhui qingkuang" 日本记者报道世界农业博览会情况 ("A Japanese Reporter on the World Agriculture Fair"), [[w.cankao-xiaoxi]], [Feb. 26, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/26/4/) (source not given). Names: Anami.'
     tags: [name:anami, a:place:new-delhi, a:polity:prc, a:polity:us, a:polity:ussr, a:polity:jp]
+  - id: cal.1960-01-16.africa-algeria-morocco-2
+    when: Jan. 16
+    date: '1960-01-16'
+    place: tunis
+    thread: africa-algeria-morocco
+    also: [france]
+    c: The Provisional Government of Algeria says it is ready, for its part, to negotiate with the French government on the conditions of a free consultation of the Algerian people.
+    n: '[[w.ddf-1961]], I, no. 227, 559 (quoted by the French instructions of May 2, 1961). Check: the place.'
+    tags: [a:polity:dz]
   - id: cal.1960-01-17.china-leadership
     when: Jan. 17
     date: '1960-01-17'
@@ -41104,7 +41113,7 @@ entries:
     place: rome
     thread: greece
     c: Rome. The conference of the Six's foreign ministers accepts the principle of Greece's association with the Common Market.
-    n: '[[w.ddf-1960]], II, no. 19, 64 n.1. Made public: [[w.ddf-1960]] (1996). To check: [[w.ddf-1960]], I, no. 35, on the conference (cited by [[w.ddf-1960]], II, 64 n.1).'
+    n: '[[w.ddf-1960]], II, no. 19, 64 n.1. [[w.ddf-1960]], II, no. 193, 555 n.4. Made public: [[w.ddf-1960]] (1996).'
     tags: [a:place:rome, a:polity:gr]
   - id: cal.1960-01-25.yugoslavia
     when: Jan. 25
@@ -52333,6 +52342,9 @@ entries:
     c: Sukarno addresses the General Assembly, a strong bid for leadership of the neutrals, by Jones's account.
     n: 'Telegram from the Embassy in Indonesia to the Department of State, [FRUS 1961–63, XXIII: Southeast Asia, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v23/d144) (8 p.m. Djakarta time). Made public: FRUS 1961–63, XXIII (1994). See [[cal.1960-10-04.soviet-union-un-5]]. Names: Sukarno. Check: the day of the address.'
     tags: [name:sukarno]
+    conflict:
+      - kind: deleted-by-theirs
+        from: git merge lists/cal/196001.yaml
   - id: cal.1960.defense
     when: '1960'
     date: '1960'
@@ -56144,9 +56156,14 @@ entries:
     at: before 1960-09
     thread: somalia
     also: [foreign-aid]
-    c: Late in 1960 Italy, the United States and Britain agree in principle on budgetary aid to Somalia, Italy the major share.
-    n: '[FRUS 1961–63, XXI, doc. 274](https://history.state.gov/historicaldocuments/frus1961-63v21/d274) (as the intelligence note recalls it). Made public: FRUS 1961–63, XXI (1995). Check: the day.'
-    tags: [a:polity:it, a:polity:us, a:polity:uk, a:polity:so]
+    c: Late in 1960 Italy, the United States and Britain agree in principle on budgetary aid to Somalia, Italy the major share.{1} The three began talks at Rome on financial aid to Somalia on Nov. 28.{2}
+    n: '[FRUS 1961–63, XXI, doc. 274](https://history.state.gov/historicaldocuments/frus1961-63v21/d274) (as the intelligence note recalls it). [[w.ddf-1960]], II, no. 296, 803 n.1. Made public: FRUS 1961–63, XXI (1995). Check: the day.'
+    src:
+      c: faf06811
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d274: 1'
+        - 'w.ddf-1960 II, no. 296, 803 n.1: 2'
+    tags: [a:polity:it, a:polity:us, a:polity:uk, a:polity:so, a:place:rome]
   - id: cal.1960.united-nations-3
     when: '1960'
     date: '1960'
@@ -59409,6 +59426,56 @@ entries:
     also: [federal-taxes]
     c: Between 1957 and 1972 the CIA gets tax return information on at least 13 occasions informally, from IRS Compliance employees with other CIA liaison duties, and no record is kept. One employee says his superior authorized it and the superior recalls none; another says he gave it to a CIA agent carrying another agency's credentials. Nothing authorizes it in writing.
     n: '[[w.sen-church-final-report-book-iii]], 857–58 & nn.68–72. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: IRS Inspection Report, OIA access to tax related information (cited by [[w.sen-church-final-report-book-iii]], 858 n.71); Letter from CIA General Counsel to IRS Assistant Commissioner, Inspection, Aug. 4, 1975 (cited by [[w.sen-church-final-report-book-iii]], 858 n.73). Check: the place. Check: the dates of the occasions.'
+  - id: cal.1960.indonesia-4
+    when: '1960'
+    date: '1960'
+    thread: indonesia
+    also: [west-germany]
+    c: The Federal Republic delivers Indonesia 12,500 G3 assault rifles with 12.5 million rounds, parachute spares, ten radio sets and 25 anti-aircraft reflex sights, after eight speedboats, steel helmets, parachutes and radio gear in 1958 and 1959.
+    n: '[[w.aapd-1961]], no. 157, 707 n.6. Made public: [[w.aapd-1961]] (2018).'
+    tags: [a:polity:de, a:polity:id]
+  - id: cal.1960.gabon
+    when: '1960'
+    date: '1960'
+    thread: gabon
+    also: [france, congo-brazzaville]
+    c: Gabon refuses to join the three other states of French Equatorial Africa in signing common cooperation accords with France, over frontier and other grievances.
+    n: '[[w.ddf-1961]], I, no. 160, 405 n.3 and 406 n.1. Made public: [[w.ddf-1961]] (1997). The editors: Gabon''s sense of having been neglected, its money drawn to Brazzaville; the Franceville dispute with Youlou, the bauxite at Divénié.'
+    tags: [a:polity:ga, a:polity:fr]
+  - id: cal.1960.nigeria
+    when: 1960, late
+    date: '1960'
+    at: before 1960-12-31
+    thread: nigeria
+    also: [france]
+    c: Nigeria's finance minister comes to France to negotiate a large private loan just before the break.
+    n: '[[w.ddf-1961]], I, no. 170, 427. Made public: [[w.ddf-1961]] (1997). The note has him among those warning the prime minister. Check: the day, and the year; the note says only just before the break of Jan. 5, 1961.'
+    tags: [ok:fields-place, a:polity:ng, a:polity:fr]
+  - id: cal.1960-01.tunisia-2
+    when: Jan.
+    date: 1960-01
+    thread: tunisia
+    also: [france]
+    c: Bourguiba is reproached for having launched the battle of Bizerte untimely.
+    n: '[[w.ddf-1960]], II, no. 265, 729 and n.1. Made public: [[w.ddf-1960]] (1996). Names: Bourguiba. Check: by whom.'
+    tags: [name:bourguiba-habib-ben-ali, ok:fields-place, a:place:bizerte]
+  - id: cal.1960.ghana
+    when: '1960'
+    date: '1960'
+    thread: ghana
+    also: [africa, trade-world]
+    c: The American firm Kaiser and the World Bank conclude an agreement on the works of the Akosombo dam on the Volta and the fitting out of the port of Tema, after one of 1957.
+    n: '[[w.ddf-1960]], II, no. 296, 800 n.1 (note of the Africa-Levant direction on the London talks, drafted by Lavéry, Dec. 26). Made public: [[w.ddf-1960]] (1996). Check: the day and the terms'
+    tags: [ok:fields-place, ok:name-untagged, a:place:tema]
+  - id: cal.1960-11.mauritania
+    when: 1960, late
+    date: '1960'
+    at: before 1960-09
+    thread: mauritania
+    also: [france]
+    c: Not admitted to the United Nations, Daddah asks France to put off the negotiations, accepting that they begin on Jan. 15, 1961.
+    n: '[[w.ddf-1961]], I, no. 259, 656. Made public: [[w.ddf-1961]] (1997). Names: Daddah. Check: the date, after independence on Nov. 28.'
+    tags: [name:daddah-moktar-ould, a:polity:fr]
   - id: cal.1960.cuba-bay-of-pigs-35
     when: 1960, summer
     date: '1960'

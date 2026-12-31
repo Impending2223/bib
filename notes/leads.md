@@ -8817,3 +8817,148 @@ A day or date no source read gives
 - The State Department's "Background of Heads of Government Conferences 1960": the publication itself.
 - Basil Davidson (*Guardian*, Apr. 8), Michael Edwardes (*Guardian*, Mar. 19) and James Cameron (*News Chronicle*, Mar. 29): the originals.
 - AFP's referendum in Cameroon on Apr. 26: the date needs a record.
+
+## Documents diplomatiques français, 1961, I, nos. 137-158 (ddf-1961-1h, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1h-sonnet.md)
+
+- cal.1961-03-03.laos-9 and cal.1961-03-24.laos-5: Sihanouk's letter to de Gaulle of Mar. 3 (393 n.2) is not printed.
+- cal.1961-03-26.laos-2: Kennedy's message to de Gaulle answered in no. 156 is not in the French files (397 n.2).
+- The telegrams and notes named and not printed (nos. 137-158) are registered as witnesses, read false.
+
+
+## Documents diplomatiques français, 1960, II, nos. 162-177 (ddf-1960-2j, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2j-sonnet.md)
+
+- Foreign: the collection *Documents sur le désarmement* (XVth Assembly), pp. 40-41 and 63-83, prints de Gaulle's Aug. 12 letter and the Oct. 14 drafts (cal.1960-10-14.testing, cal.1960-10-14.testing-2).
+- Foreign: *L'Année politique 1960*, pp. 102-103 and 654-659, on the Grenoble speech and the Sept. 5 press conference (cal.1960-10-07.france).
+
+## AAPD 1961, nos. 144-189 of order 2 (aapd-1961-o2f, merged Dec. 31, 2026; notes/book-checks/aapd-1961-o2f-sonnet.md)
+
+- Monnet's letter to Brentano of May 1961 (no. 167, 748 n.13): an extract in Monnet, *Mémoires*, 531-32, not read; concerns the Brentano-Heath talk of May 29 (cal.1961-05-29.european-community-6).
+- Norstad's SHAPEX lecture of May 26 (no. 165, 741 n.4): Walther's transmittal of June 7, B 130, Bd. 1988 A (201), not read (cal.1961-05-26.europe-and-the-alliance-3).
+
+## Documents diplomatiques français, 1960, II, nos. 221-240 (ddf-1960-2m, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2m-sonnet.md)
+
+- The French Foreign Ministry records named in the notes and not printed (the New York, Tunis, Saigon, Washington, Beirut and Brussels telegrams; Mattéi's notes from Cairo; the Department's weekly notes on the United Nations): registered unread, at the French diplomatic archives.
+- p. 618: the Nov. 4 speech and other matters the notes send to earlier pages of the volume belong to those pages' readers.
+- p. 661: nos. 241 on (the Dec. 5 conference, with Adenauer's illness) belong to whoever reads them.
+- Forenames not in the volume's index: Aboukhater, Lebanon's ambassador at Cairo (no. 221); Guirma, Upper Volta's representative at the U.N. (no. 222); Grigoritch, French scientist (no. 239).
+
+## Documents diplomatiques français, 1960, II, nos. 178-198 (ddf-1960-2k, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2k-sonnet.md)
+
+- Records at the French diplomatic archives named and not printed, among them Marcel Beaux's report on the Community's African states at the 15th General Assembly (p. 520 n.3; cal.1960-10-22.cameroon-2), the Berlin telegrams on the interzonal talks (p. 539 nn.2-3) and Rabat telegrams 5402-5431 on the Rabat evacuation (p. 558; cal.1960-10-30.morocco).
+- A. Molter, *Berlin (1944-1962)*, Western European Union Assembly dossier, Dec. 1962 (p. 523 n.4), not read.
+- Gajewski (no. 195; cal.1960-11-02.poland) and Mokkadem (no. 190; cal.1960-10-28.tunisia) point to later papers; no. 199 (Bourguiba, Nov. 4) starts on p. 567 and belongs to its reader.
+- Forenames not in the volume's index: Lenoir, the engineer on the Sidi Abdallah arsenal (p. 542); Mellissan, the American expert at Rabat (pp. 527-528).
+
+## Documents diplomatiques français, 1961, I, nos. 181-202 (ddf-1961-1j, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1j-sonnet.md)
+
+- No. 200 and FRUS 1961-63, XIII, doc. 101 differ in detail (cal.1961-04-20.europe-and-the-alliance-2 to -6, -8 on): the group's written recommendations to Kennedy are the thing to read.
+- Ghana's foreign minister who received Grousset on Apr. 15, 1961 is not named in no. 194 (cal.1961-04-15.ghana).
+- No. 202 n.1 dates the breaking off of the Paris summit May 18, 1960; the calendar has May 17 (cal.1960-05-17.soviet-union-u2-3).
+
+## AAPD 1961, nos. 427-446 (aapd-1961-17, merged Dec. 31, 2026; notes/book-checks/aapd-1961-17-sonnet.md)
+
+- Records the notes cite that the series lacks: the German records named in the witness rows (VS-Bd. and B-series files), DDF 1961, II, 502-513 (also for the ambassadorial group of Oct. 13, cal.1961-10-13.berlin-and-vienna-4), and Khrushchev's *Kommunismus*, 319 (no. 446 n.3).
+- Lilienfeld's telegram 2781 of Oct. 12 (the further British paper approved; cal.1961-10-12.berlin-and-vienna-7): whether approved at that day's ambassadorial sitting (cal.1961-10-12.berlin-and-vienna-12); AAPD 1961, no. 424, 1687 n.20, names only the telegram.
+
+## Documents diplomatiques français, 1961, I, nos. 203-224 (ddf-1961-1k, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1k-sonnet.md)
+
+- cal.1961-04-27.cuba-7: Dorticós's message of Apr. 27 is not given (no. 223, 543 n.3); Havana telegram 264 and the Cuban record would give it.
+- cal.1961-04-28.cuba-bay-of-pigs-7: Mario García Kohly's denunciation to a Senate internal security subcommittee is undated (no. 224); the subcommittee's hearings would give it.
+- No. 224, 548 n.2: Varona's exile is dated only by Castro's rapprochement with the Soviet Union.
+- cal.1961-04-22.press-and-broadcasting-3: "Lieutenant Zunica" is perhaps the exile pilot Mario Zúñiga (from memory, not checked); Szulc, *New York Times*, Apr. 22, 1961, not read.
+- cal.1961-04-14.angola: the editors' 21-power draft on Angola (no. 214, 529 n.3) not checked against the Assembly's record; cal.1961-04-14.congo-3 has a 21-power draft on the Congo.
+
+## Documents diplomatiques français, 1960, II, nos. 199-220 (ddf-1960-2l, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2l-sonnet.md)
+
+- cal.1960-11-10.mauritania: No. 226 (cited at 568 n.1 and 586 n.2) treats Tunisia's recognition of Mauritania and may date it.
+- Records not read, at the French diplomatic archives: Moscow telegrams 4545-47 and 3409-19 (Dejean; p. 572 n.1, p. 606 n.1), and the Tunis telegrams of p. 577 n.3 and p. 583 nn.1-2.
+- cal.1960-11-09.europe-and-the-alliance-federal-republic-3 (Adenauer "semi-publicly" on Khrushchev) may be the *Neue Rheinzeitung* interview of Nov. 8 (cal.1960-11-08.west-germany-2; marked perhaps).
+- cal.1960-11-07.europe-and-the-alliance-federal-republic (Kroll at a reception, Nov. 7) and the reception of Nov. 11 (cal.1960-11-11.west-germany-2) may be one (marked perhaps).
+
+## Documents diplomatiques français, 1961, I, nos. 159-180 (ddf-1961-1i, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1i-sonnet.md)
+
+- DDF 1961, I, 415: the Franco-Malian cooperation accords dated Jan. 22, 1960, a slip of the volume against June 22 (variant on cal.1960-06-22.mali).
+- DDF 1961, I, 405 n.1: a letter of Nov. 24 (year not given) to the President of Gabon on the Compagnie française du Gabon (the State still owed 2,145 million CFA francs), and intelligence note 3222/S.S.E.C./S.E. of June 30 (year not given) on Gabon's economy.
+- DDF 1961, I, 440 n.1: the editors correct Johnson's "December" to Nov. 22, 1960 (cal.1960-11-22.europe-and-the-alliance-3).
+- DDF 1961, I, 425-426: the telegram once dates Evian Apr. 8, elsewhere Apr. 7 (cal.1961-04-04.africa-algeria-morocco-3).
+
+## DDF 1960, II, nos. 259-280 (ddf-1960-2o, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2o-sonnet.md)
+
+### Europe and the alliance
+
+- The minutes of the tripartite experts of Dec. 14-15 were not retained (743 n.1): `cal.1960-12-15.europe-and-the-alliance-16`; the French Foreign Ministry archives.
+- Wormser's note of Dec. 16 on the Franco-German farm talks, not printed (753 n.2): `cal.1960-12-15.european-community`; DE-CE 1945-1960, nos. 650 and 653.
+- The French directorate's notes no. 084 (Nov. 24) and no. 078 (Dec. 20) on the Congo's cost, not printed (730 n.1, 731 n.1): `cal.1960-11-24.congo-13`, `cal.1960-12-15.congo-8`.
+
+### Algeria and North Africa
+
+- *L'Année politique 1960*, 319-324, for the days of Dec. 9-13 in Algeria, casualties among them (735 n.2), not reached: `cal.1960-12-09.africa-algeria-morocco-5`.
+
+## AAPD 1961, nos. 190-223, the documents put by (aapd-1961-o2g, merged Dec. 31, 2026; notes/book-checks/aapd-1961-o2g-sonnet.md)
+
+### West Germany
+
+- Adenauer, *Teegespräche 1959-1961*, 534-537, the press talk of July 7: `cal.1961-07-07.italy-3`; not read.
+- Deutscher Bundestag, *Stenographische Berichte*, vol. 49, 9447-9449, Schröder on South Tyrol: `cal.1961-06-28.italy`; not read.
+
+### Europe and the alliance
+
+- *DDF* 1961, I, 681-707 (Kennedy and de Gaulle, May 31 to June 2) and II, 105-125 (the Bad Godesberg conference): `cal.1961-07-18.european-community`; not read.
+- *Europa-Archiv* 1961, D 469-471, the two declarations of July 18: the same entry; not read.
+- *BDFD*, I, 860-863, the conference: the same entry; not read.
+- The archive papers the volume's notes name (VS-Bd. and B 130 records), listed as not read in `inbox/witnesses/2026-12-30-aapd-1961-o2g-sonnet.yaml`.
+
+## DDF 1961, I, nos. 225-244 (ddf-1961-1l, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1l-sonnet.md)
+
+### Foreign
+
+- Monrovia telegrams 91 and 92–93, May 13, the motions' texts (named at no. 243, 599 n.4; not printed, not read): `cal.1961-05-08.africa`.
+- Note 21/AL of June 3 on the Franco-British talks of May 24–27, DDF 1961, I, no. 267, outside the assignment: `cal.1961-05-24.africa`.
+
+## Documents diplomatiques français, 1960, II, nos. 241-258 (ddf-1960-2n, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2n-sonnet.md)
+
+- The corrected French letter on the Dimona separation plant, delivered Dec. 19, is not printed in the pages read; the file of the Political Directorate (cal.1960-11-29.middle-east-dimona).
+- The day of Moscow's consent to supply Morocco jets; Rabat telegrams 5746-5749 (cal.1960-11-10.morocco-3).
+- The words of Adenauer's Nov. 10 speech to the foreign press; DDF 1960, II, 609 n.2 (cal.1960-11-10.west-germany-2).
+
+## Documents diplomatiques français, 1960, II, nos. 281-298 (ddf-1960-2p, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2p-sonnet.md)
+
+- cal.1960-12-15.africa-algeria-morocco-4: the editors give the Political Committee's vote as 46-20, 23 abstaining (764 n.1); the FRUS figure is 47-20-28.
+- No. 296 is headed London, Dec. 13-14, and its text says Dec. 12-13; the entries (cal.1960-12-12.africa-4) follow the text.
+- The editors count twelve states at Abidjan in October (798 n.1); compare the calendar's entry on the meeting (cal.1960-10-24.africa).
+- cal.1960.ghana: the day and terms of the 1960 Kaiser and World Bank agreement (800 n.1); FRUS 1958-60, XIV, and the World Bank's record.
+- P. 762 n.1 (the Thai representative at SEATO, Dec. 19) stands under no. 280, outside this run's numbers.
+
+
+## AAPD 1961, nos. 447-466 (aapd-1961-18, merged Dec. 31, 2026; notes/book-checks/aapd-1961-18-sonnet.md)
+
+- PA/AA files cited for the telegrams and memoranda of these documents, listed unread in the witness rows: chiefly B 2-VS, Bd. 317 A and 369 A; B 130, Bd. 2060 A, 2219, 3569 A, 3590 A, 8415 A, 8416 A, 12305 A; VS-Bd. 2063, 3475-3485, 5682.
+- DDF 1961, II, 524-31 and 540-43 (Shuckburgh and Laloy, de Gaulle to Kennedy, Alphand with Kennedy, de Gaulle with Gavin).
+- FRUS 1961-63, XIV, docs. 186-197; XIII, doc. 114; XXI, docs. 255-259.
+- *Europa-Archiv* 1961 (Monrovia, Accra) and 1964, D 466-485 (the French draft statute).
+- NATO document PO (61) 830 (Stikker, "Berlin Negotiations").
+- *Ulbricht, Chruschtschow und die Mauer*, 158-66, on the Friedrichstrasse days.
+- Brentano's letter to Adenauer of Oct. 21: Baring, *Bundeskanzler*, 357-61.
+
+## Documents diplomatiques français, 1961, I, nos. 245-259 (ddf-1961-1m, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1m-sonnet.md)
+
+- DDF 1961, I, 652 n.: the editors say Wang Bingnan was charged with Sino-American talks "begun in May 1961 at Geneva" and to go on at Warsaw; this looks wrong.
+- DDF 1961, I: the volume's index of persons calls Antal Apró a Romanian vice-president; the text (650) puts him at the head of a Hungarian mission.
+- Unread and worth having: the Europe direction's Berlin note of May 15, 1961, and Geneva telegrams 125-140 on the Boun Oum representation.
+
+## Documents diplomatiques français, 1960, II, nos. 299-308 (ddf-1960-2q, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2q-sonnet.md)
+
+- Foreign: S.D.E.C.E. note D 1445/N of Sept. 29, 1961, the Guinean ambassador's report on the delegations at the fifteenth Assembly and his suggestions for the sixteenth (p. 836 n.1; cal.1960-12.africa-2): unread; registered among the witnesses.
+- Foreign: unread records on the African delegations, Marcel Beaux's note of Nov. 29 (p. 841 n.1) and the note of July 28 from the presidency of the Community (p. 843 n.1).
+- Foreign: the Africa-Levant note of Dec. 14 (Limairac) on the Congo and Brussels telegrams 1764-1769 of Dec. 19 (p. 826 n.3): unread.
+
+## Documents diplomatiques français, 1961, I, nos. 268-285 (ddf-1961-1n, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1n-sonnet.md)
+
+### Foreign
+
+- cal.1961-06-05.berlin-and-vienna-4: who briefed Adenauer on June 5, Kohler or Thompson; AAPD 1961, no. 156.
+- cal.1961-06-10.berlin-and-vienna: 763 n.3 has Moscow release the two aides-mémoire June 11; the entry's sources differ (June 10, 11); look in Pravda.
+- DDF no. 277 dates Brussels telegrams 733–739 June 6, no. 281 June 7 (750 n.2, 760 n.2).
+- 755 prints "Colin Clarke"; the economist is Colin Clark.
+- 745 prints "Levam" (Leuam Insisiengmay) and both "Nhouy Abbay" and "Abhay".
+- 730: Rusk dates Khrushchev's holy-war words to a speech of Jan. 3; the Moscow series has one of Jan. 2 without Algeria (730 n.1).

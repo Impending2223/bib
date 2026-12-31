@@ -6966,7 +6966,7 @@ entries:
     thread: east-germany
     also: [soviet-union, czechoslovakia, yugoslavia, romania]
     c: The world ice-hockey championships open at Colorado Springs, to Mar. 18, without the Soviet Union, Czechoslovakia, Yugoslavia and Romania, which stayed away.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 94, 463 n.7.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 94, 463 n.7. [[w.aapd-1961]], no. 146, 654 n.4.'
     tags: [a:place:colorado-springs, a:polity:ussr, a:polity:cs, a:polity:yu, a:polity:ro, a:polity:ddr]
   - id: cal.1962-03-08.togo
     when: Mar. 8
@@ -15872,6 +15872,30 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 133, 639 n.27: 1, 2'
         - 'w.ddf-1962 I, no. 170, 551 n.4: 1'
     tags: [name:fouchet-christian, a:polity:dz]
+    conflict:
+      - field: src
+        ours:
+          c: 8a506141
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+            - 'w.ddf-1962 I, no. 91, 301 n.1: 2'
+            - 'w.akten-zur-auswartigen-politik no. 133, 639 n.27: 1, 2'
+            - 'w.ddf-1962 I, no. 170, 551 n.4: 1'
+        theirs:
+          c: 357da17e
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+            - 'w.ddf-1962 I, no. 91, 301 n.1: 2'
+            - 'w.akten-zur-auswartigen-politik no. 133, 639 n.27: 1, 2'
+            - 'w.ddf-1962 I, no. 170, 551 n.4: ?'
+        base:
+          c: 8a506141
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+            - 'w.ddf-1962 I, no. 91, 301 n.1: 2'
+            - 'w.akten-zur-auswartigen-politik no. 133, 639 n.27: 1, 2'
+            - 'w.ddf-1962 I, no. 170, 551 n.4: ?'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-19.africa
     when: Mar. 19
     date: '1962-03-19'

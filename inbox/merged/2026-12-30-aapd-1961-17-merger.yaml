@@ -1,0 +1,38 @@
+patch: 2026-12-30-aapd-1961-17-merger
+by: merger of aapd-1961-17 (w.aapd-1961, nos. 420-436), 2026-12-31
+ops:
+- add-words:
+    id: cal.1961-10-09.berlin-and-vienna-7
+    after: end
+    words: Also taken up, the military patrols at the sector border.
+    item: '[[w.aapd-1961]], no. 435, 1733 n.4'
+- edit:
+    id: cal.1961-10-09.berlin-and-vienna-25
+    base: ca2a6039
+    kind: correct
+    set:
+      part_of: cal.1961-10-09.berlin-and-vienna-7
+- add-words:
+    id: cal.1961-10-11.berlin-and-vienna-7
+    after: end
+    words: Brentano also raises Turkey's association.
+    item: '[[w.aapd-1961]], no. 420, 1671 n.7'
+- follows:
+    id: cal.1961-10-11.turkey
+    remove: [cal.1961-10-09.turkey]
+    why: 'Now a part of the Paris talk of Oct. 11 ([[w.aapd-1961]], no. 420, 1671 n.7); a part follows only its siblings.'
+- edit:
+    id: cal.1961-10-11.turkey
+    base: e0d5bd05
+    kind: correct
+    set:
+      part_of: cal.1961-10-11.berlin-and-vienna-7
+      place: paris
+      n: 'By Boss''s note of Oct. 16. [[w.aapd-1961]], no. 420, 1671 n.7. Made public: [[w.aapd-1961]] (2018). To check: B 20–200, Bd. 524 (cited by [[w.aapd-1961]], no. 420, 1671 n.7). See [[cal.1961-10-09.turkey]]. Names: Brentano, Couve de Murville.'
+    settles: ['Check: the place.']
+- edit:
+    id: cal.1961-10-13.berlin-and-vienna-3
+    base: 99860c09
+    kind: correct
+    set:
+      n: '[[w.akten-zur-auswartigen-politik]], no. 11, 69 n.5 (telegram 2805, which [[w.aapd-1961]], no. 436, prints as Lilienfeld''s, Grewe being in Bonn Oct. 12–20). [[w.aapd-1961]], no. 436, 1737. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Alphand, Thompson.'
