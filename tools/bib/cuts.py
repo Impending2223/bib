@@ -35,6 +35,12 @@ STYLE
     first to its last, as the line has them, or the first and the last words with three dots between. They are in
     the line once; they begin where a sentence or a semicolon clause begins and end where one ends. The merge finds
     them in the line as it then stands (locate), readies the entry (ensure), and cuts where it must (name).
+13. The older sources stay with the older sentence (settle; the owner, Dec. 30, 2026: 6,139 entries had come to hold
+    sources tied to a sentence beside others tied to none). Where a patch adds a sentence to a line that was one
+    sentence, every source of the old map still at `?` (its parenthetical limits it to something in the line, and the
+    line was that sentence) takes the old sentence's number; an edit that gives no map of its own has the old map's
+    `all` made the old sentence's number too. A line that had two sentences or more cannot be settled so: patch-check
+    asks for the words (claims.py, STYLE 12).
 10. `add-words` puts new words into the line as a part of their own (add_words), with their own source: no earlier
     source is made to support them, and two readers adding to one entry do not conflict.
 11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses is refused
@@ -374,6 +380,35 @@ def add_words(e, after, words):
     if bad:
         return None, None, "; ".join(bad)
     return new, n, None
+
+
+def one_sentence(e):
+    """The entry's line is one sentence (its semicolon clauses among it) and one part."""
+    us = claims.units(e.get("c") or "")
+    return bool(us) and all(u.endswith(";") for u in us[:-1]) and len(e.get("cuts") or []) <= 1
+
+
+def settle(old, new, whole=False):
+    """`new`, the entry after an op or an edit, with the sources of `old` that were tied to no words given the old
+    sentence's number, where the line was one sentence and the op has added to it (STYLE 13); whole: the old map's `all`
+    too. The entry itself where there is nothing to settle."""
+    src = new.get("src")
+    if new.get("c") == old.get("c") or not isinstance(src, dict) or len(new.get("cuts") or []) < 2 or not one_sentence(old):
+        return new
+    olds, us = claims.units(old["c"]), claims.units(new.get("c") or "")
+    at = [i for i in range(len(us)) if us[i:i + len(olds)] == olds]
+    if len(at) != 1:
+        return new                             # its words changed, or stand twice
+    mine = set(range(at[0], at[0] + len(olds)))
+    held = [(n, set(idx)) for n, idx in parts(new["c"], new["cuts"]) or [] if set(idx) & mine]
+    if not held or any(not idx <= mine for _, idx in held):
+        return new                             # a part runs past the old sentence
+    nums = ", ".join(n for n, _ in held)
+    was = {r for r in (claims.effective(old) or {}).get("rows") or [] if r.endswith(": ?") or whole and r.endswith(": all")}
+    rows = [f"{r.rpartition(': ')[0]}: {nums}" if r in was else r for r in src.get("rows") or []]
+    if rows == list(src.get("rows") or []):
+        return new
+    return dict(new, src=dict(src, rows=list(dict.fromkeys(rows))))
 
 
 def carry(old_c, old_cuts, new_c):

@@ -105,7 +105,7 @@ STYLE
     unit), its gazetteer `region:` (a Land, a Bezirk, a State of India, Viet Bac: places.py, STYLE 7), its province
     of Vietnam (the map of Indochina's, where it is no city of that name). A region is of the province tier, and is in
     the entry beside its place.
-13. Dated parents (C15; the owner, Dec. 20-21, 2026: "places inherit the "place:" tags of their de facto sovereigns"):
+13. Dated parents (T1; the owner, Dec. 20-21, 2026: "places inherit the "place:" tags of their de facto sovereigns"):
     the spans of sources/polities.yaml, under `places:` (parents.py), read for the entry's date, wherever a nation or
     a gazetteer row is taken (_row_polities, _with_parents): the entry is on the page of each parent, and of each
     parent's parent, as it is on the place's own ("In the United Kingdom" for an act at Nairobi in 1960). A place's

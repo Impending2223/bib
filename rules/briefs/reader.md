@@ -7,14 +7,14 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 ## Read first
 
 1. `rules/content.md`, whole. It is the rule for everything you write.
-2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write.
+2. `rules/languages.md`: L1 and the sections it names. For newspapers, `rules/newspapers.md` (C11).
 3. `notes/guide/reading-a-copy.md`, before you fetch any copy.
 4. The sections of `notes/guide/reading.md` and `notes/guide/entries.md` your work touches, when it touches them.
 
 ## The work, for each source in order
 
 1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C29).
-2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or joined to one already in where C8 allows (C5 to C11, C18). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run.
+2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or joined to one already in where C8 allows (C5 to C11, C18). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one, tie its sources to their parts (C25), and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run.
 3. Tags, places and threads a script has set are a starting point: correct what is wrong and add what is missing. Do not set them again by hand.
 4. What the source rests on: the notes of every page you cite, each item registered (C30).
 5. What you pass over (C31) and your leads (C32).
@@ -41,7 +41,7 @@ Under 400 words, a source at a time: the copy and its offset; cites held up, by 
 Check your patch against each before you report.
 1. Passing an item over on a ground C10 does not give ("no day", "a lead", "adds nothing", "family matters"). An item dated however loosely (a year, a season, "by" a report's day) is dated (C6).
 2. Calling an item passed over for want of room. Stop at a page boundary instead.
-3. Calling a unit "not found" without running `./bib dupes` on it, and without a search by date, name and thread.
+3. Calling a unit "not found" without a search by date, name and thread.
 4. Words the page does not give: a guessed reading of a foreign name, a place, an hour, a figure, the author's judgment.
 5. "No name entry" or "no card" without a search in pinyin and in characters.
 6. `Names:` and the `name:` tags out of step with the line.
