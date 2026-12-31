@@ -2935,45 +2935,12 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
         - 'w.thomas-robert-kennedy 176: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-        - 'w.guthman-we-band-of-brothers 130: 5'
+        - 'w.guthman-we-band-of-brothers 130: 7, 8'
         - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-        - 'w.beschloss-crisis-years 428: 1, 5, 4, 2'
-        - 'w.leogrande-back-channel-to-cuba 51: 1, 5, 4, 2, 6, 3'
+        - 'w.beschloss-crisis-years 428: 1, 4, 2, 7, 8'
+        - 'w.leogrande-back-channel-to-cuba 51: 1, 7, 8, 4, 2, 6, 3'
+        - 'w.schoultz-that-infernal-little-cuban 169: 1, 7'
     tags: [name:castro-fidel, ok:note-substance, a:place:bay-of-pigs, a:place:miami, a:polity:ni]
-    conflict:
-      - field: src
-        ours:
-          c: 1426772b
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 5'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 5, 4, 2'
-            - 'w.leogrande-back-channel-to-cuba 51: 1, 5, 4, 2, 6, 3'
-        theirs:
-          c: 1426772b
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 7, 8'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 7, 8, 4, 2, 6, 3'
-            - 'w.leogrande-back-channel-to-cuba 51: 1, 7, 8, 4, 2, 6, 3'
-            - 'w.schoultz-that-infernal-little-cuban 169: 1, 7'
-        base:
-          c: 1426772b
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 5'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 5, 4, 2, 6, 3'
-            - 'w.leogrande-back-channel-to-cuba 51: 1, 5, 4, 2, 6, 3'
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-08.opinion
     when: Apr. 8
     date: '1962-04-08'
@@ -7228,26 +7195,8 @@ entries:
       rows:
         - 'w.sen-church-alleged-assassination-plots 84: 1'
         - 'w.beschloss-crisis-years 376: 2'
+        - 'w.schoultz-that-infernal-little-cuban 194: 2'
     tags: [name:harvey-william-k, name:rosselli-john, a:place:miami, a:polity:cu]
-    conflict:
-      - field: src
-        ours:
-          c: dd4dc9e3
-          rows:
-            - 'w.sen-church-alleged-assassination-plots 84: 1'
-            - 'w.beschloss-crisis-years 376: 2'
-        theirs:
-          c: dd4dc9e3
-          rows:
-            - 'w.sen-church-alleged-assassination-plots 84: ?'
-            - 'w.beschloss-crisis-years 376: 2'
-            - 'w.schoultz-that-infernal-little-cuban 194: 2'
-        base:
-          c: dd4dc9e3
-          rows:
-            - 'w.sen-church-alleged-assassination-plots 84: ?'
-            - 'w.beschloss-crisis-years 376: 2'
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-18.china-leadership
     when: Apr. 18
     date: '1962-04-18'

@@ -20229,38 +20229,8 @@ entries:
         - 'w.pfeiffer-official-history-of-the III, 212–13: 2'
         - 'w.pfeiffer-official-history-of-the III, 212–15, 214 n.11: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
+        - 'w.schoultz-that-infernal-little-cuban 117: 1'
     tags: [a:place:miami, a:polity:cu]
-    conflict:
-      - field: src
-        ours:
-          c: 4273d837
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d232: 1'
-            - 'w.pfeiffer-official-history-of-the III, 214 and 214 n.11: 1'
-            - 'w.pfeiffer-official-history-of-the III, 212–13: 2'
-            - 'w.pfeiffer-official-history-of-the III, 212–15, 214 n.11: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
-        theirs:
-          c: 4273d837
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d232: 1'
-            - 'w.pfeiffer-official-history-of-the III, 214 and 214 n.11: ?'
-            - 'w.pfeiffer-official-history-of-the III, 212–13: 2'
-            - 'w.pfeiffer-official-history-of-the III, 212–15, 214 n.11: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
-            - 'w.schoultz-that-infernal-little-cuban 117: 1'
-        base:
-          c: 4273d837
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d232: 1'
-            - 'w.pfeiffer-official-history-of-the III, 214 and 214 n.11: ?'
-            - 'w.pfeiffer-official-history-of-the III, 212–13: 2'
-            - 'w.pfeiffer-official-history-of-the III, 212–15, 214 n.11: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 3'
-        from: git merge lists/cal/196005.yaml
   - id: cal.1960-05-17.georgia
     when: May 17
     date: '1960-05-17'
@@ -36930,7 +36900,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 304; [[w.ddf-1960]], II, no. 18, 61 n.2. Check: the day. Check: [FRUS 1958–60, VI, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v06/d523) has the American refiners told to run Soviet crude by the National Bank, by letter from Guevara, and gives no tonnage. Names: Castro.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 304; [[w.ddf-1960]], II, no. 18, 61 n.2; [[w.schoultz-that-infernal-little-cuban]], 114. Check: the day. Check: [FRUS 1958–60, VI, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v06/d523) has the American refiners told to run Soviet crude by the National Bank, by letter from Guevara, and gives no tonnage. Names: Castro.'
     src:
       c: 27ada8e7
       rows:
@@ -36938,12 +36908,6 @@ entries:
         - 'w.ddf-1960 II, no. 18, 61 n.2: 2'
         - 'w.schoultz-that-infernal-little-cuban 114: 3'
     tags: [name:castro-fidel, a:polity:cu, a:polity:ussr, a:place:havana]
-    conflict:
-      - field: n
-        ours: '[[w.fursenko-khrushchevs-cold-war]], 304; [[w.ddf-1960]], II, no. 18, 61 n.2. Check: the day. Check: [FRUS 1958–60, VI, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v06/d523) has the American refiners told to run Soviet crude by the National Bank, by letter from Guevara, and gives no tonnage. Names: Castro.'
-        theirs: '[[w.fursenko-khrushchevs-cold-war]], 304; [[w.ddf-1960]], II, no. 18, 61 n.2. [[w.schoultz-that-infernal-little-cuban]], 114. Check: the day. Check: [FRUS 1958–60, VI, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v06/d523) (May 31) has the American refiners told to run Soviet crude by the National Bank, by letter from Guevara, and gives no tonnage. Names: Castro.'
-        base: '[[w.fursenko-khrushchevs-cold-war]], 304; [[w.ddf-1960]], II, no. 18, 61 n.2. Check: the day. Check: [FRUS 1958–60, VI, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v06/d523) (May 31) has the American refiners told to run Soviet crude by the National Bank, by letter from Guevara, and gives no tonnage. Names: Castro.'
-        from: git merge lists/cal/196005.yaml
   - id: cal.1960-05.elections-1960-primaries
     when: May, before the West Virginia primary
     date: 1960-05

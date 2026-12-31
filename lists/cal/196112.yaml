@@ -726,41 +726,11 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
         - 'w.fursenko-one-hell-of-a 151: 1'
         - 'w.friedman-shadow-cold-war 61: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
-        - 'w.ddf-1962 II, no. 156, 427: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 4, 5'
+        - 'w.ddf-1962 II, no. 156, 427: 1, 4, 5'
         - 'w.beschloss-crisis-years 374: 3'
+        - 'w.schoultz-that-infernal-little-cuban 174: 4'
     tags: [name:castro-fidel, name:eisenhower-dwight-d, a:polity:cu, a:polity:us]
-    conflict:
-      - field: src
-        ours:
-          c: c8a828ab
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
-            - 'w.fursenko-one-hell-of-a 151: 1'
-            - 'w.friedman-shadow-cold-war 61: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
-            - 'w.ddf-1962 II, no. 156, 427: 1, 2'
-            - 'w.beschloss-crisis-years 374: 3'
-        theirs:
-          c: c8a828ab
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
-            - 'w.fursenko-one-hell-of-a 151: 1'
-            - 'w.friedman-shadow-cold-war 61: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 4, 5'
-            - 'w.ddf-1962 II, no. 156, 427: 1, 4, 5'
-            - 'w.beschloss-crisis-years 374: 3'
-            - 'w.schoultz-that-infernal-little-cuban 174: 4'
-        base:
-          c: c8a828ab
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
-            - 'w.fursenko-one-hell-of-a 151: 1'
-            - 'w.friedman-shadow-cold-war 61: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
-            - 'w.ddf-1962 II, no. 156, 427: 1, 2'
-            - 'w.beschloss-crisis-years 374: 3'
-        from: git merge lists/cal/196112.yaml
     variants:
       - field: date
         value: '1961-12-01'
