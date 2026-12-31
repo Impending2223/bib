@@ -3,6 +3,7 @@
 The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their order: `notes/reading-orders-2026-12-30.md`, "The thirteenth session". Branch `claude/readings-13-from-2026-12-30`.
 
 - **Dec. 30, 2026, afternoon:** set up. No reader started, nothing read. The Drive answers here, and the copies of works 1 to 3 are fetched. The first reader starts after 5 p.m. Pacific.
+- **HOLD, Dec. 30, 4:22 p.m. Pacific:** merge no branch into this one, `main` and the queue branch included, until the queue session writes again (about an hour). Git's line merges of `sources/witnesses/*.yaml` slid fields between rows; a row-by-row driver is coming. This goes before the merge step in the 5:12 p.m. resume; the readers start on time from the tree as it is. On the word: merge `origin/main` (Lüthi and the patch check will be in it), run `./bib setup` once, then merge new reading.
 - **Rules:** `origin/main` at d53a9350f merged on Dec. 30 (C25 and the briefs on naming the part each older source supports; L2 on citing *Cankao xiaoxi* and FBIS; Zubok; the new C10, C16, C27, C31, the reader's brief, S14 and S17). In `tools/readrun/assign.py` leave `hist` off: its line on glosses is older than C16 [89cb], and an assignment has only the brief's fields (S12).
 - **Running:** nothing.
 - **To resume:** nothing.
