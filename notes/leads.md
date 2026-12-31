@@ -8562,3 +8562,258 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## LeoGrande and Kornbluh, Back Channel to Cuba (Dec. 31, 2026; notes/book-checks/leograndea-sonnet.md, leograndeb-sonnet.md, leograndec-sonnet.md)
+
+- Hershberg, "The United States, Brazil, and the Cuban Missile Crisis, 1962," parts 1 and 2 (*Journal of Cold War Studies*, 2004): the Brazilian channel. Not read.
+- John Bigger, *Negotiator* (2006), and Pérez-Cisneros et al., *After the Bay of Pigs* (2007): Donovan's papers on the prisoner talks. Not read.
+- National Security Archive, Cuba Collection: the Chase memoranda, the Howard and Vallejo papers, Attwood's chronology; the Chase and Stevenson memoranda of Mar.-July 1964 (also DDRS), `cal.1964-03-07.cuba` to `cal.1964-07-07.cuba`. Not read.
+- Jean Daniel, "Unofficial Envoy," *New Republic*, Dec. 14, 1963, and his *New York Times* article of Dec. 11, 1963; Julio A. Amoedo, "Negotiating with Fidel Castro," *New Leader*, Apr. 27, 1964. Not read.
+- FRUS 1961-63, XI, doc. 387, B. K. Smith's record, day not given (`cal.1963-12-09.cuba`); docs. 383, 385, 386 (the Dec. 2 meeting on Cuba, Chase's Dec. 4 memorandum, the Standing Group of Dec. 13; `cal.1963-12-02`). Not read.
+- Howard's filmed interview with Castro (Rasky, *Nobody Swings on Sunday*, 107), not held (`cal.1964-02-13.cuba`).
+- Castro's "dagger at our throat," "early on" (LeoGrande and Kornbluh, 406): no year on the page; wants a dated source.
+- FRUS 1964-68, XXXII, doc. 276 n.2: State's telegram 61 of July 9, 1964, on the Castro interview. Not read.
+- FRUS 1964-68, XXXII, doc. 324 notes: Drew Pearson's column of July 18, 1968, Oliver's statement of Mar. 15, the Gould approach of Aug. 6. Not read.
+
+## FRUS June 26-30, 1964 (frus-1964-06-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1964-06-10-sonnet.md)
+
+### Foreign
+
+- FRUS 1964-68, XXXII, doc. 383 (with doc. 384 n.2, Georgetown telegram 440): whether the abortive Canadian attempt at a PPP-PNC coalition has a Canadian record; `cal.1964-06-27.latin-america-british-guiana-2`.
+- XII, doc. 156: the Portuguese dossier on the Angolan rebels that Garin asks after is not identified; `cal.1964-06-30.portugal`.
+
+### National
+
+- XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
+- XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
+
+## From the reader of Freedman, *Kennedy's Wars* (the third session, Dec. 31, 2026)
+
+- FRUS 1961–63, XXII, docs. 87–122: Taiwan in 1962 (the return to the mainland, Kennedy and Chiang). Not read whole; worth a reader's job.
+
+## Beschloss, Mayday, pp. 1-296 (Dec. 31, 2026; notes/book-checks/maydaya-sonnet.md, maydayb-sonnet.md, maydayc-sonnet.md)
+
+- `cal.1960-06-07.intelligence` and `cal.1960-06-11.soviet-union-u2-2` rest on notes; the Economist's text page (about 157) is inferred from note order: check the page.
+- A May 1960 letter of Eisenhower to Macmillan and de Gaulle on detente (page not fixed) and Eisenhower to Macmillan on the test ban, Mar. 18, 1960 (p. 7 notes).
+- The test-ban, "splendid exit" and 1960-campaign entries of pp. 6-7 are dated by the book's context only.
+- French intelligence's use of U-2 photographs (p. 276): no date; look in the Pedlow history.
+- The Barbara Powers quotation stands in `cal.1960-08.soviet-union-u2-3`; the plate caption's words are also expected from pp. 297-406 (`cal.1960-08.soviet-union-u2-6`): combine if one.
+- Short titles in witness rows not expanded ("DFR", "Trial"): see the bibliography, PDF p. 496 on. No source is named for the Soviet media of May 16 (p. 291) or the Garde Républicaine salute (p. 276).
+
+## Beschloss, Mayday, pp. 297-406 (Dec. 31, 2026; notes/book-checks/maydayd-sonnet.md, maydaye-sonnet.md)
+
+- By-work edges' pages and word labels were set by hand from the notes: a second reader should spot-check the page each note item falls on. Several periodical witness rows carry only the title and date the note prints.
+- `cal.1960.soviet-union-u2-9` (Sulzberger, p. 335; his p. 699) and `cal.1960-06.soviet-union-u2-5` (p. 356; his p. 678) stand as two talks of Allen Dulles: settle from Sulzberger.
+- `cal.1960-07-23.elections-1960-rockefeller-7` (Eisenhower calls Nixon) may be the 12:30 call of `-rockefeller-6` (Nixon calls): marked `perhaps`.
+- No source is named by the notes for the Macmillan ejection seat (p. 369), Peking in April 1960 (p. 376) or Thompson's hypothesis (p. 375).
+- p. 325: Khrushchev scrapped the army reduction within a year (`cal.1961-07-08.berlin-and-vienna-2`).
+- pp. 335-336: the Red River Dave song of the Powers trial.
+
+## Li and Xia, Mao and the Sino-Soviet Split, chapters 1-3 (Dec. 30, 2026; notes/book-checks/lixiaa-sonnet.md, lixiab-sonnet.md, lixiac-sonnet.md)
+
+
+China and the Soviet Union
+
+- Li and Xia cite Tokyo News, Mar. 13, 1960, and the Times, Apr. 17, 1960 (n.25) for the Soviet offence at the printing of Kang Sheng's speech, which neither date can plainly bear; read both (cal.1960-02-06.soviet-union-2).
+- Peng Zhen's report of Feb. 3, 1961, and Chen Yi's of Jan. 5, 1961 (Jilin Provincial Archives 1/1-17/249), not held (cal.1961-02-03, cal.1961-01-05).
+- Kozlov's draft report of July 13, 1960 (RGANI f. 2, op. 1, d. 458), not held: it would date and settle the Bucharest particulars (cal.1960-07-13).
+
+Foreign
+
+- The Polish, Bulgarian, Czechoslovak and Hungarian records Li and Xia cite (CFMA 109-02311-01 and others, nn. 46-53) are not held; `cal.1961.poland`, `cal.1962-03.czechoslovakia`.
+- The day of the Northeast Bureau circular's distribution and of the Sixth Foreign Affairs Work Conference (November 1962) from a source held.
+- Soviet and Chinese accounts differ on the Yining riot (May 25 or 29, 1962): `cal.1962-05-25.china-leadership`; Li Danhui, in *Beijing yu Mosike* (2002), 480-509, not held.
+
+Records named in the notes, not reached
+
+- The Chinese memoranda of Mao's talks with foreign guests (Mao Zedong yu waibin tanhua jilu huibian; nn.12, 26, 37–43, 92), for the talks of 1964 told here by year only (cal.1964.china-mao-foreign-4, cal.1964-09.china-moscow, cal.1964.china-mao-foreign).
+- Provincial archive files (Jilin 1/19–1/243; Ili 11/1/29 and 11/1/129; Fujian 101/12/120; Guangxi X1/35/116; nn.6, 9, 11, 18, 21, 28) for the days of the reports and the Third Front definition.
+- The CFMA files of nn.95–118, 139, 142, 146, for the Moscow visit and Chervonenko's calls.
+
+A day or date no source read gives
+
+- The days of Xie Fuzhi's northeastern tour (cal.1963.china-border-war), the Soviet-Mongolian agreement (cal.1963-07.mongolia), Zeng Yongquan's purge (cal.1966.china-center).
+
+## Li and Xia, Mao and the Sino-Soviet Split, chapters 4-6 and epilogue (Dec. 31, 2026; notes/book-checks/lixiad-sonnet.md, lixiae-sonnet.md, lixiaf-sonnet.md)
+
+Chapter 4
+
+Foreign
+- Soviet embassy and ministry reports on Vietnam named only in the notes (AVPRF f. 079; p. 133 n.9, p. 134 n.10): Oct. 17, 1960, Dec. 22, 1961, Sept. 23, 1963, Oct. 17, 1961, not held; `cal.1960.vietnam-hanoi`.
+- Records of Mao's talks with the Japanese and Indonesian parties (1961-64), not held: the days and hours of the entries dated by the chapter's notes.
+- The Chinese Embassy's telegrams from Hanoi of Oct. and Nov. 1964 (CFMA 109-03518-06, 106-01161-03), not held: the day of each response to Khrushchev's fall.
+
+Chapter 5
+
+Records named in the notes, not reached
+
+- The Chinese memoranda of Mao's talks with foreign guests (Mao Zedong yu waibin tanhua jilu huibian; nn.2, 52, 54, 113, 114, 117, 131, 135–138), for the talks of 1964–68 told here from the book alone.
+- AVPRF and CFMA memoranda of 1965 (nn.34, 37–39, 49, 59, 64, 66, 67, 89), for hours and exact words.
+- Jilin and Changchun files (nn.31, 32, 40, 42, 45, 65, 70, 77, 134), for the days of the circulars and speeches.
+- CIA studies, ESAU 17 and 23 and EASU 34–36, and the Japanese-relations report (nn.2, 12, 55, 118).
+- CPSU Presidium resolutions and minutes of January 1965 (nn.15–17) and Brezhnev's plenum report of Dec. 12, 1966 (n.116).
+
+Items the book does not date
+
+- p. 215: the chairman of the Indonesian Peace Supporters tells Pravda's editor that Asia and Africa stand with China (n.108).
+- n.119: a Xinhua delegation's report on Latin America; n.100: an AVPRF file cited through Friedman.
+
+Chapter 6 and epilogue
+
+Records named in the notes, not reached
+
+- Xie Fuzhi's northeastern report of Sept. 25, 1963 (251 n.81; Jilin Provincial Archives, 1/19-1/243), which could date cal.1963.china-border-war.
+- The KGB report of Dec. 24, 1966 on Soviet broadcasting (237 n.23): its figures.
+- Jiang Jieshi's diary, Oct. 24 and 26, 1968 (the Hoover Institution), on the Louis contacts (n.51).
+- The other archival documents of the chapter's notes (RGANI, AVPRF, provincial archives), registered as witnesses, not held.
+
+A day or date no source read gives
+
+- The day of Kosygin's speech on the Seven-Year Plan at the 23rd Congress (284).
+
+## Schoultz, That Infernal Little Cuban Republic, pp. 106-240 (Dec. 30, 2026; notes/book-checks/schoultza-sonnet.md to schoultzd-sonnet.md)
+
+- The notes' archival items (Eisenhower Library folders, RG59, FO371, AWF) are registered as not held and left behind "To check:".
+- cal.1960-12-06.cuba-34: which of the two quotations (the "amorphous mass"; "full-stomach psychology") the Embassy despatch of Dec. 6 holds (p. 113 n.10).
+- cal.1960-06-30.cuba-9 and nearby: the Delaware representative is not named (p. 123); Congressional Record, June 30, 1960, 15227-48.
+- Hawkins's words that the Cuban pilots may lack the motivation are in FRUS 1961-63, X, doc. 9 (to Esterline, Jan. 4, 1961); the book gives them as the CIA's briefing of Rusk (p. 160, n.57; mSupp doc. 236). Compare the two. cal.1961-01-04.cuba-bay-of-pigs.
+- Barnes's "very firm" words (p. 154): read mSupp doc. 244 against cal.1961-03-01.cuba-bay-of-pigs-4.
+- The day of Esterline's daily warnings on air control (cal.1961.cuba-bay-of-pigs-25) and of Schlesinger's remark on cancelling the expedition: not dated in the book.
+- When Dulles wrote "My Answer to the Bay of Pigs": Vandenbroucke, *Diplomatic History* 8 (1984).
+- Canadian embassy report of Apr. 27 (p. 165): registered apart from the Apr. 26 report already held; compare.
+- cal.1961-06-30.cuba-5: Schlesinger's lunch with Matthews; the Herbert Matthews Papers (Columbia), Box 27.
+- cal.1961-06-03.cuba and cal.1961-04.cuba-8: the Bowles diary beyond the lines quoted, and the day of the April entry; Bowles Papers (Yale), Boxes 392.
+- cal.1963-04-03.cuba-2 and cal.1963-11-12.cuba-2: the Cuba memoranda of 1963; Gordon Chase Papers, Box 1.
+- cal.1962-08-08.cuba, cal.1962-09-27.cuba, cal.1962-10-16.cuba-4, cal.1963-03-19.cuba-3: the Mongoose and sabotage papers quoted here only in part; FRUS 1961-63, X-XII, microfiche supplement.
+- cal.1963.cuba-18: Crimmins's (May 10, 1989) and Summ's (Mar. 5, 1993) oral histories; Association for Diplomatic Studies and Training.
+- Lyndon Johnson Library files (National Security File, Cuba; the State Department's Administrative History, ch. 6) and Declassified Documents Reference System items (notes 6, 27, 45, 54, 61, 64, 90); New York Times of Feb. 19 and July 6, 1964, and Nov. 17, 1965; Senate Foreign Relations executive sessions, XVII (1965).
+- Joseph B. Smith, *Portrait of a Cold Warrior* (1976), 384; Domínguez, *To Make a World Safe for Revolution*, 117, 188-89; Lambie on the blockade and on Leyland; García, *Havana USA*, 136-37.
+
+## FRUS of July 1962, list 5 (frus-1962-07-5, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-5-sonnet.md)
+
+### National
+
+- Home's note to Rusk of July 15, 1962 (`cal.1962-07-15.testing-2`), told from Rusk's reply only: Presidential Correspondence, Lot 66 D 204.
+
+### Foreign
+
+- "Crawford (acting as successor to Sir Roger Stevens)" (FRUS XX, doc. 259; `cal.1962-07-17.congo-10`): the given name is not given; the Foreign Office List.
+- Porter, chargé at Vienna (FRUS XXIII, doc. 53; `cal.1962-07-17.burma`): the given name; the Foreign Service List.
+- The Bolivian confidential letter, the "Wise Men" report and the Tannenbaum report (FRUS X-XII, microfiche supp., doc. 9; `cal.1962-07-19.latin-america-bolivia`): the document gives no dates for them; not read.
+- Telegram 232 to New Delhi, July 21, 1962 (FRUS XIX, doc. 156 n.3), its text not read.
+
+## FRUS July 22-24, 1962 (frus-1962-07-7, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-7-sonnet.md)
+
+### National
+
+- Kennedy's news conference of July 23, 1962: the answers other than the Congo one (Peru, Ecuador, Berlin, test ban, economy) not read here; 1962 Pub. Papers.
+- XXIII, doc. 458, sections II and III (the Honolulu staff discussion and working meeting; `cal.1962-07-23.thailand`): no copy in the run; the printed volume.
+- The paratroopers, Pope release and tin memoranda cited by the documents (`cal.1962-07-20.west-new-guinea-3`, `cal.1962-07-24.malaya-2`): registered as unread witnesses.
+
+## FRUS July 25-26, 1962 (frus-1962-07-8, Sonnet reader; notes/book-checks/frus-1962-07-8-sonnet.md)
+
+### Foreign
+
+- The 1.8 million francs' recipient and the cryptonyms of FRUS 1964-68, XXIII, doc. 118 (`cal.1962-07-24.congo-7`) are not declassified; identity to be sought in later releases.
+
+## FRUS July 27-28, 1962 (frus-1962-07-9, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-9-sonnet.md)
+
+### Foreign
+
+- MacDonald's talk with Chen Yi (FRUS XXII, doc. 145; `cal.1962-07-19.china-leadership-14`): no Chinese record of its substance read.
+- Haya de la Torre's memorandum to Loeb (FRUS XII, doc. 422; `cal.1962-07-24.latin-america-peru-2`): the Spanish original not read.
+
+### National
+
+- FRUS XXIV, docs. 412 and 415: the passages on the CIA's dealings with Souvanna are undeclassified (`cal.1962-07-27.laos`, `cal.1962-07-28.laos-2`).
+- The Aug. 15 and Aug. 31 answers to NSAM 174 (`cal.1962-08-15.testing`, `cal.1962-08-31.testing-2`): not read; Department of State, S/S-NSC Files, Lot 72 D 316.
+
+## FRUS July 29-31, 1962 (frus-1962-07-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-10-sonnet.md)
+
+### National
+
+- The McNamara and Haworth memoranda for the July 30 meeting with Kennedy (`cal.1962-07-30.testing-6`): Kennedy Library, NSF, ACDA, Disarmament, General, 7/29-31/62.
+- McCone's memorandum of Aug. 2 on that meeting: the FRUS supplement, or CIA, Meetings with President.
+- Generals Rodenhauser and Breitweiser of Northrup's account (`cal.1962-07-27.testing-14`): full names not given.
+
+### Foreign
+
+- González del Solar of the Inter-American Bank's Paris office (`cal.1962-07-31.foreign-aid-3`): given name not given.
+- Colonels Vinh, Thanh, Huyen, Khien, Thong, Tranh and Lt. Col. Dung of the July 18 Gia Long meeting: full names not given.
+
+## FRUS documents of Mar. 6-7, 1962 (notes/book-checks/frus-1962-03-3-sonnet.md)
+
+- Iran: Holmes to Talbot, Mar. 4, and airgram 241, Mar. 5 (FRUS 1961-63, XVII, doc. 207 n.3 and text), not read.
+- Costa Rica: Orlich's memorandum to Telles, Feb. 15 (FRUS 1961-63, X-XII supp., doc. 75), not printed.
+- Lord Hood's talk: the extract of Ormsby-Gore's Mar. 1 letter to Rusk (attachment B to VII, doc. 145), printed with doc. 142.
+- FRUS 1961-63, XV, docs. 1-2 and the Geneva memoranda of Mar. 12-26 (cited by V, docs. 169 and 171), not read.
+
+## FRUS documents of Mar. 8-9, 1962 (notes/book-checks/frus-1962-03-4-sonnet.md)
+
+- The Baguio chiefs of mission conference record, Mar. 10-11 (State, Conference Files, Lot 65 D 533, CF 2056): `cal.1962-03-10.vietnam`.
+- Hilsman's memorandum to Harriman of Mar. 30, 1962 (Library of Congress, Harriman Papers): the July 1961 approval, `cal.1961-07.taiwan`.
+- Debré's interview of Feb. 26 and Doty's article in The New York Times of Feb. 27: `cal.1962-02-26.france`.
+- Documents on Disarmament, 1961, for the May and June 1961 treaty amendments: `cal.1961-05.testing-3`.
+
+## FRUS documents of Mar. 13-14, 1962 (frus-1962-03-6, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-6-sonnet.md)
+
+- The July 23, 1960, briefing papers on Cuba and pp. 6-7 of the "Briefing Paper on Cuba" (FRUS 1961-63, X-XII microfiche supp., doc. 281): not identified with any entry.
+- Documents on Disarmament, 1962, I and II, for Rusk's statements of Mar. 15 and 27 and the committee's papers (VII, doc. 153).
+- United States-Vietnam Relations, Book 11, 467-469: NSAM 131 (cal.1962-03-13.defense).
+
+## FRUS documents of notes/frus-reading/1962-03-7.tsv (frus-1962-03-7, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-7-sonnet.md)
+
+### Foreign
+
+- cal.1962-03-12.vietnam: the memorandum of the Diem conversation, RG 84, FRC 67 A 677, 361.1 (not held).
+- cal.1962-03-14.taiwan: Clough's memorandum of both talks, 793.00/3-1462, and despatch 355 (not held).
+- cal.1962-03-15.testing-16: Disto 35, 700.5611/3-1662 (not held).
+
+## Cankao xiaoxi, Apr. 6-7, 1960 (ckxx-1960-04-06, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-06-sonnet.md)
+
+- St. Louis Post-Dispatch, Mar. 17, 1960: J. M. Roberts's survey of free Asia; the State Department survey it reports.
+- San Francisco Chronicle, Feb. 22, 1960: the China article.
+- U.S. News & World Report: Mar. 21 (Guinea), Mar. 28 (buying habits), and the West Germany piece reported Apr. 4.
+- Les Échos, Feb. 26; Afrique Nouvelle, Mar. 2; Vorwärts, Mar. 4; Ta Kung Pao (Hong Kong), Mar. 27; Daily Herald, Mar. 17 (Labour's aims statement).
+- The Times and Daily Telegraph, Apr. 4-5, on de Gaulle's visit.
+- Nhân Dân and Thời Mới, Mar. 30, on China's aid protocol.
+- Renmin ribao: Shi Xiangsheng's article on urban communes, as AFP reports it, Apr. 4.
+- House Appropriations Committee hearing: Parsons's testimony on Burma, published about Apr. 5.
+
+## FRUS documents of Mar. 17-20, 1962 (frus-1962-03-8, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-8-sonnet.md)
+
+### Foreign
+- cal.1962-03-19.defense: the stockpile committee's recommendation of Mar. 2 (IX, doc. 349 n.2) and the storage policies of April 1961 (n.6), both not found; Kennedy Library, National Security Files, Kaysen Series.
+- cal.1962-03-16.vietnam-pacification-7: the Hickey-Donnell report (II, doc. 116 n.2), not found.
+
+## FRUS documents of Mar. 21-22, 1962 (frus-1962-03-9, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-9-sonnet.md)
+
+- XXII, doc. 353 n.4: the agreement on the first and second GARIOA installments (14 UST 202), only the treaty cite printed: `cal.1962-09-11.japan`.
+- XXIV, doc. 313: when Felt told Sarit and Phoumi that no military support would follow a broken cease-fire; the memorandum of Phoumi's talk with Forrestal and Sullivan: `cal.1962-03-21.laos-6`.
+- XIII, doc. 299: Kennedy's letter to Fanfani, not found by the editors: `cal.1962-03-09.italy`.
+- II, doc. 124: the full record of the Honolulu conference (RG 84, Saigon Embassy Files); its summary is II, doc. 125: `cal.1962-03-21.vietnam-3`.
+- VIII, doc. 74: the Yarborough report on Colombia and the Army report on Latin American cold war programs: `cal.1962-03-22.defense`.
+
+## Cankao xiaoxi, Apr. 8 and 9, 1960 (ckxx-1960-04-08, merged Dec. 31, 2026)
+
+- cal.1960-04-07.europe-and-the-alliance-france and its parts: de Gaulle at Westminster Hall. *Cankao xiaoxi* of Apr. 9, p. 3 gives 两千万 (20 million) for the people in misery; the calendar has two billion from the French text, which stands.
+- The F-106 flight (cal.1960-03-23.defense-air): printed as 30 hours 17 minutes over 2,500 miles; a U.S. record would settle it.
+- *Newsweek*, Feb. 15, 1960 (cal.1960-02-15.china-agriculture-irrigation), and *The Times*, Apr. 4 (cal.1960-04-04.cuba): the originals are the primary witnesses and were not read.
+- The works Griffin was to see (枢地, cal.1960-04-05.taiwan-2) and the Jakarta woman sentenced (陈振宝, cal.1960-04-05.overseas-chinese-3): the names.
+- The Jakarta paper *Borba* quotes (社会使节报, cal.1960-04-03.yugoslavia-3): the name.
+- cal.1960-04-06.nepal-2: the Speaker, 克·普·乌帕德亚亚 (tagged `name:k-p-upadhyaya`): the person, from a Nepali or Indian record.
+
+## Cankao xiaoxi, Apr. 10 and 12, 1960 (ckxx-1960-04-10, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-10-sonnet.md)
+
+- cal.1960-03-31.hong-kong: the *Wen Wei Po* item (Apr. 12, p. 4) breaks off on the site, followed by a stray sentence of the Italy item; a page image would give the rest.
+- Names printed only in characters: 阿滇 (cal.1960-04-07.malaya), 盖耳 (cal.1960-04-09.defense-sea), 玛丽亚摩伦诺 (cal.1960-03-17.jobs-and-wages-farm-workers), 路易斯·维格 (cal.1960-03-11.latin-america-2), 哈里·西奇罗夫斯基 (cal.1960-04-02.austria, entered as Harry Sichrowsky).
+- Originals not read: *Time and Tide*, Apr. 2; *Business Week*, Mar. 5; *I. F. Stone's Weekly*, Apr. 4; *The New York Times*, Apr. 6; the *Foreign Affairs* articles of Bowles and Stevenson; the Loyalty Day proclamation; the Sukarno–Tito and Nasser–Nehru communiqués.
+- cal.1960-04-07.malaya, cal.1960-04-07.iraq-2, cal.1960-04-09.philippines: Parsons (2nd Field Regiment, Royal Artillery), Jawahiri and Brig. Gen. Molina, named by surname only; no people row.
+
+## Cankao xiaoxi, Apr. 13 and 14, 1960 (ckxx-1960-04-13, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-13-sonnet.md)
+
+- Names the paper gives only in Chinese, each under a Check in its entry: the Cuban ambassador at Cairo, Japan's vice-consul at Singapore, Iraq's first ambassador to China, the chairman of the Iraqi-Chinese Friendship Association, the Iraqi railways' general, the Philippine press secretary, the British doctor on the contraceptive pill.
+- The Apr. 3 Chinese note on the boundary: the printed note is the primary witness of the PTI and Lok Sabha accounts.
+- The State Department's "Background of Heads of Government Conferences 1960": the publication itself.
+- Basil Davidson (*Guardian*, Apr. 8), Michael Edwardes (*Guardian*, Mar. 19) and James Cameron (*News Chronicle*, Mar. 29): the originals.
+- AFP's referendum in Cameroon on Apr. 26: the date needs a record.

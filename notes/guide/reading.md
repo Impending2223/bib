@@ -160,7 +160,7 @@ The old letter parts. The build still labels the parts of `c` A, B, C, split at 
 
 The registry (C30): `tools/bib/witnesses.py` (schema and check [witnesses]); the memo, `notes/extensions/memos/witnesses.md`. A witness is anything that supports or disputes a claim, a print, edition or translation of one included. Works are witnesses (their cards). A documentary collection (FRUS, JMZW, *Current Documents*) is the print of each document it prints.
 
-The rows: `sources/witnesses/<year of its date>.yaml` (`undated.yaml` without one). Fields: `id` (`x.<date>.<slug>`, permanent); `what` (as the note gives it); `kind`, `date`, `where`; `agent` (whose account); `made` (contemporaneous, or later and when); `form`; `knows` (for each claim, whether firsthand); `from` (upstream edges); `open` (why a root ends: closed archive, not found, not held, none known); `copies` (a copy the series has: the daybook's FRUS document, the Papers' item, the recording); `read`. Describe each witness as it gives itself, nothing graded.
+The rows: `sources/witnesses/<year of its date>.yaml` (`undated.yaml` without one). Fields: `id` (`x.<date>.<slug>`, permanent); `what`; `kind`, `date`, `where`; `agent` (whose account); `made` (contemporaneous, or later and when); `form`; `knows` (for each claim, whether firsthand); `from` (upstream edges); `open` (why a root ends: closed archive, not found, not held, none known); `copies` (a copy the series has: the daybook's FRUS document, the Papers' item, the recording); `read`. Describe each witness as it gives itself, nothing graded.
 
 New witnesses go to `inbox/witnesses/<your patch name>.yaml`, never the shared year files; the merger folds them in (`tools/witnesses/fold.py`). Look first: grep the year's file by date and words; find a FRUS document by its `copies`. A witness already there takes your edge, never a second row. Near matches: `notes/witnesses-near-matches.md`.
 
@@ -256,7 +256,7 @@ What a report tells (C5, "A report") includes a survey made, an office or confer
 
 A report the Center forwards is an act of the body that made it, and a unit, told whether or not the volume prints it. With a date of its own, it is entered on that day; without one, "By" the Center's day, with "Check: the day". The Center's forwarding is its own entry; its line names the report and points to it. The report's text, where unprinted, stays behind "To check:" in the report's own entry.
 
-A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest and names the parts.
+A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest, and what those entries tell it says briefly in a plain sentence about the event ("They also take up cotton and Mexico's economy."), never by a pointer to our entries: "Told apart: ...", "In parts: ...", "Parts: ..." and the like are refused.
 
 Settled cases (C1, C7, C8):
 - Talks on separate days during one visit are separate entries, one a day. A part shares its sitting's day.

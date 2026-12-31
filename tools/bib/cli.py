@@ -969,7 +969,7 @@ def cmd_claims(series, a):
             continue
         e = hit[2]
         print(f"# {eid}   map: {'by a reader' if e.get('src') else 'mechanical' if claims.mechanical(e) else 'none'}"
-              + ("" if not e.get("src") or e["src"].get("c") == claims.chash(e.get("c")) else "   STALE"))
+              + ("" if not e.get("src") or claims.current(e["src"], e.get("c")) else "   STALE"))
         us = claims.units(e.get("c") or "")
         if e.get("cuts"):                 # the parts, each with its number; the units' letters beside, as labels
             from . import cuts

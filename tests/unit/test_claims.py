@@ -110,3 +110,12 @@ def test_chash(c, want):
 def test_item_key_url_with_parentheses():
     assert claims.item_key("[UN Res. 232](https://undocs.org/S/RES/232(1966))") == \
         ("url", "https://undocs.org/S/RES/232(1966)")
+
+
+def test_a_hash_of_digits_read_as_a_number_is_current(monkeypatch):
+    import yaml
+    from tools.bib import claims
+    for h in ("95878082", "01234567", "05375181"):
+        monkeypatch.setattr(claims, "chash", lambda c, h=h: h)
+        assert claims.current(yaml.safe_load(f"c: {h}"), "x") and claims.current({"c": h}, "x")
+        assert not claims.current({"c": 7}, "x")

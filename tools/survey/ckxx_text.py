@@ -9,7 +9,9 @@ The upload is not done here.
 
 STYLE (keep it):
  0. It fetches nothing since Dec. 30, 2026: the site disallows Anthropic's agents by name (robots.txt) and answers
-    scripts with a bot check. It only cleans pages already in SCRATCH/pages (saved by hand, as DATE-P.html).
+    scripts with a bot check. It only cleans pages already in SCRATCH/pages (saved by hand, as DATE-P.html or, as a
+    browser saves a whole page, DATE-P.mht: of that the text/html part is read). `clean(saved(f))` reads a page of the
+    site's *Renmin ribao* too.
  1. Pages stay in SCRATCH only, never the repository (which is public). An
     issue whose page 1 the site lacks (404), and a later page it lacks, are listed in the file's head as not on the
     site; any other failure is listed apart and the run ends with status 1: run it again.
@@ -22,6 +24,7 @@ STYLE (keep it):
 import argparse
 import calendar
 import datetime
+import email
 import html
 import os
 import re
@@ -32,10 +35,21 @@ URL = "https://cn.govopendata.com/cankaoxiaoxi/{}/{}/"
 
 def fetch(date, p, d):
     """The page's saved file, or why there is none."""
-    f = os.path.join(d, "pages", f"{date}-{p}.html")
-    if not os.path.exists(f):
-        return None, "not saved"
-    return f, "200"
+    for kind in ("html", "mht", "mhtml"):
+        f = os.path.join(d, "pages", f"{date}-{p}.{kind}")
+        if os.path.exists(f):
+            return f, "200"
+    return None, "not saved"
+
+
+def saved(f):
+    """A saved page's HTML: the file, or the first text/html part of a .mht."""
+    with open(f, "rb") as fh:
+        b = fh.read()
+    if f.endswith((".mht", ".mhtml")):
+        part = next(x for x in email.message_from_bytes(b).walk() if x.get_content_type() == "text/html")
+        b = part.get_payload(decode=True)
+    return b.decode("utf-8", "replace")
 
 
 def clean(t):
@@ -85,8 +99,7 @@ def main(argv=None):
                     continue
                 bad.append(f"{date} p. {p} ({code})")
                 continue
-            with open(f, encoding="utf-8", errors="replace") as fh:
-                items, n = clean(fh.read())
+            items, n = clean(saved(f))
             if len(items) != n:
                 print(f"{date} p. {p}: {len(items)} of {n} headlines found")
             body.append(f"\n##### {date} p. {p} ({n} items)\n" +

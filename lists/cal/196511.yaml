@@ -681,7 +681,7 @@ entries:
     src:
       c: f49efc5a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 762: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 762: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 484: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 67: 1'
     tags: [name:zhou-enlai, polity:prc, polity:cl, a:polity:prc]
@@ -698,7 +698,7 @@ entries:
     src:
       c: 4ce31e45
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 762: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 762: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 484: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 66: 1'
     tags: [name:zhou-enlai, polity:prc, polity:np, a:polity:np, a:polity:prc, a:polity:bu, a:polity:pk, a:polity:af, a:polity:mn]
@@ -715,7 +715,7 @@ entries:
     src:
       c: f9b0535f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 762: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 762: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 484: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 66: 1'
     tags: [name:zhou-enlai, polity:prc, polity:sy, name:hilal-raslan, a:polity:sy, a:place:algiers]
@@ -938,7 +938,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=567: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=565: 1, 2'
-        - 'w.johnson-white-house-diary 334–35: ?'
+        - 'w.johnson-white-house-diary 334–35: 1, 2'
         - 'w.obrien-no-final-victories 202–03: 1'
     tags: [name:johnson-lyndon-b, name:obrien-lawrence-f, name:gronouski-john-a, a:place:hye, a:polity:pl]
     variants:
@@ -1458,7 +1458,7 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-vol xxvi: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Nov. 4, 1965: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: 1'
         - 'w.gaulle-discours-et-messages-vol 401–03: 2'
     tags: [name:de-gaulle-charles]
     aliases: [cal.1965-11-04.elections-1965]
@@ -1890,14 +1890,45 @@ entries:
     c: 'Brezhnev''s callers, reported: Akhundov (Baku), Demichev, Rakhmatov (Barvikha), Kulakov, Dudorov, Panyushkin, Matskevich, N. G. Ignatov, Ovezov (Ashkhabad) and Klimushev.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 84 (Nov. 5). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 84 (2016). Names: Brezhnev, Akhundov, Demichev, Rakhmatov, Kulakov, Dudorov, Panyushkin, Matskevich, N. G. Ignatov, Ovezov, Klimushev.'
     tags: [polity:ussr, name:brezhnev-leonid, name:akhundov, name:demichev-pyotr-n, name:m-r-rakhmatov, name:kulakov, name:n-p-dudorov, name:panyushkin, name:matskevich-vladimir-v, name:ignatov-nikolai-g, name:ovezov, name:v-ya-klimushev, vis:only:ussr, ok:fields-place, a:place:baku, a:place:barvikha]
+  - id: cal.1965-11-05.china-foreign
+    when: Nov. 5
+    date: '1965-11-05'
+    thread: china-foreign
+    also: [soviet-union, vietnam-hanoi]
+    c: China replies that Moscow alone is to blame for the delay and "made trouble out of nothing" for anti-China propaganda. Why, it asks, not send Soviet freighters, and the warships promised Vietnam in February, straight to its harbors, as ships of all nations go? The only difference, it says, is that the Soviets fear the United States and will not use their own ships.
+    n: '[[w.danhui-1959-1973]], 208, 211. Made public: [[w.danhui-1959-1973]], 208 (2018).'
+    tags: [polity:prc, polity:ussr, ok:fields-place, a:polity:prc, a:place:moscow, a:polity:us]
+  - id: cal.1965-11-05.cuba
+    when: Nov. 5
+    date: '1965-11-05'
+    place: havana
+    thread: cuba
+    also: [immigration]
+    c: 'Raúl Roa, Cuba''s foreign minister, asks Stadelhofer, by Bowdler''s morning report to the White House, "for us to bail them out of their problem": the stranded boats and refugees.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 107. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Department of State, Office of the Historian, Research Memorandum No. 1230, May 20, 1980, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 107 n.95). Names: Roa, Stadelhofer, Bowdler.'
+    tags: [name:roa-y-garcia-raul, name:stadelhofer-emil-a, name:bowdler-william-g, a:polity:cu]
   - id: cal.1965-11-06.cuba
     when: Nov. 6
     date: '1965-11-06'
     place: havana
     thread: cuba
     also: [immigration]
-    c: 'Cuban refugees. Notes exchanged through the Swiss Embassy in Havana set procedures for Cubans to come to the United States. Johnson: "those who seek refuge here will find it." The airlift from Varadero to Miami begins Dec. 1 (Check). Nov. 18, a task force on the program''s burden on Miami.'
-    n: Statement by the President on the Agreement Covering Movement of Cuban Refugees to the United States, [1965 Pub. Papers 1101](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575) (Nov. 6, 1965); Letter Establishing a Task Force on the Impact of the Cuban Refugee Program, [1965 Pub. Papers 1119](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593) (Nov. 18, 1965). See [[cal.1965-09-28.cuba]].
+    c: 'Cuban refugees.{5} Notes exchanged through the Swiss Embassy in Havana set procedures for Cubans to come to the United States.{6} Johnson: "those who seek refuge here will find it."{7} The airlift from Varadero to Miami begins Dec. 1 (Check).{3} Nov. 18, a task force on the program''s burden on Miami.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+    n: Statement by the President on the Agreement Covering Movement of Cuban Refugees to the United States, [1965 Pub. Papers 1101](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575) (Nov. 6, 1965); Letter Establishing a Task Force on the Impact of the Cuban Refugee Program, [1965 Pub. Papers 1119](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593) (Nov. 18, 1965). [[w.leogrande-back-channel-to-cuba]], 107 (the agreement and the airlift); [[w.schoultz-that-infernal-little-cuban]], 238. See [[cal.1965-09-28.cuba]].
+    src:
+      c: 9912bcd2
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=575: 5, 6, 7, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=593: 5, 6, 7, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 238: 3'
+        - 'w.leogrande-back-channel-to-cuba 107: 6, 3'
     tags: [name:johnson-lyndon-b, a:place:havana, a:polity:us, a:place:miami, a:polity:ch]
     time_range:
       - 1965-11-06T14:00Z
@@ -1916,7 +1947,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d292: 1, 2'
         - 'w.califano-triumph-and-tragedy-of 100: 2'
-        - 'w.bernstein-guns-or-butter 362: ?'
+        - 'w.bernstein-guns-or-butter 362: 2'
     tags: [name:ellington-buford, name:ackley-gardner, name:mcnamara-robert-s]
     time_range:
       - 1965-11-06T14:00Z
@@ -2074,8 +2105,8 @@ entries:
     src:
       c: 30fcd573
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 762–63: ?'
-        - 'w.yang-shangkun-riji II, 685: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 762–63: 1'
+        - 'w.yang-shangkun-riji II, 685: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 627–28: 2'
         - 'w.zhu-de-nianpu-xinbian III, 1942: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 447: 4'
@@ -2090,10 +2121,10 @@ entries:
     follows:
       - cal.1965-11-06.china-leadership
       - cal.1965-11-06.china-leadership-10
-    c: Zhou attends the reception given by the Soviet ambassador Rabin for the October Revolution anniversary.
+    c: Zhou attends the reception given by the Soviet ambassador Lapin for the October Revolution anniversary.
     n: '[[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 6, 1965; evening; Beijing); [[w.yang-shangkun-riji]], II, 685 (Nov. 6, 1965; the Soviet embassy''s reception for the 48th anniversary of the October Revolution, 5:30 to 7 p.m., Zhou, Chen Yi and Peng Zhen there; Yang there; the mood good; the words: 5时半到7时，去苏联大使馆参加十月革命48周年纪念会); [[w.chen-yi-nianpu]], 1132 (Nov. 6, 1965, evening, the embassy; Chen Yi speaks at Lapin''s 拉宾 banquet on the October Revolution''s meaning; the American imperialists near the end of their road; the friendship of the Chinese and Soviet peoples unbreakable). The order: after [[cal.1965-11-06.china-leadership]], [[w.yang-shangkun-riji]], II, 685 (the diary''s order of sentences, the weakest basis: the Politburo, then the reception from 5:30). The order: after [[cal.1965-11-06.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 1132, its order on the page). Names: Zhou Enlai.'
     src:
-      c: ac13b5d3
+      c: f6b3f67a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 485: all'
         - 'w.yang-shangkun-riji II, 685: ?'
@@ -2271,6 +2302,14 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 85 (Nov. 6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 85 (2016). Names: Brezhnev.'
     tags: [polity:ussr, polity:cl, name:brezhnev-leonid, vis:only:ussr+cl, a:polity:cl]
     time_zone: Europe/Moscow
+  - id: cal.1965-11-06.soviet-union
+    when: Nov. 6
+    date: '1965-11-06'
+    thread: soviet-union
+    also: [china-foreign, vietnam-hanoi]
+    c: 'Lapin and Zhao Yimin, deputy head of China''s International Liaison Department, on the transit. Zhao: China wants more weapons to reach Vietnam by land or sea, not by land alone. China lets planes bringing wounded or dead Soviet experts from Hanoi cross without five days'' notice; Moscow takes this well.'
+    n: '[[w.danhui-1959-1973]], 205, 211. Made public: [[w.danhui-1959-1973]], 205 (2018). Names: Lapin, Zhao Yimin.'
+    tags: [polity:prc, polity:ussr, name:lapin-sergei-g, name:zhao-yimin, ok:fields-place, a:polity:prc, a:place:hanoi, a:place:moscow]
   - id: cal.1965-11-07.vietnam-order-of-battle
     when: Nov. 7
     date: '1965-11-07'
@@ -2572,14 +2611,15 @@ entries:
     place: guangdong
     thread: china-zhou-foreign
     also: [vietnam-hanoi, soviet-union, china-foreign]
-    c: 'Guangdong. Zhou to Hồ Chí Minh on the purpose of Soviet aid to Vietnam: to isolate China; to improve Soviet–U.S. relations; to subvert and sabotage, making trouble in China and perhaps in Vietnam.'
-    n: 'Zhou Enlai with Hồ Chí Minh, Guangdong, Nov. 8, 1965, [[w.77-conversations-between-chinese]], [88 n.135](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=86) (the editors'' note to doc. 14, quoting the talk; no city, hour or record named). [[w.khoo-collateral-damage]], 34 (Zhou to Hồ Chí Minh in Guangdong, Nov. 8). Made public: [[w.zhou-enlai-waijiao-huodong]] (1993). To check: Zhou Enlai with Hồ Chí Minh, Nov. 8, 1965, the record not named (quoted by [[w.77-conversations-between-chinese]], 88 n.135); [[w.zhou-enlai-waijiao-huodong]] (Nov. 8, 1965); [[w.77-conversations-between-chinese]], 93 (cited by [[w.khoo-collateral-damage]], 34 n.176). See [[cal.1965-10-06.china-leadership]], [[cal.1965-11-07.china-leadership]] (Zhou at Guangzhou, Nov. 7–8). Names: Zhou Enlai, Hồ Chí Minh. Check: the page of [[w.zhou-enlai-waijiao-huodong]] for Nov. 8, 1965, and whether it names the meeting; if not, Made public: [[w.77-conversations-between-chinese]], 88 n.135 (1998).'
+    c: 'Guangdong. Zhou to Hồ Chí Minh on the purpose of Soviet aid to Vietnam: to isolate China;{1} to improve Soviet–U.S. relations;{2} to subvert and sabotage, making trouble in China and perhaps in Vietnam.{3}'
+    n: 'Zhou Enlai with Hồ Chí Minh, Guangdong, Nov. 8, 1965, [[w.77-conversations-between-chinese]], [88 n.135](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=86) (the editors'' note to doc. 14, quoting the talk; no city, hour or record named). [[w.khoo-collateral-damage]], 34 (Zhou to Hồ Chí Minh in Guangdong, Nov. 8); [[w.danhui-1959-1973]], 201. Made public: [[w.zhou-enlai-waijiao-huodong]] (1993). To check: Zhou Enlai with Hồ Chí Minh, Nov. 8, 1965, the record not named (quoted by [[w.77-conversations-between-chinese]], 88 n.135); [[w.zhou-enlai-waijiao-huodong]] (Nov. 8, 1965); [[w.77-conversations-between-chinese]], 93 (cited by [[w.khoo-collateral-damage]], 34 n.176). See [[cal.1965-10-06.china-leadership]], [[cal.1965-11-07.china-leadership]] (Zhou at Guangzhou, Nov. 7–8). Names: Zhou Enlai, Hồ Chí Minh. Check: the page of [[w.zhou-enlai-waijiao-huodong]] for Nov. 8, 1965, and whether it names the meeting; if not, Made public: [[w.77-conversations-between-chinese]], 88 n.135 (1998).'
     src:
       c: 3f0325ec
       rows:
-        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=86: all'
-        - 'via x.1965-11-08.zhou-enlai-and-ho-chi-minh-guangdong: all'
-        - 'w.khoo-collateral-damage 34: ?'
+        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=86: 1, 2, 3'
+        - 'via x.1965-11-08.zhou-enlai-and-ho-chi-minh-guangdong: 1, 2, 3'
+        - 'w.khoo-collateral-damage 34: 1'
+        - 'w.danhui-1959-1973 201: 1, 2, 3'
     tags: [name:zhou-enlai, name:ho-chi-minh, polity:prc, polity:drv, vis:only:prc+drv, a:place:guangdong, a:polity:prc, a:polity:ussr]
   - id: cal.1965-11-08.china-leadership-2
     when: Nov. 8
@@ -3019,7 +3059,7 @@ entries:
     date: '1965-11-10'
     thread: economy
     c: Alcoa and the other aluminum makers rescind their price rise.{1}
-    n: '[FRUS 1964–68, IX, doc. 300](https://history.state.gov/historicaldocuments/frus1964-68v09/d300) (Ackley, Nov. 13). [[w.califano-triumph-and-tragedy-of]], 100–01 (McNamara''s press briefing: "act of industrial statesmanship"); [[w.bernstein-guns-or-butter]], 362. See [[cal.1965-11-06.economy]].'
+    n: '[FRUS 1964–68, IX, doc. 300](https://history.state.gov/historicaldocuments/frus1964-68v09/d300). [[w.califano-triumph-and-tragedy-of]], 100–01 (McNamara''s press briefing: "act of industrial statesmanship"); [[w.bernstein-guns-or-butter]], 362. See [[cal.1965-11-06.economy]].'
     src:
       c: 1b16cb06
       rows:
@@ -3087,7 +3127,7 @@ entries:
     date: '1965-11-10'
     thread: king
     c: Hoover to the Atlanta office, commending its "thought and imagination ... looking toward the possible exploitation of highly sensitive information recently obtained concerning the personal life of subject [King]."{1} James Harrison, SCLC's bookkeeper, the FBI's informant inside it.{2}
-    n: '[[w.branch-at-canaans-edge]], 369. To check: Director to SAC, Atlanta, Nov. 10, 1965, FBI file 100-106670-2025 (cited by [[w.branch-at-canaans-edge]], 369); [[w.garrow-fbi-and-martin-luther]], 178 (cited by [[w.branch-at-canaans-edge]], 369). Made public: Check. Check: the day of Harrison''s recruitment. Names: Hoover, Martin Luther King.'
+    n: '[[w.branch-at-canaans-edge]], 369. Check: [[w.garrow-fbi-and-martin-luther]], 174–75, has Harrison recruited in early October 1965. To check: Director to SAC, Atlanta, Nov. 10, 1965, FBI file 100-106670-2025 (cited by [[w.branch-at-canaans-edge]], 369); [[w.garrow-fbi-and-martin-luther]], 178 (cited by [[w.branch-at-canaans-edge]], 369). Made public: Check. Check: the day of Harrison''s recruitment. Names: Hoover, Martin Luther King.'
     src:
       c: 3431253f
       rows:
@@ -3237,14 +3277,14 @@ entries:
         - 'w.liu-jixian-ye-jianying-nianpu II, 932: ?'
         - 'w.chen-yun-nianpu-xiuding III, 150–51: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1942: ?'
-        - 'w.peng-dehuai-nianpu 792: ?'
+        - 'w.peng-dehuai-nianpu 792: 1'
         - 'w.teiwes-tragedy-of-lin-biao 209: ?'
         - 'w.dikotter-cultural-revolution 48: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 447: 4'
         - 'w.qian-xiangli-lishi-de-bianju 413–14: 5'
         - 'w.qian-xiangli-lishi-de-bianju 414–15, 526 and n.18: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.137: ?'
-        - 'w.luthi-sino-soviet-split 194: ?'
+        - 'w.luthi-sino-soviet-split 194: 2'
     gloss:
       title: Commentary
       text:
@@ -3278,17 +3318,17 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 447 n.102a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 447 n.102b: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 447 n.102c: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 74: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 445: ?'
-        - 'w.jian-zhou-enlai 532: ?'
-        - 'w.dikotter-cultural-revolution 45, 48: ?'
+        - 'w.mao-zedong-zhuan VI, ch. 74: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 445: 1'
+        - 'w.jian-zhou-enlai 532: 1'
+        - 'w.dikotter-cultural-revolution 45, 48: 1'
         - 'w.pu-weihua-zalan-jiu-shijie 21: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1942: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1942: 1'
         - 'w.teiwes-tragedy-of-lin-biao 209: ?'
-        - 'w.zhisui-private-life-of-chairman 433: ?'
+        - 'w.zhisui-private-life-of-chairman 433: 1'
         - 'w.zhisui-private-life-of-chairman 433–34: 2'
         - 'w.zhisui-mao-zedong-siren-yisheng 428 n.1: 1'
-        - 'w.kang-sheng-nianpu 294 n.1321: ?'
+        - 'w.kang-sheng-nianpu 294 n.1321: 1'
     gloss:
       title: Commentary
       text:
@@ -3305,10 +3345,10 @@ entries:
     src:
       c: a453935e
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 763: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 763: 1'
         - 'w.zhou-enlai-waijiao-huodong 485: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 68: 1'
-        - 'w.jian-zhou-enlai 528–29: ?'
+        - 'w.jian-zhou-enlai 528–29: 1, 2'
         - 'via x.1965-11-11.zhou-chen-yi-second-conversation-yi-chu-yon: ?'
         - 'w.jian-zhou-enlai 528–29, 529 nn.41, 44: 2'
     tags: [name:zhou-enlai, polity:prc, polity:dprk, vis:only:prc+dprk, name:ri-ju-yon, name:chen-yi, name:sukarno, ok:note-substance, a:polity:dprk, a:polity:id]
@@ -3497,6 +3537,14 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 85–86 (Nov. 10). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 85–86 (2016). Names: Brezhnev.'
     tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
     time_zone: Europe/Moscow
+  - id: cal.1965-11-10.china-propaganda
+    when: Nov. 10
+    date: '1965-11-10'
+    thread: china-propaganda
+    also: [soviet-union, china-polemic]
+    c: '*Renmin ribao* prints anti-China speeches of the new Soviet leaders and their followers since the March meeting.'
+    n: '[[w.danhui-1959-1973]], 198, 198 n.29.'
+    tags: [polity:prc, polity:ussr, ok:fields-place]
   - id: cal.1965-11-11.europe-and-the-alliance
     when: Nov. 11
     date: '1965-11-11'
@@ -3515,7 +3563,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Nov. 11, 1965: 1, 2, 3, 4'
         - 'w.gaulle-discours-et-messages-vol 427 n.1: 1, 2, 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d553: 5'
-        - 'w.ddf-1962 I, no. 43, 108 n.3: ?'
+        - 'w.ddf-1962 I, no. 43, 108 n.3: 2'
     tags: [name:smith-ian-douglas, name:rusk-dean, name:johnson-lyndon-b, name:wilson-harold, polity:zm, a:polity:rh, a:polity:uk, a:polity:fr, a:place:washington, a:polity:us, a:polity:zm]
     short: Rhodesia
   - id: cal.1965-11-11.vietnam-pause
@@ -4234,6 +4282,14 @@ entries:
     c: 'Brezhnev''s callers, reported: Rashidov, Lesechko, Vorobyev, N. A. Mel''nikov (a reception set for Nov. 15), Mikoyan, Suslov and Gromyko.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 87 (Nov. 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 87 (2016). Names: Brezhnev, Rashidov, Lesechko, Vorobyev, N. A. Mel''nikov, Mikoyan, Suslov, Gromyko.'
     tags: [polity:ussr, name:brezhnev-leonid, name:rashidov, name:lesechko, name:vorobyev, name:melnikov, name:mikoyan-anastas, name:suslov-mikhail-a, name:gromyko-andrei, vis:only:ussr, ok:fields-place]
+  - id: cal.1965-11-13.cuba
+    when: Nov. 13–24
+    date: '1965-11-13'
+    thread: cuba
+    also: [immigration]
+    c: The United States brings out the 2,000 refugees stranded at Camarioca in chartered vessels; the sealift ends Nov. 24.
+    n: '[FRUS 1964–68, XXXII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v32/d308) (editorial note); [[w.leogrande-back-channel-to-cuba]], 107. Made public: FRUS 1964–68, XXXII (2005). Names: none.'
+    tags: [ok:fields-place, a:polity:us, a:polity:cu]
   - id: cal.1965-11-14.vietnam
     when: Nov. 14–16
     date: '1965-11-14'
@@ -4622,7 +4678,7 @@ entries:
     src:
       c: e85eb628
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 764–65: 3, 5'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 3'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1965-11-15.china-leadership-5
@@ -4638,8 +4694,8 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 22: 1, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 450 n.116: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 450 n.116c: 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 122: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 210: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 122: 2'
+        - 'w.teiwes-tragedy-of-lin-biao 210: 2'
         - 'w.qian-xiangli-lishi-de-bianju 421: 2'
     tags: [polity:prc, name:xiao-xiangrong, name:luo-ruiqing, vis:only:prc, a:place:peking]
     variants:
@@ -5053,6 +5109,17 @@ entries:
     c: Brezhnev speaks with his callers Andropov, Kosygin, Kirilenko, Savinkin, A. M. Markov, Slavsky, Gostev, Gromyko and Alekseyevsky; Kirichenko's call is reported; Mukhitdinov is spoken with.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 87–88 (Nov. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 87–88 (2016). Names: Brezhnev, Andropov, Kosygin, Kirilenko, Savinkin, A. M. Markov, Slavsky, Gostev, Gromyko, Alekseyevsky, Kirichenko, Mukhitdinov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:kosygin-aleksei, name:kirilenko-andrei-p, name:savinkin, name:a-m-markov, name:slavsky, name:b-i-gostev, name:gromyko-andrei, name:alekseevsky, name:kirichenko-aleksei-i, name:mukhitdinov-nuritdin-a, vis:only:ussr, ok:fields-place, name:e-ye-alekseyevsky]
+  - id: cal.1965-11-16.king
+    when: Nov. 16
+    date: '1965-11-16'
+    place: atlanta
+    thread: king
+    also: [intelligence, civil-rights-the-executive]
+    follows:
+      - cal.1965-11.king-3
+    c: The wiretap on SCLC's headquarters hears King tell Walter Fauntroy that he is upset that six particular people have not been invited to the White House conference.
+    n: '[[w.garrow-fbi-and-martin-luther]], 149. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Baumgardner (by Phillips) to Sullivan, "CIRM," Nov. 18, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 279 n.66). Names: King, Walter Fauntroy.'
+    tags: [name:king-martin-luther-jr, name:walter-fauntroy]
   - id: cal.1965-11-17.antisubversion-nc
     when: Nov. 17
     date: '1965-11-17'
@@ -5269,6 +5336,23 @@ entries:
       - 1965-11-17T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965-11-17.latin-america-uruguay
+    when: By Nov. 17
+    date: '1965-11-17'
+    thread: latin-america-uruguay
+    c: A Uruguayan spits in the face of Rusk, visiting after the OAS foreign ministers' meeting at Rio; the *New York Times* prints the picture on page one.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 237. To check: *New York Times*, Nov. 17, 1965, 1, 14, 15 (cited by [[w.schoultz-that-infernal-little-cuban]], 237 n.82). Names: Rusk. Check: the day.'
+    tags: [name:rusk-dean, a:polity:uy]
+  - id: cal.1965-11-17.king
+    when: Nov. 17
+    date: '1965-11-17'
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1964-05.king-4
+    c: An FBI informant claims that Saul Mills, Levison's fund-raising contact, "had been one of the most important persons in the CP" in the early 1940s.
+    n: '[[w.garrow-fbi-and-martin-luther]], 265 n.25. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director, COMINFIL SCLC, Nov. 17, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 265 n.25). Names: Saul Mills, Levison.'
+    tags: [name:saul-mills, name:levison-stanley-d]
   - id: cal.1965-11-18.economy
     when: Nov. 18
     date: '1965-11-18'
@@ -5324,14 +5408,15 @@ entries:
     date: '1965-11-18'
     thread: king
     also: [civil-rights-the-executive]
-    c: 'Baumgardner to Sullivan, on the trouble over King''s nominees to the White House session: "We will continue, as in the past, to furnish the White House derogatory information concerning King''s people who indicate possible association with the White House." Hoover: "Right."'
-    n: '[[w.branch-at-canaans-edge]], 370. To check: Baumgardner to Sullivan, Nov. 18, 1965, FBI file on SCLC (cited by [[w.branch-at-canaans-edge]], 370). Made public: Check. See [[cal.1965-11-12.civil-rights-the-executive]]. Names: Sullivan, Hoover, Martin Luther King.'
+    c: 'Baumgardner to Sullivan, on the trouble over King''s nominees to the White House session: "We will continue, as in the past, to furnish the White House derogatory information concerning King''s people who indicate possible association with the White House." Hoover: "Right."{1} Phillips counts that of six people King named as not invited, four are ones about whom the White House has had derogatory information, and writes that this may be a favorable trend.{2}'
+    n: '[[w.branch-at-canaans-edge]], 370; [[w.garrow-fbi-and-martin-luther]], 149. To check: Baumgardner to Sullivan, Nov. 18, 1965, FBI file on SCLC (cited by [[w.branch-at-canaans-edge]], 370). Made public: Check. See [[cal.1965-11-12.civil-rights-the-executive]]. Names: Sullivan, Hoover, Martin Luther King, Seymour Phillips.'
     src:
-      c: 9918d675
+      c: d6aa40e9
       rows:
-        - 'w.branch-at-canaans-edge 370: all'
-        - 'via w.branch-at-canaans-edge 370 n.we-may-be: all'
-    tags: [name:sullivan-william-c, name:hoover-j-edgar, name:king-martin-luther-jr]
+        - 'w.branch-at-canaans-edge 370: 1'
+        - 'via w.branch-at-canaans-edge 370 n.we-may-be: 1'
+        - 'w.garrow-fbi-and-martin-luther 149: 2'
+    tags: [name:sullivan-william-c, name:hoover-j-edgar, name:king-martin-luther-jr, name:seymour-f-phillips]
     time_range:
       - 1965-11-18T14:00Z
       - 1965-11-18T22:00Z
@@ -5415,8 +5500,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 485: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 69: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 629: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 448–49: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 629: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 448–49: 1'
         - 'w.kang-sheng-nianpu 376: 2'
         - 'w.kang-sheng-nianpu 376: ?'
         - 'via w.kang-sheng-nianpu 376 n.1880: 1, 2'
@@ -6238,7 +6323,7 @@ entries:
     src:
       c: 23e5f37c
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 766: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 766: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 486: 1, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao 71: 1'
     tags: [name:zhou-enlai, polity:prc, polity:tz, vis:only:prc+tz, name:kawawa, name:song-qingling, a:polity:tz, a:polity:prc]
@@ -6432,7 +6517,7 @@ entries:
     thread: united-nations
     also: [foreign-aid]
     c: 'The General Assembly, 98 to 0 with 9 abstaining, the U.S. for, merges the Special Fund and the Expanded Program of Technical Assistance into the UN Development Program, a U.S. objective of long standing: a Governing Council of 37 (14 West European and North American, 19 developing, 3 East European, 1 rotating), after protracted negotiation, the U.S. with reservations. The U.S. representative later: the 1966 pledge up $5 million, $2 million for industrial services, to $65 million, no more than 40 percent of the total; the target $200 million, some $150 million pledged.'
-    n: '[FRUS 1964–68, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v09/d116) (Current Economic Developments, Jan. 4, 1966) (the resolution, 2029 (XX), and the vote, n.4). Check: the day of the U.S. pledge.'
+    n: '[FRUS 1964–68, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v09/d116) (the resolution, 2029 (XX), and the vote, n.4). Check: the day of the U.S. pledge.'
   - id: cal.1965-11-22.cuba
     when: Nov. 22
     date: '1965-11-22'
@@ -6443,7 +6528,7 @@ entries:
     src:
       c: a4d86ef9
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 105: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 105: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 90: 2'
     tags: [name:brezhnev-leonid, name:castro-raul, polity:ussr, vis:only:ussr]
   - id: cal.1965-11-22.civil-rights-the-executive
@@ -7186,7 +7271,7 @@ entries:
     src:
       c: 62dede44
       rows:
-        - 'w.rusk-as-i-saw-it-1990 280: ?'
+        - 'w.rusk-as-i-saw-it-1990 280: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Nov. 25, 1965: all'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d452: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d461: 2'
@@ -8119,6 +8204,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 77: 4, 5'
         - 'w.black-richard-m-nixon 481–82: 4, 5, 3'
         - 'via w.ambrose-nixon II, 77 n.43: 5'
+        - 'via x.1965-11-29.nyt-nixon-1965-11-29: 1, 5'
     tags: [name:nixon-richard-m, name:acheson-dean-g, name:clay-lucius-d, name:conant-james-b, name:dillon-c-douglas, name:george-field, a:place:munich]
     short: Freedom House's statement
   - id: cal.1965-11-28.vietnam-force-levels
@@ -8271,7 +8357,7 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 117: 2, 3'
         - 'via w.yang-jisheng-tiandi-fanfu I, 117 n.27: 2, 3'
         - 'w.peng-zhen-nianpu-1902 IV, 450: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 18: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 18: 3'
         - 'w.qian-xiangli-lishi-de-bianju 416: 2, 4'
     tags: [polity:prc, vis:only:prc, name:peng-zhen, name:zhou-enlai, name:yao-wenyuan, name:mao-zedong, name:deng-tuo, name:wu-han, name:xu-liqun, name:yao-zhen, name:lin-mohan, name:jiang-qing, a:place:peking]
   - id: cal.1965-11-28.china-leadership-9
@@ -8399,7 +8485,7 @@ entries:
     src:
       c: 772a0573
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 768: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 768: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 486: 1'
         - 'w.zhou-enlai-waijiao-huodong 487: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 72–73: 1'
@@ -8429,7 +8515,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 416: ?'
         - 'w.zhisui-private-life-of-chairman 442: ?'
         - 'w.zhisui-mao-zedong-siren-yisheng 427: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 78: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 78: 1'
     tags: [polity:prc, name:peng-zhen, name:yao-wenyuan, name:deng-tuo, name:wu-han, a:place:peking]
     variants:
       - unit: '2'
@@ -8632,14 +8718,15 @@ entries:
     place: new-york-city
     thread: king
     also: [intelligence]
-    c: A microphone goes into King's room at the Americana Hotel, New York, the FBI having learned that day of his visit;{1} it comes out Nov. 30.{2}
-    n: '[[w.sen-church-final-report-book-iii]], 127; [[w.sen-church-final-report-book-ii]], 220 n.59. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Baumgardner to Sullivan, Nov. 29, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127); FBI Director to Attorney General, Dec. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127). Names: King. Check: the report''s text (127) gives "November 9"; the memorandum it quotes, its footnote and its list (120) give Nov. 29.'
+    c: A microphone goes into King's room at the Americana Hotel, New York, the FBI having learned that day of his visit;{1} it comes out Nov. 30.{2} Katzenbach is told the next day that the bug gathered information on the tactics and plans of King's organization and on King's involvement in the Vietnam situation.{3}
+    n: '[[w.sen-church-final-report-book-iii]], 127; [[w.sen-church-final-report-book-ii]], 220 n.59; [[w.garrow-fbi-and-martin-luther]], 149. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Baumgardner to Sullivan, Nov. 29, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127); FBI Director to Attorney General, Dec. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127). Names: King. Check: the report''s text (127) gives "November 9"; the memorandum it quotes, its footnote and its list (120) give Nov. 29.'
     src:
-      c: d62dd3a0
+      c: 53e1c090
       rows:
         - 'w.sen-church-final-report-book-iii 127: 1, 2'
         - 'w.sen-church-final-report-book-ii 220 n.59: 1, 2'
         - 'via w.sen-church-final-report-book-iii 127 n.204: 1'
+        - 'w.garrow-fbi-and-martin-luther 149: 3'
     tags: [name:king-martin-luther-jr, a:place:new-york-city]
   - id: cal.1965-11-29.alabama-5
     when: Nov. 29
@@ -8729,7 +8816,7 @@ entries:
         - 'via x.1965-11-30.mcnamara-to-johnson-nov-30-1965-2: 1, 2'
         - 'w.drea-mcnamara-clifford-and-the-2011 120: 1'
         - 'w.zaroulis-who-spoke-up 67: 4'
-        - 'w.buchanan-greatest-comeback 24: ?'
+        - 'w.buchanan-greatest-comeback 24: 5'
     tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, a:place:ia-drang]
     short: McNamara's 74 battalions
     time_range:
@@ -8995,13 +9082,14 @@ entries:
     place: concepcion
     thread: robert-kennedy
     also: [latin-america]
-    c: Concepción, Chile, the university, though warned the communists will shout him down. Garbage and eggs as he enters; he goes to the communist students to shake hands; one spits in his face.
-    n: '[[w.thomas-robert-kennedy]], 309. To check: *New York Times*, Nov. 12–28, 1965 (cited by [[w.thomas-robert-kennedy]], 458). See [[cal.1965-11-10.robert-kennedy]]. Names: Robert Kennedy. Check: the day.'
+    c: Concepción, Chile, the university, though warned the communists will shout him down. Garbage and eggs as he enters; he goes to the communist students to shake hands; one spits in his face.{1} By the *New York Times*, students "threw eggs, rocks and money," some try to kick him, others spit, others burn a U.S. flag.{2}
+    n: '[[w.thomas-robert-kennedy]], 309; [[w.schoultz-that-infernal-little-cuban]], 237. To check: *New York Times*, Nov. 12–28, 1965 (cited by [[w.thomas-robert-kennedy]], 458). See [[cal.1965-11-10.robert-kennedy]]. Names: Robert Kennedy. Check: the day.'
     src:
-      c: a7ba5689
+      c: bca6b65e
       rows:
-        - 'w.thomas-robert-kennedy 309: all'
-        - 'via w.thomas-robert-kennedy 309 n.rfk-in-south-america: all'
+        - 'w.thomas-robert-kennedy 309: 1'
+        - 'via w.thomas-robert-kennedy 309 n.rfk-in-south-america: 1'
+        - 'w.schoultz-that-infernal-little-cuban 237: 2'
     tags: [name:kennedy-robert-f, a:place:concepcion, a:polity:cl]
   - id: cal.1965-11.robert-kennedy-3
     when: Nov.
@@ -9216,7 +9304,7 @@ entries:
     src:
       c: 6296c4a0
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Nov., mid, 1965: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Nov., mid, 1965: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVIII, 167–68: 1, 3'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 167 n.1: 1, 2, 3'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 168 n.1: 1, 2, 3'
@@ -9236,7 +9324,7 @@ entries:
     src:
       c: 81276b19
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 768: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 768: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 486: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 73: 1'
     tags: [name:zhou-enlai, polity:prc, polity:fr, name:chauvel-jean, a:place:peking, a:polity:prc]
@@ -9259,7 +9347,7 @@ entries:
     src:
       c: 1e3b154a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 768: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 768: 1, 2, 3'
         - 'w.macfarquhar-maos-last-revolution 18–19: 1, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 446–47: 1, 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 447 n.100a: 1, 2, 3'
@@ -9445,10 +9533,10 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 449: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 449 n.112a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 449 n.112b: 1'
-        - 'w.jian-zhou-enlai 531: ?'
+        - 'w.jian-zhou-enlai 531: 2'
         - 'via x.1965-11-30.lin-biao-letter-to-mao-luo-ruiqing: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 27: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 211, 29–30: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 27: 1, 2'
+        - 'w.teiwes-tragedy-of-lin-biao 211, 29–30: 1'
         - 'w.qian-xiangli-lishi-de-bianju 427: 2'
     tags: [polity:prc, name:lin-biao, name:mao-zedong, name:luo-ruiqing, vis:only:prc, name:ye-qun, a:place:suzhou, a:place:hangzhou]
     variants:
@@ -9628,7 +9716,7 @@ entries:
       c: 0fdbe9fe
       rows:
         - 'w.jian-zhou-enlai 527: 1'
-        - 'w.friedman-shadow-cold-war 116: ?'
+        - 'w.friedman-shadow-cold-war 116: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d143: 2'
     tags: [polity:prc, polity:roc, ok:fields-place, a:place:peking, a:place:taipei, a:polity:prc]
   - id: cal.1965-11.indonesia
@@ -10078,7 +10166,7 @@ entries:
     follows:
       - cal.1965-10-22.intelligence
     c: Johnson tentatively approves the alternatives to the Pakistan facilities recommended by Rusk, McNamara and Raborn, but holds the decision until he has talked with Ayub.
-    n: '[FRUS 1964–68, XXII, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v22/d146) (Rostow to Johnson, May 27, 1966). Made public: FRUS 1964–68, XXII (1999). The order: after [[cal.1965-10-22.intelligence]], "In November you tentatively approved a recommendation" ([FRUS 1964–68, XXII, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v22/d146)). Names: Johnson, Rusk, McNamara, Raborn, Ayub Khan.'
+    n: '[FRUS 1964–68, XXII, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v22/d146). Made public: FRUS 1964–68, XXII (1999). The order: after [[cal.1965-10-22.intelligence]], "In November you tentatively approved a recommendation" ([FRUS 1964–68, XXII, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v22/d146)). Names: Johnson, Rusk, McNamara, Raborn, Ayub Khan.'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:raborn-william-f-jr, name:ayub-khan-mohammad, a:polity:pk]
   - id: cal.1965-11.foreign-aid
     when: Nov.
@@ -10226,6 +10314,7 @@ entries:
       rows:
         - 'w.witcover-white-knight 123–24: 1'
         - 'w.black-richard-m-nixon 534 n.: 2'
+        - 'via x.undated.nixon-ppf-box-20-rmw-file-a: 2'
     tags: [name:agnew-spiro-t, name:nixon-richard-m, name:ormsby-s-moore, a:polity:nl]
   - id: cal.1965-11.republican-party-5
     when: Nov. 8
@@ -10336,3 +10425,12 @@ entries:
     c: The Shah presses the United States for more arms credit; a U.S. military survey team is then sent to reassess the threat to Iran.
     n: '[FRUS 1964–68, XXII, doc. 220](https://history.state.gov/historicaldocuments/frus1964-68v22/d220). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi. Check: the day of the survey team.'
     tags: [name:pahlavi-mohammed-reza, a:polity:us, a:polity:ir]
+  - id: cal.1965-11.king-3
+    when: Nov.
+    date: 1965-11
+    place: washington
+    thread: king
+    also: [intelligence, civil-rights-the-executive]
+    c: As planning begins for the White House Conference on Civil Rights, the FBI supplies presidential aides with derogatory information on several advisers of King who want to attend.
+    n: '[[w.garrow-fbi-and-martin-luther]], 149. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Baumgardner (by Phillips) to Sullivan, "CIRM," Nov. 8 and 18, 1965, and Hoover to Watson, Nov. 9, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 279 n.66). Names: King.'
+    tags: [name:king-martin-luther-jr]

@@ -1,0 +1,752 @@
+patch: b18-amb-6-sonnet
+by: b18-amb-6 (Sonnet reader), Dec. 30, 2026
+ops:
+- src:
+    id: cal.1968-02-02.press-and-broadcasting-2
+    base: 79fe533e
+    rows:
+    - 'via x.1968-02-02.nyt-nixon-ambrose-1968-02-02: 1, 2'
+- src:
+    id: cal.1968-03-05.elections-1968-2
+    base: d746ff6b
+    rows:
+    - 'via x.1968-03-06.nyt-nixon-ambrose-1968-03-06: 2, 3'
+- src:
+    id: cal.1968-03-05.elections-1968-nixon-2
+    base: f51e4b68
+    rows:
+    - 'via x.1968-03-06.nyt-nixon-ambrose-1968-03-06: 1'
+- src:
+    id: cal.1968-03-08.elections-1968-nixon
+    base: '28175253'
+    rows:
+    - 'via x.1968-03-11.nyt-nixon-ambrose-1968-03-11: B'
+- src:
+    id: cal.1968-03-31.elections-1968-2
+    base: b77ff730
+    rows:
+    - 'via x.1968-04-02.nyt-nixon-ambrose-1968-04-02: 1, 2'
+- src:
+    id: cal.1968-06-13.elections-1968-4
+    base: bceba744
+    rows:
+    - 'via x.1968-06-15.nyt-nixon-ambrose-1968-06-15: 1'
+- src:
+    id: cal.1968-07-31.elections-1968-miami-6
+    base: c48a88c2
+    rows:
+    - 'via x.1968-08-04.nyt-nixon-ambrose-1968-08-04: 2'
+- to-check:
+    id: cal.1968-03.elections-1968-nixon-7
+    add:
+    - '[[w.eisenhower-pat-nixon]], 238 (cited by [[w.ambrose-nixon]], II, 145 n.27)'
+- to-check:
+    id: cal.1968-03-27.elections-1968-nixon
+    add:
+    - '[[w.safire-before-the-fall]], 47–48 (cited by [[w.ambrose-nixon]], II, 147 n.31)'
+- to-check:
+    id: cal.1968-04.elections-1968-nixon-15
+    add:
+    - '[[w.eisenhower-pat-nixon]], 238 (cited by [[w.ambrose-nixon]], II, 153 n.41)'
+- to-check:
+    id: cal.1968-05.elections-1968-nixon-15
+    add:
+    - '[[w.safire-before-the-fall]], 49–50 (cited by [[w.ambrose-nixon]], II, 155 n.47)'
+- to-check:
+    id: cal.1968-06.elections-1968-nixon-15
+    add:
+    - '[[w.goldwater-goldwater]], 257 (cited by [[w.ambrose-nixon]], II, 160 n.12)'
+- edit:
+    id: cal.1968-03-11.vietnam-205000-5
+    base: c3d4c0aa
+    kind: reword
+    set:
+      c: Johnson, on the eve of the New Hampshire primary, tells Westmoreland, who asks for 206,000 more troops, that at best he could send another 35,000, and is reluctant to do even that.{1}
+      gloss:
+        title: Commentary
+        text:
+        - 'Ambrose (1989): a major factor in Johnson''s decision was the growing strength of the antiwar movement in the United States ([[w.ambrose-nixon]], vol. 2, 144).'
+      src:
+        c: e7ee6c56
+        rows:
+        - 'w.ambrose-nixon vol. 2, 144: 1'
+- edit:
+    id: cal.1968-03-04.vietnam
+    base: cb3ce1dc
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Ambrose (1989): the failings of Thieu''s government were built into the situation, the flow of American money making corruption inevitable ([[w.ambrose-nixon]], vol. 2, 147).'
+- edit:
+    id: cal.1968-07-18.elections-1968
+    base: c756a864
+    kind: correct
+    set:
+      c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness";{7} a cameraman films it.{8} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4} He reads it in a bathrobe in a wheelchair: his "admiration of his personal qualities: his intellect, acuity, decisiveness, warmth, and above all, his integrity"; that he never particularly admired Nixon "a mere misapprehension". Did David and Julie sway him: "I think they tried to." Nixon: it will give his preconvention drive a "great lift."{5} Eisenhower thinks a half-dozen men better qualified for the Presidency than Nixon, none with a chance of the nomination; among the real choices Nixon is far and away his first.{9}'
+      n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller. The half-dozen men thought better qualified are Ambrose''s judgment, not Eisenhower''s word of the day.'
+      src:
+        c: f1e1dc2d
+        rows:
+        - 'w.nixon-rn 307: 1, 2'
+        - 'via w.nixon-rn 307 n.text: 2'
+        - 'w.cq-weekly-report July 26, 1968, 1991: 1, 2'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2189: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 321–22: 7, 8'
+        - 'w.buchanan-greatest-comeback 299: 4'
+        - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 9'
+        - 'via w.ambrose-nixon II, 161 n.14: 7, 5'
+        - 'w.black-richard-m-nixon 532: 7, 8, 4, 5, 3'
+- edit:
+    id: cal.1968-08-01.elections-1968-miami-2
+    base: 7e4ef368
+    kind: correct
+    set:
+      c: 'Nixon''s statement on Vietnam for the Platform Committee, released by Klein, 9:37 a.m., his first major statement on the war since the Paris talks began: "a new strategy," on "the economic, political, diplomatic and psychological fronts," not further escalation; small units, the Viet Cong''s infrastructure, police, intelligence, local forces; "more effectively with fewer men and at less cost."{1} Until an honorable peace the war "must be waged more effectively"; as South Vietnamese are better trained and equipped, American troops "can, and should be phased out."{2} The talks, he says, "impose limits on what a Presidential candidate can responsibly say," since anything said would be taken by Hanoi as the next administration''s possible direction.{3} "The war must be ended", honorably, "consistent with America''s limited aims", no longer calling Vietnam "essential" or "vital" to American strategic interests; "The swift, overwhelming blow that would have been decisive two or three years ago is no longer possible today"; Johnson did "far too little, too late" for the South Vietnamese and "failed in candor at home";{5} negotiators should be free of partisan interference; "searching conversations" with the Soviet Union.{6}'
+      n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2102. [[w.witcover-resurrection-of-richard-nixon]], 325–26; [[w.buchanan-greatest-comeback]], 309, 311 (training the South Vietnamese; American troops to be phased out); [[w.ambrose-nixon]], vol. 2, 167–68. [[w.black-richard-m-nixon]], 534 (the Montauk statement: the war "must be ended"; South Vietnam to take over its defense). Check: Ambrose, vol. 2, 167, has Nixon send the planks to the platform panel on Aug. 3. Names: Nixon, Klein. The war, not the talks, "must be waged more effectively" (Ambrose, 167).'
+      src:
+        c: 8bc51c72
+        rows:
+        - 'w.cq-weekly-report Aug. 9, 1968, 2102: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 325–26: 2, 3'
+        - 'w.buchanan-greatest-comeback 309, 311: ?'
+        - 'w.ambrose-nixon vol. 2, 167–68: 1, 2, 5, 6'
+        - 'w.black-richard-m-nixon 534: ?'
+        - 'via x.1968-08-04.nyt-nixon-ambrose-1968-08-04: 1, 2, 5, 6'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-16
+    base: 55907b45
+    kind: correct
+    set:
+      c: 'Nixon''s acceptance: the voice of "the forgotten Americans—the non-shouters; the non-demonstrators."{1} He reports Mamie Eisenhower: nothing would lift the General more than to win; "let''s win this one for Ike!" Change after "the last five years"; a new Attorney General; "for eight years" Eisenhower kept the nation out of war; Vietnam talks he will not disturb; the closing, a child hearing a train.{2} Nixon''s media men tape the speech''s familiar passages for use in the fall; the promise of "a new Attorney General" draws a thunderous ovation.{3} At 11 p.m., arms spread to waves of applause, Nixon says the difference from 1960 is "We''re going to win"; Eisenhower lies critically ill at Walter Reed, and Mamie Eisenhower says "his heart is with us". He puts ending the war first and offers, "After an era of confrontation", "an era of negotiations with the leaders of Communist China and the Soviet Union".{4} He stresses law and order, names black capitalism, backs civil rights and opposes busing, and gives his "time for change" passage. "Tonight, I see the face of a child", one in "a living nightmare of poverty, neglect, and despair", another hearing a train, whose father had gone to work before finishing the sixth grade and whose Quaker mother wept when he went to war.{5} His teacher, coach, minister, wife and children helped him on; "the dark long night for America is about to end", time to "climb the mountain" to "the dawn of a new day for peace and freedom to the world."{6} "We see cities enveloped in smoke and flame ... We see Americans hating each other; fighting each other; killing each other at home ... Listen to the answer ... the voice of the great majority of Americans, the forgotten Americans ... not racists or sick."{7}'
+      n: '[Address Accepting the Presidential Nomination at the Republican National Convention in Miami Beach, Florida](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-miami) (Aug. 8, 1968). [[w.cq-weekly-report]], Aug. 9, 1968, 2137, 2141 (Ford introduces Nixon 10:48 p.m.; the speech begun 10:53, forty minutes, interrupted by applause 47 times; its text); [[w.white-making-of-the-president-1969]], 254–56 (the acceptance); [[w.zelizer-fierce-urgency-of-now]], 306 (the acceptance: "The long dark night for America is about to end"; the "forgotten Americans"; Agnew chosen); [[w.goldberg-barry-goldwater]], 253 (Nixon praises Goldwater''s "forgotten Americans—the non shouters, the non demonstrators"; Goldberg gives no day). The time is the speech''s, 10:53 to about 11:33 p.m. [[w.witcover-resurrection-of-richard-nixon]], 357–60; [[w.buchanan-greatest-comeback]], 316–17, 336–37 (the close; the forgotten Americans); [[w.ambrose-nixon]], vol. 2, 175–76. [[w.aitken-nixon]], ch. 16 at n.25 (the forgotten Americans; "I see another child" and the closing). [[w.farrell-richard-nixon]], 324, 333, 335, 336 ("the lift of a driving dream"; the forgotten Americans; the acceptance, its text to the close); [[w.black-richard-m-nixon]], 536 (the acceptance at 11 p.m.; "win this one for Ike"); [[w.buchanan-greatest-comeback]], 338. See [[cal.1968-08-08.elections-1968-miami]]. Names: Nixon, Eisenhower, Mamie Eisenhower. The address has the father "go to work before he finished the sixth grade".'
+- edit:
+    id: cal.1968-06.elections-1968-nixon-16
+    base: feb0716d
+    kind: correct
+    set:
+      c: 'In the moratorium Nixon starts on the vice presidency, hinting to favorite sons that they are under serious consideration, to solidify support: Percy, Romney, Daniel Evans, Hatfield, Shafer, Agnew, Rhodes, Lindsay and Representative George Bush are among those who come or are mentioned.'
+      when: June 5–19
+      date: '1968-06-05'
+      n: '[[w.ambrose-nixon]], vol. 2, 157–58. To check: *New York Times*, June 15, 1968, and [[w.witcover-resurrection-of-richard-nixon]], 322 (cited by [[w.ambrose-nixon]], vol. 2, 671 nn.2–3). Names: Nixon, Percy, Romney, Evans, Hatfield, Shafer, Agnew, Rhodes, Lindsay, Bush. The letters to the 300 leaders are [[cal.1968-07.elections-1968-nixon-5]], dated July from [[w.witcover-resurrection-of-richard-nixon]], 322.'
+- cite:
+    id: cal.1968-07.elections-1968-nixon-5
+    item: '[[w.ambrose-nixon]], vol. 2, 158'
+- edit:
+    id: cal.1968-06.elections-1968-nixon-14
+    base: d2bbce45
+    set:
+      when: By June 27
+      date: '1968-06-27'
+      src:
+        c: ee6119d7
+        rows:
+        - 'w.ambrose-nixon vol. 2, 158: all'
+- edit:
+    id: cal.1968-07.elections-1968-wallace-3
+    base: 10fb1020
+    set:
+      when: By July 25
+      date: '1968-07-25'
+      src:
+        c: d8a412ac
+        rows:
+        - 'w.ambrose-nixon vol. 2, 164: all'
+        - 'via x.1968-07-21.nyt-nixon-ambrose-1968-07-21: A'
+        - 'via x.1968-07-25.nyt-nixon-ambrose-1968-07-25: B'
+- check:
+    id: cal.1968-07.elections-1968-wallace-3
+    text: 'Check: which polls; Gallup of June 26–July 1 has Humphrey 40 and Nixon 35, but McCarthy 39 to Nixon''s 36 ([[cal.1968-07-11.opinion]], [[cal.1968-07-12.opinion]]).'
+- check:
+    id: cal.1968-07-16.elections-1968-2
+    text: 'Check: Ambrose, vol. 2, 166, has Nixon fly to Los Angeles on July 21 and stay at Newport Beach.'
+- edit:
+    id: cal.1968-01-16.elections-1968-nixon
+    base: 0ef0d16a
+    set:
+      src:
+        c: ffb84e18
+        rows:
+        - 'w.ambrose-nixon vol. 2, 133: ?'
+        - 'via x.1968-01-16.nixon-to-glenn-davis: A'
+- edit:
+    id: cal.1968-02-01.vietnam
+    base: 63eb9cd2
+    set:
+      src:
+        c: 17d690a9
+        rows:
+        - 'w.branch-at-canaans-edge 682: ?'
+        - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 2, 3'
+        - 'w.bernstein-guns-or-butter 475: 2, 3'
+        - 'w.westmoreland-soldier-reports 328: 1, 2'
+        - 'w.buchanan-greatest-comeback 203: 4'
+        - 'w.ambrose-nixon vol. 2, 134–35: 1, 2, 3, 4, 5'
+- edit:
+    id: cal.1968-02-03.elections-1968-4
+    base: 6004d523
+    set:
+      src:
+        c: b8aafcb7
+        rows:
+        - 'w.white-making-of-the-president-1969 133–34: ?'
+        - 'w.buchanan-greatest-comeback plates after 120, 205–06: 7, 8, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 237: ?'
+        - 'w.ambrose-nixon vol. 2, 139–40: 5, 6, 7, 8, 3, 9, 10'
+        - 'w.aitken-nixon ch. 16 at nn.12, 13: ?'
+        - 'w.black-richard-m-nixon 513: ?'
+- edit:
+    id: cal.1968-02-08.elections-1968
+    base: 771ca9ff
+    set:
+      src:
+        c: cfefda0a
+        rows:
+        - 'w.chester-american-melodrama 289: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 254: 3'
+        - 'w.buchanan-greatest-comeback 291: ?'
+        - 'w.ambrose-nixon vol. 2, 141: 1'
+        - 'w.black-richard-m-nixon 514: ?'
+        - 'w.wicker-one-of-us 292: 4'
+- edit:
+    id: cal.1968-02-08.robert-kennedy
+    base: a5136dd5
+    set:
+      src:
+        c: 5b2555e0
+        rows:
+        - 'w.schlesinger-robert-kennedy-and-his 842–43: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 842 n.2: 1'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt3/pdf/GPO-CRECB-1968-pt3-1-1.pdf#page=69: 1, 2'
+        - 'w.palermo-in-his-own-right 117–24: 1, 2'
+        - 'via w.palermo-in-his-own-right 121 n.19: 1, 2'
+        - 'w.chester-american-melodrama 116–17: 1, 2'
+        - 'w.white-making-of-the-president-1969 9: ?'
+        - 'w.longley-lbjs-1968 66: ?'
+        - 'w.goodwin-remembering-america 485: ?'
+        - 'w.witcover-85-days 48: 1, 2'
+        - 'w.shesol-mutual-contempt 414: 3'
+        - 'w.ambrose-nixon vol. 2, 141: 3'
+        - 'w.wicker-one-of-us 303: 4'
+        - 'w.black-richard-m-nixon 515: 4'
+- edit:
+    id: cal.1968-03-12.elections-1968
+    base: d79ffbfe
+    set:
+      src:
+        c: d8014bb5
+        rows:
+        - 'https://archive.org/details/manualforgeneral41newh/page/n350: 1, 2, 3'
+        - 'w.nixon-rn 299: 1, 2, 3'
+        - 'w.chester-american-melodrama 79: 1, 3'
+        - 'w.white-making-of-the-president-1969 89, 131: 1'
+        - 'w.califano-triumph-and-tragedy-of 265: ?'
+        - 'w.branch-at-canaans-edge 710: ?'
+        - 'via x.1973.powers-thomas-the-warathome-1973: 1, 2, 3'
+        - 'via x.1968-03.transcript-of-nine-lbj-ads-run: 1, 2, 3'
+        - 'w.woods-j-william-fulbright-vietnam 172: 3'
+        - 'w.zelizer-fierce-urgency-of-now 285: ?'
+        - 'w.bernstein-guns-or-butter 484, 507: 1'
+        - 'w.mann-walls-of-jericho 488: 1, 3'
+        - 'w.zaroulis-who-spoke-up 157: ?'
+        - 'w.clifford-counsel-to-the-president-2 502: ?'
+        - 'w.obrien-no-final-victories 221: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 259: 2'
+        - 'w.buchanan-greatest-comeback 217: 6, 7, 8'
+        - 'w.ambrose-nixon vol. 2, 145: 1, 2, 3, 7'
+        - 'w.aitken-nixon ch. 16 at nn.1, 6: ?'
+        - 'w.farrell-richard-nixon 320: 5'
+        - 'via w.ambrose-nixon II, 145 n.25: 3, 7'
+        - 'via x.1968-02.nyt-feb-2-mar-13-1968: 7'
+        - 'via x.1968-03-13.wp-mar-13-1968: 7'
+        - 'w.wicker-one-of-us 304–6: 7, 9'
+        - 'w.black-richard-m-nixon 517: ?'
+- edit:
+    id: cal.1968-03-12.elections-1968-3
+    base: 6efd96cd
+    set:
+      src:
+        c: c68a4d8f
+        rows:
+        - 'w.white-making-of-the-president-1969 147–48: 2, 3'
+        - 'w.ambrose-nixon vol. 2, 150: 1, 4'
+        - 'w.farrell-richard-nixon 634: 5'
+        - 'via x.1968-03-12.white-nixon-interview-mar-12-1968: all'
+- edit:
+    id: cal.1968-03-31.elections-1968
+    base: 21b269e4
+    set:
+      src:
+        c: df7b1a4a
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d168: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'https://catalog.archives.gov/id/192475: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'w.frankum-like-rolling-thunder 59, 61: 1, 3, 8'
+        - 'w.drea-mcnamara-clifford-and-the-2011 190: 5'
+        - 'w.drea-mcnamara-clifford-and-the-2011 225: 1, 2, 8'
+        - 'via w.drea-mcnamara-clifford-and-the-2011 190 n.68c: 5'
+        - 'via w.drea-mcnamara-clifford-and-the-2011 225 n.90a: 1, 2, 8'
+        - 'w.johnson-vantage-point 425–37: 1, 2, 8'
+        - 'w.dallek-flawed-giant 513, 529: 1, 2, 4, 7, 8'
+        - 'w.cosmas-joint-chiefs-of-staff 171–72: 1, 2, 4, 5, 6, 8'
+        - 'via w.cosmas-joint-chiefs-of-staff 172 n.62: 1, 2, 4, 5, 6, 8'
+        - 'w.poole-joint-chiefs-of-staff-2012 59: 2, 5, 8'
+        - 'via w.poole-joint-chiefs-of-staff-2012 59 n.78: 5'
+        - 'w.herring-lbj-and-vietnam 151: 2, 3, 4, 8'
+        - 'w.herring-lbj-and-vietnam 161: 5'
+        - 'w.herring-lbj-and-vietnam 163: 1, 2, 4, 8'
+        - 'via w.herring-lbj-and-vietnam 163 n.38b: 1, 2, 4, 8'
+        - 'w.longley-lbjs-1968 99–101: 1, 2, 8'
+        - 'w.mcpherson-political-education 437–39: 2, 5, 8'
+        - 'w.chester-american-melodrama 4–5: 1, 8'
+        - 'w.clifford-counsel-to-the-president-2 522–24: 1, 8'
+        - 'w.white-making-of-the-president-1969 117–19, 123–24: 3, 8'
+        - 'w.branch-at-canaans-edge 748–49: ?'
+        - 'via x.1968-03-31.new-york-times-march-31-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-2: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'via x.undated.frus-vol-6: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'via x.1968-04-01.new-york-times-april-1-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'via x.1968-04-01.move-called-completely-irrevocable-nyt-april: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'w.berman-lyndon-johnsons-war 200–01: 13'
+        - 'w.shesol-mutual-contempt 435–37: ?'
+        - 'w.kotz-judgment-days 410–11: 1, 8, 10'
+        - 'w.zelizer-fierce-urgency-of-now 293: 1, 11'
+        - 'w.bernstein-guns-or-butter 490–91: ?'
+        - 'via x.1968-03-31.the-presidents-address-mar-31-1968: 8'
+        - 'w.taylor-swords-and-plowshares 391–92: 1, 2, 8'
+        - 'w.mann-walls-of-jericho 488: 1, 8'
+        - 'w.nixon-rn 300: 1, 8'
+        - 'w.zaroulis-who-spoke-up 162: ?'
+        - 'w.rusk-as-i-saw-it-1990 483: ?'
+        - 'w.johnson-white-house-diary 642, 645–46: 1, 8, 9, 10'
+        - 'w.witcover-85-days 128: 8'
+        - 'w.khoo-collateral-damage 39, 41: ?'
+        - 'w.califano-triumph-and-tragedy-of 270: 12'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1968: 8'
+        - 'w.witcover-resurrection-of-richard-nixon 276, 279: 13'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 30, 1968: 13'
+        - 'w.buchanan-greatest-comeback plates after 120, 232: 13'
+        - 'w.hsca-final-report 281: 13'
+        - 'w.ambrose-nixon vol. 2, 149: 2, 4, 8, 13'
+        - 'w.aitken-nixon ch. 16 at n.2: 13'
+        - 'w.farrell-richard-nixon 321: 13'
+        - 'w.black-richard-m-nixon 519: 13'
+- edit:
+    id: cal.1968-03-31.elections-1968-nixon-2
+    base: 983bc8e6
+    set:
+      src:
+        c: b1e6106d
+        rows:
+        - 'w.ambrose-nixon vol. 2, 140: all'
+- edit:
+    id: cal.1968-04-01.elections-1968-nixon
+    base: 2f0cae23
+    set:
+      src:
+        c: b56bfbb8
+        rows:
+        - 'w.ambrose-nixon vol. 2, 151: ?'
+- edit:
+    id: cal.1968-04-04.civil-disorders
+    base: 386377e6
+    set:
+      src:
+        c: e7430291
+        rows:
+        - 'w.cohen-american-pharaoh 452: 1, 2'
+        - 'w.mann-walls-of-jericho 488: 1, 2'
+        - 'w.nixon-rn 301: 1'
+        - 'w.zaroulis-who-spoke-up 164: ?'
+        - 'w.bernstein-guns-or-butter 497: 3'
+        - 'w.witcover-resurrection-of-richard-nixon 286: ?'
+        - 'w.buchanan-greatest-comeback 240: ?'
+        - 'w.ambrose-nixon vol. 2, 150: 1, 2'
+        - 'w.aitken-nixon ch. 16 at n.6: 4'
+        - 'w.farrell-richard-nixon 322: ?'
+        - 'w.black-richard-m-nixon 522: ?'
+- edit:
+    id: cal.1968-04-04.king
+    base: a156256f
+    set:
+      src:
+        c: f9723e9d
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=571: 1, 2, 3, 13, 6'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-ivan-allen-and-lady-bird-johnson-april-5-1968: 1, 2, 3, 13, 6'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/04/05/issue.html: 1, 2, 3, 13, 6'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/04/20/issue.html: 1, 2, 3, 13, 6'
+        - 'https://catalog.archives.gov/id/192476: 1, 2, 3, 13, 6'
+        - 'w.garrow-bearing-the-cross 623–24: 2'
+        - 'via w.garrow-bearing-the-cross 624 n.53: 2'
+        - 'w.longley-lbjs-1968 108–10: 13'
+        - 'w.mcpherson-political-education 364: 13'
+        - 'w.branch-at-canaans-edge 763–67: ?'
+        - 'via x.2005-08-10.int-bernard-lafayette-aug-10-2005: 1, 2, 3, 13, 6'
+        - 'via x.undated.stokes-report: 1, 2, 3, 13, 6'
+        - 'via x.1972.frank-gerold-an-american-death-1972: 1, 2, 3, 13, 6'
+        - 'via x.undated.hearings-house-select-committee-on-assassinations: 1, 2, 3, 13, 6'
+        - 'via x.undated.u-s-department-ofjustice-report-of-4: 1, 2, 3, 13, 6'
+        - 'via x.1989.melanson-philip-h-the-murkin-conspiracy: 1, 2, 3, 13, 6'
+        - 'via x.1976.mcmillan-george-the-making-of-an: 1, 2, 3, 13, 6'
+        - 'via x.1977.raines-my-soul-is-rested: 1, 2, 3, 13, 6'
+        - 'via x.2003.pepper-william-f-an-act-of: 1, 2, 3, 13, 6'
+        - 'via x.1968-06-12.samuel-b-billy-kyles-oral-history-2: 1, 2, 3, 13, 6'
+        - 'via x.undated.baldwin-balm-p306: 1, 2, 3, 13, 6'
+        - 'via x.undated.u-s-department-ofjustice-report-of-5: 1, 2, 3, 13, 6'
+        - 'via x.1996.frady-marshall-jesse-the-life-and: 1, 2, 3, 13, 6'
+        - 'w.kotz-judgment-days 414–15: 1, 3, 13'
+        - 'w.bernstein-guns-or-butter 494–95: ?'
+        - 'w.young-easy-burden 464–66: 1, 2, 3'
+        - 'w.mann-walls-of-jericho 488: 1, 2'
+        - 'w.nixon-rn 301: 1'
+        - 'w.zaroulis-who-spoke-up 163: ?'
+        - 'w.dallek-flawed-giant 533: ?'
+        - 'w.johnson-white-house-diary 647–48: 13'
+        - 'w.witcover-resurrection-of-richard-nixon 285: ?'
+        - 'w.califano-triumph-and-tragedy-of 273–74: 13'
+        - 'w.report-of-the-department 23, 47, 58–59: 1, 2, 3, 13, 6'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Apr. 4, 1968: ?'
+        - 'w.buchanan-greatest-comeback 240: ?'
+        - 'w.hsca-final-report 287, 289: ?'
+        - 'w.hsca-final-report 426: 1, 2, 3, 13, 6, 12'
+        - 'w.ambrose-nixon vol. 2, 150: 1, 2'
+- edit:
+    id: cal.1968-04-09.king
+    base: fb147bac
+    set:
+      src:
+        c: 1075c501
+        rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/04/10/issue.html: 1, 2, 3, 4, 5'
+        - 'w.nixon-rn 301: 1, 4'
+        - 'w.palermo-in-his-own-right 184: 1, 2'
+        - 'w.kabaservice-rule-and-ruin 234: 1, 4, 5'
+        - 'via w.kabaservice-rule-and-ruin 234 n.44: 1, 4, 5'
+        - 'w.kotz-judgment-days 419: 1'
+        - 'w.branch-at-canaans-edge 767: 1, 2, 3, 4, 5'
+        - 'via x.1997.pomerantz-gary-m-where-peachtree-meets: 1, 2, 3, 4, 5'
+        - 'via x.undated.pp-348-49: 1, 2, 3, 4, 5'
+        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2, 3, 4, 5'
+        - 'w.smith-on-his-own-terms 522: 1, 2, 4'
+        - 'w.thomas-robert-kennedy 368: 4'
+        - 'w.young-easy-burden 477–78: 1, 2'
+        - 'w.wofford-of-kennedys-and-kings 201, 203: 2, 4'
+        - 'w.schlesinger-robert-kennedy-and-his 877–78: 1, 4'
+        - 'w.johnson-white-house-diary 656: 3'
+        - 'w.bernstein-guns-or-butter 496: 6'
+        - 'w.wofford-of-kennedys-and-kings 201: 6'
+        - 'w.califano-triumph-and-tragedy-of 282: 7'
+        - 'w.shesol-mutual-contempt 449: 7, 8'
+        - 'w.wofford-of-kennedys-and-kings 203: 9'
+        - 'w.witcover-resurrection-of-richard-nixon 286: 4'
+        - 'w.buchanan-greatest-comeback 240: 9'
+        - 'w.ambrose-nixon vol. 2, 151: 1, 4'
+        - 'w.aitken-nixon ch. 16 at n.16: ?'
+        - 'w.farrell-richard-nixon 322: 10'
+        - 'w.black-richard-m-nixon 523: 10'
+- edit:
+    id: cal.1968-04-19.elections-1968-nixon
+    base: b0441b08
+    set:
+      src:
+        c: abfe6a0c
+        rows:
+        - 'w.witcover-resurrection-of-richard-nixon 289: all'
+        - 'w.ambrose-nixon vol. 2, 151: B'
+        - 'w.black-richard-m-nixon 523: B'
+- edit:
+    id: cal.1968-04-30.elections-1968-2
+    base: 00cafc42
+    set:
+      src:
+        c: 6d17bb5d
+        rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/05/01/issue.html: 1, 2'
+        - 'w.nixon-rn 302: 1, 2'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2187: ?'
+        - 'w.kabaservice-rule-and-ruin 236: 1'
+        - 'w.white-making-of-the-president-1969 232–33: ?'
+        - 'w.califano-triumph-and-tragedy-of 290: ?'
+        - 'w.smith-on-his-own-terms 529: 1'
+        - 'w.dallek-flawed-giant 545: 1'
+        - 'w.witcover-85-days 170: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 291–92: 1, 4, 5'
+        - 'w.buchanan-greatest-comeback 256–57: ?'
+        - 'w.ambrose-nixon vol. 2, 153: 1'
+        - 'w.black-richard-m-nixon 524: ?'
+        - 'w.witcover-white-knight 184: 6'
+- edit:
+    id: cal.1968-04.elections-1968-nixon-14
+    base: 8832706b
+    set:
+      src:
+        c: 0a670306
+        rows:
+        - 'w.ambrose-nixon vol. 2, 152: all'
+- edit:
+    id: cal.1968-04.elections-1968-nixon-15
+    base: 8274fa58
+    set:
+      src:
+        c: b062fef9
+        rows:
+        - 'w.ambrose-nixon vol. 2, 152: all'
+- edit:
+    id: cal.1968-04.elections-1968-nixon-16
+    base: 73c9237e
+    set:
+      src:
+        c: eb524f8e
+        rows:
+        - 'w.ambrose-nixon vol. 2, 152–53: all'
+- edit:
+    id: cal.1968-05-03.vietnam
+    base: d10d002d
+    set:
+      src:
+        c: 81dc2921
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=634: 3, 4, 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d221: 1'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walt-rostow-may-3-1968: 2'
+        - 'w.nguyen-hanois-war 118: 1'
+        - 'via w.nguyen-hanois-war 118 n.27: 1'
+        - 'w.zelizer-taxing-america 275: 5, 6'
+        - 'via w.zelizer-taxing-america 275 n.91a: 5, 6'
+        - 'via w.zelizer-taxing-america 275 n.91b: 5, 6'
+        - 'w.clifford-counsel-to-the-president-2 536: 1, 3'
+        - 'w.califano-triumph-and-tragedy-of 285–86: 5'
+        - 'w.bernstein-guns-or-butter 375: ?'
+        - 'w.dallek-flawed-giant 538: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 2, 1968: ?'
+        - 'w.ambrose-nixon vol. 2, 154: 3'
+        - 'w.black-richard-m-nixon 524: ?'
+- edit:
+    id: cal.1968-05-28.elections-1968
+    base: 0da6ebe6
+    set:
+      src:
+        c: fa3e9a75
+        rows:
+        - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1968/page/n30: 1, 2, 3, 4, 5'
+        - 'w.nixon-rn 303: 1, 3'
+        - 'w.obrien-no-final-victories 242: 5'
+        - 'https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411031/File/document: 1, 2, 3, 4, 5, 6'
+        - 'w.witcover-resurrection-of-richard-nixon 304–05: 7, 8'
+        - 'w.buchanan-greatest-comeback 264: ?'
+        - 'w.ambrose-nixon vol. 2, 155: 3, 5, 6'
+        - 'w.aitken-nixon ch. 16 at n.6: ?'
+        - 'w.black-richard-m-nixon 525: ?'
+        - 'via x.1968-05-29.nyt-nixon-ambrose-1968-05-29: 3, 5, 6'
+- edit:
+    id: cal.1968-05-31.elections-1968
+    base: 0523e531
+    set:
+      src:
+        c: 2553b036
+        rows:
+        - 'w.nixon-rn 304–5: 1, 2, 3'
+        - 'w.cq-weekly-report June 7, 1968, 1382: 1'
+        - 'w.chester-american-melodrama 446–47: 1, 2'
+        - 'w.white-making-of-the-president-1969 137–38: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 310–12: ?'
+        - 'w.ambrose-nixon vol. 2, 155: 1, 2, 3, 4'
+        - 'w.black-richard-m-nixon 526: 4'
+- edit:
+    id: cal.1968-05.elections-1968-nixon-3
+    base: 26f24595
+    set:
+      src:
+        c: 1a4d52d6
+        rows:
+        - 'w.witcover-resurrection-of-richard-nixon 298: 1, 2'
+        - 'w.ambrose-nixon vol. 2, 154: 1'
+- edit:
+    id: cal.1968-05.elections-1968-nixon-5
+    base: f3c6a26b
+    set:
+      src:
+        c: bc9fda84
+        rows:
+        - 'w.witcover-resurrection-of-richard-nixon 296, 299–300: 1, 2'
+        - 'w.buchanan-greatest-comeback 267: 3'
+        - 'w.ambrose-nixon vol. 2, 155: 1, 2'
+        - 'w.black-richard-m-nixon 525: 3'
+        - 'via x.1968-05-29.nyt-nixon-ambrose-1968-05-29: 1'
+- edit:
+    id: cal.1968-06-21.elections-1968-nixon
+    base: 8b498fce
+    set:
+      src:
+        c: 49602d70
+        rows:
+        - 'w.ambrose-nixon vol. 2, 159: all'
+- edit:
+    id: cal.1968-06.elections-1968-nixon-15
+    base: 9d35b16b
+    set:
+      src:
+        c: 3d45f2ce
+        rows:
+        - 'w.ambrose-nixon vol. 2, 160: all'
+        - 'w.black-richard-m-nixon 532: ?'
+- edit:
+    id: cal.1968-07-15.elections-1968
+    base: 06c49228
+    set:
+      src:
+        c: 1fa0ac37
+        rows:
+        - 'w.nixon-rn 307: 3, 4'
+        - 'w.witcover-resurrection-of-richard-nixon 322: ?'
+        - 'w.ambrose-nixon vol. 2, 160: 3, 4, 2'
+        - 'w.black-richard-m-nixon 532: 5'
+        - 'via x.1968-07-15.nixon-to-eisenhower: 2'
+- edit:
+    id: cal.1968-08-07.elections-1968
+    base: 2d03c64f
+    set:
+      src:
+        c: 6aeb5f6d
+        rows:
+        - 'https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968: 1, 3, 10, 11, 5, 6, 7, 8'
+        - 'w.nixon-rn 309–11: 2, 3, 6'
+        - 'w.cq-weekly-report Aug. 9, 1968, 2096, 2098, 2141: 3, 10, 11, 8'
+        - 'w.chester-american-melodrama 458, 465–75: 1'
+        - 'w.kabaservice-rule-and-ruin 242–43: 2, 9'
+        - 'w.white-making-of-the-president-1969 246–47: ?'
+        - 'w.bernstein-guns-or-butter 507–08: ?'
+        - 'w.smith-on-his-own-terms 537: 2'
+        - 'via x.undated.callaway-interview-by-smith: 2'
+        - 'w.goldberg-barry-goldwater 252: 2'
+        - 'w.white-making-of-the-president-1969 246: 12'
+        - 'w.white-making-of-the-president-1969 247: 13'
+        - 'w.witcover-resurrection-of-richard-nixon 294 n., 344, 346–49: 2, 3, 20, 21, 15, 18, 19'
+        - 'w.buchanan-greatest-comeback 216, 309: ?'
+        - 'w.witcover-white-knight 225: 1, 2, 3, 10, 13, 12, 11, 5, 6, 7, 8, 9, 20, 21, 15, 18, 19'
+        - 'w.ambrose-nixon vol. 2, 170: 1, 2, 3, 10, 13, 12, 11, 5, 6, 7, 8, 9, 20, 21, 15, 18, 19'
+        - 'w.aitken-nixon ch. 16 at n.17: ?'
+        - 'w.farrell-richard-nixon 333: 17'
+        - 'via w.ambrose-nixon II, 170 n.31: 2, 19'
+- edit:
+    id: cal.1968-08-07.elections-1968-miami-6
+    base: 745de8e8
+    set:
+      src:
+        c: 291c0171
+        rows:
+        - 'w.cq-weekly-report Aug. 9, 1968, 2096, 2140–41: 1, 2, 3'
+        - 'w.white-making-of-the-president-1969 247–48: ?'
+        - 'w.smith-on-his-own-terms 537: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 345–46: 1, 2, 3, 4, 5, 6'
+        - 'w.witcover-white-knight 224: 1, 2, 3, 4, 5, 6'
+        - 'w.ambrose-nixon vol. 2, 170: 1, 2, 3, 4, 5, 6, 7'
+        - 'via w.ambrose-nixon II, 170 n.31: 5, 7'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami
+    base: 64cb4bbe
+    set:
+      src:
+        c: 657ea627
+        rows:
+        - 'w.nixon-rn 311–14: 2'
+        - 'w.cq-weekly-report Aug. 9, 1968, 2096–97, 2141: 2'
+        - 'w.chester-american-melodrama 490, 493: 1, 2'
+        - 'w.kabaservice-rule-and-ruin 244–45: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 355: 2, 3'
+        - 'w.witcover-white-knight 229–30: 4'
+        - 'w.ambrose-nixon vol. 2, 174: 1, 2, 3'
+        - 'w.aitken-nixon ch. 16 at nn.22, 23: 5'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-15
+    base: 1431f558
+    set:
+      src:
+        c: 9f52b2bb
+        rows:
+        - 'https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968: 1'
+        - 'w.cq-weekly-report Aug. 9, 1968, 2096–97, 2137, 2141: 1'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2190: 1'
+        - 'w.nixon-rn 311–14: 1'
+        - 'w.chester-american-melodrama 490, 493: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 356–57: 2'
+        - 'w.buchanan-greatest-comeback 315: ?'
+        - 'w.witcover-white-knight 231–32: 3'
+        - 'w.ambrose-nixon vol. 2, 175: 1, 2, 3'
+        - 'w.black-richard-m-nixon 536: ?'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-2
+    base: f0b8c2d7
+    set:
+      src:
+        c: ffa04bde
+        rows:
+        - 'w.chester-american-melodrama 484–90: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.white-making-of-the-president-1969 250–53: ?'
+        - 'via x.undated.john-tower-later-account: 4'
+        - 'w.nixon-rn 312–13: 6'
+        - 'w.witcover-resurrection-of-richard-nixon 351–55, 363: 11, 13, 14, 15, 16, 18, 19, 10'
+        - 'w.witcover-white-knight 225–29: 1, 2, 3, 4, 5, 6, 7, 11, 13, 14, 15, 16, 18, 19, 10'
+        - 'w.ambrose-nixon vol. 2, 172: 1, 2, 3, 4, 5, 6, 7, 11, 13, 14, 15, 16, 18, 19, 10'
+        - 'w.black-richard-m-nixon 536: 11, 13, 14, 15, 16, 18, 19, 10, 20, 8, 12, 9, 17'
+        - 'w.buchanan-greatest-comeback 314: 20'
+        - 'via x.undated.finch-interview-ambrose: 14, 16'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-3
+    base: ac876c6c
+    set:
+      src:
+        c: 84c64a77
+        rows:
+        - 'w.cq-weekly-report Aug. 9, 1968, 2096, 2141: 1, 2'
+        - 'w.white-making-of-the-president-1969 248–49: ?'
+        - 'w.smith-on-his-own-terms 538: 2'
+        - 'w.nixon-rn 311: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 349: 6, 8, 9, 4'
+        - 'w.ambrose-nixon vol. 2, 170: 1, 2, 6, 8, 9, 4, 5'
+        - 'w.black-richard-m-nixon 536: 6, 8, 9, 4, 5, 3, 7'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-38
+    base: 94b37ab5
+    set:
+      src:
+        c: b9c0446e
+        rows:
+        - 'w.ambrose-nixon vol. 2, 174–75: all'
+- edit:
+    id: cal.1968-08-08.elections-1968-miami-4
+    base: 9212a692
+    set:
+      src:
+        c: e55d5a07
+        rows:
+        - 'w.cq-weekly-report Aug. 9, 1968, 2097, 2141: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 355–56: 2'
+        - 'w.buchanan-greatest-comeback 314–15: ?'
+        - 'w.witcover-white-knight 230, 238, 266: 3'
+        - 'w.ambrose-nixon vol. 2, 174: 2, 4'
+        - 'w.farrell-richard-nixon 333: 5'
+        - 'w.witcover-white-knight 238: ?'
+- edit:
+    id: cal.1968.elections-1968-republican-nomination-4
+    base: d7aefd8c
+    set:
+      src:
+        c: 63845f1a
+        rows:
+        - 'w.ambrose-nixon vol. 2, 165: all'
+- edit:
+    id: cal.1968.elections-1968-wallace-35
+    base: c92ea7ab
+    set:
+      src:
+        c: a7cb57c7
+        rows:
+        - 'w.ambrose-nixon vol. 2, 164, 165: 1, 2'
+        - 'w.wicker-one-of-us 293: ?'
+        - 'w.black-richard-m-nixon 534: ?'

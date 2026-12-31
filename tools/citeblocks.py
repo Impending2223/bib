@@ -9,7 +9,10 @@ STYLE
     itself"): 'Belmont to Tolson, memorandum, Nov. 26, 1962, as in [[w.x]], 91.' is the card at its page, and each
     document named before it, unread, goes behind "To check:" with '(cited by [[w.x]], 91)'. What a document's cite says
     beside it ('(the report calls O''Dell "Adviser B")', '; the leaflet reproduced') goes with the card, in a
-    parenthetical; ', quoted' goes out.
+    parenthetical; ', quoted' goes out. The same of a document given at a FRUS document's note ("Bonn telegram 904, Sept. 6,
+    1964, as told in [FRUS 1964–68, XV, doc. 92](…) n.3."): the cite is the FRUS document and its note, and the other goes
+    behind "To check:", with the entry's year or day where it has none, unless it stands there already. An article "as
+    printed in" the Congressional Record is left: the Record prints it whole.
  2. A reference to a section of another list, "(K–J Adm. II.H.3)", "(Viet. II.J)", goes out; a sentence that held one
     word and the reference ("Statute (K–J Cong. II.J.2).") goes with it.
  3. The Church Committee's reports by a text link ("[S. Rep. No. 94-755, Book III, 132–33 (1976)](…)") are cited by
@@ -31,6 +34,9 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 AS_IN = re.compile(r"^(?P<docs>.+?),? as (?:quoted |cited |printed |given )?in (?P<cite>\[\[(?P<card>w\.[^\]|]+)\]\](?:, (?P<pin>[^()]*?))?)"
                    r"(?P<par> \(.*\))?\.$", re.S)
+AS_IN_FRUS = re.compile(r"^(?P<docs>.+?),? as (?:quoted |cited |printed |given |told |summarized )in "
+                        r"(?P<cite>\[(?P<vol>FRUS [^\]]+)\]\([^()\s]+\)),?(?P<n> nn?\.\s?\d+)?(?P<par> \(.*\))?\.$", re.S)
+MONTH_DAY = re.compile(r"\b(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec|May|June|July)\.? \d+(?:, \d{4})?")
 HEADS = ("To check: ", "Check: ", "Names: ", "See ", "Made public", "Order: ", "Conflict: ", "Gloss: ")
 DOC = re.compile(r"\b1[89]\d\d\b|\b(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec)\. \d|\b(?:May|June|July) \d|\b[Mm]emorandum\b|\b[Tt]able\b")
 REF = re.compile(r"\s\((?:K[–-]J )?(?:Adm|Cong|Opp|Viet|MOW|CQ)\. [IVX]+(?:\.[^()]*)?\)")
@@ -82,6 +88,32 @@ def as_in(sentence):
     if par:
         said.insert(0, par[1:-1])
     return cite + (f" ({'; '.join(said)})" if said else "") + ".", [f"{d} (cited by {cite})" for d in docs]
+
+
+def as_in_frus(sentence, note, date):
+    """The same for a document given at a FRUS document's note; `date`, the entry's."""
+    m = None if sentence.startswith(HEADS) else AS_IN_FRUS.match(sentence)
+    if not m or "](" in m.group("docs"):
+        return None
+    n, par = (m.group("n") or "").strip(), (m.group("par") or "").strip()[1:-1]
+    if not n:
+        k = re.search(r"(?:^|; )(n\.\s?\d+)(?:, |; |$)", par)
+        if k:
+            n, par = k.group(1), (par[:k.start()] + "; " + par[k.end():]).strip("; ")
+    cite = m.group("cite") + (" " + n if n else "")
+    doc = re.sub(r" \(\"[^()]*\"\)$", "", m.group("docs"))
+    unread = next((x for x in re.findall(r"To check: .*", note)), "")
+    bare = MONTH_DAY.sub("", doc)
+    num, who = re.search(r"\d[\w/–-]*\d\w?", bare), re.findall(r"\b[A-Z][a-z]+", bare)
+    day = MONTH_DAY.search(doc)
+    if num and num.group(0) in unread or not num and day and day.group(0)[:7] in unread and len(who) > 1 and all(w in unread for w in who):
+        return f"{cite}{f' ({par})' if par else ''}.", []
+    import datetime
+    if not re.search(r"\b19\d\d$", doc) and re.fullmatch(r"\d{4}-\d\d-\d\d", str(date)):
+        d = datetime.date.fromisoformat(str(date))
+        mon = "Jan. Feb. Mar. Apr. May June July Aug. Sept. Oct. Nov. Dec.".split()[d.month - 1]
+        doc += f", {d.year}" if doc.endswith(f"{mon} {d.day}") else f", {mon} {d.day}, {d.year}"
+    return f"{cite}{f' ({par})' if par else ''}.", [f"{doc} (cited by {m.group('vol')}{' ' + n if n else ''})"]
 
 
 def add_unread(note, docs):
@@ -187,13 +219,13 @@ def entry(e, cat, of, cards, left):
         src = e.get("src")
         if isinstance(src, dict) and src.get("rows"):
             src["rows"] = [r for r in church_rows(src["rows"]) if r]
-    if " in [[w." in n:
+    if " in [[w." in n or " in [FRUS " in n:
         docs, ss = [], []
         for s in sentences(n):
-            got = as_in(s)
+            got = as_in(s) or as_in_frus(s, n, e.get("date"))
             ss.append(got[0] if got else s)
             docs += got[1] if got else []
-        if docs:
+        if ss != sentences(n):
             n = add_unread(" ".join(ss), docs)
             did.append("as in")
     t = refs_out(n)
