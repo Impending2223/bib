@@ -30,5 +30,6 @@ How the ten branches of Dec. 22 to 24, 2026, were joined. Run in a worktree of i
 - `swapped.py M^1 M^2`: ids both sides gave to different entries. `totwin.py M ID=TWIN ...`: moves the entries of a swapped id to their right one; every entry of the section must have valid cuts first.
 - `lost.py OURS THEIRS`: ids gone without an alias, and lines unlike what a side had. `trunc.py REV`: lines new since REV that end in the middle or say a thing twice. `outcheck.py CARD ID...`: a cite that fell into a "Check:" sentence, moved out.
 - Then `idsame.py origin/main` (no published id may change its entry), `python3 -I tools/witnesses/fold.py`, `./bib check`.
+- Joined again: `renumber.py` before a branch's first join, where both sides gave an id to different events; `oldnumbers.py HEAD REF`, then `joinas.py OLD REF 'words'`, for its later commits, which still have the old numbers. Then `notes3.py --write` and `srcrows.py BASE --write` settle most of the notes and claim maps. Set `TRAILER` to the commit's last lines.
 - `toldtwice.py`: meetings of 1960 to 1963 told once from FRUS and once from the AAPD or DDF, 12 of them printed.
 - `memwatch.sh OUT PATTERN`: the free memory and each Python process's share, every 5 seconds, while a command runs.
