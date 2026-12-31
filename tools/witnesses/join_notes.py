@@ -6,9 +6,9 @@ each part of an entry's line rests on, and writes the `via <card> PAGE n.NOTE` r
 build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). It ties by shared words, so its rows are a
 draft: a reader who had no part in it checks them against the pages before they go in (S14). For a book read before its
 records were tied; a reader now ties each record while reading (C30; notes/guide/reading.md, "The notes pass"). The ties
- it made of itself in the Nixon books were wrong in an eighth to two thirds of the entries readers then checked (Dec. 30,
- 2026): a note that closes a paragraph with five or six records gives them all to every sentence, and in a scan that lost
- its note marks the tie falls on the next note.
+it made of itself in the Nixon books were wrong in an eighth to two thirds of the entries readers then checked (Dec. 30,
+2026): a note that closes a paragraph with five or six records gives them all to every sentence, and in a scan that lost
+its note marks the tie falls on the next note.
 
     pdftotext COPY.pdf COPY.txt                                   (the copy stays in the scratchpad)
     python3 -I tools/witnesses/join_notes.py CARD COPY.txt --less 22,170:30 [--write] [--left FILE] [--show N]
