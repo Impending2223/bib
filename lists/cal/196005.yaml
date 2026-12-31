@@ -79,7 +79,7 @@ entries:
         - 'via w.bissell-reflections-of-a-cold 128 n.42a: 2'
         - 'w.fursenko-khrushchevs-cold-war 266–67: 1'
         - 'w.beschloss-mayday 30–31: 4'
-    tags: [name:beerli-stanley-w, name:bissell-richard-m-jr, name:rostow-walt-w, a:place:bodo, a:place:oslo, a:place:washington, a:polity:ussr, name:cumming-hugh-s-jr, name:gates-thomas-s-jr, name:dryden-hugh-l, ok:fields-time]
+    tags: [name:beerli-stanley-w, name:bissell-richard-m-jr, name:rostow-walt-w, name:cumming-hugh-s-jr, name:gates-thomas-s-jr, name:dryden-hugh-l, ok:fields-time, a:place:bodo, a:place:oslo, a:place:washington, a:place:urals]
   - id: cal.1960-05-01.elections-1960
     when: May 1
     date: '1960-05-01'
@@ -744,7 +744,7 @@ entries:
     thread: soviet-union
     c: '*Pravda* prints Ilya Ehrenburg: May 1960 "could become a very great May"; four men with great power and responsibility will meet at Paris, the fate of peoples depending on what they decide.'
     n: '[[w.beschloss-mayday]], 29. To check: *Pravda*, May 1, 1960, in *Current Digest of the Soviet Press*, XII, 18, 28 (cited by [[w.beschloss-mayday]], 29, n.). Names: Ehrenburg.'
-    tags: [name:ehrenburg]
+    tags: [name:ehrenburg, a:place:paris]
     time_range:
       - 1960-05-01T03:00Z
       - 1960-05-01T09:00Z
@@ -757,7 +757,7 @@ entries:
     thread: intelligence
     c: 'Allen Dulles, at the Waldorf-Astoria breakfast of 2,500 New York police of the St. George Association, takes its Golden Rule Award and warns that Khrushchev would rather conquer by subversion and economic pressure: "He doesn''t want to acquire a world in ruins if he can take it intact."'
     n: '[[w.beschloss-mayday]], 30. To check: *New York Times*, May 2, 1960 (cited by [[w.beschloss-mayday]], 30, n.). Names: Dulles, Khrushchev.'
-    tags: [name:dulles-allen-w, name:khrushchev-nikita-s]
+    tags: [name:dulles-allen-w, name:khrushchev-nikita-s, a:place:new-york-city]
     time_range:
       - 1960-05-01T10:00Z
       - 1960-05-01T16:00Z
@@ -770,7 +770,7 @@ entries:
     thread: soviet-union-u2
     c: 'CIA''s U-2 office: Bissell, Cumming and technicians prepare a cover story; an old draft has the weather plane overflying Pakistan; Cumming asks Pakistan''s name be cut, and a new triangular flight plan wholly inside Turkey is drawn.'
     n: '[[w.beschloss-mayday]], 32–33. To check: Richard Bissell interview; [[w.wise-u-2-affair]], 34–37 (cited by [[w.beschloss-mayday]], 32–33, n.). Names: Bissell, Cumming.'
-    tags: [name:bissell-richard-m-jr, name:cumming-hugh-s-jr]
+    tags: [name:bissell-richard-m-jr, name:cumming-hugh-s-jr, a:polity:pk, a:polity:tr, a:polity:ussr]
     time_range:
       - 1960-05-01T16:00Z
       - 1960-05-01T22:00Z
@@ -783,7 +783,7 @@ entries:
     thread: white-house
     c: Camp David, rainy. Eisenhower bowls with his granddaughter Mary Jean and George Allen, drives to Gettysburg but finds the course soggy, lunches with Mamie, poses with the camp staff, hits golf balls and shoots skeet.
     n: '[[w.beschloss-mayday]], 33. To check: *New York Times* and *Washington Post*, May 2, 1960; John Eisenhower interview (cited by [[w.beschloss-mayday]], 33, n.). Names: Allen, Eisenhower.'
-    tags: [name:george-e-allen, name:eisenhower-dwight-d, name:mary-jean-eisenhower, name:mamie-eisenhower]
+    tags: [name:george-e-allen, name:eisenhower-dwight-d, name:mary-jean-eisenhower, name:mamie-eisenhower, a:place:camp-david, a:place:gettysburg]
   - id: cal.1960-05-01.soviet-union-u2-15
     when: May 1
     date: '1960-05-01'
@@ -794,7 +794,7 @@ entries:
     thread: soviet-union-u2
     c: 'Goodpaster telephones Eisenhower at Camp David: "One of our reconnaissance planes on a scheduled flight is overdue and possibly lost"; the winds will blow. Eisenhower: "You''re probably right." He lands at the White House at 4:26 p.m.'
     n: '[[w.beschloss-mayday]], 34. To check: Goodpaster interview; [[w.eisenhower-white-house-years]], 543; [[w.wise-u-2-affair]], 49 (cited by [[w.beschloss-mayday]], 34, n.). Names: Eisenhower, Goodpaster.'
-    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j]
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, a:place:camp-david, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-01.soviet-union-u2-16
     when: May 1
@@ -823,7 +823,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 263–64, 266: all'
         - 'w.taubman-khrushchev 445–46: all'
-    tags: [name:powers-francis-gary]
+    tags: [name:powers-francis-gary, a:place:sverdlovsk]
     time_zone: Asia/Yekaterinburg
   - id: cal.1960-05-01.soviet-union-u2-11
     when: May 1
@@ -838,7 +838,7 @@ entries:
       c: e7d211aa
       rows:
         - 'w.beschloss-mayday 14–17, 25–30: all'
-    tags: [name:powers-francis-gary]
+    tags: [name:powers-francis-gary, a:place:washington, a:place:sverdlovsk, a:place:moscow]
     time_zone: Europe/Moscow
   - id: cal.1960-05-01.soviet-union-u2-17
     when: May 1
@@ -847,7 +847,7 @@ entries:
     also: [intelligence]
     c: Coded radio transmissions to Adana reputedly break down, and a CIA man in Germany breaks the rules by sending approval of Powers's flight over an open telephone the Russians might have tapped.
     n: '[[w.beschloss-mayday]], 358. To check: Powers, *Operation Overflight*, 356 (cited by [[w.beschloss-mayday]], 358, n.). Names: Powers. Check: the breakdown is reported as reputed.'
-    tags: [name:powers-francis-gary, ok:fields-place]
+    tags: [name:powers-francis-gary, ok:fields-place, a:place:adana, a:polity:de, a:polity:ussr]
   - id: cal.1960-05-01.soviet-union-u2-9
     when: May 1
     date: '1960-05-01'
@@ -857,7 +857,7 @@ entries:
       - cal.1960-05-01.soviet-union-u2-17
     c: 'Powers''s autopilot fails before Sverdlovsk and he flies on, by his 1970 account, which has neither engine trouble nor flameout nor descent: a near-miss at the assigned altitude disabled the plane, after fuel-tank trouble.'
     n: '[[w.beschloss-mayday]], 361. The order: after [[cal.1960-05-01.soviet-union-u2-17]], the printed order alone ([[w.beschloss-mayday]], 358, 361). To check: Powers, *Operation Overflight*, 82, 101–2, 144, 202, 323–24 (cited by [[w.beschloss-mayday]], 361, n.). Names: Powers. See [[cal.1960-05-01.soviet-union]].'
-    tags: [name:powers-francis-gary]
+    tags: [name:powers-francis-gary, a:place:sverdlovsk]
   - id: cal.1960-05-02.crime-and-hijacking-ca
     when: May 2
     date: '1960-05-02'
@@ -1961,7 +1961,7 @@ entries:
     thread: soviet-union-u2
     c: Goodpaster tells John Eisenhower a U-2 is lost; they lament the pilot's death, John later recalling no doubt he was dead, Allen Dulles having assured Eisenhower that no downed pilot would survive.
     n: '[[w.beschloss-mayday]], 36. To check: John Eisenhower interview; [[w.eisenhower-strictly-personal]], 270 (cited by [[w.beschloss-mayday]], 36, n.). Names: Dulles, Eisenhower, Goodpaster.'
-    tags: [name:dulles-allen-w, name:eisenhower-john-s-d, name:goodpaster-andrew-j]
+    tags: [name:dulles-allen-w, name:eisenhower-john-s-d, name:goodpaster-andrew-j, a:polity:ussr]
     time_range:
       - 1960-05-02T10:00Z
       - 1960-05-02T16:00Z
@@ -1982,7 +1982,7 @@ entries:
       rows:
         - 'w.beschloss-mayday 37: 1'
         - 'w.beschloss-mayday 372: 2'
-    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j]
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-02.soviet-union-u2-4
     when: May 2
@@ -1991,7 +1991,7 @@ entries:
     thread: soviet-union-u2
     c: 'CIA headquarters. Amory: "One of our machines is down." Bissell is angry that the National Security Agency sent word of the Soviet firing around Washington, endangering the cover story, and assures Allen Dulles that the pilot cannot have survived.'
     n: '[[w.beschloss-mayday]], 37–38. To check: Robert Amory interview (cited by [[w.beschloss-mayday]], 37–38, n.). Names: Amory, Bissell, Dulles.'
-    tags: [name:amory-robert-jr, name:bissell-richard-m-jr, name:dulles-allen-w]
+    tags: [name:amory-robert-jr, name:bissell-richard-m-jr, name:dulles-allen-w, a:place:washington, a:polity:ussr]
     time_range:
       - 1960-05-02T10:00Z
       - 1960-05-02T16:00Z
@@ -2004,7 +2004,7 @@ entries:
     thread: soviet-union-u2
     c: Adana. Just after dawn a U-2 pilot tells Barbara Powers, her leg in a cast, that her husband is missing; the base doctor sedates her; U-2 pilots and wives hold a party that lasts three days.
     n: '[[w.beschloss-mayday]], 38. To check: [[w.wise-u-2-affair]], 60–61; [[w.powers-operation-overflight]], 297 (cited by [[w.beschloss-mayday]], 38, n.). Names: Powers.'
-    tags: [name:barbara-powers]
+    tags: [name:barbara-powers, a:place:adana, a:polity:ussr]
     time_range:
       - 1960-05-02T04:00Z
       - 1960-05-02T10:00Z
@@ -2017,7 +2017,7 @@ entries:
     thread: soviet-union-u2
     c: Lubyanka. Powers is questioned again, then driven through Moscow by six captors, who ask friendly questions about his country; he hopes Khrushchev may hand him to Eisenhower at Paris, then despairs in his cell.
     n: '[[w.beschloss-mayday]], 38. To check: [[w.powers-operation-overflight]], 105–8 (cited by [[w.beschloss-mayday]], 38, n.). Names: Powers.'
-    tags: [name:powers-francis-gary]
+    tags: [name:powers-francis-gary, a:place:moscow, a:place:paris]
   - id: cal.1960-05-03.elections-1960
     when: May 3
     date: '1960-05-03'
@@ -3277,7 +3277,7 @@ entries:
     thread: soviet-union-u2
     c: Near Pound, Virginia, two men from Washington tell Oliver Powers at his cobbler's shop that his son is missing on a weather flight in Turkey.
     n: '[[w.beschloss-mayday]], 39. To check: [[w.wise-u-2-affair]], 67 (cited by [[w.beschloss-mayday]], 39, n.). Names: Powers.'
-    tags: [name:oliver-powers]
+    tags: [name:oliver-powers, a:place:washington, a:polity:tr, a:polity:ussr]
   - id: cal.1960-05-03.soviet-union-5
     when: May 3
     date: '1960-05-03'
@@ -3285,7 +3285,7 @@ entries:
     also: [broadcasting]
     c: The White House lists the American journalists to fly ahead of the President, hundreds, among them James Reston and Harrison Salisbury of the *New York Times*, Walter Cronkite and Marvin Kalb of CBS, David Brinkley and John Chancellor of NBC.
     n: '[[w.beschloss-mayday]], 228. To check: List of American journalists, May 3, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Brinkley, Chancellor, Cronkite, Kalb, Reston, Salisbury.'
-    tags: [name:reston-james, name:salisbury-harrison-e, name:cronkite-walter, name:kalb-marvin, name:brinkley-david, name:chancellor-john]
+    tags: [name:reston-james, name:salisbury-harrison-e, name:cronkite-walter, name:kalb-marvin, name:brinkley-david, name:chancellor-john, a:polity:ussr]
   - id: cal.1960-05-04.elections-1960
     when: May 4
     date: '1960-05-04'
@@ -3815,7 +3815,7 @@ entries:
     thread: soviet-union-u2
     c: Czechoslovak Embassy reception. Khrushchev saunters to a group of diplomats and says that at the Supreme Soviet's opening tomorrow he will have something "stupendous" to say.
     n: '[[w.ddf-1960]], I, no. 255, 779 (a surprise held in reserve; American officials to Lebel, "before the meeting of the Supreme Soviet"); [[w.beschloss-mayday]], 41. Made public: [[w.beschloss-mayday]], 41 (1986). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, polity:ussr]
+    tags: [name:khrushchev-nikita-s, polity:ussr, a:polity:cs]
     aliases: [cal.1960-05-04.soviet-union-u2-3]
   - id: cal.1960-05-04.togo
     when: May 4
@@ -4408,7 +4408,7 @@ entries:
     also: [soviet-union-u2]
     c: Eisenhower breakfasts with 16 congressmen, sees staff and plays 18 holes at Burning Tree; three days with no Soviet complaint, he muses that Foster Dulles's forecast of Soviet silence may prove right.
     n: '[[w.beschloss-mayday]], 39. To check: Ann Whitman diary, May 4, 1960; [[w.eisenhower-white-house-years]], 547 (cited by [[w.beschloss-mayday]], 39, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    tags: [name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-04.soviet-union-u2-2
     when: May 4
     date: '1960-05-04'
@@ -4419,7 +4419,7 @@ entries:
     also: [defense]
     c: Nixon telephones Eisenhower from New York, asks whether he must go to the High Point relocation exercise, and is excused.
     n: '[[w.beschloss-mayday]], 45. To check: notes of the telephone call, May 4, 1960, Eisenhower Papers (cited by [[w.beschloss-mayday]], 45, n.). Names: Eisenhower, Nixon.'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:place:new-york-city, a:polity:ussr]
   - id: cal.1960-05-04.press-and-broadcasting
     when: May 4
     date: '1960-05-04'
@@ -4528,7 +4528,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d26: 13, 15'
         - 'w.beschloss-mayday 50–51: 13, 12'
         - 'w.beschloss-mayday plates after 174: 13, 15, 17'
-    tags: [name:khrushchev-nikita-s, name:powers-francis-gary, a:place:moscow, a:polity:tr, a:place:peshawar, a:polity:no, name:dillon-c-douglas, name:dulles-allen-w, name:goodpaster-andrew-j, name:white-lincoln-p, ok:fields-time]
+    tags: [name:khrushchev-nikita-s, name:powers-francis-gary, name:dillon-c-douglas, name:dulles-allen-w, name:goodpaster-andrew-j, name:white-lincoln-p, ok:fields-time]
   - id: cal.1960-05-05.soviet-union-7
     when: May 5
     date: '1960-05-05'
@@ -5932,7 +5932,7 @@ entries:
     also: [press]
     c: 'Khrushchev''s speech reaches Washington: a UPI message at 7:36; Cumming, driving from Charlottesville, hears the bulletin and telephones State; a Pentagon spokesman: "It strikes me cold"; Sammy Snider, flying near Atsugi, hears it and says, "One of us is down."'
     n: '[[w.beschloss-mayday]], 45–46. To check: [[w.wise-u-2-affair]], 76–78; Sammy Snider interview (cited by [[w.beschloss-mayday]], 45–46, n.). Names: Cumming, Snider.'
-    tags: [name:cumming-hugh-s-jr, name:sammy-snider]
+    tags: [name:cumming-hugh-s-jr, name:sammy-snider, a:place:washington, a:polity:ussr]
     time_range:
       - 1960-05-05T10:00Z
       - 1960-05-05T16:00Z
@@ -5947,7 +5947,7 @@ entries:
     also: [press]
     c: Oval Office. At 11:47 Hagerty urges Eisenhower to meet the press; Goodpaster would keep him clear of a lie, not telling Hagerty the truth; Eisenhower lets Hagerty announce an inquiry by NASA and State, read at 12:05.
     n: '[[w.beschloss-mayday]], 49. To check: Goodpaster interview and memorandum, May 5, 1960, Eisenhower Papers; [[w.eisenhower-white-house-years]], 549 (cited by [[w.beschloss-mayday]], 48–49, n.). Names: Eisenhower, Goodpaster, Hagerty.'
-    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:hagerty-james-c]
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:hagerty-james-c, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-05.soviet-union-u2-7
     when: May 5
@@ -5958,7 +5958,7 @@ entries:
       - cal.1960-05-05.soviet-union-u2-10
     c: Bonney's NASA statement reaches State; Dillon, on the telephone with Allen Dulles, reads it and groans, later calling it "absolutely crazy", the Russians sure to disprove it.
     n: '[[w.beschloss-mayday]], 52. The order: after [[cal.1960-05-05.soviet-union-u2-10]], [[w.beschloss-mayday]], 49–52. To check: Dillon interview; Senate Foreign Relations Committee hearings, 75, 80–81 (cited by [[w.beschloss-mayday]], 52, n.). Names: Bonney, Dillon, Dulles.'
-    tags: [name:dillon-c-douglas, name:dulles-allen-w, name:walter-bonney]
+    tags: [name:dillon-c-douglas, name:dulles-allen-w, name:walter-bonney, a:polity:ussr]
     time_range:
       - 1960-05-05T16:00Z
       - 1960-05-05T22:00Z
@@ -5972,7 +5972,7 @@ entries:
     also: [soviet-union-u2]
     c: Moscow, a Soviet Press Day dinner at the House of Journalists. Adzhubei mimics a plunging plane and asks the American reporter Priscilla Johnson what she thinks of the incident; she toasts peace and friendship and is made to drink with him; a Russian writer toasts "our only friends, the Chinese."
     n: '[[w.beschloss-mayday]], 52–53. To check: Priscilla Johnson McMillan''s unpublished article (cited by [[w.beschloss-mayday]], 52–53, n.). Names: Adzhubei, McMillan.'
-    tags: [name:adzhubei-aleksei, name:priscilla-johnson-mcmillan]
+    tags: [name:adzhubei-aleksei, name:priscilla-johnson-mcmillan, a:place:moscow]
     time_range:
       - 1960-05-05T16:00Z
       - 1960-05-05T19:00Z
@@ -5988,7 +5988,7 @@ entries:
     also: [soviet-union-u2]
     c: 'At sunset John Eisenhower calls from Denver, where he is seeing his ailing grandmother, and asks how his father likes the news; Eisenhower, through Mamie: "Do you think I *ought* to like it?"'
     n: '[[w.beschloss-mayday]], 55. To check: John Eisenhower interview; [[w.eisenhower-strictly-personal]], 270 (cited by [[w.beschloss-mayday]], 55, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:mamie-eisenhower]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:mamie-eisenhower, a:place:denver]
     time_range:
       - 1960-05-05T23:00Z
       - 1960-05-06T02:00Z
@@ -6004,7 +6004,7 @@ entries:
       - cal.1960-05-05.soviet-union-u2-6
     c: 'Scherer of NBC and Roberts of *Newsweek* reach NASA to find it knows of no statement; Bonney telephones Hagerty and says one will come at 1:30. Goodpaster later: the error probably lay between Hagerty and him.'
     n: '[[w.beschloss-mayday]], 49–50. The order: after [[cal.1960-05-05.soviet-union-u2-6]], [[w.beschloss-mayday]], 49–50. To check: Ray Scherer interview; [[w.wise-u-2-affair]], 80–81 (cited by [[w.beschloss-mayday]], 49–50, n.). Names: Bonney, Goodpaster, Hagerty, Roberts, Scherer.'
-    tags: [name:walter-bonney, name:charles-roberts, name:goodpaster-andrew-j, name:hagerty-james-c, name:ray-scherer]
+    tags: [name:walter-bonney, name:charles-roberts, name:goodpaster-andrew-j, name:hagerty-james-c, name:ray-scherer, a:polity:ussr]
   - id: cal.1960-05-05.soviet-union-u2-13
     when: May 5
     date: '1960-05-05'
@@ -6013,7 +6013,7 @@ entries:
     also: [space]
     c: 'Goodpaster telephones Glennan, NASA''s administrator: NASA should put the cover material Bissell has given it these two days into a written statement, issued as its own inquiry''s result, better than "turning the press loose on them."'
     n: '[[w.beschloss-mayday]], 51. To check: Goodpaster interview and memorandum, May 5, 1960, Eisenhower Papers; Richard Bissell interview (cited by [[w.beschloss-mayday]], 51, n.). Names: Bissell, Glennan, Goodpaster.'
-    tags: [name:bissell-richard-m-jr, name:glennan-thomas-k-jr, name:goodpaster-andrew-j]
+    tags: [name:bissell-richard-m-jr, name:glennan-thomas-k-jr, name:goodpaster-andrew-j, a:polity:ussr]
   - id: cal.1960-05-05.soviet-union-u2-4
     when: May 5
     date: '1960-05-05'
@@ -6023,7 +6023,7 @@ entries:
       - cal.1960-05-05.soviet-union-u2
     c: Thompson cables that Khrushchev cut off hostile shouts and seemed careful not to slam any doors, the test-ban move at Geneva and Vershinin's visit showing he still wishes the President's visit to go ahead.
     n: '[[w.beschloss-mayday]], 54–55. The order: after [[cal.1960-05-05.soviet-union-u2]], [[w.beschloss-mayday]], 53–54. To check: Thompson to Dillon, May 5, 1960, Eisenhower Papers (cited by [[w.beschloss-mayday]], 54, n.). Names: Khrushchev, Thompson, Vershinin.'
-    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:air-marshal-vershinin]
+    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:air-marshal-vershinin, a:place:geneva]
   - id: cal.1960-05-07.soviet-union-u2-18
     when: May 5–7
     date: '1960-05-05'
@@ -6032,7 +6032,7 @@ entries:
     also: [intelligence]
     c: 'In Burbank Kelly Johnson, at work since Bissell telephoned "Three-sixty is missing", sees *Trud*''s photograph of the wreck, so twisted that no pilot could have lived: "That''s no damned U-2." When Khrushchev reveals Powers alive Johnson asks, "did he just up and land it?" Rumors make Powers a double agent seen in a Sverdlovsk nightclub. Bissell and Johnson agree that Johnson will call the picture a fake, to insult the Russians into showing the plane.'
     n: '[[w.beschloss-mayday]], 253–54. To check: Johnson interview and Clarence L. Johnson, 127–28 (cited there, n.). Names: Bissell, Johnson, Khrushchev, Powers.'
-    tags: [name:kelly-johnson, name:bissell-richard-m-jr, name:powers-francis-gary, name:khrushchev-nikita-s]
+    tags: [name:kelly-johnson, name:bissell-richard-m-jr, name:powers-francis-gary, name:khrushchev-nikita-s, a:place:burbank, a:place:sverdlovsk]
   - id: cal.1960-05-05.soviet-union-u2-8
     when: May 5
     date: '1960-05-05'
@@ -6060,7 +6060,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v13/d342: all'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d253: all'
         - 'w.beschloss-mayday 45: all'
-    tags: [name:gates-thomas-s-jr, name:kistiakowsky-george-b, name:dulles-allen-w, ok:fields-time]
+    tags: [name:gates-thomas-s-jr, name:kistiakowsky-george-b, name:dulles-allen-w, ok:fields-time, a:place:washington]
   - id: cal.1960-05-06.voting-rights
     when: May 6
     date: '1960-05-06'
@@ -6125,7 +6125,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 274–75: 1'
         - 'via w.fursenko-khrushchevs-cold-war 274 n.40: 1'
         - 'w.beschloss-mayday 58: 2'
-    tags: [name:shelepin-aleksandr-n, name:powers-francis-gary, vis:only:ussr, vis:from:us:1962-02-10]
+    tags: [name:shelepin-aleksandr-n, name:powers-francis-gary, vis:only:ussr, vis:from:us:1962-02-10, a:place:moscow]
     time_range:
       - 1960-05-06T06:00Z
       - 1960-05-06T14:00Z
@@ -7376,7 +7376,7 @@ entries:
     also: [congress]
     c: 'Senators, outraged at the shooting down of an "innocent" plane: Mansfield, "It''s a fine thing when the Russians shoot first and complain later"; Bridges would have Eisenhower boycott the Paris summit without a proper explanation.'
     n: '[[w.beschloss-mayday]], 56. To check: *Congressional Record* and *New York Times*, May 6, 1960 (cited by [[w.beschloss-mayday]], 56, n.). Names: Bridges, Mansfield.'
-    tags: [name:bridges-henry-s, name:mansfield-mike]
+    tags: [name:bridges-henry-s, name:mansfield-mike, a:place:paris, a:polity:ussr]
     time_range:
       - 1960-05-06T10:00Z
       - 1960-05-06T16:00Z
@@ -7389,7 +7389,7 @@ entries:
     also: [soviet-union-u2]
     c: Reston in the *New York Times* asks why planes go aloft to check weather on the Soviet–Turkish border days before the summit; the *Washington Post* asks why the plane was sent so close. Both, like other reporters, had learned of the flights months before and held the story.
     n: '[[w.beschloss-mayday]], 56–57. To check: *New York Times* (Reston) and *Washington Post*, May 6, 1960 (cited by [[w.beschloss-mayday]], 56, n.). Names: Reston.'
-    tags: [name:reston-james]
+    tags: [name:reston-james, a:polity:ussr, a:polity:tr]
   - id: cal.1960-05-06.soviet-union-u2-5
     when: May 6
     date: '1960-05-06'
@@ -7399,7 +7399,7 @@ entries:
     also: [congress]
     c: 'Bissell tells Kistiakowsky at the White House that the pilot is apparently alive and being questioned. At 9:53 Dillon and Goodpaster see Eisenhower, grumbling over Thompson''s cable; Allen Dulles and Bissell want congressional leaders partly confided in; Eisenhower: "These Congressional fellows will inevitably spill the beans."'
     n: '[[w.beschloss-mayday]], 57. To check: [[w.kistiakowsky-scientist-at-the-white]], 318–19; Dillon and Goodpaster interviews (cited by [[w.beschloss-mayday]], 57, n.). Names: Bissell, Dillon, Dulles, Eisenhower, Goodpaster, Kistiakowsky, Thompson.'
-    tags: [name:bissell-richard-m-jr, name:dillon-c-douglas, name:dulles-allen-w, name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:kistiakowsky-george-b, name:thompson-llewellyn-e]
+    tags: [name:bissell-richard-m-jr, name:dillon-c-douglas, name:dulles-allen-w, name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:kistiakowsky-george-b, name:thompson-llewellyn-e, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-06.soviet-union-u2-6
     when: May 6
@@ -7408,7 +7408,7 @@ entries:
     thread: soviet-union-u2
     c: Adana. CIA agents tell Barbara Powers, groggy, to pack and fly to the United States; she demands to know what has happened to her husband and, by her account, is told nothing.
     n: '[[w.beschloss-mayday]], 58. To check: Barbara Powers''s memoir, 67 (cited by [[w.beschloss-mayday]], 58, n.). Names: Powers.'
-    tags: [name:barbara-powers]
+    tags: [name:barbara-powers, a:place:adana, a:polity:us, a:polity:ussr]
   - id: cal.1960-05-06.soviet-union-u2-8
     when: May 6
     date: '1960-05-06'
@@ -7425,7 +7425,7 @@ entries:
     also: [congress]
     c: Allen Dulles's U-2 briefings had reached only senior members of the Armed Services and Appropriations Committees; Fulbright, chairman of Foreign Relations, had never heard of the program.
     n: '[[w.beschloss-mayday]], 56. To check: Bissell, Houston and Fulbright interviews (cited by [[w.beschloss-mayday]], 56, n.). Names: Dulles, Fulbright.'
-    tags: [name:dulles-allen-w, name:fulbright-j-william]
+    tags: [name:dulles-allen-w, name:fulbright-j-william, a:polity:ussr]
   - id: cal.1960-05-06.white-house-2
     when: May 6
     date: '1960-05-06'
@@ -7433,7 +7433,7 @@ entries:
     thread: white-house
     c: Eisenhower at the Gettysburg golf club drives a ball over 200 yards down the first fairway, George Allen beside him, and laughs when someone shouts that no Democrat in the world can hit like that.
     n: '[[w.beschloss-mayday]], 57–58. To check: *New York Times*, May 7, 1960 (cited by [[w.beschloss-mayday]], 57, n.). Names: Allen, Eisenhower.'
-    tags: [name:george-e-allen, name:eisenhower-dwight-d]
+    tags: [name:george-e-allen, name:eisenhower-dwight-d, a:place:gettysburg]
   - id: cal.1960-05-06.soviet-union-u2-7
     when: May 6
     date: '1960-05-06'
@@ -8359,7 +8359,7 @@ entries:
     also: [soviet-union-u2]
     c: 'Gettysburg. Goodpaster telephones John Eisenhower with "tough news": the Soviets have the pilot alive. John recalls Allen Dulles''s "absolutely categorical" assurances that a U-2 pilot would not survive a crash.'
     n: '[[w.beschloss-mayday]], 64. To check: Goodpaster and John Eisenhower interviews; [[w.eisenhower-strictly-personal]], 270 (cited by [[w.beschloss-mayday]], 64, n.). Names: Dulles, Eisenhower, Goodpaster.'
-    tags: [name:dulles-allen-w, name:eisenhower-john-s-d, name:goodpaster-andrew-j]
+    tags: [name:dulles-allen-w, name:eisenhower-john-s-d, name:goodpaster-andrew-j, a:place:gettysburg, a:polity:ussr]
   - id: cal.1960-05-07.press-and-broadcasting
     when: May 7
     date: '1960-05-07'
@@ -8367,6 +8367,7 @@ entries:
     also: [soviet-union-u2]
     c: The news that the pilot is alive comes by AP from London and reaches the East too late for morning papers; the *Los Angeles Times* replates, "DOWNED PILOT ALIVE, NIKITA TELLS SOVIET"; *Time* junks its printed cover story.
     n: '[[w.beschloss-mayday]], 61. To check: *Los Angeles Times*, May 7, 1960; *Time*, May 16, 1960 (cited by [[w.beschloss-mayday]], 61, n.).'
+    tags: [a:place:london]
   - id: cal.1960-05-07.soviet-union-u2-21
     when: May 7
     date: '1960-05-07'
@@ -8382,7 +8383,7 @@ entries:
     also: [japan]
     c: 'The President''s Soviet itinerary, as copied May 7: Moscow June 10, a Kremlin state dinner, the Pushkin Gallery, the Exhibition of Economic Achievements, the Baptist Church, the Bolshoi, lunch at Khrushchev''s dacha; Leningrad; Kiev; Moscow again, an honorary degree and a dinner at Spaso House; a boat trip on the Angara from Irkutsk; on June 19 to Tokyo, the first presidential visit to Japan.'
     n: '[[w.beschloss-mayday]], 227. To check: the itinerary, May 7, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:moscow, a:place:leningrad, a:place:kiev, a:place:irkutsk, a:place:tokyo, a:polity:jp]
   - id: cal.1960-05-07.soviet-union-u2-7
     when: May 7
     date: '1960-05-07'
@@ -8391,7 +8392,7 @@ entries:
     also: [press]
     c: 'Eisenhower, on his glassed-in veranda at Gettysburg, takes in the news that Powers was captured alive. A Rome newspaper cries, "Dio mio! What next?"; at State reporters close in on Lincoln White about Khrushchev''s charges; Lyndon Johnson, in West Virginia: "There is no doubt that a serious international crisis is in the making."'
     n: '[[w.beschloss-mayday]], 243. To check: *Baltimore Sun*, May 9, 1960; *New York Times*, May 8, 1960 (cited there, n.). Names: Eisenhower, Johnson, Khrushchev, Powers, White.'
-    tags: [name:eisenhower-dwight-d, name:powers-francis-gary, name:white-lincoln-p, name:khrushchev-nikita-s, name:johnson-lyndon-b]
+    tags: [name:eisenhower-dwight-d, name:powers-francis-gary, name:white-lincoln-p, name:khrushchev-nikita-s, name:johnson-lyndon-b, a:place:gettysburg, a:place:rome, a:place:west-virginia]
   - id: cal.1960-05-07.soviet-union-u2-8
     when: May 7
     date: '1960-05-07'
@@ -8403,7 +8404,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-7
     c: 'At 10 a.m. Allen Dulles assembles an action group at CIA headquarters: Bissell, Cabell, Cumming, Bohlen, Merchant and Goodpaster. Dulles offers to resign, the President to say he was fired for exceeding his authority; Goodpaster: "The President isn''t in the business of using scapegoats." Firing the U-2 commander in Turkey and quietly rehabilitating him is rejected too; most want to go on stonewalling, and a statement is drafted.'
     n: '[[w.beschloss-mayday]], 243–44. To check: Goodpaster interview; [[w.wise-u-2-affair]], 101–2; [[w.bohlen-witness-to-history-1929]], 465–66; the draft, May 7, 1960, Dwight D. Eisenhower Library (cited there, n.). Names: Bissell, Bohlen, Cabell, Cumming, Allen Dulles, Goodpaster, Merchant.'
-    tags: [name:dulles-allen-w, name:bissell-richard-m-jr, name:cabell-charles-p, name:cumming-hugh-s-jr, name:bohlen-charles-e, name:merchant-livingston-t, name:goodpaster-andrew-j]
+    tags: [name:dulles-allen-w, name:bissell-richard-m-jr, name:cabell-charles-p, name:cumming-hugh-s-jr, name:bohlen-charles-e, name:merchant-livingston-t, name:goodpaster-andrew-j, a:polity:tr, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-07.soviet-union-u2-9
     when: May 7
@@ -8414,7 +8415,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-8
     c: 'The CIA draft: a U-2 is known to be missing, but the authorities in Washington have authorized no flight of the kind Khrushchev describes; either Khrushchev exaggerates or standing instructions against incursions were not observed. Its release, allowing that the flight be disowned as unauthorized, needs the Secretary of State.'
     n: '[[w.beschloss-mayday]], 244. To check: the draft, May 7, 1960, Dwight D. Eisenhower Library (cited there, n.). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:place:washington]
   - id: cal.1960-05-07.soviet-union-u2-10
     when: May 7
     date: '1960-05-07'
@@ -8423,7 +8424,7 @@ entries:
     thread: soviet-union-u2
     c: At 2 p.m. Herter convenes Dillon, Merchant, Bohlen, Kohler and Richard Davis in his office, Goodpaster for the White House. Dillon argues that Allen Dulles should resign to save the summit; Kohler holds an honest statement essential; someone presses that Soviet secrecy gives a right and duty to spy; Bohlen, angered, recommends "No comment". By Herter's later account the choice was to keep lying or tell the truth.
     n: '[[w.beschloss-mayday]], 244–46. To check: Dillon and Goodpaster interviews; Foy D. Kohler, 326–27; [[w.bohlen-witness-to-history-1929]], 465–66; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 104 (cited there, n.). Names: Bohlen, Davis, Dillon, Allen Dulles, Goodpaster, Herter, Kohler, Merchant.'
-    tags: [name:herter-christian-a, name:dillon-c-douglas, name:merchant-livingston-t, name:bohlen-charles-e, name:kohler-foy-d, name:davis-richard-h, name:goodpaster-andrew-j, name:dulles-allen-w]
+    tags: [name:herter-christian-a, name:dillon-c-douglas, name:merchant-livingston-t, name:bohlen-charles-e, name:kohler-foy-d, name:davis-richard-h, name:goodpaster-andrew-j, name:dulles-allen-w, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-07.soviet-union-u2-11
     when: May 7
@@ -8434,7 +8435,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-10
     c: 'Herter overrules "no comment": the government cannot "just go on lying forever" and must admit espionage. He decrees a half-true statement: four years of flights along the border and a U-2 that "probably" crossed it, without Washington''s authorization. Goodpaster thinks that giving Khrushchev a "certain degree of satisfaction" might cut the thing off.'
     n: '[[w.beschloss-mayday]], 246–47. To check: Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 104–5; G. Bernard Noble, 83; Goodpaster interview (cited there, n.). Names: Goodpaster, Herter, Khrushchev.'
-    tags: [name:herter-christian-a, name:goodpaster-andrew-j, name:khrushchev-nikita-s]
+    tags: [name:herter-christian-a, name:goodpaster-andrew-j, name:khrushchev-nikita-s, a:place:washington]
   - id: cal.1960-05-07.soviet-union-u2-12
     when: May 7
     date: '1960-05-07'
@@ -8444,7 +8445,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-11
     c: Herter telephones Allen Dulles his decision, to get the President "off the hook". Dulles promises to do "anything" to help, but hangs up very upset, believing that admitting flights without high-level permission will turn attention on the CIA and bring a Senate inquiry that could wreck American intelligence.
     n: '[[w.beschloss-mayday]], 247. To check: telephone call, May 7, 1960, Christian A. Herter Papers; Goodpaster and Dillon interviews (cited there, n.). Names: Allen Dulles, Herter.'
-    tags: [name:herter-christian-a, name:dulles-allen-w]
+    tags: [name:herter-christian-a, name:dulles-allen-w, a:polity:ussr]
   - id: cal.1960-05-07.soviet-union-u2-13
     when: May 7
     date: '1960-05-07'
@@ -8455,7 +8456,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-7
     c: Eisenhower plays golf with George Allen at Gettysburg while reporters in the Gettysburg Hotel, indignant at twelve hours without a response, ask where the President is. He is waiting for Herter, not wishing to alarm the nation by rushing back to Washington.
     n: '[[w.beschloss-mayday]], 247. To check: T.R.B., *New Republic*, May 23, 1960; Goodpaster interview (cited there, n.). Names: Allen, Eisenhower, Herter.'
-    tags: [name:eisenhower-dwight-d, name:george-e-allen, name:herter-christian-a]
+    tags: [name:eisenhower-dwight-d, name:george-e-allen, name:herter-christian-a, a:place:gettysburg, a:place:washington, a:polity:ussr]
   - id: cal.1960-05-07.soviet-union-u2-14
     when: May 7
     date: '1960-05-07'
@@ -8467,7 +8468,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-13
     c: 'Late in the afternoon, as Hagerty warns him of the damage of his conspicuous calm, the red telephone rings: Herter outlines the statement. Eisenhower asks whether another is "really necessary"; Goodpaster says Herter considered it carefully, to see whether the Russians would end the escalation; Eisenhower thinks it "might prove to be a mistake" but "worth a try".'
     n: '[[w.beschloss-mayday]], 247–48. To check: [[w.wise-u-2-affair]], 105; Goodpaster interview; [[w.eisenhower-white-house-years]], 550 (cited there, n.). Names: Eisenhower, Goodpaster, Hagerty, Herter.'
-    tags: [name:eisenhower-dwight-d, name:hagerty-james-c, name:herter-christian-a, name:goodpaster-andrew-j]
+    tags: [name:eisenhower-dwight-d, name:hagerty-james-c, name:herter-christian-a, name:goodpaster-andrew-j, a:polity:ussr]
     time_range:
       - 1960-05-07T16:00Z
       - 1960-05-07T22:00Z
@@ -8483,7 +8484,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-14
     c: 'Shortly after six White, who had burst into Herter''s office crying that he had to have a statement, is handed it; Bohlen tells him to stick to the paper. Reporters ask why "probably", whether the pilot decided on his own, whether NASA flights cover someone else; White: "I have to leave you with what is stated in the statement."'
     n: '[[w.beschloss-mayday]], 248–49. To check: [[w.wise-u-2-affair]], 106–7; Dillon interview (cited there, n.). Names: Bohlen, Herter, White.'
-    tags: [name:white-lincoln-p, name:bohlen-charles-e, name:herter-christian-a]
+    tags: [name:white-lincoln-p, name:bohlen-charles-e, name:herter-christian-a, a:polity:ussr]
   - id: cal.1960-05-07.soviet-union-u2-16
     when: May 7
     date: '1960-05-07'
@@ -8503,7 +8504,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-16
     c: Dean Acheson, lecturing at the National War College when the news comes, later recalls never having seen "a madder, more disgusted group of officers".
     n: '[[w.beschloss-mayday]], 249. To check: Acheson to Truman, May 23, 1960, Truman Post-Presidential Papers (cited there, n.). Names: Acheson.'
-    tags: [name:acheson-dean-g]
+    tags: [name:acheson-dean-g, a:polity:ussr]
   - id: cal.1960-05-07.soviet-union-u2-22
     when: May 7
     date: '1960-05-07'
@@ -8516,7 +8517,7 @@ entries:
       rows:
         - 'w.cq-weekly-report May 13, 1960, 835: all'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d26: all'
-    tags: [name:khrushchev-nikita-s, name:powers-francis-gary]
+    tags: [name:khrushchev-nikita-s, name:powers-francis-gary, a:place:moscow, a:polity:tr, a:place:peshawar, a:polity:no]
   - id: cal.1960-05-07.soviet-union-u2-20
     when: May 7
     date: '1960-05-07'
@@ -8525,7 +8526,7 @@ entries:
     also: [britain]
     c: British intelligence tells Macmillan that the U-2 had had "a failure (perhaps of oxygen), lost height and been shot down."
     n: '[[w.beschloss-mayday]], 467. To check: Macmillan, *Pointing the Way*, 195 (cited by [[w.beschloss-mayday]], 467, n.). Names: Macmillan.'
-    tags: [name:macmillan-harold]
+    tags: [name:macmillan-harold, a:polity:ussr]
   - id: cal.1960-05-08.soviet-union-u2
     when: May 8
     date: '1960-05-08'
@@ -9209,7 +9210,7 @@ entries:
     thread: soviet-union-u2
     c: 'Eisenhower, wearing a Mother''s Day carnation, goes to church at Gettysburg, inwardly rebelling at the statement: he chafes at silence while Khrushchev gives a "passionate but highly distorted presentation", and at having to deny approving the flight, lest Khrushchev prove he did, or a leak show that he approved every flight. He will not blame subordinates; to Milton Eisenhower''s plea not to take the rap he barks that it would be a "glaring and permanent injustice" and show him not in control.'
     n: '[[w.beschloss-mayday]], 252. To check: *New York Times*, May 9, 1960; [[w.eisenhower-white-house-years]], 550–53; Milton Eisenhower interview (cited there, n.). Names: Milton Eisenhower, Eisenhower, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:eisenhower-milton-s]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:eisenhower-milton-s, a:place:gettysburg]
     time_range:
       - 1960-05-08T10:00Z
       - 1960-05-08T16:00Z
@@ -9225,7 +9226,7 @@ entries:
       - cal.1960-05-08.soviet-union-u2-3
     c: 'Back from church, Eisenhower calls Herter: a new statement must admit that for four years U-2s have been sent into Russia under a broad presidential order, without tying him to the May Day flight. At 6 p.m. at the White House he gives Herter, Goodpaster and Hagerty their orders; all know it will be the first time a President takes public responsibility for a major act of peacetime espionage.'
     n: '[[w.beschloss-mayday]], 253. To check: telephone call, May 9, 1960, Christian A. Herter Papers; Goodpaster and Dillon interviews; [[w.eisenhower-white-house-years]], 550 (cited there, n.). Names: Eisenhower, Goodpaster, Hagerty, Herter.'
-    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:goodpaster-andrew-j, name:hagerty-james-c]
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:goodpaster-andrew-j, name:hagerty-james-c, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-08.pakistan
     when: By May 8
@@ -9234,6 +9235,7 @@ entries:
     also: [soviet-union-u2]
     c: 'A Pakistani spokesman says the Russians seem to have a "pathological conviction" that the country houses secret foreign bases: "We have categorically told them that no such bases exist in Pakistan."'
     n: '[[w.beschloss-mayday]], 267–68. To check: *Baltimore Sun*, May 8, 1960 (cited there, n.). Check: the page sets this after Gromyko''s May 13 summons; the note gives the *Baltimore Sun* of May 8.'
+    tags: [a:polity:pk, a:polity:ussr]
   - id: cal.1960-05-08.iran
     when: May 8
     date: '1960-05-08'
@@ -9241,7 +9243,7 @@ entries:
     also: [soviet-union-u2]
     c: The Shah denies all knowledge of the U-2 and announces that he is "certain the flight did not originate in Iran", which no one had suggested.
     n: '[[w.beschloss-mayday]], 268. To check: Rockwell to Herter, May 8, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Shah.'
-    tags: [name:pahlavi-mohammed-reza]
+    tags: [name:pahlavi-mohammed-reza, a:polity:ir]
   - id: cal.1960-05-08.japan
     when: May 8
     date: '1960-05-08'
@@ -9252,7 +9254,7 @@ entries:
     also: [soviet-union-u2]
     c: 'Herter cables Tokyo: the Ambassador may tell Kishi that the planes are based in Japan for weather reconnaissance, and if Kishi finds a public statement needed, the government will support it as feasible and advisable.'
     n: '[[w.beschloss-mayday]], 269. To check: Herter to MacArthur, May 8, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Herter, Kishi.'
-    tags: [name:herter-christian-a, name:kishi-nobusuke]
+    tags: [name:herter-christian-a, name:kishi-nobusuke, a:place:tokyo, a:polity:jp]
   - id: cal.1960-05-09.soviet-union
     when: May 9–11
     date: '1960-05-09'
@@ -9676,7 +9678,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d151: 1'
         - 'w.beschloss-mayday 256: 2'
-    tags: [name:khrushchev-nikita-s, a:place:moscow, a:polity:cs, a:polity:no, a:polity:pk, name:salman-ali, name:gundersen-o-c, name:hamit-batu]
+    tags: [name:khrushchev-nikita-s, name:salman-ali, name:gundersen-o-c, name:hamit-batu, a:place:moscow, a:polity:pk, a:place:peshawar, a:polity:no, a:polity:cs, a:polity:tr]
     time_zone: Europe/Moscow
   - id: cal.1960-05-09.middle-east
     when: May 9
@@ -9718,7 +9720,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d149: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d307: 1'
         - 'w.beschloss-mayday 255: 2'
-    tags: [name:eisenhower-dwight-d, name:merchant-livingston-t, name:gray-gordon, name:powers-francis-gary]
+    tags: [name:eisenhower-dwight-d, name:merchant-livingston-t, name:gray-gordon, name:powers-francis-gary, a:polity:ussr]
   - id: cal.1960-05-09.europe-and-the-alliance
     when: May 9
     date: '1960-05-09'
@@ -10673,7 +10675,7 @@ entries:
         - 'w.beschloss-mayday 259: 2'
         - 'w.luthi-sino-soviet-split 164: 4'
         - 'w.beschloss-mayday 373: 6'
-    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:eisenhower-dwight-d, a:place:washington]
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:eisenhower-dwight-d, a:place:washington, a:polity:us]
     aliases: [cal.1960-05-09.soviet-union-u2-17]
   - id: cal.1960-05-09.soviet-union-u2-16
     when: May 9
@@ -10690,7 +10692,7 @@ entries:
     thread: soviet-union-u2
     c: 'Truman, at Independence, writes Acheson that the President ought not admit he does not know what is going on: it puts the country in "a very ridiculous position with our friends", its name for honesty and fair dealing hard to recover.'
     n: '[[w.beschloss-mayday]], 249. To check: Truman to Acheson, May 9, 1960, Truman Post-Presidential Papers (cited there, n.). Names: Acheson, Truman.'
-    tags: [name:truman-harry-s, name:acheson-dean-g]
+    tags: [name:truman-harry-s, name:acheson-dean-g, a:place:independence-mo, a:polity:ussr]
   - id: cal.1960-05-09.soviet-union-u2-19
     when: May 9
     date: '1960-05-09'
@@ -10701,7 +10703,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-18
     c: 'Kelly Johnson tells reporters at Burbank that he has examined the Soviet photograph: "I am convinced that the Russians, for some reason, have released the photo of some other airplane crash"; he would like to know why they have hidden the U-2.'
     n: '[[w.beschloss-mayday]], 254. To check: *New York Times*, May 10, 1960 (cited there, n.). Names: Johnson.'
-    tags: [name:kelly-johnson]
+    tags: [name:kelly-johnson, a:place:burbank, a:polity:ussr]
   - id: cal.1960-05-09.soviet-union-u2-20
     when: May 9
     date: '1960-05-09'
@@ -10710,7 +10712,7 @@ entries:
     also: [white-house]
     c: 'After breakfast with Republican congressmen Eisenhower reaches the Oval Office "very depressed": "I would like to resign." By Whitman''s diary the spy-in-the-sky is uppermost in everyone''s minds.'
     n: '[[w.beschloss-mayday]], 254. To check: Ann Whitman Diary, May 9, 1960 (cited there, n.). Names: Eisenhower, Whitman.'
-    tags: [name:eisenhower-dwight-d, name:whitman-ann-c]
+    tags: [name:eisenhower-dwight-d, name:whitman-ann-c, a:polity:ussr]
     time_range:
       - 1960-05-09T10:00Z
       - 1960-05-09T16:00Z
@@ -10725,7 +10727,7 @@ entries:
       - cal.1960-05-09.soviet-union-u2-20
     c: At State, Herter, Dillon, Kohler, Bohlen, Gates and James Douglas draft the new U-2 statement; Bohlen stubbornly opposes implicating the President and is quickly silenced.
     n: '[[w.beschloss-mayday]], 254. To check: [[w.wise-u-2-affair]], 114–15 (cited there, n.). Names: Bohlen, Dillon, Douglas, Eisenhower, Gates, Herter, Kohler.'
-    tags: [name:herter-christian-a, name:dillon-c-douglas, name:kohler-foy-d, name:bohlen-charles-e, name:gates-thomas-s-jr, name:douglas-james-h-jr, name:eisenhower-dwight-d]
+    tags: [name:herter-christian-a, name:dillon-c-douglas, name:kohler-foy-d, name:bohlen-charles-e, name:gates-thomas-s-jr, name:douglas-james-h-jr, name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-09.soviet-union-u2-22
     when: May 9
     date: '1960-05-09'
@@ -10736,7 +10738,7 @@ entries:
       - cal.1960-05-09.soviet-union-u2-20
     c: At noon Eisenhower lunches at the Army and Navy Club with his West Point class of 1915; by the time he is back, Whitman writes, he has "bounced back". Goodpaster waits with the draft of the statement; Eisenhower changes wording that seems defensive, feeling "anything but defensive".
     n: '[[w.beschloss-mayday]], 254. To check: Ann Whitman Diary, May 9, 1960; [[w.eisenhower-white-house-years]], 550; Goodpaster interview; the draft, May 9, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Goodpaster, Whitman.'
-    tags: [name:eisenhower-dwight-d, name:whitman-ann-c, name:goodpaster-andrew-j]
+    tags: [name:eisenhower-dwight-d, name:whitman-ann-c, name:goodpaster-andrew-j, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-09.intelligence
     when: May 9
@@ -10746,7 +10748,7 @@ entries:
     also: [soviet-union-u2]
     c: Senator Francis Case tells Eisenhower that in September 1959, on a flight of congressmen from Moscow to Warsaw, Air Force men distracted the two Russian escorts in the cockpit while others photographed Soviet territory from the rear.
     n: '[[w.beschloss-mayday]], 228, 228 n.air-force-photography. To check: memorandum of conversation with the President, May 9, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Case, Eisenhower.'
-    tags: [name:case-francis-h, name:eisenhower-dwight-d]
+    tags: [name:case-francis-h, name:eisenhower-dwight-d, a:place:moscow, a:place:warsaw]
   - id: cal.1960-05-09.soviet-union-u2-24
     when: May 9
     date: '1960-05-09'
@@ -10757,7 +10759,7 @@ entries:
       - cal.1960-05-09.soviet-union-u2-9
     c: At the Capitol briefing of congressional leaders, asked fully but without apology, Allen Dulles answers reporters "About the usual"; he denies that Powers was a double agent, calls his record "exemplary", and has Arthur Lundahl show the U-2 pictures, on the President's permission; Lundahl gets a standing ovation, Dulles drops his pipe in his lap, and leaving mutters to Herter, "That was a rough one."
     n: '[[w.beschloss-mayday]], 255. To check: Goodpaster notes, May 9, 1960, Dwight D. Eisenhower Presidential Papers; Brugioni interview; [[w.wise-u-2-affair]], 116–17 (cited there, n.). See [[cal.1960-05-09.soviet-union-u2-9]]. Names: Allen Dulles, Eisenhower, Herter, Lundahl, Powers.'
-    tags: [name:dulles-allen-w, name:powers-francis-gary, name:lundahl-arthur-c, name:herter-christian-a, name:eisenhower-dwight-d]
+    tags: [name:dulles-allen-w, name:powers-francis-gary, name:lundahl-arthur-c, name:herter-christian-a, name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-09.soviet-union-u2-26
     when: May 9
     date: '1960-05-09'
@@ -10765,7 +10767,7 @@ entries:
     thread: soviet-union-u2
     c: 'Throughout the evening Soviet officers come up to Thompson wishing to smooth things over: they do not want a war with the United States.'
     n: '[[w.beschloss-mayday]], 257. To check: Harrison E. Salisbury, 489–90 (cited there, n.). Names: Thompson.'
-    tags: [name:thompson-llewellyn-e]
+    tags: [name:thompson-llewellyn-e, a:polity:us]
     time_range:
       - 1960-05-09T16:00Z
       - 1960-05-09T19:00Z
@@ -10780,6 +10782,7 @@ entries:
       - cal.1960-05-09.soviet-union
     c: 'The Associated Press bulletin: the United States acknowledges spy flights into Russia under the President''s general orders, and State does not discourage the deduction that they may continue until Soviet leaders open their borders to inspection.'
     n: '[[w.beschloss-mayday]], 258. To check: *Boston Globe*, May 10, 1960 (cited there, n.).'
+    tags: [a:polity:us, a:polity:ussr]
   - id: cal.1960-05-10.elections-1960
     when: May 10
     date: '1960-05-10'
@@ -11373,7 +11376,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d150: 3, 5, 7, 9'
         - 'w.beschloss-mayday 260: 3, 5, 7, 9'
-    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:herter-christian-a, name:merchant-livingston-t, name:kohler-foy-d, name:goodpaster-andrew-j, name:bohlen-charles-e, name:khrushchev-nikita-s, name:de-gaulle-charles, name:alphand-herve, ok:fields-time, a:place:berlin, a:polity:us]
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:herter-christian-a, name:merchant-livingston-t, name:kohler-foy-d, name:goodpaster-andrew-j, name:bohlen-charles-e, name:khrushchev-nikita-s, name:de-gaulle-charles, name:alphand-herve, ok:fields-time, a:place:berlin]
   - id: cal.1960-05-10.europe-and-the-alliance-turkey
     when: May 10
     date: '1960-05-10'
@@ -12071,7 +12074,7 @@ entries:
     also: [intelligence]
     c: 'A CIA man brings the White House the latest on what may have befallen the U-2. Kistiakowsky writes that flameout cannot be it, the pictured wreck is not a U-2, so the pilot may have landed it undamaged; his maneuvers tell strongly against his being a double agent: at most he turned state''s evidence under pressure, at least he "chickened out. Very depressing."'
     n: '[[w.beschloss-mayday]], 259–60. To check: [[w.kistiakowsky-scientist-at-the-white]], 324 (cited there, n.). Names: Kistiakowsky, Powers.'
-    tags: [name:kistiakowsky-george-b, name:powers-francis-gary]
+    tags: [name:kistiakowsky-george-b, name:powers-francis-gary, a:polity:ussr]
   - id: cal.1960-05-10.press-and-broadcasting-2
     when: May 10
     date: '1960-05-10'
@@ -12087,7 +12090,7 @@ entries:
     thread: soviet-union-u2
     c: 'At Milledgeville Barbara Powers holds a press conference from a lawn chair before her mother''s house, her leg broken waterskiing, reporters are told: "My husband is not a spy"; in view of Khrushchev''s past reuniting of separated families she hopes Gary will be returned to her.'
     n: '[[w.beschloss-mayday]], 261. To check: *New York Times* and *New York Daily News*, May 11, 1960 (cited there, n.). Names: Khrushchev, Powers, Barbara Powers.'
-    tags: [name:barbara-powers, name:khrushchev-nikita-s, name:powers-francis-gary]
+    tags: [name:barbara-powers, name:khrushchev-nikita-s, name:powers-francis-gary, a:place:milledgeville]
   - id: cal.1960-05-10.soviet-union-u2-11
     when: May 10
     date: '1960-05-10'
@@ -12096,7 +12099,7 @@ entries:
     also: [soviet-union-leadership]
     c: Khrushchev and the Party Presidium meet in Moscow to decide his answer to the State Department's latest announcement.
     n: '[[w.beschloss-mayday]], 261. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1960-05-10.soviet-union-u2-12
     when: May 10
     date: '1960-05-10'
@@ -12105,7 +12108,7 @@ entries:
     also: [pakistan, norway, turkey]
     c: White calls it typical that the Soviet Union singles out for threats smaller countries that bear no responsibility for the incident, and claims that the United States used their territory without their knowledge or permission.
     n: '[[w.beschloss-mayday]], 267. To check: State Department transcript, May 10, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: White.'
-    tags: [name:white-lincoln-p]
+    tags: [name:white-lincoln-p, a:polity:ussr, a:polity:us]
   - id: cal.1960-05-10.norway
     when: May 10
     date: '1960-05-10'
@@ -12114,7 +12117,7 @@ entries:
     also: [soviet-union-u2]
     c: Ambassador Koht lodges an official protest for the record at the State Department; Herter privately assures him that Washington will keep its promise and say that Oslo knew nothing of the flight and had no part in it.
     n: '[[w.beschloss-mayday]], 268. To check: Willis to Herter and Herter''s reply, May 10, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Herter, Koht.'
-    tags: [name:ambassador-koht, name:herter-christian-a]
+    tags: [name:ambassador-koht, name:herter-christian-a, a:place:washington, a:place:oslo]
   - id: cal.1960-05-10.soviet-union-u2-13
     when: May 10
     date: '1960-05-10'
@@ -12123,7 +12126,7 @@ entries:
     also: [japan]
     c: 'White tells the press: "There is no truth to reports that a U-2 aircraft conducted intelligence missions from Japan. Period."'
     n: '[[w.beschloss-mayday]], 269. To check: State Department transcript, May 10, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: White.'
-    tags: [name:white-lincoln-p]
+    tags: [name:white-lincoln-p, a:polity:jp, a:polity:ussr]
   - id: cal.1960-05-10.soviet-union-u2-7
     when: May 10
     date: '1960-05-10'
@@ -12138,7 +12141,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d150: all'
         - 'w.gellman-president-and-the-apprentice 541: all'
         - 'via w.gellman-president-and-the-apprentice 541 n.22: all'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:herter-christian-a, name:de-gaulle-charles]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:herter-christian-a, name:de-gaulle-charles, a:place:paris, a:polity:us]
   - id: cal.1960-05-10.soviet-union-u2-16
     when: May 10
     date: '1960-05-10'
@@ -12731,7 +12734,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d151: 2, 3'
         - 'w.beschloss-mayday 264–65: 3'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:berlin, a:polity:us, a:place:moscow]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:berlin]
     time_zone: America/New_York
   - id: cal.1960-05-11.soviet-union-u2-4
     when: May 11
@@ -13677,7 +13680,7 @@ entries:
     also: [soviet-union, press]
     c: 'In Moscow a man asks an American reporter how such things can happen without the President''s knowledge; a schoolteacher says Americans are not fanatics, a German or Japanese pilot would have killed himself; another calls Americans fools to do it and to get caught. Max Frankel of the *New York Times* reports the U-2 almost the only talk: what Muscovites seem to fear most is a reversal of the easing that has raised their living standard.'
     n: '[[w.beschloss-mayday]], 251. To check: Priscilla Johnson McMillan, unpublished article; *New York Times*, May 11, 1960 (cited there, n.). Names: Frankel.'
-    tags: [name:frankel-max]
+    tags: [name:frankel-max, a:place:moscow, a:polity:jp]
   - id: cal.1960-05-11.press-and-broadcasting
     when: May 11
     date: '1960-05-11'
@@ -13695,7 +13698,7 @@ entries:
     thread: soviet-union-u2
     c: 'Herter cables the Moscow embassy to ask Gromyko for an interview with the pilot: pass on the family''s love and prayers, that Barbara waits in Georgia with their dog, that his niece Tamie Gay is well; watch for fatigue, nervousness, pallor or glassy stare; learn whether the plane was shot down, at what altitude, and at what altitude the parachute opened.'
     n: '[[w.beschloss-mayday]], 260. To check: Herter to Freers, May 11, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Gromyko, Herter, Powers, Barbara Powers. Check: the page puts it on Tuesday, May 10; the notes date the telegram May 11.'
-    tags: [name:herter-christian-a, name:gromyko-andrei, name:barbara-powers, name:powers-francis-gary]
+    tags: [name:herter-christian-a, name:gromyko-andrei, name:barbara-powers, name:powers-francis-gary, a:place:moscow, a:place:georgia]
   - id: cal.1960-05-11.soviet-union-u2-12
     when: May 11
     date: '1960-05-11'
@@ -13704,7 +13707,7 @@ entries:
     also: [press]
     c: 'The U-2''s remains, hauled for days into the Chess Pavilion of Gorky Park, are shown: cameras, ejection seat, parachute, Kents, rubles, suicide pin; a case reads "This is what the American spy was equipped with". Muscovites call it the second American Exhibition; American military attachés plan a discreet visit; crowds are angry at the guards hurrying them; the Book of Wrath collects "Shame, shame, Eisenhower!" and demands to punish the spy.'
     n: '[[w.beschloss-mayday]], 261–62. To check: Priscilla Johnson McMillan, article; Sanche de Gramont, 269–70; [[w.wise-u-2-affair]], 124–28 (cited there, n.). Names: Eisenhower, Powers.'
-    tags: [name:powers-francis-gary, name:eisenhower-dwight-d]
+    tags: [name:powers-francis-gary, name:eisenhower-dwight-d, a:place:gorky]
   - id: cal.1960-05-11.soviet-union-u2-13
     when: May 11
     date: '1960-05-11'
@@ -13715,7 +13718,7 @@ entries:
       - cal.1960-05-11.soviet-union-u2
     c: Correspondents telephoning Khrushchev's remarks West are cut off by Moscow censors, who lift the embargo after twenty hours; the official transcript drops his saying that the endorsement had horrified him and changed his view of the President.
     n: '[[w.beschloss-mayday]], 263. To check: *New York Times*, May 12 and 13, 1960 (cited there, n.). Names: Eisenhower, Khrushchev.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:moscow]
   - id: cal.1960-05-11.soviet-union-u2-14
     when: May 11
     date: '1960-05-11'
@@ -13725,7 +13728,7 @@ entries:
       - cal.1960-05-11.soviet-union-u2-13
     c: After Khrushchev's press conference a Soviet journalist says they will make it up in Paris and the President could not easily have known of the plane; in an outdoor cafe a professor says Eisenhower will come but it will not be the same, and the professor's wife, what a welcome they would have given him before this.
     n: '[[w.beschloss-mayday]], 263. To check: Priscilla Johnson McMillan, article (cited there, n.). Names: Eisenhower, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:paris]
   - id: cal.1960-05-11.soviet-union-u2-15
     when: May 11
     date: '1960-05-11'
@@ -13736,7 +13739,7 @@ entries:
       - cal.1960-05-11.soviet-union-u2-16
     c: 'Goodpaster arrives early to draft the President''s statement for his press conference, his first remarks on the U-2: at Eisenhower''s word it says espionage is an "ugly but vital necessity", and Goodpaster makes "ugly" "distasteful". Hagerty tells the staff the President needs no "advice on how to answer questions on the U-2"; at 9:10 the President joins Goodpaster and Hagerty.'
     n: '[[w.beschloss-mayday]], 263–64. To check: Goodpaster interview; [[w.kistiakowsky-scientist-at-the-white]], 324 (cited there, n.). Names: Eisenhower, Goodpaster, Hagerty.'
-    tags: [name:goodpaster-andrew-j, name:eisenhower-dwight-d, name:hagerty-james-c]
+    tags: [name:goodpaster-andrew-j, name:eisenhower-dwight-d, name:hagerty-james-c, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-11.soviet-union-u2-16
     when: May 11
@@ -13766,7 +13769,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d151: all'
         - 'w.beschloss-mayday 264–65: all'
-    tags: [name:eisenhower-dwight-d, name:javits-jacob-k, name:cotton-norris-h, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:javits-jacob-k, name:cotton-norris-h, name:khrushchev-nikita-s, a:polity:us, a:place:moscow]
     aliases: [cal.1960-05-11.soviet-union-u2-17]
     time_zone: America/New_York
   - id: cal.1960-05-12.students
@@ -15148,7 +15151,7 @@ entries:
     thread: soviet-union-u2
     c: Goodpaster brings Thompson's message to the Oval Office in the afternoon; Eisenhower reads it, puts on spiked shoes and hits golf balls on the South Lawn for an hour; at five he goes to the Mansion, Whitman records, "nervous, tense, said his blood pressure was high".
     n: '[[w.beschloss-mayday]], 266. To check: Goodpaster interview; Ann Whitman Diary, May 11, 1960 (cited there, n.). Names: Eisenhower, Goodpaster, Thompson, Whitman. Check: the day; the notes give the diary May 11.'
-    tags: [name:goodpaster-andrew-j, name:thompson-llewellyn-e, name:eisenhower-dwight-d, name:whitman-ann-c]
+    tags: [name:goodpaster-andrew-j, name:thompson-llewellyn-e, name:eisenhower-dwight-d, name:whitman-ann-c, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1960-05-12.elections-1960-nomination
     when: May 12
@@ -15158,7 +15161,7 @@ entries:
     also: [soviet-union-u2]
     c: Stevenson, at Libertyville, is feeling "explosive, barely controllable rage" at the handling of the U-2; long refusing to run, he now tells friends he might have to reconsider, and, punching a newspaper full of foreign news, asks of Kennedy, who won West Virginia two days before, "Can he deal with this?"
     n: '[[w.beschloss-mayday]], 267. To check: [[w.martin-adlai-stevenson-and-the]], 502 (cited there, n.). Names: Kennedy, Stevenson.'
-    tags: [name:stevenson-adlai-e, name:kennedy-john-f]
+    tags: [name:stevenson-adlai-e, name:kennedy-john-f, a:place:west-virginia]
   - id: cal.1960-05-12.soviet-union-u2-13
     when: May 12
     date: '1960-05-12'
@@ -15175,7 +15178,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d153: all'
         - 'w.beschloss-mayday 266: all'
-    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:paris]
     time_zone: Europe/Paris
   - id: cal.1960-05-12.soviet-union-u2-12
     when: May 12
@@ -15185,7 +15188,7 @@ entries:
     also: [white-house]
     c: Gordon Gray writes Eisenhower that the U-2 was too secret for the 5412 Group.
     n: '[[w.beschloss-mayday]], 471. To check: Gordon Gray to Eisenhower, May 12, 1960, Eisenhower Papers, Eisenhower Library (cited by [[w.beschloss-mayday]], 471, n.). Names: Gordon Gray, Eisenhower.'
-    tags: [name:gray-gordon, name:eisenhower-dwight-d]
+    tags: [name:gray-gordon, name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-13.jobs-and-wages
     when: May 13
     date: '1960-05-13'
@@ -16393,7 +16396,7 @@ entries:
     also: [soviet-union-u2]
     c: Special Agent Auerbach writes J. Edgar Hoover that local people in San Francisco are convinced the U-2 mess "came about because of the stupidity of CIA" and that once the matter settles there should and will be a big inquiry into the CIA's operations, efficiency and secrecy.
     n: '[[w.beschloss-mayday]], 260–61. To check: Auerbach to Hoover, May 13, 1960, FBI (cited there, n.). Names: Auerbach, Hoover.'
-    tags: [name:auerbach, name:hoover-j-edgar]
+    tags: [name:auerbach, name:hoover-j-edgar, a:place:san-francisco]
   - id: cal.1960-05-14.foreign-aid
     when: May 14
     date: '1960-05-14'
@@ -16479,7 +16482,7 @@ entries:
         - 'w.yang-shangkun-riji I, 508: 1'
         - 'w.lin-yunhui-wutuobang-yundong 576 n.124: ?'
         - 'w.danhui-1959-1973 13: 5'
-    tags: [polity:prc, name:mao-zedong, name:liao-chengzhi, name:yang-shangkun, a:place:wuchang, a:polity:jp, a:polity:prc, a:polity:ussr, a:polity:cu, a:polity:br, a:polity:ar, a:polity:us]
+    tags: [polity:prc, name:mao-zedong, name:liao-chengzhi, name:yang-shangkun, a:place:wuchang, a:polity:jp, a:polity:prc, a:polity:ussr, a:polity:us, a:polity:cu, a:polity:br, a:polity:ar]
     range_basis: record
     time_range:
       - 1960-05-14T07:30Z
@@ -17060,7 +17063,7 @@ entries:
         - 'w.beschloss-mayday 272: 1'
         - 'w.beschloss-mayday 274: 1, 3'
         - 'w.beschloss-mayday 283: 2'
-    tags: [name:khrushchev-nikita-s, a:place:paris]
+    tags: [name:khrushchev-nikita-s, a:place:paris, a:polity:us]
   - id: cal.1960-05-14.soviet-union-space
     when: May 14
     date: '1960-05-14'
@@ -17420,7 +17423,7 @@ entries:
     thread: soviet-union-u2
     c: Eisenhower has a haircut in the Oval Office, sees aides, signs letters, gets a wire from Powers's sister ("Please do everything possible for safety and return of brother. Consider him your son."), and goes to Burning Tree to watch golf. Before dusk at Andrews he ignores the microphones set for a statement, salutes and boards Air Force One in a drizzle.
     n: '[[w.beschloss-mayday]], 270. To check: Powers''s sister to Eisenhower, May 14, 1960, Dwight D. Eisenhower Presidential Papers; [[w.wise-u-2-affair]], 132–33; *New York Times*, May 15, 1960 (cited there, n.). Names: Eisenhower, Powers.'
-    tags: [name:eisenhower-dwight-d, name:powers-francis-gary, ok:fields-time]
+    tags: [name:eisenhower-dwight-d, name:powers-francis-gary, ok:fields-time, a:polity:ussr]
     time_range:
       - 1960-05-14T10:00Z
       - 1960-05-14T16:00Z
@@ -17434,7 +17437,7 @@ entries:
       - cal.1960-05-14.soviet-union-u2-9
     c: 'On the flight Eisenhower, who through the week has kept an almost supernatural composure, bar a clenched oath and a moment''s depression, breaks: John Eisenhower tells him that Allen Dulles let him down and ought to be fired; the President cries that he will not shift the blame to underlings. John takes it that his father was fighting a hard battle about Dulles and "would like to have canned him". His plane carries oxygen tanks, kept by him since his heart attack and concealed by Hagerty from the press; he dozes, reads Westerns.'
     n: '[[w.beschloss-mayday]], 271. To check: John Eisenhower interview (cited there, n.). Names: Allen Dulles, John Eisenhower, Eisenhower, Hagerty.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:dulles-allen-w, name:hagerty-james-c]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:dulles-allen-w, name:hagerty-james-c, a:polity:ussr]
   - id: cal.1960-05-14.soviet-union-u2-11
     when: May 14
     date: '1960-05-14'
@@ -17443,7 +17446,7 @@ entries:
     also: [intelligence]
     c: Arthur Lundahl of the CIA briefs de Gaulle at the Élysée on the U-2 for seventy minutes, with a magnifying glass for his poor eyes; de Gaulle is "deeply impressed and very grateful."
     n: '[[w.beschloss-mayday]], 276. To check: Arthur Lundahl and Dino Brugioni, interviews by Beschloss; [[w.sulzberger-last-of-the-giants]], 750 (cited by [[w.beschloss-mayday]], 276). Names: Lundahl, de Gaulle.'
-    tags: [name:lundahl-arthur-c, name:de-gaulle-charles]
+    tags: [name:lundahl-arthur-c, name:de-gaulle-charles, a:polity:ussr]
   - id: cal.1960-05-15.soviet-union
     when: May 15–17
     date: '1960-05-15'
@@ -18246,7 +18249,7 @@ entries:
       - cal.1960-05-14.soviet-union-u2-10
     c: Over the ocean at sunrise Eisenhower wakes, reworks his arrival statement and reads the briefing books; a red carpet waits at Orly.
     n: '[[w.beschloss-mayday]], 272. To check: John Eisenhower Diary, May 1960 (cited there, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d, ok:fields-time]
+    tags: [name:eisenhower-dwight-d, ok:fields-time, a:place:orly, a:polity:ussr]
   - id: cal.1960-05-15.soviet-union-u2-22
     when: May 15
     date: '1960-05-15'
@@ -18254,7 +18257,7 @@ entries:
     thread: soviet-union-u2
     c: 'Orly, morning. Eisenhower''s arrival statement: the four should purge prejudice and rancor; the West will meet Khrushchev halfway, America going "every foot that pride and honor permit." He will be glad to meet his old friends de Gaulle and Macmillan; reporters note Khrushchev unnamed. At Houghton''s residence he reminds Herter that, should Khrushchev raise the U-2, he means to suggest they "talk privately about this."'
     n: '[[w.beschloss-mayday]], 273–74. To check: *New York Times*, May 16, 1960; [[w.wise-u-2-affair]], 143; Eisenhower to Herter, memorandum of conversation, May 15, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 273–74). Names: Eisenhower, Houghton, Herter, Khrushchev, de Gaulle, Macmillan.'
-    tags: [name:eisenhower-dwight-d, name:houghton-amory, name:herter-christian-a, name:khrushchev-nikita-s, name:de-gaulle-charles, name:macmillan-harold]
+    tags: [name:eisenhower-dwight-d, name:houghton-amory, name:herter-christian-a, name:khrushchev-nikita-s, name:de-gaulle-charles, name:macmillan-harold, a:place:orly]
     time_range:
       - 1960-05-15T05:00Z
       - 1960-05-15T11:00Z
@@ -18267,7 +18270,7 @@ entries:
     also: [soviet-union-u2]
     c: 'Keith Glennan of NASA writes in his diary on the launch of Sputnik IV with its four-ton dummy: "the Russians are successful in launching something for Ike''s benefit as he steps out of his plane in Paris."'
     n: '[[w.beschloss-mayday]], 275. To check: Keith Glennan, diary, May 15, 1960 (cited by [[w.beschloss-mayday]], 275). Names: Glennan, Eisenhower.'
-    tags: [name:glennan-thomas-k-jr, name:eisenhower-dwight-d, ok:fields-place]
+    tags: [name:glennan-thomas-k-jr, name:eisenhower-dwight-d, ok:fields-place, a:place:paris, a:polity:ussr]
   - id: cal.1960-05-15.soviet-union-u2-24
     when: May 15
     date: '1960-05-15'
@@ -18287,7 +18290,7 @@ entries:
     part_of: cal.1960-05-15.soviet-union-u2-5
     c: 'At the residence Thompson advises breaking off, if at all, over something other than spy flights: Khrushchev may be testing the allies, and is vulnerable at home over his impulsiveness. Bohlen would tell the Russians at once that the United States will stand firm. Eisenhower asks why Khrushchev did not issue the threat five days sooner; he faults the CIA for missing the Russians'' "emotional, even pathological reaction" to violated frontiers, and would open tomorrow with a simple statement on espionage.'
     n: '[[w.beschloss-mayday]], 278–79. To check: memorandum of conversation with the President, May 15, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 278–79). Names: Thompson, Bohlen, Eisenhower, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:thompson-llewellyn-e, name:bohlen-charles-e, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:thompson-llewellyn-e, name:bohlen-charles-e, name:khrushchev-nikita-s, a:polity:us]
   - id: cal.1960-05-15.soviet-union-u2-26
     when: May 15
     date: '1960-05-15'
@@ -18307,7 +18310,7 @@ entries:
     thread: soviet-union-u2
     c: At 8:20 p.m. Eisenhower joins the Houghtons and houseguests for cocktails and dinner, served at nine. John Eisenhower tries to arrange a private meeting of his father with Macmillan; Eisenhower says it is too late and goes to bed at 10:15.
     n: '[[w.beschloss-mayday]], 280. To check: John Eisenhower, diary, May 1960 (cited by [[w.beschloss-mayday]], 280). Names: Eisenhower, Houghton, Eisenhower (John), Macmillan.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:macmillan-harold, name:houghton-amory]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:macmillan-harold, name:houghton-amory, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-15.soviet-union-u2-28
     when: May 15
@@ -18316,7 +18319,7 @@ entries:
     thread: soviet-union-u2
     c: 'Macmillan writes in his diary: "Dinner quietly at Embassy. I went to bed with rather a heavy heart, but not without hope."'
     n: '[[w.beschloss-mayday]], 280. To check: [[w.macmillan-pointing-the-way-1959]], 204 (cited by [[w.beschloss-mayday]], 280). Names: Macmillan.'
-    tags: [name:macmillan-harold]
+    tags: [name:macmillan-harold, a:polity:ussr]
     time_range:
       - 1960-05-15T18:00Z
       - 1960-05-15T21:00Z
@@ -18343,6 +18346,7 @@ entries:
     also: [press]
     c: A civilian radio announcer near Lowry Air Force Base calls all F-101 and F-102 fighter pilots to a Code Three alert, terrifying citizens. In Washington reporters ask whether a general has seized power or war is near; the Pentagon press office cannot tell them, and only later calls it an exercise.
     n: '[[w.beschloss-mayday]], 281. To check: [[w.wise-u-2-affair]], 146–47; Senate Foreign Relations Committee, *Executive Sessions*, vol. 12, 351, 394; Peter Lyon, *Eisenhower: Portrait of the Hero* (1974), 813; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 124, 138 (cited by [[w.beschloss-mayday]], 281). Check: the day.'
+    tags: [a:place:washington]
   - id: cal.1960-05-15.elections-1960-nixon-4
     when: May 15
     date: '1960-05-15'
@@ -18352,7 +18356,7 @@ entries:
     part_of: cal.1960-05-15.elections-1960-nixon-2
     c: Nixon, in a late-night television interview with David Susskind, says the flights may have to continue, and asks what position announcing their end would put the United States and its allies in.
     n: '[[w.beschloss-mayday]], 280. To check: [[w.wise-u-2-affair]], 147–48; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 75 (cited by [[w.beschloss-mayday]], 280). See [[cal.1960-05-15.elections-1960-nixon-2]]. Names: Nixon, Susskind.'
-    tags: [name:nixon-richard-m, name:david-susskind, ok:fields-time]
+    tags: [name:nixon-richard-m, name:david-susskind, ok:fields-time, a:polity:us]
     time_range:
       - 1960-05-16T02:00Z
       - 1960-05-16T04:00Z
@@ -19274,7 +19278,7 @@ entries:
         - 'w.beschloss-mayday 292: 2'
         - 'w.beschloss-mayday 291: 3'
         - 'w.beschloss-mayday 292: 1, 2, 3'
-    tags: [name:macmillan-harold, name:eisenhower-dwight-d, name:de-gaulle-charles, name:khrushchev-nikita-s, a:place:paris]
+    tags: [name:macmillan-harold, name:eisenhower-dwight-d, name:de-gaulle-charles, name:khrushchev-nikita-s, a:place:paris, a:place:moscow]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.latin-america-peru
     when: May 16
@@ -19798,7 +19802,7 @@ entries:
         - 'w.taubman-khrushchev 463: 1'
         - 'w.beschloss-mayday 288: 2'
         - 'w.beschloss-mayday 288: 1, 2'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:polity:us, a:place:paris]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-21
     when: May 16
@@ -19944,7 +19948,7 @@ entries:
         - 'w.taubman-khrushchev 463–64: 4, 5'
         - 'w.beschloss-mayday 289: 3'
         - 'w.beschloss-mayday 288: 4, 2'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:de-gaulle-charles, a:polity:us]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:de-gaulle-charles, a:polity:us, a:polity:ussr]
   - id: cal.1960-05-16.soviet-union-u2-24
     when: May 16
     date: '1960-05-16'
@@ -19963,7 +19967,7 @@ entries:
       rows:
         - 'w.taubman-khrushchev 464: 3, 4, 5'
         - 'w.beschloss-mayday 290: 4, 2'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:macmillan-harold, name:de-gaulle-charles, ok:fields-time, a:place:paris]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:macmillan-harold, name:de-gaulle-charles, ok:fields-time, a:place:paris, a:polity:hu]
   - id: cal.1960-05-16.soviet-union-u2-30
     when: May 16
     date: '1960-05-16'
@@ -20005,7 +20009,7 @@ entries:
     also: [soviet-union-u2]
     c: Gates, judging the summit about to collapse, clears an alert with Eisenhower and Herter and moves from the Ritz to a command post in Houghton's residence for most of the night. Shortly after midnight the word goes out; in Washington the Joint Chiefs decree a Code Three, on a scale of one to five, and forces man battle stations.
     n: '[[w.beschloss-mayday]], 281. To check: [[w.wise-u-2-affair]], 146–47; Senate Foreign Relations Committee, *Executive Sessions*, vol. 12, 351, 394; Peter Lyon, *Eisenhower: Portrait of the Hero* (1974), 813; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 124, 138 (cited by [[w.beschloss-mayday]], 281). Names: Gates, Eisenhower, Herter. See [[cal.1960-05-15.soviet-union]]. See [[cal.1960-05-15.soviet-union]].'
-    tags: [name:gates-thomas-s-jr, name:eisenhower-dwight-d, name:herter-christian-a]
+    tags: [name:gates-thomas-s-jr, name:eisenhower-dwight-d, name:herter-christian-a, a:place:washington]
     time_range:
       - 1960-05-15T23:00Z
       - 1960-05-16T05:00Z
@@ -20019,7 +20023,7 @@ entries:
     thread: soviet-union-u2
     c: John Eisenhower writes in his diary of the noise of the Paris traffic, the grinding of truck gears at 5:15 in the morning.
     n: '[[w.beschloss-mayday]], 281–82. To check: John Eisenhower, diary, May 1960 (cited by [[w.beschloss-mayday]], 282). Names: Eisenhower (John).'
-    tags: [name:eisenhower-john-s-d]
+    tags: [name:eisenhower-john-s-d, a:place:paris, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-31
     when: May 16
@@ -20039,7 +20043,7 @@ entries:
     thread: soviet-union-u2
     c: Macmillan, having scarcely slept, breakfasts with Eisenhower at eight. By his diary Eisenhower is "depressed and uncertain"; Macmillan assures him they stand absolutely together and that the set-back is bad luck, and Eisenhower cheers somewhat, still not knowing what to do.
     n: '[[w.beschloss-mayday]], 282. To check: memorandum of conversation with the President, May 16, 1960, Eisenhower Library; John Eisenhower, diary, May 1960; [[w.macmillan-pointing-the-way-1959]], 204–5 (cited by [[w.beschloss-mayday]], 282). Names: Macmillan, Eisenhower.'
-    tags: [name:macmillan-harold, name:eisenhower-dwight-d]
+    tags: [name:macmillan-harold, name:eisenhower-dwight-d, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-34
     when: May 16
@@ -20049,7 +20053,7 @@ entries:
     also: [intelligence]
     c: A senior American asks Colonel Vernon Walters to bring a bugging device into the Élysée conference room; Walters refuses, since the French are good at detecting them and de Gaulle would be furious.
     n: '[[w.beschloss-mayday]], 284. To check: [[w.walters-silent-missions]], 342 (cited by [[w.beschloss-mayday]], 284). Names: Walters, de Gaulle.'
-    tags: [name:walters-vernon-a, name:de-gaulle-charles]
+    tags: [name:walters-vernon-a, name:de-gaulle-charles, a:polity:ussr]
     time_range:
       - 1960-05-16T05:00Z
       - 1960-05-16T11:00Z
@@ -20084,7 +20088,7 @@ entries:
     also: [press]
     c: Radio Moscow repeats highlights of Khrushchev's statement every half hour; an *Izvestia* cartoon shows the Statue of Liberty replaced by Powers as Liberty of Espionage; staged workers' meetings resolve that Eisenhower cannot be welcomed; *Literaturnaya Gazeta* prints an open letter of Sholokhov and others against American spying; evening television runs a film on American "atrocities" in Korea.
     n: '[[w.beschloss-mayday]], 291. Check: the day. Names: Khrushchev, Powers, Eisenhower, Sholokhov.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:sholokhov, name:powers-francis-gary, ok:fields-time]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:sholokhov, name:powers-francis-gary, ok:fields-time, a:place:moscow]
   - id: cal.1960-05-16.soviet-union-u2-39
     when: May 16
     date: '1960-05-16'
@@ -20093,7 +20097,7 @@ entries:
     thread: soviet-union-u2
     c: At 5:15 Eisenhower wakes; John brings him a draft letter to allied leaders on the summit. He invites de Gaulle and Macmillan for a drink; Couve de Murville fears it will look like an anti-Khrushchev cabal, and Macmillan accepts.
     n: '[[w.beschloss-mayday]], 291. To check: John Eisenhower, diary, May 1960; draft letter to allied leaders, May 16, 1960, Eisenhower Library; [[w.macmillan-pointing-the-way-1959]], 207–8 (cited by [[w.beschloss-mayday]], 291). Names: Eisenhower, Eisenhower (John), de Gaulle, Macmillan, Couve de Murville.'
-    tags: [name:eisenhower-john-s-d, name:eisenhower-dwight-d, name:de-gaulle-charles, name:macmillan-harold, name:couve-de-murville-maurice]
+    tags: [name:eisenhower-john-s-d, name:eisenhower-dwight-d, name:de-gaulle-charles, name:macmillan-harold, name:couve-de-murville-maurice, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-40
     when: May 16
@@ -20104,7 +20108,7 @@ entries:
       - cal.1960-05-16.soviet-union-u2-39
     c: Eisenhower and his party dine and talk until near midnight; golf next day, proposed to show he is unshaken, is ruled out, there having been too many stories of him on the links during crises.
     n: '[[w.beschloss-mayday]], 292. To check: John Eisenhower, diary, May 1960 (cited by [[w.beschloss-mayday]], 292). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    tags: [name:eisenhower-dwight-d, a:polity:ussr]
     time_range:
       - 1960-05-16T21:00Z
       - 1960-05-16T23:00Z
@@ -20122,7 +20126,7 @@ entries:
       rows:
         - 'w.farrell-richard-nixon 274: all'
         - 'w.luthi-sino-soviet-split 164: all'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:paris]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-41
     when: May 16
@@ -20140,7 +20144,7 @@ entries:
         - 'w.cq-weekly-report May 20, 1960, 877, 909–10: all'
         - 'w.gellman-campaign-of-the-century 77: all'
         - 'via w.gellman-campaign-of-the-century 77 n.4: all'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:paris]
     time_zone: Europe/Paris
   - id: cal.1960-05-16.soviet-union-u2-42
     when: May 16
@@ -21929,7 +21933,7 @@ entries:
     also: [soviet-union-u2]
     c: 'The *New York Times* heads that the U.S.-Soviet clash disrupts the summit, Khrushchev cancels Eisenhower''s visit and the U-2 flights are ended. The Rochester *Times-Union*: America will not "bow and scrape in appeasement of the rage, real or feigned, of a Communist tyrant."'
     n: '[[w.beschloss-mayday]], 291. To check: *New York Times* and Rochester *Times-Union*, May 17, 1960 (cited by [[w.beschloss-mayday]], 291). Names: Khrushchev, Eisenhower.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:rochester]
   - id: cal.1960-05-17.elections-1960-nixon-5
     when: May 17
     date: '1960-05-17'
@@ -21937,7 +21941,7 @@ entries:
     also: [soviet-union-u2]
     c: Nixon declares that whatever happened at Paris, the struggle between the Soviet and American ways of life will go on "for our lifetime, probably for this century."
     n: '[[w.beschloss-mayday]], 291. To check: *New York Times*, May 18, 1960 (cited by [[w.beschloss-mayday]], 291). Check: the day. Names: Nixon.'
-    tags: [name:nixon-richard-m, ok:fields-place]
+    tags: [name:nixon-richard-m, ok:fields-place, a:place:paris]
   - id: cal.1960-05-17.soviet-union-u2-32
     when: May 17
     date: '1960-05-17'
@@ -21956,7 +21960,7 @@ entries:
     part_of: cal.1960-05-17.soviet-union-u2-18
     c: 'At Marnes-la-Coquette Eisenhower calls on Mayor Jean Minot with Macmillan, who asks to see the chamber where Eisenhower was made an honorary citizen; they shake hands with children. Eisenhower: after January, maybe he will come back to Paris and stay awhile.'
     n: '[[w.beschloss-mayday]], 294. To check: John Eisenhower, diary, May 1960; *New York Times*, May 18, 1960; [[w.wise-u-2-affair]], 163–64 (cited by [[w.beschloss-mayday]], 294). Names: Eisenhower, Macmillan, Minot.'
-    tags: [name:eisenhower-dwight-d, name:macmillan-harold, name:jean-minot]
+    tags: [name:eisenhower-dwight-d, name:macmillan-harold, name:jean-minot, a:place:paris, a:polity:ussr]
     time_range:
       - 1960-05-17T05:00Z
       - 1960-05-17T11:00Z
@@ -21969,7 +21973,7 @@ entries:
     part_of: cal.1960-05-17.soviet-union-u2
     c: Khrushchev takes up Malinovsky's proposal of the drive, hoping it may move French sympathy on Germany. At Pleurs Malinovsky finds his old landlady; villagers recall the bear cub his unit brought, and he asks after a young woman who worked in the tavern.
     n: '[[w.beschloss-mayday]], 294–95. To check: [[w.khrushchev-khrushchev-remembers-1974]], 519–23; *New York Times*, May 18, 1960; [[w.wise-u-2-affair]], 162–64 (cited by [[w.beschloss-mayday]], 294–95). Names: Khrushchev, Malinovsky.'
-    tags: [name:malinovsky-rodion-y, name:khrushchev-nikita-s]
+    tags: [name:malinovsky-rodion-y, name:khrushchev-nikita-s, a:polity:fr]
   - id: cal.1960-05-17.soviet-union-u2-37
     when: May 17
     date: '1960-05-17'
@@ -21997,7 +22001,7 @@ entries:
       - cal.1960-05-17.soviet-union-u2-12
     c: Khrushchev, told his terms are refused, sees Britain and France standing by their ally; he later says he had hoped de Gaulle and Macmillan would press Eisenhower to apologize, suspecting de Gaulle secretly sympathetic.
     n: '[[w.beschloss-mayday]], 296. To check: [[w.khrushchev-khrushchev-remembers-1974]], 518–19 (cited by [[w.beschloss-mayday]], 296). Names: Khrushchev, de Gaulle, Macmillan, Eisenhower.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:de-gaulle-charles, name:macmillan-harold]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:de-gaulle-charles, name:macmillan-harold, a:polity:uk, a:polity:fr]
   - id: cal.1960-05-17.soviet-union-u2-39
     when: May 17
     date: '1960-05-17'
@@ -22051,6 +22055,7 @@ entries:
       rows:
         - 'w.cq-weekly-report May 20, 1960, 910: 1'
         - 'w.beschloss-mayday 297: 1'
+    tags: [a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-17.soviet-union-u2-44
     when: May 17
@@ -22089,7 +22094,7 @@ entries:
     also: [space]
     c: T. Keith Glennan writes that "we have been turned up to the rest of the world as just another ordinary nation" mouthing moralities while doing things of doubtful character; a Soviet plane over the West would surely have had SAC alerted and on its way; the Russians could have been justified in launching missiles at this country.
     n: '[[w.beschloss-mayday]], 307. To check: T. Keith Glennan, diary, May 17, 1960 (cited by [[w.beschloss-mayday]], 307, n.). Names: Glennan.'
-    tags: [name:glennan-thomas-k-jr]
+    tags: [name:glennan-thomas-k-jr, a:polity:ussr]
   - id: cal.1960-05-17.soviet-union-u2-41
     when: May 17–18
     date: '1960-05-17'
@@ -22098,7 +22103,7 @@ entries:
     also: [congress, intelligence]
     c: 'With Eisenhower still in Paris, senators demand an inquiry: Mansfield wants to "trace the chain of command, or lack of it" behind the May Day flight and its "confusing zigzags of official pronouncements"; Goldwater: "What the CIA has done was something that had to be done."'
     n: '[[w.beschloss-mayday]], 313. To check: the *New York Times*, May 18, 1960; the *Congressional Record*, May 26, 1960 (cited by [[w.beschloss-mayday]], 313, n.). Names: Mansfield, Goldwater.'
-    tags: [name:mansfield-mike, name:goldwater-barry-m]
+    tags: [name:mansfield-mike, name:goldwater-barry-m, a:place:paris, a:polity:ussr]
   - id: cal.1960-05-17.soviet-union-u2-36
     when: May 17
     date: '1960-05-17'
@@ -22106,7 +22111,7 @@ entries:
     thread: soviet-union-u2
     c: Gorky Park. Powers is taken to see the U-2 wreckage; technicians ask about the equipment.
     n: '[[w.beschloss-mayday]], 317. To check: [[w.powers-operation-overflight]], 136–37 (cited by [[w.beschloss-mayday]], 317, n.). Names: Powers.'
-    tags: [name:powers-francis-gary]
+    tags: [name:powers-francis-gary, a:place:gorky]
   - id: cal.1960-05-17.king
     when: May 17
     date: '1960-05-17'
@@ -22130,7 +22135,7 @@ entries:
         - 'w.bissell-reflections-of-a-cold 126: 1, 2'
         - 'via w.bissell-reflections-of-a-cold 126 n.39a: 1, 2'
         - 'w.beschloss-mayday 268: 1'
-    tags: [name:herter-christian-a, name:powers-francis-gary, a:place:kabul, a:polity:af, a:place:peshawar, a:polity:ussr, name:naim-sardar-mohammad]
+    tags: [name:herter-christian-a, name:powers-francis-gary, name:naim-sardar-mohammad, a:polity:af, a:polity:pk, a:place:peshawar, a:place:kabul, a:polity:ussr]
     aliases: [cal.1960-05-18.afghanistan]
     time_range:
       - 1960-05-18T04:30Z
@@ -22320,7 +22325,7 @@ entries:
     part_of: cal.1960-05-18.soviet-union-u2-2
     c: Retired, Khrushchev says there was little hope of agreement at the Paris summit, and calls the U-2 a "landmark event". Janet Flanner calls his press conference there "the noise and violence of a quasi-riot"; pounding the table, he topples a bottle of mineral water.
     n: '[[w.beschloss-mayday]], 386 (Khrushchev); [[w.beschloss-mayday]], 299 (Flanner). To check: *The New Yorker*, June 4, 1960 (cited by [[w.beschloss-mayday]], 299, n.). Names: Khrushchev, Flanner.'
-    tags: [name:khrushchev-nikita-s, name:janet-flanner]
+    tags: [name:khrushchev-nikita-s, name:janet-flanner, a:place:paris]
     time_zone: Europe/Paris
   - id: cal.1960-05-18.soviet-union-u2-13
     when: May 18
@@ -22746,7 +22751,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d289: 1'
         - 'https://archive.org/details/departmentofstat4260unit/page/906/mode/1up: 1'
         - 'w.beschloss-mayday 297: 2'
-    tags: [name:eisenhower-dwight-d, a:polity:pt]
+    tags: [name:eisenhower-dwight-d, a:polity:pt, a:place:paris, a:place:lisbon, a:place:washington]
     time_range:
       - 1960-05-18T05:00Z
       - 1960-05-18T08:00Z
@@ -23517,7 +23522,7 @@ entries:
       - cal.1960-05-18.soviet-union-u2
     c: Naim tells the Pakistani ambassador that the violation is "extremely serious"; the ambassador denies the U-2 left from Peshawar and says that, had it done so, Pakistan had no control over what it did after takeoff. Naim then summons Norman Hannah of the American embassy and says he had thought Washington fully aware of Afghan neutrality; Hannah calls the event isolated and reaffirms American friendship, and wires that he is "somewhat relieved" at Naim's moderation.
     n: '[[w.beschloss-mayday]], 268. To check: Hannah to Herter, May 8 and 18, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). See [[cal.1960-05-18.soviet-union-u2]]. Names: Hannah, Naim. Check: the notes give Hannah''s cables of May 8 and May 18, not saying which tells this.'
-    tags: [name:naim-sardar-mohammad, name:hannah-norman-b]
+    tags: [name:naim-sardar-mohammad, name:hannah-norman-b, a:place:peshawar, a:polity:pk, a:place:washington]
   - id: cal.1960-05-18.defense-2
     when: May 18
     date: '1960-05-18'
@@ -23526,7 +23531,7 @@ entries:
     also: [congress]
     c: 'Stephen Young (D., Ohio) calls the alert "an extraordinarily reckless act": the Presidency as Eisenhower conceives it, often by remote control from Augusta and Gettysburg or at subordinates'' direction, will not do for 1960.'
     n: '[[w.beschloss-mayday]], 281. To check: Congressional Record, May 18, 1960 (cited by [[w.beschloss-mayday]], 281). Names: Young, Eisenhower.'
-    tags: [name:young-stephen-m, name:eisenhower-dwight-d]
+    tags: [name:young-stephen-m, name:eisenhower-dwight-d, a:place:ohio, a:place:gettysburg]
   - id: cal.1960-05-18.soviet-union-u2-16
     when: May 18
     date: '1960-05-18'
@@ -23544,7 +23549,7 @@ entries:
     also: [press-world]
     c: '*Izvestia*''s May 18 issue heads "U.S.A. Wrecks Summit Meeting" and ridicules Macmillan and de Gaulle as puppets in Eisenhower''s "clumsy" attempt to get Khrushchev to the Summit table without an apology; millions of Soviets go to rallies and shout epithets against the United States.'
     n: '[[w.beschloss-mayday]], 297. Names: Macmillan, de Gaulle, Eisenhower, Khrushchev.'
-    tags: [name:macmillan-harold, name:de-gaulle-charles, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:macmillan-harold, name:de-gaulle-charles, name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:polity:us]
   - id: cal.1960-05-18.soviet-union-u2-18
     when: May 18
     date: '1960-05-18'
@@ -23552,7 +23557,7 @@ entries:
     also: [press]
     c: 'The *New York Times* heads "Summit Conference Breaks Up in Dispute/West Blames Khrushchev''s Rigid Stand/He Insists on Eisenhower Spying Apology". James Reston writes that what troubled Paris was the realization that the two most powerful nations are the least experienced of the great powers, subject to accident, past habit and personal pride: "the conference that everyone lost."'
     n: '[[w.beschloss-mayday]], 297. To check: the *New York Times*, May 18, 1960, headline and Reston column (cited by [[w.beschloss-mayday]], 297, n.). Names: Reston, Khrushchev, Eisenhower.'
-    tags: [name:reston-james, name:khrushchev-nikita-s, name:eisenhower-dwight-d, ok:fields-place]
+    tags: [name:reston-james, name:khrushchev-nikita-s, name:eisenhower-dwight-d, ok:fields-place, a:place:paris]
   - id: cal.1960-05-18.soviet-union-u2-19
     when: May 18
     date: '1960-05-18'
@@ -23561,7 +23566,7 @@ entries:
     also: [white-house]
     c: 'Paris, morning. Rain ends the helicopter trip to Chartres, though John Eisenhower sees no reason it cannot fly. Eisenhower rides with Amory Houghton to Notre Dame and, at Sainte Chapelle, before a picture of a gilded crown shown only in Lent: "Well, by Lent next year, maybe I will be free to come." With the summit in ruins he speaks more and more of retirement.'
     n: '[[w.beschloss-mayday]], 298. To check: John Eisenhower, diary, May 1960; the *New York Times*, May 19, 1960; [[w.wise-u-2-affair]], 167; [[w.eisenhower-white-house-years]], 556 (cited by [[w.beschloss-mayday]], 298, n.). Names: Eisenhower, John Eisenhower, Houghton.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:houghton-amory]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:houghton-amory, a:place:paris, a:place:chartres, a:polity:ussr]
     time_range:
       - 1960-05-18T05:00Z
       - 1960-05-18T11:00Z
@@ -23577,7 +23582,7 @@ entries:
       - cal.1960-05-18.soviet-union-u2-3
     c: Paris. After Khrushchev leaves the Élysée, Eisenhower, with John and Amory Houghton, lunches with de Gaulle; coffee and brandy in the palace garden. De Gaulle, John writes, "seemed completely unperturbed by all these turns of events. Perhaps he had never put much stock in the Summit anyway."
     n: '[[w.beschloss-mayday]], 298. To check: John Eisenhower, diary, May 1960 (cited by [[w.beschloss-mayday]], 298, n.). Names: Eisenhower, John Eisenhower, Houghton, de Gaulle, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:houghton-amory, name:de-gaulle-charles, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:houghton-amory, name:de-gaulle-charles, name:khrushchev-nikita-s, a:place:paris]
   - id: cal.1960-05-18.soviet-union-u2-21
     when: May 18
     date: '1960-05-18'
@@ -23585,7 +23590,7 @@ entries:
     thread: soviet-union-u2
     c: 'A Soviet diplomat to a British reporter: "It''s a tragedy"; Muscovites had been rushing to see the spy plane''s remnants; Khrushchev trusted Eisenhower against whispers that he was a class enemy, and now finds him perhaps a good man but hopelessly weak, "dominated by the CIA"; the refusal of apologies called the Soviet Union totalitarian, its sovereignty needing no respect; a fortnight ago a tremendous reception was being prepared, which the Pentagon and Allen Dulles feared; Eisenhower will go down as one of the most feeble Presidents, "A General with no guts."'
     n: '[[w.beschloss-mayday]], 300. To check: Alexander Werth, *The Khrushchev Phase* (1961) (cited by [[w.beschloss-mayday]], 300, n.). Names: Khrushchev, Eisenhower, Allen Dulles.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:dulles-allen-w]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:dulles-allen-w, a:polity:ussr, a:polity:uk]
   - id: cal.1960-05-18.soviet-union-u2-22
     when: May 18
     date: '1960-05-18'
@@ -23594,7 +23599,7 @@ entries:
     part_of: cal.1960-05-18.soviet-union-u2-2
     c: 'Paris. Khrushchev, waving his fists, says the Soviets alone will decide whether U.S. planes overfly them, will shoot such planes down and deal "shattering blows" to their bases and those who set them up; yet relations must in the end be normalized, so that the two peoples live "not only in peace but friendship". After two and a half hours, exhausted, he raises a glass of mineral water: "Vive la paix!"'
     n: '[[w.beschloss-mayday]], 300. To check: the *New York Times*, May 19, 1960; *The New Yorker*, June 4, 1960 (both on the press conference) (cited by [[w.beschloss-mayday]], 300, n.). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:place:paris]
   - id: cal.1960-05-18.soviet-union-u2-23
     when: May 18
     date: '1960-05-18'
@@ -23604,7 +23609,7 @@ entries:
       - cal.1960-05-18.soviet-union-u2-2
     c: Paris. Eisenhower, reading the text of Khrushchev's harangue on the ticker at the American residence, cries "Incredible! Unbelievable!" Macmillan, reading it at his embassy, thinks it "reminiscent of Hitler at his worst."
     n: '[[w.beschloss-mayday]], 300. To check: *Time*, May 30, 1960; [[w.macmillan-pointing-the-way-1959]], 212 (cited by [[w.beschloss-mayday]], 300, n.). Names: Eisenhower, Khrushchev, Macmillan.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:macmillan-harold]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:macmillan-harold, a:place:paris]
   - id: cal.1960-05-18.soviet-union-u2-24
     when: May 18
     date: '1960-05-18'
@@ -23616,7 +23621,7 @@ entries:
       - cal.1960-05-18.soviet-union-u2-23
     c: Paris. A staff telegram from Washington tells Eisenhower that America is "solidly behind you" and praises his handling. By 7:45, in a white apron, he broils steaks in the backyard for the Jock Whitneys, the Thomas Gateses, the Llewellyn Thompsons and others, on equipment Laura Houghton finds; cooking is his therapy; Houghton takes guests' pictures with a new Polaroid; he commands them to drop everything and come in.
     n: '[[w.beschloss-mayday]], 301. To check: the staff telegram to Eisenhower, May 18, 1960, Eisenhower Library; John Eisenhower, diary, May 1960; [[w.eisenhower-strictly-personal]], 278 (cited by [[w.beschloss-mayday]], 301, n.). Names: Eisenhower, Whitney, Gates, Thompson, Laura Houghton, Houghton.'
-    tags: [name:eisenhower-dwight-d, name:whitney-john-h, name:gates-thomas-s-jr, name:thompson-llewellyn-e, name:laura-houghton, name:houghton-amory]
+    tags: [name:eisenhower-dwight-d, name:whitney-john-h, name:gates-thomas-s-jr, name:thompson-llewellyn-e, name:laura-houghton, name:houghton-amory, a:place:paris, a:place:washington, a:polity:ussr]
     time_zone: Europe/Paris
   - id: cal.1960-05-18.soviet-union-u2-25
     when: May 18
@@ -23630,7 +23635,7 @@ entries:
       - cal.1960-05-18.soviet-union-u2-24
     c: 'Paris. After dinner Eisenhower calls brazen interference the Johnson, Stevenson, Rayburn and Fulbright message (Kennedy not consulted) that Khrushchev reconsider, and has them told the summit has collapsed. Johnson''s office calls insisting it go; Herter calls Johnson, who irascibly holds to it, having announced it on the Senate floor; Eisenhower yields on condition of a covering note that it speaks for the "unity of America". John: the "useless exercise" was settled only by midnight.'
     n: '[[w.beschloss-mayday]], 302. To check: John Eisenhower, diary, May 1960; [[w.eisenhower-strictly-personal]], 278–79; [[w.eisenhower-white-house-years]], 557; [[w.martin-adlai-stevenson-and-the]], 500–01; Herter to Dillon, May 18, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 302, n.). See [[cal.1960-05-17.soviet-union-u2-20]]. Names: Eisenhower, John Eisenhower, Johnson, Stevenson, Rayburn, Fulbright, Kennedy, Herter, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:johnson-lyndon-b, name:stevenson-adlai-e, name:rayburn-sam, name:fulbright-j-william, name:kennedy-john-f, name:herter-christian-a, name:khrushchev-nikita-s]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:johnson-lyndon-b, name:stevenson-adlai-e, name:rayburn-sam, name:fulbright-j-william, name:kennedy-john-f, name:herter-christian-a, name:khrushchev-nikita-s, a:place:paris]
     time_range:
       - 1960-05-18T18:00Z
       - 1960-05-18T21:00Z
@@ -23645,6 +23650,7 @@ entries:
     part_of: cal.1960-05-18.soviet-union-u2-3
     c: By de Gaulle's later account Khrushchev, on his farewell call, calls Eisenhower "a second-rate fellow, a pawn in the hands of his services, incapable of commanding"; de Gaulle senses him worried about what might follow.
     n: '[[w.beschloss-mayday]], 298. To check: [[w.gaulle-memoires-despoir]], 253 (cited by [[w.beschloss-mayday]], 298, n.).'
+    tags: [a:polity:ussr]
   - id: cal.1960-05-18.japan-and-korea-treaty-2
     when: May 18
     date: '1960-05-18'
@@ -23652,7 +23658,7 @@ entries:
     thread: japan-and-korea-treaty
     c: Tokyo. Ambassador Douglas MacArthur II cables Washington that Kishi is "fighting for his political life".
     n: '[[w.beschloss-mayday]], 320. To check: MacArthur to the Secretary of State, May 18, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 320, n.). Names: MacArthur, Kishi.'
-    tags: [name:macarthur-douglas-ii, name:kishi-nobusuke]
+    tags: [name:macarthur-douglas-ii, name:kishi-nobusuke, a:place:tokyo, a:place:washington]
   - id: cal.1960-05-19.japan-and-korea
     when: May 19–20
     date: '1960-05-19'
@@ -24316,7 +24322,7 @@ entries:
     part_of: cal.1960-05-19.europe-and-the-alliance-7
     c: Lisbon, Queluz Palace. Salazar defends the Outer Seven, economic cooperation without political union, and objects to Dillon's praise of the Six; Eisenhower backs the Six, the Seven and "the Thirteen".
     n: '[FRUS 1958–60, VII, pt. 2, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d288). Names: Salazar, Eisenhower, Dillon.'
-    tags: [name:salazar-antonio-de-oliveira, name:eisenhower-dwight-d, name:dillon-c-douglas]
+    tags: [name:salazar-antonio-de-oliveira, name:eisenhower-dwight-d, name:dillon-c-douglas, a:place:lisbon]
     time_zone: Europe/Lisbon
   - id: cal.1960-05-19.europe-and-the-alliance-8
     when: May 19
@@ -25150,7 +25156,7 @@ entries:
     also: [defense]
     c: 'Walter Lippmann writes that the timing of the alert was "just a shade worse" than sending off the U-2 two weeks before the summit: and if the alert was against surprise attack, when was one less likely than with Khrushchev in Paris?'
     n: '[[w.beschloss-mayday]], 281. To check: Walter Lippmann, column, *New York Herald Tribune*, May 19, 1960 (cited by [[w.beschloss-mayday]], 281). Names: Lippmann, Khrushchev.'
-    tags: [name:lippmann-walter, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:lippmann-walter, name:khrushchev-nikita-s, ok:fields-place, a:place:paris]
   - id: cal.1960-05-19.soviet-union-u2-10
     when: May 19
     date: '1960-05-19'
@@ -25158,7 +25164,7 @@ entries:
     thread: soviet-union-u2
     c: Edward Freers, of the Embassy at Moscow, finds at the Soviet Foreign Ministry "deep regret at the breakdown of the Summit and recognition that effort must be made to get on rails again."
     n: '[[w.beschloss-mayday]], 305, n.. To check: Freers to Herter, May 19, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 305, n.). Names: Freers.'
-    tags: [name:freers-edward-l]
+    tags: [name:freers-edward-l, a:place:moscow]
   - id: cal.1960-05-19.democratic-party-2
     when: May 19
     date: '1960-05-19'
@@ -25168,7 +25174,7 @@ entries:
     part_of: cal.1960-05-19.democratic-party
     c: 'Stevenson tells Mayor Daley of Chicago he is "damned sore" about the summit and wishes to address a Cook County Democrats'' banquet. To the diners: the government flew into Russia just before the summit, denied it and admitted it, the President "proudly" taking responsibility; announced too late that the flights were ended, too late to keep Khrushchev from boiling; and ordered a worldwide alert.'
     n: '[[w.beschloss-mayday]], 303. To check: [[w.martin-adlai-stevenson-and-the]], 504–5 (cited by [[w.beschloss-mayday]], 303, n.). Names: Stevenson, Daley, Eisenhower, Khrushchev.'
-    tags: [name:stevenson-adlai-e, name:daley-richard-j, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:stevenson-adlai-e, name:daley-richard-j, name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:chicago, a:polity:ussr]
   - id: cal.1960-05-19.europe-and-the-alliance-14
     when: May 19
     date: '1960-05-19'
@@ -25179,7 +25185,7 @@ entries:
     part_of: cal.1960-05-19.europe-and-the-alliance-7
     c: Lisbon. Strolling the Queluz gardens, Eisenhower tells Ambassador Elbrick how "disgusted and fed up" he is with Khrushchev.
     n: '[[w.beschloss-mayday]], 303. To check: the *New York Times*, May 20, 1960; Merriman Smith, *A President''s Odyssey* (1961), 203 (cited by [[w.beschloss-mayday]], 303, n.). Names: Elbrick, Eisenhower, Khrushchev.'
-    tags: [name:elbrick-c-burke, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:elbrick-c-burke, name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:place:lisbon]
     time_zone: Europe/Lisbon
   - id: cal.1960-05-20.elections-1960
     when: May 20
@@ -25308,7 +25314,7 @@ entries:
         - 'w.bissell-reflections-of-a-cold 130: 1'
         - 'via w.bissell-reflections-of-a-cold 130 n.44b: 1'
         - 'w.beschloss-mayday 310: 1, 2'
-    tags: [name:eisenhower-dwight-d, name:lodge-henry-cabot, a:polity:ussr]
+    tags: [name:eisenhower-dwight-d, name:lodge-henry-cabot, a:place:washington, a:polity:ussr]
     time_range:
       - 1960-05-20T13:00Z
       - 1960-05-20T21:00Z
@@ -26653,7 +26659,7 @@ entries:
     also: [white-house]
     c: 'Andrews and Washington. Eisenhower sees Mamie in tears, averts his glance and blinks hard; *Newsweek*: the biggest disappointment of his life. A band plays; he says one can well understand "what it means to me to have this kind of welcome"; fireboats spray the Potomac; 200,000 line the route under a banner, "Thank you, Mr. President"; at the North Portico he thrusts both arms to the crowd at the fence, as on Broadway after victory in Europe.'
     n: '[[w.beschloss-mayday]], 304. To check: *Time* and *Newsweek*, May 30, 1960; the *New York Times* and *Washington Post*, May 21, 1960; [[w.wise-u-2-affair]], 169–70 (cited by [[w.beschloss-mayday]], 304, n.). Names: Eisenhower, Mamie Eisenhower.'
-    tags: [name:eisenhower-dwight-d, name:mamie-eisenhower]
+    tags: [name:eisenhower-dwight-d, name:mamie-eisenhower, a:place:washington, a:polity:ussr]
   - id: cal.1960-05-21.elections-1960
     when: May 21–June 27
     date: '1960-05-21'
@@ -27127,7 +27133,7 @@ entries:
       rows:
         - 'w.cq-weekly-report May 27, 1960, 924: 1'
         - 'w.beschloss-mayday 303: 2'
-    tags: [name:james-a-farley, name:stevenson-adlai-e, name:johnson-lyndon-b, ok:fields-place]
+    tags: [name:james-a-farley, name:stevenson-adlai-e, name:johnson-lyndon-b, ok:fields-place, a:place:paris]
   - id: cal.1960-05-21.republican-party
     when: May 21
     date: '1960-05-21'
@@ -27229,6 +27235,7 @@ entries:
     also: [soviet-union-u2]
     c: 'The *Wall Street Journal*, surveying national reaction, sums it: "It''s just too bad we got caught." The *Nation* asks how Americans would have taken a "Sergei Popoff" shot down spying over New York, the Russians pleading fear of attack and vowing to keep invading.'
     n: '[[w.beschloss-mayday]], 258–59. To check: the *Nation*, May 21, 1960 (cited there, n.).'
+    tags: [a:place:new-york-city, a:polity:ussr]
   - id: cal.1960-05-22.elections-1960-nomination
     when: May 22
     date: '1960-05-22'
@@ -28098,7 +28105,7 @@ entries:
       rows:
         - 'https://documents.un.org/api/symbol/access?s=S/PV.857&l=en&t=pdf: 2, 3'
         - 'w.beschloss-mayday 312: 2'
-    tags: [name:gromyko-andrei, name:herter-christian-a, name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:powers-francis-gary, ok:fields-time, a:polity:ussr, a:place:pearl-harbor, a:polity:af, a:polity:pk, a:polity:no, a:polity:us]
+    tags: [name:gromyko-andrei, name:herter-christian-a, name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:powers-francis-gary, ok:fields-time, a:polity:ussr, a:place:pearl-harbor, a:polity:us]
   - id: cal.1960-05-23.soviet-union-u2-10
     when: May 23
     date: '1960-05-23'
@@ -28108,7 +28115,7 @@ entries:
     part_of: cal.1960-05-23.soviet-union
     c: Gromyko, opening the debate on the flights, cites a violation of Afghanistan's airspace in May 1960 and the bases at Incirlik, in Pakistan and in Norway, and the protests of Norway and Pakistan.
     n: 'U.N. doc. [S/PV.857](https://documents.un.org/api/symbol/access?s=S/PV.857&l=en&t=pdf). Names: Gromyko.'
-    tags: [name:gromyko-andrei]
+    tags: [name:gromyko-andrei, a:polity:af, a:polity:pk, a:polity:no]
   - id: cal.1960-05-23.soviet-union-u2-4
     when: May 23
     date: '1960-05-23'
@@ -28650,7 +28657,7 @@ entries:
     part_of: cal.1960-05-23.soviet-union
     c: Gromyko argues that it takes only one plane to drop a nuclear weapon; that Khrushchev did "everything possible" at Paris to save the summit while Eisenhower again advocated "espionage and sabotage"; and likens Eisenhower's "perfidy" to Japanese diplomats "smiling in Washington before Pearl Harbor".
     n: '[[w.beschloss-mayday]], 312. To check: the *New York Times*, May 24, 1960 (cited by [[w.beschloss-mayday]], 312, n.). Names: Gromyko.'
-    tags: [name:gromyko-andrei]
+    tags: [name:gromyko-andrei, a:place:paris, a:place:washington, a:place:pearl-harbor, a:polity:jp]
   - id: cal.1960-05-24.elections-1960
     when: May 24
     date: '1960-05-24'
@@ -30462,6 +30469,7 @@ entries:
     part_of: cal.1960-05-24.soviet-union-u2
     c: 'At the National Security Council someone speaks of the need to "regain our leadership"; Eisenhower explodes: "We did not lose the leadership"; "All failures happen at the wrong time, and the failure of the U-2 on May first was no exception."'
     n: '[[w.beschloss-mayday]], 307. To check: [[w.kistiakowsky-scientist-at-the-white]], 333–36 (cited by [[w.beschloss-mayday]], 307, n.).'
+    tags: [a:polity:ussr]
   - id: cal.1960-05-25.soviet-union
     when: May 25
     date: '1960-05-25'
@@ -31618,7 +31626,7 @@ entries:
     part_of: cal.1960-05-25.soviet-union
     c: Reporting on the "remarkable events in Paris", Eisenhower displays a U-2 picture of San Diego, John Eisenhower watching off camera.
     n: '[[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 308. Names: John Eisenhower, Eisenhower.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, a:place:paris, a:place:san-diego, a:polity:ussr]
   - id: cal.1960-05-26.school-aid
     when: May 26
     date: '1960-05-26'
@@ -32083,7 +32091,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d154: 2, 3'
         - 'w.beschloss-mayday 309: 3'
-    tags: [name:mansfield-mike, name:eisenhower-dwight-d, name:russell-richard-b, a:polity:ussr]
+    tags: [name:mansfield-mike, name:eisenhower-dwight-d, name:russell-richard-b]
   - id: cal.1960-05-26.intelligence-2
     when: May 26
     date: '1960-05-26'
@@ -32093,7 +32101,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2
     c: 'At the leaders'' meeting Russell answers Mansfield''s joint committee on the CIA: a congressional group already goes over the reports, and knew long ago that the U-2s were being built; he fears leaks from staffs, which would endanger men going into Russia. Vinson and Hayden agree with Russell, and the proposal is knocked down.'
     n: '[FRUS 1958–60, X, pt. 1, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d154). Names: Russell, Mansfield, Vinson, Hayden.'
-    tags: [name:russell-richard-b, name:mansfield-mike, name:vinson-carl, name:hayden-carl]
+    tags: [name:russell-richard-b, name:mansfield-mike, name:vinson-carl, name:hayden-carl, a:polity:ussr]
   - id: cal.1960-05-26.soviet-union-u2-3
     when: May 26
     date: '1960-05-26'
@@ -32433,7 +32441,7 @@ entries:
       c: 8da23d1f
       rows:
         - 'https://documents.un.org/api/symbol/access?s=S/PV.860&l=en&t=pdf: 2, 4'
-    tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, ok:fields-place, ok:fields-time, a:polity:ussr, a:polity:us, a:place:moscow, a:polity:pl]
+    tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, ok:fields-place, ok:fields-time, a:polity:ussr, a:polity:us]
   - id: cal.1960-05-26.soviet-union-u2-29
     when: May 26
     date: '1960-05-26'
@@ -32443,7 +32451,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2-7
     c: At the Security Council Lodge shows the carved wooden Great Seal of the United States given by Russians to the ambassador in Moscow, with a listening device inside, and says well over 100 such devices have been found in U.S. missions and residences in the Soviet Union and the satellite countries, twenty-five in Poland, the latest within the past month.
     n: 'U.N. doc. [S/PV.860](https://documents.un.org/api/symbol/access?s=S/PV.860&l=en&t=pdf). The seal, para. 74, pp. 13–14; the devices, para. 75, p. 14 ([[cal.1960-05-26.soviet-union-u2-20]]). [[w.beschloss-mayday]], 312. Names: Lodge.'
-    tags: [name:lodge-henry-cabot]
+    tags: [name:lodge-henry-cabot, a:polity:us, a:place:moscow, a:polity:ussr, a:polity:pl]
   - id: cal.1960-05-26.soviet-union-u2-10
     when: May 26
     date: '1960-05-26'
@@ -33113,7 +33121,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2
     c: 'At the leaders'' meeting Eisenhower says the suspension was also his decision; the leaders, he says, will see how tremendous the U-2''s photographs of Soviet installations are. It was partly because allies are embarrassed. Bridges asks why allies protest; Eisenhower: the Scandinavians fear the Bear and disown missions once uncovered.'
     n: '[FRUS 1958–60, X, pt. 1, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d154). Names: Eisenhower, Bridges.'
-    tags: [name:eisenhower-dwight-d, name:bridges-henry-s]
+    tags: [name:eisenhower-dwight-d, name:bridges-henry-s, a:polity:ussr]
   - id: cal.1960-05-26.soviet-union-u2-23
     when: May 26
     date: '1960-05-26'
@@ -33138,7 +33146,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2
     c: 'At the leaders'' meeting Eisenhower jokes that the only way to punish him is impeachment; Rayburn: there is not time enough left for that.'
     n: '[FRUS 1958–60, X, pt. 1, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d154); [[w.beschloss-mayday]], 309. Names: Eisenhower, Rayburn.'
-    tags: [name:eisenhower-dwight-d, name:rayburn-sam]
+    tags: [name:eisenhower-dwight-d, name:rayburn-sam, a:polity:ussr]
   - id: cal.1960-05-26.middle-east-2
     when: May 26
     date: '1960-05-26'
@@ -33238,6 +33246,7 @@ entries:
     also: [soviet-union-u2]
     c: After consulting Washington, Turkey claims that it never gave the Americans leave to fly from its soil into the Soviet Union.
     n: '[[w.beschloss-mayday]], 268. To check: Turkish text, May 26, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.).'
+    tags: [a:place:washington, a:polity:tr, a:polity:ussr]
   - id: cal.1960-05-26.soviet-union-2
     when: May 26
     date: '1960-05-26'
@@ -33255,7 +33264,7 @@ entries:
       - cal.1960-05-25.soviet-union
     c: Tass calls Eisenhower's address "the same old bankrupt position". The Voice of America broadcasts the speech in Georgian, Armenian, Ukrainian, Estonian, Russian, Lithuanian and Latvian; the Soviets jam it.
     n: '[[w.beschloss-mayday]], 309. To check: the *New York Times*, May 26 and 27, 1960 (cited by [[w.beschloss-mayday]], 309, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    tags: [name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-26.soviet-union-u2-26
     when: May 26
     date: '1960-05-26'
@@ -33264,7 +33273,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2-24
     c: At the Cabinet Eisenhower says the lesson of the U-2 is perhaps to "count to ten before saying anything at all"; caving in at Paris would have been "unthinkable", leading to more vilification and no accomplishment. Bohlen holds that Khrushchev concluded in March and April he would not get what he wanted on Berlin and used the U-2 to sabotage the conference. Glennan thinks Eisenhower looks "tired" and "somewhat haggard".
     n: '[[w.beschloss-mayday]], 309. To check: the Cabinet minutes, May 26, 1960, Eisenhower Library; Glennan, diary, May 26, 1960; [[w.kistiakowsky-scientist-at-the-white]], 387–88; Gray, 273 (cited by [[w.beschloss-mayday]], 309, n.). Names: Eisenhower, Khrushchev, Bohlen, Glennan.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:bohlen-charles-e, name:glennan-thomas-k-jr]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:bohlen-charles-e, name:glennan-thomas-k-jr, a:place:paris, a:place:berlin]
   - id: cal.1960-05-26.soviet-union-u2-27
     when: May 26
     date: '1960-05-26'
@@ -33281,7 +33290,7 @@ entries:
     part_of: cal.1960-05-26.soviet-union-u2-27
     c: 'The letter goes on: he reads, walks and once sunbathed; on May 2 he was taken to see Moscow, whose people are proud of it; he does not know what will happen to him, expects a trial, would rather Barbara came after it, urges her to be careful, hopes they may still buy a house, and says he is very sorry for everything.'
     n: '[[w.beschloss-mayday]], 317. To check: Barbara Powers, *Spy Wife*, 84–87 (cited by [[w.beschloss-mayday]], 317, n.). Names: Powers, Barbara Powers.'
-    tags: [name:powers-francis-gary, name:barbara-powers]
+    tags: [name:powers-francis-gary, name:barbara-powers, a:place:moscow]
   - id: cal.1960-05-27.soviet-union
     when: May 27–June 2
     date: '1960-05-27'
@@ -34747,7 +34756,7 @@ entries:
       rows:
         - 'w.beschloss-mayday plates after 174: 1'
         - 'w.beschloss-mayday 316: 2'
-    tags: [name:herter-christian-a, name:helms-richard, name:bohlen-charles-e]
+    tags: [name:herter-christian-a, name:helms-richard, name:bohlen-charles-e, a:polity:ussr]
   - id: cal.1960-05-27.turkey-1960-coup
     when: May 27
     date: '1960-05-27'
@@ -34760,7 +34769,7 @@ entries:
       - cal.1960-05-27.europe-and-the-alliance
     c: 'Gates to Herter: "It looks like we are about to lose all our communications in Turkey", the listening posts the more vital now that no U-2 flies. Herter asks the Ambassador in Ankara to "make strong representations" to the new regime not to interfere with the installation; it agrees.'
     n: '[[w.beschloss-mayday]], 313. To check: Metin Tamkoc, *The Warrior Diplomats* (1976) (cited by [[w.beschloss-mayday]], 313, n.). Names: Gates, Herter.'
-    tags: [name:gates-thomas-s-jr, name:herter-christian-a]
+    tags: [name:gates-thomas-s-jr, name:herter-christian-a, a:polity:tr, a:place:ankara]
   - id: cal.1960-05-27.soviet-union-u2-7
     when: May 27
     date: '1960-05-27'
@@ -34770,7 +34779,7 @@ entries:
     part_of: cal.1960-05-27.soviet-union
     c: 'Herter testifies six hours, Dillon interjecting: the lesson is "Not to have accidents"; every flight ran a risk, and May 1 was bad luck; asked whether Eisenhower approved each flight, he answers, untruthfully, "It has never come up to the President", and cannot say whether flights ran between April 9 and May Day or the April 9 route. Dillon later calls such replies "gobbledy-gook", given to hide the White House''s responsibility.'
     n: '[[w.beschloss-mayday]], 314. To check: Senate Foreign Relations Committee, *Events Incident to the Summit Conference*, hearings (1960); an interview with C. Douglas Dillon (cited by [[w.beschloss-mayday]], 314, n.). See [[cal.1960-05-27.soviet-union]]; [[cal.1960-05-27.soviet-union-u2-6]]. Names: Herter, Dillon, Eisenhower.'
-    tags: [name:herter-christian-a, name:dillon-c-douglas, name:eisenhower-dwight-d]
+    tags: [name:herter-christian-a, name:dillon-c-douglas, name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05-28.king
     when: May 28
     date: '1960-05-28'
@@ -35459,7 +35468,7 @@ entries:
     part_of: cal.1960-05-28.soviet-union-2
     c: In the Great Kremlin Palace, nationally televised, Khrushchev denies the "silly allegations" in American propaganda of instability in Party and government and of opposition from officers released in the army cut; Allen Dulles's intelligence "is not worth a damn" if policy rests on such fabrications. After Camp David, he says, he warned no one knew whether Americans favoring an end to the arms race would beat the Cold Warriors.
     n: '[[w.beschloss-mayday]], 306. To check: the *New York Times*, May 29, 1960; Michel Tatu, *Power in the Kremlin* (1969), 100 (cited by [[w.beschloss-mayday]], 306, n.). Names: Khrushchev, Allen Dulles.'
-    tags: [name:khrushchev-nikita-s, name:dulles-allen-w]
+    tags: [name:khrushchev-nikita-s, name:dulles-allen-w, a:place:camp-david]
   - id: cal.1960-05-28.soviet-union-u2-6
     when: May 28
     date: '1960-05-28'
@@ -35469,7 +35478,7 @@ entries:
     part_of: cal.1960-05-28.soviet-union-2
     c: 'At Paris, he says, he had expected Eisenhower to come privately with a formula; the flights were stopped only as a favor, and the Soviet Union takes no handouts from imperialists; the President himself wants peace, but his government''s policy is another thing; he had not complained at Camp David, seeing Eisenhower''s "weak character"; Americans say their President has two jobs, golfing and being President: "Playing golf!"'
     n: '[[w.beschloss-mayday]], 306. To check: the *New York Times*, May 29, 1960; Michel Tatu, *Power in the Kremlin* (1969), 100 (cited by [[w.beschloss-mayday]], 306, n.). Names: Khrushchev, Eisenhower.'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:paris, a:polity:ussr, a:place:camp-david]
   - id: cal.1960-05-29.elections-1960-nomination
     when: May 29
     date: '1960-05-29'
@@ -39731,7 +39740,7 @@ entries:
     thread: soviet-union-u2
     c: 'Khrushchev complains that Twining, welcomed and entertained in 1956, sent a high-flying plane over the Soviet Union the next day: "Only an animal like Twining would do its dirty business in the same place it eats." The answer drawn: "Improve rockets! Improve fighter planes!"'
     n: '[[w.beschloss-mayday]], 123. To check: *Aviation Week*, May 16, 1960; *New York Times*, May 10, 1960 (cited by [[w.beschloss-mayday]], 123, n.). Names: Khrushchev, Twining. Check: the day and the occasion.'
-    tags: [name:khrushchev-nikita-s, name:twining-nathan-f]
+    tags: [name:khrushchev-nikita-s, name:twining-nathan-f, a:polity:ussr]
   - id: cal.1960-05.white-house
     when: May
     date: 1960-05
@@ -39748,7 +39757,7 @@ entries:
       - cal.1960-05-01.soviet-union
     c: 'Herter learns of the downed U-2 from a note passed to him during a NATO meeting at Athens, and is disturbed by the cover stories given out in Washington on May 3 and May 5: better to have said nothing than tell tales Khrushchev could easily disprove.'
     n: '[[w.beschloss-mayday]], 244. To check: Goodpaster and Dillon interviews; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 28–31; G. Bernard Noble, 82 (cited there, n.). Names: Herter, Khrushchev.'
-    tags: [name:herter-christian-a, name:khrushchev-nikita-s]
+    tags: [name:herter-christian-a, name:khrushchev-nikita-s, a:place:athens, a:place:washington]
   - id: cal.1960-05.soviet-union-u2-28
     when: May
     date: 1960-05
@@ -39758,7 +39767,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-16
     c: 'Humphrey, campaigning in West Virginia: "Mr. Khrushchev has us on the run in a propaganda battle now, making us look sick." Hugh Scott: "We have violated the Eleventh Commandment—Thou Shalt Not Get Caught." Capehart says Indiana constituents wonder if Washington knows what is going on; the administration should take the Senate and House into its confidence.'
     n: '[[w.beschloss-mayday]], 250. To check: *New York Times* and *Congressional Record*, May 9, 1960 (cited there, n.). Names: Capehart, Humphrey, Khrushchev, Scott.'
-    tags: [name:humphrey-hubert-h, name:scott-hugh-d-jr, name:capehart-homer-e, name:khrushchev-nikita-s]
+    tags: [name:humphrey-hubert-h, name:scott-hugh-d-jr, name:capehart-homer-e, name:khrushchev-nikita-s, a:place:west-virginia, a:place:indiana, a:place:washington]
   - id: cal.1960-05.china-moscow-1960-5
     when: May
     date: 1960-05
@@ -39769,6 +39778,7 @@ entries:
       - cal.1960-05-07.soviet-union-u2-16
     c: At an outdoor rally in Peking a million Chinese are told that the United States is "the most vicious enemy of the people of the world".
     n: '[[w.beschloss-mayday]], 250–51. To check: *New York Times*, May 10, 1960 (cited there, n.).'
+    tags: [a:place:peking, a:polity:us]
   - id: cal.1960-05.press-world
     when: May
     date: 1960-05
@@ -39778,7 +39788,7 @@ entries:
       - cal.1960-05-09.soviet-union
     c: A *Daily Sketch* cartoon shows Eisenhower addressing the pilots of the "U.S. Unintelligence Service", each with a suicide pin; *Stockholms-Tidningen* complains that Washington's first denials have become an eagerness to confess "which knows no limit".
     n: '[[w.beschloss-mayday]], 259. To check: *New York Times*, May 15, 1960 (cited there, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    tags: [name:eisenhower-dwight-d, a:place:washington]
   - id: cal.1960-05.soviet-union-u2-31
     when: May
     date: 1960-05
@@ -39797,7 +39807,7 @@ entries:
     thread: soviet-union-u2
     c: At a Washington dinner party Allen Dulles says, "We should have kept quiet."
     n: '[[w.beschloss-mayday]], 259. To check: George Carpozi, *Red Spies in Washington* (1968), 238; Andrew Tully, *CIA: The Inside Story* (1962), 127–28; Dillon interview (cited there, n.). Names: Allen Dulles.'
-    tags: [name:dulles-allen-w, ok:fields-time]
+    tags: [name:dulles-allen-w, ok:fields-time, a:place:washington, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-10
     when: May
     date: 1960-05
@@ -39805,7 +39815,7 @@ entries:
     also: [intelligence]
     c: 'General Twining, by his later account, feels the Air Force vindicated: it might have been caught, but not that way, "a disgraceful way"; old bureaucratic foes savor the egg on the faces of Allen Dulles and the CIA.'
     n: '[[w.beschloss-mayday]], 260. To check: Twining oral history, Columbia University Oral History Project (cited there, n.). Names: Allen Dulles, Twining.'
-    tags: [name:twining-nathan-f, name:dulles-allen-w]
+    tags: [name:twining-nathan-f, name:dulles-allen-w, a:polity:ussr]
   - id: cal.1960-05.pakistan
     when: May
     date: 1960-05
@@ -39824,7 +39834,7 @@ entries:
     also: [soviet-union-u2, japan-and-korea-treaty]
     c: Word is put out in Japan, perhaps with Soviet help, that U-2s flew provocative missions into Russia and China from Japanese soil; snake-dancing crowds surround the Diet with pictures of the U-2 and the legend "Patron of the Black Jets, the Black-Hearted Kishi". Business, intellectuals, religious groups, unions and Socialists had long opposed ratifying the treaty.
     n: '[[w.beschloss-mayday]], 269. To check: *Newsweek*, May 23, 1960 (cited there, n.). Names: Kishi.'
-    tags: [name:kishi-nobusuke]
+    tags: [name:kishi-nobusuke, a:polity:jp, a:polity:ussr, a:polity:prc]
   - id: cal.1960-05.soviet-union-u2-11
     when: May
     date: 1960-05
@@ -39851,7 +39861,7 @@ entries:
     also: [press]
     c: C. L. Sulzberger of the *New York Times* writes in his diary that Paris has filled up for a summit that may, because of the U-2, "be a bust." Marina Sulzberger writes that every chief of mission in Europe is there, for a series of garden and cocktail parties.
     n: '[[w.beschloss-mayday]], 273. To check: [[w.sulzberger-last-of-the-giants]], 668–69; C. L. Sulzberger, ed., *Marina: Letters and Diaries of Marina Sulzberger* (1978), 232 (cited by [[w.beschloss-mayday]], 273). Names: Sulzberger (C. L.), Sulzberger (Marina).'
-    tags: [name:sulzberger-c-l, name:marina-sulzberger]
+    tags: [name:sulzberger-c-l, name:marina-sulzberger, a:place:paris, a:polity:ussr]
   - id: cal.1960-05.china-moscow-1960-4
     when: May, after the 11th
     date: 1960-05
@@ -39862,13 +39872,14 @@ entries:
       - cal.1960-04-05.china-leadership-7
     c: Mao is invited to Moscow for the first time in three years, and refuses.
     n: '[[w.beschloss-mayday]], 274. To check: [[w.linden-khrushchev-and-the-soviet]], 101 (cited by [[w.beschloss-mayday]], 274). Check: the day. Names: Khrushchev, Mao Zedong.'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place, a:place:moscow]
   - id: cal.1960-05.soviet-union-u2-43
     when: May
     date: 1960-05
     thread: soviet-union-u2
     c: The Soviet press launches a campaign against "American aggression."
     n: '[[w.beschloss-mayday]], 274. To check: Michel Tatu, *Power in the Kremlin* (1969), 61 (cited by [[w.beschloss-mayday]], 274). Check: the day.'
+    tags: [a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-44
     when: May, after the 15th
     date: 1960-05
@@ -39878,7 +39889,7 @@ entries:
     also: [elections-1960-nixon]
     c: In Moscow a Soviet spokesman calls Nixon's remarks on the U-2 flights "brazen and shameless," evidence that Eisenhower means to wreck the summit.
     n: '[[w.beschloss-mayday]], 280–81. To check: *The Trial of the U-2* (1960), 5 (cited by [[w.beschloss-mayday]], 280–81). Check: the day. Names: Nixon, Eisenhower.'
-    tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, a:place:moscow]
   - id: cal.1960-05-31.soviet-union-u2-8
     when: May 31
     date: '1960-05-31'
@@ -39888,7 +39899,7 @@ entries:
     part_of: cal.1960-05-31.soviet-union-u2-3
     c: Allen Dulles, at times helped by Pearre Cabell, testifies that the U-2 was "one of the most valuable intelligence collection operations that any country has ever mounted", showing Soviet long-range bomber output sharply cut and a new supersonic medium bomber, and making the Russians "far less cocky"; of the start of the flights, only that the first was in July 1956. He defends Eisenhower's taking responsibility, on which he says he was not consulted and which he had privately opposed. A claim that he had acted alone, he says, might not have been widely believed.
     n: '[[w.beschloss-mayday]], 121, n. (July 1956, the defense, not consulted); [[w.beschloss-mayday]], 259, n. (July 1956, the defense, not consulted); [[w.beschloss-mayday]], 315 (the U-2''s value, Cabell, the defense, the private opposition, the claim of acting alone). To check: DFR, 342 (cited by [[w.beschloss-mayday]], 121, n.); *Executive Sessions of the Senate Foreign Relations Committee*, XII (1982), 280–86, 293–95 (cited by [[w.beschloss-mayday]], 315, n.). See [[cal.1960-05-31.soviet-union-u2-3]]. Names: Allen Dulles, Cabell, Eisenhower.'
-    tags: [name:dulles-allen-w, name:eisenhower-dwight-d, name:cabell-charles-p]
+    tags: [name:dulles-allen-w, name:eisenhower-dwight-d, name:cabell-charles-p, a:polity:ussr]
     aliases: [cal.1960-05-31.soviet-union-u2-5]
   - id: cal.1960-05.soviet-union-u2-15
     when: May
@@ -39907,7 +39918,7 @@ entries:
     also: [intelligence]
     c: Selmer Nilsen, a Norwegian fisherman later convicted as a Soviet spy, says in 1975 that at a Moscow party celebrating the downing a KGB officer told him a Soviet agent had planted a bomb in the U-2's tail before takeoff from Peshawar; and that Nilsen had covered the Bodø base for Soviet intelligence.
     n: '[[w.beschloss-mayday]], 358. To check: *Counterpoint*, and Kaiser, *Russia*, 495n, on Nilsen''s claim (cited by [[w.beschloss-mayday]], 358, n.). Names: Nilsen. Check: the day; the claim, of 1975, is Nilsen''s.'
-    tags: [name:selmer-nilsen]
+    tags: [name:selmer-nilsen, a:place:moscow, a:place:peshawar, a:place:bodo]
   - id: cal.1960-05.soviet-union-u2-17
     when: May
     date: 1960-05
@@ -39916,7 +39927,7 @@ entries:
     also: [britain]
     c: Macmillan, heavily briefed on the U-2, is under the impression that using the ejection seat would "automatically set off a mechanism to destroy the aeroplane."
     n: '[[w.beschloss-mayday]], 369. Names: Macmillan. Check: the day; the destruct device was set off by two switches.'
-    tags: [name:macmillan-harold]
+    tags: [name:macmillan-harold, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-18
     when: May
     date: 1960-05
@@ -39933,14 +39944,14 @@ entries:
     also: [white-house]
     c: 'Gates asks Allen Dulles what the pilot was supposed to say on landing; Dulles: that he is a CIA man, and give his name. The U-2 pilots had been told by their commanders they were free to tell the full truth, save certain specifications of the aircraft.'
     n: '[[w.beschloss-mayday]], 404–5 (Eisenhower to McCone, records as late as May 20; the Dec. 9, 1957 memorandum, appended to the CIA board report of Feb. 27, 1962). To check: Richard Bissell Private Papers (the transcript); Memorandum to Detachment Commanders, Dec. 9, 1957, appended to the CIA Board of Inquiry report to McCone, Feb. 27, 1962, John F. Kennedy Library (cited by [[w.beschloss-mayday]], 404–5, n.). Names: Gates, Allen Dulles. Check: the day, by Eisenhower about May 20.'
-    tags: [name:gates-thomas-s-jr, name:dulles-allen-w]
+    tags: [name:gates-thomas-s-jr, name:dulles-allen-w, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-20
     when: May
     date: 1960-05
     thread: soviet-union-u2
     c: Jimmy Carter, working the peanut fields near Plains, Georgia, when he learns of the downing, thinks, by Carter's later account, Eisenhower an "honest and good man" and regrets that his administration has been tarnished by "telling the tale" of the weather plane.
     n: '[[w.beschloss-mayday]], 401. To check: Jimmy Carter, conversation with Beschloss (cited by [[w.beschloss-mayday]], 401, n.). Names: Carter, Eisenhower.'
-    tags: [name:carter-jimmy, name:eisenhower-dwight-d]
+    tags: [name:carter-jimmy, name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-21
     when: May
     date: 1960-05
@@ -39959,7 +39970,7 @@ entries:
     also: [intelligence]
     c: Paris, after the summit collapses. Arthur Lundahl, confined all week to a CIA safe house with only the window for Paris, comes out for French onion soup with Bissell's aide Jim Cunningham. He never learns why he was ordered to stand by.
     n: '[[w.beschloss-mayday]], 302. To check: an interview with Arthur Lundahl (cited by [[w.beschloss-mayday]], 302, n.). Names: Lundahl, Bissell, Cunningham.'
-    tags: [name:lundahl-arthur-c, name:bissell-richard-m-jr, name:jim-cunningham]
+    tags: [name:lundahl-arthur-c, name:bissell-richard-m-jr, name:jim-cunningham, a:place:paris, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-23
     when: May
     date: 1960-05
@@ -39968,7 +39979,7 @@ entries:
     thread: soviet-union-u2
     c: 'Marina Sulzberger writes from Paris that they "never went to bed at all and had the wildest week in years": Chip Bohlen and the Llewellyn Thompsons some nights at the Lido, Bohlen thriving on action and crisis; Joe Alsop, prophet of doom, optimistic as never before with doom upon them, glorying in his camp followers.'
     n: '[[w.beschloss-mayday]], 302. To check: C. L. Sulzberger, ed., *Marina: Letters and Diaries of Marina Sulzberger* (1978), 231–32 (cited by [[w.beschloss-mayday]], 302, n.). Names: Marina Sulzberger, Bohlen, Thompson, Alsop.'
-    tags: [name:marina-sulzberger, name:bohlen-charles-e, name:thompson-llewellyn-e, name:alsop-joseph]
+    tags: [name:marina-sulzberger, name:bohlen-charles-e, name:thompson-llewellyn-e, name:alsop-joseph, a:place:paris, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-13
     when: May, after Berlin
     date: 1960-05
@@ -39978,7 +39989,7 @@ entries:
     also: [soviet-union]
     c: 'Moscow airport. Khrushchev, greeted by crowds, draws two frenzied circles in the air and swings his fist down; Party officials laugh and applaud: at Paris their leader has yanked the lion''s tail.'
     n: '[[w.beschloss-mayday]], 305. To check: the *New York Times*, May 22, 1960 (cited by [[w.beschloss-mayday]], 305, n.). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:place:moscow, a:place:paris]
   - id: cal.1960-05.soviet-union-u2-24
     when: May
     date: 1960-05
@@ -39986,7 +39997,7 @@ entries:
     also: [soviet-union, press-world]
     c: '*Pravda* of the Ukraine rebukes the line that Eisenhower did not really approve the flights: "Everything, absolutely everything was known to the President."'
     n: '[[w.beschloss-mayday]], 307. To check: Michel Tatu, *Power in the Kremlin* (1969), 67 (cited by [[w.beschloss-mayday]], 307, n.). Names: Eisenhower, Khrushchev.'
-    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, ok:fields-place, a:place:ukraine]
   - id: cal.1960-05.soviet-union-u2-25
     when: May, before May 25
     date: 1960-05
@@ -39996,7 +40007,7 @@ entries:
     also: [white-house, broadcasting]
     c: Congressional leaders ask Eisenhower to explain the failure to a joint session; fearing it would inflate the event, he has Moos and Goodpaster work on a television address. Robert Montgomery coaches him, though he holds makeup a sad fate for an old soldier. Of CIA boards of Soviet missile and bomber sites, Montgomery says "Spectacular"; Eisenhower wants "something the American people will understand"; Montgomery and Hagerty pick a photo of the San Diego naval air station.
     n: '[[w.beschloss-mayday]], 307. To check: an interview with Andrew Goodpaster; *Time* and *Newsweek*, June 6, 1960; the *New York Times*, May 26, 1960 (cited by [[w.beschloss-mayday]], 307, n.). Names: Eisenhower, Moos, Goodpaster, Montgomery, Hagerty.'
-    tags: [name:eisenhower-dwight-d, name:moos-malcolm-c, name:goodpaster-andrew-j, name:robert-montgomery, name:hagerty-james-c]
+    tags: [name:eisenhower-dwight-d, name:moos-malcolm-c, name:goodpaster-andrew-j, name:robert-montgomery, name:hagerty-james-c, a:place:san-diego, a:polity:ussr]
   - id: cal.1960-05.europe-and-the-alliance-britain-3
     when: May
     date: 1960-05
@@ -40006,7 +40017,7 @@ entries:
     also: [soviet-union-u2]
     c: 'Macmillan tells the Commons that seldom since the Second World War has Britain been "so united in the face of crisis": the RAF is going on full readiness, a longer draft is considered, an army cut of 55,000 is abandoned. Gaitskell asks whether Americans consulted London after the U-2 went down and on their military alert, and whether British bases would be used without consent; Lloyd answers no to the two and refuses the other.'
     n: '[[w.beschloss-mayday]], 310. To check: *Newsweek*, May 30, 1960; *The New Yorker*, June 18, 1960 (cited by [[w.beschloss-mayday]], 310, n.). Names: Macmillan, Gaitskell, Lloyd.'
-    tags: [name:macmillan-harold, name:gaitskell-hugh, name:lloyd-selwyn]
+    tags: [name:macmillan-harold, name:gaitskell-hugh, name:lloyd-selwyn, a:polity:uk, a:place:london]
   - id: cal.1960-05-31.soviet-union-u2-7
     when: May 31
     date: '1960-05-31'
@@ -40016,7 +40027,7 @@ entries:
     part_of: cal.1960-05-31.europe-and-the-alliance-france
     c: 'De Gaulle tells the French on television that France accepts the summit''s failure with composure: "international life, like life in general, is a battle"; the task is hard, but amid world alarms "you can see ... what influence French determination can have again."'
     n: '[[w.beschloss-mayday]], 310. To check: *Newsweek*, May 30, 1960 (cited by [[w.beschloss-mayday]], 310, n.). Names: de Gaulle. Check: whether this is the broadcast of May 31 (the page gives no day).'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:fr, a:polity:ussr]
   - id: cal.1960-05.soviet-union-un
     when: May
     date: 1960-05
@@ -40025,7 +40036,7 @@ entries:
     also: [soviet-union-u2]
     c: Lodge asks Anatoly Dobrynin of the Soviet Foreign Ministry why Moscow charged aggression, when trespassing would have "caught us where we were clearly in the wrong"; Dobrynin, by Lodge's later account, says the Russian word for aggression is the same as for trespassing.
     n: '[[w.beschloss-mayday]], 313. To check: Lodge, *The Storm Has Many Eyes*, 144 (cited by [[w.beschloss-mayday]], 313, n.). Names: Lodge, Dobrynin.'
-    tags: [name:lodge-henry-cabot, name:dobrynin-anatoly, ok:fields-place]
+    tags: [name:lodge-henry-cabot, name:dobrynin-anatoly, ok:fields-place, a:place:moscow]
   - id: cal.1960-05-31.soviet-union-u2-6
     when: May 31
     date: '1960-05-31'
@@ -40035,7 +40046,7 @@ entries:
     part_of: cal.1960-05-31.soviet-union-u2-3
     c: 'Dulles: "I don''t discuss what the President says to me or I say to the President"; the May 1 flight sought targets they feared they could not get later; Powers "loved flying" and was well paid, and a defector does not fly into the heart of Russia where he may be shot down.'
     n: '[[w.beschloss-mayday]], 315. To check: *Executive Sessions of the Senate Foreign Relations Committee*, XII (1982), 322–23, 338–39 (cited by [[w.beschloss-mayday]], 315, n.). Names: Allen Dulles, Powers.'
-    tags: [name:dulles-allen-w, name:powers-francis-gary]
+    tags: [name:dulles-allen-w, name:powers-francis-gary, a:polity:ussr]
   - id: cal.1960-05.soviet-union-u2-27
     when: May
     date: 1960-05
@@ -40052,7 +40063,7 @@ entries:
     also: [soviet-union-u2]
     c: Campaigning in the Oregon primary, Kennedy charges that the President let "the risk of war hang on the possibility of an engine failure".
     n: '[[w.beschloss-mayday]], 319. To check: [[w.sorensen-kennedy]], 149 (cited by [[w.beschloss-mayday]], 319, n.). See [[cal.1960-05-19.elections-1960-kennedy]]. Names: Kennedy, Eisenhower.'
-    tags: [name:kennedy-john-f, name:eisenhower-dwight-d]
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, a:place:oregon]
   - id: cal.1960-05.elections-1960-kennedy-5
     when: May–June
     date: 1960-05
@@ -40060,7 +40071,7 @@ entries:
     also: [soviet-union-u2]
     c: 'Angry telegrams deluge Kennedy''s Senate office: apologizing to Khrushchev is apologizing to the Devil; saying or implying Eisenhower goofed at the summit breeds disgust; "YOU''RE UNFIT TO BE PRESIDENT"; "Go to Russia."'
     n: '[[w.beschloss-mayday]], 319. To check: telegrams to Kennedy''s office, May and June 1960, John F. Kennedy Library (cited by [[w.beschloss-mayday]], 319, n.). Names: Kennedy, Eisenhower, Khrushchev.'
-    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:polity:ussr]
   - id: cal.1960-05.elections-1960-21
     when: May, after May 21
     date: 1960-05
@@ -40079,7 +40090,7 @@ entries:
     also: [white-house]
     c: At home polls show Eisenhower's popularity stronger than ever.
     n: '[[w.beschloss-mayday]], 303. To check: *Time* and *Newsweek*, May 30, 1960; *Economist*, May 28, 1960 (cited by [[w.beschloss-mayday]], 303, n.). Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    tags: [name:eisenhower-dwight-d, a:polity:ussr]
   - id: cal.1960-05.japan-and-korea-treaty-2
     when: May
     date: 1960-05
@@ -40088,7 +40099,7 @@ entries:
     also: [soviet-union-u2]
     c: Someone forges and disseminates a message from the American air attaché at Tokyo advising that "we trick the Japanese by temporarily removing planes from Japan to Okinawa and return them secretly" after the hullabaloo over the U-2s and the anti-Kishi demonstrations dies down.
     n: '[[w.beschloss-mayday]], 320. To check: the forged message, May 7, 1960, Eisenhower Library; [[w.dulles-craft-of-intelligence]], 150–51 (cited by [[w.beschloss-mayday]], 320, n.). Names: Kishi.'
-    tags: [name:kishi-nobusuke]
+    tags: [name:kishi-nobusuke, a:place:tokyo, a:polity:jp, a:place:okinawa]
   - id: cal.1960-05.soviet-union-leadership-4
     when: May
     date: 1960-05
@@ -40096,7 +40107,7 @@ entries:
     also: [press-world]
     c: '*Pravda* reprints on its front page a Walter Lippmann column referring to Khrushchev''s "critics within the Soviet Union".'
     n: '[[w.beschloss-mayday]], 324. To check: Michel Tatu, *Power in the Kremlin* (1969), 63–64 (cited by [[w.beschloss-mayday]], 324, n.). Names: Lippmann.'
-    tags: [name:lippmann-walter]
+    tags: [name:lippmann-walter, a:polity:ussr]
   - id: cal.1960-05.soviet-union-leadership-3
     when: May
     date: 1960-05
@@ -40104,7 +40115,7 @@ entries:
     also: [soviet-union-u2]
     c: Khrushchev says, years later, near the end of his life, that after May Day he never again regained full control of his government and had to share power with those who held that "only military force" let Moscow deal with Washington.
     n: '[[w.beschloss-mayday]], 325. To check: Harrison E. Salisbury, *A Journey for Our Times* (1983), 489 (cited by [[w.beschloss-mayday]], 325, n.). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:moscow, a:place:washington]
   - id: cal.1960-05.intelligence
     when: May
     date: 1960-05
