@@ -1154,7 +1154,6 @@ entries:
         - 'w.aitken-nixon ch. 15 at n.34: 2'
         - 'w.black-richard-m-nixon 450: 3'
         - 'via w.ambrose-nixon II, 30 n.56: 1'
-        - 'via w.black-richard-m-nixon 450 n.10a: 1, 3'
     gloss:
       text:
         - 'Black (2007): to encourage a military revolt against an ally was "a mad and immoral enterprise"; Lodge could at least have assured the Diems'' safe exit. ([[w.black-richard-m-nixon]], 450).'
@@ -5152,6 +5151,40 @@ entries:
       text:
         - 'Black (2007): Eisenhower "possibly was losing touch with the world by this time"; his faith in his countrymen and in Kennedy was "touching but misplaced, and not shared by Nixon". Black''s note: Nixon "declined to deny it," but said that was not a "durable opinion" (conversation with Black, June 23, 1992) ([[w.black-richard-m-nixon]], 450, 450 n.10).'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:ngo-dinh-diem, name:kennedy-john-f]
+    conflict:
+      - field: src
+        ours:
+          c: e7e76d4c
+          rows:
+            - 'w.mann-grand-delusion 297: 1'
+            - 'via w.mann-grand-delusion 297 n.25b: 1'
+            - 'w.ambrose-nixon vol. 2, 31: 4, 5, 1'
+            - 'w.black-richard-m-nixon 450: 3'
+            - 'via w.ambrose-nixon II, 31 n.58: 1, 4'
+            - 'w.beschloss-crisis-years 657: 1, 4, 5, 3'
+            - 'via w.black-richard-m-nixon 450 n.10a: 1, 4, 3'
+        theirs:
+          c: e7e76d4c
+          rows:
+            - 'w.mann-grand-delusion 297: 1'
+            - 'via w.mann-grand-delusion 297 n.25b: 1'
+            - 'w.ambrose-nixon vol. 2, 31: 4, 5'
+            - 'w.ambrose-nixon vol. 2, 31: 1, 4, 5'
+            - 'w.black-richard-m-nixon 450: 3'
+            - 'via w.ambrose-nixon II, 31 n.58: 1, 4'
+            - 'via w.black-richard-m-nixon 450 n.10a: 1, 4, 3'
+            - 'via w.black-richard-m-nixon 450 n.nixon-1992: 5'
+        base:
+          c: e7e76d4c
+          rows:
+            - 'w.mann-grand-delusion 297: 1'
+            - 'via w.mann-grand-delusion 297 n.25b: 1'
+            - 'w.ambrose-nixon vol. 2, 31: 4, 5'
+            - 'w.ambrose-nixon vol. 2, 31: 1, 4, 5'
+            - 'w.black-richard-m-nixon 450: 3'
+            - 'via w.ambrose-nixon II, 31 n.58: 1, 4'
+            - 'via w.black-richard-m-nixon 450 n.10a: 1, 4, 3'
+        from: git merge lists/cal/196311.yaml
     short: Nixon and Eisenhower on Diệm's killing
     time_range:
       - 1963-11-11T14:00Z
@@ -13602,7 +13635,7 @@ entries:
     cut_from:
       '5': '4'
       '6': '4'
-    n: '[[w.nixon-rn]], 252; [[w.white-making-of-the-president-1965]], 6–7 (Nixon left Dallas at 9:05 a.m., at Idlewild by 1 p.m.); [[w.perlstein-before-the-storm]], 247 (home from Dallas; the call to Hoover: "What happened, was it one of the right-wing nuts?"); [[w.smith-on-his-own-terms]], 418 (the call; "was it one of the right wing nuts?"); [[w.witcover-resurrection-of-richard-nixon]], 60; [[w.ambrose-nixon]], vol. 2, 32. After the news from Dallas. [[w.aitken-nixon]], ch. 15 at n.25. [[w.black-richard-m-nixon]], 452; [[w.wicker-one-of-us]], 267–68 (the call to Hoover: "Was it one of the nuts?"; "No ... it was a Communist"). Check: the Marina Oswald story is Hoover''s, as Nixon tells it. See [[cal.1963-11-22.assassination]]. Names: Nixon, Hoover, Marina Oswald.'
+    n: '[[w.nixon-rn]], 252; [[w.white-making-of-the-president-1965]], 6–7 (Nixon left Dallas at 9:05 a.m., at Idlewild by 1 p.m.); [[w.perlstein-before-the-storm]], 247 (home from Dallas; the call to Hoover: "What happened, was it one of the right-wing nuts?"); [[w.smith-on-his-own-terms]], 418 (the call; "was it one of the right wing nuts?"); [[w.witcover-resurrection-of-richard-nixon]], 60; [[w.ambrose-nixon]], vol. 2, 32. After the news from Dallas. [[w.aitken-nixon]], ch. 15 at n.25. [[w.black-richard-m-nixon]], 452; [[w.wicker-one-of-us]], 267–68 (the call to Hoover: "Was it one of the nuts?"; "No ... it was a Communist"). Check: the Marina Oswald story is Hoover''s, as Nixon tells it. To check: [[w.nixon-rn]], 251 (cited by [[w.black-richard-m-nixon]], 452 n.13). See [[cal.1963-11-22.assassination]]. Names: Nixon, Hoover, Marina Oswald.'
     src:
       c: f288a33c
       rows:
