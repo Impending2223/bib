@@ -519,18 +519,13 @@ entries:
     date: '1968-04-01'
     place: memphis
     thread: king-memphis
-    c: Members of SCLC's executive staff arrive in Memphis to lay the ground for a peaceful demonstration, work left undone before the last march.{1} James Orange arrives Mar. 31 and opens talks with the Invaders.{3} On the night of Apr. 1 they ask at the Lorraine for a larger part in the strike committee and SCLC money, promising to work for a peaceful march but no guarantee.{4}
-    cut_from:
-      '3': '2'
-      '4': '2'
+    c: Members of SCLC's executive staff arrive in Memphis to lay the ground for a peaceful demonstration, work left undone before the last march.{1} James Orange arrives Mar. 31 and opens talks with the Invaders. On the night of Apr. 1 they ask at the Lorraine for a larger part in the strike committee and SCLC money, promising to work for a peaceful march but no guarantee.{2}
     n: '[[w.hsca-final-report]], 281; [[w.garrow-fbi-and-martin-luther]], 198. Names: James Orange.'
     src:
       c: 7ca01b41
       rows:
         - 'w.hsca-final-report 281: 1'
-        - 'w.garrow-fbi-and-martin-luther 198: 3, 4'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33a: 4'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33b: 4'
+        - 'w.garrow-fbi-and-martin-luther 198: 2'
     tags: [city:memphis, state:tn, a:place:memphis, name:james-orange]
   - id: cal.1968-04-01.king-2
     when: Apr. 1
@@ -790,7 +785,7 @@ entries:
         - 'w.hsca-final-report 414 fn.7, 416: 2'
         - 'via w.hsca-final-report 416 n.46: 4, 2'
         - 'w.garrow-fbi-and-martin-luther 197: 5'
-    tags: [name:clark-ramsey, name:king-martin-luther-jr, a:place:atlanta, name:dwight-m-wells, name:levison-stanley-d, a:place:memphis, a:place:washington]
+    tags: [name:clark-ramsey, name:king-martin-luther-jr, a:place:atlanta, name:dwight-m-wells, name:levison-stanley-d]
     time_range:
       - 1968-04-02T14:00Z
       - 1968-04-02T22:00Z
@@ -1232,7 +1227,7 @@ entries:
     part_of: cal.1968-04-03.king
     c: Memphis, Mason Temple. SCLC's staff had meant Abernathy to be the main speaker, expecting rain. Finding the crowd disappointed, Abernathy sends for King and introduces him for twenty-five to thirty minutes. King vows no injunction will stop him. The rain and thunder and King's talk of death make the air eerie, and King ends the speech in a buoyant mood. Rarely have King's assistants heard King speak publicly of such things, and all are deeply moved.
     n: '[[w.garrow-fbi-and-martin-luther]], 199–200; [[w.garrow-fbi-and-martin-luther]], 200. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, Abernathy.'
-    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, a:place:memphis]
+    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david]
   - id: cal.1968-04-03.opinion
     when: Apr. 3
     date: '1968-04-03'
@@ -1505,8 +1500,6 @@ entries:
         - 'w.young-easy-burden 460–61: 1'
         - 'w.report-of-the-department 20: 2'
         - 'w.garrow-fbi-and-martin-luther 199: 3'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 3'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 3'
     tags: [name:king-martin-luther-jr, a:place:memphis]
     time_range:
       - 1968-04-03T15:00Z
@@ -1652,10 +1645,7 @@ entries:
     date: '1968-04-03'
     place: memphis
     thread: king-memphis
-    c: 'Memphis, Centenary Methodist Church, after noon.{4} King to reporters, of the federal court''s order against the march: he will ask the district judge to modify or vacate it, but will march in defiance of it if necessary; "We are not going to be stopped by Mace or injunctions."{5} King had landed at 10:33 a.m. and reached the Lorraine about 11:20; he announces a mass march for Apr. 8.{2} On the way back, about 2:15, King''s party takes side streets, and Smith believes it is trying to lose the detail.{3}'
-    cut_from:
-      '4': '1'
-      '5': '1'
+    c: 'Memphis, Centenary Methodist Church, after noon. King to reporters, of the federal court''s order against the march: he will ask the district judge to modify or vacate it, but will march in defiance of it if necessary; "We are not going to be stopped by Mace or injunctions."{1} King had landed at 10:33 a.m. and reached the Lorraine about 11:20; he announces a mass march for Apr. 8.{2} On the way back, about 2:15, King''s party takes side streets, and Smith believes it is trying to lose the detail.{3}'
     n: '[[w.branch-at-canaans-edge]], 753 (King''s party at the church from noon; back at the Lorraine with Lawson at 2:15, by the police''s log); [[w.report-of-the-department]], 19; [[w.hsca-final-report]], 417; [[w.garrow-fbi-and-martin-luther]], 198. The range is Branch''s: from noon to 2:15 p.m. Check: [[w.garrow-fbi-and-martin-luther]], 198, has King hold a brief news conference at the Lorraine on arriving, before the noon meeting at Centenary. To check: FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 19); G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 19). See [[cal.1968-04-03.king]]. Names: King.'
     src:
       c: 9dd5467d
@@ -1671,6 +1661,34 @@ entries:
       text:
         - 'HSCA (1979): Memphis FBI agents swore that no effort was made to monitor King, physically or electronically, after he reached the city on Apr. 3 ([[w.hsca-final-report]], 413).'
     tags: [name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis]
+    conflict:
+      - field: src
+        ours:
+          c: 9dd5467d
+          rows:
+            - 'w.branch-at-canaans-edge 753: 4, 5'
+            - 'w.report-of-the-department 19: 4, 5, 2'
+            - 'w.hsca-final-report 417: 3'
+            - 'w.garrow-fbi-and-martin-luther 198: 4, 5, 2, 3'
+            - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 4'
+            - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 4, 3'
+        theirs:
+          c: 9dd5467d
+          rows:
+            - 'w.branch-at-canaans-edge 753: ?'
+            - 'w.report-of-the-department 19: 1, 2'
+            - 'w.hsca-final-report 417: 3'
+            - 'w.garrow-fbi-and-martin-luther 198: 1, 2, 3'
+        base:
+          c: 9dd5467d
+          rows:
+            - 'w.branch-at-canaans-edge 753: ?'
+            - 'w.report-of-the-department 19: 4, 5, 2'
+            - 'w.hsca-final-report 417: 3'
+            - 'w.garrow-fbi-and-martin-luther 198: 4, 5, 2, 3'
+            - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 4'
+            - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 4, 3'
+        from: git merge lists/cal/196804.yaml
     time_range:
       - 1968-04-03T18:00Z
       - 1968-04-03T20:15Z
@@ -1694,8 +1712,6 @@ entries:
         - 'w.branch-at-canaans-edge 753: ?'
         - 'w.report-of-the-department 19: 3'
         - 'w.garrow-fbi-and-martin-luther 198: 2, 3'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 2'
-        - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 2'
     tags: [name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-03.vietnam-paris
@@ -1952,7 +1968,7 @@ entries:
       - cal.1968-04-03.king-memphis-9
     c: 'Harrison, flying in with King, telephones Robert G. Jensen, the FBI''s ranking agent in Memphis: in town only for the day, unsure of the plan, he will return to Atlanta about 7:30 p.m. and call if he learns anything.'
     n: '[[w.garrow-fbi-and-martin-luther]], 198. The order: after [[cal.1968-04-03.king-memphis-9]], [[w.garrow-fbi-and-martin-luther]], 198. To check: SAC Robert G. Jensen, note to file 157-1092, Apr. 3, 1968, Memphis serial 157-1092-216 (cited by [[w.garrow-fbi-and-martin-luther]], 199 n.33). Names: James A. Harrison, Robert G. Jensen, Martin Luther King.'
-    tags: [name:james-a-harrison, name:robert-g-jensen, name:king-martin-luther-jr, ok:fields-time, a:place:memphis, a:place:atlanta]
+    tags: [name:james-a-harrison, name:robert-g-jensen, name:king-martin-luther-jr, ok:fields-time]
   - id: cal.1968-04-03.king-memphis-12
     when: Apr. 3
     date: '1968-04-03'
@@ -1962,7 +1978,7 @@ entries:
     thread: king-memphis
     c: Memphis. King meets for about twenty minutes with three lawyers the American Civil Liberties Union has retained for the next day's federal hearing. He fears more violence would damage him irreparably and agrees they should ask Judge Brown to allow a Monday march under detailed supervision.
     n: '[[w.garrow-fbi-and-martin-luther]], 199. Names: Martin Luther King, Bailey Brown.'
-    tags: [name:king-martin-luther-jr, name:bailey-brown, a:place:memphis]
+    tags: [name:king-martin-luther-jr, name:bailey-brown]
   - id: cal.1968-04-04.vietnam-paris
     when: Apr. 4
     date: '1968-04-04'
@@ -2862,7 +2878,7 @@ entries:
       rows:
         - 'w.hsca-final-report 282: 1'
         - 'w.garrow-fbi-and-martin-luther 200: 2'
-    tags: [name:king-martin-luther-jr, city:memphis, state:tn, i:place:memphis, name:williams-hosea, a:place:atlanta]
+    tags: [name:king-martin-luther-jr, city:memphis, state:tn, i:place:memphis, name:williams-hosea]
     time_range:
       - 1968-04-04T12:00Z
       - 1968-04-04T18:00Z
