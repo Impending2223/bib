@@ -3226,7 +3226,7 @@ entries:
       rows:
         - 'w.pfeiffer-official-history-of-the III, 200–01, 200 n.43, and 201 n.44: 1'
         - 'w.gellman-president-and-the-apprentice 562: 3, 5, 6'
-        - 'via w.gellman-president-and-the-apprentice 562 n.65: 3, 6'
+        - 'via w.gellman-president-and-the-apprentice 562 n.65: 3, 5, 6'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, a:place:bay-of-pigs]
   - id: cal.1965-09-10.latin-america
     when: Sept. 10
@@ -3789,18 +3789,14 @@ entries:
     thread: republican-party
     also: [vietnam]
     part_of: cal.1965-09-12.republican-party
-    c: 'On *Meet the Press*: Nixon is more optimistic than eighteen months ago, foreseeing military victory in "two or three years of intensive activity"; asks bombing of military targets around Hanoi, a naval blockade of Haiphong and perhaps 200,000 men; "victory" a settlement like Korea''s in 1953, South Vietnam independent and secure, no "liberation" of the North.'
-    n: '[[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09-12.republican-party]]. Names: Nixon.'
+    c: 'On *Meet the Press*: Nixon is more optimistic than eighteen months ago, foreseeing military victory in "two or three years of intensive activity"; asks bombing of military targets around Hanoi, a naval blockade of Haiphong and perhaps 200,000 men; "victory" a settlement like Korea''s in 1953, South Vietnam independent and secure, no "liberation" of the North.{1} By Chotiner''s later account, Nixon feels that the party has been good to him and that as a national leader he must help it; that this helps him politically is a calculated risk he has to take.{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 69. [[w.ambrose-nixon]], vol. 2, 69. See [[cal.1965-09-12.republican-party]]. Names: Nixon, Chotiner.'
     src:
-      c: 760ffde5
+      c: ef263cf7
       rows:
-        - 'w.ambrose-nixon vol. 2, 69: all'
-        - 'via w.ambrose-nixon II, 69 n.31: all'
-    gloss:
-      title: Commentary
-      text:
-        - 'Chotiner, later: Nixon felt the party had been good to him and had to help it as a national leader; that it helped Nixon politically was "a calculated risk he''d have to take" ([[w.ambrose-nixon]], vol. 2, 69).'
-    tags: [name:nixon-richard-m, a:place:hanoi, a:place:haiphong, a:polity:rvn]
+        - 'via w.ambrose-nixon II, 69 n.31: 1'
+        - 'w.ambrose-nixon vol. 2, 69: 1, 2'
+    tags: [name:nixon-richard-m, a:place:hanoi, a:place:haiphong, a:polity:rvn, name:chotiner-murray-m]
   - id: cal.1965-09-12.soviet-union-leadership-2
     when: Sept. 12
     date: '1965-09-12'
@@ -10118,14 +10114,13 @@ entries:
     thread: maryland
     follows:
       - cal.1965.maryland-10
-    c: Kovens buys a share of the Charles Town, W. Va., race track.
-    n: '[[w.witcover-white-knight]], 122. Names: Kovens.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Witcover (1972): skeptics noted that a Maryland governor could help keep Maryland racing dates clear of the track''s. ([[w.witcover-white-knight]], 122).'
-        - 'Kovens (later): this had nothing to do with his work for Agnew: Charles Town races at night, Maryland''s flat tracks by day. ([[w.witcover-white-knight]], 122).'
-    tags: [name:irvin-kovens, ok:fields-time]
+    c: Kovens buys a share of the Charles Town, W. Va., race track.{1} Skeptics note that a Maryland governor could help keep Maryland racing dates clear of the track's; Kovens denies this has anything to do with his work for Agnew, Charles Town racing at night and Maryland's flat tracks by day.{2}
+    n: '[[w.witcover-white-knight]], 122. Names: Kovens, Agnew.'
+    src:
+      c: b6b2ad2e
+      rows:
+        - 'w.witcover-white-knight 122: 1, 2'
+    tags: [name:irvin-kovens, ok:fields-time, name:agnew-spiro-t, a:place:maryland]
   - id: cal.1965-09.maryland-2
     when: Sept.
     date: 1965-09
@@ -10179,6 +10174,26 @@ entries:
         - 'w.gellman-president-and-the-apprentice 562: all'
         - 'via w.gellman-president-and-the-apprentice 562 n.63: all'
     tags: [name:eisenhower-dwight-d, name:harry-guggenheim, a:polity:cu]
+  - id: cal.1965-09.china-foreign
+    when: Sept., late
+    date: 1965-09
+    at: before 1965-09-21
+    place: peking
+    thread: china-foreign
+    also: [china-afro-asian, china-moscow]
+    c: Chen Yi says the Chinese people are ready to make "giant sacrifices" in the "fight against U.S. imperialism" and the "Indian and Japanese militarists," and that the Afro-Asian conference in November will "open up a new front in the struggle against 'current revisionism.'"
+    n: '[[w.luthi-sino-soviet-split]], 328–29. To check: "Information No. 51/65," Oct. 2, 1965 (with an abbreviated text of Chen Yi''s speech), Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/IV A 2/20/220, 2 (cited by [[w.luthi-sino-soviet-split]], 329 n.192). Names: Chen Yi.'
+    tags: [name:chen-yi, a:polity:jp]
+  - id: cal.1965-09.china-moscow
+    when: Sept., late
+    date: 1965-09
+    at: before 1965-09-21
+    place: peking
+    thread: china-moscow
+    also: [soviet-union, vietnam-diplomacy]
+    c: Chinese propaganda denounces "the Soviet revisionist leading group" for taking "another step . . . in becoming an accomplice of U.S. imperialism," meaning the talk of Soviet and American diplomats at the United Nations on Vietnam.
+    n: '[[w.luthi-sino-soviet-split]], 333. To check: Qiang Zhai, "Beijing and the Vietnam Peace Talks, 1965–1968: New Evidence from Chinese Sources," *CWIHP Working Paper* no. 18, pp. 3–4, 10–11, 24 (cited by [[w.luthi-sino-soviet-split]], 333 n.214).'
+    tags: [a:polity:ussr]
   - id: cal.1965.intelligence-3
     when: Sept.
     date: 1965-09

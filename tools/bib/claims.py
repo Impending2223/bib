@@ -48,8 +48,9 @@ STYLE
  6. Verbose (verbose()): the units in order, a run of units with the same sources closed by one footnote (or one
     parenthetical, inline); each source in its form in the note (a work by its short form and the row's page; a link
     by the note's text for it; a cited record "citing" its description, joined to the work's page where both ground
-    the unit, Bluebook's "70 & n.36 (citing ...)"); the `?` rows in a last footnote with the
-    note's parenthetical; then the note's other sentences (To check, See, Names, Check) as they stand.
+    the unit, Bluebook's "70 & n.36 (citing ...)"); the `?` rows with the
+    note's parenthetical, after the last footnote as not yet matched to a sentence (in the one footnote, where one
+    serves the line); then the note's other sentences (To check, See, Names, Check) as they stand.
  7. A label (the reader's brief, R32: a sentence of the note that states a fact with its source, "The Senate sat from
     noon to 7:02 p.m.: [Daily Digest, D468](…)", "Votes: ...") stands for the unit it bears on, not the whole line;
     the mechanical map cannot tell which, and gives its items the first unit, where the entry's date and its day's
@@ -84,9 +85,17 @@ STYLE
     A linked cite with a parenthetical and no known source stays `all`, and an unlinked cite that opens on its title
     has no row (STYLE 5): neither is changed by C25.
     Any other work may take two parentheticals or more ("106 (Mahoney's words) (cited by ...)"): the row is `?`.
+12. Untied sources (the owner, Dec. 30, 2026). A line in two parts or more, some of its stored rows tied to parts and
+    others still `?`, tells the reader where some sources belong and is silent on the rest (untied()). A patch may not
+    add one: patch-check refuses an entry it makes so, or a row it leaves so (untied_new), until the patch names the
+    words (`src: {id, row, on}`; `cite` with `on:`). The entries that stood so on that day are counted against a ceiling,
+    CEILING, that only falls: `./bib check` fails above it. `./bib claims untied` lists them, `--lower` brings the
+    ceiling down to the count, `--reset "why"` sets it anew where branches join, the reason kept in the file. A field's
+    row and a witness's (`via`) are not counted, nor a `?` beside a row that ties the same source at the same page.
 """
 import collections
 import hashlib
+import os
 import re
 
 from . import markup, store
@@ -581,6 +590,55 @@ def effective(e):
     return e.get("src") or mechanical(e)
 
 
+CEILING = os.path.join("sources", "claims-ceiling.yaml")       # {untied: the count, why: ...} (STYLE 12)
+
+
+def untied(e):
+    """The rows of the entry's stored map that are tied to no part (`?`) where others are tied to one (STYLE 12); one
+    whose source another row ties at the same page is tied."""
+    src = e.get("src")
+    if not isinstance(src, dict):
+        return []
+    whole = len(e["cuts"]) < 2 if e.get("cuts") else len(units(e.get("c") or "")) < 2
+    loose, tied = [], set()
+    for r in src.get("rows") or [] if not whole else []:
+        kind, _, _, _, spec = parse_row(r) or (None,) * 5
+        if kind in (None, "via", "witness", "public"):
+            continue
+        if spec == "?":
+            loose.append(r)
+        elif spec != "all" and any(x not in FIELDS for x in spec.split(", ")):
+            tied.add(r.rpartition(": ")[0])
+    return [r for r in loose if r[:-3] not in tied] if tied else []
+
+
+def untied_new(old, new):
+    """What a patch does that STYLE 12 refuses, or None: the entry before (None: a new one) and after."""
+    was, now = untied(old) if old else [], untied(new)
+    more = [r for r in now if r not in was]
+    if not more:
+        return None
+    return ("some of the line's sources are tied to their sentence, and " + "; ".join(repr(r[:-3]) for r in more[:4])
+            + (f" and {len(more) - 4} more" if len(more) > 4 else "") + (" is" if len(more) == 1 else " are")
+            + " tied to none: name the words each is for, src: {id: " + str(new.get("id")) + ", row: '" + more[0][:-3]
+            + "', on: 'its words'}; a new cite takes on: itself [untied]")
+
+
+def ceiling():
+    """{untied, why}, or None where the tree keeps none (the tests' fixture)."""
+    p = os.path.join(store.ROOT, CEILING)
+    return store.load_yaml(p) if os.path.exists(p) else None
+
+
+def over(count):
+    """The error where more entries hold untied sources than the ceiling allows (STYLE 12), or None."""
+    top = (ceiling() or {}).get("untied")
+    if top is None or count <= top:
+        return None
+    return (f"{count} entries tie some of their sources to a sentence and leave others tied to none; the most allowed is "
+            f"{top} ({CEILING}). ./bib claims untied lists them: tie the sources of those just changed")
+
+
 def calendar(series):
     for lst in series.lists.values():
         if lst.kind == "calendar":
@@ -675,10 +733,10 @@ def part(series, entries):
     (sheets.py keeps them a file at a time); tally() makes problems() of the parts."""
     errors, counts = [], collections.Counter()
     reg = register(series)
-    untied = []
+    public = []
     for e in entries:
         if "Made public" in (e.get("n") or "") and public_untied(e):
-            untied.append(e["id"])
+            public.append(e["id"])
         if e.get("src") is not None:
             src = e["src"]
             if not isinstance(src, dict) or not isinstance(src.get("rows"), list) or set(src) - {"c", "rows"}:
@@ -686,6 +744,8 @@ def part(series, entries):
                 continue
             if src.get("c") != chash(e.get("c")):
                 counts["stale"] += 1
+            if untied(e):
+                counts["untied"] += 1
         elif mechanical(e) is None:
             continue
         n_units = len(units(e.get("c")))
@@ -737,7 +797,7 @@ def part(series, entries):
             if (k[0] == "card" and k[2] and ("card", k[1]) not in mapped) or (k[0] == "url" and ("url", k[1]) not in mapped):
                 counts["unrowed"] += 1
                 break
-    return errors, counts, untied
+    return errors, counts, public
 
 
 def tally(parts):
@@ -747,6 +807,8 @@ def tally(parts):
         errors += e
         counts.update(c)
         untied += u
+    if over(counts["untied"]):
+        errors.append(("lists/cal/", over(counts["untied"])))
     warns = []
     words = {"stale": "readers' maps made against an earlier `c` (map again; write the new hash)",
              "unmapped": "rows not yet mapped to units (`?`: the note's parenthetical, to be turned into letters)",
@@ -851,16 +913,17 @@ def verbose(series, e, inline=False):
         per.append(tuple(out))
     q = [(_render_row(series, e, k, key, pin, None if k == "card" else note, item, reg), item)     # the item's own
          for r, k, key, pin, note, u, item in rows if u == "?"]                                # parentheticals follow
+    asked = []
+    for t, it in q:                              # a link's row is its item whole, its parentheticals in it already
+        m = re.search(r"(\(.*\))$", it or "") if t != it else None
+        asked.append(f"{t} {m.group(1)}" if m else t)
+    apart = asked and len(set(per)) > 1          # some of the line's sources tied to a part of it, these to none
     text, notes = [], []
     for i, u in enumerate(us):
         text.append(u)
         last = i + 1 == len(us)
         if last or per[i + 1] != per[i]:
-            srcs = list(per[i])
-            if last and q:
-                for s, it in q:                  # a link's row is its item whole, its parentheticals in it already
-                    m = re.search(r"(\(.*\))$", it or "") if s != it else None
-                    srcs.append(f"{s} {m.group(1)}" if m else s)
+            srcs = list(per[i]) + (asked if last and not apart else [])
             if not srcs:
                 continue
             if inline:
@@ -868,4 +931,10 @@ def verbose(series, e, inline=False):
             else:
                 notes.append("; ".join(srcs) + ".")
                 text[-1] = text[-1] + f"[^{len(notes)}]"
+    if apart:
+        t = "Not yet matched to a sentence: " + "; ".join(asked) + "."
+        if inline:
+            text.append(f"({t})")
+        else:
+            notes.append(t)
     return " ".join(text), notes, note_parts(e.get("n"))[1]

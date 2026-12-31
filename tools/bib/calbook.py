@@ -120,7 +120,7 @@ def css_from(page_html):
             flat.append(buf.strip())
             buf = ""
         i += 1
-    want = re.compile(r"(^|[\s>+~,(])(\.(day|dh|dn|wk|e|c|n|s|tn|tnl|tnb|fm|fk|fn|rw|rubrow|dl|nm|x|rt|tm|tv|en|ec|ev|es|ep"
+    want = re.compile(r"(^|[\s>+~,(])(\.(day|dh|dn|wk|e|c|n|s|tn|tnl|tnb|fm|fk|fn|fu|rw|rubrow|dl|nm|x|rt|tm|tv|en|ec|ev|es|ep"
                       r"|cont|cl|bl|blw|blsrc|elsum|bld|blc|blv|blr|ecs|em|eno|w|pqi|sw|lk|src|au|ty|tx|cgn|cmk|mo|yr|sun"
                       r"|ix)\b|ol\.e|span\.c|span\.n)")
     out = []
