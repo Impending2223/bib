@@ -4,7 +4,7 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-At 7:30 p.m.: LeoGrande and Kornbluh merged (229 entries added; full check, 0 errors). Schoultz: a, 106-141, b, 142-169, and c, 170-212, read and waiting (`notes/readings-12-waiting/`); d, 213-240, being read. All four are merged together. Each part has had its one check against the pages and is not sent back.
+At 7:30 p.m.: LeoGrande and Kornbluh merged (229 entries added; full check, 0 errors). Schoultz: a, 106-141, b, 142-169, c, 170-212, and d, 213-240, read; their patches are in `inbox/`, checked, to be merged together. Each part has had its one check against the pages and is not sent back.
 
 For Schoultz's merger: a's `cal.1960-08-21.cuba-2` with b's `cal.1960-08-21.cuba`, and a's `cal.1960-08.cuba-9` with b's `cal.1960-08-29.cuba`, are the same events; LeoGrande's `cal.1962.cuba-15` is now `cal.1962.cuba-17`.
 
