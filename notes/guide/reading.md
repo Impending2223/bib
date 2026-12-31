@@ -256,7 +256,7 @@ What a report tells (C5, "A report") includes a survey made, an office or confer
 
 A report the Center forwards is an act of the body that made it, and a unit, told whether or not the volume prints it. With a date of its own, it is entered on that day; without one, "By" the Center's day, with "Check: the day". The Center's forwarding is its own entry; its line names the report and points to it. The report's text, where unprinted, stays behind "To check:" in the report's own entry.
 
-A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest and names the parts.
+A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest, and what those entries tell it says briefly in a plain sentence about the event ("They also take up cotton and Mexico's economy."), never by a pointer to our entries: "Told apart: ...", "In parts: ...", "Parts: ..." and the like are refused.
 
 Settled cases (C1, C7, C8):
 - Talks on separate days during one visit are separate entries, one a day. A part shares its sitting's day.
