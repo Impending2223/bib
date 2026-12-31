@@ -8591,3 +8591,12 @@ Points to settle:
 - `cal.1961-04-05.cuba-3`: Higgins, *The Perfect Failure*, 116, for the occasion of Kennedy's remark on a blockade.
 - Senator Kennedy on the revolt against Batista (p. 123 n.1): tie to its speech. *The Ugly American* sent to every senator (pp. 154-55): check the year.
 - `cal.1962-04.democratic-party-2`: Freedman (23) has "Macoby"; check the spelling of the name (Michael Maccoby).
+
+## Freedman, Kennedy's Wars, pp. 161-284 (Dec. 31, 2026; notes/book-checks/freedman{c,d,h}-sonnet.md)
+
+- Kennedy to McNamara "just after the crisis" on invasion: the letter or memorandum itself (Desch, "That Deep Mud in Cuba", 339-40).
+- The day of each invasion-planning figure and each estimate of Soviet troops (pp. 175-76).
+- Khrushchev's reassessment of Oct. 28 (*Khrushchev Remembers: The Last Testament*, 528; *Glasnost Tapes*, 170-83).
+- Cordier and Rusk, Oct. 27 (Rusk, *As I Saw It*, 240-41; Blight and Welch, *On the Brink*, 173-74).
+- FRUS 1961-63, XXII, docs. 87-122 (the Taiwan crisis of 1962): largely not in the calendar, only those the book cites read; worth a job.
+- Slips in the book's notes: ch. 25 n.6 has 4 January 1961 for Jan. 4, 1963, n.4 18 February 1962 for 1963; ch. 27 cites FRUS XII for documents in XXII; n. 249 n.1 Dec. 31, 1961; 264 n.10 prints Kohler's telegram as 1862; 273 n.8 July 15, 1961.

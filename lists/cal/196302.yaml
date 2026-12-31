@@ -546,14 +546,18 @@ entries:
     place: washington
     thread: defense
     also: [transition-and-staff-nsc]
-    c: 'The White House staff meeting, by Legere''s memorandum: Bundy "really no logic whatever to ''nuclear policy''"; the planners who count on winning by killing 100 million Russians to 30 million Americans "are living in total dreamland."'
-    n: '[FRUS 1961–63, VIII, doc. 127](https://history.state.gov/historicaldocuments/frus1961-63v08/d127) (editorial note). [[w.preston-war-council]], 56. Names: Bundy.'
+    c: 'The White House staff meeting, by Legere''s memorandum: Bundy "really no logic whatever to ''nuclear policy''";{2} the planners who count on winning by killing 100 million Russians to 30 million Americans "are living in total dreamland."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VIII, doc. 127](https://history.state.gov/historicaldocuments/frus1961-63v08/d127) (editorial note). [[w.preston-war-council]], 56; [[w.freedman-kennedys-wars]], 282 (no logic in nuclear policy). Names: Bundy.'
     src:
       c: 2e11a9a4
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d127: all'
-        - 'w.preston-war-council 56: all'
-        - 'via w.preston-war-council 56 n.11a: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d127: 2, 3'
+        - 'w.preston-war-council 56: 2, 3'
+        - 'via w.preston-war-council 56 n.11a: 2, 3'
+        - 'w.freedman-kennedys-wars 282: 2'
     tags: [name:bundy-mcgeorge, a:polity:ussr]
     time_range:
       - 1963-02-04T14:00Z
@@ -1741,16 +1745,17 @@ entries:
     time: 1963-02-08T21:30Z
     place: washington
     thread: testing
-    c: '4:30 to 5:30 p.m., the Cabinet Room.{1} Kennedy on the test ban with Johnson, Rusk, McNamara, Seaborg, Foster, McCone and Bundy: six on-site inspections "the rock-bottom position";{2} "proceed on the assumption that the USSR will cheat";{3} "the whole reason for having a test ban is related to the Chinese situation."{4} Kennedy tells Rusk and McNamara that a test ban is not worth a fight with Congress except to arrest the spread of weapons, above all to China.{5}'
-    n: '[FRUS 1961–63, VII: Arms Control and Disarmament, doc. 262](https://history.state.gov/historicaldocuments/frus1961-63v07/d262) (editorial note, by Seaborg''s account). [[w.fursenko-khrushchevs-cold-war]], 510–11 (he doubted he could sell six to the Senate, never three, by the tape of Apr. 22); [[w.poole-joint-chiefs-of-staff]], 100 (six annual inspections the "rock-bottom" number); [[w.chang-friends-and-enemies]], 237 (Kennedy: "the principal reason" for a treaty its possible effect on the spread of nuclear weapons, "particularly China"; he would accept some Soviet cheating on a comprehensive ban if China were denied the bomb); [[w.beschloss-crisis-years]], 577. To check: [[w.seaborg-kennedy-khrushchev-and-the]], 188; [[w.dean-test-ban-and-disarmament]], 82 (cited by [[w.chang-friends-and-enemies]], 237 n.16). See [[cal.1962-12-19.testing]]. Names: Kennedy, Johnson, Rusk, McNamara, Seaborg, Foster, McCone, Bundy.'
+    c: '4:30 to 5:30 p.m., the Cabinet Room.{1} Kennedy on the test ban with Johnson, Rusk, McNamara, Seaborg, Foster, McCone and Bundy: six on-site inspections "the rock-bottom position";{2} "proceed on the assumption that the USSR will cheat";{3} "the whole reason for having a test ban is related to the Chinese situation."{4} Kennedy tells Rusk and McNamara that a test ban is not worth a fight with Congress except to arrest the spread of weapons, above all to China.{5} Seaborg wonders why Kennedy stresses China so, its rejection of any treaty being certain.{6}'
+    n: '[FRUS 1961–63, VII: Arms Control and Disarmament, doc. 262](https://history.state.gov/historicaldocuments/frus1961-63v07/d262) (editorial note, by Seaborg''s account). [[w.fursenko-khrushchevs-cold-war]], 510–11 (he doubted he could sell six to the Senate, never three, by the tape of Apr. 22); [[w.poole-joint-chiefs-of-staff]], 100 (six annual inspections the "rock-bottom" number); [[w.chang-friends-and-enemies]], 237 (Kennedy: "the principal reason" for a treaty its possible effect on the spread of nuclear weapons, "particularly China"; he would accept some Soviet cheating on a comprehensive ban if China were denied the bomb); [[w.beschloss-crisis-years]], 577; [[w.freedman-kennedys-wars]], 259 (the Chinese situation); [[w.freedman-kennedys-wars]], 259. To check: [[w.seaborg-kennedy-khrushchev-and-the]], 188; [[w.dean-test-ban-and-disarmament]], 82 (cited by [[w.chang-friends-and-enemies]], 237 n.16). See [[cal.1962-12-19.testing]]. Names: Kennedy, Johnson, Rusk, McNamara, Seaborg, Foster, McCone, Bundy.'
     src:
-      c: 3df4550b
+      c: 9cc40557
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d262: 1, 2, 3, 4'
         - 'w.fursenko-khrushchevs-cold-war 510–11: 1, 2, 4'
         - 'w.poole-joint-chiefs-of-staff 100: 2'
         - 'w.chang-friends-and-enemies 237: ?'
         - 'w.beschloss-crisis-years 577: 5'
+        - 'w.freedman-kennedys-wars 259: 4, 6'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:seaborg-glenn-t, name:foster-william-c, name:mccone-john-a, name:bundy-mcgeorge, a:polity:prc]
   - id: cal.1963-02-08.china-leadership
     when: Feb. 8
@@ -3292,6 +3297,14 @@ entries:
     c: The Soviet film "Nine Days of One Year" of Mikhail Romm is shown in Bonn to an invited audience, its two leads present, under the cultural exchange.
     n: '[[w.aapd-1961]], no. 335, 1379 n.14. Names: Romm.'
     tags: [name:m-romm, a:place:bonn]
+  - id: cal.1963-02-14.cuba
+    when: Feb. 14
+    date: '1963-02-14'
+    place: washington
+    thread: cuba
+    c: 'Chase to Bundy: Cuba is substantially isolated from the free world, by American effort, but that does not hurt it in any real sense; the President should not dwell on it at his press conference; "the real crux of the matter, of course, is to isolate Cuba from the Soviet Bloc."'
+    n: '[FRUS 1961–63, XI, doc. 282](https://history.state.gov/historicaldocuments/frus1961-63v11/d282); [[w.freedman-kennedys-wars]], 228 (the crux of the matter). Made public: FRUS 1961–63, XI (1996). Names: Chase, Bundy, Kennedy.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:kennedy-john-f]
   - id: cal.1963-02-15.opinion-5
     when: Feb. 15
     date: '1963-02-15'
@@ -3817,8 +3830,18 @@ entries:
     when: Feb. 18
     date: '1963-02-18'
     thread: missile-crisis
-    c: 'Soviet aide-mémoire, through Dobrynin: several thousand men to leave Cuba before the middle of March. Made public Feb. 19. Feb. 21, press conference: the withdrawals to be watched over three weeks.'
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 617](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d617). The President''s News Conference, [1963 Pub. Papers 201](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=259) (Feb. 21, 1963). [[w.beschloss-crisis-years]], 582. See [[cal.1963-01-07.missile-crisis]]. Names: Dobrynin.'
+    c: 'Soviet aide-mémoire, through Dobrynin: several thousand men to leave Cuba before the middle of March.{2} Made public Feb. 19. Feb. 21, press conference: the withdrawals to be watched over three weeks.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 617](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d617). The President''s News Conference, [1963 Pub. Papers 201](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=259) (Feb. 21, 1963). [[w.beschloss-crisis-years]], 582; [[w.freedman-kennedys-wars]], 224. See [[cal.1963-01-07.missile-crisis]]. Names: Dobrynin.'
+    src:
+      c: 821aa8ff
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d617: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=259: 2, 3'
+        - 'w.beschloss-crisis-years 582: 2, 3'
+        - 'w.freedman-kennedys-wars 224: 2'
     tags: [name:dobrynin-anatoly, name:kennedy-john-f, a:polity:cu]
     time_range:
       - 1963-02-18T14:00Z
@@ -4956,21 +4979,25 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-polemic]
-    c: 'The CPSU Central Committee signs its letter to the Chinese Party''s Central Committee. It asks to stop the open polemic, to call an international meeting and, to prepare it, to begin with talks between the two parties.{1} The Presidium adopted the letter and a telegram to the ambassador in China by poll: for, Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Polyansky, Suslov, Khrushchev and Shvernik; no vote of Kozlov, Kuusinen or Podgorny is recorded. Andropov and Ponomarev prepared the resolution.{2} *Pravda* printed it on Mar. 14.{3} The Soviet side asks a conciliatory meeting "at any level and at any time."{4}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 542 (the letter signed Feb. 21 and given to Wu Xiuquan Feb. 22); [[w.qian-xiangli-lishi-de-bianju]], 347 (the CPSU letter of Feb. 21 to the Central Committee and to Mao); [[w.mao-zedong-zhuan]], V, ch. 71 (the CPSU letter of Feb. 21: to end the polemic and hold talks between the two parties to prepare a new international meeting of the brother parties). [[w.prezidium-tsk-kpss-1954]], I, 1119 n.5, 1129 n.2, III, 1022 n.3; [[w.beschloss-crisis-years]], 579–80; [[w.luthi-sino-soviet-split]], 238–39 (the letter); [[w.luthi-sino-soviet-split]], 255 (eleven days after the Vietnamese call for unity of Feb. 10). Made public: Mar. 14, 1963, in the *Renmin ribao*, with the replies ([[w.lengxi-shinian-lunzhan-1956-1966]], 551). See [[cal.1963-02-15.soviet-union-leadership]]. Check: the place. Check: the day: [[w.friedman-shadow-cold-war]], 101 (by Radchenko, 46), has the Presidium decide on the letter Jan. 2, 1963, and the letter delivered Feb. 21. Names: Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Polyansky, Suslov, Khrushchev, Shvernik, Andropov, Ponomarev.'
+    c: 'The CPSU Central Committee signs its letter to the Chinese Party''s Central Committee.{5} It asks to stop the open polemic, to call an international meeting and, to prepare it, to begin with talks between the two parties.{6} The Presidium adopted the letter and a telegram to the ambassador in China by poll: for, Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Polyansky, Suslov, Khrushchev and Shvernik; no vote of Kozlov, Kuusinen or Podgorny is recorded. Andropov and Ponomarev prepared the resolution.{2} *Pravda* printed it on Mar. 14.{3} The Soviet side asks a conciliatory meeting "at any level and at any time."{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 542 (the letter signed Feb. 21 and given to Wu Xiuquan Feb. 22); [[w.qian-xiangli-lishi-de-bianju]], 347 (the CPSU letter of Feb. 21 to the Central Committee and to Mao); [[w.mao-zedong-zhuan]], V, ch. 71 (the CPSU letter of Feb. 21: to end the polemic and hold talks between the two parties to prepare a new international meeting of the brother parties). [[w.prezidium-tsk-kpss-1954]], I, 1119 n.5, 1129 n.2, III, 1022 n.3; [[w.beschloss-crisis-years]], 579–80; [[w.luthi-sino-soviet-split]], 238–39 (the letter); [[w.luthi-sino-soviet-split]], 255 (eleven days after the Vietnamese call for unity of Feb. 10); [[w.freedman-kennedys-wars]], 256 (the proposal of consultations). Made public: Mar. 14, 1963, in the *Renmin ribao*, with the replies ([[w.lengxi-shinian-lunzhan-1956-1966]], 551). See [[cal.1963-02-15.soviet-union-leadership]]. Check: the place. Check: the day: [[w.friedman-shadow-cold-war]], 101 (by Radchenko, 46), has the Presidium decide on the letter Jan. 2, 1963, and the letter delivered Feb. 21. Names: Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Polyansky, Suslov, Khrushchev, Shvernik, Andropov, Ponomarev.'
     src:
       c: 9458904a
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 542: ?'
         - 'w.qian-xiangli-lishi-de-bianju 347: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.prezidium-tsk-kpss-1954 I, 1119 n.5, 1129 n.2: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1119 n.5, 1129 n.2: 5, 6'
         - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 2, 3'
-        - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 1, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 5, 6, 2, 3'
         - 'w.beschloss-crisis-years 579–80: 4'
-        - 'w.beschloss-crisis-years 579–80: 1, 2, 3, 4'
-        - 'w.luthi-sino-soviet-split 238–39: 1'
-        - 'w.luthi-sino-soviet-split 255: 1'
+        - 'w.beschloss-crisis-years 579–80: 5, 6, 2, 3, 4'
+        - 'w.luthi-sino-soviet-split 238–39: 5, 6'
+        - 'w.luthi-sino-soviet-split 255: 5, 6'
+        - 'w.freedman-kennedys-wars 256: 6'
     tags: [polity:ussr, polity:prc, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kosygin-aleksei, name:mikoyan-anastas, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:khrushchev-nikita-s, name:shvernik-nikolai-m, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, a:polity:prc]
     see_as: dated
   - id: cal.1963-02-21.west-germany
@@ -5035,6 +5062,24 @@ entries:
     c: The Latin American part of the CIA's coverage, "Hunter-Vince," begins screening and opening New York mail; it is suspended on Mar. 19.
     n: '[[w.sen-church-final-report-book-iii]], 631, 635. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. R. Wannall to W. C. Sullivan, memorandum, Mar. 27, 1963 (cited by [[w.sen-church-final-report-book-iii]], 635 n.355). Check: the source of the dates; the report gives no footnote for them.'
     tags: [a:place:new-york-city]
+  - id: cal.1963-02-21.missile-crisis-settlement
+    when: Feb. 21
+    date: '1963-02-21'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [cuba, soviet-union]
+    c: Dobrynin tells Thompson that the Soviet Union means to withdraw several thousand military personnel who guarded the removed weapons, and some training specialists.
+    n: '[[w.freedman-kennedys-wars]], 224. To check: Thompson to Rusk, on the talk of Feb. 21, 1963 (cited by [[w.freedman-kennedys-wars]], 224 n.32). Names: Dobrynin, Thompson.'
+    tags: [name:dobrynin-anatoly, name:thompson-llewellyn-e]
+  - id: cal.1963-02-21.testing-2
+    when: Feb. 21
+    date: '1963-02-21'
+    place: washington
+    thread: testing
+    also: [congress]
+    c: The five senior Democrats of Senate Armed Services say privately that they could not support a test ban treaty on the current American position. Kennedy knows he is unlikely to get two thirds of the Senate.
+    n: '[[w.freedman-kennedys-wars]], 264–65. To check: Oliver, *Kennedy, Macmillan and the Nuclear Test-Ban Debate*, 157–58 (cited by [[w.freedman-kennedys-wars]], 265 n.13). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1963-02-22.china-leadership
     when: Feb. 22
     date: '1963-02-22'
@@ -6279,8 +6324,13 @@ entries:
     date: '1963-02-27'
     thread: opinion
     also: [missile-crisis, cuba]
-    c: 'Gallup, Feb. 7–12: American forces into Cuba to overthrow Castro, 20 percent agree, 64 disagree. Cuba a serious threat to world peace, 59.'
-    n: '[[w.gallup-poll]], III, 1807. Names: Fidel Castro.'
+    c: 'Gallup, Feb. 7–12: American forces into Cuba to overthrow Castro, 20 percent agree, 64 disagree. Cuba a serious threat to world peace, 59.{1}'
+    n: '[[w.gallup-poll]], III, 1807; [[w.freedman-kennedys-wars]], 225. Names: Fidel Castro.'
+    src:
+      c: 903015b6
+      rows:
+        - 'w.gallup-poll III, 1807: 1'
+        - 'w.freedman-kennedys-wars 225: 1'
     tags: [name:castro-fidel, a:polity:cu]
   - id: cal.1963-02-27.japan-and-korea
     when: Feb. 27
@@ -6665,21 +6715,42 @@ entries:
     date: '1963-02-28'
     place: washington
     thread: europe-and-the-alliance
-    also: [economy, cuba, defense-force-levels]
-    c: 'Kennedy with the Joint Chiefs on force strengths in Europe: "how much we can reduce our forces in Europe in the next twelve months," a plan by the NATO meeting at Ottawa in May.{1} Wheeler: the Russians might seize Hamburg or Munich.{2} Kennedy: de Gaulle "has money and not much else on his side";{3} the monetary position to be protected; Europe "probably about eighth on our list of dangers."{4} On the Cuba invasion plan, OPLANs 312 and 316: about 18 days from decision to D-Day from present dispositions, some 7 only with much prepositioning;{5} the Chiefs against moving units now, a period of tension likely to come first.{6} Kennedy: the rules of engagement of November 1960 to be amended; in an incident, pursuit to Cuban airspace, not into it, until Washington decides.{7}'
-    n: '[FRUS 1961–63, XIII, doc. 178](https://history.state.gov/historicaldocuments/frus1961-63v13/d178) (Europe); [FRUS 1961–63, XI, doc. 289](https://history.state.gov/historicaldocuments/frus1961-63v11/d289) (the invasion plan); [FRUS 1961–63, XI, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v11/d290) (the rules of engagement). [[w.gavin-gold-dollars-and-power]], 105–6; [[w.poole-joint-chiefs-of-staff]], 207. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 225 (no need to preposition troops in the Southeast). Check: Poole, 207, puts Kennedy''s direction "two months" after a warning of late December 1962 that the forces in Europe would be "thinned out.". See [[cal.1963-01-25.europe-and-the-alliance]]. Names: Kennedy, Wheeler, de Gaulle.'
+    also: [economy, defense-force-levels]
+    c: 'Kennedy with the Joint Chiefs on force strengths in Europe: "how much we can reduce our forces in Europe in the next twelve months," a plan by the NATO meeting at Ottawa in May.{1} Wheeler: the Russians might seize Hamburg or Munich.{2} Kennedy: de Gaulle "has money and not much else on his side";{3} the monetary position to be protected;{9} Europe "probably about eighth on our list of dangers."{10}'
+    n: '[FRUS 1961–63, XIII, doc. 178](https://history.state.gov/historicaldocuments/frus1961-63v13/d178) (Europe). [[w.gavin-gold-dollars-and-power]], 105–6; [[w.poole-joint-chiefs-of-staff]], 207; [[w.freedman-kennedys-wars]], 280 (Europe eighth on the list). Check: Poole, 207, puts Kennedy''s direction "two months" after a warning of late December 1962 that the forces in Europe would be "thinned out.". See [[cal.1963-01-25.europe-and-the-alliance]]. Names: Kennedy, Wheeler, de Gaulle.'
     src:
-      c: 6f347c5f
+      c: 94105b9d
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d178: 1, 2, 3, 4'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d289: 5, 6'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d290: 7'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d178: 1, 2, 3, 9, 10'
         - 'w.gavin-gold-dollars-and-power 105–6: 1, 2'
         - 'via w.gavin-gold-dollars-and-power 105 n.54: 1'
         - 'via w.gavin-gold-dollars-and-power 106 n.61: 2'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 225: 6'
-        - 'w.poole-joint-chiefs-of-staff 207: 1, 2, 4'
+        - 'w.poole-joint-chiefs-of-staff 207: 1, 2, 9, 10'
+        - 'w.freedman-kennedys-wars 280: 10'
     tags: [name:kennedy-john-f, name:wheeler-earle, name:de-gaulle-charles, a:place:ottawa, a:place:hamburg, a:place:munich, a:polity:cu, a:place:washington, a:polity:ussr]
+    time_range:
+      - 1963-02-28T14:00Z
+      - 1963-02-28T22:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1963-02-28.europe-and-the-alliance-2
+    when: Feb. 28
+    date: '1963-02-28'
+    place: washington
+    thread: cuba
+    also: [defense-force-levels]
+    part_of: cal.1963-02-28.europe-and-the-alliance
+    c: 'Kennedy with the Joint Chiefs on the Cuba invasion plan, OPLANs 312 and 316: about 18 days from decision to D-Day from present dispositions, some 7 only with much prepositioning;{1} the Chiefs against moving units now, a period of tension likely to come first.{2} Kennedy: the rules of engagement of November 1960 to be amended; in an incident, pursuit to Cuban airspace, not into it, until Washington decides.{3} Kennedy is particularly interested in getting some troops quickly into Cuba in a general uprising; only airborne troops could arrive soon, the first Marines a week later.{4}'
+    n: '[FRUS 1961–63, XI, doc. 289](https://history.state.gov/historicaldocuments/frus1961-63v11/d289) (the invasion plan); [FRUS 1961–63, XI, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v11/d290) (the rules of engagement); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 225 (no need to preposition troops in the Southeast); [[w.freedman-kennedys-wars]], 226. See [[cal.1963-02-28.europe-and-the-alliance]]. Names: Kennedy.'
+    src:
+      c: 81740a69
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d289: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d290: 3'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 225: 2'
+        - 'w.freedman-kennedys-wars 226: 4'
+    tags: [name:kennedy-john-f]
     time_range:
       - 1963-02-28T14:00Z
       - 1963-02-28T22:00Z
@@ -8054,3 +8125,45 @@ entries:
     c: By February 1963 FBI headquarters has ended the mail-opening Survey No. 1 in Los Angeles after thirteen months, Seattle after seventeen, Boston after a year and Detroit after four, for "unproductivity and manpower needs." It runs on in New York and Washington, praised in annual evaluations.
     n: '[[w.sen-church-final-report-book-iii]], 641, 652. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. A. Branigan to W. C. Sullivan, memorandum, Apr. 8, 1964 (cited by [[w.sen-church-final-report-book-iii]], 641 n.373).'
     tags: [a:place:los-angeles, a:place:seattle, a:place:boston, a:place:detroit, a:place:new-york-city, a:place:washington]
+  - id: cal.1963-02.latin-america-venezuela
+    when: Feb.
+    date: 1963-02
+    thread: latin-america-venezuela
+    also: [cuba]
+    c: Guerrillas seize a Venezuelan cargo ship, apparently to take it to Cuba; the Venezuelan navy cannot retake it and asks the U.S. Navy, but by the formal request the ship has taken refuge in Brazil.
+    n: '[[w.freedman-kennedys-wars]], 229. Check: the day.'
+  - id: cal.1963-02.latin-america-venezuela-2
+    when: Feb.
+    date: 1963-02
+    place: washington
+    thread: latin-america-venezuela
+    also: [latin-america, cuba]
+    c: Betancourt in Washington; with Kennedy, a joint communiqué on resisting "the all-out campaign of the international communists, aided especially by their Cuban allies, to overthrow the constitutional government." With elections due in December, the Americans are convinced they must help Betancourt "defeat the continued efforts of Castro to oust him."
+    n: '[[w.freedman-kennedys-wars]], 229–30. To check: [[w.martin-kennedy-and-latin-america]], 368. Names: Betancourt, Kennedy, Castro. Check: the days of the visit.'
+    tags: [name:betancourt-romulo, name:kennedy-john-f, name:castro-fidel]
+  - id: cal.1963-02.cuba-6
+    when: Feb.
+    date: 1963-02
+    thread: cuba
+    also: [intelligence]
+    c: Reports of a planned uprising in Cuba; an INR assessment finds the resistance groups even less coordinated and capable of instigating revolt than before; military leaders seem satisfied with Castro; some fear the reports are a trap to expose resistance groups.
+    n: '[[w.freedman-kennedys-wars]], 226. Made public: [[w.freedman-kennedys-wars]] (2000). To check: INR, Feb. 18, 1963, National Security Archive, Cuba, 2942 (cited by [[w.freedman-kennedys-wars]], 226 n.4); Cottrell to McGeorge Bundy, Feb. 19, 1963, National Security Archive, Cuba, 2945 (cited by [[w.freedman-kennedys-wars]], 226 n.4). Names: Castro.'
+    tags: [name:castro-fidel]
+  - id: cal.1963-02.defense-11
+    when: Feb.
+    date: 1963-02
+    place: washington
+    thread: defense
+    c: 'Enthoven: the President should be able to choose among options and apply force without unnecessary damage, keeping escalation risk low; a recognizable firebreak divides non-nuclear from nuclear war; Cuba showed non-nuclear forces the cutting edge.'
+    n: '[[w.freedman-kennedys-wars]], 282. To check: Enthoven, "American Deterrent Policy", resting on testimony to Senate Armed Services, Military Procurement Authorization, Feb. 10, 1963 (cited by [[w.freedman-kennedys-wars]], 282 n.21). Names: Enthoven.'
+    tags: [name:enthoven-alain-c]
+  - id: cal.1963-02.china-3
+    when: Feb., late
+    date: 1963-02
+    at: after 1963-02-20
+    place: washington
+    thread: china
+    also: [soviet-union, intelligence]
+    c: 'McCone doubts that the Sino-Soviet quarrel is past mending: it is in Khrushchev''s interest to settle, and the hard-pressed Chinese might make it up. His analysts expect no more than "a superficial and temporary truce."'
+    n: '[[w.freedman-kennedys-wars]], 258–59. To check: McCone to Kirkpatrick, Feb. 25, 1963; CIA, *Soviet Policies: The Next Phase*, Mar. 18, 1963, FRUS 1961–63, V, 634, 649 (cited by [[w.freedman-kennedys-wars]], 259 n.23). Made public: [[w.freedman-kennedys-wars]] (2000). Names: McCone, Kirkpatrick, Khrushchev.'
+    tags: [name:mccone-john-a, name:kirkpatrick-lyman-b-jr, name:khrushchev-nikita-s]
