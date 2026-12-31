@@ -20,7 +20,7 @@ for f in sorted(glob.glob('lists/cal/*.yaml')):
             import types
             try:
                 us=claims.units(e['c'])
-                num=bool(re.match(r'a?\d',s))
+                num=bool(re.match(r'a?\d',s)) or s.split(', ')[0] in claims.FIELDS
                 L=claims.parse_target(s,e) if num else claims.parse_units(s,len(us))
                 assert L and L!='?' and all(x in claims.letters(len(us)) or x in claims.FIELDS for x in L)
                 assert not(e.get('cuts') and not num and s!='all')
