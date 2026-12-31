@@ -113,6 +113,15 @@ STYLE
 24. A source tied to no sentence (the owner, Dec. 30, 2026; claims.py, STYLE 12): a patch after which an entry has some of
     its sources tied to a sentence and one more than before at `?` is refused, in an added entry too, until it names the
     words. Where the line was one sentence, the merge has tied the older sources itself (cuts.py, STYLE 13).
+25. The sheet (S12; assign.patch_problem, tools/bib/assign.py, STYLE 5): a reader's patch whose `by:` line has no sheet's
+    number, or another than `./bib assign` wrote for it in this tree, is refused [sheet].
+26. The records behind a cite (C30; untied_notes): a cite the patch brings to a page on which the registry has a note, where
+    nothing in the entry ties one of that page's records (a `via` row, the note cited by its number, "To check: ...
+    (cited by ...)", or the record itself cited): the entries are listed in one warning, [notes-untied]. Not refused, for
+    some notes give no record of the words cited. A shared tree's edges are read from notes/book-checks/<run>-edges.yaml.
+27. The glosses and the drops (C16; gloss_lines): each gloss paragraph the patch brings, and the line of each calendar entry
+    it deletes, are printed whole, in one warning each, [gloss-new] and [dropped], for the merger to put back in a line
+    whatever was a fact.
 """
 import collections
 import os
@@ -137,6 +146,10 @@ def check(series, path, legacy=False, tags=None):
     claimed = {r["id"]: r for r in ledger.rows()}
     from . import dupes
     forced = dupes.logged_ids() if dupes.forced_for(path) else None
+    from . import assign
+    msg = assign.patch_problem(store.ROOT, path, d.get("by"))   # STYLE 25
+    if msg:
+        errors.append(msg)
     ops = d.get("ops") or []
     for op in ops:                       # YAML reads a bare `on:` as true: read back as the key (addops STYLE 9)
         for body in op.values() if isinstance(op, dict) else []:
@@ -278,6 +291,10 @@ def check(series, path, legacy=False, tags=None):
     import copy
     kept = [str(b.get("keep")) for op in ops if isinstance(op, dict) for k, b in op.items() if k == "combine" and isinstance(b, dict)]
     dn_before = {eid: copy.deepcopy(series.get(eid)[2]) for eid in touched + kept if series.get(eid)}
+    gbefore = {eid: gloss_paragraphs(series.get(eid)[2]) for eid in touched if series.get(eid)}   # STYLE 27
+    dropped = [(b.get("id"), str(series.get(b.get("id"))[2].get("c") or "")) for op in ops if isinstance(op, dict)
+               for k, b in op.items() if k == "delete" and isinstance(b, dict) and series.get(b.get("id"))
+               and lst is not None and series.get(b.get("id"))[0] is lst]
     held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
@@ -339,6 +356,8 @@ def check(series, path, legacy=False, tags=None):
             old_c, old_n = sbefore.get(eid, (None, None))
             warnings += [f"{eid}: {m}" for m in cankao_sources(hit[2], old_n) + names_source(series, hit[2], old_c)]
     warnings += thread_words(series, ops, lst)            # STYLE 23
+    warnings += notes_untied(series, path, d.get("by"), touched, lst, sbefore)   # STYLE 26
+    warnings += gloss_lines(series, touched, lst, gbefore, dropped)              # STYLE 27
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
     warnings += pw
     if tags is not None:
@@ -822,6 +841,116 @@ def subentry_problems(series, ops):
                     if ents.get(f, {}).get("part_of"):
                         warn.append(f"{x['id']}: follows {f}, a subentry of {ents[f]['part_of']}: follow the parent?")
     return sorted(set(out)), sorted(set(warn))
+
+
+def gloss_paragraphs(e):
+    g = e.get("gloss")
+    return [str(p) for p in store.as_list(g.get("text") if isinstance(g, dict) else g)]
+
+
+def gloss_lines(series, touched, lst, before, dropped):
+    """STYLE 27: the gloss paragraphs the patch brings, and the lines of the entries it drops."""
+    new = []
+    for eid in touched:
+        hit = series.get(eid)
+        if hit and lst is not None and hit[0] is lst:
+            new += [(eid, p) for p in gloss_paragraphs(hit[2]) if p not in before.get(eid, [])]
+    out = []
+    for got, what, rule in ((new, "gloss paragraph", "gloss-new"), (dropped, "dropped entry", "dropped")):
+        if got:
+            many = {"gloss paragraph": "gloss paragraphs", "dropped entry": "dropped entries"}[what]
+            out.append(f"{len(got)} {'new ' if rule == 'gloss-new' else ''}{what if len(got) == 1 else many}: whatever here "
+                       f"someone did, said, felt or thought, or was so, belongs in a line (C16) [{rule}]\n"
+                       + "\n".join(f"           {i}: {p}" for i, p in got))
+    return out
+
+
+def pin_pages(pin):
+    """The pages a pinpoint names, as the registry writes them: "II, 20-22, 31" gives II, 20 to II, 22 and II, 31."""
+    from . import footnotes
+    vol, out = "", []
+    for m in footnotes._PIN.finditer(re.sub(r"\([^()]*\)", "", str(pin or ""))):
+        if m["vol"]:
+            vol = m["vol"] + ", "
+        elif m["page"]:
+            a, _, b = re.sub(r"[–-]", "-", m[0]).partition("-")
+            b = int(a[:max(0, len(a) - len(b))] + b) if b else int(a)
+            out += [f"{vol}{p}" for p in range(int(a), min(b, int(a) + 30) + 1)] or [vol + a]
+    return out
+
+
+def notes_at(series, path, by):
+    """{(card, volume and page): {number: what the note's records are}}, from the registry and a shared tree's edges."""
+    from . import footnotes, witnesses
+    canon = series.works.alias.get
+    out = collections.defaultdict(lambda: collections.defaultdict(set))
+    for c, es in footnotes._load(series)[1].items():
+        for ed in es:
+            m = witnesses.AT.match(str(ed.get("at") or ""))
+            if m:
+                out[(canon(c, c), m.group("page"))][m.group("note")].add(str(ed.get("of") or ""))
+    run = re.sub(r"^\d{4}-\d\d-\d\d-|\.yaml$|-(?:sonnet|haiku|opus)\.yaml$", "", os.path.basename(path))
+    cards = set(re.findall(r"\bw\.[\w-]+", str(by or "")))
+    p = os.path.join(store.ROOT, "notes", "book-checks", run + "-edges.yaml")
+    if len(cards) == 1 and os.path.exists(p):
+        for r in store.load_yaml(p) or []:
+            m = witnesses.AT.match(str(r.get("at") or "")) if isinstance(r, dict) else None
+            if m:
+                c = next(iter(cards))
+                out[(canon(c, c), m.group("page"))][m.group("note")].add(str(r.get("of") or ""))
+    return out
+
+
+def untied_notes(series, e, old_n, notes):
+    """STYLE 26: [(card, page, the note numbers)] of the cites the patch brings that rest on a registered note, no record of
+    which the entry ties."""
+    from . import claims, footnotes
+    canon, n = series.works.alias.get, str(e.get("n") or "")
+    had = set(claims.note_parts(old_n)[0]) if old_n else set()
+    src = e.get("src") if isinstance(e.get("src"), dict) else {}
+    via, records = set(), set()
+    for r in src.get("rows") or []:
+        p = claims.parse_row(r)
+        if p and p[0] == "via":
+            via.add((canon(p[1], p[1]), str(p[2])))
+        elif p and p[0] == "witness":
+            records.add(p[1])
+    for m in re.finditer(r"cited by (?:the )?\[\[(w\.[^\]|]+)(?:\|[^\]]*)?\]\]([^();]*)", n):
+        via |= {(canon(m[1], m[1]), p) for p in pin_pages(m[2])}
+    cited = {canon(c, c) for c in re.findall(r"\[\[(w\.[^\]|]+)", n)}
+    out = []
+    for it in claims.note_parts(n)[0]:
+        k = claims.item_key(it)
+        if it in had or k[0] != "card" or not k[2] or footnotes.anchors(k[2]):
+            continue
+        c = canon(k[1], k[1])
+        pages = [p for p in pin_pages(k[2]) if notes.get((c, p))]
+        ids = {i for p in pages for rs in notes[(c, p)].values() for i in rs}
+        if not pages or any((c, p) in via for p in pin_pages(k[2])) or ids & (records | cited - {c}):
+            continue
+        out += [(c, p, sorted(notes[(c, p)], key=lambda x: (len(x), x))) for p in pages]
+    return out
+
+
+def notes_untied(series, path, by, touched, lst, before):
+    """STYLE 26: one warning, the entries on lines of their own."""
+    if lst is None:
+        return []
+    notes, lines = None, []
+    for eid in touched:
+        hit = series.get(eid)
+        if not hit or hit[0] is not lst or str(eid).startswith(f"{lst.key}.thread."):
+            continue
+        notes = notes if notes is not None else notes_at(series, path, by)
+        got = untied_notes(series, hit[2], before.get(eid, (None, None))[1], notes)
+        if got:
+            lines.append(f"           {eid}: " + "; ".join(
+                f"{c} {p} n.{', '.join(ns[:6])}{' ...' if len(ns) > 6 else ''}" for c, p, ns in got[:4]))
+    if not lines:
+        return []
+    return [f"{len(lines)} {'entry rests' if len(lines) == 1 else 'entries rest'} on a page with a registered note and "
+            "no record tied: tie the note's record to the words it is for (src: {id, row: 'via CARD PAGE n.N', on: ...}), or "
+            "say in the book-check file that the note gives none (C30) [notes-untied]\n" + "\n".join(lines)]
 
 
 def report(series, path, legacy=False):

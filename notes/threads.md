@@ -4,6 +4,8 @@ For whoever writes or extends a thread (person or agent). Not shown on the pages
 
 Every thread is its matter as the nation or state met it (the owner, Nov. 15, 2026, R2 of the reader's brief; before it, Oct. 29, "as Washington and its counterparts met it"): what its government, its parties, its legislature, its courts and its people in politics did about it, said of it or were told of it, and what those they dealt with did and said. Write a thread's statement as what the thread is and its stations, without "as Washington met it" or "as the nation met it".
 
+A new thread for a nation (C4). Its slug: in Europe, East Asia and the Pacific, the plain name at the top level (`netherlands`); in Africa, South Asia and the Middle East, the plain name under `africa`, `south-asia` or `middle-east` (the French-speaking African states already at the top level stay there); in Latin America and the Caribbean, `latin-america-<name>` under `latin-america` (`jamaica` stays at the top). Its statement: "<State>'s government, economy and dealings abroad."
+
 Scopes taken out of the statements, kept here:
 
 - Soviet Union: the Soviet Union, apart from Berlin, Cuba, and Arms control and testing (each its own thread).

@@ -1,7 +1,7 @@
-"""mkaapd.py NAME YEAR FIRST LAST 'SPAN' 'DONE' 'BESIDE': list, run folder (each page headed by its printed page) and assignments"""
+"""mkaapd.py NAME YEAR FIRST LAST [OTHERS]: list, run folder (each page headed by its PDF and printed page), and the reader's tree and sheet (./bib assign)"""
 import os;ORD=os.environ.get('ORD','all');DATE=os.environ['DATE']
 import sys,subprocess,os,re
-import os; S=os.environ['READS']+'/'; HERE=os.path.dirname(os.path.abspath(__file__))+'/'; n,y,a,b,span,done,beside=sys.argv[1:8]; R=S+'runs/'+n
+import os; S=os.environ['READS']+'/'; HERE=os.path.dirname(os.path.abspath(__file__))+'/'; n,y,a,b=sys.argv[1:5]; beside=(sys.argv+[''])[5]; R=S+'runs/'+n
 ids=dict(tuple(l.split()[1:3]) for l in open(HERE+'lists.sh') if l.startswith('aapd '))
 rows=open(f'/home/user/bib/notes/aapd-reading/{y}.tsv').read().rstrip('\n').split('\n')
 def num(r): return int(re.match(r'\d+',r.split('\t')[0])[0])
@@ -23,11 +23,6 @@ if True:
 print('pages without a number:',t.count('printed p. ?'))
 if os.path.exists(S+f'runs/persons-{y}.txt'): subprocess.run(['cp',S+f'runs/persons-{y}.txt',R+'/persons.txt'])
 f=[r.split('\t') for r in sel]
-src=f"""`w.aapd-{y}`, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland {y}*. Read the {len(sel)} documents of the list `{R}/list.tsv` (nos. {f[0][0]} to {f[-1][0]}{'' if ORD=='all' else ', those of order '+ORD}; {span}), each whole, with its notes. The other documents are read in other runs; {done} Their text: `{R}/text.txt`, each page headed by its page in the PDF and its printed page (the PDF leaves out blank pages, so the difference is not one number: cite the printed page the head gives); the PDF: `{R}/book.pdf` (born digital). The volume's index of persons, for first names: `{R}/persons.txt`. Cite by the card, the document's number and the printed page: "[[w.aapd-{y}]], no. 83, 392-395". A talk is told in entries by subject, each a unit of its own; a bare detail stays with the part of the talk it belongs to. A dated act of 1960 or after that only a note tells is told like any other. Drive id, for the book-check file: {ids[y]}."""
-oth=f"the queue session and others read other sources (FRUS from 1962 on, *Cankao xiaoxi*, Cuba, the Soviet and Chinese leaderships, civil rights, *CQ*, Nixon). Beside you in this session: {beside}."
-subprocess.run(['python3',HERE+'assign.py',n,src,oth,DATE],check=True)
-for w in('sonnet',): open(f'{S}runs/{n}-{w}.md','a').write('- Threads: take every slug from lists/cal/th.yaml, never from memory or an old note; a unit no thread fits is filed under the nearest one, and the patch proposes the new thread (C4); a sovereign state that has none may be named as the thread at once (plain name; latin-america-<name>), with a line in your note for the merger to make it.\n')
-open(f"{S}runs/{n}-sonnet.md","a").write("- A subentry (`part_of:`) never `follows:` its own parent, only its siblings.\n- One sitting, one parent (C8): the units told at one talk, conference or session are parts (`part_of:`) of one entry for that sitting, which gives its place, hour and people and names each part; two sittings are two parents. Use the entry the calendar has for the meeting where it has one. Never a chain of `follows:` with no parent.\n")
+subprocess.run(['./bib','assign','reader',n,'--source',f'w.aapd-{y}',R+'/',R+'/list.tsv','--dir',S+'readers','--day',DATE]+(['--others',beside] if beside else []),cwd='/home/user/bib',check=True)
 print(sum(int(x[4] or 1) for x in f),'pages of documents')
-
 print('ROWS WITHOUT A START OR A PAGE COUNT (the text is short there: add the pages by hand):',[x[:5] for x in f if not x[3] or not x[4]])
