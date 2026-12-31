@@ -1,15 +1,17 @@
-"""The parentheses after a document's cite that say over what the citation now says (notes/guide/documents.md): counted, and
-listed for a ruling. Nothing is changed.
+"""The parentheses after a document's cite that say over what the citation now says (notes/guide/documents.md): counted,
+listed, and, with --write, taken out (the owner, Dec. 30, 2026: "Yes to deleting the repeated parentheses").
 
-    python3 -I tools/docreads/doc_repeats.py [--out FILE] [--show N]
+    python3 -I tools/docreads/doc_repeats.py [--out FILE] [--show N] [--changes FILE] [--write]
+
+--changes lists each change (entry, document, the parenthesis before and after); --write makes them.
 
 A parenthesis is cut at its semicolons and commas, and each piece is
   said      in the citation, word for word, but for the words for the kind of document; what may limit the cite is not (C25)
   file      the archive and file, which the first form of the citation prints and the later one does not
   apart     what the template leaves out: classification, precedence, drafter, clearance, signature, copies, the hour
   other     anything else: what the document says or shows, a finding of the reader's
-A parenthesis of `said` alone could go; one of `said` and a particular would keep the particular; one that mixes them with
-`other` would keep the `other`.
+A parenthesis of `said` alone goes. One of `said` with a particular or the file keeps those: "(telegram 1066, 11 a.m.)"
+becomes "(11 a.m.)". One with anything of `other` in it stays whole. Run again it finds nothing to do.
 """
 import argparse
 import collections
@@ -78,26 +80,81 @@ def filed(piece, r):
 
 
 def pieces(t):
-    out, depth, cur = [], 0, ""
+    return [x.strip() for _, x in cut(t)]
+
+
+def cut(t):
+    """[(the mark before the piece, the piece with its spaces)], cut at the semicolons, commas and colons outside brackets and quotation marks."""
+    out, depth, cur, sep = [], 0, "", ""
     for ch in t:
         depth += (ch in "([“\"" and ch != '"') - (ch in ")]”")
-        if depth <= 0 and ch in ";,:":
-            out.append(cur)
-            cur = ""
+        if depth <= 0 and ch in ";,:" and not (ch == ":" and cur[-1:].isdigit()):
+            out.append((sep, cur))
+            cur, sep = "", ch
         else:
             cur += ch
-    return [x.strip() for x in out + [cur] if x.strip()]
+    return [(sep, x) for sep, x in out + [(sep, cur)] if x.strip()]
+
+
+def without(t, r):
+    """The parenthesis's words less the pieces the citation says, two kept pieces with the strongest mark that stood between
+    them, one kept piece told twice told once; "" where none is left; the words as they are where a piece of them is `other`
+    (nothing to take out: t itself)."""
+    ps = cut(t)
+    if any(not said(x, r) and not filed(x, r) and not APART.match(x.strip()) for _, x in ps) or not any(said(x, r) for _, x in ps):
+        return t
+    out, mark, told = "", "", set()
+    for sep, x in ps:
+        mark = max(mark, sep, key=lambda c: bool(c) and ",:;".find(c) + 1)
+        if said(x, r) or x.strip() in told:
+            continue
+        told.add(x.strip())
+        out += (mark + x if out else x.strip())
+        mark = ""
+    return out.rstrip()
+
+
+def strip(series, note):
+    """(the note less the repeats, [(document, the parenthesis before, after)])."""
+    out, pos, changes = [], 0, []
+    for m, key, typed, _ in documents.found(series, note):
+        p = PAREN.match(note[m.end():])
+        if not p:
+            continue
+        new = without(p.group(1), documents.row(key))
+        if new == p.group(1):
+            continue
+        out.append(note[pos:m.end()] + (f" ({new})" if new else ""))
+        pos = m.end() + p.end()
+        changes.append((key, p.group(1), new))
+    return "".join(out) + note[pos:], changes
+
+
+def _keep(secs, s):
+    global SECS, SERIES
+    SECS, SERIES = secs, s
+
+
+def _save(i):
+    SERIES.save_section(SECS[i])
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out")
     ap.add_argument("--show", type=int, default=0)
+    ap.add_argument("--changes")
+    ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
     s = store.Series()
-    rows, n = [], collections.Counter()
-    for _, e in s.lists["cal"].entries():
+    rows, n, changes, secs = [], collections.Counter(), [], {}
+    for sec, e in s.lists["cal"].entries():
         t = e.get("n") or ""
+        if a.changes or a.write:
+            new, cs = strip(s, t)
+            changes += [(e["id"], *c) for c in cs]
+            if cs:
+                secs.setdefault(id(sec), (sec, []))[1].append((e, new))
         for m, key, typed, _ in documents.found(s, t):
             n["cites"] += 1
             if typed:
@@ -117,6 +174,20 @@ def main():
     if a.out:
         with open(a.out, "w", encoding="utf-8", newline="") as f:
             csv.writer(f, delimiter="\t", lineterminator="\n").writerows([("id", "document", "class", "words"), *rows])
+    if a.changes:
+        with open(a.changes, "w", encoding="utf-8", newline="") as f:
+            csv.writer(f, delimiter="\t", lineterminator="\n").writerows([("id", "document", "before", "after"), *changes])
+    if a.changes or a.write:
+        print(f"{len(changes):,} parentheses in {sum(len(es) for _, es in secs.values()):,} entries: "
+              f"{sum(not c[3] for c in changes):,} taken out whole, {sum(bool(c[3]) for c in changes):,} in part")
+    if a.write:
+        for sec, es in secs.values():
+            for e, new in es:
+                e["n"] = new
+        import multiprocessing                    # a file each, so the files are written side by side
+        with multiprocessing.get_context("fork").Pool(4, _keep, ([sec for sec, _ in secs.values()], s)) as pool:
+            pool.map(_save, range(len(secs)), chunksize=1)
+        print("written")
     if a.show:
         import random
         random.seed(a.show)

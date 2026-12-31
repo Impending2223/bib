@@ -16,3 +16,13 @@ def test_said_is_strict():
     assert not p.said("the memorandum", m) and not p.said("letter", m) and p.said("memorandum", m)
     c = D.row("frus1961-63v05/d85")                        # Kennedy–Khrushchev conversation
     assert not p.said("Khrushchev", c) and p.said("memorandum of conversation", c)
+
+
+def test_what_is_taken_out():
+    r = D.row("frus1961-63v23/d66")                        # telegram 726
+    for old, new in (("telegram 726", ""), ("telegram 726, 11 a.m.", "11 a.m."), ("Telegram 726; Secret; received 4:33 p.m.", "Secret; received 4:33 p.m."),
+                     ("drafted by Kohler; telegram 726, 7 p.m.", "drafted by Kohler; 7 p.m."), ("telegram 726; drafted by Kohler; telegram 726, drafted by Kohler", "drafted by Kohler"),
+                     ("telegram 726, 6 p.m.; Secret, Priority; signed Rusk", "6 p.m.; Secret, Priority; signed Rusk"),
+                     ("telegram 726; Sihanouk asks for more", None), ("Secret; 7 p.m.", None), ("11:05 a.m.", None)):
+        assert p.without(old, r) == (old if new is None else new), old
+        assert p.without(p.without(old, r), r) == p.without(old, r)
