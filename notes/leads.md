@@ -8595,3 +8595,9 @@ Points to settle:
 - Kennedy's news conference of July 23, 1962: the answers other than the Congo one (Peru, Ecuador, Berlin, test ban, economy) not read here; 1962 Pub. Papers.
 - XXIII, doc. 458, sections II and III (the Honolulu staff discussion and working meeting; `cal.1962-07-23.thailand`): no copy in the run; the printed volume.
 - The paratroopers, Pope release and tin memoranda cited by the documents (`cal.1962-07-20.west-new-guinea-3`, `cal.1962-07-24.malaya-2`): registered as unread witnesses.
+
+## FRUS July 25-26, 1962 (frus-1962-07-8, Sonnet reader; notes/book-checks/frus-1962-07-8-sonnet.md)
+
+### Foreign
+
+- The 1.8 million francs' recipient and the cryptonyms of FRUS 1964-68, XXIII, doc. 118 (`cal.1962-07-24.congo-7`) are not declassified; identity to be sought in later releases.
