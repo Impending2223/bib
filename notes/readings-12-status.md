@@ -8,6 +8,8 @@ Dec. 30, 9 p.m.: LeoGrande and Kornbluh merged (229 entries added) and Schoultz,
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
+**HOLD** (the queue session, Dec. 31, about 1 p.m. Pacific, giving the owner's words: "The fixes take priority over all the readings."): start nothing at 5 p.m., nor after, until the queue session writes that the fixes are done. The sheet and the tree for the reading below are ready; if the branch has changed by then, both are made again.
+
 **This week's last reading** (the owner, Dec. 31, `rules/owner-words/2026-12.md`): the rest of Schoultz, 241-259 and the 74 later pages, by one reader (`schoultze`), from 5 p.m. Pacific on Dec. 31; then merge, tidy, full check, push, one message to the queue session. Nothing else of the list this week: Rabe waits.
 
 ## The first three copies
