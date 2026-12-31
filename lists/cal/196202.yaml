@@ -808,13 +808,17 @@ entries:
     date: '1962-02-02'
     thread: king
     also: [antisubversion]
-    c: 'Byron White, Acting Attorney General, calls in the FBI''s liaison, Courtney Evans, on Hoover''s memorandum of Jan. 8 on Levison: "It is White''s feeling that definitely some action should be taken." He asks for Levison''s file.'
-    n: '[[w.branch-parting-the-waters]], 564. To check: Evans to Belmont, Feb. 2, 1962, FBI file 100-392452 (Levison), serial 134 (cited by [[w.branch-parting-the-waters]], 564 n.5). See [[cal.1962-01-08.king]]. Names: Byron White, Evans, Hoover, Levison.'
+    c: 'Byron White, Acting Attorney General, calls in the FBI''s liaison, Courtney Evans, on Hoover''s memorandum of Jan. 8 on Levison: "It is White''s feeling that definitely some action should be taken."{2} He asks for Levison''s file.{3} Evans brings back the domestic intelligence division''s answer, which Hoover endorses: telling King about Levison "would definitely endanger our informant and the national security."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.branch-parting-the-waters]], 564; [[w.garrow-fbi-and-martin-luther]], 45. To check: Evans to Belmont, Feb. 2, 1962, FBI file 100-392452 (Levison), serial 134 (cited by [[w.branch-parting-the-waters]], 564 n.5). See [[cal.1962-01-08.king]]. Names: Byron White, Evans, Hoover, Levison.'
     src:
-      c: c08c003d
+      c: 9d9fba00
       rows:
-        - 'w.branch-parting-the-waters 564: all'
-        - 'via w.branch-parting-the-waters 564 n.5: all'
+        - 'w.branch-parting-the-waters 564: 2, 3'
+        - 'via w.branch-parting-the-waters 564 n.5: 2, 3'
+        - 'w.garrow-fbi-and-martin-luther 45: 2, 4'
     tags: [name:white-byron-r, name:evans-courtney-a, name:hoover-j-edgar, name:levison-stanley-d]
     time_range:
       - 1962-02-02T14:00Z
@@ -1735,7 +1739,7 @@ entries:
       '6': '4'
       '7': '6'
       '8': '6'
-    n: '[[w.branch-parting-the-waters]], 564–65; [[w.kotz-judgment-days]], 77 (Hoover''s notation); [[w.hsca-final-report]], 433; [[w.sen-church-final-report-book-iii]], 89; [[w.sen-church-final-report-book-iii]], 154 n.324. To check: Bland to Sullivan, Feb. 3, 1962, with Hoover''s notation, FBI file 100-392452, serial 135 (cited by [[w.branch-parting-the-waters]], 565 n.2); [[w.garrow-fbi-and-martin-luther]] (the informants, cited by [[w.branch-parting-the-waters]], 565 n.1). See [[cal.1962-02-02.king]]. Names: Sullivan, Byron White, Levison, Hoover, Martin Luther King, Bland.'
+    n: '[[w.branch-parting-the-waters]], 564–65; [[w.kotz-judgment-days]], 77 (Hoover''s notation); [[w.hsca-final-report]], 433; [[w.sen-church-final-report-book-iii]], 89; [[w.sen-church-final-report-book-iii]], 154 n.324; [[w.garrow-fbi-and-martin-luther]], 45. To check: Bland to Sullivan, Feb. 3, 1962, with Hoover''s notation, FBI file 100-392452, serial 135 (cited by [[w.branch-parting-the-waters]], 565 n.2). See [[cal.1962-02-02.king]]. Names: Sullivan, Byron White, Levison, Hoover, Martin Luther King, Bland.'
     src:
       c: 1d0ca142
       rows:
@@ -1747,6 +1751,7 @@ entries:
         - 'w.sen-church-final-report-book-iii 89: 1, 2, 3, 5, 7, 8'
         - 'w.sen-church-final-report-book-iii 154 n.324: 1, 2, 3, 5, 7, 8'
         - 'via w.hsca-final-report 433 n.19: 1, 2, 3, 5, 7'
+        - 'w.garrow-fbi-and-martin-luther 45: 2'
     tags: [name:sullivan-william-c, name:white-byron-r, name:levison-stanley-d, name:hoover-j-edgar, name:king-martin-luther-jr, name:j-f-bland]
     time_range:
       - 1962-02-03T14:00Z
@@ -3240,6 +3245,15 @@ entries:
     c: Rusk makes a statement on Yugoslavia that stresses its independence.
     n: '[FRUS 1961–63, XVI, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v16/d120) (as Vejvoda took it). Made public: FRUS 1961–63, XVI (1994). To check: *Department of State Bulletin*, Feb. 26, 1962, 346–48 (cited by FRUS 1961–63, XVI, doc. 120 n.1). Names: Rusk. Check: the place.'
     tags: [name:rusk-dean, a:polity:yu]
+  - id: cal.1962-02-05.intelligence
+    when: Feb. 5
+    date: '1962-02-05'
+    place: washington
+    thread: intelligence
+    also: [king]
+    c: FBI headquarters prepares a thirty-two-page summary report on King.
+    n: '[[w.garrow-fbi-and-martin-luther]], 46 n.58. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: FBI headquarters, summary report on King, Feb. 5, 1962, file 100-106670-23 (cited by [[w.garrow-fbi-and-martin-luther]], 46 n.58). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
   - id: cal.1962-02-06.school-aid
     when: Feb. 6
     date: '1962-02-06'
@@ -3337,7 +3351,7 @@ entries:
     thread: king
     also: [antisubversion]
     c: 'Evans gives White Hoover''s answer: Levison''s file cannot be shown. The Communists'' access to the Attorney General and the White House through King, not Levison himself. White: "from the character of some of the people over at the White House he would not have been surprised if it were reported that Levison actually did have such a contact." By Evans''s report.{1} White also considers speaking with King about Levison, but decides against it when the FBI says that revealing too much might tip off King or Levison to certain informants.{2}'
-    n: '[[w.branch-parting-the-waters]], 565; [[w.sen-church-final-report-book-iii]], 95. To check: Evans to Belmont, Feb. 6, 1962, FBI file 100-392452, serial 136 (cited by [[w.branch-parting-the-waters]], 565 n.3). See [[cal.1962-02-02.king]]. Names: Evans, Byron White, Hoover, Levison, Martin Luther King, Robert Kennedy.'
+    n: '[[w.branch-parting-the-waters]], 565; [[w.sen-church-final-report-book-iii]], 95; [[w.garrow-fbi-and-martin-luther]], 45. To check: Evans to Belmont, Feb. 6, 1962, FBI file 100-392452, serial 136 (cited by [[w.branch-parting-the-waters]], 565 n.3). See [[cal.1962-02-02.king]]. Names: Evans, Byron White, Hoover, Levison, Martin Luther King, Robert Kennedy.'
     src:
       c: 75536c7b
       rows:
@@ -3345,6 +3359,7 @@ entries:
         - 'via w.branch-parting-the-waters 565 n.3: 1'
         - 'w.sen-church-final-report-book-iii 95: 2'
         - 'via w.sen-church-final-report-book-iii 95 n.64: 2'
+        - 'w.garrow-fbi-and-martin-luther 45: 2'
     tags: [name:evans-courtney-a, name:white-byron-r, name:hoover-j-edgar, name:levison-stanley-d, name:king-martin-luther-jr, name:kennedy-robert-f]
     time_range:
       - 1962-02-06T14:00Z
@@ -10191,13 +10206,14 @@ entries:
     date: '1962-02-14'
     thread: king
     also: [antisubversion]
-    c: 'Hoover sends Byron White a summary of King''s contacts with supporters of left-wing causes, and a like report to O''Donnell at the White House, by hand: "My dear Mr. O''Donnell, I thought you would be interested in the following concerning the Reverend Martin Luther King, Jr., prominent southern Negro leader."'
-    n: '[[w.branch-parting-the-waters]], 565–66. To check: Hoover to the Attorney General, Feb. 14, 1962; Hoover to O''Donnell, Feb. 14, 1962, FBI file 100-392452 (cited by [[w.branch-parting-the-waters]], 566 n.1). See [[cal.1962-02-02.king]]. Names: Hoover, Byron White, Martin Luther King, O''Donnell.'
+    c: 'Hoover sends Byron White a summary of King''s contacts with supporters of left-wing causes, and a like report to O''Donnell at the White House, by hand: "My dear Mr. O''Donnell, I thought you would be interested in the following concerning the Reverend Martin Luther King, Jr., prominent southern Negro leader."{1} The report also points out that O''Dell, whom Levison hired for SCLC''s New York office, has a long public record of Communist Party ties.{2}'
+    n: '[[w.branch-parting-the-waters]], 565–66; [[w.garrow-fbi-and-martin-luther]], 45–46. To check: Hoover to the Attorney General, Feb. 14, 1962; Hoover to O''Donnell, Feb. 14, 1962, FBI file 100-392452 (cited by [[w.branch-parting-the-waters]], 566 n.1). See [[cal.1962-02-02.king]]. Names: Hoover, Byron White, Martin Luther King, O''Donnell.'
     src:
-      c: 4d3e58eb
+      c: ea0aa22d
       rows:
-        - 'w.branch-parting-the-waters 565–66: all'
-        - 'via w.branch-parting-the-waters 566 n.1: all'
+        - 'w.branch-parting-the-waters 565–66: 1'
+        - 'via w.branch-parting-the-waters 566 n.1: 1'
+        - 'w.garrow-fbi-and-martin-luther 45–46: 1, 2'
     tags: [name:hoover-j-edgar, name:white-byron-r, name:king-martin-luther-jr, name:odonnell-kenneth-p]
     time_range:
       - 1962-02-14T14:00Z
@@ -21670,13 +21686,14 @@ entries:
     when: Feb. 27
     date: '1962-02-27'
     thread: king
-    c: Hoover orders the FBI's New York and Atlanta offices to search their files for all they hold on King.{1} The field is to search its files for "subversive" information on King and report it in a form "suitable for dissemination."{2}
-    n: '[[w.branch-parting-the-waters]], 568; [[w.sen-church-final-report-book-iii]], 88. To check: [[w.garrow-fbi-and-martin-luther]] (cited by [[w.branch-parting-the-waters]], 568 n.1). See [[cal.1962-02-02.king]]. Names: Hoover, Martin Luther King.'
+    c: Hoover orders the FBI's New York and Atlanta offices to search their files for all they hold on King.{1} The field is to search its files for "subversive" information on King and report it in a form "suitable for dissemination."{2} The order asks for "all information of a security nature plus complete background data" on King.{3}
+    n: '[[w.branch-parting-the-waters]], 568; [[w.sen-church-final-report-book-iii]], 88; [[w.garrow-fbi-and-martin-luther]], 46. See [[cal.1962-02-02.king]]. Names: Hoover, Martin Luther King.'
     src:
-      c: e6a90ed3
+      c: 8540b6a9
       rows:
         - 'w.branch-parting-the-waters 568: 1'
         - 'w.sen-church-final-report-book-iii 88: 2'
+        - 'w.garrow-fbi-and-martin-luther 46: 1, 3'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr, a:place:new-york-city, a:place:atlanta]
     time_range:
       - 1962-02-27T14:00Z
@@ -24634,3 +24651,13 @@ entries:
     c: The FBI ends its mail-opening Survey No. 2, judged unsuccessful, in Detroit and San Francisco. San Francisco opened about 85 new cases from it, all resolved without finding any illegal agent.
     n: '[[w.sen-church-final-report-book-iii]], 642, 653. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. A. Branigan to W. C. Sullivan, memorandum, Aug. 3, 1962 (cited by [[w.sen-church-final-report-book-iii]], 653 n.446).'
     tags: [a:place:detroit, a:place:san-francisco]
+  - id: cal.1962-02.intelligence-2
+    when: Feb.
+    date: 1962-02
+    at: after 1962-02-20
+    place: washington
+    thread: intelligence
+    also: [antisubversion]
+    c: Late in February supervisors in the FBI's domestic intelligence division recommend that electronic surveillance of Levison be instituted.
+    n: '[[w.garrow-fbi-and-martin-luther]], 46. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Levison. Check: the day.'
+    tags: [name:levison-stanley-d]

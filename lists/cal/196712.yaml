@@ -1628,17 +1628,18 @@ entries:
     place: montgomery
     thread: king
     also: [alabama]
-    c: Montgomery, Dexter Avenue Baptist's ninetieth anniversary. King on hope, "You may desire sex, but you hope for peace." Outside, a Klan rally at the foot of the Capitol, Grand Dragon James Spears against "Martin Lucifer King."
-    n: '[[w.branch-at-canaans-edge]], 660–61. To check: I Corinthians 13 (cited by [[w.branch-at-canaans-edge]], 660); MLK sermon in Montgomery, Alabama, Dec. 10, 1967, Tape 45, A/KS (cited by [[w.branch-at-canaans-edge]], 660); *Southern Courier*, Dec. 16–17, 1967, pp. 1,4 (cited by [[w.branch-at-canaans-edge]], 661); [*New York Times*, Dec. 11, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/11/issue.html), at 32 (cited by [[w.branch-at-canaans-edge]], 661); Mobile LHM dated Dec. 12, 1967, FK-NR (cited by [[w.branch-at-canaans-edge]], 661). Names: King.'
+    c: Montgomery, Dexter Avenue Baptist's ninetieth anniversary. King on hope, "You may desire sex, but you hope for peace." Outside, a Klan rally at the foot of the Capitol, Grand Dragon James Spears against "Martin Lucifer King."{1} The sermon closes on the refrain that God "promised never to leave me, never to leave me alone."{2}
+    n: '[[w.branch-at-canaans-edge]], 660–61; [[w.garrow-fbi-and-martin-luther]], 218. To check: I Corinthians 13 (cited by [[w.branch-at-canaans-edge]], 660); MLK sermon in Montgomery, Alabama, Dec. 10, 1967, Tape 45, A/KS (cited by [[w.branch-at-canaans-edge]], 660); *Southern Courier*, Dec. 16–17, 1967, pp. 1,4 (cited by [[w.branch-at-canaans-edge]], 661); [*New York Times*, Dec. 11, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/11/issue.html), at 32 (cited by [[w.branch-at-canaans-edge]], 661); Mobile LHM dated Dec. 12, 1967, FK-NR (cited by [[w.branch-at-canaans-edge]], 661). Names: King.'
     src:
-      c: bb1252cf
+      c: 317363a7
       rows:
-        - 'w.branch-at-canaans-edge 660–61: all'
-        - 'via x.undated.i-corinthians-13: all'
-        - 'via x.1967-12-10.mlk-sermon-in-montgomery-alabama-dec: all'
-        - 'via x.1967.southern-courier-dec-16-17-1967: all'
-        - 'via x.1967-12-11.new-york-times-dec-11-1967: all'
-        - 'via x.1967-12-12.mobile-lhm-dated-dec-12-1967: all'
+        - 'w.branch-at-canaans-edge 660–61: 1'
+        - 'via x.undated.i-corinthians-13: 1'
+        - 'via x.1967-12-10.mlk-sermon-in-montgomery-alabama-dec: 1'
+        - 'via x.1967.southern-courier-dec-16-17-1967: 1'
+        - 'via x.1967-12-11.new-york-times-dec-11-1967: 1'
+        - 'via x.1967-12-12.mobile-lhm-dated-dec-12-1967: 1'
+        - 'w.garrow-fbi-and-martin-luther 218: 2'
     tags: [name:king-martin-luther-jr, a:place:montgomery]
   - id: cal.1967-12-10.democratic-party
     when: Dec. 10
@@ -2736,6 +2737,15 @@ entries:
       - 1967-12-13T13:00Z
       - 1967-12-13T15:00Z
     time_zone: Europe/Moscow
+  - id: cal.1967-12-13.king-poor-peoples-2
+    when: Dec. 13
+    date: '1967-12-13'
+    place: washington
+    thread: king-poor-peoples
+    also: [intelligence]
+    c: Growing concerned at the plans for the Poor People's Campaign, heightened by Harrison's reports on a November retreat, the FBI's racial intelligence section asks that wiretaps on SCLC's Atlanta headquarters be restored. Atlanta, told to survey the office, soon reports that all ten lines can be tapped. The request states that its purpose is "to obtain racial intelligence information concerning their plans."
+    n: '[[w.garrow-fbi-and-martin-luther]], 183–84; [[w.garrow-fbi-and-martin-luther]], 207. Names: James A. Harrison.'
+    tags: [name:james-a-harrison]
   - id: cal.1967-12-14.consumers
     when: Dec. 14
     date: '1967-12-14'
@@ -4250,7 +4260,7 @@ entries:
     gloss:
       title: Commentary
       text:
-        - 'The unit chief (1975) did not remember the dates of those briefings ([[w.sen-church-final-report-book-iii]], 69).'
+        - The unit chief (1975) did not remember the dates of those briefings ([[w.sen-church-final-report-book-iii]], 69).
         - 'Clark (1975): such disruptive activities should be "absolutely prohibited and subjected to criminal prosecution" ([[w.sen-church-final-report-book-iii]], 69).'
     tags: [name:hoover-j-edgar, name:clark-ramsey, name:christopher-warren, name:deloach-cartha, a:place:florida, a:place:tennessee]
   - id: cal.1967-12-19.soviet-union-leadership-3
@@ -6931,3 +6941,12 @@ entries:
     c: Clark, by later testimony, probably does not read Hoover's memorandum on the Klan, having asked for it for someone else, and its phrases do not put him on notice of COINTELPRO. Clark denies that DeLoach briefed him on the program.
     n: '[[w.sen-church-final-report-book-iii]], 68–69. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Ramsey Clark testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-iii]], 68). Names: Clark, Hoover, DeLoach.'
     tags: [name:clark-ramsey, name:hoover-j-edgar, name:deloach-cartha]
+  - id: cal.1967-12.intelligence-4
+    when: Dec.
+    date: 1967-12
+    place: washington
+    thread: intelligence
+    also: [king]
+    c: The FBI reclassifies Harrison from a "security" to a "racial" informant, as AT-1387-R. He still reports under it in July 1971.
+    n: '[[w.garrow-fbi-and-martin-luther]], 299 n.35. Names: James A. Harrison.'
+    tags: [name:james-a-harrison]

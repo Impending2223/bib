@@ -223,13 +223,14 @@ entries:
     when: Jan. 2
     date: '1968-01-02'
     thread: king
-    c: Hoover asks for new wiretaps on King.
-    n: '[[w.branch-at-canaans-edge]], 668; [[w.sen-church-final-report-book-iii]], 119. To check: [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668); [[w.garrow-fbi-and-martin-luther]], 184 (cited by [[w.branch-at-canaans-edge]], 668). Names: Hoover, King.'
+    c: Hoover asks for new wiretaps on King.{1} The request, drafted Dec. 29, reads that the taps would let the FBI "keep apprised of the strategy and plans of this group" and that massive demonstrations "could trigger riots." DeLoach notes, "A. G. will not approve, but believe we should go on record."{2}
+    n: '[[w.branch-at-canaans-edge]], 668; [[w.sen-church-final-report-book-iii]], 119; [[w.garrow-fbi-and-martin-luther]], 184. Names: Hoover, King.'
     src:
-      c: 8ead67f2
+      c: ed2cb19d
       rows:
-        - 'w.branch-at-canaans-edge 668: all'
-        - 'w.sen-church-final-report-book-iii 119: all'
+        - 'w.branch-at-canaans-edge 668: 1'
+        - 'w.sen-church-final-report-book-iii 119: 1'
+        - 'w.garrow-fbi-and-martin-luther 184: 2'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr]
     time_range:
       - 1968-01-02T14:00Z
@@ -3566,12 +3567,13 @@ entries:
     thread: king
     also: [congress, king-poor-peoples]
     c: 'DeLoach reports to Tolson a meeting at Senator Byrd''s request: Byrd worries over King''s summer demonstrations in Washington and says it is time King "met his Waterloo"; asks the FBI to write him a Senate speech on King.{1} DeLoach refuses anything not public but promises new public items.{2}'
-    n: '[[w.sen-church-final-report-book-iii]], 178–79. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Cartha DeLoach to Clyde Tolson, Jan. 19, 1968 (cited by [[w.sen-church-final-report-book-iii]], 178–79). Check: the day of the meeting; the report gives January 1968 and the memorandum is dated Jan. 19. Names: DeLoach, Tolson, Byrd, King. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 178–79; [[w.garrow-fbi-and-martin-luther]], 294 n.23. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Cartha DeLoach to Clyde Tolson, Jan. 19, 1968 (cited by [[w.sen-church-final-report-book-iii]], 178–79). Check: the day of the meeting; the report gives January 1968 and the memorandum is dated Jan. 19. Names: DeLoach, Tolson, Byrd, King. Check: the place.'
     src:
       c: e4e9c68b
       rows:
         - 'w.sen-church-final-report-book-iii 178–79: 1, 2'
         - 'via w.sen-church-final-report-book-iii 179 n.427: 2'
+        - 'w.garrow-fbi-and-martin-luther 294 n.23: 1, 2'
     tags: [name:deloach-cartha, name:tolson-clyde-a, name:byrd-robert-c, name:king-martin-luther-jr, a:place:washington]
   - id: cal.1968-01-19.soviet-union-leadership
     when: Jan. 19
@@ -7203,13 +7205,14 @@ entries:
     thread: king
     also: [civil-rights-the-executive]
     c: 'Ramsey Clark turns down Hoover''s request to renew the wiretaps on King''s home telephones.{1} Clark writes on Jan. 3, declining taps on SCLC''s telephones: "There has not been an adequate demonstration of a direct threat to national security."{2}'
-    n: '[[w.kotz-judgment-days]], 385; [[w.sen-church-final-report-book-iii]], 119. To check: [[w.garrow-bearing-the-cross]], 570; Ramsey Clark and Larry Temple, interviews by Kotz; Ramsey Clark, oral history, LBJ Library (cited by [[w.kotz-judgment-days]], 385 n.8). Check: the day; Kotz: "In January 1968." See [[cal.1968-04-02.king-poor-peoples]]. Names: Clark, Hoover, Martin Luther King.'
+    n: '[[w.kotz-judgment-days]], 385; [[w.sen-church-final-report-book-iii]], 119; [[w.garrow-fbi-and-martin-luther]], 184. To check: [[w.garrow-bearing-the-cross]], 570; Ramsey Clark and Larry Temple, interviews by Kotz; Ramsey Clark, oral history, LBJ Library (cited by [[w.kotz-judgment-days]], 385 n.8). Check: the day; Kotz: "In January 1968." See [[cal.1968-04-02.king-poor-peoples]]. Names: Clark, Hoover, Martin Luther King.'
     src:
       c: 1225dd4f
       rows:
         - 'w.kotz-judgment-days 385: 1'
         - 'via w.kotz-judgment-days 385 n.8b: 1'
         - 'w.sen-church-final-report-book-iii 119: 2'
+        - 'w.garrow-fbi-and-martin-luther 184: 1, 2'
     tags: [name:clark-ramsey, name:hoover-j-edgar, name:king-martin-luther-jr]
   - id: cal.1968-01.economy
     when: Jan.
@@ -10674,9 +10677,14 @@ entries:
     date: '1968'
     place: memphis
     thread: king-memphis
-    c: Memphis. Five FBI informants give the field office intelligence on the racial situation, their reports touching the Invaders; Marrell McCullough, an undercover officer of the Memphis police, infiltrates the Invaders, his intelligence passed regularly to the FBI, which does not know who he is. The office watches the sanitation strike closely.
-    n: '[[w.hsca-final-report]], 411, 412, 413. Made public: [[w.hsca-final-report]] (1979). To check: Chief Counsel''s notes, May 17, 1978, on the FBI''s Black Organizing Project and Invaders informant files (MLK Document 300003) (cited by [[w.hsca-final-report]], 411 n.13). Names: McCullough.'
-    tags: [name:marrell-mccullough, city:memphis, state:tn, a:place:memphis]
+    c: Memphis. Five FBI informants give the field office intelligence on the racial situation, their reports touching the Invaders; Marrell McCullough, an undercover officer of the Memphis police, infiltrates the Invaders, his intelligence passed regularly to the FBI, which does not know who he is. The office watches the sanitation strike closely.{1} McCullough joins the Invaders in mid-February, told to attend strike meetings. Agents Howell Lowe and William Lawrence target them under the counterintelligence program on black nationalist groups and interview the two chief leaders.{2}
+    n: '[[w.hsca-final-report]], 411, 412, 413; [[w.garrow-fbi-and-martin-luther]], 190. Made public: [[w.hsca-final-report]] (1979). To check: Chief Counsel''s notes, May 17, 1978, on the FBI''s Black Organizing Project and Invaders informant files (MLK Document 300003) (cited by [[w.hsca-final-report]], 411 n.13). Names: McCullough, Howell S. Lowe, William H. Lawrence.'
+    src:
+      c: bbdda801
+      rows:
+        - 'w.hsca-final-report 411, 412, 413: 1'
+        - 'w.garrow-fbi-and-martin-luther 190: 2'
+    tags: [name:marrell-mccullough, city:memphis, state:tn, a:place:memphis, name:howell-s-lowe, name:william-h-lawrence]
   - id: cal.1968.king-11
     when: '1968'
     date: '1968'
@@ -12702,3 +12710,57 @@ entries:
     c: The Los Angeles IRS sets up a Case Development Unit of two special agents to gather general intelligence, not just what specific cases need, mainly on organized crime, and evaluates a microfilm retrieval system, Miracode. Chicago sets up a similar system, and St. Louis a unit without mechanized retrieval.
     n: '[[w.sen-church-final-report-book-iii]], 900 & nn.235–39. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Staff interview with Chief, Los Angeles Intelligence Division, July 24, 1975 (cited by [[w.sen-church-final-report-book-iii]], 900 n.235). Check: the days; Chicago''s and St. Louis''s are not dated.'
     tags: [a:place:los-angeles, a:place:chicago, a:place:st-louis]
+  - id: cal.1968-01.king-poor-peoples-2
+    when: Jan.–Mar.
+    date: 1968-01
+    place: washington
+    thread: king-poor-peoples
+    also: [press]
+    c: 'Newspaper comment on King''s Washington plans is extensive and divided: some hold his ideas so tame the campaign will do nothing, others that the poor''s descent on Washington will be like the Vandals'' occupation of Rome. The White House and FBI take the second view.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 185; [[w.garrow-fbi-and-martin-luther]], 293 n.20. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
+  - id: cal.1968.king-21
+    when: '1968'
+    date: '1968'
+    at: before 1968-05
+    thread: king
+    also: [intelligence]
+    c: A former professional athlete, brother of a woman the FBI says is King's mistress, complains to the FBI of King as a "hypocrite" and writes President Johnson twice. After King's death the FBI investigates the woman's husband as having a motive for the killing and leaks that it has.
+    n: '[[w.garrow-fbi-and-martin-luther]], 186; [[w.garrow-fbi-and-martin-luther]], 293 n.22. Check: the days. Names: Martin Luther King, Johnson.'
+    tags: [name:king-martin-luther-jr, name:johnson-lyndon-b]
+  - id: cal.1968-01.king-5
+    when: Jan.–Mar.
+    date: 1968-01
+    place: washington
+    thread: king
+    also: [intelligence]
+    c: Besides the long reports, shorter ones on King go to the White House on Jan. 3, 18 and 25, Feb. 8, 13, 20, 21 and 27, and Mar. 1 (two) and 5.
+    n: '[[w.garrow-fbi-and-martin-luther]], 294 n.23. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
+  - id: cal.1968.king-memphis-2
+    when: '1968'
+    date: '1968'
+    place: memphis
+    thread: king-memphis
+    also: [intelligence]
+    c: Robert G. Jensen, the FBI's agent in charge in Memphis, later says the FBI conducted no electronic surveillance of King there of any kind.
+    n: '[[w.garrow-fbi-and-martin-luther]], 298 n.31. Names: Robert G. Jensen, Martin Luther King.'
+    tags: [name:robert-g-jensen, name:king-martin-luther-jr]
+  - id: cal.1968.king-23
+    when: 1968, early
+    date: '1968'
+    at: before 1968-01
+    thread: king
+    also: [civil-rights-organizations]
+    c: 'King, in interviews: "America is deeply racist and its democracy is flawed both economically and socially"; "the black revolution is much more than a struggle for the rights of Negroes. It is forcing America to face all its interrelated flaws, racism, poverty, militarism, and materialism." King states publicly, "We are engaged in the class struggle."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 214. Check: the days and which text gives each sentence (305 n.29). To check: King, "A Testament of Hope," *Playboy*, Jan. 1969, 175, 194; Jose Yglesias, "Dr. King''s March on Washington, Part II," *New York Times Magazine*, Mar. 31, 1968, 30–31, 57–70 (cited by [[w.garrow-fbi-and-martin-luther]], 214 n.29). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
+  - id: cal.1968.king-24
+    when: 1968, early
+    date: '1968'
+    at: before 1968-01
+    thread: king
+    also: [king-poor-peoples]
+    c: 'As King pushes to make the Poor People''s Campaign one with dramatic impact, King''s inner tension rises: King smokes and drinks more, sleeps less, and often sits up talking until nearly dawn. Many close to King sense a profound sadness not there in earlier years. King often jokes with colleagues that any chance remark might be immortalized by one of the FBI''s hidden recorders, and the belief that the government is watching him makes him the more determined to pursue his own freedom without inhibition.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 217–18; [[w.garrow-fbi-and-martin-luther]], 218. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
