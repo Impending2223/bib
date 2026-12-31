@@ -50,6 +50,8 @@ At the end of S14 add: "After the last merge of a run, the session runs `python3
 
 Cost: about three minutes of machine time a run, and no tokens.
 
+The rules session withdrew its advice on the last sentence, on `join_notes.py`, on Dec. 30, 2026: `work/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7.
+
 ### B. The order of citations (C20, C21, and four that go with them)
 
 You wrote: "all citations sourcing a footnote or an undivided citation block must be sorted chronologically". Several rules put the primary record first. The build already follows your words.
@@ -81,6 +83,8 @@ Answered: you adopted the commentary rule on Dec. 30, 2026 (C16, C27).
 - Step 2 loses its last sentence, which `./bib patch-check` enforces anyway.
 
 This takes the tagging of named places, offices and laws, and the "To check:" lines, out of each run. I have no measured figure for the saving. The first run under it should be compared with one like it before.
+
+The rules session withdrew its advice on step 4 on Dec. 30, 2026: `work/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7.
 
 ### F. Duplicates by a sharper list
 
