@@ -1,5 +1,7 @@
 $ ./bib patch-check inbox/12-parts-1.yaml
-== 12-parts-1.yaml: 0 errors, 0 warnings
+== 12-parts-1.yaml: 0 errors, 1 warnings
+  warn   1 entry rests on a page with a registered note and no record tied: tie the note's record to the words it is for (src: {id, row: 'via CARD PAGE n.N', on: ...}), or say in the book-check file that the note gives none (C30) [notes-untied]
+           cal.1961-04-30.cuba-bay-of-pigs: w.reeves-president-kennedy 99 n.it-was-the-worst-experience-of
 
 --- exit 0
 

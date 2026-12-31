@@ -5,7 +5,9 @@ $ ./bib merge inbox/before-0.yaml
 --- exit 0
 
 $ ./bib patch-check inbox/11-letters-base-1.yaml
-== 11-letters-base-1.yaml: 0 errors, 0 warnings
+== 11-letters-base-1.yaml: 0 errors, 1 warnings
+  warn   1 entry rests on a page with a registered note and no record tied: tie the note's record to the words it is for (src: {id, row: 'via CARD PAGE n.N', on: ...}), or say in the book-check file that the note gives none (C30) [notes-untied]
+           cal.1961-04-01.cuba: w.reeves-president-kennedy 84 n.crisis-commanders-in-washington
 
 --- exit 0
 

@@ -9,8 +9,10 @@ $ ./bib patch-check inbox/06-deferred-1.yaml
 --- exit 0
 
 $ ./bib patch-check inbox/06-deferred-2.yaml
-== 06-deferred-2.yaml: 0 errors, 1 warnings
+== 06-deferred-2.yaml: 0 errors, 2 warnings
   warn   cal.1961-04-29.press-and-broadcasting: a duplicate of cal.1961-04-29.laos, cal.1961-04-29.cuba, cal.1961-04-29.berlin-and-vienna, cal.1961-04-29.laos-2, cal.1961-04-29.cuba-bay-of-pigs, cal.1961-04-29.vietnam? at the merge (./bib resolve cal.1961-04-29.press-and-broadcasting --take ...; keep, for a duplicate that is distinct)
+  warn   1 entry rests on a page with a registered note and no record tied: tie the note's record to the words it is for (src: {id, row: 'via CARD PAGE n.N', on: ...}), or say in the book-check file that the note gives none (C30) [notes-untied]
+           cal.1961-04-29.press-and-broadcasting: w.reeves-president-kennedy 99 n.it-was-the-worst-experience-of
 
 --- exit 0
 
