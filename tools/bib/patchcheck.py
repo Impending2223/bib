@@ -110,6 +110,9 @@ STYLE
     neither the thread nor one under it: a warning, [thread-words], and a suggestion only, for the reader to weigh: read over the calendar,
     a rule's rate of wrong threads ran from none in 30 to one in 20 (notes/toolkit-2026-12-30.md). Nothing is written, and an
     edited entry is not asked again.
+24. A source tied to no sentence (the owner, Dec. 30, 2026; claims.py, STYLE 12): a patch after which an entry has some of
+    its sources tied to a sentence and one more than before at `?` is refused, in an added entry too, until it names the
+    words. Where the line was one sentence, the merge has tied the older sources itself (cuts.py, STYLE 13).
 """
 import collections
 import os
@@ -273,7 +276,8 @@ def check(series, path, legacy=False, tags=None):
         return out
     from . import docnumber                               # STYLE 18: the lines as they stand, for the numbers
     import copy
-    dn_before = {eid: copy.deepcopy(series.get(eid)[2]) for eid in touched if series.get(eid)}
+    kept = [str(b.get("keep")) for op in ops if isinstance(op, dict) for k, b in op.items() if k == "combine" and isinstance(b, dict)]
+    dn_before = {eid: copy.deepcopy(series.get(eid)[2]) for eid in touched + kept if series.get(eid)}
     held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
@@ -299,6 +303,11 @@ def check(series, path, legacy=False, tags=None):
                             "no map row ties it, so its date stands for the whole line: add a src op whose row is "
                             "Made public (the label), or Made public: and the item's first words, with on: the "
                             "part's words (claims.py, STYLE 10)")
+    for eid in touched + [k for k in kept if k not in touched]:   # STYLE 24: a source left tied to no sentence
+        hit = series.get(eid)
+        msg = claims.untied_new(dn_before.get(eid), hit[2]) if hit and hit[0].kind == "calendar" else None
+        if msg:
+            errors.append(f"{eid}: {msg}")
     wbefore = set(witnesses.problems(was)[0])
     errors += [f"witnesses {i}: {m}" for i, m in sorted(set(witnesses.problems(now)[0]) - wbefore, key=str)]
     for eid, lvl, msg in sorted(entry_errs() - ebefore):
