@@ -1,0 +1,46 @@
+patch: 2026-12-31-ddf-1960-2l-merger
+by: merger of ddf-1960-2l (Sonnet), 2026-12-31
+ops:
+- check:
+    id: cal.1960-11-15.africa-algeria-morocco-2
+    text: 'Check: Herter''s message as delivered calls his earlier message one of Nov. 5; the volume dates it Nov. 3.'
+- follows:
+    id: cal.1960-11-17.berlin-and-vienna-3
+    add:
+    - cal.1960-11-17.berlin-and-vienna
+    basis: '[[w.ddf-1960]], II, no. 213, 595'
+- follows:
+    id: cal.1960-11-17.berlin-and-vienna-2
+    remove:
+    - cal.1960-11-17.berlin-and-vienna
+    why: Brentano on East Germany comes after his answer to Heath ([[w.ddf-1960]], II, no. 213, 595)
+- follows:
+    id: cal.1960-11-17.berlin-and-vienna-2
+    add:
+    - cal.1960-11-17.berlin-and-vienna-3
+    basis: '[[w.ddf-1960]], II, no. 213, 595'
+- follows:
+    id: cal.1960-11-17.europe-and-the-alliance-6
+    add:
+    - cal.1960-11-17.europe-and-the-alliance-5
+    basis: '[[w.ddf-1960]], II, no. 213, 597'
+- follows:
+    id: cal.1960-11-17.west-germany
+    remove:
+    - cal.1960-11-17.europe-and-the-alliance-5
+    why: Brentano answers what Luns raised, after Luns ([[w.ddf-1960]], II, no. 213, 597)
+- follows:
+    id: cal.1960-11-17.west-germany
+    add:
+    - cal.1960-11-17.europe-and-the-alliance-6
+    basis: '[[w.ddf-1960]], II, no. 213, 597'
+- follows:
+    id: cal.1960-11-07.tunisia-5
+    add:
+    - cal.1960-11-07.tunisia-2
+    basis: '[[w.ddf-1960]], II, no. 204, 577–578'
+- follows:
+    id: cal.1960-11-05.testing
+    add:
+    - cal.1960-11-05.soviet-union-3
+    basis: '[[w.ddf-1960]], II, no. 202, 572–573'

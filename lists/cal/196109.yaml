@@ -1587,6 +1587,23 @@ entries:
     c: The Soviet Embassy sends a second note on the Pripoltsev case.
     n: '[[w.aapd-1961]], no. 400, 1590 n.5. Made public: [[w.aapd-1961]] (2018). Names: Pripoltsev. Check: what the note says; the place, taken from the government.'
     tags: [name:valentin-pripoltsev]
+  - id: cal.1961-09-01.berlin-and-vienna-29
+    when: Sept. 1
+    date: '1961-09-01'
+    thread: berlin-and-vienna
+    also: [atomic-power]
+    c: Schlesinger passes Kennedy a memorandum in which Harriman is ready to argue for a denuclearized control zone in East and West Germany, on the lines Poland proposed in the late 1950s.
+    n: '[[w.freedman-kennedys-wars]], 433 n.31. To check: Harriman memorandum, passed to Kennedy by Schlesinger, Sept. 1, 1961, NSA/Berlin, 2430 (cited by [[w.freedman-kennedys-wars]], 433 n.31). Names: Harriman, Schlesinger, Kennedy.'
+    tags: [name:harriman-w-averell, name:schlesinger-arthur-m-jr, name:kennedy-john-f, a:polity:de, a:polity:pl]
+  - id: cal.1961-09-01.india
+    when: Sept. 1
+    date: '1961-09-01'
+    place: new-delhi
+    thread: india
+    also: [poland, west-germany]
+    c: Heyden explains India's stand on the Oder-Neisse line as a wish to avoid unrest or tension, which India thinks German reflections on it sharpen; India argues that Poland, ceding White Russian and east Galician land to the Soviet Union, had a claim to compensation at German cost and so received the lands east of the line.
+    n: '[[w.aapd-1961]], no. 439, 1748 n.5. Made public: [[w.aapd-1961]] (2018). Names: Heyden.'
+    tags: [name:wilhelm-gunther-von-heyden, a:polity:in, a:polity:pl, a:polity:ussr]
   - id: cal.1961-09-02.berlin-and-vienna
     when: Sept. 2
     date: '1961-09-02'
@@ -2232,7 +2249,7 @@ entries:
     thread: ghana
     also: [east-germany, berlin-and-vienna, yugoslavia]
     c: 'Nkrumah at the Belgrade nonaligned conference: two German states exist and the world must recognize both for peaceful coexistence; the Federal Republic and East Germany should leave NATO and the Warsaw Pact, and the Oder-Neisse border be respected.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 15, 107 n.11. Names: Nkrumah.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 15, 107 n.11. [[w.aapd-1961]], no. 461, 1826 n.7. Names: Nkrumah.'
     tags: [name:nkrumah-kwame, a:place:belgrade, a:polity:de, a:polity:ddr]
   - id: cal.1961-09-02.france
     when: Sept. 2
@@ -2592,8 +2609,13 @@ entries:
       - leopoldville
       - belgrade
     thread: congo
-    c: Gizenga goes to Léopoldville on Sept. 3 and leaves that day with Adoula for the Belgrade conference; both are back on Sept. 9.
-    n: '[FRUS 1961–63, XX, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v20/d107) (n.3). Names: Gizenga, Adoula.'
+    c: Gizenga goes to Léopoldville on Sept. 3 and leaves that day with Adoula for the Belgrade conference; both are back on Sept. 9.{1} Adoula and Gizenga arrive in Belgrade on Sept. 4 and speak at the conference the next day.{2}
+    n: '[FRUS 1961–63, XX, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v20/d107) (n.3). [[w.aapd-1961]], no. 461, 1826 n.6. Names: Gizenga, Adoula.'
+    src:
+      c: cf564a96
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d107: 1'
+        - 'w.aapd-1961 no. 461, 1826 n.6: 2'
     tags: [name:gizenga-antoine, name:adoula-cyrille, a:place:leopoldville, a:place:belgrade]
     aliases: [cal.1961-09-03.congo-2, cal.1961-09-09.congo-4]
   - id: cal.1961-09-03.greece
@@ -2935,8 +2957,16 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [west-germany]
-    c: 'Kennedy to Adenauer, answering the letter of Aug. 29: agrees the crisis is severe and will likely worsen; the American buildup, meant to impress Khrushchev, he hopes will stir the allies; the Berlin issue shows the need for NATO. No reluctance to negotiate, Khrushchev given no cause to think pressure has made the U.S. sue for talks: public opinion and the logic of thermonuclear war demand every effort at a peaceful settlement, and the United Nations will likely come into it. The Foreign Ministers meet Sept. 14; keep press leaks from informing the Russians.'
-    n: '[FRUS 1961–63, XIV, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v14/d139) (letter in telegram 560 to Germany, Sept. 4, 6:35 p.m.; "Delivered Sept 6"). Made public: FRUS 1961–63, XIV (1993). Names: Kennedy, Adenauer, Khrushchev.'
+    c: 'Kennedy to Adenauer, answering the letter of Aug. 29: agrees the crisis is severe and will likely worsen;{2} the American buildup, meant to impress Khrushchev, he hopes will stir the allies; the Berlin issue shows the need for NATO. No reluctance to negotiate, Khrushchev given no cause to think pressure has made the U.S. sue for talks: public opinion and the logic of thermonuclear war demand every effort at a peaceful settlement, and the United Nations will likely come into it. The Foreign Ministers meet Sept. 14; keep press leaks from informing the Russians.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v14/d139) (letter in telegram 560 to Germany, Sept. 4, 6:35 p.m.; "Delivered Sept 6"). [[w.freedman-kennedys-wars]], 86. Made public: FRUS 1961–63, XIV (1993). Names: Kennedy, Adenauer, Khrushchev.'
+    src:
+      c: c7705808
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d139: 2, 3'
+        - 'w.freedman-kennedys-wars 86: 2'
     tags: [name:kennedy-john-f, name:adenauer-konrad, name:khrushchev-nikita-s, a:place:berlin]
     aliases: [cal.1961-09-04.berlin-and-vienna-5]
     time_zone: America/New_York
@@ -2958,8 +2988,17 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [defense]
-    c: 'Taylor to Kennedy: Khrushchev pretty clearly intends force or its threat over Berlin, having raised his bid by isolating West Berlin, keeping several hundred thousand men due for discharge and testing again; time to shift the defense effort, so far deliberately low-keyed, into higher gear. He suggests that McNamara''s recommendations be taken up Thursday by McNamara, Rusk, Lemnitzer and perhaps Acheson, then the Chiefs, then the Security Council with a CIA estimate; Bundy rightly wants the military program tied to the political, which still has gaps that may be filled alongside.'
-    n: '[FRUS 1961–63, XIV, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v14/d140) (Secret; marked read by Higher Authority Sept. 5). Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-08-31.defense-3]]. Names: Taylor, Kennedy, Khrushchev, McNamara, Rusk, Lemnitzer, Acheson, Bundy.'
+    c: 'Taylor to Kennedy: Khrushchev pretty clearly intends force or its threat over Berlin, having raised his bid by isolating West Berlin, keeping several hundred thousand men due for discharge and testing again;{2} time to shift the defense effort, so far deliberately low-keyed, into higher gear.{3} He suggests that McNamara''s recommendations be taken up Thursday by McNamara, Rusk, Lemnitzer and perhaps Acheson, then the Chiefs, then the Security Council with a CIA estimate; Bundy rightly wants the military program tied to the political, which still has gaps that may be filled alongside.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XIV, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v14/d140) (Secret; marked read by Higher Authority Sept. 5). [[w.freedman-kennedys-wars]], 81. Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-08-31.defense-3]]. Names: Taylor, Kennedy, Khrushchev, McNamara, Rusk, Lemnitzer, Acheson, Bundy.'
+    src:
+      c: a72e9396
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d140: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 81: 3'
     tags: [name:taylor-maxwell, name:kennedy-john-f, name:khrushchev-nikita-s, name:mcnamara-robert-s, name:rusk-dean, name:lemnitzer-lyman-l, name:acheson-dean-g, name:bundy-mcgeorge, a:place:berlin, a:place:west-berlin]
     aliases: [cal.1961-09-04.berlin-and-vienna-6]
   - id: cal.1961-09-04.press-and-broadcasting
@@ -3346,6 +3385,14 @@ entries:
     c: Hess answers that the doubts are justified in so far as only injured states may take reprisals, but the Soviets will blockade Berlin with military means, an immediate preparation of armed attack that would make the North Atlantic alliance case.
     n: '[[w.aapd-1961]], no. 341, 1397 n.12. Made public: [[w.aapd-1961]] (2018). Names: Hess. Check: the place.'
     tags: [name:walther-hess, a:place:berlin, a:polity:ussr]
+  - id: cal.1961-09-04.ivory-coast
+    when: Sept. 4
+    date: '1961-09-04'
+    thread: ivory-coast
+    also: [france, africa]
+    c: France and Côte d'Ivoire exchange instruments ratifying the Apr. 24 cooperation accords.
+    n: '[[w.ddf-1961]], I, no. 212, 526 n.1.'
+    tags: [a:polity:fr, a:polity:ci]
   - id: cal.1961-09-05.testing
     when: Sept. 5
     date: '1961-09-05'
@@ -3402,15 +3449,35 @@ entries:
     place: washington
     thread: china
     also: [testing, mongolia, united-nations, taiwan]
-    c: 'Kennedy with Rusk, Stevenson, Cleveland, Bundy, Sorensen and Schlesinger on his address to the General Assembly. On resuming tests: "They had spit in our eye three times." Stevenson may tell delegations a "two China" study is not excluded; Peking kept out at least a year: "Whatever is required is OK by me."{1} Berlin and other U.N. matters are also taken up.{2} He answers yes to Rusk''s two questions: Stevenson may let delegations know informally that a study committee''s "two Chinas" is not excluded, and may vote Mongolia in if it wins French African states. He wants to write Chiang again and will talk to Walter Judd; Rusk is to follow up Lodge''s call on Outer Mongolia with Luce, Stevenson to speak to Roy Howard of Scripps-Howard.{3}'
-    n: '[FRUS 1961–63, XXII, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v22/d58) (Cleveland''s memorandum of action). [FRUS 1961–63, XIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v14/d141) (item 1 the address, item 2 Berlin, items 3–5 not printed). [[w.schlesinger-thousand-days-1965]], 482–83. Made public: [[w.schlesinger-thousand-days-1965]] (1965). See [[cal.1961-08-05.china]]. Names: Kennedy, Rusk, Stevenson, Cleveland, Bundy, Sorensen, Schlesinger, Judd, Lodge, Luce, Howard, Chiang. Doc. 58 has Stevenson authorized to make it known informally, and the President saying he wants to write Chiang.'
+    c: 'Kennedy with Rusk, Stevenson, Cleveland, Bundy, Sorensen and Schlesinger on his address to the General Assembly.{4} On resuming tests: "They had spit in our eye three times."{5} Stevenson may tell delegations a "two China" study is not excluded; Peking kept out at least a year: "Whatever is required is OK by me."{6} Berlin and other U.N. matters are also taken up.{2}'
+    n: '[FRUS 1961–63, XIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v14/d141) (item 1 the address, item 2 Berlin, items 3–5 not printed). [[w.schlesinger-thousand-days-1965]], 482–83; [[w.freedman-kennedys-wars]], 81. Made public: [[w.schlesinger-thousand-days-1965]] (1965). See [[cal.1961-08-05.china]]. Names: Kennedy, Rusk, Stevenson, Cleveland, Bundy, Sorensen, Schlesinger. Doc. 58 has Stevenson authorized to make it known informally, and the President saying he wants to write Chiang.'
     src:
-      c: 34d1a8e1
+      c: cb9d00d7
       rows:
-        - 'w.schlesinger-thousand-days-1965 482–83: 1'
+        - 'w.schlesinger-thousand-days-1965 482–83: 4, 5, 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d141: 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d58: 3'
-    tags: [name:kennedy-john-f, name:rusk-dean, name:stevenson-adlai-e, name:cleveland-j-harlan, name:bundy-mcgeorge, name:sorensen-theodore-c, name:schlesinger-arthur-m-jr, name:judd-walter-h, name:lodge-henry-cabot, name:luce-henry-r, name:roy-howard, name:chiang-kai-shek, a:polity:prc, a:place:peking, a:place:berlin, a:polity:mn, a:polity:fr]
+        - 'w.freedman-kennedys-wars 81: 5'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:stevenson-adlai-e, name:cleveland-j-harlan, name:bundy-mcgeorge, name:sorensen-theodore-c, name:schlesinger-arthur-m-jr, a:polity:prc, a:place:peking, a:place:berlin]
+    time_range:
+      - 1961-09-05T13:00Z
+      - 1961-09-05T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-09-05.china-6
+    when: Sept. 5
+    date: '1961-09-05'
+    place: washington
+    thread: china
+    also: [testing, mongolia, united-nations, taiwan]
+    part_of: cal.1961-09-05.china
+    c: 'Kennedy answers yes to Rusk''s two questions: Stevenson may let delegations know informally that a study committee''s "two Chinas" is not excluded, and may vote Mongolia in if it wins French African states. He wants to write Chiang again and will talk to Walter Judd; Rusk is to follow up Lodge''s call on Outer Mongolia with Luce, Stevenson to speak to Roy Howard of Scripps-Howard.'
+    n: '[FRUS 1961–63, XXII, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v22/d58) (Cleveland''s memorandum of action). Made public: [[w.schlesinger-thousand-days-1965]] (1965). See [[cal.1961-09-05.china]]. Names: Kennedy, Rusk, Stevenson, Judd, Lodge, Luce, Howard, Chiang.'
+    src:
+      c: 5ee08a43
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d58: all'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:stevenson-adlai-e, name:judd-walter-h, name:lodge-henry-cabot, name:luce-henry-r, name:roy-howard, name:chiang-kai-shek, a:polity:mn, a:polity:fr]
     time_range:
       - 1961-09-05T13:00Z
       - 1961-09-05T21:00Z
@@ -3491,12 +3558,16 @@ entries:
     thread: soviet-union
     also: [press, berlin-and-vienna, east-germany]
     part_of: cal.1961-09-05.press-and-broadcasting
-    c: 'Khrushchev''s message to Kennedy through Sulzberger: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless.{1}'
-    n: '[FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). Names: Khrushchev, Kennedy, Sulzberger.'
+    c: 'Khrushchev''s message to Kennedy through Sulzberger: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States'';{2} otherwise contacts are useless.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). [[w.freedman-kennedys-wars]], 87. Names: Khrushchev, Kennedy, Sulzberger.'
     src:
       c: ae6006c3
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 2, 3'
+        - 'w.freedman-kennedys-wars 87: 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:sulzberger-c-l, a:polity:us]
     time_zone: Europe/Moscow
     time_range:
@@ -3782,8 +3853,16 @@ entries:
     also: [britain]
     follows:
       - cal.1961-09-05.testing
-    c: 'Kennedy to Macmillan: resuming underground tests became inevitable as soon as the Soviets resumed, and the announcement could wait no longer as their tests went on one after another, the only answer to Sunday''s offer; the world under threats and terror, friends and Americans to be shown readiness; the offer open until Sept. 9, the response not encouraging; no early atmospheric tests unless unforeseen; the gravest danger, to seem less determined than Khrushchev.'
-    n: '[FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Macmillan, Khrushchev. Doc. 67 has the decision inevitable "as soon as the Soviets resumed testing".'
+    c: 'Kennedy to Macmillan: resuming underground tests became inevitable as soon as the Soviets resumed, and the announcement could wait no longer as their tests went on one after another, the only answer to Sunday''s offer;{2} the world under threats and terror, friends and Americans to be shown readiness; the offer open until Sept. 9, the response not encouraging; no early atmospheric tests unless unforeseen; the gravest danger, to seem less determined than Khrushchev.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67). [[w.freedman-kennedys-wars]], 81. Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Macmillan, Khrushchev. Doc. 67 has the decision inevitable "as soon as the Soviets resumed testing".'
+    src:
+      c: 044609e1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 2, 3'
+        - 'w.freedman-kennedys-wars 81: 2'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s]
     aliases: [cal.1961-09-05.testing-10]
   - id: cal.1961-09-05.testing-8
@@ -3881,14 +3960,36 @@ entries:
     date: '1961-09-05'
     time: '1961-09-06T00:04:00Z'
     place: washington
-    thread: laos
-    also: [berlin-and-vienna, soviet-union]
+    thread: berlin-and-vienna
+    also: [soviet-union, laos]
     follows:
       - cal.1961-09.laos
-    c: 'Rusk to Kennan: approves the proposed reply on Berlin, the channel kept open but not developed there for now, Thompson expecting to see Gromyko about the General Assembly and sound him on negotiating; on Laos, ask whether "all foreign forces and military advisers" takes in Viet Minh and Chinese Communists, the Soviet statement apparently omitting any way to verify withdrawal, which Washington sees only the ICC, with satisfactory terms of reference, doing, though it would hear other suggestions; it does not understand the Soviet complaint that Laotians impede a neutral government; Washington ready to back Souvanna for genuine neutrality, his ideas on the government''s make-up so far appearing far from neutral, and hopes Moscow will work for the same.'
-    n: '[FRUS 1961–63, XIV, doc. 137](https://history.state.gov/historicaldocuments/frus1961-63v14/d137) (Rusk endorses the reply on Berlin). [FRUS 1961–63, XXIV, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v24/d175) (n.1: Kennan''s telegrams of Sept. 4 and 5). Made public: FRUS 1961–63, XXIV (1994). Names: Rusk, Kennan, Thompson, Gromyko, Souvanna.'
-    tags: [name:rusk-dean, name:kennan-george-f, name:thompson-llewellyn-e, name:gromyko-andrei, name:souvanna-phouma, a:place:berlin, a:polity:la, a:place:washington, a:place:moscow, a:polity:prc]
+    c: 'Rusk to Kennan: approves the proposed reply on Berlin, the channel kept open but not developed there for now, Thompson expecting to see Gromyko about the General Assembly and sound him on negotiating.{2}'
+    n: '[FRUS 1961–63, XIV, doc. 137](https://history.state.gov/historicaldocuments/frus1961-63v14/d137) (Rusk endorses the reply on Berlin). [FRUS 1961–63, XXIV, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v24/d175) (n.1: Kennan''s telegrams of Sept. 4 and 5). [[w.freedman-kennedys-wars]], 87. Made public: FRUS 1961–63, XXIV (1994). Names: Rusk, Kennan, Thompson, Gromyko.'
+    src:
+      c: 5715e9aa
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d137: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d175: 2'
+        - 'w.freedman-kennedys-wars 87: 2'
+    tags: [name:rusk-dean, name:kennan-george-f, name:thompson-llewellyn-e, name:gromyko-andrei, a:place:berlin]
     aliases: [cal.1961-09-05.laos-3]
+  - id: cal.1961-09-05.laos-4
+    when: Sept. 5
+    date: '1961-09-05'
+    time: '1961-09-06T00:04:00Z'
+    place: washington
+    thread: laos
+    also: [berlin-and-vienna, soviet-union]
+    part_of: cal.1961-09-05.laos
+    c: 'Rusk to Kennan on Laos: ask whether "all foreign forces and military advisers" takes in Viet Minh and Chinese Communists, the Soviet statement apparently omitting any way to verify withdrawal, which Washington sees only the ICC, with satisfactory terms of reference, doing, though it would hear other suggestions; it does not understand the Soviet complaint that Laotians impede a neutral government; Washington ready to back Souvanna for genuine neutrality, his ideas on the government''s make-up so far appearing far from neutral, and hopes Moscow will work for the same.'
+    n: '[FRUS 1961–63, XIV, doc. 137](https://history.state.gov/historicaldocuments/frus1961-63v14/d137) (Rusk endorses the reply on Berlin); [FRUS 1961–63, XXIV, doc. 175](https://history.state.gov/historicaldocuments/frus1961-63v24/d175) (n.1: Kennan''s telegrams of Sept. 4 and 5). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-09-05.laos]]. Names: Rusk, Kennan, Souvanna.'
+    src:
+      c: 63b72008
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d137: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d175: all'
+    tags: [name:rusk-dean, name:kennan-george-f, name:souvanna-phouma, a:polity:la, a:place:washington, a:place:moscow, a:polity:prc]
   - id: cal.1961-09-05.south-asia
     when: Sept. 5
     date: '1961-09-05'
@@ -4013,8 +4114,17 @@ entries:
     thread: defense-air
     also: [berlin-and-vienna]
     part_of: cal.1961-09-05.defense
-    c: 'Kaysen''s alternative: a minimum-warning attack by a small bomber force on the essential Soviet nuclear targets, missiles ruled out for now as unreliable, then follow-on raids, with better recall, surprise and control; damage to the United States uncertain, and a declared sparing of cities might shape Soviet retaliation. Whether the Air Force has the skill for such a raid it must say. A draft request: plans confined to the Soviet Union, a progress report by Sept. 25.'
-    n: '[FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (pars. 3 and 5). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-05.defense]]. Names: Kaysen. Check: the place.'
+    c: 'Kaysen''s alternative: a minimum-warning attack by a small bomber force on the essential Soviet nuclear targets, missiles ruled out for now as unreliable, then follow-on raids, with better recall, surprise and control;{2} damage to the United States uncertain, and a declared sparing of cities might shape Soviet retaliation. Whether the Air Force has the skill for such a raid it must say. A draft request: plans confined to the Soviet Union, a progress report by Sept. 25.{3} The study, undertaken with Nitze and Strategic Air Command, puts Soviet casualties at under a million, perhaps not much over 500,000.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (pars. 3 and 5). [[w.freedman-kennedys-wars]], 100–98; [[w.freedman-kennedys-wars]], 98. Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-05.defense]]. Names: Kaysen. Check: the place.'
+    src:
+      c: 979d6c6f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d43: 2, 3'
+        - 'w.freedman-kennedys-wars 100–98: 2'
+        - 'w.freedman-kennedys-wars 98: 4'
     tags: [name:kaysen-carl, a:polity:us, a:polity:ussr]
     aliases: [cal.1961-09-25.defense]
   - id: cal.1961-09-05.defense-3
@@ -5411,7 +5521,7 @@ entries:
     thread: africa
     also: [france]
     c: The African and Malagasy states meet in conference at Tananarive, where their organization is created, with an African and Malagasy defence organisation.{1} The defence pact (U.A.M.D.), signed Sept. 9, provides strict coordination without a common army, a Higher Council deciding by two-thirds and a permanent secretariat at Ouagadougou.{2} The African and Malagasy organization of economic cooperation (OAMCE) is created at the conference.{3}
-    n: '[[w.ddf-1962]], I, no. 87, 250 and n.1; [[w.ddf-1962]], I, no. 98, 318 (the defence organisation). [[w.ddf-1962]], II, no. 94, 265 n.1; [FRUS 1961–63, XXV, doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v25/d181) (the conference''s days). [[w.ddf-1962]], I, no. 37, 94 n.1. [[w.ddf-1962]], I, no. 43, 114 n.3. [[w.ddf-1962]], I, no. 100, 324 n.1. [[w.ddf-1962]], I, no. 63, 193 n.4. [[w.ddf-1962]], I, no. 121, 405 n.2. [[w.ddf-1962]], I, no. 151, 491 n.2. [[w.ddf-1962]], I, no. 169, 550 n.1 (the charter of the twelve states'' Union). Made public: [[w.ddf-1962]] (1998).'
+    n: '[[w.ddf-1962]], I, no. 87, 250 and n.1; [[w.ddf-1962]], I, no. 98, 318 (the defence organisation). [[w.ddf-1962]], II, no. 94, 265 n.1; [FRUS 1961–63, XXV, doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v25/d181) (the conference''s days). [[w.ddf-1962]], I, no. 37, 94 n.1. [[w.ddf-1962]], I, no. 43, 114 n.3. [[w.ddf-1962]], I, no. 100, 324 n.1. [[w.ddf-1962]], I, no. 63, 193 n.4. [[w.ddf-1962]], I, no. 121, 405 n.2. [[w.ddf-1962]], I, no. 151, 491 n.2. [[w.ddf-1962]], I, no. 169, 550 n.1 (the charter of the twelve states'' Union). [[w.ddf-1961]], I, no. 180, 451 nn.1-2. Made public: [[w.ddf-1962]] (1998).'
     src:
       c: 19e0a3e2
       rows:
@@ -5425,6 +5535,7 @@ entries:
         - 'w.ddf-1962 I, no. 121, 405 n.2: 1, 2'
         - 'w.ddf-1962 I, no. 151, 491 n.2: 3'
         - 'w.ddf-1962 I, no. 169, 550 n.1: ?'
+        - 'w.ddf-1961 I, no. 180, 451 nn.1-2: 1, 2, 3'
     tags: [polity:mg, a:place:tananarive, a:place:ouagadougou]
   - id: cal.1961-09-06.africa-2
     when: Sept. 6
@@ -6545,13 +6656,17 @@ entries:
     thread: testing
     also: [soviet-union, berlin-and-vienna, china-nuclear]
     part_of: cal.1961-09-07.testing-3
-    c: 'SNIE: the move meant to raise fear and show ruthlessness, a turn to militant, riskier tactics to force Berlin talks; likely more threats: probably soon a high-yield shot, perhaps more forces in East Germany or on the access routes; many neutrals and some Westerners probably to press America for concessions, though Soviet claims to reasonableness may suffer, as Belgrade''s outcome suggests; China will welcome it and press for nuclear help, Moscow no readier to give it.{1} The Chinese almost certainly pressed the Soviets not to conclude a test ban.{2}'
-    n: '[FRUS 1961–63, VII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v07/d69) (the brief). [FRUS 1961–63, VII–IX, microfiche supplement, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d50) (sects. 5–9). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1961-09-07.testing-3]]. Check: the place.'
+    c: 'SNIE: the move meant to raise fear and show ruthlessness, a turn to militant, riskier tactics to force Berlin talks;{3} likely more threats: probably soon a high-yield shot, perhaps more forces in East Germany or on the access routes; many neutrals and some Westerners probably to press America for concessions, though Soviet claims to reasonableness may suffer, as Belgrade''s outcome suggests; China will welcome it and press for nuclear help, Moscow no readier to give it.{4} The Chinese almost certainly pressed the Soviets not to conclude a test ban.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, VII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v07/d69) (the brief). [FRUS 1961–63, VII–IX, microfiche supplement, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d50) (sects. 5–9). [[w.freedman-kennedys-wars]], 81. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1961-09-07.testing-3]]. Check: the place.'
     src:
       c: 1620c524
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d50: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d50: 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d69: 2'
+        - 'w.freedman-kennedys-wars 81: 3'
     tags: [a:place:berlin, a:polity:ddr, a:place:belgrade, a:polity:prc, a:place:moscow]
     aliases: [cal.1961-09-07.testing-11]
   - id: cal.1961-09-07.testing-5
@@ -7317,6 +7432,15 @@ entries:
     c: 'Walther reports Nogueira''s two-hour statement to the NATO Council on Angola: a passionate defense of the orthodox colonial line, sharp attacks on some members, no new course; asked about self-determination, Nogueira said most overseas people want closer ties, not independence, and Portugal defends the West in Angola as NATO does in Berlin.'
     n: '[[w.aapd-1961]], no. 379, 1515 n.3. Made public: [[w.aapd-1961]] (2018). Names: Walther, Nogueira.'
     tags: [name:gebhard-von-walther, name:nogueira-alberto-franco, a:place:angola, a:polity:pt, a:place:berlin]
+  - id: cal.1961-09-07.european-community-3
+    when: Sept. 7
+    date: '1961-09-07'
+    place: bonn
+    thread: european-community
+    also: [latin-america, africa]
+    c: The study commission, under the July 18 mandate to picture Africa and Latin America and propose how the Six can help, sets up a working group on cooperation in Latin America, putting off one on Africa until France outlines the problems and its mandate in a paper.
+    n: '[[w.aapd-1961]], no. 222, 945 n.10. Made public: [[w.aapd-1961]] (2018). To check: Runderlaß Nr. 2865, B 130, Bd. 2219 (cited there). Check: the place.'
+    tags: [a:polity:fr]
   - id: cal.1961-09-08.crime-and-hijacking
     when: Sept. 8
     date: '1961-09-08'
@@ -8466,6 +8590,14 @@ entries:
     c: Carstens instructs the Washington embassy further on the kind of economic countermeasures.
     n: '[[w.aapd-1961]], no. 399, 1588 n.9. Made public: [[w.aapd-1961]] (2018). Names: Carstens. Check: what the instruction says; the note gives only its subject; the place, taken from the government.'
     tags: [name:carstens-karl, a:place:washington]
+  - id: cal.1961-09-08.european-community
+    when: Sept. 8
+    date: '1961-09-08'
+    thread: european-community
+    also: [ireland, britain, west-germany]
+    c: 'Lahr talks with Cremin and Whitaker of the Irish foreign and finance ministries: Cremin says that for economic reasons Britain''s joining the Common Market leaves Ireland no choice but to join too; Lahr answers that Bonn understands, would welcome Ireland sincerely and help reach a settlement, whether as member or associate being secondary.'
+    n: '[[w.aapd-1961]], no. 456, 1806–07 and n.3. Made public: [[w.aapd-1961]] (2018). To check: Note by Lahr (Sept. 22, 1961) on his talk with Cremin and Whitaker, B 53 (Referat 401), Bd. 291, PA/AA (cited there). Names: Lahr, Cremin, Whitaker. Check: the place of the talk.'
+    tags: [name:lahr-rolf, name:cornelius-christopher-cremin, name:thomas-kenneth-whitaker, ok:fields-place, a:polity:uk, a:polity:ie, a:place:bonn]
   - id: cal.1961-09-09.berlin-and-vienna
     when: Sept. 9
     date: '1961-09-09'
@@ -9027,9 +9159,14 @@ entries:
     place: trent
     thread: italy
     also: [austria, west-germany, south-tyrol]
-    c: Italian police arrest three German students from Erlangen at Trent. By Klaiber's report of Sept. 11, at the weekend Austrian and a few German youths made a series of small attacks with Molotov cocktails and the like at Trent, Rome, Verona, Rovereto, Bolzano, Rimini and Monza, and three Germans were held with explosive in their car that ignited early.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 111, 547 and n.3. Names: Klaiber.'
-    tags: [name:manfred-klaiber, a:place:trent, a:place:rome, a:place:verona, a:place:rimini, a:polity:at]
+    c: Italian police arrest three German students from Erlangen at Trent. By Klaiber's report of Sept. 11, at the weekend Austrian and a few German youths made a series of small attacks with Molotov cocktails and the like at Trent, Rome, Verona, Rovereto, Bolzano, Rimini and Monza, and three Germans were held with explosive in their car that ignited early.{1} By Rumpf's report, the three were held with an Austrian about to hand a suitcase of time-fused explosive (Molotov cocktail) to the station baggage office; a charge caught fire in their car just short of Trent station, they lost control, hit a tree and fled, first pleading ignorance of the contents, then admitting an attack planned.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 111, 547 and n.3. [[w.aapd-1961]], no. 451, 1789 n.3. Names: Klaiber, Rumpf.'
+    src:
+      c: bd4a146c
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 111, 547 and n.3: 1'
+        - 'w.aapd-1961 no. 451, 1789 n.3: 2'
+    tags: [name:manfred-klaiber, a:place:trent, a:place:rome, a:place:verona, a:place:rimini, a:polity:at, name:helmut-rumpf]
   - id: cal.1961-09-09.west-germany-2
     when: Sept. 9
     date: '1961-09-09'
@@ -9238,13 +9375,14 @@ entries:
     follows:
       - cal.1961-09-05.press-and-broadcasting
     c: Sulzberger sends Kennedy Khrushchev's off-the-record message of Sept. 5, apologizing for going round Thompson, whom he has told.{1} He flies to Paris and sends the message sealed by special courier; Kennedy reads it and finds it "hard to figure" out just what it means.{2}
-    n: '[FRUS 1961–63, VI, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v06/d20) (the Editorial Note; the message quoted). [FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the Editorial Note; the message quoted). [[w.beschloss-crisis-years]], 309. Made public: [[w.sulzberger-last-of-the-giants]] (1970), 801–02 (cited by FRUS 1961–63, XIV, doc. 146). To check: [[w.sulzberger-last-of-the-giants]], 788–805. Names: Sulzberger, Kennedy, Khrushchev, Thompson.'
+    n: '[FRUS 1961–63, VI, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v06/d20) (the Editorial Note; the message quoted). [FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the Editorial Note; the message quoted). [[w.beschloss-crisis-years]], 309; [[w.freedman-kennedys-wars]], 87. Made public: [[w.sulzberger-last-of-the-giants]] (1970), 801–02 (cited by FRUS 1961–63, XIV, doc. 146). To check: [[w.sulzberger-last-of-the-giants]], 788–805. Names: Sulzberger, Kennedy, Khrushchev, Thompson.'
     src:
       c: 6dff827a
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d20: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 1'
         - 'w.beschloss-crisis-years 309: 2'
+        - 'w.freedman-kennedys-wars 87: 1'
     tags: [name:sulzberger-c-l, name:kennedy-john-f, name:khrushchev-nikita-s, name:thompson-llewellyn-e, a:place:paris]
   - id: cal.1961-09-10.latin-america-dominican-republic-2
     when: Sept. 10–11
@@ -9788,7 +9926,7 @@ entries:
     thread: west-germany
     also: [portugal]
     c: Follow-on bankruptcy proceedings open on Borgward; on Sept. 15 Stechow notes the Defense Ministry takes the 1,600-truck delivery to Portugal as thereby moot.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 32–33 n.28. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 32–33 n.28. [[w.aapd-1961]], no. 440, 1751 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow. Check: the place.'
     tags: [name:johann-von-stechow, a:polity:pt]
   - id: cal.1961-09-11.south-africa
     when: Sept. 11
@@ -10571,14 +10709,29 @@ entries:
     thread: laos
     also: [soviet-union, vietnam]
     part_of: cal.1961-09-14.laos
-    c: 'Geneva. Pushkin would have the co-chairmen police their own blocs and supplement the control commission, without a veto over it; he distrusts Thailand and South Vietnam, calls Sarit and Diệm not fully supported by their people. Harriman answers with Ulbricht and Hanoi''s wish to use Laos as a corridor. Settling between the two Vietnams, Pushkin agrees, might be desirable, but is beyond his authority. He offers a meeting with Vongvichit; Harriman passes the co-chairmen idea to MacDonald and Roux. At Harriman''s recall of Khrushchev''s promise in New York that America would be last to go Communist, Pushkin smiles: Laos should be next to last.{1} By Nolting''s account of the report (Sept. 18), Pushkin said the USSR "could and would control northern Vietnam" and gave a faint indication of interest in settling the hostilities between the two parts of Vietnam.{2}'
-    n: '[FRUS 1961–63, V, doc. 115](https://history.state.gov/historicaldocuments/frus1961-63v05/d115) (editorial note, telegram 373). [FRUS 1961–63, XXIV, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v24/d180) (telegram 882: Pushkin: agreement to be so effective the ICC has little to do after the first period, as in Cambodia; North Vietnam and the Pathet Lao ready to live up to it; he offers Vongvichit, and Harriman may take it up on his return; Harriman told MacDonald and Roux of the co-chairmen proposal and asks no other talk of the conversation with foreign governments). Made public: FRUS 1961–63, XXIV (1994). Names: Pushkin, Harriman, Sarit, Diệm, Ulbricht, Vongvichit, MacDonald, Roux, Khrushchev.'
+    c: Geneva. Pushkin would have the co-chairmen police their own blocs and supplement the control commission, without a veto over it; he distrusts Thailand and South Vietnam, calls Sarit and Diệm not fully supported by their people. Harriman answers with Ulbricht and Hanoi's wish to use Laos as a corridor.{3} Settling between the two Vietnams, Pushkin agrees, might be desirable, but is beyond his authority.{4} He offers a meeting with Vongvichit; Harriman passes the co-chairmen idea to MacDonald and Roux.{5}
+    n: '[FRUS 1961–63, XXIV, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v24/d180) (telegram 882: Pushkin: agreement to be so effective the ICC has little to do after the first period, as in Cambodia; North Vietnam and the Pathet Lao ready to live up to it; he offers Vongvichit, and Harriman may take it up on his return; Harriman told MacDonald and Roux of the co-chairmen proposal and asks no other talk of the conversation with foreign governments). [[w.freedman-kennedys-wars]], 342. Made public: FRUS 1961–63, XXIV (1994). Names: Pushkin, Harriman, Sarit, Diệm, Ulbricht, Vongvichit, MacDonald, Roux.'
     src:
-      c: e32050c3
+      c: c7699b9b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d180: 3, 4, 5'
+        - 'w.freedman-kennedys-wars 342: 4'
+    tags: [name:pushkin-georgiyi-maksimovich, name:harriman-w-averell, name:sarit-thanarat, name:ngo-dinh-diem, name:ulbricht-walter, name:phoumi-vongvichit, name:macdonald-malcolm-john, name:roux-jacques-j, a:place:geneva, a:polity:th, a:polity:rvn, a:place:hanoi, a:polity:la]
+  - id: cal.1961-09-12.laos-6
+    when: Sept. 12
+    date: '1961-09-12'
+    place: geneva
+    thread: laos
+    also: [soviet-union, vietnam]
+    part_of: cal.1961-09-14.laos
+    c: 'Geneva: at Harriman''s recall of Khrushchev''s promise in New York that America would be last to go Communist, Pushkin smiles: Laos should be next to last.{1} By Nolting''s account of Harriman''s report (Sept. 18), Pushkin said the USSR "could and would control northern Vietnam" and gave a faint indication of interest in settling the hostilities between the two parts of Vietnam.{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v24/d180) (telegram 882: Pushkin: agreement to be so effective the ICC has little to do after the first period, as in Cambodia; North Vietnam and the Pathet Lao ready to live up to it; he offers Vongvichit, and Harriman may take it up on his return; Harriman told MacDonald and Roux of the co-chairmen proposal and asks no other talk of the conversation with foreign governments); [FRUS 1961–63, V, doc. 115](https://history.state.gov/historicaldocuments/frus1961-63v05/d115) (editorial note, telegram 373). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-09-12.laos-2]]. Names: Pushkin, Harriman, Khrushchev.'
+    src:
+      c: deb7fa0b
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d180: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d115: 2'
-    tags: [name:khrushchev-nikita-s, name:pushkin-georgiyi-maksimovich, name:harriman-w-averell, name:sarit-thanarat, name:ngo-dinh-diem, name:ulbricht-walter, name:phoumi-vongvichit, name:macdonald-malcolm-john, name:roux-jacques-j, a:place:geneva, a:polity:th, a:polity:rvn, a:place:hanoi, a:polity:la, a:place:new-york-city]
+    tags: [name:khrushchev-nikita-s, name:pushkin-georgiyi-maksimovich, name:harriman-w-averell, a:place:geneva, a:place:new-york-city, a:polity:la]
   - id: cal.1961-09-12.laos-3
     when: Sept. 12
     date: '1961-09-12'
@@ -11243,6 +11396,15 @@ entries:
     c: The Washington ambassadors' group approves an instruction to the four permanent NATO missions to inform NATO about Live Oak and sends Froment-Meurice, Weiss and Colonel Moody to work on the presentation.
     n: '[[w.aapd-1961]], no. 347, 1418 n.13. Made public: [[w.aapd-1961]] (2018). Grewe reports it the same day. Names: Froment-Meurice, Weiss, Moody.'
     tags: [name:froment-meurice-henri, name:weiss-seymour, name:alfred-judson-force-moody, a:place:washington]
+  - id: cal.1961-09-12.south-tyrol
+    when: Sept. 12
+    date: '1961-09-12'
+    place: bonn
+    thread: south-tyrol
+    also: [italy, west-germany]
+    c: Globke writes Carstens that the Italian ambassador Guidotti has handed him a memorandum on money from Bavaria to the South Tyrol terrorists, asking that it be looked into.
+    n: '[[w.aapd-1961]], no. 451, 1789–90 n.6. Made public: [[w.aapd-1961]] (2018). To check: Letter from Globke (Sept. 12, 1961), B 83, Bd. 423, PA/AA (cited there). Names: Globke, Carstens, Guidotti. Check: the day Guidotti handed it over.'
+    tags: [name:globke-hans, name:carstens-karl, name:gastone-guidotti, a:place:bavaria, a:place:south-tyrol]
   - id: cal.1961-09-13.crime-and-hijacking
     when: Sept. 13
     date: '1961-09-13'
@@ -11294,15 +11456,19 @@ entries:
     when: Sept. 13
     date: '1961-09-13'
     thread: defense
-    c: 'Lemnitzer briefs Kennedy on SIOP-62, the plan for nuclear war, two hours, thirty-eight charts: 3,729 targets on the national strategic target list.{1} Afterwards, to Rusk: "And we call ourselves the human race." He hears too the balance of forces.{2}'
-    n: '[FRUS 1961–63, VIII, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v08/d42) (editorial note; JCS 2056/281; a text partly declassified in *International Security*, Summer 1987). [[w.reeves-president-kennedy]], 229–30; [[w.beschloss-crisis-years]], 309–10. Check: Taylor, Sept. 19, speaks of the briefing "last Thursday" (Sept. 14) (FRUS 1961–63, VII–IX, microfiche supp., doc. 242). To check: "Briefing on SIOP-62," JCS 2056/281, Sept. 13, 1961, Nuclear History papers, National Security Archive (cited by [[w.reeves-president-kennedy]], 229); White House staff oral history, 110, Kennedy Library (cited by [[w.reeves-president-kennedy]], 230). Made public: declassified by the Joint Chiefs, 1986; first printed by Scott D. Sagan in *International Security*, by Reeves''s note (229). Check: the day (Reeves); the words to Rusk by Rusk''s account. Names: Lemnitzer, Rusk, Kennedy.'
+    c: 'Lemnitzer briefs Kennedy on SIOP-62, the plan for nuclear war, two hours, thirty-eight charts: 3,729 targets on the national strategic target list.{1} Afterwards, to Rusk: "And we call ourselves the human race."{3} He hears too the balance of forces.{4} He is told of 1,530 missiles and bombers on full alert and 1,737 more available.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[FRUS 1961–63, VIII, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v08/d42) (editorial note; JCS 2056/281; a text partly declassified in *International Security*, Summer 1987). [[w.reeves-president-kennedy]], 229–30; [[w.beschloss-crisis-years]], 309–10; [[w.freedman-kennedys-wars]], 99. Check: Taylor, Sept. 19, speaks of the briefing "last Thursday" (Sept. 14) (FRUS 1961–63, VII–IX, microfiche supp., doc. 242). To check: "Briefing on SIOP-62," JCS 2056/281, Sept. 13, 1961, Nuclear History papers, National Security Archive (cited by [[w.reeves-president-kennedy]], 229); White House staff oral history, 110, Kennedy Library (cited by [[w.reeves-president-kennedy]], 230); Sagan, "SIOP–62: The Nuclear War Plan Briefing to President Kennedy" (cited by [[w.freedman-kennedys-wars]], 434 n.20). Made public: declassified by the Joint Chiefs, 1986; first printed by Scott D. Sagan in *International Security*, by Reeves''s note (229). Check: the day (Reeves); the words to Rusk by Rusk''s account. Names: Lemnitzer, Rusk, Kennedy.'
     src:
-      c: c43415b9
+      c: 8132cfdf
       rows:
-        - 'w.reeves-president-kennedy 229–30: 1, 2'
-        - 'via w.reeves-president-kennedy 229 n.siop-62: 1, 2'
-        - 'via w.reeves-president-kennedy 230 n.kennedy-was-tapping-his-front-teeth: 2'
+        - 'w.reeves-president-kennedy 229–30: 1, 3, 4'
+        - 'via w.reeves-president-kennedy 229 n.siop-62: 1, 3, 4'
+        - 'via w.reeves-president-kennedy 230 n.kennedy-was-tapping-his-front-teeth: 3, 4'
         - 'w.beschloss-crisis-years 309–10: 1'
+        - 'w.freedman-kennedys-wars 99: 1, 3, 5'
     tags: [name:lemnitzer-lyman-l, name:rusk-dean, name:kennedy-john-f]
     time_range:
       - 1961-09-13T13:00Z
@@ -12398,6 +12564,15 @@ entries:
     c: 'Holmes to Rusk, answering Rusk''s letter of July 25: recommendations on military aid for Iran for fiscal 1962–67, to cut its forces by 50,000 men, advanced and sophisticated equipment explicitly contingent on progress in training and the Iranians'' ability to absorb it.'
     n: '[FRUS 1961–63, XVII, doc. 172](https://history.state.gov/historicaldocuments/frus1961-63v17/d172) (nn.3–4 and the letter''s text). Made public: FRUS 1961–63, XVII (1994). To check: Holmes to Rusk, Sept. 13, 1961, and Rusk to Holmes, July 25, 1961, NEA/GTI Files, Lot 66 D 173, Task Force on Iran (cited by FRUS 1961–63, XVII, doc. 172 n.3). Names: Holmes, Rusk. Check: the place.'
     tags: [name:holmes-julius-c, name:rusk-dean, a:polity:ir]
+  - id: cal.1961-09-13.france
+    when: Sept. 13
+    date: '1961-09-13'
+    place: paris
+    thread: france
+    also: [west-germany]
+    c: Blankenhorn reports after the OAS attempt on de Gaulle (Sept. 8) that the organization, allied with the army and conservatives in administration and courts who reject de Gaulle's Algerian policy as unworthy abandonment, could become a danger; though broad circles, parties, employers and unions still back the policy, it is doubtful they could stop an energetic direct action and a more or less fascist military dictatorship.
+    n: '[[w.aapd-1961]], no. 444, 1768 n.19. Made public: [[w.aapd-1961]] (2018). Names: Blankenhorn, de Gaulle.'
+    tags: [name:blankenhorn-herbert, name:de-gaulle-charles, a:polity:dz]
   - id: cal.1961-09-14.berlin-and-vienna
     when: Sept. 14–15
     date: '1961-09-14'
@@ -13802,6 +13977,15 @@ entries:
     c: 'Schnippenkötter''s survey of contingency planning: should East Germans replace Soviet staff on the autobahn or rail route for military traffic, the plan is to accept it with procedure unchanged.'
     n: '[[w.aapd-1961]], no. 424, 1694 n.32. Made public: [[w.aapd-1961]] (2018). To check: B 130, Bd. 8414 A (cited by [[w.aapd-1961]], no. 424, 1694 n.32). Names: Schnippenkötter.'
     tags: [name:schnippenkoetter-swidbert, a:polity:ussr]
+  - id: cal.1961-09-14.berlin-and-vienna-24
+    when: Sept. 14
+    date: '1961-09-14'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Carstens reports the senior officials' working group proposing a West Berlin plebiscite asking whether allied troops should stay as before or West Berlin be demilitarized and neutralized; he asks Lemmer, the Senate's observer, to have Brandt say what he thinks of the wording.
+    n: '[[w.aapd-1961]], no. 445, 1771 n.2. The report of the working group is of Sept. 13. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Lemmer, Brandt.'
+    tags: [name:carstens-karl, name:gerd-ludwig-lemmer, name:brandt-willy, a:place:west-berlin]
   - id: cal.1961-09-15.testing
     when: Sept. 15
     date: '1961-09-15'
@@ -14091,13 +14275,17 @@ entries:
     date: '1961-09-15'
     place: rangoon
     thread: laos
-    c: 'Rangoon. Harriman tells Souvanna Phouma of his talk with Pushkin; Souvanna: he would not rely on the Soviet Union and China were they not sincere for a neutral Laos; the North Vietnamese can be controlled once a neutral government is formed.{1} Harriman''s account on the 19th: Souvanna wants seven of the center''s eight for followers who went to Xieng Khouang; Harriman asks three or four from outside, or a center of nine, Souvanna and four of each, which Souvanna finds very difficult but will think over; Souvanna sincere for a peaceful, united, neutral Laos, and Souvanna''s ideas reasonably sensible on the army, disbanding surplus forces, the Pathet Lao''s above all, before elections, the NLHX the chief opponent, the ICC and closing the way through Laos to Viet Minh troops. Souvanna professes loyalty to the King, without whom Laos would be lost.{2}'
-    n: '[FRUS 1961–63, XXIV, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v24/d185) (Harriman''s account to Boun Oum and Phoumi). [[w.guan-vietnamese-communists-relations-with]], 202. Made public: 1997. To check: FO 371/159872, DF 1015/1204, Sept. 21, 1961, conversations in Rangoon between Harriman and Souvanna Phouma, Sept. 15–16, 1961 (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 202 n.92). Names: Harriman, Souvanna Phouma, Savang Vatthana.'
+    c: 'Rangoon.{3} Harriman tells Souvanna Phouma of his talk with Pushkin; Souvanna: he would not rely on the Soviet Union and China were they not sincere for a neutral Laos; the North Vietnamese can be controlled once a neutral government is formed.{4} Harriman''s account on the 19th: Souvanna wants seven of the center''s eight for followers who went to Xieng Khouang; Harriman asks three or four from outside, or a center of nine, Souvanna and four of each, which Souvanna finds very difficult but will think over; Souvanna sincere for a peaceful, united, neutral Laos, and Souvanna''s ideas reasonably sensible on the army, disbanding surplus forces, the Pathet Lao''s above all, before elections, the NLHX the chief opponent, the ICC and closing the way through Laos to Viet Minh troops. Souvanna professes loyalty to the King, without whom Laos would be lost.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XXIV, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v24/d185) (Harriman''s account to Boun Oum and Phoumi). [[w.guan-vietnamese-communists-relations-with]], 202; [[w.ddf-1961]], I, no. 187, 469 n.4 (dates a meeting at Rangoon Sept. 17). Made public: 1997. To check: FO 371/159872, DF 1015/1204, Sept. 21, 1961, conversations in Rangoon between Harriman and Souvanna Phouma, Sept. 15–16, 1961 (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 202 n.92). Names: Harriman, Souvanna Phouma, Savang Vatthana.'
     src:
       c: 945b2082
       rows:
         - 'via x.1961-09-21.fo-159872-df-1015-1204-harriman-souvanna-rangoon: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d185: 2'
+        - 'w.ddf-1961 I, no. 187, 469 n.4: 3'
     tags: [polity:us, polity:la, name:harriman-w-averell, name:souvanna-phouma, vis:only:us+la+uk, name:savang-vatthana, a:place:rangoon, a:polity:ussr, a:polity:prc, a:polity:la, a:place:xieng-khouang, a:polity:pathet-lao, a:polity:drv]
   - id: cal.1961-09-15.vietnam
     when: Sept. 15
@@ -15597,12 +15785,17 @@ entries:
     when: Sept. 16
     date: '1961-09-16'
     thread: berlin-and-vienna
-    c: 'Norstad answers McNamara: "We must not confuse the wish with the fact"; no "independent, unilateral control over the battle"; the Pact able to employ upwards of 100 divisions in Central Europe; thirty days of conventional defense "unduly optimistic"; no more reinforcement until the 40,000 are absorbed.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 152–53. Names: Norstad, McNamara.'
+    c: 'Norstad answers McNamara: "We must not confuse the wish with the fact";{2} no "independent, unilateral control over the battle"; the Pact able to employ upwards of 100 divisions in Central Europe; thirty days of conventional defense "unduly optimistic"; no more reinforcement until the 40,000 are absorbed.{3} He later warns that "escalation is apt to be explosive," and against assuming a "serial progression" by prepared steps.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.poole-joint-chiefs-of-staff]], 152–53; [[w.freedman-kennedys-wars]], 104; [[w.freedman-kennedys-wars]], 104–05. To check: Memorandum, Oct. 4, 1961, FRUS 1961–63, XIV–XV Supplement, doc. 191; Legere and Smith to Taylor, Sept. 28, 1961, NSA/Berlin, 02511 (cited by [[w.freedman-kennedys-wars]], 436 n.43). Names: Norstad, McNamara.'
     src:
-      c: 8ce62a44
+      c: 731e605a
       rows:
-        - 'w.poole-joint-chiefs-of-staff 152–53: all'
+        - 'w.poole-joint-chiefs-of-staff 152–53: 2, 3'
+        - 'w.freedman-kennedys-wars 104: 2'
+        - 'w.freedman-kennedys-wars 104–05: 4'
     tags: [name:norstad-lauris, name:mcnamara-robert-s]
     time_range:
       - 1961-09-16T08:00Z
@@ -18056,11 +18249,12 @@ entries:
     place: berlin
     thread: berlin-and-vienna
     c: Clay arrives in Berlin.
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 165. The tank confrontation at Checkpoint Charlie comes [[cal.1961-10-27.berlin-and-vienna]]. To check: [[w.smith-lucius-d-clay]]. Names: Clay.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 165; [[w.freedman-kennedys-wars]], 89. The tank confrontation at Checkpoint Charlie comes [[cal.1961-10-27.berlin-and-vienna]]. To check: [[w.smith-lucius-d-clay]]. Names: Clay.'
     src:
       c: 4f6e585f
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 165: all'
+        - 'w.freedman-kennedys-wars 89: all'
     tags: [name:clay-lucius-d, a:place:berlin]
   - id: cal.1961-09-19.robert-kennedy
     when: Sept. 19
@@ -18295,8 +18489,13 @@ entries:
     place: moscow
     thread: laos
     also: [soviet-union, china]
-    c: 'Thompson from Moscow: the exchange confirms that the Soviets want a settlement and can insist that the Chinese go along.'
-    n: '[FRUS 1961–63, XXIV, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v24/d180) (n.1: telegram 951). Made public: FRUS 1961–63, XXIV (1994). Names: Thompson.'
+    c: 'Thompson from Moscow: the exchange confirms that the Soviets want a settlement and can insist that the Chinese go along.{1}'
+    n: '[FRUS 1961–63, XXIV, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v24/d180) (n.1: telegram 951). [[w.freedman-kennedys-wars]], 342. Made public: FRUS 1961–63, XXIV (1994). Names: Thompson.'
+    src:
+      c: b395f57d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d180: 1'
+        - 'w.freedman-kennedys-wars 342: 1'
     tags: [name:thompson-llewellyn-e, a:place:moscow, a:polity:la, a:polity:prc]
   - id: cal.1961-09-19.vietnam-2
     when: Sept. 19
@@ -18407,8 +18606,17 @@ entries:
     also: [berlin-and-vienna]
     follows:
       - cal.1961-09-05.defense
-    c: 'Taylor sends Kennedy a summary of Kaysen''s memorandum and questions on the SIOP to put to General Power; Kennedy agrees, and Taylor passes them to Lemnitzer for Power to answer the next day. Taylor: last Thursday''s briefing did not make clear which controls exist now and which are to come, nor how much flexibility costs. The weaknesses alleged: strikes hardly to be varied, targets dropped or added or the schedule stopped, without dangerous confusion.'
-    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 242](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d242); [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (the summary; n.3, the President agreeing and the list sent). The order: after [[cal.1961-09-05.defense]], [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (the summary of the memorandum of Sept. 5). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). See [[cal.1961-09-05.defense]]. Names: Taylor, Kennedy, Lemnitzer, Power, Kaysen. Check: Taylor''s "last Thursday" is Sept. 14; Reeves gives Lemnitzer''s briefing Sept. 13.'
+    c: 'Taylor sends Kennedy a summary of Kaysen''s memorandum and questions on the SIOP to put to General Power;{2} Kennedy agrees, and Taylor passes them to Lemnitzer for Power to answer the next day. Taylor: last Thursday''s briefing did not make clear which controls exist now and which are to come, nor how much flexibility costs. The weaknesses alleged: strikes hardly to be varied, targets dropped or added or the schedule stopped, without dangerous confusion.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 242](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d242); [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (the summary; n.3, the President agreeing and the list sent). [[w.freedman-kennedys-wars]], 100. The order: after [[cal.1961-09-05.defense]], [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) (the summary of the memorandum of Sept. 5). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). See [[cal.1961-09-05.defense]]. Names: Taylor, Kennedy, Lemnitzer, Power, Kaysen. Check: Taylor''s "last Thursday" is Sept. 14; Reeves gives Lemnitzer''s briefing Sept. 13.'
+    src:
+      c: 135baf43
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d242: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d43: 2, 3'
+        - 'w.freedman-kennedys-wars 100: 2'
     tags: [name:taylor-maxwell, name:kennedy-john-f, name:lemnitzer-lyman-l, name:power-thomas-s, name:kaysen-carl]
     aliases: [cal.1961-09-19.berlin-and-vienna-3, cal.1961-09-19.defense-4]
   - id: cal.1961-09-19.defense-3
@@ -18665,8 +18873,13 @@ entries:
     place: bonn
     thread: testing
     also: [soviet-union, west-germany]
-    c: Diesel notes that the Soviet ending of the voluntary moratorium has taken the basis from the test-ban talks.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Diesel''s note of Sept. 19, 1961, on the test-ban talks, B 43 (Referat II 8), Bd. 23 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32); Grewe''s Schriftbericht, Washington, Feb. 1, 1962, on the breaking off of the test talks, B 43 (Referat II 8), Bd. 24 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32). Names: Diesel.'
+    c: Diesel notes that the Soviet ending of the voluntary moratorium has taken the basis from the test-ban talks.{1} He thinks it more than doubtful that the Americans, having resumed underground tests without fallout, can in the long run avoid resuming tests at great heights, since they may otherwise fall behind in nuclear defense against nuclear attack weapons.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32. [[w.aapd-1961]], no. 446, 1774–75 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Diesel''s note of Sept. 19, 1961, on the test-ban talks, B 43 (Referat II 8), Bd. 23 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32); Grewe''s Schriftbericht, Washington, Feb. 1, 1962, on the breaking off of the test talks, B 43 (Referat II 8), Bd. 24 (cited by [[w.akten-zur-auswartigen-politik]], no. 61, 295 n.32). Names: Diesel.'
+    src:
+      c: 766b8d3e
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 61, 295 n.32: 1'
+        - 'w.aapd-1961 no. 446, 1774–75 n.4: 2'
     tags: [name:jurgen-diesel, a:polity:ussr]
   - id: cal.1961-09-19.testing-6
     when: Sept. 19
@@ -19301,6 +19514,32 @@ entries:
     c: Böx reports that Hallama, head of department at the Finnish Foreign Ministry, assured him the Zone's naming its consul general Agricola a minister was its own affair, had no legal or protocol effect, and that Finland did not intend to make its representative in the Zone a minister.
     n: '[[w.akten-zur-auswartigen-politik]], no. 401, 1732 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Böx, telegram 191 of Sept. 19, 1961 (cited there). Names: Böx, Hallama, Agricola. Check: the place.'
     tags: [name:heinrich-box, name:jaakko-hallama, name:rudolf-agricola, a:polity:fi]
+  - id: cal.1961-09-19.berlin-and-vienna-27
+    when: Sept. 19–20
+    date: '1961-09-19'
+    place: washington
+    thread: berlin-and-vienna
+    c: The Contingency Coordinating Group's paper on retaliation if allied access to East Berlin is restricted lists, with each ally's stand, not agreed, protests at various levels, a tighter travel-document ban, measures against the Polish and Czechoslovak military missions and a bar on Soviet personnel entering West Berlin, the air safety center and Spandau staff excepted.
+    n: '[[w.aapd-1961]], no. 443, 1763 n.5. Grewe''s report of the deliberations, with the paper of Sept. 20. Made public: [[w.aapd-1961]] (2018). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:place:east-berlin, a:place:west-berlin, a:polity:cs, a:polity:ussr]
+  - id: cal.1961-09-19.berlin-and-vienna-26
+    when: Sept. 19
+    date: '1961-09-19'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Carstens instructs the Washington embassy to press in the ambassadorial group that any plebiscite carried out should ask only the first question, on continuing the allied forces as at present, yes or no, the simpler wording, to which Klein has agreed.
+    n: '[[w.aapd-1961]], no. 445, 1771 n.2. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Klein. Check: the place, taken from the government.'
+    tags: [name:carstens-karl, name:gunter-klein, a:place:washington]
+  - id: cal.1961-09-19.latin-america-brazil
+    when: Sept. 19
+    date: '1961-09-19'
+    place: rio-de-janeiro
+    thread: latin-america-brazil
+    also: [france]
+    c: France and Brazil are to sign at the Itamaraty a consolidation accord on $102.4 million of Brazil's debt, falling due from June 1, 1961 to Dec. 31, 1965.
+    n: '[[w.ddf-1961]], I, no. 165, 418 n.1. Made public: [[w.ddf-1961]] (1997). The editors, in the future tense: "sera signé". Check: that it was signed.'
+    tags: [a:polity:fr, a:polity:br]
   - id: cal.1961-09-19.belgium
     when: By Sept. 19
     date: '1961-09-19'
@@ -20638,17 +20877,54 @@ entries:
     date: '1961-09-21'
     place: washington
     thread: defense-soviet-forces
-    c: 'NIE 11-8/1-61, Strength and Deployment of Soviet Long Range Ballistic Missile Forces. 10–25 launchers able to fire ICBMs at the United States, few more in the months ahead; 75–125 by mid-1963. 350–450 medium and intermediate launchers in 1962–63. Air Force intelligence: about 50 now, 250 by mid-1963.{1} The force is small because the Soviets chose to deploy few of the cumbersome first-generation missiles and press a smaller second-generation system, probably not ready before the latter half of 1962; the Air Force believes in about 50 operational launchers in mid-1961, 100 in mid-1962 and 250 in mid-1963.{2} New information sharply lowers the estimate of present ICBM strength; 250–300 operational launchers for 700- and 1,100-nautical-mile missiles, mostly in western Russia and within range of NATO; the power to strike America rests mainly on bombers and submarine missiles, and the ICBM force, a grave threat to a number of American cities, is only a limited one to American nuclear striking forces.{3} A summary is to go into NIE 11-4-61, due in December. No firm evidence of Soviet decoy trials, though decoys could be provided; no 100-megaton warhead for intercontinental range is believed to exist, despite Soviet statements.{4}'
-    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d244) (n.2, n.7, n.8). [FRUS 1961–63, V, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v05/d119). [FRUS 1961–63, VIII, doc. 45](https://history.state.gov/historicaldocuments/frus1961-63v08/d45) (the Air Force figures not printed in the text). [[w.jackson-allen-welsh-dulles-vol-5]], 132–33; [[w.jackson-allen-welsh-dulles-vol-5]], 133. Doc. 119 quotes the estimate itself, in nautical miles. See [[cal.1960-02-09.defense-soviet-forces]]. Made public: FRUS 1961–63, VIII (1996).'
+    c: 'NIE 11-8/1-61, Strength and Deployment of Soviet Long Range Ballistic Missile Forces.{5} 10–25 launchers able to fire ICBMs at the United States, few more in the months ahead;{6} 75–125 by mid-1963. 350–450 medium and intermediate launchers in 1962–63. Air Force intelligence: about 50 now, 250 by mid-1963.{7} A summary is to go into NIE 11-4-61, due in December. No firm evidence of Soviet decoy trials, though decoys could be provided; no 100-megaton warhead for intercontinental range is believed to exist, despite Soviet statements.{4}'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d244) (n.2, n.7, n.8). [FRUS 1961–63, VIII, doc. 45](https://history.state.gov/historicaldocuments/frus1961-63v08/d45) (the Air Force figures not printed in the text). [[w.jackson-allen-welsh-dulles-vol-5]], 132–33; [[w.jackson-allen-welsh-dulles-vol-5]], 133; [[w.freedman-kennedys-wars]], 82. Doc. 119 quotes the estimate itself, in nautical miles. See [[cal.1960-02-09.defense-soviet-forces]]. Made public: FRUS 1961–63, VIII (1996).'
     src:
-      c: c9afc9e7
+      c: 743b946e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d45: 1'
-        - 'w.jackson-allen-welsh-dulles-vol-5 132–33: 1'
-        - 'w.jackson-allen-welsh-dulles-vol-5 133: 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d119: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d45: 5, 6, 7'
+        - 'w.jackson-allen-welsh-dulles-vol-5 132–33: 5, 6, 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d244: 4'
+        - 'w.freedman-kennedys-wars 82: 6'
     tags: [name:dulles-allen-w, a:polity:us, a:polity:ussr]
+    time_range:
+      - 1961-09-21T13:00Z
+      - 1961-09-21T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-09-21.defense-soviet-forces-7
+    when: Sept. 21
+    date: '1961-09-21'
+    place: washington
+    thread: defense-soviet-forces
+    part_of: cal.1961-09-21.defense-soviet-forces
+    c: 'NIE 11-8/1-61: the Soviet ICBM force is small because the Soviets chose to deploy few of the cumbersome first-generation missiles and press a smaller second-generation system, probably not ready before the latter half of 1962; the Air Force believes in about 50 operational launchers in mid-1961, 100 in mid-1962 and 250 in mid-1963.'
+    n: '[[w.jackson-allen-welsh-dulles-vol-5]], 132–33. Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-21.defense-soviet-forces]].'
+    src:
+      c: 28d51f7b
+      rows:
+        - 'w.jackson-allen-welsh-dulles-vol-5 133: all'
+    tags: [a:polity:ussr]
+    time_range:
+      - 1961-09-21T13:00Z
+      - 1961-09-21T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-09-21.defense-soviet-forces-8
+    when: Sept. 21
+    date: '1961-09-21'
+    place: washington
+    thread: defense-soviet-forces
+    part_of: cal.1961-09-21.defense-soviet-forces
+    c: 'NIE 11-8/1-61: new information sharply lowers the estimate of present ICBM strength; 250–300 operational launchers for 700- and 1,100-nautical-mile missiles, mostly in western Russia and within range of NATO; the power to strike America rests mainly on bombers and submarine missiles, and the ICBM force, a grave threat to a number of American cities, is only a limited one to American nuclear striking forces.'
+    n: '[FRUS 1961–63, V, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v05/d119). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-21.defense-soviet-forces]].'
+    src:
+      c: c8a48a8f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d119: all'
+    tags: [a:polity:ussr]
     time_range:
       - 1961-09-21T13:00Z
       - 1961-09-21T21:00Z
@@ -20706,12 +20982,13 @@ entries:
     date: '1961-09-21'
     thread: berlin-and-vienna
     c: 'Acheson to Truman: "I believe that sometime this autumn we are in for a most humiliating defeat over Berlin. ... The course is set and events are about to take control."'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 387. To check: Acheson to Truman, Sept. 21, 1961, Harry S. Truman Library (cited by [[w.fursenko-khrushchevs-cold-war]], 387 n.95). Names: Acheson, Truman.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 387; [[w.freedman-kennedys-wars]], 82. To check: Acheson to Truman, Sept. 21, 1961, Harry S. Truman Library (cited by [[w.fursenko-khrushchevs-cold-war]], 387 n.95). Names: Acheson, Truman.'
     src:
       c: e1b46199
       rows:
         - 'w.fursenko-khrushchevs-cold-war 387: all'
         - 'via x.2006.kcw-p387-1961-09-21: all'
+        - 'w.freedman-kennedys-wars 82: all'
     tags: [name:acheson-dean-g, name:truman-harry-s, a:place:berlin]
     time_range:
       - 1961-09-21T13:00Z
@@ -21808,6 +22085,15 @@ entries:
     c: Brand answers that there is so far no discernible intention to hold the Bundestag's constituent sitting in Berlin, nor is it likely to be considered.
     n: '[[w.aapd-1961]], no. 410, 1629 n.19. Made public: [[w.aapd-1961]] (2018). Names: Brand. Check: the place, taken from the government.'
     tags: [name:gerd-brand, a:place:berlin]
+  - id: cal.1961-09-21.ghana-7
+    when: Sept. 21–22
+    date: '1961-09-21'
+    place: washington
+    thread: ghana
+    also: [foreign-aid, west-germany]
+    c: At the State Department, in talks of Sept. 21 and 22, Keiser and Steltzer are told that though strong criticism from Congress is expected, the financial and technical help planned for the Volta project can hardly now be stopped, the commitments being large.
+    n: '[[w.aapd-1961]], no. 432, 1727 n.10. Made public: [[w.aapd-1961]] (2018). Names: Keiser, Steltzer. Check: the day of the talks; record of Oct. 12.'
+    tags: [name:rolf-von-keiser, name:hans-georg-steltzer, a:polity:gh]
   - id: cal.1961-09-22.peace-corps
     when: Sept. 22
     date: '1961-09-22'
@@ -22314,8 +22600,16 @@ entries:
     thread: berlin-and-vienna
     follows:
       - cal.1961-09-21.berlin-and-vienna-7
-    c: 'Kennan to Bowles, in anguish, finds the Department''s circular on Berlin nearly frivolous, the stakes total: without Western proposals Moscow will push to catastrophe; only negotiating, as he has said publicly, shows what it will accept; Kennan knows of nothing Moscow has said that bars the three vital interests, which Khrushchev seems to concede in principle, though not in an adequate form; self-determination alone asks a Soviet withdrawal, and Moscow would sooner fight; sullen, passive refusal is a collision course; success uncertain, but try.'
-    n: '[FRUS 1961–63, XIV, doc. 158](https://history.state.gov/historicaldocuments/frus1961-63v14/d158) (he knows no Western position outside the 1959 plan; the Russians "suspect us simply of stalling"; "Why they should not be given a try"; written with little time). Made public: FRUS 1961–63, XIV (1993). Names: Kennan, Bowles, Khrushchev.'
+    c: 'Kennan to Bowles, in anguish, finds the Department''s circular on Berlin nearly frivolous, the stakes total: without Western proposals Moscow will push to catastrophe;{2} only negotiating, as he has said publicly, shows what it will accept; Kennan knows of nothing Moscow has said that bars the three vital interests, which Khrushchev seems to concede in principle, though not in an adequate form; self-determination alone asks a Soviet withdrawal, and Moscow would sooner fight; sullen, passive refusal is a collision course; success uncertain, but try.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 158](https://history.state.gov/historicaldocuments/frus1961-63v14/d158) (he knows no Western position outside the 1959 plan; the Russians "suspect us simply of stalling"; "Why they should not be given a try"; written with little time). [[w.freedman-kennedys-wars]], 433 n.29. Made public: FRUS 1961–63, XIV (1993). Names: Kennan, Bowles, Khrushchev.'
+    src:
+      c: a3d7495a
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d158: 2, 3'
+        - 'w.freedman-kennedys-wars 433 n.29: 2'
     tags: [name:kennan-george-f, name:bowles-chester, name:khrushchev-nikita-s, a:place:berlin, a:place:moscow]
     aliases: [cal.1961-09-22.berlin-and-vienna-4]
   - id: cal.1961-09-22.cambodia
@@ -22489,7 +22783,7 @@ entries:
     date: '1961-09-22'
     thread: berlin-and-vienna
     c: Clay, at a reception in his honor, says West Germany needs to accept the reality of two Germanies.
-    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162) (n.5). [[w.aapd-1961]], no. 377, 1512 and n.8. To check: [*New York Times*, Sept. 22, 1961](https://timesmachine.nytimes.com/timesmachine/1961/09/22/issue.html) (cited by FRUS 1961–63, XIV, doc. 162 n.5). Names: Clay. Check: the place.'
+    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162) (n.5). [[w.aapd-1961]], no. 377, 1512 and n.8. [[w.freedman-kennedys-wars]], 87. To check: [*New York Times*, Sept. 22, 1961](https://timesmachine.nytimes.com/timesmachine/1961/09/22/issue.html) (cited by FRUS 1961–63, XIV, doc. 162 n.5). Names: Clay. Check: the place.'
     tags: [name:clay-lucius-d, a:polity:de]
     aliases: [cal.1961-09-22.berlin-and-vienna-7]
   - id: cal.1961-09-22.ghana
@@ -23045,6 +23339,23 @@ entries:
     time_band: afternoon
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1961-09-22.berlin-and-vienna-11
+    when: Sept. 22
+    date: '1961-09-22'
+    thread: berlin-and-vienna
+    also: [defense]
+    c: 'Kaysen to Kennedy on the games: it is hard to use "military power flexibly and effectively for tactical purposes in the conduct of the day to day political struggle with the Soviet Union"; even a government steeled to a bold move would be held back by fear of allied noncooperation.'
+    n: '[[w.freedman-kennedys-wars]], 101–02. To check: Kaysen to Kennedy, Sept. 22, 1961, FRUS 1961–63, XIV–XV Supplement, doc. 182 (cited by [[w.freedman-kennedys-wars]], 435 n.33). Names: Kaysen, Kennedy.'
+    tags: [name:kaysen-carl, name:kennedy-john-f, a:polity:ussr]
+  - id: cal.1961-09-22.european-community-4
+    when: Sept. 22
+    date: '1961-09-22'
+    place: bonn
+    thread: european-community
+    also: [ireland, west-germany]
+    c: Lahr writes that Cremin and Whitaker preferred membership to association, for a full voice especially on farm matters; Lahr argued for association, flexible enough for any case, and holds, as a personal view, that the Community should not aim at as many full members as possible but stay a maneuverable group of states specially bound to the West.
+    n: '[[w.aapd-1961]], no. 456, 1806–07 n.3. Made public: [[w.aapd-1961]] (2018). To check: Note by Lahr (Sept. 22, 1961) on his talk with Cremin and Whitaker, B 53 (Referat 401), Bd. 291, PA/AA (cited there). Names: Lahr, Cremin, Whitaker.'
+    tags: [name:lahr-rolf, name:cornelius-christopher-cremin, name:thomas-kenneth-whitaker]
   - id: cal.1961-09-23.civil-rights-the-executive
     when: Sept. 23
     date: '1961-09-23'
@@ -23756,8 +24067,16 @@ entries:
     date: '1961-09-23'
     place: nyc
     thread: berlin-and-vienna
-    c: Salinger arrives at the Carlyle on Saturday evening. Bolshakov has called that it is "most important" he dine with Kharlamov, and Salinger agrees to Sunday evening in Kharlamov's hotel room.
-    n: '[[w.beschloss-crisis-years]], 312. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Bolshakov, Kharlamov.'
+    c: Salinger arrives at the Carlyle on Saturday evening.{2} Bolshakov has called that it is "most important" he dine with Kharlamov, and Salinger agrees to Sunday evening in Kharlamov's hotel room.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.beschloss-crisis-years]], 312; [[w.freedman-kennedys-wars]], 87. Made public: [[w.beschloss-crisis-years]] (1991). Names: Salinger, Bolshakov, Kharlamov.'
+    src:
+      c: '51717109'
+      rows:
+        - 'w.beschloss-crisis-years 312: 2, 3'
+        - 'w.freedman-kennedys-wars 87: 3'
     tags: [name:salinger-pierre, name:bolshakov-georgi, name:kharlamov-mikhail-a, ok:fields-time]
   - id: cal.1961-09-23.berlin-and-vienna-2
     when: Sept. 23
@@ -23954,11 +24273,12 @@ entries:
     also: [congress, berlin-and-vienna]
     part_of: cal.1961-09-24.robert-kennedy
     c: Robert Kennedy on *Meet the Press* warns that if Khrushchev miscalculates, "the world could be destroyed. I would hope that in the last few weeks he would have come to the realization that the President will use nuclear weapons."{1}
-    n: '[[w.beschloss-crisis-years]], 316. Made public: [[w.beschloss-crisis-years]] (1991). Names: Robert Kennedy, Khrushchev.'
+    n: '[[w.beschloss-crisis-years]], 316; [[w.freedman-kennedys-wars]], 433 n.38. Made public: [[w.beschloss-crisis-years]] (1991). Names: Robert Kennedy, Khrushchev.'
     src:
       c: 313e916a
       rows:
         - 'w.beschloss-crisis-years 316: 1'
+        - 'w.freedman-kennedys-wars 433 n.38: 1'
     tags: [name:kennedy-robert-f, name:khrushchev-nikita-s]
   - id: cal.1961-09-24.laos
     when: Sept. 24
@@ -23966,12 +24286,17 @@ entries:
     place: nyc
     thread: laos
     also: [cuba-bay-of-pigs]
-    c: 'New York, his hotel room, the eve of the address to the UN. Kennedy to Sorensen, on foreign policy: "Thank God the Bay of Pigs happened when it did. Otherwise we''d be in Laos by now—and that would be a hundred times worse." By Sorensen''s account.'
-    n: '[[w.sorensen-kennedy]], 644. The address: Address in New York City Before the General Assembly of the United Nations, [1961 Pub. Papers 618](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676) (Sept. 25, 1961). Names: Kennedy, Sorensen.'
+    c: 'New York, his hotel room, the eve of the address to the UN.{2} Kennedy to Sorensen, on foreign policy: "Thank God the Bay of Pigs happened when it did. Otherwise we''d be in Laos by now—and that would be a hundred times worse."{3} By Sorensen''s account.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.sorensen-kennedy]], 644; [[w.freedman-kennedys-wars]], 300. The address: Address in New York City Before the General Assembly of the United Nations, [1961 Pub. Papers 618](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676) (Sept. 25, 1961). Names: Kennedy, Sorensen.'
     src:
       c: 3185a6d7
       rows:
-        - 'w.sorensen-kennedy 644: all'
+        - 'w.sorensen-kennedy 644: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 300: 3'
     tags: [name:kennedy-john-f, name:sorensen-theodore-c, a:place:new-york-city, a:place:bay-of-pigs, a:polity:la]
   - id: cal.1961-09-24.berlin-and-vienna
     when: Sept. 24
@@ -23980,13 +24305,18 @@ entries:
     place: nyc
     thread: berlin-and-vienna
     also: [soviet-union, laos, east-germany]
-    c: 'New York, the Carlyle, 1 a.m. Kennedy, back from a Broadway play, hears Khrushchev''s message from Salinger; Sulzberger has not delivered his. "If Khrushchev is ready to listen to our views on Germany, he''s not going to recognize the Ulbricht regime—not this year, at least." At 1:30 he telephones Rusk for more than half an hour, then dictates to Salinger an oral reply for Kharlamov: an early summit more likely to succeed after a show of Soviet good faith in Laos. By Salinger''s account. The reply and Salinger''s dinner follow.{1}'
-    n: '[[w.salinger-with-kennedy]], 193–94 (the day: after the meeting of "the night of September 23," 189); [[w.beschloss-crisis-years]], 314–15. Check: FRUS 1961–63, XIV, doc. 146 prints a Sulzberger letter of Sept. 10 enclosing the message, and puts Salinger''s meeting with Kharlamov on Sept. 23. Check: [[w.beschloss-crisis-years]], 314–15, puts Salinger''s dinner on Sunday evening and the summons at 1 a.m. Monday, Sept. 25. See [[cal.1961-09.berlin-and-vienna]]. Names: Kennedy, Salinger, Khrushchev, Sulzberger, Rusk.'
+    c: 'New York, the Carlyle, 1 a.m. Kennedy, back from a Broadway play, hears Khrushchev''s message from Salinger; Sulzberger has not delivered his.{2} "If Khrushchev is ready to listen to our views on Germany, he''s not going to recognize the Ulbricht regime—not this year, at least."{3} At 1:30 he telephones Rusk for more than half an hour, then dictates to Salinger an oral reply for Kharlamov: an early summit more likely to succeed after a show of Soviet good faith in Laos. By Salinger''s account. The reply and Salinger''s dinner follow.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.salinger-with-kennedy]], 193–94 (the day: after the meeting of "the night of September 23," 189); [[w.beschloss-crisis-years]], 314–15; [[w.freedman-kennedys-wars]], 87. Check: FRUS 1961–63, XIV, doc. 146 prints a Sulzberger letter of Sept. 10 enclosing the message, and puts Salinger''s meeting with Kharlamov on Sept. 23. Check: [[w.beschloss-crisis-years]], 314–15, puts Salinger''s dinner on Sunday evening and the summons at 1 a.m. Monday, Sept. 25. See [[cal.1961-09.berlin-and-vienna]]. Names: Kennedy, Salinger, Khrushchev, Sulzberger, Rusk.'
     src:
       c: f0412b65
       rows:
-        - 'w.salinger-with-kennedy 193–94: ?'
-        - 'w.beschloss-crisis-years 314–15: 1'
+        - 'w.beschloss-crisis-years 314–15: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 87: 3'
+        - 'w.salinger-with-kennedy 193–94: 2, 3, 4'
     tags: [name:salinger-pierre, name:kennedy-john-f, name:khrushchev-nikita-s, name:sulzberger-c-l, name:rusk-dean, a:place:new-york-city, a:polity:la, a:polity:de]
   - id: cal.1961-09-24.berlin-and-vienna-10
     when: Sept. 24
@@ -24309,13 +24639,16 @@ entries:
     place: nyc
     thread: testing
     also: [laos, vietnam]
-    c: Address to the UN General Assembly a week after Hammarskjöld's death.{1} Against the troika;{2} for disarmament; the sword of Damocles.{3} He proposes officially designating the 1960s the United Nations Decade of Development, within which its development efforts could be expanded and coordinated.{4} The same day the United States releases its plan for general and complete disarmament.{5} His reading copy is scrawled "Deep... Slow"; it calls the Soviets not to an arms race "but to a peace race"; Kennedy and Sorensen each wrote a peroration, and the two are woven together. He speaks too of Southeast Asia and Berlin.{8}
-    n: '[FRUS 1961–63, VII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v07/d73) n.4. [FRUS 1961–63, IX, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v09/d189) (the Editorial Note). Address in New York City Before the General Assembly of the United Nations, [1961 Pub. Papers 618](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676) (Sept. 25, 1961). [[w.sorensen-kennedy]], 519–21; [[w.fursenko-khrushchevs-cold-war]], 397 ("We are committed to no rigid formula"; one division to Europe, not six); [[w.sorensen-kennedy]], 620 (the Soviets "secretly preparing new experiments in destruction"); [[w.reeves-president-kennedy]], 235 (the address; against the "Troika"; the test ban); [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20 (the program laid before the Assembly, in three stages). [[w.akten-zur-auswartigen-politik]], no. 119, 575 n.9 (the disarmament program of that day). [[w.akten-zur-auswartigen-politik]], no. 146, 693 and n.11 (the American disarmament plan). [[w.ddf-1962]], I, no. 63, 187 (the speech took the star billing). [[w.beschloss-crisis-years]], 315; [[w.foreign-relations-of-the]], [FRUS 1961–63, VII–IX, microfiche supplement, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d92) (I.4: the U.S. plan of Sept. 25, 1961). Names: Hammarskjöld.'
+    c: Address to the UN General Assembly a week after Hammarskjöld's death.{1} Against the troika;{2} for disarmament;{9} the sword of Damocles.{10} He proposes officially designating the 1960s the United Nations Decade of Development, within which its development efforts could be expanded and coordinated.{4} The same day the United States releases its plan for general and complete disarmament.{5} His reading copy is scrawled "Deep... Slow"; it calls the Soviets not to an arms race "but to a peace race"; Kennedy and Sorensen each wrote a peroration, and the two are woven together. He speaks too of Southeast Asia and Berlin.{8}
+    cut_from:
+      '9': '3'
+      '10': '3'
+    n: '[FRUS 1961–63, VII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v07/d73) n.4. [FRUS 1961–63, IX, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v09/d189) (the Editorial Note). Address in New York City Before the General Assembly of the United Nations, [1961 Pub. Papers 618](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676) (Sept. 25, 1961). [[w.sorensen-kennedy]], 519–21; [[w.fursenko-khrushchevs-cold-war]], 397 ("We are committed to no rigid formula"; one division to Europe, not six); [[w.sorensen-kennedy]], 620 (the Soviets "secretly preparing new experiments in destruction"); [[w.reeves-president-kennedy]], 235 (the address; against the "Troika"; the test ban); [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20 (the program laid before the Assembly, in three stages). [[w.akten-zur-auswartigen-politik]], no. 119, 575 n.9 (the disarmament program of that day). [[w.akten-zur-auswartigen-politik]], no. 146, 693 and n.11 (the American disarmament plan). [[w.ddf-1962]], I, no. 63, 187 (the speech took the star billing). [[w.beschloss-crisis-years]], 315; [[w.freedman-kennedys-wars]], 88; [[w.foreign-relations-of-the]], [FRUS 1961–63, VII–IX, microfiche supplement, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d92) (I.4: the U.S. plan of Sept. 25, 1961). Names: Hammarskjöld.'
     src:
       c: f2f442a0
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676: 1, 2, 3'
-        - 'w.sorensen-kennedy 519–21: 1, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=676: 1, 2, 9, 10'
+        - 'w.sorensen-kennedy 519–21: 1, 2, 9, 10'
         - 'w.fursenko-khrushchevs-cold-war 397: 1'
         - 'w.sorensen-kennedy 620: 1'
         - 'w.reeves-president-kennedy 235: 1, 2'
@@ -24327,6 +24660,7 @@ entries:
         - 'w.ddf-1962 I, no. 63, 187: ?'
         - 'w.beschloss-crisis-years 315: 8'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d92: 5'
+        - 'w.freedman-kennedys-wars 88: 10'
     tags: [name:kennedy-john-f, name:hammarskjold-dag, a:polity:us, a:place:berlin, a:polity:ussr]
   - id: cal.1961-09-25.testing-3
     when: Sept. 25
@@ -25204,6 +25538,15 @@ entries:
     c: Carstens has the embassy object to the Three's report extending ground operations to division strength, above all with nuclear support; CINCENT and the Bundeswehr command staff too reject large ground operations.
     n: '[[w.aapd-1961]], no. 388, 1548 n.5. Made public: [[w.aapd-1961]] (2018). Names: Carstens. Check: the place.'
     tags: [name:carstens-karl]
+  - id: cal.1961-09-25.europe-and-the-alliance-18
+    when: Sept. 25
+    date: '1961-09-25'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    c: 'Grewe reports that State has given him a paper on NATO members'' duty over land access to Berlin: an armed attack on Western forces on the way is not within the areas of Article 6 expressly, yet the duty to treat it as an attack on oneself still arises, cutting the access by force being the classic attack on an enclosed stronghold, a siege; in the American view each member is left to accept this reading.'
+    n: '[[w.aapd-1961]], no. 433, 1728 n.6. Made public: [[w.aapd-1961]] (2018). Names: Grewe.'
+    tags: [name:grewe-wilhelm, a:place:berlin]
   - id: cal.1961-09-26.testing
     when: Sept. 26
     date: '1961-09-26'
@@ -25594,8 +25937,16 @@ entries:
     place: berlin
     thread: berlin-and-vienna
     also: [east-germany]
-    c: 'Clay to Rusk: the Aug. 13 closure came sooner than probably planned, to save Ulbricht''s regime; the Soviets hang back but behave correctly; the East German police, emboldened, push for more authority. Check harassment as it comes, without show of force, but not by doing nothing, which erodes an eroded position; if police authority is accepted, or procedures settled while negotiating, little may be left to negotiate, and a possible transfer of Soviet rights to East Germany should not guide the interim.'
-    n: '[FRUS 1961–63, XIV, doc. 159](https://history.state.gov/historicaldocuments/frus1961-63v14/d159) (sent 1 p.m., from Lightner''s mission; "I cannot accept the escalation theory"; a transfer of Soviet rights to East Germany, by talks or not, should not guide the interim). Made public: FRUS 1961–63, XIV (1993). Names: Clay, Rusk, Ulbricht.'
+    c: 'Clay to Rusk: the Aug. 13 closure came sooner than probably planned, to save Ulbricht''s regime;{2} the Soviets hang back but behave correctly; the East German police, emboldened, push for more authority. Check harassment as it comes, without show of force, but not by doing nothing, which erodes an eroded position; if police authority is accepted, or procedures settled while negotiating, little may be left to negotiate, and a possible transfer of Soviet rights to East Germany should not guide the interim.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 159](https://history.state.gov/historicaldocuments/frus1961-63v14/d159) (sent 1 p.m., from Lightner''s mission; "I cannot accept the escalation theory"; a transfer of Soviet rights to East Germany, by talks or not, should not guide the interim). [[w.freedman-kennedys-wars]], 90. Made public: FRUS 1961–63, XIV (1993). Names: Clay, Rusk, Ulbricht.'
+    src:
+      c: 3a3943f3
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d159: 2, 3'
+        - 'w.freedman-kennedys-wars 90: 2'
     tags: [name:clay-lucius-d, name:rusk-dean, name:ulbricht-walter, a:polity:ddr, a:polity:ussr]
     aliases: [cal.1961-09-26.berlin-and-vienna-4]
   - id: cal.1961-09-26.berlin-and-vienna-2
@@ -26408,6 +26759,23 @@ entries:
     c: 'Carstens tells the Cuban chargé Eguren of concern at Cuban statements accepting two German states and East German sovereignty, Bonn keeping no relations with states that have them with Pankow; he sends Spreti an aide-mémoire to read to Foreign Minister Roa: Bonn sincerely means to keep relations, but recognition of Pankow or signing a separate treaty would make that impossible.'
     n: '[[w.aapd-1961]], no. 422, 1677 n.2. Made public: [[w.aapd-1961]] (2018). To check: B 2, Bd. 77; Drahterlaß Nr. 117, VS-Bd. 5591 (V 1) (cited by [[w.aapd-1961]], no. 422, 1677 n.2). Names: Carstens, Eguren, Spreti, Roa. Check: the place.'
     tags: [name:carstens-karl, name:gustavo-eguren-cuesta, name:karl-graf-von-spreti, name:roa-raul, a:place:bonn, a:place:pankow]
+  - id: cal.1961-09-26.ghana-3
+    when: Sept. 26
+    date: '1961-09-26'
+    place: new-york
+    thread: ghana
+    also: [united-nations]
+    c: Ghana's Foreign Minister Ako Adjei speaks in the General Assembly without mentioning the German question.
+    n: '[[w.aapd-1961]], no. 432, 1725 and 1725 nn.4–5. Made public: [[w.aapd-1961]] (2018). Names: Ako Adjei.'
+    tags: [name:ako-adjei, a:polity:gh]
+  - id: cal.1961-09-26.south-tyrol
+    when: Sept. 26
+    date: '1961-09-26'
+    thread: south-tyrol
+    also: [italy, west-germany]
+    c: The UPI agency reports that the Italians suspect the headquarters of the anti-Italian terrorists in South Tyrol to be not in Austria but in Cologne, the prosecutor resting the suspicion on statements of young detainees after the bombings.
+    n: '[[w.aapd-1961]], no. 451, 1790 n.7. Check: the day of the report; it is taken from the government press office''s transmission of Sept. 26.'
+    tags: [ok:fields-place, a:place:south-tyrol, a:polity:at, a:place:cologne]
   - id: cal.1961-09-26.intelligence
     when: Sept. 26
     date: '1961-09-26'
@@ -26629,9 +26997,14 @@ entries:
     place: washington
     thread: vietnam
     also: [laos, cambodia]
-    c: 'At Bagley''s suggestion, Jorden to Taylor, after three weeks in Vietnam, disclaiming expertise: the Viet Cong apparently rely on local recruits, by persuasion and terror, for most of their organization, but unit movements appear to rise. Routes: sea, the demilitarized zone, Laos, Cambodia. Saigon intelligence reports extensive junk traffic run by a special Viet Cong maritime unit at Vinh and Dong Hoi, some junks caught with agents aboard. In his impression interception is limited and largely ineffectual; a navy could do better. In the delta the Viet Cong use and tax the waterways; Kien Hoa''s chief, with one rickety boat, asked months ago for armored patrol craft, got nothing.'
-    n: '[FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139). FRUS 1961–63, I, doc. 139 settles Jorden''s hedges. Made public: FRUS 1961–63, I (1988). Names: Jorden, Taylor, Bagley. Check: Bagley''s full name.'
-    tags: [name:jorden-william-j, name:taylor-maxwell, name:bagley-worth-h, a:polity:la, a:polity:kh, a:place:saigon]
+    c: 'At Bagley''s suggestion, Jorden to Taylor, after three weeks in Vietnam, disclaiming expertise: the Viet Cong apparently rely on local recruits, by persuasion and terror, for most of their organization, but unit movements appear to rise.{2} In the delta the Viet Cong use and tax the waterways; Kien Hoa''s chief, with one rickety boat, asked months ago for armored patrol craft, got nothing.{3}'
+    n: '[FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139). FRUS 1961–63, I, doc. 139 settles Jorden''s hedges. [[w.freedman-kennedys-wars]], 324. Made public: FRUS 1961–63, I (1988). Names: Jorden, Taylor, Bagley. Check: Bagley''s full name.'
+    src:
+      c: 39f23a2e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d139: 2, 3'
+        - 'w.freedman-kennedys-wars 324: 2'
+    tags: [name:jorden-william-j, name:taylor-maxwell, name:bagley-worth-h]
     aliases: [cal.1961-09-27.vietnam-5]
   - id: cal.1961-09-27.vietnam-2
     when: Sept. 27
@@ -26661,16 +27034,49 @@ entries:
     c: 'Jorden to Taylor: air is the government''s one total superiority, perhaps not fully used; he asks whether reconnaissance, air strength and ground-air liaison are used to the full. At Kontum he was told the Dakha and Poko attackers withdrew in good order with wounded, prisoners and captured stocks; he knows of no effective air strikes. Vietnamese officers find U.S. equipment ill-suited, fatigues and boots too heavy for paddies; he wants a light synthetic uniform and sneakers, worked out with Saigon, rather than surplus stocks.'
     n: '[FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139). FRUS 1961–63, I, doc. 139 settles the doubt on air power and whose remedy it is. Made public: FRUS 1961–63, I (1988). See [[cal.1961-09-27.vietnam]]. Names: Jorden, Taylor.'
     tags: [name:jorden-william-j, name:taylor-maxwell, a:place:saigon]
+  - id: cal.1961-09-27.vietnam-6
+    when: Sept. 27
+    date: '1961-09-27'
+    place: washington
+    thread: vietnam
+    also: [laos, cambodia]
+    part_of: cal.1961-09-27.vietnam
+    c: 'Jorden to Taylor on the Viet Cong''s routes: sea, the demilitarized zone, Laos, Cambodia. Saigon intelligence reports extensive junk traffic run by a special Viet Cong maritime unit at Vinh and Dong Hoi, some junks caught with agents aboard. In his impression interception is limited and largely ineffectual; a navy could do better.'
+    n: '[FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139). Made public: FRUS 1961–63, I (1988). See [[cal.1961-09-27.vietnam]]. Names: Jorden, Taylor.'
+    src:
+      c: 08c57c0d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d139: all'
+    tags: [name:jorden-william-j, name:taylor-maxwell, a:polity:la, a:polity:kh, a:place:saigon]
   - id: cal.1961-09-27.defense-soviet-forces
     when: Sept. 27
     date: '1961-09-27'
     place: washington
     thread: defense-soviet-forces
     also: [defense-missiles]
-    c: 'Lemnitzer, answering Kennedy''s question at the conference with the Chiefs and General Power on Soviet missile reaction time: estimates for fixed, liquid-fueled MRBMs, ICBMs and the coming IRBM (700 and 1,100, 5,000 and 7,000, and 2,000 nautical miles) are 1–3 hours from routine standby, 15–30 minutes alerted, 5–10 minutes fueled, a state probably held no more than an hour or so. Readiness at any moment cannot be known. A successful salvo counts missiles off within 15–30 minutes of schedule; undamaged pads could refire an ICBM in about 16 hours, and two more missiles per MRBM launcher are probably available for a second salvo in 4–6.'
-    n: '[FRUS 1961–63, VIII, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v08/d47) (CM-372-61; the conference: FRUS 1961–63, VIII, doc. 44). FRUS 1961–63, VIII, doc. 47 settles the estimates'' qualifiers. Made public: FRUS 1961–63, VIII (1996). To check: the covering note, Clifton to Taylor, Sept. 28 (cited by FRUS 1961–63, VIII, doc. 47 n.0). See [[cal.1961-09.defense-2]]. Names: Lemnitzer, Kennedy, Power.'
+    c: 'Lemnitzer, answering Kennedy''s question at the conference with the Chiefs and General Power on Soviet missile reaction time: estimates for fixed, liquid-fueled MRBMs, ICBMs and the coming IRBM (700 and 1,100, 5,000 and 7,000, and 2,000 nautical miles) are 1–3 hours from routine standby, 15–30 minutes alerted, 5–10 minutes fueled, a state probably held no more than an hour or so.{2} Readiness at any moment cannot be known.{3}'
+    n: '[FRUS 1961–63, VIII, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v08/d47) (CM-372-61; the conference: FRUS 1961–63, VIII, doc. 44). FRUS 1961–63, VIII, doc. 47 settles the estimates'' qualifiers. [[w.freedman-kennedys-wars]], 100. Made public: FRUS 1961–63, VIII (1996). To check: the covering note, Clifton to Taylor, Sept. 28 (cited by FRUS 1961–63, VIII, doc. 47 n.0). See [[cal.1961-09.defense-2]]. Names: Lemnitzer, Kennedy, Power.'
+    src:
+      c: e949f84a
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d47: 2, 3'
+        - 'w.freedman-kennedys-wars 100: 2'
     tags: [name:lemnitzer-lyman-l, name:kennedy-john-f, name:power-thomas-s, a:polity:ussr]
     aliases: [cal.1961-09-27.defense-soviet-forces-2]
+  - id: cal.1961-09-27.defense-soviet-forces-3
+    when: Sept. 27
+    date: '1961-09-27'
+    place: washington
+    thread: defense-soviet-forces
+    also: [defense-missiles]
+    part_of: cal.1961-09-27.defense-soviet-forces
+    c: 'Lemnitzer to Kennedy: a successful Soviet salvo counts missiles off within 15–30 minutes of schedule; undamaged pads could refire an ICBM in about 16 hours, and two more missiles per MRBM launcher are probably available for a second salvo in 4–6.'
+    n: '[FRUS 1961–63, VIII, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v08/d47) (CM-372-61; the conference: FRUS 1961–63, VIII, doc. 44). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-27.defense-soviet-forces]]. Names: Lemnitzer, Kennedy.'
+    src:
+      c: 4217535e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d47: all'
+    tags: [name:lemnitzer-lyman-l, name:kennedy-john-f, a:polity:ussr]
   - id: cal.1961-09-27.latin-america
     when: Sept. 27
     date: '1961-09-27'
@@ -27231,6 +27637,15 @@ entries:
     c: Knappstein, from the UN, reports Home's speech a piece of British statecraft, a beneficial, noble and very firm rebuttal of Gromyko's attacks on the Federal Republic, which Home dismissed contemptuously as grotesque.
     n: '[[w.aapd-1961]], no. 397, 1575 n.2. Made public: [[w.aapd-1961]] (2018). Names: Knappstein, Home, Gromyko.'
     tags: [name:knappstein-heinrich-k, name:douglas-home-alec, name:gromyko-andrei, a:polity:de]
+  - id: cal.1961-09-27.europe-and-the-alliance-6
+    when: Sept. 27
+    date: '1961-09-27'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    c: 'Carstens sends Grewe Walther''s reflections on the friction between the steering group and the NATO Council and is inclined to follow: the group should act more as the Council''s adviser and drop "steering" from its name; no collective briefing of NATO ambassadors in Washington; Germans should hold back in the dispute; the subgroups can hardly be abolished but care should be taken that they respect the Council.'
+    n: '[[w.aapd-1961]], no. 427, 1711 n.2. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Grewe, Walther. Check: the place, taken from the government; the day sent; the instruction was drafted Sept. 27.'
+    tags: [name:carstens-karl, name:grewe-wilhelm, name:gebhard-von-walther, a:place:washington]
   - id: cal.1961-09-28.middle-east
     when: Sept. 28
     date: '1961-09-28'
@@ -28117,7 +28532,7 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna]
     c: 'Khrushchev''s first private letter to Kennedy, dated Sept. 29, handed by Bolshakov to Salinger at the Carlyle Hotel, New York, Sept. 30.{1} Berlin and Germany: a confidant sent to Moscow on some pretext, or Thompson, as Kennedy chose, to discuss them.{2} The letter also treats Germany and West Berlin, disarmament, the approach to Kennedy and the Party Congress, and Kennedy''s U.N. speech. It takes up Laos and a summit too; the delivery follows.{5}'
-    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [FRUS 1961–63, VII, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v07/d76) (extract: disarmament). FRUS 1961–63, VI, doc. [21](https://history.state.gov/historicaldocuments/frus1961-63v06/d21); V, doc. [120](https://history.state.gov/historicaldocuments/frus1961-63v05/d120). [[w.salinger-with-kennedy]], 198; [[w.fursenko-khrushchevs-cold-war]], 398 (a private letter; Kennan or Thompson as a channel; a quick summit in Moscow); [[w.schlesinger-robert-kennedy-and-his]], 501 (Bolshakov delivered to Salinger on Sept. 30, 1961 the first of the letters Khrushchev initiated as the Berlin crisis subsided; passed thereafter at street corners and bars; not the letter''s date, its contents or the Carlyle Hotel); [[w.salinger-with-kennedy]], 198–99 (Bolshakov at the Carlyle, 3:30 the afternoon after Friday, Sept. 29, with a twenty-six-page letter from Khrushchev to Kennedy on Laos and Berlin; only Bolshakov, Gromyko, Kennedy, Rusk and Salinger know; Adzhubei or Sutukov to interview the President; not the letter''s date or an emissary); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the twenty-six-page letter, bypassing the foreign ministry); [[w.akten-zur-auswartigen-politik]], no. 2, 13 n.8. [[w.reeves-president-kennedy]], 238–39 (the letter, by Bolshakov to Salinger). [[w.sorensen-kennedy]], 552 (the first private letter). Made public: [[w.sorensen-kennedy]], 552 (1965). Check: the date; the Russian text given with it is dated Sept. 28, a copy handed to Salinger with the English on Sept. 30 (FRUS 1961–63, XIV, doc. 162 n.1). Check: the place: the letter is written on the Black Sea shore by its own words; FRUS gives the dateline "Moscow" (XIV, doc. 162) and "Putsunda?" (VII, doc. 76). See [[cal.1961-05-09.berlin-and-vienna]]. Names: Khrushchev, Bolshakov, Salinger, Thompson.'
+    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [FRUS 1961–63, VII, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v07/d76) (extract: disarmament). FRUS 1961–63, VI, doc. [21](https://history.state.gov/historicaldocuments/frus1961-63v06/d21); V, doc. [120](https://history.state.gov/historicaldocuments/frus1961-63v05/d120). [[w.salinger-with-kennedy]], 198; [[w.fursenko-khrushchevs-cold-war]], 398 (a private letter; Kennan or Thompson as a channel; a quick summit in Moscow); [[w.schlesinger-robert-kennedy-and-his]], 501 (Bolshakov delivered to Salinger on Sept. 30, 1961 the first of the letters Khrushchev initiated as the Berlin crisis subsided; passed thereafter at street corners and bars; not the letter''s date, its contents or the Carlyle Hotel); [[w.salinger-with-kennedy]], 198–99 (Bolshakov at the Carlyle, 3:30 the afternoon after Friday, Sept. 29, with a twenty-six-page letter from Khrushchev to Kennedy on Laos and Berlin; only Bolshakov, Gromyko, Kennedy, Rusk and Salinger know; Adzhubei or Sutukov to interview the President; not the letter''s date or an emissary); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the twenty-six-page letter, bypassing the foreign ministry); [[w.akten-zur-auswartigen-politik]], no. 2, 13 n.8. [[w.reeves-president-kennedy]], 238–39 (the letter, by Bolshakov to Salinger); [[w.freedman-kennedys-wars]], 88. [[w.sorensen-kennedy]], 552 (the first private letter). Made public: [[w.sorensen-kennedy]], 552 (1965). Check: the date; the Russian text given with it is dated Sept. 28, a copy handed to Salinger with the English on Sept. 30 (FRUS 1961–63, XIV, doc. 162 n.1). Check: the place: the letter is written on the Black Sea shore by its own words; FRUS gives the dateline "Moscow" (XIV, doc. 162) and "Putsunda?" (VII, doc. 76). See [[cal.1961-05-09.berlin-and-vienna]]. Names: Khrushchev, Bolshakov, Salinger, Thompson.'
     src:
       c: 4e9953ed
       rows:
@@ -28134,6 +28549,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 130 n.66: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 5'
         - 'w.akten-zur-auswartigen-politik no. 2, 13 n.8: 1, 2'
+        - 'w.freedman-kennedys-wars 88: 1'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, name:salinger-pierre, name:thompson-llewellyn-e, ok:fields-time, a:place:new-york-city, a:place:berlin, a:place:moscow, a:place:west-berlin, a:polity:la, a:polity:de]
     short: the private letters
   - id: cal.1961-09-29.soviet-union-8
@@ -28158,12 +28574,16 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna]
     part_of: cal.1961-09-29.soviet-union
-    c: Khrushchev's letter would have the two name private representatives to draw an agreement's outline before a peace conference; Belgrade talks have begun but the ambassadors sniff at each other, Kennan one to work with; a well-prepared summit, as the nonaligned urged, could follow. He follows the Gromyko–Rusk talks, would hear American proposals, hopes Kennedy will visit, and wishes Mrs. Kennedy and the family well.{1}
-    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). Names: Khrushchev, Kennedy, Kennan, Gromyko, Rusk, Jacqueline Kennedy.'
+    c: Khrushchev's letter would have the two name private representatives to draw an agreement's outline before a peace conference;{2} Belgrade talks have begun but the ambassadors sniff at each other, Kennan one to work with; a well-prepared summit, as the nonaligned urged, could follow. He follows the Gromyko–Rusk talks, would hear American proposals, hopes Kennedy will visit, and wishes Mrs. Kennedy and the family well.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [[w.freedman-kennedys-wars]], 88. Names: Khrushchev, Kennedy, Kennan, Gromyko, Rusk, Jacqueline Kennedy.'
     src:
       c: 3f00046c
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 2, 3'
+        - 'w.freedman-kennedys-wars 88: 2'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:kennan-george-f, name:gromyko-andrei, name:rusk-dean, name:kennedy-jacqueline, a:place:belgrade]
   - id: cal.1961-09-29.soviet-union-10
     when: Sept. 29–30
@@ -28294,13 +28714,17 @@ entries:
     date: '1961-09-29'
     thread: berlin-and-vienna
     also: [defense, east-germany]
-    c: 'ISA''s "Estimate of the Situation #2," the poodle blanket: Allied measures in four phases by the degree of Soviet provocation. Platoon probes on the ground and fighter escort in the air; then economic embargo, maritime harassment, UN action, NATO''s mobilization; then a naval blockade or non-nuclear air and ground action in division strength or more into East Germany; lastly nuclear weapons, selective demonstration first, through tactical weapons to general war.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 163. To check: ISA, "Estimate of the Situation #2," Sept. 29, 1961, ISA files, Acc 64A-2382 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 163 n.85). See [[cal.1961-10-23.berlin-and-vienna-2]].'
+    c: 'ISA''s "Estimate of the Situation #2," the poodle blanket: Allied measures in four phases by the degree of Soviet provocation.{2} Platoon probes on the ground and fighter escort in the air; then economic embargo, maritime harassment, UN action, NATO''s mobilization; then a naval blockade or non-nuclear air and ground action in division strength or more into East Germany; lastly nuclear weapons, selective demonstration first, through tactical weapons to general war.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 163; [[w.freedman-kennedys-wars]], 94. To check: ISA, "Estimate of the Situation #2," Sept. 29, 1961, ISA files, Acc 64A-2382 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 163 n.85). See [[cal.1961-10-23.berlin-and-vienna-2]].'
     src:
       c: 8e462e23
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 163: all'
-        - 'via x.1961-09-29.isa-estimate-of-the-situation-2: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 163: 2, 3'
+        - 'via x.1961-09-29.isa-estimate-of-the-situation-2: 2, 3'
+        - 'w.freedman-kennedys-wars 94: 2'
     tags: [a:polity:ddr, a:polity:ussr]
     time_range:
       - 1961-09-29T13:00Z
@@ -28851,8 +29275,16 @@ entries:
     thread: laos
     follows:
       - cal.1961-09-28.laos-4
-    c: Harriman calls on Pushkin with "good news". Pushkin, professing no knowledge of Rostow and Smirnovsky's talk, rejects majority voting in the ICC but hints at a concession on unanimity, on which he held firm with the British, Chinese and Americans on Sept. 27; takes inquiries "in agreement with government", within a general accord; under a further accord of the Princes all Lao forces integrated, no private armies, a small army, the excess demobilized, with no ICC hand in internal affairs; final agreement possible before a union government, which Harriman calls a breach of Lao sovereignty.
-    n: '[FRUS 1961–63, XXIV, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v24/d191). FRUS 1961–63, XXIV, doc. 191 settles what Pushkin professes. Made public: FRUS 1961–63, XXIV (1994). Names: Harriman, Pushkin, Rostow, Smirnovsky.'
+    c: Harriman calls on Pushkin with "good news".{2} Pushkin, professing no knowledge of Rostow and Smirnovsky's talk, rejects majority voting in the ICC but hints at a concession on unanimity, on which he held firm with the British, Chinese and Americans on Sept. 27; takes inquiries "in agreement with government", within a general accord; under a further accord of the Princes all Lao forces integrated, no private armies, a small army, the excess demobilized, with no ICC hand in internal affairs; final agreement possible before a union government, which Harriman calls a breach of Lao sovereignty.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XXIV, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v24/d191). FRUS 1961–63, XXIV, doc. 191 settles what Pushkin professes. [[w.freedman-kennedys-wars]], 342. Made public: FRUS 1961–63, XXIV (1994). Names: Harriman, Pushkin, Rostow, Smirnovsky.'
+    src:
+      c: 557917e7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d191: 2, 3'
+        - 'w.freedman-kennedys-wars 342: 2'
     tags: [name:harriman-w-averell, name:pushkin-georgiyi-maksimovich, name:rostow-walt-w, name:smirnovsky-mikhail-n, a:polity:la, a:polity:prc]
     aliases: [cal.1961-09-29.laos-5]
     time_range:
@@ -28986,8 +29418,17 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     part_of: cal.1961-09-29.soviet-union
-    c: 'Khrushchev, in the letter, on West Berlin: a free city, the sixteen-year occupation ended; Moscow and its allies, Ulbricht of one mind, want it free and independent and do not need it, so even if only the GDR''s treaty is signed; the Soviets would honor treaty guarantees and take responsibility if wished, through token four-power troops for a set term; neutral or U.N. troops, with U.N. headquarters there, also acceptable; he will hear Kennedy''s ideas; half-measures would leave a landmine in Europe.'
-    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [[w.taubman-khrushchev]], 538. Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-09-29.soviet-union]]. Names: Khrushchev, Ulbricht, Kennedy.'
+    c: 'Khrushchev, in the letter, on West Berlin: a free city, the sixteen-year occupation ended;{2} Moscow and its allies, Ulbricht of one mind, want it free and independent and do not need it, so even if only the GDR''s treaty is signed; the Soviets would honor treaty guarantees and take responsibility if wished, through token four-power troops for a set term; neutral or U.N. troops, with U.N. headquarters there, also acceptable; he will hear Kennedy''s ideas; half-measures would leave a landmine in Europe.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [[w.taubman-khrushchev]], 538; [[w.freedman-kennedys-wars]], 88. Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-09-29.soviet-union]]. Names: Khrushchev, Ulbricht, Kennedy.'
+    src:
+      c: 798ce28d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 2, 3'
+        - 'w.taubman-khrushchev 538: 2, 3'
+        - 'w.freedman-kennedys-wars 88: 2'
     tags: [name:khrushchev-nikita-s, name:ulbricht-walter, name:kennedy-john-f, polity:ddr, a:place:west-berlin, a:place:moscow]
   - id: cal.1961-09-29.congress
     when: Sept. 29
@@ -29558,18 +29999,28 @@ entries:
     c: 'No measure in the catalogue may freeze by treaty a balance now unfavorable to the West, weaken the alliance''s will to keep its military duties and to deter, open splits in NATO by perpetuating the status quo, rest on inadequate inspection or move foreign troops where they are useless. Aims to be tested: fewer accidental wars, surprise attacks and spreading local wars, a better East–West balance, first disarmament steps, less tension; measures alone, tied to Germany or Berlin, or as a disarmament stage; answers to Moscow''s proposals of Sept. 27.'
     n: '[[w.aapd-1961]], no. 412, 1638–39. Made public: [[w.aapd-1961]] (2018). The Soviet proposals: military budgets frozen, no use of nuclear arms, war propaganda banned, a non-aggression pact, foreign troops withdrawn, nonproliferation, atom-free zones, measures against surprise attack.'
     tags: [a:place:berlin, a:place:moscow]
+  - id: cal.1961-09-29.europe-and-the-alliance-18
+    when: Sept. 29
+    date: '1961-09-29'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    c: 'Haeften sends Bonn''s view on the American paper: it agrees, but not that it is left to each NATO member whether an attack on the access routes brings the alliance case; Article 5 leaves each to choose what action to take, but whether there is an armed attack cannot be a matter of discretion.'
+    n: '[[w.aapd-1961]], no. 433, 1728 n.3. Made public: [[w.aapd-1961]] (2018). Names: Haeften. Check: the place, taken from the government; the day sent; the instruction was drafted Sept. 27.'
+    tags: [name:gerrit-von-haeften, a:place:bonn]
   - id: cal.1961-09-30.vietnam
     when: Sept. 30
     date: '1961-09-30'
     thread: vietnam
     c: 'Diệm, in the evening, to Felt, McGarr, and Nolting: a bilateral defense treaty with the United States, "like the one with Taiwan."{1} His fear: Laos, infiltration, SEATO held back by Britain and France.{2}'
-    n: '[FRUS 1961–63, I, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v01/d142) (Nolting, Oct. 1). [[w.miller-misalliance]], 227 (the treaty asked, late September). See [[cal.1961-01-28.vietnam]]. Made public: [[w.pentagon-papers]], vol. 2, 649–50 (1971). Names: Diệm, Felt, McGarr, Nolting.'
+    n: '[FRUS 1961–63, I, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v01/d142) (Nolting, Oct. 1). [[w.miller-misalliance]], 227 (the treaty asked, late September); [[w.freedman-kennedys-wars]], 322. See [[cal.1961-01-28.vietnam]]. Made public: [[w.pentagon-papers]], vol. 2, 649–50 (1971). Names: Diệm, Felt, McGarr, Nolting.'
     src:
       c: 1462fd91
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d142: 1, 2'
         - 'w.miller-misalliance 227: 1'
         - 'via w.miller-misalliance 227 n.35b: 1, 2'
+        - 'w.freedman-kennedys-wars 322: 1'
     tags: [name:ngo-dinh-diem, name:felt-harry-d, name:mcgarr-lionel-c, name:nolting-frederick-e-jr, a:polity:us, a:polity:roc, a:polity:la, a:polity:uk, a:polity:fr]
     time_range:
       - 1961-09-30T11:00Z
@@ -29612,13 +30063,17 @@ entries:
     date: '1961-09-25'
     thread: defense-missiles
     also: [soviet-union]
-    c: 'Joseph Alsop''s column: fewer than fifty Soviet missiles able to reach the United States, against almost 250 American able to reach the Soviet Union. The missile gap reversed, from the satellites'' photographs.{1} In the column, Alsop reports a recent new Pentagon estimate that puts the Soviet intercontinental missiles at far under 50, not about 200, too few for a surprise attack on the United States, and gives the Soviets about 200 medium-range missiles reaching all Western Europe but the Iberian peninsula.{2}'
-    n: '[[w.bissell-reflections-of-a-cold]], 139; [[w.aapd-1961]], no. 376, 1508. To check: [[w.burrows-deep-black]] (cited by [[w.bissell-reflections-of-a-cold]], 139 n.65), and the column. See [[cal.1960-08-19.space]]. Names: Joseph Alsop. The column is "Facts about the Missile Balance", *New York Herald Tribune*, Sept. 25 (European edition, 6).'
+    c: 'Joseph Alsop''s column: fewer than fifty Soviet missiles able to reach the United States, against almost 250 American able to reach the Soviet Union.{3} The missile gap reversed, from the satellites'' photographs.{4} In the column, Alsop reports a recent new Pentagon estimate that puts the Soviet intercontinental missiles at far under 50, not about 200, too few for a surprise attack on the United States, and gives the Soviets about 200 medium-range missiles reaching all Western Europe but the Iberian peninsula.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.bissell-reflections-of-a-cold]], 139; [[w.aapd-1961]], no. 376, 1508. [[w.freedman-kennedys-wars]], 82. To check: [[w.burrows-deep-black]] (cited by [[w.bissell-reflections-of-a-cold]], 139 n.65), and the column. See [[cal.1960-08-19.space]]. Names: Joseph Alsop. The column is "Facts about the Missile Balance", *New York Herald Tribune*, Sept. 25 (European edition, 6).'
     src:
       c: e42c5afb
       rows:
-        - 'w.bissell-reflections-of-a-cold 139: 1'
+        - 'w.bissell-reflections-of-a-cold 139: 3, 4'
         - 'w.aapd-1961 no. 376, 1508: 2'
+        - 'w.freedman-kennedys-wars 82: 3'
     tags: [name:alsop-joseph, a:polity:us, a:polity:ussr]
   - id: cal.1961-09-25.europe-and-the-alliance
     when: Sept. 25
@@ -30981,17 +31436,45 @@ entries:
     also: [defense-soviet-forces, soviet-union-u2]
     follows:
       - cal.1961-09-19.defense-2
-    c: 'Kennedy with Lemnitzer, Power, Taylor and Clifton. On Power''s proposal on intelligence, Taylor to see that Power and LeMay explain their difference, and Lemnitzer to study it for the Joint Chiefs, Power''s comments attached. Power: only a tenth of the Soviet Union usefully photographed and 20 ICBM pads found there, so there might be many times more, which Lemnitzer and Taylor dispute; resume U-2 flights. The danger of surprise greatest now and the coming year; if war is inevitable, strike first, presumably once the essential targets are found. Kennedy asks how much Moscow needs to know, and how long to launch. Power profoundly disagrees with the September estimate and is invited to put his views in writing.'
-    n: '[FRUS 1961–63, VIII, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v08/d44). The order: after [[cal.1961-09-19.defense-2]], [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) n.3 (the questions for the next day''s meeting). [[w.jackson-allen-welsh-dulles-vol-5]], 135 (the disagreement and the invitation to write). Made public: [[w.jackson-allen-welsh-dulles-vol-5]] (released by the CIA''s Historical Review Program, Apr. 29, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-vol-5]] (CIA Historical Staff, 1973). See [[cal.1961-09-19.defense-2]], [[cal.1961-09-21.defense-soviet-forces]]. Names: Kennedy, Lemnitzer, Power, Taylor, Clifton, LeMay. Check: Jackson gives September only and puts the disagreement with the September estimate, issued Sept. 21; whether this is Jackson''s conference.'
-    tags: [name:kennedy-john-f, name:power-thomas-s, name:lemnitzer-lyman-l, name:taylor-maxwell, name:clifton-chester-v-jr, name:lemay-curtis-e, a:polity:ussr, a:place:moscow]
+    c: 'Kennedy with Lemnitzer, Power, Taylor and Clifton. On Power''s proposal on intelligence, Taylor to see that Power and LeMay explain their difference, and Lemnitzer to study it for the Joint Chiefs, Power''s comments attached. Power: only a tenth of the Soviet Union usefully photographed and 20 ICBM pads found there, so there might be many times more, which Lemnitzer and Taylor dispute;{2} resume U-2 flights.{3} The danger of surprise greatest now and the coming year; if war is inevitable, strike first, presumably once the essential targets are found.{5}'
+    n: '[FRUS 1961–63, VIII, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v08/d44). The order: after [[cal.1961-09-19.defense-2]], [FRUS 1961–63, VIII, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v08/d43) n.3 (the questions for the next day''s meeting). [[w.freedman-kennedys-wars]], 99. Made public: [[w.jackson-allen-welsh-dulles-vol-5]] (released by the CIA''s Historical Review Program, Apr. 29, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-vol-5]] (CIA Historical Staff, 1973). See [[cal.1961-09-19.defense-2]], [[cal.1961-09-21.defense-soviet-forces]]. Names: Kennedy, Lemnitzer, Power, Taylor, Clifton, LeMay. Check: Jackson gives September only and puts the disagreement with the September estimate, issued Sept. 21; whether this is Jackson''s conference.'
+    src:
+      c: 474c650d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d44: 2, 3, 5'
+        - 'w.freedman-kennedys-wars 99: 3'
+    tags: [name:kennedy-john-f, name:power-thomas-s, name:lemnitzer-lyman-l, name:taylor-maxwell, name:clifton-chester-v-jr, name:lemay-curtis-e, a:polity:ussr]
     aliases: [cal.1961-09-20.defense-3]
+  - id: cal.1961-09-20.defense-5
+    when: Sept. 20
+    date: '1961-09-20'
+    place: washington
+    thread: defense
+    also: [defense-soviet-forces, soviet-union-u2]
+    part_of: cal.1961-09.defense-2
+    c: Kennedy asks how much Moscow needs to know, and how long to launch.{1} Power profoundly disagrees with the September estimate and is invited to put his views in writing.{2}
+    n: '[FRUS 1961–63, VIII, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v08/d44); [[w.jackson-allen-welsh-dulles-vol-5]], 135 (the disagreement and the invitation to write). Made public: [[w.jackson-allen-welsh-dulles-vol-5]] (released by the CIA''s Historical Review Program, Apr. 29, 1994). See [[cal.1961-09.defense-2]]. Names: Kennedy, Power.'
+    src:
+      c: 1ec3187f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d44: all'
+        - 'w.jackson-allen-welsh-dulles-vol-5 135: 2'
+    tags: [name:kennedy-john-f, name:power-thomas-s, a:place:moscow]
   - id: cal.1961-09-30.foreign-aid-2
     when: Sept. 30
     date: '1961-09-30'
     thread: foreign-aid
     also: [europe-and-the-alliance]
-    c: The OECD comes into force, and its Development Assistance Committee takes over the Development Assistance Group's work.
-    n: '[FRUS 1961–63, IX, doc. 101](https://history.state.gov/historicaldocuments/frus1961-63v09/d101) (n.5). [[w.ddf-1962]], I, no. 195, 678 n.2. [[w.ddf-1961]], I, no. 124, 322 n.2. Made public: FRUS 1961–63, IX (1995).'
+    c: The OECD comes into force, and its Development Assistance Committee takes over the Development Assistance Group's work.{1} It begins work in Paris, at the château de La Muette, succeeding the Organisation for European Economic Co-operation.{2}
+    n: '[FRUS 1961–63, IX, doc. 101](https://history.state.gov/historicaldocuments/frus1961-63v09/d101) (n.5). [[w.ddf-1962]], I, no. 195, 678 n.2. [[w.ddf-1961]], I, no. 124, 322 n.2. [[w.ddf-1961]], I, no. 139, 358 n.1. Made public: FRUS 1961–63, IX (1995).'
+    src:
+      c: 232f54ba
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d101: 1'
+        - 'w.ddf-1962 I, no. 195, 678 n.2: 1'
+        - 'w.ddf-1961 I, no. 124, 322 n.2: 1'
+        - 'w.ddf-1961 I, no. 139, 358 n.1: 2'
+    tags: [a:place:paris]
   - id: cal.1961-09-30.middle-east-syria
     when: Sept. 30
     date: '1961-09-30'
@@ -31251,8 +31734,16 @@ entries:
     place: washington
     thread: defense-abm
     also: [defense-missiles]
-    c: 'McNamara drafts to Kennedy, the Joint Chiefs concurring: fund Nike Zeus production support in fiscal 1963, for limited deployment from 1965, though it cannot shield soft targets from a large or sophisticated ICBM attack, and on technical grounds alone, as before, he would not recommend it; no city defense proposed is truly effective. For it: Soviet errors and limits, their uncertainty and diverted missiles, cover against lesser powers, accidents and treaty breaches, an answer to Soviet ABM claims, growth. It presupposes fallout shelters and risks false faith. Six defense centers, twelve batteries, six cities, about 39 million people, six years.'
-    n: '[FRUS 1961–63, VIII, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v08/d48) (the draft appendix to doc. 50; sections II–VI not printed, the program from n.2). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09.defense-abm]]. Names: McNamara, Kennedy.'
+    c: 'McNamara drafts to Kennedy, the Joint Chiefs concurring: fund Nike Zeus production support in fiscal 1963, for limited deployment from 1965, though it cannot shield soft targets from a large or sophisticated ICBM attack, and on technical grounds alone, as before, he would not recommend it;{2} no city defense proposed is truly effective. For it: Soviet errors and limits, their uncertainty and diverted missiles, cover against lesser powers, accidents and treaty breaches, an answer to Soviet ABM claims, growth. It presupposes fallout shelters and risks false faith. Six defense centers, twelve batteries, six cities, about 39 million people, six years.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VIII, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v08/d48) (the draft appendix to doc. 50; sections II–VI not printed, the program from n.2). [[w.freedman-kennedys-wars]], 100. Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09.defense-abm]]. Names: McNamara, Kennedy.'
+    src:
+      c: 741a8725
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d48: 2, 3'
+        - 'w.freedman-kennedys-wars 100: 2'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f, a:polity:ussr]
     aliases: [cal.1961-09-30.defense-abm-2]
   - id: cal.1961-09-30.middle-east-syria-3
@@ -32101,6 +32592,42 @@ entries:
     c: Barbara Powers's mother, brother and sister have her legally declared incompetent and committed to a psychiatric clinic in Atlanta, under Dr. Corbett Thigpen, author of *The Three Faces of Eve*. Her mother and sister write Powers at Vladimir that it "pained" them to report it; he writes in his diary that he grows "more and more afraid of what the future holds for me."
     n: '[[w.beschloss-mayday]], 345. To check: Houston interview; Barbara Powers, *Spy Wife*, 124–27; Powers, *Operation Overflight*, 266–68, 276 (cited by [[w.beschloss-mayday]], 345, n.). Names: Barbara Powers, Thigpen, Powers. Check: the days.'
     tags: [name:barbara-powers, name:corbett-thigpen, name:powers-francis-gary, a:place:atlanta, a:place:vladimir]
+  - id: cal.1961-09.defense-3
+    when: Sept.
+    date: 1961-09
+    thread: defense
+    c: The Air Force, irate with its RAND analysts in government, issues a directive barring RAND from contracting with other government agencies without Air Force approval; it is quashed with support from McNamara's office.
+    n: '[[w.freedman-kennedys-wars]], 46. To check: Jardini, "Out of the Blue Yonder," 5–6; NHP/Berlin, 202 (cited by [[w.freedman-kennedys-wars]], 427 n.3). Names: McNamara. Check: the day of the directive and of its quashing.'
+    tags: [name:mcnamara-robert-s]
+  - id: cal.1961-09.defense-4
+    when: Sept.
+    date: 1961-09
+    thread: defense
+    c: LeMay is cross that White House staff are meddling in Strategic Air Command business; Kaysen is nervous that military planners might take up his exercise too enthusiastically. As Kaufmann later notes, a 90 percent chance of success left a 10 percent chance that "it would all go haywire."
+    n: '[[w.freedman-kennedys-wars]], 100. To check: Kaplan, *The Wizards of Armageddon*, 209–30; Herken, *Counsels of War*, 160 (cited by [[w.freedman-kennedys-wars]], 434 n.27). Names: LeMay, Kaysen, Kaufmann.'
+    tags: [name:lemay-curtis-e, name:kaysen-carl, name:william-kaufmann]
+  - id: cal.1961-09.berlin-and-vienna-16
+    when: Sept.
+    date: 1961-09
+    thread: berlin-and-vienna
+    also: [defense]
+    c: 'Out of a talk between Schelling and Walt Rostow in July, Schelling and Alan Ferguson run games on Berlin for senior military and civilian officials: communication proves far harder than assumed, time for diplomacy short and a large war extraordinarily hard to start; by Ferguson, "our inability to get a fight started" is the most striking result.'
+    n: '[[w.freedman-kennedys-wars]], 101. To check: Schelling, "Berlin Decision Exercise," July 19, 1961, RAND Archive; NSA/Berlin, 2946 (cited by [[w.freedman-kennedys-wars]], 435 n.30). Names: Schelling, Rostow, Ferguson.'
+    tags: [name:schelling-thomas-c, name:rostow-walt-w, name:alan-ferguson, ok:fields-place, a:place:berlin]
+  - id: cal.1961-09.testing-7
+    when: Sept.
+    date: 1961-09
+    thread: testing
+    c: 'Kennedy, with little hope of third-world opinion after the lame response to the Berlin Wall: "I don''t hear of any windows being broken because of the Soviet decision."'
+    n: '[[w.freedman-kennedys-wars]], 81. To check: Beschloss, *The Crisis Years*, 307; Reeves, *President Kennedy*, 227 (cited by [[w.freedman-kennedys-wars]], 431 n.9). Names: Kennedy.'
+    tags: [name:kennedy-john-f, ok:fields-place, a:place:berlin, a:polity:ussr]
+  - id: cal.1961-09.vietnam-3
+    when: Sept.
+    date: 1961-09
+    thread: vietnam
+    c: 'After a summer of generally optimistic reports from Saigon, Diệm''s forces seeming to hold their own, the situation begins to deteriorate: Viet Cong actions, some close to Saigon, alarm Washington.'
+    n: '[[w.freedman-kennedys-wars]], 322. Names: Ngô Đình Diệm.'
+    tags: [name:ngo-dinh-diem, ok:fields-at, ok:fields-place, a:place:saigon, a:place:washington]
   - id: cal.1961-09.civil-rights-organizations
     when: Sept.
     date: 1961-09

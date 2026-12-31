@@ -238,13 +238,17 @@ entries:
     thread: testing
     follows:
       - cal.1961-11-22.testing-2
-    c: 'NSAM 116: Kennedy approves Seaborg''s 27 atmospheric tests for preparations, the list to be reviewed to cut the number of tests, the length of the series and the fallout; he reserves judgment on resuming them.{1} The instructions, signed by McGeorge Bundy, also direct talks with the British on Christmas Island, a Nevada study, a Rusk subcommittee to explain resumption and wider underground testing.{2}'
-    n: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
+    c: 'NSAM 116: Kennedy approves Seaborg''s 27 atmospheric tests for preparations, the list to be reviewed to cut the number of tests, the length of the series and the fallout;{3} he reserves judgment on resuming them.{4} The instructions, signed by McGeorge Bundy, also direct talks with the British on Christmas Island, a Nevada study, a Rusk subcommittee to explain resumption and wider underground testing.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). [[w.freedman-kennedys-wars]], 84. Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
     src:
       c: 3ab20b26
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d133: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d105: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d133: 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d105: 3, 4, 2'
+        - 'w.freedman-kennedys-wars 84: 3'
     tags: [name:kennedy-john-f, name:seaborg-glenn-t, name:bundy-mcgeorge, name:rusk-dean, a:place:christmas-island, a:place:nevada]
     aliases: [cal.1961-12-01.testing-7]
   - id: cal.1961-12-01.testing-2
@@ -711,6 +715,13 @@ entries:
     c: '*Life*''s editorial, "Crackpots: How They Help Communism," repeats the President''s Seattle speech against the radical right.'
     n: '[[w.perlstein-before-the-storm]], 152. See [[cal.1961-11-16.right-and-the-military]]. Names: Kennedy.'
     tags: [name:kennedy-john-f, ok:fields-place, a:place:seattle]
+  - id: cal.1961-12-01.europe-and-the-alliance-5
+    when: Dec. 1
+    date: '1961-12-01'
+    thread: europe-and-the-alliance
+    c: 'Rusk and McNamara, asked by Kennedy for a joint response to Norstad, urge him to insist on graduated response: it may not be possible to give the Soviets time to reconsider stage by stage, "but to the degree that it is possible, this is what we must do." Kennedy sends Norstad their paper "for his guidance."'
+    n: '[[w.freedman-kennedys-wars]], 106–07. To check: Rusk and McNamara, memorandum, Dec. 5, 1961; Taylor to Kennedy, Dec. 4, 1961, NSA/Berlin, 240; Kennedy to Norstad, Dec. 5, 1961, NSA/Berlin, 242 (cited by [[w.freedman-kennedys-wars]], 436 n.50). Names: Rusk, McNamara, Kennedy, Norstad. Check: the day of their answer, which the book''s note dates Dec. 5.'
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:kennedy-john-f, name:norstad-lauris, a:polity:ussr]
   - id: cal.1961-12-02.cuba
     when: Dec. 2
     date: '1961-12-02'
@@ -1685,6 +1696,15 @@ entries:
     c: 'Eisenhower to Walter Cronkite: "Those who take the extreme positions in American political and economic life are always wrong."'
     n: '[[w.perlstein-before-the-storm]], 152 (*Newsweek*, Dec. 4, 1961, by the note). Names: Eisenhower, Cronkite. Check: the day.'
     tags: [name:eisenhower-dwight-d, name:cronkite-walter]
+  - id: cal.1961-12-04.berlin-and-vienna-2
+    when: Dec. 4
+    date: '1961-12-04'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Forster notes that Grewe, on Carstens's instruction, raised Berlin's relation to the Federal Republic in the ambassadorial group, where the allies showed clearly they will not depart from their settled view that Berlin is not part of it.
+    n: '[[w.aapd-1961]], no. 445, 1773 n.7. Made public: [[w.aapd-1961]] (2018). Names: Forster, Grewe, Carstens. Check: the place; the day of the discussion.'
+    tags: [name:hermann-w-forster, name:grewe-wilhelm, name:carstens-karl, a:place:berlin, a:polity:de]
   - id: cal.1961-12-05.alabama-al
     when: Dec. 5
     date: '1961-12-05'
@@ -2043,7 +2063,7 @@ entries:
     date: '1961-12-05'
     place: washington
     thread: defense
-    c: 'McGhee circulates to the Under Secretary and most Assistant Secretaries the Policy Planning Council''s draft "Basic National Security Policy", a fresh statement rather than a revision of NSC 5906/1, its theme a "community of free nations"; preliminary comments due Dec. 15; he proposes discussing its concept at the Secretary''s Policy Planning meeting Dec. 12. Its parts: the objective and less developed countries; direct and indirect aggression; other military help and conflicts; military programs; arms control; the Atlantic community; partnership with Europe; ties among free nations; the Soviet Union; the satellites; Communist China; ideology.'
+    c: McGhee circulates to the Under Secretary and most Assistant Secretaries the Policy Planning Council's draft "Basic National Security Policy", a fresh statement rather than a revision of NSC 5906/1, its theme a "community of free nations"; preliminary comments due Dec. 15; he proposes discussing its concept at the Secretary's Policy Planning meeting Dec. 12. It also takes up the objective and less developed countries; direct and indirect aggression; other military help and conflicts; military programs; arms control; the Atlantic community; partnership with Europe; ties among free nations; the Soviet Union; the satellites; Communist China; ideology.
     n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d248) (85 pages; a major effort of the whole Council in recent months, McGhee writes, needing many changes of detail); [FRUS 1961–63, VIII, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v08/d62) (the summary printed there; the complete paper 78 pages). Made public: FRUS 1961–63, VIII (1996), in part; the whole, VII–IX, microfiche supplement (1997). Names: McGhee. Check: the place, taken from the government.'
     tags: [name:mcghee-george-c, a:polity:ussr, a:polity:prc]
   - id: cal.1961-12-05.foreign-aid
@@ -6552,10 +6572,10 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [berlin-and-vienna]
-    c: 'Paris, the NATO ministers.{1} Rusk and McNamara brief the allies on intelligence and strategy, by Rusk''s report to Kennedy "unprecedented in NATO experience."{2} Couve de Murville, by Rusk''s account, holds out against "negotiations" in the communiqué: "One does not telephone President de Gaulle."{3} McNamara holds that most nuclear weapons to defeat the Soviet forces and, if need be, destroy the Soviet Union must lie outside Europe, only tactical ones in Europe, none with a general-war task apart from those, and pledges to keep a tactical capacity in NATO forces. Strauss asks that the stationing of medium-range missiles be studied, and it is agreed.{4} McNamara, comparing forces in Central Europe, points to the nuclear forces that back the conventional units; Rusk calls a multilateral force an "extraordinarily complex" matter.{5}'
-    n: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+    c: 'Paris, the NATO ministers.{1} Rusk and McNamara brief the allies on intelligence and strategy, by Rusk''s report to Kennedy "unprecedented in NATO experience."{2} Couve de Murville, by Rusk''s account, holds out against "negotiations" in the communiqué: "One does not telephone President de Gaulle."{3} McNamara, comparing forces in Central Europe, points to the nuclear forces that back the conventional units; Rusk calls a multilateral force an "extraordinarily complex" matter.{5}'
+    n: '[FRUS 1961–63, XIII, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v13/d120). [FRUS 1961–63, XIII, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v13/d119). [FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723; [[w.aapd-1961]], no. 164, 739 n.20. [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle.'
     src:
-      c: 5c5d9e4c
+      c: 0c5f4d01
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
         - 'w.rusk-as-i-saw-it-1990 226: 3'
@@ -6565,14 +6585,29 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
         - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
-        - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
         - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
         - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
         - 'w.aapd-1961 no. 164, 739 n.20: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d119: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d120: 2'
-        - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: 1, 2, 3, 4, 5'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:couve-de-murville-maurice, name:de-gaulle-charles, name:strauss-franz-josef, a:place:paris, a:polity:ussr]
+        - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: 1, 2, 3, 5'
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:couve-de-murville-maurice, name:de-gaulle-charles, a:place:paris]
+  - id: cal.1961-12-13.europe-and-the-alliance-3
+    when: Dec. 13–15
+    date: '1961-12-13'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    part_of: cal.1961-12-13.europe-and-the-alliance
+    c: McNamara holds to the NATO ministers that most nuclear weapons to defeat the Soviet forces and, if need be, destroy the Soviet Union must lie outside Europe, only tactical ones in Europe, none with a general-war task apart from those, and pledges to keep a tactical capacity in NATO forces.{1} Strauss asks that the stationing of medium-range missiles be studied, and it is agreed.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17; [[w.akten-zur-auswartigen-politik]], no. 61, 300 n.62; [[w.freedman-kennedys-wars]], 107. See [[cal.1961-12-13.europe-and-the-alliance]]. Names: McNamara, Strauss.'
+    src:
+      c: 624bbe36
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: all'
+        - 'w.akten-zur-auswartigen-politik no. 61, 300 n.62: all'
+        - 'w.freedman-kennedys-wars 107: 1'
+    tags: [name:mcnamara-robert-s, name:strauss-franz-josef, a:polity:ussr]
   - id: cal.1961-12-13.china-leadership
     when: Dec. 13
     date: '1961-12-13'
@@ -8012,8 +8047,18 @@ entries:
     follows:
       - cal.1961-12-14.cuba-3
     part_of: cal.1961-12-14.cuba
-    c: 'Amory: a very long-range problem; no authoritarian regime of the century overthrown by uprising from within without support. Cabell agrees, warns that Lansdale often promises more than CIA can do and none must commit the Agency to what it cannot; McCone agrees and orders careful records of actions directed, taken or refused. Amory asks review of using Guantánamo as a base (Castro trying to expel the U.S. would force a new policy) and suggests the Stevens brothers for small-boat infiltration; McCone concurs.'
-    n: '[FRUS 1961–63, X, doc. 283](https://history.state.gov/historicaldocuments/frus1961-63v10/d283). Made public: FRUS 1961–63, X (1997). Names: Amory, Cabell, Lansdale, McCone, Castro.'
+    c: 'Amory: a very long-range problem; no authoritarian regime of the century overthrown by uprising from within without support.{2} Cabell agrees, warns that Lansdale often promises more than CIA can do and none must commit the Agency to what it cannot;{4} McCone agrees and orders careful records of actions directed, taken or refused. Amory asks review of using Guantánamo as a base (Castro trying to expel the U.S. would force a new policy) and suggests the Stevens brothers for small-boat infiltration; McCone concurs.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[FRUS 1961–63, X, doc. 283](https://history.state.gov/historicaldocuments/frus1961-63v10/d283). [[w.freedman-kennedys-wars]], 156. Made public: FRUS 1961–63, X (1997). Names: Amory, Cabell, Lansdale, McCone, Castro.'
+    src:
+      c: '33551352'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d283: 2, 4, 5'
+        - 'w.freedman-kennedys-wars 156: 2, 4'
     tags: [name:amory-robert-jr, name:cabell-charles-p, name:lansdale-edward-g, name:mccone-john-a, name:castro-ruz-fidel, a:place:guantanamo]
   - id: cal.1961-12-14.cuba-5
     when: Dec. 14
@@ -9025,7 +9070,7 @@ entries:
     date: '1961-12-16'
     thread: latin-america-venezuela
     c: Kennedy in Caracas and Bogotá.{1} At Caracas more than 4,000 political suspects are jailed for the visit and 20,000 troops face the crowds on the route from the airport; O'Donnell and Powers carry revolvers at his side.{2} At Bogotá at least 500,000.{3}
-    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.reeves-president-kennedy]], 267–68; [[w.goodwin-remembering-america]], 214 (Kennedy asks Goodwin by telephone whether to go despite the Secret Service: "I think the trip will be a triumph"; Goodwin drafts all his speeches for Venezuela and Colombia; at the Caracas airport: "Listen, Dick, if this doesn''t work out, you''d better keep on going south"; at Bogotá at least 500,000); [[w.salinger-with-kennedy]], 167–68 (Caracas: Pérez, the Venezuelan security chief, jails more than four thousand political suspects for the visit and lines the route from the airport with twenty thousand troops; O''Donnell and Powers armed at the President''s side; a Navy communications ship offshore; not Bogotá); [[w.salinger-with-kennedy]], 167; [[w.goodwin-remembering-america]], 214; [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 349. [[w.nixon-six-crises]], 223 n.3 (Caracas: Communists rounded up and their offices shut beforehand; 35,000 troops on the route). See [[cal.1961-03-13.latin-america]]. Names: O''Donnell, Powers.'
+    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.reeves-president-kennedy]], 267–68; [[w.goodwin-remembering-america]], 214 (Kennedy asks Goodwin by telephone whether to go despite the Secret Service: "I think the trip will be a triumph"; Goodwin drafts all his speeches for Venezuela and Colombia; at the Caracas airport: "Listen, Dick, if this doesn''t work out, you''d better keep on going south"; at Bogotá at least 500,000); [[w.salinger-with-kennedy]], 167–68 (Caracas: Pérez, the Venezuelan security chief, jails more than four thousand political suspects for the visit and lines the route from the airport with twenty thousand troops; O''Donnell and Powers armed at the President''s side; a Navy communications ship offshore; not Bogotá); [[w.salinger-with-kennedy]], 167; [[w.goodwin-remembering-america]], 214; [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 349; [[w.freedman-kennedys-wars]], 229. [[w.nixon-six-crises]], 223 n.3 (Caracas: Communists rounded up and their offices shut beforehand; 35,000 troops on the route). See [[cal.1961-03-13.latin-america]]. Names: O''Donnell, Powers.'
     src:
       c: 9bf2fead
       rows:
@@ -9037,6 +9082,7 @@ entries:
         - 'w.goodwin-remembering-america 214: 1, 3'
         - 'w.hsca-final-report 27: 1, 2, 3'
         - 'w.beschloss-crisis-years 349: 1, 2, 3'
+        - 'w.freedman-kennedys-wars 229: 1'
     tags: [name:kennedy-john-f, name:odonnell-kenneth-p, name:powers-david-f, ok:note-substance, a:place:caracas, a:place:bogota]
     short: Kennedy in Caracas and Bogotá
     variants:
@@ -9050,7 +9096,7 @@ entries:
     place: honolulu
     thread: vietnam
     c: 'Honolulu.{1} McNamara''s first conference on Vietnam, nine hours, with Lemnitzer, Felt and men from Washington and Saigon;{2} one a month to follow.{3} "Money is no object";{4} the one restriction "that combat troops will not be introduced."{5} Results to show in thirty days.{6} On Diệm: "we are stuck with him and must make the best of it."{7} With them William Bundy, Nolting and McGarr. An agenda, from Viet Cong operations to specific military measures, takes a sitting ending at 6:15 p.m.{8} McNamara''s principal statement besides.{9} Also: a smaller operation; the command question; Nolting on command.{11} A decision there calls for a defoliant operation plan, Felt says on Dec. 28.{12} McNamara suggests clearing a "test province", any the Vietnamese government accepts and resources can be had for. McGarr briefs him on preliminary plans for an operation in Zone D.{13}'
-    n: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
+    n: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3; [[w.freedman-kennedys-wars]], 334. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
     src:
       c: '95878082'
       rows:
@@ -9070,6 +9116,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d337: 11'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d343: 12'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d13: 13'
+        - 'w.freedman-kennedys-wars 334: 2, 7'
     tags: [name:mcnamara-robert-s, name:lemnitzer-lyman-l, name:felt-harry-d, name:ngo-dinh-diem, name:bundy-william, name:nolting-frederick-e-jr, name:mcgarr-lionel-c, a:place:honolulu, a:place:washington, a:place:saigon]
     time_range:
       - 1961-12-16T18:00Z
@@ -13152,14 +13199,18 @@ entries:
     when: Dec. 22
     date: '1961-12-22'
     thread: vietnam
-    c: Specialist James T. Davis killed in an ambush west of Saigon. Later counted the first American battle death.{1}
-    n: '[[w.reeves-president-kennedy]], 262 (Davis killed in the jungle; "He was the first"); [[w.schlesinger-robert-kennedy-and-his]], 706 ("Three days before Christmas, Specialist Fourth Class James Thomas Davis of Livingston, Tennessee, became the first American soldier to die in Vietnam"; not the ambush or the place of death). See [[cal.1961-01-28.vietnam]]. Names: Davis.'
+    c: Specialist James T. Davis killed in an ambush west of Saigon.{2} Later counted the first American battle death.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.reeves-president-kennedy]], 262 (Davis killed in the jungle; "He was the first"); [[w.schlesinger-robert-kennedy-and-his]], 706 ("Three days before Christmas, Specialist Fourth Class James Thomas Davis of Livingston, Tennessee, became the first American soldier to die in Vietnam"; not the ambush or the place of death); [[w.freedman-kennedys-wars]], 334. See [[cal.1961-01-28.vietnam]]. Names: Davis.'
     src:
       c: 38eb7e68
       rows:
-        - 'w.reeves-president-kennedy 262: 1'
-        - 'w.schlesinger-robert-kennedy-and-his 706: ?'
-    tags: [name:davis-james-t, place:saigon, a:place:saigon]
+        - 'w.reeves-president-kennedy 262: 2, 3'
+        - 'w.freedman-kennedys-wars 334: 3'
+        - 'w.schlesinger-robert-kennedy-and-his 706: 3'
+    tags: [name:davis-james-t, place:saigon, a:place:saigon, ok:fields-place]
   - id: cal.1961-12-22.congo
     when: Dec. 22
     date: '1961-12-22'
@@ -14970,8 +15021,16 @@ entries:
     date: '1961-12-27'
     place: saigon
     thread: vietnam-macv
-    c: 'McGarr to Lemnitzer: professionally and personally disappointed, having hoped for recognition of McGarr''s position. Dec. 16 showed frank reports have not told civilian policy makers the crux: they treat an unconventional war conventionally. Haste for big victories without matching political, economic and psychological advance forces unilateral military action, not permanent, counterproductive. Defeating insurgencies takes years; Thompson''s British mission puts it at five at least. Also: decision authority, terms of reference.'
-    n: '[FRUS 1961–63, I, doc. 341](https://history.state.gov/historicaldocuments/frus1961-63v01/d341). Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-23.vietnam-macv]]. See [[cal.1961-12-16.vietnam]]. Names: McGarr, Lemnitzer, Thompson.'
+    c: 'McGarr to Lemnitzer: professionally and personally disappointed, having hoped for recognition of McGarr''s position. Dec. 16 showed frank reports have not told civilian policy makers the crux: they treat an unconventional war conventionally. Haste for big victories without matching political, economic and psychological advance forces unilateral military action, not permanent, counterproductive.{2} Defeating insurgencies takes years; Thompson''s British mission puts it at five at least. Also: decision authority, terms of reference.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 341](https://history.state.gov/historicaldocuments/frus1961-63v01/d341). [[w.freedman-kennedys-wars]], 339. Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-23.vietnam-macv]]. See [[cal.1961-12-16.vietnam]]. Names: McGarr, Lemnitzer, Thompson.'
+    src:
+      c: '33106627'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d341: 2, 3'
+        - 'w.freedman-kennedys-wars 339: 2'
     tags: [name:mcgarr-lionel-c, name:lemnitzer-lyman-l, name:thompson-robert]
   - id: cal.1961-12-27.vietnam-macv-2
     when: Dec. 27
@@ -14987,8 +15046,16 @@ entries:
     date: '1961-12-27'
     place: palm-beach
     thread: vietnam-macv
-    c: 'McGeorge Bundy to Kennedy: McNamara seems to have no judgment of Harkins; an officer picked months ago for SEATO duty would be right for Vietnam only by luck. The Chiefs want four stars partly to relieve McGarr without embarrassment, which narrows the choice; Taylor, Pentagon civilians and McNamara say a new look needs men of 35 to 45. Kennedy or McNamara or both should talk with Harkins first; Stilwell and Wedemeyer, Walker, McGarr show the first choice matters. Taylor, on holiday nearby and reachable for a few minutes, not consulted.'
-    n: '[FRUS 1961–63, I, doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v01/d342). Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-22.vietnam-macv]]. See [[cal.1961-12-19.transition-and-staff]]. Names: McGeorge Bundy, Kennedy, McNamara, Harkins, McGarr, Taylor, Stilwell, Wedemeyer, Walker. Check: the heading''s "[Palm Beach]" is the editors''.'
+    c: 'McGeorge Bundy to Kennedy: McNamara seems to have no judgment of Harkins;{2} an officer picked months ago for SEATO duty would be right for Vietnam only by luck. The Chiefs want four stars partly to relieve McGarr without embarrassment, which narrows the choice; Taylor, Pentagon civilians and McNamara say a new look needs men of 35 to 45. Kennedy or McNamara or both should talk with Harkins first; Stilwell and Wedemeyer, Walker, McGarr show the first choice matters. Taylor, on holiday nearby and reachable for a few minutes, not consulted.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v01/d342). [[w.freedman-kennedys-wars]], 339. Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-22.vietnam-macv]]. See [[cal.1961-12-19.transition-and-staff]]. Names: McGeorge Bundy, Kennedy, McNamara, Harkins, McGarr, Taylor, Stilwell, Wedemeyer, Walker. Check: the heading''s "[Palm Beach]" is the editors''.'
+    src:
+      c: 60ebcb87
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d342: 2, 3'
+        - 'w.freedman-kennedys-wars 339: 2'
     tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:mcnamara-robert-s, name:harkins-paul-d, name:mcgarr-lionel-c, name:taylor-maxwell, name:joseph-w-stilwell, name:albert-c-wedemeyer, name:walton-h-walker]
   - id: cal.1961-12-27.west-new-guinea
     when: Dec. 27
@@ -15501,8 +15568,17 @@ entries:
     follows:
       - cal.1961-12-28.berlin-and-vienna-6
     part_of: cal.1961-12-28.berlin-and-vienna-3
-    c: Thompson to take up access first, where danger is greatest, ask how Gromyko sees it, and say the West will consider proposals if its position does not worsen, the burden on the Soviets; he may offer an international access authority, air access added as an improvement, with details of its draft charter of Nov. 30. Other questions depend on the access offered. State cites two recent intelligence reports of Soviet officials privately more favorable, one suggesting a corridor to a free West Berlin, one an access authority.
-    n: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
+    c: Thompson to take up access first, where danger is greatest, ask how Gromyko sees it, and say the West will consider proposals if its position does not worsen, the burden on the Soviets;{2} he may offer an international access authority, air access added as an improvement, with details of its draft charter of Nov. 30.{3} Other questions depend on the access offered. State cites two recent intelligence reports of Soviet officials privately more favorable, one suggesting a corridor to a free West Berlin, one an access authority.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. [[w.freedman-kennedys-wars]], 113. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
+    src:
+      c: 32b3cfb5
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d248: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 113: 3'
     tags: [name:gromyko-andrei, name:thompson-llewellyn-e, a:place:west-berlin]
   - id: cal.1961-12-28.south-asia-3
     when: Dec. 28
@@ -16090,8 +16166,16 @@ entries:
     follows:
       - cal.1961-12-29.testing-3
     part_of: cal.1961-12-29.testing
-    c: 'Schlesinger: Kennedy should keep his word that no air test would be for political reasons. Refusal need not be unpopular: Gallup now splits on air tests, 44 to 45, after 55 to 26 four months earlier.'
-    n: '[FRUS 1961–63, VII, doc. 113](https://history.state.gov/historicaldocuments/frus1961-63v07/d113) ("President saw" in hand). Made public: FRUS 1961–63, VII (1995). The order: after [[cal.1961-12-29.testing-3]], the order of the memorandum, FRUS 1961–63, VII, doc. 113. See [[cal.1961-12-29.testing]]. Names: Schlesinger, Kennedy.'
+    c: 'Schlesinger: Kennedy should keep his word that no air test would be for political reasons.{2} Refusal need not be unpopular: Gallup now splits on air tests, 44 to 45, after 55 to 26 four months earlier.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, VII, doc. 113](https://history.state.gov/historicaldocuments/frus1961-63v07/d113) ("President saw" in hand). [[w.freedman-kennedys-wars]], 84. Made public: FRUS 1961–63, VII (1995). The order: after [[cal.1961-12-29.testing-3]], the order of the memorandum, FRUS 1961–63, VII, doc. 113. See [[cal.1961-12-29.testing]]. Names: Schlesinger, Kennedy.'
+    src:
+      c: '62378931'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d113: 2, 3'
+        - 'w.freedman-kennedys-wars 84: 3'
     tags: [name:schlesinger-arthur-m-jr, name:kennedy-john-f]
   - id: cal.1961-12-29.congo-2
     when: Dec. 29
@@ -18198,6 +18282,37 @@ entries:
     c: At the year's end, report after report on the right. Harding College, Searcy, Ark., lends a hundred prints of its films a day to schools, *Communism on the Map* among them; schoolchildren are put through mock Communist takeovers; officials who fluoridate water get night telephone threats. H. L. Hunt's radio program, on 300 stations in 42 States, its host Dan Smoot reporting a plan, under an Alaska mental health act, for "the beginning of the American Siberia."
     n: '[[w.perlstein-before-the-storm]], 152. Names: Hunt, Smoot.'
     tags: [name:h-l-hunt, name:dan-smoot, state:ar, state:tx, ok:fields-place, a:place:alaska, a:place:siberia]
+  - id: cal.1961-12.europe-and-the-alliance-5
+    when: Dec.
+    date: 1961-12
+    place: paris
+    thread: europe-and-the-alliance
+    c: 'Norstad, meeting Rusk and McNamara in Paris and asked to whom he had an obligation, masks his anger in explaining "what NATO meant" and how he fitted in: "And I said, ''Well gentlemen, I think this ends the meeting.'' Whereupon I walked out and slammed the door."'
+    n: '[[w.freedman-kennedys-wars]], 107. To check: Pedlow, "Flexible Response before MC 14/3," 259 (cited by [[w.freedman-kennedys-wars]], 436 n.50). Names: Norstad, Rusk, McNamara.'
+    tags: [name:norstad-lauris, name:rusk-dean, name:mcnamara-robert-s, a:place:paris]
+  - id: cal.1961-12.china-2
+    when: Dec., late
+    date: 1961-12
+    at: after 1961-12-01
+    place: washington
+    thread: china
+    c: Harriman reshapes the Far East bureau, cowed by McCarthyism, with more innovative officials who favor flexibility. China's demands limit what can be done; his team explores food aid to better relations, without success.
+    n: '[[w.freedman-kennedys-wars]], 251. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Harriman.'
+    tags: [name:harriman-w-averell, a:polity:prc]
+  - id: cal.1961-12.vietnam-4
+    when: Dec.
+    date: 1961-12
+    thread: vietnam
+    c: Hilsman, sent by Kennedy from Honolulu to South Vietnam, watches aircraft and infantry attack a suspected Viet Cong force near Saigon; the Communists have gone and all the casualties are civilians. Hilsman meets Robert Thompson and finds their ideas agree.
+    n: '[[w.freedman-kennedys-wars]], 336. To check: Hilsman to Rusk, Nov. 16, 1961, FRUS 1961–63, I, 619–28 (cited by [[w.freedman-kennedys-wars]], 478 n.16). Names: Hilsman, Robert Thompson, Kennedy.'
+    tags: [name:hilsman-roger, name:thompson-robert, name:kennedy-john-f, ok:fields-place, a:place:honolulu, a:polity:rvn, a:place:saigon]
+  - id: cal.1961-12.vietnam-5
+    when: Dec.
+    date: 1961-12
+    thread: vietnam
+    c: Diệm, led by Taylor to expect American troops, is embarrassed and humiliated that none come; the Americans then lecture Diệm to broaden the government and reform before more aid. Diệm ignores the advice, wants more military support and less political interference, and grows more distrustful as coup talk revives in Saigon.
+    n: '[[w.freedman-kennedys-wars]], 334. Names: Ngô Đình Diệm, Taylor.'
+    tags: [name:ngo-dinh-diem, name:taylor-maxwell, ok:fields-place, a:place:saigon]
   - id: cal.1961-12.cuba-5
     when: Dec.
     date: 1961-12

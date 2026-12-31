@@ -34,18 +34,11 @@ How made: the pages above read; each unit the book dates after the span, a row. 
 
 | page | date | unit | ground |
 |---|---|---|---|
-| 421 | after 1969 | Nixon, "In later years," that he was lonely arguing for voting rights (Crowley, *Nixon in Winter*) | outside the span |
-| 421-423 | undated, later | judgments of Shogun, Gardner, Ambrose, Branch, Caro, Edwards and others on Eisenhower and civil rights | outside the span |
-| 423 | 1984 | Rovere on Eisenhower and Brown | outside the span |
 | 424 | 1969-2014 | the Moaneys after March 1969: John Moaney's nine more years with Mamie Eisenhower, Dolores Moaney till 1979, her death in 2014 | outside the span |
 | 446 | undated | Nixon's memoir reflection on his part in the 1958 campaign | outside the span |
-| 461 | 2013 | Keith Olson and John Sloan on Eisenhower's economic record | outside the span |
 | 474, 476 | about 1983 | Nixon's recollections of Bourguiba and Nasser "a quarter century later" | outside the span |
-| 480-481 | 1987-2013 | Plummer, White and Hunt on the Africa policy | outside the span |
 | 512 | after 1970 | Nixon reminisces that Latin Americans told him he had "cojones" | outside the span |
 | 513 | 1974 | Milton Eisenhower, *The President Is Calling* | outside the span |
-| 562 | 1995 | Salinger's *P.S.* on the Bay of Pigs | outside the span |
-| 566-570 | 2015 | the conclusion's judgments on Eisenhower and Nixon | outside the span |
 | 536-548 | 1959 | the acts of 1959 (the Khrushchev visit and after) | outside the span |
 | 431-447 | 1957-58 | the politics and Lebanon acts of 1958 | outside the span |
 | 446 | 1978 | Nixon, *RN*, 200, on the 1958 campaign | outside the span |
@@ -58,6 +51,8 @@ How made: the pages above read; each unit the book dates after the span, a row. 
 | 529 | early 1980s | Milton Eisenhower and Vladimir Toumanoff on Nixon drunk after the Moscow broadcast; aides' denials | outside the span |
 | 529 | 1986 | Beschloss, *Mayday*, on Milton Eisenhower's report | outside the span |
 | 532 | after 1970 | Daniel Schorr's memoirs on the Warsaw welcome | outside the span |
+
+Taken back in, Dec. 31, 2026 (the owner; C16, C31): later statements on matters within the span, passed over only for their date: 421 (Nixon in later years on voting rights), 421-23 (Shogan, Gardner, Ambrose, Branch, Caro, Rovere; Edwards), 461 (Olson, Sloan), 480-81 (Plummer, White, Hunt), 562 (Salinger), and from the conclusion 563-68 what bears on entries of the span. Patch: inbox/merged/2026-12-31-b18-apprentice-commentary.yaml. The rest of the conclusion repeats the book on 1952-59: passed over.
 
 ## Leads
 
