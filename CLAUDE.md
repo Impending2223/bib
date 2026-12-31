@@ -100,6 +100,7 @@ A deliberate exception to a `check` warning is tagged `ok:<rule>` on the entry (
 ## Guides (`notes/guide/`; read the one your task touches)
 
 - `reading.md`: the mechanics of the content rules: records, the press, *Renmin ribao*, Made public, citation forms, the claim map, witnesses, times and the day's order, people rows.
+- `a-run.md`: a run's tree, the commands, the forms of a reader's files. Every reader reads it whole. `./bib assign` writes every assignment (S12).
 - `reading-a-copy.md`: getting a source from the Drive whatever its size, finding the page, reading a scan. Read it before you fetch or cite any page.
 - `documents.md`: the template for citing a document (a memorandum, telegram, letter, minutes), printed in a volume or only named in a note.
 - `entries.md`: entry fields, glosses, spans, subentries, markup, house style, election results, places, Vietnamese names, characters, loose dates, thread statements.

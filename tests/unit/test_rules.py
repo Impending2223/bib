@@ -164,3 +164,19 @@ def test_newspapers_and_territory_rules_are_stamped_and_checked(tmp_path, capsys
     (tmp_path / "notes/guide/places.md").write_text("# Places\n\nParents (T7).\n")
     assert rules.check() == 1
     assert "T7 names no rule" in capsys.readouterr().out
+
+
+def test_a_form_kept_elsewhere_is_an_error(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    form = "## " + "Assignment (filled in by the session)\n\n- Sources: x\n"
+    for rel in ("tools/x/mine.py", "notes/guide/g.md", "rules/briefs/reader.md", "tools/bib/assign.py", "archive/old.md",
+                "tools/runs/r.md", "tools/x/reads.py"):
+        p = tmp_path / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        had = p.read_text() if p.exists() else ""
+        p.write_text(had + ('t = p.split("## " "Assignment")\n' if rel.endswith("reads.py") else form))
+    capsys.readouterr()
+    assert rules.check() == 1
+    errs = [ln for ln in capsys.readouterr().out.split("\n") if "has a form for an assignment" in ln]
+    assert [e.split(": ")[1] for e in errs] == ["tools/x/mine.py", "notes/guide/g.md"]

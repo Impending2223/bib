@@ -81,7 +81,7 @@ A guide (`notes/guide/*.md`) says how to carry out the rules. The session may ch
 
 There are four role briefs, and only four: reader, auditor, merger, job. Each is short, and each ends with its assignment form. A role brief changes when a rule changes, or when audits show the same fault in three or more runs (then the brief names the fault and the rule it breaks, in one line, in its list of common faults). It never states a scope or a list of kinds of event, and it never repeats a rule's text beyond rule C1, which reading briefs quote whole. A new role is added on the owner's word only.
 
-An assignment is written in the brief's form, with only the fields the form lists. It goes in the agent's prompt and in its patch's `by:` line. No brief file is written for a run, and no per-run instruction file is kept anywhere.
+`./bib assign` writes every assignment (S12).
 
 ## The queue
 
@@ -119,7 +119,7 @@ A design or proposal for the owner is one file in `work/proposals/`. When the ow
 | `work/proposals/` | 10 files |
 | each guide | 48 KB (a warning) |
 
-It also fails where: a file in `rules/` or `work/` is not in the map above; a rule's number or key is out of step (run `./bib rules stamp`); a file in `rules/` or `work/` has a hard-wrapped paragraph; an owner-words file is changed other than by appending; a queue item has no "Last worked" date. It warns on a queue item untouched for 21 days, and a question asked more than 30 days ago.
+It also fails where: a file in `rules/` or `work/` is not in the map above; a rule's number or key is out of step (run `./bib rules stamp`); a file in `rules/` or `work/` has a hard-wrapped paragraph; an owner-words file is changed other than by appending; a queue item has no "Last worked" date; a file outside `rules/briefs/` has a form for an assignment (`tools/bib/assign.py`, the archive and the records of past runs apart). It warns on a queue item untouched for 21 days, and a question asked more than 30 days ago.
 
 ## The failures this design guards against
 

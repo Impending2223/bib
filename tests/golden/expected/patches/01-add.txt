@@ -4,7 +4,9 @@ claimed cal.1961-04-30.cuba
 --- exit 0
 
 $ ./bib patch-check inbox/01-add-1.yaml
-== 01-add-1.yaml: 0 errors, 1 warnings
+== 01-add-1.yaml: 0 errors, 2 warnings
+  warn   1 entry rests on a page with a registered note and no record tied: tie the note's record to the words it is for (src: {id, row: 'via CARD PAGE n.N', on: ...}), or say in the book-check file that the note gives none (C30) [notes-untied]
+           cal.1961-04-30.cuba: w.reeves-president-kennedy 99 n.it-was-the-worst-experience-of
   warn   cal.1961-04-30.cuba: set place: hyannis-port (Hyannis Port in c), or tag ok:fields-place if Hyannis Port is not where the act was done (R25a; notes/guide/places.md) [fields-place]
 
 --- exit 0
