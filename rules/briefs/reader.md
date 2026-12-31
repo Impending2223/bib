@@ -7,7 +7,7 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 ## Read first
 
 1. `rules/content.md`, whole. It is the rule for everything you write.
-2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write.
+2. `rules/languages.md`: L1 and the sections it names. For newspapers, `rules/newspapers.md` (C11).
 3. `notes/guide/reading-a-copy.md`, before you fetch any copy.
 4. The sections of `notes/guide/reading.md` and `notes/guide/entries.md` your work touches, when it touches them.
 
