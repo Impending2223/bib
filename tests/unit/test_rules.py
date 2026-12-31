@@ -146,3 +146,21 @@ def test_no_languages_file_means_no_l_rules(tmp_path, capsys):
     rules.stamp()
     assert rules.parse_rules("L") == []
     assert rules.check() == 0
+
+
+def test_newspapers_and_territory_rules_are_stamped_and_checked(tmp_path, capsys):
+    _tree(tmp_path, CONTENT.replace("Points back to C1.", "Points back to C1; papers: N1; places: T1."))
+    (tmp_path / "rules/README.md").write_text(README.replace(
+        "| `rules/running.md` | rules |",
+        "| `rules/running.md` | rules |\n| `rules/newspapers.md` | rules |\n| `rules/territory.md` | rules |"))
+    (tmp_path / "rules/newspapers.md").write_text("# Papers\n\n**N1a [new]. New.** x.\n\n**N1 [new]. Cut.** See T1.\n")
+    (tmp_path / "rules/territory.md").write_text("# Places\n\n**T1 [new]. Sovereign.** See C1.\n")
+    (tmp_path / "notes/guide").mkdir(parents=True)
+    (tmp_path / "notes/guide/places.md").write_text("# Places\n\nParents (T1); a cut item (N1); table T12.1.\n")
+    rules.stamp()
+    assert "papers: N2; places: T1." in (tmp_path / "rules/content.md").read_text()
+    assert "(N2); table T12.1." in (tmp_path / "notes/guide/places.md").read_text()
+    assert rules.check() == 0
+    (tmp_path / "notes/guide/places.md").write_text("# Places\n\nParents (T7).\n")
+    assert rules.check() == 1
+    assert "T7 names no rule" in capsys.readouterr().out

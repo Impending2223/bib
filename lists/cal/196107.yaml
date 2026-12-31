@@ -247,6 +247,15 @@ entries:
     c: Lefkowitz calls the Democratic quarrel a "power struggle, with arrogant disregard of the public welfare."
     n: '[[w.cq-weekly-report]], July 28, 1961, 1317. Names: Lefkowitz.'
     tags: [name:lefkowitz-louis-j]
+  - id: cal.1961-07-06.albania
+    when: July 6
+    date: '1961-07-06'
+    place: tirana
+    thread: albania
+    also: [soviet-union, defense-soviet-forces]
+    c: Hoxha and Shehu write the Soviet Central Committee and government that the Soviet-owned, Albanian-manned submarines are Albania's, contrary to earlier announcements, and accuse Moscow of the "sabotage" of its defenses.
+    n: '[[w.luthi-sino-soviet-split]], 203. Made public: [[w.luthi-sino-soviet-split]], 203 (2008). To check: "Hoxha and Shehu to CPSU CC and the Minister Council of the Soviet Union," July 6, 1961, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch) DY 30/3591, 2–67 (cited by [[w.luthi-sino-soviet-split]], 203 n.73). Names: Hoxha, Shehu. Check: the place.'
+    tags: [name:enver-hoxha, name:mehmet-shehu, a:polity:al, a:place:moscow]
   - id: cal.1961-07-07.mayors
     when: July 7
     date: '1961-07-07'
@@ -2100,9 +2109,14 @@ entries:
     place: moscow
     thread: china-foreign
     also: [soviet-union]
-    c: Moscow 莫斯科, the Kremlin 克里姆林宫. Khrushchev gives a luncheon for Chen Yi 陈毅.
-    n: '[[w.chen-yi-nianpu]], 879–80. The words: 中午 (879–80). Made public: [[w.chen-yi-nianpu]], 879–80 (1995; marking not seen). Names: Khrushchev, Chen Yi.'
-    tags: [polity:prc, polity:ussr, name:chen-yi, name:khrushchev-nikita-s, a:place:moscow]
+    c: Moscow 莫斯科, the Kremlin 克里姆林宫. Khrushchev gives a luncheon for Chen Yi 陈毅.{1} In summer 1961 Khrushchev twice assures Chen, passing through Moscow between Beijing and the Geneva conference on Laos, of his wish to improve relations with China.{2}
+    n: '[[w.chen-yi-nianpu]], 879–80; [[w.luthi-sino-soviet-split]], 197–98. The words: 中午 (879–80). Made public: [[w.chen-yi-nianpu]], 879–80 (1995; marking not seen). Names: Khrushchev, Chen Yi.'
+    src:
+      c: a30e269b
+      rows:
+        - 'w.chen-yi-nianpu 879–80: 1'
+        - 'w.luthi-sino-soviet-split 197–98: 2'
+    tags: [polity:prc, polity:ussr, name:chen-yi, name:khrushchev-nikita-s, a:place:moscow, a:place:peking, a:place:geneva, a:polity:la, a:polity:prc]
     time_range:
       - 1961-07-05T09:00Z
       - 1961-07-05T11:00Z
@@ -11599,12 +11613,13 @@ entries:
     place: washington
     thread: china
     c: 'CIA paper, "The Signs of Chinese Communist Friendliness": Wang Bingnan, at the bilateral talks, has made "friendly gestures" at Geneva and Warsaw since Kennedy took office.'
-    n: '[[w.chang-friends-and-enemies]], 251. Made public: 1990 ([[w.chang-friends-and-enemies]], 251). To check: CIA, "The Signs of Chinese Communist Friendliness," July 17, 1961, Kennedy Papers, NSF, box 22, China-General 7/15/61–7/24/61 (cited by [[w.chang-friends-and-enemies]], 252 n.48b); Hilsman to McConaughy, July 7, 1961, NSF, box 22 (cited by [[w.chang-friends-and-enemies]], 252 n.48d); Bundy, no. 7, misc. papers for Hyannisport, July 21–23, 1961, NSF, box 318 (cited by [[w.chang-friends-and-enemies]], 252 n.48a). Check: whether the gestures are the paper''s matter; Chang gives the paper''s title and the gestures, not its text. Names: Wang Bingnan.'
+    n: '[[w.chang-friends-and-enemies]], 251; [[w.luthi-sino-soviet-split]], 248. Made public: 1990 ([[w.chang-friends-and-enemies]], 251). Check: [[w.luthi-sino-soviet-split]], 248 n.5, dates "The Signs of Chinese Communist Friendliness" June 17, 1961. To check: CIA, "The Signs of Chinese Communist Friendliness," July 17, 1961, Kennedy Papers, NSF, box 22, China-General 7/15/61–7/24/61 (cited by [[w.chang-friends-and-enemies]], 252 n.48b); Hilsman to McConaughy, July 7, 1961, NSF, box 22 (cited by [[w.chang-friends-and-enemies]], 252 n.48d); Bundy, no. 7, misc. papers for Hyannisport, July 21–23, 1961, NSF, box 318 (cited by [[w.chang-friends-and-enemies]], 252 n.48a). Check: whether the gestures are the paper''s matter; Chang gives the paper''s title and the gestures, not its text. Names: Wang Bingnan.'
     src:
       c: 9036c174
       rows:
         - 'w.chang-friends-and-enemies 251: all'
         - 'via x.1961-07-17.cia-signs-of-chinese-communist-friendliness: ?'
+        - 'w.luthi-sino-soviet-split 248: all'
     tags: [polity:us, vis:only:us, ok:fields-place, name:wang-bingnan, a:place:geneva, a:place:warsaw]
   - id: cal.1961-07-17.china-leadership-11
     when: July 17
@@ -17626,6 +17641,13 @@ entries:
     thread: vietnam
     c: 'The South Vietnamese army publishes a field command directive, "Concepts of Pacification Operations": psychological warfare, winning the people, civic action and civil-military coordination with military operations. Corps commanders are to send area plans built on it.'
     n: '[FRUS 1961–63, I, doc. 119](https://history.state.gov/historicaldocuments/frus1961-63v01/d119) (Nolting''s account; it "stems almost entirely from the MAAG ''Tactics and Techniques'' study"). Made public: FRUS 1961–63, I (1988). To check: "Concepts of Pacification Operations," July 21, 1961 (cited by FRUS 1961–63, I, doc. 119 n.6, not found). Check: the day of the call for corps plans.'
+  - id: cal.1961-07-21.press
+    when: July 21
+    date: '1961-07-21'
+    thread: press
+    c: Nixon writes that William Lawrence of the New York *Times* "never missed an opportunity to knife us during his career."
+    n: '[[w.gellman-campaign-of-the-century]], 227. To check: Nixon to Zweng, July 21, 1961 (cited by [[w.gellman-campaign-of-the-century]], 227 n.43). See [[cal.1960.press-and-broadcasting-13]]. Names: Nixon, Lawrence.'
+    tags: [name:nixon-richard-m, name:william-h-lawrence, ok:fields-place, a:place:new-york-city]
   - id: cal.1961-07-22.berlin-and-vienna
     when: July 22
     date: '1961-07-22'
@@ -25508,7 +25530,7 @@ entries:
     thread: soviet-union-leadership
     also: [soviet-union]
     c: The draft of the new Party Program is published for discussion by the party and the country.
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 991–92 n.2 of no. 238 (the editors).'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 991–92 n.2 of no. 238 (the editors). [[w.luthi-sino-soviet-split]], 205 (the draft).'
   - id: cal.1961-07-30.latin-america-brazil
     when: July 30–Aug. 4
     date: '1961-07-30'
@@ -26746,18 +26768,16 @@ entries:
     thread: press
     also: [elections-1960]
     c: White's *The Making of the President 1960* is published and stands first on the *New York Times* best-seller list for many weeks; James MacGregor Burns writes in the *Times Book Review* that no book he knows has caught "the heartbeat of a campaign" so strikingly. White puts forty to fifty of the best newsmen on the campaign and says the press became Kennedy's friends.{1} White writes that Nixon, "above all a friend seeker, almost pathetic in his eagerness to be liked," had "great capacity for self-pity" and a "bitter, impulsive reflex" when rebuffed, and that the press's hostility to him was largely his own fault.{2}
-    n: '[[w.gellman-campaign-of-the-century]], xii, xiv–xv. Names: White, Burns, Kennedy, Nixon. Gellman, xii, puts the Pulitzer Prize in 1962.'
+    n: '[[w.gellman-campaign-of-the-century]], xii, xiv–xv. To check: New York Times Book Review, July 9, 1961 (cited by [[w.gellman-campaign-of-the-century]], xii n.13a); [[w.white-making-of-the-president]] (cited by [[w.gellman-campaign-of-the-century]], xii n.13b); [[w.klein-making-it-perfectly-clear]] (cited by [[w.gellman-campaign-of-the-century]], xv n.26b); Lawrence, Six Presidents (cited by [[w.gellman-campaign-of-the-century]], xv n.26c); [[w.bradlee-conversations-with-kennedy]] (cited by [[w.gellman-campaign-of-the-century]], xv n.26d); Baker, Good Times (cited by [[w.gellman-campaign-of-the-century]], xv n.26e); Roberts, First Rough Draft (cited by [[w.gellman-campaign-of-the-century]], xv n.26f); [[w.donaldson-first-modern-campaign]] (cited by [[w.gellman-campaign-of-the-century]], xv n.26g); White, In Search of History (cited by [[w.gellman-campaign-of-the-century]], xiv n.20b). Names: White, Burns, Kennedy, Nixon. Gellman, xii, puts the Pulitzer Prize in 1962.'
     src:
-      c: 7ed20cbc
+      c: 341042cf
       rows:
         - 'w.gellman-campaign-of-the-century xii, xiv–xv: 1, 2'
     gloss:
       title: Commentary
       text:
-        - White, in memoirs fifteen years later, had conceived the book "as a novel" before drafting it; his liking for Kennedy grew to hero worship, and he disliked Nixon from their first meeting but found him "essential" as "the villain" ([[w.gellman-campaign-of-the-century]], 309).
         - 'Reston, foreword to a 1988 edition: "the best account we have" of American presidential elections; Dallek, foreword of 2009: its "greatest weakness" is the romantic picture of Kennedy as "a kind of knight in shining armor" ([[w.gellman-campaign-of-the-century]], 309–10).'
         - 'Rorabaugh (2009) rejects White''s "virtuous white knight" and "dark and sinister" Nixon; Kallina (2010): "rediscover the realities of John F. Kennedy''s close victory" ([[w.gellman-campaign-of-the-century]], 311).'
-        - 'Gellman (2021): the book "sold more than four million copies; it is still in print" ([[w.gellman-campaign-of-the-century]], xii).'
     tags: [name:white-theodore-h, name:james-macgregor-burns, name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1961-07.press-and-broadcasting-3
     when: July
@@ -27857,6 +27877,28 @@ entries:
     c: Marvin Makinen, 23, an American student in Berlin, arrested in the Soviet Union.
     n: '[FRUS 1961–63, V, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v05/d141). Made public: FRUS 1961–63, V (1998). Names: Makinen.'
     tags: [name:marvin-makinen, ok:fields-place, a:place:berlin, a:polity:ussr]
+  - id: cal.1961-07.broadcasting
+    when: July
+    date: 1961-07
+    thread: broadcasting
+    part_of: cal.1961-07.press-and-broadcasting-2
+    c: 'Theodore White writes in *The Making of the President 1960* that it is now possible for the first time to answer a foreign visitor''s question what Americans do in the evening: "they watch television."'
+    n: '[[w.farrell-richard-nixon]], 283. To check: [[w.white-making-of-the-president]] (cited by [[w.farrell-richard-nixon]], 283). Names: White. Check: the page of White''s book.'
+    tags: [name:white-theodore-h, ok:fields-time]
+  - id: cal.1961-07.press
+    when: July
+    date: 1961-07
+    thread: press
+    part_of: cal.1961-07.press-and-broadcasting-2
+    c: By his memoirs White has conceived the book "as a novel" before drafting it; his liking for Kennedy grows to hero worship, and he dislikes Nixon from their first meeting but finds him "essential" as "the villain." The book goes on to sell more than four million copies.
+    n: '[[w.gellman-campaign-of-the-century]], 309, xii. Names: White, Kennedy, Nixon.'
+    src:
+      c: 4d4eba99
+      rows:
+        - 'w.gellman-campaign-of-the-century 309, xii: all'
+        - 'via x.undated.white-in-search-of-history: A, B'
+        - 'via x.1961-07-09.new-york-times-book-review-july-9-1961: C'
+    tags: [name:white-theodore-h]
   - id: cal.1961-07.soviet-union-3
     when: July, late
     date: 1961-07
@@ -27995,6 +28037,15 @@ entries:
     c: Moscow. Ulbricht suggests blocking the air lanes, which fly out hundreds of refugees a day; Khrushchev refuses, as it might provoke war. Asked again about closing the border, he tells Ulbricht to wait for the Warsaw Pact leaders' meeting on Thursday, set at Ulbricht's request.
     n: '[[w.beschloss-crisis-years]], 266–67. To check: Jan Sejna; [[w.wyden-wall]], 85–90 (cited by [[w.beschloss-crisis-years]], 266–67). Names: Ulbricht, Khrushchev. Check: the day; the line elsewhere in the calendar follows other records (Aug. 3).'
     tags: [name:ulbricht-walter, name:khrushchev-nikita-s, a:place:moscow]
+  - id: cal.1961-07.china-moscow
+    when: July, late
+    date: 1961-07
+    at: before 1961-07-30
+    thread: china-moscow
+    also: [soviet-union]
+    c: Mao gets the CPSU's draft program seven days before it is published and is not pleased; the Chinese party says nothing of it in public for two months, to the CPSU's irritation.
+    n: '[[w.luthi-sino-soviet-split]], 206. Made public: [[w.luthi-sino-soviet-split]], 206 (2008). To check: "Record of Conversation with Peng Zhen," July 24, 1961, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF) f. 0100, op. 54, d. 8, ll. 156–63 (cited by [[w.luthi-sino-soviet-split]], 206 n.96, n.97). Names: Mao Zedong. Check: the day.'
+    tags: [name:mao-zedong]
   - id: cal.1961-07.latin-america-honduras
     when: July
     date: 1961-07
