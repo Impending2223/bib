@@ -764,7 +764,6 @@ entries:
         - 'w.witcover-white-knight 119: 1, 2, 3, 4, 5'
         - 'w.ambrose-nixon vol. 2, 50: 1, 2, 3, 4, 5'
         - 'w.black-richard-m-nixon 464: ?'
-        - 'via w.ambrose-nixon II, 51 n.28: 2, 4'
         - 'w.wicker-one-of-us 274: ?'
     tags: [primary:1964-06-02, name:goldwater-barry-m, name:rockefeller-nelson, ok:note-substance, a:place:california, a:place:south-dakota, a:place:los-angeles, a:place:san-diego]
     variants:
@@ -5809,7 +5808,6 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 85–86: all'
         - 'w.ambrose-nixon vol. 2, 51: all'
-        - 'via w.ambrose-nixon II, 51 n.28: D, E'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, name:johnson-lyndon-b, city:detroit, a:place:detroit, a:place:michigan]
   - id: cal.1964-06-07.elections-1964-scranton-2
     when: June 7
@@ -6019,6 +6017,13 @@ entries:
     c: 'Cleveland. Scranton''s aides complain that a Goldwater candidacy would give Pennsylvania to the Democrats; Kleindienst: "And who needs Pennsylvania?" Other Goldwater men tell the Senator to drop Scranton for Vice President and take someone like Miller.'
     n: '[[w.novak-agony-of-the-g]], 434–35. Names: Kleindienst, Scranton, Goldwater, Miller.'
     tags: [name:kleindienst-richard-g, name:scranton-william-w, name:goldwater-barry-m, name:miller-william-e, state:pa, a:place:cleveland, a:place:pennsylvania]
+  - id: cal.1964.elections-1964-4
+    when: By June 7
+    date: '1964-06-07'
+    thread: elections-1964
+    c: McWhorter, of American Telephone and Telegraph, and Unger, who left his Cincinnati law firm in the spring to help Nixon, count Republican delegate strength and report to Nixon that Goldwater has a lock on the nomination.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 85. Check: the day. Names: McWhorter, Unger, Nixon, Goldwater.'
+    tags: [name:charlie-mcwhorter, name:unger-sherman-e, name:nixon-richard-m, name:goldwater-barry-m, a:place:cincinnati]
   - id: cal.1964-06-08.laos
     when: June 8
     date: '1964-06-08'
@@ -7883,7 +7888,6 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 93: all'
         - 'w.ambrose-nixon vol. 2, 51: all'
-        - 'via w.ambrose-nixon II, 52 n.30: D'
     tags: [name:nixon-richard-m, name:romney-george-w, name:whitaker-john-c, city:baltimore, a:place:baltimore, a:place:london]
   - id: cal.1964-06-09.elections-1964-scranton-5
     when: June 9
@@ -23143,7 +23147,6 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 95–96: 3, 4, 5, 2'
         - 'w.ambrose-nixon vol. 2, 51: 3, 4, 5, 2'
         - 'w.ambrose-nixon vol. 2, 52: 3, 4, 5, 2'
-        - 'via w.ambrose-nixon II, 52 n.31: 4'
         - 'w.wicker-one-of-us 275: 2'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, a:place:montauk, name:unger-sherman-e, name:finch-robert-h, name:miller-william-e]
   - id: cal.1964-06.cyprus
@@ -25001,9 +25004,16 @@ entries:
     place: california
     thread: california
     also: [open-housing]
-    c: California. The initiative given its ballot number, civil rights, labor, religious and Democratic activists and officials form Californians against Proposition 14 (CAP 14). Richard Kline leaves the Department of Motor Vehicles to run it, Max Mont coordinates the south, Lucien Haas the press, Marvin Holden the money; William Becker follows its progress for Brown.
-    n: '[[w.hosang-racial-propositions]], 74. Names: Kline, Mont, Haas, Holden, Becker, Brown.'
+    c: California. The initiative given its ballot number, civil rights, labor, religious and Democratic activists and officials form Californians against Proposition 14 (CAP 14). Richard Kline leaves the Department of Motor Vehicles to run it, Max Mont coordinates the south, Lucien Haas the press, Marvin Holden the money; William Becker follows its progress for Brown.{1} Brown, making its defeat a first priority for November, sends leading officials of his administration into the campaign and names a commission of prominent officials to lend their names against it.{2}
+    n: '[[w.hosang-racial-propositions]], 74; [[w.hosang-racial-propositions]], 74, 74 n.91. Names: Kline, Mont, Haas, Holden, Becker, Brown.'
+    src:
+      c: 1448483d
+      rows:
+        - 'w.hosang-racial-propositions 74: 1'
+        - 'w.hosang-racial-propositions 74, 74 n.91: 2'
+        - 'via x.undated.casstevens-politics-housing: 1, 2'
     tags: [name:richard-kline, name:max-mont, name:lucien-haas, name:marvin-holden, name:william-becker, name:brown-edmund-g, state:ca, a:place:california]
+    aliases: [cal.1964.california-4]
   - id: cal.1964-06.elections-1964-scranton-6
     when: June, last two weeks
     date: 1964-06
@@ -25180,6 +25190,20 @@ entries:
     c: Harrisburg. Mary Scranton, so strongly against a race all winter, has begun to think a mission against Goldwater a matter of duty.
     n: '[[w.novak-agony-of-the-g]], 420. Names: Mary Scranton, Goldwater.'
     tags: [name:mary-scranton, name:goldwater-barry-m, state:pa, a:place:harrisburg]
+  - id: cal.1964.california-10
+    when: By June
+    date: 1964-06
+    place: california
+    thread: california
+    also: [open-housing, court]
+    c: 'California. An NAACP suit to keep Proposition 14 off the ballot argues that it breaks the Fourteenth Amendment: were the right it asserts constitutionally secured, the legislature could not take it away, so its statement of purpose is "but a disguised appeal to racial prejudice," the only part of the right to refuse a sale or rental that recent laws abridge being that based on race, color, creed or religion.'
+    n: '[[w.hosang-racial-propositions]], 70, 70 n.75. To check: "Proposition 14: The Cases for and Against," Los Angeles Times, Sept. 20, 1964 (cited by [[w.hosang-racial-propositions]], 70 n.75). Check: the court and the day.'
+    src:
+      c: 648876da
+      rows:
+        - 'w.hosang-racial-propositions 70, 70 n.75: all'
+        - 'via x.1964-09-20.lat-proposition-14-cases: A, B'
+    tags: [state:ca, a:place:california]
   - id: cal.1964-06.cuba-2
     when: June, after the 20th
     date: 1964-06

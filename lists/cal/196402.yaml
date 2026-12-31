@@ -2567,6 +2567,34 @@ entries:
         - 'w.leogrande-back-channel-to-cuba 91: 1'
         - 'w.schoultz-that-infernal-little-cuban 217: 1'
     tags: [a:polity:cu, a:place:havana, a:polity:ch]
+    conflict:
+      - field: src
+        ours:
+          c: 84647c11
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d228: 1'
+            - 'w.johnson-vantage-point 185: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d238: 2'
+            - 'w.ambrose-nixon vol. 2, 42: 1, 2'
+            - 'via w.ambrose-nixon II, 43 n.8: 1'
+            - 'w.leogrande-back-channel-to-cuba 91: 1'
+            - 'w.schoultz-that-infernal-little-cuban 217: 1'
+        theirs:
+          c: 84647c11
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d228: 1'
+            - 'w.johnson-vantage-point 185: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d238: 2'
+            - 'w.ambrose-nixon vol. 2, 42: 1, 2'
+        base:
+          c: 84647c11
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d228: 1'
+            - 'w.johnson-vantage-point 185: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d238: 2'
+            - 'w.ambrose-nixon vol. 2, 42: 1, 2'
+            - 'via w.ambrose-nixon II, 43 n.8: 1'
+        from: git merge lists/cal/196402.yaml
     time_range:
       - 1964-02-06T05:00Z
       - 1964-02-06T17:30Z
@@ -15334,6 +15362,19 @@ entries:
     c: Martin flags numerous aspects of a U.S. troop deployment to Thailand that need consideration in advance.
     n: '[FRUS 1964–68, XXVII, doc. 268](https://history.state.gov/historicaldocuments/frus1964-68v27/d268) (paras. 1 and 7, n.3: telegram 1366). Made public: FRUS 1964–68, XXVII (2000). To check: Embtel 1366, Feb. 22, 1964, State, Central Files, POL 27 LAOS. Names: Martin.'
     tags: [name:martin-graham-a, a:polity:th]
+  - id: cal.1964.elections-1964-primaries-4
+    when: By Feb. 22
+    date: '1964-02-22'
+    thread: elections-1964-primaries
+    also: [california]
+    c: Engle, addressing the California Democratic Council's convention by telephone, stammers out a few words; even his strongest supporters admit he cannot campaign.
+    n: '[[w.rarick-california-rising]], 280 and n. 27. To check: Kent oral history, no. 1, 17 (cited by [[w.rarick-california-rising]], 280 n.27); Fowle, *Cranston*, 166 (cited by [[w.rarick-california-rising]], 280 n.27). Names: Engle. Check: the day. See [[cal.1964-02-22.elections-1964-primaries]].'
+    src:
+      c: edca7f74
+      rows:
+        - 'w.rarick-california-rising 280 and n. 27: all'
+        - 'via x.undated.kent-oral-history-1: A, B'
+    tags: [state:ca, name:engle-clair, a:place:california]
   - id: cal.1964-02-22.king
     when: Feb. 22–24
     date: '1964-02-22'
@@ -19604,6 +19645,7 @@ entries:
         - 'w.westmoreland-soldier-reports 67: 2, 3'
         - 'w.witcover-resurrection-of-richard-nixon 76–77: 3'
         - 'w.aitken-nixon ch. 15 at n.34: 4'
+        - 'via x.1990-09-24.nixon-memorandum-aitken: 4'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, name:westmoreland-william, place:saigon, a:polity:rvn, a:place:saigon]
   - id: cal.1964-02.transition-and-staff-nsc
     when: Feb. 4

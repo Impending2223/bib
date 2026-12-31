@@ -6145,6 +6145,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 569: 1, 2'
         - 'via w.ambrose-nixon-1987 569 n.42: 1'
+        - 'via x.1960-10-06.alsop-to-paul-miller: 2'
     tags: [name:alsop-joseph, name:nixon-richard-m]
   - id: cal.1960-10-06.indonesia-2
     when: Oct. 6
@@ -6388,9 +6389,9 @@ entries:
         - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 3'
         - 'w.stein-fiscal-revolution-in-america 377–78: 1'
         - 'via w.stein-fiscal-revolution-in-america 378 n.10: 1'
-        - 'w.wofford-of-kennedys-and-kings 63: ?'
-        - 'w.gifford-center-cannot-hold 190: ?'
-        - 'w.chang-friends-and-enemies 217: ?'
+        - 'w.wofford-of-kennedys-and-kings 63: 1'
+        - 'w.gifford-center-cannot-hold 190: 3, 4'
+        - 'w.chang-friends-and-enemies 217: 3, 4'
         - 'w.ambrose-nixon-1987 578–79: 11, 17, 18'
         - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
         - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1, 6'
@@ -6401,9 +6402,9 @@ entries:
         - 'w.cq-weekly-report Jan. 13, 1961, 33–34: 15, 13'
         - 'w.gellman-campaign-of-the-century 208: 4'
         - 'w.black-richard-m-nixon 410: 11, 17, 18, 6, 7, 14, 15, 16, 13, 5, 8, 12'
-        - 'via w.ambrose-nixon-1987 580 n.78: 11, 17, 18'
         - 'via w.gellman-campaign-of-the-century 208 n.70b: 9, 7'
         - 'via w.gellman-campaign-of-the-century 208 n.70c: 9, 7'
+        - 'via x.1962.kraus-the-great-debates: 11, 17, 18'
     gloss:
       title: Commentary
       text:
@@ -6476,7 +6477,6 @@ entries:
         - 'w.ambrose-nixon-1987 575: 4, 5'
         - 'w.black-richard-m-nixon 409: 8, 9, 4, 5, 3, 2'
         - 'via w.ambrose-nixon-1987 577 n.70: 8, 9'
-        - 'via w.ambrose-nixon-1987 575 n.63: 4'
         - 'via w.gellman-campaign-of-the-century 207 n.67: 6, 8, 4, 5'
         - 'via w.gellman-campaign-of-the-century 207 n.68: 7, 9'
         - 'w.gellman-campaign-of-the-century 207: 6, 7, 8, 9, 4, 5'
@@ -6498,8 +6498,8 @@ entries:
       c: 9baa5e67
       rows:
         - 'w.gellman-campaign-of-the-century 207: all'
-        - 'w.farrell-richard-nixon 284: ?'
-        - 'w.black-richard-m-nixon 409: ?'
+        - 'w.farrell-richard-nixon 284: A'
+        - 'w.black-richard-m-nixon 409: A'
         - 'via w.gellman-campaign-of-the-century 207 n.67: A, B'
         - 'via w.gellman-campaign-of-the-century 207 n.68: C, D, E, F'
     tags: [name:ted-rogers, name:stan-lawrence, a:place:washington, a:place:new-york-city]
@@ -7593,6 +7593,35 @@ entries:
         - 'w.black-richard-m-nixon 410: 4, 5, 3'
         - 'w.schoultz-that-infernal-little-cuban 138: 7'
     tags: [name:paul-niven, name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:khrushchev-nikita-s, a:polity:cu, a:polity:prc, a:polity:us]
+    conflict:
+      - field: src
+        ours:
+          c: affe65c6
+          rows:
+            - 'w.ambrose-nixon-1987 577–78: 6, 7, 8'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715–16: 6, 7, 8'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: 4, 5'
+            - 'w.gellman-campaign-of-the-century 208: 3'
+            - 'w.black-richard-m-nixon 410: 4, 5, 3'
+            - 'w.schoultz-that-infernal-little-cuban 138: 7'
+        theirs:
+          c: affe65c6
+          rows:
+            - 'w.ambrose-nixon-1987 577–78: 1'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715–16: 1'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: 4, 5'
+            - 'w.gellman-campaign-of-the-century 208: 3'
+            - 'w.black-richard-m-nixon 410: 4, 5, 3, 2'
+            - 'via x.1962.kraus-the-great-debates: 1'
+        base:
+          c: affe65c6
+          rows:
+            - 'w.ambrose-nixon-1987 577–78: 1'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715–16: 1'
+            - 'w.cq-weekly-report Oct. 14, 1960, 1715: 4, 5'
+            - 'w.gellman-campaign-of-the-century 208: 3'
+            - 'w.black-richard-m-nixon 410: 4, 5, 3, 2'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-07.elections-1960-debates-3
     when: Oct. 7
     date: '1960-10-07'
@@ -7609,6 +7638,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 578: 1'
         - 'w.gellman-campaign-of-the-century 208: 2'
+        - 'via x.1962.kraus-the-great-debates: 1'
     tags: [name:nixon-richard-m, name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:johnson-lyndon-b, a:polity:us]
   - id: cal.1960-10-07.elections-1960-debates-2
     when: Oct. 7
@@ -7638,7 +7668,7 @@ entries:
         - 'w.cq-weekly-report Oct. 14, 1960, 1718–21: 5, 7, 8'
         - 'w.cq-weekly-report Oct. 14, 1960, 1718–19: 9, 10, 11'
         - 'w.black-richard-m-nixon 410: 5, 7, 8, 3, 9, 10, 11'
-        - 'via w.ambrose-nixon-1987 580 n.78: 7, 8, 3'
+        - 'via x.1962.kraus-the-great-debates: 5, 7, 8, 3'
     tags: [name:paul-niven, name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:castro-fidel, name:truman-harry-s, a:polity:br, a:polity:zr]
   - id: cal.1960-10-07.israel
     when: Oct. 7
@@ -9144,7 +9174,7 @@ entries:
       c: 9160e912
       rows:
         - 'w.ambrose-nixon-1987 579–80: all'
-        - 'w.black-richard-m-nixon 410: ?'
+        - 'w.black-richard-m-nixon 410: A'
         - 'via w.ambrose-nixon-1987 580 n.78: A'
         - 'via w.black-richard-m-nixon 410 n.39a: A'
     tags: [name:nixon-richard-m, name:kennedy-john-f, ok:fields-place, a:place:quemoy, a:place:matsu, a:polity:prc]
@@ -10631,7 +10661,7 @@ entries:
       c: 088d53fe
       rows:
         - 'w.gellman-campaign-of-the-century 223: all'
-        - 'w.farrell-richard-nixon 273: ?'
+        - 'w.farrell-richard-nixon 273: A'
         - 'via w.gellman-campaign-of-the-century 224 n.25k: B, C, D'
         - 'via x.1960-10-10.montgomery-advertiser-al-oct-10-13-14: D'
         - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: A, D'
@@ -11785,7 +11815,7 @@ entries:
         - 'w.white-making-of-the-president 294–95: 2'
         - 'w.ambrose-nixon-1987 570: 3, 4, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d354: 4'
-        - 'w.farrell-richard-nixon 276: ?'
+        - 'w.farrell-richard-nixon 276: 4'
         - 'via x.1960-10-13.nyt-oct-13-khrushchev: 4'
         - 'w.taubman-khrushchev 476: 3, 4, 2'
         - 'w.beschloss-crisis-years 23: 3, 4, 2'
@@ -11839,11 +11869,9 @@ entries:
         - 'w.cq-weekly-report Oct. 14, 1960, 1712: 1'
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1'
         - 'w.gellman-campaign-of-the-century 237: 1'
-        - 'w.aitken-nixon ch. 14 at n.22: ?'
-        - 'w.black-richard-m-nixon 410: ?'
+        - 'w.aitken-nixon ch. 14 at n.22: 1, 2'
         - 'w.black-richard-m-nixon 410: 1, 2, 3'
         - 'via w.gellman-campaign-of-the-century 238 n.30a: 3'
-        - 'via w.ambrose-nixon-1987 580 n.79: 2'
         - 'via w.gellman-campaign-of-the-century 237 n.27a: 1, 2'
         - 'via w.gellman-campaign-of-the-century 237 n.27b: 1, 2'
         - 'via w.gellman-campaign-of-the-century 237 n.27c: 1, 2'
@@ -12232,12 +12260,12 @@ entries:
     src:
       c: c543398b
       rows:
-        - 'w.nixon-six-crises 350: ?'
+        - 'w.nixon-six-crises 350: 4'
         - 'w.ambrose-nixon-1987 580: 3, 4, 5'
         - 'w.gellman-campaign-of-the-century 211: 2'
         - 'w.aitken-nixon ch. 14 at n.23: 2'
         - 'via w.gellman-campaign-of-the-century 211 n.86: 2'
-        - 'via w.ambrose-nixon-1987 580 n.80: 4'
+        - 'via x.1960-09-13.seaton-papers-nixon-statement: 4, 5'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, city:los-angeles, name:huntley-chet, name:brinkley-david, a:place:los-angeles, a:place:quemoy, a:place:matsu]
   - id: cal.1960-10-12.china-famine
     when: Oct. 12
@@ -13008,7 +13036,7 @@ entries:
         - 'w.sorensen-kennedy 202, 204–05: 1, 3'
         - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 3'
         - 'w.gifford-center-cannot-hold 190: 3'
-        - 'w.chang-friends-and-enemies 217: ?'
+        - 'w.chang-friends-and-enemies 217: 3'
         - 'w.ambrose-nixon-1987 581–83: 5'
         - 'w.buchanan-greatest-comeback 8: 3'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
@@ -13166,14 +13194,14 @@ entries:
     follows:
       - cal.1960-10-13.elections-1960-kennedy
     c: 'The Carlyle, lunch, by Schlesinger''s account: Kennedy with Sorensen, Galbraith and Schlesinger, a little nervous about Quemoy and Matsu, the talk mostly on that.{1} In the elevator: "Do you realize the responsibility I carry? I''m the only person standing between Nixon and the White House."{2}'
-    n: '[[w.schlesinger-thousand-days-1965]], 71–72; [[w.schlesinger-journals]], 88 (lunch on the 34th floor with Galbraith, Sorensen and Schlesinger, a couple of hours of possible debate questions "mostly" on the offshore islands, Kennedy "a little nervous about the Q—M issue"; "I think we had better delay any decision about you"; not the elevator remark); [[w.ambrose-nixon-1987]], 586 (the elevator remark); [[w.wicker-one-of-us]], 238 (the elevator remark). See [[cal.1960-10-12.elections-1960-3]]. Names: Kennedy, Sorensen, Galbraith, Schlesinger, Nixon.'
+    n: '[[w.schlesinger-thousand-days-1965]], 71–72; [[w.schlesinger-journals]], 88 (lunch on the 34th floor with Galbraith, Sorensen and Schlesinger, a couple of hours of possible debate questions "mostly" on the offshore islands, Kennedy "a little nervous about the Q—M issue"; "I think we had better delay any decision about you"; not the elevator remark); [[w.ambrose-nixon-1987]], 586 (the elevator remark); [[w.wicker-one-of-us]], 238 (the elevator remark). To check: [[w.sorensen-kennedy]], 180 (cited by [[w.ambrose-nixon-1987]], 586 n.5). See [[cal.1960-10-12.elections-1960-3]]. Names: Kennedy, Sorensen, Galbraith, Schlesinger, Nixon.'
     src:
       c: 8afcfef5
       rows:
         - 'w.schlesinger-thousand-days-1965 71–72: 1, 2'
         - 'w.schlesinger-journals 88: 1'
-        - 'w.ambrose-nixon-1987 586: ?'
-        - 'w.wicker-one-of-us 238: ?'
+        - 'w.ambrose-nixon-1987 586: 2'
+        - 'w.wicker-one-of-us 238: 2'
     tags: [name:kennedy-john-f, name:sorensen-theodore-c, name:galbraith-john-kenneth, name:schlesinger-arthur-m-jr, name:nixon-richard-m, a:place:quemoy, a:place:matsu]
     time_range:
       - 1960-10-13T15:00Z
@@ -14061,6 +14089,7 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, 1754–55: 3, 5'
         - 'w.cq-weekly-report Oct. 21, 1960, 1755: 6'
         - 'w.black-richard-m-nixon 411: 2, 3, 4, 5, 6'
+        - 'via x.1962.kraus-the-great-debates: 2, 3, 4'
     gloss:
       title: Commentary
       text:
@@ -14099,12 +14128,11 @@ entries:
     src:
       c: 8fe1fab6
       rows:
-        - 'w.ambrose-nixon-1987 582, 586: ?'
+        - 'w.ambrose-nixon-1987 582, 586: B, C, F'
         - 'w.cq-weekly-report Oct. 21, 1960, 1755: 3, 5'
         - 'w.black-richard-m-nixon 411: ?'
-        - 'via w.ambrose-nixon-1987 586 n.4: 7, 3, 8'
         - 'via x.1960-10-24.newsweek-oct-24: 3, 8'
-        - 'w.ambrose-nixon-1987 582, 586: B, C, F'
+        - 'via x.1962.kraus-the-great-debates: 6, 7, 9, 3, 8'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:truman-harry-s, name:eisenhower-dwight-d, ok:fields-place, name:charles-von-fremd, name:morton-thruston-b, name:drummond-roscoe, name:disalle-michael-v, name:powell-adam-clayton-jr]
   - id: cal.1960-10-13.elections-1960-debates-19
     when: Oct. 13
@@ -14135,6 +14163,21 @@ entries:
         - 'w.schoultz-that-infernal-little-cuban 138: 2, 4'
         - 'w.schoultz-that-infernal-little-cuban 201: 5'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, a:polity:cu, a:polity:mx]
+    conflict:
+      - field: src
+        ours:
+          c: 84ea854b
+          rows:
+            - 'w.ambrose-nixon-1987 590: 2, 3'
+            - 'w.schoultz-that-infernal-little-cuban 138: 2, 4'
+            - 'w.schoultz-that-infernal-little-cuban 201: 5'
+        theirs:
+          c: 8f3759d1
+          rows:
+            - 'w.ambrose-nixon-1987 590: all'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: A, B'
+        base: null
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-13.africa-2
     when: Oct. 13
     date: '1960-10-13'
@@ -14628,6 +14671,27 @@ entries:
         - 'w.leogrande-back-channel-to-cuba 164: 1'
         - 'w.schoultz-that-infernal-little-cuban 137: 1, 2'
     tags: [a:polity:cu]
+    conflict:
+      - field: src
+        ours:
+          c: a3fd2a16
+          rows:
+            - 'w.fursenko-one-hell-of-a 61: 1'
+            - 'w.ambrose-nixon-1987 590: 1'
+            - 'w.leogrande-back-channel-to-cuba 164: 1'
+            - 'w.schoultz-that-infernal-little-cuban 137: 1, 2'
+        theirs:
+          c: 287419a9
+          rows:
+            - 'w.fursenko-one-hell-of-a 61: all'
+            - 'w.ambrose-nixon-1987 590: all'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: A'
+        base:
+          c: 287419a9
+          rows:
+            - 'w.fursenko-one-hell-of-a 61: all'
+            - 'w.ambrose-nixon-1987 590: all'
+        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-14T14:00Z
       - 1960-10-14T22:00Z
@@ -17079,6 +17143,13 @@ entries:
       - cal.1960-10-15.elections-1960-kennedy
     c: 'Sharon, Pa. Kennedy: Nixon "proposes to spend the next 3 weeks talking about Quemoy and Matsu"; Kennedy asks him to discuss Cuba, "90 miles off the coast of the United States." The administration vetoed the area redevelopment bill twice, two housing bills, a college dormitory loan bill and the public works bill with the Sharpville Dam.'
     n: '[Remarks of Senator John F. Kennedy, Sharon, PA](https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-sharon-pa) (Oct. 15, 1960). [[w.communications-freedom-of-communications-part]], 594–96; [[w.ambrose-nixon-1987]], 590 (Kennedy on Cuba). The order: after [[cal.1960-10-15.elections-1960-kennedy]], the printed order alone ([[w.communications-freedom-of-communications-part]], 594). Names: Kennedy, Nixon.'
+    src:
+      c: 23defd18
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-sharon-pa: all'
+        - 'w.communications-freedom-of-communications-part 594–96: all'
+        - 'w.ambrose-nixon-1987 590: C'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: C'
     tags: [name:kennedy-john-f, name:nixon-richard-m, state:pa, a:place:sharon-pa, a:place:quemoy, a:place:matsu, a:polity:cu, a:polity:us]
   - id: cal.1960-10-15.elections-1960-kennedy-3
     when: Oct. 15
@@ -19180,6 +19251,22 @@ entries:
         - 'w.black-richard-m-nixon 412: 2, 3, 4'
         - 'w.schoultz-that-infernal-little-cuban 138: 3'
     tags: [name:eisenhower-dwight-d, name:dillon-c-douglas, name:nixon-richard-m, a:polity:cu]
+    conflict:
+      - field: src
+        ours:
+          c: 0af0017d
+          rows:
+            - 'w.ambrose-nixon-1987 590–91: 2, 3, 4'
+            - 'w.black-richard-m-nixon 412: 2, 3, 4'
+            - 'w.schoultz-that-infernal-little-cuban 138: 3'
+        theirs:
+          c: 0af0017d
+          rows:
+            - 'w.ambrose-nixon-1987 590–91: all'
+            - 'w.black-richard-m-nixon 412: all'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: A, B, C, D, E'
+        base: null
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-17.european-community
     when: Oct. 17–19
     date: '1960-10-17'
@@ -19421,17 +19508,16 @@ entries:
     cut_from:
       '4': '3'
       '5': '3'
-    n: '[[w.branch-parting-the-waters]], 349–50; [[w.ambrose-nixon-1987]], 596 (the father''s endorsement); [[w.aitken-nixon]], ch. 14 at n.17 (the elder King''s endorsement). [[w.farrell-richard-nixon]], 287. To check: *Atlanta Daily World*, "Jan. 19, 1960," 1 (as the note prints the date; Check) (cited by [[w.branch-parting-the-waters]], 349 n.3). Names: Martin Luther King Sr., Nixon, Lodge, Jackie Robinson.'
+    n: '[[w.branch-parting-the-waters]], 349–50; [[w.ambrose-nixon-1987]], 596 (the father''s endorsement); [[w.aitken-nixon]], ch. 14 at n.17 (the elder King''s endorsement). [[w.farrell-richard-nixon]], 287. Check: [[w.aitken-nixon]], ch. 14, has the elder King endorse Nixon early in the primaries. To check: *Atlanta Daily World*, "Jan. 19, 1960," 1 (as the note prints the date; Check) (cited by [[w.branch-parting-the-waters]], 349 n.3). Names: Martin Luther King Sr., Nixon, Lodge, Jackie Robinson.'
     src:
       c: 7e8104ae
       rows:
         - 'w.branch-parting-the-waters 349–50: 1'
         - 'via w.branch-parting-the-waters 349 n.3a: 1'
         - 'via w.branch-parting-the-waters 349 n.3b: 1'
-        - 'w.ambrose-nixon-1987 596: ?'
-        - 'w.aitken-nixon ch. 14 at n.17: ?'
+        - 'w.ambrose-nixon-1987 596: 1'
+        - 'w.aitken-nixon ch. 14 at n.17: 1'
         - 'w.farrell-richard-nixon 287: 2, 4, 5'
-        - 'via w.ambrose-nixon-1987 597 n.34: 5'
     tags: [name:king-martin-luther-sr, name:nixon-richard-m, name:lodge-henry-cabot, state:ga, city:atlanta, name:robinson-jackie, a:place:atlanta, a:place:new-york-city, a:place:chicago, a:place:georgia, a:place:alabama, a:place:north-carolina, a:place:texas]
     time_range:
       - 1960-10-18T13:00Z
@@ -19461,6 +19547,52 @@ entries:
         - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
         - 'w.schoultz-that-infernal-little-cuban 139: 5'
     tags: [name:nixon-richard-m, name:castro-fidel, name:dillon-c-douglas, a:place:miami, a:polity:cu, a:place:florida]
+    conflict:
+      - field: n
+        ours: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.black-richard-m-nixon]], 412 (the Legion speech on Cuba); [[w.schoultz-that-infernal-little-cuban]], 139. Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. To check: [[w.freedom-of-communications-part-2]], 557–696 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93). Names: Nixon, Castro, Dillon.'
+        theirs: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.black-richard-m-nixon]], 412 (the Legion speech on Cuba). Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. To check: [[w.freedom-of-communications-part-2]], 557–696 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93); [[w.wyden-bay-of-pigs]], 67 (cited by [[w.ambrose-nixon-1987]], 590–95 n.19). Names: Nixon, Castro, Dillon.'
+        base: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591; [[w.gellman-campaign-of-the-century]], 213; [[w.cq-weekly-report]], Oct. 21, 1960, 1747. [[w.black-richard-m-nixon]], 412 (the Legion speech on Cuba). Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. To check: [[w.freedom-of-communications-part-2]], 557–696 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93). Names: Nixon, Castro, Dillon.'
+        from: git merge lists/cal/196010.yaml
+      - field: src
+        ours:
+          c: b8db993a
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl: 1, 2'
+            - 'w.nixon-six-crises 351–53: 1, 2, 3, 4'
+            - 'via w.nixon-six-crises 352 n.text: 2, 3'
+            - 'w.ambrose-nixon-1987 591: 5'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 6'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5'
+            - 'w.black-richard-m-nixon 412: 5, 6'
+            - 'via x.1960-10-19.new-york-times-oct-19: 1, 2, 6'
+            - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
+            - 'w.schoultz-that-infernal-little-cuban 139: 5'
+        theirs:
+          c: b8db993a
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl: 1, 2'
+            - 'w.nixon-six-crises 351–53: 1, 2, 3, 4'
+            - 'via w.nixon-six-crises 352 n.text: 2, 3'
+            - 'w.ambrose-nixon-1987 591: 5'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 6'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5'
+            - 'w.black-richard-m-nixon 412: 5, 6'
+            - 'via x.1960-10-19.new-york-times-oct-19: 1, 2, 6'
+            - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: 3, 5'
+        base:
+          c: b8db993a
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl: 1, 2'
+            - 'w.nixon-six-crises 351–53: 1, 2, 3, 4'
+            - 'via w.nixon-six-crises 352 n.text: 2, 3'
+            - 'w.ambrose-nixon-1987 591: 5'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: 6'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 4, 5'
+            - 'w.black-richard-m-nixon 412: 5, 6'
+            - 'via x.1960-10-19.new-york-times-oct-19: 1, 2, 6'
+            - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-18.elections-1960-4
     when: Oct. 18
     date: '1960-10-18'
@@ -19502,6 +19634,7 @@ entries:
         - 'w.ambrose-nixon-1987 591: 4'
         - 'w.cq-weekly-report Jan. 13, 1961, 33: 5'
         - 'w.black-richard-m-nixon 412: 4, 5'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: 4'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, name:nixon-richard-m, a:place:miami-beach, a:polity:ussr, a:place:quemoy, a:place:matsu, a:polity:prc, a:polity:us]
   - id: cal.1960-10-18.latin-america
     when: Oct. 18
@@ -20990,9 +21123,9 @@ entries:
       c: 991b8ec4
       rows:
         - 'w.ambrose-nixon-1987 580: all'
-        - 'w.black-richard-m-nixon 410–11: ?'
-        - 'via w.ambrose-nixon-1987 580 n.80: A, C, D'
+        - 'w.black-richard-m-nixon 410–11: A'
         - 'via w.black-richard-m-nixon 411 n.40a: A'
+        - 'via x.1960-10-18.klein-statement: A'
     gloss:
       title: Commentary
       text:
@@ -21111,6 +21244,48 @@ entries:
         - 'w.schoultz-that-infernal-little-cuban 139: 1'
         - 'w.schoultz-that-infernal-little-cuban 200: 1'
     tags: [name:eisenhower-dwight-d, name:dillon-c-douglas, name:bonsal-philip-w, name:castro-fidel, name:mueller-frederick-h, a:polity:cu]
+    conflict:
+      - field: n
+        ours: '[25 Fed. Reg. 10006](https://www.govinfo.gov/app/details/FR-1960-10-20) (Oct. 20, 1960). FRUS 1958–60, VI, docs. [590](https://history.state.gov/historicaldocuments/frus1958-60v06/d590), [592](https://history.state.gov/historicaldocuments/frus1958-60v06/d592), [593](https://history.state.gov/historicaldocuments/frus1958-60v06/d593), [596](https://history.state.gov/historicaldocuments/frus1958-60v06/d596) (NSC, Oct. 20). [[w.paterson-contesting-castro]], 258 (exports forbidden); [[w.eisenhower-white-house-years]], 612; [[w.ambrose-nixon-1987]], 591 (the embargo); [[w.cq-weekly-report]], Sept. 22, 1961, 1618. [[w.black-richard-m-nixon]], 412 (the embargo on all but food and medicine; the recall of the ambassador); [[w.leogrande-back-channel-to-cuba]], 37–38; [[w.schoultz-that-infernal-little-cuban]], 139; [[w.schoultz-that-infernal-little-cuban]], 200. Check: [[w.cq-weekly-report]], Sept. 22, 1961, 1618, dates the partial embargo Oct. 20. Check: LeoGrande and Kornbluh date Bonsal''s recall the day after the embargo (38). See [[cal.1960-07-06.cuba-2]]. Names: Eisenhower, Bonsal, Dillon, Mueller.'
+        theirs: '[25 Fed. Reg. 10006](https://www.govinfo.gov/app/details/FR-1960-10-20) (Oct. 20, 1960). FRUS 1958–60, VI, docs. [590](https://history.state.gov/historicaldocuments/frus1958-60v06/d590), [592](https://history.state.gov/historicaldocuments/frus1958-60v06/d592), [593](https://history.state.gov/historicaldocuments/frus1958-60v06/d593), [596](https://history.state.gov/historicaldocuments/frus1958-60v06/d596) (NSC, Oct. 20). [[w.paterson-contesting-castro]], 258 (exports forbidden); [[w.eisenhower-white-house-years]], 612; [[w.ambrose-nixon-1987]], 591 (the embargo); [[w.cq-weekly-report]], Sept. 22, 1961, 1618. [[w.black-richard-m-nixon]], 412 (the embargo on all but food and medicine; the recall of the ambassador). Check: [[w.cq-weekly-report]], Sept. 22, 1961, 1618, dates the partial embargo Oct. 20. To check: [[w.wyden-bay-of-pigs]], 67 (cited by [[w.ambrose-nixon-1987]], 590–95 n.19). See [[cal.1960-07-06.cuba-2]]. Names: Eisenhower, Bonsal, Dillon, Mueller.'
+        base: '[25 Fed. Reg. 10006](https://www.govinfo.gov/app/details/FR-1960-10-20) (Oct. 20, 1960). FRUS 1958–60, VI, docs. [590](https://history.state.gov/historicaldocuments/frus1958-60v06/d590), [592](https://history.state.gov/historicaldocuments/frus1958-60v06/d592), [593](https://history.state.gov/historicaldocuments/frus1958-60v06/d593), [596](https://history.state.gov/historicaldocuments/frus1958-60v06/d596) (NSC, Oct. 20). [[w.paterson-contesting-castro]], 258 (exports forbidden); [[w.eisenhower-white-house-years]], 612; [[w.ambrose-nixon-1987]], 591 (the embargo); [[w.cq-weekly-report]], Sept. 22, 1961, 1618. [[w.black-richard-m-nixon]], 412 (the embargo on all but food and medicine; the recall of the ambassador). Check: [[w.cq-weekly-report]], Sept. 22, 1961, 1618, dates the partial embargo Oct. 20. See [[cal.1960-07-06.cuba-2]]. Names: Eisenhower, Bonsal, Dillon, Mueller.'
+        from: git merge lists/cal/196010.yaml
+      - field: src
+        ours:
+          c: 58a78830
+          rows:
+            - 'https://www.govinfo.gov/app/details/FR-1960-10-20: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d590: 1, 2'
+            - 'w.paterson-contesting-castro 258: 1'
+            - 'w.eisenhower-white-house-years 612: 3'
+            - 'w.ambrose-nixon-1987 591: ?'
+            - 'w.cq-weekly-report Sept. 22, 1961, 1618: 4'
+            - 'w.black-richard-m-nixon 412: ?'
+            - 'w.leogrande-back-channel-to-cuba 37–38: 1, 2, 3, 4'
+            - 'w.schoultz-that-infernal-little-cuban 139: 1'
+            - 'w.schoultz-that-infernal-little-cuban 200: 1'
+        theirs:
+          c: 58a78830
+          rows:
+            - 'https://www.govinfo.gov/app/details/FR-1960-10-20: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d590: 1, 2'
+            - 'w.paterson-contesting-castro 258: 1'
+            - 'w.eisenhower-white-house-years 612: 3'
+            - 'w.ambrose-nixon-1987 591: 1, 2'
+            - 'w.cq-weekly-report Sept. 22, 1961, 1618: 4'
+            - 'w.black-richard-m-nixon 412: 1, 2'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: 1, 2'
+        base:
+          c: 58a78830
+          rows:
+            - 'https://www.govinfo.gov/app/details/FR-1960-10-20: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d590: 1, 2'
+            - 'w.paterson-contesting-castro 258: 1'
+            - 'w.eisenhower-white-house-years 612: 3'
+            - 'w.ambrose-nixon-1987 591: ?'
+            - 'w.cq-weekly-report Sept. 22, 1961, 1618: 4'
+            - 'w.black-richard-m-nixon 412: ?'
+        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-19T13:00Z
       - 1960-10-19T21:00Z
@@ -21124,8 +21299,9 @@ entries:
     thread: king
     also: [sit-ins, georgia]
     c: Atlanta's students resume their sit-ins.{1} King arrested with them in the Magnolia Room of Rich's department store, under the State's trespass law;{2} he refuses bail.{3} Mayor Hartsfield arranges a truce;{4} the students are freed.{5} DeKalb County holds King.{6} He is one of 79 arrested, under an anti-trespass law Georgia passed this year.{7} Before Municipal Judge James Webb the group argues that it protested peacefully and did nothing wrong.{8}
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 216 (the arrest at a department store; DeKalb County); [[w.branch-parting-the-waters]], 351–57; [[w.mann-walls-of-jericho]], 282–83 (the arrest at a department store''s lunch counter; the students freed through Hartsfield; the probation); [[w.white-making-of-the-president]], 321–22 (the arrest with fifty-two others in the Magnolia Room); [[w.kotz-judgment-days]], 51 (Lonnie King: he "was going to have to go to jail"; his first night in a cell); [[w.wofford-of-kennedys-and-kings]], 13–16 (Oct. 19, some seventy-five at ten stores; King and fifty-one others arrested in the Magnolia Room of Rich''s; "I''ll stay in jail a year, or ten years"; Hartsfield''s thirty-day halt, Oct. 22; the others freed; De Kalb''s judge revokes King''s probation); [[w.gifford-center-cannot-hold]], 86 (King joins the sit-in at Rich''s in Atlanta, Oct. 19; all arrested; he refuses bail to stay with the students; the students released Oct. 24; not the trespass law, Hartsfield or DeKalb County); [[w.goodwin-remembering-america]], 121 (Oct. 19, King arrested "for refusing to leave the all-white restaurant of a department store"; not the students, Rich''s, the trespass law or bail); [[w.ambrose-nixon-1987]], 596 (the arrest); [[w.gellman-campaign-of-the-century]], 218 (the arrest, the trespass law and the plea before Judge Webb); [[w.hsca-final-report]], 269 (King arrested with demonstrators at an Atlanta department store sit-in in October; not the days or the room); [[w.cq-weekly-report]], Oct. 28, 1960, 1778. [[w.garrow-bearing-the-cross]], 143–48; [[w.farrell-richard-nixon]], 287 (the arrest); [[w.black-richard-m-nixon]], 414 (the arrest); [[w.wicker-one-of-us]], 239 (the arrest, "about fifty" arrested). Check: Branch, 355–57, has the truce Saturday, Oct. 22, the city''s prisoners freed that night, the county''s Monday morning, Oct. 24. Check: Wicker, 239, gives King''s arrest with about fifty other blacks. To check: [[w.kruse-white-flight]] (on the Atlanta sit-ins); [[w.levingston-kennedy-and-king]]; [[w.king-daddy-king]]; [[w.bryant-bystander]]; [[w.stern-calculating-visions]]; [[w.brauer-john-f-kennedy-and]]; [[w.thomas-robert-kennedy]]; M. D. Jackson to Roy Wilkins, Oct. 19, 1960, Roy Wilkins Papers, box 6, Library of Congress; *Atlanta Constitution*, Oct. 20, 1960, at 1; Oct. 21, 1960, at 1, 10, 12; Oct. 22, 24, 25, 1960; *New York Times*, [Oct. 20 at 39](https://timesmachine.nytimes.com/timesmachine/1960/10/20/issue.html), [Oct. 21 at 27](https://timesmachine.nytimes.com/timesmachine/1960/10/21/issue.html), [Oct. 23 at 77](https://timesmachine.nytimes.com/timesmachine/1960/10/23/issue.html), and [Oct. 25, 1960, at 31](https://timesmachine.nytimes.com/timesmachine/1960/10/25/issue.html); *Atlanta Journal*, Oct. 20, 1960; William B. Hartsfield to Paul Tillet, Apr. 7, 1964, William B. Hartsfield Papers, box 30, folder 1, Emory University (cited by [[w.garrow-bearing-the-cross]], 145 n.16); *Atlanta Daily World*, Oct. 20, 1960, at 1 (cited by [[w.branch-parting-the-waters]], 351 n.1); *Atlanta Daily World*, Oct. 23, 1960, at 4 (cited by [[w.branch-parting-the-waters]], 356 n.1); [*New York Times*, Oct. 25, 1960](https://timesmachine.nytimes.com/timesmachine/1960/10/25/issue.html), at 31 (cited by [[w.branch-parting-the-waters]], 356 n.4); interviews: Bernard Lee, Oct. 25, 1984 (Branch) (cited by [[w.branch-parting-the-waters]], 352 n.1); *Pittsburgh Courier*, Oct. 29, 1960, at 2; *Washington Post*, Oct. 21, 1960, at 14 (cited by [[w.branch-parting-the-waters]], 352 n.2); [[w.abram-day-is-short]], 125ff; William B. Hartsfield, oral history, 4; [[w.stein-american-journey]], 90ff (cited by [[w.branch-parting-the-waters]], 353 n.3); [[w.raines-my-soul-is-rested]], 93 (cited by [[w.branch-parting-the-waters]], 354 n.1); Coretta Scott King, *My Life with Martin Luther King, Jr.*, 200; David L. Lewis, *King*, 126 (cited by [[w.branch-parting-the-waters]], 356 n.4); [[w.king-daddy-king]], 173 (cited by [[w.branch-parting-the-waters]], 353 n.4). Check: Garrow, 144–45, has the truce Saturday, Oct. 22, and the students freed Sunday, Oct. 23. Names: Martin Luther King, Hartsfield, Webb.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 216 (the arrest at a department store; DeKalb County); [[w.branch-parting-the-waters]], 351–57; [[w.mann-walls-of-jericho]], 282–83 (the arrest at a department store''s lunch counter; the students freed through Hartsfield; the probation); [[w.white-making-of-the-president]], 321–22 (the arrest with fifty-two others in the Magnolia Room); [[w.kotz-judgment-days]], 51 (Lonnie King: he "was going to have to go to jail"; his first night in a cell); [[w.wofford-of-kennedys-and-kings]], 13–16 (Oct. 19, some seventy-five at ten stores; King and fifty-one others arrested in the Magnolia Room of Rich''s; "I''ll stay in jail a year, or ten years"; Hartsfield''s thirty-day halt, Oct. 22; the others freed; De Kalb''s judge revokes King''s probation); [[w.gifford-center-cannot-hold]], 86 (King joins the sit-in at Rich''s in Atlanta, Oct. 19; all arrested; he refuses bail to stay with the students; the students released Oct. 24; not the trespass law, Hartsfield or DeKalb County); [[w.goodwin-remembering-america]], 121 (Oct. 19, King arrested "for refusing to leave the all-white restaurant of a department store"; not the students, Rich''s, the trespass law or bail); [[w.ambrose-nixon-1987]], 596 (the arrest); [[w.gellman-campaign-of-the-century]], 218 (the arrest, the trespass law and the plea before Judge Webb); [[w.hsca-final-report]], 269 (King arrested with demonstrators at an Atlanta department store sit-in in October; not the days or the room); [[w.cq-weekly-report]], Oct. 28, 1960, 1778. [[w.garrow-bearing-the-cross]], 143–48; [[w.farrell-richard-nixon]], 287 (the arrest); [[w.black-richard-m-nixon]], 414 (the arrest); [[w.wicker-one-of-us]], 239 (the arrest, "about fifty" arrested). Check: Branch, 355–57, has the truce Saturday, Oct. 22, the city''s prisoners freed that night, the county''s Monday morning, Oct. 24. Check: Wicker, 239, gives King''s arrest with about fifty other blacks. To check: [[w.kruse-white-flight]] (on the Atlanta sit-ins); [[w.levingston-kennedy-and-king]]; [[w.king-daddy-king]]; [[w.bryant-bystander]]; [[w.stern-calculating-visions]]; [[w.brauer-john-f-kennedy-and]]; [[w.thomas-robert-kennedy]]; M. D. Jackson to Roy Wilkins, Oct. 19, 1960, Roy Wilkins Papers, box 6, Library of Congress; *Atlanta Constitution*, Oct. 20, 1960, at 1; Oct. 21, 1960, at 1, 10, 12; Oct. 22, 24, 25, 1960; *New York Times*, [Oct. 20 at 39](https://timesmachine.nytimes.com/timesmachine/1960/10/20/issue.html), [Oct. 21 at 27](https://timesmachine.nytimes.com/timesmachine/1960/10/21/issue.html), [Oct. 23 at 77](https://timesmachine.nytimes.com/timesmachine/1960/10/23/issue.html), and [Oct. 25, 1960, at 31](https://timesmachine.nytimes.com/timesmachine/1960/10/25/issue.html); *Atlanta Journal*, Oct. 20, 1960; William B. Hartsfield to Paul Tillet, Apr. 7, 1964, William B. Hartsfield Papers, box 30, folder 1, Emory University (cited by [[w.garrow-bearing-the-cross]], 145 n.16); *Atlanta Daily World*, Oct. 20, 1960, at 1 (cited by [[w.branch-parting-the-waters]], 351 n.1); *Atlanta Daily World*, Oct. 23, 1960, at 4 (cited by [[w.branch-parting-the-waters]], 356 n.1); [*New York Times*, Oct. 25, 1960](https://timesmachine.nytimes.com/timesmachine/1960/10/25/issue.html), at 31 (cited by [[w.branch-parting-the-waters]], 356 n.4); interviews: Bernard Lee, Oct. 25, 1984 (Branch) (cited by [[w.branch-parting-the-waters]], 352 n.1); *Pittsburgh Courier*, Oct. 29, 1960, at 2; *Washington Post*, Oct. 21, 1960, at 14 (cited by [[w.branch-parting-the-waters]], 352 n.2); [[w.abram-day-is-short]], 125ff; William B. Hartsfield, oral history, 4; [[w.stein-american-journey]], 90ff (cited by [[w.branch-parting-the-waters]], 353 n.3); [[w.raines-my-soul-is-rested]], 93 (cited by [[w.branch-parting-the-waters]], 354 n.1); Coretta Scott King, *My Life with Martin Luther King, Jr.*, 200; David L. Lewis, *King*, 126 (cited by [[w.branch-parting-the-waters]], 356 n.4); [[w.king-daddy-king]], 173 (cited by [[w.branch-parting-the-waters]], 353 n.4); [[w.nixon-six-crises]], 362–63 (cited by [[w.ambrose-nixon-1987]], 596 n.32). Check: Garrow, 144–45, has the truce Saturday, Oct. 22, and the students freed Sunday, Oct. 23. Names: Martin Luther King, Hartsfield, Webb.'
     src:
+      c: ad53ea4b
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 216: 2, 6'
         - 'w.garrow-bearing-the-cross 143–45: 1, 2, 3, 4, 5, 6'
@@ -21156,20 +21332,18 @@ entries:
         - 'via w.branch-parting-the-waters 356 n.4c: 6'
         - 'w.wofford-of-kennedys-and-kings 13–16: 1, 2, 3, 4, 5, 6'
         - 'w.gifford-center-cannot-hold 86: 3, 5'
-        - 'w.goodwin-remembering-america 121: ?'
-        - 'w.ambrose-nixon-1987 596: ?'
+        - 'w.goodwin-remembering-america 121: 2'
+        - 'w.ambrose-nixon-1987 596: 2'
         - 'w.cq-weekly-report Oct. 28, 1960, 1778: 7'
         - 'w.gellman-campaign-of-the-century 218: 8'
-        - 'w.hsca-final-report 269: ?'
-        - 'w.farrell-richard-nixon 287: ?'
-        - 'w.black-richard-m-nixon 414: ?'
-        - 'w.wicker-one-of-us 239: ?'
+        - 'w.hsca-final-report 269: 2'
+        - 'w.farrell-richard-nixon 287: 2'
+        - 'w.black-richard-m-nixon 414: 2'
+        - 'w.wicker-one-of-us 239: 2'
         - 'via w.gellman-campaign-of-the-century 218 n.7b: 2, 7, 8'
         - 'via w.gellman-campaign-of-the-century 218 n.7c: 2, 7, 8'
-        - 'via w.ambrose-nixon-1987 597 n.34: 2'
         - 'via x.1997-09.kuhn-footnote-to-history: 2'
         - 'via x.2000.papers-of-mlk: 2'
-      c: ad53ea4b
     gloss:
       title: Commentary
       text:
@@ -22186,6 +22360,11 @@ entries:
     thread: cuba
     c: Castro predicts that the United States will launch "a large-scale invasion within the next few days."
     n: '[[w.ambrose-nixon-1987]], 591. Names: Castro.'
+    src:
+      c: '92968017'
+      rows:
+        - 'w.ambrose-nixon-1987 591: all'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A'
     tags: [name:castro-fidel, a:polity:us]
   - id: cal.1960-10-19.guinea
     when: Oct. 19
@@ -22348,6 +22527,108 @@ entries:
       text:
         - 'Schlesinger (1965): "in all probability" Kennedy would have approved the statement issued in his name ([[w.wicker-one-of-us]], 232).'
     tags: [name:kennedy-john-f, name:castro-fidel, name:reston-james, name:lippmann-walter, a:polity:cu, a:place:caribbean, a:polity:ussr, ok:fields-place]
+    conflict:
+      - field: src
+        ours:
+          c: 24cd9bbb
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 5, 9, 10'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 5, 9, 10'
+            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
+            - 'w.black-richard-m-nixon 412: 5, 9, 10, 7, 8'
+            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
+            - 'w.beschloss-crisis-years 28: 1, 3, 10'
+            - 'w.beschloss-crisis-years 101: 1, 3'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35a: 1, 10, 7'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35b: 1, 10, 7'
+            - 'w.leogrande-back-channel-to-cuba 42: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'w.schoultz-that-infernal-little-cuban 139: 2'
+        theirs:
+          c: 24cd9bbb
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: 1, 3'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: 1, 3'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 5, 9, 10'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 5, 9, 10'
+            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
+            - 'w.black-richard-m-nixon 412: 5, 9, 10, 7, 8'
+            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
+            - 'w.beschloss-crisis-years 28: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'w.beschloss-crisis-years 101: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35a: 1, 10, 7'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35b: 1, 10, 7'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: 5'
+        base:
+          c: 24cd9bbb
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/statement-cuba-senator-john-f-kennedy: 1, 2, 3'
+            - 'w.kallina-kennedy-v-nixon 128–29: 1, 3'
+            - 'via w.kallina-kennedy-v-nixon 128 n.29: 1, 3'
+            - 'w.nixon-rn 220: 1'
+            - 'w.nixon-six-crises 353–54: 1, 3'
+            - 'via w.nixon-six-crises 353 n.text-b: 3'
+            - 'w.sorensen-kennedy 205: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 72: 1, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.communications-freedom-of-communications-part 679–81: 1, 2, 3'
+            - 'w.schlesinger-journals 90: 1'
+            - 'w.goodwin-remembering-america 125–26: 1, 3'
+            - 'w.pfeiffer-official-history-of-the III, 270, and 270 n.25: ?'
+            - 'w.witcover-resurrection-of-richard-nixon 45: 3'
+            - 'w.ambrose-nixon-1987 591: 5, 9, 10'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: date'
+            - 'w.cq-weekly-report Jan. 13, 1961, 34: 1, 2, 3, 5'
+            - 'w.gellman-campaign-of-the-century 213: 1, 2, 3, 5, 9, 10'
+            - 'w.gellman-president-and-the-apprentice 552: 1, 2, 3, 5, 9, 10, 7'
+            - 'w.black-richard-m-nixon 412: 5, 9, 10, 7, 8'
+            - 'w.wicker-one-of-us 232–33: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 9, 10'
+            - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 9, 10'
+            - 'w.beschloss-crisis-years 28: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'w.beschloss-crisis-years 101: 1, 2, 3, 5, 9, 10, 7, 8'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35a: 1, 10, 7'
+            - 'via w.gellman-president-and-the-apprentice 552 n.35b: 1, 10, 7'
+        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-20T13:00Z
       - 1960-10-20T21:00Z
@@ -22454,6 +22735,34 @@ entries:
         - 'Nixon (1978), *RN*: doubts that any single factor in so close an election could have changed the outcome ([[w.pfeiffer-official-history-of-the]], III, 272, and 272 n.27, citing [[w.nixon-rn]], 221).'
         - 'Gellman (2021): Nixon "flirted with the truth" in answering that quarantining was enough ([[w.gellman-campaign-of-the-century]], 215).'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:seaton-fred-a, name:dulles-allen-w, a:polity:cu]
+    conflict:
+      - field: src
+        ours:
+          c: 1f24de04
+          rows:
+            - 'w.nixon-six-crises 353–54: 4, 5, 6'
+            - 'w.pfeiffer-official-history-of-the III, 271, and 271 n.26: ?'
+            - 'w.ambrose-nixon-1987 592: 2'
+            - 'w.gellman-campaign-of-the-century 215: 4, 5, 6, 2, 3'
+            - 'w.beschloss-crisis-years 29: 4, 5, 6, 2'
+        theirs:
+          c: 1f24de04
+          rows:
+            - 'w.nixon-six-crises 353–54: 4, 5, 6'
+            - 'w.pfeiffer-official-history-of-the III, 271, and 271 n.26: 5, 6'
+            - 'w.ambrose-nixon-1987 592: 2'
+            - 'w.gellman-campaign-of-the-century 215: 4, 5, 6, 2, 3'
+            - 'w.beschloss-crisis-years 29: 4, 5, 6, 2, 3'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: 2'
+        base:
+          c: 1f24de04
+          rows:
+            - 'w.nixon-six-crises 353–54: 4, 5, 6'
+            - 'w.pfeiffer-official-history-of-the III, 271, and 271 n.26: ?'
+            - 'w.ambrose-nixon-1987 592: 2'
+            - 'w.gellman-campaign-of-the-century 215: 4, 5, 6, 2, 3'
+            - 'w.beschloss-crisis-years 29: 4, 5, 6, 2, 3'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-20.elections-1960
     when: Oct. 20
     date: '1960-10-20'
@@ -22491,14 +22800,13 @@ entries:
     place: nyc
     thread: elections-1960-kennedy
     c: 'Brooklyn, N.Y., Martin''s store, Fulton and Duffield. Kennedy: a contest "between the comfortable and the concerned"; Nixon runs on "we have never had it so good."'
-    n: '[Remarks of Senator John F. Kennedy, Martin''s Store, Fulton and Duffield, Brooklyn, NY](https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-martins-store-fulton-and-duffield-brooklyn-ny) (Oct. 20, 1960). [[w.communications-freedom-of-communications-part]], 669; [[w.ambrose-nixon-1987]], 587 (the phrase). The hour: "I come here tonight" ([[w.communications-freedom-of-communications-part]], 669): the evening. Names: Kennedy, Nixon.'
+    n: '[Remarks of Senator John F. Kennedy, Martin''s Store, Fulton and Duffield, Brooklyn, NY](https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-martins-store-fulton-and-duffield-brooklyn-ny) (Oct. 20, 1960). [[w.communications-freedom-of-communications-part]], 669; [[w.ambrose-nixon-1987]], 587 (the phrase). The hour: "I come here tonight" ([[w.communications-freedom-of-communications-part]], 669): the evening. To check: [[w.sorensen-kennedy]], 184 (cited by [[w.ambrose-nixon-1987]], 587 n.10). Names: Kennedy, Nixon.'
     src:
       c: 6543ce05
       rows:
         - 'https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-martins-store-fulton-and-duffield-brooklyn-ny: all'
         - 'w.communications-freedom-of-communications-part 669: all'
-        - 'w.ambrose-nixon-1987 587: ?'
-        - 'via w.ambrose-nixon-1987 588 n.13: B'
+        - 'w.ambrose-nixon-1987 587: B'
     tags: [name:kennedy-john-f, name:nixon-richard-m, state:ny, city:nyc, a:place:brooklyn]
     time_band: evening
     time_range:
@@ -23532,6 +23840,121 @@ entries:
         - '[[w.gellman-campaign-of-the-century]]: Nixon reflected a year later that too much thought had gone to substance and too little to appearance, and that his reserve was a sign of a larger miscalculation ([[w.nixon-six-crises]], 339; [[w.gellman-campaign-of-the-century]], 216). In retrospect Nixon thought the broadcasts had made Kennedy better known, and that it might have been better to take "what loss of face would have [been] involved" in refusing to debate "in order to avoid the greater risk of giving my opponent the visibility which he needed" ([[w.gellman-campaign-of-the-century]], 216).'
         - 'Gellman (2021): Horace Schwerin, the research firm''s president and Gellman''s father-in-law, found in comparative studies that the more two men appeared together on television the more alike viewers found them; that the debates decided the election, as Kennedy proposed, seems an exaggeration: Kennedy gained by fighting Nixon to a draw, and other factors were far more important ([[w.gellman-campaign-of-the-century]], 216).'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:howe-quincy, name:castro-fidel, name:khrushchev-nikita-s, name:chancellor-john, name:frank-singiser, name:cronkite-walter, name:john-edwards, name:truman-harry-s, a:place:new-york-city, a:polity:us, a:polity:cu, a:place:berlin]
+    conflict:
+      - field: src
+        ours:
+          c: 92e7fca7
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
+            - 'w.kallina-kennedy-v-nixon 130: 4'
+            - 'w.nixon-rn 220–21: 1, 3, 4'
+            - 'w.nixon-six-crises 351: 1'
+            - 'w.nixon-six-crises 353: 3'
+            - 'w.nixon-six-crises 355: 4'
+            - 'w.sorensen-kennedy 205–06: 1, 4'
+            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.gifford-center-cannot-hold 190: ?'
+            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
+            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
+            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
+            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
+            - 'w.black-richard-m-nixon 413: 8, 6, 10, 11, 9'
+            - 'via w.ambrose-nixon-1987 589 n.15: 10'
+            - 'w.beschloss-crisis-years 30: 1, 4, 6, 11'
+            - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+            - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+            - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        theirs:
+          c: 92e7fca7
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
+            - 'w.kallina-kennedy-v-nixon 130: 4'
+            - 'w.nixon-rn 220–21: 1, 3, 4'
+            - 'w.nixon-six-crises 351: 1'
+            - 'w.nixon-six-crises 353: 3'
+            - 'w.nixon-six-crises 355: 4'
+            - 'w.sorensen-kennedy 205–06: 1, 4'
+            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: 4, 11'
+            - 'w.gifford-center-cannot-hold 190: 4'
+            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: 4, 11'
+            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
+            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
+            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
+            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
+            - 'w.black-richard-m-nixon 413: 8, 6, 10, 11, 9'
+            - 'via w.ambrose-nixon-1987 589 n.15: 10'
+            - 'w.beschloss-crisis-years 30: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+            - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+            - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1962.kraus-the-great-debates: 11'
+        base:
+          c: 92e7fca7
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
+            - 'w.kallina-kennedy-v-nixon 130: 4'
+            - 'w.nixon-rn 220–21: 1, 3, 4'
+            - 'w.nixon-six-crises 351: 1'
+            - 'w.nixon-six-crises 353: 3'
+            - 'w.nixon-six-crises 355: 4'
+            - 'w.sorensen-kennedy 205–06: 1, 4'
+            - 'w.white-making-of-the-president 290, 292, 294–95, 299: 1, 2, 3'
+            - 'w.wofford-of-kennedys-and-kings 64: ?'
+            - 'w.gifford-center-cannot-hold 190: ?'
+            - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
+            - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
+            - 'w.ambrose-nixon-1987 589, 592: 10, 11'
+            - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 7, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 14, 1960, ii: date'
+            - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795–1801: 1, 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1795, 1797, 1801: 8'
+            - 'w.cq-weekly-report Jan. 13, 1961, 33: 9'
+            - 'w.black-richard-m-nixon 413: 8, 6, 10, 11, 9'
+            - 'via w.ambrose-nixon-1987 589 n.15: 10'
+            - 'w.beschloss-crisis-years 30: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+            - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+            - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+            - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+            - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+        from: git merge lists/cal/196010.yaml
     time_zone: America/New_York
   - id: cal.1960-10-21.elections-1960-debates-26
     when: Oct. 21
@@ -24337,8 +24760,9 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 593–94: 2, 3'
         - 'w.cq-weekly-report Oct. 28, 1960, 1798: 4, date'
-        - 'w.black-richard-m-nixon 413: ?'
+        - 'w.black-richard-m-nixon 413: 2'
         - 'w.beschloss-crisis-years 27: 2, 4, 3'
+        - 'via x.1962.kraus-the-great-debates: 2, 3'
     tags: [name:cronkite-walter, name:nixon-richard-m, name:kennedy-john-f, name:allen-george-v, name:khrushchev-nikita-s, a:polity:hu, a:polity:ussr]
   - id: cal.1960-10-21.west-germany
     when: Oct. 21
@@ -27529,19 +27953,12 @@ entries:
     thread: cuba
     c: 'Nixon reiterates that it would be "immoral and dangerous" to aid the anti-Castro rebels: "We do not break our treaties," "We do not work against the United Nations"; American involvement would bring Soviet intervention, "a civil war in Cuba that could easily spread into a conflict, into a world war."'
     n: '[[w.ambrose-nixon-1987]], 594–95. To check: Beck, "Necessary Lies, Hidden Truths," 50–53 (cited by [[w.ambrose-nixon-1987]], 595 n.30). Names: Nixon.'
-    tags: [name:nixon-richard-m, a:polity:cu, a:polity:ussr]
-  - id: cal.1960-10-22.elections-1960-religion
-    when: Oct. 22
-    date: '1960-10-22'
-    thread: elections-1960-religion
-    c: The New York Times reports a rumor that H. L. Hunt of Texas is financing the Nixon campaign. Nixon has not spoken about religion since the Meet the Press appearance of Sept. 11.
-    n: '[[w.ambrose-nixon-1987]], 567 n.35. Made public: [[w.ambrose-nixon-1987]] (1987). To check: *New York Times*, 10/22/60 (cited by [[w.ambrose-nixon-1987]], 567 n.35). Names: Hunt.'
     src:
-      c: 5fe8a7bf
+      c: 1beb92f8
       rows:
-        - 'w.ambrose-nixon-1987 567 n.35: all'
-        - 'via w.ambrose-nixon-1987 567 n.35: A'
-    tags: [ok:fields-place, ok:name-untagged, a:place:texas]
+        - 'w.ambrose-nixon-1987 594–95: all'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A, B'
+    tags: [name:nixon-richard-m, a:polity:cu, a:polity:ussr]
   - id: cal.1960-10-22.west-germany
     when: Oct. 22
     date: '1960-10-22'
@@ -27664,6 +28081,7 @@ entries:
         - 'w.ambrose-nixon-1987 595: 2'
         - 'w.wicker-one-of-us 233: 1, 2'
         - 'w.beschloss-crisis-years 30: 1, 2, 3'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: 2'
     tags: [name:kennedy-john-f, a:polity:cu, name:nixon-richard-m]
     time_range:
       - 1960-10-23T13:00Z
@@ -28101,6 +28519,29 @@ entries:
         - 'w.black-richard-m-nixon 415: 2, 4'
         - 'w.schoultz-that-infernal-little-cuban 139: 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:arbenz-guzman-jacobo, a:polity:cu]
+    conflict:
+      - field: src
+        ours:
+          c: cb4b5acd
+          rows:
+            - 'w.ambrose-nixon-1987 595: 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 2'
+            - 'w.black-richard-m-nixon 415: 2, 4'
+            - 'w.schoultz-that-infernal-little-cuban 139: 2'
+        theirs:
+          c: cb4b5acd
+          rows:
+            - 'w.ambrose-nixon-1987 595: 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 2'
+            - 'w.black-richard-m-nixon 415: 2, 4'
+            - 'via x.undated.beck-necessary-lies-hidden-truths: 2, 3'
+        base:
+          c: cb4b5acd
+          rows:
+            - 'w.ambrose-nixon-1987 595: 2, 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1779: 2'
+            - 'w.black-richard-m-nixon 415: 2, 4'
+        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-23.oil
     when: Oct. 23–25
     date: '1960-10-23'
@@ -29150,20 +29591,19 @@ entries:
         - 'w.wofford-of-kennedys-and-kings 16: 1, 8, 9'
         - 'w.kallina-kennedy-v-nixon 153: 1'
         - 'w.nixon-six-crises 362: 1'
-        - 'w.sorensen-kennedy 188, 215–16: ?'
-        - 'w.ambrose-nixon-1987 596: ?'
+        - 'w.sorensen-kennedy 188, 215–16: 1'
+        - 'w.ambrose-nixon-1987 596: 1, 7'
         - 'w.cq-weekly-report Oct. 28, 1960, 1778: 10, 11, 12'
         - 'w.gellman-campaign-of-the-century 218–19: 6, 7, 4'
         - 'w.hsca-final-report 269: 10, 11, 12'
-        - 'w.farrell-richard-nixon 287: ?'
-        - 'w.black-richard-m-nixon 414: ?'
-        - 'w.wicker-one-of-us 239: ?'
+        - 'w.farrell-richard-nixon 287: 1'
+        - 'w.black-richard-m-nixon 414: 1'
+        - 'w.wicker-one-of-us 239: 1, 7'
         - 'via w.gellman-campaign-of-the-century 219 n.8a: 1, 6, 7'
         - 'via w.gellman-campaign-of-the-century 219 n.8b: 1, 6, 7'
         - 'via w.gellman-campaign-of-the-century 219 n.9a: 4'
         - 'via w.gellman-campaign-of-the-century 219 n.9j: 4'
         - 'via w.gellman-campaign-of-the-century 219 n.9n: 4'
-        - 'via w.ambrose-nixon-1987 597 n.34: 9, 11, 7'
         - 'via x.1997-09.kuhn-footnote-to-history: 1, 11'
         - 'via x.2000.papers-of-mlk: 1'
         - 'via x.1960-10-24.ac-oct-24-26-27-1960: 1, 6, 10'
@@ -29265,9 +29705,9 @@ entries:
       rows:
         - 'w.white-making-of-the-president 315: 1, 2, 3, 4, 5'
         - 'w.mann-walls-of-jericho 283: 2, 4'
-        - 'w.wofford-of-kennedys-and-kings 20: ?'
+        - 'w.wofford-of-kennedys-and-kings 20: 2, 4, 5'
         - 'w.gellman-campaign-of-the-century 221: 6'
-        - 'w.farrell-richard-nixon 288: ?'
+        - 'w.farrell-richard-nixon 288: 4'
         - 'via w.gellman-campaign-of-the-century 221 n.17a: 6'
         - 'via w.gellman-campaign-of-the-century 221 n.17b: 6'
         - 'via w.gellman-campaign-of-the-century 221 n.17c: 6'
@@ -30289,11 +30729,11 @@ entries:
     src:
       c: 77aa1f80
       rows:
-        - 'w.wofford-of-kennedys-and-kings 18: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 216: ?'
-        - 'w.mann-walls-of-jericho 284: ?'
-        - 'w.white-making-of-the-president 322: ?'
-        - 'w.thomas-robert-kennedy 101: ?'
+        - 'w.wofford-of-kennedys-and-kings 18: 2, 3, 4'
+        - 'w.schlesinger-robert-kennedy-and-his 216: 3'
+        - 'w.mann-walls-of-jericho 284: 2, 3'
+        - 'w.white-making-of-the-president 322: 3'
+        - 'w.thomas-robert-kennedy 101: 2, 3'
         - 'w.cq-weekly-report Oct. 28, 1960, 1778: 3'
         - 'w.gellman-campaign-of-the-century 219, 220: 5, 6, 7'
         - 'w.farrell-richard-nixon 287: 5, 6, 7'
@@ -30320,20 +30760,20 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (Kennedy: he telephoned her; her account of his words). [[w.white-making-of-the-president]], 322 ("Early Wednesday morning," Wofford reaches Shriver; Shriver reaches Kennedy at O''Hare Inn as he prepares to leave for Michigan; the call from his room); [[w.wofford-of-kennedys-and-kings]], 18–19 (Shriver: "Jack doesn''t leave O''Hare for another forty minutes"; he waits until Sorensen, Salinger and O''Donnell are out of the room; Coretta King''s account of the words); [[w.mann-walls-of-jericho]], 284 (Shriver places the call; Kennedy speaks "for no more than three minutes"; the words); [[w.schlesinger-robert-kennedy-and-his]], 216–18 (Kennedy in "a motel in the Chicago airport"; to Salinger, arriving at Detroit, "I talked to Mrs. King this morning"); [[w.thomas-robert-kennedy]], 101 (Shriver pleads with Kennedy "In an airport lounge at Chicago''s O''Hare Airport"); [[w.sorensen-kennedy]], 188, 215–16 (the call, opposed at first by "almost all his advisers"; not the day); [[w.goodwin-remembering-america]], 121–22 (Shriver, waiting outside, speaks to Kennedy alone; Kennedy promises to "do all I can"); [[w.sorensen-counselor]], 272 (after "an intensive hotel room debate among his advisors"); [[w.gifford-center-cannot-hold]], 86 ("a much-publicized call"; not the day or the place); [[w.kallina-kennedy-v-nixon]], 153 (the idea Shriver''s and Louis Martin''s; Shriver alone with Kennedy; Shriver places the call, Mrs. King on the line, Kennedy speaking briefly; not the place, the day, Wofford or the words); [[w.wofford-of-kennedys-and-kings]], 18; [[w.witcover-resurrection-of-richard-nixon]], 284 (proposes he telephone Coretta King); [[w.ambrose-nixon-1987]], 596 (the call to Coretta King); [[w.cq-weekly-report]], Nov. 4, 1960, 1834; [[w.gellman-campaign-of-the-century]], 219 (Coretta King''s call to Wofford, his and Shriver''s part, Kennedy''s call and her word to reporters); [[w.farrell-richard-nixon]], 288; [[w.wicker-one-of-us]], 240 (Kennedy''s call). The hour: "Early Wednesday morning" ([[w.white-making-of-the-president]], 322); "this morning" (Kennedy to Salinger, [[w.schlesinger-robert-kennedy-and-his]], 217). The order: after [[cal.1960-10-26.king]], [[w.wofford-of-kennedys-and-kings]], 18 (Shriver tells Kennedy of King''s "middle-of-the-night ride"). Check: Goodwin puts the call "The morning after King''s imprisonment," at his brother''s suggestion by telephone, as Kennedy began to prepare for the fourth debate (Oct. 21), O''Donnell and the political advisers against (121). Check: Kallina, 153, has the call Shriver''s and Louis Martin''s idea, Shriver placing it. See [[cal.1960-10-25.king]]. Names: Shriver, Wofford, Kennedy, Coretta Scott King, Sorensen, Salinger, O''Donnell.'
+    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (Kennedy: he telephoned her; her account of his words). [[w.white-making-of-the-president]], 322 ("Early Wednesday morning," Wofford reaches Shriver; Shriver reaches Kennedy at O''Hare Inn as he prepares to leave for Michigan; the call from his room); [[w.wofford-of-kennedys-and-kings]], 18–19 (Shriver: "Jack doesn''t leave O''Hare for another forty minutes"; he waits until Sorensen, Salinger and O''Donnell are out of the room; Coretta King''s account of the words); [[w.mann-walls-of-jericho]], 284 (Shriver places the call; Kennedy speaks "for no more than three minutes"; the words); [[w.schlesinger-robert-kennedy-and-his]], 216–18 (Kennedy in "a motel in the Chicago airport"; to Salinger, arriving at Detroit, "I talked to Mrs. King this morning"); [[w.thomas-robert-kennedy]], 101 (Shriver pleads with Kennedy "In an airport lounge at Chicago''s O''Hare Airport"); [[w.sorensen-kennedy]], 188, 215–16 (the call, opposed at first by "almost all his advisers"; not the day); [[w.goodwin-remembering-america]], 121–22 (Shriver, waiting outside, speaks to Kennedy alone; Kennedy promises to "do all I can"); [[w.sorensen-counselor]], 272 (after "an intensive hotel room debate among his advisors"); [[w.gifford-center-cannot-hold]], 86 ("a much-publicized call"; not the day or the place); [[w.kallina-kennedy-v-nixon]], 153 (the idea Shriver''s and Louis Martin''s; Shriver alone with Kennedy; Shriver places the call, Mrs. King on the line, Kennedy speaking briefly; not the place, the day, Wofford or the words); [[w.wofford-of-kennedys-and-kings]], 18; [[w.witcover-resurrection-of-richard-nixon]], 284 (proposes he telephone Coretta King); [[w.ambrose-nixon-1987]], 596 (the call to Coretta King); [[w.cq-weekly-report]], Nov. 4, 1960, 1834; [[w.gellman-campaign-of-the-century]], 219 (Coretta King''s call to Wofford, his and Shriver''s part, Kennedy''s call and her word to reporters); [[w.farrell-richard-nixon]], 288; [[w.wicker-one-of-us]], 240 (Kennedy''s call). The hour: "Early Wednesday morning" ([[w.white-making-of-the-president]], 322); "this morning" (Kennedy to Salinger, [[w.schlesinger-robert-kennedy-and-his]], 217). The order: after [[cal.1960-10-26.king]], [[w.wofford-of-kennedys-and-kings]], 18 (Shriver tells Kennedy of King''s "middle-of-the-night ride"). Check: Goodwin puts the call "The morning after King''s imprisonment," at his brother''s suggestion by telephone, as Kennedy began to prepare for the fourth debate (Oct. 21), O''Donnell and the political advisers against (121). Check: Kallina, 153, has the call Shriver''s and Louis Martin''s idea, Shriver placing it. To check: [[w.nixon-six-crises]], 362–63 (cited by [[w.ambrose-nixon-1987]], 596 n.32). See [[cal.1960-10-25.king]]. Names: Shriver, Wofford, Kennedy, Coretta Scott King, Sorensen, Salinger, O''Donnell.'
     src:
       c: 91b49156
       rows:
         - 'https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press: 2, 3'
-        - 'w.white-making-of-the-president 322: ?'
-        - 'w.wofford-of-kennedys-and-kings 18–19: ?'
-        - 'w.mann-walls-of-jericho 284: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 216–18: ?'
-        - 'w.thomas-robert-kennedy 101: ?'
-        - 'w.sorensen-kennedy 188, 215–16: ?'
-        - 'w.goodwin-remembering-america 121–22: ?'
-        - 'w.sorensen-counselor 272: ?'
-        - 'w.gifford-center-cannot-hold 86: ?'
+        - 'w.white-making-of-the-president 322: 2, 3'
+        - 'w.wofford-of-kennedys-and-kings 18–19: 2, 3, 4, 5'
+        - 'w.mann-walls-of-jericho 284: 2, 3'
+        - 'w.schlesinger-robert-kennedy-and-his 216–18: 2, 3'
+        - 'w.thomas-robert-kennedy 101: 2'
+        - 'w.sorensen-kennedy 188, 215–16: 3'
+        - 'w.goodwin-remembering-america 121–22: 2, 3'
+        - 'w.sorensen-counselor 272: 3'
+        - 'w.gifford-center-cannot-hold 86: 3'
         - 'w.kallina-kennedy-v-nixon 153: 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 218 n.110a: 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 218 n.110b: 2, 3'
@@ -30341,8 +30781,8 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 218 n.110d: 2, 3'
         - 'via w.schlesinger-robert-kennedy-and-his 218 n.110e: 2, 3'
         - 'w.wofford-of-kennedys-and-kings 18: 4, 5'
-        - 'w.witcover-resurrection-of-richard-nixon 284: ?'
-        - 'w.ambrose-nixon-1987 596: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 284: 2'
+        - 'w.ambrose-nixon-1987 596: 3'
         - 'w.cq-weekly-report Nov. 4, 1960, 1834: 3'
         - 'w.gellman-campaign-of-the-century 219: 6'
         - 'w.farrell-richard-nixon 288: 7'
@@ -30382,14 +30822,13 @@ entries:
       '4': '1'
       '5': '3'
       '6': '3'
-    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (from the *New York Post*). [[w.wofford-of-kennedys-and-kings]], 20 ("Late that night when the Senator landed in New York, a newsman asked him"; "publicly he confirmed the call"; not the statement promised); [[w.ambrose-nixon-1987]], 596. The hour: "Late that night" ([[w.wofford-of-kennedys-and-kings]], 20). See [[cal.1960-10-26.elections-1960-king]]. Names: Kennedy, Coretta Scott King, Martin Luther King.'
+    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (from the *New York Post*). [[w.wofford-of-kennedys-and-kings]], 20 ("Late that night when the Senator landed in New York, a newsman asked him"; "publicly he confirmed the call"; not the statement promised); [[w.ambrose-nixon-1987]], 596. The hour: "Late that night" ([[w.wofford-of-kennedys-and-kings]], 20). To check: [[w.nixon-six-crises]], 362–63 (cited by [[w.ambrose-nixon-1987]], 596 n.32). See [[cal.1960-10-26.elections-1960-king]]. Names: Kennedy, Coretta Scott King, Martin Luther King.'
     src:
       c: 337695c8
       rows:
         - 'https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press: 2, 5, 6, 4'
-        - 'w.wofford-of-kennedys-and-kings 20: ?'
+        - 'w.wofford-of-kennedys-and-kings 20: 2, 5'
         - 'w.ambrose-nixon-1987 596: 5, 6'
-        - 'via w.ambrose-nixon-1987 597 n.34: 5'
     tags: [name:kennedy-john-f, name:king-coretta-scott, name:king-martin-luther-jr, city:nyc, a:place:new-york-city]
     time_band: night
     time_range:
@@ -30848,6 +31287,12 @@ entries:
     thread: cuba
     c: 'Nixon: "We have quarantined Mr. Castro so that the Cuban people will see what kind of man he is, and in their own good time, and it will be a good time, and sooner, I think, than you think, they will get rid of him in their own way."'
     n: '[[w.ambrose-nixon-1987]], 595; [[w.black-richard-m-nixon]], 415. Names: Nixon, Castro.'
+    src:
+      c: 457b649c
+      rows:
+        - 'w.ambrose-nixon-1987 595: all'
+        - 'w.black-richard-m-nixon 415: all'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A'
     tags: [name:nixon-richard-m, name:castro-fidel]
   - id: cal.1960-10-26.africa-2
     when: Oct. 26
@@ -31145,16 +31590,16 @@ entries:
         - 'w.mann-walls-of-jericho 285: 1'
         - 'via w.mann-walls-of-jericho 285 n.deeply-indebted-to-senator-kennedy.w2: 1'
         - 'via w.mann-walls-of-jericho 285 n.deeply-indebted-to-senator-kennedy.w4: 1'
-        - 'w.wofford-of-kennedys-and-kings 22: ?'
-        - 'w.white-making-of-the-president 323: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 218: ?'
-        - 'w.thomas-robert-kennedy 102: ?'
-        - 'w.gifford-center-cannot-hold 86: ?'
-        - 'w.kallina-kennedy-v-nixon 153: ?'
+        - 'w.wofford-of-kennedys-and-kings 22: 1'
+        - 'w.white-making-of-the-president 323: 2, date'
+        - 'w.schlesinger-robert-kennedy-and-his 218: 1, 2'
+        - 'w.thomas-robert-kennedy 102: 2'
+        - 'w.gifford-center-cannot-hold 86: 2'
+        - 'w.kallina-kennedy-v-nixon 153: 2'
         - 'w.cq-weekly-report Oct. 28, 1960, 1778: 2'
         - 'w.cq-weekly-report Nov. 4, 1960, 1834: date'
-        - 'w.hsca-final-report 269: ?'
-        - 'w.farrell-richard-nixon 288: ?'
+        - 'w.hsca-final-report 269: 2'
+        - 'w.farrell-richard-nixon 288: 2'
         - 'via x.1997-09.kuhn-footnote-to-history: 2'
         - 'via x.2000.papers-of-mlk: 2'
     gloss:
@@ -31554,7 +31999,6 @@ entries:
         - 'via w.kallina-kennedy-v-nixon 154 n.52b: 1'
         - 'w.ambrose-nixon-1987 596: ?'
         - 'w.wicker-one-of-us 240–41: ?'
-        - 'via w.ambrose-nixon-1987 597 n.34: all'
     tags: [name:kennedy-robert-f, name:mitchell-oscar, name:king-martin-luther-jr, city:nyc, a:place:new-york-city, a:place:georgia]
     time_band: morning
     time_range:
@@ -32239,7 +32683,7 @@ entries:
       '8': '6'
       '9': '1'
       '10': '1'
-    n: 'Address in Philadelphia at a Rally of the Nixon for President Committee of Pennsylvania, [1960–61 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867) (Oct. 28, 1960). [[w.ambrose-nixon-1987]], 600; [[w.cq-weekly-report]], Nov. 4, 1960, 1835. [[w.cq-weekly-report]], Nov. 11, 1960, 1877; [[w.gellman-campaign-of-the-century]], 243–44; [[w.black-richard-m-nixon]], 416 (Eisenhower''s answer to Kennedy''s picture of his record). To check: [[w.frank-ike-and-dick]]; [[w.ambrose-eisenhower]]. Names: Eisenhower, Nixon, Kennedy.'
+    n: 'Address in Philadelphia at a Rally of the Nixon for President Committee of Pennsylvania, [1960–61 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=867) (Oct. 28, 1960). [[w.ambrose-nixon-1987]], 600; [[w.cq-weekly-report]], Nov. 4, 1960, 1835. [[w.cq-weekly-report]], Nov. 11, 1960, 1877; [[w.gellman-campaign-of-the-century]], 243–44; [[w.black-richard-m-nixon]], 416 (Eisenhower''s answer to Kennedy''s picture of his record). To check: [[w.frank-ike-and-dick]]; [[w.ambrose-eisenhower]]; [[w.white-making-of-the-president]], 309 (cited by [[w.ambrose-nixon-1987]], 600 n.45). Names: Eisenhower, Nixon, Kennedy.'
     src:
       c: 7377a914
       rows:
@@ -32252,7 +32696,6 @@ entries:
         - 'via w.gellman-campaign-of-the-century 244 n.60b: 9, 10'
         - 'via w.gellman-campaign-of-the-century 244 n.60c: 9, 10'
         - 'via w.gellman-campaign-of-the-century 244 n.60e: 9, 10, 4, 7, 8'
-        - 'via w.ambrose-nixon-1987 601 n.48: 2, 3'
         - 'via x.1960.ppa-1960-61-pp-806-807-815: 9, 10, 7'
         - 'via x.1960-10-28.eisenhower-speech-oct-28-1960-el-mp16: 9, 10, 7'
         - 'via x.1960-10-29.wp-and-nyt-oct-29-1960: 9, 10, 7'
@@ -32365,11 +32808,11 @@ entries:
       rows:
         - 'w.wofford-of-kennedys-and-kings 22–23: 1, 2, 3'
         - 'w.mann-walls-of-jericho 285: 1, 3'
-        - 'w.gifford-center-cannot-hold 86–87: ?'
-        - 'w.white-making-of-the-president 323: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 218: ?'
-        - 'w.thomas-robert-kennedy 102: ?'
-        - 'w.goodwin-remembering-america 122: ?'
+        - 'w.gifford-center-cannot-hold 86–87: 1, 3'
+        - 'w.white-making-of-the-president 323: 3'
+        - 'w.schlesinger-robert-kennedy-and-his 218: 3'
+        - 'w.thomas-robert-kennedy 102: 3'
+        - 'w.goodwin-remembering-america 122: 3'
         - 'w.kallina-kennedy-v-nixon 155: 3'
         - 'w.gifford-center-cannot-hold 87: 4'
         - 'via w.kallina-kennedy-v-nixon 155 n.53: 3'
@@ -33474,6 +33917,7 @@ entries:
         - 'w.ambrose-nixon-1987 600: all'
         - 'w.black-richard-m-nixon 416: all'
         - 'via w.ambrose-nixon-1987 600 n.44: B, C'
+        - 'via x.1960-10-29.new-york-times-truman-oakland: A'
     tags: [name:truman-harry-s, name:nixon-richard-m, a:place:oakland]
   - id: cal.1960-10-28.berlin-and-vienna
     when: Oct. 28
@@ -35041,7 +35485,7 @@ entries:
       c: fec18047
       rows:
         - 'w.gellman-campaign-of-the-century 243: all'
-        - 'w.farrell-richard-nixon 289: ?'
+        - 'w.farrell-richard-nixon 289: A'
         - 'via w.gellman-campaign-of-the-century 243 n.58a: all'
         - 'via x.1997.lasby-eisenhowers-heart-attack: all'
     tags: [name:snyder-howard-mcc, name:eisenhower-dwight-d, name:nixon-richard-m, name:mamie-eisenhower]
@@ -35122,6 +35566,18 @@ entries:
     c: Frenzel, an SPD member of the Bundestag, is arrested on suspicion of treason for Czechoslovakia.
     n: '[[w.akten-zur-auswartigen-politik]], no. 368, 1573 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Frenzel. Check: the place.'
     tags: [name:alfred-frenzel, a:polity:cs]
+  - id: cal.1960.elections-1960-nixon-8
+    when: Oct. 28
+    date: '1960-10-28'
+    place: centralia-il
+    thread: elections-1960-nixon
+    c: Centralia, Ill. Nixon tells of his brother Harold, dying of tuberculosis, who wanted a pony badly; his parents held a family council and said buying it would leave no money for shoes for the younger brother, "an awfully hard decision" but the right one.
+    n: '[[w.ambrose-nixon-1987]], 587. To check: [[w.white-making-of-the-president]], 302 (cited by [[w.ambrose-nixon-1987]], 587 n.9). Names: Nixon. The day: [[cal.1960-10-28.oil]].'
+    src:
+      c: e45ef7b9
+      rows:
+        - 'w.ambrose-nixon-1987 587: all'
+    tags: [name:nixon-richard-m, a:place:centralia-il]
   - id: cal.1960-10-29.elections-1960
     when: Oct. 29
     date: '1960-10-29'
@@ -35919,6 +36375,12 @@ entries:
     also: [elections-1960-kennedy]
     c: 'Kennedy on *Face the Nation*: cooperation with the OAS pledged, and opposition to "naked force."'
     n: '[[w.ambrose-nixon-1987]], 595; [[w.black-richard-m-nixon]], 415. Names: Kennedy.'
+    src:
+      c: 1471967d
+      rows:
+        - 'w.ambrose-nixon-1987 595: all'
+        - 'w.black-richard-m-nixon 415: all'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A'
     tags: [name:kennedy-john-f, a:polity:cu]
   - id: cal.1960-10-30.press-and-broadcasting
     when: Oct. 30
@@ -35964,7 +36426,7 @@ entries:
       c: 12f292cb
       rows:
         - 'w.gellman-campaign-of-the-century 240: all'
-        - 'w.aitken-nixon ch. 14 at n.40: ?'
+        - 'w.aitken-nixon ch. 14 at n.40: A, B'
         - 'via w.gellman-campaign-of-the-century 240 n.41a: all'
         - 'via w.gellman-campaign-of-the-century 240 n.41b: all'
         - 'via w.gellman-campaign-of-the-century 240 n.41c: A, B'
@@ -36059,9 +36521,9 @@ entries:
         - 'w.farrell-richard-nixon 291: 12, 13, 14'
         - 'w.black-richard-m-nixon 414: 8, 10, 11, 6, 12, 13, 14, 2, 9, 7'
         - 'via w.ambrose-nixon-1987 597 n.34: 8'
-        - 'via w.ambrose-nixon-1987 599 n.43: 11'
         - 'via x.1960-10.pearson-column-hughes-loan: 4, 8, 6, 13'
         - 'via x.1960.pearson-diary-oct-nov-1960: 12'
+        - 'via x.1960-10-27.new-york-times-hughes-loan: 4'
     tags: [name:pearson-drew, name:nixon-richard-m, name:hughes-howard-r-jr, name:maheu-robert-a, name:hannah-nixon, a:place:miami, a:place:manila]
   - id: cal.1960-10-31.elections-1960
     when: Oct. 31
@@ -36089,11 +36551,11 @@ entries:
         - 'via w.hess-republican-establishment 157 n.*b: 6, 7, 2'
         - 'w.white-making-of-the-president 309: 6, 7'
         - 'w.ambrose-nixon-1987 600–01: 11, 12, 9, 10'
-        - 'w.gellman-campaign-of-the-century 244: ?'
+        - 'w.gellman-campaign-of-the-century 244: 6, 7'
         - 'w.aitken-nixon ch. 14 at nn.36, 38: 4'
-        - 'w.farrell-richard-nixon 289: ?'
+        - 'w.farrell-richard-nixon 289: 11, 12'
         - 'w.black-richard-m-nixon 416: 5'
-        - 'w.wicker-one-of-us 242–43: ?'
+        - 'w.wicker-one-of-us 242–43: 2'
         - 'via w.gellman-campaign-of-the-century 244 n.61a: 6, 7'
         - 'via w.gellman-campaign-of-the-century 244 n.61b: 6, 7'
         - 'via w.gellman-campaign-of-the-century 244 n.61c: 6, 7'
@@ -36103,6 +36565,7 @@ entries:
         - 'via x.undated.ddep-xxi-pp-2109-2111-2128-2129: 7'
         - 'via x.1960-10-28.medical-diary-oct-28-31-nov-1: 7'
         - 'via x.1960-11-01.nyt-and-wp-nov-1-2-1960: 7'
+        - 'via w.aitken-nixon ch.14 n.36: 2, 11'
     gloss:
       title: Commentary
       text:
@@ -36235,7 +36698,7 @@ entries:
     thread: elections-1960-king
     also: [king, civil-rights-the-executive]
     c: 'The last week of October, the campaign train, by Nixon''s account. Klein asks his comment on Robert Kennedy''s call to King''s judge; Nixon: King is "getting a bum rap," but no lawyer should call the judge. Klein tells the press "no comment." Rogers proposes a statement by Hagerty that Justice has been told to look into King''s rights; the White House will not approve it.{1} Nixon asks Attorney General Rogers whether King''s constitutional rights are not infringed, an opening for the federal government to intervene.{2} By Klein''s account of 1987, Nixon''s staff would do something to show concern; Nixon vetoes it, fearing it would "look like he was pandering" to black voters.{3}'
-    n: '[[w.nixon-six-crises]], 362–63; [[w.ambrose-nixon-1987]], 596; [[w.aitken-nixon]], ch. 14 at n.18 (Rogers, and the "no comment"). [[w.wicker-one-of-us]], 239–40 (Nixon''s own account, the "bum rap" and "no comment"; Klein''s account of 1987). Check: Mann, 283, has Nixon''s advisers consider urging him to express concern for King and his wife, and conclude that it might alienate white voters. See [[cal.1960-10-25.king]]. Names: Klein, Robert Kennedy, King, Nixon, Rogers, Hagerty.'
+    n: '[[w.nixon-six-crises]], 362–63; [[w.ambrose-nixon-1987]], 596; [[w.aitken-nixon]], ch. 14 at n.18 (Rogers, and the "no comment"). [[w.wicker-one-of-us]], 239–40 (Nixon''s own account, the "bum rap" and "no comment"; Klein''s account of 1987). Check: Mann, 283, has Nixon''s advisers consider urging him to express concern for King and his wife, and conclude that it might alienate white voters. To check: [[w.safire-before-the-fall]], 49 (cited by [[w.aitken-nixon]], ch. 14 n.17). See [[cal.1960-10-25.king]]. Names: Klein, Robert Kennedy, King, Nixon, Rogers, Hagerty.'
     src:
       c: 285f95ec
       rows:
@@ -36243,8 +36706,8 @@ entries:
         - 'w.ambrose-nixon-1987 596: 2'
         - 'w.aitken-nixon ch. 14 at n.18: 2, 3'
         - 'w.wicker-one-of-us 239–40: 3'
-        - 'via w.ambrose-nixon-1987 597 n.34: 2'
         - 'via x.1987-03-30.klein-interview-wicker: 3'
+        - 'via x.1960.nixon-wlp-box-17: 1, 2'
     tags: [name:klein-herbert-g, name:kennedy-robert-f, name:king-martin-luther-jr, name:nixon-richard-m, name:rogers-william-p, name:hagerty-james-c]
   - id: cal.1960-10.elections-1960-7
     when: Oct.
@@ -36461,16 +36924,17 @@ entries:
     when: Oct.
     date: 1960-10
     thread: elections-1960-religion
-    c: 'Anti-Catholic literature traced to a press in a building on Long Island owned by H. L. Hunt. Hunt then gives the campaign a large donation; Robert Kennedy has it returned: a Kennedy administration might want to prosecute the press''s owner. By Seigenthaler''s account.{1} *The New York Times* reports a rumor (Oct. 22) that H. L. Hunt of Texas is financing the anti-Catholic pamphlets.{2}'
+    c: 'Anti-Catholic literature traced to a press in a building on Long Island owned by H. L. Hunt. Hunt then gives the campaign a large donation; Robert Kennedy has it returned: a Kennedy administration might want to prosecute the press''s owner. By Seigenthaler''s account.{1} *The New York Times* reports a rumor (Oct. 22) that H. L. Hunt of Texas is financing the anti-Catholic pamphlets.{2} Nixon himself does not speak about religion after the Meet the Press appearance of Sept. 11.{3}'
     n: '[[w.thomas-robert-kennedy]], 99–100; [[w.ambrose-nixon-1987]], 567. To check: John Seigenthaler oral history, JFK Library (cited by [[w.thomas-robert-kennedy]], 99). Names: Robert Kennedy, Seigenthaler. Check: the month; Thomas: "That fall."'
     src:
-      c: 33ca6486
+      c: dcccd8b2
       rows:
         - 'w.thomas-robert-kennedy 99–100: 1'
         - 'via w.thomas-robert-kennedy 99 n.h-l-hunt-donation: 1'
-        - 'w.ambrose-nixon-1987 567: 2'
         - 'via w.ambrose-nixon-1987 567 n.35: 2'
-    tags: [name:kennedy-robert-f, name:seigenthaler-john, a:place:texas]
+        - 'w.ambrose-nixon-1987 567: 2, 3'
+    tags: [name:kennedy-robert-f, name:seigenthaler-john, a:place:texas, ok:fields-place, ok:name-untagged]
+    aliases: [cal.1960-10-22.elections-1960-religion]
   - id: cal.1960-10.king
     when: Oct., late
     date: 1960-10
@@ -38171,34 +38635,37 @@ entries:
     at: after 1960-10-13
     thread: elections-1960-kennedy
     c: 'Late in the campaign Kennedy modifies his position on Quemoy and Matsu: he would fight to defend them if an attack on them appeared a prelude to an attack on Formosa itself.'
-    n: '[[w.ambrose-nixon-1987]], 588. Names: Kennedy.'
+    n: '[[w.ambrose-nixon-1987]], 588. Check: the day. Names: Kennedy.'
     src:
       c: 341b6e87
       rows:
         - 'w.ambrose-nixon-1987 588: all'
-        - 'via w.ambrose-nixon-1987 589 n.15: all'
     tags: [name:kennedy-john-f, ok:fields-place, a:place:quemoy, a:place:matsu, a:polity:roc]
   - id: cal.1960-10.elections-1960-nixon-2
-    when: Oct.
-    date: 1960-10
+    when: Oct. 25
+    date: '1960-10-25'
     place: marietta-oh
     thread: elections-1960-nixon
     c: 'Marietta, Ohio. Nixon: "there are new frontiers, new frontiers here in America, new frontiers all over the universe in which we live," but the way to cross them is to remember how the old were crossed, by pioneers with individual spirit and faith in themselves.'
-    n: '[[w.ambrose-nixon-1987]], 589. To check: [[w.white-making-of-the-president]], 304 (cited by [[w.ambrose-nixon-1987]], 589 n.14). Names: Nixon. Check: the day; the whistle-stop account has Marietta on Oct. 25 or 26 (see [[cal.1960-10-24.elections-1960-2]]).'
+    n: '[[w.ambrose-nixon-1987]], 589. To check: [[w.white-making-of-the-president]], 304 (cited by [[w.ambrose-nixon-1987]], 589 n.14). Names: Nixon. The day: [Remarks of the Vice President, National Guard Armory, Marietta, OH](https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-national-guard-armory-marietta-oh) (Oct. 25, 1960).'
     src:
       c: f2f8880b
       rows:
         - 'w.ambrose-nixon-1987 589: all'
-        - 'via w.ambrose-nixon-1987 589 n.15: B'
+        - 'https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-national-guard-armory-marietta-oh: A, B'
     tags: [name:nixon-richard-m, a:place:marietta-oh]
   - id: cal.1960-10.cuba-bay-of-pigs-4
-    when: Oct., before Oct. 20
-    date: 1960-10
-    at: before 1960-10-20
+    when: By Oct. 20
+    date: '1960-10-20'
     thread: cuba-bay-of-pigs
     also: [latin-america-guatemala, migration]
-    c: Cuban refugees in Miami warn Kennedy's people of "an invasion fever" among Cuban exiles in Guatemala, who fear they are being "rushed into it and that they are not yet equipped for it"; the prediction of an invasion worries Kennedy.
+    c: Cuban refugees in Miami warn Kennedy's people of "an invasion fever" among Cuban exiles in Guatemala, who fear they are being "rushed into it and that they are not yet equipped for it"; Castro's prediction of an invasion worries Kennedy.
     n: '[[w.ambrose-nixon-1987]], 591. To check: Beck, "Necessary Lies, Hidden Truths," 52–54 (cited by [[w.ambrose-nixon-1987]], 591 n.20). Names: Kennedy. Check: the day.'
+    src:
+      c: 26f4f2f0
+      rows:
+        - 'w.ambrose-nixon-1987 591: all'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A, B'
     tags: [name:kennedy-john-f, ok:fields-place, a:place:miami, a:polity:gt, a:polity:cu]
   - id: cal.1960-10.press-and-broadcasting
     when: Oct., late
@@ -38208,6 +38675,12 @@ entries:
     also: [latin-america-guatemala]
     c: 'On Nixon''s Cuba and Guatemala remarks: Reston, who had praised Nixon in the fourth debate and called Kennedy''s call to aid the rebels "probably the worst blunder of the campaign," now calls Nixon''s account of the Guatemalan coup "the joke of the weekend in the Latin American embassies"; Lippmann writes of "Mr. Nixon''s show of righteous indignation as false and insincere"; Krock, in the *Times*, finds Nixon "promptly sacrificed his advantage" on Cuba by alluding to Guatemala.'
     n: '[[w.ambrose-nixon-1987]], 595; [[w.black-richard-m-nixon]], 415 (Lippmann and Krock). To check: Beck, "Necessary Lies, Hidden Truths," 50–53 (cited by [[w.ambrose-nixon-1987]], 595 n.30). Names: Reston, Lippmann, Krock, Nixon, Kennedy. Check: the days of the columns.'
+    src:
+      c: 5fe68e85
+      rows:
+        - 'w.ambrose-nixon-1987 595: all'
+        - 'w.black-richard-m-nixon 415: B, C'
+        - 'via x.undated.beck-necessary-lies-hidden-truths: A, B, C'
     tags: [name:reston-james, name:lippmann-walter, name:krock-arthur, name:nixon-richard-m, name:kennedy-john-f, a:polity:cu, a:polity:gt]
   - id: cal.1960-10.elections-1960-king
     when: Oct., after King's release
@@ -38223,7 +38696,7 @@ entries:
       c: 1ade4287
       rows:
         - 'w.ambrose-nixon-1987 596–97: 4, 5'
-        - 'w.aitken-nixon ch. 14 at n.19: ?'
+        - 'w.aitken-nixon ch. 14 at n.19: 4'
         - 'w.farrell-richard-nixon 288, 626 n.: 2'
         - 'w.wicker-one-of-us 241: 4, 5, 2, 3'
         - 'via x.undated.nixon-unpublished-comment-king: 2'
@@ -38828,7 +39301,7 @@ entries:
       c: d7b66e4a
       rows:
         - 'w.gellman-campaign-of-the-century 240–41: all'
-        - 'w.farrell-richard-nixon 287: ?'
+        - 'w.farrell-richard-nixon 287: A'
         - 'via w.gellman-campaign-of-the-century 241 n.45a: all'
         - 'via w.gellman-campaign-of-the-century 241 n.45b: all'
         - 'via x.undated.mor-row-black-man-in-the-white: A'
@@ -38851,7 +39324,7 @@ entries:
       c: a070cd2b
       rows:
         - 'w.gellman-campaign-of-the-century 241: 3, 5, 6, 7'
-        - 'w.farrell-richard-nixon 288: ?'
+        - 'w.farrell-richard-nixon 288: 5, 6'
         - 'w.wicker-one-of-us 240: 2'
         - 'via w.gellman-campaign-of-the-century 241 n.46b: 2, 3, 5, 6'
         - 'via w.gellman-campaign-of-the-century 241 n.46c: 3, 5, 6'
@@ -38979,7 +39452,7 @@ entries:
       c: 4cc207b2
       rows:
         - 'w.gellman-campaign-of-the-century 269: all'
-        - 'w.farrell-richard-nixon 279: ?'
+        - 'w.farrell-richard-nixon 279: A'
         - 'via w.gellman-campaign-of-the-century 269 n.88: all'
     tags: [name:kennedy-john-f, name:truman-harry-s, name:johnson-lyndon-b]
   - id: cal.1960-10.elections-1960-nixon-20
@@ -39056,7 +39529,12 @@ entries:
     follows:
       - cal.1960-10-12.elections-1960
     c: After Lodge's Harlem pledge, Margery Petersen, one of Nixon's secretaries, is seconded to Lodge to mind him and coordinate his statements. By her account he takes campaigning as almost beneath him, goes off for weekends, naps and keeps erring in speeches; late in the campaign, when the ticket is close to winning, his team drafts a concession statement, which she refuses to type.
-    n: '[[w.aitken-nixon]], ch. 14 at n.24. Made public: Aitken, 1993. To check: Margery Peterson Acker, interview with Jonathan Aitken, July 1990 (cited by [[w.aitken-nixon]], ch. 14 n.24). Names: Lodge, Petersen.'
+    n: '[[w.aitken-nixon]], ch. 14 at n.24. Made public: Aitken, 1993. Check: the day. To check: Margery Peterson Acker, interview with Jonathan Aitken, July 1990 (cited by [[w.aitken-nixon]], ch. 14 n.24). Names: Lodge, Petersen.'
+    src:
+      c: bcad4c1e
+      rows:
+        - 'w.aitken-nixon ch. 14 at n.24: all'
+        - 'via x.1990-07.margery-peterson-acker-interview-aitken: A, B, C'
     tags: [name:lodge-henry-cabot, name:margery-petersen, a:place:harlem]
   - id: cal.1960-10.elections-1960-nixon-22
     when: Oct., late
@@ -39065,10 +39543,15 @@ entries:
     thread: elections-1960-nixon
     c: 'Stockton, Calif., well after midnight: Nixon slumps into a chair and cannot be woken by shaking or shouting. Rogers, fearing a coma, calls Don Hughes, who judges it total exhaustion; they carry him to bed. Tucked in, Nixon mumbles, "I think God is with us."'
     n: '[[w.aitken-nixon]], ch. 14 at n.46 (by Hughes). Made public: Aitken, 1993. Check: the day of the Stockton stop, and which Rogers. To check: James D. Hughes, interview with Jonathan Aitken, March 1990 (cited by [[w.aitken-nixon]], ch. 14 nn.46–47). Names: Nixon, Rogers, Hughes.'
+    src:
+      c: 1374ca9b
+      rows:
+        - 'w.aitken-nixon ch. 14 at n.46: all'
+        - 'via x.1990-03.james-d-hughes-interview-aitken: A, B, C, D'
     tags: [name:nixon-richard-m, name:rogers-william-p, name:don-hughes, city:stockton, state:ca, ok:fields-time, ok:fields-place, a:place:stockton]
   - id: cal.1960-10.elections-1960-religion-11
-    when: Oct.
-    date: 1960-10
+    when: By Oct. 28
+    date: '1960-10-28'
     thread: elections-1960-religion
     c: 'Claude Robinson, Nixon''s pollster, informs Nixon: "Contrary to rumors, Catholic support of the Nixon-Lodge ticket appears to be rising"; "bigotry may have less influence than one might think."'
     n: '[[w.farrell-richard-nixon]], 280. Names: Robinson, Nixon, Lodge.'
@@ -39085,12 +39568,11 @@ entries:
     thread: opinion
     also: [elections-1960-debates]
     c: 'Gallup: of those surveyed, 43 percent think Kennedy won the first debate, 29 call it a toss-up and 23 give it to Nixon; after all four, 42 percent say Kennedy won the debates, 30 favor Nixon and 23 call them even.'
-    n: '[[w.farrell-richard-nixon]], 285, 625 n.. Names: Kennedy, Nixon.'
+    n: '[[w.farrell-richard-nixon]], 285, 625 n.. Check: the days of the two surveys. Names: Kennedy, Nixon.'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-10.elections-1960-nixon-23
-    when: Oct., late
-    date: 1960-10
-    at: after 1960-10-20
+    when: Oct. 25–Nov. 7
+    date: '1960-10-25'
     thread: elections-1960-nixon
     c: In the last two weeks Nixon campaigns like a berserker; the party rallies and, with Eisenhower's help, eclipses the Democrats in news coverage and outspends them on television advertising.{1} The press sees Kennedy's slim lead in the Gallup poll, won over the debates from a few points behind, as a portent of a coming landslide.{2}
     n: '[[w.farrell-richard-nixon]], 286. Names: Nixon, Eisenhower, Kennedy.'
@@ -39133,14 +39615,17 @@ entries:
     thread: elections-1960-nixon
     also: [republican-party]
     part_of: cal.1960-10-31.elections-1960
-    c: 'The White House, after the luncheon, by William Ewald''s account: the angry President complains to Hall, "Goddammit, he looks like a loser to me!" Hall describes Eisenhower hunching his shoulders in imitation of a withdrawn Nixon: "When I had an officer like that in World War II, I relieved him."'
-    n: '[[w.wicker-one-of-us]], 242. To check: [[w.halberstam-powers-that-be]], 472 (cited by [[w.wicker-one-of-us]], 242 n.23). Names: Ewald, Eisenhower, Hall, Nixon.'
+    c: 'The White House, after the luncheon, by William Ewald''s account: the angry President complains to Hall, "Goddammit, he looks like a loser to me!"{1} Hall describes Eisenhower hunching his shoulders in imitation of a withdrawn Nixon: "When I had an officer like that in World War II, I relieved him."{2} In another telling the words are that Nixon "doesn''t look like a winner to me."{3}'
+    n: '[[w.wicker-one-of-us]], 242; [[w.farrell-richard-nixon]], 290. To check: [[w.halberstam-powers-that-be]], 472 (cited by [[w.wicker-one-of-us]], 242 n.23). Names: Ewald, Eisenhower, Hall, Nixon.'
     src:
-      c: 44e40d7d
+      c: fc1950ba
       rows:
-        - 'w.wicker-one-of-us 242: all'
-        - 'via w.wicker-one-of-us 242 n.22: A'
+        - 'w.wicker-one-of-us 242: 1, 2'
+        - 'via w.wicker-one-of-us 242 n.22: 1'
+        - 'w.farrell-richard-nixon 290: 3'
+        - 'via x.undated.hall-interview-halberstam: 1, 3'
     tags: [name:william-b-ewald, name:eisenhower-dwight-d, name:hall-leonard-w, name:nixon-richard-m]
+    aliases: [cal.1960.elections-1960-nixon-47]
     time_range:
       - 1960-10-31T16:00Z
       - 1960-10-31T21:00Z
@@ -39250,18 +39735,16 @@ entries:
     thread: elections-1960-religion
     also: [labor]
     c: A United Auto Workers pamphlet, "Which Do You Choose? Liberty or Bigotry?", with the Statue of Liberty and a hooded Klansman, goes to Detroit autoworkers. The Michigan Fair Election Practices Committee condemns it as inflammatory; Walter Reuther apologizes, not having seen it; Eisenhower denounces its implication that a vote for Nixon is a vote for bigotry.{1} The AFL-CIO's Committee on Political Education puts out a pamphlet that makes the issue not Kennedy against Nixon but "liberty vs. bigotry."{2}
-    n: '[[w.gellman-campaign-of-the-century]], 190, 269; [[w.ambrose-nixon-1987]], 567; [[w.gellman-campaign-of-the-century]], 269. Check: Gellman, 269, has the pamphlet "Liberty or Bigotry" the United Auto Workers''; whether it is this one. Names: Reuther, Eisenhower, Nixon, Kennedy. Check: the days.'
+    n: '[[w.gellman-campaign-of-the-century]], 190, 269; [[w.ambrose-nixon-1987]], 567; [[w.gellman-campaign-of-the-century]], 269. Check: Gellman, 269, has the pamphlet "Liberty or Bigotry" the United Auto Workers''; whether it is this one. To check: [[w.nixon-six-crises]], 366 (cited by [[w.ambrose-nixon-1987]], 567 n.34). Names: Reuther, Eisenhower, Nixon, Kennedy. Check: the days.'
     src:
       c: 0672f0bd
       rows:
         - 'w.gellman-campaign-of-the-century 190: 1'
         - 'via w.gellman-campaign-of-the-century 190 n.91a: 1'
         - 'via w.gellman-campaign-of-the-century 190 n.91b: 1'
-        - 'w.ambrose-nixon-1987 567: 2'
         - 'w.ambrose-nixon-1987 567: 1, 2'
         - 'w.gellman-campaign-of-the-century 269: 1, 2'
         - 'via w.gellman-campaign-of-the-century 269 n.88: 1'
-        - 'via w.ambrose-nixon-1987 567 n.35: 2'
     gloss:
       title: Commentary
       text:
@@ -39574,6 +40057,28 @@ entries:
     c: 'Goldwater, after the last television debate, to Nixon: the nation wants firmness, "a tough attitude toward Russia," at the risk of war rather than "the slow dribbling away" of Versailles, Potsdam, Yalta, Tehran and Korea. To Len Hall: conservatives of both parties speak of staying home, pushed by Dan Smoot and Robert Welch.'
     n: '[[w.perlstein-before-the-storm]], 134. Made public: [[w.perlstein-before-the-storm]], 134 (2001). Names: Goldwater, Nixon, Hall, Smoot, Welch.'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:hall-leonard-w, name:dan-smoot, name:welch-robert, ok:fields-place, a:polity:ussr, a:place:versailles, a:place:potsdam, a:place:yalta, a:place:tehran]
+  - id: cal.1960.elections-1960-nixon-9
+    when: Oct., the final weeks
+    date: 1960-10
+    thread: elections-1960-nixon
+    c: 'Nixon, haggard, makes slips in the final weeks: "Peace and surrender" for "Peace without surrender"; "We are going to make far more progress in education in the next four years than we did under the past administration"; "I will say this of my opponent, no man has done a better job of fighting Communism in the U.N. than Henry Cabot Lodge." In the campaign he calls Kennedy an advocate of "retreat and surrender."'
+    n: '[[w.ambrose-nixon-1987]], 587, 613 ("retreat and surrender"). To check: [[w.white-making-of-the-president]], 302 (cited by [[w.ambrose-nixon-1987]], 587 n.12). Names: Nixon, Lodge, Kennedy.'
+    src:
+      c: 7668e19a
+      rows:
+        - 'w.ambrose-nixon-1987 587, 613: A, B, C, D'
+    tags: [name:nixon-richard-m, name:lodge-henry-cabot, name:kennedy-john-f]
+  - id: cal.1960.elections-1960-kennedy-3
+    when: Oct., late in the campaign
+    date: 1960-10
+    thread: elections-1960-kennedy
+    c: Toward the end of the campaign Kennedy finds it harder to get up in the morning; an aide brings him out of bed by asking, "What do you suppose Nixon's doing while you're lying there?"
+    n: '[[w.ambrose-nixon-1987]], 587. To check: [[w.sorensen-kennedy]], 179 (cited by [[w.ambrose-nixon-1987]], 587 n.11). Names: Kennedy, Nixon.'
+    src:
+      c: 571ae679
+      rows:
+        - 'w.ambrose-nixon-1987 587: all'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, ok:fields-time]
   - id: cal.1960-11.japan
     when: Oct.–Dec.
     date: 1960-10

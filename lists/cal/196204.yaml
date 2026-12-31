@@ -126,7 +126,6 @@ entries:
         - 'w.ambrose-nixon-1987 638–40: 4, 5, 7, 9, 10'
         - 'w.gellman-campaign-of-the-century xvi, xvii: 2'
         - 'w.farrell-richard-nixon 302: 3'
-        - 'via w.ambrose-nixon-1987 639 n.55: 5'
         - 'via w.ambrose-nixon-1987 640 n.56: 7'
         - 'via w.ambrose-nixon-1987 640 n.58: 9'
         - 'via w.ambrose-nixon-1987 640 n.59: 10'
@@ -11575,8 +11574,7 @@ entries:
     src:
       c: 1e569641
       rows:
-        - 'w.farrell-richard-nixon 302: ?'
-        - 'via w.ambrose-nixon-1987 643 n.68: 1'
+        - 'w.farrell-richard-nixon 302: 1'
         - 'w.ambrose-nixon-1987 642: 1, 2'
     gloss:
       title: Commentary
@@ -11591,7 +11589,13 @@ entries:
     place: los-angeles
     thread: republican-party
     c: The Nixons move into the new house, its completion, due in early December, long put back; most of the furnishings are gifts, all expensive.
-    n: '[[w.ambrose-nixon-1987]], 653. To check: RN to Frank Jameson and to Abplanalp, Apr. 2, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 653 n.10). Names: Nixon, Pat Nixon.'
+    n: '[[w.ambrose-nixon-1987]], 653. Check: the day. To check: RN to Frank Jameson and to Abplanalp, Apr. 2, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 653 n.10). Names: Nixon, Pat Nixon.'
+    src:
+      c: 6ec594fc
+      rows:
+        - 'w.ambrose-nixon-1987 653: all'
+        - 'via x.1962-04-02.nixon-to-jameson: A, B'
+        - 'via x.1962-04-02.nixon-to-abplanalp: A, B'
     tags: [name:nixon-richard-m, name:nixon-pat, state:ca]
   - id: cal.1962-04.elections-1962-2
     when: Apr.
@@ -11612,6 +11616,8 @@ entries:
         - 'w.black-richard-m-nixon 434: 3'
         - 'via w.ambrose-nixon-1987 657 n.24: 5'
         - 'via w.ambrose-nixon-1987 657 n.25: 6'
+        - 'via x.1962-04.chotiner-file: 4'
+        - 'via x.1962-04-18.moscow-to-nixon: 2'
     tags: [name:howard-jarvis, name:lloyd-wright, name:reagan-ronald, name:chotiner-murray-m, name:woods-rose-mary, name:nixon-richard-m, name:alvin-moscow, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-04.soviet-union-2
     when: Apr.
@@ -12006,16 +12012,22 @@ entries:
     date: 1962-04
     thread: elections-1960-nixon
     also: [king]
-    c: 'Booker quotes Nixon, who has "great respect" for King: the Democrats "unethically" used the King case to woo Negro voters and paint "my unconcern" in the big cities; weak locally, eight years of racial progress were erased; Negroes, Nixon believed, "would examine our record and not be swayed by one particular thing." Nixon, Booker holds, missed how well Democrats pushed the case and that silence could swing an election.'
-    n: '[[w.gellman-campaign-of-the-century]], 320; [[w.farrell-richard-nixon]], 299 (Nixon angry at the black voters who left him). Names: Booker, Nixon, King. Check: the date of Booker''s article, "What Republicans Must Do".'
+    c: 'Booker quotes Nixon, who has "great respect" for King: the Democrats "unethically" used the King case to woo Negro voters and paint "my unconcern" in the big cities;{1} weak locally, eight years of racial progress were erased; Negroes, Nixon believed, "would examine our record and not be swayed by one particular thing."{2} Nixon, Booker holds, missed how well Democrats pushed the case and that silence could swing an election.{3} "I could have become president. I needed only 5 percent more votes in the Negro areas," Nixon says;{5} the party had only a handful of Negro Republicans and no organization there, and Nixon might have campaigned harder in Negro neighborhoods.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+    n: '[[w.gellman-campaign-of-the-century]], 320; [[w.farrell-richard-nixon]], 299 (Nixon angry at the black voters who left him); [[w.farrell-richard-nixon]], 288–89. Names: Booker, Nixon, King. Check: the date of Booker''s article, "What Republicans Must Do".'
     src:
-      c: 132aaae7
+      c: 7b911bab
       rows:
-        - 'w.gellman-campaign-of-the-century 320: all'
-        - 'w.farrell-richard-nixon 299: ?'
-        - 'via w.gellman-campaign-of-the-century 320 n.43: all'
-        - 'via x.undated.booker-what-republicans-must-do: D'
+        - 'w.gellman-campaign-of-the-century 320: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 320 n.43: 1, 2, 3'
+        - 'via x.undated.booker-what-republicans-must-do: 3'
+        - 'w.farrell-richard-nixon 299: 2'
+        - 'w.farrell-richard-nixon 288–89: 5, 6'
+        - 'via x.1962-04.ebony-april-1962: 5'
     tags: [name:simeon-booker, name:nixon-richard-m, name:king-martin-luther-jr]
+    aliases: [cal.1962.elections-1960-nixon]
   - id: cal.1962-04.china-5
     when: Apr.–Aug.
     date: 1962-04
