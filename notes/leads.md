@@ -8615,3 +8615,12 @@ Points to settle:
 - XIII, doc. 299: Kennedy's letter to Fanfani, not found by the editors: `cal.1962-03-09.italy`.
 - II, doc. 124: the full record of the Honolulu conference (RG 84, Saigon Embassy Files); its summary is II, doc. 125: `cal.1962-03-21.vietnam-3`.
 - VIII, doc. 74: the Yarborough report on Colombia and the Army report on Latin American cold war programs: `cal.1962-03-22.defense`.
+
+## Cankao xiaoxi, Apr. 8 and 9, 1960 (ckxx-1960-04-08, merged Dec. 31, 2026)
+
+- cal.1960-04-07.europe-and-the-alliance-france and its parts: de Gaulle at Westminster Hall. *Cankao xiaoxi* of Apr. 9, p. 3 gives 两千万 (20 million) for the people in misery; the calendar has two billion from the French text, which stands.
+- The F-106 flight (cal.1960-03-23.defense-air): printed as 30 hours 17 minutes over 2,500 miles; a U.S. record would settle it.
+- *Newsweek*, Feb. 15, 1960 (cal.1960-02-15.china-agriculture-irrigation), and *The Times*, Apr. 4 (cal.1960-04-04.cuba): the originals are the primary witnesses and were not read.
+- The works Griffin was to see (枢地, cal.1960-04-05.taiwan-2) and the Jakarta woman sentenced (陈振宝, cal.1960-04-05.overseas-chinese-3): the names.
+- The Jakarta paper *Borba* quotes (社会使节报, cal.1960-04-03.yugoslavia-3): the name.
+- cal.1960-04-06.nepal-2: the Speaker, 克·普·乌帕德亚亚 (tagged `name:k-p-upadhyaya`): the person, from a Nepali or Indian record.
