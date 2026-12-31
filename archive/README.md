@@ -65,11 +65,11 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R31 | C24 [28c5] |
 | R32, R34 | C25 [05f5]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
-| R24 | C27 [60e8] |
+| R24 | C27 [9ea0] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
 | R35 to R43 | C30 [09d4]; `notes/guide/reading.md`, "Witnesses" |
-| R44, R48 | C31 [b1dd] |
+| R44, R48 | C31 [ac75] |
 | R50 | C32 [03a9] |
 | R49, R51, R52, R53 (files) | C35 [74b9] |
 | R54, R54a, R55, R56 | C36 [e43f]; `notes/guide/reading-a-copy.md` |

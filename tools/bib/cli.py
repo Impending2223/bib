@@ -1380,7 +1380,7 @@ def cmd_setup(series, a):
     cmd = "python3 tools/bibcli.py git-merge %O %A %B %P"
     subprocess.run(["git", "config", "merge.bib.name", "bib entry-level merge"], cwd=HERE, check=True)
     subprocess.run(["git", "config", "merge.bib.driver", cmd], cwd=HERE, check=True)
-    print("registered the entry-level merge driver for lists/*/*.yaml (see .gitattributes)")
+    print("registered the entry-level merge driver for lists/*/*.yaml, works/*.yaml and sources/witnesses/*.yaml (see .gitattributes)")
 
 
 def cmd_git_merge(a):

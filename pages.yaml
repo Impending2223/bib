@@ -2096,9 +2096,12 @@ places:
   - from: '1963-01-01'
     label: 1963–1964
     page: places-drv-1963
-  - from: '1965-01-01'
-    label: 1965–1966
-    page: places-drv-1965
+  - page: places-drv-1965
+    from: '1965-01-01'
+    label: '1965'
+  - page: places-drv-1966
+    from: '1966-01-01'
+    label: '1966'
   - page: places-drv-1967
     from: '1967-01-01'
     label: '1967'
@@ -2336,9 +2339,12 @@ places:
     label: 1962–1969
     page: places-nl-1962
   paris:
-  - page: places-paris-1960
+  - page: places-paris-1960Q1
     from: '1960-01-01'
-    label: '1960'
+    label: Jan.–June 1960
+  - page: places-paris-1960Q3
+    from: '1960-07-01'
+    label: July–Dec. 1960
   - page: places-paris-1961
     from: '1961-01-01'
     label: '1961'
@@ -3337,6 +3343,7 @@ retired:
 - places-moscow-1960
 - places-new-york-city-1960
 - places-new-york-state-1960
+- places-paris-1960
 - places-peking-1960
 - places-uk-1960
 - places-uk-1961
