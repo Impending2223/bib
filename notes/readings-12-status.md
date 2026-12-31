@@ -4,11 +4,11 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-Dec. 30, 9 p.m.: LeoGrande and Kornbluh merged (229 entries added) and Schoultz, 106-240, merged (432 added). The long lines of both are split where they ran well past 100 words (`inbox/merged/2026-12-31-long-lines.yaml`). Full check: 0 errors. Nothing is in hand. Next, when the queue session writes: Schoultz e, 241-259 and the listed pages; then Rabe, *Most Dangerous Area*.
+Dec. 30, 9 p.m.: LeoGrande and Kornbluh merged (229 entries added) and Schoultz, 106-240, merged (432 added). The long lines of both are split where they ran well past 100 words (`inbox/merged/2026-12-31-long-lines.yaml`). Full check: 0 errors. Next after the rest of Schoultz: Rabe, *Most Dangerous Area*.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
-**No new reader** (the queue session, Dec. 30, 7 p.m., for the weekly budget): start no reader, part or book until it writes again.
+**This week's last reading** (the owner, Dec. 31, `rules/owner-words/2026-12.md`): the rest of Schoultz, 241-259 and the 74 later pages, by one reader (`schoultze`), from 5 p.m. Pacific on Dec. 31; then merge, tidy, full check, push, one message to the queue session. Nothing else of the list this week: Rabe waits.
 
 ## The first three copies
 
