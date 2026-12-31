@@ -921,6 +921,30 @@ def cmd_stemma(series, a):
     return 0
 
 
+def claims_untied(series, a):
+    """`./bib claims untied [IDS] [--lower | --reset WHY]`: the entries with some sources tied to a sentence and others to
+    none, and their ceiling (claims.py, STYLE 12)."""
+    from . import claims
+    got = [(e["id"], claims.untied(e)) for _, e in claims.calendar(series) if not a.ids or e["id"] in a.ids]
+    got = [x for x in got if x[1]]
+    if a.ids:
+        for eid, rows in got:
+            print(eid, *rows, sep="\n    ")
+        return 0
+    top = (claims.ceiling() or {}).get("untied")
+    n = len(got)
+    if a.reset or (a.lower and (top is None or n < top)):
+        why = a.reset or "lowered by ./bib claims untied --lower"
+        store.dump_yaml({"untied": n, "why": why}, os.path.join(store.ROOT, claims.CEILING), header=[
+            "The most calendar entries that may tie some of their sources to a sentence and leave others tied to none",
+            "(tools/bib/claims.py, STYLE 12). ./bib check fails above it. Written by ./bib claims untied --lower."])
+        top = n
+    for eid, _ in got:
+        print(eid)
+    print(f"{n:,} entries, {sum(len(r) for _, r in got):,} sources tied to none; the ceiling {top if top is None else f'{top:,}'}")
+    return 0
+
+
 def cmd_claims(series, a):
     """Each calendar entry's units and the sources for each (tools/bib/claims.py): show, stats, remap."""
     from . import claims
@@ -928,6 +952,8 @@ def cmd_claims(series, a):
         for k, v in claims.stats(series).items():
             print(f"{v:8,}  {k}")
         return 0
+    if a.what == "untied":
+        return claims_untied(series, a)
     if a.what == "seed":
         for eid in a.ids:
             hit = series.get(eid)
@@ -1462,11 +1488,13 @@ def main(argv=None):
     x.add_argument("--min", type=int, default=10)
     x = sub.add_parser("audit-patches", help="pending patches read together before merging: overlaps, collisions")
     x.add_argument("patches", nargs="+")
-    x = sub.add_parser("claims", help="each calendar entry's units and their sources: show IDS [--inline], stats, seed IDS")
-    x.add_argument("what", choices=["show", "stats", "seed"])
+    x = sub.add_parser("claims", help="each calendar entry's units and their sources: show IDS [--inline], stats, seed IDS, untied")
+    x.add_argument("what", choices=["show", "stats", "seed", "untied"])
     x.add_argument("ids", nargs="*")
     x.add_argument("--inline", action="store_true")
     x.add_argument("--write", action="store_true")
+    x.add_argument("--lower", action="store_true", help="untied: bring the ceiling down to the count")
+    x.add_argument("--reset", metavar="WHY", help="untied: set the ceiling to the count, up or down, with the reason")
     x = sub.add_parser("notes-coverage", help="pages a work is cited for with no notes registered: notes-coverage CARD...")
     x.add_argument("cards", nargs="+")
     x.add_argument("--limit", type=int, default=60)
