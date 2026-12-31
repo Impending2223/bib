@@ -8607,3 +8607,11 @@ Points to settle:
 ### Foreign
 - cal.1962-03-19.defense: the stockpile committee's recommendation of Mar. 2 (IX, doc. 349 n.2) and the storage policies of April 1961 (n.6), both not found; Kennedy Library, National Security Files, Kaysen Series.
 - cal.1962-03-16.vietnam-pacification-7: the Hickey-Donnell report (II, doc. 116 n.2), not found.
+
+## FRUS documents of Mar. 21-22, 1962 (frus-1962-03-9, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-9-sonnet.md)
+
+- XXII, doc. 353 n.4: the agreement on the first and second GARIOA installments (14 UST 202), only the treaty cite printed: `cal.1962-09-11.japan`.
+- XXIV, doc. 313: when Felt told Sarit and Phoumi that no military support would follow a broken cease-fire; the memorandum of Phoumi's talk with Forrestal and Sullivan: `cal.1962-03-21.laos-6`.
+- XIII, doc. 299: Kennedy's letter to Fanfani, not found by the editors: `cal.1962-03-09.italy`.
+- II, doc. 124: the full record of the Honolulu conference (RG 84, Saigon Embassy Files); its summary is II, doc. 125: `cal.1962-03-21.vietnam-3`.
+- VIII, doc. 74: the Yarborough report on Colombia and the Army report on Latin American cold war programs: `cal.1962-03-22.defense`.
