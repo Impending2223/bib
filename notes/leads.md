@@ -8601,3 +8601,15 @@ Points to settle:
 ### Foreign
 
 - The 1.8 million francs' recipient and the cryptonyms of FRUS 1964-68, XXIII, doc. 118 (`cal.1962-07-24.congo-7`) are not declassified; identity to be sought in later releases.
+
+## FRUS July 27-28, 1962 (frus-1962-07-9, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-9-sonnet.md)
+
+### Foreign
+
+- MacDonald's talk with Chen Yi (FRUS XXII, doc. 145; `cal.1962-07-19.china-leadership-14`): no Chinese record of its substance read.
+- Haya de la Torre's memorandum to Loeb (FRUS XII, doc. 422; `cal.1962-07-24.latin-america-peru-2`): the Spanish original not read.
+
+### National
+
+- FRUS XXIV, docs. 412 and 415: the passages on the CIA's dealings with Souvanna are undeclassified (`cal.1962-07-27.laos`, `cal.1962-07-28.laos-2`).
+- The Aug. 15 and Aug. 31 answers to NSAM 174 (`cal.1962-08-15.testing`, `cal.1962-08-31.testing-2`): not read; Department of State, S/S-NSC Files, Lot 72 D 316.
