@@ -8580,3 +8580,14 @@ Points to settle:
 - No source is named by the notes for the Macmillan ejection seat (p. 369), Peking in April 1960 (p. 376) or Thompson's hypothesis (p. 375).
 - p. 325: Khrushchev scrapped the army reduction within a year (`cal.1961-07-08.berlin-and-vienna-2`).
 - pp. 335-336: the Red River Dave song of the Powers trial.
+
+## Freedman, Kennedy's Wars, pp. 3-160 (Dec. 31, 2026; notes/book-checks/freedman{a,g,b}-sonnet.md)
+
+- Houston speech (p. 4), Rayburn swearing in Johnson (3), the June 10, 1961 publication of the aides-mémoire, Rusk "perfect" (Lovett, 37) and the CIA profile's wording (55): the page tells less than the entry; no cite set.
+- William Bundy as Nitze's deputy (p. 37): not told as a unit of its own.
+- No year in the source: Robert Kennedy on having been "more energetic than wise" (p. 7; Wofford, 426); Acheson on Stevenson (36; Brinkley, 47); Herter on first use (50).
+- Verify the paper of Kennedy's review of Liddell Hart (p. 423 n.6, *Saturday Evening Post*, Sept. 3, 1960).
+- To date from the named sources: Adenauer favoring a blockade (Kastner, 18); Horelick and Rush on Khrushchev's pattern; Kennedy's approval of 1,840 nuclear missiles.
+- `cal.1961-04-05.cuba-3`: Higgins, *The Perfect Failure*, 116, for the occasion of Kennedy's remark on a blockade.
+- Senator Kennedy on the revolt against Batista (p. 123 n.1): tie to its speech. *The Ugly American* sent to every senator (pp. 154-55): check the year.
+- `cal.1962-04.democratic-party-2`: Freedman (23) has "Macoby"; check the spelling of the name (Michael Maccoby).

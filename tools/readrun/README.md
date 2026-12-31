@@ -19,6 +19,7 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `reid.py [--write] TREE PATCH...`: new entries whose id bears another date than their `date:` get the right id, with every link to them; before `bringin.py`.
 - `unionedges.py BYWORK TREEFILE`: appends the edges of a tree's by-work file that the main one lacks (when a later part of a book is brought in).
 - `rehash.py`: claim maps whose hash an agent made of the line with its `{n}` marks get the right one; maps stale here and not on `main` are listed. Run after each merge.
+- `splitlong.py SPEC.yaml`: splits over-long lines into parts (C8) at the sentences a reader has chosen and written in the spec; moves their cuts, claim rows, cites and name tags with them.
 - `setmap.py ID...`: sets the hash of a claim map whose rows have been read beside the changed line.
 
 ## Joining the reading sessions' branches
