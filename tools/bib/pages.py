@@ -64,6 +64,10 @@ STYLE:
     is estimated from its days' blocks on the built page (day_sizes): what stands before the first day (the
     indicators, the month's undated block) with the first, an intercalary day with the day it stands before. The names
     of each: loose.third_names; `bar`, the top bar's ("Jan. 中, 1960"; calsplit.py, STYLE 17).
+ 8. A plan also cuts a page nearly at its budget (ROOM), the calendar's aside: in December 2026 three rounds of four
+    stopped at `./bib pages` after a whole build, each time for a page that the last plan had left just under. So
+    `./bib pages --plan` run on the last round's build, before the next round's `./bib prcheck`, cuts beforehand what the
+    new entries would have carried over.
 """
 import bisect
 import html
@@ -140,6 +144,9 @@ def family(name):
 def budget(name):
     c = conf()
     return int((c.get("budgets") or {}).get(family(name), c.get("budget") or DEFAULT_BUDGET))
+
+
+ROOM = 0.07      # a plan cuts a page within this share of its budget too, the calendar's aside (STYLE 8)
 
 
 def fill():
@@ -933,9 +940,10 @@ def stubbed(text):
     return "location.replace" in text and "<main id=\"doc\">" not in text
 
 
-def measure(out):
+def measure(out, room=0):
     """[{page, bytes, units, unit, budget, over, exempt, stub, family}] for every built page, largest first: the
-    HTML alone (a calendar page's days' month files load when opened, lazydays.py)."""
+    HTML alone (a calendar page's days' month files load when opened, lazydays.py). room: a page, the calendar's aside,
+    counts as over from this share under its budget (a plan's: STYLE 8)."""
     rows = []
     live = live_pages()
     for name, path in built(out).items():
@@ -948,7 +956,7 @@ def measure(out):
         n = os.path.getsize(path)
         b = budget(name)
         units = len(rx.findall(text))
-        over = n > b and not exempt(name)
+        over = n > (b if fam == "cal" else b * (1 - room)) and not exempt(name)
         rows.append({"page": name, "bytes": n, "units": units, "unit": unit, "budget": b,
                      "over": over, "exempt": exempt(name), "stub": stubbed(text), "family": fam,
                      "alone": over and (fam == "names" and units == 1 and one_year(name)     # no split divides it
@@ -1511,7 +1519,7 @@ def live_pages(c=None):
 def plan(out):
     """Write the proposal into the plan: pages.yaml for Names, Works, the Executive and Congress; list.yaml for the
     calendar. A page a split replaces is kept in `retired` (pages.yaml) or `retired_parts` (list.yaml)."""
-    prop = propose(out)
+    prop = propose(out, measure(out, ROOM))
     c = dict(conf())
     retired = list(c.get("retired") or [])
     if prop.get("names"):

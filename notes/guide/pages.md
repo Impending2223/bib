@@ -9,7 +9,9 @@ The owner, Nov. 19, 2026: "Do we need to split Works? Do we need to split Names 
                        year of one person over it, or a calendar page of half a third of a month, is marked and reported, not
                        planned: no split divides it); --all lists the forwarding stubs too
 ./bib pages --plan     the proposal written into the plan: pages.yaml (Names, Works, the Executive, Congress) and
-                       lists/cal/list.yaml `split:` (the calendar); the next ./bib build applies it
+                       lists/cal/list.yaml `split:` (the calendar); the next ./bib build applies it. It also cuts a page within 7 percent of
+                       its budget, the calendar's aside: run it on the last round's build before ./bib prcheck,
+                       and the round's own entries do not carry a page over at the end of a new build
 ```
 
 `pages.yaml` holds both the budget and the plan: `budget` (5 MB of HTML a page), `budgets` (the calendar's own, the owner's "some 8 MB" of Nov. 12), `fill` (a split packs its parts to 70 percent of the budget, room to grow), `why`, `exempt` (`series.html`, the one-page reader, whole by design), then the splits the plan wrote, and `retired`. Edit it by hand only to hold or undo a split.
