@@ -38,7 +38,9 @@ The third is a few rules that ask for the thing you object to. C8 tells an agent
 - `./bib patch-check` refuses an edit that only adds words to a line without marking them as a part of their own with their own source. `add-words` marks them.
 - `tools/places/about.py` tags the nation an entry implies, by its thread or by an adjective in its line. This needs your ruling: section 3, K.
 
-## 3. What needs your ruling
+## 3. What needed your ruling
+
+Answered in full on Dec. 31, 2026: "Adopt I, F, G, and H, and drop J." (`rules/owner-words/2026-12.md`). B and C were settled by C8, C17, C20, C21, C27 and C30 as they now stand; E was dropped as out of date. F, G, H and I were adopted as the rules session amended them that day: F warns first, and refuses only at a score where at least half the pairs prove true; G takes out only warnings that `./bib tidy` mends; H waits until the libraries' addresses are seen to be reachable; I is in C2 and L5. J was dropped.
 
 The rules session read every draft at commit 54c18d14 and advised adopting A to F, H and I, most with amended wording, G as a job of its own, and J only after a count. The wording below is as it amended it. All of it fits the size limits. Once you rule, the queue session makes the rule changes in one pull request of their own (S16).
 
