@@ -8601,3 +8601,9 @@ Points to settle:
 - Nhân Dân and Thời Mới, Mar. 30, on China's aid protocol.
 - Renmin ribao: Shi Xiangsheng's article on urban communes, as AFP reports it, Apr. 4.
 - House Appropriations Committee hearing: Parsons's testimony on Burma, published about Apr. 5.
+
+## FRUS documents of Mar. 17-20, 1962 (frus-1962-03-8, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-8-sonnet.md)
+
+### Foreign
+- cal.1962-03-19.defense: the stockpile committee's recommendation of Mar. 2 (IX, doc. 349 n.2) and the storage policies of April 1961 (n.6), both not found; Kennedy Library, National Security Files, Kaysen Series.
+- cal.1962-03-16.vietnam-pacification-7: the Hickey-Donnell report (II, doc. 116 n.2), not found.
