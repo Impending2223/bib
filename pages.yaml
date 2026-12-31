@@ -68,9 +68,12 @@ names:
   - page: names-arch-aristot
     from: arch
     label: Arch–Aristot
-  - page: names-aristov-az
+  - page: names-aristov-ayt
     from: aristov
-    label: Aristov–Az
+    label: Aristov–Ayt
+  - page: names-ayu-az
+    from: ayu
+    label: Ayu–Az
   b:
   - page: names-ba-bale
     from: b
@@ -87,9 +90,12 @@ names:
   - page: names-bax-begg
     from: bax
     label: Bax–Begg
-  - page: names-begi-ben
+  - page: names-begi-bennett
     from: begi
-    label: Begi–Ben
+    label: Begi–Bennett
+  - page: names-bennett-ben
+    from: bennett-
+    label: Bennett–Ben
   - page: names-beq-bettse
     from: beq
     label: Beq–Betts, E
@@ -145,10 +151,14 @@ names:
     label: Bundy, McGeorge
     only: bundy-mcgeorge
     years:
-    - page: names-bundymcgeorge-1960-64
+    - page: names-bundymcgeorge-1960-63
       from: 1960
+      to: 1963
+      label: Bundy, McGeorge, 1960–63
+    - page: names-bundymcgeorge-1964
+      from: 1964
       to: 1964
-      label: Bundy, McGeorge, 1960–64
+      label: Bundy, McGeorge, 1964
     - page: names-bundymcgeorge-1965-68
       from: 1965
       to: 1968
@@ -237,9 +247,12 @@ names:
     from: cronin-
     label: Cronin–Cz
   d:
-  - page: names-da-degas
+  - page: names-da-davisji
     from: d
-    label: Da–De, Gas
+    label: Da–Davis, Ji
+  - page: names-davisjo-degas
+    from: davis-jo
+    label: Davis, Jo–De, Gas
   - page: names-degau-dega
     from: de-gau
     label: de Gaulle, Charles
@@ -353,9 +366,12 @@ names:
   - page: names-flemingj-fort
     from: fleming-j
     label: Fleming, J–Fort
-  - page: names-forta-frederic
+  - page: names-forta-frankj
     from: forta
-    label: Forta–Frederic
+    label: Forta–Frank, J
+  - page: names-frankk-frederic
+    from: frank-k
+    label: Frank, K–Frederic
   - page: names-frederick-fuk
     from: frederick
     label: Frederick–Fuk
@@ -659,10 +675,14 @@ names:
       from: 1961
       to: 1961
       label: Khrushchev, Nikita S., 1961
-    - page: names-khrushchevnikitas-1962-63
+    - page: names-khrushchevnikitas-1962
       from: 1962
+      to: 1962
+      label: Khrushchev, Nikita S., 1962
+    - page: names-khrushchevnikitas-1963
+      from: 1963
       to: 1963
-      label: Khrushchev, Nikita S., 1962–63
+      label: Khrushchev, Nikita S., 1963
     - page: names-khrushchevnikitas-1964-70
       from: 1964
       to: 1970
@@ -676,9 +696,12 @@ names:
   - page: names-killi-kingmari
     from: killi
     label: Killi–King, Mari
-  - page: names-kingmart-kingm
+  - page: names-kingmart-kingmartinlutherj
     from: king-mart
-    label: King, Mart–King, M
+    label: King, Mart–King, Martin Luther J
+  - page: names-kingmartinluthers-kingm
+    from: king-martin-luther-s
+    label: King, Martin Luther S–King, M
   - page: names-kingn-kirilenkoandreip
     from: king-n
     label: King, N–Kirilenko, Andrei P
@@ -891,9 +914,12 @@ names:
   - page: names-na-nassera
     from: n
     label: Na–Nasser, A
-  - page: names-nasserg-nehrub
+  - page: names-nasserg-nasserg
     from: nasser-g
-    label: Nasser, G–Nehru, B
+    label: Nasser, G–Nasser, G
+  - page: names-nasserm-nehrub
+    from: nasser-m
+    label: Nasser, M–Nehru, B
   - page: names-nehruj-ngodinhc
     from: nehru-j
     label: Nehru, J–Ngo, Dinh C
@@ -1120,9 +1146,12 @@ names:
   - page: names-songr-sout
     from: song-r
     label: Song, R–Sout
-  - page: names-souv-span
+  - page: names-souv-souvann
     from: souv
-    label: Souv–Span
+    label: Souv–Souvann
+  - page: names-souvant-span
+    from: souvant
+    label: Souvant–Span
   - page: names-spar-stend
     from: spar
     label: Spar–Stend
@@ -1511,7 +1540,10 @@ threads:
     label: '1961'
   - page: threads-britain-1962
     from: '1962-01-01'
-    label: 1962–1965
+    label: '1962'
+  - page: threads-britain-1963
+    from: '1963-01-01'
+    label: 1963–1965
   - page: threads-britain-1966
     from: '1966-01-01'
     label: 1966–1969
@@ -1715,6 +1747,13 @@ threads:
   - page: threads-civil-rights-bill-1964
     from: '1964-01-01'
     label: 1964–1968
+  comecon:
+  - page: threads-comecon-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: threads-comecon-1966
+    from: '1966-01-01'
+    label: 1966–1970
   congo:
   - page: threads-congo-1960
     from: '1960-01-01'
@@ -1803,7 +1842,10 @@ threads:
     label: '1962'
   - page: threads-europe-and-the-alliance-1963
     from: '1963-01-01'
-    label: 1963–1969
+    label: 1963–1966
+  - page: threads-europe-and-the-alliance-1967
+    from: '1967-01-01'
+    label: 1967–1969
   european-community:
   - page: threads-european-community-1960
     from: '1960-01-01'
@@ -1876,7 +1918,10 @@ threads:
   intelligence:
   - page: threads-intelligence-1960
     from: '1960-01-01'
-    label: 1960–1965
+    label: 1960–1962
+  - page: threads-intelligence-1963
+    from: '1963-01-01'
+    label: 1963–1965
   - page: threads-intelligence-1966
     from: '1966-01-01'
     label: 1966–1976
@@ -1887,6 +1932,13 @@ threads:
   - page: threads-israel-1967
     from: '1967-01-01'
     label: 1967–1969
+  king:
+  - page: threads-king-1960
+    from: '1960-01-01'
+    label: 1960–1964
+  - page: threads-king-1965
+    from: '1965-01-01'
+    label: 1965–1972
   laos:
   - page: threads-laos-1960Q1
     from: '1960-01-01'
@@ -2021,7 +2073,10 @@ threads:
     label: 1960–1961
   - page: threads-vietnam-1962
     from: '1962-01-01'
-    label: 1962–1964
+    label: 1962–1963
+  - page: threads-vietnam-1964
+    from: '1964-01-01'
+    label: '1964'
   - page: threads-vietnam-1965
     from: '1965-01-01'
     label: '1965'
@@ -2047,7 +2102,10 @@ threads:
   west-germany:
   - page: threads-west-germany-1960
     from: '1960-01-01'
-    label: Jan. 1960–Mar. 1961
+    label: '1960'
+  - page: threads-west-germany-1961
+    from: '1961-01-01'
+    label: Jan.–Mar. 1961
   - page: threads-west-germany-1961Q2
     from: '1961-04-01'
     label: Apr.–Sept. 1961
@@ -2441,7 +2499,10 @@ places:
     label: Oct.–Dec. 1960
   - page: places-new-york-city-1961
     from: '1961-01-01'
-    label: 1961–1963
+    label: '1961'
+  - page: places-new-york-city-1962
+    from: '1962-01-01'
+    label: 1962–1963
   - page: places-new-york-city-1964
     from: '1964-01-01'
     label: 1964–1966
@@ -2777,6 +2838,13 @@ places:
   - from: '1962-01-01'
     label: 1962–1969
     page: places-th-1962
+  tr:
+  - page: places-tr-1960
+    from: '1960-01-01'
+    label: 1960–1963
+  - page: places-tr-1964
+    from: '1964-01-01'
+    label: 1964–1969
   uar:
   - page: places-uar-1960
     from: '1960-01-01'
@@ -2930,9 +2998,15 @@ places:
   - page: places-us-1961-08-late
     from: '1961-08-21'
     label: Late Aug. 1961
-  - page: places-us-1961-09
+  - page: places-us-1961-09-early
     from: '1961-09-01'
-    label: Sept. 1961
+    label: Early Sept. 1961
+  - page: places-us-1961-09-mid
+    from: '1961-09-11'
+    label: Mid-Sept. 1961
+  - page: places-us-1961-09-late
+    from: '1961-09-21'
+    label: Late Sept. 1961
   - page: places-us-1961-10
     from: '1961-10-01'
     label: Oct. 1961
@@ -3023,9 +3097,12 @@ places:
   - from: '1964-08-01'
     label: Aug.–Sept. 1964
     page: places-us-1964-08
-  - from: '1964-10-01'
-    label: Oct. 1964–Jan. 1965
-    page: places-us-1964Q4
+  - page: places-us-1964Q4
+    from: '1964-10-01'
+    label: Oct.–Dec. 1964
+  - page: places-us-1965
+    from: '1965-01-01'
+    label: Jan. 1965
   - from: '1965-02-01'
     label: Feb.–Mar. 1965
     page: places-us-1965-02
@@ -3347,10 +3424,12 @@ retired:
 - names-alia-aristot
 - names-alia-az
 - names-andersonrobert-aristot
+- names-aristov-az
 - names-ba-barnettrob
 - names-ba-begg
 - names-ba-blanch
 - names-barnettros-begg
+- names-begi-ben
 - names-begi-bettse
 - names-begi-blanch
 - names-blanck-boum
@@ -3362,6 +3441,7 @@ retired:
 - names-breat-buckleyo
 - names-buckleyw-bung
 - names-buckleyw-bz
+- names-bundymcgeorge-1960-64
 - names-bunk-bz
 - names-ca-carol
 - names-ca-castl
@@ -3378,6 +3458,7 @@ retired:
 - names-collinsjl-cout
 - names-collinsjl-cz
 - names-couv-cz
+- names-da-degas
 - names-da-dengf
 - names-da-deo
 - names-degau-deo
@@ -3396,6 +3477,7 @@ retired:
 - names-eisenhowerj-ez
 - names-fa-fleminga
 - names-fa-fort
+- names-forta-frederic
 - names-forta-fuk
 - names-ga-gauc
 - names-ga-gibbonsh
@@ -3439,7 +3521,9 @@ retired:
 - names-khr-killh
 - names-khr-kissic
 - names-khrushchevnikitas-1960-61
+- names-khrushchevnikitas-1962-63
 - names-khrushchevnikitas-1962-70
+- names-kingmart-kingm
 - names-kingmart-kirilenkoandreip
 - names-kissin-koma
 - names-kissin-kost
@@ -3473,6 +3557,7 @@ retired:
 - names-na-ngodinhc
 - names-na-nguyenkhang
 - names-na-nis
+- names-nasserg-nehrub
 - names-ngodinhd-nguyenkhang
 - names-nguyenkhanh-nis
 - names-nit-nz
@@ -3511,6 +3596,7 @@ retired:
 - names-shor-stend
 - names-songr-span
 - names-songr-stend
+- names-souv-span
 - names-stenn-sua
 - names-stenn-sullivanwilliamc
 - names-stenn-sz
@@ -3565,6 +3651,7 @@ retired:
 - places-us-1960Q4
 - places-us-1961-01
 - places-us-1961-08
+- places-us-1961-09
 - places-us-1961Q1x
 - places-us-1961Q2
 - places-us-1961Q3
