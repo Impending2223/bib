@@ -249,3 +249,11 @@ def test_a_tagged_persons_surname_is_the_person(small):
 def test_a_nickname_is_no_nation(small):
     assert about.implied({"id": "cal.x"}, 'George "Dutch" Moore of Maryland.', None) == []
     assert about.implied({"id": "cal.x"}, "The Dutch envoy.", None) == ["a:polity:nl"]
+
+
+def test_a_threads_code_name_is_no_place(small, monkeypatch):
+    monkeypatch.setattr(about, "CODE_NAMES", {("Buffalo", "vietnam-buffalo")})
+    line = {"id": "cal.x", "c": "Buffalo. A message to Hanoi."}
+    assert about.about({**line, "thread": "vietnam-buffalo"}, small) == ([], [])
+    assert about.about({**line, "thread": "vietnam", "also": ["vietnam-buffalo"]}, small) == ([], [])
+    assert about.about({**line, "thread": "vietnam"}, small)[0] == ["a:place:buffalo"]

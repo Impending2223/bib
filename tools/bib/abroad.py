@@ -1,0 +1,177 @@
+"""Economic indicators abroad: the United Kingdom, West Germany, France, Japan, Italy and Canada, by month (the owner's
+choice, Dec. 30, 2026: "Full table"; "Show now, fill in later").
+
+    sources/foreign-indicators/<country>-<measure>.yaml    one series, written by tools/indicators/make_foreign.py
+
+`load` makes of them one indicator series a measure (abroad-cpi, abroad-industrial-production, abroad-unemployment,
+abroad-reserves, abroad-discount-rate; kind: abroad), a row a month, {p, by: {country: its row}}: so the month's set, the
+statements of concepts and the master page (tools/bib/indicators.py, tools/bib/concepts.py) take them as they take the
+rest, with one statement a measure in indicators/concepts.yaml, not one a country.
+
+STYLE (keep it):
+ 1. A division of the month's set, "Economic indicators abroad", after Oil and before Presidential approval. A line a
+    country, in the order of COUNTRY, under the measure's own line, which has the month and the index's base and links to
+    the measure's statement. A country with no figure for the month has no line.
+ 2. Prices, production, unemployment and reserves: Country | As first reported | Released | Revised, today. The two middle
+    columns stand only in a month where a figure as first reported has been read (no vacant columns: the owner's ruling,
+    Oct. 21, 2026); they come in as the *Federal Reserve Bulletin* is read.
+ 3. The central banks' rates in a second block, Rate | Percent, as the American rates (indicators STYLE 13): a rate is not
+    revised, so one figure: as first printed where that has been read, else as a later issue prints it (`printed`), else today's.
+ 4. Cells: an index to one decimal with its change on the month and the year; unemployment as each country's series counts
+    it, a rate ("2.1%", points) or persons out of work ("185,000", persons), never put side by side as if alike: the
+    statement says which; reserves in $bn, two decimals; a bank rate to two decimals, its change only in a month it
+    changed. The source on hover.
+"""
+import os
+
+from . import store
+
+DIR = os.path.join(store.ROOT, "sources", "foreign-indicators")
+COUNTRY = {"uk": "United Kingdom", "frg": "West Germany", "france": "France", "japan": "Japan", "italy": "Italy",
+           "canada": "Canada"}
+MEASURE = {"cpi": "Consumer prices", "industrial-production": "Industrial production", "unemployment": "Unemployment",
+           "reserves": "Reserves other than gold", "discount-rate": "Central bank rate"}
+SERIES = tuple(f"abroad-{m}" for m in MEASURE)
+RATE = "abroad-discount-rate"
+TITLE = "Economic indicators abroad"
+COLS = ("first", "printed", "now")
+
+
+def load():
+    """{abroad-<measure>: the series}, {} where the folder is missing."""
+    out = {}
+    for m, name in MEASURE.items():
+        of, rows = {}, {}
+        for c in COUNTRY:
+            f = os.path.join(DIR, f"{c}-{m}.yaml")
+            if not os.path.exists(f):
+                continue
+            of[c] = d = store.load_yaml(f)
+            for r in d.get("rows") or []:
+                rows.setdefault(str(r["p"]), {})[c] = r
+        if rows:
+            out[f"abroad-{m}"] = {"id": f"abroad-{m}", "name": f"{name} abroad", "freq": "M", "kind": "abroad", "of": of,
+                                  "rows": [{"p": p, "by": rows[p]} for p in sorted(rows)]}
+    return out
+
+
+# ---------------------------------------------------------------- cells
+
+def figure(d, r, col):
+    """One country's figure in the column 'first' or 'now', with its changes; '' where there is none."""
+    from .indicators import grey, num, signed, yoy_text
+    v = r.get(col)
+    if v is None:
+        return ""
+    c, y = {"first": (r.get("chg"), r.get("yoy")), "printed": (r.get("chg_printed"), None)}.get(
+        col, (r.get("chg_now"), r.get("yoy_now")))
+    unit = (d.get("now") or {}).get("unit") if col == "now" else r.get("unit")
+    if d.get("kind") == "rate":
+        return f"{num(v, 2)}%" + (f", {signed(c, 2)} pt" if c else "")
+    if unit == "percent":
+        return f"{num(v)}%" + (f", {signed(round(c, 1))} pt" if c is not None else "")
+    if unit == "persons":
+        return num(v, 0) + " " + grey("persons") + (f", {signed(c, 0)}" if c is not None else "")
+    if unit == "millions of dollars":
+        return f"${num(v / 1000, 2)}bn" + (f", {signed(round(c / 1000, 2), 2)}bn" if c is not None else "")
+    return num(v) + (f", {signed(c)}%" if c is not None else "") + yoy_text(y)
+
+
+def _tip(d, r, col):
+    from .indicators import exact
+    now = d.get("now") or {}
+    if col != "now":
+        return "; ".join(x for x in (exact(r[col], r.get("unit")), r.get("source")) if x)
+    return f'{now.get("source", "")}: {exact(r["now"], now.get("unit"))}'
+
+
+def _cell(d, r, col):
+    from .indicators import esc
+    t = figure(d, r, col)
+    return f'<span title="{esc(_tip(d, r, col))}">{t}</span>' if t else "—"
+
+
+def base(s, r):
+    """The index's base, where the month's countries share one."""
+    from .indicators import base_of
+    b = {base_of((s["of"][c].get("now") or {}).get("unit")) for c, x in r["by"].items() if x.get("now") is not None}
+    return b.pop() if len(b) == 1 else None
+
+
+def _lines(s, r):
+    """[(country, its series, its row)] of a month, those with a figure."""
+    return [(c, s["of"][c], r["by"][c]) for c in COUNTRY
+            if c in r["by"] and any(r["by"][c].get(k) is not None for k in COLS)]
+
+
+def rate_col(x):
+    """The column a bank rate is taken from (STYLE 3)."""
+    return next(k for k in COLS if x.get(k) is not None)
+
+
+def table(rows, year, href, aid="", cap=""):
+    """rows: [(sid, s, r)] of a section; href(sid): the measure's statement; aid, cap: the div's id attribute and caption."""
+    from .indicators import date_label, esc, grey, period_label
+    rows = [x for x in rows if _lines(x[1], x[2])]
+    main, rate = [x for x in rows if x[0] != RATE], [x for x in rows if x[0] == RATE]
+    if not rows:
+        return ""
+
+    def head(sid, s, r, span):
+        b = base(s, r)
+        return (f'<tr class="g"><th colspan="{span}"><a href="{esc(href(sid))}">{esc(MEASURE[sid[7:]])}</a>'
+                f'{grey(f" {period_label(r["p"])}" + (f" ({b})" if b else ""))}</th></tr>')
+    out = f'<div class="ind ind-sep ind-ab"{aid}>{cap}'
+    if main:
+        first = any(x.get("first") is not None for _, s, r in main for _, _, x in _lines(s, r))
+        out += ('<table><thead><tr><th>Country</th>' + ("<th>As first reported</th><th>Released</th>" if first else "")
+                + "<th>Revised, today</th></tr></thead><tbody>")
+        for sid, s, r in main:
+            out += head(sid, s, r, 4 if first else 2)
+            for c, d, x in _lines(s, r):
+                rel = esc(date_label(x["released"], year)) if x.get("released") else "—"
+                out += (f'<tr><td class="iname">{esc(COUNTRY[c])}</td>'
+                        + (f'<td>{_cell(d, x, "first")}</td><td class="rel">{rel}</td>' if first else "")
+                        + f'<td>{_cell(d, x, "now")}</td></tr>')
+        out += "</tbody></table>"
+    if rate:
+        out += "<table><thead><tr><th>Rate</th><th>Percent</th></tr></thead><tbody>"
+        for sid, s, r in rate:
+            out += head(sid, s, r, 2)
+            for c, d, x in _lines(s, r):
+                out += (f'<tr><td class="iname">{esc(COUNTRY[c])}</td>'
+                        f'<td>{_cell(d, x, rate_col(x))}</td></tr>')
+        out += "</tbody></table>"
+    return out + "</div>"
+
+
+def master(sid, s):
+    """The Indicators page's table of a measure: a line a month, a column a country."""
+    from .indicators import esc, period_label
+    out = ('<div class="ind ind-full"><table><thead><tr><th>Period</th>'
+           + "".join(f"<th>{esc(COUNTRY[c])}</th>" for c in COUNTRY if c in s["of"]) + "</tr></thead><tbody>")
+    for r in s["rows"]:
+        out += f'<tr><td class="iname"><span class="per">{esc(period_label(r["p"]))}</span></td>'
+        for c in COUNTRY:
+            if c in s["of"]:
+                x = r["by"].get(c) or {}
+                f, n = (figure(s["of"][c], x, k) for k in ("first", "now"))
+                if sid == RATE:
+                    f, n = "", figure(s["of"][c], x, rate_col(x)) if x else ""
+                out += "<td>" + (f"{f} at first; {n or '—'} today" if f else n or "—") + "</td>"
+        out += "</tr>"
+    return out + "</tbody></table></div>"
+
+
+def problems(data):
+    """For ./bib check: a first figure without its issue, unit and source; a figure today in a series that names no source."""
+    out = []
+    for sid in SERIES:
+        s = data.get(sid)
+        for r in (s or {}).get("rows", []):
+            for c, x in r["by"].items():
+                if x.get("first") is not None and not (x.get("released") and x.get("unit") and x.get("source")):
+                    out.append((sid, f"{r['p']}, {COUNTRY[c]}: first figure without its issue, unit or source"))
+                if x.get("now") is not None and not (s["of"][c].get("now") or {}).get("source"):
+                    out.append((sid, f"{r['p']}, {COUNTRY[c]}: a figure today and no source named"))
+    return out
