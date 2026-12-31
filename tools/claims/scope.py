@@ -6,7 +6,7 @@ import sys,re,collections,json
 sys.path.insert(0,'.')
 from tools.bib import store,claims
 C=collections.Counter();Y=collections.defaultdict(collections.Counter);why=collections.Counter();rowsn=0;one=0;src1=0
-g=json.load(open(WORK+'/grown.json'));ours={i for v in g.values() for i,_ in v};O=collections.Counter()
+g=json.load(open(WORK+'/grown.json')) if os.path.exists(WORK+'/grown.json') else {};ours={i for v in g.values() for i,_ in v};O=collections.Counter()
 for _,e in store.Series().lists['cal'].entries():
     C['entries']+=1
     c=e.get('c')
