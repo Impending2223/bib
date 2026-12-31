@@ -3290,6 +3290,7 @@ entries:
         - 'w.hess-republican-establishment 142: all'
         - 'w.buchanan-greatest-comeback 48: ?'
         - 'w.ambrose-nixon vol. 2, 81: all'
+        - 'via x.1966-01-31.new-york-times-nixon: A'
     tags: [name:nixon-richard-m]
   - id: cal.1966-01.vietnam
     when: Jan.
@@ -6930,7 +6931,7 @@ entries:
       c: e4f22886
       rows:
         - 'w.buchanan-greatest-comeback 61, 63: all'
-        - 'w.witcover-resurrection-of-richard-nixon 139: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 139: 1'
         - 'w.ambrose-nixon vol. 2, 85: all'
     tags: [name:nixon-richard-m, ok:fields-place]
   - id: cal.1966.elections-1966-4
@@ -7102,7 +7103,6 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 124–25: 1'
         - 'w.witcover-resurrection-of-richard-nixon 124: 2'
         - 'w.ambrose-nixon vol. 2, 84: 3'
-        - 'via w.ambrose-nixon II, 85 n.14: 3'
         - 'w.wicker-one-of-us 280–81: 2, 3'
     tags: [name:garment-leonard, name:tom-evans, name:sears-john-p, name:whitaker-john-c, name:nick-ruwe, name:roy-goodearle, name:hillings-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter, name:ehrlichman-john-d, name:ed-morgan, name:dale-grubb, name:chapin-dwight-l, name:merriam-robert-e, name:buchanan-patrick-j, a:place:new-york-city]
   - id: cal.1966.elections-1966-12
@@ -7803,7 +7803,6 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 124: 1'
         - 'w.ambrose-nixon vol. 2, 80: 2'
         - 'w.ambrose-nixon vol. 2, 84: 3'
-        - 'via w.ambrose-nixon II, 85 n.14: 3'
         - 'w.wicker-one-of-us 280: 2, 3'
     gloss:
       title: Commentary
@@ -7826,6 +7825,12 @@ entries:
     also: [vietnam]
     c: 'ABC, *Issues and Answers*. Nixon: Republicans will go on supporting the President on the war but make an issue of Democrats "who have taken the soft line, the appeasement line," the "well-intentioned but mistaken" who favor a retreat to coastal enclaves and indefinite suspension of the bombing of the North.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 125–26; [[w.ambrose-nixon]], vol. 2, 81. Names: Nixon. Check: the day.'
+    src:
+      c: 2a5aab69
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 125–26: all'
+        - 'w.ambrose-nixon vol. 2, 81: all'
+        - 'via x.1966-01-31.new-york-times-nixon: A, B'
     tags: [name:nixon-richard-m]
   - id: cal.1966.elections-1966-15-2
     when: 1966, before Feb. 24
@@ -8018,14 +8023,6 @@ entries:
     c: The governor's office gives every white public school pupil a red, white and blue pamphlet urging parents to pay poll tax, register and "stand up for Alabama."
     n: '[[w.carter-politics-of-rage-1995]], 287. To check: "Registration of Voters" file, Drawer 412, Wallace Papers, ADAH (cited by [[w.carter-politics-of-rage-1995]], 287 n.85). Names: Wallace.'
     tags: [state:al, name:wallace-george-c, a:place:alabama]
-  - id: cal.1966-01.elections-1966-2-2
-    when: Jan.
-    date: 1966-01
-    thread: elections-1966
-    also: [elections-1968-nixon]
-    c: Nixon, in a series of speeches on the East Coast, predicts big Republican gains in November, as many as 40 to 45 House seats.
-    n: '[[w.ambrose-nixon]], vol. 2, 81. Names: Nixon.'
-    tags: [name:nixon-richard-m]
   - id: cal.1966.elections-1968-nixon-24
     when: '1966'
     date: '1966'
@@ -8036,49 +8033,22 @@ entries:
       c: 2c284613
       rows:
         - 'w.ambrose-nixon vol. 2, 84: 1'
-        - 'via w.ambrose-nixon II, 85 n.14: 1'
         - 'w.ambrose-nixon vol. 2, 84–85: 2'
     tags: [name:ehrlichman-john-d, name:nixon-richard-m, a:place:new-york-city, name:haldeman-h-r]
-  - id: cal.1966.elections-1966-23
-    when: '1966'
-    date: '1966'
-    thread: elections-1966
-    also: [elections-1968-nixon]
-    c: 'Nixon on the stump: deliberately late, no long introductions or speeches, and a joke to open: "I''m a dropout from the Electoral College because I flunked debating" (of 1960, "the classic campaign of our era"); on the issues the Democrats have given him, like "a mosquito in a nudist camp I don''t know where to begin"; introduced as Vice President, "please don''t call me Hubert."'
-    n: '[[w.ambrose-nixon]], vol. 2, 87. Names: Nixon, Humphrey. Check: the days.'
-    src:
-      c: 8e88134e
-      rows:
-        - 'w.ambrose-nixon vol. 2, 87: all'
-        - 'via w.ambrose-nixon II, 87 n.24: A'
-        - 'via w.ambrose-nixon II, 87 n.25: B'
-        - 'via w.ambrose-nixon II, 87 n.26: C'
-    tags: [name:nixon-richard-m, name:humphrey-hubert-h, ok:fields-place]
   - id: cal.1966.elections-1968-nixon-25
     when: '1966'
     date: '1966'
+    place: atlanta
     thread: elections-1968-nixon
-    c: 'An Atlanta Republican, after hearing Romney on civil rights: "This fellow really means it. Dick Nixon comes down South and talks hard on civil rights, but you know he has to say what he does, for the Northern press."'
-    n: '[[w.ambrose-nixon]], vol. 2, 89. Names: Romney, Nixon.'
+    c: 'An Atlanta Republican, after hearing Romney on civil rights: "This fellow really means it. Dick Nixon comes down South and talks hard on civil rights, but you know he has to say what he does, for the Northern press."{1} Romney''s audience, a Rotary Club, listens silent and resentful.{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 89. [[w.witcover-resurrection-of-richard-nixon]], 129–30. Check: the day and the year. Names: Romney, Nixon.'
     src:
-      c: 17df9f2c
+      c: 482582f4
       rows:
-        - 'w.ambrose-nixon vol. 2, 89: all'
-        - 'via w.ambrose-nixon II, 90 n.38: all'
-    tags: [name:romney-george-w, name:nixon-richard-m, a:place:atlanta]
-  - id: cal.1966-11-04.elections-1966-13
-    when: '1966'
-    date: '1966'
-    thread: elections-1966
-    also: [elections-1968]
-    c: 'By Safire''s account, Moyers and Califano tell Safire later that Johnson spoke quite deliberately: Moyers, that "Johnson thought that Nixon was the most vulnerable man in American politics—he said so that morning"; Califano, that Johnson found running against Nixon in 1968 very appealing, a Nixon candidacy the surest way to bring antiwar Democrats back.'
-    n: '[[w.ambrose-nixon]], vol. 2, 97. Names: Moyers, Califano, Johnson, Nixon, Safire.'
-    src:
-      c: 7330dd16
-      rows:
-        - 'w.ambrose-nixon vol. 2, 97: all'
-        - 'via w.ambrose-nixon II, 98 n.59: all'
-    tags: [name:moyers-bill, name:califano-joseph-a-jr, name:johnson-lyndon-b, name:nixon-richard-m, name:safire-william, ok:fields-at]
+        - 'w.ambrose-nixon vol. 2, 89: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 129–30: 2'
+    tags: [name:romney-george-w, name:nixon-richard-m, a:place:atlanta, city:atlanta]
+    aliases: [cal.1967.republican-party]
   - id: cal.1966.elections-1966-24
     when: '1966'
     date: '1966'
@@ -8086,7 +8056,7 @@ entries:
     thread: elections-1966
     also: [students]
     c: Reagan, campaigning for governor of California, promises to "clean up the mess at Berkeley," where, he says, there have been "sexual orgies so vile I cannot describe them to you."
-    n: '[[w.ambrose-nixon]], vol. 2, 119. To check: Cannon, *Reagan*, 148 (cited by [[w.ambrose-nixon]], vol. 2, 119 n.3). Names: Reagan.'
+    n: '[[w.ambrose-nixon]], vol. 2, 119. Check: the day. To check: Cannon, *Reagan*, 148 (cited by [[w.ambrose-nixon]], vol. 2, 119 n.3). Names: Reagan.'
     src:
       c: 93e62ba9
       rows:
@@ -8106,7 +8076,6 @@ entries:
       c: 58c355f9
       rows:
         - 'w.ambrose-nixon vol. 2, 86: 1, 2'
-        - 'via w.ambrose-nixon II, 87 n.22: all'
     tags: [name:nixon-richard-m, name:safire-william, name:buchanan-patrick-j, name:johnson-lyndon-b]
   - id: cal.1966.california-6
     when: '1966'
@@ -8208,17 +8177,19 @@ entries:
     at: before 1966-11-08
     thread: elections-1966
     also: [elections-1968-nixon, press]
-    c: 'Nixon''s stock jests on the 1966 campaign: "Anyone who thinks LBJ is a conservative thinks Richard Burton married Elizabeth Taylor for her money"; looking at the Democrats'' mistakes, Nixon feels "like a mosquito in a nudist camp."{1} The War on Poverty "has become a war on prosperity"; McNamara is taking "opium or LSD" if he thinks the war will be won in a year or two, and the light Rusk sees at the end of the tunnel is an oncoming locomotive.{3} He accuses Johnson by turns of committing too much to Vietnam and of mishandling what is there.{4}'
+    c: 'Nixon''s stock jests on the 1966 campaign: "Anyone who thinks LBJ is a conservative thinks Richard Burton married Elizabeth Taylor for her money"; looking at the Democrats'' mistakes, Nixon feels "like a mosquito in a nudist camp."{1} The War on Poverty "has become a war on prosperity"; McNamara is taking "opium or LSD" if he thinks the war will be won in a year or two, and the light Rusk sees at the end of the tunnel is an oncoming locomotive.{3} He accuses Johnson by turns of committing too much to Vietnam and of mishandling what is there.{4} On the stump Nixon comes out deliberately late, with no long introductions or speeches, and opens with a joke: "I''m a dropout from the Electoral College because I flunked debating" (of 1960, "the classic campaign of our era"), or, introduced as Vice President, "please don''t call me Hubert."{5}'
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.aitken-nixon]], ch. 15 at n.47. [[w.black-richard-m-nixon]], 485–86 (the Burton jest; from "The War on Poverty ''has"). The jest is quoted as Black, 485, prints it. See [[cal.1966.elections-1966-3]]. Names: Nixon, Johnson, McNamara, Rusk, Richard Burton, Elizabeth Taylor.'
+    n: '[[w.aitken-nixon]], ch. 15 at n.47. [[w.black-richard-m-nixon]], 485–86 (the Burton jest; from "The War on Poverty ''has"); [[w.ambrose-nixon]], vol. 2, 87. The jest is quoted as Black, 485, prints it. See [[cal.1966.elections-1966-3]]. Names: Nixon, Johnson, McNamara, Rusk, Richard Burton, Elizabeth Taylor.'
     src:
-      c: 88a5799c
+      c: 673e182c
       rows:
         - 'w.aitken-nixon ch. 15 at n.47: 1'
         - 'w.black-richard-m-nixon 485–86: 3, 4'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-at, name:mcnamara-robert-s, name:rusk-dean, name:richard-burton, name:elizabeth-taylor]
+        - 'w.ambrose-nixon vol. 2, 87: 5'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-at, name:mcnamara-robert-s, name:rusk-dean, name:richard-burton, name:elizabeth-taylor, name:humphrey-hubert-h, ok:fields-place]
+    aliases: [cal.1966.elections-1966-23]
   - id: cal.1966.elections-1968-nixon-40
     when: 1966, early
     date: '1966'
