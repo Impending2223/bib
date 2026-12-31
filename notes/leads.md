@@ -8562,3 +8562,15 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## FRUS June 26-30, 1964 (frus-1964-06-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1964-06-10-sonnet.md)
+
+### Foreign
+
+- FRUS 1964-68, XXXII, doc. 383 (with doc. 384 n.2, Georgetown telegram 440): whether the abortive Canadian attempt at a PPP-PNC coalition has a Canadian record; `cal.1964-06-27.latin-america-british-guiana-2`.
+- XII, doc. 156: the Portuguese dossier on the Angolan rebels that Garin asks after is not identified; `cal.1964-06-30.portugal`.
+
+### National
+
+- XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
+- XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
