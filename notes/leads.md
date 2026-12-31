@@ -8576,3 +8576,9 @@ Points to settle:
 - Hilsman's memorandum to Harriman of Mar. 30, 1962 (Library of Congress, Harriman Papers): the July 1961 approval, `cal.1961-07.taiwan`.
 - Debré's interview of Feb. 26 and Doty's article in The New York Times of Feb. 27: `cal.1962-02-26.france`.
 - Documents on Disarmament, 1961, for the May and June 1961 treaty amendments: `cal.1961-05.testing-3`.
+
+## FRUS documents of Mar. 13-14, 1962 (frus-1962-03-6, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-6-sonnet.md)
+
+- The July 23, 1960, briefing papers on Cuba and pp. 6-7 of the "Briefing Paper on Cuba" (FRUS 1961-63, X-XII microfiche supp., doc. 281): not identified with any entry.
+- Documents on Disarmament, 1962, I and II, for Rusk's statements of Mar. 15 and 27 and the committee's papers (VII, doc. 153).
+- United States-Vietnam Relations, Book 11, 467-469: NSAM 131 (cal.1962-03-13.defense).
