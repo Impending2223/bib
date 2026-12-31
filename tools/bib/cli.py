@@ -1483,6 +1483,22 @@ def main(argv=None):
     x.add_argument("--commit", default="HEAD", help="setup: the commit both trees start from")
     x.add_argument("--dry-run", action="store_true", help="merge: print the plan, write nothing")
     x.add_argument("--force", action="store_true", help="drop: even if not merged")
+    x = sub.add_parser("assign", help="an agent's brief and assignment, one sheet: assign reader|auditor|merger|job NAME ... "
+                       "(tools/bib/assign.py; S12)")
+    x.add_argument("role", choices=["reader", "auditor", "merger", "job"])
+    x.add_argument("name", help="the run: it names the sheet, the patch and the tree")
+    x.add_argument("--source", nargs=3, action="append", metavar=("CARD", "COPY", "PAGES"), help="reader, auditor: a source")
+    x.add_argument("--tree", help="a tree already made; without it, a reader's is made")
+    x.add_argument("--patch", action="append", help="auditor, merger: a patch, in merge order")
+    x.add_argument("--note", help="auditor: the reader's book-check file")
+    x.add_argument("--job")
+    x.add_argument("--inputs")
+    x.add_argument("--output")
+    x.add_argument("--others", default="", help="the other runs on the same days, commas between")
+    x.add_argument("--owner", help="a file with the owner's words on this run, whole paragraphs from rules/owner-words/")
+    x.add_argument("--dir", help="where trees and sheets go (default $BIB_READERS_DIR, or readers/ beside the repository)")
+    x.add_argument("--day", help="reader: the day in the patch's name (default today)")
+    x.add_argument("--commit", default="HEAD", help="reader: the commit the tree starts from")
     x = sub.add_parser("plan-readers", help="works grouped by the entries they share, a group a reader (tools/bib/planreaders.py)")
     x.add_argument("cards", nargs="+")
     x.add_argument("--min", type=int, default=10)
@@ -1569,6 +1585,9 @@ def _run(a):
     if a.cmd == "readers":
         from . import readers
         return readers.main(a)
+    if a.cmd == "assign":
+        from . import assign
+        return assign.main(a)
     if a.cmd == "tag":
         a.changes = [t for t in a.ids if t[:1] in "+-"]
         a.ids = [t for t in a.ids if t[:1] not in "+-"]

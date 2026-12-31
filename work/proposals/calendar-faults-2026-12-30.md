@@ -50,7 +50,7 @@ At the end of S14 add: "After the last merge of a run, the session runs `python3
 
 Cost: about three minutes of machine time a run, and no tokens.
 
-The rules session withdrew its advice on the last sentence, on `join_notes.py`, on Dec. 30, 2026: `work/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7.
+Answered: the last sentence, on `join_notes.py`, was withdrawn when the owner ruled on Dec. 30, 2026. The reader ties each record (C30), and a script that ties writes only a draft (S14): `archive/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7. The first is already in S14 and S17.
 
 ### B. The order of citations (C20, C21, and four that go with them)
 
@@ -84,7 +84,7 @@ Answered: you adopted the commentary rule on Dec. 30, 2026 (C16, C27).
 
 This takes the tagging of named places, offices and laws, and the "To check:" lines, out of each run. I have no measured figure for the saving. The first run under it should be compared with one like it before.
 
-The rules session withdrew its advice on step 4 on Dec. 30, 2026: `work/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7.
+Step 4 was withdrawn when the owner ruled on Dec. 30, 2026: the reader ties each record to its words (C30; `archive/proposals/briefs-and-assignments-2026-12-30.md`, 5 to 7). Steps 2 and 3 still wait.
 
 ### F. Duplicates by a sharper list
 

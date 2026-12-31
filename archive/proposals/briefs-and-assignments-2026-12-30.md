@@ -2,6 +2,8 @@
 
 For the owner, from the rules session, Dec. 30, 2026. You asked for this after the Nixon batches. Nothing here is in force until you rule. The code would be written after that.
 
+Adopted as drafted, Dec. 30, 2026 (C1, C30, S12, S14; `rules/README.md`; `notes/guide/a-run.md`). A seventh form, `tools/survey/cq_parts.py`, was found after this was written, and went with the six.
+
 ## The issue
 
 A reader works from its brief and its assignment. The rules say an assignment is only a form: the sources, the patch's name, who else is at work. In practice each session writes its own, and adds instructions to it.

@@ -1,6 +1,6 @@
 # CQ Weekly Report: what becomes a table, what becomes entries
 
-Every assignment for an issue of *CQ Weekly Report* names this guide. It says in what form *CQ*'s standing features are set out. It adds no limit and no ground for passing over: what is told is in `rules/content.md` alone, and the rest of an issue is read as any other source. The owner's words are in `rules/owner-words/2026-12.md` (Dec. 23, 2026, the entries on *CQ*).
+Whoever reads or merges an issue of *CQ Weekly Report* reads this guide whole first. It says in what form *CQ*'s standing features are set out. It adds no limit and no ground for passing over: what is told is in `rules/content.md` alone, and the rest of an issue is read as any other source. The owner's words are in `rules/owner-words/2026-12.md` (Dec. 23, 2026, the entries on *CQ*).
 
 ## Tables
 
@@ -43,3 +43,20 @@ note: 'CQ dates the veto of the pay raise June 29; the message is of June 30.'
 ## Citing
 
 Give the page as printed. The box score is often on the inside of the front cover, which has no number of its own: the contents list calls it "ii", and so do we ("July 1, 1960, ii"), never the number before the issue's first page.
+
+## Reading an issue
+
+- The copy is the folder `tools/survey/cq_ocr.py` made for the issue: `copy.pdf`, a scan, and `text.txt`, its text by machine, each page under a line "==== PDF p. N | printed p. M ====". Find in the text; check on the image (`pdftoppm -f N -l N -r 96 -png copy.pdf p`; a larger number adds nothing). A page whose text is poor or short is read from the image itself.
+- An issue may be shared by pages. A sentence or article that runs over from the page before your first is the other reader's; one that begins on your last page is read to its end.
+- The calendar often has the event already, from the *Record*, the *Public Papers* or a State: *CQ* then adds a cite, or the words the entry lacks (C18).
+- "What's Ahead" and the bills under way repeat the issue before. Look each up (`./bib find`), and add what is new or changed.
+- Every bill in "Bills Introduced" is compared with the page image: its sponsor, number, day and matter. Where a public law is listed, the entry of its signing takes the cite, or is made.
+- An edge from *CQ* is anchored by the year, the printed page and a few words of the thing cited: `at: "1960:12 n.few-words"`.
+
+How a line is written, from the owner's notes of Dec. 29, 2026 (`rules/owner-words/2026-12.md`): bills are "H.R. 7" and "S. 7", with periods. No "as listed", "told apart", "told in parts", "by the book's count", or other word about the page or the calendar. Separate facts are separate sentences, not a chain of semicolons.
+
+## Setting out and merging an issue (for the session)
+
+- Each reader: `./bib assign reader cq-1960-07-08-a --source w.cq-weekly-report DIR/1960-07-08/ "issue of July 8, 1960, PDF 2-25"`; for a second reader of the issue, `--tree` the tree the first command made. `CQ_DIR=... python3 tools/survey/cq_quality.py` lists the pages whose text is poor.
+- After `./bib readers merge`, `python3 tools/survey/cq_ids.py`, then `./bib assign merger`. After the last merge, `python3 tools/survey/cq_tidy.py`.
+- Before the merge, compare the patch's new entries with what the issues before have now put in (a State's race, a scheduled hearing, a bill): one that tells a unit already in becomes `add-words` or a `cite`, and its claim is released (`./bib ledger drop`).

@@ -38,7 +38,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 
 | Old | New |
 |---|---|
-| R0 | C1 [8fa1] |
+| R0 | C1 [028c] |
 | R1 | C3 [a8f3] |
 | R2 | C4 [23f0] |
 | R3 | `rules/briefs/reader.md`, "The work" |
@@ -68,7 +68,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R24 | C27 [60e8] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
-| R35 to R43 | C30 [09d4]; `notes/guide/reading.md`, "Witnesses" |
+| R35 to R43 | C30 [d046]; `notes/guide/reading.md`, "Witnesses" |
 | R44, R48 | C31 [b1dd] |
 | R50 | C32 [03a9] |
 | R49, R51, R52, R53 (files) | C35 [74b9] |

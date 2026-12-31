@@ -1,9 +1,9 @@
 # A reading run: the session's helpers
 
-Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `readers/`, `assign/` and `work/` there.
+Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `readers/` and `work/` there.
 
 - `fetch.sh DIR ID NAME`: a Drive file, by its id, into `copies/DIR/NAME`, with its text beside it.
-- `assign.py RUNS.json`: a reader's assignment in the brief's form for each run (`name`, `src`, `card`, `others`, and as needed `hist`, `date`, `day`, `extra`, and `shared`, the source whose one tree several spans use).
+- The sheets: `./bib assign reader` (`tools/bib/assign.py`). For several spans of one source in one tree: `./bib readers setup SOURCE --one --dir $READRUN/readers`, then `./bib assign reader SOURCEa --tree $READRUN/readers/SOURCE-sonnet ...` for each span (`SOURCEa`, `SOURCEb`), the names `bringin.py` looks for.
 - `bringin.py SOURCE BYWORK LETTERS`: brings the finished spans of a shared readers' tree into the main tree while the others are still read; joins their by-work edges.
 - `joinbywork.sh RUN`: joins a whole run's edges, before `./bib readers merge RUN`.
 - `holdedges.py BYWORK PATCH...`: holds back the edges whose witnesses do not stand yet; `--restore BYWORK` puts back those that now do.

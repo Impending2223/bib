@@ -17,9 +17,11 @@ You do one job in `/home/user/bib`, the repository of the 1968 series (bibliogra
 
 Under 300 words: what you did (files, counts), how you checked it, what is left.
 
-## Assignment (filled in by the session; these fields only)
+## Assignment (written by `./bib assign`; these fields only)
 
+- Tree: where you work; read `/home/user/bib` anywhere as this.
 - The job: what to make or find, in a few sentences.
 - Inputs: the files, sources or data to use.
 - Output: the files to write.
 - Others at work: what else is changing the same files.
+- The owner's words on this run, if any, quoted whole.
