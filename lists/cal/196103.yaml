@@ -16958,6 +16958,14 @@ entries:
     c: The experts' conference on the cooperation accords meets at Niamey. Seven commissions (diplomatic; economic and financial; transport; justice; technical assistance; cultural exchange; defense) sit from Mar. 21, save defense; only on cultural affairs and defense is no agreement reached, and the delegation heads are asked to sign a common record.
     n: '[[w.ddf-1961]], I, no. 120, 315 n.2. [[w.ddf-1961]], I, no. 120, 315 (the experts to meet at Niamey on Mar. 20). Made public: [[w.ddf-1961]] (1997). Check: which states attended.'
     tags: [a:place:niamey]
+  - id: cal.1961-03-20.china-army
+    when: Mar. 20
+    date: '1961-03-20'
+    place: moscow
+    thread: china-army
+    c: By one Chinese source, Liu Yalou, in the Soviet Union, signs an agreement for China's purchase of 12 MiG-21s and Soviet help in making them.
+    n: '[[w.danhui-1959-1973]], 66 n.120. Names: Liu Yalou.'
+    tags: [name:liu-yalou, polity:prc, polity:ussr, a:polity:ussr, a:polity:prc]
   - id: cal.1961-03-21.states-and-cities-el-paso
     when: Mar. 21
     date: '1961-03-21'
@@ -22555,15 +22563,37 @@ entries:
     place: moscow
     thread: albania
     also: [soviet-union, defense-soviet-forces]
-    c: Moscow. The Warsaw Pact's Political Consultative Committee, Mar. 28–29, agrees to end the Vlora base, as the CPSU Presidium decided that month; Balluku, in place of Hoxha, protests that Albania is left alone against the American Sixth Fleet. Khrushchev had raised withdrawing the submarines after the 1960 Moscow meeting; the Central Committee wrote the crews, watched by Albanian security, to do their duty calmly.{1} The meeting puts Mao on alert; at his word the Chinese leaders "watch and observe".{2}
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 997 n.16, 997 n.17, 998; [[w.luthi-sino-soviet-split]], 203 (the meeting); [[w.luthi-sino-soviet-split]], 205. Names: Balluku, Hoxha, Khrushchev, Mao Zedong.'
+    c: Moscow. The Warsaw Pact's Political Consultative Committee, Mar. 28–29, agrees to end the Vlora base, as the CPSU Presidium decided that month; Balluku, in place of Hoxha, protests that Albania is left alone against the American Sixth Fleet. Khrushchev had raised withdrawing the submarines after the 1960 Moscow meeting; the Central Committee wrote the crews, watched by Albanian security, to do their duty calmly.{1} The meeting puts Mao on alert; at his word the Chinese leaders "watch and observe".{2} Khrushchev decries Albania's unfriendly attitude to the Soviet forces at Vlorë.{3}
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 997 n.16, 997 n.17, 998; [[w.luthi-sino-soviet-split]], 203 (the meeting); [[w.luthi-sino-soviet-split]], 205; [[w.danhui-1959-1973]], 46 n.5. Names: Balluku, Hoxha, Khrushchev, Mao Zedong.'
     src:
       c: 245fb784
       rows:
         - 'w.prezidium-tsk-kpss-1954 III, 997 n.16, 997 n.17, 998: 1'
         - 'w.luthi-sino-soviet-split 203: 1'
         - 'w.luthi-sino-soviet-split 205: 2'
-    tags: [name:beqir-balluku, name:enver-hoxha, name:khrushchev-nikita-s, a:place:moscow, a:polity:al, name:mao-zedong]
+    tags: [name:beqir-balluku, name:enver-hoxha, name:khrushchev-nikita-s, a:place:moscow, a:polity:al, name:mao-zedong, a:place:vlore]
+    conflict:
+      - field: src
+        ours:
+          c: 245fb784
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 III, 997 n.16, 997 n.17, 998: 1'
+            - 'w.luthi-sino-soviet-split 203: 1'
+            - 'w.luthi-sino-soviet-split 205: 2'
+        theirs:
+          c: 672e78c7
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 III, 997 n.16, 997 n.17, 998: 1'
+            - 'w.luthi-sino-soviet-split 203: ?'
+            - 'w.luthi-sino-soviet-split 205: 2'
+            - 'w.danhui-1959-1973 46 n.5: 3'
+        base:
+          c: 245fb784
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 III, 997 n.16, 997 n.17, 998: 1'
+            - 'w.luthi-sino-soviet-split 203: ?'
+            - 'w.luthi-sino-soviet-split 205: 2'
+        from: git merge lists/cal/196103.yaml
   - id: cal.1961-03-28.congress
     when: Mar. 28
     date: '1961-03-28'

@@ -668,13 +668,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
-    c: Peking, the Jingxi Hotel. Zhou Enlai receives the Indonesian Minister and presidential military adviser, Air Marshal Suryadarma, and his wife.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 418 (Oct. 2, 1964; 下午2时35分). Made public: [[w.zhou-enlai-waijiao-huodong]], 418 (1993; marking not seen). The book gives the name as 苏里亚达马; FRUS 1958–60, XVII, list of persons, has Suryadarma, Indonesian Air Marshal. Names: Zhou Enlai, Suryadarma.'
+    c: 'Peking, the Jingxi Hotel.{2} Zhou Enlai receives the Indonesian Minister and presidential military adviser, Air Marshal Suryadarma, and his wife.{3} Zhou tells him: "Your President mobilizes the people to struggle against ''Malaysia'' . . . we fully support you."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 418 (Oct. 2, 1964; 下午2时35分); [[w.danhui-1959-1973]], 173. Made public: [[w.zhou-enlai-waijiao-huodong]], 418 (1993; marking not seen). The book gives the name as 苏里亚达马; FRUS 1958–60, XVII, list of persons, has Suryadarma, Indonesian Air Marshal. Names: Zhou Enlai, Suryadarma.'
     src:
-      c: bd8ed7b4
+      c: 941e1b9d
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 418: all'
-    tags: [polity:prc, polity:id, name:zhou-enlai, name:suryadarma, a:place:peking]
+        - 'w.zhou-enlai-waijiao-huodong 418: 2, 3'
+        - 'w.danhui-1959-1973 173: 3, 4'
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:suryadarma, a:place:peking, a:polity:my]
     time_zone: Asia/Shanghai
   - id: cal.1964-10-02.china-leadership-5
     when: Oct. 2
@@ -2759,6 +2763,15 @@ entries:
     c: In Asunción de Gaulle is received by President Stroessner and the mayor, who gives him the city's key, greets Paraguayans from the palace balcony, and at the Government Palace says Paraguay's history of struggle makes it akin to France, which offers it scientific and technical help, holding Latin America's rise necessary to peace.
     n: '[[w.gaulle-discours-et-messages-vol]], 291–95. Names: de Gaulle, Stroessner.'
     tags: [name:de-gaulle-charles, name:stroessner-alfredo, a:place:asuncion, a:polity:py, a:polity:fr]
+  - id: cal.1964-10-06.indonesia
+    when: Oct. 6
+    date: '1964-10-06'
+    place: cairo
+    thread: indonesia
+    also: [china-foreign]
+    c: At the conference of non-aligned countries Sukarno declares that newly emerging forces should rely on their own efforts to win true independence, that no country can coexist peacefully with one that tries to control its policy, and that coexistence must not be imposed. Partly through China's and the party's efforts Indonesia is becoming China's ally.
+    n: '[[w.danhui-1959-1973]], 173, 173 n.225. Names: Sukarno. Check: the place; the book says Geneva for the second conference of non-aligned countries, which met at Cairo.'
+    tags: [name:sukarno, a:polity:prc, a:polity:id]
   - id: cal.1964-10-06.king
     when: Oct. 6
     date: '1964-10-06'
@@ -2884,7 +2897,7 @@ entries:
     follows:
       - cal.1964-10-07.china-leadership-2
     c: 'Mao, Yinian Tang, afternoon: receives a Korean Party and government delegation under Choe Yong-gon;{1} Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kang Sheng present.{2} Mao: the two parties to cooperate as one; if the U.S. attacks China it needs Japan, South Korea and Chiang, not Europe; Japan fought China fourteen years. China''s method: go where you like, I go where I like; the Korean-style works, a first line, a second, tunnels, China will build too.{3} Before it, in the afternoon, Zhu De and Kang Sheng meet the delegation at the airport, back from Xi''an by special plane.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 7, 1964. [[w.zhou-enlai-nianpu-1949]], II, 674 (Oct. 7, 1964: Zhou, with Mao, Liu Shaoqi, Dong Biwu, Zhu De and Deng Xiaoping, meets the Korean party and government delegation under Choe Yong-gon); [[w.zhou-enlai-waijiao-huodong]], 421 (Oct. 7, 1964; 下午3时30分; Zhou with Mao); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 365 (Sept. 29–Oct. 8, 1964; Choe Yong-gon, Vice-Chairman of the Workers'' Party Central Committee and Chairman of the Standing Committee of the Supreme People''s Assembly, leads a Korean Party and government delegation to the celebrations; Mao, Liu Shaoqi, Zhu De, Zhou and other leaders receive it); [[w.deng-xiaoping-nianpu-1904]], III, 1831 (Oct. 7, 1964; afternoon, 下午; Deng with Liu Shaoqi, Dong Biwu, Zhu De and Zhou Enlai at Mao''s meeting with Choe Yong-gon 崔庸健, vice-chairman of the Korean Workers'' Party Central Committee and president of the Standing Committee of the Supreme People''s Assembly, and Pak Kum-chol 朴金哲); [[w.peng-zhen-nianpu-1902]], IV, 361 (Oct. 7, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, meets the Korean Party and government delegation under Choe Yong Gon, Pak Kum-chol his deputy); [[w.zhu-de-nianpu-xinbian]], III, 1919 (Oct. 7, 1964; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, meets Choe Yong-gon 崔庸健 and the Korean Party and government delegation); [[w.kang-sheng-nianpu]], 355. Made public: 1993. The order: after [[cal.1964-10-07.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 674, its order on the page). To check: the Xinhua report on the Korean delegation (cited by [[w.kang-sheng-nianpu]], 355 n.1709). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Mao Zedong, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kang Sheng, Choe Yong-gon.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 7, 1964. [[w.zhou-enlai-nianpu-1949]], II, 674 (Oct. 7, 1964: Zhou, with Mao, Liu Shaoqi, Dong Biwu, Zhu De and Deng Xiaoping, meets the Korean party and government delegation under Choe Yong-gon); [[w.zhou-enlai-waijiao-huodong]], 421 (Oct. 7, 1964; 下午3时30分; Zhou with Mao); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 365 (Sept. 29–Oct. 8, 1964; Choe Yong-gon, Vice-Chairman of the Workers'' Party Central Committee and Chairman of the Standing Committee of the Supreme People''s Assembly, leads a Korean Party and government delegation to the celebrations; Mao, Liu Shaoqi, Zhu De, Zhou and other leaders receive it); [[w.deng-xiaoping-nianpu-1904]], III, 1831 (Oct. 7, 1964; afternoon, 下午; Deng with Liu Shaoqi, Dong Biwu, Zhu De and Zhou Enlai at Mao''s meeting with Choe Yong-gon 崔庸健, vice-chairman of the Korean Workers'' Party Central Committee and president of the Standing Committee of the Supreme People''s Assembly, and Pak Kum-chol 朴金哲); [[w.peng-zhen-nianpu-1902]], IV, 361 (Oct. 7, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, meets the Korean Party and government delegation under Choe Yong Gon, Pak Kum-chol his deputy); [[w.zhu-de-nianpu-xinbian]], III, 1919 (Oct. 7, 1964; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, meets Choe Yong-gon 崔庸健 and the Korean Party and government delegation); [[w.kang-sheng-nianpu]], 355; [[w.danhui-1959-1973]], 97. Made public: 1993. The order: after [[cal.1964-10-07.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 674, its order on the page). To check: the Xinhua report on the Korean delegation (cited by [[w.kang-sheng-nianpu]], 355 n.1709). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Mao Zedong, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kang Sheng, Choe Yong-gon.'
     src:
       c: b341ef39
       rows:
@@ -2897,6 +2910,7 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1919: ?'
         - 'w.kang-sheng-nianpu 355: 4'
         - 'via w.kang-sheng-nianpu 355 n.1709: 4'
+        - 'w.danhui-1959-1973 97: 1, 2, 3, 4'
     tags: [name:mao-zedong, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, polity:prc, polity:dprk, vis:only:prc+dprk, name:choe-yong-gon, a:polity:prc, a:polity:jp, a:polity:rok, a:place:xian]
     variants:
       - unit: '1'
@@ -3493,7 +3507,7 @@ entries:
     cut_from:
       '6': '4'
       '7': '4'
-    n: '"[Conversation between Comrade Beqir Balluku and Comrade Mao Zedong on 9 October 1964](https://digitalarchive.umd.edu/document/300025)" (Oct. 9, 1964), Arkivi Qendror Shtetëror (Central State Archives, Tirana, Albania), Fondi 14/AP, Marrëdhëniet me Partinë Komuniste të Kinës, V. 1964, Dos. 38, Fl. 1–7, contributed and trans. Elidor Mëhilli, Wilson Center Digital Archive (the Albanian record of the talk: it names Mao, Zhou Enlai, Peng Zhen and Deng Xiaoping as speaking and gives no place or hour). [[w.zedong-mao-zedong-nianpu]], V, Oct. 9, 1964. [[w.zhou-enlai-waijiao-huodong]], 422 (Oct. 9, 1964; 晚6时; Zhou with Mao and Liu Shaoqi, Diaoyutai Building 12); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 606 (Oct. 9, 1964; Liu, with Mao, Dong Biwu, Zhu De, Zhou Enlai and Deng Xiaoping, receives Beqir Balluku, Politburo member, First Vice-Chairman of the Council of Ministers and Minister of Defense of Albania); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 359 (Sept. 26–Oct. 13, 1964; Balluku''s delegation; Mao, Liu Shaoqi, Zhu De, Zhou and other leaders receive it, the day not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 825–26 (Oct. 9, Balluku''s delegation; Mao: Khrushchev''s peak the 22nd Congress, since then downhill; his collapse may come from the meeting; the opposite camp divides); [[w.deng-xiaoping-nianpu-1904]], III, 1830 (Oct. 9, 1964; Deng with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Peng Zhen and He Long accompanies Mao in meeting Baluku''s party); [[w.peng-zhen-nianpu-1902]], IV, 362 (Oct. 9, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, meets Balluku''s Albanian Party and government delegation); [[w.zhu-de-nianpu-xinbian]], III, 1919–20 (Oct. 9, 1964; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, He Long 贺龙, Luo Ruiqing 罗瑞卿 and others, meets Colonel General Beqir Balluku 贝基尔·巴卢库 and the Albanian Party and government delegation); [[w.qian-xiangli-lishi-de-bianju]], 467 n.69 (Mao, "that October", to Choe Yong-gon and Balluku: China takes the offensive with some empty words, to make Khrushchev nervous, for a reasonable border and border treaties; Li Danhui, *Dangdai Zhongguoshi yanjiu*, 1996, no. 3, 43); [[w.lengxi-shinian-lunzhan-1956-1966]], 826; [[w.qian-xiangli-lishi-de-bianju]], 468 and n.75 (the same words, from "throw out every magic treasure" to "friction and border incidents", given as the Center''s internal estimate of Soviet moves, with no day; n.75 cites Wu Lengxi, 826); [[w.renmin-ribao]], [Oct. 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/10/10/1/). Made public: 1993. The order: after [[cal.1964-10-09.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 422, its order on the page). Check: Qian (467 n.69) gives "that October" in a passage on the notes of 1963, and joins Choe Yong-gon to Balluku; both were in Peking in Oct. 1964 (see [[cal.1964-10-07.china-leadership]]). Names: Mao Zedong, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, He Long, Luo Ruiqing, Khrushchev, Balluku, Ngô Đình Diệm, Kennedy.'
+    n: '"[Conversation between Comrade Beqir Balluku and Comrade Mao Zedong on 9 October 1964](https://digitalarchive.umd.edu/document/300025)" (Oct. 9, 1964), Arkivi Qendror Shtetëror (Central State Archives, Tirana, Albania), Fondi 14/AP, Marrëdhëniet me Partinë Komuniste të Kinës, V. 1964, Dos. 38, Fl. 1–7, contributed and trans. Elidor Mëhilli, Wilson Center Digital Archive (the Albanian record of the talk: it names Mao, Zhou Enlai, Peng Zhen and Deng Xiaoping as speaking and gives no place or hour). [[w.zedong-mao-zedong-nianpu]], V, Oct. 9, 1964. [[w.zhou-enlai-waijiao-huodong]], 422 (Oct. 9, 1964; 晚6时; Zhou with Mao and Liu Shaoqi, Diaoyutai Building 12); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 606 (Oct. 9, 1964; Liu, with Mao, Dong Biwu, Zhu De, Zhou Enlai and Deng Xiaoping, receives Beqir Balluku, Politburo member, First Vice-Chairman of the Council of Ministers and Minister of Defense of Albania); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 359 (Sept. 26–Oct. 13, 1964; Balluku''s delegation; Mao, Liu Shaoqi, Zhu De, Zhou and other leaders receive it, the day not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 825–26 (Oct. 9, Balluku''s delegation; Mao: Khrushchev''s peak the 22nd Congress, since then downhill; his collapse may come from the meeting; the opposite camp divides); [[w.deng-xiaoping-nianpu-1904]], III, 1830 (Oct. 9, 1964; Deng with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Peng Zhen and He Long accompanies Mao in meeting Baluku''s party); [[w.peng-zhen-nianpu-1902]], IV, 362 (Oct. 9, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, meets Balluku''s Albanian Party and government delegation); [[w.zhu-de-nianpu-xinbian]], III, 1919–20 (Oct. 9, 1964; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, He Long 贺龙, Luo Ruiqing 罗瑞卿 and others, meets Colonel General Beqir Balluku 贝基尔·巴卢库 and the Albanian Party and government delegation); [[w.qian-xiangli-lishi-de-bianju]], 467 n.69 (Mao, "that October", to Choe Yong-gon and Balluku: China takes the offensive with some empty words, to make Khrushchev nervous, for a reasonable border and border treaties; Li Danhui, *Dangdai Zhongguoshi yanjiu*, 1996, no. 3, 43); [[w.lengxi-shinian-lunzhan-1956-1966]], 826; [[w.qian-xiangli-lishi-de-bianju]], 468 and n.75 (the same words, from "throw out every magic treasure" to "friction and border incidents", given as the Center''s internal estimate of Soviet moves, with no day; n.75 cites Wu Lengxi, 826); [[w.renmin-ribao]], [Oct. 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/10/10/1/). [[w.danhui-1959-1973]], 97, 109. Made public: 1993. The order: after [[cal.1964-10-09.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 422, its order on the page). Check: Qian (467 n.69) gives "that October" in a passage on the notes of 1963, and joins Choe Yong-gon to Balluku; both were in Peking in Oct. 1964 (see [[cal.1964-10-07.china-leadership]]). Names: Mao Zedong, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, He Long, Luo Ruiqing, Khrushchev, Balluku, Ngô Đình Diệm, Kennedy.'
     src:
       c: d2672786
       rows:
@@ -3516,6 +3530,58 @@ entries:
         - 'Qian Xiangli (2008): there is no evidence that the Soviet Union meant to take military action against China in 1964; the border question, though a point of dispute, was largely a side matter to the ideological dispute. If the estimate held, limited military preparation was necessary; but strategic precaution on the footing of a nuclear war, and a major adjustment of the whole economy to war, had too little ground and came too early ([[w.qian-xiangli-lishi-de-bianju]], 468).'
     tags: [name:mao-zedong, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:he-long, name:luo-ruiqing, name:khrushchev-nikita-s, polity:al, polity:prc, vis:only:prc+al, name:ngo-dinh-diem, name:kennedy-john-f, name:beqir-balluku, a:polity:prc, a:polity:jp, a:place:xinjiang, a:polity:ussr, a:place:heilongjiang, a:place:inner-mongolia]
     aliases: [cal.1964.china-polemic-2]
+    conflict:
+      - field: src
+        ours:
+          c: d2672786
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 9, 1964: 1, 2, 3, 6, 7'
+            - 'w.zhou-enlai-waijiao-huodong 422: 1, 2'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 606: 1, 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 359: 1, 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 825–26: 1, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1830: 2'
+            - 'https://digitalarchive.umd.edu/document/300025: 3, 6, 7, 5'
+            - 'w.peng-zhen-nianpu-1902 IV, 362: ?'
+            - 'w.zhu-de-nianpu-xinbian III, 1919–20: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 467 n.69: 7'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 826: 8'
+            - 'w.qian-xiangli-lishi-de-bianju 468 and n.75: 8'
+            - 'w.renmin-ribao [Oct. 10, 1964, 1]: 2'
+        theirs:
+          c: d2672786
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 9, 1964: 1, 2, 3, 6, 7'
+            - 'w.zhou-enlai-waijiao-huodong 422: 1, 2'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 606: 1, 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 359: 1, 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 825–26: 1, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1830: ?'
+            - 'https://digitalarchive.umd.edu/document/300025: 3, 6, 7, 5'
+            - 'w.peng-zhen-nianpu-1902 IV, 362: ?'
+            - 'w.zhu-de-nianpu-xinbian III, 1919–20: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 467 n.69: 7'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 826: 8'
+            - 'w.qian-xiangli-lishi-de-bianju 468 and n.75: 8'
+            - 'w.renmin-ribao [Oct. 10, 1964, 1]: 2'
+            - 'w.danhui-1959-1973 97, 109: 1, 2, 3, 6, 7, 8, 5'
+        base:
+          c: d2672786
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 9, 1964: 1, 2, 3, 6, 7'
+            - 'w.zhou-enlai-waijiao-huodong 422: 1, 2'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 606: 1, 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 359: 1, 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 825–26: 1, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1830: ?'
+            - 'https://digitalarchive.umd.edu/document/300025: 3, 6, 7, 5'
+            - 'w.peng-zhen-nianpu-1902 IV, 362: ?'
+            - 'w.zhu-de-nianpu-xinbian III, 1919–20: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 467 n.69: 7'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 826: 8'
+            - 'w.qian-xiangli-lishi-de-bianju 468 and n.75: 8'
+            - 'w.renmin-ribao [Oct. 10, 1964, 1]: 2'
+        from: git merge lists/cal/196410.yaml
     time_range:
       - 1964-10-09T04:00Z
       - 1964-10-09T10:00Z
@@ -4302,12 +4368,13 @@ entries:
     date: '1964-10-12'
     thread: china-polemic
     also: [soviet-union]
-    c: The *Renmin ribao* prints the joint statement of the Indonesian and Ceylonese parties asking full preparation and agreement for any conference of the parties.
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 827 (Oct. 12).'
+    c: The *Renmin ribao* prints the joint statement of the Indonesian and Ceylonese parties asking full preparation and agreement for any conference of the parties.{1}
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 827 (Oct. 12); [[w.danhui-1959-1973]], 173.'
     src:
       c: cac05d3f
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 827: all'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 827: 1'
+        - 'w.danhui-1959-1973 173: 1'
     tags: [polity:prc, a:polity:lk]
   - id: cal.1964-10-12.china-leadership-6
     when: Oct. 12
@@ -5222,6 +5289,16 @@ entries:
     c: Polyansky's report calls Khrushchev's boast of penetrating Latin America a gambler's, says Soviet-Cuban relations have "seriously deteriorated", and rejects his thesis that agreement between the two powers would end war, the Americans striving "for world hegemony" and ready to exploit the discord within the imperialist camp.
     n: '[[w.zubok-failed-empire]], 193–94. Made public: 2007 ([[w.zubok-failed-empire]]). See [[cal.1964-10-13.soviet-union-2]]. Names: Polyansky, Khrushchev.'
     tags: [name:polyansky-dmitri-s, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1964-10-13.china-border-war
+    when: Oct. 13
+    date: '1964-10-13'
+    thread: china-border-war
+    also: [soviet-union]
+    follows:
+      - cal.1964-10-06.china-leadership-2
+    c: China says the time is not suited for it to go to Moscow to negotiate the border.
+    n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018).'
+    tags: [polity:prc, ok:fields-place, a:polity:prc, a:place:moscow]
   - id: cal.1964-10-13.latin-america-honduras
     when: Oct. 13
     date: '1964-10-13'
@@ -5526,8 +5603,8 @@ entries:
     also: [soviet-union, china-foreign, china-mao-foreign]
     follows:
       - cal.1964-10-14.soviet-union-leadership
-    c: 'Peking, late at night.{1} Soviet ambassador Chervonenko telephones the Central Committee''s General Office asking an urgent meeting with Chinese leaders; Yang Shangkun asks Liu Shaoqi, who sends Wu Xiuquan, deputy head of the Central Liaison Department, who receives him in his home.{2} Chervonenko asks to see Mao.{5} Chervonenko, on the CPSU Central Committee''s instruction: that day the Central Committee relieved Khrushchev;{3} Brezhnev first secretary, Kosygin chairman of the Council of Ministers; Mikoyan remains chairman of the Supreme Soviet''s Presidium.{4} Wu Xiuquan reports to Yang Shangkun, who tells Mao.{6}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 829–30 ("the late night of Oct. 14"; Liu''s choice of Wu Xiuquan; Yang Shangkun reported at once to Mao, Liu, Zhou and Deng; the General Office told the whole Politburo early next morning; the Soviet announcement, Oct. 16, 831); [[w.macfarquhar-origins-of-the-cultural]], III, 364 (the Russians inform the Chinese of Khrushchev''s removal beforehand, through their ambassador); [[w.mao-zedong-zhuan]], V, ch. 71 (the night of Oct. 14 the Soviet ambassador gives the Central Committee notice of the CPSU plenum''s and the Supreme Soviet Presidium''s decisions removing Khrushchev). [[w.khoo-collateral-damage]], 17 (the night of Oct. 14; Chervonenko calls the Central Committee''s General Office; Yang Shangkun, so Khoo, has Wu Xiuquan meet him; Chervonenko: a triumvirate of Brezhnev, Kosygin and Podgorny has taken over from Khrushchev); [[w.jian-zhou-enlai]], 510 ("Late that night"; the call put on Oct. 15; Chervonenko asks to see Mao and tells Wu Xiuquan that Khrushchev has resigned); [[w.schattenberg-brezhnev]], 173 (the plenum opens at 6 p.m. Moscow, Oct. 14, 11 p.m. at Peking: the range''s start; not the call); [[w.qian-xiangli-lishi-de-bianju]], 366 (not the sending by Liu, the home, Chen Jian''s account or Mikoyan); [[w.qian-xiangli-lishi-de-bianju]], 366; [[w.luthi-sino-soviet-split]], 286–87 (barely twelve hours after the fall; the ambassador to say the plenum stressed unanimously that the CPSU will keep to the decisions of the Twentieth, Twenty-first and Twenty-second Congresses). Made public: [[w.xiuquan-huiyi-yu-huainian]], 375–76 (1991; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 364 n.101, for the notice through the ambassador). The night of Oct. 14: [[w.lengxi-shinian-lunzhan-1956-1966]], 829–30 (1999; copyright page seen: ISBN, print run, no 内部 mark); the call on Oct. 15: [[w.jian-zhou-enlai]], 510, from [[w.yan-mingfu-huiyilu]] (2015). Check: the day; [[w.jian-zhou-enlai]], 510 has the call "late that night" on Oct. 15. Check: the hour: the range runs from 11 p.m. Peking, when the plenum that removed Khrushchev opened (Schattenberg, 173), to the small hours; Wu has the General Office tell the whole Politburo "early next morning" (830). To check: [[w.yan-mingfu-huiyilu]], II, 859 (cited by [[w.jian-zhou-enlai]], 510 n.64); [[w.khrushchev-1964-stenogrammy]] (a Soviet record of the call, if any); [[w.xiuquan-huiyi-yu-huainian]], 374–76 (cited by [[w.khoo-collateral-damage]], 17 n.21), 375–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 364 n.101a). Names: Chervonenko, Liu Shaoqi, Khrushchev, Brezhnev, Kosygin, Mikoyan, Yang Shangkun, Wu Xiuquan, Mao Zedong.'
+    c: 'Peking, late at night.{1} Soviet ambassador Chervonenko telephones the Central Committee''s General Office asking an urgent meeting with Chinese leaders; Yang Shangkun asks Liu Shaoqi, who sends Wu Xiuquan, deputy head of the Central Liaison Department, who receives him in his home.{2} Chervonenko asks to see Mao.{5} Chervonenko, on the CPSU Central Committee''s instruction: that day the Central Committee relieved Khrushchev;{3} Brezhnev first secretary, Kosygin chairman of the Council of Ministers; Mikoyan remains chairman of the Supreme Soviet''s Presidium.{4} Wu Xiuquan reports to Yang Shangkun, who tells Mao.{6} He also hands Wu a letter from the CPSU: the party will keep to the programme of the 20th and 22nd congresses and strive for the unity of the movement, in China''s view a continuation of Khrushchev''s policy. From Wu''s answer he judges that China already had the news by another channel.{7}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 829–30 ("the late night of Oct. 14"; Liu''s choice of Wu Xiuquan; Yang Shangkun reported at once to Mao, Liu, Zhou and Deng; the General Office told the whole Politburo early next morning; the Soviet announcement, Oct. 16, 831); [[w.macfarquhar-origins-of-the-cultural]], III, 364 (the Russians inform the Chinese of Khrushchev''s removal beforehand, through their ambassador); [[w.mao-zedong-zhuan]], V, ch. 71 (the night of Oct. 14 the Soviet ambassador gives the Central Committee notice of the CPSU plenum''s and the Supreme Soviet Presidium''s decisions removing Khrushchev). [[w.khoo-collateral-damage]], 17 (the night of Oct. 14; Chervonenko calls the Central Committee''s General Office; Yang Shangkun, so Khoo, has Wu Xiuquan meet him; Chervonenko: a triumvirate of Brezhnev, Kosygin and Podgorny has taken over from Khrushchev); [[w.jian-zhou-enlai]], 510 ("Late that night"; the call put on Oct. 15; Chervonenko asks to see Mao and tells Wu Xiuquan that Khrushchev has resigned); [[w.schattenberg-brezhnev]], 173 (the plenum opens at 6 p.m. Moscow, Oct. 14, 11 p.m. at Peking: the range''s start; not the call); [[w.qian-xiangli-lishi-de-bianju]], 366 (not the sending by Liu, the home, Chen Jian''s account or Mikoyan); [[w.qian-xiangli-lishi-de-bianju]], 366; [[w.luthi-sino-soviet-split]], 286–87 (barely twelve hours after the fall; the ambassador to say the plenum stressed unanimously that the CPSU will keep to the decisions of the Twentieth, Twenty-first and Twenty-second Congresses); [[w.danhui-1959-1973]], 110 n.97. Made public: [[w.xiuquan-huiyi-yu-huainian]], 375–76 (1991; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 364 n.101, for the notice through the ambassador). The night of Oct. 14: [[w.lengxi-shinian-lunzhan-1956-1966]], 829–30 (1999; copyright page seen: ISBN, print run, no 内部 mark); the call on Oct. 15: [[w.jian-zhou-enlai]], 510, from [[w.yan-mingfu-huiyilu]] (2015). Check: the day; [[w.jian-zhou-enlai]], 510 has the call "late that night" on Oct. 15. Check: the hour: the range runs from 11 p.m. Peking, when the plenum that removed Khrushchev opened (Schattenberg, 173), to the small hours; Wu has the General Office tell the whole Politburo "early next morning" (830). To check: [[w.yan-mingfu-huiyilu]], II, 859 (cited by [[w.jian-zhou-enlai]], 510 n.64); [[w.khrushchev-1964-stenogrammy]] (a Soviet record of the call, if any); [[w.xiuquan-huiyi-yu-huainian]], 374–76 (cited by [[w.khoo-collateral-damage]], 17 n.21), 375–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 364 n.101a); RGANI, f. 5, op. 49, d. 716, l. 360–61; CFMA, 109-02708-03, 3 (cited by [[w.danhui-1959-1973]], 110 nn.95, 97). Names: Chervonenko, Liu Shaoqi, Khrushchev, Brezhnev, Kosygin, Mikoyan, Yang Shangkun, Wu Xiuquan, Mao Zedong.'
     src:
       c: 1ddc6b22
       rows:
@@ -5540,8 +5617,48 @@ entries:
         - 'w.schattenberg-brezhnev 173: time'
         - 'w.qian-xiangli-lishi-de-bianju 366: 6'
         - 'w.luthi-sino-soviet-split 286–87: 2, 3, 4'
-    tags: [polity:prc, polity:ussr, name:liu-shaoqi, name:khrushchev-nikita-s, name:brezhnev-leonid, name:kosygin-aleksei, name:mikoyan-anastas, name:chervonenko-stepan-v, vis:only:prc+ussr, name:wu-xiuquan, name:yang-shangkun, name:mao-zedong, ok:name-untagged, a:place:peking]
+    tags: [polity:prc, polity:ussr, name:liu-shaoqi, name:khrushchev-nikita-s, name:brezhnev-leonid, name:kosygin-aleksei, name:mikoyan-anastas, name:chervonenko-stepan-v, vis:only:prc+ussr, name:wu-xiuquan, name:yang-shangkun, name:mao-zedong, ok:name-untagged, a:place:peking, a:polity:prc]
     aliases: [cal.1964-10-15.china-leadership-8]
+    conflict:
+      - field: src
+        ours:
+          c: 1ddc6b22
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 829–30: 1, 2, 3, 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 364: 2, 3'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 364 n.101a: 2, 3'
+            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
+            - 'w.khoo-collateral-damage 17: ?'
+            - 'w.jian-zhou-enlai 510: 2, 5'
+            - 'w.schattenberg-brezhnev 173: time'
+            - 'w.qian-xiangli-lishi-de-bianju 366: 6'
+            - 'w.luthi-sino-soviet-split 286–87: 2, 3, 4'
+        theirs:
+          c: 4da31630
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 829–30: 1, 2, 3, 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 364: 2, 3'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 364 n.101a: 2, 3'
+            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
+            - 'w.khoo-collateral-damage 17: ?'
+            - 'w.jian-zhou-enlai 510: 2, 5'
+            - 'w.schattenberg-brezhnev 173: time'
+            - 'w.qian-xiangli-lishi-de-bianju 366: 6'
+            - 'w.luthi-sino-soviet-split 286–87: ?'
+            - 'w.danhui-1959-1973 110 n.97: 7'
+        base:
+          c: 1ddc6b22
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 829–30: 1, 2, 3, 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 364: 2, 3'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 364 n.101a: 2, 3'
+            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
+            - 'w.khoo-collateral-damage 17: ?'
+            - 'w.jian-zhou-enlai 510: 2, 5'
+            - 'w.schattenberg-brezhnev 173: time'
+            - 'w.qian-xiangli-lishi-de-bianju 366: 6'
+            - 'w.luthi-sino-soviet-split 286–87: ?'
+        from: git merge lists/cal/196410.yaml
     time_range:
       - 1964-10-14T15:00Z
       - 1964-10-14T22:00Z
@@ -5551,6 +5668,11 @@ entries:
         witness: w.jian-zhou-enlai
         reads: the ambassador tells Wu Xiuquan that Khrushchev has resigned, the call on Oct. 15 ("late that night")
         at: '510'
+      - field: date
+        value: '1964-10-16'
+        witness: w.danhui-1959-1973
+        reads: At 12 am on 16 October 1964
+        at: '110'
   - id: cal.1964-10-14.china-leadership-3
     when: Oct. 14
     date: '1964-10-14'
@@ -6446,6 +6568,17 @@ entries:
       - 1964-10-15T09:55Z
       - 1964-10-15T12:25Z
     time_zone: Europe/Berlin
+  - id: cal.1964-10-15.japan
+    when: Oct. 15
+    date: '1964-10-15'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, china-polemic]
+    follows:
+      - cal.1964-10-15.soviet-union
+    c: At a press conference the day the news of Khrushchev's fall reaches Japan, Miyamoto censures Shiga Yoshio, held the head of an anti-party clique, backer of the Soviet call for a conference, as a "splittist"; the book has him expelled later.
+    n: '[[w.danhui-1959-1973]], 162, 162 nn.159, 160. The order: after [[cal.1964-10-15.soviet-union]], Miyamoto speaks on the news of the removal ([[w.danhui-1959-1973]], 162). Names: Miyamoto, Shiga, Khrushchev. Check: the day. Check: "Later, he was expelled" as the book has it; the party expelled Shiga in May 1964 ([[cal.1964-05-21.japan]]).'
+    tags: [name:miyamoto-kenji, name:shiga-yoshio, name:khrushchev-nikita-s, a:polity:jp]
   - id: cal.1964-10-16.testing
     when: Oct. 16
     date: '1964-10-16'
@@ -6649,10 +6782,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: 'Mao presides over the Politburo Standing Committee, Zhongnanhai, the Juxiang Shuwu, 1 p.m., on Khrushchev''s fall.{1} Mao: his fall is a sign of change, else why; the CPSU leaders will change, but not quickly nor far; to see how, then to settle countermeasures.{2} Decisions: a joint telegram of Mao, Liu Shaoqi, Zhu De and Zhou Enlai to Brezhnev on his election as First Secretary and to Kosygin as Chairman of the Council of Ministers, sent that day;{3} no polemical articles for the present.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 16, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 16, 1964: Zhou goes to Mao''s for a meeting or talk (also Oct. 19, 27, 29, Nov. 1 and 4)); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 367–68 (Oct. 16, 1964; the cable of Mao, Liu Shaoqi, Zhu De and Zhou to Brezhnev on his election as First Secretary of the CPSU Central Committee and to Kosygin on his appointment as Chairman of the Council of Ministers); [[w.lengxi-shinian-lunzhan-1956-1966]], 833–40 (the Standing Committees almost daily from Oct. 15, Wu attending; the fall the failure of Khrushchev''s revisionist line; domestic or foreign cause unknown; farming, corn, the split of the Party; Mao: they will change, but not fast nor far; three possibilities; "watch quietly"; the telegram of the Central Committee, the NPC Standing Committee and the State Council to Brezhnev, Mikoyan and Kosygin, with one sentence of substance; no polemical articles for now); [[w.jianguo-yilai-mao-zedong]], XVII, 387–88 (Oct. 16, 1964; the telegram, "at Peking", to Brezhnev, Mikoyan and Kosygin, printed from *Renmin ribao* Oct. 17; it greets also the flight of *Voskhod*); [[w.deng-xiaoping-nianpu-1904]], III, 1832 (Oct. 16, 1964; 1 p.m., 下午一时; Deng at the Politburo Standing Committee meeting Mao presides over, which discusses Khrushchev''s fall (footnote 1: the CPSU plenum of Oct. 14 and the Supreme Soviet Presidium of the 15th relieved Khrushchev, elected Brezhnev First Secretary and appointed Kosygin Chairman of the Council of Ministers)); [[w.mao-zedong-zhuan]], V, ch. 71 (Oct. 16 the joint telegram of Mao, Liu, Zhu and Zhou to Brezhnev and Kosygin; Mao holds meetings at his residence to study the situation and decides to send Zhou with a high-level delegation to the October Revolution celebrations). [[w.jian-zhou-enlai]], 510 (the next afternoon, Mao: changes in Moscow, not very big or very rapid; wait and see); [[w.khoo-collateral-damage]], 17–18 (high-level meetings daily from Oct. 15 through Nov. 4; Mao, the day not known, sums up: three possible courses, the third, revisionism with some change of practice and tactics, the likeliest; a further worsening "not impossible" but not likely now; he proposes that Zhou lead a delegation to Moscow for the forty-seventh anniversary); [[w.zhu-de-nianpu-xinbian]], III, 1920 (Oct. 16, 1964; Zhu De 朱德 at the meeting at Mao Zedong''s 毛泽东); [[w.qian-xiangli-lishi-de-bianju]], 367 (Mao holds the Politburo meetings one after another; the decision to send Zhou to Moscow). Made public: 1997. Check: Wu (833) has Mao''s Standing Committees almost daily from Oct. 15, the first not dated; his telegram (839) goes in the names of the Central Committee, the NPC Standing Committee and the State Council, to Brezhnev, Mikoyan and Kosygin. To check: Zhou''s speech on the situation, October 19, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.66b); [[w.lengxi-shinian-lunzhan-1956-1966]], II, 833 (cited by [[w.khoo-collateral-damage]], 17 n.23a); [[w.sun-qimin-zhong-su-guanxi-shimo]], 536 (cited by [[w.khoo-collateral-damage]], 17 n.23b); [[w.xu-xiaotian-xin-zhongguo-yu-sulian]], II, 696–706 (cited by [[w.khoo-collateral-damage]], 18 n.27b). See [[cal.1964-10-16.testing]]. Names: Mao Zedong, Khrushchev, Liu Shaoqi, Zhu De, Zhou Enlai, Brezhnev, Kosygin.'
+    c: 'Mao presides over the Politburo Standing Committee, Zhongnanhai, the Juxiang Shuwu, 1 p.m., on Khrushchev''s fall.{1} Mao: his fall is a sign of change, else why; the CPSU leaders will change, but not quickly nor far; to see how, then to settle countermeasures.{2} Decisions: a joint telegram of Mao, Liu Shaoqi, Zhu De and Zhou Enlai to Brezhnev on his election as First Secretary and to Kosygin as Chairman of the Council of Ministers, sent that day;{3} no polemical articles for the present.{4} The telegram, delivered to Chervonenko that day, broadcast that evening and printed next day, wishes the Soviet Union progress and unbreakable fraternal friendship between the two peoples.{5}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 16, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 16, 1964: Zhou goes to Mao''s for a meeting or talk (also Oct. 19, 27, 29, Nov. 1 and 4)); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 367–68 (Oct. 16, 1964; the cable of Mao, Liu Shaoqi, Zhu De and Zhou to Brezhnev on his election as First Secretary of the CPSU Central Committee and to Kosygin on his appointment as Chairman of the Council of Ministers); [[w.lengxi-shinian-lunzhan-1956-1966]], 833–40 (the Standing Committees almost daily from Oct. 15, Wu attending; the fall the failure of Khrushchev''s revisionist line; domestic or foreign cause unknown; farming, corn, the split of the Party; Mao: they will change, but not fast nor far; three possibilities; "watch quietly"; the telegram of the Central Committee, the NPC Standing Committee and the State Council to Brezhnev, Mikoyan and Kosygin, with one sentence of substance; no polemical articles for now); [[w.jianguo-yilai-mao-zedong]], XVII, 387–88 (Oct. 16, 1964; the telegram, "at Peking", to Brezhnev, Mikoyan and Kosygin, printed from *Renmin ribao* Oct. 17; it greets also the flight of *Voskhod*); [[w.deng-xiaoping-nianpu-1904]], III, 1832 (Oct. 16, 1964; 1 p.m., 下午一时; Deng at the Politburo Standing Committee meeting Mao presides over, which discusses Khrushchev''s fall (footnote 1: the CPSU plenum of Oct. 14 and the Supreme Soviet Presidium of the 15th relieved Khrushchev, elected Brezhnev First Secretary and appointed Kosygin Chairman of the Council of Ministers)); [[w.mao-zedong-zhuan]], V, ch. 71 (Oct. 16 the joint telegram of Mao, Liu, Zhu and Zhou to Brezhnev and Kosygin; Mao holds meetings at his residence to study the situation and decides to send Zhou with a high-level delegation to the October Revolution celebrations). [[w.jian-zhou-enlai]], 510 (the next afternoon, Mao: changes in Moscow, not very big or very rapid; wait and see); [[w.khoo-collateral-damage]], 17–18 (high-level meetings daily from Oct. 15 through Nov. 4; Mao, the day not known, sums up: three possible courses, the third, revisionism with some change of practice and tactics, the likeliest; a further worsening "not impossible" but not likely now; he proposes that Zhou lead a delegation to Moscow for the forty-seventh anniversary); [[w.zhu-de-nianpu-xinbian]], III, 1920 (Oct. 16, 1964; Zhu De 朱德 at the meeting at Mao Zedong''s 毛泽东); [[w.qian-xiangli-lishi-de-bianju]], 367 (Mao holds the Politburo meetings one after another; the decision to send Zhou to Moscow); [[w.danhui-1959-1973]], 110. Made public: 1997. Check: Wu (833) has Mao''s Standing Committees almost daily from Oct. 15, the first not dated; his telegram (839) goes in the names of the Central Committee, the NPC Standing Committee and the State Council, to Brezhnev, Mikoyan and Kosygin. To check: Zhou''s speech on the situation, October 19, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.66b); [[w.lengxi-shinian-lunzhan-1956-1966]], II, 833 (cited by [[w.khoo-collateral-damage]], 17 n.23a); [[w.sun-qimin-zhong-su-guanxi-shimo]], 536 (cited by [[w.khoo-collateral-damage]], 17 n.23b); [[w.xu-xiaotian-xin-zhongguo-yu-sulian]], II, 696–706 (cited by [[w.khoo-collateral-damage]], 18 n.27b). See [[cal.1964-10-16.testing]]. Names: Mao Zedong, Khrushchev, Liu Shaoqi, Zhu De, Zhou Enlai, Brezhnev, Kosygin, Chervonenko.'
     src:
-      c: 49ea5cc5
+      c: 188d6ef7
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 16, 1964: 1, 2, 3, 4'
         - 'w.zhou-enlai-nianpu-1949 II, 677: 1'
@@ -6666,7 +6799,9 @@ entries:
         - 'w.khoo-collateral-damage 17–18: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1920: ?'
         - 'w.qian-xiangli-lishi-de-bianju 367: ?'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:brezhnev-leonid, name:kosygin-aleksei, polity:prc, vis:only:prc]
+        - 'w.danhui-1959-1973 110: 5'
+        - 'w.danhui-1959-1973 110: 1, 2, 3, 4, 5'
+    tags: [name:mao-zedong, name:khrushchev-nikita-s, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:brezhnev-leonid, name:kosygin-aleksei, polity:prc, vis:only:prc, name:chervonenko-stepan-v, a:polity:ussr]
   - id: cal.1964-10-16.china-leadership-2
     when: Oct. 16
     date: '1964-10-16'
@@ -7151,7 +7286,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, testing, china-bomb]
     c: The *Renmin ribao* prints on its first page the Chinese government's statement and the communiqué on the first atomic test and, with them, the CPSU's announcement of Khrushchev's removal.
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 831, 833 (the test at 3 p.m., Oct. 16; the Soviet communiqué "made public on the 16th," 831, issued late Oct. 15 Moscow time, early Oct. 16 Peking time, 833; both on p. 1 of Oct. 17; the plate, 832). See [[cal.1964-10-16.china-leadership-3]]. Check: the hour of the Soviet announcement; Wu gives late Oct. 15 Moscow time.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 831, 833 (the test at 3 p.m., Oct. 16; the Soviet communiqué "made public on the 16th," 831, issued late Oct. 15 Moscow time, early Oct. 16 Peking time, 833; both on p. 1 of Oct. 17; the plate, 832). To check: [[w.renmin-ribao]], Oct. 16, 1964, 1 (cited by [[w.danhui-1959-1973]], 110 n.96, for the news of Khrushchev''s fall). See [[cal.1964-10-16.china-leadership-3]]. Check: the hour of the Soviet announcement; Wu gives late Oct. 15 Moscow time.'
     src:
       c: 36fd9b2b
       rows:
@@ -7318,6 +7453,15 @@ entries:
     c: The *New York Times* asks what "Khrushchevism Sans Khrushchev" means.
     n: '[[w.luthi-sino-soviet-split]], 286. To check: *New York Times*, Oct. 17, 1964, 28 (cited by [[w.luthi-sino-soviet-split]], 286 n.86). Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, polity:us, source:nyt]
+  - id: cal.1964-10-17.indonesia
+    when: Oct. 17 and 24
+    date: '1964-10-17'
+    place: jakarta
+    thread: indonesia
+    also: [soviet-union, china-polemic]
+    c: Aidit calls Khrushchev's fall a good thing for the CPSU and the movement.
+    n: '[[w.danhui-1959-1973]], 173. Names: Aidit, Khrushchev.'
+    tags: [name:aidit-dipa-nusantara, name:khrushchev-nikita-s]
   - id: cal.1964-10-17.latin-america-honduras
     when: Oct. 17
     date: '1964-10-17'
@@ -7770,14 +7914,33 @@ entries:
     date: '1964-10-19'
     place: moscow
     thread: soviet-union-space
-    c: 'Red Square: the rally for the crew of Voskhod-1, Komarov, Feoktistov and Yegorov, flown Oct. 12–13; Brezhnev speaks.{1} The welcome begins with a morning ceremony at Vnukovo Airport and a motorcade down Leninsky Prospekt, and ends in a gala reception.{2}'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 66 (the editors'' n.28); [[w.taubman-khrushchev]], 625. Check: [[w.taubman-khrushchev]], 625, dates the welcome Oct. 23. Names: Komarov, Feoktistov, Yegorov, Brezhnev.'
+    c: 'Red Square: the rally for the crew of Voskhod-1, Komarov, Feoktistov and Yegorov, flown Oct. 12–13; Brezhnev speaks.{1} The welcome begins with a morning ceremony at Vnukovo Airport and a motorcade down Leninsky Prospekt, and ends in a gala reception.{2} He declares the lines of the 20th, 21st and 22nd congresses the sole and unshakable lines of the party and government, past, present and future. *Pravda* prints the speech next day.{3}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 66 (the editors'' n.28); [[w.taubman-khrushchev]], 625; [[w.danhui-1959-1973]], 111. Check: [[w.taubman-khrushchev]], 625, dates the welcome Oct. 23. Names: Komarov, Feoktistov, Yegorov, Brezhnev.'
     src:
       c: fdb00b54
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 66: 1'
         - 'w.taubman-khrushchev 625: 1, 2'
     tags: [name:vladimir-komarov, name:konstantin-feoktistov, name:boris-yegorov, name:brezhnev-leonid, polity:ussr, ok:fields-time, a:place:vnukovo]
+    conflict:
+      - field: src
+        ours:
+          c: fdb00b54
+          rows:
+            - 'w.brezhnev-rabochie-i-dnevnikovye I, 66: 1'
+            - 'w.taubman-khrushchev 625: 1, 2'
+        theirs:
+          c: a090c36c
+          rows:
+            - 'w.brezhnev-rabochie-i-dnevnikovye I, 66: ?'
+            - 'w.taubman-khrushchev 625: 1, 2'
+            - 'w.danhui-1959-1973 111: 3'
+        base:
+          c: fdb00b54
+          rows:
+            - 'w.brezhnev-rabochie-i-dnevnikovye I, 66: ?'
+            - 'w.taubman-khrushchev 625: 1, 2'
+        from: git merge lists/cal/196410.yaml
   - id: cal.1964-10-19.soviet-union-2
     when: Oct. 19
     date: '1964-10-19'
@@ -9435,6 +9598,15 @@ entries:
     c: Scali publicizes his meetings with Fomin in *Family Weekly*.
     n: '[[w.beschloss-crisis-years]], 515. To check: *Family Weekly*, Oct. 25, 1964 (cited by [[w.beschloss-crisis-years]], 515). Names: Scali, Feklisov.'
     tags: [name:scali-john-a, name:feklisov-aleksandr]
+  - id: cal.1964-10-25.japan
+    when: Oct. 25
+    date: '1964-10-25'
+    place: tokyo
+    thread: japan
+    also: [soviet-union, china-polemic]
+    c: Doki Tsuyoshi, of the Central Committee secretariat, tells reporters that relations with the CPSU depend on whether it changes its big-party chauvinism and stops its subversion, and that the party opposes a unilateral decision to hold an international conference, which would split the movement for good.
+    n: '[[w.danhui-1959-1973]], 162, 162 n.161. Names: Doki Tsuyoshi. Check: the name; the book spells it Dori Tsuyoshi.'
+    tags: [name:doki-tsuyoshi]
   - id: cal.1964-10-26.elections-1964
     when: Oct. 26
     date: '1964-10-26'
@@ -9920,7 +10092,7 @@ entries:
     follows:
       - cal.1964-10-27.china-leadership-8
     c: 'Mao presides in the afternoon over the Politburo Standing Committee, Room 118, with a dozen more on foreign affairs: on what to do since Khrushchev''s fall, ten days'' watching.{1} The policy so far was "affirm and watch" (one telegram); now "push and watch". Zhou Enlai to lead a Party and government delegation to the October Revolution celebrations, with He Long; no decision that day. The new CPSU leaders will first take up farming, industry, Party structure; the policy toward China unlikely to change soon; work on them, no great hopes.{2} Peng Zhen 彭真 sits in. The meeting also takes up Liu Shaoqi''s 刘少奇 letter of Oct. 18 on punishing cadres who strike at poor and lower-middle peasants. Mao: leave it a year or two; as with the Xinyang affair, everything will come out.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 27, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 27, 1964: Zhou goes to Mao''s for a meeting or talk); [[w.lengxi-shinian-lunzhan-1956-1966]], 841–44 ("one affirm, two watch" to "one push, two watch"; Zhou to head the delegation to Moscow with He Long; the matter left to the next day; the new leaders to take up farming, industry, Party structure first; the policy to China unlikely to change soon); [[w.deng-xiaoping-nianpu-1904]], III, 1833 (Oct. 27, 1964; evening, 晚; Deng at the Politburo Standing Committee meeting Mao presides over; Mao proposes that China take the initiative with the CPSU Central Committee in proposing to send a delegation to the October Revolution celebrations); [[w.peng-zhen-nianpu-1902]], IV, 366 (Oct. 27, 1964, afternoon; Peng Zhen, with a dozen in charge of international and foreign affairs, sits in at Mao''s Standing Committee on the questions after Khrushchev''s fall; Mao proposes offering to send a delegation to the October Revolution anniversary; on Liu Shaoqi''s letter of Oct. 18 (366 n.1): better leave it a year or two, as with the Xinyang affair everything will come out); [[w.zhu-de-nianpu-xinbian]], III, 1921 (Oct. 27, 1964; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 presides over); [[w.peng-zhen-nianpu-1902]], IV, 366 and n.1. The proposal that all twelve socialist countries send delegations, and that Deng Xiaoping and Peng Zhen go to Korea, stands in the Peng Zhen chronology under Oct. 29, not Oct. 27 ([[w.peng-zhen-nianpu-1902]], IV, 367): [[cal.1964-10-29.china-leadership]]. Made public: 1997. The order: after [[cal.1964-10-27.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1921, its order on the page). Names: Mao Zedong, Zhou Enlai, He Long, Khrushchev, Peng Zhen, Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 27, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 27, 1964: Zhou goes to Mao''s for a meeting or talk); [[w.lengxi-shinian-lunzhan-1956-1966]], 841–44 ("one affirm, two watch" to "one push, two watch"; Zhou to head the delegation to Moscow with He Long; the matter left to the next day; the new leaders to take up farming, industry, Party structure first; the policy to China unlikely to change soon); [[w.deng-xiaoping-nianpu-1904]], III, 1833 (Oct. 27, 1964; evening, 晚; Deng at the Politburo Standing Committee meeting Mao presides over; Mao proposes that China take the initiative with the CPSU Central Committee in proposing to send a delegation to the October Revolution celebrations); [[w.peng-zhen-nianpu-1902]], IV, 366 (Oct. 27, 1964, afternoon; Peng Zhen, with a dozen in charge of international and foreign affairs, sits in at Mao''s Standing Committee on the questions after Khrushchev''s fall; Mao proposes offering to send a delegation to the October Revolution anniversary; on Liu Shaoqi''s letter of Oct. 18 (366 n.1): better leave it a year or two, as with the Xinyang affair everything will come out); [[w.zhu-de-nianpu-xinbian]], III, 1921 (Oct. 27, 1964; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 presides over); [[w.peng-zhen-nianpu-1902]], IV, 366 and n.1; [[w.danhui-1959-1973]], 111. The proposal that all twelve socialist countries send delegations, and that Deng Xiaoping and Peng Zhen go to Korea, stands in the Peng Zhen chronology under Oct. 29, not Oct. 27 ([[w.peng-zhen-nianpu-1902]], IV, 367): [[cal.1964-10-29.china-leadership]]. Made public: 1997. The order: after [[cal.1964-10-27.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1921, its order on the page). Names: Mao Zedong, Zhou Enlai, He Long, Khrushchev, Peng Zhen, Liu Shaoqi.'
     src:
       c: 5940bf27
       rows:
@@ -9931,6 +10103,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 366: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1921: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 366 and n.1: 3'
+        - 'w.danhui-1959-1973 111: 1, 2, 3'
     tags: [name:mao-zedong, name:zhou-enlai, name:he-long, name:khrushchev-nikita-s, polity:prc, vis:only:prc, name:peng-zhen, name:liu-shaoqi, a:polity:prc, a:place:xinyang]
     variants:
       - unit: '1'
@@ -11021,7 +11194,7 @@ entries:
     follows:
       - cal.1964-10-29.china-leadership-14
     c: 'Mao presides over the Politburo Standing Committee at Diaoyutai, no. 10: not enough that China alone send a delegation to Moscow;{1} propose that the twelve socialist states all send, the Koreans, Vietnamese, Romanians and Albanians in particular, as China alone would be conspicuous; East Europe''s states want the CPSU line kept. Both to be put to the CPSU, and the four ambassadors in Beijing to be told. Liu, Zhou and Deng agree; Deng, with Peng Zhen and others, to Korea to inform Kim Il Sung; Deng to tell Zhu De and Chen Yun, Zhou to tell Lin Biao.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 29, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 29, 1964: Zhou goes to Mao''s for a meeting or talk); [[w.lengxi-shinian-lunzhan-1956-1966]], 842–44 (Oct. 29; the 12 socialist states all to send delegations; Korea, Vietnam, Romania and Albania to be asked; Liu, Zhou and Deng agree; Deng to tell Zhu De and Chen Yun, Zhou Lin Biao; Deng with Peng Zhen and Wu to Pyongyang); [[w.deng-xiaoping-nianpu-1904]], III, 1833 (Oct. 29, 1964; Deng at the Politburo Standing Committee meeting Mao presides over; Mao proposes that all twelve socialist states send delegations to the October Revolution celebrations and asks Deng to pass this to Zhu De and Chen Yun, who were not at the meeting; the meeting decides that Deng, Peng Zhen and others go to Korea to tell Kim Il Sung); [[w.jian-zhou-enlai]], 510 (a few days later Mao: "We should act"; a delegation under Zhou to the October celebrations; watch patiently); [[w.peng-zhen-nianpu-1902]], IV, 367 (Oct. 29, 1964; Mao proposes at the Standing Committee that all twelve socialist states send delegations; Deng and Peng Zhen to go to Korea and tell Kim Il Sung); [[w.luthi-sino-soviet-split]], 287 (the Politburo of the morning accepting the ambassador''s conditions and forestalling new objections from him). Made public: 1997. The order: after [[cal.1964-10-29.china-leadership-14]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 366, 367). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kim Il Sung, Zhu De, Chen Yun, Lin Biao.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 29, 1964. [[w.zhou-enlai-nianpu-1949]], II, 677 (Oct. 29, 1964: Zhou goes to Mao''s for a meeting or talk); [[w.lengxi-shinian-lunzhan-1956-1966]], 842–44 (Oct. 29; the 12 socialist states all to send delegations; Korea, Vietnam, Romania and Albania to be asked; Liu, Zhou and Deng agree; Deng to tell Zhu De and Chen Yun, Zhou Lin Biao; Deng with Peng Zhen and Wu to Pyongyang); [[w.deng-xiaoping-nianpu-1904]], III, 1833 (Oct. 29, 1964; Deng at the Politburo Standing Committee meeting Mao presides over; Mao proposes that all twelve socialist states send delegations to the October Revolution celebrations and asks Deng to pass this to Zhu De and Chen Yun, who were not at the meeting; the meeting decides that Deng, Peng Zhen and others go to Korea to tell Kim Il Sung); [[w.jian-zhou-enlai]], 510 (a few days later Mao: "We should act"; a delegation under Zhou to the October celebrations; watch patiently); [[w.peng-zhen-nianpu-1902]], IV, 367 (Oct. 29, 1964; Mao proposes at the Standing Committee that all twelve socialist states send delegations; Deng and Peng Zhen to go to Korea and tell Kim Il Sung); [[w.luthi-sino-soviet-split]], 287 (the Politburo of the morning accepting the ambassador''s conditions and forestalling new objections from him); [[w.danhui-1959-1973]], 111–12. Made public: 1997. The order: after [[cal.1964-10-29.china-leadership-14]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 366, 367). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kim Il Sung, Zhu De, Chen Yun, Lin Biao.'
     src:
       c: ec7bea44
       rows:
@@ -11033,6 +11206,40 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 367: 2'
         - 'w.luthi-sino-soviet-split 287: 1, 2'
     tags: [name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kim-il-sung, name:zhu-de, name:chen-yun, name:lin-biao, polity:prc, vis:only:prc, a:polity:prc, a:place:moscow, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: ec7bea44
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 29, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 677: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 842–44: 1, 2'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1833: 1'
+            - 'w.jian-zhou-enlai 510: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 367: 2'
+            - 'w.luthi-sino-soviet-split 287: 1, 2'
+        theirs:
+          c: ec7bea44
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 29, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 677: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 842–44: 1, 2'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1833: 1'
+            - 'w.jian-zhou-enlai 510: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 367: 2'
+            - 'w.luthi-sino-soviet-split 287: ?'
+            - 'w.danhui-1959-1973 111–12: 1, 2'
+        base:
+          c: ec7bea44
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Oct. 29, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 677: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 842–44: 1, 2'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1833: 1'
+            - 'w.jian-zhou-enlai 510: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 367: 2'
+            - 'w.luthi-sino-soviet-split 287: ?'
+        from: git merge lists/cal/196410.yaml
     time_range:
       - 1964-10-28T22:00Z
       - 1964-10-29T04:00Z
@@ -11900,7 +12107,7 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     c: The Presidium makes Brezhnev the speaker for the 47th anniversary in Polyansky's place; fixes invitations to the socialist states' delegations, Albania included; and sends the Oct. 14 plenum's record to the members and candidates of the Central Committee, the auditing commission, the first secretaries and the departments.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 67, 69 (the editors'' nn.37–38, 69). Made public: 2016. Names: Brezhnev, Polyansky. Check: the place.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 67, 69 (the editors'' nn.37–38, 69); [[w.danhui-1959-1973]], 113. Made public: 2016. Names: Brezhnev, Polyansky. Check: the place.'
     tags: [name:brezhnev-leonid, name:polyansky-dmitri-s, polity:ussr, vis:only:ussr, a:polity:al]
   - id: cal.1964-10-30.turkey
     when: Oct. 30–Nov. 6
@@ -11919,6 +12126,15 @@ entries:
     also: [antisubversion, war-opposition]
     c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, a member's plans to write a book.
     n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, Oct. 30, 1964 (cited by [[w.sen-church-final-report-book-iii]], 364 n.60).'
+  - id: cal.1964-10-30.china-polemic
+    when: Oct. 30
+    date: '1964-10-30'
+    place: peking
+    thread: china-polemic
+    also: [soviet-union]
+    c: '*Renmin ribao* reprints Brezhnev''s Red Square speech of Oct. 19.'
+    n: '[[w.danhui-1959-1973]], 111, 111 n.101 (the day). Names: Brezhnev.'
+    tags: [polity:prc, name:brezhnev-leonid]
   - id: cal.1964-10-31.middle-east
     when: Oct. 31
     date: '1964-10-31'
@@ -12595,8 +12811,8 @@ entries:
     also: [soviet-union, china-foreign]
     follows:
       - cal.1964-10-31.china-leadership
-    c: 'Zhou receives Chervonenko, who conveys the Soviet Party and government''s welcome to the Chinese delegation.{1} To his thanks that China honors the October holiday: an international holiday, first yours but not yours alone; the October Revolution opened our way; Mao wrote in his 1949 article for the Party''s twenty-eighth year, "Follow the Russians: that is the conclusion."{2} Chervonenko tells him the Chinese should not expect to use the meeting to spread their ideological positions.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 683 (Oct. 31, 1964); [[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 下午2时50分, 钓鱼台宾馆2号楼, 接见苏联驻华大使契尔沃年科); [[w.lengxi-shinian-lunzhan-1956-1966]], 847 (Chervonenko, who asked that morning to see Zhou again, said the CPSU agreed and would send the invitations); [[w.jian-zhou-enlai]], 511 (Oct. 31: Chervonenko''s urgent call: the new leaders welcome Zhou; "an international festival"); [[w.khoo-collateral-damage]], 18 (Chervonenko instructed on Oct. 31 to extend an official invitation to the CCP); [[w.luthi-sino-soviet-split]], 288 (Chervonenko instructed to hand over the official invitation on Oct. 31); [[w.luthi-sino-soviet-split]], 289. Made public: 1993. The order: after [[cal.1964-10-31.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 682–83, 683). To check: Zhou''s conversation with Chervonenko, October 30, 1965 (so printed; Oct. 31, 1964 by the text) (cited by [[w.jian-zhou-enlai]], 511 n.73). Names: Zhou Enlai, Chervonenko.'
+    c: 'Zhou receives Chervonenko, who conveys the Soviet Party and government''s welcome to the Chinese delegation.{1} To his thanks that China honors the October holiday: an international holiday, first yours but not yours alone; the October Revolution opened our way; Mao wrote in his 1949 article for the Party''s twenty-eighth year, "Follow the Russians: that is the conclusion."{2} Chervonenko tells him the Chinese should not expect to use the meeting to spread their ideological positions.{3} The CPSU Central Committee''s circular of Oct. 30–31 agrees to work to improve relations with China gradually and invites delegations of other socialist states.{4}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 683 (Oct. 31, 1964); [[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 下午2时50分, 钓鱼台宾馆2号楼, 接见苏联驻华大使契尔沃年科); [[w.lengxi-shinian-lunzhan-1956-1966]], 847 (Chervonenko, who asked that morning to see Zhou again, said the CPSU agreed and would send the invitations); [[w.jian-zhou-enlai]], 511 (Oct. 31: Chervonenko''s urgent call: the new leaders welcome Zhou; "an international festival"); [[w.khoo-collateral-damage]], 18 (Chervonenko instructed on Oct. 31 to extend an official invitation to the CCP); [[w.luthi-sino-soviet-split]], 288 (Chervonenko instructed to hand over the official invitation on Oct. 31); [[w.luthi-sino-soviet-split]], 289; [[w.danhui-1959-1973]], 113. Made public: 1993. The order: after [[cal.1964-10-31.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 682–83, 683). To check: Zhou''s conversation with Chervonenko, October 30, 1965 (so printed; Oct. 31, 1964 by the text) (cited by [[w.jian-zhou-enlai]], 511 n.73). Names: Zhou Enlai, Chervonenko.'
     src:
       c: bf7105c6
       rows:
@@ -12609,6 +12825,43 @@ entries:
         - 'w.luthi-sino-soviet-split 288: 1'
         - 'w.luthi-sino-soviet-split 289: 3'
     tags: [name:zhou-enlai, name:chervonenko-stepan-v, polity:prc, polity:ussr, vis:only:prc+ussr, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: bf7105c6
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 683: 1, 2'
+            - 'w.zhou-enlai-waijiao-huodong 426: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 847: 1'
+            - 'w.jian-zhou-enlai 511: ?'
+            - 'via x.1964-10-31.zhou-conversation-chervonenko: ?'
+            - 'w.khoo-collateral-damage 18: ?'
+            - 'w.luthi-sino-soviet-split 288: 1'
+            - 'w.luthi-sino-soviet-split 289: 3'
+        theirs:
+          c: 85d07328
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 683: ?'
+            - 'w.zhou-enlai-waijiao-huodong 426: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 847: 1'
+            - 'w.jian-zhou-enlai 511: ?'
+            - 'via x.1964-10-31.zhou-conversation-chervonenko: ?'
+            - 'w.khoo-collateral-damage 18: ?'
+            - 'w.luthi-sino-soviet-split 288: ?'
+            - 'w.luthi-sino-soviet-split 289: 3'
+            - 'w.danhui-1959-1973 113: 4'
+        base:
+          c: bf7105c6
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 683: ?'
+            - 'w.zhou-enlai-waijiao-huodong 426: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 847: 1'
+            - 'w.jian-zhou-enlai 511: ?'
+            - 'via x.1964-10-31.zhou-conversation-chervonenko: ?'
+            - 'w.khoo-collateral-damage 18: ?'
+            - 'w.luthi-sino-soviet-split 288: ?'
+            - 'w.luthi-sino-soviet-split 289: 3'
+        from: git merge lists/cal/196410.yaml
     time_zone: Asia/Shanghai
   - id: cal.1964-10-31.china-leadership-3
     when: Oct. 31
@@ -13815,6 +14068,87 @@ entries:
     c: 'Early October, White writes Goldwater a memorandum on the plans of the Citizens for Goldwater-Miller. Goldwater writes back: "Agree completely with you on morality issue. Believe it is the most effective we have come up with. Also agree with your program. Please get it launched immediately."'
     n: '[[w.perlstein-before-the-storm]], 494. Made public: [[w.perlstein-before-the-storm]], 494 (2001). Names: White, Goldwater. Check: the day.'
     tags: [name:white-f-clifton, name:goldwater-barry-m]
+  - id: cal.1964-10.china-polemic
+    when: Oct.
+    date: 1964-10
+    place: peking
+    thread: china-polemic
+    also: [soviet-union, china-mao]
+    perhaps:
+      - cal.1964-10-16.china-leadership
+    c: 'Mao chairs the Standing Committee almost daily on Khrushchev''s fall, holding that the great polemics brought it about. Three possibilities: the CPSU turns from revisionism to Marxism-Leninism, very unlikely; things grow worse than under Khrushchev, not very likely; it keeps a revisionist line but changes its methods, rather probable. For now China is to wait, and to affirm and praise the removal.'
+    n: '[[w.danhui-1959-1973]], 110. Made public: [[w.danhui-1959-1973]], 110 (2018). Names: Mao Zedong, Khrushchev.'
+    tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, a:polity:prc]
+  - id: cal.1964-10.china-polemic-2
+    when: Oct., after the 16th
+    date: 1964-10
+    at: after 1964-10-16
+    thread: china-polemic
+    also: [soviet-union]
+    c: The CPSU suspends its anti-China propaganda; the CCP stops publishing polemics, its own and friendly parties', against Khrushchev, and says it hopes relations will improve. *Renmin ribao* prints none from Oct. 16 to 31. By Chervonenko's report Peng Zhen told Peking party activists, and Zhou Enlai Japanese socialists, that China means to take the initiative to improve relations.
+    n: '[[w.danhui-1959-1973]], 111, 111 n.100. To check: CFMA, 109-02708-02, 116 (cited by [[w.danhui-1959-1973]], 111 n.99). Names: Khrushchev, Peng Zhen, Zhou Enlai, Chervonenko.'
+    tags: [polity:prc, name:peng-zhen, name:zhou-enlai, name:chervonenko-stepan-v, ok:fields-place, name:khrushchev-nikita-s, a:place:peking, a:polity:prc, a:polity:jp]
+  - id: cal.1964-10.soviet-union-leadership-15-2
+    when: Oct., late
+    date: 1964-10
+    at: after 1964-10-20
+    thread: soviet-union-leadership
+    also: [china-polemic]
+    c: '*Pravda* articles and speeches by Brezhnev, Kosygin and others move left: the imperialist threat to peace, stronger defense, more help to anti-imperialist and anti-colonial struggles. Talk of a date for the fraternal parties'' conference stops. Peking reads uncertainty in the new leaders'' line.'
+    n: '[[w.danhui-1959-1973]], 111. Names: Brezhnev, Kosygin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, ok:fields-place, a:place:peking]
+  - id: cal.1964-10.soviet-union-leadership-16
+    when: Oct., late
+    date: 1964-10
+    at: after 1964-10-20
+    thread: soviet-union-leadership
+    also: [china-polemic]
+    c: The new Soviet leaders hope to mend relations, trusting in class solidarity against imperialism and laying the break to Khrushchev's awkward policy and rude conduct. Brezhnev welcomes China's proposal as a boost to the new leadership and to his own standing in the socialist camp; Kosygin is much excited that Zhou is coming. They count on a good outcome, are pleased that Zhou, a moderate, leads China's side, and want constructive talks face to face.
+    n: '[[w.danhui-1959-1973]], 112–13. Made public: [[w.danhui-1959-1973]], 112–13 (2018). Names: Brezhnev, Kosygin, Khrushchev, Zhou Enlai.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:khrushchev-nikita-s, name:zhou-enlai, a:polity:prc]
+  - id: cal.1964-10.vietnam-diplomacy
+    when: Oct.
+    date: 1964-10
+    thread: vietnam-diplomacy
+    also: [china-polemic, soviet-union]
+    c: China and the Vietnam Workers' Party greet Khrushchev's fall with joy. Mao would first praise the CPSU Central Committee for removing Khrushchev and wait to see what Brezhnev does; Phạm Văn Đồng and others call the fall "definitely a good thing" but want to see the new leaders' steps.
+    n: '[[w.danhui-1959-1973]], 140, 140 n.47. Made public: [[w.danhui-1959-1973]], 140 (2018). To check: Chinese Embassy in Vietnam, responses to the fall of Khrushchev, Oct. 21 and 24, 1964, CFMA, 109-03518-06, 93, 97 (cited by [[w.danhui-1959-1973]], 140 n.47). Names: Khrushchev, Mao, Brezhnev, Phạm Văn Đồng.'
+    tags: [name:khrushchev-nikita-s, name:mao-zedong, name:brezhnev-leonid, name:pham-van-dong, ok:fields-place, a:polity:prc]
+  - id: cal.1964-10.vietnam-diplomacy-2
+    when: Oct.
+    date: 1964-10
+    thread: vietnam-diplomacy
+    also: [soviet-union, china-polemic, laos]
+    c: Lê Đức Thọ and Phạm Văn Đồng call Khrushchev's revisionism "very bad" for not backing anti-imperialism and national liberation; to the Vietnamese the core was Khrushchev's refusal of armed reunification and of the Laotian revolution, and they watch whether the new leaders change Khrushchev's Vietnam policy, the Chinese watching which party proves truly Marxist-Leninist.
+    n: '[[w.danhui-1959-1973]], 141, 141 n.48. Made public: [[w.danhui-1959-1973]], 141 (2018). To check: Chinese Embassy in Vietnam, responses to the fall of Khrushchev, Oct. 16 and 21, 1964, CFMA, 109-03518-06, 79, 93 (cited by [[w.danhui-1959-1973]], 141 n.48). Names: Lê Đức Thọ, Phạm Văn Đồng, Khrushchev.'
+    tags: [name:le-duc-tho, name:pham-van-dong, name:khrushchev-nikita-s, ok:fields-place, a:polity:la, a:polity:prc]
+  - id: cal.1964-10.vietnam-diplomacy-3
+    when: Oct., late
+    date: 1964-10
+    at: before 1964-10-21
+    thread: vietnam-diplomacy
+    also: [china-foreign, soviet-union]
+    c: Before Mao has suggested it, Hồ Chí Minh proposes that the Vietnamese and Chinese parties send delegations to the Soviet Union at the October Revolution anniversary to exchange views; learning of the Chinese proposal, the Vietnamese leaders are pleased, seeing in it a chance to seek more aid from the camp.
+    n: '[[w.danhui-1959-1973]], 141, 141 n.49. Made public: [[w.danhui-1959-1973]], 141 (2018). To check: Chinese Embassy in Vietnam, responses no. 11, Oct. 27, 1964, CFMA, 109-02679-01, 9–10; Pham Van Dong to lead a delegation, Nov. 1, and Vietnam decides to send one, Nov. 2, CFMA, 106-01161-03 (cited by [[w.danhui-1959-1973]], 141 n.49). Names: Mao, Hồ Chí Minh. Check: the day; the note''s cables run Oct. 27 to Nov. 2.'
+    tags: [name:mao-zedong, name:ho-chi-minh, ok:fields-place, a:polity:ussr]
+  - id: cal.1964-10-21.soviet-union
+    when: Oct.
+    date: 1964-10
+    place: moscow
+    thread: soviet-union
+    also: [japan, china-polemic]
+    c: 'After Khrushchev''s fall the new Soviet leaders reconsider their Far Eastern ties: they propose further formal meetings and visits with Japan, hold that the polemics "had had a negative effect on fraternal party relations" and weigh contacts with fraternal leaders on common concerns.'
+    n: '[[w.danhui-1959-1973]], 162, 162 n.158. Made public: [[w.danhui-1959-1973]], 162 (2018). To check: Sudarikov''s report on relations with the Far Eastern countries, Oct. 21, 1964, AVPRF, f. 0100, op. 57, p. 510, l. 209–16 (cited by [[w.danhui-1959-1973]], 162 n.158). Names: Khrushchev. Check: the day and whose proposal; the book''s note cites Sudarikov''s report of Oct. 21 and plenum records of Nov.'
+    tags: [name:khrushchev-nikita-s, ok:fields-at, a:polity:jp]
+  - id: cal.1964-10.indonesia-2
+    when: Oct., late
+    date: 1964-10
+    at: before 1964-10-21
+    place: jakarta
+    thread: indonesia
+    c: At the Youth Oath rally the president of the Indonesian Youth Front proposes eliminating "all forms of imperialist cultural influence" and demands the closing of the U.S. Information Agency's office; Sukarno, anti-American feeling rising, appeals to the youth to "shatter imperialism and neo-colonialism."
+    n: '[[w.danhui-1959-1973]], 173–74, 174 n.227. Names: Sukarno.'
+    tags: [name:sukarno]
   - id: cal.1964-10.soviet-union-leadership-15
     when: Oct.
     date: 1964-10

@@ -456,6 +456,17 @@ entries:
       - 1964-07-01T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-07-01.china-border-war
+    when: July 1
+    date: '1964-07-01'
+    place: peking
+    thread: china-border-war
+    also: [soviet-union]
+    follows:
+      - cal.1964-05.china-border-war
+    c: The Soviet delegation accepts the suggestion of Yu Zhan 余湛, deputy head of China's, that the delegations rest a week or two at Beidaihe before going on.
+    n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018). Names: Yu Zhan.'
+    tags: [polity:prc, name:yu-zhan, a:polity:prc, a:place:beidaihe, a:polity:ussr]
   - id: cal.1964-07-01.latin-america-costa-rica
     when: July 1
     date: '1964-07-01'
@@ -962,15 +973,37 @@ entries:
     also: [soviet-union, china-army, china-foreign]
     follows:
       - cal.1964-07-02.china-leadership-2
-    c: 'Mao talks on military strategy with Zhou Enlai, Peng Zhen, He Long, Yang Chengwu. The picked units'' display to be spread through the army. Watch the north, not only the east: revisionism as well as imperialism.{1} Each province to have an arms plant, repair first, then manufacture; no reliance on the Center. Prepared, the enemy may not come; unprepared, he may.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, July 2, 1964; [[w.zhou-enlai-nianpu-1949]], II, 654 (July 2, 1964: Mao to Zhou, Peng Zhen, He Long, Wu Xiuquan, Yang Chengwu and Wu Lengxi on military work and strategy: spread the display of picked units; all troops to swim; night and close fighting; three lines of defense around Tianjin and Beijing; the north as well as the east); [[w.peng-zhen-nianpu-1902]], IV, 341–42 (July 2, 1964; Mao talks on military work and strategy with Zhou Enlai, Peng Zhen, He Long, Kang Sheng, Yang Chengwu and others: the picked units of the Peking and Jinan forces good, to be spread through the army; not only the east but the west, not only imperialism but revisionism; prepared, the enemy may not come; unprepared, he may). Made public: 1997. The order: after [[cal.1964-07-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 654, its order on the page). Names: Mao Zedong, Zhou Enlai, Peng Zhen, He Long, Yang Chengwu.'
+    c: 'Mao talks on military strategy with Zhou Enlai, Peng Zhen, He Long, Yang Chengwu. The picked units'' display to be spread through the army. Watch the north, not only the east: revisionism as well as imperialism.{1} Each province to have an arms plant, repair first, then manufacture; no reliance on the Center. Prepared, the enemy may not come; unprepared, he may.{2} It is the first time Mao formally raises readiness for a defensive war against the Soviet Union.{3}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, July 2, 1964; [[w.zhou-enlai-nianpu-1949]], II, 654 (July 2, 1964: Mao to Zhou, Peng Zhen, He Long, Wu Xiuquan, Yang Chengwu and Wu Lengxi on military work and strategy: spread the display of picked units; all troops to swim; night and close fighting; three lines of defense around Tianjin and Beijing; the north as well as the east); [[w.peng-zhen-nianpu-1902]], IV, 341–42 (July 2, 1964; Mao talks on military work and strategy with Zhou Enlai, Peng Zhen, He Long, Kang Sheng, Yang Chengwu and others: the picked units of the Peking and Jinan forces good, to be spread through the army; not only the east but the west, not only imperialism but revisionism; prepared, the enemy may not come; unprepared, he may); [[w.danhui-1959-1973]], 96. Made public: 1997. The order: after [[cal.1964-07-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 654, its order on the page). Check: Li and Xia place the remark at a Politburo meeting in July, not at a talk on July 2 ([[w.danhui-1959-1973]], 96). Names: Mao Zedong, Zhou Enlai, Peng Zhen, He Long, Yang Chengwu.'
     src:
       c: 047b9013
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 2, 1964: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 654: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 341–42: 1, 2'
-    tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:he-long, polity:prc, vis:only:prc, name:yang-chengwu]
+    tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:he-long, polity:prc, vis:only:prc, name:yang-chengwu, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: 047b9013
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, July 2, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 654: 1'
+            - 'w.peng-zhen-nianpu-1902 IV, 341–42: 1, 2'
+        theirs:
+          c: ca3d091b
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, July 2, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 654: 1'
+            - 'w.peng-zhen-nianpu-1902 IV, 341–42: ?'
+            - 'w.danhui-1959-1973 96: 3'
+        base:
+          c: 047b9013
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, July 2, 1964: 1, 2'
+            - 'w.zhou-enlai-nianpu-1949 II, 654: 1'
+            - 'w.peng-zhen-nianpu-1902 IV, 341–42: ?'
+        from: git merge lists/cal/196407.yaml
   - id: cal.1964-07-02.china-leadership-2
     when: July 2
     date: '1964-07-02'
@@ -4072,8 +4105,11 @@ entries:
     also: [vietnam-hanoi, laos, china-foreign]
     follows:
       - cal.1964-07-10.china-leadership-12
-    c: 'Zhou and Chen Yi fly to Rangoon for a visit.{1} First talk with Ne Win on Asia, Africa and Latin America and China''s line on Indochina: as a Geneva signatory China is bound to see the agreements carried out and wants U.S. forces withdrawn;{2} it seeks by talks to keep South Vietnam and Laos peaceful and neutral. But if the U.S. resolves to widen the war, attack the DRV or send troops to the Chinese border, China cannot stand by; if it wants a Korea-style war, China will be ready.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 655 (July 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 上午, 和陈毅副总理乘专机离昆明前往缅甸访问); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 上午10时30分; the arrival at Rangoon); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 下午3时30分, 国宾馆, 第一次会谈); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 349 (July 10–11, 1964; Zhou and Chen Yi visit Burma; Zhou holds talks with Ne Win, chairman of the Revolutionary Council, on matters of common concern and current international questions, above all Southeast Asia); [[w.chen-yi-nianpu]], 1038–39 (July 10, 1964, morning, Chen Yi with Zhou from Kunming; at Rangoon at 10:30); [[w.luthi-sino-soviet-split]], 306 n.16. Made public: 1993. The order: after [[cal.1964-07-10.china-leadership-12]], the printed order alone ([[w.chen-yi-nianpu]], 1038, 1038–39, its order on the pages). Names: Zhou Enlai, Chen Yi, Ne Win.'
+    c: 'Zhou and Chen Yi fly to Rangoon for a visit.{1} First talk with Ne Win on Asia, Africa and Latin America and China''s line on Indochina: as a Geneva signatory China is bound to see the agreements carried out and wants U.S. forces withdrawn;{2} it seeks by talks to keep South Vietnam and Laos peaceful and neutral. But if the U.S. resolves to widen the war, attack the DRV or send troops to the Chinese border, China cannot stand by;{4} if it wants a Korea-style war, China will be ready.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 655 (July 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 上午, 和陈毅副总理乘专机离昆明前往缅甸访问); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 上午10时30分; the arrival at Rangoon); [[w.zhou-enlai-waijiao-huodong]], 413 (July 10, 1964; 下午3时30分, 国宾馆, 第一次会谈); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 349 (July 10–11, 1964; Zhou and Chen Yi visit Burma; Zhou holds talks with Ne Win, chairman of the Revolutionary Council, on matters of common concern and current international questions, above all Southeast Asia); [[w.chen-yi-nianpu]], 1038–39 (July 10, 1964, morning, Chen Yi with Zhou from Kunming; at Rangoon at 10:30); [[w.luthi-sino-soviet-split]], 306 n.16; [[w.danhui-1959-1973]], 139. Made public: 1993. The order: after [[cal.1964-07-10.china-leadership-12]], the printed order alone ([[w.chen-yi-nianpu]], 1038, 1038–39, its order on the pages). Names: Zhou Enlai, Chen Yi, Ne Win.'
     src:
       c: e64392b6
       rows:
@@ -4083,6 +4119,34 @@ entries:
         - 'w.chen-yi-nianpu 1038–39: ?'
         - 'w.luthi-sino-soviet-split 306 n.16: 1, 2, 3'
     tags: [name:zhou-enlai, name:chen-yi, name:ne-win, polity:prc, polity:bu, vis:only:prc+bu, a:place:rangoon, a:polity:prc, a:place:geneva, a:polity:rvn, a:polity:la]
+    conflict:
+      - field: src
+        ours:
+          c: e64392b6
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 655: 1, 2, 3'
+            - 'w.zhou-enlai-waijiao-huodong 413: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 349: 1'
+            - 'w.chen-yi-nianpu 1038–39: ?'
+            - 'w.luthi-sino-soviet-split 306 n.16: 1, 2, 3'
+        theirs:
+          c: e64392b6
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 655: ?'
+            - 'w.zhou-enlai-waijiao-huodong 413: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 349: 1'
+            - 'w.chen-yi-nianpu 1038–39: ?'
+            - 'w.luthi-sino-soviet-split 306 n.16: 1, 2, 4, 5'
+            - 'w.danhui-1959-1973 139: 5'
+        base:
+          c: e64392b6
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 655: ?'
+            - 'w.zhou-enlai-waijiao-huodong 413: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 349: 1'
+            - 'w.chen-yi-nianpu 1038–39: ?'
+            - 'w.luthi-sino-soviet-split 306 n.16: 1, 2, 3'
+        from: git merge lists/cal/196407.yaml
     time_range:
       - 1964-07-09T23:30Z
       - 1964-07-10T05:30Z
@@ -4101,7 +4165,7 @@ entries:
     thread: china-mao-foreign
     also: [japan, china-foreign]
     c: 'Mao Zedong receives Sasaki Kōzō and other Japanese friends of the Japan Socialist Party. He says: the two peoples should unite and oppose the common enemy. In economy we should help each other to raise the people''s living; in culture too. You are more developed in economy, culture and technique, and so you will fear talking of help from us; it is you who help us. As to politics, are we not helping each other politically? Or opposing each other, as we did more than ten years ago? The result of that opposition was good neither for you nor for us. The opposition of twenty years ago taught the Japanese people and taught the Chinese people.{1} The American hand reaches all over the western Pacific and Southeast Asia; the Seventh Fleet. Two intermediate zones: Asia, Africa and Latin America the first; Europe, Canada and Oceania the second, Japan in it; part of Japan''s monopoly capital already openly against America.{2}'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 350 (July 10, 1964); [[w.jian-zhou-enlai]], 509 (July 10: Mao to the Japanese Socialist Party: Outer Mongolia; too many lands occupied; the Kurils smaller; not discussed with Zhou beforehand); [[w.qian-xiangli-lishi-de-bianju]], 457 (Mao to the Japanese Socialist Party delegation: the account for Tsarist Russia''s seizure of land is "not yet settled"); [[w.mao-zedong-waijiao-wenxuan]], 508–09 (an extract of the talk, dated July 10, 1964); [[w.prezidium-tsk-kpss-1954]], I, 1169–70 n.39. Made public: 2001. To check: Mao''s conversation with a delegation of the Japanese Socialist Party, July 10, 1964 (cited by [[w.jian-zhou-enlai]], 509 n.61). Names: Mao Zedong. Check: the book gives the visitor as 佐佐木更三 (Sasaki Kōzō) as a member of the House of Representatives of the Japan Socialist Party; the calendar has Zhou receiving him on July 2, [[cal.1964-07-02.china-leadership-3]]. Whether the talk was reported then.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 350 (July 10, 1964); [[w.jian-zhou-enlai]], 509 (July 10: Mao to the Japanese Socialist Party: Outer Mongolia; too many lands occupied; the Kurils smaller; not discussed with Zhou beforehand); [[w.qian-xiangli-lishi-de-bianju]], 457 (Mao to the Japanese Socialist Party delegation: the account for Tsarist Russia''s seizure of land is "not yet settled"); [[w.mao-zedong-waijiao-wenxuan]], 508–09 (an extract of the talk, dated July 10, 1964); [[w.prezidium-tsk-kpss-1954]], I, 1169–70 n.39; [[w.danhui-1959-1973]], 96. Made public: 2001. To check: Mao''s conversation with a delegation of the Japanese Socialist Party, July 10, 1964 (cited by [[w.jian-zhou-enlai]], 509 n.61). Names: Mao Zedong. Check: the book gives the visitor as 佐佐木更三 (Sasaki Kōzō) as a member of the House of Representatives of the Japan Socialist Party; the calendar has Zhou receiving him on July 2, [[cal.1964-07-02.china-leadership-3]]. Whether the talk was reported then.'
     src:
       c: 47cfe8e9
       rows:
@@ -4112,6 +4176,37 @@ entries:
         - 'w.mao-zedong-waijiao-wenxuan 508–09: 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1169–70 n.39: 1, 2'
     tags: [polity:prc, polity:jp, vis:only:prc+jp, name:mao-zedong, a:polity:jp, a:polity:ca]
+    conflict:
+      - field: src
+        ours:
+          c: 47cfe8e9
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 350: 1'
+            - 'w.jian-zhou-enlai 509: 1'
+            - 'via x.1964-07-10.mao-conversation-japanese-socialist-party: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 457: 1'
+            - 'w.mao-zedong-waijiao-wenxuan 508–09: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1169–70 n.39: 1, 2'
+        theirs:
+          c: 47cfe8e9
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 350: 1'
+            - 'w.jian-zhou-enlai 509: ?'
+            - 'via x.1964-07-10.mao-conversation-japanese-socialist-party: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 457: ?'
+            - 'w.mao-zedong-waijiao-wenxuan 508–09: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1169–70 n.39: 1, 2'
+            - 'w.danhui-1959-1973 96: 1, 2'
+        base:
+          c: 47cfe8e9
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 350: 1'
+            - 'w.jian-zhou-enlai 509: ?'
+            - 'via x.1964-07-10.mao-conversation-japanese-socialist-party: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 457: ?'
+            - 'w.mao-zedong-waijiao-wenxuan 508–09: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1169–70 n.39: 1, 2'
+        from: git merge lists/cal/196407.yaml
   - id: cal.1964-07-10.china-leadership-4
     when: July 10
     date: '1964-07-10'
@@ -4304,6 +4399,16 @@ entries:
     also: [antisubversion, elections-1964]
     c: The FBI has photographed, in burglaries of the Socialist Workers Party's national offices, the whole tour schedule of its Presidential candidates for September and October.
     n: '[[w.sen-church-final-report-book-iii]], 364. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to New York Field Office, July 10, 1964 (cited by [[w.sen-church-final-report-book-iii]], 364 n.59).'
+  - id: cal.1964-07-10.china-mao-foreign
+    when: July 10
+    date: '1964-07-10'
+    place: peking
+    thread: china-mao-foreign
+    also: [japan, china-border-war, mongolia]
+    part_of: cal.1964-07-10.china-leadership-3
+    c: 'Mao to the Japan Socialist Party visitors: the Soviet Union occupies too much land. About a hundred years ago the land east of Baikal, with Khabarovsk, Vladivostok and Kamchatka, became Russian, and China has not yet presented the bill. Outer Mongolia is far larger than the Kurils; China once asked for it back and was refused. The Soviets try to put Xinjiang and Heilongjiang under their jurisdiction and have reinforced the border.'
+    n: '[[w.danhui-1959-1973]], 96. Made public: [[w.danhui-1959-1973]], 96 (2018). To check: Guangxi Autonomous Region Archives, X1/35/116, 37–46 (cited by [[w.danhui-1959-1973]], 96 n.21). Names: Mao Zedong.'
+    tags: [polity:prc, name:mao-zedong, a:polity:jp, a:polity:ussr, a:place:khabarovsk, a:place:vladivostok, a:polity:prc, a:polity:mn, a:place:xinjiang, a:place:heilongjiang]
   - id: cal.1964-07-10.king
     when: July 10
     date: '1964-07-10'
@@ -4742,6 +4847,17 @@ entries:
     c: Khrushchev asks Brezhnev to resign the Presidency in favor of Mikoyan, to "concentrate" on his Central Committee duties.
     n: '[[w.beschloss-crisis-years]], 697. Names: Khrushchev, Brezhnev, Mikoyan.'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:mikoyan-anastas]
+  - id: cal.1964-07-11.japan
+    when: July 11
+    date: '1964-07-11'
+    place: hong-kong
+    thread: japan
+    also: [china-foreign]
+    follows:
+      - cal.1964-07-10.china-leadership-3
+    c: The Japanese visitors give journalists in Hong Kong the content of Mao's talk.
+    n: '[[w.danhui-1959-1973]], 96. Names: Mao Zedong.'
+    tags: [polity:jp, name:mao-zedong, a:place:hong-kong]
   - id: cal.1964-07-12.elections-1964
     when: July 12
     date: '1964-07-12'
@@ -5476,6 +5592,17 @@ entries:
     c: 'Williams to Rusk: Guellal referred the matter to his government, which had hoped the examination could take place in Algeria.'
     n: '[FRUS 1964–68, XXIV, doc. 11](https://history.state.gov/historicaldocuments/frus1964-68v24/d11) (n.3). Made public: FRUS 1964–68, XXIV (1999). To check: Williams to Rusk, July 13, 1964, POL 9 ALG–US (cited by FRUS 1964–68, XXIV, doc. 11 n.3). Names: Williams, Rusk, Guellal.'
     tags: [name:williams-g-mennen, name:rusk-dean, name:guellal-cherif, a:polity:dz]
+  - id: cal.1964-07-13.japan
+    when: July 13
+    date: '1964-07-13'
+    place: tokyo
+    thread: japan
+    also: [china-foreign, china-border-war]
+    follows:
+      - cal.1964-07-11.japan
+    c: '*Asahi*, *Yomiuri* and *Mainichi* report Mao''s talk at length, stressing his support for Japan on the Kurils and saying he backed their return to Japan.'
+    n: '[[w.danhui-1959-1973]], 96–97. Names: Mao Zedong.'
+    tags: [polity:jp, name:mao-zedong, a:polity:jp]
   - id: cal.1964-07-14.elections-1964
     when: July 14
     date: '1964-07-14'
@@ -5691,7 +5818,7 @@ entries:
     thread: china-polemic
     also: [soviet-union]
     c: 'The ninth polemic, "On Khrushchev''s Phoney Communism and Historical Lessons for the World": the "revisionist Khrushchev clique" the political representatives of the Soviet bourgeoisie and its privileged stratum; fifteen principles against a capitalist restoration; the training of revolutionary successors "a matter of life or death for our Party and our country."{1} It holds that "antagonistic classes and class struggle exist in the Soviet Union" and calls for an "extensive socialist education movement . . . in the cities and the countryside."{2}'
-    n: '[[w.macfarquhar-maos-last-revolution]], 7, 12–13; [[w.lengxi-shinian-lunzhan-1956-1966]], 784–90 (published July 14, "two days" after the Politburo''s approval, a year and a month after the Proposal; the seven parts; the 15 points; Mao''s lines on the three revolutionary movements and on successors); [[w.macfarquhar-origins-of-the-cultural]], III, 361–64 (the ninth polemic, added to the eight; the nine published Sept. 6, 1963, to July 14, 1964; its sections on the Soviet bourgeoisie, the fifteen principles against peaceful evolution and the rearing of revolutionary successors); [[w.mao-zedong-zhuan]], V, ch. 71 (July 14 the ninth commentary, "On Khrushchev''s phoney communism and its historical lessons for the world," a year after the CPSU open letter; the fifteen points; successors; Wu Lengxi: Mao at the discussion of the revised draft on peaceful evolution and a third and fourth generation (n.44)). [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the ninth commentary); [[w.yang-jisheng-tiandi-fanfu]], I, 96–97 (the ninth; Mao rewrites a long passage on the Soviet "privileged stratum"); [[w.khoo-collateral-damage]], 16 (the last of the nine polemics, July 14, 1964); [[w.chang-friends-and-enemies]], 276 (Peking publishes in July 1964 the ninth and last of its commentaries, "On Khrushchev''s Phoney Communism and Its Historical Lessons for the World," rumored to be Mao''s own work: the Soviet Union''s failings a trend toward a return to capitalism); [[w.qian-xiangli-lishi-de-bianju]], 364 (the title and the day); [[w.qian-xiangli-lishi-de-bianju]], 503 and n.28; [[w.qian-xiangli-lishi-de-bianju]], 523; [[w.qian-xiangli-lishi-de-bianju]], 502 (the commentary''s evidence of the Soviet "change to revisionism": new bourgeois elements among Party and government cadres, heads of state enterprises and collective farms, and senior intellectuals; "material incentive" put in place of "from each according to his ability, to each according to his work"); [[w.kang-sheng-nianpu]], 348 (its printing in Renmin ribao and Hongqi on July 14); [[w.luthi-sino-soviet-split]], 282–83. Check: who wrote the ninth polemic: Informant B says Chen Boda, Ye Yonglie says Kang Sheng kept Chen out of the drafting of all nine, Informant T says Wu Lengxi and Wang Li (III, 362 n.88). To check: [[w.polemic-on-the-general]] (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.18); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.83a); Informant B, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88a); [[w.yonglie-chen-boda-qiren]], 209 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88b); Informant T, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88c); [[w.lengxi-shinian-lunzhan-1956-1966]], 781 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.44); [[w.zhai-china-and-the-vietnam]], 127 (cited by [[w.khoo-collateral-damage]], 16 n.9a); [[w.macfarquhar-origins-of-the-cultural]], III, 360–64 (cited by [[w.khoo-collateral-damage]], 16 n.9b); [[w.zedong-mao-zedong-nianpu]], V, 370–71 (cited by [[w.kang-sheng-nianpu]], 348 n.1668). See [[cal.1964-07-05.china-leadership]]. Names: Khrushchev.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 7, 12–13; [[w.lengxi-shinian-lunzhan-1956-1966]], 784–90 (published July 14, "two days" after the Politburo''s approval, a year and a month after the Proposal; the seven parts; the 15 points; Mao''s lines on the three revolutionary movements and on successors); [[w.macfarquhar-origins-of-the-cultural]], III, 361–64 (the ninth polemic, added to the eight; the nine published Sept. 6, 1963, to July 14, 1964; its sections on the Soviet bourgeoisie, the fifteen principles against peaceful evolution and the rearing of revolutionary successors); [[w.mao-zedong-zhuan]], V, ch. 71 (July 14 the ninth commentary, "On Khrushchev''s phoney communism and its historical lessons for the world," a year after the CPSU open letter; the fifteen points; successors; Wu Lengxi: Mao at the discussion of the revised draft on peaceful evolution and a third and fourth generation (n.44)). [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the ninth commentary); [[w.yang-jisheng-tiandi-fanfu]], I, 96–97 (the ninth; Mao rewrites a long passage on the Soviet "privileged stratum"); [[w.khoo-collateral-damage]], 16 (the last of the nine polemics, July 14, 1964); [[w.chang-friends-and-enemies]], 276 (Peking publishes in July 1964 the ninth and last of its commentaries, "On Khrushchev''s Phoney Communism and Its Historical Lessons for the World," rumored to be Mao''s own work: the Soviet Union''s failings a trend toward a return to capitalism); [[w.qian-xiangli-lishi-de-bianju]], 364 (the title and the day); [[w.qian-xiangli-lishi-de-bianju]], 503 and n.28; [[w.qian-xiangli-lishi-de-bianju]], 523; [[w.qian-xiangli-lishi-de-bianju]], 502 (the commentary''s evidence of the Soviet "change to revisionism": new bourgeois elements among Party and government cadres, heads of state enterprises and collective farms, and senior intellectuals; "material incentive" put in place of "from each according to his ability, to each according to his work"); [[w.kang-sheng-nianpu]], 348 (its printing in Renmin ribao and Hongqi on July 14); [[w.luthi-sino-soviet-split]], 282–83; [[w.danhui-1959-1973]], 78 n.190; [[w.danhui-1959-1973]], 101–02. Check: who wrote the ninth polemic: Informant B says Chen Boda, Ye Yonglie says Kang Sheng kept Chen out of the drafting of all nine, Informant T says Wu Lengxi and Wang Li (III, 362 n.88). To check: [[w.polemic-on-the-general]] (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.18); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.83a); Informant B, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88a); [[w.yonglie-chen-boda-qiren]], 209 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88b); Informant T, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.88c); [[w.lengxi-shinian-lunzhan-1956-1966]], 781 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.44); [[w.zhai-china-and-the-vietnam]], 127 (cited by [[w.khoo-collateral-damage]], 16 n.9a); [[w.macfarquhar-origins-of-the-cultural]], III, 360–64 (cited by [[w.khoo-collateral-damage]], 16 n.9b); [[w.zedong-mao-zedong-nianpu]], V, 370–71 (cited by [[w.kang-sheng-nianpu]], 348 n.1668). See [[cal.1964-07-05.china-leadership]]. Names: Khrushchev.'
     src:
       c: dd954e35
       rows:
@@ -5717,6 +5844,8 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 502: ?'
         - 'w.kang-sheng-nianpu 348: ?'
         - 'w.luthi-sino-soviet-split 282–83: 2'
+        - 'w.danhui-1959-1973 78 n.190: 1, 2'
+        - 'w.danhui-1959-1973 101–02: 1, 2'
     gloss:
       title: Commentary
       text:
@@ -11110,7 +11239,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-liu]
     c: 'The Politburo in enlarged session, Liu Shaoqi presiding: adopts the Central Committee''s reply to the CPSU letter of June 15.{1} Mao has added: a "splitting meeting, no, a splitting small meeting"; the revisionists a handful; a world conference might better come late than early, or not at all; had not been held for 14 years.{2} Sent; the CPSU answers on July 30.{3} Peng Zhen attends.{4} Zhu De attends.{5} The reply holds to a well-prepared meeting of the parties united on Marxism–Leninism, opposes the CPSU''s splitting meeting, and says the Central Committee will attend neither it nor its preparatory meeting.{6} Mao''s two closing paragraphs, by Wu Lengxi: if they hold it, the day of their "so-called congress" is the hour they enter the grave; they should "rein in at the cliff."{7}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, July 28, 1964; [[w.zhou-enlai-nianpu-1949]], II, 658 (July 28, 1964: Zhou attends the Politburo meeting, which discusses and adopts the Central Committee''s reply to the Soviet Central Committee''s letter of June 15); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 597 (July 28, 1964; Liu presides at the Politburo meeting, which discusses and adopts the Central Committee''s reply to the CPSU letter of June 15); [[w.lengxi-shinian-lunzhan-1956-1966]], 800, 806–08 (Liu presiding, July 28; the reply adopted; broadcast to be that evening, printed July 29; Mao''s last two paragraphs: if they hold the meeting "the day of your meeting is the hour you enter the grave"; "rein in at the cliff"; the reply''s five parts; the CPSU answer of July 30, "two days" later, 808); [[w.jianguo-yilai-mao-zedong]], XVII, 285–89 (July 1964; Mao''s note of mid-July on the draft of July 15 (more on the right to convene; a passage on the fourteen years without a conference after the Comintern''s end) and his revisions of the drafts of July 15, 20 and 25; note 1: adopted by the enlarged Politburo July 28, printed July 31); [[w.yang-shangkun-riji]], II, 395 (July 28, 1964; at 3:30 p.m., the Hall of the People, the Hebei Room 河北厅; Yang there; Liu not named); [[w.deng-xiaoping-nianpu-1904]], III, 1823 (July 28, 1964; Deng at the enlarged Politburo meeting Liu Shaoqi presides over, which adopts the Central Committee''s reply to the CPSU letter of June 15; the Renmin ribao prints it on the 31st; it holds to a fully prepared conference of the fraternal parties united on Marxism–Leninism and firmly opposes a splitting meeting called by the CPSU; the Central Committee will never take part in an international meeting that splits the movement or in its preparatory meeting); [[w.mao-zedong-zhuan]], V, ch. 71 (July 15 Mao revises the draft reply to the CPSU letter of June 15, adding on the convening right and the long break since the Comintern (n.45); July 28, afternoon, the enlarged Politburo adopts it; July 31 it is printed with the CPSU letter). [[w.peng-zhen-nianpu-1902]], IV, 347 (July 28, 1964; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, which adopts the Center''s reply to the CPSU''s letter of June 15, printed in the *Renmin ribao* July 31: China holds to a well-prepared meeting of brother parties united on Marxism-Leninism and opposes the CPSU''s splitting meeting, and will attend neither it nor its preparatory meeting); [[w.zhu-de-nianpu-xinbian]], III, 1915 (July 28, 1964; Zhu De 朱德 at the Politburo''s meeting 中共中央政治局会议 on the reply to the CPSU Central Committee''s 苏共中央 letter of June 15); [[w.peng-zhen-nianpu-1902]], IV, 347; [[w.zhu-de-nianpu-xinbian]], III, 1915; [[w.lengxi-shinian-lunzhan-1956-1966]], 806; [[w.qian-xiangli-lishi-de-bianju]], 364 (the reply and Mao''s additions; not the Politburo session); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1964. Made public: 1996. Check: the printing: Wu (800) has the reply to be broadcast the evening of July 28 and printed July 29; Peng Zhen''s nianpu (IV, 347) and [[w.mao-zedong-zhuan]], V, ch. 71, have the *Renmin ribao* print it July 31. To check: the reply (named by [[w.zedong-mao-zedong-nianpu]], V, July 28, 1964); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee''s letter of June 15 (manuscript 手稿), July 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.45). Names: Mao Zedong, Liu Shaoqi, Peng Zhen, Zhu De.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, July 28, 1964; [[w.zhou-enlai-nianpu-1949]], II, 658 (July 28, 1964: Zhou attends the Politburo meeting, which discusses and adopts the Central Committee''s reply to the Soviet Central Committee''s letter of June 15); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 597 (July 28, 1964; Liu presides at the Politburo meeting, which discusses and adopts the Central Committee''s reply to the CPSU letter of June 15); [[w.lengxi-shinian-lunzhan-1956-1966]], 800, 806–08 (Liu presiding, July 28; the reply adopted; broadcast to be that evening, printed July 29; Mao''s last two paragraphs: if they hold the meeting "the day of your meeting is the hour you enter the grave"; "rein in at the cliff"; the reply''s five parts; the CPSU answer of July 30, "two days" later, 808); [[w.jianguo-yilai-mao-zedong]], XVII, 285–89 (July 1964; Mao''s note of mid-July on the draft of July 15 (more on the right to convene; a passage on the fourteen years without a conference after the Comintern''s end) and his revisions of the drafts of July 15, 20 and 25; note 1: adopted by the enlarged Politburo July 28, printed July 31); [[w.yang-shangkun-riji]], II, 395 (July 28, 1964; at 3:30 p.m., the Hall of the People, the Hebei Room 河北厅; Yang there; Liu not named); [[w.deng-xiaoping-nianpu-1904]], III, 1823 (July 28, 1964; Deng at the enlarged Politburo meeting Liu Shaoqi presides over, which adopts the Central Committee''s reply to the CPSU letter of June 15; the Renmin ribao prints it on the 31st; it holds to a fully prepared conference of the fraternal parties united on Marxism–Leninism and firmly opposes a splitting meeting called by the CPSU; the Central Committee will never take part in an international meeting that splits the movement or in its preparatory meeting); [[w.mao-zedong-zhuan]], V, ch. 71 (July 15 Mao revises the draft reply to the CPSU letter of June 15, adding on the convening right and the long break since the Comintern (n.45); July 28, afternoon, the enlarged Politburo adopts it; July 31 it is printed with the CPSU letter). [[w.peng-zhen-nianpu-1902]], IV, 347 (July 28, 1964; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, which adopts the Center''s reply to the CPSU''s letter of June 15, printed in the *Renmin ribao* July 31: China holds to a well-prepared meeting of brother parties united on Marxism-Leninism and opposes the CPSU''s splitting meeting, and will attend neither it nor its preparatory meeting); [[w.zhu-de-nianpu-xinbian]], III, 1915 (July 28, 1964; Zhu De 朱德 at the Politburo''s meeting 中共中央政治局会议 on the reply to the CPSU Central Committee''s 苏共中央 letter of June 15); [[w.peng-zhen-nianpu-1902]], IV, 347; [[w.zhu-de-nianpu-xinbian]], III, 1915; [[w.lengxi-shinian-lunzhan-1956-1966]], 806; [[w.qian-xiangli-lishi-de-bianju]], 364 (the reply and Mao''s additions; not the Politburo session); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1964; [[w.danhui-1959-1973]], 193. Made public: 1996. Check: the printing: Wu (800) has the reply to be broadcast the evening of July 28 and printed July 29; Peng Zhen''s nianpu (IV, 347) and [[w.mao-zedong-zhuan]], V, ch. 71, have the *Renmin ribao* print it July 31. To check: the reply (named by [[w.zedong-mao-zedong-nianpu]], V, July 28, 1964); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee''s letter of June 15 (manuscript 手稿), July 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.45). Names: Mao Zedong, Liu Shaoqi, Peng Zhen, Zhu De.'
     src:
       c: 325ec289
       rows:
@@ -11128,6 +11257,7 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 806: 7'
         - 'w.qian-xiangli-lishi-de-bianju 364: ?'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 28, 1964: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.danhui-1959-1973 193: 1'
     gloss:
       title: Commentary
       text:
@@ -11267,6 +11397,14 @@ entries:
     c: Von Hassel, the Federal Defense Minister, and Sijaona, Minister of State for Defense of the United Republic of Tanganyika and Zanzibar, sign an agreement on training and equipment aid.
     n: '[[w.akten-zur-auswartigen-politik]], no. 486, 2069 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: AAPD 1964, II, no. 228 (cited there). Names: von Hassel, Sijaona. Check: the place.'
     tags: [name:von-hassel-kai-uwe, name:l-nangwanda-sijaona, ok:fields-place, a:place:zanzibar]
+  - id: cal.1964-07-28.china-mao-foreign
+    when: July 28
+    date: '1964-07-28'
+    thread: china-mao-foreign
+    also: [soviet-union, china-polemic]
+    c: 'Mao edits into China''s reply a taunt: having made up their minds to call the meeting, the Soviet leaders must hold it or be a "laughingstock"; held, it will leave them "in a hopeless situation."'
+    n: '[[w.danhui-1959-1973]], 193. Names: Mao Zedong.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place, a:polity:prc]
   - id: cal.1964-07-29.medicare
     when: July 29
     date: '1964-07-29'
@@ -12052,17 +12190,19 @@ entries:
     when: July 30
     date: '1964-07-30'
     thread: soviet-union
-    also: [china-leadership]
-    c: 'The CPSU Central Committee answers the Chinese reply of July 28 within two days: it invites the 26 parties of the 1960 drafting committee to be in Moscow by Dec. 15, 1964, to start work on preparing the conference even if some send no one;{1} the conference itself around mid-1965, with all 81 parties of 1960 invited, no refusal a ground for delay.{2} That spring and summer some parties waver, making their part hang on China''s; the Chinese, Korean, Albanian and Japanese parties openly oppose.{3}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 808–10 (July 30; Dec. 15; mid-1965; read by the Chinese at Beidaihe, two days before the meeting of Aug. 4, 810); [[w.mao-zedong-zhuan]], V, ch. 71 (July 30 the CPSU Central Committee again writes: the 26 parties to reach Moscow by Dec. 15 for the preparatory meeting, with or without any that do not send delegates). [[w.qian-xiangli-lishi-de-bianju]], 364–65; [[w.prezidium-tsk-kpss-1954]], III, 999 n.25 (the 26 parties of the 1960 drafting committee). Made public: 1999. To check: the letter of July 30, 1964 (the text, and its printing in 1964). Check: Wu''s summary only.'
+    also: [china-leadership, china-polemic]
+    c: 'The CPSU Central Committee answers the Chinese reply of July 28 within two days: it invites the 26 parties of the 1960 drafting committee to be in Moscow by Dec. 15, 1964, to start work on preparing the conference even if some send no one;{1} the conference itself around mid-1965, with all 81 parties of 1960 invited, no refusal a ground for delay.{2} That spring and summer some parties waver, making their part hang on China''s; the Chinese, Korean, Albanian and Japanese parties openly oppose.{3} The letter holds that the 1957 Moscow meeting entrusted it to call a conference of the parties in consultation with them, and that the aim is not to condemn or excommunicate anyone but to find common ground and settle differences.{4}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 808–10 (July 30; Dec. 15; mid-1965; read by the Chinese at Beidaihe, two days before the meeting of Aug. 4, 810); [[w.mao-zedong-zhuan]], V, ch. 71 (July 30 the CPSU Central Committee again writes: the 26 parties to reach Moscow by Dec. 15 for the preparatory meeting, with or without any that do not send delegates). [[w.qian-xiangli-lishi-de-bianju]], 364–65; [[w.prezidium-tsk-kpss-1954]], III, 999 n.25 (the 26 parties of the 1960 drafting committee); [[w.danhui-1959-1973]], 193. Made public: 1999. To check: the letter of July 30, 1964 (the text, and its printing in 1964). Check: Wu''s summary only.'
     src:
-      c: c6ee4aa3
+      c: b40ba2c3
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 808–10: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
         - 'w.qian-xiangli-lishi-de-bianju 364–65: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 999 n.25: 1, 3'
-    tags: [polity:ussr, polity:prc, vis:only:ussr+prc, a:place:moscow, a:polity:prc, a:polity:al, a:polity:jp]
+        - 'w.danhui-1959-1973 193: 1, 4'
+    tags: [polity:ussr, polity:prc, vis:only:ussr+prc, a:place:moscow, a:polity:prc, a:polity:al, a:polity:jp, ok:fields-place]
+    aliases: [cal.1964-07-30.soviet-union-6]
   - id: cal.1964-07-30.china-leadership-2
     when: July 30
     date: '1964-07-30'
@@ -12194,6 +12334,17 @@ entries:
     c: Of the parties invited to the drafting committee the Albanians, North Koreans, North Vietnamese, Japanese and Indonesians refuse to attend; the Italians, Romanians, British and Cubans voice reservations; the other fifteen agree.
     n: '[[w.luthi-sino-soviet-split]], 284. Made public: [[w.luthi-sino-soviet-split]], 284 (2008). To check: Brahm, *Pekings Griff*, 27 (cited by [[w.luthi-sino-soviet-split]], 284 n.78). See [[cal.1964-07-30.soviet-union-2]].'
     tags: [polity:ussr, polity:prc, a:polity:drv, a:polity:jp, a:polity:uk]
+  - id: cal.1964-07-30.china-border-war
+    when: July 30
+    date: '1964-07-30'
+    place: peking
+    thread: china-border-war
+    also: [soviet-union]
+    follows:
+      - cal.1964-07-01.china-border-war
+    c: Seventh plenary. After Mao's talk of July 10 the Chinese raise the unequal treaties again, and the meeting tangles over the 1.54 million square kilometers. Khrushchev orders the Soviet delegation not to sign the agreement on the eastern sector.
+    n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018). Names: Khrushchev, Mao Zedong.'
+    tags: [polity:prc, name:khrushchev-nikita-s, name:mao-zedong]
   - id: cal.1964-07-31.space
     when: July 31
     date: '1964-07-31'
@@ -13166,7 +13317,7 @@ entries:
     follows:
       - cal.1964-07-31.china-leadership-5
     c: The *Renmin ribao* prints the CPSU letter of June 15 and the Central Committee's reply of July 28.{1}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 800–01 (the Politburo decides broadcast that evening and printing July 29, 800; the plate: the issue of July 31, 1964, 801); [[w.jianguo-yilai-mao-zedong]], XVII, 285–89 (July 1964; note 1: printed in *Renmin ribao* July 31); [[w.yang-shangkun-riji]], II, 396 (July 31, 1964; the reply of July 28 printed "today"; the CPSU letter not named); [[w.mao-zedong-zhuan]], V, ch. 71 (July 31 the paper prints the reply and the CPSU letter of June 15 in full). The order: after [[cal.1964-07-31.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 396, its order on the page). See [[cal.1964-07-28.china-leadership]]. Check: Wu says the Politburo fixed the broadcast for the evening of July 28 and the printing for July 29 (800); the plate he prints is of the issue of July 31 (801).'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 800–01 (the Politburo decides broadcast that evening and printing July 29, 800; the plate: the issue of July 31, 1964, 801); [[w.jianguo-yilai-mao-zedong]], XVII, 285–89 (July 1964; note 1: printed in *Renmin ribao* July 31); [[w.yang-shangkun-riji]], II, 396 (July 31, 1964; the reply of July 28 printed "today"; the CPSU letter not named); [[w.mao-zedong-zhuan]], V, ch. 71 (July 31 the paper prints the reply and the CPSU letter of June 15 in full). [[w.danhui-1959-1973]], 192 n.4, 193 n.7. The order: after [[cal.1964-07-31.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 396, its order on the page). See [[cal.1964-07-28.china-leadership]]. Check: Wu says the Politburo fixed the broadcast for the evening of July 28 and the printing for July 29 (800); the plate he prints is of the issue of July 31 (801).'
     src:
       c: 9be0f722
       rows:
@@ -13174,6 +13325,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 285–89: 1'
         - 'w.yang-shangkun-riji II, 396: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
+        - 'w.danhui-1959-1973 192 n.4, 193 n.7: 1'
     tags: [polity:prc, polity:ussr]
   - id: cal.1964-07.china-leadership-2
     when: July
@@ -13766,3 +13918,28 @@ entries:
     thread: intelligence
     c: The FBI's Domestic Intelligence Division is sharply divided over taking on the Klan. Some of its men see a way to bring their experience with secret organizations to bear on the murders of civil rights workers; others call the Klan a law enforcement problem that would weaken their internal security work.
     n: '[[w.sen-church-final-report-book-iii]], 18–19 n.81. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+  - id: cal.1964-07.china-border-war
+    when: July
+    date: 1964-07
+    thread: china-border-war
+    also: [soviet-union-defense]
+    c: By Chinese reconnaissance, from July the Soviet Union raises its troops and installations on the western stretch of the border, the troops training and manoeuvring often and senior officers visiting forward areas more. Between February and August it has reportedly reinforced greatly along the whole border.
+    n: '[[w.danhui-1959-1973]], 95. Made public: [[w.danhui-1959-1973]], 95 (2018). To check: Ili Prefecture Archives, 11/1/29, 111–13 (cited by [[w.danhui-1959-1973]], 94 n.11).'
+    tags: [polity:ussr, a:polity:ussr, a:polity:prc]
+  - id: cal.1964-07.japan
+    when: July
+    date: 1964-07
+    place: tokyo
+    thread: japan
+    also: [china-polemic]
+    c: The ninth plenum of the Eighth Central Committee criticizes Kikunami's error and removes him from the Politburo.
+    n: '[[w.danhui-1959-1973]], 160, 160 n.156. Names: Kikunami.'
+    tags: [name:kikunami-katsumi]
+  - id: cal.1964-07.malaya
+    when: July
+    date: 1964-07
+    thread: malaya
+    also: [indonesia]
+    c: The Johnson administration declares that it will give Malaysia military aid.
+    n: '[[w.danhui-1959-1973]], 172. Names: Johnson. Check: the day.'
+    tags: [name:johnson-lyndon-b, ok:fields-place, a:polity:my]

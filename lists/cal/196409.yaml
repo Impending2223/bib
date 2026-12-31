@@ -462,8 +462,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china]
-    c: '*Pravda* prints a long article rebutting Mao''s remarks of July 10 on the territories the Soviet Union holds.{1} *Pravda* calls the claims a cover for expansion, the "intermediate zone" theory wrong and the Kurils bid an alignment with the class enemy; the claims on the Far East, Kazakhstan and Kirghizia untenable; north of the Khingan never China''s; the Aigun and Peking treaties stand; more than 1.5 million square kilometers are at stake.{2}'
-    n: '[[w.jian-zhou-enlai]], 509–10; [[w.prezidium-tsk-kpss-1954]], I, 1172–73 nn.47–48; [[w.prezidium-tsk-kpss-1954]], I, 1171 n.44; [[w.luthi-sino-soviet-split]], 276 (once Moscow had verified Mao''s July 10 words, a campaign in reply; the demand for 1.5 million square kilometers an "aggressive threat against the USSR"). To check: [[w.pravda]], Sept. 2, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.63). See [[cal.1964-07-10.china-leadership-3]]. Names: Mao Zedong.'
+    c: '*Pravda* prints a long article rebutting Mao''s remarks of July 10 on the territories the Soviet Union holds.{1} *Pravda* calls the claims a cover for expansion, the "intermediate zone" theory wrong and the Kurils bid an alignment with the class enemy; the claims on the Far East, Kazakhstan and Kirghizia untenable; north of the Khingan never China''s; the Aigun and Peking treaties stand; more than 1.5 million square kilometers are at stake.{2} It reprints Mao''s talk and condemns his expansionist view.{3}'
+    n: '[[w.jian-zhou-enlai]], 509–10; [[w.prezidium-tsk-kpss-1954]], I, 1172–73 nn.47–48; [[w.prezidium-tsk-kpss-1954]], I, 1171 n.44; [[w.luthi-sino-soviet-split]], 276 (once Moscow had verified Mao''s July 10 words, a campaign in reply; the demand for 1.5 million square kilometers an "aggressive threat against the USSR"); [[w.danhui-1959-1973]], 97. To check: [[w.pravda]], Sept. 2, 1964 (cited by [[w.jian-zhou-enlai]], 510 n.63). See [[cal.1964-07-10.china-leadership-3]]. Names: Mao Zedong.'
     src:
       c: c296814f
       rows:
@@ -472,6 +472,31 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: 1'
         - 'w.luthi-sino-soviet-split 276: 1, 2'
     tags: [polity:ussr, name:mao-zedong, a:polity:ussr, a:place:kazakhstan, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: c296814f
+          rows:
+            - 'w.jian-zhou-enlai 509–10: 1'
+            - 'w.prezidium-tsk-kpss-1954 I, 1172–73 nn.47–48: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: 1'
+            - 'w.luthi-sino-soviet-split 276: 1, 2'
+        theirs:
+          c: 6533d811
+          rows:
+            - 'w.jian-zhou-enlai 509–10: 1'
+            - 'w.prezidium-tsk-kpss-1954 I, 1172–73 nn.47–48: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: ?'
+            - 'w.luthi-sino-soviet-split 276: ?'
+            - 'w.danhui-1959-1973 97: 3'
+        base:
+          c: c296814f
+          rows:
+            - 'w.jian-zhou-enlai 509–10: 1'
+            - 'w.prezidium-tsk-kpss-1954 I, 1172–73 nn.47–48: 2'
+            - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: ?'
+            - 'w.luthi-sino-soviet-split 276: ?'
+        from: git merge lists/cal/196409.yaml
   - id: cal.1964-09-02.soviet-union-2
     when: Sept. 2
     date: '1964-09-02'
@@ -1680,6 +1705,15 @@ entries:
     c: 'He would buy and build a works for electric hand tools, once made at Kharkov and Dzerzhinsk until Beria took them for rocketry, combine the best of capitalist and allied machines and add 3–5 million rubles, licences rather than single samples; Kazan pleased him, and Ustinov is to look at what to buy. Ustinov: some should be bought as samples. Khrushchev: ministers are captive to design bureaus after bonuses; he praises Stalin''s prewar ban on design changes on the line.'
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 433–34 (VI, doc. 30). Made public: 2009. Names: Khrushchev, Ustinov, Beria, Stalin.'
     tags: [name:khrushchev-nikita-s, name:ustinov-dmitriy-f, name:lavrenty-beria, name:stalin-joseph, polity:ussr, a:place:kharkov]
+  - id: cal.1964-09-07.indonesia
+    when: Sept. 7
+    date: '1964-09-07'
+    place: jakarta
+    thread: indonesia
+    also: [japan, vietnam, china-polemic]
+    c: Aidit and Miyamoto, visiting Indonesia, issue a joint statement condemning the American invasion of and intervention in the DRV and calling for an "unremitting struggle" against modern revisionism and American imperialism.
+    n: '[[w.danhui-1959-1973]], 172–73, 173 n.222. Names: Aidit, Miyamoto.'
+    tags: [name:aidit-dipa-nusantara, name:miyamoto-kenji, a:polity:id]
   - id: cal.1964-09-08.governors-az
     when: Sept. 8
     date: '1964-09-08'
@@ -2348,6 +2382,15 @@ entries:
     c: Rex Whitton, the Federal Highway Administrator, writes Wallace on the Alabama highway department, which by the book requires engineering and paving firms to hire Wallace agents whom Trammell names.
     n: '[[w.carter-politics-of-rage-1995]], 403. Made public: Carter, *The Politics of Rage* (1995). To check: *United States v. Seymore Trammell*, 1972, transcript, II; Rex M. Whitton to George C. Wallace, Sept. 9, 1964, Alabama Highway Department Investigation, Drawer 505, Governor Wallace Papers (cited by [[w.carter-politics-of-rage-1995]], 403 n.149). Names: Whitton, Wallace, Trammell. Check: what the letter says; only the note gives it.'
     tags: [state:al, name:whitton-rex-m, name:wallace-george-c, name:seymore-trammell, a:place:alabama]
+  - id: cal.1964-09-09.china-foreign
+    when: Sept. 9
+    date: '1964-09-09'
+    place: peking
+    thread: china-foreign
+    also: [indonesia, malaya, vietnam]
+    c: 'The Chinese government "firmly supports" Indonesia against Malaysia and links the Malaysian problem to Vietnam''s: American imperialism is expanding its invasion of Indochina and tries to use the Malaysian issue to invade Indonesia and carry the flames of war to all Indochina.'
+    n: '[[w.danhui-1959-1973]], 172, 172 n.221. To check: [[w.renmin-ribao]], Sept. 9, 1964, 1 (cited by [[w.danhui-1959-1973]], 172 n.221).'
+    tags: [a:polity:id, a:polity:my]
   - id: cal.1964-09-09.king
     when: Sept. 9
     date: '1964-09-09'
@@ -3384,6 +3427,16 @@ entries:
     c: '*Pravda* prints Ovchinnikov, its correspondent in Japan, "Drug Traders", on China''s opium trade.'
     n: '[[w.khrushchev-1964-stenogrammy]], 479 n.11. Names: Ovchinnikov. Check: the editors take it for the article Novotný meant.'
     tags: [name:v-v-ovchinnikov, a:polity:jp, a:polity:prc]
+  - id: cal.1964-09-13.china-polemic
+    when: Sept. 13
+    date: '1964-09-13'
+    place: hangzhou
+    thread: china-polemic
+    also: [japan, china-mao-foreign]
+    part_of: cal.1964-09-13.china-leadership
+    c: 'At Hangzhou Miyamoto tells Mao that the American and Japanese capitals'' contradictions should be used but that Japan''s monopoly capitalists cannot be allies; Mao chiefly sounds him on Khrushchev''s call for a conference and whether he has answered the invitation to the 26-party preparatory meeting of Dec. 15. No clear refusal comes; Miyamoto says the parties basically agree, and ends: "The CPSU attacked us first, and we are forced to fight back."'
+    n: '[[w.danhui-1959-1973]], 161–62, 162 n.157. Made public: [[w.danhui-1959-1973]], 161–62 (2018). To check: Minutes of Mao''s talk with Miyamoto, Sept. 13, 1964 (cited by [[w.danhui-1959-1973]], 162 n.157). Names: Miyamoto, Mao, Khrushchev.'
+    tags: [name:miyamoto-kenji, name:mao-zedong, name:khrushchev-nikita-s, a:place:hangzhou, a:polity:jp]
   - id: cal.1964-09-14.desegregation-schools-nyc
     when: Sept. 14
     date: '1964-09-14'
@@ -3854,13 +3907,14 @@ entries:
     date: '1964-09-15'
     thread: japan
     also: [soviet-union]
-    c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.{1} To Japanese reporters Khrushchev says that "the Chinese emperors were not inferior to the Russian Tsars in plundering. . . . [They] seized Mongolia, Tibet and Xinjiang."{2}
-    n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). [[w.prezidium-tsk-kpss-1954]], I, 1182 n.34; [[w.luthi-sino-soviet-split]], 276–77. Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
+    c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.{1} To Japanese reporters Khrushchev says that "the Chinese emperors were not inferior to the Russian Tsars in plundering. . . . [They] seized Mongolia, Tibet and Xinjiang."{2} Khrushchev says that the Russian tsars made plundering wars, but the Chinese emperors no less, conquering Mongolia, Tibet and Xinjiang; if war is forced on the Soviet Union it will fight, and the aggressors will perish.{3}
+    n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). [[w.prezidium-tsk-kpss-1954]], I, 1182 n.34; [[w.luthi-sino-soviet-split]], 276–77; [[w.danhui-1959-1973]], 97. Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
     src:
-      c: 965e0a08
+      c: 202a7d96
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1182 n.34: 1'
         - 'w.luthi-sino-soviet-split 276–77: 2'
+        - 'w.danhui-1959-1973 97: 3'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:fukunaga-kenji, polity:ussr, polity:jp, ok:fields-place, a:polity:ussr, a:polity:mn, a:place:tibet, a:place:xinjiang]
   - id: cal.1964-09-15.france
     when: Sept. 15
@@ -9984,10 +10038,20 @@ entries:
   - id: cal.1964-09.china-moscow
     when: Sept.
     date: 1964-09
+    place: peking
     thread: china-moscow
-    c: Mao tells French visitors that the talk of territory is "just idle talk," to make "Khrushchev a little tense. . . . Its goal is to obtain a reasonable . . . border treaty." He is unclear what he counts reasonable.
-    n: '[[w.luthi-sino-soviet-split]], 277. To check: [[w.danhui-1969-nian-zhong-su]], 43 (cited by [[w.luthi-sino-soviet-split]], 277 n.25). Names: Mao Zedong, Khrushchev.'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, a:polity:fr]
+    also: [china-border-war, soviet-union, china-mao-foreign]
+    perhaps:
+      - cal.1964-10-09.china-leadership
+    c: Mao tells French visitors that the talk of territory is "just idle talk," to make "Khrushchev a little tense. . . . Its goal is to obtain a reasonable . . . border treaty." He is unclear what he counts reasonable.{1} To foreign visitors in September and October he says China does not really want the territories back, only says the treaties were unequal, and takes the offensive.{2}
+    n: '[[w.luthi-sino-soviet-split]], 277; [[w.danhui-1959-1973]], 109. To check: [[w.danhui-1969-nian-zhong-su]], 43 (cited by [[w.luthi-sino-soviet-split]], 277 n.25); Mao with the French technological exhibition (Sept. 10), the Korean (Oct. 7) and Albanian (Oct. 9) delegations (cited by [[w.danhui-1959-1973]], 109 n.92). Made public: [[w.luthi-sino-soviet-split]], 277 (2008). Names: Mao Zedong, Khrushchev.'
+    src:
+      c: baad88a4
+      rows:
+        - 'w.luthi-sino-soviet-split 277: 1'
+        - 'w.danhui-1959-1973 109: 2'
+    tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, a:polity:fr, a:polity:prc]
+    aliases: [cal.1964-09.china-mao-foreign]
   - id: cal.1964-09.elections-1964-11
     when: Sept.–Oct.
     date: 1964-09
@@ -10087,6 +10151,42 @@ entries:
       title: Commentary
       text:
         - 'The Church Committee (1976): each program''s start coincides with a national event, though the initiating memoranda do not say so: the Klan program after the three civil rights workers disappear, the black nationalist one after Newark and Detroit, the New Left one after the Columbia disruption ([[w.sen-church-final-report-book-ii]], 86).'
+  - id: cal.1964-09.china-army
+    when: Sept.–Nov.
+    date: 1964-09
+    thread: china-army
+    also: [china-border-war]
+    c: A panel of the General Staff reconnoiters important areas of the north, northeast and northwest, above all the routes Soviet troops took against Japan in the Second World War and the old Japanese fortifications there.
+    n: '[[w.danhui-1959-1973]], 97. Made public: [[w.danhui-1959-1973]], 97 (2018).'
+    tags: [polity:prc, a:polity:jp, a:polity:ussr]
+  - id: cal.1964-09.indonesia
+    when: Sept.
+    date: 1964-09
+    place: jakarta
+    thread: indonesia
+    also: [ceylon, soviet-union, china-polemic]
+    c: The Indonesian and Ceylon parties declare that they "do not support an international conference that will legitimize the split," and that "[we] must oppose modern revisionism just as [we] struggle against imperialism"; pressed by the CPSU, the party throws itself resolutely into Mao's struggle.
+    n: '[[w.danhui-1959-1973]], 173, 173 n.223. Names: Mao. Check: the day.'
+    tags: [name:mao-zedong, a:polity:lk]
+  - id: cal.1964-09.soviet-union-4
+    when: Sept., late
+    date: 1964-09
+    at: before 1964-09-21
+    place: moscow
+    thread: soviet-union
+    also: [indonesia]
+    c: After a cold reception from Khrushchev, Sukarno leaves the Soviet Union after a stay of 46 hours.
+    n: '[[w.danhui-1959-1973]], 173. Names: Khrushchev, Sukarno.'
+    tags: [name:khrushchev-nikita-s, name:sukarno, a:polity:ussr]
+  - id: cal.1964-09.china-foreign
+    when: Sept.
+    date: 1964-09
+    place: shenyang
+    thread: china-foreign
+    also: [korea, china-mao-foreign]
+    c: 'At Shenyang, on a secret visit, Kim tells Deng Xiaoping he comes to carry out Mao''s words that "Northeast China is Korea''s rear base and the two sides should establish close contacts"; Deng: "This region is at your disposal. How to manage it? Premier, please tell them," and "ask Comrade Song Renqiong. . . . you can give the orders." Kim goes on with Song Renqiong and Wu Xiuquan to Qiqihar.'
+    n: '[[w.danhui-1959-1973]], 152, 152 n.112. Made public: [[w.danhui-1959-1973]], 152 (2018). Names: Mao, Kim Il Sung, Deng Xiaoping, Song Renqiong, Wu Xiuquan.'
+    tags: [name:mao-zedong, name:kim-il-sung, name:deng-xiaoping, name:song-renqiong, name:wu-xiuquan, a:place:shenyang, a:polity:prc, a:place:qiqihar]
   - id: cal.1964-09.king-3
     when: Sept.
     date: 1964-09

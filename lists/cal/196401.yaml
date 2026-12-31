@@ -1783,12 +1783,14 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [japan, soviet-union, china-foreign, communist-parties-abroad]
-    c: 'Mao, Beijing, the Fujian Hall, afternoon: receives Kikunami Katsumi 听涛克己, Japanese Communist Party Politburo member; Wu Xiuquan present.{3} Two intermediate zones, both against American control; Eastern Europe against Soviet.{4} The JCP to hold the patriotic flag and study the monopoly capital at home; do not repeat the French party''s loss of the anti-American banner to de Gaulle. Revisionism in the Soviet Union from Stalin''s unfinished revolution, the unsplit two kinds of contradiction, a high-pay stratum;{5} China to rectify every few years, no guarantee against revisionism, to be seen in decades.{2}'
+    c: 'Mao, Beijing, the Fujian Hall, afternoon: receives Kikunami Katsumi 听涛克己, Japanese Communist Party Politburo member; Wu Xiuquan present.{3} Two intermediate zones, both against American control;{6} Eastern Europe against Soviet.{7} The JCP to hold the patriotic flag and study the monopoly capital at home; do not repeat the French party''s loss of the anti-American banner to de Gaulle. Revisionism in the Soviet Union from Stalin''s unfinished revolution, the unsplit two kinds of contradiction, a high-pay stratum;{5} China to rectify every few years, no guarantee against revisionism, to be seen in decades.{2}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 5, 1964. [[w.mao-zedong-zhuan]], VI, ch. 72 (Jan. 5 Mao to Kikunami Katsumi: if China did as the Soviet Union, revisionism would appear; China rectifies every few years; the two documents on socialist education to read; people change (n.34)). [[w.yang-jisheng-tiandi-fanfu]], II, 1102 (Mao to Kikunami Katsumi 聽濤克己 of the Japanese party''s Politburo, Wu Xiuquan present: the two parts of the "intermediate zone"); [[w.mao-zedong-waijiao-wenxuan]], 507–08 (Jan. 5, 1964, an extract of the talk with Kikunami: the two parts of the intermediate zone, both against American control; Eastern Europe against Soviet control); [[w.qian-xiangli-lishi-de-bianju]], 455 and n.37 (the two parts of the intermediate zone; [[w.mao-zedong-waijiao-wenxuan]], 507–08). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 507–08, prints an extract of the talk, before the 2003 the note gives. To check: Mao Zedong 毛泽东, talk with Kikunami Katsumi 听涛克己, Jan. 5, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.34). Japanese Wikipedia reads 听涛克己 as Kikunami Katsumi. Names: Mao Zedong, Wu Xiuquan, de Gaulle, Stalin, Kikunami Katsumi.'
+      '6': '4'
+      '7': '4'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 5, 1964. [[w.mao-zedong-zhuan]], VI, ch. 72 (Jan. 5 Mao to Kikunami Katsumi: if China did as the Soviet Union, revisionism would appear; China rectifies every few years; the two documents on socialist education to read; people change (n.34)). [[w.yang-jisheng-tiandi-fanfu]], II, 1102 (Mao to Kikunami Katsumi 聽濤克己 of the Japanese party''s Politburo, Wu Xiuquan present: the two parts of the "intermediate zone"); [[w.mao-zedong-waijiao-wenxuan]], 507–08 (Jan. 5, 1964, an extract of the talk with Kikunami: the two parts of the intermediate zone, both against American control; Eastern Europe against Soviet control); [[w.qian-xiangli-lishi-de-bianju]], 455 and n.37 (the two parts of the intermediate zone; [[w.mao-zedong-waijiao-wenxuan]], 507–08); [[w.danhui-1959-1973]], 100; [[w.danhui-1959-1973]], 214. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 507–08, prints an extract of the talk, before the 2003 the note gives. To check: Mao Zedong 毛泽东, talk with Kikunami Katsumi 听涛克己, Jan. 5, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.34). Japanese Wikipedia reads 听涛克己 as Kikunami Katsumi. Names: Mao Zedong, Wu Xiuquan, de Gaulle, Stalin, Kikunami Katsumi.'
     src:
       c: 4a54cabc
       rows:
@@ -1799,6 +1801,38 @@ entries:
         - 'w.mao-zedong-waijiao-wenxuan 507–08: 4'
         - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 4'
     tags: [name:mao-zedong, name:de-gaulle-charles, name:stalin-joseph, polity:prc, vis:only:prc, name:kikunami-katsumi, name:wu-xiuquan, a:place:peking, a:polity:ussr, a:polity:prc, a:place:fujian, a:polity:jp]
+    conflict:
+      - field: src
+        ours:
+          c: 4a54cabc
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1964: 3, 4, 5, 2'
+            - 'w.mao-zedong-zhuan VI, ch. 72: 2'
+            - 'via w.mao-zedong-zhuan VI, ch.72 n.34: 2'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1102: 4'
+            - 'w.mao-zedong-waijiao-wenxuan 507–08: 4'
+            - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 4'
+        theirs:
+          c: 4a54cabc
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1964: 3, 6, 7, 5, 2'
+            - 'w.mao-zedong-zhuan VI, ch. 72: 2'
+            - 'via w.mao-zedong-zhuan VI, ch.72 n.34: 2'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1102: ?'
+            - 'w.mao-zedong-waijiao-wenxuan 507–08: 6, 7'
+            - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 6, 7'
+            - 'w.danhui-1959-1973 100: 3, 6, 7, 5, 2'
+            - 'w.danhui-1959-1973 214: 6'
+        base:
+          c: 4a54cabc
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1964: 3, 4, 5, 2'
+            - 'w.mao-zedong-zhuan VI, ch. 72: 2'
+            - 'via w.mao-zedong-zhuan VI, ch.72 n.34: 2'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1102: ?'
+            - 'w.mao-zedong-waijiao-wenxuan 507–08: 4'
+            - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 4'
+        from: git merge lists/cal/196401.yaml
   - id: cal.1964-01-05.china-leadership-2
     when: Jan. 5
     date: '1964-01-05'
@@ -1946,6 +1980,16 @@ entries:
     c: 'Crown Prince Faisal to Johnson, answering his letter of Dec. 19, 1963, delivered to Hart by Saqqaf on Jan. 11: welcomes the assurance that the US aims only to protect his kingdom, whose safety is his first concern; the UAR''s interference in Yemen has brought calamities; cannot see why cutting aid to the UAR would push it to the Soviets, asks that aid not go to aggression; let Yemenis decide, foreign forces out; six months after the disengagement accord the Egyptians are still there, and though he had not meant to renew it without terms for their going, extends it two months from Jan. 5.'
     n: '[FRUS 1964–68, XXI, doc. 321 and n.4](https://history.state.gov/historicaldocuments/frus1964-68v21/d321). [FRUS 1964–68, XXI, doc. 221](https://history.state.gov/historicaldocuments/frus1964-68v21/d221) (a translation, moderated by the embassy; the letter is dated "January 5, 1965", a slip for 1964; Faisal recalls Ambassadors Bunker and Hart; Saqqaf says he drafted it and Faisal changed nothing; Sabbagh thinks it a staff job under Saqqaf). Made public: FRUS 1964–68, XXI (2000). To check: Johnson to Faisal, Dec. 19, 1963, FRUS 1961–63, XVIII, doc. 389 (cited by FRUS 1964–68, XXI, doc. 221 n.2). Names: Faisal, Johnson, Hart, Saqqaf, Kennedy, Bunker. Check: the letter''s year as printed.'
     tags: [name:faisal-ibn-abd-al-aziz-al-saud, name:johnson-lyndon-b, name:hart-parker-t, name:saqqaf-sayyid-omar, name:kennedy-john-f, name:bunker-ellsworth, a:polity:ye, a:polity:ussr]
+  - id: cal.1964-01-05.china-mao-foreign
+    when: Jan. 5
+    date: '1964-01-05'
+    place: peking
+    thread: china-mao-foreign
+    also: [japan, china-polemic]
+    part_of: cal.1964-01-05.china-leadership
+    c: 'Mao affirms to Kikunami the decision of the Japanese party''s Seventh Plenum: "We should focus on the anti-imperialist struggle. . . . Our main anti-revisionist target is the Khrushchev clique"; of the Japanese monopoly capitalists, "if the Japanese monopoly capitalists are anti-American, but the JCP adopts a passive attitude . . . it will be difficult for the workers and the masses to comprehend."'
+    n: '[[w.danhui-1959-1973]], 158, 158 nn.142, 143, 144. Made public: [[w.danhui-1959-1973]], 158 (2018). To check: Minutes of Mao''s talk with Kikunami, Jan. 5, 1964 (cited by [[w.danhui-1959-1973]], 158 nn.142–44). Names: Mao, Kikunami.'
+    tags: [name:mao-zedong, name:kikunami-katsumi, a:polity:jp]
   - id: cal.1964-01-06.vietnam
     when: Jan. 6
     date: '1964-01-06'
@@ -8060,8 +8104,8 @@ entries:
     also: [china-zhou-foreign, ghana]
     follows:
       - cal.1964-01-15.china-leadership-11
-    c: 'Zhou: third talk with Nkrumah;{1} answering the Ghana News Agency states China''s eight principles of economic and technical aid.{2} The China–Mali joint communiqué of Jan. 21 wrote them in.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 611–12 (Jan. 15, 1964); [[w.zhou-enlai-waijiao-huodong]], 386 (Jan. 15, 1964; 下午5时, 奥苏城堡, 第三次会谈, 介绍对外援助八项原则); [[w.zhou-enlai-waijiao-huodong]], 387 (Jan. 15, 1964; 答加纳通讯社记者问, 宣布八项原则); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 315 (Jan. 15, 1964; at Accra, answering Ghana News Agency reporters, Zhou announces the eight principles of the Chinese government''s economic and technical aid to other countries: aid on the principle of equality and mutual benefit, regarded as mutual; strict respect for the receiving country''s sovereignty, never asking privileges or attaching conditions; aid in the form of interest-free or low-interest loans, with repayment dates extended when needed; the aim to help the receiving country gradually to self-reliant, independent development; projects need little investment and bring quick returns; China supplies the best equipment and materials it makes, at international market prices; in giving technical aid, it ensures that the receiving country''s personnel master the technique fully; and its experts get the same material treatment as the receiving country''s own, with no special demands or privileges); [[w.jian-zhou-enlai]], 502 (Jan. 15, Accra: the eight principles of China''s economic and technical aid); [[w.chen-yi-nianpu]], 1009 (Jan. 15, 1964, evening; Chen Yi present at the talks); [[w.friedman-shadow-cold-war]], 117–18 (China''s eight principles of foreign aid laid out by Zhou "at a farewell banquet in Accra on January 15, 1964": mutuality and equality, respect for sovereignty, interest-free credits, top-quality equipment, training of local cadres, Chinese experts'' living no higher than their counterparts''; the fourth, to help countries go the road of "raising themselves on their own forces"). The order: after [[cal.1964-01-15.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 1009, its order on the page). To check: [[w.zhou-enlai-waijiao-wenxuan]], 388–89 (cited by [[w.jian-zhou-enlai]], 502 n.39); "Prime Minister Zhou Enlai''s Trip to Africa" (Friedman''s translation of the title), Shijie Zhishi 4 (1964) (cited by [[w.friedman-shadow-cold-war]], 118 n.70). Names: Zhou Enlai, Nkrumah.'
+    c: 'Zhou: third talk with Nkrumah;{1} answering the Ghana News Agency states China''s eight principles of economic and technical aid.{2} The China–Mali joint communiqué of Jan. 21 wrote them in.{3} China''s aid pledges of 1963–64 to nine African countries come to $266.3 million, against $72.2 million to six before 1963, military aid apart; Zhou and Chen Yi tour ten.{4}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 611–12 (Jan. 15, 1964); [[w.zhou-enlai-waijiao-huodong]], 386 (Jan. 15, 1964; 下午5时, 奥苏城堡, 第三次会谈, 介绍对外援助八项原则); [[w.zhou-enlai-waijiao-huodong]], 387 (Jan. 15, 1964; 答加纳通讯社记者问, 宣布八项原则); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 315 (Jan. 15, 1964; at Accra, answering Ghana News Agency reporters, Zhou announces the eight principles of the Chinese government''s economic and technical aid to other countries: aid on the principle of equality and mutual benefit, regarded as mutual; strict respect for the receiving country''s sovereignty, never asking privileges or attaching conditions; aid in the form of interest-free or low-interest loans, with repayment dates extended when needed; the aim to help the receiving country gradually to self-reliant, independent development; projects need little investment and bring quick returns; China supplies the best equipment and materials it makes, at international market prices; in giving technical aid, it ensures that the receiving country''s personnel master the technique fully; and its experts get the same material treatment as the receiving country''s own, with no special demands or privileges); [[w.jian-zhou-enlai]], 502 (Jan. 15, Accra: the eight principles of China''s economic and technical aid); [[w.chen-yi-nianpu]], 1009 (Jan. 15, 1964, evening; Chen Yi present at the talks); [[w.friedman-shadow-cold-war]], 117–18 (China''s eight principles of foreign aid laid out by Zhou "at a farewell banquet in Accra on January 15, 1964": mutuality and equality, respect for sovereignty, interest-free credits, top-quality equipment, training of local cadres, Chinese experts'' living no higher than their counterparts''; the fourth, to help countries go the road of "raising themselves on their own forces"); [[w.danhui-1959-1973]], 215. The order: after [[cal.1964-01-15.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 1009, its order on the page). To check: [[w.zhou-enlai-waijiao-wenxuan]], 388–89 (cited by [[w.jian-zhou-enlai]], 502 n.39); "Prime Minister Zhou Enlai''s Trip to Africa" (Friedman''s translation of the title), Shijie Zhishi 4 (1964) (cited by [[w.friedman-shadow-cold-war]], 118 n.70). Names: Zhou Enlai, Nkrumah, Chen Yi.'
     src:
       c: 70db556b
       rows:
@@ -8073,7 +8117,44 @@ entries:
         - 'w.chen-yi-nianpu 1009: ?'
         - 'w.friedman-shadow-cold-war 117–18: ?'
         - 'via x.1964.shijie-zhishi-zhou-enlai-trip-to-africa: ?'
-    tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, polity:ml, a:polity:gh, a:polity:prc, a:polity:ml]
+    tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, polity:ml, a:polity:gh, a:polity:prc, a:polity:ml, name:chen-yi]
+    conflict:
+      - field: src
+        ours:
+          c: 70db556b
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 611–12: 1, 2, 3'
+            - 'w.zhou-enlai-waijiao-huodong 386: 1'
+            - 'w.zhou-enlai-waijiao-huodong 387: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 315: 2'
+            - 'w.jian-zhou-enlai 502: 2'
+            - 'w.chen-yi-nianpu 1009: ?'
+            - 'w.friedman-shadow-cold-war 117–18: ?'
+            - 'via x.1964.shijie-zhishi-zhou-enlai-trip-to-africa: ?'
+        theirs:
+          c: 8c7c4f62
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 611–12: ?'
+            - 'w.zhou-enlai-waijiao-huodong 386: 1'
+            - 'w.zhou-enlai-waijiao-huodong 387: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 315: 2'
+            - 'w.jian-zhou-enlai 502: ?'
+            - 'w.chen-yi-nianpu 1009: ?'
+            - 'w.friedman-shadow-cold-war 117–18: ?'
+            - 'via x.1964.shijie-zhishi-zhou-enlai-trip-to-africa: ?'
+            - 'w.danhui-1959-1973 215: 4'
+        base:
+          c: 70db556b
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 611–12: ?'
+            - 'w.zhou-enlai-waijiao-huodong 386: 1'
+            - 'w.zhou-enlai-waijiao-huodong 387: 2'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 315: 2'
+            - 'w.jian-zhou-enlai 502: ?'
+            - 'w.chen-yi-nianpu 1009: ?'
+            - 'w.friedman-shadow-cold-war 117–18: ?'
+            - 'via x.1964.shijie-zhishi-zhou-enlai-trip-to-africa: ?'
+        from: git merge lists/cal/196401.yaml
     time_zone: Africa/Accra
   - id: cal.1964-01-15.china-leadership-2
     when: Jan. 15
@@ -10066,7 +10147,7 @@ entries:
       '3': '1'
       '6': '2'
       '7': '2'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 17, 1964. [[w.qian-xiangli-lishi-de-bianju]], 359–60; [[w.qian-xiangli-lishi-de-bianju]], 360 (Mao to a foreign guest on Jan. 17: the CPSU is unstable inside, Khrushchev''s days are not easy; stopping the argument needs a public agreement both sides accept); [[w.mao-zedong-waijiao-wenxuan]], 513–17 (Jan. 17, 1964, an extract of the talk: the United States joins world wars last; its hand stretched too far, ten fingers on ten fleas; two "third worlds"; the counterattack, the air of "havoc in heaven"); [[w.mao-zedong-waijiao-wenxuan]], 514; [[w.qian-xiangli-lishi-de-bianju]], 469 and n.78 (the ten fingers and ten fleas; [[w.mao-zedong-waijiao-wenxuan]], 514); [[w.qian-xiangli-lishi-de-bianju]], 468 n.73 (Mao: we have now gone over to the counterattack, with the air of "havoc in heaven," and broken their rules; [[w.mao-zedong-waijiao-wenxuan]], 516); [[w.mao-zedong-waijiao-wenxuan]], 513; [[w.mao-zedong-waijiao-wenxuan]], 514–17; [[w.kang-sheng-nianpu]], 332 (the meeting and the answer to Coe). Made public: abroad, [[w.qian-xiangli-lishi-de-bianju]], 359–60 (2008); in China, 2013. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 513–17, prints an extract of the talk, before the 2013 the note gives for China. Check: the talk''s "last March" (去年三月间, [[w.mao-zedong-waijiao-wenxuan]], 517) is taken for Mao''s talk with Chervonenko of [[cal.1963-02-23.china-leadership-2]], where "the sky will not fall" is said; the tree has no talk of Mao''s with the Soviet ambassador in March 1963. To check: [[w.zedong-mao-zedong-nianpu]], V, 305–07 (cited by [[w.kang-sheng-nianpu]], 333 n.1560). Names: Mao Zedong, Kang Sheng, Wu Lengxi, Anna Louise Strong, Frank Coe, Sol Adler, Israel Epstein, Sidney Rittenberg, Yuan Shuipai, Khrushchev.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 17, 1964. [[w.qian-xiangli-lishi-de-bianju]], 359–60; [[w.qian-xiangli-lishi-de-bianju]], 360 (Mao to a foreign guest on Jan. 17: the CPSU is unstable inside, Khrushchev''s days are not easy; stopping the argument needs a public agreement both sides accept); [[w.mao-zedong-waijiao-wenxuan]], 513–17 (Jan. 17, 1964, an extract of the talk: the United States joins world wars last; its hand stretched too far, ten fingers on ten fleas; two "third worlds"; the counterattack, the air of "havoc in heaven"); [[w.mao-zedong-waijiao-wenxuan]], 514; [[w.qian-xiangli-lishi-de-bianju]], 469 and n.78 (the ten fingers and ten fleas; [[w.mao-zedong-waijiao-wenxuan]], 514); [[w.qian-xiangli-lishi-de-bianju]], 468 n.73 (Mao: we have now gone over to the counterattack, with the air of "havoc in heaven," and broken their rules; [[w.mao-zedong-waijiao-wenxuan]], 516); [[w.mao-zedong-waijiao-wenxuan]], 513; [[w.mao-zedong-waijiao-wenxuan]], 514–17; [[w.kang-sheng-nianpu]], 332 (the meeting and the answer to Coe); [[w.danhui-1959-1973]], 100–01. Made public: abroad, [[w.qian-xiangli-lishi-de-bianju]], 359–60 (2008); in China, 2013. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 513–17, prints an extract of the talk, before the 2013 the note gives for China. Check: the talk''s "last March" (去年三月间, [[w.mao-zedong-waijiao-wenxuan]], 517) is taken for Mao''s talk with Chervonenko of [[cal.1963-02-23.china-leadership-2]], where "the sky will not fall" is said; the tree has no talk of Mao''s with the Soviet ambassador in March 1963. To check: [[w.zedong-mao-zedong-nianpu]], V, 305–07 (cited by [[w.kang-sheng-nianpu]], 333 n.1560). Names: Mao Zedong, Kang Sheng, Wu Lengxi, Anna Louise Strong, Frank Coe, Sol Adler, Israel Epstein, Sidney Rittenberg, Yuan Shuipai, Khrushchev.'
     src:
       c: d41a0764
       rows:
@@ -10080,6 +10161,7 @@ entries:
         - 'w.mao-zedong-waijiao-wenxuan 513: 8'
         - 'w.mao-zedong-waijiao-wenxuan 514–17: 9'
         - 'w.kang-sheng-nianpu 332: ?'
+        - 'w.danhui-1959-1973 100–01: 6, 8, 7, 5, 3, 4, 9'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, vis:only:prc, name:anna-louise-strong, name:frank-coe, name:israel-epstein, name:sidney-rittenberg, name:sol-adler, name:wu-lengxi, name:yuan-shuipai, name:khrushchev-nikita-s, a:polity:il, a:polity:ussr, a:polity:prc, a:polity:ro, a:polity:pl, a:polity:roc]
   - id: cal.1964-01-17.china-leadership-2
     when: Jan. 17 or 18
@@ -10817,6 +10899,16 @@ entries:
     c: Hassel and Jordan's defense minister Saleh sign the interministerial arrangement for the Bundeswehr field hospital.
     n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1660 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Hassel. Check: the day and place; the note also cites VS-Bd. 5124.'
     tags: [name:hassel-kai-uwe-von, name:saleh, a:polity:jo]
+  - id: cal.1964-01-17.china-mao-foreign-2
+    when: Jan. 17
+    date: '1964-01-17'
+    place: peking
+    thread: china-mao-foreign
+    also: [china-mao]
+    part_of: cal.1964-01-17.china-leadership
+    c: Mao tells Anna Louise Strong, Frank Coe and Israel Epstein that three departments of the Central Committee, Rural Work, International Liaison and United Front, have been carrying on revisionism.
+    n: '[[w.danhui-1959-1973]], 100–01. Made public: [[w.danhui-1959-1973]], 100–01 (2018). Names: Mao Zedong, Anna Louise Strong, Frank Coe, Israel Epstein. Check: the day; Li and Xia say during the Spring Festival, which fell after Jan. 17.'
+    tags: [polity:prc, name:mao-zedong, name:anna-louise-strong, name:frank-coe, name:israel-epstein, a:polity:il]
   - id: cal.1964-01-17.king-2
     when: Jan. 17
     date: '1964-01-17'
@@ -17922,13 +18014,14 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, china-army, albania]
     c: 'Mao reads the General Staff Intelligence Department''s summary of Jan. 27, "Albania breaks a treason case", and writes to Xiao Hua and Xu Zirong: of note; are there people placed by the Soviet revisionists in the army, the public security forces, the offices and society, and more important, by Chiang''s gang? Xie Fuzhi to see it.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 28, 1964. [[w.jianguo-yilai-mao-zedong]], XVII, 188–89 (Jan. 28, 1964; Mao''s note ends "return to Mao after reading"; note 2: the summary, issued Jan. 27, tells of a group of eight (a professor, a lieutenant colonel of the Defense Ministry, an actor, engineers) broken in Aug. 1963, to spy for the Soviet Union and kill the leaders). Made public: 2013. To check: the summary of Jan. 27, 1964 (named by [[w.zedong-mao-zedong-nianpu]], V, Jan. 28, 1964); General Staff Intelligence Department, "Albania breaks a treason case: a summary," Jan. 27, 1964 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 188 n.2). Names: Mao Zedong, Xiao Hua, Xu Zirong, Xie Fuzhi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 28, 1964. [[w.jianguo-yilai-mao-zedong]], XVII, 188–89 (Jan. 28, 1964; Mao''s note ends "return to Mao after reading"; note 2: the summary, issued Jan. 27, tells of a group of eight (a professor, a lieutenant colonel of the Defense Ministry, an actor, engineers) broken in Aug. 1963, to spy for the Soviet Union and kill the leaders); [[w.danhui-1959-1973]], 100 (the warning on people placed by the Soviets). Made public: 2013. To check: the summary of Jan. 27, 1964 (named by [[w.zedong-mao-zedong-nianpu]], V, Jan. 28, 1964); General Staff Intelligence Department, "Albania breaks a treason case: a summary," Jan. 27, 1964 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 188 n.2). Names: Mao Zedong, Xiao Hua, Xu Zirong, Xie Fuzhi.'
     src:
       c: 71c24c55
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 28, 1964: 1'
         - 'w.jianguo-yilai-mao-zedong XVII, 188–89: 1'
         - 'via w.jianguo-yilai-mao-zedong XVII, 188 n.2: 1'
+        - 'w.danhui-1959-1973 100: all'
     tags: [name:mao-zedong, name:xie-fuzhi, polity:prc, vis:only:prc, name:xiao-hua, name:xu-zirong, a:polity:al, a:polity:ussr]
   - id: cal.1964-01-28.china-leadership-2
     when: Jan. 28
@@ -19923,16 +20016,20 @@ entries:
     also: [vietnam-hanoi, soviet-union, china-foreign]
     follows:
       - cal.1964-01-30.china-leadership-8
-    c: 'Mao, Beijing, the Hall of the People, afternoon: receives Lê Duẩn, heading the Workers'' Party delegation to Moscow, with a dinner; Li Fuchun, Li Xiannian, Kang Sheng, Yang Shangkun, Wu Xiuquan present. Mao: Soviet experts withdrawn and contracts torn up, China''s self-reliance began; he has told Hồ Chí Minh to rely on neither the Soviet Union nor China. China has its dark side, the two roads.{1} Which road wins in politics, economy and culture is not yet settled.{3} If China turns revisionist, the Vietnamese party is to oppose it as it opposed Moscow.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964. [[w.yang-shangkun-riji]], II, 347 (Jan. 30, 1964; Yang at Mao''s reception and dinner for Lê Duẩn, afternoon: 下午参加主席接见和宴请黎笋同志等; the place and the delegation''s errand not named); [[w.mao-zedong-zhuan]], VI, ch. 72 (Jan. 30 Mao to the Vietnamese Workers'' Party delegation returning from Moscow: if China produces revisionism, what will you do? Oppose it as you opposed the Soviet Union (n.35)). [[w.kang-sheng-nianpu]], 333 (the reception and dinner; Mao''s words on revisionism and the two roads); [[w.kang-sheng-nianpu]], 333. Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 347 (2001, the first edition; marking not seen), the reception and dinner, as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 347); [[w.mao-zedong-zhuan]], VI, ch. 72 (2011; copyright page seen: no 内部 mark), Mao''s words on China turning revisionist; [[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964 (2013; marking not seen), the rest of Mao''s words. The order: after [[cal.1964-01-30.china-leadership-8]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 347, its order on the page). To check: Mao Zedong 毛泽东, talk with the delegation of the Vietnam Workers'' Party 越南劳动党 on its visit to the Soviet Union, Jan. 30, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.35); [[w.xianzhi-mao-zedong-zhuan-1949]] (the 2003 first edition); [[w.zedong-mao-zedong-nianpu]], V, 310–11 (cited by [[w.kang-sheng-nianpu]], 333 n.1563). Names: Mao Zedong, Lê Duẩn, Li Fuchun, Li Xiannian, Kang Sheng, Hồ Chí Minh, Yang Shangkun, Wu Xiuquan. Check: whether the 2003 first edition of the *Mao Zedong zhuan* prints Mao''s words on China turning revisionist; if so, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen) for them. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:".'
+    c: 'Mao, Beijing, the Hall of the People, afternoon: receives Lê Duẩn, heading the Workers'' Party delegation to Moscow, with a dinner;{4} Li Fuchun, Li Xiannian, Kang Sheng, Yang Shangkun, Wu Xiuquan present. Mao: Soviet experts withdrawn and contracts torn up, China''s self-reliance began; he has told Hồ Chí Minh to rely on neither the Soviet Union nor China. China has its dark side, the two roads.{5} Which road wins in politics, economy and culture is not yet settled.{3} If China turns revisionist, the Vietnamese party is to oppose it as it opposed Moscow.{2} Lê Đức Thọ is with him; Lê Duẩn reiterates that the party sides with China in the conflict.{6}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964. [[w.yang-shangkun-riji]], II, 347 (Jan. 30, 1964; Yang at Mao''s reception and dinner for Lê Duẩn, afternoon: 下午参加主席接见和宴请黎笋同志等; the place and the delegation''s errand not named); [[w.mao-zedong-zhuan]], VI, ch. 72 (Jan. 30 Mao to the Vietnamese Workers'' Party delegation returning from Moscow: if China produces revisionism, what will you do? Oppose it as you opposed the Soviet Union (n.35)). [[w.kang-sheng-nianpu]], 333 (the reception and dinner; Mao''s words on revisionism and the two roads); [[w.kang-sheng-nianpu]], 333; [[w.danhui-1959-1973]], 136. Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 347 (2001, the first edition; marking not seen), the reception and dinner, as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 347); [[w.mao-zedong-zhuan]], VI, ch. 72 (2011; copyright page seen: no 内部 mark), Mao''s words on China turning revisionist; [[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964 (2013; marking not seen), the rest of Mao''s words. The order: after [[cal.1964-01-30.china-leadership-8]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 347, its order on the page). To check: Mao Zedong 毛泽东, talk with the delegation of the Vietnam Workers'' Party 越南劳动党 on its visit to the Soviet Union, Jan. 30, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.35); [[w.xianzhi-mao-zedong-zhuan-1949]] (the 2003 first edition); [[w.zedong-mao-zedong-nianpu]], V, 310–11 (cited by [[w.kang-sheng-nianpu]], 333 n.1563). Names: Mao Zedong, Lê Duẩn, Li Fuchun, Li Xiannian, Kang Sheng, Hồ Chí Minh, Yang Shangkun, Wu Xiuquan. Check: whether the 2003 first edition of the *Mao Zedong zhuan* prints Mao''s words on China turning revisionist; if so, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen) for them. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:".'
     src:
-      c: 6098af98
+      c: b6a62429
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 30, 1964: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 30, 1964: 4, 5, 2'
         - 'w.yang-shangkun-riji II, 347: ?'
         - 'w.mao-zedong-zhuan VI, ch. 72: 2'
         - 'via w.mao-zedong-zhuan VI, ch.72 n.35: 2'
         - 'w.kang-sheng-nianpu 333: 3'
+        - 'w.danhui-1959-1973 136: 4, 6'
     tags: [name:mao-zedong, name:le-duan, name:li-fuchun, name:li-xiannian, name:kang-sheng, name:ho-chi-minh, polity:prc, polity:drv, vis:only:prc+drv, name:wu-xiuquan, name:yang-shangkun, a:place:peking, a:place:moscow, a:polity:prc, a:polity:ussr]
   - id: cal.1964-01-30.china-leadership-2
     when: Jan. 30
@@ -23135,7 +23232,7 @@ entries:
     date: '1964'
     thread: china-foreign
     c: Mao predicts that Khrushchev may be thrown out soon.
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 468 n.72 (Wu Lengxi, *Shinian lunzhan*, II, 734; [[w.lengxi-shinian-lunzhan-1956-1966]]). Made public: 1999 ([[w.lengxi-shinian-lunzhan-1956-1966]], 734). Names: Mao Zedong, Khrushchev. Check: the day.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 468 n.72 (Wu Lengxi, *Shinian lunzhan*, II, 734; [[w.lengxi-shinian-lunzhan-1956-1966]]); [[w.danhui-1959-1973]], 110 (in March). Made public: 1999 ([[w.lengxi-shinian-lunzhan-1956-1966]], 734). Names: Mao Zedong, Khrushchev. Check: the day.'
     tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s]
   - id: cal.1964.china-third-front
     when: 1964, late
@@ -23235,9 +23332,14 @@ entries:
     when: '1964'
     date: '1964'
     thread: china-mao-foreign
-    c: Mao, in several meetings with foreign guests, asks whether the Soviet Union will go to war.
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 468. Made public: [[w.qian-xiangli-lishi-de-bianju]], 468 (2008). Names: Mao Zedong. Check: the days and the guests; Qian names none; his n.75 ([[w.lengxi-shinian-lunzhan-1956-1966]], 826) is Mao''s talk of Oct. 9, 1964 with Ballukus Albanian delegation and bears out the estimate that follows in his sentence, not the questions; the Albanian record of that talk has Mao ask whether Khrushchev could seize Xinjiang, Heilongjiang and Inner Mongolia ([[cal.1964-10-09.china-leadership]]).'
-    tags: [polity:prc, name:mao-zedong, a:polity:ussr]
+    c: Mao, in several meetings with foreign guests, asks whether the Soviet Union will go to war.{1} He asks too whether Khrushchev will send troops to take Xinjiang, Heilongjiang or Inner Mongolia; he thinks a massive invasion unlikely but the Soviet threat nearer than the American, and says China should be prepared.{2} Khrushchev's harsh words surprise him, and he weighs a further change in China's defense strategy toward the Soviet Union.{3}
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 468; [[w.danhui-1959-1973]], 97. Made public: [[w.qian-xiangli-lishi-de-bianju]], 468 (2008). Names: Mao Zedong. Check: the days and the guests; Qian names none; his n.75 ([[w.lengxi-shinian-lunzhan-1956-1966]], 826) is Mao''s talk of Oct. 9, 1964 with Ballukus Albanian delegation and bears out the estimate that follows in his sentence, not the questions; the Albanian record of that talk has Mao ask whether Khrushchev could seize Xinjiang, Heilongjiang and Inner Mongolia ([[cal.1964-10-09.china-leadership]]).'
+    src:
+      c: 7d7d5b4b
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 468: 1'
+        - 'w.danhui-1959-1973 97: 2, 3'
+    tags: [polity:prc, name:mao-zedong, a:polity:ussr, a:place:xinjiang, a:place:heilongjiang, a:place:inner-mongolia, a:polity:prc]
   - id: cal.1964.china-mao-foreign-2
     when: '1964'
     date: '1964'
@@ -26568,6 +26670,272 @@ entries:
     c: Men in the civil rights movement call themselves members of "the FBI's golden record club," so constant is its listening, by Young's later testimony.
     n: '[[w.sen-church-final-report-book-iii]], 81. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Andrew Young testimony, Feb. 19, 1976 (cited by [[w.sen-church-final-report-book-iii]], 81). Names: Young.'
     tags: [name:young-andrew-j-jr]
+  - id: cal.1964.china-polemic-4
+    when: '1964'
+    date: '1964'
+    thread: china-polemic
+    also: [communist-parties-abroad]
+    c: 'The split real, the CCP works to shape the communist movements around China and to hold the socialist states on its edge: the Vietnamese and Korean ruling parties and the Japanese, Indonesian, Burmese, Malayan and Thai parties follow it. Mao defines both the United States and the Soviet Union as enemies and starts the ferment that leads to the Cultural Revolution.'
+    n: '[[w.danhui-1959-1973]], xi–xii. Names: Mao Zedong.'
+    tags: [name:mao-zedong, a:polity:prc, a:polity:us, a:polity:ussr, a:polity:id, a:polity:bu, a:polity:th]
+  - id: cal.1964.china-5
+    when: '1964'
+    date: '1964'
+    thread: china
+    also: [china-foreign]
+    c: Only about 500 Soviet nationals remain in Xinjiang, but ties between repatriated Soviet nationals and their relatives there go on and, as relations worsen, add to social and psychological unrest in the region.
+    n: '[[w.danhui-1959-1973]], 58 n.63, 58 n.64. Check: Soviet sources put roughly 13,000 Soviet citizens in Xinjiang by 1965.'
+    tags: [polity:prc, polity:ussr, a:place:xinjiang]
+  - id: cal.1964-01.china-polemic
+    when: Jan., early
+    date: 1964-01
+    at: before 1964-01-01
+    place: peking
+    thread: china-polemic
+    also: [china-leadership]
+    part_of: cal.1964-01.china-leadership
+    c: 'Liu Shaoqi at the Standing Committee: one reason polemics cannot be suspended now is that many leftist parties have been mobilized, enjoy them and are preparing to censure the CPSU.'
+    n: '[[w.danhui-1959-1973]], 77 n.186. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Liu Shaoqi. Check: the day.'
+    tags: [name:liu-shaoqi, polity:prc, polity:ussr, ok:polity-tag]
+  - id: cal.1964.china-border-war-3
+    when: '1964'
+    date: '1964'
+    thread: china-border-war
+    also: [china-army]
+    c: China begins to strengthen defense works on the western stretch of the border. The Ili Military Command, held an outpost against revisionism, proposes in an intelligence report to make that struggle its focus, coordinated with the struggle against imperialism, to gather Soviet and Mongolian military movements and stay alert to surprise attack.
+    n: '[[w.danhui-1959-1973]], 97–98. Made public: [[w.danhui-1959-1973]], 97–98 (2018). To check: Ili Prefecture Archives, 11/1/129, 135–41 (cited by [[w.danhui-1959-1973]], 98 n.28).'
+    tags: [polity:prc, a:polity:prc, a:polity:ussr, a:polity:mn]
+  - id: cal.1964.china-army
+    when: 1964, first half
+    date: '1964'
+    at: before 1964-01
+    thread: china-army
+    also: [china-border-war]
+    c: The Xinjiang Military Command submits to the General Staff several papers, among them a war-preparedness plan and a war plan for the Sino-Soviet border.
+    n: '[[w.danhui-1959-1973]], 98, 98 n.29 (Li Danhui saw their table of contents in August 1998). Made public: [[w.danhui-1959-1973]], 98 (2018).'
+    tags: [polity:prc, a:place:xinjiang]
+  - id: cal.1964.china-third-front-3
+    when: '1964'
+    date: '1964'
+    thread: china-third-front
+    also: [china-zhou]
+    c: 'Zhou Enlai 周恩来, explaining the division of the third front: the northwest and northeast are the first front of defense against revisionism; the third front is Qinghai, southern Shaanxi, southern Gansu and Panzhihua in Sichuan.'
+    n: '[[w.danhui-1959-1973]], 95. Made public: [[w.danhui-1959-1973]], 95 (2018). To check: Jin Chongji, *Zhou Enlai zhuan*, 1769 (cited by [[w.danhui-1959-1973]], 94 n.14). Names: Zhou Enlai. Check: the day.'
+    tags: [polity:prc, name:zhou-enlai, a:place:qinghai, a:place:shaanxi, a:place:gansu, a:place:sichuan]
+  - id: cal.1964.china-mao-9
+    when: '1964'
+    date: '1964'
+    thread: china-mao
+    also: [china-army, soviet-union, china-third-front]
+    perhaps:
+      - cal.1964.china-border-war-2
+      - cal.1964.china-mao-7
+    c: Mao concludes that China can no longer rely on the Soviet Union, and that without its support an invasion from the north may be impossible to resist if the United States and Japan attack from the northeast. He orders Peking, Tianjin and other large cities onto military alert and to prepare for war.
+    n: '[[w.danhui-1959-1973]], 96. Made public: [[w.danhui-1959-1973]], 96 (2018). To check: Fujian Provincial Archives, 101/12/120, 73–76; [[w.zhou-enlai-nianpu-1949]], II, 654 (both cited by [[w.danhui-1959-1973]], 94 n.18). Names: Mao Zedong. Check: the day.'
+    tags: [polity:prc, name:mao-zedong, ok:fields-place, a:polity:prc, a:polity:ussr, a:polity:us, a:polity:jp, a:place:peking, a:place:tianjin]
+  - id: cal.1964.china-army-2
+    when: '1964'
+    date: '1964'
+    thread: china-army
+    also: [china-mao]
+    c: About June, Lin Biao 林彪, briefed by Yang Chengwu 杨成武, deputy chief of the general staff, on Mao's talk of strategic defense, is much upset, linking it to Mao's other talk of vigilance against people of Khrushchev's kind in the party, and fears he cannot keep pace with Mao in seeing the Soviet Union as a threat.
+    n: '[[w.danhui-1959-1973]], 96. Made public: [[w.danhui-1959-1973]], 96 (2018). To check: [[w.yao-luo-ruiqing-zhuan-a]], 476–77 (cited by [[w.danhui-1959-1973]], 94 n.19, as Wang Yao and Li Mingzhe). Names: Lin Biao, Yang Chengwu, Mao Zedong. Check: the day.'
+    tags: [polity:prc, name:lin-biao, name:yang-chengwu, name:mao-zedong, a:polity:ussr]
+  - id: cal.1964.china-army-3
+    when: '1964'
+    date: '1964'
+    thread: china-army
+    also: [china-third-front, china-mao, soviet-union]
+    c: China takes fighting with two fists as its principle of military defense and prepares for a war on two fronts, against the United States and the Soviet Union.{2} Anti-revisionism, in the early 1960s chiefly ideological, is joined to national security, and the third front is to stand against both powers.{3} Mao begins to fear the Soviet threat to China's national security.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.danhui-1959-1973]], 98, 131. Made public: [[w.danhui-1959-1973]], 98 (2018).'
+    src:
+      c: b8edadf1
+      rows:
+        - 'w.danhui-1959-1973 98: 2, 3'
+        - 'w.danhui-1959-1973 131: 2, 4'
+    tags: [polity:prc, a:polity:prc, a:polity:us, a:polity:ussr]
+  - id: cal.1964.china-mao-10
+    when: '1964'
+    date: '1964'
+    thread: china-mao
+    also: [china-polemic, soviet-union]
+    c: Mao holds that the Soviet Union has become capitalist and its party bourgeois and fascist, and that China's politics and the proletarian dictatorship must be seen together with Soviet revisionism. He watches for Soviet infiltration and collusion with forces in China, and seeks links between his rivals at home and Moscow. He holds a political revolution the only way to keep revisionists from usurping the party's highest place.
+    n: '[[w.danhui-1959-1973]], 98–99. Made public: [[w.danhui-1959-1973]], 98–99 (2018). Names: Mao Zedong. Check: the date.'
+    tags: [polity:prc, name:mao-zedong, ok:fields-place, a:polity:ussr, a:polity:prc, a:place:moscow]
+  - id: cal.1964.china-mao-foreign-4
+    when: '1964'
+    date: '1964'
+    thread: china-mao-foreign
+    also: [china-four-cleanups, china-mao]
+    c: 'Mao, to foreign delegations: China has about 35 million landlords and capitalists, and a few people in factories and in party and government bodies favor revisionists and imperialists. There are revisionists in the party, and China may turn revisionist if its leaders are not watchful. Revisionism in the Soviet Union grew from home capitalism, the worker aristocracy, rich peasants and international imperialism, and capitalists have taken power there.'
+    n: '[[w.danhui-1959-1973]], 100. Made public: [[w.danhui-1959-1973]], 100 (2018). To check: Mao with the Kikunami delegation (Jan. 5), Albanian women (May 15), Colombian and other guests (July 13), Lao art troupe (Sept. 4) and Cuban delegation (Oct. 16), 1964 (cited by [[w.danhui-1959-1973]], 100 nn.37–40). Names: Mao Zedong.'
+    tags: [polity:prc, name:mao-zedong, a:polity:prc, a:polity:ussr]
+  - id: cal.1964.china-mao-11
+    when: '1964'
+    date: '1964'
+    thread: china-mao
+    also: [china-border-war, china-liu]
+    c: Mao is much dissatisfied with China's border negotiators, who play down the ideological struggle for concrete questions, and holds that Liu Shaoqi and Zhou Enlai try to make peace with the Soviet revisionists. His territorial claims of July put on notice those in the central government who would compromise.
+    n: '[[w.danhui-1959-1973]], 109. Made public: [[w.danhui-1959-1973]], 109 (2018). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai.'
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, a:polity:prc, a:polity:ussr]
+  - id: cal.1964.china-mao-12
+    when: '1964'
+    date: '1964'
+    thread: china-mao
+    also: [china-border-war, soviet-union]
+    c: 'Mao sets the negotiators'' minimum: raise the unequal treaties, and if Moscow admits them China will give up the 35,000 square kilometers in dispute. He means to ease tension on the border for a time, reckons Moscow cannot accept the term, and uses it to show the Chinese that he guards their interests.'
+    n: '[[w.danhui-1959-1973]], 106, 106 n.76 (the authors'' interview with Li Fenglin, 2006). Made public: [[w.danhui-1959-1973]], 106 (2018). Names: Mao Zedong.'
+    tags: [polity:prc, name:mao-zedong, ok:fields-place, a:place:moscow, a:polity:prc]
+  - id: cal.1964.china-border-war-4
+    when: '1964'
+    date: '1964'
+    place: peking
+    thread: china-border-war
+    also: [soviet-union]
+    c: 'The delegations reach an agreement on the eastern sector, ready to initial: the boundary at the middle of the main channel of navigable rivers; the Soviets yield over 400 islands and about 600 square kilometers of water, Zhenbao (Damanskii) among them, and over 200 square kilometers of islands in the Argun; land line agreed at Manzhouli, Heilongjiang and Jilin; Heixiazi still at issue. Western-sector talks are preliminary, without consensus. The Chinese hold the concessions won by forceful struggle.'
+    n: '[[w.danhui-1959-1973]], 107–08. Made public: [[w.danhui-1959-1973]], 107–08 (2018).'
+    tags: [polity:prc, a:place:zhenbao, a:place:manzhouli, a:place:heilongjiang, a:place:jilin, a:place:jilin-province, a:polity:ussr]
+  - id: cal.1964.soviet-union-12
+    when: 1964, late
+    date: '1964'
+    at: after 1964-10-31
+    thread: soviet-union
+    also: [soviet-union-leadership]
+    c: By the CIA, the new Soviet leaders take a sharper line toward the United States to draw the radical communists.
+    n: '[[w.danhui-1959-1973]], 117 n.138. Made public: [[w.danhui-1959-1973]], 129 (2018).'
+    tags: [polity:ussr, a:polity:us]
+  - id: cal.1964.china-mao-13
+    when: '1964'
+    date: '1964'
+    thread: china-mao
+    also: [china-four-cleanups]
+    c: 'Mao holds that the struggle against revisionism will not do if kept within the party: the last great campaign at home, against the right deviationists in 1959, won no lasting result because the verdict was soon reversed, and only mobilizing the masses outside the party can stop dissent within it.'
+    n: '[[w.danhui-1959-1973]], 102. Made public: [[w.danhui-1959-1973]], 102 (2018). Names: Mao Zedong. Check: the date.'
+    tags: [polity:prc, name:mao-zedong]
+  - id: cal.1964.china-liu-2
+    when: '1964'
+    date: '1964'
+    thread: china-liu
+    also: [china-polemic]
+    c: Liu Shaoqi and Deng Xiaoping share Mao's view of Khrushchev, back him wholeheartedly in the polemics with the Soviet party and take an active part in the fight against Soviet revisionism.
+    n: '[[w.danhui-1959-1973]], 102–03. Names: Liu Shaoqi, Deng Xiaoping, Mao Zedong, Khrushchev. Check: the dates; Li and Xia give none.'
+    tags: [polity:prc, name:liu-shaoqi, name:deng-xiaoping, name:mao-zedong, name:khrushchev-nikita-s]
+  - id: cal.1964.vietnam-diplomacy
+    when: '1964'
+    date: '1964'
+    thread: vietnam-diplomacy
+    also: [vietnam-hanoi]
+    c: Caught between China and the Soviet Union, the Vietnam Workers' Party, facing the prospect of a wider American intervention, wants massive aid from China and also aid from the Soviet Union and the other socialist states, and hopes to reap benefits from both sides.
+    n: '[[w.danhui-1959-1973]], 134. Made public: [[w.danhui-1959-1973]], 134 (2018). Check: the year; the book places the hope as American aid to Saigon grows.'
+    tags: [ok:fields-place, a:polity:prc, a:polity:ussr]
+  - id: cal.1964.vietnam-hanoi-11
+    when: '1964'
+    date: '1964'
+    thread: vietnam-hanoi
+    also: [china-polemic]
+    c: 'Lê Duẩn: the struggle against revisionism is like beating a foul-smelling rat in a glass bottle; the rat must be killed, but with just enough force not to shatter the bottle.'
+    n: '[[w.danhui-1959-1973]], 137, 137 n.30. Made public: [[w.danhui-1959-1973]], 137 (2018). To check: Chinese Embassy in Vietnam, two anecdotes on the VWP-CPSU talks, Mar. 3, 1964, CFMA, 106-01161-04, 17; Chen Shan on the talks, Mar. 24, 1964, ibid., 25 (cited by [[w.danhui-1959-1973]], 137 n.30). Names: Lê Duẩn. Check: the day and the occasion; the book gives the words with the February talks at Moscow.'
+    tags: [name:le-duan, ok:fields-place]
+  - id: cal.1964.vietnam-diplomacy-2
+    when: 1964, first half
+    date: '1964'
+    at: before 1964-01
+    thread: vietnam-diplomacy
+    also: [china-foreign]
+    c: The massive Chinese aid pleases the Vietnamese leaders and Vietnam Workers' Party–Chinese relations improve substantially, North Vietnam relying on China militarily, politically and economically; Mao and others attend more to Vietnam and take the initiative to propose a Chinese volunteer army.
+    n: '[[w.danhui-1959-1973]], 139, 139 nn.38, 39. Made public: [[w.danhui-1959-1973]], 139 (2018). To check: Chinese-Vietnamese relations during the past five months (April to August 1964), Sept. 10, 1964, CFMA, 106-01175-01, 26 (cited by [[w.danhui-1959-1973]], 139 n.39). Names: Mao.'
+    tags: [polity:drv, name:mao-zedong, ok:fields-place, a:polity:drv, a:polity:prc]
+  - id: cal.1964.soviet-union-14
+    when: '1964'
+    date: '1964'
+    thread: soviet-union
+    also: [vietnam-diplomacy, china-foreign]
+    c: The Soviet Union keeps a passive "hands-off" policy toward Vietnam's war against the United States, confining support to opinion and some limited economic aid. Hanoi relies chiefly on Chinese aid and, though trying to keep neutral in the split, stands closer to Peking than to Moscow, where the Soviet position is much weakened.
+    n: '[[w.danhui-1959-1973]], 140, 140 nn.43–45. Made public: [[w.danhui-1959-1973]], 140 (2018). To check: [[w.luthi-sino-soviet-split]], 305 (cited by [[w.danhui-1959-1973]], 140 n.44).'
+    tags: [polity:ussr, polity:drv, ok:fields-place, ok:fields-at, a:polity:ussr, a:polity:us, a:place:hanoi, a:place:peking, a:place:moscow]
+  - id: cal.1964.soviet-union-15
+    when: 1964, late
+    date: '1964'
+    at: before 1964-09
+    thread: soviet-union
+    also: [vietnam-diplomacy, china-foreign]
+    c: The new Soviet leaders, their position in Vietnam weakened, the war widening and Hanoi determined, are forced gradually to modify their policy and try to take up again what Khrushchev had abandoned in Indochina and restore the Soviet place there, not able to bear a Vietnam leaning to the United States or falling to China.
+    n: '[[w.danhui-1959-1973]], 142–43. Made public: [[w.danhui-1959-1973]], 142–43 (2018). Names: Khrushchev.'
+    tags: [polity:ussr, name:khrushchev-nikita-s, ok:fields-place, a:place:hanoi, a:polity:us, a:polity:prc]
+  - id: cal.1964-01.japan
+    when: Jan.
+    date: 1964-01
+    place: tokyo
+    thread: japan
+    also: [china-polemic]
+    c: 'Miyamoto, ill in bed, calls a Politburo meeting at home soon after Kikunami''s talk with Mao; it restates that American imperialism and Japanese monopoly capital are both the people''s enemies, neither to be neglected, and rejects Mao''s new theory: the contradictions between the two capitals are to be used, but Japan''s monopoly capitalists will not become allies.'
+    n: '[[w.danhui-1959-1973]], 158, 158 nn.145, 146. Made public: [[w.danhui-1959-1973]], 158 (2018). To check: Riben gongchandang liushinian, 233 (cited by [[w.danhui-1959-1973]], 158 nn.145, 146). Names: Miyamoto, Kikunami, Mao. Check: the day.'
+    tags: [name:miyamoto-kenji, name:kikunami-katsumi, name:mao-zedong, ok:fields-at, a:polity:jp]
+  - id: cal.1964.japan
+    when: 1964, late
+    date: '1964'
+    at: before 1964-09
+    place: tokyo
+    thread: japan
+    also: [soviet-union]
+    c: The Central Committee finds the new Soviet leaders, with no wish to change their divisive stand, have not stopped activities undermining the party and publicly back anti-party men such as Shiga Yoshio and Kamiyama Shigeo against it, while they go on intervening in Japan's democratic revolution.
+    n: '[[w.danhui-1959-1973]], 162, 162 n.162. Made public: [[w.danhui-1959-1973]], 162 (2018). To check: [[w.renmin-ribao]], Jan. 20, 1965, 3 (cited by [[w.danhui-1959-1973]], 162 n.162). Names: Shiga, Kamiyama.'
+    tags: [name:shiga-yoshio, name:kamiyama-shigeo, a:polity:jp, a:polity:ussr]
+  - id: cal.1964.indonesia-2
+    when: '1964'
+    date: '1964'
+    place: jakarta
+    thread: indonesia
+    also: [soviet-union, china-foreign]
+    c: 'As Foreign Minister Subandrio moves toward the Soviet Union, Aidit forcefully dissuades him: Indonesia should never change position to get Soviet aid, "otherwise, in ten or fifteen years," when China can give more, will it change again?'
+    n: '[[w.danhui-1959-1973]], 171, 171 n.215. Made public: [[w.danhui-1959-1973]], 171 (2018). To check: Aidit''s briefing to the Chinese Embassy, July 11, 1964, CFMA, 105-01231-02, 24 (cited by [[w.danhui-1959-1973]], 171 n.215). Names: Subandrio, Aidit. Check: the day.'
+    tags: [name:subandrio, name:aidit-dipa-nusantara, a:polity:ussr, a:polity:id, a:polity:prc]
+  - id: cal.1964.indonesia-3
+    when: 1964, late
+    date: '1964'
+    at: before 1964-09
+    thread: indonesia
+    also: [britain]
+    c: 'With Sukarno turning left the situation is tense and unstable: the army, nationalists and Islamic groups seek Western support, rumors of Sukarno''s health and even murder sharpen the struggle between army and party, and a coup is possible at any time.'
+    n: '[[w.danhui-1959-1973]], 174, 174 nn.228, 229. Made public: [[w.danhui-1959-1973]], 174 (2018). Names: Sukarno. Check: the day.'
+    tags: [polity:id, name:sukarno, ok:fields-place]
+  - id: cal.1964-01.china-mao-foreign
+    when: Jan.
+    date: 1964-01
+    thread: china-mao-foreign
+    also: [china-foreign]
+    c: Mao for the first time calls China a "Third World" country, apart from the socialist bloc, a ground for China to lead the Third World.
+    n: '[[w.danhui-1959-1973]], 214. Made public: [[w.danhui-1959-1973]], 214 (2018). Names: Mao Zedong.'
+    tags: [polity:prc, name:mao-zedong, ok:fields-place, a:polity:prc]
+  - id: cal.1964.china-mao-foreign-3
+    when: '1964'
+    date: '1964'
+    thread: china-mao-foreign
+    also: [soviet-union, china-polemic]
+    c: 'Mao fears a world conference would repeat the common condemnation of the CCP, even "collective measures" to expel it, and sets China''s course: prod Khrushchev into calling it and make him "accept the blame for the open split."'
+    n: '[[w.danhui-1959-1973]], 192–93. Made public: [[w.danhui-1959-1973]], 192–93 (2018). Names: Mao Zedong, Khrushchev.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place, a:polity:prc]
+  - id: cal.1964.china-mao-foreign-5
+    when: 1964, after Khrushchev's fall
+    date: '1964'
+    at: after 1964-10-14
+    thread: china-mao-foreign
+    also: [soviet-union, china-polemic]
+    c: 'Mao means to have the new Soviet leaders repudiate Khrushchev''s line: if they take the CCP''s program as the movement''s guide, China stays in it and guides it; if not, China leaves it to lead Asia, Africa and Latin America in world revolution.'
+    n: '[[w.danhui-1959-1973]], 193–94. Made public: [[w.danhui-1959-1973]], 193–94 (2018). Names: Mao Zedong, Khrushchev.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place, a:polity:prc]
+  - id: cal.1964.soviet-union-13
+    when: 1964, late, and after
+    date: '1964'
+    at: before 1964-09
+    thread: soviet-union
+    also: [communist-parties-abroad]
+    c: The CPSU takes the new format first to the Bulgarian, Hungarian, Polish, East German and Czechoslovak parties; the Australian and nine other parties endorse it; the Cuban, Italian and British agree to attend. The Vietnamese see nothing wrong with the meeting but cannot attend; the Korean party refuses; the Romanian leaves its interest unclear.
+    n: '[[w.danhui-1959-1973]], 194. Made public: [[w.danhui-1959-1973]], 194 (2018). Check: the days; before Mar. 1, 1965.'
+    tags: [polity:ussr, ok:fields-place, a:polity:hu, a:polity:pl, a:polity:ddr, a:polity:cs, a:polity:it, a:polity:uk, a:polity:ro]
   - id: cal.1964.civil-rights-the-executive-6
     when: '1964'
     date: '1964'

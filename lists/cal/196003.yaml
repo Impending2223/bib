@@ -6257,14 +6257,24 @@ entries:
     date: '1960-03-05'
     place: jakarta
     thread: indonesia
-    c: Sukarno suspends parliament by decree, ending its "responsibilities and labors" and promising its early "renewal." Parliament had seemed about to reject the 1960 budget, by Mein's account.{1} Senior politicians at Jakarta say that if any democracy was left in Indonesia, Sukarno's sudden dissolution of parliament has killed it; they think Sukarno had long decided on it, and reportedly took the step of Mar. 5 because parliament criticized the government's budget (Voice of Free China).{2}
+    c: Sukarno suspends parliament by decree, ending its "responsibilities and labors" and promising its early "renewal."{3} Parliament had seemed about to reject the 1960 budget, by Mein's account.{4} Senior politicians at Jakarta say that if any democracy was left in Indonesia, Sukarno's sudden dissolution of parliament has killed it; they think Sukarno had long decided on it, and reportedly took the step of Mar. 5 because parliament criticized the government's budget (Voice of Free China).{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '"Yinni neige tong zhengjie lingxiu taolun guonei jushi" 印尼内阁同政界领袖讨论国内局势 ("Indonesian Cabinet and Political Leaders Discuss the Situation"), [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (*Voice of Free China*, Taiwan, Mar. 6). [FRUS 1958–60, XVII, doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v17/d243); [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (AFP, Jakarta, Mar. 6) (the time: the previous evening, 昨天晚上). See [[cal.1960-03-04.indonesia]]. Names: Sukarno, Mein.'
     src:
       c: fd6e8475
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v17/d243: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v17/d243: 3, 4'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/ (*Voice of Free China*, Taiwan, Mar. 6): 2'
+        - 'w.danhui-1959-1973 164: 3'
     tags: [name:sukarno, name:mein-john-g, a:place:jakarta, a:polity:id, a:polity:prc]
+    conflict:
+      - field: n
+        ours: '"Yinni neige tong zhengjie lingxiu taolun guonei jushi" 印尼内阁同政界领袖讨论国内局势 ("Indonesian Cabinet and Political Leaders Discuss the Situation"), [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (*Voice of Free China*, Taiwan, Mar. 6). [FRUS 1958–60, XVII, doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v17/d243); [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (AFP, Jakarta, Mar. 6) (the time: the previous evening, 昨天晚上). See [[cal.1960-03-04.indonesia]]. Names: Sukarno, Mein.'
+        theirs: '"Yinni neige tong zhengjie lingxiu taolun guonei jushi" 印尼内阁同政界领袖讨论国内局势 ("Indonesian Cabinet and Political Leaders Discuss the Situation"), [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (*Voice of Free China*, Taiwan, Mar. 6). [FRUS 1958–60, XVII, doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v17/d243) (Mein to Parsons, Mar. 7); [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (AFP, Jakarta, Mar. 6) (the time: the previous evening, 昨天晚上). [[w.danhui-1959-1973]], 164. See [[cal.1960-03-04.indonesia]]. Names: Sukarno, Mein.'
+        base: '"Yinni neige tong zhengjie lingxiu taolun guonei jushi" 印尼内阁同政界领袖讨论国内局势 ("Indonesian Cabinet and Political Leaders Discuss the Situation"), [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (*Voice of Free China*, Taiwan, Mar. 6). [FRUS 1958–60, XVII, doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v17/d243) (Mein to Parsons, Mar. 7); [[w.cankao-xiaoxi]], [Mar. 8, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/2/) (AFP, Jakarta, Mar. 6) (the time: the previous evening, 昨天晚上). See [[cal.1960-03-04.indonesia]]. Names: Sukarno, Mein.'
+        from: git merge lists/cal/196003.yaml
     time_range:
       - 1960-03-05T11:30Z
       - 1960-03-05T14:30Z
@@ -23868,7 +23878,7 @@ entries:
       - cal.1960-03-08.soviet-union-4
     c: Four Soviet seamen picked up in the Pacific by a U.S. carrier arrive at New York from San Francisco; Fedotov, speaking for them, tells reporters they never lost hope, believing their own ship or a foreign one would find them; they are expected to go home within a week if fit.
     n: '"Meiguo haijun chengren ''zhe shi liaobuqi de shi''" 美国海军承认‘这是了不起的事’ ("U.S. Navy Admits ''It Is a Remarkable Thing''"), [[w.cankao-xiaoxi]], [Mar. 23, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/23/4/) (AFP). AFP, New York, Mar. 18: arrived Thursday (星期四). Names: Fedotov.'
-    tags: [name:ivan-fedotov, a:place:new-york-city, a:place:san-francisco, a:polity:ussr]
+    tags: [name:ivan-fedotov, a:place:new-york-city, a:place:san-francisco]
   - id: cal.1960-03-17.syria
     when: By Mar. 17
     date: '1960-03-17'
@@ -26794,7 +26804,7 @@ entries:
     thread: indonesia
     c: Lieutenant Colonel Sunandar, chief liaison officer of the Kalimantan army command, leaves for the United States, to spend two months seeing military installations.
     n: '"Yixie Yinni gaoji junguan qu Mei huodong" 一些印尼高级军官去美活动 ("Some Senior Indonesian Officers Go to the United States"), [[w.cankao-xiaoxi]], [Apr. 1, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/04/01/2/) (Xinhua, Jakarta, Mar. 30). Names: Sunandar.'
-    tags: [name:sunandar, a:polity:us, a:polity:id]
+    tags: [name:sunandar, a:polity:us]
   - id: cal.1960-03-19.britain-2
     when: By Mar. 19
     date: '1960-03-19'
@@ -26810,7 +26820,7 @@ entries:
     also: [communist-parties-abroad]
     c: 'The same executive meeting: George Matthews reports encouragingly on the Daily Worker, though circulation remains very grave and all must face it to keep the paper, chiefly by more weekend selling; the editors mean to keep improving it and want industrial workers'' views. A lasting effort is decided to add 10,000 to weekend sales, raise factory sales and get more newsagents to sell it. Aidan McLennan opens on youth, disappointed by lack of proper jobs and training, bad housing and the threat of nuclear war, and needing socialism as a cause, the trouble lying in the system. Three proposals pass: help the Young Communist League publish and sell a new, larger Challenge in May, hold an autumn youth week, and organize with the League a great national youth festival in 1961. James Klugmann proposes that Marxism Today deepen theory on the party''s main questions.'
     n: '"Yingguo Gongchandang zhiweihui sanyue huiyi qingkuang" 英国共产党执委会三月会议情况 ("The March Meeting of the British Communist Party''s Executive Committee"), [[w.cankao-xiaoxi]], [Apr. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/01/3/) (*World News*, Mar. 19). Names: Matthews, McLennan, Klugmann. Check: the names, given in Chinese.'
-    tags: [name:george-matthews, name:aidan-mclennan, name:james-klugmann, a:polity:uk]
+    tags: [name:george-matthews, name:aidan-mclennan, name:james-klugmann]
   - id: cal.1960-03-20.sit-ins-fl
     when: Mar. 20
     date: '1960-03-20'
@@ -27522,16 +27532,21 @@ entries:
     date: '1960-03-21'
     thread: china-mao-foreign
     also: [china-foreign]
-    c: 'Mao on the Foreign Ministry''s draft telegram to the Ambassador at Ulan Bator (China welcomes a treaty of friendship and cooperation; Zhou Enlai to sign it there): agreed; copies to the Soviet Union, Korea and Vietnam; if Korea and Vietnam want such treaties, or treaties of alliance with military aid, that too may do. For the Center to decide.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Mar. 21, 1960. [[w.zhou-enlai-nianpu-1949]], II, 295, Mar. 20, 1960 (Zhou''s letter of Mar. 20 and Mao''s reply of Mar. 21). [[w.jianguo-yilai-mao-zedong]], XV, 103–04 (Mar. 21, 1960; printed from the copy in the Central Archives). Made public: 1997. To check: Foreign Ministry, draft telegram of Mar. 20, 1960 to the Ambassador in Mongolia on a Sino-Mongolian treaty of friendship and cooperation, sent by Zhou Enlai to Mao (cited by [[w.jianguo-yilai-mao-zedong]], XV, 103 n.1a). Names: Mao Zedong, Zhou Enlai.'
+    c: 'Mao on the Foreign Ministry''s draft telegram to the Ambassador at Ulan Bator (China welcomes a treaty of friendship and cooperation; Zhou Enlai to sign it there): agreed; copies to the Soviet Union, Korea and Vietnam;{2} if Korea and Vietnam want such treaties, or treaties of alliance with military aid, that too may do.{3} For the Center to decide.{4} Khrushchev, then pushing détente, is, the book holds, not keen on an alliance with North Korea.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Mar. 21, 1960. [[w.zhou-enlai-nianpu-1949]], II, 295, Mar. 20, 1960 (Zhou''s letter of Mar. 20 and Mao''s reply of Mar. 21). [[w.jianguo-yilai-mao-zedong]], XV, 103–04 (Mar. 21, 1960; printed from the copy in the Central Archives); [[w.danhui-1959-1973]], 148. Made public: 1997. To check: Foreign Ministry, draft telegram of Mar. 20, 1960 to the Ambassador in Mongolia on a Sino-Mongolian treaty of friendship and cooperation, sent by Zhou Enlai to Mao (cited by [[w.jianguo-yilai-mao-zedong]], XV, 103 n.1a). Names: Mao Zedong, Zhou Enlai.'
     src:
-      c: 65e99d6c
+      c: 1ad51584
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Mar. 21, 1960: 1'
-        - 'w.zhou-enlai-nianpu-1949 II, 295, Mar. 20, 1960: 1'
-        - 'w.jianguo-yilai-mao-zedong XV, 103–04: 1'
-        - 'via w.jianguo-yilai-mao-zedong XV, 103 n.1a: 1'
-    tags: [polity:prc, polity:mn, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:ulan-bator, a:polity:prc, a:polity:ussr]
+        - 'w.zedong-mao-zedong-nianpu IV, Mar. 21, 1960: 2, 3, 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 295, Mar. 20, 1960: 2, 3, 4'
+        - 'w.jianguo-yilai-mao-zedong XV, 103–04: 2, 3, 4'
+        - 'via w.jianguo-yilai-mao-zedong XV, 103 n.1a: 2, 3, 4'
+        - 'w.danhui-1959-1973 148: 3, 5'
+    tags: [polity:prc, polity:mn, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:ulan-bator, a:polity:prc, a:polity:ussr, a:polity:dprk]
   - id: cal.1960-03-21.china-leadership-2
     when: Mar. 21
     date: '1960-03-21'
@@ -39385,7 +39400,7 @@ entries:
     also: [united-nations]
     c: 'At the Geneva disarmament conference the Italian deputy delegate Cavalletti lays down for the West ten functions of an international disarmament organization to control the first stage: notice of satellite launches; a center on arms and force levels; checks on force cuts and ceilings and conventional arms; the states'' military budgets; control of outer-space craft and tracking until mass-destruction carriers are banned; notice of long-range missile launches; control of cuts in fissile material and of transfer from stocks to peaceful use; control of military activity in major states after a world treaty; and checking later cuts and surprise-attack safeguards. Zorin: it evades concrete disarmament measures. Eaton warns that earlier conferences failed for not facing control and urges it be taken up fast; Zorin again: agree on disarmament first, control after.'
     n: '"Xifang zai caijun huiyi shang you tichu yixiang ''jiandu'' fang''an" 西方在裁军会议上又提出一项''监督''方案 ("The West Puts Forward Another ''Control'' Plan at the Disarmament Conference"), [[w.cankao-xiaoxi]], [Mar. 30, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/) (Reuters, Geneva, Mar. 28). Names: Cavalletti, Zorin, Eaton.'
-    tags: [name:cavalletti-di-oliveto-savino-francesco, name:zorin-valerian, name:eaton-frederick-m, a:place:geneva, a:polity:it]
+    tags: [name:cavalletti-di-oliveto-savino-francesco, name:zorin-valerian, name:eaton-frederick-m, a:place:geneva]
   - id: cal.1960-03-28.china-bomb
     when: Mar. 28
     date: '1960-03-28'
@@ -43787,12 +43802,16 @@ entries:
     at: before 1960-03-01
     thread: china-mao-foreign
     also: [soviet-union, china-foreign, india, nepal]
-    c: Politburo meeting, Mao presiding, in the first days of March by Wu Lengxi's account. Zhou Enlai to visit Burma, India, Nepal and other states. Lenin's writings on imperialism, war and peace, proletarian revolution and the colonies to be gathered into pamphlets; articles to be drafted, and a mass meeting held, for Lenin's ninetieth anniversary.
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 253. Made public: 1999. Names: Mao Zedong, Zhou Enlai, Wu Lengxi. Check: the day and place; Mao was at Guangzhou on Mar. 3 and 7 (see [[cal.1960-03-03.china-leadership]]).'
+    c: Politburo meeting, Mao presiding, in the first days of March by Wu Lengxi's account. Zhou Enlai to visit Burma, India, Nepal and other states. Lenin's writings on imperialism, war and peace, proletarian revolution and the colonies to be gathered into pamphlets;{2} articles to be drafted, and a mass meeting held, for Lenin's ninetieth anniversary.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 253; [[w.danhui-1959-1973]], 7. Made public: 1999. Names: Mao Zedong, Zhou Enlai, Wu Lengxi. Check: the day and place; Mao was at Guangzhou on Mar. 3 and 7 (see [[cal.1960-03-03.china-leadership]]).'
     src:
       c: 5bdcae44
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 253: all'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 253: 2, 3'
+        - 'w.danhui-1959-1973 7: 3'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:wu-lengxi, a:polity:bu, a:polity:in, a:polity:np]
   - id: cal.1960-03.china
     when: Mar., mid
@@ -44907,13 +44926,17 @@ entries:
     date: 1960-03
     at: before 1960-03-01
     thread: china-propaganda
-    c: On the Standing Committee's instruction the Propaganda Department is to help Lu Dingyi 陸定一 prepare his speech for Lenin's ninetieth birthday; Hu Qiaomu 胡喬木 is to lead the drafting of the *Renmin ribao* 人民日報 editorial and Chen Boda 陳伯達 the *Hongqi* 紅旗 article.{1} By Mao's instruction five central propaganda cadres work on three pronouncements for the anniversary.{2}
-    n: '[[w.lin-yunhui-wutuobang-yundong]], 573 and 573 n.118 (early March 1960); [[w.luthi-sino-soviet-split]], 162. Made public: 2008. To check: the Standing Committee''s instruction of early March 1960 (cited by Lin Yunhui, 573 n.118); [[w.lengxi-shinian-lunzhan-1956-1966]], 253 (cited by [[w.luthi-sino-soviet-split]], 162 n.40). See [[cal.1960-03.china-propaganda]]. Names: Lu Dingyi, Hu Qiaomu, Chen Boda.'
+    c: On the Standing Committee's instruction the Propaganda Department is to help Lu Dingyi 陸定一 prepare his speech for Lenin's ninetieth birthday;{3} Hu Qiaomu 胡喬木 is to lead the drafting of the *Renmin ribao* 人民日報 editorial and Chen Boda 陳伯達 the *Hongqi* 紅旗 article.{4} By Mao's instruction five central propaganda cadres work on three pronouncements for the anniversary.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 573 and 573 n.118 (early March 1960); [[w.luthi-sino-soviet-split]], 162; [[w.danhui-1959-1973]], 7–8. Made public: 2008. To check: the Standing Committee''s instruction of early March 1960 (cited by Lin Yunhui, 573 n.118); [[w.lengxi-shinian-lunzhan-1956-1966]], 253 (cited by [[w.luthi-sino-soviet-split]], 162 n.40). See [[cal.1960-03.china-propaganda]]. Names: Lu Dingyi, Hu Qiaomu, Chen Boda.'
     src:
       c: dfe86101
       rows:
-        - 'w.lin-yunhui-wutuobang-yundong 573 and 573 n.118: ?'
-        - 'w.luthi-sino-soviet-split 162: 1, 2'
+        - 'w.luthi-sino-soviet-split 162: 3, 4, 2'
+        - 'w.danhui-1959-1973 7–8: 4'
+        - 'w.lin-yunhui-wutuobang-yundong 573 and 573 n.118: 3, 4'
     tags: [name:lu-dingyi, name:hu-qiaomu, name:chen-boda, polity:prc, vis:only:prc]
   - id: cal.1960-03.china-propaganda-3
     when: Mar., early
@@ -46511,7 +46534,7 @@ entries:
     also: [china-foreign, labor]
     c: 'The New South Wales Labor Council holds a warm reception in the evening for Zhao Feng, in Australia at the invitation of the Australian International Women''s Day committee. Zhao brings the Chinese people''s warmest greetings: Australians are friendly, like the Chinese and work for peace. Flo Davies, secretary of the hotel, club and restaurant employees'' union, says workers'' friendship is indispensable to peace and progress and the visit helps build it.'
     n: '"Ao renmin reqing huanying wo fulian daibiao" 澳人民热情欢迎我妇联代表 ("Australians Warmly Welcome Our Women''s Federation Delegate"), [[w.cankao-xiaoxi]], [Apr. 3, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/1/) (NCNA, Sydney, Apr. 1). Names: Zhao Feng, Davies.'
-    tags: [name:zhao-feng-2, name:flo-davies, ok:name-untagged, a:polity:au, a:polity:prc]
+    tags: [name:zhao-feng-2, name:flo-davies, ok:name-untagged, a:polity:au]
     time_range:
       - 1960-03-31T09:00Z
       - 1960-03-31T12:00Z
@@ -46738,6 +46761,14 @@ entries:
     c: Eisenhower wires Khrushchev that he deeply regrets that the substance of their recent correspondence has leaked to the press, though he believed he had taken every precaution. He arranges for the Embassy to send Khrushchev's later letters through the State Department.
     n: '[[w.beschloss-crisis-years]], 319. Made public: [[w.beschloss-crisis-years]] (1991). To check: Eisenhower to Khrushchev, Mar. 19, 1960 (cited by [[w.beschloss-crisis-years]], 319); Kohler to Calhoun, Mar. 22, 1960, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 319). Names: Eisenhower, Khrushchev. Check: the day; the book''s note cites Eisenhower to Khrushchev, Mar. 19. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-03.nepal
+    when: Mar.
+    date: 1960-03
+    thread: nepal
+    also: [china-foreign]
+    c: A Nepalese paper says that, because of the difference in personnel costs, Chinese aid is "more than the aid of other friendly countries" and shows how developed countries should aid the underdeveloped.
+    n: '[[w.danhui-1959-1973]], 215. Check: the paper and the day.'
+    tags: [polity:prc, polity:np, ok:fields-place]
   - id: cal.1960-03.soviet-union-u2-3
     when: Mar.
     date: 1960-03

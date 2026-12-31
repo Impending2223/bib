@@ -1322,8 +1322,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership, comecon, albania]
-    c: The Soviet Union formally notifies Albania 阿尔巴尼亚 that it breaks off diplomatic relations, as the Albanian Embassy telephones Yang Shangkun 杨尚昆 on Dec. 5.{1} By the editors' account, Moscow that month withdraws its whole embassy and trade mission from Albania and demands that all Albania's embassy and trade staff leave the USSR.{2}
-    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.prezidium-tsk-kpss-1954]], III, 989 n.12 (the editors); [[w.luthi-sino-soviet-split]], 208 (the embassies). [[w.ddf-1962]], II, no. 172, 459 n.1. Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Check: the DDF editors give Dec. 10 for the break, and the withdrawal of all Soviet and East European technicians after it, Tirana blaming Comecon integration and the Soviet-American rapprochement. Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
+    c: The Soviet Union formally notifies Albania 阿尔巴尼亚 that it breaks off diplomatic relations, as the Albanian Embassy telephones Yang Shangkun 杨尚昆 on Dec. 5.{1} By the editors' account, Moscow that month withdraws its whole embassy and trade mission from Albania and demands that all Albania's embassy and trade staff leave the USSR.{2} China goes on giving Albania political, economic and military aid.{3}
+    n: '[[w.yang-shangkun-riji]], II, 96 (Dec. 5, 1961; the Albanian Embassy''s word that day: the notice came "yesterday"); [[w.guan-vietnamese-communists-relations-with]], 206 (neither China nor North Vietnam follows suit); [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6. [[w.ddf-1962]], I, no. 3, 6 n.3 (relations broken, dated Dec. 10). [[w.prezidium-tsk-kpss-1954]], III, 989 n.12 (the editors); [[w.luthi-sino-soviet-split]], 208 (the embassies); [[w.danhui-1959-1973]], 51 n.39. [[w.ddf-1962]], II, no. 172, 459 n.1. Check: [[w.akten-zur-auswartigen-politik]], no. 18, 120 n.6, has Firyubin give the notice to the Albanian chargé, Mazi, on Dec. 3. Check: the DDF editors give the day of the break as Dec. 10 ([[w.ddf-1962]], I, no. 3, 6 n.3). Check: the DDF editors give Dec. 10 for the break, and the withdrawal of all Soviet and East European technicians after it, Tirana blaming Comecon integration and the Soviet-American rapprochement. Names: Yang Shangkun. Check: the day: [[w.lengxi-shinian-lunzhan-1956-1966]] gives the break Dec. 3 in Liu Shaoqi''s speech (483) and the Soviet diplomats'' withdrawal Dec. 15 (481), as the calendar cites it under Dec. 21.'
     src:
       c: f64d9f77
       rows:
@@ -1334,7 +1334,41 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
         - 'w.ddf-1962 II, no. 172, 459 n.1: all'
         - 'w.luthi-sino-soviet-split 208: 1, 2'
-    tags: [polity:ussr, name:yang-shangkun, a:polity:ussr, a:polity:al, a:place:moscow]
+    tags: [polity:ussr, name:yang-shangkun, a:polity:ussr, a:polity:al, a:place:moscow, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: f64d9f77
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: 1'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
+            - 'w.luthi-sino-soviet-split 208: 1, 2'
+        theirs:
+          c: 53229c6c
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: 1, 2'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: 1, 2'
+            - 'w.luthi-sino-soviet-split 208: ?'
+            - 'w.danhui-1959-1973 51 n.39: 3'
+        base:
+          c: f64d9f77
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
+            - 'w.luthi-sino-soviet-split 208: ?'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-04.china-leadership-4
     when: Dec. 4
     date: '1961-12-04'
@@ -6558,13 +6592,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, trade-world, china-foreign, china-economy]
-    c: Peking, Xihuating. Zhou Enlai receives for the second time the DPRK government's economic delegation headed by Ri Ju-yon 李周渊.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 327 (Dec. 13, 1961; 中午12时). Made public: 1993. Korean Wikipedia gives 李周渊 as 리주연 (Ri Ju-yon). Names: Zhou Enlai, Ri Ju-yon.'
+    c: Peking, Xihuating.{2} Zhou Enlai receives for the second time the DPRK government's economic delegation headed by Ri Ju-yon 李周渊.{3} The visit is secret; China, in its own straits, tries its best but cannot meet the request for urgent aid.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 327 (Dec. 13, 1961; 中午12时); [[w.danhui-1959-1973]], 151. Made public: 1993. Korean Wikipedia gives 李周渊 as 리주연 (Ri Ju-yon). Names: Zhou Enlai, Ri Ju-yon.'
     src:
-      c: 7a455258
+      c: e5b7fecd
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 327: all'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, a:place:peking, name:ri-ju-yon]
+        - 'w.zhou-enlai-waijiao-huodong 327: 2, 3'
+        - 'w.danhui-1959-1973 151: 3, 4'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, a:place:peking, name:ri-ju-yon, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1961-12-13.china
     when: Dec. 13
@@ -9033,7 +9071,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-zhou-foreign, comecon, albania]
     c: 'Zhou Enlai approves the Center''s telegram, drafted by its Foreign Affairs Group, to Party groups of ministries and local committees on the Soviet Embassy''s leaving Albania and related matters (the Soviet Foreign Ministry communiqué, three Soviet notices and two Albanian notes published in *Renmin ribao* Dec. 15): in contacts abroad not to raise it; if asked, as individuals and by audience, to state a stand for unity and against split, but to give capitalist-country visitors no particular view.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 445 (Dec. 16, 1961). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 445 (Dec. 16, 1961); [[w.danhui-1959-1973]], 51 n.39. Made public: 1997. Names: Zhou Enlai.'
     tags: [polity:prc, polity:al, polity:ussr, name:zhou-enlai, vis:only:prc, a:polity:al]
   - id: cal.1961-12-16.china-leadership-3
     when: Dec. 16–21
@@ -14494,7 +14532,7 @@ entries:
     thread: albania
     also: [china]
     c: Albania and China conclude agreements on economic cooperation.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 125 n.33.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 18, 125 n.33. [[w.danhui-1959-1973]], 51.'
     tags: [a:polity:al, a:polity:prc]
   - id: cal.1961-12-26.israel
     when: Dec. 26
@@ -18109,3 +18147,31 @@ entries:
     c: At the year's end, report after report on the right. Harding College, Searcy, Ark., lends a hundred prints of its films a day to schools, *Communism on the Map* among them; schoolchildren are put through mock Communist takeovers; officials who fluoridate water get night telephone threats. H. L. Hunt's radio program, on 300 stations in 42 States, its host Dan Smoot reporting a plan, under an Alaska mental health act, for "the beginning of the American Siberia."
     n: '[[w.perlstein-before-the-storm]], 152. Names: Hunt, Smoot.'
     tags: [name:h-l-hunt, name:dan-smoot, state:ar, state:tx, ok:fields-place, a:place:alaska, a:place:siberia]
+  - id: cal.1961-12.korea
+    when: Dec., early
+    date: 1961-12
+    at: before 1961-12-01
+    place: pyongyang
+    thread: korea
+    also: [soviet-union, china-polemic]
+    c: The Bulgarian, Polish, Hungarian and East German ambassadors in Pyongyang agree that pro-Chinese influence in the Korean leadership has grown, Kim Il Sung conceding to it, and that Kim, seeing a threat in the Soviet critique of the cult, has turned anti-Soviet and pro-Chinese.
+    n: '[[w.danhui-1959-1973]], 151, 151 n.103. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: Schaefer, "Weathering the Sino-Soviet Conflict," CWIHP Bulletin 14–15, 29 (cited by [[w.danhui-1959-1973]], 151 n.103). Names: Kim Il Sung. Check: the day; the book says "several days later" than Nov. 27.'
+    tags: [name:kim-il-sung, a:place:pyongyang, a:polity:bg, a:polity:pl, a:polity:hu, a:polity:ddr, a:polity:prc, a:polity:ussr]
+  - id: cal.1961-12.soviet-union-5
+    when: Dec., late
+    date: 1961-12
+    at: before 1961-12-21
+    thread: soviet-union
+    also: [korea, foreign-aid]
+    c: 'Moscow takes to economic weapons: it suspends its yearly 100,000 tons of grain to North Korea, the trade talks stall, Pyongyang''s request to be forgiven the cargoes owed for 1961 is refused and overdue goods are asked in the first season; North Korea turns to China.'
+    n: '[[w.danhui-1959-1973]], 151, 151 n.104. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: Chinese Embassy in North Korea, Jan. 9, 1962, and the commercial counselor, Feb. 1, 1962, CFMA, 109-03222-07, 133–36 (cited by [[w.danhui-1959-1973]], 151 n.104).'
+    tags: [polity:ussr, polity:dprk, ok:fields-place, a:place:moscow, a:polity:dprk, a:place:pyongyang, a:polity:prc]
+  - id: cal.1961-12.china-foreign
+    when: Dec.
+    date: 1961-12
+    place: peking
+    thread: china-foreign
+    also: [korea, foreign-aid]
+    c: The Chinese State Council directs that, as North Korea urgently needs 100,000 spindles and there is no reserve, the premier has approved dismantling the equipment of the new textile mills at Handan, Shijiazhuang and Zhengzhou; China, with its own difficulty, cannot meet the Korean needs.
+    n: '[[w.danhui-1959-1973]], 151, 151 nn.105, 106. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: Hebei Provincial Archives, 907–78, 31–33 (cited by [[w.danhui-1959-1973]], 151 n.106). Names: Zhou Enlai. Check: the day; the premier is taken to be Zhou Enlai. Check: the place.'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:polity:dprk, a:place:handan, a:place:shijiazhuang, a:place:zhengzhou, a:polity:prc]
