@@ -8582,3 +8582,11 @@ Points to settle:
 - The July 23, 1960, briefing papers on Cuba and pp. 6-7 of the "Briefing Paper on Cuba" (FRUS 1961-63, X-XII microfiche supp., doc. 281): not identified with any entry.
 - Documents on Disarmament, 1962, I and II, for Rusk's statements of Mar. 15 and 27 and the committee's papers (VII, doc. 153).
 - United States-Vietnam Relations, Book 11, 467-469: NSAM 131 (cal.1962-03-13.defense).
+
+## FRUS documents of notes/frus-reading/1962-03-7.tsv (frus-1962-03-7, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-7-sonnet.md)
+
+### Foreign
+
+- cal.1962-03-12.vietnam: the memorandum of the Diem conversation, RG 84, FRC 67 A 677, 361.1 (not held).
+- cal.1962-03-14.taiwan: Clough's memorandum of both talks, 793.00/3-1462, and despatch 355 (not held).
+- cal.1962-03-15.testing-16: Disto 35, 700.5611/3-1662 (not held).
