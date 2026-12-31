@@ -13763,7 +13763,7 @@ entries:
       '3': '1'
       '4': '2'
       '5': '2'
-    n: '[[w.taubman-khrushchev]], 476; [[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 339. Made public: [[w.taubman-khrushchev]], 476 (2003). Check: a caption in Beschloss dates the visit September; the shoe was Oct. 12. Names: Khrushchev, Gromyko, Troyanovsky, Mazurov, Shevchenko.'
+    n: '[[w.taubman-khrushchev]], 476; [[w.ddf-1960]], II, no. 308, 835 n.1; [[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 339. Made public: [[w.taubman-khrushchev]], 476 (2003). Check: a caption in Beschloss dates the visit September; the shoe was Oct. 12. Names: Khrushchev, Gromyko, Troyanovsky, Mazurov, Shevchenko.'
     src:
       c: 4f1a88d5
       rows:
@@ -13771,12 +13771,6 @@ entries:
         - 'w.beschloss-mayday plates after 174: 4, 5'
         - 'w.beschloss-mayday 339: 4, 6'
     tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:o-a-troyanovsky, name:mazurov-kirill-t, name:arkady-shevchenko, ok:fields-place]
-    conflict:
-      - field: n
-        ours: '[[w.taubman-khrushchev]], 476; [[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 339. Made public: [[w.taubman-khrushchev]], 476 (2003). Check: a caption in Beschloss dates the visit September; the shoe was Oct. 12. Names: Khrushchev, Gromyko, Troyanovsky, Mazurov, Shevchenko.'
-        theirs: '[[w.taubman-khrushchev]], 476; [[w.ddf-1960]], II, no. 308, 835 n.1. Made public: [[w.taubman-khrushchev]], 476 (2003). Names: Khrushchev, Gromyko, Troyanovsky, Mazurov, Shevchenko.'
-        base: '[[w.taubman-khrushchev]], 476. Made public: [[w.taubman-khrushchev]], 476 (2003). Names: Khrushchev, Gromyko, Troyanovsky, Mazurov, Shevchenko.'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-12.soviet-union-un-2
     when: Oct. 12, evening
     date: '1960-10-12'
@@ -20325,30 +20319,12 @@ entries:
     c: Brussels. The Council of Ministers of the EEC takes decisions to the same effect, and provides that the new states may deal directly, on an equal footing, with the European institutions.{1} It envisages adapting the system of association to the changed political conditions by a transitional arrangement.{2} The status quo stands for the associated states until the five-year convention ends, and the African states are to be directly represented at Brussels.{3}
     n: '[[w.ddf-1960]], I, no. 84, 202 n.1 (the editors). [[w.aapd-1961]], no. 135, 598 n.2. [[w.ddf-1960]], II, no. 193, 555.'
     src:
-      c: 8c53403d
+      c: 5bda5a96
       rows:
         - 'w.ddf-1960 I, no. 84, 202 n.1: 1'
         - 'w.aapd-1961 no. 135, 598 n.2: 2'
+        - 'w.ddf-1960 II, no. 193, 555: 3'
     tags: [a:place:brussels]
-    conflict:
-      - field: src
-        ours:
-          c: 8c53403d
-          rows:
-            - 'w.ddf-1960 I, no. 84, 202 n.1: 1'
-            - 'w.aapd-1961 no. 135, 598 n.2: 2'
-        theirs:
-          c: 5bda5a96
-          rows:
-            - 'w.aapd-1961 no. 135, 598 n.2: 2'
-            - 'w.ddf-1960 II, no. 193, 555: 3'
-            - 'w.ddf-1960 I, no. 84, 202 n.1: 1'
-        base:
-          c: 8c53403d
-          rows:
-            - 'w.ddf-1960 I, no. 84, 202 n.1: ?'
-            - 'w.aapd-1961 no. 135, 598 n.2: 2'
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-17.europe-and-the-alliance-5
     when: Oct. 17
     date: '1960-10-17'
@@ -22979,51 +22955,19 @@ entries:
     date: '1960-10-19'
     place: havana
     thread: cuba
-    c: Cuba enacts the Urban Reform Law. The law has the state build housing let at rents set by the tenant's wages.
+    c: Cuba enacts the Urban Reform Law.{1} The law has the state build housing let at rents set by the tenant's wages.{2}
     cuts:
       -
         - 33
         - '1'
-    n: '[FRUS 1958–60, VI, doc. 594](https://history.state.gov/historicaldocuments/frus1958-60v06/d594) ¶5 ("the recent Urban Reform Law"). [[w.schoultz-that-infernal-little-cuban]], 137. Made public: FRUS 1958–60, VI (1991). Check: the day.'
+    n: '[FRUS 1958–60, VI, doc. 594](https://history.state.gov/historicaldocuments/frus1958-60v06/d594) ¶5 ("the recent Urban Reform Law"). [[w.ddf-1960]], II, no. 251, 692 n.1. [[w.schoultz-that-infernal-little-cuban]], 137. Made public: FRUS 1958–60, VI (1991). Check: the day. Check: the French volume''s note dates the law Oct. 15.'
     src:
-      c: 88166cad
+      c: 6526f3dd
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d594: 1'
         - 'w.schoultz-that-infernal-little-cuban 137: 1'
+        - 'w.ddf-1960 II, no. 251, 692 n.1: 2'
     tags: [a:polity:cu]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 33
-            - '1'
-        theirs:
-          -
-            - 33
-            - '1'
-          -
-            - 109
-            - '2'
-        base: null
-        from: git merge lists/cal/196010.yaml
-      - field: n
-        ours: '[FRUS 1958–60, VI, doc. 594](https://history.state.gov/historicaldocuments/frus1958-60v06/d594) ¶5 ("the recent Urban Reform Law"). [[w.schoultz-that-infernal-little-cuban]], 137. Made public: FRUS 1958–60, VI (1991). Check: the day.'
-        theirs: '[FRUS 1958–60, VI, doc. 594](https://history.state.gov/historicaldocuments/frus1958-60v06/d594) ¶5 ("the recent Urban Reform Law"). [[w.ddf-1960]], II, no. 251, 692 n.1. Made public: FRUS 1958–60, VI (1991). Check: the day. Check: the French volume''s note dates the law Oct. 15.'
-        base: '[FRUS 1958–60, VI, doc. 594](https://history.state.gov/historicaldocuments/frus1958-60v06/d594) ¶5 ("the recent Urban Reform Law"). Made public: FRUS 1958–60, VI (1991). Check: the day.'
-        from: git merge lists/cal/196010.yaml
-      - field: src
-        ours:
-          c: 88166cad
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d594: 1'
-            - 'w.schoultz-that-infernal-little-cuban 137: 1'
-        theirs:
-          c: 6526f3dd
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d594: 1'
-            - 'w.ddf-1960 II, no. 251, 692 n.1: 2'
-        base: null
-        from: git merge lists/cal/196010.yaml
   - id: cal.1960-10-19.cuba-11
     when: By Oct. 19
     date: '1960-10-19'
@@ -33656,7 +33600,7 @@ entries:
     thread: africa-algeria-morocco
     also: [united-nations, france]
     c: Couve de Murville, at luncheon in Paris with Houghton and Bohlen, outlines French intentions for settling the Algerian question if the expected Afro-Asian resolution for a U.N. referendum is defeated, and the procedures for the U.N. debate. By Couve's account Bohlen confirms that Herter agrees to support the action they considered together.{1} By a French telegram of Oct. 29, Bohlen said the United States was ready to vote without amendment for a draft French diplomacy had given it, agreed that the chief Community states should be among the sponsors, and wished Bérard and the American representative to concert on likely amendments; Paris would accept some change of wording but no addition giving the United Nations power to intervene in organizing the referendum.{2}
-    n: '[FRUS 1958–60, XIII, doc. 316](https://history.state.gov/historicaldocuments/frus1958-60v13/d316) and n.2 (no record of the talk found); [FRUS 1958–60, XIII, doc. 317](https://history.state.gov/historicaldocuments/frus1958-60v13/d317). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-09-16.africa-algeria-morocco]]. Names: Couve de Murville, Houghton, Bohlen, Herter.'
+    n: '[FRUS 1958–60, XIII, doc. 316](https://history.state.gov/historicaldocuments/frus1958-60v13/d316) and n.2 (no record of the talk found); [FRUS 1958–60, XIII, doc. 317](https://history.state.gov/historicaldocuments/frus1958-60v13/d317). Made public: FRUS 1958–60, XIII (1992). [[w.ddf-1960]], II, no. 203, 575 n.3. See [[cal.1960-09-16.africa-algeria-morocco]]. Names: Couve de Murville, Houghton, Bohlen, Herter, Bérard.'
     src:
       c: 9249be5f
       rows:
@@ -33664,12 +33608,6 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v13/d317: 1'
         - 'w.ddf-1960 II, no. 203, 575 n.3: 2'
     tags: [name:bohlen-charles-e, name:couve-de-murville-maurice, name:herter-christian-a, name:houghton-amory, a:place:paris, a:polity:dz, name:berard-armand, a:polity:us]
-    conflict:
-      - field: n
-        ours: '[FRUS 1958–60, XIII, doc. 316](https://history.state.gov/historicaldocuments/frus1958-60v13/d316) and n.2 (no record of the talk found); [FRUS 1958–60, XIII, doc. 317](https://history.state.gov/historicaldocuments/frus1958-60v13/d317). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-09-16.africa-algeria-morocco]]. Names: Couve de Murville, Houghton, Bohlen, Herter.'
-        theirs: '[FRUS 1958–60, XIII, doc. 316](https://history.state.gov/historicaldocuments/frus1958-60v13/d316) and n.2 (no record of the talk found); [FRUS 1958–60, XIII, doc. 317](https://history.state.gov/historicaldocuments/frus1958-60v13/d317) (Couve de Murville to Herter, Nov. 5). [[w.ddf-1960]], II, no. 203, 575 n.3. Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-09-16.africa-algeria-morocco]]. Names: Couve de Murville, Houghton, Bohlen, Herter, Bérard.'
-        base: '[FRUS 1958–60, XIII, doc. 316](https://history.state.gov/historicaldocuments/frus1958-60v13/d316) and n.2 (no record of the talk found); [FRUS 1958–60, XIII, doc. 317](https://history.state.gov/historicaldocuments/frus1958-60v13/d317) (Couve de Murville to Herter, Nov. 5). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-09-16.africa-algeria-morocco]]. Names: Couve de Murville, Houghton, Bohlen, Herter.'
-        from: git merge lists/cal/196010.yaml
     time_range:
       - 1960-10-27T11:00Z
       - 1960-10-27T14:00Z
