@@ -8690,3 +8690,20 @@ Points to settle:
 - DDF 1961, I, 652 n.: the editors say Wang Bingnan was charged with Sino-American talks "begun in May 1961 at Geneva" and to go on at Warsaw; this looks wrong.
 - DDF 1961, I: the volume's index of persons calls Antal Apró a Romanian vice-president; the text (650) puts him at the head of a Hungarian mission.
 - Unread and worth having: the Europe direction's Berlin note of May 15, 1961, and Geneva telegrams 125-140 on the Boun Oum representation.
+
+## Documents diplomatiques français, 1960, II, nos. 299-308 (ddf-1960-2q, merged Dec. 31, 2026; notes/book-checks/ddf-1960-2q-sonnet.md)
+
+- Foreign: S.D.E.C.E. note D 1445/N of Sept. 29, 1961, the Guinean ambassador's report on the delegations at the fifteenth Assembly and his suggestions for the sixteenth (p. 836 n.1; cal.1960-12.africa-2): unread; registered among the witnesses.
+- Foreign: unread records on the African delegations, Marcel Beaux's note of Nov. 29 (p. 841 n.1) and the note of July 28 from the presidency of the Community (p. 843 n.1).
+- Foreign: the Africa-Levant note of Dec. 14 (Limairac) on the Congo and Brussels telegrams 1764-1769 of Dec. 19 (p. 826 n.3): unread.
+
+## Documents diplomatiques français, 1961, I, nos. 268-285 (ddf-1961-1n, merged Dec. 31, 2026; notes/book-checks/ddf-1961-1n-sonnet.md)
+
+### Foreign
+
+- cal.1961-06-05.berlin-and-vienna-4: who briefed Adenauer on June 5, Kohler or Thompson; AAPD 1961, no. 156.
+- cal.1961-06-10.berlin-and-vienna: 763 n.3 has Moscow release the two aides-mémoire June 11; the entry's sources differ (June 10, 11); look in Pravda.
+- DDF no. 277 dates Brussels telegrams 733–739 June 6, no. 281 June 7 (750 n.2, 760 n.2).
+- 755 prints "Colin Clarke"; the economist is Colin Clark.
+- 745 prints "Levam" (Leuam Insisiengmay) and both "Nhouy Abbay" and "Abhay".
+- 730: Rusk dates Khrushchev's holy-war words to a speech of Jan. 3; the Moscow series has one of Jan. 2 without Algeria (730 n.1).
