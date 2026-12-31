@@ -715,8 +715,11 @@ entries:
     when: Dec. 2
     date: '1961-12-02'
     thread: cuba
-    c: 'Castro declares himself a Marxist-Leninist.{1} The speech, to the Cuban people: "I am a Marxist-Leninist and I will continue to be a Marxist-Leninist until the last day of my life." The New York Times prints a translation on Dec. 3.{2} Castro ordains "a Marxist-Leninist program" for Cuba, "adjusted to the precise objective conditions of our country." Eisenhower writes a friend that the speech gave the United States "a definite opportunity to intervene," linking Castro with the Kremlin, and that it seemed strange there was no reaction.{3}'
-    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist); [[w.ddf-1962]], II, no. 156, 427. [[w.beschloss-crisis-years]], 374. Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. Check: Beschloss''s note dates Eisenhower''s letter, to Charles Percy, Nov. 23, 1962. See [[cal.1961-04-15.cuba]]. Names: Castro, Eisenhower.'
+    c: 'Castro declares himself a Marxist-Leninist.{1} The speech, to the Cuban people: "I am a Marxist-Leninist and I will continue to be a Marxist-Leninist until the last day of my life."{4} The New York Times prints a translation on Dec. 3.{5} Castro ordains "a Marxist-Leninist program" for Cuba, "adjusted to the precise objective conditions of our country." Eisenhower writes a friend that the speech gave the United States "a definite opportunity to intervene," linking Castro with the Kremlin, and that it seemed strange there was no reaction.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: '[FRUS 1961–63, X, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v10/d279) (editorial note, dating it Dec. 1). [FRUS 1961–63, XII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v12/d122). [[w.fursenko-one-hell-of-a]], 151; [[w.friedman-shadow-cold-war]], 61 (in December Castro calls himself a Marxist-Leninist); [[w.ddf-1962]], II, no. 156, 427. [[w.beschloss-crisis-years]], 374; [[w.schoultz-that-infernal-little-cuban]], 174. Check: Fursenko and Naftali date the declaration Dec. 1, 1961 ([[w.fursenko-one-hell-of-a]], 151). Check: FRUS 1961–63, X, doc. 279 dates the speech Dec. 1. Check: Beschloss''s note dates Eisenhower''s letter, to Charles Percy, Nov. 23, 1962. See [[cal.1961-04-15.cuba]]. Names: Castro, Eisenhower.'
     src:
       c: c8a828ab
       rows:
@@ -727,6 +730,37 @@ entries:
         - 'w.ddf-1962 II, no. 156, 427: 1, 2'
         - 'w.beschloss-crisis-years 374: 3'
     tags: [name:castro-fidel, name:eisenhower-dwight-d, a:polity:cu, a:polity:us]
+    conflict:
+      - field: src
+        ours:
+          c: c8a828ab
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
+            - 'w.fursenko-one-hell-of-a 151: 1'
+            - 'w.friedman-shadow-cold-war 61: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
+            - 'w.ddf-1962 II, no. 156, 427: 1, 2'
+            - 'w.beschloss-crisis-years 374: 3'
+        theirs:
+          c: c8a828ab
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
+            - 'w.fursenko-one-hell-of-a 151: 1'
+            - 'w.friedman-shadow-cold-war 61: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 4, 5'
+            - 'w.ddf-1962 II, no. 156, 427: 1, 4, 5'
+            - 'w.beschloss-crisis-years 374: 3'
+            - 'w.schoultz-that-infernal-little-cuban 174: 4'
+        base:
+          c: c8a828ab
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d122: 1'
+            - 'w.fursenko-one-hell-of-a 151: 1'
+            - 'w.friedman-shadow-cold-war 61: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d279: 2'
+            - 'w.ddf-1962 II, no. 156, 427: 1, 2'
+            - 'w.beschloss-crisis-years 374: 3'
+        from: git merge lists/cal/196112.yaml
     variants:
       - field: date
         value: '1961-12-01'
@@ -3269,8 +3303,16 @@ entries:
     date: '1961-12-07'
     place: washington
     thread: cuba
-    c: 'Lansdale to Taylor, Johnson, Gilpatric and McCone, as the NSC 5412 group, on the Cuba project: the President''s memorandum of Nov. 30, read to the Special Group at its last meeting, sets all available assets to helping Cubans overthrow the Communist regime, by a popular movement from within, for a free Cuba, with a U.S.-built nucleus inside and support from other hemisphere nations. A working group under Lansdale, for now for Defense, with State, Defense and CIA representatives, the FBI and USIA as needed, has turned the effort from unintegrated harassment to building that movement.'
-    n: '[FRUS 1961–63, X, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v10/d281) (Top Secret; Eyes Only). Made public: FRUS 1961–63, X (1997). See [[cal.1961-11-30.cuba]]. Names: Lansdale, Taylor, Johnson, Gilpatric, McCone, Kennedy.'
+    c: 'Lansdale to Taylor, Johnson, Gilpatric and McCone, as the NSC 5412 group, on the Cuba project: the President''s memorandum of Nov. 30, read to the Special Group at its last meeting, sets all available assets to helping Cubans overthrow the Communist regime, by a popular movement from within, for a free Cuba, with a U.S.-built nucleus inside and support from other hemisphere nations.{2} A working group under Lansdale, for now for Defense, with State, Defense and CIA representatives, the FBI and USIA as needed, has turned the effort from unintegrated harassment to building that movement.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, X, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v10/d281) (Top Secret; Eyes Only). [[w.schoultz-that-infernal-little-cuban]], 177. Made public: FRUS 1961–63, X (1997). See [[cal.1961-11-30.cuba]]. Names: Lansdale, Taylor, Johnson, Gilpatric, McCone, Kennedy.'
+    src:
+      c: c32bc02c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d281: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 177: 2'
     tags: [name:lansdale-edward-g, name:taylor-maxwell, name:johnson-u-alexis, name:gilpatric-roswell-l, name:mccone-john-a, name:kennedy-john-f, a:polity:cu]
   - id: cal.1961-12-07.cuba-7
     when: Dec. 7
@@ -3295,8 +3337,18 @@ entries:
     place: washington
     thread: cuba
     part_of: cal.1961-12-07.cuba-2
-    c: 'Lansdale on bold actions the project team is working out for CIA: the Church to bring Cuban women into undermining the control system and the economic program; the underworld in Cuban cities against the Communist apparatus, perhaps through American links to it, the FBI''s cooperation imperative; labor, students and other groups, mostly from other OAS countries with Latin American case officers; strong Cuban personalities proposing a military overthrow assessed for a role.'
-    n: '[FRUS 1961–63, X, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v10/d281) (items 1–4). Made public: FRUS 1961–63, X (1997). Names: Lansdale.'
+    c: 'Lansdale on bold actions the project team is working out for CIA: the Church to bring Cuban women into undermining the control system and the economic program;{2} the underworld in Cuban cities against the Communist apparatus, perhaps through American links to it, the FBI''s cooperation imperative;{4} labor, students and other groups, mostly from other OAS countries with Latin American case officers; strong Cuban personalities proposing a military overthrow assessed for a role.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[FRUS 1961–63, X, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v10/d281) (items 1–4). [[w.schoultz-that-infernal-little-cuban]], 177. Made public: FRUS 1961–63, X (1997). Names: Lansdale.'
+    src:
+      c: ccc02c54
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d281: 2, 4, 5'
+        - 'w.schoultz-that-infernal-little-cuban 177: 2, 4'
     tags: [name:lansdale-edward-g, a:polity:cu]
   - id: cal.1961-12-07.cuba-5
     when: Dec. 7
@@ -9373,8 +9425,19 @@ entries:
     follows:
       - cal.1961-12-16.cuba-2
     part_of: cal.1961-12-16.latin-america-venezuela
-    c: 'Betancourt: Venezuela would back strong action, perhaps by stages, as with the Dominican Republic, whose San José sanctions helped bring Trujillo down; unilateral U.S. action would be very harmful. Castro''s days are numbered: he has broken with most OAS members; the resistance must be backed, as Venezuela does; Cubans have known freedom, Russians not. Kennedy: Cuba''s police make revolt hard; action only hemisphere-wide; Castro has shown himself a Communist, and would be easier to act against once he refused. Betancourt agrees wholly.'
-    n: '[FRUS 1961–63, XII, doc. 124](https://history.state.gov/historicaldocuments/frus1961-63v12/d124). Made public: FRUS 1961–63, XII (1996). Names: Betancourt, Castro, Kennedy, Trujillo.'
+    c: 'Betancourt: Venezuela would back strong action, perhaps by stages, as with the Dominican Republic, whose San José sanctions helped bring Trujillo down;{2} unilateral U.S. action would be very harmful.{4} Castro''s days are numbered: he has broken with most OAS members; the resistance must be backed, as Venezuela does; Cubans have known freedom, Russians not. Kennedy: Cuba''s police make revolt hard; action only hemisphere-wide; Castro has shown himself a Communist, and would be easier to act against once he refused. Betancourt agrees wholly.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[FRUS 1961–63, XII, doc. 124](https://history.state.gov/historicaldocuments/frus1961-63v12/d124). [[w.schoultz-that-infernal-little-cuban]], 174; [[w.schoultz-that-infernal-little-cuban]], 203. Made public: FRUS 1961–63, XII (1996). Names: Betancourt, Castro, Kennedy, Trujillo.'
+    src:
+      c: 55c5e4c1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d124: 2, 4, 5'
+        - 'w.schoultz-that-infernal-little-cuban 174: 2'
+        - 'w.schoultz-that-infernal-little-cuban 203: 4'
     tags: [name:betancourt-romulo, name:castro-ruz-fidel, name:kennedy-john-f, name:trujillo-rafael, a:polity:ve, a:polity:do, a:place:san-jose-cr, a:polity:cu, a:polity:ussr]
     time_range:
       - 1961-12-16T21:45Z
@@ -14625,6 +14688,14 @@ entries:
     c: FBI officials re-authorize the mail-opening Survey No. 2 in New York.
     n: '[[w.sen-church-final-report-book-iii]], 656. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI headquarters to New York Field Office, memorandum, Dec. 26, 1961 (cited by [[w.sen-church-final-report-book-iii]], 656 n.468).'
     tags: [a:place:new-york-city]
+  - id: cal.1961-12-26.cuba
+    when: Dec. 26
+    date: '1961-12-26'
+    thread: cuba
+    also: [latin-america-argentina]
+    c: State seeks Argentina's help with the meeting, to balance Brazil, without success.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 174. Made public: FRUS 1961–63, XII (1996). To check: Department of State to Embassy Argentina, Dec. 26, 1961, FRUS 1961–63, XII, 278 (cited by [[w.schoultz-that-infernal-little-cuban]], 174 n.13).'
+    tags: [a:polity:ar, a:polity:br, a:polity:cu]
   - id: cal.1961-12-27.china-leadership
     when: Dec. 27
     date: '1961-12-27'
@@ -15013,8 +15084,16 @@ entries:
     follows:
       - cal.1961-12-27.intelligence-4
     part_of: cal.1961-12-27.intelligence
-    c: 'McCone repeats to Robert Kennedy the Dec. 21 statement to the Special Group: the CIA preparing actions for Lansdale within Lansdale''s policy guidance; McCone and Helms stress how hard it is to build internal resistance to a well-armed regime with a security police. Of 27 or 28 agents in Cuba only 12 are in touch, rarely; a team of seven infiltrated Dec. 19 was caught, two of them shown in a television "confession show" on Dec. 23.'
-    n: '[FRUS 1961–63, X, doc. 285](https://history.state.gov/historicaldocuments/frus1961-63v10/d285) (para. 5). Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-12-27.intelligence-4]], the order of the matter in FRUS 1961–63, XXV, doc. 95. To check: the memorandum attached to the minutes of the Dec. 21 Special Group meeting, not found (cited by FRUS 1961–63, X, doc. 285 n.1). See [[cal.1961-12-27.intelligence]]. Names: McCone, Robert Kennedy, Helms, Lansdale.'
+    c: 'McCone repeats to Robert Kennedy the Dec. 21 statement to the Special Group: the CIA preparing actions for Lansdale within Lansdale''s policy guidance; McCone and Helms stress how hard it is to build internal resistance to a well-armed regime with a security police.{2} Of 27 or 28 agents in Cuba only 12 are in touch, rarely; a team of seven infiltrated Dec. 19 was caught, two of them shown in a television "confession show" on Dec. 23.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, X, doc. 285](https://history.state.gov/historicaldocuments/frus1961-63v10/d285) (para. 5). [[w.schoultz-that-infernal-little-cuban]], 177. Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-12-27.intelligence-4]], the order of the matter in FRUS 1961–63, XXV, doc. 95. To check: the memorandum attached to the minutes of the Dec. 21 Special Group meeting, not found (cited by FRUS 1961–63, X, doc. 285 n.1). See [[cal.1961-12-27.intelligence]]. Names: McCone, Robert Kennedy, Helms, Lansdale.'
+    src:
+      c: caa84079
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d285: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 177: 3'
     tags: [name:mccone-john-a, name:kennedy-robert-f, name:helms-richard, name:lansdale-edward-g, a:polity:cu]
     time_zone: America/New_York
   - id: cal.1961-12-27.britain
@@ -18114,6 +18193,15 @@ entries:
     c: At the year's end, report after report on the right. Harding College, Searcy, Ark., lends a hundred prints of its films a day to schools, *Communism on the Map* among them; schoolchildren are put through mock Communist takeovers; officials who fluoridate water get night telephone threats. H. L. Hunt's radio program, on 300 stations in 42 States, its host Dan Smoot reporting a plan, under an Alaska mental health act, for "the beginning of the American Siberia."
     n: '[[w.perlstein-before-the-storm]], 152. Names: Hunt, Smoot.'
     tags: [name:h-l-hunt, name:dan-smoot, state:ar, state:tx, ok:fields-place, a:place:alaska, a:place:siberia]
+  - id: cal.1961-12.cuba-5
+    when: Dec.
+    date: 1961-12
+    at: after 1961-12-02
+    thread: cuba
+    also: [latin-america-colombia]
+    c: Lleras Camargo turns Washington's probe within hours into Colombia's formal request for a meeting of consultation under Article 6 of the Rio Treaty; the OAS Council at once schedules it for Jan. 22 at Punta del Este.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 174. Check: the day of the request and of the Council vote. Names: Lleras Camargo.'
+    tags: [name:lleras-camargo-alberto, a:place:washington, a:polity:co, a:place:punta-del-este, a:polity:cu]
   - id: cal.1961-12.korea
     when: Dec., early
     date: 1961-12

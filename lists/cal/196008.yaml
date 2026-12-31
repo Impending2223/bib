@@ -3381,6 +3381,13 @@ entries:
     c: The French embassy in London telegraphs on a possible union of the Congo, Ghana and Guinea.
     n: '[[w.ddf-1960]], II, no. 77, 223 n.1 (the editors: a London telegram of Aug. 3, not printed). Made public: [[w.ddf-1960]] (1996).'
     tags: [a:place:london, a:polity:zr, a:polity:gh, a:polity:gn, a:polity:fr]
+  - id: cal.1960-08-03.cuba-2
+    when: Aug. 3
+    date: '1960-08-03'
+    thread: cuba
+    c: Nelson Rockefeller advises Herter by telephone to allow a longer break at San José for Latin Americans' speeches and to make one on their hopes, sending suggested words, "warm and human," that may sound corny.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 130. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Herter, memorandum of telephone conversation with Rockefeller, Aug. 3, 1960, Eisenhower Library, Herter Papers (cited by [[w.schoultz-that-infernal-little-cuban]], 130 n.66). Names: Rockefeller, Herter.'
+    tags: [ok:fields-place, name:rockefeller-nelson, name:herter-christian-a, a:place:san-jose-cr, a:polity:cu]
   - id: cal.1960-08-03.china-foreign
     when: Aug. 3
     date: '1960-08-03'
@@ -3659,9 +3666,24 @@ entries:
     place: washington
     thread: cuba
     also: [latin-america]
-    c: 'Herter to Gates, answering his letter of July 26 on Cuba: no difference in objectives; State has worked for months on plans for most of the further steps Gates listed, but timing matters, and the Foreign Ministers'' meeting at San José, with the support it may bring, argues for delaying further economic measures. He sends the Historical Division''s study of the Guantánamo base as an example of the preparation under way.'
+    c: 'Herter to Gates, answering his letter of July 26 on Cuba: no difference in objectives;{2} State has worked for months on plans for most of the further steps Gates listed, but timing matters, and the Foreign Ministers'' meeting at San José, with the support it may bring, argues for delaying further economic measures.{3} He sends the Historical Division''s study of the Guantánamo base as an example of the preparation under way.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1958–60, VI, doc. 572](https://history.state.gov/historicaldocuments/frus1958-60v06/d572) (drafted by Stevenson and Wieland, cleared with Martin and Merchant). See [[cal.1960-07-26.cuba]]. Names: Herter, Gates.'
+    src:
+      c: 5b186afa
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d572: 2, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 127: 3'
     tags: [name:herter-christian-a, name:gates-thomas-s-jr, a:polity:cu, a:place:san-jose-cr, a:place:guantanamo]
+    conflict:
+      - field: n
+        ours: '[FRUS 1958–60, VI, doc. 572](https://history.state.gov/historicaldocuments/frus1958-60v06/d572) (drafted by Stevenson and Wieland, cleared with Martin and Merchant). See [[cal.1960-07-26.cuba]]. Names: Herter, Gates.'
+        theirs: '[FRUS 1958–60, VI, doc. 572](https://history.state.gov/historicaldocuments/frus1958-60v06/d572) (letter, drafted by Stevenson and Wieland, cleared with Martin and Merchant). [[w.schoultz-that-infernal-little-cuban]], 127. See [[cal.1960-07-26.cuba]]. Names: Herter, Gates.'
+        base: '[FRUS 1958–60, VI, doc. 572](https://history.state.gov/historicaldocuments/frus1958-60v06/d572) (letter, drafted by Stevenson and Wieland, cleared with Martin and Merchant). See [[cal.1960-07-26.cuba]]. Names: Herter, Gates.'
+        from: git merge lists/cal/196008.yaml
   - id: cal.1960-08-04.latin-america-3
     when: By Aug. 4
     date: '1960-08-04'
@@ -4420,7 +4442,7 @@ entries:
     thread: cuba
     also: [sugar]
     c: 'Castro, under Law 851, nationalizes 26 American companies: 36 sugar mills, the oil refineries, the electric and telephone companies.{1} By the book''s count, most major American businesses, worth over $600 million, are taken.{2}'
-    n: 'FRUS 1958–60, VI, docs. [570](https://history.state.gov/historicaldocuments/frus1958-60v06/d570) (Bonsal, Aug. 2), [571](https://history.state.gov/historicaldocuments/frus1958-60v06/d571) (the Mexican offer of good offices, Aug. 3). Check the counts. [[w.beschloss-crisis-years]], 23; [[w.beschloss-crisis-years]], 97; [[w.leogrande-back-channel-to-cuba]], 37. To check: [[w.morley-imperial-state-and-revolution]]. See [[cal.1960-07-06.cuba]]. Names: Castro.'
+    n: 'FRUS 1958–60, VI, docs. [570](https://history.state.gov/historicaldocuments/frus1958-60v06/d570) (Bonsal, Aug. 2), [571](https://history.state.gov/historicaldocuments/frus1958-60v06/d571) (the Mexican offer of good offices, Aug. 3). Check the counts. [[w.beschloss-crisis-years]], 23; [[w.beschloss-crisis-years]], 97; [[w.leogrande-back-channel-to-cuba]], 37; [[w.schoultz-that-infernal-little-cuban]], 125. Check: Schoultz (125) counts 28 companies. To check: [[w.morley-imperial-state-and-revolution]]. See [[cal.1960-07-06.cuba]]. Names: Castro.'
     src:
       c: 83b6cba9
       rows:
@@ -4428,6 +4450,7 @@ entries:
         - 'w.beschloss-crisis-years 23: 1'
         - 'w.beschloss-crisis-years 97: 1'
         - 'w.leogrande-back-channel-to-cuba 37: 2'
+        - 'w.schoultz-that-infernal-little-cuban 125: 1'
     tags: [name:castro-fidel]
   - id: cal.1960-08-06.republican-party
     when: Aug. 6
@@ -5487,8 +5510,20 @@ entries:
       - london
     thread: cuba
     also: [britain]
-    c: 'Eisenhower to Macmillan, answering his letter on Cuba: they agree Castro''s regime is committed against their interests and only its replacement will do. The liberal middle class has deserted him, and police control and terror have cowed the rest; opposition leaders say time works for Castro, but Eisenhower doubts it in the short run, his satellite bid having alarmed the hemisphere. After the San José meeting of Aug. 16, more economic measures; the United States has discouraged tanker charters and shipments of spare parts and catalysts, so the refinery seizures may hurt. The seizure of most remaining American investment, Shell spared, shows his intent; aid to Latin America will rise.'
-    n: '[FRUS 1958–60, VI, doc. 573](https://history.state.gov/historicaldocuments/frus1958-60v06/d573) (Eisenhower Library, Whitman File, International File; "Presidential Handling"; transmitted to London in telegram 879; the State draft, with the President''s handwritten changes, under Merchant''s memorandum of Aug. 6, n.1). [[w.gellman-president-and-the-apprentice]], 549 (the economic measures; the last correspondence on Cuba). Made public: FRUS 1958–60, VI (1991). Check: Gellman, 549, has this the last correspondence between Eisenhower and Macmillan on Cuba. To check: [[w.horne-macmillan-1957-1986]] (cited by [[w.gellman-president-and-the-apprentice]], 549 n.23). See [[cal.1960-08-06.cuba]], [[cal.1960-08-07.cuba]]. Names: Eisenhower, Macmillan, Castro.'
+    c: 'Eisenhower to Macmillan, answering his letter on Cuba: they agree Castro''s regime is committed against their interests and only its replacement will do.{2} The liberal middle class has deserted him, and police control and terror have cowed the rest; opposition leaders say time works for Castro, but Eisenhower doubts it in the short run, his satellite bid having alarmed the hemisphere.{4} After the San José meeting of Aug. 16, more economic measures;{5} the United States has discouraged tanker charters and shipments of spare parts and catalysts, so the refinery seizures may hurt. The seizure of most remaining American investment, Shell spared, shows his intent; aid to Latin America will rise.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
+    n: '[FRUS 1958–60, VI, doc. 573](https://history.state.gov/historicaldocuments/frus1958-60v06/d573) (Eisenhower Library, Whitman File, International File; "Presidential Handling"; transmitted to London in telegram 879; the State draft, with the President''s handwritten changes, under Merchant''s memorandum of Aug. 6, n.1). [[w.gellman-president-and-the-apprentice]], 549 (the economic measures; the last correspondence on Cuba); [[w.schoultz-that-infernal-little-cuban]], 145. Made public: FRUS 1958–60, VI (1991). Check: Gellman, 549, has this the last correspondence between Eisenhower and Macmillan on Cuba. To check: [[w.horne-macmillan-1957-1986]] (cited by [[w.gellman-president-and-the-apprentice]], 549 n.23). See [[cal.1960-08-06.cuba]], [[cal.1960-08-07.cuba]]. Names: Eisenhower, Macmillan, Castro.'
+    src:
+      c: 588fba50
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d573: 2, 4, 5, 6'
+        - 'w.schoultz-that-infernal-little-cuban 145: 2'
+        - 'w.gellman-president-and-the-apprentice 549: 5'
     tags: [name:eisenhower-dwight-d, name:macmillan-harold, name:castro-fidel, a:polity:cu, a:place:san-jose-cr, a:polity:us]
   - id: cal.1960-08-08.latin-america-dominican-republic
     when: Aug. 8
@@ -8528,6 +8563,13 @@ entries:
     c: By this day, the Soviet chargé, talking with Jean Laloy, director of European affairs at the Quai d'Orsay, acknowledges with caution that the USSR and China differ, blaming the United States and the West.
     n: '[[w.ddf-1960]], II, no. 147, 411 n.3. Made public: [[w.ddf-1960]] (1996). To check: telegrams 4033–4034 of Aug. 11 (cited by [[w.ddf-1960]], II, 411 n.3; not printed). Names: Laloy. Check: the day and the place of the talk.'
     tags: [name:jean-laloy, a:polity:prc, a:polity:us, a:polity:ussr]
+  - id: cal.1960-08-11.cuba-4
+    when: Aug. 11
+    date: '1960-08-11'
+    thread: cuba
+    c: Irving H. Miller, general manager of the Miami-based Dixie Export Company, whose $200,000 stock in Havana was confiscated, writes Eisenhower that State gives losers only press releases, "far from consoling" and no sign of action worthy of the strongest nation on earth.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 118. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Miller to Eisenhower, Aug. 11, 1960, Eisenhower Library, Official File 169 (cited by [[w.schoultz-that-infernal-little-cuban]], 118 n.29). Names: Miller, Eisenhower.'
+    tags: [ok:fields-place, name:irving-miller, name:eisenhower-dwight-d, a:place:havana]
   - id: cal.1960-08-12.congo
     when: Aug. 12
     date: '1960-08-12'
@@ -11907,8 +11949,20 @@ entries:
     follows:
       - cal.1960-08-16.foreign-aid
     part_of: cal.1960-08-16.congress
-    c: 'Bridges wants an amendment citing the Monroe Doctrine, Dirksen one denying military aid to Cuba; Saltonstall thinks Bridges''s would pass unless State resisted. Eisenhower: the Doctrine does not apply until Cuba becomes Moscow''s vassal; the neighbors resist its unilateral nature, and force would lose countries to communism within two years, all South America if handled wrong; the aim is joint resistance, as at Caracas and Rio. Nixon: Castro, not the Communists, is in charge, and Cubans are turning against him. Hoeven reports midwestern calls to act and a Republican Senate candidate urging a blockade; Nixon: the dispute is over timing.'
-    n: '[FRUS 1958–60, IV, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v04/d264). [[w.gellman-president-and-the-apprentice]], 549 (the legislative conference: communist rule in Cuba will not be accepted). Made public: FRUS 1958–60, IV (1992). Check: Gellman, 549, has Eisenhower not tell the leaders he had already approved $13 million for covert work in Cuba; the approval is of Aug. 18. See [[cal.1960-08-16.congress]]. Names: Bridges, Dirksen, Saltonstall, Eisenhower, Nixon, Castro, Hoeven.'
+    c: 'Bridges wants an amendment citing the Monroe Doctrine, Dirksen one denying military aid to Cuba; Saltonstall thinks Bridges''s would pass unless State resisted.{5} Eisenhower: the Doctrine does not apply until Cuba becomes Moscow''s vassal;{6} the neighbors resist its unilateral nature, and force would lose countries to communism within two years, all South America if handled wrong;{3} the aim is joint resistance, as at Caracas and Rio. Nixon: Castro, not the Communists, is in charge, and Cubans are turning against him. Hoeven reports midwestern calls to act and a Republican Senate candidate urging a blockade; Nixon: the dispute is over timing.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1958–60, IV, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v04/d264). [[w.gellman-president-and-the-apprentice]], 549 (the legislative conference: communist rule in Cuba will not be accepted); [[w.schoultz-that-infernal-little-cuban]], 127. Made public: FRUS 1958–60, IV (1992). Check: Gellman, 549, has Eisenhower not tell the leaders he had already approved $13 million for covert work in Cuba; the approval is of Aug. 18. See [[cal.1960-08-16.congress]]. Names: Bridges, Dirksen, Saltonstall, Eisenhower, Nixon, Castro, Hoeven.'
+    src:
+      c: af9e14ec
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d264: 5, 6, 3, 4'
+        - 'w.schoultz-that-infernal-little-cuban 127: 3'
+        - 'w.gellman-president-and-the-apprentice 549: 6'
     tags: [name:bridges-henry-s, name:dirksen-everett, name:saltonstall-leverett, name:eisenhower-dwight-d, name:nixon-richard-m, name:castro-fidel, name:hoeven-charles-b, a:polity:cu, a:place:moscow, a:place:caracas]
   - id: cal.1960-08-16.laos-4
     when: Aug. 16
@@ -13572,10 +13626,12 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     also: [latin-america-guatemala]
-    c: 'Dulles and Bissell report to Eisenhower on the Cuba program: the exile front in Mexico, the Swan Island radio, some 500 Cubans to be trained in Guatemala. Eisenhower approves funds from the reserve, "so long as the Joint Chiefs, Defense, State and the CIA think we have a good chance of being successful."{1} Dulles: the FRD''s headquarters is in Mexico City, and the U.S. presence in Guatemala must not be revealed. Gates: concerned lest U.S. military personnel fight in Cuba; Bissell: they would be instructors in third countries only, and asks a standby force, preferably non-American, to lead the Cubans. Gray presses for a decision: an abortive effort would be worse than none. Dulles asks to defer it. Eisenhower: $25 million might be a small price; caution against false moves. The meeting lasts 23 minutes.{2} The budget for fiscal 1961, $13,287,611, is approved;{5} the Defense Department is to give the CIA the personnel and equipment for training and logistics.{6} The survey: the papers for the President and the Joint Chiefs expect 500 paramilitary trainees and 37 radio operators by about Nov. 1, for infiltration or invasion; the President''s names 11 groups or persons claiming assets in Cuba and plans guerrillas in Pinar del Río, the Escambray and the Sierra Maestra, a sea-air assault on the Isle of Pines and then an air assault on Havana; the Chiefs'' raises the problems of bases and trained manpower, warns that an exile invasion force might have to be backed by a contingency force with U.S. Special Forces, and holds that large-scale paramilitary operations depend on widespread guerrilla resistance. The strike force seems to have had no policy sanction until late 1960.{4}'
+    c: 'Dulles and Bissell report to Eisenhower on the Cuba program: the exile front in Mexico, the Swan Island radio, some 500 Cubans to be trained in Guatemala.{7} Eisenhower approves funds from the reserve, "so long as the Joint Chiefs, Defense, State and the CIA think we have a good chance of being successful."{8} Dulles: the FRD''s headquarters is in Mexico City, and the U.S. presence in Guatemala must not be revealed. Gates: concerned lest U.S. military personnel fight in Cuba; Bissell: they would be instructors in third countries only, and asks a standby force, preferably non-American, to lead the Cubans. Gray presses for a decision: an abortive effort would be worse than none. Dulles asks to defer it. Eisenhower: $25 million might be a small price; caution against false moves. The meeting lasts 23 minutes.{2} The budget for fiscal 1961, $13,287,611, is approved;{5} the Defense Department is to give the CIA the personnel and equipment for training and logistics.{6} The survey: the papers for the President and the Joint Chiefs expect 500 paramilitary trainees and 37 radio operators by about Nov. 1, for infiltration or invasion; the President''s names 11 groups or persons claiming assets in Cuba and plans guerrillas in Pinar del Río, the Escambray and the Sierra Maestra, a sea-air assault on the Isle of Pines and then an air assault on Havana; the Chiefs'' raises the problems of bases and trained manpower, warns that an exile invasion force might have to be backed by a contingency force with U.S. Special Forces, and holds that large-scale paramilitary operations depend on widespread guerrilla resistance. The strike force seems to have had no policy sanction until late 1960.{4}'
     cut_from:
       '5': '3'
       '6': '3'
+      '7': '1'
+      '8': '1'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 33–36). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 4 (the Cuba Study Group''s Memorandum No. 1, June 13, 1961: a progress report to the President and the Cabinet, Aug. 18, a budget of some $13 million approved, with Defense personnel and equipment, no American military in combat; not who reported, the front, the radio, the 500 or the words quoted). [FRUS 1958–60, VI, doc. 577](https://history.state.gov/historicaldocuments/frus1958-60v06/d577) (Gray''s memorandum). [[w.jones-bay-of-pigs]], 20 (the meeting; some five hundred Cubans; the budget approved); [[w.fursenko-khrushchevs-cold-war]], 313–14 (the CIA''s update that afternoon: an opposition, black propaganda, 500 exiles trained in Guatemala for infiltration in groups of 75; a landing on the Isle of Pines in reserve); [[w.watson-into-the-missile-age]], 764 (Aug. 18: Eisenhower "approved a budget of approximately $13 million for the operation and the use of personnel and equipment supplied by DoD," and "wanted no U.S. military personnel used in a combat role"; not the reserve, the condition on the Joint Chiefs, State and the CIA, or the report of Dulles and Bissell); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 nn.94–95 (the briefing; Gray''s record of it); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 n.95; [[w.gellman-president-and-the-apprentice]], 549 (the $13 million budget); [[w.wicker-one-of-us]], 232 ($13 million to the exile force). To check: Hurwitch, oral history, 164, Kennedy Library (cited by [[w.jones-bay-of-pigs]], 20 n.27); [[w.bay-of-pigs-declassified]], 274–75 (cited by [[w.gellman-president-and-the-apprentice]], 549 n.22). See [[cal.1960-03-17.cuba]]. Made public: FRUS 1958–60, VI (1991). Check for an earlier release. Names: Dulles, Bissell, Eisenhower. Check: Jones gives the budget approved as $13 million (20).'
     src:
       c: 7f1afdcb
@@ -13595,6 +13651,66 @@ entries:
         - 'w.wicker-one-of-us 232: ?'
         - 'via w.gellman-president-and-the-apprentice 549 n.22d: 5'
     tags: [name:dulles-allen-w, name:bissell-richard-m-jr, name:eisenhower-dwight-d, a:polity:cu, a:polity:mx, a:polity:gt, a:place:mexico-city, a:place:pinar-del-rio, a:place:escambray, a:place:sierra-maestra, a:place:havana]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 33–36). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 4 (the Cuba Study Group''s Memorandum No. 1, June 13, 1961: a progress report to the President and the Cabinet, Aug. 18, a budget of some $13 million approved, with Defense personnel and equipment, no American military in combat; not who reported, the front, the radio, the 500 or the words quoted). [FRUS 1958–60, VI, doc. 577](https://history.state.gov/historicaldocuments/frus1958-60v06/d577) (Gray''s memorandum). [[w.jones-bay-of-pigs]], 20 (the meeting; some five hundred Cubans; the budget approved); [[w.fursenko-khrushchevs-cold-war]], 313–14 (the CIA''s update that afternoon: an opposition, black propaganda, 500 exiles trained in Guatemala for infiltration in groups of 75; a landing on the Isle of Pines in reserve); [[w.watson-into-the-missile-age]], 764 (Aug. 18: Eisenhower "approved a budget of approximately $13 million for the operation and the use of personnel and equipment supplied by DoD," and "wanted no U.S. military personnel used in a combat role"; not the reserve, the condition on the Joint Chiefs, State and the CIA, or the report of Dulles and Bissell); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 nn.94–95 (the briefing; Gray''s record of it); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 n.95; [[w.gellman-president-and-the-apprentice]], 549 (the $13 million budget); [[w.wicker-one-of-us]], 232 ($13 million to the exile force). To check: Hurwitch, oral history, 164, Kennedy Library (cited by [[w.jones-bay-of-pigs]], 20 n.27); [[w.bay-of-pigs-declassified]], 274–75 (cited by [[w.gellman-president-and-the-apprentice]], 549 n.22). See [[cal.1960-03-17.cuba]]. Made public: FRUS 1958–60, VI (1991). Check for an earlier release. Names: Dulles, Bissell, Eisenhower. Check: Jones gives the budget approved as $13 million (20).'
+        theirs: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 33–36). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 4 (the Cuba Study Group''s Memorandum No. 1, June 13, 1961: a progress report to the President and the Cabinet, Aug. 18, a budget of some $13 million approved, with Defense personnel and equipment, no American military in combat; not who reported, the front, the radio, the 500 or the words quoted). [FRUS 1958–60, VI, doc. 577](https://history.state.gov/historicaldocuments/frus1958-60v06/d577) (Gray''s memorandum). [[w.jones-bay-of-pigs]], 20 (the meeting; some five hundred Cubans; the budget approved); [[w.fursenko-khrushchevs-cold-war]], 313–14 (the CIA''s update that afternoon: an opposition, black propaganda, 500 exiles trained in Guatemala for infiltration in groups of 75; a landing on the Isle of Pines in reserve); [[w.watson-into-the-missile-age]], 764 (Aug. 18: Eisenhower "approved a budget of approximately $13 million for the operation and the use of personnel and equipment supplied by DoD," and "wanted no U.S. military personnel used in a combat role"; not the reserve, the condition on the Joint Chiefs, State and the CIA, or the report of Dulles and Bissell); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 nn.94–95 (the briefing; Gray''s record of it); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 n.95; [[w.gellman-president-and-the-apprentice]], 549 (the $13 million budget); [[w.wicker-one-of-us]], 232 ($13 million to the exile force); [[w.schoultz-that-infernal-little-cuban]], 129. To check: Hurwitch, oral history, 164, Kennedy Library (cited by [[w.jones-bay-of-pigs]], 20 n.27). See [[cal.1960-03-17.cuba]]. Made public: FRUS 1958–60, VI (1991). Check for an earlier release. Names: Dulles, Bissell, Eisenhower. Check: Jones gives the budget approved as $13 million (20).'
+        base: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, pars. 33–36). [FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 4 (the Cuba Study Group''s Memorandum No. 1, June 13, 1961: a progress report to the President and the Cabinet, Aug. 18, a budget of some $13 million approved, with Defense personnel and equipment, no American military in combat; not who reported, the front, the radio, the 500 or the words quoted). [FRUS 1958–60, VI, doc. 577](https://history.state.gov/historicaldocuments/frus1958-60v06/d577) (Gray''s memorandum). [[w.jones-bay-of-pigs]], 20 (the meeting; some five hundred Cubans; the budget approved); [[w.fursenko-khrushchevs-cold-war]], 313–14 (the CIA''s update that afternoon: an opposition, black propaganda, 500 exiles trained in Guatemala for infiltration in groups of 75; a landing on the Isle of Pines in reserve); [[w.watson-into-the-missile-age]], 764 (Aug. 18: Eisenhower "approved a budget of approximately $13 million for the operation and the use of personnel and equipment supplied by DoD," and "wanted no U.S. military personnel used in a combat role"; not the reserve, the condition on the Joint Chiefs, State and the CIA, or the report of Dulles and Bissell); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 nn.94–95 (the briefing; Gray''s record of it); [[w.pfeiffer-official-history-of-the]], III, 107–10, and 109 nn.91–93, 110 n.95; [[w.gellman-president-and-the-apprentice]], 549 (the $13 million budget); [[w.wicker-one-of-us]], 232 ($13 million to the exile force). To check: Hurwitch, oral history, 164, Kennedy Library (cited by [[w.jones-bay-of-pigs]], 20 n.27). See [[cal.1960-03-17.cuba]]. Made public: FRUS 1958–60, VI (1991). Check for an earlier release. Names: Dulles, Bissell, Eisenhower. Check: Jones gives the budget approved as $13 million (20).'
+        from: git merge lists/cal/196008.yaml
+      - field: src
+        ours:
+          c: 7f1afdcb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d577: 1'
+            - 'w.jones-bay-of-pigs 20: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27a: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27b: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27c: 1'
+            - 'w.fursenko-khrushchevs-cold-war 313–14: 1'
+            - 'w.watson-into-the-missile-age 764: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 nn.94–95: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 n.95: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259: 5, 6'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.wicker-one-of-us 232: ?'
+            - 'via w.gellman-president-and-the-apprentice 549 n.22d: 5'
+        theirs:
+          c: 7f1afdcb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d577: 7, 8'
+            - 'w.jones-bay-of-pigs 20: 7, 8'
+            - 'via w.jones-bay-of-pigs 20 n.27a: 7, 8'
+            - 'via w.jones-bay-of-pigs 20 n.27b: 7, 8'
+            - 'via w.jones-bay-of-pigs 20 n.27c: 7, 8'
+            - 'w.fursenko-khrushchevs-cold-war 313–14: 7, 8'
+            - 'w.watson-into-the-missile-age 764: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 nn.94–95: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 n.95: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259: 5, 6'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.wicker-one-of-us 232: ?'
+            - 'via w.gellman-president-and-the-apprentice 549 n.22: 5'
+            - 'w.schoultz-that-infernal-little-cuban 129: 7'
+        base:
+          c: 7f1afdcb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d577: 1'
+            - 'w.jones-bay-of-pigs 20: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27a: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27b: 1'
+            - 'via w.jones-bay-of-pigs 20 n.27c: 1'
+            - 'w.fursenko-khrushchevs-cold-war 313–14: 1'
+            - 'w.watson-into-the-missile-age 764: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 nn.94–95: ?'
+            - 'w.pfeiffer-official-history-of-the III, 107–10, and 109 nn.91–93, 110 n.95: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259: 5, 6'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 4'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.wicker-one-of-us 232: ?'
+            - 'via w.gellman-president-and-the-apprentice 549 n.22: 5'
+        from: git merge lists/cal/196008.yaml
   - id: cal.1960-08-18.jobs-and-wages
     when: Aug. 18
     date: '1960-08-18'
@@ -15809,7 +15925,7 @@ entries:
     thread: latin-america-dominican-republic
     also: [latin-america-venezuela]
     c: The American Foreign Ministers at San José vote unanimously to condemn the Dominican acts, to break diplomatic relations with the Dominican Republic and to interrupt economic relations with it in part.{1} Venezuela's charge was Dominican complicity in the attempt on President Betancourt's life; the resolution condemns the Dominican Republic for acts of aggression against Venezuela.{2} Twenty of the 21 vote it; arms trade suspended at once, the OAS Council to study more.{3} Every other member then breaks relations; Canada, not a member, keeps them.{4}
-    n: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26); [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) nn.2–3; [FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43). [[w.sen-church-alleged-assassination-plots]], 194 (the condemnation: after the attempt on Betancourt, the OAS "censured the Trujillo government"); [[w.cq-weekly-report]], Sept. 2, 1960, 1508. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. [[w.cq-weekly-report]], Jan. 27, 1961, 128. [[w.ddf-1960]], II, no. 159, 461 n.1 (the break). Check: CQ dates the resolution Aug. 21 ([[w.cq-weekly-report]], Jan. 27, 1961, 128). Check: the volume''s note dates the decision to break relations Aug. 18. See [[cal.1960-08-16.latin-america]]. To check: the documents the editors cite: ETA–44, CO–32, DR–27, DR–28, DR–30, ES–18 (FRUS 1958–60, V, microfiche supp., doc. VE–43). Names: Betancourt.'
+    n: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26); [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) nn.2–3; [FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43). [[w.sen-church-alleged-assassination-plots]], 194 (the condemnation: after the attempt on Betancourt, the OAS "censured the Trujillo government"); [[w.cq-weekly-report]], Sept. 2, 1960, 1508. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. [[w.cq-weekly-report]], Jan. 27, 1961, 128. [[w.ddf-1960]], II, no. 159, 461 n.1 (the break). [[w.schoultz-that-infernal-little-cuban]], 130. Check: CQ dates the resolution Aug. 21 ([[w.cq-weekly-report]], Jan. 27, 1961, 128). Check: the volume''s note dates the decision to break relations Aug. 18. See [[cal.1960-08-16.latin-america]]. To check: the documents the editors cite: ETA–44, CO–32, DR–27, DR–28, DR–30, ES–18 (FRUS 1958–60, V, microfiche supp., doc. VE–43). Names: Betancourt.'
     src:
       c: e75b6167
       rows:
@@ -15821,6 +15937,7 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
         - 'w.cq-weekly-report Jan. 27, 1961, 128: 1, 3, 4'
         - 'w.ddf-1960 II, no. 159, 461 n.1: ?'
+        - 'w.schoultz-that-infernal-little-cuban 130: 1'
     tags: [name:betancourt-romulo, a:place:san-jose-cr, a:polity:do, a:polity:ve, a:polity:ca]
   - id: cal.1960-08-20.laos-4
     when: Aug. 20
@@ -16266,14 +16383,33 @@ entries:
     c: 'Bowles, in the New York Times''s Sunday magazine, urges bold new relations with Africa: the Communists seek domination, the common aim is to keep Africa out of the cold war, through a far larger United Nations role. The United States was left behind, as in Guinea. He would have it sponsor in the Assembly a charter: no propaganda or subversion, arms only for internal order, all aid through the United Nations, a United Nations civil service, a standing police force and an African court; else a rivalry of rubles and dollars.'
     n: '[[w.ddf-1960]], II, no. 85, 241–43 (Alphand''s account, Aug. 26). Names: Bowles, Khrushchev.'
     tags: [name:bowles-chester, name:khrushchev-nikita-s, a:place:new-york-city, a:polity:us, a:polity:gn]
+  - id: cal.1960-08-21.cuba
+    when: Aug. 21
+    date: '1960-08-21'
+    place: pinar-del-rio
+    thread: cuba
+    c: 'Castro at San Julián, Pinar del Río: "Our slogan is: ''Today our country is free forever, and someday all the Americas will be free forever.''" "Our enemies are used to threatening countries... But there are no Yankee soldiers commanding our armies anymore, and there are no workers without weapons to defend themselves."{1} The Embassy calls it a "gutter-type attack."{2}'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 143–45; [[w.schoultz-that-infernal-little-cuban]], 129. To check: Castro, speech, Pinar del Río, Aug. 21, 1960 (cited by [[w.schoultz-that-infernal-little-cuban]], 129 n.63). Names: Castro. Check: the day of each passage; Schoultz has the second as Kennedy receives the nomination (143) and the first three weeks after July 26 (145), citing the speech of Aug. 21 (145 n.9).'
+    src:
+      c: 5b83ab91
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 143–45: 1'
+        - 'w.schoultz-that-infernal-little-cuban 129: 2'
+    tags: [name:castro-fidel, a:place:pinar-del-rio]
+    aliases: [cal.1960-08-21.cuba-2]
   - id: cal.1960-08-22.cuba
     when: Aug. 22
     date: '1960-08-22'
     place: san-jose-cr
     thread: cuba
     also: [latin-america-peru]
-    c: 'The foreign ministers'' second meeting at San José opens, on Peru''s request: the defense of the inter-American system against threats.'
-    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.schoultz-that-infernal-little-cuban]].'
+    c: 'The foreign ministers'' second meeting at San José opens, on Peru''s request: the defense of the inter-American system against threats.{1}'
+    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). [[w.schoultz-that-infernal-little-cuban]], 130. To check: [[w.rabe-eisenhower-and-latin-america]].'
+    src:
+      c: e4498e52
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 1'
+        - 'w.schoultz-that-infernal-little-cuban 130: 1'
     tags: [a:place:san-jose-cr, a:polity:pe, a:polity:cu]
     short: the Declaration of San José
     time_range:
@@ -17946,6 +18082,22 @@ entries:
         - 'w.ddf-1960 II, no. 138, 389 n.1: 1'
         - 'w.ddf-1960 II, no. 157, 450 and n.3: 2'
     tags: [name:heath-edward-r-g, name:segni-antonio, a:place:rome, a:polity:uk, a:place:bonn]
+  - id: cal.1960-08-23.cuba
+    when: Aug. 23
+    date: '1960-08-23'
+    place: san-jose-cr
+    thread: cuba
+    c: Herter at San José charges that Soviet and Chinese leaders mean to use Cuba to intervene in inter-American affairs, break hemisphere solidarity and prepare political control of the New World.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 130. To check: [[w.department-of-state-bulletin]], Sept. 12, 1960, 395–400 (cited by [[w.schoultz-that-infernal-little-cuban]], 130 n.66). See [[cal.1960-08-22.cuba]]. Names: Herter. Check: the day.'
+    tags: [name:herter-christian-a, a:place:san-jose-cr, a:polity:cu, a:polity:ussr, a:polity:prc]
+  - id: cal.1960-08-23.cuba-2
+    when: Aug. 23
+    date: '1960-08-23'
+    place: havana
+    thread: cuba
+    c: 'Castro at Havana: Cuba will be the friend of the Soviet Union and China; "we no longer believe in your philosophy of exploitation and privilege," nor will it submit to U.S. ambassadors; San José is "false Pan Americanism" to cloak oppression.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 109, 130. To check: Castro, speech, Havana, Aug. 23, 1960 (cited by [[w.schoultz-that-infernal-little-cuban]], 130 n.67). Names: Castro.'
+    tags: [name:castro-fidel, a:place:havana, a:polity:cu, a:polity:ussr, a:polity:prc, a:place:san-jose-cr]
   - id: cal.1960-08-23.soviet-union-u2
     when: Aug. 23
     date: '1960-08-23'
@@ -18110,6 +18262,7 @@ entries:
     date: '1960-08-24'
     place: detroit
     thread: elections-1960-nixon
+    also: [cuba]
     follows:
       - cal.1960-08-24.elections-1960
     c: 'Detroit, a one-day trip between Nixon''s two Southern swings.{1} The convention of the Veterans of Foreign Wars;{2} a press conference at the Sheraton-Cadillac.{3} To the Veterans: "no question about our determination" to prevent a foreign-controlled Communist dictatorship in Cuba;{5} "the United States has the power — and Mr. Castro knows this — to throw him out of office any day that we would choose."{6} Asked later that day, he retreats: the United States could topple Castro with its full military and economic power, but that is out of the question.{7}'
@@ -18117,7 +18270,7 @@ entries:
       '5': '4'
       '6': '4'
       '7': '4'
-    n: 'Speech by Vice President Richard M. Nixon, VFW Convention, Detroit, MI, [APP](https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-vfw-convention-detroit-mi); Press Conference of Vice President Richard M. Nixon, Hotel Sheraton-Cadillac, Detroit, MI, [APP](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-richard-m-nixon-hotel-sheraton-cadillac-detroit-mi) (Aug. 24, 1960). [[w.nixon-six-crises]], 325; [[w.ambrose-nixon-1987]], 569; [[w.black-richard-m-nixon]], 407 (the Castro remark at the VFW); [[w.gellman-campaign-of-the-century]], 152; [[w.gellman-campaign-of-the-century]], 155. Check: Ambrose has the speech in the last week of August. The order: after [[cal.1960-08-24.elections-1960]], [[w.gellman-campaign-of-the-century]], 155 (asked in Detroit about the news conference). See [[cal.1960-08-17.elections-1960-2]]. Names: Nixon, Castro.'
+    n: 'Speech by Vice President Richard M. Nixon, VFW Convention, Detroit, MI, [APP](https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-vfw-convention-detroit-mi); Press Conference of Vice President Richard M. Nixon, Hotel Sheraton-Cadillac, Detroit, MI, [APP](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-richard-m-nixon-hotel-sheraton-cadillac-detroit-mi) (Aug. 24, 1960). [[w.nixon-six-crises]], 325; [[w.ambrose-nixon-1987]], 569; [[w.black-richard-m-nixon]], 407 (the Castro remark at the VFW); [[w.gellman-campaign-of-the-century]], 152; [[w.gellman-campaign-of-the-century]], 155; [[w.schoultz-that-infernal-little-cuban]], 137–38 (the Castro remark, and the invasion out of the question). To check: *Freedom of Communications*, pt. 2, 30 (cited by [[w.schoultz-that-infernal-little-cuban]], 138 n.90). Check: Ambrose has the speech in the last week of August. The order: after [[cal.1960-08-24.elections-1960]], [[w.gellman-campaign-of-the-century]], 155 (asked in Detroit about the news conference). See [[cal.1960-08-17.elections-1960-2]]. Names: Nixon, Castro.'
     src:
       c: 4470eae2
       rows:
@@ -18131,6 +18284,49 @@ entries:
         - 'w.gellman-campaign-of-the-century 152: 1, 2, 3, 5, 6, 7'
         - 'w.gellman-campaign-of-the-century 155: 3'
     tags: [name:nixon-richard-m, name:castro-fidel, a:place:detroit, a:polity:cu, a:polity:us]
+    aliases: [cal.1960-08-24.elections-1960-nixon-8]
+    conflict:
+      - field: src
+        ours:
+          c: 4470eae2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-vfw-convention-detroit-mi: 2'
+            - 'https://www.presidency.ucsb.edu/documents/press-conference-vice-president-richard-m-nixon-hotel-sheraton-cadillac-detroit-mi: 2'
+            - 'w.nixon-six-crises 325: 1, 2'
+            - 'w.ambrose-nixon-1987 569: 5, 6, 7'
+            - 'w.black-richard-m-nixon 407: 5, 6, 7, 4'
+            - 'via w.ambrose-nixon-1987 570 n.43: 5, 6, 7'
+            - 'via w.gellman-campaign-of-the-century 152 n.41: 1, 2, 5, 6'
+            - 'w.gellman-campaign-of-the-century 152: 1, 2, 3, 5, 6, 7'
+            - 'w.gellman-campaign-of-the-century 155: 3'
+        theirs:
+          c: 4470eae2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-vfw-convention-detroit-mi: 2'
+            - 'https://www.presidency.ucsb.edu/documents/press-conference-vice-president-richard-m-nixon-hotel-sheraton-cadillac-detroit-mi: 2'
+            - 'w.nixon-six-crises 325: 1, 2'
+            - 'w.ambrose-nixon-1987 569: 5, 6, 7'
+            - 'w.black-richard-m-nixon 407: ?'
+            - 'via w.ambrose-nixon-1987 570 n.43: 5, 6, 7'
+            - 'via w.black-richard-m-nixon 407 n.34: 6'
+            - 'via w.gellman-campaign-of-the-century 152 n.41: 5, 6'
+            - 'w.gellman-campaign-of-the-century 152: 1, 2, 3, 5, 6, 7'
+            - 'w.gellman-campaign-of-the-century 155: 3'
+            - 'w.schoultz-that-infernal-little-cuban 137–38: 6, 7'
+        base:
+          c: 4470eae2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-vfw-convention-detroit-mi: 2'
+            - 'https://www.presidency.ucsb.edu/documents/press-conference-vice-president-richard-m-nixon-hotel-sheraton-cadillac-detroit-mi: 2'
+            - 'w.nixon-six-crises 325: 1, 2'
+            - 'w.ambrose-nixon-1987 569: 5, 6, 7'
+            - 'w.black-richard-m-nixon 407: ?'
+            - 'via w.ambrose-nixon-1987 570 n.43: 5, 6, 7'
+            - 'via w.black-richard-m-nixon 407 n.34: 6'
+            - 'via w.gellman-campaign-of-the-century 152 n.41: 5, 6'
+            - 'w.gellman-campaign-of-the-century 152: 1, 2, 3, 5, 6, 7'
+            - 'w.gellman-campaign-of-the-century 155: 3'
+        from: git merge lists/cal/196008.yaml
   - id: cal.1960-08-24.elections-1960-nixon-4
     when: Aug. 24
     date: '1960-08-24'
@@ -18926,6 +19122,14 @@ entries:
     c: Before leaving for Tel Aviv Youlou had received Tshombe's emissaries seeking money, and envoys of Kasavubu, whom he holds secretly hostile to his prime minister, by his account to Dallier. He gave the Katangans 4 million CFA francs, the whole of the political funds in his small budget.
     n: '[[w.ddf-1960]], II, no. 92, 264 and n.2. Made public: [[w.ddf-1960]], II (1996). Names: Youlou, Dallier, Tshombe, Kasavubu. Check: the day.'
     tags: [name:youlou, name:dallier, name:tshombe-moise, name:kasavubu-joseph, a:place:tel-aviv]
+  - id: cal.1960-08-24.cuba
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: cuba
+    c: 'Eisenhower, asked about Castro: Cuba has been one of the finest friends; the United States fought the war that set it free and in 1908 set it on its feet again, and has not tried to throw out someone it did not like.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 129–30. To check: Public Papers, Eisenhower, 1960–61, 654–55 (cited by [[w.schoultz-that-infernal-little-cuban]], 130 n.64). Names: Eisenhower, Castro.'
+    tags: [name:eisenhower-dwight-d, name:castro-fidel, a:polity:cu, a:polity:us]
   - id: cal.1960-08-25.middle-east
     when: Aug. 25
     date: '1960-08-25'
@@ -19848,6 +20052,22 @@ entries:
         - 'w.gellman-campaign-of-the-century 178: all'
         - 'via w.gellman-campaign-of-the-century 178 n.36: all'
     tags: [name:nixon-richard-m, name:betty-mcvey]
+  - id: cal.1960-08-25.cuba
+    when: Aug. 25
+    date: '1960-08-25'
+    place: san-jose-cr
+    thread: cuba
+    c: 'Herter telephones Eisenhower from San José: "Castro has burned his bridges"; aides find delegates widely fear the United States is preparing action against Cuba.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 130. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: "Telephone Calls Aug. 25, 1960," Eisenhower Library, Dulles–Herter Series (cited by [[w.schoultz-that-infernal-little-cuban]], 131 n.69). Names: Herter, Eisenhower, Castro. Check: the day of the call.'
+    tags: [name:herter-christian-a, name:eisenhower-dwight-d, name:castro-fidel, a:place:san-jose-cr, a:polity:us, a:polity:cu]
+  - id: cal.1960-08-25.cuba-2
+    when: Aug. 25
+    date: '1960-08-25'
+    thread: cuba
+    also: [congress]
+    c: 'Johnston of South Carolina in the Senate: "Castro should be seized and dealt with as an international criminal"; "a few marines could do the job."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 130–31. To check: *Congressional Record*, Aug. 25, 1960, 17657–58 (cited by [[w.schoultz-that-infernal-little-cuban]], 131 n.68). Names: Johnston, Castro.'
+    tags: [name:johnston-olin-d, name:castro-fidel, a:place:south-carolina]
   - id: cal.1960-08-25.china-zhou-foreign
     when: Aug. 25
     date: '1960-08-25'
@@ -21425,20 +21645,24 @@ entries:
     place: san-jose-cr
     thread: cuba
     also: [latin-america]
-    c: 'San José. The Cuban delegation walks out;{5} the Declaration of San José approved, 19–0: any extracontinental intervention condemned.{6} By Roa''s account, Mexico''s delegate states in the Final Act that he signs the Declaration as a resolution general in character, no condemnation of Cuba or threat to it; Venezuela''s Foreign Minister, Arcaya, and Peru''s, Porras, do not sign it.{4} Cuba not named; Eisenhower, Aug. 28: if this is the best Herter can achieve, accept it. Check the days of the walkout and the vote.{3}'
+    c: 'San José. The Cuban delegation walks out;{5} the Declaration of San José approved, 19–0: any extracontinental intervention condemned.{6} By Roa''s account, Mexico''s delegate states in the Final Act that he signs the Declaration as a resolution general in character, no condemnation of Cuba or threat to it; Venezuela''s Foreign Minister, Arcaya, and Peru''s, Porras, do not sign it.{4} Cuba not named;{7} Eisenhower, Aug. 28: if this is the best Herter can achieve, accept it.{8} Check the days of the walkout and the vote.{9}'
     cut_from:
       '2': '1'
       '3': '1'
       '5': '2'
       '6': '2'
-    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note: Goodpaster''s memorandum, Aug. 28); [FRUS 1958–60, V, doc. 342](https://history.state.gov/historicaldocuments/frus1958-60v05/d342) (Herter and López Mateos on it, Sept. 16). U.N. doc. [S/4565](https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf), 4 (Roa''s letter of Nov. 26, 1960). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. See [[cal.1960-08-22.cuba]]. Names: Eisenhower, Herter, Arcaya, Porras Barrenechea. Check: Roa has Arcaya and Porras not sign the Declaration; the line has it approved 19–0. Check: the day of the signing of the Final Act.'
+      '7': '3'
+      '8': '3'
+      '9': '3'
+    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note: Goodpaster''s memorandum, Aug. 28); [FRUS 1958–60, V, doc. 342](https://history.state.gov/historicaldocuments/frus1958-60v05/d342) (Herter and López Mateos on it, Sept. 16). U.N. doc. [S/4565](https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf), 4 (Roa''s letter of Nov. 26, 1960). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. [[w.schoultz-that-infernal-little-cuban]], 131. See [[cal.1960-08-22.cuba]]. Names: Eisenhower, Herter, Arcaya, Porras Barrenechea. Check: Roa has Arcaya and Porras not sign the Declaration; the line has it approved 19–0. Check: the day of the signing of the Final Act.'
     src:
       c: 0890c095
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 5, 6, 3'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d342: 5, 6, 3'
-        - 'https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf: 5, 6, 4, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 5, 6, 7, 8, 9'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d342: 5, 6, 7, 8, 9'
+        - 'https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf: 5, 6, 4, 7, 8, 9'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 6'
+        - 'w.schoultz-that-infernal-little-cuban 131: 6, 8'
     tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:arcaya-rivero-ignacio-luis, name:porras-barrenechea-raul, a:place:san-jose-cr, a:polity:mx, a:polity:cu, a:polity:ve, a:polity:pe]
   - id: cal.1960-08-28.congo
     when: Aug. 28
@@ -21858,6 +22082,32 @@ entries:
     c: 120,000 refugees from Upper Silesia demonstrate their attachment to their homeland; Erhard, the vice-chancellor, speaking for Adenauer, claims self-determination for all peoples, not only colored ones, and also for Poles, Hungarians and Germans.
     n: '[[w.ddf-1961]], I, no. 85, 227 n.3. Names: Erhard, Adenauer.'
     tags: [name:erhard-ludwig, name:adenauer-konrad]
+  - id: cal.1960-08-28.cuba-2
+    when: Aug. 28
+    date: '1960-08-28'
+    place: san-jose-cr
+    thread: cuba
+    c: At San José an OAS official turns off the Cuban delegation's microphone as Roa would answer Herter's charge that his words bear "a Soviet imprint"; Roa walks over and tells Herter his methods remind him of Hitler.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 132. See [[cal.1960-08-28.cuba]]. Names: Roa, Herter, Hitler. Check: the day.'
+    tags: [name:roa-y-garcia-raul, name:herter-christian-a, name:adolf-hitler, a:place:san-jose-cr, a:polity:ussr]
+  - id: cal.1960-08-28.cuba-3
+    when: Aug. 28
+    date: '1960-08-28'
+    place: san-jose-cr
+    thread: cuba
+    part_of: cal.1960-08-28.cuba
+    c: The Declaration of San José also reaffirms nonintervention by any American state and each state's right to develop freely; it passes only after delegates of eight countries speak for Cuba's self-determination and the revolution's economic reforms.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 131.'
+    tags: [a:place:san-jose-cr, a:polity:cu]
+  - id: cal.1960-08-28.cuba-4
+    when: Aug. 28
+    date: '1960-08-28'
+    place: caracas
+    thread: cuba
+    part_of: cal.1960-08-28.cuba
+    c: From Caracas Betancourt orders Arcaya, who refuses to sign and to name a replacement, to hand over the delegation to another diplomat.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 131. Names: Betancourt, Arcaya. Check: the day.'
+    tags: [name:betancourt-romulo, name:arcaya-rivero-ignacio-luis, a:place:caracas, a:polity:cu]
   - id: cal.1960-08-29.elections-1960
     when: Aug. 29
     date: '1960-08-29'
@@ -27664,6 +27914,51 @@ entries:
         - 'via w.gellman-campaign-of-the-century 144 n.5c: all'
         - 'via w.gellman-campaign-of-the-century 144 n.5d: all'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:lodge-henry-cabot, name:johnson-lyndon-b]
+  - id: cal.1960-08.cuba-8
+    when: Aug.
+    date: 1960-08
+    thread: cuba
+    also: [press]
+    c: 'Senator Mundt, on the Security Council proceeding, in *Reader''s Digest*: "We who in living memory rescued the island from medieval bondage" and gave it order, vitality, technical wisdom and wealth are now damned for our civilizing virtues.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 109, 125–26. To check: Karl E. Mundt, "How Cuban Freedom Really Was Won," *Reader''s Digest*, Aug. 1960, 168 (cited by [[w.schoultz-that-infernal-little-cuban]], 125–26 n.53). Names: Mundt.'
+    tags: [name:mundt-karl-e, a:polity:cu]
+  - id: cal.1960-08.cuba-9
+    when: Aug.
+    date: 1960-08
+    thread: cuba
+    c: State releases a long document charging Cuba's government with many wrongs, above all its ties with Communists and its dictatorial conduct.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 129. To check: [[w.department-of-state-bulletin]], Aug. 29, 1960, 317–46 (cited by [[w.schoultz-that-infernal-little-cuban]], 129 n.63). See [[cal.1960-07-15.cuba-2]]. Check: the day of release.'
+    tags: [a:polity:cu]
+  - id: cal.1960-08.cuba-10
+    when: Aug.
+    date: 1960-08
+    thread: cuba
+    also: [sugar]
+    c: State announces that third countries may no longer buy Cuban sugar with U.S. aid funds, hinting at a curtailing of third countries' trade with Cuba that Latin America, Mexico above all, would resent.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 131. Check: the day.'
+    tags: [a:polity:cu, a:polity:mx]
+  - id: cal.1960-08.cuba-11
+    when: Aug.
+    date: 1960-08
+    thread: cuba
+    c: Bonsal privately calls the Declaration of San José "a serious disappointment"; the State Department admits it "falls considerably short" of what it wished.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 131. To check: Bonsal, *Cuba, Castro, and the United States* (1971), 162–63; "Progress Report on Cuba," Sept. 8, 1960 (cited by [[w.schoultz-that-infernal-little-cuban]], 131 n.70). See [[cal.1960-08-28.cuba]]. Names: Bonsal. Check: the day.'
+    tags: [ok:fields-place, name:bonsal-philip-w, a:place:san-jose-cr, a:polity:cu]
+  - id: cal.1960-08.cuba-bay-of-pigs-8
+    when: By Aug.
+    date: 1960-08
+    thread: cuba-bay-of-pigs
+    also: [latin-america-guatemala]
+    c: Cuban intelligence knows that 45 military advisers, many of them U.S. citizens, have begun training as many as 185 "old Batistianos and simple mercenaries" in Guatemala; the Guatemalan Communist party soon sends Cuba regular reports on the camp through the Soviet embassy in Mexico City.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 148.'
+    tags: [ok:fields-place, a:polity:gt, a:polity:cu, a:place:mexico-city, a:polity:ussr]
+  - id: cal.1960-08.cuba-7
+    when: Aug.
+    date: 1960-08
+    thread: cuba
+    c: The CIA reports "mounting evidence of internal dissatisfaction and mounting opposition" to the Castro regime, "an encouraging upswing" in prominent defectors, and the Catholic Church "increasingly outspoken against Communism in Cuba."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 164. Check: the day; Schoultz has the reporting run since mid-1960 and cites the progress reports of Aug. 11 and 24.'
+    tags: [a:polity:cu]
   - id: cal.1960-08.china-moscow-1960
     when: Aug.
     date: 1960-08

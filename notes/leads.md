@@ -8670,3 +8670,21 @@ Records named in the notes, not reached
 A day or date no source read gives
 
 - The day of Kosygin's speech on the Seven-Year Plan at the 23rd Congress (284).
+
+## Schoultz, That Infernal Little Cuban Republic, pp. 106-240 (Dec. 30, 2026; notes/book-checks/schoultza-sonnet.md to schoultzd-sonnet.md)
+
+- The notes' archival items (Eisenhower Library folders, RG59, FO371, AWF) are registered as not held and left behind "To check:".
+- cal.1960-12-06.cuba-34: which of the two quotations (the "amorphous mass"; "full-stomach psychology") the Embassy despatch of Dec. 6 holds (p. 113 n.10).
+- cal.1960-06-30.cuba-9 and nearby: the Delaware representative is not named (p. 123); Congressional Record, June 30, 1960, 15227-48.
+- Hawkins's words that the Cuban pilots may lack the motivation are in FRUS 1961-63, X, doc. 9 (to Esterline, Jan. 4, 1961); the book gives them as the CIA's briefing of Rusk (p. 160, n.57; mSupp doc. 236). Compare the two. cal.1961-01-04.cuba-bay-of-pigs.
+- Barnes's "very firm" words (p. 154): read mSupp doc. 244 against cal.1961-03-01.cuba-bay-of-pigs-4.
+- The day of Esterline's daily warnings on air control (cal.1961.cuba-bay-of-pigs-25) and of Schlesinger's remark on cancelling the expedition: not dated in the book.
+- When Dulles wrote "My Answer to the Bay of Pigs": Vandenbroucke, *Diplomatic History* 8 (1984).
+- Canadian embassy report of Apr. 27 (p. 165): registered apart from the Apr. 26 report already held; compare.
+- cal.1961-06-30.cuba-5: Schlesinger's lunch with Matthews; the Herbert Matthews Papers (Columbia), Box 27.
+- cal.1961-06-03.cuba and cal.1961-04.cuba-8: the Bowles diary beyond the lines quoted, and the day of the April entry; Bowles Papers (Yale), Boxes 392.
+- cal.1963-04-03.cuba-2 and cal.1963-11-12.cuba-2: the Cuba memoranda of 1963; Gordon Chase Papers, Box 1.
+- cal.1962-08-08.cuba, cal.1962-09-27.cuba, cal.1962-10-16.cuba-4, cal.1963-03-19.cuba-3: the Mongoose and sabotage papers quoted here only in part; FRUS 1961-63, X-XII, microfiche supplement.
+- cal.1963.cuba-18: Crimmins's (May 10, 1989) and Summ's (Mar. 5, 1993) oral histories; Association for Diplomatic Studies and Training.
+- Lyndon Johnson Library files (National Security File, Cuba; the State Department's Administrative History, ch. 6) and Declassified Documents Reference System items (notes 6, 27, 45, 54, 61, 64, 90); New York Times of Feb. 19 and July 6, 1964, and Nov. 17, 1965; Senate Foreign Relations executive sessions, XVII (1965).
+- Joseph B. Smith, *Portrait of a Cold Warrior* (1976), 384; Domínguez, *To Make a World Safe for Revolution*, 117, 188-89; Lambie on the blockade and on Leyland; García, *Havana USA*, 136-37.

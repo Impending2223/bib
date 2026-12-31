@@ -3610,13 +3610,30 @@ entries:
     date: '1964-09-14'
     thread: cuba
     also: [spain, intelligence]
-    c: 'The Movimiento Revolucionario Rebelde, lead exile group of the CIA''s autonomous operations, attacks the Spanish freighter Sierra Aranzazu off Cuba, mistaking it for the Cuban Sierra Maestra: the captain, first mate and chief engineer killed, eight crewmen hurt. A diplomatic scandal; the administration reexamines CIA support for paramilitary operations.'
-    n: '[[w.leogrande-back-channel-to-cuba]], 100–01. To check: Don Bohning, The Castro Obsession, 217–18 (cited by [[w.leogrande-back-channel-to-cuba]], 101 n.68). Names: none.'
+    c: 'The Movimiento Revolucionario Rebelde, lead exile group of the CIA''s autonomous operations, attacks the Spanish freighter Sierra Aranzazu off Cuba, mistaking it for the Cuban Sierra Maestra: the captain, first mate and chief engineer killed, eight crewmen hurt.{2} A diplomatic scandal; the administration reexamines CIA support for paramilitary operations.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 100–01; [[w.schoultz-that-infernal-little-cuban]], 220. Check: Schoultz, 220, gives three seamen killed and six wounded. To check: Don Bohning, The Castro Obsession, 217–18 (cited by [[w.leogrande-back-channel-to-cuba]], 101 n.68). Names: none.'
+    src:
+      c: af38196e
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 100–01: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 220: 2'
     gloss:
       title: Commentary
       text:
         - 'LeoGrande and Kornbluh (2014): the attack marked the beginning of a slow, protracted shutdown of active CIA support for violent anti-Castro exile activities ([[w.leogrande-back-channel-to-cuba]], 101).'
     tags: [ok:fields-place, a:polity:cu, a:place:sierra-maestra, a:polity:es]
+  - id: cal.1964-09-14.cuba-2
+    when: Sept. 14
+    date: '1964-09-14'
+    place: washington
+    thread: cuba
+    also: [latin-america-venezuela]
+    c: State's intelligence bureau writes Rusk on the significance of the July meeting of the OAS foreign ministers.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 229 n.54. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: INR to Rusk, "The Significance of the July 1964 OAS Foreign Ministers Meeting," Sept. 14, 1964, Declassified Documents Reference System (cited by [[w.schoultz-that-infernal-little-cuban]], 229 n.54). See [[cal.1964-07-26.latin-america]]. Names: Rusk. Check: the place.'
+    tags: [name:rusk-dean, a:polity:cu]
   - id: cal.1964-09-15.governors-wa
     when: Sept. 15
     date: '1964-09-15'
@@ -3918,6 +3935,13 @@ entries:
     c: '1964 election dates: Rhode Island primary (governor, Senate and House).'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:ri, ok:fields-place, a:place:rhode-island]
+  - id: cal.1964-09-15.cuba
+    when: Sept. 15
+    date: '1964-09-15'
+    thread: cuba
+    c: 'CINCLANT to the Joint Chiefs: the Pentagon can identify the attackers who shelled a Spanish ship only as "some anti-Castro group, name unknown."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 220. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: CINCLANT to the Joint Chiefs, Sept. 15, 1964, Box 22, National Security File, Johnson Library (cited by [[w.schoultz-that-infernal-little-cuban]], 220 n.26). Names: Castro.'
+    tags: [name:castro-fidel, a:polity:es]
   - id: cal.1964-09-15.king
     when: Sept. 15
     date: '1964-09-15'
@@ -10127,6 +10151,15 @@ entries:
       title: Commentary
       text:
         - 'The Church Committee (1976): each program''s start coincides with a national event, though the initiating memoranda do not say so: the Klan program after the three civil rights workers disappear, the black nationalist one after Newark and Detroit, the New Left one after the Columbia disruption ([[w.sen-church-final-report-book-ii]], 86).'
+  - id: cal.1964-09.cuba
+    when: Sept., early
+    date: 1964-09
+    at: before 1964-09-11
+    thread: cuba
+    also: [latin-america-uruguay]
+    c: Uruguay announces that it too will comply with the OAS resolution on Cuba.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 229. See [[cal.1964-07-26.latin-america]]. Check: the day.'
+    tags: [a:polity:uy, a:polity:cu]
   - id: cal.1964-09.china-army
     when: Sept.–Nov.
     date: 1964-09

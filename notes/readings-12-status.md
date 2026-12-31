@@ -4,15 +4,11 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-At 7:30 p.m.: LeoGrande and Kornbluh merged (229 entries added; full check, 0 errors). Schoultz: a, 106-141, b, 142-169, and c, 170-212, read and waiting (`notes/readings-12-waiting/`); d, 213-240, being read. All four are merged together. Each part has had its one check against the pages and is not sent back.
-
-For Schoultz's merger: a's `cal.1960-08-21.cuba-2` with b's `cal.1960-08-21.cuba`, and a's `cal.1960-08.cuba-9` with b's `cal.1960-08-29.cuba`, are the same events; LeoGrande's `cal.1962.cuba-15` is now `cal.1962.cuba-17`.
-
-After Schoultz's merge, these lines of over 100 words are split, by reading: cal.1960-01-08.cuba-6, 1960-02-04.cuba-3, 1960-03-04.cuba, 1960-06-06.cuba-2, 1961-01-03.cuba (585), 1961-05.cuba, 1961-08-18.latin-america, 1961-11-09.cuba, 1962-04.cuba-bay-of-pigs-2, 1962-08.cuba-5, 1962-10-15.africa, 1962-10-16.missile-crisis-excomm-8, 1962-10-26.missile-crisis-excomm, 1963-04-22.cuba-2, 1963-10-24.cuba, 1963-11-05.cuba, 1963-11-22.cuba-2, 1963-12-19.cuba.
+Dec. 30, 9 p.m.: LeoGrande and Kornbluh merged (229 entries added) and Schoultz, 106-240, merged (432 added). The long lines of both are split where they ran well past 100 words (`inbox/merged/2026-12-31-long-lines.yaml`). Full check: 0 errors. Nothing is in hand. Next, when the queue session writes: Schoultz e, 241-259 and the listed pages; then Rabe, *Most Dangerous Area*.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
-**No new reader** (the queue session, Dec. 30, 7 p.m., for the weekly budget): start no reader, part or book until it writes again; finish what is in hand, merge, one full check, push. Schoultz left unread: e, 241-259 and the listed pages.
+**No new reader** (the queue session, Dec. 30, 7 p.m., for the weekly budget): start no reader, part or book until it writes again.
 
 ## The first three copies
 

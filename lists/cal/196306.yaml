@@ -576,14 +576,15 @@ entries:
     when: June 3
     date: '1963-06-03'
     thread: cuba
-    c: The Special Group finds it a "useful endeavor" to explore "various possibilities of establishing channels of communication to Castro."
-    n: '[S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) (the memorandum of the meeting, June 6). [[w.schlesinger-robert-kennedy-and-his]], 543. See [[cal.1963-01-04.cuba]]. Names: Castro.'
+    c: The Special Group finds it a "useful endeavor" to explore "various possibilities of establishing channels of communication to Castro."{1}
+    n: '[S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) (the memorandum of the meeting, June 6). [[w.schlesinger-robert-kennedy-and-his]], 543; [[w.schoultz-that-infernal-little-cuban]], 210. See [[cal.1963-01-04.cuba]]. Names: Castro.'
     src:
       c: efb29c9b
       rows:
-        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184: all'
-        - 'w.schlesinger-robert-kennedy-and-his 543: all'
-        - 'via w.schlesinger-robert-kennedy-and-his 543 n.43: all'
+        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 543: 1'
+        - 'via w.schlesinger-robert-kennedy-and-his 543 n.43: 1'
+        - 'w.schoultz-that-infernal-little-cuban 210: 1'
     tags: [name:castro-fidel]
     time_range:
       - 1963-06-03T13:00Z
@@ -1150,9 +1151,14 @@ entries:
     date: '1963-06-04'
     thread: cuba
     also: [soviet-union]
-    c: Castro, home, on Cuban radio and television, expresses his satisfaction with the results of the visit to the Soviet Union; *Pravda* prints it June 6 and 7.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1141 n.14 (the editors'' note). Names: Castro.'
-    tags: [name:castro-fidel, polity:ussr, polity:cu, a:polity:ussr]
+    c: Castro, home, on Cuban radio and television, expresses his satisfaction with the results of the visit to the Soviet Union; *Pravda* prints it June 6 and 7.{1} He tells Cubans of "the affection shown toward the Cuban revolution, the affection shown toward Cuba, the sympathy, the interest. It was an incredible thing."{2}
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1141 n.14 (the editors'' note); [[w.schoultz-that-infernal-little-cuban]], 185. Names: Castro.'
+    src:
+      c: 062666cf
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1141 n.14: 1'
+        - 'w.schoultz-that-infernal-little-cuban 185: 2'
+    tags: [name:castro-fidel, polity:ussr, polity:cu, a:polity:ussr, a:polity:cu]
   - id: cal.1963-06-04.alabama
     when: June 4
     date: '1963-06-04'
@@ -1183,6 +1189,13 @@ entries:
     thread: open-housing
     c: 'The National Association of Real Estate Boards adopts a policy: Realtors "have no right or responsibility to determine the racial, creedal or ethnic composition" of a neighborhood, and should try to close a sale whatever the offeror''s race, creed or nationality.'
     n: '[[w.hosang-racial-propositions]], 67, 67 n.63. To check: "Statement of Policy," adopted June 4, 1963, by the NAREB, and June 22, 1963, by the CREA (cited by [[w.hosang-racial-propositions]], 67 n.63).'
+  - id: cal.1963-06-04.cuba-2
+    when: June 4
+    date: '1963-06-04'
+    thread: cuba
+    c: Rostow urges FitzGerald to blow up Cuba's electrical grid and create "a sense of hopelessness."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 190. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Rostow to FitzGerald, June 4, 1963, Box 115, President''s Office Files (cited by [[w.schoultz-that-infernal-little-cuban]], 190 n.72). Names: Rostow, FitzGerald.'
+    tags: [name:rostow-walt-w, name:fitzgerald-desmond, a:polity:cu]
   - id: cal.1963-06-04.china-mao-foreign
     when: June 4
     date: '1963-06-04'
@@ -1682,8 +1695,16 @@ entries:
     date: '1963-06-05'
     place: washington
     thread: cuba
-    c: Helms reports that at least half a dozen sources besides Howard suggest Cuban interest in rapprochement; one says Latin pride bars Cuba from making the first overture and the United States can afford to take it. Donovan would be acceptable.
-    n: '[[w.leogrande-back-channel-to-cuba]], 71–72. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 71–72. Check: the day. To check: Helms, memorandum, June 5, 1963 (cited by [[w.leogrande-back-channel-to-cuba]], 71–72). Names: Helms, Howard, Donovan.'
+    c: Helms reports that at least half a dozen sources besides Howard suggest Cuban interest in rapprochement;{2} one says Latin pride bars Cuba from making the first overture and the United States can afford to take it. Donovan would be acceptable.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.leogrande-back-channel-to-cuba]], 71–72; [[w.schoultz-that-infernal-little-cuban]], 210. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 71–72. Check: the day. To check: Helms, memorandum, June 5, 1963 (cited by [[w.leogrande-back-channel-to-cuba]], 71–72). Names: Helms, Howard, Donovan.'
+    src:
+      c: 177c0baf
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 71–72: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 210: 2'
     tags: [name:helms-richard, name:howard-lisa, name:donovan-james-b, a:polity:cu, a:polity:us]
   - id: cal.1963-06-06.desegregation-public-places
     when: June 6
@@ -4494,6 +4515,13 @@ entries:
       title: Commentary
       text:
         - 'The Church Committee (1976): the FBI thus develops a program of general intelligence on right-wing extremism; comparable field instructions after 1963 make no further reference to it ([[w.sen-church-final-report-book-iii]], 457).'
+  - id: cal.1963-06-11.cuba
+    when: June 11
+    date: '1963-06-11'
+    thread: cuba
+    c: 'Chase on the blocking: "We are not going to crush Castro with this one," but "it will show the U.S. public and our Allies that we are still after Castro."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 208. To check: Chase to Bundy, "Imposition of Blocking Controls on Cuba," June 11, 1963, Box 45, NSFK (cited by [[w.schoultz-that-infernal-little-cuban]], 208 n.130). Names: Chase, Castro.'
+    tags: [name:chase-gordon, name:castro-fidel]
   - id: cal.1963-06-12.mississippi
     when: June 12
     date: '1963-06-12'
@@ -8267,8 +8295,13 @@ entries:
     date: '1963-06-20'
     place: washington
     thread: cuba
-    c: A State paper, "Future Relations with Castro," finds that the missile crisis shook Cuban foreign policy and that Castro has signalled interest in an accommodation with the United States to lessen his dependence on Moscow.
-    n: '[[w.leogrande-back-channel-to-cuba]], 59. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 59. To check: Bureau of Inter-American Affairs paper, "Future Relations with Castro," June 20, 1963, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 59). Names: Castro.'
+    c: 'A State paper, "Future Relations with Castro," finds that the missile crisis shook Cuban foreign policy and that Castro has signalled interest in an accommodation with the United States to lessen his dependence on Moscow.{1} It opposes a positive answer: with a better economy support for the regime might widen, a precedent would be set, investment in Latin America would dry up and the Alliance for Progress fail; "It could mean the death of the Inter-American System."{2}'
+    n: '[[w.leogrande-back-channel-to-cuba]], 59; [[w.schoultz-that-infernal-little-cuban]], 210. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 59. To check: Bureau of Inter-American Affairs paper, "Future Relations with Castro," June 20, 1963, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 59). Names: Castro.'
+    src:
+      c: 4aabd8e3
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 59: 1'
+        - 'w.schoultz-that-infernal-little-cuban 210: 1, 2'
     tags: [name:castro-fidel, a:polity:us, a:place:moscow]
   - id: cal.1963-06-21.opinion
     when: June 21
@@ -8650,6 +8683,13 @@ entries:
     c: The Taipei embassy reports to State on the warning to the GRC against counting on U.S. help in raids from the offshore islands.
     n: '[FRUS 1964–68, XXX, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v30/d31) (Clough''s recollection). Made public: FRUS 1964–68, XXX (1998). To check: Embassy airgram A–1091, June 21, 1963 (cited by FRUS 1964–68, XXX, doc. 31; not printed, n.2). Check: what it reported.'
     tags: [a:place:taipei]
+  - id: cal.1963-06-21.cuba
+    when: June 21
+    date: '1963-06-21'
+    thread: cuba
+    c: In Rusk's office, on renewed exile raids, the CIA promises that "every trace of U.S. involvement in the program possible would be concealed"; Rusk yields, then argues that exploring closer relations with Castro might be good. McCone holds a rapprochement would make Castro respectable in Latin America; he agrees to probe what Castro has in mind, but files that he made it clear he "felt a rapprochement out of the question."
+    n: '[[w.schoultz-that-infernal-little-cuban]], 210. Made public: FRUS 1961–63, XI (1996). To check: FitzGerald, memorandum of June 22, and McCone, "Meeting with Secretary Rusk—21 June 1963—re Cuba," June 24, 1963, FRUS 1961–63, XI, 842–45 (cited by [[w.schoultz-that-infernal-little-cuban]], 211 n.138). Names: Rusk, McCone, Castro.'
+    tags: [name:rusk-dean, name:mccone-john-a, name:castro-fidel]
   - id: cal.1963-06-22.civil-rights-bill
     when: June 22
     date: '1963-06-22'
