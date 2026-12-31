@@ -242,7 +242,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
+    n: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). [[w.freedman-kennedys-wars]], 84. Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
     src:
       c: 3ab20b26
       rows:
@@ -251,12 +251,6 @@ entries:
         - 'w.freedman-kennedys-wars 84: 3'
     tags: [name:kennedy-john-f, name:seaborg-glenn-t, name:bundy-mcgeorge, name:rusk-dean, a:place:christmas-island, a:place:nevada]
     aliases: [cal.1961-12-01.testing-7]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
-        theirs: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105) (NSAM 116). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). [[w.freedman-kennedys-wars]], 84. Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
-        base: '[FRUS 1961–63, VII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v07/d105) (NSAM 116). [FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–53. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg, McGeorge Bundy, Rusk.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-01.testing-2
     when: Dec. 1
     date: '1961-12-01'
@@ -9088,44 +9082,8 @@ entries:
         - 'w.goodwin-remembering-america 214: 1, 3'
         - 'w.hsca-final-report 27: 1, 2, 3'
         - 'w.beschloss-crisis-years 349: 1, 2, 3'
+        - 'w.freedman-kennedys-wars 229: 1'
     tags: [name:kennedy-john-f, name:odonnell-kenneth-p, name:powers-david-f, ok:note-substance, a:place:caracas, a:place:bogota]
-    conflict:
-      - field: src
-        ours:
-          c: 9bf2fead
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
-            - 'w.reeves-president-kennedy 267–68: 1'
-            - 'w.nixon-six-crises 223: 1'
-            - 'w.salinger-with-kennedy 167–68: 2'
-            - 'w.salinger-with-kennedy 167: 2'
-            - 'w.goodwin-remembering-america 214: 1, 3'
-            - 'w.hsca-final-report 27: 1, 2, 3'
-            - 'w.beschloss-crisis-years 349: 1, 2, 3'
-        theirs:
-          c: 9bf2fead
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
-            - 'w.reeves-president-kennedy 267–68: 1'
-            - 'w.nixon-six-crises 223: 1'
-            - 'w.salinger-with-kennedy 167–68: ?'
-            - 'w.salinger-with-kennedy 167: 2'
-            - 'w.goodwin-remembering-america 214: 1, 3'
-            - 'w.hsca-final-report 27: 1, 2, 3'
-            - 'w.beschloss-crisis-years 349: 1, 2, 3'
-            - 'w.freedman-kennedys-wars 229: 1'
-        base:
-          c: 9bf2fead
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
-            - 'w.reeves-president-kennedy 267–68: 1'
-            - 'w.nixon-six-crises 223: 1'
-            - 'w.salinger-with-kennedy 167–68: ?'
-            - 'w.salinger-with-kennedy 167: 2'
-            - 'w.goodwin-remembering-america 214: 1, 3'
-            - 'w.hsca-final-report 27: 1, 2, 3'
-            - 'w.beschloss-crisis-years 349: 1, 2, 3'
-        from: git merge lists/cal/196112.yaml
     short: Kennedy in Caracas and Bogotá
     variants:
       - unit: '2'
@@ -9138,7 +9096,7 @@ entries:
     place: honolulu
     thread: vietnam
     c: 'Honolulu.{1} McNamara''s first conference on Vietnam, nine hours, with Lemnitzer, Felt and men from Washington and Saigon;{2} one a month to follow.{3} "Money is no object";{4} the one restriction "that combat troops will not be introduced."{5} Results to show in thirty days.{6} On Diệm: "we are stuck with him and must make the best of it."{7} With them William Bundy, Nolting and McGarr. An agenda, from Viet Cong operations to specific military measures, takes a sitting ending at 6:15 p.m.{8} McNamara''s principal statement besides.{9} Also: a smaller operation; the command question; Nolting on command.{11} A decision there calls for a defoliant operation plan, Felt says on Dec. 28.{12} McNamara suggests clearing a "test province", any the Vietnamese government accepts and resources can be had for. McGarr briefs him on preliminary plans for an operation in Zone D.{13}'
-    n: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
+    n: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3; [[w.freedman-kennedys-wars]], 334. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
     src:
       c: '95878082'
       rows:
@@ -9160,12 +9118,6 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d13: 13'
         - 'w.freedman-kennedys-wars 334: 2, 7'
     tags: [name:mcnamara-robert-s, name:lemnitzer-lyman-l, name:felt-harry-d, name:ngo-dinh-diem, name:bundy-william, name:nolting-frederick-e-jr, name:mcgarr-lionel-c, a:place:honolulu, a:place:washington, a:place:saigon]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
-        theirs: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325) (Parker to Lemnitzer, Dec. 18); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. [[w.freedman-kennedys-wars]], 334. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
-        base: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325) (Parker to Lemnitzer, Dec. 18); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
-        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-16T18:00Z
       - 1961-12-17T04:15Z
@@ -15621,19 +15573,13 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
+    n: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. [[w.freedman-kennedys-wars]], 113. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
     src:
       c: 32b3cfb5
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d248: 2, 3, 4'
         - 'w.freedman-kennedys-wars 113: 3'
     tags: [name:gromyko-andrei, name:thompson-llewellyn-e, a:place:west-berlin]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
-        theirs: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248) (telegram 1520). [[w.freedman-kennedys-wars]], 113. Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
-        base: '[FRUS 1961–63, XIV, doc. 248](https://history.state.gov/historicaldocuments/frus1961-63v14/d248) (telegram 1520). Made public: FRUS 1961–63, XIV (1993). The order: after [[cal.1961-12-28.berlin-and-vienna-6]], the order of the telegram, FRUS 1961–63, XIV, doc. 248. See [[cal.1961-12-28.berlin-and-vienna-3]]. Names: Gromyko, Thompson. Check: the two reports'' document numbers are not declassified.'
-        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-28.south-asia-3
     when: Dec. 28
     date: '1961-12-28'

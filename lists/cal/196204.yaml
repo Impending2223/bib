@@ -2945,155 +2945,24 @@ entries:
     when: Apr. 8
     date: '1962-04-08'
     thread: cuba
-    c: 'Bay of Pigs prisoners sentenced: thirty years, or $62 million. Castro says the ransom has risen from $28 million to $62 million; the most seriously wounded may go, $2.9 million to be paid for them later. The Cuban military tribunal''s verdict covers 1,179 prisoners, for treason, at hard labor. Sixty wounded freed on credit, Apr. 14. The sixty reach Miami exactly one year after the brigade left Nicaragua for the Bay of Pigs. Check the release date. The trial had begun in March, when it was feared they would be shot.'
-    cuts:
-      -
-        - 62
-        - '1'
-      -
-        - 128
-        - '7'
-      -
-        - 203
-        - '8'
-      -
-        - 293
-        - '4'
-      -
-        - 333
-        - '2'
-      -
-        - 426
-        - '6'
-      -
-        - 450
-        - '3'
-    cut_from:
-      '7': '5'
-      '8': '5'
-    n: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428; [[w.leogrande-back-channel-to-cuba]], 51; [[w.schoultz-that-infernal-little-cuban]], 169. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
+    c: 'Bay of Pigs prisoners sentenced: thirty years, or $62 million.{1} Castro says the ransom has risen from $28 million to $62 million;{7} the most seriously wounded may go, $2.9 million to be paid for them later.{8} The Cuban military tribunal''s verdict covers 1,179 prisoners, for treason, at hard labor.{4} Sixty wounded freed on credit, Apr. 14.{2} The sixty reach Miami exactly one year after the brigade left Nicaragua for the Bay of Pigs.{6} Check the release date.{3} The trial had begun in March, when it was feared they would be shot.{9}'
+    n: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428; [[w.freedman-kennedys-wars]], 233; [[w.leogrande-back-channel-to-cuba]], 51; [[w.schoultz-that-infernal-little-cuban]], 169. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. Check: Freedman gives 1,189 members of the brigade as taken prisoner. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
     src:
-      c: 1426772b
+      c: 61dd4f93
       rows:
         - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
         - 'w.thomas-robert-kennedy 176: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
         - 'w.guthman-we-band-of-brothers 130: 7, 8'
         - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-        - 'w.beschloss-crisis-years 428: 1, 4, 2, 7, 8'
+        - 'w.beschloss-crisis-years 428: 1, 7, 8, 4, 2'
         - 'w.leogrande-back-channel-to-cuba 51: 1, 7, 8, 4, 2, 6, 3'
         - 'w.schoultz-that-infernal-little-cuban 169: 1, 7'
+        - 'w.freedman-kennedys-wars 233: 2, 9'
     tags: [name:castro-fidel, ok:note-substance, a:place:bay-of-pigs, a:place:miami, a:polity:ni]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 62
-            - '1'
-          -
-            - 128
-            - '7'
-          -
-            - 203
-            - '8'
-          -
-            - 293
-            - '4'
-          -
-            - 333
-            - '2'
-          -
-            - 426
-            - '6'
-          -
-            - 450
-            - '3'
-        theirs:
-          -
-            - 62
-            - '1'
-          -
-            - 203
-            - '5'
-          -
-            - 293
-            - '4'
-          -
-            - 333
-            - '2'
-          -
-            - 426
-            - '6'
-          -
-            - 450
-            - '3'
-          -
-            - 519
-            - '7'
-        base:
-          -
-            - 62
-            - '1'
-          -
-            - 203
-            - '5'
-          -
-            - 293
-            - '4'
-          -
-            - 333
-            - '2'
-          -
-            - 426
-            - '6'
-          -
-            - 450
-            - '3'
-        from: git merge lists/cal/196204.yaml
-      - field: cut_from
-        ours:
-          '7': '5'
-          '8': '5'
-        theirs: null
-        base: null
-        from: git merge lists/cal/196204.yaml
-      - field: n
-        ours: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428; [[w.leogrande-back-channel-to-cuba]], 51; [[w.schoultz-that-infernal-little-cuban]], 169. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        theirs: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428; [[w.freedman-kennedys-wars]], 233. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. Check: Freedman gives 1,189 members of the brigade as taken prisoner. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        base: '[FRUS vol. 10, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v10/d321). [[w.schlesinger-robert-kennedy-and-his]], 470 (the sentence; the sixty to Miami "exactly one year after they had left Nicaragua"); [[w.guthman-we-band-of-brothers]], 130 (thirty years; the ransom up from $28 million to $62 million; sixty wounded to Miami, Apr. 14); [[w.thomas-robert-kennedy]], 176 (1,189 men, thirty years at hard labor; $62 million); [[w.guthman-we-band-of-brothers]], 130; [[w.schlesinger-robert-kennedy-and-his]], 470; [[w.beschloss-crisis-years]], 428. Check: Thomas, 176, has 1,189 men; FRUS, X, doc. 321, has 1,179. To check: Alvaro Sanchez, Jr., "Policy Memorandum," May 2, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.7). See [[cal.1961-04-15.cuba]]. Names: Castro.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: 1426772b
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 7, 8'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 4, 2, 7, 8'
-            - 'w.leogrande-back-channel-to-cuba 51: 1, 7, 8, 4, 2, 6, 3'
-            - 'w.schoultz-that-infernal-little-cuban 169: 1, 7'
-        theirs:
-          c: 61dd4f93
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 5'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 5, 4, 2'
-            - 'w.freedman-kennedys-wars 233: 2, 7'
-        base:
-          c: 1426772b
-          rows:
-            - 'via w.schlesinger-robert-kennedy-and-his 470 n.7: 2'
-            - 'w.thomas-robert-kennedy 176: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d321: 1, 4, 2, 3'
-            - 'w.guthman-we-band-of-brothers 130: 5'
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2, 6'
-            - 'w.beschloss-crisis-years 428: 1, 5, 4, 2'
-        from: git merge lists/cal/196204.yaml
+    cut_from:
+      '7': '5'
+      '8': '5'
   - id: cal.1962-04-08.opinion
     when: Apr. 8
     date: '1962-04-08'
@@ -3111,32 +2980,14 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962); [[w.schoultz-that-infernal-little-cuban]], 194. Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962); [[w.freedman-kennedys-wars]], 158; [[w.schoultz-that-infernal-little-cuban]], 194. Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
     src:
       c: fac6ad2d
       rows:
         - 'w.schoultz-that-infernal-little-cuban 194: 3'
         - 'w.sen-church-alleged-assassination-plots 84, 134: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 158: 3'
     tags: [name:harvey-william-k, name:rosselli-john, name:edwards-sheffield, a:place:new-york-city, a:polity:cu]
-    conflict:
-      - field: n
-        ours: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962); [[w.schoultz-that-infernal-little-cuban]], 194. Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
-        theirs: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962); [[w.freedman-kennedys-wars]], 158. Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
-        base: '[[w.sen-church-alleged-assassination-plots]], 84, 134 (I.G. Report, 43; Edwards, memorandum of May 14, 1962). Made public: the Church Committee''s interim report, Nov. 20, 1975. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, the memorandum of May 14, 1962: the meeting in New York City "arranged for 9 April") (NARA JFK record 157-10002-10048). To check: Inspector General''s Report, 1967, 43 (cited by [[w.sen-church-alleged-assassination-plots]], 84); Memo, Edwards to the Attorney General, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 134). See [[cal.1962-04.cuba-2]]. Names: Harvey, Rosselli, Edwards. Check: the day.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: fac6ad2d
-          rows:
-            - 'w.schoultz-that-infernal-little-cuban 194: 3'
-            - 'w.sen-church-alleged-assassination-plots 84, 134: 2, 3, 4'
-        theirs:
-          c: fac6ad2d
-          rows:
-            - 'w.freedman-kennedys-wars 158: 3'
-            - 'w.sen-church-alleged-assassination-plots 84, 134: 2, 3, 4'
-        base: null
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-08.china-leadership
     when: Apr. 8
     date: '1962-04-08'
@@ -3642,58 +3493,16 @@ entries:
     when: Apr. 10
     date: '1962-04-10'
     thread: cuba
-    c: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying."{1} He reminds McCone that Lansdale''s plan rests on frustration building in Cuba and that Mongoose will take too long, and asks why not trigger the climactic moment directly or, failing that, create a provocation and intervene with force enough "to eliminate organized military opposition."{2}'
-    n: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42); [[w.schoultz-that-infernal-little-cuban]], 180. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone, Lansdale.'
+    c: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying."{1} He reminds McCone that Lansdale''s plan rests on frustration building in Cuba and that Mongoose will take too long, and asks why not trigger the climactic moment directly or, failing that, create a provocation and intervene with force enough "to eliminate organized military opposition."{2} He asks for "maximum use of CIA and military resources" to stir a revolt or a provocation against American lives and property that would justify intervention.{3}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42); [[w.freedman-kennedys-wars]], 157; [[w.schoultz-that-infernal-little-cuban]], 180. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone, Lansdale.'
     src:
-      c: 4128d473
+      c: f01a6ea9
       rows:
         - 'w.sen-church-alleged-assassination-plots 145: 1'
         - 'w.schlesinger-robert-kennedy-and-his 479: 1'
         - 'w.schoultz-that-infernal-little-cuban 180: 2'
+        - 'w.freedman-kennedys-wars 157: 1, 3'
     tags: [name:harvey-william-k, name:mccone-john-a, a:polity:cu, name:lansdale-edward-g]
-    conflict:
-      - field: c
-        ours: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying." He reminds McCone that Lansdale''s plan rests on frustration building in Cuba and that Mongoose will take too long, and asks why not trigger the climactic moment directly or, failing that, create a provocation and intervene with force enough "to eliminate organized military opposition."'
-        theirs: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying." He asks for "maximum use of CIA and military resources" to stir a revolt or a provocation against American lives and property that would justify intervention.'
-        base: 'Harvey to McCone: "To permit requisite flexibility and professionalism for a maximum operational effort against Cuba, the tight controls exercised by the Special Group and the present time-consuming coordination and briefing procedures should, if at all possible, be made less restrictive and less stultifying."'
-        from: git merge lists/cal/196204.yaml
-      - field: cuts
-        ours:
-          -
-            - 311
-            - '1'
-          -
-            - 598
-            - '2'
-        theirs:
-          -
-            - 311
-            - '1'
-          -
-            - 470
-            - '2'
-        base: null
-        from: git merge lists/cal/196204.yaml
-      - field: n
-        ours: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42); [[w.schoultz-that-infernal-little-cuban]], 180. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone, Lansdale.'
-        theirs: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42); [[w.freedman-kennedys-wars]], 157. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone.'
-        base: '[[w.sen-church-alleged-assassination-plots]], 145 (Memo, Harvey to McCone, Apr. 10, 1962; Harvey''s complaint about the Special Group (Augmented)''s requirement of advance approval for "major operations going beyond the collection of intelligence"); [[w.schlesinger-robert-kennedy-and-his]], 479 (n.42). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to McCone, Apr. 10, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 145). See [[cal.1962-03-14.cuba]]. Names: Harvey, McCone.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: 4128d473
-          rows:
-            - 'w.sen-church-alleged-assassination-plots 145: 1'
-            - 'w.schlesinger-robert-kennedy-and-his 479: 1'
-            - 'w.schoultz-that-infernal-little-cuban 180: 2'
-        theirs:
-          c: 5bb76588
-          rows:
-            - 'w.sen-church-alleged-assassination-plots 145: 1'
-            - 'w.schlesinger-robert-kennedy-and-his 479: 1'
-            - 'w.freedman-kennedys-wars 157: 1, 2'
-        base: null
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-10.china-leadership
     when: Apr. 10–15
     date: '1962-04-10'
@@ -5861,35 +5670,14 @@ entries:
     date: '1962-04-14'
     thread: cuba
     also: [robert-kennedy]
-    c: 'Sanchez of the Cuban Families Committee calls Robert Kennedy after the sixty prisoners reach Miami. Kennedy: "I saw you on TV ... I watched everything." The government cannot pay the ransom; he advises the exiles to form a fund-raising committee.{1} The idea of ransom has drawn a bad press; forget about a sponsoring chairman, Robert Kennedy says, "what you need is a man who knows how to deal with Castro."{4}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470; [[w.leogrande-back-channel-to-cuba]], 51. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). Check: LeoGrande and Kornbluh put Robert Kennedy''s advice to Ruiz-Williams in June 1962 (51). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
+    c: 'Sanchez of the Cuban Families Committee calls Robert Kennedy after the sixty prisoners reach Miami. Kennedy: "I saw you on TV ... I watched everything." The government cannot pay the ransom; he advises the exiles to form a fund-raising committee.{1} The idea of ransom has drawn a bad press; forget about a sponsoring chairman, Robert Kennedy says, "what you need is a man who knows how to deal with Castro."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470; [[w.leogrande-back-channel-to-cuba]], 51. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). Check: LeoGrande and Kornbluh put Robert Kennedy''s advice to Ruiz-Williams in June 1962 (51). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy.'
     src:
-      c: c029db4c
+      c: 5a5a6c81
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2'
         - 'w.leogrande-back-channel-to-cuba 51: 1, 2'
     tags: [ok:fields-place, name:kennedy-robert-f, a:place:miami, a:polity:cu]
-    conflict:
-      - field: n
-        ours: '[[w.schlesinger-robert-kennedy-and-his]], 470; [[w.leogrande-back-channel-to-cuba]], 51. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). Check: LeoGrande and Kornbluh put Robert Kennedy''s advice to Ruiz-Williams in June 1962 (51). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
-        theirs: '[[w.schlesinger-robert-kennedy-and-his]], 470. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy.'
-        base: '[[w.schlesinger-robert-kennedy-and-his]], 470. Check: the day; the page has the call after the sixty arrive, Apr. 14 ([[w.guthman-we-band-of-brothers]], 130). See [[cal.1962-04-08.cuba]]. Names: Robert Kennedy, Donovan, Abel, Powers.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: c029db4c
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2'
-            - 'w.leogrande-back-channel-to-cuba 51: 1, 2'
-        theirs:
-          c: 5a5a6c81
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 4'
-        base:
-          c: c029db4c
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 470: 1, 2'
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-14.cuba-2
     when: Apr. 14
     date: '1962-04-14'
@@ -11159,9 +10947,9 @@ entries:
     at: before 1962-04-11
     thread: cuba
     c: Harvey approaches Rosselli for another try at Castro, cutting out Maheu.{1} Harvey, on "explicit orders" from Helms by his testimony, asks Edwards to put him in touch with Rosselli; the Support Chief introduces them in Miami. Harvey tells Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus."{2} Helms, finding few assets in Cuba, is "willing to try almost anything", and McCone is not told.{3}
-    n: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83; [[w.schoultz-that-infernal-little-cuban]], 194. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
+    n: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83; [[w.freedman-kennedys-wars]], 158; [[w.freedman-kennedys-wars]], 157; [[w.schoultz-that-infernal-little-cuban]], 194. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
     src:
-      c: d2f993bf
+      c: 985ffb5c
       rows:
         - 'w.thomas-robert-kennedy 158: 1'
         - 'w.jones-bay-of-pigs 158–59: ?'
@@ -11173,54 +10961,9 @@ entries:
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94: 1'
         - 'w.sen-church-alleged-assassination-plots 83: 1, 2'
         - 'w.schoultz-that-infernal-little-cuban 194: 1'
+        - 'w.freedman-kennedys-wars 158: 1'
+        - 'w.freedman-kennedys-wars 157: 3'
     tags: [name:harvey-william-k, name:rosselli-john, name:castro-fidel, name:maheu-robert-a, name:edwards-sheffield, name:helms-richard, name:giancana-sam, ok:note-substance, a:place:miami]
-    conflict:
-      - field: n
-        ours: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83; [[w.schoultz-that-infernal-little-cuban]], 194. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
-        theirs: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83; [[w.freedman-kennedys-wars]], 158; [[w.freedman-kennedys-wars]], 157. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
-        base: '[S. Rep. No. 94-465, 83 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94) (Harvey and Rosselli, April 1962; the report''s account of Rosselli''s testimony, June 24, 1975). [[w.thomas-robert-kennedy]], 158; [[w.jones-bay-of-pigs]], 158–59 (Harvey to Roselli, April 1962: the poison scheme revived; not Maheu cut out); [[w.schlesinger-robert-kennedy-and-his]], 485 (in April 1962 Helms, now Bissell''s successor, ordered Harvey to reactivate the Castro project; Harvey told Rosselli to cut out Maheu and Giancana; the plot ended in February 1963); [[w.sen-church-alleged-assassination-plots]], 83 (Harvey, on "explicit orders" from Helms by his testimony, asked Edwards in early April 1962 to put him in touch with Rosselli; the Support Chief introduced them in Miami; Harvey told Rosselli to keep his Cuban contacts but not to deal with Maheu or Giancana, "untrustworthy" and "surplus"); [[w.sen-church-alleged-assassination-plots]], 83. Edwards, testimony, May 30, 1975, Church Committee, 20 (Edwards Exhibit 1, his memorandum of May 14, 1962: "In early April Mr. William Harvey asked me to arrange a contact with" Rosselli; Edwards told Harvey he would take no part in future operations proposed for Rosselli) (NARA JFK record 157-10002-10048). To check: Senate Select Committee, *Alleged Assassination Plots Involving Foreign Leaders: An Interim Report* (1975), 83–84 (cited by [[w.thomas-robert-kennedy]], 158); O''Connell testimony, May 30, 1975; Harvey testimony, June 25, 1975; Roselli testimony, June 24, 1975, Church Committee; the CIA Inspector General''s report, 1967, 7, 29–33, 45–47 (cited by [[w.jones-bay-of-pigs]], 159 n.14). Names: Harvey, Rosselli, Castro, Maheu, Edwards, Helms, Giancana. Check: the day.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: d2f993bf
-          rows:
-            - 'w.thomas-robert-kennedy 158: 1'
-            - 'w.jones-bay-of-pigs 158–59: ?'
-            - 'via w.jones-bay-of-pigs 159 n.14a: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14b: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14e: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14f: 1'
-            - 'w.schlesinger-robert-kennedy-and-his 485: 1'
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94: 1'
-            - 'w.sen-church-alleged-assassination-plots 83: 1, 2'
-            - 'w.schoultz-that-infernal-little-cuban 194: 1'
-        theirs:
-          c: 985ffb5c
-          rows:
-            - 'w.thomas-robert-kennedy 158: 1'
-            - 'w.jones-bay-of-pigs 158–59: ?'
-            - 'via w.jones-bay-of-pigs 159 n.14a: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14b: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14e: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14f: 1'
-            - 'w.schlesinger-robert-kennedy-and-his 485: 1'
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94: 1'
-            - 'w.sen-church-alleged-assassination-plots 83: 1, 2'
-            - 'w.freedman-kennedys-wars 158: 1'
-            - 'w.freedman-kennedys-wars 157: 3'
-        base:
-          c: d2f993bf
-          rows:
-            - 'w.thomas-robert-kennedy 158: 1'
-            - 'w.jones-bay-of-pigs 158–59: ?'
-            - 'via w.jones-bay-of-pigs 159 n.14a: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14b: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14e: 1'
-            - 'via w.jones-bay-of-pigs 159 n.14f: 1'
-            - 'w.schlesinger-robert-kennedy-and-his 485: 1'
-            - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=94: 1'
-            - 'w.sen-church-alleged-assassination-plots 83: 1, 2'
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04.cuba-bay-of-pigs
     when: Apr., early
     date: 1962-04

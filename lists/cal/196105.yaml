@@ -72,48 +72,15 @@ entries:
     src:
       c: e9e4558d
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 2, 3, 4'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 2, 4'
-        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 2, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 5, 6, 3, 4'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 5, 6, 4'
+        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 5, 6, 4'
         - 'w.sorensen-kennedy 644: 1'
         - 'w.poole-joint-chiefs-of-staff 130: 1'
-        - 'w.rust-before-the-quagmire 260: 2'
-        - 'w.rust-before-the-quagmire 260 and n.13: 2'
+        - 'w.rust-before-the-quagmire 260: 5, 6'
+        - 'w.rust-before-the-quagmire 260 and n.13: 5, 6'
+        - 'w.freedman-kennedys-wars 302: 5'
     tags: [name:mcnamara-robert-s, name:taylor-maxwell, name:dulles-allen-w, name:kennedy-john-f, a:polity:la, a:polity:th, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: e9e4558d
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 2, 3, 4'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 2, 4'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 2, 4'
-            - 'w.sorensen-kennedy 644: 1'
-            - 'w.poole-joint-chiefs-of-staff 130: 1'
-            - 'w.rust-before-the-quagmire 260: 2'
-            - 'w.rust-before-the-quagmire 260 and n.13: 2'
-        theirs:
-          c: e9e4558d
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 5, 6, 3, 4'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 5, 6, 4'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 5, 6, 4'
-            - 'w.sorensen-kennedy 644: 1'
-            - 'w.poole-joint-chiefs-of-staff 130: 1'
-            - 'w.rust-before-the-quagmire 260: ?'
-            - 'w.rust-before-the-quagmire 260 and n.13: ?'
-            - 'w.freedman-kennedys-wars 302: 5'
-        base:
-          c: e9e4558d
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 2, 3, 4'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 2, 4'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 2, 4'
-            - 'w.sorensen-kennedy 644: 1'
-            - 'w.poole-joint-chiefs-of-staff 130: 1'
-            - 'w.rust-before-the-quagmire 260: ?'
-            - 'w.rust-before-the-quagmire 260 and n.13: ?'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-01.cuba
     when: May 1
     date: '1961-05-01'
@@ -510,7 +477,7 @@ entries:
     thread: cuba
     also: [communist-parties-abroad]
     c: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country.{1} After a fourteen-hour May Day march past he announces a socialist constitution, the expulsion of all foreign priests, mainly some 400 Spaniards, and nationalization of all private schools; by the press, the government declared socialist, there will be no more elections, the people already in power through the revolution.{2} "Rights do not come from size," he says; Cuba's right is as respectable as that of any country.{3}
-    n: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14. [[w.schoultz-that-infernal-little-cuban]], 169. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
+    n: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14; [[w.freedman-kennedys-wars]], 148. [[w.schoultz-that-infernal-little-cuban]], 169. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
     src:
       c: 5fd8e658
       rows:
@@ -518,35 +485,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
         - 'w.aapd-1961 no. 140, 624 n.14: 2'
         - 'w.schoultz-that-infernal-little-cuban 169: 3'
+        - 'w.freedman-kennedys-wars 148: 1'
     tags: [name:castro-fidel, a:place:havana, a:polity:cu]
-    conflict:
-      - field: n
-        ours: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14. [[w.schoultz-that-infernal-little-cuban]], 169. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
-        theirs: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14. [[w.freedman-kennedys-wars]], 148. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
-        base: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: 5fd8e658
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
-            - 'w.aapd-1961 no. 140, 624 n.14: 2'
-            - 'w.schoultz-that-infernal-little-cuban 169: 3'
-        theirs:
-          c: d018101d
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
-            - 'w.aapd-1961 no. 140, 624 n.14: 2'
-            - 'w.freedman-kennedys-wars 148: 1'
-        base:
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
-            - 'w.aapd-1961 no. 140, 624 n.14: 2'
-          c: d018101d
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-01.trade
     when: May 1
     date: '1961-05-01'
@@ -833,51 +773,21 @@ entries:
     date: '1961-05-02'
     thread: laos
     also: [defense]
-    c: 'McNamara and Gilpatric to Kennedy, "Alternative Courses of Action in Laos," the Chiefs'' and two service secretaries'' views attached. Laos "one of the least favorable places in the world for direct U.S. military intervention," but intervention: 48 hours for a cease-fire at the present line, then forces to hold the vital centers.{4} "At some point, we may have to initiate the use of nuclear weapons."{5} McNamara and Gilpatric favor intervention, believing Lemnitzer does.{2} They hold that the President''s statements and the SEATO resolution commit the U.S. to act.{3}'
+    c: 'McNamara and Gilpatric to Kennedy, "Alternative Courses of Action in Laos," the Chiefs'' and two service secretaries'' views attached. Laos "one of the least favorable places in the world for direct U.S. military intervention," but intervention: 48 hours for a cease-fire at the present line, then forces to hold the vital centers.{6} "At some point, we may have to initiate the use of nuclear weapons."{7} McNamara and Gilpatric favor intervention, believing Lemnitzer does.{2} They hold that the President''s statements and the SEATO resolution commit the U.S. to act.{3}'
     n: '[FRUS 1961–63, XXIV, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v24/d75) (the memorandum; Kennedy Library, President''s Office Files, Laos Security, Alternative Papers I; Top Secret). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 242–43; [[w.poole-joint-chiefs-of-staff]], 130–31 (Lemnitzer: only immediate military action can keep the key areas; the NSC''s contingency planning that afternoon); [[w.rust-before-the-quagmire]], 260–61 (Burke''s and White''s advice); [[w.rust-before-the-quagmire]], 260 and n.13 (Burke''s and White''s advice; not the memorandum''s other terms); [[w.freedman-kennedys-wars]], 303. To check: SecDef (McNamara) and DepSecDef (Gilpatric) for the President, May 2, 1961, NSF, JFKL; abridged in FRUS 1961–63, XXIV, 166–70 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 243 n.54). See [[cal.1961-05-01.laos]]. Names: McNamara, Gilpatric, Kennedy, Lemnitzer.'
     src:
-      c: f05a8ef0
+      c: 88c0815f
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 1'
-        - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 1'
-        - 'w.poole-joint-chiefs-of-staff 130–31: 1'
-        - 'w.rust-before-the-quagmire 260–61: 1'
-        - 'w.rust-before-the-quagmire 260 and n.13: 1'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 6, 7'
+        - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 6, 7'
+        - 'w.poole-joint-chiefs-of-staff 130–31: 6'
+        - 'w.rust-before-the-quagmire 260–61: 6'
+        - 'w.rust-before-the-quagmire 260 and n.13: 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: 2, 3'
+        - 'w.freedman-kennedys-wars 303: 6'
     gloss:
       - 'Sorensen (1965), on Kennedy''s posture on forestalling a Communist victory in Laos: it "combined bluff with real determination in proportions he made known to no one" ([[w.rust-before-the-quagmire]], 261).'
     tags: [name:mcnamara-robert-s, name:gilpatric-roswell-l, name:kennedy-john-f, name:lemnitzer-lyman-l, a:polity:la, a:polity:th, a:polity:rvn, a:polity:pathet-lao, a:polity:drv, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: f05a8ef0
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 1'
-            - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 1'
-            - 'w.poole-joint-chiefs-of-staff 130–31: 1'
-            - 'w.rust-before-the-quagmire 260–61: 1'
-            - 'w.rust-before-the-quagmire 260 and n.13: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: 2, 3'
-        theirs:
-          c: 88c0815f
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 4, 5'
-            - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 4, 5'
-            - 'w.poole-joint-chiefs-of-staff 130–31: ?'
-            - 'w.rust-before-the-quagmire 260–61: ?'
-            - 'w.rust-before-the-quagmire 260 and n.13: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: 2, 3'
-            - 'w.freedman-kennedys-wars 303: 4'
-        base:
-          c: f05a8ef0
-          rows:
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 1'
-            - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 1'
-            - 'w.poole-joint-chiefs-of-staff 130–31: ?'
-            - 'w.rust-before-the-quagmire 260–61: ?'
-            - 'w.rust-before-the-quagmire 260 and n.13: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: 2, 3'
-        from: git merge lists/cal/196105.yaml
     time_range:
       - 1961-05-02T13:00Z
       - 1961-05-02T21:00Z
@@ -2960,7 +2870,7 @@ entries:
     place: washington
     thread: cuba
     c: 'The Interagency Task Force on Cuba''s paper for the NSC, "Cuba and Communism in the Hemisphere": no sure way of overthrowing Castro short of American military intervention, and its costs outweigh its advantages.{1} No intervention now, nothing to foreclose it later; the program''s other parts approved by the whole task force.{2} No danger of effective direct attack on the United States and only a remote possibility of Cuba''s becoming a Soviet base for strategic attack, but Cuba a clear exporter of aid to revolution and a stimulus to it.{3} By Schlesinger''s journal of May 4–5, at the task force: "complete agreement ... against any thought of direct intervention"; general opposition, the Pentagon and CIA dissenting, to a Cuban Freedom Brigade in the Army.{4}'
-    n: '[FRUS 1961–63, X, doc. 202](https://history.state.gov/historicaldocuments/frus1961-63v10/d202). [[w.schlesinger-robert-kennedy-and-his]], 472–73; [[w.schoultz-that-infernal-little-cuban]], 171; [[w.schoultz-that-infernal-little-cuban]], 172. Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 150–51; [FRUS 1961–63, V, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v05/d58) (editorial note). The Council: [[cal.1961-05-05.cuba]]. Names: Castro, Schlesinger. Check: Jones has the task force insist that military intervention was the only way (150); the paper recommends none now.'
+    n: '[FRUS 1961–63, X, doc. 202](https://history.state.gov/historicaldocuments/frus1961-63v10/d202). [[w.schlesinger-robert-kennedy-and-his]], 472–73; [[w.freedman-kennedys-wars]], 149; [[w.schoultz-that-infernal-little-cuban]], 171; [[w.schoultz-that-infernal-little-cuban]], 172. Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 150–51; [FRUS 1961–63, V, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v05/d58) (editorial note). The Council: [[cal.1961-05-05.cuba]]. Names: Castro, Schlesinger. Check: Jones has the task force insist that military intervention was the only way (150); the paper recommends none now.'
     src:
       c: 95b4f85c
       rows:
@@ -2971,42 +2881,8 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 472–73: 4'
         - 'w.schoultz-that-infernal-little-cuban 171: 1'
         - 'w.schoultz-that-infernal-little-cuban 172: 3'
+        - 'w.freedman-kennedys-wars 149: 1'
     tags: [name:castro-fidel, a:polity:cu, a:polity:us, a:polity:ussr, name:schlesinger-arthur-m-jr]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, X, doc. 202](https://history.state.gov/historicaldocuments/frus1961-63v10/d202). [[w.schlesinger-robert-kennedy-and-his]], 472–73; [[w.schoultz-that-infernal-little-cuban]], 171; [[w.schoultz-that-infernal-little-cuban]], 172. Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 150–51; [FRUS 1961–63, V, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v05/d58) (editorial note). The Council: [[cal.1961-05-05.cuba]]. Names: Castro, Schlesinger. Check: Jones has the task force insist that military intervention was the only way (150); the paper recommends none now.'
-        theirs: '[FRUS 1961–63, X, doc. 202](https://history.state.gov/historicaldocuments/frus1961-63v10/d202). [[w.schlesinger-robert-kennedy-and-his]], 472–73; [[w.freedman-kennedys-wars]], 149. Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 150–51; [FRUS 1961–63, V, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v05/d58) (editorial note). The Council: [[cal.1961-05-05.cuba]]. Names: Castro, Schlesinger. Check: Jones has the task force insist that military intervention was the only way (150); the paper recommends none now.'
-        base: '[FRUS 1961–63, X, doc. 202](https://history.state.gov/historicaldocuments/frus1961-63v10/d202). [[w.schlesinger-robert-kennedy-and-his]], 472–73. Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 150–51; [FRUS 1961–63, V, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v05/d58) (editorial note). The Council: [[cal.1961-05-05.cuba]]. Names: Castro, Schlesinger. Check: Jones has the task force insist that military intervention was the only way (150); the paper recommends none now.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: 95b4f85c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d202: 1, 2'
-            - 'w.jones-bay-of-pigs 150: 1'
-            - 'via w.jones-bay-of-pigs 151 n.49d: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d58: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 4'
-            - 'w.schoultz-that-infernal-little-cuban 171: 1'
-            - 'w.schoultz-that-infernal-little-cuban 172: 3'
-        theirs:
-          c: 95b4f85c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d202: 1, 2'
-            - 'w.jones-bay-of-pigs 150: 1'
-            - 'via w.jones-bay-of-pigs 151 n.49d: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d58: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 4'
-            - 'w.freedman-kennedys-wars 149: 1'
-        base:
-          c: 95b4f85c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d202: 1, 2'
-            - 'w.jones-bay-of-pigs 150: 1'
-            - 'via w.jones-bay-of-pigs 151 n.49d: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d58: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 4'
-        from: git merge lists/cal/196105.yaml
     time_range:
       - 1961-05-04T13:00Z
       - 1961-05-04T21:00Z
@@ -3583,19 +3459,13 @@ entries:
     also: [defense, soviet-union]
     part_of: cal.1961-05-04.testing
     c: 'Rusk: generate pressure on the Soviets only through diplomacy, for stirred public opinion might turn on the U.S. if it resumed testing. Bundy: brief the Chiefs, lest it be said, on the Hill especially, that the military were not consulted, and analyze the options at once.{2} Kennedy agrees the Chiefs should have their say; a resumption might wait for an event such as a Berlin crisis, or start with seismic tests only.{3} Dean: decide before the talks merge with the comprehensive negotiations on July 31. McCloy: probe on the triad.{4}'
-    n: '[FRUS 1961–63, VII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v07/d21). Kennedy: the U.S. might tell the Soviets it saw little point in comprehensive talks unless the triad were settled. Check: the place. Made public: FRUS 1961–63, VII (1995). See [[cal.1961-05-04.testing]]. Names: Rusk, Bundy, Kennedy, Dean, McCloy, Scoville.'
+    n: '[FRUS 1961–63, VII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v07/d21). Kennedy: the U.S. might tell the Soviets it saw little point in comprehensive talks unless the triad were settled. [[w.freedman-kennedys-wars]], 52 (Kennedy''s preference to wait for an event such as a Berlin crisis). Check: the place. Made public: FRUS 1961–63, VII (1995). See [[cal.1961-05-04.testing]]. Names: Rusk, Bundy, Kennedy, Dean, McCloy.'
     src:
       c: '93924458'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d21: 2, 3, 4'
         - 'w.freedman-kennedys-wars 52: 3'
     tags: [name:rusk-dean, name:bundy-mcgeorge, name:kennedy-john-f, name:dean-arthur-h, name:mccloy-john-j, name:tsarapkin-semen-k, a:place:berlin, a:place:nevada]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, VII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v07/d21). Kennedy: the U.S. might tell the Soviets it saw little point in comprehensive talks unless the triad were settled. Check: the place. Made public: FRUS 1961–63, VII (1995). See [[cal.1961-05-04.testing]]. Names: Rusk, Bundy, Kennedy, Dean, McCloy, Scoville.'
-        theirs: '[FRUS 1961–63, VII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v07/d21) (record of meeting). Kennedy: the U.S. might tell the Soviets it saw little point in comprehensive talks unless the triad were settled. [[w.freedman-kennedys-wars]], 52 (Kennedy''s preference to wait for an event such as a Berlin crisis). Check: the place. Made public: FRUS 1961–63, VII (1995). See [[cal.1961-05-04.testing]]. Names: Rusk, Bundy, Kennedy, Dean, McCloy.'
-        base: '[FRUS 1961–63, VII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v07/d21) (record of meeting). Kennedy: the U.S. might tell the Soviets it saw little point in comprehensive talks unless the triad were settled. Check: the place. Made public: FRUS 1961–63, VII (1995). See [[cal.1961-05-04.testing]]. Names: Rusk, Bundy, Kennedy, Dean, McCloy, Scoville.'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-04.testing-3
     when: May 4
     date: '1961-05-04'
@@ -4155,229 +4025,36 @@ entries:
     place: washington
     thread: cuba
     also: [robert-kennedy, latin-america, thailand]
-    c: '483d NSC meeting, on Cuba. No Navy blockade; an Air Force plan of heavy bombardment, which the other services opposed, rejected. Overflights every two or three days. The exiles to be refugees (Robert Kennedy). The Trading with the Enemy Act to be invoked at an overt act, $30 million in food and drugs exempted. Southeast Asia, last on the agenda: a SEATO force for Thailand and assurances to Sarit and Diệm. Present also: Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith and others. On Vietnam, British Guiana and the Caribbean, below.'
-    cuts:
-      -
-        - 26
-        - '1'
-      -
-        - 165
-        - '2'
-      -
-        - 209
-        - '15'
-      -
-        - 311
-        - '16'
-      -
-        - 410
-        - '4'
-      -
-        - 579
-        - '8'
-      -
-        - 847
-        - '9'
-      -
-        - 944
-        - '10'
-      -
-        - 1095
-        - '11'
-      -
-        - 1148
-        - '14'
-    cut_from:
-      '15': '3'
-      '16': '3'
-    n: '[FRUS 1961–63, X, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v10/d205) (the record of actions, No. 2422). [FRUS 1961–63, XXIII, doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v23/d403) (Editorial Note). [FRUS 1961–63, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v09/d103) (editorial note; the Record of Action not read). FRUS 1961–63, X, docs. [204](https://history.state.gov/historicaldocuments/frus1961-63v10/d204) (Burris''s notes); [206](https://history.state.gov/historicaldocuments/frus1961-63v10/d206) (Burke''s debrief: intervention later, not now; the airlift); [207](https://history.state.gov/historicaldocuments/frus1961-63v10/d207) (McNamara to Yarmolinsky: the Brigade refused, Cuban volunteers to be inducted). [[w.schlesinger-robert-kennedy-and-his]], 472–73 (the Freedom Brigade); [[w.bissell-reflections-of-a-cold]], 199 (the record of actions quoted); [[w.preston-war-council]], 64 (Bundy''s plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 193–94 (the action approved by the President May 16; no separate Cuban force; Cubans to enlist in the American forces); [[w.sen-church-alleged-assassination-plots]], 209 (the Record of Actions: the Task Force on Cuba to prepare plans for crises in Haiti or the Dominican Republic; "Noted the President''s view that the United States should not initiate the overthrow of Trujillo before we knew what government would succeed him, and that any action against Trujillo should be multilateral"; approved by the President May 16; not the meeting''s other business); [[w.schoultz-that-infernal-little-cuban]], 202. [[w.jones-bay-of-pigs]], 150–51 (the bombardment and the blockade refused; the surveillance; the Brigade refused, the volunteers taken). [FRUS 1961–63, X, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v10/d203) (Bundy''s points for decision, from the Nitze task force''s report). Check: FRUS 1961–63, X, doc. 205, gives most of those present by title alone; the names are from the titles. See [[cal.1961-04-15.cuba]]. Names: Robert Kennedy, Schlesinger, McNamara, Burke, Sarit, Ngô Đình Diệm, Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith. Check: Reeves has five hundred more troops ordered to South Vietnam that day (125); by FRUS''s note, Rusk decided the same day on up to 100 more for the MAAG.'
+    c: '483d NSC meeting, on Cuba.{1} No Navy blockade; an Air Force plan of heavy bombardment, which the other services opposed, rejected.{17} Overflights every two or three days.{2} The exiles to be refugees (Robert Kennedy).{15} The Trading with the Enemy Act to be invoked at an overt act, $30 million in food and drugs exempted.{16} Southeast Asia, last on the agenda: a SEATO force for Thailand and assurances to Sarit and Diệm.{10} Present also: Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith and others.{11} On Vietnam, British Guiana and the Caribbean, below.{14}'
+    n: '[FRUS 1961–63, X, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v10/d205) (the record of actions, No. 2422). [FRUS 1961–63, XXIII, doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v23/d403) (Editorial Note). FRUS 1961–63, X, docs. [204](https://history.state.gov/historicaldocuments/frus1961-63v10/d204) (Burris''s notes). [[w.schlesinger-robert-kennedy-and-his]], 472–73 (the Freedom Brigade); [[w.bissell-reflections-of-a-cold]], 199 (the record of actions quoted); [[w.preston-war-council]], 64 (Bundy''s plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 193–94 (the action approved by the President May 16; no separate Cuban force; Cubans to enlist in the American forces); [[w.sen-church-alleged-assassination-plots]], 209 (the Record of Actions: the Task Force on Cuba to prepare plans for crises in Haiti or the Dominican Republic; "Noted the President''s view that the United States should not initiate the overthrow of Trujillo before we knew what government would succeed him, and that any action against Trujillo should be multilateral"; approved by the President May 16; not the meeting''s other business); [[w.freedman-kennedys-wars]], 150; [[w.schoultz-that-infernal-little-cuban]], 202. [[w.jones-bay-of-pigs]], 150–51 (the bombardment and the blockade refused; the surveillance; the Brigade refused, the volunteers taken). [FRUS 1961–63, X, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v10/d203) (Bundy''s points for decision, from the Nitze task force''s report). Check: FRUS 1961–63, X, doc. 205, gives most of those present by title alone; the names are from the titles. See [[cal.1961-04-15.cuba]]. Names: Robert Kennedy, Sarit, Ngô Đình Diệm, Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith. Check: Reeves has five hundred more troops ordered to South Vietnam that day (125); by FRUS''s note, Rusk decided the same day on up to 100 more for the MAAG.'
     src:
-      c: 2676337f
+      c: 4501e012
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d204: 1, 2, 15, 16'
-        - 'w.schlesinger-robert-kennedy-and-his 472–73: 1, 4'
-        - 'via w.schlesinger-robert-kennedy-and-his 473 n.17: 4'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d207: 4'
-        - 'w.jones-bay-of-pigs 150–51: 2, 4'
-        - 'via w.jones-bay-of-pigs 151 n.49a: 2'
-        - 'via w.jones-bay-of-pigs 151 n.49b: 2'
-        - 'via w.jones-bay-of-pigs 151 n.49c: 4'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d206: 8'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d204: 1, 17, 2, 15, 16'
+        - 'w.schlesinger-robert-kennedy-and-his 472–73: 1'
+        - 'w.jones-bay-of-pigs 150–51: 17, 2'
+        - 'via w.jones-bay-of-pigs 151 n.49a: 17, 2'
+        - 'via w.jones-bay-of-pigs 151 n.49b: 17, 2'
         - 'w.bissell-reflections-of-a-cold 199: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d203: 1'
         - 'w.preston-war-council 64: 1'
         - 'via w.preston-war-council 64 n.32b: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 193–94: 1'
         - 'w.sen-church-alleged-assassination-plots 209: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d103: 9'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d403: 10'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d205: 11'
         - 'w.schoultz-that-infernal-little-cuban 202: 16'
+        - 'w.freedman-kennedys-wars 150: 17'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:castro-fidel, name:sarit-thanarat, name:ngo-dinh-diem, name:ribicoff-abraham, name:dulles-allen-w, name:murrow-edward-r, name:bowles-chester, name:johnson-u-alexis, name:achilles-theodore-c, name:smith-stephen-e, name:sorensen-theodore-c, name:bundy-mcgeorge, name:nitze-paul, name:smith-bromley-k, a:polity:cu, a:polity:th, a:place:caribbean]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 26
-            - '1'
-          -
-            - 165
-            - '2'
-          -
-            - 209
-            - '15'
-          -
-            - 311
-            - '16'
-          -
-            - 410
-            - '4'
-          -
-            - 579
-            - '8'
-          -
-            - 847
-            - '9'
-          -
-            - 944
-            - '10'
-          -
-            - 1095
-            - '11'
-          -
-            - 1148
-            - '14'
-        theirs:
-          -
-            - 26
-            - '1'
-          -
-            - 128
-            - '15'
-          -
-            - 165
-            - '16'
-          -
-            - 311
-            - '3'
-          -
-            - 408
-            - '10'
-          -
-            - 559
-            - '11'
-          -
-            - 612
-            - '14'
-        base:
-          -
-            - 26
-            - '1'
-          -
-            - 165
-            - '2'
-          -
-            - 311
-            - '3'
-          -
-            - 410
-            - '4'
-          -
-            - 579
-            - '8'
-          -
-            - 847
-            - '9'
-          -
-            - 944
-            - '10'
-          -
-            - 1095
-            - '11'
-          -
-            - 1148
-            - '14'
-        from: git merge lists/cal/196105.yaml
-      - field: cut_from
-        ours:
-          '15': '3'
-          '16': '3'
-        theirs: null
-        base: null
-        from: git merge lists/cal/196105.yaml
-      - field: n
-        ours: '[FRUS 1961–63, X, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v10/d205) (the record of actions, No. 2422). [FRUS 1961–63, XXIII, doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v23/d403) (Editorial Note). [FRUS 1961–63, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v09/d103) (editorial note; the Record of Action not read). FRUS 1961–63, X, docs. [204](https://history.state.gov/historicaldocuments/frus1961-63v10/d204) (Burris''s notes); [206](https://history.state.gov/historicaldocuments/frus1961-63v10/d206) (Burke''s debrief: intervention later, not now; the airlift); [207](https://history.state.gov/historicaldocuments/frus1961-63v10/d207) (McNamara to Yarmolinsky: the Brigade refused, Cuban volunteers to be inducted). [[w.schlesinger-robert-kennedy-and-his]], 472–73 (the Freedom Brigade); [[w.bissell-reflections-of-a-cold]], 199 (the record of actions quoted); [[w.preston-war-council]], 64 (Bundy''s plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 193–94 (the action approved by the President May 16; no separate Cuban force; Cubans to enlist in the American forces); [[w.sen-church-alleged-assassination-plots]], 209 (the Record of Actions: the Task Force on Cuba to prepare plans for crises in Haiti or the Dominican Republic; "Noted the President''s view that the United States should not initiate the overthrow of Trujillo before we knew what government would succeed him, and that any action against Trujillo should be multilateral"; approved by the President May 16; not the meeting''s other business); [[w.schoultz-that-infernal-little-cuban]], 202. [[w.jones-bay-of-pigs]], 150–51 (the bombardment and the blockade refused; the surveillance; the Brigade refused, the volunteers taken). [FRUS 1961–63, X, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v10/d203) (Bundy''s points for decision, from the Nitze task force''s report). Check: FRUS 1961–63, X, doc. 205, gives most of those present by title alone; the names are from the titles. See [[cal.1961-04-15.cuba]]. Names: Robert Kennedy, Schlesinger, McNamara, Burke, Sarit, Ngô Đình Diệm, Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith. Check: Reeves has five hundred more troops ordered to South Vietnam that day (125); by FRUS''s note, Rusk decided the same day on up to 100 more for the MAAG.'
-        theirs: '[FRUS 1961–63, X, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v10/d205) (the record of actions, No. 2422). [FRUS 1961–63, XXIII, doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v23/d403) (Editorial Note). FRUS 1961–63, X, docs. [204](https://history.state.gov/historicaldocuments/frus1961-63v10/d204) (Burris''s notes). [[w.schlesinger-robert-kennedy-and-his]], 472–73 (the Freedom Brigade); [[w.bissell-reflections-of-a-cold]], 199 (the record of actions quoted); [[w.preston-war-council]], 64 (Bundy''s plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 193–94 (the action approved by the President May 16; no separate Cuban force; Cubans to enlist in the American forces); [[w.sen-church-alleged-assassination-plots]], 209 (the Record of Actions: the Task Force on Cuba to prepare plans for crises in Haiti or the Dominican Republic; "Noted the President''s view that the United States should not initiate the overthrow of Trujillo before we knew what government would succeed him, and that any action against Trujillo should be multilateral"; approved by the President May 16; not the meeting''s other business); [[w.freedman-kennedys-wars]], 150. [[w.jones-bay-of-pigs]], 150–51 (the bombardment and the blockade refused; the surveillance; the Brigade refused, the volunteers taken). [FRUS 1961–63, X, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v10/d203) (Bundy''s points for decision, from the Nitze task force''s report). Check: FRUS 1961–63, X, doc. 205, gives most of those present by title alone; the names are from the titles. See [[cal.1961-04-15.cuba]]. Names: Robert Kennedy, Sarit, Ngô Đình Diệm, Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith. Check: Reeves has five hundred more troops ordered to South Vietnam that day (125); by FRUS''s note, Rusk decided the same day on up to 100 more for the MAAG.'
-        base: '[FRUS 1961–63, X, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v10/d205) (the record of actions, No. 2422). [FRUS 1961–63, XXIII, doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v23/d403) (Editorial Note). [FRUS 1961–63, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v09/d103) (editorial note; the Record of Action not read). FRUS 1961–63, X, docs. [204](https://history.state.gov/historicaldocuments/frus1961-63v10/d204) (Burris''s notes); [206](https://history.state.gov/historicaldocuments/frus1961-63v10/d206) (Burke''s debrief: intervention later, not now; the airlift); [207](https://history.state.gov/historicaldocuments/frus1961-63v10/d207) (McNamara to Yarmolinsky: the Brigade refused, Cuban volunteers to be inducted). [[w.schlesinger-robert-kennedy-and-his]], 472–73 (the Freedom Brigade); [[w.bissell-reflections-of-a-cold]], 199 (the record of actions quoted); [[w.preston-war-council]], 64 (Bundy''s plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 193–94 (the action approved by the President May 16; no separate Cuban force; Cubans to enlist in the American forces); [[w.sen-church-alleged-assassination-plots]], 209 (the Record of Actions: the Task Force on Cuba to prepare plans for crises in Haiti or the Dominican Republic; "Noted the President''s view that the United States should not initiate the overthrow of Trujillo before we knew what government would succeed him, and that any action against Trujillo should be multilateral"; approved by the President May 16; not the meeting''s other business). [[w.jones-bay-of-pigs]], 150–51 (the bombardment and the blockade refused; the surveillance; the Brigade refused, the volunteers taken). [FRUS 1961–63, X, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v10/d203) (Bundy''s points for decision, from the Nitze task force''s report). Check: FRUS 1961–63, X, doc. 205, gives most of those present by title alone; the names are from the titles. See [[cal.1961-04-15.cuba]]. Names: Robert Kennedy, Schlesinger, McNamara, Burke, Sarit, Ngô Đình Diệm, Ribicoff, Dulles, Murrow, Bowles, U. Alexis Johnson, Achilles, Stephen Smith, Sorensen, McGeorge Bundy, Nitze, Bromley Smith. Check: Reeves has five hundred more troops ordered to South Vietnam that day (125); by FRUS''s note, Rusk decided the same day on up to 100 more for the MAAG.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: 2676337f
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d204: 1, 2, 15, 16'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 1, 4'
-            - 'via w.schlesinger-robert-kennedy-and-his 473 n.17: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d207: 4'
-            - 'w.jones-bay-of-pigs 150–51: 2, 4'
-            - 'via w.jones-bay-of-pigs 151 n.49a: 2'
-            - 'via w.jones-bay-of-pigs 151 n.49b: 2'
-            - 'via w.jones-bay-of-pigs 151 n.49c: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d206: 8'
-            - 'w.bissell-reflections-of-a-cold 199: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d203: 1'
-            - 'w.preston-war-council 64: 1'
-            - 'via w.preston-war-council 64 n.32b: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 193–94: 1'
-            - 'w.sen-church-alleged-assassination-plots 209: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d103: 9'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d403: 10'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d205: 11'
-            - 'w.schoultz-that-infernal-little-cuban 202: 16'
-        theirs:
-          c: 4501e012
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d204: 1, 15, 16, 3'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 1'
-            - 'w.jones-bay-of-pigs 150–51: 15, 16'
-            - 'via w.jones-bay-of-pigs 151 n.49a: 15, 16'
-            - 'via w.jones-bay-of-pigs 151 n.49b: 15, 16'
-            - 'w.bissell-reflections-of-a-cold 199: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d203: 1'
-            - 'w.preston-war-council 64: 1'
-            - 'via w.preston-war-council 64 n.32b: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 193–94: 1'
-            - 'w.sen-church-alleged-assassination-plots 209: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d403: 10'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d205: 11'
-            - 'w.freedman-kennedys-wars 150: 15'
-        base:
-          c: 2676337f
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d204: 1, 2, 3'
-            - 'w.schlesinger-robert-kennedy-and-his 472–73: 1, 4'
-            - 'via w.schlesinger-robert-kennedy-and-his 473 n.17: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d207: 4'
-            - 'w.jones-bay-of-pigs 150–51: 2, 4'
-            - 'via w.jones-bay-of-pigs 151 n.49a: 2'
-            - 'via w.jones-bay-of-pigs 151 n.49b: 2'
-            - 'via w.jones-bay-of-pigs 151 n.49c: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d206: 8'
-            - 'w.bissell-reflections-of-a-cold 199: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d203: 1'
-            - 'w.preston-war-council 64: 1'
-            - 'via w.preston-war-council 64 n.32b: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 193–94: 1'
-            - 'w.sen-church-alleged-assassination-plots 209: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d103: 9'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d403: 10'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d205: 11'
-        from: git merge lists/cal/196105.yaml
     time_range:
       - 1961-05-05T13:00Z
       - 1961-05-05T21:00Z
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    cut_from:
+      '15': '3'
+      '16': '3'
   - id: cal.1961-05-05.vietnam
     when: May 5
     date: '1961-05-05'
@@ -8375,7 +8052,7 @@ entries:
     date: '1961-05-09'
     thread: vietnam-johnson-asia
     c: 'Johnson leaves on a trip to Asia, May 9.{1} Saigon, May 11–13: he calls Diệm the Churchill of Asia.{2} Johnson carries Kennedy''s letters to Asian leaders; in Saigon, May 12, takes up infiltration from the North with Diệm, reportedly offering $40 million more a year in military aid to raise the army from 150,000 to 170,000.{3} By a French report of May 14, the visit aims to reassure American opinion after the recent failures in Laos and to tighten ties with Vietnam, the Philippines, Nationalist China and Thailand.{4}'
-    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. [[w.ddf-1961]], I, no. 254, 641 n.2. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
+    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077; [[w.freedman-kennedys-wars]], 310. [[w.ddf-1961]], I, no. 254, 641 n.2. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
     src:
       c: ba79c743
       rows:
@@ -8398,82 +8075,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
         - 'w.cq-weekly-report Nov. 29, 1963, 2077: 3'
         - 'w.ddf-1961 I, no. 254, 641 n.2: 4'
+        - 'w.freedman-kennedys-wars 310: 2'
     tags: [name:johnson-lyndon-b, name:ngo-dinh-diem, place:saigon, a:place:saigon, name:kennedy-john-f, a:polity:la, a:polity:ph, a:polity:roc, a:polity:th, a:polity:fr, ok:fields-time, ok:fields-place]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. [[w.ddf-1961]], I, no. 254, 641 n.2. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
-        theirs: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. [[w.freedman-kennedys-wars]], 310. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
-        base: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: ba79c743
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d53: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 269: 2'
-            - 'w.dallek-flawed-giant 13: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31a: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31b: 2'
-            - 'w.miller-misalliance 226: 2'
-            - 'via w.dallek-flawed-giant 13 n.21a: 2'
-            - 'via w.dallek-flawed-giant 13 n.21b: 2'
-            - 'w.gibbons-u-s-government-and II, 41–42: 1, 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110a: 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110b: 2'
-            - 'w.moyar-triumph-forsaken 131: 2'
-            - 'via w.moyar-triumph-forsaken 131 n.35: 2'
-            - 'w.sorensen-kennedy 653: 1, 2'
-            - 'w.reeves-president-kennedy 119: 1, 2'
-            - 'w.mann-grand-delusion 236: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 3'
-            - 'w.ddf-1961 I, no. 254, 641 n.2: 4'
-        theirs:
-          c: 82557ecf
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d53: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 269: 2'
-            - 'w.dallek-flawed-giant 13: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31a: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31b: 2'
-            - 'w.miller-misalliance 226: 2'
-            - 'via w.dallek-flawed-giant 13 n.21a: 2'
-            - 'via w.dallek-flawed-giant 13 n.21b: 2'
-            - 'w.gibbons-u-s-government-and II, 41–42: 1, 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110a: 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110b: 2'
-            - 'w.moyar-triumph-forsaken 131: 2'
-            - 'via w.moyar-triumph-forsaken 131 n.35: 2'
-            - 'w.sorensen-kennedy 653: 1, 2'
-            - 'w.reeves-president-kennedy 119: 1, 2'
-            - 'w.mann-grand-delusion 236: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 3'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2077: ?'
-            - 'w.freedman-kennedys-wars 310: 2'
-        base:
-          c: 82557ecf
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d53: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 269: 2'
-            - 'w.dallek-flawed-giant 13: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31a: 2'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 269 n.31b: 2'
-            - 'w.miller-misalliance 226: 2'
-            - 'via w.dallek-flawed-giant 13 n.21a: 2'
-            - 'via w.dallek-flawed-giant 13 n.21b: 2'
-            - 'w.gibbons-u-s-government-and II, 41–42: 1, 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110a: 2'
-            - 'via w.gibbons-u-s-government-and II, 42 n.110b: 2'
-            - 'w.moyar-triumph-forsaken 131: 2'
-            - 'via w.moyar-triumph-forsaken 131 n.35: 2'
-            - 'w.sorensen-kennedy 653: 1, 2'
-            - 'w.reeves-president-kennedy 119: 1, 2'
-            - 'w.mann-grand-delusion 236: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 3'
-            - 'w.cq-weekly-report Nov. 29, 1963, 2077: ?'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-09.freedom-rides
     when: May 9
     date: '1961-05-09'
@@ -10533,9 +10136,9 @@ entries:
     date: '1961-05-11'
     thread: vietnam
     c: 'NSAM 52 adopts the Gilpatric task force program: more advisers, Special Forces, a study of combat troops.{1} Nolting presents credentials in Saigon.{2} It confirms the approvals of Apr. 29 and directs an assessment of raising South Vietnam''s forces from 170,000 to 200,000.{3} By McNamara''s account, Kennedy scales the task force''s plan back to 100 more advisers and 400 Special Forces men.{4} By Gilpatric''s account, "even that small an increase was greeted by the President with a great deal of impatience."{5}'
-    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting); [[w.danhui-1959-1973]], 133. [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
+    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting); [[w.freedman-kennedys-wars]], 310–11; [[w.freedman-kennedys-wars]], 311; [[w.danhui-1959-1973]], 133. [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
     src:
-      c: ad5d8ad1
+      c: d592b9f0
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01: 1, 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 268: 1'
@@ -10564,105 +10167,9 @@ entries:
         - 'w.mann-grand-delusion 231: 3'
         - 'w.mcnamara-in-retrospect ch. 2 at nn.9–10: 1, 4'
         - 'w.danhui-1959-1973 133: 1'
+        - 'w.freedman-kennedys-wars 310–11: 5'
+        - 'w.freedman-kennedys-wars 311: 1'
     tags: [name:gilpatric-roswell-l, name:nolting-frederick-e-jr, name:kennedy-john-f, name:lansdale-edward-g, place:saigon, name:mcnamara-robert-s, ok:note-substance, a:place:saigon, a:polity:rvn, ok:fields-place]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting); [[w.danhui-1959-1973]], 133. [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
-        theirs: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting); [[w.freedman-kennedys-wars]], 310–11; [[w.freedman-kennedys-wars]], 311. [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
-        base: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting). [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: ad5d8ad1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 268: 1'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 268 n.29: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d42: 1'
-            - 'w.miller-misalliance 224–25: 1'
-            - 'via w.miller-misalliance 225 n.27: 1'
-            - 'via w.miller-misalliance 225 n.28: 1'
-            - 'w.gibbons-u-s-government-and II, 38–40: 1'
-            - 'via w.gibbons-u-s-government-and II, 40 n.108: 1'
-            - 'via w.gibbons-u-s-government-and II, 39 n.105: 1'
-            - 'w.logevall-choosing-war 25: 1'
-            - 'w.moyar-triumph-forsaken 129: 1'
-            - 'via w.moyar-triumph-forsaken 129 n.30: 1'
-            - 'w.selverstone-kennedy-withdrawal 24: 1'
-            - 'via w.selverstone-kennedy-withdrawal 24 n.19: 1'
-            - 'w.preston-war-council 83: 1'
-            - 'via w.preston-war-council 83 n.24a: 1'
-            - 'w.sorensen-kennedy 652–53: 1'
-            - 'w.reeves-president-kennedy 116–17: 1'
-            - 'w.rusk-as-i-saw-it-1990 431: ?'
-            - 'w.schlesinger-robert-kennedy-and-his 703: ?'
-            - 'w.mann-grand-delusion 233: ?'
-            - 'w.lich-su-khang-chien-chong-my III, 14–15: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d52: 1, 3'
-            - 'w.mann-grand-delusion 231: 3'
-            - 'w.mcnamara-in-retrospect ch. 2 at nn.9–10: 1, 4'
-            - 'w.danhui-1959-1973 133: 1'
-        theirs:
-          c: d592b9f0
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 268: 1'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 268 n.29: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d42: 1'
-            - 'w.miller-misalliance 224–25: 1'
-            - 'via w.miller-misalliance 225 n.27: 1'
-            - 'via w.miller-misalliance 225 n.28: 1'
-            - 'w.gibbons-u-s-government-and II, 38–40: 1'
-            - 'via w.gibbons-u-s-government-and II, 40 n.108: 1'
-            - 'via w.gibbons-u-s-government-and II, 39 n.105: 1'
-            - 'w.logevall-choosing-war 25: 1'
-            - 'w.moyar-triumph-forsaken 129: 1'
-            - 'via w.moyar-triumph-forsaken 129 n.30: 1'
-            - 'w.selverstone-kennedy-withdrawal 24: 1'
-            - 'via w.selverstone-kennedy-withdrawal 24 n.19: 1'
-            - 'w.preston-war-council 83: 1'
-            - 'via w.preston-war-council 83 n.24a: 1'
-            - 'w.sorensen-kennedy 652–53: 1'
-            - 'w.reeves-president-kennedy 116–17: 1'
-            - 'w.rusk-as-i-saw-it-1990 431: ?'
-            - 'w.schlesinger-robert-kennedy-and-his 703: ?'
-            - 'w.mann-grand-delusion 233: ?'
-            - 'w.lich-su-khang-chien-chong-my III, 14–15: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d52: 1, 3'
-            - 'w.mann-grand-delusion 231: 3'
-            - 'w.mcnamara-in-retrospect ch. 2 at nn.9–10: 1, 4'
-            - 'w.freedman-kennedys-wars 310–11: 5'
-            - 'w.freedman-kennedys-wars 311: 1'
-        base:
-          c: ad5d8ad1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01: 1, 2'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 268: 1'
-            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 268 n.29: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d42: 1'
-            - 'w.miller-misalliance 224–25: 1'
-            - 'via w.miller-misalliance 225 n.27: 1'
-            - 'via w.miller-misalliance 225 n.28: 1'
-            - 'w.gibbons-u-s-government-and II, 38–40: 1'
-            - 'via w.gibbons-u-s-government-and II, 40 n.108: 1'
-            - 'via w.gibbons-u-s-government-and II, 39 n.105: 1'
-            - 'w.logevall-choosing-war 25: 1'
-            - 'w.moyar-triumph-forsaken 129: 1'
-            - 'via w.moyar-triumph-forsaken 129 n.30: 1'
-            - 'w.selverstone-kennedy-withdrawal 24: 1'
-            - 'via w.selverstone-kennedy-withdrawal 24 n.19: 1'
-            - 'w.preston-war-council 83: 1'
-            - 'via w.preston-war-council 83 n.24a: 1'
-            - 'w.sorensen-kennedy 652–53: 1'
-            - 'w.reeves-president-kennedy 116–17: 1'
-            - 'w.rusk-as-i-saw-it-1990 431: ?'
-            - 'w.schlesinger-robert-kennedy-and-his 703: ?'
-            - 'w.mann-grand-delusion 233: ?'
-            - 'w.lich-su-khang-chien-chong-my III, 14–15: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d52: 1, 3'
-            - 'w.mann-grand-delusion 231: 3'
-            - 'w.mcnamara-in-retrospect ch. 2 at nn.9–10: 1, 4'
-        from: git merge lists/cal/196105.yaml
     short: NSAM 52
     time_range:
       - 1961-05-11T13:00Z
@@ -19297,7 +18804,7 @@ entries:
     c: 'Peking, the Huairen Tang.{1} The Central Work Conference, Mao presiding (put off from May 15; its order set by the enlarged Standing Committee that evening).{2} The Sixty Articles revised: whether a team keeps a mess hall "wholly for the members to decide";{3} the supply part of distribution dropped.{4} Rules adopted: repayment for levelling and transfers; forty articles on commerce, thirty-five on handicrafts, eighteen on forests.{6} Zhu De and Peng Zhen attend.{8} The Politburo decides to put the countryside back as it was before 1958, the communes kept only in form.{19}'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, May 21, 1961 (the entries for May 21–June 12 and May 21; and June 6); [[w.zhou-enlai-nianpu-1949]], II, 414–15, May 21–June 12, 1961 (Zhou at the conference, with his speeches); [[w.macfarquhar-origins-of-the-cultural]], III, 61–62 (the three stages; the last days'' speeches by Zhou, Chen Yun and Li Xiannian); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 524 (May 21–June 12, 1961; Liu attends; the conference revises the draft commune regulations on the Center''s and the regions'' investigations, makes the nine measures on cutting the urban population and town grain sales, discusses commerce and handicrafts, and decides to review the cases of members and cadres criticized and punished in the last ten years); [[w.deng-xiaoping-nianpu-1904]], III, 1641 (May 21–June 12, 1961; Deng attends; the revised draft Working Regulations from the leaders'' inquiries; the nine measures to cut the town population, by over 20 million in three years, 10 million this year; steel for 1961 cut from 18 to 11 million tons; repayment, investigation, the mass line, rehabilitation and punishment; commerce and handicrafts); [[w.mao-zedong-zhuan]], V, ch. 68 (May 21 to June 12, the Central Work Conference at Peking; May 23–26 on four of Mao''s questions (investigation, the mass line, repayment, rehabilitation), May 29–30 the sixty articles revised, May 31 and June 1 grain, June 2, 3 and 5 forests, commerce and handicrafts, then the cities and industry briefly; the revised sixty articles drop the supply system and leave the mess hall to the members). [[w.yang-jisheng-mubei]], II, 1173 (the Central Work Conference, May 21–June 12, 1961, in Peking: Mao''s four questions, investigation, the mass line, refunds, rehabilitation; the Sixty Articles revised and adopted, the mess hall for the members to decide, the grain ration to households); [[w.brothers-in-arms]], 371, 374 (Zhou Enlai to Chervonenko, June 25, 1961: the Central Committee''s recent "working meeting" took up home questions; it recommended he work half days for his health); [[w.peng-zhen-nianpu-1902]], IV, 130 (May 21–June 12, 1961; Peng Zhen attends; the regulations revised and adopted on the leaders'' investigation, the supply system ended, mess halls "完全由社员讨论决定," voluntary, self-run, free to leave; the revised draft regulations, the "Forty Articles" on commerce and the "Thirty-five Articles" on handicrafts; nine measures to cut the urban population by over 20 million in three years, 10 million this year; this year''s steel cut from 18 million tons to 11 million; Peng meanwhile on coal and rectification with those concerned); [[w.zhu-de-nianpu-xinbian]], III, 1806 (May 21–June 12, 1961; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 (the "Peking work conference" 北京工作会议), which draws up the revised draft Sixty Articles 《农村人民公社工作条例（修正草案）》, the "Forty Articles on commerce" 商业四十条, the "Thirty-five Articles on handicrafts" 手工业三十五条 and the nine measures to cut the town population and town grain sales 《关于减少城镇人口和压缩城镇粮食销量的九条办法》; the supply cooperatives to keep their own accounts, cooperative shops and peddlers restored, rural fairs opened, purchase contracts for farm products; the town population cut by over 20 million in three years, 10 million this year; the year''s steel cut from 20 million tons to 11 million; Mao Zedong 毛泽东, closing, criticizes himself, the fight on the right should not have been carried to the masses, and those wrongly criticized and punished after Lushan to be reviewed and cleared); [[w.zhu-de-nianpu-xinbian]], III, 1806 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 130 (Peng Zhen); [[w.macfarquhar-origins-of-the-cultural]], III, 62; [[w.peng-zhen-nianpu-1902]], IV, 130; [[w.zhu-de-nianpu-xinbian]], III, 1806; [[w.chen-yun-nianpu-xiuding]], III, 88; [[w.lin-yunhui-wutuobang-yundong]], 684; [[w.luthi-sino-soviet-split]], 196. Made public: [[w.zhongguo-gongchan-dang-lici]], 148 (1983; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.123c, the note on the conference). Check: Li Zhisui, 378, has the dining halls "officially dismantled" at this conference. Check: Lin Yunhui, 724–25, gives the 1961 steel target as 18.4 million tons (18.5 million is the 1960 output in Mao''s words). To check: [[w.mao-zedong-shuxin-xuanji]], 578, 580 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.123a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 475–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.123b); [[w.zhongguo-gongchan-dang-lici]], 148 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.123c); [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 487 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 62 n.125a); [[w.yuzhi-deng-xiaoping-jianshe-you]], 33 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 62 n.125b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 896–97 (cited by Lin Yunhui, 725). Names: Mao Zedong, Zhou Enlai, Zhu De, Peng Zhen.'
     src:
-      c: 412763ff
+      c: 018c2997
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, May 21, 1961: 1, 2, 3, 4, 6'
         - 'w.zhou-enlai-nianpu-1949 II, 414–15, May 21–June 12, 1961: 1'
@@ -19313,80 +18820,11 @@ entries:
         - 'w.yang-jisheng-mubei II, 1173: 2, 3'
         - 'w.brothers-in-arms 371, 374: ?'
         - 'via x.1961-06-25.chervonenko-zhou-record-avprf: ?'
-        - 'w.macfarquhar-origins-of-the-cultural III, 62: 9'
-        - 'w.peng-zhen-nianpu-1902 IV, 130: 8, 10'
+        - 'w.peng-zhen-nianpu-1902 IV, 130: 8'
         - 'w.zhu-de-nianpu-xinbian III, 1806: 8'
-        - 'w.lin-yunhui-wutuobang-yundong 684: 1, 2, 3, 4, 6, 8, 9, 10'
+        - 'w.lin-yunhui-wutuobang-yundong 684: 1, 2, 3, 4, 6, 8'
         - 'w.luthi-sino-soviet-split 196: 19'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zhu-de, name:peng-zhen, name:li-xiannian, ok:note-substance, a:place:peking, ok:fields-time]
-    conflict:
-      - field: src
-        ours:
-          c: 412763ff
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, May 21, 1961: 1, 2, 3, 4, 6'
-            - 'w.zhou-enlai-nianpu-1949 II, 414–15, May 21–June 12, 1961: 1'
-            - 'w.macfarquhar-origins-of-the-cultural III, 61–62: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123a: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123b: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123c: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125a: 2, 3, 4, 6'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125b: 2, 3, 4, 6'
-            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 524: 2, 3'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1641: ?'
-            - 'w.mao-zedong-zhuan V, ch. 68: 3, 4'
-            - 'w.yang-jisheng-mubei II, 1173: 2, 3'
-            - 'w.brothers-in-arms 371, 374: ?'
-            - 'via x.1961-06-25.chervonenko-zhou-record-avprf: ?'
-            - 'w.macfarquhar-origins-of-the-cultural III, 62: 9'
-            - 'w.peng-zhen-nianpu-1902 IV, 130: 8, 10'
-            - 'w.zhu-de-nianpu-xinbian III, 1806: 8'
-            - 'w.lin-yunhui-wutuobang-yundong 684: 1, 2, 3, 4, 6, 8, 9, 10'
-            - 'w.luthi-sino-soviet-split 196: 19'
-        theirs:
-          c: 018c2997
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, May 21, 1961: ?'
-            - 'w.zhou-enlai-nianpu-1949 II, 414–15, May 21–June 12, 1961: 1'
-            - 'w.macfarquhar-origins-of-the-cultural III, 61–62: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123a: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123b: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123c: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125a: 2, 3, 4, 6'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125b: 2, 3, 4, 6'
-            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 524: 2, 3'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1641: ?'
-            - 'w.mao-zedong-zhuan V, ch. 68: 3, 4'
-            - 'w.yang-jisheng-mubei II, 1173: 2, 3'
-            - 'w.brothers-in-arms 371, 374: ?'
-            - 'via x.1961-06-25.chervonenko-zhou-record-avprf: ?'
-            - 'w.peng-zhen-nianpu-1902 IV, 130: 8'
-            - 'w.zhu-de-nianpu-xinbian III, 1806: 8'
-            - 'w.lin-yunhui-wutuobang-yundong 684: 1, 2, 3, 4, 6, 8'
-            - 'w.luthi-sino-soviet-split 196: 19'
-        base:
-          c: 412763ff
-          rows:
-            - 'w.zedong-mao-zedong-nianpu IV, May 21, 1961: ?'
-            - 'w.zhou-enlai-nianpu-1949 II, 414–15, May 21–June 12, 1961: 1'
-            - 'w.macfarquhar-origins-of-the-cultural III, 61–62: ?'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123a: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123b: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 61 n.123c: 1, 2'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125a: 2, 3, 4, 6'
-            - 'via w.macfarquhar-origins-of-the-cultural III, 62 n.125b: 2, 3, 4, 6'
-            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 524: 2, 3'
-            - 'w.deng-xiaoping-nianpu-1904 III, 1641: ?'
-            - 'w.mao-zedong-zhuan V, ch. 68: 3, 4'
-            - 'w.yang-jisheng-mubei II, 1173: 2, 3'
-            - 'w.brothers-in-arms 371, 374: ?'
-            - 'via x.1961-06-25.chervonenko-zhou-record-avprf: ?'
-            - 'w.macfarquhar-origins-of-the-cultural III, 62: 9'
-            - 'w.peng-zhen-nianpu-1902 IV, 130: 8, 10'
-            - 'w.zhu-de-nianpu-xinbian III, 1806: 8'
-            - 'w.lin-yunhui-wutuobang-yundong 684: 1, 2, 3, 4, 6, 8, 9, 10'
-            - 'w.luthi-sino-soviet-split 196: 19'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-21.china-famine
     when: May 21–June 12
     date: '1961-05-21'
@@ -20254,7 +19692,7 @@ entries:
       '5': '1'
       '6': '1'
       '7': '2'
-    n: '[FRUS 1961–63, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v14/d24). [[w.fursenko-one-hell-of-a]], 123; [[w.fursenko-khrushchevs-cold-war]], 354 (the ice rink; Jane Thompson; "we will use force against force"; "tighten their belts"); [[w.aapd-1961]], no. 161, 718–19. [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors); [[w.taubman-khrushchev]], 493 (the warning to Thompson); [[w.beschloss-crisis-years]], 180. Check: Kroll, writing May 25, calls the talk "yesterday"; it was May 23 ([[w.aapd-1961]], no. 161, 718 n.2). Names: Khrushchev, Thompson, Kennedy, Adenauer.'
+    n: '[FRUS 1961–63, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v14/d24). [[w.fursenko-one-hell-of-a]], 123; [[w.fursenko-khrushchevs-cold-war]], 354 (the ice rink; Jane Thompson; "we will use force against force"; "tighten their belts"); [[w.aapd-1961]], no. 161, 718–19. [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors); [[w.taubman-khrushchev]], 493 (the warning to Thompson); [[w.beschloss-crisis-years]], 180; [[w.freedman-kennedys-wars]], 54 (the talk at the ice revue). Check: Kroll, writing May 25, calls the talk "yesterday"; it was May 23 ([[w.aapd-1961]], no. 161, 718 n.2). Names: Khrushchev, Thompson, Kennedy, Adenauer.'
     src:
       c: ec72c2e7
       rows:
@@ -20264,43 +19702,8 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 5'
         - 'w.taubman-khrushchev 493: 6'
         - 'w.beschloss-crisis-years 180: 5, 6, 7'
+        - 'w.freedman-kennedys-wars 54: 5'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:kennedy-john-f, ok:fields-place, a:place:berlin, a:polity:de]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v14/d24). [[w.fursenko-one-hell-of-a]], 123; [[w.fursenko-khrushchevs-cold-war]], 354 (the ice rink; Jane Thompson; "we will use force against force"; "tighten their belts"); [[w.aapd-1961]], no. 161, 718–19. [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors); [[w.taubman-khrushchev]], 493 (the warning to Thompson); [[w.beschloss-crisis-years]], 180. Check: Kroll, writing May 25, calls the talk "yesterday"; it was May 23 ([[w.aapd-1961]], no. 161, 718 n.2). Names: Khrushchev, Thompson, Kennedy, Adenauer.'
-        theirs: '[FRUS 1961–63, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v14/d24) (May 24). [[w.fursenko-one-hell-of-a]], 123; [[w.fursenko-khrushchevs-cold-war]], 354 (the ice rink; Jane Thompson; "we will use force against force"; "tighten their belts"); [[w.aapd-1961]], no. 161, 718–19. [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors); [[w.taubman-khrushchev]], 493 (the warning to Thompson); [[w.beschloss-crisis-years]], 180; [[w.freedman-kennedys-wars]], 54 (the talk at the ice revue). Check: Kroll, writing May 25, calls the talk "yesterday"; it was May 23 ([[w.aapd-1961]], no. 161, 718 n.2). Names: Khrushchev, Thompson, Kennedy, Adenauer.'
-        base: '[FRUS 1961–63, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v14/d24) (May 24). [[w.fursenko-one-hell-of-a]], 123; [[w.fursenko-khrushchevs-cold-war]], 354 (the ice rink; Jane Thompson; "we will use force against force"; "tighten their belts"); [[w.aapd-1961]], no. 161, 718–19. [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors); [[w.taubman-khrushchev]], 493 (the warning to Thompson); [[w.beschloss-crisis-years]], 180. Check: Kroll, writing May 25, calls the talk "yesterday"; it was May 23 ([[w.aapd-1961]], no. 161, 718 n.2). Names: Khrushchev, Thompson, Kennedy, Adenauer.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: ec72c2e7
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d24: 5, 6'
-            - 'w.fursenko-one-hell-of-a 123: 5, 6'
-            - 'w.fursenko-khrushchevs-cold-war 354: 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 5'
-            - 'w.taubman-khrushchev 493: 6'
-            - 'w.beschloss-crisis-years 180: 5, 6, 7'
-        theirs:
-          c: e4b0e45f
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d24: 5, 6'
-            - 'w.fursenko-one-hell-of-a 123: 5, 6'
-            - 'w.fursenko-khrushchevs-cold-war 354: 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 5'
-            - 'w.taubman-khrushchev 493: 6'
-            - 'w.beschloss-crisis-years 180: 5, 6, 7'
-            - 'w.freedman-kennedys-wars 54: 5'
-        base:
-          c: e4b0e45f
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d24: 5, 6'
-            - 'w.fursenko-one-hell-of-a 123: 5, 6'
-            - 'w.fursenko-khrushchevs-cold-war 354: 5, 6'
-            - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 5'
-            - 'w.taubman-khrushchev 493: 6'
-            - 'w.beschloss-crisis-years 180: 5, 6, 7'
-        from: git merge lists/cal/196105.yaml
     time_range:
       - 1961-05-23T16:00Z
       - 1961-05-23T19:00Z
@@ -25006,14 +24409,8 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: 'Thompson to State, on Vienna: Khrushchev will probably wish a pleasant meeting and, if possible, offer some proposal to better relations, though what is hard to imagine: perhaps a change on Laos, where the Soviets may now want neutrality; slight chance, unlikely in any direct way, of a hint of concern at China''s policies. Main stress likely on general and complete disarmament; Central European security arrangements and a Warsaw–NATO non-aggression pact may be revived.'
-    n: '[FRUS 1961–63, V, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v05/d79) (2 p.m.; Secret). Made public: FRUS 1961–63, V (1998). Names: Thompson, Khrushchev.'
+    n: '[FRUS 1961–63, V, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v05/d79) (2 p.m.; Secret). Made public: FRUS 1961–63, V (1998). [[w.freedman-kennedys-wars]], 56 (Thompson''s forecast of a pleasant meeting, Laos and disarmament). Names: Thompson, Khrushchev.'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, a:place:vienna, a:polity:la, a:polity:prc, a:place:warsaw]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, V, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v05/d79) (2 p.m.; Secret). Made public: FRUS 1961–63, V (1998). Names: Thompson, Khrushchev.'
-        theirs: '[FRUS 1961–63, V, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v05/d79) (telegram 2941, Moscow, 2 p.m.; Secret). [[w.freedman-kennedys-wars]], 56 (Thompson''s forecast of a pleasant meeting, Laos and disarmament). Made public: FRUS 1961–63, V (1998). Names: Thompson, Khrushchev.'
-        base: '[FRUS 1961–63, V, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v05/d79) (telegram 2941, Moscow, 2 p.m.; Secret). Made public: FRUS 1961–63, V (1998). Names: Thompson, Khrushchev.'
-        from: git merge lists/cal/196105.yaml
     time_zone: Europe/Moscow
   - id: cal.1961-05-27.berlin-and-vienna-5
     when: May 27
@@ -27302,7 +26699,7 @@ entries:
     cut_from:
       '9': '4'
       '10': '4'
-    n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.leogrande-back-channel-to-cuba]], 48; [[w.schoultz-that-infernal-little-cuban]], 168–69. Check: Guthman dates Castro''s offer May 17, 1961 (128). Check: the date. To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon, Eisenhower. Check: the days of the offer, the committee and the statements.'
+    n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.freedman-kennedys-wars]], 233; [[w.leogrande-back-channel-to-cuba]], 48; [[w.schoultz-that-infernal-little-cuban]], 168–69. Check: Guthman dates Castro''s offer May 17, 1961 (128). Check: the date. To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon, Eisenhower. Check: the days of the offer, the committee and the statements.'
     src:
       c: d6e401f1
       rows:
@@ -27313,42 +26710,8 @@ entries:
         - 'w.beschloss-crisis-years 427: 5'
         - 'w.leogrande-back-channel-to-cuba 48: 1, 2, 3, 9, 10, 5'
         - 'w.schoultz-that-infernal-little-cuban 168–69: 9'
+        - 'w.freedman-kennedys-wars 233: 1'
     tags: [name:castro-fidel, name:kennedy-john-f, name:roosevelt-eleanor, name:reuther-walter, name:eisenhower-milton-s, name:romney-george-w, name:goldwater-barry-m, name:nixon-richard-m, a:polity:cu]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.leogrande-back-channel-to-cuba]], 48; [[w.schoultz-that-infernal-little-cuban]], 168–69. Check: Guthman dates Castro''s offer May 17, 1961 (128). Check: the date. To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon, Eisenhower. Check: the days of the offer, the committee and the statements.'
-        theirs: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, May 20). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.freedman-kennedys-wars]], 233. Check: Guthman dates Castro''s offer May 17, 1961 (128). To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon. Check: the days of the offer, the committee and the statements.'
-        base: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, May 20). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469. Check: Guthman dates Castro''s offer May 17, 1961 (128). To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon. Check: the days of the offer, the committee and the statements.'
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: d6e401f1
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 468–69: 1, 2'
-            - 'w.guthman-we-band-of-brothers 128: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d224: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 469: 9, 10'
-            - 'w.beschloss-crisis-years 427: 5'
-            - 'w.leogrande-back-channel-to-cuba 48: 1, 2, 3, 9, 10, 5'
-            - 'w.schoultz-that-infernal-little-cuban 168–69: 9'
-        theirs:
-          c: f6501dcd
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 468–69: 1, 2'
-            - 'w.guthman-we-band-of-brothers 128: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d224: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 469: 4'
-            - 'w.beschloss-crisis-years 427: 5'
-            - 'w.freedman-kennedys-wars 233: 1'
-        base:
-          c: f6501dcd
-          rows:
-            - 'w.schlesinger-robert-kennedy-and-his 468–69: 1, 2'
-            - 'w.guthman-we-band-of-brothers 128: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d224: 3'
-            - 'w.schlesinger-robert-kennedy-and-his 469: 4'
-            - 'w.beschloss-crisis-years 427: 5'
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05.crime-and-hijacking
     when: May
     date: 1961-05
