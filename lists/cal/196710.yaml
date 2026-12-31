@@ -3901,16 +3901,21 @@ entries:
     place: la-higuera
     thread: latin-america-bolivia
     also: [cuba]
-    c: 'Bolivia. Che Guevara, captured Oct. 8 by the Bolivian army''s Second Ranger Battalion, trained by Americans, is shot at La Higuera, 1:15 p.m., on orders from army headquarters at La Paz. Oct. 10, the army: dead of wounds received in battle. Rostow to Johnson, Oct. 11: "I regard this as stupid, but it is understandable from a Bolivian standpoint."{1} The Bolivian authorities announce the destruction of the Cuban commando he led.{2} CIA contract personnel advising the battalion try in vain to prevent the execution and report it from the scene to Washington.{3}'
-    n: 'FRUS 1964–68, XXXI, docs. [171](https://history.state.gov/historicaldocuments/frus1964-68v31/d171), [172](https://history.state.gov/historicaldocuments/frus1964-68v31/d172), [173](https://history.state.gov/historicaldocuments/frus1964-68v31/d173). [[w.bernstein-guns-or-butter]], 420 (the news inspires the East Bay''s Stop the Draft Week); [[w.friedman-shadow-cold-war]], 157 (Che in Bolivia since late 1966; the apparent Soviet directive to "Manuel Monje" of the Bolivian party not to aid him; Moscow determined to see him fail); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Oct. 9, 1967. [[w.foreign-relations-of-the]], [FRUS 1964–68, XXXI, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v31/d170) (an editorial note). Made public: FRUS 1964–68, XXXI (2004) (Check). Check: Bernstein, 420, has Guevara "captured and murdered in Bolivia on October 10.". To check: [[w.anderson-che-guevara]]; [[w.rabe-killing-zone]]; [[w.castaneda-companero]], 380–84 (cited by [[w.friedman-shadow-cold-war]], 157 n.40). Names: Guevara, Rostow, Johnson.'
+    c: 'Bolivia.{4} Che Guevara, captured Oct. 8 by the Bolivian army''s Second Ranger Battalion, trained by Americans, is shot at La Higuera, 1:15 p.m., on orders from army headquarters at La Paz.{5} Oct. 10, the army: dead of wounds received in battle. Rostow to Johnson, Oct. 11: "I regard this as stupid, but it is understandable from a Bolivian standpoint."{6} The Bolivian authorities announce the destruction of the Cuban commando he led.{2} CIA contract personnel advising the battalion try in vain to prevent the execution and report it from the scene to Washington.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+    n: 'FRUS 1964–68, XXXI, docs. [171](https://history.state.gov/historicaldocuments/frus1964-68v31/d171), [172](https://history.state.gov/historicaldocuments/frus1964-68v31/d172), [173](https://history.state.gov/historicaldocuments/frus1964-68v31/d173). [[w.bernstein-guns-or-butter]], 420 (the news inspires the East Bay''s Stop the Draft Week); [[w.friedman-shadow-cold-war]], 157 (Che in Bolivia since late 1966; the apparent Soviet directive to "Manuel Monje" of the Bolivian party not to aid him; Moscow determined to see him fail); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Oct. 9, 1967. [[w.foreign-relations-of-the]], [FRUS 1964–68, XXXI, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v31/d170) (an editorial note). [[w.leogrande-back-channel-to-cuba]], 111 (the capture and execution, early October). Made public: FRUS 1964–68, XXXI (2004) (Check). Check: Bernstein, 420, has Guevara "captured and murdered in Bolivia on October 10.". To check: [[w.anderson-che-guevara]]; [[w.rabe-killing-zone]]; [[w.castaneda-companero]], 380–84 (cited by [[w.friedman-shadow-cold-war]], 157 n.40). Names: Guevara, Rostow, Johnson.'
     src:
       c: 759dd602
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d171: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d171: 4, 5, 6'
         - 'w.bernstein-guns-or-butter 420: ?'
         - 'w.friedman-shadow-cold-war 157: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Oct. 9, 1967: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d170: 3'
+        - 'w.leogrande-back-channel-to-cuba 111: 5'
     tags: [name:guevara-ernesto, name:rostow-walt-w, name:johnson-lyndon-b, a:polity:bo, a:place:la-higuera, a:place:la-paz, a:place:washington]
     short: Guevara killed in Bolivia
   - id: cal.1967-10-09.vietnam-congress
@@ -6113,6 +6118,15 @@ entries:
     also: [radio-and-television]
     c: State sends the initial American position on permanent INTELSAT arrangements. It allows national satellites for domestic use, procured wholly at home, with INTELSAT coordinating technical parameters, and says nothing of regional satellites.
     n: 'State''s telegram to London, [FRUS 1964–68, XXXIV, doc. 98](https://history.state.gov/historicaldocuments/frus1964-68v34/d98) (n.3, CA–2813). Made public: FRUS 1964–68, XXXIV (1999).'
+  - id: cal.1967-10-11.latin-america-bolivia
+    when: Oct. 11
+    date: '1967-10-11'
+    place: washington
+    thread: latin-america-bolivia
+    also: [cuba]
+    c: 'Rostow to Johnson, secretly: "We are 99% sure that Che Guevara is dead"; his elimination will "have a strong impact in discouraging would-be guerrillas" in Latin America.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 111–12. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Rostow to Johnson, "Death of ''Che'' Guevara," Oct. 11, 1967, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 111 n.114). See [[cal.1967-10-09.latin-america]]. Names: Rostow, Johnson, Guevara.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:guevara-ernesto, a:polity:bo]
   - id: cal.1967-10-12.vietnam
     when: Oct. 12
     date: '1967-10-12'
@@ -6608,6 +6622,15 @@ entries:
     c: Tsarapkin hands Brandt a Soviet memorandum on European security. The USSR will negotiate statements renouncing force only if the Federal Republic is ready to exchange such statements with East Germany too, and the memorandum passes over the German offer to discuss mutual force reductions.
     n: '[FRUS 1964–68, XV, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v15/d233) (Telegram 4342 sent its text (n.2); Documents on Germany, 964–66, not read). Made public: FRUS 1964–68, XV (1999). Names: Tsarapkin, Brandt.'
     tags: [name:tsarapkin-semen-k, name:brandt-willy, a:polity:de, a:polity:ddr]
+  - id: cal.1967-10-12.cuba
+    when: Oct. 12
+    date: '1967-10-12'
+    place: washington
+    thread: cuba
+    also: [latin-america-bolivia]
+    c: 'State''s Bureau of Intelligence and Research: Guevara''s death is a crippling, perhaps fatal, blow to the Bolivian guerrillas and may set back Castro''s hopes of violent revolution in "all or almost all" Latin American countries.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 112. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Hughes to Rusk, "Guevara''s Death—The Meaning for Latin America," Oct. 12, 1967, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 112 n.115). Names: Guevara, Castro.'
+    tags: [name:guevara-ernesto, name:castro-fidel, a:polity:bo]
   - id: cal.1967-10-13.women
     when: Oct. 13
     date: '1967-10-13'
@@ -9472,6 +9495,14 @@ entries:
     c: The African Refugee Conference, out of which OAU resolutions come, concludes at Addis Ababa.
     n: Airgram from the Embassy in Kinshasa (McBride), drafted by Boudreau, [FRUS 1964–68, XXIV, doc. 448](https://history.state.gov/historicaldocuments/frus1964-68v24/d448) ("concluded on October 18"). See [[cal.1967-10-24.angola-2]].
     tags: [a:place:addis-ababa]
+  - id: cal.1967-10-18.cuba
+    when: Oct. 18
+    date: '1967-10-18'
+    place: havana
+    thread: cuba
+    c: 'Castro, at a national memorial service for Guevara: those who "sing victory" would be mistaken to think his death the defeat of his ideas, his tactics, his guerrilla concepts.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 112. To check: FBIS, "Fidel Castro Delivers Eulogy on Che Guevara," Oct. 19, 1967 (cited by [[w.leogrande-back-channel-to-cuba]], 112 n.116). Names: Castro, Guevara. Check: the day; the book gives only the FBIS report''s date of Oct. 19.'
+    tags: [name:castro-fidel, name:guevara-ernesto]
   - id: cal.1967-10-19.vietnam
     when: Oct. 19
     date: '1967-10-19'

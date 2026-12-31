@@ -4,13 +4,15 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-At 6:10 p.m.: LeoGrande and Kornbluh, read whole for the span by three readers (a, b, c), not merged (`notes/readings-12-waiting/`). Schoultz begun in a tree of its own that holds those three patches as its base: a, 106-141; b, 142-169; then c, 170-212; d, 213-240; e, 241-259 and the listed pages. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: work 1.
+At 7:30 p.m.: LeoGrande and Kornbluh merged (229 entries added; full check, 0 errors). Schoultz: a, 106-141, b, 142-169, and c, 170-212, read and waiting (`notes/readings-12-waiting/`); d, 213-240, being read. All four are merged together. Each part has had its one check against the pages and is not sent back.
+
+For Schoultz's merger: a's `cal.1960-08-21.cuba-2` with b's `cal.1960-08-21.cuba`, and a's `cal.1960-08.cuba-9` with b's `cal.1960-08-29.cuba`, are the same events; LeoGrande's `cal.1962.cuba-15` is now `cal.1962.cuba-17`.
+
+After Schoultz's merge, these lines of over 100 words are split, by reading: cal.1960-01-08.cuba-6, 1960-02-04.cuba-3, 1960-03-04.cuba, 1960-06-06.cuba-2, 1961-01-03.cuba (585), 1961-05.cuba, 1961-08-18.latin-america, 1961-11-09.cuba, 1962-04.cuba-bay-of-pigs-2, 1962-08.cuba-5, 1962-10-15.africa, 1962-10-16.missile-crisis-excomm-8, 1962-10-26.missile-crisis-excomm, 1963-04-22.cuba-2, 1963-10-24.cuba, 1963-11-05.cuba, 1963-11-22.cuba-2, 1963-12-19.cuba.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
-**No new reader** (the queue session, Dec. 30, 7 p.m., for the weekly budget): start no reader, part or book until it writes again; finish what is in hand, with one check of every line against the page by each Schoultz reader, merge, one full check, push. The two holds on merging below are over. Schoultz left unread: e, 241-259 and the listed pages.
-
-**(Over.) Hold on every merge** (the queue session, Dec. 30, about 4:20 p.m.): no branch is merged into this one, `main` included, and no reading is merged, until the queue session writes again. Git's line merges have mixed fields between rows of `sources/witnesses/*.yaml`; a driver that merges them row by row is on its way to `main`. Readers start at 5:10 p.m. from this branch as it stands, without the merge the resume task names. At the word: merge `origin/main`, run `./bib setup` once, look at the witness rows this branch's own merges of Dec. 30 brought, run the new `./bib patch-check` on each waiting patch (it refuses a new source tied to no sentence: `src: {id, row, on}`, `notes/guide/changing.md`), then merge the reading. LeoGrande's patches are merged before Schoultz's.
+**No new reader** (the queue session, Dec. 30, 7 p.m., for the weekly budget): start no reader, part or book until it writes again; finish what is in hand, merge, one full check, push. Schoultz left unread: e, 241-259 and the listed pages.
 
 ## The first three copies
 

@@ -9355,13 +9355,14 @@ entries:
     place: havana
     thread: cuba
     also: [robert-kennedy]
-    c: Donovan flies to Havana to close the exchange; Nolan and Prettyman of Robert Kennedy's team follow.
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 537. The release: [[cal.1962-12-23.cuba]]. See [[cal.1961-04-15.cuba]]. Names: Donovan, Robert Kennedy.'
+    c: Donovan flies to Havana to close the exchange; Nolan and Prettyman of Robert Kennedy's team follow.{1} The foreign minister greets him with word of a humidor of cigars from Castro, who at once agrees to Christmas as the deadline.{2}
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 537; [[w.leogrande-back-channel-to-cuba]], 60. The release: [[cal.1962-12-23.cuba]]. See [[cal.1961-04-15.cuba]]. Names: Donovan, Robert Kennedy, Castro.'
     src:
-      c: 73cb953c
+      c: 840421a4
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 537: all'
-    tags: [name:donovan-james-b, name:kennedy-robert-f, a:place:havana]
+        - 'w.schlesinger-robert-kennedy-and-his 537: 1'
+        - 'w.leogrande-back-channel-to-cuba 60: 2'
+    tags: [name:donovan-james-b, name:kennedy-robert-f, a:place:havana, name:castro-fidel]
   - id: cal.1962-12-18.vietnam-congress
     when: Dec. 18
     date: '1962-12-18'
@@ -10676,18 +10677,30 @@ entries:
     c: The CIA's Director of Security sends the Deputy Director of Support a five-page summary of the New York project's mechanics and results, the only response to the Inspector General's call for a coordinated evaluation.
     n: '[[w.sen-church-final-report-book-iii]], 583. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Director of Security to the Deputy Director of Support, memorandum, Dec. 20, 1962 (cited by [[w.sen-church-final-report-book-iii]], 583 n.88). Check: the place.'
     tags: [a:place:new-york-city]
+  - id: cal.1962-12-20.cuba
+    when: Dec. 20
+    date: '1962-12-20'
+    place: miami
+    thread: cuba
+    c: Leonard Scheele, former surgeon general, is rushed to Havana to explain the drugs; Donovan has three Cuban Red Cross members inspect the African Pilot's cargo by night. The Cubans also find the list of goods unacceptable and Castro will not take goods for the $2.9 million. The Red Cross members want items removed; Nolan threatens to expose them to Miami's exiles, and they give way.
+    n: '[[w.leogrande-back-channel-to-cuba]], 60. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 60. Check: the calendar''s places for the inspection. Names: Scheele, Donovan, Nolan.'
+    tags: [name:scheele-leonard-a, name:donovan-james-b, name:john-nolan, a:place:havana, a:place:miami]
   - id: cal.1962-12-21.cuba
     when: Dec. 21
     date: '1962-12-21'
     place: havana
     thread: cuba
-    c: 'Havana. Donovan and Castro sign a memorandum of agreement: the prisoners for $53 million in drugs and food.'
-    n: '[[w.navasky-kennedy-justice]], 346; [[w.guthman-we-band-of-brothers]], 135 (Donovan and Sanchez fly to Cuba Dec. 18; the memorandum three days later). See [[cal.1962-12-23.cuba]]. Names: Donovan, Castro.'
+    c: 'Havana.{3} Donovan and Castro sign a memorandum of agreement: the prisoners for $53 million in drugs and food.{4} Signed by officials and the families'' committee, it provides $53 million in goods by July 1, 1963, the prisoners to leave on delivery of the first shipment.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.navasky-kennedy-justice]], 346; [[w.guthman-we-band-of-brothers]], 135 (Donovan and Sanchez fly to Cuba Dec. 18; the memorandum three days later; the food and medical goods, not the $53 million); [[w.leogrande-back-channel-to-cuba]], 60. See [[cal.1962-12-23.cuba]]. Names: Donovan, Castro.'
     src:
-      c: bf6728d3
+      c: 3835b57a
       rows:
-        - 'w.navasky-kennedy-justice 346: all'
-        - 'w.guthman-we-band-of-brothers 135: ?'
+        - 'w.navasky-kennedy-justice 346: 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 60: 2'
+        - 'w.guthman-we-band-of-brothers 135: 4'
     tags: [name:donovan-james-b, name:castro-fidel, a:place:havana]
     time_range:
       - 1962-12-21T14:00Z
@@ -11538,7 +11551,7 @@ entries:
     thread: cuba
     also: [robert-kennedy]
     c: 'Bay of Pigs prisoners flown to Homestead, Fla.{1} Ransom: about $53 million in drugs and food.{2} Donovan''s deal.{3}'
-    n: '[FRUS 1961–63, XI, doc. 255](https://history.state.gov/historicaldocuments/frus1961-63v11/d255). [[w.schlesinger-robert-kennedy-and-his]], 534–37 (the release; Donovan''s deal); [[w.navasky-kennedy-justice]], 328–29, 346 (the release; the ransom, $53 million in drugs, food and milk; 1,113 prisoners; the Justice Department''s part, Oberdorfer and Katzenbach); [[w.sorensen-kennedy]], 308 n.4 (the release; the $53 million; Donovan); [[w.guthman-we-band-of-brothers]], 135–36 (the *African Pilot* unloading, late afternoon; the first plane, 108 prisoners); [[w.jones-bay-of-pigs]], 162 (the agreement of late December 1962: the captives for a ransom in food and drugs). Donovan (see [[cal.1962-02-10.berlin-and-vienna]]). [[w.fursenko-one-hell-of-a]], 320. Check: the editors of the Presidium volume give the ransom agreement of Dec. 22 as $63 million ([[w.prezidium-tsk-kpss-1954]], I, 1119 n.2). See [[cal.1962-04-08.cuba]]. Names: Donovan, Robert F. Kennedy.'
+    n: '[FRUS 1961–63, XI, doc. 255](https://history.state.gov/historicaldocuments/frus1961-63v11/d255). [[w.schlesinger-robert-kennedy-and-his]], 534–37 (the release; Donovan''s deal); [[w.navasky-kennedy-justice]], 328–29, 346 (the release; the ransom, $53 million in drugs, food and milk; 1,113 prisoners; the Justice Department''s part, Oberdorfer and Katzenbach); [[w.sorensen-kennedy]], 308 n.4 (the release; the $53 million; Donovan); [[w.guthman-we-band-of-brothers]], 135–36 (the *African Pilot* unloading, late afternoon; the first plane, 108 prisoners); [[w.jones-bay-of-pigs]], 162 (the agreement of late December 1962: the captives for a ransom in food and drugs); [[w.leogrande-back-channel-to-cuba]], 60; [[w.leogrande-back-channel-to-cuba]], 181 (the prisoners, 1962). Donovan (see [[cal.1962-02-10.berlin-and-vienna]]). [[w.fursenko-one-hell-of-a]], 320. Check: the editors of the Presidium volume give the ransom agreement of Dec. 22 as $63 million ([[w.prezidium-tsk-kpss-1954]], I, 1119 n.2). See [[cal.1962-04-08.cuba]]. Names: Donovan, Robert F. Kennedy.'
     src:
       c: 2b19d24e
       rows:
@@ -11551,6 +11564,8 @@ entries:
         - 'w.guthman-we-band-of-brothers 135–36: ?'
         - 'w.jones-bay-of-pigs 162: 2, 3'
         - 'via w.jones-bay-of-pigs 162 n.22a: 2, 3'
+        - 'w.leogrande-back-channel-to-cuba 60: 1, 2, 3'
+        - 'w.leogrande-back-channel-to-cuba 181: 1'
     tags: [name:donovan-james-b, name:kennedy-robert-f, ok:fields-time, a:place:bay-of-pigs, a:place:homestead]
   - id: cal.1962-12-23.goldwater
     when: Dec. 23
@@ -11720,13 +11735,14 @@ entries:
     follows:
       - cal.1962-12-24.cuba-2
     c: 'Christmas Eve, 11 p.m.{1} Katzenbach to Robert Kennedy at Hickory Hill: the down payment delivered, the prisoners on their way. The $2.9 million cash promised in April raised at the last hour.{2} Katzenbach: "Bob, they are all in; it''s over." Kennedy: "what about Hoffa?"{3} Kennedy waits on the stairs of his front hall, his children stepping around him.{4} The down payment is 20 percent of the goods, shipped to Cuba by the Christmas Eve deadline.{5}'
-    n: '[[w.navasky-kennedy-justice]], 329; [[w.thomas-robert-kennedy]], 237 (Nolan to Robert Kennedy at 5 a.m.: no cash, no prisoners; $2.9 million; Cushing''s $1 million, Clay''s note; Kennedy on the stairs at Hickory Hill: "All right you guys, what about Hoffa?"); [[w.schlesinger-robert-kennedy-and-his]], 537 (Christmas Eve: the last of 1,113 prisoners off in Miami, Donovan calls Katzenbach, and Katzenbach Robert Kennedy at Hickory Hill, among his children: "Bob, they are all in; it''s over"; Kennedy: "what about Hoffa?"; not the hour or the down payment); [[w.schlesinger-robert-kennedy-and-his]], 537; [[w.thomas-robert-kennedy]], 237. After [[cal.1962-12-24.cuba-2]] (the sources above). See [[cal.1962-12-23.cuba]]. Names: Katzenbach, Robert Kennedy, Hoffa.'
+    n: '[[w.navasky-kennedy-justice]], 329; [[w.thomas-robert-kennedy]], 237 (Nolan to Robert Kennedy at 5 a.m.: no cash, no prisoners; $2.9 million; Cushing''s $1 million, Clay''s note; Kennedy on the stairs at Hickory Hill: "All right you guys, what about Hoffa?"); [[w.schlesinger-robert-kennedy-and-his]], 537 (Christmas Eve: the last of 1,113 prisoners off in Miami, Donovan calls Katzenbach, and Katzenbach Robert Kennedy at Hickory Hill, among his children: "Bob, they are all in; it''s over"; Kennedy: "what about Hoffa?"; not the hour or the down payment); [[w.schlesinger-robert-kennedy-and-his]], 537; [[w.thomas-robert-kennedy]], 237; [[w.leogrande-back-channel-to-cuba]], 60. After [[cal.1962-12-24.cuba-2]] (the sources above). See [[cal.1962-12-23.cuba]]. Names: Katzenbach, Robert Kennedy, Hoffa.'
     src:
       c: 822175ce
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 537: 3'
         - 'w.thomas-robert-kennedy 237: 2, 4'
         - 'w.navasky-kennedy-justice 329: 1, 2, 5'
+        - 'w.leogrande-back-channel-to-cuba 60: 1, 2, 3, 4, 5'
     tags: [name:katzenbach-nicholas, name:kennedy-robert-f, name:hoffa-james-r, a:place:hickory-hill, a:polity:cu]
   - id: cal.1962-12-24.cuba-3
     when: Dec. 24
@@ -11901,7 +11917,7 @@ entries:
       - hickory-hill
     thread: cuba
     c: 'At 5 a.m. Nolan and Williams, in Miami from Havana, call Robert Kennedy at Hickory Hill and Katzenbach: Castro is adamant, no cash, no prisoners. Kennedy asks whether they are in a stronger position a second after the money is handed over than a second before. Told Castro is dug in, he sets about raising it by 3 p.m.'
-    n: '[[w.thomas-robert-kennedy]], 237 (5 a.m. on Dec. 24, Nolan to Kennedy at Hickory Hill; Castro adamant, no cash, no prisoners; "a second after ... or ... before"); [[w.guthman-we-band-of-brothers]], 136 (Nolan, who was in Havana, and Williams fly to Miami and explain it to Kennedy and Katzenbach "in an early-morning phone call"; the money by 3 p.m.). The hour is Thomas''s. Check: whether Williams and Katzenbach were on the call at 5 a.m.: Thomas names Nolan and Kennedy only. Split under R25b. See [[cal.1962-12-23.cuba-2]]. Names: Robert Kennedy, Katzenbach.'
+    n: '[[w.thomas-robert-kennedy]], 237 (5 a.m. on Dec. 24, Nolan to Kennedy at Hickory Hill; Castro adamant, no cash, no prisoners; "a second after ... or ... before"); [[w.guthman-we-band-of-brothers]], 136 (Nolan, who was in Havana, and Williams fly to Miami and explain it to Kennedy and Katzenbach "in an early-morning phone call"; the money by 3 p.m.); [[w.leogrande-back-channel-to-cuba]], 60. The hour is Thomas''s. Check: whether Williams and Katzenbach were on the call at 5 a.m.: Thomas names Nolan and Kennedy only. Split under R25b. See [[cal.1962-12-23.cuba-2]]. Names: Robert Kennedy, Katzenbach.'
     tags: [name:kennedy-robert-f, name:katzenbach-nicholas, ok:fields-time, a:place:miami, a:place:havana, a:place:hickory-hill]
     time_zone: America/New_York
   - id: cal.1962-12-24.france
@@ -16148,3 +16164,19 @@ entries:
     c: Grewe asks, if not, whether Bonn should propose tactical nuclear operations, far worse in effect, a destroyed city with hundreds of thousands dead against its temporary loss; whether strategy must aim above all at preventing war by deterrence; how to keep the enemy's risk incalculable; and, Bonn having no prospect of its own nuclear weapons, whether to leave nuclear defense to the Americans and conventional tasks to the allies, seek a multilateral force, or find another way.
     n: '[[w.akten-zur-auswartigen-politik]], no. 502, 2132–33. Made public: [[w.akten-zur-auswartigen-politik]] (2010). A footnote of the original names the interests a multilateral force might serve: better deterrence if the most threatened share the decision, no discrimination, more political weight, and no fall in the technical and scientific level of states shut out of nuclear weapons production. Names: Grewe.'
     tags: [name:grewe-wilhelm, a:place:bonn]
+  - id: cal.1962-12.cuba-8
+    when: Dec.
+    date: 1962-12
+    place: havana
+    thread: cuba
+    c: At the CIA's late request Donovan asks Castro, "to offer me a Christmas present," for the American spies and saboteurs jailed in Cuba, grumbling, "I did the loaves and fishes, and now they want me to walk on water, too!" Castro promises an early review for amnesty if the prisoner deal is carried out in good faith.
+    n: '[[w.leogrande-back-channel-to-cuba]], 61–62. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 61–62. Check: the day. To check: Nolan, interview with the authors, Apr. 29, 2004 (cited by [[w.leogrande-back-channel-to-cuba]], 61–62). Names: Donovan, Castro.'
+    tags: [name:donovan-james-b, name:castro-fidel, a:polity:cu]
+  - id: cal.1962-12.cuba-9
+    when: Dec.
+    date: 1962-12
+    place: havana
+    thread: cuba
+    c: 'At parting Castro praises Donovan as an American he can learn from and invites him and his family to a Varadero villa to discuss with him and Vallejo the future of Cuba, Latin America and the United States: "we want the same things."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 62. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 62. Check: the day. Names: Castro, Donovan, Vallejo.'
+    tags: [name:castro-fidel, name:donovan-james-b, name:rene-vallejo, a:polity:cu, a:polity:us]
