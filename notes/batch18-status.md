@@ -90,3 +90,5 @@ To do:
 ## Dec. 31, 2026: the week's last reading
 
 The owner approved it that day (`rules/owner-words/2026-12.md`): Wicker, *One of Us*, pp. 307-386, one reader and one merger, their sheets from `./bib assign` with nothing added; to start at 5 p.m. Pacific. Then stop: nothing else of Batch 18, and no lettering of notes, this week. The queue's branch (58bf0951d) is in this one.
+
+The queue's branch is merged again at 6c30066d6, before any sheet is written. `./bib patch-check` on a reader's patch now lists cited pages opened only once ([not-reopened]) and cited pages of a scan never seen as an image ([image-not-seen]). The same reader checks those pages before the merge; if the list looks plainly wrong (nearly every page of a run the reader says it compared), do not send the reader back. Either way, tell the queue session what it printed, and whether the pages had in fact been skipped.
