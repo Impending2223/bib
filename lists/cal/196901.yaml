@@ -2849,9 +2849,16 @@ entries:
     place: peking
     thread: china-army
     also: [china-border-war, soviet-union]
-    c: 'The Central Military Commission cables the Shenyang and Beijing military regions to choose a time and place to strike back, fighting only when there is a big chance to win: the frontier fight is mainly political and diplomatic, every act to heed the whole situation, with instructions asked and reports made to superiors. From early 1968 the troops had held back under the Center''s strict control.'
+    c: 'The Central Military Commission cables the Shenyang and Beijing military regions to choose a time and place to strike back, fighting only when there is a big chance to win: the frontier fight is mainly political and diplomatic, every act to heed the whole situation, with instructions asked and reports made to superiors.{1} From early 1968 the troops had held back under the Center''s strict control.{2}'
     n: '[[w.danhui-1959-1973]], 249. Made public: [[w.danhui-1959-1973]], 249 (2018).'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: 96a73c0e
+      rows:
+        - 'w.danhui-1959-1973 249: 1, 2'
+        - 'via w.danhui-1959-1973 249 n.79: 1'
+        - 'via w.danhui-1959-1973 249 n.80a: 2'
+        - 'via w.danhui-1959-1973 249 n.80b: 2'
+    tags: [polity:prc, polity:ussr, a:place:shenyang, a:place:peking]
   - id: cal.1969-01-25.china-leadership
     when: Jan. 25
     date: '1969-01-25'
@@ -3670,6 +3677,7 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 313: 1'
         - 'w.danhui-1959-1973 254: 2'
+        - 'via w.danhui-1959-1973 254 n.108b: 2'
     tags: [polity:us, name:nixon-richard-m, name:kissinger-henry-a, vis:only:us+ussr, a:place:washington, a:place:moscow, a:polity:prc, a:place:hanoi]
   - id: cal.1969.china-3
     when: '1969'
@@ -4794,8 +4802,15 @@ entries:
     thread: china-mao
     follows:
       - cal.1969.china-mao-5
-    c: 'Li Zhisui, after a day, has no answer. Mao: beyond Japan is the United States; the ancestors counseled negotiating with faraway countries while fighting near ones. The United States never occupied Chinese territory. Nixon, a longtime rightist and anti-communist, says what he thinks; Mao likes to deal with rightists. Li asks how they could negotiate with the United States. By Li Zhisui''s account.'
+    c: 'Li Zhisui, after a day, has no answer.{1} Mao: beyond Japan is the United States; the ancestors counseled negotiating with faraway countries while fighting near ones.{2} The United States never occupied Chinese territory. Nixon, a longtime rightist and anti-communist, says what he thinks; Mao likes to deal with rightists. Li asks how they could negotiate with the United States. By Li Zhisui''s account.{3}'
     n: '[[w.zhisui-private-life-of-chairman]], 514; [[w.danhui-1959-1973]], 257. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the month; [[w.danhui-1959-1973]], 257, puts Mao''s words in August 1969, in the war scare. Names: Mao Zedong, Li Zhisui, Nixon. Check: the day; Li has it the day after the riddle.'
+    src:
+      c: 5c6aeba9
+      rows:
+        - 'w.zhisui-private-life-of-chairman 514: 1, 2, 3'
+        - 'w.danhui-1959-1973 257: 1, 2, 3'
+        - 'via w.danhui-1959-1973 257 n.128a: 2'
+        - 'via w.danhui-1959-1973 257 n.128b: 2'
     gloss:
       title: Commentary
       text:
@@ -6578,6 +6593,7 @@ entries:
       rows:
         - 'w.black-richard-m-nixon 568: 1'
         - 'w.danhui-1959-1973 257: 2'
+        - 'via w.danhui-1959-1973 258 n.132b: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:polity:prc]
   - id: cal.1967.maryland-14
     when: '1969'
@@ -6596,21 +6612,32 @@ entries:
     also: [soviet-union, vietnam-hanoi]
     c: Soviet trains of missile equipment for Vietnam are put off again and again; by East German records, over 500 freight cars of surface-to-air missile weapons are periodically reloaded, sent to the Sino-Soviet border and sent back to the loading depots.
     n: '[[w.danhui-1959-1973]], 210. Made public: [[w.danhui-1959-1973]], 210 (2018).'
-    tags: [polity:ussr, polity:prc, polity:drv, ok:fields-place]
+    tags: [polity:ussr, polity:prc, polity:drv, ok:fields-place, a:polity:ddr]
   - id: cal.1969.china-transport
     when: '1969'
     date: '1969'
     thread: china-transport
     also: [soviet-union, vietnam-hanoi]
-    c: China halts overland transit of Soviet aid to Vietnam; for a while Moscow ships only by sea, and opens air routes over Laos, Burma and India.
+    c: China halts overland transit of Soviet aid to Vietnam;{1} for a while Moscow ships only by sea, and opens air routes over Laos, Burma and India.{2}
     n: '[[w.danhui-1959-1973]], 210. Made public: [[w.danhui-1959-1973]], 210 (2018).'
-    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place]
+    src:
+      c: 3cde4088
+      rows:
+        - 'w.danhui-1959-1973 210: 1, 2'
+        - 'via w.danhui-1959-1973 210 n.86a: 1'
+        - 'via w.danhui-1959-1973 210 n.86b: 1'
+    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place, a:polity:prc, a:place:moscow, a:polity:la, a:polity:bu, a:polity:in]
   - id: cal.1969-01.china-border-war
     when: Jan.
     date: 1969-01
     thread: china-border-war
     c: A Soviet tank runs over Qiliqin island, killing four Chinese inhabitants.
     n: '[[w.danhui-1959-1973]], 249.'
+    src:
+      c: 86e5e2e9
+      rows:
+        - 'w.danhui-1959-1973 249: all'
+        - 'via w.danhui-1959-1973 249 n.79: all'
     tags: [polity:prc, polity:ussr]
   - id: cal.1969.china-border-war-5
     when: 1969, early
@@ -6618,9 +6645,14 @@ entries:
     at: before 1969-03-02
     thread: china-border-war
     also: [china-mao, soviet-union]
-    c: Weighing restraint, limited fighting or striking the Soviet troops who stop Chinese landings, Mao 毛泽东 chooses the third. Peking expects a strike at Zhenbao to rouse the Soviets but not to bring a massive invasion; Mao hopes it will highlight anti-revisionism at the Ninth Congress, unite the country and end factionalism, and to show Moscow's color and undermine its world conference.
+    c: Weighing restraint, limited fighting or striking the Soviet troops who stop Chinese landings, Mao 毛泽东 chooses the third.{1} Peking expects a strike at Zhenbao to rouse the Soviets but not to bring a massive invasion; Mao hopes it will highlight anti-revisionism at the Ninth Congress, unite the country and end factionalism, and to show Moscow's color and undermine its world conference.{2}
     n: '[[w.danhui-1959-1973]], 249–50. Made public: [[w.danhui-1959-1973]], 249–50 (2018). Names: Mao Zedong.'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place]
+    src:
+      c: 62e01e62
+      rows:
+        - 'w.danhui-1959-1973 249–50: 1, 2'
+        - 'via w.danhui-1959-1973 249 n.79: 1'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place, a:place:peking, a:place:zhenbao, a:place:moscow]
   - id: cal.1969.china-border-war-6
     when: 1969, after Mar. 2
     date: '1969'
@@ -6629,7 +6661,12 @@ entries:
     also: [china-zhou]
     c: Zhou Enlai 周恩来 tells a meeting that the Soviet Union will not invade China on a massive scale, not having developed its eastern part and having no reliable base for attack.
     n: '[[w.danhui-1959-1973]], 250. Made public: [[w.danhui-1959-1973]], 250 (2018). Names: Zhou Enlai. Check: the day.'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai]
+    src:
+      c: 4ea5a6d1
+      rows:
+        - 'w.danhui-1959-1973 250: all'
+        - 'via w.danhui-1959-1973 250 n.82: all'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, a:polity:ussr, a:polity:prc]
   - id: cal.1969.china-army-2
     when: 1969, after Aug. 28
     date: '1969'
@@ -6638,4 +6675,10 @@ entries:
     also: [china-border-war, soviet-union]
     c: 'After the Aug. 28 directive China enters a period of high-level war preparedness, while seeking to lower tension on the Soviet border: by the book the leaders wish to avoid a two-front war and keep Soviet-American collusion down, and Zhou Enlai 周恩来 means to use the occasion to stir American interest in rapprochement. China accepts the Soviet proposal of a high-level meeting.'
     n: '[[w.danhui-1959-1973]], 254. Made public: [[w.danhui-1959-1973]], 254 (2018). Names: Zhou Enlai.'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai]
+    src:
+      c: da513eee
+      rows:
+        - 'w.danhui-1959-1973 254: all'
+        - 'via w.danhui-1959-1973 254 n.114a: all'
+        - 'via w.danhui-1959-1973 254 n.114b: all'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, a:polity:prc]

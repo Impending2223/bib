@@ -472,6 +472,8 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1171 n.44: ?'
         - 'w.luthi-sino-soviet-split 276: ?'
         - 'w.danhui-1959-1973 97: 3'
+        - 'via w.danhui-1959-1973 97 n.24a: 3'
+        - 'via w.danhui-1959-1973 97 n.24b: 3'
     tags: [polity:ussr, name:mao-zedong, a:polity:ussr, a:place:kazakhstan, a:polity:prc]
   - id: cal.1964-09-02.soviet-union-2
     when: Sept. 2
@@ -1689,7 +1691,13 @@ entries:
     also: [japan, vietnam, china-polemic]
     c: Aidit and Miyamoto, visiting Indonesia, issue a joint statement condemning the American invasion of and intervention in the DRV and calling for an "unremitting struggle" against modern revisionism and American imperialism.
     n: '[[w.danhui-1959-1973]], 172–73, 173 n.222. Names: Aidit, Miyamoto.'
-    tags: [name:aidit-dipa-nusantara, name:miyamoto-kenji]
+    src:
+      c: 032f7bc5
+      rows:
+        - 'w.danhui-1959-1973 172–73, 173 n.222: all'
+        - 'via w.danhui-1959-1973 173 n.224a: all'
+        - 'via w.danhui-1959-1973 173 n.224b: all'
+    tags: [name:aidit-dipa-nusantara, name:miyamoto-kenji, a:polity:id]
   - id: cal.1964-09-08.governors-az
     when: Sept. 8
     date: '1964-09-08'
@@ -2364,7 +2372,14 @@ entries:
     thread: china-foreign
     also: [indonesia, malaya, vietnam]
     c: 'The Chinese government "firmly supports" Indonesia against Malaysia and links the Malaysian problem to Vietnam''s: American imperialism is expanding its invasion of Indochina and tries to use the Malaysian issue to invade Indonesia and carry the flames of war to all Indochina.'
-    n: '[[w.danhui-1959-1973]], 172, 172 n.221. To check: *Renmin ribao*, Sept. 9, 1964, 1 (cited by [[w.danhui-1959-1973]], 172 n.221).'
+    n: '[[w.danhui-1959-1973]], 172, 172 n.221. To check: [[w.renmin-ribao]], Sept. 9, 1964, 1 (cited by [[w.danhui-1959-1973]], 172 n.221).'
+    src:
+      c: 3d359fac
+      rows:
+        - 'w.danhui-1959-1973 172, 172 n.221: all'
+        - 'via w.danhui-1959-1973 173 n.224a: all'
+        - 'via w.danhui-1959-1973 173 n.224b: all'
+    tags: [a:polity:id, a:polity:my]
   - id: cal.1964-09-10.vietnam
     when: Sept. 10
     date: '1964-09-10'
@@ -3394,9 +3409,14 @@ entries:
     thread: china-polemic
     also: [japan, china-mao-foreign]
     part_of: cal.1964-09-13.china-leadership
-    c: 'At Hangzhou Miyamoto tells Mao that the American and Japanese capitals'' contradictions should be used but that Japan''s monopoly capitalists cannot be allies; Mao chiefly sounds him on Khrushchev''s call for a conference and whether he has answered the invitation to the 26-party preparatory meeting of Dec. 15. No clear refusal comes; Miyamoto says the parties basically agree, and ends: "The CPSU attacked us first, and we are forced to fight back."'
+    c: 'At Hangzhou Miyamoto tells Mao that the American and Japanese capitals'' contradictions should be used but that Japan''s monopoly capitalists cannot be allies; Mao chiefly sounds him on Khrushchev''s call for a conference and whether he has answered the invitation to the 26-party preparatory meeting of Dec. 15. No clear refusal comes;{1} Miyamoto says the parties basically agree, and ends: "The CPSU attacked us first, and we are forced to fight back."{2}'
     n: '[[w.danhui-1959-1973]], 161–62, 162 n.157. Made public: [[w.danhui-1959-1973]], 161–62 (2018). To check: Minutes of Mao''s talk with Miyamoto, Sept. 13, 1964 (cited by [[w.danhui-1959-1973]], 162 n.157). Names: Miyamoto, Mao, Khrushchev.'
-    tags: [name:miyamoto-kenji, name:mao-zedong, name:khrushchev-nikita-s]
+    src:
+      c: 12672f6b
+      rows:
+        - 'w.danhui-1959-1973 161–62, 162 n.157: 1, 2'
+        - 'via w.danhui-1959-1973 162 n.157: 2'
+    tags: [name:miyamoto-kenji, name:mao-zedong, name:khrushchev-nikita-s, a:place:hangzhou, a:polity:jp]
   - id: cal.1964-09-14.desegregation-schools-nyc
     when: Sept. 14
     date: '1964-09-14'
@@ -3855,14 +3875,19 @@ entries:
     date: '1964-09-15'
     thread: japan
     also: [soviet-union]
-    c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.{1} To Japanese reporters Khrushchev says that "the Chinese emperors were not inferior to the Russian Tsars in plundering. . . . [They] seized Mongolia, Tibet and Xinjiang."{2} Khrushchev says that the Russian tsars made plundering wars, but the Chinese emperors no less, conquering Mongolia, Tibet and Xinjiang; if war is forced on the Soviet Union it will fight, and the aggressors will perish.{3}
+    c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.{1} To Japanese reporters Khrushchev says that "the Chinese emperors were not inferior to the Russian Tsars in plundering. . . . [They] seized Mongolia, Tibet and Xinjiang."{2} Khrushchev says that the Russian tsars made plundering wars, but the Chinese emperors no less, conquering Mongolia, Tibet and Xinjiang;{4} if war is forced on the Soviet Union it will fight, and the aggressors will perish.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). [[w.prezidium-tsk-kpss-1954]], I, 1182 n.34; [[w.luthi-sino-soviet-split]], 276–77; [[w.danhui-1959-1973]], 97. Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
     src:
       c: 202a7d96
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1182 n.34: 1'
         - 'w.luthi-sino-soviet-split 276–77: 2'
-        - 'w.danhui-1959-1973 97: 3'
+        - 'w.danhui-1959-1973 97: 4, 5'
+        - 'via w.danhui-1959-1973 97 n.25a: 4'
+        - 'via w.danhui-1959-1973 97 n.25b: 4'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:fukunaga-kenji, polity:ussr, polity:jp, ok:fields-place, a:polity:ussr, a:polity:mn, a:place:tibet, a:place:xinjiang]
   - id: cal.1964-09-15.france
     when: Sept. 15
@@ -9956,7 +9981,10 @@ entries:
       rows:
         - 'w.luthi-sino-soviet-split 277: 1'
         - 'w.danhui-1959-1973 109: 2'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, a:polity:fr]
+        - 'via w.danhui-1959-1973 109 n.92a: 2'
+        - 'via w.danhui-1959-1973 109 n.92b: 2'
+        - 'via w.danhui-1959-1973 109 n.92c: 2'
+    tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, a:polity:prc, a:polity:fr]
     aliases: [cal.1964-09.china-mao-foreign]
   - id: cal.1964-09.elections-1964-11
     when: Sept.–Oct.
@@ -10064,7 +10092,12 @@ entries:
     also: [china-border-war]
     c: A panel of the General Staff reconnoiters important areas of the north, northeast and northwest, above all the routes Soviet troops took against Japan in the Second World War and the old Japanese fortifications there.
     n: '[[w.danhui-1959-1973]], 97. Made public: [[w.danhui-1959-1973]], 97 (2018).'
-    tags: [polity:prc]
+    src:
+      c: 035e1a0d
+      rows:
+        - 'w.danhui-1959-1973 97: all'
+        - 'via w.danhui-1959-1973 97 n.27b: all'
+    tags: [polity:prc, a:polity:jp, a:polity:ussr]
   - id: cal.1964-09.indonesia
     when: Sept.
     date: 1964-09
@@ -10073,7 +10106,13 @@ entries:
     also: [ceylon, soviet-union, china-polemic]
     c: The Indonesian and Ceylon parties declare that they "do not support an international conference that will legitimize the split," and that "[we] must oppose modern revisionism just as [we] struggle against imperialism"; pressed by the CPSU, the party throws itself resolutely into Mao's struggle.
     n: '[[w.danhui-1959-1973]], 173, 173 n.223. Names: Mao. Check: the day.'
-    tags: [name:mao-zedong]
+    src:
+      c: 1ec879cf
+      rows:
+        - 'w.danhui-1959-1973 173, 173 n.223: all'
+        - 'via w.danhui-1959-1973 173 n.224a: all'
+        - 'via w.danhui-1959-1973 173 n.224b: all'
+    tags: [name:mao-zedong, a:polity:lk]
   - id: cal.1964-09.soviet-union-4
     when: Sept., late
     date: 1964-09
@@ -10083,7 +10122,13 @@ entries:
     also: [indonesia]
     c: After a cold reception from Khrushchev, Sukarno leaves the Soviet Union after a stay of 46 hours.
     n: '[[w.danhui-1959-1973]], 173. Names: Khrushchev, Sukarno.'
-    tags: [name:khrushchev-nikita-s, name:sukarno]
+    src:
+      c: 51cf95b1
+      rows:
+        - 'w.danhui-1959-1973 173: all'
+        - 'via w.danhui-1959-1973 173 n.224a: all'
+        - 'via w.danhui-1959-1973 173 n.224b: all'
+    tags: [name:khrushchev-nikita-s, name:sukarno, a:polity:ussr]
   - id: cal.1964-09.china-foreign
     when: Sept.
     date: 1964-09
@@ -10092,4 +10137,10 @@ entries:
     also: [korea, china-mao-foreign]
     c: 'At Shenyang, on a secret visit, Kim tells Deng Xiaoping he comes to carry out Mao''s words that "Northeast China is Korea''s rear base and the two sides should establish close contacts"; Deng: "This region is at your disposal. How to manage it? Premier, please tell them," and "ask Comrade Song Renqiong. . . . you can give the orders." Kim goes on with Song Renqiong and Wu Xiuquan to Qiqihar.'
     n: '[[w.danhui-1959-1973]], 152, 152 n.112. Made public: [[w.danhui-1959-1973]], 152 (2018). Names: Mao, Kim Il Sung, Deng Xiaoping, Song Renqiong, Wu Xiuquan.'
-    tags: [name:mao-zedong, name:kim-il-sung, name:deng-xiaoping, name:song-renqiong, name:wu-xiuquan]
+    src:
+      c: d3bbded2
+      rows:
+        - 'w.danhui-1959-1973 152, 152 n.112: all'
+        - 'via w.danhui-1959-1973 152 n.112a: all'
+        - 'via w.danhui-1959-1973 152 n.112b: all'
+    tags: [name:mao-zedong, name:kim-il-sung, name:deng-xiaoping, name:song-renqiong, name:wu-xiuquan, a:place:shenyang, a:polity:prc, a:place:qiqihar]

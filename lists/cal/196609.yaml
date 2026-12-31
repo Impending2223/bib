@@ -433,7 +433,12 @@ entries:
     thread: soviet-union-ideology
     c: The CPSU Secretariat resolves to strengthen the scientific study of China and to set up an Institute of Contemporary China Studies (publicly the Institute of Oriental Studies of the Academy of Sciences), to study Soviet-Chinese relations and China's foreign policy, ideology and propaganda, report on the CCP leaders' activities, brief the Central Committee and ministries and offer suggestions.
     n: '[[w.danhui-1959-1973]], 239. Made public: [[w.danhui-1959-1973]], 239 (2018). Check: its relation to the China institute of the Politburo''s Sept. 9 item on its director.'
-    tags: [polity:ussr, polity:prc]
+    src:
+      c: 1fc3646f
+      rows:
+        - 'w.danhui-1959-1973 239: all'
+        - 'via w.danhui-1959-1973 239 n.32: all'
+    tags: [polity:ussr, polity:prc, a:polity:prc]
   - id: cal.1966-09-02.alabama-al
     when: Sept. 2
     date: '1966-09-02'
@@ -1519,7 +1524,7 @@ entries:
     thread: china-foreign
     c: China's State Council Foreign Affairs Office circulates a briefing on incidents involving foreigners during the Cultural Revolution.
     n: '[[w.danhui-1959-1973]], 240 n.30. Made public: [[w.danhui-1959-1973]], 240 (2018).'
-    tags: [polity:prc]
+    tags: [polity:prc, a:polity:prc]
   - id: cal.1966-09-06.georgia
     when: Sept. 6–8
     date: '1966-09-06'
@@ -8261,7 +8266,13 @@ entries:
     also: [soviet-union]
     c: China's Ministry of Higher Education tells the Soviet embassy that classes for foreign students are suspended for a year, none being possible for foreigners alone, and that all Soviet students are to leave China in 10 to 15 days.
     n: '[[w.danhui-1959-1973]], 240. See [[cal.1966-10-22.china]].'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: 60c08d54
+      rows:
+        - 'w.danhui-1959-1973 240: all'
+        - 'via w.danhui-1959-1973 240 n.35a: all'
+        - 'via w.danhui-1959-1973 240 n.35d: all'
+    tags: [polity:prc, polity:ussr, a:polity:prc]
   - id: cal.1966-09-21.economy
     when: Sept. 21
     date: '1966-09-21'
@@ -14709,6 +14720,11 @@ entries:
     date: 1966-09
     thread: japan
     also: [communist-parties-abroad, china-foreign]
-    c: The CCP and the Japanese Communist Party break into a bitter public quarrel; China takes anti-JCP actions in Japan.
+    c: The CCP and the Japanese Communist Party break into a bitter public quarrel;{1} China takes anti-JCP actions in Japan.{2}
     n: '[[w.danhui-1959-1973]], 202. Check: the month; six months after the delegation''s visit.'
-    tags: [polity:jp, polity:prc, ok:fields-place]
+    src:
+      c: d4114780
+      rows:
+        - 'w.danhui-1959-1973 202: 1, 2'
+        - 'via w.danhui-1959-1973 202 n.55: 2'
+    tags: [polity:jp, polity:prc, ok:fields-place, a:polity:prc, a:polity:jp]

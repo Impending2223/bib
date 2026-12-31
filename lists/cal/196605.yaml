@@ -999,7 +999,8 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 100: 1'
         - 'w.danhui-1959-1973 209: 2'
-    tags: [polity:prc, polity:ussr, polity:drv, a:polity:prc, a:polity:ussr]
+        - 'via w.danhui-1959-1973 209 n.81b: 2'
+    tags: [polity:prc, polity:ussr, polity:drv, a:polity:prc, a:polity:ussr, a:place:moscow, a:polity:cu, a:polity:in]
     variants:
       - field: date
         value: '1966-05-04'
@@ -2342,7 +2343,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 73–74: 3'
         - 'w.pu-weihua-zalan-jiu-shijie 72 n.91: 4'
         - 'w.danhui-1959-1973 244: 5'
-    tags: [name:mao-zedong, name:zhou-enlai, name:lin-biao, name:deng-xiaoping, polity:prc, polity:al, vis:only:prc+al@3, name:mehmet-shehu, name:wu-xiuquan, name:chen-duxiu, name:qu-qiubai, name:li-lisan, name:wang-ming, name:zhang-guotao, name:zhang-wentian, name:peng-dehuai, name:luo-ruiqing, name:peng-zhen, ok:note-substance, name:gao-gang, a:place:shanghai, a:polity:prc, a:place:peking, name:hysni-kapo, name:kazimierz-mijal]
+        - 'via w.danhui-1959-1973 244 n.58a: 5'
+        - 'via w.danhui-1959-1973 244 n.58b: 5'
+    tags: [name:mao-zedong, name:zhou-enlai, name:lin-biao, name:deng-xiaoping, polity:prc, polity:al, vis:only:prc+al@3, name:mehmet-shehu, name:wu-xiuquan, name:chen-duxiu, name:qu-qiubai, name:li-lisan, name:wang-ming, name:zhang-guotao, name:zhang-wentian, name:peng-dehuai, name:luo-ruiqing, name:peng-zhen, ok:note-substance, name:gao-gang, name:hysni-kapo, name:kazimierz-mijal, a:place:shanghai, a:polity:prc, a:place:peking, a:polity:pl, a:polity:al, a:polity:bg, a:polity:cs, a:polity:ussr]
     time_range:
       - 1966-05-05T04:00Z
       - 1966-05-05T10:00Z
@@ -7330,6 +7333,10 @@ entries:
         - 'w.zhisui-private-life-of-chairman 457: 2'
         - 'w.luthi-sino-soviet-split 298: ?'
         - 'w.danhui-1959-1973 235: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+        - 'via w.danhui-1959-1973 236 n.16a: 7, 8'
+        - 'via w.danhui-1959-1973 236 n.16b: 7, 8'
+        - 'via w.danhui-1959-1973 236 n.16c: 7, 8'
+        - 'via w.danhui-1959-1973 236 n.16d: 7, 8'
     tags: [name:chen-boda, name:mao-zedong, polity:prc, vis:only:prc, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:qi-benyu, ok:note-substance, a:place:peking]
     variants:
       - unit: '3'
@@ -8463,6 +8470,10 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1952: 2'
         - 'w.yang-jisheng-tiandi-fanfu I, 162 n.10: 11'
         - 'w.danhui-1959-1973 236: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
+        - 'via w.danhui-1959-1973 236 n.16a: 9, 10'
+        - 'via w.danhui-1959-1973 236 n.16b: 9, 10'
+        - 'via w.danhui-1959-1973 236 n.16c: 9, 10'
+        - 'via w.danhui-1959-1973 236 n.16d: 9, 10'
     tags: [name:lin-biao, name:mao-zedong, polity:prc, vis:only:prc, name:deng-xiaoping, name:peng-zhen, name:luo-ruiqing, name:lu-dingyi, name:zhou-enlai, name:yang-shangkun, ok:note-substance, a:place:peking]
     time_range:
       - 1966-05-17T22:00Z
@@ -16126,4 +16137,12 @@ entries:
       - cal.1966-05-17.china-leadership-5
     c: Chen Yi 陈毅 tells foreign reporters that the Soviet Union is among the most dangerous friends, without which China would feel safer.
     n: '[[w.danhui-1959-1973]], 235. Names: Chen Yi. Check: the day; whether it is the meeting with Nordic journalists of May 17 (perhaps).'
-    tags: [polity:prc, polity:ussr, name:chen-yi]
+    src:
+      c: 53de3e41
+      rows:
+        - 'w.danhui-1959-1973 235: all'
+        - 'via w.danhui-1959-1973 236 n.16a: all'
+        - 'via w.danhui-1959-1973 236 n.16b: all'
+        - 'via w.danhui-1959-1973 236 n.16c: all'
+        - 'via w.danhui-1959-1973 236 n.16d: all'
+    tags: [polity:prc, polity:ussr, name:chen-yi, a:polity:ussr, a:polity:prc]

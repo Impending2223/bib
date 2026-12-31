@@ -12631,6 +12631,13 @@ entries:
     also: [soviet-union, china-foreign]
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 cable their sympathy to the Chinese students in the Soviet Union put down by the Soviets at the Lenin and Stalin mausoleum.
     n: '[[w.chen-yi-nianpu]], 1182; [[w.danhui-1959-1973]], 240. Made public: [[w.chen-yi-nianpu]], 1182 (1995; marking not seen). Names: Chen Yi, Zhou Enlai.'
+    src:
+      c: 4b58f191
+      rows:
+        - 'w.chen-yi-nianpu 1182: all'
+        - 'w.danhui-1959-1973 240: all'
+        - 'via w.danhui-1959-1973 240 n.35a: all'
+        - 'via w.danhui-1959-1973 240 n.35d: all'
     tags: [polity:prc, polity:ussr, name:chen-yi, name:zhou-enlai, ok:fields-place, a:polity:ussr]
   - id: cal.1967-01-26.africa
     when: Jan. 26
@@ -13016,7 +13023,12 @@ entries:
     also: [soviet-union]
     c: China's Foreign Ministry issues a very hostile statement against the Soviet government and its leadership on the Red Square incident.
     n: '[[w.danhui-1959-1973]], 240.'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: 79895aef
+      rows:
+        - 'w.danhui-1959-1973 240: all'
+        - 'via w.danhui-1959-1973 240 n.38: all'
+    tags: [polity:prc, polity:ussr, a:polity:prc]
   - id: cal.1967-01-27.space
     when: Jan. 27
     date: '1967-01-27'
@@ -14090,7 +14102,7 @@ entries:
     also: [china-moscow, soviet-union]
     c: Briefing no. 1, "Foreign Ministry Protests against Soviet Revisionist Crackdown on our Students", records China's protest over the Red Square incident.
     n: '[[w.danhui-1959-1973]], 241 n.39. Made public: [[w.danhui-1959-1973]], 241 (2018).'
-    tags: [polity:prc, polity:ussr]
+    tags: [polity:prc, polity:ussr, a:polity:prc]
   - id: cal.1967-01-29.baker
     when: Jan. 29
     date: '1967-01-29'
@@ -16984,7 +16996,8 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 222–23: 1'
         - 'w.danhui-1959-1973 240: 2'
-    tags: [polity:prc, polity:ussr, a:place:moscow]
+        - 'via w.danhui-1959-1973 240 n.36c: 2'
+    tags: [polity:prc, polity:ussr, a:place:moscow, a:polity:fr, a:polity:fi]
   - id: cal.1967.china-leadership-97
     when: 1967, from May
     date: '1967'
@@ -21987,7 +22000,15 @@ entries:
     also: [soviet-union]
     c: Leaders of international leftist groups and leftist leaders of nationalist countries make pilgrimages to China and are honored to be granted audiences with Mao 毛泽东, revered as leader of the Third World and "the great revolutionary of our time".
     n: '[[w.danhui-1959-1973]], 236. Names: Mao Zedong. Check: the book gives the years 1967 to 1969 and names meetings only in its notes.'
-    tags: [polity:prc, name:mao-zedong]
+    src:
+      c: fb88efc3
+      rows:
+        - 'w.danhui-1959-1973 236: all'
+        - 'via w.danhui-1959-1973 236 n.16a: all'
+        - 'via w.danhui-1959-1973 236 n.16b: all'
+        - 'via w.danhui-1959-1973 236 n.16c: all'
+        - 'via w.danhui-1959-1973 236 n.16d: all'
+    tags: [polity:prc, name:mao-zedong, a:polity:prc]
   - id: cal.1967.soviet-union-3
     when: 1967, early
     date: '1967'
@@ -21996,7 +22017,12 @@ entries:
     also: [china-moscow]
     c: The Soviet Union carries out the December plenum's resolution with a nationwide anti-China campaign, which also aims to tell the Soviet public that the alliance has disintegrated and a military confrontation with the former comrade-in-arms cannot be ruled out.
     n: '[[w.danhui-1959-1973]], 238 (Radchenko''s words quoted).'
-    tags: [polity:ussr, polity:prc]
+    src:
+      c: 7e24a311
+      rows:
+        - 'w.danhui-1959-1973 238: ?'
+        - 'via w.danhui-1959-1973 238 n.28b: all'
+    tags: [polity:ussr, polity:prc, a:polity:ussr]
   - id: cal.1967.soviet-union-leadership-9
     when: 1967, early
     date: '1967'
@@ -22004,9 +22030,15 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [communist-parties-abroad, china-moscow]
-    c: Moscow makes a concerted effort to hold the world conference of Communist and Workers' parties it has been trying to organize since 1964, hoping to hold it in November 1967 for the 50th anniversary of the October Revolution; it is not held then. The leaders step up efforts to organize "like-minded fraternal parties" to deal with Peking together.
+    c: Moscow makes a concerted effort to hold the world conference of Communist and Workers' parties it has been trying to organize since 1964, hoping to hold it in November 1967 for the 50th anniversary of the October Revolution; it is not held then.{1} The leaders step up efforts to organize "like-minded fraternal parties" to deal with Peking together.{2}
     n: '[[w.danhui-1959-1973]], 241–42.'
-    tags: [polity:ussr]
+    src:
+      c: 550d73e0
+      rows:
+        - 'w.danhui-1959-1973 241–42: 1, 2'
+        - 'via w.danhui-1959-1973 242 n.47a: 2'
+        - 'via w.danhui-1959-1973 242 n.47b: 2'
+    tags: [polity:ussr, a:place:moscow, a:place:peking]
   - id: cal.1967.china-foreign
     when: 1967, after January
     date: '1967'
@@ -22015,4 +22047,9 @@ entries:
     also: [poland, czechoslovakia]
     c: 'China''s relations with the five East European countries worsen: host governments censure Chinese embassies for showing photographs of the Red Square incident; Czechoslovakia restricts Chinese diplomats'' travel and shuts Xinhua''s Prague bureau; Polish seamen on liners docked at Shanghai take cameras for the British with pictures of Chinese military facilities.'
     n: '[[w.danhui-1959-1973]], 247. Check: the years; the book gives this period, after the incident of January 1967.'
-    tags: [polity:prc, polity:pl, polity:cs, ok:fields-place]
+    src:
+      c: 004a1f48
+      rows:
+        - 'w.danhui-1959-1973 247: all'
+        - 'via w.danhui-1959-1973 248 n.73: all'
+    tags: [polity:prc, polity:pl, polity:cs, ok:fields-place, a:polity:prc, a:polity:cs, a:place:prague, a:place:shanghai, a:polity:uk]

@@ -4096,6 +4096,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 291: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 169: 1'
         - 'w.danhui-1959-1973 146: 4, 5'
+        - 'via w.danhui-1959-1973 146 n.75: 5'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, polity:gn, a:polity:al, a:polity:prc, a:polity:cu, a:polity:gn, a:polity:dz, a:polity:ussr, name:ri-ju-yon]
     time_zone: Asia/Shanghai
   - id: cal.1960-10-05.china-leadership-5
@@ -9169,9 +9170,15 @@ entries:
     date: '1960-10-08'
     thread: korea
     also: [soviet-union]
-    c: Khrushchev again cancels the trip to Pyongyang set for this day; Kim Il Sung comes to see that the Soviet leader values relations with Washington above those with Pyongyang.
+    c: Khrushchev again cancels the trip to Pyongyang set for this day;{1} Kim Il Sung comes to see that the Soviet leader values relations with Washington above those with Pyongyang.{2}
     n: '[[w.danhui-1959-1973]], 148. Made public: [[w.danhui-1959-1973]], 148 (2018). Names: Khrushchev, Kim Il Sung. Check: the day the cancellation was made known.'
-    tags: [polity:dprk, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place]
+    src:
+      c: 4d170f24
+      rows:
+        - 'w.danhui-1959-1973 148: 1, 2'
+        - 'via w.danhui-1959-1973 148 n.83a: 1'
+        - 'via w.danhui-1959-1973 148 n.83b: 1'
+    tags: [polity:dprk, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place, a:place:pyongyang, a:place:washington]
   - id: cal.1960-10-09.elections-1960
     when: Oct. 9
     date: '1960-10-09'
@@ -13141,6 +13148,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 292: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 169: 2'
         - 'w.danhui-1959-1973 146: 2, 3'
+        - 'via w.danhui-1959-1973 146 n.75: 2, 3'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking, a:polity:prc, a:polity:dprk, name:ri-ju-yon]
   - id: cal.1960-10-13.china
     when: Oct. 13
@@ -39357,4 +39365,9 @@ entries:
     also: [china-moscow-1960, soviet-union]
     c: At the drafting and formal sessions of the Moscow conference the Japanese delegation under Miyamoto Kenji is basically with China, strongly opposes calling the CPSU the "center," "head" or "vanguard" of the movement, and opposes a permanent body to lead the world revolution.
     n: '[[w.danhui-1959-1973]], 155, 155 n.130. Made public: [[w.danhui-1959-1973]], 155 (2018). To check: [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 237–38; [[w.yang-shangkun-riji]], 568 (cited by [[w.danhui-1959-1973]], 155 n.130). Names: Miyamoto.'
-    tags: [name:miyamoto-kenji]
+    src:
+      c: 310af9d6
+      rows:
+        - 'w.danhui-1959-1973 155, 155 n.130: all'
+        - 'via w.danhui-1959-1973 155 n.131: all'
+    tags: [name:miyamoto-kenji, a:place:moscow, a:polity:prc, a:polity:jp]

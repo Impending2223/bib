@@ -567,6 +567,11 @@ entries:
     part_of: cal.1963-09-02.china-foreign-6
     c: At the Chinese party's Higher Party School Aidit says that wrong methods prolong the life of imperialism, and that no communist can sit on the sidelines of the movement's serious differences or stay neutral on them.
     n: '[[w.danhui-1959-1973]], 168, 168 nn.195–97. Made public: [[w.danhui-1959-1973]], 168 (2018). Names: Aidit.'
+    src:
+      c: 44d95bb1
+      rows:
+        - 'w.danhui-1959-1973 168, 168 nn.195–97: all'
+        - 'via w.danhui-1959-1973 168 n.195: all'
     tags: [name:aidit-dipa-nusantara]
   - id: cal.1963-09-03.elections-1964
     when: Sept. 3
@@ -964,9 +969,14 @@ entries:
     thread: china-mao-foreign
     also: [indonesia, china-polemic]
     part_of: cal.1963-09-03.china-leadership
-    c: 'Mao asks whether China and the Soviet Union have a common enemy; Aidit: "The Soviet Union has become friendly with our main enemy," and American imperialism has replaced Dutch as the target of Indonesia''s struggle. Mao: communists should be prepared to fight a war; be vigilant lest the capitalists make war on the communists.'
+    c: 'Mao asks whether China and the Soviet Union have a common enemy; Aidit: "The Soviet Union has become friendly with our main enemy," and American imperialism has replaced Dutch as the target of Indonesia''s struggle.{1} Mao: communists should be prepared to fight a war; be vigilant lest the capitalists make war on the communists.{2}'
     n: '[[w.danhui-1959-1973]], 168–69, 169 n.198. Made public: [[w.danhui-1959-1973]], 168–69 (2018). To check: Minutes of Mao''s talk with Aidit, Sept. 3, 1963 (cited by [[w.danhui-1959-1973]], 169 n.198). Names: Mao, Aidit.'
-    tags: [name:mao-zedong, name:aidit-dipa-nusantara]
+    src:
+      c: f15b8006
+      rows:
+        - 'w.danhui-1959-1973 168–69, 169 n.198: 1, 2'
+        - 'via w.danhui-1959-1973 169 n.198: 2'
+    tags: [name:mao-zedong, name:aidit-dipa-nusantara, a:polity:prc, a:polity:ussr, a:polity:id, a:polity:nl]
   - id: cal.1963-09-04.opinion
     when: Sept. 4
     date: '1963-09-04'
@@ -1460,7 +1470,12 @@ entries:
     also: [china-polemic]
     c: Tsedenbal condemns China to journalists in Moscow.
     n: '[[w.danhui-1959-1973]], 95. Names: Tsedenbal.'
-    tags: [polity:mn, name:tsedenbal]
+    src:
+      c: 00bee09c
+      rows:
+        - 'w.danhui-1959-1973 95: all'
+        - 'via w.danhui-1959-1973 95 n.11: all'
+    tags: [polity:mn, name:tsedenbal, a:polity:prc, a:place:moscow]
   - id: cal.1963-09-05.vietnam-congress
     when: Sept. 5
     date: '1963-09-05'
@@ -2077,6 +2092,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 10, 64 n.7: 1, 2, 3, 4'
         - 'w.kang-sheng-nianpu 326: 1, 2, 3, 4'
         - 'w.danhui-1959-1973 77 n.185: 1, 2, 3, 4'
+        - 'via w.danhui-1959-1973 78 n.191b: 2'
     gloss:
       title: Commentary
       text:
@@ -6701,6 +6717,7 @@ entries:
         - 'w.kang-sheng-nianpu 326: 1, 2, 3'
         - 'w.luthi-sino-soviet-split 346: 1, 2, 3'
         - 'w.danhui-1959-1973 77 n.185: 1, 2, 3'
+        - 'via w.danhui-1959-1973 78 n.191b: 2'
     tags: [polity:prc, name:khrushchev-nikita-s, a:place:peking, a:place:moscow, a:polity:prc]
   - id: cal.1963-09-13.china
     when: Sept. 13
@@ -7516,6 +7533,7 @@ entries:
       rows:
         - 'w.danhui-1959-1973 94: 2'
         - 'w.zhou-enlai-nianpu-1949 II, 579: 4'
+        - 'via w.danhui-1959-1973 94 n.9: 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-09-16.china-leadership-4
     when: Sept. 16–18
@@ -9053,7 +9071,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 22, 1963: 1'
         - 'w.danhui-1959-1973 157: 2'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-ningyi, name:takenaka-tsunesaburo, a:polity:prc, a:polity:jp]
+        - 'via w.danhui-1959-1973 157 n.140: 2'
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-ningyi, name:takenaka-tsunesaburo, a:polity:prc, a:polity:dprk, a:polity:rvn, a:polity:jp]
   - id: cal.1963-09-22.china-leadership-2
     when: Sept. 22
     date: '1963-09-22'
@@ -11236,6 +11255,12 @@ entries:
     also: [china-border-war]
     c: The Foreign Ministry 外交部 sends the Soviet government a note raising formally the question of the unequal treaties.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 467; [[w.danhui-1959-1973]], 105. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: [[w.danhui-1969-nian-zhong-su]], 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68).'
+    src:
+      c: 2e91decf
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 467: all'
+        - 'w.danhui-1959-1973 105: all'
+        - 'via w.danhui-1959-1973 105 n.69: all'
     tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-27.europe-and-the-alliance-federal-republic
     when: Sept. 27
@@ -15686,6 +15711,11 @@ entries:
     also: [china-foreign, china-polemic]
     c: On Liu Shaoqi's visit, relations at a new high, Kim Il Sung accepts Liu's suggestion that the Korean party take part in writing the polemics against revisionism, unnamed in public, and rejects Liu's proposal of a joint declaration.
     n: '[[w.danhui-1959-1973]], 153, 153 n.122. Made public: [[w.danhui-1959-1973]], 153 (2018). To check: CFMA, 203-00566-02, 137–42 (cited by [[w.danhui-1959-1973]], 153 n.122). Names: Liu Shaoqi, Kim Il Sung.'
+    src:
+      c: 78b1a02a
+      rows:
+        - 'w.danhui-1959-1973 153, 153 n.122: all'
+        - 'via w.danhui-1959-1973 153 n.122: all'
     tags: [name:liu-shaoqi, name:kim-il-sung]
   - id: cal.1963-09.indonesia-2
     when: Sept.
@@ -15695,7 +15725,12 @@ entries:
     also: [china-foreign, china-polemic]
     c: 'At the end of the China visit Aidit declares that the fundamental guarantee for the Indonesian and world revolutions is the party''s attitude toward the movement: it will stand unswervingly for Marxism-Leninism and against revisionism; the Indonesian leaders attend more to the warnings of Mao and to armed struggle, China apparently the only staunch backer of that.'
     n: '[[w.danhui-1959-1973]], 169, 169 nn.199, 200. Made public: [[w.danhui-1959-1973]], 169 (2018). Names: Aidit, Mao.'
-    tags: [name:aidit-dipa-nusantara, name:mao-zedong]
+    src:
+      c: 5ae134f2
+      rows:
+        - 'w.danhui-1959-1973 169, 169 nn.199, 200: all'
+        - 'via w.danhui-1959-1973 169 n.200: all'
+    tags: [name:aidit-dipa-nusantara, name:mao-zedong, a:polity:prc]
   - id: cal.1963-09.china-mao-foreign
     when: Sept.
     date: 1963-09
@@ -15703,4 +15738,9 @@ entries:
     also: [soviet-union]
     c: 'From September to mid-1964 Mao develops two intermediate zones: most of Asia, Africa and Latin America, China''s direct allies; the former colonial powers England, France, Belgium, Holland, West Germany and Japan, "indirect allies of the people." China is to rely on the first, win the second and fight the U.S. imperialists and Soviet revisionists.'
     n: '[[w.danhui-1959-1973]], 214. Made public: [[w.danhui-1959-1973]], 214 (2018). Names: Mao Zedong.'
-    tags: [polity:prc, name:mao-zedong, ok:fields-place]
+    src:
+      c: bf57dd55
+      rows:
+        - 'w.danhui-1959-1973 214: all'
+        - 'via w.danhui-1959-1973 214 n.105: all'
+    tags: [polity:prc, name:mao-zedong, ok:fields-place, a:polity:prc, a:polity:fr, a:polity:be, a:polity:de, a:polity:jp, a:polity:ussr]

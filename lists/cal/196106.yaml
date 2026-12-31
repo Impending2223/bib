@@ -2857,7 +2857,7 @@ entries:
     also: [berlin-and-vienna, intelligence]
     c: Vienna. Frank Holeman of the New York *Daily News* is telephoned by his old Soviet contact Yuri Gvozdev; the two meet in one place after another, each trying to learn the other side's position at the summit. "Neither of us struck oil," Holeman recalls.
     n: '[[w.beschloss-crisis-years]], 193. To check: Frank Holeman, the author''s interview (cited by [[w.beschloss-crisis-years]], 193). Names: Holeman, Gvozdev. Check: the days.'
-    tags: [name:frank-holeman, name:yuri-gvozdev, a:place:vienna, a:place:new-york-city, a:polity:ussr]
+    tags: [name:frank-holeman, name:yuri-gvozdev, a:place:vienna, a:place:new-york-city]
   - id: cal.1961-06-03.berlin-and-vienna-69
     when: June 3
     date: '1961-06-03'
@@ -11626,7 +11626,10 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [indonesia, china-foreign, communist-parties-abroad]
-    c: 'The Yinian Tang. Mao receives D. N. Aidit, chairman of the Indonesian Communist Party;{1} Liu Shaoqi, Deng Xiaoping, Peng Zhen, Wang Jiaxiang present.{2} Peaceful transition: perhaps a few in a hundred, the rest by arms. China still offers Chiang peace, never dropped; he fears it, and America fears it. Socialism new to China: eleven years without a full set of policies.{3} "Peaceful transition? I don''t buy it," Mao says: of 100 parties over 90 had to kill. "Negotiations are merely transient"; be vigilant against reactionaries.{4}'
+    c: 'The Yinian Tang. Mao receives D. N. Aidit, chairman of the Indonesian Communist Party;{1} Liu Shaoqi, Deng Xiaoping, Peng Zhen, Wang Jiaxiang present.{2} Peaceful transition: perhaps a few in a hundred, the rest by arms. China still offers Chiang peace, never dropped; he fears it, and America fears it. Socialism new to China: eleven years without a full set of policies.{3} "Peaceful transition? I don''t buy it," Mao says: of 100 parties over 90 had to kill.{5} "Negotiations are merely transient"; be vigilant against reactionaries.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, June 16, 1961; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 526 (June 16, 1961; Liu, with Mao and Deng Xiaoping, meets Aidit, chairman of the Indonesian Communist Party); [[w.deng-xiaoping-nianpu-1904]], III, 1645 (June 16, 1961; afternoon; Deng, with Liu, Peng Zhen and Wang Jiaxiang, with Mao receiving Aidit); [[w.peng-zhen-nianpu-1902]], IV, 134 (June 16, 1961, evening; Peng Zhen, with Liu Shaoqi, Deng Xiaoping and others, accompanies Mao in meeting and dining Aidit and the PKI delegation); [[w.danhui-1959-1973]], 165. Made public: 1996. Check: Li and Xia, 164–65, give the talk as June 1961; their note on 165 (n. 181) has Aidit puzzled by the new CPSU program, which was published later. Names: Mao Zedong, Aidit, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Wang Jiaxiang, Chiang Kai-shek.'
     src:
       c: 11ab88d9
@@ -11635,7 +11638,8 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 526: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1645: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 134: ?'
-        - 'w.danhui-1959-1973 165: 4'
+        - 'w.danhui-1959-1973 165: 5, 6'
+        - 'via w.danhui-1959-1973 165 n.177: 6'
     tags: [polity:prc, polity:id, name:mao-zedong, name:aidit-dipa-nusantara, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:chiang-kai-shek, vis:only:prc+id, name:wang-jiaxiang, a:polity:prc]
     time_range:
       - 1961-06-16T11:00Z
@@ -12264,7 +12268,13 @@ entries:
     also: [china-foreign, soviet-union]
     c: Pak Sŏng-ch'ŏl, North Korea's Foreign Minister, briefs Ambassador Qiao Xiaoguang on the coming Soviet–Korean friendship treaty; Qiao, on earlier instructions, sounds Pyongyang on a treaty with China.
     n: '[[w.danhui-1959-1973]], 149, 149 n.92. Made public: [[w.danhui-1959-1973]], 149 (2018). Names: Pak Song-chol, Qiao Xiaoguang.'
-    tags: [name:pak-song-chol, name:qiao-xiaoguang]
+    src:
+      c: 694f6b14
+      rows:
+        - 'w.danhui-1959-1973 149, 149 n.92: all'
+        - 'via w.danhui-1959-1973 149 n.92a: all'
+        - 'via w.danhui-1959-1973 149 n.92b: all'
+    tags: [name:pak-song-chol, name:qiao-xiaoguang, a:polity:dprk, a:place:pyongyang, a:polity:prc, a:polity:ussr]
   - id: cal.1961-06-17.robert-kennedy
     when: June 17
     date: '1961-06-17'
@@ -20486,9 +20496,15 @@ entries:
     place: pyongyang
     thread: korea
     also: [china-foreign, soviet-union]
-    c: The day before leaving for the Soviet Union, Kim Il Sung again meets Qiao and proposes to go from there straight to Peking to sign a treaty. The Chinese draft, modeled on the Soviet, provides all-round political, military, economic and cultural cooperation and mutual assistance and an alliance with no term where the Soviet takes effect only on attack and runs ten years, renewable; North Korea agrees to it.
+    c: The day before leaving for the Soviet Union, Kim Il Sung again meets Qiao and proposes to go from there straight to Peking to sign a treaty.{1} The Chinese draft, modeled on the Soviet, provides all-round political, military, economic and cultural cooperation and mutual assistance and an alliance with no term where the Soviet takes effect only on attack and runs ten years, renewable; North Korea agrees to it.{2}
     n: '[[w.danhui-1959-1973]], 149, 149 nn.92–95. Made public: [[w.danhui-1959-1973]], 149 (2018). To check: Qiao to the Foreign Ministry, June 28, 1961, and the Ministry to the State Council, July 8, 1961, CFMA, 114-00206-01, 1–21; CFMA, 201-00761-05 and 204-01456-01 (cited by [[w.danhui-1959-1973]], 149 nn.92–95). Names: Kim Il Sung, Qiao Xiaoguang.'
-    tags: [name:kim-il-sung, name:qiao-xiaoguang]
+    src:
+      c: 9182b240
+      rows:
+        - 'w.danhui-1959-1973 149, 149 nn.92–95: 1, 2'
+        - 'via w.danhui-1959-1973 149 n.92a: 1'
+        - 'via w.danhui-1959-1973 149 n.92b: 1'
+    tags: [name:kim-il-sung, name:qiao-xiaoguang, a:polity:ussr, a:place:peking, a:polity:dprk]
   - id: cal.1961-06-29.africa
     when: June 29
     date: '1961-06-29'
@@ -23971,9 +23987,17 @@ entries:
     place: pyongyang
     thread: korea
     also: [soviet-union]
-    c: Khrushchev, putting off the visit, sends Kosygin, First Vice-Chairman of the Council of Ministers, to North Korea, moving relations to a higher level; Kosygin invites Kim Il Sung to Moscow to conclude an alliance treaty, and Kim accepts for June 29 to July 12.
-    n: '[[w.danhui-1959-1973]], 149, 149 n.90. To check: Chinese Embassy in North Korea, June 10, 1961, CFMA, 106-00580-01, 2–5; *Renmin ribao*, June 8, 1961, 6 (cited by [[w.danhui-1959-1973]], 149 n.90). Names: Khrushchev, Kosygin, Kim Il Sung. Check: the days.'
-    tags: [polity:dprk, name:khrushchev-nikita-s, name:kosygin-aleksei, name:kim-il-sung]
+    c: Khrushchev, putting off the visit, sends Kosygin, First Vice-Chairman of the Council of Ministers, to North Korea, moving relations to a higher level;{1} Kosygin invites Kim Il Sung to Moscow to conclude an alliance treaty, and Kim accepts for June 29 to July 12.{2}
+    n: '[[w.danhui-1959-1973]], 149, 149 n.90. To check: Chinese Embassy in North Korea, June 10, 1961, CFMA, 106-00580-01, 2–5; [[w.renmin-ribao]], June 8, 1961, 6 (cited by [[w.danhui-1959-1973]], 149 n.90). Names: Khrushchev, Kosygin, Kim Il Sung. Check: the days.'
+    src:
+      c: 8aed3b9c
+      rows:
+        - 'w.danhui-1959-1973 149, 149 n.90: 1, 2'
+        - 'via w.danhui-1959-1973 149 n.90a: 1'
+        - 'via w.danhui-1959-1973 149 n.90c: 1'
+        - 'via w.danhui-1959-1973 149 n.92a: 2'
+        - 'via w.danhui-1959-1973 149 n.92b: 2'
+    tags: [polity:dprk, name:khrushchev-nikita-s, name:kosygin-aleksei, name:kim-il-sung, a:polity:dprk, a:place:moscow]
   - id: cal.1961-06.indonesia
     when: June
     date: 1961-06
@@ -23982,4 +24006,10 @@ entries:
     also: [soviet-union]
     c: Sukarno, visiting Moscow, publicly praises Indonesia's good relations with the Soviet Union.
     n: '[[w.danhui-1959-1973]], 164, 164 n.174. To check: *Pravda* (cited by [[w.danhui-1959-1973]], 164 n.174). Names: Sukarno. Check: the day.'
-    tags: [name:sukarno]
+    src:
+      c: 56ef6a5c
+      rows:
+        - 'w.danhui-1959-1973 164, 164 n.174: all'
+        - 'via w.danhui-1959-1973 164 n.174b: all'
+        - 'via w.danhui-1959-1973 164 n.174c: all'
+    tags: [name:sukarno, a:place:moscow, a:polity:id, a:polity:ussr]

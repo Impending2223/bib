@@ -4111,6 +4111,7 @@ entries:
         - 'w.khoo-collateral-damage 35: ?'
         - 'w.77-conversations-between-chinese 99–101: 3, 4, 5'
         - 'w.danhui-1959-1973 212: 4'
+        - 'via w.danhui-1959-1973 213 n.95: 4'
     tags: [name:zhou-enlai, name:pham-van-dong, polity:prc, vis:only:prc+drv, name:vo-nguyen-giap, name:chen-yi, name:norodom-sihanouk, name:holt-harold-e, name:lon-nol, name:ne-win, ok:note-substance, a:polity:prc, a:polity:kh, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1967-04-10.china-leadership-2
@@ -4378,9 +4379,14 @@ entries:
     date: '1967-04-10'
     thread: china-zhou-foreign
     also: [vietnam-hanoi, soviet-union]
-    c: 'China answers the Soviet request for two or three ports: Vietnam''s coastal ports have not been bombed, so China''s are not needed; it suspects other motives.'
+    c: 'China answers the Soviet request for two or three ports: Vietnam''s coastal ports have not been bombed, so China''s are not needed;{1} it suspects other motives.{2}'
     n: '[[w.danhui-1959-1973]], 212. Made public: [[w.danhui-1959-1973]], 212 (2018).'
-    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place]
+    src:
+      c: 54783fa7
+      rows:
+        - 'w.danhui-1959-1973 212: 1, 2'
+        - 'via w.danhui-1959-1973 213 n.95: 1'
+    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place, a:polity:prc]
   - id: cal.1967-04-11.specials
     when: Apr. 11
     date: '1967-04-11'

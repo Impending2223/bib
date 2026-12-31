@@ -4308,7 +4308,12 @@ entries:
     also: [korea, foreign-aid]
     c: 'Ye Jizhuang, China''s minister of foreign trade, agrees to cancel all North Korea''s debt to China, though China owed the Soviet Union 1.2 billion rubles ($300 million) in 1960; Kim Il, North Korea''s deputy premier: "This is the act of a brother."'
     n: '[[w.danhui-1959-1973]], 151, 151 n.107. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: Minutes of conversation, Kim Il and Ye Jizhuang, Jan. 7, 1962, CFMA, 106-01381-04, 32–35 (cited by [[w.danhui-1959-1973]], 151 n.107). Names: Ye Jizhuang, Kim Il.'
-    tags: [name:ye-jizhuang, name:kim-il]
+    src:
+      c: 5c5f494f
+      rows:
+        - 'w.danhui-1959-1973 151, 151 n.107: all'
+        - 'via w.danhui-1959-1973 151 n.107: all'
+    tags: [name:ye-jizhuang, name:kim-il, a:polity:prc, a:polity:dprk, a:polity:ussr]
   - id: cal.1962-01-08.king
     when: Jan. 8
     date: '1962-01-08'
@@ -24907,7 +24912,8 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 75: 1'
         - 'w.danhui-1959-1973 61 n.81: 2'
         - 'w.danhui-1959-1973 61 n.81: 1, 2'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place, name:liu-ningyi, ok:note-substance, a:place:moscow, a:polity:ussr, a:polity:in]
+        - 'via w.danhui-1959-1973 61 n.81c: 2'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place, name:liu-ningyi, ok:note-substance, a:place:moscow, a:polity:ussr, a:polity:in, a:polity:prc]
   - id: cal.1962.vietnam-hanoi-2
     when: '1962'
     date: '1962'
@@ -28290,7 +28296,8 @@ entries:
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1105 n.6: 1'
         - 'w.danhui-1959-1973 66 n.114: 2'
-    tags: [a:polity:ussr, a:polity:in]
+        - 'via w.danhui-1959-1973 66 n.114a: 2'
+    tags: [a:polity:ussr, a:polity:in, a:place:moscow, a:polity:prc, a:polity:pk]
   - id: cal.1962.soviet-union-7
     when: '1962'
     date: '1962'
@@ -30916,7 +30923,15 @@ entries:
     also: [china-foreign]
     c: 'The Chinese embassies in Eastern Europe judge the relaxation in relations with China tactical, a change of the Soviet double-faced tactics coordinated and ordered by Moscow, "a two-man comic show": whether friendly relations continue depends on Moscow.'
     n: '[[w.danhui-1959-1973]], 55 n.53. Made public: 2018 ([[w.danhui-1959-1973]]). Check: the day.'
-    tags: [polity:prc, polity:ussr, ok:fields-place]
+    src:
+      c: 6eaf15f2
+      rows:
+        - 'w.danhui-1959-1973 55 n.53: all'
+        - 'via w.danhui-1959-1973 55 n.53a: all'
+        - 'via w.danhui-1959-1973 55 n.53b: all'
+        - 'via w.danhui-1959-1973 55 n.53c: all'
+        - 'via w.danhui-1959-1973 55 n.53d: all'
+    tags: [polity:prc, polity:ussr, ok:fields-place, a:polity:prc, a:place:moscow]
   - id: cal.1962.china-leadership-78
     when: '1962'
     date: '1962'
@@ -30924,7 +30939,12 @@ entries:
     also: [china-mao]
     c: 'Mao against those in the Party who fault the Great Leap: its aim is to show that China can develop faster than the Soviet Union and by a better road, the communes giving the socialist camp a more direct road to communism. He traces the differing opinions to class struggle: a new rightist view is emerging within the Party.'
     n: '[[w.danhui-1959-1973]], 59 n.72. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Mao Zedong. Check: the occasion.'
-    tags: [name:mao-zedong, polity:prc]
+    src:
+      c: d4179e33
+      rows:
+        - 'w.danhui-1959-1973 59 n.72: all'
+        - 'via w.danhui-1959-1973 60 n.75: all'
+    tags: [name:mao-zedong, polity:prc, a:polity:prc, a:polity:ussr]
   - id: cal.1962-01.china-leadership-16
     when: Jan.
     date: 1962-01
@@ -30935,7 +30955,12 @@ entries:
       - cal.1962-01-30.china-leadership
     c: 'Mao at the Seven Thousand Cadres conference: the revisionists want to overthrow us; unless revisionism is heeded and fought, China will become a fascist dictatorship in a few years, or a few decades at most.'
     n: '[[w.danhui-1959-1973]], 59 n.73. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Mao Zedong. Check: the day.'
-    tags: [name:mao-zedong, polity:prc]
+    src:
+      c: 36dddfc8
+      rows:
+        - 'w.danhui-1959-1973 59 n.73: all'
+        - 'via w.danhui-1959-1973 60 n.75: all'
+    tags: [name:mao-zedong, polity:prc, a:polity:prc]
   - id: cal.1962-01.china-leadership-15
     when: Jan.
     date: 1962-01
@@ -30944,9 +30969,14 @@ entries:
     also: [china-foreign]
     perhaps:
       - cal.1962-01-27.china-leadership
-    c: 'Liu Shaoqi, in a supplementary speech on foreign policy at the Seven Thousand Cadres conference: Mao has said that to fulfil China''s international duty the essential thing is to do a good job at home, so attention goes mainly to domestic questions; restraint and moderation abroad.'
+    c: 'Liu Shaoqi, in a supplementary speech on foreign policy at the Seven Thousand Cadres conference: Mao has said that to fulfil China''s international duty the essential thing is to do a good job at home, so attention goes mainly to domestic questions;{1} restraint and moderation abroad.{2}'
     n: '[[w.danhui-1959-1973]], 59, 60 n.74. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Liu Shaoqi, Mao Zedong. Check: the day.'
-    tags: [name:liu-shaoqi, name:mao-zedong, polity:prc]
+    src:
+      c: e6b31690
+      rows:
+        - 'w.danhui-1959-1973 59, 60 n.74: 1, 2'
+        - 'via w.danhui-1959-1973 60 n.75: 2'
+    tags: [name:liu-shaoqi, name:mao-zedong, polity:prc, a:polity:prc]
   - id: cal.1962.china-leadership-79
     when: '1962'
     date: '1962'
@@ -30961,7 +30991,12 @@ entries:
     also: [china-foreign]
     c: 'Lin Biao 林彪 proposes the strategy of holding in the north and letting in the south (beidingnanfang 北顶南放): hold hard against American and Japanese invasion in the east and northeast, and let Chiang''s and American troops into China from the southeast. China''s plans since the 1950s face the United States, the main attack expected on the southeast coast and the Sino-Indian border; industry stands in the northeast and north, the country south of Shanghai to be given up in war.'
     n: '[[w.danhui-1959-1973]], 95–96 (the history of China''s plans). Made public: [[w.danhui-1959-1973]], 96 (2018). Names: Lin Biao, Chiang Kai-shek.'
-    tags: [polity:prc, name:lin-biao, name:chiang-kai-shek, ok:fields-place]
+    src:
+      c: e8f89c60
+      rows:
+        - 'w.danhui-1959-1973 95–96: ?'
+        - 'via w.danhui-1959-1973 96 n.17: all'
+    tags: [polity:prc, name:lin-biao, name:chiang-kai-shek, ok:fields-place, a:polity:prc, a:polity:us, a:place:shanghai, a:polity:jp]
   - id: cal.1962.china-border-war
     when: '1962'
     date: '1962'
@@ -30969,7 +31004,12 @@ entries:
     also: [soviet-union]
     c: The Soviets charge the Chinese with about 5,000 border incidents in the year.
     n: '[[w.danhui-1959-1973]], 104.'
-    tags: [polity:ussr]
+    src:
+      c: 69552edf
+      rows:
+        - 'w.danhui-1959-1973 104: all'
+        - 'via w.danhui-1959-1973 104 n.67: all'
+    tags: [polity:ussr, a:polity:prc]
   - id: cal.1962.china-polemic-2
     when: 1962, late
     date: '1962'
@@ -30978,7 +31018,7 @@ entries:
     also: [soviet-union]
     c: The CCP begins to see its differences with the Soviet party as a contradiction with an enemy, and goes on to the great polemics, meaning to defeat the other side and cast it out of the movement.
     n: '[[w.danhui-1959-1973]], 119. Made public: [[w.danhui-1959-1973]], 119 (2018).'
-    tags: [polity:prc]
+    tags: [polity:prc, a:polity:ussr]
   - id: cal.1962.korea-2
     when: '1962'
     date: '1962'
@@ -30986,7 +31026,12 @@ entries:
     also: [soviet-union]
     c: On Kim Il Sung's fiftieth birthday the Soviet Union publishes a collection of Kim's writings and speeches, with an essay on it in *Kommunist*; Kim promptly writes a foreword, and an article about it appears on the front page of *Rodong Sinmun*.
     n: '[[w.danhui-1959-1973]], 151, 151 n.108. To check: CFMA, 109-03222-07, 145 (cited by [[w.danhui-1959-1973]], 151 n.108). Names: Kim Il Sung. Check: the days.'
-    tags: [name:kim-il-sung, ok:fields-place]
+    src:
+      c: 78e1f51f
+      rows:
+        - 'w.danhui-1959-1973 151, 151 n.108: all'
+        - 'via w.danhui-1959-1973 151 n.108: all'
+    tags: [name:kim-il-sung, ok:fields-place, a:polity:ussr]
   - id: cal.1962.korea-3
     when: '1962'
     date: '1962'
@@ -30994,7 +31039,13 @@ entries:
     also: [china-foreign]
     c: China and North Korea sign a border treaty that gives North Korea a large part of Tianchi, the lake on Changbai Mountain, formerly China's. On numerous occasions Mao tells Kim Il Sung that the Northeast is North Korea's great rear and that in war Mao would put its provinces under Kim's command.
     n: '[[w.danhui-1959-1973]], 152, 152 n.111. Made public: [[w.danhui-1959-1973]], 152 (2018). Names: Mao, Kim Il Sung. Check: the days; Mao''s words are given as said on numerous occasions.'
-    tags: [polity:prc, polity:dprk, name:mao-zedong, name:kim-il-sung, ok:fields-place]
+    src:
+      c: 5227887e
+      rows:
+        - 'w.danhui-1959-1973 152, 152 n.111: all'
+        - 'via w.danhui-1959-1973 152 n.111a: all'
+        - 'via w.danhui-1959-1973 152 n.111b: all'
+    tags: [polity:prc, polity:dprk, name:mao-zedong, name:kim-il-sung, ok:fields-place, a:polity:prc, a:polity:dprk]
   - id: cal.1962.korea-4
     when: 1962, early
     date: '1962'
@@ -31004,7 +31055,12 @@ entries:
     also: [china-polemic]
     c: North Korean propaganda already takes the Chinese position in opposing the Soviet views, by a Chinese Embassy report.
     n: '[[w.danhui-1959-1973]], 152, 152 n.113. Made public: [[w.danhui-1959-1973]], 152 (2018). To check: CFMA, 106-01129-09, 93–96 (cited by [[w.danhui-1959-1973]], 152 n.113).'
-    tags: [polity:dprk]
+    src:
+      c: '18738803'
+      rows:
+        - 'w.danhui-1959-1973 152, 152 n.113: all'
+        - 'via w.danhui-1959-1973 152 n.113: all'
+    tags: [polity:dprk, a:polity:prc, a:polity:ussr]
   - id: cal.1962.soviet-union-24
     when: '1962'
     date: '1962'
@@ -31012,7 +31068,7 @@ entries:
     also: [korea, foreign-aid, china-polemic]
     c: Khrushchev decides to suspend all Soviet aid to North Korea, and Kim Il Sung sides at once with Peking in the struggle against "Soviet revisionism."
     n: '[[w.danhui-1959-1973]], 175. Made public: [[w.danhui-1959-1973]], 175 (2018). Names: Khrushchev, Kim Il Sung. Check: the day and the measure; the chapter''s text elsewhere tells a suspension of grain in 1961.'
-    tags: [polity:ussr, polity:dprk, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place]
+    tags: [polity:ussr, polity:dprk, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place, a:polity:dprk, a:place:peking]
   - id: cal.1962.soviet-union-25
     when: '1962'
     date: '1962'
@@ -31020,4 +31076,9 @@ entries:
     also: [indonesia, west-new-guinea]
     c: 'With Khrushchev set on better relations with the United States, Moscow is measured in military aid for West Irian: the submarines sold remain under Soviet control, the missiles are handed to Indonesia only after much haggling, and Sukarno suspects a plan for Soviet bases, the Indonesian party agreeing that the missiles were a first step.'
     n: '[[w.danhui-1959-1973]], 166, 166 n.185. Made public: [[w.danhui-1959-1973]], 166 (2018). Names: Khrushchev, Sukarno.'
-    tags: [polity:ussr, polity:id, name:khrushchev-nikita-s, name:sukarno, ok:fields-place]
+    src:
+      c: 781e0db2
+      rows:
+        - 'w.danhui-1959-1973 166, 166 n.185: all'
+        - 'via w.danhui-1959-1973 166 n.185: all'
+    tags: [polity:ussr, polity:id, name:khrushchev-nikita-s, name:sukarno, ok:fields-place, a:polity:us, a:place:moscow, a:place:west-new-guinea, a:polity:id]

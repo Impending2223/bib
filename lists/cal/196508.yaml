@@ -8401,7 +8401,13 @@ entries:
     also: [vietnam-hanoi, china-transport]
     c: The Soviet Union asks China's Foreign Economic Liaison Commission to pass further military aid to Vietnam in 1965–67.
     n: '[[w.danhui-1959-1973]], 207. Made public: [[w.danhui-1959-1973]], 207 (2018).'
-    tags: [polity:ussr, polity:prc, ok:fields-place]
+    src:
+      c: bb793c9e
+      rows:
+        - 'w.danhui-1959-1973 207: all'
+        - 'via w.danhui-1959-1973 207 n.77a: all'
+        - 'via w.danhui-1959-1973 207 n.77b: all'
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:polity:ussr, a:polity:prc]
   - id: cal.1965-08-27.robert-kennedy
     when: Aug. 27
     date: '1965-08-27'
@@ -10529,6 +10535,11 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
-    c: China holds a Sino-Japanese youth friendship gathering at Peking with 271 delegates from Japan; by *Renmin ribao*, Sano Takanobu, head of a trade-union delegation, says "Mao Zedong is the mentor of world revolutionary youth, and his thought enlightens the entire world," and that the Japanese should bring home the Chinese youth's daring to struggle.
+    c: China holds a Sino-Japanese youth friendship gathering at Peking with 271 delegates from Japan;{1} by *Renmin ribao*, Sano Takanobu, head of a trade-union delegation, says "Mao Zedong is the mentor of world revolutionary youth, and his thought enlightens the entire world," and that the Japanese should bring home the Chinese youth's daring to struggle.{2}
     n: '[[w.danhui-1959-1973]], 163–64, 164 n.171. Names: Mao, Sano Takanobu. Check: the day of Sano''s words; the book''s note cites *Renmin ribao* of Dec. 27, 1965.'
-    tags: [name:mao-zedong, name:sano-takanobu]
+    src:
+      c: 649a102e
+      rows:
+        - 'w.danhui-1959-1973 163–64, 164 n.171: 1, 2'
+        - 'via w.danhui-1959-1973 164 n.171b: 2'
+    tags: [name:mao-zedong, name:sano-takanobu, a:polity:prc, a:place:peking, a:polity:jp]

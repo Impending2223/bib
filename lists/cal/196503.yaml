@@ -305,6 +305,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1162 n.2: 4, 5, 2, 3'
         - 'w.danhui-1959-1973 xii: 5'
         - 'w.danhui-1959-1973 196: 3'
+        - 'via w.danhui-1959-1973 197 n.23: 3'
     tags: [polity:ussr, a:place:moscow, a:polity:br, a:polity:au, a:polity:al, a:polity:id, a:polity:prc, a:polity:ro, a:polity:jp]
   - id: cal.1965-03-01.china-leadership-2
     when: Mar. 1
@@ -508,9 +509,18 @@ entries:
     place: moscow
     thread: soviet-union
     also: [communist-parties-abroad]
-    c: At the March meeting, to which 26 parties were invited, some ask the CPSU to make up with China at once; others censure it as wavering. The Italians would mention only conditions for a later conference and doubt citing the 1957 documents; the British make joint CPSU–CCP meetings and normal relations the chief condition. The CPSU tells the meeting China tries to block Soviet military aid to Vietnam across its territory. The CCP never again joins a conference the CPSU organizes.
+    c: At the March meeting, to which 26 parties were invited, some ask the CPSU to make up with China at once; others censure it as wavering.{1} The Italians would mention only conditions for a later conference and doubt citing the 1957 documents; the British make joint CPSU–CCP meetings and normal relations the chief condition.{2} The CPSU tells the meeting China tries to block Soviet military aid to Vietnam across its territory.{3} The CCP never again joins a conference the CPSU organizes.{4}
     n: '[[w.danhui-1959-1973]], 196–97, 199, 200. Made public: [[w.danhui-1959-1973]], 196–97 (2018).'
-    tags: [polity:ussr, polity:prc, polity:it, polity:uk]
+    src:
+      c: 7b6f19f2
+      rows:
+        - 'w.danhui-1959-1973 196–97, 199, 200: 1, 2, 3, 4'
+        - 'via w.danhui-1959-1973 197 n.23: 2'
+        - 'via w.danhui-1959-1973 200 n.42a: 3'
+        - 'via w.danhui-1959-1973 200 n.42b: 3'
+        - 'via w.danhui-1959-1973 199 n.38a: 4'
+        - 'via w.danhui-1959-1973 199 n.38b: 4'
+    tags: [polity:ussr, polity:prc, polity:it, polity:uk, a:polity:prc]
   - id: cal.1965-03-02.vietnam
     when: Mar. 2
     date: '1965-03-02'
@@ -1899,8 +1909,14 @@ entries:
     place: moscow
     thread: china
     also: [soviet-union, vietnam-hanoi, vietnam]
-    c: 'Moscow, the American embassy, 3:30 p.m. Students of many countries at Moscow University, Chinese and Vietnamese among them, protest against the United States. The Chinese embassy reports to the Foreign Ministry by telephone: Soviet soldiers, mounted police, fire trucks and hoses ringed the embassy, and the police beat and arrested students; early count, one Chinese arrested, one badly hurt, one lightly, and four Vietnamese held, by the Vietnamese students'' account.'
+    c: 'Moscow, the American embassy, 3:30 p.m.{1} Students of many countries at Moscow University, Chinese and Vietnamese among them, protest against the United States. The Chinese embassy reports to the Foreign Ministry by telephone: Soviet soldiers, mounted police, fire trucks and hoses ringed the embassy, and the police beat and arrested students; early count, one Chinese arrested, one badly hurt, one lightly, and four Vietnamese held, by the Vietnamese students'' account.{2}'
     n: '"[Record of an Important Phone Call, ''The Soviet Police have Captured and Wounded Chinese and Vietnamese Students who were Protesting against the United States''](https://digitalarchive.umd.edu/document/119954)" (Mar. 4, 1965), PRC FMA 109-03984-02, 3–4, obtained by You Lan, trans. Jake Tompkins, Wilson Center Digital Archive. The Ministry''s record of the call is logged at 11:30 p.m., Mar. 4, the receiver "Office Staff", the caller the embassy; it does not name the clock (Peking''s, by its sense: 6:30 p.m. at Moscow, the protesters "currently" still at the American embassy, the embassy''s cable of Mar. 5, 1:30 a.m., dating the whole incident 4 to 6 p.m.). The 3:30 p.m. is the embassy''s, of a Moscow act. It names the Chinese students Li Youfu, arrested, and Huang Zhaogeng, badly hurt. [[w.danhui-1959-1973]], 198. See [[cal.1965-03-04.china-3]]. Check: whether [[cal.1965-03-03.soviet-union]] is this demonstration. Check: the year the Archive posted the document.'
+    src:
+      c: 485b8852
+      rows:
+        - 'https://digitalarchive.umd.edu/document/119954: 1, 2'
+        - 'w.danhui-1959-1973 198: 1, 2'
+        - 'via w.danhui-1959-1973 198 n.30: 1'
     tags: [polity:prc, polity:ussr, polity:drv, polity:us, a:place:moscow, a:polity:us]
     time_zone: Europe/Moscow
   - id: cal.1965-03-04.china-3
@@ -2525,9 +2541,14 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
-    c: 'The State Council''s Foreign Affairs Office circulates the line: the March meeting is the one Khrushchev planned; it is illegal and China will not recognize it; the CPSU, having called it alone, must bear the consequences.'
+    c: 'The State Council''s Foreign Affairs Office circulates the line: the March meeting is the one Khrushchev planned; it is illegal and China will not recognize it;{1} the CPSU, having called it alone, must bear the consequences.{2}'
     n: '[[w.danhui-1959-1973]], 198, 198 n.32. Made public: [[w.danhui-1959-1973]], 198 (2018). Names: Khrushchev. Check: the place.'
-    tags: [polity:prc, polity:ussr, name:khrushchev-nikita-s]
+    src:
+      c: 09ebc031
+      rows:
+        - 'w.danhui-1959-1973 198, 198 n.32: 1, 2'
+        - 'via w.danhui-1959-1973 198 n.32: 1'
+    tags: [polity:prc, polity:ussr, name:khrushchev-nikita-s, a:polity:prc]
   - id: cal.1965-03-06.vietnam
     when: Mar. 6
     date: '1965-03-06'
@@ -3045,9 +3066,14 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union, students]
-    c: The State Council's Foreign Affairs Office circulates on the masses' requests to demonstrate against the Soviet suppression of students abroad; China charges the Soviet Union with persecuting the students and so slavishly apologizing to the U.S. imperialists.
+    c: The State Council's Foreign Affairs Office circulates on the masses' requests to demonstrate against the Soviet suppression of students abroad;{1} China charges the Soviet Union with persecuting the students and so slavishly apologizing to the U.S. imperialists.{2}
     n: '[[w.danhui-1959-1973]], 198, 198 n.31. Made public: [[w.danhui-1959-1973]], 198 (2018). Check: the place.'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: 44c284ba
+      rows:
+        - 'w.danhui-1959-1973 198, 198 n.31: 1, 2'
+        - 'via w.danhui-1959-1973 198 n.31a: 2'
+    tags: [polity:prc, polity:ussr, a:polity:prc, a:polity:ussr]
   - id: cal.1965-03-07.voting-rights
     when: Mar. 7
     date: '1965-03-07'
@@ -3473,7 +3499,12 @@ entries:
     also: [soviet-union, students]
     c: '*Renmin ribao* reports the Soviet military police''s violent suppression of Chinese students in the anti-American demonstration, and China''s protest.'
     n: '[[w.danhui-1959-1973]], 198, 198 n.29.'
-    tags: [polity:prc, polity:ussr, ok:fields-place]
+    src:
+      c: c95addeb
+      rows:
+        - 'w.danhui-1959-1973 198, 198 n.29: all'
+        - 'via w.danhui-1959-1973 198 n.31a: all'
+    tags: [polity:prc, polity:ussr, ok:fields-place, a:polity:prc]
   - id: cal.1965-03-08.vietnam
     when: Mar. 8
     date: '1965-03-08'
@@ -4283,9 +4314,14 @@ entries:
     date: '1965-03-08'
     thread: soviet-union-defense
     also: [vietnam-hanoi, china-foreign]
-    c: Moscow hands China the antiaircraft weapons it asked on Mar. 1 to have rushed to Vietnam; China delivers them within two days and asks why, if so urgent, the Soviets waited eight.
+    c: Moscow hands China the antiaircraft weapons it asked on Mar. 1 to have rushed to Vietnam;{1} China delivers them within two days and asks why, if so urgent, the Soviets waited eight.{2}
     n: '[[w.danhui-1959-1973]], 204. Made public: [[w.danhui-1959-1973]], 204 (2018). Check: whether the request of Mar. 1 is that of Feb. 27.'
-    tags: [polity:ussr, polity:prc, ok:fields-place]
+    src:
+      c: af738aea
+      rows:
+        - 'w.danhui-1959-1973 204: 1, 2'
+        - 'via w.danhui-1959-1973 204 n.62: 2'
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:place:moscow, a:polity:prc]
   - id: cal.1965-03-09.voting-rights
     when: Mar. 9
     date: '1965-03-09'
@@ -5185,6 +5221,8 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 921–22, 928–29: 2, 3'
         - 'w.khoo-collateral-damage 26: 3'
         - 'w.danhui-1959-1973 197: 4'
+        - 'via w.danhui-1959-1973 197 n.26a: 4'
+        - 'via w.danhui-1959-1973 197 n.26b: 4'
     tags: [polity:ussr, a:place:moscow, a:polity:prc]
   - id: cal.1965-03-10.china-leadership-2
     when: Mar. 10
@@ -5350,17 +5388,26 @@ entries:
     place: peking
     thread: china-moscow
     also: [vietnam-hanoi, soviet-union]
-    c: 'Peking answers that Moscow made the arms shipment public and accuses it of "imposing [themselves] on other people" instead of negotiating with China and North Vietnam first.{3} Liu Xiao says overflight rights "would put the DRV and the PRC under the control of the USSR," and that the Vietnamese said they were against the sending of Soviet personnel.{4} China answers the Soviet requests of Feb. 25: they go beyond military aid. It refuses combat troops, which Vietnam does not want, and an air base, too far to protect Vietnam; an air corridor it had refused on Feb. 28, land shipment keeping the secret. Such flights would alert the enemy; operations without prior three-way talks impose on China; the requests would put China, the USSR and North Vietnam at open war with the United States.{2}'
+    c: 'Peking answers that Moscow made the arms shipment public and accuses it of "imposing [themselves] on other people" instead of negotiating with China and North Vietnam first.{3} Liu Xiao says overflight rights "would put the DRV and the PRC under the control of the USSR," and that the Vietnamese said they were against the sending of Soviet personnel.{4} China answers the Soviet requests of Feb. 25: they go beyond military aid.{5} It refuses combat troops, which Vietnam does not want, and an air base, too far to protect Vietnam;{6} an air corridor it had refused on Feb. 28, land shipment keeping the secret.{8} Such flights would alert the enemy;{9} operations without prior three-way talks impose on China;{11} the requests would put China, the USSR and North Vietnam at open war with the United States.{12}'
     cut_from:
       '3': '1'
       '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+      '8': '7'
+      '9': '7'
+      '10': '7'
+      '11': '10'
+      '12': '10'
     n: '[[w.luthi-sino-soviet-split]], 319–20; [[w.danhui-1959-1973]], 203. Made public: 1998 ([[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 266–67). To check: [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 266–67 (cited by [[w.luthi-sino-soviet-split]], 319 n.115); "Draft," June 17, 1965 (on training North Vietnamese pilots), Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.079, o.20, d.12, p.46, 167 (cited by [[w.luthi-sino-soviet-split]], 320 n.130). Names: Liu Xiao. Check: whether Liu Xiao''s two remarks were made on one occasion.'
     src:
       c: 21b47d35
       rows:
         - 'w.luthi-sino-soviet-split 319–20: 3, 4'
-        - 'w.danhui-1959-1973 203: 2'
-    tags: [name:liu-xiao, a:place:peking, a:place:moscow, a:polity:prc, a:polity:drv, polity:prc, polity:ussr, ok:fields-place]
+        - 'w.danhui-1959-1973 203: 5, 6, 8, 9, 11, 12'
+        - 'via w.danhui-1959-1973 203 n.58a: 6, 9, 12'
+    tags: [name:liu-xiao, polity:prc, polity:ussr, ok:fields-place, a:place:peking, a:place:moscow, a:polity:prc, a:polity:drv, a:polity:us]
     aliases: [cal.1965-03-10.china-foreign]
   - id: cal.1965-03-11.voting-rights-selma
     when: Mar. 11
@@ -6057,7 +6104,7 @@ entries:
     src:
       c: cb9230d2
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 118: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 118: all'
         - 'w.danhui-1959-1973 198: 1'
     tags: [polity:ussr, a:polity:prc]
     variants:
@@ -6117,6 +6164,11 @@ entries:
     also: [communist-parties-abroad]
     c: '*Pravda*''s editorial "An Important Step toward the Unity of World Communism" praises the March meeting highly.'
     n: '[[w.danhui-1959-1973]], 198.'
+    src:
+      c: 2729fac9
+      rows:
+        - 'w.danhui-1959-1973 198: all'
+        - 'via w.danhui-1959-1973 198 n.34: all'
     tags: [polity:ussr, ok:fields-place]
   - id: cal.1965-03-13.voting-rights
     when: Mar. 13
@@ -7739,7 +7791,12 @@ entries:
     also: [soviet-union]
     c: 'Chervonenko calls on Yu Zhan, director of the Foreign Ministry''s Soviet and East European department: China''s demonstrations "are not at all helping anti-imperialist cause."'
     n: '[[w.danhui-1959-1973]], 198. Made public: [[w.danhui-1959-1973]], 198 (2018). Names: Chervonenko, Yu Zhan.'
-    tags: [polity:ussr, polity:prc, name:chervonenko-stepan-v, name:yu-zhan, ok:fields-place]
+    src:
+      c: a5dc959c
+      rows:
+        - 'w.danhui-1959-1973 198: all'
+        - 'via w.danhui-1959-1973 198 n.34: all'
+    tags: [polity:ussr, polity:prc, name:chervonenko-stepan-v, name:yu-zhan, ok:fields-place, a:polity:prc]
   - id: cal.1965-03-17.voting-rights
     when: Mar. 17
     date: '1965-03-17'
@@ -13332,9 +13389,14 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-polemic, communist-parties-abroad]
-    c: 'Suslov to the Central Committee plenum on the March meeting: its parties are committed to unity on the 1957 and 1960 documents, and the CPSU can still hold its lead. The Chinese are completely unreasonable, demanding that the CPSU own its programs since the 20th Congress wrong and calling fraternal parties "revisionists" and "traitors", a new anti-Soviet cold war; China rejects joint action to aid Vietnam.'
+    c: 'Suslov to the Central Committee plenum on the March meeting: its parties are committed to unity on the 1957 and 1960 documents, and the CPSU can still hold its lead.{1} The Chinese are completely unreasonable, demanding that the CPSU own its programs since the 20th Congress wrong and calling fraternal parties "revisionists" and "traitors", a new anti-Soviet cold war;{2} China rejects joint action to aid Vietnam.{3}'
     n: '[[w.danhui-1959-1973]], 197, 199, 200. Made public: [[w.danhui-1959-1973]], 197 (2018). Names: Suslov.'
-    tags: [polity:ussr, polity:prc, name:suslov-mikhail-a]
+    src:
+      c: '24146468'
+      rows:
+        - 'w.danhui-1959-1973 197, 199, 200: 1, 2, 3'
+        - 'via w.danhui-1959-1973 199 n.36: 2'
+    tags: [polity:ussr, polity:prc, name:suslov-mikhail-a, a:polity:prc]
   - id: cal.1965-03-27.vietnam-operations
     when: Mar. 27
     date: '1965-03-27'
@@ -15041,6 +15103,8 @@ entries:
         - 'w.khoo-collateral-damage 22: 1'
         - 'w.luthi-sino-soviet-split 319 n.119: 2'
         - 'w.danhui-1959-1973 206: 3'
+        - 'via w.danhui-1959-1973 206 n.70a: 3'
+        - 'via w.danhui-1959-1973 206 n.70b: 3'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr, a:polity:ussr, a:polity:prc, a:polity:drv]
   - id: cal.1965-03-30.china-leadership-20
     when: Mar. 30
@@ -16541,7 +16605,7 @@ entries:
     also: [vietnam-hanoi, china-foreign]
     c: During the March meeting Moscow asks China to let Soviet transport planes with military technology and experts overfly it, to shield the North's cities at once. China refuses, fearing discovery and losses, and days later calls the request a bid to "control China and Vietnam." Moscow answers that the equipment, chiefly antiaircraft, must go far slower by rail.
     n: '[[w.danhui-1959-1973]], 204–05. Made public: [[w.danhui-1959-1973]], 204–05 (2018).'
-    tags: [polity:ussr, polity:prc, ok:fields-place]
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:place:moscow, a:polity:prc]
   - id: cal.1965-03.china-transport
     when: Mar.–June
     date: 1965-03
@@ -16549,12 +16613,18 @@ entries:
     also: [vietnam-hanoi, soviet-union]
     c: China for a time obstructs and delays the passage by rail of Soviet surface-to-air missile technicians and parts for North Vietnam's air defense.
     n: '[[w.danhui-1959-1973]], 207 n.74. Made public: [[w.danhui-1959-1973]], 207 n.74 (2018).'
-    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place]
+    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place, a:polity:prc, a:polity:drv]
   - id: cal.1965-03.china-transport-2
     when: Mar.
     date: 1965-03
     thread: china-transport
     also: [vietnam-hanoi, soviet-union]
-    c: China ships to Vietnam over 150 truckloads of goods on Soviet lists; Moscow plans about forty trainloads of military equipment for April to October. From 1965 to 1968, 179 trains of 5,750 cars of aid cross China; Chinese officials hold that China kept its word, safely and on time, to the end. Most Soviet sea freight goes straight to North Vietnam, not through China's harbors.
+    c: China ships to Vietnam over 150 truckloads of goods on Soviet lists; Moscow plans about forty trainloads of military equipment for April to October. From 1965 to 1968, 179 trains of 5,750 cars of aid cross China;{1} Chinese officials hold that China kept its word, safely and on time, to the end. Most Soviet sea freight goes straight to North Vietnam, not through China's harbors.{2}
     n: '[[w.danhui-1959-1973]], 206, 210.'
-    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place]
+    src:
+      c: 978c4a66
+      rows:
+        - 'w.danhui-1959-1973 206, 210: 1, 2'
+        - 'via w.danhui-1959-1973 206 n.72c: 1'
+        - 'via w.danhui-1959-1973 206 n.72d: 1'
+    tags: [polity:prc, polity:ussr, polity:drv, ok:fields-place, a:polity:prc, a:place:moscow, a:polity:drv]

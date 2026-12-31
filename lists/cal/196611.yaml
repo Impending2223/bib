@@ -4297,7 +4297,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Nov. 8, 1966: 1'
         - 'w.danhui-1959-1973 202 n.54: 2'
-    tags: [name:mao-zedong, name:le-duan, name:lin-biao, name:zhou-enlai, polity:prc, polity:drv, vis:only:prc+drv, a:polity:us, a:polity:ussr, polity:ussr, ok:fields-place]
+    tags: [name:mao-zedong, name:le-duan, name:lin-biao, name:zhou-enlai, polity:prc, polity:drv, vis:only:prc+drv, polity:ussr, ok:fields-place, a:polity:us, a:polity:prc]
     aliases: [cal.1966-11-08.china-mao-foreign]
   - id: cal.1966-11-08.china-leadership-2
     when: Nov. 8
@@ -12442,7 +12442,12 @@ entries:
     also: [press-world]
     c: 'Pravda''s editors, "On the China Incident", criticize China''s domestic and foreign policies at length: the Soviet Union has shown the utmost patience and suspended polemics for two years, but China has never stopped its own. It is the strongest Soviet counterattack on China since Khrushchev''s fall.'
     n: '[[w.danhui-1959-1973]], 236. Names: Khrushchev.'
-    tags: [polity:ussr, polity:prc, name:khrushchev-nikita-s]
+    src:
+      c: 68bcd7c5
+      rows:
+        - 'w.danhui-1959-1973 236: all'
+        - 'via w.danhui-1959-1973 236 n.19a: all'
+    tags: [polity:ussr, polity:prc, name:khrushchev-nikita-s, a:polity:prc, a:polity:ussr]
   - id: cal.1966-11-28.vietnam-congress
     when: Nov. 28
     date: '1966-11-28'

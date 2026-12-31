@@ -4220,12 +4220,13 @@ entries:
         - 'w.gellman-campaign-of-the-century 77: 1, 2, 5'
         - 'w.danhui-1959-1973 11: 1'
         - 'w.danhui-1959-1973 13: 6'
+        - 'via w.danhui-1959-1973 13 n.66: 6'
     gloss:
       title: Commentary
       text:
         - Burlatsky, Arbatov and Melor Sturua (later) believed Khrushchev seized on the May 1 flight to scuttle a summit that would not live up to its billing; those closer to him insist he did not ([[w.taubman-khrushchev]], 455).
         - Troyanovsky (1997) wrote that before the flight "the kind of mood change that was rather typical of Khrushchev had occurred, when euphoria gradually gave way to a more sober view of things" ([[w.taubman-khrushchev]], 455).
-    tags: [name:khrushchev-nikita-s, name:herter-christian-a, name:dillon-c-douglas, name:nixon-richard-m, name:eisenhower-dwight-d, name:powers-francis-gary, i:place:bodo, name:gromyko-andrei, name:thompson-llewellyn-e, name:priscilla-johnson-mcmillan, a:place:paris]
+    tags: [name:khrushchev-nikita-s, name:herter-christian-a, name:dillon-c-douglas, name:nixon-richard-m, name:eisenhower-dwight-d, name:powers-francis-gary, i:place:bodo, name:gromyko-andrei, name:thompson-llewellyn-e, name:priscilla-johnson-mcmillan, a:place:paris, a:polity:prc]
   - id: cal.1960-05-05.soviet-union-3
     when: May 5
     date: '1960-05-05'
@@ -7824,7 +7825,12 @@ entries:
     part_of: cal.1960-05-07.china-leadership
     c: 'Before delegations from Asia, Africa and Latin America Mao denounces the United States for warmongering five times in ten days, telling of China''s anti-imperialism and armed revolution: "Our common enemy is the U.S. imperialists. We strongly support all national liberation movements."'
     n: '[[w.danhui-1959-1973]], 13. Made public: [[w.danhui-1959-1973]] (2018). Names: Mao Zedong.'
-    tags: [name:mao-zedong]
+    src:
+      c: 78864ce7
+      rows:
+        - 'w.danhui-1959-1973 13: all'
+        - 'via w.danhui-1959-1973 13 n.68: all'
+    tags: [name:mao-zedong, a:polity:us, a:polity:prc]
   - id: cal.1960-05-08.soviet-union-u2
     when: May 8
     date: '1960-05-08'
@@ -9257,14 +9263,19 @@ entries:
     date: '1960-05-09'
     thread: china-foreign
     also: [soviet-union-u2, china-moscow-1960]
-    c: '*Renmin ribao* 人民日報 editorial, "Dui Sulian de tiaoxin jiushi dui zhengge shehui zhuyi zhenying de tiaoxin" 對蘇聯的挑釁就是對整個社會主義陣營的挑釁 ("A challenge to the Soviet Union is a challenge to the whole socialist camp"): it uses the shooting down of the U-2 to expose American imperialism.{1} It calls the flight the continuation of a long policy of aggressive war and a provocation of 650 million Chinese, who support the Soviet government absolutely. To the party the affair proves it right and the "Spirit of Camp David" empty.{2}'
+    c: '*Renmin ribao* 人民日報 editorial, "Dui Sulian de tiaoxin jiushi dui zhengge shehui zhuyi zhenying de tiaoxin" 對蘇聯的挑釁就是對整個社會主義陣營的挑釁 ("A challenge to the Soviet Union is a challenge to the whole socialist camp"): it uses the shooting down of the U-2 to expose American imperialism.{1} It calls the flight the continuation of a long policy of aggressive war and a provocation of 650 million Chinese, who support the Soviet government absolutely.{3} To the party the affair proves it right and the "Spirit of Camp David" empty.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 576 (the editorial of May 9); [[w.danhui-1959-1973]], 13. To check: [[w.renmin-ribao]], May 9, 1960. See [[cal.1960-05-08.china-leadership-10]].'
     src:
       c: 09b73d09
       rows:
         - 'w.lin-yunhui-wutuobang-yundong 576: 1'
-        - 'w.danhui-1959-1973 13: 1, 2'
-    tags: [polity:prc, a:polity:ussr]
+        - 'w.danhui-1959-1973 13: 1, 3, 4'
+        - 'via w.danhui-1959-1973 13 n.68: 3'
+        - 'via w.danhui-1959-1973 13 n.65: 4'
+    tags: [polity:prc, a:polity:ussr, a:place:camp-david]
   - id: cal.1960-05-09.laos-4
     when: May 9
     date: '1960-05-09'
@@ -15164,7 +15175,10 @@ entries:
     also: [japan, china-foreign]
     follows:
       - cal.1960-05-14.china-leadership-7
-    c: Wuchang.{1} Mao receives the delegations of the Japan–China Friendship Association, Sohyo and others, and Cuban, Brazilian and Argentine delegations;{2} Yang Shangkun and Liao Chengzhi present.{3} The new Japanese–American security treaty a military alliance against China, the Soviet Union and Asia's peoples.{4} Mao says China supports the summit, but only the peoples' struggle brings peace, and the U-2 shows how the United States disguises aggression; some have called Eisenhower peace-loving, and he hopes they learn from this.{5}
+    c: Wuchang.{1} Mao receives the delegations of the Japan–China Friendship Association, Sohyo and others, and Cuban, Brazilian and Argentine delegations;{2} Yang Shangkun and Liao Chengzhi present.{3} The new Japanese–American security treaty a military alliance against China, the Soviet Union and Asia's peoples.{4} Mao says China supports the summit, but only the peoples' struggle brings peace, and the U-2 shows how the United States disguises aggression;{6} some have called Eisenhower peace-loving, and he hopes they learn from this.{7}
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, May 14, 1960; [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 143–44 (May 14, 1960; Mao receives the Japanese, Pakistani, Brazilian and Argentine delegations; support for Japan''s struggle against the military alliance with the United States; on the U-2 shot down over the Soviet Union; support for the summit); [[w.jianguo-yilai-mao-zedong]], XV, 216–18 (May 14, 1960; the talk at Wuchang 武昌 with the delegations of the Japan–China Friendship Association 日中友好协会 and the General Council of Japanese Trade Unions 日本工会总评议会, a Japanese medical delegation, Takano Minoru 高野实 and Japanese journalists, and the Cuban student, Brazilian broadcasters'' and Argentine cultural delegations, 217 n.1; the new security treaty an aggressive military alliance against China, the Soviet Union and the Asian peoples; the U-2 shot down; support for the summit whatever its result; printed from the *Renmin ribao* 人民日报 news item of May 15, 1960, with Mao''s revisions); [[w.yang-shangkun-riji]], I, 508 (May 14, 1960; 3:30 to 5:30 p.m.; the Japanese, Cuban, Brazilian and Argentine delegations); [[w.lin-yunhui-wutuobang-yundong]], 576 n.124 (Mao''s talk of May 14 with the delegations of Japan, Cuba, Brazil and Argentina on the U-2); [[w.danhui-1959-1973]], 13. To check: [[w.renmin-ribao]], May 15, 1960, the news item of Mao''s talk (cited by [[w.jianguo-yilai-mao-zedong]], XV, 217). Wikidata gives 高野实 as Takano Minoru (Q11673043). Names: Mao Zedong, Yang Shangkun, Liao Chengzhi. Check: what the press printed of the talk. Check: answered: the *Renmin ribao* news item of May 15 (XV, 217); the *Waijiao dashiji* names a Pakistani delegation, the Wengao''s note (XV, 217 n.1) none.'
     src:
       c: 49b13d67
@@ -15175,8 +15189,10 @@ entries:
         - 'via x.1960-05-15.renmin-ribao-news-item-mao-talk-wuchang-delegations: 1, 2, 4'
         - 'w.yang-shangkun-riji I, 508: 1'
         - 'w.lin-yunhui-wutuobang-yundong 576 n.124: ?'
-        - 'w.danhui-1959-1973 13: 5'
-    tags: [polity:prc, name:mao-zedong, name:liao-chengzhi, name:yang-shangkun, a:place:wuchang, a:polity:jp, a:polity:prc, a:polity:ussr, a:polity:cu, a:polity:br, a:polity:ar]
+        - 'w.danhui-1959-1973 13: 6, 7'
+        - 'via w.danhui-1959-1973 13 n.71a: 6'
+        - 'via w.danhui-1959-1973 13 n.71b: 6'
+    tags: [polity:prc, name:mao-zedong, name:liao-chengzhi, name:yang-shangkun, a:place:wuchang, a:polity:jp, a:polity:prc, a:polity:ussr, a:polity:us, a:polity:cu, a:polity:br, a:polity:ar]
     range_basis: record
     time_range:
       - 1960-05-14T07:30Z
@@ -18106,6 +18122,9 @@ entries:
         - 'w.ddf-1960 I, no. 221, 664–68: 2, 3, 4'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 3'
         - 'w.danhui-1959-1973 14: 5'
+        - 'via w.danhui-1959-1973 14 n.76a: 5'
+        - 'via w.danhui-1959-1973 14 n.76b: 5'
+        - 'via w.danhui-1959-1973 14 n.76c: 5'
     gloss:
       title: Commentary
       text:
@@ -18301,6 +18320,14 @@ entries:
     also: [china-propaganda, soviet-union-u2]
     c: '*Renmin ribao* reprints a *Hongqi* editorial warning against concessions to the United States: "U.S. imperialism is the most vicious and aggressive imperialism of our time."'
     n: '[[w.danhui-1959-1973]], 13–14.'
+    src:
+      c: 293e32cc
+      rows:
+        - 'w.danhui-1959-1973 13–14: all'
+        - 'via w.danhui-1959-1973 14 n.76a: all'
+        - 'via w.danhui-1959-1973 14 n.76b: all'
+        - 'via w.danhui-1959-1973 14 n.76c: all'
+    tags: [a:polity:us]
   - id: cal.1960-05-17.elections-1960
     when: May 17
     date: '1960-05-17'
@@ -19951,7 +19978,12 @@ entries:
     thread: soviet-union-u2
     c: After Soviet radio broadcasts Khrushchev's words the evening before, over a million people in Moscow hold more than 5,000 rallies against the American provocation; the papers say it was meant to wreck the summit, the forces demonstrate for Khrushchev, and the media hold that coexistence requires the imperialists to give up their anti-Soviet habits.
     n: '[[w.danhui-1959-1973]], 12. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s]
+    src:
+      c: 52752fe5
+      rows:
+        - 'w.danhui-1959-1973 12: all'
+        - 'via w.danhui-1959-1973 12 n.63: all'
+    tags: [name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1960-05-18.soviet-union-u2
     when: May 18
     date: '1960-05-18'
@@ -20158,7 +20190,8 @@ entries:
       rows:
         - 'w.cq-weekly-report May 20, 1960, 877–78: 1'
         - 'w.danhui-1959-1973 12: 2'
-    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:paris, a:place:camp-david]
+        - 'via w.danhui-1959-1973 12 n.63: 2'
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:paris, a:place:camp-david, a:polity:us]
     time_zone: Europe/Paris
   - id: cal.1960-05-18.soviet-union-u2-3
     when: May 18
@@ -22936,7 +22969,10 @@ entries:
         - 'via w.kang-sheng-nianpu 273 n.1139: 4'
         - 'w.luthi-sino-soviet-split 165: 1, 2, 3, 4, 5'
         - 'w.danhui-1959-1973 14: 6'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:peng-zhen, name:chen-yi, name:li-fuchun, name:li-xiannian, name:kang-sheng, a:polity:ussr]
+        - 'via w.danhui-1959-1973 14 n.76a: 6'
+        - 'via w.danhui-1959-1973 14 n.76b: 6'
+        - 'via w.danhui-1959-1973 14 n.76c: 6'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:peng-zhen, name:chen-yi, name:li-fuchun, name:li-xiannian, name:kang-sheng, a:polity:ussr, a:polity:prc]
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
@@ -24294,6 +24330,7 @@ entries:
         - 'w.kang-sheng-nianpu 273: ?'
         - 'w.danhui-1959-1973 15: 7'
         - 'w.danhui-1959-1973 145: 2'
+        - 'via w.danhui-1959-1973 15 n.79a: 7'
     tags: [polity:prc, polity:dprk, name:mao-zedong, name:kim-il-sung, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:ke-qingshi, name:lu-dingyi, name:chen-boda, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc+dprk, name:jiang-hua, name:wang-jiaxiang, name:yang-shangkun, a:place:hangzhou, a:place:nanping, a:polity:al, a:polity:prc, a:place:rome, a:place:warsaw, a:place:paris]
     range_basis: record
     time_range:
@@ -24752,9 +24789,16 @@ entries:
     thread: china-moscow-1960
     also: [korea]
     part_of: cal.1960-05-21.china-leadership
-    c: 'Kim Il Sung, on a secret visit, backs China''s line in the debate and calls "Long Live Leninism" very good for settling many theoretical questions. Blame for the joint Sino-Soviet interference in Korea''s party in 1956 is shifted to Mikoyan and Peng Dehuai. Mao: never to deviate from the General Line, the Great Leap and the communes; Kim: the Soviets called Korea''s cooperatives too fast in 1955, but after reading Mao''s article they decided to continue.'
+    c: 'Kim Il Sung, on a secret visit, backs China''s line in the debate and calls "Long Live Leninism" very good for settling many theoretical questions.{1} Blame for the joint Sino-Soviet interference in Korea''s party in 1956 is shifted to Mikoyan and Peng Dehuai. Mao: never to deviate from the General Line, the Great Leap and the communes; Kim: the Soviets called Korea''s cooperatives too fast in 1955, but after reading Mao''s article they decided to continue.{2}'
     n: '[[w.danhui-1959-1973]], 145, 145 nn.63, 64. Made public: [[w.danhui-1959-1973]], 145 (2018). To check: Minutes of conversation, Mao with Kim Il Sung, May 21, 1960 (cited by [[w.danhui-1959-1973]], 145 nn.63, 64). Names: Kim Il Sung, Mao, Mikoyan, Peng Dehuai.'
-    tags: [name:kim-il-sung, name:mao-zedong, name:mikoyan-anastas, name:peng-dehuai]
+    src:
+      c: 8ef15824
+      rows:
+        - 'w.danhui-1959-1973 145, 145 nn.63, 64: 1, 2'
+        - 'via w.danhui-1959-1973 145 n.63a: 1'
+        - 'via w.danhui-1959-1973 145 n.63b: 1'
+        - 'via w.danhui-1959-1973 145 n.64: 2'
+    tags: [name:kim-il-sung, name:mao-zedong, name:mikoyan-anastas, name:peng-dehuai, a:polity:prc]
   - id: cal.1960-05-22.elections-1960-nomination
     when: May 22
     date: '1960-05-22'
@@ -32657,7 +32701,7 @@ entries:
     also: [china-moscow-1960, soviet-union-u2]
     c: 'Huan Xiang, chargé d''affaires at London, reports on the summit, asking whether Moscow has turned from appeasing U.S. imperialism to resisting it only because of the U-2, not from a deeper grasp of imperialism, war and peace: the CPSU is to be expected to waver. Mao agrees.'
     n: '[[w.danhui-1959-1973]], 15 (his report, in the Wengao, IX, 200–01). Made public: [[w.danhui-1959-1973]] (2018). Names: Huan Xiang, Mao Zedong.'
-    tags: [name:huan-xiang, name:mao-zedong]
+    tags: [name:huan-xiang, name:mao-zedong, a:place:london, a:place:moscow]
   - id: cal.1960-05-28.china-moscow-1960
     when: May 28
     date: '1960-05-28'
@@ -32665,9 +32709,15 @@ entries:
     thread: china-moscow-1960
     also: [china-mao-foreign]
     part_of: cal.1960-05-28.china-leadership
-    c: In talk with Jespersen, and on May 21 with Kim Il Sung, Mao holds there is no peaceful coexistence with imperialists, only cold-war coexistence, with guerrilla wars in Cuba, Algeria, the Philippines and Paraguay; asks whether the seventeen parties have won any power; calls their peace declaration a deceit; doubts nationalist capitalists' loyalty to revolution and asks whether to hold to the 1957 Declaration. China means to press Moscow harder and to help Khrushchev from moving to the right.
+    c: In talk with Jespersen, and on May 21 with Kim Il Sung, Mao holds there is no peaceful coexistence with imperialists, only cold-war coexistence, with guerrilla wars in Cuba, Algeria, the Philippines and Paraguay; asks whether the seventeen parties have won any power;{1} calls their peace declaration a deceit;{2} doubts nationalist capitalists' loyalty to revolution and asks whether to hold to the 1957 Declaration.{3} China means to press Moscow harder and to help Khrushchev from moving to the right.{4}
     n: '[[w.danhui-1959-1973]], 15. Made public: [[w.danhui-1959-1973]] (2018). Names: Mao Zedong, Kim Il Sung, Jespersen, Khrushchev. Check: which words were said on May 21 and which on May 28; Li and Xia cite both talks together.'
-    tags: [name:mao-zedong, name:kim-il-sung, name:jespersen, name:khrushchev-nikita-s]
+    src:
+      c: 8ea24426
+      rows:
+        - 'w.danhui-1959-1973 15: 1, 2, 3, 4'
+        - 'via w.danhui-1959-1973 15 n.82a: 1, 3'
+        - 'via w.danhui-1959-1973 15 n.82b: 1, 3'
+    tags: [name:mao-zedong, name:kim-il-sung, name:jespersen, name:khrushchev-nikita-s, a:polity:cu, a:polity:dz, a:polity:ph, a:polity:py, a:polity:prc, a:place:moscow]
   - id: cal.1960-05-29.elections-1960-nomination
     when: May 29
     date: '1960-05-29'
@@ -34279,7 +34329,7 @@ entries:
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 270–73: 1'
         - 'w.danhui-1959-1973 15: 2'
-    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc, name:wu-lengxi, a:place:peking, a:place:hangzhou, a:place:paris]
+    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc, name:wu-lengxi, a:place:peking, a:place:hangzhou, a:place:paris, a:polity:prc]
   - id: cal.1960-05-31.china-leadership-3
     when: May 31
     date: '1960-05-31'
@@ -36710,7 +36760,7 @@ entries:
     thread: soviet-union-u2
     c: 'Khrushchev, asked by the Polish Ambassador Gajewski, briefs the Warsaw Pact envoys at the Soviet Embassy, with Gromyko and Malinovsky: a coarse story of a soldier who tries too hard, "That''s what Eisenhower did", for them to report to their governments. He then orders Vinogradov to have Macmillan rush to the embassy that evening so that he can see him with egg on his dinner jacket; Gromyko whispers a reproach and he laughs that he has no secrets from allies.'
     n: '[[w.taubman-khrushchev]], 466–67. Made public: [[w.taubman-khrushchev]], 466–67 (2003). To check: S. Gaevsky, "Kak Nikita Sergeyevich vstrechu v verkhakh sorval", *Kievskiye novosti*, no. 1 (1993) (cited by [[w.taubman-khrushchev]], 467 n.97). Names: Khrushchev, Gajewski, Gromyko, Malinovsky, Vinogradov, Macmillan, Eisenhower. Check: the day; Taubman gives it after the May 18 press conference and before the flight from Paris; no visit by Macmillan is recorded.'
-    tags: [name:khrushchev-nikita-s, name:stanislaw-gajewski, name:gromyko-andrei, name:malinovsky-rodion-y, name:vinogradov-sergei-aleksandrovich, name:macmillan-harold, name:eisenhower-dwight-d, ok:fields-time, ok:fields-at, a:polity:pl]
+    tags: [name:khrushchev-nikita-s, name:stanislaw-gajewski, name:gromyko-andrei, name:malinovsky-rodion-y, name:vinogradov-sergei-aleksandrovich, name:macmillan-harold, name:eisenhower-dwight-d, ok:fields-time, ok:fields-at]
   - id: cal.1960-05.soviet-union-u2-5
     when: May
     date: 1960-05
@@ -36866,9 +36916,18 @@ entries:
     date: 1960-05
     thread: china-moscow-1960
     also: [soviet-union-u2]
-    c: A U.S. newspaper, in a digest for the Chinese leaders, says Mao's attacks dim the Paris summit; and the Western press, digested for them too, has Mao behind Khrushchev at Paris, stiffening him, with some foreseeing a Moscow–Peking axis. *Neibu cankao* reprints for the leaders much foreign comment on China's effect on Khrushchev. Mao and the other leaders are excited, seeing him perhaps move to China's position under their pressure. After the summit breaks up on May 17 the Chinese media keep to the new Soviet words.
+    c: A U.S. newspaper, in a digest for the Chinese leaders, says Mao's attacks dim the Paris summit;{1} and the Western press, digested for them too, has Mao behind Khrushchev at Paris, stiffening him, with some foreseeing a Moscow–Peking axis.{2} *Neibu cankao* reprints for the leaders much foreign comment on China's effect on Khrushchev. Mao and the other leaders are excited, seeing him perhaps move to China's position under their pressure.{3} After the summit breaks up on May 17 the Chinese media keep to the new Soviet words.{4}
     n: '[[w.danhui-1959-1973]], 13–14. Names: Mao Zedong, Khrushchev.'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place]
+    src:
+      c: 7d428a33
+      rows:
+        - 'w.danhui-1959-1973 13–14: 1, 2, 3, 4'
+        - 'via w.danhui-1959-1973 13 n.69: 1'
+        - 'via w.danhui-1959-1973 14 n.76a: 2, 4'
+        - 'via w.danhui-1959-1973 14 n.76b: 2, 4'
+        - 'via w.danhui-1959-1973 14 n.76c: 2, 4'
+        - 'via w.danhui-1959-1973 15 n.79a: 3'
+    tags: [name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place, a:place:paris, a:place:moscow, a:place:peking, a:polity:prc]
   - id: cal.1960-05.china-moscow-1960-4
     when: May
     date: 1960-05
@@ -36876,4 +36935,10 @@ entries:
     also: [korea, soviet-union]
     c: The U-2 shot down and the summit aborted, the Chinese party and Mao hold that it proves the Americans aggressive and preparing for war, and try to use it to press Khrushchev to accept their view; where Khrushchev advocates détente, Mao stresses struggle, as Kim Il Sung does toward the United States.
     n: '[[w.danhui-1959-1973]], 145. Made public: [[w.danhui-1959-1973]], 145 (2018). Names: Mao, Khrushchev, Kim Il Sung. Check: the day.'
-    tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place]
+    src:
+      c: cfa5097c
+      rows:
+        - 'w.danhui-1959-1973 145: all'
+        - 'via w.danhui-1959-1973 145 n.63a: all'
+        - 'via w.danhui-1959-1973 145 n.63b: all'
+    tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, name:kim-il-sung, ok:fields-place, a:polity:us]

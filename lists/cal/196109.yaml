@@ -9089,9 +9089,14 @@ entries:
     place: peking
     thread: china-moscow
     also: [china-foreign]
-    c: 'Sudarikov tells Chen Yi that the Chinese press''s silence on the CPSU program leads foreign missions in Peking to think China opposes it. Chen denies it: China has published the whole document as a separate edition, but its leaders, busy with farm and provincial matters, have had no time to study it.'
+    c: 'Sudarikov tells Chen Yi that the Chinese press''s silence on the CPSU program leads foreign missions in Peking to think China opposes it.{1} Chen denies it: China has published the whole document as a separate edition, but its leaders, busy with farm and provincial matters, have had no time to study it.{2}'
     n: '[[w.danhui-1959-1973]], 47, 48 n.12. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Sudarikov, Chen Yi.'
-    tags: [name:sudarikov, name:chen-yi, polity:prc, polity:ussr, ok:polity-tag]
+    src:
+      c: e5277f94
+      rows:
+        - 'w.danhui-1959-1973 47, 48 n.12: 1, 2'
+        - 'via w.danhui-1959-1973 48 n.15: 2'
+    tags: [name:sudarikov, name:chen-yi, polity:prc, polity:ussr, ok:polity-tag, a:place:peking, a:polity:prc]
   - id: cal.1961-09-10.elections-1964
     when: Sept. 10
     date: '1961-09-10'
@@ -9461,6 +9466,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1659: 3, 4, 5'
         - 'w.kang-sheng-nianpu 296: 2'
         - 'w.danhui-1959-1973 150: 4'
+        - 'via w.danhui-1959-1973 150 n.100: 4'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, a:place:pyongyang]
   - id: cal.1961-09-11.china-leadership-6
     when: Sept. 11
@@ -13950,6 +13956,7 @@ entries:
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 459–66: 5, 6, 7'
         - 'w.danhui-1959-1973 48 n.15: 6'
+        - 'via w.danhui-1959-1973 48 n.15: 6'
     tags: [name:mao-zedong, name:peng-zhen, name:lu-dingyi, name:wang-jiaxiang, name:liu-ningyi, name:zhang-hanfu, name:yang-shangkun, name:wu-lengxi, name:khrushchev-nikita-s, polity:prc, vis:only:prc, a:place:lushan]
   - id: cal.1961-09-15.china-leadership-2
     when: Sept. 15
@@ -30616,7 +30623,8 @@ entries:
         - 'w.danhui-1959-1973 30: 3'
         - 'w.danhui-1959-1973 48 n.17: 4'
         - 'w.danhui-1959-1973 48 n.17: 1, 2, 3, 4'
-    tags: [polity:prc, name:deng-xiaoping, name:chervonenko-stepan-v, vis:only:prc+ussr, name:yang-shangkun]
+        - 'via w.danhui-1959-1973 30 n.163: 3'
+    tags: [polity:prc, name:deng-xiaoping, name:chervonenko-stepan-v, vis:only:prc+ussr, name:yang-shangkun, a:place:moscow, a:polity:al]
     time_zone: Asia/Shanghai
   - id: cal.1961-09.vietnam-hanoi-2
     when: Sept., early
@@ -31976,12 +31984,17 @@ entries:
   - id: cal.1961-09.china-moscow
     when: Sept.
     date: 1961-09
-    at: after 1961-07-30
     thread: china-moscow
     also: [china-propaganda, soviet-union]
-    c: The Chinese party prints the new CPSU draft program and the 1919 program together without comment, to make it seem, by an East German account, that there are contradictions between them; officially it denies having studied the program, its leaders all being away on important errands.
+    c: The Chinese party prints the new CPSU draft program and the 1919 program together without comment, to make it seem, by an East German account, that there are contradictions between them;{1} officially it denies having studied the program, its leaders all being away on important errands.{2}
     n: '[[w.luthi-sino-soviet-split]], 206; [[w.danhui-1959-1973]], 48 n.13. Made public: [[w.luthi-sino-soviet-split]], 206 (2008). Check: Li and Xia give only that it was after July 30. To check: Heim, East German military attaché, report, Oct. 20, 1961, Bundesarchiv, Militärarchiv [Federal Archives, Military Archives, Freiburg] (BArch-Freib) VA-01/6383 (cited by [[w.luthi-sino-soviet-split]], 206 n.99).'
-    tags: [a:polity:prc, a:polity:ddr, polity:prc, polity:ussr, polity:ddr, ok:polity-tag]
+    src:
+      c: ef7cc883
+      rows:
+        - 'w.luthi-sino-soviet-split 206: 1, 2'
+        - 'w.danhui-1959-1973 48 n.13: 1, 2'
+        - 'via w.danhui-1959-1973 48 n.15: 1'
+    tags: [polity:prc, polity:ussr, polity:ddr, ok:polity-tag]
     aliases: [cal.1961.china-moscow-3]
   - id: cal.1961-09.intelligence-5
     when: Sept.
@@ -32017,7 +32030,7 @@ entries:
       - cal.1961-09-15.china-polemic
     c: 'Mao and his colleagues hold the CPSU close to turning from a proletarian, Marxist party into a bourgeois, revisionist one, still avoid polemics, Mao ready to compromise short of principle, and settle on a roundabout answer at the Twenty-second Congress: no open criticism of the program, a firm defence of Albania''s party, reopening the ideological struggle.'
     n: '[[w.danhui-1959-1973]], 47, 48 n.15, 48 n.16. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Mao Zedong.'
-    tags: [name:mao-zedong, polity:prc]
+    tags: [name:mao-zedong, polity:prc, a:polity:al]
   - id: cal.1961-09.korea
     when: Sept.
     date: 1961-09
@@ -32026,3 +32039,9 @@ entries:
     also: [china-foreign, soviet-union]
     c: The Fourth Congress of the Korean Workers' Party highlights the achievements of reconstruction and the prospects of the Seven-Year Plan and says the aim of strengthening friendship and solidarity with the socialist camp headed by the Soviet Union and China has been achieved.
     n: '[[w.danhui-1959-1973]], 150, 150 n.100.'
+    src:
+      c: a86b2451
+      rows:
+        - 'w.danhui-1959-1973 150, 150 n.100: all'
+        - 'via w.danhui-1959-1973 150 n.100: all'
+    tags: [a:polity:ussr, a:polity:prc]

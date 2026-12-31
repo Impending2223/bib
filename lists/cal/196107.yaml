@@ -264,7 +264,12 @@ entries:
     also: [soviet-union]
     c: At a mass rally in Moscow Kim Il Sung says the coming Twenty-second Congress will open a new stage of communist building in the Soviet Union and make a great contribution to the international movement.
     n: '[[w.danhui-1959-1973]], 150, 150 n.98. Names: Kim Il Sung.'
-    tags: [name:kim-il-sung]
+    src:
+      c: 9c795c63
+      rows:
+        - 'w.danhui-1959-1973 150, 150 n.98: all'
+        - 'via w.danhui-1959-1973 150 n.98: all'
+    tags: [name:kim-il-sung, a:place:moscow, a:polity:ussr]
   - id: cal.1961-07-06.korea-2
     when: July 6
     date: '1961-07-06'
@@ -273,7 +278,12 @@ entries:
     also: [soviet-union]
     c: At Moscow Kim Il Sung concludes the Soviet–North Korean Treaty of Friendship, Cooperation and Mutual Assistance, which takes effect if either party is attacked and runs ten years, renewable every five.
     n: '[[w.danhui-1959-1973]], 149, 149 nn.93, 94. Names: Kim Il Sung.'
-    tags: [name:kim-il-sung]
+    src:
+      c: c0c45788
+      rows:
+        - 'w.danhui-1959-1973 149, 149 nn.93, 94: all'
+        - 'via w.danhui-1959-1973 149 n.94a: all'
+    tags: [name:kim-il-sung, a:place:moscow]
   - id: cal.1961-07-07.mayors
     when: July 7
     date: '1961-07-07'
@@ -4911,7 +4921,10 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 139: ?'
         - 'w.danhui-1959-1973 150: 4'
         - 'w.danhui-1959-1973 149: 5, 6'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:kim-il-sung, name:liu-shaoqi, vis:only:prc+dprk, a:polity:prc]
+        - 'via w.danhui-1959-1973 150 n.98: 4'
+        - 'via w.danhui-1959-1973 149 n.96: 5'
+        - 'via w.danhui-1959-1973 149 n.93: 6'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:kim-il-sung, name:liu-shaoqi, vis:only:prc+dprk, a:polity:prc, a:place:peking, a:place:kiev]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-10.china-leadership-3
     when: July 10
@@ -6803,6 +6816,7 @@ entries:
         - 'w.chen-yi-nianpu 881: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 139: 1'
         - 'w.danhui-1959-1973 150: 1, 2'
+        - 'via w.danhui-1959-1973 150 n.98: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai]
     time_range:
       - 1961-07-12T11:00Z
@@ -10450,7 +10464,12 @@ entries:
       - cal.1961-07-15.china-leadership
     c: At a mass rally in Pyongyang Kim Il Sung says the friendship and solidarity of the Korean and Soviet peoples will be unbending and lasting.
     n: '[[w.danhui-1959-1973]], 150, 150 n.98. The order: after [[cal.1961-07-15.china-leadership]], the delegation was seen off from China that morning ([[w.zhou-enlai-nianpu-1949]], II, 424) and the rally is at Pyongyang. To check: Chinese Embassy in North Korea, North Korea''s formulations, CFMA, 106-01129-01, 28–37 (cited by [[w.danhui-1959-1973]], 150 n.98). Names: Kim Il Sung.'
-    tags: [name:kim-il-sung]
+    src:
+      c: 905420c6
+      rows:
+        - 'w.danhui-1959-1973 150, 150 n.98: all'
+        - 'via w.danhui-1959-1973 150 n.98: all'
+    tags: [name:kim-il-sung, a:place:pyongyang, a:polity:ussr]
   - id: cal.1961-07-16.labor
     when: July 16
     date: '1961-07-16'
@@ -18700,6 +18719,8 @@ entries:
         - 'w.yang-shangkun-riji II, 52: all'
         - 'w.peng-zhen-nianpu-1902 IV, 143: ?'
         - 'w.danhui-1959-1973 47 n.9: all'
+        - 'via w.danhui-1959-1973 47 n.10a: all'
+        - 'via w.danhui-1959-1973 47 n.10b: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc+ussr, name:yang-shangkun, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-24.china-leadership-4
@@ -25571,6 +25592,9 @@ entries:
         - 'w.luthi-sino-soviet-split 205: 1'
         - 'w.danhui-1959-1973 47 n.10: 2'
         - 'w.danhui-1959-1973 47: 1, 2'
+        - 'via w.danhui-1959-1973 48 n.15: 1'
+        - 'via w.danhui-1959-1973 47 n.10a: 2'
+        - 'via w.danhui-1959-1973 47 n.10b: 2'
   - id: cal.1961-07-30.latin-america-brazil
     when: July 30–Aug. 4
     date: '1961-07-30'
@@ -25645,7 +25669,7 @@ entries:
     thread: vatican
     c: Cardinal Domenico Tardini, the Secretary of State, dies.
     n: '[[w.akten-zur-auswartigen-politik]], no. 471, 2027 n.3. Names: Tardini.'
-    tags: [name:domenico-tardini, a:polity:va]
+    tags: [name:domenico-tardini]
   - id: cal.1961-07-31.opinion
     when: July 31
     date: '1961-07-31'

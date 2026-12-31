@@ -5241,7 +5241,8 @@ entries:
         - 'w.khoo-collateral-damage 144: ?'
         - 'via x.1968-11-28.mao-zedong-conversation-with-e-f-hill: ?'
         - 'w.danhui-1959-1973 246: 3'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:yao-wenyuan, vis:only:prc@2, a:polity:au, a:polity:uk, a:polity:fr, a:polity:jp, a:polity:it, a:polity:de, name:e-f-hill]
+        - 'via w.danhui-1959-1973 246 n.67: 3'
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:yao-wenyuan, vis:only:prc@2, name:e-f-hill, a:polity:au, a:polity:uk, a:polity:fr, a:polity:jp, a:polity:it, a:polity:ussr, a:polity:cs, a:polity:pl, a:polity:de]
   - id: cal.1968-11-28.vietnam-hanoi
     when: Nov. 28
     date: '1968-11-28'
@@ -6491,6 +6492,11 @@ entries:
     date: 1968-11
     at: before 1968-11-07
     thread: china-moscow
-    c: The CCP Central Committee stipulates that China will no longer congratulate the CPSU on the October Revolution anniversary and will send only 20 cadres of director-general rank or below from ministries to the Soviet embassy's reception, none from its International Liaison Department. By then the two parties have broken off all contacts.
+    c: The CCP Central Committee stipulates that China will no longer congratulate the CPSU on the October Revolution anniversary and will send only 20 cadres of director-general rank or below from ministries to the Soviet embassy's reception, none from its International Liaison Department.{1} By then the two parties have broken off all contacts.{2}
     n: '[[w.danhui-1959-1973]], 243. Made public: [[w.danhui-1959-1973]], 243 (2018). Check: the day.'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: 7d6349ac
+      rows:
+        - 'w.danhui-1959-1973 243: 1, 2'
+        - 'via w.danhui-1959-1973 244 n.55: 1'
+    tags: [polity:prc, polity:ussr, a:polity:prc]

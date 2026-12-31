@@ -9216,7 +9216,13 @@ entries:
     also: [soviet-union, china-foreign]
     c: To retaliate, pleading health, Kim Il Sung does not go to Moscow for the forty-third anniversary of the October Revolution nor to the Soviet Embassy's celebration in Pyongyang; the Soviet Embassy reports that Kim took part in all the doings of He Long's Chinese military delegation in October.
     n: '[[w.danhui-1959-1973]], 148, 148 n.83. Made public: [[w.danhui-1959-1973]], 148 (2018). To check: AVPRF, f. 0102, op. 16, 7, l. 151–71 (cited by [[w.danhui-1959-1973]], 148 n.83). Names: Kim Il Sung, He Long.'
-    tags: [name:kim-il-sung, name:he-long]
+    src:
+      c: fa4ec70e
+      rows:
+        - 'w.danhui-1959-1973 148, 148 n.83: all'
+        - 'via w.danhui-1959-1973 148 n.83a: all'
+        - 'via w.danhui-1959-1973 148 n.83b: all'
+    tags: [name:kim-il-sung, name:he-long, a:place:moscow, a:place:pyongyang]
   - id: cal.1960-11-08.elections-1960
     when: Nov. 8
     date: '1960-11-08'
@@ -14508,6 +14514,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 984 n.4 of no. 222: ?'
         - 'w.beschloss-crisis-years 42: 6, 7, 2, 3, 4, 5'
         - 'w.danhui-1959-1973 27: 7'
+        - 'via w.danhui-1959-1973 27 n.147b: 7'
     tags: [polity:prc, name:suslov-mikhail-a, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn+id, name:khrushchev-nikita-s, name:kang-sheng, a:place:moscow]
     time_range:
       - 1960-11-10T09:00Z
@@ -21482,7 +21489,7 @@ entries:
         - 'w.luthi-sino-soviet-split 189: 3, 4, 5, 6, 7'
         - 'w.danhui-1959-1973 69 n.139: 8'
         - 'w.danhui-1959-1973 46 n.4: 3, 4, 5, 6, 7, 8'
-    tags: [polity:prc, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn+id, a:place:moscow, a:polity:al, name:gomulka-wladyslaw, name:ibarruri, name:enver-hoxha, ok:fields-time]
+    tags: [polity:prc, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn+id, name:gomulka-wladyslaw, name:ibarruri, name:enver-hoxha, ok:fields-time, a:place:moscow, a:polity:al, a:polity:prc]
   - id: cal.1960-11-16.china-leadership-4
     when: Nov. 16
     date: '1960-11-16'
@@ -22537,7 +22544,10 @@ entries:
     also: [soviet-union, china-foreign]
     follows:
       - cal.1960-11-17.china-leadership-6
-    c: 'The Politburo, Zhou Enlai presiding, agrees with the Standing Committee''s and the delegation''s line.{1} It lays down three principles for the delegation: the views on war revised, and no mention of the Twentieth and Twenty-first Congresses or of sectarianism; with any of them in the statement it is not to sign.{2}'
+    c: 'The Politburo, Zhou Enlai presiding, agrees with the Standing Committee''s and the delegation''s line.{1} It lays down three principles for the delegation: the views on war revised, and no mention of the Twentieth and Twenty-first Congresses or of sectarianism;{3} with any of them in the statement it is not to sign.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Nov. 16, 1960. [[w.zhou-enlai-nianpu-1949]], II, 370, Nov. 17, 1960 (Zhou presiding at the enlarged Politburo; three principles on signing the communiqué (the argument on war; no mention of the 20th and 21st Congresses; no acceptance of the charge of factional activity); the reply to the delegation rewritten after the meeting). [[w.yang-shangkun-riji]], I, 609 (Nov. 17, 1960; the Center''s answer read at the embassy that evening: full agreement on signing, plan for the worst, not signing is not a split; the decision let out through the liaison men); [[w.peng-zhen-nianpu-1902]], IV, 75 (Nov. 17, 1960; the Center''s cable to the delegation: wholly agreed on the signature, all planned for the worst, not signing is not a split); [[w.danhui-1959-1973]], 27 (the Zhou nianpu, II, 370). Made public: 1997. Split under R25b and R17: the Mao nianpu (IV, Nov. 16, 1960) gives the Center''s reply to the delegation its own hour (十七日晚十时, 10 p.m. Nov. 17), and Zhou''s chronology (II, 370) puts his rewriting of it after the meeting (会后); it is an entry of its own. The order: after [[cal.1960-11-17.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 607–09, 609). Names: Zhou Enlai.'
     src:
       c: edfe67a8
@@ -22546,7 +22556,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 370, Nov. 17, 1960: 1'
         - 'w.yang-shangkun-riji I, 609: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 75: 1'
-        - 'w.danhui-1959-1973 27: 2'
+        - 'w.danhui-1959-1973 27: 3, 4'
+        - 'via w.danhui-1959-1973 27 n.148b: 3'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-11-17.china-leadership-4
     when: Nov. 17
@@ -29074,6 +29085,11 @@ entries:
     thread: bulgaria
     c: Rabotnichesko Delo, the Bulgarian party's organ, marks the third anniversary of the 1957 Moscow Declaration without the lines its party has held, a world without arms and wars, avoidable war, peaceful transition and coexistence, and does not mention dogmatism, which would touch the CCP.
     n: '[[w.danhui-1959-1973]], 54 n.49.'
+    src:
+      c: 6511ec7d
+      rows:
+        - 'w.danhui-1959-1973 54 n.49: all'
+        - 'via w.danhui-1959-1973 54 n.49: all'
     tags: [polity:bg, polity:prc, ok:polity-tag]
   - id: cal.1960-11-26.china-leadership
     when: Nov. 26
@@ -29098,14 +29114,18 @@ entries:
     date: '1960-11-26'
     thread: china-moscow-1960
     also: [soviet-union, china-zhou-foreign]
-    c: 'Zhou Enlai tells some Politburo and Secretariat members of the Moscow conference.{1} He calls it a copy of Bucharest, an anti-China conference: China must issue a declaration whether it signs or not, keeps reservations on the Twentieth Congress and opposes imposing views on others. Mao minutes that he agrees in principle.{2}'
+    c: 'Zhou Enlai tells some Politburo and Secretariat members of the Moscow conference.{1} He calls it a copy of Bucharest, an anti-China conference: China must issue a declaration whether it signs or not, keeps reservations on the Twentieth Congress and opposes imposing views on others.{3} Mao minutes that he agrees in principle.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 372 (Nov. 26, 1960); [[w.danhui-1959-1973]], 29 (the Zhou nianpu, II, 372–73). Made public: 1997. Names: Zhou Enlai.'
     src:
       c: bab51ede
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 372: 1'
-        - 'w.danhui-1959-1973 29: 2'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai, vis:only:prc, a:place:moscow]
+        - 'w.danhui-1959-1973 29: 3, 4'
+        - 'via w.danhui-1959-1973 29 n.158a: 3'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, vis:only:prc, a:place:moscow, a:place:bucharest, a:polity:prc]
   - id: cal.1960-11-26.soviet-union
     when: Nov. 26
     date: '1960-11-26'
@@ -29499,7 +29519,7 @@ entries:
     part_of: cal.1960-11-26.soviet-union-2
     c: Liu Shaoqi asks that the passages on factional activity, the Twentieth and Twenty-first Congresses and nationalism be struck from the statement; China will not have the bar on sectarianism aimed at it, or take that on nationalism as Yugoslavia's alone. Khrushchev would have the parties endorse the Twentieth Congress's analysis and new theses, lest the Congress look wrong.
     n: '[[w.danhui-1959-1973]], 27–28 (the Soviet record of the talks of Nov. 26, 1960). Made public: [[w.danhui-1959-1973]] (2018). Names: Liu Shaoqi, Khrushchev. Check: the day of the positions other than Liu''s; Li and Xia''s wording of China''s objection on sectarianism is unclear (28).'
-    tags: [name:liu-shaoqi, name:khrushchev-nikita-s]
+    tags: [name:liu-shaoqi, name:khrushchev-nikita-s, a:polity:prc, a:polity:yu]
   - id: cal.1960-11-27.congo
     when: Nov. 27
     date: '1960-11-27'
@@ -29558,6 +29578,7 @@ entries:
         - 'w.yang-shangkun-riji I, 630: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 80: 4'
         - 'w.danhui-1959-1973 27: 6'
+        - 'via w.danhui-1959-1973 27 n.147b: 6'
     tags: [polity:prc, name:ho-chi-minh, vis:only:prc+drv+dprk+id, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:li-jingquan, name:lu-dingyi, name:yang-shangkun, name:le-duan, name:ghosh, name:sharkey, name:kim-chang-man, name:kim-il, name:lukman, name:hakamada-satomi, name:khrushchev-nikita-s, a:place:moscow, a:polity:prc, a:polity:id, a:polity:au]
     time_zone: Europe/Moscow
   - id: cal.1960-11-27.china-leadership-3
@@ -32023,6 +32044,7 @@ entries:
         - 'w.jian-zhou-enlai 498: ?'
         - 'via x.1960-10-18.zhou-conversation-che-guevara: ?'
         - 'w.danhui-1959-1973 216: 3'
+        - 'via w.danhui-1959-1973 216 n.120: 3'
     tags: [polity:prc, polity:cu, name:zhou-enlai, name:guevara-ernesto, vis:only:prc+cu, a:polity:cu, name:mao-zedong]
     time_zone: Asia/Shanghai
   - id: cal.1960-11-30.china-leadership-2
@@ -35332,7 +35354,15 @@ entries:
     thread: china-moscow
     c: 'Khrushchev, consulting leaders of the fraternal parties before the Moscow Statement is signed: if the Chinese delegates refuse to sign, "we should unite like wolves to attack them".'
     n: '[[w.danhui-1959-1973]], 53. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Khrushchev. Check: the day.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, polity:prc]
+    src:
+      c: fe8f3190
+      rows:
+        - 'w.danhui-1959-1973 53: all'
+        - 'via w.danhui-1959-1973 54 n.48a: all'
+        - 'via w.danhui-1959-1973 54 n.48b: all'
+        - 'via w.danhui-1959-1973 54 n.48c: all'
+        - 'via w.danhui-1959-1973 54 n.48d: all'
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:prc, a:place:moscow]
   - id: cal.1960-11.china-moscow-2
     when: Nov.–Dec.
     date: 1960-11
@@ -35340,7 +35370,13 @@ entries:
     thread: china-moscow
     c: At the Moscow conference ten parties, those of North Korea, North Vietnam, Albania, Indonesia, Japan, Burma, Malaya, Thailand, Australia and New Zealand, back the CCP's anti-revisionist program.
     n: '[[w.danhui-1959-1973]], 74 n.165.'
-    tags: [polity:prc, polity:ussr, polity:dprk, polity:drv, polity:al, polity:id, polity:jp, polity:bu, polity:my, polity:th, polity:au, polity:nz]
+    src:
+      c: 6ca7a015
+      rows:
+        - 'w.danhui-1959-1973 74 n.165: all'
+        - 'via w.danhui-1959-1973 74 n.165a: all'
+        - 'via w.danhui-1959-1973 74 n.165b: all'
+    tags: [polity:prc, polity:ussr, polity:dprk, polity:drv, polity:al, polity:id, polity:jp, polity:bu, polity:my, polity:th, polity:au, polity:nz, a:place:moscow, a:polity:dprk, a:polity:drv, a:polity:al, a:polity:id, a:polity:jp, a:polity:bu, a:polity:th, a:polity:au, a:polity:nz]
   - id: cal.1960-11.china-foreign
     when: Nov.–Dec.
     date: 1960-11
@@ -35348,7 +35384,12 @@ entries:
     also: [laos, vietnam-diplomacy]
     c: Mao, Deng Xiaoping, Zhou Enlai and other Chinese leaders, attending more to the armed struggle in Laos and Vietnam, hold that "the revolutionary situation in Southeast Asia will be greatly improved if the revolutionary struggle is properly handled," and even propose that they might secretly send goods and materials to the combat troops in Laos.
     n: '[[w.danhui-1959-1973]], 135, 135 n.17. Made public: [[w.danhui-1959-1973]], 135 (2018). To check: Minutes of conversation, Mao with Hồ Chí Minh, Nov. 2 and Dec. 3, 1960 (cited by [[w.danhui-1959-1973]], 135 n.17). Names: Mao, Deng Xiaoping, Zhou Enlai. Check: the day; the book sets the talk among the events of 1963, its note citing the talks of 1960.'
-    tags: [name:mao-zedong, name:deng-xiaoping, name:zhou-enlai, ok:fields-place]
+    src:
+      c: 6a068f15
+      rows:
+        - 'w.danhui-1959-1973 135, 135 n.17: all'
+        - 'via w.danhui-1959-1973 135 n.17: all'
+    tags: [name:mao-zedong, name:deng-xiaoping, name:zhou-enlai, ok:fields-place, a:polity:la]
   - id: cal.1960-11.korea
     when: Nov.
     date: 1960-11
@@ -35357,4 +35398,9 @@ entries:
     also: [china-moscow-1960, soviet-union]
     c: 'About the November Moscow Conference North Korea adopts a clear line with China in the international struggle: a new campaign against flunkeyism and for its own *Juche*, to stop blind copying of the Soviet Union and to learn from the Chinese, its press carrying article after article that names revisionism the chief danger.'
     n: '[[w.danhui-1959-1973]], 147, 147 n.80. Made public: [[w.danhui-1959-1973]], 147 (2018). To check: Report of the Chinese Embassy in North Korea, Dec. 28, 1960, CFMA, 106-00579-03, 124–35, and Jan. 17, 1961, 109-03052-06, 8–21 (cited by [[w.danhui-1959-1973]], 147 n.80).'
-    tags: [polity:dprk]
+    src:
+      c: 0b0568c8
+      rows:
+        - 'w.danhui-1959-1973 147, 147 n.80: all'
+        - 'via w.danhui-1959-1973 147 n.80: all'
+    tags: [polity:dprk, a:polity:dprk, a:polity:prc, a:polity:ussr]

@@ -1020,17 +1020,21 @@ entries:
     place: peking
     thread: china
     also: [cuba]
-    c: Peking.{1} The first of four days of marches on the Cuban Embassy, tens of thousands a day by Reuters' count, three hundred thousand by the official one; Zhou Enlai reaffirms support of Cuba.{2} Over Nov. 3–6 more than five million join demonstrations; Zhou, Deng, Peng Zhen and others speak at mass rallies.{3}
+    c: Peking.{1} The first of four days of marches on the Cuban Embassy, tens of thousands a day by Reuters' count, three hundred thousand by the official one;{4} Zhou Enlai reaffirms support of Cuba.{5} Over Nov. 3–6 more than five million join demonstrations; Zhou, Deng, Peng Zhen and others speak at mass rallies.{3}
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.fursenko-khrushchevs-cold-war]], 496; [[w.macfarquhar-origins-of-the-cultural]], III, 318 (massive rallies, none held in connection with the border war, and Chinese leaders speak in support of the Russians and Cubans, though Beijing''s leaders disapprove of Khrushchev''s placing of missiles in Cuba as unnecessary and "adventurist" and of his agreement to pull them out as "capitulationist"); [[w.danhui-1959-1973]], 64 n.101. Check: the "adventurist" and "capitulationist" labels are, by the book, from later Chinese revelations. To check: "Chinese Marchers Back Cuba" (Reuters) and "Chou Reaffirms Support of Cuba," [*New York Times*, Nov. 4, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/04/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 496 n.12); [[w.gittings-survey-of-the-sino]], 181–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 318 n.114). Names: Zhou Enlai.'
     src:
       c: bc14a726
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 496: 1, 2'
-        - 'via x.2006.kcw-p496-china: 1, 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 318: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 318 n.114: 2'
+        - 'w.fursenko-khrushchevs-cold-war 496: 1, 4, 5'
+        - 'via x.2006.kcw-p496-china: 1, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 318: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 318 n.114: 4, 5'
         - 'w.danhui-1959-1973 64 n.101: 3'
-        - 'w.danhui-1959-1973 64 n.101: 1, 2, 3'
+        - 'w.danhui-1959-1973 64 n.101: 1, 4, 5, 3'
+        - 'via w.danhui-1959-1973 64 n.101: 5, 3'
     tags: [name:zhou-enlai, a:place:peking, a:polity:cu]
   - id: cal.1962-11-03.india-and-china
     when: Nov. 3
@@ -1761,6 +1765,8 @@ entries:
         - 'w.ddf-1962 II, no. 145, 398 n.2: 1'
         - 'w.luthi-sino-soviet-split 229: 5'
         - 'w.danhui-1959-1973 69 n.138: 1, 2, 3, 4, 5'
+        - 'via w.danhui-1959-1973 69 n.137: 1, 3'
+        - 'via w.danhui-1959-1973 69 n.138: 2'
     tags: [polity:prc, name:zhivkov-todor, name:suslov-mikhail-a, name:wu-xiuquan, a:polity:al, a:polity:ussr, a:polity:cu, name:yugov, ok:fields-place, a:polity:bg, a:place:caribbean]
   - id: cal.1962-11-05.china
     when: Nov. 5
@@ -3689,7 +3695,7 @@ entries:
     also: [west-germany]
     c: Daud, commander of the Somali armed forces, on a recent visit to the Federal Republic has apparently informed himself on what Germany could supply.
     n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2064 n.2 (Stechow''s request of Nov. 6). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Daud. Check: the days of the visit; the place.'
-    tags: [name:abdullah-daud, a:polity:de, a:polity:so]
+    tags: [name:abdullah-daud, a:polity:de]
   - id: cal.1962-11-06.somalia-2
     when: Nov. 6
     date: '1962-11-06'
@@ -3856,6 +3862,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
         - 'w.danhui-1959-1973 64 n.101: 3'
         - 'w.danhui-1959-1973 64 n.101: 1, 2, 3'
+        - 'via w.danhui-1959-1973 64 n.101: 3'
     tags: [name:khrushchev-nikita-s, a:place:peking]
     time_range:
       - 1962-11-07T09:00Z
@@ -4987,16 +4994,28 @@ entries:
     also: [china]
     c: By Chinese internal reports, the Soviet Union says it will reopen the border to help Chinese illegal crossers; newspapers and radio in Kazakhstan say the Kazakhs are Soviets of one blood who should rise against Han rule for independence, and leaders of those who fled form a committee to prepare a Uighur republic.
     n: '[[w.danhui-1959-1973]], 58 n.65. Made public: 2018 ([[w.danhui-1959-1973]]). Check: the day.'
-    tags: [polity:prc, polity:ussr, ok:fields-place]
+    src:
+      c: 9817c13a
+      rows:
+        - 'w.danhui-1959-1973 58 n.65: all'
+        - 'via w.danhui-1959-1973 58 n.65: all'
+    tags: [polity:prc, polity:ussr, ok:fields-place, a:polity:ussr, a:place:kazakhstan]
   - id: cal.1962-11-07.china-foreign-2
     when: Nov. 7
     date: '1962-11-07'
     place: peking
     thread: china-foreign
     also: [china-moscow]
-    c: 'Zhang Hanfu to the Sixth Foreign Affairs Work Conference: the leaders decided to use the flight to force the Soviet consulates, the Soviet nationals'' association and trade offices out. Soviet policy on India shows the revisionists'' ill deed: Khrushchev''s support was needed only for Cuba; backing down there, he mentions neither the McMahon line nor China''s three proposals, betrays China and supports Nehru.'
+    c: 'Zhang Hanfu to the Sixth Foreign Affairs Work Conference: the leaders decided to use the flight to force the Soviet consulates, the Soviet nationals'' association and trade offices out.{1} Soviet policy on India shows the revisionists'' ill deed: Khrushchev''s support was needed only for Cuba; backing down there, he mentions neither the McMahon line nor China''s three proposals, betrays China and supports Nehru.{2}'
     n: '[[w.danhui-1959-1973]], 57 n.60, 67 n.126. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Zhang Hanfu, Khrushchev, Nehru.'
-    tags: [name:zhang-hanfu, name:khrushchev-nikita-s, name:nehru-jawaharlal, polity:prc, polity:ussr, polity:in]
+    src:
+      c: 4af2a392
+      rows:
+        - 'w.danhui-1959-1973 57 n.60, 67 n.126: 1, 2'
+        - 'via w.danhui-1959-1973 57 n.60: 1'
+        - 'via w.danhui-1959-1973 67 n.126a: 2'
+        - 'via w.danhui-1959-1973 67 n.126b: 2'
+    tags: [name:zhang-hanfu, name:khrushchev-nikita-s, name:nehru-jawaharlal, polity:prc, polity:ussr, polity:in, a:polity:in, a:polity:cu, a:polity:prc]
   - id: cal.1962-11-08.testing
     when: Nov. 8
     date: '1962-11-08'
@@ -5050,14 +5069,21 @@ entries:
     date: '1962-11-08'
     thread: soviet-union
     also: [china-leadership, comecon, bulgaria, albania]
-    c: The Chinese delegation, Wu Xiuquan at its head, speaks to the Bulgarian congress, as the hosts had set the day. It reads the text settled at Peking, answering the attack on Albania only; the speakers after it name the CCP in attack, and the delegation has no further chance to speak.{1} Wu lauds "heroic Cuba", implicitly asks the Soviets to stiffen against U.S. imperialism, without naming the crisis, and calls for an end to the attacks on Albania and to "redouble our efforts to safeguard the unity of the socialist camp".{2}
+    c: The Chinese delegation, Wu Xiuquan at its head, speaks to the Bulgarian congress, as the hosts had set the day.{3} It reads the text settled at Peking, answering the attack on Albania only;{5} the speakers after it name the CCP in attack, and the delegation has no further chance to speak.{6} Wu lauds "heroic Cuba", implicitly asks the Soviets to stiffen against U.S. imperialism, without naming the crisis, and calls for an end to the attacks on Albania and to "redouble our efforts to safeguard the unity of the socialist camp".{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 508 (Deng Xiaoping had told the delegation before it left that if there were no attacks on Albania or China it was to read the text settled at home, and to be ready, as at the Twenty-second Congress, to answer an attack on Albania; the text had no reply to attacks on China, which no one had foreseen; Wu calls this "a misstep" (失着)); [[w.luthi-sino-soviet-split]], 229 (Wu''s speech); [[w.luthi-sino-soviet-split]], 229; [[w.danhui-1959-1973]], 69 n.138. To check: [[w.survey-of-china-mainland-2]], no. 2860, 25–29 (cited by [[w.luthi-sino-soviet-split]], 229 n.77). See [[cal.1962-11-05.soviet-union]]. Names: Wu Xiuquan.'
     src:
       c: 790fcbab
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 508: 1'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 508: 3, 5, 6'
         - 'w.luthi-sino-soviet-split 229: 2'
-        - 'w.danhui-1959-1973 69 n.138: 1, 2'
+        - 'w.danhui-1959-1973 69 n.138: 3, 5, 6, 2'
+        - 'via w.danhui-1959-1973 69 n.138: 3'
+        - 'via w.danhui-1959-1973 70 n.141a: 6'
     tags: [polity:prc, name:wu-xiuquan, ok:fields-place, a:place:peking, a:polity:al, a:polity:cu, a:polity:ussr, a:polity:bg]
   - id: cal.1962-11-08.china
     when: Nov. 8
@@ -5975,14 +6001,27 @@ entries:
     date: '1962-11-08'
     thread: china-polemic
     also: [china-nuclear-diplomacy, china-moscow]
-    c: 'Kang Sheng: Khrushchev is truly a pragmatist whose words cannot be trusted; the push for nuclear nonproliferation is collusion between Khrushchev and the United States to stop China doing atomic research. He quotes Mao: the struggle with revisionism is a domestic issue as well as an international one.{1} A Marxist-Leninist left is forming and growing, China''s influence rising daily, Mao Zedong Thought becoming the banner of the world''s revolutionaries; the United States stands for imperialism, Khrushchev for revisionism, Mao for Marxism, and the east wind prevails. Mao has told them that the next 50 to 100 years bring great transformation and victory for world socialism, which many comrades advocating the three reconciliations fail to grasp.{2}'
+    c: 'Kang Sheng: Khrushchev is truly a pragmatist whose words cannot be trusted;{3} the push for nuclear nonproliferation is collusion between Khrushchev and the United States to stop China doing atomic research.{5} He quotes Mao: the struggle with revisionism is a domestic issue as well as an international one.{6} A Marxist-Leninist left is forming and growing, China''s influence rising daily, Mao Zedong Thought becoming the banner of the world''s revolutionaries; the United States stands for imperialism, Khrushchev for revisionism, Mao for Marxism, and the east wind prevails.{7} Mao has told them that the next 50 to 100 years bring great transformation and victory for world socialism, which many comrades advocating the three reconciliations fail to grasp.{8}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
     n: '[[w.danhui-1959-1973]], 65 n.111, 67 n.126, 75 n.172; [[w.danhui-1959-1973]], 61 n.83, 68 n.133. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Kang Sheng, Khrushchev, Mao Zedong.'
     src:
       c: c3cca72e
       rows:
-        - 'w.danhui-1959-1973 65 n.111, 67 n.126, 75 n.172: 1'
-        - 'w.danhui-1959-1973 61 n.83, 68 n.133: 2'
-    tags: [name:kang-sheng, name:khrushchev-nikita-s, name:mao-zedong, polity:prc, polity:ussr, polity:us]
+        - 'w.danhui-1959-1973 65 n.111, 67 n.126, 75 n.172: 3, 5, 6'
+        - 'w.danhui-1959-1973 61 n.83, 68 n.133: 7, 8'
+        - 'via w.danhui-1959-1973 67 n.126a: 3'
+        - 'via w.danhui-1959-1973 67 n.126b: 3'
+        - 'via w.danhui-1959-1973 65 n.111: 5'
+        - 'via w.danhui-1959-1973 75 n.172: 6'
+        - 'via w.danhui-1959-1973 61 n.83: 7'
+        - 'via w.danhui-1959-1973 68 n.133: 8'
+    tags: [name:kang-sheng, name:khrushchev-nikita-s, name:mao-zedong, polity:prc, polity:ussr, polity:us, a:polity:us, a:polity:prc]
     aliases: [cal.1962-11-08.china-leadership-10]
   - id: cal.1962-11-09.intelligence
     when: Nov. 9
@@ -8802,9 +8841,14 @@ entries:
     place: peking
     thread: china-foreign
     also: [china-moscow]
-    c: 'Chen Yi to a foreign-affairs work conference: only Chairman Mao can develop Marxism-Leninism, which China''s revolution fully proves and the revisionists cannot match; the center of world revolution has moved to China; the world''s struggle with revisionism is to be guided by Mao Zedong Thought as well as Marxism.'
+    c: 'Chen Yi to a foreign-affairs work conference: only Chairman Mao can develop Marxism-Leninism, which China''s revolution fully proves and the revisionists cannot match; the center of world revolution has moved to China;{1} the world''s struggle with revisionism is to be guided by Mao Zedong Thought as well as Marxism.{2}'
     n: '[[w.danhui-1959-1973]], 74 n.169, 79 n.192. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Chen Yi, Mao Zedong.'
-    tags: [name:chen-yi, name:mao-zedong, polity:prc, polity:ussr, ok:polity-tag]
+    src:
+      c: 5829fcdd
+      rows:
+        - 'w.danhui-1959-1973 74 n.169, 79 n.192: 1, 2'
+        - 'via w.danhui-1959-1973 79 n.192: 1'
+    tags: [name:chen-yi, name:mao-zedong, polity:prc, polity:ussr, ok:polity-tag, a:polity:prc]
   - id: cal.1962-11-14.opinion
     when: Nov. 14
     date: '1962-11-14'
@@ -8909,6 +8953,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 511: 1'
         - 'w.danhui-1959-1973 67 n.127: 2'
         - 'w.danhui-1959-1973 67 n.127: 1, 2'
+        - 'via w.danhui-1959-1973 67 n.127: 2'
     tags: [polity:prc, polity:in, a:polity:in]
   - id: cal.1962-11-14.south-asia
     when: Nov. 14
@@ -12518,17 +12563,21 @@ entries:
     date: '1962-11-20'
     thread: hungary
     also: [soviet-union, china-leadership, comecon]
-    c: The Hungarian Socialist Workers' Party's Eighth Congress opens. From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{1} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    c: The Hungarian Socialist Workers' Party's Eighth Congress opens.{3} From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{4} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 508–09 (the Hungarian congress "from Nov. 20"; Peking had told the delegation beforehand, after the Bulgarian congress, to be ready to answer attacks on China as well as on Albania; the delegation set down to speak the next day); [[w.mao-zedong-zhuan]], V, ch. 71 (the Hungarian Socialist Workers'' Party''s Eighth Congress, its attacks on the CCP louder). [[w.qian-xiangli-lishi-de-bianju]], 339 (Hungarian congress Nov. 20–24; the delegates attacking Albania rise to thirty; six name the CCP; the Mexican delegate''s words); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.luthi-sino-soviet-split]], 230 (the congress); [[w.luthi-sino-soviet-split]], 230; [[w.danhui-1959-1973]], 69 n.138. To check: *Pravda*, Nov. 21, 1962, 6–7; *Pravda*, Nov. 22, 6 (cited by [[w.luthi-sino-soviet-split]], 230 n.80, n.81). See [[cal.1962-11-08.soviet-union]]. Names: Kádár, Kuusinen.'
     src:
       c: 8653a79c
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 1'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 3, 4'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
         - 'w.qian-xiangli-lishi-de-bianju 339: ?'
         - 'w.qian-xiangli-lishi-de-bianju 7: ?'
         - 'w.luthi-sino-soviet-split 230: 2'
-        - 'w.danhui-1959-1973 69 n.138: 1, 2'
+        - 'w.danhui-1959-1973 69 n.138: 3, 4, 2'
+        - 'via w.danhui-1959-1973 69 n.137: 3'
     tags: [polity:prc, name:kadar-janos, name:kuusinen-otto-v, a:polity:prc, a:polity:al, a:polity:bg]
   - id: cal.1962-11-20.china-leadership-2
     when: Nov. 20
@@ -14485,8 +14534,14 @@ entries:
     also: [soviet-union, comecon, hungary]
     follows:
       - cal.1962-11-24.china-leadership
-    c: 'Budapest. A telegram arrives in the lunch interval, with instructions to use the closing reception to rebut critics on three points: that the worsening of relations between the CPSU and the CCP and the Albanians is attributable to Moscow, that the anti-China chorus is directed by the CPSU, and that party congresses should promote unity, not split. It includes an official Chinese statement to be read out.'
+    c: 'Budapest.{1} A telegram arrives in the lunch interval, with instructions to use the closing reception to rebut critics on three points: that the worsening of relations between the CPSU and the CCP and the Albanians is attributable to Moscow, that the anti-China chorus is directed by the CPSU, and that party congresses should promote unity, not split.{2} It includes an official Chinese statement to be read out.{3}'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 319–20 ("a telegram arrived in the lunch interval"); [[w.danhui-1959-1973]], 69 n.138. Made public: 1991. To check: [[w.xiuquan-huiyi-yu-huainian]], 349–52 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.119). Check: the hour of the telegram, and the day it was sent from Peking; the calendar''s entry for the Peking meeting on the delegation''s cable ([[cal.1962-11.china-leadership]]) is dated after Nov. 21. See [[cal.1962-11-24.china-leadership]]. Names: Wu Xiuquan.'
+    src:
+      c: 9386fce5
+      rows:
+        - 'w.macfarquhar-origins-of-the-cultural III, 319–20: all'
+        - 'w.danhui-1959-1973 69 n.138: 1, 2, 3'
+        - 'via w.danhui-1959-1973 69 n.138: 2'
     tags: [polity:prc, polity:hu, vis:only:prc, name:wu-xiuquan, a:place:budapest, a:place:moscow]
     time_range:
       - 1962-11-24T11:00Z
@@ -18995,6 +19050,11 @@ entries:
     also: [china-moscow]
     c: By Khrushchev's later account, the Chinese make noise publicly and tell Castro in private not to trust the imperialists to keep their promises, exploiting the crisis to discredit the Soviets with the Cubans.
     n: '[[w.danhui-1959-1973]], 64 n.103. Names: Khrushchev, Castro.'
+    src:
+      c: 3c7ad4b6
+      rows:
+        - 'w.danhui-1959-1973 64 n.103: all'
+        - 'via w.danhui-1959-1973 64 n.104: all'
     tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:prc, polity:cu, polity:ussr]
   - id: cal.1962-11.china-army
     when: Nov.
@@ -19002,22 +19062,41 @@ entries:
     thread: china-army
     c: China buys 12 MiG-21s from the Soviet Union.
     n: '[[w.danhui-1959-1973]], 66 n.120.'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: d1cbea66
+      rows:
+        - 'w.danhui-1959-1973 66 n.120: all'
+        - 'via w.danhui-1959-1973 66 n.121a: all'
+    tags: [polity:prc, polity:ussr, a:polity:prc, a:polity:ussr]
   - id: cal.1962-11.china-foreign
     when: Nov.
     date: 1962-11
     place: peking
     thread: china-foreign
     also: [china-moscow, china-mao-foreign]
-    c: 'The Sixth National Foreign Affairs Work Conference: contest the revisionists for leadership in the international struggle, concentrating on anti-U.S. imperialism and help to national liberation movements; divide the world into imperialism, revisionism and Marxism-Leninism with Mao as leader of world revolution; aid leftist parties, strengthen work in Asia, Africa and Latin America and make Peking the center of international activity. The Twenty-second Congress program is a full manifestation of revisionism, not to be the movement''s.{1} Called on the Tenth Plenum''s instruction, it sets party and government to spread Mao Zedong Thought abroad and to cooperate with socialist and capitalist states only in economy and science.{2}'
+    c: 'The Sixth National Foreign Affairs Work Conference: contest the revisionists for leadership in the international struggle, concentrating on anti-U.S. imperialism and help to national liberation movements;{3} divide the world into imperialism, revisionism and Marxism-Leninism with Mao as leader of world revolution;{5} aid leftist parties, strengthen work in Asia, Africa and Latin America and make Peking the center of international activity.{7} The Twenty-second Congress program is a full manifestation of revisionism, not to be the movement''s.{8} Called on the Tenth Plenum''s instruction, it sets party and government to spread Mao Zedong Thought abroad and to cooperate with socialist and capitalist states only in economy and science.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[[w.danhui-1959-1973]], 74, 75 n.170, 75 n.171, 75 n.173, 75 n.174; [[w.luthi-sino-soviet-split]], 222; [[w.danhui-1959-1973]], 214. Made public: [[w.luthi-sino-soviet-split]], 222 (2008), the instruction and the turn to Asia, Africa and Latin America; 2018 ([[w.danhui-1959-1973]]). To check: "Communication of the Main Points of the 6th All-Country Foreign Affairs Conference," Jiangsu Sheng Dang''anguan [Jiangsu Provincial Archive] (JSSDAG) 3124, zhang 145, 2–13 (cited by [[w.luthi-sino-soviet-split]], 222 n.23). Names: Mao Zedong. Check: the day.'
     src:
       c: ad1dd233
       rows:
-        - 'w.danhui-1959-1973 74, 75 n.170, 75 n.171, 75 n.173, 75 n.174: 1'
+        - 'w.danhui-1959-1973 74, 75 n.170, 75 n.171, 75 n.173, 75 n.174: 3, 5, 7, 8'
         - 'w.luthi-sino-soviet-split 222: 2'
-        - 'w.danhui-1959-1973 214: 1, 2'
-    tags: [name:mao-zedong, polity:prc, polity:ussr, ok:polity-tag, a:polity:prc]
+        - 'w.danhui-1959-1973 214: 3, 5, 7, 8, 2'
+        - 'via w.danhui-1959-1973 75 n.170: 3'
+        - 'via w.danhui-1959-1973 75 n.171: 5'
+        - 'via w.danhui-1959-1973 75 n.173a: 7'
+        - 'via w.danhui-1959-1973 75 n.173b: 7'
+        - 'via w.danhui-1959-1973 75 n.174a: 8'
+        - 'via w.danhui-1959-1973 75 n.174b: 8'
+        - 'via w.danhui-1959-1973 75 n.174c: 8'
+    tags: [name:mao-zedong, polity:prc, polity:ussr, ok:polity-tag, a:place:peking]
     aliases: [cal.1962.china-foreign-4]
   - id: cal.1962-11.china-foreign-2
     when: Nov.
@@ -19026,9 +19105,17 @@ entries:
     thread: china-foreign
     also: [china-moscow]
     part_of: cal.1962-11.china-foreign
-    c: 'The conference takes up struggle and initiative in place of the 24-word guiding principles of 1960 for unity: revolutionary, Marxist dual tactics against reactionary and revisionist ones, and no fear of relations with the Soviet Union moving to the edge of a precipice. Chinese internal papers call the Soviet Union a "bad brother and revisionist brother", Khrushchev a traitor and mouthpiece of the bourgeoisie.'
+    c: 'The conference takes up struggle and initiative in place of the 24-word guiding principles of 1960 for unity: revolutionary, Marxist dual tactics against reactionary and revisionist ones, and no fear of relations with the Soviet Union moving to the edge of a precipice.{1} Chinese internal papers call the Soviet Union a "bad brother and revisionist brother", Khrushchev a traitor and mouthpiece of the bourgeoisie.{2}'
     n: '[[w.danhui-1959-1973]], 67, 68 n.130, 68 n.131, 68 n.132. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, polity:prc, polity:ussr]
+    src:
+      c: aef007e2
+      rows:
+        - 'w.danhui-1959-1973 67, 68 n.130, 68 n.131, 68 n.132: 1, 2'
+        - 'via w.danhui-1959-1973 68 n.130a: 2'
+        - 'via w.danhui-1959-1973 68 n.130b: 2'
+        - 'via w.danhui-1959-1973 68 n.130c: 2'
+        - 'via w.danhui-1959-1973 68 n.130d: 2'
+    tags: [name:khrushchev-nikita-s, polity:prc, polity:ussr, a:polity:ussr]
   - id: cal.1962-11-30.china-mao-foreign
     when: Nov. 30
     date: '1962-11-30'
@@ -19038,4 +19125,9 @@ entries:
     part_of: cal.1962-11-30.china-leadership-2
     c: Mao, on the united front and mobilizing the peasants, tells the Indonesian delegation that whoever can resolve the peasant issue will win and the capitalists cannot, and urges it "to struggle continuously! To overcome all difficulties! To be successful in revolution!"; they pledge to live up to his expectations.
     n: '[[w.danhui-1959-1973]], 166, 166 n.184. Made public: [[w.danhui-1959-1973]], 166 (2018). To check: Minutes of Mao''s talk with the delegation under Jusuf Adjitorop, Nov. 30, 1962 (cited by [[w.danhui-1959-1973]], 166 n.184). Names: Mao.'
-    tags: [name:mao-zedong]
+    src:
+      c: abaff3c5
+      rows:
+        - 'w.danhui-1959-1973 166, 166 n.184: all'
+        - 'via w.danhui-1959-1973 166 n.184: all'
+    tags: [name:mao-zedong, a:polity:id]

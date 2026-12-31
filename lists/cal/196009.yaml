@@ -22045,7 +22045,13 @@ entries:
     part_of: cal.1960-09-17.soviet-union
     c: Suslov notes that the Bucharest conference was called to reverse the result of the Peking trade-union meeting.
     n: '[[w.danhui-1959-1973]], 20. Made public: [[w.danhui-1959-1973]] (2018). Names: Suslov. Check: the day; Li and Xia cite Yang Shangkun''s diary, I, 544–45.'
-    tags: [name:suslov-mikhail-a, ok:fields-place]
+    src:
+      c: 73b7f96b
+      rows:
+        - 'w.danhui-1959-1973 20: all'
+        - 'via w.danhui-1959-1973 20 n.104a: all'
+        - 'via w.danhui-1959-1973 20 n.104c: all'
+    tags: [name:suslov-mikhail-a, ok:fields-place, a:place:bucharest, a:place:peking]
   - id: cal.1960-09-17.korea
     when: Sept. 17
     date: '1960-09-17'
@@ -22054,6 +22060,12 @@ entries:
     also: [soviet-union, china-foreign]
     c: The Chinese Embassy in Moscow reports that the Soviet Union has agreed to cancel North Korea's military debt incurred in the Korean War, 700 million rubles in all, news that further upsets the Chinese leaders.
     n: '[[w.danhui-1959-1973]], 146, 146 n.72. Made public: [[w.danhui-1959-1973]], 146 (2018). To check: CFMA, 109-02090-02, 35 (cited by [[w.danhui-1959-1973]], 146 n.72). Check: the sum; the August agreement is given as 760 million rubles of military loans ([[cal.1960-08.korea]]).'
+    src:
+      c: 32a7f789
+      rows:
+        - 'w.danhui-1959-1973 146, 146 n.72: all'
+        - 'via w.danhui-1959-1973 146 n.72: all'
+    tags: [a:place:moscow, a:polity:ussr, a:polity:dprk, a:polity:prc]
   - id: cal.1960-09-18.elections-1960-kennedy
     when: Sept. 18
     date: '1960-09-18'
@@ -22856,7 +22868,7 @@ entries:
     part_of: cal.1960-09-19.soviet-union
     c: Gennady Vasiliev of *Pravda* files his report of Khrushchev's arrival in New York before it happens, a bright morning and happy crowds; the sunshine is cut before publication, the crowds stay.
     n: '[[w.taubman-khrushchev]], 474. Names: Vasiliev.'
-    tags: [name:gennady-vasiliev, ok:fields-time, a:place:new-york-city, a:polity:ussr]
+    tags: [name:gennady-vasiliev, ok:fields-time, a:place:new-york-city]
   - id: cal.1960-09-19.soviet-union-6
     when: Sept. 19–20
     date: '1960-09-19'
@@ -23045,7 +23057,7 @@ entries:
     src:
       c: d21620b0
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 350: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 350: all'
         - 'w.danhui-1959-1973 146: 1'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:li-xiannian, name:ji-pengfei, vis:only:prc, name:kong-yuan, name:lei-renmin]
   - id: cal.1960-09-19.china-leadership-4
@@ -26937,6 +26949,8 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 60: ?'
         - 'w.kang-sheng-nianpu 281: 2'
         - 'w.danhui-1959-1973 27: 3'
+        - 'via w.danhui-1959-1973 27 n.145a: 3'
+        - 'via w.danhui-1959-1973 27 n.145b: 3'
     tags: [polity:prc, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:kang-sheng, a:place:moscow]
     time_zone: Europe/Moscow
   - id: cal.1960-09-22.china-leadership-2
@@ -27938,6 +27952,8 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1783: ?'
         - 'w.kang-sheng-nianpu 281: 6, 5, 7'
         - 'w.danhui-1959-1973 26: 8'
+        - 'via w.danhui-1959-1973 27 n.145a: 8'
+        - 'via w.danhui-1959-1973 27 n.145b: 8'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:peng-zhen, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yi, name:li-fuchun, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:moscow, a:place:bucharest, a:polity:prc]
     variants:
       - unit: '2'
@@ -40435,7 +40451,7 @@ entries:
     thread: european-community
     c: Faure, former French state secretary, presents his report for the European Parliament's political committee with concrete proposals for merging the executives of the EEC, Euratom and the ECSC.
     n: '[[w.akten-zur-auswartigen-politik]], no. 407, 1756 and n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: European Parliament, session documents 1960–61, doc. 84 (cited there). Names: Faure.'
-    tags: [name:faure-maurice, a:polity:fr]
+    tags: [name:faure-maurice]
   - id: cal.1960.elections-1960-nixon-11
     when: Sept.–Oct.
     date: 1960-09
@@ -40515,3 +40531,4 @@ entries:
     also: [soviet-union]
     c: 'A North Korean delegation in Moscow to negotiate a trade agreement makes little headway, the Chinese Embassy''s commercial office in Moscow reports: North Korea will not take a loan to cover an unfavorable balance, the Soviet side will not let it export fewer raw materials and import more machinery, and will sign for five years, not the seven Korea wants.'
     n: '[[w.danhui-1959-1973]], 147–48, 148 n.82. Made public: [[w.danhui-1959-1973]], 147–48 (2018). To check: CFMA, 109-02090-02, 36–37 (cited by [[w.danhui-1959-1973]], 148 n.82). Check: the year; the book dates the delegation "in September" after the 1960 aid.'
+    tags: [a:place:moscow, a:polity:dprk, a:polity:prc]

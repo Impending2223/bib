@@ -106,9 +106,15 @@ entries:
     place: peking
     thread: china
     also: [soviet-union, elections-1972]
-    c: 'Nixon opens his first meeting with Zhou Enlai 周恩来 by promising that Kissinger will brief the Chinese on sensitive information and after the U.S. talks with Moscow. His notes: maintain the balance of power, restrain Soviet expansion where American interests are involved, reduce tension with them, not make China irritated, make no deal not offered to China, inform China of all deals.'
+    c: 'Nixon opens his first meeting with Zhou Enlai 周恩来 by promising that Kissinger will brief the Chinese on sensitive information and after the U.S. talks with Moscow.{1} His notes: maintain the balance of power, restrain Soviet expansion where American interests are involved, reduce tension with them, not make China irritated, make no deal not offered to China, inform China of all deals.{2}'
     n: '[[w.danhui-1959-1973]], 258. Made public: [[w.danhui-1959-1973]], 258 (2018). Names: Nixon, Zhou Enlai, Kissinger.'
-    tags: [polity:us, polity:prc, polity:ussr, name:nixon-richard-m, name:zhou-enlai, name:kissinger-henry-a]
+    src:
+      c: 007118e7
+      rows:
+        - 'w.danhui-1959-1973 258: 1, 2'
+        - 'via w.danhui-1959-1973 258 n.134: 1'
+        - 'via w.danhui-1959-1973 258 n.136: 2'
+    tags: [polity:us, polity:prc, polity:ussr, name:nixon-richard-m, name:zhou-enlai, name:kissinger-henry-a, a:place:moscow, a:polity:prc]
   - id: cal.1972-02-23.china
     when: Feb. 23, 9:35 a.m.–12:34 p.m.
     date: '1972-02-23'
@@ -117,7 +123,12 @@ entries:
     also: [soviet-union, elections-1972]
     c: Kissinger tells Vice Foreign Minister Qiao Guanhua 乔冠华, Marshal Ye Jianying 叶剑英 attending, about Soviet military deployments against China and the state of negotiations between Washington and Moscow.
     n: '[[w.danhui-1959-1973]], 258. Made public: [[w.danhui-1959-1973]], 258 (2018). Names: Kissinger, Qiao Guanhua, Ye Jianying.'
-    tags: [polity:us, polity:prc, polity:ussr, name:kissinger-henry-a, name:qiao-guanhua, name:ye-jianying]
+    src:
+      c: abb7683d
+      rows:
+        - 'w.danhui-1959-1973 258: all'
+        - 'via w.danhui-1959-1973 258 n.135: all'
+    tags: [polity:us, polity:prc, polity:ussr, name:kissinger-henry-a, name:qiao-guanhua, name:ye-jianying, a:polity:prc, a:place:washington, a:place:moscow]
     time_range:
       - 1972-02-23T01:35Z
       - 1972-02-23T04:34Z
@@ -128,9 +139,15 @@ entries:
     place: peking
     thread: china
     also: [soviet-union, elections-1972]
-    c: 'Nixon and Kissinger try to prepare China for Soviet-American arms control and to ease fear of collusion: the United States would, within limits, stop Soviet expansion and offer China what it gives the Soviets. Zhou Enlai 周恩来 states four points: China will not provoke Russia; it will fight back against invasion, means what it says, and will fight back against Soviet air attacks. Nixon: war between them is not in the U.S. interest and could not be contained.'
+    c: 'Nixon and Kissinger try to prepare China for Soviet-American arms control and to ease fear of collusion: the United States would, within limits, stop Soviet expansion and offer China what it gives the Soviets.{1} Zhou Enlai 周恩来 states four points: China will not provoke Russia; it will fight back against invasion, means what it says, and will fight back against Soviet air attacks. Nixon: war between them is not in the U.S. interest and could not be contained.{2}'
     n: '[[w.danhui-1959-1973]], 259 (the talks of Feb. 23: 259 n.138). Made public: [[w.danhui-1959-1973]], 259 (2018). Names: Nixon, Kissinger, Zhou Enlai.'
-    tags: [polity:us, polity:prc, polity:ussr, name:nixon-richard-m, name:kissinger-henry-a, name:zhou-enlai]
+    src:
+      c: 70ea534d
+      rows:
+        - 'w.danhui-1959-1973 259: ?'
+        - 'via w.danhui-1959-1973 259 n.138: 1'
+        - 'via w.danhui-1959-1973 259 n.139: 2'
+    tags: [polity:us, polity:prc, polity:ussr, name:nixon-richard-m, name:kissinger-henry-a, name:zhou-enlai, a:polity:prc, a:polity:us, a:polity:ussr]
   - id: cal.1972-02-24.elections-1972
     when: Feb. 24
     date: '1972-02-24'
@@ -170,7 +187,7 @@ entries:
         - 'w.danhui-1959-1973 259: 3'
     gloss:
       - By Carter (1995), the visit had been an unqualified success ([[w.carter-politics-of-rage-1995]], 429).
-    tags: [name:nixon-richard-m, name:zhou-enlai, name:mao-zedong, a:polity:prc, polity:us, polity:prc, polity:ussr]
+    tags: [name:nixon-richard-m, name:zhou-enlai, name:mao-zedong, polity:us, polity:prc, polity:ussr, a:polity:prc, a:polity:us, a:polity:ussr]
     aliases: [cal.1972-02.china-3]
   - id: cal.1972-02-24.intelligence
     when: Feb. 24
@@ -212,4 +229,9 @@ entries:
     also: [soviet-union, elections-1972]
     c: Kissinger advises Nixon, for the China talks, to draw a clear picture of Soviet encirclement of China, say the United States would try to divert Soviet pressure, not mention China's needing protection, and assure that Washington takes no side in the Sino-Soviet dispute and China has no veto on dealings with Moscow.
     n: '[[w.danhui-1959-1973]], 258–59. Made public: [[w.danhui-1959-1973]], 258–59 (2018). Names: Kissinger, Nixon.'
-    tags: [polity:us, polity:prc, polity:ussr, name:kissinger-henry-a, name:nixon-richard-m, ok:fields-place]
+    src:
+      c: 4cbf69fb
+      rows:
+        - 'w.danhui-1959-1973 258–59: all'
+        - 'via w.danhui-1959-1973 259 n.137: all'
+    tags: [polity:us, polity:prc, polity:ussr, name:kissinger-henry-a, name:nixon-richard-m, ok:fields-place, a:polity:prc, a:polity:us, a:place:washington, a:place:moscow]

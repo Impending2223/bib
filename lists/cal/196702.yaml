@@ -1149,7 +1149,13 @@ entries:
     also: [soviet-union, china-red-guards]
     c: China's Foreign Ministry tells the Soviet embassy that its staff may from that moment not leave the compound, or their safety cannot be guaranteed. The Soviet leadership decides to evacuate non-essential staff and dependents, who suffer a terrible ordeal from Red Guards on the way to the airport.
     n: '[[w.danhui-1959-1973]], 241.'
-    tags: [polity:prc, polity:ussr]
+    src:
+      c: e808e924
+      rows:
+        - 'w.danhui-1959-1973 241: all'
+        - 'via w.danhui-1959-1973 241 n.40a: all'
+        - 'via w.danhui-1959-1973 241 n.40b: all'
+    tags: [polity:prc, polity:ussr, a:polity:prc]
   - id: cal.1967-02-03.robert-kennedy
     when: Feb. 3
     date: '1967-02-03'
@@ -1831,7 +1837,7 @@ entries:
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 272 n.54: 1'
         - 'w.danhui-1959-1973 241: 2'
-    tags: [polity:ussr, vis:only:ussr, ok:fields-place, a:place:peking]
+    tags: [polity:ussr, vis:only:ussr, ok:fields-place, a:place:peking, a:polity:mn]
   - id: cal.1967-02-05.opinion
     when: Feb. 5
     date: '1967-02-05'
@@ -1982,7 +1988,7 @@ entries:
     also: [soviet-union]
     c: 'Chen Yi 陈毅 tells Red Guard representatives from Xi''an that the Soviet issue may develop further: perhaps diplomatic relations will be broken off, perhaps there will be war, and Xi''an, the Northeast and Inner Mongolia will be the forward posts.'
     n: '[[w.danhui-1959-1973]], 241. Made public: [[w.danhui-1959-1973]], 241 (2018). Names: Chen Yi. Check: whether the thread is Zhou''s or Chen''s foreign affairs.'
-    tags: [polity:prc, polity:ussr, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ussr, name:chen-yi, ok:fields-place, a:place:xian, a:place:inner-mongolia]
   - id: cal.1967-02-06.crime-and-hijacking
     when: Feb. 6
     date: '1967-02-06'
@@ -2559,7 +2565,7 @@ entries:
     also: [china-moscow]
     c: Razdukhov telegraphs Moscow from Peking an important note of the Chinese Foreign Ministry.
     n: '[[w.danhui-1959-1973]], 241 n.40. Made public: [[w.danhui-1959-1973]], 241 (2018).'
-    tags: [polity:prc, polity:ussr]
+    tags: [polity:prc, polity:ussr, a:place:moscow, a:place:peking]
   - id: cal.1967-02-07.soviet-union-consular
     when: Feb. 7
     date: '1967-02-07'
@@ -12915,7 +12921,7 @@ entries:
     also: [china-moscow]
     c: The Soviet embassy in China compiles materials on the anti-Soviet campaign there in January and February.
     n: '[[w.danhui-1959-1973]], 241 n.41. Made public: [[w.danhui-1959-1973]], 241 (2018).'
-    tags: [polity:prc, polity:ussr]
+    tags: [polity:prc, polity:ussr, a:polity:prc]
   - id: cal.1967-02-26.opinion
     when: Feb. 26
     date: '1967-02-26'
@@ -14597,7 +14603,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [soviet-union, china-foreign]
-    c: Peking. Red Guards besiege the Soviet embassy.{1} From the evening of Jan. 26 to Feb. 11 about a million people demonstrate before the embassy, Red Guards demanding that the diplomats come out, bow their heads and admit their fault, with strong public support from the Chinese government and leaders; its telephone to the Foreign Ministry is cut and entry and exit blocked.{2}
+    c: Peking. Red Guards besiege the Soviet embassy.{1} From the evening of Jan. 26 to Feb. 11 about a million people demonstrate before the embassy, Red Guards demanding that the diplomats come out, bow their heads and admit their fault, with strong public support from the Chinese government and leaders;{3} its telephone to the Foreign Ministry is cut and entry and exit blocked.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.macfarquhar-maos-last-revolution]], 223; [[w.dikotter-cultural-revolution]], 157 n.24 (earlier that year crowds of Red Guards blockade the Soviet embassy, trapping 170 Russians inside; diplomats bringing supplies insulted and spat upon; the Russians fill their swimming pool against a cut in the water; bonfires at night and Soviet leaders lynched in effigy); [[w.danhui-1959-1973]], 240–41. To check: "Quarterly Chronicle and Documentation," *China Quarterly*, no. 30 (1967), 240–49 (cited by [[w.macfarquhar-maos-last-revolution]], 223 n.12a); "Quarterly Chronicle and Documentation," *China Quarterly*, no. 31 (1967), 212–23 (cited by [[w.macfarquhar-maos-last-revolution]], 223 n.12b); "Quarterly Chronicle and Documentation," *China Quarterly*, no. 32 (1967), 221–27 (cited by [[w.macfarquhar-maos-last-revolution]], 223 n.12c); [[w.barnouin-chinese-foreign-policy-during]] (cited by [[w.macfarquhar-maos-last-revolution]], 223 n.12d); [[w.gurtov-foreign-ministry-and-foreign]], 313–66 (cited by [[w.macfarquhar-maos-last-revolution]], 223 n.12e); "Communists: Closer to a Final Split," *Time*, Feb. 17, 1967, 34 (cited by [[w.dikotter-cultural-revolution]], 157 n.24). Check: the days; the book (223) gives February 1967.'
     src:
       c: 699741e0
@@ -14605,7 +14614,12 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 223: 1'
         - 'via w.dikotter-cultural-revolution 157 n.24: ?'
         - 'w.dikotter-cultural-revolution 157 n.24: 1'
-        - 'w.danhui-1959-1973 240–41: 2'
+        - 'w.danhui-1959-1973 240–41: 3, 4'
+        - 'via w.danhui-1959-1973 240 n.38: 3'
+        - 'via w.danhui-1959-1973 240 n.39a: 4'
+        - 'via w.danhui-1959-1973 240 n.39b: 4'
+        - 'via w.danhui-1959-1973 240 n.39c: 4'
+        - 'via w.danhui-1959-1973 240 n.39e: 4'
     tags: [polity:prc, polity:ussr, a:place:peking]
   - id: cal.1967-02.china-leadership-20
     when: Feb.
@@ -15411,7 +15425,7 @@ entries:
     also: [mongolia, china-border-war]
     c: With the threat of war with China grown, Moscow decides to station in Mongolia what becomes the 39th Army.
     n: '[[w.danhui-1959-1973]], 94 n.6 (quoting Radchenko). Made public: [[w.danhui-1959-1973]], 121 (2018). Check: the day.'
-    tags: [polity:ussr]
+    tags: [polity:ussr, a:polity:prc, a:place:moscow, a:polity:mn]
   - id: cal.1967-02-28.vietnam-hanoi-2
     when: Feb. 28
     date: '1967-02-28'
@@ -15419,7 +15433,12 @@ entries:
     also: [china-foreign, soviet-union]
     c: Vietnam declares again that China has carried all aid materials from the Soviet Union and other states "properly and according to schedule."
     n: '[[w.danhui-1959-1973]], 209.'
-    tags: [polity:drv, polity:prc, polity:ussr, ok:fields-place]
+    src:
+      c: 3eba9916
+      rows:
+        - 'w.danhui-1959-1973 209: all'
+        - 'via w.danhui-1959-1973 209 n.84: all'
+    tags: [polity:drv, polity:prc, polity:ussr, ok:fields-place, a:polity:prc, a:polity:ussr]
   - id: cal.1967-02.soviet-union-ideology
     when: Feb., and after
     date: 1967-02
@@ -15427,4 +15446,9 @@ entries:
     also: [press-world]
     c: Pravda begins a series of articles attacking Mao 毛泽东 and his policy vehemently, as the propaganda battle goes on more intensely than before the embassy siege.
     n: '[[w.danhui-1959-1973]], 241. Names: Mao Zedong.'
+    src:
+      c: b0d85ca7
+      rows:
+        - 'w.danhui-1959-1973 241: all'
+        - 'via w.danhui-1959-1973 241 n.45: all'
     tags: [polity:ussr, polity:prc, name:mao-zedong]

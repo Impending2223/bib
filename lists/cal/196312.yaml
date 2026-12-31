@@ -12945,7 +12945,12 @@ entries:
     also: [soviet-union, china-polemic]
     c: At the second plenum Aidit, without naming Khrushchev, criticizes praising the leaders of American imperialism to beautify it, says only the imperialists' elimination can bring communist society, criticizes the CPSU program as subjective and weakening the world revolution, and calls the party Marxist-Leninist, formally standing with China against Khrushchev's revisionism.
     n: '[[w.danhui-1959-1973]], 169, 169 nn.204, 205. Names: Aidit, Khrushchev.'
-    tags: [name:aidit-dipa-nusantara, name:khrushchev-nikita-s]
+    src:
+      c: 22ad9839
+      rows:
+        - 'w.danhui-1959-1973 169, 169 nn.204, 205: all'
+        - 'via w.danhui-1959-1973 169 n.205: all'
+    tags: [name:aidit-dipa-nusantara, name:khrushchev-nikita-s, a:polity:prc]
   - id: cal.1963-12-24.foreign-aid
     when: Dec. 24
     date: '1963-12-24'
@@ -17417,9 +17422,15 @@ entries:
     date: 1963-12
     thread: china
     also: [china-border-war]
-    c: The Xinjiang People's Council issues regulations on forbidden border areas; from autumn 1963 to spring 1964 Ili marks out forbidden border areas, border administrative counties and border districts, and foreign-affairs work there turns to war preparedness, anti-revisionism and helping the Soviet people onto the revolutionary road.
+    c: The Xinjiang People's Council issues regulations on forbidden border areas;{1} from autumn 1963 to spring 1964 Ili marks out forbidden border areas, border administrative counties and border districts, and foreign-affairs work there turns to war preparedness, anti-revisionism and helping the Soviet people onto the revolutionary road.{2}
     n: '[[w.danhui-1959-1973]], 58 n.67, 58 n.68. Check: the month; Li and Xia say the end of the year.'
-    tags: [polity:prc]
+    src:
+      c: 24d2dcc9
+      rows:
+        - 'w.danhui-1959-1973 58 n.67, 58 n.68: 1, 2'
+        - 'via w.danhui-1959-1973 58 n.67a: 1'
+        - 'via w.danhui-1959-1973 58 n.67b: 1'
+    tags: [polity:prc, a:place:xinjiang, a:polity:ussr]
   - id: cal.1963-12.mongolia
     when: Dec.
     date: 1963-12
@@ -17427,15 +17438,25 @@ entries:
     also: [china-polemic]
     c: The Mongolian People's Revolutionary Party's Central Committee, at its fifth plenum, resolves on the Chinese leadership's splitting of the international communist movement and on the Mongolian party's position. Anti-China propaganda in Mongolia reaches a new peak.
     n: '[[w.danhui-1959-1973]], 95. Check: the day.'
-    tags: [polity:mn]
+    src:
+      c: 37bbe22b
+      rows:
+        - 'w.danhui-1959-1973 95: all'
+        - 'via w.danhui-1959-1973 95 n.11: all'
+    tags: [polity:mn, a:polity:mn, a:polity:prc]
   - id: cal.1963-12.vietnam-diplomacy
     when: Dec.
     date: 1963-12
     thread: vietnam-diplomacy
     also: [vietnam-hanoi, soviet-union, china-polemic]
-    c: The CPSU writes to the Vietnam Workers' Party during the Ninth Plenum to press Hanoi to keep its "neutrality"; the Vietnamese hold they will not do so merely for Soviet aid, their goals being Marxism-Leninism and the revolution, and that if the imperialists attack the North, other fraternal parties, not the CPSU, will come to its aid. After the plenum the party ends its fence-riding.
+    c: The CPSU writes to the Vietnam Workers' Party during the Ninth Plenum to press Hanoi to keep its "neutrality"; the Vietnamese hold they will not do so merely for Soviet aid, their goals being Marxism-Leninism and the revolution, and that if the imperialists attack the North, other fraternal parties, not the CPSU, will come to its aid.{1} After the plenum the party ends its fence-riding.{2}
     n: '[[w.danhui-1959-1973]], 136, 136 n.23. Made public: [[w.danhui-1959-1973]], 136 (2018). To check: Chinese Embassy in Vietnam to the Foreign Ministry and Liaison Department, Nguyen Tho Chan''s remarks, Jan. 5, 1964, CFMA, 109-03480-01 (cited by [[w.danhui-1959-1973]], 136 n.23).'
-    tags: [polity:ussr, polity:drv, ok:fields-place]
+    src:
+      c: e54eadde
+      rows:
+        - 'w.danhui-1959-1973 136, 136 n.23: 1, 2'
+        - 'via w.danhui-1959-1973 136 n.23: 1'
+    tags: [polity:ussr, polity:drv, ok:fields-place, a:place:hanoi]
   - id: cal.1963-12.china-army
     when: Dec.
     date: 1963-12
@@ -17443,16 +17464,27 @@ entries:
     also: [vietnam-diplomacy]
     c: The Chinese send a military reconnaissance team under Li Tianyou, deputy chief of the general staff, to inspect strategic areas in North Vietnam. Soviet arms aid to Vietnam, given as early as 1953, remains negligible before 1965.
     n: '[[w.danhui-1959-1973]], 136, 136 n.24. Made public: [[w.danhui-1959-1973]], 136 (2018). To check: Li Tianyou huazhuan, 246–47; Liu Tianye, Li Tianyou jiangjun zhuan, 381–82 (cited by [[w.danhui-1959-1973]], 136 n.24). Names: Li Tianyou. Check: the day.'
-    tags: [polity:prc, polity:drv, name:li-tianyou, ok:fields-place]
+    src:
+      c: 2d561f84
+      rows:
+        - 'w.danhui-1959-1973 136, 136 n.24: all'
+        - 'via w.danhui-1959-1973 136 n.24a: all'
+        - 'via w.danhui-1959-1973 136 n.24b: all'
+    tags: [polity:prc, polity:drv, name:li-tianyou, ok:fields-place, a:polity:drv, a:polity:ussr]
   - id: cal.1963-12.soviet-union-4
     when: Dec.
     date: 1963-12
     place: moscow
     thread: soviet-union
     also: [china-polemic, indonesia]
-    c: 'Ponomarev''s draft speech at the December plenum: the Chinese are trying to set up sectarian groups in the movement, and the Indonesian party is moving "toward a more pro-China position"; its pretence of balance has, the book holds, lasted less than two months.'
+    c: 'Ponomarev''s draft speech at the December plenum: the Chinese are trying to set up sectarian groups in the movement, and the Indonesian party is moving "toward a more pro-China position";{1} its pretence of balance has, the book holds, lasted less than two months.{2}'
     n: '[[w.danhui-1959-1973]], 169, 169 n.203. Made public: [[w.danhui-1959-1973]], 169 (2018). To check: Ponomarev''s speech at the December plenum (draft), RGANI, f. 2, op. 1, d. 665, l. 12-1 (cited by [[w.danhui-1959-1973]], 169 n.203). Names: Ponomarev. Check: the day; the plenum ran Dec. 9–13.'
-    tags: [name:ponomarev-boris-n]
+    src:
+      c: 7e7e56d7
+      rows:
+        - 'w.danhui-1959-1973 169, 169 n.203: 1, 2'
+        - 'via w.danhui-1959-1973 169 n.203: 1'
+    tags: [name:ponomarev-boris-n, a:polity:prc, a:polity:id]
   - id: cal.1963-12.vietnam-hanoi
     when: Dec., mid
     date: 1963-12
@@ -17463,4 +17495,9 @@ entries:
     part_of: cal.1963-12.vietnam
     c: Lê Duẩn tells the Ninth Plenum "We cannot afford not to hate revisionism as we do imperialism"; it adopts "Our Party's International Tasks and the World Situation," the first time the party declares modern revisionism as dangerous an enemy as imperialism, and Lê Duẩn's remarks on the international tasks stress the theoretical creativity of Mao and the Chinese party.
     n: '[[w.danhui-1959-1973]], 136, 136 nn.21, 22. Made public: [[w.danhui-1959-1973]], 136 (2018). Names: Lê Duẩn, Mao.'
+    src:
+      c: b32ae3bc
+      rows:
+        - 'w.danhui-1959-1973 136, 136 nn.21, 22: all'
+        - 'via w.danhui-1959-1973 136 n.22a: all'
     tags: [name:le-duan, name:mao-zedong]

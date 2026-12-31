@@ -1183,6 +1183,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1814: ?'
         - 'w.qian-xiangli-lishi-de-bianju 318: 1, 2, 3, 4'
         - 'w.danhui-1959-1973 101: 1, 2, 3, 4'
+        - 'via w.danhui-1959-1973 102 n.53: 1'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1964-06-02.china-leadership-7
     when: June 2
@@ -3238,7 +3239,7 @@ entries:
     also: [oil]
     c: At McNamara's dinner the Argentine Minister of Defense, Suárez, called one of the 'moderates', tells Mann that the annulment is final, that 'renegotiation' cannot be said and 'open bidding' is needed, and speaks of returning the investments with interest; Mann tries to disabuse him, unsure that he did.
     n: '[FRUS 1964–68, XXXI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v31/d121) (and n.5). Made public: FRUS 1964–68, XXXI (2004). To check: telegram 1208 to Buenos Aires, June 5, 1964, and telegram 1267, June 23, 1964 (cited by FRUS 1964–68, XXXI, doc. 121 n.5). Names: McNamara, Suárez, Mann. Check: the place.'
-    tags: [name:mcnamara-robert-s, name:suarez, name:mann-thomas-c, a:polity:ar]
+    tags: [name:mcnamara-robert-s, name:suarez, name:mann-thomas-c]
   - id: cal.1964-06-04.indonesia
     when: June 4
     date: '1964-06-04'
@@ -6322,6 +6323,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 475 n.87: 14'
         - 'w.danhui-1959-1973 101: 15'
         - 'w.danhui-1959-1973 101: 5, 6, 12, 14, 13, 15'
+        - 'via w.danhui-1959-1973 102 n.53: 15'
     tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:chen-boda, name:khrushchev-nikita-s, polity:prc, vis:only:prc, a:polity:prc, a:place:baiyin, a:place:xiaozhan, a:place:tianjin]
   - id: cal.1964-06-08.china-mao-2
     when: June 8
@@ -6337,6 +6339,7 @@ entries:
       rows:
         - 'w.kang-sheng-nianpu 345–46: 20, 21, 23'
         - 'w.danhui-1959-1973 101: 20, 21, 23'
+        - 'via w.danhui-1959-1973 102 n.53: 20'
     tags: [name:mao-zedong, name:liu-shaoqi, name:khrushchev-nikita-s, polity:prc, vis:only:prc, a:polity:prc, a:polity:fr]
   - id: cal.1964-06-08.china-propaganda
     when: June 8
@@ -7001,6 +7004,12 @@ entries:
     also: [china-polemic, soviet-union-defense]
     c: '*Krasnaya Zvezda*, the Defense Ministry''s paper, asks the Presidium''s permission to join in exposing the Chinese leaders'' divisive line, as *Pravda* leads the intensified work against them.'
     n: '[[w.danhui-1959-1973]], 170, 170 n.209. Made public: [[w.danhui-1959-1973]], 170 (2018). To check: Krasnaya Zvezda to the Presidium, June 8, 1964, RGANI, f. 5, op. 55, d. 116, l. 191 (cited by [[w.danhui-1959-1973]], 170 n.209).'
+    src:
+      c: f8a317cb
+      rows:
+        - 'w.danhui-1959-1973 170, 170 n.209: all'
+        - 'via w.danhui-1959-1973 170 n.209: all'
+    tags: [a:polity:prc]
   - id: cal.1964-06-09.governors-in
     when: June 9
     date: '1964-06-09'
@@ -13040,6 +13049,11 @@ entries:
       - cal.1964-06-16.china-leadership
     c: Mao, receiving delegates to the Central Committee's work conference, urges them to guard against plotters and careerists of Khrushchev's kind and to stop bad people seizing party and state power at any level.
     n: '[[w.danhui-1959-1973]], 102. Made public: [[w.danhui-1959-1973]], 102 (2018). Names: Mao Zedong, Khrushchev.'
+    src:
+      c: cdf63aaf
+      rows:
+        - 'w.danhui-1959-1973 102: all'
+        - 'via w.danhui-1959-1973 102 n.53: all'
     tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s]
   - id: cal.1964-06-15.court
     when: June 15
@@ -17710,7 +17724,13 @@ entries:
     part_of: cal.1964-06-20.indonesia
     c: At Tokyo, Macapagal, Sukarno and Tunku Abdul Rahman talk; Rahman asks Indonesia to suspend all hostile acts against Malaysia. Unable to settle the conflict and needing a great power against Western aid to Malaysia, Sukarno gives Moscow its opening.
     n: '[[w.danhui-1959-1973]], 171, 171 n.211. Names: Macapagal, Sukarno, Tunku Abdul Rahman.'
-    tags: [name:macapagal-diosdado, name:sukarno, name:abdul-rahman-tunku-ibni-al-marhum]
+    src:
+      c: 30372f59
+      rows:
+        - 'w.danhui-1959-1973 171, 171 n.211: all'
+        - 'via w.danhui-1959-1973 171 n.212a: all'
+        - 'via w.danhui-1959-1973 171 n.212b: all'
+    tags: [name:macapagal-diosdado, name:sukarno, name:abdul-rahman-tunku-ibni-al-marhum, a:place:tokyo, a:polity:id, a:polity:my, a:place:moscow]
   - id: cal.1964-06-21.mississippi
     when: June 21
     date: '1964-06-21'
@@ -18801,9 +18821,15 @@ entries:
     place: jakarta
     thread: soviet-union
     also: [indonesia, malaya, united-nations]
-    c: 'Mikoyan''s delegation in Indonesia makes no concrete commitment on military or economic aid: Moscow does not agree to Sukarno''s request to build a rocket base nor accept Indonesia''s call for a Soviet veto should the Malaysian issue go to the United Nations; the talks end with no joint communiqué.'
+    c: 'Mikoyan''s delegation in Indonesia makes no concrete commitment on military or economic aid: Moscow does not agree to Sukarno''s request to build a rocket base nor accept Indonesia''s call for a Soviet veto should the Malaysian issue go to the United Nations;{1} the talks end with no joint communiqué.{2}'
     n: '[[w.danhui-1959-1973]], 171–72, 171 n.217, 172 n.218. Made public: [[w.danhui-1959-1973]], 171–72 (2018). To check: Chinese Embassy in Indonesia, on Mikoyan''s visit, July 7 and 8, 1964, CFMA, 105-01231-01, 17–18, and 105-01231-03, 30–34 (cited by [[w.danhui-1959-1973]], 171 n.217, 172 n.218). Names: Mikoyan, Sukarno.'
-    tags: [name:mikoyan-anastas, name:sukarno]
+    src:
+      c: 6c97d3ea
+      rows:
+        - 'w.danhui-1959-1973 171–72, 171 n.217, 172 n.218: 1, 2'
+        - 'via w.danhui-1959-1973 172 n.218a: 2'
+        - 'via w.danhui-1959-1973 172 n.218b: 2'
+    tags: [name:mikoyan-anastas, name:sukarno, a:polity:id, a:place:moscow]
   - id: cal.1964-06-23.vietnam
     when: June 23
     date: '1964-06-23'
@@ -19590,7 +19616,7 @@ entries:
     part_of: cal.1964-06-23.latin-america-uruguay
     c: 'Mann: he could talk with Juan Yriart, unsure of his weight and knowing embassy messages leak from the Foreign Office. Four congressional leaders come up in the fall to see U.S. elections, too strange to question without Coerr''s assent. Washington will shore up the dike of democracy, but if things worsen be like the Dutch boy with more holes than fingers.'
     n: '[FRUS 1964–68, XXXI, doc. 460](https://history.state.gov/historicaldocuments/frus1964-68v31/d460). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1964-06-23.latin-america-uruguay]]. Names: Mann, Yriart, Coerr. Check: that the leaders came.'
-    tags: [name:mann-thomas-c, name:yriart, name:coerr-wymberley-de-r, a:place:washington, a:polity:uy, a:polity:nl]
+    tags: [name:mann-thomas-c, name:yriart, name:coerr-wymberley-de-r, a:place:washington, a:polity:nl]
   - id: cal.1964-06-23.intelligence
     when: June 23
     date: '1964-06-23'
@@ -19858,6 +19884,7 @@ entries:
         - 'w.kang-sheng-nianpu 351: ?'
         - 'w.luthi-sino-soviet-split 306 n.15: 1, 2, 4, 5, 6'
         - 'w.danhui-1959-1973 139: 5'
+        - 'via w.danhui-1959-1973 139 n.40a: 5'
     tags: [name:mao-zedong, name:van-tien-dung, name:he-long, polity:prc, polity:drv, vis:only:prc+drv, a:place:peking, a:polity:prc, a:polity:la, a:polity:ussr]
     time_range:
       - 1964-06-24T11:00Z
@@ -23354,6 +23381,7 @@ entries:
         - 'via x.1964-03-30.prc-embassy-indonesia-mfa-march-30-1964: ?'
         - 'via x.1964-07-11.prc-embassy-indonesia-mfa-zhonglianbu-july-11-1964: ?'
         - 'w.danhui-1959-1973 171: 2'
+        - 'via w.danhui-1959-1973 171 n.213: 2'
     tags: [polity:ussr, polity:id, name:mikoyan-anastas, name:aidit-dipa-nusantara, vis:only:ussr+id, ok:fields-place, a:polity:id, a:place:moscow]
   - id: cal.1964-06-30.china-leadership-7
     when: June 30
@@ -24533,4 +24561,9 @@ entries:
     also: [indonesia, soviet-union, china-afro-asian]
     c: Peng Zhen meets a visiting Indonesian party delegation twice and sets out China's position, Peking relying on the party to keep Djakarta from inviting Moscow to the Afro-Asian conference.
     n: '[[w.danhui-1959-1973]], 170, 170 n.208. Made public: [[w.danhui-1959-1973]], 170 (2018). To check: [[w.peng-zhen-nianpu-1902]], IV, 337, 340 (cited by [[w.danhui-1959-1973]], 170 n.208). Names: Peng Zhen.'
-    tags: [name:peng-zhen]
+    src:
+      c: 39e2025a
+      rows:
+        - 'w.danhui-1959-1973 170, 170 n.208: all'
+        - 'via w.danhui-1959-1973 170 n.209: all'
+    tags: [name:peng-zhen, a:polity:prc, a:place:peking, a:place:jakarta, a:place:moscow]

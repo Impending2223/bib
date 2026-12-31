@@ -2254,7 +2254,8 @@ entries:
         - 'w.friedman-shadow-cold-war 101: ?'
         - 'w.luthi-sino-soviet-split 238: 2'
         - 'w.danhui-1959-1973 134: 1, 3'
-    tags: [polity:drv]
+        - 'via w.danhui-1959-1973 134 n.13: 3'
+    tags: [polity:drv, a:place:moscow]
   - id: cal.1963-02-10.china-leadership-5
     when: Feb. 10
     date: '1963-02-10'
@@ -2576,6 +2577,11 @@ entries:
     also: [vietnam-diplomacy, china-polemic]
     c: '*Nhân Dân* says in an editorial that an international conference of the parties "is the only correct path to resolve the contradictions in the international Communist movement, to enhance unity, and to achieve uniformity in thought and action."'
     n: '[[w.danhui-1959-1973]], 134.'
+    src:
+      c: e57bb277
+      rows:
+        - 'w.danhui-1959-1973 134: all'
+        - 'via w.danhui-1959-1973 134 n.13: all'
   - id: cal.1963-02-12.civil-rights-the-executive
     when: Feb. 12
     date: '1963-02-12'
@@ -6589,7 +6595,12 @@ entries:
     also: [britain]
     c: The British government issues the report of the inter-governmental committee of 1962 on the formation of Malaysia, promoting the Federation.
     n: '[[w.danhui-1959-1973]], 167.'
-    tags: [polity:uk, polity:my, ok:fields-place]
+    src:
+      c: 718eb7d1
+      rows:
+        - 'w.danhui-1959-1973 167: all'
+        - 'via w.danhui-1959-1973 167 n.189: all'
+    tags: [polity:uk, polity:my, ok:fields-place, a:polity:my]
   - id: cal.1963-02-28.voting-rights
     when: Feb. 28
     date: '1963-02-28'
@@ -7378,7 +7389,9 @@ entries:
         - 'via x.1963-02-23.documents-discussion-tricontinental-third-aapso-conference-december: ?'
         - 'via x.1963-02-08.report-liu-ningyi-third-aapso-conference-february: ?'
         - 'w.danhui-1959-1973 218: 2'
-    tags: [polity:tz, polity:prc, polity:ussr, polity:in, polity:cu, polity:ml, a:place:moshi, a:polity:in, name:liu-ningyi]
+        - 'via w.danhui-1959-1973 218 n.128a: 2'
+        - 'via w.danhui-1959-1973 218 n.128b: 2'
+    tags: [polity:tz, polity:prc, polity:ussr, polity:in, polity:cu, polity:ml, name:liu-ningyi, a:place:moshi, a:polity:in, a:polity:prc]
   - id: cal.1963-02.cuba-2
     when: Feb.
     date: 1963-02
@@ -7477,7 +7490,8 @@ entries:
       rows:
         - 'w.qian-xiangli-lishi-de-bianju 347: 1'
         - 'w.danhui-1959-1973 134: 2'
-    tags: [polity:drv, polity:cs, name:ho-chi-minh, name:novotny-antonin, ok:fields-place, a:polity:prc]
+        - 'via w.danhui-1959-1973 134 n.13: 2'
+    tags: [polity:drv, polity:cs, name:ho-chi-minh, name:novotny-antonin, ok:fields-place, a:polity:prc, a:polity:ussr]
   - id: cal.1963-02.china-polemic-2
     when: Feb., after the 22nd
     date: 1963-02
@@ -8086,13 +8100,23 @@ entries:
     also: [china-polemic]
     c: Pak Sŏng-ch'ŏl tells Mr. Guo, director of China's liaison office at Kaesong, that there can be no socialist camp without China, so Kim Il Sung has proposed the slogan "The socialist camp led by the Soviet Union and China."
     n: '[[w.danhui-1959-1973]], 153, 153 n.117. Made public: [[w.danhui-1959-1973]], 153 (2018). To check: CFMA, 106-00720-08, 14–15 (cited by [[w.danhui-1959-1973]], 153 n.117). Names: Pak Song-chol, Kim Il Sung.'
-    tags: [name:pak-song-chol, name:kim-il-sung, ok:fields-place]
+    src:
+      c: 3d9e6df9
+      rows:
+        - 'w.danhui-1959-1973 153, 153 n.117: all'
+        - 'via w.danhui-1959-1973 153 n.117: all'
+    tags: [name:pak-song-chol, name:kim-il-sung, ok:fields-place, a:polity:prc, a:place:kaesong, a:polity:ussr]
   - id: cal.1963-02.indonesia
     when: Feb.
     date: 1963-02
     place: jakarta
     thread: indonesia
     also: [soviet-union, china-polemic]
-    c: In an inner-party discussion the Indonesian Central Committee states that the CPSU leaders and Khrushchev show "traces" (jixiang 迹象) of revisionism; soon the Politburo Standing Committee strikes the two characters, confirming that Khrushchev is a revisionist.
+    c: In an inner-party discussion the Indonesian Central Committee states that the CPSU leaders and Khrushchev show "traces" (jixiang 迹象) of revisionism;{1} soon the Politburo Standing Committee strikes the two characters, confirming that Khrushchev is a revisionist.{2}
     n: '[[w.danhui-1959-1973]], 167–68, 168 n.192. Made public: [[w.danhui-1959-1973]], 167–68 (2018). To check: Minutes of Mao''s talk with Aidit, Sept. 3, 1963 (cited by [[w.danhui-1959-1973]], 168 n.192). Names: Khrushchev. Check: the day.'
+    src:
+      c: 7805642b
+      rows:
+        - 'w.danhui-1959-1973 167–68, 168 n.192: 1, 2'
+        - 'via w.danhui-1959-1973 168 n.192: 2'
     tags: [name:khrushchev-nikita-s]

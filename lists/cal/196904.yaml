@@ -90,7 +90,7 @@ entries:
         - 'w.chen-yun-nianpu-xiuding III, 168: 7'
         - 'w.qian-xiangli-lishi-de-bianju 417: 18'
         - 'w.danhui-1959-1973 252–53: 19'
-    tags: [name:lin-biao, name:liu-shaoqi, polity:prc, a:place:peking]
+    tags: [name:lin-biao, name:liu-shaoqi, polity:prc, a:place:peking, a:polity:ussr]
   - id: cal.1969-04-01.china-leadership-2
     when: Apr. 1
     date: '1969-04-01'
@@ -1074,7 +1074,12 @@ entries:
     also: [china-border-war]
     c: The Soviet government again notifies China, proposing to negotiate in Moscow on Apr. 15.
     n: '[[w.danhui-1959-1973]], 253. See [[cal.1969-03-29.soviet-union]].'
-    tags: [polity:ussr, polity:prc]
+    src:
+      c: 75958c4c
+      rows:
+        - 'w.danhui-1959-1973 253: all'
+        - 'via w.danhui-1959-1973 253 n.106b: all'
+    tags: [polity:ussr, polity:prc, a:polity:prc, a:place:moscow]
   - id: cal.1969-04-14.china-foreign
     when: Apr. 14
     date: '1969-04-14'
@@ -1082,6 +1087,11 @@ entries:
     also: [soviet-union]
     c: 'The Chinese government tells the Soviets: "We will respond to your request. Please hold your horses!" It does not respond until May 24.'
     n: '[[w.danhui-1959-1973]], 253. See [[cal.1969-05-24.china-leadership-2]].'
+    src:
+      c: 95eb3378
+      rows:
+        - 'w.danhui-1959-1973 253: all'
+        - 'via w.danhui-1959-1973 253 n.106b: all'
     tags: [polity:prc, polity:ussr]
   - id: cal.1969-04-15.intelligence
     when: Apr. 15
@@ -3811,4 +3821,4 @@ entries:
     also: [china-moscow, vietnam-hanoi]
     c: 'Moscow hands China notes: China sets up barriers to Soviet aid to Vietnam and refuses to carry military vehicles made available to Hanoi, forcing missile trains to be put off from January to March.'
     n: '[[w.danhui-1959-1973]], 210. Made public: [[w.danhui-1959-1973]], 210 (2018).'
-    tags: [polity:ussr, polity:prc, ok:fields-place]
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:place:moscow, a:polity:prc, a:place:hanoi]

@@ -4908,14 +4908,19 @@ entries:
     date: '1961-01-05'
     thread: china-moscow-1960
     also: [china-foreign, albania]
-    c: 'Chen Yi''s report on the world and foreign policy: the Center and Mao decided the concessions at Moscow and the delegation did well; the change toward the Soviet Union is toleration on the main matter, a "revolutionary compromise" and reconciliation, and can only be transitional.{1} Albania matters: China is not to leave it feeling cold-shouldered, but not to meet all its needs, and is to mediate its quarrel with Moscow.{2}'
+    c: 'Chen Yi''s report on the world and foreign policy: the Center and Mao decided the concessions at Moscow and the delegation did well;{3} the change toward the Soviet Union is toleration on the main matter, a "revolutionary compromise" and reconciliation, and can only be transitional.{4} Albania matters: China is not to leave it feeling cold-shouldered, but not to meet all its needs, and is to mediate its quarrel with Moscow.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.danhui-1959-1973]], 29–30; 29 n.159; 30 n.165 (his report, Jilin Provincial Archives). [[w.danhui-1959-1973]], 46 n.6, 47. Made public: [[w.danhui-1959-1973]] (2018). Names: Chen Yi, Mao Zedong. Check: the day: Chen Yi is at Rangoon on Jan. 5 by the calendar.'
     src:
       c: 1aa488ed
       rows:
-        - 'w.danhui-1959-1973 29–30: 1'
+        - 'w.danhui-1959-1973 29–30: 3, 4'
         - 'w.danhui-1959-1973 46 n.6, 47: 2'
-    tags: [name:chen-yi, name:mao-zedong, ok:fields-place]
+        - 'via w.danhui-1959-1973 30 n.165: 4'
+        - 'via w.danhui-1959-1973 46 n.6: 2'
+    tags: [name:chen-yi, name:mao-zedong, ok:fields-place, a:place:moscow, a:polity:ussr, a:polity:al, a:polity:prc]
   - id: cal.1961-01-06.berlin-and-vienna
     when: Jan. 6
     date: '1961-01-06'
@@ -19423,7 +19428,7 @@ entries:
     also: [china-moscow-1960, japan, indonesia]
     c: 'Suslov''s report to the Central Committee plenum on the Moscow Conference holds that the stand of the Japanese and other parties came of China''s "extensive backstage maneuvering": Albania, Burma and Malaya follow China; Vietnam, Indonesia, Japan and Australia waver, their delegates, living near China, under its pressure.'
     n: '[[w.danhui-1959-1973]], 156, 156 n.132. Made public: [[w.danhui-1959-1973]], 156 (2018). To check: Suslov''s report on the Moscow Conference, Jan. 18, 1961, RGANI, f. 2, op. 1, d. 535, l. 132–43 (cited by [[w.danhui-1959-1973]], 156 n.132). Names: Suslov.'
-    tags: [name:suslov-mikhail-a]
+    tags: [name:suslov-mikhail-a, a:place:moscow, a:polity:prc, a:polity:al, a:polity:bu, a:polity:id, a:polity:jp, a:polity:au]
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -43467,7 +43472,7 @@ entries:
     also: [cuba-bay-of-pigs, berlin-and-vienna]
     c: 'West German military intelligence''s chief, General Gerhard Wessel: the Bay of Pigs a shock, trust in American leadership very low; deepened by Vienna, where his side feels Kennedy was not tough enough with Khrushchev.'
     n: '[[w.beschloss-crisis-years]], 241–42. To check: Gerhard Wessel, interview with Beschloss (cited by [[w.beschloss-crisis-years]], 241–42). Wessel''s recollection, the feeling of 1961. Names: Wessel, Kennedy, Khrushchev.'
-    tags: [name:gerhard-wessel, name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place, a:place:bay-of-pigs, a:place:vienna, a:polity:de]
+    tags: [name:gerhard-wessel, name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-place, a:place:bay-of-pigs, a:place:vienna]
   - id: cal.1961.west-germany-3
     when: '1961'
     date: '1961'
@@ -43978,7 +43983,7 @@ entries:
     also: [intelligence, soviet-union]
     c: The KGB evidently tries to bring John Watkins, the Canadian ambassador in Moscow, into camp by sexual compromise. By a Czech defector, a Conservative member of the British Parliament is photographed in the early 1960s in bed with a KGB seductress; he refuses to work for the Soviets, the pictures are published in a leaflet sent to the London press, and he loses reelection.
     n: '[[w.beschloss-crisis-years]], 612. Names: Watkins. Check: the dates; the page gives only the early 1960s for the photograph.'
-    tags: [name:john-watkins, ok:fields-place, a:place:moscow, a:place:london, a:polity:ca]
+    tags: [name:john-watkins, ok:fields-place, a:place:moscow, a:place:london]
   - id: cal.1961.soviet-union-defense
     when: '1961'
     date: '1961'
@@ -44892,9 +44897,17 @@ entries:
     date: '1961-01-31'
     thread: poland
     also: [china-foreign]
-    c: At an evening reception for media delegations from around the world Zawadzki and Ochab seek out the Chinese; Zawadzki praises Chinese press reports on the people's communes as beautifully written, and Ochab says Polish media have been asked to report more on China. Zawadzki advocates closer relations.
+    c: At an evening reception for media delegations from around the world Zawadzki and Ochab seek out the Chinese; Zawadzki praises Chinese press reports on the people's communes as beautifully written, and Ochab says Polish media have been asked to report more on China.{1} Zawadzki advocates closer relations.{2}
     n: '[[w.danhui-1959-1973]], 54 n.48. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Zawadzki, Ochab.'
-    tags: [name:zawadzki, name:ochab-edward, polity:pl, polity:prc]
+    src:
+      c: 55fab295
+      rows:
+        - 'w.danhui-1959-1973 54 n.48: 1, 2'
+        - 'via w.danhui-1959-1973 54 n.48a: 1'
+        - 'via w.danhui-1959-1973 54 n.48b: 1'
+        - 'via w.danhui-1959-1973 54 n.48c: 1'
+        - 'via w.danhui-1959-1973 54 n.48d: 1'
+    tags: [name:zawadzki, name:ochab-edward, polity:pl, polity:prc, a:polity:prc]
     time_range:
       - 1961-01-31T18:00Z
       - 1961-01-31T21:00Z
@@ -44908,7 +44921,7 @@ entries:
     also: [china-foreign]
     c: The Polish party, though still trying to restrict the CCP's activities in Poland, begins to report China's economic development, after Liu Shaoqi's endorsement of the Moscow Statement opens a new period of unity.
     n: '[[w.danhui-1959-1973]], 53–54. Names: Liu Shaoqi. Check: the day.'
-    tags: [name:liu-shaoqi, polity:pl, polity:prc, ok:fields-place]
+    tags: [name:liu-shaoqi, polity:pl, polity:prc, ok:fields-place, a:polity:pl, a:polity:prc, a:place:moscow]
   - id: cal.1961.bulgaria
     when: '1961'
     date: '1961'
@@ -44916,7 +44929,13 @@ entries:
     also: [china-foreign]
     c: Sino-Bulgarian trade falls by four-fifths in two or three years from the late 1950s to the early 1960s, damaging Bulgaria's economy.
     n: '[[w.danhui-1959-1973]], 52 n.47.'
-    tags: [polity:bg, polity:prc]
+    src:
+      c: 903802d8
+      rows:
+        - 'w.danhui-1959-1973 52 n.47: all'
+        - 'via w.danhui-1959-1973 52 n.47a: all'
+        - 'via w.danhui-1959-1973 52 n.47b: all'
+    tags: [polity:bg, polity:prc, a:polity:bg]
   - id: cal.1961.korea
     when: '1961'
     date: '1961'
@@ -44924,7 +44943,13 @@ entries:
     also: [china-foreign]
     c: With China in serious economic crisis, North Korean leaders go on supporting China's domestic and foreign policies.
     n: '[[w.danhui-1959-1973]], 147, 147 n.78. Made public: [[w.danhui-1959-1973]], 147 (2018). To check: Chinese Embassy in North Korea to the Foreign Ministry, Mar. 21, 1961, CFMA, 106-00577-04, 60–63 (cited by [[w.danhui-1959-1973]], 147 n.78).'
-    tags: [polity:dprk, ok:fields-place]
+    src:
+      c: 9f292f37
+      rows:
+        - 'w.danhui-1959-1973 147, 147 n.78: all'
+        - 'via w.danhui-1959-1973 147 n.78b: all'
+        - 'via w.danhui-1959-1973 147 n.78c: all'
+    tags: [polity:dprk, ok:fields-place, a:polity:prc]
   - id: cal.1961.korea-2
     when: '1961'
     date: '1961'
@@ -44932,7 +44957,12 @@ entries:
     also: [china-foreign, soviet-union]
     c: Keeping equidistant between Moscow and Peking, Kim Il Sung consolidates a standing in the Korean party and government and begins to feel an important, indispensable member of the camp, praising the Chinese and belittling the Soviets when with the Chinese, and doing the reverse with the Soviets.
     n: '[[w.danhui-1959-1973]], 150. Made public: [[w.danhui-1959-1973]], 150 (2018). Names: Kim Il Sung.'
-    tags: [polity:dprk, name:kim-il-sung, ok:fields-place]
+    src:
+      c: 6796f9cc
+      rows:
+        - 'w.danhui-1959-1973 150: all'
+        - 'via w.danhui-1959-1973 150 n.100: all'
+    tags: [polity:dprk, name:kim-il-sung, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1961.korea-3
     when: 1961–62
     date: '1961'
@@ -44940,7 +44970,13 @@ entries:
     also: [china-foreign, china-polemic]
     c: Over 70,000 Korean nationals cross China's border into North Korea illegally; China, needing Pyongyang's support in its contest with Moscow, gives more aid and makes major concessions on their fate, and with China unable to give all the aid asked, Kim Il Sung wavers at any small move of the Soviets.
     n: '[[w.danhui-1959-1973]], 152. Made public: [[w.danhui-1959-1973]], 152 (2018). Names: Kim Il Sung.'
-    tags: [polity:prc, polity:dprk, name:kim-il-sung, ok:fields-place]
+    src:
+      c: f8a4ee27
+      rows:
+        - 'w.danhui-1959-1973 152: all'
+        - 'via w.danhui-1959-1973 152 n.111a: all'
+        - 'via w.danhui-1959-1973 152 n.111b: all'
+    tags: [polity:prc, polity:dprk, name:kim-il-sung, ok:fields-place, a:polity:prc, a:polity:dprk, a:place:pyongyang, a:place:moscow]
   - id: cal.1961.indonesia-6
     when: '1961'
     date: '1961'
@@ -44948,15 +44984,26 @@ entries:
     also: [soviet-union, china-foreign, west-new-guinea, foreign-aid]
     c: In the early 1960s, to back Indonesia's recovery of West Irian, Moscow raises its aid with a large loan and heavy weapons, where Peking gives little; the Indonesian government and party are grateful to Khrushchev.
     n: '[[w.danhui-1959-1973]], 164, 164 n.173. Made public: [[w.danhui-1959-1973]], 164 (2018). Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, ok:fields-place]
+    src:
+      c: 0e93ae95
+      rows:
+        - 'w.danhui-1959-1973 164, 164 n.173: all'
+        - 'via w.danhui-1959-1973 164 n.174b: all'
+        - 'via w.danhui-1959-1973 164 n.174c: all'
+    tags: [name:khrushchev-nikita-s, ok:fields-place, a:polity:id, a:place:west-new-guinea, a:place:moscow, a:place:peking]
   - id: cal.1961.indonesia-7
     when: '1961'
     date: '1961'
     thread: indonesia
     also: [china-polemic, soviet-union]
-    c: By the Chinese record Aidit is "much puzzled" about the new CPSU program, on such matters as the "state of the whole people" and the "party of the whole people," and about the CCP–CPSU differences; Aidit's chief aim is to mediate and keep the movement united, while China, seeking its leadership against revisionism, would win the Indonesian party to stand firmly left.
+    c: By the Chinese record Aidit is "much puzzled" about the new CPSU program, on such matters as the "state of the whole people" and the "party of the whole people," and about the CCP–CPSU differences;{1} Aidit's chief aim is to mediate and keep the movement united, while China, seeking its leadership against revisionism, would win the Indonesian party to stand firmly left.{2}
     n: '[[w.danhui-1959-1973]], 165, 165 nn.181, 182. Made public: [[w.danhui-1959-1973]], 165 (2018). To check: Minutes of Mao''s talk with Aidit, June 16, 1961 (cited by [[w.danhui-1959-1973]], 165 n.181); main points from the Sixth National Foreign Affairs Conference, Feb. 1963, Changchun Municipal Archives, 1/1-16/53, 24 (cited by 165 n.182). Names: Aidit. Check: the dating; the program was published after the June talk the note cites.'
-    tags: [name:aidit-dipa-nusantara, ok:fields-place]
+    src:
+      c: 3b5fd4db
+      rows:
+        - 'w.danhui-1959-1973 165, 165 nn.181, 182: 1, 2'
+        - 'via w.danhui-1959-1973 165 n.181: 1'
+    tags: [name:aidit-dipa-nusantara, ok:fields-place, a:polity:prc]
   - id: cal.1961.china-afro-asian
     when: '1961'
     date: '1961'
@@ -44964,7 +45011,12 @@ entries:
     also: [soviet-union, africa]
     c: As late as 1961 the Soviet Committee for Solidarity with the Countries of Asia and Africa works closely with China's solidarity committee in the Afro-Asian People's Solidarity Organization.
     n: '[[w.danhui-1959-1973]], 218.'
-    tags: [polity:ussr, polity:prc, ok:fields-place]
+    src:
+      c: fe05ea71
+      rows:
+        - 'w.danhui-1959-1973 218: all'
+        - 'via w.danhui-1959-1973 218 n.127: all'
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:polity:prc]
   - id: cal.1961.china-mao-37
     when: 1961 and after
     date: '1961'
@@ -44973,4 +45025,4 @@ entries:
     also: [soviet-union, china-moscow]
     c: Within the CCP some, summing up the Great Leap, wish to retract Mao's 毛泽东 radical path and repudiate the Leap and the communes. Mao berates them as revisionists at home answering Khrushchev's call to criticize China's domestic policy and letting Moscow take control, and tries to silence disagreement.
     n: '[[w.danhui-1959-1973]], 284–85. Names: Mao Zedong, Khrushchev. Check: the year; the book says the early 1960s.'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place]
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:khrushchev-nikita-s, ok:fields-place, a:polity:prc, a:place:moscow]

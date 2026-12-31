@@ -466,7 +466,13 @@ entries:
       - cal.1964-05.china-border-war
     c: The Soviet delegation accepts the suggestion of Yu Zhan 余湛, deputy head of China's, that the delegations rest a week or two at Beidaihe before going on.
     n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018). Names: Yu Zhan.'
-    tags: [polity:prc, name:yu-zhan]
+    src:
+      c: '10831005'
+      rows:
+        - 'w.danhui-1959-1973 108: all'
+        - 'via w.danhui-1959-1973 108 n.89a: all'
+        - 'via w.danhui-1959-1973 108 n.89b: all'
+    tags: [polity:prc, name:yu-zhan, a:polity:prc, a:place:beidaihe, a:polity:ussr]
   - id: cal.1964-07-02.civil-rights-bill
     when: July 2
     date: '1964-07-02'
@@ -972,7 +978,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 654: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 341–42: ?'
         - 'w.danhui-1959-1973 96: 3'
-    tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:he-long, polity:prc, vis:only:prc, name:yang-chengwu]
+        - 'via w.danhui-1959-1973 96 n.20: 3'
+    tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:he-long, polity:prc, vis:only:prc, name:yang-chengwu, a:polity:ussr]
   - id: cal.1964-07-02.china-leadership-2
     when: July 2
     date: '1964-07-02'
@@ -4241,9 +4248,14 @@ entries:
     thread: china-mao-foreign
     also: [japan, china-border-war, mongolia]
     part_of: cal.1964-07-10.china-leadership-3
-    c: 'Mao to the Japan Socialist Party visitors: the Soviet Union occupies too much land. About a hundred years ago the land east of Baikal, with Khabarovsk, Vladivostok and Kamchatka, became Russian, and China has not yet presented the bill. Outer Mongolia is far larger than the Kurils; China once asked for it back and was refused. The Soviets try to put Xinjiang and Heilongjiang under their jurisdiction and have reinforced the border.'
+    c: 'Mao to the Japan Socialist Party visitors: the Soviet Union occupies too much land. About a hundred years ago the land east of Baikal, with Khabarovsk, Vladivostok and Kamchatka, became Russian, and China has not yet presented the bill. Outer Mongolia is far larger than the Kurils;{1} China once asked for it back and was refused.{2} The Soviets try to put Xinjiang and Heilongjiang under their jurisdiction and have reinforced the border.{3}'
     n: '[[w.danhui-1959-1973]], 96. Made public: [[w.danhui-1959-1973]], 96 (2018). To check: Guangxi Autonomous Region Archives, X1/35/116, 37–46 (cited by [[w.danhui-1959-1973]], 96 n.21). Names: Mao Zedong.'
-    tags: [polity:prc, name:mao-zedong]
+    src:
+      c: 6f7dbb4a
+      rows:
+        - 'w.danhui-1959-1973 96: 1, 2, 3'
+        - 'via w.danhui-1959-1973 96 n.21: 1, 3'
+    tags: [polity:prc, name:mao-zedong, a:polity:jp, a:polity:ussr, a:place:khabarovsk, a:place:vladivostok, a:polity:prc, a:polity:mn, a:place:xinjiang, a:place:heilongjiang]
   - id: cal.1964-07-11.civil-rights-the-executive
     when: July 11
     date: '1964-07-11'
@@ -4684,7 +4696,14 @@ entries:
       - cal.1964-07-10.china-leadership-3
     c: The Japanese visitors give journalists in Hong Kong the content of Mao's talk.
     n: '[[w.danhui-1959-1973]], 96. Names: Mao Zedong.'
-    tags: [polity:jp, name:mao-zedong]
+    src:
+      c: 3af929c8
+      rows:
+        - 'w.danhui-1959-1973 96: all'
+        - 'via w.danhui-1959-1973 97 n.22a: all'
+        - 'via w.danhui-1959-1973 97 n.22b: all'
+        - 'via w.danhui-1959-1973 97 n.22c: all'
+    tags: [polity:jp, name:mao-zedong, a:place:hong-kong]
   - id: cal.1964-07-12.elections-1964
     when: July 12
     date: '1964-07-12'
@@ -5421,7 +5440,14 @@ entries:
       - cal.1964-07-11.japan
     c: '*Asahi*, *Yomiuri* and *Mainichi* report Mao''s talk at length, stressing his support for Japan on the Kurils and saying he backed their return to Japan.'
     n: '[[w.danhui-1959-1973]], 96–97. Names: Mao Zedong.'
-    tags: [polity:jp, name:mao-zedong]
+    src:
+      c: 53589c3e
+      rows:
+        - 'w.danhui-1959-1973 96–97: all'
+        - 'via w.danhui-1959-1973 97 n.22a: all'
+        - 'via w.danhui-1959-1973 97 n.22b: all'
+        - 'via w.danhui-1959-1973 97 n.22c: all'
+    tags: [polity:jp, name:mao-zedong, a:polity:jp]
   - id: cal.1964-07-14.elections-1964
     when: July 14
     date: '1964-07-14'
@@ -11188,9 +11214,15 @@ entries:
     date: '1964-07-28'
     thread: china-mao-foreign
     also: [soviet-union, china-polemic]
-    c: 'Mao edits into China''s reply a taunt: having made up their minds to call the meeting, the Soviet leaders must hold it or be a "laughingstock"; held, it will leave them "in a hopeless situation."'
+    c: 'Mao edits into China''s reply a taunt: having made up their minds to call the meeting, the Soviet leaders must hold it or be a "laughingstock";{1} held, it will leave them "in a hopeless situation."{2}'
     n: '[[w.danhui-1959-1973]], 193. Names: Mao Zedong.'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place]
+    src:
+      c: 09b5d3ae
+      rows:
+        - 'w.danhui-1959-1973 193: 1, 2'
+        - 'via w.danhui-1959-1973 194 n.10a: 1'
+        - 'via w.danhui-1959-1973 194 n.10b: 1'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, ok:fields-place, a:polity:prc]
   - id: cal.1964-07-29.medicare
     when: July 29
     date: '1964-07-29'
@@ -11987,6 +12019,8 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 364–65: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 999 n.25: 1, 3'
         - 'w.danhui-1959-1973 193: 1, 4'
+        - 'via w.danhui-1959-1973 194 n.10a: 1, 4'
+        - 'via w.danhui-1959-1973 194 n.10b: 1, 4'
     tags: [polity:ussr, polity:prc, vis:only:ussr+prc, a:place:moscow, a:polity:prc, a:polity:al, a:polity:jp, ok:fields-place]
     aliases: [cal.1964-07-30.soviet-union-6]
   - id: cal.1964-07-30.china-leadership-2
@@ -12132,8 +12166,14 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1964-07-01.china-border-war
-    c: Seventh plenary. After Mao's talk of July 10 the Chinese raise the unequal treaties again, and the meeting tangles over the 1.54 million square kilometers. Khrushchev orders the Soviet delegation not to sign the agreement on the eastern sector.
+    c: Seventh plenary.{1} After Mao's talk of July 10 the Chinese raise the unequal treaties again, and the meeting tangles over the 1.54 million square kilometers. Khrushchev orders the Soviet delegation not to sign the agreement on the eastern sector.{2}
     n: '[[w.danhui-1959-1973]], 108. Made public: [[w.danhui-1959-1973]], 108 (2018). Names: Khrushchev, Mao Zedong.'
+    src:
+      c: 037913cd
+      rows:
+        - 'w.danhui-1959-1973 108: 1, 2'
+        - 'via w.danhui-1959-1973 108 n.90a: 2'
+        - 'via w.danhui-1959-1973 108 n.90b: 2'
     tags: [polity:prc, name:khrushchev-nikita-s, name:mao-zedong]
   - id: cal.1964-07-31.space
     when: July 31
@@ -13116,6 +13156,8 @@ entries:
         - 'w.yang-shangkun-riji II, 396: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
         - 'w.danhui-1959-1973 192 n.4, 193 n.7: 1'
+        - 'via w.danhui-1959-1973 194 n.10a: 1'
+        - 'via w.danhui-1959-1973 194 n.10b: 1'
     tags: [polity:prc, polity:ussr]
   - id: cal.1964-07.china-leadership-2
     when: July
@@ -13688,7 +13730,12 @@ entries:
     also: [soviet-union-defense]
     c: By Chinese reconnaissance, from July the Soviet Union raises its troops and installations on the western stretch of the border, the troops training and manoeuvring often and senior officers visiting forward areas more. Between February and August it has reportedly reinforced greatly along the whole border.
     n: '[[w.danhui-1959-1973]], 95. Made public: [[w.danhui-1959-1973]], 95 (2018). To check: Ili Prefecture Archives, 11/1/29, 111–13 (cited by [[w.danhui-1959-1973]], 94 n.11).'
-    tags: [polity:ussr]
+    src:
+      c: bc8e0d36
+      rows:
+        - 'w.danhui-1959-1973 95: all'
+        - 'via w.danhui-1959-1973 95 n.11: all'
+    tags: [polity:ussr, a:polity:ussr, a:polity:prc]
   - id: cal.1964-07.japan
     when: July
     date: 1964-07
@@ -13697,6 +13744,12 @@ entries:
     also: [china-polemic]
     c: The ninth plenum of the Eighth Central Committee criticizes Kikunami's error and removes him from the Politburo.
     n: '[[w.danhui-1959-1973]], 160, 160 n.156. Names: Kikunami.'
+    src:
+      c: ed226164
+      rows:
+        - 'w.danhui-1959-1973 160, 160 n.156: all'
+        - 'via w.danhui-1959-1973 160 n.156a: all'
+        - 'via w.danhui-1959-1973 160 n.156b: all'
     tags: [name:kikunami-katsumi]
   - id: cal.1964-07.malaya
     when: July
@@ -13705,4 +13758,4 @@ entries:
     also: [indonesia]
     c: The Johnson administration declares that it will give Malaysia military aid.
     n: '[[w.danhui-1959-1973]], 172. Names: Johnson. Check: the day.'
-    tags: [name:johnson-lyndon-b, ok:fields-place]
+    tags: [name:johnson-lyndon-b, ok:fields-place, a:polity:my]

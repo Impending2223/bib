@@ -2754,7 +2754,7 @@ entries:
       - cal.1962-10-25.east-germany
     c: 'Carstens notes he has discussed the bishop''s matter with State Secretary Thedieck, who knew it well: the Zone''s churches get money from the West, and he will see whether it can be raised in view of Spülbeck''s account. On May 4 Schröder sees the note again.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 392, 1689 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Thedieck, Spülbeck, Schröder. Check: the place.'
-    tags: [name:carstens-karl, name:thedieck-franz, name:otto-spulbeck, name:schroder-gerhard, a:polity:ddr]
+    tags: [name:carstens-karl, name:thedieck-franz, name:otto-spulbeck, name:schroder-gerhard]
   - id: cal.1963-04-11.steel
     when: Apr. 11
     date: '1963-04-11'
@@ -5100,6 +5100,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 277–78: 1'
         - 'w.chen-yi-nianpu 963: ?'
         - 'w.danhui-1959-1973 167: 1'
+        - 'via w.danhui-1959-1973 168 n.192: 1'
     tags: [polity:prc, polity:id, name:liu-shaoqi, name:sukarno, a:polity:prc, a:polity:id]
     time_range:
       - 1963-04-19T22:30Z
@@ -10699,7 +10700,12 @@ entries:
     also: [soviet-union]
     c: As tension on the border grows, the Chinese and Soviet governments exchange notes and agree to hold border talks at deputy foreign minister level in February 1964.
     n: '[[w.danhui-1959-1973]], 105. Made public: [[w.danhui-1959-1973]], 105 (2018).'
-    tags: [polity:prc]
+    src:
+      c: 483129b2
+      rows:
+        - 'w.danhui-1959-1973 105: all'
+        - 'via w.danhui-1959-1973 105 n.69: all'
+    tags: [polity:prc, a:polity:ussr]
   - id: cal.1963-04.china-foreign
     when: Apr.
     date: 1963-04
@@ -10707,8 +10713,13 @@ entries:
     thread: china-foreign
     also: [indonesia, malaya]
     c: In Indonesia Liu Shaoqi states for the first time that Indonesia's opposition to Malaysia, a neo-colonial scheme, has struck neo-colonialism a serious blow, Indonesia having become an important force against imperialism and for peace in Southeast Asia and all Asia. The joint statement commits the two to the struggles of Asia, Africa and Latin America.
-    n: '[[w.danhui-1959-1973]], 167, 167 n.191. To check: *Renmin ribao*, Apr. 15, 1963, 3, and Apr. 21, 1963, 1 (cited by [[w.danhui-1959-1973]], 167 n.191). Names: Liu Shaoqi, Sukarno. Check: the day of the statement on Malaysia.'
-    tags: [name:liu-shaoqi, name:sukarno]
+    n: '[[w.danhui-1959-1973]], 167, 167 n.191. To check: [[w.renmin-ribao]], Apr. 15, 1963, 3, and Apr. 21, 1963, 1 (cited by [[w.danhui-1959-1973]], 167 n.191). Names: Liu Shaoqi, Sukarno. Check: the day of the statement on Malaysia.'
+    src:
+      c: 00416da0
+      rows:
+        - 'w.danhui-1959-1973 167, 167 n.191: all'
+        - 'via w.danhui-1959-1973 168 n.192: all'
+    tags: [name:liu-shaoqi, name:sukarno, a:polity:id, a:polity:my]
   - id: cal.1963-04.indonesia
     when: Apr.
     date: 1963-04
@@ -10717,3 +10728,9 @@ entries:
     also: [soviet-union, china-foreign, china-afro-asian]
     c: At the Afro-Asian Journalists Conference in Djakarta the Soviet request for a formal delegation, not observers, is rejected, the Indonesian party and other political forces and China backing the refusal; the party, holding the CPSU no longer a "fraternal party," grows more estranged.
     n: '[[w.danhui-1959-1973]], 168, 168 n.193.'
+    src:
+      c: cce00827
+      rows:
+        - 'w.danhui-1959-1973 168, 168 n.193: all'
+        - 'via w.danhui-1959-1973 168 n.193: all'
+    tags: [a:place:jakarta, a:polity:prc, a:polity:ussr]

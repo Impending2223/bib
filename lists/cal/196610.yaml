@@ -471,7 +471,12 @@ entries:
     also: [soviet-union]
     c: 'National Day: the CCP Central Committee raises the slogan "Down with modern revisionism centered around the Soviet revisionist leadership clique!", setting the Soviet Union with the United States as China''s enemy.'
     n: '[[w.danhui-1959-1973]], 215.'
-    tags: [polity:prc, polity:ussr, ok:fields-place]
+    src:
+      c: 75aca7c3
+      rows:
+        - 'w.danhui-1959-1973 215: all'
+        - 'via w.danhui-1959-1973 215 n.108: all'
+    tags: [polity:prc, polity:ussr, ok:fields-place, a:polity:ussr, a:polity:us, a:polity:prc]
   - id: cal.1966-10-02.opinion
     when: Oct. 2
     date: '1966-10-02'
@@ -8301,7 +8306,7 @@ entries:
     also: [china-moscow]
     c: The Soviet embassy in Peking reports on the attitude toward it and the other Soviet institutions in the city.
     n: '[[w.danhui-1959-1973]], 240 n.30. Made public: [[w.danhui-1959-1973]], 240 (2018).'
-    tags: [polity:prc, polity:ussr]
+    tags: [polity:prc, polity:ussr, a:place:peking]
   - id: cal.1966-10-20.poverty
     when: Oct. 20
     date: '1966-10-20'
@@ -11592,7 +11597,7 @@ entries:
     also: [soviet-union]
     c: Sudarikov and Zhang Dequn 张德群 talk about the Soviet embassy in China being besieged and humiliated.
     n: '[[w.danhui-1959-1973]], 240 n.35. Made public: [[w.danhui-1959-1973]], 240 (2018). Names: Sudarikov, Zhang Dequn. Check: the place; which side each speaks for, which the note does not say.'
-    tags: [polity:ussr, polity:prc, name:sudarikov, name:zhang-dequn]
+    tags: [polity:ussr, polity:prc, name:sudarikov, name:zhang-dequn, a:polity:prc]
   - id: cal.1966-10-28.vietnam-congress
     when: Oct. 28
     date: '1966-10-28'
@@ -14181,7 +14186,13 @@ entries:
     also: [china-foreign]
     c: A new wave of demonstrations and harassment against Soviet diplomats in China begins, lasting until early 1967. Chinese students in the Soviet Union clash with Soviet police while laying wreaths at Lenin's and Stalin's mausoleums.
     n: '[[w.danhui-1959-1973]], 240.'
-    tags: [polity:ussr, polity:prc, ok:name-untagged]
+    src:
+      c: 4743297c
+      rows:
+        - 'w.danhui-1959-1973 240: all'
+        - 'via w.danhui-1959-1973 240 n.35a: all'
+        - 'via w.danhui-1959-1973 240 n.35d: all'
+    tags: [polity:ussr, polity:prc, ok:name-untagged, a:polity:prc, a:polity:ussr]
   - id: cal.1966-10.east-germany
     when: Oct.
     date: 1966-10
@@ -14190,4 +14201,9 @@ entries:
     also: [china-foreign]
     c: At China's National Day celebration in East Berlin, Chinese diplomats openly criticize Ulbricht for following the Soviet party dogmatically and making no decisions of his own.
     n: '[[w.danhui-1959-1973]], 245 (quoting Slobodian). Names: Ulbricht. Check: the day of the celebration.'
-    tags: [polity:prc, polity:ddr, name:ulbricht-walter]
+    src:
+      c: 7bb7677f
+      rows:
+        - 'w.danhui-1959-1973 245: ?'
+        - 'via w.danhui-1959-1973 245 n.60: all'
+    tags: [polity:prc, polity:ddr, name:ulbricht-walter, a:polity:prc, a:place:east-berlin, a:polity:ussr]
