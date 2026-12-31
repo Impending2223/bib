@@ -64,18 +64,22 @@ entries:
     time: 1961-05-01T20:10Z
     place: washington
     thread: laos
-    c: The 481st NSC, on Laos.{1} McNamara proposes a SEATO move into the panhandle, "recognizing that if we do we must be prepared to win"; to win in Southeast Asia might take nuclear weapons. Taylor against American troops in Laos; Dulles warns of a Chinese response. No decision while the cease-fire is negotiated;{2} the President ready under certain conditions to send forces to Thailand;{3} the Chiefs to present the military implications May 2.{4}
-    n: '[FRUS 1961–63, XXIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v24/d73) (McNamara''s notes; NSC Action 2417). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 242 (all but the forces for Thailand); [[w.poole-joint-chiefs-of-staff]], 130; [[w.rust-before-the-quagmire]], 260 (McNamara for intervention, Taylor against); [[w.rust-before-the-quagmire]], 260 and n.13 (McNamara and Lemnitzer for intervention; Taylor against American troops). [[w.sorensen-kennedy]], 644 (the NSC on Laos). See [[cal.1961-04-26.laos]]. Names: McNamara, Taylor, Dulles.'
+    c: The 481st NSC, on Laos.{1} McNamara proposes a SEATO move into the panhandle, "recognizing that if we do we must be prepared to win";{5} to win in Southeast Asia might take nuclear weapons. Taylor against American troops in Laos; Dulles warns of a Chinese response. No decision while the cease-fire is negotiated;{6} the President ready under certain conditions to send forces to Thailand;{3} the Chiefs to present the military implications May 2.{4}
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1961–63, XXIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v24/d73) (McNamara''s notes; NSC Action 2417). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 242 (all but the forces for Thailand); [[w.poole-joint-chiefs-of-staff]], 130; [[w.rust-before-the-quagmire]], 260 (McNamara for intervention, Taylor against); [[w.rust-before-the-quagmire]], 260 and n.13 (McNamara and Lemnitzer for intervention; Taylor against American troops); [[w.freedman-kennedys-wars]], 302. [[w.sorensen-kennedy]], 644 (the NSC on Laos). See [[cal.1961-04-26.laos]]. Names: McNamara, Taylor, Dulles.'
     src:
       c: e9e4558d
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 2, 3, 4'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 2, 4'
-        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 2, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d73: 1, 5, 6, 3, 4'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242: 1, 5, 6, 4'
+        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 242 n.53: 1, 5, 6, 4'
         - 'w.sorensen-kennedy 644: 1'
         - 'w.poole-joint-chiefs-of-staff 130: 1'
         - 'w.rust-before-the-quagmire 260: ?'
         - 'w.rust-before-the-quagmire 260 and n.13: ?'
+        - 'w.freedman-kennedys-wars 302: 5'
     tags: [name:mcnamara-robert-s, name:taylor-maxwell, name:dulles-allen-w, name:kennedy-john-f, a:polity:la, a:polity:th, a:polity:prc]
   - id: cal.1961-05-01.cuba
     when: May 1
@@ -757,20 +761,60 @@ entries:
     date: '1961-05-02'
     thread: laos
     also: [defense]
-    c: 'McNamara and Gilpatric to Kennedy, "Alternative Courses of Action in Laos," the Chiefs'' and two service secretaries'' views attached. Laos "one of the least favorable places in the world for direct U.S. military intervention," but intervention: 48 hours for a cease-fire at the present line, then forces to hold the vital centers. "At some point, we may have to initiate the use of nuclear weapons." Burke: troops to Thailand and South Vietnam at once, into Laos in 48 hours; White: ground forces a "maldeployment," air power.{1} The other course, non-intervention, puts troops in Thailand and South Vietnam and concedes Laos. Under intervention, if the Pathet Lao keep coming, any action required: strike North Vietnam if it attacks, go after South China if Chinese volunteers come in; unlimited escalation highly unlikely, though even so it is doubtful Laos as it is can long be kept from the Communists. McNamara and Gilpatric favor intervention, believing Lemnitzer does.{2} They hold that the President''s statements and the SEATO resolution commit the U.S. to act.{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v24/d75) (the memorandum; Kennedy Library, President''s Office Files, Laos Security, Alternative Papers I; Top Secret). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 242–43; [[w.poole-joint-chiefs-of-staff]], 130–31 (Lemnitzer: only immediate military action can keep the key areas; the NSC''s contingency planning that afternoon); [[w.rust-before-the-quagmire]], 260–61 (Burke''s and White''s advice); [[w.rust-before-the-quagmire]], 260 and n.13 (Burke''s and White''s advice; not the memorandum''s other terms). To check: SecDef (McNamara) and DepSecDef (Gilpatric) for the President, May 2, 1961, NSF, JFKL; abridged in FRUS 1961–63, XXIV, 166–70 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 243 n.54). See [[cal.1961-05-01.laos]]. Names: McNamara, Gilpatric, Kennedy, Burke, White, Lemnitzer.'
+    c: 'McNamara and Gilpatric to Kennedy, "Alternative Courses of Action in Laos," the Chiefs'' and two service secretaries'' views attached. Laos "one of the least favorable places in the world for direct U.S. military intervention," but intervention: 48 hours for a cease-fire at the present line, then forces to hold the vital centers.{4} "At some point, we may have to initiate the use of nuclear weapons."{5} McNamara and Gilpatric favor intervention, believing Lemnitzer does.{2} They hold that the President''s statements and the SEATO resolution commit the U.S. to act.{3}'
+    n: '[FRUS 1961–63, XXIV, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v24/d75) (the memorandum; Kennedy Library, President''s Office Files, Laos Security, Alternative Papers I; Top Secret). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 242–43; [[w.poole-joint-chiefs-of-staff]], 130–31 (Lemnitzer: only immediate military action can keep the key areas; the NSC''s contingency planning that afternoon); [[w.rust-before-the-quagmire]], 260–61 (Burke''s and White''s advice); [[w.rust-before-the-quagmire]], 260 and n.13 (Burke''s and White''s advice; not the memorandum''s other terms); [[w.freedman-kennedys-wars]], 303. To check: SecDef (McNamara) and DepSecDef (Gilpatric) for the President, May 2, 1961, NSF, JFKL; abridged in FRUS 1961–63, XXIV, 166–70 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 243 n.54). See [[cal.1961-05-01.laos]]. Names: McNamara, Gilpatric, Kennedy, Lemnitzer.'
     src:
-      c: f05a8ef0
+      c: 88c0815f
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 1'
-        - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 1'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: 4, 5'
+        - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: 4, 5'
         - 'w.poole-joint-chiefs-of-staff 130–31: ?'
         - 'w.rust-before-the-quagmire 260–61: ?'
         - 'w.rust-before-the-quagmire 260 and n.13: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: 2, 3'
+        - 'w.freedman-kennedys-wars 303: 4'
     gloss:
       - 'Sorensen (1965), on Kennedy''s posture on forestalling a Communist victory in Laos: it "combined bluff with real determination in proportions he made known to no one" ([[w.rust-before-the-quagmire]], 261).'
-    tags: [name:mcnamara-robert-s, name:gilpatric-roswell-l, name:kennedy-john-f, name:burke-arleigh-a, name:white-thomas-d, name:lemnitzer-lyman-l, a:polity:la, a:polity:th, a:polity:rvn, a:polity:pathet-lao, a:polity:drv, a:polity:prc]
+    tags: [name:mcnamara-robert-s, name:gilpatric-roswell-l, name:kennedy-john-f, name:lemnitzer-lyman-l, a:polity:la, a:polity:th, a:polity:rvn, a:polity:pathet-lao, a:polity:drv, a:polity:prc]
+    time_range:
+      - 1961-05-02T13:00Z
+      - 1961-05-02T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-05-02.laos-11
+    when: May 2
+    date: '1961-05-02'
+    thread: laos
+    also: [defense]
+    part_of: cal.1961-05-02.laos
+    c: 'To McNamara on Laos, Burke: troops to Thailand and South Vietnam at once, into Laos in 48 hours; White: ground forces a "maldeployment," air power.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 242–43. See [[cal.1961-05-02.laos]]. Names: McNamara, Burke, White.'
+    src:
+      c: 0f57c944
+      rows:
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 242–43: all'
+        - 'via x.1961-05-02.secdef-mcnamara-and-depsecdef-gilpatric-for-the: all'
+    tags: [name:mcnamara-robert-s, name:burke-arleigh-a, name:white-thomas-d]
+    time_range:
+      - 1961-05-02T13:00Z
+      - 1961-05-02T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-05-02.laos-12
+    when: May 2
+    date: '1961-05-02'
+    thread: laos
+    also: [defense]
+    part_of: cal.1961-05-02.laos
+    c: 'In McNamara and Gilpatric''s paper on Laos the other course, non-intervention, puts troops in Thailand and South Vietnam and concedes Laos. Under intervention, if the Pathet Lao keep coming, any action required: strike North Vietnam if it attacks, go after South China if Chinese volunteers come in; unlimited escalation highly unlikely, though even so it is doubtful Laos as it is can long be kept from the Communists.'
+    n: '[FRUS 1961–63, XXIV, doc. 75](https://history.state.gov/historicaldocuments/frus1961-63v24/d75) (the memorandum; Kennedy Library, President''s Office Files, Laos Security, Alternative Papers I; Top Secret). See [[cal.1961-05-02.laos]]. Names: McNamara, Gilpatric.'
+    src:
+      c: f4d95e0b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d75: all'
+    tags: [name:mcnamara-robert-s, name:gilpatric-roswell-l]
     time_range:
       - 1961-05-02T13:00Z
       - 1961-05-02T21:00Z
@@ -1574,6 +1618,14 @@ entries:
     c: 'Scherpenberg proposes to put off deciding on the Dutch merger proposal until the Bonn conference of government heads shows whether a political decision can be had, experts needing its direction; Hallstein: all three treaties must be changed, each executive proposing only for its own.'
     n: '[[w.aapd-1961]], no. 136, 605–06 n.14. Made public: [[w.aapd-1961]] (2018). See [[cal.1961-05-02.european-community-5]]. Names: Scherpenberg, Hallstein.'
     tags: [name:scherpenberg-albert-h-van, name:hallstein-walter, a:place:bonn, a:polity:nl]
+  - id: cal.1961-05-02.laos-10
+    when: May 2
+    date: '1961-05-02'
+    place: hanoi
+    thread: laos
+    also: [vietnam]
+    c: The cease-fire order is broadcast to the Pathet Lao from Hanoi.
+    n: '[[w.freedman-kennedys-wars]], 303.'
   - id: cal.1961-05-03.laos
     when: May 3
     date: '1961-05-03'
@@ -7164,7 +7216,7 @@ entries:
     date: '1961-05-09'
     thread: vietnam-johnson-asia
     c: 'Johnson leaves on a trip to Asia, May 9.{1} Saigon, May 11–13: he calls Diệm the Churchill of Asia.{2} Johnson carries Kennedy''s letters to Asian leaders; in Saigon, May 12, takes up infiltration from the North with Diệm, reportedly offering $40 million more a year in military aid to raise the army from 150,000 to 170,000.{3}'
-    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
+    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note: Honolulu May 9, Saigon May 11). FRUS 1961–63, I, docs. [53](https://history.state.gov/historicaldocuments/frus1961-63v01/d53), [54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54). [[w.miller-misalliance]], 226 (Diệm likened to Churchill, Washington and Roosevelt; not the days); [[w.gibbons-u-s-government-and]], II, 41–42 (the mission, May 9–15; Diệm the "Winston Churchill of Southeast Asia"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 (the visit; Diệm the "Winston Churchill of Asia"); [[w.dallek-flawed-giant]], 13 (Diệm the Churchill of Asia); [[w.moyar-triumph-forsaken]], 131 (Kennedy''s letter handed Diệm; "the Winston Churchill of Asia"); [[w.sorensen-kennedy]], 653; [[w.sorensen-kennedy]], 653 (Johnson''s tour, a lengthy stopover at Saigon); [[w.reeves-president-kennedy]], 119 (Johnson leaves May 9 with the letter; Diệm publicly "the Winston Churchill of Southeast Asia"; not the days in Saigon); [[w.mann-grand-delusion]], 236 (Johnson leaves Washington May 9 on a two-week trip to the Far East and arrives in Saigon the evening of May 11; not "the Churchill of Asia"); [[w.cq-weekly-report]], Nov. 29, 1963, 2077. [[w.freedman-kennedys-wars]], 310. To check: Lansdale to MAAG Vietnam (McGarr), May 9, 1961, Lansdale files, and the Vice President''s report, FRUS 1961–63, I, 152–57 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 269 n.31); J. William Theis OH, LBJ Library; Ashton Gonella OH, LBJ Library (cited by [[w.dallek-flawed-giant]], 13); Bowles to Johnson, May 8, 1961, NSF, Trips and Conferences, Kennedy Library, and the CRS interview with Francis Valeo, Oct. 29, 1978 (cited by [[w.gibbons-u-s-government-and]], II, 42 n.110); Kennedy to Diệm, May 8, 1961, JFKL, NSF, box 193 (cited by [[w.moyar-triumph-forsaken]], 131 n.35). Names: Johnson, Diệm, Kennedy.'
     src:
       c: 82557ecf
       rows:
@@ -7187,7 +7239,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
         - 'w.cq-weekly-report Nov. 29, 1963, 2077: 3'
         - 'w.cq-weekly-report Nov. 29, 1963, 2077: ?'
-    tags: [name:johnson-lyndon-b, name:ngo-dinh-diem, place:saigon, a:place:saigon, name:kennedy-john-f]
+        - 'w.freedman-kennedys-wars 310: 2'
+    tags: [name:johnson-lyndon-b, name:ngo-dinh-diem, place:saigon, a:place:saigon, name:kennedy-john-f, ok:fields-time, ok:fields-place]
   - id: cal.1961-05-09.freedom-rides
     when: May 9
     date: '1961-05-09'
@@ -8413,13 +8466,14 @@ entries:
     place: washington
     thread: vietnam
     c: 'Rostow to Kennedy on the NSC paper on Vietnam: no alternative now but Diệm, though he may be overthrown;{1} if so, "move fast with the younger army types who may then emerge."{2}'
-    n: '[FRUS 1961–63, I, doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v01/d51). [[w.preston-war-council]], 82 (American forces). Names: Rostow, Kennedy, Ngô Đình Diệm.'
+    n: '[FRUS 1961–63, I, doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v01/d51). [[w.preston-war-council]], 82 (American forces); [[w.freedman-kennedys-wars]], 308. Names: Rostow, Kennedy, Ngô Đình Diệm.'
     src:
       c: '65514302'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d51: 1, 2'
         - 'w.preston-war-council 82: 1'
         - 'via w.preston-war-council 82 n.21b: 1'
+        - 'w.freedman-kennedys-wars 308: 1, 2'
     tags: [name:rostow-walt-w, name:kennedy-john-f, name:ngo-dinh-diem]
     time_range:
       - 1961-05-10T13:00Z
@@ -8744,8 +8798,13 @@ entries:
     place: washington
     thread: thailand
     also: [vietnam, defense-force-levels]
-    c: 'Lansdale sends McNamara and Gilpatric memoranda of his personal views on U.S. troops in Thailand and South Vietnam: their geography, trained manpower and food surplus, the need to keep them pro-American; a hard core of combat troops with engineers and civic-action forces.'
-    n: 'JCSM-311-61, May 9, 1961, [FRUS 1961–63, XXIII, doc. 405](https://history.state.gov/historicaldocuments/frus1961-63v23/d405) (Top Secret; n.3). Made public: FRUS 1961–63, XXIII (1994). To check: Lansdale''s memoranda of May 10, Washington National Records Center, RG 330, Lansdale Files, FRC 63 A 1804, Thailand (cited by FRUS 1961–63, XXIII, doc. 405 n.3). Names: Lansdale, McNamara, Gilpatric. Check: the place.'
+    c: 'Lansdale sends McNamara and Gilpatric memoranda of his personal views on U.S. troops in Thailand and South Vietnam: their geography, trained manpower and food surplus, the need to keep them pro-American; a hard core of combat troops with engineers and civic-action forces.{1}'
+    n: 'JCSM-311-61, May 9, 1961, [FRUS 1961–63, XXIII, doc. 405](https://history.state.gov/historicaldocuments/frus1961-63v23/d405) (Top Secret; n.3). [[w.freedman-kennedys-wars]], 311. Made public: FRUS 1961–63, XXIII (1994). To check: Lansdale''s memoranda of May 10, Washington National Records Center, RG 330, Lansdale Files, FRC 63 A 1804, Thailand (cited by FRUS 1961–63, XXIII, doc. 405 n.3). Names: Lansdale, McNamara, Gilpatric. Check: the place.'
+    src:
+      c: 64b71299
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d405: 1'
+        - 'w.freedman-kennedys-wars 311: 1'
     tags: [name:lansdale-edward-g, name:mcnamara-robert-s, name:gilpatric-roswell-l, a:polity:th, a:polity:rvn]
   - id: cal.1961-05-10.vietnam-2
     when: May 10
@@ -9122,10 +9181,10 @@ entries:
     when: May 11
     date: '1961-05-11'
     thread: vietnam
-    c: 'NSAM 52 adopts the Gilpatric task force program: more advisers, Special Forces, a study of combat troops.{1} Nolting presents credentials in Saigon.{2} It confirms the approvals of Apr. 29 and directs an assessment of raising South Vietnam''s forces from 170,000 to 200,000.{3} By McNamara''s account, Kennedy scales the task force''s plan back to 100 more advisers and 400 Special Forces men.{4}'
-    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting). [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
+    c: 'NSAM 52 adopts the Gilpatric task force program: more advisers, Special Forces, a study of combat troops.{1} Nolting presents credentials in Saigon.{2} It confirms the approvals of Apr. 29 and directs an assessment of raising South Vietnam''s forces from 170,000 to 200,000.{3} By McNamara''s account, Kennedy scales the task force''s plan back to 100 more advisers and 400 Special Forces men.{4} By Gilpatric''s account, "even that small an increase was greeted by the President with a great deal of impatience."{5}'
+    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99) (the actions Kennedy authorized May 11). [NSAM No. 52](https://history.state.gov/historicaldocuments/frus1961-63v01/d52); [FRUS vol. 1](https://history.state.gov/historicaldocuments/frus1961-63v01); doc. [42](https://history.state.gov/historicaldocuments/frus1961-63v01/d42) (Gilpatric to Kennedy, May 3: the task force''s program). [[w.miller-misalliance]], 224–25 (the task force''s program; troops deferred); [[w.gibbons-u-s-government-and]], II, 38–40 (the program; not Nolting); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (the program); [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10 (Gilpatric''s task force; Kennedy authorizes 100 more advisers and 400 Special Forces men). [[w.logevall-choosing-war]], 25 (NSAM 52; the passages on ground forces struck from the task force''s report); [[w.moyar-triumph-forsaken]], 129 (the President''s approval of Apr. 29: the advisers from 685 to 785, the Civil Guard to 68,000; the study of American forces); [[w.sorensen-kennedy]], 652–53 (a more limited program than the task force''s approved); [[w.sorensen-kennedy]], 652–53 (the task force''s report; the limited program: advisers tripled, logistic support, the Civil Guard); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 268 (more MAAG personnel; a study of a commitment of forces; 52 Special Forces at once and 350 more); [[w.reeves-president-kennedy]], 116–17 (the Gilpatric–Lansdale program, more than fifty recommendations approved, Special Forces training financed; undated, NSAM 52 not named); [[w.rusk-as-i-saw-it-1990]], 431 (Kennedy secretly orders 500 Special Forces and other advisers, above the 685 limit, in May; not NSAM 52, the day, the task force or the study of combat troops); [[w.schlesinger-robert-kennedy-and-his]], 703 (the Pentagon calls for the immediate dispatch of 3600 combat troops; Kennedy, "compromising," sends a hundred military advisers and four hundred Green Berets; Gilpatric: the increase "was greeted by the President with a great deal of impatience"; no day or NSAM); [[w.mann-grand-delusion]], 233 (May 11: Kennedy approves a large part of the task force report: the special forces training team, a larger MAAG, a study of raising South Vietnam''s army to 200,000, and "size and composition of forces" for "a possible commitment" of U.S. troops; not NSAM 52 by name or Nolting); [[w.lich-su-khang-chien-chong-my]], III, 14–15 (May 11, 1961: Kennedy approves NSAM 52; its aims and the measures it names); [[w.mann-grand-delusion]], 231; [[w.mcnamara-in-retrospect]], ch. 2 at nn.9–10. [[w.selverstone-kennedy-withdrawal]], 24 (the task force and NSAM 52; not Nolting); [[w.freedman-kennedys-wars]], 310–11; [[w.freedman-kennedys-wars]], 311. [[w.preston-war-council]], 83 (NSAM 52). Check: McNamara has the task force set up in March and its report presented May 8 (ch. 2). To check: [[w.novosejt-i-made-mistakes-robert]]; the task force report of May 6, 1961, and its Annex 2, *U.S.–Vietnam Relations*, bk. 11, 70–130 (cited by [[w.gibbons-u-s-government-and]], II, 39 n.105). Check: FRUS 1961–63, I, doc. 53 (editorial note), has Nolting present his credentials May 10. Names: Gilpatric, Lansdale, Nolting, Kennedy, McNamara. Check: Moyar, 129, dates the President''s approval Apr. 29.'
     src:
-      c: ad5d8ad1
+      c: d592b9f0
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01: 1, 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 268: 1'
@@ -9153,7 +9212,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d52: 1, 3'
         - 'w.mann-grand-delusion 231: 3'
         - 'w.mcnamara-in-retrospect ch. 2 at nn.9–10: 1, 4'
-    tags: [name:gilpatric-roswell-l, name:nolting-frederick-e-jr, name:kennedy-john-f, name:lansdale-edward-g, place:saigon, name:mcnamara-robert-s, ok:note-substance, a:place:saigon, a:polity:rvn]
+        - 'w.freedman-kennedys-wars 310–11: 5'
+        - 'w.freedman-kennedys-wars 311: 1'
+    tags: [name:gilpatric-roswell-l, name:nolting-frederick-e-jr, name:kennedy-john-f, name:lansdale-edward-g, place:saigon, name:mcnamara-robert-s, ok:note-substance, a:place:saigon, a:polity:rvn, ok:fields-place]
     short: NSAM 52
     time_range:
       - 1961-05-11T13:00Z
@@ -9161,6 +9222,17 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1961-05-10.vietnam-4
+    when: 'May 10'
+    date: '1961-05-10'
+    thread: vietnam
+    c: The Joint Chiefs make the first proposal to send combat troops, a nucleus to deter the North and China.
+    n: '[[w.freedman-kennedys-wars]], 310–11. See [[cal.1961-05-11.vietnam]].'
+    src:
+      c: b17fe94a
+      rows:
+        - 'w.freedman-kennedys-wars 310–11: all'
+    tags: [ok:note-substance]
   - id: cal.1961-05-11.middle-east
     when: May 11
     date: '1961-05-11'
@@ -9694,7 +9766,7 @@ entries:
     thread: vietnam
     also: [vietnam-johnson-asia]
     c: 'Johnson with Diệm, 8 a.m.: Kennedy''s letter, point by point. Diệm agrees to more MAAG advisers and welcomes the support for 20,000 more men and a Civil Guard of 68,000;{1} a memorandum asks some $30 million more in defense support.{2} After dinner: American or SEATO combat troops only in case of overt aggression.{3} Diệm also asks for 100,000 more men, an army of 270,000.{4}'
-    n: '[FRUS 1961–63, I, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54) (Nolting, May 13; the talk after dinner in its last note, from telegram 1743, May 15). [[w.miller-misalliance]], 226 (the letter; the advisers; the 270,000; troops only against an invasion); [[w.mann-grand-delusion]], 236–37 (the morning of May 12: Johnson with Diệm, Kennedy''s four-page letter reviewed "point by point"; Diệm agrees to a MAAG increase and accepts more aid for his army and civil guard; reticent on U.S. combat troops, "no appetite," by Young''s cable; not the hour, the figures, the memorandum or "only in case of overt aggression"); [[w.beschloss-crisis-years]], 337. To check: "Vice President Johnson''s Talk with President Diem after Dinner May 12," May 15, 1961, Vice Presidential Security File, LBJ Library; Diệm to Kennedy, May 15 and June 9, 1961, *United States-Vietnam Relations*, Book 11, 155, 167–73 (cited by [[w.miller-misalliance]], 226 n.33). See [[cal.1961-05-09.vietnam]]. Names: Johnson, Diệm, Kennedy. Check: the day of the 270,000.'
+    n: '[FRUS 1961–63, I, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v01/d54) (Nolting, May 13; the talk after dinner in its last note, from telegram 1743, May 15). [[w.miller-misalliance]], 226 (the letter; the advisers; the 270,000; troops only against an invasion); [[w.mann-grand-delusion]], 236–37 (the morning of May 12: Johnson with Diệm, Kennedy''s four-page letter reviewed "point by point"; Diệm agrees to a MAAG increase and accepts more aid for his army and civil guard; reticent on U.S. combat troops, "no appetite," by Young''s cable; not the hour, the figures, the memorandum or "only in case of overt aggression"); [[w.beschloss-crisis-years]], 337; [[w.freedman-kennedys-wars]], 312. To check: "Vice President Johnson''s Talk with President Diem after Dinner May 12," May 15, 1961, Vice Presidential Security File, LBJ Library; Diệm to Kennedy, May 15 and June 9, 1961, *United States-Vietnam Relations*, Book 11, 155, 167–73 (cited by [[w.miller-misalliance]], 226 n.33). See [[cal.1961-05-09.vietnam]]. Names: Johnson, Diệm, Kennedy. Check: the day of the 270,000.'
     src:
       c: 3ca982e2
       rows:
@@ -9706,6 +9778,7 @@ entries:
         - 'via w.miller-misalliance 226 n.33c: 3, 4'
         - 'w.mann-grand-delusion 236–37: ?'
         - 'w.beschloss-crisis-years 337: 1, 2, 3, 4'
+        - 'w.freedman-kennedys-wars 312: 3, 4'
     tags: [name:johnson-lyndon-b, name:ngo-dinh-diem, name:kennedy-john-f, place:saigon]
   - id: cal.1961-05-12.vietnam-johnson-asia
     when: May 12
@@ -11079,8 +11152,16 @@ entries:
     when: May 15
     date: '1961-05-15'
     thread: vietnam
-    c: 'Diệm to Kennedy, an "interim letter": "the government of Vietnam accepts the proposals in your letter to initiate, in collaboration with the Government of the United States, the series of joint, mutually supporting actions to win the struggle against communism in Vietnam." Kennedy sees it May 16.'
-    n: '[[w.reeves-president-kennedy]], 119–20. To check: Diệm to Kennedy, May 15, 1961, NSF, box 193, Kennedy Library (cited by [[w.reeves-president-kennedy]], 119). See [[cal.1961-05-08.vietnam]]. Names: Ngô Đình Diệm, Kennedy.'
+    c: 'Diệm to Kennedy, an "interim letter": "the government of Vietnam accepts the proposals in your letter to initiate, in collaboration with the Government of the United States, the series of joint, mutually supporting actions to win the struggle against communism in Vietnam."{2} Kennedy sees it May 16.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.reeves-president-kennedy]], 119–20; [[w.freedman-kennedys-wars]], 312. To check: Diệm to Kennedy, May 15, 1961, NSF, box 193, Kennedy Library (cited by [[w.reeves-president-kennedy]], 119). See [[cal.1961-05-08.vietnam]]. Names: Ngô Đình Diệm, Kennedy.'
+    src:
+      c: 336f5c54
+      rows:
+        - 'w.reeves-president-kennedy 119–20: 2, 3'
+        - 'w.freedman-kennedys-wars 312: 2'
     tags: [name:ngo-dinh-diem, name:kennedy-john-f, a:polity:us]
   - id: cal.1961-05-15.latin-america-dominican-republic
     when: May 15
@@ -16133,6 +16214,14 @@ entries:
     c: Fulbright concedes there is now "great nervousness" about the young President's going to see Khrushchev.
     n: '[[w.beschloss-crisis-years]], 164. To check: Senate Foreign Relations Committee, May 20, 1961 (cited by [[w.beschloss-crisis-years]], 164). Names: Fulbright, Kennedy, Khrushchev.'
     tags: [name:fulbright-j-william, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1961-05-20.press-and-broadcasting
+    when: May 20
+    date: '1961-05-20'
+    thread: press
+    also: [defense]
+    c: 'The *Saturday Evening Post* prints "The Report the President Wanted Published", by "An American Officer": an excerpt from Lansdale''s report, one of several publications Kennedy personally instigates to spread the word on guerrilla war.'
+    n: '[[w.freedman-kennedys-wars]], 288 n.5. To check: "The Report the President Wanted Published," by "An American Officer," *Saturday Evening Post*, May 20, 1961 (cited by [[w.freedman-kennedys-wars]], 472 n.5). Names: Kennedy, Lansdale.'
+    tags: [name:kennedy-john-f, name:lansdale-edward-g]
   - id: cal.1961-05-21.freedom-rides
     when: May 21
     date: '1961-05-21'
@@ -17120,10 +17209,10 @@ entries:
     when: May 23
     date: '1961-05-23'
     thread: vietnam-johnson-asia
-    c: Johnson's report to Kennedy on the trip urges a decision to stand in Southeast Asia.{1} The fight must be joined there or the U.S. fall back to its own shores, though it is far from lost; no substitute for U.S. leadership; SEATO not, and probably never to be, the answer, a new alliance of free Asian and Pacific nations to be considered; Asian leaders at this time want no American combat troops, not required or desirable, though open attack, now seemingly unlikely, would probably bring calls for them; aid to be mutual; hunger, ignorance, poverty and disease the greatest danger; Vietnam and Thailand the critical spots, the best MAAG officers to run the aid.{2}
+    c: Johnson's report to Kennedy on the trip urges a decision to stand in Southeast Asia.{1} The fight must be joined there or the U.S. fall back to its own shores, though it is far from lost; no substitute for U.S. leadership; SEATO not, and probably never to be, the answer, a new alliance of free Asian and Pacific nations to be considered.{4} Aid to be mutual; hunger, ignorance, poverty and disease the greatest danger; Vietnam and Thailand the critical spots, the best MAAG officers to run the aid.{6}
     n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note quoting the report, "personal conclusions"). Johnson to Kennedy, "Mission to Southeast Asia, India and Pakistan," May 23, 1961, [[w.united-states-vietnam-relations]], bk. 11, [159–66](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=188) ("The basic decision in Southeast Asia is here," [164](https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf#page=193)). Letter from Johnson to Kennedy, FRUS 1961–63, I, docs. [59](https://history.state.gov/historicaldocuments/frus1961-63v01/d59), [60](https://history.state.gov/historicaldocuments/frus1961-63v01/d60). [[w.gibbons-u-s-government-and]], II, 44–45; [[w.sorensen-kennedy]], 653. Check: Gibbons, II, 44, has the report given May 24, the day Johnson returned, with an oral report to congressional leaders; FRUS prints it undated. [[w.preston-war-council]], 84. Check: FRUS prints the paper (doc. 59) without its sections on the Laotian crisis and Southeast Asia, Taiwan and the Philippines; its section on Vietnam urges that the effort there be made. See [[cal.1961-05-09.vietnam]]. The line is set from the text of doc. 4. Names: Johnson, Kennedy.'
     src:
-      c: 430314b2
+      c: 08fc1fc7
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d59: 1'
         - 'w.gibbons-u-s-government-and II, 44–45: 1'
@@ -17131,8 +17220,27 @@ entries:
         - 'w.preston-war-council 84: 1'
         - 'via w.preston-war-council 84 n.25c: 1'
         - 'w.sorensen-kennedy 653: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 4, 6'
     tags: [name:johnson-lyndon-b, name:kennedy-john-f, a:polity:th]
+    time_range:
+      - 1961-05-23T13:00Z
+      - 1961-05-23T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-05-23.vietnam-johnson-asia-2
+    when: May 23
+    date: '1961-05-23'
+    thread: vietnam-johnson-asia
+    part_of: cal.1961-05-23.vietnam-johnson-asia
+    c: Johnson reports to Kennedy that Asian leaders at this time want no American combat troops, not required or desirable, though open attack, now seemingly unlikely, would probably bring calls for them.{1} Johnson warns that, short of an unmistakable massive invasion, America should not send combat forces, or it would be "bogged down chasing irregulars" while China and the Soviet Union husbanded their strength.{2}
+    n: '[FRUS 1961–63, XXIII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v23/d4) (editorial note quoting the report, "personal conclusions"); [[w.freedman-kennedys-wars]], 312. See [[cal.1961-05-23.vietnam-johnson-asia]]. Names: Johnson, Kennedy.'
+    src:
+      c: 677797b2
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d4: 1'
+        - 'w.freedman-kennedys-wars 312: all'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
     time_range:
       - 1961-05-23T13:00Z
       - 1961-05-23T21:00Z
@@ -19837,16 +19945,35 @@ entries:
     date: '1961-05-26'
     place: washington
     thread: vietnam
-    c: 'Rostow to Kennedy: "the Viet-Nam situation is extremely dangerous to the peace";{1} "we must push on all fronts to force a deflation of that crisis before it builds to a situation like that in Laos."{2} If it comes to open battle, U.S. inhibitions on going in will be less than in Laos, the challenge to Russia and China greater. Two fronts: building Diệm''s strength, and raising world awareness of the border issue with the Control Commission the focus of the Laos conference; a third, Khrushchev himself, and hence Rostow''s efforts to get the town to focus on Vietnam''s role at Vienna.{3}'
-    n: '[FRUS 1961–63, V, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v05/d78) (editorial note, quoting Rostow). [FRUS 1961–63, I, doc. 61](https://history.state.gov/historicaldocuments/frus1961-63v01/d61). [[w.mann-grand-delusion]], 240. Names: Rostow, Kennedy, Diệm, Khrushchev..'
+    c: 'Rostow to Kennedy: "the Viet-Nam situation is extremely dangerous to the peace";{1} "we must push on all fronts to force a deflation of that crisis before it builds to a situation like that in Laos."{2}'
+    n: '[FRUS 1961–63, I, doc. 61](https://history.state.gov/historicaldocuments/frus1961-63v01/d61). [[w.mann-grand-delusion]], 240. Names: Rostow, Kennedy.'
     src:
-      c: c6109eea
+      c: 3513f6d4
       rows:
         - 'w.mann-grand-delusion 240: 1, 2'
         - 'via w.mann-grand-delusion 240 n.18: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d61: 1, 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d78: 3'
-    tags: [name:rostow-walt-w, name:kennedy-john-f, name:ngo-dinh-diem, name:khrushchev-nikita-s, a:polity:la, a:polity:ussr, a:polity:prc, a:place:vienna]
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:ngo-dinh-diem, a:polity:la, a:polity:ussr, a:polity:prc, a:place:vienna]
+    time_range:
+      - 1961-05-26T13:00Z
+      - 1961-05-26T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-05-26.vietnam-7
+    when: May 26
+    date: '1961-05-26'
+    place: washington
+    thread: vietnam
+    part_of: cal.1961-05-26.vietnam
+    c: 'Rostow tells Kennedy that if it comes to open battle in Vietnam, U.S. inhibitions on going in will be less than in Laos, the challenge to Russia and China greater. Two fronts: building Diệm''s strength, and raising world awareness of the border issue with the Control Commission the focus of the Laos conference;{1} a third, Khrushchev himself, and hence Rostow''s efforts to get the town to focus on Vietnam''s role at Vienna.{2}'
+    n: '[FRUS 1961–63, V, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v05/d78) (editorial note, quoting Rostow); [[w.freedman-kennedys-wars]], 315. See [[cal.1961-05-26.vietnam]]. Names: Rostow, Kennedy, Diệm, Khrushchev.'
+    src:
+      c: b4757bfd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d78: all'
+        - 'w.freedman-kennedys-wars 315: 2'
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:khrushchev-nikita-s]
     time_range:
       - 1961-05-26T13:00Z
       - 1961-05-26T21:00Z
@@ -24831,3 +24958,18 @@ entries:
     c: The CIA's biographical material sent to Kennedy before Vienna has a Khrushchev story of two Jews on a train, with Cherkasy where Khrushchev later says Zhitomir.
     n: '[[w.beschloss-crisis-years]], 294 n.*. Made public: [[w.beschloss-crisis-years]] (1991). Names: Kennedy, Khrushchev.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:place:vienna]
+  - id: cal.1961-05.defense-4
+    when: May
+    date: 1961-05
+    thread: defense
+    c: Kennedy has McNamara move $100 million within the Defense budget to forces for "paramilitary and sub-limited or conventional wars", trained in the guerrilla fighter's skills, foreign languages among them.
+    n: '[[w.freedman-kennedys-wars]], 288. Names: Kennedy, McNamara.'
+    tags: [name:kennedy-john-f, name:mcnamara-robert-s]
+  - id: cal.1961-05.press-and-broadcasting-4
+    when: May
+    date: 1961-05
+    thread: press
+    also: [vietnam]
+    c: From May 1961 to September 1963, against his advisers' counsel, Kennedy largely refuses to discuss Vietnam on television or in the press, or even to give backgrounders, lest Americans think the country at war there or its policy failing.
+    n: '[[w.freedman-kennedys-wars]], 361. To check: Kern, Levering and Levering, *The Kennedy Crises*, 144 (cited by [[w.freedman-kennedys-wars]], 481 n.15). Names: Kennedy.'
+    tags: [name:kennedy-john-f]

@@ -7912,14 +7912,18 @@ entries:
     place: washington
     thread: vietnam
     also: [laos]
-    c: 'Rostow to Rusk, after their talk of the day before: to raise Vietnam internationally "we must be ready to go": a sharp rise in Americans in the South; a counter-guerrilla operation in the North, American air and naval strength perhaps; the alternative of fighting needed for any good Laos settlement.'
-    n: '[FRUS 1961–63, I, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v01/d88). [[w.preston-war-council]], 86. Names: Rostow, Rusk.'
+    c: 'Rostow to Rusk, after their talk of the day before: to raise Vietnam internationally "we must be ready to go": a sharp rise in Americans in the South;{2} a counter-guerrilla operation in the North, American air and naval strength perhaps; the alternative of fighting needed for any good Laos settlement.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v01/d88). [[w.preston-war-council]], 86; [[w.freedman-kennedys-wars]], 316. Names: Rostow, Rusk.'
     src:
       c: 4f38d328
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d88: all'
-        - 'w.preston-war-council 86: all'
-        - 'via w.preston-war-council 86 n.30b: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d88: 2, 3'
+        - 'w.preston-war-council 86: 2, 3'
+        - 'via w.preston-war-council 86 n.30b: 2, 3'
+        - 'w.freedman-kennedys-wars 316: 3'
     tags: [name:rostow-walt-w, name:rusk-dean, a:polity:la]
     time_range:
       - 1961-07-13T13:00Z
@@ -10057,8 +10061,12 @@ entries:
     time: 1961-07-13T23:00Z
     place: saigon
     thread: vietnam
-    c: Nolting, answering State, tends to optimism, his views neither final nor infallible; country team and diplomats differ. Diem's philosophy, "personalism", sound, he no dictator but an egoist who believes, with some justification, that he can govern better than anyone available, and concentrates power; the U.S. should back him "to the hilt", mending errors gradually. A July 7 statement of it has gone to the task force. Two months in the country, much travel with Diem, about 100 kilometers of the Laotian border, the far north not yet; he likes and admires Diem, who would rather be a monk. Other task force members are invited to comment. Nolting finds Diem's standing no better with the people, the countryside no safer, the Vinh Binh sweep fairly efficient and the command reforms working.
+    c: Nolting, answering State, tends to optimism, his views neither final nor infallible; country team and diplomats differ. Diem's philosophy, "personalism", sound, he no dictator but an egoist who believes, with some justification, that he can govern better than anyone available, and concentrates power; the U.S. should back him "to the hilt", mending errors gradually. A July 7 statement of it has gone to the task force. Other task force members are invited to comment.{1}
     n: '[FRUS 1961–63, I, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v01/d92) (7 a.m.). Made public: FRUS 1961–63, I (1988). Names: Nolting, Diem.'
+    src:
+      c: 9819c6fa
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d92: 1'
     tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, a:polity:la]
   - id: cal.1961-07-14.vietnam-3
     when: July 14
@@ -10089,6 +10097,35 @@ entries:
     c: 'Nolting: the Vinh Binh sweep fairly efficient, most Viet Cong escaping; who will hold the land is in question; civic action under way. Command reforms working; intelligence organization not yet full but promising; Staley group''s briefing of Diem July 11 boosts economic measures; a planning mechanism accepted; on the right track. The sweep shows military action needs quick social and economic follow-up, not yet solved; Diem''s interference in military command should lessen. MAAG''s evaluation of the sweep is coming. USOM and USIS work and Cabinet changes help; joint programs should carry "Made in VietNam", and Saigon''s undertakings must not stand in for results.'
     n: '[FRUS 1961–63, I, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v01/d92). Made public: FRUS 1961–63, I (1988). See [[cal.1961-07-14.vietnam-2]]. Names: Nolting, Diem, Staley.'
     tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, name:staley-eugene, a:place:saigon]
+  - id: cal.1961-07-14.vietnam-8
+    when: July 14
+    date: '1961-07-14'
+    time: 1961-07-13T23:00Z
+    place: saigon
+    thread: vietnam
+    part_of: cal.1961-07-14.vietnam-2
+    c: 'Nolting: two months in the country, much travel with Diem, about 100 kilometers of the Laotian border, the far north not yet; he likes and admires Diem, who would rather be a monk.'
+    n: '[FRUS 1961–63, I, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v01/d92) (7 a.m.). Made public: FRUS 1961–63, I (1988). See [[cal.1961-07-14.vietnam-2]]. Names: Nolting, Diem.'
+    src:
+      c: 71eee8a7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d92: all'
+    tags: [name:nolting-frederick-e-jr]
+  - id: cal.1961-07-14.vietnam-9
+    when: July 14
+    date: '1961-07-14'
+    time: 1961-07-13T23:00Z
+    place: saigon
+    thread: vietnam
+    part_of: cal.1961-07-14.vietnam-2
+    c: Nolting finds Diem's standing no better with the people, the countryside no safer, the Vinh Binh sweep fairly efficient and the command reforms working.{1} Nolting calls Diệm "a man dedicated to high principles", to be backed "to the hilt".{2}
+    n: '[FRUS 1961–63, I, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v01/d92) (7 a.m.); [[w.freedman-kennedys-wars]], 310. Made public: FRUS 1961–63, I (1988). See [[cal.1961-07-14.vietnam-2]]. Names: Nolting, Diem.'
+    src:
+      c: 7e6472d6
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d92: 1'
+        - 'w.freedman-kennedys-wars 310: 2'
+    tags: [name:nolting-frederick-e-jr]
   - id: cal.1961-07-14.congo
     when: July 14
     date: '1961-07-14'
@@ -13135,15 +13172,30 @@ entries:
     place: washington
     thread: vietnam
     also: [laos, thailand, cambodia]
-    c: 'Taylor, U. Alexis Johnson and Rostow discuss the "interconnection" of Southeast Asia''s parts; Johnson agrees to draft general policy guidelines.{1} Johnson is to weigh the evidence of North Vietnamese aggression and the forum for raising it, tentatively the ICC in Vietnam first, then the United Nations. Considered: a Vietnamese, Cambodian and Thai effort against guerrillas, hard but needed in the long run; a program for northeast Thailand; clearing the Pathet Lao pocket at Tchepone despite the cease-fire; and more aggressive limited action against the North on that evidence. Johnson is also to recommend a unified staff organization in Washington.{2} The talk is on organizing a concerted approach to the Southeast Asia problem.{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v24/d141) (para. 5). [FRUS 1961–63, I, doc. 98](https://history.state.gov/historicaldocuments/frus1961-63v01/d98) (memorandum of conversation, Rostow, July 19; copies to Taylor, Robert H. Johnson and Steeves, the original to the President). [FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). Made public: FRUS 1961–63, I (1988). Names: Taylor, U. Alexis Johnson, Rostow.'
+    c: Taylor, U. Alexis Johnson and Rostow discuss the "interconnection" of Southeast Asia's parts; Johnson agrees to draft general policy guidelines.{1} Johnson is to weigh the evidence of North Vietnamese aggression and the forum for raising it, tentatively the ICC in Vietnam first, then the United Nations.{4} Johnson is also to recommend a unified staff organization in Washington.{5} The talk is on organizing a concerted approach to the Southeast Asia problem.{3}
+    n: '[FRUS 1961–63, XXIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v24/d141) (para. 5). [FRUS 1961–63, I, doc. 98](https://history.state.gov/historicaldocuments/frus1961-63v01/d98) (memorandum of conversation, Rostow, July 19; copies to Taylor, Robert H. Johnson and Steeves, the original to the President). [FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). [[w.freedman-kennedys-wars]], 316. Made public: FRUS 1961–63, I (1988). Names: Taylor, U. Alexis Johnson, Rostow.'
     src:
-      c: 76e531e7
+      c: 5c4c9b85
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d6: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d98: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d98: 1, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d141: 3'
+        - 'w.freedman-kennedys-wars 316: 4'
     tags: [name:taylor-maxwell, name:johnson-u-alexis, name:rostow-walt-w, a:polity:th, a:polity:pathet-lao, a:place:tchepone, a:place:washington, a:polity:drv, a:polity:kh]
+  - id: cal.1961-07-18.vietnam-5
+    when: July 18
+    date: '1961-07-18'
+    place: washington
+    thread: vietnam
+    also: [laos, thailand, cambodia]
+    part_of: cal.1961-07-18.vietnam
+    c: Taylor, U. Alexis Johnson and Rostow consider a Vietnamese, Cambodian and Thai effort against guerrillas, hard but needed in the long run; a program for northeast Thailand; clearing the Pathet Lao pocket at Tchepone despite the cease-fire; and more aggressive limited action against the North on that evidence.
+    n: '[FRUS 1961–63, I, doc. 98](https://history.state.gov/historicaldocuments/frus1961-63v01/d98) (memorandum of conversation, Rostow, July 19; copies to Taylor, Robert H. Johnson and Steeves, the original to the President). Made public: FRUS 1961–63, I (1988). See [[cal.1961-07-18.vietnam]]. Names: Taylor, U. Alexis Johnson, Rostow.'
+    src:
+      c: 8ab5dbe8
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d98: all'
+    tags: [name:taylor-maxwell, name:johnson-u-alexis, name:rostow-walt-w]
   - id: cal.1961-07-18.pakistan
     when: July 18
     date: '1961-07-18'
@@ -14465,8 +14517,16 @@ entries:
     also: [defense]
     follows:
       - cal.1961-07-05.vietnam-2
-    c: 'William Bundy asks Lemnitzer for the Joint Chiefs'' views by Aug. 11 on the consequences and effectiveness of reprisals against North Vietnam for Viet Minh subversion in the South: maritime control up to blockade; interdiction patrols by sea south from the 17th parallel, a barrier from the Paracels, and by air across the northern border. They would add to what Kennedy authorized May 11 and be, in a sense, "our equivalent" of the Viet Minh''s guerrilla operations, which rising guerrilla activity may warrant.'
-    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99). Made public: FRUS 1961–63, I (1988). Names: William Bundy, Lemnitzer, Kennedy.'
+    c: 'William Bundy asks Lemnitzer for the Joint Chiefs'' views by Aug. 11 on the consequences and effectiveness of reprisals against North Vietnam for Viet Minh subversion in the South: maritime control up to blockade; interdiction patrols by sea south from the 17th parallel, a barrier from the Paracels, and by air across the northern border.{2} They would add to what Kennedy authorized May 11 and be, in a sense, "our equivalent" of the Viet Minh''s guerrilla operations, which rising guerrilla activity may warrant.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v01/d99). [[w.freedman-kennedys-wars]], 316. Made public: FRUS 1961–63, I (1988). Names: William Bundy, Lemnitzer, Kennedy.'
+    src:
+      c: 2162d97f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d99: 2, 3'
+        - 'w.freedman-kennedys-wars 316: 2'
     tags: [name:bundy-william, name:lemnitzer-lyman-l, name:kennedy-john-f, a:polity:drv]
   - id: cal.1961-07-19.cuba-2
     when: July 19
@@ -15180,15 +15240,16 @@ entries:
     place: washington
     thread: vietnam
     also: [berlin-and-vienna]
-    c: 'Komer, "Are We Pushing Hard Enough in South Vietnam?": "strong political reasons for stepping up momentum"; "a major anti-Communist victory to its credit in the six months before the Berlin crisis is likely to get really hot."'
-    n: '[FRUS 1961–63, I, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v01/d100) (to Rostow); [FRUS 1961–63, V, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v05/d107) (editorial note: to Kennedy). [[w.mann-grand-delusion]], 243. Check: Mann has it to Kennedy. Names: Komer.'
+    c: 'Komer, "Are We Pushing Hard Enough in South Vietnam?": "strong political reasons for stepping up momentum"; "a major anti-Communist victory to its credit in the six months before the Berlin crisis is likely to get really hot."{1}'
+    n: '[FRUS 1961–63, I, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v01/d100) (to Rostow); [FRUS 1961–63, V, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v05/d107) (editorial note: to Kennedy). [[w.mann-grand-delusion]], 243; [[w.freedman-kennedys-wars]], 317. Check: Mann has it to Kennedy. Names: Komer.'
     src:
       c: d7b234e2
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d100: all'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d107: all'
-        - 'w.mann-grand-delusion 243: all'
-        - 'via w.mann-grand-delusion 243 n.27: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d100: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d107: 1'
+        - 'w.mann-grand-delusion 243: 1'
+        - 'via w.mann-grand-delusion 243 n.27: 1'
+        - 'w.freedman-kennedys-wars 317: 1'
     tags: [name:komer-robert-w, a:polity:rvn, a:place:berlin]
     time_range:
       - 1961-07-20T13:00Z
@@ -16394,6 +16455,13 @@ entries:
     c: 'Komer to Bundy: Gilpatric was "feeble" in suggesting that NATO would meet a Berlin crisis only with conventional means; Khrushchev needs reminding of the nuclear dangers.'
     n: '[[w.freedman-kennedys-wars]], 432 n.21. To check: Komer to Bundy, "Nuclear Weapons and Berlin," July 20, 1961, FRUS 1961–63, XIV–XV Supplement, doc. 97 (cited by [[w.freedman-kennedys-wars]], 432 n.21). Names: Komer, Gilpatric, Khrushchev, Bundy.'
     tags: [name:komer-robert-w, name:gilpatric-roswell-l, name:khrushchev-nikita-s, name:bundy-mcgeorge, ok:fields-place]
+  - id: cal.1961-07-20.vietnam-3
+    when: July 20
+    date: '1961-07-20'
+    thread: vietnam
+    c: 'General MacArthur strongly advises Kennedy against sending ground forces to Vietnam: the Communists are expert in guerrilla war and the Americans are not.'
+    n: '[[w.freedman-kennedys-wars]], 318. To check: Memorandum of discussion, July 28, 1961, FRUS 1961–63, I, 252–56 (cited by [[w.freedman-kennedys-wars]], 475 n.14). Names: MacArthur, Kennedy.'
+    tags: [name:macarthur, name:kennedy-john-f]
   - id: cal.1961-07-21.space
     when: July 21
     date: '1961-07-21'
@@ -17716,8 +17784,13 @@ entries:
     thread: laos
     follows:
       - cal.1961-07-21.laos-2
-    c: 'On Rostow''s memorandum on Southeast Asia Kennedy writes: "Too difficult to read."'
-    n: '[FRUS 1961–63, XXIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v24/d141) (n.0). Made public: FRUS 1961–63, XXIV (1994). Names: Kennedy, Rostow. Check: the day of the note.'
+    c: 'On Rostow''s memorandum on Southeast Asia Kennedy writes: "Too difficult to read."{1}'
+    n: '[FRUS 1961–63, XXIV, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v24/d141) (n.0). [[w.freedman-kennedys-wars]], 317. Made public: FRUS 1961–63, XXIV (1994). Names: Kennedy, Rostow. Check: the day of the note.'
+    src:
+      c: 626434bb
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d141: 1'
+        - 'w.freedman-kennedys-wars 317: 1'
     tags: [name:kennedy-john-f, name:rostow-walt-w, ok:name-untagged, a:polity:la]
   - id: cal.1961-07-21.foreign-aid-2
     when: July 21
@@ -22709,16 +22782,37 @@ entries:
     place: washington
     thread: vietnam
     also: [laos]
-    c: 'Taylor and Rostow to Kennedy, "Issues for Decision," for the meeting on Southeast Asia of July 28: one strategy for the whole area, Laos, South Vietnam, Thailand and Cambodia all in danger;{1} "to build as much indigenous military, political and economic strength as we can," while "preparing to intervene with U.S. military force."{2} By the editorial note they put three choices, graceful disengagement, a U.S. attack on North Vietnam, or building up indigenous strength while preparing to step in if things got worse or China did; on Laos the United States would have to settle its sticking point at Geneva, the least acceptable government, what to do if the conference broke down, and whether to accept a divided Laos.{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v24/d147) (editorial note). [FRUS 1961–63, I, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v01/d107). [[w.preston-war-council]], 89. See [[cal.1961-07-28.laos]]. Names: Taylor, Rostow, Kennedy.'
+    c: 'Taylor and Rostow to Kennedy, "Issues for Decision," for the meeting on Southeast Asia of July 28: one strategy for the whole area, Laos, South Vietnam, Thailand and Cambodia all in danger;{1} "to build as much indigenous military, political and economic strength as we can," while "preparing to intervene with U.S. military force."{2} By the editorial note they put three choices, graceful disengagement, a U.S. attack on North Vietnam, or building up indigenous strength while preparing to step in if things got worse or China did.{4}'
+    n: '[FRUS 1961–63, XXIV, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v24/d147) (editorial note). [FRUS 1961–63, I, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v01/d107). [[w.preston-war-council]], 89; [[w.freedman-kennedys-wars]], 317. See [[cal.1961-07-28.laos]]. Names: Taylor, Rostow, Kennedy.'
     src:
-      c: e23d474d
+      c: 220b6321
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d107: 1'
         - 'w.preston-war-council 89: 2'
         - 'via w.preston-war-council 89 n.39: 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d147: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d147: 4'
+        - 'w.freedman-kennedys-wars 317: 4'
     tags: [name:taylor-maxwell, name:rostow-walt-w, name:kennedy-john-f, a:polity:la, a:polity:rvn, a:polity:th, a:polity:kh, a:polity:drv, a:polity:prc, a:polity:us, a:place:geneva]
+    time_range:
+      - 1961-07-27T13:00Z
+      - 1961-07-27T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
+    range_basis: kind
+  - id: cal.1961-07-27.vietnam-5
+    when: July 27
+    date: '1961-07-27'
+    place: washington
+    thread: vietnam
+    also: [laos]
+    part_of: cal.1961-07-27.vietnam
+    c: 'Taylor and Rostow to Kennedy: on Laos the United States would have to settle its sticking point at Geneva, the least acceptable government, what to do if the conference broke down, and whether to accept a divided Laos.'
+    n: '[FRUS 1961–63, XXIV, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v24/d147) (editorial note). See [[cal.1961-07-27.vietnam]]. Names: Taylor, Rostow, Kennedy.'
+    src:
+      c: 0a85625f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d147: all'
+    tags: [name:taylor-maxwell, name:rostow-walt-w, name:kennedy-john-f]
     time_range:
       - 1961-07-27T13:00Z
       - 1961-07-27T21:00Z
@@ -23882,19 +23976,37 @@ entries:
     also: [vietnam]
     follows:
       - cal.1961-07.vietnam
-    c: 'The White House, 11 a.m., on Southeast Asia: Kennedy with Rusk, U. Alexis Johnson, Steeves, Taylor, Bundy, Rostow and Ball. McConaughy and Cottrell are there too.{1} Johnson''s plan: take and hold southern Laos with Laotian, Thai, Vietnamese and American forces should the cease-fire break.{2} Kennedy''s questions show the plan not worked out; he wants it studied.{3} They discuss a new alternative of holding southern Laos with joint U.S., South Vietnamese, Thai and Royal Lao forces and take no decisions; Kennedy is reluctant to go into Laos now, favors pressing the Geneva talks and suggests someone close to him go to Vietnam. Taylor and Steeves have prepared papers for him.{4} Steeves''s final paper on the key Southeast Asia issues bears this day''s date.{5}'
-    n: '[FRUS 1961–63, XXIV, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v24/d151) (the President''s request for priority planning). [FRUS 1961–63, XXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v24/d148). [FRUS 1961–63, XXIII, doc. 415](https://history.state.gov/historicaldocuments/frus1961-63v23/d415) (n.2: "The final paper, July 28", printed in FRUS 1961–63, I, 250–51). [FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). [FRUS 1961–63, I, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v01/d109). [[w.reeves-president-kennedy]], 220–21. [[w.preston-war-council]], 85–86 (Bundy on world opinion and "landing operations in Northern Viet-nam"). The order: after [[cal.1961-07.vietnam]], [FRUS 1961–63, I, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v01/d108), the note on the paper: Steeves brought it to the meeting. To check: FRUS 1961–63, I, 250–51, the final Steeves paper, July 28 (cited by FRUS 1961–63, XXIII, doc. 415 n.2). Names: Rusk, U. Alexis Johnson, Steeves, Taylor, Bundy, Rostow, Ball, Kennedy, McConaughy, Cottrell.'
+    c: 'The White House, 11 a.m., on Southeast Asia: Kennedy with Rusk, U. Alexis Johnson, Steeves, Taylor, Bundy, Rostow and Ball. McConaughy and Cottrell are there too.{1} Johnson''s plan: take and hold southern Laos with Laotian, Thai, Vietnamese and American forces should the cease-fire break.{2} Kennedy''s questions show the plan not worked out; he wants it studied.{3} Taylor and Steeves have prepared papers for him.{7} Steeves''s final paper on the key Southeast Asia issues bears this day''s date.{5}'
+    n: '[FRUS 1961–63, XXIV, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v24/d151) (the President''s request for priority planning). [FRUS 1961–63, XXIV, doc. 148](https://history.state.gov/historicaldocuments/frus1961-63v24/d148). [FRUS 1961–63, XXIII, doc. 415](https://history.state.gov/historicaldocuments/frus1961-63v23/d415) (n.2: "The final paper, July 28", printed in FRUS 1961–63, I, 250–51). [FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). [FRUS 1961–63, I, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v01/d109). [[w.reeves-president-kennedy]], 220–21; [[w.freedman-kennedys-wars]], 318. [[w.preston-war-council]], 85–86 (Bundy on world opinion and "landing operations in Northern Viet-nam"). The order: after [[cal.1961-07.vietnam]], [FRUS 1961–63, I, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v01/d108), the note on the paper: Steeves brought it to the meeting. To check: FRUS 1961–63, I, 250–51, the final Steeves paper, July 28 (cited by FRUS 1961–63, XXIII, doc. 415 n.2). Names: Rusk, U. Alexis Johnson, Steeves, Taylor, Bundy, Rostow, Ball, Kennedy, McConaughy, Cottrell.'
     src:
-      c: 6c036cd1
+      c: 4bd962b4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d109: 1, 2, 3'
         - 'w.reeves-president-kennedy 220–21: 1, 2'
         - 'w.preston-war-council 85–86: 1'
         - 'via w.preston-war-council 86 n.29: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d6: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d6: 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d415: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d148: 1'
+        - 'w.freedman-kennedys-wars 318: 3'
     tags: [name:rusk-dean, name:johnson-u-alexis, name:steeves-john-m, name:taylor-maxwell, name:bundy-mcgeorge, name:rostow-walt-w, name:ball-george-w, name:kennedy-john-f, name:mcconaughy-walter-p-jr, name:cottrell-sterling-j, a:polity:la, a:place:geneva, a:polity:th, a:polity:rvn]
+  - id: cal.1961-07-28.laos-12
+    when: July 28
+    date: '1961-07-28'
+    time: 1961-07-28T15:00Z
+    place: washington
+    thread: laos
+    also: [vietnam]
+    part_of: cal.1961-07-28.laos
+    c: Kennedy and his advisers on Southeast Asia discuss a new alternative of holding southern Laos with joint U.S., South Vietnamese, Thai and Royal Lao forces and take no decisions;{1} Kennedy is reluctant to go into Laos now, favors pressing the Geneva talks and suggests someone close to him go to Vietnam.{2}
+    n: '[FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note); [[w.freedman-kennedys-wars]], 318; [[w.freedman-kennedys-wars]], 319. See [[cal.1961-07-28.laos]]. Names: Kennedy.'
+    src:
+      c: 16b87835
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d6: all'
+        - 'w.freedman-kennedys-wars 318: all'
+        - 'w.freedman-kennedys-wars 319: 2'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-07-28.testing
     when: July 28
     date: '1961-07-28'
@@ -24516,8 +24628,16 @@ entries:
     thread: vietnam
     also: [laos, thailand]
     part_of: cal.1961-07.vietnam
-    c: 'Steeves on Laos: an effective, well-equipped ICC as the minimum price of U.S. military disengagement, not resting the peninsula on the weak royal government; that government steered off a coalition that would be a prelude to Communist takeover; its army trained to resist a breach of the cease-fire or a Pathet Lao offensive; a genuinely neutral Laos still sought, but a divided one under a non-Communist government preferred to a unified Communist-leaning one with a weak control commission. Covert action from Vietnam against the North''s pressure, and if that fails an open hint of retaliation against it.'
-    n: '[FRUS 1961–63, I, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v01/d108). Made public: FRUS 1961–63, I (1988). Names: Steeves. Check: the place.'
+    c: 'Steeves on Laos: an effective, well-equipped ICC as the minimum price of U.S. military disengagement, not resting the peninsula on the weak royal government; that government steered off a coalition that would be a prelude to Communist takeover; its army trained to resist a breach of the cease-fire or a Pathet Lao offensive; a genuinely neutral Laos still sought, but a divided one under a non-Communist government preferred to a unified Communist-leaning one with a weak control commission.{2} Covert action from Vietnam against the North''s pressure, and if that fails an open hint of retaliation against it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 108](https://history.state.gov/historicaldocuments/frus1961-63v01/d108). [[w.freedman-kennedys-wars]], 318. Made public: FRUS 1961–63, I (1988). Names: Steeves. Check: the place.'
+    src:
+      c: a64a5008
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d108: 2, 3'
+        - 'w.freedman-kennedys-wars 318: 3'
     tags: [name:steeves-john-m, i:polity:drv, i:place:hanoi, a:polity:la, a:polity:pathet-lao]
   - id: cal.1961-07-28.testing-8
     when: July 28
@@ -25051,7 +25171,7 @@ entries:
     place: washington
     thread: vietnam
     c: 'Rostow to Kennedy: the questions he and Taylor agree a military mission to Southeast Asia might answer, beginning "are the Vietnamese losing ground, holding their ground, or gaining ground?"{1} Rostow and Taylor suggest terms of reference for a military mission to Vietnam, Thailand and Laos, premature until planning is further along.{2}'
-    n: '[FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). [FRUS 1961–63, I, doc. 110](https://history.state.gov/historicaldocuments/frus1961-63v01/d110). [[w.preston-war-council]], 89–90 (the mission urged). Names: Rostow, Kennedy, Taylor.'
+    n: '[FRUS 1961–63, XXIII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v23/d6) (editorial note). [FRUS 1961–63, I, doc. 110](https://history.state.gov/historicaldocuments/frus1961-63v01/d110). [[w.preston-war-council]], 89–90 (the mission urged); [[w.freedman-kennedys-wars]], 319. Names: Rostow, Kennedy, Taylor.'
     src:
       c: edfc955f
       rows:
@@ -25059,6 +25179,7 @@ entries:
         - 'w.preston-war-council 89–90: 1'
         - 'via w.preston-war-council 90 n.40a: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d6: 2'
+        - 'w.freedman-kennedys-wars 319: 1, 2'
     tags: [name:rostow-walt-w, name:kennedy-john-f, name:taylor-maxwell, a:polity:th, a:polity:la]
     time_range:
       - 1961-07-29T13:00Z

@@ -92,14 +92,15 @@ entries:
     date: '1961-04-01'
     thread: laos
     also: [soviet-union]
-    c: The Soviet Union accepts the American and British proposal for a reconvened Geneva conference on Laos.
-    n: '[FRUS 1961–63, XXIV, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v24/d46) (telegram 2354, Apr. 1, 2 p.m.; Department of State, Central Files, 751J.00/4-161; Confidential; Priority) (the aide-mémoire, handed to Thompson at 11 a.m.). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 238–39; [[w.guan-vietnamese-communists-relations-with]], 189 (Britain and the Soviet Union to appeal for a cease-fire as the conference opens). To check: [[w.foreign-relations-of-the]], XXIV, 111 (Moscow telegram 2366, Apr. 1, 1961) (cited by [[w.guan-vietnamese-communists-relations-with]], 189 n.36); [[w.george-limits-of-coercive-diplomacy]], ch. 2 (David K. Hall, "The Laos Crisis, 1960–61") (cited by [[w.guan-vietnamese-communists-relations-with]], 189 n.37). See [[cal.1961-03-23.laos-3]]. Check: the calendar has Moscow''s support for a cease-fire announced Apr. 7.'
+    c: The Soviet Union accepts the American and British proposal for a reconvened Geneva conference on Laos.{1}
+    n: '[FRUS 1961–63, XXIV, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v24/d46) (telegram 2354, Apr. 1, 2 p.m.; Department of State, Central Files, 751J.00/4-161; Confidential; Priority) (the aide-mémoire, handed to Thompson at 11 a.m.). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 238–39; [[w.guan-vietnamese-communists-relations-with]], 189 (Britain and the Soviet Union to appeal for a cease-fire as the conference opens); [[w.freedman-kennedys-wars]], 297. To check: [[w.foreign-relations-of-the]], XXIV, 111 (Moscow telegram 2366, Apr. 1, 1961) (cited by [[w.guan-vietnamese-communists-relations-with]], 189 n.36); [[w.george-limits-of-coercive-diplomacy]], ch. 2 (David K. Hall, "The Laos Crisis, 1960–61") (cited by [[w.guan-vietnamese-communists-relations-with]], 189 n.37). See [[cal.1961-03-23.laos-3]]. Check: the calendar has Moscow''s support for a cease-fire announced Apr. 7.'
     src:
       c: d83cdb4b
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 238–39: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 238–39: 1'
         - 'w.guan-vietnamese-communists-relations-with 189: ?'
-    tags: [a:polity:ussr, a:place:geneva, a:polity:la, a:polity:uk]
+        - 'w.freedman-kennedys-wars 297: 1'
+    tags: [a:polity:ussr, a:place:geneva, a:polity:la, a:polity:uk, ok:fields-place]
     time_range:
       - 1961-04-01T06:00Z
       - 1961-04-01T14:00Z
@@ -2060,6 +2061,14 @@ entries:
     c: Plehwe reports that Wolf of the American mission says a NATO atomic force is desirable and likely to come if good terms for building and using it can be found, above all whether a militarily defensible rule for the order to use it can be devised; the decision should depend only on whether the alliance gains a recognizable military advantage, which can be judged only with acceptable plans for the rule of use.
     n: '[[w.aapd-1961]], no. 100, 468 n.10. Made public: [[w.aapd-1961]]. To check: Plehwe, Drahtbericht Nr. 322, B 130, Bd. 1996 B (201), PA/AA (cited by [[w.aapd-1961]], no. 100, 468 n.10). Names: Plehwe, Wolf. Check: the day of Wolf''s remarks.'
     tags: [name:friedrich-karl-von-plehwe, name:joseph-wolf]
+  - id: cal.1961-04-04.laos-4
+    when: Apr. 4
+    date: '1961-04-04'
+    thread: laos
+    also: [soviet-union]
+    c: Moscow, seeming ready to back the British and American call for an international conference, demands that it begin without waiting for a cease-fire.
+    n: '[[w.freedman-kennedys-wars]], 297. To check: Telegram and memorandum on the Soviet reply, FRUS 1961–63, XXIV (cited by [[w.freedman-kennedys-wars]], 473 n.9).'
+    tags: [ok:fields-place]
   - id: cal.1961-04-05.opinion
     when: Apr. 5
     date: '1961-04-05'
@@ -7061,14 +7070,18 @@ entries:
     place: washington
     thread: vietnam
     also: [vietnam-johnson-asia]
-    c: 'Rostow to Kennedy, the election in Vietnam over: time for "gearing up the whole VietNam operation." A full-time "back-stop man" in Washington;{1} Nolting briefed by the President; "a possible visit to VietNam in the near future by the Vice President"; Thuần to the United States.{2}'
-    n: '[FRUS 1961–63, I, doc. 27](https://history.state.gov/historicaldocuments/frus1961-63v01/d27). [[w.preston-war-council]], 84. See [[cal.1961-03-29.vietnam]]. Names: Rostow, Kennedy, Nolting, Johnson.'
+    c: 'Rostow to Kennedy, the election in Vietnam over: time for "gearing up the whole VietNam operation."{3} A full-time "back-stop man" in Washington;{4} Nolting briefed by the President; "a possible visit to VietNam in the near future by the Vice President"; Thuần to the United States.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, I, doc. 27](https://history.state.gov/historicaldocuments/frus1961-63v01/d27). [[w.preston-war-council]], 84; [[w.freedman-kennedys-wars]], 309. See [[cal.1961-03-29.vietnam]]. Names: Rostow, Kennedy, Nolting, Johnson.'
     src:
       c: 42c797e9
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d27: 1, 2'
-        - 'w.preston-war-council 84: 1'
-        - 'via w.preston-war-council 84 n.26b: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d27: 3, 4, 2'
+        - 'w.preston-war-council 84: 3, 4'
+        - 'via w.preston-war-council 84 n.26b: 3, 4, 2'
+        - 'w.freedman-kennedys-wars 309: 4'
     tags: [name:rostow-walt-w, name:kennedy-john-f, name:nolting-frederick-e-jr, name:johnson-lyndon-b, a:place:washington, a:polity:us]
     time_range:
       - 1961-04-12T14:00Z
@@ -8707,9 +8720,28 @@ entries:
     place: washington
     thread: laos
     also: [thailand]
-    c: 'Rostow to Kennedy, from the Laos task force: the Communists are thought to delay the cease-fire while Laos crumbles, perhaps already politically as Phoumi seeks a place for himself in a neutral Laos, and militarily as they place troops to collapse the forces guarding Paksane and Thakhek and cut the country in half; the Russians are judged to avoid a major overt move until too late for America to go in, aiming to break the army''s and government''s morale. The consensus: Kennedy, Rusk and McNamara should urgently weigh a SEATO move on the Lebanon pattern, under Plan 5/61, the B-26s being escalation without clear overt cause and the paper''s other steps inadequate; if agreed, consult the British, get the King''s request, alert forces; consider now whether, if London refuses or delay goes on, to do it with Thai and Philippine units.'
-    n: '[FRUS 1961–63, XXIV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v24/d52) (Phoumi seeking a place for himself in a neutral Laos; Communist positioning toward Paksane and Thakhek, whose fall would cut Laos in half; the President, Rusk and McNamara to consider it urgently). Made public: FRUS 1961–63, XXIV (1994). To check: Sullivan''s summary of the Task Force meeting, National Security Files, Laos: General, 4/11/61–4/16/61 (cited by FRUS 1961–63, XXIV, doc. 52 n.1). Names: Rostow, Kennedy, Rusk, McNamara, Phoumi, Savang Vatthana. Check: the place.'
-    tags: [name:rostow-walt-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:phoumi-nosavan, i:polity:us, i:polity:uk, i:polity:th, i:polity:ph, name:savang-vatthana, a:polity:la, a:place:paksane, a:place:thakhek, a:polity:lb, a:place:london, a:polity:ussr]
+    c: 'Rostow to Kennedy, from the Laos task force: the Communists are thought to delay the cease-fire while Laos crumbles, perhaps already politically as Phoumi seeks a place for himself in a neutral Laos, and militarily as they place troops to collapse the forces guarding Paksane and Thakhek and cut the country in half;{2} the Russians are judged to avoid a major overt move until too late for America to go in, aiming to break the army''s and government''s morale.{3}'
+    n: '[FRUS 1961–63, XXIV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v24/d52) (Phoumi seeking a place for himself in a neutral Laos; Communist positioning toward Paksane and Thakhek, whose fall would cut Laos in half; the President, Rusk and McNamara to consider it urgently). [[w.freedman-kennedys-wars]], 297. Made public: FRUS 1961–63, XXIV (1994). To check: Sullivan''s summary of the Task Force meeting, National Security Files, Laos: General, 4/11/61–4/16/61 (cited by FRUS 1961–63, XXIV, doc. 52 n.1). Names: Rostow, Kennedy, Phoumi, Savang Vatthana. Check: the place.'
+    src:
+      c: 5b62b65e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d52: 2, 3'
+        - 'w.freedman-kennedys-wars 297: 2'
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:phoumi-nosavan, i:polity:us, i:polity:uk, i:polity:th, i:polity:ph, name:savang-vatthana, a:polity:la, a:place:paksane, a:place:thakhek, a:polity:lb, a:place:london, a:polity:ussr]
+  - id: cal.1961-04-13.laos-6
+    when: Apr. 13
+    date: '1961-04-13'
+    place: washington
+    thread: laos
+    also: [thailand]
+    part_of: cal.1961-04-13.laos-3
+    c: 'The Laos task force''s consensus, by Rostow to Kennedy: Kennedy, Rusk and McNamara should urgently weigh a SEATO move on the Lebanon pattern, under Plan 5/61, the B-26s being escalation without clear overt cause and the paper''s other steps inadequate; if agreed, consult the British, get the King''s request, alert forces; consider now whether, if London refuses or delay goes on, to do it with Thai and Philippine units.'
+    n: '[FRUS 1961–63, XXIV, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v24/d52) (Phoumi seeking a place for himself in a neutral Laos; Communist positioning toward Paksane and Thakhek, whose fall would cut Laos in half; the President, Rusk and McNamara to consider it urgently). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-04-13.laos-3]]. Names: Rostow, Kennedy, Rusk, McNamara.'
+    src:
+      c: 75c56a69
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d52: all'
+    tags: [name:rostow-walt-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s]
   - id: cal.1961-04-13.laos-4
     when: Apr. 13
     date: '1961-04-13'
@@ -9639,8 +9671,17 @@ entries:
     time: 1961-04-14T16:30Z
     place: washington
     thread: vietnam
-    c: 'State and Joint Chiefs, on Vietnam''s election: Jenkins calls it a significant victory for Diệm, who held the countryside despite the Viet Cong: turnout about 90 percent, 75 in Saigon; Diệm about 89 percent, 64 in Saigon, probably because rivals were better known in the towns; no evidence of blatant fraud. The army did surprisingly well, and the attacks had little effect on the vote. The government releases much more on the Viet Cong and its countermeasures; American reporting is up, probably largely because correspondents came for the election.'
-    n: '[FRUS 1961–63, I, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v01/d29) (the second agenda item; the first omitted in print). Made public: FRUS 1961–63, I (1988). Names: Jenkins, Diệm.'
+    c: 'State and Joint Chiefs, on Vietnam''s election: Jenkins calls it a significant victory for Diệm, who held the countryside despite the Viet Cong: turnout about 90 percent, 75 in Saigon;{2} Diệm about 89 percent, 64 in Saigon, probably because rivals were better known in the towns;{3} no evidence of blatant fraud. The army did surprisingly well, and the attacks had little effect on the vote. The government releases much more on the Viet Cong and its countermeasures; American reporting is up, probably largely because correspondents came for the election.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, I, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v01/d29) (the second agenda item; the first omitted in print). [[w.freedman-kennedys-wars]], 309. Made public: FRUS 1961–63, I (1988). Names: Jenkins, Diệm.'
+    src:
+      c: 2561ca71
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d29: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 309: 3'
     tags: [name:jenkins-alfred-les, name:ngo-dinh-diem, i:polity:rvn, i:polity:us, a:place:saigon]
     time_zone: America/New_York
   - id: cal.1961-04-14.vietnam-2
@@ -11296,12 +11337,13 @@ entries:
     place: moscow
     thread: laos
     also: [soviet-union]
-    c: Souvanna Phouma, Souphanouvong and Quinim Pholsena in the Soviet Union; the Russians press on Souvanna their sincere wish for a neutral Laos.
-    n: '[[w.guan-vietnamese-communists-relations-with]], 190. To check: BBC, Summary of World Broadcasts, Soviet Union, SWB/SU/616/A3/1; SWB/SU/618/A3/1; SWB/SU/620/A3/2; SWB/SU/621/A3/3 (Souvanna Phouma''s visit to Moscow) (cited by [[w.guan-vietnamese-communists-relations-with]], 190 n.43). Names: Souvanna Phouma, Souphanouvong, Quinim Pholsena.'
+    c: Souvanna Phouma, Souphanouvong and Quinim Pholsena in the Soviet Union; the Russians press on Souvanna their sincere wish for a neutral Laos.{1} In mid-April Souvanna Phouma and Souphanouvong call for a cease-fire, to be checked a week later by the control commission and followed by a new international conference, then go on to Peking and Hanoi.{2}
+    n: '[[w.guan-vietnamese-communists-relations-with]], 190; [[w.freedman-kennedys-wars]], 303. To check: BBC, Summary of World Broadcasts, Soviet Union, SWB/SU/616/A3/1; SWB/SU/618/A3/1; SWB/SU/620/A3/2; SWB/SU/621/A3/3 (Souvanna Phouma''s visit to Moscow) (cited by [[w.guan-vietnamese-communists-relations-with]], 190 n.43). Names: Souvanna Phouma, Souphanouvong, Quinim Pholsena.'
     src:
-      c: 8bbc3086
+      c: dce03d95
       rows:
-        - 'via x.1961-04.swb-su-616-621-souvanna-phouma-moscow: ?'
+        - 'via x.1961-04.swb-su-616-621-souvanna-phouma-moscow: 1'
+        - 'w.freedman-kennedys-wars 303: 2'
     tags: [polity:la, polity:pathet-lao, polity:ussr, name:souvanna-phouma, name:souphanouvong, name:quinim-pholsena, a:polity:ussr, a:polity:la]
   - id: cal.1961-04-16.china-leadership-11
     when: Apr. 16
@@ -15938,7 +15980,7 @@ entries:
     date: '1961-04-20'
     thread: laos
     c: 'Kennedy turns the American military advisers in Laos, in civilian clothes till now, into a Military Assistance Advisory Group: uniforms, and with the Laotian troops in the field.{1}'
-    n: '[[w.schlesinger-thousand-days-1965]], 336, by Schlesinger''s account; [[w.sorensen-kennedy]], 646 (the order for the advisers to don their uniforms); [[w.anthony-war-in-northern-laos]], 48; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 241 (the PEO made a MAAG; seven new battalions); [[w.poole-joint-chiefs-of-staff]], 127 (by Apr. 20, the PEO to be a MAAG, seven more battalions, more T-6s). Check: the order and its day in the record. Check: Kaplan, 241, gives Apr. 19. Check: Toye (169) dates the advisers'' donning of uniforms to 19 April; here Apr. 20. To check: SECSTATE to AmEmb Vientiane, 1118, Apr. 16, 1961 (cited by [[w.anthony-war-in-northern-laos]], 48 n.72). See [[cal.1961-03-09.laos]]. Names: Kennedy.'
+    n: '[[w.schlesinger-thousand-days-1965]], 336, by Schlesinger''s account; [[w.sorensen-kennedy]], 646 (the order for the advisers to don their uniforms); [[w.anthony-war-in-northern-laos]], 48; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 241 (the PEO made a MAAG; seven new battalions); [[w.poole-joint-chiefs-of-staff]], 127 (by Apr. 20, the PEO to be a MAAG, seven more battalions, more T-6s); [[w.freedman-kennedys-wars]], 300. Check: the order and its day in the record. Check: Kaplan, 241, gives Apr. 19. Check: Toye (169) dates the advisers'' donning of uniforms to 19 April; here Apr. 20. To check: SECSTATE to AmEmb Vientiane, 1118, Apr. 16, 1961 (cited by [[w.anthony-war-in-northern-laos]], 48 n.72). See [[cal.1961-03-09.laos]]. Names: Kennedy.'
     src:
       c: 4c1e8f4d
       rows:
@@ -15948,6 +15990,7 @@ entries:
         - 'via w.anthony-war-in-northern-laos 48 n.72: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 241: 1'
         - 'w.poole-joint-chiefs-of-staff 127: 1'
+        - 'w.freedman-kennedys-wars 300: 1'
     tags: [name:kennedy-john-f, a:polity:la]
     short: the advisers in uniform
     time_range:
@@ -16156,7 +16199,7 @@ entries:
     follows:
       - cal.1961-04-20.cuba-2
     c: 'Kennedy, at the Cabinet meeting, puts Gilpatric at the head of a Presidential Task Force on Vietnam, with the White House, State, the CIA and USIA: an appraisal of the danger of Communist domination and the means to prevent it.{1}'
-    n: '[FRUS 1961–63, I, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v01/d31) (editorial note: Kennedy names Gilpatric at the 11 a.m. Cabinet meeting; the task force). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 266–67; [[w.mann-grand-delusion]], 232 (the task force); [[w.preston-war-council]], 80 (the task force; its drafts of Apr. 26). McNamara''s memorandum of that afternoon is its own entry. The order: after [[cal.1961-04-20.cuba-2]], [FRUS 1961–63, I, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v01/d31) (the task force named at the Cabinet meeting). Names: Kennedy, Gilpatric.'
+    n: '[FRUS 1961–63, I, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v01/d31) (editorial note: Kennedy names Gilpatric at the 11 a.m. Cabinet meeting; the task force). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 266–67; [[w.mann-grand-delusion]], 232 (the task force); [[w.preston-war-council]], 80 (the task force; its drafts of Apr. 26); [[w.freedman-kennedys-wars]], 310. McNamara''s memorandum of that afternoon is its own entry. The order: after [[cal.1961-04-20.cuba-2]], [FRUS 1961–63, I, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v01/d31) (the task force named at the Cabinet meeting). Names: Kennedy, Gilpatric.'
     src:
       c: 58dc56f6
       rows:
@@ -16165,6 +16208,7 @@ entries:
         - 'w.mann-grand-delusion 232: 1'
         - 'via w.mann-grand-delusion 232 n.25: 1'
         - 'w.preston-war-council 80: 1'
+        - 'w.freedman-kennedys-wars 310: 1'
     tags: [name:kennedy-john-f, name:gilpatric-roswell-l]
     time_zone: America/New_York
   - id: cal.1961-04-20.defense-2
@@ -21562,7 +21606,7 @@ entries:
     place: washington
     thread: laos
     c: 'Kennedy with Bowles, McNamara, Burke, Rostow and Bundy on Laos, the Cabinet Room: the cables from Vientiane, the Laotian army "on the ropes."{1} The advisers agree a large war there unjustified, even at the loss of Laos; Kennedy refuses to decide against intervention, and presses Macmillan, through Bruce, and the British and French envoys for a cease-fire.{2} Naval forces into the South China Sea and the Gulf of Siam; the forces for Laos under SEATO''s plans alerted.{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v24/d62) (the meeting, by Bundy''s memorandum). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 241 (the naval forces, the alert); [[w.schlesinger-thousand-days-1965]], 337 (the reports of Pathet Lao attacks, Apr. 26); [[w.poole-joint-chiefs-of-staff]], 128 (McNamara, Nitze, Burke acting chairman; CINCPAC to prepare for moves into South Vietnam and Thailand for air strikes); [[w.rust-before-the-quagmire]], 260 (the army "on the ropes", the naval move and the alert); [[w.rust-before-the-quagmire]], 260–61 and n.14 (the army "on the ropes"; the naval move; Kennedy''s refusal to rule out intervention; not the meeting''s members). Names: Kennedy, Bowles, McNamara, Burke, Rostow, Bundy, Macmillan, Bruce. Check: Kaplan''s note for the naval forces cites Harriman''s cable of May 1 ([FRUS 1961–63, XXIV, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v24/d74)), which does not name them.'
+    n: '[FRUS 1961–63, XXIV, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v24/d62) (the meeting, by Bundy''s memorandum). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 241 (the naval forces, the alert); [[w.schlesinger-thousand-days-1965]], 337 (the reports of Pathet Lao attacks, Apr. 26); [[w.poole-joint-chiefs-of-staff]], 128 (McNamara, Nitze, Burke acting chairman; CINCPAC to prepare for moves into South Vietnam and Thailand for air strikes); [[w.rust-before-the-quagmire]], 260 (the army "on the ropes", the naval move and the alert); [[w.rust-before-the-quagmire]], 260–61 and n.14 (the army "on the ropes"; the naval move; Kennedy''s refusal to rule out intervention; not the meeting''s members); [[w.freedman-kennedys-wars]], 300. Names: Kennedy, Bowles, McNamara, Burke, Rostow, Bundy, Macmillan, Bruce. Check: Kaplan''s note for the naval forces cites Harriman''s cable of May 1 ([FRUS 1961–63, XXIV, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v24/d74)), which does not name them.'
     src:
       c: 7f8e8fad
       rows:
@@ -21573,6 +21617,7 @@ entries:
         - 'w.poole-joint-chiefs-of-staff 128: ?'
         - 'w.rust-before-the-quagmire 260: ?'
         - 'w.rust-before-the-quagmire 260–61 and n.14: ?'
+        - 'w.freedman-kennedys-wars 300: 2'
     tags: [name:kennedy-john-f, name:bowles-chester, name:mcnamara-robert-s, name:burke-arleigh-a, name:rostow-walt-w, name:bundy-mcgeorge, name:macmillan-harold, name:bruce-david-k-e, a:polity:la, a:place:vientiane, a:place:south-china-sea, a:polity:fr]
     short: the April meetings on intervention
   - id: cal.1961-04-26.cuba
@@ -21640,16 +21685,20 @@ entries:
     when: Apr. 26
     date: '1961-04-26'
     thread: laos
-    c: Muong Sai fallen; Phoumi appeals for air strikes. Brown asks authority to fly the B-26s if the enemy moves south of the Lik River or takes the high ground over Luang Prabang, Paksane or Savannakhet.{1} Brown reports Siho's forces north of the Nam Lik of bad morale; he asks that SEATO allies be told, the Soviets warned, Sarit cleared with, and the British, Australians and French alerted; he sees no other course if the enemy presses past those limits, though it would wreck the cease-fire talks.{2}
-    n: '[FRUS 1961–63, XXIV, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v24/d60) (Brown''s telegram 1943, Top Secret, received at 12:26 p.m.). [[w.anthony-war-in-northern-laos]], 49; [[w.rust-before-the-quagmire]], 260 and n.12 (Brown''s request to employ the B-26s; not the Muong Sai fall, Phoumi''s appeal or the conditions); [[w.beschloss-crisis-years]], 160. To check: AmEmb Vientiane to SECSTATE, 1943, Apr. 26, 1961 (cited by [[w.anthony-war-in-northern-laos]], 49 n.78). Names: Phoumi Nosavan, Brown.'
+    c: Muong Sai fallen;{3} Phoumi appeals for air strikes. Brown asks authority to fly the B-26s if the enemy moves south of the Lik River or takes the high ground over Luang Prabang, Paksane or Savannakhet.{4} Brown reports Siho's forces north of the Nam Lik of bad morale; he asks that SEATO allies be told, the Soviets warned, Sarit cleared with, and the British, Australians and French alerted; he sees no other course if the enemy presses past those limits, though it would wreck the cease-fire talks.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XXIV, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v24/d60) (Brown''s telegram 1943, Top Secret, received at 12:26 p.m.). [[w.anthony-war-in-northern-laos]], 49; [[w.rust-before-the-quagmire]], 260 and n.12 (Brown''s request to employ the B-26s; not the Muong Sai fall, Phoumi''s appeal or the conditions); [[w.beschloss-crisis-years]], 160; [[w.freedman-kennedys-wars]], 300. To check: AmEmb Vientiane to SECSTATE, 1943, Apr. 26, 1961 (cited by [[w.anthony-war-in-northern-laos]], 49 n.78). Names: Phoumi Nosavan, Brown.'
     src:
       c: f9ab0a06
       rows:
-        - 'w.anthony-war-in-northern-laos 49: 1'
-        - 'via w.anthony-war-in-northern-laos 49 n.78: 1'
+        - 'w.anthony-war-in-northern-laos 49: 3, 4'
+        - 'via w.anthony-war-in-northern-laos 49 n.78: 3, 4'
         - 'w.rust-before-the-quagmire 260 and n.12: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d60: 2'
-        - 'w.beschloss-crisis-years 160: 1, 2'
+        - 'w.beschloss-crisis-years 160: 3, 4, 2'
+        - 'w.freedman-kennedys-wars 300: 4'
     tags: [name:phoumi-nosavan, name:brown-winthrop-g, a:place:luang-prabang, a:place:paksane, a:place:savannakhet, a:polity:ussr, a:polity:fr, ok:fields-time, ok:fields-place]
   - id: cal.1961-04-26.cuba-bay-of-pigs
     when: Apr. 26
@@ -21986,8 +22035,16 @@ entries:
     date: '1961-04-26'
     place: washington
     thread: vietnam
-    c: 'Kennedy to Diệm, on his second inauguration: congratulations; the United States stands firmly with him; the treaty of amity and economic relations and the Saigon–Biên Hòa highway mark the cooperation; the Communist-instigated guerrilla war failed to disrupt the elections. Durbrow to deliver it.'
-    n: '[FRUS 1961–63, I, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v01/d34). Made public: FRUS 1961–63, I (1988). Names: Kennedy, Diệm, Durbrow.'
+    c: 'Kennedy to Diệm, on his second inauguration: congratulations;{2} the United States stands firmly with him; the treaty of amity and economic relations and the Saigon–Biên Hòa highway mark the cooperation; the Communist-instigated guerrilla war failed to disrupt the elections. Durbrow to deliver it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, I, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v01/d34). [[w.freedman-kennedys-wars]], 309. Made public: FRUS 1961–63, I (1988). Names: Kennedy, Diệm, Durbrow.'
+    src:
+      c: dd95bd7e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d34: 2, 3'
+        - 'w.freedman-kennedys-wars 309: 2'
     tags: [name:kennedy-john-f, name:ngo-dinh-diem, name:durbrow-elbridge, a:polity:us, a:place:saigon, a:place:bien-hoa]
   - id: cal.1961-04-26.vietnam-3
     when: Apr. 26
@@ -22570,14 +22627,19 @@ entries:
     also: [vietnam-congress]
     follows:
       - cal.1961-04-27.laos
-    c: 'Kennedy calls in the congressional leaders after the NSC, Johnson with him.{1} McNamara on the means of intervening in Laos; Burke for intervening, or all Southeast Asia lost. By Bowles''s telegram to Rusk, "Mansfield at one end of spectrum and Bridges at other," but "complete unanimity" against American forces in Laos; "probably ... considerable support" for them in Thailand and South Vietnam.{2} Mansfield: "fruitless"; Dirksen: "nothing to show for it"; Russell: "get our people out and write the country off."{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 65](https://history.state.gov/historicaldocuments/frus1961-63v24/d65) (Bowles to Rusk, Tosec 23, Apr. 27, 10:31 p.m.). [[w.mann-grand-delusion]], 230–31; [[w.beschloss-crisis-years]], 161. After the NSC: FRUS 1961–63, XXIV, doc. 65 ("Following NSC meeting this morning"). Made public: FRUS 1961–63, XXIV. Check: Bowles gives "complete unanimity" against forces in Laos, Bridges among them; Mann, Bridges for sending them. To check: [[w.gibbons-u-s-government-and]], II, 29; [[w.johnson-right-hand-of-power]], 324 (cited by [[w.mann-grand-delusion]], 231 n.19, for the senators'' words); the memorandum of the meeting, NSF, Clifton Series, Kennedy Library (cited by FRUS 1961–63, XXIV, doc. 65 n.2). See [[cal.1961-04-27.laos]]. Names: Kennedy, Johnson, McNamara, Burke, Bowles, Rusk, Mansfield, Bridges, Dirksen, Russell.'
+    c: 'Kennedy calls in the congressional leaders after the NSC, Johnson with him.{1} McNamara on the means of intervening in Laos;{4} Burke for intervening, or all Southeast Asia lost. By Bowles''s telegram to Rusk, "Mansfield at one end of spectrum and Bridges at other," but "complete unanimity" against American forces in Laos; "probably ... considerable support" for them in Thailand and South Vietnam.{5} Mansfield: "fruitless"; Dirksen: "nothing to show for it"; Russell: "get our people out and write the country off."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: '[FRUS 1961–63, XXIV, doc. 65](https://history.state.gov/historicaldocuments/frus1961-63v24/d65) (Bowles to Rusk, Tosec 23, Apr. 27, 10:31 p.m.). [[w.mann-grand-delusion]], 230–31; [[w.beschloss-crisis-years]], 161; [[w.freedman-kennedys-wars]], 300; [[w.freedman-kennedys-wars]], 301. After the NSC: FRUS 1961–63, XXIV, doc. 65 ("Following NSC meeting this morning"). Made public: FRUS 1961–63, XXIV. Check: Bowles gives "complete unanimity" against forces in Laos, Bridges among them; Mann, Bridges for sending them. To check: [[w.gibbons-u-s-government-and]], II, 29; [[w.johnson-right-hand-of-power]], 324 (cited by [[w.mann-grand-delusion]], 231 n.19, for the senators'' words); the memorandum of the meeting, NSF, Clifton Series, Kennedy Library (cited by FRUS 1961–63, XXIV, doc. 65 n.2). See [[cal.1961-04-27.laos]]. Names: Kennedy, Johnson, McNamara, Burke, Bowles, Rusk, Mansfield, Bridges, Dirksen, Russell.'
     src:
       c: 60b35da3
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d65: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d65: 1, 4, 5'
         - 'w.mann-grand-delusion 230–31: 1, 3'
-        - 'w.beschloss-crisis-years 161: 1, 2, 3'
+        - 'w.beschloss-crisis-years 161: 1, 4, 5, 3'
+        - 'w.freedman-kennedys-wars 300: 1'
+        - 'w.freedman-kennedys-wars 301: 5'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:mcnamara-robert-s, name:burke-arleigh-a, name:bowles-chester, name:rusk-dean, name:mansfield-mike, name:bridges-henry-s, name:dirksen-everett, name:russell-richard-b, a:polity:la, a:polity:th, a:polity:rvn]
     time_range:
       - 1961-04-27T14:00Z
@@ -23924,8 +23986,17 @@ entries:
     also: [vietnam]
     follows:
       - cal.1961-04-27.laos-7
-    c: 'Rusk from Ankara to Bowles: they may be on the verge of a cease-fire and tolerable settlement or of military involvement that could escalate to war in Asia, perhaps the world; assess the bloc''s readiness to press for a Communist Laos, Chinese forces'' moves above all. No special national interest in large war in Laos, but collective security; if SEATO allies will not back it, think hard; Asian neutrals must help hold up the American umbrella. Show peaceful intent, convict the bloc of aggression against Khrushchev''s professions; military steps limited, with UN efforts.'
-    n: '[FRUS 1961–63, XXIV: Laos Crisis, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v24/d66) (Secto 11, Apr. 28, 10 a.m.). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1961-04-27.laos-7]], FRUS 1961–63, XXIV, doc. 66 (the telegram answers Tosec 15). Names: Rusk, Bowles, Khrushchev.'
+    c: 'Rusk from Ankara to Bowles: they may be on the verge of a cease-fire and tolerable settlement or of military involvement that could escalate to war in Asia, perhaps the world; assess the bloc''s readiness to press for a Communist Laos, Chinese forces'' moves above all.{2} No special national interest in large war in Laos, but collective security; if SEATO allies will not back it, think hard;{3} Asian neutrals must help hold up the American umbrella. Show peaceful intent, convict the bloc of aggression against Khrushchev''s professions; military steps limited, with UN efforts.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XXIV: Laos Crisis, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v24/d66) (Secto 11, Apr. 28, 10 a.m.). [[w.freedman-kennedys-wars]], 301. Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1961-04-27.laos-7]], FRUS 1961–63, XXIV, doc. 66 (the telegram answers Tosec 15). Names: Rusk, Bowles, Khrushchev.'
+    src:
+      c: a9860910
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d66: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 301: 3'
     tags: [name:rusk-dean, name:bowles-chester, name:khrushchev-nikita-s, a:place:ankara, a:polity:la, a:polity:prc]
     time_zone: Europe/Istanbul
   - id: cal.1961-04-28.laos-5
@@ -23935,8 +24006,17 @@ entries:
     thread: laos
     also: [vietnam, thailand, cambodia, taiwan]
     part_of: cal.1961-04-28.laos-4
-    c: 'Rusk: if forces go, give the military a clear mission, full diplomatic support and no leading strings; the President must hear the contingencies first, fighting in Korea, attacks on Okinawa, Japan, the offshore islands and Formosa. Much turns on the Lao, King and Phoumi above all; if their attitude is unsatisfactory, the United States might consider holding the Mekong and southern Laos to secure Thailand, Cambodia and Vietnam, reacting violently to any push. Steps of the past three days just right; Laos cannot be let be overrun without SEATO resistance and the utmost effort for world support.'
-    n: '[FRUS 1961–63, XXIV: Laos Crisis, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v24/d66). Made public: FRUS 1961–63, XXIV (1994). Names: Rusk, Phoumi Nosavan, Savang Vatthana.'
+    c: 'Rusk: if forces go, give the military a clear mission, full diplomatic support and no leading strings;{2} the President must hear the contingencies first, fighting in Korea, attacks on Okinawa, Japan, the offshore islands and Formosa.{3} Much turns on the Lao, King and Phoumi above all; if their attitude is unsatisfactory, the United States might consider holding the Mekong and southern Laos to secure Thailand, Cambodia and Vietnam, reacting violently to any push. Steps of the past three days just right; Laos cannot be let be overrun without SEATO resistance and the utmost effort for world support.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, XXIV: Laos Crisis, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v24/d66). [[w.freedman-kennedys-wars]], 301. Made public: FRUS 1961–63, XXIV (1994). Names: Rusk, Phoumi Nosavan, Savang Vatthana.'
+    src:
+      c: 6a99245b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d66: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 301: 3'
     tags: [name:rusk-dean, name:phoumi-nosavan, name:savang-vatthana, a:place:okinawa, a:polity:jp, a:polity:roc, a:polity:us, a:place:mekong, a:polity:la, a:polity:th, a:polity:kh]
   - id: cal.1961-04-28.vietnam-5
     when: Apr. 28
@@ -24966,6 +25046,15 @@ entries:
     c: 'Kennedy lets off steam to Billings about Eisenhower''s lecture at Camp David: "exceedingly unimpressed" with the General, "completely misinformed" and "rather pleased that all the troubles inherited from him had come to roost with the new administration."'
     n: '[[w.beschloss-crisis-years]], 145. To check: LeMoyne Billings, diary, Apr. 29, 1961 (cited by [[w.beschloss-crisis-years]], 145). Names: Kennedy, Billings, Eisenhower.'
     tags: [name:kennedy-john-f, name:lemoyne-billings, name:eisenhower-dwight-d, ok:fields-place, a:place:camp-david]
+  - id: cal.1961-04-29.laos-8
+    when: Apr. 29
+    date: '1961-04-29'
+    place: washington
+    thread: laos
+    part_of: cal.1961-04-29.laos
+    c: 'At Rusk''s meeting on Laos, Burke, sitting for Lemnitzer, argues that "each time you give ground it is harder to stand next time", and that a later stand in Vietnam and Thailand would take "the works"; Decker, that "we cannot win a conventional war in Southeast Asia; if we go in, we should go in to win, and that means bombing Hanoi, China and maybe even using nuclear weapons." Decker would move troops into Thailand and South Vietnam to see whether that brings a cease-fire. McNamara closes: the situation is "worsening by the hour".'
+    n: '[[w.freedman-kennedys-wars]], 302. See [[cal.1961-04-29.laos]]. Names: Burke, Lemnitzer, Decker, McNamara, Rusk.'
+    tags: [name:burke-arleigh-a, name:decker-george-h, name:mcnamara-robert-s, name:rusk-dean, name:lemnitzer-lyman-l]
   - id: cal.1961-04-30.cuba-bay-of-pigs
     when: Apr. 30
     date: '1961-04-30'
@@ -26780,3 +26869,12 @@ entries:
     c: By April Cuba has 125 Soviet-bloc tanks, 167,000 rifles, 7,250 machine guns and much antiaircraft and antitank support, though none of the promised MiG fighters; Dulles fears they will come soon.
     n: '[[w.freedman-kennedys-wars]], 128. To check: Fursenko and Naftali, *One Hell of a Gamble*, 92; Bissell, *Reflections of a Cold Warrior*, 163; CIA Briefing Paper, Cuba, Feb. 17, 1961 (cited by [[w.freedman-kennedys-wars]], 128 n.21). Names: Dulles.'
     tags: [name:dulles-allen-w]
+  - id: cal.1961-04.laos-3
+    when: Apr., late
+    date: 1961-04
+    at: before 1961-04-21
+    thread: laos
+    also: [press]
+    c: Kennedy lets it be known through James Reston of the *New York Times* that he will not follow "military moves which would transform the fiasco in Cuba into a disaster in Laos."
+    n: '[[w.freedman-kennedys-wars]], 302. To check: Michael R. Beschloss, *The Crisis Years*, 161; David Kaiser, *American Tragedy*, 51 (cited by [[w.freedman-kennedys-wars]], 474 n.27). Names: Kennedy, Reston.'
+    tags: [name:kennedy-john-f, name:reston-james]

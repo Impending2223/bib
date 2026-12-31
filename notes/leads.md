@@ -8600,3 +8600,11 @@ Points to settle:
 - Cordier and Rusk, Oct. 27 (Rusk, *As I Saw It*, 240-41; Blight and Welch, *On the Brink*, 173-74).
 - FRUS 1961-63, XXII, docs. 87-122 (the Taiwan crisis of 1962): largely not in the calendar, only those the book cites read; worth a job.
 - Slips in the book's notes: ch. 25 n.6 has 4 January 1961 for Jan. 4, 1963, n.4 18 February 1962 for 1963; ch. 27 cites FRUS XII for documents in XXII; n. 249 n.1 Dec. 31, 1961; 264 n.10 prints Kohler's telegram as 1862; 273 n.8 July 15, 1961.
+
+## Freedman, Kennedy's Wars, pp. 287-420 (Dec. 31, 2026; notes/book-checks/freedman{e,f}-sonnet.md)
+
+- U. Alexis Johnson, "Internal Defense and the Foreign Service" (p. 292 n.18): the article's date.
+- Rostow, *The Diffusion of Power*, 290 (p. 355).
+- George Ball, "JFK's Big Moment" (p. 331 n.6): not held.
+- Souvanna Phouma's "necessary ingredients" (p. 382): FRUS 1961-63, XXIV, 488-89, for the day.
+- The Basic National Security Policy history and Bundy's view: FRUS 1961-63, VIII, 538 (p. 400 n.6).

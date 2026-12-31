@@ -5611,17 +5611,33 @@ entries:
     place: washington
     thread: vietnam
     also: [press, missile-crisis]
-    c: 'News conference, on Vietnam: ten or eleven times as many men there as a year ago; "We don''t see the end of the tunnel, but I must say I don''t think it is darker than it was a year ago, and in some ways lighter."{1} On the articles of Stevenson''s part in the Executive Committee: Stevenson "renders very distinguished service."{2} "I''m going to keep my old friends. But I am responsible for many things under the Constitution, but not for what they write."{3} The article is Bartlett''s and Stewart Alsop''s.{4} The strategic hamlet proposal goes ahead and in some phases the military program has succeeded, but guerrilla war takes ten or eleven to one.{5}'
-    n: '[FRUS 1961–63, III, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v03/d106) (n.2 and point 2, quoting 1962 Pub. Papers 870). The President''s News Conference of December 12, 1962, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926), at 873 (Stevenson). [[w.reeves-president-kennedy]], 444; [[w.sorensen-kennedy]], 315. [[w.sorensen-kennedy]], 315 (the answer, of the Bartlett and Stewart Alsop article; to Sorensen later: "I''ve never told Bartlett what to write, so I can''t start telling him what not to write"). Names: Kennedy, Stevenson, Stewart Alsop, Bartlett.'
+    c: 'News conference, on Vietnam: ten or eleven times as many men there as a year ago;{6} "We don''t see the end of the tunnel, but I must say I don''t think it is darker than it was a year ago, and in some ways lighter."{7} The strategic hamlet proposal goes ahead and in some phases the military program has succeeded, but guerrilla war takes ten or eleven to one.{5}'
+    n: '[FRUS 1961–63, III, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v03/d106) (n.2 and point 2, quoting 1962 Pub. Papers 870). The President''s News Conference of December 12, 1962, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926), at 873 (Stevenson). [[w.reeves-president-kennedy]], 444; [[w.freedman-kennedys-wars]], 361–62. [[w.sorensen-kennedy]], 315 (the answer, of the Bartlett and Stewart Alsop article; to Sorensen later: "I''ve never told Bartlett what to write, so I can''t start telling him what not to write"). Names: Kennedy.'
     src:
-      c: bfc841f7
+      c: d3302707
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2, 3'
-        - 'w.reeves-president-kennedy 444: 1'
-        - 'w.sorensen-kennedy 315: 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 6, 7'
+        - 'w.reeves-president-kennedy 444: 6, 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d106: 5'
-    tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:bartlett-charles, name:alsop-stewart]
+        - 'w.freedman-kennedys-wars 361–62: 7'
+    tags: [name:kennedy-john-f]
     aliases: [cal.1962-12-12.press-and-broadcasting]
+  - id: cal.1962-12-12.vietnam-2
+    when: Dec. 12
+    date: '1962-12-12'
+    time: 1962-12-12T21:00Z
+    place: washington
+    thread: press
+    also: [missile-crisis]
+    part_of: cal.1962-12-12.vietnam
+    c: 'News conference, on the articles of Stevenson''s part in the Executive Committee: Stevenson "renders very distinguished service."{1} "I''m going to keep my old friends. But I am responsible for many things under the Constitution, but not for what they write."{2} The article is Bartlett''s and Stewart Alsop''s.{3}'
+    n: 'The President''s News Conference of December 12, 1962, [1962 Pub. Papers 866](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926), at 873 (Stevenson); [[w.sorensen-kennedy]], 315. See [[cal.1962-12-12.vietnam]]. Names: Stevenson, Stewart Alsop, Bartlett.'
+    src:
+      c: 2c0cfd85
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=926: 1, 2'
+        - 'w.sorensen-kennedy 315: 2, 3'
+    tags: [name:stevenson-adlai-e, name:bartlett-charles, name:alsop-stewart]
   - id: cal.1962-12-12.testing
     when: Dec. 12
     date: '1962-12-12'
@@ -9395,16 +9411,20 @@ entries:
     date: '1962-12-18'
     place: washington
     thread: vietnam-congress
-    c: 'Mansfield''s confidential report to Kennedy on his trip: the strategic hamlets "an immense job of social engineering," on great outlays of aid for many years;{1} confidence in Diệm, but Nhu''s growing power, "the great danger of unbridled power."{2} "We are once again at the beginning of the beginning." A "truly massive commitment" of American forces "most emphatically" not recommended.{3}'
-    n: '[FRUS 1961–63, II, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v02/d330). [[w.gibbons-u-s-government-and]], II, 132; [[w.bernstein-guns-or-butter]], 326 (the report "realistic and extremely gloomy"). [[w.mann-grand-delusion]], 273–75 (Diệm and Nhu; the beginning; the massive commitment). Names: Mansfield, Kennedy, Ngô Đình Diệm, Ngô Đình Nhu.'
+    c: 'Mansfield''s confidential report to Kennedy on his trip: the strategic hamlets "an immense job of social engineering," on great outlays of aid for many years;{1} confidence in Diệm, but Nhu''s growing power, "the great danger of unbridled power."{2} "We are once again at the beginning of the beginning."{4} A "truly massive commitment" of American forces "most emphatically" not recommended.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: '[FRUS 1961–63, II, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v02/d330). [[w.gibbons-u-s-government-and]], II, 132; [[w.bernstein-guns-or-butter]], 326 (the report "realistic and extremely gloomy"); [[w.freedman-kennedys-wars]], 361. [[w.mann-grand-delusion]], 273–75 (Diệm and Nhu; the beginning; the massive commitment). Names: Mansfield, Kennedy, Ngô Đình Diệm, Ngô Đình Nhu.'
     src:
       c: 227d34c4
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d330: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d330: 1, 2, 4, 5'
         - 'w.gibbons-u-s-government-and II, 132: 1, 2'
-        - 'w.mann-grand-delusion 273–75: 2, 3'
-        - 'via w.mann-grand-delusion 275 n.15: 2, 3'
+        - 'w.mann-grand-delusion 273–75: 2, 4, 5'
+        - 'via w.mann-grand-delusion 275 n.15: 2, 4, 5'
         - 'w.bernstein-guns-or-butter 326: 1'
+        - 'w.freedman-kennedys-wars 361: 5'
     tags: [name:mansfield-mike, name:kennedy-john-f, name:ngo-dinh-diem, name:ngo-dinh-nhu]
     short: Mansfield's report
     time_range:
@@ -12537,10 +12557,11 @@ entries:
     date: '1962-12-26'
     place: palm-beach
     thread: vietnam
-    c: 'Mansfield reports to Kennedy at Palm Beach.{1} The war not being won; more Americans make it an American war.{2} Check the date.{3} By Mansfield''s account, Kennedy: "You expect me to believe this? This isn''t what my people are telling me."{4} By his account of 1969, he advised "a curb and then a withdrawal."{5}'
-    n: 'Mansfield''s report of Dec. 18, [FRUS vol. 2, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v02/d330). [[w.gibbons-u-s-government-and]], II, 132–33 (Palm Beach, Dec. 26, two hours on Lake Worth, by Mansfield''s oral history; the report''s words); [[w.bernstein-guns-or-butter]], 326 (Kennedy, to O''Donnell later: "I got angry with Mike for disagreeing with our policy so completely, and I got angry with myself because I felt myself agreeing with him"); [[w.schlesinger-robert-kennedy-and-his]], 710 (Mansfield, "in private," tells Kennedy he is wrong to keep on sending advisers; Kennedy, to O''Donnell: "I got angry with Mike for disagreeing with our policy so completely," "and I got angry with myself because I found myself agreeing with him"; no day, no place); [[w.odonnell-johnny-we-hardly-knew]], 15 (Mansfield, back from Southeast Asia at the President''s request, to Kennedy at Palm Beach: curb the reinforcements and withdraw; Kennedy to O''Donnell afterward: "I got angry with Mike for disagreeing with our policy so completely, and I got angry with myself because I found myself agreeing with him"; the day not given). [[w.selverstone-kennedy-withdrawal]], 96–97 (the report; Palm Beach, "the day after Christmas"). [[w.reeves-president-kennedy]], 442–44 (Mansfield''s report). [[w.mann-grand-delusion]], 273, 275–76 (Palm Beach, the cruise; Kennedy''s words and the advice, by Mansfield''s accounts). Made public: the report of Dec. 18, S. Doc. 93-11 (Apr. 1973). To check: Mansfield''s oral history, June 3, 1964, 24, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 133 n.148); [[w.al-vietnam-and-southeast-asia]]; [[w.oberdorfer-senator-mansfield-2003]]; Mike Mansfield, oral history, 24, Kennedy Library (cited by [[w.reeves-president-kennedy]], 443); Mansfield to Joe McCarthy, Oct. 6, 1969, XIX, 587, Mansfield Papers (cited by [[w.mann-grand-delusion]], 276 n.17, for the advice). See [[cal.1961-01-28.vietnam]]. Names: Mansfield, Kennedy. Check: the date; Gibbons and Mann both give Dec. 26, by Mansfield''s accounts.'
+    also: [vietnam-congress-mansfield]
+    c: 'Mansfield reports to Kennedy at Palm Beach.{1} The war not being won; more Americans make it an American war.{2} Check the date.{3} By Mansfield''s account, Kennedy: "You expect me to believe this? This isn''t what my people are telling me."{4} By his account of 1969, he advised "a curb and then a withdrawal."{5} Afterwards, by O''Donnell''s account, Kennedy: "I got angry with Mike for disagreeing with our policy so completely, and I got angry with myself because I found myself agreeing with him."{6}'
+    n: 'Mansfield''s report of Dec. 18, [FRUS vol. 2, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v02/d330). [[w.gibbons-u-s-government-and]], II, 132–33 (Palm Beach, Dec. 26, two hours on Lake Worth, by Mansfield''s oral history; the report''s words); [[w.bernstein-guns-or-butter]], 326 (Kennedy, to O''Donnell later: "I got angry with Mike for disagreeing with our policy so completely, and I got angry with myself because I felt myself agreeing with him"); [[w.schlesinger-robert-kennedy-and-his]], 710 (Mansfield, "in private," tells Kennedy he is wrong to keep on sending advisers; Kennedy, to O''Donnell: "I got angry with Mike for disagreeing with our policy so completely," "and I got angry with myself because I found myself agreeing with him"; no day, no place); [[w.odonnell-johnny-we-hardly-knew]], 15 (Mansfield, back from Southeast Asia at the President''s request, to Kennedy at Palm Beach: curb the reinforcements and withdraw; Kennedy to O''Donnell afterward: "I got angry with Mike for disagreeing with our policy so completely, and I got angry with myself because I found myself agreeing with him"; the day not given). [[w.selverstone-kennedy-withdrawal]], 96–97 (the report; Palm Beach, "the day after Christmas"). [[w.reeves-president-kennedy]], 442–44 (Mansfield''s report). [[w.mann-grand-delusion]], 273, 275–76 (Palm Beach, the cruise; Kennedy''s words and the advice, by Mansfield''s accounts). [[w.freedman-kennedys-wars]], 361 (Kennedy reads the report after Christmas, sailing off Florida; the words end "agreeing with it"). Made public: the report of Dec. 18, S. Doc. 93-11 (Apr. 1973). To check: Mansfield''s oral history, June 3, 1964, 24, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 133 n.148); [[w.al-vietnam-and-southeast-asia]]; [[w.oberdorfer-senator-mansfield-2003]]; Mike Mansfield, oral history, 24, Kennedy Library (cited by [[w.reeves-president-kennedy]], 443); Mansfield to Joe McCarthy, Oct. 6, 1969, XIX, 587, Mansfield Papers (cited by [[w.mann-grand-delusion]], 276 n.17, for the advice). See [[cal.1961-01-28.vietnam]]. Names: Mansfield, Kennedy. Check: the date; Gibbons and Mann both give Dec. 26, by Mansfield''s accounts.'
     src:
-      c: 36a22b73
+      c: 6ccc3801
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d330: 2'
         - 'w.gibbons-u-s-government-and II, 132–33: 1, 2'
@@ -12555,10 +12576,12 @@ entries:
         - 'w.mann-grand-delusion 273, 275–76: 1, 4, 5'
         - 'via w.mann-grand-delusion 276 n.16: 4'
         - 'via w.mann-grand-delusion 276 n.17: 5'
-        - 'w.bernstein-guns-or-butter 326: 1, 4'
-        - 'w.schlesinger-robert-kennedy-and-his 710: ?'
-        - 'w.odonnell-johnny-we-hardly-knew 15: 1'
+        - 'w.bernstein-guns-or-butter 326: 1, 4, 6'
+        - 'w.schlesinger-robert-kennedy-and-his 710: 6'
+        - 'w.odonnell-johnny-we-hardly-knew 15: 1, 6'
+        - 'w.freedman-kennedys-wars 361: 6'
     tags: [name:mansfield-mike, name:kennedy-john-f, a:place:palm-beach]
+    aliases: [cal.1962-12.vietnam]
     short: Mansfield's report
   - id: cal.1962-12-26.civil-rights-the-executive
     when: Dec. 26
@@ -13844,6 +13867,14 @@ entries:
     c: 'Legation Counselor Dietrich reports from Addis Ababa that legal and practical difficulties will probably make returning the German land impossible, and money compensation will have to be chosen: third parties have bought plots in the capital, and building since the war has so confused titles that Ethiopia''s weak administration could hardly clear them.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 328, 1438 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Dietrich, report no. 1255, Dec. 28, 1962 (B 86 (Referat V 7), Bd. 584, cited by [[w.akten-zur-auswartigen-politik]], no. 328, 1438 n.8). The order: after [[cal.1962-06-28.ethiopia]], the record''s sequence. Names: Dietrich.'
     tags: [name:hans-dietrich, a:place:addis-ababa, a:polity:et]
+  - id: cal.1962-12-28.vietnam
+    when: Dec. 28
+    date: '1962-12-28'
+    thread: vietnam
+    also: [laos]
+    c: Harriman complains to Dobrynin that no sign has come that the Soviet Union was ready for a practical solution on Vietnam. Pushkin had proposed removing Diệm; Harriman had countered that Ulbricht should be replaced too, which ended that talk.
+    n: '[[w.freedman-kennedys-wars]], 345. To check: Memorandum of conversation, Dec. 28, 1962, FRUS 1961–63, V, 599 (cited by [[w.freedman-kennedys-wars]], 479 n.15). Names: Harriman, Dobrynin, Pushkin, Ngô Đình Diệm, Ulbricht.'
+    tags: [name:harriman-w-averell, name:dobrynin-anatoly, name:pushkin-georgiyi-maksimovich, name:ngo-dinh-diem, name:ulbricht-walter]
   - id: cal.1962-12-29.cuba
     when: Dec. 29
     date: '1962-12-29'

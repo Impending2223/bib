@@ -5208,18 +5208,22 @@ entries:
     date: '1962-06-11'
     thread: laos
     also: [thailand]
-    c: 'Phoumi, moved by his relative Sarit, accepts a government under Souvanna: Souvanna premier and defense minister;{1} Phoumi and Souphanouvong deputy premiers with a veto, Phoumi finance minister; seven seats for the neutralists, four each for the Phoumists and the Pathet Lao, four for right-wing neutralists.{2}'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 255; [[w.poole-joint-chiefs-of-staff]], 137; [[w.lich-su-khang-chien-chong-my]], III, 133 (June 12, 1962: the three Lao parties agree to form a coalition government); [[w.guan-vietnamese-communists-relations-with]], 225 (June 12, the Plain of Jars: the three princes agree on the coalition); [[w.ddf-1962]], I, no. 186, 606 n.1. [[w.ddf-1962]], I, no. 193, 663 n.2 (June 12 at Khang Khay: the three princes sign, investing Souvanna premier of a government of national union). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the princes'' agreement). Check: the day: the princes'' agreement on the Plain of Jars June 12 by [[w.guan-vietnamese-communists-relations-with]], 225. Names: Phoumi Nosavan, Sarit, Souvanna Phouma, Souphanouvong.'
+    c: 'Phoumi, moved by his relative Sarit, accepts a government under Souvanna: Souvanna premier and defense minister;{1} Phoumi and Souphanouvong deputy premiers with a veto, Phoumi finance minister;{3} seven seats for the neutralists, four each for the Phoumists and the Pathet Lao, four for right-wing neutralists.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 255; [[w.poole-joint-chiefs-of-staff]], 137; [[w.lich-su-khang-chien-chong-my]], III, 133 (June 12, 1962: the three Lao parties agree to form a coalition government); [[w.guan-vietnamese-communists-relations-with]], 225 (June 12, the Plain of Jars: the three princes agree on the coalition); [[w.ddf-1962]], I, no. 186, 606 n.1. [[w.ddf-1962]], I, no. 193, 663 n.2 (June 12 at Khang Khay: the three princes sign, investing Souvanna premier of a government of national union). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the princes'' agreement). [[w.freedman-kennedys-wars]], 350. Check: the day: the princes'' agreement on the Plain of Jars June 12 by [[w.guan-vietnamese-communists-relations-with]], 225. Names: Phoumi Nosavan, Sarit, Souvanna Phouma, Souphanouvong.'
     src:
       c: 3d6c35f7
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 255: 1, 2'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 255: 1, 3, 4'
         - 'w.poole-joint-chiefs-of-staff 137: 1'
         - 'w.lich-su-khang-chien-chong-my III, 133: 1'
         - 'w.guan-vietnamese-communists-relations-with 225: ?'
         - 'w.ddf-1962 I, no. 186, 606 n.1: 1'
         - 'w.ddf-1962 I, no. 193, 663 n.2: ?'
         - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.17: ?'
+        - 'w.freedman-kennedys-wars 350: 1, 3'
     tags: [name:phoumi-nosavan, name:sarit-thanarat, name:souvanna-phouma, name:souphanouvong, a:polity:pathet-lao]
     variants:
       - unit: '1'
@@ -5989,8 +5993,13 @@ entries:
     date: '1962-06-12'
     thread: laos
     also: [soviet-union]
-    c: 'Khrushchev to Kennedy, by cable: "Good news has come from Laos," perhaps a turning point for the Laotians and for peace in Southeast Asia; their understanding at Vienna on a neutral and independent Laos has begun to become a reality. Kennedy replies that he shares the view that the reports are very encouraging.'
-    n: '[[w.beschloss-crisis-years]], 398. Made public: [[w.beschloss-crisis-years]] (1991). To check: Khrushchev to Kennedy, June 12, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 398). Names: Khrushchev, Kennedy. Check: the day of Kennedy''s reply.'
+    c: 'Khrushchev to Kennedy, by cable: "Good news has come from Laos," perhaps a turning point for the Laotians and for peace in Southeast Asia; their understanding at Vienna on a neutral and independent Laos has begun to become a reality. Kennedy replies that he shares the view that the reports are very encouraging.{1}'
+    n: '[[w.beschloss-crisis-years]], 398; [[w.freedman-kennedys-wars]], 350. Made public: [[w.beschloss-crisis-years]] (1991). To check: Khrushchev to Kennedy, June 12, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 398). Names: Khrushchev, Kennedy. Check: the day of Kennedy''s reply.'
+    src:
+      c: 12d493a8
+      rows:
+        - 'w.beschloss-crisis-years 398: 1'
+        - 'w.freedman-kennedys-wars 350: 1'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place, a:polity:la, a:place:vienna]
   - id: cal.1962-06-12.romania
     when: June 12
@@ -9542,8 +9551,16 @@ entries:
     follows:
       - cal.1962-06-18.thailand
       - cal.1962-06-19.laos
-    c: Having spoken to the President, Robert Kennedy tells Bolshakov the troops will start to leave Thailand within ten days and he will be kept informed; asked whether all will go, he says the allies must be consulted and makes no promise, though that is plainly what Bolshakov wants.
-    n: '[FRUS 1961–63, XXIII, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v23/d455). Made public: FRUS 1961–63, XXIII (1994). Names: Robert Kennedy, Kennedy, Bolshakov. Check: the day.'
+    c: Having spoken to the President, Robert Kennedy tells Bolshakov the troops will start to leave Thailand within ten days and he will be kept informed;{2} asked whether all will go, he says the allies must be consulted and makes no promise, though that is plainly what Bolshakov wants.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XXIII, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v23/d455). [[w.freedman-kennedys-wars]], 350. Made public: FRUS 1961–63, XXIII (1994). Names: Robert Kennedy, Kennedy, Bolshakov. Check: the day.'
+    src:
+      c: ae4f1f6b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d455: 2, 3'
+        - 'w.freedman-kennedys-wars 350: 2'
     tags: [name:kennedy-robert-f, name:kennedy-john-f, name:bolshakov-georgi, polity:us, polity:ussr, a:polity:th]
   - id: cal.1962-06-19.yugoslavia-2
     when: June 19
@@ -11704,7 +11721,7 @@ entries:
     date: '1962-06-23'
     thread: laos
     c: Souvanna Phouma's coalition formed, with Souphanouvong and Phoumi.{1} Souvanna Phouma also holds Defense; Souphanouvong has Economics, Phoumi Finance.{2} Nixon opposes the coalition, when it is agreed in 1962, as "communist victory on the installment plan through the fraud of neutrality."{3}
-    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). [[w.black-richard-m-nixon]], 570 (the coalition; Nixon''s opposition; Nixon opposes the coalition, when it …). Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan, Nixon.'
+    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). [[w.black-richard-m-nixon]], 570 (the coalition; Nixon''s opposition; Nixon opposes the coalition, when it …); [[w.freedman-kennedys-wars]], 350. Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan, Nixon.'
     src:
       c: d98058c2
       rows:
@@ -11719,6 +11736,7 @@ entries:
         - 'w.ddf-1962 II, no. 151, 416 n.3: 1, 2'
         - 'w.ddf-1962 II, no. 218, 610 n.1: 1'
         - 'w.black-richard-m-nixon 570: 3'
+        - 'w.freedman-kennedys-wars 350: 1'
     tags: [name:souvanna-phouma, name:souphanouvong, name:phoumi-nosavan, name:nixon-richard-m]
     short: the coalition
   - id: cal.1962-06-23.king

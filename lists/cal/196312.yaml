@@ -5211,16 +5211,20 @@ entries:
     place: washington
     thread: vietnam
     also: [laos]
-    c: 'Forrestal to Johnson, for McNamara''s trip to Saigon: the Viet Cong strong in the delta provinces south of Saigon, the "most urgent current problem"; a new hamlet program "rather easy for us to do, since it would draw heavily from the old Strategic Hamlet Program."{1} Intelligence operations across the Laotian border, under the CIA.{2}'
-    n: '[FRUS 1961–63, IV, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v04/d360). [[w.preston-war-council]], 133–34, 141–42. Names: Forrestal, Johnson, McNamara.'
+    c: 'Forrestal to Johnson, for McNamara''s trip to Saigon: the Viet Cong strong in the delta provinces south of Saigon, the "most urgent current problem";{3} a new hamlet program "rather easy for us to do, since it would draw heavily from the old Strategic Hamlet Program."{4} Intelligence operations across the Laotian border, under the CIA.{2} He finds tight police control has prevented any progress in clandestine work against the North; larger operations are worth exploring only if tied to a political program for a reaction from Hanoi, neither program nor capacity yet existing, and first the government must reach the villages.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, IV, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v04/d360). [[w.preston-war-council]], 133–34, 141–42; [[w.freedman-kennedys-wars]], 406. Names: Forrestal, Johnson, McNamara.'
     src:
-      c: 372bd1b1
+      c: fb10df27
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d360: 1, 2'
-        - 'w.preston-war-council 133–34: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d360: 3, 4, 2'
+        - 'w.preston-war-council 133–34: 3, 4'
         - 'w.preston-war-council 141–42: 2'
-        - 'via w.preston-war-council 134 n.13a: 1'
+        - 'via w.preston-war-council 134 n.13a: 3, 4'
         - 'via w.preston-war-council 142 n.30a: 2'
+        - 'w.freedman-kennedys-wars 406: 3, 5'
     tags: [name:forrestal-michael-v, name:johnson-lyndon-b, name:mcnamara-robert-s, a:place:saigon, a:polity:la]
     time_range:
       - 1963-12-11T14:00Z
@@ -6435,6 +6439,15 @@ entries:
     c: 'Johnson to representatives of 64 companies joining Plans for Progress, the program under which employers promise to end job discrimination: 115 companies have signed, but "We still have a long way to go."'
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2267, 2270. See [[cal.1963-12-12.transition-and-staff]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1963-12-12.vietnam-2
+    when: Dec. 12
+    date: '1963-12-12'
+    place: washington
+    thread: vietnam
+    also: [vietnam-34a]
+    c: McNamara asks Lodge for plans with "varying levels of pressure" to make Hanoi see that a Communist victory will not be accepted and escalation will go as far as its defeat requires.
+    n: '[[w.freedman-kennedys-wars]], 406–7. To check: McNamara to Lodge, Dec. 12, 1963, FRUS 1961–63, IV, 702–3; Gibbons, III, 3 (cited by [[w.freedman-kennedys-wars]], 487 n.29). Names: McNamara, Lodge.'
+    tags: [name:mcnamara-robert-s, name:lodge-henry-cabot]
   - id: cal.1963-12-13.opinion-5
     when: Dec. 13
     date: '1963-12-13'
@@ -6530,14 +6543,18 @@ entries:
     date: '1963-12-13'
     place: washington
     thread: vietnam
-    c: 'The Defense Intelligence Agency to McNamara, "The Viet Cong Improved Combat Effectiveness and Insurgency Posture": no spectacular gains in the year, but the Viet Cong''s combat capability sustained and improved; unless the army does better, their activity will probably increase.'
-    n: '[Carroll to McNamara, Dec. 13, 1963, FRUS 1961–63, IV, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v04/d366) (the title). [[w.mcnamara-in-retrospect]], ch. 4 at n.7 (the assessment). See [[cal.1963-11-26.vietnam]]. Names: McNamara.'
+    c: 'The Defense Intelligence Agency to McNamara, "The Viet Cong Improved Combat Effectiveness and Insurgency Posture": no spectacular gains in the year, but the Viet Cong''s combat capability sustained and improved;{2} unless the army does better, their activity will probably increase.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[Carroll to McNamara, Dec. 13, 1963, FRUS 1961–63, IV, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v04/d366) (the title). [[w.mcnamara-in-retrospect]], ch. 4 at n.7 (the assessment). [[w.freedman-kennedys-wars]], 401. See [[cal.1963-11-26.vietnam]]. Names: McNamara.'
     src:
       c: '25453108'
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d366: all'
-        - 'w.mcnamara-in-retrospect ch. 4 at n.7: ?'
-        - 'via x.1963-12-13.carroll-dia-to-mcnamara-dec-13-1963: all'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d366: 2, 3'
+        - 'via x.1963-12-13.carroll-dia-to-mcnamara-dec-13-1963: 2, 3'
+        - 'w.freedman-kennedys-wars 401: 2'
+        - 'w.mcnamara-in-retrospect ch. 4 at n.7: 3'
     tags: [name:mcnamara-robert-s, name:carroll-joseph-f]
     time_range:
       - 1963-12-13T14:00Z
@@ -11002,10 +11019,11 @@ entries:
     date: '1963-12-21'
     place: washington
     thread: vietnam
-    c: 'McNamara to Johnson after two days in Saigon: "The situation is very disturbing."{1} Unless reversed in two or three months, neutralization at best, more likely a Communist-controlled state.{2} The Minh government "indecisive and drifting."{3}'
-    n: '[FRUS 1964–68, I, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v01/d5) (McCone, of the December visit). [FRUS 1961–63, IV, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v04/d374). [[w.gibbons-u-s-government-and]], II, 211–12; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 499–500; [[w.dallek-flawed-giant]], 101; [[w.mcnamara-in-retrospect]], ch. 4 at nn.9–11 (the meetings in Saigon Dec. 19–20; the report''s words; Lodge, by McNamara''s report, without contact with Harkins, unable to take advice). [[w.caro-passage-of-power]], 532–35; [[w.cosmas-joint-chiefs-of-staff-2012]], 10–11 (after his visit to Saigon; "very disturbing"; neutralization at best in two or three months; the government indecisive and drifting; the mission in disarray); [[w.lich-su-khang-chien-chong-my]], III, 330 (McNamara''s report "Situation in Vietnam", Dec. 21, 1963); [[w.lich-su-khang-chien-chong-my]], III, 330–31 (McNamara''s memorandum "The Situation in Vietnam" of Dec. 21, 1963 to Johnson: a government unstable, the American mission weak, the Viet Cong gaining; three measures). [[w.logevall-choosing-war]], 89–90 (the trip from Dec. 18; the words; not the Minh government''s "drifting"); [[w.moyar-triumph-forsaken]], 283. [[w.selverstone-kennedy-withdrawal]], 213 (the report''s words; not the Minh government). To check: [[w.shapley-promise-and-power]]; [[w.mcmaster-dereliction-of-duty-1997]]; [[w.ahern-cia-and-the-generals]]; [[w.lam-history-of-south-vietnam-2021]]; [FRUS 1961–63, IV, doc. 373](https://history.state.gov/historicaldocuments/frus1961-63v04/d373) (Sullivan, "Report of McNamara Visit to Saigon, December 19–20, 1963," Dec. 21, 1963; cited by [[w.moyar-triumph-forsaken]], 283 n.38). See [[cal.1963-11-01.vietnam]]. Names: McNamara, Johnson, Dương Văn Minh.'
+    also: [vietnam-34a]
+    c: 'McNamara to Johnson after two days in Saigon: "The situation is very disturbing."{1} Unless reversed in two or three months, neutralization at best, more likely a Communist-controlled state.{2} The Minh government "indecisive and drifting."{3} The American team in disarray, Lodge ("a loner") and Harkins barely consulting; Vietnamese reporting blamed for ignorance since July.{4} Cross-border work in Laos neither acceptable nor effective; only covert sabotage and psychological operations proposed, "maximum pressure with minimum risk": OPLAN 34A.{5}'
+    n: '[FRUS 1964–68, I, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v01/d5) (McCone, of the December visit). [FRUS 1961–63, IV, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v04/d374). [[w.gibbons-u-s-government-and]], II, 211–12; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 499–500; [[w.dallek-flawed-giant]], 101; [[w.mcnamara-in-retrospect]], ch. 4 at nn.9–11 (the meetings in Saigon Dec. 19–20; the report''s words; Lodge, by McNamara''s report, without contact with Harkins, unable to take advice). [[w.caro-passage-of-power]], 532–35; [[w.cosmas-joint-chiefs-of-staff-2012]], 10–11 (after his visit to Saigon; "very disturbing"; neutralization at best in two or three months; the government indecisive and drifting; the mission in disarray); [[w.lich-su-khang-chien-chong-my]], III, 330 (McNamara''s report "Situation in Vietnam", Dec. 21, 1963); [[w.lich-su-khang-chien-chong-my]], III, 330–31 (McNamara''s memorandum "The Situation in Vietnam" of Dec. 21, 1963 to Johnson: a government unstable, the American mission weak, the Viet Cong gaining; three measures); [[w.freedman-kennedys-wars]], 407; [[w.freedman-kennedys-wars]], 406. [[w.logevall-choosing-war]], 89–90 (the trip from Dec. 18; the words; not the Minh government''s "drifting"); [[w.moyar-triumph-forsaken]], 283. [[w.selverstone-kennedy-withdrawal]], 213 (the report''s words; not the Minh government). To check: [[w.shapley-promise-and-power]]; [[w.mcmaster-dereliction-of-duty-1997]]; [[w.ahern-cia-and-the-generals]]; [[w.lam-history-of-south-vietnam-2021]]; [FRUS 1961–63, IV, doc. 373](https://history.state.gov/historicaldocuments/frus1961-63v04/d373) (Sullivan, "Report of McNamara Visit to Saigon, December 19–20, 1963," Dec. 21, 1963; cited by [[w.moyar-triumph-forsaken]], 283 n.38); William Colby, *Honorable Men*, 219–20; *Pentagon Papers*, III, 151 (cited by [[w.freedman-kennedys-wars]], 487 n.31). See [[cal.1963-11-01.vietnam]]. Names: McNamara, Johnson, Dương Văn Minh, Lodge, Harkins.'
     src:
-      c: 053e9806
+      c: 'b69cd18b'
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 499–500: 1, 2, 3'
         - 'w.dallek-flawed-giant 101: 1, 2'
@@ -11022,13 +11040,16 @@ entries:
         - 'via w.moyar-triumph-forsaken 283 n.38b: 1, 2, 3'
         - 'w.selverstone-kennedy-withdrawal 213: 1, 2'
         - 'via w.selverstone-kennedy-withdrawal 213 n.43: 1, 2'
-        - 'w.mcnamara-in-retrospect ch. 4 at nn.9–11: 1, 2, 3'
+        - 'w.mcnamara-in-retrospect ch. 4 at nn.9–11: 1, 2, 3, 4'
         - 'via x.1963-12-21.mcnamara-to-johnson-dec-21-1963: 1, 2, 3'
         - 'via x.1963-12-21.sullivan-report-of-mcnamara-visit-to: 1'
-        - 'w.cosmas-joint-chiefs-of-staff-2012 10–11: 1, 2, 3'
+        - 'w.cosmas-joint-chiefs-of-staff-2012 10–11: 1, 2, 3, 4'
         - 'w.lich-su-khang-chien-chong-my III, 330: 1'
-        - 'w.lich-su-khang-chien-chong-my III, 330–31: 1, 2, 3'
-    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:duong-van-minh, place:saigon, a:place:saigon]
+        - 'w.lich-su-khang-chien-chong-my III, 330–31: 1, 2, 3, 4'
+        - 'w.freedman-kennedys-wars 407: 3, 4, 5'
+        - 'w.freedman-kennedys-wars 406: 1'
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:duong-van-minh, place:saigon, a:place:saigon, name:lodge-henry-cabot, name:harkins-paul-d]
+    aliases: [cal.1963-12-21.vietnam-5]
   - id: cal.1963-12-21.specials
     when: Dec. 21
     date: '1963-12-21'
@@ -11573,6 +11594,15 @@ entries:
     c: McNamara asks the Joint Chiefs, for the 1964 program and budget reviews, for force objectives and their rationale in the Five-Year Force Structure and Financial Program format, their views on personnel by June 15, 1964, with their comments on his tentative decisions.
     n: '[FRUS 1964–68, X, doc. 21](https://history.state.gov/historicaldocuments/frus1964-68v10/d21) (as the Chiefs recite it, n.3). Made public: FRUS 1964–68, X (2001). To check: McNamara to the Joint Chiefs, Dec. 21, 1963, "Program and Budget Reviews Calendar Year 1964 Schedule," Washington National Records Center, OSD Files: FRC 330 69 A 7425 (cited by FRUS 1964–68, X, doc. 21 n.3). Names: McNamara.'
     tags: [name:mcnamara-robert-s, polity:us]
+  - id: cal.1963-12-21.vietnam-4
+    when: Dec. 21
+    date: '1963-12-21'
+    place: washington
+    thread: vietnam
+    also: [vietnam-34a]
+    c: 'Krulak reports: warn the North by covert means that support of the Viet Cong will bring punishment, then go to the escalating program, ready to stop when the help stops; the bulk of resources is in country. The plan goes to an interdepartmental group.'
+    n: '[[w.freedman-kennedys-wars]], 407. To check: Report by Krulak on McNamara''s visit, Dec. 21, 1963, FRUS 1961–63, IV, 702–3 (cited by [[w.freedman-kennedys-wars]], 487 n.30). Names: Krulak.'
+    tags: [name:krulak-victor-h]
   - id: cal.1963-12-22.china-leadership
     when: Dec. 22
     date: '1963-12-22'

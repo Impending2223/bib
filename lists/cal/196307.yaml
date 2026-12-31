@@ -900,6 +900,15 @@ entries:
     c: 'The Central Committee approved drafts for Mongolia''s joining the Warsaw Pact: a protocol of the members'' consent, a second extending the Article 4 pledge of aid against attack in Europe to members outside Europe, ratification to be lodged in Warsaw, and a communiqué.'
     n: 'Drafts approved by the Central Committee on July 3 (Protocol 104), printed with Protocol 107. [[w.prezidium-tsk-kpss-1954]], III, 551–53 (docs. 295.1.2–295.1.4). Made public: 2008. Check: the place.'
     tags: [polity:ussr, polity:mn, a:polity:mn, a:place:warsaw]
+  - id: cal.1963-07-03.press-and-broadcasting
+    when: July 3
+    date: '1963-07-03'
+    place: saigon
+    thread: press
+    also: [vietnam-saigon]
+    c: 'Halberstam in the *New York Times*: "some American officials" want a new government in Saigon and "some young military officers" are ready to oblige, but would like an American public call for change; any statement critical of Diệm would touch off a military strike.'
+    n: '[[w.freedman-kennedys-wars]], 364. To check: Halberstam''s dispatch, *New York Times*, July 3, 1963, as quoted in Hammer, *A Death in November*, 156; William M. Hammond, *Reporting Vietnam*, 11 (cited by [[w.freedman-kennedys-wars]], 482 n.26). Names: Halberstam, Diệm.'
+    tags: [name:halberstam-david, name:ngo-dinh-diem]
   - id: cal.1963-07-04.elections-1964
     when: July 4
     date: '1963-07-04'
@@ -947,16 +956,21 @@ entries:
     time: 1963-07-04T15:00Z
     place: washington
     thread: vietnam-saigon
-    c: 'The White House, 11 to 11:50 a.m., recorded: Kennedy with Ball, Harriman, Bundy, Hilsman and Forrestal on the Buddhist crisis.{1} Getting rid of the Nhus judged not possible; coup attempts expected within four months whatever Diệm does. Hilsman: the chances of chaos after a coup much less than a year before. The timing of Nolting''s return and Lodge''s arrival discussed.{2}'
-    n: '[FRUS 1961–63, III, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v03/d205); [John F. Kennedy, George W. Ball, McGeorge Bundy, Michael V. Forrestal, W. Averell Harriman and Roger Hilsman, 11 a.m.](https://prde.upress.virginia.edu/conversations/4003051), JFK Meeting Tape 96.2 (PRDE only). [[w.reeves-president-kennedy]], 540–41; [[w.odonnell-johnny-we-hardly-knew]], 426 (Thursday, the Fourth of July: Kennedy "had to spend the morning of the holiday in an urgent meeting on the Vietnam situation"; not the hour, the participants or the business). Made public: FRUS 1961–63, III (1991). See [[cal.1963-06-27.vietnam]]. Names: Ball, Harriman, Bundy, Hilsman, Forrestal, Ngô Đình Nhu, Ngô Đình Diệm, Nolting, Lodge, Kennedy.'
+    c: 'The White House, 11 to 11:50 a.m., recorded: Kennedy with Ball, Harriman, Bundy, Hilsman and Forrestal on the Buddhist crisis.{1} Getting rid of the Nhus judged not possible;{3} coup attempts expected within four months whatever Diệm does.{4} Hilsman: the chances of chaos after a coup much less than a year before. The timing of Nolting''s return and Lodge''s arrival discussed.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
+    n: '[FRUS 1961–63, III, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v03/d205); [John F. Kennedy, George W. Ball, McGeorge Bundy, Michael V. Forrestal, W. Averell Harriman and Roger Hilsman, 11 a.m.](https://prde.upress.virginia.edu/conversations/4003051), JFK Meeting Tape 96.2 (PRDE only). [[w.reeves-president-kennedy]], 540–41; [[w.odonnell-johnny-we-hardly-knew]], 426 (Thursday, the Fourth of July: Kennedy "had to spend the morning of the holiday in an urgent meeting on the Vietnam situation"; not the hour, the participants or the business); [[w.freedman-kennedys-wars]], 367. Made public: FRUS 1961–63, III (1991). See [[cal.1963-06-27.vietnam]]. Names: Ball, Harriman, Bundy, Hilsman, Forrestal, Ngô Đình Nhu, Ngô Đình Diệm, Nolting, Lodge, Kennedy.'
     src:
       c: 8f010232
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d205: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d205: 1, 3, 4, 5'
         - 'https://prde.upress.virginia.edu/conversations/4003051: 1'
-        - 'w.reeves-president-kennedy 540–41: 1, 2'
-        - 'via w.reeves-president-kennedy 541 n.the-president-was-briefed: 1, 2'
+        - 'w.reeves-president-kennedy 540–41: 1, 3, 4, 5'
+        - 'via w.reeves-president-kennedy 541 n.the-president-was-briefed: 1, 3, 4, 5'
         - 'w.odonnell-johnny-we-hardly-knew 426: ?'
+        - 'w.freedman-kennedys-wars 367: 4'
     tags: [name:ball-george-w, name:harriman-w-averell, name:bundy-mcgeorge, name:hilsman-roger, name:forrestal-michael-v, name:ngo-dinh-nhu, name:ngo-dinh-diem, name:nolting-frederick-e-jr, name:lodge-henry-cabot, name:kennedy-john-f]
   - id: cal.1963-07-04.desegregation-public-places
     when: July 4
@@ -6106,11 +6120,6 @@ entries:
     thread: china-polemic
     also: [soviet-union]
     part_of: cal.1963-07-19.china-leadership
-    variants:
-      - unit: '1'
-        witness: w.lengxi-shinian-lunzhan-1956-1966
-        reads: the delegation telegraphs Peking that afternoon, reporting "the afternoon's talks" (下午会谈)
-        at: '616'
     c: At the Moscow talks Kang Sheng speaks from 10 a.m. to 1 p.m., with a twenty-minute break.{1} He takes up Khrushchev's praise of Stalin before the Twentieth Congress and abuse after, and the CPSU's "party and state of the whole people." Suslov, red in the face, protests; Ponomarev tries several times to break in; Deng lets Kang Sheng finish; Suslov rejects the speech.{2}
     n: '[[w.yang-shangkun-riji]], II, 299 (July 19, 1963; Kang Sheng speaks, 10 a.m. to 1 p.m., a twenty-minute break; the Chinese propose a recess for the Soviet delegation to consider); [[w.lengxi-shinian-lunzhan-1956-1966]], 615–16 (Wu: the eighth meeting, July 19, Kang Sheng speaking: he opens by charging the CPSU with breaking the agreement, made for the talks, that neither side publish, charge the other or disclose the talks, in the Open Letter, which put the differences before the world; then the dictatorship of the proletariat, the CPSU''s "party and state of the whole people" and Stalin, in a text prepared at Peking from several parts; Khrushchev''s praises of Stalin before the Twentieth Congress and abuse after; Suslov red in the face protests, Ponomarev tries several times to break in, Deng Xiaoping lets Kang Sheng finish, and Suslov protests again and rejects the speech, as never at the seven before); [[w.kang-sheng-nianpu]], 320–24. Made public: [[w.jin-1949-1989-niande-zhongguo]], 589 (1989; copyright page seen: no 内部 mark), the meeting and its speaker. See [[cal.1963-07-19.china-leadership]]. Names: Kang Sheng, Suslov, Khrushchev, Ponomarev.'
     src:
@@ -6120,6 +6129,11 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 615–16: 2'
         - 'w.kang-sheng-nianpu 320–24: all'
     tags: [name:kang-sheng, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:khrushchev-nikita-s, name:ponomarev-boris-n]
+    variants:
+      - unit: '1'
+        witness: w.lengxi-shinian-lunzhan-1956-1966
+        reads: the delegation telegraphs Peking that afternoon, reporting "the afternoon's talks" (下午会谈)
+        at: '616'
     time_zone: Europe/Moscow
   - id: cal.1963-07-19.china-polemic-3
     when: July 19
