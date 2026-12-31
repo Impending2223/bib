@@ -1312,6 +1312,33 @@ entries:
         - 'w.cq-weekly-report Dec. 20, 1963, 2207, 2219: 1, 2'
         - 'https://voteview.com/rollcall/RH0880055: 1'
     tags: [name:bell-alphonzo]
+    conflict:
+      - field: src
+        ours:
+          c: a1626101
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376: 1'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
+            - 'w.cq-weekly-report Dec. 20, 1963, 2207, 2219: 1, 2'
+            - 'https://voteview.com/rollcall/RH0880055: 1'
+        theirs:
+          c: abfcaff6
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376: 1'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1871: 1'
+            - 'w.cq-weekly-report Dec. 20, 1963, 2207, 2219: 1, 2'
+            - 'https://voteview.com/rollcall/RH0880055: 1'
+        base:
+          c: abfcaff6
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=376: 1'
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt11/pdf/GPO-CRECB-1963-pt11-2-2.pdf: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
+            - 'w.cq-weekly-report Dec. 20, 1963, 2207, 2219: 1, 2'
+            - 'https://voteview.com/rollcall/RH0880055: 1'
+        from: git merge lists/cal/196308.yaml
     time_range:
       - 1963-08-06T16:00Z
       - 1963-08-06T23:16Z
@@ -3300,7 +3327,7 @@ entries:
       c: c477347b
       rows:
         - 'w.cq-weekly-report Nov. 8, 1963, 1900, 1901: 1, 2'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2143: ?'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2143: 2'
   - id: cal.1963-08-12.congress
     when: Aug. 12
     date: '1963-08-12'
@@ -3781,8 +3808,8 @@ entries:
         - 'via w.sundquist-politics-and-policy 208 n.160: 2'
         - 'https://voteview.com/rollcall/RH0880060: 1'
         - 'w.graham-uncertain-triumph 47, 49: 1'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
-        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+        - 'w.cq-weekly-report Nov. 1, 1963, 1871: 1'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: 1'
         - 'w.cq-weekly-report Dec. 20, 1963, 2219: 4'
     tags: [name:frelinghuysen-peter-h-jr]
     time_range:
@@ -6079,7 +6106,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704: 1, 2'
         - 'https://voteview.com/rollcall/RH0880062: 1'
         - 'w.reeves-president-kennedy 560: 1'
-        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: 1'
         - 'w.cq-weekly-report Nov. 8, 1963, ii: 1, 2'
         - 'w.cq-weekly-report Dec. 20, 1963, 2226: 3'
     tags: [name:kennedy-john-f, a:place:hyannis-port]
@@ -7802,7 +7829,7 @@ entries:
         - 'via w.branch-pillar-of-fire 131 n.the-black-man-is: 1, 6'
         - 'via w.branch-pillar-of-fire 131 n.it-would-be-impossible: 1, 6'
         - 'w.sorensen-kennedy 504–05: 1, 7'
-        - 'w.mann-walls-of-jericho 371–73: ?'
+        - 'w.mann-walls-of-jericho 371–73: 2, 7'
         - 'w.branch-parting-the-waters 876-83: 1, 2, 3, 5, 6'
         - 'via w.branch-parting-the-waters 878 n.1a: 5, 6'
         - 'via w.branch-parting-the-waters 879 n.1: 5'
@@ -7814,18 +7841,17 @@ entries:
         - 'w.kotz-judgment-days 64: 1'
         - 'w.young-easy-burden 271–73: 1, 6'
         - 'w.humphrey-education-of-a-public-1976 271–72: 2, 4, 6, 7'
-        - 'w.wofford-of-kennedys-and-kings 174: ?'
-        - 'w.whalen-longest-debate 24–26: ?'
-        - 'w.anderson-confronting-the-color-line 116: ?'
+        - 'w.wofford-of-kennedys-and-kings 174: 1, 2, 5, 6, 7'
+        - 'w.whalen-longest-debate 24–26: 1, 2, 3, 4, 6, 7'
+        - 'w.anderson-confronting-the-color-line 116: 1, 2, 4, 6'
         - 'w.purdum-idea-whose-time-has-2014 105–13: 8'
         - 'w.branch-parting-the-waters 878: 9'
         - 'w.cq-weekly-report Nov. 1, 1963, 1879: 10'
-        - 'w.buchanan-greatest-comeback 239, 274: ?'
-        - 'w.hsca-final-report 271–72: ?'
+        - 'w.buchanan-greatest-comeback 239, 274: 6'
+        - 'w.hsca-final-report 271–72: 1, 2, 3, 4, 6, 10'
         - 'w.hsca-final-report 32: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
         - 'w.ambrose-nixon vol. 2, 36: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
         - 'w.black-richard-m-nixon 448: 11'
-        - 'via w.black-richard-m-nixon 449 n.9: 11'
     gloss:
       title: Commentary
       text:
@@ -10377,18 +10403,18 @@ entries:
     c: 'Massachusetts''s legislature approves the first House reapportionment since 1947, the Superior Court having voided the districts: Boston loses six seats; county boards, four Democrats to one Republican each, draw lines; Republicans, expected to lose up to 20 of 90, decide against a court challenge despite inequalities and gerrymanders.'
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2261.'
     tags: [state:ma, a:place:massachusetts, a:place:boston]
-  - id: cal.1963-08.elections-1964-4
+  - id: cal.1963.republican-party-12
     when: Aug.
     date: 1963-08
-    thread: elections-1964
-    c: Nixon runs strongly in polls of Republicans and says he is not a candidate. Eisenhower having left him out of his ten, Nixon lets his displeasure be known at a fashionable dinner table; Eisenhower telephones the next day that Nixon has often said he is not a candidate, Nixon answers that the list is not confined to declared or likely candidates, and the following week Eisenhower tells a reporter that with a "sudden wave of support" Nixon would certainly be qualified.
-    n: '[[w.black-richard-m-nixon]], 449. See [[cal.1963-08.elections-1964]]. Names: Nixon, Eisenhower. Check: the days.'
+    place: new-york-city
+    thread: republican-party
+    c: Nixon starts at the firm in August, on the road on business nearly half the time, at the office by 7 a.m. and often until 6 p.m.; business picks up, especially overseas. Woods is secretary, with Loie Gaunt assisting; Hess works for Nixon as a writer, not a political aide, and there is no other political staff.
+    n: '[[w.ambrose-nixon]], vol. 2, 24, 26. Names: Nixon, Gaunt.'
     src:
-      c: 51c44ac9
+      c: 4459e6c1
       rows:
-        - 'w.black-richard-m-nixon 449: all'
-        - 'via w.black-richard-m-nixon 449 n.9: C'
-    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-time]
+        - 'w.ambrose-nixon vol. 2, 24, 26: all'
+    tags: [name:nixon-richard-m, name:loie-gaunt]
   - id: cal.1963-08.soviet-union-culture
     when: Aug.
     date: 1963-08

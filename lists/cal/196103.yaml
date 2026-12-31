@@ -4399,6 +4399,61 @@ entries:
         - 'w.cq-weekly-report Mar. 10, 1961, iv: ?'
         - 'w.beschloss-crisis-years 512: 4, 5, 2, 3, 6, 7, 10, 11, 12, 13'
     tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:goldberg-arthur-j, name:kennedy-robert-f]
+    conflict:
+      - field: src
+        ours:
+          c: 2a4c7eb2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/executive-order-10925-establishing-the-presidents-committee-equal-employment-opportunity: 2, 4, 5'
+            - 'w.caro-passage-of-power 172–74: 4, 5'
+            - 'w.sorensen-kennedy 474: 4, 5'
+            - 'w.mann-walls-of-jericho 304–5: 4, 5'
+            - 'via w.mann-walls-of-jericho 304 n.the-president-issued-an-executive-order: 4, 5'
+            - 'w.shesol-mutual-contempt 80: 4, 5'
+            - 'w.wofford-of-kennedys-and-kings 141: 3, 4, 5'
+            - 'w.civil-rights-presidents-program-1963 361–71: ?'
+            - 'w.legislative-history-of-titles 3–4: 4, 6'
+            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 7'
+            - 'w.hsca-final-report 31: 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Mar. 10, 1961, 391: 10, 11, 12'
+            - 'w.cq-weekly-report Mar. 10, 1961, 400: 11, 13'
+            - 'w.cq-weekly-report Mar. 10, 1961, iv: ?'
+            - 'w.beschloss-crisis-years 512: 4, 5, 2, 3, 6, 7, 10, 11, 12, 13'
+        theirs:
+          c: 2a4c7eb2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/executive-order-10925-establishing-the-presidents-committee-equal-employment-opportunity: 2, 4, 5'
+            - 'w.caro-passage-of-power 172–74: 4, 5'
+            - 'w.sorensen-kennedy 474: 4, 5'
+            - 'w.mann-walls-of-jericho 304–5: 4, 5'
+            - 'via w.mann-walls-of-jericho 304 n.the-president-issued-an-executive-order: 4, 5'
+            - 'w.shesol-mutual-contempt 80: 4, 5'
+            - 'w.wofford-of-kennedys-and-kings 141: 3, 4, 5'
+            - 'w.civil-rights-presidents-program-1963 361–71: 2, 3, 4, 5, 6, 10, 12'
+            - 'w.legislative-history-of-titles 3–4: 4, 6'
+            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 7'
+            - 'w.hsca-final-report 31: 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Mar. 10, 1961, 391: 10, 11, 12'
+            - 'w.cq-weekly-report Mar. 10, 1961, 400: 11, 13'
+            - 'w.cq-weekly-report Mar. 10, 1961, iv: 6, 7, 10, 11, 12, 13'
+        base:
+          c: 2a4c7eb2
+          rows:
+            - 'https://www.presidency.ucsb.edu/documents/executive-order-10925-establishing-the-presidents-committee-equal-employment-opportunity: 2, 4, 5'
+            - 'w.caro-passage-of-power 172–74: 4, 5'
+            - 'w.sorensen-kennedy 474: 4, 5'
+            - 'w.mann-walls-of-jericho 304–5: 4, 5'
+            - 'via w.mann-walls-of-jericho 304 n.the-president-issued-an-executive-order: 4, 5'
+            - 'w.shesol-mutual-contempt 80: 4, 5'
+            - 'w.wofford-of-kennedys-and-kings 141: 3, 4, 5'
+            - 'w.civil-rights-presidents-program-1963 361–71: ?'
+            - 'w.legislative-history-of-titles 3–4: 4, 6'
+            - 'w.cq-weekly-report Nov. 29, 1963, 2077: 7'
+            - 'w.hsca-final-report 31: 2, 3, 4, 5, 6'
+            - 'w.cq-weekly-report Mar. 10, 1961, 391: 10, 11, 12'
+            - 'w.cq-weekly-report Mar. 10, 1961, 400: 11, 13'
+            - 'w.cq-weekly-report Mar. 10, 1961, iv: ?'
+        from: git merge lists/cal/196103.yaml
     short: the equal employment committee
     time_range:
       - 1961-03-06T14:00Z
@@ -29695,12 +29750,14 @@ entries:
     thread: elections-1960
     also: [elections-1960-religion]
     c: The *Western Political Quarterly* gives its March issue to the elections in the western States; the authors who discuss religion conclude it decided none of them.
-    n: '[[w.gellman-campaign-of-the-century]], 317.'
+    n: '[[w.gellman-campaign-of-the-century]], 317. To check: [[w.hughes-ordeal-of-power]] (cited by [[w.gellman-campaign-of-the-century]], 317 n.35).'
     src:
       c: b624a81e
       rows:
         - 'w.gellman-campaign-of-the-century 317: all'
-        - 'via w.gellman-campaign-of-the-century 317 n.35: all'
+        - 'via w.gellman-campaign-of-the-century 317 n.35a: all'
+        - 'via w.gellman-campaign-of-the-century 317 n.35b: all'
+        - 'via w.gellman-campaign-of-the-century 317 n.35c: all'
   - id: cal.1961-03.transition-and-staff-3
     when: Mar., mid
     date: 1961-03
@@ -29714,7 +29771,9 @@ entries:
       rows:
         - 'w.gellman-president-and-the-apprentice 555: all'
         - 'via w.gellman-president-and-the-apprentice 555 n.41: A'
-        - 'via w.gellman-president-and-the-apprentice 555 n.42: B, C'
+        - 'via w.gellman-president-and-the-apprentice 555 n.42a: B, C'
+        - 'via w.gellman-president-and-the-apprentice 555 n.42b: A'
+        - 'via w.gellman-president-and-the-apprentice 555 n.42c: A'
     tags: [name:goodpaster-andrew-j, name:kennedy-john-f, name:eisenhower-dwight-d, a:polity:cu]
   - id: cal.1961-03-31.cuba-bay-of-pigs
     when: Mar. 31

@@ -974,6 +974,28 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 162: ?'
       c: 44c4c056
     tags: [name:johnson-lyndon-b, name:burkley-george-g, a:place:texas]
+    conflict:
+      - field: src
+        ours:
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
+            - 'w.buchanan-greatest-comeback 86: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
+            - 'w.witcover-resurrection-of-richard-nixon 162: ?'
+          c: 44c4c056
+        theirs:
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
+            - 'w.buchanan-greatest-comeback 86: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
+            - 'w.witcover-resurrection-of-richard-nixon 162: 2, 3'
+        base:
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
+            - 'w.buchanan-greatest-comeback 86: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d334: 3'
+            - 'w.witcover-resurrection-of-richard-nixon 162: ?'
+        from: git merge lists/cal/196611.yaml
   - id: cal.1966-11-03.middle-east-iran-oil
     when: Nov. 3
     date: '1966-11-03'
@@ -1601,7 +1623,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 97–98: 3, 4, 5, 6, 7'
         - 'via w.ambrose-nixon II, 99 n.61: 4'
         - 'via w.ambrose-nixon II, 98 n.59: 7'
-        - 'w.wicker-one-of-us 285: ?'
+        - 'w.wicker-one-of-us 285: 6, 7, 2'
         - 'w.black-richard-m-nixon 489: 3, 4, 5, 6, 7'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:waterville-me, name:mike-wallace, name:buchanan-patrick-j]
     variants:
@@ -2038,17 +2060,16 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 166–67; [[w.ambrose-nixon]], vol. 2, 98. [[w.black-richard-m-nixon]], 488 (the statement; from "Eisenhower telephones Nixon: ''Dick, I"); [[w.wicker-one-of-us]], 285 (Eisenhower''s defense). See [[cal.1966-11-04.elections-1966]]. Names: Eisenhower, Nixon, Johnson. Check: the day.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 166–67; [[w.ambrose-nixon]], vol. 2, 98. [[w.black-richard-m-nixon]], 488 (the statement; from "Eisenhower telephones Nixon: ''Dick, I"); [[w.wicker-one-of-us]], 285 (Eisenhower''s defense). To check: [[w.nixon-rn]], 276 (cited by [[w.black-richard-m-nixon]], 488 n.45). See [[cal.1966-11-04.elections-1966]]. Names: Eisenhower, Nixon, Johnson. Check: the day.'
     src:
       c: c44fd09b
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 166–67: 3, 4, 5'
         - 'w.ambrose-nixon vol. 2, 98: 3, 4, 5'
         - 'w.black-richard-m-nixon 488: 2'
-        - 'w.black-richard-m-nixon 488: ?'
         - 'via w.ambrose-nixon II, 98 n.60: 4'
-        - 'via w.black-richard-m-nixon 488 n.45: 4, 2'
-        - 'w.wicker-one-of-us 285: ?'
+        - 'via w.black-richard-m-nixon 488 n.45b: 4, 5, 2'
+        - 'w.wicker-one-of-us 285: 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:johnson-lyndon-b, city:gettysburg, a:place:gettysburg, a:polity:us]
   - id: cal.1966-11-04.elections-1966-9
     when: Nov. 4
@@ -3118,7 +3139,7 @@ entries:
         - 'https://clerk.house.gov/member_info/electionInfo/1966election.pdf: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=731: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
         - 'w.kabaservice-rule-and-ruin 187–91: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12'
-        - 'w.white-making-of-the-president-1969 51–52: ?'
+        - 'w.white-making-of-the-president-1969 51–52: 2, 3'
         - 'w.branch-at-canaans-edge 549–50: 2, 3, 7, 8, 13'
         - 'via x.1966-11-10.new-york-times-nov-10-1966: 2, 3, 7, 8, 13'
         - 'via x.undated.mary-white-ovington-the-national-association: 2, 3, 7, 8, 13'
@@ -3130,7 +3151,7 @@ entries:
         - 'via x.1966-11-19.new-york-times-nov-19-1966: 2, 3, 7, 8, 13'
         - 'via x.1966.new-york-times-noy-9-1966: 2, 3, 7, 8, 13'
         - 'via x.1966-11-06.new-york-times-nov-6-1966: 2, 3, 7, 8, 13'
-        - 'w.goldberg-barry-goldwater 246–47: ?'
+        - 'w.goldberg-barry-goldwater 246–47: 2, 3, 7, 17'
         - 'via x.1966-10-11.cong-rec-112-26118: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
         - 'w.smith-on-his-own-terms 493: 9, 12'
         - 'w.bernstein-guns-or-butter 410–11: 1'
@@ -3140,14 +3161,14 @@ entries:
         - 'w.nixon-rn 277: 1, 2, 7, 11'
         - 'w.dallek-flawed-giant 339: 1, 7'
         - 'w.hess-republican-establishment 2–4: 5, 7, 11'
-        - 'w.hess-republican-establishment 2, 4–5: ?'
-        - 'w.obrien-no-final-victories 193: ?'
+        - 'w.hess-republican-establishment 2, 4–5: 2, 6, 8, 9, 10, 12, 16'
+        - 'w.obrien-no-final-victories 193: 2, 3, 7'
         - 'w.branch-at-canaans-edge 549: 15'
         - 'w.hess-republican-establishment 5: 16'
         - 'w.buchanan-greatest-comeback 99, 96: 17'
         - 'w.rarick-california-rising 3–4, 361–62: 1, 2, 3, 4, 5, 6, 7, 8, 15, 9, 10, 11, 12, 13, 14, 16, 17'
-        - 'w.wicker-one-of-us 286, 292: ?'
-        - 'w.black-richard-m-nixon 490: ?'
+        - 'w.wicker-one-of-us 286, 292: 6, 8, 9, 10, 11, 13'
+        - 'w.black-richard-m-nixon 490: 2, 3, 6, 7, 8, 9, 10, 11, 12'
     gloss:
       title: Commentary
       text:
@@ -3310,8 +3331,8 @@ entries:
       c: 0aee228b
       rows:
         - 'https://en.wikipedia.org/wiki/1966_New_York_state_election: 1'
-        - 'w.smith-on-his-own-terms 493–94: ?'
-        - 'w.buchanan-greatest-comeback 99: ?'
+        - 'w.smith-on-his-own-terms 493–94: 1'
+        - 'w.buchanan-greatest-comeback 99: 1'
         - 'w.witcover-white-knight 182: 1'
         - 'w.black-richard-m-nixon 489: 2'
     gloss:
@@ -3651,7 +3672,7 @@ entries:
       rows:
         - 'https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000173/html/am173--503.html: 1, 2'
         - 'https://en.wikipedia.org/wiki/1966_Maryland_gubernatorial_election: 1'
-        - 'w.buchanan-greatest-comeback 249: ?'
+        - 'w.buchanan-greatest-comeback 249: 2'
         - 'w.carter-politics-of-rage-1995 330–31: 4'
         - 'w.witcover-white-knight 149: 1, 2, 3, 5'
     gloss:
@@ -4595,7 +4616,7 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 99: 1'
         - 'via w.ambrose-nixon II, 100 n.67: 1'
-        - 'w.black-richard-m-nixon 489: ?'
+        - 'w.black-richard-m-nixon 489: 2'
     tags: [name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1966-11-08.elections-1968-2
     when: Nov. 8
@@ -4832,8 +4853,8 @@ entries:
       rows:
         - 'w.zelizer-fierce-urgency-of-now 257: 1'
         - 'via w.zelizer-fierce-urgency-of-now 257 n.92: 1'
-        - 'w.white-making-of-the-president-1969 52: ?'
-        - 'w.witcover-resurrection-of-richard-nixon 170: ?'
+        - 'w.white-making-of-the-president-1969 52: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 170: 1'
         - 'w.ambrose-nixon vol. 2, 100: 1'
         - 'w.aitken-nixon ch. 15 at n.55: 2'
         - 'via w.ambrose-nixon II, 100 n.67: 1'
@@ -13749,10 +13770,10 @@ entries:
     src:
       c: c03cb2f4
       rows:
-        - 'w.white-making-of-the-president-1969 41: ?'
+        - 'w.white-making-of-the-president-1969 41: 1'
         - 'w.buchanan-greatest-comeback 98: 2'
         - 'w.witcover-resurrection-of-richard-nixon 179: 3'
-        - 'w.wicker-one-of-us 296: ?'
+        - 'w.wicker-one-of-us 296: 1'
     tags: [name:romney-george-w, name:johnson-lyndon-b, name:nixon-richard-m, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]
   - id: cal.1966-11-10.elections-1966
     when: Nov.
@@ -15023,18 +15044,6 @@ entries:
         - 'w.ambrose-nixon vol. 2, 101: all'
         - 'via w.ambrose-nixon II, 101 n.73: B'
     tags: [name:eisenhower-julie-nixon, name:eisenhower-david, name:nixon-richard-m, a:place:new-york-city]
-  - id: cal.1966-11.press-and-broadcasting-6
-    when: Nov.
-    date: 1966-11
-    thread: press
-    c: Columnist Murray Kempton calls Nixon, after the elections, "Lazarus laughing."
-    n: '[[w.farrell-richard-nixon]], 319. Check: the day. Names: Kempton, Nixon.'
-    src:
-      c: 36a0f2ea
-      rows:
-        - 'w.farrell-richard-nixon 319: all'
-        - 'via x.1967-05-11.kempton-mr-nixons-return-spectator-1967: A'
-    tags: [name:kempton-murray, name:nixon-richard-m]
   - id: cal.1966-11.economy-gold
     when: Nov., late, 1966
     date: 1966-11
@@ -15104,5 +15113,7 @@ entries:
       c: 63ffe3e6
       rows:
         - 'w.gellman-campaign-of-the-century 307: all'
-        - 'via w.gellman-campaign-of-the-century 307 n.59: all'
+        - 'via w.gellman-campaign-of-the-century 307 n.59a: all'
+        - 'via w.gellman-campaign-of-the-century 307 n.59b: B'
+        - 'via w.gellman-campaign-of-the-century 307 n.59c: A'
     tags: [name:eisenhower-dwight-d, name:hagerty-james-c]
