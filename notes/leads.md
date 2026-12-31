@@ -8740,3 +8740,80 @@ A day or date no source read gives
 
 - González del Solar of the Inter-American Bank's Paris office (`cal.1962-07-31.foreign-aid-3`): given name not given.
 - Colonels Vinh, Thanh, Huyen, Khien, Thong, Tranh and Lt. Col. Dung of the July 18 Gia Long meeting: full names not given.
+
+## FRUS documents of Mar. 6-7, 1962 (notes/book-checks/frus-1962-03-3-sonnet.md)
+
+- Iran: Holmes to Talbot, Mar. 4, and airgram 241, Mar. 5 (FRUS 1961-63, XVII, doc. 207 n.3 and text), not read.
+- Costa Rica: Orlich's memorandum to Telles, Feb. 15 (FRUS 1961-63, X-XII supp., doc. 75), not printed.
+- Lord Hood's talk: the extract of Ormsby-Gore's Mar. 1 letter to Rusk (attachment B to VII, doc. 145), printed with doc. 142.
+- FRUS 1961-63, XV, docs. 1-2 and the Geneva memoranda of Mar. 12-26 (cited by V, docs. 169 and 171), not read.
+
+## FRUS documents of Mar. 8-9, 1962 (notes/book-checks/frus-1962-03-4-sonnet.md)
+
+- The Baguio chiefs of mission conference record, Mar. 10-11 (State, Conference Files, Lot 65 D 533, CF 2056): `cal.1962-03-10.vietnam`.
+- Hilsman's memorandum to Harriman of Mar. 30, 1962 (Library of Congress, Harriman Papers): the July 1961 approval, `cal.1961-07.taiwan`.
+- Debré's interview of Feb. 26 and Doty's article in The New York Times of Feb. 27: `cal.1962-02-26.france`.
+- Documents on Disarmament, 1961, for the May and June 1961 treaty amendments: `cal.1961-05.testing-3`.
+
+## FRUS documents of Mar. 13-14, 1962 (frus-1962-03-6, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-6-sonnet.md)
+
+- The July 23, 1960, briefing papers on Cuba and pp. 6-7 of the "Briefing Paper on Cuba" (FRUS 1961-63, X-XII microfiche supp., doc. 281): not identified with any entry.
+- Documents on Disarmament, 1962, I and II, for Rusk's statements of Mar. 15 and 27 and the committee's papers (VII, doc. 153).
+- United States-Vietnam Relations, Book 11, 467-469: NSAM 131 (cal.1962-03-13.defense).
+
+## FRUS documents of notes/frus-reading/1962-03-7.tsv (frus-1962-03-7, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-7-sonnet.md)
+
+### Foreign
+
+- cal.1962-03-12.vietnam: the memorandum of the Diem conversation, RG 84, FRC 67 A 677, 361.1 (not held).
+- cal.1962-03-14.taiwan: Clough's memorandum of both talks, 793.00/3-1462, and despatch 355 (not held).
+- cal.1962-03-15.testing-16: Disto 35, 700.5611/3-1662 (not held).
+
+## Cankao xiaoxi, Apr. 6-7, 1960 (ckxx-1960-04-06, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-06-sonnet.md)
+
+- St. Louis Post-Dispatch, Mar. 17, 1960: J. M. Roberts's survey of free Asia; the State Department survey it reports.
+- San Francisco Chronicle, Feb. 22, 1960: the China article.
+- U.S. News & World Report: Mar. 21 (Guinea), Mar. 28 (buying habits), and the West Germany piece reported Apr. 4.
+- Les Échos, Feb. 26; Afrique Nouvelle, Mar. 2; Vorwärts, Mar. 4; Ta Kung Pao (Hong Kong), Mar. 27; Daily Herald, Mar. 17 (Labour's aims statement).
+- The Times and Daily Telegraph, Apr. 4-5, on de Gaulle's visit.
+- Nhân Dân and Thời Mới, Mar. 30, on China's aid protocol.
+- Renmin ribao: Shi Xiangsheng's article on urban communes, as AFP reports it, Apr. 4.
+- House Appropriations Committee hearing: Parsons's testimony on Burma, published about Apr. 5.
+
+## FRUS documents of Mar. 17-20, 1962 (frus-1962-03-8, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-8-sonnet.md)
+
+### Foreign
+- cal.1962-03-19.defense: the stockpile committee's recommendation of Mar. 2 (IX, doc. 349 n.2) and the storage policies of April 1961 (n.6), both not found; Kennedy Library, National Security Files, Kaysen Series.
+- cal.1962-03-16.vietnam-pacification-7: the Hickey-Donnell report (II, doc. 116 n.2), not found.
+
+## FRUS documents of Mar. 21-22, 1962 (frus-1962-03-9, merged Dec. 31, 2026; notes/book-checks/frus-1962-03-9-sonnet.md)
+
+- XXII, doc. 353 n.4: the agreement on the first and second GARIOA installments (14 UST 202), only the treaty cite printed: `cal.1962-09-11.japan`.
+- XXIV, doc. 313: when Felt told Sarit and Phoumi that no military support would follow a broken cease-fire; the memorandum of Phoumi's talk with Forrestal and Sullivan: `cal.1962-03-21.laos-6`.
+- XIII, doc. 299: Kennedy's letter to Fanfani, not found by the editors: `cal.1962-03-09.italy`.
+- II, doc. 124: the full record of the Honolulu conference (RG 84, Saigon Embassy Files); its summary is II, doc. 125: `cal.1962-03-21.vietnam-3`.
+- VIII, doc. 74: the Yarborough report on Colombia and the Army report on Latin American cold war programs: `cal.1962-03-22.defense`.
+
+## Cankao xiaoxi, Apr. 8 and 9, 1960 (ckxx-1960-04-08, merged Dec. 31, 2026)
+
+- cal.1960-04-07.europe-and-the-alliance-france and its parts: de Gaulle at Westminster Hall. *Cankao xiaoxi* of Apr. 9, p. 3 gives 两千万 (20 million) for the people in misery; the calendar has two billion from the French text, which stands.
+- The F-106 flight (cal.1960-03-23.defense-air): printed as 30 hours 17 minutes over 2,500 miles; a U.S. record would settle it.
+- *Newsweek*, Feb. 15, 1960 (cal.1960-02-15.china-agriculture-irrigation), and *The Times*, Apr. 4 (cal.1960-04-04.cuba): the originals are the primary witnesses and were not read.
+- The works Griffin was to see (枢地, cal.1960-04-05.taiwan-2) and the Jakarta woman sentenced (陈振宝, cal.1960-04-05.overseas-chinese-3): the names.
+- The Jakarta paper *Borba* quotes (社会使节报, cal.1960-04-03.yugoslavia-3): the name.
+- cal.1960-04-06.nepal-2: the Speaker, 克·普·乌帕德亚亚 (tagged `name:k-p-upadhyaya`): the person, from a Nepali or Indian record.
+
+## Cankao xiaoxi, Apr. 10 and 12, 1960 (ckxx-1960-04-10, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-10-sonnet.md)
+
+- cal.1960-03-31.hong-kong: the *Wen Wei Po* item (Apr. 12, p. 4) breaks off on the site, followed by a stray sentence of the Italy item; a page image would give the rest.
+- Names printed only in characters: 阿滇 (cal.1960-04-07.malaya), 盖耳 (cal.1960-04-09.defense-sea), 玛丽亚摩伦诺 (cal.1960-03-17.jobs-and-wages-farm-workers), 路易斯·维格 (cal.1960-03-11.latin-america-2), 哈里·西奇罗夫斯基 (cal.1960-04-02.austria, entered as Harry Sichrowsky).
+- Originals not read: *Time and Tide*, Apr. 2; *Business Week*, Mar. 5; *I. F. Stone's Weekly*, Apr. 4; *The New York Times*, Apr. 6; the *Foreign Affairs* articles of Bowles and Stevenson; the Loyalty Day proclamation; the Sukarno–Tito and Nasser–Nehru communiqués.
+- cal.1960-04-07.malaya, cal.1960-04-07.iraq-2, cal.1960-04-09.philippines: Parsons (2nd Field Regiment, Royal Artillery), Jawahiri and Brig. Gen. Molina, named by surname only; no people row.
+
+## Cankao xiaoxi, Apr. 13 and 14, 1960 (ckxx-1960-04-13, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-13-sonnet.md)
+
+- Names the paper gives only in Chinese, each under a Check in its entry: the Cuban ambassador at Cairo, Japan's vice-consul at Singapore, Iraq's first ambassador to China, the chairman of the Iraqi-Chinese Friendship Association, the Iraqi railways' general, the Philippine press secretary, the British doctor on the contraceptive pill.
+- The Apr. 3 Chinese note on the boundary: the printed note is the primary witness of the PTI and Lok Sabha accounts.
+- The State Department's "Background of Heads of Government Conferences 1960": the publication itself.
+- Basil Davidson (*Guardian*, Apr. 8), Michael Edwardes (*Guardian*, Mar. 19) and James Cameron (*News Chronicle*, Mar. 29): the originals.
+- AFP's referendum in Cameroon on Apr. 26: the date needs a record.

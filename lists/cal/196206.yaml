@@ -6803,15 +6803,19 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1962-03-14.testing
-    c: Geneva. The Eighteen-Nation Disarmament Committee's first session, open since Mar. 14, ends.{1} It adjourns to July 16.{2} Padilla Nervo of Mexico has proposed an end date for atmospheric tests, perhaps January 1963.{3}
-    n: 'Memorandum of conversation, "US-UK Bilateral Discussions on the Nuclear Test Ban Issue" (July 5–6, 1962) (n.5), [FRUS 1961–63, VII, doc. 193](https://history.state.gov/historicaldocuments/frus1961-63v07/d193). [[w.akten-zur-auswartigen-politik]], no. 244, 1099 n.9. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. [[w.akten-zur-auswartigen-politik]], no. 239, 1067–69. To check: *Documents on Disarmament, 1962*, 865–71 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5).'
+    c: Geneva.{4} The Eighteen-Nation Disarmament Committee's first session, open since Mar. 14, ends.{5} It adjourns to July 16.{2} Padilla Nervo of Mexico has proposed an end date for atmospheric tests, perhaps January 1963.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'Memorandum of conversation, "US-UK Bilateral Discussions on the Nuclear Test Ban Issue" (July 5–6, 1962) (n.5), [FRUS 1961–63, VII, doc. 193](https://history.state.gov/historicaldocuments/frus1961-63v07/d193). [[w.akten-zur-auswartigen-politik]], no. 244, 1099 n.9. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. [[w.akten-zur-auswartigen-politik]], no. 239, 1067–69. [[w.foreign-relations-of-the]], [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153) (the first session). Check: FRUS 1961–63, VII, doc. 153 gives the first session as running to June 15. To check: *Documents on Disarmament, 1962*, 865–71 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5).'
     src:
       c: f2a188bd
       rows:
-        - 'w.akten-zur-auswartigen-politik no. 244, 1099 n.9: 1'
+        - 'w.akten-zur-auswartigen-politik no. 244, 1099 n.9: 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 270, 1190 n.5: 2'
-        - 'w.akten-zur-auswartigen-politik no. 239, 1067–69: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 239, 1067–69: 4, 5, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d193: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d153: 5'
     tags: [a:place:geneva, a:polity:mx]
     aliases: [cal.1962-06-14.testing-2]
   - id: cal.1962-06-14.europe-and-the-alliance
@@ -7347,9 +7351,14 @@ entries:
     place: washington
     thread: south-africa
     also: [space]
-    c: 'The US gives South Africa an aide-mémoire: prompt and sympathetic attention to reasonable requests for military equipment for defense against external aggression. South Africa''s aide-mémoire ties its willingness to negotiate on a tracking station to it; it accepts a separate agreement for the station.'
-    n: '[FRUS 1964–68, XXIV, doc. 575](https://history.state.gov/historicaldocuments/frus1964-68v24/d575) and n.3 (the two aide-mémoires; Jooste, who negotiated, later assured the ambassador the assurance was no precondition of the station). Made public: FRUS 1964–68, XXIV (1999). To check: FRUS 1961–63, XXI, doc. 395 n.4 (cited by FRUS 1964–68, XXIV, doc. 575 n.3). Check: the place; the day of South Africa''s acceptance.'
-    tags: [a:polity:za]
+    c: 'The US gives South Africa an aide-mémoire: prompt and sympathetic attention to reasonable requests for military equipment for defense against external aggression. South Africa''s aide-mémoire ties its willingness to negotiate on a tracking station to it; it accepts a separate agreement for the station.{1} At Cape Town, Satterthwaite and Jooste exchange notes concluding the Missile Tracking Agreement.{2}'
+    n: '[FRUS 1964–68, XXIV, doc. 575](https://history.state.gov/historicaldocuments/frus1964-68v24/d575) and n.3 (the two aide-mémoires; Jooste, who negotiated, later assured the ambassador the assurance was no precondition of the station). [[w.foreign-relations-of-the]], [FRUS 1961–63, XXI, doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v21/d395) (n.4). Made public: FRUS 1964–68, XXIV (1999). Check: the place; the day of South Africa''s acceptance. Names: Jooste, Satterthwaite.'
+    src:
+      c: 6a96318e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d575: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d395: 2'
+    tags: [a:polity:za, name:jooste-g-p, name:satterthwaite-joseph-c, a:place:cape-town]
   - id: cal.1962-06-15.soviet-union-leadership
     when: June 15
     date: '1962-06-15'

@@ -1,0 +1,71 @@
+patch: frus-1962-03-9-merger
+by: Claude (merger, frus-1962-03-9), 2026-12-31
+ops:
+- edit:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    base: a735b187
+    kind: expand
+    set:
+      c: 'At Geneva Rusk puts four alternatives to Gromyko: nothing, a dangerous crisis, more talks toward agreement, or acknowledging that agreement on Berlin is unlikely soon and seeing how the disagreement should be handled; neither side would shirk a crisis, but neither wants one. Gromyko does not take the last up, stressing Soviet patience for an "understanding". Gromyko: Washington seems not serious; a treaty and a free West Berlin would strengthen, not undermine, the West. If it means to keep the occupation and no treaty, never; Moscow with others will sign with East Germany, and a crisis would be the West''s doing; neither side should drop the search for agreement.'
+      n: '[FRUS 1961–63, XV, doc. 19](https://history.state.gov/historicaldocuments/frus1961-63v15/d19); [FRUS 1961–63, V, doc. 171](https://history.state.gov/historicaldocuments/frus1961-63v05/d171) (editorial note: the proposal to handle the disagreement, and Gromyko''s answer to it). Made public: FRUS 1961–63, XV (1994). Names: Rusk, Gromyko.'
+- src:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    row: https://history.state.gov/historicaldocuments/frus1961-63v15/d19
+    'on': 'At Geneva Rusk puts four alternatives to Gromyko: nothing, a dangerous crisis, more talks toward agreement, or acknowledging that agreement on Berlin is unlikely soon and seeing how the disagreement should be handled; neither side would shirk a crisis, but neither wants one.'
+- src:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    row: https://history.state.gov/historicaldocuments/frus1961-63v15/d19
+    'on': 'Gromyko: Washington seems not serious; a treaty and a free West Berlin would strengthen, not undermine, the West.'
+- src:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    row: https://history.state.gov/historicaldocuments/frus1961-63v15/d19
+    'on': If it means to keep the occupation and no treaty, never; Moscow with others will sign with East Germany, and a crisis would be the West's doing; neither side should drop the search for agreement.
+- src:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    row: https://history.state.gov/historicaldocuments/frus1961-63v05/d171
+    'on': 'At Geneva Rusk puts four alternatives to Gromyko: nothing, a dangerous crisis, more talks toward agreement, or acknowledging that agreement on Berlin is unlikely soon and seeing how the disagreement should be handled; neither side would shirk a crisis, but neither wants one.'
+- src:
+    id: cal.1962-03-22.berlin-and-vienna-7
+    row: https://history.state.gov/historicaldocuments/frus1961-63v05/d171
+    'on': Gromyko does not take the last up, stressing Soviet patience for an "understanding".
+- add-words:
+    id: cal.1961-12-12.vietnam-pacification
+    after: end
+    words: 'The team''s report of Dec. 12: the war cannot be won if the armed forces antagonize villagers; army teams should help them with civic action, resettle them in strategic villages and govern recovered areas until civilians take over.'
+    text: '[FRUS 1961–63, II, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v02/d123) (the report, as Cottrell summarizes it)'
+- add-words:
+    id: cal.1962-02.vietnam-pacification
+    after: end
+    words: The team's report, reviewed by the advisory group, goes to Thuần, who accepts it; Saigon gives no formal approval.
+    text: '[FRUS 1961–63, II, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v02/d123) (the report to Thuần and his acceptance)'
+- names:
+    id: cal.1962-02.vietnam-pacification
+    add:
+    - Nguyễn Đình Thuần
+- edit:
+    id: cal.1962-03-22.vietnam-7
+    base: f750203a
+    set:
+      n: '[FRUS 1961–63, II, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v02/d123). Made public: FRUS 1961–63, II (1990). Names: Cottrell, Ngô Đình Diệm, Ngô Trọng Hiếu. Check: the minister''s full name; the paper gives Hieu alone.'
+    settles:
+    - 'Check: Minister Hieu''s full name'
+- follows:
+    id: cal.1962-03-22.testing-2
+    add:
+    - cal.1962-03-16.testing-3
+- edit:
+    id: cal.1962-03-23.belgium
+    base: 57023af6
+    set:
+      thread: netherlands
+      also:
+      - trade
+      - belgium
+- edit:
+    id: cal.1962-03-28.belgium
+    base: a89ca75c
+    set:
+      thread: luxembourg
+      also:
+      - trade
+      - belgium
