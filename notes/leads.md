@@ -8569,3 +8569,10 @@ Points to settle:
 - Costa Rica: Orlich's memorandum to Telles, Feb. 15 (FRUS 1961-63, X-XII supp., doc. 75), not printed.
 - Lord Hood's talk: the extract of Ormsby-Gore's Mar. 1 letter to Rusk (attachment B to VII, doc. 145), printed with doc. 142.
 - FRUS 1961-63, XV, docs. 1-2 and the Geneva memoranda of Mar. 12-26 (cited by V, docs. 169 and 171), not read.
+
+## FRUS documents of Mar. 8-9, 1962 (notes/book-checks/frus-1962-03-4-sonnet.md)
+
+- The Baguio chiefs of mission conference record, Mar. 10-11 (State, Conference Files, Lot 65 D 533, CF 2056): `cal.1962-03-10.vietnam`.
+- Hilsman's memorandum to Harriman of Mar. 30, 1962 (Library of Congress, Harriman Papers): the July 1961 approval, `cal.1961-07.taiwan`.
+- Debré's interview of Feb. 26 and Doty's article in The New York Times of Feb. 27: `cal.1962-02-26.france`.
+- Documents on Disarmament, 1961, for the May and June 1961 treaty amendments: `cal.1961-05.testing-3`.
