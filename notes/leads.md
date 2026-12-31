@@ -8587,3 +8587,11 @@ Points to settle:
 - Porter, chargé at Vienna (FRUS XXIII, doc. 53; `cal.1962-07-17.burma`): the given name; the Foreign Service List.
 - The Bolivian confidential letter, the "Wise Men" report and the Tannenbaum report (FRUS X-XII, microfiche supp., doc. 9; `cal.1962-07-19.latin-america-bolivia`): the document gives no dates for them; not read.
 - Telegram 232 to New Delhi, July 21, 1962 (FRUS XIX, doc. 156 n.3), its text not read.
+
+## FRUS July 22-24, 1962 (frus-1962-07-7, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-7-sonnet.md)
+
+### National
+
+- Kennedy's news conference of July 23, 1962: the answers other than the Congo one (Peru, Ecuador, Berlin, test ban, economy) not read here; 1962 Pub. Papers.
+- XXIII, doc. 458, sections II and III (the Honolulu staff discussion and working meeting; `cal.1962-07-23.thailand`): no copy in the run; the printed volume.
+- The paratroopers, Pope release and tin memoranda cited by the documents (`cal.1962-07-20.west-new-guinea-3`, `cal.1962-07-24.malaya-2`): registered as unread witnesses.
