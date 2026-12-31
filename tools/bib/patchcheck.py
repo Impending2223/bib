@@ -122,6 +122,9 @@ STYLE
 27. The glosses and the drops (C16; gloss_lines): each gloss paragraph the patch brings, and the line of each calendar entry
     it deletes, are printed whole, in one warning each, [gloss-new] and [dropped], for the merger to put back in a line
     whatever was a fact.
+28. The pages opened again (S11; tools/bib/reopened.py): of a reader's run made on this machine, the pages its log shows
+    opened once and not again, [not-reopened], and, of a scan, the cited pages whose image was never looked at (C2),
+    [image-not-seen], for the reader to check before the merge.
 """
 import collections
 import os
@@ -358,6 +361,8 @@ def check(series, path, legacy=False, tags=None):
     warnings += thread_words(series, ops, lst)            # STYLE 23
     warnings += notes_untied(series, path, d.get("by"), touched, lst, sbefore)   # STYLE 26
     warnings += gloss_lines(series, touched, lst, gbefore, dropped)              # STYLE 27
+    from . import reopened
+    warnings += reopened.lines(store.ROOT, path, ops)     # STYLE 28
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
     warnings += pw
     if tags is not None:

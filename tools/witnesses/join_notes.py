@@ -11,7 +11,7 @@ it made of itself in the Nixon books were wrong in an eighth to two thirds of th
 its note marks the tie falls on the next note.
 
     pdftotext COPY.pdf COPY.txt                                   (the copy stays in the scratchpad)
-    python3 -I tools/witnesses/join_notes.py CARD COPY.txt --less 22,170:30 [--write] [--left FILE] [--show N]
+    python3 -I tools/witnesses/join_notes.py CARD COPY.txt --less 22,170:30 [--write --checked NOTE] [--left FILE] [--show N]
 
     --less    the PDF's page less the book's: 22 to p. 170, 30 after (a PDF page 106 is the book's 84)
     --reach   how many characters before its mark a note is taken to cover (default 1500; 600 for a book of few notes)
@@ -20,6 +20,9 @@ its note marks the tie falls on the next note.
     --paren   the copy prints its marks in parentheses, "Houston. (218)" (the House assassinations report)
     --matches FILE   every join beside the text it rests on, for a reader to pass or refuse
     --refuse FILE    the ids of the entries whose join the reader refused: left alone
+    --checked NOTE   with --write: the book-check file of the reader who compared the joins with the pages, which says
+              "Joins checked: 100 of 1139, wrong: 1, by RUN". Nothing is written without it (S14): 100 at random, or
+              all where there are fewer, or where more than two are wrong
     --bare    only the entries whose note has no "To check:" cited by the book yet
     --left    the entries, and the parts of their lines, no note was found for: id, pages, why, the words
 
@@ -190,7 +193,7 @@ def by_record(card, series, a):
         if m and known.get(r["of"]):
             at[int(m.group(1))].append(r["of"])
     seen = collections.Counter(w for ws in at.values() for w in set(ws))
-    n, touched, left = collections.Counter(), {}, []
+    n, touched, left, wrote = collections.Counter(), {}, [], 0
     for sec, e in series.lists["cal"].entries():
         if not re.search(re.escape(card) + r"(?![\w-])", str(e.get("n") or "")) or not isinstance(e.get("c"), str):
             continue
@@ -223,14 +226,42 @@ def by_record(card, series, a):
         if "--show" in a:
             print(e["id"], "|", e["c"][:260], "|", [(r, known[r.split(":")[0][4:]].get("what", "")[:110]) for r in new], "\n")
         if "--write" in a:
+            wrote += 1
             e.clear()
             e.update(done)
             touched[id(sec)] = sec
+    may_write(a, wrote)
     for sec in touched.values():
         series.save_section(sec)
     if "--left" in a:
         store.atomic_write(a[a.index("--left") + 1], "id\tpages\twhy\twords\n" + "\n".join(left) + "\n")
     print(dict(n), "edges by page:", sum(map(len, at.values())), "records:", len(seen))
+
+
+def check_problem(text, wrote):
+    """Why the joins may not be written, by the checking reader's note, or None (S14)."""
+    m = re.search(r"Joins checked: ([\d,]+) of ([\d,]+), wrong: (\d+), by \S+", text)
+    if not m:
+        return 'the note has no line "Joins checked: N of M, wrong: W, by RUN"'
+    seen, of, wrong = (int(x.replace(",", "")) for x in m.groups())
+    if of < wrote:
+        return f"the note speaks of {of} joins, and this would write {wrote}"
+    if seen < min(100, of):
+        return f"{seen} joins checked; a sample is 100, or all of them where there are fewer"
+    if wrong > 2 and seen < of:
+        return f"{wrong} wrong in the sample: a reader checks every join before any goes in"
+    return None
+
+
+def may_write(a, wrote):
+    if "--write" not in a:
+        return
+    why = "no --checked NOTE"
+    if "--checked" in a:
+        with open(a[a.index("--checked") + 1], encoding="utf-8") as f:
+            why = check_problem(f.read(), wrote)
+    if why:
+        sys.exit(f"nothing written: {why}. These joins are a draft, which a reader compares with the pages first (S14)")
 
 
 DULL = set("new york times washington post history oral library campaign election elections presidential republican "
@@ -249,7 +280,7 @@ def main():
     reg, known = footnotes._register(series), footnotes._load(series)[0]
     book = Book(card, txt, a[a.index("--less") + 1], reg, int(a[a.index("--reach") + 1]) if "--reach" in a else 1500, vol, "--paren" in a)
     canon = lambda c: series.works.alias.get(c, c)
-    n, left, shown, touched = collections.Counter(), [], [], {}
+    n, left, shown, touched, wrote = collections.Counter(), [], [], {}, 0
     refused = set(open(a[a.index("--refuse") + 1]).read().split()) if "--refuse" in a else set()
     for sec, e in series.lists["cal"].entries():
         if not re.search(re.escape(card) + r"(?![\w-])", str(e.get("n") or "")) or not isinstance(e.get("c"), str):
@@ -314,9 +345,11 @@ def main():
             left.append(f"{e['id']}\t{', '.join(map(str, sorted(want)))}\tpart\t{' / '.join(us[ls.index(l)][:80] for l in miss)}")
         shown.append((e, new, [s for s in ss if s[1:] in got]))
         if "--write" in a:
+            wrote += 1
             e.clear()
             e.update(done)
             touched[id(sec)] = sec
+    may_write(a, wrote)
     for sec in touched.values():
         series.save_section(sec)
     if "--left" in a:
