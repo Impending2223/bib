@@ -58,13 +58,15 @@ entries:
     time: 1968-08-01T13:37Z
     thread: elections-1968-miami
     also: [vietnam]
-    c: 'Nixon''s statement on Vietnam for the Platform Committee, released by Klein, 9:37 a.m., his first major statement on the war since the Paris talks began: "a new strategy," on "the economic, political, diplomatic and psychological fronts," not further escalation; small units, the Viet Cong''s infrastructure, police, intelligence, local forces; "more effectively with fewer men and at less cost."{1} Until an honorable peace the war "must be waged more effectively"; as South Vietnamese are better trained and equipped, American troops "can, and should be phased out."{2} The talks, he says, "impose limits on what a Presidential candidate can responsibly say," since anything said would be taken by Hanoi as the next administration''s possible direction.{3} "The war must be ended", honorably, "consistent with America''s limited aims", no longer calling Vietnam "essential" or "vital" to American strategic interests; "The swift, overwhelming blow that would have been decisive two or three years ago is no longer possible today"; Johnson did "far too little, too late" for the South Vietnamese and "failed in candor at home";{5} negotiators should be free of partisan interference; "searching conversations" with the Soviet Union.{6}'
+    follows:
+      - cal.1968-08-01.elections-1968-miami-2
+    c: 'Nixon''s statement on Vietnam for the Platform Committee, released by Klein, 9:37 a.m., his first major statement on the war since the Paris talks began: "a new strategy," on "the economic, political, diplomatic and psychological fronts," not further escalation; small units, the Viet Cong''s infrastructure, police, intelligence, local forces; "more effectively with fewer men and at less cost."{1} Until an honorable peace the war "must be waged more effectively"; as South Vietnamese are better trained and equipped, American troops "can, and should be phased out."{2} The talks, he says, "impose limits on what a Presidential candidate can responsibly say," since anything said would be taken by Hanoi as the next administration''s possible direction.{3} "The war must be ended", honorably, "consistent with America''s limited aims", no longer calling Vietnam "essential" or "vital" to American strategic interests; "The swift, overwhelming blow that would have been decisive two or three years ago is no longer possible today"; Johnson did "far too little, too late" for the South Vietnamese and "failed in candor at home";{5} negotiators should be free of partisan interference; "searching conversations" with the Soviet Union.{6} Nixon also urges comprehensive talks with China as well as the Soviet Union and repeats that he will not undercut the American negotiators; the call for talks with China draws almost no notice, though the Democrats say nothing like it.{7}'
     cut_from:
       '5': '4'
       '6': '4'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2102. [[w.witcover-resurrection-of-richard-nixon]], 325–26; [[w.buchanan-greatest-comeback]], 309, 311 (training the South Vietnamese; American troops to be phased out); [[w.ambrose-nixon]], vol. 2, 167–68. [[w.black-richard-m-nixon]], 534 (the Montauk statement: the war "must be ended"; South Vietnam to take over its defense). Check: Ambrose, vol. 2, 167, has Nixon send the planks to the platform panel on Aug. 3. Names: Nixon, Klein. The war, not the talks, "must be waged more effectively" (Ambrose, 167).'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2102. [[w.witcover-resurrection-of-richard-nixon]], 325–26; [[w.buchanan-greatest-comeback]], 309, 311 (training the South Vietnamese; American troops to be phased out); [[w.ambrose-nixon]], vol. 2, 167–68. [[w.black-richard-m-nixon]], 534 (the Montauk statement: the war "must be ended"; South Vietnam to take over its defense); [[w.black-richard-m-nixon]], 535. Check: Ambrose, vol. 2, 167, has Nixon send the planks to the platform panel on Aug. 3. Names: Nixon, Klein. The war, not the talks, "must be waged more effectively" (Ambrose, 167).'
     src:
-      c: 18afdc46
+      c: c9c5a041
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2102: 1'
         - 'w.witcover-resurrection-of-richard-nixon 325–26: 2, 3'
@@ -72,7 +74,9 @@ entries:
         - 'w.ambrose-nixon vol. 2, 167–68: 1, 2, 5, 6'
         - 'w.black-richard-m-nixon 534: 2, 5'
         - 'via x.1968-08-04.nyt-nixon-ambrose-1968-08-04: 1, 2, 5, 6'
-    tags: [name:nixon-richard-m, name:klein-herbert-g, a:place:paris, a:place:hanoi, a:polity:ussr, a:polity:rvn]
+        - 'w.black-richard-m-nixon 535: 7'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, a:place:paris, a:place:hanoi, a:polity:ussr, a:polity:rvn, a:polity:prc]
+    aliases: [cal.1968-08-01.elections-1968-miami-5]
   - id: cal.1968-08-01.elections-1968-miami-3
     when: Aug. 1
     date: '1968-08-01'
@@ -556,16 +560,6 @@ entries:
       text:
         - 'The Church Committee (1976): among the COINTELPRO tactics it calls "indisputably degrading to a free society" ([[w.sen-church-final-report-book-ii]], 10).'
     tags: [ok:fields-place]
-  - id: cal.1968-08-01.elections-1968-miami-5
-    when: Aug. 1
-    date: '1968-08-01'
-    thread: elections-1968-miami
-    also: [vietnam]
-    follows:
-      - cal.1968-08-01.elections-1968-miami-2
-    c: Nixon urges comprehensive talks with China as well as the Soviet Union, and repeats that Nixon will not undercut the American negotiators. The call for talks with China attracts almost no notice, though the Democrats say nothing like it.
-    n: '[[w.black-richard-m-nixon]], 535. Names: Nixon.'
-    tags: [name:nixon-richard-m, a:polity:prc, a:polity:ussr]
   - id: cal.1968-08-02.economy-surcharge
     when: Aug. 2
     date: '1968-08-02'
@@ -4067,10 +4061,12 @@ entries:
     place: lbj-ranch
     thread: elections-1968-nixon
     also: [vietnam]
-    c: 'The LBJ Ranch, 12:25 p.m.{1} Johnson briefs Nixon and Agnew, with Rusk, Helms and Vance, back from Paris.{2} Helms: Czechoslovakia "eased, not over"; Vietnam "at the tensest point."{3} Lunch after.{4} Nixon first tells Johnson he will not undercut the Paris negotiations; Johnson assures him again that he will not halt the bombing north of the DMZ until Hanoi makes concessions. Johnson tours him about the ranch and drives him to the helicopter, where Johnson''s dog Yuki darts aboard: "Dick, here you''ve got my helicopter, you''re after my job, and now you''re gonna take my dog." Nixon: two out of three is enough.{5} Nixon later: after Johnson told him there was cause for optimism, "I knew what was coming"; "Events could cut down a lead as big as ours."{6}'
+    follows:
+      - cal.1968-08-10.elections-1968
+    c: 'The LBJ Ranch, 12:25 p.m.{1} Johnson briefs Nixon and Agnew, with Rusk, Helms and Vance, back from Paris.{2} Helms: Czechoslovakia "eased, not over"; Vietnam "at the tensest point."{3} Lunch after.{4} Nixon first tells Johnson he will not undercut the Paris negotiations; Johnson assures him again that he will not halt the bombing north of the DMZ until Hanoi makes concessions. Johnson tours him about the ranch and drives him to the helicopter, where Johnson''s dog Yuki darts aboard: "Dick, here you''ve got my helicopter, you''re after my job, and now you''re gonna take my dog." Nixon: two out of three is enough.{5} Nixon later: after Johnson told him there was cause for optimism, "I knew what was coming"; "Events could cut down a lead as big as ours."{6} Nixon suspects Johnson of trying to resolve or de-escalate the war just before the election and argues that he stands closer to Johnson''s Vietnam policy than the Democrats are likely to; Johnson promises no more preemptive concessions.{7}'
     n: 'FRUS 1964–68, VI, doc. [327](https://history.state.gov/historicaldocuments/frus1964-68v06/d327); XVII, doc. [78](https://history.state.gov/historicaldocuments/frus1964-68v17/d78). [[w.nixon-rn]], 316 (the briefing at the ranch; lunch); [[w.cq-weekly-report]], Aug. 16, 1968, 2181 (the briefing at the Ranch, two hours; Rusk, Helms, Vance). [[w.clifford-counsel-to-the-president-2]], 563 (Johnson''s account to Clifford: Nixon would not criticize so long as the administration did not "soften" its position); [[w.bernstein-guns-or-butter]], 511, 518 (Nixon not to criticize while Johnson holds firm; Clifford "appalled"); [[w.johnson-white-house-diary]], 702–03 (Aug. 10, LBJ Ranch: "Secretary Rusk, Dick Helms, and Cy Vance came down by plane early this morning for the briefing with the new Republican candidates and sat on the lawn with Lyndon"; Nixon "about noon," cordial and confident, Agnew behind him; "the men worked for about an hour and a half" and then lunch, steak and fresh corn, with Rusk and Agnew beside Mrs. Johnson and Nixon on Johnson''s right; Pat Nixon and Mrs. Agnew invited, Mrs. Nixon declined for a daughter''s sore throat; the diary gives no hour 12:25, no Helms or Czechoslovakia remarks, no Paris); [[w.witcover-resurrection-of-richard-nixon]], 361; [[w.witcover-white-knight]], 236 (the flight to Texas and the briefing); [[w.ambrose-nixon]], vol. 2, 178. [[w.farrell-richard-nixon]], 341; [[w.black-richard-m-nixon]], 537 (the Texas briefing). Made public: the notes, FRUS 1964–68, XVII (1996) and VI (2002). See [[cal.1968-07-26.elections-1968]]. Names: Nixon, Agnew, Rusk, Helms, Vance, Johnson.'
     src:
-      c: 0a2fc874
+      c: ee5d38ea
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d327: 1, 2, 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d78: 1, 2, 3, 4'
@@ -4084,9 +4080,10 @@ entries:
         - 'w.ambrose-nixon vol. 2, 178: 5'
         - 'w.farrell-richard-nixon 341: 6'
         - 'via w.ambrose-nixon II, 178 n.4: 5'
-        - 'w.black-richard-m-nixon 537: 5, 6'
         - 'via x.1968-08-19.fleming-to-johnson: 2'
+        - 'w.black-richard-m-nixon 537: 5, 6, 7'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:agnew-spiro-t, name:rusk-dean, name:helms-richard, name:vance-cyrus, a:place:lbj-ranch, a:place:paris, a:polity:cs, a:place:dmz, a:place:hanoi]
+    aliases: [cal.1968-08-10.elections-1968-nixon]
   - id: cal.1968-08-10.elections-1968-2
     when: Aug. 10
     date: '1968-08-10'
@@ -4263,17 +4260,6 @@ entries:
     c: Brezhnev is on holiday at Yalta; on Aug. 10 one packet is sent there for Tsukanov.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (Aug. 10–11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (2016). Names: Brezhnev, Tsukanov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, vis:only:ussr, a:place:yalta]
-  - id: cal.1968-08-10.elections-1968-nixon
-    when: Aug. 10
-    date: '1968-08-10'
-    place: lbj-ranch
-    thread: elections-1968-nixon
-    also: [vietnam]
-    follows:
-      - cal.1968-08-10.elections-1968
-    c: Nixon suspects Johnson of trying to resolve or de-escalate the war just before the election, and argues that Nixon stands closer to Johnson's Vietnam policy than the Democrats are likely to; Johnson promises Nixon to make no more preemptive concessions.
-    n: '[[w.black-richard-m-nixon]], 537. Names: Nixon, Johnson.'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b]
   - id: cal.1968-08-11.opinion
     when: Aug. 11
     date: '1968-08-11'
@@ -9638,10 +9624,12 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition, civil-disorders]
-    c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3} White, from the Blackstone''s third floor, counts between 2,000 and 3,000 people; the police charge at about 7:55, the first melee lasts until 8:05, more police arrive at 8:10, and by 8:30 the violence has cooled.{4} Hundreds of mild, nondemonstrating McCarthy and Kennedy supporters outraged and "radicalized"; McCarthy had feared the fight would be misdirected into the streets.{5}'
-    n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15); [[w.buchanan-greatest-comeback]], 126, 325–26 (126: Viet Cong flags and chants at Grant Park; 325–26: the attack seen from the 19th floor); [[w.witcover-resurrection-of-richard-nixon]], 372 (the police clubs, McCarthy and Kennedy supporters, McCarthy''s fear); [[w.black-richard-m-nixon]], 539 (the police riot). Check: [[w.debenedetti-american-ordeal]], 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); [[w.whiteside-corridor-of-mirrors]] (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]].'
+    follows:
+      - cal.1968-08-28.elections-1968-chicago
+    c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3} White, from the Blackstone''s third floor, counts between 2,000 and 3,000 people; the police charge at about 7:55, the first melee lasts until 8:05, more police arrive at 8:10, and by 8:30 the violence has cooled.{4} Hundreds of mild, nondemonstrating McCarthy and Kennedy supporters outraged and "radicalized"; McCarthy had feared the fight would be misdirected into the streets.{5} Abbie Hoffman calls it "the greatest military blunder since Waterloo."{6}'
+    n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15); [[w.buchanan-greatest-comeback]], 126, 325–26 (126: Viet Cong flags and chants at Grant Park; 325–26: the attack seen from the 19th floor); [[w.witcover-resurrection-of-richard-nixon]], 372 (the police clubs, McCarthy and Kennedy supporters, McCarthy''s fear); [[w.black-richard-m-nixon]], 539 (the police riot). Check: [[w.debenedetti-american-ordeal]], 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); [[w.whiteside-corridor-of-mirrors]] (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]]. Names: Abbie Hoffman.'
     src:
-      c: 80cdc878
+      c: 1b9a2d7e
       rows:
         - 'w.rights-in-conflict-convention-week 2, 8, 233, 236, 255, 261, 356: 1, 2, 3'
         - 'via w.white-making-of-the-president-1969 299 n.7: ?'
@@ -9651,31 +9639,21 @@ entries:
         - 'w.white-making-of-the-president-1969 295–99: 4'
         - 'w.buchanan-greatest-comeback 126, 325–26: 1, 2'
         - 'w.witcover-resurrection-of-richard-nixon 372: 5'
-        - 'w.black-richard-m-nixon 539: 2'
+        - 'w.black-richard-m-nixon 539: 2, 6'
     gloss:
       title: Commentary
       text:
         - 'Nixon (1978): the clashes with the police "erupted into a pitched battle on the night of Humphrey''s nomination"; watching on television, "I did not want to believe my eyes" ([[w.nixon-rn]], 317).'
         - 'Buchanan (2014): Chicago left the Democrats split three ways and unable to reunite, a center-right party able to annex their center-right for a new majority ([[w.buchanan-greatest-comeback]], 329–330).'
         - 'Buchanan (2014): Chicago was the crescendo of the decade, liberalism rejected as a failed ideology; he quotes Whalen (1972) that liberalism''s "nerve failed and it came apart", and Hunter Thompson that Nixon lives in the White House because of that night ([[w.buchanan-greatest-comeback]], 332–334).'
-    tags: [state:il, city:chicago, ok:note-substance, a:place:chicago, a:place:michigan]
+    tags: [state:il, city:chicago, ok:note-substance, a:place:chicago, a:place:michigan, name:hoffman-abbie]
+    aliases: [cal.1968-08-28.elections-1968-chicago-streets-5]
     variants:
       - field: time
         value: 1968-08-29T00:55Z
         witness: w.white-making-of-the-president-1969
         reads: the chant and the charge at "about 7:55 in my notes"
         at: '298'
-  - id: cal.1968-08-28.elections-1968-chicago-streets-5
-    when: Aug. 28
-    date: '1968-08-28'
-    place: chicago
-    thread: elections-1968-chicago-streets
-    also: [war-opposition, civil-disorders]
-    follows:
-      - cal.1968-08-28.elections-1968-chicago
-    c: Of the police riot in front of the Conrad Hilton, Abbie Hoffman says it is "the greatest military blunder since Waterloo."
-    n: '[[w.black-richard-m-nixon]], 539. Names: Hoffman.'
-    tags: [name:hoffman-abbie]
   - id: cal.1968-08-28.latin-america
     when: Aug. 28
     date: '1968-08-28'
@@ -12349,7 +12327,7 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     c: Miami Beach. Kissinger, with Rockefeller, disparages Nixon to all within earshot, yet talks with Nixon's foreign-policy adviser Richard Allen about the platform's Vietnam plank and builds ties to the nominee's entourage, while telling Rockefeller's people, and the press, that Nixon is "a disaster [who] fortunately ... can't be elected."
-    n: '[[w.black-richard-m-nixon]], 547–48. Names: Kissinger, Allen, Nixon, Rockefeller. Check: the day.'
+    n: '[[w.black-richard-m-nixon]], 547–48. To check: [[w.isaacson-kissinger]], 127 (cited by [[w.black-richard-m-nixon]], 548 n.25). Names: Kissinger, Allen, Nixon, Rockefeller. Check: the day.'
     src:
       c: 6df33d58
       rows:

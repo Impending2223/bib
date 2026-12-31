@@ -1253,7 +1253,7 @@ entries:
     follows:
       - cal.1968-11-04.elections-1968
     c: On the last full day of the campaign Nixon repeatedly professes confidence in Johnson's motives but disappointment that the hopes for peace have proved chimerical, lamenting that Johnson, with good but overeager intentions, sold the country a false prospectus.
-    n: '[[w.black-richard-m-nixon]], 556; [[w.black-richard-m-nixon]], 555–56. Names: Nixon, Johnson.'
+    n: '[[w.black-richard-m-nixon]], 555–56. Names: Nixon, Johnson.'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b]
   - id: cal.1968-11-05.elections-1968
     when: Nov. 5
@@ -2260,16 +2260,6 @@ entries:
       - 1968-11-06T05:00Z
     time_band: evening
     time_zone: America/New_York
-  - id: cal.1968-11-05.elections-1968-nixon-12
-    when: Nov. 5
-    date: '1968-11-05'
-    place: new-york
-    thread: elections-1968-nixon
-    follows:
-      - cal.1968-11-05.elections-1968-nixon-11
-    c: At 2:30 a.m. Nixon sends for Haldeman, Mitchell, Finch and Chotiner, but does not come out to meet them until three, while the networks and large newspapers still call the election a toss-up.
-    n: '[[w.black-richard-m-nixon]], 557. Names: Nixon, Haldeman, Mitchell, Finch, Chotiner.'
-    tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:finch-robert-h, name:chotiner-murray-m]
   - id: cal.1968-11-05.elections-1968-6-2
     when: Nov. 5
     date: '1968-11-05'
@@ -2352,13 +2342,15 @@ entries:
       - key-biscayne
     thread: transition-and-staff
     also: [elections-1968]
-    c: Evening.{1} Nixon flies from New York to Key Biscayne, stopping in Washington to call on Eisenhower at Walter Reed;{2} to Smathers's house, rented.{3} On an Air Force jet late in the afternoon; the rented house is a three-bedroom bungalow on Biscayne Bay next to Rebozo's. The first night Nixon sleeps nine hours straight.{4} Johnson, swallowing his disappointment, offers a presidential aircraft for the flight;{6} aboard, away from the press, as Julie recalls, "they turned to each other," embraced, and her father swung her mother around in a pirouette.{7} Nixon enters Eisenhower's room at Walter Reed as President-elect; Eisenhower, his face brightening, urges him to describe every detail of the long election night and morning.{8}
+    follows:
+      - cal.1968-11-06.transition-and-staff
+    c: Evening.{1} Nixon flies from New York to Key Biscayne, stopping in Washington to call on Eisenhower at Walter Reed;{2} to Smathers's house, rented.{3} On an Air Force jet late in the afternoon; the rented house is a three-bedroom bungalow on Biscayne Bay next to Rebozo's. The first night Nixon sleeps nine hours straight.{4} Johnson, swallowing his disappointment, offers a presidential aircraft for the flight;{6} aboard, away from the press, as Julie recalls, "they turned to each other," embraced, and her father swung her mother around in a pirouette.{7} Nixon enters Eisenhower's room at Walter Reed as President-elect; Eisenhower, his face brightening, urges him to describe every detail of the long election night and morning.{8} At Key Biscayne the Secret Service and the national press are with the Nixons in strength for the first time, and privacy is harder than ever.{9}
     cut_from:
       '6': '5'
       '7': '5'
-    n: '[[w.chester-american-melodrama]], 765; [[w.nixon-rn]], 335 (by Air Force jet; Eisenhower: "Congratulations, Mr. President!"); [[w.ambrose-nixon]], vol. 2, 226. [[w.farrell-richard-nixon]], 346; [[w.black-richard-m-nixon]], 560 (Key Biscayne and Smathers''s house). Names: Nixon, Eisenhower, Smathers, Julie Nixon, Johnson, Pat Nixon.'
+    n: '[[w.chester-american-melodrama]], 765; [[w.nixon-rn]], 335 (by Air Force jet; Eisenhower: "Congratulations, Mr. President!"); [[w.ambrose-nixon]], vol. 2, 226. [[w.farrell-richard-nixon]], 346; [[w.black-richard-m-nixon]], 560 (Key Biscayne and Smathers''s house); [[w.black-richard-m-nixon]], 560. Names: Nixon, Eisenhower, Smathers, Julie Nixon, Johnson, Pat Nixon.'
     src:
-      c: 35c21857
+      c: f30d2a44
       rows:
         - 'w.chester-american-melodrama 765: 1, 2, 3'
         - 'w.ambrose-nixon vol. 2, 226: 1, 2, 3, 4'
@@ -2366,23 +2358,14 @@ entries:
         - 'via w.ambrose-nixon II, 226 n.4: 3, 4'
         - 'via x.1986.julie-nixon-eisenhower-pat-nixon: 7'
         - 'w.nixon-rn 335: 2, 8'
-        - 'w.black-richard-m-nixon 560: 4, 6, 7'
         - 'via x.1986.julie-nixon-eisenhower-pat-nixon: 6'
+        - 'w.black-richard-m-nixon 560: 4, 6, 7, 9'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:smathers-george-a, a:place:new-york-city, a:place:key-biscayne, a:place:washington, name:eisenhower-julie-nixon, name:johnson-lyndon-b, name:nixon-pat]
+    aliases: [cal.1968-11-06.transition-and-staff-2]
     time_range:
       - 1968-11-06T22:00Z
       - 1968-11-07T05:00Z
     time_zone: America/New_York
-  - id: cal.1968-11-06.transition-and-staff-2
-    when: Nov. 6
-    date: '1968-11-06'
-    thread: transition-and-staff
-    also: [elections-1968]
-    follows:
-      - cal.1968-11-06.transition-and-staff
-    c: For the first time the Secret Service and the national press are with the Nixons in strength, and privacy is harder than ever.
-    n: '[[w.black-richard-m-nixon]], 560. Names: Nixon.'
-    tags: [name:nixon-richard-m]
   - id: cal.1968-11-06.vietnam-paris-2
     when: Nov. 6
     date: '1968-11-06'
@@ -2843,6 +2826,16 @@ entries:
     n: '[[w.black-richard-m-nixon]], 558. Names: Humphrey, Johnson, Nixon. See [[cal.1968-11-06.elections-1968]].'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, name:nixon-richard-m, a:place:new-york-city]
     time_zone: America/New_York
+  - id: cal.1968-11-05.elections-1968-nixon-12
+    when: Nov. 6
+    date: '1968-11-06'
+    place: new-york
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-11-05.elections-1968-nixon-11
+    c: At 2:30 a.m. Nixon sends for Haldeman, Mitchell, Finch and Chotiner, but does not come out to meet them until three, while the networks and large newspapers still call the election a toss-up.
+    n: '[[w.black-richard-m-nixon]], 557. Names: Nixon, Haldeman, Mitchell, Finch, Chotiner.'
+    tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:finch-robert-h, name:chotiner-murray-m]
   - id: cal.1968-11-07.vietnam-paris
     when: Nov. 7
     date: '1968-11-07'
@@ -4754,16 +4747,19 @@ entries:
     date: '1968-11-25'
     place: nyc
     thread: transition-and-staff-nsc
-    c: 'New York, the Hotel Pierre, Nixon''s transition office: Nixon and Kissinger, a meeting Mitchell arranged, by Nixon''s account.{1} Nixon''s plans: foreign policy run from the White House; Vietnam rethought; NATO, the Middle East, the Soviet Union, Japan, China. Kissinger: a national security staff in the White House to develop options.{2} By Kissinger''s account Nixon is "painfully shy," hiding nervousness under jauntiness; he says State''s personnel have no loyalty to him, the Foreign Service "had disdained him as Vice President," and he will keep the CIA, "staffed by Ivy League liberals," out of policy. By Nixon''s, he will not let Vietnam, "a short-term problem," absorb him as it did Johnson, will re-evaluate China policy, urges his *Foreign Affairs* article, will be his own Secretary of State and revive the National Security Council.{3}'
+    follows:
+      - cal.1968-11-25.transition-and-staff-nsc
+    c: 'New York, the Hotel Pierre, Nixon''s transition office: Nixon and Kissinger, a meeting Mitchell arranged, by Nixon''s account.{1} Nixon''s plans: foreign policy run from the White House; Vietnam rethought; NATO, the Middle East, the Soviet Union, Japan, China. Kissinger: a national security staff in the White House to develop options.{2} By Kissinger''s account Nixon is "painfully shy," hiding nervousness under jauntiness; he says State''s personnel have no loyalty to him, the Foreign Service "had disdained him as Vice President," and he will keep the CIA, "staffed by Ivy League liberals," out of policy. By Nixon''s, he will not let Vietnam, "a short-term problem," absorb him as it did Johnson, will re-evaluate China policy, urges his *Foreign Affairs* article, will be his own Secretary of State and revive the National Security Council.{3} Kissinger finds Nixon nervous and the talk somewhat disjointed; Nixon hints at wanting Kissinger in the administration, and Kissinger hints at being interested.{4}'
     n: '[[w.nixon-rn]], 340–41; [[w.smith-on-his-own-terms]], 542 (Kissinger to Nixon: he would serve on Rockefeller''s staff were Rockefeller in the Cabinet; Kissinger''s memoirs: "my comment killed whatever minimal prospects existed"); [[w.ambrose-nixon]], vol. 2, 231–32. [[w.black-richard-m-nixon]], 561 (the first meeting at the Pierre). To check: [[w.kissinger-white-house-years]], 11 (cited by [[w.ambrose-nixon]], II, 232 n.22). See [[cal.1968-09-12.elections-1968-2]]. Names: Nixon, Kissinger, Mitchell.'
     src:
-      c: 69ba1f90
+      c: 865d76cc
       rows:
         - 'w.nixon-rn 340–41: 1, 2'
         - 'w.smith-on-his-own-terms 542: 1'
         - 'w.ambrose-nixon vol. 2, 231–32: 1, 2, 3'
-        - 'w.black-richard-m-nixon 561: 3'
+        - 'w.black-richard-m-nixon 561: 3, 4'
     tags: [name:nixon-richard-m, name:kissinger-henry-a, name:mitchell-john-n, a:place:new-york-city, a:polity:ussr, a:polity:jp, a:polity:prc]
+    aliases: [cal.1968-11-25.transition-and-staff-nsc-2]
     time_range:
       - 1968-11-25T14:00Z
       - 1968-11-25T22:00Z
@@ -4908,16 +4904,6 @@ entries:
     c: 'The Philadelphia office proposes arranging a meeting of an SCLC officer and the leader of a small "anti-Vietnam black nationalist [veterans''] organization," upset at getting no SCLC funds and on leave from a mental hospital: at SCLC headquarters he would lose his temper and start a fight, be arrested and recommitted, and SCLC get bad publicity. Headquarters gives permission Dec. 9.'
     n: '[[w.sen-church-final-report-book-iii]], 42, 42 n.170. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum from Philadelphia Field Office to FBI Headquarters, Nov. 25, 1968 (cited by [[w.sen-church-final-report-book-iii]], 42 n.170); Memorandum from FBI Headquarters to Philadelphia Field Office, Dec. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 42 n.170). Check: whether the meeting was held.'
     tags: [a:place:philadelphia]
-  - id: cal.1968-11-25.transition-and-staff-nsc-2
-    when: Nov. 25
-    date: '1968-11-25'
-    place: nyc
-    thread: transition-and-staff-nsc
-    follows:
-      - cal.1968-11-25.transition-and-staff-nsc
-    c: The talk is somewhat disjointed; Nixon hints at wanting Kissinger in the administration, and Kissinger hints at being interested.
-    n: '[[w.black-richard-m-nixon]], 561. Names: Nixon, Kissinger.'
-    tags: [name:nixon-richard-m, name:kissinger-henry-a]
   - id: cal.1968-11-26.vietnam
     when: Nov. 26
     date: '1968-11-26'

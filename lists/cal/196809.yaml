@@ -402,13 +402,15 @@ entries:
     time: 1968-09-04T17:00Z
     place: chicago
     thread: elections-1968-nixon
-    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.{1} Police estimate more than 400,000; 40 minutes for nineteen short blocks; Morton and Brooke, lately Rockefeller backers, with him.{2} Morton and Brooke ride with Nixon to show a unified party.{3} Nixon announced the motorcade the day the Democrats'' convention ended, against a city reeling and tense. Daley gives many city workers the afternoon off and tells police to see that all goes smoothly. Pat rides beside Nixon, Julie and David next, then Brooke.{6} David says Eisenhower, in Walter Reed, has stopped telling him to cut his hair and says the most important thing he can do this fall is help elect Nixon. Brooke: Nixon will "do everything he can to bring an end to the war in Vietnam... unite the country, black and white."{7} Polls out that day: Nixon 43 percent, Humphrey 31, Wallace 19.{5}'
+    follows:
+      - cal.1968-09-04.elections-1968
+    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.{1} Police estimate more than 400,000; 40 minutes for nineteen short blocks; Morton and Brooke, lately Rockefeller backers, with him.{2} Morton and Brooke ride with Nixon to show a unified party.{3} Nixon announced the motorcade the day the Democrats'' convention ended, against a city reeling and tense. Daley gives many city workers the afternoon off and tells police to see that all goes smoothly. Pat rides beside Nixon, Julie and David next, then Brooke.{6} David says Eisenhower, in Walter Reed, has stopped telling him to cut his hair and says the most important thing he can do this fall is help elect Nixon. Brooke: Nixon will "do everything he can to bring an end to the war in Vietnam... unite the country, black and white."{7} Polls out that day: Nixon 43 percent, Humphrey 31, Wallace 19.{5} The crowd along the motorcade is cheerful and polite, without much enthusiasm, and there are no incidents.{8}'
     cut_from:
       '6': '4'
       '7': '4'
     n: '[[w.nixon-rn]], 317; [[w.white-making-of-the-president-1969]], 324 (400,000); [[w.witcover-resurrection-of-richard-nixon]], 380–81; [[w.buchanan-greatest-comeback]], 335 (the Chicago motorcade); [[w.ambrose-nixon]], vol. 2, 182–83. [[w.black-richard-m-nixon]], 540 (the Chicago motorcade). Check: Black, 540, gives the motorcade as Sept. 6. See [[cal.1968-09-02.elections-1968]]. Names: Nixon, Morton, Brooke, Rockefeller.'
     src:
-      c: 0368ce9d
+      c: b99f7ef8
       rows:
         - 'w.nixon-rn 317: 1'
         - 'w.white-making-of-the-president-1969 324: 1'
@@ -416,10 +418,11 @@ entries:
         - 'w.buchanan-greatest-comeback 335: 1'
         - 'w.ambrose-nixon vol. 2, 182–83: 6, 7, 5'
         - 'via w.ambrose-nixon II, 183 n.10: 7'
-        - 'w.black-richard-m-nixon 540: 1'
         - 'via x.1968-09-05.nyt-nixon-ambrose-1968-09-05: 6, 2'
         - 'via x.1968-09-07.nyt-nixon-ambrose-1968-09-07: 5'
+        - 'w.black-richard-m-nixon 540: 1, 8'
     tags: [name:nixon-richard-m, state:il, city:chicago, a:place:chicago, name:morton-thruston-b, name:brooke-edward-w, name:rockefeller-nelson]
+    aliases: [cal.1968-09-04.elections-1968-nixon-3]
   - id: cal.1968-09-04.vietnam-operations
     when: Sept. 4
     date: '1968-09-04'
@@ -606,16 +609,6 @@ entries:
       rows:
         - 'w.sen-church-final-report-book-iii 697: 1, 2'
     tags: [name:helms-richard, name:johnson-lyndon-b, name:rostow-walt-w]
-  - id: cal.1968-09-04.elections-1968-nixon-3
-    when: Sept. 4
-    date: '1968-09-04'
-    place: chicago
-    thread: elections-1968-nixon
-    follows:
-      - cal.1968-09-04.elections-1968
-    c: Chicago. The crowd along the motorcade is cheerful and polite, without much enthusiasm, and there are no incidents.
-    n: '[[w.black-richard-m-nixon]], 540.'
-    tags: [a:place:chicago]
   - id: cal.1968-09-05.elections-1968
     when: Sept. 5
     date: '1968-09-05'
@@ -5082,17 +5075,6 @@ entries:
     c: 'George Moore asks Sullivan to approve a letter telling field offices with Black Panther activity to accelerate the program against the party, "the most violence-prone organization of all the extremist groups": factions among leaders, suspicion over money, spouses and informers, ghetto opposition. No action is to be taken without Bureau authority. The letter is approved.'
     n: 'Moore to Sullivan, "(Black Panther Party)," Sept. 27, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 124–25). [[w.churchill-cointelpro-papers]], 124–25. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Moore, Sullivan. Check: the authors, 123, have Sullivan send it to Moore; the facsimile has Moore to Sullivan.'
     tags: [name:moore-george-c, name:sullivan-william-c]
-  - id: cal.1968-09-27.elections-1968-nixon-3
-    when: Sept. 27
-    date: '1968-09-27'
-    place: louisville
-    thread: elections-1968-nixon
-    also: [broadcasting, press]
-    follows:
-      - cal.1968-09-27.elections-1968-nixon
-    c: Nixon, declining to debate, says the real debate is between Humphrey the former radical leftist and Humphrey the unregenerate Johnson apologist, and that Nixon will debate the winner. Nixon's staff presents Humphrey's call as mere opportunism and points to Wallace, whom neither side wishes to legitimize and whom the law would require to be included.
-    n: '[[w.black-richard-m-nixon]], 543. Names: Nixon, Humphrey, Johnson, Wallace. Check: the day.'
-    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:johnson-lyndon-b, name:wallace-george-c]
   - id: cal.1968-09-28.vietnam-paris
     when: Sept. 28
     date: '1968-09-28'
@@ -7329,30 +7311,40 @@ entries:
     date: 1968-09
     thread: elections-1968-humphrey
     also: [elections-1968, war-opposition]
-    c: 'Kennedy''s and McCarthy''s supporters, furious at their treatment in Chicago, will not return to Humphrey and go after him;{1} organized demonstrators chanting "End the War" break up his speeches; McCarthy refuses to endorse him. Most hecklers tell reporters they will probably vote for Humphrey but mean to push him left; a graduate student: when the best candidate on the horizon can talk in 1968 of the politics of joy, "he''s out of touch. For us it represents total frustration."{2} Buchanan, watching the television clips, almost feels sorry for Humphrey.{3}'
-    n: '[[w.ambrose-nixon]], vol. 2, 185. [[w.black-richard-m-nixon]], 541 (the militants disrupt meetings); [[w.buchanan-greatest-comeback]], 346. To check: *New York Times*, Oct. 8, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 672 n.15). Names: Humphrey, McCarthy, Robert Kennedy, Buchanan.'
+    follows:
+      - cal.1968-09.elections-1968-humphrey-12
+    c: 'Kennedy''s and McCarthy''s supporters, furious at their treatment in Chicago, will not return to Humphrey and go after him;{1} organized demonstrators chanting "End the War" break up his speeches; McCarthy refuses to endorse him. Most hecklers tell reporters they will probably vote for Humphrey but mean to push him left; a graduate student: when the best candidate on the horizon can talk in 1968 of the politics of joy, "he''s out of touch. For us it represents total frustration."{2} Buchanan, watching the television clips, almost feels sorry for Humphrey.{3} Humphrey, without so tight an organization, is often kept from speaking in the early weeks. Muskie makes a good impression from the start. The antiwar movement soon loses the support it won from the police violence in Chicago, and Humphrey begins to draw support.{4}'
+    n: '[[w.ambrose-nixon]], vol. 2, 185. [[w.black-richard-m-nixon]], 541 (the militants disrupt meetings); [[w.buchanan-greatest-comeback]], 346; [[w.black-richard-m-nixon]], 542. To check: *New York Times*, Oct. 8, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 672 n.15). Names: Humphrey, McCarthy, Robert Kennedy, Buchanan.'
     src:
-      c: fb269192
+      c: 0339a297
       rows:
         - 'w.ambrose-nixon vol. 2, 185: 1, 2'
         - 'via w.ambrose-nixon II, 185 n.15: 2'
         - 'w.black-richard-m-nixon 541: 2'
         - 'w.buchanan-greatest-comeback 346: 3'
         - 'via x.1968-10-08.nyt-nixon-ambrose-1968-10-08: 1'
-    tags: [name:humphrey-hubert-h, name:mccarthy-eugene-j, name:kennedy-robert-f, a:place:chicago, name:buchanan-patrick-j, ok:fields-at]
-    aliases: [cal.1968-09.elections-1968-humphrey-6]
+        - 'w.black-richard-m-nixon 542: 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): the antiwar movement lost support by its nastiness, and Humphrey gained it by pluck and decency ([[w.black-richard-m-nixon]], 542).'
+    tags: [name:humphrey-hubert-h, name:mccarthy-eugene-j, name:kennedy-robert-f, a:place:chicago, name:buchanan-patrick-j, ok:fields-at, name:muskie-edmund-s, ok:fields-place]
+    aliases: [cal.1968-09.elections-1968-humphrey-6, cal.1968-09.elections-1968-humphrey-13]
   - id: cal.1968-09.elections-1968-nixon-50
     when: Sept., the fall campaign
     date: 1968-09
     thread: elections-1968-nixon
-    c: 'Nixon, hecklers more than he has ever met, deplores them and screens them out: rallies by ticket, ten tickets to a seat; aides at the doors send the long-haired down a hall to the street, or call their tickets counterfeit, and the clean-cut to the front. By Ehrlichman''s account Nixon orders the Secret Service to rough up those who get in, is refused, and has him create a "flying goon squad"; police usually oblige, off-duty police sometimes paid cash.'
+    follows:
+      - cal.1968-09.elections-1968-nixon-50
+    c: 'Nixon, hecklers more than he has ever met, deplores them and screens them out: rallies by ticket, ten tickets to a seat; aides at the doors send the long-haired down a hall to the street, or call their tickets counterfeit, and the clean-cut to the front.{1} By Ehrlichman''s account Nixon orders the Secret Service to rough up those who get in, is refused, and has him create a "flying goon squad";{2} police usually oblige, off-duty police sometimes paid cash.{3} Young men with short hair and girls in miniskirts abound at the rallies. Police engaged by Ehrlichman''s organization also tear up offensive placards and rough up, but do not injure, protesters; where hecklers do make themselves heard, Nixon rebuts them with little trouble.{4}'
     n: '[[w.ambrose-nixon]], vol. 2, 185–86. [[w.black-richard-m-nixon]], 542 (tickets; longhairs screened; off-duty police). To check: [[w.ehrlichman-witness-to-power]], 50 (cited by [[w.ambrose-nixon]], vol. 2, 672 n.16). Names: Nixon, Ehrlichman.'
     src:
-      c: c0be5085
+      c: 4dc5d3c5
       rows:
-        - 'w.ambrose-nixon vol. 2, 185–86: all'
-        - 'w.black-richard-m-nixon 542: A, B, D'
+        - 'w.ambrose-nixon vol. 2, 185–86: 1, 2, 3'
+        - 'w.black-richard-m-nixon 542: 1, 3, 4'
     tags: [name:nixon-richard-m, name:ehrlichman-john-d, ok:fields-at]
+    aliases: [cal.1968-09.elections-1968-nixon-56]
   - id: cal.1968-09.elections-1968-nixon-51
     when: Sept., the fall campaign
     date: 1968-09
@@ -7575,37 +7567,8 @@ entries:
     date: 1968-09
     thread: elections-1968-nixon
     c: In the campaign Nixon goes widely with Senator Brooke, at this point the highest elected Negro official in the country's history, and gives the same message to Negro and white, North and South.
-    n: '[[w.black-richard-m-nixon]], 543. Names: Nixon, Brooke.'
+    n: '[[w.black-richard-m-nixon]], 543. Check: the day. Names: Nixon, Brooke.'
     tags: [name:nixon-richard-m, name:brooke-edward-w]
-  - id: cal.1968-09.elections-1968-nixon-56
-    when: Sept.
-    date: 1968-09
-    thread: elections-1968-nixon
-    follows:
-      - cal.1968-09.elections-1968-nixon-50
-    c: At Nixon's rallies young men with short hair and girls in miniskirts abound. Ehrlichman's organization engages off-duty police, or willing police on duty, to tear up offensive placards and rough up, but not injure, protesters; where hecklers do make themselves heard Nixon rebuts them with little trouble.
-    n: '[[w.black-richard-m-nixon]], 542. Names: Nixon, Ehrlichman.'
-    tags: [name:nixon-richard-m, name:ehrlichman-john-d]
-  - id: cal.1968-09.elections-1968-humphrey-13
-    when: Sept.
-    date: 1968-09
-    thread: elections-1968-humphrey
-    also: [elections-1968, war-opposition]
-    follows:
-      - cal.1968-09.elections-1968-humphrey-12
-    c: Humphrey, without so tight an organization, is often kept from speaking in the early weeks. Muskie makes a good impression from the start. The antiwar movement soon loses by its nastiness the support it won from the police violence in Chicago, and Humphrey, by pluck and decency, begins to attract support.
-    n: '[[w.black-richard-m-nixon]], 542. Names: Humphrey, Muskie.'
-    tags: [name:humphrey-hubert-h, name:muskie-edmund-s, ok:fields-place, a:place:chicago]
-  - id: cal.1968-09.elections-1968-nixon-57
-    when: Sept.
-    date: 1968-09
-    thread: elections-1968-nixon
-    also: [vietnam]
-    follows:
-      - cal.1968-09.elections-1968-nixon-25
-    c: With five weeks to go Nixon still leads by fifteen points, but Humphrey is being heard; Nixon worries that Johnson will produce a last-minute peace move on Vietnam.
-    n: '[[w.black-richard-m-nixon]], 544. Names: Nixon, Humphrey, Johnson.'
-    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:johnson-lyndon-b]
   - id: cal.1968-09.elections-1968-chennault
     when: Sept.
     date: 1968-09
@@ -7614,7 +7577,7 @@ entries:
     follows:
       - cal.1968-09.elections-1968-2
     c: 'By Allen''s later account Kissinger telephones Allen in September offering word of the Paris talks, then four more times from pay phones: advising Humphrey but favoring Nixon, concerned that something politically opportunistic for the Democrats may be in the offing, ready to give the Nixon camp intelligence. Kissinger writes that both campaigns called; Nixon bears out that Kissinger made the first contact, revealed nothing classified but warned when a bombing halt might come. Kissinger regards Allen as mentally unstable and sometimes speaks German with Allen, supposedly for security.'
-    n: '[[w.black-richard-m-nixon]], 548. Names: Allen, Kissinger, Humphrey, Nixon.'
+    n: '[[w.black-richard-m-nixon]], 548. Check: the day. Names: Allen, Kissinger, Humphrey, Nixon.'
     src:
       c: e2e5b798
       rows:
@@ -7628,7 +7591,7 @@ entries:
     follows:
       - cal.1968-09.elections-1968-2
     c: Kissinger's chief contact on the Paris talks is Daniel Davidson of Harriman's staff, to whom, as to others, Kissinger constantly denigrates Nixon; in September Kissinger tells Davidson to expect a serious position whoever wins. Kissinger writes of being available to the Humphrey campaign when it wished, as it sometimes did. Kissinger has been weighing an offer from All Souls, Oxford, almost to the end of the summer.
-    n: '[[w.black-richard-m-nixon]], 549–50. Names: Kissinger, Davidson, Harriman, Nixon, Humphrey.'
+    n: '[[w.black-richard-m-nixon]], 549–50. Check: the day. To check: [[w.isaacson-kissinger]], 131 (cited by [[w.black-richard-m-nixon]], 549 n.28). Names: Kissinger, Davidson, Harriman, Nixon, Humphrey.'
     tags: [name:kissinger-henry-a, name:davidson-daniel-i, name:harriman-w-averell, name:nixon-richard-m, name:humphrey-hubert-h, ok:fields-at, ok:fields-place, a:place:paris, a:place:oxford]
   - id: cal.1968.elections-1968-nixon-44
     when: Sept.–Nov.
@@ -7646,3 +7609,13 @@ entries:
     c: Agnew's party divides between the "Maryland Mafia," White, Herb Thompson, Charlie Bresler and Art Sohmer, and the outsiders Hess, Sears and Bob Smalley; with no real friction between them, Hess and Sears tell the Marylanders when their judgment is bad, but the old hands have the main access to Agnew, who spends most of the flights up front reading, with family and playing cards.
     n: '[[w.witcover-white-knight]], 250–51. Names: White, Thompson, Bresler, Sohmer, Hess, Sears, Smalley, Agnew.'
     tags: [name:george-white, name:herb-thompson, name:charles-bresler, name:sohmer-arthur-j, name:hess-stephen, name:sears-john-p, name:bob-smalley, name:agnew-spiro-t, a:place:maryland]
+  - id: cal.1968-09-27.elections-1968-nixon-3
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [broadcasting, press]
+    follows:
+      - cal.1968-09-27.elections-1968-nixon
+    c: Nixon, declining to debate, says the real debate is between Humphrey the former radical leftist and Humphrey the unregenerate Johnson apologist, and that Nixon will debate the winner. Nixon's staff presents Humphrey's call as mere opportunism and points to Wallace, whom neither side wishes to legitimize and whom the law would require to be included.
+    n: '[[w.black-richard-m-nixon]], 543. Names: Nixon, Humphrey, Johnson, Wallace. Check: the day.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:johnson-lyndon-b, name:wallace-george-c]
