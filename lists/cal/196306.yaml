@@ -858,7 +858,13 @@ entries:
     thread: king
     also: [antisubversion, robert-kennedy]
     c: Hoover sends Robert Kennedy a nine-page "concise summary" on Levison, stressing his role as King's adviser.
-    n: '[[w.sen-church-final-report-book-iii]], 96. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, June 3, 1963 (cited by [[w.sen-church-final-report-book-iii]], 96). Names: Hoover, Robert Kennedy, Levison, King.'
+    n: '[[w.sen-church-final-report-book-iii]], 96; [[w.garrow-fbi-and-martin-luther]], 60. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, June 3, 1963 (cited by [[w.sen-church-final-report-book-iii]], 96). Names: Hoover, Robert Kennedy, Levison, King.'
+    src:
+      c: f414d2b6
+      rows:
+        - 'w.sen-church-final-report-book-iii 96: all'
+        - 'w.garrow-fbi-and-martin-luther 60: all'
+        - 'via w.garrow-fbi-and-martin-luther 60 n.89g: all'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:levison-stanley-d, name:king-martin-luther-jr]
   - id: cal.1963-06-03.cuba-2
     when: June 3
@@ -2774,6 +2780,15 @@ entries:
     c: With no Army policy yet either allowing or barring the Army Security Agency's use at home, and civil disorders brewing in Alabama and Mississippi, the commander of an Army task force asks that Army Security Agency units monitor police, taxi, amateur and citizens band radio, and that the Agency be allowed to "jam" a Ku Klux Klan net in Tuscaloosa.
     n: '[[w.sen-church-final-report-book-iii]], 807–08. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Commanding General, Third Army, to Commanding General, Continental Army Command, June 7, 1963 (cited by [[w.sen-church-final-report-book-iii]], 808 n.146).'
     tags: [a:place:alabama, a:place:mississippi, a:place:tuscaloosa]
+  - id: cal.1963-06-07.march-on-washington
+    when: June 7–11
+    date: '1963-06-07'
+    place: washington
+    thread: march-on-washington
+    also: [king]
+    c: Two FBI reports to Robert Kennedy tell of telephone talk in which King discusses the idea of a mass "march on Washington" later in the summer.
+    n: '[[w.garrow-fbi-and-martin-luther]], 60. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Robert Kennedy, June 7, 1963, 100-106670-134, and June 11, 1963, 100-106670-145 (cited by [[w.garrow-fbi-and-martin-luther]], 60 n.89). Names: Robert Kennedy, Martin Luther King.'
+    tags: [name:kennedy-robert-f, name:king-martin-luther-jr, a:place:washington]
   - id: cal.1963-06-08.vietnam
     when: June 8
     date: '1963-06-08'
@@ -4619,14 +4634,16 @@ entries:
     date: '1963-06-12'
     thread: king
     also: [march-on-washington]
-    c: 'Levison to King, overheard by the FBI: the President has done "what you have been asking him to do"; the address shows they were right to make Congress, not the President, the march''s target.'
-    n: '[[w.branch-parting-the-waters]], 824. To check: Levison to King, FBI intercept, June 12, 1963, FLNY-9-196 (cited by [[w.branch-parting-the-waters]], 824 n.2). Check: the day (Branch: "that night"). See [[cal.1963-06-10.march-on-washington]]. Names: Levison, Martin Luther King, Kennedy.'
+    c: 'Levison to King, overheard by the FBI: the President has done "what you have been asking him to do"; the address shows they were right to make Congress, not the President, the march''s target.{1} The FBI gives the Attorney General and the White House an account of King and Levison''s great happiness over the address.{2}'
+    n: '[[w.branch-parting-the-waters]], 824; [[w.garrow-fbi-and-martin-luther]], 60. To check: Levison to King, FBI intercept, June 12, 1963, FLNY-9-196 (cited by [[w.branch-parting-the-waters]], 824 n.2). Check: the day (Branch: "that night"). See [[cal.1963-06-10.march-on-washington]]. Names: Levison, Martin Luther King, Kennedy, Robert Kennedy.'
     src:
-      c: 0317a7bf
+      c: 6ccda40f
       rows:
-        - 'w.branch-parting-the-waters 824: all'
-        - 'via w.branch-parting-the-waters 824 n.2: all'
-    tags: [name:levison-stanley-d, name:king-martin-luther-jr, name:kennedy-john-f]
+        - 'w.branch-parting-the-waters 824: 1'
+        - 'via w.branch-parting-the-waters 824 n.2: 1'
+        - 'w.garrow-fbi-and-martin-luther 60: 2'
+        - 'via w.garrow-fbi-and-martin-luther 60 n.89j: 2'
+    tags: [name:levison-stanley-d, name:king-martin-luther-jr, name:kennedy-john-f, name:kennedy-robert-f]
     time_range:
       - 1963-06-12T13:00Z
       - 1963-06-12T21:00Z
@@ -6711,15 +6728,20 @@ entries:
     date: '1963-06-17'
     thread: king
     also: [robert-kennedy, antisubversion]
-    c: 'Robert Kennedy to Hoover, by telephone: an FBI briefing on how plainly the warning to King about Levison and O''Dell may be put without endangering the Bureau''s sources.{1} Hoover''s memorandum to Tolson and others.{2} Kennedy would have Marshall tell King he "has to get rid of" the two, with no contact "directly or indirectly"; Hoover says King "is going to hurt his own cause," as "bigots down South" begin to charge he is tied in with Communists.{3}'
-    n: '[[w.branch-parting-the-waters]], 835; [[w.thomas-robert-kennedy]], 252 (Robert Kennedy coached that week on what he could say of the FBI''s sources); [[w.sen-church-final-report-book-iii]], 97. To check: Hoover to Tolson et al., June 17, 1963, FBI file 100-106670, serial 150; [[w.garrow-fbi-and-martin-luther]], 60–61 (cited by [[w.branch-parting-the-waters]], 835 n.4). Check: the day of the call (Branch: "the previous Monday"). See [[cal.1963-06-22.civil-rights-bill]]. Names: Robert Kennedy, Hoover, Martin Luther King, Levison, O''Dell, Burke Marshall.'
+    c: 'Robert Kennedy to Hoover, by telephone: an FBI briefing on how plainly the warning to King about Levison and O''Dell may be put without endangering the Bureau''s sources.{1} Hoover''s memorandum to Tolson and others.{2} Kennedy would have Marshall tell King he "has to get rid of" the two, with no contact "directly or indirectly";{4} Hoover says King "is going to hurt his own cause," as "bigots down South" begin to charge he is tied in with Communists.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: '[[w.branch-parting-the-waters]], 835; [[w.thomas-robert-kennedy]], 252 (Robert Kennedy coached that week on what he could say of the FBI''s sources); [[w.sen-church-final-report-book-iii]], 97; [[w.garrow-fbi-and-martin-luther]], 60–61. To check: Hoover to Tolson et al., June 17, 1963, FBI file 100-106670, serial 150. Check: the day of the call (Branch: "the previous Monday"). See [[cal.1963-06-22.civil-rights-bill]]. Names: Robert Kennedy, Hoover, Martin Luther King, Levison, O''Dell, Burke Marshall.'
     src:
       c: fdcd5de4
       rows:
         - 'w.branch-parting-the-waters 835: 1, 2'
         - 'via w.branch-parting-the-waters 835 n.4a: 1, 2'
         - 'w.thomas-robert-kennedy 252: 1'
-        - 'w.sen-church-final-report-book-iii 97: 3'
+        - 'w.sen-church-final-report-book-iii 97: 4, 5'
+        - 'w.garrow-fbi-and-martin-luther 60–61: 1, 2, 4, 5'
+        - 'via w.garrow-fbi-and-martin-luther 61 n.90a: 1, 2, 5'
     tags: [name:kennedy-robert-f, name:hoover-j-edgar, name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h, name:marshall-burke]
     time_range:
       - 1963-06-17T13:00Z
@@ -7854,6 +7876,15 @@ entries:
     c: 'Kennedy approves the first stages of the Laos program: American advisers to encourage right-wing and neutralist action against the Pathet Lao, with air strikes and Special Forces on the ground, the Embassy in Vientiane told the purpose is to show they "may no longer instigate such actions with impunity."'
     n: '[[w.beschloss-crisis-years]], 650. Names: Kennedy.'
     tags: [name:kennedy-john-f, ok:fields-place, a:polity:la, a:polity:pathet-lao, a:place:vientiane]
+  - id: cal.1963-06-19.king
+    when: June 19
+    date: '1963-06-19'
+    place: nyc
+    thread: king
+    also: [robert-kennedy]
+    c: Robert Kennedy receives a Hoover memorandum detailing a talk between Levison and Clarence Jones, from the New York office's report of that day.
+    n: '[[w.garrow-fbi-and-martin-luther]], 61. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Robert Kennedy, June 19, 1963, 100-106670-151; SAC New York to Director, June 19, 1963, 100-106670-152 (cited by [[w.garrow-fbi-and-martin-luther]], 61 n.90). Names: Robert Kennedy, Hoover, Levison, Clarence Jones.'
+    tags: [name:kennedy-robert-f, name:hoover-j-edgar, name:levison-stanley-d, name:clarence-b-jones, a:place:new-york-city]
   - id: cal.1963-06-20.civil-rights-bill-2
     when: June 20
     date: '1963-06-20'
@@ -8617,7 +8648,7 @@ entries:
     follows:
       - cal.1963-06-22.king
     c: 'Kennedy meets some thirty civil rights leaders, King, Randolph, Wilkins, Young, Farmer, and Lewis among them.{1} He asks them to call off the march on Washington;{2} they decline.{3} Before it, in the Rose Garden, he tells King to drop Levison and O''Dell.{4} The Cabinet Room.{5} Kennedy: "We want success in Congress, not just a big show at the Capitol."{6} Randolph: "The Negroes are already in the streets."{7} King: "It is not a matter of either/or, but of both/and."{8} In the Rose Garden, Kennedy to King: "I assume you know that you''re under very close surveillance."{9} Johnson there.{10} Robert Kennedy speaks briefly; Schlesinger there at his request. Kennedy: Bull Connor "has done more for civil rights than almost anybody else"; the administration''s approval in the Gallup poll down from 60 to 47 percent.{11} In the Rose Garden, of Levison and O''Dell: "They''re Communists; you''ve got to get rid of them"; "If they shoot you down, they''ll shoot us down, too."{12}'
-    n: '[[w.schlesinger-thousand-days-1965]], 968–71; [[w.garrow-bearing-the-cross]], 271–73; [[w.navasky-kennedy-justice]], 142–43 (King with Marshall in the morning, then Robert Kennedy and the President: O''Dell and Levison; the Rose Garden, by a King lieutenant''s account); [[w.mann-walls-of-jericho]], 370–71; [[w.branch-parting-the-waters]], 835–41; [[w.kotz-judgment-days]], 64, 68–69 (Kennedy and Johnson against the March; the Rose Garden: "They''re Communists; you''ve got to get rid of them"); [[w.thomas-robert-kennedy]], 249, 252–53 (some 1,500 leaders through the White House before; "We''re in this up to our neck"; in the Rose Garden: "I assume you know that you''re under very close surveillance"; Levison O''Dell''s "handler"; Profumo; "Get rid of them"); [[w.young-easy-burden]], 264, 316 (Young with King; the walk in the Rose Garden, Levison and O''Dell); [[w.whalen-longest-debate]], 20–21 ("We want success in Congress, not just a big show at the Capitol"; Randolph: "The Negroes are already in the streets"); [[w.schlesinger-robert-kennedy-and-his]], 349 (the cabinet room, June 22: the President against a march before the bill is in committee, "an atmosphere of intimidation"; Randolph, Farmer and King defend the march; by the author''s journal); [[w.caro-passage-of-power]], 262 (June 22, the Cabinet Room, twenty-nine civil rights leaders; not the march nor the Rose Garden); [[w.schlesinger-journals]], 195–98 (Saturday morning, the Attorney General having asked Schlesinger to come: the Cabinet Room, King, Wilkins, Farmer, Whitney Young and A. Philip Randolph; Kennedy against the march before the bill was even in committee: "We want success in Congress, not just a big show at the Capitol"; King: "It is not a matter of either/or, but of both/and"; Kennedy on Bull Connor, the Gallup poll (approval 60 to 47) and Negro children in school; the page does not give the number of leaders, a request to call off the march or the Rose Garden); [[w.risen-bill-of-the-century]], 80–83 (the thirty leaders; Kennedy against the march, the leaders decline; his private words to King on the FBI''s suspicions, the two advisers unnamed; the executive order the same day); [[w.purdum-idea-whose-time-has-2014]], 86–90 (the warning in the Rose Garden before the meeting, Levison and O''Dell; the meeting in the Cabinet Room with the six leaders, Kennedy against a march as "a big show," Randolph and King for it; not the number present, nor a request to call it off); [[w.schlesinger-journals]], 196–97; [[w.kotz-judgment-days]], 68–69. [[w.reeves-president-kennedy]], 529–31 (the meeting; the march; Levison and O''Dell); [[w.branch-pillar-of-fire]], 114. Check: Branch, 835–41: King with the President at 10:10 a.m., the group at 10:30 (the appointments log, 837 n.2); Burke Marshall first, Levison "a paid agent of the Soviet Communist apparatus"; then Robert Kennedy; in the Rose Garden the President: "I assume you know you''re under very close surveillance," O''Dell "the number five Communist in the United States," Levison his "handler," Profumo and Macmillan; in the Cabinet Room his poll, 60 to 47 percent, "I may lose the next election because of this. I don''t care"; Wilkins and the Leadership Conference to lobby; to Whitney Young, "We want success in the Congress, not a big show on the Capitol"; Randolph: "There will be a march"; Johnson for corridor politics; King: "Some people thought Birmingham was ill-timed." "Including the Attorney General." The *New York Times*: "Negroes Inform Kennedy of Plan for New Protests." Wilkins of the march: "That little baby does not belong to me.". Check: Kotz, 79, has Robert Kennedy see King first: "You haven''t broken with Levison"; King: "Yes, I have"; Kennedy: "I have a tape of a conference call that you and three others had with Levison," the call of June 10 (Schlesinger''s interview with Levison, Aug. 3, 1976, and the taps of June 10 and 12, cited 79 n.55). Check: Young, 264, 316, puts the walk in the Rose Garden after the meeting. King with Marshall and Robert Kennedy before the meeting: [[w.navasky-kennedy-justice]], 142–43. Check: Caro, 262, has the President leave the meeting early, for the trip to West Germany, and ask Johnson to preside; Robert Kennedy, with a boat to catch, has Louis Martin tell Johnson to cut it short. To check: [[w.garrow-fbi-and-martin-luther]]; [[w.levingston-kennedy-and-king]]; Schlesinger, journal, June 22, 1963, Schlesinger Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 349 n.29). See [[cal.1963-06-11.civil-rights-bill]]. Check: [[w.garrow-bearing-the-cross]], 272–73, has the Rose Garden talk after the meeting, not before; so [[w.schlesinger-robert-kennedy-and-his]], 357, by King''s accounts to Young and Levison. Names: Martin Luther King, Randolph, Wilkins, Young, Farmer, Lewis, Levison, O''Dell, Johnson, Robert Kennedy, Schlesinger, Connor.'
+    n: '[[w.schlesinger-thousand-days-1965]], 968–71; [[w.garrow-bearing-the-cross]], 271–73; [[w.navasky-kennedy-justice]], 142–43 (King with Marshall in the morning, then Robert Kennedy and the President: O''Dell and Levison; the Rose Garden, by a King lieutenant''s account); [[w.mann-walls-of-jericho]], 370–71; [[w.branch-parting-the-waters]], 835–41; [[w.kotz-judgment-days]], 64, 68–69 (Kennedy and Johnson against the March; the Rose Garden: "They''re Communists; you''ve got to get rid of them"); [[w.thomas-robert-kennedy]], 249, 252–53 (some 1,500 leaders through the White House before; "We''re in this up to our neck"; in the Rose Garden: "I assume you know that you''re under very close surveillance"; Levison O''Dell''s "handler"; Profumo; "Get rid of them"); [[w.young-easy-burden]], 264, 316 (Young with King; the walk in the Rose Garden, Levison and O''Dell); [[w.whalen-longest-debate]], 20–21 ("We want success in Congress, not just a big show at the Capitol"; Randolph: "The Negroes are already in the streets"); [[w.schlesinger-robert-kennedy-and-his]], 349 (the cabinet room, June 22: the President against a march before the bill is in committee, "an atmosphere of intimidation"; Randolph, Farmer and King defend the march; by the author''s journal); [[w.caro-passage-of-power]], 262 (June 22, the Cabinet Room, twenty-nine civil rights leaders; not the march nor the Rose Garden); [[w.schlesinger-journals]], 195–98 (Saturday morning, the Attorney General having asked Schlesinger to come: the Cabinet Room, King, Wilkins, Farmer, Whitney Young and A. Philip Randolph; Kennedy against the march before the bill was even in committee: "We want success in Congress, not just a big show at the Capitol"; King: "It is not a matter of either/or, but of both/and"; Kennedy on Bull Connor, the Gallup poll (approval 60 to 47) and Negro children in school; the page does not give the number of leaders, a request to call off the march or the Rose Garden); [[w.risen-bill-of-the-century]], 80–83 (the thirty leaders; Kennedy against the march, the leaders decline; his private words to King on the FBI''s suspicions, the two advisers unnamed; the executive order the same day); [[w.purdum-idea-whose-time-has-2014]], 86–90 (the warning in the Rose Garden before the meeting, Levison and O''Dell; the meeting in the Cabinet Room with the six leaders, Kennedy against a march as "a big show," Randolph and King for it; not the number present, nor a request to call it off); [[w.schlesinger-journals]], 196–97; [[w.kotz-judgment-days]], 68–69; [[w.garrow-fbi-and-martin-luther]], 61. [[w.reeves-president-kennedy]], 529–31 (the meeting; the march; Levison and O''Dell); [[w.branch-pillar-of-fire]], 114. Check: Branch, 835–41: King with the President at 10:10 a.m., the group at 10:30 (the appointments log, 837 n.2); Burke Marshall first, Levison "a paid agent of the Soviet Communist apparatus"; then Robert Kennedy; in the Rose Garden the President: "I assume you know you''re under very close surveillance," O''Dell "the number five Communist in the United States," Levison his "handler," Profumo and Macmillan; in the Cabinet Room his poll, 60 to 47 percent, "I may lose the next election because of this. I don''t care"; Wilkins and the Leadership Conference to lobby; to Whitney Young, "We want success in the Congress, not a big show on the Capitol"; Randolph: "There will be a march"; Johnson for corridor politics; King: "Some people thought Birmingham was ill-timed." "Including the Attorney General." The *New York Times*: "Negroes Inform Kennedy of Plan for New Protests." Wilkins of the march: "That little baby does not belong to me.". Check: Kotz, 79, has Robert Kennedy see King first: "You haven''t broken with Levison"; King: "Yes, I have"; Kennedy: "I have a tape of a conference call that you and three others had with Levison," the call of June 10 (Schlesinger''s interview with Levison, Aug. 3, 1976, and the taps of June 10 and 12, cited 79 n.55). Check: Young, 264, 316, puts the walk in the Rose Garden after the meeting. King with Marshall and Robert Kennedy before the meeting: [[w.navasky-kennedy-justice]], 142–43. Check: Caro, 262, has the President leave the meeting early, for the trip to West Germany, and ask Johnson to preside; Robert Kennedy, with a boat to catch, has Louis Martin tell Johnson to cut it short. To check: [[w.levingston-kennedy-and-king]]; Schlesinger, journal, June 22, 1963, Schlesinger Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 349 n.29). See [[cal.1963-06-11.civil-rights-bill]]. Check: [[w.garrow-bearing-the-cross]], 272–73, has the Rose Garden talk after the meeting, not before; so [[w.schlesinger-robert-kennedy-and-his]], 357, by King''s accounts to Young and Levison. Names: Martin Luther King, Randolph, Wilkins, Young, Farmer, Lewis, Levison, O''Dell, Johnson, Robert Kennedy, Schlesinger, Connor.'
     src:
       c: 8552a320
       rows:
@@ -8654,6 +8685,7 @@ entries:
         - 'w.purdum-idea-whose-time-has-2014 86–90: 4, 5'
         - 'w.schlesinger-journals 196–97: 11'
         - 'w.kotz-judgment-days 68–69: 12'
+        - 'w.garrow-fbi-and-martin-luther 61: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12'
     tags: [name:kennedy-john-f, name:king-martin-luther-jr, name:randolph-a-philip, name:wilkins-roy, name:young-whitney-m-jr, name:farmer-james, name:lewis-john, name:levison-stanley-d, name:odell-jack-h, name:johnson-lyndon-b, name:kennedy-robert-f, name:schlesinger-arthur-m-jr, name:connor-eugene, ok:note-substance, a:place:washington]
     time_range:
       - 1963-06-22T13:00Z
@@ -8725,7 +8757,7 @@ entries:
     thread: king
     also: [civil-rights-the-executive]
     c: 'The White House, before the President''s meeting. Burke Marshall takes King aside: Levison must go, "a paid agent of the Soviet Communist apparatus." King disbelieving. Then Robert Kennedy, briefed to disclose next to nothing of the FBI''s sources; King asks for proof and observes that many are called Communists, Kennedy among them.{1} Marshall writes on Sept. 12 that he brought it to King in his office that morning at the Attorney General''s direction, and that King said O''Dell''s connection with SCLC would end.{2}'
-    n: '[[w.thomas-robert-kennedy]], 252; [[w.purdum-idea-whose-time-has-2014]], 89–90 (Marshall''s and Robert Kennedy''s earlier warning to a disbelieving King, and the President''s in the Rose Garden; not that Marshall took King aside that morning); [[w.sen-church-final-report-book-iii]], 97. To check: [[w.branch-parting-the-waters]], 835–38; [[w.robert-kennedy-in-his]], 143 (cited by [[w.thomas-robert-kennedy]], 443–44). See [[cal.1963-06-22.civil-rights-bill]]. Names: Burke Marshall, Martin Luther King, Levison, Robert Kennedy, O''Dell.'
+    n: '[[w.thomas-robert-kennedy]], 252; [[w.purdum-idea-whose-time-has-2014]], 89–90 (Marshall''s and Robert Kennedy''s earlier warning to a disbelieving King, and the President''s in the Rose Garden; not that Marshall took King aside that morning); [[w.sen-church-final-report-book-iii]], 97; [[w.garrow-fbi-and-martin-luther]], 61. To check: [[w.branch-parting-the-waters]], 835–38; [[w.robert-kennedy-in-his]], 143 (cited by [[w.thomas-robert-kennedy]], 443–44). See [[cal.1963-06-22.civil-rights-bill]]. Names: Burke Marshall, Martin Luther King, Levison, Robert Kennedy, O''Dell.'
     src:
       c: d6651056
       rows:
@@ -8733,6 +8765,28 @@ entries:
         - 'w.purdum-idea-whose-time-has-2014 89–90: 1'
         - 'w.sen-church-final-report-book-iii 97: 2'
     tags: [name:marshall-burke, name:king-martin-luther-jr, name:levison-stanley-d, name:kennedy-robert-f, name:odell-jack-h, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: d6651056
+          rows:
+            - 'w.thomas-robert-kennedy 252: 1'
+            - 'w.purdum-idea-whose-time-has-2014 89–90: 1'
+            - 'w.sen-church-final-report-book-iii 97: 2'
+        theirs:
+          c: d6651056
+          rows:
+            - 'w.thomas-robert-kennedy 252: 1'
+            - 'w.purdum-idea-whose-time-has-2014 89–90: ?'
+            - 'w.sen-church-final-report-book-iii 97: 2'
+            - 'w.garrow-fbi-and-martin-luther 61: 1, 2'
+        base:
+          c: d6651056
+          rows:
+            - 'w.thomas-robert-kennedy 252: 1'
+            - 'w.purdum-idea-whose-time-has-2014 89–90: ?'
+            - 'w.sen-church-final-report-book-iii 97: 2'
+        from: git merge lists/cal/196306.yaml
     short: the leaders at the White House
     time_range:
       - 1963-06-22T13:00Z
@@ -8907,6 +8961,26 @@ entries:
     c: 'By Young''s later testimony, Marshall says that the FBI has told Justice of Communist influence in the movement and has named Levison. Asked for proof, he says he has none: "We ask (the Bureau) for things and we get these big memos, but they don''t ever really say anything." He asks them to break with Levison altogether.'
     n: '[[w.sen-church-final-report-book-iii]], 97 & n.. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Andrew Young testimony, Feb. 19, 1976 (cited by [[w.sen-church-final-report-book-iii]], 97). Names: Young, Marshall, Levison.'
     tags: [name:young-andrew-j-jr, name:marshall-burke, name:levison-stanley-d]
+  - id: cal.1963-06-22.king-3
+    when: June 22
+    date: '1963-06-22'
+    place: washington
+    thread: king
+    also: [civil-rights-the-executive]
+    part_of: cal.1963-06-22.civil-rights-bill
+    c: By King's account to three close friends, Kennedy asks in the Rose Garden, "You've read about Profumo in the papers?" and warns that Macmillan is likely to lose his government by loyalty to a friend. King answers about Levison, "I know Stanley," and "You will have to prove it." The President says Marshall will give King proof. King does not quarrel about O'Dell.
+    n: '[[w.garrow-fbi-and-martin-luther]], 61. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Levison, interview with Arthur Schlesinger, Jr., 1976; Young, interviews (cited by [[w.garrow-fbi-and-martin-luther]], 61 n.91). Names: Martin Luther King, Kennedy, Levison, O''Dell, Burke Marshall.'
+    tags: [name:king-martin-luther-jr, name:kennedy-john-f, name:levison-stanley-d, name:odell-jack-h, name:marshall-burke]
+  - id: cal.1963-06-22.king-4
+    when: June 22
+    date: '1963-06-22'
+    thread: king
+    follows:
+      - cal.1963-06-22.king-3
+    part_of: cal.1963-06-22.civil-rights-bill
+    c: 'King, troubled by the Kennedys'' and Marshall''s great consternation, jokes to Andrew Young that the President must be worried about someone bugging him too: why else take King into the Rose Garden? King has no new doubts about Levison or O''Dell, and makes no move to break with either.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 61. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: King''s account, as Levison gave it to Schlesinger, 1976; Young (cited by [[w.garrow-fbi-and-martin-luther]], 61 n.91). Names: Martin Luther King, Young, Levison, O''Dell, Kennedy, Burke Marshall.'
+    tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h, name:young-andrew-j-jr, name:kennedy-john-f]
   - id: cal.1963-06-23.europe-and-the-alliance
     when: June 23–24
     date: '1963-06-23'
@@ -11234,6 +11308,15 @@ entries:
     c: Wright presents credentials to Chiang.
     n: '[FRUS 1961–63, XXII, doc. 179](https://history.state.gov/historicaldocuments/frus1961-63v22/d179) (n.2). The only record of the meeting found is an unclassified account in airgram A-2 from Taipei, July 3. Made public: FRUS 1961–63, XXII (1996). To check: airgram A-2 from Taipei, July 3, 1963, Central Files, POL 17-1 US-CHINAT (cited by FRUS 1961–63, XXII, doc. 179 n.2). Names: Wright, Chiang.'
     tags: [name:wright-jerauld, name:chiang-kai-shek]
+  - id: cal.1963-06-29.press
+    when: June 29
+    date: '1963-06-29'
+    place: washington
+    thread: press
+    also: [king, intelligence]
+    c: The FBI's Crime Records Division goes into action again against King, the day before the *Birmingham News* carries its story on O'Dell.
+    n: '[[w.garrow-fbi-and-martin-luther]], 61. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, O''Dell.'
+    tags: [name:king-martin-luther-jr, name:odell-jack-h]
   - id: cal.1963-06-30.opinion-5
     when: June 30
     date: '1963-06-30'
@@ -11435,15 +11518,19 @@ entries:
     place: birmingham
     thread: press
     also: [king, antisubversion]
-    c: 'The *Birmingham News*, King''s name in a front-page headline for the first time: "King''s SCLC Pays O''Dell Despite Denial," from the FBI''s files, with its surveillance of O''Dell''s trip to Dorchester in January.{1} By James Free, its Washington correspondent, a reporter Robert Kennedy favors.{2}'
-    n: '[[w.branch-parting-the-waters]], 850. To check: *Birmingham News*, June 30, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 850 n.3); interviews: Edwin Guthman, June 25, 1984 (cited by [[w.branch-parting-the-waters]], 850 n.5). See [[cal.1963-06-26.king]]. Names: Martin Luther King, O''Dell, Robert Kennedy.'
+    follows:
+      - cal.1963-06-29.press
+    c: 'The *Birmingham News*, King''s name in a front-page headline for the first time: "King''s SCLC Pays O''Dell Despite Denial," from the FBI''s files, with its surveillance of O''Dell''s trip to Dorchester in January.{1} By James Free, its Washington correspondent, a reporter Robert Kennedy favors.{2} The story sets against King''s assertion that week, that O''Dell has had no part in SCLC since Dec. 1, 1962, that O''Dell still works from its New York office, and reports an allegation that O''Dell is secretly on the Communist Party''s national committee.{3}'
+    n: '[[w.branch-parting-the-waters]], 850; [[w.garrow-fbi-and-martin-luther]], 62. The order: after [[cal.1963-06-29.press]], [[w.garrow-fbi-and-martin-luther]], 61. To check: *Birmingham News*, June 30, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 850 n.3); interviews: Edwin Guthman, June 25, 1984 (cited by [[w.branch-parting-the-waters]], 850 n.5). See [[cal.1963-06-26.king]]. Names: Martin Luther King, O''Dell, Robert Kennedy.'
     src:
-      c: 1da16cf7
+      c: bdd35cf8
       rows:
         - 'w.branch-parting-the-waters 850: 1, 2'
         - 'via w.branch-parting-the-waters 850 n.3: 1'
         - 'via w.branch-parting-the-waters 850 n.5: 2'
-    tags: [name:king-martin-luther-jr, name:odell-jack-h, name:kennedy-robert-f, a:place:washington]
+        - 'w.garrow-fbi-and-martin-luther 62: 3'
+        - 'via w.garrow-fbi-and-martin-luther 62 n.92: 3'
+    tags: [name:king-martin-luther-jr, name:odell-jack-h, name:kennedy-robert-f, a:place:washington, a:place:new-york-city]
     time_range:
       - 1963-06-30T10:00Z
       - 1963-06-30T14:00Z
@@ -11487,21 +11574,6 @@ entries:
         - 'w.bernstein-guns-or-butter 93–94: 1, 2, 3'
         - 'via x.undated.federal-government-and-urban-poverty-kennedy-library: 2'
     tags: [name:heller-walter-w, name:capron-william-m]
-  - id: cal.1963-06.king
-    when: June, late
-    date: 1963-06
-    at: before 1963-06-21
-    place: new-orleans
-    thread: king
-    c: 'New Orleans, the federal courthouse. Burke Marshall gives Andrew Young the "proof" on Levison the President promised King: a comparison to Colonel Rudolf Abel, no other evidence.{1} Young, by his later account: Marshall "never said anything about any evidence he had" and "always quoted what the Bureau said it had"; Young did not feel this conclusive: "They were all scared to death of the Bureau; they really were." Young reports back; King is still reluctant to break with Levison. Levison, later: "I induced him to break," telling King it was not in the movement''s interest to hold on to him if the Kennedys had doubts, and that he was sure it would not last long.{2}'
-    n: '[[w.thomas-robert-kennedy]], 253; [[w.schlesinger-robert-kennedy-and-his]], 358. To check: [[w.branch-parting-the-waters]], 835–38; Stanley Levison, interviewed by Arthur Schlesinger, Schlesinger Papers, JFK Library (cited by [[w.thomas-robert-kennedy]], 444). See [[cal.1963-06-22.civil-rights-bill]]. Names: Burke Marshall, Young, Levison, Abel. Check: the day; Thomas: "a few days later."'
-    src:
-      c: 21a580a1
-      rows:
-        - 'w.thomas-robert-kennedy 253: 1'
-        - 'via w.thomas-robert-kennedy 253 n.king-and-kennedy-in-the-rose-garden: 1'
-        - 'w.schlesinger-robert-kennedy-and-his 358: 2'
-    tags: [name:marshall-burke, name:young-andrew-j-jr, name:levison-stanley-d, name:abel-rudolf, a:place:new-orleans]
   - id: cal.1963-06.crime-and-hijacking
     when: June, late
     date: 1963-06

@@ -19,7 +19,7 @@ its note marks the tie falls on the next note.
     --vol     the volume the registry writes before the page ("II, 43 n.10")
     --paren   the copy prints its marks in parentheses, "Houston. (218)" (the House assassinations report)
     --matches FILE   every join beside the text it rests on, for a reader to pass or refuse
-    --refuse FILE    the ids of the entries whose join the reader refused: left alone
+    --refuse FILE    the ids of the entries whose join the reader refused: left alone (--by-day: "ID 59e", that note only)
     --bare    only the entries whose note has no "To check:" cited by the book yet
     --left    the entries, and the parts of their lines, no note was found for: id, pages, why, the words
 
@@ -42,6 +42,9 @@ STYLE
 5. --by-record (no copy): a book whose notes are keyed by page and words, its registry rows "274 n.text". A record of
    the page's notes goes to the parts of a line that share its day and a telling word of its description, or, where it
    has no day, three such words. That leaves most of the book's entries, listed by --left, for a reader.
+6. --by-day (no copy): a book of numbered notes whose marks a scan garbles. A dated record of a note on the cited page
+   (or the next) goes to the entry of the same day: to the parts the book carries that share a telling word with its
+   description, or to the one part it carries. Entries that name a record cited by the book already are left alone.
 """
 import collections
 import math
@@ -181,6 +184,58 @@ def put(e, new, n, left, pages=""):
     return done
 
 
+def by_day(card, series, a):
+    """STYLE 6: a book whose marks the copy's text garbles: the page and the day settle the note."""
+    reg, known, at = footnotes._register(series), footnotes._load(series)[0], collections.defaultdict(list)
+    for (c, p, m), w in reg.items():
+        k = known.get((w or {}).get("id"))
+        if c == card and str(p).isdigit() and k and len(str(k.get("date") or "")) == 10:
+            at[int(p)].append((m, k))
+    n, touched, left, shown = collections.Counter(), {}, [], []
+    lines = [x.split() for x in open(a[a.index("--refuse") + 1]) if x.strip()] if "--refuse" in a else []
+    refused = {x[0] for x in lines if len(x) == 1}             # "ID" the whole entry; "ID 59e 59f" those notes only
+    parts = {(x[0], m) for x in lines for m in x[1:]}
+    for sec, e in series.lists["cal"].entries():
+        note = str(e.get("n") or "")
+        if not re.search(re.escape(card) + r"(?![\w-])", note) or not isinstance(e.get("c"), str) or e["id"] in refused:
+            continue
+        rows = [str(r) for r in ((e.get("src") or {}).get("rows") if isinstance(e.get("src"), dict) else None) or []]
+        if any(r.startswith(f"via {card} ") for r in rows) or f"cited by [[{card}]]" in note:
+            n["had"] += 1
+            continue
+        us, new, why = claims.units(e["c"]), [], []
+        ls = claims.letters(len(us))
+        for _, kind, key, pin, _, spec, _ in claims.resolve(e):
+            if kind != "card" or key != card or not pin:
+                continue
+            on, pp = [l for l in ls if spec == "?" or l in (spec or ())], pages_of(pin)
+            for p in pp + [q + 1 for q in pp if q + 1 not in pp]:
+                for m, k in at.get(p, []):
+                    if (e["id"], m) in parts or str(k["date"]) != str(e.get("date")) or any(r.startswith(f"via {card} {p} n.{m}:") for r in new):
+                        continue
+                    own = set(telling(str(k.get("what") or ""))) - set(telling("January February March April May June "
+                          "July August September October November December")) - DULL
+                    hit = [l for l in on if len(on) == 1 or own & set(telling(us[ls.index(l)]))]
+                    if hit:
+                        new.append(f"via {card} {p} n.{m}: " + ("all" if len(hit) == len(us) else ", ".join(hit)))
+                        why.append(k.get("what"))
+        done = put(e, new, n, left) if new else None
+        if not done:
+            n["none"] += not new
+            continue
+        shown.append(f"{e['id']}\nLINE: {done['c']}\n" + "\n".join(
+            f"{r} | {w}" for r, w in zip(done["src"]["rows"][-len(new):], why)))
+        if "--write" in a:
+            e.clear()
+            e.update(done)
+            touched[id(sec)] = sec
+    for sec in touched.values():
+        series.save_section(sec)
+    if "--matches" in a:
+        store.atomic_write(a[a.index("--matches") + 1], "\n\n".join(shown) + "\n")
+    print(dict(n), *left, sep="\n")
+
+
 def by_record(card, series, a):
     """STYLE 5: a book whose notes are keyed by page and words, not numbers."""
     known, at = footnotes._load(series)[0], collections.defaultdict(list)
@@ -241,6 +296,8 @@ def main():
     a = sys.argv[1:]
     if "--by-record" in a:
         return by_record(a[0], store.Series(ROOT), a)
+    if "--by-day" in a:
+        return by_day(a[0], store.Series(ROOT), a)
     card, txt = a[0], a[1]
     vol = a[a.index("--vol") + 1] if "--vol" in a else ""
     least = float(a[a.index("--min") + 1]) if "--min" in a else MIN

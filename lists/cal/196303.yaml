@@ -2660,8 +2660,13 @@ entries:
     place: washington
     thread: king
     also: [antisubversion]
-    c: Robert Kennedy is told that Levison and King have talked at length about an article King is preparing for *The Nation*.
-    n: '[[w.sen-church-final-report-book-iii]], 96. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, Mar. 12, 1963 (cited by [[w.sen-church-final-report-book-iii]], 96). Names: Levison, King, Robert Kennedy. Check: the report says he is informed on Mar. 10 but cites a memorandum of Mar. 12.'
+    c: Robert Kennedy is told that Levison and King have talked at length about an article King is preparing for *The Nation*.{1} Marshall and Kenneth O'Donnell at the White House are told too, that Levison and O'Dell are writing it under King's name.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 96; [[w.garrow-fbi-and-martin-luther]], 59. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, Mar. 12, 1963 (cited by [[w.sen-church-final-report-book-iii]], 96). Names: Levison, King, Robert Kennedy. Check: the report says he is informed on Mar. 10 but cites a memorandum of Mar. 12.'
+    src:
+      c: 8b3e2ab3
+      rows:
+        - 'w.sen-church-final-report-book-iii 96: 1'
+        - 'w.garrow-fbi-and-martin-luther 59: 2'
     tags: [name:levison-stanley-d, name:king-martin-luther-jr, name:kennedy-robert-f]
   - id: cal.1963-03-10.soviet-union
     when: Mar. 10
@@ -3181,6 +3186,13 @@ entries:
     c: The Federal Aviation Agency asks McCormack to extend airport aid for fiscal 1965–67, cut the States' apportioned share from 75 to 50 percent with the discretionary fund raised to match, shift unobligated funds after one year instead of two, raise advance planning grants to two-thirds and require zoning near airports.
     n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2171. Names: McCormack.'
     tags: [name:mccormack-john-w]
+  - id: cal.1963-03-12.king
+    when: Mar. 12–13
+    date: '1963-03-12'
+    thread: king
+    c: Levison and O'Dell telephone King about the article for *The Nation*.
+    n: '[[w.garrow-fbi-and-martin-luther]], 59. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: King message books, Mar. 12 and 13, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 60 n.89). Names: Levison, O''Dell, Martin Luther King.'
+    tags: [name:levison-stanley-d, name:odell-jack-h, name:king-martin-luther-jr]
   - id: cal.1963-03-12.cuba
     when: Mar. 12
     date: '1963-03-12'
@@ -4750,13 +4762,14 @@ entries:
     date: '1963-03-20'
     thread: king
     also: [antisubversion]
-    c: 'Jack Childs, the FBI''s informant "Solo," reports a meeting of Mar. 19 between Levison and Lem Harris of the Communist Party: for a group of eleven former stalwarts, Levison calls the party "irrelevant" and "ineffective," its "vanguard leadership" in civil rights given up; even "token support" unlikely.'
-    n: '[[w.kotz-judgment-days]], 73. To check: SAC New York to Director, FBI, Aug. 15, 1966, FBI file 100-392452, p. 14 (a retrospective account; cited by [[w.kotz-judgment-days]], 73 n.27). Made public: Check; Kotz cites the FBI''s Levison file. Names: Levison.'
+    c: 'Jack Childs, the FBI''s informant "Solo," reports a meeting of Mar. 19 between Levison and Lem Harris of the Communist Party: for a group of eleven former stalwarts, Levison calls the party "irrelevant" and "ineffective," its "vanguard leadership" in civil rights given up; even "token support" unlikely.{1} The FBI tells neither Robert Kennedy nor the White House of it.{2}'
+    n: '[[w.kotz-judgment-days]], 73; [[w.garrow-fbi-and-martin-luther]], 59–60. To check: SAC New York to Director, FBI, Aug. 15, 1966, FBI file 100-392452, p. 14 (a retrospective account; cited by [[w.kotz-judgment-days]], 73 n.27). Made public: Check; Kotz cites the FBI''s Levison file. Names: Levison.'
     src:
-      c: cb7499ae
+      c: d4c0fd2a
       rows:
-        - 'w.kotz-judgment-days 73: all'
-        - 'via w.kotz-judgment-days 73 n.27: all'
+        - 'w.kotz-judgment-days 73: 1'
+        - 'via w.kotz-judgment-days 73 n.27: 1'
+        - 'w.garrow-fbi-and-martin-luther 59–60: 2'
     tags: [name:levison-stanley-d]
     time_range:
       - 1963-03-20T14:00Z
@@ -7299,6 +7312,14 @@ entries:
     c: 'Ilyichev proposed ending the jamming of official stations, freeing up to 3,000 kilowatts for Soviet broadcasting, and drowning unofficial ones with music instead of rattles, with none below 25 meters. His lists named ten to go unjammed, among them the Voice of America, BBC, Vatican Radio and Deutsche Welle, and Liberty and other émigré stations for music. Over 9 million shortwave sets were made in three years, 2,968,000 in 1962: make them only for export, official use and remote areas. Stop jamming the BBC and France first, the Voice of America later; study floating relay stations.'
     n: 'Ilyichev''s note and its three annexes, the stations not to be jammed, to be jammed by music and now unjammed. [[w.prezidium-tsk-kpss-1954]], III, 470–73 (docs. 287.2.1–287.2.4). Made public: 2008. The order: after [[cal.1963-03-30.press-and-broadcasting-2]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], III, 470). Names: Ilyichev.'
     tags: [name:ilyichev, polity:ussr, polity:us, polity:uk, polity:fr, ok:polity-tag, a:polity:va, a:polity:fr]
+  - id: cal.1963-03-30.press
+    when: Mar. 30
+    date: '1963-03-30'
+    thread: press
+    also: [king]
+    c: '*The Nation* dated Mar. 30 carries "Bold Design for a New South," the article under King''s name that the FBI had told the White House Levison and O''Dell were writing.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 59. Made public: at the time. To check: "Bold Design for a New South," *Nation* 196 (Mar. 30, 1963): 259–62 (cited by [[w.garrow-fbi-and-martin-luther]], 60 n.89). Names: Martin Luther King, Levison, O''Dell.'
+    tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:odell-jack-h]
   - id: cal.1963-03-31.press-and-broadcasting
     when: Mar. 31
     date: '1963-03-31'

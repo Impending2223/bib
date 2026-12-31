@@ -697,7 +697,13 @@ entries:
     thread: king
     also: [antisubversion, robert-kennedy]
     c: Hoover resubmits the report with a letter citing his letters of Feb. 14, 1962, and July 17, 1963, which, he writes, show that Levison has characterized King (the words deleted by the FBI).
-    n: '[[w.sen-church-final-report-book-iii]], 104. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, memorandum, Aug. 2, 1963 (cited by [[w.sen-church-final-report-book-iii]], 104). Names: Hoover, Robert Kennedy, Levison, King.'
+    n: '[[w.sen-church-final-report-book-iii]], 104; [[w.garrow-fbi-and-martin-luther]], 67. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, memorandum, Aug. 2, 1963 (cited by [[w.sen-church-final-report-book-iii]], 104). Names: Hoover, Robert Kennedy, Levison, King.'
+    src:
+      c: ceb461f3
+      rows:
+        - 'w.sen-church-final-report-book-iii 104: all'
+        - 'w.garrow-fbi-and-martin-luther 67: all'
+        - 'via w.garrow-fbi-and-martin-luther 67 n.100d: all'
     gloss:
       title: Commentary
       text:
@@ -1069,7 +1075,7 @@ entries:
     thread: king
     also: [antisubversion]
     c: New York.{1} The FBI's new tap on Clarence Jones picks up King arranging to stay at Jones's Riverdale house;{2} for three weeks it overhears King.{3} At the Riverdale Motor Inn Al Duckett helps him write the Birmingham book.{4} Jones, who knows King's regular mistress in the New York area and helps arrange their meetings, stays carefully with his wife and contacts the motel only by telephone.{5}
-    n: '[[w.branch-parting-the-waters]], 859–60; [[w.branch-parting-the-waters]], 860. To check: SAC New York to Hoover, Aug. 5, 1963, FJNY-84 (cited by [[w.branch-parting-the-waters]], 859 n.4); FBI log of King''s August meetings with Duckett, Sept. 24, 1963, FJ-104 (cited by [[w.branch-parting-the-waters]], 860 n.1). Check: the day. See [[cal.1963-07-22.king]]. Names: Martin Luther King.'
+    n: '[[w.branch-parting-the-waters]], 859–60; [[w.branch-parting-the-waters]], 860; [[w.garrow-fbi-and-martin-luther]], 67. To check: SAC New York to Hoover, Aug. 5, 1963, FJNY-84 (cited by [[w.branch-parting-the-waters]], 859 n.4); FBI log of King''s August meetings with Duckett, Sept. 24, 1963, FJ-104 (cited by [[w.branch-parting-the-waters]], 860 n.1). Check: the day. See [[cal.1963-07-22.king]]. Names: Martin Luther King.'
     src:
       c: 2b410c02
       rows:
@@ -1077,6 +1083,7 @@ entries:
         - 'via w.branch-parting-the-waters 859 n.4: 1'
         - 'via w.branch-parting-the-waters 860 n.1: 3'
         - 'w.branch-parting-the-waters 860: 5'
+        - 'w.garrow-fbi-and-martin-luther 67: 1, 2, 3, 4, 5'
     tags: [name:king-martin-luther-jr, state:ny, city:nyc, a:place:new-york-city, a:place:birmingham]
   - id: cal.1963-08-05.elections-1964
     when: Aug. 5
@@ -1296,6 +1303,15 @@ entries:
     c: 'After a gala luncheon with brandy and speeches, a Soviet orchestra plays Gershwin''s "Love Walked In" as Khrushchev leads Thant and the delegations into a white marble Kremlin hall under television lights. Russians cry "Peace and friendship!" as glasses clink; Seaborg writes, "A glorious day!" At dinner Khrushchev recalls the failed Spirits of Geneva and Camp David: "Let''s create a new Spirit—of Moscow!"'
     n: '[[w.beschloss-crisis-years]], 630. The order: after [[cal.1963-08-05.soviet-union-2]], Beschloss, the order of the telling. To check: *New York Times*, Aug. 6, 1963; Seaborg, *Kennedy, Khrushchev and the Test Ban*, 260–61 (cited by [[w.beschloss-crisis-years]], 630). Names: Khrushchev, Thant, Seaborg, Rusk, Gromyko.'
     tags: [name:khrushchev-nikita-s, name:u-thant, name:seaborg-glenn-t, name:rusk-dean, name:gromyko-andrei, ok:fields-time, a:place:geneva, a:place:camp-david, a:place:moscow]
+  - id: cal.1963-08-05.intelligence
+    when: Aug. 5
+    date: '1963-08-05'
+    place: washington
+    thread: intelligence
+    also: [march-on-washington, king]
+    c: The FBI sends Deputy Attorney General Katzenbach fifteen different reports on Bayard Rustin, dating from 1942 to 1963.
+    n: '[[w.garrow-fbi-and-martin-luther]], 67. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: the reports of Aug. 5, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 67 n.101). Names: Katzenbach, Rustin.'
+    tags: [name:katzenbach-nicholas, name:rustin-bayard]
   - id: cal.1963-08-06.school-aid
     when: Aug. 6
     date: '1963-08-06'
@@ -3353,14 +3369,23 @@ entries:
         - 'via w.hsca-final-report 141 n.170: 4'
         - 'via w.hsca-final-report 141 n.171: 4'
     tags: [name:oswald-lee-harvey, name:frank-bartes, name:carlos-bringuier, state:la, city:new-orleans, ok:fields-place]
+  - id: cal.1963-08-12.king
+    when: Aug. 12
+    date: '1963-08-12'
+    place: washington
+    thread: king
+    also: [march-on-washington, intelligence]
+    c: Hoover's memorandum on King to Robert Kennedy encloses a four-page account of derogatory information on Rustin.
+    n: '[[w.garrow-fbi-and-martin-luther]], 67. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Robert Kennedy, "Martin Luther King, Jr., SM-C, RM," Aug. 12, 1963, 100-106670-178 (cited by [[w.garrow-fbi-and-martin-luther]], 67 n.101). Names: Hoover, Robert Kennedy, Rustin, Martin Luther King.'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:rustin-bayard, name:king-martin-luther-jr]
   - id: cal.1963-08-13.king
     when: Aug. 13
     date: '1963-08-13'
     thread: king
-    c: 'Hoover to Katzenbach, a confidential two-page summary of King''s private life from the Jones tap, the first of what Judge John Lewis Smith in 1977 sealed for fifty years.{1} Aug. 20, Robert Kennedy sends it on to the President: "I thought you would be interested in the attached memorandum."{2}'
-    n: '[[w.branch-parting-the-waters]], 861; [[w.kotz-judgment-days]], 79 (Robert Kennedy sends the FBI''s memorandum on to the President, his words; no date); [[w.thomas-robert-kennedy]], 263 (King on the Jones tap in August; Hoover''s memorandum; Kennedy to his brother: "I thought you would be interested in the attached memorandum"); [[w.purdum-idea-whose-time-has-2014]], 105 (Hoover''s two-page summary to Katzenbach, who passed it to Robert Kennedy, who sent it to the President with the note quoted; King''s stay at Jones''s house in the Bronx; not the date of the covering note nor the sealing); [[w.sen-church-final-report-book-ii]], 52 n.173; [[w.sen-church-final-report-book-ii]], 220 n.56. Check: Thomas has Hoover order the memorandum prepared for the Attorney General (263). To check: Hoover to Katzenbach, Aug. 13, 1963, FK-180 (cited by [[w.branch-parting-the-waters]], 861 n.2); Robert Kennedy to Kennedy, Aug. 20, 1963, Burke Marshall Papers, box 2, JFK Library (cited by [[w.branch-parting-the-waters]], 861 n.3); [[w.garrow-fbi-and-martin-luther]], 67 (cited by [[w.kotz-judgment-days]], 79 n.57). See [[cal.1963-08-05.king]]. Names: Hoover, Katzenbach, Martin Luther King, Robert Kennedy, Kennedy.'
+    c: 'Hoover to Katzenbach, a confidential two-page summary of King''s private life from the Jones tap, the first of what Judge John Lewis Smith in 1977 sealed for fifty years.{1} Aug. 20, Robert Kennedy sends it on to the President: "I thought you would be interested in the attached memorandum."{2} Copies go to Marshall and the Attorney General.{3}'
+    n: '[[w.branch-parting-the-waters]], 861; [[w.kotz-judgment-days]], 79 (Robert Kennedy sends the FBI''s memorandum on to the President, his words; no date); [[w.thomas-robert-kennedy]], 263 (King on the Jones tap in August; Hoover''s memorandum; Kennedy to his brother: "I thought you would be interested in the attached memorandum"); [[w.purdum-idea-whose-time-has-2014]], 105 (Hoover''s two-page summary to Katzenbach, who passed it to Robert Kennedy, who sent it to the President with the note quoted; King''s stay at Jones''s house in the Bronx; not the date of the covering note nor the sealing); [[w.sen-church-final-report-book-ii]], 52 n.173; [[w.sen-church-final-report-book-ii]], 220 n.56; [[w.garrow-fbi-and-martin-luther]], 67. Check: Thomas has Hoover order the memorandum prepared for the Attorney General (263). To check: Hoover to Katzenbach, Aug. 13, 1963, FK-180 (cited by [[w.branch-parting-the-waters]], 861 n.2); Robert Kennedy to Kennedy, Aug. 20, 1963, Burke Marshall Papers, box 2, JFK Library (cited by [[w.branch-parting-the-waters]], 861 n.3). See [[cal.1963-08-05.king]]. Names: Hoover, Katzenbach, Martin Luther King, Robert Kennedy, Kennedy.'
     src:
-      c: 147c10fb
+      c: e024d3cc
       rows:
         - 'w.branch-parting-the-waters 861: 1, 2'
         - 'via w.branch-parting-the-waters 861 n.2: 1'
@@ -3370,6 +3395,8 @@ entries:
         - 'w.purdum-idea-whose-time-has-2014 105: ?'
         - 'w.sen-church-final-report-book-ii 52 n.173: 2'
         - 'w.sen-church-final-report-book-ii 220 n.56: 1, 2'
+        - 'w.garrow-fbi-and-martin-luther 67: 3'
+        - 'via w.garrow-fbi-and-martin-luther 67 n.101c: 3'
     tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:king-martin-luther-jr, name:kennedy-robert-f, name:kennedy-john-f]
     time_range:
       - 1963-08-13T13:00Z
@@ -4851,6 +4878,17 @@ entries:
     c: Castel Gandolfo. After hours' wait that angers Bernice, the Browns are received by Paul VI; Brown gives him a picture book on California and asks him to visit; the Pope says his travel is "in the hands of God." In Rome Brown suggests Fiat build in California and hears a proposal for a Saint Francis statue on Alcatraz. In St. Peter''s Square he poses on the driver''s seat of a carriage.
     n: '[[w.rarick-california-rising]], 269 and nn. 48, 49. To check: "Pope Receives Gov. Brown, Asked to Visit California," New York Times, Aug. 18, 1963, 3 (cited by [[w.rarick-california-rising]], 269 n.49); "Brown Invites Pope to California, Makes Bid for Italian Auto Plant," Sacramento Bee, Aug. 18, 1963, 4 (cited by [[w.rarick-california-rising]], 269 n.49); "Brown and Family See Sights of Eternal City," Los Angeles Times, Aug. 15, 1963, 3 (cited by [[w.rarick-california-rising]], 269 n.48); "Brown''s Interesting Mafia Talks," San Francisco Chronicle, Aug. 17, 1963, 2 (cited by [[w.rarick-california-rising]], 269 n.48). Names: Brown, Bernice Brown, Paul VI, Kathleen Brown. Check: the Rome acts'' days.'
     tags: [state:ca, name:brown-edmund-g, name:bernice-brown, name:paul-vi, name:kathleen-brown, a:place:california, a:place:rome]
+  - id: cal.1963-08-17.press
+    when: Aug. 17
+    date: '1963-08-17'
+    place: atlanta
+    thread: press
+    also: [king, georgia]
+    follows:
+      - cal.1963-08-01.king
+    c: Bill Shipp reports in the *Atlanta Constitution* that a King aide replies to Cook, Georgia's attorney general, that King withheld no data.
+    n: '[[w.garrow-fbi-and-martin-luther]], 66–67. Made public: at the time. To check: Shipp, "King Withheld No Data, Aide Replies to Cook," *Atlanta Constitution*, Aug. 17, 1963, at 3 (cited by [[w.garrow-fbi-and-martin-luther]], 66 n.99). Names: Bill Shipp, Martin Luther King, Eugene Cook.'
+    tags: [name:king-martin-luther-jr]
   - id: cal.1963-08-18.opinion-5
     when: Aug. 18
     date: '1963-08-18'
@@ -5538,8 +5576,14 @@ entries:
     place: washington
     thread: king
     also: [robert-kennedy, antisubversion]
-    c: 'Evans to Belmont: Robert Kennedy asks to be kept closely informed of O''Dell''s contact with King. Justice advisers differ: the Civil Rights Division thinks nothing need be done; Andrew Oehmann, his executive assistant, that there is ample evidence of a continuing relationship King is trying to conceal.'
-    n: '[[w.sen-church-final-report-book-iii]], 104. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Courtney Evans to Alan Belmont, memorandum, Aug. 20, 1963 (cited by [[w.sen-church-final-report-book-iii]], 104). Names: Evans, Belmont, Robert Kennedy, O''Dell, King, Andrew Oehmann.'
+    c: 'Evans to Belmont: Robert Kennedy asks to be kept closely informed of O''Dell''s contact with King.{1} Justice advisers differ: the Civil Rights Division thinks nothing need be done; Andrew Oehmann, his executive assistant, that there is ample evidence of a continuing relationship King is trying to conceal.{2}'
+    n: '[[w.sen-church-final-report-book-iii]], 104; [[w.garrow-fbi-and-martin-luther]], 67. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Courtney Evans to Alan Belmont, memorandum, Aug. 20, 1963 (cited by [[w.sen-church-final-report-book-iii]], 104). Names: Evans, Belmont, Robert Kennedy, O''Dell, King, Andrew Oehmann.'
+    src:
+      c: cabeedbc
+      rows:
+        - 'w.sen-church-final-report-book-iii 104: 1, 2'
+        - 'w.garrow-fbi-and-martin-luther 67: 1, 2'
+        - 'via w.garrow-fbi-and-martin-luther 67 n.101d: 1'
     tags: [name:evans-courtney-a, name:belmont-alan-h, name:kennedy-robert-f, name:odell-jack-h, name:king-martin-luther-jr, name:oehmann-andrew-f]
   - id: cal.1963-08-20.yugoslavia-2
     when: Aug. 20 – Sept. 3
@@ -6523,15 +6567,18 @@ entries:
     date: '1963-08-23'
     place: washington
     thread: king
-    c: 'Sullivan gives Hoover, at his request, a seventy-page analysis of Communist exploitation of Negroes since 1919, finding that the party has made no significant inroads.{1} Hoover: "This memo reminds me vividly of those I received when Castro took over Cuba. You contended then that Castro and his cohorts were not Communists ... Time alone proved you wrong. I for one can''t ignore the memos as having only an infinitesimal effect on the efforts to exploit the American Negro by Communists."{2}'
-    n: '[[w.report-of-the-department]], 115–16; [[w.hsca-final-report]], 434–35; [[w.sen-church-final-report-book-iii]], 105–07. Made public: [[w.report-of-the-department]] (1977). Check: the Church Committee''s report (bk. III, 105) calls it a 67-page brief. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 115); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Names: Sullivan, Hoover, Castro.'
+    c: 'Sullivan gives Hoover, at his request, a seventy-page analysis of Communist exploitation of Negroes since 1919, finding that the party has made no significant inroads.{1} Hoover: "This memo reminds me vividly of those I received when Castro took over Cuba. You contended then that Castro and his cohorts were not Communists ... Time alone proved you wrong. I for one can''t ignore the memos as having only an infinitesimal effect on the efforts to exploit the American Negro by Communists."{2} The report counts 4,453 active party members.{3}'
+    n: '[[w.report-of-the-department]], 115–16; [[w.hsca-final-report]], 434–35; [[w.sen-church-final-report-book-iii]], 105–07; [[w.garrow-fbi-and-martin-luther]], 68. Made public: [[w.report-of-the-department]] (1977). Check: the Church Committee''s report (bk. III, 105) calls it a 67-page brief. Check: [[w.garrow-fbi-and-martin-luther]], 68, has a sixty-eight-page report. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 115); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Names: Sullivan, Hoover, Castro.'
     src:
-      c: 24aa98e2
+      c: 28774cb2
       rows:
         - 'w.report-of-the-department 115–16: 1, 2'
         - 'w.hsca-final-report 434–35: 1, 2'
         - 'w.sen-church-final-report-book-iii 105–07: 1, 2'
         - 'via w.hsca-final-report 435 n.37: 2'
+        - 'w.garrow-fbi-and-martin-luther 68: 3'
+        - 'via w.garrow-fbi-and-martin-luther 68 n.102b: 3'
+        - 'via w.garrow-fbi-and-martin-luther 68 n.102c: 3'
     gloss:
       title: Commentary
       text:
@@ -8313,6 +8360,15 @@ entries:
     c: Washington, the Willard. After the March on Washington, King relaxes in his suite with friends of both sexes; a hidden microphone records it. Who placed it is not clear; the results feed the FBI's zeal in bugging his hotel rooms after. Robert Kennedy, hearing of it later, is shocked, but does not feel King's private life bears on his probity as a public leader.
     n: '[[w.schlesinger-robert-kennedy-and-his]], 362. Schlesinger: Robert Kennedy, Burke Marshall and Katzenbach, hearing of it later, took the Washington police to have done it and passed the tape to the FBI; the FBI could have planted it, unproved; the first FBI bug on King the Church committee establishes was at the Willard on Jan. 5, 1964. See [[cal.1964-01-05.king]]. Names: King, Robert Kennedy, Burke Marshall, Katzenbach. Check: the day.'
     tags: [name:king-martin-luther-jr, name:kennedy-robert-f, name:marshall-burke, name:katzenbach-nicholas, city:washington, a:place:washington]
+  - id: cal.1963-08-28.march-on-washington-8
+    when: Aug. 28
+    date: '1963-08-28'
+    place: washington
+    thread: march-on-washington
+    also: [broadcasting, king]
+    c: Jay Richard Kennedy moderates a television special with the leaders of the March on Washington, King among them.
+    n: '[[w.garrow-fbi-and-martin-luther]], 33 n.41. Names: Jay Kennedy, Martin Luther King. Check: the place.'
+    tags: [name:jay-richard-kennedy, name:king-martin-luther-jr, a:place:washington]
   - id: cal.1963-08-29.testing
     when: Aug. 29
     date: '1963-08-29'
@@ -8788,7 +8844,7 @@ entries:
     follows:
       - cal.1963-08-23.king
     c: 'Sullivan, the FBI''s intelligence chief, to Belmont, two days after the March: King "the most dangerous Negro of the future in this nation."{1} On Hoover''s rebuke: "The Director is correct. We were completely wrong about believing the evidence was not sufficient to determine some years ago that Fidel Castro was not a communist or under communist influence."{2} Therefore, he writes, "it may be unrealistic to limit ourselves" to legalistic proof.{3} In the light of King''s "powerful demagogic speech yesterday," Sullivan writes, he "stands head and shoulders over all other Negro leaders put together" in influencing great masses of Negroes.{4}'
-    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–17, 165; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 96–97; [[w.sen-church-final-report-book-iii]], 107–08; [[w.sen-church-final-report-book-ii]], 11 n.68; [[w.sen-church-final-report-book-ii]], 220 n.55; [[w.sen-church-final-report-book-ii]], 250 & nn.148-150; [[w.sen-church-final-report-book-iii]], 480 n.423. Check: [[w.branch-parting-the-waters]], 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King.'
+    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–17, 165; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 96–97; [[w.sen-church-final-report-book-iii]], 107–08; [[w.sen-church-final-report-book-ii]], 11 n.68; [[w.sen-church-final-report-book-ii]], 220 n.55; [[w.sen-church-final-report-book-ii]], 250 & nn.148-150; [[w.sen-church-final-report-book-iii]], 480 n.423; [[w.garrow-fbi-and-martin-luther]], 68–69. Check: [[w.branch-parting-the-waters]], 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King.'
     src:
       c: 17ca2f2f
       rows:
@@ -8807,6 +8863,8 @@ entries:
         - 'w.sen-church-final-report-book-ii 220 n.55: 1, 2, 3, 4'
         - 'w.sen-church-final-report-book-ii 250 & nn.148-150: 1, 2, 3, 4'
         - 'w.sen-church-final-report-book-iii 480 n.423: 1, 2, 3, 4'
+        - 'w.garrow-fbi-and-martin-luther 68–69: 1, 2, 3, 4'
+        - 'via w.garrow-fbi-and-martin-luther 69 n.103: 1, 4'
     gloss:
       title: Commentary
       text:
@@ -9220,7 +9278,7 @@ entries:
     thread: march-on-washington
     also: [antisubversion]
     c: Leading Communist Party functionaries meet, call the March on Washington a success and discuss action to advance civil rights legislation; no demonstrations are planned. The same day O'Dell is seen spending an hour in the building of SCLC's New York offices.
-    n: '[[w.sen-church-final-report-book-iii]], 110. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, memorandum, Sept. 5, 1963 (cited by [[w.sen-church-final-report-book-iii]], 110). Names: O''Dell.'
+    n: '[[w.sen-church-final-report-book-iii]], 110; [[w.garrow-fbi-and-martin-luther]], 69. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Director to Attorney General, memorandum, Sept. 5, 1963 (cited by [[w.sen-church-final-report-book-iii]], 110). Names: O''Dell.'
     tags: [name:odell-jack-h, ok:fields-place, a:place:washington, a:place:new-york-city]
   - id: cal.1963-08-30.africa-2
     when: Aug. 30–31
@@ -9238,8 +9296,13 @@ entries:
     place: washington
     thread: intelligence
     also: [king]
-    c: 'Sullivan, by later testimony, writes in the memorandum on King and Communism what Hoover wants to hear, "a lot of nonsense which we ourselves really did not believe in": "We either had to do that or we would be finished."'
-    n: '[[w.sen-church-final-report-book-iii]], 107–08. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William C. Sullivan testimony, Nov. 1, 1975 (cited by [[w.sen-church-final-report-book-iii]], 107). Names: Sullivan, Hoover, King.'
+    c: 'Sullivan, by later testimony, writes in the memorandum on King and Communism what Hoover wants to hear, "a lot of nonsense which we ourselves really did not believe in": "We either had to do that or we would be finished."{1} He says his men, afraid of being transferred and losing their homes, wanted another memorandum written to get out of the trouble, and that he said he would write it.{2}'
+    n: '[[w.sen-church-final-report-book-iii]], 107–08; [[w.garrow-fbi-and-martin-luther]], 89. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William C. Sullivan testimony, Nov. 1, 1975 (cited by [[w.sen-church-final-report-book-iii]], 107). Names: Sullivan, Hoover, King.'
+    src:
+      c: 20d39363
+      rows:
+        - 'w.sen-church-final-report-book-iii 107–08: 1'
+        - 'w.garrow-fbi-and-martin-luther 89: 2'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, name:king-martin-luther-jr]
   - id: cal.1963-08-31.vietnam
     when: Aug. 31
@@ -9797,11 +9860,12 @@ entries:
     place: nyc
     thread: king
     c: 'New York, at work on the Birmingham book. King, more than once, asks Clarence Jones whether Levison understands why he does not call him. Jones: "In fact, he would be rather upset if you did."'
-    n: '[[w.branch-parting-the-waters]], 859. To check: [[w.garrow-fbi-and-martin-luther]], 70 (cited by [[w.branch-parting-the-waters]], 859 n.2). Check: the day; Branch: "In early August." See [[cal.1963-08-05.king]]. Names: Martin Luther King, Levison.'
+    n: '[[w.branch-parting-the-waters]], 859; [[w.garrow-fbi-and-martin-luther]], 69–70. Check: the day; Branch: "In early August." See [[cal.1963-08-05.king]]. Check: [[w.garrow-fbi-and-martin-luther]], 69–70, has this exchange in a call of Sept. 10 between King and Jones, overheard on the FBI''s tap on Jones. Names: Martin Luther King, Levison.'
     src:
       c: 4972f525
       rows:
         - 'w.branch-parting-the-waters 859: all'
+        - 'w.garrow-fbi-and-martin-luther 69–70: all'
     tags: [name:king-martin-luther-jr, name:levison-stanley-d, a:place:new-york-city, a:place:birmingham]
   - id: cal.1963-08.press-and-broadcasting
     when: Aug., after Lodge's arrival
@@ -10545,3 +10609,28 @@ entries:
     c: Sullivan, by later testimony, tells his assistant, for the analysis of Communists in the Negro movement, to "state the facts just as they are" and "then let the storm break." After it Hoover does not speak to Sullivan for some months, and it is evident to the Domestic Intelligence Division that it must change its ways or be put out.
     n: '[[w.sen-church-final-report-book-iii]], 106–07. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: William C. Sullivan testimony, Nov. 1, 1975 (cited by [[w.sen-church-final-report-book-iii]], 106). Names: Sullivan, Hoover.'
     tags: [name:sullivan-william-c, name:hoover-j-edgar]
+  - id: cal.1963-08.march-on-washington-6
+    when: Aug.
+    date: 1963-08
+    place: washington
+    thread: march-on-washington
+    also: [king, antisubversion]
+    c: As the march nears, the FBI's flow of memoranda to Robert Kennedy on Communist Party efforts to infiltrate or join it swells.
+    n: '[[w.garrow-fbi-and-martin-luther]], 67. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Robert Kennedy.'
+    tags: [name:kennedy-robert-f]
+  - id: cal.1963-08.intelligence-2
+    when: Aug.–Oct.
+    date: 1963-08
+    thread: intelligence
+    also: [king]
+    c: Sullivan later testifies that Belmont, Tolson and Hoover above him made all the important decisions on the King case, supervisors and unit chiefs several layers below handling it day to day, and that in August to October 1963 he and his division shifted on Communist influence in the civil rights movement only out of fear of Hoover's retribution.
+    n: '[[w.garrow-fbi-and-martin-luther]], 88. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Sullivan, executive-session testimony, Senate Select Committee (cited by [[w.garrow-fbi-and-martin-luther]], 88 n.18). Names: Sullivan, Belmont, Tolson, Hoover.'
+    tags: [name:sullivan-william-c, name:hoover-j-edgar, name:belmont-alan-h, name:tolson-clyde-a]
+  - id: cal.1963-08.civil-rights-the-executive
+    when: Aug.
+    date: 1963-08
+    thread: civil-rights-the-executive
+    also: [intelligence]
+    c: Hoover's article "The Role of the FBI in Civil Rights Disputes" appears in *Yale Political*.
+    n: '[[w.garrow-fbi-and-martin-luther]], 96. Made public: at the time. To check: *Yale Political* 2 (Aug. 1963): 12, 31–32 (cited by [[w.garrow-fbi-and-martin-luther]], 96 n.29). Names: Hoover.'
+    tags: [name:hoover-j-edgar]

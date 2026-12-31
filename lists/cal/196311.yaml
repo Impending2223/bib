@@ -114,17 +114,21 @@ entries:
     date: '1963-11-01'
     thread: civil-rights-bill
     also: [king]
-    c: 'Russell''s letter asking the Attorney General about King and Communism unanswered since July. The President rejects four drafts of Robert Kennedy''s reply, Hoover refusing the FBI''s name to any that clears King; Katzenbach and Evans call on Russell instead. Russell: he knows King is no Communist and will make no speech on it. "You and I are a mile apart on civil rights, but I''ll tell you I''m a hundred miles away from George Wallace."'
-    n: '[[w.branch-pillar-of-fire]], 159–62; [[w.sen-church-final-report-book-iii]], 100; [[w.schlesinger-robert-kennedy-and-his]], 364 (Katzenbach briefs Russell; "You and I are a mile apart on civil rights"). Check: Schlesinger puts Russell''s question in the midst of the civil rights debate and names Katzenbach alone, with Russell "just wasn''t interested.". To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Evans to Belmont, Nov. 1, 1963, 100-3-116-518, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Katzenbach Oral History, Oct. 8, 1969, JFK (cited by [[w.branch-pillar-of-fire]], 161). Names: Russell, Kennedy, Robert Kennedy, Hoover, Katzenbach, Evans, Wallace.'
+    follows:
+      - cal.1963-10-31.civil-rights-bill-3
+    c: 'Russell''s letter asking the Attorney General about King and Communism unanswered since July. The President rejects four drafts of Robert Kennedy''s reply, Hoover refusing the FBI''s name to any that clears King;{1} Katzenbach and Evans call on Russell instead.{2} Russell: he knows King is no Communist and will make no speech on it. "You and I are a mile apart on civil rights, but I''ll tell you I''m a hundred miles away from George Wallace."{3}'
+    n: '[[w.branch-pillar-of-fire]], 159–62; [[w.sen-church-final-report-book-iii]], 100; [[w.schlesinger-robert-kennedy-and-his]], 364 (Katzenbach briefs Russell; "You and I are a mile apart on civil rights"); [[w.garrow-fbi-and-martin-luther]], 76–77. Check: Schlesinger puts Russell''s question in the midst of the civil rights debate and names Katzenbach alone, with Russell "just wasn''t interested.". The order: after [[cal.1963-10-31.civil-rights-bill-3]], [[w.garrow-fbi-and-martin-luther]], 76–77. To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Evans to Belmont, Nov. 1, 1963, 100-3-116-518, FK-NR (cited by [[w.branch-pillar-of-fire]], 159); Katzenbach Oral History, Oct. 8, 1969, JFK (cited by [[w.branch-pillar-of-fire]], 161). Names: Russell, Kennedy, Robert Kennedy, Hoover, Katzenbach, Evans, Wallace.'
     src:
       c: 4f0898e5
       rows:
-        - 'w.branch-pillar-of-fire 159–62: all'
-        - 'via w.branch-pillar-of-fire 159 n.troublesome-letter-from-senator.a: all'
-        - 'via w.branch-pillar-of-fire 159 n.troublesome-letter-from-senator.b: all'
-        - 'via w.branch-pillar-of-fire 161 n.you-and-j-are: all'
-        - 'w.sen-church-final-report-book-iii 100: all'
+        - 'w.branch-pillar-of-fire 159–62: 1, 2, 3'
+        - 'via w.branch-pillar-of-fire 159 n.troublesome-letter-from-senator.a: 1, 2, 3'
+        - 'via w.branch-pillar-of-fire 159 n.troublesome-letter-from-senator.b: 1, 2, 3'
+        - 'via w.branch-pillar-of-fire 161 n.you-and-j-are: 1, 2, 3'
+        - 'w.sen-church-final-report-book-iii 100: 1, 2, 3'
         - 'w.schlesinger-robert-kennedy-and-his 364: ?'
+        - 'w.garrow-fbi-and-martin-luther 76–77: 1, 2, 3'
+        - 'via w.garrow-fbi-and-martin-luther 77 n.114a: 2'
     tags: [name:russell-richard-b, name:kennedy-john-f, name:kennedy-robert-f, name:hoover-j-edgar, name:katzenbach-nicholas, name:evans-courtney-a, name:wallace-george-c]
   - id: cal.1963-11-01.vietnam-3
     when: Nov. 1
@@ -648,6 +652,38 @@ entries:
     also: [economy]
     c: 'The Tariff Commission''s annual report on stainless steel flatware: domestic conditions generally good in 1962–63, imports about half their volume before the escape clause.'
     n: '[FRUS 1964–68, VIII, doc. 237](https://history.state.gov/historicaldocuments/frus1964-68v08/d237) (para. 3; n.2).'
+  - id: cal.1963-11-01.civil-rights-bill-3
+    when: Nov. 1
+    date: '1963-11-01'
+    place: washington
+    thread: civil-rights-bill
+    also: [king, robert-kennedy]
+    part_of: cal.1963-11-01.civil-rights-bill
+    c: Marshall shows Evans the reply to Russell. Evans objects that telling how the FBI knows of O'Dell's ties from secret sources among the Communists risks one. The President, telephoned by the Attorney General, is not satisfied. Kennedy and Marshall redraft it three times, until the President says an innocuous letter should go, delivered by Marshall and Evans, with Russell told orally of O'Dell and the administration's efforts to have King break with people of Communist backgrounds.
+    n: '[[w.garrow-fbi-and-martin-luther]], 76–77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Evans to Belmont, Nov. 1, 1963, 100-3-116-518 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.114). Names: Burke Marshall, Evans, Russell, Robert Kennedy, Kennedy, O''Dell, Martin Luther King.'
+    tags: [name:marshall-burke, name:evans-courtney-a, name:russell-richard-b, name:kennedy-robert-f, name:kennedy-john-f, name:odell-jack-h, name:king-martin-luther-jr]
+  - id: cal.1963-11-01.civil-rights-bill-4
+    when: Nov. 1
+    date: '1963-11-01'
+    time: 1963-11-01T22:00Z
+    place: washington
+    thread: civil-rights-bill
+    also: [king]
+    follows:
+      - cal.1963-11-01.civil-rights-bill-3
+    part_of: cal.1963-11-01.civil-rights-bill
+    c: At 5 p.m. Evans and Katzenbach, in place of Marshall, take the letter to Russell. Russell says he had not meant a major incident. Communists would surely try to join the movement, but even he, a conservative Southerner, does not believe King one, and such allegations have no proper place in the debate on the bill.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Belmont to Tolson, Nov. 1, 1963, 100-3-116-517; the author''s conversations with Katzenbach (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.114). Names: Evans, Katzenbach, Russell, Martin Luther King.'
+    tags: [name:evans-courtney-a, name:katzenbach-nicholas, name:russell-richard-b, name:king-martin-luther-jr]
+  - id: cal.1963-11-01.king-2
+    when: Nov. 1
+    date: '1963-11-01'
+    place: nyc
+    thread: king
+    also: [intelligence, antisubversion]
+    c: The FBI's New York office reports that wiretaps on three lines at SCLC's office there were completed on Oct. 30, two having been on since Oct. 24, and asks headquarters to consider tapping Rustin and Levison's brother, Roy Bennett, too.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC New York to Director, Oct. 25, Oct. 31 and Nov. 1, 1963, 100-106670-246 and 249 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.115). Names: Rustin, Roy Bennett, Levison, Martin Luther King.'
+    tags: [name:rustin-bayard, name:levison-stanley-d, name:king-martin-luther-jr, name:roy-bennett, a:place:new-york-city]
   - id: cal.1963-11-02.mississippi-ms
     when: Nov. 2–4
     date: '1963-11-02'
@@ -4310,6 +4346,15 @@ entries:
     c: A three-judge court in Indianapolis orders the Indiana General Assembly of 1965 to reapportion or face a court's redistricting, rejects a pending constitutional amendment, effective only in 1973, as "undue delay," and declines to draw districts itself at once.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2260. CQ prints "the 1956 Indiana General Assembly". Check: the year of the Assembly meant.'
     tags: [state:in, a:place:indianapolis, a:place:indiana]
+  - id: cal.1963-11-08.king
+    when: Nov. 8
+    date: '1963-11-08'
+    place: atlanta
+    thread: king
+    also: [intelligence]
+    c: Taps on the one line at King's home and four at SCLC headquarters in Atlanta are completed. The FBI's Atlanta office takes an apartment at 300 West Peachtree Street, across from the Bureau's office, where agents or clerks monitor and record all five lines around the clock, seven days a week.
+    n: '[[w.garrow-fbi-and-martin-luther]], 77. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC Atlanta to Director, Nov. 27, 1963, 100-438794-43 (cited by [[w.garrow-fbi-and-martin-luther]], 77 n.115). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, a:place:atlanta]
   - id: cal.1963-11-09.state-constitutions-tx
     when: Nov. 9
     date: '1963-11-09'
@@ -22827,6 +22872,26 @@ entries:
       - cal.1962.intelligence-17
     c: With interest in protecting the President intensified by Kennedy's assassination, NSA's joint efforts with the Secret Service are expanded.
     n: '[[w.sen-church-final-report-book-iii]], 745. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1962.intelligence-17]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 745).'
+  - id: cal.1963-11.king-6
+    when: Nov., mid
+    date: 1963-11
+    at: after 1963-11-09
+    place: new-york-city
+    thread: king
+    also: [intelligence]
+    c: 'FBI headquarters authorizes the wiretaps on SCLC''s New York office for another term only month by month: they add almost nothing to what is heard on Levison''s and Jones''s taps, New York reports that King and his advisers still have no one to head the office, so little happens there, and the New York Telephone Company''s "technical difficulties" at times put the taps out.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 101–2. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Bland (by Forsyth) to Sullivan, Dec. 20, 1963, and SAC, New York, to Director, Dec. 12 and Nov. 22, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 259 n.1). Names: King, Sullivan, Levison, Clarence B. Jones.'
+    tags: [name:king-martin-luther-jr, name:sullivan-william-c, name:levison-stanley-d, name:clarence-b-jones, a:place:new-york-city]
+  - id: cal.1963-11.king-7
+    when: Nov.–Dec.
+    date: 1963-11
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1963-10-10.king
+    c: 'Reports from the taps in Atlanta and New York flow to FBI headquarters, many of them on to Robert Kennedy: King''s continued contact with Levison, SCLC''s finances, differences among King''s advisers, arrangements for King''s next book and SCLC''s protest plans for 1964, some garbled, as one that SCLC owes $16,000 to the "Sixteenth Street Baptist Church of Atlanta."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 102. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director and Hoover to the Attorney General, Nov. 21–Dec. 30, 1963 (cited by [[w.garrow-fbi-and-martin-luther]], 259 n.2). Names: King, Robert Kennedy, Levison.'
+    tags: [name:king-martin-luther-jr, name:kennedy-robert-f, name:levison-stanley-d, ok:fields-place, a:place:atlanta, a:place:new-york-city]
   - id: cal.1963-11.cuba-5
     when: Nov., late
     date: 1963-11
