@@ -8562,3 +8562,10 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## FRUS documents of Mar. 6-7, 1962 (notes/book-checks/frus-1962-03-3-sonnet.md)
+
+- Iran: Holmes to Talbot, Mar. 4, and airgram 241, Mar. 5 (FRUS 1961-63, XVII, doc. 207 n.3 and text), not read.
+- Costa Rica: Orlich's memorandum to Telles, Feb. 15 (FRUS 1961-63, X-XII supp., doc. 75), not printed.
+- Lord Hood's talk: the extract of Ormsby-Gore's Mar. 1 letter to Rusk (attachment B to VII, doc. 145), printed with doc. 142.
+- FRUS 1961-63, XV, docs. 1-2 and the Geneva memoranda of Mar. 12-26 (cited by V, docs. 169 and 171), not read.
