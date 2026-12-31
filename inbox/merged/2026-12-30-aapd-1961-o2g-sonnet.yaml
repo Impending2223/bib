@@ -131,19 +131,22 @@ ops:
       n: >-
         [[w.aapd-1961]], no. 211, 906 and n.3. Names: Dittmann, Quadros. Check: the place.
       tags: ['name:herbert-dittmann', 'name:quadros-janio']
-- add:
-    entry:
-      id: cal.1961-07-05.latin-america-brazil-2
-      when: July 5
-      date: '1961-07-05'
-      thread: latin-america-brazil
-      also: [west-germany, east-germany]
-      place: rio-de-janeiro
-      c: >-
-        Dittmann reports a talk of 35 minutes alone with Quadros, markedly cordial in form and unyielding in substance: as he set out Bonn's wish, Quadros agreed warmly, above all on the denial of self-determination in the zone, asked about the 20 Soviet divisions there, evidently news to him, and at parting invited him to ask for talks directly, to be received at once.
-      n: >-
-        [[w.aapd-1961]], no. 211, 906. Made public: [[w.aapd-1961]] (2018). To check: the aide-mémoire of June 14 (Bericht Nr. 667/61, B 33, Bd. 155; cited by [[w.aapd-1961]], no. 211, 906 n.3). Names: Dittmann, Quadros. Check: the day of the talk; the report is of July 5.
-      tags: ['name:herbert-dittmann', 'name:quadros-janio', 'ok:fields-time']
+- add-words:
+    id: cal.1961-07-05.latin-america-brazil
+    after: end
+    words: >-
+      Dittmann reports the talk, 35 minutes alone, markedly cordial in form and unyielding in substance: as he set out Bonn's wish, Quadros agreed warmly, above all on the denial of self-determination in the zone, asked about the 20 Soviet divisions there, evidently news to him, and at parting invited him to ask for talks directly, to be received at once. Quadros restates his friendship for Bonn and his need to trade with East Germany, and Dittmann advises a courteous but firm answer.
+    item: '[[w.aapd-1961]], no. 211, 906'
+- to-check:
+    id: cal.1961-07-05.latin-america-brazil
+    add: 'the aide-mémoire of June 14 (Bericht Nr. 667/61, B 33, Bd. 155; cited by [[w.aapd-1961]], no. 211, 906 n.3)'
+- edit:
+    id: cal.1961-07-05.latin-america-brazil
+    base: 8ee9ab04
+    set: {place: rio-de-janeiro}
+- tag:
+    id: cal.1961-07-05.latin-america-brazil
+    add: [ok:fields-time]
 - add:
     entry:
       id: cal.1961-07-05.latin-america-brazil-3
@@ -152,7 +155,7 @@ ops:
       thread: latin-america-brazil
       also: [west-germany, east-germany, berlin-and-vienna]
       place: rio-de-janeiro
-      part_of: cal.1961-07-05.latin-america-brazil-2
+      part_of: cal.1961-07-05.latin-america-brazil
       c: >-
         Quadros: Bonn must wholly misunderstand him, being "really a friend of Western Germany"; he recognizes it as the only political representative of all Germany, will never recognize East Germany, let alone open relations, supports it without reserve on Berlin and reunification, notably at the UN, and stands by his friends in the free West.
       n: >-
@@ -166,7 +169,7 @@ ops:
       thread: latin-america-brazil
       also: [west-germany, east-germany]
       place: rio-de-janeiro
-      part_of: cal.1961-07-05.latin-america-brazil-2
+      part_of: cal.1961-07-05.latin-america-brazil
       c: >-
         Quadros: Brazil's economy is desolate and he must talk trade with East Germans as merchant to merchant, without politics; receiving a minister is not political; he will give him no dinner but must speak with him, and is sure Adenauer, whom he much admires, will not hold it against him. No argument moves him. He asks that the talk be kept from the press and sends greetings and admiration.
       n: >-
@@ -180,7 +183,7 @@ ops:
       thread: latin-america-brazil
       also: [west-germany, east-germany]
       place: rio-de-janeiro
-      part_of: cal.1961-07-05.latin-america-brazil-2
+      part_of: cal.1961-07-05.latin-america-brazil
       c: >-
         Dittmann's first reaction is not to accept the result: answer very courteously but firmly that receiving a member of the zone's government harms German interests; Quadros will not change, but he and other Latin Americans will see Bonn disagrees. Best a personal letter from the Chancellor, a written reply apparently being expected.
       n: >-
@@ -211,7 +214,7 @@ ops:
         Werz tells Dittmann that in view of Quadros's stand no further answer is intended for now, as it could only repeat his arguments; at the CDU deputy Görgen's suggestion Governor Lacerda of Guanabara tried to talk Quadros out of receiving Hüttenrauch, or at least to have him say it implied no recognition, which Quadros, by Lacerda's account, fully accepted.
       n: >-
         [[w.aapd-1961]], no. 211, 907-908 n.5. Made public: [[w.aapd-1961]] (2018). To check: Drahterlaß Nr. 106, B 130, Bd. 2172 A (cited there). Names: Werz, Dittmann, Quadros, Görgen, Lacerda, Hüttenrauch. Check: the place; when Lacerda spoke with Quadros.
-      tags: ['name:luitpold-werz', 'name:herbert-dittmann', 'name:quadros-janio', 'name:hermann-matthias-gorgen', 'name:lacerda-carlos']
+      tags: ['name:luitpold-werz', 'name:herbert-dittmann', 'name:quadros-janio', 'name:hermann-matthias-gorgen', 'name:lacerda-carlos', 'name:willy-huttenrauch']
 
 # --- no. 212 (July 6), WEU and France's atomic stocks
 - add:
@@ -790,8 +793,8 @@ ops:
       c: >-
         Kriebel's still unconfirmed report: a Cairo conference with the air force commander, Meco and Messerschmitt resolved, at Nasser's wish, to build the HA 300 fast; much is to be made abroad and the about 400 Germans and Austrians at Heluan reinforced; the UAR wants a supersonic fighter to free itself of the East and needs Western help, which the US air attaché says Washington would welcome.
       n: >-
-        [[w.aapd-1961]], no. 223, 945-946 and 945 n.1. Made public: [[w.aapd-1961]] (2018). To check: Kriebel's report to the Defense Ministry, B 130, Bd. 4962 A (cited there). Names: Kriebel, Sidki Mahmud, Messerschmitt, Nasser, Stewart.
-      tags: ['name:rainer-kriebel', 'name:mohamed-sidki-mahmud', 'name:willy-messerschmitt', 'name:nasser-gamal-abdel', 'name:d-w-stewart']
+        [[w.aapd-1961]], no. 223, 945-946 and 945 n.1. Made public: [[w.aapd-1961]] (2018). To check: Kriebel's report to the Defense Ministry, B 130, Bd. 4962 A (cited there). Names: Kriebel, Sidqi Mahmoud, Messerschmitt, Nasser, Stewart.
+      tags: ['name:rainer-kriebel', 'name:sidqi-mahmoud', 'name:willy-messerschmitt', 'name:nasser-gamal-abdel', 'name:d-w-stewart']
 - add:
     entry:
       id: cal.1961-07-18.egypt-3
@@ -834,19 +837,17 @@ ops:
         [[w.aapd-1961]], no. 223, 947 n.10. Made public: [[w.aapd-1961]] (2018). Names: Harkort. Check: the place.
       tags: ['name:gunther-harkort']
 # --- units already told, taking this volume's cite
-- add:
-    entry:
-      id: cal.1961-06-14.latin-america-brazil
+- edit:
+    id: cal.1961-06-15.latin-america-brazil
+    base: 8f19d1f0
+    kind: correct
+    set:
       when: June 14
       date: '1961-06-14'
-      thread: latin-america-brazil
-      also: [west-germany, east-germany]
-      place: rio-de-janeiro
       c: >-
-        Dittmann hands Foreign Minister Arinos an aide-mémoire on Bonn's basic position on official contacts with the Soviet zone.
+        Dittmann reports telling Arinos he regrets that Quadros can receive him on so urgent a matter only on June 26, and setting out Bonn's position on official contacts with the Soviet zone in detail by an aide-mémoire.
       n: >-
-        [[w.aapd-1961]], no. 211, 906 n.3. Made public: [[w.aapd-1961]] (2018). To check: Schriftbericht Nr. 667, B 33, Bd. 155 (cited there). Names: Dittmann, Arinos. Check: the place.
-      tags: ['name:herbert-dittmann', 'name:afonso-arinos-de-melo-franco']
+        [[w.aapd-1961]], no. 171, 768 n.5; [[w.aapd-1961]], no. 211, 906 n.3. Made public: [[w.aapd-1961]] (2018). To check: Schriftbericht Nr. 667, B 33, Bd. 155 (cited by [[w.aapd-1961]], no. 211, 906 n.3). Names: Dittmann, Arinos, Quadros. [[w.aapd-1961]], no. 211, 906 n.3, dates the talk June 14.
 - cite:
     id: cal.1961-01.european-community
     item: '[[w.aapd-1961]], no. 213, 913'
@@ -879,19 +880,15 @@ ops:
     item: '[[w.aapd-1961]], no. 223, 947 n.7'
     on: 'Gnodtke from Cairo: the plan for 50 HA 200 jets is set aside; at Nasser''s wish the HA 300 fighter is to be built first and fastest, its prototype to be tried in the air in April 1962, a date Gnodtke calls practically impossible to keep.'
 # --- no. 191 (June 22), the memorandum on Finletter's statement
-- add:
-    entry:
-      id: cal.1961-05-27.europe-and-the-alliance-8
-      when: May 27
-      date: '1961-05-27'
-      thread: europe-and-the-alliance
-      also: [west-germany, defense]
-      place: paris
-      c: >-
-        Walther discusses with Norstad the draft of Bonn's memorandum on Finletter's statement, sent him the day before.
-      n: >-
-        [[w.aapd-1961]], no. 191, 827 n.2. Made public: [[w.aapd-1961]] (2018). To check: the draft memorandum of May 26, 1961 (cited there). Names: Walther, Norstad, Finletter.
-      tags: ['name:gebhard-von-walther', 'name:norstad-lauris', 'name:finletter-thomas-k']
+- add-words:
+    id: cal.1961-05-27.europe-and-the-alliance-2
+    after: end
+    words: >-
+      The memorandum is the draft sent to Grewe and Walther on May 26.
+    item: '[[w.aapd-1961]], no. 191, 827 n.2'
+- to-check:
+    id: cal.1961-05-27.europe-and-the-alliance-2
+    add: 'the draft memorandum of May 26, 1961 (cited by [[w.aapd-1961]], no. 191, 827 n.2)'
 - add-words:
     id: cal.1961-06-21.europe-and-the-alliance
     after: end
@@ -963,7 +960,7 @@ ops:
       when: June 22
       date: '1961-06-22'
       thread: europe-and-the-alliance
-      also: [west-germany, defense]
+      also: [west-germany, defense, defense-missiles, defense-sea]
       place: paris
       part_of: cal.1961-06-22.europe-and-the-alliance-3
       c: >-
