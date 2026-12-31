@@ -14,6 +14,7 @@ import itertools
 import json
 import os
 import re
+import zlib
 
 from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, readmarks, specials, statefin, store, vispage
 from . import chron, dayorder, documents
@@ -281,6 +282,8 @@ def thread_person(series, html):
 
 ONCE = None            # {entry id: (the entry, {what it prints differently by: (its HTML, what it told vispage)})}, in a
 #                        build (run): an entry made once for all the pages that print it the same (entry_html)
+#                        ; the HTML compressed (Dec. 31, 2026: at 186,672 entries the workers on the places were killed for
+#                        want of memory, the process they share at 8.7 GB)
 _RUB, _HOME, _ATTRS, _SPANS = "\ue0f0", "\ue0f1", "\ue0f2", "\ue0f3"   # private characters: the places left in that HTML
 
 
@@ -310,8 +313,8 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
             vispage.PAGE["used"] = used
             vispage.STATS.update(stats)
             del vispage.MERGED[merged:]
-        got = kept[1][k] = (h.encode("utf-8"), told)
-    h, (used, stats, merged) = got[0].decode("utf-8"), got[1]
+        got = kept[1][k] = (zlib.compress(h.encode("utf-8"), 1), told)
+    h, (used, stats, merged) = zlib.decompress(got[0]).decode("utf-8"), got[1]
     vispage.PAGE["used"] |= used
     for x, n in stats.items():
         vispage.STATS[x] += n
