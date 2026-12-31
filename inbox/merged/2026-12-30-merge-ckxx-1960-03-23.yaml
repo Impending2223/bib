@@ -1,0 +1,20 @@
+patch: 2026-12-30-merge-ckxx-1960-03-23
+by: Claude (merger, w.cankao-xiaoxi, Mar. 23 and 24, 1960), 2026-12-30
+ops:
+- edit:
+    id: cal.1960-03.laos-2
+    base: 809e5ed6
+    unset: [follows, place, also]
+- edit:
+    id: cal.1960-03-20.cuba-2
+    base: ee61ba08
+    kind: expand
+    unset: [follows]
+    set:
+      c: 'Guevara, in a television speech as Ambassador Bonsal flies back to Havana, warns that Cuba faces an economic war with the United States; he vows economic war on it and to drive out all American monopoly capital, condemns it and defends the new Soviet trade pact: Soviet Russia is Cuba''s great friend and this its best treaty; what Cuba signs is no American business, and the pact lacks the political meaning Americans see; the revolution will free Cuba from a one-industry economy, and to say there is no country without sugar is counter-revolutionary.'
+      n: '[FRUS 1958–60, VI, doc. 492](https://history.state.gov/historicaldocuments/frus1958-60v06/d492) and n.2 (Dulles to the NSC, Mar. 24) (the warning of economic war); [[w.cankao-xiaoxi]], [Mar. 23, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/23/3/) (UPI) (the television speech). To check: telegram 2463 from Havana, Mar. 21, 1960, Central Files 737.00/3–2160 (cited by FRUS 1958–60, VI, doc. 492 n.2). See [[cal.1960-03-16.cuba-6]]. Names: Guevara, Bonsal. Check: the place; whether the speech holds the statements on the sugar subsidy Herter calls intemperate on Mar. 24.'
+      tags: [name:guevara-ernesto, a:polity:cu, name:bonsal-philip-w]
+- add-words:
+    id: cal.1960-03.laos-2
+    words: 'Reliable reports from Laos have it that he approves the party''s putting up nine candidates for Apr. 24, his instruction passed on by government go-betweens.'
+    item: '[[w.cankao-xiaoxi]], [Mar. 24, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/24/2/) (UPI)'

@@ -1,0 +1,273 @@
+# The 1962 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1962-01-17.china-leadership
+  line: ['1', '3', '4', '5', '6', 'Ke Qingshi on the Twelve-Year Program, and the replies, below.']
+  parts:
+  - u: ['At the drafting committee for Liu Shaoqi''s report, on Jan. 17:', '7', '8', '9', '10']
+    mv: ['Check: the day of the replies']
+    t: [china-agriculture, china-seven-thousand]
+  order: false
+- id: cal.1962-01-19.china-leadership
+  line: ['1', '4', '5', '3', '7', 'Zhou Enlai speaks on the errors (below).']
+  parts:
+  - u: ['6', '9', '8']
+    mv: ['Check: Qian Xiangli, 93']
+    t: [china-seven-thousand, china-zhou, china-mao]
+    sub:
+    - ['Zhou: the causes', 'Zhou Enlai, to the redrafting committee for Liu Shaoqi''s report: the causes']
+  order: false
+- id: cal.1962-02-08.china-leadership-6
+  cut:
+    '2': ['To balance', 'The market:', 'Sugar:']
+  line: ['2.1', '4', '3', '5', 'On the budget, the market and sugar, below.']
+  parts:
+  - u: ['Chen Yun, at the Central Work Conference, on the budget:', '2.2']
+    t: [china-economy, china-seven-thousand]
+    sub:
+    - ['budget: To balance', 'budget: to balance']
+  - u: ['Chen Yun, at the Central Work Conference, on the market:', '2.3']
+    t: [china-economy, china-retreat-1962, textiles-and-fibers]
+    sub:
+    - ['market: The market: buying', 'market: buying']
+  - u: ['Chen Yun, at the Central Work Conference, on sugar:', '2.4']
+    t: [sugar, china-economy]
+    sub:
+    - ['sugar: Sugar: 875,000', 'sugar: 875,000']
+  order: false
+  also: [china-economy]
+- id: cal.1962-02-21.china-leadership
+  line: ['1', '2', '3', '4', '5', '6', '7', '8', '12', '13', '14', '15', 'The deficits the accounts show, below.']
+  parts:
+  - u: ['At the Xilou meeting:', '10']
+    mv: ['Check: Qian Xiangli, 153']
+    t: [china-economy, china-retreat-1962]
+    sub:
+    - ['meeting: Checked', 'meeting: checked']
+- id: cal.1962-02-23.china-leadership-5
+  line: ['1', 'Chen Yun and Liu Shaoqi speak (below).']
+  parts:
+  - u: ['2', '4', '5', '6']
+    mv: ['Check: Qian Xiangli, 148', 'Check: [[w.jin-chongji-chen-yun-zhuan]]', 'Check: whether the text of Feb. 26', 'III, 37 gives February']
+    t: [china-retreat-1962, china-agriculture]
+    sub:
+    - ['Chen Yun 陈云 speaks: five', 'Chen Yun 陈云 speaks at the Xilou meeting: five']
+  - u: ['3', '7']
+    t: [china-retreat-1962, china-liu]
+    sub:
+    - ['Liu Shaoqi 刘少奇, last:', 'Liu Shaoqi 刘少奇, speaking last at the Xilou meeting:']
+  also: []
+- id: cal.1962-02-28.china-leadership-3
+  cut:
+    '2': ['On industry']
+  line: ['1', '2.1', 'Deng on industry, and the meeting''s decisions on agriculture and the press, below.']
+  parts:
+  - u: ['At the Secretariat, Deng Xiaoping presiding:', '2.2']
+    t: [china-industry]
+    sub:
+    - ['presiding: On industry he tells', 'presiding: on industry Deng tells']
+  - u: ['3']
+    t: [china-propaganda, china-agriculture, china-industry]
+    sub:
+    - ['Peng Zhen attends the 316th meeting. It decides', 'Peng Zhen attends the Secretariat''s 316th meeting. It decides']
+  order: false
+  also: []
+- id: cal.1962-05-17.china-leadership
+  line: ['1', '3', 'Deng Xiaoping on the united front (below).']
+  parts:
+  - u: ['2']
+    t: [china-united-front]
+    sub:
+    - ['Deng presides. Deng: the united front', 'Deng Xiaoping, presiding at the Secretariat: the united front']
+- id: cal.1962-05-21.china-leadership-4
+  cut:
+    '2': ['The meeting also']
+    '3': ['Peng: the report']
+  line: ['1', '2.1', '3.1', 'On the schools and their staff, below.']
+  parts:
+  - u: ['At the Secretariat, Deng Xiaoping presiding:', '2.2', '3.2']
+    s: [0]
+    t: [china-propaganda, china-retreat-1962]
+    sub:
+    - ['presiding: The meeting also takes up', 'presiding: the meeting takes up']
+    - ['Peng: the report', 'Peng Zhen: the report']
+  also: []
+- id: cal.1962-06-27.court
+  line: ['1', '2', '3', '5', 'On the Formosa Strait, below.']
+  parts:
+  - u: ['At his news conference Kennedy makes an opening statement on the Formosa Strait:', '4', '6']
+    mv: ['Check: [[w.qian-xiangli-lishi-de-bianju]], 334']
+    t: [china, taiwan]
+    sub:
+    - ['Strait: The opening statement on the Formosa Strait: very', 'Strait: very']
+  also: [elections-1962]
+- id: cal.1962-08-05.china-leadership
+  line: ['1', '2', '3', '4', '5', '6', '7', 'On Peng Dehuai, below.']
+  parts:
+  - u: ['At Beidaihe on Aug. 5:', '8', '9']
+    t: [china-mao, china-tenth-plenum]
+    sub:
+    - ['Aug. 5: On Peng Dehuai', 'Aug. 5, Mao on Peng Dehuai']
+- id: cal.1962-08-06.china-leadership
+  line: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '14', 'What Mao says of the two years and of going it alone, below.']
+  parts:
+  - u: ['12', '13']
+    t: [china-mao, china-collectivization]
+    sub:
+    - ['through the conference, Mao: some', 'through the Central Work Conference at Beidaihe, Mao: some']
+- id: cal.1962-08-17.china-leadership
+  line: ['2', '3', 'Zhou Enlai speaks to the center group (below).']
+  sub:
+  - ['Peng Zhen attends.', 'The Central Work Conference''s center group, Aug. 17: Peng Zhen attends.']
+  parts:
+  - u: ['1', '4']
+    t: [china-zhou, china-famine]
+    sub:
+    - ['Zhou Enlai at the conference''s center group.', 'Zhou Enlai at the Central Work Conference''s center group.']
+  order: false
+  also: [china-famine]
+- id: cal.1962-09-24.china
+  line: ['1', '3', '4', '7', '8', '9', 'Mao speaks, on Japan''s sales, on classes, and on a note from Kang Sheng (below).']
+  parts:
+  - u: ['2']
+    t: [china-mao, japan, china-polemic]
+    sub:
+    - ['Mao Zedong, interrupting Chen Boda', 'Mao Zedong, at the Tenth Plenum''s opening, interrupting Chen Boda']
+  - u: ['5', '6', '12']
+    t: [china-mao, china-tenth-plenum]
+    sub:
+    - ['Mao''s speech first:', 'Mao''s speech opens the Tenth Plenum:']
+  - u: ['At the opening of the Tenth Plenum:', '10', '11', '13']
+    mv: ['Check: Yu Ruxin']
+    t: [china-propaganda, china-mao]
+    sub:
+    - ['Plenum: During Mao''s speech', 'Plenum: during Mao''s speech']
+  order: false
+  also: []
+- id: cal.1962-09-27.china-leadership
+  line: ['1', '2', '3', '5', '6', '11', '9', 'What Mao and Peng Zhen say, and what the regulations and the decision on agriculture lay down, below.']
+  parts:
+  - u: ['4']
+    t: [china-mao]
+    sub:
+    - ['On Ke''s speech Mao:', 'At the Tenth Plenum''s last full session, on Ke Qingshi''s speech, Mao:']
+  - u: ['7']
+    t: [china-tenth-plenum]
+    sub:
+    - ['Peng Zhen, that morning:', 'Peng Zhen, the morning of the Tenth Plenum''s last full session:']
+  - u: ['Adopted at the Tenth Plenum''s last full session:', '8', '10']
+    mv: ['Check: Lin Yunhui']
+    t: [china-agriculture, china-collectivization]
+    sub:
+    - ['session: The revised regulations', 'session: the revised regulations']
+  order: false
+  also: [china-collectivization]
+- id: cal.1962-10-20.china-leadership
+  cut:
+    '3': ['On more kinds', 'On quality:', 'The investment arrangements']
+  line: ['2', '4', '3.1', '5', 'On goods from the capitalist countries, on quality and on investment, below.']
+  sub:
+  - ['Heavy industry is to serve', 'Liu: heavy industry is to serve']
+  parts:
+  - u: ['Liu Shaoqi, at the Politburo briefings:', '3.2']
+    s: [0]
+    t: [china-industry, china-foreign]
+    sub:
+    - ['briefings: On more kinds', 'briefings: on more kinds']
+  - u: ['Liu Shaoqi, at the Politburo briefings:', '3.3']
+    s: [0]
+    t: [china-industry]
+    sub:
+    - ['briefings: On quality', 'briefings: on quality']
+  - u: ['Liu Shaoqi, at the Politburo briefings:', '3.4']
+    s: [0]
+    t: [china-economy, china-industry]
+    sub:
+    - ['briefings: The investment', 'briefings: the investment']
+  order: false
+  also: []
+- id: cal.1962-10-26.china-leadership
+  cut:
+    '3': ['Village health:']
+  line: ['2', '4', '5', 'Liu on the song-and-dance troupes and on village health, below.']
+  parts:
+  - u: ['Liu Shaoqi, at the Politburo briefing:', '3.1']
+    s: [0]
+    t: [china-propaganda, china-opera]
+    sub:
+    - ['briefing: The song-and-dance', 'briefing: the song-and-dance']
+  - u: ['Liu Shaoqi, at the Politburo briefing:', '3.2']
+    s: [0]
+    t: [china-health]
+    sub:
+    - ['briefing: Village health', 'briefing: on village health']
+  order: false
+  also: []
+- id: cal.1962-10-27.missile-crisis-4
+  line: ['1', '2', '3', '4', 'The record of action, below.']
+  parts:
+  - u: ['At the ExComm on the evening of Oct. 27:', '5', '6']
+    t: [missile-crisis-excomm, united-nations]
+    sub:
+    - ['Oct. 27: The record of action', 'Oct. 27, by the record of action']
+- id: cal.1962-11-02.china-leadership-3
+  line: ['1', 'Liu on city housing and on credit, below.']
+  parts:
+  - u: ['Liu Shaoqi, at the Politburo briefing on finance:', '2']
+    s: [0]
+    t: [china-economy]
+    sub:
+    - ['finance: On expenditure', 'finance: on expenditure']
+  - u: ['Liu Shaoqi, at the Politburo briefing on finance:', '3']
+    s: [0]
+    t: [china-economy]
+    sub:
+    - ['finance: On credit', 'finance: on credit']
+  order: false
+leave:
+  cal.1962-01.china-seven-thousand-5: 'not split: one item of business, its group voices'
+  cal.1962-01-11.china-leadership: 'not split: one opening, its attendance and aim'
+  cal.1962-01-11.china-leadership-4: 'not split: one item of business, its group voices'
+  cal.1962-01-25.china-leadership-3: 'not a sitting: one telephoned report'
+  cal.1962-01-30.china-leadership-2: 'not split: one meeting on one matter'
+  cal.1962-02.china-leadership-4: 'not split: one speech of substance, the other a line'
+  cal.1962-02-08.china-leadership-4: 'not split: one speech'
+  cal.1962-02-26.china-leadership-3: 'not split: parts already tell its speeches; the rest is short'
+  cal.1962-02-28.china-leadership-4: 'not a sitting: one compilation'
+  cal.1962-03-06.china-leadership: 'not split: one speech'
+  cal.1962-03-13.china-leadership: 'not split: one item of business'
+  cal.1962-04-04.china-leadership-8: 'not split: one speech'
+  cal.1962-04-09.china-leadership: 'not split: one item of business, one speech'
+  cal.1962-04-11.china-leadership-3: 'not a sitting: one official''s words on a tour'
+  cal.1962-04-16.china: 'not split: one speech'
+  cal.1962-04-24.china-leadership-4: 'not split: one talk'
+  cal.1962-04-28.china-leadership-11: 'not a sitting: one summary'
+  cal.1962-05-02.republican-party-congress: 'not split: one item of business'
+  cal.1962-05-04.europe-and-the-alliance: 'not split: parts already tell its items'
+  cal.1962-05-05.vietnam-hanoi: 'not split: one resolution'
+  cal.1962-05-09.berlin-and-vienna-2: 'not split: one item of business'
+  cal.1962-05-11.china-leadership: 'not split: one speech'
+  cal.1962-05-21.soviet-union: 'not split: one item of business'
+  cal.1962-05-22.china-leadership-9: 'not a sitting: one official''s words on a hearing'
+  cal.1962-05-24.missile-crisis: 'not split: one item of business'
+  cal.1962-05-26.china-leadership-3: 'not split: one item of business, without two speeches of substance apart from it'
+  cal.1962-06-01.china-leadership-5: 'not a sitting: one report'
+  cal.1962-07-22.china-leadership-6: 'not split: one item of business'
+  cal.1962-09-24.china-leadership-5: 'not split: one item of business'
+  cal.1962-09-26.china-leadership: 'not split: one speech'
+  cal.1962-09-30.china-leadership-2: 'not split: one reception, one speech'
+  cal.1962-10-15.china-leadership: 'not split: one briefing, its items a line each'
+  cal.1962-10-17.missile-crisis-2: 'not split: one item of business'
+  cal.1962-10-21.china-leadership-3: 'not a sitting: one report'
+  cal.1962-10-27.china-leadership-3: 'not split: one briefing, its items a line each'
+  cal.1962-11-12.china-leadership-2: 'not split: one talk'
+  cal.1962-11-20.europe-and-the-alliance-federal-republic: 'not split: parts already tell its items'
+  cal.1962-11-22.china-agriculture: 'not a sitting: one decision'
+  cal.1962-11-27.china-leadership-3: 'not split: one item of business'
+  cal.1962-12-02.china-polemic: 'not split: one report to a congress'
+  cal.1962-12-04.china-leadership-4: 'not split: one item of business'
+  cal.1962-12-05.europe-and-the-alliance-federal-republic: 'not split: parts already tell its items'
+  cal.1962-12-07.china-leadership: 'not split: one item of business'
+  cal.1962-12-10.south-asia: 'not split: one set of proposals'
+  cal.1962-12-12.europe-and-the-alliance-federal-republic: 'not split: parts already tell its items'
+  cal.1962-12-14.europe-and-the-alliance-federal-republic: 'not split: one speech of substance, the reply a line'
+  cal.1962-12-19.europe-and-the-alliance-federal-republic: 'not split: parts already tell its items'

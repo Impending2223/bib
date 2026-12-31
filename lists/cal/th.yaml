@@ -58,6 +58,10 @@ entries:
     s: Kenya
     c: 'Kenya: Kenyatta and the government, and their dealings abroad.'
     parent: africa
+  - id: cal.thread.lesotho
+    s: Lesotho
+    c: 'Lesotho: Jonathan and the government, its dependence on South Africa, and their dealings abroad.'
+    parent: africa
   - id: cal.thread.liberia
     s: Liberia
     c: 'Liberia: Tubman and the government, and their dealings abroad.'
@@ -82,6 +86,10 @@ entries:
     s: Morocco
     c: 'Morocco: the King, his governments and their opponents, and their dealings abroad.'
     parent: africa
+  - id: cal.thread.mozambique
+    s: Mozambique
+    c: 'Mozambique under Portugal: the liberation movement and its war, and what other governments did about them.'
+    parent: africa
   - id: cal.thread.nigeria
     s: Nigeria
     c: 'Nigeria: the government, the coups, Biafra and the war.'
@@ -92,6 +100,10 @@ entries:
   - id: cal.thread.rwanda
     s: Rwanda
     c: Rwanda's government, economy and dealings abroad.
+    parent: africa
+  - id: cal.thread.sierra-leone
+    s: Sierra Leone
+    c: Sierra Leone's government, economy and dealings abroad.
     parent: africa
   - id: cal.thread.somalia
     s: Somalia
@@ -176,7 +188,7 @@ entries:
     c: 'Governments and science: the National Science Foundation, the President''s science advisers, research and its money, oceanography, and the "technological gap" between Europe and the United States. Their advice on nuclear tests is in Arms control and testing.'
   - id: cal.thread.south-tyrol
     s: South Tyrol
-    c: 'The dispute of Austria and Italy over the South Tyrol (Alto Adige), between them, at the United Nations and in the province.'
+    c: The dispute of Austria and Italy over the South Tyrol (Alto Adige), between them, at the United Nations and in the province.
   - id: cal.thread.testing
     s: Arms control and testing
     c: Arms control and nuclear testing. {{1961-09-05..1961-10-30|American tests underground; the fifty megatons.}} {{1962-03-02..1962-12-19|Atmospheric tests resumed; Starfish Prime; Khrushchev's inspection offer.}} {{1963-05-06..1963-09-24|NSAM 239; American University; the hot line; Moscow; the treaty, the hearings, the Senate's consent.}} {{1964-01-21..1964-10-16|The Geneva proposals; the cut in fissionable material; China's test.}} {{1965-01-21..1965-06-28|The Gilpatric committee on proliferation; NSAM 335.}} {{1966-05-17|China's third test.}} {{1967-06-17..1967-08-24|China's hydrogen bomb; the nonproliferation drafts at Geneva.}} {{1968-04-26..1968-11-25|Boxcar; the nonproliferation treaty commended, signed, sent to the Senate; MIRV tested; the talks put off by Czechoslovakia; France's hydrogen bomb; the Senate's delay; Johnson to Nixon on the talks.}}
@@ -207,7 +219,8 @@ entries:
   - id: cal.thread.automobiles
     s: Automobiles
     c: Motor vehicles, their makers, output and trade, in every country.
-    inherits: [transportation-auto-safety]
+    inherits:
+      - transportation-auto-safety
   - id: cal.thread.baker
     s: 'U.S.: Bobby Baker'
     c: The Senate majority's secretary and the Rules Committee's inquiry. {{1963-09-13..1963-11-22|Johnson at Copenhagen; Rometsch; Reynolds before the committee's staff.}} {{1964-01-21..1964-09-10|Reynolds's testimony released; Johnson's statement; the Williams resolution tabled; the Select Committee on Standards and Conduct; the inquiry reopened.}} {{1967-01-29|Baker convicted.}}
@@ -301,7 +314,9 @@ entries:
     s: Collectivization
     c: The people's communes, their canteens and their unit of account.
     parent: china
-    see_also: [china-twelve-articles, china-sixty-articles]
+    see_also:
+      - china-twelve-articles
+      - china-sixty-articles
   - id: cal.thread.india-and-china-cultural-revolution
     s: Cultural Revolution
     parent: china
@@ -558,7 +573,10 @@ entries:
   - id: cal.thread.collectivization
     s: Collectivization
     c: The collectivization of farming, in every country.
-    inherits: [china-collectivization, china-twelve-articles, china-sixty-articles]
+    inherits:
+      - china-collectivization
+      - china-twelve-articles
+      - china-sixty-articles
   - id: cal.thread.comecon
     s: Comecon
     c: 'The European members of the Council for Mutual Economic Assistance and its associate member Yugoslavia (Albania, Bulgaria, Czechoslovakia, the German Democratic Republic, Hungary, Poland, Romania): their governments, parties and churches, and their dealings with Moscow, with one another and with the West.'
@@ -983,16 +1001,19 @@ entries:
   - id: cal.thread.fisheries
     s: Fisheries
     c: Fishing, its waters, its treaties and its quarrels.
-    see_also: [law-of-the-sea]
+    see_also:
+      - law-of-the-sea
   - id: cal.thread.foreign-aid-world
     s: Foreign aid
     c: Aid from one state to another, whoever gives it.
-    inherits: [foreign-aid, india-and-china-food]
+    inherits:
+      - foreign-aid
+      - india-and-china-food
   - id: cal.thread.foreign-aid
     s: 'U.S.: Foreign aid'
+    c: The aid program remade, and cut. {{1962-10|Wheat for the UAR.}} {{1963-11|The Gruening amendment.}} {{1966-02..1967-04|Food for India.}} {{1967-03|The Punta del Este pledge.}}
     sort: Foreign aid (U.S.)
     us: shown
-    c: The aid program remade, and cut. {{1962-10|Wheat for the UAR.}} {{1963-11|The Gruening amendment.}} {{1966-02..1967-04|Food for India.}} {{1967-03|The Punta del Este pledge.}}
   - id: cal.thread.france
     s: France
     c: 'The French government: the President, the Cabinet, the Assembly and the parties.'
@@ -1025,7 +1046,10 @@ entries:
   - id: cal.thread.grains
     s: Grains
     c: 'Wheat, corn and the other grains: crops, trade, prices and aid.'
-    see_also: [farm, china-famine, india-and-china-food]
+    see_also:
+      - farm
+      - china-famine
+      - india-and-china-food
   - id: cal.thread.grains-rice
     s: Rice
     c: 'Rice: crops, trade, prices and aid.'
@@ -1068,7 +1092,9 @@ entries:
   - id: cal.thread.iron-and-steel
     s: Iron and steel
     c: 'Iron and steel in every country: output, trade and the works.'
-    inherits: [steel, china-industry-steel]
+    inherits:
+      - steel
+      - china-industry-steel
   - id: cal.thread.italy
     s: Italy
     c: 'Italy: the governments and the parties.'
@@ -1378,8 +1404,10 @@ entries:
   - id: cal.thread.migration
     s: Migration
     c: 'People who cross borders to live or to find refuge: refugees, emigrants, their admission, return and resettlement.'
-    inherits: [immigration]
-    see_also: [overseas-chinese]
+    inherits:
+      - immigration
+    see_also:
+      - overseas-chinese
   - id: cal.thread.mississippi
     s: 'U.S.: Mississippi'
     c: 'Mississippi: the movement and the resistance, the State''s government, parties and elections, the Justice Department and the courts there. {{1962-09..1962-10|Barnett''s refusals.}} {{1966-03|*Price*.}}'
@@ -1443,7 +1471,8 @@ entries:
   - id: cal.thread.press-world
     s: Press
     c: Newspapers, magazines and news agencies in every country, their people, and what governments do about them.
-    inherits: [press]
+    inherits:
+      - press
   - id: cal.thread.press
     s: 'U.S.: Press'
     c: The President and the press, the newspapers and magazines, their people, and the law of the press. {{1961-04-07|Szulc's story.}} {{1966-06-06|*Sheppard*.}} {{1966-12-25|Salisbury in Hanoi.}} {{1967-06-12|*Curtis v. Butts*.}} {{1968-02-01|The Loan photograph.}} {{1968-03-10|The 206,000 story.}}
@@ -1453,7 +1482,9 @@ entries:
     s: 'U.S.: Press and broadcasting'
     sort: Press and broadcasting (U.S.)
     us: shown
-    see: [press, broadcasting]
+    see:
+      - press
+      - broadcasting
   - id: cal.thread.program
     s: 'U.S.: Program'
     c: 'The President''s program as a whole: the State of the Union messages and the agenda they set; what falls under no field''s thread. {{1964-08-27|The acceptance.}}'
@@ -1463,7 +1494,8 @@ entries:
   - id: cal.thread.radio-and-television
     s: Radio and television
     c: Radio and television in every country, and across borders.
-    inherits: [broadcasting]
+    inherits:
+      - broadcasting
   - id: cal.thread.republican-party
     s: 'U.S.: Republican Party'
     c: 'The Republican Party: its national committee and chairmen, its governors, its factions and groups, and its leaders'' and figures'' word on policy and politics. {{1961-01-11|Goldwater''s statement of principles.}} {{1964-12-04|The governors at Denver against Burch.}} {{1965-12-13|The Coordinating Committee''s paper on the war.}} {{1966-06-12..1966-12-09|The county chairmen''s choices, Nixon first; the national committee''s paper on the war; Nixon on the Manila communiqué; the governors at the Broadmoor.}} {{1968-05-31|The Southern chairmen with Nixon at Atlanta.}}'
@@ -1514,8 +1546,10 @@ entries:
   - id: cal.thread.south-asia
     s: South Asia
     c: 'India and Pakistan: their wars, American arms and food aid. {{1961-05|Johnson at New Delhi and Karachi.}} {{1966-02-10..1966-02-17|Humphrey at Karachi and New Delhi.}} {{1966-06-09|India and the bomb.}}'
-    see_also: [india, pakistan]
     aliases: [cal.thread.india-and-china]
+    see_also:
+      - india
+      - pakistan
   - id: cal.thread.bhutan
     s: Bhutan
     c: Bhutan's government, economy and dealings abroad.
@@ -1620,9 +1654,9 @@ entries:
     parent: states-and-cities
   - id: cal.thread.steel
     s: 'U.S.: Steel'
+    c: Steel prices and the guideposts.
     sort: Steel (U.S.)
     us: shown
-    c: Steel prices and the guideposts.
   - id: cal.thread.students
     s: 'U.S.: Students'
     c: 'College, university and high school students in politics: their organizations, demonstrations and manifestos. {{1961-10-04|The McComb walkout.}} {{1963-05-28|Tougaloo''s sit-in.}} {{1968-02-08..1968-02-16|Graduate deferments ended.}}'
@@ -1668,7 +1702,9 @@ entries:
   - id: cal.thread.textiles-and-fibers
     s: Textiles and fibers
     c: 'Cotton, wool, the other fibers and what is made of them: output and trade.'
-    see_also: [china-industry-light, trade]
+    see_also:
+      - china-industry-light
+      - trade
   - id: cal.thread.thailand
     s: Thailand
     c: 'Thailand: its governments, the alliance, its neighbors.'
@@ -1678,12 +1714,13 @@ entries:
   - id: cal.thread.trade-world
     s: Trade
     c: 'Trade between states: agreements, tariffs, quotas and blocs.'
-    inherits: [trade]
+    inherits:
+      - trade
   - id: cal.thread.trade
     s: 'U.S.: Trade'
+    c: 'Trade and the tariff: the Trade Expansion Act, the Kennedy Round, the sales to the Communist countries. {{1963-12-04..1963-12-24|Passman''s amendment.}} {{1968-01-01|The balance-of-payments program.}}'
     sort: Trade (U.S.)
     us: shown
-    c: 'Trade and the tariff: the Trade Expansion Act, the Kennedy Round, the sales to the Communist countries. {{1963-12-04..1963-12-24|Passman''s amendment.}} {{1968-01-01|The balance-of-payments program.}}'
   - id: cal.thread.transition-and-staff
     s: 'U.S.: Transition and staff'
     c: The administrations' people and organization, and the transitions between them. {{1964-06-23|Taylor for Lodge.}} {{1965-07-08|Lodge for Taylor.}} {{1967-02-28|Ramsey Clark.}} {{1968-01-19|Clifford for McNamara.}}

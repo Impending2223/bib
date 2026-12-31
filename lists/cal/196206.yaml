@@ -13,15 +13,20 @@ entries:
   - id: cal.1962-06-01.soviet-union
     when: June 1
     date: '1962-06-01'
+    time: 1962-06-01T04:30Z
     place: novocherkassk
     thread: soviet-union
-    c: Novocherkassk. Workers at an electrical plant strike against the new prices of May 31; Khrushchev orders in the army of the North Caucasus Military District and the local militia, with tanks and armored carriers.
-    n: '[[w.fursenko-one-hell-of-a]], 186. Made public: [[w.fursenko-one-hell-of-a]], 186 (1997). See [[cal.1962-05-31.soviet-union]]. Names: Khrushchev.'
+    c: Novocherkassk. Workers at an electrical plant strike against the new prices of May 31; Khrushchev orders in the army of the North Caucasus Military District and the local militia, with tanks and armored carriers.{1} At the Budenny locomotive works, where higher norms have cut pay by up to 30 percent and a new director has told workers who cannot afford meat pies to eat cabbage ones, steelworkers stop work at 7:30 a.m.; by the KGB's report the workers were greatly provoked.{2}
+    n: '[[w.fursenko-one-hell-of-a]], 186; [[w.taubman-khrushchev]], 519–20; [[w.taubman-khrushchev]], 519; [[w.beschloss-crisis-years]], 410. Made public: [[w.fursenko-one-hell-of-a]], 186 (1997). See [[cal.1962-05-31.soviet-union]]. Names: Khrushchev.'
     src:
-      c: 24065f09
+      c: 8cebcc1d
       rows:
-        - 'w.fursenko-one-hell-of-a 186: all'
+        - 'w.fursenko-one-hell-of-a 186: 1'
+        - 'w.taubman-khrushchev 519–20: 1'
+        - 'w.taubman-khrushchev 519: 2'
+        - 'w.beschloss-crisis-years 410: 1, 2'
     tags: [name:khrushchev-nikita-s, a:place:novocherkassk]
+    time_zone: Europe/Moscow
   - id: cal.1962-06-01.defense
     when: June 1
     date: '1962-06-01'
@@ -725,6 +730,57 @@ entries:
     c: By Scheske's account, the conference accepts graduated deterrence in principle, asking stronger forward defense and nuclear battlefield arms for the NATO-assigned German troops, the enemy left unsure of the nuclear use, and rejects that tactical use must escalate.
     n: '[[w.akten-zur-auswartigen-politik]], no. 500, 2122–23 (the Giersberg record, June 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: AAPD 1962, no. 246 (cited by [[w.akten-zur-auswartigen-politik]], no. 500, 2122 n.28). See [[cal.1962-06-01.west-germany]]. Names: Scheske.'
     tags: [name:ulrich-scheske]
+  - id: cal.1962-06-01.soviet-union-5
+    when: June 1, afternoon
+    date: '1962-06-01'
+    thread: soviet-union
+    c: Several hundred march out into the street; shouts of "Meat! Meat! Raise our pay!" drown the province party chief, who retreats inside as stones and a bottle fly. In the afternoon the crowd stops the Saratov–Rostov passenger train and chalks "Cut up Khrushchev for meat!" on the locomotive; portraits of Khrushchev are torn down and burned.
+    n: '[[w.taubman-khrushchev]], 519–20. Made public: [[w.taubman-khrushchev]], 519–20 (2003). To check: Ivashutin''s memorandum of June 7, 1962, 4–5 (cited by [[w.taubman-khrushchev]], 520 nn.48–49). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:rostov]
+    time_band: afternoon
+    time_range:
+      - 1962-06-01T09:00Z
+      - 1962-06-01T14:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-01.soviet-union-6
+    when: June 1
+    date: '1962-06-01'
+    thread: soviet-union
+    c: About two hundred police reach the factory between 6 and 7 p.m. and are soon forced to flee, and so are soldiers in five cars and three armored carriers; strike meetings go on through the night.
+    n: '[[w.taubman-khrushchev]], 520. Made public: [[w.taubman-khrushchev]], 520 (2003). To check: Ivashutin''s memorandum of June 7, 1962, 7 (cited by [[w.taubman-khrushchev]], 520 n.50).'
+    tags: [ok:fields-place, a:polity:ussr]
+    time_range:
+      - 1962-06-01T15:00Z
+      - 1962-06-01T16:00Z
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-01.soviet-union-7
+    when: June 1
+    date: '1962-06-01'
+    time: 1962-06-01T14:00Z
+    thread: soviet-union
+    c: The KGB reports to Khrushchev and colleagues minor protests in Moscow, Tbilisi, Novosibirsk, Leningrad, Dnepropetrovsk and Grozny, and that measures are being taken. Army troops and internal security are called out; General Issa Pliyev, of the North Caucasus Military District, reaches Novocherkassk at 5 p.m., and more than a hundred KGB agents follow.
+    n: '[[w.taubman-khrushchev]], 520–21. Made public: [[w.taubman-khrushchev]], 520–21 (2003). To check: Ivashutin''s memorandum of June 1, 1962, RGANI; Yu. Bagrayev and V. Pavlyutkin, "Novocherkassk, 1962", *Krasnaya zvezda*, Oct. 7, 1995, 7 (cited by [[w.taubman-khrushchev]], 520–21 nn.51–52). Names: Khrushchev, Pliyev.'
+    tags: [name:khrushchev-nikita-s, name:pliyev-issa-a, ok:fields-place, a:place:moscow, a:place:tbilisi, a:place:novosibirsk, a:place:leningrad, a:place:dnepropetrovsk, a:place:novocherkassk]
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-01.israel
+    when: June 1
+    date: '1962-06-01'
+    place: geneva
+    thread: israel
+    also: [west-germany]
+    c: 'A German-Israeli settlement on German property seized in Israel, chiefly the Templers'', is concluded in Geneva: Israel provides 54 million DM, ending long negotiations in which a higher sum was at times hoped for. Its text is printed in the Bundesanzeiger on Oct. 12.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 328, 1437 and n.3; [[w.aapd-1961]], no. 123, 560 n.6 (the agreement and the sum). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Bundesanzeiger*, no. 195, Oct. 12, 1962, 1–3 (cited by [[w.akten-zur-auswartigen-politik]], no. 328, 1437 n.3).'
+    tags: [a:polity:il, a:place:geneva]
+    aliases: [cal.1962-06-01.israel-2]
+  - id: cal.1962-06-01.jordan
+    when: June 1
+    date: '1962-06-01'
+    place: bonn
+    thread: jordan
+    also: [west-germany, defense]
+    c: Stechow notes that Jordan, citing its medical difficulties, has asked for a field hospital free, a case of equipment aid since such a hospital serves military purposes and takes civilians only in disasters.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1659 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow. Check: the place.'
+    tags: [name:johann-von-stechow, a:polity:jo]
   - id: cal.1962-06-02.governors-tx
     when: June 2
     date: '1962-06-02'
@@ -773,7 +829,7 @@ entries:
     date: '1962-06-02'
     thread: vietnam-diplomacy
     c: 'The Control Commission''s special report to the Geneva co-chairmen, its Indian and Canadian members the majority: evidence that men, arms and supplies have gone from the North to the South for hostile activities, the North used to incite them;{1} Saigon chided for receiving American military aid.{2} Saigon too, the majority finds, broke the accords: not notifying American aid, obstructing control, importing war material without ''credit'', and accepting a U.S. Military Command amounting to an alliance; it implies that subversion and American aid are cause and effect. Poland''s delegate dissents, denying proof against the North and the commission''s concern with subversion. The French embassy at Saigon notes the report on June 18.{3}'
-    n: '[FRUS 1961–63, III, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v03/d104) (n.2: excerpts in *American Foreign Policy: Current Documents, 1962*, 1103–06; Hilsman calls it helpful, near charging North Vietnam with aggression). [[w.asselin-hanois-road-to-the]], 132; [[w.ddf-1962]], I, no. 174, 572 n.1. To check: the special report, June 2, 1962, RG 25, Library and Archives Canada (cited by [[w.asselin-hanois-road-to-the]], 132 n.109); French embassy Saigon, note 466/AS, June 18, 1962, on the Control Commission report (cited by [[w.ddf-1962]], I, 572 n.1).'
+    n: 'Final Report of the Vietnam Task Force (July 1, 1962) (actions 4, 46), [FRUS 1961–63, II, doc. 233](https://history.state.gov/historicaldocuments/frus1961-63v02/d233). [FRUS 1961–63, III, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v03/d104) (n.2: excerpts in *American Foreign Policy: Current Documents, 1962*, 1103–06; Hilsman calls it helpful, near charging North Vietnam with aggression). [[w.asselin-hanois-road-to-the]], 132; [[w.ddf-1962]], I, no. 174, 572 n.1. To check: the special report, June 2, 1962, RG 25, Library and Archives Canada (cited by [[w.asselin-hanois-road-to-the]], 132 n.109); French embassy Saigon, note 466/AS, June 18, 1962, on the Control Commission report (cited by [[w.ddf-1962]], I, 572 n.1).'
     src:
       c: 277c1f7a
       rows:
@@ -1103,6 +1159,56 @@ entries:
     c: Reichhold reports on Dia's coming tour of the Soviet Union and eastern Europe.
     n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285 n.5 (report 345). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Reichhold, Dia. Check: the content of the report.'
     tags: [polity:sn, polity:de, polity:ussr, name:walter-reichhold, name:mamadou-dia, a:polity:ussr]
+  - id: cal.1962-06-02.soviet-union-2
+    when: June 2
+    date: '1962-06-02'
+    time: '1962-06-02T05:00:00Z'
+    thread: soviet-union
+    c: 8 a.m. Workers, joined by women and children, march on Novocherkassk with red flags and portraits of Lenin, Marx and Engels; many wade the Tuzlov past tanks blocking the bridge, and nearly ten thousand reach Lenin Square at 10:30. Protesters break into party headquarters and urge the crowd to free those arrested. Despite warning shots it stays; more shots follow.
+    n: '[[w.taubman-khrushchev]], 520–21. Made public: [[w.taubman-khrushchev]], 520–21 (2003). To check: Vadim Makarevsky''s account to Taubman; Bagrayev and Pavlyutkin, "Novocherkassk, 1962" (cited by [[w.taubman-khrushchev]], 521 nn.55–56). Names: Lenin.'
+    tags: [name:vladimir-lenin, ok:fields-place, a:place:novocherkassk]
+    time_zone: Europe/Moscow
+  - id: cal.1962-06-02.soviet-union-4
+    when: June 2
+    date: '1962-06-02'
+    thread: soviet-union
+    c: 'Who ordered the firing stays unclear: the KGB then said military servicemen fired, Makarevsky was told it began when demonstrators grabbed at rifles, and military prosecutors nearly three decades later suspected KGB snipers. Mikoyan says Kozlov pressed Khrushchev for leave to use force and got it, Khrushchev fearing the turmoil would spread to the Donbas and elsewhere.'
+    n: '[[w.taubman-khrushchev]], 521–22. Made public: [[w.taubman-khrushchev]], 521–22 (2003). To check: Mikoyan, *Tak bylo*, 610–11; P. Ivashutin''s report of June 7, 1962, 9, RGANI (cited by [[w.taubman-khrushchev]], 522 n.57). Names: Khrushchev, Kozlov, Makarevsky, Mikoyan.'
+    tags: [name:khrushchev-nikita-s, name:kozlov-frol-r, name:vadim-makarevsky, name:mikoyan-anastas, ok:fields-place]
+  - id: cal.1962-06-02.soviet-union-5
+    when: June 2
+    date: '1962-06-02'
+    thread: soviet-union
+    c: 'Makarevsky overhears Kozlov, just after the massacre, telephoning Suslov that he has not enough to eat: "Have some real grub sent down. And don''t forget: I''m due for a vacation and I''m counting on you to support me."'
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Vadim Makarevsky''s account to Taubman (cited by [[w.taubman-khrushchev]], 522 n.62). Names: Kozlov, Suslov, Makarevsky. Check: the day.'
+    tags: [name:kozlov-frol-r, name:suslov-mikhail-a, name:vadim-makarevsky, ok:fields-place]
+  - id: cal.1962-06-02.soviet-union-6
+    when: June 2
+    date: '1962-06-02'
+    place: moscow
+    thread: soviet-union
+    also: [cuba]
+    c: 'Speaking to Soviet and Cuban young people, Khrushchev drops an upbeat text and likens the present to the darkest days of the civil war: "what were we supposed to do? What was the way out? We decided to tell the people and the party the truth." Within "a year or two" the price rise would have a beneficial effect and farming "will rise as if on yeast."'
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). To check: *Pravda*, June 3, 1962, 2 (cited by [[w.taubman-khrushchev]], 523 n.63). Names: Khrushchev. Check: whether before or after news from Novocherkassk arrived Taubman cannot say.'
+    tags: [name:khrushchev-nikita-s, a:polity:cu]
+  - id: cal.1962-06-02.egypt-2
+    when: June 2
+    date: '1962-06-02'
+    place: cairo
+    thread: egypt
+    also: [defense]
+    c: Kriebel observes the UAR fire several rockets at short intervals.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 341, 1482. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. To check: Kriebel, orientation report 65-62 of June 5, 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 341, 1482). Names: Kriebel.'
+    tags: [name:rainer-kriebel]
+  - id: cal.1962-06-02.somalia
+    when: June 2
+    date: '1962-06-02'
+    place: addis-ababa
+    thread: somalia
+    also: [west-germany, defense]
+    c: Stolzmann advises on no account to give the Somali police a transport plane, and to give commercial vehicles only in neutral paint, lest Ethiopia take offense at Greater-Somalia propaganda, since police might fight in an Ogaden conflict.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1658 n.9 (telegram 46). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stolzmann.'
+    tags: [name:paulus-von-stolzmann, a:polity:et, a:polity:so]
   - id: cal.1962-06-03.robert-kennedy
     when: June 3
     date: '1962-06-03'
@@ -1207,7 +1313,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 297: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 297 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 297 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:mao-anqing, name:shao-hua, a:place:anqing, a:place:peking]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:mao-anqing, name:shao-hua, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-06-03.china-leadership-4
     when: June 3
@@ -1367,6 +1473,23 @@ entries:
     c: Dortmund. Adenauer, to the CDU congress, recalls that European union began between him and Robert Schuman.
     n: '[[w.ddf-1962]], II, no. 4, 37 and 37 n.2. Names: Adenauer, Schuman. Check: the words as de Gaulle gives them on July 5.'
     tags: [name:adenauer-konrad, name:schuman-robert, a:place:dortmund]
+  - id: cal.1962-06-03.soviet-union
+    when: June 3
+    date: '1962-06-03'
+    thread: soviet-union
+    c: A strict curfew and the carnage break the protest, though nearly five hundred gather next morning, partly at the shrieks of a woman whose son was killed; loudspeakers replay Mikoyan's radio speech of the day before, and that afternoon Kozlov on the radio promises better conditions and calls the price rises temporary, to bring abundance within two years.
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Ivashutin''s report of June 7, 1962, 9, and F. Kozlov''s radio address of June 3, RGANI (cited by [[w.taubman-khrushchev]], 522 nn.58–59). Names: Mikoyan, Kozlov.'
+    tags: [name:mikoyan-anastas, name:kozlov-frol-r, ok:fields-place, ok:fields-time]
+  - id: cal.1962-06-03.yugoslavia
+    when: June 3
+    date: '1962-06-03'
+    place: belgrade
+    thread: yugoslavia
+    also: [west-germany]
+    c: Yugoslavia asks Sweden, protecting its interests in West Germany, to tell Bonn that, citing the restitution agreements Bonn has made with a number of states, Belgrade wants talks on compensation for Yugoslav victims of Nazi persecution.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 366, 1566 n.3; [[w.akten-zur-auswartigen-politik]], no. 472, 2030 and n.4. Sweden passes the note to the Foreign Office with its own of June 18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Check: Bock gives June 1 (no. 472, 2030).'
+    tags: [a:polity:yu, a:polity:se, a:polity:de, a:place:bonn, a:place:belgrade]
+    aliases: [cal.1962-06-03.yugoslavia-2]
   - id: cal.1962-06-04.trade
     when: June 4
     date: '1962-06-04'
@@ -1816,6 +1939,23 @@ entries:
     c: '*Die Welt* runs "Bonn will klare Antwort von Bagdad" (Bonn wants a clear answer from Baghdad) and the *Frankfurter Allgemeine* "Bonner Beauftragter nach Bagdad" (Bonn envoy to Baghdad).'
     n: '[[w.akten-zur-auswartigen-politik]], no. 262, 1156 n.6 and 1157 n.8.'
     tags: [polity:iq, polity:de, ok:fields-place, a:place:bonn, a:place:baghdad]
+  - id: cal.1962-06-04.soviet-union
+    when: June 4
+    date: '1962-06-04'
+    place: moscow
+    thread: soviet-union
+    c: 'KGB chief Semichastny reports to Khrushchev on reaction to the June 2 speech: intellectuals with recognizably Jewish names praised it ("that was really a speech!"); military men said the cult of personality remains, that Stalin at least cut prices every year, and warned that if the people revolted "we wouldn''t try to put them down."'
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). To check: Semichastny''s memorandum to Khrushchev, June 4, 1962, in *Neizvestnaya Rossiya: XX vek*, III, 166–69 (cited by [[w.taubman-khrushchev]], 523 n.64). Names: Semichastny, Khrushchev, Stalin.'
+    tags: [name:stalin-joseph, name:semichastny, name:khrushchev-nikita-s]
+  - id: cal.1962-06-04.latin-america-argentina
+    when: June 4
+    date: '1962-06-04'
+    place: buenos-aires
+    thread: latin-america-argentina
+    also: [west-germany]
+    c: Junker reports from Buenos Aires that the unions, parties, armed forces and government contend for dominance, Congress has in practice been dissolved by decree and the party leaderships declared deposed, and the economy remains very troubled.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 340, 1479 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Junker, report of June 4, 1962 (B 33 (Referat 306), Bd. 248, cited by [[w.akten-zur-auswartigen-politik]], no. 340, 1479 n.3). Names: Junker, Guido.'
+    tags: [name:werner-junker, name:jose-maria-guido, a:place:buenos-aires]
   - id: cal.1962-06-05.elections-1962
     when: June 5
     date: '1962-06-05'
@@ -1842,6 +1982,7 @@ entries:
         - 'w.aitken-nixon ch. 14 at n.88: ?'
         - 'w.black-richard-m-nixon 434: ?'
         - 'via w.ambrose-nixon-1987 660 n.36: 4'
+        - 'via w.black-richard-m-nixon 435 n.66: A'
     tags: [name:nixon-richard-m, name:shell-joseph-c, state:ca, name:brown-edmund-g, a:place:california]
     time_range:
       - 1962-06-06T03:00Z
@@ -2279,7 +2420,7 @@ entries:
     thread: yugoslavia
     also: [west-germany]
     c: A Yugoslav note agrees to extend for a year the goods protocol of July 19, 1957, asks that adjustments to the EEC's needs come by two-sided talks, not by Bonn alone, and that Yugoslavia too may propose them, and asks that the mixed commission of the 1952 trade agreement be called, the lack of diplomatic relations no bar. On June 6 Bock had written that the assent was not a matter of course, Bonn having passed over in silence Belgrade's twice formally made wish for new economic talks.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 263, 1162 n.9 (Bock''s report no. 489, June 6). Bock''s report of June 6: 1162 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Bock.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 263, 1162 n.9 (Bock''s report no. 489, June 6). Bock''s report of June 6: 1162 n.9. [[w.akten-zur-auswartigen-politik]], no. 366, 1566 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Bock. Check: AAPD 1962, no. 366, 1566 n.2, dates the Yugoslav note June 6.'
     tags: [polity:yu, polity:de, name:hans-bock, ok:fields-place, a:place:bonn, a:polity:yu, a:place:belgrade]
   - id: cal.1962-06-05.senegal
     when: June 5
@@ -2307,6 +2448,15 @@ entries:
     c: At the EEC Council on a common line for the association talks, Müller-Armack repeatedly refuses that the aid total pay French above-market prices; France seems ready to own a total above 780–800 million units unrealistic but wants it all as outright grants, while Germany holds that part must be kept for soft loans and market-rate lending.
     n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1296 n.7 (Neumann''s note of June 14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Müller-Armack, Neumann. Check: the place.'
     tags: [polity:fr, polity:de, name:alfred-muller-armack, name:franz-joseph-neumann, a:polity:fr, a:polity:de]
+  - id: cal.1962-06-05.soviet-union
+    when: June 5
+    date: '1962-06-05'
+    place: washington
+    thread: soviet-union
+    also: [berlin-and-vienna]
+    c: 'Kennedy to Khrushchev, by letter: the Chairman''s attending Benny Goodman''s concert was a friendly gesture, and he looks forward to the Bolshoi in the fall; thanks for the hospitality to Salinger. Berlin, in Rusk''s and Dobrynin''s hands, may best be left there for now; Dobrynin, an intelligent and friendly envoy, has Khrushchev''s confidence.'
+    n: '[[w.beschloss-crisis-years]], 395. Made public: [[w.beschloss-crisis-years]] (1991). To check: Kennedy to Khrushchev, June 5, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 395). Names: Kennedy, Khrushchev, Goodman, Salinger, Rusk, Dobrynin. Check: the place.'
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:goodman-benny, name:salinger-pierre, name:rusk-dean, name:dobrynin-anatoly, a:place:berlin]
   - id: cal.1962-06-06.legislatures-tn
     when: June 6–7
     date: '1962-06-06'
@@ -2577,7 +2727,7 @@ entries:
     thread: comecon
     also: [soviet-union]
     c: Comecon, meeting at Moscow June 6–7, adopts the socialist division of labor over Romania's objection.{1} Khrushchev presides; all the socialist states but Albania attend, with first secretaries and heads of government, Mongolia as observer.{2} The sixteenth, extraordinary, session on June 7 forms an Executive Committee of deputy heads of government, standing commissions on standardization, research and statistics, a standardization institute and a planning bureau; coordinating members' plans is to be its main work (the editors).{3} It takes up wider economic and scientific cooperation, chiefly the coordination of current and long-term plans.{4}
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.ddf-1962]], II, no. 3, 6 n.2; [[w.prezidium-tsk-kpss-1954]], I, 1127 n.47, III, 996 n.10 (the communiqué, *Pravda*, June 9). Check: the days and the outcome. Check: DDF 1962, II, no. 3, 6 n.2 closes the meeting June 9. To check: the communiqué, Documentation française, *Articles et documents*, no. 01257, June 26, 1962 (cited by [[w.ddf-1962]], II, no. 3, 6 n.2).'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.ddf-1962]], II, no. 3, 6 n.2; [[w.prezidium-tsk-kpss-1954]], I, 1127 n.47, III, 996 n.10 (the communiqué, *Pravda*, June 9). [[w.ddf-1962]], II, no. 58, 152 n.5. Check: the days and the outcome. Check: DDF 1962, II, no. 3, 6 n.2 closes the meeting June 9. To check: the communiqué, Documentation française, *Articles et documents*, no. 01257, June 26, 1962 (cited by [[w.ddf-1962]], II, no. 3, 6 n.2).'
     src:
       c: 72f92ed2
       rows:
@@ -2585,6 +2735,7 @@ entries:
         - 'w.ddf-1962 II, no. 3, 6 n.2: 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1127 n.47: 3'
         - 'w.prezidium-tsk-kpss-1954 III, 996 n.10: 4'
+        - 'w.ddf-1962 II, no. 58, 152 n.5: 1, 2, 3, 4'
     tags: [a:place:moscow, a:polity:ro, a:polity:al, a:polity:mn]
   - id: cal.1962-06-06.france
     when: June 6
@@ -2830,7 +2981,7 @@ entries:
     also: [soviet-union]
     part_of: cal.1962-06-06.west-germany-3
     c: 'Smirnov: pardoning the Werners showed goodwill; Moscow would welcome Pripoltsev''s release. Adenauer can see a yes if the two jailed West German students are freed too. Smirnov, laughing: he has Moscow by the throat; meet the Soviet wish first. Adenauer: Pripoltsev matters more to Moscow than the students to Bonn; a court sentenced him; Moscow freed the Werners unasked. Smirnov: a report of that condition would make a bad impression. Adenauer will have the Foreign Office weigh the wish, with the students'' release.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1047–48. Made public: [[w.akten-zur-auswartigen-politik]] (2010); part of the record printed earlier in *Auswärtige Politik*, 472 f. Names: Adenauer, Smirnov, Pripoltsev, Hermine Werner, Adolf Werner.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1047–48. [[w.aapd-1961]], no. 400, 1591 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010); part of the record printed earlier in *Auswärtige Politik*, 472 f. Names: Adenauer, Smirnov, Pripoltsev, Hermine Werner, Adolf Werner.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:valentin-pripoltsev, name:hermine-werner, name:adolf-werner, a:place:moscow, a:place:bonn]
     aliases: [cal.1962-06-06.west-germany-13]
   - id: cal.1962-06-06.west-germany-14
@@ -3021,6 +3172,28 @@ entries:
     c: Keita begins a visit to West Germany, to June 14.
     n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1186 n.11. Names: Keita.'
     tags: [polity:ml, polity:de, name:keita-modibo, a:polity:de]
+  - id: cal.1962-06-06.israel
+    when: June 6
+    date: '1962-06-06'
+    place: bonn
+    thread: israel
+    also: [west-germany]
+    follows:
+      - cal.1962-06-01.israel
+    c: 'Haeften records the settlement''s ground: the property is mainly that of the Temple Society, which grew from Swabian pietism and whose settlements in Palestine from the 1880s added much to the country''s prosperity; after the war 40% of its members went back to Germany and 60% to Australia. Israel accepted an obligation in 1952; West Germany and Australia valued the property at £12 million, Israel at £3.5 million, and the Danish jurist Max Sørensen''s compromise underlies the agreement. Israel has paid 22.8 million DM in advance and will pay 31.2 million in two installments by the end of 1963, set off against German reparations.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 328, 1437 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-06-01.israel]], the record''s sequence. Names: Haeften, Sørensen. Check: the place.'
+    tags: [name:gerrit-von-haeften, name:max-s-rensen, a:polity:au, a:polity:il, a:polity:de, a:polity:dk]
+  - id: cal.1962-06-06.ghana
+    when: June 6
+    date: '1962-06-06'
+    place: accra
+    thread: ghana
+    also: [west-germany]
+    follows:
+      - cal.1962-05-07.ghana
+    c: Lüders reports that Dowuona-Hammond wants to go to West Berlin to see the Lette-Haus, and also to visit German technical colleges and see to the welfare of Ghanaian students in Germany.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 379, 1639 n.11 (report no. 505). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lüders, Dowuona-Hammond.'
+    tags: [name:carl-heinz-luders, name:alfred-jonas-dowuona-hammond, a:place:west-berlin, a:polity:de]
   - id: cal.1962-06-07.economy
     when: June 7
     date: '1962-06-07'
@@ -3624,7 +3797,7 @@ entries:
     place: bonn
     thread: west-germany
     c: 'Schröder, by house order: faults in handling classified papers, many from the number in circulation. Check first whether a paper needs classing, then which of four grades, none higher than the content requires; no surplus copies, copies only on a department or section head''s written order, all registered, unregistered possession a serious breach; section heads answer for it; instruction every six months.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 234, 1052. "Top secret" only where disclosure would endanger the existence of the Federal Republic or a Land; "secret" where its security or interests or standing would be gravely harmed or a foreign state greatly helped (1052). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 234, 1052. "Top secret" only where disclosure would endanger the existence of the Federal Republic or a Land; "secret" where its security or interests or standing would be gravely harmed or a foreign state greatly helped (1052). [[w.akten-zur-auswartigen-politik]], no. 339, 1474 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder.'
     tags: [name:schroder-gerhard]
   - id: cal.1962-06-07.testing
     when: June 7–8
@@ -3634,7 +3807,7 @@ entries:
     also: [west-germany]
     c: Balken talks in Geneva with the heads and others of the American, British, Italian and Canadian delegations. In their view the Soviets so far pursue only propaganda; the long exchange still informs and educates the neutrals and pays off if Moscow changes, so the conference should go on, if need be indefinitely, until the Soviets will negotiate concrete problems.
     n: '[[w.akten-zur-auswartigen-politik]], no. 239, 1066–67. Stelle, Godber, Cavalletti and Burns (1066). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Balken, Stelle, Godber, Cavalletti, Burns.'
-    tags: [name:richard-balken, name:stelle-charles-c, name:mr-godber, name:francesco-cavalletti, name:burns-e-l-m, a:place:geneva, a:place:moscow, a:polity:it]
+    tags: [name:richard-balken, name:stelle-charles-c, name:mr-godber, name:francesco-cavalletti, name:burns-e-l-m, a:place:geneva, a:place:moscow]
   - id: cal.1962-06-07.press-and-broadcasting
     when: June 7
     date: '1962-06-07'
@@ -3679,7 +3852,7 @@ entries:
     thread: mali
     also: [west-germany, european-community, africa-algeria-morocco]
     c: Keita talks with Adenauer on Algeria and the EEC.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1186 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Keita, Adenauer. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1186 n.11. [[w.akten-zur-auswartigen-politik]], no. 441, 1885 n.23. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Keita, Adenauer. Check: the place.'
     tags: [polity:ml, polity:de, name:keita-modibo, name:adenauer-konrad, a:polity:dz]
   - id: cal.1962-06-07.european-community-3
     when: June 7
@@ -3714,8 +3887,13 @@ entries:
     place: geneva
     thread: soviet-union-space
     also: [space]
-    c: Dryden and Blagonravov, at Geneva, agree on weather satellites, the magnetic field and the Echo satellite.
-    n: 'FRUS 1961–63, V, doc. [202](https://history.state.gov/historicaldocuments/frus1961-63v05/d202) (editorial note). See [[cal.1962-03-07.soviet-union]]. Names: Dryden, Blagonravov.'
+    c: Dryden and Blagonravov, at Geneva, agree on weather satellites, the magnetic field and the Echo satellite.{1} Talks from May 29 alongside the UN space subcommittees; the three projects agreed ad referendum in a joint memorandum, and a joint communiqué issued the same day.{2}
+    n: '[FRUS 1964–68, XXXIV, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v34/d61) (the later 1962 agreement and its three projects). FRUS 1961–63, V, doc. [202](https://history.state.gov/historicaldocuments/frus1961-63v05/d202) (editorial note). Memorandum from George W. Ball to John F. Kennedy (July 5, 1962), [FRUS 1961–63, XXV, doc. 392](https://history.state.gov/historicaldocuments/frus1961-63v25/d392). See [[cal.1962-03-07.soviet-union]]. Names: Dryden, Blagonravov.'
+    src:
+      c: '42903748'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d202: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d392: 2'
     tags: [name:dryden-hugh-l, name:blagonravov-anatoli-a, a:place:geneva]
     time_range:
       - 1962-06-08T08:00Z
@@ -4294,7 +4472,7 @@ entries:
     thread: trade
     also: [west-germany, european-community]
     c: Kennedy to Adenauer, asking him to back lower duties on frozen poultry.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10. To check: FRUS 1961–63, XIII, 104 f. (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10). Names: Kennedy, Adenauer.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10. [[w.akten-zur-auswartigen-politik]], no. 374, 1623 n.8. To check: FRUS 1961–63, XIII, 104 f. (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10). Names: Kennedy, Adenauer.'
     tags: [name:kennedy-john-f, name:adenauer-konrad]
   - id: cal.1962-06-08.europe-and-the-alliance-13
     when: June 8
@@ -4466,6 +4644,15 @@ entries:
     c: The Republican Congressional Committee charges that a subcommittee's minority counsel was fired when he found Estes had "chummy contacts" with Johnson; never substantiated; Republican efforts to implicate Johnson fail.
     n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Estes, Johnson.'
     tags: [name:billie-sol-estes, name:johnson-lyndon-b]
+  - id: cal.1962-06-08.west-germany-3
+    when: June 8
+    date: '1962-06-08'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union-culture]
+    c: Kroll reports from Moscow that Semyonov says the Soviet Union wants a cultural agreement or the old one revived but will accept no Berlin clause in any form, and concludes that only a stopgap of case-by-case exchanges remains.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1973 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Telegram 462. Names: Kroll, Semyonov.'
+    tags: [name:kroll-hans-s, name:semyonov-vladimir-semyonovich, polity:de, polity:ussr, a:place:moscow, a:polity:ussr, a:place:berlin]
   - id: cal.1962-06-09.china-leadership
     when: June 9
     date: '1962-06-09'
@@ -4646,6 +4833,36 @@ entries:
     c: 'Spaak, to Kennedy, Rusk, Ball and McGhee on a one-day visit: he stands by NATO and a multilateral force as the only answer to the force de frappe; asked what if America made France a nuclear power, he says Europeans oppose transfer to single states; to de Gaulle, he says, reorganizing means a French SACEUR, and he does not believe de Gaulle would ever accept a NATO atomic power; French leadership of Europe is unacceptable.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 243, 1084 n.10. Spaak: de Gaulle does not seek British entry but will not oppose it in principle or be isolated; Brussels is making progress, the neutrals are awkwardly placed, and France will take no step on political union for now (n.10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 1765, June 14, 1962, VS-Bd. 2251 (I A 3) (cited by [[w.akten-zur-auswartigen-politik]], 1084 n.10). Names: Spaak, Kennedy, Rusk, Ball, McGhee, de Gaulle.'
     tags: [name:spaak-paul-henri, name:kennedy-john-f, name:rusk-dean, name:ball-george-w, name:mcghee-george-c, name:de-gaulle-charles, a:polity:fr]
+  - id: cal.1962-06-09.soviet-union
+    when: June 9
+    date: '1962-06-09'
+    place: moscow
+    thread: soviet-union
+    also: [robert-kennedy, press]
+    c: '*Za Rubezhom*, the Moscow weekly, in an article by N. Karev, calls Robert Kennedy an enemy of the working class, defender of monopolies, organizer of guerrilla war against Cuba and champion of preventive war.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 501. To check: N. Karev, article in *Za Rubezhom*, June 9, 1962, as reported in an airgram from the Moscow embassy, June 19, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 501 n.15). Names: Karev, Robert Kennedy.'
+    tags: [name:n-karev, name:kennedy-robert-f, a:place:moscow, a:polity:cu]
+  - id: cal.1962-06-09.intelligence
+    when: June 9
+    date: '1962-06-09'
+    place: washington
+    thread: intelligence
+    also: [antisubversion]
+    c: President Kennedy by confidential order, National Security Action Memorandum 161, shifts supervision of the Interdepartmental Intelligence Conference from the National Security Council to the Attorney General.{1} He issues no public statement on FBI authority like Roosevelt's, Truman's and Eisenhower's.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 45, 46; [[w.sen-church-final-report-book-ii]], 268 & n.2; [[w.sen-church-final-report-book-iii]], 464 & n.366; [[w.sen-church-final-report-book-iii]], 458 & n.337; [[w.sen-church-final-report-book-iii]], 464. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: National Security Action Memorandum 161, "U.S. Internal Security Programs," June 9, 1962 (cited by [[w.sen-church-final-report-book-ii]], 46 n.119). Names: Kennedy, Robert Kennedy, Eisenhower.'
+    src:
+      c: b66e7334
+      rows:
+        - 'w.sen-church-final-report-book-ii 45, 46: 1'
+        - 'w.sen-church-final-report-book-ii 268 & n.2: 1'
+        - 'w.sen-church-final-report-book-iii 464 & n.366: 1'
+        - 'w.sen-church-final-report-book-iii 458 & n.337: 1'
+        - 'w.sen-church-final-report-book-iii 464: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the Kennedy administration makes no change in the vague mandate for domestic intelligence and merely places formal control in the Attorney General ([[w.sen-church-final-report-book-iii]], 464).'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:eisenhower-dwight-d]
   - id: cal.1962-06-10.opinion-5
     when: June 10
     date: '1962-06-10'
@@ -4679,22 +4896,38 @@ entries:
     follows:
       - cal.1962-06-10.soviet-union-leadership
     part_of: cal.1962-06-10.soviet-union-leadership-2
-    c: '11 a.m., the Presidium with Gromyko, Malinovsky and the general staff.{1} Rashidov and Biryuzov report Castro satisfied.{2} Malinovsky''s memorandum: 24 R-12s and 16 R-14s, half as many in reserve;{3} 80 nuclear cruise missiles; 42 Il-28s, a MiG-21 wing, 12 SA-2 units; a submarine base, eleven submarines; 50,874 men.{4} Adopted unanimously.{5} Khrushchev: "I think we will win this operation"; Kosygin and Ustinov to work out proposals.{6}'
-    n: '[[w.fursenko-one-hell-of-a]], 187–89; [[w.fursenko-khrushchevs-cold-war]], 439–40 (Operation Anadyr: forty missiles in five regiments, 50,874 men, forty-two Il-28s, eighty FKRs; "I think we will win this operation"); [[w.poole-joint-chiefs-of-staff]], 161 (by June 10 a plan ready: 36 R-12s on 24 launchers, 24 R-14s on 16); [[w.prezidium-tsk-kpss-1954]], I, 568 (Protocol 35); [[w.prezidium-tsk-kpss-1954]], I, 1102 n.4 (the editors: Rashidov and Biryuzov report; Malinovsky reads the General Staff''s memorandum, 24 R-12s and 16 R-14s; 80 cruise missiles, 42 Il-28s, a MiG-21 squadron, 12 SA-2 units, 50,874 men, 12 submarines); [[w.akten-zur-auswartigen-politik]], no. 435, 1852 n.9 (the editors'' note, from Gribkov). Made public: [[w.fursenko-one-hell-of-a]], 187–89 (1997). Check: under P 35/I, June 10, Rashidov''s report, the volume prints only "Решение – особая папка" (decision: special file) ([[w.prezidium-tsk-kpss-1954]], III, 283); its note: the text never reached the archive (III, 1001 n.1). The Presidium''s materials are not printed. Check: the protocol (I, 567–68) lists Gromyko, Malinovsky and the general staff among those present and has Rashidov''s report on the trip, "go for the decision," the draft resolution approved; not the hour, "Castro satisfied" or "unanimously." The editors (I, 1102 n.4) have twelve submarines, for patrol off the American coast, and nothing of a submarine base or of missiles in reserve. Check: the editors (I, 1102 n.4) have a MiG-21 squadron (эскадрилья), not a wing. To check: General Ivanov''s notes on a Council of Ministers resolution, AGSRF (cited by [[w.fursenko-one-hell-of-a]], 187 n.13, 188 n.14); Dobrynin''s report of June 4 and the Presidium''s materials, APRF (cited by [[w.fursenko-one-hell-of-a]], 188 n.14). The order: Malin''s notes of the session, the date, the items, the discussion and the decisions all in red ink in his hand, give Kozlov''s report on Novocherkassk first and Rashidov''s report on Cuba after it; the item numbers, II and I, were pencilled in later ([[w.prezidium-tsk-kpss-1954]], I, 567–68 and its notes). The weakest kind of basis, a note-taker''s order alone (owner-rulings 55, the fifth default). See [[cal.1962-05-24.missile-crisis]]. Names: Gromyko, Malinovsky, Castro, Rashidov.'
+    c: '11 a.m., the Presidium with Gromyko, Malinovsky and the general staff.{1} Rashidov and Biryuzov report Castro satisfied.{2} Malinovsky''s memorandum: 24 R-12s and 16 R-14s, half as many in reserve;{3} 80 nuclear cruise missiles; 42 Il-28s, a MiG-21 wing, 12 SA-2 units; a submarine base, eleven submarines;{7} 50,874 men.{8} Adopted unanimously.{5} Khrushchev: "I think we will win this operation"; Kosygin and Ustinov to work out proposals. Secrecy of the deployment is discussed.{6} Biryuzov, who has been to Cuba to reconnoiter, concludes that the missiles would be easy to conceal among the palm trees.{9}'
+    cut_from:
+      '7': '4'
+      '8': '4'
+    n: '[[w.fursenko-one-hell-of-a]], 187–89; [[w.fursenko-khrushchevs-cold-war]], 439–40 (Operation Anadyr: forty missiles in five regiments, 50,874 men, forty-two Il-28s, eighty FKRs; "I think we will win this operation"); [[w.poole-joint-chiefs-of-staff]], 161 (by June 10 a plan ready: 36 R-12s on 24 launchers, 24 R-14s on 16); [[w.prezidium-tsk-kpss-1954]], I, 568 (Protocol 35); [[w.prezidium-tsk-kpss-1954]], I, 1102 n.4 (the editors: Rashidov and Biryuzov report; Malinovsky reads the General Staff''s memorandum, 24 R-12s and 16 R-14s; 80 cruise missiles, 42 Il-28s, a MiG-21 squadron, 12 SA-2 units, 50,874 men, 12 submarines); [[w.akten-zur-auswartigen-politik]], no. 435, 1852 n.9 (the editors'' note, from Gribkov). [[w.taubman-khrushchev]], 546–47; [[w.zubok-failed-empire]], 145. Made public: [[w.fursenko-one-hell-of-a]], 187–89 (1997). Check: under P 35/I, June 10, Rashidov''s report, the volume prints only "Решение – особая папка" (decision: special file) ([[w.prezidium-tsk-kpss-1954]], III, 283); its note: the text never reached the archive (III, 1001 n.1). The Presidium''s materials are not printed. Check: the protocol (I, 567–68) lists Gromyko, Malinovsky and the general staff among those present and has Rashidov''s report on the trip, "go for the decision," the draft resolution approved; not the hour, "Castro satisfied" or "unanimously." The editors (I, 1102 n.4) have twelve submarines, for patrol off the American coast, and nothing of a submarine base or of missiles in reserve. Check: the editors (I, 1102 n.4) have a MiG-21 squadron (эскадрилья), not a wing. To check: General Ivanov''s notes on a Council of Ministers resolution, AGSRF (cited by [[w.fursenko-one-hell-of-a]], 187 n.13, 188 n.14); Dobrynin''s report of June 4 and the Presidium''s materials, APRF (cited by [[w.fursenko-one-hell-of-a]], 188 n.14); Aleksandr Fursenko and Timothy Naftali, *"One Hell of a Gamble"* (1997); Gen. Nikolai Leonov to the author, conversation at the Cuban conference, Havana, Oct. 12, 2002 (cited by [[w.zubok-failed-empire]], 145 n.83). The order: Malin''s notes of the session, the date, the items, the discussion and the decisions all in red ink in his hand, give Kozlov''s report on Novocherkassk first and Rashidov''s report on Cuba after it; the item numbers, II and I, were pencilled in later ([[w.prezidium-tsk-kpss-1954]], I, 567–68 and its notes). The weakest kind of basis, a note-taker''s order alone (owner-rulings 55, the fifth default). See [[cal.1962-05-24.missile-crisis]]. Names: Gromyko, Malinovsky, Castro, Rashidov.'
     src:
-      c: fd34f5af
+      c: ef465b94
       rows:
-        - 'w.fursenko-one-hell-of-a 187–89: 1, 2, 3, 4, 5'
-        - 'via w.fursenko-one-hell-of-a 187 n.13: 1, 2, 3, 4, 5'
-        - 'w.fursenko-khrushchevs-cold-war 439–40: 1, 2, 3, 4, 5'
-        - 'via w.fursenko-khrushchevs-cold-war 440 n.5: 1, 2, 3, 4, 5'
+        - 'w.fursenko-one-hell-of-a 187–89: 1, 2, 3, 7, 8, 5'
+        - 'via w.fursenko-one-hell-of-a 187 n.13: 1, 2, 3, 7, 8, 5'
+        - 'w.fursenko-khrushchevs-cold-war 439–40: 1, 2, 3, 7, 8, 5'
+        - 'via w.fursenko-khrushchevs-cold-war 440 n.5: 1, 2, 3, 7, 8, 5'
         - 'w.poole-joint-chiefs-of-staff 161: 1, 3'
         - 'via x.1962-06-10.presidium-protocol-35: 1, 2, 5'
-        - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 1102 n.4: 3, 7, 8'
         - 'w.prezidium-tsk-kpss-1954 I, 568: 1, 2, 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 435, 1852 n.9: 1'
-    tags: [name:gromyko-andrei, name:malinovsky-rodion-y, name:castro-fidel, vis:only:ussr, name:rashidov]
+        - 'w.taubman-khrushchev 546–47: 1, 2, 3, 7, 8, 5, 6'
+        - 'w.zubok-failed-empire 145: 8, 9'
+    tags: [name:gromyko-andrei, name:malinovsky-rodion-y, name:castro-fidel, vis:only:ussr, name:rashidov, a:polity:cu]
     time_zone: Europe/Moscow
+  - id: cal.1962-06-10.missile-crisis-anadyr
+    when: June 10
+    date: '1962-06-10'
+    time: 1962-06-10T08:00Z
+    place: moscow
+    thread: missile-crisis-anadyr
+    also: [soviet-union]
+    part_of: cal.1962-06-10.soviet-union-leadership-2
+    c: Biryuzov assures Khrushchev the missiles can be deployed in secret, perhaps in Cuban mountains where the United States would never find them; Mikoyan thinks him "a fool"; Malinovsky says they can be installed quickly and, properly camouflaged, would not be found.
+    n: '[[w.beschloss-crisis-years]], 390–91. Made public: [[w.beschloss-crisis-years]] (1991). Names: Biryuzov, Khrushchev, Mikoyan, Malinovsky.'
+    tags: [name:s-s-biryuzov, name:khrushchev-nikita-s, name:mikoyan-anastas, name:malinovsky-rodion-y, vis:only:ussr, a:polity:us, a:polity:cu]
   - id: cal.1962-06-10.soviet-union-leadership
     when: June 10
     date: '1962-06-10'
@@ -4886,19 +5119,20 @@ entries:
     time: 1962-06-11T15:30Z
     place: new-haven
     thread: economy
-    c: Yale commencement. The myths of the budget, the debt, and business confidence.
-    n: 'Commencement Address at Yale University, [1962 Pub. Papers 470](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530) (June 11, 1962). [[w.sorensen-kennedy]], 468; [[w.sundquist-politics-and-policy]], 43; [[w.cq-weekly-report]], Nov. 1, 1963, 1885 (the speech). [[w.zelizer-taxing-america]], 193 (the speech; the balanced budget''s myth); [[w.akten-zur-auswartigen-politik]], no. 279, 1248 n.11 (the speech). [[w.schlesinger-thousand-days-1965]], 644–46. [[w.reeves-president-kennedy]], 320–22. See [[cal.1961-01-05.economy]]. Check: the hour, the Papers'' 11:30 a.m., read at Eastern daylight time; New Haven''s clock in June 1962 not settled.'
+    c: Yale commencement. The myths of the budget, the debt, and business confidence.{1} The problems of the decade, "so complicated and so technical that only a handful of people really understand them," leave the average man "a bunch of outdated if not meaningless slogans."{2}
+    n: 'Commencement Address at Yale University, [1962 Pub. Papers 470](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530) (June 11, 1962). [[w.sorensen-kennedy]], 468; [[w.sundquist-politics-and-policy]], 43; [[w.cq-weekly-report]], Nov. 1, 1963, 1885 (the speech). [[w.zelizer-taxing-america]], 193 (the speech; the balanced budget''s myth); [[w.akten-zur-auswartigen-politik]], no. 279, 1248 n.11 (the speech). [[w.schlesinger-thousand-days-1965]], 644–46; [[w.beschloss-crisis-years]], 402. [[w.reeves-president-kennedy]], 320–22. See [[cal.1961-01-05.economy]]. Check: the hour, the Papers'' 11:30 a.m., read at Eastern daylight time; New Haven''s clock in June 1962 not settled.'
     src:
-      c: 6d4e74d0
+      c: 0e54a269
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530: all'
-        - 'w.schlesinger-thousand-days-1965 645–46: all'
-        - 'w.zelizer-taxing-america 193: all'
-        - 'w.reeves-president-kennedy 320–22: all'
-        - 'w.sorensen-kennedy 468: all'
-        - 'w.sundquist-politics-and-policy 43: all'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530: 1'
+        - 'w.schlesinger-thousand-days-1965 645–46: 1'
+        - 'w.zelizer-taxing-america 193: 1'
+        - 'w.reeves-president-kennedy 320–22: 1'
+        - 'w.sorensen-kennedy 468: 1'
+        - 'w.sundquist-politics-and-policy 43: 1'
         - 'w.cq-weekly-report Nov. 1, 1963, 1885: ?'
         - 'w.akten-zur-auswartigen-politik no. 279, 1248 n.11: ?'
+        - 'w.beschloss-crisis-years 402: 1, 2'
     tags: [name:kennedy-john-f]
   - id: cal.1962-06-11.students
     when: June 11–15
@@ -5243,7 +5477,7 @@ entries:
     also: [britain]
     c: Ditchley Park. Some thirty officials, members of Parliament and businessmen under Lord Perth try to square British and American views on Africa south of the Sahara, the days meant for problems, aid coordination, then conclusions. Britain keeps it quiet, unpublished its officials, Stevens of the Foreign Office and Chadwick of Commonwealth Relations. The courteous, academic talk agrees on long-term common interest, a shared information body on African needs, and nongovernmental technical aid from churches and industry.
     n: '[[w.ddf-1962]], I, no. 184, 597–98. Names: Perth, Stevens, Chadwick.'
-    tags: [name:lord-perth, name:roger-stevens, name:john-chadwick, a:place:sahara, a:polity:uk]
+    tags: [name:lord-perth, name:roger-stevens, name:john-chadwick, a:place:ditchley-park, a:place:sahara, a:polity:uk]
   - id: cal.1962-06-11.africa-2
     when: June 11–13
     date: '1962-06-11'
@@ -5301,6 +5535,23 @@ entries:
     c: 'British businessmen: the Commonwealth is a heritage of the past, caring for all its members ever more paralyzing; they look to Europe and the Common Market to restore Britain''s economic drive and so its influence, in Africa too. Back-benchers who had attacked colonial policy balk: losing themselves in Europe after giving up the Empire is Charybdis to Scylla.'
     n: '[[w.ddf-1962]], I, no. 184, 599–600. Made public: [[w.ddf-1962]] (1998).'
     tags: [a:polity:uk]
+  - id: cal.1962-06-11.united-nations
+    when: June 11
+    date: '1962-06-11'
+    place: washington
+    thread: united-nations
+    also: [soviet-union]
+    c: Kornienko, counselor of the Soviet embassy, suggests to Sisco, as his own idea, a Stevenson–Zorin discussion of the General Assembly.
+    n: 'Memorandum from Foy D. Kohler to Harlan Cleveland (July 3, 1962), [FRUS 1961–63, XXV, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v25/d212) (as Kohler tells it). Made public: FRUS 1961–63, XXV (2001). To check: memorandum of conversation, June 11, 1962, FRUS 1961–63, XXV, doc. 208 (cited by FRUS 1961–63, XXV, doc. 212 n.2). Names: Kornienko, Sisco, Stevenson, Zorin.'
+    tags: [name:kornienko-georgi-m, name:sisco-joseph-j, name:stevenson-adlai-e, name:zorin-valerian]
+  - id: cal.1962-06-11.philippines
+    when: June 11
+    date: '1962-06-11'
+    place: manila
+    thread: philippines
+    c: Robinson of NBC interviews Stevenson after Macapagal. The embassy, asked by NBC for a few sentences, was worried by Macapagal's remark days earlier that the war damage issue might affect American bases; Robinson says Macapagal backed off it, and the press officer learns no more. Macapagal's further "unfortunate" statements surprise and disappoint the embassy.
+    n: '[FRUS 1961–63, XXIII, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v23/d374) (NBC arranged the Macapagal interview directly with the President’s office). Made public: FRUS 1961–63, XXIII (1994). To check: Manila telegram 1458, June 4, 1962, Central Files, 996.6211/6–462, and telegram 1501 (not found; cited by FRUS 1961–63, XXIII, doc. 374 nn.5, 3). Names: Stevenson, Macapagal. Check: who Robinson is; the record gives the surname alone.'
+    tags: [name:stevenson-william-e, name:macapagal-diosdado]
   - id: cal.1962-06-12.opinion-5
     when: June 12
     date: '1962-06-12'
@@ -5715,6 +5966,14 @@ entries:
     thread: conservation
     c: The Senate passes the fiscal 1963 Interior appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-06-12.laos-2
+    when: June 12
+    date: '1962-06-12'
+    thread: laos
+    also: [soviet-union]
+    c: 'Khrushchev to Kennedy, by cable: "Good news has come from Laos," perhaps a turning point for the Laotians and for peace in Southeast Asia; their understanding at Vienna on a neutral and independent Laos has begun to become a reality. Kennedy replies that he shares the view that the reports are very encouraging.'
+    n: '[[w.beschloss-crisis-years]], 398. Made public: [[w.beschloss-crisis-years]] (1991). To check: Khrushchev to Kennedy, June 12, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 398). Names: Khrushchev, Kennedy. Check: the day of Kennedy''s reply.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place, a:polity:la, a:place:vienna]
   - id: cal.1962-06-12.romania
     when: June 12
     date: '1962-06-12'
@@ -5724,6 +5983,15 @@ entries:
     c: Michel Rémy of the Quai d'Orsay's Europe department writes a note for the minister's office on the French industrial exhibition and cultural days at Bucharest.
     n: '[[w.ddf-1962]], II, no. 19, 67 n.3. To check: note no. 90, June 12, 1962 (cited by [[w.ddf-1962]], II, 67 n.3). Names: Rémy. Check: the note''s subject.'
     tags: [name:michel-remy, a:place:bucharest]
+  - id: cal.1962-06-12.middle-east
+    when: June 12–15
+    date: '1962-06-12'
+    place: athens
+    thread: middle-east
+    also: [israel, soviet-union]
+    c: 'U.S. chiefs of mission to the Near East, North Africa, Greece and Turkey, at Athens: the Soviets appear unable to have capitalized on gains in Egypt, Syria and Yemen; U.S. standing with Arabs, still fragile, leaves a little room on Israel; avoid too many issues with them and new moves beyond the Johnson mission and Jordan waters; Israel is as secure as ever, and no Arab attack is expected soon.'
+    n: '[FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2) (Discussion, E; Tab A not found). Made public: FRUS 1961–63, XVIII (1995). To check: Athens telegram 1337 (FRUS 1961–63, XVII, 728–30; cited by [FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2), n.8).'
+    tags: [a:polity:gr, a:polity:tr, a:place:athens, a:polity:uar, a:polity:sy, a:polity:ye, a:polity:il, a:polity:jo, a:polity:ussr]
   - id: cal.1962-06-13.opinion-5
     when: June 13
     date: '1962-06-13'
@@ -5939,7 +6207,7 @@ entries:
     also: [west-germany]
     c: In their last talk, Behrendt's deputy Siemer has told Leopold's deputy Hillenherms that he cannot discuss questions on one of the sub-accounts until Bonn has decided "one way or another" on the credit wishes; the Economics Ministry concludes that Behrendt will almost certainly raise them next time.
     n: '[[w.akten-zur-auswartigen-politik]], no. 227, 1023 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Siemer, Hillenherms, Behrendt, Leopold. Check: the day of the talk.'
-    tags: [name:erwin-siemer, name:hillenherms, name:behrendt-heinz, name:leopold-kurt, ok:fields-place, a:place:bonn, a:polity:ddr]
+    tags: [name:erwin-siemer, name:hillenherms, name:behrendt-heinz, name:leopold-kurt, ok:fields-place, a:place:bonn]
   - id: cal.1962-06-13.iraq
     when: June 13
     date: '1962-06-13'
@@ -6024,7 +6292,7 @@ entries:
     part_of: cal.1962-06-13.africa
     c: 'Massé: signs are clear of a Tutsi attack from outside after independence: warriors loyal to the ex-Mwami Kigeri hold a Congolese island in Lake Kivu, with heavy night traffic to the Rwandan shore, and Tutsi shock troops from Gat and Uganda may enter at the same time; Europeans, missionaries above all, accused of favoring the Hutu revolution, would be in an untenable place.'
     n: '[[w.ddf-1962]], I, no. 180, 591. Made public: [[w.ddf-1962]] (1998). Names: Massé, Kigeri V. Check: the name Gat.'
-    tags: [name:robert-masse, name:kigeri-v, a:place:kivu, a:polity:ug, a:polity:rw]
+    tags: [name:robert-masse, name:kigeri-v, a:place:kivu, a:polity:ug]
   - id: cal.1962-06-13.africa-3
     when: June 13
     date: '1962-06-13'
@@ -6036,7 +6304,7 @@ entries:
     part_of: cal.1962-06-13.africa
     c: 'Massé: Rwanda has some thirty French religious, about ten at isolated missions with, it seems, no means of rescue, and fewer than ten civilians by July 1, to fall back on Goma and Bukavu. Burundi is calmer; at worst, its French would gather at the Usumbura consulate and go by air or a Frenchman''s ship to Kigoma.'
     n: '[[w.ddf-1962]], I, no. 180, 591. Made public: [[w.ddf-1962]] (1998). Names: Massé.'
-    tags: [name:robert-masse, a:polity:rw, a:place:bukavu, a:polity:bi, a:place:usumbura, a:polity:fr]
+    tags: [name:robert-masse, a:polity:rw, a:place:bukavu, a:polity:bi, a:place:usumbura]
   - id: cal.1962-06-13.soviet-union
     when: June 13
     date: '1962-06-13'
@@ -6046,6 +6314,14 @@ entries:
     c: Franco-Soviet talks on a long-term trade accord are suspended on Moscow's initiative, which on June 11 had made signing it hang on success in a tariff negotiation in September or October.
     n: '[[w.ddf-1962]], I, no. 195, 672 n.3.'
     tags: [a:place:moscow]
+  - id: cal.1962-06-13.israel
+    when: June 13
+    date: '1962-06-13'
+    place: washington
+    thread: israel
+    c: Kennedy writes Ben-Gurion on Israel's security and well-being, its retaliatory raids, strengthening U.N. peacekeeping and U.S. support for its water diversion plan.
+    n: '[FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2) (Discussion, F; n.2). Made public: FRUS 1961–63, XVIII (1995). To check: Kennedy to Ben-Gurion, June 13, 1962, FRUS 1961–63, XVII, 723–25 (cited by [FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2), n.2). Names: Kennedy, Ben-Gurion. Check: the place.'
+    tags: [name:kennedy-john-f, name:ben-gurion-david, ok:name-untagged, a:polity:il]
   - id: cal.1962-06-14.economy-debt-limit
     when: June 14
     date: '1962-06-14'
@@ -6114,12 +6390,13 @@ entries:
     thread: soviet-union
     also: [robert-kennedy]
     c: 'The Presidium''s answer to Robert Kennedy, for Bolshakov to give: relations worse by the United States'' doing, four reasons: the atmospheric tests; intervention in Southeast Asia; the Bundeswehr on the road to nuclear arms; no agreement on West Berlin. His visa refused: "his proposal to visit the Caucasus with Bolshakov is impossible."'
-    n: '[[w.fursenko-one-hell-of-a]], 189–90. Made public: [[w.fursenko-one-hell-of-a]], 189–90 (1997). To check: Presidium, Protocol 36, June 14, 1962, APRF; Gromyko to the Central Committee, June 12, 1962 (cited by [[w.fursenko-one-hell-of-a]], 190 n.26, n.27). See [[cal.1962-06-03.robert-kennedy]]. Names: Robert Kennedy, Bolshakov.'
+    n: '[[w.fursenko-one-hell-of-a]], 189–90; [[w.schlesinger-robert-kennedy-and-his]], 501. Made public: [[w.fursenko-one-hell-of-a]], 189–90 (1997). To check: Presidium, Protocol 36, June 14, 1962, APRF; Gromyko to the Central Committee, June 12, 1962 (cited by [[w.fursenko-one-hell-of-a]], 190 n.26, n.27). See [[cal.1962-06-03.robert-kennedy]]. Names: Robert Kennedy, Bolshakov.'
     src:
       c: d70ff44d
       rows:
         - 'w.fursenko-one-hell-of-a 189–90: all'
         - 'via w.fursenko-one-hell-of-a 190 n.26: all'
+        - 'w.schlesinger-robert-kennedy-and-his 501: all'
     tags: [name:kennedy-robert-f, name:bolshakov-georgi, a:polity:us, a:place:west-berlin]
     time_range:
       - 1962-06-14T06:00Z
@@ -6444,15 +6721,16 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1962-03-14.testing
-    c: Geneva. The Eighteen-Nation Disarmament Committee's first session, open since Mar. 14, ends.{1} It adjourns to July 16.{2}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 244, 1099 n.9. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. [[w.akten-zur-auswartigen-politik]], no. 239, 1067–69. To check: *Documents on Disarmament, 1962*, 865–71 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5).'
+    c: Geneva. The Eighteen-Nation Disarmament Committee's first session, open since Mar. 14, ends.{1} It adjourns to July 16.{2} Padilla Nervo of Mexico has proposed an end date for atmospheric tests, perhaps January 1963.{3}
+    n: 'Memorandum of conversation, "US-UK Bilateral Discussions on the Nuclear Test Ban Issue" (July 5–6, 1962) (n.5), [FRUS 1961–63, VII, doc. 193](https://history.state.gov/historicaldocuments/frus1961-63v07/d193). [[w.akten-zur-auswartigen-politik]], no. 244, 1099 n.9. [[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.5. [[w.akten-zur-auswartigen-politik]], no. 239, 1067–69. To check: *Documents on Disarmament, 1962*, 865–71 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.5).'
     src:
-      c: f81a5045
+      c: f2a188bd
       rows:
         - 'w.akten-zur-auswartigen-politik no. 244, 1099 n.9: 1'
         - 'w.akten-zur-auswartigen-politik no. 270, 1190 n.5: 2'
         - 'w.akten-zur-auswartigen-politik no. 239, 1067–69: 1, 2'
-    tags: [a:place:geneva]
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d193: 3'
+    tags: [a:place:geneva, a:polity:mx]
     aliases: [cal.1962-06-14.testing-2]
   - id: cal.1962-06-14.europe-and-the-alliance
     when: June 14
@@ -6770,6 +7048,37 @@ entries:
     c: Yves Pagniez of the Quai d'Orsay's Europe department writes a note on Franco-Polish relations.
     n: '[[w.ddf-1962]], II, no. 7, 47 n.1. To check: note of June 14, 1962, "Relations franco-polonaises" (cited by [[w.ddf-1962]], II, 47 n.1). Names: Pagniez. Check: the place.'
     tags: [name:yves-pagniez, a:polity:pl]
+  - id: cal.1962-06-14.jordan
+    when: June 14
+    date: '1962-06-14'
+    place: bonn
+    thread: jordan
+    also: [west-germany, defense]
+    follows:
+      - cal.1962-06-01.jordan
+    c: Keller tells the Defense Ministry that the Foreign Office agrees to the field hospital, to be described, if it comes out, as a humanitarian gift and not military support.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1660 (Keller). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Keller. Check: the place.'
+    tags: [name:rupprecht-von-keller, a:polity:jo]
+  - id: cal.1962-06-14.turkey
+    when: June 14
+    date: '1962-06-14'
+    place: bonn
+    thread: turkey
+    also: [west-germany, defense, greece]
+    follows:
+      - cal.1962-03-19.turkey
+    c: Carstens writes that some urgent arms wishes of Turkey, about 50 million marks, and Greece, about 25 to 30 million, should still be met bilaterally from equipment aid, to be set against any multilateral economic or defense aid.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1662 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    tags: [name:carstens-karl, a:polity:tr, a:polity:gr]
+  - id: cal.1962-06-14.syria
+    when: June 14
+    date: '1962-06-14'
+    place: damascus
+    thread: syria
+    also: [west-germany]
+    c: Fechter hands President el-Koudsi a German version of the expert group's report on the Euphrates dam, led by Professor Press.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 397, 1710 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Fechter, telegram 142 of July 9 (cited there). Names: Fechter, el-Koudsi, Press. Check: the place.'
+    tags: [name:rudolf-fechter, name:nazem-el-koudsi, name:heinrich-press]
   - id: cal.1962-06-15.opinion-5
     when: June 15
     date: '1962-06-15'
@@ -6815,7 +7124,7 @@ entries:
     follows:
       - cal.1962-06-15.china-leadership
     c: Zhou Enlai at Shenyang receives the Korean Supreme People's Assembly delegation passing through, and talks with the guests;{1} that night he leaves for Changchun.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 484 (June 15, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 15, 1962; 晚6时40分, 沈阳车站); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 231–32 (June 15–July 2, 1962; the Korean Supreme People''s Assembly delegation under "Piao Jinzhe", Workers'' Party vice-chairman, visits China; Mao, Liu Shaoqi, Zhu De and Zhou Enlai each receive it, the days not given). Made public: 1993. The order: after the day at Tieling, 下午，返回沈阳，迎接途经这里的朝鲜最高人民会议代表团 ([[w.zhou-enlai-nianpu-1949]], II, 483–84). Names: Zhou Enlai. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 484 (June 15, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 15, 1962; 晚6时40分, 沈阳车站); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 231–32 (June 15–July 2, 1962; the Korean Supreme People''s Assembly delegation under Pak Kum-chol, Workers'' Party vice-chairman, visits China; Mao, Liu Shaoqi, Zhu De and Zhou Enlai each receive it, the days not given). Made public: 1993. The order: after the day at Tieling, 下午，返回沈阳，迎接途经这里的朝鲜最高人民会议代表团 ([[w.zhou-enlai-nianpu-1949]], II, 483–84). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Zhou Enlai.'
     src:
       c: cd5283bc
       rows:
@@ -6979,7 +7288,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.ddf-1962]], I, no. 182, 593 n.2; no. 187, 647 n.5. [[w.ddf-1962]], I, no. 194, 664 n.3. [[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.5 and 1367 (Finletter''s statement). [[w.ddf-1962]], II, no. 1, 1–2 and 2 n.1. [[w.akten-zur-auswartigen-politik]], no. 248, 1114–15 and n.2. [[w.akten-zur-auswartigen-politik]], no. 375, 1625 and n.6 (the wording as Walther quotes it on Oct. 5). [[w.akten-zur-auswartigen-politik]], no. 468, 2009 and n.7 (Finletter: no pressing military need for medium-range missiles in Europe). Made public: [[w.ddf-1962]] (1998). To check: FRUS 1961–63, XIII, 407–11, which prints the instructions Finletter read (cited by [[w.akten-zur-auswartigen-politik]], 1115 n.2). See [[cal.1962-07-05.europe-and-the-alliance-5]]. Names: Stikker, Finletter, Leusse, Norstad, Sahm, Walther.'
+    n: '[[w.ddf-1962]], I, no. 182, 593 n.2; no. 187, 647 n.5. [[w.ddf-1962]], I, no. 194, 664 n.3. [[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.5 and 1367 (Finletter''s statement). [[w.ddf-1962]], II, no. 1, 1–2 and 2 n.1. [[w.akten-zur-auswartigen-politik]], no. 248, 1114–15 and n.2. [[w.akten-zur-auswartigen-politik]], no. 375, 1625 and n.6 (the wording as Walther quotes it on Oct. 5). [[w.akten-zur-auswartigen-politik]], no. 468, 2009 and n.7 (Finletter: no pressing military need for medium-range missiles in Europe). [[w.akten-zur-auswartigen-politik]], no. 326, 1433 n.15. Made public: [[w.ddf-1962]] (1998). To check: FRUS 1961–63, XIII, 407–11, which prints the instructions Finletter read (cited by [[w.akten-zur-auswartigen-politik]], 1115 n.2). See [[cal.1962-07-05.europe-and-the-alliance-5]]. Names: Stikker, Finletter, Leusse, Norstad, Sahm, Walther.'
     src:
       c: e04046a8
       rows:
@@ -6988,6 +7297,7 @@ entries:
         - 'w.ddf-1962 II, no. 1, 1–2 and 2 n.1: 5'
         - 'w.akten-zur-auswartigen-politik no. 248, 1114–15 and n.2: 6'
         - 'w.akten-zur-auswartigen-politik no. 468, 2009 and n.7: ?'
+        - 'w.akten-zur-auswartigen-politik no. 326, 1433 n.15: 2, 4, 3, 5, 6'
     tags: [name:stikker-dirk-u, name:finletter-thomas-k, name:leusse-pierre-de, name:norstad-lauris, polity:us, name:gebhard-von-walther, name:ulrich-sahm, a:place:paris, a:polity:us, a:polity:ussr]
     aliases: [cal.1962-06-15.europe-and-the-alliance-4, cal.1962-06-15.europe-and-the-alliance-5, cal.1962-06-15.europe-and-the-alliance-19, cal.1962-06-15.europe-and-the-alliance-6, cal.1962-06-15.europe-and-the-alliance-21, cal.1962-06-15.europe-and-the-alliance-22]
   - id: cal.1962-06-15.europe-and-the-alliance-2
@@ -7248,13 +7558,37 @@ entries:
     c: June 15–18. Dia is in Poland.
     n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285 n.5. Names: Dia.'
     tags: [polity:pl, name:mamadou-dia, a:polity:pl, a:polity:sn]
+  - id: cal.1962-06-15.africa
+    when: June 15–17
+    date: '1962-06-15'
+    place: cairo
+    thread: africa
+    c: The Casablanca states' Political Committee holds its second conference, in Cairo, to June 17.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 441, 1880 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the communiqué, *Europa-Archiv* 1962, D 556–58.'
+    tags: [a:place:casablanca, a:place:cairo]
+  - id: cal.1962-06-15.thailand
+    when: June 15
+    date: '1962-06-15'
+    thread: thailand
+    also: [cambodia]
+    c: 'The International Court of Justice gives the disputed temple of Preah Vihear to Cambodia. Thailand reacts strongly: Sarit reinforces the area and alerts the border police, and Thailand at first boycotts SEATO and the Geneva Laos meetings.'
+    n: '[FRUS 1961–63, XXIII, doc. 456](https://history.state.gov/historicaldocuments/frus1961-63v23/d456) (n.2). Names: Sarit.'
+    tags: [name:sarit-thanarat, polity:th, polity:kh, ok:fields-place, a:polity:kh, a:polity:th, a:place:geneva, a:polity:la]
+  - id: cal.1962-06-15.intelligence
+    when: June 15
+    date: '1962-06-15'
+    place: washington
+    thread: intelligence
+    also: [congress, sugar]
+    c: An FBI memorandum from the sugar wiretaps reports that a lobbyist "mentioned he is working on the Senate and has the Republicans all lined up," and had seen two more House Agriculture Committee members, one "dead set against us" who may reconsider, the other neutral and who "may vote for us."
+    n: '[[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45; [[w.sen-church-final-report-book-iii]], 346. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI memorandum, June 15, 1962 (cited by [[w.sen-church-final-report-book-ii]], 233–34 & nn.44-45).'
   - id: cal.1962-06-16.defense
     when: June 16
     date: '1962-06-16'
     place: ann-arbor
     thread: defense
     c: 'McNamara at Ann Arbor.{1} Counterforce: in nuclear war, strike forces, spare cities.{2} Small national forces like the one France is building add nothing to the Alliance''s and risk a preemptive blow; the West''s thermonuclear means under one direction, and stronger conventional forces.{3} Relatively weak national nuclear forces aimed at cities do not suffice to deter and invite a first strike; planning, responsibility and direction must be unified.{4}'
-    n: '"Defense Arrangements of the North Atlantic Community," [[w.department-of-state-bulletin]], [July 9, 1962, 64](https://archive.org/details/departmentofstat471962unit/page/64/mode/1up). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 308–09, 398; [[w.poole-joint-chiefs-of-staff]], 31, 199; [[w.fursenko-khrushchevs-cold-war]], 442 (McNamara at Ann Arbor: Khrushchev, July 1: "Not targeting cities—how aggressive!"); [[w.ddf-1962]], I, no. 177, 582 n.1. [[w.akten-zur-auswartigen-politik]], no. 279, 1244–45 n.4. [[w.ddf-1962]], II, no. 41, 117 n.5. To check: [[w.kaplan-wizards-of-armageddon]]; [[w.ball-politics-and-force-levels]]; *Public Statements of Secretary of Defense McNamara, 1962*, III, 1505–09, and [[w.current-documents-1962]], 548–51 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 309 n.49). See [[cal.1961-02-06.defense]]. See [[cal.1962-05-04.europe-and-the-alliance]]. Names: McNamara.'
+    n: '"Defense Arrangements of the North Atlantic Community," [[w.department-of-state-bulletin]], [July 9, 1962, 64](https://archive.org/details/departmentofstat471962unit/page/64/mode/1up). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 308–09, 398; [[w.poole-joint-chiefs-of-staff]], 31, 199; [[w.fursenko-khrushchevs-cold-war]], 442 (McNamara at Ann Arbor: Khrushchev, July 1: "Not targeting cities—how aggressive!"); [[w.ddf-1962]], I, no. 177, 582 n.1. [[w.akten-zur-auswartigen-politik]], no. 279, 1244–45 n.4. [[w.ddf-1962]], II, no. 41, 117 n.5. [[w.akten-zur-auswartigen-politik]], no. 326, 1433 n.14. To check: [[w.kaplan-wizards-of-armageddon]]; [[w.ball-politics-and-force-levels]]; *Public Statements of Secretary of Defense McNamara, 1962*, III, 1505–09, and [[w.current-documents-1962]], 548–51 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 309 n.49). See [[cal.1961-02-06.defense]]. See [[cal.1962-05-04.europe-and-the-alliance]]. Names: McNamara.'
     src:
       c: 10e0292c
       rows:
@@ -7269,6 +7603,7 @@ entries:
         - 'w.ddf-1962 I, no. 177, 582 n.1: 3'
         - 'w.akten-zur-auswartigen-politik no. 279, 1244–45 n.4: 4'
         - 'w.ddf-1962 II, no. 41, 117 n.5: 1, 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 326, 1433 n.14: 1, 2, 3, 4'
     tags: [name:mcnamara-robert-s, a:place:ann-arbor, a:polity:fr]
   - id: cal.1962-06-16.school-aid
     when: June 16
@@ -7293,14 +7628,15 @@ entries:
     date: '1962-06-16'
     thread: vietnam
     also: [laos]
-    c: 'Rusk to McNamara: Harriman to head a new interdepartmental task force for all Southeast Asia.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 275. To check: Rusk to McNamara, June 16, 1962, Lansdale files, Acc 63A-1803 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 275 n.55). Check: the day of the appointment. Names: Rusk, McNamara, Harriman.'
+    c: 'Rusk to McNamara: Harriman to head a new interdepartmental task force for all Southeast Asia.{1} Rusk writes Lemnitzer too, of the task force as a complement to the Vietnam Task Force.{2}'
+    n: '[FRUS 1961–63, II, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v02/d26) (the source note: a copy attached to NSAM 124). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 275. To check: Rusk to McNamara, June 16, 1962, Lansdale files, Acc 63A-1803 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 275 n.55). Check: the day of the appointment. Names: Rusk, McNamara, Harriman, Lemnitzer.'
     src:
-      c: cf21c1be
+      c: c6ea5a27
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 275: all'
-        - 'via x.1962-06-16.rusk-to-mcnamara-task-force-southeast-asia: all'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:harriman-w-averell]
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 275: 1'
+        - 'via x.1962-06-16.rusk-to-mcnamara-task-force-southeast-asia: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d26: 2'
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:harriman-w-averell, name:lemnitzer-lyman-l]
     time_range:
       - 1962-06-16T13:00Z
       - 1962-06-16T21:00Z
@@ -7393,15 +7729,15 @@ entries:
     date: '1962-06-16'
     place: peking
     thread: china-foreign
-    c: Peking 北京. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, meets at the station the delegation of the Supreme People's Assembly of Korea led by "Piao Jinzhe" 朴金喆, member of its Standing Committee and vice-chairman of the Korean Workers' Party, and speaks at the welcome.{1} Kang Sheng too.{2}
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, morning; Chen Yi at the station welcomes the delegation led by "Piao Jinzhe" 朴金喆, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Korean Workers'' Party''s Central Committee); [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking 北京. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, meets at the station the delegation of the Supreme People's Assembly of Korea led by Pak Kum-chol 朴金喆, member of its Standing Committee and vice-chairman of the Korean Workers' Party, and speaks at the welcome.{1} Kang Sheng too.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, morning; Chen Yi at the station welcomes the delegation led by Pak Kum-chol 朴金喆, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Korean Workers'' Party''s Central Committee); [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng, Pak Kum-chol.'
     src:
-      c: 9ac395d4
+      c: a38b6b48
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 200: 1'
         - 'w.chen-yi-nianpu 921: ?'
         - 'w.kang-sheng-nianpu 303: 2'
-    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, name:pak-kum-chol]
     time_range:
       - 1962-06-15T22:00Z
       - 1962-06-16T04:00Z
@@ -7412,10 +7748,10 @@ entries:
     date: '1962-06-16'
     place: peking
     thread: china-foreign
-    c: Peking 北京. Peng Zhen 彭真 at the dinner for "Piao Jinzhe" 朴金喆 and the Korean Supreme People's Assembly's delegation.{1} Kang Sheng too, at the dinner Zhu De gives.{2}
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, evening; Chen Yi at Zhu De''s banquet for the delegation, its deputy heads 康良煜 and 朴信德); [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; that evening Zhu De 朱德 gives the welcome banquet for "Piao Jinzhe" 朴金哲 and the delegation, and speaks); [[w.kang-sheng-nianpu]], 303. The words: 并出席晚宴 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-8]]. Names: Peng Zhen, Piao Jinzhe, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking 北京. Peng Zhen 彭真 at the dinner for Pak Kum-chol 朴金喆 and the Korean Supreme People's Assembly's delegation.{1} Kang Sheng too, at the dinner Zhu De gives.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, evening; Chen Yi at Zhu De''s banquet for the delegation, its deputy heads 康良煜 and 朴信德); [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; that evening Zhu De 朱德 gives the welcome banquet for Pak Kum-chol 朴金哲 and the delegation, and speaks); [[w.kang-sheng-nianpu]], 303. The words: 并出席晚宴 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-8]]. Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Peng Zhen, Pak Kum-chol, Kang Sheng.'
     src:
-      c: 8d1f193c
+      c: 615a889b
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 200: 1'
         - 'w.chen-yi-nianpu 921: ?'
@@ -7432,10 +7768,10 @@ entries:
     date: '1962-06-16'
     place: peking
     thread: china-foreign
-    c: Peking 北京. Peng Zhen 彭真 accompanies Zhu De 朱德 in meeting "Piao Jinzhe" 朴金喆 and his delegation.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; Zhu De 朱德 receives at the Great Hall of the People 人民大会堂 "Piao Jinzhe" 朴金哲, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Workers'' Party''s Central Committee, and the Supreme People''s Assembly delegation he leads). The words: 下午 (IV, 200). Made public: [[w.peng-zhen-nianpu-1902]], IV, 200 (2012; marking not seen). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Piao Jinzhe. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking 北京. Peng Zhen 彭真 accompanies Zhu De 朱德 in meeting Pak Kum-chol 朴金喆 and his delegation.
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; Zhu De 朱德 receives at the Great Hall of the People 人民大会堂 Pak Kum-chol 朴金哲, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Workers'' Party''s Central Committee, and the Supreme People''s Assembly delegation he leads). The words: 下午 (IV, 200). Made public: [[w.peng-zhen-nianpu-1902]], IV, 200 (2012; marking not seen). See [[cal.1962-06-16.china-leadership-6]]. Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Peng Zhen, Zhu De, Pak Kum-chol.'
     src:
-      c: db1a75b0
+      c: 95bccafd
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 200: all'
         - 'w.zhu-de-nianpu-xinbian III, 1843: ?'
@@ -7599,6 +7935,23 @@ entries:
     c: 'Wever, from Conakry: Defense Minister Keïta has voiced "strong disappointment" at the "failure" of his chief of cabinet''s recent mission, the delegation''s early-June stay in West Germany having brought no concrete result; the embassy has already damped exaggerated hopes of deliveries and timing.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 254, 1131 n.4 (telegram 117). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Wever, Keïta. Check: the English of the quoted words is this entry''s from the German.'
     tags: [polity:gn, polity:de, name:karl-heinz-wever, name:keita-fodeba, a:place:conakry, a:polity:de]
+  - id: cal.1962-06-16.latin-america-mexico
+    when: June 16
+    date: '1962-06-16'
+    place: mexico-city
+    thread: latin-america-mexico
+    also: [waters]
+    c: 'About this day the boundary commissioner and the salinity panel''s chairman make a last try at a joint report in Mexico City, after Rusk''s letter urging the Mexican Foreign Minister to let Mexico''s scientists sign the report tentatively agreed May 8. It fails: Mexico wants a strong reservation on the American proposals and a finding that conditions in the Mexicali Valley are not to blame; the Americans see little merit in a report that shows the disagreement.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d197) (sec. 1). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). Names: Rusk. Check: the day; who was the Mexican Foreign Minister.'
+    tags: [name:rusk-dean, polity:us, polity:mx, a:place:mexico-city, a:polity:mx]
+  - id: cal.1962-06-16.robert-kennedy
+    when: June 16
+    date: '1962-06-16'
+    place: hickory-hill
+    thread: robert-kennedy
+    c: Hickory Hill, the annual dance. Ethel Kennedy, at a table set on a plank across the pool for Glenn, Byron White and herself, slides in, chair and all, after Sarah Davis jumps on the plank and Schlesinger rocks it; Schlesinger, perhaps nudged, follows, and later Belafonte pushes Davis in. Betty Beale gives a garbled account in the *Star*, and the *Herald Tribune* runs a front-page story with photographs.
+    n: '[[w.schlesinger-journals]], 157–58. [[w.thomas-robert-kennedy]], 183 (about three hundred guests for Glenn; a note from a balloon: "Help I''m prisoner of the Kennedys!"). See [[cal.1962-06-21.press-and-broadcasting]]. To check: Stein and Plimpton, *American Journey*, 165; Gerald Tremblay, oral history, John F. Kennedy Library (cited by [[w.thomas-robert-kennedy]], 183 n.). Names: Robert Kennedy, Ethel Kennedy, Schlesinger, Glenn, Sarah Davis, Harry Belafonte.'
+    tags: [name:kennedy-robert-f, name:ethel-kennedy, name:schlesinger-arthur-m-jr, name:glenn-john-h-jr, name:sarah-davis, name:harry-belafonte, a:place:hickory-hill]
   - id: cal.1962-06-17.opinion
     when: June 17
     date: '1962-06-17'
@@ -7669,10 +8022,10 @@ entries:
     place: peking
     thread: china-liu
     also: [korea, china-foreign]
-    c: The Great Hall 人民大会堂, 6 p.m. Liu Shaoqi's 刘少奇 small dinner for "Piao Jinzhe" 朴金哲; Yang Shangkun 杨尚昆 attends.{1} Kang Sheng too.{2}
-    n: '[[w.yang-shangkun-riji]], II, 184 (June 17, 1962; note 3: "Piao Jinzhe"); [[w.chen-yi-nianpu]], 921 (June 17, 1962, afternoon; Liu Shaoqi receives the delegation and gives it a dinner, Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 201 (June 17, 1962, afternoon; Peng Zhen, with Song Qingling, Dong Biwu, Zhu De, Deng Xiaoping and others, at Liu Shaoqi''s meeting with and banquet for the delegation); [[w.kang-sheng-nianpu]], 303. The words: 6时 (II, 184). Made public: [[w.chen-yi-nianpu]], 921 (1995; copyright page seen: no 内部 mark). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Liu Shaoqi, Piao Jinzhe, Yang Shangkun, Kang Sheng. Check: whether the press reported the dinner at the time; if so, it is an open act and takes no Made public. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: The Great Hall 人民大会堂, 6 p.m. Liu Shaoqi's 刘少奇 small dinner for Pak Kum-chol 朴金哲; Yang Shangkun 杨尚昆 attends.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], II, 184 (June 17, 1962; note 3: Pak Kum-chol); [[w.chen-yi-nianpu]], 921 (June 17, 1962, afternoon; Liu Shaoqi receives the delegation and gives it a dinner, Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 201 (June 17, 1962, afternoon; Peng Zhen, with Song Qingling, Dong Biwu, Zhu De, Deng Xiaoping and others, at Liu Shaoqi''s meeting with and banquet for the delegation); [[w.kang-sheng-nianpu]], 303. The words: 6时 (II, 184). Made public: [[w.chen-yi-nianpu]], 921 (1995; copyright page seen: no 内部 mark). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Liu Shaoqi, Pak Kum-chol, Yang Shangkun, Kang Sheng. Check: whether the press reported the dinner at the time; if so, it is an open act and takes no Made public.'
     src:
-      c: ebc708d8
+      c: 5dcc6fc4
       rows:
         - 'w.yang-shangkun-riji II, 184: 1'
         - 'w.chen-yi-nianpu 921: ?'
@@ -7766,6 +8119,15 @@ entries:
     c: Brandt, with Adenauer in West Berlin, asks for a body at the level of state secretaries, or at least of ministerial directors, to advise on Berlin matters.
     n: '[[w.akten-zur-auswartigen-politik]], no. 333, 1454 n.12 (Ritter''s note of Aug. 29: Schröder and Carstens held the level too high, and the ministries decided no new body was needed). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 3523 (AB 700) (cited there). Names: Brandt, Adenauer.'
     tags: [name:brandt-willy, name:adenauer-konrad, a:place:west-berlin, a:place:berlin]
+  - id: cal.1962-06-17.taiwan
+    when: June 17–18
+    date: '1962-06-17'
+    place: chicago
+    thread: taiwan
+    also: [press]
+    c: The Chicago Tribune prints articles on the 'Rostow document', the draft Basic National Security Policy paper.
+    n: '[FRUS 1961–63, XXII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v22/d142) (n.3). To check: Chicago Tribune, June 17 and 18, 1962, reprinted in Executive Sessions of the Senate Foreign Relations Committee, XIV, 553–58 (cited by [FRUS 1961–63, XXII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v22/d142), n.3). Names: Rostow. Check: the place.'
+    tags: [name:rostow-walt-w, a:place:chicago, a:polity:roc]
   - id: cal.1962-06-18.governors-me
     when: June 18
     date: '1962-06-18'
@@ -7787,14 +8149,15 @@ entries:
     date: '1962-06-18'
     thread: berlin-and-vienna
     also: [robert-kennedy, soviet-union, east-germany]
-    c: 'Bolshakov gives Robert Kennedy a message from Khrushchev: if the United States insists on occupation rights in West Berlin, the Soviet Union will have to sign a peace treaty with the GDR, and West Berlin become "a free demilitarized city."{1}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 512; [[w.dobrynin-in-confidence]], 67 (Moscow urges the President to rein in "the overzealous heads in the Pentagon"; Robert Kennedy: freeze the Berlin question). To check: the message, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 512, the footnote). Names: Bolshakov, Robert Kennedy, Khrushchev.'
+    c: 'Bolshakov gives Robert Kennedy a message from Khrushchev: if the United States insists on occupation rights in West Berlin, the Soviet Union will have to sign a peace treaty with the GDR, and West Berlin become "a free demilitarized city."{1} The unsettled question, he warns, is full of possibilities of dangerous collision; unless the West acts soon the crisis will flare again. Khrushchev has been told of Robert Kennedy''s insistence that the President and his government are realists who want agreement, not a military conflict.{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 512; [[w.dobrynin-in-confidence]], 67 (Moscow urges the President to rein in "the overzealous heads in the Pentagon"; Robert Kennedy: freeze the Berlin question); [[w.beschloss-crisis-years]], 399. To check: the message, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 512, the footnote). Names: Bolshakov, Robert Kennedy, Khrushchev.'
     src:
-      c: d253e944
+      c: 179620de
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 512: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 512 n.*: 1'
         - 'w.dobrynin-in-confidence 67: 1'
+        - 'w.beschloss-crisis-years 399: 1, 2'
     tags: [name:bolshakov-georgi, name:kennedy-robert-f, name:khrushchev-nikita-s, a:polity:us, a:place:west-berlin, a:polity:ussr]
     time_range:
       - 1962-06-18T13:00Z
@@ -8039,7 +8402,7 @@ entries:
     thread: european-community
     also: [turkey]
     c: Brussels. Turkey negotiates with the EEC Commission on association.{1} By Rey's report to the Council, the Turks want a customs union fixed from the start and are deeply disappointed on exports; Marjolin raises the OECD's aid talks and a common EEC stance.{2} Isik, ambassador to Belgium, leads Turkey's delegation and Seeliger, the Commission's director general for external relations, its own, with observers of the Six; talks stay general, on the aims and legal frame of the association.{3}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1029 n.15. [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.22. [[w.ddf-1962]], I, no. 192, 658–60. [[w.ddf-1962]], I, no. 192, 658. To check: Drahtbericht Nr. 770 of Harkort, July 6, 1962, B 53–401, Bd. 205 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.22). Made public: [[w.ddf-1962]] (1998). Names: Rey, Marjolin, Isik, Seeliger.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1029 n.15. [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.22. [[w.ddf-1962]], I, no. 192, 658–60. To check: Drahtbericht Nr. 770 of Harkort, July 6, 1962, B 53–401, Bd. 205 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.22). Made public: [[w.ddf-1962]] (1998). Names: Rey, Marjolin, Isik, Seeliger.'
     src:
       c: 0b471435
       rows:
@@ -8055,7 +8418,7 @@ entries:
     thread: west-germany
     also: [trade, european-community]
     c: 'Adenauer answers Kennedy: he will work for a cut in the poultry levies, but the decision lies with the EEC Commission.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Adenauer, *Briefe 1961–1963*, 121 (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10). Names: Adenauer, Kennedy. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10. [[w.akten-zur-auswartigen-politik]], no. 374, 1623 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Adenauer, *Briefe 1961–1963*, 121 (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1230 n.10). Names: Adenauer, Kennedy. Check: the place.'
     tags: [name:adenauer-konrad, name:kennedy-john-f]
   - id: cal.1962-06-18.berlin-and-vienna-5
     when: June 18
@@ -8129,7 +8492,7 @@ entries:
     also: [soviet-union]
     part_of: cal.1962-06-18.west-germany-5
     c: 'Smirnov raises Pripoltsev, regretting no decision. Carstens: Bonn wishes the two students freed, not necessarily at the same moment, but with a binding Soviet statement; Haeften and Sokolov had come close, Sokolov asking to consult Moscow. Smirnov: Moscow freed the Werners as a gesture of good will; let Bonn free Pripoltsev and ask for the students, as requests are easier to grant than demands; Moscow will not bind itself first. The foreign ministers took it up at Geneva; settle it now. Carstens will give the decision later.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 253, 1128–29 and nn.1, 5–7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-18.west-germany-5]]. Names: Adolf Werner, Carstens, Haeften, Hermine Werner, Pripoltsev, Smirnov, Sokolov.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 253, 1128–29 and nn.1, 5–7. [[w.aapd-1961]], no. 400, 1591 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-18.west-germany-5]]. Names: Adolf Werner, Carstens, Haeften, Hermine Werner, Pripoltsev, Smirnov, Sokolov.'
     tags: [name:smirnov-andrei-a, name:carstens-karl, name:valentin-pripoltsev, name:gerrit-von-haeften, name:n-m-sokolov, name:adolf-werner, name:hermine-werner, a:place:bonn, a:place:moscow, a:place:geneva]
     time_zone: Europe/Berlin
   - id: cal.1962-06-18.europe-and-the-alliance
@@ -8376,6 +8739,32 @@ entries:
     c: 'Dobrynin to Rusk on Berlin: "provided the troops are placed under the authority of the United Nations, the question of their nationality would lose its importance". Couve later: Paris then judged the demand for evacuation a bid Khrushchev would drop for the change of status he seeks.'
     n: '[[w.ddf-1962]], II, no. 152, 418. Made public: [[w.ddf-1962]] (1999). Names: Dobrynin, Rusk, Couve de Murville, Khrushchev. See [[cal.1962-06-18.berlin-and-vienna-2]]. Check: the day; Couve gives "in June", the volume''s editors June 19 (II, 418 n.4), the calendar''s records of the talk June 18.'
     tags: [name:dobrynin-anatoly, name:rusk-dean, name:couve-de-murville-maurice, name:khrushchev-nikita-s, a:place:berlin, a:place:paris]
+  - id: cal.1962-06-18.testing
+    when: June 18
+    date: '1962-06-18'
+    place: washington
+    thread: testing
+    c: The disarmament agency dates the fifth revision of its comprehensive test ban draft treaty.
+    n: 'Memorandum of conversation, "US-UK Bilateral Discussions on the Nuclear Test Ban Issue" (July 5–6, 1962), [FRUS 1961–63, VII, doc. 193](https://history.state.gov/historicaldocuments/frus1961-63v07/d193) (n.2, the copy in the Washington National Records Center). Made public: FRUS 1961–63, VII (1995).'
+  - id: cal.1962-06-18.foreign-aid
+    when: June 18
+    date: '1962-06-18'
+    place: washington
+    thread: foreign-aid
+    c: 'Dungan sends Hamilton a memorandum outlining four subjects for the June 21 meeting with the President: AID''s budget and programming processes, program progress by region in fiscal 1962, procedural defects, and peculiarities in some regions.'
+    n: '[FRUS 1961–63, IX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v09/d142) (n.1). Made public: FRUS 1961–63, IX (1995). To check: the memorandum, Washington National Records Center, RG 286, AID Administrator Files, FRC 65 A 481 (cited by [FRUS 1961–63, IX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v09/d142), n.1). Names: Dungan, Hamilton. Check: the place.'
+    tags: [name:dungan-ralph-a, name:hamilton-fowler]
+  - id: cal.1962-06-18.thailand
+    when: June 18
+    date: '1962-06-18'
+    place: washington
+    thread: thailand
+    also: [soviet-union, robert-kennedy, laos]
+    perhaps:
+      - cal.1962-06-18.berlin-and-vienna
+    c: 'By Robert Kennedy''s memorandum, Bolshakov, in the Attorney General''s office, says Khrushchev would personally much appreciate American troops leaving Thailand: they went because of Laos, now settled, and their withdrawal would be a great step toward peace there. Kennedy says he will take it to the President.'
+    n: '[FRUS 1961–63, XXIII, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v23/d455) (the days by the Attorney General''s office records, n.0). Made public: FRUS 1961–63, XXIII (1994). To check: Pierre Salinger, *With Kennedy*, 191, on Bolshakov (cited by FRUS 1961–63, XXIII, doc. 455 n.1). Names: Robert Kennedy, Bolshakov, Khrushchev, Kennedy. Check: the day.'
+    tags: [name:kennedy-robert-f, name:bolshakov-georgi, name:khrushchev-nikita-s, name:kennedy-john-f, polity:us, polity:ussr, a:polity:th, a:polity:la]
   - id: cal.1962-06-19.legislatures-ok
     when: June 19
     date: '1962-06-19'
@@ -8395,8 +8784,10 @@ entries:
     date: '1962-06-19'
     thread: laos
     also: [robert-kennedy, soviet-union]
+    follows:
+      - cal.1962-06-18.thailand
     c: 'Robert Kennedy to the President: Khrushchev, by Bolshakov, "very pleased with the settlement in Laos," hopes the American troops can now leave Thailand.{1}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 500; [[w.thomas-robert-kennedy]], 206 n. (Robert Kennedy to the President of his meeting with Bolshakov: troops in Thailand). [[w.guan-vietnamese-communists-relations-with]], 226–27 (by Beschloss: Khrushchev very pleased with the Laos settlement, understands why the troops went to Thailand, hopes they can now be withdrawn; no day). To check: Robert Kennedy to the President, June 19, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 500 n.11); [[w.beschloss-crisis-years]], 398 (cited by [[w.guan-vietnamese-communists-relations-with]], 227 n.106). See [[cal.1962-05.laos]]. Names: Robert Kennedy, Kennedy, Khrushchev, Bolshakov.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 500; [[w.thomas-robert-kennedy]], 206 n. (Robert Kennedy to the President of his meeting with Bolshakov: troops in Thailand). [[w.guan-vietnamese-communists-relations-with]], 226–27 (by Beschloss: Khrushchev very pleased with the Laos settlement, understands why the troops went to Thailand, hopes they can now be withdrawn; no day); [[w.beschloss-crisis-years]], 398. The order: after [[cal.1962-06-18.thailand]], FRUS 1961–63, XXIII, doc. 455 (Bolshakov''s message the day before the answer). To check: Robert Kennedy to the President, June 19, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 500 n.11). See [[cal.1962-05.laos]]. Names: Robert Kennedy, Kennedy, Khrushchev, Bolshakov.'
     src:
       c: 8dece029
       rows:
@@ -8404,6 +8795,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 500 n.11: 1'
         - 'w.thomas-robert-kennedy 206 n.: 1'
         - 'w.guan-vietnamese-communists-relations-with 226–27: ?'
+        - 'w.beschloss-crisis-years 398: 1'
     tags: [name:kennedy-robert-f, name:kennedy-john-f, name:khrushchev-nikita-s, name:bolshakov-georgi, a:polity:la, a:polity:th]
     time_range:
       - 1962-06-19T13:00Z
@@ -8584,8 +8976,8 @@ entries:
     place: peking
     thread: china-leadership
     also: [china-foreign]
-    c: Kang Sheng takes "Piao Jinzhe"'s delegation of the DPRK Supreme People's Assembly to the China–Korea Friendship People's Commune in Peking's southern suburbs.
-    n: '[[w.kang-sheng-nianpu]], 303. To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Kang Sheng 康生, "Piao Jinzhe".'
+    c: Kang Sheng takes Pak Kum-chol's delegation of the DPRK Supreme People's Assembly to the China–Korea Friendship People's Commune in Peking's southern suburbs.
+    n: '[[w.kang-sheng-nianpu]], 303. To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Kang Sheng 康生, Pak Kum-chol.'
     tags: [polity:prc, name:kang-sheng, name:pak-kum-chol, a:polity:prc, a:place:peking]
   - id: cal.1962-06-19.economy-gold
     when: June 19
@@ -8852,8 +9244,10 @@ entries:
     place: california
     thread: elections-1962
     also: [republican-party, california]
+    follows:
+      - cal.1962-06.elections-1962-3
     c: California. At midnight at Henry Salvatori's house Nixon and Shell meet; Shell agrees to endorse Nixon, but the bitterness lasts, and late in the race conservatives start a write-in for Shell.
-    n: '[[w.rarick-california-rising]], 235 and n. 19. Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
+    n: '[[w.rarick-california-rising]], 235 and n. 19. The order: after [[cal.1962-06.elections-1962-3]], the demands come before the agreement ([[w.buchanan-greatest-comeback]], 12). Names: Salvatori, Nixon, Shell. Check: the day ("two weeks" after June 5).'
     tags: [ok:fields-time, state:ca, name:henry-salvatori, name:nixon-richard-m, name:shell-joseph-c, a:place:california]
     time_zone: America/Los_Angeles
   - id: cal.1962-06-19.africa-algeria-morocco-5
@@ -9082,6 +9476,47 @@ entries:
     c: The French embassy at Belgrade sends a report, "Yugoslavia and the Common Market".
     n: '[[w.ddf-1962]], II, no. 48, 136 n.3. To check: Belgrade dispatch 430, June 19, 1962 (cited by [[w.ddf-1962]], II, 136 n.3).'
     tags: [a:place:belgrade, a:polity:yu, a:polity:fr]
+  - id: cal.1962-06-19.vatican
+    when: June 19
+    date: '1962-06-19'
+    place: rome
+    thread: vatican
+    also: [france]
+    c: France's ambassador to the Holy See writes a very full dispatch on the preparation of the Council.
+    n: '[[w.ddf-1962]], II, no. 77, 208 n.3 (the dispatch not printed). Made public: [[w.ddf-1962]] (1999). To check: the embassy to the Holy See, dispatch 139/EU of June 19 (cited by [[w.ddf-1962]], II, 208 n.3). Check: the place.'
+    tags: [a:polity:fr, a:polity:va]
+  - id: cal.1962-06-19.thailand
+    when: June 19
+    date: '1962-06-19'
+    place: washington
+    thread: thailand
+    also: [soviet-union, robert-kennedy]
+    follows:
+      - cal.1962-06-18.thailand
+      - cal.1962-06-19.laos
+    c: Having spoken to the President, Robert Kennedy tells Bolshakov the troops will start to leave Thailand within ten days and he will be kept informed; asked whether all will go, he says the allies must be consulted and makes no promise, though that is plainly what Bolshakov wants.
+    n: '[FRUS 1961–63, XXIII, doc. 455](https://history.state.gov/historicaldocuments/frus1961-63v23/d455). Made public: FRUS 1961–63, XXIII (1994). Names: Robert Kennedy, Kennedy, Bolshakov. Check: the day.'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:bolshakov-georgi, polity:us, polity:ussr, a:polity:th]
+  - id: cal.1962-06-19.yugoslavia-2
+    when: June 19
+    date: '1962-06-19'
+    place: bonn
+    thread: yugoslavia
+    also: [west-germany]
+    follows:
+      - cal.1962-06-03.yugoslavia
+    c: A meeting of the Foreign Office's division heads decides not to meet the Yugoslav demand for compensation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 366, 1567 n.7 (Haeften, July 16). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+    tags: [a:polity:yu]
+  - id: cal.1962-06-19.poland
+    when: June 19
+    date: '1962-06-19'
+    place: bonn
+    thread: poland
+    also: [west-germany]
+    c: Stalmann reports, from talks with members of the Polish government at the Poznań fair, that if trade can be lastingly revived Poland appears ready to talk with Bonn about everything and to be accommodating.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 442, 1889 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stalmann. Check: the place.'
+    tags: [name:otto-stalmann, polity:de, polity:pl, ok:fields-place, a:place:poznan, a:polity:pl, a:place:bonn]
   - id: cal.1962-06-20.middle-east
     when: June 20–22
     date: '1962-06-20'
@@ -9794,7 +10229,7 @@ entries:
     also: [west-germany]
     c: 'Szulkin, meeting Simson, says the Warsaw academy would answer for a cultural exchange and asks which West German body could, the Poles thinking more possible only with both governments kept out; they want to start with academics: conferences, guest lectures, scholarships. Simson takes the wish to be sincere and without ulterior motive.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 233, 1049–50 n.3. Blankenhorn reported it on June 22 (n.3). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Written report, VS-Bd. 5171 (66) (cited by [[w.akten-zur-auswartigen-politik]], 1049–50 n.3). Names: Szulkin, Simson.'
-    tags: [name:pawel-szulkin, name:otto-georg-von-simson, a:place:warsaw, a:polity:de]
+    tags: [name:pawel-szulkin, name:otto-georg-von-simson, a:place:warsaw]
   - id: cal.1962-06-20.pakistan
     when: June 20
     date: '1962-06-20'
@@ -9841,7 +10276,7 @@ entries:
     part_of: cal.1962-06-20.spain
     c: 'Carstens: Bonn will surely understand; what counts is going steadily toward liberal, democratic institutions, not reached at a stroke; German opinion is not much disturbed, but is touchier on the Protestant groups. Bolarque cuts in: that is being solved; the foreign minister lately had a green light at the Vatican, and the younger archbishops are liberal on it anyway. He turns to young clergy siding with workers, their demands far beyond what the economy can bear, well-meaning, partly radical; the Vatican, approached, will presumably have them restrain themselves.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 258, 1140–41. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.spain]]. Names: Carstens, Bolarque. Check: the place.'
-    tags: [polity:de, polity:va, name:carstens-karl, name:luis-de-urquijo-y-landecho, name:marques-de-bolarque, a:place:bonn, a:polity:va, a:polity:es]
+    tags: [polity:de, polity:va, name:carstens-karl, name:luis-de-urquijo-y-landecho, name:marques-de-bolarque, a:place:bonn, a:polity:va]
   - id: cal.1962-06-20.spain-4
     when: June 20
     date: '1962-06-20'
@@ -9851,7 +10286,7 @@ entries:
     part_of: cal.1962-06-20.spain
     c: 'Bolarque: the cabinet may soon change, toward closer ties with the rest of Europe, perhaps with new ministers of education, labor and information; press censorship is to be lifted and free elections in the unions allowed.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 258, 1141. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-20.spain]]. Names: Bolarque. Check: the place.'
-    tags: [polity:de, name:luis-de-urquijo-y-landecho, name:marques-de-bolarque, a:polity:es]
+    tags: [polity:de, name:luis-de-urquijo-y-landecho, name:marques-de-bolarque]
   - id: cal.1962-06-20.egypt
     when: June 20
     date: '1962-06-20'
@@ -9866,8 +10301,13 @@ entries:
     date: '1962-06-20'
     place: vatican-city
     thread: vatican
-    c: The Central Preparatory Commission ends its seventh and last session.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275 n.3.'
+    c: The Central Preparatory Commission ends its seventh and last session.{1} The preconciliar commissions, meeting from January to June, had drafted 70 schemas, all reviewed by the Central Commission in seven long sessions; over 800 people from some sixty countries worked on the preparation.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275 n.3. [[w.ddf-1962]], II, no. 77, 210 and n.2.'
+    src:
+      c: 1036adc0
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 285, 1275 n.3: 1'
+        - 'w.ddf-1962 II, no. 77, 210 and n.2: 2'
     tags: [polity:va]
   - id: cal.1962-06-20.european-community-2
     when: June 20
@@ -9887,6 +10327,24 @@ entries:
     c: Sékou Touré, Guinea's president, pays an official visit to Addis Ababa; African unity and a rapprochement of the Casablanca and Monrovia groups are at the heart of his talks with Haile Selassie.
     n: '[[w.ddf-1962]], II, no. 32, 102 n.2. Made public: [[w.ddf-1962]] (1999). Names: Sékou Touré, Haile Selassie.'
     tags: [name:toure-ahmed-sekou, name:haile-selassie-i, a:polity:gn, a:place:addis-ababa, a:place:casablanca, a:place:monrovia]
+  - id: cal.1962-06-20.china-3
+    when: June 20
+    date: '1962-06-20'
+    place: washington
+    thread: china
+    also: [taiwan]
+    c: 'SNIE 13-5-62: Chinese Communist forces have moved into the Foochow Military Region in large numbers, unannounced and without propaganda; Peking has reason to fear Nationalist incursions in the coming months and keeps its claims to Taiwan and the offshore islands.'
+    n: 'Special National Intelligence Estimate 13-5/1-62, "Chinese Communist Short-Range Military Intentions" (July 5, 1962), [FRUS 1961–63, XXII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v22/d141) (paragraph 1, recalling it). Made public: FRUS 1961–63, XXII (1996). To check: SNIE 13-5-62, June 20, 1962 (cited by FRUS 1961–63, XXII, doc. 141 n.1).'
+    tags: [a:place:peking, a:polity:roc]
+  - id: cal.1962-06-20.poland-2
+    when: June 20
+    date: '1962-06-20'
+    place: warsaw
+    thread: poland
+    also: [trade]
+    c: Cabot, from Warsaw, stresses that withdrawing Poland's most-favored-nation status would violate an American moral commitment.
+    n: '[FRUS 1961–63, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v16/d62) (n.1, telegram 2118). Made public: FRUS 1961–63, XVI (1994). To check: telegram 2118, June 20, 1962, Central Files, 611.4841/6–2062 (cited by [FRUS 1961–63, XVI, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v16/d62), n.1). Names: Cabot.'
+    tags: [name:cabot-john-m, a:place:warsaw, a:polity:pl]
   - id: cal.1962-06-21.program
     when: June 21
     date: '1962-06-21'
@@ -9913,14 +10371,18 @@ entries:
     place: nyc
     thread: king
     also: [antisubversion]
-    c: 'The New York office to Hoover, from the wiretap: Levison has proposed that Walker become King''s publicist and traveling aide and O''Dell run the Atlanta office; King favorable. Levison, quoting King: "no matter what a man was, if he could stand up now and say he is not connected, then as far as I am concerned, he is eligible to work for me."{1} Levison urges that King use O''Dell informally as executive assistant: "as long as [he] did not have the title of Executive Director, there would not be as much lightning flashing around him."{2}'
+    c: 'The New York office to Hoover, from the wiretap: Levison has proposed that Walker become King''s publicist and traveling aide and O''Dell run the Atlanta office; King favorable.{3} Levison, quoting King: "no matter what a man was, if he could stand up now and say he is not connected, then as far as I am concerned, he is eligible to work for me."{4} Levison urges that King use O''Dell informally as executive assistant: "as long as [he] did not have the title of Executive Director, there would not be as much lightning flashing around him."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.branch-parting-the-waters]], 597; [[w.sen-church-final-report-book-iii]], 95. To check: SAC New York to Hoover, June 21, 1962, FBI file 100-106670, serial 80; [[w.garrow-fbi-and-martin-luther]], 49–50 (cited by [[w.branch-parting-the-waters]], 597 n.1). See [[cal.1962-06-12.king]]. Names: Hoover, Levison, O''Dell, Martin Luther King.'
     src:
       c: dc5fd1be
       rows:
-        - 'w.branch-parting-the-waters 597: 1'
-        - 'via w.branch-parting-the-waters 597 n.1b: 1'
+        - 'w.branch-parting-the-waters 597: 3, 4'
+        - 'via w.branch-parting-the-waters 597 n.1b: 3, 4'
         - 'w.sen-church-final-report-book-iii 95: 2'
+        - 'via w.sen-church-final-report-book-iii 95 n.67: 4, 2'
     tags: [name:hoover-j-edgar, name:levison-stanley-d, name:odell-jack-h, name:king-martin-luther-jr, a:place:new-york-city, a:place:atlanta]
     time_range:
       - 1962-06-21T13:00Z
@@ -9969,10 +10431,10 @@ entries:
     place: wuhan
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: Wuchang, 6 p.m. Mao receives the Korean Supreme People's Assembly delegation under "Piao Jinzhe" 朴金哲, vice-chairman of the Workers' Party; Peng Zhen, Ke Qingshi, Tao Zhu, Wang Renzhong and Wu Xiuquan present. A country must rely on itself first and on foreign aid second; Khrushchev does not like China's self-reliance; of the 81 parties, a majority for now follow Khrushchev, China a minority; the Soviet people are good.{1} He says Peng Dehuai had a small group in the Party and was allied with Gao Gang, with an international background, in subversive activity.{3} Revisionism will not change.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, June 21, 1962; [[w.peng-zhen-nianpu-1902]], IV, 202 (June 21, 1962, afternoon; at Wuhan; Peng Zhen accompanies Mao in meeting and giving a banquet for all the members of the Korean Supreme People''s Assembly''s delegation); [[w.qian-xiangli-lishi-de-bianju]], 332; [[w.qian-xiangli-lishi-de-bianju]], 223. Made public: [[w.peng-zhen-nianpu-1902]], IV, 202 (2012; marking not seen). Names: Mao Zedong, Piao Jinzhe, Peng Zhen, Ke Qingshi, Tao Zhu, Wang Renzhong, Wu Xiuquan, Khrushchev, Peng Dehuai, Gao Gang. Check: whether the press reported the reception at the time; if it did, the reception was open, and "Made public (Mao''s words):" names [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen). Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Wuchang, 6 p.m. Mao receives the Korean Supreme People's Assembly delegation under Pak Kum-chol 朴金哲, vice-chairman of the Workers' Party; Peng Zhen, Ke Qingshi, Tao Zhu, Wang Renzhong and Wu Xiuquan present. A country must rely on itself first and on foreign aid second; Khrushchev does not like China's self-reliance; of the 81 parties, a majority for now follow Khrushchev, China a minority; the Soviet people are good.{1} He says Peng Dehuai had a small group in the Party and was allied with Gao Gang, with an international background, in subversive activity.{3} Revisionism will not change.{2}
+    n: '[[w.zedong-mao-zedong-nianpu]], V, June 21, 1962; [[w.peng-zhen-nianpu-1902]], IV, 202 (June 21, 1962, afternoon; at Wuhan; Peng Zhen accompanies Mao in meeting and giving a banquet for all the members of the Korean Supreme People''s Assembly''s delegation); [[w.qian-xiangli-lishi-de-bianju]], 332; [[w.qian-xiangli-lishi-de-bianju]], 223. Made public: [[w.peng-zhen-nianpu-1902]], IV, 202 (2012; marking not seen). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Mao Zedong, Pak Kum-chol, Peng Zhen, Ke Qingshi, Tao Zhu, Wang Renzhong, Wu Xiuquan, Khrushchev, Peng Dehuai, Gao Gang. Check: whether the press reported the reception at the time; if it did, the reception was open, and "Made public (Mao''s words):" names [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen).'
     src:
-      c: bcc06302
+      c: b4049073
       rows:
         - 'w.zedong-mao-zedong-nianpu V, June 21, 1962: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 202: ?'
@@ -10310,6 +10772,30 @@ entries:
     c: June 21–23. Dia is in Hungary.
     n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285 n.5. Names: Dia.'
     tags: [polity:hu, name:mamadou-dia, a:polity:hu, a:polity:sn]
+  - id: cal.1962-06-21.foreign-aid
+    when: June 21
+    date: '1962-06-21'
+    place: washington
+    thread: foreign-aid
+    also: [balance-of-payments]
+    follows:
+      - cal.1962-06-18.foreign-aid
+    c: Kennedy meets Hamilton and AID's regional directors on the effect of aid programs on the balance of payments, Kaysen listening, and asks how effectively the funds can be tied; as Kennedy understands them, the directors say it varies greatly from country to country with the pattern of trade.
+    n: '[FRUS 1961–63, IX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v09/d142) (and n.1: 4:10 to 5:35 p.m., from the appointment books; no further record found). Made public: FRUS 1961–63, IX (1995). The order: after [[cal.1962-06-18.foreign-aid]], [FRUS 1961–63, IX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v09/d142), n.1. Names: Kennedy, Hamilton, Kaysen.'
+    tags: [name:kennedy-john-f, name:hamilton-fowler, name:kaysen-carl]
+    time_range:
+      - 1962-06-21T20:10Z
+      - 1962-06-21T21:35Z
+    time_zone: America/New_York
+  - id: cal.1962-06-21.jewish-diaspora
+    when: June 21
+    date: '1962-06-21'
+    place: washington
+    thread: jewish-diaspora
+    also: [soviet-union]
+    c: Senator Keating asks State, for an organization of his constituents, about the situation of the Jews in the Soviet Union.
+    n: '[FRUS 1961–63, V, doc. 211](https://history.state.gov/historicaldocuments/frus1961-63v05/d211). Made public: FRUS 1961–63, V (1998). To check: Keating''s communication of June 21, 1962, attached and not printed (FRUS 1961–63, V, doc. 211 n.1). Names: Keating. Check: the place.'
+    tags: [name:keating-kenneth-b, polity:us, a:polity:ussr]
   - id: cal.1962-06-22.legislatures-tn
     when: June 22
     date: '1962-06-22'
@@ -10590,7 +11076,7 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1044 n.28. [[w.akten-zur-auswartigen-politik]], no. 277, 1239 n.35. [[w.akten-zur-auswartigen-politik]], no. 279, 1246 n.6 (the visit). [[w.ddf-1962]], II, no. 4, 30 n.3. [[w.akten-zur-auswartigen-politik]], no. 244, 1101 n.16. [[w.akten-zur-auswartigen-politik]], no. 264, 1164–65 and n.1. [[w.akten-zur-auswartigen-politik]], no. 261, 1152 n.2. [[w.akten-zur-auswartigen-politik]], no. 257, 1138 n.4. Check: [[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.2, gives the European tour as June 18–28. To check: FRUS 1961–63, XV, 201–03; FRUS 1961–63, Microfiche Supplement, docs. 356–357 (cited by [[w.akten-zur-auswartigen-politik]], 1164 nn.3, 5). Names: Rusk, Adenauer, Schroder, Carstens, Dobrynin, Krapf.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1044 n.28. [[w.akten-zur-auswartigen-politik]], no. 277, 1239 n.35. [[w.akten-zur-auswartigen-politik]], no. 279, 1246 n.6 (the visit). [[w.ddf-1962]], II, no. 4, 30 n.3. [[w.akten-zur-auswartigen-politik]], no. 244, 1101 n.16. [[w.akten-zur-auswartigen-politik]], no. 264, 1164–65 and n.1. [[w.akten-zur-auswartigen-politik]], no. 261, 1152 n.2. [[w.akten-zur-auswartigen-politik]], no. 257, 1138 n.4. [[w.akten-zur-auswartigen-politik]], no. 326, 1432 n.11. Check: [[w.akten-zur-auswartigen-politik]], no. 264, 1164 n.2, gives the European tour as June 18–28. To check: FRUS 1961–63, XV, 201–03; FRUS 1961–63, Microfiche Supplement, docs. 356–357 (cited by [[w.akten-zur-auswartigen-politik]], 1164 nn.3, 5). Names: Rusk, Adenauer, Schroder, Carstens, Dobrynin, Krapf.'
     src:
       c: f80e3778
       rows:
@@ -10602,6 +11088,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 264, 1164–65 and n.1: 6'
         - 'w.akten-zur-auswartigen-politik no. 261, 1152 n.2: 2'
         - 'w.akten-zur-auswartigen-politik no. 257, 1138 n.4: 4, 5, 2, 3, 6'
+        - 'w.akten-zur-auswartigen-politik no. 326, 1432 n.11: 4, 5, 2, 3, 6'
     tags: [name:rusk-dean, name:adenauer-konrad, name:schroder-gerhard, name:krapf-franz, name:carstens-karl, name:dobrynin-anatoly, ok:fields-time, ok:fields-place, a:place:bonn, a:polity:de, a:place:west-berlin, a:place:berlin, a:polity:uk]
     aliases: [cal.1962-06-21.west-germany, cal.1962-06-22.west-germany-4, cal.1962-06-21.west-germany-2]
   - id: cal.1962-06-22.india-and-china-kashmir
@@ -10934,7 +11421,7 @@ entries:
       - cal.1962-06-22.berlin-and-vienna-8
     part_of: cal.1962-06-22.west-germany
     c: 'On the access authority Schröder will go along with the latest American board (three Western, three Eastern, three neutral members, four German advisers), but recalls the painful scene at Geneva in 1959 and his pity for Grewe: with nine in the first rank and four Germans in the second, Bonn''s man would be drawn close to Pankow''s; better then that it not sit; some still prefer a board of thirteen. The make-up will be much fought over.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 264, 1170–71 and n.31. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-22.west-germany]]. The order: after [[cal.1962-06-22.berlin-and-vienna-8]], the record''s sequence. Names: Grewe, Schröder.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 264, 1170–71 and n.31. [[w.akten-zur-auswartigen-politik]], no. 388, 1674 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-22.west-germany]]. The order: after [[cal.1962-06-22.berlin-and-vienna-8]], the record''s sequence. Names: Grewe, Schröder.'
     tags: [name:schroder-gerhard, name:grewe-wilhelm, a:place:geneva, a:place:bonn, a:place:pankow]
   - id: cal.1962-06-22.berlin-and-vienna-10
     when: June 22
@@ -11075,14 +11562,59 @@ entries:
     thread: district-of-columbia
     c: House Appropriations reports the fiscal 1963 District of Columbia appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-06-22.foreign-aid
+    when: June 22
+    date: '1962-06-22'
+    place: washington
+    thread: foreign-aid
+    also: [balance-of-payments, india]
+    c: Kennedy sends Galbraith a memorandum on tied aid that he has asked Kaysen to write, unsure that the regional directors made their point or answered the arguments for a more effective and complete tying program that Galbraith made on a recent visit, and asks Galbraith to answer Kaysen in full technical detail, without the limits he might feel with one not an economist.
+    n: '[FRUS 1961–63, IX, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v09/d142). Made public: FRUS 1961–63, IX (1995). The meeting: [[cal.1962-06-21.foreign-aid]]. Kaysen''s memorandum: [[cal.1962-06-22.foreign-aid-2]]. Galbraith''s answer: [FRUS 1961–63, IX, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v09/d146). Names: Kennedy, Galbraith, Kaysen. Check: the day of Galbraith''s visit.'
+    tags: [name:kennedy-john-f, name:galbraith-john-kenneth, name:kaysen-carl]
+  - id: cal.1962-06-22.foreign-aid-2
+    when: June 22
+    date: '1962-06-22'
+    place: washington
+    thread: foreign-aid
+    also: [balance-of-payments, india]
+    c: 'Kaysen to Galbraith on tied aid: much is tied and more proposed. FY 1963 spends $1,022 million abroad of $3,271 million (without PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) and military aid): $241 million third-country buying, $690 million local currency, $149 million to international bodies, contractual. Third-country buying, nearly all from underdeveloped countries, AID argues worth keeping: ending it would raise Pakistan''s steel costs, deny India a market and soon bring demands for more aid. Parts: local currency and tying; dollar claims.'
+    n: '[FRUS 1961–63, IX, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v09/d143) (paragraphs 1–2). Made public: FRUS 1961–63, IX (1995). See [[cal.1962-06-22.foreign-aid]]. Names: Kaysen, Galbraith.'
+    tags: [name:kaysen-carl, name:galbraith-john-kenneth, a:polity:pk, a:polity:in]
+  - id: cal.1962-06-22.foreign-aid-3
+    when: June 22
+    date: '1962-06-22'
+    place: washington
+    thread: foreign-aid
+    also: [balance-of-payments, india]
+    part_of: cal.1962-06-22.foreign-aid-2
+    c: 'Kaysen: local-currency buying, heaviest in Latin America and Africa, reflects weak means and will to raise funds and America''s wish for visible programs; such funds are moving to accounts spendable only in America. Tying can work for some small Latin American states, not large ones like India: agreement is unlikely, other suppliers could play the same game, political gains would suffer, change would be slow. Do not bend lasting policy to a passing deficit; local-currency buying cannot fall much.'
+    n: '[FRUS 1961–63, IX, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v09/d143) (paragraphs 3–4). Made public: FRUS 1961–63, IX (1995). See [[cal.1962-06-22.foreign-aid]]. Names: Kaysen.'
+    tags: [name:kaysen-carl, a:polity:in]
+  - id: cal.1962-06-22.foreign-aid-4
+    when: June 22
+    date: '1962-06-22'
+    place: washington
+    thread: foreign-aid
+    also: [balance-of-payments]
+    part_of: cal.1962-06-22.foreign-aid-2
+    c: 'Kaysen: cut dollar spending in aid to what its aims need, and likewise in other government spending, without expecting this to turn the deficit into a surplus. Large foreign dollar claims that might start a run bear only indirectly on the deficit; go further than so far in attacking that problem directly, not only the balance of payments.'
+    n: '[FRUS 1961–63, IX, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v09/d143) (paragraph 5). Made public: FRUS 1961–63, IX (1995). See [[cal.1962-06-22.foreign-aid]]. Names: Kaysen.'
+    tags: [name:kaysen-carl]
+  - id: cal.1962-06-22.latin-america-british-guiana
+    when: June 22
+    date: '1962-06-22'
+    thread: latin-america-british-guiana
+    c: Before the Commonwealth Commission of Enquiry into the February riots, Jagan admits under cross-examination that he is a communist, after much muddled explanation, defining communism as from each by ability, to each by needs.
+    n: '[FRUS 1961–63, XII, doc. 280](https://history.state.gov/historicaldocuments/frus1961-63v12/d280) (by Rusk''s account). Names: Jagan.'
+    tags: [name:jagan-cheddi-b, polity:gy]
   - id: cal.1962-06-23.laos
     when: June 23
     date: '1962-06-23'
     thread: laos
-    c: Souvanna Phouma's coalition formed, with Souphanouvong and Phoumi.{1} Souvanna Phouma also holds Defense; Souphanouvong has Economics, Phoumi Finance.{2}
-    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan.'
+    c: Souvanna Phouma's coalition formed, with Souphanouvong and Phoumi.{1} Souvanna Phouma also holds Defense; Souphanouvong has Economics, Phoumi Finance.{2} Nixon opposes the coalition, when it is agreed in 1962, as "communist victory on the installment plan through the fraud of neutrality."{3}
+    n: 'Message to Chairman Khrushchev following the formation of a Coalition Government in Laos, [1962 Pub. Papers 479](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539) (June 13, 1962). [[w.sorensen-kennedy]], 647 (in June, the coalition and its tripartite Cabinet); [[w.poole-joint-chiefs-of-staff]], 137; [[w.guan-vietnamese-communists-relations-with]], 225 (the Government of National Union); [[w.eisenhower-white-house-years]], 612 n.15; [[w.ddf-1962]], I, no. 198, 685 n.6, and no. 193, 663 n.2 (the government of national union under Souvanna, constituted June 25). [[w.akten-zur-auswartigen-politik]], no. 275, 1225 n.17 (the coalition proclaimed). [[w.ddf-1962]], II, no. 21, 79 n.6 (Boun Oum outside; Phoumi''s tendency represented). [[w.ddf-1962]], II, no. 151, 416 n.3. [[w.ddf-1962]], II, no. 218, 610 n.1 (formed June 23). [[w.black-richard-m-nixon]], 570 (the coalition; Nixon''s opposition; Nixon opposes the coalition, when it …). Check: the day. Kennedy''s message of June 13 already speaks of "the formation of a Coalition Government" (the princes'' agreement of June 12), and no source cited here dates the government''s formation June 23. Check: [[w.ddf-1962]], I, no. 198, 685 n.6, gives June 25 for the government''s constitution. Check: [[w.ddf-1962]], II, no. 218, 610 n.1 gives June 23 for the formation of the provisional government. See [[cal.1961-03-23.laos]]. Names: Souvanna Phouma, Souphanouvong, Phoumi Nosavan, Nixon.'
     src:
-      c: f819d562
+      c: d98058c2
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=539: 1'
         - 'w.sorensen-kennedy 647: 1'
@@ -11094,7 +11626,8 @@ entries:
         - 'w.ddf-1962 II, no. 21, 79 n.6: ?'
         - 'w.ddf-1962 II, no. 151, 416 n.3: 1, 2'
         - 'w.ddf-1962 II, no. 218, 610 n.1: 1'
-    tags: [name:souvanna-phouma, name:souphanouvong, name:phoumi-nosavan]
+        - 'w.black-richard-m-nixon 570: 3'
+    tags: [name:souvanna-phouma, name:souphanouvong, name:phoumi-nosavan, name:nixon-richard-m]
     short: the coalition
   - id: cal.1962-06-23.king
     when: June 23
@@ -11173,7 +11706,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 272; [[w.jian-zhou-enlai]], 474–75 (June 23, tea at Wang''s: on Zhou''s instructions, America "playing with fire"; Cabot: no permission for an attack on the mainland, contact to be kept; Wang: invading Taiwan "nonexistent"; Wang''s report to Peking after); [[w.chang-friends-and-enemies]], 226 (the American position told the Chinese Communists); [[w.qian-xiangli-lishi-de-bianju]], 334; [[w.qian-xiangli-lishi-de-bianju]], 441–42 n.18 (through the Warsaw talks the United States tells China it will not back an attack by Chiang on the mainland; if Chiang moves, the two countries together to stop him; Wang Bingnan, *Zhong Mei huitan jiunian huigu*, 89–90; [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]]). Made public: 1975. To check: [[w.bingnan-nine-years-of-sino]], 48–50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68a); [[w.whiting-chinese-calculus-of-deterrence]], 68 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68b); Clough to Rusk, June 21, 1962, no. 799.00/6-2162, in USSD 1960–63 Internal, reel 6 (cited by [[w.jian-zhou-enlai]], 474 n.44a); Clough to Rusk, June 22, 1962, no. 792.00/6-2262 (cited by [[w.jian-zhou-enlai]], 474 n.44b); Wang to Foreign Ministry, June 23, 1962 (cited by [[w.jian-zhou-enlai]], 475 n.45a); [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]], 86–90 (cited by [[w.jian-zhou-enlai]], 475 n.45b); [[w.foreign-relations-of-the]], XXII, 273–75 (Cabot to the Department of State, June 23, 1962) (cited by [[w.jian-zhou-enlai]], 475 n.45c). See [[cal.1962-06.china-leadership-8]]. Names: John M. Cabot, Wang Bingnan.'
+    n: 'Special National Intelligence Estimate 13-5/1-62 (July 5, 1962) (paragraph 2), [FRUS 1961–63, XXII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v22/d141). [[w.macfarquhar-origins-of-the-cultural]], III, 272; [[w.jian-zhou-enlai]], 474–75 (June 23, tea at Wang''s: on Zhou''s instructions, America "playing with fire"; Cabot: no permission for an attack on the mainland, contact to be kept; Wang: invading Taiwan "nonexistent"; Wang''s report to Peking after); [[w.chang-friends-and-enemies]], 226 (the American position told the Chinese Communists); [[w.qian-xiangli-lishi-de-bianju]], 334; [[w.qian-xiangli-lishi-de-bianju]], 441–42 n.18 (through the Warsaw talks the United States tells China it will not back an attack by Chiang on the mainland; if Chiang moves, the two countries together to stop him; Wang Bingnan, *Zhong Mei huitan jiunian huigu*, 89–90; [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]]). Made public: 1975. To check: [[w.bingnan-nine-years-of-sino]], 48–50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68a); [[w.whiting-chinese-calculus-of-deterrence]], 68 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68b); Clough to Rusk, June 21, 1962, no. 799.00/6-2162, in USSD 1960–63 Internal, reel 6 (cited by [[w.jian-zhou-enlai]], 474 n.44a); Clough to Rusk, June 22, 1962, no. 792.00/6-2262 (cited by [[w.jian-zhou-enlai]], 474 n.44b); Wang to Foreign Ministry, June 23, 1962 (cited by [[w.jian-zhou-enlai]], 475 n.45a); [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]], 86–90 (cited by [[w.jian-zhou-enlai]], 475 n.45b); [[w.foreign-relations-of-the]], XXII, 273–75 (Cabot to the Department of State, June 23, 1962) (cited by [[w.jian-zhou-enlai]], 475 n.45c). See [[cal.1962-06.china-leadership-8]]. Names: John M. Cabot, Wang Bingnan.'
     src:
       c: a6042581
       rows:
@@ -11486,6 +12019,15 @@ entries:
     c: 'Bock pleads for answering Yugoslavia''s note: the deterrent effect of the break on third states holds though the trade guidelines be revised, those being unpublished; he proposes a more active trade policy, or meeting the wish for new talks, to keep Yugoslavia from backing Soviet German policy and attacking Bonn in propaganda.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 263, 1163 n.10 (report no. 5). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bock.'
     tags: [polity:yu, polity:de, name:hans-bock, a:polity:yu, a:place:bonn, a:polity:ussr]
+  - id: cal.1962-06-23.intelligence
+    when: June 23
+    date: '1962-06-23'
+    place: washington
+    thread: intelligence
+    also: [farm, sugar]
+    c: Brubeck writes McGeorge Bundy and Feldman that the House's passage of the Cooley sugar bill has made a furor in a foreign country, whose name is withheld; its officials call the legislation "disastrous" to its economy.
+    n: '[[w.sen-church-final-report-book-ii]], 65. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Brubeck to McGeorge Bundy and Feldman, memorandum, June 23, 1962, JFK Library (cited by [[w.sen-church-final-report-book-ii]], 65). Names: Brubeck, Bundy, Feldman. Check: the place.'
+    tags: [name:brubeck-william-h, name:bundy-mcgeorge, name:feldman-myer]
   - id: cal.1962-06-24.china-leadership
     when: June 24
     date: '1962-06-24'
@@ -11655,6 +12197,16 @@ entries:
     c: Stechow notes that Becker will take up a consultation with the Americans with Nitze's office on June 24.
     n: '[[w.akten-zur-auswartigen-politik]], no. 251, 1125 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow, Becker, Nitze. Check: the day; whether it took place.'
     tags: [name:johann-von-stechow, name:herbert-becker, name:nitze-paul, a:polity:pk]
+  - id: cal.1962-06-24.israel
+    when: June 24
+    date: '1962-06-24'
+    place: jerusalem
+    thread: israel
+    follows:
+      - cal.1962-06-13.israel
+    c: 'Ben-Gurion answers Kennedy: Israel''s water withdrawals will stay within the Unified Plan; a vague assurance that other means than retaliatory raids will be tried; willingness to cooperate more fully with the U.N. truce machinery; he will press the direct-negotiations resolution, stressing its principle.'
+    n: '[FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2) (Discussion, F; recommendations 6, 7 and 11). Made public: FRUS 1961–63, XVIII (1995). To check: Ben-Gurion''s reply, June 24, 1962, FRUS 1961–63, XVII, 751–54 (cited by [FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2), n.2). The order: after [[cal.1962-06-13.israel]], [FRUS 1961–63, XVIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v18/d2). Names: Ben-Gurion, Kennedy.'
+    tags: [name:ben-gurion-david, name:kennedy-john-f, ok:name-untagged, a:polity:il]
   - id: cal.1962-06-25.court
     when: June 25
     date: '1962-06-25'
@@ -11753,10 +12305,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [korea]
-    c: 'Chen Yi, Vice-Premier, speaks at a rally in the capital marking the 12th anniversary of the Korean war. China fully supports the Korean people''s struggle to have the U.S. forces leave South Korea and to unify the country peacefully. He condemns the U.S. for backing the Kuomintang clique''s attempt to raid the coastal areas of the mainland, and warns that the U.S. must bear all the grave consequences.{1} More than 10,000 attend. Peng Zhen 彭真 presides and opens it: if the peoples of the world unite against U.S. imperialism''s policies of aggression and war, the cause of world peace and human progress will win. Chen Yi and "Piao Jinzhe" 朴金喆, head of the Korean delegation, speak.{2} Zhu De 朱德 and Deng Xiaoping 邓小平 attend.{3} Zhu De, Deng Xiaoping and Kang Sheng attend the rally of over 20,000.{4}'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 232 (June 25, 1962); [[w.chen-yi-nianpu]], 921–22 (June 25, 1962, evening, at the Peking Workers'' Gymnasium 北京工人体育馆; Chen Yi backs the Korean demand that American troops leave South Korea, and the Vietnamese struggle, and warns that the United States bears all responsibility for Chiang''s planned invasion of the coast); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 25, 1962, evening; the meeting of more than 10,000 of the capital at the Peking Workers'' Gymnasium; Peng Zhen presides and opens it (the peoples of the world, united against U.S. imperialism''s policies of aggression and war, will win); Chen Yi and "Piao Jinzhe", head of the Korean delegation, speak); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 25, 1962; Zhu De 朱德, with Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the capital''s rally, so printed, for the twelfth anniversary of the "liberation" of the Democratic People''s Republic of Korea 首都各界人民纪念朝鲜民主主义人民共和国解放十二周年集会); [[w.peng-zhen-nianpu-1902]], IV, 203; [[w.zhu-de-nianpu-xinbian]], III, 1845; [[w.kang-sheng-nianpu]], 303. Made public: [[w.chen-yi-nianpu]], 921–22 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Chen Yi, Peng Zhen, Piao Jinzhe, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: 'Chen Yi, Vice-Premier, speaks at a rally in the capital marking the 12th anniversary of the Korean war. China fully supports the Korean people''s struggle to have the U.S. forces leave South Korea and to unify the country peacefully. He condemns the U.S. for backing the Kuomintang clique''s attempt to raid the coastal areas of the mainland, and warns that the U.S. must bear all the grave consequences.{1} More than 10,000 attend. Peng Zhen 彭真 presides and opens it: if the peoples of the world unite against U.S. imperialism''s policies of aggression and war, the cause of world peace and human progress will win. Chen Yi and Pak Kum-chol 朴金喆, head of the Korean delegation, speak.{2} Zhu De 朱德 and Deng Xiaoping 邓小平 attend.{3} Zhu De, Deng Xiaoping and Kang Sheng attend the rally of over 20,000.{4}'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 232 (June 25, 1962); [[w.chen-yi-nianpu]], 921–22 (June 25, 1962, evening, at the Peking Workers'' Gymnasium 北京工人体育馆; Chen Yi backs the Korean demand that American troops leave South Korea, and the Vietnamese struggle, and warns that the United States bears all responsibility for Chiang''s planned invasion of the coast); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 25, 1962, evening; the meeting of more than 10,000 of the capital at the Peking Workers'' Gymnasium; Peng Zhen presides and opens it (the peoples of the world, united against U.S. imperialism''s policies of aggression and war, will win); Chen Yi and Pak Kum-chol, head of the Korean delegation, speak); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 25, 1962; Zhu De 朱德, with Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the capital''s rally, so printed, for the twelfth anniversary of the "liberation" of the Democratic People''s Republic of Korea 首都各界人民纪念朝鲜民主主义人民共和国解放十二周年集会); [[w.peng-zhen-nianpu-1902]], IV, 203; [[w.zhu-de-nianpu-xinbian]], III, 1845; [[w.kang-sheng-nianpu]], 303. Made public: [[w.chen-yi-nianpu]], 921–22 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Chen Yi, Peng Zhen, Pak Kum-chol, Zhu De, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 06631ec3
+      c: 2110d697
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 232: 1'
         - 'w.chen-yi-nianpu 921–22: ?'
@@ -12155,6 +12707,32 @@ entries:
     c: André Piquard, commercial counselor of the French legation in Bucharest, reports on Romania's foreign trade.
     n: '[[w.ddf-1962]], II, no. 26, 92 n.3. To check: Bucharest dispatch 499, June 25, 1962 (cited by [[w.ddf-1962]], II, 92 n.3). Names: Piquard.'
     tags: [name:andre-piquard, a:place:bucharest, a:polity:ro, a:polity:fr]
+  - id: cal.1962-06-25.tanzania
+    when: June 25
+    date: '1962-06-25'
+    place: dar-es-salaam
+    thread: tanzania
+    also: [west-germany]
+    c: 'Schoeller, Dar es Salaam, reports Tanganyika''s near aims: freeing the lands still under white rule, African unity and staying out of the East-West quarrel. The government lets the new missions post only ten staff each, to limit foreign influence, above all the Eastern bloc''s. Nyerere and Prime Minister Kawawa often name neutrality as a principle, help accepted from all, and Tanganyika sets up no embassy in Washington or Moscow.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 441, 1884 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Schoeller, report 466. To check: the report. Names: Schoeller, Nyerere, Kawawa.'
+    tags: [name:franz-joachim-schoeller, name:nyerere-julius-k, name:kawawa, polity:tz, a:place:dar-es-salaam, a:place:washington, a:place:moscow]
+  - id: cal.1962-06-25.united-nations
+    when: June 25
+    date: '1962-06-25'
+    place: washington
+    thread: united-nations
+    also: [soviet-union]
+    c: Cleveland writes Stevenson that such talks "probably would not be productive of very much agreement," though they might be a useful exercise.
+    n: 'Memorandum from Foy D. Kohler to Harlan Cleveland (July 3, 1962), [FRUS 1961–63, XXV, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v25/d212) (quoting the letter). Made public: FRUS 1961–63, XXV (2001). To check: Cleveland to Stevenson, June 25, 1962 (not found, FRUS 1961–63, XXV, doc. 212 n.3). Names: Cleveland, Stevenson.'
+    tags: [name:cleveland-j-harlan, name:stevenson-adlai-e]
+  - id: cal.1962-06-25.foreign-aid
+    when: June 25
+    date: '1962-06-25'
+    place: washington
+    thread: foreign-aid
+    c: 'Police Committee: Coffin presents AID''s plan, Joe Wolf to be his special assistant for internal defense and Chenery''s deputy for politico-military affairs, over an interagency committee, with 4–7 officers in regional staffs. G. Griffith Johnson balks at no core of public safety experts; Coffin, without a place for the police academy, will look again; Johnson raises a new aid category for internal defense, Amory to discuss it with Bell.'
+    n: 'Memorandum from Harold H. Saunders to Robert W. Komer (July 5, 1962), [FRUS 1961–63, VII–IX, microfiche supp., doc. 411](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d411). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: Coffin, Wolf, Chenery, Johnson, Amory, Bell. Check: Coffin and Amory are named without given names; tagged as Frank M. Coffin and Robert Amory, Jr.'
+    tags: [name:coffin-frank-m, name:joe-wolf, name:chenery-hollis-b, name:johnson-g-griffith-jr, name:amory-robert-jr, name:bell-david-e]
   - id: cal.1962-06-26.china-leadership
     when: June 26
     date: '1962-06-26'
@@ -12706,28 +13284,94 @@ entries:
     thread: district-of-columbia
     c: The House passes the fiscal 1963 District of Columbia appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-06-26.taiwan
+    when: June 26
+    date: '1962-06-26'
+    place: washington
+    thread: taiwan
+    also: [china, congress]
+    c: Ball and Rostow testify to the Senate Foreign Relations Committee in executive session; the committee considers releasing Rostow's testimony but does not then.
+    n: '[FRUS 1961–63, XXII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v22/d142) (n.4). Made public: Executive Sessions of the Senate Foreign Relations Committee (Historical Series), vol. XIV (1986). To check: the transcript, vol. XIV, 558–613 (cited by [FRUS 1961–63, XXII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v22/d142), n.4). Names: Ball, Rostow.'
+    tags: [name:ball-george-w, name:rostow-walt-w, a:polity:roc]
+  - id: cal.1962-06-26.jamaica
+    when: June 26
+    date: '1962-06-26'
+    place: washington
+    thread: jamaica
+    also: [foreign-aid]
+    c: On the Jamaican Premier's visit, Lightbourne raises with Hamilton a loan to develop Kingston's port, which he puts higher than the rest of the delegation does.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 174](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d174) (par. 3). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). Names: Lightbourne, Hamilton. Check: the place; the Premier''s name.'
+    tags: [name:lightbourne, name:hamilton-fowler, polity:jm, polity:us]
+  - id: cal.1962-06-26.latin-america-british-guiana
+    when: June 26
+    date: '1962-06-26'
+    thread: latin-america-british-guiana
+    follows:
+      - cal.1962-06-22.latin-america-british-guiana
+    c: The Commission's British chairman cuts off more questions on Jagan's beliefs, ruling it established beyond peradventure that he is a communist.
+    n: '[FRUS 1961–63, XII, doc. 280](https://history.state.gov/historicaldocuments/frus1961-63v12/d280) (by Rusk''s account). Names: Jagan.'
+    tags: [name:jagan-cheddi-b, polity:uk, polity:gy]
+  - id: cal.1962-06-26.intelligence
+    when: June 26
+    date: '1962-06-26'
+    place: washington
+    thread: intelligence
+    also: [robert-kennedy, congress]
+    follows:
+      - cal.1962-06.intelligence
+    c: Hoover sends Attorney General Robert Kennedy a memorandum, and Kennedy approves wiretaps on the office telephone of a Washington law firm's attorney believed to be the foreign country's agent and on the residence of the House Agriculture Committee's clerk.{3} The clerk's tap, a month long, yields nothing of value; the attorney's apparently runs three months.{4} The attorney's tap covers ten telephone lines of his law firm.{2} Kennedy approves them July 9;{6} they go in about a week later.{7}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '6': '5'
+      '7': '5'
+    n: '[[w.sen-church-final-report-book-ii]], 9, 64; [[w.sen-church-final-report-book-ii]], 201; [[w.sen-church-final-report-book-iii]], 330, 340; [[w.sen-church-final-report-book-iii]], 330. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: J. Edgar Hoover to the Attorney General, June 26, 1962 (cited by [[w.sen-church-final-report-book-ii]], 9 n.51, 64 n.261). Names: Hoover, Robert Kennedy, Kennedy. Check: the day of the approval. Check: the report calls the target "an attorney" on p. 64 and a "Washington law firm" on p. 9.'
+    src:
+      c: c95a4a34
+      rows:
+        - 'w.sen-church-final-report-book-ii 9, 64: 3, 4'
+        - 'w.sen-church-final-report-book-ii 201: 2'
+        - 'via w.sen-church-final-report-book-ii 64 n.261: 3'
+        - 'w.sen-church-final-report-book-iii 330, 340: 3, 4, 2'
+        - 'w.sen-church-final-report-book-iii 330: 6, 7'
+        - 'via w.sen-church-final-report-book-iii 330 n.257: 3, 6'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, a:place:washington]
   - id: cal.1962-06-27.court
     when: June 27
     date: '1962-06-27'
     time: 1962-06-27T20:00Z
     place: washington
     thread: court
-    also: [elections-1962, china, taiwan]
-    c: 'News conference.{1} The school prayer decision: "we support the Supreme Court decisions even when we may not agree with them"; "a very easy remedy and that is to pray ourselves."{2} Too many Kennedys? The people of Massachusetts to judge "as to whether there are too many Kennedys."{3} The opening statement on the Formosa Strait: very large movements of Chinese Communist forces into the area; the policy since 1955 unchanged, the United States speaking with one voice; "the purposes of the United States in this area are peaceful and defensive."{4} Sorensen: the school-prayer reply was not scripted or suggested by him in advance.{5} The Formosa statement answers Chiang''s talk of an invasion; Sorensen drew it from the campaign speeches.{6}'
-    n: 'The President''s News Conference of June 27, 1962, [1962 Pub. Papers 509](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569). [[w.reeves-president-kennedy]], 325–26; [[w.sorensen-counselor]], 166 (Kennedy''s reply on the school prayer decision, "superb," not scripted or suggested in advance by Sorensen: "We have in this case a very easy remedy ... We can pray a good deal more at home"; Sorensen had visited Justice Douglas that spring at the President''s request, a visit he later cut from his book at Robert Kennedy''s request); [[w.chang-friends-and-enemies]], 226 (Kennedy''s public statement of the administration''s stand in the Taiwan Strait; the day not given); [[w.sorensen-counselor]], 165; [[w.sorensen-kennedy]], 661–62; [[w.qian-xiangli-lishi-de-bianju]], 334 (Kennedy says publicly that the policy in the Taiwan Strait is "peaceful and defensive"). [[w.sorensen-kennedy]], 364 (the school prayer answer). [[w.sorensen-kennedy]], 661–62 (Chiang''s talk of an invasion; the statement drawn from the campaign speeches; the same message at Warsaw). Check: [[w.qian-xiangli-lishi-de-bianju]], 334, has Kennedy say also that the Kuomintang will take no action to "counterattack the mainland" without American agreement; the statement in the Papers to be read for it. See [[cal.1962-06-25.court]], [[cal.1962-06-24.china-leadership]]. Names: Edward Kennedy, Kennedy, Sorensen, Chiang Kai-shek.'
+    also: [elections-1962]
+    c: 'News conference.{1} The school prayer decision: "we support the Supreme Court decisions even when we may not agree with them"; "a very easy remedy and that is to pray ourselves."{2} Too many Kennedys? The people of Massachusetts to judge "as to whether there are too many Kennedys."{3} Sorensen: the school-prayer reply was not scripted or suggested by him in advance.{5} On the Formosa Strait, below.{7}'
+    n: 'The President''s News Conference of June 27, 1962, [1962 Pub. Papers 509](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569). [[w.reeves-president-kennedy]], 325–26; [[w.sorensen-counselor]], 166 (Kennedy''s reply on the school prayer decision, "superb," not scripted or suggested in advance by Sorensen: "We have in this case a very easy remedy ... We can pray a good deal more at home"; Sorensen had visited Justice Douglas that spring at the President''s request, a visit he later cut from his book at Robert Kennedy''s request); [[w.chang-friends-and-enemies]], 226 (Kennedy''s public statement of the administration''s stand in the Taiwan Strait; the day not given); [[w.sorensen-counselor]], 165. [[w.sorensen-kennedy]], 364 (the school prayer answer). [[w.sorensen-kennedy]], 661–62 (Chiang''s talk of an invasion; the statement drawn from the campaign speeches; the same message at Warsaw). Special National Intelligence Estimate 13-5/1-62 (July 5, 1962) (the Formosa statement; paragraph 2), [FRUS 1961–63, XXII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v22/d141). See [[cal.1962-06-25.court]], [[cal.1962-06-24.china-leadership]]. Names: Edward Kennedy, Kennedy, Sorensen.'
     src:
-      c: 094bcefb
+      c: 8fb4e90d
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569: 1, 2, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569: 1, 2, 3'
         - 'w.reeves-president-kennedy 325–26: 1, 2, 3'
         - 'w.sorensen-kennedy 364: 1, 2'
         - 'w.sorensen-counselor 166: 1'
         - 'w.chang-friends-and-enemies 226: ?'
         - 'w.sorensen-counselor 165: 5'
+    tags: [name:kennedy-edward-m, name:kennedy-john-f, name:sorensen-theodore-c, a:place:massachusetts, a:polity:roc]
+    aliases: [cal.1962-06-27.china]
+  - id: cal.1962-06-27.china-2
+    when: June 27
+    date: '1962-06-27'
+    place: washington
+    thread: china
+    also: [taiwan]
+    part_of: cal.1962-06-27.court
+    c: 'At his news conference Kennedy makes an opening statement on the Formosa Strait: very large movements of Chinese Communist forces into the area; the policy since 1955 unchanged, the United States speaking with one voice; "the purposes of the United States in this area are peaceful and defensive."{4} The Formosa statement answers Chiang''s talk of an invasion; Sorensen drew it from the campaign speeches.{6}'
+    n: 'The President''s News Conference of June 27, 1962, [1962 Pub. Papers 509](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569); [[w.sorensen-kennedy]], 661–62; [[w.qian-xiangli-lishi-de-bianju]], 334 (Kennedy says publicly that the policy in the Taiwan Strait is "peaceful and defensive"). Check: [[w.qian-xiangli-lishi-de-bianju]], 334, has Kennedy say also that the Kuomintang will take no action to "counterattack the mainland" without American agreement; the statement in the Papers to be read for it. See [[cal.1962-06-27.court]]. Names: Kennedy, Sorensen, Chiang Kai-shek.'
+    src:
+      c: c394bade
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=569: 4'
         - 'w.sorensen-kennedy 661–62: 4, 6'
         - 'w.qian-xiangli-lishi-de-bianju 334: 4'
-    tags: [name:kennedy-edward-m, name:kennedy-john-f, name:sorensen-theodore-c, name:chiang-kai-shek, a:place:massachusetts, a:polity:roc, a:polity:us, a:polity:prc]
-    aliases: [cal.1962-06-27.china]
+    tags: [name:sorensen-theodore-c, name:chiang-kai-shek, a:polity:roc, a:polity:us, a:polity:prc]
   - id: cal.1962-06-27.congress
     when: June 27
     date: '1962-06-27'
@@ -13001,8 +13645,14 @@ entries:
     place: bonn
     thread: west-germany
     also: [jewish-diaspora]
-    c: The Cabinet discusses the final restitution legislation, put off from June 20.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 224, 1012–13 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kabinettsprotokolle 1962, 313–16 (cited there). Check: the place.'
+    c: The Cabinet discusses the final restitution legislation, put off from June 20.{1} Starke sets out, for study, a narrow amendment of the Compensation Law at 700–800 million marks, held unsatisfactory, or one at 1.3–1.5 billion meeting the German persecutees' chief wishes, with a fund of about 1 billion for hardships and some 3,000 marks each for the post-fifty-three, those who left the East after Oct. 1, 1953. Restitution quotas would rise from 50 to 75 percent (enough for the Claims Conference) or 100 percent (1 billion, the German persecutees' wish), with a hardship fund of about 400 million. The Cabinet approves the plan in principle.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 224, 1012–13 n.14. [[w.akten-zur-auswartigen-politik]], no. 365, 1563–64. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kabinettsprotokolle 1962, 313–16 (cited there). Names: Starke. Check: the place.'
+    src:
+      c: 6f606f07
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 224, 1012–13 n.14: 1'
+        - 'w.akten-zur-auswartigen-politik no. 365, 1563–64: 2'
+    tags: [name:heinz-starke]
   - id: cal.1962-06-27.hungary
     when: June 27
     date: '1962-06-27'
@@ -13059,7 +13709,7 @@ entries:
     place: washington
     thread: trade
     c: House passes the trade bill, [298–125](https://voteview.com/rollcall/RH0870166).{1}
-    n: '[[w.ball-past-has-another-pattern]], 198; [[w.albert-little-giant-1990]], 267–68 (the trade expansion bill: Albert''s "key vote, 253 to 171," not the passage count of 298–125 or the day; the bill law by the end of 1962, p. 271). The House sat from noon to 6:06 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=2), [D340](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=338). [[w.akten-zur-auswartigen-politik]], no. 358, 1541 n.7 (the editors date the House''s approval Sept. 13, a slip: the House passed the bill June 28, the Senate Sept. 19). To check: "Kennedy Backed on Wider Powers in Foreign Trade," *New York Times*, International Edition, Sept. 14, 1962, 1. See [[cal.1962-01-25.trade]]. Names: Mills.'
+    n: '[[w.ball-past-has-another-pattern]], 198; [[w.albert-little-giant-1990]], 267–68 (the trade expansion bill: Albert''s "key vote, 253 to 171," not the passage count of 298–125 or the day; the bill law by the end of 1962, p. 271). The House sat from noon to 6:06 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=2), [D340](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=338). [[w.akten-zur-auswartigen-politik]], no. 358, 1541 n.7, and no. 374, 1622 n.5 (the editors date the House''s approval Sept. 13, a slip: the House passed the bill June 28, the Senate Sept. 19). To check: "Kennedy Backed on Wider Powers in Foreign Trade," *New York Times*, International Edition, Sept. 14, 1962, 1. See [[cal.1962-01-25.trade]]. Names: Mills.'
     src:
       c: 2be27aa8
       rows:
@@ -13186,10 +13836,10 @@ entries:
     also: [korea, china-foreign]
     follows:
       - cal.1962-06-28.china-leadership
-    c: Zhou Enlai receives "Piao Jinzhe" 朴金哲, head of the Korean Supreme People's Assembly delegation, and "Han Yizhu" 韩益洙, Korea's Ambassador, on the China–Korea border question.{1} Kang Sheng, Peng Zhen and Chen Yi are with Zhou at the reception and dinner.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 487 (June 28, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 28, 1962; 下午5时, 中南海西花厅, 接见并宴请); [[w.chen-yi-nianpu]], 922 (June 28, 1962, afternoon; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 28, 1962, afternoon; Peng Zhen accompanies Zhou Enlai in meeting and giving a banquet for all the members of the Korean delegation); [[w.kang-sheng-nianpu]], 303. Made public: 1993. The order: after [[cal.1962-06-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 487, its order on the page). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Zhou Enlai, Piao Jinzhe, Han Yizhu, Kang Sheng. Check: the Latin forms of "Piao Jinzhe" 朴金哲 and "Han Yizhu" 韩益洙.'
+    c: Zhou Enlai receives Pak Kum-chol 朴金哲, head of the Korean Supreme People's Assembly delegation, and Han Ik-su 韩益洙, Korea's Ambassador, on the China–Korea border question.{1} Kang Sheng, Peng Zhen and Chen Yi are with Zhou at the reception and dinner.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 487 (June 28, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 28, 1962; 下午5时, 中南海西花厅, 接见并宴请); [[w.chen-yi-nianpu]], 922 (June 28, 1962, afternoon; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 28, 1962, afternoon; Peng Zhen accompanies Zhou Enlai in meeting and giving a banquet for all the members of the Korean delegation); [[w.kang-sheng-nianpu]], 303. Made public: 1993. The order: after [[cal.1962-06-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 487, its order on the page). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Japanese Wikipedia reads 韩益洙 as Han Ik-su. Names: Zhou Enlai, Pak Kum-chol, Han Ik-su, Kang Sheng.'
     src:
-      c: a7afb889
+      c: 180d4511
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 487: ?'
         - 'w.zhou-enlai-waijiao-huodong 331: 1'
@@ -13359,14 +14009,15 @@ entries:
     date: '1962-06-28'
     thread: austria
     also: [soviet-union]
-    c: Gorbach, Austria's chancellor, and Kreisky in the Soviet Union.{1} They have several talks with Khrushchev and Gromyko.{2}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1269 n.3. [[w.ddf-1962]], I, no. 195, 667 n.1 and 673 n.3. [[w.ddf-1962]], II, no. 2, 3 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-04.berlin-and-vienna-2]]. Names: Gorbach, Kreisky.'
+    c: Gorbach, Austria's chancellor, and Kreisky in the Soviet Union.{1} They have several talks with Khrushchev and Gromyko.{2} Gorbach tells Khrushchev that Austria's independence depends on its standard of living and so on exports, and that with 55% of its trade going to the Common Market the USSR should trust its ties with it to conform strictly to its obligations; Khrushchev acknowledges Austria's need to trade, advises him to "get your friends in the West to understand your position," and commits to no approval.{3}
+    n: '[FRUS 1961–63, XVI, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v16/d176). [[w.akten-zur-auswartigen-politik]], no. 284, 1269 n.3. [[w.ddf-1962]], I, no. 195, 667 n.1 and 673 n.3. [[w.ddf-1962]], II, no. 2, 3 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-04.berlin-and-vienna-2]]. Names: Gorbach, Kreisky.'
     src:
-      c: cae7569f
+      c: f05bc2f0
       rows:
         - 'w.akten-zur-auswartigen-politik no. 284, 1269 n.3: 1'
         - 'w.ddf-1962 I, no. 195, 667 n.1 and 673 n.3: 1'
         - 'w.ddf-1962 II, no. 2, 3 n.2: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d176: 3'
     tags: [name:alfons-gorbach, name:kreisky-bruno, polity:at, polity:ussr, a:polity:at, a:polity:ussr, name:khrushchev-nikita-s, name:gromyko-andrei]
   - id: cal.1962-06-28.africa
     when: June 28
@@ -13470,15 +14121,32 @@ entries:
     c: At the EEC farm ministers' council Pisani proposes an early ad hoc political conference with the chief farm exporting and importing and the developing countries on food aid, price stabilization to raise farm prices, and a tie with the British entry talks; the other members, not opposed, agree the world questions must not be a condition of British entry.
     n: '[[w.akten-zur-auswartigen-politik]], no. 311, 1379 n.6 (from the Federal Food Ministry''s summary record, B 20–200, Bd. 666). Names: Pisani.'
     tags: [name:edgard-pisani, a:polity:uk]
+  - id: cal.1962-06-28.ethiopia
+    when: June 28
+    date: '1962-06-28'
+    place: addis-ababa
+    thread: ethiopia
+    also: [west-germany]
+    c: 'Ethiopia''s foreign ministry informs the German Ambassador, Stolzmann, of an imperial order: the government is ready to return seized German property so far as it is land, to discuss how with the embassy, and to sign an agreement on it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 328, 1438 n.8. The note verbale was of June 28; Stolzmann forwarded it on June 29. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Stolzmann, report no. 662, June 29, 1962 (B 86 (Referat V 7), Bd. 584, cited by [[w.akten-zur-auswartigen-politik]], no. 328, 1438 n.8). Names: Stolzmann.'
+    tags: [name:paulus-von-stolzmann, a:polity:et]
+  - id: cal.1962-06-28.trade-2
+    when: June 28–30
+    date: '1962-06-28'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: The Senate rejects the first conference report, extending the Export Control Act one year unamended, June 28; a second, with the bill enacted, passes the Senate June 29 and the House June 30.
+    n: '[FRUS 1961–63, IX, doc. 312](https://history.state.gov/historicaldocuments/frus1961-63v09/d312) (n.5). To check: H. Rept. 1949 and 1955, 87th Cong. (cited by FRUS 1961–63, IX, doc. 312 n.5).'
   - id: cal.1962-06-29.latin-america
     when: June 29–July 1
     date: '1962-06-29'
     place: mexico-city
     thread: latin-america-mexico
-    c: Kennedy in Mexico City.{1} He and López Mateos instruct that the Chamizal dispute be settled, giving effect to the 1911 award as nearly as practical.{2} On June 30 they state their determination, on the basis of scientific studies, to reach a permanent solution to the salinity of the Colorado River at the earliest possible time, so that the problem does not recur after October 1963.{3}
-    n: 'Joint Statement Following Discussions With the President of Mexico at Palm Springs, [1963–64 Pub. Papers 308](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392) (Feb. 22, 1964), quoting the communiqué. [FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.ddf-1962]], I, no. 172, 564 n.3 (the visit). [[w.cq-weekly-report]], Dec. 20, 1963, 2210. [[w.hsca-final-report]], 27. See [[cal.1961-03-13.latin-america]]. Names: López Mateos.'
+    c: Kennedy in Mexico City.{1} He and López Mateos instruct that the Chamizal dispute be settled, giving effect to the 1911 award as nearly as practical.{2} On June 30 they state their determination, on the basis of scientific studies, to reach a permanent solution to the salinity of the Colorado River at the earliest possible time, so that the problem does not recur after October 1963.{3} The communiqué, June 30, affirms non-intervention, continental or extra-continental, and self-determination; López Mateos in the talks says Castro is in trouble and his regime will fall of its own weight, and Kennedy sets out the American view.{4}
+    n: 'Memorandum from Edward G. Lansdale to the Special Group (Augmented), "Progress, Operation Mongoose" (July 5, 1962), [FRUS 1961–63, X, doc. 351](https://history.state.gov/historicaldocuments/frus1961-63v10/d351). Joint Statement Following Discussions With the President of Mexico at Palm Springs, [1963–64 Pub. Papers 308](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392) (Feb. 22, 1964), quoting the communiqué. [FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.ddf-1962]], I, no. 172, 564 n.3 (the visit). [[w.cq-weekly-report]], Dec. 20, 1963, 2210. [[w.hsca-final-report]], 27. See [[cal.1961-03-13.latin-america]]. Names: López Mateos.'
     src:
-      c: 6b6ca0b4
+      c: 865a011f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206: 2'
@@ -13486,6 +14154,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392: 3'
         - 'w.cq-weekly-report Dec. 20, 1963, 2210: 1, 2, 3'
         - 'w.hsca-final-report 27: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d351: 4'
     tags: [name:kennedy-john-f, name:lopez-mateos-adolfo, a:place:mexico-city, a:place:colorado-river]
     short: Kennedy in Mexico City
   - id: cal.1962-06-29.economy
@@ -13574,7 +14243,7 @@ entries:
     thread: china-zhou-foreign
     also: [korea, china-foreign]
     c: Peking, the Great Hall of the People. Zhou Enlai attends the farewell banquet given by Pak Kŭm-ch'ŏl, head of the DPRK Supreme People's Assembly delegation.{1} Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping and Kang Sheng are there.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 331 (June 29, 1962; 晚上); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 29, 1962, evening; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the farewell banquet given by "Piao Jinzhe"); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 29, 1962; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the farewell banquet of "Piao Jinzhe" 朴金哲, head of the Supreme People''s Assembly delegation, and speaks: Korea''s internal affairs admit no foreign interference; the aggressor troops of American imperialism have no ground to stay in South Korea); [[w.kang-sheng-nianpu]], 303. Made public: [[w.zhou-enlai-waijiao-huodong]], 331 (1993; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Zhou Enlai, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 331 (June 29, 1962; 晚上); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 29, 1962, evening; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the farewell banquet given by Pak Kum-chol); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 29, 1962; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the farewell banquet of Pak Kum-chol 朴金哲, head of the Supreme People''s Assembly delegation, and speaks: Korea''s internal affairs admit no foreign interference; the aggressor troops of American imperialism have no ground to stay in South Korea); [[w.kang-sheng-nianpu]], 303. Made public: [[w.zhou-enlai-waijiao-huodong]], 331 (1993; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Zhou Enlai, Kang Sheng.'
     src:
       c: bb0c8670
       rows:
@@ -13814,6 +14483,41 @@ entries:
     thread: health
     c: Senate Appropriations reports the fiscal 1963 Labor and Health, Education and Welfare appropriation.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2134.'
+  - id: cal.1962-06-29.romania
+    when: June 29
+    date: '1962-06-29'
+    place: bonn
+    thread: romania
+    also: [west-germany]
+    c: Carstens notes that the Foreign Office is open to buying out Romanian Germans who are in prison, but that in its view a large-scale buyout of the German group can hardly be done.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 467, 2006 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 319 (Büro Staatssekretär) (cited there). Names: Carstens.'
+    tags: [name:carstens-karl, a:polity:ro]
+  - id: cal.1962-06-29.india
+    when: June 29
+    date: '1962-06-29'
+    place: london
+    thread: india
+    also: [britain]
+    c: 'Macmillan to Kennedy, after Sandys''s return from India: Nehru might be thinking of dropping the idea of buying fighters of any kind, though he may not have the last word; an American–British proposal to India should still be coordinated.'
+    n: 'Telegram no. 91 from the Department of State to the Embassy in the United Kingdom (July 5, 1962), transmitting Macmillan''s message of July 3, [FRUS 1961–63, XIX, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v19/d151) (n.1). Made public: FRUS 1961–63, XIX (1996). To check: Telegram 7062 to London, June 30, 1962, Department of State, S/S Files: Lot 66 D 204 (cited by FRUS 1961–63, XIX, doc. 151 n.1). Names: Macmillan, Kennedy, Sandys, Nehru.'
+    tags: [name:macmillan-harold, name:kennedy-john-f, name:sandys-duncan-e, name:nehru-jawaharlal, a:polity:in]
+  - id: cal.1962-06-29.philippines
+    when: June 29
+    date: '1962-06-29'
+    place: manila
+    thread: philippines
+    c: Pelaez, back in Manila, tells a press conference of his appreciation for American support of the war damage bill, as in a speech to the Phil-American Chamber of Commerce in New York on the way to Washington and in speeches since. Macapagal leaves on a trip the same day, leaving little chance to report on the visit.
+    n: '[FRUS 1961–63, XXIII, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v23/d374) (similar statements in later speeches; the press reports the support). To check: the memorandum on the New York speech attached to Stevenson''s letter (not printed; cited by FRUS 1961–63, XXIII, doc. 374 n.4). Names: Pelaez, Macapagal.'
+    tags: [name:pelaez-emmanuel, name:macapagal-diosdado, a:place:manila, a:place:new-york-city, a:place:washington]
+  - id: cal.1962-06-29.vietnam
+    when: June 29
+    date: '1962-06-29'
+    place: saigon
+    thread: vietnam
+    also: [laos]
+    c: MACV reports probably 800–1,000 Communists infiltrated in May and another 800 in the first three weeks of June, against 500–1,000 a month from June to November 1961 and 100–200 from December 1961 through April 1962; a significant rise since early May, which the Lao coalition might lead Hanoi to step up.
+    n: '[FRUS 1961–63, II, doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v02/d243) (MACV’s assessment). Made public: FRUS 1961–63, II (1990). To check: MACV report of June 29, 1962 (not further identified; cited by FRUS 1961–63, II, doc. 243 n.2).'
+    tags: [a:place:hanoi, a:polity:la]
   - id: cal.1962-06-30.state-and-city-finance-us
     when: June 30
     date: '1962-06-30'
@@ -13906,14 +14610,15 @@ entries:
     date: 1962-06
     place: nyc
     thread: crime-and-hijacking
-    c: Brooklyn.{1} Justice Vincent Keogh, Kahaner and Corallo, on trial since May 14, found guilty by a jury of nine men and three women. Two years each; Moore and Erdman, witnesses for the government, not tried with them.{2}
-    n: '[[w.guthman-we-band-of-brothers]], 151; [[w.robert-kennedy-in-his]], 426 n.34 (the editors: convicted in June 1962). See [[cal.1961-12-07.crime-and-hijacking]]. Check: the day of the verdict, and the court''s record.'
+    c: 'Brooklyn.{1} Justice Vincent Keogh, Kahaner and Corallo, on trial since May 14, found guilty by a jury of nine men and three women. Two years each; Moore and Erdman, witnesses for the government, not tried with them.{2} Hundley: "a very painful case for Bob Kennedy," and they were closer after it. Later someone at the Democratic National Committee tells Walter Sheridan he cannot believe the case couldn''t have been fixed; Sheridan: "Of course we could have, but that''s the difference [between] you and us."{3}'
+    n: '[[w.guthman-we-band-of-brothers]], 151; [[w.robert-kennedy-in-his]], 426 n.34 (the editors: convicted in June 1962); [[w.schlesinger-robert-kennedy-and-his]], 383. See [[cal.1961-12-07.crime-and-hijacking]]. Check: the day of the verdict, and the court''s record. Names: Hundley, Sheridan, Robert Kennedy.'
     src:
-      c: d6d9c996
+      c: df8fe0a1
       rows:
         - 'w.guthman-we-band-of-brothers 151: 1, 2'
         - 'w.robert-kennedy-in-his 426 n.34: 1'
-    tags: [a:place:brooklyn]
+        - 'w.schlesinger-robert-kennedy-and-his 383: 3'
+    tags: [a:place:brooklyn, name:william-g-hundley, name:sheridan-walter, name:kennedy-robert-f]
   - id: cal.1962-06.civil-rights-the-executive
     when: June
     date: 1962-06
@@ -14495,14 +15200,14 @@ entries:
     date: '1962-06-30'
     place: peking
     thread: china-foreign
-    c: Peking Station 北京车站. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees off "Piao Jinzhe"'s 朴金喆 Korean Supreme People's Assembly's delegation, and speaks at the farewell.{1} Kang Sheng too.{2}
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 203–04; [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 203–04). Made public: [[w.peng-zhen-nianpu-1902]], IV, 203–04 (2012; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking Station 北京车站. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees off Pak Kum-chol's 朴金喆 Korean Supreme People's Assembly's delegation, and speaks at the farewell.{1} Kang Sheng too.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 203–04; [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 203–04). Made public: [[w.peng-zhen-nianpu-1902]], IV, 203–04 (2012; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-6]]. Korean Wikipedia gives 朴金哲 as 박금철 (Pak Kum-chol). Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng, Pak Kum-chol.'
     src:
-      c: '84917270'
+      c: 5fa268bf
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 203–04: 1'
         - 'w.kang-sheng-nianpu 303: 2'
-    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, name:pak-kum-chol]
     time_range:
       - 1962-06-29T22:00Z
       - 1962-06-30T04:00Z
@@ -14677,9 +15382,17 @@ entries:
     date: 1962-06
     place: st-louis
     thread: press
-    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.
-    n: '[[w.buchanan-greatest-comeback]], 24. Names: Buchanan.'
-    tags: [name:buchanan-patrick-j, a:place:columbia]
+    also: [conservative-movement]
+    c: Buchanan, by his account, arrives at the *St. Louis Globe-Democrat* from the Columbia Journalism School. By August he is on its editorial page.{1} Soon *Human Events* and Loeb's Manchester *Union Leader* reprint his editorials.{2} He spends three years writing on city, county and State issues and Kennedy's and Johnson's domestic policies, his main interest the Cold War.{3}
+    n: '[[w.buchanan-greatest-comeback]], 24; [[w.buchanan-greatest-comeback]], 196; [[w.buchanan-greatest-comeback]], 188. Names: Buchanan, Loeb.'
+    src:
+      c: d4f650ae
+      rows:
+        - 'w.buchanan-greatest-comeback 24: 1'
+        - 'w.buchanan-greatest-comeback 196: 2'
+        - 'w.buchanan-greatest-comeback 188: 3'
+    tags: [name:buchanan-patrick-j, a:place:columbia, name:william-loeb, ok:fields-place]
+    aliases: [cal.1962.press-and-broadcasting-4]
   - id: cal.1962-06.soviet-union
     when: June
     date: 1962-06
@@ -14693,8 +15406,13 @@ entries:
     date: 1962-06
     place: novocherkassk
     thread: soviet-union-leadership
-    c: Kozlov and Mikoyan having directed the authorities at Novocherkassk, about 23 people are killed when troops fire on the demonstrators; courts convict 93, and seven workers among them are shot. Unrest reaches other towns too.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1102 n.1 (the editors, citing *Istoricheskii arkhiv* (1993), no. 1, 110–34, and no. 4, 143–77). Made public: [[w.prezidium-tsk-kpss-1954]], I, 1102 (2003). See [[cal.1962-06-01.soviet-union]]. Check: the days of the sentences. Names: Kozlov, Mikoyan.'
+    c: Kozlov and Mikoyan having directed the authorities at Novocherkassk, about 23 people are killed when troops fire on the demonstrators; courts convict 93, and seven workers among them are shot. Unrest reaches other towns too.{1} Eighty-seven are wounded and three more die later, two women and a schoolboy among the dead; the authorities repave the street and bury the victims secretly in five cemeteries. Of 116 arrested, fourteen get a show trial; seven, a woman among them, are sentenced to death.{2}
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1102 n.1 (the editors, citing *Istoricheskii arkhiv* (1993), no. 1, 110–34, and no. 4, 143–77); [[w.taubman-khrushchev]], 521–22. Made public: [[w.prezidium-tsk-kpss-1954]], I, 1102 (2003). Check: [[w.taubman-khrushchev]], 522, has fourteen tried of 116 arrested, against 93 convicted here. See [[cal.1962-06-01.soviet-union]]. Check: the days of the sentences. Names: Kozlov, Mikoyan.'
+    src:
+      c: 2352d66a
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1102 n.1: ?'
+        - 'w.taubman-khrushchev 521–22: 1, 2'
     tags: [name:kozlov-frol-r, name:mikoyan-anastas, a:place:novocherkassk]
   - id: cal.1962-06.congo
     when: June
@@ -14823,6 +15541,11 @@ entries:
     also: [soviet-union]
     c: Yuri Nosenko, a KGB officer, first contacts the U.S. government.
     n: '[[w.hsca-final-report]], 101. Made public: [[w.hsca-final-report]] (1979). Names: Nosenko.'
+    src:
+      c: e564d7a2
+      rows:
+        - 'w.hsca-final-report 101: all'
+        - 'via w.hsca-final-report 102 n.32: all'
     tags: [name:yuri-nosenko]
   - id: cal.1962-06.assassination
     when: June
@@ -14867,28 +15590,32 @@ entries:
     when: June
     date: 1962-06
     thread: assassination
-    c: Lee Harvey Oswald returns from the Soviet Union; he lives in Fort Worth and Dallas until April 1963.{1} The Oswalds reach Fort Worth June 14 with a baby daughter and come to know Russian speakers in Dallas and Fort Worth.{2} He returns on June 13; on June 14 the Oswalds fly from New York to Dallas, stopping at Atlanta.{3}
+    c: Lee Harvey Oswald returns from the Soviet Union; he lives in Fort Worth and Dallas until April 1963.{1} The Oswalds reach Fort Worth June 14 with a baby daughter and come to know Russian speakers in Dallas and Fort Worth.{2} He returns on June 13;{4} on June 14 the Oswalds fly from New York to Dallas, stopping at Atlanta.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 52; [[w.hsca-final-report]], 210, 215. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 402–04, 713–25, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald.'
     src:
       c: 49887dfa
       rows:
         - 'w.hsca-final-report 140: 1'
         - 'w.hsca-final-report 52: 2'
-        - 'w.hsca-final-report 210, 215: 3'
+        - 'w.hsca-final-report 210, 215: 4, 5'
+        - 'via w.hsca-final-report 215 n.147: 5'
     tags: [name:oswald-lee-harvey, state:tx, ok:fields-place, a:polity:ussr, a:place:fort-worth, a:place:new-york-city, a:place:atlanta]
   - id: cal.1962-06.cuba-3
     when: June
     date: 1962-06
     thread: cuba
     c: Case Officer 1 joins the AM/LASH operation with the assignment that AM/LASH "stay in place and report to us."
-    n: '[[w.sen-church-alleged-assassination-plots]], 86 (Case Officer 1, testimony, Aug. 11, 1975, 38). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1961.cuba-5]].'
+    n: '[[w.sen-church-alleged-assassination-plots]], 86. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Case Officer 1, testimony, Aug. 11, 1975, 38 (cited by [[w.sen-church-alleged-assassination-plots]], 86). See [[cal.1961.cuba-5]].'
     tags: [a:polity:cu]
   - id: cal.1962-06.cuba-4
     when: June or July
     date: 1962-06
     thread: cuba
     c: By a CIA official's testimony of 1975, Robert Kennedy has the official meet Cubans who want weapons, money and supplies to start an insurrection, rejects the verdict that they lack a plan, and orders the official to Guantanamo to work on the group; told the CIA had agreed not to work from there, Robert Kennedy says, "we will see about that." Harvey says it will be taken care of.
-    n: '[[w.sen-church-alleged-assassination-plots]], 150 n. (Official, testimony, Sept. 18, 1975, 28–35; the official had no further contact). Made public: the Church Committee''s interim report, Nov. 20, 1975. Names: Robert Kennedy, Harvey. Check: the month: "June or July 1962."'
+    n: '[[w.sen-church-alleged-assassination-plots]], 150 n. The official had no further contact. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Official, testimony, Sept. 18, 1975, 28–35 (cited by [[w.sen-church-alleged-assassination-plots]], 150 n.). Names: Robert Kennedy, Harvey. Check: the month: "June or July 1962."'
     tags: [name:kennedy-robert-f, name:harvey-william-k, a:polity:cu]
   - id: cal.1962-06.trade
     when: June, late
@@ -14899,6 +15626,71 @@ entries:
     also: [transition-and-staff]
     c: The interdepartmental committee on foreign economic policy, meeting regularly until late June, recesses, expecting to resume in the fall; it stays inactive six months.
     n: '[FRUS 1961–63, IX, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v09/d5) (the editorial note). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-07-31.trade]]. Check: the place.'
+  - id: cal.1962-06.soviet-union-2
+    when: June
+    date: 1962-06
+    thread: soviet-union
+    c: 'The price rise, which follows higher factory output norms, goes into effect June 1: handwritten leaflets and posters against it appear, calls for strikes sound in Moscow, Kiev, Leningrad, Donetsk and Chelyabinsk, and disorders break out elsewhere.'
+    n: '[[w.taubman-khrushchev]], 519. Made public: [[w.taubman-khrushchev]], 519 (2003). To check: Volkogonov, *Sem'' vozhdey*, 386–87; V. Semichastny''s memorandum of June 12, 1962, RGANI (cited by [[w.taubman-khrushchev]], 519 n.43).'
+    tags: [ok:fields-place, a:place:moscow, a:place:kiev, a:place:leningrad]
+  - id: cal.1962-06.soviet-union-3
+    when: June
+    date: 1962-06
+    place: moscow
+    thread: soviet-union
+    c: Khrushchev is "bursting" to go to Novocherkassk to calm things, by Adzhubei's account, and is barely dissuaded. He sends Mikoyan and Kozlov, brushing aside Mikoyan's objection that one man should be in charge, with Kirilenko, Shelepin and Polyansky, Leonid Ilyichev and the deputy KGB chief Pyotr Ivashutin.
+    n: '[[w.taubman-khrushchev]], 521. Made public: [[w.taubman-khrushchev]], 521 (2003). To check: Adzhubei, *Krusheniye illyuzy*, 285; Mikoyan, *Tak bylo*, 610 (cited by [[w.taubman-khrushchev]], 521 nn.53–54). Names: Khrushchev, Mikoyan, Kozlov, Kirilenko, Shelepin, Polyansky, Ilyichev, Ivashutin.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kozlov-frol-r, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:polyansky-dmitri-s, name:ilyichev, name:ivashutin, ok:fields-at, a:place:novocherkassk]
+  - id: cal.1962-06.soviet-union-5
+    when: June
+    date: 1962-06
+    thread: soviet-union
+    c: 'Khrushchev takes the bloodshed harder than Kozlov: he tells him force was correct since millions had died for the Soviet cause, blames workers who "kicked up a row", local idiots and Presidium colleagues at Novocherkassk, and orders no serious analysis. Sergei says it "tormented Father to the end of his days", probably why he did not write of it in his memoirs.'
+    n: '[[w.taubman-khrushchev]], 522. Made public: [[w.taubman-khrushchev]], 522 (2003). To check: Makarevsky''s account to Taubman; [[w.khrushchev-nikita-khrushchev-and-the]], 501; Adzhubei, *Krusheniye illyuzy*, 285–86 (cited by [[w.taubman-khrushchev]], 522 n.62). Names: Khrushchev, Sergei Khrushchev, Kozlov.'
+    tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:kozlov-frol-r, ok:fields-place, a:place:novocherkassk]
+  - id: cal.1962-06.soviet-union-agriculture
+    when: June, late
+    date: 1962-06
+    at: before 1962-06-21
+    thread: soviet-union-agriculture
+    also: [soviet-union]
+    c: Back once more in Kalinovka, Khrushchev complains that the peasants still gather hay with pitchforks and loll by a sleepy-eyed horse, as in his childhood.
+    n: '[[w.taubman-khrushchev]], 523. Made public: [[w.taubman-khrushchev]], 523 (2003). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1962-06.cuba-5
+    when: June
+    date: 1962-06
+    place: sierra-maestra
+    thread: cuba
+    c: 'After the Russians leave Havana, Castro, in battle fatigues and with a rifle, departs with great fanfare for a week in the Sierra Maestra: "Once more, I have raised the banner of rebellion!"'
+    n: '[[w.beschloss-crisis-years]], 391. To check: Fidel Castro, in *Le Monde*, Mar. 22, 1963, and Szulc, 576–81, and *New Republic*, Dec. 14, 1963 (cited by [[w.beschloss-crisis-years]], 391). Names: Castro. Check: the dates of the week.'
+    tags: [name:castro-fidel, ok:fields-at, a:place:havana, a:place:sierra-maestra, a:polity:ussr]
+  - id: cal.1962-06.white-house
+    when: June
+    date: 1962-06
+    place: washington
+    thread: white-house
+    also: [intelligence]
+    c: Johnson asks J. Edgar Hoover, his old friend and neighbor, to send agents to interview a Pecos, Texas, editor and the editor of *Farm and Ranch*, who are investigating his relations with Billie Sol Estes. Hoover promises to "get started on it right away," but refuses the same for a Florida congressman calling for Johnson's impeachment.
+    n: '[[w.beschloss-crisis-years]], 556 n.†. To check: C. D. DeLoach to Mohr, June 28, 1962, FBI (cited by [[w.beschloss-crisis-years]], 556 n.†); Hoover to Al Rosen, July 3, 1962, FBI (cited by [[w.beschloss-crisis-years]], 556 n.†). Names: Johnson, Hoover, Estes. Check: the day.'
+    tags: [name:johnson-lyndon-b, name:hoover-j-edgar, name:billie-sol-estes, a:place:texas, a:place:florida]
+  - id: cal.1962.elections-1962-12
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    c: Senator Kuchel (R), named to Nixon's seat by Governor Warren, refuses to endorse Nixon for governor.
+    n: '[[w.buchanan-greatest-comeback]], 12, 147. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Kuchel, Nixon. Check: the day.'
+    tags: [name:kuchel-thomas-h, name:nixon-richard-m]
+  - id: cal.1962.elections-1962-13
+    when: June, after the 5th
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    also: [california]
+    c: 'Governor Brown: Nixon wants to "double-park in Sacramento" before running again for President.'
+    n: '[[w.buchanan-greatest-comeback]], 12. Check: the day; the page puts it after the June primary, and it may be later in the campaign. Names: Brown, Nixon. Check: the day.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, ok:fields-place, a:place:sacramento]
   - id: cal.1962-06-30.burundi
     when: June 30
     date: '1962-06-30'
@@ -14918,3 +15710,74 @@ entries:
     c: Mali tells the French financial authorities that it has decided not to ratify the May accord and to create its own currency on July 1, alone of the seven signatories.
     n: '[[w.ddf-1962]], II, no. 31, 99 n.2. Made public: [[w.ddf-1962]] (1999). Check: the place.'
     tags: [a:polity:ml, a:polity:fr]
+  - id: cal.1962-06.vietnam-3
+    when: June
+    date: 1962-06
+    place: saigon
+    thread: vietnam
+    c: Diệm and Nhu tell McCone that Hanoi aims to cut off the South's four northern provinces, and so they keep large forces there.
+    n: '[FRUS 1964–68, II, doc. 165](https://history.state.gov/historicaldocuments/frus1964-68v02/d165). As McCone recalls it to Johnson in February 1965. Made public: FRUS 1964–68, II (1996). See [[cal.1965-02-25.vietnam-3]]. Names: Ngô Đình Diệm, Ngô Đình Nhu, McCone.'
+    tags: [name:ngo-dinh-diem, name:ngo-dinh-nhu, name:mccone-john-a, ok:fields-at, ok:fields-place, a:place:hanoi]
+  - id: cal.1962-06-30.latin-america-mexico
+    when: June 30
+    date: '1962-06-30'
+    time: 1962-07-01T05:05Z
+    place: mexico-city
+    thread: latin-america-mexico
+    also: [cuba]
+    c: 'Mexico City, 11:05 p.m. Kennedy, López Mateos and Tello, with Mann, Carrillo Flores, Martin and Mansfield, settle the communiqué''s salinity language. López Mateos fears the trouble returns after October 1963, the 1964 election year; Kennedy will try to prevent it. Chamizal: experts to keep drawing a line; Washington to agree the original award was just, Mexico to take other land for the parcels built on; López Mateos agrees.'
+    n: 'Memorandum of conversation, Kennedy, López Mateos and Tello (June 30, 1962), [FRUS 1961–63, X–XII, microfiche supp., doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d196). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). Names: Kennedy, López Mateos, Tello, Mann, Carrillo Flores, Martin, Mansfield.'
+    tags: [name:kennedy-john-f, name:lopez-mateos-adolfo, name:tello-manuel, name:mann-thomas-c, name:carrillo-flores-antonio, name:martin-edwin-m, name:mansfield-mike, a:place:mexico-city, a:place:washington, a:polity:mx]
+    time_zone: America/Mexico_City
+  - id: cal.1962-06-30.latin-america-mexico-2
+    when: June 30
+    date: '1962-06-30'
+    place: mexico-city
+    thread: latin-america-mexico
+    also: [cuba]
+    part_of: cal.1962-06-30.latin-america-mexico
+    c: 'Then, after a gap in the record: no support for action unrelated to the UN''s, or tied to Belgrade positions; defend the Alliance for Progress and LAFTA; lower trade barriers, the Common Market''s in mind. López Mateos assures that whatever doubts Cuba has raised, in a conflict Mexico would guard the U.S. rear with its 35 million; Kennedy: the United States would defend Mexico''s flanks. Kennedy had asked Tello where Mexico might be in the wrong; the answer is omitted.'
+    n: 'Memorandum of conversation, Kennedy, López Mateos and Tello (June 30, 1962), [FRUS 1961–63, X–XII, microfiche supp., doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d196) (who holds the five points not said). Made public: FRUS 1961–63, X–XII, microfiche supp. (1998). Names: López Mateos, Kennedy. Check: whose the five points are.'
+    tags: [name:lopez-mateos-adolfo, name:kennedy-john-f, a:place:belgrade, a:polity:cu, a:polity:mx, a:polity:us]
+  - id: cal.1962-06-30.pakistan
+    when: June 30
+    date: '1962-06-30'
+    place: washington
+    thread: pakistan
+    c: State sends McConaughy general guidelines for talks with Ayub and Mohammed Ali.
+    n: '[FRUS 1961–63, XIX, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v19/d153) (n.1). Made public: FRUS 1961–63, XIX (1996). To check: State, telegram 2807 to Karachi, June 30, 1962, Central Files, 690D.91/6-3062 (cited by FRUS 1961–63, XIX, doc. 153 n.1). Names: McConaughy, Ayub, Mohammed Ali.'
+    tags: [name:mcconaughy-walter-p-jr, name:ayub-khan-mohammad, name:mohammed-ali-bogra, polity:us]
+  - id: cal.1962-06.press
+    when: June, late
+    date: 1962-06
+    at: after 1962-06-20
+    thread: press
+    c: 'Henry J. Taylor''s column in the *Washington News* gives a false account of a telephone talk with Schlesinger and charges a breach of policy in paid articles. Kennedy to Schlesinger: "Don''t worry about it. Everyone knows that Henry Taylor is a jerk."'
+    n: '[[w.schlesinger-journals]], 158–60. Check: the day. Names: Kennedy, Henry J. Taylor, Schlesinger.'
+    tags: [name:kennedy-john-f, name:taylor-henry-j, name:schlesinger-arthur-m-jr]
+  - id: cal.1962-06.intelligence
+    when: June
+    date: 1962-06
+    place: washington
+    thread: intelligence
+    also: [robert-kennedy, congress]
+    follows:
+      - cal.1961-04-14.intelligence
+    c: The FBI reopens the sugar inquiry on learning that representatives of the same foreign country may again be influencing Congress on an amendment to the sugar quota law.{1} The reopened inquiry runs three months.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 64; [[w.sen-church-final-report-book-ii]], 227 & n.8; [[w.sen-church-final-report-book-iii]], 330. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI letterhead memoranda, June 15, 18 and 19, 1962 (cited by [[w.sen-church-final-report-book-ii]], 64 n.260). Check: the country, not named.'
+    src:
+      c: 5ab1df6b
+      rows:
+        - 'w.sen-church-final-report-book-ii 64: 1, 2'
+        - 'w.sen-church-final-report-book-ii 227 & n.8: 1, 2'
+        - 'via w.sen-church-final-report-book-ii 64 n.260: 1'
+        - 'w.sen-church-final-report-book-iii 330: 1, 2'
+  - id: cal.1962-06.intelligence-2
+    when: June
+    date: 1962-06
+    place: washington
+    thread: intelligence
+    also: [sugar, robert-kennedy]
+    c: For each new wiretap in the sugar inquiry, the FBI suspends intelligence coverage of some other establishment, so as not to raise the total of technical installations in operation.
+    n: '[[w.sen-church-final-report-book-iii]], 301. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. R. Wannall to W. C. Sullivan, June 25, 1962, quoting a memorandum of June 21 (cited by [[w.sen-church-final-report-book-iii]], 301 n.94). Names: Wannall, Sullivan. Check: the place.'
+    tags: [name:w-raymond-wannall, name:sullivan-william-c]

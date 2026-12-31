@@ -62,7 +62,7 @@ entries:
     cut_from:
       '5': '4'
       '6': '4'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2102. [[w.witcover-resurrection-of-richard-nixon]], 325–26; [[w.buchanan-greatest-comeback]], 309, 311 (training the South Vietnamese; American troops to be phased out); [[w.ambrose-nixon]], vol. 2, 167–68. Check: Ambrose, vol. 2, 167, has Nixon send the planks to the platform panel on Aug. 3. Names: Nixon, Klein.'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2102. [[w.witcover-resurrection-of-richard-nixon]], 325–26; [[w.buchanan-greatest-comeback]], 309, 311 (training the South Vietnamese; American troops to be phased out); [[w.ambrose-nixon]], vol. 2, 167–68. [[w.black-richard-m-nixon]], 534 (the Montauk statement: the war "must be ended"; South Vietnam to take over its defense). Check: Ambrose, vol. 2, 167, has Nixon send the planks to the platform panel on Aug. 3. Names: Nixon, Klein.'
     src:
       c: 87b92b7f
       rows:
@@ -71,6 +71,7 @@ entries:
         - 'w.buchanan-greatest-comeback 309, 311: ?'
         - 'w.ambrose-nixon vol. 2, 167–68: 1, 2, 3, 5, 6'
         - 'via w.ambrose-nixon II, 169 n.28: 2, 6'
+        - 'w.black-richard-m-nixon 534: ?'
     tags: [name:nixon-richard-m, name:klein-herbert-g, a:place:paris, a:place:hanoi, a:polity:ussr, a:polity:rvn]
   - id: cal.1968-08-01.elections-1968-miami-3
     when: Aug. 1
@@ -545,9 +546,30 @@ entries:
     date: '1968-08-01'
     thread: intelligence
     also: [students]
-    c: A Midwest field office writes headquarters on having the Internal Revenue Service audit a professor, not only to collect taxes owing but to distract him from political activity.
-    n: '[[w.sen-church-final-report-book-iii]], 8 & n.38. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Midwest City Field Office to FBI headquarters, memorandum, Aug. 1, 1968 (cited by [[w.sen-church-final-report-book-iii]], 8 & n.38). Check: the office; the report calls it "Midwest City."'
+    c: 'A Midwest field office writes headquarters on having the Internal Revenue Service audit a professor, not only to collect taxes owing but to distract him from political activity.{1} The Bureau''s express purpose is to keep a protest leader from attending the Democratic National Convention; headquarters answers the office Aug. 6.{2} The office finds deductions giving "a basis for questioning by IRS": the professor would have to prove a home office and gifts to SNCC and SDS, and IRS contact within two weeks "may be a source of distraction" during planning to disrupt the convention.{3}'
+    n: '[[w.sen-church-final-report-book-iii]], 8 & n.38; [[w.sen-church-final-report-book-ii]], 10 n.58; [[w.sen-church-final-report-book-iii]], 853–54 & n.51. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Check: whether the professor is the protest leader of the Church Committee, bk. II, 10 n.58. To check: Midwest City Field Office to FBI headquarters, memorandum, Aug. 1, 1968 (cited by [[w.sen-church-final-report-book-iii]], 8 & n.38). Check: the office; the report calls it "Midwest City."'
+    src:
+      c: 22175d2e
+      rows:
+        - 'w.sen-church-final-report-book-iii 8 & n.38: 1'
+        - 'w.sen-church-final-report-book-ii 10 n.58: 2'
+        - 'w.sen-church-final-report-book-iii 853–54 & n.51: 3'
+        - 'via w.sen-church-final-report-book-iii 854 n.51: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): among the COINTELPRO tactics it calls "indisputably degrading to a free society" ([[w.sen-church-final-report-book-ii]], 10).'
     tags: [ok:fields-place]
+  - id: cal.1968-08-01.elections-1968-miami-5
+    when: Aug. 1
+    date: '1968-08-01'
+    thread: elections-1968-miami
+    also: [vietnam]
+    follows:
+      - cal.1968-08-01.elections-1968-miami-2
+    c: Nixon urges comprehensive talks with China as well as the Soviet Union, and repeats that Nixon will not undercut the American negotiators. The call for talks with China attracts almost no notice, though the Democrats say nothing like it.
+    n: '[[w.black-richard-m-nixon]], 535. Names: Nixon.'
+    tags: [name:nixon-richard-m, a:polity:prc, a:polity:ussr]
   - id: cal.1968-08-02.economy-surcharge
     when: Aug. 2
     date: '1968-08-02'
@@ -1065,15 +1087,6 @@ entries:
     c: 'Brezhnev takes part in the Bratislava meeting of the party delegations. Telephoned the reception room: Kirilenko, Ustinov, Kapitonov, Chernenko, Savinkin, Puzanov (Sofia), F. D. Kulakov and Yu. Zhukov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 275 (Aug. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 275 (2016). Names: Brezhnev, Kirilenko, Ustinov, Kapitonov, Chernenko, Savinkin, Puzanov, F. D. Kulakov, Yu. Zhukov.'
     tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:kapitonov, name:chernenko-konstantin-u, name:savinkin, name:puzanov, name:kulakov, name:zhukov-georgi-a, vis:only:ussr, a:place:bratislava, a:place:sofia]
-  - id: cal.1968-08-03.elections-1968-miami-8
-    when: Aug. 3
-    date: '1968-08-03'
-    place: miami-beach
-    thread: elections-1968-miami
-    also: [maryland]
-    c: In an hour-long private caucus Agnew bows out as favorite son and endorses Nixon; with Morton's sixteen, his pressure brings two more, among them Eldred Rinehart, once a staunch Rockefeller man. Eight Rockefeller backers hold out; they withhold a petition asking Agnew not to quit, a verbal appeal is gaveled down by State Chairman Dukert, who hustles Agnew out the door.
-    n: '[[w.witcover-white-knight]], 223. See [[cal.1968-08-05.elections-1968-miami-8]]. Names: Agnew, Morton, Rinehart, Nixon, Dukert. Check: the day: another account has Agnew announce for Nixon on Aug. 5.'
-    tags: [name:agnew-spiro-t, name:morton-rogers-c-b, name:rinehart-d-eldred, name:nixon-richard-m, name:joseph-dukert]
   - id: cal.1968-08-04.opinion
     when: Aug. 4
     date: '1968-08-04'
@@ -1239,6 +1252,10 @@ entries:
     also: [elections-1968-chicago]
     c: 'Chicago. Hoffman, as "Frankie Abbott," at a press conference: the Yippies'' festival goes on with or without a permit.'
     n: '[[w.rights-in-conflict-convention-week]], 71. See [[cal.1967-12-18.war-opposition]]. Names: Hoffman.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): before the convention Hoffman says all should prepare for five days of "energy exchange," a "Festival of Fun" with workshops in snake dancing, "non-violent self-defense, underground communications, how to live free," guerrilla theater, folksinging, love-making, mantras, a Yippie Olympics and a Miss Yippie contest; Allen Ginsberg goes about claiming to calm things by repeating "Om" ([[w.black-richard-m-nixon]], 539).'
     tags: [name:hoffman-abbie, state:il, city:chicago, a:place:chicago]
     time_range:
       - 1968-08-04T14:00Z
@@ -1392,7 +1409,7 @@ entries:
     cut_from:
       '5': '3'
       '6': '3'
-    n: '[[w.nixon-rn]], 309 (Knowland''s announcement of the delegation''s resolution, Aug. 5); [[w.cq-weekly-report]], Aug. 9, 1968, 2096, 2104. [[w.chester-american-melodrama]], 449–50 (Knowland''s announcement, 4 p.m., of the California caucus''s resolution; Reagan: "It all came out of the clear blue sky"); [[w.witcover-resurrection-of-richard-nixon]], 339; [[w.ambrose-nixon]], vol. 2, 169. To check: [[w.mailer-miami-and-the-siege-1968]]; [[w.cannon-governor-reagan]]; The California delegation''s caucus resolution on Reagan''s candidacy, Aug. 5, 1968 (cited by [[w.chester-american-melodrama]], 450). See [[cal.1968-08-05.elections-1968]]. Names: Reagan, Knowland.'
+    n: '[[w.nixon-rn]], 309 (Knowland''s announcement of the delegation''s resolution, Aug. 5); [[w.cq-weekly-report]], Aug. 9, 1968, 2096, 2104. [[w.chester-american-melodrama]], 449–50 (Knowland''s announcement, 4 p.m., of the California caucus''s resolution; Reagan: "It all came out of the clear blue sky"); [[w.witcover-resurrection-of-richard-nixon]], 339; [[w.ambrose-nixon]], vol. 2, 169. [[w.black-richard-m-nixon]], 535 (Reagan''s candidacy). To check: [[w.mailer-miami-and-the-siege-1968]]; [[w.cannon-governor-reagan]]; The California delegation''s caucus resolution on Reagan''s candidacy, Aug. 5, 1968 (cited by [[w.chester-american-melodrama]], 450). See [[cal.1968-08-05.elections-1968]]. Names: Reagan, Knowland.'
     src:
       c: 0fb95aeb
       rows:
@@ -1403,6 +1420,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 339: 5, 6, 4'
         - 'w.ambrose-nixon vol. 2, 169: 1, 2, 5, 6, 4'
         - 'via w.ambrose-nixon II, 170 n.31: 6'
+        - 'w.black-richard-m-nixon 535: ?'
     tags: [name:reagan-ronald, state:fl, a:place:miami-beach, a:place:california, name:knowland-william-f]
   - id: cal.1968-08-05.africa
     when: Aug. 5
@@ -1485,16 +1503,20 @@ entries:
     when: Aug. 5
     date: '1968-08-05'
     time: 1968-08-05T22:15Z
+    place: miami-beach
     thread: elections-1968-miami
-    c: Agnew for Nixon, 6:15 p.m.; Maryland's delegation freed from him as favorite son.{1} Agnew is "vigorously" endorsing, sharing "deep ideological bonds"; he will not say how many Maryland votes he can deliver though the move may clinch it, and says it is "not in the cards" that he be running mate.{2}
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 341 (Agnew for Nixon); [[w.witcover-white-knight]], 223–24. Check: Witcover, White Knight (223–24), has Agnew announce after the delegation''s caucus of Aug. 3. Names: Agnew, Nixon.'
+    also: [maryland]
+    c: Agnew for Nixon, 6:15 p.m.; Maryland's delegation freed from him as favorite son.{1} Agnew is "vigorously" endorsing, sharing "deep ideological bonds"; he will not say how many Maryland votes he can deliver though the move may clinch it, and says it is "not in the cards" that he be running mate.{2} By another account, at a private caucus on Aug. 3 he bows out; with Morton's sixteen, his pressure wins two more, Eldred Rinehart, once a staunch Rockefeller man, among them. Eight holdouts withhold a petition that he stay, sure he would ignore it; State Chairman Dukert gavels down an appeal and hustles Agnew out.{3}
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 341 (Agnew for Nixon); [[w.witcover-white-knight]], 223–24; [[w.witcover-white-knight]], 223. Check: Witcover, White Knight (223–24), has Agnew announce after the delegation''s caucus of Aug. 3. Names: Agnew, Nixon, Morton, Rinehart, Dukert.'
     src:
-      c: f99c75cf
+      c: 250887f0
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2105: 1'
         - 'w.witcover-resurrection-of-richard-nixon 341: ?'
         - 'w.witcover-white-knight 223–24: 2'
-    tags: [name:agnew-spiro-t, name:nixon-richard-m, state:md, a:place:maryland]
+        - 'w.witcover-white-knight 223: 3'
+    tags: [name:agnew-spiro-t, name:nixon-richard-m, state:md, a:place:maryland, name:morton-rogers-c-b, name:rinehart-d-eldred, name:joseph-dukert]
+    aliases: [cal.1968-08-03.elections-1968-miami-8]
   - id: cal.1968-08-05.elections-1968-miami-9
     when: Aug. 5
     date: '1968-08-05'
@@ -1505,7 +1527,7 @@ entries:
       - cal.1968-08-05.elections-1968-miami-2
       - cal.1968-08-05.elections-1968-nixon
     c: 'Nixon arrives at Miami International Airport, 6:56 p.m., to a demonstration.{1} It ends "one journey," he says, and begins one to "a new leadership"; history repeating, from his 1960 decision at Key Biscayne. A motorcade to the Hilton Plaza under guard, balloons at the door.{2} Nixon is sure the Reagan and Rockefeller forces "couldn''t get together."{3} At his penthouse in the Hilton Plaza he calls Mitchell: "John, what''s the count?" Mitchell: "I told you you didn''t need to worry, Dick. We''ve got everything under control."{4} On arriving he tells reporters his 1960 acceptance speech would be "irrelevant to the problems of 1968": "As the facts change, any intelligent man does change his approaches to the problems. It does not mean that he is an opportunist. It means only that he is a pragmatist."{5}'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 339–40; [[w.ambrose-nixon]], vol. 2, 169, 171. [[w.aitken-nixon]], ch. 16 at n.16. The order: after [[cal.1968-08-05.elections-1968-nixon]], before he left New York ([[w.witcover-resurrection-of-richard-nixon]], 340). Names: Nixon, Mitchell.'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2105. [[w.witcover-resurrection-of-richard-nixon]], 339–40; [[w.ambrose-nixon]], vol. 2, 169, 171. [[w.aitken-nixon]], ch. 16 at n.16. [[w.black-richard-m-nixon]], 535 (Nixon''s arrival; Mitchell''s assurance). The order: after [[cal.1968-08-05.elections-1968-nixon]], before he left New York ([[w.witcover-resurrection-of-richard-nixon]], 340). Names: Nixon, Mitchell.'
     src:
       c: 9f2116b8
       rows:
@@ -1515,6 +1537,7 @@ entries:
         - 'w.aitken-nixon ch. 16 at n.16: 1, 2, 3, 4, 5'
         - 'via w.ambrose-nixon II, 170 n.31: 3, 4'
         - 'via w.ambrose-nixon II, 171 n.33: 5'
+        - 'w.black-richard-m-nixon 535: ?'
     tags: [name:nixon-richard-m, name:mitchell-john-n, a:place:miami, a:place:key-biscayne]
   - id: cal.1968-08-05.elections-1968-miami-10
     when: Aug. 5
@@ -2150,7 +2173,7 @@ entries:
     cut_from:
       '9': '6'
       '10': '6'
-    n: '[[w.chester-american-melodrama]], 461–64; [[w.witcover-resurrection-of-richard-nixon]], 342–44; [[w.witcover-white-knight]], 220–21; [[w.ambrose-nixon]], vol. 2, 169–70, 224. [[w.farrell-richard-nixon]], 328, 329 (the Miami Herald tape). Made public: the *Miami Herald*''s transcript (Check the day). To check: Transcript of the tape of Nixon''s session with the Southern delegations, Aug. 6, 1968 (the *Miami Herald*''s), quoted by Chester, Hodgson and Page (cited by [[w.chester-american-melodrama]], 461); Harry Dent, *The Prodigal South Returns to Power* (1978) (cited by [[w.farrell-richard-nixon]], 328). Names: Nixon, Dent, Thurmond, Eisenhower, Mitchell.'
+    n: '[[w.chester-american-melodrama]], 461–64; [[w.witcover-resurrection-of-richard-nixon]], 342–44; [[w.witcover-white-knight]], 220–21; [[w.ambrose-nixon]], vol. 2, 169–70, 224. [[w.farrell-richard-nixon]], 328, 329 (the Miami Herald tape); [[w.black-richard-m-nixon]], 535 (the South held by Thurmond and Tower; the southerners). Made public: the *Miami Herald*''s transcript (Check the day). To check: Transcript of the tape of Nixon''s session with the Southern delegations, Aug. 6, 1968 (the *Miami Herald*''s), quoted by Chester, Hodgson and Page (cited by [[w.chester-american-melodrama]], 461); Harry Dent, *The Prodigal South Returns to Power* (1978) (cited by [[w.farrell-richard-nixon]], 328). Names: Nixon, Dent, Thurmond, Eisenhower, Mitchell.'
     src:
       c: 96d9a4fc
       rows:
@@ -2161,6 +2184,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 169–70, 224: 1, 2, 3, 4, 5, 9, 10, 7'
         - 'w.farrell-richard-nixon 328, 329: 8'
         - 'via w.ambrose-nixon II, 170 n.31: 10'
+        - 'w.black-richard-m-nixon 535: ?'
     tags: [name:nixon-richard-m, name:dent-harry-s, name:thurmond-strom, name:eisenhower-dwight-d, name:mitchell-john-n, a:place:miami-beach, a:place:florida, a:place:kentucky, a:place:tennessee, a:place:arkansas, a:place:virginia]
     time_range:
       - 1968-08-06T10:00Z
@@ -2303,7 +2327,7 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     part_of: cal.1968-08-06.elections-1968-miami-2
-    c: By an insider, Nixon pledges the South there no one offensive to its conservative delegates, and in weaker terms the same to New York's and Pennsylvania's.
+    c: By an insider, at the private meetings with Southern delegations Nixon solemnly pledges to pick no one offensive to their conservative delegates, and in less strong terms says much the same to New York's and Pennsylvania's.
     n: '[[w.witcover-white-knight]], 221. Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:new-york-city, a:place:pennsylvania]
   - id: cal.1968-08-06.elections-1968-miami-23
@@ -2315,6 +2339,28 @@ entries:
     c: 'At the Hilton Plaza, Thurmond beside him, Nixon reaffirms to the Southern delegations economic conservatism and an anticommunist, military foreign policy, and, without renouncing desegregation, conveys he would do the minimum the federal courts require: there will be no rush to "satisfy some professional civil-rights group, or something like that." Some hold with Wallace ("take those bearded bureaucrats and throw them in the Potomac") or Reagan; Thurmond: "We have no choice, if we want to win, except to vote for Nixon . . . I love Reagan, but Nixon''s the one."'
     n: '[[w.carter-politics-of-rage-1995]], 329–30. To check: Miami Herald, Aug. 7, 1968 (cited by [[w.carter-politics-of-rage-1995]], 509 n.14); [[w.chester-american-melodrama]] (cited by [[w.carter-politics-of-rage-1995]], 509 n.15). See [[cal.1968-08-06.elections-1968-miami-2]]. Names: Nixon, Thurmond, George Wallace, Reagan. Check: the day; Carter gives none (the *Miami Herald* of Aug. 7).'
     tags: [name:nixon-richard-m, name:thurmond-strom, name:wallace-george-c, name:reagan-ronald]
+  - id: cal.1968-08-06.intelligence
+    when: Aug. 6
+    date: '1968-08-06'
+    thread: intelligence
+    also: [elections-1968-miami]
+    c: Without the Chief of Staff's required approval, the Army Security Agency, its senior officers unaware of the approach to the Commission, orders its fixed stations in Virginia and Florida to search all amateur radio bands through Aug. 10 for dissidents planning to disrupt the Republican convention. It has no reports from them and cannot say whether the monitoring was done.
+    n: '[[w.sen-church-final-report-book-iii]], 811. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Message from ASA to selected field stations, Aug. 6, 1968 (cited by [[w.sen-church-final-report-book-iii]], 811 n.171). The Army did not learn of the order until February 1971.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the incident shows that such monitoring could be and was ordered without the required clearance, as a general search without regard to source or subject ([[w.sen-church-final-report-book-iii]], 811).'
+    tags: [a:place:florida]
+  - id: cal.1968-08-06.intelligence-2
+    when: Aug. 6
+    date: '1968-08-06'
+    place: washington
+    thread: intelligence
+    also: [war-opposition, elections-1968]
+    follows:
+      - cal.1968-08-01.intelligence
+    c: FBI headquarters approves a local office's proposal to have a professor active in the New Left audited. The office tells its IRS contact only that the Bureau "had reason to believe that Professor X had claimed deductions for contributions" not normally deductible, not that this came from the returns, and the IRS opens an audit.
+    n: '[[w.sen-church-final-report-book-iii]], 854 & nn.52–53. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum, FBI Headquarters to Midwest City field office, Aug. 6, 1968 (cited by [[w.sen-church-final-report-book-iii]], 854 n.53); Signed statement of the IRS Inspector who received the Bureau information, Aug. 13, 1975 (cited by [[w.sen-church-final-report-book-iii]], 854 n.52). The order: after [[cal.1968-08-01.intelligence]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 854). Check: the place.'
   - id: cal.1968-08-07.elections-1968
     when: Aug. 7–8
     date: '1968-08-07'
@@ -2757,9 +2803,13 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     part_of: cal.1968-08-07.elections-1968
-    c: Nixon gets 24 votes from the states of Agnew, Romney and Rhodes (18, 4, 2), 25 over the 667 needed.
-    n: '[[w.witcover-white-knight]], 223. Names: Nixon, Agnew, Romney, Rhodes.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:romney-george-w, name:rhodes-james-a]
+    c: 'On the first ballot Nixon gets only 24 votes from the states of Agnew, Romney and Rhodes: Maryland 18, Michigan 4 and Ohio 2. Nixon''s total exceeds the 667 votes needed for nomination by 25.'
+    n: '[[w.witcover-white-knight]], 223. The page''s 25 is Nixon''s total over 667, not the three States'' votes (223). Names: Nixon, Agnew, Romney, Rhodes.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): "In terms of sheer arithmetic, Spiro Agnew thus had nothing to do with Nixon''s nomination," yet in the psychology of the convention Agnew''s timely abandonment of favorite-son status was important ([[w.witcover-white-knight]], 223).'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:romney-george-w, name:rhodes-james-a, a:place:maryland, a:place:michigan, a:place:ohio]
   - id: cal.1968-08-07.elections-1968-miami-17
     when: Aug. 7–8
     date: '1968-08-07'
@@ -2768,6 +2818,15 @@ entries:
     c: 'One Nixon advance man at Miami Beach says the tedium of the convention is made on purpose: "The country was on the edge of a nervous breakdown. Our mission was to calm everyone down."'
     n: '[[w.aitken-nixon]], ch. 16 at n.17. Made public: Aitken, 1993. See [[cal.1968-08-07.elections-1968]]. Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:miami-beach]
+  - id: cal.1968-08-07.intelligence
+    when: Aug. 7
+    date: '1968-08-07'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    c: Humphrey's executive assistant Connell asks the FBI for a "special team" at the Chicago convention, Johnson having allegedly told Humphrey that the FBI had given him much timely information at Atlantic City.
+    n: '[[w.sen-church-final-report-book-ii]], 119. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: DeLoach to Tolson, memorandum, Aug. 7, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). Names: Connell, Humphrey, DeLoach, Johnson. Check: the place.'
+    tags: [name:bill-connell, name:humphrey-hubert-h, name:deloach-cartha, name:johnson-lyndon-b, a:place:chicago, a:place:atlantic-city]
   - id: cal.1968-08-08.elections-1968-miami
     when: Aug. 8
     date: '1968-08-08'
@@ -2802,7 +2861,7 @@ entries:
       '7': '3'
       '8': '7'
       '9': '7'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2096, 2141. [[w.white-making-of-the-president-1969]], 248–49 (Rockefeller''s suite at the Americana; his call to Nixon); [[w.smith-on-his-own-terms]], 538 (he calls Nixon to congratulate him; at the late press conference: "Have you ever been to a Republican national convention?"); [[w.nixon-rn]], 311 (the call a few minutes after the nomination: "Ronnie didn''t come through for us as well as we expected"; his support pledged); [[w.witcover-resurrection-of-richard-nixon]], 349; [[w.ambrose-nixon]], vol. 2, 170. Names: Rockefeller, Nixon.'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2096, 2141. [[w.white-making-of-the-president-1969]], 248–49 (Rockefeller''s suite at the Americana; his call to Nixon); [[w.smith-on-his-own-terms]], 538 (he calls Nixon to congratulate him; at the late press conference: "Have you ever been to a Republican national convention?"); [[w.nixon-rn]], 311 (the call a few minutes after the nomination: "Ronnie didn''t come through for us as well as we expected"; his support pledged); [[w.witcover-resurrection-of-richard-nixon]], 349; [[w.ambrose-nixon]], vol. 2, 170. [[w.black-richard-m-nixon]], 536 (Rockefeller''s call). Names: Rockefeller, Nixon.'
     src:
       c: 84c64a77
       rows:
@@ -2813,6 +2872,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 349: 6, 8, 9, 4'
         - 'w.ambrose-nixon vol. 2, 170: 1, 2, 6, 8, 9, 4, 5'
         - 'via w.ambrose-nixon II, 171 n.33: 6, 9, 4, 5'
+        - 'w.black-richard-m-nixon 536: ?'
     tags: [name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1968-08-08.elections-1968-miami-4
     when: Aug. 8
@@ -2894,15 +2954,16 @@ entries:
     thread: elections-1968-miami
     follows:
       - cal.1968-08-08.elections-1968-miami
-    c: 'Agnew to the convention, thirteen minutes: Nixon''s reasons "not directed at me," but "to provide the strongest ticket in November."{1} He stands "with a deep sense of the improbability of this moment."{2} A vice-presidential nominee, he says, succeeds as the presidential nominee''s selection: "I will not be satisfied under any circumstances until I prove" he can do the job.{3}'
-    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2141. [[w.cq-weekly-report]], Aug. 16, 1968, 2189–90 (the text). [[w.witcover-resurrection-of-richard-nixon]], 360; [[w.witcover-white-knight]], 232, 282 (282: "deep sense of the improbability"). Check: CQ''s text reads "to provide the strongest ticket for the Republican party in November" ([[w.cq-weekly-report]], Aug. 16, 1968, 2190). Order: his acceptance after the nomination. Names: Agnew, Nixon.'
+    c: 'Agnew to the convention, thirteen minutes: Nixon''s reasons "not directed at me," but "to provide the strongest ticket in November."{1} He stands "with a deep sense of the improbability of this moment."{2} A vice-presidential nominee, he says, succeeds as the presidential nominee''s selection: "I will not be satisfied under any circumstances until I prove" he can do the job.{3} What counts now, he says, is action rather than words, flowing from involvement in the problems and a close relationship with the people in them.{4}'
+    n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2141. [[w.cq-weekly-report]], Aug. 16, 1968, 2189–90 (the text). [[w.witcover-resurrection-of-richard-nixon]], 360; [[w.witcover-white-knight]], 232, 282 (282: "deep sense of the improbability"); [[w.witcover-white-knight]], 232. Check: CQ''s text reads "to provide the strongest ticket for the Republican party in November" ([[w.cq-weekly-report]], Aug. 16, 1968, 2190). Order: his acceptance after the nomination. Names: Agnew, Nixon.'
     src:
-      c: 42e34d04
+      c: 3d0336b3
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2141: 1'
         - 'w.cq-weekly-report Aug. 16, 1968, 2189–90: ?'
         - 'w.witcover-resurrection-of-richard-nixon 360: 2'
         - 'w.witcover-white-knight 232, 282: 3'
+        - 'w.witcover-white-knight 232: 4'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1968-08-08.elections-1968-chicago
     when: Aug. 8
@@ -3000,10 +3061,11 @@ entries:
     when: Aug. 8
     date: '1968-08-08'
     time: 1968-08-08T06:15Z
+    time_approx: true
     place: miami-beach
     thread: elections-1968-miami
     also: [republican-party]
-    c: 'Miami Beach, from 2:15 a.m., the night after the nomination.{1} Nixon''s meetings on a running mate: twenty-four in his penthouse, "I have brought no names to Miami";{2} at 2:45 a.m., twenty-two, Thurmond, Dent, Goldwater, Nunn, Brock, Fannin, John Rhodes, James Rhodes, Jack Miller, Brownell, Finch, Billy Graham, Rumsfeld; Thurmond for Reagan, then Baker, Volpe and Agnew acceptable; James Rhodes: "With Reagan on the ticket, we''d lose Ohio." At 9 a.m., the Jackie of Hearts Room: Bliss, Dirksen, Ford, Murphy, Bob Wilson, Rogers Morton, Tower, O''Donnell;{3} Wilson and Ford for Lindsay, Tower for Reagan.{4} Then Mitchell, Haldeman, Ellsworth, Morton, Tower and Finch: "you three ... or Ted Agnew." Tower, at Nixon''s asking, to Thurmond: Volpe or Agnew?{5} Morton calls Agnew;{6} at 12:40 p.m. Nixon names him.{7} At the first, at Nixon''s nudge, most say they know little of Agnew;{11} at the second, ended about 5:30 a.m., Goldwater tells him Agnew is "the best man you could have."{13} At the last, Finch refuses, Mitchell calling it nepotism;{14} Agnew takes the call at the Eden Roc: "I''m it." Ellsworth tells Volpe and Hatfield.{15} Nixon brings up Agnew himself ("How about Agnew?");{16} walking Goldwater to the door he asks, "Could you live with Agnew?" Goldwater: "Hell, yes."{18} "The Vice President can''t help you. He can only hurt you," Nixon tells close aides.{19} Chotiner, sent to the convention by Nixon, takes part, his name not on the list released.{10}'
+    c: 'Miami Beach, from 2:15 a.m., the night after the nomination.{1} Nixon''s meetings on a running mate: twenty-four in his penthouse, "I have brought no names to Miami";{2} at 2:45 a.m., twenty-two, Thurmond, Dent, Goldwater, Nunn, Brock, Fannin, John Rhodes, James Rhodes, Jack Miller, Brownell, Finch, Billy Graham, Rumsfeld; Thurmond for Reagan, then Baker, Volpe and Agnew acceptable; James Rhodes: "With Reagan on the ticket, we''d lose Ohio." At 9 a.m., the Jackie of Hearts Room: Bliss, Dirksen, Ford, Murphy, Bob Wilson, Rogers Morton, Tower, O''Donnell;{3} Wilson and Ford for Lindsay, Tower for Reagan.{4} Then Mitchell, Haldeman, Ellsworth, Morton, Tower and Finch: "you three ... or Ted Agnew." Tower, at Nixon''s asking, to Thurmond: Volpe or Agnew?{5} Morton calls Agnew;{6} at 12:40 p.m. Nixon names him.{7} At the first, at Nixon''s nudge, most say they know little of Agnew;{11} at the second, ended about 5:30 a.m., Goldwater tells him Agnew is "the best man you could have."{13} At the last, Finch refuses, Mitchell calling it nepotism;{14} Agnew takes the call at the Eden Roc: "I''m it." Ellsworth tells Volpe and Hatfield.{15} Nixon brings up Agnew himself ("How about Agnew?");{16} walking Goldwater to the door he asks, "Could you live with Agnew?" Goldwater: "Hell, yes."{18} "The Vice President can''t help you. He can only hurt you," Nixon tells close aides.{19} Chotiner, sent to the convention by Nixon, takes part, his name not on the list released.{10} Buchanan recalls no discussion of Agnew at the staff meeting, nor any consensus on a candidate.{20}'
     cut_from:
       '11': '8'
       '12': '8'
@@ -3014,31 +3076,36 @@ entries:
       '17': '9'
       '18': '17'
       '19': '17'
-    n: '[[w.chester-american-melodrama]], 484–90 (the meetings and the names Nixon''s staff released; 485 also gives Sears''s account that Nixon had chosen Agnew ten days before: [[cal.1968-07.elections-1968-nixon]]); [[w.white-making-of-the-president-1969]], 250–53 (the staff of twenty-four; the leaders; the Jackie-of-Hearts Room at nine; Finch chosen and refusing; Agnew at 12:30); [[w.nixon-rn]], 312–13 (Finch asked and refusing; Morton asked, and for Agnew; Morton to telephone him); [[w.witcover-resurrection-of-richard-nixon]], 351–55, 363; [[w.buchanan-greatest-comeback]], 314 (the meetings of the writing and political staffs); [[w.witcover-white-knight]], 225–29; [[w.ambrose-nixon]], vol. 2, 172. See [[cal.1968-08-08.elections-1968-miami]]. Names: Nixon, Thurmond, Dent, Goldwater, Nunn, Brock, Fannin, John J. Rhodes, James A. Rhodes, Jack Miller, Brownell, Finch, Graham, Rumsfeld, Baker, Volpe, Agnew, Bliss, Dirksen, Ford, Murphy, Bob Wilson, Rogers Morton, Tower, Peter O''Donnell, Lindsay, Reagan, Mitchell, Haldeman, Ellsworth, Sears, Hatfield, Chotiner.'
+    n: '[[w.chester-american-melodrama]], 484–90 (the meetings and the names Nixon''s staff released; 485 also gives Sears''s account that Nixon had chosen Agnew ten days before: [[cal.1968-07.elections-1968-nixon]]); [[w.white-making-of-the-president-1969]], 250–53 (the staff of twenty-four; the leaders; the Jackie-of-Hearts Room at nine; Finch chosen and refusing; Agnew at 12:30); [[w.nixon-rn]], 312–13 (Finch asked and refusing; Morton asked, and for Agnew; Morton to telephone him); [[w.witcover-resurrection-of-richard-nixon]], 351–55, 363; [[w.buchanan-greatest-comeback]], 314 (the meetings of the writing and political staffs); [[w.witcover-white-knight]], 225–29; [[w.ambrose-nixon]], vol. 2, 172. [[w.black-richard-m-nixon]], 536 (Finch declines); [[w.buchanan-greatest-comeback]], 314. See [[cal.1968-08-08.elections-1968-miami]]. Names: Nixon, Thurmond, Dent, Goldwater, Nunn, Brock, Fannin, John J. Rhodes, James A. Rhodes, Jack Miller, Brownell, Finch, Graham, Rumsfeld, Baker, Volpe, Agnew, Bliss, Dirksen, Ford, Murphy, Bob Wilson, Rogers Morton, Tower, Peter O''Donnell, Lindsay, Reagan, Mitchell, Haldeman, Ellsworth, Sears, Hatfield, Chotiner, Buchanan.'
     src:
-      c: 8e9a027a
+      c: ffa04bde
       rows:
         - 'w.chester-american-melodrama 484–90: 1, 2, 3, 4, 5, 6, 7'
         - 'w.white-making-of-the-president-1969 250–53: ?'
         - 'via x.undated.john-tower-later-account: 4'
         - 'w.nixon-rn 312–13: 6'
         - 'w.witcover-resurrection-of-richard-nixon 351–55, 363: 11, 13, 14, 15, 16, 18, 19, 10'
-        - 'w.buchanan-greatest-comeback 314: ?'
         - 'w.witcover-white-knight 225–29: 1, 2, 3, 4, 5, 6, 7, 11, 13, 14, 15, 16, 18, 19, 10'
         - 'w.ambrose-nixon vol. 2, 172: 1, 2, 3, 4, 5, 6, 7, 11, 13, 14, 15, 16, 18, 19, 10'
         - 'via w.ambrose-nixon II, 173 n.36: 11, 14, 16, 19'
+        - 'w.black-richard-m-nixon 536: ?'
+        - 'w.buchanan-greatest-comeback 314: 20'
     gloss:
       title: Commentary
       text:
         - 'Nixon, interviewed later by Herbert Parmet: "Agnew was not a lightweight. Agnew was a heavyweight." ([[w.carter-politics-of-rage-1995]], 330).'
         - 'Nixon, in his memoir: he chose Agnew as a "progressive" border-state Republican with a "forward-looking stance on civil rights" who had firmly opposed violence; to Parmet, the substance he gave of Agnew''s record was the Baltimore riots ([[w.carter-politics-of-rage-1995]], 330–331).'
         - 'Carter (1995): Nixon concealed his decision to the last for leverage, but it was a done deal; he wanted a malleable, saleable man who might help a little in the border States without hurting elsewhere; whether he or Mitchell knew of Agnew''s ethical lapses is not clear ([[w.carter-politics-of-rage-1995]], 330).'
-    tags: [name:nixon-richard-m, name:thurmond-strom, name:dent-harry-s, name:goldwater-barry-m, name:nunn-louie-b, name:brock-bill, name:fannin-paul-j, name:rhodes-john-j, name:rhodes-james-a, name:miller-jack-r, name:brownell-herbert-jr, name:finch-robert-h, name:graham-billy, name:rumsfeld-donald, name:baker-howard-h-jr, name:volpe-john-a, name:agnew-spiro-t, name:bliss-ray-c, name:dirksen-everett, name:ford-gerald-r, name:murphy-george, name:wilson-bob, name:morton-rogers-c-b, name:tower-john-g, name:odonnell-peter, name:lindsay-john-v, name:reagan-ronald, name:mitchell-john-n, name:haldeman-h-r, name:ellsworth-robert, name:sears-john-p, a:place:miami-beach, a:place:miami, a:place:ohio, name:hatfield-mark-o, name:chotiner-murray-m]
+        - 'Witcover (1972): Nixon set out to test his choice, not to open it or to make a unity forum, the sessions being notably barren of the liberal wing of Rockefeller, Lindsay, Hatfield and Percy; an aide, later: the meetings "were like the letters", to make everyone feel "in on it", everyone who had been with him ([[w.witcover-white-knight]], 225).'
+        - 'Agnew was not invited to the first meeting, and his omission caused no stir; a participant, later: Nixon raised him only "to give the guy a credential" ([[w.witcover-white-knight]], 226).'
+    tags: [name:nixon-richard-m, name:thurmond-strom, name:dent-harry-s, name:goldwater-barry-m, name:nunn-louie-b, name:brock-bill, name:fannin-paul-j, name:rhodes-john-j, name:rhodes-james-a, name:miller-jack-r, name:brownell-herbert-jr, name:finch-robert-h, name:graham-billy, name:rumsfeld-donald, name:baker-howard-h-jr, name:volpe-john-a, name:agnew-spiro-t, name:bliss-ray-c, name:dirksen-everett, name:ford-gerald-r, name:murphy-george, name:wilson-bob, name:morton-rogers-c-b, name:tower-john-g, name:odonnell-peter, name:lindsay-john-v, name:reagan-ronald, name:mitchell-john-n, name:haldeman-h-r, name:ellsworth-robert, name:sears-john-p, a:place:miami-beach, a:place:miami, a:place:ohio, name:hatfield-mark-o, name:chotiner-murray-m, name:buchanan-patrick-j]
+    aliases: [cal.1968-08-08.elections-1968-miami-24, cal.1968-08-08.elections-1968-miami-26]
     variants:
       - unit: '2'
         witness: x.undated.sears-to-chester-hodgson-page-agnew
         reads: Nixon had decided on Agnew ten days before the convention; the night's meetings changed nothing
         at: Chester, Hodgson and Page, 485
+    time_zone: America/New_York
   - id: cal.1968-08-08.elections-1968-4
     when: Aug. 8
     date: '1968-08-08'
@@ -3261,7 +3328,7 @@ entries:
       - cal.1968-08-08.elections-1968-miami-19
       - cal.1968-08-08.elections-1968-miami-38
     c: 'The roll call for Vice President: Agnew nominated, 1,119, over Romney, put up by delegates against him, 186.{1} Romney, grinning as his defeat mounts, gets a vote from a sister-in-law in Utah''s delegation, moves to make it unanimous and pledges to work for the ticket.{2} Rebels led by Nevada Chairman George Abbott, Representative Silvio Conte and others persuade Romney to stand; 10 votes go to Lindsay, one each to Brooke and Rhodes.{3}'
-    n: '[*Official Report of the Proceedings of the Twenty-Ninth Republican National Convention*](https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968) (1968), the fifth session, the roll call [420–31](https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968/page/420/mode/1up). [[w.cq-weekly-report]], Aug. 9, 1968, 2096–97, 2137, 2141 (Nevada''s chairman nominates Romney; the roll call begun 9:42 p.m.; Romney moves at 10:05 that Agnew''s nomination be unanimous, declared 10:07); [[w.cq-weekly-report]], Aug. 16, 1968, 2190 (the ballot for Vice President by State: Agnew 1,119, Romney 186, 28 others and not voting). [[w.nixon-rn]], 311–14 (the challenge in Romney''s name); [[w.chester-american-melodrama]], 490, 493 (the revolt at the evening session); [[w.witcover-resurrection-of-richard-nixon]], 356–57; [[w.buchanan-greatest-comeback]], 315 (Romney put up, crushed); [[w.witcover-white-knight]], 231–32; [[w.ambrose-nixon]], vol. 2, 175. Check: Nixon gives Agnew 1,128 votes (314). The time is the roll call''s, 9:42 to 10:07 p.m. Check: Witcover, White Knight (231), counts 1,120 for Agnew. Check: Ambrose, vol. 2, 175, gives Agnew 1,128 votes to Romney''s 186, in the afternoon. The order: after [[cal.1968-08-08.elections-1968-miami-38]], [[w.ambrose-nixon]], vol. 2, 174–75. See [[cal.1968-08-08.elections-1968-miami]]. Names: Agnew, Romney, George Abbott, Conte, Lindsay, Brooke, Rhodes.'
+    n: '[*Official Report of the Proceedings of the Twenty-Ninth Republican National Convention*](https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968) (1968), the fifth session, the roll call [420–31](https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968/page/420/mode/1up). [[w.cq-weekly-report]], Aug. 9, 1968, 2096–97, 2137, 2141 (Nevada''s chairman nominates Romney; the roll call begun 9:42 p.m.; Romney moves at 10:05 that Agnew''s nomination be unanimous, declared 10:07); [[w.cq-weekly-report]], Aug. 16, 1968, 2190 (the ballot for Vice President by State: Agnew 1,119, Romney 186, 28 others and not voting). [[w.nixon-rn]], 311–14 (the challenge in Romney''s name); [[w.chester-american-melodrama]], 490, 493 (the revolt at the evening session); [[w.witcover-resurrection-of-richard-nixon]], 356–57; [[w.buchanan-greatest-comeback]], 315 (Romney put up, crushed); [[w.witcover-white-knight]], 231–32; [[w.ambrose-nixon]], vol. 2, 175. [[w.black-richard-m-nixon]], 536 (Lindsay''s revolt and Romney; 186). Check: Nixon gives Agnew 1,128 votes (314). The time is the roll call''s, 9:42 to 10:07 p.m. Check: Witcover, White Knight (231), counts 1,120 for Agnew. Check: Ambrose, vol. 2, 175, gives Agnew 1,128 votes to Romney''s 186, in the afternoon. The order: after [[cal.1968-08-08.elections-1968-miami-38]], [[w.ambrose-nixon]], vol. 2, 174–75. Check: Black, 536, gives Agnew 1,128. See [[cal.1968-08-08.elections-1968-miami]]. Names: Agnew, Romney, George Abbott, Conte, Lindsay, Brooke, Rhodes.'
     src:
       c: 9f52b2bb
       rows:
@@ -3275,6 +3342,7 @@ entries:
         - 'w.witcover-white-knight 231–32: 3'
         - 'w.ambrose-nixon vol. 2, 175: 1, 2, 3'
         - 'via w.ambrose-nixon II, 176 n.39: 1'
+        - 'w.black-richard-m-nixon 536: ?'
     tags: [name:agnew-spiro-t, name:romney-george-w, state:fl, rollcall:1968-R-vp, ok:result-form, name:george-abbott, name:conte-silvio-o, name:lindsay-john-v, name:brooke-edward-w, name:rhodes-james-a, a:place:utah, a:place:nevada]
     time_range:
       - 1968-08-09T01:42Z
@@ -3289,7 +3357,7 @@ entries:
     follows:
       - cal.1968-08-08.elections-1968-miami-9
     c: 'Nixon''s acceptance: the voice of "the forgotten Americans—the non-shouters; the non-demonstrators."{1} He reports Mamie Eisenhower: nothing would lift the General more than to win; "let''s win this one for Ike!" Change after "the last five years"; a new Attorney General; "for eight years" Eisenhower kept the nation out of war; Vietnam talks he will not disturb; the closing, a child hearing a train.{2} Nixon''s media men tape the speech''s familiar passages for use in the fall; the promise of "a new Attorney General" draws a thunderous ovation.{3} At 11 p.m., arms spread to waves of applause, Nixon says the difference from 1960 is "We''re going to win"; Eisenhower lies critically ill at Walter Reed, and Mamie Eisenhower says "his heart is with us". He puts ending the war first and offers, "After an era of confrontation", "an era of negotiations with the leaders of Communist China and the Soviet Union".{4} He stresses law and order, names black capitalism, backs civil rights and opposes busing, and gives his "time for change" passage. "Tonight, I see the face of a child", one in "a living nightmare of poverty, neglect, and despair", another hearing a train, whose father left school after the sixth grade and whose Quaker mother wept when he went to war.{5} His teacher, coach, minister, wife and children helped him on; "the dark long night for America is about to end", time to "climb the mountain" to "the dawn of a new day for peace and freedom to the world."{6} "We see cities enveloped in smoke and flame ... We see Americans hating each other; fighting each other; killing each other at home ... Listen to the answer ... the voice of the great majority of Americans, the forgotten Americans ... not racists or sick."{7}'
-    n: '[Address Accepting the Presidential Nomination at the Republican National Convention in Miami Beach, Florida](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-miami) (Aug. 8, 1968). [[w.cq-weekly-report]], Aug. 9, 1968, 2137, 2141 (Ford introduces Nixon 10:48 p.m.; the speech begun 10:53, forty minutes, interrupted by applause 47 times; its text); [[w.white-making-of-the-president-1969]], 254–56 (the acceptance); [[w.zelizer-fierce-urgency-of-now]], 306 (the acceptance: "The long dark night for America is about to end"; the "forgotten Americans"; Agnew chosen); [[w.goldberg-barry-goldwater]], 253 (Nixon praises Goldwater''s "forgotten Americans—the non shouters, the non demonstrators"; Goldberg gives no day). The time is the speech''s, 10:53 to about 11:33 p.m. [[w.witcover-resurrection-of-richard-nixon]], 357–60; [[w.buchanan-greatest-comeback]], 316–17, 336–37 (the close; the forgotten Americans); [[w.ambrose-nixon]], vol. 2, 175–76. [[w.aitken-nixon]], ch. 16 at n.25 (the forgotten Americans; "I see another child" and the closing). [[w.farrell-richard-nixon]], 324, 333, 335, 336 ("the lift of a driving dream"; the forgotten Americans; the acceptance, its text to the close). See [[cal.1968-08-08.elections-1968-miami]]. Names: Nixon, Eisenhower, Mamie Eisenhower.'
+    n: '[Address Accepting the Presidential Nomination at the Republican National Convention in Miami Beach, Florida](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-miami) (Aug. 8, 1968). [[w.cq-weekly-report]], Aug. 9, 1968, 2137, 2141 (Ford introduces Nixon 10:48 p.m.; the speech begun 10:53, forty minutes, interrupted by applause 47 times; its text); [[w.white-making-of-the-president-1969]], 254–56 (the acceptance); [[w.zelizer-fierce-urgency-of-now]], 306 (the acceptance: "The long dark night for America is about to end"; the "forgotten Americans"; Agnew chosen); [[w.goldberg-barry-goldwater]], 253 (Nixon praises Goldwater''s "forgotten Americans—the non shouters, the non demonstrators"; Goldberg gives no day). The time is the speech''s, 10:53 to about 11:33 p.m. [[w.witcover-resurrection-of-richard-nixon]], 357–60; [[w.buchanan-greatest-comeback]], 316–17, 336–37 (the close; the forgotten Americans); [[w.ambrose-nixon]], vol. 2, 175–76. [[w.aitken-nixon]], ch. 16 at n.25 (the forgotten Americans; "I see another child" and the closing). [[w.farrell-richard-nixon]], 324, 333, 335, 336 ("the lift of a driving dream"; the forgotten Americans; the acceptance, its text to the close); [[w.black-richard-m-nixon]], 536 (the acceptance at 11 p.m.; "win this one for Ike"); [[w.buchanan-greatest-comeback]], 338. See [[cal.1968-08-08.elections-1968-miami]]. Names: Nixon, Eisenhower, Mamie Eisenhower.'
     src:
       c: 1336c553
       rows:
@@ -3304,11 +3372,14 @@ entries:
         - 'w.aitken-nixon ch. 16 at n.25: ?'
         - 'w.farrell-richard-nixon 324, 333, 335, 336: 7'
         - 'via w.ambrose-nixon II, 176 n.39: 6'
+        - 'w.black-richard-m-nixon 536: ?'
+        - 'w.buchanan-greatest-comeback 338: ?'
     gloss:
       title: Commentary
       text:
         - 'Tom Huston, an aide, later: Nixon "emotionally related to these people," and "understood when they felt they were being put upon, because he felt he had been put upon" ([[w.farrell-richard-nixon]], 334).'
-    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:mamie-eisenhower, a:polity:prc, a:polity:ussr]
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:mamie-eisenhower, name:johnson-lyndon-b, name:humphrey-hubert-h, ok:fields-time, a:polity:prc, a:polity:ussr]
+    aliases: [cal.1968-09.elections-1968-nixon-26]
     time_range:
       - 1968-08-09T02:53Z
       - 1968-08-09T03:33Z
@@ -3346,21 +3417,22 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     c: Miami Beach, Nixon's suite, Mike Wallace's CBS camera crew filming. When Michigan gives Nixon four votes, Buchanan blurts "We got the Birchers!"; Nixon looks startled, and Wallace agrees to cut it from the tape. Wisconsin, its chairman John MacIver pounded on the back, puts Nixon over. Finch comes in in tears of joy, cursing Reagan; Nixon leads him to another room, out of sight.{1} Nixon, after letting the crew in to record the roll call, later shown on the first *60 Minutes*, sits alone in the middle of the room, the others on sofas behind, keeping score on a yellow pad with a running commentary to David; Pat Nixon rises, pats his shoulder two or three times and walks off.{2}
-    n: '[[w.buchanan-greatest-comeback]], 308–09; [[w.ambrose-nixon]], vol. 2, 170. Made public: 2014 ([[w.buchanan-greatest-comeback]], 308–09). Names: Buchanan, Nixon, Mike Wallace, MacIver, Knowles, Finch, Reagan.'
+    n: '[[w.buchanan-greatest-comeback]], 308–09; [[w.ambrose-nixon]], vol. 2, 170. [[w.black-richard-m-nixon]], 535 (the roll call, filmed for 60 Minutes). Made public: 2014 ([[w.buchanan-greatest-comeback]], 308–09). Names: Buchanan, Nixon, Mike Wallace, MacIver, Knowles, Finch, Reagan.'
     src:
       c: 3695a8d3
       rows:
         - 'w.buchanan-greatest-comeback 308–09: 1'
         - 'w.ambrose-nixon vol. 2, 170: 1, 2'
         - 'via w.ambrose-nixon II, 171 n.33: 2'
+        - 'w.black-richard-m-nixon 535: ?'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:mike-wallace, name:john-maciver, name:knowles-warren-p, name:finch-robert-h, name:reagan-ronald, a:place:miami-beach, a:place:michigan, a:place:wisconsin]
   - id: cal.1968-08-08.elections-1968-miami-22
     when: Aug. 8
     date: '1968-08-08'
     place: miami-beach
     thread: elections-1968-miami
-    c: 'Miami Beach. As Nixon names Agnew, Mike Wallace, close enough to the campaign to have been sounded out as press secretary, yells at Buchanan that it is an outrage and they have lost the election; the charge of racism, from Agnew''s handling of the April riots, is the press corps'' too. Buchanan is elated: he had sent Nixon clippings of Agnew lacerating civil rights leaders who would not denounce Carmichael.'
-    n: '[[w.buchanan-greatest-comeback]], 314. Made public: 2014 ([[w.buchanan-greatest-comeback]], 314). Names: Mike Wallace, Buchanan, Nixon, Agnew, Carmichael.'
+    c: 'Miami Beach. As Nixon names Agnew, Mike Wallace, close enough to the campaign to have been sounded out as press secretary, yells at Buchanan that it is an outrage and they have lost the election; a charge of "racist" is made, from Agnew''s handling of the April riots, and Wallace''s reaction, Buchanan writes, is that of most of the press corps. Buchanan is elated: he had sent Nixon clippings of Agnew lacerating civil rights leaders who would not denounce Carmichael.'
+    n: '[[w.buchanan-greatest-comeback]], 314. Made public: 2014 ([[w.buchanan-greatest-comeback]], 314). Names: Mike Wallace, Buchanan, Nixon, Agnew, Carmichael. The line is set to the page, Buchanan, 314.'
     tags: [name:mike-wallace, name:buchanan-patrick-j, name:nixon-richard-m, name:agnew-spiro-t, name:carmichael-stokely, a:place:miami-beach]
   - id: cal.1968-08-08.elections-1968-miami-23
     when: Aug. 8
@@ -3372,44 +3444,23 @@ entries:
     c: 'Miami Beach, Nixon''s suite. Nixon and Buchanan alone watch Agnew meet a hostile press, unintimidated, crisp and tough. After ten minutes Nixon: "Buchanan, I think we''ve got ourselves a hanging judge."'
     n: '[[w.buchanan-greatest-comeback]], 314–15. Made public: 2014 ([[w.buchanan-greatest-comeback]], 314–15). Names: Nixon, Buchanan, Agnew.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:agnew-spiro-t, a:place:miami-beach]
-  - id: cal.1968-08-08.elections-1968-miami-24
-    when: Aug. 8
-    date: '1968-08-08'
-    place: miami-beach
-    thread: elections-1968-miami
-    part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'Miami Beach. Nixon''s meeting of the writing staff: Buchanan recalls no discussion of Agnew, nor any consensus on a candidate.'
-    n: '[[w.buchanan-greatest-comeback]], 314. Names: Nixon, Buchanan, Agnew.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:agnew-spiro-t, a:place:miami-beach]
   - id: cal.1968-08-08.press-and-broadcasting
     when: Aug. 8
     date: '1968-08-08'
     thread: press
     also: [elections-1968-miami]
-    c: 'Frank DeFilippo, Baltimore *News-American*: ordinary speech, but its delivery added a second dimension, Agnew''s flat nasal voice choking through two octaves, with finger stabs and clenched fists Marylanders do not know.'
+    follows:
+      - cal.1968-08-07.elections-1968-miami-6
+    c: 'Frank DeFilippo, Baltimore *News-American*: many listeners thought the speech ordinary, but its delivery added a second dimension: Agnew''s voice, ordinarily flat and nasal, choked through two octaves, and Marylanders used to seeing him grip the rostrum saw finger stabs, clenched fists and hand-waving.'
     n: '[[w.witcover-white-knight]], 224. See [[cal.1968-08-07.elections-1968-miami-6]]. Names: DeFilippo, Agnew.'
     tags: [name:frank-defilippo, name:agnew-spiro-t, a:place:baltimore]
-  - id: cal.1968-08-08.elections-1968-miami-26
-    when: Aug. 8, about 3 a.m.
-    date: '1968-08-08'
-    time: 1968-08-08T07:00Z
-    time_approx: true
-    place: miami-beach
-    thread: elections-1968-miami
-    part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'Three post-nomination meetings are to test, not open, Nixon''s choice; an aide later: "like the letters," to make everyone feel "in on it." Agnew is not invited; the liberal wing is notably absent.'
-    n: '[[w.witcover-white-knight]], 225–26. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t]
-    time_zone: America/New_York
   - id: cal.1968-08-08.elections-1968-miami-29
     when: Aug. 8, before 5 a.m.
     date: '1968-08-08'
     place: miami-beach
     thread: elections-1968-miami
-    follows:
-      - cal.1968-08-08.elections-1968-miami-26
     part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'At the first meeting, by a participant, Nixon raises Agnew only "to give the guy a credential," and winds up without a decision: "So your general advice is that I pick a centrist."'
+    c: 'At the first meeting, Nixon''s question about Agnew goes on, "That was a hell of a nominating speech he made," and he ends without a decision: "So your general advice is that I pick a centrist."'
     n: '[[w.witcover-white-knight]], 226. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew.'
     tags: [name:nixon-richard-m, name:agnew-spiro-t]
     time_range:
@@ -3417,6 +3468,15 @@ entries:
       - 1968-08-08T10:00Z
     time_band: predawn
     time_zone: America/New_York
+  - id: cal.1968-08-08.elections-1968-miami-40
+    when: Aug. 8
+    date: '1968-08-08'
+    place: miami-beach
+    thread: elections-1968-miami
+    part_of: cal.1968-08-08.elections-1968-miami-4
+    c: Agnew, asked at his news conference what strength he adds to the ticket, says he cannot analyze any strength he brings.
+    n: '[[w.witcover-white-knight]], 230. Names: Agnew.'
+    tags: [name:agnew-spiro-t]
   - id: cal.1968-08-08.elections-1968-miami-35
     when: Aug. 8
     date: '1968-08-08'
@@ -3425,7 +3485,7 @@ entries:
     follows:
       - cal.1968-08-08.elections-1968-miami-29
     part_of: cal.1968-08-08.elections-1968-miami-2
-    c: At the second Nixon lists nine or ten names from the first, Agnew among them, without enthusiasm; Billy Graham suggests Hatfield, Goldwater Scranton, whom Nixon says is not interested.
+    c: By one account Nixon opens the second meeting by listing nine or ten names mentioned at the first, Agnew's among them, and makes no recommendation. Agnew's name draws no outpouring of support, even when Nixon asks about him and his nominating speech. Billy Graham is said to toss out Mark Hatfield's name; Goldwater reportedly suggests Scranton, and Nixon indicates that Scranton had said he was not interested.
     n: '[[w.witcover-white-knight]], 226–27. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Graham, Hatfield, Goldwater, Scranton, Agnew.'
     tags: [name:nixon-richard-m, name:graham-billy, name:hatfield-mark-o, name:goldwater-barry-m, name:scranton-william-w, name:agnew-spiro-t]
   - id: cal.1968-08-08.elections-1968-miami-37
@@ -3440,14 +3500,21 @@ entries:
     cut_from:
       '5': '2'
       '6': '2'
-    n: '[[w.witcover-white-knight]], 227, 228–29; [[w.ambrose-nixon]], vol. 2, 173–74. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew, Finch, Morton.'
+    n: '[[w.witcover-white-knight]], 227, 228–29; [[w.ambrose-nixon]], vol. 2, 173–74. [[w.black-richard-m-nixon]], 536 (Finch''s reasons; no question on finances). Check: Black, 536, gives among Finch''s reasons that both men come from California, though Nixon now lives in New York. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Agnew, Finch, Morton.'
     src:
       c: 6a11bb15
       rows:
         - 'w.witcover-white-knight 227, 228–29: 1'
         - 'w.ambrose-nixon vol. 2, 173–74: 1, 5, 6, 3, 4'
         - 'via w.ambrose-nixon II, 173 n.36: 6'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:finch-robert-h, name:morton-rogers-c-b]
+        - 'w.black-richard-m-nixon 536: ?'
+    gloss:
+      title: Commentary.
+      text:
+        - 'A Nixon intimate, later, to Witcover: Nixon never seriously meant to choose Finch, but was casting around for another name; "It would be like Nixon picking himself to run for Vice-President." Finch was also regarded as a liberal whose choice might offend Reagan ([[w.witcover-white-knight]], 228).'
+        - 'Witcover (1972): several insiders confirm that when Nixon acted he regarded Agnew as a moderate with credentials in civil rights who had only reacted understandably to the militancy and crises around him ([[w.witcover-white-knight]], 228).'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:finch-robert-h, name:morton-rogers-c-b, name:reagan-ronald]
+    aliases: [cal.1968.elections-1968-nixon-34]
   - id: cal.1968-08-08.elections-1968-miami-25
     when: Aug. 8, late morning
     date: '1968-08-08'
@@ -3456,7 +3523,7 @@ entries:
     follows:
       - cal.1968-08-08.elections-1968-miami-37
     part_of: cal.1968-08-08.elections-1968-miami-2
-    c: 'Six insiders weigh Volpe, Agnew, Baker, Morton and Finch: Baker too inexperienced; Morton only a congressman; Finch a lieutenant governor and Nixon crony; Volpe, though Italian Catholic, could not carry his own primary against a write-in.'
+    c: 'By various reports six insiders weigh as many as five names, Volpe, Agnew, Baker, Morton and Finch: Baker too inexperienced; Morton only a congressman; Finch only a lieutenant governor and a Nixon crony; Volpe, though Italian Catholic, could not carry his own primary against a write-in.'
     n: '[[w.witcover-white-knight]], 227–28. See [[cal.1968-08-08.elections-1968-miami-2]]. Names: Nixon, Volpe, Baker, Morton, Finch, Agnew.'
     tags: [name:nixon-richard-m, name:volpe-john-a, name:baker-howard-h-jr, name:morton-rogers-c-b, name:finch-robert-h, name:agnew-spiro-t]
     time_range:
@@ -3477,8 +3544,12 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     also: [maryland]
-    c: 'Agnew, in his Eden Roc suite, puts off flying to Freeport with the Walter Joneses, to golf and swim: first one of about ten considered, then "one of four"; Jones cancels the plane and goes to the suite about 9:30.'
+    c: Agnew, in his Eden Roc suite, had planned to fly to Freeport with the Walter Joneses, to golf and swim. By Jones's account Agnew telephones, one of about ten still considered, and will hang around a while, then telephones again, "I'm one of four"; Jones cancels the plane and goes down to the suite about 9:30.
     n: '[[w.witcover-white-knight]], 229. Names: Agnew, Jones.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Jones, later, to Witcover: they "never would have made reservations if there had been any arrangement or agreement that he was a serious candidate" ([[w.witcover-white-knight]], 229).'
     tags: [name:agnew-spiro-t, name:j-walter-jones]
     time_range:
       - 1968-08-08T10:00Z
@@ -3500,8 +3571,12 @@ entries:
     thread: elections-1968-miami
     follows:
       - cal.1968-08-08.elections-1968-miami-4
-    c: 'In Mitchell''s suite Agnew, with Price and Flanigan, picks nominators: Morton to nominate; Lindsay, asked first and by Agnew himself, and Percy to second; Lindsay takes it as a haven from a fool''s errand.'
+    c: 'In Mitchell''s suite Agnew discusses his nominators with his staff and Nixon aides, Ray Price and Peter Flanigan among them: Morton to nominate; of Percy and Lindsay, liberals, Agnew chooses Lindsay first and telephones him to second, and Lindsay accepts; Percy, also asked, agrees.'
     n: '[[w.witcover-white-knight]], 231. See [[cal.1968-08-08.elections-1968-miami-19]]. Names: Agnew, Price, Flanigan, Lindsay, Percy, Morton.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Lindsay, who could see a challenge to Agnew as a fool''s errand, seized the offer as a haven and a chance to show party regularity, and seconded without saying much about Agnew ([[w.witcover-white-knight]], 231).'
     tags: [name:agnew-spiro-t, name:price-raymond-k-jr, name:flanigan-peter-m, name:lindsay-john-v, name:percy-charles-h, name:morton-rogers-c-b]
   - id: cal.1968-08-08.elections-1968-miami-38
     when: Aug. 8
@@ -3517,6 +3592,16 @@ entries:
         - 'w.ambrose-nixon vol. 2, 174–75: all'
         - 'via w.ambrose-nixon II, 176 n.39: F'
     tags: [name:nixon-richard-m, name:lindsay-john-v, name:romney-george-w, name:mitchell-john-n, name:agnew-spiro-t]
+  - id: cal.1968-08-08.elections-1968-miami-41
+    when: Aug. 8
+    date: '1968-08-08'
+    place: miami-beach
+    thread: elections-1968-miami
+    follows:
+      - cal.1968-08-08.elections-1968-miami-16
+    c: 'Nixon is only the eighth person, and second Republican, renominated for President by a major party after losing the first attempt. On the way to the podium Nixon tells Sander Vanocur of NBC: "The office seeks the man, and it did not seek me in 1960, but it does now." In the speech Nixon tells Nixon''s own life in the third person: "He dreams of faraway places." Nixon''s greatest applause in Miami is for "No one will use the American flag as a doormat when I am president," said on arriving, and for "the long, dark night for America is about to end."'
+    n: '[[w.black-richard-m-nixon]], 536–37. Names: Nixon, Vanocur.'
+    tags: [name:nixon-richard-m, name:sander-vanocur, a:place:miami]
   - id: cal.1968-08-09.court-fortas
     when: Aug. 9
     date: '1968-08-09'
@@ -3857,6 +3942,7 @@ entries:
   - id: cal.1968-08-09.king
     when: Aug. 9
     date: '1968-08-09'
+    place: memphis
     thread: king
     c: Ray writes Stoner about Stoner's representing him in a libel matter.
     n: '[[w.hsca-final-report]], 382. To check: Letter, James Earl Ray to J. B. Stoner, Aug. 9, 1968, re representation in libel matter (MLK document 110108) (cited by [[w.hsca-final-report]], 382 n.73). Made public: [[w.hsca-final-report]] (1979). Names: Ray, Stoner.'
@@ -3878,7 +3964,7 @@ entries:
     place: miami-beach
     thread: elections-1968-miami
     c: Miami Beach. After his acceptance speech Nixon, back at the hotel amid a party, puts his arm around Gavin, who suggested and helped craft its close, draws him apart, and speaks to him for minutes, so that all see his gratitude.
-    n: '[[w.buchanan-greatest-comeback]], 317. Made public: 2014 ([[w.buchanan-greatest-comeback]], 317). Names: Nixon, Gavin. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 317. Made public: 2014 ([[w.buchanan-greatest-comeback]], 317). Names: Nixon, Gavin. Check: the day, inferred: "After midnight" following the Aug. 8 acceptance speech.'
     tags: [name:nixon-richard-m, name:bill-gavin, a:place:miami-beach]
   - id: cal.1968-08-09.elections-1968-nixon-2
     when: Aug. 9
@@ -3886,7 +3972,7 @@ entries:
     place: miami-beach
     thread: elections-1968-nixon
     also: [press, maryland]
-    c: 'To an interviewer in his Eden Roc suite, Agnew frets at being made to seem "a little to the right of King Lear" and defends his civil rights record unprompted by Nixon: he passed the first local public-accommodations law south of the Mason-Dixon line; were he what is painted, Lindsay and Percy would never have seconded him. "But this doesn''t mean that I condone violence."'
+    c: 'To an interviewer in his Eden Roc suite, Agnew frets at being made to seem "a little to the right of King Lear" and defends his civil rights record, on his own and not, he stresses, at Nixon''s instruction: he passed the first local public-accommodations law south of the Mason-Dixon line; were he what is painted, Lindsay and Percy would never have seconded him. "But this doesn''t mean that I condone violence."'
     n: '[[w.witcover-white-knight]], 234–35. "For the son of an immigrant who felt the sting of discrimination, it''s hard to be referred to as a bigot" (234–35). Check: the day is given as "the next day". See [[cal.1968-08.elections-1968-nixon-10]]. Names: Agnew, Lindsay, Nixon, Percy.'
     tags: [ok:name-untagged, name:agnew-spiro-t, name:lindsay-john-v, name:nixon-richard-m, name:percy-charles-h]
   - id: cal.1968-08-09.elections-1968-nixon-3
@@ -3917,6 +4003,13 @@ entries:
         - 'via x.1968-08-08.safire-nixon-diary-aug-8-1968: all'
     tags: [name:nixon-richard-m, name:safire-william, name:rockefeller-nelson, name:lindsay-john-v, name:eisenhower-dwight-d]
     time_zone: America/New_York
+  - id: cal.1968-08-09.transition-and-staff
+    when: Aug. 9
+    date: '1968-08-09'
+    thread: transition-and-staff
+    c: Lesh writes to John Barrow of the Armed Forces Staff College that the Political-Military Group, chaired by the Deputy Assistant Secretary for Politico-Military Affairs with ISA, the Joint Chiefs, CIA, AID, USIA and others represented, has been very active since its founding in late 1967.
+    n: '[FRUS 1964–68, XXXIII, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v33/d129), n.3. Made public: FRUS 1964–68, XXXIII (2004). To check: Lesh to Barrow, Aug. 9, 1968, RG 59, S/P Files (cited by FRUS 1964–68, XXXIII, doc. 129 n.3). See [[cal.1967-10-20.transition-and-staff]]. Names: Lesh, Barrow.'
+    tags: [name:lesh-donald-r, name:barrow-john-r]
   - id: cal.1968-08-10.elections-1968
     when: Aug. 10
     date: '1968-08-10'
@@ -3925,7 +4018,7 @@ entries:
     thread: elections-1968-nixon
     also: [vietnam]
     c: 'The LBJ Ranch, 12:25 p.m.{1} Johnson briefs Nixon and Agnew, with Rusk, Helms and Vance, back from Paris.{2} Helms: Czechoslovakia "eased, not over"; Vietnam "at the tensest point."{3} Lunch after.{4} Nixon first tells Johnson he will not undercut the Paris negotiations; Johnson assures him again that he will not halt the bombing north of the DMZ until Hanoi makes concessions. Johnson tours him about the ranch and drives him to the helicopter, where Johnson''s dog Yuki darts aboard: "Dick, here you''ve got my helicopter, you''re after my job, and now you''re gonna take my dog." Nixon: two out of three is enough.{5} Nixon later: after Johnson told him there was cause for optimism, "I knew what was coming"; "Events could cut down a lead as big as ours."{6}'
-    n: 'FRUS 1964–68, VI, doc. [327](https://history.state.gov/historicaldocuments/frus1964-68v06/d327); XVII, doc. [78](https://history.state.gov/historicaldocuments/frus1964-68v17/d78). [[w.nixon-rn]], 316 (the briefing at the ranch; lunch); [[w.cq-weekly-report]], Aug. 16, 1968, 2181 (the briefing at the Ranch, two hours; Rusk, Helms, Vance). [[w.clifford-counsel-to-the-president-2]], 563 (Johnson''s account to Clifford: Nixon would not criticize so long as the administration did not "soften" its position); [[w.bernstein-guns-or-butter]], 511, 518 (Nixon not to criticize while Johnson holds firm; Clifford "appalled"); [[w.johnson-white-house-diary]], 702–03 (Aug. 10, LBJ Ranch: "Secretary Rusk, Dick Helms, and Cy Vance came down by plane early this morning for the briefing with the new Republican candidates and sat on the lawn with Lyndon"; Nixon "about noon," cordial and confident, Agnew behind him; "the men worked for about an hour and a half" and then lunch, steak and fresh corn, with Rusk and Agnew beside Mrs. Johnson and Nixon on Johnson''s right; Pat Nixon and Mrs. Agnew invited, Mrs. Nixon declined for a daughter''s sore throat; the diary gives no hour 12:25, no Helms or Czechoslovakia remarks, no Paris); [[w.witcover-resurrection-of-richard-nixon]], 361; [[w.witcover-white-knight]], 236 (the flight to Texas and the briefing); [[w.ambrose-nixon]], vol. 2, 178. [[w.farrell-richard-nixon]], 341. Made public: the notes, FRUS 1964–68, XVII (1996) and VI (2002). See [[cal.1968-07-26.elections-1968]]. Names: Nixon, Agnew, Rusk, Helms, Vance, Johnson.'
+    n: 'FRUS 1964–68, VI, doc. [327](https://history.state.gov/historicaldocuments/frus1964-68v06/d327); XVII, doc. [78](https://history.state.gov/historicaldocuments/frus1964-68v17/d78). [[w.nixon-rn]], 316 (the briefing at the ranch; lunch); [[w.cq-weekly-report]], Aug. 16, 1968, 2181 (the briefing at the Ranch, two hours; Rusk, Helms, Vance). [[w.clifford-counsel-to-the-president-2]], 563 (Johnson''s account to Clifford: Nixon would not criticize so long as the administration did not "soften" its position); [[w.bernstein-guns-or-butter]], 511, 518 (Nixon not to criticize while Johnson holds firm; Clifford "appalled"); [[w.johnson-white-house-diary]], 702–03 (Aug. 10, LBJ Ranch: "Secretary Rusk, Dick Helms, and Cy Vance came down by plane early this morning for the briefing with the new Republican candidates and sat on the lawn with Lyndon"; Nixon "about noon," cordial and confident, Agnew behind him; "the men worked for about an hour and a half" and then lunch, steak and fresh corn, with Rusk and Agnew beside Mrs. Johnson and Nixon on Johnson''s right; Pat Nixon and Mrs. Agnew invited, Mrs. Nixon declined for a daughter''s sore throat; the diary gives no hour 12:25, no Helms or Czechoslovakia remarks, no Paris); [[w.witcover-resurrection-of-richard-nixon]], 361; [[w.witcover-white-knight]], 236 (the flight to Texas and the briefing); [[w.ambrose-nixon]], vol. 2, 178. [[w.farrell-richard-nixon]], 341; [[w.black-richard-m-nixon]], 537 (the Texas briefing). Made public: the notes, FRUS 1964–68, XVII (1996) and VI (2002). See [[cal.1968-07-26.elections-1968]]. Names: Nixon, Agnew, Rusk, Helms, Vance, Johnson.'
     src:
       c: 0a2fc874
       rows:
@@ -3941,6 +4034,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 178: 5'
         - 'w.farrell-richard-nixon 341: 6'
         - 'via w.ambrose-nixon II, 178 n.4: 5'
+        - 'w.black-richard-m-nixon 537: ?'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:agnew-spiro-t, name:rusk-dean, name:helms-richard, name:vance-cyrus, a:place:lbj-ranch, a:place:paris, a:polity:cs, a:place:dmz, a:place:hanoi]
   - id: cal.1968-08-10.elections-1968-2
     when: Aug. 10
@@ -4118,6 +4212,17 @@ entries:
     c: Brezhnev is on holiday at Yalta; on Aug. 10 one packet is sent there for Tsukanov.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (Aug. 10–11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (2016). Names: Brezhnev, Tsukanov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:tsukanov, vis:only:ussr, a:place:yalta]
+  - id: cal.1968-08-10.elections-1968-nixon
+    when: Aug. 10
+    date: '1968-08-10'
+    place: lbj-ranch
+    thread: elections-1968-nixon
+    also: [vietnam]
+    follows:
+      - cal.1968-08-10.elections-1968
+    c: Nixon suspects Johnson of trying to resolve or de-escalate the war just before the election, and argues that Nixon stands closer to Johnson's Vietnam policy than the Democrats are likely to; Johnson promises Nixon to make no more preemptive concessions.
+    n: '[[w.black-richard-m-nixon]], 537. Names: Nixon, Johnson.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b]
   - id: cal.1968-08-11.opinion
     when: Aug. 11
     date: '1968-08-11'
@@ -4528,6 +4633,29 @@ entries:
     c: De Gaulle to Prince Xavier de Bourbon, Duke of Parma, thanking him for his message and testimony.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aug. 12, 1968, to Prince Xavier de Bourbon. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Prince Xavier de Bourbon.'
     tags: [name:prince-xavier-de-bourbon-parma, a:polity:fr]
+  - id: cal.1968-08-12.intelligence
+    when: Aug. 12
+    date: '1968-08-12'
+    place: philadelphia
+    thread: intelligence
+    also: [black-nationalism]
+    c: Ghetto informants are to furnish the names of "Afro-American type book stores" and their owners, operators and clientele.
+    n: '[[w.sen-church-final-report-book-ii]], 75–76; [[w.sen-church-final-report-book-ii]], 178; [[w.sen-church-final-report-book-iii]], 254. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Philadelphia Field Office memorandum, Aug. 12, 1968, "Racial Informant" (cited by [[w.sen-church-final-report-book-ii]], 75–76).'
+    src:
+      c: 1ced2c0e
+      rows:
+        - 'w.sen-church-final-report-book-ii 75–76: all'
+        - 'w.sen-church-final-report-book-ii 178: all'
+        - 'via w.sen-church-final-report-book-ii 76 n.317: all'
+        - 'w.sen-church-final-report-book-iii 254: all'
+  - id: cal.1968-08-12.intelligence-2
+    when: Aug. 12–16
+    date: '1968-08-12'
+    thread: intelligence
+    also: [elections-1968-chicago]
+    c: The Army Security Agency asks Army approval on Aug. 12 to send radio monitoring teams to Chicago, and on Aug. 16 the Army commander at Fort Sheridan asks its support for the troops he expects to be called.
+    n: '[[w.sen-church-final-report-book-iii]], 812. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Message from ASA to the Department of the Army, Aug. 12, 1968; message from Fifth Army to the Continental Army Command, Aug. 16, 1968 (cited by [[w.sen-church-final-report-book-iii]], 812 n.179-180).'
+    tags: [ok:fields-place, a:place:chicago]
   - id: cal.1968-08-13.governors-ar
     when: Aug. 13
     date: '1968-08-13'
@@ -4712,9 +4840,14 @@ entries:
     thread: west-germany
     follows:
       - cal.1968-06-24.west-germany
-    c: The Act limiting the secrecy of letters, mail and telecommunications (the Article 10 Act), BGBl. 1968 I 949.
-    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.10 (the editors). The order: after [[cal.1968-06-24.west-germany]], the dates of the two Acts, June 24 and Aug. 13, 1968. To check: BGBl. 1968 I 949. See [[cal.1968-06-24.west-germany]], [[cal.1963-10-02.europe-and-the-alliance-federal-republic-3]]. Check: the day it was signed or promulgated; the place.'
-    tags: [polity:de]
+    c: The Act limiting the secrecy of letters, mail and telecommunications (the Article 10 Act), BGBl. 1968 I 949.{1} It puts mail opening and wiretaps for the U.S. Army under a German parliamentary commission and German hands; the Army's penetrations go on, and in West Berlin, which the law does not reach, it still opens mail and taps.{2}
+    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.10 (the editors). [[w.sen-church-final-report-book-iii]], 819–21. The order: after [[cal.1968-06-24.west-germany]], the dates of the two Acts, June 24 and Aug. 13, 1968. To check: BGBl. 1968 I 949. See [[cal.1968-06-24.west-germany]], [[cal.1963-10-02.europe-and-the-alliance-federal-republic-3]]. Check: the day it was signed or promulgated; the place.'
+    src:
+      c: 4eb98303
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339: 1'
+        - 'w.sen-church-final-report-book-iii 819–21: 2'
+    tags: [polity:de, a:place:west-berlin]
   - id: cal.1968-08-13.soviet-union-leadership-3
     when: Aug. 13
     date: '1968-08-13'
@@ -4941,6 +5074,27 @@ entries:
     c: 'Brezhnev is on holiday at Yalta. Telephoned the reception room: Ponomarev and Kochinyan (Yerevan).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (Aug. 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 276 (2016). Names: Brezhnev, Ponomarev, Kochinyan.'
     tags: [polity:ussr, name:brezhnev-leonid, name:ponomarev-boris-n, name:a-ye-kochinyan, vis:only:ussr, a:place:yalta]
+  - id: cal.1968-08-15.intelligence
+    when: Aug. 15
+    date: '1968-08-15'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    follows:
+      - cal.1968-08-07.intelligence
+    c: After talking with Connell, Hoover tells the Chicago office that the Bureau is "not going to get into anything political" but wants Connell told of extreme action or violence contemplated.
+    n: '[[w.sen-church-final-report-book-ii]], 119; [[w.sen-church-final-report-book-ii]], 237 n.73. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Tolson and others, memorandum, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). The order: after [[cal.1968-08-07.intelligence]], "After talking with Connell" ([[w.sen-church-final-report-book-ii]], 119 n.586). Names: Hoover, Connell. Check: the place.'
+    tags: [name:hoover-j-edgar, name:bill-connell, a:place:chicago]
+  - id: cal.1968-08-15.intelligence-2
+    when: Aug. 15
+    date: '1968-08-15'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967-09-14.intelligence
+    c: The informants of MERRIMAC, the CIA's watch on Washington's dissident groups, are asked for groups' plans and attitudes at meetings, their allies and support and accounts of what was said. By August ten groups are targeted, the results going to other CIA parts and often the FBI. The last reports in CIA files are of late 1968.
+    n: '[[w.sen-church-final-report-book-iii]], 724–25. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA headquarters to the proprietary''s General Manager, memorandum, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-iii]], 724 n.176).'
+    tags: [a:place:washington]
   - id: cal.1968-08-16.defense
     when: Aug. 16
     date: '1968-08-16'
@@ -5759,8 +5913,9 @@ entries:
       - cal.1968-08-20.soviet-union-2
       - cal.1968-08-20.testing-missile-talks-2
     c: Czechoslovakia invaded the night of Aug. 20–21 by the forces of the Soviet Union, Poland, Hungary and Bulgaria, some 250,000 men;{1} East Germany's held back.{2} Dubček and others taken to Moscow.{3} By the Soviet editors' count, the operation, "Danube," puts 24 divisions on the main points on Aug. 21, entering at 18 places from the territory of the USSR, East Germany, Poland and Hungary.{4}
-    n: 'Statement by the President Calling on the Warsaw Pact Allies To Withdraw from Czechoslovakia, [1968–69 Pub. Papers 905](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=215) (Aug. 21, 1968). FRUS 1964–68, XVII, docs. [80](https://history.state.gov/historicaldocuments/frus1964-68v17/d80), [81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81), [82](https://history.state.gov/historicaldocuments/frus1964-68v17/d82); XIV, doc. [289](https://history.state.gov/historicaldocuments/frus1964-68v14/d289); [Johnson and Nixon, 11:22 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-august-21-1968), Conversation WH6808-01-13310 (Miller Center). [[w.longley-lbjs-1968]], 188–93 (Dobrynin, 8 p.m.; the Council at 10:15; Johnson to Nixon); [[w.rusk-as-i-saw-it-1990]], 350–51 (the invasion; the visit not announced); [[w.dobrynin-in-confidence]], 184–86 (Dobrynin with Johnson; Moscow''s message); [[w.dallek-flawed-giant]], 555 (the evening of Aug. 20 Dobrynin tells Johnson that Soviet forces have invaded Czechoslovakia to repress "a conspiracy of the external and internal forces of aggression against the existing social order"; not the hour, the others or Dubček); [[w.johnson-white-house-diary]], 704 (Aug. 20, evening: Mrs. Johnson, listening to Rusk on television, learns of the invasion of Czechoslovakia from the note handed him; "I gathered that Lyndon had learned about this only a short while before, although he and his advisers had concluded at lunch that it might well happen"; a National Security Council meeting "which Lyndon had already called"; Johnson "ate hurriedly and went back to his office"; the diary gives no hour); [[w.schattenberg-brezhnev]], 281 (the tanks in Prague Aug. 21; Dubček and five others taken to Moscow by way of Ukraine); [[w.macfarquhar-maos-last-revolution]], 308 (the Soviet invasion of Czechoslovakia, summer 1968, later justified by the "Brezhnev doctrine"); [[w.khoo-collateral-damage]], 47 (Operation Danube, from midnight Aug. 20–21); [[w.chang-friends-and-enemies]], 278 (the Soviet Union''s invasion and occupation of Czechoslovakia in 1968); [[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 20–21, 1968 (the invasion of Czechoslovakia); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 340 n.59 (the editors). Made public: FRUS 1964–68, XVII (1996). [[w.drea-mcnamara-clifford-and-the-2011]], 497–98 (the invasion; Dobrynin with Johnson; the NSC; no visit announced); [[w.poole-joint-chiefs-of-staff-2012]], 88 (the invasion); [[w.schwartz-lyndon-johnson-and-europe]], 216–18 (the invasion; Dobrynin with Johnson); [[w.johnson-vantage-point]], 487–89 (Dobrynin''s message; the call to Nixon); [[w.buchanan-greatest-comeback]], 319–20 (the invasion; Brezhnev; the Geneva talks torpedoed). [[w.clifford-counsel-to-the-president-2]], 561–62 (the meeting at 10 p.m.: Johnson "double-crossed" by Kosygin; Rusk to Dobrynin, the announcement canceled; Humphrey silent). Order: the invasion ends the day''s plans for the summit, [[cal.1968-08-20.soviet-union-2]], [[cal.1968-08-20.testing-missile-talks-2]]. The time is the invasion''s, the night of Aug. 20–21, Prague. Check: the Soviet editors name East Germany among the states whose forces entered ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 340 n.59); the line has East Germany''s troops held back. To check: [[w.valenta-soviet-intervention-in-czechoslovakia]]; [[w.dawisha-kremlin-and-the-prague]]; [[w.williams-prague-spring-and-its]]; [[w.zubok-failed-empire]]; [[w.garthoff-detente-and-confrontation]]; [[w.kramer-czechoslovak-crisis-and-the]], 155–56 (cited by [[w.khoo-collateral-damage]], 47 n.17). See [[cal.1968-07-15.soviet-union]]. Split under R25b and R17: FRUS XVII, docs. 80 and 81, the Miller Center''s catalogue and the Public Papers give Dobrynin''s call on Johnson (8:15 p.m.), the National Security Council (10:15 p.m.), Johnson''s call to Nixon (11:22 p.m.) and the recorded statement (12:15 p.m., Aug. 21) hours of their own; each is now an entry, and Ball in the Security Council is the entry of Aug. 21 already held. Names: Dubček. Check: Dobrynin: at the White House at 8 P.M., Rostow alone with Johnson, having asked for an hour after 6 by Moscow''s timetable (184–85). Check: Drea has East German contingents among the invaders (497). Check: by Rusk''s account he was before the Democratic platform committee when told, telephoned Dobrynin from the State Department, the invasion "like throwing a dead fish in the president''s face," and had him tell Moscow not to announce the trip; Dobrynin had told him three weeks before that no invasion was planned ([[w.rusk-as-i-saw-it-1990]], 350–51).'
+    n: 'Statement by the President Calling on the Warsaw Pact Allies To Withdraw from Czechoslovakia, [1968–69 Pub. Papers 905](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=215) (Aug. 21, 1968). FRUS 1964–68, XVII, docs. [80](https://history.state.gov/historicaldocuments/frus1964-68v17/d80), [81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81), [82](https://history.state.gov/historicaldocuments/frus1964-68v17/d82); XIV, doc. [289](https://history.state.gov/historicaldocuments/frus1964-68v14/d289); [Johnson and Nixon, 11:22 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-august-21-1968), Conversation WH6808-01-13310 (Miller Center). [[w.longley-lbjs-1968]], 188–93 (Dobrynin, 8 p.m.; the Council at 10:15; Johnson to Nixon); [[w.rusk-as-i-saw-it-1990]], 350–51 (the invasion; the visit not announced); [[w.dobrynin-in-confidence]], 184–86 (Dobrynin with Johnson; Moscow''s message); [[w.dallek-flawed-giant]], 555 (the evening of Aug. 20 Dobrynin tells Johnson that Soviet forces have invaded Czechoslovakia to repress "a conspiracy of the external and internal forces of aggression against the existing social order"; not the hour, the others or Dubček); [[w.johnson-white-house-diary]], 704 (Aug. 20, evening: Mrs. Johnson, listening to Rusk on television, learns of the invasion of Czechoslovakia from the note handed him; "I gathered that Lyndon had learned about this only a short while before, although he and his advisers had concluded at lunch that it might well happen"; a National Security Council meeting "which Lyndon had already called"; Johnson "ate hurriedly and went back to his office"; the diary gives no hour); [[w.schattenberg-brezhnev]], 281 (the tanks in Prague Aug. 21; Dubček and five others taken to Moscow by way of Ukraine); [[w.macfarquhar-maos-last-revolution]], 308 (the Soviet invasion of Czechoslovakia, summer 1968, later justified by the "Brezhnev doctrine"); [[w.khoo-collateral-damage]], 47 (Operation Danube, from midnight Aug. 20–21); [[w.chang-friends-and-enemies]], 278 (the Soviet Union''s invasion and occupation of Czechoslovakia in 1968); [[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Aug. 20–21, 1968 (the invasion of Czechoslovakia); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 340 n.59 (the editors). Made public: FRUS 1964–68, XVII (1996). [[w.drea-mcnamara-clifford-and-the-2011]], 497–98 (the invasion; Dobrynin with Johnson; the NSC; no visit announced); [[w.poole-joint-chiefs-of-staff-2012]], 88 (the invasion); [[w.schwartz-lyndon-johnson-and-europe]], 216–18 (the invasion; Dobrynin with Johnson); [[w.johnson-vantage-point]], 487–89 (Dobrynin''s message; the call to Nixon); [[w.buchanan-greatest-comeback]], 319–20 (the invasion; Brezhnev; the Geneva talks torpedoed); [[w.zubok-failed-empire]], 190, 208; [[w.wicker-one-of-us]], 289 (Soviet tanks and more than two hundred thousand Warsaw Pact troops; Dubček and the reformers lose their positions); [[w.black-richard-m-nixon]], 538 (the invasion). [[w.clifford-counsel-to-the-president-2]], 561–62 (the meeting at 10 p.m.: Johnson "double-crossed" by Kosygin; Rusk to Dobrynin, the announcement canceled; Humphrey silent). Order: the invasion ends the day''s plans for the summit, [[cal.1968-08-20.soviet-union-2]], [[cal.1968-08-20.testing-missile-talks-2]]. The time is the invasion''s, the night of Aug. 20–21, Prague. Check: the Soviet editors name East Germany among the states whose forces entered ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 340 n.59); the line has East Germany''s troops held back. Check: [[w.zubok-failed-empire]], 208, puts the final decision to invade on Aug. 21. Check: Black, 538, gives a full airborne division and 13 Soviet, one East German and one Polish divisions, 165,000 men and 4,600 tanks, at 20 points. To check: [[w.valenta-soviet-intervention-in-czechoslovakia]]; [[w.dawisha-kremlin-and-the-prague]]; [[w.williams-prague-spring-and-its]]; [[w.garthoff-detente-and-confrontation]]; [[w.kramer-czechoslovak-crisis-and-the]], 155–56 (cited by [[w.khoo-collateral-damage]], 47 n.17). See [[cal.1968-07-15.soviet-union]]. Split under R25b and R17: FRUS XVII, docs. 80 and 81, the Miller Center''s catalogue and the Public Papers give Dobrynin''s call on Johnson (8:15 p.m.), the National Security Council (10:15 p.m.), Johnson''s call to Nixon (11:22 p.m.) and the recorded statement (12:15 p.m., Aug. 21) hours of their own; each is now an entry, and Ball in the Security Council is the entry of Aug. 21 already held. Names: Dubček. Check: Dobrynin: at the White House at 8 P.M., Rostow alone with Johnson, having asked for an hour after 6 by Moscow''s timetable (184–85). Check: Drea has East German contingents among the invaders (497). Check: by Rusk''s account he was before the Democratic platform committee when told, telephoned Dobrynin from the State Department, the invasion "like throwing a dead fish in the president''s face," and had him tell Moscow not to announce the trip; Dobrynin had told him three weeks before that no invasion was planned ([[w.rusk-as-i-saw-it-1990]], 350–51).'
     src:
+      c: d184466e
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=215: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d80: 1'
@@ -5781,6 +5936,9 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Aug. 20–21, 1968: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 340 n.59: 4'
         - 'w.buchanan-greatest-comeback 319–20: ?'
+        - 'w.wicker-one-of-us 289: ?'
+        - 'w.black-richard-m-nixon 538: ?'
+        - 'w.zubok-failed-empire 190, 208: 1, 2, 3, 4'
     tags: [name:dubcek-alexander, a:polity:cs, a:polity:ussr, a:polity:pl, a:polity:hu, a:polity:bg, a:polity:ddr, a:place:moscow]
     short: Czechoslovakia invaded
     variants:
@@ -6160,7 +6318,7 @@ entries:
     follows:
       - cal.1968-08-20.soviet-union-czechoslovakia-2
     c: 'The National Security Council, 10:15 p.m.: the visit to the Soviet Union not to be announced.{1} Johnson says he feels "double-crossed" by Kosygin; by Clifford''s account, Humphrey says nothing.{4} Two hours before, by Clifford''s account, Dobrynin delivered to Johnson an urgent message from Moscow that the Czechoslovak government had asked the Warsaw Pact for "assistance by military forces." At the meeting, in the Cabinet Room, Rusk leaves the room to tell Dobrynin the joint announcement of the summit is canceled.{3} Present: Johnson, Humphrey, Rusk, Clifford, Wheeler, Helms, Ball, Rostow, Leonard Marks, Christian and Tom Johnson. Johnson: Dobrynin called him late that day with a very "urgent" message; "It is aggression." His instruction: call in Dobrynin; "Tell him we won''t make announcement"; tell him the Council has been asked to meet. Humphrey: "We need to show caution."{2}'
-    n: '[FRUS 1964–68, XVII, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81) (notes of the emergency meeting, 10:15 p.m.: "Tell him we won''t make announcement"); XIV, doc. [289](https://history.state.gov/historicaldocuments/frus1964-68v14/d289) (editorial note: at 10:15 p.m. a decision to tell Dobrynin the U.S. Government would not announce the visit). Works read for this part of the entry it was split from: [[w.longley-lbjs-1968]], 188–93 (the Council at 10:15); [[w.drea-mcnamara-clifford-and-the-2011]], 497–98 (the NSC; no visit announced); [[w.clifford-counsel-to-the-president-2]], 561–62 (the meeting at 10 p.m.: Johnson "double-crossed" by Kosygin; Rusk to Dobrynin, the announcement canceled; Humphrey silent); [[w.rusk-as-i-saw-it-1990]], 350–51 (the visit not announced). [[w.clifford-counsel-to-the-president-2]], 561; [[w.clifford-counsel-to-the-president-2]], 561–62. Check: Clifford, 562, has Humphrey say nothing at the meeting; the notes (FRUS XVII, doc. 81) give him its last words. Check: Clifford, 561–62, has Humphrey say nothing; the notes of the meeting end with the Vice President on the need "to show caution" ([FRUS 1964–68, XVII, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81)). See [[cal.1968-08-20.soviet-union]]. Names: Humphrey, Rusk, Clifford, Wheeler, Helms, Ball, Rostow, Marks, Christian, Tom Johnson, Dobrynin, Kosygin.'
+    n: '[FRUS 1964–68, XVII, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81) (notes of the emergency meeting, 10:15 p.m.: "Tell him we won''t make announcement"); XIV, doc. [289](https://history.state.gov/historicaldocuments/frus1964-68v14/d289) (editorial note: at 10:15 p.m. a decision to tell Dobrynin the U.S. Government would not announce the visit). Works read for this part of the entry it was split from: [[w.longley-lbjs-1968]], 188–93 (the Council at 10:15); [[w.drea-mcnamara-clifford-and-the-2011]], 497–98 (the NSC; no visit announced); [[w.clifford-counsel-to-the-president-2]], 561–62 (the meeting at 10 p.m.: Johnson "double-crossed" by Kosygin; Rusk to Dobrynin, the announcement canceled; Humphrey silent); [[w.rusk-as-i-saw-it-1990]], 350–51 (the visit not announced). [[w.clifford-counsel-to-the-president-2]], 561; [[w.clifford-counsel-to-the-president-2]], 561–62; [[w.wicker-one-of-us]], 289 (the Moscow arms-control visit canceled). Check: Clifford, 562, has Humphrey say nothing at the meeting; the notes (FRUS XVII, doc. 81) give him its last words. Check: Clifford, 561–62, has Humphrey say nothing; the notes of the meeting end with the Vice President on the need "to show caution" ([FRUS 1964–68, XVII, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v17/d81)). Check: Wicker, 289, has Johnson scheduled to fly to Moscow the day of the invasion. See [[cal.1968-08-20.soviet-union]]. Names: Humphrey, Rusk, Clifford, Wheeler, Helms, Ball, Rostow, Marks, Christian, Tom Johnson, Dobrynin, Kosygin.'
     src:
       c: 70e2f553
       rows:
@@ -6170,6 +6328,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d81: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 561: 3'
         - 'w.clifford-counsel-to-the-president-2 561–62: 4'
+        - 'w.wicker-one-of-us 289: ?'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:rusk-dean, name:clifford-clark, name:wheeler-earle, name:helms-richard, name:ball-george-w, name:rostow-walt-w, name:marks-leonard-h, name:christian-george, name:johnson-tom, name:dobrynin-anatoly, name:kosygin-aleksei, a:polity:ussr, a:place:moscow, a:polity:cs]
     time_zone: America/New_York
   - id: cal.1968-08-20.soviet-union-czechoslovakia-4
@@ -6593,9 +6752,20 @@ entries:
     date: '1968-08-21'
     place: detroit
     thread: elections-1968-nixon
-    c: 'Detroit, the Veterans of Foreign Wars'' 69th convention, some 1,500 expecting a pro-Vietnam speech. Agnew speaks of social injustice: with law and order must come justice and equal opportunity, "not, to some, the cracking of black skulls"; "we have too often shut our minds and our consciences to our black countrymen."'
+    c: 'Detroit, the Veterans of Foreign Wars'' 69th convention, some 1,500 expecting a pro-Vietnam speech. Agnew speaks of social injustice: "With law and order must come justice and equal opportunity. Law and order must mean to all of our people the protection of the innocent—not, to some, the cracking of black skulls"; "we have too often shut our minds and our consciences to our black countrymen."'
     n: '[[w.witcover-white-knight]], 239. Agnew''s first major campaign swing, into the Midwest. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:detroit]
+  - id: cal.1968-08-21.intelligence
+    when: Aug. 21
+    date: '1968-08-21'
+    place: chicago
+    thread: intelligence
+    also: [elections-1968-chicago]
+    follows:
+      - cal.1968-08-12.intelligence-2
+    c: Though the Commission has said such monitoring is illegal, the Army sends Army Security Agency teams from Fort Hood and Fort Bragg to Chicago; at three places downtown they monitor citizens, police and commercial bands from Aug. 22 to 31, while no troops are called out.
+    n: '[[w.sen-church-final-report-book-iii]], 812. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Message from the Department of the Army to ASA, Aug. 21, 1968; Brust letter, Dec. 15, 1970 (cited by [[w.sen-church-final-report-book-iii]], 812 n.181-182). The order: after [[cal.1968-08-12.intelligence-2]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 812).'
+    tags: [a:place:chicago]
   - id: cal.1968-08-22.soviet-union
     when: Aug. 22
     date: '1968-08-22'
@@ -6617,12 +6787,13 @@ entries:
     thread: elections-1968-chicago-streets
     also: [war-opposition, civil-disorders]
     c: Chicago, the streets.{1} The Mobilization's march permits refused;{2} some 12,000 police on twelve-hour shifts, about 6,000 of the Illinois National Guard, some 6,000 Army troops. Police shoot a youth of 17 in Old Town.{3}
-    n: '[[w.rights-in-conflict-convention-week]], 3, 67, 116, 133, 211 (the permits refused; the police force, 12,000, on twelve-hour shifts; the Guard, about 6,000 activated, 5,000 mobilized Aug. 23; 6,000 Army troops airlifted Aug. 26; the youth of 17 shot at North Avenue and Wells, the detectives saying he fired first); [[w.cohen-american-pharaoh]], 462–63, 469. Check: Cohen and Taylor give 11,900 police and 7,500 Army troops (462); Dean Johnson of Sioux Falls, S.D., shot Aug. 22 (469). To check: [[w.farber-chicago-68]]; [[w.kusch-battleground-chicago]]; [[w.schultz-no-one-was-killed]]; [[w.mailer-miami-and-the-siege-1968]]; [[w.royko-boss]]; [[w.hayden-reunion]]; [[w.gitlin-sixties]]; [[w.conspiracy-trial]]. See [[cal.1968-08-26.elections-1968]]. Names: Daley.'
+    n: '[[w.rights-in-conflict-convention-week]], 3, 67, 116, 133, 211 (the permits refused; the police force, 12,000, on twelve-hour shifts; the Guard, about 6,000 activated, 5,000 mobilized Aug. 23; 6,000 Army troops airlifted Aug. 26; the youth of 17 shot at North Avenue and Wells, the detectives saying he fired first); [[w.cohen-american-pharaoh]], 462–63, 469; [[w.black-richard-m-nixon]], 538, 539 (538: police, Guard and troops; 539: the permit refused). Check: Cohen and Taylor give 11,900 police and 7,500 Army troops (462); Dean Johnson of Sioux Falls, S.D., shot Aug. 22 (469). Check: Black, 538, has Daley''s police, 9,000, on sixteen-hour shifts, with 17,000 Guardsmen and regular paratroopers. To check: [[w.farber-chicago-68]]; [[w.kusch-battleground-chicago]]; [[w.schultz-no-one-was-killed]]; [[w.mailer-miami-and-the-siege-1968]]; [[w.royko-boss]]; [[w.hayden-reunion]]; [[w.gitlin-sixties]]; [[w.conspiracy-trial]]. See [[cal.1968-08-26.elections-1968]]. Names: Daley.'
     src:
       c: aa8490f4
       rows:
         - 'w.rights-in-conflict-convention-week 3, 67, 116, 133, 211: ?'
         - 'w.cohen-american-pharaoh 462–63, 469: 1, 3'
+        - 'w.black-richard-m-nixon 538, 539: ?'
     tags: [name:daley-richard-j, name:hayden-tom, name:davis-rennie, name:dellinger-david, name:hoffman-abbie, name:rubin-jerry, state:il, city:chicago, a:place:chicago, a:place:illinois]
   - id: cal.1968-08-22.elections-1968-chicago
     when: Aug. 22
@@ -6967,6 +7138,17 @@ entries:
     c: 'Brezhnev speaks by telephone with Mazurov (Prague), Kosygin, Podgorny, Polyansky, Suslov, Kirilenko, Andropov, Ilnitsky (Uzhgorod), Vershinin, I. G. Pavlovsky (Prague), Chervonenko (Prague), Kádár (Budapest), Gomułka (Warsaw), Nikitchenko, Psurtsev, Zholudev and many others. Telephoned him: Kochinyan (Yerevan), Moskalenko and Zimyanin.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 278 (Aug. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 278 (2016). Names: Brezhnev, Mazurov, Kosygin, Podgorny, Polyansky, Suslov, Kirilenko, Andropov, Ilnitsky, Vershinin, I. G. Pavlovsky, Chervonenko, Kádár, Gomułka, Nikitchenko, Psurtsev, L. V. Zholudev, Kochinyan, Moskalenko, Zimyanin.'
     tags: [polity:ussr, name:brezhnev-leonid, name:mazurov-kirill-t, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:andropov-yuriy-vladimirovich, name:yu-v-ilnitsky, name:air-marshal-vershinin, name:i-g-pavlovsky, name:chervonenko-stepan-v, name:kadar-janos, name:gomulka-wladyslaw, name:nikitchenko, name:psurtsev, name:l-v-zholudev, name:a-ye-kochinyan, name:moskalenko, name:zimyanin-mikhail-v, vis:only:ussr, name:gomu-ka-w-adys-aw, a:place:prague, a:place:budapest, a:place:warsaw]
+  - id: cal.1968-08-22.intelligence
+    when: Aug. 22
+    date: '1968-08-22'
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    follows:
+      - cal.1968-08-07.intelligence
+    c: Criswell, Democratic Party treasurer, asks the FBI for the same service, Watson having told him of the great service it performed at the last convention.
+    n: '[[w.sen-church-final-report-book-ii]], 119. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: DeLoach to Tolson, memorandum, Aug. 22, 1968 (cited by [[w.sen-church-final-report-book-ii]], 119). The order: after [[cal.1968-08-07.intelligence]], the same request ([[w.sen-church-final-report-book-ii]], 119 n.586). Names: Criswell, Watson, DeLoach. Check: the place.'
+    tags: [name:criswell-john, name:watson-w-marvin, name:deloach-cartha]
   - id: cal.1968-08-23.soviet-union-czechoslovakia
     when: Aug. 23
     date: '1968-08-23'
@@ -8091,6 +8273,13 @@ entries:
     c: 'Brezhnev speaks by telephone with Podgorny, Kosygin, Suslov, Kirilenko, Shelest (Kiev), Mazurov (Prague), Psurtsev, Yepishev, Ponomarev, Grechko, Gromyko, Andropov and others. Telephoned him: Zimyanin, V. V. Shcherbitsky, Voronov and Polyansky.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 279 (Aug. 25). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 279 (2016). Names: Brezhnev, Podgorny, Kosygin, Suslov, Kirilenko, Shelest, Mazurov, Psurtsev, Yepishev, Ponomarev, Grechko, Gromyko, Andropov, Zimyanin, V. V. Shcherbitsky, Voronov, Polyansky.'
     tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, name:suslov-mikhail-a, name:kirilenko-andrei-p, name:shelest-petro-y, name:mazurov-kirill-t, name:psurtsev, name:epishev, name:ponomarev-boris-n, name:grechko-andrei-a, name:gromyko-andrei, name:andropov-yuriy-vladimirovich, name:zimyanin-mikhail-v, name:v-v-shcherbitsky, name:voronov-gennady-i, name:polyansky-dmitri-s, vis:only:ussr, a:place:kiev, a:place:prague]
+  - id: cal.1968-08-25.vietnam
+    when: Aug. 25–31
+    date: '1968-08-25'
+    thread: vietnam
+    c: In the week 408 Americans are killed in Vietnam, and by American claim 4,755 Vietnamese; since 1961, 27,508 Americans killed and 171,809 wounded.
+    n: '[[w.wicker-one-of-us]], 289–90. Check: the source of the count.'
+    tags: [ok:fields-place]
   - id: cal.1968-08-26.soviet-union-czechoslovakia
     when: Aug. 26
     date: '1968-08-26'
@@ -8767,7 +8956,7 @@ entries:
     place: chicago
     thread: elections-1968-chicago
     c: Buchanan goes through the police line into Grant Park, among a crowd he likens in nastiness to the Pentagon's of 1967; in coat and tie, he is pointed out and called "FBI!" The protesters, mostly in their twenties, curse the police, who stand and take it; after twenty minutes he walks back, surprised at their patience.
-    n: '[[w.buchanan-greatest-comeback]], 323–24. Made public: 2014 ([[w.buchanan-greatest-comeback]], 323–24). Names: Buchanan. Check: the night.'
+    n: '[[w.buchanan-greatest-comeback]], 323–24. Made public: 2014 ([[w.buchanan-greatest-comeback]], 323–24). Names: Buchanan. Check: the night; the page says only "My first night there" (323).'
     tags: [name:buchanan-patrick-j]
   - id: cal.1968-08-27.elections-1968-chicago
     when: Aug. 27
@@ -9359,7 +9548,13 @@ entries:
     thread: intelligence
     also: [students]
     c: 'Headquarters lets an article on "free love" on a university campus be mailed anonymously to college administrators and state officials: free love allows "an atmosphere to build up on campus that will be a fertile field for the New Left."'
-    n: '[[w.sen-church-final-report-book-iii]], 27 & n.113. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Antonio Field Office, memorandum, Aug. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 27 & n.113). See [[cal.1968-05-09.intelligence]]. Check: the report does not say who mailed it. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 27 & n.113; [[w.sen-church-final-report-book-ii]], 242 & n.103. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Antonio Field Office, memorandum, Aug. 27, 1968 (cited by [[w.sen-church-final-report-book-iii]], 27 & n.113). See [[cal.1968-05-09.intelligence]]. Check: the report does not say who mailed it. Check: the place.'
+    src:
+      c: 6b33dbaf
+      rows:
+        - 'w.sen-church-final-report-book-iii 27 & n.113: all'
+        - 'w.sen-church-final-report-book-ii 242 & n.103: all'
+        - 'via w.sen-church-final-report-book-ii 242 n.103: all'
     tags: [city:washington]
   - id: cal.1968-08-27.elections-1968-chicago-26
     when: Aug. 27
@@ -9367,7 +9562,7 @@ entries:
     place: chicago
     thread: elections-1968-chicago
     c: A few blocks north of the Hilton, Buchanan runs into tear gas, is kept out by hotel bellmen, and reaches the Hilton by showing his room key; washing his eyes, he finds Tom Wicker of the *Times* gassed too.
-    n: '[[w.buchanan-greatest-comeback]], 324. Made public: 2014 ([[w.buchanan-greatest-comeback]], 324). Names: Buchanan, Wicker. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 324. Made public: 2014 ([[w.buchanan-greatest-comeback]], 324). Names: Buchanan, Wicker. Check: the day, "The next day" after that first night (324), so inferred.'
     tags: [name:buchanan-patrick-j, name:wicker-tom]
   - id: cal.1968-08-28.elections-1968
     when: Aug. 28
@@ -9393,9 +9588,9 @@ entries:
     thread: elections-1968-chicago-streets
     also: [war-opposition, civil-disorders]
     c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3} White, from the Blackstone''s third floor, counts between 2,000 and 3,000 people; the police charge at about 7:55, the first melee lasts until 8:05, more police arrive at 8:10, and by 8:30 the violence has cooled.{4} Hundreds of mild, nondemonstrating McCarthy and Kennedy supporters outraged and "radicalized"; McCarthy had feared the fight would be misdirected into the streets.{5}'
-    n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15); [[w.buchanan-greatest-comeback]], 126, 325–26 (126: Viet Cong flags and chants at Grant Park; 325–26: the attack seen from the 19th floor); [[w.witcover-resurrection-of-richard-nixon]], 372 (the police clubs, McCarthy and Kennedy supporters, McCarthy''s fear). Check: [[w.debenedetti-american-ordeal]], 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); [[w.whiteside-corridor-of-mirrors]] (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]].'
+    n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15); [[w.buchanan-greatest-comeback]], 126, 325–26 (126: Viet Cong flags and chants at Grant Park; 325–26: the attack seen from the 19th floor); [[w.witcover-resurrection-of-richard-nixon]], 372 (the police clubs, McCarthy and Kennedy supporters, McCarthy''s fear); [[w.black-richard-m-nixon]], 539 (the police riot). Check: [[w.debenedetti-american-ordeal]], 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); [[w.whiteside-corridor-of-mirrors]] (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]].'
     src:
-      c: 80cdc878
+      c: 54f566fa
       rows:
         - 'w.rights-in-conflict-convention-week 2, 8, 233, 236, 255, 261, 356: 1, 2, 3'
         - 'via w.white-making-of-the-president-1969 299 n.7: ?'
@@ -9405,12 +9600,14 @@ entries:
         - 'w.white-making-of-the-president-1969 295–99: 4'
         - 'w.buchanan-greatest-comeback 126, 325–26: ?'
         - 'w.witcover-resurrection-of-richard-nixon 372: 5'
+        - 'w.black-richard-m-nixon 539: ?'
     gloss:
       title: Commentary
       text:
         - 'Nixon (1978): the clashes with the police "erupted into a pitched battle on the night of Humphrey''s nomination"; watching on television, "I did not want to believe my eyes" ([[w.nixon-rn]], 317).'
         - 'Buchanan (2014): Chicago left the Democrats split three ways and unable to reunite, a center-right party able to annex their center-right for a new majority ([[w.buchanan-greatest-comeback]], 329–330).'
         - 'Buchanan (2014): Chicago was the crescendo of the decade, liberalism rejected as a failed ideology; he quotes Lippmann''s "Nixon Is the Only One", Whalen''s (1972) that liberalism''s "nerve failed and it came apart", and Hunter Thompson that Nixon lives in the White House because of that night ([[w.buchanan-greatest-comeback]], 332–334).'
+        - 'Black (2007): the world, and millions of Americans, looked on the Chicago debacle wondering what the United States was becoming ([[w.black-richard-m-nixon]], 540).'
     tags: [state:il, city:chicago, ok:note-substance, a:place:chicago, a:place:michigan]
     variants:
       - field: time
@@ -9418,6 +9615,17 @@ entries:
         witness: w.white-making-of-the-president-1969
         reads: the chant and the charge at "about 7:55 in my notes"
         at: '298'
+  - id: cal.1968-08-28.elections-1968-chicago-streets-5
+    when: Aug. 28
+    date: '1968-08-28'
+    place: chicago
+    thread: elections-1968-chicago-streets
+    also: [war-opposition, civil-disorders]
+    follows:
+      - cal.1968-08-28.elections-1968-chicago
+    c: Of the police riot in front of the Conrad Hilton, Abbie Hoffman says it is "the greatest military blunder since Waterloo."
+    n: '[[w.black-richard-m-nixon]], 539. Names: Hoffman.'
+    tags: [name:hoffman-abbie]
   - id: cal.1968-08-28.latin-america
     when: Aug. 28
     date: '1968-08-28'
@@ -9894,8 +10102,17 @@ entries:
     place: washington
     thread: intelligence
     also: [elections-1968-chicago, press]
-    c: 'Headquarters has Chicago "obtain all possible evidence that would disprove" charges of undue police force at the convention and consider having cooperative news media counter them. Its file note: "the liberal press and the bleeding hearts and the forces on the left" are using the situation to attack the police.'
-    n: '[[w.sen-church-final-report-book-iii]], 25, 7. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Chicago Field Office, memorandum, Aug. 28, 1968 (cited by [[w.sen-church-final-report-book-iii]], 25, 7). See [[cal.1968-05-09.intelligence]]. Check: p. 7 n.22 gives the words on the liberal press as DeLoach to Mohr, Aug. 29, 1964; p. 25 n.107, as this letter''s note. Check: the place.'
+    c: 'Headquarters has Chicago "obtain all possible evidence that would disprove" charges of undue police force at the convention and consider having cooperative news media counter them.{2} Its file note: "the liberal press and the bleeding hearts and the forces on the left" are using the situation to attack the police.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 25, 7; [[w.sen-church-final-report-book-ii]], 16 n.95; [[w.sen-church-final-report-book-ii]], 241 & n.101. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the Chicago Field Office, memorandum, Aug. 28, 1968 (cited by [[w.sen-church-final-report-book-iii]], 25, 7). See [[cal.1968-05-09.intelligence]]. Check: p. 7 n.22 gives the words on the liberal press as DeLoach to Mohr, Aug. 29, 1964; p. 25 n.107, as this letter''s note. Check: the place.'
+    src:
+      c: 1919fdea
+      rows:
+        - 'w.sen-church-final-report-book-iii 25, 7: 2, 3'
+        - 'w.sen-church-final-report-book-ii 16 n.95: 3'
+        - 'w.sen-church-final-report-book-ii 241 & n.101: 2, 3'
     gloss:
       title: Commentary
       text:
@@ -9909,8 +10126,8 @@ entries:
     time_approx: true
     place: chicago
     thread: elections-1968-chicago
-    c: 'Mailer and the former light-heavyweight champion José Torres in Buchanan''s suite, Mailer explaining himself as a "left-conservative," when noise draws them to the window: the police club and drag protesters at Michigan and Balbo. Mailer is silent; Torres curses the police. Buchanan later: police below, unseen, drive onlookers through the Hilton''s glass into the Haymarket Inn, by Jack Newfield.'
-    n: '[[w.buchanan-greatest-comeback]], 325–26. The march of the Poor People''s mule train was let pass and the rest blocked (325). Mailer sees the Democratic Party broken in two before the nation (326). Made public: 2014 ([[w.buchanan-greatest-comeback]], 325–26). Names: Mailer, Torres, Buchanan, Newfield.'
+    c: 'Mailer and the former light-heavyweight champion José Torres in Buchanan''s suite, Mailer explaining himself as a "left-conservative," when noise draws them to the window: the police club and drag protesters at Michigan and Balbo. Mailer is silent; Torres curses the police. By Jack Newfield''s account, police directly below, whom they do not see, drive onlookers through the Hilton''s plate-glass window into the Haymarket Inn.'
+    n: '[[w.buchanan-greatest-comeback]], 325–26. The march of the Poor People''s mule train was let pass and the rest blocked (325). Mailer sees the Democratic Party broken in two before the nation (326). Made public: 2014 ([[w.buchanan-greatest-comeback]], 325–26). Names: Mailer, Torres, Buchanan, Newfield. The line is set to the page, Buchanan, 325–26.'
     tags: [name:mailer-norman, name:jose-torres, name:buchanan-patrick-j, name:newfield-jack, a:place:michigan]
   - id: cal.1968-08-28.elections-1968-chicago-streets-3
     when: Aug. 28
@@ -9937,17 +10154,23 @@ entries:
     date: '1968-08-29'
     place: chicago
     thread: elections-1968-chicago
+    also: [democratic-party]
     follows:
       - cal.1968-08-29.elections-1968-chicago-7
     c: Chicago.{1} Muskie nominated for Vice President, Humphrey's choice, 1,942½;{2} Bond, nominated, too young to serve, 48½.{3}
-    n: '[[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338, 2340 (Harris of Oklahoma nominates Muskie, 8:29 p.m.; Bond nominated 9:10 and withdraws, below the constitutional age; the roll call begun 9:22 p.m.; Muskie''s majority 9:39, when Ohio voted; Daley moves the acclamation 9:54, carried). Check: CQ gives Muskie 1,944½ before he was declared the nominee by acclamation on Daley''s motion, 9:54 p.m.; the majority his at 9:39 when Ohio voted ([[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338). Check: the vote''s record; the Proceedings are not found (not on archive.org), and the figures stand from the entry''s earlier cite, now out of the note. [[w.nixon-rn]], 317 (Muskie, Humphrey''s choice); [[w.buchanan-greatest-comeback]], 288 (Muskie). Order: the nomination after Humphrey named Muskie. To check: [[w.lippman-muskie]]; [[w.muskie-journeys]]. CQ''s chronology (2338) and the Miller Center give Humphrey''s acceptance, Johnson''s calls and the choice of the running mate their own hours; each is an entry of its own. See [[cal.1968-08-28.elections-1968]]. Names: Muskie, Humphrey, Bond, Daley.'
+    n: '[[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338, 2340 (Harris of Oklahoma nominates Muskie, 8:29 p.m.; Bond nominated 9:10 and withdraws, below the constitutional age; the roll call begun 9:22 p.m.; Muskie''s majority 9:39, when Ohio voted; Daley moves the acclamation 9:54, carried). Check: CQ gives Muskie 1,944½ before he was declared the nominee by acclamation on Daley''s motion, 9:54 p.m.; the majority his at 9:39 when Ohio voted ([[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338). Check: the vote''s record; the Proceedings are not found (not on archive.org), and the figures stand from the entry''s earlier cite, now out of the note. [[w.nixon-rn]], 317 (Muskie, Humphrey''s choice); [[w.buchanan-greatest-comeback]], 288 (Muskie). Order: the nomination after Humphrey named Muskie. To check: [[w.lippman-muskie]]; [[w.muskie-journeys]]; White, *The Making of the President, 1968*, 359 (cited by [[w.carter-politics-of-rage-1995]], 384 n.52). CQ''s chronology (2338) and the Miller Center give Humphrey''s acceptance, Johnson''s calls and the choice of the running mate their own hours; each is an entry of its own. See [[cal.1968-08-28.elections-1968]]. Names: Muskie, Humphrey, Bond, Daley, White.'
     src:
       c: 973b2ff3
       rows:
         - 'w.cq-weekly-report Aug. 30, 1968, 2284, 2338, 2340: 1, 2, 3'
         - 'w.nixon-rn 317: 2'
         - 'w.buchanan-greatest-comeback 288: ?'
-    tags: [name:muskie-edmund-s, name:humphrey-hubert-h, name:bond-julian, name:daley-richard-j, a:place:chicago]
+    gloss:
+      title: Commentary
+      text:
+        - 'Theodore White (*The Making of the President, 1968*): Muskie "had proven himself an almost immeasurable asset to the [Democratic] campaign. ... Muskie, a low-key, extraordinarily effective speaker in the New England style, had made trust—trust of people for government, trust of black for white and white for black, trust of Americans in Americans—his keynote" ([[w.carter-politics-of-rage-1995]], 384).'
+    tags: [name:muskie-edmund-s, name:humphrey-hubert-h, name:bond-julian, name:daley-richard-j, a:place:chicago, name:white-theodore-h]
+    aliases: [cal.1969.elections-1968]
     time_range:
       - 1968-08-30T02:22Z
       - 1968-08-30T02:54Z
@@ -10250,8 +10473,18 @@ entries:
     follows:
       - cal.1968-08-29.elections-1968-chicago-10
       - cal.1968-08-29.elections-1968-2
-    c: 'Chicago. Humphrey''s acceptance: "neither mob violence nor police brutality have any place in America." In it he turns to Johnson: "Thank you, Mr. President"; boos are heard in the hall.'
-    n: '[Address Accepting the Presidential Nomination at the Democratic National Convention in Chicago](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-chicago-2) (Aug. 29, 1968). [[w.cq-weekly-report]], Aug. 30, 1968, 2338 (Humphrey began his acceptance speech 10:32 p.m.; the convention adjourned sine die 12:10 a.m., Aug. 30); [[w.humphrey-education-of-a-public-1976]], 393–95 (the acceptance, dictated that afternoon); [[w.solberg-hubert-humphrey]], 370 ("Thank you, Mr. President"); [[w.white-making-of-the-president-1969]], 305–7 (the acceptance: St. Francis; "and Lyndon Johnson ... Thank you, Mr. President"; "neither mob violence nor police brutality"); [[w.albert-little-giant-1990]], 305 (Humphrey''s acceptance in prime time, his opening sentence at 9:00 p.m., "eastern standard time"; not the words or Johnson''s calls). The order: after Muskie''s acceptance, 10:09 ([[cal.1968-08-29.elections-1968-chicago-10]]), and after O''Brien''s plan, "before the acceptance speech" ([[cal.1968-08-29.elections-1968-2]]). See [[cal.1968-08-29.elections-1968]]. Names: Humphrey, Johnson.'
+    c: 'Chicago. Humphrey''s acceptance: "neither mob violence nor police brutality have any place in America." In it he turns to Johnson: "Thank you, Mr. President"; boos are heard in the hall.{1} Nixon can scarcely credit the good fortune of the Democrats'' convention.{2}'
+    n: '[Address Accepting the Presidential Nomination at the Democratic National Convention in Chicago](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-chicago-2) (Aug. 29, 1968). [[w.cq-weekly-report]], Aug. 30, 1968, 2338 (Humphrey began his acceptance speech 10:32 p.m.; the convention adjourned sine die 12:10 a.m., Aug. 30); [[w.humphrey-education-of-a-public-1976]], 393–95 (the acceptance, dictated that afternoon); [[w.solberg-hubert-humphrey]], 370 ("Thank you, Mr. President"); [[w.white-making-of-the-president-1969]], 305–7 (the acceptance: St. Francis; "and Lyndon Johnson ... Thank you, Mr. President"; "neither mob violence nor police brutality"); [[w.albert-little-giant-1990]], 305 (Humphrey''s acceptance in prime time, his opening sentence at 9:00 p.m., "eastern standard time"; not the words or Johnson''s calls). [[w.black-richard-m-nixon]], 540 (Humphrey''s acceptance; thanks to Johnson; Nixon can scarcely credit the good …). The order: after Muskie''s acceptance, 10:09 ([[cal.1968-08-29.elections-1968-chicago-10]]), and after O''Brien''s plan, "before the acceptance speech" ([[cal.1968-08-29.elections-1968-2]]). See [[cal.1968-08-29.elections-1968]]. Names: Humphrey, Johnson.'
+    src:
+      c: 9973e179
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-chicago-2: 1'
+        - 'w.cq-weekly-report Aug. 30, 1968, 2338: ?'
+        - 'w.humphrey-education-of-a-public-1976 393–95: ?'
+        - 'w.solberg-hubert-humphrey 370: ?'
+        - 'w.white-making-of-the-president-1969 305–7: ?'
+        - 'w.albert-little-giant-1990 305: ?'
+        - 'w.black-richard-m-nixon 540: 2'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, a:place:chicago]
     time_zone: America/Chicago
   - id: cal.1968-08-29.elections-1968-chicago-15
@@ -10691,6 +10924,15 @@ entries:
       - 1968-08-30T09:00Z
       - 1968-08-30T09:30Z
     time_zone: Europe/Moscow
+  - id: cal.1968-08-30.intelligence
+    when: Aug. 30
+    date: '1968-08-30'
+    place: washington
+    thread: intelligence
+    also: [civil-disorders]
+    c: The Inspection Division endorses the General Investigative and Domestic Intelligence Divisions' joint proposal to move antiriot and bombing cases to Domestic Intelligence, their work being "so interrelated with the gathering of intelligence" that "overlap constantly occurs."
+    n: '[[w.sen-church-final-report-book-iii]], 535 n.590. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. M. Felt to Clyde Tolson, memorandum, Aug. 30, 1968 (cited by [[w.sen-church-final-report-book-iii]], 535 n.590). Names: W. Mark Felt, Clyde Tolson. Check: the place.'
+    tags: [name:tolson-clyde-a, name:felt-w-mark]
   - id: cal.1968-08-31.elections-1968
     when: Aug. 31
     date: '1968-08-31'
@@ -11313,8 +11555,8 @@ entries:
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aug. 31, 1968, to Kaunda, on Biafra. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Kaunda. Check: the place.'
     tags: [name:kaunda-kenneth-d, a:place:biafra, a:polity:fr, a:place:lagos]
   - id: cal.1968-08.elections-1968-miami-8
-    when: Aug.
-    date: 1968-08
+    when: Aug. 5–8, the convention
+    date: '1968-08-05'
     place: miami-beach
     thread: elections-1968-miami
     c: At the convention Sears, a delegate hunter, calls Mitchell by his first name while instructing him on convention politics; Mitchell takes Buchanan into his suite, puts a finger in his face and rages at "your goddamn friend Sears."
@@ -11454,13 +11696,14 @@ entries:
     place: san-diego
     thread: elections-1968-nixon
     c: 'Mission Bay. Nixon, having let the Agnew choice sink in, telephones Rockefeller, Romney, Shafer, LeVander, Love, Chafee, Evans, Percy, Javits and other doubters, promising visits to those not coming; Thruston Morton, MacGregor and Morse come. Nixon talks to Goldwater by telephone, confers with Reagan; each pledges active help.{1} One by one they come round: Romney first, then Rhodes, Shafer, Scranton, Love, Evans and Percy, at last Javits, Rockefeller, Lindsay and Brooke; Nixon has only to remind them that refusing Goldwater in 1964 almost destroyed the party.{2}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 369; [[w.ambrose-nixon]], vol. 2, 179. Names: Nixon, Rockefeller, Romney, Shafer, LeVander, Love, Chafee, Evans, Percy, Javits, Morton, MacGregor, Morse, Goldwater, Reagan, Agnew.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 369; [[w.ambrose-nixon]], vol. 2, 179. [[w.black-richard-m-nixon]], 537 (the dissidents brought aboard). Names: Nixon, Rockefeller, Romney, Shafer, LeVander, Love, Chafee, Evans, Percy, Javits, Morton, MacGregor, Morse, Goldwater, Reagan, Agnew.'
     src:
       c: 62e4a567
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 369: 1'
         - 'w.ambrose-nixon vol. 2, 179: 2'
         - 'via w.ambrose-nixon II, 179 n.6: 2'
+        - 'w.black-richard-m-nixon 537: ?'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:romney-george-w, name:shafer-raymond-p, name:levander-harold, name:love-john-a, name:chafee-john-h, name:evans-daniel-j, name:percy-charles-h, name:javits-jacob-k, name:morton-thruston-b, name:macgregor-clark, name:morse-frank-b, name:goldwater-barry-m, name:reagan-ronald, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-14
     when: Aug.
@@ -11510,11 +11753,17 @@ entries:
     when: Aug.
     date: 1968-08
     thread: king
-    c: Robert Shelton, imperial wizard of the United Klans of America, says Ray's defense needs money and asks whether Klansmen will give; he means to review the jury list when it can be had, a source tells the FBI.
-    n: '[[w.hsca-final-report]], 379; [[w.hsca-final-report]], 451. To check: FBI letterhead memorandum, July 27, 1969, FBI headquarters file 157-370-66-482 (cited by [[w.hsca-final-report]], 379 n.36). Made public: [[w.hsca-final-report]] (1979). Names: Shelton, Ray.'
+    c: Robert Shelton, imperial wizard of the United Klans of America, says Ray's defense needs money and asks whether Klansmen will give; he means to review the jury list when it can be had, a source tells the FBI.{1} By the later account of George Wilson, a former midwestern Klan leader, the United Klans give Hanes $10,000 for the defense under cover of paying him for North Carolina Klansmen.{2}
+    n: '[[w.hsca-final-report]], 379; [[w.hsca-final-report]], 451; [[w.hsca-final-report]], 380. To check: FBI letterhead memorandum, July 27, 1969, FBI headquarters file 157-370-66-482 (cited by [[w.hsca-final-report]], 379 n.36). Made public: [[w.hsca-final-report]] (1979). Names: Shelton, Ray, George Wilson.'
+    src:
+      c: 3ec0eba5
+      rows:
+        - 'w.hsca-final-report 379: 1'
+        - 'w.hsca-final-report 451: 1'
+        - 'w.hsca-final-report 380: 2'
     gloss:
-      - George Wilson, a former midwestern leader of the United Klans, told a House committee in January 1978 that they had given Hanes $10,000 for Ray's defense under cover of paying him for North Carolina Klansmen; Hanes, Shelton and Melvin Sexton denied any such arrangement ([[w.hsca-final-report]], 379–80).
-    tags: [name:robert-shelton, name:ray-james-earl]
+      - Hanes, Shelton and Melvin Sexton denied any such arrangement ([[w.hsca-final-report]], 379–80).
+    tags: [name:robert-shelton, name:ray-james-earl, name:george-wilson, a:place:north-carolina]
   - id: cal.1968-08.elections-1968-wallace
     when: Aug., mid
     date: 1968-08
@@ -11532,9 +11781,8 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 356. To check: Seymore Trammell, interview by Carter, Jan. 12, 1989 (cited by [[w.carter-politics-of-rage-1995]], 513 n.111); Ed Ewing, interview by Elena Vorbovia (cited by [[w.carter-politics-of-rage-1995]], 513 n.112). See [[cal.1968-09-09.elections-1968-2]]. Names: Trammell, Earl Morgan, Cecil Jackson, Chandler, George Wallace.'
     tags: [name:seymore-trammell, name:earl-morgan, name:cecil-jackson, name:chandler-a-b, name:wallace-george-c]
   - id: cal.1968-08.elections-1968-nixon-17
-    when: Aug., early
-    date: 1968-08
-    at: before 1968-08-01
+    when: Aug. 1–4
+    date: '1968-08-01'
     place: montauk
     thread: elections-1968-nixon
     also: [elections-1968-miami]
@@ -11571,8 +11819,8 @@ entries:
     at: before 1968-08-01
     thread: elections-1968-nixon
     also: [elections-1968-miami]
-    c: 'Buchanan is not in doubt of the nomination: short on the first ballot, favorite sons would free delegations holding Nixon men, for a second-ballot win; neither Rockefeller''s nor Reagan''s people would take the other''s man or second place; if the two deadlock the convention, the delegates come back to Nixon.'
-    n: '[[w.buchanan-greatest-comeback]], 302–03. Made public: 2014 ([[w.buchanan-greatest-comeback]], 302–03). Names: Buchanan, Nixon, Rockefeller, Reagan.'
+    c: 'Buchanan is not in doubt of the nomination: if Nixon comes up short on the first ballot, the favorite sons will free delegations that hold Nixon loyalists, and he will win on the second. Neither Rockefeller''s nor Reagan''s people would take the other''s man or second place; if the two deadlock the convention, the delegates will come back to Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 302–03. Made public: 2014 ([[w.buchanan-greatest-comeback]], 302–03). Names: Buchanan, Nixon, Rockefeller, Reagan. The line is set to the page, Buchanan, 302–03.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:rockefeller-nelson, name:reagan-ronald]
   - id: cal.1968-08.elections-1968-nixon-30
     when: Aug., mid
@@ -11580,18 +11828,23 @@ entries:
     at: before 1968-08-11
     place: san-diego
     thread: elections-1968-nixon
-    c: Mission Bay, where Nixon and his staff plan the fall campaign. He leads Humphrey by fifteen points and pulling away; Mitchell and Stans assure him they will reach the $24 million war chest.
-    n: '[[w.carter-politics-of-rage-1995]], 332. Names: Nixon, John Mitchell, Stans, Humphrey.'
-    tags: [name:nixon-richard-m, name:mitchell-john-n, name:stans-maurice-h, name:humphrey-hubert-h]
+    c: Mission Bay, where Nixon and his staff plan the fall campaign. He leads Humphrey by fifteen points and pulling away; Mitchell and Stans assure him they will reach the $24 million war chest.{1} Nixon leaves Miami with more than the usual convention jump, more than twenty-five points ahead of Wallace.{2} Nixon has spent $9 million becoming the candidate; Stans expects no difficulty raising the rest.{3}
+    n: '[[w.carter-politics-of-rage-1995]], 332; [[w.black-richard-m-nixon]], 537 (Stans; $24 million; Nixon leaves Miami with more than …; Nixon has spent $9 million becoming …). Names: Nixon, John Mitchell, Stans, Humphrey, Wallace.'
+    src:
+      c: ee7de817
+      rows:
+        - 'w.carter-politics-of-rage-1995 332: 1'
+        - 'w.black-richard-m-nixon 537: 2, 3'
+    tags: [name:nixon-richard-m, name:mitchell-john-n, name:stans-maurice-h, name:humphrey-hubert-h, name:wallace-george-c, a:place:miami]
   - id: cal.1968-08.elections-1968-nixon-41
     when: Aug., mid
     date: 1968-08
-    at: after 1968-08-10
+    at: after 1968-08-12
     place: baltimore
     thread: elections-1968-nixon
     also: [maryland]
     c: Back in Baltimore on State business before campaigning, Agnew explains to a welcoming crowd what he meant by shooting looters.
-    n: '[[w.witcover-white-knight]], 238. Names: Agnew.'
+    n: '[[w.witcover-white-knight]], 238. Check: the day, in mid-August. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:baltimore]
   - id: cal.1968-08.elections-1968-nixon-44
     when: Aug., after the convention
@@ -11604,12 +11857,11 @@ entries:
   - id: cal.1968-08.maryland
     when: Aug., mid
     date: 1968-08
-    at: after 1968-08-10
-    place: annapolis
+    at: after 1968-08-12
     thread: maryland
     also: [elections-1968-nixon]
     c: 'Dr. Gilbert Ware, the only black on Agnew''s personal staff, whose appointment was hailed as a racial breakthrough, resigns: he can "no longer accept an association, however peripheral, with positions to which I have fundamental objections."'
-    n: '[[w.witcover-white-knight]], 238. Check: the day. Names: Ware, Agnew.'
+    n: '[[w.witcover-white-knight]], 238. Check: the day; it meets Agnew on the return to Baltimore in mid-August. Names: Ware, Agnew.'
     tags: [name:gilbert-ware, name:agnew-spiro-t]
   - id: cal.1968-08.maryland-2
     when: Aug.
@@ -11617,18 +11869,21 @@ entries:
     at: after 1968-08-08
     thread: maryland
     also: [elections-1968-nixon]
-    c: 'Maryland Democrats sue Agnew: Maryland has no lieutenant governor, and his campaigning for Vice President vacates the chief State office.'
+    c: Maryland Democrats sue Agnew, arguing that, Maryland having no lieutenant governor, Agnew's vice-presidential campaigning constitutes a vacancy in the chief State office.
     n: '[[w.witcover-white-knight]], 238. Check: the court and the outcome. See [[cal.1968-08-11.elections-1968-6]]. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:maryland]
   - id: cal.1968-08.elections-1968-nixon-19
-    when: Aug., early
-    date: 1968-08
-    at: before 1968-08-01
+    when: Aug. 1–4
+    date: '1968-08-01'
     place: montauk
     thread: elections-1968-nixon
     also: [elections-1968-miami, crime-and-hijacking]
-    c: Montauk. Nixon brings Price and Buchanan out while the staff flies to Miami Beach; Buchanan throws a stone past a Secret Service man to test him, and the man, hand on gun, is not amused. Nixon, cloistered for days, telephones for "three paragraphs on crime" for the acceptance speech.
+    c: 'Montauk. Nixon brings Price and Buchanan out while the staff flies to Miami Beach; Buchanan throws a stone past a Secret Service man to test him, and the man, hand on gun, is not amused. Nixon, cloistered for days, telephones for "three paragraphs on crime" for the acceptance speech.{1} Buchanan also drafts Nixon''s statement on crime for the platform committee: "The great preventive of crime is respect for law and the rights of others," he writes.{2}'
     n: '[[w.buchanan-greatest-comeback]], 302. Made public: 2014 ([[w.buchanan-greatest-comeback]], 302). Names: Nixon, Buchanan, Price.'
+    src:
+      c: 22e343b1
+      rows:
+        - 'w.buchanan-greatest-comeback 302: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:price-raymond-k-jr, a:place:miami-beach]
   - id: cal.1968-08.elections-1968-nixon-31
     when: Aug.
@@ -11660,33 +11915,43 @@ entries:
     place: san-diego
     thread: elections-1968-nixon
     also: [press]
-    c: 'After the meeting, at a news conference, Agnew meets the same questions on civil rights and gives the same defense: "Wouldn''t you be concerned if the only questions you got at a press conference were this?" The strategists decide he must first repair his standing as a "centrist."'
-    n: '[[w.witcover-white-knight]], 239. See [[cal.1968-08.elections-1968-nixon-42]]. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
+    follows:
+      - cal.1968-08.elections-1968-nixon-42
+    c: 'San Diego. At a news conference after the meeting with city and county officials, Agnew meets the same questions on civil rights and gives the same defense: "Wouldn''t you be concerned if the only questions you got at a press conference were this?" From these circumstances the Nixon strategists determine that Agnew must first repair his standing as a "centrist."'
+    n: '[[w.witcover-white-knight]], 239. The order: after [[cal.1968-08.elections-1968-nixon-42]], the news conference follows the meeting ([[w.witcover-white-knight]], 239). See [[cal.1968-08.elections-1968-nixon-42]]. Names: Agnew.'
+    tags: [name:agnew-spiro-t, a:place:san-diego]
   - id: cal.1968-08.elections-1968-nixon-33
     when: Aug.–Sept.
     date: 1968-08
     at: after 1968-08-21
     thread: elections-1968-nixon
     also: [press]
-    c: For two weeks Agnew plays the same theme with ideas of his own, the federalization of public welfare and integrated satellite cities in the suburbs to relieve the ghettos, but the press attends to his efforts to balance his civil rights image. In set speeches he is safe; his extemporaneous remarks are the trap.
+    c: For two weeks after the Detroit speech Agnew plays the same theme with ideas of his own, the federalization of public welfare and integrated satellite cities in the suburbs to relieve the inner-city ghettos, but the press attends to his efforts to balance his civil rights image.
     n: '[[w.witcover-white-knight]], 239–40. Names: Agnew.'
-    tags: [name:agnew-spiro-t]
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): in set speeches Agnew was safe; it was the extemporaneous comment, as with most politicians, that posed the pitfalls ([[w.witcover-white-knight]], 240).'
+    tags: [name:agnew-spiro-t, a:place:detroit]
   - id: cal.1968-08.elections-1968-nixon-34
     when: Aug., after the convention
     date: 1968-08
     at: after 1968-08-10
     place: san-diego
     thread: elections-1968-nixon
-    c: 'Mission Bay, after the convention. Nixon tells Agnew he will not watch over his shoulder or second-guess him: mistakes are to be expected, and whatever happens Nixon will stand behind him, knowing from 1952 how a deserted running mate fares.'
-    n: '[[w.witcover-white-knight]], 243. An aide: Nixon would call and say, "Don''t sweat it, you''re doing a fine job" (243). Nothing comes from the *Tricia* on the "squishy soft" line. See [[cal.1968.elections-1968-nixon-20]]. Names: Nixon, Agnew.'
+    c: 'Mission Bay, after the convention. Nixon tells Agnew he will not have to worry about Nixon watching over his shoulder and second-guessing him: there will be mistakes and bloopers, and whatever happens Nixon will stand behind him.'
+    n: '[[w.witcover-white-knight]], 243. An aide: Nixon would call and say, "Don''t sweat it, you''re doing a fine job" (243). See [[cal.1968.elections-1968-nixon-20]]. Names: Nixon, Agnew.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Nixon well knew from 1952, when Eisenhower''s men wanted to throw him over, how a deserted running mate fares, and would not treat his partner so; the attitude sustained Agnew through the hardest hours of the campaign ([[w.witcover-white-knight]], 243).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-35
     when: Aug., late
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-20
     thread: elections-1968-nixon
-    c: Stephen Hess, a fellow at Harvard's Kennedy Institute writing a book, a veteran of Nixon's 1960 and 1962 campaigns, is called by Nixon headquarters to write speeches for Agnew, so far served by Cynthia Rosenwald, William Prendergast, Jim Howard and Robert Goodman, none able to travel much or primarily a speechwriter.
+    c: Stephen Hess, a veteran of Nixon's 1960 and 1962 campaigns, writing a book as a fellow at Harvard's Kennedy Institute, is called by Nixon headquarters to write speeches for Agnew, so far served by Cynthia Rosenwald, who cannot travel much, and by William Prendergast, Jim Howard and Robert Goodman, not primarily speechwriters.
     n: '[[w.witcover-white-knight]], 249. Names: Hess, Agnew, Rosenwald, Prendergast, Howard, Goodman, Nixon.'
     tags: [name:hess-stephen, name:agnew-spiro-t, name:cynthia-rosenwald, name:william-b-prendergast, name:jim-howard, name:robert-goodman, name:nixon-richard-m, ok:name-untagged]
   - id: cal.1968-08.elections-1968-nixon-37
@@ -11694,8 +11959,14 @@ entries:
     date: 1968-08
     at: after 1968-08-10
     thread: elections-1968-nixon
-    c: Sears, whom Agnew at first regards with some wariness, rides all the way on Agnew's jet, the *Michelle Ann II*, named for Agnew's granddaughter; they soon become easy friends, and Sears, in his late twenties, has a positive influence.
-    n: '[[w.witcover-white-knight]], 237. See [[cal.1968-08.elections-1968-nixon-11]]. Names: Sears, Agnew.'
+    follows:
+      - cal.1968-06.elections-1968-nixon-13
+    c: 'Events and Agnew''s gaffes change the plan: Sears rides all the way on Agnew''s jet, the *Michelle Ann II*, named for Agnew''s granddaughter; Agnew at first regards him with some wariness, but they soon become easy friends.'
+    n: '[[w.witcover-white-knight]], 237. The order: after [[cal.1968-06.elections-1968-nixon-13]], the June assignment and the change of plan ([[w.witcover-white-knight]], 237). See [[cal.1968-08.elections-1968-nixon-11]]. Names: Sears, Agnew.'
+    gloss:
+      title: Commentary.
+      text:
+        - 'Witcover (1972): Sears, still in his late twenties, had a pragmatic political mind and a diplomatic touch with Agnew, and was able to exert a positive influence ([[w.witcover-white-knight]], 237).'
     tags: [name:sears-john-p, name:agnew-spiro-t]
   - id: cal.1968-08.elections-1968-nixon-38
     when: Aug.
@@ -11758,18 +12029,17 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 364–65. The order: after [[cal.1968-08.elections-1968-wallace-3]], [[w.carter-politics-of-rage-1995]], 364. To check: William Bradford Huie, "Humanity''s Case Against George Wallace," 2 (cited by [[w.carter-politics-of-rage-1995]], 514 n.138). Names: George Wallace, Jack Wallace, Ralph Adams, Gerald Wallace, Trammell, Cecil Jackson, Earl Morgan.'
     tags: [name:wallace-george-c, name:jack-wallace, name:ralph-adams, name:gerald-wallace, name:seymore-trammell, name:cecil-jackson, name:earl-morgan]
   - id: cal.1968-08.elections-1968-nixon-20
-    when: Aug., early
-    date: 1968-08
-    at: before 1968-08-01
+    when: Aug. 1–4
+    date: '1968-08-01'
     place: montauk
     thread: elections-1968-nixon
     c: 'Montauk. Nixon has Buchanan ask Buckley and James J. Kilpatrick whom they want on the ticket. Kilpatrick, surprised, volunteers Howard Baker; "Can we get Reagan?" Buchanan: maybe, if folks push him.'
     n: '[[w.buchanan-greatest-comeback]], 304. Buckley''s answer, Gardner: [[cal.1968-07.elections-1968-nixon-6]]. Made public: 2014 ([[w.buchanan-greatest-comeback]], 304). Names: Nixon, Buchanan, Buckley, Kilpatrick, Baker, Reagan.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:buckley-william-f-jr, name:james-j-kilpatrick, name:baker-howard-h-jr, name:reagan-ronald]
   - id: cal.1968-08.elections-1968-miami-9
-    when: Aug., early
+    when: Aug., in Miami Beach
     date: 1968-08
-    at: before 1968-08-01
+    at: after 1968-08-01
     place: miami-beach
     thread: elections-1968-miami
     also: [vietnam]
@@ -11789,9 +12059,9 @@ entries:
         - 'Nixon, later, of the convention: the "coolness and confidence" with which John Mitchell controlled it ([[w.carter-politics-of-rage-1995]], 329).'
     tags: [name:nixon-richard-m, name:reagan-ronald]
   - id: cal.1968-08.elections-1968-miami-10
-    when: Aug., early
+    when: Aug., before the 7th
     date: 1968-08
-    at: before 1968-08-01
+    at: before 1968-08-07
     place: miami-beach
     thread: elections-1968-miami
     c: 'Miami Beach. Agnew''s speech nominating Nixon: he rejects a staff draft, his writer Cynthia Rosenwald''s edit, Whalen''s draft (too many long sentences) and Price''s (not like Agnew); Buchanan takes the drafts and in an hour types one in short bursts, which Agnew approves.'
@@ -11802,7 +12072,7 @@ entries:
     date: 1968-08
     at: after 1968-08-09
     thread: elections-1968-miami
-    c: 'Senator John Tower, after the convention: Nixon''s Southern brigade "the thin gray line which never broke."'
+    c: After the convention, Senator John Tower describes Nixon's Southern brigade as the "thin gray line which never broke."
     n: '[[w.carter-politics-of-rage-1995]], 330. To check: [[w.nixon-rn]] (cited by [[w.carter-politics-of-rage-1995]], 509 n.16). Names: Tower, Nixon.'
     gloss:
       title: Commentary
@@ -11833,8 +12103,21 @@ entries:
     place: chicago
     thread: intelligence
     also: [war-opposition, elections-1968-chicago]
-    c: Chicago copies the National Mobilization Committee's blank housing forms for convention demonstrators and returns 217 filled with false names and addresses; demonstrators make "long and useless journeys" to find them, and the committee then discards all the replies.
-    n: '[[w.sen-church-final-report-book-iii]], 31 & n.136. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Chicago Field Office to FBI headquarters, Sept. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136); C. D. Brennan to W. C. Sullivan, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136).'
+    c: Chicago copies the National Mobilization Committee's blank housing forms for convention demonstrators and returns 217 filled with false names and addresses;{2} demonstrators make "long and useless journeys" to find them, and the committee then discards all the replies.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 31 & n.136; [[w.sen-church-final-report-book-ii]], 10 n.61; [[w.sen-church-final-report-book-ii]], 216 n.34. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Chicago Field Office to FBI headquarters, Sept. 9, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136); C. D. Brennan to W. C. Sullivan, Aug. 15, 1968 (cited by [[w.sen-church-final-report-book-iii]], 31 & n.136).'
+    src:
+      c: c9786009
+      rows:
+        - 'w.sen-church-final-report-book-iii 31 & n.136: 2, 3'
+        - 'w.sen-church-final-report-book-ii 10 n.61: 3'
+        - 'w.sen-church-final-report-book-ii 216 n.34: 2, 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): among the COINTELPRO tactics it calls "indisputably degrading to a free society" ([[w.sen-church-final-report-book-ii]], 10).'
     tags: [city:chicago, state:il, a:place:chicago]
   - id: cal.1968-08.elections-1968-miami-15
     when: Aug.
@@ -11868,8 +12151,10 @@ entries:
     date: 1968-08
     at: before 1968-08-11
     thread: elections-1968-nixon
+    follows:
+      - cal.1968-08.elections-1968-nixon-23
     c: 'Arthur Burns telephones Buchanan: Whalen is "temperamental," but people with brains are hard to find; Nixon should call him back. Price and Buchanan second him, offering the New York office; Nixon stays adamant.'
-    n: '[[w.buchanan-greatest-comeback]], 318–19. Made public: 2014 ([[w.buchanan-greatest-comeback]], 318–19). Names: Burns, Buchanan, Whalen, Nixon, Price.'
+    n: '[[w.buchanan-greatest-comeback]], 318–19. Made public: 2014 ([[w.buchanan-greatest-comeback]], 318–19). The order: after [[cal.1968-08.elections-1968-nixon-23]], [[w.buchanan-greatest-comeback]], 318–19. Names: Burns, Buchanan, Whalen, Nixon, Price.'
     tags: [name:burns-arthur-f, name:buchanan-patrick-j, name:whalen-richard-j, name:nixon-richard-m, name:price-raymond-k-jr, ok:fields-place, a:place:new-york-city]
   - id: cal.1968-08.elections-1968-nixon-25
     when: Aug., late
@@ -11877,14 +12162,17 @@ entries:
     at: before 1968-08-21
     thread: elections-1968-nixon
     also: [republican-party]
+    follows:
+      - cal.1968-08.elections-1968-nixon-23
     perhaps:
       - cal.1968-11.republican-party
-    c: To fill Whalen's place the campaign takes on Lee Huebner, the Ripon Society's president, Jeff Hart, Reagan speechwriter and *National Review* contributor, and Bill Kilberg of Harvard Law, moved from Nixon, Mudge; Kilberg endorses Nixon in the *Ripon Forum*, defending Agnew as a law-and-order liberal who enacted the first open-housing law south of Mason-Dixon, while many Ripon colleagues desert the ticket.
-    n: '[[w.buchanan-greatest-comeback]], 319. Names: Reagan, Whalen, Huebner, Hart, Kilberg, Agnew, Nixon. Check: the days.'
-    tags: [name:whalen-richard-j, name:huebner-lee-w, name:jeffrey-hart, name:kilberg-william-j, name:agnew-spiro-t, name:nixon-richard-m, name:reagan-ronald]
+    c: To fill Whalen's place the campaign takes on Lee Huebner, the Ripon Society's president, Jeff Hart, Reagan speechwriter and *National Review* contributor, and Bill Kilberg of Harvard Law, moved from Nixon, Mudge.
+    n: '[[w.buchanan-greatest-comeback]], 319. The order: after [[cal.1968-08.elections-1968-nixon-23]], [[w.buchanan-greatest-comeback]], 319. Names: Reagan, Whalen, Huebner, Hart, Kilberg, Nixon. Check: the days. The line is set to the page, Buchanan, 319.'
+    tags: [name:whalen-richard-j, name:huebner-lee-w, name:jeffrey-hart, name:kilberg-william-j, name:nixon-richard-m, name:reagan-ronald]
   - id: cal.1968-08.elections-1968-nixon-26
-    when: Aug.
+    when: Aug., after the convention
     date: 1968-08
+    at: after 1968-08-08
     thread: elections-1968-nixon
     also: [elections-1968-chicago]
     c: Mission Bay. Buchanan suggests that, while Nixon stays out of the news at Key Biscayne, he go to the Democratic convention as Nixon's eyes and ears; Nixon approves. The campaign takes him a room, the party a hospitality suite, on the Hilton's 19th floor.
@@ -11903,7 +12191,7 @@ entries:
   - id: cal.1968-08.elections-1968-chicago-8
     when: Aug., late, leaving Chicago
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-28
     place: chicago
     thread: elections-1968-chicago
     also: [elections-1968-nixon]
@@ -11911,18 +12199,20 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 327. Names: Buchanan, Hoving, McCarthy, Daley, Bailey, Humphrey.'
     tags: [name:buchanan-patrick-j, name:robert-a-hoving, name:mccarthy-eugene-j, name:daley-richard-j, name:john-m-bailey, name:humphrey-hubert-h]
   - id: cal.1968-08.elections-1968-chicago-9
-    when: Aug., late
+    when: Aug., after the 28th
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-28
     thread: elections-1968-chicago
     also: [press]
-    c: 'Tom Wicker: "These were our children in the streets, and the Chicago police beat them up."'
-    n: '[[w.buchanan-greatest-comeback]], 327. Names: Wicker. Check: the day of the column.'
+    follows:
+      - cal.1968-08-28.elections-1968-chicago
+    c: 'Tom Wicker writes: "These were our children in the streets, and the Chicago police beat them up."'
+    n: '[[w.buchanan-greatest-comeback]], 327. The order: after [[cal.1968-08-28.elections-1968-chicago]], [[w.buchanan-greatest-comeback]], 327. Names: Wicker. Check: the day of the column. The line is set to the page, Buchanan, 327.'
     tags: [name:wicker-tom, ok:fields-place, a:place:chicago]
   - id: cal.1968-08.elections-1968-nixon-27
-    when: Aug., late
+    when: Aug., after the 29th
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-29
     place: new-york-city
     thread: elections-1968-nixon
     also: [elections-1968-chicago]
@@ -11938,13 +12228,15 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 328–29. Made public: 2014 ([[w.buchanan-greatest-comeback]], 328–29). Names: Buchanan, Nixon, Garment, Shakespeare, Treleaven.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:garment-leonard, name:shakespeare-frank-jr, name:harry-treleaven, ok:fields-place, a:place:chicago]
   - id: cal.1968-08.elections-1968-nixon-28
-    when: Aug., late
+    when: Aug., after the 29th
     date: 1968-08
-    at: before 1968-08-21
+    at: after 1968-08-29
     thread: elections-1968-nixon
     also: [elections-1968-chicago]
-    c: 'Buchanan sends Nixon 13 pages of answers for Chicago: the city''s black eye undeserved and comparison with Prague slanderous; police on twelve-hour shifts were insulted, provoked and harassed; asked if he condones what they did, Nixon should regret the injured innocents and newsmen but say police are human and will react if badgered long enough. Against Wicker, Buchanan judges that Nixon''s place, and interest, is with Daley and the police.'
-    n: '[[w.buchanan-greatest-comeback]], 330–31. Made public: 2014 ([[w.buchanan-greatest-comeback]], 330–31). Names: Wicker, Buchanan, Nixon. Check: the days.'
+    follows:
+      - cal.1968-08.elections-1968-nixon-27
+    c: 'Buchanan sends Nixon 13 pages of answers for his coming visit to Chicago: the city''s black eye is undeserved and comparison with Prague slanderous; police on twelve-hour shifts were insulted, provoked and harassed. Asked if he condones what they did, Nixon should regret the injured innocents and newsmen, but say police are human and will react if badgered long enough. Wicker has sided with the Grant Park crowd; Buchanan thinks Nixon''s place and interest are with Daley and the police.'
+    n: '[[w.buchanan-greatest-comeback]], 330–31. Made public: 2014 ([[w.buchanan-greatest-comeback]], 330–31). The order: after [[cal.1968-08.elections-1968-nixon-27]], [[w.buchanan-greatest-comeback]], 327–30. Names: Wicker, Buchanan, Nixon. Check: the days. The line is set to the page, Buchanan, 330–31.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wicker-tom, ok:fields-place, a:place:chicago, a:place:prague]
   - id: cal.1968-08.elections-1968-nixon-21
     when: Aug.
@@ -11957,12 +12249,13 @@ entries:
     n: '[[w.witcover-white-knight]], 220. Names: Dukert. Check: the month; "about a month later."'
     tags: [name:joseph-dukert]
   - id: cal.1968-08.elections-1968-miami-12
-    when: Aug., early, before the 3rd
-    date: 1968-08
-    at: before 1968-08-01
+    when: Aug. 2–3
+    date: '1968-08-02'
     place: miami-beach
     thread: elections-1968-miami
     also: [maryland]
+    follows:
+      - cal.1968-08-02.elections-1968-miami-7
     c: Rockefeller, knowing Agnew holds the key to his candidacy, meets him privately; Agnew again stays noncommittal.
     n: '[[w.witcover-white-knight]], 223. Names: Rockefeller, Agnew. Check: the day.'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t]
@@ -11972,6 +12265,98 @@ entries:
     at: after 1968-08-08
     thread: elections-1968-nixon
     also: [press, maryland]
+    follows:
+      - cal.1968-08-08.elections-1968-miami
     c: 'Richard Homan of the *Washington Post*, assessing Agnew after the nomination: "A bit more stubborn, a bit proud, more than a bit thin-skinned," Agnew invariably opens his regular Annapolis press conferences with a statement to "clarify" an earlier one he feels has been misunderstood.'
-    n: '[[w.witcover-white-knight]], 235. Check: the day. Names: Homan, Agnew.'
+    n: '[[w.witcover-white-knight]], 235. Check: the day. The order: after [[cal.1968-08-08.elections-1968-miami]], the assessment is made after the nomination ([[w.witcover-white-knight]], 235). Names: Homan, Agnew.'
     tags: [name:richard-homan, name:agnew-spiro-t]
+  - id: cal.1968-08.intelligence-3
+    when: Aug.
+    date: 1968-08
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967.intelligence-11
+    c: At a meeting the Federal Communications Commission tells the Army its radio monitoring is illegal and that Attorney General Ramsey Clark has disapproved it.{1} The Commission agrees to write only that it cannot "provide a positive answer to the Army's proposal."{2} The Army Security Agency monitors Americans for another two years.{3} The meeting is on Aug. 15;{5} on Aug. 19 the Commission's executive director, Max Paglin, sends the written reply to Maj. Gen. Wesley Franklin.{6}
+    cut_from:
+      '5': '4'
+      '6': '4'
+    n: '[[w.sen-church-final-report-book-ii]], 144; [[w.sen-church-final-report-book-iii]], 811–12. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum for the record by the Army Assistant Chief of Staff for Intelligence, Aug. 16, 1968 (cited by [[w.sen-church-final-report-book-ii]], 144 n.27); Staff summary of Sol Lindenbaum interview, May 8, 1975 (cited by [[w.sen-church-final-report-book-ii]], 144 n.27). Names: Clark, Paglin, Franklin, Lindenbaum. Check: the day of the meeting. Check: the place.'
+    src:
+      c: 077c37ac
+      rows:
+        - 'w.sen-church-final-report-book-ii 144: 1, 2, 3'
+        - 'via w.sen-church-final-report-book-ii 144 n.27: 1'
+        - 'via w.sen-church-final-report-book-ii 144 n.28: 2'
+        - 'w.sen-church-final-report-book-iii 811–12: 5, 6'
+        - 'via w.sen-church-final-report-book-iii 811 n.175: 5'
+    tags: [name:clark-ramsey, name:max-d-paglin, name:wesley-c-franklin]
+  - id: cal.1968-08.intelligence-4
+    when: Aug.
+    date: 1968-08
+    place: chicago
+    thread: intelligence
+    also: [elections-1968-chicago]
+    c: Fifty-eight Army agents join the demonstrations at the Democratic National Convention, and agents detailed to the Secret Service include one assigned at times to monitor Ralph Abernathy, Lester Maddox and Jesse Jackson.
+    n: '[[w.sen-church-final-report-book-iii]], 801, 824. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Statement of Richard G. Stahl, June 18, 1975 (cited by [[w.sen-church-final-report-book-iii]], 824 n.254). Names: Abernathy, Maddox, Jesse Jackson.'
+    tags: [name:abernathy-ralph-david, name:maddox-lester, name:jesse-jackson, ok:fields-at]
+  - id: cal.1968-08.intelligence-5
+    when: Aug.
+    date: 1968-08
+    place: chicago
+    thread: intelligence
+    also: [elections-1968-chicago, press]
+    follows:
+      - cal.1968-08.intelligence-4
+    c: For the first time, at the Democratic convention, Army undercover agents pose as television reporters from a company that does not exist and videotape interviews with demonstration leaders; they repeat the technique at later demonstrations in Atlanta, Washington, San Francisco and Baltimore.
+    n: '[[w.sen-church-final-report-book-iii]], 801–02. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Lane, testimony, 1971 *Hearings*, 314 (cited by [[w.sen-church-final-report-book-iii]], 802 n.101). The order: after [[cal.1968-08.intelligence-4]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 801–02).'
+    tags: [a:place:atlanta, a:place:washington, a:place:san-francisco, a:place:baltimore]
+  - id: cal.1968-08.intelligence-6
+    when: Aug.
+    date: 1968-08
+    place: washington
+    thread: intelligence
+    also: [elections-1968-chicago]
+    c: Army intelligence predicts violent confrontations between protesters and authorities at the Democratic National Convention in Chicago, and its representatives again press the Federal Communications Commission to answer on domestic radio monitoring.
+    n: '[[w.sen-church-final-report-book-iii]], 811. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
+    tags: [a:place:chicago]
+  - id: cal.1968-08.elections-1968-miami-16
+    when: Aug., at the convention
+    date: 1968-08
+    at: before 1968-08-08
+    place: miami-beach
+    thread: elections-1968-miami
+    c: Miami Beach. Kissinger, with Rockefeller, disparages Nixon to all within earshot, yet talks with Nixon's foreign-policy adviser Richard Allen about the platform's Vietnam plank and builds ties to the nominee's entourage, while telling Rockefeller's people, and the press, that Nixon is "a disaster [who] fortunately ... can't be elected."
+    n: '[[w.black-richard-m-nixon]], 547–48. Names: Kissinger, Allen, Nixon, Rockefeller. Check: the day.'
+    src:
+      c: 6df33d58
+      rows:
+        - 'w.black-richard-m-nixon 547–48: all'
+        - 'via w.black-richard-m-nixon 549 n.27: B'
+    tags: [name:kissinger-henry-a, name:allen-richard-v, name:nixon-richard-m, name:rockefeller-nelson, a:place:miami-beach]
+  - id: cal.1968-08.elections-1968-nixon-45
+    when: Aug. and after
+    date: 1968-08
+    at: after 1968-08-08
+    thread: elections-1968-nixon
+    also: [japan-and-korea-pueblo]
+    c: 'Nixon''s line, on the stump and before: "[W]hen respect for the United States of America falls so low that a fourth-rate military power, like North Korea, will seize an American naval vessel on the high seas, it is time for new leadership to restore respect for the United States of America": the line becomes the campaign''s "cheer line," at which crowds rise.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 338. See [[cal.1968-08-08.elections-1968-miami-16]]. Names: Nixon.'
+    src:
+      c: 388cb24d
+      rows:
+        - 'w.buchanan-greatest-comeback 338: 1'
+    tags: [name:nixon-richard-m, a:polity:us, a:polity:dprk]
+  - id: cal.1968-10.elections-1968-nixon-33
+    when: Aug.–Oct.
+    date: 1968-08
+    at: after 1968-08-08
+    place:
+      - baltimore
+      - towson
+      - annapolis
+    thread: elections-1968-nixon
+    also: [press, maryland]
+    c: Reporters of several organizations, the *New York Times* among them, search Baltimore, Towson and Annapolis for damaging answers to "Spiro Who?", find rumors and the old charges, Steinbock's of influence in a zoning case, the Bay Bridge land, Agnew's Chesapeake National Bank seat, and can only recount them.
+    n: '[[w.witcover-white-knight]], 271. Names: Steinbock, Agnew.'
+    tags: [name:charles-steinbock-jr, name:agnew-spiro-t, a:place:baltimore]

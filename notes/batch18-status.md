@@ -68,3 +68,18 @@ The owner lets every merge go on through the pause; readers and OCR stop. Stoppe
 - Gellman: 217-249 mended; left there: day order, two adds to compare (`cal.1960-09-30.elections-1960-kennedy`, `cal.1960.elections-1960-nixon-13`), commentary glossed on entries already in; then 250-323.
 - Every *CQ* assignment names `notes/guide/cq-weekly.md` (box scores and Members' scores as data files, race previews by State and race). CQ Dec. 6: the box score of p. 2110 goes to `congress/boxscores/1963-12-06.yaml`; its merger also divides `cal.1963-11-15.elections-1964-15` and `-19` by State and race.
 - Gellman, still to register: the archival witnesses in the notes to pp. 1-59.
+
+## Mending what is merged (from Dec. 29, 2026, on the owner's word)
+
+Done, Dec. 30, 2026:
+
+1. Gellman, the 107 entries dated by the year: 46 folded into entries we had, 19 kept by the year. The 317 dated by the month, checked Dec. 30: 134 dated closer, 22 folded, 2 taken out into glosses, 9 new. Not checked: 579 dated by the day.
+2. Buchanan, the 485 on the book alone: 51 folded, 14 divided off, 1 taken out. Not checked: about 395 that cite Buchanan with others.
+3. *White Knight*, all 555: of the 508 on the book alone read after the sample, 205 stood, 303 corrected, 40 folded.
+
+To do:
+
+4. The year-dated entries of the other books, about 340 (*Resurrection* 75, Farrell 56, Rarick 50, Ambrose 48, HoSang 44, Aitken 42, Black 12, Wicker 8).
+5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
+6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
+7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.

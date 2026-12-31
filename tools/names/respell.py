@@ -30,7 +30,8 @@ from bib import store, claims  # noqa: E402
 
 TABLE = [("Canton", "Guangzhou"), ("Qinghua", "Tsinghua"), ("Jinmen", "Quemoy"), ("Yangzi", "Yangtze"),
          ("Sinkiang", "Xinjiang"), ("Guomindang", "Kuomintang"), ("Ulanfu", "Ulanhu")]
-PERSONS = [("name:nguyen-dinh-thuan", "Thuận", "Thuần", "Bình Ninh Quang Văn Vĩnh Hàm Phước Song".split())]
+PERSONS = [("name:nguyen-dinh-thuan", "Thuận", "Thuần", "Bình Ninh Quang Văn Vĩnh Hàm Phước Song".split()),
+           ("name:ri-ju-yon", "Lee Ju-yeon", "Ri Ju-yon", [])]
 PROTECT = re.compile(r'"[^"]*"|“[^”]*”|\*[^*]+\*|\[\[[^\]]*\]\]|\[[^\]]*\]\([^)]*\)')
 
 

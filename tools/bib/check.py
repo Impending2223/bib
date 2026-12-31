@@ -624,7 +624,7 @@ def warns_from(rule, get):
 
 
 def ids(w):
-    out, seen = [], {}
+    out, seen, whole = [], {}, set()
     for lst in w.series.lists.values():
         for sec, e in lst.entries():
             eid = e.get("id")
@@ -635,6 +635,9 @@ def ids(w):
                 out.append((ERROR, eid, "general", f"id must start with '{lst.key}.'"))
             if not re.match(r"^[a-z0-9][a-z0-9.\-]*$", eid):
                 out.append((ERROR, eid, "general", "id may hold only a-z, 0-9, '.', '-'"))
+            if eid in whole:                  # Dec. 30, 2026: one id stood on two entries from Dec. 24, unseen
+                out.append((ERROR, eid, "general", "the id stands on two entries: give one another id, or combine them"))
+            whole.add(eid)
             for k in [eid] + e.get("aliases", []):
                 if k in seen and seen[k] != eid:
                     out.append((ERROR, eid, "general", f"id or alias {k!r} also used by {seen[k]}"))

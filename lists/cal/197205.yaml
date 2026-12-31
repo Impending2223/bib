@@ -114,6 +114,7 @@ entries:
   - id: cal.1972-05-10.assassination
     when: May 10
     date: '1972-05-10'
+    place: cadillac-mi
     thread: assassination
     also: [elections-1972]
     c: At a flat rally in Cadillac Bremer stands and shouts to stir the crowd, but with the front rows roped off he is some 35 feet away, "Too far to risk."
@@ -134,17 +135,22 @@ entries:
     thread: elections-1972
     c: In a foul mood at the mansion Wallace quarrels with his daughter Peggy Sue, threatens to leave Cornelia behind, and grumbles to Billy Joe Camp that polls put him ahead in Maryland and Michigan, so why risk a gaffe at a rally.
     n: '[[w.carter-politics-of-rage-1995]], 435. Made public: Carter, *The Politics of Rage* (1995). Names: Wallace, Cornelia Wallace, Camp.'
+    src:
+      c: 1807ff41
+      rows:
+        - 'w.carter-politics-of-rage-1995 435: all'
     tags: [state:al, name:wallace-george-c, name:cornelia-wallace, name:billy-joe-camp, a:place:maryland, a:place:michigan]
   - id: cal.1972-05-15.elections-1972-2
     when: May 15
     date: '1972-05-15'
+    place: wheaton-md
     thread: elections-1972
     also: [assassination]
     follows:
       - cal.1972-05-15.elections-1972
     c: At Wheaton students throw pennies, soap and tomatoes, and a young woman shouts obscenities; Wallace jokes them off. Bremer cheers and asks a policeman to get Wallace to shake his hand; Laurens Pierce of CBS asks if he has not filmed him before, and Bremer shakes his head and walks off.
     n: '[[w.carter-politics-of-rage-1995]], 435–36. To check: Wallace, *Stand Up for America*, 5–6; *Newsweek*, May 29, 1972, 21; *Milwaukee Journal*, May 17, 1972 (cited by [[w.carter-politics-of-rage-1995]], 436 n.96, 436 n.97, 436 n.98). Names: Wallace, Bremer, Pierce.'
-    tags: [state:al, name:wallace-george-c, name:arthur-bremer, name:laurens-pierce]
+    tags: [state:al, name:wallace-george-c, name:arthur-bremer, name:laurens-pierce, ok:state-tag]
   - id: cal.1972-05-15.assassination
     when: May 15
     date: '1972-05-15'
@@ -161,6 +167,7 @@ entries:
   - id: cal.1972-05-15.assassination-2
     when: May 15
     date: '1972-05-15'
+    place: hyattsville-md
     thread: assassination
     follows:
       - cal.1972-05-15.assassination
@@ -346,14 +353,18 @@ entries:
     when: May 16
     date: '1972-05-16'
     thread: elections-1972
-    c: 'Primaries in Maryland and Michigan. Republican: Nixon in Maryland and Michigan. Democratic: Wallace in Maryland and Michigan.{1} Wallace takes 51 percent in Michigan, far ahead of McGovern''s quarter, winning suburban and white working-class precincts; suburban Republicans crossing over are the key to both victories.{2}'
+    c: 'Primaries in Maryland and Michigan. Republican: Nixon in Maryland and Michigan. Democratic: Wallace in Maryland and Michigan.{1} Wallace takes 51 percent in Michigan, far ahead of McGovern''s quarter, winning suburban and white working-class precincts;{3} suburban Republicans crossing over are the key to both victories.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[*Maryland Manual, 1973–74*, 692–93](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000176/html/am176--592.html). CQ Guide 6th (2010) 414. [[w.carter-politics-of-rage-1995]], 11; [[w.carter-politics-of-rage-1995]], 445. Check: the book dates both primaries May 15 (445). See [[cal.1972-03-07.elections-1972]]. Names: Wallace, Nixon, McGovern.'
     src:
       c: bfb7c449
       rows:
         - 'https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000176/html/am176--592.html: 1'
         - 'w.carter-politics-of-rage-1995 11: 1'
-        - 'w.carter-politics-of-rage-1995 445: 2'
+        - 'w.carter-politics-of-rage-1995 445: 3, 4'
+        - 'via w.carter-politics-of-rage-1995 445 n.134: 3'
     tags: [primary:1972-05-16, name:wallace-george-c, name:nixon-richard-m, a:place:maryland, a:place:michigan, name:mcgovern-george]
     time_range:
       - 1972-05-17T00:00Z
@@ -388,6 +399,10 @@ entries:
       - cal.1972-05-16.elections-1972
     c: Cornelia stages a photograph of Wallace smiling over the Baltimore Sun's headline "Wallace Wins in Maryland, Michigan; Hospital Takes Him off the Critical List."
     n: '[[w.carter-politics-of-rage-1995]], 446. Check: the book dates the vote May 15, the canvass May 16 ([[cal.1972-05-16.elections-1972]]); a headline of the morning after it would be May 17''s. See [[cal.1972-05.elections-1972]]. Names: Cornelia Wallace, Wallace. Check: the day; the headline is of the morning after the vote.'
+    src:
+      c: e681b0b2
+      rows:
+        - 'w.carter-politics-of-rage-1995 446: all'
     tags: [name:cornelia-wallace, name:wallace-george-c, a:place:baltimore, a:place:maryland, a:place:michigan]
   - id: cal.1972-05-17.elections-1972
     when: May 17
@@ -406,7 +421,26 @@ entries:
     also: [white-house]
     c: Nixon has put together what Haldeman calls a "tentative plan on Wallace", beginning with a choreographed visit to the hospital.
     n: '[[w.carter-politics-of-rage-1995]], 445. Made public: Carter, *The Politics of Rage* (1995). See [[cal.1972-05.elections-1972]]. Names: Nixon, Haldeman, Wallace. Check: the day; the book says two days after the primary.'
+    src:
+      c: d06c3ad0
+      rows:
+        - 'w.carter-politics-of-rage-1995 445: all'
+        - 'via w.carter-politics-of-rage-1995 445 n.136a: all'
+        - 'via w.carter-politics-of-rage-1995 445 n.136b: all'
     tags: [name:nixon-richard-m, name:haldeman-h-r, name:wallace-george-c]
+  - id: cal.1972-05-18.intelligence
+    when: May 18
+    date: '1972-05-18'
+    place: washington
+    thread: intelligence
+    c: The FBI's Office of Legal Counsel begins its own review of the constitutional issues; one memorandum, expecting more "congressional intervention," recommends "tight internal controls and carefully developed guidelines."
+    n: '[[w.sen-church-final-report-book-iii]], 550 n.634. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. B. Hotis to D. J. Dalbey, memorandum, May 18, 1972 (cited by [[w.sen-church-final-report-book-iii]], 550 n.634). Names: J. B. Hotis, D. J. Dalbey. Check: the place.'
+    src:
+      c: 855db8c0
+      rows:
+        - 'w.sen-church-final-report-book-iii 550 n.634: all'
+        - 'via w.sen-church-final-report-book-iii 550 n.634: all'
+    tags: [name:j-b-hotis, name:d-j-dalbey]
   - id: cal.1972-05-19.white-house
     when: May 19
     date: '1972-05-19'
@@ -425,6 +459,20 @@ entries:
     c: Colson calls busing Wallace's "only issue".
     n: '[[w.carter-politics-of-rage-1995]], 426. Made public: Carter, *The Politics of Rage* (1995). To check: Colson to Nixon, May 19, 1972, Box 15, Colson Files; Nixon to Haldeman, Mar. 27, 1972, Box 163, Haldeman Files, Nixon Presidential Materials (cited by [[w.carter-politics-of-rage-1995]], 426 n.58). Names: Colson, Wallace. Check: the day is that of the note''s memorandum to Nixon.'
     tags: [name:colson-charles-w, name:wallace-george-c]
+  - id: cal.1972-05-19.intelligence
+    when: May 19
+    date: '1972-05-19'
+    place: washington
+    thread: intelligence
+    c: FBI intelligence officials give Acting Director Gray a position paper on investigations of subversion that only recites the directives, orders, agreements and authorizations; Miller withdraws it and begins a fuller one. Gray puts off any formal decision and asks the Attorney General no advice.{1} It answers Gray's request for authority where there is "no direct violation of law" and argues that unchecked revolutionary groups might gather power for more, as Castro's did.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 128; [[w.sen-church-final-report-book-iii]], 550 n.633. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Domestic Intelligence Division, Position Paper: Investigations of Subversion, May 19, 1972 (cited by [[w.sen-church-final-report-book-ii]], 128). Names: Gray, Miller, Kleindienst. Check: the place.'
+    src:
+      c: 22f3cb4e
+      rows:
+        - 'w.sen-church-final-report-book-ii 128: 1'
+        - 'w.sen-church-final-report-book-iii 550 n.633: 2'
+        - 'via w.sen-church-final-report-book-iii 550 n.633: 2'
+    tags: [name:gray-l-patrick-iii, name:miller-edward-s, name:kleindienst-richard-g]
   - id: cal.1972-05-23.elections-1972
     when: May 23
     date: '1972-05-23'
@@ -580,8 +628,24 @@ entries:
     when: May
     date: 1972-05
     thread: assassination
-    c: Cornelia Wallace first blames the attempt on a "very Communist liberal element" among McGovern's supporters.
+    c: Cornelia Wallace first blames the attempt on a "very Communist liberal element" among McGovern's supporters.{1} By her later account, watching the Eagleton debacle and the collapse of the Democratic campaign, she comes to think that "McGovern in a sense was done in, too. And the man that ended up President was Richard Nixon. So I don't know."{2}
     n: '[[w.carter-politics-of-rage-1995]], 452. To check: *Christian Science Monitor*, Nov. 24, 1975 (cited by [[w.carter-politics-of-rage-1995]], 452 n.5). See [[cal.1972-05.elections-1972]]. Names: Cornelia Wallace, McGovern. Check: the date; the book says at first, by a later interview.'
-    gloss:
-      - 'Cornelia Wallace (1975): watching Eagleton''s debacle and McGovern''s collapse, she came to think McGovern was "done in, too", the man who ended up President being Richard Nixon: "So I don''t know" ([[w.carter-politics-of-rage-1995]], 452).'
+    src:
+      c: 11f1ccb8
+      rows:
+        - 'w.carter-politics-of-rage-1995 452: 1, 2'
     tags: [state:al, name:cornelia-wallace, name:mcgovern-george]
+  - id: cal.1972-05-23.intelligence
+    when: May 23
+    date: '1972-05-23'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: Under its VIDEM and STAG programs on "disruptive" anti-government demonstrations, the FBI warns field offices against "incomplete and nonspecific reporting" that omits the number of protesters, the organizations, the speakers and leading activists.{1} Not every person arrested is investigated; all that opens a case is some "propensity for violence" or association with "subversive or revolutionary activity."{2}
+    n: '[[w.sen-church-final-report-book-ii]], 72; [[w.sen-church-final-report-book-iii]], 506 n.495. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: SAC Memorandum 1-72, May 23, 1972, "Reporting of Protest Demonstrations" (cited by [[w.sen-church-final-report-book-ii]], 72). Check: the place.'
+    src:
+      c: 196d815e
+      rows:
+        - 'w.sen-church-final-report-book-ii 72: 1'
+        - 'via w.sen-church-final-report-book-ii 72 n.291: 1'
+        - 'w.sen-church-final-report-book-iii 506 n.495: 2'

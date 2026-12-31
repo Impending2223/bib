@@ -17,7 +17,8 @@ STYLE
     ("New York" is the city), else the first by key.
  3. Exempt names, which may name no place here (the reason for each): placepages.NAMED_PEOPLE; a name of fewer
     than four letters (but SHORT_SAFE: "DMZ", "Huế"); a name that is the surname of a person the calendar tags (the first word of a `name:` tag's
-    key: "Jackson", a gazetteer place's only); a nation's name that names two nations or a man (AMBIGUOUS); "Congo"
+    key: "Jackson", a gazetteer place's only), or of a person its own entry tags, whichever end of the key the surname
+    stands at (Michael Birmingham of Maryland; tagged_surnames); a nation's name that names two nations or a man (AMBIGUOUS); "Congo"
     where the line names Brazzaville and nothing settles which (STYLE 10); a place's one word that the calendar writes in lower case three
     times or more ("Split", "Mobile"), at a sentence's head or inside a quotation ("Negro Leaders Split."). "Guinea"
     after "New" is no name (NOT_AFTER). A place's name inside the name of another thing (PART_OF: "District of
@@ -45,7 +46,7 @@ STYLE
     to all entries in relevant threads"): the nation whose name the entry's own thread, or the nearest thread over it,
     bears ("Burma"; "China: Agriculture"); and the nation of an adjective in the line ("the Congolese negotiators",
     "Soviet missiles"; NATION_OF), but where the word is part of another thing's name or says a language or a descent
-    (NOT_NATION_AFTER, NOT_NATION_BEFORE). An adjective two nations share ("German", "Korean", "Indian", "Dominican",
+    (NOT_NATION_AFTER, NOT_NATION_BEFORE), or is a nickname, alone in quotation marks ("Dutch" Moore). An adjective two nations share ("German", "Korean", "Indian", "Dominican",
     "Guinean") implies none. They are `a:polity:` tags like the rest, and an `x:` tag takes one off.
     Three groups take no nation from their thread (the owner, Dec. 29, 2026: "Keep them, but take off those three
     groups"; thread_lends): the threads "Hong Kong" (it lent the People's Republic) and "West New Guinea" (it lent
@@ -171,6 +172,8 @@ LANGUAGE_AFTER = re.compile(r"^(?:[.,;:)]|$| (?:and|or|as|by|on|the|a|to|at)\b)"
 
 
 SETTLES = ("a person's name (NAMED_PEOPLE)", "a tagged person's surname", "names two places, or a man", "under four letters")
+TAGGED_WHY = "the surname of a person tagged on the entry"
+SETTLES += (TAGGED_WHY,)
 CALLED_WHY = "a pact, a meeting or the like called by the city"
 
 
@@ -335,6 +338,8 @@ def implied(e, text, nation):
         before, after = text[:m.start()], text[m.end():]
         if NOT_NATION_AFTER.match(after):                          # Greek and Turkish Cypriots are of Cyprus
             continue
+        if before.endswith('"') and after.startswith('"'):          # a nickname: "Dutch" Moore
+            continue
         if NOT_NATION_BEFORE.search(before) and LANGUAGE_AFTER.match(after) and m.group(0) not in ("Soviets", "Russians"):
             continue                                                # "in French", "from the Spanish"
         k = NATION_OF[m.group(0)]
@@ -357,6 +362,17 @@ def thread_nations(cal, idx):
 def _text(c):
     from . import fields
     return re.sub(r"\*[^*\n]+\*", " ", fields._strip_markup(str(c or "")))
+
+
+def tagged_surnames(e):
+    """{surname, small letters}: of the persons the entry's own `name:` tags give, whichever end of the key it stands
+    at ("birmingham-michael-j", "michael-birmingham"; STYLE 3)."""
+    out = set()
+    for g in e.get("tags") or []:
+        if str(g).startswith("name:"):
+            ws = str(g)[5:].split("-")
+            out |= {ws[0], ws[-1]}
+    return out
 
 
 def held(e):
@@ -401,6 +417,8 @@ def about(e, idx, us=None):
         why = idx.why.get(name)
         if why is None and name in idx.cities and CALLED.match(text[m.end():]):
             why = CALLED_WHY
+        if why is None and ns == NS_PLACE and " " not in name and name.lower() in tagged_surnames(e):
+            why = TAGGED_WHY
         if why is None and part_of(name, text[:m.start()], text[m.end():]):
             why = "a word of a longer name that names another thing"
         if why is None and which is None:

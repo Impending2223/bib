@@ -314,6 +314,9 @@ def src(e, body):
         if claims.parse_row(r) is None:
             return None, f"src row does not parse: {r!r}"
         new["src"] = _with_row(new, r)
+        r = str(r).rpartition(": ")
+        if r[2] != "?":                        # the source tied: its row at `?` goes
+            new["src"]["rows"] = [x for x in new["src"]["rows"] if x != f"{r[0]}: ?"]
     return new, None
 
 
@@ -531,6 +534,8 @@ def make_op(kind):
         if err:
             report.add("error", eid, err)
             return
+        from . import cuts
+        new = cuts.settle(cur, new)            # the older sources stay with the older sentence (cuts.py, STYLE 13)
         new = store.normalize_entry(store.stored_form(new)) if new.get("cuts") else store.normalize_entry(new)
         if new == cur:
             report.add("same", eid, kind)

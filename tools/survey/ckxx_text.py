@@ -5,10 +5,12 @@ The owner, Dec. 22, 2026: the paper's text is put in a folder on the Drive befor
     python3 tools/survey/ckxx_text.py 1960-02 --dir SCRATCH          # one month
     python3 tools/survey/ckxx_text.py 1960-01 --from 22 --dir SCRATCH
 
-Resumable: a page already fetched (SCRATCH/pages/DATE-P.html) is not fetched again. The upload is not done here.
+The upload is not done here.
 
 STYLE (keep it):
- 1. Fetch with curl into SCRATCH only, never the repository (which is public). One page at a time, 1.5 s apart. An
+ 0. It fetches nothing since Dec. 30, 2026: the site disallows Anthropic's agents by name (robots.txt) and answers
+    scripts with a bot check. It only cleans pages already in SCRATCH/pages (saved by hand, as DATE-P.html).
+ 1. Pages stay in SCRATCH only, never the repository (which is public). An
     issue whose page 1 the site lacks (404), and a later page it lacks, are listed in the file's head as not on the
     site; any other failure is listed apart and the run ends with status 1: run it again.
  2. The text is the site's, uncorrected: only its markup, menus and advertisements go. "##### DATE p. N (n items)"
@@ -23,26 +25,16 @@ import datetime
 import html
 import os
 import re
-import subprocess
 import sys
-import time
 
 URL = "https://cn.govopendata.com/cankaoxiaoxi/{}/{}/"
 
 
 def fetch(date, p, d):
-    """The page's file, or the HTTP code that came instead."""
+    """The page's saved file, or why there is none."""
     f = os.path.join(d, "pages", f"{date}-{p}.html")
     if not os.path.exists(f):
-        tmp = f + ".part"
-        r = subprocess.run(["curl", "-s", "-m", "30", "-A", "Mozilla/5.0", "-o", tmp, "-w", "%{http_code}",
-                            URL.format(date.replace("-", "/"), p)], capture_output=True, text=True)
-        time.sleep(1.5)
-        if r.stdout != "200":
-            if os.path.exists(tmp):
-                os.remove(tmp)
-            return None, r.stdout
-        os.replace(tmp, f)
+        return None, "not saved"
     return f, "200"
 
 

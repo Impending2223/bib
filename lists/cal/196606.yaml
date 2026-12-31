@@ -982,7 +982,7 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 326–27: all'
         - 'w.gibbons-u-s-government-and IV, 326 n: all'
         - 'via x.1966-06-02.jorden-and-ginsburgh-statement-of-alternatives: all'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:mansfield-mike, name:jorden-william-j, name:ginsburgh-robert-n]
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:mansfield-mike, name:jorden-william-j, name:ginsburgh-robert-n, a:place:pusan]
     time_range:
       - 1966-06-02T13:00Z
       - 1966-06-02T21:00Z
@@ -6183,7 +6183,12 @@ entries:
     also: [elections-1968-polls, republican-party]
     c: 'Gallup, special survey of 1,597 Republican county chairmen, their own choice for 1968 from a list of thirteen: Nixon 717, Romney 342, Goldwater 174, Scranton 79, Reagan 74, Thruston Morton 49, Hatfield 48; others 98. The likely nominee: Nixon 775, Romney 445, Scranton 64, Reagan 19. Between Nixon and Romney: Nixon 944, Romney 475, undecided 178.'
     n: '[[w.gallup-poll]], III, 2012. "Morton" as printed. Check. Names: Nixon, Romney, Scranton, Goldwater, Hatfield, Thruston Morton, Reagan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014), of late 1965: every poll of Republican county chairmen made Nixon their favorite for 1968; the hesitancy could be summed up as "He can''t win," and "Nixon is a loser." ([[w.buchanan-greatest-comeback]], 21).'
     tags: [name:nixon-richard-m, name:romney-george-w, name:goldwater-barry-m, name:scranton-william-w, name:reagan-ronald, name:hatfield-mark-o, name:morton-thruston-b]
+    aliases: [cal.1965-12.elections-1968-nixon]
   - id: cal.1966-06-12.mississippi-meredith
     when: June 12
     date: '1966-06-12'
@@ -7627,7 +7632,7 @@ entries:
       '3': '1'
     n: '[FRUS 1964–68, XVIII, doc. 305](https://history.state.gov/historicaldocuments/frus1964-68v18/d305) (n.2: the President''s Daily Diary, June 15, and Saunders'' memorandum). [FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149) (no official record; Saunders'' memorandum of Aug. 10, which misdates the meeting June 22). Made public: FRUS 1964–68, XXXIV (1999). To check: Saunders, memorandum for the record, Aug. 10, 1966 (cited by FRUS 1964–68, XXXIV, doc. 149). Names: Johnson, Saunders, Rostow, Schultze, Hornig.'
     src:
-      c: f1c31430
+      c: 0ebff181
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d149: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d305: 4'
@@ -12319,8 +12324,13 @@ entries:
     place: atlanta
     thread: king
     also: [intelligence]
-    c: Joseph Ponder, the FBI's special agent in charge at Atlanta, writes a memorandum, apparently for the record, of headquarters' order of June 21 removing the surveillance on SCLC's headquarters.
+    c: Joseph Ponder, the FBI's special agent in charge at Atlanta, writes a memorandum, apparently for the record, of headquarters' order of June 21 removing the surveillance on SCLC's headquarters.{1}
     n: '[[w.hsca-final-report]], 416. Made public: [[w.hsca-final-report]] (1979). Names: Ponder.'
+    src:
+      c: ae115bef
+      rows:
+        - 'w.hsca-final-report 416: 1'
+        - 'via w.hsca-final-report 416 n.43: 1'
     tags: [name:joseph-ponder, city:atlanta, state:ga, a:place:atlanta]
   - id: cal.1966-06-23.spain
     when: June 23
@@ -12508,7 +12518,7 @@ entries:
     also: [press, california]
     c: Brown asks Dick Berlin, president of the Hearst chain, whose *Los Angeles Herald-Examiner*, the country's largest afternoon paper, backs Republicans, to have headquarters send an eastern reporter to cover the race and overcome the old California conservative bias. The paper keeps its own reporters.
     n: '[[w.rarick-california-rising]], 357–58 and n. 57. To check: Brown to Dick Berlin, June 23, 1966, EGB Papers, carton 926, folder 13 (cited by [[w.rarick-california-rising]], 358 n.57). Names: Brown, Berlin.'
-    tags: [state:ca, name:brown-edmund-g, name:richard-berlin, a:place:berlin, a:place:california]
+    tags: [state:ca, name:brown-edmund-g, name:richard-berlin, a:place:california]
   - id: cal.1966-06-23.court
     when: June 23
     date: '1966-06-23'
@@ -17486,11 +17496,13 @@ entries:
     place: rochester
     thread: students
     also: [republican-party, elections-1968-nixon]
+    follows:
+      - cal.1966-06.students-3
     c: 'Nixon, invited by the University of Rochester to take an honorary degree, declines it after students and faculty demand he be disinvited, and speaks there on academic freedom; some students and faculty rise and turn their backs. The call for the firing of a professor troubles the law office and liberals; Nixon, by Buchanan''s account, shows no remorse and seems defiant.{1} The spring announcement that Nixon would speak sets off a student uproar. To the graduates: academic freedom serves society more than the academic community;{3} statements such as Genovese''s cross "the line between liberty and license," and freedom must be defended "from its own excesses."{4}'
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.buchanan-greatest-comeback]], 48–49; [[w.witcover-resurrection-of-richard-nixon]], 119; [[w.ambrose-nixon]], vol. 2, 82–83. [[w.black-richard-m-nixon]], 483 (Nixon at the University of Rochester). Names: Nixon, Buchanan, Genovese.'
+    n: '[[w.buchanan-greatest-comeback]], 48–49; [[w.witcover-resurrection-of-richard-nixon]], 119; [[w.ambrose-nixon]], vol. 2, 82–83. [[w.black-richard-m-nixon]], 483 (Nixon at the University of Rochester); [[w.wicker-one-of-us]], 279 (the Rochester commencement: academic freedom "from its own excesses"). The order: after [[cal.1966-06.students-3]], the drafting comes before the speech ([[w.buchanan-greatest-comeback]], 49). Names: Nixon, Buchanan, Genovese.'
     src:
       c: a51a8628
       rows:
@@ -17499,6 +17511,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 82–83: 1, 3, 4'
         - 'w.black-richard-m-nixon 483: ?'
         - 'via w.ambrose-nixon II, 83 n.6: 4'
+        - 'w.wicker-one-of-us 279: ?'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:genovese-eugene-d, a:place:rochester]
   - id: cal.1966-06.civil-rights-the-executive
     when: June
@@ -17507,8 +17520,12 @@ entries:
     also: [elections-1968-nixon]
     follows:
       - cal.1966-05-30.alabama
-    c: 'Nixon, one morning, storms out of his office over a story of an Alabama town refusing to bury a black soldier killed in Vietnam and orders a statement ready after lunch. Buchanan telephones the mayor, who says the town is slandered: there was no room in the white cemetery, and it offered to pay the funeral. Nixon''s recoil, by Buchanan''s account, genuine; approving Buchanan''s law-and-order writing, he shows an empathy with black Americans.'
-    n: '[[w.buchanan-greatest-comeback]], 71–72. Made public: 2014 ([[w.buchanan-greatest-comeback]], 71–72). Names: Nixon, Buchanan. Check: the day. Buchanan finds the soldier to be Jimmy Williams of Wetumpka.'
+    c: 'Nixon, one morning, storms out of his office over a story of an Alabama town refusing to bury a black soldier killed in Vietnam and orders a statement ready after lunch. Buchanan telephones the mayor, who says the town is slandered: there was no room in the white cemetery, and it offered to pay the funeral. Nixon''s recoil, by Buchanan''s account, genuine.'
+    n: '[[w.buchanan-greatest-comeback]], 71–72. Nixon''s empathy is Buchanan''s later judgment, in the gloss. Made public: 2014 ([[w.buchanan-greatest-comeback]], 71–72). Names: Nixon, Buchanan. Check: the day. Buchanan finds the soldier to be Jimmy Williams of Wetumpka.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "While Nixon approved of my writings on law and order, he expressed an emotional empathy with black Americans. It was in his DNA." ([[w.buchanan-greatest-comeback]], 71).'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-time, a:place:alabama]
   - id: cal.1966-06.press-and-broadcasting-2
     when: June
@@ -17518,16 +17535,17 @@ entries:
     follows:
       - cal.1966-05.republican-party
     c: Charles Bartlett, touring the South, writes that Nixon's line at Jackson, that Southern Republicans must not "climb aboard the sinking ship of racial injustice," has "served to make the moderates bolder."
-    n: '[[w.buchanan-greatest-comeback]], 73. Names: Bartlett, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 73. Check: the day of Bartlett''s column; June 1966. Names: Bartlett, Nixon.'
     tags: [name:bartlett-charles, name:nixon-richard-m]
   - id: cal.1966-06.students-3
-    when: June
+    when: June, before the speech
     date: 1966-06
+    at: before 1966-06-06
     place: rochester
     thread: students
     also: [republican-party, elections-1968-nixon]
     c: For the Rochester speech Buchanan, a veteran of teach-ins at Washington University in St. Louis, volunteers to write, holding with Sidney Hook that academic freedom does not let a professor call for an enemy victory over American troops at war and keep his job; at Garment's urging, lest the call to fire a professor undo his work for a "new Nixon," Nixon calls in Safire for a softer approach.
-    n: '[[w.buchanan-greatest-comeback]], 48–49. See [[cal.1966-06.students-2]]. Names: Buchanan, Hook, Garment, Nixon, Safire.'
+    n: '[[w.buchanan-greatest-comeback]], 48–49. The draft precedes the speech at Rochester, reported in the New York Times of June 6 ([[w.ambrose-nixon]], II, 83 n.6). See [[cal.1966-06.students-2]]. Names: Buchanan, Hook, Garment, Nixon, Safire.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:garment-leonard, name:safire-william, name:sidney-hook, a:place:rochester, a:place:washington, a:place:st-louis]
   - id: cal.1966-06.transition-and-staff
     when: June
@@ -17549,7 +17567,7 @@ entries:
     thread: crime-and-hijacking-maheu
     also: [intelligence]
     c: Osborn, Edwards' successor as the CIA's Director of Security, writes to Helms on the Las Vegas tap that "the DCI was briefed and gave his approval"; Osborn later says to have had no first-hand knowledge of it, probably taking it from Edwards or the support chief.
-    n: '[[w.sen-church-alleged-assassination-plots]], 96 n.2 (Osborn, memorandum for Helms, June 1966; Osborn, testimony). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Osborn, memorandum for Helms, June 1966 (cited by [[w.sen-church-alleged-assassination-plots]], 96 n.2). Names: Osborn, Edwards, Helms.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 96 n.2. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Osborn, testimony (cited by [[w.sen-church-alleged-assassination-plots]], 96 n.2); Osborn, memorandum for Helms, June 1966 (cited by [[w.sen-church-alleged-assassination-plots]], 96 n.2). Names: Osborn, Edwards, Helms.'
     tags: [name:howard-j-osborn, name:edwards-sheffield, name:helms-richard, ok:fields-place, a:place:las-vegas]
   - id: cal.1966-06.latin-america-argentina
     when: June
@@ -17917,7 +17935,7 @@ entries:
       - cal.1966-06-29.iraq
     c: A coup is tried in Baghdad in the afternoon, eve of a two-day holiday, officers and troops on leave; its leaders' first radio announcement accepts the Kurdish settlement; Attarbashi of Mosul, commander of the 4th Division, takes part, Brigadier Adnan Abd al-Jalil said several days before to be replacing him, the government apparently already doubting Attarbashi. Loyal forces put it down fast.
     n: '[FRUS 1964–68, XXI, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v21/d182). Strong: government offices close at 1:30 p.m. and the "ruckus" began at 3:10 p.m.; the speed of reaction shows the government knew of the plans and chose to catch the leaders redhanded. Names: Aref, Bazzaz, Attarbashi, Adnan Abd al-Jalil. Check: the hour and the leaders.'
-    tags: [name:aref-abdul-rahman-muhammad, name:bazzaz-abdul-rahman-al, name:attarbashi, name:adnan-abd-al-jalil, a:place:baghdad]
+    tags: [name:aref-abdul-rahman-muhammad, name:bazzaz-abdul-rahman-al, name:attarbashi, name:adnan-abd-al-jalil, a:place:baghdad, a:place:mosul]
     time_range:
       - 1966-06-30T09:00Z
       - 1966-06-30T15:00Z
@@ -18016,7 +18034,7 @@ entries:
     thread: philippines
     c: 'Marcos launches Operation Central Luzon, later the Central Luzon Development Program: to carry out land reform in eastern Pampanga, then roads, schools, irrigation and better farming.'
     n: '[FRUS 1964–68, XXVI, doc. 348](https://history.state.gov/historicaldocuments/frus1964-68v26/d348). Made public: FRUS 1964–68, XXVI (2000). Names: Marcos. Check: the day.'
-    tags: [name:marcos-ferdinand-e, a:place:central-luzon]
+    tags: [name:marcos-ferdinand-e, a:place:central-luzon, a:place:pampanga]
   - id: cal.1966-06.soviet-union
     when: June
     date: 1966-06
@@ -18409,6 +18427,7 @@ entries:
         - 'w.black-richard-m-nixon 485: ?'
         - 'via w.ambrose-nixon II, 87 n.24: 4'
         - 'via w.ambrose-nixon II, 88 n.29: 7, 2'
+        - 'via w.black-richard-m-nixon 485 n.41: E'
     tags: [name:nixon-richard-m, city:detroit, a:place:detroit, a:place:caracas]
   - id: cal.1966-06.elections-1968-nixon-18
     when: June, late
@@ -18437,22 +18456,16 @@ entries:
         - 'via w.ambrose-nixon II, 83 n.6: 2'
     tags: [name:nixon-richard-m, a:place:rochester]
   - id: cal.1966-06.press-and-broadcasting-3
-    when: June
+    when: June, after the Rochester speech
     date: 1966-06
+    at: after 1966-06-05
     thread: press
     also: [elections-1968-nixon]
+    follows:
+      - cal.1966-06.students-2
     c: 'James Wechsler''s *New York Post* column "Two Daughters": his daughter Holly and Tricia Nixon graduate together from Finch College, and he winces at things he wrote of Nixon. Nixon writes him that day that both are lovely young ladies, yet he would not have had their "academic truce" stop an editorial on his Rochester speech. Four days later Wechsler thanks him.'
-    n: '[[w.buchanan-greatest-comeback]], 311–13. Wechsler''s column and the letters, as Buchanan quotes them. Names: Wechsler, Nixon, Tricia Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 311–13. Wechsler''s column and the letters, as Buchanan quotes them. The column ends on the editorial on the speech (Buchanan, 312). The order: after [[cal.1966-06.students-2]], the column ends with the editorial on the Rochester speech ([[w.buchanan-greatest-comeback]], 312). Check: the day of Wechsler''s column; the New York Post, June 1966. Names: Wechsler, Nixon, Tricia Nixon.'
     tags: [name:james-a-wechsler, name:nixon-richard-m, name:tricia-nixon, ok:fields-place, a:place:rochester]
-  - id: cal.1966-06.maryland
-    when: June
-    date: 1966-06
-    at: before 1966-06-30
-    thread: maryland
-    also: [elections-1966, transportation]
-    c: Baltimore Comptroller Hyman Pressman, independent candidate for governor, and Representative Clarence Long press Agnew to sign a petition for a more northern crossing; he says he will "in my own time."
-    n: '[[w.witcover-white-knight]], 131. Names: Pressman, Long, Agnew. Check: the month.'
-    tags: [name:pressman-hyman-a, name:long-clarence-d, name:agnew-spiro-t, a:place:baltimore]
   - id: cal.1966-06.elections-1966-12
     when: June
     date: 1966-06
@@ -18539,3 +18552,10 @@ entries:
     c: 'Los Angeles. Don Bradley, at a party of Brown loyalists, lectures the filmmaker Charles Guggenheim, just come to make Brown''s commercials: those below came from Peoria, Kankakee and Pittsburgh to flee drugs, violence in the schools and black neighbors, can go no farther, and are still unhappy: "That''s why we''re going to get our ass beat."'
     n: '[[w.rarick-california-rising]], 363–64 and n. 84. To check: Guggenheim, interview with Rarick, May 22, 2000 (cited by [[w.rarick-california-rising]], 364 n.84). Names: Bradley, Guggenheim.'
     tags: [state:ca, city:los-angeles, name:donald-bradley, name:charles-guggenheim, a:place:los-angeles, a:place:peoria, a:place:pittsburgh]
+  - id: cal.1966-06-30.united-nations
+    when: June 30, 1966
+    date: '1966-06-30'
+    place: new-york-city
+    thread: united-nations
+    c: The U.S. Mission to the United Nations sends the State Department its observations on the Committee of 24's role and achievements.
+    n: '[FRUS 1964–68, XXXIII, doc. 421](https://history.state.gov/historicaldocuments/frus1964-68v33/d421) (and n.2, on USUN telegram 5472). Made public: FRUS 1964–68, XXXIII (2004). Check: the sender''s name.'

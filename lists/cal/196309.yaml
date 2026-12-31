@@ -329,6 +329,7 @@ entries:
         - 'w.whalen-longest-debate 33: ?'
         - 'w.renmin-ribao [Sept. 10, 1963, 3]: 3'
         - 'w.carter-politics-of-rage-1995 170: 2, 3'
+        - 'via w.carter-politics-of-rage-1995 170 n.42: 3'
     tags: [name:wallace-george-c, a:place:alabama]
   - id: cal.1963-09-02.vietnam-saigon
     when: Sept. 2
@@ -522,9 +523,15 @@ entries:
   - id: cal.1963-09-02.assassination
     when: Sept. 2
     date: '1963-09-02'
+    place: new-orleans
     thread: assassination
     c: Oswald and Marina visit the Murrets on Labor Day.
     n: '[[w.hsca-final-report]], 142. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Oswald, Marina Oswald, Murret.'
+    src:
+      c: 760f4df5
+      rows:
+        - 'w.hsca-final-report 142: all'
+        - 'via w.hsca-final-report 142 n.180: all'
     tags: [name:oswald-lee-harvey, name:oswald-marina, name:lillian-murret, name:charles-murret]
   - id: cal.1963-09-02.alabama-birmingham
     when: Sept. 2
@@ -564,6 +571,7 @@ entries:
         - 'w.nixon-rn 251–52: 1'
         - 'w.black-richard-m-nixon 451: 2'
         - 'w.black-richard-m-nixon 451–52: 3'
+        - 'via w.black-richard-m-nixon 453 n.14: J'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, a:place:new-york-city, name:kennedy-john-f, name:goldwater-barry-m, name:romney-george-w, name:scranton-william-w]
   - id: cal.1963-09-03.vietnam-force-levels
     when: Sept. 3
@@ -602,14 +610,15 @@ entries:
     when: Sept. 3
     date: '1963-09-03'
     thread: robert-kennedy
-    c: 'Robert Kennedy, back from fishing in Maine, hears Justin Feldman and overrules Katzenbach: Landis to serve his sentence under guard at the Columbia Presbyterian Hospital.{1}'
-    n: '[[w.navasky-kennedy-justice]], 388–89 (by Feldman''s account); [[w.thomas-robert-kennedy]], 261 (Kennedy over Katzenbach''s objection: "This is the best friend I ever had. Do it."). See [[cal.1963-08-30.robert-kennedy]]. Names: Robert Kennedy, Katzenbach, Landis. Check: the day (Navasky: the Tuesday after Labor Day); Bennett''s part.'
+    c: 'Robert Kennedy, back from fishing in Maine, hears Justin Feldman and overrules Katzenbach: Landis to serve his sentence under guard at the Columbia Presbyterian Hospital.{1} Katzenbach opposed the transfer as cronyism. Robert Kennedy, to Katzenbach over the intercom: "if they want to say that, having prosecuted him ... we are now soft on criminals by having him serve that stupid thirty days in some degree of comfort, they can go to hell!"{2}'
+    n: '[[w.navasky-kennedy-justice]], 388–89 (by Feldman''s account); [[w.thomas-robert-kennedy]], 261 (Kennedy over Katzenbach''s objection: "This is the best friend I ever had. Do it."); [[w.schlesinger-robert-kennedy-and-his]], 390–91. Check: Schlesinger has the judge refuse the Columbia Presbyterian and send Landis to the Public Health Service center on Staten Island, where Feldman then asks Kennedy for the transfer (390). See [[cal.1963-08-30.robert-kennedy]]. Names: Robert Kennedy, Katzenbach, Landis. Check: the day (Navasky: the Tuesday after Labor Day); Bennett''s part.'
     src:
-      c: 83caba66
+      c: 2443843f
       rows:
         - 'w.navasky-kennedy-justice 388–89: 1'
         - 'w.thomas-robert-kennedy 261: 1'
         - 'via w.thomas-robert-kennedy 261 n.rfk-treatment-of-landis: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 390–91: 2'
     tags: [name:kennedy-robert-f, name:katzenbach-nicholas, name:landis-james-m, a:place:maine, a:place:columbia]
     time_range:
       - 1963-09-03T13:00Z
@@ -885,7 +894,7 @@ entries:
     place: tuskegee
     thread: alabama-schools
     also: [desegregation-schools, alabama]
-    c: At dawn a state trooper wakes Superintendent Pruitt with Wallace's executive order closing Tuskegee High School "to preserve the peace ... and to protect the lives and property of all citizens."
+    c: At dawn a state trooper wakes Superintendent Pruitt with Wallace's executive order closing Tuskegee High School to "preserve the peace ... and to protect the lives and property of all citizens."
     n: '[[w.carter-politics-of-rage-1995]], 170. To check: Norrell, *Reaping the Whirlwind*, 144–45; *Birmingham News*, Sept. 3, 1963 (cited by [[w.carter-politics-of-rage-1995]], 170 n.42). Names: Pruitt, Wallace.'
     tags: [name:c-a-pruitt, name:wallace-george-c]
   - id: cal.1963-09-03.alabama-schools-2
@@ -928,6 +937,14 @@ entries:
     c: Johnson in Sweden, Sept. 3–6, and Finland, Sept. 6–10.
     n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2077. Names: Johnson.'
     tags: [name:johnson-lyndon-b, a:polity:se, a:polity:fi]
+  - id: cal.1963-09-03.robert-kennedy-2
+    when: Sept. 3
+    date: '1963-09-03'
+    thread: robert-kennedy
+    also: [press]
+    c: 'Robert Kennedy to David Lawrence, after Lawrence''s sympathetic piece on Landis in *U.S. News & World Report*: "I just wanted to let you know how understanding and kind I thought your article was on Jim Landis. He has suffered terribly, as a sensitive proud person would. Your piece will help him to stay alive mentally and physically."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 391. To check: Robert Kennedy to David Lawrence, Sept. 3, 1963, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 391 n.87). See [[cal.1963-08-30.robert-kennedy]]. Names: Robert Kennedy, David Lawrence (the columnist), Landis.'
+    tags: [name:kennedy-robert-f, name:lawrence-david, name:landis-james-m, ok:fields-place]
   - id: cal.1963-09-04.opinion
     when: Sept. 4
     date: '1963-09-04'
@@ -1403,6 +1420,16 @@ entries:
     c: 'West Berlin. After Venice''s film festival and Soest, home of his maternal grandmother, Brown looks over the Wall: "Imagine if they put up a wall between Northern and Southern California"; the East German guards are "innocent victims of circumstances." He flies home next day, having visited eight countries.'
     n: '[[w.rarick-california-rising]], 269–70 and nn. 52, 53. To check: "Film Fan''s Intermission," San Francisco Chronicle, Aug. 28, 1963, 11 (cited by [[w.rarick-california-rising]], 269 n.52); "Gov. Brown''s Stand at the Wall," San Francisco Chronicle, Sept. 5, 1963, 9 (cited by [[w.rarick-california-rising]], 270 n.53). Names: Brown. Check: the day.'
     tags: [state:ca, name:brown-edmund-g, a:place:west-berlin, a:place:venice, a:place:california, a:polity:ddr]
+  - id: cal.1963-09-04.intelligence
+    when: Sept. 4
+    date: '1963-09-04'
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1963-08-19.intelligence-2
+    c: 'Helms writes McCone of the issues raised by the suspended drug testing: "the risks of embarrassment to the Agency, coupled with the moral problem."'
+    n: '[[w.sen-church-final-report-book-ii]], 288 n.85a. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Richard Helms to John McCone, memorandum, Sept. 4, 1965 (so printed) (cited by [[w.sen-church-final-report-book-ii]], 288 n.85a). Names: Helms, McCone. Check: the year; the report prints 9/4/65, when McCone had left the Agency in April 1965, so 1963 is taken.'
+    tags: [name:helms-richard, name:mccone-john-a]
   - id: cal.1963-09-05.vietnam-congress
     when: Sept. 5
     date: '1963-09-05'
@@ -1469,7 +1496,7 @@ entries:
     place: porto-alegre
     thread: cuba
     c: 'Sanchez, the new case officer, and another CIA officer meet Cubela at Porto Alegre, Brazil: AMLASH revived, a military coup the aim.{1} Sanchez: not "specifically in assassination terms."{2} Case Officer 1''s reports of fall 1963: AM/LASH wants to plan the "execution" of Castro; a few days later, assassination raised, AM/LASH, visibly upset, objects only to the word, "''Eliminate'' was acceptable." A cable: no intention of giving AM/LASH a "physical elimination mission," though AM/LASH might try it alone.{3} AMLASH wants to know the U.S. "plan of action."{4}'
-    n: '[[w.jones-bay-of-pigs]], 163; [[w.paterson-contesting-castro]], 261 (the CIA''s contact with Cubela, AM/LASH); [[w.sen-church-alleged-assassination-plots]], 86–87; [[w.hsca-final-report]], 112. Check: Thomas has Cubela meet a CIA case officer at Helsinki in August 1963 and offer to "eliminate" Castro (271). To check: the CIA Inspector General''s report, 1967 (cited by [[w.jones-bay-of-pigs]], 163 n.26). See [[cal.1963-07-09.cuba]].'
+    n: '[[w.jones-bay-of-pigs]], 163; [[w.paterson-contesting-castro]], 261 (the CIA''s contact with Cubela, AM/LASH); [[w.sen-church-alleged-assassination-plots]], 86–87; [[w.hsca-final-report]], 112; [[w.beschloss-crisis-years]], 639–40. Check: Thomas has Cubela meet a CIA case officer at Helsinki in August 1963 and offer to "eliminate" Castro (271). Check: Beschloss puts the meeting at São Paulo, at the beginning of September, and has Cubela say he resented the Soviet presence and was ready to attempt an "inside job" (639–40). To check: the CIA Inspector General''s report, 1967 (cited by [[w.jones-bay-of-pigs]], 163 n.26). See [[cal.1963-07-09.cuba]].'
     src:
       c: 4de30dac
       rows:
@@ -1477,6 +1504,8 @@ entries:
         - 'w.paterson-contesting-castro 261: 1'
         - 'w.sen-church-alleged-assassination-plots 86–87: 3'
         - 'w.hsca-final-report 112: 4'
+        - 'via w.hsca-final-report 112 n.77: 4'
+        - 'w.beschloss-crisis-years 639–40: 1, 2, 3, 4'
     tags: [a:place:porto-alegre, a:polity:br, a:polity:cu]
   - id: cal.1963-09-05.king
     when: Sept. 5
@@ -1738,8 +1767,13 @@ entries:
     place: moscow
     thread: soviet-union-agriculture
     also: [grains, textiles-and-fibers]
-    c: 'Khrushchev''s fertilizer note: about 20 million tonnes would be made in 1963 and 24 million in 1964, against 7 million in 1953. Too little had gone to grain, and what did was spread everywhere: in 1963 cotton got 2.5 million tonnes, sugar beet 4.2 million, maize 3.3 million and other grain under 2 million; grain should rank in 1964 right after cotton and beet.'
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 584–88 (doc. 299.0.1). Made public: 2008. See [[cal.1963-09-05.soviet-union-leadership]]. Check: the place. Names: Khrushchev.'
+    c: 'Khrushchev''s fertilizer note: about 20 million tonnes would be made in 1963 and 24 million in 1964, against 7 million in 1953. Too little had gone to grain, and what did was spread everywhere: in 1963 cotton got 2.5 million tonnes, sugar beet 4.2 million, maize 3.3 million and other grain under 2 million; grain should rank in 1964 right after cotton and beet.{1} Khrushchev fulminates against "our barbaric attitude toward fertilizers" and "our inefficiency, clumsiness, and ignorance" in managing mineral resources.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 584–88 (doc. 299.0.1); [[w.taubman-khrushchev]], 607. Made public: 2008. To check: *Stroitel''stvo*, VIII, 105–24 (cited by [[w.taubman-khrushchev]], 607 n.123). See [[cal.1963-09-05.soviet-union-leadership]]. Check: the place. Names: Khrushchev.'
+    src:
+      c: cc7d40b7
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 III, 584–88: ?'
+        - 'w.taubman-khrushchev 607: 2'
     tags: [name:khrushchev-nikita-s, polity:ussr, ok:name-untagged]
   - id: cal.1963-09-05.soviet-union-agriculture-6
     when: Sept. 5
@@ -1770,6 +1804,11 @@ entries:
     also: [alabama-birmingham, alabama]
     c: Police come to protect the integrated schools and find them closed and ringed by troopers in battle gear; Lingo has not told Moore he is no longer in charge of the city's safety.
     n: '[[w.carter-politics-of-rage-1995]], 173. Names: Lingo, Moore.'
+    src:
+      c: 55ae8c6a
+      rows:
+        - 'w.carter-politics-of-rage-1995 173: all'
+        - 'via w.carter-politics-of-rage-1995 173 n.53: all'
     tags: [name:lingo-albert-j, name:jamie-moore]
   - id: cal.1963-09-05.alabama
     when: Sept. 5
@@ -1786,10 +1825,10 @@ entries:
     place: washington
     thread: vietnam-saigon
     also: [robert-kennedy]
-    c: Meeting with the President on Vietnam, 10:30 a.m.{1} Robert Kennedy asks whether the war can be won with Diệm and Nhu;{2} if not, "why do we not grasp the nettle now."{3} Diệm to be told he must do what is asked, or the effort will be cut.{4} Krulak and Mendenhall sent to Vietnam, to be back in four days.{5}
-    n: '[FRUS 1961–63, IV, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v04/d66). [[w.gibbons-u-s-government-and]], II, 169–71 (the meeting; Robert Kennedy''s question; Krulak and Mendenhall gone four days; not "grasp the nettle"); [[w.schlesinger-robert-kennedy-and-his]], 714 (Robert Kennedy''s question); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 (Krulak and Mendenhall); [[w.schulimson-joint-chiefs-of-staff]], 359–60 (the meeting; Robert Kennedy''s question; Krulak and Mendenhall sent); [[w.mcnamara-in-retrospect]], ch. 3 at n.18 (Lodge had still not seen Diệm). [[w.reeves-president-kennedy]], 590–91; [[w.thomas-robert-kennedy]], 270 (Robert Kennedy asks whether "now was the time to get out of Vietnam entirely, rather than waiting"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 (Krulak sent the same day). Check: Thomas puts the question over Labor Day (270, citing Schlesinger, 714). To check: [[w.kaiser-american-tragedy]]; [[w.krulak-first-to-fight]]; [[w.coram-brute]]; [[w.mecklin-mission-in-torment]]; [[w.phillips-why-vietnam-matters]]; [[w.hilsman-to-move-a-nation]]; Hilsman, memorandum, Sept. 6, 1963, Hilsman Papers, Vietnam White House meeting memcons, Kennedy Library (cited by [[w.reeves-president-kennedy]], 590). See [[cal.1963-08-24.vietnam]]. Made public: FRUS 1961–63, IV (1991). Names: Robert Kennedy, Ngô Đình Diệm, Ngô Đình Nhu, Krulak, Mendenhall.'
+    c: Meeting with the President on Vietnam, 10:30 a.m.{1} Robert Kennedy asks whether the war can be won with Diệm and Nhu;{2} if not, "why do we not grasp the nettle now."{3} Diệm to be told he must do what is asked, or the effort will be cut.{4} Krulak and Mendenhall sent to Vietnam, to be back in four days.{5} Forrestal suspects that the President has "stoked up" the Attorney General to "ask those unpleasant questions" for him.{6}
+    n: '[FRUS 1961–63, IV, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v04/d66). [[w.gibbons-u-s-government-and]], II, 169–71 (the meeting; Robert Kennedy''s question; Krulak and Mendenhall gone four days; not "grasp the nettle"); [[w.schlesinger-robert-kennedy-and-his]], 714 (Robert Kennedy''s question); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 (Krulak and Mendenhall); [[w.schulimson-joint-chiefs-of-staff]], 359–60 (the meeting; Robert Kennedy''s question; Krulak and Mendenhall sent); [[w.mcnamara-in-retrospect]], ch. 3 at n.18 (Lodge had still not seen Diệm). [[w.reeves-president-kennedy]], 590–91; [[w.thomas-robert-kennedy]], 270 (Robert Kennedy asks whether "now was the time to get out of Vietnam entirely, rather than waiting"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 (Krulak sent the same day); [[w.beschloss-crisis-years]], 654. Check: Thomas puts the question over Labor Day (270, citing Schlesinger, 714). To check: [[w.kaiser-american-tragedy]]; [[w.krulak-first-to-fight]]; [[w.coram-brute]]; [[w.mecklin-mission-in-torment]]; [[w.phillips-why-vietnam-matters]]; [[w.hilsman-to-move-a-nation]]; Hilsman, memorandum, Sept. 6, 1963, Hilsman Papers, Vietnam White House meeting memcons, Kennedy Library (cited by [[w.reeves-president-kennedy]], 590). See [[cal.1963-08-24.vietnam]]. Made public: FRUS 1961–63, IV (1991). Names: Robert Kennedy, Ngô Đình Diệm, Ngô Đình Nhu, Krulak, Mendenhall.'
     src:
-      c: 2c26e763
+      c: 83746c85
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d66: 1, 2, 3, 4, 5'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 288: 5'
@@ -1806,6 +1845,7 @@ entries:
         - 'w.mcnamara-in-retrospect ch. 3 at n.18: 1, 2, 3'
         - 'via x.1963-09-06.conversation-with-president-sept-6-1963: 1, 2, 3'
         - 'w.thomas-robert-kennedy 270: 2, 3'
+        - 'w.beschloss-crisis-years 654: 1, 2, 3, 4, 5, 6'
     tags: [name:krulak-victor-h, name:mendenhall-joseph-a, name:kennedy-john-f, name:kennedy-robert-f, name:ngo-dinh-diem, name:ngo-dinh-nhu]
     aliases: [cal.1963-09-06.robert-kennedy]
   - id: cal.1963-09-06.opinion
@@ -2096,13 +2136,14 @@ entries:
     place: moscow
     thread: testing
     also: [china, soviet-union]
-    c: 'The embassy in Moscow, "Motivations for Moscow''s Signature of the Test Ban Agreement": "the outbreak of virtually undeclared war between Moscow and Peiping [in the] spring" explains the Soviet acceptance of a partial ban "which it could have had at any time during the past year."'
-    n: '[[w.chang-friends-and-enemies]], 240. Made public: 1990 ([[w.chang-friends-and-enemies]], 240). To check: Embassy, Moscow, to SD, "Motivations for Moscow''s Signature of the Test Ban Agreement," Sept. 6, 1963, 4–5, FOIA release (cited by [[w.chang-friends-and-enemies]], 240 n.21b), (cited by [[w.chang-friends-and-enemies]], 240 n.22a); [[w.jonsson-soviet-bargaining-behavior]] (cited by [[w.chang-friends-and-enemies]], 240 n.22b).'
+    c: 'The embassy in Moscow, "Motivations for Moscow''s Signature of the Test Ban Agreement": "the outbreak of virtually undeclared war between Moscow and Peiping [in the] spring" explains the Soviet acceptance of a partial ban "which it could have had at any time during the past year."{1}'
+    n: '[[w.chang-friends-and-enemies]], 240; [[w.zubok-failed-empire]], 152. Made public: 1990 ([[w.chang-friends-and-enemies]], 240). To check: Embassy, Moscow, to SD, "Motivations for Moscow''s Signature of the Test Ban Agreement," Sept. 6, 1963, 4–5, FOIA release (cited by [[w.chang-friends-and-enemies]], 240 n.21b), (cited by [[w.chang-friends-and-enemies]], 240 n.22a); [[w.jonsson-soviet-bargaining-behavior]] (cited by [[w.chang-friends-and-enemies]], 240 n.22b).'
     src:
       c: c850d304
       rows:
-        - 'w.chang-friends-and-enemies 240: all'
-        - 'via x.1963-09-06.embassy-moscow-motivations-test-ban: all'
+        - 'w.chang-friends-and-enemies 240: 1'
+        - 'via x.1963-09-06.embassy-moscow-motivations-test-ban: 1'
+        - 'w.zubok-failed-empire 152: 1'
     tags: [polity:us, vis:only:us, a:place:moscow, a:place:peking]
   - id: cal.1963-09-06.china-leadership-11
     when: Sept. 6
@@ -2359,16 +2400,18 @@ entries:
     date: '1963-09-07'
     place: havana
     thread: cuba
-    c: 'Castro, at the Brazilian embassy in Havana, to Daniel Harker of the AP: "United States leaders should think that if they assist in terrorist plans to eliminate Cuban leaders, they themselves will not be safe."{1} Covert action against Cuba has neither ceased nor escaped Castro''s notice.{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 547; [[w.shesol-mutual-contempt]], 126; [[w.hsca-final-report]], 106, 126–27; [[w.hsca-final-report]], 106. To check: S. Rep. No. 94-755, bk. V, 14 (1976); [[w.johnson-bay-of-pigs]], 354 (cited by [[w.schlesinger-robert-kennedy-and-his]], 547 n.59). Names: Castro.'
+    c: 'Castro, at the Brazilian embassy in Havana, to Daniel Harker of the AP: "United States leaders should think that if they assist in terrorist plans to eliminate Cuban leaders, they themselves will not be safe."{1} Covert action against Cuba has neither ceased nor escaped Castro''s notice.{2} He warns that if American leaders tried to do away with Cuba''s, "we are prepared to fight them and answer in kind"; nervous CIA men wonder whether he chose the Brazilian embassy to signal that he knows of the meeting with Cubela.{3}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 547; [[w.shesol-mutual-contempt]], 126; [[w.hsca-final-report]], 106, 126–27; [[w.hsca-final-report]], 106; [[w.beschloss-crisis-years]], 640. To check: S. Rep. No. 94-755, bk. V, 14 (1976); [[w.johnson-bay-of-pigs]], 354 (cited by [[w.schlesinger-robert-kennedy-and-his]], 547 n.59). Names: Castro.'
     src:
-      c: c3748e0e
+      c: cab91dc7
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 547: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 547 n.59: 1'
         - 'w.shesol-mutual-contempt 126: 1'
         - 'w.hsca-final-report 106, 126–27: 1'
         - 'w.hsca-final-report 106: 2'
+        - 'via w.hsca-final-report 106 n.32: 2'
+        - 'w.beschloss-crisis-years 640: 1, 2, 3'
     tags: [name:castro-fidel, a:place:havana, a:polity:us, a:polity:cu, a:polity:br]
   - id: cal.1963-09-07.republican-party
     when: Sept. 7
@@ -2376,10 +2419,10 @@ entries:
     place: oregon-il
     thread: republican-party
     also: [elections-1964]
-    c: 'Oregon, Ill., the Ogle County fairgrounds, a Republican picnic.{1} Rockefeller and his wife;{2} Percy absent; Goldwater buttons in the crowd. Rockefeller: "We are not on the New Frontier. We are lost in the woods."{3} At the Rockford airport, Lar Daly, running for governor: "I''m one candidate for Governor who''s not afraid to be here!"{4}'
-    n: '[[w.white-suite-3505]], 209–10; [[w.novak-agony-of-the-g]], 220–21 (a week before Rockefeller''s *Meet the Press* of Sept. 14; the Ogle County Fairgrounds; no serious candidate for governor there; Daly the only one); [[w.goldberg-barry-goldwater]], 171 (Novak on the Rockefellers at the fairgrounds: "There was a smell of political death about the day in Ogle County. It was like observing a political corpse who did not realize that he was dead"); [[w.smith-on-his-own-terms]], 413 (the visit to Illinois; the local Republican leaders kept away by "scheduling conflicts"); [[w.novak-agony-of-the-g]], 221–24 & nn.3–4 (the Convair at Rockford Airport at noon, some seventy local dignitaries; Daly in an Uncle Sam suit; five thousand at the fairgrounds; Carpentier, Robertson and Percy away; Guyer: Rockefeller invited after Goldwater and others declined; the Goldwater buttons not removed; "We are lost in the woods"); [[w.perlstein-before-the-storm]], 230 (the Ogle County fair; the Rockefellers ignored by the crowd; the Washington press brought on his Convair). Names: Rockefeller, Percy.'
+    c: 'Oregon, Ill., the Ogle County fairgrounds, a Republican picnic.{1} Rockefeller and his wife;{2} Percy absent; Goldwater buttons in the crowd. Rockefeller: "We are not on the New Frontier. We are lost in the woods."{3} At the Rockford airport, Lar Daly, running for governor: "I''m one candidate for Governor who''s not afraid to be here!"{4} Roy Larsen of Rockford, leaving: "a good speech, a conservative speech. But I expected him to make a conservative speech here." Folgate, Winnebago County''s Republican chairman, confides that Rockefeller once looked the better bet against Kennedy, before the remarriage; now it is not safe to hint at being other than a Goldwater man.{5}'
+    n: '[[w.white-suite-3505]], 209–10; [[w.novak-agony-of-the-g]], 220–21 (a week before Rockefeller''s *Meet the Press* of Sept. 14; the Ogle County Fairgrounds; no serious candidate for governor there; Daly the only one); [[w.goldberg-barry-goldwater]], 171 (Novak on the Rockefellers at the fairgrounds: "There was a smell of political death about the day in Ogle County. It was like observing a political corpse who did not realize that he was dead"); [[w.smith-on-his-own-terms]], 413 (the visit to Illinois; the local Republican leaders kept away by "scheduling conflicts"); [[w.novak-agony-of-the-g]], 221–24 & nn.3–4 (the Convair at Rockford Airport at noon, some seventy local dignitaries; Daly in an Uncle Sam suit; five thousand at the fairgrounds; Carpentier, Robertson and Percy away; Guyer: Rockefeller invited after Goldwater and others declined; the Goldwater buttons not removed; "We are lost in the woods"); [[w.perlstein-before-the-storm]], 230 (the Ogle County fair; the Rockefellers ignored by the crowd; the Washington press brought on his Convair); [[w.novak-agony-of-the-g]], 224. Names: Rockefeller, Percy, Larsen, Folgate.'
     src:
-      c: 5338bf42
+      c: 49aa6510
       rows:
         - 'w.white-suite-3505 209–10: 1, 2, 3, 4'
         - 'w.novak-agony-of-the-g 220–21: 1, 4'
@@ -2387,7 +2430,8 @@ entries:
         - 'w.smith-on-his-own-terms 413: ?'
         - 'w.novak-agony-of-the-g 221–24 & nn.3–4: 1, 2, 3, 4'
         - 'w.perlstein-before-the-storm 230: 1, 2'
-    tags: [name:rockefeller-nelson, name:percy-charles-h, state:il, a:place:oregon-il, a:place:rockford]
+        - 'w.novak-agony-of-the-g 224: 5'
+    tags: [name:rockefeller-nelson, name:percy-charles-h, state:il, a:place:oregon-il, a:place:rockford, name:roy-larsen, name:emmett-folgate]
   - id: cal.1963-09-07.republican-party-2
     when: Sept. 7
     date: '1963-09-07'
@@ -2642,6 +2686,14 @@ entries:
     c: Wallace speaks to an anti-integration fund-raiser at the Thomas Jefferson Hotel; Lingo's office has reserved Fields a table below the platform; after praising their struggle he comes down to shake the four men's hands, their reward, Fields says.
     n: '[[w.carter-politics-of-rage-1995]], 173–74. Made public: Carter, *The Politics of Rage* (1995). Check: Carter dates note 58''s letter July 26, 1963; it is printed as 1993 at note 31. To check: *Montgomery Advertiser*, Sept. 8, 1963; E. R. Fields to Carter, July 26, 1993 (cited by [[w.carter-politics-of-rage-1995]], 173–74 nn.56, 58). Names: Wallace, Fields, Lingo.'
     tags: [name:wallace-george-c, name:edward-r-fields, name:lingo-albert-j]
+  - id: cal.1963-09-07.testing
+    when: Sept. 7
+    date: '1963-09-07'
+    thread: testing
+    also: [republican-party-congress]
+    c: Frederick Dutton of State tells Rusk that Dirksen, still publicly undecided, has "backed and filled" to prevent the treaty from becoming a "clear-cut accomplishment of the Administration useful in '64." By Smathers, Kennedy thought of Dirksen as "a fellow who could go either way at most any time," and laughed about having heard him make the best speech for the Marshall Plan in the House and the best against it in the Senate.
+    n: '[[w.beschloss-crisis-years]], 635. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Dutton to Rusk, Sept. 7, 1963, JFK Library; Smathers oral history (cited by [[w.beschloss-crisis-years]], 635). Names: Dutton, Rusk, Dirksen, Kennedy, Smathers. Check: the Smathers and Marshall Plan remarks are undated.'
+    tags: [name:dutton-frederick-g, name:rusk-dean, name:dirksen-everett, name:kennedy-john-f, name:smathers-george-a]
   - id: cal.1963-09-08.goldwater
     when: Sept. 8
     date: '1963-09-08'
@@ -3497,10 +3549,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign, communist-parties-abroad]
-    c: 'Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy''s chargé d''affaires.{1} Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, He Long 贺龙, Kang Sheng 康生 and Luo Ruiqing 罗瑞卿 attend, with a delegation of the Korea–China Friendship Association.{2} The delegation is under "Han Xiudong" 韩秀东. Also present: Li Xuefeng 李雪峰, Guo Moruo 郭沫若, Cheng Qian 程潜, Lin Feng 林枫, Burhan 包尔汉, Ye Jianying 叶剑英, Fu Zuoyi 傅作义 and Cai Tingkai 蔡廷锴; Ji Pengfei 姬鹏飞, Gen. Yang Yong 杨勇, Gen. Li Zhimin 李志民 and Li Dequan 李德全; Williams of the New Zealand Communist Party; and a Japanese Communist Party mission under "Zhuzhong Hengsanlang" 竹中恒三郎.{3}'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary); [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). The words: 今晚 (Sept. 10, 1963, 1). [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). Check: the Latin form of "Zhuzhong Hengsanlang" 竹中恒三郎 and "Han Xiudong" 韩秀东. Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Kang Sheng, Luo Ruiqing, Han Su-dong, Li Xuefeng, Guo Moruo, Cheng Qian, Lin Feng, Burhan, Ye Jianying, Fu Zuoyi, Cai Tingkai, Ji Pengfei, Yang Yong, Li Zhimin, Li Dequan, Williams, Takenaka Tsunesaburo.'
+    c: 'Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy''s chargé d''affaires.{1} Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, He Long 贺龙, Kang Sheng 康生 and Luo Ruiqing 罗瑞卿 attend, with a delegation of the Korea–China Friendship Association.{2} The delegation is under "Han Xiudong" 韩秀东. Also present: Li Xuefeng 李雪峰, Guo Moruo 郭沫若, Cheng Qian 程潜, Lin Feng 林枫, Burhan 包尔汉, Ye Jianying 叶剑英, Fu Zuoyi 傅作义 and Cai Tingkai 蔡廷锴; Ji Pengfei 姬鹏飞, Gen. Yang Yong 杨勇, Gen. Li Zhimin 李志民 and Li Dequan 李德全; Williams of the New Zealand Communist Party; and a Japanese Communist Party mission under Takenaka Tsunesaburō 竹中恒三郎.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary); [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). The words: 今晚 (Sept. 10, 1963, 1). [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). Check: the Latin form of "Han Xiudong" 韩秀东. Japanese Wikipedia reads 竹中恒三郎 as Takenaka Tsunesaburō. Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Kang Sheng, Luo Ruiqing, Han Su-dong, Li Xuefeng, Guo Moruo, Cheng Qian, Lin Feng, Burhan, Ye Jianying, Fu Zuoyi, Cai Tingkai, Ji Pengfei, Yang Yong, Li Zhimin, Li Dequan, Williams, Takenaka Tsunesaburō.'
     src:
-      c: ecfe774e
+      c: 9f12bee5
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: 1'
         - 'w.chen-yi-nianpu 984: ?'
@@ -4048,8 +4100,8 @@ entries:
     place: tokyo
     thread: korea
     also: [japan]
-    c: Tokyo 东京. Ten thousand Koreans resident in Japan hold their central meeting to celebrate the fifteenth anniversary of the founding of the Democratic People's Republic of Korea. Nosaka Sanzō 野坂参三, chairman of the Japanese Communist Party, Akamatsu Isamu 赤松勇 for the Socialist Party, "Tianzhong Zhengchun" 畑中政春, president of the Japan–Korea Association, and Gan Wenfang 甘文芳, president of the Tokyo Overseas Chinese Association, attend and give greetings.
-    n: '"Henei gejie, lü Ri Chao qiao he Miandian zhengdang tuanti fenbie jihui" 河内各界、旅日朝侨和缅甸政党团体分别集会 ("Hanoi, the Koreans in Japan and Burmese parties and bodies hold meetings"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). The words: 旅日朝鲜侨民一万人今天在东京举行了庆祝朝鲜民主主义人民共和国成立十五周年的中央大会 (Sept. 11, 1963, 4). Wikidata gives 野坂参三 as Nosaka Sanzō (Q337436) and 赤松勇 as Akamatsu Isamu (Q11635671). Names: Nosaka Sanzō, Akamatsu Isamu, Tianzhong Zhengchun, Gan Wenfang. Check: the Latin form of "Tianzhong Zhengchun" 畑中政春.'
+    c: Tokyo 东京. Ten thousand Koreans resident in Japan hold their central meeting to celebrate the fifteenth anniversary of the founding of the Democratic People's Republic of Korea. Nosaka Sanzō 野坂参三, chairman of the Japanese Communist Party, Akamatsu Isamu 赤松勇 for the Socialist Party, Hatanaka Masaharu 畑中政春, president of the Japan–Korea Association, and Gan Wenfang 甘文芳, president of the Tokyo Overseas Chinese Association, attend and give greetings.
+    n: '"Henei gejie, lü Ri Chao qiao he Miandian zhengdang tuanti fenbie jihui" 河内各界、旅日朝侨和缅甸政党团体分别集会 ("Hanoi, the Koreans in Japan and Burmese parties and bodies hold meetings"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). The words: 旅日朝鲜侨民一万人今天在东京举行了庆祝朝鲜民主主义人民共和国成立十五周年的中央大会 (Sept. 11, 1963, 4). Wikidata gives 野坂参三 as Nosaka Sanzō (Q337436) and 赤松勇 as Akamatsu Isamu (Q11635671). The National Diet Library''s authority record reads 畑中政春 as Hatanaka Masaharu. Names: Nosaka Sanzō, Akamatsu Isamu, Hatanaka Masaharu, Gan Wenfang.'
     tags: [polity:jp, polity:dprk, name:nosaka, name:akamatsu-isamu, name:hatanaka-masaharu, ok:fields-time, name:gan-wenfang, a:place:tokyo, a:polity:jp, a:polity:rok, a:polity:prc]
   - id: cal.1963-09-09.korea-9
     when: Sept. 9
@@ -4133,9 +4185,9 @@ entries:
     place: nicosia
     thread: cyprus
     also: [china-afro-asian]
-    c: 'Nicosia 尼科西亚, afternoon. The heads of delegations at the executive committee of the Afro-Asian People''s Solidarity Organization adopt the agenda of the session: seven points, the political part on the fight against imperialist war and aggression, ending imperialist rule, aid to the liberation struggles against colonialism and neocolonialism, ways to strengthen Afro-Asian solidarity and the secretariat''s report; the organizational part on the place and time of the next council and executive meetings, new members and finances. Dr. "Lisalidisi" 李沙里迪斯, chairman of the Cyprus Afro-Asian solidarity committee, is elected chairman of the session. The session is to run three days from the 10th; delegations of 24 countries have arrived.'
-    n: '"Ya-Fei renmin tuanjie zuzhi zhiweihui juxing huiyi" 亚非人民团结组织执委会举行会议 ("The Afro-Asian People''s Solidarity Organization''s executive committee meets"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). The words: 代表团团长会议今天下午通过了这次执行委员会会议的议程 (Sept. 11, 1963, 4). See [[cal.1963-09-08.china-foreign-15]]. Names: Lisalidisi. Check: the Latin form of "Lisalidisi" 李沙里迪斯, perhaps Lyssarides.'
-    tags: [polity:cy, name:lisalidisi, a:place:nicosia, a:polity:cy]
+    c: 'Nicosia 尼科西亚, afternoon. The heads of delegations at the executive committee of the Afro-Asian People''s Solidarity Organization adopt the agenda of the session: seven points, the political part on the fight against imperialist war and aggression, ending imperialist rule, aid to the liberation struggles against colonialism and neocolonialism, ways to strengthen Afro-Asian solidarity and the secretariat''s report; the organizational part on the place and time of the next council and executive meetings, new members and finances. Dr. Lyssarides 李沙里迪斯, chairman of the Cyprus Afro-Asian solidarity committee, is elected chairman of the session. The session is to run three days from the 10th; delegations of 24 countries have arrived.'
+    n: '"Ya-Fei renmin tuanjie zuzhi zhiweihui juxing huiyi" 亚非人民团结组织执委会举行会议 ("The Afro-Asian People''s Solidarity Organization''s executive committee meets"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). The words: 代表团团长会议今天下午通过了这次执行委员会会议的议程 (Sept. 11, 1963, 4). See [[cal.1963-09-08.china-foreign-15]]. English Wikipedia gives 李沙里迪斯 as Lyssarides. Names: Vassos Lyssarides.'
+    tags: [polity:cy, a:place:nicosia, a:polity:cy, name:lyssarides-vassos]
     time_range:
       - 1963-09-09T10:00Z
       - 1963-09-09T16:00Z
@@ -4248,6 +4300,16 @@ entries:
         - 'w.gellman-president-and-the-apprentice 422: all'
         - 'via w.gellman-president-and-the-apprentice 422 n.80: B'
     tags: [name:truman-harry-s, name:wallace-george-c, a:place:new-york-city]
+  - id: cal.1963-09-09.intelligence
+    when: Sept. 9
+    date: '1963-09-09'
+    place: washington
+    thread: intelligence
+    also: [robert-kennedy]
+    follows:
+      - cal.1963-01-09.intelligence-2
+    c: The wiretap on the former FBI agent is permanently suspended.
+    n: '[[w.sen-church-final-report-book-iii]], 322. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: New York Field Office to FBI Headquarters, Sept. 9, 1963 (cited by [[w.sen-church-final-report-book-iii]], 322 n.205a). The order: after [[cal.1963-01-09.intelligence-2]], the sequence the page gives. Check: the place.'
   - id: cal.1963-09-10.economy
     when: Sept. 10
     date: '1963-09-10'
@@ -4279,7 +4341,7 @@ entries:
     time: 1963-09-10T14:30Z
     thread: vietnam
     c: 'Krulak and Mendenhall before Kennedy: Krulak, the war going well;{1} Mendenhall, the government near collapse.{2} Kennedy: "The two of you did visit the same country, didn''t you?"{3} McNamara: the United States has been trying to overthrow Diệm but has no alternative; it should go back to what it was doing three weeks before. Harriman is against; Taylor and McCone side with McNamara.{4}'
-    n: 'FRUS 1961–63, IV, docs. [82](https://history.state.gov/historicaldocuments/frus1961-63v04/d82) (Krulak''s report), [83](https://history.state.gov/historicaldocuments/frus1961-63v04/d83). [[w.miller-misalliance]], 299; [[w.gibbons-u-s-government-and]], II, 171 (the reports; the President''s words by Mecklin''s memoir, "Were you two gentlemen in the same country?"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288; [[w.schulimson-joint-chiefs-of-staff]], 361–63; [[w.moyar-triumph-forsaken]], 246–49; [[w.mcnamara-in-retrospect]], ch. 3 at n.20 (McNamara: "We have been trying to overthrow Diem, but we have no alternatives I am aware of....We should go back to what we were doing three weeks ago"; Harriman against; Taylor and McCone with McNamara). [[w.reeves-president-kennedy]], 595–97; [[w.bernstein-guns-or-butter]], 326 (a four-day inspection; Kennedy, "icily": "Were you two gentlemen in the same country?"); [[w.selverstone-kennedy-withdrawal]], 154 (Krulak and Mendenhall brief Kennedy, Sept. 10: the war going well in the countryside, politics scathing in the cities; Kennedy wonders whether they visited the same country); [[w.mann-grand-delusion]], 291 (Krulak and Mendenhall brief Kennedy Sept. 10: Krulak, "The shooting war is going ahead at an impressive pace"; Mendenhall, the civil government in Saigon "virtually broken down"; Kennedy: "The two of you did visit the same country, didn''t you?"); [[w.mcnamara-in-retrospect]], ch. 3 at n.20. [[w.preston-war-council]], 125 (Bundy sets Forrestal and Hilsman to write the policy papers). To check: Mendenhall''s report, FRUS 1961–63, IV, 144–45, 243–49 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 n.107); [FRUS 1961–63, IV, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v04/d78) (Saigon to State, Sept. 9, 1963; cited by [[w.moyar-triumph-forsaken]], 248 n.19); Smith, memorandum of conversation, Sept. 10, 1963, JFKL, NSF, Meetings & Memoranda, box 316 (cited by [[w.moyar-triumph-forsaken]], 249 n.21); Memorandum of conference with the President, Sept. 10, 1963 (Bromley Smith), National Security Files, box 316, Kennedy Library (cited by [[w.reeves-president-kennedy]], 595). See [[cal.1963-09-06.vietnam]]. Names: Krulak, Mendenhall, Kennedy, McNamara, Harriman, Taylor, McCone.'
+    n: 'FRUS 1961–63, IV, docs. [82](https://history.state.gov/historicaldocuments/frus1961-63v04/d82) (Krulak''s report), [83](https://history.state.gov/historicaldocuments/frus1961-63v04/d83). [[w.miller-misalliance]], 299; [[w.gibbons-u-s-government-and]], II, 171 (the reports; the President''s words by Mecklin''s memoir, "Were you two gentlemen in the same country?"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288; [[w.schulimson-joint-chiefs-of-staff]], 361–63; [[w.moyar-triumph-forsaken]], 246–49; [[w.mcnamara-in-retrospect]], ch. 3 at n.20 (McNamara: "We have been trying to overthrow Diem, but we have no alternatives I am aware of....We should go back to what we were doing three weeks ago"; Harriman against; Taylor and McCone with McNamara). [[w.reeves-president-kennedy]], 595–97; [[w.bernstein-guns-or-butter]], 326 (a four-day inspection; Kennedy, "icily": "Were you two gentlemen in the same country?"); [[w.selverstone-kennedy-withdrawal]], 154 (Krulak and Mendenhall brief Kennedy, Sept. 10: the war going well in the countryside, politics scathing in the cities; Kennedy wonders whether they visited the same country); [[w.mann-grand-delusion]], 291 (Krulak and Mendenhall brief Kennedy Sept. 10: Krulak, "The shooting war is going ahead at an impressive pace"; Mendenhall, the civil government in Saigon "virtually broken down"; Kennedy: "The two of you did visit the same country, didn''t you?"); [[w.mcnamara-in-retrospect]], ch. 3 at n.20. [[w.preston-war-council]], 125 (Bundy sets Forrestal and Hilsman to write the policy papers); [[w.beschloss-crisis-years]], 654. To check: Mendenhall''s report, FRUS 1961–63, IV, 144–45, 243–49 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 288 n.107); [FRUS 1961–63, IV, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v04/d78) (Saigon to State, Sept. 9, 1963; cited by [[w.moyar-triumph-forsaken]], 248 n.19); Smith, memorandum of conversation, Sept. 10, 1963, JFKL, NSF, Meetings & Memoranda, box 316 (cited by [[w.moyar-triumph-forsaken]], 249 n.21); Memorandum of conference with the President, Sept. 10, 1963 (Bromley Smith), National Security Files, box 316, Kennedy Library (cited by [[w.reeves-president-kennedy]], 595). See [[cal.1963-09-06.vietnam]]. Names: Krulak, Mendenhall, Kennedy, McNamara, Harriman, Taylor, McCone.'
     src:
       c: '46476180'
       rows:
@@ -4311,6 +4373,7 @@ entries:
         - 'w.mann-grand-delusion 291: 1, 2, 3'
         - 'w.mcnamara-in-retrospect ch. 3 at n.20: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d83: 2, 3'
+        - 'w.beschloss-crisis-years 654: 1, 2, 3, 4'
     tags: [name:krulak-victor-h, name:mendenhall-joseph-a, name:kennedy-john-f, name:mcnamara-robert-s, name:harriman-w-averell, name:taylor-maxwell, name:mccone-john-a, a:polity:us]
   - id: cal.1963-09-10.goldwater
     when: Sept. 10
@@ -4518,7 +4581,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 10, 1963; 中午12时30分); [[w.renmin-ribao]], [Sept. 11, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/11/1/). [[w.renmin-ribao]], [Sept. 11, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/11/1/). Check: the Latin form of "Pan Wenzhang" 潘文章, "Fan Hong" 范鸿, "Ruan Shibiyu" 阮氏碧玉 and "Yan Wenyong" 严文永. Names: Zhou Enlai, Tôn Quang Phiệt, Pan Wenzhang, Phạm Hồng, Ruan Shibiyu, Yan Wenyong, Yang Xiufeng, Zhang Zhixiang, Trần Tử Bình.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 10, 1963; 中午12时30分); [[w.renmin-ribao]], [Sept. 11, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/11/1/). [[w.renmin-ribao]], [Sept. 11, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/11/1/). Check: the Latin forms of "Pan Wenzhang" 潘文章, "Ruan Shibiyu" 阮氏碧玉 and "Yan Wenyong" 严文永. Names: Zhou Enlai, Tôn Quang Phiệt, Pan Wenzhang, Phạm Hồng, Ruan Shibiyu, Yan Wenyong, Yang Xiufeng, Zhang Zhixiang, Trần Tử Bình.'
     src:
       c: e34cd1b5
       rows:
@@ -5465,6 +5528,13 @@ entries:
     c: Denton of Indiana starts a petition to discharge from Veterans’ Affairs H.R. 2332, pensions for World War I veterans, the perennial "Wonnies" petition; 120 signatures.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2129. Names: Denton.'
     tags: [name:denton-winfield-k, a:place:indiana]
+  - id: cal.1963-09-10.cuba
+    when: Sept. 10
+    date: '1963-09-10'
+    thread: cuba
+    c: Gordon Chase of the NSC staff gives Bundy a press account of Castro's embassy appearance, writing that a friend had speculated "that Castro may have had a few too many to drink at the cocktail party."
+    n: '[[w.beschloss-crisis-years]], 640. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Chase to Bundy, Sept. 10, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 640). Names: Chase, Bundy, Castro.'
+    tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel]
   - id: cal.1963-09-11.testing
     when: Sept. 11
     date: '1963-09-11'
@@ -5721,9 +5791,9 @@ entries:
     date: '1963-09-11'
     thread: china-foreign
     also: [japan]
-    c: Chen Yi 陈毅 receives the delegation of the Japanese "Heimin Gakuren" 平民学联 led by "Chuanshang Che" 川上彻.
-    n: '[[w.chen-yi-nianpu]], 985. The words: 上午 (985). Made public: [[w.chen-yi-nianpu]], 985 (1995; marking not seen). Names: Chen Yi. Check: the Latin form of "Chuanshang Che" 川上彻.'
-    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
+    c: Chen Yi 陈毅 receives the delegation of the Japanese "Heimin Gakuren" 平民学联 led by Kawakami Tōru 川上彻.
+    n: '[[w.chen-yi-nianpu]], 985. The words: 上午 (985). Made public: [[w.chen-yi-nianpu]], 985 (1995; marking not seen). Japanese Wikipedia reads 川上彻 as Kawakami Tōru. Names: Chen Yi, Kawakami Tōru.'
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, name:kawakami-toru]
     time_range:
       - 1963-09-10T22:00Z
       - 1963-09-11T04:00Z
@@ -5891,7 +5961,7 @@ entries:
     also: [korea]
     c: 'The paper prints Shi Licheng''s 史立成 travel piece "A Trip to Sanfang, Korea" 朝鲜三防纪游, on the Korean spa "Sanfang" 三防, 66 kilometers south of Wonsan: its spring waters, the old Japanese holiday-makers'' resorts, the sanatorium now for cooperative-farm peasants, and its guerrillas who blew bridges and trains in the war.'
     n: 'Shi Licheng 史立成, "Chaoxian Sanfang jiyou" 朝鲜三防纪游 ("A trip to Sanfang, Korea"), [[w.renmin-ribao]], [Sept. 11, 1963, 6](https://cn.govopendata.com/renminribao/1963/09/11/6/). The words: 三防是朝鲜名胜地之一 (Sept. 11, 1963, 6). Names: Shi Licheng. Check: the trip''s days; the Latin form of "Sanfang" 三防.'
-    tags: [polity:prc, polity:dprk, name:shi-licheng, ok:fields-time, a:place:licheng, a:polity:jp]
+    tags: [polity:prc, polity:dprk, name:shi-licheng, ok:fields-time, a:polity:jp]
   - id: cal.1963-09-11.china-propaganda-3
     when: Sept. 11
     date: '1963-09-11'
@@ -6129,7 +6199,7 @@ entries:
     follows:
       - cal.1963-09-12.vietnam
     c: 'News conference.{1} On Vietnam: "we want the war to be won, the Communists to be contained, and the Americans to go home."{2} Church''s resolution "reflects his concern"; "we should stay there."{3} The opening statement on the test ban treaty: "if this small clearly beneficial step cannot be approved by the widest possible margin in the Senate, then this Nation cannot offer much leadership." On Goldwater''s Chicago speech, that not ten men know the truth about Cuba and the treaty: "There are no commitments." Further comment? "No, no. Not yet, not yet."{4}'
-    n: 'The President''s News Conference of September 12, 1963, [1963 Pub. Papers 672](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=730), items 5, 18. [[w.reeves-president-kennedy]], 597–98 (the press conference; "the Americans to go home"); [[w.rusk-as-i-saw-it-1990]], 442 (the words "We want the war to be won, the Communists to be contained, and the Americans to go home. That is our policy"; Rusk gives September 1963, not the day). [[w.sorensen-kennedy]], 739 & n.4 (the margin; the answer on Goldwater). After Church''s resolution: [[cal.1963-09-12.vietnam]]. See [[cal.1963-09-02.vietnam]]. Names: Church, Kennedy, Goldwater.'
+    n: 'The President''s News Conference of September 12, 1963, [1963 Pub. Papers 672](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=730), items 5, 18. [[w.reeves-president-kennedy]], 597–98 (the press conference; "the Americans to go home"); [[w.rusk-as-i-saw-it-1990]], 442 (the words "We want the war to be won, the Communists to be contained, and the Americans to go home. That is our policy"; Rusk gives September 1963, not the day); [[w.beschloss-crisis-years]], 633–34. [[w.sorensen-kennedy]], 739 & n.4 (the margin; the answer on Goldwater). After Church''s resolution: [[cal.1963-09-12.vietnam]]. See [[cal.1963-09-02.vietnam]]. Names: Church, Kennedy, Goldwater.'
     src:
       c: 4419dce5
       rows:
@@ -6137,6 +6207,7 @@ entries:
         - 'w.reeves-president-kennedy 597–98: 1, 2'
         - 'w.sorensen-kennedy 739: 4'
         - 'w.rusk-as-i-saw-it-1990 442: 2'
+        - 'w.beschloss-crisis-years 633–34: 1, 2, 3, 4'
     tags: [name:church-frank, name:kennedy-john-f, name:goldwater-barry-m, a:place:chicago, a:polity:cu]
     aliases: [cal.1963-09-12.testing-2]
   - id: cal.1963-09-12.vietnam-3
@@ -6386,6 +6457,14 @@ entries:
     c: Cotton offers a loan forgiveness clause to H.R. 12, the health professions bill, citing a "desperate" need for rural practitioners; Hill opposes all amendments to avoid a conference and promises action on a separate bill. A like provision had been struck on the House floor.
     n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2163. Names: Cotton, Hill.'
     tags: [name:cotton-norris-h, name:hill-lister]
+  - id: cal.1963-09-12.vietnam-congress
+    when: Sept. 12
+    date: '1963-09-12'
+    thread: vietnam-congress
+    part_of: cal.1963-09-12.vietnam-2
+    c: Goldwater had demanded that ratification of the test ban treaty wait on the withdrawal of all Soviet forces from Cuba.
+    n: '[[w.beschloss-crisis-years]], 633. Names: Goldwater.'
+    tags: [name:goldwater-barry-m, a:polity:cu, a:polity:ussr]
   - id: cal.1963-09-13.opinion-5
     when: Sept. 13
     date: '1963-09-13'
@@ -6715,8 +6794,13 @@ entries:
     place: birmingham
     thread: alabama-birmingham
     also: [crime-and-hijacking]
-    c: Afternoon. A young black man reaches into a van at a traffic light and cuts the arm of a friend of Elizabeth Hood's with a pocket knife; the newspaper reports it.
+    c: Afternoon.{1} A young black man reaches into a van at a traffic light and cuts the arm of a friend of Elizabeth Hood's with a pocket knife;{2} the newspaper reports it.{3}
     n: '[[w.carter-politics-of-rage-1995]], 175. Names: Hood.'
+    src:
+      c: 5f61b617
+      rows:
+        - 'w.carter-politics-of-rage-1995 175: 1, 2, 3'
+        - 'via w.carter-politics-of-rage-1995 175 n.62: 2'
     tags: [name:elizabeth-hood-cobbs]
   - id: cal.1963-09-13.alabama
     when: Sept. 13
@@ -6894,6 +6978,8 @@ entries:
         - 'w.hsca-final-report 32: 7'
         - 'w.carter-politics-of-rage-1995 176–78: 1, 2, 3, 4, 5, 6, 7'
         - 'w.ambrose-nixon vol. 2, 36: 1, 2, 3, 4, 5, 6'
+        - 'via w.carter-politics-of-rage-1995 178 n.79: 4'
+        - 'via w.carter-politics-of-rage-1995 178 n.80: 4'
     tags: [name:collins-addie-mae, name:mcnair-denise, name:robertson-carole, name:wesley-cynthia, name:marshall-burke, name:kennedy-john-f, a:place:birmingham]
     time_range:
       - 1963-09-15T11:00Z
@@ -6922,7 +7008,7 @@ entries:
     follows:
       - cal.1963-09-15.alabama
     c: 'King to the President, by telegram, the day of the bombing: "you must call for legislation"; he will "plead with my people to remain nonviolent."{1} King warns of the "worst racial holocaust this nation has ever seen" unless the federal government acts decisively.{2}'
-    n: '[[w.branch-parting-the-waters]], 891; [[w.carter-politics-of-rage-1995]], 178 n.81. On the bombing: [[w.branch-parting-the-waters]], 891. To check: King to Kennedy, Sept. 15, 1963, Name File, box 1478, JFK Library (cited by [[w.branch-parting-the-waters]], 891 n.3). See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Kennedy.'
+    n: '[[w.branch-parting-the-waters]], 891; [[w.carter-politics-of-rage-1995]], 178 n.81. On the bombing: [[w.branch-parting-the-waters]], 891. To check: King to Kennedy, Sept. 15, 1963, Name File, box 1478, JFK Library (cited by [[w.branch-parting-the-waters]], 891 n.3); [[w.garrow-bearing-the-cross]], 292 (cited by [[w.carter-politics-of-rage-1995]], 178 n.81). See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Kennedy.'
     src:
       c: 58cb34b3
       rows:
@@ -7162,6 +7248,10 @@ entries:
     also: [opinion]
     c: Dozens in a white Methodist church drop to their knees at the news; silent whites bring covered dishes to the girls' homes; a white drugstore clerk weeps, "I'm so sorry," to a black hospital worker the next morning.
     n: '[[w.carter-politics-of-rage-1995]], 180.'
+    src:
+      c: 1f395d8a
+      rows:
+        - 'w.carter-politics-of-rage-1995 180: all'
   - id: cal.1963-09-15.alabama-3
     when: Sept. 15
     date: '1963-09-15'
@@ -7243,15 +7333,21 @@ entries:
     when: Sept. 16
     date: '1963-09-16'
     thread: king
-    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries; Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{2} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
-    n: '[[w.branch-pillar-of-fire]], 150–51; [[w.report-of-the-department]], 117–18, 167; [[w.sen-church-final-report-book-iii]], 108–09. To check: Sullivan to Belmont, Sept. 25, 1963, quoted in Garrow, The FBI and Martin, p. 71 (cited by [[w.branch-pillar-of-fire]], 151). Made public: Check. Names: Sullivan, Hoover, Baumgardner, Hall. Check: Branch''s note for the words cites Sullivan to Belmont, Sept. 25, 1963.'
+    c: 'The FBI''s intelligence division, the day after the Birmingham bombing, recommends more wiretaps and a covert campaign against the movement, Sullivan urging it on Hoover as fit for a nation "engaged in a form of social revolution."{1} Baumgardner to Sullivan counts about 200 Party members at the March, Gus Hall among the functionaries;{4} Hoover refuses: "No I can''t understand how you can so agilely switch your thinking and evaluation."{5} Hoover: "I don''t intend to waste time and money until you can make up your minds what the situation really is."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: '[[w.branch-pillar-of-fire]], 150–51; [[w.report-of-the-department]], 117–18, 167; [[w.sen-church-final-report-book-iii]], 108–09; [[w.sen-church-final-report-book-iii]], 481 n.426. To check: Sullivan to Belmont, Sept. 25, 1963, quoted in Garrow, The FBI and Martin, p. 71 (cited by [[w.branch-pillar-of-fire]], 151). Made public: Check. Names: Sullivan, Hoover, Baumgardner, Hall. Check: Branch''s note for the words cites Sullivan to Belmont, Sept. 25, 1963.'
     src:
       c: 4e79b805
       rows:
         - 'w.branch-pillar-of-fire 150–51: 1'
         - 'via w.branch-pillar-of-fire 151 n.engaged-in-a-form: 1'
-        - 'w.report-of-the-department 117–18, 167: 2, 3'
-        - 'w.sen-church-final-report-book-iii 108–09: 1, 2, 3'
+        - 'w.report-of-the-department 117–18, 167: 4, 5, 3'
+        - 'w.sen-church-final-report-book-iii 108–09: 1, 4, 5, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.122: 5'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 3'
+        - 'w.sen-church-final-report-book-iii 481 n.426: 1'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, a:place:birmingham]
     time_range:
       - 1963-09-16T13:00Z
@@ -7320,7 +7416,10 @@ entries:
     place: birmingham
     thread: king
     also: [alabama-birmingham, civil-rights-the-executive]
-    c: 'Birmingham.{1} King''s statement: "What murdered these four girls? The apathy and the complacency of many Negroes who will sit down on their stools and do nothing."{2} King and others wire the President for an "emergency audience."{3} Burke Marshall, sent by the President, is run to John Drew''s house face down in a car, a white helmet on his head; he finds no demonstrations planned; the FBI in full force on the bombing.{4} Marshall to Robert Kennedy: it is "much worse than last May." FBI and city officials, knowing Black residents are armed, would not drive him.{5}'
+    c: 'Birmingham.{1} King''s statement: "What murdered these four girls? The apathy and the complacency of many Negroes who will sit down on their stools and do nothing."{2} King and others wire the President for an "emergency audience."{3} Burke Marshall, sent by the President, is run to John Drew''s house face down in a car, a white helmet on his head; he finds no demonstrations planned; the FBI in full force on the bombing.{4} Marshall to Robert Kennedy: it is "much worse than last May."{6} FBI and city officials, knowing Black residents are armed, would not drive him.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.branch-parting-the-waters]], 891–92; [[w.carter-politics-of-rage-1995]], 178–79 n.82. To check: King, statement, Sept. 16, 1963, King Papers, KS5; King et al. to Kennedy, telegram, Sept. 16, 1963, KP14, folder 4 (cited by [[w.branch-parting-the-waters]], 891 n.3); interviews: Burke Marshall, Sept. 26, 1984 (cited by [[w.branch-parting-the-waters]], 891 n.2). Check: the day of Marshall''s trip. See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Kennedy, Burke Marshall.'
     src:
       c: 7634b45d
@@ -7329,7 +7428,8 @@ entries:
         - 'via w.branch-parting-the-waters 891 n.3a: 1'
         - 'via w.branch-parting-the-waters 891 n.3c: 2'
         - 'via w.branch-parting-the-waters 891 n.2: 3'
-        - 'w.carter-politics-of-rage-1995 178–79 n.82: 5'
+        - 'w.carter-politics-of-rage-1995 178–79 n.82: 6, 7'
+        - 'via w.carter-politics-of-rage-1995 179 n.82: 6'
     tags: [name:king-martin-luther-jr, name:kennedy-john-f, name:marshall-burke, state:al, city:birmingham, a:place:birmingham]
   - id: cal.1963-09-16.indonesia
     when: Sept. 16
@@ -7500,6 +7600,7 @@ entries:
   - id: cal.1963-09-16.press-and-broadcasting
     when: Sept. 16
     date: '1963-09-16'
+    place: nashville
     thread: press
     also: [alabama-birmingham]
     c: 'Tom Little of the *Nashville Tennessean* shows his editors a cartoon of Wallace at the church door, arms dripping with blood: "I told you I''d stand in the door for you."'
@@ -7689,7 +7790,7 @@ entries:
     follows:
       - cal.1962-08-09.iran
     c: Elections to Iran's parliament are held at last.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 89, 444 n.31.'
+    n: '[FRUS 1964–68, XXII, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v22/d25) (the election of fall 1963). [[w.akten-zur-auswartigen-politik]], no. 89, 444 n.31.'
     tags: [a:polity:ir]
   - id: cal.1963-09-17.assassination
     when: Sept. 17
@@ -7702,21 +7803,23 @@ entries:
       rows:
         - 'w.hsca-final-report 142: 1'
         - 'w.hsca-final-report 218–19: 2'
+        - 'via w.hsca-final-report 219 n.177: 2'
     tags: [name:oswald-lee-harvey, ok:fields-place, name:william-g-gaudet, a:polity:mx]
   - id: cal.1963-09-18.cuba
     when: Sept. 18
     date: '1963-09-18'
     thread: cuba
-    c: 'Attwood, at the UN mission, proposes a quiet approach to Lechuga, Cuba''s delegate: would Castro neutralize Cuba on American terms?{1} Attwood and Lechuga meet at Lisa Howard''s, Sept. 23. Check the date.{2}'
-    n: '[FRUS 1961–63, XI, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v11/d367). [[w.schlesinger-robert-kennedy-and-his]], 551–52 (the memorandum); [[w.paterson-contesting-castro]], 261 n.46 (Attwood''s contact; the President authorizes an agenda); [[w.hsca-final-report]], 106, 127. To check: [[w.attwood-twilight-struggle]]; [[w.leogrande-back-channel-to-cuba]]; [[w.attwood-reds-and-the-blacks]], 142–46 (cited by [[w.paterson-contesting-castro]], 261 n.46). See [[cal.1963-01-08.cuba]]. Names: Attwood, Fidel Castro, Lechuga, Howard.'
+    c: 'Attwood, at the UN mission, proposes a quiet approach to Lechuga, Cuba''s delegate: would Castro neutralize Cuba on American terms?{1} Attwood and Lechuga meet at Lisa Howard''s, Sept. 23. Check the date.{2} His memorandum asks permission for "a discreet inquiry into the possibility of neutralizing Cuba on our terms," which if it succeeded could "remove the Cuban issue from the 1964 campaign"; Stevenson says, "Unfortunately the CIA is still in charge of Cuba," mentions it to Kennedy and reports that he had not objected.{3}'
+    n: '[FRUS 1961–63, XI, doc. 367](https://history.state.gov/historicaldocuments/frus1961-63v11/d367). [[w.schlesinger-robert-kennedy-and-his]], 551–52 (the memorandum); [[w.paterson-contesting-castro]], 261 n.46 (Attwood''s contact; the President authorizes an agenda); [[w.hsca-final-report]], 106, 127; [[w.beschloss-crisis-years]], 638. To check: [[w.attwood-twilight-struggle]]; [[w.leogrande-back-channel-to-cuba]]; [[w.attwood-reds-and-the-blacks]], 142–46 (cited by [[w.paterson-contesting-castro]], 261 n.46). See [[cal.1963-01-08.cuba]]. Names: Attwood, Fidel Castro, Lechuga, Howard.'
     src:
-      c: e48251ad
+      c: c3148706
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d367: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 551–52: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 552 n.76: 1'
         - 'w.paterson-contesting-castro 261 n.46: 1'
         - 'w.hsca-final-report 106, 127: 1, 2'
+        - 'w.beschloss-crisis-years 638: 1, 2, 3'
     tags: [name:attwood-william, name:lechuga-carlos, name:castro-fidel, name:howard-lisa, a:polity:cu]
     time_range:
       - 1963-09-18T13:00Z
@@ -7847,7 +7950,10 @@ entries:
     also: [king]
     follows:
       - cal.1963-09-18.civil-rights-organizations
-    c: 'The funeral of three of the four girls, Porter''s church overflowing, eight thousand;{1} eight hundred pastors of both races, no elected official.{2} King: "At times, life is hard, as hard as crucible steel."{3} Carole Robertson''s parents keep her funeral apart, "her loss was personal to us," Shuttlesworth preaching; King had pleaded an hour for one funeral.{4} King: the girls "did not die in vain"; their innocent blood may serve as a redemptive force, and "we must not lose faith in our white brothers."{5}'
+    c: 'The funeral of three of the four girls, Porter''s church overflowing, eight thousand;{1} eight hundred pastors of both races, no elected official.{2} King: "At times, life is hard, as hard as crucible steel."{3} Carole Robertson''s parents keep her funeral apart, "her loss was personal to us," Shuttlesworth preaching; King had pleaded an hour for one funeral.{4} King: the girls "did not die in vain";{6} their innocent blood may serve as a redemptive force, and "we must not lose faith in our white brothers."{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.branch-parting-the-waters]], 892; [[w.carter-politics-of-rage-1995]], 179 n.84. To check: King, eulogy, King Papers, KS5; funeral program, Birmingham Public Library (cited by [[w.branch-parting-the-waters]], 892 n.4); John Cross, oral history (cited by [[w.branch-parting-the-waters]], 892 n.1); *Jet*, Oct. 3, 1963, at 26 (cited by [[w.branch-parting-the-waters]], 892 n.2); *Birmingham World*, Sept. 21, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 892 n.3). See [[cal.1963-09-15.alabama]]. Names: Martin Luther King, Shuttlesworth, Robertson.'
     src:
       c: 29c47651
@@ -7857,7 +7963,8 @@ entries:
         - 'via w.branch-parting-the-waters 892 n.4b: 1'
         - 'via w.branch-parting-the-waters 892 n.2: 3'
         - 'via w.branch-parting-the-waters 892 n.3: 3'
-        - 'w.carter-politics-of-rage-1995 179 n.84: 5'
+        - 'w.carter-politics-of-rage-1995 179 n.84: 6, 7'
+        - 'via w.carter-politics-of-rage-1995 179 n.84: 7'
     tags: [name:king-martin-luther-jr, name:shuttlesworth-fred, state:al, city:birmingham, name:robertson-carole]
   - id: cal.1963-09-18.king
     when: Sept. 18
@@ -7918,7 +8025,7 @@ entries:
     thread: china-zhou-foreign
     also: [japan, china-foreign]
     c: Zhou Enlai receives the Japanese trade delegation visiting China.{1} Next day, at the Central work conference, he says the delegation is in fact an official government one and its interest is in trade with China.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 580 (Sept. 18, 1963); [[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 18, 1963; 接见前来我国商谈廖承志-高崎达之助备忘录第二年度贸易的日本代表团); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (Sept. 16–23, 1963; the Japanese trade delegation under "Gangqi Jiapingtai" (冈崎嘉平太) visits China; Zhou receives it; on Sept. 23 Vice-Minister of Foreign Trade Lu Xuzhang and "Gangqi" sign the minutes of their talks on trade in the framework of the Liao–Takasaki memorandum, on the second year''s trade agreement). Made public: 1993. Names: Zhou Enlai. Check: the Latin form of "Gangqi Jiapingtai" 冈崎嘉平太.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 580 (Sept. 18, 1963); [[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 18, 1963; 接见前来我国商谈廖承志-高崎达之助备忘录第二年度贸易的日本代表团); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (Sept. 16–23, 1963; the Japanese trade delegation under Okazaki Kaheita (冈崎嘉平太) visits China; Zhou receives it; on Sept. 23 Vice-Minister of Foreign Trade Lu Xuzhang and Okazaki sign the minutes of their talks on trade in the framework of the Liao–Takasaki memorandum, on the second year''s trade agreement). Made public: 1993. Japanese Wikipedia reads 冈崎嘉平太 as Okazaki Kaheita. Names: Zhou Enlai.'
     src:
       c: c440984d
       rows:
@@ -8022,8 +8129,17 @@ entries:
     date: '1963-09-18'
     place: washington
     thread: king
-    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct." Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.'
+    c: 'Hoover, on Sullivan''s request for more coverage: "I have certainly been misled by previous memos which clearly showed communist penetration of the racial movement. The attached is contradictory of all that. We are wasting manpower and money investigating CP effect in racial movement if the attached is correct."{2} Tolson''s memorandum says the attached one, over Baumgardner''s initials, was written from Sullivan''s rough draft and read and agreed by Sullivan, Baumgardner, Sizoo and Belmont.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.report-of-the-department]], 118, 169; [[w.sen-church-final-report-book-iii]], 109. (Tolson to Hoover, Exhibit 10.) Made public: [[w.report-of-the-department]] (1977). Names: Hoover, Tolson, Sullivan, Belmont.'
+    src:
+      c: 53943ad4
+      rows:
+        - 'w.report-of-the-department 118, 169: 2, 3'
+        - 'w.sen-church-final-report-book-iii 109: 2, 3'
+        - 'via w.sen-church-final-report-book-iii 109 n.123: 2'
     gloss:
       title: Commentary
       text:
@@ -8083,6 +8199,7 @@ entries:
         - 'via w.branch-parting-the-waters 894 n.1: 1, 2'
         - 'w.purdum-idea-whose-time-has-2014 125–26: 1'
         - 'w.carter-politics-of-rage-1995 183: 1, 2'
+        - 'via w.carter-politics-of-rage-1995 183 n.101: 1'
     tags: [name:kennedy-john-f, name:king-martin-luther-jr, name:royall-kenneth-c, name:blaik-earl-h, a:place:birmingham]
   - id: cal.1963-09-19.goldwater
     when: Sept. 19
@@ -8435,10 +8552,10 @@ entries:
     also: [china-foreign, communist-parties-abroad]
     follows:
       - cal.1963-09-20.china-leadership-4
-    c: 'Deng Xiaoping 邓小平, with Peng Zhen 彭真, meets and dines the Japanese Communist Party delegation under "Zhuzhong Hengsanlang" 竹中恒三郎, member of its Central Committee 中央. On copying others'' experience: a dogmatism hard to avoid; it cannot be called an error, there being no other choice, as a child learning to walk must be held; looking back there are many mistakes in practical work; the thing is to sum up experience, in revolution and in construction. On the communes: in the first stage of communization there was too little experience, with equalitarianism, communes and production teams too large; the Center saw and noted these; at the end of 1958 Mao proposed opposing equalitarianism, but poor and lower-middle peasants like it and so do cadres; it violates distribution by labor; the social guarantee system was always kept, good for poor peasants short of labor.{1} Kang Sheng and Yang Shangkun are there.{2}'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1773–74 (Sept. 20, 1963); [[w.peng-zhen-nianpu-1902]], IV, 291 (Sept. 20, 1963; Peng Zhen, with Deng Xiaoping, meets and gives a dinner for the Japanese party''s delegation under "Zhuzhong Hengsanlang" 竹中恒三郎 of its Central Committee); [[w.kang-sheng-nianpu]], 327. Deng: 一个娃娃开始走路的时候，总是要有人扶着走的 (III, 1773). Made public: 2009 (the nianpu). The order: after [[cal.1963-09-20.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 291, its order on the page). To check: Xinhua report of Sept. 20, 1963 (cited by [[w.kang-sheng-nianpu]], 327 n.1514). Names: Deng Xiaoping, Peng Zhen, Takenaka Tsunesaburo, Kang Sheng, Yang Shangkun. Check: the Latin form of "Zhuzhong Hengsanlang" 竹中恒三郎.'
+    c: 'Deng Xiaoping 邓小平, with Peng Zhen 彭真, meets and dines the Japanese Communist Party delegation under Takenaka Tsunesaburō 竹中恒三郎, member of its Central Committee 中央. On copying others'' experience: a dogmatism hard to avoid; it cannot be called an error, there being no other choice, as a child learning to walk must be held; looking back there are many mistakes in practical work; the thing is to sum up experience, in revolution and in construction. On the communes: in the first stage of communization there was too little experience, with equalitarianism, communes and production teams too large; the Center saw and noted these; at the end of 1958 Mao proposed opposing equalitarianism, but poor and lower-middle peasants like it and so do cadres; it violates distribution by labor; the social guarantee system was always kept, good for poor peasants short of labor.{1} Kang Sheng and Yang Shangkun are there.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1773–74 (Sept. 20, 1963); [[w.peng-zhen-nianpu-1902]], IV, 291 (Sept. 20, 1963; Peng Zhen, with Deng Xiaoping, meets and gives a dinner for the Japanese party''s delegation under Takenaka Tsunesaburō 竹中恒三郎 of its Central Committee); [[w.kang-sheng-nianpu]], 327. Deng: 一个娃娃开始走路的时候，总是要有人扶着走的 (III, 1773). Made public: 2009 (the nianpu). The order: after [[cal.1963-09-20.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 291, its order on the page). To check: Xinhua report of Sept. 20, 1963 (cited by [[w.kang-sheng-nianpu]], 327 n.1514). Japanese Wikipedia reads 竹中恒三郎 as Takenaka Tsunesaburō. Names: Deng Xiaoping, Peng Zhen, Takenaka Tsunesaburō, Kang Sheng, Yang Shangkun.'
     src:
-      c: 03ad9c49
+      c: e08e09cc
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1773–74: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 291: ?'
@@ -8556,6 +8673,17 @@ entries:
     c: 'De Gaulle to Paul Reynaud on the second volume of his memoirs, Envers et contre tous: nothing shows better that in 1940 France had no state worth the name, so that the highest political worth, Reynaud''s, could not master events.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 372–73. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Reynaud. Check: the place.'
     tags: [name:de-gaulle-charles, name:reynaud-paul, a:polity:fr]
+  - id: cal.1963-09-20.finland
+    when: Sept. 20
+    date: '1963-09-20'
+    place: helsinki
+    thread: finland
+    also: [east-germany, west-germany]
+    follows:
+      - cal.1963-03-22.finland
+    c: Böx renews his request for the title of ambassador.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 401, 1732 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: AAPD 1963, II, doc. 351 (cited there). Names: Böx. Check: the place.'
+    tags: [name:heinrich-box]
   - id: cal.1963-09-21.vietnam
     when: Sept. 21
     date: '1963-09-21'
@@ -8859,8 +8987,8 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [japan, china-foreign, communist-parties-abroad]
-    c: 'Yinian Tang. Mao receives "Zhuzhong Hengsanlang" 竹中恒三郎 of the Japanese Communist Party''s Central Committee; Liu Ningyi present. The world situation changes fast; two groupings: revolutionary workers and peoples, and the United States-led counter-revolutionary league; China backward, the town population under a fifth; will mechanize and use fertilizer.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 22, 1963. Made public: 2013. Names: Mao Zedong, Takenaka Tsunesaburo, Liu Ningyi. Check: the Latin form of "Zhuzhong Hengsanlang" 竹中恒三郎.'
+    c: 'Yinian Tang. Mao receives Takenaka Tsunesaburō 竹中恒三郎 of the Japanese Communist Party''s Central Committee; Liu Ningyi present. The world situation changes fast; two groupings: revolutionary workers and peoples, and the United States-led counter-revolutionary league; China backward, the town population under a fifth; will mechanize and use fertilizer.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 22, 1963. Made public: 2013. Japanese Wikipedia reads 竹中恒三郎 as Takenaka Tsunesaburō. Names: Mao Zedong, Takenaka Tsunesaburō, Liu Ningyi.'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-ningyi, name:takenaka-tsunesaburo, a:polity:prc, a:polity:jp]
   - id: cal.1963-09-22.china-leadership-2
     when: Sept. 22
@@ -8927,7 +9055,7 @@ entries:
     thread: maryland
     also: [desegregation-public-places]
     c: Baltimore. Agnew flatly rejects CORE's invitation to the downtown march and service for the children killed in the Birmingham church bombing, telegraphing Jones that City Hall demonstrations give only "a forum for publicity seekers" and that "Grief needs no publicity."
-    n: '[[w.witcover-white-knight]], 88. Names: Agnew, Jones. Check: the day; "The Sunday after".'
+    n: '[[w.witcover-white-knight]], 88. Names: Agnew, Jones. The bombing was Sunday, Sept. 15.'
     tags: [name:agnew-spiro-t, name:rudolph-t-jones, state:md, a:place:baltimore, a:place:birmingham]
   - id: cal.1963-09-23.alabama-birmingham
     when: Sept. 23
@@ -8982,12 +9110,13 @@ entries:
     date: '1963-09-23'
     thread: trade
     also: [grains]
-    c: 'The Cabinet. Freeman: a Minnesota grain trader reports a possible Soviet interest in buying American wheat. The Secretaries of State, Defense, Commerce, Labor and the Treasury give their views; one member warns of Polish-Americans'' opposition. A smaller session follows in the President''s office.'
-    n: '[[w.sorensen-kennedy]], 740–41. See [[cal.1963-09-16.trade]]. Names: Freeman.'
+    c: 'The Cabinet. Freeman: a Minnesota grain trader reports a possible Soviet interest in buying American wheat. The Secretaries of State, Defense, Commerce, Labor and the Treasury give their views; one member warns of Polish-Americans'' opposition. A smaller session follows in the President''s office.{1} Sorensen recalls it as the only time "when a subject spontaneously raised at a Cabinet meeting produced a valuable discussion."{2}'
+    n: '[[w.sorensen-kennedy]], 740–41; [[w.beschloss-crisis-years]], 644. See [[cal.1963-09-16.trade]]. Names: Freeman.'
     src:
-      c: fa2cf200
+      c: 42cb06fd
       rows:
-        - 'w.sorensen-kennedy 740–41: all'
+        - 'w.sorensen-kennedy 740–41: 1'
+        - 'w.beschloss-crisis-years 644: 1, 2'
     tags: [name:freeman-orville-l, name:kennedy-john-f, a:place:minnesota, a:polity:ussr]
     time_range:
       - 1963-09-23T13:00Z
@@ -9078,13 +9207,13 @@ entries:
     place: peking
     thread: china
     also: [japan]
-    c: Lu Xuzhang, Vice-Minister of Foreign Trade, and "Gangqi Jiapingtai" 冈崎嘉平太 sign at Peking the minutes of their talks, agreed on the basis of the Liao Chengzhi–Takasaki Tatsunosuke memorandum, on the matters of the second year's trade agreement.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (Sept. 23, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (2001; marking not seen). Names: Takasaki, Lu Xuzhang. Check: the book gives the Chinese vice-minister as 卢绪章 and the Japanese as 冈崎嘉平太; "Gangqi" is not tagged: no name entry. Check: the Latin form of "Gangqi Jiapingtai" 冈崎嘉平太.'
+    c: Lu Xuzhang, Vice-Minister of Foreign Trade, and Okazaki Kaheita 冈崎嘉平太 sign at Peking the minutes of their talks, agreed on the basis of the Liao Chengzhi–Takasaki Tatsunosuke memorandum, on the matters of the second year's trade agreement.
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (Sept. 23, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 300 (2001; marking not seen). Japanese Wikipedia reads 冈崎嘉平太 as Okazaki Kaheita. Names: Takasaki, Lu Xuzhang, Okazaki Kaheita. Check: the book gives the Chinese vice-minister as 卢绪章 and the Japanese as 冈崎嘉平太.'
     src:
-      c: ceb0cca6
+      c: c6ad021f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 300: all'
-    tags: [polity:prc, polity:jp, name:takasaki-tatsunosuke, name:lu-xuzhang, a:place:peking]
+    tags: [polity:prc, polity:jp, name:takasaki-tatsunosuke, name:lu-xuzhang, a:place:peking, name:okazaki-kaheita]
   - id: cal.1963-09-23.china-leadership-3
     when: Sept. 23
     date: '1963-09-23'
@@ -9278,8 +9407,13 @@ entries:
     thread: alabama-birmingham
     also: [civil-rights-the-executive]
     part_of: cal.1963-09-23.alabama-birmingham
-    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.
+    c: Closing, Kennedy says flatly he will send Kenneth Royall, former Secretary of the Army, and Earl Blaik, former West Point coach, to find facts; nothing comes of it.{1}
     n: '[[w.carter-politics-of-rage-1995]], 184–85. Check: the announcement is put here by Carter; Kennedy had named Royall and Blaik on Sept. 19 ([[cal.1963-09-19.alabama]]). Names: Kennedy, Royall, Blaik.'
+    src:
+      c: af3ba9c1
+      rows:
+        - 'w.carter-politics-of-rage-1995 184–85: 1'
+        - 'via w.carter-politics-of-rage-1995 184 n.102: 1'
     tags: [name:kennedy-john-f, name:royall-kenneth-c, name:blaik-earl-h]
   - id: cal.1963-09-23.intelligence
     when: Sept. 23
@@ -9314,21 +9448,29 @@ entries:
     c: Kennedy, by a statement to the Cabinet, has agencies set personnel targets for their employment.
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2268 (Johnson to the Cabinet, Dec. 11, 1963). Check: its words. Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1963-09-23.cuba
+    when: Sept. 23
+    date: '1963-09-23'
+    place: nyc
+    thread: cuba
+    c: At a cocktail party Howard gives in New York, not by accident, Lechuga tells Attwood that Castro had hoped for some contact with Kennedy in 1961, until the Bay of Pigs ended any chance; he complains of the continuing exile raids but says Castro liked the tone of the American University speech, and suggests that Attwood make a quiet visit to Havana.
+    n: '[[w.beschloss-crisis-years]], 638. To check: Attwood oral history and conversation; Attwood, *Virginia Quarterly Review*, Autumn 1983 (cited by [[w.beschloss-crisis-years]], 638). Names: Howard, Attwood, Lechuga, Castro, Kennedy.'
+    tags: [name:howard-lisa, name:attwood-william, name:lechuga-carlos, name:castro-fidel, name:kennedy-john-f, a:place:new-york-city, a:place:bay-of-pigs, a:place:havana]
   - id: cal.1963-09-24.testing
     when: Sept. 24
     date: '1963-09-24'
     place: washington
     thread: testing
     also: [goldwater]
-    c: 'Senate consents to the treaty, [80–19](https://voteview.com/rollcall/RS0880133).{1} Against: eleven Democrats, Russell, Stennis, and Thurmond among them;{5} eight Republicans, Goldwater and Margaret Chase Smith among them.{6} Goldwater''s reservation on Cuba lost the day before, [17–75](https://voteview.com/rollcall/RS0880127).{4} *CQ Weekly*: Dirksen has sometimes helped win Senate approval of major foreign policy proposals of Kennedy''s, the treaty among them.{7} Split: Democrats 55–11, Republicans 25–8, Engle alone absent, 14 over two-thirds.{8}'
+    c: 'Senate consents to the treaty, [80–19](https://voteview.com/rollcall/RS0880133).{1} Against: eleven Democrats, Russell, Stennis, and Thurmond among them;{5} eight Republicans, Goldwater and Margaret Chase Smith among them.{6} Goldwater''s reservation on Cuba lost the day before, [17–75](https://voteview.com/rollcall/RS0880127).{4} *CQ Weekly*: Dirksen has sometimes helped win Senate approval of major foreign policy proposals of Kennedy''s, the treaty among them.{7} Split: Democrats 55–11, Republicans 25–8, Engle alone absent, 14 over two-thirds.{8} Sorensen felt that "no other accomplishment in the White House ever gave Kennedy greater satisfaction."{9}'
     cut_from:
       '3': '2'
       '4': '2'
       '5': '3'
       '6': '3'
-    n: 'The Senate sat from 10 a.m. (its order of Sept. 18 that it "convene at 10 a.m." that day) to 4:52 p.m.: [Daily Digest, D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=446), [D456](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=454). [109 Cong. Rec. 17,832](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt13/pdf/GPO-CRECB-1963-pt13-8-1.pdf#page=12) (1963) (Sept. 24; the roll call on the amended resolution of ratification, 80 to 19). Statement by the President Following the Senate Vote on the Nuclear Test Ban Treaty, [1963 Pub. Papers 704](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762) (Sept. 24, 1963). [FRUS 1961–63, VII, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v07/d366). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 354 (the vote); [[w.goldberg-barry-goldwater]], 175 (80–19, late September; Goldwater''s amendments defeated); [[w.sorensen-kennedy]], 739–40 (eleven Democrats, all Southerners but Lausche, and eight Republicans, all west of the Missouri but Mrs. Smith; Goldwater''s Cuba condition; "a welcome culmination"); [[w.poole-joint-chiefs-of-staff]], 105; [[w.taylor-swords-and-plowshares]], 287; [[w.debenedetti-american-ordeal]], 63 (the Senate''s consent); [[w.renmin-ribao]], [Sept. 29, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/29/5/). [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate consent). [[w.cq-weekly-report]], Nov. 15, 1963, 1935, 1946, 1949. [[w.cq-weekly-report]], Dec. 20, 1963, 2226. [[w.hsca-final-report]], 29. To check: [[w.terchek-making-of-the-test]]. See [[cal.1963-06-10.testing]]. Names: Russell, Stennis, Thurmond, Goldwater, Smith, Dirksen, Engle.'
+    n: 'The Senate sat from 10 a.m. (its order of Sept. 18 that it "convene at 10 a.m." that day) to 4:52 p.m.: [Daily Digest, D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=446), [D456](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=454). [109 Cong. Rec. 17,832](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt13/pdf/GPO-CRECB-1963-pt13-8-1.pdf#page=12) (1963) (Sept. 24; the roll call on the amended resolution of ratification, 80 to 19). Statement by the President Following the Senate Vote on the Nuclear Test Ban Treaty, [1963 Pub. Papers 704](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762) (Sept. 24, 1963). [FRUS 1961–63, VII, doc. 366](https://history.state.gov/historicaldocuments/frus1961-63v07/d366). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 354 (the vote); [[w.goldberg-barry-goldwater]], 175 (80–19, late September; Goldwater''s amendments defeated); [[w.sorensen-kennedy]], 739–40 (eleven Democrats, all Southerners but Lausche, and eight Republicans, all west of the Missouri but Mrs. Smith; Goldwater''s Cuba condition; "a welcome culmination"); [[w.poole-joint-chiefs-of-staff]], 105; [[w.taylor-swords-and-plowshares]], 287; [[w.debenedetti-american-ordeal]], 63 (the Senate''s consent); [[w.renmin-ribao]], [Sept. 29, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/29/5/). [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate consent). [[w.cq-weekly-report]], Nov. 15, 1963, 1935, 1946, 1949. [[w.cq-weekly-report]], Dec. 20, 1963, 2226. [[w.hsca-final-report]], 29; [[w.beschloss-crisis-years]], 636. To check: [[w.terchek-making-of-the-test]]. See [[cal.1963-06-10.testing]]. Names: Russell, Stennis, Thurmond, Goldwater, Smith, Dirksen, Engle.'
     src:
-      c: efae1e3f
+      c: fc82560f
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt13/pdf/GPO-CRECB-1963-pt13-8-1.pdf#page=12: 1, 5, 6, 4'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762: 1'
@@ -9345,6 +9487,11 @@ entries:
         - 'w.cq-weekly-report Nov. 15, 1963, 1935, 1946, 1949: 5, 6, 7'
         - 'w.cq-weekly-report Dec. 20, 1963, 2226: 8'
         - 'w.hsca-final-report 29: 1, 5, 6, 4, 7'
+        - 'w.beschloss-crisis-years 636: 9'
+    gloss:
+      title: Commentary
+      text:
+        - Bundy later thought that had Kennedy been willing to ask Johnson to work on Russell, the Georgian might have changed his mind; but by 1963 Kennedy was less willing than ever to give his Vice President a chance to renew his political influence (Beschloss, [[w.beschloss-crisis-years]], 633). Seaborg concluded the treaty would not have been defeated had Dirksen stayed opposed, but the margin would have been "certainly affected" (636). Macmillan, in the 1980s, faulted Kennedy as "weakened by constantly having all those girls, every day" and "weak in pressing the Russians for seven inspections instead of three" (638).
     tags: [name:russell-richard-b, name:stennis-john-c, name:thurmond-strom, name:goldwater-barry-m, name:smith-margaret-chase, name:kennedy-john-f, a:polity:cu, name:dirksen-everett, name:engle-clair]
     time_range:
       - 1963-09-24T14:00Z
@@ -9368,10 +9515,10 @@ entries:
     place: milford-pa
     thread: conservation
     also: [testing]
-    c: 'Conservation tour: eleven States in five days, Milford, Pa., to Las Vegas, with Udall.{1} At the Mormon Tabernacle, Sept. 26, the treaty and the world beyond it.{2}'
-    n: 'Address at the Pinchot Institute for Conservation Studies, Milford, Pennsylvania, [1963 Pub. Papers 704](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762) (Sept. 24, 1963). Address in Salt Lake City at the Mormon Tabernacle, [1963 Pub. Papers 733](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=791) (Sept. 26, 1963). [[w.reeves-president-kennedy]], 605–07 (Salt Lake City); [[w.sorensen-kennedy]], 744 (the treaty more applauded than a local dam; the Little Big Horn, at the Tabernacle); [[w.young-two-suns-of-the]], 42 (in September, the western States where Kennedy had fared poorly in 1960, "billed as a trip to discuss conservation issues"); [[w.hsca-final-report]], 35. The time is the first day''s. Check: [[w.hsca-final-report]], 35 places the western tour, to North Dakota, Wyoming, Montana, Washington, Utah, Oregon, Nevada and California, "later in the summer.". To check: [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]. Names: Udall.'
+    c: 'Conservation tour: eleven States in five days, Milford, Pa., to Las Vegas, with Udall.{1} At the Mormon Tabernacle, Sept. 26, the treaty and the world beyond it.{2} At the Tabernacle he says that the Communist offensive "has been thwarted and turned back in recent months", and of the Little Big Horn, overflown the day before, that the dead there were four or five hundred: "We are talking about three hundred million men and women in twenty-four hours."{3}'
+    n: 'Address at the Pinchot Institute for Conservation Studies, Milford, Pennsylvania, [1963 Pub. Papers 704](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762) (Sept. 24, 1963). Address in Salt Lake City at the Mormon Tabernacle, [1963 Pub. Papers 733](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=791) (Sept. 26, 1963). [[w.reeves-president-kennedy]], 605–07 (Salt Lake City); [[w.sorensen-kennedy]], 744 (the treaty more applauded than a local dam; the Little Big Horn, at the Tabernacle); [[w.young-two-suns-of-the]], 42 (in September, the western States where Kennedy had fared poorly in 1960, "billed as a trip to discuss conservation issues"); [[w.hsca-final-report]], 35; [[w.beschloss-crisis-years]], 636–37; [[w.beschloss-crisis-years]], 637. The time is the first day''s. Check: [[w.hsca-final-report]], 35 places the western tour, to North Dakota, Wyoming, Montana, Washington, Utah, Oregon, Nevada and California, "later in the summer.". To check: [[w.smith-stewart-l-udall]]; [[w.udall-quiet-crisis]]. Names: Udall.'
     src:
-      c: dfcaf857
+      c: ce755455
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=762: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=791: 1, 2'
@@ -9379,6 +9526,8 @@ entries:
         - 'w.sorensen-kennedy 744: 1, 2'
         - 'w.young-two-suns-of-the 42: 1'
         - 'w.hsca-final-report 35: 1, 2'
+        - 'w.beschloss-crisis-years 636–37: 1, 2'
+        - 'w.beschloss-crisis-years 637: 3'
     tags: [name:kennedy-john-f, name:udall-stewart-l, a:place:milford-pa, a:place:las-vegas]
   - id: cal.1963-09-24.mayors-boston
     when: Sept. 24
@@ -9867,6 +10016,22 @@ entries:
     c: 'Circuit Judge Hening at Richmond dismisses two Norfolk residents'' suit against Virginia''s apportionment: constitutional, "honest and fair," "a far cry" from invidious discrimination.'
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2263. Names: Hening.'
     tags: [name:edmund-w-hening-jr, state:va, a:place:richmond, a:place:norfolk-va, a:place:virginia]
+  - id: cal.1963-09-24.cuba
+    when: Sept. 24
+    date: '1963-09-24'
+    thread: cuba
+    also: [robert-kennedy]
+    c: 'The day after his rendezvous with Lechuga, Attwood sees Robert Kennedy, who says a Havana visit would be too risky: bound to leak, and if it failed the Republicans would call it "appeasement" and demand an investigation; but the idea is worth pursuing, and Attwood should stay in touch with Bundy and Chase. The President, consulted, says he would normalize relations if Castro ended the Soviet bloc military presence, broke with the Cuban Communists and stopped subverting Latin America.'
+    n: '[[w.beschloss-crisis-years]], 638–39. To check: Robert Kennedy oral history; Attwood, 257–60; Attwood oral history (cited by [[w.beschloss-crisis-years]], 638). Names: Attwood, Robert Kennedy, Kennedy, Bundy, Chase, Lechuga. Check: the day and order: [[cal.1963-09-19.cuba]] has Attwood see Robert Kennedy before the party, on Sept. 19.'
+    tags: [name:attwood-william, name:kennedy-robert-f, name:kennedy-john-f, name:bundy-mcgeorge, name:chase-gordon, name:lechuga-carlos, ok:fields-place, a:place:havana, a:polity:ussr]
+  - id: cal.1963-09-24.conservation
+    when: Sept. 24–28
+    date: '1963-09-24'
+    thread: conservation
+    part_of: cal.1963-09-24.program-2
+    c: Starting the conservation tour at Duluth, Bismarck, Cheyenne and Laramie, Kennedy speaks on conservation and says not a word of the treaty, his aides fearing boos; the departure seeks Western support for 1964.
+    n: '[[w.beschloss-crisis-years]], 636. Names: Kennedy.'
+    tags: [name:kennedy-john-f, ok:fields-place, a:place:duluth]
   - id: cal.1963-09-25.economy
     when: Sept. 25
     date: '1963-09-25'
@@ -9890,6 +10055,7 @@ entries:
         - 'w.albert-little-giant-1990 271: ?'
         - 'w.cq-weekly-report Nov. 1, 1963, 1885: 4, 5, 6'
         - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
+      c: b4fd35de
     tags: [name:mills-wilbur-d, name:byrnes-john-w]
     time_range:
       - 1963-09-25T16:00Z
@@ -10132,8 +10298,8 @@ entries:
     also: [australia-new-zealand, communist-parties-abroad]
     follows:
       - cal.1963-09-25.china-leadership-6
-    c: Guangzhou 广州. Chen Yu 陈郁, Governor of Guangdong, gives a farewell banquet for the PKI delegation under Aidit, the Japanese Communist Party's delegation under "Zhuzhong Hengsanlang" 竹中恒三郎 and the New Zealand Communist Party's under "Tailuo'er" 泰罗尔; Chen Yi 陈毅, Zhou Enlai 周恩来, Luo Ruiqing 罗瑞卿 and others present.
-    n: '[[w.chen-yi-nianpu]], 986. The words: 晚上 (986). The order: after [[cal.1963-09-25.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 986, its order on the page). Made public: [[w.chen-yi-nianpu]], 986 (1995; marking not seen). Names: Aidit, Chen Yi, Zhou Enlai, Luo Ruiqing, Chen Yu, Takenaka Tsunesaburo. Check: the Latin form of "Zhuzhong Hengsanlang" 竹中恒三郎.'
+    c: Guangzhou 广州. Chen Yu 陈郁, Governor of Guangdong, gives a farewell banquet for the PKI delegation under Aidit, the Japanese Communist Party's delegation under Takenaka Tsunesaburō 竹中恒三郎 and the New Zealand Communist Party's under "Tailuo'er" 泰罗尔; Chen Yi 陈毅, Zhou Enlai 周恩来, Luo Ruiqing 罗瑞卿 and others present.
+    n: '[[w.chen-yi-nianpu]], 986. The words: 晚上 (986). The order: after [[cal.1963-09-25.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 986, its order on the page). Made public: [[w.chen-yi-nianpu]], 986 (1995; marking not seen). Japanese Wikipedia reads 竹中恒三郎 as Takenaka Tsunesaburō. Names: Aidit, Chen Yi, Zhou Enlai, Luo Ruiqing, Chen Yu, Takenaka Tsunesaburō.'
     tags: [polity:prc, polity:id, polity:jp, polity:nz, name:chen-yi, name:aidit-dipa-nusantara, name:zhou-enlai, name:luo-ruiqing, name:chen-yu, name:takenaka-tsunesaburo, a:place:canton, a:place:guangdong, a:polity:nz]
     time_range:
       - 1963-09-25T11:00Z
@@ -10272,12 +10438,13 @@ entries:
     place: washington
     thread: king
     c: 'Sullivan asks Hoover''s forgiveness and the chance to treat the matter as Hoover reads it; Hoover approves but rebukes him for writing that Communist infiltration has not reached control or domination: "Certainly this is not true with respect to the King connection." He writes that "we regard Martin Luther King to be the most dangerous and effective Negro leader in the country" and asks that the letter to the field be reconsidered and a concise paper prepared for other agencies; Hoover marks both "OK."{1} Sullivan: the Division "did not put the proper interpretation upon the facts."{2}'
-    n: '[[w.report-of-the-department]], 118–19, 170–74; [[w.sen-church-final-report-book-iii]], 109–10. (Sullivan to Belmont, Exhibit 11.) Made public: [[w.report-of-the-department]] (1977). Names: Sullivan, Hoover, King.'
+    n: '[[w.report-of-the-department]], 118–19, 170–74; [[w.sen-church-final-report-book-iii]], 109–10; [[w.sen-church-final-report-book-iii]], 481. (Sullivan to Belmont, Exhibit 11.) Made public: [[w.report-of-the-department]] (1977). Names: Sullivan, Hoover, King.'
     src:
       c: 630ad754
       rows:
         - 'w.report-of-the-department 118–19, 170–74: 1'
         - 'w.sen-church-final-report-book-iii 109–10: 2'
+        - 'w.sen-church-final-report-book-iii 481: 1, 2'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, name:king-martin-luther-jr]
   - id: cal.1963-09-25.consumers
     when: Sept. 25
@@ -10313,6 +10480,7 @@ entries:
   - id: cal.1963-09-25.crime-and-hijacking
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: crime-and-hijacking
     also: [robert-kennedy]
     part_of: cal.1963-09-25.robert-kennedy
@@ -10335,11 +10503,17 @@ entries:
     place: birmingham
     thread: alabama-birmingham
     part_of: cal.1963-09-25.alabama-birmingham
-    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.'
+    c: 'Police conclude the pair was not just to scare blacks; one patrolman: "It was meant for us", timed for officers to arrive; the bombs may also have been meant to lure residents out to a killing field.{1}'
     n: '[[w.carter-politics-of-rage-1995]], 189.'
+    src:
+      c: 23cb549a
+      rows:
+        - 'w.carter-politics-of-rage-1995 189: 1'
+        - 'via w.carter-politics-of-rage-1995 189 n.113: 1'
   - id: cal.1963-09-25.king-2
     when: Sept. 25
     date: '1963-09-25'
+    place: washington
     thread: king
     also: [antisubversion]
     follows:
@@ -10390,6 +10564,15 @@ entries:
     c: Peter Landerman, an American, is sentenced to three years for killing a Soviet citizen in an automobile crash.
     n: '[FRUS 1964–68, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1964-68v14/d94) (note 4). To check: Central Files, PS 7-1 US–USSR/LANDERMAN, PETER N. (cited by FRUS). Names: Landerman. Check: the court.'
     tags: [name:peter-landerman, a:polity:ussr]
+  - id: cal.1963-09-25.testing-2
+    when: Sept. 25
+    date: '1963-09-25'
+    place: billings
+    thread: testing
+    also: [conservation]
+    c: Billings, Montana. Kennedy cannot help praising Mansfield for his help in passing a treaty that was a first step toward "a more secure world," and the audience cheers; to another Montana audience he says the United States should compete not in nuclear violence but to show which society is "happier." That day he flies over the Little Big Horn.
+    n: '[[w.beschloss-crisis-years]], 636–37. To check: Public Papers, Sept. 25–26, 1963 (cited by [[w.beschloss-crisis-years]], 637). Names: Kennedy, Mansfield. Check: the day: the page gives the Little Big Horn flight as the day before Sept. 26 and names no day for Montana.'
+    tags: [name:kennedy-john-f, name:mansfield-mike, a:place:billings, a:place:montana, a:polity:us]
   - id: cal.1963-09-26.vietnam-congress
     when: Sept. 26
     date: '1963-09-26'
@@ -10692,8 +10875,12 @@ entries:
     date: '1963-09-26'
     place: dallas
     thread: assassination
-    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.
+    c: The *Dallas Morning News* carries on its front page an account of Kennedy's planned visit to Texas in November.{1}
     n: '[[w.hsca-final-report]], 132. See [[cal.1963-11-22.assassination]]. Names: Kennedy.'
+    src:
+      c: 5c5d1cac
+      rows:
+        - 'w.hsca-final-report 132: 1'
     tags: [name:kennedy-john-f, state:tx, city:dallas, a:place:texas]
   - id: cal.1963-09-26.assassination-2
     when: Sept. 26 or 27
@@ -10701,13 +10888,37 @@ entries:
     place: dallas
     thread: assassination
     also: [cuba]
-    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause; they say they have come from New Orleans and are about to leave on a trip. Her sister Annie, answering the door, sees them too; both take the American for Lee Harvey Oswald.'
+    c: 'By Silvia Odio''s account, three men call at her Dallas home for help with a fundraising letter for JURE, the Cuban Revolutionary Junta: two apparently Cubans, with traits she associates with Mexicans, war names "Leopoldo" and "Angelo", and an American introduced as "Leon Oswald", very interested in the anti-Castro cause;{2} they say they have come from New Orleans and are about to leave on a trip.{4} Her sister Annie, answering the door, sees them too;{5} both take the American for Lee Harvey Oswald.{6}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.hsca-final-report]], 137, 139. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Silvia Odio, Annie Odio, Oswald. Check: the day; the committee allows the 24th, more likely the 25th to 27th ([[w.hsca-final-report]], 139).'
+    src:
+      c: 6afa861b
+      rows:
+        - 'w.hsca-final-report 137, 139: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 137 n.94: 2'
+        - 'via w.hsca-final-report 137 n.95: 2'
+        - 'via w.hsca-final-report 137 n.96: 2'
+        - 'via w.hsca-final-report 137 n.97: 2'
+        - 'via w.hsca-final-report 137 n.102: 5'
+        - 'via w.hsca-final-report 137 n.101: 6'
     gloss:
       title: Commentary
       text:
         - 'HSCA (1979): the committee is inclined to believe Silvia Odio: three men did visit, and one at least looked like Oswald; it does not agree with the Warren Commission that he could not have been in Dallas then, and reaches no conclusion on what the visit means ([[w.hsca-final-report]], 139–40).'
     tags: [name:silvia-odio, name:annie-odio, name:oswald-lee-harvey, state:tx, city:dallas, ok:fields-place, a:place:dallas, a:place:new-orleans, a:polity:cu]
+  - id: cal.1963-09-26.intelligence
+    when: Sept. 26
+    date: '1963-09-26'
+    place: washington
+    thread: intelligence
+    c: 'A CIA officer, chief of a counterintelligence project, writes a division chief: "There is no legal basis for monitoring postal communications in the United States except during time of war or national emergency."'
+    n: '[[w.sen-church-final-report-book-ii]], 142. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: Memorandum from the Chief, CI/Project, to the Chief, Division, Sept. 26, 1963 (cited by [[w.sen-church-final-report-book-ii]], 142 n.18). Check: the place.'
+    tags: [a:polity:us]
   - id: cal.1963-09-27.opinion-5
     when: Sept. 27
     date: '1963-09-27'
@@ -10786,29 +10997,25 @@ entries:
     date: '1963-09-27'
     place: peking
     thread: china-four-cleanups
-    also: [soviet-union, china-mao-foreign, china-foreign]
-    c: 'Huairen Hall, afternoon. Mao presides at the Work Conference''s last plenary, and speaks.{1} Before he speaks, at his word Yang Shangkun 杨尚昆 reads out the embassy''s analysis of Sept. 25.{9} All feared the situation, the international above all; some feared Soviet–American collaboration; he trusts Wang Xifeng''s line, "the great have great troubles"; both the United States and the Soviet Union are in difficulty. Rostow ("chairman of the American policy council," 罗斯特 in the nianpu) has written an article whose tone is that both met troubles that have no solution.{2} Two intermediate zones: Asia, Africa and Latin America; and Europe. Japan and Canada discontent with America; Eastern Europe with the Soviet Union.{7} A Soviet–American accord not easy; many Atlantic countries will not side with America; a struggle of control and counter-control.{8} Deng Xiaoping sums up: the four items done; the documents on socialist education in the villages, on the plan, grain and the like in the main settled.{3} He tells the whole meeting that the draft on policy in the socialist education movement is on the whole fairly good.{5} Mao: the ten points, the four clean-ups and the five-antis are in fact against revisionism at home; it takes in ideology, literature, art, drama, film; "push out the old"; emperors and generals, misses and maids, no good.{4}'
+    also: [china-foreign]
+    c: 'Huairen Hall, afternoon. Mao presides at the Work Conference''s last plenary, and speaks.{1} Before he speaks, at his word Yang Shangkun 杨尚昆 reads out the embassy''s analysis of Sept. 25.{9} Deng Xiaoping sums up: the four items done; the documents on socialist education in the villages, on the plan, grain and the like in the main settled.{3} He tells the whole meeting that the draft on policy in the socialist education movement is on the whole fairly good.{5} Mao speaks on the world situation and on revisionism at home (below).{10}'
     cut_from:
       '7': '6'
       '8': '6'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 27, 1963. [[w.zhou-enlai-nianpu-1949]], II, 581–82 (Sept. 27, 1963: Zhou Enlai speaks at the Work Conference''s closing session on the arrangement of the 1964 plan: capital construction next year to rise a little, with enough for basic industry, transport, defense industry and culture and education; investment used without waste, by four rules; a farm bank to be set up to manage the funds for farming); [[w.yang-shangkun-riji]], II, 316 (Sept. 27, 1963; the work conference ends: the plenary at Huairen Tang, 4 to 6 p.m., Deng, Zhou and Mao speaking; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 27, 1963; Deng sums up the conference''s discussion at the closing session); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 27 Mao on the international situation at the Central Work Conference, after Yang Shangkun reads the embassy''s analysis of Sept. 25: all fear the situation, Soviet–American collaboration; "the great have great troubles"; Rostow''s article; two intermediate zones; the line "hold to principle, hold to unity, struggle firmly, leave room, strike after the other, oppose a split"; the day by the conference''s close; who presided not given). [[w.mao-zedong-zhuan]], VI, ch. 72 (Sept. 27 Mao on the work of the nation: the rural ten points and the city five-antis lay the ground against revisionism at home, which takes in ideology, literature, arts, song and dance, drama and film (n.19)). [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 27, 1963, afternoon; Peng Zhen at the closing session of the Central Work Conference, Mao presiding, 262 there with those at the city work conference and the planning commissions'' heads); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 27, 1963; Zhu De 朱德 speaks at the conference: the foundation of socialism to be built well, above all a solid base for farming, to go forward steadily); [[w.qian-xiangli-lishi-de-bianju]], 383 and n.1 (the book gives the month, Sept. 1963); [[w.qian-xiangli-lishi-de-bianju]], 303; [[w.mao-zedong-waijiao-wenxuan]], 506–07 (an extract of the speech, dated Sept. 28, 1963); [[w.qian-xiangli-lishi-de-bianju]], 455 and n.37 (the situation still developing, the contradictions still coming out; many Atlantic countries not with America, a struggle of control and counter-control; [[w.mao-zedong-waijiao-wenxuan]], 507–08); [[w.mao-zedong-zhuan]], V, ch. 71 (Yang reads the report aloud first; the hour not given). Made public: 1997. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 506–07, prints an extract of the speech, before the 1997 the note gives. To check: Rostow''s article as Mao read it (the nianpu: "罗斯特", chairman of the policy planning body); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.29); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.19); [[w.jin-1949-1989-niande-zhongguo]], 551 (cited by [[w.qian-xiangli-lishi-de-bianju]], 383 n.1). See [[cal.1963-09-23.china-leadership]]. Names: Mao Zedong, Rostow, Deng Xiaoping, Yang Shangkun. Check: the article.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 27, 1963. [[w.zhou-enlai-nianpu-1949]], II, 581–82 (Sept. 27, 1963: Zhou Enlai speaks at the Work Conference''s closing session on the arrangement of the 1964 plan: capital construction next year to rise a little, with enough for basic industry, transport, defense industry and culture and education; investment used without waste, by four rules; a farm bank to be set up to manage the funds for farming); [[w.yang-shangkun-riji]], II, 316 (Sept. 27, 1963; the work conference ends: the plenary at Huairen Tang, 4 to 6 p.m., Deng, Zhou and Mao speaking; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 27, 1963; Deng sums up the conference''s discussion at the closing session); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 27 Mao on the international situation at the Central Work Conference, after Yang Shangkun reads the embassy''s analysis of Sept. 25: all fear the situation, Soviet–American collaboration; "the great have great troubles"; Rostow''s article; two intermediate zones; the line "hold to principle, hold to unity, struggle firmly, leave room, strike after the other, oppose a split"; the day by the conference''s close; who presided not given). [[w.mao-zedong-zhuan]], VI, ch. 72 (Sept. 27 Mao on the work of the nation: the rural ten points and the city five-antis lay the ground against revisionism at home, which takes in ideology, literature, arts, song and dance, drama and film (n.19)). [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 27, 1963, afternoon; Peng Zhen at the closing session of the Central Work Conference, Mao presiding, 262 there with those at the city work conference and the planning commissions'' heads); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 27, 1963; Zhu De 朱德 speaks at the conference: the foundation of socialism to be built well, above all a solid base for farming, to go forward steadily); [[w.qian-xiangli-lishi-de-bianju]], 303; [[w.mao-zedong-zhuan]], V, ch. 71 (Yang reads the report aloud first; the hour not given). Made public: 1997. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 506–07, prints an extract of the speech, before the 1997 the note gives. To check: Rostow''s article as Mao read it (the nianpu: "罗斯特", chairman of the policy planning body); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.29); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.19); [[w.jin-1949-1989-niande-zhongguo]], 551 (cited by [[w.qian-xiangli-lishi-de-bianju]], 383 n.1). See [[cal.1963-09-23.china-leadership]]. Names: Mao Zedong, Deng Xiaoping, Yang Shangkun.'
     src:
-      c: d5fb91e6
+      c: 428c4438
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Sept. 27, 1963: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu V, Sept. 27, 1963: 1, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 581–82: ?'
         - 'w.yang-shangkun-riji II, 316: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: ?'
-        - 'via w.mao-zedong-zhuan V, ch.71 n.29: 2'
         - 'w.mao-zedong-zhuan VI, ch. 72: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 292: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 383 and n.1: 4'
         - 'w.qian-xiangli-lishi-de-bianju 303: 5'
-        - 'w.mao-zedong-waijiao-wenxuan 506–07: 7, 8'
-        - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 8'
-        - 'w.mao-zedong-zhuan V, ch. 71: 9, 2'
-    tags: [polity:prc, polity:us, polity:ussr, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:rostow-walt-w, name:yang-shangkun, a:polity:us, a:polity:ussr, a:polity:jp, a:polity:ca]
+        - 'w.mao-zedong-zhuan V, ch. 71: 9'
+    tags: [polity:prc, polity:us, polity:ussr, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:yang-shangkun]
     time_range:
       - 1963-09-27T04:00Z
       - 1963-09-27T10:00Z
@@ -10820,6 +11027,37 @@ entries:
         witness: w.mao-zedong-waijiao-wenxuan
         reads: the extract of Mao's speech to the Central Work Conference on the two intermediate zones is dated Sept. 28, 1963
         at: '507'
+  - id: cal.1963-09-27.china-mao-foreign
+    when: Sept. 27
+    date: '1963-09-27'
+    place: peking
+    thread: china-mao-foreign
+    also: [soviet-union]
+    part_of: cal.1963-09-27.china-leadership
+    c: 'Mao, at the Work Conference''s last plenary: all feared the situation, the international above all; some feared Soviet–American collaboration; he trusts Wang Xifeng''s line, "the great have great troubles"; both the United States and the Soviet Union are in difficulty. Rostow ("chairman of the American policy council," 罗斯特 in the nianpu) has written an article whose tone is that both met troubles that have no solution.{2} Two intermediate zones: Asia, Africa and Latin America; and Europe. Japan and Canada discontent with America; Eastern Europe with the Soviet Union.{7} A Soviet–American accord not easy; many Atlantic countries will not side with America; a struggle of control and counter-control.{8}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 27, 1963; [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 27 Mao on the international situation at the Central Work Conference, after Yang Shangkun reads the embassy''s analysis of Sept. 25: all fear the situation, Soviet–American collaboration; "the great have great troubles"; Rostow''s article; two intermediate zones; the line "hold to principle, hold to unity, struggle firmly, leave room, strike after the other, oppose a split"; the day by the conference''s close; who presided not given); [[w.mao-zedong-waijiao-wenxuan]], 506–07 (an extract of the speech, dated Sept. 28, 1963); [[w.qian-xiangli-lishi-de-bianju]], 455 and n.37 (the situation still developing, the contradictions still coming out; many Atlantic countries not with America, a struggle of control and counter-control; [[w.mao-zedong-waijiao-wenxuan]], 507–08). Made public: 1997. Check: the article. See [[cal.1963-09-27.china-leadership]]. Names: Mao Zedong, Rostow.'
+    src:
+      c: 961baeec
+      rows:
+        - 'w.zedong-mao-zedong-nianpu V, Sept. 27, 1963: 2'
+        - 'w.mao-zedong-waijiao-wenxuan 506–07: 7, 8'
+        - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 8'
+        - 'w.mao-zedong-zhuan V, ch. 71: 2'
+    tags: [name:mao-zedong, name:rostow-walt-w, polity:prc, polity:us, polity:ussr, vis:only:prc, a:polity:us, a:polity:ussr, a:polity:jp, a:polity:ca]
+  - id: cal.1963-09-27.china-mao
+    when: Sept. 27
+    date: '1963-09-27'
+    place: peking
+    thread: china-mao
+    also: [china-propaganda, china-four-cleanups]
+    part_of: cal.1963-09-27.china-leadership
+    c: 'Mao, at the Work Conference''s last plenary: the ten points, the four clean-ups and the five-antis are in fact against revisionism at home; it takes in ideology, literature, art, drama, film; "push out the old"; emperors and generals, misses and maids, no good.{4}'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 383 and n.1 (the book gives the month, Sept. 1963). Made public: 1997. See [[cal.1963-09-27.china-leadership]]. Names: Mao Zedong.'
+    src:
+      c: f50de0b2
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 383 and n.1: 4'
+    tags: [name:mao-zedong, polity:prc, polity:us, polity:ussr, vis:only:prc]
   - id: cal.1963-09-27.china-leadership-3
     when: Sept. 27–28
     date: '1963-09-27'
@@ -11133,8 +11371,14 @@ entries:
     also: [cuba]
     follows:
       - cal.1963-09-26.assassination-2
-    c: 'By Odio''s account, one of the Cubans telephones her: introducing the American to the underground was his idea, "because he is great, he is kind of nuts"; the American, an ex-Marine and an excellent shot, had said that Cubans "don''t have any guts", that Kennedy should have been assassinated after the Bay of Pigs and some Cubans should have done it, "because he was the one that was holding the freedom of Cuba actually."'
+    c: 'By Odio''s account, one of the Cubans telephones her: introducing the American to the underground was his idea, "because he is great, he is kind of nuts";{1} the American, an ex-Marine and an excellent shot, had said that Cubans "don''t have any guts", that Kennedy should have been assassinated after the Bay of Pigs and some Cubans should have done it, "because he was the one that was holding the freedom of Cuba actually."{2}'
     n: '[[w.hsca-final-report]], 137. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-11-22.assassination]]. Names: Odio, Kennedy. Check: the day, the next after the visit.'
+    src:
+      c: f19d0b41
+      rows:
+        - 'w.hsca-final-report 137: 1, 2'
+        - 'via w.hsca-final-report 137 n.99: 1'
+        - 'via w.hsca-final-report 137 n.100: 2'
     tags: [name:silvia-odio, name:oswald-lee-harvey, name:kennedy-john-f, ok:fields-place, a:place:bay-of-pigs, a:polity:cu]
   - id: cal.1963-09-27.assassination-2
     when: Sept. 27
@@ -11162,6 +11406,22 @@ entries:
     c: On *Today* Wallace, stopping short of saying civil rights activists planted the bombs, says the Supreme Court, the administration and the agitators are more to blame for the crime than anyone, and promises the state will soon arrest the guilty.
     n: '[[w.carter-politics-of-rage-1995]], 186, 189. To check: *Montgomery Advertiser*, Sept. 28, 1963 (cited by [[w.carter-politics-of-rage-1995]], 186 n.105). Names: Wallace.'
     tags: [name:wallace-george-c]
+  - id: cal.1963-09-27.intelligence
+    when: Sept. 27
+    date: '1963-09-27'
+    place: washington
+    thread: intelligence
+    also: [crime-and-hijacking]
+    c: The National Office Intelligence Division asks the Assistant Commissioner (Compliance) to make what 58 districts gather on organized crime retrievable nationwide, without widening the gathering, through a mechanized cross-index, the Central Index of Racketeer and Wagering Investigations, a pilot limited to organized crime. Districts then keep information items, investigative files and agents' own "squirrel" files, little of it shared.
+    n: '[[w.sen-church-final-report-book-iii]], 898–99 & nn.222–32. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Intelligence Division to Assistant Commissioner (Compliance), Sept. 27, 1963 (cited by [[w.sen-church-final-report-book-iii]], 899 n.230). Check: the place.'
+  - id: cal.1963-09-27.press
+    when: By Sept. 27
+    date: '1963-09-27'
+    thread: press
+    also: [elections-1964, alabama]
+    c: 'George Wallace, back from his Ivy League tour, reads *Time* his mail: from Detroit, "I won''t vote for Martin Luther Kennedy"; from Dayton, urging him to run "Against Nigger Kennedy." He thinks of entering some Democratic primaries.'
+    n: '[[w.perlstein-before-the-storm]], 238 (*Time*, Sept. 27, 1963, by the note). Names: Wallace, Kennedy. Check: the day, and the tour, which Perlstein 317 puts in November.'
+    tags: [name:wallace-george-c, name:kennedy-john-f, state:al, ok:fields-place, a:place:detroit]
   - id: cal.1963-09-28.alabama-birmingham
     when: Sept. 28
     date: '1963-09-28'
@@ -11169,7 +11429,7 @@ entries:
     thread: alabama-birmingham
     also: [king]
     c: 'Gaston and Shores, breaking with Pitts and the other Negro conservatives, a public statement against King''s threat: faith in the Blaik-Royall mission, no demonstrations, no "outside interference."{1} On the front pages of the white and the Negro papers.{2} To King''s hint of renewed street demonstrations they answer that there is "no need for any additional outside help at this time," and white leaders praise their "good judgment."{3}'
-    n: '[[w.branch-parting-the-waters]], 901; [[w.carter-politics-of-rage-1995]], 193 n.129. To check: *Michigan Chronicle*, Sept. 28, 1963, at 1; [*New York Times*, Sept. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/09/29/issue.html), at 79; *Birmingham News*, Sept. 29, 1963, at 1, 11; *Birmingham World*, Oct. 5, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 901 n.2). Check: the day. See [[cal.1963-09-27.king]]. Names: Shores, Martin Luther King.'
+    n: '[[w.branch-parting-the-waters]], 901; [[w.carter-politics-of-rage-1995]], 193 n.129. To check: *Michigan Chronicle*, Sept. 28, 1963, at 1; [*New York Times*, Sept. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/09/29/issue.html), at 79; *Birmingham News*, Sept. 29, 1963, at 1, 11; *Birmingham World*, Oct. 5, 1963, at 1 (cited by [[w.branch-parting-the-waters]], 901 n.2); [[w.oreilly-racial-matters-the-fbis]], 114 (cited by [[w.carter-politics-of-rage-1995]], 193 n.129). Check: the day. See [[cal.1963-09-27.king]]. Names: Shores, Martin Luther King.'
     src:
       c: 0158fc57
       rows:
@@ -11594,9 +11854,9 @@ entries:
     follows:
       - cal.1963-09-28.china-economy-2
     part_of: cal.1963-09-28.china-economy
-    c: 'Peking 北京. At the press conference "Yachuan Junfu" 押川俊夫, secretary general of the Japanese Industrial Exhibition, also speaks of the pressure the United States put on Japan''s business circles over it, and gives a brief account of the exhibition''s content: the two peoples have over two thousand years of friendship; all the Japanese people want relations bettered soon, and the exhibition''s success shows it.'
-    n: '"Sugu Rongyi juxing jizhe zhaodaihui Riben gongye zhanlanhui jiang cujin Ri Zhong maoyi fazhan" 宿谷荣一举行记者招待会 日本工业展览会将促进日中贸易发展 ("Shukutani Eiichi holds a press conference; the Japanese Industrial Exhibition will promote Japan–China trade"), [[w.renmin-ribao]], [Sept. 29, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/29/3/). The order: after [[cal.1963-09-28.china-economy-2]], the printed order alone (Sept. 29, 1963, 3). Wikidata gives 宿谷荣一 as Shukutani Eiichi (Q100454061). Check: the Latin form of "Yachuan Junfu" 押川俊夫.'
-    tags: [polity:jp, polity:prc, ok:name-untagged, a:place:peking, a:polity:us, a:polity:jp]
+    c: 'Peking 北京. At the press conference Oshikawa Toshio 押川俊夫, secretary general of the Japanese Industrial Exhibition, also speaks of the pressure the United States put on Japan''s business circles over it, and gives a brief account of the exhibition''s content: the two peoples have over two thousand years of friendship; all the Japanese people want relations bettered soon, and the exhibition''s success shows it.'
+    n: '"Sugu Rongyi juxing jizhe zhaodaihui Riben gongye zhanlanhui jiang cujin Ri Zhong maoyi fazhan" 宿谷荣一举行记者招待会 日本工业展览会将促进日中贸易发展 ("Shukutani Eiichi holds a press conference; the Japanese Industrial Exhibition will promote Japan–China trade"), [[w.renmin-ribao]], [Sept. 29, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/29/3/). The order: after [[cal.1963-09-28.china-economy-2]], the printed order alone (Sept. 29, 1963, 3). Wikidata gives 宿谷荣一 as Shukutani Eiichi (Q100454061). The National Diet Library''s authority record reads 押川俊夫 as Oshikawa Toshio. Names: Oshikawa Toshio.'
+    tags: [polity:jp, polity:prc, ok:name-untagged, a:place:peking, a:polity:us, a:polity:jp, name:oshikawa-toshio]
   - id: cal.1963-09-28.japan
     when: By Sept. 28
     date: '1963-09-28'
@@ -12030,8 +12290,8 @@ entries:
     date: '1963-09-28'
     place: peking
     thread: japan
-    c: Peking 北京, afternoon. "Tianzhong Zhengchun" 畑中政春, executive standing director of the Japan Council against Atomic and Hydrogen Bombs and of the Japan Peace Committee, and his wife, and the wife of "Pingye Yitailang" 平野义太郎, vice-president of the Japan International Jurists' Liaison Association, reach Peking by air, invited by the Chinese People's Committee for World Peace and the Political and Legal Society. Liao Chengzhi 廖承志 and his wife and Zhao Puchu 赵朴初 meet them; Saionji Kinkazu 西园寺公一 and the Korean chargé also come.
-    n: '"Tianzhong Zhengchun he furen, Pingye Yitailang furen dao Jing" 畑中政春和夫人、平野义太郎夫人到京 ("Hatanaka Masaharu and his wife and Hirano Yoshitaro''s wife reach Peking"), [[w.renmin-ribao]], [Sept. 29, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/29/3/). The words: 日本禁止原子弹氢弹协议会执行常任理事、日本和平委员会常任理事畑中政春和夫人，日本国际法律家联络协会副会长平野义太郎的夫人，今天下午乘飞机到达北京 (Sept. 29, 1963, 3). Wikidata gives 西园寺公一 as Saionji Kinkazu (Q7223104). Names: "Tianzhong Zhengchun", "Pingye Yitailang", Liao Chengzhi, Zhao Puchu, Saionji Kinkazu. Check: the Latin forms of the Japanese names.'
+    c: Peking 北京, afternoon. Hatanaka Masaharu 畑中政春, executive standing director of the Japan Council against Atomic and Hydrogen Bombs and of the Japan Peace Committee, and his wife, and the wife of Hirano Yoshitarō 平野义太郎, vice-president of the Japan International Jurists' Liaison Association, reach Peking by air, invited by the Chinese People's Committee for World Peace and the Political and Legal Society. Liao Chengzhi 廖承志 and his wife and Zhao Puchu 赵朴初 meet them; Saionji Kinkazu 西园寺公一 and the Korean chargé also come.
+    n: '"Tianzhong Zhengchun he furen, Pingye Yitailang furen dao Jing" 畑中政春和夫人、平野义太郎夫人到京 ("Hatanaka Masaharu and his wife and Hirano Yoshitaro''s wife reach Peking"), [[w.renmin-ribao]], [Sept. 29, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/29/3/). The words: 日本禁止原子弹氢弹协议会执行常任理事、日本和平委员会常任理事畑中政春和夫人，日本国际法律家联络协会副会长平野义太郎的夫人，今天下午乘飞机到达北京 (Sept. 29, 1963, 3). Wikidata gives 西园寺公一 as Saionji Kinkazu (Q7223104). Japanese Wikipedia reads 平野义太郎 as Hirano Yoshitarō. The National Diet Library''s authority record reads 畑中政春 as Hatanaka Masaharu. Names: Hatanaka Masaharu, Hirano Yoshitarō, Liao Chengzhi, Zhao Puchu, Saionji Kinkazu. Check: the Latin forms of the Japanese names.'
     tags: [polity:prc, polity:jp, name:liao-chengzhi, name:saionji-kinkazu, name:hatanaka-masaharu, name:hirano-yoshitaro, name:zhao-puchu, a:place:peking, a:polity:jp]
     time_range:
       - 1963-09-28T04:00Z
@@ -12379,7 +12639,7 @@ entries:
     also: [cuba, soviet-union]
     c: 'Mexico City: a person giving Oswald''s name meets Duran at the Cuban consulate, a day it is closed to the public, and speaks with someone possibly identified as the Soviet consul Kostikov; Duran says Oswald was not there that day. The man who contacts the Soviet and Cuban missions reportedly speaks broken, hardly recognizable Russian.'
     n: '[[w.hsca-final-report]], 249, 251. Made public: [[w.hsca-final-report]] (1979). To check: classified staff study, "Lee Harvey Oswald, the CIA and Mexico City", Dec. 15, 1978, 76–78, 240–47, JFK Documents 014972–75 (cited by [[w.hsca-final-report]], 251 n.23–24). See [[cal.1963-09-27.assassination-2]]. Names: Oswald, Duran, Kostikov. Check: who it was.'
-    tags: [name:oswald-lee-harvey, name:silvia-duran, name:valeriy-kostikov, a:place:mexico-city, a:polity:cu, a:polity:ussr]
+    tags: [name:oswald-lee-harvey, name:silvia-duran, name:valeriy-kostikov, a:place:mexico-city, a:polity:cu]
   - id: cal.1963-09-29.opinion
     when: Sept. 29
     date: '1963-09-29'
@@ -12394,10 +12654,11 @@ entries:
     time: 1963-09-29T06:30Z
     place: saigon
     thread: vietnam-saigon
-    c: 'Gia Long Palace, 2:30 to 5:30 p.m.{1} Diệm with McNamara, Taylor, Lodge, and Harkins: two hours on the war and the strategic hamlets.{2} McNamara on the political crisis and Madame Nhu''s declarations: American officers "little soldiers of fortune."{3}'
-    n: '[FRUS 1961–63, IV, doc. 158](https://history.state.gov/historicaldocuments/frus1961-63v04/d158). [[w.miller-misalliance]], 300–01 (Taylor and McNamara with Diệm for nearly two hours; McNamara on the political crisis and Madame Nhu''s words; not Lodge or Harkins); [[w.moyar-triumph-forsaken]], 254; [[w.mcnamara-in-retrospect]], ch. 3 at nn.34–36 (three hours, then a formal dinner; Nhu absent; Diệm rises to Madame Nhu''s defense; McNamara: "This is not satisfactory"). [[w.reeves-president-kennedy]], 609 (the meeting at the palace); [[w.taylor-swords-and-plowshares]], 298–99 (the final call on Diệm, McNamara speaking, Lodge translating; Diệm defends his acts; Taylor''s letter promised). See [[cal.1963-09-21.vietnam]]. Made public, in part: [[w.pentagon-papers]], vol. 2, 749–51 (1971). Names: Diệm, McNamara, Taylor, Lodge, Harkins, Trần Lệ Xuân.'
+    also: [vietnam-saigon]
+    c: 'Gia Long Palace, 2:30 to 5:30 p.m.{1} Diệm with McNamara, Taylor, Lodge, and Harkins: two hours on the war and the strategic hamlets.{2} McNamara on the political crisis and Madame Nhu''s declarations: American officers "little soldiers of fortune."{3} He warns of the "disturbing probability" that the government''s "political deficiencies" will damage the war. Diệm blames the "vicious" American press, says he has been "too kind to the Buddhists," calls the student demonstrators "immature, untrained, and irresponsible," and is "preparing a dossier" on Americans plotting against him.{4}'
+    n: '[FRUS 1961–63, IV, doc. 158](https://history.state.gov/historicaldocuments/frus1961-63v04/d158). [[w.miller-misalliance]], 300–01 (Taylor and McNamara with Diệm for nearly two hours; McNamara on the political crisis and Madame Nhu''s words; not Lodge or Harkins); [[w.moyar-triumph-forsaken]], 254; [[w.mcnamara-in-retrospect]], ch. 3 at nn.34–36 (three hours, then a formal dinner; Nhu absent; Diệm rises to Madame Nhu''s defense; McNamara: "This is not satisfactory"). [[w.reeves-president-kennedy]], 609 (the meeting at the palace); [[w.taylor-swords-and-plowshares]], 298–99 (the final call on Diệm, McNamara speaking, Lodge translating; Diệm defends his acts; Taylor''s letter promised); [[w.beschloss-crisis-years]], 655 (McNamara''s warning; Diệm''s answers). To check: memorandum of conversation, Sept. 29, 1963, JFK Library (cited by [[w.beschloss-crisis-years]], 655). See [[cal.1963-09-21.vietnam]]. Made public, in part: [[w.pentagon-papers]], vol. 2, 749–51 (1971). Names: Diệm, McNamara, Taylor, Lodge, Harkins, Trần Lệ Xuân.'
     src:
-      c: 48dad044
+      c: 6d97739e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d158: 1, 2, 3'
         - 'w.miller-misalliance 300–01: 3'
@@ -12409,7 +12670,9 @@ entries:
         - 'w.mcnamara-in-retrospect ch. 3 at nn.34–36: 1, 2, 3'
         - 'via x.1963-09-29.memcon-sept-29-1963-frus-1961: 1, 2, 3'
         - 'w.taylor-swords-and-plowshares 298–99: 2'
+        - 'w.beschloss-crisis-years 655: 4'
     tags: [name:ngo-dinh-diem, name:mcnamara-robert-s, name:taylor-maxwell, name:lodge-henry-cabot, name:harkins-paul-d, name:tran-le-xuan, place:saigon]
+    aliases: [cal.1963-09-29.vietnam-3]
   - id: cal.1963-09-29.vietnam-2
     when: Sept. 29
     date: '1963-09-29'
@@ -12822,6 +13085,11 @@ entries:
     also: [intelligence]
     c: Early that night, an unsigned police report has it, Lingo and a top aide meet half a dozen Klansmen, Shelton among them; Don Luna goes with state investigator Posey to knock on Chambliss's door "in a joint operation."
     n: '[[w.carter-politics-of-rage-1995]], 191. Made public: Carter, *The Politics of Rage* (1995). To check: Unsigned Birmingham police surveillance report, Birmingham Public Library. See [[cal.1963-09-29.alabama-birmingham-4]] (Elizabeth Hood''s recollection of the call). Names: Lingo, Shelton, Chambliss, Luna. Check: the report''s hour and whether the meeting was before the arrest.'
+    src:
+      c: e09fb39c
+      rows:
+        - 'w.carter-politics-of-rage-1995 191: all'
+        - 'via w.carter-politics-of-rage-1995 191 n.119: all'
     tags: [name:lingo-albert-j, name:robert-chambliss, name:don-luna, name:shelton-robert-m]
   - id: cal.1963-09-29.voting-rights
     when: Sept. 29
@@ -12983,13 +13251,14 @@ entries:
     place: nyc
     thread: goldwater
     also: [conservative-movement, press]
-    c: 'The *New York Times*, a few days after the meeting at the Hay-Adams: the Goldwater campaign "has just repelled a boarding party" from its right; Buckley and Bozell wanted a place "on the policy-planning level." Bozell to Goldwater by telephone; Goldwater: "Well, you don''t think I did it, do you?"'
-    n: '[[w.white-suite-3505]], 205. See [[cal.1963-09.conservative-movement]]. Names: Buckley, Bozell, Goldwater. Check: the day.'
+    c: 'The *New York Times*, a few days after the meeting at the Hay-Adams: the Goldwater campaign "has just repelled a boarding party" from its right; Buckley and Bozell wanted a place "on the policy-planning level." Bozell to Goldwater by telephone; Goldwater: "Well, you don''t think I did it, do you?"{1} Jay Hall lures Buckley to a dinner with Kitchel and Baroody on Buckley''s ideas for the campaign, and Baroody gives the news to a *Times* man with the story of the boarding party.{2}'
+    n: '[[w.white-suite-3505]], 205; [[w.perlstein-before-the-storm]], 255. See [[cal.1963-09.conservative-movement]]. Names: Buckley, Bozell, Goldwater, Hall, Kitchel, Baroody. Check: the day.'
     src:
-      c: c679650f
+      c: 596476e4
       rows:
-        - 'w.white-suite-3505 205: all'
-    tags: [name:buckley-william-f-jr, name:bozell-l-brent, name:goldwater-barry-m]
+        - 'w.white-suite-3505 205: 1'
+        - 'w.perlstein-before-the-storm 255: 2'
+    tags: [name:buckley-william-f-jr, name:bozell-l-brent, name:goldwater-barry-m, name:jay-hall, name:kitchel-denison, name:baroody-william-j-jr]
   - id: cal.1963-09.goldwater-3
     when: Sept.
     date: 1963-09
@@ -14055,9 +14324,9 @@ entries:
     place: peking
     thread: china-economy
     also: [china-foreign]
-    c: Peking 北京, morning. Ishibashi Tanzan 石桥湛山, a Liberal Democratic Party Diet member and president of the Japan Industrial Exhibition 日本工业展览会, and his wife call on Nan Hanchen 南汉宸, chairman of the China Council for the Promotion of International Trade, and his wife, and talk with them. The exhibition's vice presidents Suzuki Kazuo 铃木一雄 and "Pingye Sanlang" 平野三郎 and "Chuanlai Yiguan" 川濑一贯, its mission head Shukutani Eiichi 宿谷荣一 and its advisers come; Li Zhuchen 李烛尘, Xiao Fangzhou 萧方洲, Song Yatian 宋亚田 and Yang Guoguang 杨国光 are present.
-    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-09-29.china-leadership]]. Wikidata gives 宿谷荣一 as Shukutani Eiichi (Q100454061). The name: [[w.jian-zhou-enlai]], 460 n.78a (Kazuo Suzuki). Names: Ishibashi, Li Zhuchen, Song Yatian, Shukutani Eiichi, Suzuki Kazuo. Check: the names of the two vice presidents in Latin letters; the paper gives characters only.'
-    tags: [polity:prc, polity:jp, name:ishibashi-tanzan, name:li-zhuchen, a:place:peking, a:polity:jp, a:polity:prc, name:song-yatian, name:shukuya-eiichi, name:suzuki-kazuo]
+    c: Peking 北京, morning. Ishibashi Tanzan 石桥湛山, a Liberal Democratic Party Diet member and president of the Japan Industrial Exhibition 日本工业展览会, and his wife call on Nan Hanchen 南汉宸, chairman of the China Council for the Promotion of International Trade, and his wife, and talk with them. The exhibition's vice presidents Suzuki Kazuo 铃木一雄 and Hirano Saburō 平野三郎 and Kawase Ikkan 川濑一贯, its mission head Shukutani Eiichi 宿谷荣一 and its advisers come; Li Zhuchen 李烛尘, Xiao Fangzhou 萧方洲, Song Yatian 宋亚田 and Yang Guoguang 杨国光 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-09-29.china-leadership]]. Wikidata gives 宿谷荣一 as Shukutani Eiichi (Q100454061). The name: [[w.jian-zhou-enlai]], 460 n.78a (Kazuo Suzuki). Japanese Wikipedia reads 平野三郎 as Hirano Saburō. The National Diet Library''s authority record reads 川濑一贯 as Kawase Ikkan. Names: Ishibashi, Li Zhuchen, Song Yatian, Shukutani Eiichi, Suzuki Kazuo, Hirano Saburō, Kawase Ikkan. Check: the names of the two vice presidents in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:jp, name:ishibashi-tanzan, name:li-zhuchen, a:place:peking, a:polity:jp, a:polity:prc, name:song-yatian, name:shukuya-eiichi, name:suzuki-kazuo, name:hirano-saburo, name:kawase-ikkan]
     time_range:
       - 1963-09-29T22:00Z
       - 1963-09-30T04:00Z
@@ -14672,9 +14941,14 @@ entries:
     date: 1963-09
     thread: soviet-union
     also: [space, finland]
-    c: Adzhubei reported to make a like statement, in Finland, that the Soviets photograph from space.
-    n: '[FRUS 1964–68, X, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v10/d6). Made public: FRUS 1964–68, X (2001). See [[cal.1963.soviet-union-5]]. Names: Adzhubei. Check: that the statement was made; the source has it as reported.'
-    tags: [name:adzhubei-aleksei, a:polity:fi]
+    c: 'Adzhubei reported to make a like statement, in Finland, that the Soviets photograph from space.{1} Hughes: the boast, at Helsinki, was of Soviet pictures of New York.{2}'
+    n: '[FRUS 1964–68, X, doc. 32](https://history.state.gov/historicaldocuments/frus1964-68v10/d32). [FRUS 1964–68, X, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v10/d6). Made public: FRUS 1964–68, X (2001). See [[cal.1963.soviet-union-5]]. Names: Adzhubei. Check: that the statement was made; the source has it as reported.'
+    src:
+      c: e11c0c98
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d6: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d32: 2'
+    tags: [name:adzhubei-aleksei, a:polity:fi, a:place:helsinki, a:place:new-york-city]
   - id: cal.1963-09.desegregation-public-places
     when: Sept.
     date: 1963-09
@@ -14793,8 +15067,13 @@ entries:
     at: before 1963-09-15
     place: birmingham
     thread: alabama-birmingham
-    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.
+    c: Barnes, William Potter Gale, Noah Jefferson Carden and John C. Crommelin meet in secret at Birmingham, before the church bombing, the FBI learns.{1}
     n: '[[w.hsca-final-report]], 377. Made public: [[w.hsca-final-report]] (1979). Names: Barnes, Gale, Carden, Crommelin. Check: Crommelin''s initial; the calendar has John G. Crommelin.'
+    src:
+      c: 4a5adf7f
+      rows:
+        - 'w.hsca-final-report 377: 1'
+        - 'via w.hsca-final-report 377 n.16: 1'
     gloss:
       - 'A source deep in Southern racial violence, interviewed by a House committee in 1978: met Barnes in 1963, an independent rightwinger never involved in violence; in contact with Barnes and Carden in March and April 1968, saw no sign of a plot to kill King ([[w.hsca-final-report]], 377).'
     tags: [name:sidney-barnes, name:william-p-gale, name:noah-jefferson-carden, name:john-g-crommelin, state:al, city:birmingham, a:place:birmingham]
@@ -14829,8 +15108,13 @@ entries:
     date: 1963-09
     place: krasnodar
     thread: soviet-union-agriculture
-    c: At Krasnodar a meeting of farm workers of the North Caucasus; mineral fertilizers are again Khrushchev's theme.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1152 n.9 (the editors'' note). Names: Khrushchev.'
+    c: At Krasnodar a meeting of farm workers of the North Caucasus; mineral fertilizers are again Khrushchev's theme.{1} He faults farmers who waste fertilizer as would be "inconceivable to an American farmer," who pays for it and "will, as they say, go broke" if it is used wrongly.{2}
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1152 n.9 (the editors'' note); [[w.taubman-khrushchev]], 607. To check: *Pravda*, Oct. 2, 1963, 1 (cited by [[w.taubman-khrushchev]], 607 n.125). Names: Khrushchev.'
+    src:
+      c: cbfb8a7d
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 I, 1152 n.9: ?'
+        - 'w.taubman-khrushchev 607: 2'
     tags: [polity:ussr, name:khrushchev-nikita-s, a:place:krasnodar]
   - id: cal.1963-09.austria
     when: Sept.
@@ -14852,9 +15136,9 @@ entries:
     place: baltimore-county-md
     thread: maryland
     also: [desegregation-public-places]
-    c: 'Leo W. Burroughs Jr. and W. Maurice Holmes of CORE accuse Agnew of holding the charges against the Gwynn Oak demonstrators as a threat, against his settlement promise to drop them: "By whose authority do you now seek to dominate the civil rights movement?"'
+    c: 'Leo W. Burroughs Jr. and W. Maurice Holmes of CORE accuse Agnew of holding the charges against the Gwynn Oak demonstrators over them as a threat against future demonstrations, though his settlement promised to drop them: "By whose authority do you now seek to dominate the civil rights movement in Baltimore County?"'
     n: '[[w.witcover-white-knight]], 87. Names: Burroughs, Holmes, Agnew. Check: the month; "a month later".'
-    tags: [name:leo-w-burroughs-jr, name:w-maurice-holmes, name:agnew-spiro-t, state:md]
+    tags: [name:leo-w-burroughs-jr, name:w-maurice-holmes, name:agnew-spiro-t, state:md, a:place:baltimore]
   - id: cal.1963-09.assassination
     when: Sept.
     date: 1963-09
@@ -14875,6 +15159,8 @@ entries:
       rows:
         - 'w.hsca-final-report 53, 62: 1'
         - 'w.hsca-final-report 124: 2'
+        - 'via w.hsca-final-report 124 n.175a: 2'
+        - 'via w.hsca-final-report 124 n.175b: 2'
     tags: [name:oswald-lee-harvey, a:place:mexico-city, a:polity:cu, a:polity:ussr]
   - id: cal.1963-09.assassination-2
     when: Sept., late
@@ -14892,8 +15178,13 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.
+    c: Oswald, by a confidential source the report calls reliable, vows before Cuban consulate officials to assassinate the President.{1}
     n: '[[w.hsca-final-report]], 122–23. Made public: [[w.hsca-final-report]] (1979). Check: the day of the report, not given. Cuban consulate employees denied it (123). Names: Oswald.'
+    src:
+      c: 7e3e2cb3
+      rows:
+        - 'w.hsca-final-report 122–23: 1'
+        - 'via w.hsca-final-report 122 n.158: 1'
     gloss:
       - 'Committee (1979): the source, however reliable, was in error here; Oswald voiced no threat to Cuban officials ([[w.hsca-final-report]], 123).'
     tags: [name:oswald-lee-harvey, a:polity:cu]
@@ -14903,8 +15194,15 @@ entries:
     place: mexico-city
     thread: assassination
     also: [cuba]
-    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.
+    c: Oscar Contreras, a pro-Castro student at the National Autonomous University of Mexico, says Oswald approached him after a roundtable at the school of philosophy.{1}
     n: '[[w.hsca-final-report]], 124–25. Made public: [[w.hsca-final-report]] (1979). Check: Contreras told this later, to Mexican authorities and in 1967; the report sets it in September 1963. Names: Contreras, Oswald.'
+    src:
+      c: 08ef49c6
+      rows:
+        - 'w.hsca-final-report 124–25: 1'
+        - 'via w.hsca-final-report 125 n.177a: 1'
+        - 'via w.hsca-final-report 125 n.177b: 1'
+        - 'via w.hsca-final-report 125 n.177c: 1'
     tags: [name:oscar-contreras, name:oswald-lee-harvey, a:polity:mx]
   - id: cal.1963-09.alabama-birmingham-6
     when: Sept.
@@ -14921,8 +15219,13 @@ entries:
     at: after 1963-09-05
     thread: civil-rights-the-executive
     also: [alabama-schools, alabama-birmingham]
-    c: Shuttlesworth warns the administration it errs in playing "cat and mouse with George Wallace"; Justice sets up another command center.
+    c: Shuttlesworth warns the administration it errs in playing "cat and mouse with George Wallace";{1} Justice sets up another command center.{2}
     n: '[[w.carter-politics-of-rage-1995]], 173. Names: Shuttlesworth, Wallace.'
+    src:
+      c: 4d8daf0a
+      rows:
+        - 'w.carter-politics-of-rage-1995 173: 1, 2'
+        - 'via w.carter-politics-of-rage-1995 173 n.54: 1'
     tags: [name:shuttlesworth-fred, name:wallace-george-c]
   - id: cal.1963-09.alabama-schools
     when: Sept., by the 20th
@@ -14945,6 +15248,10 @@ entries:
     also: [alabama-birmingham]
     c: '*Time*''s cover sets a stern profile of Wallace over the church''s shattered window, Christ''s face blown out.'
     n: '[[w.carter-politics-of-rage-1995]], 179. Names: Wallace.'
+    src:
+      c: 4661bfba
+      rows:
+        - 'w.carter-politics-of-rage-1995 179: all'
     tags: [name:wallace-george-c]
   - id: cal.1963-09.opinion-2
     when: Sept., after the 15th
@@ -15000,6 +15307,10 @@ entries:
     also: [press, alabama-birmingham]
     c: Wallace, in a run of news conferences and releases, accuses the national media of deliberately misleading the country about Birmingham and Alabama.
     n: '[[w.carter-politics-of-rage-1995]], 185. Names: Wallace.'
+    src:
+      c: b865b905
+      rows:
+        - 'w.carter-politics-of-rage-1995 185: all'
     tags: [name:wallace-george-c, a:place:birmingham, a:place:alabama]
   - id: cal.1963-09.alabama-birmingham-3
     when: Sept., after the 15th
@@ -15095,6 +15406,11 @@ entries:
     also: [alabama, alabama-birmingham]
     c: A substantial minority of white Alabamians, probably a majority, believe the bombing a miscalculation by civil rights "fanatics" who set the bomb for a time when the church was empty, to drum up support.
     n: '[[w.carter-politics-of-rage-1995]], 182. Check: no survey was made.'
+    src:
+      c: fdf0251f
+      rows:
+        - 'w.carter-politics-of-rage-1995 182: all'
+        - 'via w.carter-politics-of-rage-1995 183 n.98: all'
   - id: cal.1963-09.intelligence-5
     when: Sept., before the 29th
     date: 1963-09
@@ -15104,6 +15420,10 @@ entries:
     also: [alabama-birmingham]
     c: Deputy Hancock has persuaded two prime suspects to come in for questioning without a lawyer, and one of Chambliss's close friends has taken a lie detector test and failed; Hancock and Sheriff Bailey are sure paranoia will bring one of the men in.
     n: '[[w.carter-politics-of-rage-1995]], 190. Names: Hancock, Bailey, Chambliss.'
+    src:
+      c: 0387f398
+      rows:
+        - 'w.carter-politics-of-rage-1995 190: all'
     tags: [name:james-hancock, name:mel-bailey, name:robert-chambliss]
   - id: cal.1963-09.elections-1964-wallace
     when: Sept., early
@@ -15217,3 +15537,69 @@ entries:
     c: The UN Secretary-General reports the ascertainment of opinion in Sabah and Sarawak, ending his formal part in the Malaysia dispute.
     n: '[FRUS 1964–68, XXVI, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v26/d48) (as the State paper of May 9, 1964, recalls it). Names: U Thant. Check: the day.'
     tags: [name:u-thant, a:place:sarawak, a:polity:my, a:polity:id]
+  - id: cal.1963-09.soviet-union-agriculture-2
+    when: Sept.
+    date: 1963-09
+    thread: soviet-union-agriculture
+    c: 'At the Volga-Don State Farm, days after the fertilizer memorandum, Khrushchev complains to local officials that what he sees does not make him happy: "any ignoramus can work as he wants" and teach others what he does not understand.'
+    n: '[[w.taubman-khrushchev]], 607. To check: *Pravda*, Sept. 18, 1963, 1 (cited by [[w.taubman-khrushchev]], 607 n.124). Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s, ok:fields-at]
+  - id: cal.1963-09.testing-3
+    when: Sept.
+    date: 1963-09
+    place: washington
+    thread: testing
+    also: [republican-party-congress]
+    c: 'Dirksen endorses the treaty, reminding Republicans that their 1960 platform called for a test ban. By his own account he tells the President, "My mind is made up. I shall support the treaty, and I expect some castigation for my vote"; Kennedy: "Everett, have you read *The Man and the Myth*? … You do not know what castigation is."'
+    n: '[[w.beschloss-crisis-years]], 636. To check: U.S. Congress, *Memorial Addresses*, 7 (cited by [[w.beschloss-crisis-years]], 636). Names: Dirksen, Kennedy, Lasky. Check: the day.'
+    tags: [name:dirksen-everett, name:kennedy-john-f, name:lasky-victor]
+  - id: cal.1963-09.elections-1964-14
+    when: Sept., late
+    date: 1963-09
+    at: before 1963-09-21
+    thread: elections-1964
+    also: [testing]
+    c: Reporters tell Salinger that Kennedy seems to have found a powerful new issue for 1964; he replies, "Yes, you're right. We've found that peace is an issue."
+    n: '[[w.beschloss-crisis-years]], 637. To check: Halberstam, *The Best and the Brightest*, 295–97 (cited by [[w.beschloss-crisis-years]], 637). Names: Salinger, Kennedy. Check: the day.'
+    tags: [name:salinger-pierre, name:kennedy-john-f]
+  - id: cal.1963-09.soviet-union-2
+    when: Sept., late
+    date: 1963-09
+    at: before 1963-09-21
+    place: washington
+    thread: soviet-union
+    also: [britain]
+    c: Back in Washington, the President tells Ormsby-Gore over dinner that he is determined to keep the momentum of the test ban treaty and hopes to visit the Soviet Union at the first suitable moment.
+    n: '[[w.beschloss-crisis-years]], 637. To check: Brandon, 200 (cited by [[w.beschloss-crisis-years]], 637). Names: Kennedy, Ormsby-Gore. Check: the day.'
+    tags: [name:kennedy-john-f, name:ormsby-gore-david, ok:fields-time, a:place:washington, a:polity:ussr]
+  - id: cal.1963-09.vietnam-4
+    when: Sept.
+    date: 1963-09
+    thread: vietnam
+    also: [soviet-union]
+    c: Lodge, recommending selective cuts in economic aid, also suggests taking Vietnam up with Khrushchev should he attend the General Assembly; Harriman replies that there is "no current indication" he is coming to New York and doubts he would discuss it "in realistic terms," given his troubles with the Chinese.
+    n: '[[w.beschloss-crisis-years]], 654. To check: Rust, 134–39 (cited by [[w.beschloss-crisis-years]], 654). Names: Lodge, Harriman, Khrushchev. Check: the day.'
+    tags: [name:lodge-henry-cabot, name:harriman-w-averell, name:khrushchev-nikita-s, ok:fields-place, a:place:new-york-city]
+  - id: cal.1963-09.angola
+    when: Sept.
+    date: 1963-09
+    thread: angola
+    also: [portugal]
+    c: A paper, apparently the one Salazar means, is given to U.S. officials.
+    n: '[FRUS 1964–68, XII, doc. 155](https://history.state.gov/historicaldocuments/frus1964-68v12/d155) n.6. Made public: FRUS 1964–68, XII (2001). To check: Airgram A–135, Sept. 18, 1963, Central Files 1961–63, POL 19 PORT (cited by FRUS 1964–68, XII, doc. 155 n.6). Names: Salazar. Check: FRUS gives it as an apparent reference.'
+    tags: [name:salazar-antonio-de-oliveira]
+  - id: cal.1963-09-30.white-house
+    when: Sept. 30
+    date: '1963-09-30'
+    place: washington
+    thread: white-house
+    c: 'Schlesinger and Philip Kaiser meet the family on the way to lunch; Caroline curtsies, and John Jr. curtsies too. Mrs. Kennedy: "I think there is something ominous about John curtsying." John: "Mummy, I wasn''t curtsying, I was bowing."'
+    n: '[[w.schlesinger-journals]], 200. Names: Caroline Kennedy, John F. Kennedy Jr., Jacqueline Kennedy, Schlesinger, Philip M. Kaiser.'
+    tags: [name:caroline-kennedy, name:john-f-kennedy-jr, name:kennedy-jacqueline, name:schlesinger-arthur-m-jr, name:kaiser-philip-m-jr]
+  - id: cal.1963-09.elections-1964-13
+    when: Sept.
+    date: 1963-09
+    thread: elections-1964
+    c: Romney-for-President clubs, spontaneously organized, in Wisconsin and Texas, the only activity for Romney outside Michigan; Romney draws 20 to 25 percent in the Gallup listings of Republicans.
+    n: '[[w.novak-agony-of-the-g]], 227. Names: Romney. Check: the month.'
+    tags: [name:romney-george-w, state:mi, state:wi, state:tx, a:place:wisconsin, a:place:texas, a:place:michigan]

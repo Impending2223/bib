@@ -49,13 +49,30 @@ Read whole and merged, from Jan. 1, 1960, on:
 | *Prezidium TsK KPSS* | vol. I, 415-880, with notes; vol. III, from mid-1960 to the end, with notes | e5cdcb95 |
 | Brezhnev, *Rabochie i dnevnikovye zapisi* | vol. I, to 452 (1969); vol. II, 11-381 (1965-69) | 054f5bc0 |
 
-Not begun: Beschloss, *The Crisis Years* (first in the order: about 21 entries hold it behind "To check"), Taubman, Zubok, the rest of Fursenko and Naftali, and the other works of the plan's A1.
+Since then (Dec. 30): Taubman, *Khrushchev*, 1960 on (55705525d), and Beschloss, *The Crisis Years*, whole (c567fd0d3), are merged; Zubok is read and merging. Next, by the owner's word of Dec. 30: Beschloss, *Mayday*; Freedman, *Kennedy's Wars*; Kempe, *Berlin 1961*; then the rest of A1.
 
 Beschloss, for its reader (Drive 1kjNZ4GRtgsH_yXZgBcpLW0gVARKvxSm9): the text layer is very poor, read the images. PDF page = printed page plus 18 to about p. 290, plus 34 to about p. 625, plus 50 after. The notes stand at the end, by page and catchword. Seven spans were cut: 1-104, 105-210, 211-290, 291-393, 394-507, 508-602, 603-698.
 
-## A2, the Sino-Soviet split, and W4, Cuba and Latin America
+## A2, the Sino-Soviet split, and W4, Cuba and Latin America (to two new sessions, Dec. 30)
 
-Not begun. By the owner's word, edited collections, reports and histories go before raw files and transcripts. Drive ids of what was fetched: CWIHP Bulletin 16 1dC38CewDqjMwEsK8kKbz2s9hbCvliglO; Lüthi 1jhuJQrIt-v6WTbGGzBkqDeWjZFDwFrva; Yang Kuisong 1km42mVbzsd3yC7hmJflYdgF7IF2V0Cno (its OCR text 1IC8Q8yyfhi9Ps-t4CL6bc6BQpqSALUBt); W4's CIA file 1hj3RgaYJmEbkqlwRrkkW8oNfg9lCqaPc; Fursenko and Naftali 15i7_Os1UTxm4-EzLRK8JcR0Dp6R_oCXW; Taubman 1zVdw8LhfXHq7LAhG5a3z1cYWO91lP-7J; Zubok 1lSOioOI40KMV6mZBLmqWADva3c4zrfSs.
+The owner gave each batch a session of its own on Dec. 30, 2026. By the owner's word, edited collections, reports and histories go before raw files and transcripts. Nothing of either batch is read but Lüthi.
+
+| Work | Drive id | What is known of the copy |
+|---|---|---|
+| Lüthi, *The Sino-Soviet Split* (A2) | 1jhuJQrIt-v6WTbGGzBkqDeWjZFDwFrva | Read from 1960 on (printed 146-352) and merged by the third session. A digital text; PDF page = printed + 23 |
+| Yang Kuisong 杨奎松, *Mao Zedong yu Mosike de enen yuanyuan* (A2) | 1km42mVbzsd3yC7hmJflYdgF7IF2V0Cno | A scan of 91 MB with no text layer; its OCR text is on the Drive, 1IC8Q8yyfhi9Ps-t4CL6bc6BQpqSALUBt (name it in the book-check). The page offset was not worked out |
+| *CWIHP Bulletin* 16 (A2) | 1dC38CewDqjMwEsK8kKbz2s9hbCvliglO | Has a full text layer (3.6 MB of text); offset not worked out. Mostly documents: an edited collection |
+| CIA documents on the missile crisis (W4) | 1hj3RgaYJmEbkqlwRrkkW8oNfg9lCqaPc | 112 documents in one PDF, with a text layer; a raw file, so last in its batch |
+
+The Drive ids of all the others are in `notes/proposals/drive-reading-plan.tsv`, column `files_name_id_bytes`. The order is column `order`; the works added in December (11 in A2, 23 in W4) have none.
+
+What a new session can take from this one:
+
+- **Before a work**, look at its card, its book-check and `git log`: several works of both batches are "read in part" (Fursenko and Naftali, *One Hell of a Gamble*, has the book-check `fursenko-one-hell-of-a.md`; Friedman, `friedman-shadow-cold-war.md`).
+- **What now stands from the other side.** Taubman (1960 on) and Beschloss, *The Crisis Years* (whole) are merged: the Bay of Pigs, Vienna, the missile crisis, its settlement and the approaches to Castro in 1963 are told closely, with many entries on one day. A reader of a book on the missile crisis looks at the day's entries first and adds a cite or words to them. For the split, Lüthi, Wu Lengxi's *Shinian lunzhan*, Yan Mingfu and the nianpu are there.
+- **Size of a span**: a Sonnet reader takes 30 to 80 printed pages of a dense history, by itself. About 41 cents a page read, with the merging, if Sonnet's list price is $3 in and $15 out per million tokens (not checked).
+- **Assignments**: tell each reader to set no `date`, `time`, `at` or `place` the page does not give only to satisfy the checker; to give each witness a row and an edge from the book's own notes; to write out the book's short forms for its sources; and to look at C3 for the span (Jan. 1, 1960, to Jan. 19, 1970, and November 1970).
+- **Merging** takes longer than reading: a turn of about 200 entries takes 35 to 60 minutes, one at a time. Splitting long lines is done by reading, never by script; a line with `{n}` marks ends in one; an entry has `time:` or `time_range:`, not both; an entry dated to the day has no `at:`; a changed line's claim map is read again (`tools/readrun/setmap.py`). The full check after each turn found one to five small faults of these kinds. The scripts and their order: `tools/readrun/README.md`.
 
 ## Left open in what is merged
 

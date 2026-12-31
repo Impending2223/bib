@@ -1,0 +1,132 @@
+# The 1963 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1963-02.africa
+  line: ['1', '2', '3', '4', 'On a tricontinental conference, below.']
+  parts:
+  - u: ['At the third Afro-Asian People''s Solidarity conference at Moshi:', '5', '6']
+    t: [cuba, latin-america, china-polemic, soviet-union]
+    sub:
+    - ['Moshi: On the tricontinental', 'Moshi: on the tricontinental']
+  also: [africa, china, soviet-union]
+- id: cal.1963-02-06.china-leadership-3
+  line: ['1', '4', '5', '6', '7', 'Zhou Enlai and Peng Zhen speak (below).']
+  parts:
+  - u: ['2']
+    s: [0]
+    t: [china-zhou, china-agriculture, china-economy]
+    sub:
+    - ['Feb. 8 he makes the main speech', 'Feb. 8 Zhou Enlai makes the main speech at the Politburo, Secretariat and regional secretaries'' meeting']
+  - u: ['3']
+    t: [china-four-cleanups]
+    sub:
+    - ['Peng Zhen attends; Feb. 8 he speaks', 'Peng Zhen attends the meeting Liu Shaoqi calls of the Politburo, Secretariat and regional secretaries; Feb. 8 he speaks']
+  also: []
+- id: cal.1963-05-08.middle-east
+  line: ['6', '7', '8', 'On Birmingham and civil rights, below.']
+  parts:
+  - u: ['Kennedy, at his press conference, on civil rights:', '2', '3', '4', '5']
+    t: [alabama-birmingham, civil-rights-the-executive]
+    sub:
+    - ['rights: On Birmingham', 'rights: on Birmingham']
+  also: [press]
+- id: cal.1963-05-22.vietnam-force-levels
+  line: ['1', '2', '3', 'On civil rights and the test ban, below.']
+  parts:
+  - u: ['At his news conference Kennedy, on civil rights:', '4', '5', '6']
+    t: [civil-rights-bill]
+    sub:
+    - ['rights: On civil rights: "we', 'rights: "we']
+  - u: ['At his news conference Kennedy, on the test ban:', '7', '8']
+    mv: ['Check: the "genie"']
+    t: [testing]
+    sub:
+    - ['ban: On the test ban: the Soviet', 'ban: the Soviet']
+  order: false
+  also: []
+- id: cal.1963-08-01.civil-rights-the-executive
+  line: ['1', 'On the Alliance for Progress and China''s nuclear program, below.']
+  parts:
+  - u: ['At his news conference Kennedy, on the Alliance for Progress:', '2', '3', '4']
+    t: [latin-america]
+    sub:
+    - ['Progress: On the Alliance for Progress: there', 'Progress: there']
+  - u: ['At his news conference Kennedy, on China''s nuclear program:', '5', '6']
+    t: [china-nuclear-diplomacy]
+    sub:
+    - ['program: On China''s nuclear program: a', 'program: a']
+  order: false
+  also: [civil-rights-bill]
+- id: cal.1963-09-27.china-leadership
+  line: ['1', '9', '3', '5', 'Mao speaks on the world situation and on revisionism at home (below).']
+  parts:
+  - u: ['2', '7', '8']
+    mv: ['Check: the article']
+    t: [china-mao-foreign, soviet-union]
+    sub:
+    - ['All feared the situation', 'Mao, at the Work Conference''s last plenary: all feared the situation']
+  - u: ['4']
+    t: [china-mao, china-propaganda, china-four-cleanups]
+    sub:
+    - ['Mao: the ten points', 'Mao, at the Work Conference''s last plenary: the ten points']
+  order: false
+  also: [china-foreign]
+- id: cal.1963-10-09.trade
+  line: ['1', '2', '3', '4', '11', 'On weapons in space and on Goldwater, below.']
+  parts:
+  - u: ['At his press conference of Oct. 9 Kennedy, on weapons in space:', '5', '6', '7', '8']
+    t: [space, testing]
+    sub:
+    - ['space: On the reported agreement', 'space: on the reported agreement']
+  - u: ['At his press conference of Oct. 9 Kennedy, on Goldwater:', '9', '10']
+    t: [elections-1964, goldwater]
+    sub:
+    - ['Goldwater: Asked', 'Goldwater: asked']
+  order: false
+  also: [vietnam, grains]
+leave:
+  cal.1963-01-05.china-leadership: 'not split: one item of business'
+  cal.1963-01-18.china-leadership-8: 'not split: one speech'
+  cal.1963-01-23.china-leadership-3: 'not split: one item of business'
+  cal.1963-02.china-leadership-2: 'not split: one item of business'
+  cal.1963-02-02.china-leadership-8: 'not split: one conference, its speakers a line each'
+  cal.1963-02-11.china-leadership: 'not split: one conference, its items a line each'
+  cal.1963-02-11.china-leadership-10: 'not a sitting: one talk'
+  cal.1963-03-08.vietnam-hanoi: 'not a sitting: one decision'
+  cal.1963-03-30.china-leadership: 'not split: one item of business'
+  cal.1963-04-13.china-leadership: 'not split: one sitting, its items a line each'
+  cal.1963-04-13.china-leadership-12: 'not split: one hearing, one official''s points'
+  cal.1963-05-05.china-leadership-5: 'not split: one item of business'
+  cal.1963-05-18.china-leadership-3: 'not split: one speech'
+  cal.1963-05-29.china-leadership: 'not split: one talk, the other matter a line'
+  cal.1963-06-07.china-leadership-9: 'not split: one speech'
+  cal.1963-06-07.soviet-union-leadership: 'not split: parts already tell its items'
+  cal.1963-06-30.china-leadership-2: 'not split: one item of business'
+  cal.1963-07-06.china-leadership-2: 'not split: one speech'
+  cal.1963-07-08.china-leadership: 'not split: one report, its points a line each'
+  cal.1963-07-08.china-leadership-3: 'not split: one speech'
+  cal.1963-07-10.china-leadership-3: 'not split: one speech'
+  cal.1963-07-20.china-leadership-3: 'not split: one item of business'
+  cal.1963-07-25.china-leadership: 'not split: one sitting, its items a line each'
+  cal.1963-09-06.china-leadership: 'not split: one opening, its agenda'
+  cal.1963-09-09.cyprus: 'not split: one item of business'
+  cal.1963-09-14.china-organization: 'not split: one list of appointments'
+  cal.1963-09-18.china-leadership-5: 'not split: one speech'
+  cal.1963-09-19.china-leadership: 'not split: one speech'
+  cal.1963-09-28.indonesia: 'not a sitting: one paper''s printing'
+  cal.1963-10-02.china-liu: 'not split: one reception'
+  cal.1963-10-02.cuba: 'not split: one speech'
+  cal.1963-10-02.vietnam-hanoi: 'not split: one meeting, its communique'
+  cal.1963-10-03.china-foreign-34: 'not split: one founding meeting'
+  cal.1963-10-03.china-foreign-6: 'not split: one reception'
+  cal.1963-10-03.china-united-front: 'not split: one reception, one speech'
+  cal.1963-10-06.china-economy: 'not a sitting: one newspaper report'
+  cal.1963-10-29.civil-rights-bill: 'not split: parts already tell its items'
+  cal.1963-10-31.elections-1964: 'not split: one question'
+  cal.1963-11-12.elections-1964: 'not split: one item of business'
+  cal.1963-11-14.vietnam-force-levels: 'not split: parts already tell its items'
+  cal.1963-11-15.china-leadership-2: 'not split: one speech'
+  cal.1963-12-14.china-leadership-3: 'not split: one speech'
+  cal.1963-12-18.economy: 'not split: parts already tell its items'
+  cal.1963-12-18.indonesia: 'not a sitting: one statement'
+  cal.1963-12-20.china-leadership-2: 'not split: one press conference, its points a line each'
+  cal.1963-12-31.china-leadership-4: 'not split: parts already tell its speeches'
