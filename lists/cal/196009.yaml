@@ -25294,7 +25294,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139; [[w.leogrande-back-channel-to-cuba]], 37. Names: Khrushchev, Castro.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139; [[w.beschloss-mayday]], 338; [[w.leogrande-back-channel-to-cuba]], 37. Names: Khrushchev, Castro.'
     src:
       c: c3cd78c8
       rows:
@@ -25304,41 +25304,8 @@ entries:
         - 'w.beschloss-crisis-years 98: 3, 4, 2'
         - 'w.zubok-failed-empire 139: 3'
         - 'w.leogrande-back-channel-to-cuba 37: 5'
+        - 'w.beschloss-mayday 338: 3'
     tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, a:place:harlem]
-    conflict:
-      - field: n
-        ours: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139; [[w.leogrande-back-channel-to-cuba]], 37. Names: Khrushchev, Castro.'
-        theirs: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139; [[w.beschloss-mayday]], 338. Names: Khrushchev, Castro.'
-        base: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139. Names: Khrushchev, Castro.'
-        from: git merge lists/cal/196009.yaml
-      - field: src
-        ours:
-          c: c3cd78c8
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1079: ?'
-            - 'w.taubman-khrushchev 533: 3, 4'
-            - 'w.taubman-khrushchev 475: 2'
-            - 'w.beschloss-crisis-years 98: 3, 4, 2'
-            - 'w.zubok-failed-empire 139: 3'
-            - 'w.leogrande-back-channel-to-cuba 37: 5'
-        theirs:
-          c: 0f683e44
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1079: ?'
-            - 'w.taubman-khrushchev 533: 3, 4'
-            - 'w.taubman-khrushchev 475: 2'
-            - 'w.beschloss-crisis-years 98: 3, 4, 2'
-            - 'w.zubok-failed-empire 139: 3'
-            - 'w.beschloss-mayday 338: 3'
-        base:
-          c: 0f683e44
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1079: ?'
-            - 'w.taubman-khrushchev 533: 3, 4'
-            - 'w.taubman-khrushchev 475: 2'
-            - 'w.beschloss-crisis-years 98: 3, 4, 2'
-            - 'w.zubok-failed-empire 139: 3'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-20.elections-1960-nixon
     when: Sept. 20
     date: '1960-09-20'
@@ -30462,29 +30429,8 @@ entries:
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1078: 1'
         - 'w.taubman-khrushchev 479: 2'
-        - 'w.taubman-khrushchev plates after 588: ?'
+        - 'w.taubman-khrushchev plates after 588: 1'
     tags: [name:khrushchev-nikita-s, name:nasser-gamal-abdel, polity:ussr, name:heikal-mohamed-hasanayn, a:place:new-york-city]
-    conflict:
-      - field: src
-        ours:
-          c: bfba4306
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1078: 1'
-            - 'w.taubman-khrushchev 479: 2'
-            - 'w.taubman-khrushchev plates after 588: ?'
-        theirs:
-          c: bfba4306
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1078: ?'
-            - 'w.taubman-khrushchev 479: 2'
-            - 'w.taubman-khrushchev plates after 588: 1'
-        base:
-          c: bfba4306
-          rows:
-            - 'w.prezidium-tsk-kpss-1954 I, 1078: ?'
-            - 'w.taubman-khrushchev 479: 2'
-            - 'w.taubman-khrushchev plates after 588: ?'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-24.soviet-union-un-6
     when: Sept. 24
     date: '1960-09-24'
@@ -31073,45 +31019,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
         - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
         - 'w.gellman-campaign-of-the-century 206: 6'
-        - 'w.taubman-khrushchev 475: 1, 2, 3, 4, 5, 6'
+        - 'w.taubman-khrushchev 475: 1'
         - 'via w.gellman-campaign-of-the-century 206 n.59a: 2, 6'
     tags: [name:hammarskjold-dag, name:khrushchev-nikita-s, name:castro-fidel, name:burke-arleigh-a, name:eisenhower-dwight-d, a:polity:cu, a:polity:us, a:place:guantanamo, a:polity:zr]
-    conflict:
-      - field: src
-        ours:
-          c: 19a52aa1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'w.taubman-khrushchev 475: 1, 2, 3, 4, 5, 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59a: 2, 6'
-        theirs:
-          c: 19a52aa1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59: 6'
-            - 'w.taubman-khrushchev 475: 1'
-        base:
-          c: 19a52aa1
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d189: 1, 2'
-            - 'w.fursenko-one-hell-of-a 61: 2'
-            - 'w.fursenko-khrushchevs-cold-war 318: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d581: 2, 3'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1634: 1, 4, 5'
-            - 'w.gellman-campaign-of-the-century 206: 6'
-            - 'via w.gellman-campaign-of-the-century 206 n.59: 6'
-            - 'w.taubman-khrushchev 475: 1, 2, 3, 4, 5, 6'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-26.congo-lumumba
     when: Sept. 26
     date: '1960-09-26'
@@ -32781,7 +32691,7 @@ entries:
         - 'w.ambrose-nixon-1987 572: 3, 4'
         - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
         - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-        - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
+        - 'w.beschloss-crisis-years 31: 2, 7'
         - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
         - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
     gloss:
@@ -32789,34 +32699,6 @@ entries:
       text:
         - 'Ambrose (1987): not a debate but a press conference, each candidate giving answers already given a hundred times; the two did not differ on how to stop Communist expansion ([[w.ambrose-nixon-1987]], 572).'
     tags: [name:kennedy-john-f, a:place:west-virginia, a:place:new-york-city, a:polity:ussr, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
-            - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
-        theirs:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 199 n.24: 7, 10, 13'
-            - 'w.beschloss-crisis-years 31: 2, 7'
-        base:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 199 n.24: 7, 10, 13'
-            - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-26.elections-1960-debates-10
     when: Sept. 26
     date: '1960-09-26'
@@ -36320,32 +36202,8 @@ entries:
         - 'w.macmillan-pointing-the-way-1959 275–79: ?'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p2/d169: 1, 2'
         - 'w.ddf-1960 II, no. 157, 444 n.2: 1, 2'
+        - 'w.beschloss-mayday 338: 1'
     tags: [name:nkrumah-kwame, name:nehru-jawaharlal, name:nasser-gamal-abdel, name:sukarno, name:tito-josip-broz, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
-    conflict:
-      - field: src
-        ours:
-          c: 2a67872a
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d197: 1'
-            - 'w.macmillan-pointing-the-way-1959 275–79: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p2/d169: 1, 2'
-            - 'w.ddf-1960 II, no. 157, 444 n.2: 1, 2'
-        theirs:
-          c: 2a67872a
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d197: 1'
-            - 'w.macmillan-pointing-the-way-1959 275–79: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p2/d169: 1, 2'
-            - 'w.ddf-1960 II, no. 157, 444 n.2: ?'
-            - 'w.beschloss-mayday 338: 1'
-        base:
-          c: 2a67872a
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d197: 1'
-            - 'w.macmillan-pointing-the-way-1959 275–79: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p2/d169: 1, 2'
-            - 'w.ddf-1960 II, no. 157, 444 n.2: ?'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-29.cuba
     when: Sept. 29
     date: '1960-09-29'

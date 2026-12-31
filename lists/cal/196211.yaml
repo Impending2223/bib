@@ -13244,35 +13244,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
         - 'w.chen-yi-nianpu 942: ?'
-        - 'w.luthi-sino-soviet-split 224: ?'
+        - 'w.luthi-sino-soviet-split 224: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+in, a:polity:in, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: 83a2bd3a
-          rows:
-            - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
-            - 'w.zhou-enlai-waijiao-huodong 341: 1'
-            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
-            - 'w.chen-yi-nianpu 942: ?'
-            - 'w.luthi-sino-soviet-split 224: ?'
-        theirs:
-          c: 83a2bd3a
-          rows:
-            - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
-            - 'w.zhou-enlai-waijiao-huodong 341: 1'
-            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
-            - 'w.chen-yi-nianpu 942: ?'
-            - 'w.luthi-sino-soviet-split 224: 1'
-        base:
-          c: 83a2bd3a
-          rows:
-            - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
-            - 'w.zhou-enlai-waijiao-huodong 341: 1'
-            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
-            - 'w.chen-yi-nianpu 942: ?'
-            - 'w.luthi-sino-soviet-split 224: ?'
-        from: git merge lists/cal/196211.yaml
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
