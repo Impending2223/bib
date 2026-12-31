@@ -8586,3 +8586,7 @@ Points to settle:
 
 - XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
 - XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
+
+## From the reader of Freedman, *Kennedy's Wars* (the third session, Dec. 31, 2026)
+
+- FRUS 1961–63, XXII, docs. 87–122: Taiwan in 1962 (the return to the mainland, Kennedy and Chiang). Not read whole; worth a reader's job.

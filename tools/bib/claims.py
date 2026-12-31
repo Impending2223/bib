@@ -116,6 +116,13 @@ def chash(c):
     return hashlib.sha1((c or "").encode("utf-8")).hexdigest()[:8]
 
 
+def current(src, c):
+    """Whether a claim map was made for the line `c`. A hash of digits alone, written without quotation marks, is read by
+    YAML as a number (12345678; 01234567 as an octal): it is taken as the text it was."""
+    h, k = src.get("c"), chash(c)
+    return h == k or (isinstance(h, int) and k.isdigit() and h in (int(k), int(k, 8) if k[0] == "0" and not set(k) & set("89") else -1))
+
+
 UNIT_NEXT = re.compile(r"[A-Z0-9\[*\"“'(]")       # what starts a unit after ". " (and after a closing quotation:
 UNIT_NEXT_Q = re.compile(r"[A-Z0-9\[*\"“(]")      # the same less the apostrophe)
 
@@ -742,7 +749,7 @@ def part(series, entries):
             if not isinstance(src, dict) or not isinstance(src.get("rows"), list) or set(src) - {"c", "rows"}:
                 errors.append((e["id"], "src: {c, rows} (tools/bib/claims.py)"))
                 continue
-            if src.get("c") != chash(e.get("c")):
+            if not current(src, e.get("c")):
                 counts["stale"] += 1
             if untied(e):
                 counts["untied"] += 1
