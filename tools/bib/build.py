@@ -16,7 +16,7 @@ import os
 import re
 
 from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, readmarks, specials, statefin, store, vispage
-from . import chron, dayorder
+from . import chron, dayorder, documents
 from . import permalink
 from . import conventions
 from . import oilworld
@@ -493,8 +493,11 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         parts.append(f'<span class="n">{text_html(e["polls_close"], "n")}</span>')
     n = e.get("n")
 
+    docs_done, arch_done = set(), set()      # the documents and archives the entry has cited (documents.py, STYLE 3, 7)
+
     def note_html(t):                   # "De Gaulle" where a citation opens its sentence (citeform.py, STYLE 6)
-        h = text_html(t, "n")
+        t = documents.named(series, e, t, arch_done)
+        h = documents.one_stop(text_html(t, "n"))
         if lst.kind != "calendar":
             return h
         from . import citeform
@@ -519,7 +522,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         if lst.kind == "calendar":      # a Chinese paper's item or the paper cited again: the short form (zhcite.py)
             from . import zhcite
             bare = zhcite.page_form(series, e, bare, zh_done)
-        joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
+        joined = works.with_first_cites(series, e, documents.cited(series, e, bare, docs_done))    # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, note_html)
         n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
@@ -533,7 +536,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         n = zhcite.page_form(series, e, n, zh_done)
     if n and lst.kind == "calendar":    # a work's first citation in full (tools/bib/works.py, FIRST CITE)
         from . import works
-        n = works.with_first_cites(series, e, works.ordered(series, n) if fns or is_thread else n)   # (citeform.block)
+        n = works.ordered(series, n) if fns or is_thread else n                                      # (citeform.block)
+        n = works.with_first_cites(series, e, n if is_thread else documents.cited(series, e, n, docs_done))
     if is_thread:                       # the dates by year, and across the divide (tools/bib/calsplit.py)
         dates = calsplit.thread_dates_html(lst, slug, index_members(lst).get(slug, []), esc)   # its own (STYLE 15)
         if dates:

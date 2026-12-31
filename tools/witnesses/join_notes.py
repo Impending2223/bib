@@ -3,7 +3,11 @@ rules/owner-words/2026-12.md, "the Nixon book runs": "their read and cited pages
 pages, and their witnesses/ultimate sources identified, named, and put behind a "To check:""). The book's notes must
 be in the registry already (sources/witnesses/by-work/<card>.yaml: page and note to witness); this finds which note
 each part of an entry's line rests on, and writes the `via <card> PAGE n.NOTE` rows of its claim map, from which the
-build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). No reader is needed.
+build prints "To check: ... (cited by ...)" (tools/bib/footnotes.py, STYLE 7). Its rows are a DRAFT:
+a reader checks each against the page and the note before any is written (--write), for the ties it made of itself in the
+Nixon books were wrong in an eighth to two thirds of the entries readers then checked (Dec. 30, 2026). Two causes: a note
+that closes a paragraph with five or six records gives them all to every sentence; in a scan that lost its note marks the
+tie falls on the next note.
 
     pdftotext COPY.pdf COPY.txt                                   (the copy stays in the scratchpad)
     python3 -I tools/witnesses/join_notes.py CARD COPY.txt --less 22,170:30 [--write] [--left FILE] [--show N]
