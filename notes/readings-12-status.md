@@ -4,11 +4,11 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-Set up; nothing read yet. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: merge `origin/main` if it has moved, then work 1.
+Set up; nothing read yet. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: work 1.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
-**Hold on merging** (the queue session, Dec. 30, on a plan it says the owner approved): readers start at 5:10 p.m., but nothing they read is merged until the queue session says the new patch check is on `main`. It refuses an entry whose older sources are tied to no sentence. At that word, merge `origin/main`, run the new `./bib patch-check` on each waiting patch, then merge. The brief and C25 now say it, so the assignment need not: in an entry of several sentences, name the sentence for every source, the older ones included. Schoultz waits for the merging of LeoGrande. If the hold outlasts the reading of LeoGrande, start Schoultz in LeoGrande's own tree, so that its readers see those entries; the owner's order stands.
+**Hold on every merge** (the queue session, Dec. 30, about 4:20 p.m.): no branch is merged into this one, `main` included, and no reading is merged, until the queue session writes again. Git's line merges have mixed fields between rows of `sources/witnesses/*.yaml`; a driver that merges them row by row is on its way to `main`. Readers start at 5:10 p.m. from this branch as it stands, without the merge the resume task names. At the word: merge `origin/main`, run `./bib setup` once, look at the witness rows this branch's own merges of Dec. 30 brought, run the new `./bib patch-check` on each waiting patch (it refuses a new source tied to no sentence: `src: {id, row, on}`, `notes/guide/changing.md`), then merge the reading. Schoultz waits for the merging of LeoGrande; if the hold outlasts the reading of LeoGrande, start Schoultz in LeoGrande's own tree, so that its readers see those entries.
 
 ## The first three copies
 
