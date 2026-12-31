@@ -4,7 +4,7 @@ The works and their order: `notes/reading-orders-2026-12-30.md`. The session's t
 
 ## State, Dec. 30, 2026, before 5 p.m. Pacific
 
-At 6:10 p.m.: LeoGrande and Kornbluh, 28-97, read by two readers, not merged (`notes/readings-12-waiting/`); 98-125 and the listed pages being read (leograndec). Schoultz begun in a tree of its own that holds those two patches as its base: a, 106-141; b, 142-169; then c, 170-212; d, 213-240; e, 241-259 and the listed pages. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: work 1.
+At 6:10 p.m.: LeoGrande and Kornbluh, read whole for the span by three readers (a, b, c), not merged (`notes/readings-12-waiting/`). Schoultz begun in a tree of its own that holds those three patches as its base: a, 106-141; b, 142-169; then c, 170-212; d, 213-240; e, 241-259 and the listed pages. The Drive answers, by the connector and by download. The weekday pause (6:50 a.m. Pacific) and resume (5:10 p.m.) are set as scheduled tasks. `origin/main` of 3 p.m. is merged in (Taubman, Beschloss, Zubok; the new C16 and C27). First: work 1.
 
 One work is read at a time, cut into spans, one Sonnet reader a span, in one tree they share; the next work's readers start when the last one's patches are merged, where the two books tell the same days.
 
