@@ -14810,7 +14810,7 @@ entries:
     thread: cuba
     also: [cuba-bay-of-pigs]
     c: 'Castro, in a speech, expands the terms of the prisoner exchange: no Red Cross or other intermediary; prisoners delivered as the tractors arrive, the least important first; equipment perfect, with parts; Artime exchanged apart, for Francisco Molina, facing trial for murder in the United States.'
-    n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (n.1: Battle''s memorandum to Goodwin, May 20, with extracts of the May 17 and 19 speeches). Made public: FRUS 1961–63, X (1997). Check: the place. Names: Castro, Artime, Molina.'
+    n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (n.1: Battle''s memorandum to Goodwin, May 20, with extracts of the May 17 and 19 speeches). [[w.leogrande-back-channel-to-cuba]], 48. Made public: FRUS 1961–63, X (1997). Check: the place. Names: Castro, Artime, Molina.'
     tags: [name:castro-fidel, name:artime-manuel, name:battle-lucius-d, name:goodwin-richard-n, name:francisco-molina, a:polity:us]
   - id: cal.1961-05-19.space-4
     when: May 19
@@ -15313,6 +15313,12 @@ entries:
     c: 'Press reports: Mrs. Roosevelt, Milton Eisenhower and Reuther have cabled Castro that they will raise private funds for 500 agricultural tractors, not as ransom but out of common humanity.'
     n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (5:38 p.m.). Made public: FRUS 1961–63, X (1997). See [[cal.1961-05.cuba]]. Check: the day of the cable. Names: Eleanor Roosevelt, Milton Eisenhower, Reuther, Castro.'
     tags: [name:roosevelt-eleanor, name:eisenhower-milton-s, name:reuther-walter, name:castro-fidel, ok:fields-time]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (5:38 p.m.). Made public: FRUS 1961–63, X (1997). See [[cal.1961-05.cuba]]. Check: the day of the cable. Names: Eleanor Roosevelt, Milton Eisenhower, Reuther, Castro.'
+        theirs: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, 5:38 p.m.). [[w.leogrande-back-channel-to-cuba]], 48. Made public: FRUS 1961–63, X (1997). See [[cal.1961-05.cuba]]. Check: the day of the cable. Names: Eleanor Roosevelt, Milton Eisenhower, Reuther, Castro.'
+        base: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, 5:38 p.m.). Made public: FRUS 1961–63, X (1997). See [[cal.1961-05.cuba]]. Check: the day of the cable. Names: Eleanor Roosevelt, Milton Eisenhower, Reuther, Castro.'
+        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-20.cuba-3
     when: May 20
     date: '1961-05-20'
@@ -16933,6 +16939,14 @@ entries:
     c: The British are anxious to ask Diem what help they might give.
     n: '[FRUS 1961–63, I, doc. 70](https://history.state.gov/historicaldocuments/frus1961-63v01/d70) (n.2: Department telegram 1429, May 22, as the footnote reports it). Made public: FRUS 1961–63, I (1988). To check: Department of State telegram 1429 to Saigon, May 22, 1961, cited by FRUS 1961–63, I, doc. 70 n.2. Names: Diệm. Check: the day.'
     tags: [name:ngo-dinh-diem, a:polity:uk]
+  - id: cal.1961-05-22.cuba
+    when: May 22
+    date: '1961-05-22'
+    place: washington
+    thread: cuba
+    c: The new Tractors-for-Freedom Committee, Kennedy's choice of Eleanor Roosevelt, Walter Reuther, Milton Eisenhower and Joseph Dodge, meets the prisoners' delegation at the Statler Hilton in Washington, which brings the demand for 500 Caterpillar D-8 tractors or their like and five years of spare parts.
+    n: '[[w.leogrande-back-channel-to-cuba]], 48. Check: the calendar gives Romney, who declined, not Dodge, as the fourth asked. Names: Kennedy, Roosevelt, Reuther, Eisenhower, Dodge.'
+    tags: [name:kennedy-john-f, name:roosevelt-eleanor, name:reuther-walter, name:eisenhower-milton-s, name:dodge-joseph-m, a:place:washington, a:polity:cu]
   - id: cal.1961-05-23.electoral-college
     when: May 23–25
     date: '1961-05-23'
@@ -22575,17 +22589,25 @@ entries:
     date: 1961-05
     thread: cuba
     also: [robert-kennedy, republican-party]
-    c: 'A month after the invasion Castro offers the prisoners for an "indemnity" of five hundred bulldozers.{1} The President asks Mrs. Roosevelt, Walter Reuther, Milton Eisenhower and George Romney to head a committee to raise the money; Romney declines. Most Republican leaders against: Goldwater, "surrender to blackmail"; Nixon, "Human lives are not something to be bartered."{2} By State''s circular, the offer, May 17, takes about 1,200 prisoners for 500 bulldozers.{3} The committee, gagging at an indemnity, prefers "exchange", and Castro gags at that. Castro names D-8 Super Caterpillars, better suited to airfields and missile bases than to farms; the committee offers farm tractors, and he settles for their dollar value, $28 million. Milton Eisenhower, who accepted with "an odd sense of foreboding", writes the President bitterly and threatens to resign; the committee expires at the end of June in recriminations. Castro to the prisoners: the Americans "are not going to give you those tractors"; Mrs. Roosevelt "a silly old lady", Reuther "a labor baron."{4} Around then Kennedy tells O''Donnell he lay awake over "those guys in prison down in Cuba." The panel, Tractors for Freedom, is denounced for paying ransom.{5}'
+    c: 'A month after the invasion Castro offers the prisoners for an "indemnity" of five hundred bulldozers.{1} The President asks Mrs. Roosevelt, Walter Reuther, Milton Eisenhower and George Romney to head a committee to raise the money; Romney declines. Most Republican leaders against: Goldwater, "surrender to blackmail"; Nixon, "Human lives are not something to be bartered."{2} By State''s circular, the offer, May 17, takes about 1,200 prisoners for 500 bulldozers.{3} The committee, gagging at an indemnity, prefers "exchange", and Castro gags at that. Castro names D-8 Super Caterpillars, better suited to airfields and missile bases than to farms; the committee offers farm tractors, and he settles for their dollar value, $28 million. Milton Eisenhower, who accepted with "an odd sense of foreboding", writes the President bitterly and threatens to resign; the committee expires at the end of June in recriminations. Castro to the prisoners: the Americans "are not going to give you those tractors"; Mrs. Roosevelt "a silly old lady", Reuther "a labor baron."{4} Around then Kennedy tells O''Donnell he lay awake over "those guys in prison down in Cuba." The panel, Tractors for Freedom, is denounced for paying ransom.{5} On May 17 Castro tells small farmers he is ready to deal with officials, congressmen or private citizens and to send ten prisoners to the United States to open talks: "Ahora, el señor Kennedy tiene la palabra."{6} Milton Eisenhower''s letter, "the bitterest letter I ever wrote," as he later calls it, holds that the public "should have been told from the first, and should even now be told that the foreign policy decision was governmental."{7}'
     n: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469. Check: Guthman dates Castro''s offer May 17, 1961 (128). To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon. Check: the days of the offer, the committee and the statements.'
     src:
-      c: f6501dcd
+      c: 94f99f10
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 468–69: 1, 2'
         - 'w.guthman-we-band-of-brothers 128: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d224: 3'
         - 'w.schlesinger-robert-kennedy-and-his 469: 4'
         - 'w.beschloss-crisis-years 427: 5'
-    tags: [name:castro-fidel, name:kennedy-john-f, name:roosevelt-eleanor, name:reuther-walter, name:eisenhower-milton-s, name:romney-george-w, name:goldwater-barry-m, name:nixon-richard-m, a:polity:cu]
+        - 'w.leogrande-back-channel-to-cuba 48: 1, 2, 3, 4, 5, 6'
+        - 'w.leogrande-back-channel-to-cuba 50: 7'
+    tags: [name:castro-fidel, name:kennedy-john-f, name:roosevelt-eleanor, name:reuther-walter, name:eisenhower-milton-s, name:romney-george-w, name:goldwater-barry-m, name:nixon-richard-m, a:polity:cu, a:polity:us]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469. Check: Guthman dates Castro''s offer May 17, 1961 (128). To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon. Check: the days of the offer, the committee and the statements.'
+        theirs: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, May 20). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469; [[w.leogrande-back-channel-to-cuba]], 48; [[w.leogrande-back-channel-to-cuba]], 50. Check: Guthman dates Castro''s offer May 17, 1961 (128). Check: the date. To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4); Eisenhower, *The Wine Is Bitter*, 287, 290 (cited by [[w.leogrande-back-channel-to-cuba]], 50). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon, Eisenhower. Check: the days of the offer, the committee and the statements.'
+        base: '[FRUS 1961–63, X, doc. 224](https://history.state.gov/historicaldocuments/frus1961-63v10/d224) (circular telegram 1840, May 20). [[w.schlesinger-robert-kennedy-and-his]], 468–69; [[w.guthman-we-band-of-brothers]], 128 (Castro''s offer, May 17; the committee at the President''s request; not Romney or the Republicans); [[w.beschloss-crisis-years]], 427; [[w.schlesinger-robert-kennedy-and-his]], 469. Check: Guthman dates Castro''s offer May 17, 1961 (128). To check: [[w.eisenhower-wine-is-bitter]], chs. 15–16; [[w.johnson-bay-of-pigs]], bk. 4, ch. 3 (cited by [[w.schlesinger-robert-kennedy-and-his]], 469 n.4). See [[cal.1961-04-15.cuba]]. Names: Castro, Kennedy, Eleanor Roosevelt, Reuther, Milton Eisenhower, Romney, Goldwater, Nixon. Check: the days of the offer, the committee and the statements.'
+        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05.crime-and-hijacking
     when: May
     date: 1961-05
@@ -23911,7 +23933,7 @@ entries:
     date: 1961-05
     thread: cuba
     c: 'Castro, to Szulc, who sees much of him on a visit with the tractors committee: despite the Bay of Pigs, Kennedy the only American politician he could deal with for better relations.'
-    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d278) (Szulc''s notes of Nov. 9, recalling May). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Castro, Szulc, Kennedy. Check: the tractors committee; the notes say only "in Cuba in May with Tractors."'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d278) (Szulc''s notes of Nov. 9, recalling May). [[w.leogrande-back-channel-to-cuba]], 49–50. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Castro, Szulc, Kennedy. Check: the tractors committee; the notes say only "in Cuba in May with Tractors."'
     tags: [name:castro-fidel, name:szulc-tad, name:kennedy-john-f, ok:fields-place, a:place:bay-of-pigs]
   - id: cal.1961-05.cuba-bay-of-pigs-7
     when: May

@@ -22764,7 +22764,7 @@ entries:
     thread: cuba
     also: [soviet-union-un]
     c: Castro comes to New York for the United Nations session, his antics competing with the campaign for headlines; he publicly embraces Khrushchev.
-    n: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407. Names: Castro, Khrushchev.'
+    n: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407; [[w.leogrande-back-channel-to-cuba]], 37. Names: Castro, Khrushchev.'
     src:
       c: 1ae223c1
       rows:
@@ -22772,6 +22772,30 @@ entries:
         - 'w.black-richard-m-nixon 407: all'
         - 'via w.ambrose-nixon-1987 571 n.46: all'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, a:place:new-york-city]
+    conflict:
+      - field: src
+        ours:
+          c: 1ae223c1
+          rows:
+            - 'w.ambrose-nixon-1987 570: all'
+            - 'w.black-richard-m-nixon 407: all'
+            - 'via w.ambrose-nixon-1987 571 n.46: all'
+        theirs:
+          c: 1ae223c1
+          rows:
+            - 'w.ambrose-nixon-1987 570: all'
+            - 'w.black-richard-m-nixon 407: all'
+            - 'via w.ambrose-nixon-1987 571 n.46: all'
+            - 'via w.black-richard-m-nixon 408 n.35: A'
+            - 'w.leogrande-back-channel-to-cuba 37: all'
+        base:
+          c: 1ae223c1
+          rows:
+            - 'w.ambrose-nixon-1987 570: all'
+            - 'w.black-richard-m-nixon 407: all'
+            - 'via w.ambrose-nixon-1987 571 n.46: all'
+            - 'via w.black-richard-m-nixon 408 n.35: A'
+        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-18.elections-1960
     when: Sept. 18
     date: '1960-09-18'
@@ -25260,19 +25284,20 @@ entries:
     place: new-york-city
     thread: cuba
     also: [soviet-union-un]
-    c: Khrushchev meets Fidel Castro at the Hotel Theresa in Harlem, where the Cuban delegation lodges;{3} their views on the international situation and the coming Assembly coincide.{4} He goes without telling police or security, to prove he may move freely about the city, and embraces Castro in a crowded hallway.{2}
+    c: Khrushchev meets Fidel Castro at the Hotel Theresa in Harlem, where the Cuban delegation lodges;{3} their views on the international situation and the coming Assembly coincide.{4} He goes without telling police or security, to prove he may move freely about the city, and embraces Castro in a crowded hallway.{2} A photograph of Castro's bear hug of Khrushchev runs in major American papers.{5}
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139. Names: Khrushchev, Castro.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1079 (the editors, citing *Pravda*, Sept. 21); [[w.taubman-khrushchev]], 533; [[w.taubman-khrushchev]], 475; [[w.beschloss-crisis-years]], 98; [[w.zubok-failed-empire]], 139; [[w.leogrande-back-channel-to-cuba]], 37. Names: Khrushchev, Castro.'
     src:
-      c: 0f683e44
+      c: c3cd78c8
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1079: ?'
         - 'w.taubman-khrushchev 533: 3, 4'
         - 'w.taubman-khrushchev 475: 2'
         - 'w.beschloss-crisis-years 98: 3, 4, 2'
         - 'w.zubok-failed-empire 139: 3'
+        - 'w.leogrande-back-channel-to-cuba 37: 5'
     tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, a:place:harlem]
   - id: cal.1960-09-20.elections-1960-nixon
     when: Sept. 20
@@ -34153,7 +34178,7 @@ entries:
       - havana
     thread: cuba
     c: 'Mann answers Bonsal''s Aug. 2 letter: it is out of date. No improvement in relations with Castro can be hoped for until he cuts Sino-Soviet influence and stops exporting his revolution, and the prospects are "very dim, if not non-existent". Nor is a settlement of the expropriations likely: best to wait for a successor regime and try to recover the industrial properties and part of the sugar and cattle lands. He sees no point in proposing a compensation fund from import or export taxes: Cuba would not agree, and it would give the expropriations a certain finality; the question can be worked out later.'
-    n: '[FRUS 1958–60, VI, doc. 582](https://history.state.gov/historicaldocuments/frus1958-60v06/d582) (Mann to Bonsal, Washington; Secret; drafted by Mann) (Bonsal''s reply of Oct. 4, n.3). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-08-02.cuba]]. Names: Mann, Bonsal, Castro.'
+    n: '[FRUS 1958–60, VI, doc. 582](https://history.state.gov/historicaldocuments/frus1958-60v06/d582) (Mann to Bonsal, Washington; Secret; drafted by Mann) (Bonsal''s reply of Oct. 4, n.3). [[w.leogrande-back-channel-to-cuba]], 37. Made public: FRUS 1958–60, VI (1991). See [[cal.1960-08-02.cuba]]. Names: Mann, Bonsal, Castro.'
     tags: [name:mann-thomas-c, name:bonsal-philip-w, name:castro-fidel, a:polity:cu]
   - id: cal.1960-09-27.europe-and-the-alliance-britain-2
     when: Sept. 27
@@ -40522,3 +40547,20 @@ entries:
     c: After Nixon has been in the hospital some time, Kennedy tells a news conference of having pledged not to "mention him, unless I could praise him, until he got out of the hospital — and I have not mentioned him."
     n: '[[w.sorensen-kennedy]], 185. Check: the day, before Sept. 9. Names: Kennedy, Nixon.'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-09.cuba-8
+    when: Sept.
+    date: 1960-09
+    place: new-york-city
+    thread: cuba
+    c: Howard, a volunteer stringer for Mutual radio, gets Khrushchev's first substantive American interview, slipping into the Soviet mission in New York dressed as a washerwoman and following him to his car.
+    n: '[[w.leogrande-back-channel-to-cuba]], 68. Check: the date. To check: "No One Dodges Lisa," *Time*, Oct. 25, 1963 (cited by [[w.leogrande-back-channel-to-cuba]], 68). Names: Howard, Khrushchev.'
+    tags: [name:howard-lisa, name:khrushchev-nikita-s, a:place:new-york-city, a:polity:cu]
+  - id: cal.1960-09.latin-america-mexico
+    when: Sept., early
+    date: 1960-09
+    at: before 1960-09-11
+    thread: latin-america-mexico
+    also: [cuba]
+    c: López Mateos declares that Mexico will "not cease in its efforts" to bring "peace and harmony" to the hemispheric family, "in which Cuba rightfully holds a place of distinction."
+    n: '[[w.leogrande-back-channel-to-cuba]], 100. To check: "Mexico Seeks to Reunite United States and Cuba," Washington Post, Sept. 2, 1960 (cited by [[w.leogrande-back-channel-to-cuba]], 100 n.65). Names: López Mateos. Check: the day.'
+    tags: [name:lopez-mateos-adolfo, a:polity:mx, a:polity:cu]

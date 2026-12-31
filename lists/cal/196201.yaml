@@ -23446,7 +23446,14 @@ entries:
         - 'w.hsca-final-report 27: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d144: 5'
         - 'w.beschloss-crisis-years 375: 1, 2, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 369: 1'
     tags: [a:place:punta-del-este, a:polity:cu, a:polity:ar, a:polity:br, a:polity:mx, a:polity:cl, a:polity:ec, a:polity:bo, a:polity:uy]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v12/d144) (5 a.m.). [FRUS 1964–68, XXXI, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v31/d54) (point 2). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.rusk-as-i-saw-it-1990]], 216 (Cuba excluded by two-thirds); [[w.paterson-contesting-castro]], 259 (Cuba evicted from the OAS); [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (dates it Feb. 14, 17 votes to 3, Brazil, Chile and Argentina against); [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 375. Check: the 1986 chronology of the *Lettres, notes et carnets* dates the vote Feb. 14 and gives it as 17 to 3. See [[cal.1962-01-22.latin-america]].'
+        theirs: '[FRUS 1961–63, XII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v12/d144) (Rusk, 5 a.m.). [FRUS 1964–68, XXXI, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v31/d54) (point 2). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.rusk-as-i-saw-it-1990]], 216 (Cuba excluded by two-thirds); [[w.paterson-contesting-castro]], 259 (Cuba evicted from the OAS); [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (dates it Feb. 14, 17 votes to 3, Brazil, Chile and Argentina against); [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 375; [[w.leogrande-back-channel-to-cuba]], 369 (the OAS resolution of 1962). Check: the 1986 chronology of the *Lettres, notes et carnets* dates the vote Feb. 14 and gives it as 17 to 3. See [[cal.1962-01-22.latin-america]].'
+        base: '[FRUS 1961–63, XII, doc. 144](https://history.state.gov/historicaldocuments/frus1961-63v12/d144) (Rusk, 5 a.m.). [FRUS 1964–68, XXXI, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v31/d54) (point 2). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.rusk-as-i-saw-it-1990]], 216 (Cuba excluded by two-thirds); [[w.paterson-contesting-castro]], 259 (Cuba evicted from the OAS); [[w.gaulle-lettres-notes-et-carnets-1986]], 414 (dates it Feb. 14, 17 votes to 3, Brazil, Chile and Argentina against); [[w.hsca-final-report]], 27; [[w.beschloss-crisis-years]], 375. Check: the 1986 chronology of the *Lettres, notes et carnets* dates the vote Feb. 14 and gives it as 17 to 3. See [[cal.1962-01-22.latin-america]].'
+        from: git merge lists/cal/196201.yaml
     short: Punta del Este, Cuba excluded
     time_range:
       - 1962-01-31T12:00Z
@@ -30880,6 +30887,32 @@ entries:
     n: '[FRUS 1961–63, XIV, doc. 277](https://history.state.gov/historicaldocuments/frus1961-63v14/d277) (n.3: the summary sent Moscow in telegram 1780, Jan. 31, 10:07 p.m.). Made public: FRUS 1961–63, XIV (1993). See [[cal.1962-01-31.soviet-union-2]]. Names: Adzhubei, Gromyko, Thompson, Kennedy, Akalovsky.'
     tags: [name:adzhubei-aleksei, name:gromyko-andrei, name:thompson-llewellyn-e, name:kennedy-john-f, name:akalovsky-alexander, a:place:moscow, a:polity:ddr]
     time_zone: America/New_York
+  - id: cal.1962.cuba-17
+    when: '1962'
+    date: '1962'
+    place: new-york-city
+    thread: cuba
+    c: 'Howard peppers Cuba''s UN mission with requests to interview Castro: "I am the girl who interviewed Khrushchev," writing that an interview would serve both countries.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 68. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 68. To check: Howard to the Cuban UN mission, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 68). Names: Howard, Castro.'
+    tags: [name:howard-lisa, name:castro-fidel, a:polity:cu]
+  - id: cal.1962.missile-crisis-9
+    when: 1962, after Oct. 28
+    date: '1962'
+    at: after 1962-10-28
+    thread: missile-crisis
+    also: [cuba]
+    c: 'Khrushchev, to reassure Castro, angry at the deal made without him, that the Soviet Union still stands for Cuba''s defense, agrees to leave a small contingent of troops when the units guarding the missiles go. Castro later: "We pressured the Soviets to leave a combat brigade here."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 210. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Castro interview with the authors (cited by [[w.leogrande-back-channel-to-cuba]], 210 n.215). Names: Khrushchev, Castro.'
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, ok:fields-place, a:polity:ussr, a:polity:cu]
+  - id: cal.1962.cuba-16
+    when: 1962, after Oct.
+    date: '1962'
+    at: after 1962-10-22
+    thread: cuba
+    also: [immigration, crime-and-hijacking]
+    c: With the missile crisis the United States ends all flights to and from Cuba; Cubans have then no safe, legal, organized way out, and hijack boats or raft across the Florida Strait; hijackers get Coast Guard escort and a hero's welcome at Key West and Miami. The administration leaves them no option but illegal departure.
+    n: '[[w.leogrande-back-channel-to-cuba]], 105; [FRUS 1964–68, XXXII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v32/d308) (editorial note: the suspension; some leave by Mexico or Spain). Made public: FRUS 1964–68, XXXII (2005). Names: none. Check: the book has the administration prefer to show a repressive Cuba to negotiating a lawful way out.'
+    tags: [ok:fields-place, a:polity:us, a:polity:cu, a:place:florida, a:place:key-west, a:place:miami]
   - id: cal.1962.king
     when: 1962–68
     date: '1962'

@@ -166,12 +166,16 @@ entries:
     place: guantanamo
     thread: cuba
     also: [defense]
-    c: Guantánamo. Construction begins on the base's own desalination plant, after Cuba's cutting off of the water; finished by early December. The Cuban work force, 2,000, released within the year.
-    n: '[[w.johnson-vantage-point]], 186. See [[cal.1964-02-06.cuba]].'
+    c: Guantánamo. Construction begins on the base's own desalination plant, after Cuba's cutting off of the water; finished by early December.{2} The Cuban work force, 2,000, released within the year.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.johnson-vantage-point]], 186; [[w.leogrande-back-channel-to-cuba]], 91. Check: LeoGrande and Kornbluh (91) have Johnson dismiss in phases most of the 2,500 Cubans working at the base. See [[cal.1964-02-06.cuba]].'
     src:
-      rows:
-        - 'w.johnson-vantage-point 186: all'
       c: aa84bf99
+      rows:
+        - 'w.johnson-vantage-point 186: 2, 3'
+        - 'w.leogrande-back-channel-to-cuba 91: 3'
     tags: [a:place:guantanamo, a:polity:cu]
   - id: cal.1964-04-01.civil-rights-bill
     when: Apr. 1
@@ -8760,6 +8764,18 @@ entries:
     c: Headquarters writes New York on informing an SCLC employee anonymously that SCLC is trying to get rid of her, "so that the Bureau would be in a position to capitalize on [her] bitterness"; New York has written on the matter on Apr. 2.
     n: '[[w.sen-church-final-report-book-ii]], 223 & n.78. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Headquarters to the New York Field Office, memorandum, Apr. 13, 1964 (cited by [[w.sen-church-final-report-book-ii]], 223 & n.78); New York Field Office to FBI Headquarters, memorandum, Apr. 2, 1964 (cited by [[w.sen-church-final-report-book-ii]], 223 & n.78).'
     tags: [a:place:new-york-city]
+  - id: cal.1964-04-13.cuba
+    when: Apr. 13
+    date: '1964-04-13'
+    place: washington
+    thread: cuba
+    c: 'Chase, memorandum for the record, "Talks with Castro": a deal would be a magnificent victory; Castro may buy it on U.S. terms, being unhappy and eager to settle, talks would sharpen Cuban-Soviet strain, and the drawbacks are small, a leak unlikely and deniable. To the election risk: talks would keep Castro cool while the U.S. wants quiet, he acting with restraint if terms seem possible.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 90. To check: Chase, memorandum for the record, "Talks with Castro," Apr. 13, 1964 (cited by [[w.leogrande-back-channel-to-cuba]], 90 nn.36, 37). Made public: [[w.leogrande-back-channel-to-cuba]] (2014). Names: Chase, Castro.'
+    gloss:
+      title: Commentary
+      text:
+        - 'LeoGrande and Kornbluh (2014): Chase''s case for dialogue as crisis prevention was an attempt to turn necessity into a virtue ([[w.leogrande-back-channel-to-cuba]], 90).'
+    tags: [name:chase-gordon, name:castro-fidel]
   - id: cal.1964-04-14.elections-1964
     when: Apr. 14
     date: '1964-04-14'
@@ -13018,6 +13034,14 @@ entries:
       - 1964-04-19T04:00Z
     time_band: morning
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1964-04-19.cuba
+    when: Apr. 19
+    date: '1964-04-19'
+    thread: cuba
+    also: [press]
+    c: ABC broadcasts Lisa Howard's television special on Cuba and Castro.
+    n: '[[w.leogrande-back-channel-to-cuba]], 94. Names: Howard, Castro.'
+    tags: [name:howard-lisa, name:castro-fidel, a:polity:cu]
   - id: cal.1964-04-20.testing
     when: Apr. 20
     date: '1964-04-20'
@@ -15258,8 +15282,13 @@ entries:
     thread: cuba
     also: [soviet-union, latin-america]
     part_of: cal.1964-04-22.laos-8
-    c: 'In the same call, on Cuba, Rusk: ground inspection under the Oct. 1962 agreement failed, and a nuclear-free Latin America has not come; overflights, kept discreet, are essential to show no danger and watch Castro''s subversion in Venezuela, Argentina, Brazil and lately Guatemala, despite Gromyko''s calling it talk. Caution Castro not to inflame a crisis; Washington wants none, and hopes Moscow favors the zone Castro opposes.'
-    n: '[FRUS 1964–68, XXXII, doc. 261](https://history.state.gov/historicaldocuments/frus1964-68v32/d261) (part III of the memorandum of the meeting). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1964-04-22.laos-8]]. Names: Rusk, Dobrynin, Castro, Gromyko, Henry.'
+    c: 'In the same call, on Cuba, Rusk: ground inspection under the Oct. 1962 agreement failed, and a nuclear-free Latin America has not come; overflights, kept discreet, are essential to show no danger and watch Castro''s subversion in Venezuela, Argentina, Brazil and lately Guatemala, despite Gromyko''s calling it talk. Caution Castro not to inflame a crisis; Washington wants none, and hopes Moscow favors the zone Castro opposes.{1} Rusk raises the matters to avoid a major crisis with Cuba.{2}'
+    n: '[FRUS 1964–68, XXXII, doc. 261](https://history.state.gov/historicaldocuments/frus1964-68v32/d261) (part III of the memorandum of the meeting). [[w.leogrande-back-channel-to-cuba]], 92. Made public: FRUS 1964–68, XXXII (2005). See [[cal.1964-04-22.laos-8]]. Names: Rusk, Dobrynin, Castro, Gromyko, Henry.'
+    src:
+      c: 9efd64df
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d261: 1'
+        - 'w.leogrande-back-channel-to-cuba 92: 2'
     tags: [name:rusk-dean, name:dobrynin-anatoly, name:castro-ruz-fidel, name:gromyko-andrei, name:henry-david-h, a:polity:cu, a:polity:ve, a:polity:ar, a:polity:br, a:polity:gt, a:place:washington, a:place:moscow]
   - id: cal.1964-04-22.cuba-2
     when: Apr. 22
@@ -15368,6 +15397,15 @@ entries:
       text:
         - 'The Church Committee (1976): Hoover''s exaggeration of Communist influence in the civil rights movement, above all in this appropriations testimony, risked poisoning the political climate in the months before the Civil Rights Act passed, and the investigations made to uncover any shred of such influence added massive reports on lawful activity and law-abiding Americans ([[w.sen-church-final-report-book-iii]], 481).'
     tags: [name:hoover-j-edgar]
+  - id: cal.1964-04-22.cuba-3
+    when: Apr. 22
+    date: '1964-04-22'
+    place: paris
+    thread: cuba
+    also: [spain, intelligence]
+    c: 'At a Paris café, arranged by Spanish diplomats, two CIA officers, a Spanish official and Cuba''s ambassador Antonio Carrillo talk. Carrillo, as Castro''s personal representative, is empowered to discuss rapprochement: Cuba will talk when the U.S. feels it can. The CIA wants him chiefly as a possible defector and tells the White House it is not pushing rapprochement; if the President wants talks "via the Paris route", decide soon.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 109. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Chase to McGeorge Bundy, "U.S./Cuban Talks," Apr. 24, 1964, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 109 n.102). Names: Carrillo, Castro. Check: {B}, 109, gives no day for the CIA''s advice.'
+    tags: [name:antonio-carrillo, name:castro-fidel, a:place:paris, a:polity:cu, a:polity:es]
   - id: cal.1964-04-23.king
     when: Apr. 23
     date: '1964-04-23'
@@ -21175,3 +21213,10 @@ entries:
     c: Chicago, the weekend before the Illinois primary. Goldwater drops in on a Republican women's conference and attends a Captive Nations Day rally at the International Amphitheatre. Four days later he takes 62 percent, his own office having predicted 80, and the press calls him the loser.
     n: '[[w.perlstein-before-the-storm]], 325. Names: Goldwater.'
     tags: [name:goldwater-barry-m, state:il, city:chicago, a:place:chicago, a:place:illinois]
+  - id: cal.1964-04.cuba
+    when: Apr.–May
+    date: 1964-04
+    thread: cuba
+    c: Howard, pursuing delivery of Castro's message, often telephones Chase late at night on her ABC special and her talks with Castro and Vallejo about the message not delivered, seeing in him an ally of normalization.
+    n: '[[w.leogrande-back-channel-to-cuba]], 93–94. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). Names: Howard, Chase, Castro, Vallejo.'
+    tags: [name:howard-lisa, name:chase-gordon, name:castro-fidel, name:rene-vallejo, ok:fields-time]

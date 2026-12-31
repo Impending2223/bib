@@ -8562,3 +8562,15 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## LeoGrande and Kornbluh, Back Channel to Cuba (Dec. 31, 2026; notes/book-checks/leograndea-sonnet.md, leograndeb-sonnet.md, leograndec-sonnet.md)
+
+- Hershberg, "The United States, Brazil, and the Cuban Missile Crisis, 1962," parts 1 and 2 (*Journal of Cold War Studies*, 2004): the Brazilian channel. Not read.
+- John Bigger, *Negotiator* (2006), and Pérez-Cisneros et al., *After the Bay of Pigs* (2007): Donovan's papers on the prisoner talks. Not read.
+- National Security Archive, Cuba Collection: the Chase memoranda, the Howard and Vallejo papers, Attwood's chronology; the Chase and Stevenson memoranda of Mar.-July 1964 (also DDRS), `cal.1964-03-07.cuba` to `cal.1964-07-07.cuba`. Not read.
+- Jean Daniel, "Unofficial Envoy," *New Republic*, Dec. 14, 1963, and his *New York Times* article of Dec. 11, 1963; Julio A. Amoedo, "Negotiating with Fidel Castro," *New Leader*, Apr. 27, 1964. Not read.
+- FRUS 1961-63, XI, doc. 387, B. K. Smith's record, day not given (`cal.1963-12-09.cuba`); docs. 383, 385, 386 (the Dec. 2 meeting on Cuba, Chase's Dec. 4 memorandum, the Standing Group of Dec. 13; `cal.1963-12-02`). Not read.
+- Howard's filmed interview with Castro (Rasky, *Nobody Swings on Sunday*, 107), not held (`cal.1964-02-13.cuba`).
+- Castro's "dagger at our throat," "early on" (LeoGrande and Kornbluh, 406): no year on the page; wants a dated source.
+- FRUS 1964-68, XXXII, doc. 276 n.2: State's telegram 61 of July 9, 1964, on the Castro interview. Not read.
+- FRUS 1964-68, XXXII, doc. 324 notes: Drew Pearson's column of July 18, 1968, Oliver's statement of Mar. 15, the Gould approach of Aug. 6. Not read.

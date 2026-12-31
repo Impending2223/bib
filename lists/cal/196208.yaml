@@ -8786,8 +8786,13 @@ entries:
     date: '1962-08-24'
     place: havana
     thread: cuba
-    c: Havana is shelled from a ship, the fire laid by some to Cuban émigrés.
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 375 (doc. 268.1.1); III, 1013 n.6. The editors give the evening.'
+    c: 'Havana is shelled from a ship, the fire laid by some to Cuban émigrés.{1} José Basulto''s account: from a boat with a 20mm cannon off Havana he shelled the Hornedo de Rosita hotel, where his group believed Castro would be dining.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 375 (doc. 268.1.1); III, 1013 n.6. The editors give the evening. [[w.leogrande-back-channel-to-cuba]], 306.'
+    src:
+      c: 68016e91
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 III, 375: 1'
+        - 'w.leogrande-back-channel-to-cuba 306: 2'
     tags: [a:place:havana]
   - id: cal.1962-08-24.berlin-and-vienna-2
     when: Aug. 24
@@ -12148,6 +12153,19 @@ entries:
     date: 1962-08
     at: before 1962-08-21
     thread: cuba
-    c: Reports from the prisons give an alarming picture of hunger, sickness and degradation. James Donovan goes to Cuba. Castro asks about the $2.9 million due for the prisoners released in April, and Donovan assures him it will be paid; they agree in effect that Castro may call the ransom indemnification and take it in medicine and food. Soviet arms shipments to Cuba are alarming some Americans.
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("At the end of August"). To check: James B. Donovan, *Challenges*, 91 (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.10). See [[cal.1962-04-08.cuba]]. Names: Donovan, Castro. Check: the day.'
+    c: Reports from the prisons give an alarming picture of hunger, sickness and degradation. James Donovan goes to Cuba. Castro asks about the $2.9 million due for the prisoners released in April, and Donovan assures him it will be paid; they agree in effect that Castro may call the ransom indemnification and take it in medicine and food. Soviet arms shipments to Cuba are alarming some Americans.{1} On Aug. 30 Donovan agrees at once to call the payment an "indemnity" and offers $5 million in cash or $20 to $25 million in food; Castro calls that humiliating, far below the $62 million of the fines, and will take only the $2.9 million owed in cash.{2}
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("At the end of August"); [[w.leogrande-back-channel-to-cuba]], 52. To check: James B. Donovan, *Challenges*, 91 (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.10). See [[cal.1962-04-08.cuba]]. Names: Donovan, Castro. Check: the day.'
+    src:
+      c: b9487c08
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 52: 1, 2'
+        - 'w.schlesinger-robert-kennedy-and-his 470: 1'
     tags: [name:donovan-james-b, name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1962-08.cuba-8
+    when: Aug.
+    date: 1962-08
+    place: washington
+    thread: cuba
+    c: Donovan, not yet gone to Havana, meets Robert Kennedy twice and McCone once; McCone judges he should open talks at once to lower Castro's figure and have much of it paid in food and medicine. The CIA gives him a Miami safe house, a telephone code and the name "Project Mercy."
+    n: '[[w.leogrande-back-channel-to-cuba]], 51–52. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 51–52. Check: the days. To check: Donovan notes on his instructions (cited by [[w.leogrande-back-channel-to-cuba]], 51–52). Names: Donovan, Robert Kennedy, McCone.'
+    tags: [name:donovan-james-b, name:kennedy-robert-f, name:mccone-john-a, ok:fields-at, a:place:havana, a:place:miami]
