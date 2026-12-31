@@ -1,0 +1,244 @@
+patch: b18-gwit-3-sonnet
+by: b18-gwit-3 (Sonnet reader), Dec. 30, 2026
+ops:
+- to-check:
+    id: cal.1960-10-07.elections-1961
+    add:
+    - '[[w.gallup-poll]], III, 1686–87 (cited by [[w.gellman-campaign-of-the-century]], 210 n.81)'
+- src:
+    id: cal.1960-10-07.elections-1961
+    base: 8080a4d1
+    rows:
+    - 'via x.1960-10-07.eisenhower-telephone-call-oct-7: A'
+    - 'via x.1960-10-08.beall-to-nixon-oct-8: A'
+    - 'via x.1960-10-08.washington-post-oct-8: A'
+    - 'via x.1960-10-08.new-york-times: A'
+    - 'via x.1960-10-10.moley-to-nixon-oct-10: A'
+    - 'via x.1960-10-12.alcorn-to-nixon-oct-12: A'
+    - 'via x.1960-10-12.anthony-to-nixon-oct-12: A'
+    - 'via x.1960-10-19.simpson-to-nixon-oct-19: A'
+    - 'via x.1960-10-12.finch-to-roper-oct-12: A'
+    - 'via x.1960-10-09.washington-post-oct-9: A'
+    - 'via x.1960-10-12.washington-post-oct-12: A'
+    - 'via x.1960-10-12.dallas-morning-news-oct-12: A'
+    - 'via x.1960-10-13.houston-post-oct-13: A'
+    - 'via x.1960-10-10.usnwr-oct-10: A'
+- to-check:
+    id: cal.1960-10-08.elections-1960
+    add:
+    - '[[w.freedom-of-communications-part-2]], 489–557 (cited by [[w.gellman-campaign-of-the-century]], 210 n.84)'
+- src:
+    id: cal.1960-10-08.elections-1960
+    base: 555cd8b4
+    rows:
+    - 'via x.1960-10-08.washburn-memo-oct-8: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-09.new-york-times: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-10.new-york-times-oct-10: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-11.new-york-times-oct-11: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-12.new-york-times-oct-12: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-09.washington-post-oct-9: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-10.washington-post-oct-10: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-11.washington-post-oct-11: 1, 2, 3, 4, 5'
+    - 'via x.1960-10-12.washington-post-oct-12: 1, 2, 3, 4, 5'
+    - 'via x.undated.cull-cold-war-usia: 1, 2, 3, 4, 5'
+- edit:
+    id: cal.1960-10-12.opinion
+    base: e2dc99fe
+    set:
+      src:
+        c: e0a2cc38
+        rows:
+        - 'w.kallina-kennedy-v-nixon 133–34: 1'
+        - 'w.white-making-of-the-president 295: ?'
+        - 'w.cq-weekly-report Nov. 4, 1960, 1832: 3, 4, date'
+        - 'w.gellman-campaign-of-the-century 210: all'
+        - 'via x.1960-10-12.washington-post-oct-12: 1'
+        - 'via x.1960-10-12.dallas-morning-news-oct-12: 1'
+- src:
+    id: cal.1960-10-12.elections-1960-kennedy-4
+    base: 31d2380c
+    rows:
+    - 'via x.1960-10-13.washington-post-oct-13: A'
+    - 'via x.1960-10-13.new-york-times-oct-13: A'
+- src:
+    id: cal.1960-10-12.elections-1960-kennedy-5
+    base: d8a9a3fa
+    rows:
+    - 'via x.1960-10-13.washington-post-oct-13: A, B, C'
+    - 'via x.1960-10-13.new-york-times-oct-13: A, B, C'
+- to-check:
+    id: cal.1960-10-13.elections-1960-debates-17
+    add:
+    - '[[w.presidential-election-and-transition]], 104 (cited by [[w.gellman-campaign-of-the-century]], 212 n.88)'
+- src:
+    id: cal.1960-10-13.elections-1960-debates-17
+    base: 70f4cbfd
+    rows:
+    - 'via x.1960-10-14.new-york-times-oct-14: A, B, E'
+    - 'via x.1960-10-13.dallas-morning-news-oct-13: A, B, E'
+    - 'via x.1960-10-17.washington-post-oct-17: A, B, E'
+    - 'via x.undated.friel-influence-of-television: A, B, E'
+- to-check:
+    id: cal.1960-10-13.elections-1960
+    add:
+    - '[[w.great-debates]], 390–410 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89)'
+- src:
+    id: cal.1960-10-13.elections-1960
+    base: 77e79989
+    rows:
+    - 'via x.1960-10-14.new-york-times-oct-14: 1'
+    - 'via x.1960-10-17.washington-post-oct-17: 1'
+    - 'via x.1960-10-24.newsweek-oct-24: 3, 4, 6, 7'
+    - 'via x.undated.friel-influence-of-television: 3, 4, 6, 7'
+- src:
+    id: cal.1960-10-13.elections-1960-debates-20
+    base: fc0ebaae
+    rows:
+    - 'via x.1960-10-28.white-conversation-mazo-oct-28: A, B'
+    - 'via x.1960-10-14.new-york-times-oct-14: A, B'
+    - 'via x.undated.friel-influence-of-television: A, B'
+- to-check:
+    id: cal.1960-10-13.elections-1960-debates-3
+    add:
+    - '[[w.freedom-of-communications-part]], 204–222 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89)'
+- src:
+    id: cal.1960-10-13.elections-1960-debates-3
+    base: fce475c0
+    rows:
+    - 'via x.1960-10-24.newsweek-oct-24: 3, 8'
+- src:
+    id: cal.1960-10-13.elections-1960-debates-21
+    base: af9346de
+    rows:
+    - 'via x.1960-10-14.new-york-times-oct-14: A, B, C, D, E, F'
+    - 'via x.1960-10-15.new-york-times-oct-15: A, B, C, D, E, F'
+    - 'via x.1960-10-14.washington-post-oct-14: A, B, C, D, E, F'
+    - 'via x.1960-10-15.washington-post-oct-15: A, B, C, D, E, F'
+    - 'via x.1960-10-14.los-angeles-times-oct-14: A, B, C, D, E, F'
+    - 'via x.1960-10-15.los-angeles-times-oct-15: A, B, C, D, E, F'
+- src:
+    id: cal.1960-10-17.elections-1960-5
+    base: ec918c52
+    rows:
+    - 'via x.1960-10-18.washington-post-oct-18: 5, 6'
+    - 'via x.1960-10-18.new-york-times-oct-18: 5, 6'
+    - 'via x.1960-10-18.atlanta-constitution-oct-18: 5, 6'
+    - 'via x.undated.sorensen-let-the-word-go-forth: 5, 6'
+- src:
+    id: cal.1960-10-20.cuba
+    base: c39140a4
+    rows:
+    - 'via x.1960-10-21.new-york-times-oct-21: 1, 3, 6'
+    - 'via x.1960-10-21.washington-post-oct-21: 1, 3, 6'
+    - 'via x.1960-10-21.atlanta-constitution-oct-21: 1, 3, 6'
+    - 'via x.1960-10-21.houston-post-oct-21: 1, 3, 6'
+- to-check:
+    id: cal.1960-10-18.cuba
+    add:
+    - '[[w.freedom-of-communications-part-2]], 557–696 (cited by [[w.gellman-campaign-of-the-century]], 213 n.93)'
+- src:
+    id: cal.1960-10-18.cuba
+    base: edcb8c54
+    rows:
+    - 'via x.1960-10-19.new-york-times-oct-19: 1, 2, 6'
+    - 'via x.1960-10-19.washington-post-oct-19: 1, 2, 6'
+- src:
+    id: cal.1960-10-17.elections-1960-debates-2
+    base: 7fc8a265
+    rows:
+    - 'via x.1960-10-21.washington-post-oct-16-21: A'
+- src:
+    id: cal.1960-10-21.elections-1960
+    base: 20a1b5fe
+    rows:
+    - 'via x.1960-10-20.schedule-oct-20-pps212: 1, 2, 3, 8'
+    - 'via x.1960-10-21.schedule-oct-21-pps212: 1, 2, 3, 8'
+    - 'via x.1960-10-21.new-york-times-oct-21: 1, 2, 3, 8'
+    - 'via x.1960-10-22.new-york-times-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+    - 'via x.1960-10-22.cleveland-plain-dealer-oct-22: 1, 2, 3, 8'
+    - 'via x.1960-10-21.fourth-debate-video-youtube: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+    - 'via x.1960-10-22.washington-post-oct-22: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+    - 'via x.undated.friel-influence-of-television: 1, 2, 3, 8, 4, 5, 6, 10, 11, 9'
+- src:
+    id: cal.1960-10-25.king
+    base: ee55a58b
+    rows:
+    - 'via x.1960-10-24.ac-oct-24-26-27-1960: 1, 6, 10'
+    - 'via x.1960-10-26.nyt-oct-26-27-1960: 1, 6, 10'
+- to-check:
+    id: cal.1960.elections-1960-kennedy-46
+    add:
+    - '[[w.bowles-promises-to-keep]], 444–446 (cited by [[w.gellman-campaign-of-the-century]], 218 n.5)'
+- src:
+    id: cal.1960.elections-1960-kennedy-46
+    base: 040d888a
+    rows:
+    - 'via x.undated.wofford-oh-81-and-shriver-oh-46: B, C'
+- src:
+    id: cal.1960-10-27.king-2
+    base: 98f1e163
+    rows:
+    - 'via x.1960-10-28.ac-oct-28-29-1960: A, B, C, D, E'
+    - 'via x.1960-10-28.nyt-and-dmn-oct-28-1960: A, B, C, D, E'
+    - 'via x.undated.guthman-and-shulman-rob-ert-kennedy-in: C'
+- src:
+    id: cal.1960-10-27.king-3
+    base: 4c870a4c
+    rows:
+    - 'via x.1960-10-28.ac-oct-28-29-1960: A, B'
+    - 'via x.1960-10-28.nyt-and-dmn-oct-28-1960: A, B'
+    - 'via x.undated.carson-papers-of-martin-luther-king-jr: A, B'
+- src:
+    id: cal.1960-10-26.elections-1960-king-5
+    base: f19fea9a
+    rows:
+    - 'via x.1960-10-27.ac-oct-27-1960: B'
+    - 'via x.1960-11-01.ny-post-nov-1-1960-pps320-107: B'
+- src:
+    id: cal.1960-10-08.elections-1960-kennedy-5
+    base: 9c810c74
+    rows:
+    - 'via x.undated.jfkrn-pp-165-174-179-186: A, B, C'
+    - 'via x.1960-10-08.wp-and-dmn-oct-8-10-1960: A, B, C'
+    - 'via x.1960-10-10.nyt-oct-10-1960: A, B, C'
+- to-check:
+    id: cal.1960-10-10.elections-1960
+    add:
+    - '[[w.baker-johnson-eclipse]], 80–82 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25)'
+- src:
+    id: cal.1960-10-10.elections-1960
+    base: 4f8320ef
+    rows:
+    - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: 1, 4'
+    - 'via x.undated.baker-oh-3536-sho: 1, 4'
+- to-check:
+    id: cal.1960-10-10.elections-1960-kennedy-6
+    add:
+    - '[[w.baker-johnson-eclipse]], 80–82 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25)'
+- src:
+    id: cal.1960-10-10.elections-1960-kennedy-6
+    base: d397afda
+    rows:
+    - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: A, D'
+    - 'via x.1960-10-10.montgomery-advertiser-al-oct-10-13-14: D'
+    - 'via x.1960-10-12.birmingham-news-al-oct-12-13-1960: D'
+- to-check:
+    id: cal.1960-10.elections-1960-kennedy-11
+    add:
+    - '[[w.baker-wheeling-and-dealing]], 73 (cited by [[w.gellman-campaign-of-the-century]], 224 n.25)'
+- src:
+    id: cal.1960-10.elections-1960-kennedy-11
+    base: 1ccd31dd
+    rows:
+    - 'via x.1960-10-15.macon-telegraph-ga-oct-15-1960: A'
+    - 'via x.1960-10-12.ac-oct-12-13-1960: A'
+    - 'via x.undated.baker-oh-3536-sho: B'
+    - 'via x.1960-10-08.wp-oct-8-11-15-17-nov: C, D, E'
+- to-check:
+    id: cal.1960-10-21.elections-1961
+    add:
+    - '[[w.great-debates]], 286–288 (cited by [[w.gellman-campaign-of-the-century]], 216 n.99)'
+- to-check:
+    id: cal.1960-09-26.elections-1960-nixon-4
+    add:
+    - '[[w.nixon-six-crises]], 339 (cited by [[w.gellman-campaign-of-the-century]], 216 n.101)'

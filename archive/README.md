@@ -65,7 +65,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R31 | C24 [28c5] |
 | R32, R34 | C25 [05f5]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
-| R24 | C27 [60e8] |
+| R24 | C27 [9ea0] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
 | R35 to R43 | C30 [d046]; `notes/guide/reading.md`, "Witnesses" |

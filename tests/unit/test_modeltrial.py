@@ -106,6 +106,7 @@ def test_model_words():
     assert not mt.MODEL_WORDS.search("Haikus of Basho, opuscule")
 
 
+@pytest.mark.slow                     # two checkouts of the whole repository: it grows with it
 def test_reader_to_audit_round_trip(setup):
     mt.cmd_setup("so2", "5")
     t = mt.tree("so2", "5")
