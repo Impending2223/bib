@@ -241,7 +241,13 @@ entries:
     thread: intelligence
     also: [war-opposition, students]
     c: Headquarters has San Francisco mail fifty copies of "Rabbi in Vietnam Says Withdrawal Not the Answer" to professors and members of the Vietnam Day Committee "who have no other subversive organizational affiliations," to convince them of the correctness of U.S. policy in Vietnam.
-    n: '[[w.sen-church-final-report-book-iii]], 7, 34–35. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Francisco Field Office, memorandum, Nov. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 7, 34–35). Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 7, 34–35; [[w.sen-church-final-report-book-ii]], 241 & n.99. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to the San Francisco Field Office, memorandum, Nov. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 7, 34–35). Check: the place.'
+    src:
+      c: e586badb
+      rows:
+        - 'w.sen-church-final-report-book-iii 7, 34–35: all'
+        - 'w.sen-church-final-report-book-ii 241 & n.99: all'
+        - 'via w.sen-church-final-report-book-ii 241 n.99: all'
     gloss:
       title: Commentary
       text:
@@ -902,8 +908,15 @@ entries:
     when: Nov. 2
     date: '1965-11-02'
     thread: assassination
-    c: 'Public Law 89-318, [79 Stat. 1185](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1185.pdf): the United States to acquire and keep items of evidence on Kennedy''s assassination that the Warren Commission considered, named by the Attorney General within a year and vesting on publication in the Federal Register; owners may claim just compensation.'
+    c: 'Public Law 89-318, [79 Stat. 1185](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1185.pdf): the United States to acquire and keep items of evidence on Kennedy''s assassination that the Warren Commission considered, named by the Attorney General within a year and vesting on publication in the Federal Register;{1} owners may claim just compensation.{2}'
     n: 'An Act on evidence pertaining to the assassination (H.R. 9545), [79 Stat. 1185](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1185.pdf) (Nov. 2, 1965). [[w.hsca-final-report]], 469. Names: Kennedy, Katzenbach.'
+    src:
+      c: f7876c17
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1185.pdf: 1, 2'
+        - 'w.hsca-final-report 469: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg1185.pdf: 1'
+        - 'via w.hsca-final-report 469 n.50: 1'
     tags: [name:kennedy-john-f, a:polity:us, name:katzenbach-nicholas]
   - id: cal.1965-11-02.korea
     when: Nov. 2
@@ -1008,11 +1021,12 @@ entries:
     thread: vietnam-clifford-trip
     also: [press]
     c: 'Moyers to the press on Foisie''s story: "Those views are not Mr. Clifford''s views. Whatever Professor Kissinger''s views are, his views are not those of the government''s." Clifford''s trip not made at the President''s request.'
-    n: '[[w.clifford-counsel-to-the-president-2]], 430. See [[cal.1965-11-02.vietnam]]. Names: Moyers, Clifford, Kissinger. Check: the day, from Clifford''s "the next day"; Clifford calls the last statement untrue.'
+    n: '[[w.clifford-counsel-to-the-president-2]], 430; [[w.black-richard-m-nixon]], 545 (Moyers''s rebuke). See [[cal.1965-11-02.vietnam]]. Names: Moyers, Clifford, Kissinger. Check: the day, from Clifford''s "the next day"; Clifford calls the last statement untrue.'
     src:
       c: 865a5954
       rows:
         - 'w.clifford-counsel-to-the-president-2 430: all'
+        - 'w.black-richard-m-nixon 545: ?'
     tags: [name:moyers-bill, name:clifford-clark, name:kissinger-henry-a]
   - id: cal.1965-11-03.cities-and-housing
     when: Nov. 3
@@ -1487,6 +1501,7 @@ entries:
         - 'w.thomas-robert-kennedy 313: 2, 3, 4'
         - 'via w.thomas-robert-kennedy 313 n.giving-blood: 2, 3, 4'
         - 'w.carter-politics-of-rage-1995 283: 5'
+        - 'via w.carter-politics-of-rage-1995 283 n.71: 5'
     tags: [name:kennedy-robert-f, state:ca, city:los-angeles, a:place:los-angeles, a:place:california]
     time_range:
       - 1965-11-05T17:00Z
@@ -1728,19 +1743,36 @@ entries:
     thread: china-center
     follows:
       - cal.1965-11-05.china-leadership-5
-    c: 'Peking 北京, to 7 p.m. The Secretariat meets; Yang Shangkun 杨尚昆 there.{1} Peng Zhen presides. The Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng and others on the tasks of the Central Institute of Marxism-Leninism, centered on the Party''s history and Mao Zedong Thought; Mao has named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying. Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission; supplies under the Planning Commission, delivered to the door, 10 percent saved; new projects held in check.{2}'
+    c: Peking 北京, to 7 p.m. The Secretariat meets; Yang Shangkun 杨尚昆 there.{1} Peng Zhen presides. The Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng and others on the tasks of the Central Institute of Marxism-Leninism, centered on the Party's history and Mao Zedong Thought; Mao has named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying.{3} Peng Zhen's six points on the third front (below).{5}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.yang-shangkun-riji]], II, 685 (Nov. 5, 1965); [[w.peng-zhen-nianpu-1902]], IV, 446 (Nov. 5, 1965; Peng Zhen presides; the Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng 胡绳 and others on the tasks of the Central Institute of Marxism-Leninism, its center the Party''s history and Mao Zedong Thought, and the writing of the Party''s history: Mao named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying; the minutes of the capital construction conference discussed; the Organization Department''s list of appointments passed; Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission, the field armies managed centrally, trials first in the southwest and northwest; supplies under the Planning Commission, delivered to the door, 10 percent saved; multiyear projects planned through; better equipment paid for by thrift; third-front committees in the regions, political departments in the Construction Commission; new projects held in check, stretching the front the greatest waste); [[w.peng-zhen-nianpu-1902]], IV, 446. The words: 参加书记处会议到7时 (II, 685). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-11-05.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 685, its order on the page). Names: Yang Shangkun, Peng Zhen, Chen Boda, Zhou Yang, Hu Sheng, Mao Zedong, Dong Biwu, Hu Qiaomu, Tian Jiaying.'
     src:
-      c: 199e9d1f
+      c: a994dda4
       rows:
         - 'w.yang-shangkun-riji II, 685: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 446: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 446: 3'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:peng-zhen, name:chen-boda, name:zhou-yang, name:hu-sheng, name:mao-zedong, name:dong-biwu, name:hu-qiaomu, name:tian-jiaying, ok:note-substance, a:place:peking]
     time_range:
       - 1965-11-05T04:00Z
       - 1965-11-05T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1965-11-05.china-third-front
+    when: Nov. 5
+    date: '1965-11-05'
+    place: peking
+    thread: china-third-front
+    also: [china-industry]
+    part_of: cal.1965-11-05.china-leadership-6
+    c: 'At the Secretariat on Nov. 5: Peng Zhen''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission; supplies under the Planning Commission, delivered to the door, 10 percent saved; new projects held in check.{4}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 446 (Nov. 5, 1965; Peng Zhen presides; the Secretariat agrees in principle to the request of Chen Boda, Zhou Yang, Hu Sheng 胡绳 and others on the tasks of the Central Institute of Marxism-Leninism, its center the Party''s history and Mao Zedong Thought, and the writing of the Party''s history: Mao named Dong Biwu chairman, Chen Boda in charge, with Zhou Yang, Hu Qiaomu and Tian Jiaying; the minutes of the capital construction conference discussed; the Organization Department''s list of appointments passed; Peng''s six points on the third front: 6.7 million at work besides the Railways Ministry, a force bigger than the army, to be put in order under the Construction Commission, the field armies managed centrally, trials first in the southwest and northwest; supplies under the Planning Commission, delivered to the door, 10 percent saved; multiyear projects planned through; better equipment paid for by thrift; third-front committees in the regions, political departments in the Construction Commission; new projects held in check, stretching the front the greatest waste). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1965-11-05.china-leadership-6]]. Names: Peng Zhen.'
+    src:
+      c: a2032bf0
+      rows:
+        - 'w.peng-zhen-nianpu-1902 IV, 446: 4'
+    tags: [name:peng-zhen, polity:prc, vis:only:prc]
   - id: cal.1965-11-05.china-leadership-7
     when: Nov. 5
     date: '1965-11-05'
@@ -2383,6 +2415,15 @@ entries:
         - 'w.kang-sheng-nianpu 375: 5, 7, 6, 4, 8, 10, 9'
         - 'w.kang-sheng-nianpu 375–76: 11'
     tags: [polity:prc, name:kang-sheng, name:tang-lan]
+  - id: cal.1965-11-07.china-moscow
+    when: Nov. 7
+    date: '1965-11-07'
+    place: peking
+    thread: china-moscow
+    also: [china-polemic]
+    c: On the forty-eighth anniversary of the October Revolution Peking declares that "compromise between the two lines is out of question."
+    n: '[[w.luthi-sino-soviet-split]], 333. To check: [[w.new-york-times]], Nov. 7, 1965, E3 (cited by [[w.luthi-sino-soviet-split]], 333 n.215).'
+    tags: [a:place:peking]
   - id: cal.1965-11-08.school-aid
     when: Nov. 8
     date: '1965-11-08'
@@ -2666,6 +2707,16 @@ entries:
     c: 'De Gaulle thanks Adenauer for the volume of his Memoirs on 1945–53: nothing is more striking than Germany''s recovery from the abyss of unmeasured ambition, under a statesman who leaned on reason.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Nov. 8, 1965, to Konrad Adenauer. Names: de Gaulle, Adenauer.'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, ok:fields-place, a:polity:de]
+  - id: cal.1965-11-08.libya
+    when: Nov. 8
+    date: '1965-11-08'
+    thread: libya
+    follows:
+      - cal.1965-09-01.libya
+      - cal.1965-10-16.libya
+    c: Newsom presents Johnson's letter of Sept. 1 to King Idris.
+    n: '[FRUS 1964–68, XXIV, doc. 74](https://history.state.gov/historicaldocuments/frus1964-68v24/d74) (source note). Made public: FRUS 1964–68, XXIV (1999). Names: Newsom, Johnson, Idris. Check: the place.'
+    tags: [name:newsom-david-d, name:johnson-lyndon-b, name:idris-i]
   - id: cal.1965-11-09.states-and-cities
     when: Nov. 9
     date: '1965-11-09'
@@ -3167,7 +3218,7 @@ entries:
       - cal.1965-11-10.china-leadership-2
       - cal.1965-11-10.china-leadership-9
     c: 'Shanghai''s *Wenhui bao* prints Yao Wenyuan''s "On the New Historical Play *Hai Rui Dismissed from Office*": the play''s returning of land and redressing of wrongs tied to the "go-it-alone" and "reversal" winds of 1962;{1} Wu Han charged with wanting to pull down the people''s communes and restore the landlords and rich peasants.{2} Some 10,000 words; printed in two local papers.{3} Wu Han, historian and vice-mayor of Peking, charged with speaking through Hai Rui for the overthrown imperialists, landlords, rich peasants, counter-revolutionaries, bad elements and rightists, against the dictatorship of the proletariat: "a poisonous weed."{4} Preparation from February; ten drafts in eight months, each flown to Peking by Zhang Chunqiao inside the script of *Taking Tiger Mountain by Strategy*; Mao read it three times.{5}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 10, 1965. Published: [[w.wenhui-bao]], Nov. 10, 1965. [[w.macfarquhar-maos-last-revolution]], 18 (the publication); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628 (Nov. 10, 1965; the book says Yao Wenyuan''s article, in the Shanghai *Wenhui bao*, on the historical play *Hai Rui Dismissed from Office* "opened the prelude to the Cultural Revolution"; footnote 1 (628) names Yao as then a member of the editorial board of *Jiefang ribao* and of the writing group of the Shanghai committee); [[w.macfarquhar-origins-of-the-cultural]], III, 249, 252 (Yao''s article, dated and titled; it is the first target on the eve of the Cultural Revolution, Wu Han, whom Mao had admired); [[w.macfarquhar-origins-of-the-cultural]], III, 445 (the article in the Shanghai *Wenhui bao*, kept secret from the Peking committee); [[w.deng-xiaoping-nianpu-1904]], III, 1880 (Nov. 10, 1965; the Shanghai Wenhui bao prints Yao Wenyuan 姚文元''s article ''On the new historical play *Hai Rui Dismisses the Official*''; the nianpu (footnote 2: Yao then editorial-board member of the Jiefang ribao and a member of the Shanghai Party committee''s writing group): the article was planned by Jiang Qing at Shanghai and approved by Mao before publication; it ties the play''s ''returning the land'' and ''redressing wrongs'' to the so-called ''go-it-alone wind'' and ''reversal wind'' of 1962, charges the author Wu Han 吴晗 (footnote 3: then vice-mayor of Peking) with wishing to pull down the people''s communes and restore the landlords'' and rich peasants'' rule, shocked the country and became the fuse of the Cultural Revolution); [[w.mao-zedong-zhuan]], VI, ch. 74 (Nov. 10 the Wenhui bao prints Yao Wenyuan''s article on Hai Rui Dismissed from Office, written at Jiang Qing''s planning; Mao saw it and agreed to its printing (Mao to foreign guests, 1967: Peking could not organize it, Shanghai did) (n.14)). [[w.yang-jisheng-tiandi-fanfu]], II, 1143 (planned by Mao, the fuse of the Cultural Revolution); [[w.peng-zhen-nianpu-1902]], IV, 447 (Nov. 10, 1965; *Wenhui bao* prints Yao Wenyuan''s article; the play''s author the historian and Peking vice-mayor Wu Han 吴晗, charged with speaking up through Hai Rui for the overthrown, "a poisonous weed"; planned by Jiang Qing with Zhang Chunqiao and Yao in Shanghai early in 1965 and written in secret); [[w.jian-zhou-enlai]], 529–30 (Yao Wenyuan''s essay in the *Wenhui bao*; the play by Wu Han, vice mayor of Peking); [[w.dikotter-cultural-revolution]], 48–49 n.16 (Yao, on Jiang Qing''s advice in a sanatorium for the summer; nine drafts, three edited by Mao; 10,000 words; Mao in Shanghai for it; printed in two local papers); [[w.pu-weihua-zalan-jiu-shijie]], 7; [[w.liu-jixian-ye-jianying-nianpu]], II, 932 (Nov. 10, 1965; Yao Wenyuan''s 姚文元 article in Shanghai''s 上海 *Wenhui bao* 文汇报, by this book the opening of the "Cultural Revolution"); [[w.chen-yun-nianpu-xiuding]], III, 150–51 (Mao approved the article''s publication and had it reprinted nationwide; under Jiang Qing and Zhang Chunqiao the attack soon grew into a campaign in literature and art, the prelude and fuse of the Cultural Revolution); [[w.zhu-de-nianpu-xinbian]], III, 1942 (Nov. 10, 1965; Shanghai''s *Wenhui bao* 文汇报 prints Yao Wenyuan''s 姚文元 "Ping xinbian lishiju ''Hai Rui baguan''" 评新编历史剧〈海瑞罢官〉 ("On the new historical play *Hai Rui Dismissed from Office*"); worked by Jiang Qing 江青 and Zhang Chunqiao 张春桥, it grows into a campaign of criticism and becomes the fuse of the "Cultural Revolution"); [[w.peng-dehuai-nianpu]], 792 (Nov. 10, 1965: Shanghai''s *Wenhui bao* 文汇报 prints Yao Wenyuan''s 姚文元 "Ping xinbian lishiju ''Hai Rui baguan''" 评新编历史剧〈海瑞罢官〉 ("On the new historical play *Hai Rui Dismissed from Office*"), which ties the play''s "returning the land" and "redressing wrongs" to the "go-it-alone wind" and the "wind of reversing verdicts," and those to Lushan 庐山 and Peng Dehuai 彭德怀); [[w.teiwes-tragedy-of-lin-biao]], 209 (prepared in secret with Mao''s blessing); [[w.dikotter-cultural-revolution]], 48; [[w.peng-zhen-nianpu-1902]], IV, 447; [[w.qian-xiangli-lishi-de-bianju]], 413–14; [[w.qian-xiangli-lishi-de-bianju]], 414–15, 526 and n.18 (the article''s charge that the play is a "poisonous weed"; the note cites the *Renmin ribao* of Nov. 30, 1965); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 180 n.137 (Yao''s article). The order: after [[cal.1965-11-10.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 445, 447). The order: after [[cal.1965-11-10.china-leadership-9]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1880, its order on the page). To check: [[w.fangeming-xiuzhengzhuyi-fenzi-fan]], 18 (cited by [[w.macfarquhar-maos-last-revolution]], 18 n.11); Yao Wenyuan, "On the new historical play *The Dismissal of Hai Rui*," [[w.wenhui-bao]], Nov. 10, 1965 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 249 n.1a); Mao Zedong 毛泽东, talk with Cabo 卡博 and Baluku 巴卢库, Feb. 3, 1967 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 74 n.14). Names: Yao Wenyuan, Wu Han, Zhang Chunqiao, Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 10, 1965. Published: [[w.wenhui-bao]], Nov. 10, 1965. [[w.macfarquhar-maos-last-revolution]], 18 (the publication); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628 (Nov. 10, 1965; the book says Yao Wenyuan''s article, in the Shanghai *Wenhui bao*, on the historical play *Hai Rui Dismissed from Office* "opened the prelude to the Cultural Revolution"; footnote 1 (628) names Yao as then a member of the editorial board of *Jiefang ribao* and of the writing group of the Shanghai committee); [[w.macfarquhar-origins-of-the-cultural]], III, 249, 252 (Yao''s article, dated and titled; it is the first target on the eve of the Cultural Revolution, Wu Han, whom Mao had admired); [[w.macfarquhar-origins-of-the-cultural]], III, 445 (the article in the Shanghai *Wenhui bao*, kept secret from the Peking committee); [[w.deng-xiaoping-nianpu-1904]], III, 1880 (Nov. 10, 1965; the Shanghai Wenhui bao prints Yao Wenyuan 姚文元''s article ''On the new historical play *Hai Rui Dismisses the Official*''; the nianpu (footnote 2: Yao then editorial-board member of the Jiefang ribao and a member of the Shanghai Party committee''s writing group): the article was planned by Jiang Qing at Shanghai and approved by Mao before publication; it ties the play''s ''returning the land'' and ''redressing wrongs'' to the so-called ''go-it-alone wind'' and ''reversal wind'' of 1962, charges the author Wu Han 吴晗 (footnote 3: then vice-mayor of Peking) with wishing to pull down the people''s communes and restore the landlords'' and rich peasants'' rule, shocked the country and became the fuse of the Cultural Revolution); [[w.mao-zedong-zhuan]], VI, ch. 74 (Nov. 10 the Wenhui bao prints Yao Wenyuan''s article on Hai Rui Dismissed from Office, written at Jiang Qing''s planning; Mao saw it and agreed to its printing (Mao to foreign guests, 1967: Peking could not organize it, Shanghai did) (n.14)). [[w.yang-jisheng-tiandi-fanfu]], II, 1143 (planned by Mao, the fuse of the Cultural Revolution); [[w.peng-zhen-nianpu-1902]], IV, 447 (Nov. 10, 1965; *Wenhui bao* prints Yao Wenyuan''s article; the play''s author the historian and Peking vice-mayor Wu Han 吴晗, charged with speaking up through Hai Rui for the overthrown, "a poisonous weed"; planned by Jiang Qing with Zhang Chunqiao and Yao in Shanghai early in 1965 and written in secret); [[w.jian-zhou-enlai]], 529–30 (Yao Wenyuan''s essay in the *Wenhui bao*; the play by Wu Han, vice mayor of Peking); [[w.dikotter-cultural-revolution]], 48–49 n.16 (Yao, on Jiang Qing''s advice in a sanatorium for the summer; nine drafts, three edited by Mao; 10,000 words; Mao in Shanghai for it; printed in two local papers); [[w.pu-weihua-zalan-jiu-shijie]], 7; [[w.liu-jixian-ye-jianying-nianpu]], II, 932 (Nov. 10, 1965; Yao Wenyuan''s 姚文元 article in Shanghai''s 上海 *Wenhui bao* 文汇报, by this book the opening of the "Cultural Revolution"); [[w.chen-yun-nianpu-xiuding]], III, 150–51 (Mao approved the article''s publication and had it reprinted nationwide; under Jiang Qing and Zhang Chunqiao the attack soon grew into a campaign in literature and art, the prelude and fuse of the Cultural Revolution); [[w.zhu-de-nianpu-xinbian]], III, 1942 (Nov. 10, 1965; Shanghai''s *Wenhui bao* 文汇报 prints Yao Wenyuan''s 姚文元 "Ping xinbian lishiju ''Hai Rui baguan''" 评新编历史剧〈海瑞罢官〉 ("On the new historical play *Hai Rui Dismissed from Office*"); worked by Jiang Qing 江青 and Zhang Chunqiao 张春桥, it grows into a campaign of criticism and becomes the fuse of the "Cultural Revolution"); [[w.peng-dehuai-nianpu]], 792 (Nov. 10, 1965: Shanghai''s *Wenhui bao* 文汇报 prints Yao Wenyuan''s 姚文元 "Ping xinbian lishiju ''Hai Rui baguan''" 评新编历史剧〈海瑞罢官〉 ("On the new historical play *Hai Rui Dismissed from Office*"), which ties the play''s "returning the land" and "redressing wrongs" to the "go-it-alone wind" and the "wind of reversing verdicts," and those to Lushan 庐山 and Peng Dehuai 彭德怀); [[w.teiwes-tragedy-of-lin-biao]], 209 (prepared in secret with Mao''s blessing); [[w.dikotter-cultural-revolution]], 48; [[w.peng-zhen-nianpu-1902]], IV, 447; [[w.qian-xiangli-lishi-de-bianju]], 413–14; [[w.qian-xiangli-lishi-de-bianju]], 414–15, 526 and n.18 (the article''s charge that the play is a "poisonous weed"; the note cites the *Renmin ribao* of Nov. 30, 1965); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 180 n.137 (Yao''s article); [[w.luthi-sino-soviet-split]], 194 (the attack on Wu). The order: after [[cal.1965-11-10.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 445, 447). The order: after [[cal.1965-11-10.china-leadership-9]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1880, its order on the page). To check: [[w.fangeming-xiuzhengzhuyi-fenzi-fan]], 18 (cited by [[w.macfarquhar-maos-last-revolution]], 18 n.11); Yao Wenyuan, "On the new historical play *The Dismissal of Hai Rui*," [[w.wenhui-bao]], Nov. 10, 1965 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 249 n.1a); Mao Zedong 毛泽东, talk with Cabo 卡博 and Baluku 巴卢库, Feb. 3, 1967 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 74 n.14). Names: Yao Wenyuan, Wu Han, Zhang Chunqiao, Mao Zedong.'
     src:
       c: 27bee15e
       rows:
@@ -3194,6 +3245,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 413–14: 5'
         - 'w.qian-xiangli-lishi-de-bianju 414–15, 526 and n.18: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.137: ?'
+        - 'w.luthi-sino-soviet-split 194: ?'
     gloss:
       title: Commentary
       text:
@@ -3249,10 +3301,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, vietnam, china-foreign]
-    c: 'Zhou has four talks, Nov. 10 and 11, with North Korea''s vice-premier Lee Ju-yeon, sent by Premier Kim Il Sung, on some international questions.{1} In the second talk, Nov. 11, Chen Yi, with Zhou, on Indonesia: "the ICP has a membership of three million. If only dozens of thousands resist resolutely, that will be fine. ... If the right-wing forces overthrow Sukarno, that might turn out to be a good thing"; the ICP would turn to armed struggle. Zhou: the second Asian-African Conference now impossible to hold.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 763 (Nov. 10–11, 1965); [[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 10–11, 1965; Building 4, Diaoyutai guesthouse; the four talks with Lee Ju-yeon: Nov. 10, 4 p.m.; Nov. 11, 8:30 a.m., 4 p.m. and 7:30 p.m.; Lee came on Kim Il Sung''s commission to hear Zhou''s views on some international questions); [[w.zhonghua-renmin-gongheguo-waijiao]], 68 (Nov. 10–12, 1965; the talks with Kim Il Sung''s special envoy, Vice-Premier Yi Ju Yon, and Foreign Minister Pak Seong Chol: Vietnam, Indonesia, the Korea–Japan treaty, the Afro-Asian conference''s postponement, war preparation, trade); [[w.jian-zhou-enlai]], 528–29 (Chen Yi, with Zhou, to the North Korean delegation: the PKI has three million members, "If only dozens of thousands resist resolutely, that will be fine"; the right''s overthrow of Sukarno "might turn out to be a good thing," the PKI turning to armed struggle; and Zhou''s word that the Asian-African conference cannot now be held; the note cites the second conversation, Nov. 11); [[w.jian-zhou-enlai]], 528–29, 529 nn.41, 44. Made public: 1993. To check: Second conversation by Zhou and Chen Yi with DPRK vice prime minister "Li Zhouyuan", November 11, 1965, 106-01476-06, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 529 n.41, n.44). Names: Zhou Enlai, Lee Ju-yeon, Chen Yi, Sukarno. Check: the Latin form of "Li Zhouyuan" 李周渊.'
+    c: 'Zhou has four talks, Nov. 10 and 11, with North Korea''s vice-premier Ri Ju-yon, sent by Premier Kim Il Sung, on some international questions.{1} In the second talk, Nov. 11, Chen Yi, with Zhou, on Indonesia: "the ICP has a membership of three million. If only dozens of thousands resist resolutely, that will be fine. ... If the right-wing forces overthrow Sukarno, that might turn out to be a good thing"; the ICP would turn to armed struggle. Zhou: the second Asian-African Conference now impossible to hold.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 763 (Nov. 10–11, 1965); [[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 10–11, 1965; Building 4, Diaoyutai guesthouse; the four talks with Ri Ju-yon: Nov. 10, 4 p.m.; Nov. 11, 8:30 a.m., 4 p.m. and 7:30 p.m.; Lee came on Kim Il Sung''s commission to hear Zhou''s views on some international questions); [[w.zhonghua-renmin-gongheguo-waijiao]], 68 (Nov. 10–12, 1965; the talks with Kim Il Sung''s special envoy, Vice-Premier Yi Ju Yon, and Foreign Minister Pak Seong Chol: Vietnam, Indonesia, the Korea–Japan treaty, the Afro-Asian conference''s postponement, war preparation, trade); [[w.jian-zhou-enlai]], 528–29 (Chen Yi, with Zhou, to the North Korean delegation: the PKI has three million members, "If only dozens of thousands resist resolutely, that will be fine"; the right''s overthrow of Sukarno "might turn out to be a good thing," the PKI turning to armed struggle; and Zhou''s word that the Asian-African conference cannot now be held; the note cites the second conversation, Nov. 11); [[w.jian-zhou-enlai]], 528–29, 529 nn.41, 44. Made public: 1993. To check: Second conversation by Zhou and Chen Yi with DPRK vice prime minister Ri Ju-yon, November 11, 1965, 106-01476-06, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 529 n.41, n.44). Korean Wikipedia gives 李周渊 as 리주연 (Ri Ju-yon). Names: Zhou Enlai, Ri Ju-yon, Chen Yi, Sukarno.'
     src:
-      c: d70f18fe
+      c: a453935e
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 763: ?'
         - 'w.zhou-enlai-waijiao-huodong 485: 1'
@@ -3260,7 +3312,7 @@ entries:
         - 'w.jian-zhou-enlai 528–29: ?'
         - 'via x.1965-11-11.zhou-chen-yi-second-conversation-yi-chu-yon: ?'
         - 'w.jian-zhou-enlai 528–29, 529 nn.41, 44: 2'
-    tags: [name:zhou-enlai, polity:prc, polity:dprk, vis:only:prc+dprk, name:lee-ju-yeon, name:chen-yi, name:sukarno, ok:note-substance, a:polity:dprk, a:polity:id]
+    tags: [name:zhou-enlai, polity:prc, polity:dprk, vis:only:prc+dprk, name:ri-ju-yon, name:chen-yi, name:sukarno, ok:note-substance, a:polity:dprk, a:polity:id]
   - id: cal.1965-11-10.china-leadership-4
     when: Nov. 10
     date: '1965-11-10'
@@ -3773,13 +3825,13 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Zhou accompanies Lee Ju-yeon, North Korea's vice-premier, to the airport.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 12, 1965; morning; Beijing airport). Made public: [[w.zhou-enlai-waijiao-huodong]], 485 (1993; marking not seen). Names: Zhou Enlai, Lee Ju-yeon.'
+    c: Zhou accompanies Ri Ju-yon, North Korea's vice-premier, to the airport.
+    n: '[[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 12, 1965; morning; Beijing airport). Made public: [[w.zhou-enlai-waijiao-huodong]], 485 (1993; marking not seen). Names: Zhou Enlai, Ri Ju-yon.'
     src:
-      c: 81466c46
+      c: 33a24a13
       rows:
         - 'w.zhou-enlai-waijiao-huodong 485: all'
-    tags: [polity:prc, name:zhou-enlai, name:lee-ju-yeon, a:polity:dprk]
+    tags: [polity:prc, name:zhou-enlai, name:ri-ju-yon, a:polity:dprk]
     time_range:
       - 1965-11-11T22:00Z
       - 1965-11-12T04:00Z
@@ -3874,9 +3926,9 @@ entries:
     date: '1965-11-12'
     thread: china-foreign
     also: [japan]
-    c: Chen Yi 陈毅 receives the Kyoto academic delegation led by "Lutian Rangzhi" 芦田让治.
-    n: '[[w.chen-yi-nianpu]], 1133. Made public: [[w.chen-yi-nianpu]], 1133 (1995; marking not seen). Names: Chen Yi. Check: the Latin form of "Lutian Rangzhi" 芦田让治.'
-    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, a:place:kyoto]
+    c: Chen Yi 陈毅 receives the Kyoto academic delegation led by Ashida Jōji 芦田让治.
+    n: '[[w.chen-yi-nianpu]], 1133. Made public: [[w.chen-yi-nianpu]], 1133 (1995; marking not seen). The National Diet Library''s authority record reads 芦田让治 as Ashida Jōji. Names: Chen Yi, Ashida Jōji.'
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, a:place:kyoto, name:ashida-joji]
   - id: cal.1965-11-12.china-leadership-8
     when: Nov. 12
     date: '1965-11-12'
@@ -4030,10 +4082,10 @@ entries:
       - peking
       - shanghai
     thread: china-mao
-    c: Mao leaves Peking by train for Shanghai;{1} he tours East China, to Nov. 19, stopping briefly.{2} Jiang Qing tells him of Peking's silence.{3} He spends the next eight months alternating between Shanghai and a few other cities of the lower Yangtze, Hangzhou and Wuhan among them.{4} He will not set foot in Peking again until mid-July.{5}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 446; [[w.mao-zedong-zhuan]], VI, ch. 74 (from Tianjin, Nov. 12, by Jinan, Xuzhou, Bengbu and Nanjing, hearing the local heads at each, to Shanghai Nov. 17; in January Mao tells Tao Zhu and Wang Renzhong he heard no response from Tianjin to Nanchang (n.16)); [[w.qian-xiangli-lishi-de-bianju]], 417 (Mao leaves Peking Nov. 13, reaches Shanghai Nov. 19, then Hangzhou; the tour keeps Mao away from Peking more than half a year); [[w.macfarquhar-maos-last-revolution]], 19 (the departure by train after Nov. 10; the eight months; mid-July). Made public: 1989 ([[w.al-zhongguo-gongchan-dang-zhizheng]]); the tours again in *Dangde wenxian*, 2005 ([[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18). To check: [[w.al-zhongguo-gongchan-dang-zhizheng]], 265 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 446 n.97a); [[w.mao-zedong-jingji-nianpu]], 633–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 446 n.97b); Mao Zedong 毛泽东, talk with Tao Zhu 陶铸, Wang Renzhong 王任重, Chen Yu 陈郁 and Zhang Pinghua 张平化, Jan. 12, 1966 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 74 n.16); [[w.mao-zedong-yu-zhejiang]], 165–69 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.17, for Mao''s villa at Hangzhou); [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18). See [[cal.1965-11-10.china-leadership]]. Names: Mao Zedong, Jiang Qing. Check: the *Mao Zedong zhuan* has Mao reach Shanghai Nov. 17 (VI, ch. 74). Check: the day of the departure from Peking: MacFarquhar ([[w.macfarquhar-maos-last-revolution]], 19) has it after Nov. 10, by train for Shanghai; Qian has Mao leave Nov. 13; the *Mao Zedong zhuan* has him set out from Tianjin Nov. 12. Check: whether [[w.mao-zedong-yu-zhejiang]], 165–69 (1993; n.17) prints Mao''s stays at Hangzhou of these months; if so, Made public: 1993.'
+    c: Mao leaves Peking by train for Shanghai;{1} he tours East China, to Nov. 19, stopping briefly.{2} Jiang Qing tells him of Peking's silence.{3} In Shanghai, where he starts to prepare his next move against his opponents in the capital, Mao sets up his own Cultural Revolution group under Jiang Qing.{6} He spends the next eight months alternating between Shanghai and a few other cities of the lower Yangtze, Hangzhou and Wuhan among them.{4} He will not set foot in Peking again until mid-July.{5}
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 446; [[w.mao-zedong-zhuan]], VI, ch. 74 (from Tianjin, Nov. 12, by Jinan, Xuzhou, Bengbu and Nanjing, hearing the local heads at each, to Shanghai Nov. 17; in January Mao tells Tao Zhu and Wang Renzhong he heard no response from Tianjin to Nanchang (n.16)); [[w.qian-xiangli-lishi-de-bianju]], 417 (Mao leaves Peking Nov. 13, reaches Shanghai Nov. 19, then Hangzhou; the tour keeps Mao away from Peking more than half a year); [[w.macfarquhar-maos-last-revolution]], 19 (the departure by train after Nov. 10; the eight months; mid-July). [[w.luthi-sino-soviet-split]], 296. Made public: 1989 ([[w.al-zhongguo-gongchan-dang-zhizheng]]); the tours again in *Dangde wenxian*, 2005 ([[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18). To check: [[w.al-zhongguo-gongchan-dang-zhizheng]], 265 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 446 n.97a); [[w.mao-zedong-jingji-nianpu]], 633–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 446 n.97b); Mao Zedong 毛泽东, talk with Tao Zhu 陶铸, Wang Renzhong 王任重, Chen Yu 陈郁 and Zhang Pinghua 张平化, Jan. 12, 1966 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 74 n.16); no. 2 (2005), 44–49 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18); [[w.mao-zedong-yu-zhejiang]], 165–69 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.17, for Mao''s villa at Hangzhou); [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30. See [[cal.1965-11-10.china-leadership]]. Names: Mao Zedong, Jiang Qing. Check: the *Mao Zedong zhuan* has Mao reach Shanghai Nov. 17 (VI, ch. 74). Check: the day of the departure from Peking: MacFarquhar ([[w.macfarquhar-maos-last-revolution]], 19) has it after Nov. 10, by train for Shanghai; Qian has Mao leave Nov. 13; the *Mao Zedong zhuan* has him set out from Tianjin Nov. 12. Check: whether [[w.mao-zedong-yu-zhejiang]], 165–69 (1993; n.17) prints Mao''s stays at Hangzhou of these months; if so, Made public: 1993.'
     src:
-      c: dd95a0a5
+      c: d8260c91
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 446: 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 446 n.97a: 2, 3'
@@ -4041,6 +4093,7 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 74: 2, 3'
         - 'w.qian-xiangli-lishi-de-bianju 417: 2, 3, 5'
         - 'w.macfarquhar-maos-last-revolution 19: 1, 4, 5'
+        - 'w.luthi-sino-soviet-split 296: 6'
     tags: [polity:prc, name:mao-zedong, name:jiang-qing, vis:only:prc, a:place:peking, a:place:shanghai, a:polity:prc, a:place:yangtze, a:place:hangzhou, a:place:wuhan]
     aliases: [cal.1965-11.china-leadership-4]
   - id: cal.1965-11-13.china-leadership-6
@@ -4423,8 +4476,18 @@ entries:
     date: '1965-11-15'
     place: washington
     thread: court
-    c: '*Albertson v. Subversive Activities Control Board*, [382 U.S. 70](https://tile.loc.gov/storage-services/service/ll/usrep/usrep382/usrep382070/usrep382070.pdf): members of the Communist Party cannot be compelled to register under the Subversive Activities Control Act; registration would incriminate them. Brennan for the Court, 8–0; White not participating.'
-    n: '*Communist Party v. Subversive Activities Control Board*.'
+    c: '*Albertson v. Subversive Activities Control Board*, [382 U.S. 70](https://tile.loc.gov/storage-services/service/ll/usrep/usrep382/usrep382070/usrep382070.pdf): members of the Communist Party cannot be compelled to register under the Subversive Activities Control Act;{1} registration would incriminate them.{3} Brennan for the Court, 8–0; White not participating.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '*Communist Party v. Subversive Activities Control Board*. [[w.sen-church-final-report-book-ii]], 41 n.82; [[w.sen-church-final-report-book-iii]], 427 n.195; [[w.sen-church-final-report-book-iii]], 537 n.596.'
+    src:
+      c: c429e6c2
+      rows:
+        - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep382/usrep382070/usrep382070.pdf: 1'
+        - 'w.sen-church-final-report-book-ii 41 n.82: 3'
+        - 'w.sen-church-final-report-book-iii 427 n.195: 1, 3, 4'
+        - 'w.sen-church-final-report-book-iii 537 n.596: 3'
     time_range:
       - 1965-11-15T14:00Z
       - 1965-11-15T22:00Z
@@ -4520,17 +4583,49 @@ entries:
     when: Nov. 15–18
     date: '1965-11-15'
     thread: china-zhou
-    c: 'Zhou attends the enlarged Politburo meeting, Nov. 15–18, on the 1966 plan, construction priorities and half-work, half-study.{1} Nov. 16: not to let anyone take half-work half-study as meaning now to abolish the three great differences; the direction is firm but abolition takes a long time; it is a matter of policy and direction; the aim of education: serve the proletariat''s politics, join production and labor, and half-work half-study will train young people with socialist awareness and learning.{2} Nov. 17–18, on the national economic plan: the Third Plan took nine months to feel out, has a first summing up, nearer reality, now firm it up;{3} "prepare for war, prepare for famine, for the people" is both strategic line and present work; farming central to it: rely on peasants, the collective, science; war preparation and third-front building do not mean neglecting farming; spend less, do more. Proposes the Center approve. The meeting decides to push trials and spread half-work half-study and half-farm half-study schooling, and agrees with Liu''s "five years'' trial, ten years'' spread, a little more trial if needed", and approves the 1966 capital construction plan in principle.{4}'
+    c: Zhou attends the enlarged Politburo meeting, Nov. 15–18, on the 1966 plan, construction priorities and half-work, half-study.{1} The meeting decides to push trials and spread half-work half-study and half-farm half-study schooling, and agrees with Liu's "five years' trial, ten years' spread, a little more trial if needed", and approves the 1966 capital construction plan in principle.{6} Zhou on half-work, half-study and on the national plan (below).{7}
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628 (Nov. 15 and 16, 1965; Liu presides at the enlarged Politburo meeting again on the system of urban half-work, half-study education and says the industrial departments are both production teams and teaching teams and must attend to education, and that young people at labor need care for health, with hours not too long or heavy; some half-work, half-study schools have heavy labor and heavy lessons too); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628–29 (Nov. 17 and 18, 1965; Liu presides at the enlarged Politburo meeting, which hears Yu Qiuli on the national planning conference, Gu Mu on capital construction, Zhao Erlu on the defense industry and Wu Bo on finance, and in principle approves the 1966 national economic plan); [[w.peng-zhen-nianpu-1902]], IV, 448 (Nov. 15–18, 1965; Peng Zhen at the enlarged Politburo under Liu Shaoqi, again on half-work, half-study in the cities and on the 1966 plan and the priorities of construction); [[w.zhu-de-nianpu-xinbian]], III, 1943 (Nov. 15–16, 1965; Zhu De 朱德 at the enlarged Politburo meeting 中共中央政治局扩大会议, again on half-work, half-study in the cities; Nov. 17–18, at the enlarged Politburo meeting, which hears Yu Qiuli 余秋里, first deputy chairman of the State Planning Commission 国家计委, on the national planning conference, Gu Mu 谷牧, chairman of the State Construction Commission 国家建委, on capital construction, Zhao Erlu 赵尔陆, standing deputy director of the National Defense Industry Office 国防工办, on the defense industry, and Wu Bo 吴波, Vice-Minister of Finance 财政部副部长, on the finances, and approves in principle the 1966 plan and its construction priorities). Made public: 1996. Names: Zhou Enlai, Liu Shaoqi.'
     src:
-      c: b0bf63a4
+      c: 625d31b3
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 1, 3'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 448: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1943: ?'
     tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, vis:only:prc]
+  - id: cal.1965-11-15.china-zhou
+    when: Nov. 15–18
+    date: '1965-11-15'
+    thread: china-zhou
+    also: [china-propaganda]
+    part_of: cal.1965-11-15.china-leadership-4
+    c: 'At the enlarged Politburo meeting: Nov. 16, Zhou Enlai: not to let anyone take half-work half-study as meaning now to abolish the three great differences; the direction is firm but abolition takes a long time; it is a matter of policy and direction; the aim of education: serve the proletariat''s politics, join production and labor, and half-work half-study will train young people with socialist awareness and learning.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965). Made public: 1996. See [[cal.1965-11-15.china-leadership-4]]. Names: Zhou Enlai.'
+    src:
+      c: ee73060f
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+  - id: cal.1965-11-15.china-zhou-2
+    when: Nov. 15–18
+    date: '1965-11-15'
+    thread: china-zhou
+    also: [china-economy, china-third-front, china-agriculture]
+    follows:
+      - cal.1965-11-15.china-zhou
+    part_of: cal.1965-11-15.china-leadership-4
+    c: 'At the enlarged Politburo meeting: Nov. 17–18, Zhou Enlai on the national economic plan: the Third Plan took nine months to feel out, has a first summing up, nearer reality, now firm it up;{3} "prepare for war, prepare for famine, for the people" is both strategic line and present work; farming central to it: rely on peasants, the collective, science; war preparation and third-front building do not mean neglecting farming; spend less, do more. Proposes the Center approve.{5}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 764–65 (Nov. 15–18, 1965); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 628–29 (Nov. 17 and 18, 1965; Liu presides at the enlarged Politburo meeting, which hears Yu Qiuli on the national planning conference, Gu Mu on capital construction, Zhao Erlu on the defense industry and Wu Bo on finance, and in principle approves the 1966 national economic plan). Made public: 1996. See [[cal.1965-11-15.china-leadership-4]]. Names: Zhou Enlai.'
+    src:
+      c: e85eb628
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 764–65: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 628–29: 3'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1965-11-15.china-leadership-5
     when: Nov. 15
     date: '1965-11-15'
@@ -5008,7 +5103,7 @@ entries:
     when: Nov. 17
     date: '1965-11-17'
     thread: desegregation-schools
-    also: [civil-rights-the-executive]
+    also: [civil-rights-commission]
     c: 'Johnson asks the Civil Rights Commission to study segregation in fact: "racial isolation in the schools persists—both in the North and the South—because of housing patterns, school districting, economic stratification and population movements."'
     n: 'Letter Requesting a Study of Racial Isolation as a Barrier to Quality in Education, [1965 Pub. Papers 1116](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=590) (Nov. 17, 1965). [[w.califano-triumph-and-tragedy-of]], 74. Names: Johnson.'
     src:
@@ -7101,6 +7196,7 @@ entries:
     when: Nov. 25
     date: '1965-11-25'
     thread: vietnam-force-levels
+    also: [taiwan]
     c: The Republic of China gives the South Vietnamese air force two C-46s, on trial, with Chinese crews, as cargo carriers. Its 20 political warfare advisers in the country since October 1964.
     n: '[[w.macv-command-history-1965]], 73. To check: Saigon Daily News, 26 Nov 65 (cited by [[w.macv-command-history-1965]], 73 n.285).'
     src:
@@ -8247,6 +8343,15 @@ entries:
         - 'w.ambrose-nixon vol. 2, 75: all'
         - 'via w.ambrose-nixon II, 76 n.41: all'
     tags: [a:place:moscow, a:place:peking]
+  - id: cal.1965-11-28.china-moscow
+    when: Nov. 28
+    date: '1965-11-28'
+    place: moscow
+    thread: china-moscow
+    also: [soviet-union, vietnam-diplomacy]
+    c: Brezhnev writes Mao that he will not help the "unprincipled squabbles" become China's excuse for refusing to defend Vietnam; the public disunity gives the Americans a pretext to escalate; the two parties and peoples should act together "in the struggle for the liberation of [all] peoples from the yoke of exploitation and for the construction of a communist society."
+    n: '[[w.luthi-sino-soviet-split]], 333. Made public: 2008 ([[w.luthi-sino-soviet-split]], 333). To check: CPSU Central Committee, letter to the Chinese Central Committee of Nov. 28, 1965, attacking the *Renmin ribao*–*Hongqi* editorial of Nov. 11 (cited by [[w.luthi-sino-soviet-split]], 333 n.217). Names: Brezhnev, Mao Zedong.'
+    tags: [name:brezhnev-leonid, name:mao-zedong, a:polity:prc]
   - id: cal.1965-11-29.vietnam
     when: Nov. 29
     date: '1965-11-29'
@@ -8530,8 +8635,14 @@ entries:
     place: new-york-city
     thread: king
     also: [intelligence]
-    c: A microphone goes into King's room at the Americana Hotel, New York, the FBI having learned that day of his visit; it comes out Nov. 30.
-    n: '[[w.sen-church-final-report-book-iii]], 127. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Baumgardner to Sullivan, Nov. 29, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127); FBI Director to Attorney General, Dec. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127). Names: King. Check: the report''s text (127) gives "November 9"; the memorandum it quotes, its footnote and its list (120) give Nov. 29.'
+    c: A microphone goes into King's room at the Americana Hotel, New York, the FBI having learned that day of his visit;{1} it comes out Nov. 30.{2}
+    n: '[[w.sen-church-final-report-book-iii]], 127; [[w.sen-church-final-report-book-ii]], 220 n.59. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Baumgardner to Sullivan, Nov. 29, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127); FBI Director to Attorney General, Dec. 1, 1965 (cited by [[w.sen-church-final-report-book-iii]], 127). Names: King. Check: the report''s text (127) gives "November 9"; the memorandum it quotes, its footnote and its list (120) give Nov. 29.'
+    src:
+      c: d62dd3a0
+      rows:
+        - 'w.sen-church-final-report-book-iii 127: 1, 2'
+        - 'w.sen-church-final-report-book-ii 220 n.59: 1, 2'
+        - 'via w.sen-church-final-report-book-iii 127 n.204: 1'
     tags: [name:king-martin-luther-jr, a:place:new-york-city]
   - id: cal.1965-11-29.alabama-5
     when: Nov. 29
@@ -8720,11 +8831,12 @@ entries:
     thread: vietnam-clifford-trip
     also: [press]
     c: 'Kissinger to the Associated Press: Foisie''s article "wholly in error." To Clifford by telephone, then by letter from Harvard: at Zorthian''s request he met some newsmen, off the record, on his next-to-last day in Saigon; Clifford''s name never mentioned.'
-    n: '[[w.clifford-counsel-to-the-president-2]], 431–32. See [[cal.1965-11-02.vietnam]]. Names: Kissinger, Clifford, Zorthian. Check: the days.'
+    n: '[[w.clifford-counsel-to-the-president-2]], 431–32; [[w.black-richard-m-nixon]], 545 (the off-record press lunch and the correspondence denying the words). See [[cal.1965-11-02.vietnam]]. Names: Kissinger, Clifford, Zorthian. Check: the days.'
     src:
       c: 3a07b621
       rows:
         - 'w.clifford-counsel-to-the-president-2 431–32: all'
+        - 'w.black-richard-m-nixon 545: ?'
     tags: [name:kissinger-henry-a, name:clifford-clark, name:zorthian-barry, a:place:saigon]
   - id: cal.1965-11.vietnam-2
     when: Nov., after the talk at the Ranch
@@ -9511,7 +9623,7 @@ entries:
   - id: cal.1965-11.china-2
     when: Nov.
     date: 1965-11
-    thread: china
+    thread: china-foreign
     also: [taiwan]
     c: The UN General Assembly's vote on whether Peking or Taipei should hold China's seat ends in a draw, the first time in UN history.{1} The "important question" rule is upheld by a margin of seven votes.{2}
     n: '[FRUS 1964–68, XXX, doc. 151](https://history.state.gov/historicaldocuments/frus1964-68v30/d151) (Goldberg''s review: the 47–47 vote). [FRUS 1964–68, XXX, doc. 143](https://history.state.gov/historicaldocuments/frus1964-68v30/d143) (Sisco, on the last Assembly: 47–47). [[w.jian-zhou-enlai]], 527; [[w.friedman-shadow-cold-war]], 116 (the African states in the 1965 vote: eighteen for, ten against, eight abstaining). Made public: [[w.ogunsanwo-chinas-policy-in-africa]], 115–19 (1974). Check: the day. To check: [[w.ogunsanwo-chinas-policy-in-africa]], 115–19 (cited by [[w.friedman-shadow-cold-war]], 116 n.66). Check: whether [[w.ogunsanwo-chinas-policy-in-africa]] prints the act; if not, the next in line is [[w.friedman-shadow-cold-war]], 116 (2015).'
@@ -9543,12 +9655,14 @@ entries:
     thread: indonesia
     also: [communist-parties-abroad]
     c: Aidit, chairman of the Indonesian Communist Party, arrested and executed.
-    n: '[[w.jian-zhou-enlai]], 529; [[w.kang-sheng-nianpu]], 371 n.1839 (Aidit arrested in November and killed). Check: the day. The Kang Sheng chronology (371 n.1839) has Aidit arrested and killed in November.'
+    n: '[[w.jian-zhou-enlai]], 529; [[w.kang-sheng-nianpu]], 371 n.1839 (Aidit arrested in November and killed); [[w.black-richard-m-nixon]], 493. Check: the day. The Kang Sheng chronology (371 n.1839) has Aidit arrested and killed in November. Check: Black, 493, has Aidit dragged from a motor scooter and beaten to death.'
     src:
       c: af1775d4
       rows:
         - 'w.jian-zhou-enlai 529: all'
         - 'w.kang-sheng-nianpu 371 n.1839: ?'
+        - 'w.black-richard-m-nixon 493: all'
+        - 'via w.black-richard-m-nixon 494 n.49: all'
     tags: [polity:id]
   - id: cal.1965-11.china-leadership-18
     when: Nov., mid
@@ -10066,6 +10180,7 @@ entries:
     when: Nov., before Thanksgiving
     date: 1965-11
     at: before 1965-11-25
+    place: montgomery
     thread: alabama
     also: [women]
     c: Lurleen Wallace learns from Perry and the house physician at St. Margaret's Hospital that a biopsy shows uterine cancer; Perry calls it usually treatable, but she takes it for a death sentence.
@@ -10103,18 +10218,19 @@ entries:
         - 'w.black-richard-m-nixon 481: 3'
         - 'via w.ambrose-nixon II, 75 n.39: 2'
         - 'via w.black-richard-m-nixon 482 n.33: 3'
-    gloss:
-      title: Commentary
-      text:
-        - 'LaRue (later): Nixon "saw the pitfalls of extreme ideology" ([[w.witcover-resurrection-of-richard-nixon]], 120).'
     tags: [name:nixon-richard-m, name:larue-frederick-c, city:albuquerque, ok:fields-place, name:benson-ezra-taft, name:eisenhower-dwight-d, a:place:albuquerque, a:place:mississippi]
   - id: cal.1965-11.maryland
     when: Nov.
     date: 1965-11
     thread: maryland
     also: [elections-1968-nixon]
-    c: 'By Dutch Moore, Agnew writes Nixon, whom he does not know, to sound him on his plans, and gets no answer until January or February; Agnew meanwhile: "That damn Nixon, he won''t even answer your letters. No wonder he can''t get elected."'
-    n: '[[w.witcover-white-knight]], 123–24. Names: Agnew, Nixon, Moore. Check: the month of the letter.'
+    c: 'Agnew writes Richard Nixon, whom he does not know, about November to sound him out on his political plans. By Dutch Moore''s later account he gets no answer until maybe January or February, and says: "That damn Nixon, he won''t even answer your letters. No wonder he can''t get elected." What Nixon eventually writes, Moore says he does not know.{1} Nixon''s files hold correspondence going back to 1964, when Agnew promises to help him if he runs for president.{2}'
+    n: '[[w.witcover-white-knight]], 123–24; [[w.black-richard-m-nixon]], 534 n.. Check: Black, 534 n., has Agnew corresponding with Nixon from 1964; Witcover has Agnew not knowing Nixon in late 1965. Check: Black, 534 n., has correspondence with Agnew from 1964; Witcover has Agnew write Nixon, whom he does not know, about November 1965. Names: Agnew, Nixon, Moore.'
+    src:
+      c: ea224786
+      rows:
+        - 'w.witcover-white-knight 123–24: 1'
+        - 'w.black-richard-m-nixon 534 n.: 2'
     tags: [name:agnew-spiro-t, name:nixon-richard-m, name:ormsby-s-moore, a:polity:nl]
   - id: cal.1965-11.republican-party-5
     when: Nov.
@@ -10144,3 +10260,79 @@ entries:
     c: 'The California Poll, three months after Watts: more than half disapprove of Brown, less popular than Senator George Murphy, Unruh, Yorty and even Anderson.'
     n: '[[w.rarick-california-rising]], 338 and nn. 89, 90. To check: California Poll, Nov. 30, 1965 (cited by [[w.rarick-california-rising]], 338 n.90). Names: Brown, Unruh, Yorty, Anderson, Murphy.'
     tags: [state:ca, name:brown-edmund-g, name:unruh-jesse-m, name:yorty-sam, name:anderson-glenn-m, name:murphy-george, a:place:california]
+  - id: cal.1965-11.china-mao-foreign
+    when: Nov., early
+    date: 1965-11
+    at: before 1965-11-01
+    place: peking
+    thread: china-mao-foreign
+    also: [vietnam-hanoi, china-moscow]
+    c: Mao tells Hồ Chí Minh in Peking not to negotiate, for "Vietnam will win" the war anyway; China will give relatively little aid to the DRV, the most of it through military action against the United States in Laos, Thailand and Cambodia, and Hồ should cut all ties with the revisionist Soviets, warning the Workers' Party what position it would be in once revisionism had left the stage.
+    n: '[[w.luthi-sino-soviet-split]], 330. Made public: 2008 ([[w.luthi-sino-soviet-split]], 330). To check: Winzer to Ulbricht, Stoph and Honecker, Dec. 21, 1965, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), NY 4182/1222, 95–96 (cited by [[w.luthi-sino-soviet-split]], 331 n.203); Ivan Dimitrov, adviser, report, Dec. 14, 1965, Arkhiv na Ministerstvoto na Vnshnite Raboti [Archive of the Ministry of Foreign Relations] (AMVnR), o.22, a.e.1549, 7–9 (cited by [[w.luthi-sino-soviet-split]], 331 n.203). Names: Mao Zedong, Hồ Chí Minh. Check: the day of the visit.'
+    tags: [name:mao-zedong, name:ho-chi-minh, a:place:peking, a:polity:prc, a:polity:us, a:polity:la, a:polity:th, a:polity:kh, a:polity:ussr]
+  - id: cal.1965-11.vietnam-hanoi
+    when: Nov.
+    date: 1965-11
+    place: hanoi
+    thread: vietnam-hanoi
+    also: [china-moscow, soviet-union]
+    c: 'Back in Hanoi Hồ Chí Minh tells a plenum of the Workers'' Party he is "disappointed" with Peking: "[It is] . . . astonishing that those who do not agree with the attitude of the VWP in all questions . . . supply greater and more unselfish aid. Those forces, with which the VWP has a lot of common points of view, . . . at the moment render less support than they are capable of."'
+    n: '[[w.luthi-sino-soviet-split]], 330–31. Made public: 2008 ([[w.luthi-sino-soviet-split]], 330). To check: Winzer to Ulbricht, Stoph and Honecker, Dec. 21, 1965, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), NY 4182/1222, 95–96 (cited by [[w.luthi-sino-soviet-split]], 331 n.203); Ivan Dimitrov, adviser, report, Dec. 14, 1965, Arkhiv na Ministerstvoto na Vnshnite Raboti [Archive of the Ministry of Foreign Relations] (AMVnR), o.22, a.e.1549, 7–9 (cited by [[w.luthi-sino-soviet-split]], 331 n.203). Names: Hồ Chí Minh. Check: the plenum and the day.'
+    tags: [name:ho-chi-minh, a:place:hanoi, a:place:peking]
+  - id: cal.1965-11.china-polemic
+    when: Nov., late
+    date: 1965-11
+    at: before 1965-11-21
+    place: moscow
+    thread: china-polemic
+    also: [soviet-union, china-moscow]
+    c: '*Pravda* says the Soviet party has striven for the revolutionary forces'' cohesion by "refrain[ing] over a year from open polemics" and charges the Chinese party with harming "the entire international Communist and liberation movement."'
+    n: '[[w.luthi-sino-soviet-split]], 333. To check: [[w.new-york-times]], Nov. 28, 1965, 1, 3 (cited by [[w.luthi-sino-soviet-split]], 333 n.216).'
+    tags: [a:polity:prc]
+  - id: cal.1965-11.intelligence-3
+    when: Nov.
+    date: 1965-11
+    place: washington
+    thread: intelligence
+    also: [press]
+    follows:
+      - cal.1965-06-07.intelligence
+    c: The FBI recommends ending its wiretaps on the anti-Communist newsletter's editor and a lawyer, since nothing shows that they get information from the executive branch and coverage is "highly unlikely" to show it. The lawyer's tap ends Nov. 2, the editor's Nov. 10.
+    n: '[[w.sen-church-final-report-book-iii]], 323. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: R. D. Cotter to W. C. Sullivan, Nov. 3, 1965 (cited by [[w.sen-church-final-report-book-iii]], 323 n.206a); J. Edgar Hoover to the Attorney General, Nov. 16, 1965 (cited by [[w.sen-church-final-report-book-iii]], 323 n.206b). The order: after [[cal.1965-06-07.intelligence]], the sequence the page gives. Names: Cotter, Sullivan, Hoover. Check: the place.'
+    tags: [name:r-d-cotter, name:sullivan-william-c, name:hoover-j-edgar]
+  - id: cal.1965.vietnam
+    when: Nov.
+    date: 1965-11
+    thread: vietnam
+    also: [elections-1968]
+    c: Romney, back from Vietnam, lauds the war effort.
+    n: '[[w.buchanan-greatest-comeback]], 131. Check: the month is that of Romney''s visit to Vietnam by the public record (November 1965); Buchanan gives the year. Names: Romney. Check: the month and words.'
+    tags: [name:romney-george-w]
+  - id: cal.1965.maryland-8
+    when: Nov., after the 2nd
+    date: 1965-11
+    at: after 1965-11-02
+    place: towson
+    thread: maryland
+    also: [elections-1965]
+    follows:
+      - cal.1965-11-02.states-and-cities
+    c: 'Agnew, preaching party unity, shares the rejoicing at John V. Lindsay''s election as mayor of New York, but fears that William F. Buckley Jr.''s Conservative candidacy against him may set off other split campaigns: "But if the candidate can surmount the difficulties the way Lindsay did, it will quickly go out of favor."'
+    n: '[[w.witcover-white-knight]], 121. The election was Nov. 2. The order: after [[cal.1965-11-02.states-and-cities]], the remark being on the election''s result ([[w.witcover-white-knight]], 121). See [[cal.1965-11-02.states-and-cities]]. Names: Agnew, Lindsay, Buckley.'
+    tags: [name:agnew-spiro-t, name:lindsay-john-v, name:buckley-william-f-jr, a:place:new-york-city]
+  - id: cal.1965-11.republican-party-6
+    when: Nov.
+    date: 1965-11
+    thread: republican-party
+    also: [elections-1968-nixon]
+    part_of: cal.1965-11.republican-party-4
+    c: By LaRue's later account, what marks Nixon out is that Nixon sees the pitfalls of extreme ideology.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 120. Names: LaRue, Nixon.'
+    tags: [name:larue-frederick-c, name:nixon-richard-m]
+  - id: cal.1965-11.middle-east-iran-arms-4
+    when: Nov.
+    date: 1965-11
+    thread: middle-east-iran-arms
+    c: The Shah presses the United States for more arms credit; a U.S. military survey team is then sent to reassess the threat to Iran.
+    n: '[FRUS 1964–68, XXII, doc. 220](https://history.state.gov/historicaldocuments/frus1964-68v22/d220). Made public: FRUS 1964–68, XXII (1999). Names: Pahlavi. Check: the day of the survey team.'
+    tags: [name:pahlavi-mohammed-reza, a:polity:us, a:polity:ir]

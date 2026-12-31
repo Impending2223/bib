@@ -105,7 +105,12 @@ def title_case_left(d, path=""):
 
 # "The risks are told apart.": words on where our own entries tell a thing (the owner, Dec. 29, 2026; told_apart.py)
 POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )?parts?)\b|"
-                     r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])")
+                     r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])|"
+                     # "The letter apart.", "Parts: the terms; the close.", "Those present.", "with his answer, in a part."
+                     r"(?:^|(?<=[.;!?”\"}]) )(?:(?:The|Its|His|Her|Their|Other)\b(?![^.;:]*\b(?:far|poles|yards|miles|fall\w*|fell|"
+                     r"gr[eo]w\w*|drift\w*|c[ao]m\w+|sta(?:y|nd)\w*|keeps?|kept|pull\w*|t[eo]r[en]\w*)\b)[^.;:]{2,90}?,? apart\.|Parts: |"
+                     r"Those present\.|[^.;:]{2,100}(?:, in a part|set out in the parts|\b(?:is|are) in (?:a|the|its|their) "
+                     r"(?:own )?(?:parts?|entry|entries))[.;])")
 
 
 def text_findings(lst, e):

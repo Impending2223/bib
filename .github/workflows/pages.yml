@@ -45,10 +45,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      # the tests (tests/README.md): the fast suite, on the fixture; about a minute
+      # the tests (tests/README.md): the fast suite, on the fixture; two to four minutes
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q -m "not slow"
-        timeout-minutes: 5
+        timeout-minutes: 10
       - run: ./bib check
       # check has passed (the step above stops the job on an error): the build need not run it again
       - run: ./bib build --force

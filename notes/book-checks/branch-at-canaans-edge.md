@@ -23,6 +23,7 @@ Re-ruled Nov. 6, 2026, under R18 as amended (run of Nov. 10-11, 2026, patch `inb
 | 429 | 1966-01-28 | Junius Griffin memo urging King to visit Father Morrisroe | minor: a staff suggestion Re-ruled: passed over: a staff suggestion of a hospital visit, with no bearing on public business. |
 | 432 | 1966-01-29 | Alabama weekend meetings: Calhoun's hint of a run against Jenkins; Selma's independents and pragmatists; a Macon County caucus called for Feb. 6 | lead: no day for the meetings, the caucus not shown held (notes/leads, States) |
 | 435 | 1966 | Johnson gives up alcohol and curtails his recording system after Jan. 31 | minor: private; undated Re-ruled: the recording system entered as cal.1966-02.transition-and-staff (Check: the day); the alcohol passed over: a personal matter with no bearing on public business. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): p. 435: the alcohol entered as `cal.1966-01-31.white-house`; the recording system is `cal.1966-02.transition-and-staff`. |
 | 439 | 1966-02 | Moses's "roots" discussion groups; Tina Harris's paper | minor: SNCC's internal study Re-ruled: passed over: an organization's internal study, no act or word on public business dated. |
 | 440 | 1966-02-19 | Forman's taped interview with Carmichael and George Greene, for fund-raising | minor: an organization's fund-raising material Re-ruled: entered as cal.1966-02-19.alabama (an organization's communications, its leaders' words on the Lowndes project, R11). |
 | 442 | 1966-02/03 | The landlords Condor and Costalis at the Warren Avenue mass meeting; Hoover's agents warn Archbishop Cody; testing teams in the suburbs | lead: no day (notes/leads, States) |
@@ -43,6 +44,7 @@ Re-ruled Nov. 6, 2026, under R18 as amended (run of Nov. 10-11, 2026, patch `inb
 | 677 | 1968-01 | Rutherford's fines and dismissals of SCLC staff | minor: SCLC's internal staff matters Re-ruled: passed over: an organization's internal staff discipline, with no bearing on public business. |
 | 678 | 1968-01-18 | Abernathy to King from Saigon | minor: a private letter Re-ruled: entered as cal.1968-01-18.king (the trip to India and South Vietnam, R15, and the letter on the movement). |
 | 678 | 1968-01-24 | Coretta King's surgery; King's disclosure to her | private, no bearing on politics or policy Re-ruled: passed over: family matters with no bearing on public business or politics. |
+| | | | Dec. 30, 2026 (passed-over-first, `inbox/2026-12-30-passed-over-first.yaml`): entered as `cal.1968-01-24.king`. |
 | 683 | 1968-02-01 | Lisa Marie Presley's birth | out of the brief |
 | 689 | 1967-12/1968-02 | The intelligence digests on Carmichael's travels (Watson to Johnson, Dec. 28, 1967) | lead: a passed-over paper, the dates to fix from the Stegall files |
 | 692 | 1968-03 | Cleveland Sellers sentenced for refusing induction | lead: the day and the court not given |
@@ -122,3 +124,9 @@ States and cities:
 ## Not read
 
 Nothing of the text in the span. The notes for pp. 421–771 are logged where the entries cite them; notes the parser could not split (five duplicate lead phrases, pp. 386 and others) were left.
+
+## Candidates compared, and notes (passed-over-first, Dec. 30, 2026)
+
+Read against the duplicates patch-check names; each tells another unit:
+
+- `cal.1966-01-31.white-house`: distinct from `cal.1966-01-31.vietnam`, `cal.1966-01-31.vietnam-congress-2` and the other 9 listed.

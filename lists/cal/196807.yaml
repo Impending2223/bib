@@ -355,6 +355,15 @@ entries:
     c: France refuses to adhere to the American-Soviet treaty on the non-proliferation of nuclear weapons.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1968.'
     tags: [a:polity:fr]
+  - id: cal.1968-07-01.grains
+    when: July 1
+    date: '1968-07-01'
+    thread: grains
+    also: [trade]
+    follows:
+      - cal.1967-11.trade
+    c: The International Grains Arrangement, a wheat trade convention and a food aid convention, enters into force.
+    n: '[FRUS 1964–68, VIII, doc. 374](https://history.state.gov/historicaldocuments/frus1964-68v08/d374); 19 U.S.T. 5501. See [[cal.1967-11.trade]].'
   - id: cal.1968-07-02.defense
     when: July 2
     date: '1968-07-02'
@@ -1095,8 +1104,15 @@ entries:
     place: washington
     thread: intelligence
     also: [students]
-    c: 'Hoover gives all offices twelve actions against the New Left: leaflets showing leaders, stirring leaders'' quarrels, rumors that some are informers, arrests on drug charges, anonymous letters to parents, employers, university officials, legislators and the press, letters to faculty and graduate assistants, false notices calling off events, press calls for student referendums, exploiting hostility to the Socialist Workers and Progressive Labor, action against coffeehouses near bases, ridicule and disinformation.'
-    n: 'Director, FBI, to SAC, Albany, with copies to all field offices, July 5, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 183–84. [[w.sen-church-final-report-book-iii]], 25–26. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the Church Committee''s report (bk. III, 26) dates the letter July 6. Names: Hoover. Check: the place. Check: the facsimile''s date is faint; its note cites Brennan''s memo of July 3.'
+    c: 'Hoover gives all offices twelve actions against the New Left: leaflets showing leaders, stirring leaders'' quarrels, rumors that some are informers, arrests on drug charges, anonymous letters to parents, employers, university officials, legislators and the press, letters to faculty and graduate assistants, false notices calling off events, press calls for student referendums, exploiting hostility to the Socialist Workers and Progressive Labor, action against coffeehouses near bases, ridicule and disinformation.{1} Of the pictures for the leaflets it says that "naturally the most obnoxious picture should be used."{2}'
+    n: 'Director, FBI, to SAC, Albany, with copies to all field offices, July 5, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 183–84. [[w.sen-church-final-report-book-iii]], 25–26; [[w.sen-church-final-report-book-ii]], 89; [[w.sen-church-final-report-book-ii]], 9 n.37. Made public: [[w.churchill-cointelpro-papers]] (1990). Check: the Church Committee''s report (bk. III, 26) dates the letter July 6. Names: Hoover. Check: the place. Check: the facsimile''s date is faint; its note cites Brennan''s memo of July 3.'
+    src:
+      c: f6ff6bf3
+      rows:
+        - 'w.sen-church-final-report-book-iii 25–26: 1'
+        - 'via w.sen-church-final-report-book-iii 26 n.110: 1'
+        - 'w.sen-church-final-report-book-ii 89: 1'
+        - 'w.sen-church-final-report-book-ii 9 n.37: 1, 2'
     tags: [name:hoover-j-edgar, city:washington]
   - id: cal.1968-07-05.soviet-union-leadership-3
     when: July 5
@@ -1402,8 +1418,27 @@ entries:
     date: '1968-07-08'
     place: memphis
     thread: king
-    c: Memphis. Stephens, with two plainclothes policemen, takes Walden to John Gaston Hospital for a leg or ankle injury. Dr. Mary Slechta, a psychiatrist, finds psychotic depression and danger to herself; a record of arrest is filed, as police procedure requires, and she is admitted to the psychiatric ward. An allegation has it that just before, she refuses $100,000 to identify Ray, and is threatened by an FBI agent; Jensen denies any offer or threat.
+    c: Memphis.{2} Stephens, with two plainclothes policemen, takes Walden to John Gaston Hospital for a leg or ankle injury.{3} Dr. Mary Slechta, a psychiatrist, finds psychotic depression and danger to herself;{5} a record of arrest is filed, as police procedure requires, and she is admitted to the psychiatric ward.{7} An allegation has it that just before, she refuses $100,000 to identify Ray, and is threatened by an FBI agent;{9} Jensen denies any offer or threat.{10}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
+      '9': '8'
+      '10': '8'
     n: '[[w.hsca-final-report]], 311–13. Made public: [[w.hsca-final-report]] (1979). Names: Stephens, Walden, Slechta, Jensen, Ray.'
+    src:
+      c: 6a63b787
+      rows:
+        - 'w.hsca-final-report 311–13: 2, 3, 5, 7, 9, 10'
+        - 'via w.hsca-final-report 313 n.167: 3'
+        - 'via w.hsca-final-report 313 n.168: 5'
+        - 'via w.hsca-final-report 313 n.169: 7'
+        - 'via w.hsca-final-report 313 n.170: 7'
+        - 'via w.hsca-final-report 312 n.164: 10'
     gloss:
       title: Commentary
       text:
@@ -1567,6 +1602,15 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 271 (July 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 271 (2016). Names: Brezhnev, A. Dubček.'
     tags: [polity:ussr, name:brezhnev-leonid, name:dubcek-alexander, vis:only:ussr]
     time_zone: Europe/Moscow
+  - id: cal.1968-07-09.king-poor-peoples
+    when: July 9
+    date: '1968-07-09'
+    place: washington
+    thread: king-poor-peoples
+    also: [intelligence, press]
+    c: FBI headquarters writes Miami on information on the Poor People's Campaign given friendly reporters on condition that "the Bureau must not be revealed as the source."
+    n: '[[w.sen-church-final-report-book-ii]], 16; [[w.sen-church-final-report-book-ii]], 245 & n.124. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: FBI headquarters to Miami Field Office, July 9, 1968 (cited by [[w.sen-church-final-report-book-ii]], 16 n.92). Check: the report does not say which reporters or information.'
+    tags: [a:place:miami]
   - id: cal.1968-07-10.cities-and-housing
     when: July 10–11
     date: '1968-07-10'
@@ -1753,8 +1797,14 @@ entries:
     date: '1968-07-10'
     place: paris
     thread: france
-    c: After the elections de Gaulle told Pompidou he meant to name a new government. Pompidou's government resigns; de Gaulle names Couve de Murville Premier.
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; September 9, 1968, headnote; 1968 n.58. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 10, 1968 (Couve de Murville named). Names: Pompidou, de Gaulle, Couve de Murville.'
+    c: After the elections de Gaulle told Pompidou he meant to name a new government. Pompidou's government resigns; de Gaulle names Couve de Murville Premier.{1} De Gaulle says he places Pompidou "in the reserve of the Republic."{2}
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; September 9, 1968, headnote; 1968 n.58. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 10, 1968 (Couve de Murville named); [[w.black-richard-m-nixon]], 530 (Pompidou''s dismissal; De Gaulle says he places Pompidou …). Names: Pompidou, de Gaulle, Couve de Murville.'
+    src:
+      c: b452da48
+      rows:
+        - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 10, 1968: ?'
+        - 'w.black-richard-m-nixon 530: 2'
     tags: [name:pompidou-georges-j-r, name:de-gaulle-charles, name:couve-de-murville-maurice]
   - id: cal.1968-07-10.soviet-union-leadership-2
     when: July 10
@@ -1798,9 +1848,15 @@ entries:
     place: cleveland
     thread: elections-1968-nixon
     also: [civil-rights-organizations]
-    c: 'The New Jersey ACLU charges Nixon with taking part in discrimination against Negroes and Jews at Baltusrol and asks the Justice Department to investigate. Nixon in Cleveland: the club does not discriminate, has Jewish members, and his guests included Jews and Negroes; members should vote within to integrate and bring guests; there are no Negroes in it.'
-    n: '[[w.buchanan-greatest-comeback]], 283–84. Names: Nixon. Buchanan dates it two days after July 8. Check: the day of the Cleveland answers.'
-    tags: [name:nixon-richard-m, a:place:new-jersey, a:place:cleveland]
+    c: 'Nixon in Cleveland: the club does not discriminate, has Jewish members, and his guests included Jews and Negroes; members should vote within to integrate and bring guests; there are no Negroes in it.{1} He asks the press to apply a single standard and have every Presidential candidate list all his clubs and his policy; the block is "the color line," not religion; he brings people as guests and will use his influence on membership votes, and trusts Humphrey, Rockefeller and McCarthy would do the same.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 283–84; [[w.buchanan-greatest-comeback]], 284–85. Names: Nixon, Humphrey, Rockefeller, McCarthy. Buchanan dates it two days after July 8. Check: the day of the Cleveland answers.'
+    src:
+      c: 19edf828
+      rows:
+        - 'w.buchanan-greatest-comeback 283–84: 1'
+        - 'w.buchanan-greatest-comeback 284–85: 2'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:rockefeller-nelson, name:mccarthy-eugene-j, a:place:cleveland]
+    aliases: [cal.1968-07.elections-1968-nixon-11]
   - id: cal.1968-07-10.france-2
     when: July 10
     date: '1968-07-10'
@@ -1826,6 +1882,18 @@ entries:
     c: 'The New York office proposes to Hoover that Carmichael be made to seem a CIA informer: a carbon copy of an informant report to the CIA left in a black nationalist friend''s car, and informants told he is an agent, to spread the rumor through large Negro communities.'
     n: 'SAC, New York, to Director, July 10, 1968 (excerpt in facsimile, [[w.churchill-cointelpro-papers]], 128). [[w.churchill-cointelpro-papers]], 126, 128. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hoover, Carmichael.'
     tags: [name:hoover-j-edgar, name:carmichael-stokely, a:place:new-york-city]
+  - id: cal.1968-07-10.civil-rights-organizations
+    when: July 10
+    date: '1968-07-10'
+    thread: civil-rights-organizations
+    also: [elections-1968-nixon]
+    c: The New Jersey ACLU charges Nixon with taking part in discrimination against Negroes and Jews at Baltusrol and asks the Justice Department to investigate.{1}
+    n: '[[w.buchanan-greatest-comeback]], 283–84. See [[cal.1968-07-10.elections-1968-nixon]]. Names: Nixon.'
+    src:
+      c: 751aaba4
+      rows:
+        - 'w.buchanan-greatest-comeback 283–84: 1'
+    tags: [name:nixon-richard-m, a:place:new-jersey]
   - id: cal.1968-07-11.court
     when: July 11
     date: '1968-07-11'
@@ -1864,20 +1932,17 @@ entries:
     date: '1968-07-11'
     thread: opinion
     also: [elections-1968-polls]
-    c: 'Gallup, June 26–July 1, with Wallace as a third party''s candidate: Humphrey 40 percent, Nixon 35, Wallace 16, undecided 9.{1} South: Humphrey 33, Wallace 32, Nixon 29. Non-whites: Humphrey 83, Nixon 7.{2} Humphrey 36, Rockefeller 36, Wallace 21;{3} South, Wallace 39, Humphrey 33, Rockefeller 21.{4} Nixon at his low point, winning 27 percent of Catholics against Humphrey and 30 against McCarthy.{5}'
-    n: '[[w.gallup-poll]], III, 2139–43; [[w.cq-weekly-report]], July 26, 1968, 1994 (the national figures); [[w.buchanan-greatest-comeback]], 286, 292, 304 (286: Humphrey 40, Nixon 35; 292, 304: Wallace 16 percent; Humphrey 40, Nixon 35); [[w.ambrose-nixon]], vol. 2, 164. Names: Humphrey, Nixon, Wallace, Rockefeller, McCarthy.'
+    c: 'Gallup, June 26–July 1, with Wallace as a third party''s candidate: Humphrey 40 percent, Nixon 35, Wallace 16, undecided 9.{1} South: Humphrey 33, Wallace 32, Nixon 29. Non-whites: Humphrey 83, Nixon 7.{2} Humphrey 36, Rockefeller 36, Wallace 21;{3} South, Wallace 39, Humphrey 33, Rockefeller 21.{4} Nixon at his low point, winning 27 percent of Catholics against Humphrey and 30 against McCarthy.{5} Nixon has almost no support among Negroes and Jews.{6}'
+    n: '[[w.gallup-poll]], III, 2139–43; [[w.cq-weekly-report]], July 26, 1968, 1994 (the national figures); [[w.buchanan-greatest-comeback]], 286, 292, 304 (286: Humphrey 40, Nixon 35; 292, 304: Wallace 16 percent; Humphrey 40, Nixon 35); [[w.ambrose-nixon]], vol. 2, 164. [[w.buchanan-greatest-comeback]], 286. Names: Humphrey, Nixon, Wallace, Rockefeller, McCarthy.'
     src:
-      c: dc836ae5
+      c: c664e5e7
       rows:
         - 'w.gallup-poll III, 2139–43: 1, 2, 3, 4'
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
         - 'w.buchanan-greatest-comeback 286, 292, 304: 5'
         - 'w.ambrose-nixon vol. 2, 164: 1, 2, 3, 4, 5'
         - 'via w.ambrose-nixon II, 164 n.23: 3'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): Nixon had almost no support among Negroes and Jews. ([[w.buchanan-greatest-comeback]], 286).'
+        - 'w.buchanan-greatest-comeback 286: 6'
     tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson, name:mccarthy-eugene-j]
   - id: cal.1968-07-11.conservation
     when: July 11
@@ -2109,7 +2174,7 @@ entries:
     thread: elections-1968-chennault
     also: [vietnam]
     c: 'New York.{1} Anna Chennault brings Bùi Diễm, South Vietnam''s ambassador, to Nixon;{2} Mitchell present (Check the place).{3} Nixon: Chennault his channel to the South Vietnamese government.{4} The meeting kept secret.{5} Nixon promises Bùi Diễm he will make Vietnam his top priority and "see that Vietnam gets better treatment from me than under the Democrats," and tells him to pass what he has to Chennault for Mitchell.{6}'
-    n: '[[w.dallek-flawed-giant]], 586–87 (the meeting, undated there; the channel); [[w.bernstein-guns-or-butter]], 519 ("About July 12"; Chennault to be Nixon''s channel through Bùi Diễm to Thiệu); [[w.solberg-hubert-humphrey]], 394 (Chennault brings Bùi Diễm to Nixon and Mitchell; Nixon: "please rely on her from now on as the only contact between myself and your government"); [[w.ambrose-nixon]], vol. 2, 208. [[w.longley-lbjs-1968]], 234–35 (Allen''s memorandum, July 3; the meeting a week and a half later at Nixon''s apartment on Park Avenue, by Chennault''s and Bùi Diễm''s accounts); [[w.farrell-richard-nixon]], 342 (Chennault and Bui Diem the conduits). Made public: [[w.chennault-education-of-anna]]. [[w.clifford-counsel-to-the-president-2]], 581 (Chennault takes Bùi Diễm to New York to meet Nixon; a channel to Mitchell through Chennault and Tower; not dated). Check: Solberg, 394, puts the meeting early in 1968. To check: [[w.diem-in-the-jaws-of]]; [[w.hersh-price-of-power]]; [[w.forslund-anna-chennault]]; [[w.hughes-chasing-shadows]]; [[w.lafeber-deadly-bet]]; [[w.powers-man-who-kept-the]]; [[w.berman-no-peace-no-honor]]; [[w.bundy-tangled-web]]; [[w.kimball-nixons-vietnam-war]]; William Bundy''s letter, [*New York Times*, June 13, 1991](https://timesmachine.nytimes.com/timesmachine/1991/06/13/issue.html) (cited by [[w.dallek-flawed-giant]], 587); Anna Chennault, *The Education of Anna* (1980) (cited by [[w.farrell-richard-nixon]], 342); Bui Diem with David Chanoff, *In the Jaws of History* (1987) (cited by [[w.farrell-richard-nixon]], 342). Names: Chennault, Bùi Diễm, Nixon, Mitchell. Check: Dallek gives Nixon''s New York apartment (587). Check: Clifford, 581, puts the meeting "early in the year".'
+    n: '[[w.dallek-flawed-giant]], 586–87 (the meeting, undated there; the channel); [[w.bernstein-guns-or-butter]], 519 ("About July 12"; Chennault to be Nixon''s channel through Bùi Diễm to Thiệu); [[w.solberg-hubert-humphrey]], 394 (Chennault brings Bùi Diễm to Nixon and Mitchell; Nixon: "please rely on her from now on as the only contact between myself and your government"); [[w.ambrose-nixon]], vol. 2, 208. [[w.longley-lbjs-1968]], 234–35 (Allen''s memorandum, July 3; the meeting a week and a half later at Nixon''s apartment on Park Avenue, by Chennault''s and Bùi Diễm''s accounts); [[w.farrell-richard-nixon]], 342 (Chennault and Bui Diem the conduits); [[w.black-richard-m-nixon]], 552 (Chennault and Bùi Diễm with Nixon and Mitchell; the conduit to Thiệu). Made public: [[w.chennault-education-of-anna]]. [[w.clifford-counsel-to-the-president-2]], 581 (Chennault takes Bùi Diễm to New York to meet Nixon; a channel to Mitchell through Chennault and Tower; not dated). Check: Solberg, 394, puts the meeting early in 1968. Check: Black, 552, dates the meeting early in 1968. To check: [[w.diem-in-the-jaws-of]]; [[w.hersh-price-of-power]]; [[w.forslund-anna-chennault]]; [[w.hughes-chasing-shadows]]; [[w.lafeber-deadly-bet]]; [[w.powers-man-who-kept-the]]; [[w.berman-no-peace-no-honor]]; [[w.bundy-tangled-web]]; [[w.kimball-nixons-vietnam-war]]; William Bundy''s letter, [*New York Times*, June 13, 1991](https://timesmachine.nytimes.com/timesmachine/1991/06/13/issue.html) (cited by [[w.dallek-flawed-giant]], 587); Anna Chennault, *The Education of Anna* (1980) (cited by [[w.farrell-richard-nixon]], 342); Bui Diem with David Chanoff, *In the Jaws of History* (1987) (cited by [[w.farrell-richard-nixon]], 342). Names: Chennault, Bùi Diễm, Nixon, Mitchell. Check: Dallek gives Nixon''s New York apartment (587). Check: Clifford, 581, puts the meeting "early in the year".'
     src:
       c: 27d1c2a2
       rows:
@@ -2121,6 +2186,8 @@ entries:
         - 'w.solberg-hubert-humphrey 394: 2, 3, 4'
         - 'w.ambrose-nixon vol. 2, 208: 6'
         - 'w.farrell-richard-nixon 342: ?'
+        - 'w.black-richard-m-nixon 552: ?'
+        - 'via w.black-richard-m-nixon 553 n.32: B, D'
     tags: [name:chennault-anna, name:bui-diem, name:nixon-richard-m, name:mitchell-john-n, state:ny, city:nyc, a:place:new-york-city, a:polity:rvn]
     short: Chennault and Bùi Diễm
     time_range:
@@ -2338,10 +2405,10 @@ entries:
     date: '1968-07-12'
     thread: press
     also: [elections-1968-nixon]
-    c: 'Roscoe Drummond: Nixon supporters know only Nixon can beat Nixon; they fault his "flying Pueblo" on a military charter released from Soviet airspace, his agreement that a "lame duck" Johnson should not name a Chief Justice, and his sweeping blast at Columbia''s protesters, not showing awareness of student grievances.{1} Drummond: "the only man who can defeat Nixon is Nixon himself"; Nixon sides with Republican senators, not Dirksen.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 278–79. Names: Drummond, Nixon, Johnson.'
+    c: 'Roscoe Drummond: Nixon supporters "are aware that the only man who can defeat Nixon is Nixon himself," and shudder when he seems to speak hastily off the morning headlines.{1} They fault his calling a "flying Pueblo" a military charter that intruded into Soviet airspace and was released after forty-eight hours; his agreeing with Republican senators, not Dirksen, that a "lame duck" Johnson should not name a Chief Justice; and his sweeping blast at Columbia''s protesters, not showing awareness of student grievances.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 278–79. Names: Drummond, Nixon, Johnson. The line is set to the page, Buchanan, 278–79.'
     src:
-      c: 3ec0066e
+      c: 35db5f95
       rows:
         - 'w.buchanan-greatest-comeback 278–79: 1, 2'
     tags: [name:drummond-roscoe, name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:pueblo, a:place:columbia, a:polity:ussr]
@@ -2349,8 +2416,8 @@ entries:
     when: July 12
     date: '1968-07-12'
     thread: elections-1968-nixon
-    c: 'Bell to Buchanan, having read Phillips''s book: hardly anyone in the country knows more of national voting patterns down to county level.'
-    n: '[[w.buchanan-greatest-comeback]], 282–83. Names: Bell, Buchanan, Phillips.'
+    c: 'Bell to Buchanan, having read Phillips''s book: in grasp of national voting patterns and issue identification, right down to county level, "I doubt if anybody in the country knows more."'
+    n: '[[w.buchanan-greatest-comeback]], 282–83. Names: Bell, Buchanan, Phillips. The line is set to the page, Buchanan, 282–83.'
     tags: [name:jeffrey-bell, name:buchanan-patrick-j, name:phillips-kevin-p]
   - id: cal.1968-07-12.greece
     when: July 12
@@ -2486,13 +2553,15 @@ entries:
     date: '1968-07-13'
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: 'Buchanan to Nixon: talk of losing without the Negro and Jewish vote is "a pile of crap"; win the Wallace Protestants and Humphrey Catholics; the Catholic vote is two and a half times the Negro, eight times the Jewish, and easier; from 27 to 35 percent of Catholics equals 20 points of the black vote or 60 of the Jewish.{1} "We have let ourselves be sold a bill of goods"; the Wallace Protestants and the Humphrey Catholics "have half of our victory each." Huston finds the memo too raw.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 283–87. Names: Buchanan, Nixon, Wallace, Humphrey.'
+    c: 'Buchanan to Nixon: talk of losing without the Negro and Jewish vote is "a pile of crap"; win the Wallace Protestants and Humphrey Catholics; the Catholic vote is two and a half times the Negro, eight times the Jewish, and easier; from 27 to 35 percent of Catholics equals 20 points of the black vote or 60 of the Jewish.{1} "We have let ourselves be sold a bill of goods"; the Humphrey Catholics "have half of our victory" and the Wallace Protestants "have the other half." Huston finds the memo too raw.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 283–87; [[w.buchanan-greatest-comeback]], 286. Names: Buchanan, Nixon, Wallace, Humphrey. The line is set to the page, Buchanan, 283–87.'
     src:
-      c: f2f0d2bd
+      c: f13c4ca3
       rows:
         - 'w.buchanan-greatest-comeback 283–87: 1, 2'
+        - 'w.buchanan-greatest-comeback 286: ?'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
+    aliases: [cal.1968-07.elections-1968-nixon-14]
   - id: cal.1968-07-13.elections-1968-nixon-2
     when: July 13
     date: '1968-07-13'
@@ -2613,18 +2682,20 @@ entries:
     date: '1968-07-15'
     place: washington
     thread: elections-1968-nixon
-    c: 'Walter Reed.{3} Nixon with Eisenhower, by Nixon''s account: "Dick, I don''t want there to be any more question about this. You''re my choice, period." The endorsement to be released July 18.{4} Eisenhower, frail at seventy-seven and tiring easily, promises to call in the press on Aug. 5, the convention''s opening day; Nixon then worries that favorite sons'' endorsements or Eisenhower''s death would come first.{2}'
+    c: 'Walter Reed.{3} Nixon with Eisenhower, by Nixon''s account: "Dick, I don''t want there to be any more question about this. You''re my choice, period." The endorsement to be released July 18.{4} Eisenhower, frail at seventy-seven and tiring easily, promises to call in the press on Aug. 5, the convention''s opening day; Nixon then worries that favorite sons'' endorsements or Eisenhower''s death would come first.{2} Nixon argues that the nomination is all but sewn up and Eisenhower''s health unstable, and that it is unwise to wait.{5}'
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.nixon-rn]], 307; [[w.witcover-resurrection-of-richard-nixon]], 322 (Nixon with Eisenhower; Nixon''s visit to Eisenhower, during a recovery period); [[w.ambrose-nixon]], vol. 2, 160. See [[cal.1967-10.elections-1968]]. Names: Nixon, Eisenhower.'
+    n: '[[w.nixon-rn]], 307; [[w.witcover-resurrection-of-richard-nixon]], 322 (Nixon with Eisenhower; Nixon''s visit to Eisenhower, during a recovery period); [[w.ambrose-nixon]], vol. 2, 160. [[w.black-richard-m-nixon]], 532 (Nixon in person, blunt; Eisenhower agrees; Nixon argues that the nomination is …). See [[cal.1967-10.elections-1968]]. Names: Nixon, Eisenhower.'
     src:
-      c: 3bdd3229
+      c: 1fa0ac37
       rows:
         - 'w.nixon-rn 307: 3, 4'
         - 'w.witcover-resurrection-of-richard-nixon 322: ?'
         - 'w.ambrose-nixon vol. 2, 160: 3, 4, 2'
         - 'via w.ambrose-nixon II, 161 n.13: 4, 2'
+        - 'w.black-richard-m-nixon 532: 5'
+        - 'via w.black-richard-m-nixon 532 n.18: F'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
     time_range:
       - 1968-07-15T13:00Z
@@ -2862,13 +2933,14 @@ entries:
     thread: elections-1968-nixon
     follows:
       - cal.1968-07-15.elections-1968
-    c: 'Nixon, a few hours after Walter Reed, writes Eisenhower at length: Agnew, Rhodes and Percy may endorse him the week before the convention, so "we face the distinct possibility that in the public mind the decision would have been made before your endorsement was announced", which bears on "the critical question of the timing of your announcement" and its effect on November''s voters.'
-    n: '[[w.ambrose-nixon]], vol. 2, 161. To check: Nixon to Eisenhower, July 15, 1968, Eisenhower Library (cited by [[w.ambrose-nixon]], vol. 2, 671 n.13). Names: Nixon, Eisenhower, Agnew, Rhodes, Percy.'
+    c: 'Nixon, a few hours after Walter Reed, writes Eisenhower at length: Agnew, Rhodes and Percy may endorse him the week before the convention, so "we face the distinct possibility that in the public mind the decision would have been made before your endorsement was announced", which bears on "the critical question of the timing of your announcement" and its effect on November''s voters.{1} Eisenhower, not wishing to seem merely to join a groundswell, agrees.{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 161. [[w.black-richard-m-nixon]], 532 (the request to announce before Agnew, Percy and Rhodes; Eisenhower, not wishing to seem merely …). To check: Nixon to Eisenhower, July 15, 1968, Eisenhower Library (cited by [[w.ambrose-nixon]], vol. 2, 671 n.13). Names: Nixon, Eisenhower, Agnew, Rhodes, Percy.'
     src:
-      c: 033034c7
+      c: c19be2fd
       rows:
-        - 'w.ambrose-nixon vol. 2, 161: all'
-        - 'via w.ambrose-nixon II, 161 n.13: all'
+        - 'w.ambrose-nixon vol. 2, 161: 1'
+        - 'via w.ambrose-nixon II, 161 n.13: 1'
+        - 'w.black-richard-m-nixon 532: 2'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:agnew-spiro-t, name:rhodes-james-a, name:percy-charles-h]
   - id: cal.1968-07-16.court-fortas
     when: July 16–20
@@ -3593,7 +3665,7 @@ entries:
     cut_from:
       '7': '3'
       '8': '3'
-    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller.'
+    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller.'
     src:
       c: 56f3f7d6
       rows:
@@ -3606,6 +3678,8 @@ entries:
         - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 6'
         - 'via w.ambrose-nixon II, 161 n.14: 7, 5'
         - 'via w.ambrose-nixon II, 163 n.19: 6'
+        - 'w.black-richard-m-nixon 532: ?'
+        - 'via w.black-richard-m-nixon 532 n.18: G'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us, name:rockefeller-nelson]
     time_range:
       - 1968-07-18T13:00Z
@@ -3847,28 +3921,67 @@ entries:
     c: 'Come to the reception room: Shibaev (Saratov), N. N. Rodionov (Chelyabinsk), Voronovsky (Cheboksary), Kochinyan (Yerevan), B. Ovezov (Ashkhabad), Vsevolozhsky (Zaporozhye), Puzanov, Kovalenko (Orenburg), Rashidov and Mzhavanadze.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (July 18). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (2016). Names: Shibaev, N. N. Rodionov, Voronovsky, Kochinyan, Ovezov, Vsevolozhsky, Puzanov, Kovalenko, Rashidov, Mzhavanadze.'
     tags: [polity:ussr, name:shibayev, name:n-n-rodionov, name:n-a-voronovsky, name:a-ye-kochinyan, name:ovezov, name:vsevolozhsky, name:puzanov, name:kovalenko, name:rashidov, name:mzhavanadze, vis:only:ussr, a:place:zaporizhzhia]
+  - id: cal.1968-07-18.intelligence
+    when: July 18
+    date: '1968-07-18'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    follows:
+      - cal.1968-05-31.intelligence
+    c: FBI headquarters sends the tax returns of a professor who is a Key Activist to the office in the city where he or she teaches, to be examined for counterintelligence use under the May 10 program order, which asks that no opportunity be missed to disrupt New Left groups and capitalize on their leaders' conflicts.
+    n: '[[w.sen-church-final-report-book-iii]], 853 & nn.49–50. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Memorandum, FBI Headquarters to a Midwest City Field Office, July 18, 1968 (cited by [[w.sen-church-final-report-book-iii]], 853 n.49). The order: after [[cal.1968-05-31.intelligence]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 853). Check: the place.'
   - id: cal.1968-07-19.vietnam
     when: July 19–20
     date: '1968-07-19'
     place: honolulu
     thread: vietnam
-    c: 'Honolulu. Johnson and Nguyễn Văn Thiệu, a meeting in place of the state visit Thiệu put off.{1} The two Presidents begin with a forty-five minute private meeting; Johnson afterward tells Clifford he raised all three points with Thiệu. Thiệu asks that the bombing not stop until all North Vietnamese troops are withdrawn from the South.{6} Clifford, Rusk, Bunker and Rostow are at Honolulu. Before the meetings Clifford tells Johnson, Rusk and Rostow that the war cannot be won, that Saigon does not want it to end, and that Johnson should tell Thiệu of an all-out effort to settle in six months; Rusk disagrees with all three points.{5} Joint statement, July 20: South Vietnam''s forces 765,000 in June, more than 800,000 by the year''s end; M-16s for all its forces in 1969; South Vietnam "a full participant playing a leading role" in talks on a settlement;{2} the United States will not support the imposition of "a ''coalition government,''" or any other, on the South.{3} No response from Hanoi to the limitation of the bombing.{4}'
-    n: 'Joint Statement Following Discussions With President Thieu of South Vietnam at the Honolulu Conference, [1968–69 Pub. Papers 823](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133) (July 20, 1968); Statement to the Press at the Close of the Honolulu Conference, [1968–69 Pub. Papers 828](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138) (July 20, 1968). FRUS 1964–68, VI, doc. [304](https://history.state.gov/historicaldocuments/frus1964-68v06/d304). [[w.cosmas-joint-chiefs-of-staff]], 191, 214 (Honolulu); [[w.johnson-vantage-point]], 510–12 (the meeting); [[w.cq-weekly-report]], July 26, 1968, 1977, 2007 (the meeting; the statement to the press; CQ''s transcript prints 675,000, the Papers 765,000); [[w.clifford-counsel-to-the-president-2]], 551–53 (Clifford''s three points before the meetings; Johnson and Thiệu alone forty-five minutes, Johnson putting the three points to him; Thiệu''s wish for no halt until the North''s troops withdrew); [[w.dallek-flawed-giant]], 566–67 (Honolulu, July 18–20: Johnson confers with Clifford, Rusk, Bunker, Rostow, Thiệu and Kỳ; after seeing Thiệu and Kỳ alone he tells Clifford he raised all three of Clifford''s points with Thiệu; Thiệu: U.S. forces could begin withdrawing by mid-1969, no commitment to replace them, no halt until Hanoi''s troops leave the South; in the communiqué no "coalition government" or any other form imposed on the South); [[w.johnson-white-house-diary]], 696–97 (July 20, LBJ Ranch: Jim Jones on Air Force One tells her they are en route home from "the meeting in Honolulu," arriving "a little before 10"; Johnson, "about 11 o''clock Saturday night," says "it had been a good trip" and "Thieu was as cooperative as he could be, caught in all the tides of demands of his own country, his allies, the enemy"; he had left for Honolulu "at 11 Thursday morning"; the diary has no joint statement, no force figures); [[w.clifford-counsel-to-the-president-2]], 551–52; [[w.clifford-counsel-to-the-president-2]], 552. To check: [[w.diem-in-the-jaws-of]]. See [[cal.1968-07-18.vietnam]]. Names: Johnson, Nguyễn Văn Thiệu, Clifford, Rusk, Bunker, Rostow.'
+    c: Honolulu. Johnson and Nguyễn Văn Thiệu, a meeting in place of the state visit Thiệu put off.{1} The two Presidents begin with a forty-five minute private meeting; Johnson afterward tells Clifford he raised all three points with Thiệu. Thiệu asks that the bombing not stop until all North Vietnamese troops are withdrawn from the South.{6} No response from Hanoi to the limitation of the bombing.{4} Clifford's warning and the joint statement, below.{7}
+    n: 'Joint Statement Following Discussions With President Thieu of South Vietnam at the Honolulu Conference, [1968–69 Pub. Papers 823](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133) (July 20, 1968); Statement to the Press at the Close of the Honolulu Conference, [1968–69 Pub. Papers 828](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138) (July 20, 1968). FRUS 1964–68, VI, doc. [304](https://history.state.gov/historicaldocuments/frus1964-68v06/d304). [[w.cosmas-joint-chiefs-of-staff]], 191, 214 (Honolulu); [[w.johnson-vantage-point]], 510–12 (the meeting); [[w.cq-weekly-report]], July 26, 1968, 1977, 2007 (the meeting; the statement to the press; CQ''s transcript prints 675,000, the Papers 765,000); [[w.clifford-counsel-to-the-president-2]], 551–53 (Clifford''s three points before the meetings; Johnson and Thiệu alone forty-five minutes, Johnson putting the three points to him; Thiệu''s wish for no halt until the North''s troops withdrew); [[w.johnson-white-house-diary]], 696–97 (July 20, LBJ Ranch: Jim Jones on Air Force One tells her they are en route home from "the meeting in Honolulu," arriving "a little before 10"; Johnson, "about 11 o''clock Saturday night," says "it had been a good trip" and "Thieu was as cooperative as he could be, caught in all the tides of demands of his own country, his allies, the enemy"; he had left for Honolulu "at 11 Thursday morning"; the diary has no joint statement, no force figures); [[w.clifford-counsel-to-the-president-2]], 552. To check: [[w.diem-in-the-jaws-of]]. See [[cal.1968-07-18.vietnam]]. Names: Johnson, Nguyễn Văn Thiệu, Clifford.'
     src:
-      c: ea20f8fb
+      c: f65857c0
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133: 1, 2, 3, 4'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138: 1, 2, 3, 4'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d304: 1, 2, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133: 1, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138: 1, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d304: 1, 4'
         - 'w.johnson-vantage-point 510–12: 1'
         - 'w.cosmas-joint-chiefs-of-staff 191, 214: 1'
         - 'w.cq-weekly-report July 26, 1968, 1977, 2007: 1, 4'
         - 'w.clifford-counsel-to-the-president-2 551–53: 1'
-        - 'w.dallek-flawed-giant 566–67: 3'
         - 'w.johnson-white-house-diary 696–97: ?'
-        - 'w.clifford-counsel-to-the-president-2 551–52: 5'
         - 'w.clifford-counsel-to-the-president-2 552: 6'
-    tags: [name:johnson-lyndon-b, name:nguyen-van-thieu, state:hi, city:honolulu, name:clifford-clark, name:rusk-dean, name:bunker-ellsworth, name:rostow-walt-w, a:place:honolulu, a:place:saigon, a:polity:rvn, a:polity:us, a:place:hanoi]
+    tags: [name:johnson-lyndon-b, name:nguyen-van-thieu, state:hi, city:honolulu, name:clifford-clark, a:place:honolulu, a:place:hanoi]
+  - id: cal.1968-07-19.vietnam-6
+    when: July 19–20
+    date: '1968-07-19'
+    place: honolulu
+    thread: vietnam
+    also: [vietnam-diplomacy]
+    part_of: cal.1968-07-19.vietnam
+    c: Clifford, Rusk, Bunker and Rostow are with Johnson at Honolulu. Before the meetings Clifford tells Johnson, Rusk and Rostow that the war cannot be won, that Saigon does not want it to end, and that Johnson should tell Thiệu of an all-out effort to settle in six months; Rusk disagrees with all three points.{5}
+    n: '[[w.clifford-counsel-to-the-president-2]], 551–52. See [[cal.1968-07-19.vietnam]]. Names: Johnson, Nguyễn Văn Thiệu, Clifford, Rusk, Bunker, Rostow.'
+    src:
+      c: 7299455a
+      rows:
+        - 'w.clifford-counsel-to-the-president-2 551–52: 5'
+    tags: [name:johnson-lyndon-b, name:nguyen-van-thieu, name:clifford-clark, name:rusk-dean, name:bunker-ellsworth, name:rostow-walt-w, a:place:honolulu, a:place:saigon]
+  - id: cal.1968-07-19.vietnam-7
+    when: July 19–20
+    date: '1968-07-19'
+    place: honolulu
+    thread: vietnam
+    also: [vietnam-saigon]
+    part_of: cal.1968-07-19.vietnam
+    c: 'At Honolulu, Johnson and Thiệu: Joint statement, July 20: South Vietnam''s forces 765,000 in June, more than 800,000 by the year''s end; M-16s for all its forces in 1969; South Vietnam "a full participant playing a leading role" in talks on a settlement;{2} the United States will not support the imposition of "a ''coalition government,''" or any other, on the South.{3}'
+    n: 'Joint Statement Following Discussions With President Thieu of South Vietnam at the Honolulu Conference, [1968–69 Pub. Papers 823](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133) (July 20, 1968); Statement to the Press at the Close of the Honolulu Conference, [1968–69 Pub. Papers 828](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138) (July 20, 1968); FRUS 1964–68, VI, doc. [304](https://history.state.gov/historicaldocuments/frus1964-68v06/d304); [[w.dallek-flawed-giant]], 566–67 (Honolulu, July 18–20: Johnson confers with Clifford, Rusk, Bunker, Rostow, Thiệu and Kỳ; after seeing Thiệu and Kỳ alone he tells Clifford he raised all three of Clifford''s points with Thiệu; Thiệu: U.S. forces could begin withdrawing by mid-1969, no commitment to replace them, no halt until Hanoi''s troops leave the South; in the communiqué no "coalition government" or any other form imposed on the South). See [[cal.1968-07-19.vietnam]]. Names: Johnson, Nguyễn Văn Thiệu.'
+    src:
+      c: 49d61d00
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=133: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=138: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d304: 2, 3'
+        - 'w.dallek-flawed-giant 566–67: 3'
+    tags: [name:johnson-lyndon-b, name:nguyen-van-thieu, a:place:honolulu, a:polity:rvn, a:polity:us]
   - id: cal.1968-07-19.poverty
     when: July 19
     date: '1968-07-19'
@@ -4044,17 +4157,18 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia, comecon, czechoslovakia]
-    c: 'The Politburo, "Questions of Czechoslovakia."{2} Brezhnev presides, 3 to 8:30 p.m., in the new hall.{4} Brezhnev: one question only: have they exhausted all political means before taking the most extreme measures?{3}'
+    c: 'The Politburo, "Questions of Czechoslovakia."{2} Brezhnev presides, 3 to 8:30 p.m., in the new hall.{4} Brezhnev: one question only: have they exhausted all political means before taking the most extreme measures?{3} Gromyko tells the Politburo that international relations are such that extreme measures cannot make them worse: "There will be no big war. . . . If we preserve Czechoslovakia—it will make us stronger."{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.schattenberg-brezhnev]], 276 (n.74–77); [[w.khoo-collateral-damage]], 47 (the Politburo, at meetings of July 19, 22 and 26–27 (printed "26–26"), decides tentatively on invasion in mid- to late August unless events turn); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272. To check: Politburo resolution "Voprosy Chekhoslovakii," July 19, 1968, in Tomilina ed., *Chekhoslovatskiy krizis* (2010), 137–38; [[w.pikhoya-moskva-kreml-vlast]], 70 (cited by [[w.schattenberg-brezhnev]], 276 nn.74, 77, 83); [[w.kramer-czechoslovak-crisis-and-the]], 151 (cited by [[w.khoo-collateral-damage]], 47 n.13). Made public: 2021 at the latest. Names: Brezhnev.'
+    n: '[[w.schattenberg-brezhnev]], 276 (n.74–77); [[w.khoo-collateral-damage]], 47 (the Politburo, at meetings of July 19, 22 and 26–27 (printed "26–26"), decides tentatively on invasion in mid- to late August unless events turn); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272; [[w.zubok-failed-empire]], 208. To check: Politburo resolution "Voprosy Chekhoslovakii," July 19, 1968, in Tomilina ed., *Chekhoslovatskiy krizis* (2010), 137–38; [[w.pikhoya-moskva-kreml-vlast]], 70 (cited by [[w.schattenberg-brezhnev]], 276 nn.74, 77, 83); [[w.kramer-czechoslovak-crisis-and-the]], 151 (cited by [[w.khoo-collateral-damage]], 47 n.13); Minutes of the Politburo session, July 19, 1968, cited in Pikhoia, *Sovetsky Soyuz*, 327 (cited by [[w.zubok-failed-empire]], 208 n.63). Made public: 2021 at the latest. Names: Brezhnev.'
     src:
-      c: 1c1f1988
+      c: 7592bd06
       rows:
         - 'w.schattenberg-brezhnev 276: ?'
         - 'w.khoo-collateral-damage 47: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: 4'
+        - 'w.zubok-failed-empire 208: 2, 5'
     tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:cs]
     time_range:
       - 1968-07-19T12:00Z
@@ -4155,12 +4269,32 @@ entries:
     date: '1968-07-19'
     place: memphis
     thread: king
-    c: Memphis. Ray is returned from England after the extradition proceedings. In the county jail he has a cellblock alone, steel doors and plated windows, two guards a shift, two television cameras, microphones, constant light and chosen food; Dr. McCarthy DeMere is his physician until he goes to prison. By DeMere he arrives healthy, gains weight complains at first of the lights, and at times of headaches and nosebleeds, and is never seen depressed. FBI files show his mail intercepted; Ray later contends police watched him and his letters to counsel reached the prosecution.
-    n: '[[w.hsca-final-report]], 288, 317 n.24, 317, 322. Names: Ray, DeMere.'
+    c: Memphis. Ray is returned from England after the extradition proceedings.{2} In the county jail he has a cellblock alone, steel doors and plated windows, two guards a shift, two television cameras, microphones, constant light and chosen food;{3} Dr. McCarthy DeMere is his physician until he goes to prison.{5} By DeMere he arrives healthy, gains weight complains at first of the lights, and at times of headaches and nosebleeds, and is never seen depressed.{7} FBI files show his mail intercepted;{9} Ray later contends police watched him and his letters to counsel reached the prosecution.{10} He leaves, DeMere judges, in better health than he arrives.{11}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
+      '9': '8'
+      '10': '8'
+    n: '[[w.hsca-final-report]], 288, 317 n.24, 317, 322; [[w.hsca-final-report]], 322. Names: Ray, DeMere.'
+    src:
+      c: 598fa7d0
+      rows:
+        - 'w.hsca-final-report 288, 317 n.24, 317, 322: 2, 3, 5, 7, 9, 10'
+        - 'via w.hsca-final-report 322 n.245: 3'
+        - 'via w.hsca-final-report 322 n.246: 5'
+        - 'via w.hsca-final-report 322 n.247: 7'
+        - 'via w.hsca-final-report 322 n.248: 7'
+        - 'via w.hsca-final-report 317 n.198: 10'
+        - 'w.hsca-final-report 322: 11'
     gloss:
       title: Commentary
       text:
-        - 'The House committee (1979): the jail was not brutal; DeMere judged Ray in better health on leaving than on arriving ([[w.hsca-final-report]], 322–23).'
+        - 'The House committee (1979): the jail was not brutal ([[w.hsca-final-report]], 322–23).'
     tags: [name:ray-james-earl, name:mccarthy-demere, a:place:memphis]
   - id: cal.1968-07-19.elections-1968-wallace
     when: July 19
@@ -4644,6 +4778,7 @@ entries:
     date: '1968-07-22'
     place: washington
     thread: congress
+    also: [district-of-columbia]
     c: The House on the District of Columbia's bills. Judges of the District's courts raised $4,000 a year, H.R. 15678, 340–44; Hall's motion to recommit the medical facilities bill, S. 1228, $40 million in grants and $40.5 million in loans to ten hospitals, refused, 108–290; school fares on the private buses, H.R. 18248, 205–184.
     n: '[[w.cq-weekly-report]], July 26, 1968, 2012–13. The House sat from noon to 7:34 p.m.: [Daily Digest, D370](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=368). Names: Hall.'
     tags: [name:hall-durward-g]
@@ -4922,12 +5057,23 @@ entries:
     also: [court]
     c: 'Heine v. Raus, the Fourth Circuit: in a slander suit over a CIA agent''s charge that an Estonian émigré was a KGB agent, the CIA may invoke the state-secrets privilege; the agent is absolutely privileged if an official with authority approved the instructions, on which the judgment is vacated and remanded. Craven concurs and dissents.'
     n: '[Heine v. Raus, 399 F.2d 785](https://law.resource.org/pub/us/case/reporter/F2/399/399.F2d.785.11195_1.html) (4th Cir., July 22, 1968). [[w.hsca-final-report]], 471 (the CIA''s reliance on the National Security Act).'
+  - id: cal.1968-07-22.civil-disorders
+    when: July 22
+    date: '1968-07-22'
+    place: cleveland
+    thread: civil-disorders
+    also: [intelligence, black-nationalism]
+    c: An FBI informant reports that Ahmed Evans's Black Nationalists of New Libya, in Cleveland, hold a cache of rifles and automatic weapons, later finds where they are, and reports plans for disturbances in Cleveland and other cities. The word reaches agencies before the outbreak of July 23, and the advance reports help convict members of first degree murder.
+    n: '[[w.sen-church-final-report-book-iii]], 248–49. Made public: [[w.sen-church-final-report-book-iii]] (1976). See [[cal.1968-07-23.civil-disorders]]. Names: Evans.'
+    tags: [name:evans-fred, state:oh, city:cleveland, a:polity:ly, a:place:cleveland]
   - id: cal.1968-07-23.civil-disorders
     when: July 23–27
     date: '1968-07-23'
     place: cleveland
     thread: civil-disorders
     also: [black-nationalism]
+    follows:
+      - cal.1968-07-22.civil-disorders
     c: 'Cleveland, Glenville, the night of July 23–24: gunfire for some four hours between the police and Ahmed Evans''s Black Nationalists of New Libya.{1} Three policemen killed, three of the gunmen, a bystander;{2} at least fifteen wounded.{3} Stokes keeps white policemen out of the area, Negro leaders and Negro police to patrol it; looting and burning go on; the National Guard and the rest of the police sent in (Check the days). Over July 27.{4}'
     n: '[[w.masotti-shoot-out-in-cleveland]], [56–57](https://archive.org/details/shootoutinclevel00masorich/page/56/mode/1up) (the casualties of July 23, by the Mayor''s office''s chronology of Aug. 9: 3 police, 3 suspects and 1 civilian killed, 15 wounded); [68–69](https://archive.org/details/shootoutinclevel00masorich/page/68/mode/1up) (the cordon, July 24: the Guard and the police on its perimeter, Negro police within); [76](https://archive.org/details/shootoutinclevel00masorich/page/76/mode/1up) (400 Guardsmen into the area, July 25) (the report to the National Commission on the Causes and Prevention of Violence). [[w.cq-weekly-report]], Aug. 2, 1968, 2079 (Glenville, July 23). [[w.drea-mcnamara-clifford-and-the-2011]], 287 (the shootout between armed militants and the police, late July, seven dead; widespread rioting). Check: CQ has seven Negro civilians and three white policemen killed July 23, twelve policemen wounded; Evans charged with first-degree murder (2079). To check: [[w.stokes-promises-of-power]]. See [[cal.1966-07-18.states-and-cities]]. Names: Evans, Stokes.'
     src:
@@ -5768,6 +5914,7 @@ entries:
     when: July 25
     date: '1968-07-25'
     thread: court-fortas
+    also: [obscenity-and-censorship]
     c: 'Manatos to Johnson: McClellan no longer means to delay the Judiciary Committee''s vote on Fortas. Fortas "probably the most able lawyer he knows"; his philosophy on crime, and the material McClellan considers pornographic, which every member of the committee ought to see, trouble him.'
     n: '[[w.longley-lbjs-1968]], 175. To check: Manatos to Johnson, July 25, 1968, Files Pertaining to Abe Fortas and Homer Thornberry, Box 2, LBJ Library (cited by [[w.longley-lbjs-1968]], 175 n.64). See [[cal.1968-06-26.court]]. Names: Manatos, McClellan, Fortas, Johnson.'
     src:
@@ -6029,8 +6176,8 @@ entries:
     date: '1968-07-25'
     thread: opinion
     also: [elections-1968]
-    c: 'Louis Harris: the "loser image" sticks with Nixon, 55 percent agreeing before he declared and 52 percent after the primaries that he has lost too many elections; Rockefeller is personally more popular, ahead on being independent, strong, coolheaded, straightforward and exciting, and among city, suburban, Jewish, Negro, union, college, independent and young voters. Nixon leads only among Republicans, Southerners, small-town and rural voters and those over fifty, and as too clever, old-fashioned, weak, dull and not his own man.'
-    n: '[[w.buchanan-greatest-comeback]], 305–06. The head-to-head figures: [[cal.1968-07-21.opinion-2]]. Names: Harris, Nixon, Rockefeller.'
+    c: 'Louis Harris: the "loser image" sticks with Nixon, 55 percent agreeing before he declared and 52 percent after the primaries that he has lost too many elections; Rockefeller is personally more popular, ahead on being independent, strong, coolheaded, straightforward and exciting, and among city, suburban, Jewish, Negro, union, college, independent and young voters. Nixon leads among Republicans, Southerners, small-town and rural voters and those over fifty, and as too clever, old-fashioned, weak, dull and not his own man.'
+    n: '[[w.buchanan-greatest-comeback]], 305–06. The head-to-head figures: [[cal.1968-07-21.opinion-2]]. Names: Harris, Nixon, Rockefeller. The line is set to the page, Buchanan, 305–06.'
     tags: [name:harris-louis, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-07-26.cities-and-housing
     when: July 26
@@ -6062,7 +6209,7 @@ entries:
     cut_from:
       '8': '6'
       '9': '6'
-    n: 'FRUS 1964–68, VI, doc. [310](https://history.state.gov/historicaldocuments/frus1964-68v06/d310). [[w.ambrose-nixon]], vol. 2, 166. Made public: the notes, FRUS 1964–68, VI (2002). [[w.dallek-flawed-giant]], 571 (Nixon with Johnson); [[w.nixon-rn]], 307–8 (Nixon with Johnson, Rusk and Rostow; the bombing); [[w.ambrose-nixon]], vol. 2, 166. To check: [[w.lafeber-deadly-bet]]. Names: Rusk, Wallace, Nixon, Rostow, Johnson.'
+    n: 'FRUS 1964–68, VI, doc. [310](https://history.state.gov/historicaldocuments/frus1964-68v06/d310). [[w.ambrose-nixon]], vol. 2, 166. [[w.black-richard-m-nixon]], 535 (the briefing; Johnson bitter at Hanoi''s shifting conditions). Made public: the notes, FRUS 1964–68, VI (2002). [[w.dallek-flawed-giant]], 571 (Nixon with Johnson); [[w.nixon-rn]], 307–8 (Nixon with Johnson, Rusk and Rostow; the bombing); [[w.ambrose-nixon]], vol. 2, 166. To check: [[w.lafeber-deadly-bet]]. Names: Rusk, Wallace, Nixon, Rostow, Johnson.'
     src:
       c: 844d42a7
       rows:
@@ -6073,6 +6220,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 166: 1, 2, 3, 4, 5, 8, 9, 7'
         - 'via w.ambrose-nixon II, 166 n.24: 9'
         - 'via w.ambrose-nixon II, 167 n.26: 7'
+        - 'w.black-richard-m-nixon 535: ?'
     tags: [name:rusk-dean, name:wallace-george-c, name:nixon-richard-m, name:rostow-walt-w, name:johnson-lyndon-b, a:place:paris, a:place:hanoi, a:polity:prc, a:polity:ussr]
     time_range:
       - 1968-07-26T16:45Z
@@ -6372,9 +6520,18 @@ entries:
     date: '1968-07-26'
     place: moscow
     thread: soviet-union-leadership
-    c: 'Brezhnev receives Andropov, S. N. Antonov, Tsukanov, Chernenko and Samoteikin; chairs the Politburo 4:30 to 11 p.m.; at 11 receives Katushev, speaks with Chervonenko and I. S. Konev, leaves at 11:15 and at midnight calls the reception room. Telephoned him: Loginov, Tolstikov, Liventsov, Matskevich and Shelest.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 274 (July 26). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 274 (2016). Names: Brezhnev, Andropov, S. N. Antonov, Tsukanov, Chernenko, Samoteikin, Katushev, Chervonenko, I. S. Konev, Loginov, Tolstikov, Liventsov, Matskevich, Shelest.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:s-n-antonov, name:tsukanov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:katushev-konstantin-f, name:chervonenko-stepan-v, name:konev-ivan-stepanovich, name:ye-f-loginov, name:tolstikov, name:v-a-liventsov, name:matskevich-vladimir-v, name:shelest-petro-y, vis:only:ussr]
+    c: 'Brezhnev receives Andropov, S. N. Antonov, Tsukanov, Chernenko and Samoteikin;{2} chairs the Politburo 4:30 to 11 p.m.;{3} at 11 receives Katushev, speaks with Chervonenko and I. S. Konev, leaves at 11:15 and at midnight calls the reception room. Telephoned him: Loginov, Tolstikov, Liventsov, Matskevich and Shelest.{4} The Politburo sets a provisional date for the invasion of Czechoslovakia and goes on negotiating.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 274 (July 26); [[w.zubok-failed-empire]], 208. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 274 (2016). To check: Rudolf G. Pikhoia, *Sovetsky Soyuz: Istoriya vlasti, 1945–1991* (The Soviet Union: A History of Power, 1945–91), 2d ed. (2000) (cited by [[w.zubok-failed-empire]], 208 n.62). Names: Brezhnev, Andropov, S. N. Antonov, Tsukanov, Chernenko, Samoteikin, Katushev, Chervonenko, I. S. Konev, Loginov, Tolstikov, Liventsov, Matskevich, Shelest.'
+    src:
+      c: b9e2e540
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274: ?'
+        - 'w.zubok-failed-empire 208: 3, 5'
+    tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:s-n-antonov, name:tsukanov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:katushev-konstantin-f, name:chervonenko-stepan-v, name:konev-ivan-stepanovich, name:ye-f-loginov, name:tolstikov, name:v-a-liventsov, name:matskevich-vladimir-v, name:shelest-petro-y, vis:only:ussr, a:polity:cs]
     time_range:
       - 1968-07-26T13:30Z
       - 1968-07-26T21:00Z
@@ -6749,6 +6906,7 @@ entries:
   - id: cal.1968-07-28.elections-1968-wallace
     when: July 28
     date: '1968-07-28'
+    place: miami
     thread: elections-1968-wallace
     also: [press]
     c: 'John McDermott in the *Miami Herald*: a Wallace rally an old-time Southern camp meeting, the hymns, prayers thanking Christ for the turnout, the summons of the people of the Word against godless enemies.'
@@ -6777,8 +6935,8 @@ entries:
     also: [vietnam, elections-1968-miami]
     follows:
       - cal.1968-07-28.elections-1968-nixon-2
-    c: 'Buchanan sends Nixon four pages against Whalen''s draft: it damns Johnson for an escalation Nixon urged and supported; "de-Americanizing" means to hawks and doves getting out, a Communist victory; the Communists are more responsible for the "ordeal" than the administration; ruling out victory is a "sop to the doves." He persuades Nixon to gut it.'
-    n: '[[w.buchanan-greatest-comeback]], 300–01. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–01). Names: Buchanan, Nixon, Whalen, Johnson. Check: the day.'
+    c: 'Buchanan sends Nixon four pages against Whalen''s draft: it is "a bit demagogic" to ram Johnson while praising Eisenhower and Kennedy, who faced no such war (Nixon, Buchanan writes, had himself supported the escalation); "de-Americanizing" means to hawks and doves getting out, a Communist victory; the Communists are more responsible for the "ordeal" than the administration; ruling out victory is a "sop to the doves." He persuades Nixon to gut it.'
+    n: '[[w.buchanan-greatest-comeback]], 300–01. Made public: 2014 ([[w.buchanan-greatest-comeback]], 300–01). Names: Buchanan, Nixon, Whalen, Johnson. Check: the day. The line is set to the page, Buchanan, 300–01.'
     gloss:
       title: Commentary
       text:
@@ -7191,8 +7349,20 @@ entries:
     date: '1968-07-29'
     place: memphis
     thread: king
-    c: Memphis. Walden, still hearing voices, tries to hang herself with strips of bedding. John A. Henderson, the hospital's administrator, petitions the probate court to commit her; Drs. David Moore and Sidney Vick certify her, and she goes to Western State Mental Hospital at Bolivar, treated for chronic organic brain syndrome from alcoholism. Her records note "a witness in the King case."
+    c: Memphis.{2} Walden, still hearing voices, tries to hang herself with strips of bedding.{3} John A. Henderson, the hospital's administrator, petitions the probate court to commit her;{5} Drs. David Moore and Sidney Vick certify her, and she goes to Western State Mental Hospital at Bolivar, treated for chronic organic brain syndrome from alcoholism. Her records note "a witness in the King case."{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.hsca-final-report]], 313–14. Made public: [[w.hsca-final-report]] (1979). Names: Walden, Henderson, Moore, Vick. Check: the day of the transfer; the committee''s psychiatrist gives 23 days of hospitalization (315). Check: an allegation that drugs at John Gaston harmed her the committee found unsubstantiated (313).'
+    src:
+      c: a3765ad8
+      rows:
+        - 'w.hsca-final-report 313–14: 2, 3, 5, 6'
+        - 'via w.hsca-final-report 313 n.171: 3'
+        - 'via w.hsca-final-report 314 n.174: 5'
     tags: [name:grace-walden, name:john-a-henderson, name:david-moore, name:sidney-vick, a:place:memphis]
   - id: cal.1968-07-30.foreign-aid
     when: July 30–31
@@ -7820,13 +7990,40 @@ entries:
     time: 1968-07-31T20:43Z
     place: washington
     thread: court-fortas
-    also: [steel, vietnam, school-aid, economy-surcharge]
     follows:
       - cal.1968-07-31.steel
-    c: 'News conference. Opening: Bethlehem''s increase in steel prices "unreasonable," and it "should not be permitted to stand"; some $600 million a year to consumers. The $91 million for impacted school aid that Congress added over the budget reserved; the House and Senate have added $110 million more to the Labor-HEW bill. On infiltration: "30,000 or more North Vietnamese soldiers entered South Vietnam in July," and more expected in August; from an unclassified report, truck sightings in the week of July 15–21 947, against a weekly average of 717 in April; a cable from the commanders that the enemy is preparing "a massive attack." Asked whether the Senate''s treatment of Fortas discourages him: "I don''t know that I can improve the situation by any comments that I would make. I certainly don''t want to inflame it any." How he chose Fortas and Thornberry; while the clearances were being sought, Republican Senators had said no appointment should be made in an election year.'
+    c: 'News conference. Asked whether the Senate''s treatment of Fortas discourages him: "I don''t know that I can improve the situation by any comments that I would make. I certainly don''t want to inflame it any." How he chose Fortas and Thornberry; while the clearances were being sought, Republican Senators had said no appointment should be made in an election year. On steel, on school aid and on infiltration, below.'
     n: 'The President''s News Conference of July 31, 1968, [1968–69 Pub. Papers 856](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=166) (July 31, 1968), 856 (steel), 857 (school aid), 858–60 (infiltration). [[w.longley-lbjs-1968]], 177 (the Fortas question and answer); [[w.cq-weekly-report]], Aug. 2, 1968, 2018 (school aid); Aug. 9, 1968, 2124 (Fortas). Check: CQ gives $90,965,000. Check: Longley gives as Johnson''s own the words on Thornberry he quotes from Christopher (177). After [[cal.1968-07-31.steel]] (the sources above). See [[cal.1968-06-26.court]]; [[cal.1968-07-31.steel]]. Names: Fortas, Thornberry, Johnson.'
-    tags: [name:fortas-abe, name:thornberry-william-h, name:johnson-lyndon-b, a:place:bethlehem-pa, a:polity:rvn, a:polity:drv]
+    tags: [name:fortas-abe, name:thornberry-william-h, name:johnson-lyndon-b]
     aliases: [cal.1968-07-31.school-aid]
+  - id: cal.1968-07-31.steel-2
+    when: July 31
+    date: '1968-07-31'
+    place: washington
+    thread: steel
+    part_of: cal.1968-07-31.court-fortas
+    c: 'At his news conference of July 31, Johnson, in his opening: Bethlehem''s increase in steel prices "unreasonable," and it "should not be permitted to stand"; some $600 million a year to consumers.'
+    n: 'The President''s News Conference of July 31, 1968, [1968–69 Pub. Papers 856](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=166) (July 31, 1968), 856 (steel), 857 (school aid), 858–60 (infiltration); [[w.longley-lbjs-1968]], 177 (the Fortas question and answer); [[w.cq-weekly-report]], Aug. 2, 1968, 2018 (school aid); Aug. 9, 1968, 2124 (Fortas); After [[cal.1968-07-31.steel]] (the sources above). See [[cal.1968-07-31.court-fortas]]. Names: Johnson.'
+    tags: [name:johnson-lyndon-b, a:place:bethlehem-pa]
+  - id: cal.1968-07-31.school-aid-2
+    when: July 31
+    date: '1968-07-31'
+    place: washington
+    thread: school-aid
+    part_of: cal.1968-07-31.court-fortas
+    c: 'At his news conference of July 31, Johnson: The $91 million for impacted school aid that Congress added over the budget reserved; the House and Senate have added $110 million more to the Labor-HEW bill.'
+    n: 'The President''s News Conference of July 31, 1968, [1968–69 Pub. Papers 856](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=166) (July 31, 1968), 856 (steel), 857 (school aid), 858–60 (infiltration); [[w.longley-lbjs-1968]], 177 (the Fortas question and answer); [[w.cq-weekly-report]], Aug. 2, 1968, 2018 (school aid); Aug. 9, 1968, 2124 (Fortas); After [[cal.1968-07-31.steel]] (the sources above). See [[cal.1968-07-31.court-fortas]]. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1968-07-31.vietnam
+    when: July 31
+    date: '1968-07-31'
+    place: washington
+    thread: vietnam
+    also: [vietnam-operations]
+    part_of: cal.1968-07-31.court-fortas
+    c: 'At his news conference of July 31, Johnson: On infiltration: "30,000 or more North Vietnamese soldiers entered South Vietnam in July," and more expected in August; from an unclassified report, truck sightings in the week of July 15–21 947, against a weekly average of 717 in April; a cable from the commanders that the enemy is preparing "a massive attack."'
+    n: 'The President''s News Conference of July 31, 1968, [1968–69 Pub. Papers 856](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=166) (July 31, 1968), 856 (steel), 857 (school aid), 858–60 (infiltration); [[w.longley-lbjs-1968]], 177 (the Fortas question and answer); [[w.cq-weekly-report]], Aug. 2, 1968, 2018 (school aid); Aug. 9, 1968, 2124 (Fortas); After [[cal.1968-07-31.steel]] (the sources above). See [[cal.1968-07-31.court-fortas]]. Names: Johnson.'
+    tags: [name:johnson-lyndon-b, a:polity:rvn, a:polity:drv]
   - id: cal.1968-07-31.elections-1968-miami-2
     when: July 31
     date: '1968-07-31'
@@ -7909,7 +8106,7 @@ entries:
     when: July 31
     date: '1968-07-31'
     thread: civil-rights-the-executive
-    also: [poverty]
+    also: [poverty, census]
     c: 'Johnson on the report of the Census Bureau and the Bureau of Labor Statistics on the condition of Negroes, presented at the Cabinet: the gap narrowing; the average Negro family''s income 59 percent of the white family''s.'
     n: 'Statement by the President Following the Presentation at a Cabinet Meeting of a Report on the Social and Economic Conditions of American Negroes, [1968–69 Pub. Papers 854](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=164) (July 31, 1968). [[w.cq-weekly-report]], Aug. 9, 1968, 2125. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
@@ -8317,7 +8514,12 @@ entries:
         - 'w.chester-american-melodrama 485: 1, 2, 3'
         - 'via x.undated.sears-to-chester-hodgson-page-agnew: 1'
         - 'w.nixon-rn 311–12: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'A close Nixon lieutenant, later: Nixon may have decided on Agnew as early as June; toward its end he stopped thinking of someone from the liberal or conservative wing and came to Miami Beach figuring whom he wanted, and that was Agnew ([[w.witcover-white-knight]], 220).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:sears-john-p, ok:thread-first]
+    aliases: [cal.1968.elections-1968-nixon-33]
   - id: cal.1968-07-31.vietnam-air-war
     when: July 31
     date: '1968-07-31'
@@ -8401,12 +8603,13 @@ entries:
     at: before 1968-07-17
     thread: elections-1968-republican-nomination
     also: [vietnam-paris]
-    c: 'Rockefeller''s plan for Vietnam, Kissinger''s, in four parts: a military standdown, the forces separated, a multinational force to do it, then internationally supervised elections before negotiations on Vietnam''s future.'
-    n: '[[w.smith-on-his-own-terms]], 533. Check: the day. See [[cal.1968-07-17.elections-1968]]. Names: Rockefeller, Kissinger.'
+    c: 'Rockefeller''s plan for Vietnam, Kissinger''s, in four parts: a military standdown, the forces separated, a multinational force to do it, then internationally supervised elections before negotiations on Vietnam''s future.{1} Rockefeller gives the plan in a speech of July 13, written largely by Kissinger, calling for a phased, unilateral withdrawal.{2}'
+    n: '[[w.smith-on-his-own-terms]], 533; [[w.black-richard-m-nixon]], 547. Check: the day. See [[cal.1968-07-17.elections-1968]]. Names: Rockefeller, Kissinger.'
     src:
-      c: f4fca40b
+      c: c7ec0e43
       rows:
-        - 'w.smith-on-his-own-terms 533: all'
+        - 'w.smith-on-his-own-terms 533: 1'
+        - 'w.black-richard-m-nixon 547: 2'
     tags: [name:rockefeller-nelson, name:kissinger-henry-a]
   - id: cal.1968-07.elections-1968-republican-nomination-2
     when: July
@@ -8959,11 +9162,12 @@ entries:
     at: before 1968-07-01
     place: annapolis
     thread: elections-1968-nixon
+    also: [maryland]
     c: 'Annapolis.{5} Nixon meets the Maryland delegation and dines with Agnew: "That guy Agnew is really an impressive fellow. He''s got guts. He''s got a good attitude."{6} Leaving dinner at the governor''s mansion, Nixon: "If I''m elected, I assure you there will be two piano players in the White House." The dinner brings out J. Walter Jones''s "Executive Assembly," $1,000 gifts for Agnew''s political expenses, $35,000 by one report.{2} John Mitchell, Nixon''s old law partner, goes with him.{3} At dinner Mitchell asks Agnew to place Nixon''s name in nomination, implying that a good job would bring serious consideration for the second place; Agnew accepts, and afterwards Nixon and Mitchell agree he would make an excellent running mate.{4}'
     cut_from:
       '5': '1'
       '6': '1'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220. [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. Names: Nixon, Agnew, Jones, John Mitchell.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220; [[w.black-richard-m-nixon]], 534 (Mitchell asks Agnew to nominate; Agnew, irritated at Rockefeller, agrees). [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. Names: Nixon, Agnew, Jones, John Mitchell.'
     src:
       c: 38c2c0b7
       rows:
@@ -8972,6 +9176,7 @@ entries:
         - 'w.carter-politics-of-rage-1995 330: 3'
         - 'w.ambrose-nixon vol. 2, 162–63: 5, 6, 2, 4'
         - 'via w.ambrose-nixon II, 163 n.19: 6, 4'
+        - 'w.black-richard-m-nixon 534: ?'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:j-walter-jones, name:mitchell-john-n, a:place:maryland]
   - id: cal.1968-07.elections-1968-nixon-4
     when: July, after the 18th
@@ -8997,7 +9202,13 @@ entries:
     thread: elections-1968-nixon
     c: 'Nixon writes some 300 Republican leaders for "advice" on a running mate: who would give geographic and philosophic balance; who would campaign best in person and on television; who is best qualified to be President.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 322. Check: the day. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Aides, later: the letters were intraparty public relations; "he just wants to substantiate his own views" and "had no intention of taking that advice"; it is Nixon''s way of making people feel involved, "it doesn''t cost anything, and some people eat it up"; that they got whom they did proves he was not coming at it with an open mind ([[w.witcover-white-knight]], 219).'
+        - 'Witcover (1970): later, nobody could recall whether even one of the hundreds of letters said to be pouring in had urged Agnew ([[w.witcover-resurrection-of-richard-nixon]], 337).'
     tags: [name:nixon-richard-m]
+    aliases: [cal.1968-07.elections-1968-nixon-18]
   - id: cal.1968-07.elections-1968-republican-nomination-4
     when: July, late
     date: 1968-07
@@ -9081,56 +9292,57 @@ entries:
     date: 1968-07
     thread: elections-1968-nixon
     also: [vietnam]
+    follows:
+      - cal.1968-07.elections-1968-nixon-7
     c: 'Bell to Nixon: Rockefeller claims the only viable peace plan; Nixon must be the only candidate with a viable war plan, since Hanoi will take reasonable terms only when attrition leads to its defeat. Nixon writes "Right" at the charge of demagoguery to be steeled against, asks for 10 or 15 examples, and tells Buchanan to follow up.'
-    n: '[[w.buchanan-greatest-comeback]], 280–81. Names: Bell, Nixon, Rockefeller, Buchanan. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 280–81. The order: after [[cal.1968-07.elections-1968-nixon-7]], [[w.buchanan-greatest-comeback]], 280–81. Names: Bell, Nixon, Rockefeller, Buchanan. Check: the day.'
     tags: [name:jeffrey-bell, name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j, ok:fields-place, a:place:hanoi]
   - id: cal.1968-07.elections-1968-nixon-9
     when: July
     date: 1968-07
     thread: elections-1968-nixon
-    c: Nixon has Bell's memo sent to Whalen, Ellsworth, Haldeman and Dick Moore; Haldeman sends it to Price and Garment. Research and writing (Buchanan, Whalen, Allen, Anderson, Khachigian, Huston, Bell) against Garment, Price, Safire, Ellsworth and the political men, who worry what the press will say of tough law-and-order articles and the Columbia attack.
-    n: '[[w.buchanan-greatest-comeback]], 281. Names: Nixon, Bell, Whalen, Ellsworth, Haldeman, Moore, Price, Garment, Buchanan, Allen, Anderson, Khachigian, Huston, Safire. Check: the days.'
+    follows:
+      - cal.1968-07.elections-1968-nixon-7
+    c: Nixon has Bell's memo sent to Whalen, Ellsworth, Haldeman and Dick Moore; Haldeman sends it to Price and Garment. By Buchanan's account Bell speaks for research and writing (Buchanan, Whalen, Allen, Anderson, Khachigian, Huston, Bell), opposed by Garment, Price, Safire, Ellsworth and the political men, who agonize over what the press will say of tough law-and-order articles and the Columbia attack.{1} Beside Bell's line that liberal commentators will call it demagogy whenever the campaign does something appealing, Nixon writes "Right"; atop the memo, "Buchanan, follow up on page 5."{2}
+    n: '[[w.buchanan-greatest-comeback]], 281. The order: after [[cal.1968-07.elections-1968-nixon-7]], [[w.buchanan-greatest-comeback]], 281. Names: Nixon, Bell, Whalen, Ellsworth, Haldeman, Moore, Price, Garment, Buchanan, Allen, Anderson, Khachigian, Huston, Safire. Check: the days. The line is set to the page, Buchanan, 281.'
+    src:
+      c: 49d0c83b
+      rows:
+        - 'w.buchanan-greatest-comeback 281: 1, 2'
     gloss:
       title: Commentary
       text:
-        - 'Buchanan (2014): Nixon often seemed to conclude he could best win as the man in the middle, running out the clock; of two minds, he heeded margin notes for a fight and warnings against becoming a Goldwater or the "old Nixon." The battle of the party''s wings raged inside the staff; *Courage and Hesitation*, Drury''s title of 1972, fit ([[w.buchanan-greatest-comeback]], 281–282).'
+        - 'Buchanan (2014): Nixon often seemed to conclude that the best way to win was as the man in the middle, running out the clock, and seemed of two minds; *Courage and Hesitation*, Drury''s title of 1972, fits the candidate of 1968 ([[w.buchanan-greatest-comeback]], 281–282).'
     tags: [name:nixon-richard-m, name:jeffrey-bell, name:whalen-richard-j, name:ellsworth-robert, name:haldeman-h-r, name:dick-moore, name:price-raymond-k-jr, name:garment-leonard, name:buchanan-patrick-j, name:allen-richard-v, name:anderson-martin, name:ken-khachigian, name:huston-tom-charles, name:safire-william, ok:fields-place, a:place:columbia]
   - id: cal.1968-07.elections-1968-nixon-10
     when: July
     date: 1968-07
     thread: elections-1968-nixon
-    c: 'Haldeman assigns Phillips not to research and writing but to Mitchell, who manages the campaign. Phillips to Buchanan: memoranda on an enclosed-State strategy for New York, Illinois, Missouri, New Jersey and Connecticut, prepared for Mitchell and Flanigan, stressing Catholic support.'
-    n: '[[w.buchanan-greatest-comeback]], 283. Names: Haldeman, Phillips, Mitchell, Buchanan, Flanigan. Check: the days.'
+    follows:
+      - cal.1968-06.elections-1968-nixon-2
+    c: Haldeman assigns Phillips not to research and writing but to Mitchell, who manages the campaign. Phillips writes Buchanan that he has prepared for Mitchell and Flanigan memoranda on an enclosed-State strategy for New York, Illinois, Missouri, New Jersey and Connecticut, stressing Catholic support.
+    n: '[[w.buchanan-greatest-comeback]], 283. The order: after [[cal.1968-06.elections-1968-nixon-2]], [[w.buchanan-greatest-comeback]], 282–83. Names: Haldeman, Phillips, Mitchell, Buchanan, Flanigan. Check: the days. The line is set to the page, Buchanan, 283.'
     tags: [name:haldeman-h-r, name:phillips-kevin-p, name:mitchell-john-n, name:buchanan-patrick-j, name:flanigan-peter-m, ok:fields-place, a:place:new-york-city, a:place:illinois, a:place:missouri, a:place:new-jersey, a:place:connecticut]
-  - id: cal.1968-07.elections-1968-nixon-11
-    when: July
-    date: 1968-07
-    place: cleveland
-    thread: elections-1968-nixon
-    c: 'Cleveland, Nixon to the press: apply a single standard and ask every Presidential candidate to list all his clubs and his policy; the block is the color line, not religion; he brings people as guests and will use his influence on membership votes, and trusts Humphrey, Rockefeller and McCarthy would do the same.'
-    n: '[[w.buchanan-greatest-comeback]], 283–85. Names: Nixon, Humphrey, Rockefeller, McCarthy. Check: the day.'
-    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:rockefeller-nelson, name:mccarthy-eugene-j, a:place:cleveland]
   - id: cal.1968-07.elections-1968-nixon-12
-    when: July
+    when: July, after the 20th
     date: 1968-07
+    at: after 1968-07-20
     thread: elections-1968-nixon
+    follows:
+      - cal.1968-07-20.elections-1968
     c: 'Buchanan puts in Nixon''s briefing book, on whether he will resign from Baltusrol: no, work from within, the only discrimination at the delegates'' gathering was against Democrats; surprised Rockefeller suddenly resigns clubs he partly owned, the Knickerbocker among them, after some twenty years; "good to see the Faith come to one."'
-    n: '[[w.buchanan-greatest-comeback]], 285–86. Names: Buchanan, Nixon, Rockefeller. The last part was written to amuse Nixon. Check: the day; whether Nixon used it.'
+    n: '[[w.buchanan-greatest-comeback]], 285–86. The order: after [[cal.1968-07-20.elections-1968]], [[w.buchanan-greatest-comeback]], 285. Names: Buchanan, Nixon, Rockefeller. The last part was written to amuse Nixon. Check: the day; whether Nixon used it.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-07.elections-1968-nixon-13
-    when: July
+    when: July, after the 13th
     date: 1968-07
+    at: after 1968-07-13
     thread: elections-1968-nixon
+    follows:
+      - cal.1968-07-13.elections-1968-nixon
     c: 'Huston to Buchanan: no chance in November without cutting significantly into Wallace and taking a big chunk elsewhere, as among Catholics; the memo too raw, its conservative bias so clear the "Boss" may dismiss it as a dogmatic rightist''s fears, though 100 percent correct.'
-    n: '[[w.buchanan-greatest-comeback]], 288. Names: Huston, Buchanan, Wallace. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 288. The order: after [[cal.1968-07-13.elections-1968-nixon]], [[w.buchanan-greatest-comeback]], 288. Names: Huston, Buchanan, Wallace. Check: the day.'
     tags: [name:huston-tom-charles, name:buchanan-patrick-j, name:wallace-george-c]
-  - id: cal.1968-07.elections-1968-nixon-14
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: In Nixon's political and press shops the talk is that the share of the black and Jewish vote must rise or the campaign loses.
-    n: '[[w.buchanan-greatest-comeback]], 286. Names: Nixon. By Buchanan''s account. Check: the month.'
-    tags: [name:nixon-richard-m]
   - id: cal.1968-07-31.france
     when: July 31
     date: '1968-07-31'
@@ -9162,8 +9374,18 @@ entries:
     at: before 1968-07-11
     place: montgomery
     thread: elections-1968-wallace
-    c: The Montgomery headquarters, a small downtown suite, now fills 30,000 square feet; in May 1967 a few paid staff and a dozen officials said to be on vacation, now hundreds of paid staff and thousands of volunteers. Trammell and Jackson struggle with infighting among ultraconservatives and with con artists.
+    c: The Montgomery headquarters, a small downtown suite, now fills 30,000 square feet; in May 1967 a few paid staff and a dozen officials said to be on vacation, now hundreds of paid staff and thousands of volunteers.{2} Trammell and Jackson struggle with infighting among ultraconservatives and with con artists.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.carter-politics-of-rage-1995]], 341–42. Names: George Wallace, Trammell, Cecil Jackson. Check: the month.'
+    src:
+      c: 399bf6ea
+      rows:
+        - 'w.carter-politics-of-rage-1995 341–42: 2, 3'
+        - 'via w.carter-politics-of-rage-1995 342 n.66a: 3'
+        - 'via w.carter-politics-of-rage-1995 342 n.66b: 3'
+        - 'via w.carter-politics-of-rage-1995 342 n.66c: 3'
     tags: [name:wallace-george-c, name:seymore-trammell, name:cecil-jackson, a:place:montgomery]
   - id: cal.1968-07.elections-1968-nixon-25
     when: July
@@ -9203,9 +9425,14 @@ entries:
     date: 1968-07
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: 'Buchanan, urgently, to Nixon: a two-front war, Wallace on the right and Humphrey in the center, which one candidate can hardly fight at once; Reagan on the ticket would lift "the burden of fighting Wallace"; "nothing bolder than to put the hero of Bedtime for Bonzo on the ticket." Richard Allen concludes the same: Establishment hostility blocks gains from Humphrey, and Reagan''s "old-time religion" is what is missing. Whalen wants a Vice President to "take the heat and lightning" for the President.'
-    n: '[[w.buchanan-greatest-comeback]], 295–96. Allen''s and Whalen''s by Whalen''s Catch the Falling Flag, as Buchanan gives it. Made public: 2014 ([[w.buchanan-greatest-comeback]], 295–96). Names: Buchanan, Nixon, Wallace, Humphrey, Reagan, Allen, Whalen. Check: the month.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:reagan-ronald, name:allen-richard-v, name:whalen-richard-j]
+    c: 'Buchanan, urgently, to Nixon: a two-front war, Wallace on the right and Humphrey in the center, which one candidate can hardly fight at once; Reagan on the ticket would lift "the burden of fighting Wallace"; "nothing bolder than to put the hero of Bedtime for Bonzo on the ticket." Richard Allen concludes the same: Establishment hostility blocks gains from Humphrey, and Reagan''s "old-time religion" is what is missing. Whalen wants a Vice President to "take the heat and lightning" for the President.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 295–96; [[w.buchanan-greatest-comeback]], 294–95. Allen''s and Whalen''s by Whalen''s Catch the Falling Flag, as Buchanan gives it. Made public: 2014 ([[w.buchanan-greatest-comeback]], 295–96). Names: Buchanan, Nixon, Wallace, Humphrey, Reagan, Allen, Whalen, Huston, Bell, Phillips. Check: the month.'
+    src:
+      c: 0f3c2129
+      rows:
+        - 'w.buchanan-greatest-comeback 295–96: 1'
+        - 'w.buchanan-greatest-comeback 294–95: ?'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:reagan-ronald, name:allen-richard-v, name:whalen-richard-j, name:huston-tom-charles, name:jeffrey-bell, name:phillips-kevin-p]
   - id: cal.1968-07-31.elections-1968-miami-6
     when: July 31
     date: '1968-07-31'
@@ -9236,22 +9463,33 @@ entries:
     place: annapolis
     thread: elections-1968-nixon
     also: [maryland]
-    c: 'The stir brings reporters: Agnew: looters should not be shot if they surrender, but a policeman must stop a fleeing suspect by any means, including shooting; he produces a year-old release to show his views are old, and calls crime a major campaign issue.'
+    follows:
+      - cal.1968-07-30.elections-1968-nixon
+    c: 'The stir brings reporters: Agnew: looters should not be shot if they surrender, but a policeman must stop a fleeing suspect by any means, including shooting; he produces a year-old release to show his views are old, and calls crime a major campaign issue.{1} Candidates are flocking to the crime issue "in droves", he says, knowing the people will no longer put up with a soft line.{2}'
     n: '[[w.witcover-white-knight]], 214–15. Names: Agnew. Check: the day.'
+    src:
+      c: f80922be
+      rows:
+        - 'w.witcover-white-knight 214–15: 1, 2'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-07.elections-1968-nixon-16
     when: July
     date: 1968-07
     place: montauk
     thread: elections-1968-nixon
-    c: At Montauk Point Nixon writes his acceptance speech and sorts hundreds of leaders' views on a running mate; Buchanan funnels to him Agnew speeches like the New York one on looters.{1} By an aide later, the acceptance speech is largely a repackaging of old themes.{2}
-    n: '[[w.witcover-white-knight]], 215, 219. Names: Nixon, Buchanan, Agnew.'
+    c: At Montauk Point Nixon writes his acceptance speech and sorts hundreds of leaders' views on a running mate; Buchanan funnels to him Agnew speeches like the New York one on looters.{1} By an aide later, the acceptance speech is largely a repackaging of old themes.{2} Nixon means not to repeat the error of 1960 in choosing a running mate; the greatest concern is losing too much of the South to Wallace, so the choice should steady reasonable southern whites without antagonizing northern moderates.{3}
+    n: '[[w.witcover-white-knight]], 215, 219; [[w.black-richard-m-nixon]], 533. Names: Nixon, Buchanan, Agnew, Wallace.'
     src:
-      c: 2357ba49
+      c: ea4efaa6
       rows:
         - 'w.witcover-white-knight 215: 1'
         - 'w.witcover-white-knight 219: 2'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:agnew-spiro-t, a:place:new-york-city]
+        - 'w.black-richard-m-nixon 533: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): the "southern strategy," portrayed by liberals as a shameful contest with Wallace for the redneck vote, was a refusal to waffle about desegregation or to single out the South, carrying out the law and going no further than it required ([[w.black-richard-m-nixon]], 533).'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:agnew-spiro-t, a:place:new-york-city, name:wallace-george-c]
   - id: cal.1968-07.elections-1968-nixon-17
     when: July
     date: 1968-07
@@ -9269,36 +9507,24 @@ entries:
         - 'via w.ambrose-nixon II, 163 n.19: 4'
         - 'via w.ambrose-nixon II, 164 n.22: 5'
     tags: [name:nixon-richard-m]
-  - id: cal.1968-07.elections-1968-nixon-18
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: 'By aides, the letters Nixon asked for on running mates are public relations: "He just wants to substantiate his own views," "he had no intention of taking that advice."'
-    n: '[[w.witcover-white-knight]], 219. Names: Nixon.'
-    tags: [name:nixon-richard-m]
   - id: cal.1968-07.elections-1968-nixon-20
     when: July
     date: 1968-07
     thread: elections-1968-nixon
     also: [maryland]
+    follows:
+      - cal.1968-07.elections-1968-nixon-3
     c: 'State Chairman Joseph Dukert will not disclose the members of Agnew''s fund: the information, like military classified data, "could be of help to the other side."'
     n: '[[w.witcover-white-knight]], 220. Names: Dukert, Agnew. Check: the day.'
     tags: [name:joseph-dukert, name:agnew-spiro-t]
-  - id: cal.1968-07.elections-1968-nixon-21
-    when: July
-    date: 1968-07
-    thread: elections-1968-nixon
-    c: 'By an insider, Nixon likes to "discover" strong men: Agnew, "a guy out of nowhere" he had never thought of, strikes him fresh as "a good, strong, tough guy."'
-    n: '[[w.witcover-white-knight]], 221. Names: Nixon, Agnew.'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1968-07.elections-1968-nixon-22
     when: July, mid
     date: 1968-07
     at: before 1968-07-11
     thread: elections-1968-nixon
     also: [maryland]
-    c: By Agnew's later account he is approached about placing Nixon's name in nomination; a Nixon staffer reads it as a sign he is "in the finals" and expects him to drop his favorite-son candidacy.
-    n: '[[w.witcover-white-knight]], 222. Names: Agnew, Nixon. Check: the day.'
+    c: By Agnew, later, he is approached in mid-July about placing Nixon's name in nomination; a Nixon staffer takes this as one of the tip-offs that Agnew is "in the finals", and says later they would have been greatly disappointed had he not given up his favorite-son candidacy and supported them.
+    n: '[[w.witcover-white-knight]], 222. Names: Agnew, Nixon.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1968-07.elections-1968-nixon-23
     when: July, before Aug. 2
@@ -9306,14 +9532,78 @@ entries:
     at: before 1968-07-31
     thread: elections-1968-nixon
     also: [maryland]
-    c: Doubtful whether nominating Nixon is wise, with Maryland delegates still for Rockefeller, Agnew asks Democratic Speaker Marvin Mandel, who says that if Nixon will surely win, he had better not slight him.
+    c: Doubtful whether nominating Nixon is politically wise, with important Maryland delegates still for Rockefeller, Agnew asks Democratic Speaker Marvin Mandel, who says that if Agnew is convinced Nixon will be nominated he had better not slight him by refusing.
     n: '[[w.witcover-white-knight]], 222–23. Names: Agnew, Mandel, Rockefeller. Check: the day.'
     tags: [name:agnew-spiro-t, name:mandel-marvin, name:rockefeller-nelson, a:place:maryland]
   - id: cal.1968-07.elections-1968-miami-2
-    when: July
+    when: July, late
     date: 1968-07
     at: before 1968-07-31
     thread: elections-1968-miami
     c: In previous weeks Agnew huddles with favorite-son Governors Romney (48 delegates) and Rhodes (58); with Maryland's 26, enough, it appears, to block a first-ballot Nixon nomination.
     n: '[[w.witcover-white-knight]], 223. Names: Agnew, Romney, Rhodes, Nixon.'
     tags: [name:agnew-spiro-t, name:romney-george-w, name:rhodes-james-a, name:nixon-richard-m, a:place:maryland]
+  - id: cal.1968-07.intelligence
+    when: July
+    date: 1968-07
+    thread: intelligence
+    also: [war-opposition]
+    c: 'The CIA''s Deputy Director for Plans calls CHAOS to the stations a "high priority program" on foreign contacts of the "Radical Left": radical students, antiwar activists, draft resisters and deserters, black nationalists, anarchists and "New Leftists."{1} The cable also merges two reporting channels into the single cryptonym CHAOS and tightens control.{2}'
+    n: '[[w.sen-church-final-report-book-ii]], 100; [[w.sen-church-final-report-book-ii]], 174; [[w.sen-church-final-report-book-iii]], 694. Made public: the Church Committee''s final report, bk. II, Apr. 1976. Check: [[w.sen-church-final-report-book-ii]], 174, dates a book cable from Karamessines to European stations with this definition June 1968. To check: Karamessines cable to field stations, July 1968 (cited by [[w.sen-church-final-report-book-ii]], 100). Names: Karamessines.'
+    src:
+      c: ca234428
+      rows:
+        - 'w.sen-church-final-report-book-ii 100: 1'
+        - 'w.sen-church-final-report-book-ii 174: 1'
+        - 'w.sen-church-final-report-book-iii 694: 1, 2'
+    tags: [name:karamessines-thomas-h]
+  - id: cal.1968-07.elections-1968-nixon-26
+    when: July, early
+    date: 1968-07
+    at: before 1968-07-01
+    place: annapolis
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-07.elections-1968-nixon-3
+    c: 'Nixon, meeting Agnew, likes Agnew''s big, square-jawed confidence: a sort of smarter George Romney.{1} Nixon likes to "discover" people. By an insider, Nixon takes Agnew, "a guy out of nowhere" never before thought of, with a fresh outlook, as "a good, strong, tough guy."{2}'
+    n: '[[w.black-richard-m-nixon]], 534; [[w.witcover-white-knight]], 221. Names: Nixon, Agnew, Romney.'
+    src:
+      c: 860c45d0
+      rows:
+        - 'w.black-richard-m-nixon 534: 1'
+        - 'w.witcover-white-knight 221: 2'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:romney-george-w]
+    aliases: [cal.1968-07.elections-1968-nixon-21]
+  - id: cal.1968.elections-1968-nixon-24
+    when: July, after the 10th
+    date: 1968-07
+    at: after 1968-07-10
+    place: springfield-nj
+    thread: elections-1968-nixon
+    c: 'Nixon plays a round at Baltusrol with Wilt Chamberlain, weeks after Rockefeller''s resignation from the Knickerbocker; Garment: "Guess Who''s Coming to Baltusrol."'
+    n: '[[w.buchanan-greatest-comeback]], 285. Names: Rockefeller, Nixon, Chamberlain. Check: the day.'
+    tags: [name:nixon-richard-m, name:wilt-chamberlain, name:rockefeller-nelson]
+  - id: cal.1968-07.elections-1968-nixon-27
+    when: July
+    date: 1968-07
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: 'The talk in Nixon''s political and press shops, which Buchanan answers: the campaign must raise its share of the black and Jewish vote or lose.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 286. See [[cal.1968-07-13.elections-1968-nixon]]. Names: Buchanan, Nixon.'
+    src:
+      c: d9150469
+      rows:
+        - 'w.buchanan-greatest-comeback 286: 1'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+  - id: cal.1968-07.elections-1968-nixon-28
+    when: July
+    date: 1968-07
+    thread: elections-1968-nixon
+    also: [elections-1968-wallace]
+    c: By Buchanan's account, Whalen, Huston, Allen, Bell and Phillips of writing and research have concluded that while Nixon battles Humphrey for the center the campaign must battle Wallace for Texas, Florida, the upper South and the Catholic working and middle class.{1}
+    n: '[[w.buchanan-greatest-comeback]], 294–95. Check: the month. See [[cal.1968-07.elections-1968-nixon-15]]. Names: Buchanan, Nixon, Wallace, Humphrey, Allen, Whalen, Huston, Bell, Phillips.'
+    src:
+      c: 6cb97e01
+      rows:
+        - 'w.buchanan-greatest-comeback 294–95: 1'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:allen-richard-v, name:whalen-richard-j, name:huston-tom-charles, name:jeffrey-bell, name:phillips-kevin-p, a:place:texas, a:place:florida]

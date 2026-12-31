@@ -247,6 +247,19 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05 | (the press; papers not named) | articles | Okinawa, drawing White House interest | FRUS 1964-68, XXIX, pt. 2, doc. 13 | frus-1964-05-2
 1964-05 | *New York Times* | news report | William Bundy's May 5 speech on aid to Indonesia | FRUS 1964–68, XXVI, doc. 47 n.2 | frus-1964-05-3
 1963-07-18 | *Izvestiya* | letter printed | Gromyko's International Cooperation Year letter of July 15 | FRUS 1964–68, XXXIII, doc. 296 n.7 | frus-1964-05-3
+1967-09 | *Le Monde* | article (André Fontaine; day not given, by Sept. 25) | French withdrawal from the North Atlantic Treaty | FRUS 1964–68, XIII, doc. 266 | frus-1967-09-5
+1967-09 | (Heikal; paper not named) | article | strategic conclusions from the June war | FRUS 1964–68, XIX, doc. 449 | frus-1967-09-5
+1967-10 | (the press; papers not named) | reports, late Oct. | Yamani advocating an association of Arab oil exporting countries | FRUS 1964–68, XXXIV, doc. 266 | frus-1967-09-5
+1967-10-08 | *New York Times* | editorial | Johnson not panicking before the protectionist lobby | FRUS 1964–68, VIII, doc. 372 | frus-1967-10-3
+1967-11-01 | (Egyptian press; papers not named) | accounts, by Nov. 1 | the Goldberg-Riad talks, misread, as Goldberg says | FRUS 1964–68, XIX, doc. 497 | frus-1967-11-1
+1967-11-03 | *New York Times* | article, by Nov. 3 | Anderson's Cairo talks as an official mission, a "joint declaration" mentioned (Rifa'i's account) | FRUS 1964–68, XIX, doc. 501 | frus-1967-11-1
+1967-11-03 | (Cairo press; papers not named) | ticker reports | severe criticism of American policy | FRUS 1964–68, XIX, doc. 501 | frus-1967-11-1
+1967-11-03 | United Press International | story (not run when noted) | Anderson in Cairo; Rostow asks the Washington bureau chief, who promises to try to kill it | FRUS 1964–68, XIX, doc. 500 n.1 | frus-1967-11-1
+1967-11-03 | *Wireless Bulletin* | item | conferees agree on foreign aid; overseas arms sales program to end June 30, 1968 | FRUS 1964–68, XXII, doc. 241 | frus-1967-11-1
+1967-11-11 | (press; papers not named) | despatches | Thiệu predicts holiday pauses of the lengths proposed | FRUS 1964–68, V, doc. 396 | frus-1967-11-4
+1967-11-11 | *Washington Star* | interview (O'Leary in Lima) | General Doig on the Mirage fighters | FRUS 1964–68, XXXI, doc. 500 n.3 | frus-1967-11-4
+1967-11-12 | *New York Times* | article from Cairo (in the *Herald Tribune*, Nov. 13) | Anderson plans to revisit Nasser soon, seemingly an official leak | FRUS 1964–68, XIX, doc. 525 | frus-1967-11-4
+1967-11-13 | (press; papers not named) | report | a cease-fire around Sanaa | FRUS 1964–68, XXI, doc. 461 | frus-1967-11-4
 1965-02-19 | *Renmin ribao* | editorial | talk of negotiation ridiculed; the U.S. hopes to win at the table what it cannot in battle | FRUS 1964-68, II, doc. 158 (not read in the paper) | frus-1965-02-8
 1965-02-23 | (papers of Paris, not named) | reports, by Feb. 23 | the Vietnamese Communists urging the French to step up efforts for a settlement | FRUS 1964-68, II, doc. 158 | frus-1965-02-8
 1965-02-23 | (London papers, not named) | stories | the secret approach to the Soviets perhaps not to be kept secret | FRUS 1964-68, II, doc. 159 | frus-1965-02-8
@@ -262,3 +275,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-16 | *Izvestiya* | article | attempted rebuttal of a Chinese charge on the Soviet-East German treaty | FRUS 1964-68, XV, doc. 58 (not read in the paper) | frus-1964-06-7
 1962-07 (before July 14) | (American newsmen at Saigon) | despatch | 8,000 to 9,000 Communists may have been infiltrated from Laos, by South Vietnamese estimates | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
 1962-07-14 | American press (not named) | despatch from Saigon | 2,500 to 3,000 Communists across from Laos in five weeks | FRUS 1961-63, II, doc. 243 (not read in the paper) | frus-1962-07-4
+1962 | *Saturday Evening Post* | article (day not given; before Mar. 3) | INR to be Devil's Advocate | FRUS 1961-63, VIII, doc. 73 | frus-1962-03-2

@@ -1,0 +1,8 @@
+patch: merge-ckxx-1960-04-01
+by: Claude (merger, ckxx Apr. 1-2, 1960), 2026-12-30
+ops:
+- edit:
+    id: cal.1960-03-25.taiwan-3
+    base: ec56ba4c
+    set: {part_of: cal.1960-03-25.taiwan-2}
+- follows: {id: cal.1960-03-30.japan-2, add: [cal.1960-03-26.japan], basis: '"at Saturday''s talk", [[w.cankao-xiaoxi]], Apr. 1, 1960, 2 (AFP)'}

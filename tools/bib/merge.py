@@ -24,6 +24,7 @@ import difflib
 import os
 import re
 import subprocess
+import sys
 
 from . import nouns, store
 from . import perhaps as _perhaps
@@ -276,6 +277,27 @@ class Report:
         self.lines.append(f"{status:9} {eid}{': ' + msg if msg else ''}")
 
 
+def _prefetch_bases(series, ops):
+    """The versions the patch's `base:` revs name, found together before any op runs: the entry as it stands where the rev is
+    its own (a later op of the same patch may change it first), else one walk of the history for all of them. find_base
+    gives the same answers as one search for each."""
+    from . import basefind
+    pairs = []
+    for op in ops:
+        for body in op.values() if isinstance(op, dict) else []:
+            eid, rev = (body.get("id"), body.get("base")) if isinstance(body, dict) else (None, None)
+            if not (isinstance(eid, str) and rev):
+                continue
+            rev = _base(rev)
+            hit = series.get(eid)
+            if hit and store.rev(hit[2]) == rev:
+                basefind.keep(eid, rev, hit[2])
+            else:
+                pairs.append((eid, rev))
+    if pairs:
+        basefind.prefetch(pairs)
+
+
 def apply_patch(series, patch, source, report, dry=False):
     """The patch's ops applied to the series in memory, then written: all or nothing. If any op errors, no file is
     written (no section, no deferred op), so the patch can be fixed and merged again as if never tried. Returns the
@@ -303,6 +325,7 @@ def apply_patch(series, patch, source, report, dry=False):
         hit = series.get((body or {}).get("id")) if isinstance(body, dict) else None
         if hit and hit[2].get("id") not in _addops.START:
             _addops.START[hit[2]["id"]] = (store.rev(hit[2]), _claims.chash(hit[2].get("c")))
+    _prefetch_bases(series, ops)
     errors = report.errors
     for op in ops:
         (kind, body), = op.items()
@@ -512,6 +535,9 @@ def op_edit(series, body, source, report, touched):
         from . import claims as _cl, cuts as _cuts
         if cur["src"].get("c") == _cl.chash(cur.get("c")):    # the map was good before the edit: its numbers hold
             _cuts.renew(merged)                               # (cuts.py, STYLE 12)
+    if merged.get("c") != cur.get("c") and not merged.get("conflict"):
+        from . import cuts as _cuts                           # the older sources stay with the older sentence (STYLE 13)
+        merged = _cuts.settle(cur, merged, whole="src" not in named)
     _replace(sec, cur, merged)
     touched.add(sec)
     if lst.kind == "calendar" and str(merged.get("date")) != str(cur.get("date")) and not merged.get("conflict"):
@@ -831,8 +857,29 @@ def resolve(series, eid, take, field=None):
 
 # ---------------------------------------------------------------- git merge driver
 
+def _merge_witnesses(base_path, ours_path, theirs_path):
+    """A witness file, row by row (witmerge.py): 1 where a row is left between conflict marks."""
+    from . import witmerge
+    texts = []
+    for p in (base_path, ours_path, theirs_path):
+        with open(p, encoding="utf-8") as f:
+            texts.append(f.read())
+    try:
+        text, left = witmerge.merge(*texts)
+    except witmerge.Unreadable as x:
+        print(f"witnesses: {x}: merged by lines, read the result", file=sys.stderr)
+        subprocess.run(["git", "merge-file", "-L", "ours", "-L", "base", "-L", "theirs", ours_path, base_path, theirs_path])
+        return 1
+    with open(ours_path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return 1 if left else 0
+
+
 def git_merge_driver(base_path, ours_path, theirs_path, name=""):
     """Called by git as: bib git-merge %O %A %B %P. Writes the result to %A."""
+    if name.startswith("sources/witnesses/"):
+        return _merge_witnesses(base_path, ours_path, theirs_path)
+
     def load(p):
         try:
             return store.load_yaml(p) or {}

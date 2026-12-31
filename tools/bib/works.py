@@ -1416,9 +1416,11 @@ def first_cites(series):
 # stops at a parenthesis, so a work inside another's "(cited by [[w.a]], 54 n.10)" never joins a run outside it.
 _PAREN = r"\((?:[^()]|\([^()]*\))*\)"
 # A pinpoint's own abbreviations take a space after their period ("ch. 3 at nn.37–40", "pp. 12–14"); a date's do not.
+# None runs past its line: the footnotes come here joined by newlines, and "534 n." once took the next one in with it;
+# nor into the note's next sentence ("357 n. To check: ...").
 _PIN_ABBR = "|".join(f"(?<=\\b{a})" for a in ("ch", "chs", "p", "pp", "n", "nn", "no", "nos", "vol", "vols", "pt", "doc",
                                               "docs", "app", "sec"))
-PIN = r"[^;.()\[\]]*(?:(?:\.[^;\s()]|(?:" + _PIN_ABBR + r")\.\s)[^;.()\[\]]*)*"
+PIN = r"[^;.()\[\]\n]*(?:(?:\.[^;\s()]|(?:" + _PIN_ABBR + r")\.[^\S\n](?![A-Z][a-z]))[^;.()\[\]\n]*)*"
 WORK_ITEM = r"\[\[w\.[^\]]+\]\](?:," + PIN + r")?(?:\s*" + _PAREN + r")?"
 WORK_RUN = re.compile(WORK_ITEM + r"(?:;\s+" + WORK_ITEM + r")+")
 
@@ -1528,6 +1530,7 @@ def with_first_cites(series, e, text):
         mv = re.match(r"^([IVXLC]+),\s*(\d.*)$", pin)      # a volume of a set, as the short form has it (the owner,
         if mv:                                              # Nov. 13, 2026): 'Author, *Title*, III, 1862 (1972)'
             vol, pin = mv.group(1), mv.group(2)
+        pin = re.sub(r"\b(nn?)$", r"\1.", pin)            # "534 n." at a note's end: the period is the abbreviation's too
         if card is None or not pin or not PAGE_PIN.match(pin):
             raw = m.group(4) or ""
             own = once(m.string[:m.start()], raw.strip(), card)

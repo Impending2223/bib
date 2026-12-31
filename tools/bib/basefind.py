@@ -250,6 +250,13 @@ def prefetch(pairs, root=None):
             _save(root, key, eid, kept[eid])
 
 
+def keep(eid, rev, entry, root=None):
+    """The answer for (eid, rev) where the caller already holds it: the entry as it stands, before an op changes it."""
+    if isinstance(eid, str) and SAFE_ID.match(eid) and ".." not in eid:
+        root = root or store.ROOT
+        _ANSWERS[(root, head(root), eid.split(".", 1)[0], eid, rev)] = copy.deepcopy(entry)
+
+
 def history_base(eid, rev, root=None):
     """The first version of entry eid whose rev is rev in the history, newest commit first, or None: merge's search
     (_slow), the same answer (STYLE 1), a fresh copy each call."""

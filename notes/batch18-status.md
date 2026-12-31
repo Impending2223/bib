@@ -71,10 +71,16 @@ The owner lets every merge go on through the pause; readers and OCR stop. Stoppe
 
 ## Mending what is merged (from Dec. 29, 2026, on the owner's word)
 
-In this order, before new reading:
+Done, Dec. 30, 2026:
 
-1. Gellman, 107 entries dated by the year: `b18-gellman-years`, running.
-2. Buchanan, 485 entries on the book alone: 128 by the year, `b18-buchanan-years`, running; then 246 by the month and 111 by the day. The 395 that cite Buchanan with others: to be decided after these.
-3. *White Knight*, 555: a sample of 50 checked (`notes/book-checks/b18-white-knight-sample-sonnet.md`), its corrections being written; then the other 505, against the page (the owner: "Check the other 505 after Buchanan and Gellman").
-4. The year-dated entries of the other books, about 340.
-5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`); each book's go to its own agent.
+1. Gellman, the 107 entries dated by the year: 46 folded into entries we had, 19 kept by the year. The 317 dated by the month, checked Dec. 30: 134 dated closer, 22 folded, 2 taken out into glosses, 9 new. Not checked: 579 dated by the day.
+2. Buchanan, the 485 on the book alone: 51 folded, 14 divided off, 1 taken out. Not checked: about 395 that cite Buchanan with others.
+3. *White Knight*, all 555: of the 508 on the book alone read after the sample, 205 stood, 303 corrected, 40 folded.
+
+To do:
+
+0. **The records behind the books (C30; the owner, Dec. 29 and 30, 2026)**. Gellman done Dec. 30, 2026, read by five agents (`notes/book-checks/b18-gwit-1` to `-6`): of the entries citing *Campaign of the Century*, 1,351 name the record behind it and 25 name none; of *The President and the Apprentice*, 124 and 16. The 53 entries with a part tied to nothing but Gellman were read once more (`b18-gwit-9-sonnet.md`): 43 are whole; the other ten rest on CQ, FRUS, *Freedom of Communications* or O'Donnell, which their notes cite and their claim maps do not yet tie part by part. 29 rows of the registry still hold several documents in one (`tools/witnesses/gellman_forms.py --left FILE` lists them). Left, by entry, in `notes/witnesses/`: Black 610; Farrell 390; Ambrose I 321, II 246; Wicker 104: whole lines or parts of lines, for a reader. Aitken has no list yet. *White Knight* and Buchanan have no source notes: the witness is the speaker the page names.
+4. The year-dated entries of the other books, about 340 (*Resurrection* 75, Farrell 56, Rarick 50, Ambrose 48, HoSang 44, Aitken 42, Black 12, Wicker 8).
+5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
+6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
+7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.

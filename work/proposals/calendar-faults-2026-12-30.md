@@ -66,14 +66,13 @@ You wrote: "all citations sourcing a footnote or an undivided citation block mus
 - C8 [05d4]: "and the line names each part" becomes "and the line still names each item".
 - C9, after "go in the cite, never in the line.": "Nor does the line speak of the calendar's entries or of the page read ("told apart", "as the page gives them", "as listed")."
 
-The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In 114 lines that sentence was the only place the line named the item (`notes/told-apart-lost-2026-12-29.tsv`). You ruled on Dec. 29: "Name the item in plain words in all 114." Done on Dec. 30, 2026. In eight the item lies in another part of the same record, so the parent names it. About 90 more lines use the bare word ("The letter apart."): `notes/leftovers/apart-fragments-2026-12-30.tsv`, not yet mended.
+The script took out whole sentences of the kind you called "in error" ("His further points ... are told in a part."). In 114 lines that sentence was the only place the line named the item (`notes/told-apart-lost-2026-12-29.tsv`). You ruled on Dec. 29: "Name the item in plain words in all 114." Done on Dec. 30, 2026. In eight the item lies in another part of the same record, so the parent names it. About 90 more lines used the bare word ("The letter apart.") and about 100 the head "Parts:"; both were mended on Dec. 30, 2026.
 
 ### D. A condition recalled is not commentary (C16)
 
 You called one such item "a primary state or condition recalled, not a secondary gloss or explanation".
 
-- The opening of C16 [2a6e] becomes "What a source says after the time to judge or explain an event (a historian's judgment, a memoirist's verdict) goes neither in the line nor in the note: ..."
-- After "is the day's record, not gloss.": "Nor is a participant's or witness's later account of what was done, said, known or felt, or how things stood: the line tells it, as that person's account, at the time it describes (C27)."
+Answered: you adopted the commentary rule on Dec. 30, 2026 (C16, C27).
 
 ### E. What a script does, a reader does not (the reader's brief)
 

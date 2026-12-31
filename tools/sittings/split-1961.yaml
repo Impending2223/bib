@@ -1,0 +1,508 @@
+# The 1961 sittings split by a reader, Dec. 30, 2026 (tools/sittings/split.py; its STYLE).
+split:
+- id: cal.1961-01-05.cuba-bay-of-pigs-2
+  line: ['1', 'Douglas and Barnes speak (below).', '5', '6', '8']
+  parts:
+  - u: ['2', '3']
+    t: [cuba-bay-of-pigs, latin-america-guatemala]
+    sub:
+    - ['Douglas says', 'Douglas, to the Special Group on Cuba, says']
+  - u: ['4', '7']
+    t: [cuba-bay-of-pigs]
+    sub:
+    - ['Barnes says', 'Barnes, to the Special Group on Cuba, says']
+  order: false
+- id: cal.1961-01-08.china-leadership-7
+  line: ['1', '2', 'What members say there, below.']
+  parts:
+  - u: ['3']
+    t: [china-famine]
+    sub:
+    - ['Its bulletins', 'At the Fengyang county committee''s five-level cadre meeting, its bulletins']
+  - u: ['At the Fengyang county committee''s five-level cadre meeting:', '4']
+    t: [china-famine]
+- id: cal.1961-01-13.china-leadership
+  line: ['1', '2', 'Peng Zhen and Deng interject, and Zhu De speaks (below).']
+  parts:
+  - u: ['Mao, closing the Central Work Conference:', '3', '4', '5', '6', '10', '11']
+    mv: ['Check: Qian Xiangli']
+    t: [china-mao, china-economy]
+  - u: ['7']
+    t: [china-industry]
+    sub:
+    - ['Peng Zhen interjects, when', 'Peng Zhen interjects at the closing of the Central Work Conference, when']
+  - u: ['8']
+    t: [china-industry]
+    sub:
+    - ['Deng interjects, on', 'Deng interjects at the closing of the Central Work Conference, on']
+  - u: ['9']
+    t: [china-economy, china-industry-steel, china-industry-light]
+    sub:
+    - ['speaks to the plenary', 'speaks to the closing plenary of the Central Work Conference']
+  order: false
+- id: cal.1961-01-14.china-leadership
+  line: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '22', '19', '13', '16', '17', 'The plan''s figures and Deng''s four gains, below.']
+  parts:
+  - u: ['The Ninth Plenum on the plan for 1961:', '14', '20', '15', '18']
+    t: [china-economy, china-agriculture, china-industry-steel]
+    sub:
+    - ['1961: The plan runs', '1961: the plan runs']
+  - u: ['21']
+    t: [china-moscow-1960]
+    sub:
+    - ['Moscow conference:', 'Moscow conference, to the Ninth Plenum:']
+  order: false
+- id: cal.1961-01-18.china-leadership
+  line: ['1', '2', 'Mao on the economy and on Khrushchev, and Liu Shaoqi and Chen Yun, below.']
+  parts:
+  - u: ['Mao, at the Ninth Plenum''s last session:', '3', '4', '5', '6', '7', '12', '13', '11']
+    t: [china-twelve-articles, china-economy, china-industry-steel]
+    sub:
+    - ['session: Too little', 'session: too little']
+  - u: ['10']
+    t: [china-moscow-1960]
+    sub:
+    - ['Mao: Khrushchev', 'Mao, at the Ninth Plenum''s last session: Khrushchev']
+  - u: ['9']
+    mv: ['Check: the speakers']
+    t: [china-moscow-1960, china-agriculture]
+    sub:
+    - ['Chen Yun also speak:', 'Chen Yun also speak at the Ninth Plenum''s last session:']
+  order: false
+  also: []
+- id: cal.1961-01-19.laos
+  line: ['1', '6', '7', '18', 'Cuba, below.', '14', '19', '26', '27', '24']
+  sub:
+  - ['Kennedy thanks him', 'Kennedy thanks Eisenhower']
+  parts:
+  - u: ['At the Eisenhower–Kennedy transition meeting:', '4', '5', '13', '21', '25']
+    t: [cuba-bay-of-pigs]
+    sub:
+    - ['meeting: Cuba:', 'meeting, on Cuba:']
+    - ['he hopes, ironically', 'Eisenhower hopes, ironically']
+  also: []
+- id: cal.1961-01-25.china-leadership-2
+  cut:
+    '3': ['Railways: all', 'Textbooks for']
+  line: ['1', '3.1', 'On the Theory Group and textbooks, the railways and private plots, and Mao''s and Liu''s works, below.']
+  parts:
+  - u: ['2']
+    t: [china-propaganda, china-industry]
+    sub:
+    - ['at the 232nd meeting', 'at the Secretariat''s 232nd meeting']
+  - u: ['The Secretariat, Deng presiding:', '3.2']
+    t: [china-transport, china-agriculture]
+    sub:
+    - ['presiding: Railways', 'presiding: railways']
+  - u: ['The Secretariat, Deng presiding:', '3.3']
+    t: [china-propaganda, china-mao]
+    sub:
+    - ['presiding: Textbooks', 'presiding: textbooks']
+  order: false
+  also: []
+- id: cal.1961-01-27.china-leadership-2
+  cut:
+    '3': ['Timber:', 'Coal:']
+  line: ['1', '3.1', '4', 'On oil, timber and coal, below.']
+  parts:
+  - u: ['The Secretariat on industry:', '2']
+    s: [3]
+    t: [china-industry-oil, oil]
+    sub:
+    - ['industry: The oil', 'industry: the oil']
+  - u: ['The Secretariat on industry:', '3.2']
+    t: [china-forests]
+    sub:
+    - ['industry: Timber', 'industry: timber']
+  - u: ['The Secretariat on industry:', '3.3']
+    t: [china-coal]
+    sub:
+    - ['industry: Coal', 'industry: coal']
+  order: false
+  also: []
+- id: cal.1961-02-08.transition-and-staff-2
+  line: ['1', 'On the Russians, on Africa, and on Japan and China, below.', '10']
+  parts:
+  - u: ['Kennan, to the Policy Planning Staff:', '2', '3', '4', '6', '7']
+    t: [soviet-union]
+    sub:
+    - ['Staff: Negotiation', 'Staff: negotiation']
+  - u: ['Kennan, to the Policy Planning Staff:', '5']
+    t: [africa]
+    sub:
+    - ['Staff: An informal', 'Staff: an informal']
+  - u: ['Kennan, to the Policy Planning Staff:', '8', '9']
+    t: [japan, china, korea]
+    sub:
+    - ['Staff: The U.S.', 'Staff: the U.S.']
+  order: false
+  also: []
+- id: cal.1961-02-22.china-leadership-3
+  line: ['1', '2', '3', 'Chen Yun on the factories and the market, below.']
+  parts:
+  - u: ['4']
+    t: [china-economy]
+    sub:
+    - ['Chen Yun: the factories', 'Chen Yun, at the enlarged Standing Committee: the factories']
+- id: cal.1961-03-07.china-leadership-2
+  cut:
+    '3': ['Deng relays Mao', 'Also:']
+    '4': ['Mao, at Guangzhou', 'Industry to rise', 'Civil aviation']
+  line: ['1', '2', '3.1', '4.1', 'On the wheat and sugar, the communes and the plans, below.', '4.4']
+  parts:
+  - u: ['The Secretariat, Deng presiding:', '3.2']
+    t: [china-moscow, sugar]
+    sub:
+    - ['presiding: Deng relays', 'presiding: Deng relays']
+  - u: ['The Secretariat, Deng presiding:', '3.3', '4.2']
+    t: [china-collectivization, china-agriculture]
+    sub:
+    - ['presiding: Also:', 'presiding: also from Mao:']
+  - u: ['The Secretariat, Deng presiding:', '4.3']
+    t: [china-industry]
+    sub:
+    - ['presiding: Industry', 'presiding: industry']
+  order: false
+  also: [china-zhou, china-collectivization, china-agriculture, china-industry, china-transport]
+- id: cal.1961-03-15.china-leadership-2
+  line: ['1', '2', '3', '4', '5', '6', '8', '9', '11', 'Deng''s self-criticism and Zhou''s speeches, below.']
+  parts:
+  - u: ['7']
+    t: [china-sixty-articles]
+    sub:
+    - ['of the 19th and 23rd,', 'of the 19th and 23rd at the Guangzhou conference,']
+  - u: ['10']
+    t: [china-sixty-articles, china-zhou]
+    sub:
+    - ['Zhou speaks', 'At the Guangzhou conference Zhou speaks']
+  order: false
+- id: cal.1961-04-04.china-leadership-11
+  cut:
+    '5': ['for 1962–64']
+    '9': ['Grain output', 'the Soviet planning']
+    '10': ['On Apr. 5', 'On Apr. 4 and 7']
+  line: ['5.1', '3', 'On the works to build, the imports, grain and the peasants, below.', '9.3']
+  sub:
+  - ['and others: The', 'and others. The']
+  - ['The Soviet planning', 'Chen: the Soviet planning']
+  parts:
+  - u: ['Chen Yun, at the Hangzhou forum on nitrogen fertilizer:', '5.2', '7']
+    t: [china-industry-chemicals]
+  - u: ['Chen Yun, at the Hangzhou forum on nitrogen fertilizer:', '8', '9.1', '10.2']
+    t: [china-industry-chemicals, china-economy]
+  - u: ['Chen Yun, at the Hangzhou forum on nitrogen fertilizer:', '9.2']
+    t: [china-agriculture, china-famine]
+    sub:
+    - ['fertilizer: Grain', 'fertilizer: grain']
+  - u: ['At the Hangzhou forum on nitrogen fertilizer:', '10.1']
+    t: [china-industry-chemicals]
+  - u: ['At the Hangzhou forum on nitrogen fertilizer:', '10.3']
+    t: [china-collectivization]
+    sub:
+    - ['fertilizer: On Apr. 4 and 7:', 'fertilizer, on Apr. 4 and 7:']
+  order: false
+  also: []
+- id: cal.1961-04-05.africa
+  line: ['1', 'Quaison-Sackey of Ghana and Aguirre of Uruguay speak (below).']
+  parts:
+  - u: ['At the U.N. First Committee on Africa:', '2', '3', '4']
+    s: [0, 1]
+    t: [ghana, united-nations]
+  - u: ['At the U.N. First Committee on Africa:', '5']
+    s: [0, 2]
+    t: [united-nations, africa, latin-america-uruguay]
+  order: false
+- id: cal.1961-04-11.africa
+  cut:
+    '3': ['Liberia''s Peal', 'The Ivory Coast''s Usher', 'Nigeria''s Wachuku']
+    '4': ['There are no more speakers']
+  rows: {}
+  line: ['1', '3.1', 'Peal of Liberia, Usher of the Ivory Coast and Wachuku of Nigeria speak (below).', '4.2']
+  parts:
+  - u: ['At the U.N. First Committee on Africa:', '3.2']
+    s: [0, 1]
+    t: [liberia, united-nations]
+  - u: ['At the U.N. First Committee on Africa:', '3.3']
+    s: [0, 2]
+    t: [ivory-coast, united-nations]
+    sub:
+    - ['Africa: The Ivory', 'Africa: the Ivory']
+  - u: ['At the U.N. First Committee on Africa:', '3.4', '5', '4.1']
+    s: [0, 3, 4, 5]
+    t: [africa, nigeria, united-nations]
+  order: false
+  also: [united-nations]
+- id: cal.1961-04-15.cuba-2
+  cut:
+    '2': ['Zorin:']
+    '5': ['Guatemala''s', 'Roa: B-26s', 'Zorin cites', 'Morocco''s']
+  line: ['1', '4', '2.1', 'Zorin and Stevenson speak (below).', '5.2', '5.3', '5.5']
+  parts:
+  - u: ['2.2', '6', '5.4']
+    t: [cuba-bay-of-pigs, united-nations]
+    sub:
+    - ['Zorin: Cuba has', 'Zorin, in the U.N. Political Committee: Cuba has']
+  - u: ['3', '5.1']
+    t: [cuba-bay-of-pigs, united-nations]
+    sub:
+    - ['Stevenson denies it,', 'Stevenson, answering Roa in the U.N. Political Committee, denies it,']
+  order: false
+- id: cal.1961-04-18.cuba-bay-of-pigs-5
+  line: ['1', 'Padilla Nervo of Mexico and Stevenson speak (below).', '5', '6']
+  parts:
+  - u: ['In the U.N. First Committee on Cuba:', '2']
+    s: [0, 3]
+    t: [cuba-bay-of-pigs, united-nations, latin-america-mexico]
+  - u: ['3', '4']
+    s: [0, 1]
+    t: [cuba-bay-of-pigs, united-nations]
+    sub:
+    - ['Stevenson reads', 'In the U.N. First Committee on Cuba Stevenson reads']
+  order: false
+  also: [united-nations]
+- id: cal.1961-05-05.cuba
+  line: ['1', '2', '3', '4', '8', '9', '10', '11', 'On Vietnam, British Guiana and the Caribbean, below.']
+  parts:
+  - u: ['At the 483d NSC meeting:', '5']
+    t: [vietnam]
+  - u: ['At the 483d NSC meeting:', '6', '12']
+    t: [latin-america-british-guiana]
+    sub:
+    - ['meeting: The Council', 'meeting: the Council']
+  - u: ['At the 483d NSC meeting:', '7', '13']
+    t: [latin-america-dominican-republic, latin-america-haiti]
+    sub:
+    - ['meeting: On the Dominican', 'meeting: on the Dominican']
+  order: false
+  also: [robert-kennedy, latin-america, thailand]
+- id: cal.1961-05-21.china-leadership
+  line: ['1', '2', '3', '4', '6', '8', '9', '10', 'On the town population, repayment, steel, the market towns and Mao''s self-criticism, below.']
+  sub:
+  - ['Repayment for levelling', 'Rules adopted: repayment for levelling']
+  parts:
+  - u: ['At the Central Work Conference:', '5', '13']
+    t: [china-famine, china-economy]
+    sub:
+    - ['Conference: Rules', 'Conference: rules']
+  - u: ['At the Central Work Conference:', '16']
+    t: [china-sixty-articles, china-mao]
+  - u: ['At the Central Work Conference:', '15', '17']
+    t: [china-industry-steel]
+  - u: ['At the Central Work Conference:', '11']
+    t: [china-economy]
+  - u: ['At the Central Work Conference:', '12']
+    t: [china-mao, china-sixty-articles]
+  order: false
+- id: cal.1961-06-12.china-leadership
+  cut:
+    '2': ['the Zhengzhou']
+  line: ['1', '2.1', '6', '9', '10', 'Mao on the Leap, Lushan and planning, below.']
+  sub:
+  - ['closes the work conference:', 'closes the work conference.']
+  parts:
+  - u: ['Mao, closing the work conference:', '2.2', '3', '4', '5', '11']
+    t: [china-mao, china-sixty-articles]
+  - u: ['At the closing plenary of the work conference:', '7', '8']
+    t: [china-economy, china-mao]
+    sub:
+    - ['conference: Mao: read', 'conference, Mao: read']
+  order: false
+  also: []
+- id: cal.1961-06-27.china-leadership-7
+  line: ['1', '3', 'What Chen says in the forums, and at the Sanguan Bridge, below.']
+  parts:
+  - u: ['4', '5']
+    t: [china-sixty-articles, china-agriculture]
+    sub:
+    - ['In the forums he says', 'In the forums at Xiaozheng commune Chen Yun says']
+  - u: ['6']
+    t: [china-famine, china-sixty-articles]
+    sub:
+    - ['old peasants tell him', 'old peasants of Xiaozheng commune tell Chen Yun']
+  order: false
+- id: cal.1961-07-19.china-leadership-2
+  line: ['1', '2', '4', '6', 'Liu on forestry and on the three red banners, below.']
+  parts:
+  - u: ['Liu Shaoqi, to the Heilongjiang committee''s leaders:', '3']
+    t: [china-forests]
+    sub:
+    - ['leaders: On forestry', 'leaders: on forestry']
+  - u: ['Liu Shaoqi, to the Heilongjiang committee''s leaders:', '5']
+    t: [china-liu]
+    sub:
+    - ['leaders: On the three', 'leaders: on the three']
+  order: false
+  also: [china-agriculture, china-industry-machines]
+- id: cal.1961-08-23.china-leadership
+  cut:
+    '4': ['the decision on training', 'Coal over']
+  line: ['1', '2', '5', '7', 'What is adopted, the targets, Mao''s words and the spending, below.']
+  parts:
+  - u: ['At the Lushan work conference:', '3', '8']
+    t: [china-industry]
+    sub:
+    - ['conference: Adopted', 'conference: adopted']
+  - u: ['Adopted at the Lushan work conference:', '4.1', '4.2']
+    t: [china-propaganda, china-organization]
+  - u: ['At the Lushan work conference:', '4.3']
+    t: [china-industry-steel, china-coal]
+    sub:
+    - ['conference: Coal', 'conference: coal']
+  - u: ['At the Lushan work conference:', '6']
+    t: [china-mao, china-economy]
+  - u: ['At the Lushan work conference:', '9']
+    t: [china-economy]
+  order: false
+  also: [china-industry]
+- id: cal.1961-08-29.laos
+  line: ['1', '2', '8', 'On NSAM 80, SEATO Plan 5 and the troops, below.']
+  parts:
+  - u: ['At the Southeast Asia meeting in the Cabinet Room:', '3']
+    t: [laos]
+  - u: ['At the Southeast Asia meeting in the Cabinet Room:', '4', '5']
+    t: [laos, seato]
+  - u: ['At the Southeast Asia meeting in the Cabinet Room:', '6']
+    t: [laos, seato]
+  - u: ['At the Southeast Asia meeting in the Cabinet Room:', '7']
+    t: [laos, defense]
+  order: false
+- id: cal.1961-09-15.china-leadership
+  line: ['1', '2', '3', 'The afternoon, on the CPSU''s draft Programme, below.']
+  parts:
+  - u: ['4']
+    t: [china-polemic, china-mao]
+    sub:
+    - ['the afternoon is at Mao''s', 'the afternoon of the Lushan Standing Committee is at Mao''s']
+- id: cal.1961-11-06.china-leadership
+  cut:
+    '2': ['On the 10th']
+    '3': ['Deng, Nov. 7', 'Nov. 10']
+  line: ['1', '2.2', '3.1', 'Zhou, Deng, Chen Yun and Peng Zhen speak (below).']
+  parts:
+  - u: ['2.1']
+    s: [0]
+    t: [china-famine, china-transport]
+    sub:
+    - ['On the 8th Zhou Enlai', 'On the 8th, at the Center''s bureau first secretaries'' meeting, Zhou Enlai']
+  - u: ['3.2', '3.3']
+    t: [china-famine, china-collectivization]
+    sub:
+    - ['Deng, Nov. 7:', 'Deng, at the Center''s bureau first secretaries'' meeting, Nov. 7:']
+  - u: ['4']
+    t: [china-famine]
+    sub:
+    - ['Chen Yun, on grain', 'Chen Yun, at the Center''s bureau first secretaries'' meeting, on grain']
+  - u: ['5']
+    t: [china-famine]
+    sub:
+    - ['Peng Zhen: once', 'Peng Zhen, at the Center''s bureau first secretaries'' meeting: once']
+  also: []
+- id: cal.1961-11-24.china-leadership-5
+  cut:
+    '3': ['In the reports he says', 'forests a fifty', 'complete plants', 'in steel, variety']
+  line: ['5', '6', '4', '3.1', 'What Chen says in the reports, and the reports'' course, below.']
+  parts:
+  - u: ['3.2']
+    t: [china-industry-steel]
+    sub:
+    - ['In the reports he says', 'In the reports to the metallurgy forum Chen Yun says']
+  - u: ['Chen Yun, at the metallurgy forum:', '3.3']
+    t: [china-forests, china-famine]
+  - u: ['Chen Yun, at the metallurgy forum:', '3.4', '3.5']
+    t: [china-industry-steel, china-economy]
+  - u: ['At the metallurgy forum:', '7']
+    t: [china-industry-steel]
+  order: false
+- id: cal.1961-12-05.africa
+  cut:
+    '5': ['McNamara is', 'Robert Kennedy, who', 'Chayes puts']
+  line: ['1', '2', '3', '4', 'Dillon, McNamara, Robert Kennedy and others argue it (below).']
+  parts:
+  - u: ['At the NSC on the Volta dam:', '5.1', '5.2', '5.4']
+    t: [ghana]
+  - u: ['At the NSC on the Volta dam:', '5.3', '6', '7']
+    t: [ghana, robert-kennedy]
+  - u: ['At the NSC on the Volta dam:', '8']
+    t: [ghana]
+  order: false
+- id: cal.1961-12-16.china-leadership-3
+  line: ['1', '2', '4', 'Deng Xiaoping on the work conference and the errors, below.']
+  parts:
+  - u: ['3']
+    t: [china-seven-thousand, china-center]
+    sub:
+    - ['presides on Dec. 16 and 18.', 'presides at the Secretariat on Dec. 16 and 18.']
+- id: cal.1961-12-20.china-leadership
+  line: ['1', '2', '3', 'Mao''s evening meeting and his talk with Deng, below.']
+  parts:
+  - u: ['4', '7', '8']
+    t: [china-mao, china-organization]
+    sub:
+    - ['That evening, the Yinian Tang, his meeting of the Standing', 'The evening the Central Work Conference opens, the Yinian Tang, Mao''s meeting of the Standing']
+  - u: ['6']
+    t: [china-sixty-articles, china-economy]
+    sub:
+    - ['To Deng Xiaoping that evening', 'Mao to Deng Xiaoping the evening the Central Work Conference opens']
+  order: false
+leave:
+  cal.1961-01-03.china-leadership-9: 'not a sitting: one directive'
+  cal.1961-01-11.china-famine: 'not a sitting: one approval of a report'
+  cal.1961-01-13.intelligence: 'not a sitting: one staff paper'
+  cal.1961-01-18.china-organization: 'not split: one resolution'
+  cal.1961-01-18.china-economy-3: 'not a sitting: one report'
+  cal.1961-01-19.china-leadership-8: 'not split: one speech on one matter'
+  cal.1961-01-20.china-twelve-articles: 'not a sitting: a communiqué'
+  cal.1961-01-20.laos-7: 'not a sitting: one letter'
+  cal.1961-01-23.vietnam-hanoi: 'not a sitting: one resolution'
+  cal.1961-01-23.china-leadership-7: 'not a sitting: one report'
+  cal.1961.cuba-bay-of-pigs-3: 'not a sitting: one assessment'
+  cal.1961-02-08.china-leadership-4: 'not split: one talk on the communes'
+  cal.1961-02-09.china-twelve-articles-4: 'not split: one item of business, without two speeches of substance apart from it'
+  cal.1961-02-10.china-leadership-16: 'not split: one speech'
+  cal.1961-02.vietnam-hanoi: 'not a sitting: one resolution'
+  cal.1961-02-27.laos: 'not split: two parts already; the rest is about 100 words'
+  cal.1961-03-06.china-leadership-10: 'not split: one item of business, without two speeches of substance apart from it'
+  cal.1961-03-10.cuba-bay-of-pigs: 'not split: one briefing'
+  cal.1961-03-17.china-economy-2: 'not a sitting: one directive'
+  cal.1961-03-18.china-leadership-5: 'not split: one speech'
+  cal.1961-03-21.china-leadership-2: 'not split: one speech'
+  cal.1961-03-23.soviet-union-leadership: 'not split: one item of business'
+  cal.1961-03-23.china-leadership: 'not split: one item of business, without two speeches of substance apart from it'
+  cal.1961-03-25.china-leadership-3: 'not a sitting: one comment on a paper'
+  cal.1961-03.china-leadership-19: 'not a sitting: one bulletin'
+  cal.1961-04-05.china-agriculture: 'not a sitting: one bulletin'
+  cal.1961-04-08.china-economy: 'not a sitting: one report'
+  cal.1961-04-11.korea: 'not split: one question; one speech of substance, the rest a line each'
+  cal.1961-04-12.korea: 'not split: one question, about 100 words'
+  cal.1961-04-12.korea-2: 'not split: one item of business, its votes'
+  cal.1961-04-14.china-leadership-3: 'not split: one item of business'
+  cal.1961-04-14.korea: 'not split: one item of business, its votes'
+  cal.1961-04-15.china-leadership-14: 'not split: one speech'
+  cal.1961-04-17.china-leadership-2: 'not split: one item of business'
+  cal.1961-04-17.cuba-bay-of-pigs-8: 'not split: one item of business, without two speeches of substance apart from it'
+  cal.1961-04-17.africa: 'not split: one speech of substance, the reply a line'
+  cal.1961-04-19.china-leadership-7: 'not split: one item of business'
+  cal.1961-04-19.cuba-bay-of-pigs-7: 'not split: one question, the speakers a line each'
+  cal.1961-04-20.cuba-bay-of-pigs-4: 'not split: one question, the speakers a line each'
+  cal.1961-04-21.cuba-bay-of-pigs-7: 'not split: one item of business, its votes'
+  cal.1961-04-30.china-leadership-12: 'not split: one item of business'
+  cal.1961-05-13.china-leadership-3: 'not split: one item of business'
+  cal.1961-05-16.korea-leadership: 'not a sitting: proclamations'
+  cal.1961-05-16.china-leadership-2: 'not split: one speech'
+  cal.1961-07-17.china-leadership-11: 'not split: one forum on grain'
+  cal.1961-07-18.china-leadership-8: 'not split: one forum on farming'
+  cal.1961-07-18.china-leadership-9: 'not split: one item of business'
+  cal.1961-08-03.china-leadership-2: 'not split: one forum on forestry'
+  cal.1961-07-25.china-leadership-3: 'not split: one item of business'
+  cal.1961-08-09.china-leadership-8: 'not split: one speech'
+  cal.1961-08-24.china-leadership-7: 'not split: one report'
+  cal.1961-08-31.testing: 'not split: parts told apart already; the rest is about 100 words'
+  cal.1961-09-01.china-leadership: 'not split: about 100 words, one speech told apart already'
+  cal.1961-09-20.china-leadership-5: 'not split: one item of business'
+  cal.1961-09-27.china-leadership-8: 'not split: one speech'
+  cal.1961-10-01.china-leadership: 'not split: one rally, one speech'
+  cal.1961-11-19.china-polemic: 'not split: one report'
+  cal.1961-12-10.goldwater: 'not split: one meeting on one matter'
+  cal.1961-12-22.china-leadership-5: 'not split: one speech'
+  cal.1961-01-25.press-and-broadcasting: 'not split: parts already tell its matters; the line repeats them, for a reader to shorten'
+  cal.1961-04-17.cuba-bay-of-pigs-9: 'not split: parts already tell its speeches; the line repeats them, for a reader to shorten'

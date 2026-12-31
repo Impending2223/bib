@@ -301,6 +301,22 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 255 (May 1). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 255 (2016). Names: Brezhnev, Chernenko, Kandrenkov, L. N. Yefremov, Maslennikov, G. V. Romanov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:kandrenkov, name:l-n-yefremov, name:maslennikov, name:g-v-romanov, vis:only:ussr, a:place:stavropol, a:place:gorky, a:place:leningrad]
     time_zone: Europe/Moscow
+  - id: cal.1968-05-01.antisubversion
+    when: May 1
+    date: '1968-05-01'
+    place: washington
+    thread: antisubversion
+    also: [intelligence]
+    follows:
+      - cal.1968-04-30.antisubversion
+    c: Hoover sends Yeagley the FBI's changes in the criteria for persons listed for apprehension in an emergency.{1}
+    n: '[[w.sen-church-final-report-book-ii]], 92; [[w.sen-church-final-report-book-iii]], 515 n.525. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Hoover to Yeagley, memorandum, May 1, 1968 (cited by [[w.sen-church-final-report-book-ii]], 92). The order: after [[cal.1968-04-30.antisubversion]], the criteria he sends ([[w.sen-church-final-report-book-ii]], 92). Names: Hoover, Yeagley. Check: the place.'
+    src:
+      c: 91004e0a
+      rows:
+        - 'w.sen-church-final-report-book-ii 92: 1'
+        - 'w.sen-church-final-report-book-iii 515 n.525: 1'
+    tags: [name:hoover-j-edgar, name:yeagley-j-walter]
   - id: cal.1968-05-02.testing
     when: May 2
     date: '1968-05-02'
@@ -428,6 +444,42 @@ entries:
     c: U.S. attorneys in Atlanta, Memphis, New Orleans, Los Angeles, Chicago and St. Louis are left out of the information on the investigation, and so out of the decisions, civil rights cases being then the Civil Rights Division's.
     n: '[[w.hsca-final-report]], 443. Made public: [[w.hsca-final-report]] (1979). To check: FBI memorandum, Rosen to DeLoach, May 2, 1968, MURKIN file 44-38861-2946 (cited by [[w.hsca-final-report]], 443 n.85). Check: that the memorandum of May 2 records the exclusion, not read.'
     tags: [a:place:atlanta, a:place:memphis, a:place:new-orleans, a:place:los-angeles, a:place:chicago, a:place:st-louis]
+  - id: cal.1968-05-02.latin-america
+    when: May 2
+    date: '1968-05-02'
+    place: washington
+    thread: latin-america
+    also: [defense]
+    c: The Senior Interdepartmental Group discusses the Martin study.
+    n: '[FRUS 1964–68, XXXI, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v31/d65) (n.6). Made public: FRUS 1964–68, XXXI (2004). Names: Edwin Martin. Check: the place.'
+    tags: [name:martin-edwin-m]
+  - id: cal.1968-05-02.intelligence
+    when: May 2
+    date: '1968-05-02'
+    place: washington
+    thread: intelligence
+    c: The chief of the IRS Disclosure Branch holds the FBI's way of getting tax returns illegal; afterwards the Justice Department's Internal Security Division asks for them formally on the Bureau's behalf, while the CIA goes on receiving returns without filing the requests the regulations require.{1} No one in the IRS Compliance Division thinks to examine the CIA's practice in the change made for the FBI's.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 93; [[w.sen-church-final-report-book-ii]], 287 n.83; [[w.sen-church-final-report-book-iii]], 848 & n.19; [[w.sen-church-final-report-book-iii]], 847 & n.8. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Virdin to Snyder, memorandum, May 2, 1968, "Inspection of Returns by FBI"; Virdin testimony, Sept. 16, 1975, 69–73 (cited by [[w.sen-church-final-report-book-ii]], 93). Names: Virdin. Check: the place.'
+    src:
+      c: 1f0cf42d
+      rows:
+        - 'w.sen-church-final-report-book-ii 93: 1'
+        - 'w.sen-church-final-report-book-ii 287 n.83: 1'
+        - 'w.sen-church-final-report-book-iii 848 & n.19: 2'
+        - 'w.sen-church-final-report-book-iii 847 & n.8: 1, 2'
+    tags: [name:donald-o-virdin]
+  - id: cal.1968-05-02.intelligence-3
+    when: May 2
+    date: '1968-05-02'
+    place: washington
+    thread: intelligence
+    also: [defense]
+    follows:
+      - cal.1968-02-01.intelligence-2
+    c: The Army having found the Feb. 1 requirements inadequate, a new, more detailed collection plan, Confidential, widens the criteria and orders political activity reported in cities with a "potential" for disorder. The White House, the FBI and the Defense and Justice Departments also receive it. Robert Froehlke later testifies that its demands were "substantially beyond the capability of military intelligence to collect" and reached the news media.
+    n: '[[w.sen-church-final-report-book-iii]], 501 n.483a, 799. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Froehlke, testimony, 1971 *Hearings*, 384, 1137; the plan, 1971 *Hearings*, 1123–38 (cited by [[w.sen-church-final-report-book-iii]], 799 n.69-72). Names: Froehlke. The order: after [[cal.1968-02-01.intelligence-2]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 501).'
+    tags: [name:froehlke-robert-f]
+    aliases: [cal.1968-05-02.intelligence-2]
   - id: cal.1968-05-03.vietnam
     when: May 3
     date: '1968-05-03'
@@ -435,7 +487,7 @@ entries:
     thread: vietnam-paris
     also: [economy-surcharge]
     c: 'Word from Hanoi, received at 1 a.m.: it will meet in Paris on May 10 or several days after.{1} Johnson to Rostow by telephone: "I''d rather go to almost any place than Paris."{2} Morning news conference: Paris and May 10 accepted, after consulting Rusk, Clifford, Goldberg, Ball, Harriman and Vance;{3} "only the very first step."{4} A tax bill "without any ''ands,'' ''buts,'' or ''ors''";{5} cuts as each appropriation bill comes up: "stand up like men and answer the roll call."{6}'
-    n: 'The President''s News Conference, [1968–69 Pub. Papers 556](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=634) (May 3, 1968). Paris: FRUS 1964–68, VI, doc. [221](https://history.state.gov/historicaldocuments/frus1964-68v06/d221); [Johnson and Rostow, 1 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walt-rostow-may-3-1968), Conversation WH6805-01-13004 (Miller Center); [[w.nguyen-hanois-war]], 118 (Hanoi''s proposal of Paris). [[w.zelizer-taxing-america]], 275 (the tax bill); [[w.califano-triumph-and-tragedy-of]], 285–86 (the tax bill: Congress "courting danger by this continued procrastination"; "bite the bullet"; on Air Force One to Truman''s birthday: "I didn''t think I was rough on anyone"); [[w.bernstein-guns-or-butter]], 375 ("stand up like men"; "bite the bullet"); [[w.dallek-flawed-giant]], 538 (May 3, Hanoi offers to meet in Paris the following week and Johnson announces American agreement; he was reluctant about Paris and de Gaulle; not the hour, "May 10" or the consultation); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 2, 1968 (the choice of Paris for the talks, dated May 2, from May 16); [[w.ambrose-nixon]], vol. 2, 154. [[w.clifford-counsel-to-the-president-2]], 536 (the telephone talk in the night, Johnson, Rusk, Rostow and Clifford). To check: the Foreign Ministry''s file of May 3, 1968 (cited by [[w.nguyen-hanois-war]], 118 n.27, for Hanoi''s proposal); Frank Porter, "LBJ Castigates Hill On Taxes," *Washington Post*, May 4, 1968 (cited by [[w.zelizer-taxing-america]], 275 n.91). See [[cal.1968-03-31.elections-1968]]; [[cal.1967-01-10.economy]]. Names: Rostow, Rusk, Clifford, Goldberg, Ball, Harriman, Vance, Johnson. Check: Nguyen, 118, has Hanoi propose talks "on 5 May or a few days after."'
+    n: 'The President''s News Conference, [1968–69 Pub. Papers 556](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=634) (May 3, 1968). Paris: FRUS 1964–68, VI, doc. [221](https://history.state.gov/historicaldocuments/frus1964-68v06/d221); [Johnson and Rostow, 1 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walt-rostow-may-3-1968), Conversation WH6805-01-13004 (Miller Center); [[w.nguyen-hanois-war]], 118 (Hanoi''s proposal of Paris). [[w.zelizer-taxing-america]], 275 (the tax bill); [[w.califano-triumph-and-tragedy-of]], 285–86 (the tax bill: Congress "courting danger by this continued procrastination"; "bite the bullet"; on Air Force One to Truman''s birthday: "I didn''t think I was rough on anyone"); [[w.bernstein-guns-or-butter]], 375 ("stand up like men"; "bite the bullet"); [[w.dallek-flawed-giant]], 538 (May 3, Hanoi offers to meet in Paris the following week and Johnson announces American agreement; he was reluctant about Paris and de Gaulle; not the hour, "May 10" or the consultation); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 2, 1968 (the choice of Paris for the talks, dated May 2, from May 16); [[w.ambrose-nixon]], vol. 2, 154. [[w.clifford-counsel-to-the-president-2]], 536 (the telephone talk in the night, Johnson, Rusk, Rostow and Clifford); [[w.black-richard-m-nixon]], 524 (Paris accepted). To check: the Foreign Ministry''s file of May 3, 1968 (cited by [[w.nguyen-hanois-war]], 118 n.27, for Hanoi''s proposal); Frank Porter, "LBJ Castigates Hill On Taxes," *Washington Post*, May 4, 1968 (cited by [[w.zelizer-taxing-america]], 275 n.91). See [[cal.1968-03-31.elections-1968]]; [[cal.1967-01-10.economy]]. Names: Rostow, Rusk, Clifford, Goldberg, Ball, Harriman, Vance, Johnson. Check: Nguyen, 118, has Hanoi propose talks "on 5 May or a few days after."'
     src:
       c: 81dc2921
       rows:
@@ -453,6 +505,11 @@ entries:
         - 'w.dallek-flawed-giant 538: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 2, 1968: ?'
         - 'w.ambrose-nixon vol. 2, 154: 1, 2, 3, 4, 5, 6'
+        - 'w.black-richard-m-nixon 524: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): the talks gave Nixon all the pretext needed to go on saying nothing about Nixon''s own plans to end the war ([[w.black-richard-m-nixon]], 524).'
     tags: [name:johnson-lyndon-b, name:rostow-walt-w, name:rusk-dean, name:clifford-clark, name:goldberg-arthur-j, name:ball-george-w, name:harriman-w-averell, name:vance-cyrus, a:place:hanoi, a:place:paris]
     aliases: [cal.1968-05-03.economy-surcharge]
   - id: cal.1968-05-03.vietnam-order-of-battle
@@ -594,8 +651,13 @@ entries:
     date: '1968-05-03'
     thread: elections-1968-nixon
     also: [vietnam-paris]
-    c: 'Nixon on Johnson''s announcement of Paris for the talks: "the beginning of a long, hard road" to peace; no Presidential candidate of either party should say or do anything to "destroy the fragile hope that has arisen today."'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 293–94. Names: Nixon, Johnson.'
+    c: 'Nixon on Johnson''s announcement of Paris for the talks: "the beginning of a long, hard road" to peace; no Presidential candidate of either party should say or do anything to "destroy the fragile hope that has arisen today."{1} By Black, Nixon is deeply suspicious of Johnson''s efforts.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 293–94; [[w.black-richard-m-nixon]], 525. Names: Nixon, Johnson.'
+    src:
+      c: bf8c39c6
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 293–94: 1'
+        - 'w.black-richard-m-nixon 525: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:paris]
   - id: cal.1968-05-03.france
     when: May 3
@@ -641,7 +703,7 @@ entries:
     place: annapolis
     thread: elections-1968-nixon
     also: [maryland]
-    c: Asked, Agnew says he has "no personal ambitions on the national scene" and is not "stand-by equipment" for second place, a height of temerity from a State that never had a Vice-President possibility.
+    c: 'Asked, Agnew says he has "no personal ambitions on the national scene"; nor does he consider himself "stand-by equipment" for second place: it would be "the height of temerity" to suggest it, coming from a State that never had a Vice-Presidential possibility and only a little over a year in office.'
     n: '[[w.witcover-white-knight]], 207. Names: Agnew.'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-05-04.governors-nc
@@ -790,10 +852,10 @@ entries:
     time: 1968-05-04T16:00Z
     time_approx: true
     thread: vietnam-may-offensive
-    c: 'The second offensive: rockets, mortars and ground attacks, from midnight May 4–5, on Saigon, airfields and Kon Tum, some 119 places (Check).{1} Fighting in Saigon''s outskirts and Cholon for a week.{2} Wheeler to Johnson, May 4: "Hit 18 places"; Rusk: "pretty heavy fighting as we move into talks."{3}'
-    n: 'FRUS 1964–68, VI, doc. [222](https://history.state.gov/historicaldocuments/frus1964-68v06/d222). [[w.vietnam-victory-in-vietnam]], 227–28 (artillery on eight targets in Saigon at 3:10 a.m., May 5; the 9th Division''s attack shifted to the southwest); [[w.cosmas-joint-chiefs-of-staff]], 206–07 (the night of May 4–5; Saigon); [[w.bernstein-guns-or-butter]], 492 (May 5–18: 1,800 Americans killed, 18,000 seriously wounded; the enemy''s dead, by the American count, over 43,000); [[w.westmoreland-soldier-reports]], 360 (from May 5, "a sharply reduced version of the Tet offensive," mostly rockets and mortars on towns, cities and American installations; Saigon the most visible, guerrilla bands holding out in Cholon, fires set in the shanty towns); [[w.lich-su-khang-chien-chong-my]], V, 185 (the second wave opened at 12:30 a.m. May 5; 89 places in the first week). To check: [[w.spector-after-tet]]; [[w.nolan-house-to-house]]; [[w.schmitz-tet-offensive]]; [[w.sorley-better-war]]. See [[cal.1968-01-30.vietnam]]. Names: Wheeler, Rusk, Johnson.'
+    c: 'The second offensive: rockets, mortars and ground attacks, from midnight May 4–5, on Saigon, airfields and Kon Tum, some 119 places (Check).{1} Fighting in Saigon''s outskirts and Cholon for a week.{2} Wheeler to Johnson, May 4: "Hit 18 places"; Rusk: "pretty heavy fighting as we move into talks."{3} The American dead reach a thousand in one week of May, in the mopping up after Tet.{4}'
+    n: 'FRUS 1964–68, VI, doc. [222](https://history.state.gov/historicaldocuments/frus1964-68v06/d222). [[w.vietnam-victory-in-vietnam]], 227–28 (artillery on eight targets in Saigon at 3:10 a.m., May 5; the 9th Division''s attack shifted to the southwest); [[w.cosmas-joint-chiefs-of-staff]], 206–07 (the night of May 4–5; Saigon); [[w.bernstein-guns-or-butter]], 492 (May 5–18: 1,800 Americans killed, 18,000 seriously wounded; the enemy''s dead, by the American count, over 43,000); [[w.westmoreland-soldier-reports]], 360 (from May 5, "a sharply reduced version of the Tet offensive," mostly rockets and mortars on towns, cities and American installations; Saigon the most visible, guerrilla bands holding out in Cholon, fires set in the shanty towns); [[w.lich-su-khang-chien-chong-my]], V, 185 (the second wave opened at 12:30 a.m. May 5; 89 places in the first week); [[w.black-richard-m-nixon]], 515. Check: the figure of a thousand in a week, from Black, 515. To check: [[w.spector-after-tet]]; [[w.nolan-house-to-house]]; [[w.schmitz-tet-offensive]]; [[w.sorley-better-war]]. See [[cal.1968-01-30.vietnam]]. Names: Wheeler, Rusk, Johnson.'
     src:
-      c: 56d9098e
+      c: 431fe305
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d222: 1, 2, 3'
         - 'w.vietnam-victory-in-vietnam 227–28: 1, 2'
@@ -802,6 +864,8 @@ entries:
         - 'w.bernstein-guns-or-butter 492: 1'
         - 'w.westmoreland-soldier-reports 360: 2'
         - 'w.lich-su-khang-chien-chong-my V, 185: 1'
+        - 'w.black-richard-m-nixon 515: 4'
+        - 'via w.black-richard-m-nixon 516 n.4: E'
     tags: [name:wheeler-earle, name:rusk-dean, name:johnson-lyndon-b, place:saigon, place:cholon, place:kontum, a:place:saigon, a:place:kontum, a:place:cholon]
   - id: cal.1968-05-05.laos
     when: May 5–13
@@ -1390,6 +1454,7 @@ entries:
         - 'w.bernstein-guns-or-butter 508: ?'
         - 'w.carter-politics-of-rage-1995 320–21: 1, 4, 5, 3'
         - 'w.carter-politics-of-rage-1995 320: 6'
+        - 'via w.carter-politics-of-rage-1995 320 n.87: 6'
     tags: [state:al, name:wallace-lurleen-b, name:brewer-albert-p, name:wallace-george-c, a:place:montgomery]
   - id: cal.1968-05-07.vietnam-paris
     when: May 7
@@ -1863,12 +1928,13 @@ entries:
     thread: elections-1968-nixon
     also: [crime-and-hijacking]
     c: Nixon denounces the *Escobedo* and *Miranda* decisions, asks legislation to let judge and jury decide whether a confession is voluntary and valid, endorses wiretapping of criminals and calls the Administration's "adamant opposition" to using it against organized crime, while the Government uses it for national security, "puzzling and astonishing".
-    n: '[[w.ambrose-nixon]], vol. 2, 154. To check: *New York Times*, May 9, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 670 n.45). Names: Nixon. Check: the day.'
+    n: '[[w.ambrose-nixon]], vol. 2, 154. [[w.black-richard-m-nixon]], 525 (Escobedo and Miranda; juries to judge confessions). To check: *New York Times*, May 9, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 670 n.45). Names: Nixon. Check: the day.'
     src:
       c: 4d079271
       rows:
         - 'w.ambrose-nixon vol. 2, 154: all'
         - 'via w.ambrose-nixon II, 154 n.45: all'
+        - 'w.black-richard-m-nixon 525: ?'
     tags: [name:nixon-richard-m]
   - id: cal.1968-05-08.alabama
     when: May 8
@@ -1882,11 +1948,21 @@ entries:
   - id: cal.1968-05-08.alabama-2
     when: May 8
     date: '1968-05-08'
+    place: montgomery
     thread: alabama
     also: [women]
     c: Wallace overrides her wish for a closed casket, George Jr. agreeing she still looks herself; Peggy Sue, walking into the rotunda, sees a glass bubble over her mother, a fishbowl she always hated. Her minister, John Vickers, planned the funeral with her.
     n: '[[w.carter-politics-of-rage-1995]], 321. Made public: Carter, *The Politics of Rage* (1995). To check: George Wallace Jr., *The Wallaces of Alabama*, 120; *Montgomery Advertiser*, May 10, 1968 (cited by [[w.carter-politics-of-rage-1995]], 321 n.88). Names: Wallace, George Wallace Jr., Peggy Sue Wallace.'
     tags: [state:al, name:wallace-george-c, name:george-wallace-jr, name:peggy-sue-wallace]
+  - id: cal.1968-05-08.intelligence
+    when: May 8–June 26
+    date: '1968-05-08'
+    place: washington
+    thread: intelligence
+    also: [king-poor-peoples]
+    c: With no formal authority from the Army, apparently, until May 21, the Army Security Agency monitors civilian radio during the Poor People's Campaign, with two mobile vans at Washington's 13th Police Precinct, the Treasury Building and, from June 6, a station near Warrenton.
+    n: '[[w.sen-church-final-report-book-iii]], 810. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of the Army message to ASA, May 21, 1968; Brust letter, Dec. 15, 1970; Kelley memorandum, Feb. 3, 1971 (cited by [[w.sen-church-final-report-book-iii]], 810 n.164-167).'
+    tags: [a:place:washington]
   - id: cal.1968-05-09.crime-and-hijacking
     when: May 9
     date: '1968-05-09'
@@ -2115,11 +2191,14 @@ entries:
     thread: intelligence
     also: [students, war-opposition]
     c: C. D. Brennan to W. C. Sullivan recommends a counterintelligence program to expose, disrupt and "neutralize the New Left and the Key Activists," who "urge revolution in America" and the "defeat of the United States in Vietnam" and attack the Director and Bureau; all offices to report possible operations by June 1, each then every 90 days, every action approved at headquarters.{1} The activists "continually and falsely allege police brutality" and use unlawful acts, and seek to drive the Bureau off the campuses; the Columbia disturbance helps prompt the program.{2}
-    n: 'C. D. Brennan to W. C. Sullivan, May 9, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 177–78. [[w.sen-church-final-report-book-iii]], 23–24. Made public: *Intelligence Activities and the Rights of Americans*, Book III (1976), which quotes it at length, as [[w.churchill-cointelpro-papers]], 373 n.74, says. Names: Charles D. Brennan, Sullivan. Check: the place.'
+    n: 'C. D. Brennan to W. C. Sullivan, May 9, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 177–78. [[w.sen-church-final-report-book-iii]], 23–24; [[w.sen-church-final-report-book-ii]], 73, 88; [[w.sen-church-final-report-book-ii]], 249 & n.144; [[w.sen-church-final-report-book-iii]], 850–51 & n.32. Made public: *Intelligence Activities and the Rights of Americans*, Book III (1976), which quotes it at length, as [[w.churchill-cointelpro-papers]], 373 n.74, says. Names: Charles D. Brennan, Sullivan. Check: the place.'
     src:
       c: fd7a9fff
       rows:
         - 'w.sen-church-final-report-book-iii 23–24: 1, 2'
+        - 'w.sen-church-final-report-book-ii 73, 88: 1, 2'
+        - 'w.sen-church-final-report-book-ii 249 & n.144: 1, 2'
+        - 'w.sen-church-final-report-book-iii 850–51 & n.32: 1, 2'
     tags: [name:charles-d-brennan, name:sullivan-william-c, city:washington, a:polity:us, a:place:columbia]
   - id: cal.1968-05-10.vietnam-operations
     when: May 10
@@ -2375,24 +2454,25 @@ entries:
   - id: cal.1968-05-10.intelligence
     when: May 10
     date: '1968-05-10'
+    place: washington
     thread: intelligence
     also: [students, war-opposition]
     follows:
       - cal.1968-05-09.intelligence
-    c: Hoover instructs all offices to send a detailed analysis of possible action against New Left organizations and Key Activists in their territory, with specific proposals and facts.{1} The program is to "expose, disrupt, and otherwise neutralize" the New Left, its leaders and Key Activists, "the moving forces"; "anarchist activities of a few can paralyze institutions of learning, induction centers, cripple traffic, and tie the arms of law enforcement officials."{2}
-    n: '[[w.churchill-cointelpro-papers]], 180, as the Bureau''s June 10 letter to Newark recites it; [[w.sen-church-final-report-book-iii]], 23, 25; [[w.sen-church-final-report-book-iii]], 23. Check: the Church Committee''s report (bk. III, 23, 25) does not date the originating letter it quotes; it is taken here as this one by its request for suggestions. The order: after [[cal.1968-05-09.intelligence]], [[w.sen-church-final-report-book-iii]], 23–24 (the memorandum "recommending the program"). Names: Hoover.'
+    c: Hoover instructs all offices to send a detailed analysis of possible action against New Left organizations and Key Activists in their territory, with specific proposals and facts.{1} The program is to "expose, disrupt, and otherwise neutralize" the New Left, its leaders and Key Activists, "the moving forces"; "anarchist activities of a few can paralyze institutions of learning, induction centers, cripple traffic, and tie the arms of law enforcement officials."{2} By the New Left program supervisor's later testimony, public, government and press interest in blunting the campus protests is considerable, and the supervisor's impression is that some government leaders, in the hysteria, look to the Bureau.{3} Nonviolent antiwar groups are targeted, the supervisor later testifies, as lending aid and comfort to violent ones, which can use their respectability; so are professors, whether violent or only protesting.{4}
+    n: '[[w.churchill-cointelpro-papers]], 180, as the Bureau''s June 10 letter to Newark recites it; [[w.sen-church-final-report-book-iii]], 23, 25; [[w.sen-church-final-report-book-iii]], 23; [[w.sen-church-final-report-book-iii]], 26 n.111; [[w.sen-church-final-report-book-iii]], 851 & n.34. Check: the Church Committee''s report (bk. III, 23, 25) does not date the originating letter it quotes; it is taken here as this one by its request for suggestions. The order: after [[cal.1968-05-09.intelligence]], [[w.sen-church-final-report-book-iii]], 23–24 (the memorandum "recommending the program"). Names: Hoover.'
     src:
-      c: 536f00d3
+      c: da1d26df
       rows:
         - 'w.churchill-cointelpro-papers 180, as the Bureau''s June 10 letter to Newark recites it: 1'
         - 'w.sen-church-final-report-book-iii 23, 25: 1'
-        - 'w.sen-church-final-report-book-iii 23: 2'
+        - 'w.sen-church-final-report-book-iii 23: 2, 3'
+        - 'w.sen-church-final-report-book-iii 26 n.111: 4'
+        - 'w.sen-church-final-report-book-iii 851 & n.34: 1, 2, 3, 4'
     gloss:
       title: Commentary
       text:
-        - The New Left program's supervisor (1975) recalled public, government and press pressure to blunt the campus protests, and called it his impression that some government leaders, in the hysteria, looked to the Bureau ([[w.sen-church-final-report-book-iii]], 23).
         - 'The Church Committee (1976): no Bureau witness it deposed thought the New Left program generally effective, in part for its imprecise targeting ([[w.sen-church-final-report-book-iii]], 27).'
-        - 'The New Left supervisor (1975): nonviolent antiwar groups were targeted as lending aid and comfort to violent ones, which could use their respectability; professors, whether violent or merely protesting, for doing the same ([[w.sen-church-final-report-book-iii]], 26 n.111).'
     tags: [name:hoover-j-edgar]
   - id: cal.1968-05-11.elections-1968-state-conventions
     when: May 11
@@ -2513,6 +2593,14 @@ entries:
     c: 'Brezhnev is at his dacha "Zarechye": calls his reception room several times, speaks by telephone with Chernenko and by government line Chervonenko (Prague), works on documents at home until midnight; telephoned him: Ustinov, Ponomarev, Rusakov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 257 (May 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 257 (2016). Names: Brezhnev, Chernenko, Chervonenko, Ustinov, Ponomarev, Rusakov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:chernenko-konstantin-u, name:chervonenko-stepan-v, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:rusakov, vis:only:ussr, ok:fields-place, ok:fields-time, a:place:zarechye, a:place:prague]
+  - id: cal.1968-05-11.intelligence
+    when: May 11
+    date: '1968-05-11'
+    place: washington
+    thread: intelligence
+    c: CIA headquarters asks its Office of Security's Washington field office for information on particular activities or persons, through CIA personnel and confidential sources.
+    n: '[[w.sen-church-final-report-book-iii]], 722. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA headquarters to the Washington Field Office, memorandum, May 11, 1968 (cited by [[w.sen-church-final-report-book-iii]], 722 n.159).'
+    tags: [a:place:washington]
   - id: cal.1968-05-12.king
     when: May 12
     date: '1968-05-12'
@@ -2807,6 +2895,7 @@ entries:
         - 'w.report-of-the-department 59–60: 1, 2'
         - 'w.hsca-final-report 446: 3'
         - 'w.hsca-final-report 454, 456: ?'
+        - 'via w.hsca-final-report 446 n.114: 3'
     gloss:
       title: Commentary
       text:
@@ -2818,12 +2907,13 @@ entries:
     place: paris
     thread: france
     c: Paris, a demonstration against "police repression", organized by several union confederations and parties of the left; extremist elements occupy the Sorbonne, just reopened. Talks between the United States and North Vietnam open at Paris.{1} Students then reoccupy the Sorbonne and the Odéon theatre, neither guarded (May 13–16).{2}
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.44. The talks: [[cal.1968-05-13.vietnam]]. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 13–16, 1968 (the reoccupation of the Sorbonne and the Odéon, neither guarded). See [[cal.1968-05-22.europe-and-the-alliance]].'
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.44. The talks: [[cal.1968-05-13.vietnam]]. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 13–16, 1968 (the reoccupation of the Sorbonne and the Odéon, neither guarded); [[w.black-richard-m-nixon]], 528 (the unions in the streets). See [[cal.1968-05-22.europe-and-the-alliance]].'
     src:
       c: ccde8736
       rows:
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 13–16, 1968: 2'
+        - 'w.black-richard-m-nixon 528: ?'
     tags: [a:place:paris, a:polity:us, a:polity:drv]
   - id: cal.1968-05-13.soviet-union-leadership
     when: May 13
@@ -2864,6 +2954,13 @@ entries:
     c: 'De Gaulle to Princess Bibesco, thanking her for *Isvor* as he is about to visit Romania, the country of the willows: he admires the book''s heart, color and love, and what her talent has done for her country.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], May 13, 1968, to Princess Bibesco. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Bibesco.'
     tags: [name:princess-bibesco, a:polity:ro]
+  - id: cal.1968-05-13.intelligence
+    when: May 13
+    date: '1968-05-13'
+    place: washington
+    thread: intelligence
+    c: The security analyst who began RESISTANCE, the CIA's study of campus and other dissent, writes that its output should not "duplicate or compete with the media" but use open sources to link data from other sources.
+    n: '[[w.sen-church-final-report-book-iii]], 722. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Security Research Staff analyst to Chief, Special Activities Division, memorandum, May 13, 1968 (cited by [[w.sen-church-final-report-book-iii]], 722 n.160).'
   - id: cal.1968-05-14.crime-and-hijacking-safe-streets
     when: May 14
     date: '1968-05-14'
@@ -3128,7 +3225,7 @@ entries:
     thread: france
     also: [europe-and-the-alliance]
     c: De Gaulle leaves for an official visit to Romania, May 14–18, despite the troubles that began at Nanterre and have reached Paris.
-    n: '[[w.gaulle-discours-et-messages-5]], May 14, 1968, headnote; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 14–18, 1968 (the Romanian visit). Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], May 14, 1968, headnote; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 14–18, 1968 (the Romanian visit); [[w.black-richard-m-nixon]], 528 (the Romanian visit as the student strike begins). Names: de Gaulle.'
     tags: [name:de-gaulle-charles, a:polity:ro, a:place:nanterre, a:place:paris]
   - id: cal.1968-05-14.comecon
     when: May 14
@@ -3422,6 +3519,23 @@ entries:
       text:
         - 'Churchill and Vander Wall (1990): a considerable body of circumstantial evidence suggests, though documents are not yet released, that the Bureau sought by comparable means to neutralize other black leaders, among them Ralph Abernathy and Julian Bond ([[w.churchill-cointelpro-papers]], 103–104).'
     tags: [name:hoover-j-edgar, name:gregory-dick, a:place:chicago, a:place:new-orleans]
+  - id: cal.1968-05-15.intelligence
+    when: May 15
+    date: '1968-05-15'
+    place: washington
+    thread: intelligence
+    c: Christopher thanks Yarborough, the Army's intelligence chief, for spot reports and daily summaries.{1} He explains that the FBI is to distribute intelligence to other agencies, the IDIU's analyses being for the Justice Department alone.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 85; [[w.sen-church-final-report-book-iii]], 501 n.484. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Christopher to Maj. Gen. William P. Yarborough, letter, May 15, 1968 (cited by [[w.sen-church-final-report-book-ii]], 85). Names: Christopher, Yarborough. Check: the place.'
+    src:
+      c: 55e955b6
+      rows:
+        - 'w.sen-church-final-report-book-ii 85: 1'
+        - 'w.sen-church-final-report-book-iii 501 n.484: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the Justice unit''s receipt and use of Army intelligence in 1968 had the effect, if perhaps not the full intent, of an implicit authorization from the Attorney General for a vast expansion of military surveillance of civilians; no civilian official ever formally authorized it, but those who got its product accepted the practice without challenge ([[w.sen-church-final-report-book-iii]], 501).'
+    tags: [name:christopher-warren, name:william-p-yarborough]
   - id: cal.1968-05-16.transition-and-staff
     when: May 16
     date: '1968-05-16'
@@ -3722,14 +3836,15 @@ entries:
     date: '1968-05-17'
     thread: robert-kennedy-campaign-california
     also: [intelligence, elections-1968]
-    c: 'DeLoach to Tolson, before the California primary: the FBI''s papers showing that Robert Kennedy, as Attorney General, approved Hoover''s request to wiretap King, given to the press.'
-    n: '[[w.palermo-in-his-own-right]], 233; [[w.thomas-robert-kennedy]], 379 (a Johnson go-between asks DeLoach, May 17). To check: DeLoach to Tolson, May 17, 1968, FBI File on Robert F. Kennedy (microform) (cited by [[w.palermo-in-his-own-right]], 233 n.57). See [[cal.1963-10-10.king]]. Names: DeLoach, Tolson, Robert Kennedy, Hoover, King. Check: what the memorandum says, and the day, paper and columnist of the story (Palermo, 233, dates Kennedy''s approval 1962).'
+    c: 'DeLoach to Tolson, before the California primary: the FBI''s papers showing that Robert Kennedy, as Attorney General, approved Hoover''s request to wiretap King, given to the press.{1} DeLoach writes that a middle-level Justice official who knows of the wiretap admits having "discussed this matter with Drew Pearson," and that DeLoach urged him to stop the story, since "certain Negro groups would still blame the FBI."{2}'
+    n: '[[w.palermo-in-his-own-right]], 233; [[w.thomas-robert-kennedy]], 379 (a Johnson go-between asks DeLoach, May 17); [[w.sen-church-final-report-book-ii]], 277 & n.45c. To check: DeLoach to Tolson, May 17, 1968, FBI File on Robert F. Kennedy (microform) (cited by [[w.palermo-in-his-own-right]], 233 n.57). See [[cal.1963-10-10.king]]. Names: DeLoach, Tolson, Robert Kennedy, Hoover, King. Check: what the memorandum says, and the day, paper and columnist of the story (Palermo, 233, dates Kennedy''s approval 1962).'
     src:
-      c: 3758aa76
+      c: f78c2026
       rows:
-        - 'w.palermo-in-his-own-right 233: all'
-        - 'via w.palermo-in-his-own-right 233 n.57: all'
+        - 'w.palermo-in-his-own-right 233: 1'
+        - 'via w.palermo-in-his-own-right 233 n.57: 1'
         - 'w.thomas-robert-kennedy 379: ?'
+        - 'w.sen-church-final-report-book-ii 277 & n.45c: 1, 2'
     tags: [name:deloach-cartha, name:tolson-clyde-a, name:kennedy-robert-f, name:hoover-j-edgar, name:king-martin-luther-jr, a:place:california]
     time_range:
       - 1968-05-17T13:00Z
@@ -3940,6 +4055,15 @@ entries:
     c: Harlem community activists, supported by SDS, seize a Columbia-owned tenement in Morningside Heights; the police move in and arrest 117, 56 of them Columbia students.
     n: '[[w.churchill-cointelpro-papers]], 373 n.73. To check: Avorn and others, *Up Against the Ivy Wall*, 301 (cited by [[w.churchill-cointelpro-papers]], 373 n.73). Check: the day the police moved in.'
     tags: [city:new-york-city, a:place:harlem, a:place:columbia]
+  - id: cal.1968-05-17.king-poor-peoples
+    when: May 17
+    date: '1968-05-17'
+    place: washington
+    thread: king-poor-peoples
+    also: [intelligence]
+    c: George Moore sends Sullivan six photographs of Poor People's Campaign participants in Cleveland, noting that they show their "militant aggressive appearance" and might interest a cooperative news source.
+    n: '[[w.sen-church-final-report-book-ii]], 16; [[w.sen-church-final-report-book-ii]], 245 & n.125. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: G. C. Moore to W. C. Sullivan, May 17, 1968 (cited by [[w.sen-church-final-report-book-ii]], 16 n.91). Names: George Moore, Sullivan. Check: whether the photographs went out. Check: the place.'
+    tags: [name:moore-george-c, name:sullivan-william-c, a:place:cleveland]
   - id: cal.1968-05-18.vietnam
     when: May 18
     date: '1968-05-18'
@@ -4409,7 +4533,7 @@ entries:
     place: new-orleans
     thread: elections-1968-republican-nomination
     c: 'New Orleans, morning.{1} Rockefeller in Reagan''s hotel suite as he dresses: they are not far apart; Reagan cuts off his Stop Nixon plan.{2} Eight minutes, then out a back door past the reporters he had told. Reagan, angered, closes off the vice presidency; Rockefeller: "we do not share a common position on many issues."{3} Reagan''s chief of staff Clark telephones Finch that Rockefeller, arriving about midnight, had asked Nofziger for a private meeting and been put off; Finch calls Rose Mary Woods. Rockefeller afterwards to the press: a nice visit, few differences in philosophy.{4}'
-    n: '[[w.smith-on-his-own-terms]], 531; [[w.buchanan-greatest-comeback]], 235–36 (the hotel suite; the New Orleans meeting, as Finch reports Clark''s account). To check: Lyn Nofziger, interview by Richard Norton Smith; "Story Bob Finch Got from Clark—Reagan''s AA," May 20, 1968, Nixon Library; Evans and Novak, "The Reagan Strategy," *New York Post*, May 23, 1968 (cited by [[w.smith-on-his-own-terms]], 531). See [[cal.1968-05-19.elections-1968]]. Names: Rockefeller, Reagan, Clark, Finch, Nofziger, Woods.'
+    n: '[[w.smith-on-his-own-terms]], 531; [[w.buchanan-greatest-comeback]], 235–36 (the hotel suite; the New Orleans meeting, as Finch reports Clark''s account); [[w.buchanan-greatest-comeback]], 224. To check: Lyn Nofziger, interview by Richard Norton Smith; "Story Bob Finch Got from Clark—Reagan''s AA," May 20, 1968, Nixon Library; Evans and Novak, "The Reagan Strategy," *New York Post*, May 23, 1968 (cited by [[w.smith-on-his-own-terms]], 531). See [[cal.1968-05-19.elections-1968]]. Names: Rockefeller, Reagan, Clark, Finch, Nofziger, Woods.'
     src:
       c: a9a20966
       rows:
@@ -4417,6 +4541,7 @@ entries:
         - 'via x.1968-05-20.finch-story-from-clark: 2'
         - 'via x.1968-05-23.evans-novak-reagan-strategy: 1, 2, 3'
         - 'w.buchanan-greatest-comeback 235–36: 4'
+        - 'w.buchanan-greatest-comeback 224: 1, 2, 3, 4'
     tags: [name:rockefeller-nelson, name:reagan-ronald, state:la, a:place:new-orleans, name:william-p-clark, name:finch-robert-h, name:lyn-nofziger, name:woods-rose-mary]
     time_range:
       - 1968-05-20T11:00Z
@@ -4975,6 +5100,26 @@ entries:
     c: 'Columbia students, to stop the expulsion of SDS members Mark Rudd, Nick Freudenberg and Morris Grossner, reoccupy Hamilton Hall, declare a strike and battle the police: 138 more arrested; 66 students are in the end suspended.'
     n: '[[w.churchill-cointelpro-papers]], 373 n.73. Names: Rudd, Nick Freudenberg, Morris Grossner.'
     tags: [name:rudd-mark, name:nick-freudenberg, name:morris-grossner, city:new-york-city, a:place:columbia]
+  - id: cal.1968-05-21.king
+    when: May 21
+    date: '1968-05-21'
+    place: washington
+    thread: king
+    also: [intelligence, press]
+    follows:
+      - cal.1968-05-17.robert-kennedy
+    c: DeLoach writes Tolson that in a telephone conversation Jack Anderson says a department official "had advised him concerning specific information involving an old wire tap on King."
+    n: '[[w.sen-church-final-report-book-ii]], 277 n.45c. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Cartha DeLoach to Clyde Tolson, memorandum, May 21, 1968 (cited by [[w.sen-church-final-report-book-ii]], 277 n.45c). Names: DeLoach, Tolson, Anderson, King.'
+    tags: [name:deloach-cartha, name:tolson-clyde-a, name:anderson-jack, name:king-martin-luther-jr]
+  - id: cal.1968-05-21.intelligence
+    when: May 21
+    date: '1968-05-21'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: 'After the disorders at Columbia and other universities, field offices are told campus violence directly challenges law and order: each is to expand at once its coverage of New Left and black nationalist campus groups and develop informants to learn their plans in advance, with the headquarters authorization existing rules require.'
+    n: '[[w.sen-church-final-report-book-iii]], 506 n.496. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI SAC Letter, May 21, 1968 (cited by [[w.sen-church-final-report-book-iii]], 506 n.496). Check: the footnote gives the letter''s number incompletely. Check: the place.'
+    tags: [a:place:columbia]
   - id: cal.1968-05-22.europe-and-the-alliance
     when: May 22
     date: '1968-05-22'
@@ -5236,14 +5381,30 @@ entries:
     c: 'George Moore recommends to Sullivan that a cooperative news source be given, in confidence, an item on jealousy among the Poor People''s Campaign''s leaders: some feel the American Friends Service Committee, which has helped SCLC, is trying to dominate it, and Fred Bennette will not go to the campaign office. Approved.'
     n: 'Moore to Sullivan, May 22, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 100), with the item, headed "''Friends'' too friendly for leaders of Poor People''s Campaign" (101). [[w.churchill-cointelpro-papers]], 100–01. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Moore, Sullivan, Bennette. Check: the authors, 99–101, call the memorandum Sullivan''s to Moore and the item an anonymous letter; the facsimile has it from Moore to Sullivan and a news item.'
     tags: [name:moore-george-c, name:sullivan-william-c, name:fred-c-bennette]
+  - id: cal.1968-05-22.king
+    when: May 22
+    date: '1968-05-22'
+    place: washington
+    thread: king
+    also: [intelligence]
+    c: M. A. Jones writes Thomas Bishop on steps to prevent the issue of "commemorative medals" honoring King.
+    n: '[[w.sen-church-final-report-book-ii]], 223 n.84. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: M. A. Jones to Thomas E. Bishop, memorandum, May 22, 1968 (cited by [[w.sen-church-final-report-book-ii]], 223 n.84). Names: M. A. Jones, Bishop.'
+    tags: [name:m-a-jones, name:thomas-e-bishop]
   - id: cal.1968-05-23.crime-and-hijacking-safe-streets
     when: May 23
     date: '1968-05-23'
     place: washington
     thread: crime-and-hijacking-safe-streets
-    c: 'Senate, S. 917: Title III, wiretapping and eavesdropping on court order, kept, [12–68](https://voteview.com/rollcall/RS0900432); Dirksen''s block grants, to the States alone, [48–29](https://voteview.com/rollcall/RS0900436). Passed as H.R. 5037, [72–4](https://voteview.com/rollcall/RS0900439).'
-    n: 'See [[cal.1968-05-09.crime-and-hijacking]]. Names: Dirksen.'
-    tags: [name:dirksen-everett]
+    c: 'Senate, S. 917: Title III, wiretapping and eavesdropping on court order, kept, [12–68](https://voteview.com/rollcall/RS0900432);{1} Dirksen''s block grants, to the States alone, [48–29](https://voteview.com/rollcall/RS0900436).{2} Passed as H.R. 5037, [72–4](https://voteview.com/rollcall/RS0900439).{3} In the debate an amendment to strike the domestic security purposes of warrantless surveillance, endorsed by Ramsey Clark, fails; Justice calls "a domestic threat to the national security" vague, undefined and easily abused.{4}'
+    n: '[[w.sen-church-final-report-book-iii]], 289. See [[cal.1968-05-09.crime-and-hijacking]]. Names: Dirksen, Clark.'
+    src:
+      c: cb62aed6
+      rows:
+        - 'https://voteview.com/rollcall/RS0900432: 1'
+        - 'https://voteview.com/rollcall/RS0900436: 2'
+        - 'https://voteview.com/rollcall/RS0900439: 3'
+        - 'w.sen-church-final-report-book-iii 289: 1, 2, 3, 4'
+    tags: [name:dirksen-everett, name:clark-ramsey]
     time_range:
       - 1968-05-23T18:00Z
       - 1968-05-23T21:00Z
@@ -5487,8 +5648,18 @@ entries:
     place: washington
     thread: intelligence
     also: [students, war-opposition]
-    c: 'Headquarters directs all participating offices to gather three kinds of information on the New Left: on police brutality, to counter charges after clashes of students and police; on immorality, "scurrilous and depraved" habits and living conditions; on administrators taking a firm stand, and on faculty members giving aid and encouragement. "Every avenue of possible embarrassment must be vigorously and enthusiastically explored."'
-    n: '[[w.sen-church-final-report-book-iii]], 24 & n.102. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: FBI Headquarters to all SACs, May 23, 1968 (cited by [[w.sen-church-final-report-book-iii]], 24 & n.102). See [[cal.1968-05-09.intelligence]]. Check: the place.'
+    c: 'Headquarters directs all participating offices to gather three kinds of information on the New Left: on police brutality, to counter charges after clashes of students and police; on immorality, "scurrilous and depraved" habits and living conditions; on administrators taking a firm stand, and on faculty members giving aid and encouragement.{2} "Every avenue of possible embarrassment must be vigorously and enthusiastically explored."{3} The information is wanted "on a continuing basis" for "prompt ... dissemination to the news media ... to discredit the New Left movement and its adherents."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-final-report-book-iii]], 24 & n.102; [[w.sen-church-final-report-book-ii]], 88; [[w.sen-church-final-report-book-ii]], 16 n.93; [[w.sen-church-final-report-book-ii]], 243 & n.113. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Check: the Church Committee, bk. II, 16 n.93, cites C. D. Brennan to W. C. Sullivan, May 22, 1968. To check: FBI Headquarters to all SACs, May 23, 1968 (cited by [[w.sen-church-final-report-book-iii]], 24 & n.102). See [[cal.1968-05-09.intelligence]]. Check: the place.'
+    src:
+      c: 0b7b650e
+      rows:
+        - 'w.sen-church-final-report-book-iii 24 & n.102: 2, 3'
+        - 'w.sen-church-final-report-book-ii 88: 2, 3'
+        - 'w.sen-church-final-report-book-ii 16 n.93: 3, 4'
+        - 'w.sen-church-final-report-book-ii 243 & n.113: 2, 3, 4'
     tags: [city:washington]
   - id: cal.1968-05-23.soviet-union-leadership-2
     when: May 23
@@ -5510,6 +5681,12 @@ entries:
     c: 'Brezhnev speaks by telephone with Kosygin (Karlovy Vary), Podgorny, Andropov, Grechko, Chervonenko (Prague, several times), B. V. Popov (Arkhangelsk), Chazov and Shcherbitsky (Kyiv); telephoned him: Chazov, Yeshtokin (Kemerovo), Ryabikov, I. T. Novikov, Shcherbitsky (Kyiv).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 260 (May 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 260 (2016). Names: Brezhnev, Kosygin, Podgorny, Andropov, Grechko, Chervonenko, B. V. Popov, Chazov, Shcherbitsky, Yeshtokin, Ryabikov, I. T. Novikov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:andropov-yuriy-vladimirovich, name:grechko-andrei-a, name:chervonenko-stepan-v, name:b-v-popov, name:e-i-chazov, name:v-v-shcherbitsky, name:a-f-yeshtokin, name:ryabikov, name:i-t-novikov, vis:only:ussr, a:place:karlovy-vary, a:place:prague, a:place:arkhangelsk, a:place:kiev]
+  - id: cal.1968-05-23.intelligence-2
+    when: May 23
+    date: '1968-05-23'
+    thread: intelligence
+    c: A field office of the CIA's Office of Security reports that it has information from local police and can get from other departments their informants' reports on local dissident groups.
+    n: '[[w.sen-church-final-report-book-iii]], 722. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: CIA field office to CIA headquarters, memorandum, May 23, 1968 (cited by [[w.sen-church-final-report-book-iii]], 722 n.157). Check: the city. Check: the place.'
   - id: cal.1968-05-24.elections-1968
     when: May 24
     date: '1968-05-24'
@@ -5752,7 +5929,7 @@ entries:
     follows:
       - cal.1968-05-24.france
     c: 'De Gaulle announces a referendum, on the government''s proposal, to give the state, and first its head, a mandate for renovation: to rebuild the university, adapt the economy to the nation, improve living and working conditions, organize participation, train the young and develop regions. The announcement drew legal dispute over its constitutionality. A vote in June; if No, he would not stay in office.'
-    n: '[[w.gaulle-discours-et-messages-5]], May 24, 1968, radio and television allocution; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 24, 1968 (the referendum announced). The order: after [[cal.1968-05-24.france]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], May 24, 1968, radio and television allocution). Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], May 24, 1968, radio and television allocution; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 24, 1968 (the referendum announced); [[w.black-richard-m-nixon]], 528 (the referendum). The order: after [[cal.1968-05-24.france]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], May 24, 1968, radio and television allocution). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1968-05-24.france-3
     when: May 24
@@ -5777,6 +5954,24 @@ entries:
     c: 'Brezhnev keeps to bed at his dacha "Zarechye" on the doctors'' advice and calls his reception room; three packets of the most important documents go to him. Telephoned him: Demichev, Katushev, Chernenko, Gromyko, Shcherbina (Tyumen), Andropov, Grechko, Moskalenko, Kosygin, I. T. Novikov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 260 (May 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 260 (2016). Names: Brezhnev, Demichev, Katushev, Chernenko, Gromyko, Shcherbina, Andropov, Grechko, Moskalenko, Kosygin, I. T. Novikov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:demichev-pyotr-n, name:katushev-konstantin-f, name:chernenko-konstantin-u, name:gromyko-andrei, name:shcherbina, name:andropov-yuriy-vladimirovich, name:grechko-andrei-a, name:moskalenko, name:kosygin-aleksei, name:i-t-novikov, vis:only:ussr, ok:fields-place, a:place:zarechye]
+  - id: cal.1968-05-24.intelligence
+    when: May 24
+    date: '1968-05-24'
+    place: washington
+    thread: intelligence
+    also: [war-opposition]
+    c: 'C. D. Brennan to W. C. Sullivan: among the first techniques against the Key Activists, obtain their federal income tax returns, for use in disrupting their activities.{1} A memorandum gives one purpose: "to determine whether their income supports their ability to travel throughout this country, and abroad as part of the New Left revolt."{2} The Bureau asks that day for the returns of 16 Key Activists for 1966 and 1967, under the new procedure.{3}'
+    n: '[[w.sen-church-final-report-book-ii]], 90; [[w.sen-church-final-report-book-iii]], 521 n.552; [[w.sen-church-final-report-book-iii]], 516 n.531; [[w.sen-church-final-report-book-iii]], 851 & n.35. Made public: the Church Committee''s final report, bk. II, Apr. 1976. Check: the Church Committee, bk. III, 521 n.552, dates the memorandum on travel May 24, 1967, and 516 n.531 one of May 24, 1968, on the returns. To check: C. D. Brennan to W. C. Sullivan, memorandum, May 24, 1968 (cited by [[w.sen-church-final-report-book-ii]], 90). Names: Charles D. Brennan, Sullivan. Check: the place.'
+    src:
+      c: 0ef61fdf
+      rows:
+        - 'w.sen-church-final-report-book-ii 90: 1'
+        - 'via w.sen-church-final-report-book-ii 90 n.399: 1'
+        - 'w.sen-church-final-report-book-iii 521 n.552: 2'
+        - 'w.sen-church-final-report-book-iii 516 n.531: 1'
+        - 'w.sen-church-final-report-book-iii 851 & n.35: 3'
+        - 'via w.sen-church-final-report-book-iii 521 n.552: 2'
+    tags: [name:charles-d-brennan, name:sullivan-william-c]
   - id: cal.1968-05-25.vietnam
     when: May 25
     date: '1968-05-25'
@@ -6069,6 +6264,7 @@ entries:
     date: '1968-05-26'
     place: california
     thread: elections-1968-congress
+    also: [obscenity-and-censorship]
     c: 'California. Rafferty to a sportsmen''s rally: the State "the pornography capital of the nation"; a strict federal gun law opposed in his text, a ban on interstate shipment of handguns favored in his remarks. Of Cranston: "heaven forbid this kind of man."'
     n: '[[w.cq-weekly-report]], June 7, 1968, 1372. Rafferty on mail-order rifles: to be "controlled by the dealers themselves" (1372). Names: Rafferty, Cranston.'
     tags: [name:rafferty-max, name:cranston-alan, state:ca, a:place:california]
@@ -6534,6 +6730,25 @@ entries:
     c: 'The Newark office to Hoover: New Left members'' dress, language and morals defeat ridicule; they must be "destroyed or neutralized from the inside"; stop Government subsidies to arrested students, and brand leaders as informers, Tom Hayden first: Washington-datelined releases citing "informed Government sources" on places he has been, then passed to a friendly newsman to point to him as the source; and ask how he travels to communist countries without a job.'
     n: 'SAC, Newark, to Director, FBI, May 27, 1968, in facsimile, [[w.churchill-cointelpro-papers]], 181–82. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Hayden, Hoover.'
     tags: [name:hayden-tom, name:hoover-j-edgar, city:newark, a:place:newark]
+  - id: cal.1968-05-27.king-3
+    when: May 27
+    date: '1968-05-27'
+    place: washington
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1968-05-24.king
+    c: Ramsey Clark asks Hoover for "any information as to how" the facts on Robert Kennedy's authorization of the King wiretap leaked to Pearson and Anderson, and to investigate as he deems feasible.
+    n: '[[w.sen-church-final-report-book-ii]], 277 & n.45a. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Ramsey Clark to J. Edgar Hoover, memorandum, May 27, 1968 (cited by [[w.sen-church-final-report-book-ii]], 277 & n.45a). Names: Ramsey Clark, Hoover, Robert Kennedy, King, Pearson, Anderson.'
+    tags: [name:clark-ramsey, name:hoover-j-edgar, name:kennedy-robert-f, name:king-martin-luther-jr, name:pearson-drew, name:anderson-jack]
+  - id: cal.1968-05-27.middle-east-six-day-war
+    when: May 27
+    date: '1968-05-27'
+    thread: middle-east-six-day-war
+    also: [israel]
+    c: Israel pays $3,323,500, the compensation the United States claimed for the families of the 34 men killed on the Liberty.
+    n: '[FRUS 1964–68, XIX, doc. 424 n.5](https://history.state.gov/historicaldocuments/frus1964-68v19/d424) (after [*Department of State Bulletin*, June 17, 1968, 799], not read).'
+    tags: [a:polity:il, a:polity:us]
   - id: cal.1968-05-28.vietnam-paris
     when: May 28
     date: '1968-05-28'
@@ -6563,7 +6778,7 @@ entries:
     date: '1968-05-28'
     thread: elections-1968
     c: 'Primaries in Florida and Oregon.{1} Republican: unpledged delegates in Florida;{2} Nixon in Oregon.{3} Democratic: Smathers in Florida;{4} McCarthy in Oregon.{5} Oregon, Republican, Nixon over Reagan, 203,037 to 63,707, 65.0 percent, Rockefeller 36,305 by write-in, 11.6 percent. Oregon, Democratic, McCarthy over Kennedy, 163,990 to 141,631, 44.0 percent, Johnson 45,174, 12.1 percent.{6} At the Benson ballroom John Eisenhower announces the results; Nixon comes in to cheers, Ehrlichman''s balloons and a jazz combo.{7} By now Nixon has 70 percent or more of the Republican vote in six States.{8}'
-    n: '[*Tabulation of Official Vote, Florida Primary Elections, 1968*, 25–32](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1968/page/n30); Or., [*Official Abstract of Votes, Primary Election 1968*, 34–36](https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411031/File/document). CQ Guide 6th (2010) 410. [[w.nixon-rn]], 303 (Nixon in Oregon); [[w.obrien-no-final-victories]], 242 (Oregon: the defeat, "the first election defeat a Kennedy had ever experienced"; Kennedy campaigning in California on the day of the voting and returning that evening; McCarthy''s organization the best of any of the primaries; not the Florida or Republican sides or the figures); [[w.witcover-resurrection-of-richard-nixon]], 304–05; [[w.buchanan-greatest-comeback]], 264 (Nixon at the Benson; Kennedy''s concession, "Teddy White and Freckles"; the first Kennedy defeat in an election since 1946, as Buchanan has it); [[w.ambrose-nixon]], vol. 2, 155. [[w.aitken-nixon]], ch. 16 at n.6 (Nixon 73, Reagan 23, Rockefeller 4 percent). Check: Witcover gives Nixon more than 73 percent, Reagan 22 and Rockefeller barely more than 4 in Oregon. Check: Buchanan (2014), 264, gives Nixon 73 percent, Reagan 23, Rockefeller 4, and Kennedy''s defeat 45–39; the calendar entry gives 65.0, 11.6 by write-in, and 44.0 for McCarthy over Kennedy. Check which the official tabulations give. Check: Ambrose, vol. 2, 155, gives Nixon 73 percent, Reagan 23, Rockefeller 4; McCarthy 43 and Kennedy 37. See [[cal.1968-03-12.elections-1968]]. Names: McCarthy, Smathers, Nixon, John Eisenhower, Ehrlichman. Check: Nixon gives Oregon''s Republican vote as Nixon 73 percent, Reagan 23, Rockefeller 4 (303).'
+    n: '[*Tabulation of Official Vote, Florida Primary Elections, 1968*, 25–32](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1968/page/n30); Or., [*Official Abstract of Votes, Primary Election 1968*, 34–36](https://records.sos.state.or.us/ORSOSWebDrawer/Record/8411031/File/document). CQ Guide 6th (2010) 410. [[w.nixon-rn]], 303 (Nixon in Oregon); [[w.obrien-no-final-victories]], 242 (Oregon: the defeat, "the first election defeat a Kennedy had ever experienced"; Kennedy campaigning in California on the day of the voting and returning that evening; McCarthy''s organization the best of any of the primaries; not the Florida or Republican sides or the figures); [[w.witcover-resurrection-of-richard-nixon]], 304–05; [[w.buchanan-greatest-comeback]], 264 (Nixon at the Benson; Kennedy''s concession, "Teddy White and Freckles"; the first Kennedy defeat in an election since 1946, as Buchanan has it); [[w.ambrose-nixon]], vol. 2, 155. [[w.aitken-nixon]], ch. 16 at n.6 (Nixon 73, Reagan 23, Rockefeller 4 percent). [[w.black-richard-m-nixon]], 525 (Nixon over Reagan and McCarthy over Kennedy). Check: Witcover gives Nixon more than 73 percent, Reagan 22 and Rockefeller barely more than 4 in Oregon. Check: Buchanan (2014), 264, gives Nixon 73 percent, Reagan 23, Rockefeller 4, and Kennedy''s defeat 45–39; the calendar entry gives 65.0, 11.6 by write-in, and 44.0 for McCarthy over Kennedy. Check which the official tabulations give. Check: Ambrose, vol. 2, 155, gives Nixon 73 percent, Reagan 23, Rockefeller 4; McCarthy 43 and Kennedy 37. Check: Black, 525, gives Nixon 73 percent, Reagan 23 and Rockefeller 4, and McCarthy 43 to 37. See [[cal.1968-03-12.elections-1968]]. Names: McCarthy, Smathers, Nixon, John Eisenhower, Ehrlichman. Check: Nixon gives Oregon''s Republican vote as Nixon 73 percent, Reagan 23, Rockefeller 4 (303).'
     src:
       c: fa3e9a75
       rows:
@@ -6575,6 +6790,7 @@ entries:
         - 'w.buchanan-greatest-comeback 264: ?'
         - 'w.ambrose-nixon vol. 2, 155: 1, 2, 3, 4, 5, 6, 7, 8'
         - 'w.aitken-nixon ch. 16 at n.6: ?'
+        - 'w.black-richard-m-nixon 525: ?'
     tags: [primary:1968-05-28, name:mccarthy-eugene-j, name:smathers-george-a, name:nixon-richard-m, a:place:florida, a:place:oregon, name:eisenhower-john-s-d, name:ehrlichman-john-d]
     short: Oregon
     time_range:
@@ -6609,10 +6825,10 @@ entries:
     place: oregon
     thread: elections-1968
     also: [robert-kennedy-campaign]
-    c: 'Oregon: McCarthy over Kennedy, the first election a Kennedy had lost (Check).{1} Nebraska, May 14, had gone to Kennedy, McCarthy second.{2} Both to California for June 4.{3} Kennedy, to his workers at the Benson Hotel, Portland, takes the blame: "If it wasn''t for the honor of the thing, I''d rather have passed it up."{4} Kennedy arrives at the Benson with Theodore White and his dog Freckles; conceding in the ballroom, he congratulates McCarthy and tells followers another great contest comes a week later in California.{5}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 905–07 (Oregon; the first Kennedy defeat; on to California the next morning; not Nebraska); [[w.palermo-in-his-own-right]], 216–17 (the loss, the first of a Kennedy; Kennedy 38.8 percent, McCarthy 44.7; Kennedy at the Benson Hotel: "If it wasn''t for the honor of the thing, I''d rather have passed it up"; not Nebraska); [[w.white-making-of-the-president-1969]], 136, 177 (McCarthy 44.7 percent, Kennedy 38.8; the first defeat of a Kennedy in thirty contests); [[w.bernstein-guns-or-butter]], 502, 507 (McCarthy 45 percent, Kennedy 39, Johnson 12, Humphrey 4; the first Kennedy defeat; Nixon 73, Reagan 22, Rockefeller 4); [[w.thomas-robert-kennedy]], 382 (McCarthy 44.7 percent, Kennedy 38.8; the first election lost by a son of Joseph Kennedy; Kennedy congratulates McCarthy); [[w.zaroulis-who-spoke-up]], 170 (Oregon, May 28: McCarthy 46 percent, Kennedy 36, the first defeat for a Kennedy; Nebraska to Kennedy, 51 to 31); [[w.witcover-85-days]], 221 (Oregon: McCarthy 44.7 percent, Kennedy 38.8, Johnson 12.4, Humphrey 4, others 0.1; the first Kennedy defeat); [[w.palermo-in-his-own-right]], 217; [[w.witcover-resurrection-of-richard-nixon]], 304–05 (Kennedy, to his workers at the Benson Hotel); [[w.buchanan-greatest-comeback]], 264 (the defeat, 45–39; the concession). Check: Goodwin gives McCarthy 44.7 percent, Kennedy 38.8 ([[w.goodwin-remembering-america]], 533). See [[cal.1968-05-28.elections-1968]]; [[cal.1968-05-14.elections-1968]]; [[cal.1968-03-14.robert-kennedy]]. Names: McCarthy, Kennedy, Theodore White.'
+    c: 'Oregon: McCarthy over Kennedy, the first election a Kennedy had lost (Check).{1} Nebraska, May 14, had gone to Kennedy, McCarthy second.{2} Both to California for June 4.{3} Kennedy, to his workers at the Benson Hotel, Portland, takes the blame: "If it wasn''t for the honor of the thing, I''d rather have passed it up."{4} Kennedy arrives at the Benson with Theodore White and his dog Freckles; conceding in the ballroom, he congratulates McCarthy and tells followers another great contest comes a week later in California.{5} Going into California most estimates give Humphrey about 1,000 delegates, Kennedy 350, McCarthy 250 and 1,000 scattered.{6}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 905–07 (Oregon; the first Kennedy defeat; on to California the next morning; not Nebraska); [[w.palermo-in-his-own-right]], 216–17 (the loss, the first of a Kennedy; Kennedy 38.8 percent, McCarthy 44.7; Kennedy at the Benson Hotel: "If it wasn''t for the honor of the thing, I''d rather have passed it up"; not Nebraska); [[w.white-making-of-the-president-1969]], 136, 177 (McCarthy 44.7 percent, Kennedy 38.8; the first defeat of a Kennedy in thirty contests); [[w.bernstein-guns-or-butter]], 502, 507 (McCarthy 45 percent, Kennedy 39, Johnson 12, Humphrey 4; the first Kennedy defeat; Nixon 73, Reagan 22, Rockefeller 4); [[w.thomas-robert-kennedy]], 382 (McCarthy 44.7 percent, Kennedy 38.8; the first election lost by a son of Joseph Kennedy; Kennedy congratulates McCarthy); [[w.zaroulis-who-spoke-up]], 170 (Oregon, May 28: McCarthy 46 percent, Kennedy 36, the first defeat for a Kennedy; Nebraska to Kennedy, 51 to 31); [[w.witcover-85-days]], 221 (Oregon: McCarthy 44.7 percent, Kennedy 38.8, Johnson 12.4, Humphrey 4, others 0.1; the first Kennedy defeat); [[w.palermo-in-his-own-right]], 217; [[w.witcover-resurrection-of-richard-nixon]], 304–05 (Kennedy, to his workers at the Benson Hotel); [[w.buchanan-greatest-comeback]], 264 (the defeat, 45–39; the concession); [[w.black-richard-m-nixon]], 525. Check: Goodwin gives McCarthy 44.7 percent, Kennedy 38.8 ([[w.goodwin-remembering-america]], 533). See [[cal.1968-05-28.elections-1968]]; [[cal.1968-05-14.elections-1968]]; [[cal.1968-03-14.robert-kennedy]]. Names: McCarthy, Kennedy, Theodore White, Humphrey.'
     src:
-      c: 22a94d1b
+      c: 16b9926c
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 905–07: 1, 3'
         - 'w.palermo-in-his-own-right 216–17: 1'
@@ -6624,11 +6840,12 @@ entries:
         - 'w.palermo-in-his-own-right 217: 4'
         - 'w.witcover-resurrection-of-richard-nixon 304–05: ?'
         - 'w.buchanan-greatest-comeback 264: 5'
+        - 'w.black-richard-m-nixon 525: 6'
     gloss:
       title: Commentary
       text:
-        - 'Buchanan (2014): Buchanan had not thought Kennedy a formidable opponent: no clear majority in a contested primary, little of his brother''s charisma; as nominee he would have made Johnson Nixon''s silent partner. ([[w.buchanan-greatest-comeback]], 265–266).'
-    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:or, state:ne, ok:note-substance, a:place:oregon, a:place:nebraska, a:place:california, a:place:portland, name:white-theodore-h]
+        - 'Buchanan (2014): Robert Kennedy as nominee would have made Johnson Nixon''s silent partner, so great was their animosity ([[w.buchanan-greatest-comeback]], 265–266).'
+    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:or, state:ne, ok:note-substance, a:place:oregon, a:place:nebraska, a:place:california, a:place:portland, name:white-theodore-h, name:humphrey-hubert-h]
   - id: cal.1968-05-28.trade
     when: May 28
     date: '1968-05-28'
@@ -7104,9 +7321,9 @@ entries:
     date: '1968-05-28'
     thread: elections-1968-nixon
     also: [czechoslovakia]
-    c: 'Buchanan sends Nixon C. L. Sulzberger''s column that the French May uprising is the distraction for Moscow to "slap down the Czechs": it is hard to see the Soviet empire surviving such a challenge as Czechoslovakia''s.'
-    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger.'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sulzberger-c-l, ok:fields-place, a:place:moscow, a:polity:cs, a:polity:fr]
+    c: 'Buchanan sends Nixon C. L. Sulzberger''s column warning that the May student uprising in Paris is the distraction to cover a Soviet move on the Czechs, with a cover memo: the chaos in France might well induce Moscow to "step in and slap down the Czechs," and it is hard to see how the Soviet empire in Eastern Europe can survive the kind of challenge the Czech revolution throws up to it.'
+    n: '[[w.buchanan-greatest-comeback]], 320. Made public: 2014 ([[w.buchanan-greatest-comeback]], 320). Names: Buchanan, Nixon, Sulzberger. The line is set to the page, Buchanan, 320.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:sulzberger-c-l, ok:fields-place, a:place:paris, a:polity:fr, a:place:moscow]
   - id: cal.1968-05-28.elections-1968-nixon-4
     when: May 28
     date: '1968-05-28'
@@ -7120,6 +7337,32 @@ entries:
         - 'w.ambrose-nixon vol. 2, 155: all'
         - 'via w.ambrose-nixon II, 155 n.48: all'
     tags: [ok:fields-time, name:nixon-richard-m]
+  - id: cal.1968-05-28.king
+    when: May 28
+    date: '1968-05-28'
+    place: washington
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1968-05-27.king-3
+    c: Hoover answers Clark, in a reply drafted in DeLoach's office, expressing "dismay" at the leak and offering no indication of its likely source, though DeLoach had on May 17 noted a Justice official's admission.
+    n: '[[w.sen-church-final-report-book-ii]], 277 & nn.45b-45c. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover to Ramsey Clark, memorandum, May 28, 1968 (cited by [[w.sen-church-final-report-book-ii]], 277 & nn.45b-45c). Names: Hoover, Clark, DeLoach.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Church Committee (1976): DeLoach and Hoover deliberately misled Clark by withholding their knowledge of the source of the leak ([[w.sen-church-final-report-book-ii]], 277).'
+    tags: [name:hoover-j-edgar, name:clark-ramsey, name:deloach-cartha]
+  - id: cal.1968-05-28.elections-1968-12
+    when: By May 28
+    date: '1968-05-28'
+    place: oregon
+    thread: elections-1968
+    also: [robert-kennedy-campaign]
+    follows:
+      - cal.1968-05-28.elections-1968-2
+    c: McCarthy has told Oregonians that Kennedy's supporters are "among the less intelligent and less educated people in America"; it goes down well in Oregon but elsewhere in the country is seen as a callous reference to Negroes and poor whites.
+    n: '[[w.black-richard-m-nixon]], 525. Names: McCarthy, Robert Kennedy. Check: the day.'
+    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, a:place:oregon]
   - id: cal.1968-05-29.consumers
     when: May 29
     date: '1968-05-29'
@@ -7475,8 +7718,14 @@ entries:
     thread: france
     also: [communist-parties-abroad]
     c: Paris, the CGT, with the Communist Party's support, marches several hundred thousand against the government, without incident; similar demonstrations in the large provincial towns.
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.46; May 30, 1968, headnote; September 9, 1968, press conference. Route: Bastille to Saint-Lazare by note 46; the May 30 headnote gives Nation to République for a unions'' march "the same day". [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 29, 1968 (the union demonstrations). Check: the route. Several hundred thousand: de Gaulle, Sept. 9.'
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.46; May 30, 1968, headnote; September 9, 1968, press conference. Route: Bastille to Saint-Lazare by note 46; the May 30 headnote gives Nation to République for a unions'' march "the same day". [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 29, 1968 (the union demonstrations); [[w.black-richard-m-nixon]], 529 (the march demanding de Gaulle go). Check: the route. Several hundred thousand: de Gaulle, Sept. 9. Check: Black, 529, dates the march of half a million up the Champs-Élysées against de Gaulle to May 30.'
     tags: [a:place:paris]
+    variants:
+      - field: date
+        value: '1968-05-30'
+        witness: w.black-richard-m-nixon
+        reads: the previous anti-Gaullist parade of earlier in the day
+        at: '530'
   - id: cal.1968-05-29.france-3
     when: May 29
     date: '1968-05-29'
@@ -7484,13 +7733,14 @@ entries:
       - baden-baden
       - colombey-les-deux-eglises
     thread: france
-    c: De Gaulle leaves Paris, goes to Baden, headquarters of the French army in Germany, to talk with its command, then to Colombey-les-Deux-Églises.{1} He had called off the day's Council of Ministers; he goes by helicopter by way of Saint-Dizier and, over a quick lunch, Massu confirms his determination and fidelity.{2}
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; May 30, 1968, headnote. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 29, 1968, and the year''s introduction (Baden and Colombey). Names: de Gaulle, Massu.'
+    c: De Gaulle leaves Paris, goes to Baden, headquarters of the French army in Germany, to talk with its command, then to Colombey-les-Deux-Églises.{1} He had called off the day's Council of Ministers; he goes by helicopter by way of Saint-Dizier and, over a quick lunch, Massu confirms his determination and fidelity.{2} He goes after being told the loyalty of the Paris police is doubtful.{3}
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; May 30, 1968, headnote. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 29, 1968, and the year''s introduction (Baden and Colombey); [[w.black-richard-m-nixon]], 529, 528–29 (529: the army in Germany; 528–29: He goes after being told the …). Names: de Gaulle, Massu.'
     src:
-      c: 2d95fb06
+      c: ec22a54d
       rows:
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 29, 1968, and the year''s introduction: 1, 2'
+        - 'w.black-richard-m-nixon 529, 528–29: 3'
     tags: [name:de-gaulle-charles, name:jacques-massu, a:place:paris, a:polity:de, a:place:colombey-les-deux-eglises]
   - id: cal.1968-05-29.czechoslovakia
     when: May 29–June 1
@@ -7524,14 +7774,19 @@ entries:
     when: May 30
     date: '1968-05-30'
     thread: france
-    c: 'De Gaulle will not resign; the Assembly dissolved, elections June 23 and 30.{1} On the radio he keeps Pompidou, puts off the referendum, warns that he may take other constitutional ways if force continues, calls for civic action to help the government and prefects, and says the country is threatened with a totalitarian communist dictatorship: the Republic will not abdicate.{2}'
-    n: 'FRUS 1964–68, XII, doc. [80](https://history.state.gov/historicaldocuments/frus1964-68v12/d80). [[w.gaulle-discours-et-messages-5]], May 30, 1968, radio and television allocution; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 30, 1968 (the radio address). See [[cal.1968-05-22.europe-and-the-alliance]]. Names: de Gaulle.'
+    c: 'De Gaulle will not resign; the Assembly dissolved, elections June 23 and 30.{1} On the radio he keeps Pompidou, puts off the referendum, warns that he may take other constitutional ways if force continues, calls for civic action to help the government and prefects, and says the country is threatened with a totalitarian communist dictatorship: the Republic will not abdicate.{2} He says he has a mandate from the people and will not retire; legislative elections will go on the constitutional timetable unless the French are gagged by the "intimidation, intoxication, and tyranny" of a totalitarian party.{3}'
+    n: 'FRUS 1964–68, XII, doc. [80](https://history.state.gov/historicaldocuments/frus1964-68v12/d80). [[w.gaulle-discours-et-messages-5]], May 30, 1968, radio and television allocution; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 30, 1968 (the radio address); [[w.black-richard-m-nixon]], 529–30. See [[cal.1968-05-22.europe-and-the-alliance]]. Names: de Gaulle.'
     src:
-      c: b90da2a9
+      c: 172f854f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d80: 1'
         - 'w.gaulle-discours-et-messages-5 May 30, 1968, radio and television allocution: 1, 2'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 30, 1968: ?'
+        - 'w.black-richard-m-nixon 529–30: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): one of the great speeches of the time and of French history, scarcely longer than the Gettysburg address and less conciliatory, showing that enlightened democratic authority could assert itself where Metternich and Louis XVI had failed. ([[w.black-richard-m-nixon]], 529–530).'
     tags: [name:de-gaulle-charles]
   - id: cal.1968-05-30.elections-1968
     when: May 30
@@ -7750,8 +8005,19 @@ entries:
     thread: france
     follows:
       - cal.1968-05-30.europe-and-the-alliance-france
-    c: 'Paris, May 30: an immense demonstration on the Concorde and Champs-Élysées backs de Gaulle.'
-    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, interview and headnote; 1968 n.47; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 30, 1968 (the Champs-Élysées demonstration). The order: after [[cal.1968-05-30.europe-and-the-alliance-france]], de Gaulle''s account of the demonstration as the answer to his address ([[w.gaulle-discours-et-messages-5]], June 7, 1968, interview). Names: de Gaulle.'
+    c: 'Paris, May 30: an immense demonstration on the Concorde and Champs-Élysées backs de Gaulle.{1} The movement collapses: workers go back to work and students and faculty to the universities, the army not needed.{2} It has been widely believed that de Gaulle would resign; after the broadcast some 750,000 march up the Champs-Élysées for him.{3}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, interview and headnote; 1968 n.47; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 30, 1968 (the Champs-Élysées demonstration); [[w.black-richard-m-nixon]], 529–30. The order: after [[cal.1968-05-30.europe-and-the-alliance-france]], de Gaulle''s account of the demonstration as the answer to his address ([[w.gaulle-discours-et-messages-5]], June 7, 1968, interview). Names: de Gaulle.'
+    src:
+      c: e5d8c2f6
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 7, 1968, interview and headnote: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 30, 1968: ?'
+        - 'w.black-richard-m-nixon 530: 2'
+        - 'w.black-richard-m-nixon 529–30: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): many of those who marched for de Gaulle doubtless came from the anti-Gaullist parade before ([[w.black-richard-m-nixon]], 530).'
     tags: [name:de-gaulle-charles, a:place:paris]
   - id: cal.1968-05-30.czechoslovakia
     when: May 30
@@ -7768,6 +8034,16 @@ entries:
     c: 'Brezhnev keeps to bed at his dacha "Zarechye" on the doctors'' advice; two packets of documents go to him; he calls his reception room twice; speaks by telephone with Suslov, Podgorny, Kosygin, Kulakov, Chervonenko (Prague) and others; telephoned him: Shcherbitsky (Uzhhorod), Kunayev (Alma-Ata), Polyansky, Abrasimov, B. V. Popov, Yunak, M. V. Nesterov and others, of which he is told.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 261 (May 30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 261 (2016). Names: Brezhnev, Suslov, Podgorny, Kosygin, Kulakov, Chervonenko, Shcherbitsky, Kunayev, Polyansky, Abrasimov, B. V. Popov, Yunak, Nesterov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:suslov-mikhail-a, name:podgorny-nikolai-v, name:kosygin-aleksei, name:kulakov, name:chervonenko-stepan-v, name:v-v-shcherbitsky, name:kunaev, name:polyansky-dmitri-s, name:abrasimov-pyotr-a, name:b-v-popov, name:i-kh-yunak, name:m-v-nesterov, vis:only:ussr, ok:fields-place, a:place:zarechye, a:place:prague, a:place:alma-ata]
+  - id: cal.1968-05-30.france-3
+    when: May 30
+    date: '1968-05-30'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-05-30.europe-and-the-alliance-france
+    c: 'Paris. De Gaulle''s broadcast runs under five minutes; state television, its technicians on strike, shows only a still picture of him. The BBC World Service begins its news that day: "Day by day, the proud facade of Gaullism can be seen, crumbling into dust."'
+    n: '[[w.black-richard-m-nixon]], 529. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles, a:place:paris]
   - id: cal.1968-05-31.elections-1968
     when: May 31–June 1
     date: '1968-05-31'
@@ -7775,7 +8051,7 @@ entries:
     thread: elections-1968-nixon
     also: [republican-party]
     c: 'Atlanta, the Southern Republican State chairmen: two days with Nixon, singly and in groups.{1} Thurmond, after months of talks with Nixon on defense and textile imports, pledges his support, by Nixon''s account;{2} Nixon to seek voluntary limits on Japan''s textile exports before tariffs.{3} Flying to Key Biscayne on May 29 and to Atlanta on May 31, Nixon spends the day with Tower, Thurmond and others against a Southern surge for Reagan; he would slow the pace of integration, resist forced busing, not make the South a whipping boy, use tariffs to protect South Carolina''s textile mills and back a strong defense.{4}'
-    n: '[[w.nixon-rn]], 304–5; [[w.cq-weekly-report]], June 7, 1968, 1382 (the meeting, May 31); [[w.chester-american-melodrama]], 446–47 (the meeting of May 31 at the Marriott, three hours; Thurmond flown in for another, June 1, won by Nixon''s promise of an antiballistic missile system); [[w.white-making-of-the-president-1969]], 137–38 (O''Donnell presiding; "all deliberate speed" to be reinterpreted, strict construction, busing; consultation on patronage); [[w.witcover-resurrection-of-richard-nixon]], 310–12 (Atlanta; Thurmond''s support, "after months of talks," in the background; the Atlanta meeting; Thurmond on June 1); [[w.ambrose-nixon]], vol. 2, 155. Check: White dates the meeting June 1. Names: Nixon, Thurmond.'
+    n: '[[w.nixon-rn]], 304–5; [[w.cq-weekly-report]], June 7, 1968, 1382 (the meeting, May 31); [[w.chester-american-melodrama]], 446–47 (the meeting of May 31 at the Marriott, three hours; Thurmond flown in for another, June 1, won by Nixon''s promise of an antiballistic missile system); [[w.white-making-of-the-president-1969]], 137–38 (O''Donnell presiding; "all deliberate speed" to be reinterpreted, strict construction, busing; consultation on patronage); [[w.witcover-resurrection-of-richard-nixon]], 310–12 (Atlanta; Thurmond''s support, "after months of talks," in the background; the Atlanta meeting; Thurmond on June 1); [[w.ambrose-nixon]], vol. 2, 155. [[w.black-richard-m-nixon]], 526 (Atlanta; desegregation, tariffs, defense). Check: White dates the meeting June 1. Names: Nixon, Thurmond.'
     src:
       c: 2553b036
       rows:
@@ -7786,7 +8062,19 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 310–12: ?'
         - 'w.ambrose-nixon vol. 2, 155: 1, 2, 3, 4'
         - 'via w.ambrose-nixon II, 156 n.50: 1, 2, 4'
+        - 'w.black-richard-m-nixon 526: ?'
     tags: [name:nixon-richard-m, name:thurmond-strom, a:place:atlanta, a:polity:jp, a:place:key-biscayne, a:place:south-carolina]
+  - id: cal.1968-05-31.elections-1968-nixon
+    when: May 31–June 1
+    date: '1968-05-31'
+    place: atlanta
+    thread: elections-1968-nixon
+    also: [republican-party]
+    follows:
+      - cal.1968-05-31.elections-1968
+    c: Tower and Thurmond promise to resist the Reagan forces.
+    n: '[[w.black-richard-m-nixon]], 526. Names: Tower, Thurmond, Reagan.'
+    tags: [name:thurmond-strom, name:reagan-ronald, name:tower-john-g]
   - id: cal.1968-05.elections-1968
     when: May
     date: 1968-05
@@ -8191,16 +8479,19 @@ entries:
     date: 1968-05
     thread: intelligence
     also: [war-opposition]
-    c: 'The FBI''s Counterintelligence Program against the New Left: to "expose, disrupt, and otherwise neutralize" it and its allies.{1} The Bureau counts 290 separate actions between the start in mid-1968 and the end in April 1971, some 40 percent to keep activists from speaking, teaching, writing or publishing.{2}'
-    n: '[[w.debenedetti-american-ordeal]], 225; [[w.churchill-cointelpro-papers]], 229; [[w.churchill-cointelpro-papers]], 176, 373 n.74 (the May 9 memorandum); [[w.churchill-cointelpro-papers]], 176; [[w.sen-church-final-report-book-iii]], 23. Check: the day. Check: the day; the proposing memorandum is dated May 9, 1968 (446 n.76), and the launch may be later. Check: the Church Committee''s report (bk. III, 23) gives Oct. 28, 1968, as the day the program started. To check: C. D. Brennan to W. C. Sullivan, May 9, 1968, Socialist Workers Party National Security Studies records, CNSS (cited by [[w.debenedetti-american-ordeal]], 446 n.76).'
+    c: 'The FBI''s Counterintelligence Program against the New Left: to "expose, disrupt, and otherwise neutralize" it and its allies.{1} The Bureau counts 290 separate actions between the start in mid-1968 and the end in April 1971, some 40 percent to keep activists from speaking, teaching, writing or publishing.{2} A supervisor later tells the Committee (Oct. 28, 1975) that "legitimate" and nonviolent antiwar groups are targeted as "lending aid and comfort" to more disruptive ones; headquarters goes on to approve 291 actions against the New Left in 1968–71.{3}'
+    n: '[[w.debenedetti-american-ordeal]], 225; [[w.churchill-cointelpro-papers]], 229; [[w.churchill-cointelpro-papers]], 176, 373 n.74 (the May 9 memorandum); [[w.churchill-cointelpro-papers]], 176; [[w.sen-church-final-report-book-iii]], 23; [[w.sen-church-final-report-book-ii]], 88–89; [[w.sen-church-final-report-book-ii]], 215; [[w.sen-church-final-report-book-ii]], 213 & n.11. Check: the day. Check: the day; the proposing memorandum is dated May 9, 1968 (446 n.76), and the launch may be later. Check: the Church Committee''s report (bk. III, 23) gives Oct. 28, 1968, as the day the program started. To check: C. D. Brennan to W. C. Sullivan, May 9, 1968, Socialist Workers Party National Security Studies records, CNSS (cited by [[w.debenedetti-american-ordeal]], 446 n.76).'
     src:
-      c: 4405b027
+      c: fc143481
       rows:
         - 'w.debenedetti-american-ordeal 225: 1'
         - 'w.churchill-cointelpro-papers 229: 2'
         - 'w.churchill-cointelpro-papers 176, 373 n.74: ?'
         - 'w.churchill-cointelpro-papers 176: 1, 2'
         - 'w.sen-church-final-report-book-iii 23: 1, 2'
+        - 'w.sen-church-final-report-book-ii 88–89: 3'
+        - 'w.sen-church-final-report-book-ii 215: 1, 2, 3'
+        - 'w.sen-church-final-report-book-ii 213 & n.11: 1, 2, 3'
     gloss:
       title: Commentary
       text:
@@ -8362,13 +8653,14 @@ entries:
     date: 1968-05
     thread: elections-1968-republican-nomination
     also: [china]
-    c: Rockefeller speaks of "building bridges" to Communist China.
-    n: '[[w.smith-on-his-own-terms]], 530. Check: the day and the place. Names: Rockefeller.'
+    c: 'Rockefeller speaks of "building bridges" to Communist China.{1} Rockefeller opens the campaign on May 1 with a speech to a Philadelphia foreign-affairs group; Kissinger writes its Vietnam section: hand the war to the South Vietnamese, explore relations with China and take a triangular approach to China and the Soviet Union.{2}'
+    n: '[[w.smith-on-his-own-terms]], 530; [[w.black-richard-m-nixon]], 547. Check: the day and the place. Names: Rockefeller, Kissinger.'
     src:
-      c: 885573f9
+      c: 3f3675b1
       rows:
-        - 'w.smith-on-his-own-terms 530: all'
-    tags: [name:rockefeller-nelson, a:polity:prc]
+        - 'w.smith-on-his-own-terms 530: 1'
+        - 'w.black-richard-m-nixon 547: 2'
+    tags: [name:rockefeller-nelson, name:kissinger-henry-a, a:polity:prc, a:place:philadelphia, a:polity:ussr]
   - id: cal.1968-05.elections-1968-republican-nomination-3
     when: May
     date: 1968-05
@@ -8846,13 +9138,14 @@ entries:
     thread: elections-1968-nixon
     also: [crime-and-hijacking-guns]
     c: 'Oregon. Nixon''s half-hour film *Nixon Now*, about $100,000, runs on nationwide television; then a statewide ninety-minute telethon, drawing an estimated 31,000 calls, Julie and Tricia among those taking calls, Bud Wilkinson sorting them. Nixon notes Billy Graham drawing bigger crowds in a Portland ball park than any candidate; favors gun control State by State, relying on Senator Hruska; the way to control gun sales is to stop crime.{1} *Nixon Now* draws on the four earlier primary campaigns and the citizen panels.{2} On guns at the telethon also: enforce State laws; federal law need only require a mail-order buyer''s affidavit of compliance.{3}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 296, 299–300; [[w.buchanan-greatest-comeback]], 267; [[w.ambrose-nixon]], vol. 2, 155. Check: Ambrose, vol. 2, 155, has two hours of network time the night before the vote, showing the panels and answering questions from the nation, Wilkinson marveling openly at the answers. Names: Nixon, Wilkinson, Graham, Hruska, Julie Nixon Eisenhower, Tricia Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 296, 299–300; [[w.buchanan-greatest-comeback]], 267; [[w.ambrose-nixon]], vol. 2, 155. [[w.black-richard-m-nixon]], 525 (the telethon, Wilkinson sorting, Julie and Tricia). Check: Ambrose, vol. 2, 155, has two hours of network time the night before the vote, showing the panels and answering questions from the nation, Wilkinson marveling openly at the answers. Check: Black, 525, gives the telethon two hours, on the night before the primary (May 27). Names: Nixon, Wilkinson, Graham, Hruska, Julie Nixon Eisenhower, Tricia Nixon.'
     src:
       c: bc9fda84
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 296, 299–300: 1, 2'
         - 'w.buchanan-greatest-comeback 267: 3'
         - 'w.ambrose-nixon vol. 2, 155: 1, 2, 3'
+        - 'w.black-richard-m-nixon 525: ?'
     tags: [name:nixon-richard-m, name:wilkinson-charles-b, name:graham-billy, name:hruska-roman-l, name:eisenhower-julie-nixon, name:tricia-nixon, ok:name-untagged, a:place:oregon, a:place:portland]
   - id: cal.1968-05.elections-1968-republican-nomination-6
     when: May
@@ -8940,12 +9233,12 @@ entries:
     date: 1968-05
     thread: elections-1968-nixon
     also: [china]
-    c: 'At Nixon''s asking Buchanan runs down a Rockefeller remark on China, which Anderson finds, and writes that Rockefeller "does not say recognition—just fudges around": "we gain nothing and we prove nothing by aiding or encouraging the self-isolation of so great a people... in a subtle triangle with Communist China and the Soviet Union, we can ultimately improve our relations with each."'
+    c: 'At Nixon''s asking Buchanan runs down a Rockefeller remark on China, which Anderson finds, and writes that Rockefeller "does not say recognition—just fudges around": "we gain nothing and we prove nothing by aiding or encouraging the self-isolation of so great a people... in a subtle triangle with Communist China and the Soviet Union, we can ultimately improve our relations with each."{1} By Buchanan, Nixon and Rockefeller are thinking "the same politically incorrect thoughts" about China.{2}'
     n: '[[w.buchanan-greatest-comeback]], 137. Made public: 2014 ([[w.buchanan-greatest-comeback]], 137). Names: Nixon, Buchanan, Anderson, Rockefeller.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): "Richard Nixon and his old antagonist were thinking the same politically incorrect thoughts about Mao''s China." ([[w.buchanan-greatest-comeback]], 137).'
+    src:
+      c: 9229e936
+      rows:
+        - 'w.buchanan-greatest-comeback 137: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:anderson-martin, name:rockefeller-nelson, a:polity:prc, a:polity:ussr]
   - id: cal.1968-05.latin-america
     when: May
@@ -8974,19 +9267,21 @@ entries:
     date: 1968-05
     thread: press
     also: [elections-1968-nixon]
-    c: 'Ward Just in the *Washington Post*: the new Nixon has a sense of humor, detachment, "a new political style and, lo, there is a new man."'
-    n: '[[w.buchanan-greatest-comeback]], 195. Names: Just, Nixon.'
+    c: 'Ward Just in the *Washington Post*: "The new Nixon is a Nixon with a sense of humor, an attitude of detachment ... a new political style and, lo, there is a new man."'
+    n: '[[w.buchanan-greatest-comeback]], 195. Names: Just, Nixon. Check: the day, in the *Washington Post*, May 1968. The line is set to the page, Buchanan, 195.'
     tags: [name:just-ward, name:nixon-richard-m]
   - id: cal.1968-05.elections-1968-republican-nomination-7
-    when: May, late
+    when: May, after the 26th
     date: 1968-05
-    at: before 1968-05-21
+    at: after 1968-05-26
     thread: elections-1968-republican-nomination
     also: [elections-1968-nixon]
-    c: 'Hillings to Nixon and Mitchell, from a Reagan staff member: Reagan was upset that Rockefeller got him out of bed in New Orleans took unfair advantage, and "did not want to talk with Rockefeller"; Nancy Reagan utterly opposed to a Vice Presidential nomination; Reagan calls the office a great waste, showing clippings on Humphrey''s promised "influential role" turned out false.{1}'
-    n: '[[w.buchanan-greatest-comeback]], 236. Names: Hillings, Nixon, Mitchell, Reagan, Rockefeller, Nancy Reagan, Humphrey. Hillings'' memo speaks of New Orleans "last week." Check: the day.'
+    follows:
+      - cal.1968-05-20.elections-1968
+    c: 'Hillings tells Nixon and Mitchell, from a member of Reagan''s staff: Reagan is upset that Rockefeller got him out of bed in New Orleans, "did not want to talk with Rockefeller" and feels Rockefeller took unfair advantage; Nancy Reagan is utterly opposed to the Governor''s taking the Vice Presidential nomination; Reagan calls the office a great waste and shows clippings that Humphrey''s promised "influential role" had "turned out to be false."{1}'
+    n: '[[w.buchanan-greatest-comeback]], 236. The order: after [[cal.1968-05-20.elections-1968]], [[w.buchanan-greatest-comeback]], 236. Names: Hillings, Nixon, Mitchell, Reagan, Rockefeller, Nancy Reagan, Humphrey. Hillings'' memo speaks of New Orleans "last week." Check: the day. The line is set to the page, Buchanan, 236.'
     src:
-      c: 0f8c13f0
+      c: 65fabad1
       rows:
         - 'w.buchanan-greatest-comeback 236: 1'
     gloss:
@@ -9008,8 +9303,13 @@ entries:
     place: oregon
     thread: opinion
     also: [students, elections-1968-nixon]
-    c: 'An Oregon poll on campus protests: handled too harshly 2 percent, too easily 80; of students who seriously disrupt, use violence or invade buildings, forgive 2 percent, expel 37, the rest to disciplinary committees. On the riots after King''s death, seven in ten see legitimate grievances; a plurality want police to put them down decisively; Republicans two to one call restraint on force a mistake.'
-    n: '[[w.buchanan-greatest-comeback]], 256–57. Names: King. Check: the pollster and days.'
+    c: 'An Oregon poll on campus protests: handled too harshly 2 percent, too easily 80; of students who seriously disrupt, use violence or invade buildings, forgive 2 percent, expel 37, the rest to disciplinary committees. On the riots after King''s death, seven in ten see legitimate grievances; a plurality want police to put them down decisively; Republicans two to one call restraint on force a mistake.{1} A plurality of Democrats and independents agree that the restraint was a mistake.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 256–57; [[w.buchanan-greatest-comeback]], 257. Names: King. Check: the pollster and days.'
+    src:
+      c: 001bbc7a
+      rows:
+        - 'w.buchanan-greatest-comeback 256–57: 1'
+        - 'w.buchanan-greatest-comeback 257: 2'
     tags: [name:king-martin-luther-jr, a:place:oregon]
   - id: cal.1968-05.elections-1968-nixon-9
     when: May, early
@@ -9030,17 +9330,21 @@ entries:
     at: before 1968-05-01
     thread: students
     also: [elections-1968-nixon]
+    follows:
+      - cal.1968-04-30.students-columbia
     c: 'Nixon, a statement drafted by Buchanan on Columbia: the occupation a "national tragedy and a national disgrace," "the first major skirmish in a revolutionary struggle to seize the universities"; a university is where reason reigns and dissent is safeguarded; force and coercion are alien, and those who use them have no place. Some staffers think it far too strident.'
-    n: '[[w.buchanan-greatest-comeback]], 255–56. Names: Nixon, Buchanan. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 255–56. The order: after [[cal.1968-04-30.students-columbia]], [[w.buchanan-greatest-comeback]], 255. Names: Nixon, Buchanan. Check: the day.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place, a:place:columbia]
   - id: cal.1968-05.students-2
-    when: May, late
+    when: May, by the end
     date: 1968-05
-    at: before 1968-05-21
+    at: before 1968-05-31
     thread: students
     also: [elections-1968-republican-nomination]
+    follows:
+      - cal.1968-05.students
     c: Rockefeller calls Nixon's attack on the Columbia radicals "unjust" and praises their "spirit of protest."
-    n: '[[w.buchanan-greatest-comeback]], 257. Names: Rockefeller, Nixon. Buchanan gives "by the end of May." Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 257. The order: after [[cal.1968-05.students]], [[w.buchanan-greatest-comeback]], 257. Names: Rockefeller, Nixon. Buchanan gives "by the end of May." Check: the day.'
     gloss:
       title: Commentary
       text:
@@ -9052,23 +9356,26 @@ entries:
     place: carson-city
     thread: elections-1968-nixon
     also: [press, elections-1968-republican-nomination]
-    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Nixon meant 1960; Rockefeller attacks him for arrogantly claiming the nomination locked up: the race "remains wide open."'
-    n: '[[w.buchanan-greatest-comeback]], 257–58. Names: Laxalt, Clarity, Nixon, Rockefeller. Check: the day.'
-    gloss:
-      title: Commentary
-      text:
-        - 'Buchanan (2014): Nixon meant the 1960 nomination, and every reporter took it so ([[w.buchanan-greatest-comeback]], 258).'
-    tags: [name:laxalt-paul, name:james-clarity, name:nixon-richard-m, name:rockefeller-nelson]
+    c: 'Carson City. After a news conference with Governor Laxalt, James Clarity of the *New York Times* quotes Nixon: "I''ve already won the nomination, now I want to win the election." Rockefeller attacks Nixon for claiming the nomination: whatever Nixon may claim, the race "remains wide open."{1} By Buchanan, Nixon meant the 1960 nomination, and every reporter takes it so.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 257–58; [[w.buchanan-greatest-comeback]], 258. Names: Laxalt, Clarity, Nixon, Rockefeller, Buchanan. Check: the day. The line is set to the page, Buchanan, 257–58.'
+    src:
+      c: cca9fd1f
+      rows:
+        - 'w.buchanan-greatest-comeback 257–58: 1'
+        - 'w.buchanan-greatest-comeback 258: 2'
+    tags: [name:laxalt-paul, name:james-clarity, name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j]
   - id: cal.1968-05.press-and-broadcasting-4
     when: May
     date: 1968-05
     place: oregon
     thread: press
     also: [elections-1968-nixon]
-    c: 'Eastern Oregon, midnight, the flight out after a day of campaigning: Nixon orders Buchanan to throw Clarity off the plane; Clarity, contrite, and Ellsworth, under the same order, agree that in South Dakota Clarity will ask and Nixon correct the record. Nixon then takes off, and at the South Dakota availability holds Clarity''s head "under water."{1} Clarity admits he "blew it."{2}'
-    n: '[[w.buchanan-greatest-comeback]], 258–59. Names: Nixon, Buchanan, Clarity, Ellsworth. Check: the day.'
+    follows:
+      - cal.1968-05.elections-1968-nixon-10
+    c: Eastern Oregon, the midnight flight out. Nixon orders Buchanan to throw Clarity off the plane. Clarity is contrite, admitting he "had blown it"; he agrees with Buchanan and Ellsworth, under the same order, to state at the South Dakota press availability what he had written and let Nixon correct it, and Nixon takes off.{1} There Nixon is far from magnanimous and lets the press know what a blunder Clarity made.{2}
+    n: '[[w.buchanan-greatest-comeback]], 258–59. The order: after [[cal.1968-05.elections-1968-nixon-10]], [[w.buchanan-greatest-comeback]], 258. Names: Nixon, Buchanan, Clarity, Ellsworth. Check: the day. The line is set to the page, Buchanan, 258–59.'
     src:
-      c: 60b01003
+      c: e7214ac7
       rows:
         - 'w.buchanan-greatest-comeback 258–59: 1, 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:james-clarity, name:ellsworth-robert, ok:fields-time, a:place:oregon, a:place:south-dakota]
@@ -9077,8 +9384,10 @@ entries:
     date: 1968-05
     place: south-dakota
     thread: press
+    follows:
+      - cal.1968-05.press-and-broadcasting-4
     c: 'South Dakota, late afternoon: Clarity plays bridge in the bar with Jayne Brumley, Don Irwin and Ward Just; while he is away they stack the deck so that he is dealt the perfect hand; he throws it down. Nixon and a few aides take the Lear to Key Biscayne; Clarity flies on to New York.'
-    n: '[[w.buchanan-greatest-comeback]], 259–60. Names: Irwin, Clarity, Brumley, Irwin, Just, Nixon. Check: the day.'
+    n: '[[w.buchanan-greatest-comeback]], 259–60. The order: after [[cal.1968-05.press-and-broadcasting-4]], [[w.buchanan-greatest-comeback]], 259. Names: Clarity, Brumley, Irwin, Just, Nixon. Check: the day.'
     tags: [name:james-clarity, name:jayne-brumley, name:irwin-donald-j, name:just-ward, name:nixon-richard-m, ok:fields-time, name:don-irwin, a:place:south-dakota, a:place:key-biscayne, a:place:new-york-city]
   - id: cal.1968-05.elections-1968-nixon-11
     when: May
@@ -9088,9 +9397,9 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 261. Names: Nixon, Buchanan, Rockefeller. Check: the day; Buchanan says "once."'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:rockefeller-nelson]
   - id: cal.1968-05.elections-1968-republican-nomination-9
-    when: May, late
+    when: May, about the 23rd
     date: 1968-05
-    at: before 1968-05-21
+    at: after 1968-05-21
     thread: elections-1968-republican-nomination
     c: Rockefeller calls Nixon a "carpetbagger" who "seems able to change his rhetoric as fast as he once changed his residence."
     n: '[[w.buchanan-greatest-comeback]], 267. Check: the second reader takes the "him" whom Rockefeller called a "carpetbagger" to be Robert Kennedy (267). Names: Rockefeller, Nixon. Buchanan gives two weeks before Robert Kennedy''s death. Check: the day.'
@@ -9109,24 +9418,20 @@ entries:
     place: washington
     thread: king-poor-peoples
     also: [press]
-    c: 'Washington: press reports of Resurrection City largely negative; Abernathy said to stay at a posh downtown hotel; girls camping out allegedly assaulted in their tents. Buchanan''s shuttle pilot tilts over the camp and many passengers laugh.'
-    n: '[[w.buchanan-greatest-comeback]], 273. Names: Abernathy, Buchanan. Buchanan''s account. Check: the days.'
-    tags: [name:abernathy-ralph-david, name:buchanan-patrick-j, a:place:washington]
-  - id: cal.1968-05.elections-1968-republican-nomination-10
-    when: May
-    date: 1968-05
-    thread: elections-1968-republican-nomination
-    also: [elections-1968-nixon]
-    c: 'Nixon, a policy of not challenging favorite sons, Romney in Michigan, Rockefeller in New York, Rhodes in Ohio, Reagan in California: the campaign seeks enough first-ballot delegates without alienating or humiliating any rival.'
-    n: '[[w.buchanan-greatest-comeback]], 258. Names: Nixon, Romney, Rockefeller, Rhodes, Reagan. Buchanan states it of the Oregon stretch. Check: the date of the policy.'
-    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:rhodes-james-a, name:reagan-ronald, ok:fields-place, a:place:michigan, a:place:new-york-city, a:place:ohio, a:place:california]
+    c: 'On a shuttle from New York to Washington, the pilot tilts the plane coming down the Potomac so that all can see Resurrection City. Many of the passengers break out laughing, Buchanan writes.{1} The press reports are largely negative: Abernathy is said to be staying at a posh downtown hotel while conditions in the camp deteriorate, and girls camping out are allegedly assaulted in their tents.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 273. Names: Buchanan, Abernathy. Buchanan''s account. Check: the days. The line is set to the page, Buchanan, 273.'
+    src:
+      c: 37e2133e
+      rows:
+        - 'w.buchanan-greatest-comeback 273: 1, 2'
+    tags: [name:buchanan-patrick-j, a:place:new-york-city, a:place:washington, name:abernathy-ralph-david]
   - id: cal.1968-05.elections-1968-nixon-12
     when: May, early
     date: 1968-05
     at: before 1968-05-01
     thread: elections-1968-nixon
-    c: 'A staff mutiny: Glenn Olds, brought in by Garment, asserts authority over research and writing, talks of "doubling and tripling" it and of Cabinet posts; four staffers to Buchanan, and Buchanan to Nixon: they would walk. They want Greenspan as director. Nixon to Mitchell: Olds to personnel projects, Garment out of research. Greenspan takes domestic policy research.'
-    n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Buchanan, Nixon, Greenspan, Mitchell, Garment.'
+    c: 'Glenn Olds, brought in by Garment, asserts authority over research and writing and talks of "doubling and tripling" the staff and of Cabinet posts. Four staffers come to Buchanan, who tells Nixon they will walk if Olds is put in charge; they want Greenspan as director. Nixon writes to Mitchell: Olds to personnel projects, Garment out of research. Greenspan takes domestic policy research.'
+    n: '[[w.buchanan-greatest-comeback]], 251–52. Names: Olds, Buchanan, Nixon, Greenspan, Mitchell, Garment. The line is set to the page, Buchanan, 251–52.'
     tags: [name:glenn-olds, name:buchanan-patrick-j, name:nixon-richard-m, name:greenspan-alan, name:mitchell-john-n, name:garment-leonard, ok:fields-place]
   - id: cal.1968-05.elections-1968-nixon-13
     when: May
@@ -9149,12 +9454,17 @@ entries:
     at: before 1968-05-11
     thread: elections-1968-nixon
     c: 'Nixon, in a national radio speech Safire wrote, "A New Alignment for American Unity," names an "alliance of ideas" of the Republicans, the New Liberals, the New South, the Black Militant and the Silent Center. Reston calls it a canvas painted by Jackson Pollock; Rockefeller scoffs at merging "new Southern leadership and the new black militants" as "political fantasy." Buchanan, who had not seen it, cannot believe Nixon believes it.{1} On May 16: the "new majority" is "not a grouping of power blocs, but an alliance of ideas", of people "thinking independently", toward decentralization, less federal power, more local control and personal freedom; the "silent center", "who do not demonstrate, who do not picket or protest loudly", joining, has "transformed it from a minority into a majority."{2}'
-    n: '[[w.buchanan-greatest-comeback]], 294; [[w.ambrose-nixon]], vol. 2, 154–55. Names: Nixon, Safire, Reston, Rockefeller, Buchanan.'
+    n: '[[w.buchanan-greatest-comeback]], 294; [[w.ambrose-nixon]], vol. 2, 154–55. [[w.black-richard-m-nixon]], 525 ("the silent center"). Names: Nixon, Safire, Reston, Rockefeller, Buchanan.'
     src:
       c: 95ee48eb
       rows:
         - 'w.buchanan-greatest-comeback 294: 1'
         - 'w.ambrose-nixon vol. 2, 154–55: 1, 2'
+        - 'w.black-richard-m-nixon 525: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Black (2007): by May 16 Nixon had given enough of a hint, at least for a time, of how the war would be ended without attacking Johnson''s efforts ([[w.black-richard-m-nixon]], 525).'
     tags: [name:nixon-richard-m, name:safire-william, name:reston-james, name:rockefeller-nelson, name:buchanan-patrick-j]
   - id: cal.1968-05.elections-1968-nixon-16
     when: May
@@ -9169,9 +9479,9 @@ entries:
     date: 1968-05
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
-    c: In May the conservatives in writing and research begin to argue that Reagan may be the sine qua non; Whalen, Huston, Allen, Bell and Phillips judge the campaign must fight Wallace for Texas, Florida, the upper South and Catholic Democrats.
-    n: '[[w.buchanan-greatest-comeback]], 294–95, 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 294–95, 304). Names: Reagan, Whalen, Huston, Allen, Bell, Phillips, Wallace.'
-    tags: [name:reagan-ronald, name:whalen-richard-j, name:huston-tom-charles, name:allen-richard-v, name:jeffrey-bell, name:phillips-kevin-p, name:wallace-george-c, ok:fields-place, a:place:texas, a:place:florida]
+    c: The conservatives in Nixon's writing and research shops begin to argue that Reagan on the ticket may be the sine qua non of winning.
+    n: '[[w.buchanan-greatest-comeback]], 304. Made public: 2014 ([[w.buchanan-greatest-comeback]], 304). Names: Reagan. The line is set to the page, Buchanan, 294–95.'
+    tags: [name:reagan-ronald, ok:fields-place]
   - id: cal.1968-05.students-3
     when: May, a month after
     date: 1968-05
@@ -9180,7 +9490,7 @@ entries:
     thread: students
     also: [maryland, desegregation-public-places]
     c: 'Maryland State College, Princess Anne, predominantly black: demonstrations break out over a town restaurant''s discrimination against students and soon broaden.'
-    n: '[[w.witcover-white-knight]], 172. Check: the month.'
+    n: '[[w.witcover-white-knight]], 172. Check: the month. Check: the day; the Baltimore Sun, May 1968, on the Princess Anne demonstrations.'
     tags: [ok:name-untagged, a:place:maryland, a:place:princess-anne]
   - id: cal.1968-05.students-4
     when: May
@@ -9190,7 +9500,7 @@ entries:
     also: [maryland]
     follows:
       - cal.1968-05.students-3
-    c: Agnew at once invites students to Annapolis, sends his human relations aide Gilbert Ware, not Bresler, and tells the president; to reporters, "this meeting is at my own initiative," hoping attitudes have not so crystallized as to bar dispassionate talk.
+    c: Agnew at once invites representatives of the student body to Annapolis, sends his human relations aide Gilbert Ware, not Bresler, and telephones the college's president to tell him; to reporters, "this meeting is at my own initiative," hoping attitudes have not so crystallized as to bar dispassionate talk.
     n: '[[w.witcover-white-knight]], 172. Names: Agnew, Ware, Bresler.'
     tags: [name:agnew-spiro-t, name:gilbert-ware, name:charles-bresler]
   - id: cal.1968-05.students-5
@@ -9216,12 +9526,13 @@ entries:
     n: '[[w.witcover-white-knight]], 173. Names: Agnew.'
     tags: [name:agnew-spiro-t, a:place:maryland]
   - id: cal.1968-05.elections-1968-nixon-20
-    when: May
+    when: May, early
     date: 1968-05
+    at: before 1968-05-04
     place: annapolis
     thread: elections-1968-nixon
     also: [maryland]
-    c: 'Agnew: the past month has made "very dramatic changes," and he feels compelled to look very carefully at the candidates'' statements before deciding where to throw his influence.'
+    c: 'Agnew: the past month has made "very dramatic changes"; he senses a change and concern in the electorate that the candidates are answering, and feels compelled to look very carefully at their statements before deciding where to throw his influence.'
     n: '[[w.witcover-white-knight]], 207. Names: Agnew. Check: the day.'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-05.elections-1968-nixon-21
@@ -9231,31 +9542,46 @@ entries:
     place: annapolis
     thread: elections-1968-nixon
     also: [maryland]
+    follows:
+      - cal.1968-05-16.elections-1968-nixon
     c: Agnew, "very flattered," has telephoned Nixon to say so and says he will definitely be Maryland's favorite son; asked to disclaim like Governor Godwin, he calls the Vice-Presidency "a very high office and a great challenge in itself."
     n: '[[w.witcover-white-knight]], 207–08. See [[cal.1968-05-16.elections-1968-nixon]]. Names: Agnew, Nixon, Godwin. Check: the day.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m, name:godwin-mills-e-jr, a:place:maryland]
   - id: cal.1968-05.elections-1968-nixon-18
-    when: May
+    when: May, after the 17th
     date: 1968-05
+    at: after 1968-05-17
     thread: elections-1968-nixon
     also: [maryland]
-    c: 'Agnew speaks for Nixon''s "black capitalism," riots coming "not just by evil conditions but by evil men": "Our solution is not black power, but green power."'
-    n: '[[w.witcover-white-knight]], 208. See [[cal.1968-05-16.elections-1968-nixon]]. Names: Agnew. Check: the day and place.'
+    follows:
+      - cal.1968-05.elections-1968-nixon-21
+    c: 'Agnew makes a speech for "black capitalism," Nixon''s proposal, as the party''s "answer to the despair of the ghetto": the race riots of recent weeks, he says, come "not just by evil conditions but by evil men," and "our solution is not black power, but green power."'
+    n: '[[w.witcover-white-knight]], 208. The order: after [[cal.1968-05.elections-1968-nixon-21]], the order of telling ([[w.witcover-white-knight]], 208). See [[cal.1968-05-16.elections-1968-nixon]]. Names: Agnew. Check: the day and place.'
     tags: [name:agnew-spiro-t]
   - id: cal.1968-05.elections-1968-republican-nomination-11
-    when: May
+    when: May, after mid-month
     date: 1968-05
+    at: after 1968-05-15
     thread: elections-1968-republican-nomination
     also: [maryland]
-    c: Senator Mathias has Kingdon Gould give Maryland Republicans a reception for Rockefeller; Agnew keeps to the back rooms, Rockefeller pleads for forgiveness from the back lawn, Agnew answers in generalities.
-    n: '[[w.witcover-white-knight]], 208–09. Names: Rockefeller, Agnew, Mathias, Gould. Check: the day.'
+    follows:
+      - cal.1968-04.elections-1968-republican-nomination
+    c: Senator Mathias has Kingdon Gould give Maryland Republicans a reception for Rockefeller; Agnew keeps to the back rooms, Rockefeller pleads for forgiveness from the back lawn, Agnew answers in generalities.{1} By one participant, Agnew is found talking to "some little old lady," as ordinarily Agnew "wouldn't be caught dead" doing, though "it was better than talking to Rocky and Mathias."{2}
+    n: '[[w.witcover-white-knight]], 208–09. The order: after [[cal.1968-04.elections-1968-republican-nomination]], the order of telling ([[w.witcover-white-knight]], 208). Names: Rockefeller, Agnew, Mathias, Gould. Check: the day.'
+    src:
+      c: ef57d0e0
+      rows:
+        - 'w.witcover-white-knight 208–09: 1, 2'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t, name:mathias-charles-mcc-jr, name:gould-kingdon-jr, a:place:maryland]
   - id: cal.1968-05.elections-1968-republican-nomination-12
     when: May
     date: 1968-05
+    at: after 1968-05-15
     thread: elections-1968-republican-nomination
+    follows:
+      - cal.1968-05.elections-1968-republican-nomination-11
     c: 'Rockefeller on ABC''s "Issues and Answers": he does not blame Agnew; he was trying to pick the right timing "and I think I did"; in Maryland "we are beginning to re-establish the ties again."'
-    n: '[[w.witcover-white-knight]], 209. Names: Rockefeller, Agnew. Check: the day.'
+    n: '[[w.witcover-white-knight]], 209. The order: after [[cal.1968-05.elections-1968-republican-nomination-11]], the order of telling ([[w.witcover-white-knight]], 209). Names: Rockefeller, Agnew. Check: the day.'
     tags: [name:rockefeller-nelson, name:agnew-spiro-t, a:place:maryland]
   - id: cal.1968-05.desegregation-schools
     when: May
@@ -9285,9 +9611,16 @@ entries:
     when: May–June
     date: 1968-05
     thread: maryland
+    also: [open-housing]
     c: 'At the time of the Poor People''s March Agnew rejects the talk of a shift: "I have never felt more liberal"; he now favors unqualified open housing, the public interest transcending property rights: "there must be a lack of emphasis on race."'
     n: '[[w.witcover-white-knight]], 175. Names: Agnew.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Agnew, interviewed as Vice-President, on the only change of position he acknowledges: he had not seen how open housing across the board could square with an owner''s right to sell to whom he wished, however bigoted or arbitrary the reason, so confined it to builders and developers, whose only motive is profit; people coming into a new development together also had a better chance of integrating it. As governor he saw that a developer would not get financing to build an integrated community unless all were open, and concluded, on moral grounds though he could not justify it legally, that the barriers had to come down; he said at the time that it was a change, after much agonizing ([[w.witcover-white-knight]], 175–176).'
+        - In the same interview Agnew calls it "a change in degree", says he has changed no other position since he was county executive, and that compared with Mahoney he looks very different, compared with someone further left, like George McGovern, something else ([[w.witcover-white-knight]], 176–177).
     tags: [name:agnew-spiro-t]
+    aliases: [cal.1969.maryland-2]
   - id: cal.1968.maryland-8
     when: May–June
     date: 1968-05
@@ -9296,3 +9629,41 @@ entries:
     c: 'Agnew at the same press conference: the biggest race questions come from militants creating an unhealthy black racism; the aim is to judge a man as an individual, "Not black racism or white racism."'
     n: '[[w.witcover-white-knight]], 177. Names: Agnew.'
     tags: [name:agnew-spiro-t]
+  - id: cal.1968.maryland-6
+    when: May–June
+    date: 1968-05
+    at: after 1968-05-13
+    thread: maryland
+    also: [king-poor-peoples, poverty]
+    c: 'Agnew calls the Poor People''s protesters at Resurrection City "lobbyists for opportunism": lobbying for the poor is fine if frank and admitted as paid; the relatively affluent living in shacks, marching through mud and flying about "should admit what they are."'
+    n: '[[w.witcover-white-knight]], 173–74. Names: Agnew. Check: the day.'
+    tags: [name:agnew-spiro-t]
+  - id: cal.1968.robert-kennedy-campaign-2
+    when: May
+    date: 1968-05
+    thread: robert-kennedy-campaign
+    also: [king, intelligence]
+    c: When a Jack Anderson story reveals the wiretap on King, Robert Kennedy tells Guthman, by Guthman's later account, that he agreed in the fall of 1963 because Hoover would otherwise move to block the civil rights bill, and that he might as well settle whether Levison had the influence on King the FBI contended.
+    n: '[[w.sen-church-final-report-book-iii]], 117. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Edwin O. Guthman, testimony, Mar. 16, 1976, pp. 5, 15–17 (cited by [[w.sen-church-final-report-book-iii]], 117). See [[cal.1963-10-10.king]]. Names: Robert Kennedy, Guthman, Levison, King, Hoover. Check: the month; [[cal.1963-10-10.king]] has the column in May 1968.'
+    tags: [name:kennedy-robert-f, name:guthman-edwin-o, name:levison-stanley-d, name:king-martin-luther-jr, name:hoover-j-edgar, ok:fields-at]
+  - id: cal.1968-05.intelligence-3
+    when: May
+    date: 1968-05
+    place: washington
+    thread: intelligence
+    follows:
+      - cal.1967-12-11.intelligence
+    c: The Office of Security sets up a Targets Analysis Branch to digest the volume of field reports, mostly press clippings, with some from campus officials and police. It also takes FBI reports and widens to protest in Washington and other centers.
+    n: '[[w.sen-church-final-report-book-iii]], 722–23. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Chief, Targets Analysis Branch, testimony, President''s Commission on CIA Activities, Mar. 3, 1975 (cited by [[w.sen-church-final-report-book-iii]], 723 n.163).'
+    tags: [a:place:washington]
+  - id: cal.1968-05-31.intelligence
+    when: May 31
+    date: '1968-05-31'
+    place: washington
+    thread: intelligence
+    also: [war-opposition, elections-1968]
+    follows:
+      - cal.1968-05-24.intelligence
+    c: Yeagley signs the FBI's form letter to the Commissioner of Internal Revenue asking the 1966 and 1967 returns of six Key Activists, one a professor at a midwestern university expected to lead demonstrations at the Chicago convention. The IRS furnishes them. Yeagley later states that the FBI did not tell him a purpose was disruption, that he knew of no COINTELPRO and assumed investigative leads.
+    n: '[[w.sen-church-final-report-book-iii]], 852–53 & nn.44–48. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Walter Yeagley to the Commissioner of Internal Revenue, May 31, 1968 (cited by [[w.sen-church-final-report-book-iii]], 852 n.44); Signed statement of J. Walter Yeagley, September 1975 (cited by [[w.sen-church-final-report-book-iii]], 853 n.45); Robert Shackleford and Bernard Rachner testimony, Sept. 15, 1975, pp. 12–30 (cited by [[w.sen-church-final-report-book-iii]], 853 n.46); Donald O. Virdin testimony, Sept. 16, 1975, pp. 88–91 (cited by [[w.sen-church-final-report-book-iii]], 853 n.48). The order: after [[cal.1968-05-24.intelligence]], the sequence of acts the report gives ([[w.sen-church-final-report-book-iii]], 852–53). Names: Yeagley.'
+    tags: [name:yeagley-j-walter, a:place:chicago]

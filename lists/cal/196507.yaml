@@ -1446,7 +1446,7 @@ entries:
       c: b2ec3990
       rows:
         - 'w.yang-shangkun-riji II, 639: all'
-    tags: [polity:prc, vis:only:prc, name:xu-liqun, name:yang-shangkun, name:yu-guangyuan, a:place:peking, a:place:guangyuan]
+    tags: [polity:prc, vis:only:prc, name:xu-liqun, name:yang-shangkun, name:yu-guangyuan, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1965-07-06.china-leadership-4
     when: July 6
@@ -1869,6 +1869,15 @@ entries:
       - 1965-07-07T09:00Z
       - 1965-07-07T11:00Z
     time_zone: Europe/Moscow
+  - id: cal.1965-07-07.intelligence
+    when: July 7
+    date: '1965-07-07'
+    place: san-francisco
+    thread: intelligence
+    follows:
+      - cal.1965-05-26.intelligence
+    c: The FBI's mail-opening Survey No. 5 resumes at the Rincon Annex Post Office, with postal officials' help.
+    n: '[[w.sen-church-final-report-book-iii]], 644. Made public: [[w.sen-church-final-report-book-iii]] (1976).'
   - id: cal.1965-07-08.vietnam
     when: July 8
     date: '1965-07-08'
@@ -4696,7 +4705,7 @@ entries:
     thread: china-foreign
     also: [vietnam-hanoi, vietnam]
     c: Beijing tells Hanoi it cannot keep the agreement on Chinese volunteer pilots, for lack of the means.
-    n: '[[w.77-conversations-between-chinese]], [49 n.64](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=47) (Nguyen Vu Tung''s essay: ''on 16 July 1965, Beijing informed Hanoi that it was unable to abide by the agreement due to the lack of its own capabilities'', citing [[w.white-book-on-the]], 24). [[w.khoo-collateral-damage]], 43 (by Hanoi, on July 16, 1965, the Chinese go back on the pilots, the time "not yet ripe"; Hanoi turns to the Soviets for air defense; Chinese writers deny reneging). Made public: [[w.white-book-on-the]], 24 (as the essay''s note 64 cites it). Check: the channel and the persons, which the essay does not give; the White Book''s page for the day and the words. To check: [[w.white-book-on-the]], 24 (cited by [[w.77-conversations-between-chinese]], 49 n.64); [[w.whiting-chinas-role-in-the]], 73 (cited by [[w.khoo-collateral-damage]], 43 n.231a); [[w.ke-wenhua-dageming-zhongde-renmin]], 417 (cited by [[w.khoo-collateral-damage]], 43 n.231b); [[w.truth-about-vietnamo-chinese]], 37 (cited by [[w.khoo-collateral-damage]], 43 n.232); [[w.zhai-china-and-the-vietnam]], 135 (cited by [[w.khoo-collateral-damage]], 43 n.233). See [[cal.1965-04-06.china-leadership-2]], [[cal.1965-07-16.china-leadership]].'
+    n: '[[w.77-conversations-between-chinese]], [49 n.64](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=47) (Nguyen Vu Tung''s essay: ''on 16 July 1965, Beijing informed Hanoi that it was unable to abide by the agreement due to the lack of its own capabilities'', citing [[w.white-book-on-the]], 24). [[w.khoo-collateral-damage]], 43 (by Hanoi, on July 16, 1965, the Chinese go back on the pilots, the time "not yet ripe"; Hanoi turns to the Soviets for air defense; Chinese writers deny reneging); [[w.luthi-sino-soviet-split]], 325 n.165. Made public: [[w.white-book-on-the]], 24 (as the essay''s note 64 cites it). Check: the channel and the persons, which the essay does not give; the White Book''s page for the day and the words. To check: [[w.white-book-on-the]], 24 (cited by [[w.77-conversations-between-chinese]], 49 n.64); [[w.whiting-chinas-role-in-the]], 73 (cited by [[w.khoo-collateral-damage]], 43 n.231a); [[w.ke-wenhua-dageming-zhongde-renmin]], 417 (cited by [[w.khoo-collateral-damage]], 43 n.231b); [[w.truth-about-vietnamo-chinese]], 37 (cited by [[w.khoo-collateral-damage]], 43 n.232); [[w.zhai-china-and-the-vietnam]], 135 (cited by [[w.khoo-collateral-damage]], 43 n.233). See [[cal.1965-04-06.china-leadership-2]], [[cal.1965-07-16.china-leadership]].'
     tags: [polity:prc, polity:drv, vis:only:prc+drv, a:place:peking, a:place:hanoi]
   - id: cal.1965-07-16.china-leadership-7
     when: July 16
@@ -6658,6 +6667,15 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 July 22, 1965, to Liu Shaoqi: 1, 2'
     tags: [name:de-gaulle-charles, name:liu-shaoqi, name:malraux-andre, name:mao-zedong, a:polity:fr, a:polity:prc]
+  - id: cal.1965-07-22.intelligence
+    when: July 22
+    date: '1965-07-22'
+    place: washington
+    thread: intelligence
+    also: [press]
+    c: Hoover writes Watson on a name check, asked under Johnson, on Peter Arnett of the Associated Press.
+    n: '[[w.sen-church-final-report-book-ii]], 230 & n.21. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover to Marvin Watson, memorandum, July 22, 1965 (cited by [[w.sen-church-final-report-book-ii]], 230 & n.21). Names: Hoover, Watson, Arnett.'
+    tags: [name:hoover-j-edgar, name:watson-w-marvin, name:arnett-peter]
   - id: cal.1965-07-23.economy
     when: July 23
     date: '1965-07-23'
@@ -7621,11 +7639,12 @@ entries:
     date: '1965-07-25'
     thread: vietnam-air-war
     c: An SA-2 downs a SAC reconnaissance drone flying at 59,000 feet, the day after the first SAM firings.
-    n: '[[w.staaveren-gradual-failure]], 164. See [[cal.1965-07-24.vietnam]].'
+    n: '[[w.staaveren-gradual-failure]], 164; [[w.luthi-sino-soviet-split]], 328 n.186. See [[cal.1965-07-24.vietnam]].'
     src:
       c: 9f2a16c0
       rows:
         - 'w.staaveren-gradual-failure 164: all'
+        - 'w.luthi-sino-soviet-split 328 n.186: all'
   - id: cal.1965-07-25.vietnam-congress
     when: July 25
     date: '1965-07-25'
@@ -8937,23 +8956,20 @@ entries:
     time: 1965-07-28T16:34Z
     place: washington
     thread: vietnam-july-decision
-    also: [court]
     follows:
       - cal.1965-07-28.vietnam-congress
-    c: 'News conference, the East Room, midday: "Why are we in Viet-Nam?"{1} The Air Mobile Division and other forces ordered, from 75,000 men to 125,000 "almost immediately";{2} more later as asked.{3} The monthly draft call from 17,000 to 35,000.{4} Reserves not called now.{5} Goldberg to carry a letter to U Thant.{6} Fortas named to Goldberg''s seat: "the job has sought the man."{7} Johnson has approved 100,000 men; 50,000 are announced.{8} "I do not find it easy to send the flower of our youth, our finest young men, into battle."{9} John Chancellor named director of the Voice of America.{10} Asked of Governor Hatfield''s warning of world war III, Johnson: "I don''t interpret it that way."{11}'
-    n: '[FRUS 1964–68, IV, doc. 344](https://history.state.gov/historicaldocuments/frus1964-68v04/d344) (Lodge: the commitment announced July 28). The President''s News Conference, [1965 Pub. Papers 794](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268) (July 28, 1965). The war: [FRUS 1964–68, III, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v03/d97); [[w.gibbons-u-s-government-and]], III, 437–42 (the press conference; the letter to U Thant, 441–42); [[w.drea-mcnamara-clifford-and-the-2011]], 47 (the press conference; 125,000; the draft; no reserves now); [[w.poole-joint-chiefs-of-staff-2012]], 43 (the forces); [[w.cosmas-joint-chiefs-of-staff-2012]], 309–10 (the forces; the reserves); [[w.herring-lbj-and-vietnam]], 1–2, 131 (12:34 p.m., the East Room; 50,000 more, to 125,000, more to come; no reserves; 100,000 approved, 50,000 announced). [[w.dallek-flawed-giant]], 235 (Fortas); [[w.moyar-triumph-forsaken]], 414–16; [[w.westmoreland-soldier-reports]], 143 (the decision, the reserves not called; the announcement quoted); [[w.mcnamara-in-retrospect]], ch. 7 (the midday speech). [[w.clifford-counsel-to-the-president-2]], 422 (the announcement at a midday news conference, not a televised address, as Ball and Clifford had urged; 100,000 approved, 50,000 announced); [[w.califano-triumph-and-tragedy-of]], 47–49 (the opening statement, fifty thousand men, the draft calls doubled, "the flower of our youth"; Fortas and Chancellor named; Hatfield); [[w.kotz-judgment-days]], 346–47, 349 (12:30 p.m., the East Room; "It does not imply any change in policy whatever"; "the wasteful ravages of cruel wars"); [[w.bernstein-guns-or-butter]], 348 (at noon; "guns or butter": "I have not the slightest doubt but whatever it is necessary to face, the American people will face"); [[w.bernstein-guns-or-butter]], 534–35 ("Why must young Americans ... toil and suffer and sometimes die in such a remote place?"); [[w.graham-uncertain-triumph]], 130; [[w.berman-lyndon-johnsons-war]], 87 (Fortas nominated July 28, the day of the announcement on Vietnam); [[w.zaroulis-who-spoke-up]], 47 (July 28: U.S. troop strength in Vietnam raised to 125,000); [[w.valenti-very-human-president]], 356–57 (July 28, 12:30 p.m., the East Room, televised; the Air Mobile Division ordered, 75,000 to 125,000 "almost immediately," more "as requested"; the draft call from 17,000 to 35,000; reserves "not essential" now; the excerpt printed); [[w.albert-little-giant-1990]], 299 ("A few days later" Johnson announces 50,000 men to Vietnam at once, toward 175,000 by the year''s end, and whatever more Westmoreland needs; not the news conference, the draft call or the reserves); [[w.herring-lbj-and-vietnam]], 131; [[w.clifford-counsel-to-the-president-2]], 422; [[w.califano-triumph-and-tragedy-of]], 48; [[w.califano-triumph-and-tragedy-of]], 47, 49; [[w.califano-triumph-and-tragedy-of]], 49; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1965; [[w.churchill-cointelpro-papers]], 370 n.44 (125,000 troops); [[w.ambrose-nixon]], vol. 2, 68. [[w.black-richard-m-nixon]], 472 (125,000). Check: Black, 472, has 21,000 more sent in June to a force raised from 21,000 to 50,000 since the election. To check: [[w.murphy-fortas]]; Fortas''s oral history, LBJ Library (cited by [[w.dallek-flawed-giant]], 235). After the morning''s briefing of the members: [[cal.1965-07-28.vietnam-congress]]. See [[cal.1965-07-01.vietnam]]; [[cal.1965-07-21.vietnam]]; [[cal.1965-07-14.transition-and-staff]]. Names: Goldberg, U Thant, Fortas, Chancellor, Hatfield.'
+    c: 'News conference, the East Room, midday: "Why are we in Viet-Nam?"{1} The Air Mobile Division and other forces ordered, from 75,000 men to 125,000 "almost immediately";{2} more later as asked.{3} The monthly draft call from 17,000 to 35,000.{4} Reserves not called now.{5} Goldberg to carry a letter to U Thant.{6} Johnson has approved 100,000 men; 50,000 are announced.{8} "I do not find it easy to send the flower of our youth, our finest young men, into battle."{9} Asked of Governor Hatfield''s warning of world war III, Johnson: "I don''t interpret it that way."{11} Fortas named to the Court and Chancellor to the Voice of America (below).{12}'
+    n: '[FRUS 1964–68, IV, doc. 344](https://history.state.gov/historicaldocuments/frus1964-68v04/d344) (Lodge: the commitment announced July 28). The President''s News Conference, [1965 Pub. Papers 794](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268) (July 28, 1965). The war: [FRUS 1964–68, III, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v03/d97); [[w.gibbons-u-s-government-and]], III, 437–42 (the press conference; the letter to U Thant, 441–42); [[w.drea-mcnamara-clifford-and-the-2011]], 47 (the press conference; 125,000; the draft; no reserves now); [[w.poole-joint-chiefs-of-staff-2012]], 43 (the forces); [[w.cosmas-joint-chiefs-of-staff-2012]], 309–10 (the forces; the reserves); [[w.herring-lbj-and-vietnam]], 1–2, 131 (12:34 p.m., the East Room; 50,000 more, to 125,000, more to come; no reserves; 100,000 approved, 50,000 announced). [[w.moyar-triumph-forsaken]], 414–16; [[w.westmoreland-soldier-reports]], 143 (the decision, the reserves not called; the announcement quoted); [[w.mcnamara-in-retrospect]], ch. 7 (the midday speech). [[w.clifford-counsel-to-the-president-2]], 422 (the announcement at a midday news conference, not a televised address, as Ball and Clifford had urged; 100,000 approved, 50,000 announced); [[w.califano-triumph-and-tragedy-of]], 47–49 (the opening statement, fifty thousand men, the draft calls doubled, "the flower of our youth"; Fortas and Chancellor named; Hatfield); [[w.kotz-judgment-days]], 346–47, 349 (12:30 p.m., the East Room; "It does not imply any change in policy whatever"; "the wasteful ravages of cruel wars"); [[w.bernstein-guns-or-butter]], 348 (at noon; "guns or butter": "I have not the slightest doubt but whatever it is necessary to face, the American people will face"); [[w.bernstein-guns-or-butter]], 534–35 ("Why must young Americans ... toil and suffer and sometimes die in such a remote place?"); [[w.graham-uncertain-triumph]], 130; [[w.zaroulis-who-spoke-up]], 47 (July 28: U.S. troop strength in Vietnam raised to 125,000); [[w.valenti-very-human-president]], 356–57 (July 28, 12:30 p.m., the East Room, televised; the Air Mobile Division ordered, 75,000 to 125,000 "almost immediately," more "as requested"; the draft call from 17,000 to 35,000; reserves "not essential" now; the excerpt printed); [[w.albert-little-giant-1990]], 299 ("A few days later" Johnson announces 50,000 men to Vietnam at once, toward 175,000 by the year''s end, and whatever more Westmoreland needs; not the news conference, the draft call or the reserves); [[w.herring-lbj-and-vietnam]], 131; [[w.clifford-counsel-to-the-president-2]], 422; [[w.califano-triumph-and-tragedy-of]], 48; [[w.califano-triumph-and-tragedy-of]], 49; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1965; [[w.churchill-cointelpro-papers]], 370 n.44 (125,000 troops); [[w.ambrose-nixon]], vol. 2, 68. [[w.black-richard-m-nixon]], 472 (125,000). Check: Black, 472, has 21,000 more sent in June to a force raised from 21,000 to 50,000 since the election. After the morning''s briefing of the members: [[cal.1965-07-28.vietnam-congress]]. See [[cal.1965-07-01.vietnam]]; [[cal.1965-07-21.vietnam]]; [[cal.1965-07-14.transition-and-staff]]. Names: Goldberg, U Thant, Fortas, Chancellor, Hatfield.'
     src:
-      c: 3b1cc812
+      c: 2ec6de56
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d97: 1, 2, 3, 4, 5, 6, 7'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d97: 1, 2, 3, 4, 5, 6'
         - 'w.drea-mcnamara-clifford-and-the-2011 47: 1, 2, 3, 4, 5'
         - 'via w.drea-mcnamara-clifford-and-the-2011 47 n.88a: 1, 2, 3, 4, 5'
         - 'w.poole-joint-chiefs-of-staff-2012 43: 2, 3'
         - 'via w.poole-joint-chiefs-of-staff-2012 43 n.11: 2, 3'
         - 'w.cosmas-joint-chiefs-of-staff-2012 309–10: 2, 3, 5'
         - 'via w.cosmas-joint-chiefs-of-staff-2012 309 n.48: 2, 3, 5'
-        - 'w.dallek-flawed-giant 235: 7'
-        - 'via w.dallek-flawed-giant 235 n.132b: 7'
         - 'w.gibbons-u-s-government-and III, 437–42: 1, 2, 3, 4, 5, 6'
         - 'via w.gibbons-u-s-government-and III, 437 n.140: 1, 2, 3, 4, 5'
         - 'w.herring-lbj-and-vietnam 1–2, 131: 1, 2, 3, 5'
@@ -8961,25 +8977,23 @@ entries:
         - 'w.moyar-triumph-forsaken 414–16: 1, 2, 3, 5'
         - 'w.westmoreland-soldier-reports 143: 2, 3, 5'
         - 'w.mcnamara-in-retrospect ch. 7: 1'
-        - 'w.califano-triumph-and-tragedy-of 47–49: 1, 4, 7'
+        - 'w.califano-triumph-and-tragedy-of 47–49: 1, 4'
         - 'via x.1965-07-28.the-presidents-news-conference-july-28: 2, 3, 5'
         - 'w.kotz-judgment-days 346–47, 349: 1, 2, 3'
         - 'w.bernstein-guns-or-butter 348: 1, 2, 3, 4'
         - 'w.bernstein-guns-or-butter 534–35: 1'
         - 'w.graham-uncertain-triumph 130: 3'
-        - 'w.berman-lyndon-johnsons-war 87: 7'
         - 'w.zaroulis-who-spoke-up 47: 2'
         - 'w.valenti-very-human-president 356–57: 2, 3, 4, 5'
         - 'w.albert-little-giant-1990 299: 3'
         - 'w.herring-lbj-and-vietnam 131: 8'
         - 'w.clifford-counsel-to-the-president-2 422: 1, 2, 8'
         - 'w.califano-triumph-and-tragedy-of 48: 9'
-        - 'w.califano-triumph-and-tragedy-of 47, 49: 10'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268: 1, 2, 3, 4, 5, 6, 7, 9, 10, 11'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268: 1, 2, 3, 4, 5, 6, 9, 11'
         - 'w.califano-triumph-and-tragedy-of 49: 11'
-        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 28, 1965: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 28, 1965: 1, 2, 3, 4, 5, 6, 8, 9, 11'
         - 'w.churchill-cointelpro-papers 370 n.44: ?'
-        - 'w.ambrose-nixon vol. 2, 68: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
+        - 'w.ambrose-nixon vol. 2, 68: 1, 2, 3, 4, 5, 6, 8, 9, 11'
         - 'w.black-richard-m-nixon 472: ?'
     gloss:
       text:
@@ -8988,6 +9002,42 @@ entries:
     tags: [name:johnson-lyndon-b, name:goldberg-arthur-j, name:u-thant, name:westmoreland-william, name:fortas-abe, name:chancellor-john, name:hatfield-mark-o, ok:note-substance, a:place:mobile]
     aliases: [cal.1965-07-28.court]
     short: the July decision, the 125,000
+  - id: cal.1965-07-28.court-3
+    when: July 28
+    date: '1965-07-28'
+    place: washington
+    thread: court
+    part_of: cal.1965-07-28.vietnam
+    c: 'At his news conference of July 28, Johnson: Fortas named to Goldberg''s seat: "the job has sought the man."{7}'
+    n: 'The President''s News Conference, [1965 Pub. Papers 794](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268) (July 28, 1965); The war: [FRUS 1964–68, III, doc. 97](https://history.state.gov/historicaldocuments/frus1964-68v03/d97); [[w.dallek-flawed-giant]], 235 (Fortas); [[w.califano-triumph-and-tragedy-of]], 47–49 (the opening statement, fifty thousand men, the draft calls doubled, "the flower of our youth"; Fortas and Chancellor named; Hatfield); [[w.berman-lyndon-johnsons-war]], 87 (Fortas nominated July 28, the day of the announcement on Vietnam); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1965; [[w.ambrose-nixon]], vol. 2, 68. To check: [[w.murphy-fortas]]; Fortas''s oral history, LBJ Library (cited by [[w.dallek-flawed-giant]], 235). See [[cal.1965-07-28.vietnam]]. Names: Goldberg, Fortas.'
+    src:
+      c: efcf86a9
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d97: 7'
+        - 'w.dallek-flawed-giant 235: 7'
+        - 'via w.dallek-flawed-giant 235 n.132b: 7'
+        - 'w.califano-triumph-and-tragedy-of 47–49: 7'
+        - 'w.berman-lyndon-johnsons-war 87: 7'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268: 7'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 28, 1965: 7'
+        - 'w.ambrose-nixon vol. 2, 68: 7'
+    tags: [name:goldberg-arthur-j, name:fortas-abe]
+  - id: cal.1965-07-28.broadcasting
+    when: July 28
+    date: '1965-07-28'
+    place: washington
+    thread: broadcasting
+    part_of: cal.1965-07-28.vietnam
+    c: 'At his news conference of July 28, Johnson: John Chancellor named director of the Voice of America.{10}'
+    n: 'The President''s News Conference, [1965 Pub. Papers 794](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268) (July 28, 1965); [[w.califano-triumph-and-tragedy-of]], 47, 49; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 28, 1965; [[w.ambrose-nixon]], vol. 2, 68. See [[cal.1965-07-28.vietnam]]. Names: Chancellor.'
+    src:
+      c: 76efce29
+      rows:
+        - 'w.califano-triumph-and-tragedy-of 47, 49: 10'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=268: 10'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 28, 1965: 10'
+        - 'w.ambrose-nixon vol. 2, 68: 10'
+    tags: [name:chancellor-john]
   - id: cal.1965-07-28.jobs-and-wages
     when: July 28
     date: '1965-07-28'
@@ -9506,6 +9556,23 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 55 (July 28). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 55 (2016). Names: Brezhnev, Karlov, Kirilenko, Mazurov, Kulakov, Rudakov, Demichev, Ustinov, Sholokhov, Tikunov, Mzhavanadze, M. T. Yefremov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:karlov, name:kirilenko-andrei-p, name:mazurov-kirill-t, name:kulakov, name:a-p-rudakov, name:demichev-pyotr-n, name:ustinov-dmitriy-f, name:sholokhov, name:v-s-tikunov, name:mzhavanadze, name:m-t-yefremov, vis:only:ussr, ok:fields-place, a:place:khabarovsk]
     time_zone: Europe/Moscow
+  - id: cal.1965-07-28.vietnam-2
+    when: July 28
+    date: '1965-07-28'
+    thread: vietnam
+    part_of: cal.1965-07-28.vietnam
+    c: 'Johnson says later to Doris Kearns of the war: "I knew from the start that I was bound to be crucified either way I moved."'
+    n: '[[w.wicker-one-of-us]], 283–84. Names: Johnson, Kearns. Check: the day Johnson says it; Wicker gives only "later".'
+    tags: [name:johnson-lyndon-b, name:kearns-doris]
+  - id: cal.1965-07-28.yugoslavia
+    when: July 28
+    date: '1965-07-28'
+    place: brioni
+    thread: yugoslavia
+    also: [vietnam-diplomacy]
+    c: Harriman visits Tito at Brioni, Crnobrnja then Secretary General to Tito; their talk centers on the Vietnam war.
+    n: '[FRUS 1964–68, XVII, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v17/d186) (text and n.2). Made public: FRUS 1964–68, XVII (1996). To check: memorandum of conversation, July 28, 1965, with airgram A-05 from Belgrade, July 30, 1965, POL 7 US/HARRIMAN (cited by FRUS 1964–68, XVII, doc. 186 n.2). Names: Harriman, Tito, Crnobrnja.'
+    tags: [name:harriman-w-averell, name:tito-josip-broz, name:crnobrnja-bogdan, a:place:brioni]
   - id: cal.1965-07-29.medicare
     when: July 29
     date: '1965-07-29'
@@ -10721,7 +10788,7 @@ entries:
     date: 1965-07
     at: after 1965-07-29
     thread: china-mao
-    also: [china-united-front, overseas-chinese]
+    also: [china-united-front, overseas-chinese, taiwan]
     c: 'Mao on an item in the Central Investigation Department''s Diaocha tongbao 调查通报 no. 872 of July 30: "This man speaks well; many overseas Chinese want to come back." The item reports a Taiwan man''s long private talk: Li Zongren''s 李宗仁 return a victory for the united front and for Mao''s call that patriots have no order of arrival; waverers will follow; Hong Kong more likely to move than Taiwan.'
     n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 110–11 (July 1965; Mao''s note; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Central Committee Investigation Department, Diaocha tongbao no. 872, July 30, 1965, carrying a Taiwan man''s views on Li Zongren''s return (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 110 n.1). Names: Mao Zedong, Li Zongren. Check: the day; the Wengao gives July 1965 and the bulletin is of July 30.'
     src:
@@ -11189,3 +11256,23 @@ entries:
       - 1965-07-31T07:30Z
       - 1965-07-31T16:00Z
     time_zone: Europe/Moscow
+  - id: cal.1965-07.vietnam-hanoi-5
+    when: July
+    date: 1965-07
+    thread: vietnam-hanoi
+    c: Lê Duẩn bemoans the split in the Workers' Party in an article in *Học Tập*.
+    n: '[[w.luthi-sino-soviet-split]], 329. To check: [[w.new-york-times]], Aug. 1, 1965, 4 (cited by [[w.luthi-sino-soviet-split]], 329 n.195). Names: Lê Duẩn.'
+    tags: [name:le-duan]
+  - id: cal.1965-07.crime-and-hijacking
+    when: July–Aug.
+    date: 1965-07
+    place: washington
+    thread: crime-and-hijacking
+    also: [intelligence]
+    c: Edward Long's subcommittee finds widespread unlawful electronic surveillance by IRS Intelligence. Commissioner Cohen testifies that the organized-crime drive since February 1961 had completed 3,130 full investigations by Mar. 31, 1965, recommending prosecution in 2,452, with 1,214 convictions and over $219 million in taxes and penalties recommended. Over 60 percent of organized-crime prosecutions came from IRS work. Controlling 3,000 investigators' use of devices is, he says, no simple matter. The money the IRS spends securing evidence rises from $159,000 in fiscal 1960 to $827,000 in fiscal 1964.
+    n: '[[w.sen-church-final-report-book-iii]], 872–73 & nn.116–17. To check: Long Committee hearings, pp. 126–27 (cited by [[w.sen-church-final-report-book-iii]], 872 n.117); Letter, Commissioner, IRS, to Senator Long, July 11, 1967 (cited by [[w.sen-church-final-report-book-iii]], 872 n.117). Names: Cohen, Long.'
+    gloss:
+      title: Commentary
+      text:
+        - 'The Church Committee (1976): the abuses came directly from the structure made for the organized-crime drive and do not reflect on its purpose ([[w.sen-church-final-report-book-iii]], 869).'
+    tags: [name:cohen-sheldon-s, name:long-edward-v]

@@ -1125,8 +1125,14 @@ def main():
         from bib import store
         rows, n, works = run_uncarded(store.Series())
         if a.write:
-            with open(os.path.join(a.root, UNCARDED), "w", encoding="utf-8") as fh:
-                fh.write("\n".join("\t".join(re.sub(r"\s+", " ", x) for x in r) for r in [UNCARDED_HEAD, *rows]) + "\n")
+            path, why = os.path.join(a.root, UNCARDED), {}
+            if os.path.exists(path):                     # a reader's "why left" stays with its work and entry
+                with open(path, encoding="utf-8") as fh:
+                    why = {(r[0], r[3]): r[10] for r in (x.rstrip("\n").split("\t") for x in fh) if len(r) > 10 and r[10]}
+            rows = [(*r, why.get((re.sub(r"\s+", " ", r[0]), r[3]), "")) for r in rows]
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write("\n".join("\t".join(re.sub(r"\s+", " ", x) for x in r)
+                                   for r in [(*UNCARDED_HEAD, "why left"), *rows]) + "\n")
         print(f"{works} works with no link to a card, first cited {n} times on a page; {len(rows)} of these lack something, "
               f"of {len({_letters(r[6]) for r in rows})} works" + (f": {UNCARDED}" if a.write else " (nothing written)"))
         for w, k in collections.Counter(re.sub(r" (?:the author .*|w\..*)$", lambda m: " an author" if "author" in m.group(0)
