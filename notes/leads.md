@@ -8624,3 +8624,10 @@ Points to settle:
 - The works Griffin was to see (枢地, cal.1960-04-05.taiwan-2) and the Jakarta woman sentenced (陈振宝, cal.1960-04-05.overseas-chinese-3): the names.
 - The Jakarta paper *Borba* quotes (社会使节报, cal.1960-04-03.yugoslavia-3): the name.
 - cal.1960-04-06.nepal-2: the Speaker, 克·普·乌帕德亚亚 (tagged `name:k-p-upadhyaya`): the person, from a Nepali or Indian record.
+
+## Cankao xiaoxi, Apr. 10 and 12, 1960 (ckxx-1960-04-10, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-10-sonnet.md)
+
+- cal.1960-03-31.hong-kong: the *Wen Wei Po* item (Apr. 12, p. 4) breaks off on the site, followed by a stray sentence of the Italy item; a page image would give the rest.
+- Names printed only in characters: 阿滇 (cal.1960-04-07.malaya), 盖耳 (cal.1960-04-09.defense-sea), 玛丽亚摩伦诺 (cal.1960-03-17.jobs-and-wages-farm-workers), 路易斯·维格 (cal.1960-03-11.latin-america-2), 哈里·西奇罗夫斯基 (cal.1960-04-02.austria, entered as Harry Sichrowsky).
+- Originals not read: *Time and Tide*, Apr. 2; *Business Week*, Mar. 5; *I. F. Stone's Weekly*, Apr. 4; *The New York Times*, Apr. 6; the *Foreign Affairs* articles of Bowles and Stevenson; the Loyalty Day proclamation; the Sukarno–Tito and Nasser–Nehru communiqués.
+- cal.1960-04-07.malaya, cal.1960-04-07.iraq-2, cal.1960-04-09.philippines: Parsons (2nd Field Regiment, Royal Artillery), Jawahiri and Brig. Gen. Molina, named by surname only; no people row.
