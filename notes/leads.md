@@ -8562,3 +8562,67 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## FRUS June 26-30, 1964 (frus-1964-06-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1964-06-10-sonnet.md)
+
+### Foreign
+
+- FRUS 1964-68, XXXII, doc. 383 (with doc. 384 n.2, Georgetown telegram 440): whether the abortive Canadian attempt at a PPP-PNC coalition has a Canadian record; `cal.1964-06-27.latin-america-british-guiana-2`.
+- XII, doc. 156: the Portuguese dossier on the Angolan rebels that Garin asks after is not identified; `cal.1964-06-30.portugal`.
+
+### National
+
+- XXVII, docs. 138-139: the draft letter to Sihanouk, not attached (138 n.2), and Kidder's appointment; `cal.1964-06-30.cambodia`.
+- XXVIII, doc. 104 n.2: "Meyers of CIA" is not further identified; `cal.1964-06-27.laos-6`.
+
+## FRUS of July 1962, list 5 (frus-1962-07-5, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-5-sonnet.md)
+
+### National
+
+- Home's note to Rusk of July 15, 1962 (`cal.1962-07-15.testing-2`), told from Rusk's reply only: Presidential Correspondence, Lot 66 D 204.
+
+### Foreign
+
+- "Crawford (acting as successor to Sir Roger Stevens)" (FRUS XX, doc. 259; `cal.1962-07-17.congo-10`): the given name is not given; the Foreign Office List.
+- Porter, chargé at Vienna (FRUS XXIII, doc. 53; `cal.1962-07-17.burma`): the given name; the Foreign Service List.
+- The Bolivian confidential letter, the "Wise Men" report and the Tannenbaum report (FRUS X-XII, microfiche supp., doc. 9; `cal.1962-07-19.latin-america-bolivia`): the document gives no dates for them; not read.
+- Telegram 232 to New Delhi, July 21, 1962 (FRUS XIX, doc. 156 n.3), its text not read.
+
+## FRUS July 22-24, 1962 (frus-1962-07-7, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-7-sonnet.md)
+
+### National
+
+- Kennedy's news conference of July 23, 1962: the answers other than the Congo one (Peru, Ecuador, Berlin, test ban, economy) not read here; 1962 Pub. Papers.
+- XXIII, doc. 458, sections II and III (the Honolulu staff discussion and working meeting; `cal.1962-07-23.thailand`): no copy in the run; the printed volume.
+- The paratroopers, Pope release and tin memoranda cited by the documents (`cal.1962-07-20.west-new-guinea-3`, `cal.1962-07-24.malaya-2`): registered as unread witnesses.
+
+## FRUS July 25-26, 1962 (frus-1962-07-8, Sonnet reader; notes/book-checks/frus-1962-07-8-sonnet.md)
+
+### Foreign
+
+- The 1.8 million francs' recipient and the cryptonyms of FRUS 1964-68, XXIII, doc. 118 (`cal.1962-07-24.congo-7`) are not declassified; identity to be sought in later releases.
+
+## FRUS July 27-28, 1962 (frus-1962-07-9, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-9-sonnet.md)
+
+### Foreign
+
+- MacDonald's talk with Chen Yi (FRUS XXII, doc. 145; `cal.1962-07-19.china-leadership-14`): no Chinese record of its substance read.
+- Haya de la Torre's memorandum to Loeb (FRUS XII, doc. 422; `cal.1962-07-24.latin-america-peru-2`): the Spanish original not read.
+
+### National
+
+- FRUS XXIV, docs. 412 and 415: the passages on the CIA's dealings with Souvanna are undeclassified (`cal.1962-07-27.laos`, `cal.1962-07-28.laos-2`).
+- The Aug. 15 and Aug. 31 answers to NSAM 174 (`cal.1962-08-15.testing`, `cal.1962-08-31.testing-2`): not read; Department of State, S/S-NSC Files, Lot 72 D 316.
+
+## FRUS July 29-31, 1962 (frus-1962-07-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-10-sonnet.md)
+
+### National
+
+- The McNamara and Haworth memoranda for the July 30 meeting with Kennedy (`cal.1962-07-30.testing-6`): Kennedy Library, NSF, ACDA, Disarmament, General, 7/29-31/62.
+- McCone's memorandum of Aug. 2 on that meeting: the FRUS supplement, or CIA, Meetings with President.
+- Generals Rodenhauser and Breitweiser of Northrup's account (`cal.1962-07-27.testing-14`): full names not given.
+
+### Foreign
+
+- González del Solar of the Inter-American Bank's Paris office (`cal.1962-07-31.foreign-aid-3`): given name not given.
+- Colonels Vinh, Thanh, Huyen, Khien, Thong, Tranh and Lt. Col. Dung of the July 18 Gia Long meeting: full names not given.
