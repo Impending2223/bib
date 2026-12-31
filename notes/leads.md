@@ -8500,7 +8500,6 @@ Points to settle:
 ### Sources not reached
 
 - cal.1962-02-27.canada: Department of State Bulletin, Mar. 19, 1962, 457-458 (Rusk on the Commons exchange of Feb. 27; XIII, doc. 430 n.1); House of Commons Debates (Canada), 1962, II, 1250-1251, the exchange itself.
-- cal.1962-03-02.west-new-guinea-3: FRUS 1961-63, XXIII, doc. 244 (Kennedy and Luns, Mar. 2).
 - Kennedy Library, President's Appointment Book: the 22 who attended the NSC of Feb. 27 (cal.1962-02-27.testing-2); the Mar. 1 West New Guinea meeting.
 - Seaborg, *Journal*, III, 225-227: the NSC of Feb. 27.
 - FRUS VII-IX, microfiche supplement: JCSM-127-62 and Bundy's message of Feb. 24 from Taipei.
@@ -8510,3 +8509,56 @@ Points to settle:
 - Undated on the page, not entered: Sakharov's recollection of Khrushchev, "In 1960 we helped to elect Kennedy" (p. 143); Nekrasov's, Simonov's and Okudzhava's war writing, the complaint in Literaturnaya gazeta and Zhukov in Izvestiya (p. 184); a Novyi mir writer's diary entry on preparation for war (p. 185, note 91c); Andropov's "Nobody wants to talk to the weak" (p. 211); Grechko's Politburo charge against Semyonov (p. 215). A source that dates them is needed.
 - cal.1964.soviet-union-ideology-4: Zubok (pp. 195-96) gives Brezhnev's title of general secretary and the Politburo's name no date; place them by the record.
 - cal.1961-04.soviet-union-space-2: whether the reception of Zubok's photograph (p. 157) is that of Apr. 14.
+
+## FRUS documents of Mar. 1-2, 1962 (frus-1962-03-1, merged Dec. 30, 2026; notes/book-checks/frus-1962-03-1-sonnet.md)
+
+### National
+
+- cal.1962-03-02.latin-america-costa-rica and its Feb. 22 entries: the despatch's translation gives Treasury figures in colones in one place and "$" in others, and dates the new drafts "January 2, 1961"; check against the Spanish enclosure (not printed).
+
+### Sources not reached
+
+- cal.1962-03-01.vietnam-6: American Foreign Policy: Current Documents, 1962, 1101 (Rusk's statement), not reached.
+- cal.1962-02-27.testing-25: W. Y. Smith to Taylor, Feb. 27, National Defense University, Taylor Papers, not reached.
+- cal.1962-02-28.testing-20: the Joint Chiefs' Feb. 28 comments, RG 330, not reached.
+- cal.1962-02-22.china, cal.1962-03-03.china: telegrams 1114 and 1337 and airgram A-496, Central Files 611.93, not reached.
+- cal.1962-07.testing-3: the Inspection Study Group's report, FRUS 1961-63, VII, doc. 207, on a later reader's list or to be read.
+- cal.1962-03-02.testing-7: Kennedy's reply to Macmillan (telegram 4608 to London), and Wright's Feb. 3 memorandum (not found by the editors).
+- cal.1962-03-01.testing-10: Foster's Feb. 28 memorandum and Parker's charts (not found by the editors); Seaborg, Journal, III, and Kaysen's memorandum for the record, Kennedy Library.
+
+## FRUS documents of Mar. 3-5, 1962 (frus-1962-03-2, merged Dec. 30, 2026; notes/book-checks/frus-1962-03-2-sonnet.md)
+
+- cal.1962-03-03.berlin-and-vienna: the annex to the Berlin Command's Internal Security Directive (FRUS 1961-63, XIV, doc. 311), a paper to obtain; USCINCEUR's instructions under BQD-EG-2 (not found by the editors).
+- cal.1962-03-03.defense-2: Robert Good's statement taken up by Hilsman (FRUS 1961-63, VIII, doc. 73, n.2; not found by the editors).
+- cal.1962-03-03.west-new-guinea-2: Komer's draft NSAM (FRUS 1961-63, XXIII, doc. 245; not printed).
+- cal.1962-03-04.congo-4: which Roundtable conference of 1960 is meant (FRUS 1961-63, XX, doc. 212, n.5).
+- cal.1962-02.latin-america-costa-rica and cal.1961-12.latin-america-costa-rica: enclosures 1-8 of San José despatch 442 (FRUS 1961-63, X-XII microfiche supp., doc. 74; not printed).
+
+## Commentary paragraphs citing the Nixon books (b18-gloss, merged Dec. 30, 2026)
+
+- McLuhan's words on the first debates (*Understanding Media*, 1964, or an interview; Farrell, 285), in the gloss of cal.1960-09-26.elections-1960.
+- *Listening In*, 281: the date of Kennedy's remark on the recession (cal.1960-03.economy).
+- White, *The Making of the President 1960*: the page for "they watch television" (cal.1961-07.broadcasting).
+- Schlesinger, C-SPAN, Dec. 3, 2000, and Bradlee, *Conversations*, 32 (cal.1960.elections-1960-kennedy-45).
+- Aitken, ch. 14 at n.42, gives McGrory as of the Washington *Post*; the line at cal.1960.press does not say so.
+- Melina Mercouri on Pattakos ("born a fascist") and the day she lost her citizenship: Buchanan, 181, gives neither.
+- The date of Nixon's letter or letters to Jack Drown on his mother's death (Farrell, 317–18).
+- Whether Bowie State became a State college under Agnew or before (*White Knight*, 165: an aide says under Agnew).
+- Black, 520, calls the 565,000 in Vietnam draftees: not reconciled with the calendar's troop counts (cal.1968-03-31.elections-1968, gloss).
+- When Kempton said that part of the State Department travelled with Nixon (Buchanan, 176).
+- *White Knight*, 248, puts King's bricks and bottles at Norridge; the calendar has Marquette Park (variant on cal.1966-08-05.open-housing).
+- Black, 530, puts an anti-Gaullist parade earlier on May 30; the calendar's is the CGT march of May 29 (variant on cal.1968-05-29.france-2).
+- Farrell, 333, has Brock call himself Nixon's Southern chairman; Buchanan, 297, gives the post to Howard Callaway (cal.1968-08-02.elections-1968-miami-4).
+
+## Lüthi, The Sino-Soviet Split, pp. 146-245 (Dec. 30, 2026; notes/book-checks/luthia-sonnet.md, luthib-sonnet.md)
+
+- The archive documents of the notes are unread (AVPRF, SAPMO-BArch, RGANI, PAAA, AMVnR, AAN, Fondazione Istituto Gramsci, MOL): rows in the witnesses, under the entries of pp. 160-191.
+- Li Danhui on the World Federation of Trade Unions meeting at shenzhihua.net (p. 169 n. 97), not tried; concerns the `cal.1960-06` entries on the Peking council.
+- The debt of July 1960 (p. 178 n. 175): settle Wu Lengxi's figure against "Soviet-Chinese Trade Relations," Nov. 3, 1964, AVPRF, or Wang, *Zhonghua*, II, 256-58 (`cal.1960-07.china-leadership`).
+- `cal.1962.soviet-union-agriculture`: the first grain imports since the October Revolution (p. 199); Pikhoya, *Sovetskii Soyuz*, 176, and the Soviet trade figures.
+- `cal.1961.soviet-union-36`: the month of the silver purchase (p. 200); Borisov and Koloskov, 217.
+## Lüthi, The Sino-Soviet Split, pp. 246-352 (Dec. 30, 2026; notes/book-checks/luthic-sonnet.md, luthid-sonnet.md)
+
+- The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
+- FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
+- The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.

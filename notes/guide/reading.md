@@ -48,7 +48,7 @@ A news photograph (C5): the cite names the caption, "(photograph)". A photograph
 
 ## *Renmin ribao*
 
-C10's clause on *Renmin ribao*'s reports of China's own economic and social affairs, in full. Such a report is a unit, and is told, where it records:
+N1 (`rules/newspapers.md`), on *Renmin ribao*'s reports of China's own economic and social affairs, in full. Such a report is a unit, and is told, where it records:
 - (a) a decision, a directive, a conference or a campaign of the Center, a ministry, or a province's or a large city's party committee or government;
 - (b) a milestone of a project: begun, finished, in operation, or a national first;
 - (c) a figure for the nation, a province, a large city or a sector;
@@ -138,7 +138,7 @@ A source is cited for the whole line or for a part of it (C25).
 - Name a part by its words: `cite: {id, item, on: 'first words … last words'}`. The words as the line has them, found in the line once: a short part whole, a long one by its first and last words with three dots between.
 - A part begins where a sentence or a semicolon clause begins and ends where one ends; never inside a quotation, parentheses or brackets.
 - With no `on:`, the source is for the whole line as it stands when the patch merges.
-- When you add a sentence, tie every source already on the entry to the part it supports, with `src: {id, row: '…', on: '…'}`; a source the map shows as `?` is tied to nothing, and the page prints it as the last sentence's.
+- When you add a sentence, tie every source already on the entry to the part it supports, with `src: {id, row: '…', on: '…'}`; a source the map shows as `?` is tied to nothing: the page prints it apart, "Not yet matched to a sentence:", and `patch-check` refuses a patch that leaves one more (`changing.md`).
 - A source for the date, the hour or the place names the field: `on: date`, `on: time`, `on: place`.
 - `primary`, `variant` and `src` take `on:` the same way.
 
@@ -146,7 +146,7 @@ The cuts. The merge stores a numbered cut in the line at the part's end: `'... o
 
 The `src` rows, the hidden map: `{c: <hash of c>, rows: ['w.caro-passage-of-power 492: 1', 'via w.dallek-flawed-giant 70 n.36: 2', '<a link's address>: all']}`, written only by patch. Every row names an item the note or `c` prints; `check` keeps the two together [claims]. A row may name a field, `date`, `time` or `place`. Keep the rows other runs wrote.
 
-The commands. `./bib claims show ID` prints the parts and the entry with its sources as footnotes (`--inline`: inline); read them in a scratch copy with your patch merged. `./bib claims seed ID` prints the mechanical map to start from; `./bib claims stats` the count. The STYLE: `tools/bib/claims.py`.
+The commands. `./bib claims show ID` prints the parts and the entry with its sources as footnotes (`--inline`: inline); read them in a scratch copy with your patch merged. `./bib claims seed ID` prints the mechanical map to start from; `./bib claims stats` the count; `./bib claims untied` the entries that tie some sources to a sentence and leave others at `?`. A patch may not add one: name the words (`src: {id, row, on}`). The STYLE: `tools/bib/claims.py`.
 
 Adding words (C18): `add-words: {id, after: 'Yang Shangkun attends.', words: 'Zhu De and Chen Yi are on the rostrum.', item: '[[w.card]], III, 1900'}`; `after: end` for the end of the line. The source is then cited for those words alone. Tag and name each person added (a `names` op). The parenthetical is then left for a reading that differs (a variant). Not for another act of the day (its own entry), a later judgment (the gloss, C16), or detail past the house's compression. Each such edit is a row in your book-check file.
 
