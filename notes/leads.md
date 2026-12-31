@@ -8590,3 +8590,14 @@ Points to settle:
 - cal.1962-03-12.vietnam: the memorandum of the Diem conversation, RG 84, FRC 67 A 677, 361.1 (not held).
 - cal.1962-03-14.taiwan: Clough's memorandum of both talks, 793.00/3-1462, and despatch 355 (not held).
 - cal.1962-03-15.testing-16: Disto 35, 700.5611/3-1662 (not held).
+
+## Cankao xiaoxi, Apr. 6-7, 1960 (ckxx-1960-04-06, merged Dec. 31, 2026; notes/book-checks/cankao-xiaoxi-1960-04-06-sonnet.md)
+
+- St. Louis Post-Dispatch, Mar. 17, 1960: J. M. Roberts's survey of free Asia; the State Department survey it reports.
+- San Francisco Chronicle, Feb. 22, 1960: the China article.
+- U.S. News & World Report: Mar. 21 (Guinea), Mar. 28 (buying habits), and the West Germany piece reported Apr. 4.
+- Les Échos, Feb. 26; Afrique Nouvelle, Mar. 2; Vorwärts, Mar. 4; Ta Kung Pao (Hong Kong), Mar. 27; Daily Herald, Mar. 17 (Labour's aims statement).
+- The Times and Daily Telegraph, Apr. 4-5, on de Gaulle's visit.
+- Nhân Dân and Thời Mới, Mar. 30, on China's aid protocol.
+- Renmin ribao: Shi Xiangsheng's article on urban communes, as AFP reports it, Apr. 4.
+- House Appropriations Committee hearing: Parsons's testimony on Burma, published about Apr. 5.
