@@ -168,7 +168,7 @@ tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
 tools/daybook/beside.py    a newspaper issue's text set beside the lines a patch made from it, a page at a time, for the
                           reader's last comparison (S11); reads only
-tools/daybook/reopened.py  counts, from agents' logs, the FRUS documents or newspaper items each reader opened again before handing in
+tools/bib/reopened.py      which pages a reader opened once and not again, from the run's log; `./bib patch-check` prints them (S11)
 ```
 
 | key  | cited as  | list                                         |
