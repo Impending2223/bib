@@ -31,6 +31,7 @@ PASSES = [
     ("dashes", ["tools/works/endash.py"], "en dashes in ranges"),
     ("titles", ["tools/cites/title_case.py", "--write"], "titles in title case"),
     ("citeblocks", ["tools/citeblocks.py"], "\"as in\" cites, other lists' references, the Church reports by card"),
+    ("repeats", ["tools/docreads/doc_repeats.py", "--write"], "parentheses that repeat the document's citation"),
     ("laws", ["tools/statutes/cite_laws.py", "--write"], "public laws' pages in the Statutes"),
     ("offices", ["tools/names/offices.py", "--write"], "a person named by the office alone"),
     ("places", ["tools/places/about.py"], "the places a line names, implies or addresses"),
