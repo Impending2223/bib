@@ -3652,6 +3652,39 @@ entries:
         - 'via w.kang-sheng-nianpu 345 n.1650: 2'
         - 'w.luthi-sino-soviet-split 275: ?'
     tags: [polity:prc, name:zhou-enlai, name:peng-zhen, name:lu-dingyi, name:kang-sheng, name:guo-moruo, name:zhang-jichun, name:zhou-yang, name:liu-zhijian, name:jiang-qing, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 29bd9ab3
+          rows:
+            - 'w.macfarquhar-origins-of-the-cultural III, 387: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 387 n.45: 1'
+            - 'w.dikotter-cultural-revolution 38: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 387: 1'
+            - 'w.kang-sheng-nianpu 345: 2'
+            - 'via w.kang-sheng-nianpu 345 n.1650: 2'
+            - 'w.luthi-sino-soviet-split 275: ?'
+        theirs:
+          c: 29bd9ab3
+          rows:
+            - 'w.macfarquhar-origins-of-the-cultural III, 387: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 387 n.45: 1'
+            - 'w.dikotter-cultural-revolution 38: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 387: ?'
+            - 'w.kang-sheng-nianpu 345: 2'
+            - 'via w.kang-sheng-nianpu 345 n.1650: 2'
+            - 'w.luthi-sino-soviet-split 275: 1'
+        base:
+          c: 29bd9ab3
+          rows:
+            - 'w.macfarquhar-origins-of-the-cultural III, 387: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 387 n.45: 1'
+            - 'w.dikotter-cultural-revolution 38: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 387: ?'
+            - 'w.kang-sheng-nianpu 345: 2'
+            - 'via w.kang-sheng-nianpu 345 n.1650: 2'
+            - 'w.luthi-sino-soviet-split 275: ?'
+        from: git merge lists/cal/196406.yaml
     time_range:
       - 1964-06-05T04:00Z
       - 1964-06-05T10:00Z
@@ -19050,13 +19083,17 @@ entries:
     date: '1964-06-23'
     time: 1964-06-23T23:05Z
     thread: mississippi
-    c: 'Johnson to Dulles by telephone, 7:05 p.m.: "We got the ox in the ditch and we need help"; the observer Governor Johnson asked for. Dulles demurs, the Warren Commission''s work. Robert Kennedy on the line: "The situation is explosive in Mississippi ... It would give us some breathing room." Tom Finney to go with him.'
-    n: '[[w.kotz-judgment-days]], 168–69. To check: [Johnson, Allen Dulles and Robert Kennedy, 7:05 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-allen-dulles-and-robert-kennedy-june-23-1964), Tape WH6406.15, PNO 11 (Miller Center), not heard (cited by [[w.kotz-judgment-days]], 168 n.26). See [[cal.1964-06-23.mississippi]]. Names: Johnson, Dulles, Robert Kennedy.'
+    c: 'Johnson to Dulles by telephone, 7:05 p.m.: "We got the ox in the ditch and we need help";{2} the observer Governor Johnson asked for. Dulles demurs, the Warren Commission''s work. Robert Kennedy on the line: "The situation is explosive in Mississippi ... It would give us some breathing room." Tom Finney to go with him.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kotz-judgment-days]], 168–69; [[w.beschloss-mayday]], 390. To check: [Johnson, Allen Dulles and Robert Kennedy, 7:05 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-allen-dulles-and-robert-kennedy-june-23-1964), Tape WH6406.15, PNO 11 (Miller Center), not heard (cited by [[w.kotz-judgment-days]], 168 n.26). See [[cal.1964-06-23.mississippi]]. Names: Johnson, Dulles, Robert Kennedy.'
     src:
       c: c234a6dc
       rows:
-        - 'w.kotz-judgment-days 168–69: all'
-        - 'via w.kotz-judgment-days 168 n.26: all'
+        - 'w.kotz-judgment-days 168–69: 2, 3'
+        - 'via w.kotz-judgment-days 168 n.26: 2, 3'
+        - 'w.beschloss-mayday 390: 2'
     tags: [name:johnson-lyndon-b, name:dulles-allen-w, name:kennedy-robert-f, a:place:mississippi]
   - id: cal.1964-06-23.laos
     when: June 23
@@ -21916,7 +21953,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 386–87: 1'
         - 'w.qian-xiangli-lishi-de-bianju 473: ?'
         - 'w.kang-sheng-nianpu 347: 3'
-        - 'w.luthi-sino-soviet-split 283: ?'
+        - 'w.luthi-sino-soviet-split 283: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, name:lu-dingyi, name:zhou-yang, name:wu-lengxi, name:chen-boda, a:polity:hu]
   - id: cal.1964-06-27.china-leadership-6
     when: June 27
@@ -23732,7 +23769,7 @@ entries:
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 792: 1'
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
-        - 'w.luthi-sino-soviet-split 282: ?'
+        - 'w.luthi-sino-soviet-split 282: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1964-06.china-leadership-5
     when: June, late

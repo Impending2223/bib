@@ -4801,6 +4801,34 @@ entries:
         - 'w.beschloss-crisis-years 97: 1, 2, 3, 4, 5'
         - 'w.leogrande-back-channel-to-cuba 32: 6, 7'
     tags: [name:castro-fidel, a:place:havana, a:polity:us, a:place:maine, a:polity:cu, a:polity:fr, a:polity:be, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: 3c2fcfd8
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d469: 1, 3'
+            - 'w.fursenko-one-hell-of-a 40: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 301: 1'
+            - 'w.cq-weekly-report Mar. 11, 1960, 402: 1'
+            - 'w.beschloss-crisis-years 97: 1, 2, 3, 4, 5'
+            - 'w.leogrande-back-channel-to-cuba 32: 6, 7'
+        theirs:
+          c: 997ad1f1
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d469: 1, 3'
+            - 'w.fursenko-one-hell-of-a 40: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 301: 1'
+            - 'w.cq-weekly-report Mar. 11, 1960, 402: 1'
+            - 'w.beschloss-crisis-years 97: 1, 5'
+        base:
+          c: 997ad1f1
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d469: 1, 3'
+            - 'w.fursenko-one-hell-of-a 40: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 301: 1'
+            - 'w.cq-weekly-report Mar. 11, 1960, 402: 1'
+            - 'w.beschloss-crisis-years 97: 1, 2, 3, 4, 5'
+        from: git merge lists/cal/196003.yaml
   - id: cal.1960-03-04.voting-rights
     when: Mar. 4
     date: '1960-03-04'
@@ -9051,6 +9079,127 @@ entries:
         - 'via w.gellman-campaign-of-the-century 66 n.26i: 1, 3, 5, 13'
         - 'via w.gellman-campaign-of-the-century 66 n.26j: 1, 3, 5, 13'
     tags: [primary:1960-03-08, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-hampshire, name:kefauver-estes, name:eisenhower-dwight-d, name:powell-wesley, name:lodge-henry-cabot, name:styles-bridges, name:paul-c-fisher, name:symington-william-s, name:stevenson-adlai-e]
+    conflict:
+      - field: src
+        ours:
+          c: 38a60260
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, iii: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, 414: 1, 15, 16, 17'
+            - 'w.cq-weekly-report Mar. 11, 1960, iv: 5'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/13/3/ (Reuters, New Hampshire, Mar. 9): 13, 14'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 1, 2, 3, 6'
+            - 'w.gellman-campaign-of-the-century 66, 101: 1, 2, 3, 6, 13, 14, 8'
+            - 'w.cq-weekly-report Mar. 18, 1960, 444: 10'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 12–13: 2, 3, 16, 11'
+            - 'w.cq-weekly-report June 24, 1960, 13: 12'
+            - 'via w.gellman-campaign-of-the-century 101 n.42a: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42b: 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42c: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42d: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42e: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42f: 2'
+            - 'w.beschloss-crisis-years 21: 1, 2, 3, 15, 16, 17, 5, 6, 13, 14, 8, 10, 11, 12'
+            - 'via w.gellman-campaign-of-the-century 66 n.26a: 1, 3, 5, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.26b: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26c: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26e: 1, 3, 5, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.26f: 1, 3, 5, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.26g: 1, 3, 5, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.26i: 1, 3, 5, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.26j: 1, 3, 5, 13'
+        theirs:
+          c: 38a60260
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, iii: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, 414: 1, 15, 16, 17'
+            - 'w.cq-weekly-report Mar. 11, 1960, iv: 5'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/13/3/ (Reuters, New Hampshire, Mar. 9): 13, 14'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 1, 2, 3, 6'
+            - 'w.gellman-campaign-of-the-century 66, 101: 1, 2, 3, 6, 13, 14, 8'
+            - 'w.cq-weekly-report Mar. 18, 1960, 444: 10'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 12–13: 2, 3, 16, 11'
+            - 'w.cq-weekly-report June 24, 1960, 13: 12'
+            - 'via w.gellman-campaign-of-the-century 101 n.42a: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42b: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42c: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42d: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42e: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42f: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 66 n.28a: 14'
+            - 'via w.gellman-campaign-of-the-century 66 n.28b: 14'
+            - 'via w.gellman-campaign-of-the-century 66 n.28c: 14'
+            - 'w.beschloss-crisis-years 21: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26a: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26b: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26c: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26d: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26e: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26f: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26g: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26h: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26i: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26j: 1, 3'
+        base:
+          c: 38a60260
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, iii: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, 414: 1, 15, 16, 17'
+            - 'w.cq-weekly-report Mar. 11, 1960, iv: 5'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/13/3/ (Reuters, New Hampshire, Mar. 9): 13, 14'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 1, 2, 3, 6'
+            - 'w.gellman-campaign-of-the-century 66, 101: 1, 2, 3, 6, 13, 14, 8'
+            - 'w.cq-weekly-report Mar. 18, 1960, 444: 10'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 12–13: 2, 3, 16, 11'
+            - 'w.cq-weekly-report June 24, 1960, 13: 12'
+            - 'via w.gellman-campaign-of-the-century 101 n.42a: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42b: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42c: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42d: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42e: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 101 n.42f: 2, 8'
+            - 'via w.gellman-campaign-of-the-century 66 n.28a: 14'
+            - 'via w.gellman-campaign-of-the-century 66 n.28b: 14'
+            - 'via w.gellman-campaign-of-the-century 66 n.28c: 14'
+            - 'w.beschloss-crisis-years 21: 1, 2, 3, 15, 16, 17, 5, 6, 13, 14, 8, 10, 11, 12'
+            - 'via w.gellman-campaign-of-the-century 66 n.26a: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26b: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26c: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26d: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26e: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26f: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26g: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26h: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26i: 1, 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.26j: 1, 3'
+        from: git merge lists/cal/196003.yaml
     short: the primaries, Mar. 8 to June 7 (CQ's returns)
     time_range:
       - 1960-03-09T01:00Z
@@ -22242,6 +22391,142 @@ entries:
         - 'Jackson (1973): Gray, present at the meeting, made it clear that the President approved no more than planning and preparation, then or later, and did not approve the carrying out of the invasion before the end of his administration ([[w.jackson-allen-welsh-dulles-as]], 118).'
         - 'Poole (2011): the plan "patterned after" the effort that drove the Arbenz regime from Guatemala in 1954 ([[w.poole-joint-chiefs-of-staff]], 108).'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:herter-christian-a, name:dulles-allen-w, name:bissell-richard-m-jr, name:castro-fidel, name:anderson-robert-b, name:rubottom-roy-r-jr, name:gray-gordon, a:polity:cu, a:polity:gt]
+    conflict:
+      - field: src
+        ours:
+          c: c9916da2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
+            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
+            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
+            - 'w.nixon-rn 203: 1, 5, 7'
+            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
+            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
+            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
+            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
+            - 'w.nixon-six-crises 352: 1, 5'
+            - 'w.paterson-contesting-castro 258: 1, 5'
+            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
+            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
+            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
+            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
+            - 'w.pfeiffer-official-history-of-the III, 207: 1'
+            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
+            - 'w.jackson-allen-welsh-dulles-as 118: 13'
+            - 'w.eisenhower-white-house-years 533: date'
+            - 'w.rust-before-the-quagmire 159 n.5: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
+            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
+            - 'w.hsca-final-report 131: 1'
+            - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.hsca-final-report 105: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.gellman-president-and-the-apprentice 548: 18, 19'
+            - 'w.black-richard-m-nixon 407: 17'
+            - 'w.beschloss-crisis-years 102: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15, 18, 19, 17'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21c: 19'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21d: 19'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21e: 19'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20a: 1, 2, 3, 4, 5, 8'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20b: 1, 18'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20c: 1, 18'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20d: 1, 2, 3, 4, 5, 18, 8'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20h: 1, 2, 3, 4, 5, 18, 8'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20i: 1, 2, 3, 4, 5, 18, 8'
+            - 'w.leogrande-back-channel-to-cuba 34: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15, 18, 19, 17'
+        theirs:
+          c: c9916da2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
+            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
+            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
+            - 'w.nixon-rn 203: 1, 5, 7'
+            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
+            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
+            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
+            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
+            - 'w.nixon-six-crises 352: 1, 5'
+            - 'w.paterson-contesting-castro 258: 1, 5'
+            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
+            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
+            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
+            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
+            - 'w.pfeiffer-official-history-of-the III, 207: 1'
+            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
+            - 'w.jackson-allen-welsh-dulles-as 118: 13'
+            - 'w.eisenhower-white-house-years 533: date'
+            - 'w.rust-before-the-quagmire 159 n.5: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
+            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
+            - 'w.hsca-final-report 131: 1'
+            - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.hsca-final-report 105: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.gellman-president-and-the-apprentice 548: 18, 19'
+            - 'w.black-richard-m-nixon 407: 17'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21: 19'
+            - 'via w.black-richard-m-nixon 407 n.34: 17'
+            - 'w.beschloss-crisis-years 102: 2, 5'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20: 1, 2, 3, 4, 5, 18'
+        base:
+          c: c9916da2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 1, 2, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d231: 1, 2, 3, 4, 5, date'
+            - 'w.watson-into-the-missile-age 764: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147a: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147b: 1, 2, 4, 5'
+            - 'via w.watson-into-the-missile-age 764 n.147c: 1'
+            - 'via w.watson-into-the-missile-age 764 n.147d: 1'
+            - 'w.nixon-rn 203: 1, 5, 7'
+            - 'w.fursenko-one-hell-of-a 43–44: 1, 2, 4, 5, 6'
+            - 'via w.fursenko-one-hell-of-a 44 n.35: 1, 5, 6'
+            - 'w.jones-bay-of-pigs 19: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24c: 1, 2, 3, 4, 5'
+            - 'via w.jones-bay-of-pigs 19 n.24d: 1, 2, 3, 4, 5'
+            - 'w.bissell-reflections-of-a-cold 153: 1, 2, 3, 6, 7'
+            - 'w.nixon-six-crises 352: 1, 5'
+            - 'w.paterson-contesting-castro 258: 1, 5'
+            - 'w.fursenko-khrushchevs-cold-war 304: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 108: 1, 5, date'
+            - 'w.pfeiffer-official-history-of-the III, 72–74: ?'
+            - 'w.pfeiffer-official-history-of-the III, 75–76: 8'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d486: 1, 2, 3, 4, 5, 6, 7, 10, 11, 12, date, place, time'
+            - 'w.pfeiffer-official-history-of-the III, 73–74: 10, 11, 12'
+            - 'w.pfeiffer-official-history-of-the III, 207: 1'
+            - 'w.pfeiffer-official-history-of-the III, 248–49, 249 n.7: 11'
+            - 'w.jackson-allen-welsh-dulles-as 118: 13'
+            - 'w.eisenhower-white-house-years 533: date'
+            - 'w.rust-before-the-quagmire 159 n.5: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
+            - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 14, 15'
+            - 'w.hsca-final-report 131: 1'
+            - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.hsca-final-report 105: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15'
+            - 'w.gellman-president-and-the-apprentice 548: 18, 19'
+            - 'w.black-richard-m-nixon 407: 17'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21: 19'
+            - 'via w.black-richard-m-nixon 407 n.34: 17'
+            - 'w.beschloss-crisis-years 102: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12, 14, 15, 18, 19, 17'
+            - 'via w.gellman-president-and-the-apprentice 548 n.20: 1, 2, 3, 4, 5, 18'
+        from: git merge lists/cal/196003.yaml
     short: the program of Mar. 17
     time_zone: America/New_York
   - id: cal.1960-03-17.vietnam
@@ -25751,13 +26036,20 @@ entries:
     c: 'The Gazette de Lausanne, "Peking and South America: one more step": Peking has formally set up a China–Latin America Friendship Association, apparently to deal with some hundred quasi-communist bodies in South America under cultural and publishing guises; China''s role grows, having had no broadcasts to the continent two years ago and now first, at eight hours a day.'
     n: '"Ruishi '' Luosang ribao '' zhuyi wo dui Lading Meizhou de guangbo zengjia" 瑞士''洛桑日报''注意我对拉丁美洲的广播增加 ("Gazette de Lausanne Notes Our Broadcasts to Latin America Increasing"), [[w.cankao-xiaoxi]], [Apr. 5, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/05/4/) (NCNA, Geneva, *Gazette de Lausanne*, Mar. 18). Check: the date printed for the dispatch (18日).'
     tags: [ok:fields-place, a:place:lausanne, a:place:peking, a:polity:prc]
+  - id: cal.1960-03-18.testing-8
+    when: Mar. 18
+    date: '1960-03-18'
+    thread: testing
+    c: Eisenhower writes Macmillan that a limited test ban would be "a ray of light in a world that is bound to be weary of the tensions brought about by mutual suspicion, distrust and arms races."
+    n: '[[w.beschloss-mayday]], 7. To check: Eisenhower to Macmillan, Mar. 18, 1960, Eisenhower Papers (cited by [[w.beschloss-mayday]], 7, n.). Names: Eisenhower, Macmillan. Check: the letter''s date; the book''s text gives none, its note names the Mar. 18 letter.'
+    tags: [name:eisenhower-dwight-d, name:macmillan-harold]
   - id: cal.1960-03-19.testing
     when: Mar. 19
     date: '1960-03-19'
     place: geneva
     thread: testing
     c: 'At the three-power test conference, Geneva: Tsarapkin offers a treaty banning all tests but those underground below seismic magnitude 4.75, those to be suspended by moratorium during joint research.{1} CQ: the Soviets would accept Eisenhower''s plan of Feb. 11 if the underground tests it excluded, below 19 kilotons, were also halted for four or five years while research went on.{2}'
-    n: 'FRUS 1958–60, III, doc. [247](https://history.state.gov/historicaldocuments/frus1958-60v03/d247) (Eisenhower on the reply, Mar. 23); [microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (the principals on the reply, Mar. 22). [[w.ddf-1960]], I, no. 146, 365 n.1. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. Check: CQ (Sept. 23, 1960, pt. II, 3) dates the Soviet conditional approval of a U.S. underground-test proposal Mar. 20. [[w.cq-weekly-report]], Mar. 25, 1960, 470. [[w.cq-weekly-report]], May 13, 1960, 838. Check: CQ, 470, dates the Soviet offer Mar. 20. See [[cal.1960-02-11.testing]]. Names: Tsarapkin.'
+    n: 'FRUS 1958–60, III, doc. [247](https://history.state.gov/historicaldocuments/frus1958-60v03/d247) (Eisenhower on the reply, Mar. 23); [microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (the principals on the reply, Mar. 22). [[w.ddf-1960]], I, no. 146, 365 n.1. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. Check: CQ (Sept. 23, 1960, pt. II, 3) dates the Soviet conditional approval of a U.S. underground-test proposal Mar. 20. [[w.cq-weekly-report]], Mar. 25, 1960, 470. [[w.cq-weekly-report]], May 13, 1960, 838; [[w.beschloss-mayday]], 232. Check: CQ, 470, dates the Soviet offer Mar. 20. See [[cal.1960-02-11.testing]]. Names: Tsarapkin.'
     src:
       c: 7c4a0e6c
       rows:
@@ -25767,6 +26059,7 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, 470: 1, 2'
         - 'w.cq-weekly-report May 13, 1960, 838: 1'
+        - 'w.beschloss-mayday 232: 1, 2'
     tags: [name:tsarapkin-semen-k, name:eisenhower-dwight-d, a:place:geneva]
     time_range:
       - 1960-03-19T08:00Z
@@ -31900,15 +32193,18 @@ entries:
     thread: france
     also: [soviet-union, berlin-and-vienna, testing]
     part_of: cal.1960-03-23.europe-and-the-alliance-france
-    c: 'Talks with de Gaulle, Mar. 23–25 and Apr. 1–2: de Gaulle raises his plan to do away with the means of delivering nuclear weapons, and Khrushchev accepts it. Berlin: two more years for an agreement, then West Berlin a free city, the Western troops out, the UN its guarantor, its access to be negotiated with East Germany.{2} With Khrushchev go Kosygin, Gromyko, Zhukov and Yemelyanov; the talks, at Paris and Rambouillet, take in Debré and Couve de Murville, on the summit of May 16 and on Soviet–French relations.{4}'
+    c: 'Talks with de Gaulle, Mar. 23–25 and Apr. 1–2: de Gaulle raises his plan to do away with the means of delivering nuclear weapons, and Khrushchev accepts it.{5} Berlin: two more years for an agreement, then West Berlin a free city, the Western troops out, the UN its guarantor, its access to be negotiated with East Germany.{6} With Khrushchev go Kosygin, Gromyko, Zhukov and Yemelyanov; the talks, at Paris and Rambouillet, take in Debré and Couve de Murville, on the summit of May 16 and on Soviet–French relations.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
     n: '[[w.ddf-1960]], I, no. 146, 356–403 (the French record); [[w.fursenko-khrushchevs-cold-war]], 258–59; [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors). [[w.taubman-khrushchev]], plates after 588 (caption). Check: Taubman''s caption puts the Elysée Palace photograph with de Gaulle and his wife in April 1960. See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Khrushchev, de Gaulle. Check: the French record (no. 146, 381–83) has no Western troops out, UN guarantee or East German control of access in an agreed interim: Khrushchev proposes a free city guaranteed by the UN and the powers, and de Gaulle takes up only a two-year accord.'
     src:
       c: d60dc0be
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 258–59: 2'
-        - 'via w.fursenko-khrushchevs-cold-war 258 n.53: 2'
+        - 'w.fursenko-khrushchevs-cold-war 258–59: 5, 6'
+        - 'via w.fursenko-khrushchevs-cold-war 258 n.53: 5, 6'
         - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 4'
-        - 'w.taubman-khrushchev plates after 588: ?'
+        - 'w.taubman-khrushchev plates after 588: 5'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, a:place:berlin, a:place:west-berlin, a:polity:ddr, a:place:paris, a:place:rambouillet, ok:fields-place]
   - id: cal.1960-03-23.france-4
     when: Mar. 23
@@ -36410,6 +36706,14 @@ entries:
     c: 'At the Democratic Midwest Conference John Bailey, over drinks, regales Schlesinger with stories of the Kennedy campaign: Robert Kennedy talking to DiSalle "in a way which almost led Mike to cancel the Ohio deal." Bailey told Kenneth O''Donnell he was "startled by the going-over" Robert Kennedy had given DiSalle at their session, an unpleasant one, to force an early endorsement.'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 194 (the session, pressing DiSalle to endorse at once for the favorite-son place; O''Donnell''s account; Schlesinger''s journal). To check: Schlesinger journal, Mar. 25–27, 1960; O''Donnell and Powers, *"Johnny, We Hardly Knew Ye"*, 151 (both cited by [[w.schlesinger-robert-kennedy-and-his]], 194 n.9–10). See [[cal.1960-01-05.elections-1960-primaries]]. Names: Bailey, Schlesinger, Robert Kennedy, DiSalle, O''Donnell. Check: the day of the session with DiSalle, before his pledge of early January.'
     tags: [name:john-m-bailey, name:schlesinger-arthur-m-jr, name:kennedy-robert-f, name:disalle-michael-v, name:odonnell-kenneth-p, a:place:ohio]
+  - id: cal.1960-03-25.testing-12
+    when: Mar. 25
+    date: '1960-03-25'
+    place: washington
+    thread: testing
+    c: 'Eisenhower to aides: "We must get an agreement.... We cannot continue to refuse to go a part of the way"; failing it there is "no hope whatsoever for disarmament", and he will give Khrushchev every chance to prove he does what he says.'
+    n: '[[w.beschloss-mayday]], 232. To check: memorandum of conversation with the President, Mar. 25, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Khrushchev.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
   - id: cal.1960-03-26.desegregation-public-places-las-vegas
     when: Mar. 26
     date: '1960-03-26'
@@ -37764,7 +38068,7 @@ entries:
     thread: testing
     also: [britain]
     c: 'Macmillan at Camp David.{1} Joint declaration, Mar. 29: once a treaty is signed and a joint research program arranged, a voluntary moratorium of agreed duration on tests below magnitude 4.75, by each power''s unilateral declaration.{2} Eisenhower, Mar. 30: his successor free to judge for himself.{3} A moratorium running past his term, Eisenhower adds, would have to be reaffirmed by his successor to stay in effect; he will ask the Attorney General for a ruling as soon as he can.{4} Herter and Macmillan open talks on a test ban and other matters on Mar. 28, both satisfied; Herter: many questions, very good results; Macmillan: some technical talk.{5} Early at Camp David both say they are confident of agreement and of helping toward real and just peace; Eisenhower reads their agreed statement: the chief aim is to study the Geneva test talks, both deeply aware how much a properly safeguarded agreement with the Soviet Union matters; the declaration reports progress at Geneva and names open points.{6}'
-    n: 'Joint Declaration by the President and Prime Minister Macmillan on Nuclear Weapons Tests, [1960–61 Pub. Papers 318](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=370) (Mar. 29, 1960); [The President''s News Conference](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-232) (Mar. 30, 1960). FRUS 1958–60, III, doc. [251](https://history.state.gov/historicaldocuments/frus1958-60v03/d251); microfiche supp., docs. [552](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d552), [555](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d555); [FRUS 1958–60, VII, pt. 2, doc. 370](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d370) (Kohler''s memorandum for the files, Mar. 29: the talks at Camp David, Mar. 28). [[w.watson-into-the-missile-age]], 563, 717 (the visit; the declaration); [[w.fursenko-khrushchevs-cold-war]], 261 (Macmillan at Camp David; on Berlin, the Oder-Neisse line to be guaranteed, a free West Berlin refused); [[w.ddf-1960]], I, no. 153, 417 n.1. [[w.cq-weekly-report]], Apr. 1, 1960, 557. [[w.cq-weekly-report]], Apr. 1, 1960, 586. [[w.cq-weekly-report]], Apr. 1, 1960, 589. [[w.cq-weekly-report]], May 13, 1960, 838; [[w.cankao-xiaoxi]], [Mar. 30, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/) (UPI, Washington, Mar. 28). [[w.cankao-xiaoxi]], [Mar. 30, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/) (Voice of America, Mar. 29). [[w.cankao-xiaoxi]], [Apr. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/01/3/) (Reuters, Washington, Mar. 30). To check: [[w.macmillan-pointing-the-way-1959]]; Memorandum of conversation, Eisenhower and Macmillan, Mar. 28, 1960, [FRUS 1958–60, IX, doc. 105](https://history.state.gov/historicaldocuments/frus1958-60v09/d105) (cited by [[w.fursenko-khrushchevs-cold-war]], 261 n.61). See [[cal.1960-03-19.testing]]. Names: Macmillan, Eisenhower, Herter.'
+    n: 'Joint Declaration by the President and Prime Minister Macmillan on Nuclear Weapons Tests, [1960–61 Pub. Papers 318](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=370) (Mar. 29, 1960); [The President''s News Conference](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-232) (Mar. 30, 1960). FRUS 1958–60, III, doc. [251](https://history.state.gov/historicaldocuments/frus1958-60v03/d251); microfiche supp., docs. [552](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d552), [555](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d555); [FRUS 1958–60, VII, pt. 2, doc. 370](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d370) (Kohler''s memorandum for the files, Mar. 29: the talks at Camp David, Mar. 28). [[w.watson-into-the-missile-age]], 563, 717 (the visit; the declaration); [[w.fursenko-khrushchevs-cold-war]], 261 (Macmillan at Camp David; on Berlin, the Oder-Neisse line to be guaranteed, a free West Berlin refused); [[w.ddf-1960]], I, no. 153, 417 n.1. [[w.cq-weekly-report]], Apr. 1, 1960, 557. [[w.cq-weekly-report]], Apr. 1, 1960, 586. [[w.cq-weekly-report]], Apr. 1, 1960, 589. [[w.cq-weekly-report]], May 13, 1960, 838; [[w.cankao-xiaoxi]], [Mar. 30, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/) (UPI, Washington, Mar. 28). [[w.cankao-xiaoxi]], [Mar. 30, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/) (Voice of America, Mar. 29). [[w.cankao-xiaoxi]], [Apr. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/01/3/) (Reuters, Washington, Mar. 30). [[w.beschloss-mayday]], 232. To check: [[w.macmillan-pointing-the-way-1959]]; Memorandum of conversation, Eisenhower and Macmillan, Mar. 28, 1960, [FRUS 1958–60, IX, doc. 105](https://history.state.gov/historicaldocuments/frus1958-60v09/d105) (cited by [[w.fursenko-khrushchevs-cold-war]], 261 n.61). See [[cal.1960-03-19.testing]]. Names: Macmillan, Eisenhower, Herter.'
     src:
       c: 477cb552
       rows:
@@ -37787,6 +38091,7 @@ entries:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/ (UPI, Washington, Mar. 28): 5'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/03/30/3/ (Voice of America, Mar. 29): 6'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/01/3/ (Reuters, Washington, Mar. 30): 3'
+        - 'w.beschloss-mayday 232: 1, 2'
     tags: [name:macmillan-harold, name:eisenhower-dwight-d, name:herter-christian-a, a:place:camp-david, a:place:geneva, a:polity:ussr]
   - id: cal.1960-03-28.japan
     when: By Mar. 28
@@ -37921,6 +38226,15 @@ entries:
     c: At a news conference in Lincoln before the dinner speech, Nixon says survival will be the greatest problem of the next four years, the question being which party gives the best leadership against the Soviet empire's challenge.
     n: '"Nikesong fabiao jingxuan yanshuo" 尼克松发表竞选演说 ("Nixon Makes a Campaign Speech"), [[w.cankao-xiaoxi]], [Apr. 5, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/05/3/) (Reuters, Lincoln, Neb., Mar. 28). Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:lincoln, a:polity:ussr]
+  - id: cal.1960-03-28.testing-8
+    when: Mar. 28
+    date: '1960-03-28'
+    place: camp-david
+    thread: testing
+    also: [china-moscow-1960, berlin-and-vienna]
+    c: At Camp David Eisenhower confides to Macmillan that for a test ban at Paris he means to "capitalize" on Khrushchev's fear of a Chinese bomb and to warn that action against Western rights in Berlin would end the détente and any early disarmament; the moratorium's length and the number of inspections stay open.
+    n: '[[w.beschloss-mayday]], 232. To check: [[w.macmillan-pointing-the-way-1959]], 188–92; de Zulueta interview; Eisenhower to Macmillan and de Gaulle, May 1960 (cited there, n.). Names: Eisenhower, Khrushchev, Macmillan.'
+    tags: [name:eisenhower-dwight-d, name:macmillan-harold, name:khrushchev-nikita-s]
   - id: cal.1960-03-29.testing-4
     when: Mar. 29
     date: '1960-03-29'
@@ -41900,8 +42214,13 @@ entries:
     thread: testing
     follows:
       - cal.1960-03-30.trade
-    c: 'Eisenhower, asked how he had come round since 1956 to ending tests: he was never against it, only against it without mutual inspection and verification; reciprocal inspection for the larger tests would let a moratorium below the threshold be kept while a program sought to end them for good.'
-    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 587. The order: after [[cal.1960-03-30.trade]], the transcript of the news conference gives the order of the questions. Names: Eisenhower.'
+    c: 'Eisenhower, asked how he had come round since 1956 to ending tests: he was never against it, only against it without mutual inspection and verification; reciprocal inspection for the larger tests would let a moratorium below the threshold be kept while a program sought to end them for good.{1} To reporters: all signs are that the Soviets want some disarmament and want to stop testing.{2}'
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 587. [[w.beschloss-mayday]], 232. The order: after [[cal.1960-03-30.trade]], the transcript of the news conference gives the order of the questions. Names: Eisenhower.'
+    src:
+      c: 5dde28f1
+      rows:
+        - 'w.cq-weekly-report Apr. 1, 1960, 587: 1'
+        - 'w.beschloss-mayday 232: 1, 2'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-03-30.elections-1960-nomination
     when: Mar. 30
@@ -43773,7 +44092,7 @@ entries:
       c: 310a0140
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 247: all'
-        - 'w.luthi-sino-soviet-split 149: ?'
+        - 'w.luthi-sino-soviet-split 149: all'
     tags: [polity:prc, a:place:shanghai]
   - id: cal.1960-03.china-leadership-3
     when: Mar., after the 5th
@@ -46704,3 +47023,11 @@ entries:
     c: Eisenhower wires Khrushchev that he deeply regrets that the substance of their recent correspondence has leaked to the press, though he believed he had taken every precaution. He arranges for the Embassy to send Khrushchev's later letters through the State Department.
     n: '[[w.beschloss-crisis-years]], 319. Made public: [[w.beschloss-crisis-years]] (1991). To check: Eisenhower to Khrushchev, Mar. 19, 1960 (cited by [[w.beschloss-crisis-years]], 319); Kohler to Calhoun, Mar. 22, 1960, Eisenhower Library (cited by [[w.beschloss-crisis-years]], 319). Names: Eisenhower, Khrushchev. Check: the day; the book''s note cites Eisenhower to Khrushchev, Mar. 19. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-03.soviet-union-u2-3
+    when: Mar.
+    date: 1960-03
+    place: adana
+    thread: soviet-union-u2
+    c: Adana. At a party Barbara Powers, spun too quickly while dancing, falls and breaks her leg.
+    n: '[[w.beschloss-mayday]], 22. To check: [[w.powers-operation-overflight]], 74; Barbara Powers''s memoir, 65–66 (cited by [[w.beschloss-mayday]], 22, n.). Names: Powers.'
+    tags: [name:barbara-powers]

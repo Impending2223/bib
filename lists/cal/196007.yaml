@@ -25,16 +25,22 @@ entries:
     date: '1960-07-01'
     thread: soviet-union
     also: [defense]
-    c: 'An RB-47 out of a base in Britain, on a reconnaissance mission over the Barents Sea, shot down by the Soviet Air Force. Four of the crew killed, two taken. American intelligence: never nearer than thirty miles to Soviet airspace.{1} The *New York Times* of July 3 reports it missing since the night of July 1 on a flight from Britain, presumed down north of Norway.{2}'
-    n: 'Arthur J. Olsen, "Arctic Search Is Pressed for U.S. Plane Carrying 6," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 2 (the RB-47 out of a base in Britain, over the Barents Sea). [[w.fursenko-khrushchevs-cold-war]], 290; [[w.ddf-1960]], II, no. 55, 180 n.3. Check: FRUS 1958–60, VII, pt. 2, doc. [301](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d301) n.8 dates the shooting down of the RB-47 over the Barents Sea July 11. To check: editorial note, FRUS 1958–60, X, pt. 1, 540–42 (cited by [[w.fursenko-khrushchevs-cold-war]], 290 n.87). Report: [[cal.1960-07-11.soviet-union]].'
+    c: 'An RB-47 out of a base in Britain, on a reconnaissance mission over the Barents Sea, shot down by the Soviet Air Force.{3} Four of the crew killed, two taken.{5} American intelligence: never nearer than thirty miles to Soviet airspace.{6} The *New York Times* of July 3 reports it missing since the night of July 1 on a flight from Britain, presumed down north of Norway.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+    n: 'Arthur J. Olsen, "Arctic Search Is Pressed for U.S. Plane Carrying 6," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 2 (the RB-47 out of a base in Britain, over the Barents Sea). [[w.fursenko-khrushchevs-cold-war]], 290; [[w.ddf-1960]], II, no. 55, 180 n.3. [[w.beschloss-mayday]], 321. Check: FRUS 1958–60, VII, pt. 2, doc. [301](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d301) n.8 dates the shooting down of the RB-47 over the Barents Sea July 11. To check: editorial note, FRUS 1958–60, X, pt. 1, 540–42 (cited by [[w.fursenko-khrushchevs-cold-war]], 290 n.87). Report: [[cal.1960-07-11.soviet-union]].'
     src:
       c: da2d1260
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 290: 1'
-        - 'via w.fursenko-khrushchevs-cold-war 290 n.87: 1'
+        - 'w.fursenko-khrushchevs-cold-war 290: 3, 5, 6'
+        - 'via w.fursenko-khrushchevs-cold-war 290 n.87: 3, 5, 6'
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 2'
-        - 'w.ddf-1960 II, no. 55, 180 n.3: 1, 2'
-    tags: [a:polity:uk, a:polity:no, a:polity:ussr]
+        - 'w.ddf-1960 II, no. 55, 180 n.3: 3, 5, 6, 2'
+        - 'w.beschloss-mayday 321: 3, 6'
+    tags: [a:polity:uk, a:polity:no, a:polity:ussr, ok:fields-time]
     short: the RB-47
   - id: cal.1960-07-01.elections-1960-rockefeller
     when: July 1
@@ -1452,6 +1458,15 @@ entries:
     c: FBI headquarters tells the Los Angeles office to paraphrase, in memoranda fit for dissemination, any data from the sensitive source on the Socialist Workers Party.
     n: '[[w.sen-church-final-report-book-iii]], 363. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: FBI Headquarters to Los Angeles Field Office, July 1, 1960 (cited by [[w.sen-church-final-report-book-iii]], 363 n.45). The order: after [[cal.1960-06-16.intelligence]], the sequence the page gives. Check: the place.'
     tags: [a:place:los-angeles]
+  - id: cal.1960-07-01.soviet-union-u2-2
+    when: July 1
+    date: '1960-07-01'
+    place: gettysburg
+    thread: soviet-union-u2
+    also: [white-house, soviet-union]
+    c: Gettysburg, on the forty-fourth anniversary of Eisenhower and Mamie. John brings the news that the RB-47 has vanished over the Barents Sea; John thinks his father looks as if the wind were knocked out of him.
+    n: '[[w.beschloss-mayday]], 321. To check: an interview with John Eisenhower (cited by [[w.beschloss-mayday]], 321, n.). See [[cal.1960-07-01.soviet-union]]. Names: Eisenhower, John Eisenhower, Mamie Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:mamie-eisenhower]
   - id: cal.1960-07-02.amendments
     when: July 2
     date: '1960-07-02'
@@ -4274,6 +4289,64 @@ entries:
         - 'w.beschloss-crisis-years 187: 5, 6, 2, 3, 4, 9, 10, 8'
         - 'via w.gellman-campaign-of-the-century 81 n.23: 9, 10'
     tags: [name:connally-john, name:kennedy-john-f, name:johnson-lyndon-b, name:wagner-robert-f-jr, name:harriman-w-averell, name:desapio-carmine, a:place:los-angeles, a:polity:in, a:place:new-york-city, name:salinger-pierre]
+    conflict:
+      - field: src
+        ours:
+          c: 9c6a235d
+          rows:
+            - 'w.shesol-mutual-contempt 35: 5, 6, 2'
+            - 'via w.shesol-mutual-contempt 35 n.unspeakable: 5, 6'
+            - 'w.salinger-with-kennedy 40: ?'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 5, 6, 3, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1201: 6, 9, 10'
+            - 'w.gellman-campaign-of-the-century 80: 8'
+            - 'w.farrell-richard-nixon 290: 9, 10, 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22a: 3, 6, 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22b: 3, 6, 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22c: 3, 6, 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22d: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22e: 3, 6, 8'
+            - 'via x.1960-07-04.kennedy-campaign-release-july-4: 9'
+            - 'w.schlesinger-robert-kennedy-and-his 205: ?'
+            - 'w.beschloss-crisis-years 187: 5, 6, 2, 3, 4, 9, 10, 8'
+            - 'via w.gellman-campaign-of-the-century 81 n.23: 9, 10'
+        theirs:
+          c: 9c6a235d
+          rows:
+            - 'w.shesol-mutual-contempt 35: 5, 6, 2'
+            - 'via w.shesol-mutual-contempt 35 n.unspeakable: 5, 6'
+            - 'w.salinger-with-kennedy 40: ?'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 5, 6, 3, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1201: 6, 9, 10'
+            - 'w.gellman-campaign-of-the-century 80: 8'
+            - 'w.farrell-richard-nixon 290: ?'
+            - 'via w.gellman-campaign-of-the-century 80 n.22a: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22b: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22c: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22d: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22e: 8'
+            - 'via x.1960-07-04.kennedy-campaign-release-july-4: 9'
+            - 'w.schlesinger-robert-kennedy-and-his 205: ?'
+            - 'w.beschloss-crisis-years 187: 6'
+        base:
+          c: 9c6a235d
+          rows:
+            - 'w.shesol-mutual-contempt 35: 5, 6, 2'
+            - 'via w.shesol-mutual-contempt 35 n.unspeakable: 5, 6'
+            - 'w.salinger-with-kennedy 40: ?'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 5, 6, 3, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1201: 6, 9, 10'
+            - 'w.gellman-campaign-of-the-century 80: 8'
+            - 'w.farrell-richard-nixon 290: ?'
+            - 'via w.gellman-campaign-of-the-century 80 n.22a: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22b: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22c: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22d: 8'
+            - 'via w.gellman-campaign-of-the-century 80 n.22e: 8'
+            - 'via x.1960-07-04.kennedy-campaign-release-july-4: 9'
+            - 'w.schlesinger-robert-kennedy-and-his 205: ?'
+            - 'w.beschloss-crisis-years 187: 5, 6, 2, 3, 4, 9, 10, 8'
+        from: git merge lists/cal/196007.yaml
     time_range:
       - 1960-07-04T16:00Z
       - 1960-07-05T00:00Z
@@ -4315,6 +4388,51 @@ entries:
         - 'via w.gellman-campaign-of-the-century 81 n.25: 3, 7, 11, 14, 15, 13'
         - 'w.beschloss-crisis-years 188: 1, 2, 3, 5, 4, 7, 11, 14, 15, 13, 10'
     tags: [name:kennedy-robert-f, name:kennedy-john-f, name:johnson-lyndon-b, name:eugene-j-cohen, name:travell-janet-g, a:place:new-york-city]
+    conflict:
+      - field: src
+        ours:
+          c: 2d0df2ef
+          rows:
+            - 'w.shesol-mutual-contempt 35–36: 1, 2, 3, 4'
+            - 'w.thomas-robert-kennedy 97: 1, 3'
+            - 'w.sorensen-counselor 193: 1'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 2, 3, 5, 4'
+            - 'w.gellman-campaign-of-the-century 80–81: 7, 11, 14, 15, 13, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.23: 1, 2'
+            - 'via w.gellman-campaign-of-the-century 81 n.24: 5, 7, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.26a: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.26b: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.25: 3, 7, 11, 14, 15, 13'
+            - 'w.beschloss-crisis-years 188: 1, 2, 3, 5, 4, 7, 11, 14, 15, 13, 10'
+        theirs:
+          c: 2d0df2ef
+          rows:
+            - 'w.shesol-mutual-contempt 35–36: 1, 2, 3, 4'
+            - 'w.thomas-robert-kennedy 97: 1, 3'
+            - 'w.sorensen-counselor 193: ?'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 2, 3, 5, 4'
+            - 'w.gellman-campaign-of-the-century 80–81: 7, 11, 14, 15, 13, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.23: 1, 2'
+            - 'via w.gellman-campaign-of-the-century 81 n.24: 5, 7, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.26a: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.26b: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.25: 3, 7, 11, 14, 15, 13'
+            - 'w.beschloss-crisis-years 188: 1, 13'
+        base:
+          c: 2d0df2ef
+          rows:
+            - 'w.shesol-mutual-contempt 35–36: 1, 2, 3, 4'
+            - 'w.thomas-robert-kennedy 97: 1, 3'
+            - 'w.sorensen-counselor 193: ?'
+            - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 2, 3, 5, 4'
+            - 'w.gellman-campaign-of-the-century 80–81: 7, 11, 14, 15, 13, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.23: 1, 2'
+            - 'via w.gellman-campaign-of-the-century 81 n.24: 5, 7, 10'
+            - 'via w.gellman-campaign-of-the-century 81 n.26a: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.26b: 4'
+            - 'via w.gellman-campaign-of-the-century 81 n.25: 3, 7, 11, 14, 15, 13'
+            - 'w.beschloss-crisis-years 188: 1, 2, 3, 5, 4, 7, 11, 14, 15, 13, 10'
+        from: git merge lists/cal/196007.yaml
   - id: cal.1960-07-04.elections-1960-los-angeles
     when: July 4
     date: '1960-07-04'
@@ -7299,6 +7417,105 @@ entries:
         - 'via w.gellman-president-and-the-apprentice 549 n.21e: 2'
         - 'w.leogrande-back-channel-to-cuba 36–37: 1, 2, 3, 4, 5'
     tags: [name:eisenhower-dwight-d, a:polity:cu, a:polity:us, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: 3780336d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=614: 1, 2'
+            - 'https://www.presidency.ucsb.edu/documents/proclamation-3355-determination-cuban-sugar-quota: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860384: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860387: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d543: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg330-2.pdf: 1'
+            - 'w.fursenko-one-hell-of-a 50: 2'
+            - 'via w.fursenko-one-hell-of-a 50 n.59: 2'
+            - 'w.paterson-contesting-castro 258: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d308: 3'
+            - 'w.cq-weekly-report July 8, 1960, 1181: 1, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1217: 5'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, 1252: 2'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 2'
+            - 'w.cq-weekly-report Sept. 2, 1960, 1508: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 2'
+            - 'w.cq-weekly-report Dec. 23, 1960, 1986: 2'
+            - 'w.hsca-final-report 104: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Jan. 27, 1961, 126: 2'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.beschloss-crisis-years 97: 1, 2, 3, 4, 5'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21c: 2'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21d: 2'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21e: 2'
+            - 'w.leogrande-back-channel-to-cuba 36–37: 1, 2, 3, 4, 5'
+        theirs:
+          c: 3780336d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=614: 1, 2'
+            - 'https://www.presidency.ucsb.edu/documents/proclamation-3355-determination-cuban-sugar-quota: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860384: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860387: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d543: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg330-2.pdf: 1'
+            - 'w.fursenko-one-hell-of-a 50: 2'
+            - 'via w.fursenko-one-hell-of-a 50 n.59: 2'
+            - 'w.paterson-contesting-castro 258: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d308: 3'
+            - 'w.cq-weekly-report July 8, 1960, 1181: 1, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1217: 5'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, 1252: 2'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 2'
+            - 'w.cq-weekly-report Sept. 2, 1960, 1508: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 2'
+            - 'w.cq-weekly-report Dec. 23, 1960, 1986: 2'
+            - 'w.hsca-final-report 104: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Jan. 27, 1961, 126: 2'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.beschloss-crisis-years 97: 2'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21: 2'
+        base:
+          c: 3780336d
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=614: 1, 2'
+            - 'https://www.presidency.ucsb.edu/documents/proclamation-3355-determination-cuban-sugar-quota: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860384: 1, 2'
+            - 'https://voteview.com/rollcall/RS0860387: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d543: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg330-2.pdf: 1'
+            - 'w.fursenko-one-hell-of-a 50: 2'
+            - 'via w.fursenko-one-hell-of-a 50 n.59: 2'
+            - 'w.paterson-contesting-castro 258: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d308: 3'
+            - 'w.cq-weekly-report July 8, 1960, 1181: 1, 4'
+            - 'w.cq-weekly-report July 8, 1960, 1217: 5'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report July 15, 1960, 1252: 2'
+            - 'w.cq-weekly-report July 22, 1960, 1325: 2'
+            - 'w.cq-weekly-report Sept. 2, 1960, 1508: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 2'
+            - 'w.cq-weekly-report Dec. 23, 1960, 1986: 2'
+            - 'w.hsca-final-report 104: 1, 2, 3, 4, 5'
+            - 'w.cq-weekly-report Jan. 27, 1961, 126: 2'
+            - 'w.gellman-president-and-the-apprentice 549: ?'
+            - 'w.beschloss-crisis-years 97: 1, 2, 3, 4, 5'
+            - 'via w.gellman-president-and-the-apprentice 549 n.21: 2'
+        from: git merge lists/cal/196007.yaml
     short: the sugar quota cut
     time_range:
       - 1960-07-06T13:00Z
@@ -8891,6 +9108,15 @@ entries:
     c: Agüero y Montoro, Cuba's ambassador in Bonn, asks for political asylum in the Federal Republic; a chargé has represented Cuba since.
     n: '[[w.aapd-1961]], no. 422, 1678 n.6. Made public: [[w.aapd-1961]] (2018). Names: Agüero y Montoro.'
     tags: [name:eric-aguero-y-montoro, a:polity:cu, a:place:bonn, a:polity:de]
+  - id: cal.1960-07-07.soviet-union-u2
+    when: July 7
+    date: '1960-07-07'
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Bissell sends the White House a petition, "disowned by the Director" and "to be destroyed after reading", for a much smaller, redeployed U-2 operation: the President has decided firmly not to overfly the Soviet Union, but the next may change his mind, so why not keep flying to cover vital areas like China?'
+    n: '[[w.beschloss-mayday]], 322. To check: the CIA petition, July 7, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 322, n.). Names: Bissell, Eisenhower.'
+    tags: [name:bissell-richard-m-jr, name:eisenhower-dwight-d]
   - id: cal.1960-07-08.elections-1960
     when: July 8
     date: '1960-07-08'
@@ -10912,8 +11138,16 @@ entries:
     date: '1960-07-09'
     place: moscow
     thread: soviet-union-u2
-    c: The Soviet Union announces that an indictment charging Francis Gary Powers with espionage has been filed; he will be tried before a military section of the Soviet Supreme Court.
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1251. Names: Powers.'
+    c: The Soviet Union announces that an indictment charging Francis Gary Powers with espionage has been filed;{2} he will be tried before a military section of the Soviet Supreme Court.{3} The indictment charges breaking the law against outsiders gathering state secrets for foreign governments, and the United States with sending spy planes, lying until proof was irrefutable, and breaking international law; the penalty is up to fifteen years or death.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1251; [[w.beschloss-mayday]], 328. To check: [[w.powers-operation-overflight]], 148–57 (cited by [[w.beschloss-mayday]], 328, n.). Names: Powers.'
+    src:
+      c: c9a56c0f
+      rows:
+        - 'w.cq-weekly-report July 15, 1960, 1251: 2, 3'
+        - 'w.beschloss-mayday 328: 2, 4'
     tags: [name:powers-francis-gary, a:polity:ussr]
   - id: cal.1960-07-09.congress
     when: July 9
@@ -11517,7 +11751,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d554: 3'
         - 'w.cq-weekly-report July 15, 1960, 1251–52: 5'
         - 'w.cq-weekly-report July 15, 1960, 1251: 6'
-        - 'w.beschloss-crisis-years 97: 2, 3, 4, 5, 6, 8'
+        - 'w.beschloss-crisis-years 97: 2, 8'
     tags: [name:castro-fidel, name:dorticos-torrado-osvaldo, name:khrushchev-nikita-s, a:place:havana, a:polity:us, a:place:guantanamo, name:alekseyev]
   - id: cal.1960-07-10.cuba-3
     when: July 10
@@ -11978,7 +12212,7 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (the notes, the Council), [158](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d158). [[w.beschloss-crisis-years]], on the fliers'' release, Jan. 1961. [[w.cq-weekly-report]], July 15, 1960, 1251; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3; [[w.ddf-1960]], II, no. 55, 180 n.3. [[w.beschloss-crisis-years]], 23. Check: Taubman, pp. 442–528, does not treat the July 11 note. To check: [[w.beschloss-mayday]]. Names: Olmstead, McKone.'
+    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (the notes, the Council), [158](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d158). [[w.beschloss-crisis-years]], on the fliers'' release, Jan. 1961. [[w.cq-weekly-report]], July 15, 1960, 1251; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3; [[w.ddf-1960]], II, no. 55, 180 n.3. [[w.beschloss-crisis-years]], 23; [[w.beschloss-mayday]], 321. Check: Taubman, pp. 442–528, does not treat the July 11 note. Names: Olmstead, McKone.'
     src:
       c: dfa2a05b
       rows:
@@ -11988,6 +12222,7 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 4'
         - 'w.beschloss-crisis-years 23: 4, 5, 2, 3'
         - 'w.ddf-1960 II, no. 55, 180 n.3: 4, 5, 2, 3'
+        - 'w.beschloss-mayday 321: 4'
     tags: [name:olmstead-freeman-b, name:mckone-john-r, name:eisenhower-dwight-d, a:polity:ussr]
     time_range:
       - 1960-07-11T06:00Z
@@ -13044,7 +13279,7 @@ entries:
     thread: japan
     also: [soviet-union-u2]
     c: 'Foreign Minister Fujiyama: Ambassador MacArthur has told him the United States has withdrawn all U-2 aircraft from Japan, their weather observation mission completed, on its own initiative.'
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1252. Names: Fujiyama, MacArthur.'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1252; [[w.beschloss-mayday]], 320. Names: Fujiyama, MacArthur.'
     tags: [name:fujiyama-aiichiro, name:macarthur-douglas-ii, polity:jp, a:polity:us, a:polity:jp]
   - id: cal.1960-07-11.elections-1960-9
     when: July 11
@@ -13160,6 +13395,45 @@ entries:
     c: FBI headquarters rejects the New York office's proposal to tell the CIA of its mail-opening Survey No. 1 and get its list of mail drops in Europe. It is "very reluctant to make any contacts which could possibly jeopardize that source," and will seek the mail drops' identities from the CIA "in the normal course of operations."
     n: '[[w.sen-church-final-report-book-iii]], 651. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Director, FBI, to SAC, New York, memorandum, July 11, 1960 (cited by [[w.sen-church-final-report-book-iii]], 651 n.429).'
     tags: [a:place:new-york-city]
+  - id: cal.1960-07-11.japan-and-korea-treaty
+    when: July 11
+    date: '1960-07-11'
+    thread: japan-and-korea-treaty
+    also: [soviet-union-u2]
+    c: Herter tells Eisenhower that "we have withdrawn all the U.S. U-2 aircraft from Japan and the Japanese government is very much relieved."
+    n: '[[w.beschloss-mayday]], 320. To check: memorandum of conversation with the President, July 11, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 320, n.). See [[cal.1960-07-11.japan]]. Names: Herter, Eisenhower.'
+    tags: [name:herter-christian-a, name:eisenhower-dwight-d]
+  - id: cal.1960-07-11.soviet-union-u2
+    when: July 11
+    date: '1960-07-11'
+    place: newport
+    thread: soviet-union-u2
+    also: [soviet-union]
+    c: 'Eisenhower tells Herter he has got to the point where he does not trust the Russians "to the slightest degree": if the United States can prove the plane was over international waters when downed, it should break relations; but proof would expose American tracking stations.'
+    n: '[[w.beschloss-mayday]], 321. To check: a note of the telephone call, July 11, 1960, Herter Papers (cited by [[w.beschloss-mayday]], 321, n.). See [[cal.1960-07-11.soviet-union]]. Names: Eisenhower, Herter.'
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a]
+  - id: cal.1960-07-11.soviet-union-2
+    when: July 11
+    date: '1960-07-11'
+    thread: soviet-union
+    part_of: cal.1960-07-11.soviet-union
+    c: Khrushchev calls the RB-47 flight a "new act of American perfidy" that shows Eisenhower's pledge to stop the spy flights "not worth a busted penny".
+    n: '[[w.beschloss-mayday]], 321. To check: *Time*, *Life* and *Newsweek*, July 25, 1960 (cited by [[w.beschloss-mayday]], 321, n.). Names: Khrushchev, Eisenhower.'
+    tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    time_range:
+      - 1960-07-11T06:00Z
+      - 1960-07-11T14:00Z
+    time_band: workday daytime
+    time_zone: Europe/Moscow
+  - id: cal.1960-07-11.elections-1960-los-angeles-30
+    when: July 11–15
+    date: '1960-07-11'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    also: [elections-1960, soviet-union-u2]
+    c: 'At the Democratic convention in Los Angeles speaker after speaker decries the beatings American diplomacy has taken in Moscow, Paris, Ankara, Tokyo and Havana. Rayburn booms: "Would you have thought that Truman or Roosevelt or Woodrow Wilson would have had the debacle that Eisenhower had at Paris?"'
+    n: '[[w.beschloss-mayday]], 327. To check: the *New York Times*, July 12, 1960 (cited by [[w.beschloss-mayday]], 327, n.). Names: Rayburn, Truman, Eisenhower.'
+    tags: [name:rayburn-sam, name:truman-harry-s, name:eisenhower-dwight-d]
   - id: cal.1960-07-12.congo
     when: July 12
     date: '1960-07-12'
@@ -15789,6 +16063,14 @@ entries:
         - 'w.sen-church-final-report-book-ii 44 n.100: 1'
         - 'w.sen-church-final-report-book-iii 435 & n.232: 1'
         - 'w.sen-church-final-report-book-iii 435: 2'
+  - id: cal.1960-07-12.soviet-union-u2
+    when: July 12
+    date: '1960-07-12'
+    thread: soviet-union-u2
+    also: [intelligence, soviet-union]
+    c: Allen Dulles tells Eisenhower that the Soviets are trying to scare American allies into denying use of their bases.
+    n: '[[w.beschloss-mayday]], 322. To check: a note of the telephone call, July 12, 1960, Herter Papers; [[w.eisenhower-white-house-years]], 569–70 (cited by [[w.beschloss-mayday]], 322, n.). Names: Allen Dulles, Eisenhower.'
+    tags: [name:dulles-allen-w, name:eisenhower-dwight-d]
   - id: cal.1960-07-13.congo
     when: July 13–14
     date: '1960-07-13'
@@ -18832,6 +19114,15 @@ entries:
     c: 'Paris to Bérard: reservations on sending the Congo technical experts who are exclusively African or Asian, and on drawing contingents only from Afro-Asian states.'
     n: '[[w.ddf-1960]], II, no. 76, 220 n.1 (the editors: a telegram of July 13, not printed). Made public: [[w.ddf-1960]] (1996). Names: Bérard.'
     tags: [name:berard-armand, a:place:paris, a:polity:zr]
+  - id: cal.1960-07-13.soviet-union-u2
+    when: July 13
+    date: '1960-07-13'
+    place: newport
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Eisenhower, reserved, tells aides to heed world opinion: all his advisers "missed badly" on the U-2 and gave him no idea of the reaction to a downing; he was "the one and only one" who had put much weight on it. When Goodpaster raises a Pentagon–CIA plan to use RB-47s in the Far East, he says they must wait for the "political picture to develop more stability".'
+    n: '[[w.beschloss-mayday]], 323. To check: memorandum of conversation with the President, July 13, 1960, Eisenhower Library (cited by [[w.beschloss-mayday]], 323, n.). Names: Eisenhower, Goodpaster.'
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j]
   - id: cal.1960-07-14.elections-1960
     when: July 14
     date: '1960-07-14'
@@ -18933,13 +19224,14 @@ entries:
     place: tokyo
     thread: japan
     c: Kishi stabbed at the Prime Minister's residence, the day the Liberal Democrats choose Ikeda to succeed him.{1} A rightist fanatic stabs him six times in the thigh as he meets party leaders at his home on the eve of resigning; doctors expect about 10 days in hospital.{2} By the French account Kishi had to resign that day, Ikeda replacing him.{3}
-    n: 'FRUS 1958–60, XVIII, doc. [192](https://history.state.gov/historicaldocuments/frus1958-60v18/d192). [[w.cq-weekly-report]], July 15, 1960, 1252. Check: CQ places the stabbing at his home. [[w.ddf-1960]], II, no. 32, 106 n.4. To check: [[w.kapur-japan-at-the-crossroads]]. See [[cal.1960-01-19.japan-and-korea]]. Names: Kishi, Ikeda.'
+    n: 'FRUS 1958–60, XVIII, doc. [192](https://history.state.gov/historicaldocuments/frus1958-60v18/d192). [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.beschloss-mayday]], 320. Check: CQ places the stabbing at his home. [[w.ddf-1960]], II, no. 32, 106 n.4. To check: [[w.kapur-japan-at-the-crossroads]]. See [[cal.1960-01-19.japan-and-korea]]. Names: Kishi, Ikeda.'
     src:
       c: '32252172'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d192: 1'
         - 'w.cq-weekly-report July 15, 1960, 1252: 2'
         - 'w.ddf-1960 II, no. 32, 106 n.4: 3'
+        - 'w.beschloss-mayday 320: 1'
     tags: [name:kishi-nobusuke, name:ikeda-hayato, a:polity:fr]
     short: Kishi stabbed, Ikeda in
   - id: cal.1960-07-14.elections-1960-3
@@ -19372,7 +19664,7 @@ entries:
         - 'w.jian-zhou-enlai 452–53: 4'
         - 'w.peng-zhen-nianpu-1902 IV, 46: 5'
         - 'w.deng-xiaoping-nianpu-1904 III, 1566: 6'
-        - 'w.luthi-sino-soviet-split 173: 1, 2, 3, 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 173: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:peng-zhen, name:khrushchev-nikita-s, name:deng-xiaoping, a:place:beidaihe, a:place:moscow, ok:fields-time]
     variants:
       - unit: '2'
@@ -22782,9 +23074,26 @@ entries:
     place: los-angeles
     thread: elections-1960-kennedy
     part_of: cal.1960-07-15.elections-1960
-    c: 'Kennedy''s acceptance on the "new frontier": "not a set of promises" but challenges, what he means to ask of the people, "more sacrifice instead of more security." The next decade''s question: whether a free society can meet "the single-minded advance of the Communist system"; are Americans "willing to match the Russian sacrifice of the present for the future"? "The President who began his career by going to Korea ends it by staying away from Japan"; he deplores "timid Executive leadership." It is "the frontier of the 1960s -- a frontier of unknown opportunities and perils," appealing to "their pride, not their pocketbook." "Are we up to the task?" The answers, he suggests, will decide the November election. He speaks too of "seven lean years" that have "withered the field of ideas": "courage, not complacency," and "leadership, not salesmanship."'
-    n: '[[w.cq-weekly-report]], July 22, 1960, 1303–04. Names: Kennedy, Eisenhower.'
+    c: 'Kennedy''s acceptance on the "new frontier": "not a set of promises" but challenges, what he means to ask of the people, "more sacrifice instead of more security." The next decade''s question: whether a free society can meet "the single-minded advance of the Communist system"; are Americans "willing to match the Russian sacrifice of the present for the future"?{2} "The President who began his career by going to Korea ends it by staying away from Japan"; he deplores "timid Executive leadership." He goes on to the frontier of the 1960s and the election.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1303–04; [[w.beschloss-mayday]], 327. Names: Kennedy, Eisenhower.'
+    src:
+      c: 72e6abed
+      rows:
+        - 'w.cq-weekly-report July 22, 1960, 1303–04: 2, 3'
+        - 'w.beschloss-mayday 327: 3'
     tags: [name:kennedy-john-f, name:eisenhower-dwight-d, a:polity:jp, a:polity:ussr]
+  - id: cal.1960-07-15.elections-1960-kennedy-5
+    when: July 15
+    date: '1960-07-15'
+    place: los-angeles
+    thread: elections-1960-kennedy
+    part_of: cal.1960-07-15.elections-1960
+    c: 'Kennedy, accepting the nomination: it is "the frontier of the 1960s -- a frontier of unknown opportunities and perils," appealing to "their pride, not their pocketbook." "Are we up to the task?" The answers, he suggests, will decide the November election. He speaks too of "seven lean years" that have "withered the field of ideas": "courage, not complacency," and "leadership, not salesmanship."'
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1303–04. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1960-07-15.labor
     when: July 15
     date: '1960-07-15'
@@ -23001,7 +23310,7 @@ entries:
     thread: china-shanghai-1960
     also: [soviet-union]
     c: Khrushchev recalls all Soviet experts from China and sharply cuts Soviet material and military aid.{1} In Peking the Soviet chargé, Sudarikov, hands the note to Vice Foreign Minister Zhang Hanfu.{2} All experts to leave between July 28 and Sept. 1.{3} 1,390 experts to go and more than 900 not to be sent; 343 contracts for experts and 257 projects of scientific and technical cooperation ended.{4} The recall takes in the military experts and advisers.{5} Sino-Soviet trade falls by more than half in 1961, and Soviet exports to China in 1962 are a quarter of 1959's.{6}
-    n: '[[w.jian-maos-china-and-the]], 82 (by the Chinese histories); [[w.zedong-mao-zedong-nianpu]], IV, July 16, 1960 (the Soviet note of July 16 recalling the experts); [[w.lengxi-shinian-lunzhan-1956-1966]], 335–36, 338 (the CPSU Central Committee''s note handed July 16, decided at its plenum of July 13–16: all experts out between July 28 and Sept. 1; 1,299 experts and over 1,700 dependents; 304 projects, 156 of Stalin''s time and 148 of Khrushchev''s, 109 done by 1959, 48 due in 1960, 147 left); [[w.macfarquhar-maos-last-revolution]], 7 (July; almost 1,400 Soviet specialists); [[w.yang-jisheng-mubei]], II, 1171 (July 16: the Soviet government tears up 600 contracts, 343 for experts and 257 for science and technology, and tells the Chinese government it will withdraw its 1,390 experts between July 28 and Sept. 1 and send no more of the 900-odd due); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 16, 1960: the Soviet government''s note to the Chinese Foreign Ministry, recalling on its own decision the Soviet experts working in China); [[w.dikotter-maos-great-famine]], 105 n.5 (the letter of recall of July 16, 1960; Khrushchev pulls the Soviet advisers out of China); [[w.chen-yi-nianpu]], 825 (July 16, 1960; the Soviet Union decides on its own to recall its experts, notifying that all are to leave between July 28 and Sept. 1; Chen Yi, "赫公把文章做绝" (Khrushchev has written the piece to its end): it forces China to rely on itself, and China will not bow); [[w.jian-zhou-enlai]], 453 (July 16: Moscow recalls all its experts and cuts military and other support); [[w.jian-chinese-politics-and-the]], 275 (July 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 16: Beijing told that all Soviet advisers and experts will soon be withdrawn); [[w.westad-introduction]], 25 (July 16: the Soviet government informs Liu Shaoqi that it has ordered all Soviet technicians in China home by the end of August); [[w.westad-sino-soviet-alliance-and]], 178 (most Soviet advisers withdrawn in July and early August); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (the advisors and technicians withdrawn in August); [[w.brothers-in-arms]], 362 (Chen Yi to Chervonenko, Aug. 4, 1960: the Chinese told July 16; some 1,400 to 1,500 specialists); [[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: on July 16 the Soviet side decided to withdraw over 1,300 specialists between July 28 and Sept. 1; over 900 recalled from business trips; contracts and agreements broken); [[w.peng-zhen-nianpu-1902]], IV, 46 (July 16, 1960; Sudarikov, the Soviet chargé d''affaires, hands Zhang Hanfu, Vice Foreign Minister, the Soviet government''s note recalling its experts and advisers, the military among them); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (on July 25, 1960, without waiting for China''s answer, the Soviet side gives notice that all its experts will leave between July 28 and Sept. 1; the page''s note: from July 28 to Sept. 1, 1,390 experts recalled, over 900 not sent, 343 contracts and supplements torn up, 257 scientific and technical projects ended); [[w.friedman-shadow-cold-war]], 52 (Khrushchev suddenly decides to remove all Soviet specialists from the PRC; Peking notified "two days after the conclusion of the plenum"); [[w.guan-vietnamese-communists-relations-with]], 150 (the Chinese told July 16, the Central Committee in session July 5–Aug. 10: 1,390 experts recalled without consultation, 343 contracts and 257 projects of scientific and technical cooperation ended, the blueprints taken home); [[w.chang-friends-and-enemies]], 216 (in July Khrushchev orders all Soviet technicians and advisers withdrawn and ends hundreds of agreements and contracts; almost 1,400 specialists leave, taking blueprints and plans); [[w.chen-yun-nianpu-xiuding]], III, 40 (the nianpu''s note: the Soviet note of July 16 recalling the experts; from July 28 to Sept. 1 all 1,390 Soviet experts in China withdrawn, more than 900 not sent, 343 contracts and supplements and 257 projects of scientific and technical cooperation torn up); [[w.peng-zhen-nianpu-1902]], IV, 46; [[w.lengxi-shinian-lunzhan-1956-1966]], 335; [[w.yang-jisheng-mubei]], II, 1171; [[w.peng-zhen-nianpu-1902]], IV, 47 n.1; [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet proposal of July 16 to withdraw the experts; the notice of July 25); [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.kang-sheng-nianpu]], 279 (the note of July 16 and the withdrawals, n.1188); [[w.kang-sheng-nianpu]], 279; [[w.taubman-khrushchev]], 471; [[w.beschloss-crisis-years]], 43 (another month and number); [[w.luthi-sino-soviet-split]], 174–75. Washington''s knowledge: [FRUS 1958–60, XIX, doc. 348](https://history.state.gov/historicaldocuments/frus1958-60v19/d348) (State''s Bureau of Intelligence and Research, Aug. 26: "an unusual exodus of Soviet technicians" reported from Peking since Aug. 12; 2,000 to 3,000 in China in all; "no firm evidence" yet that it is tied to the dispute). Check: the day: Wu (335, 338) has the note handed July 16, as the Mao nianpu. Check: [[w.westad-introduction]], 25, has the Soviet government inform Liu Shaoqi, not Zhang Hanfu; [[w.friedman-shadow-cold-war]], 52, has Peking notified "two days after the conclusion of the plenum.". Check: Beschloss gives 12,000 technical advisers withdrawn in August; other accounts put the notice in July and the experts at 1,390. Check: Lüthi dates the letter July 18. To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 116–19 (cited by [[w.jian-maos-china-and-the]], 82 n.158a); [[w.jin-1949-1989-niande-zhongguo]], 364 (cited by [[w.jian-maos-china-and-the]], 82 n.158b); [[w.chen-crucial-step-toward-the]], 246, 249–50 (cited by [[w.jian-maos-china-and-the]], 82 n.158); [[w.sino-soviet-dispute]], 174–205 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17a); [[w.macfarquhar-origins-of-the-cultural]], II, 264–92 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17b); Letter of recall, in Russian and Chinese, Ministry of Foreign Affairs Archives, Peking, July 16, 1960, 109-924-1, pp. 4–8 (cited by [[w.dikotter-maos-great-famine]], 105 n.5); Soviet embassy''s note to the Chinese Foreign Ministry about recalling all Soviet experts in China, July 16, 1960 (cited by [[w.jian-zhou-enlai]], 453 n.43); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106); [[w.zong-huaiwen-years-of-trial-turmoil]], 102 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.74). Names: Khrushchev, Zhang Hanfu, Sudarikov. Check: the day of the recall.'
+    n: '[[w.jian-maos-china-and-the]], 82 (by the Chinese histories); [[w.zedong-mao-zedong-nianpu]], IV, July 16, 1960 (the Soviet note of July 16 recalling the experts); [[w.lengxi-shinian-lunzhan-1956-1966]], 335–36, 338 (the CPSU Central Committee''s note handed July 16, decided at its plenum of July 13–16: all experts out between July 28 and Sept. 1; 1,299 experts and over 1,700 dependents; 304 projects, 156 of Stalin''s time and 148 of Khrushchev''s, 109 done by 1959, 48 due in 1960, 147 left); [[w.macfarquhar-maos-last-revolution]], 7 (July; almost 1,400 Soviet specialists); [[w.yang-jisheng-mubei]], II, 1171 (July 16: the Soviet government tears up 600 contracts, 343 for experts and 257 for science and technology, and tells the Chinese government it will withdraw its 1,390 experts between July 28 and Sept. 1 and send no more of the 900-odd due); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 16, 1960: the Soviet government''s note to the Chinese Foreign Ministry, recalling on its own decision the Soviet experts working in China); [[w.dikotter-maos-great-famine]], 105 n.5 (the letter of recall of July 16, 1960; Khrushchev pulls the Soviet advisers out of China); [[w.chen-yi-nianpu]], 825 (July 16, 1960; the Soviet Union decides on its own to recall its experts, notifying that all are to leave between July 28 and Sept. 1; Chen Yi, "赫公把文章做绝" (Khrushchev has written the piece to its end): it forces China to rely on itself, and China will not bow); [[w.jian-zhou-enlai]], 453 (July 16: Moscow recalls all its experts and cuts military and other support); [[w.jian-chinese-politics-and-the]], 275 (July 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 16: Beijing told that all Soviet advisers and experts will soon be withdrawn); [[w.westad-introduction]], 25 (July 16: the Soviet government informs Liu Shaoqi that it has ordered all Soviet technicians in China home by the end of August); [[w.westad-sino-soviet-alliance-and]], 178 (most Soviet advisers withdrawn in July and early August); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (the advisors and technicians withdrawn in August); [[w.brothers-in-arms]], 362 (Chen Yi to Chervonenko, Aug. 4, 1960: the Chinese told July 16; some 1,400 to 1,500 specialists); [[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: on July 16 the Soviet side decided to withdraw over 1,300 specialists between July 28 and Sept. 1; over 900 recalled from business trips; contracts and agreements broken); [[w.peng-zhen-nianpu-1902]], IV, 46 (July 16, 1960; Sudarikov, the Soviet chargé d''affaires, hands Zhang Hanfu, Vice Foreign Minister, the Soviet government''s note recalling its experts and advisers, the military among them); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (on July 25, 1960, without waiting for China''s answer, the Soviet side gives notice that all its experts will leave between July 28 and Sept. 1; the page''s note: from July 28 to Sept. 1, 1,390 experts recalled, over 900 not sent, 343 contracts and supplements torn up, 257 scientific and technical projects ended); [[w.friedman-shadow-cold-war]], 52 (Khrushchev suddenly decides to remove all Soviet specialists from the PRC; Peking notified "two days after the conclusion of the plenum"); [[w.guan-vietnamese-communists-relations-with]], 150 (the Chinese told July 16, the Central Committee in session July 5–Aug. 10: 1,390 experts recalled without consultation, 343 contracts and 257 projects of scientific and technical cooperation ended, the blueprints taken home); [[w.chang-friends-and-enemies]], 216 (in July Khrushchev orders all Soviet technicians and advisers withdrawn and ends hundreds of agreements and contracts; almost 1,400 specialists leave, taking blueprints and plans); [[w.chen-yun-nianpu-xiuding]], III, 40 (the nianpu''s note: the Soviet note of July 16 recalling the experts; from July 28 to Sept. 1 all 1,390 Soviet experts in China withdrawn, more than 900 not sent, 343 contracts and supplements and 257 projects of scientific and technical cooperation torn up); [[w.peng-zhen-nianpu-1902]], IV, 46; [[w.lengxi-shinian-lunzhan-1956-1966]], 335; [[w.yang-jisheng-mubei]], II, 1171; [[w.peng-zhen-nianpu-1902]], IV, 47 n.1; [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet proposal of July 16 to withdraw the experts; the notice of July 25); [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.kang-sheng-nianpu]], 279 (the note of July 16 and the withdrawals, n.1188); [[w.kang-sheng-nianpu]], 279; [[w.taubman-khrushchev]], 471; [[w.beschloss-crisis-years]], 43 (another month and number); [[w.luthi-sino-soviet-split]], 174–75; [[w.beschloss-mayday]], 324. Washington''s knowledge: [FRUS 1958–60, XIX, doc. 348](https://history.state.gov/historicaldocuments/frus1958-60v19/d348) (State''s Bureau of Intelligence and Research, Aug. 26: "an unusual exodus of Soviet technicians" reported from Peking since Aug. 12; 2,000 to 3,000 in China in all; "no firm evidence" yet that it is tied to the dispute). Check: the day: Wu (335, 338) has the note handed July 16, as the Mao nianpu. Check: [[w.westad-introduction]], 25, has the Soviet government inform Liu Shaoqi, not Zhang Hanfu; [[w.friedman-shadow-cold-war]], 52, has Peking notified "two days after the conclusion of the plenum.". Check: Beschloss gives 12,000 technical advisers withdrawn in August; other accounts put the notice in July and the experts at 1,390. Check: Lüthi dates the letter July 18. To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 116–19 (cited by [[w.jian-maos-china-and-the]], 82 n.158a); [[w.jin-1949-1989-niande-zhongguo]], 364 (cited by [[w.jian-maos-china-and-the]], 82 n.158b); [[w.chen-crucial-step-toward-the]], 246, 249–50 (cited by [[w.jian-maos-china-and-the]], 82 n.158); [[w.sino-soviet-dispute]], 174–205 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17a); [[w.macfarquhar-origins-of-the-cultural]], II, 264–92 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17b); Letter of recall, in Russian and Chinese, Ministry of Foreign Affairs Archives, Peking, July 16, 1960, 109-924-1, pp. 4–8 (cited by [[w.dikotter-maos-great-famine]], 105 n.5); Soviet embassy''s note to the Chinese Foreign Ministry about recalling all Soviet experts in China, July 16, 1960 (cited by [[w.jian-zhou-enlai]], 453 n.43); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106); [[w.zong-huaiwen-years-of-trial-turmoil]], 102 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.74). Names: Khrushchev, Zhang Hanfu, Sudarikov. Check: the day of the recall.'
     src:
       c: 64cb7fd2
       rows:
@@ -23049,6 +23358,127 @@ entries:
         - 'Lüthi (2008): the withdrawal "a self-defeating blunder": the Soviet Union, having committed great resources to China for ten years, suddenly gave up its whole institutional and human leverage over it ([[w.luthi-sino-soviet-split]], 176).'
         - 'Lüthi (2008): Soviet reactions were often disproportionate, as the withdrawal of the specialists showed ([[w.luthi-sino-soviet-split]], 349).'
     tags: [name:khrushchev-nikita-s, name:zhang-hanfu, name:sudarikov, ok:note-substance, a:polity:prc, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 64cb7fd2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d348: 1'
+            - 'w.jian-maos-china-and-the 82: 1'
+            - 'via x.1996.chen-jian-crucial-step-withdrawal-soviet-experts: 1'
+            - 'w.zedong-mao-zedong-nianpu IV, July 16, 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335–36, 338: 1'
+            - 'w.macfarquhar-maos-last-revolution 7: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1566: 1'
+            - 'w.dikotter-maos-great-famine 105 n.5: 1'
+            - 'w.chen-yi-nianpu 825: 1'
+            - 'w.jian-zhou-enlai 453: 1'
+            - 'via x.1960-07-16.soviet-embassy-note-recalling-experts: ?'
+            - 'w.jian-chinese-politics-and-the 275: 1'
+            - 'w.zhang-sino-soviet-economic-cooperation 214: 1'
+            - 'w.westad-introduction 25: 1'
+            - 'w.westad-sino-soviet-alliance-and 178: 1'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 239: ?'
+            - 'w.brothers-in-arms 362: ?'
+            - 'w.brothers-in-arms 381: 1'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'via x.1960-08-04.chervonenko-chen-yi-record-avprf: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 46–47: 2'
+            - 'w.friedman-shadow-cold-war 52: 1'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.guan-vietnamese-communists-relations-with 150: 1'
+            - 'w.chang-friends-and-enemies 216: 1'
+            - 'w.chen-yun-nianpu-xiuding III, 40: 1, 4'
+            - 'w.peng-zhen-nianpu-1902 IV, 46: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335: 3'
+            - 'w.yang-jisheng-mubei II, 1171: 1, 4'
+            - 'w.peng-zhen-nianpu-1902 IV, 47 n.1: 4'
+            - 'w.lin-yunhui-wutuobang-yundong 582: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.kang-sheng-nianpu 279: 5'
+            - 'w.taubman-khrushchev 471: 1, 2, 3, 4, 5, 6'
+            - 'w.beschloss-crisis-years 43: ?'
+            - 'w.luthi-sino-soviet-split 174–75: 1, 2, 3, 4, 5, 6'
+        theirs:
+          c: 64cb7fd2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d348: 1'
+            - 'w.jian-maos-china-and-the 82: 1'
+            - 'via x.1996.chen-jian-crucial-step-withdrawal-soviet-experts: 1'
+            - 'w.zedong-mao-zedong-nianpu IV, July 16, 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335–36, 338: 1'
+            - 'w.macfarquhar-maos-last-revolution 7: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
+            - 'w.dikotter-maos-great-famine 105 n.5: ?'
+            - 'w.chen-yi-nianpu 825: ?'
+            - 'w.jian-zhou-enlai 453: ?'
+            - 'via x.1960-07-16.soviet-embassy-note-recalling-experts: ?'
+            - 'w.jian-chinese-politics-and-the 275: 1'
+            - 'w.zhang-sino-soviet-economic-cooperation 214: ?'
+            - 'w.westad-introduction 25: ?'
+            - 'w.westad-sino-soviet-alliance-and 178: ?'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 239: ?'
+            - 'w.brothers-in-arms 362: ?'
+            - 'w.brothers-in-arms 381: ?'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'via x.1960-08-04.chervonenko-chen-yi-record-avprf: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 46–47: ?'
+            - 'w.friedman-shadow-cold-war 52: ?'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.guan-vietnamese-communists-relations-with 150: ?'
+            - 'w.chang-friends-and-enemies 216: ?'
+            - 'w.chen-yun-nianpu-xiuding III, 40: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 46: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335: 3'
+            - 'w.yang-jisheng-mubei II, 1171: 1, 4'
+            - 'w.peng-zhen-nianpu-1902 IV, 47 n.1: 4'
+            - 'w.lin-yunhui-wutuobang-yundong 582: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.kang-sheng-nianpu 279: 5'
+            - 'w.taubman-khrushchev 471: 1, 4, 5, 6'
+            - 'w.beschloss-crisis-years 43: 1'
+            - 'w.luthi-sino-soviet-split 174–75: 1, 3, 5'
+            - 'w.beschloss-mayday 324: 1'
+        base:
+          c: 64cb7fd2
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d348: 1'
+            - 'w.jian-maos-china-and-the 82: 1'
+            - 'via x.1996.chen-jian-crucial-step-withdrawal-soviet-experts: 1'
+            - 'w.zedong-mao-zedong-nianpu IV, July 16, 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335–36, 338: 1'
+            - 'w.macfarquhar-maos-last-revolution 7: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1566: ?'
+            - 'w.dikotter-maos-great-famine 105 n.5: ?'
+            - 'w.chen-yi-nianpu 825: ?'
+            - 'w.jian-zhou-enlai 453: ?'
+            - 'via x.1960-07-16.soviet-embassy-note-recalling-experts: ?'
+            - 'w.jian-chinese-politics-and-the 275: 1'
+            - 'w.zhang-sino-soviet-economic-cooperation 214: ?'
+            - 'w.westad-introduction 25: ?'
+            - 'w.westad-sino-soviet-alliance-and 178: ?'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 239: ?'
+            - 'w.brothers-in-arms 362: ?'
+            - 'w.brothers-in-arms 381: ?'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'via x.1960-08-04.chervonenko-chen-yi-record-avprf: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 46–47: ?'
+            - 'w.friedman-shadow-cold-war 52: ?'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.guan-vietnamese-communists-relations-with 150: ?'
+            - 'w.chang-friends-and-enemies 216: ?'
+            - 'w.chen-yun-nianpu-xiuding III, 40: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 46: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 335: 3'
+            - 'w.yang-jisheng-mubei II, 1171: 1, 4'
+            - 'w.peng-zhen-nianpu-1902 IV, 47 n.1: 4'
+            - 'w.lin-yunhui-wutuobang-yundong 582: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.kang-sheng-nianpu 279: 5'
+            - 'w.taubman-khrushchev 471: 1, 2, 3, 4, 5, 6'
+            - 'w.beschloss-crisis-years 43: ?'
+            - 'w.luthi-sino-soviet-split 174–75: 1, 2, 3, 4, 5, 6'
+        from: git merge lists/cal/196007.yaml
     short: the Soviet experts recalled
     variants:
       - unit: '3'
@@ -27092,6 +27522,13 @@ entries:
     c: Togo and West Germany sign a trade agreement, without the prior consultation of France that the note holds was due.
     n: '[[w.ddf-1960]], II, no. 93, 269 and n.3.'
     tags: [a:polity:tg, a:polity:de, a:polity:fr]
+  - id: cal.1960-07-20.soviet-union-u2
+    when: July 20
+    date: '1960-07-20'
+    thread: soviet-union-u2
+    c: 'Joseph Alsop marvels to a friend that even Chip Bohlen thinks Khrushchev is heading for a major showdown: "The change of tone in men like Chip impresses and disturbs me"; meanwhile Eisenhower stays "like a dead whale on a beach or, rather, like a nice old gentleman in a golf cart."'
+    n: '[[w.beschloss-mayday]], 326. To check: Alsop to a British friend, July 20, 1960, Joseph Alsop Papers (cited by [[w.beschloss-mayday]], 326, n.). Names: Alsop, Bohlen, Eisenhower.'
+    tags: [name:alsop-joseph, name:bohlen-charles-e, name:eisenhower-dwight-d]
   - id: cal.1960-07-21.elections-1960
     when: July 21
     date: '1960-07-21'
@@ -28099,7 +28536,128 @@ entries:
       text:
         - 'Nixon (1989), to Aitken: the compromise "was essential," "a fact of political life"; without Rockefeller''s wing he "might just as well have forgotten about the election"; there was no surrender ([[w.aitken-nixon]], ch. 13 at n.83).'
         - 'Finch, later: the dinner made "terrible havoc" in the party and the campaign ([[w.farrell-richard-nixon]], 280).'
-    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:kissinger-henry-a, a:place:new-york-city, a:place:chicago]
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:kissinger-henry-a, a:place:new-york-city, a:place:chicago, ok:fields-time]
+    conflict:
+      - field: n
+        ours: 'The convention: [[w.white-making-of-the-president]]. [[w.perlstein-before-the-storm]], 81–85; [[w.young-two-suns-of-the]], 27 (the meeting at Rockefeller''s New York home, July 22); [[w.nixon-six-crises]], 314–16 (the meeting, arranged through Brownell; Nixon flies to New York the afternoon of Friday, July 22; the statement argued from about ten to 4:30 the next morning); [[w.white-making-of-the-president]], 196–99, 388–90 (Nixon''s call to Brownell; Rockefeller''s terms; Nixon at 810 Fifth Avenue at 7:30; an hour and a half at dinner on second place, refused; the four-way telephone to Chicago; done at 3:20 a.m.; released by five; the text, Appendix B, 388–90); [[w.goldberg-barry-goldwater]], 145 (Nixon leaves Washington July 22, the convention three days off; the Fifth Avenue apartment; Nixon offers Rockefeller the Vice Presidency, declined; the details telephoned to Chicago early the next morning); [[w.smith-on-his-own-terms]], 343–45 (Nixon''s call to Brownell; Rockefeller''s terms, the meeting at his apartment at Nixon''s asking; Nixon by Eastern Airlines in the late afternoon, there after 7:30; second place offered, declined, "standby equipment," by Kissinger''s account foreign policy and the State''s patronage promised too; Percy on the telephone three hours; fourteen points, half on defense; "There must be no ceiling on America''s security"); [[w.smith-on-his-own-terms]], 346 (the predawn release, "the Treaty of Fifth Avenue"); [[w.novak-agony-of-the-g]], 22–23 (Nixon''s telephone call from Washington; dinner at the apartment; civil rights, medical care, national defense; the conservatives on "the sellout of Fifth Avenue"); [[w.smith-on-his-own-terms]], 345; [[w.smith-on-his-own-terms]], 344–45; [[w.ambrose-nixon-1987]], 551; [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.cq-weekly-report]], July 29, 1960, 1337; [[w.cq-weekly-report]], July 29, 1960, 1335; [[w.buchanan-greatest-comeback]], 22; [[w.gellman-campaign-of-the-century]], 121; [[w.cq-weekly-report]], Sept. 16, 1960, 1580. [[w.kallina-kennedy-v-nixon]], 91–92 (the meeting; the fourteen points); [[w.nixon-rn]], 215 (the meeting in New York, July 22; the offer); [[w.aitken-nixon]], ch. 13 at n.83 (the dinner, the offer of second place refused, the fourteen points). [[w.gifford-center-cannot-hold]], 52–53, 76, 154–55 (the meeting, at Nixon''s asking; the fourteen points, seven domestic and seven foreign; the statement on the wire the morning of July 23); [[w.farrell-richard-nixon]], 274, 280 (the Fifth Avenue meeting and its terms; the dinner with Rockefeller); [[w.black-richard-m-nixon]], 396 (the Fifth Avenue meeting and statement); [[w.wicker-one-of-us]], 224 (July 22; "increased expenditures" for the military). [[w.kabaservice-rule-and-ruin]], 28–29 (Nixon to New York, July 22, unknown to several of his aides; the night at Rockefeller''s Fifth Avenue apartment; the fourteen-point statement the next morning; the civil rights plank redrawn). Check: Kabaservice, 28, has Rockefeller not want second place and Nixon later say he did not offer it. Rockefeller''s statement in the morning, Nixon''s flight that afternoon: [[w.white-making-of-the-president]], 196; [[w.nixon-six-crises]], 314. Check: Kallina, [[w.kallina-kennedy-v-nixon]], 94, puts the conference at which Nixon raises second place on July 23. Check: CQ (July 29, 1960, 1344) prints the defense text "There must be no price ceiling on America''s security.". Check: Wicker, 224, dates the joint statement July 22. To check: [[w.persico-imperial-rockefeller]]; [[w.pietrusza-1960]]; [[w.frank-ike-and-dick]]; Nixon, interview with Jonathan Aitken, July 1989 (cited by [[w.aitken-nixon]], ch. 13 n.83); Richard Norton Smith, *On His Own Terms* (2014) (cited by [[w.farrell-richard-nixon]], 274); [[w.klein-making-it-perfectly-clear]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10); [[w.scott-come-to-the-party]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10). Names: Nixon, Rockefeller, Kissinger. Check: Gifford, 52, has the meeting "the Saturday before the convention opened"; 76, July 22, a Friday. Check: White, 22, puts Nixon''s visit on "Saturday, July 23," and a seven-hour meeting. Check: in *Six Crises*, 314, Nixon does not offer Rockefeller second place, and Rockefeller says he does not want it; [[w.nixon-rn]], 215, has the offer.'
+        theirs: 'The convention: [[w.white-making-of-the-president]]. [[w.perlstein-before-the-storm]], 81–85; [[w.young-two-suns-of-the]], 27 (the meeting at Rockefeller''s New York home, July 22); [[w.nixon-six-crises]], 314–16 (the meeting, arranged through Brownell; Nixon flies to New York the afternoon of Friday, July 22; the statement argued from about ten to 4:30 the next morning); [[w.white-making-of-the-president]], 196–99, 388–90 (Nixon''s call to Brownell; Rockefeller''s terms; Nixon at 810 Fifth Avenue at 7:30; an hour and a half at dinner on second place, refused; the four-way telephone to Chicago; done at 3:20 a.m.; released by five; the text, Appendix B, 388–90); [[w.goldberg-barry-goldwater]], 145 (Nixon leaves Washington July 22, the convention three days off; the Fifth Avenue apartment; Nixon offers Rockefeller the Vice Presidency, declined; the details telephoned to Chicago early the next morning); [[w.smith-on-his-own-terms]], 343–45 (Nixon''s call to Brownell; Rockefeller''s terms, the meeting at his apartment at Nixon''s asking; Nixon by Eastern Airlines in the late afternoon, there after 7:30; second place offered, declined, "standby equipment," by Kissinger''s account foreign policy and the State''s patronage promised too; Percy on the telephone three hours; fourteen points, half on defense; "There must be no ceiling on America''s security"); [[w.smith-on-his-own-terms]], 346 (the predawn release, "the Treaty of Fifth Avenue"); [[w.novak-agony-of-the-g]], 22–23 (Nixon''s telephone call from Washington; dinner at the apartment; civil rights, medical care, national defense; the conservatives on "the sellout of Fifth Avenue"); [[w.smith-on-his-own-terms]], 345; [[w.smith-on-his-own-terms]], 344–45; [[w.ambrose-nixon-1987]], 551; [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.cq-weekly-report]], July 29, 1960, 1337; [[w.cq-weekly-report]], July 29, 1960, 1335; [[w.buchanan-greatest-comeback]], 22; [[w.gellman-campaign-of-the-century]], 121; [[w.cq-weekly-report]], Sept. 16, 1960, 1580. [[w.kallina-kennedy-v-nixon]], 91–92 (the meeting; the fourteen points); [[w.nixon-rn]], 215 (the meeting in New York, July 22; the offer); [[w.aitken-nixon]], ch. 13 at n.83 (the dinner, the offer of second place refused, the fourteen points). [[w.gifford-center-cannot-hold]], 52–53, 76, 154–55 (the meeting, at Nixon''s asking; the fourteen points, seven domestic and seven foreign; the statement on the wire the morning of July 23); [[w.farrell-richard-nixon]], 274, 280 (the Fifth Avenue meeting and its terms; the dinner with Rockefeller); [[w.black-richard-m-nixon]], 396 (the Fifth Avenue meeting and statement); [[w.wicker-one-of-us]], 224 (July 22; "increased expenditures" for the military); [[w.beschloss-mayday]], 327. [[w.kabaservice-rule-and-ruin]], 28–29 (Nixon to New York, July 22, unknown to several of his aides; the night at Rockefeller''s Fifth Avenue apartment; the fourteen-point statement the next morning; the civil rights plank redrawn). Check: Kabaservice, 28, has Rockefeller not want second place and Nixon later say he did not offer it. Rockefeller''s statement in the morning, Nixon''s flight that afternoon: [[w.white-making-of-the-president]], 196; [[w.nixon-six-crises]], 314. Check: Kallina, [[w.kallina-kennedy-v-nixon]], 94, puts the conference at which Nixon raises second place on July 23. Check: CQ (July 29, 1960, 1344) prints the defense text "There must be no price ceiling on America''s security.". Check: Wicker, 224, dates the joint statement July 22. To check: [[w.persico-imperial-rockefeller]]; [[w.pietrusza-1960]]; [[w.frank-ike-and-dick]]; Nixon, interview with Jonathan Aitken, July 1989 (cited by [[w.aitken-nixon]], ch. 13 n.83); Richard Norton Smith, *On His Own Terms* (2014) (cited by [[w.farrell-richard-nixon]], 274). Names: Nixon, Rockefeller, Kissinger. Check: Gifford, 52, has the meeting "the Saturday before the convention opened"; 76, July 22, a Friday. Check: White, 22, puts Nixon''s visit on "Saturday, July 23," and a seven-hour meeting. Check: in *Six Crises*, 314, Nixon does not offer Rockefeller second place, and Rockefeller says he does not want it; [[w.nixon-rn]], 215, has the offer.'
+        base: 'The convention: [[w.white-making-of-the-president]]. [[w.perlstein-before-the-storm]], 81–85; [[w.young-two-suns-of-the]], 27 (the meeting at Rockefeller''s New York home, July 22); [[w.nixon-six-crises]], 314–16 (the meeting, arranged through Brownell; Nixon flies to New York the afternoon of Friday, July 22; the statement argued from about ten to 4:30 the next morning); [[w.white-making-of-the-president]], 196–99, 388–90 (Nixon''s call to Brownell; Rockefeller''s terms; Nixon at 810 Fifth Avenue at 7:30; an hour and a half at dinner on second place, refused; the four-way telephone to Chicago; done at 3:20 a.m.; released by five; the text, Appendix B, 388–90); [[w.goldberg-barry-goldwater]], 145 (Nixon leaves Washington July 22, the convention three days off; the Fifth Avenue apartment; Nixon offers Rockefeller the Vice Presidency, declined; the details telephoned to Chicago early the next morning); [[w.smith-on-his-own-terms]], 343–45 (Nixon''s call to Brownell; Rockefeller''s terms, the meeting at his apartment at Nixon''s asking; Nixon by Eastern Airlines in the late afternoon, there after 7:30; second place offered, declined, "standby equipment," by Kissinger''s account foreign policy and the State''s patronage promised too; Percy on the telephone three hours; fourteen points, half on defense; "There must be no ceiling on America''s security"); [[w.smith-on-his-own-terms]], 346 (the predawn release, "the Treaty of Fifth Avenue"); [[w.novak-agony-of-the-g]], 22–23 (Nixon''s telephone call from Washington; dinner at the apartment; civil rights, medical care, national defense; the conservatives on "the sellout of Fifth Avenue"); [[w.smith-on-his-own-terms]], 345; [[w.smith-on-his-own-terms]], 344–45; [[w.ambrose-nixon-1987]], 551; [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.cq-weekly-report]], July 29, 1960, 1337; [[w.cq-weekly-report]], July 29, 1960, 1335; [[w.buchanan-greatest-comeback]], 22; [[w.gellman-campaign-of-the-century]], 121; [[w.cq-weekly-report]], Sept. 16, 1960, 1580. [[w.kallina-kennedy-v-nixon]], 91–92 (the meeting; the fourteen points); [[w.nixon-rn]], 215 (the meeting in New York, July 22; the offer); [[w.aitken-nixon]], ch. 13 at n.83 (the dinner, the offer of second place refused, the fourteen points). [[w.gifford-center-cannot-hold]], 52–53, 76, 154–55 (the meeting, at Nixon''s asking; the fourteen points, seven domestic and seven foreign; the statement on the wire the morning of July 23); [[w.farrell-richard-nixon]], 274, 280 (the Fifth Avenue meeting and its terms; the dinner with Rockefeller); [[w.black-richard-m-nixon]], 396 (the Fifth Avenue meeting and statement); [[w.wicker-one-of-us]], 224 (July 22; "increased expenditures" for the military). [[w.kabaservice-rule-and-ruin]], 28–29 (Nixon to New York, July 22, unknown to several of his aides; the night at Rockefeller''s Fifth Avenue apartment; the fourteen-point statement the next morning; the civil rights plank redrawn). Check: Kabaservice, 28, has Rockefeller not want second place and Nixon later say he did not offer it. Rockefeller''s statement in the morning, Nixon''s flight that afternoon: [[w.white-making-of-the-president]], 196; [[w.nixon-six-crises]], 314. Check: Kallina, [[w.kallina-kennedy-v-nixon]], 94, puts the conference at which Nixon raises second place on July 23. Check: CQ (July 29, 1960, 1344) prints the defense text "There must be no price ceiling on America''s security.". Check: Wicker, 224, dates the joint statement July 22. To check: [[w.persico-imperial-rockefeller]]; [[w.pietrusza-1960]]; [[w.frank-ike-and-dick]]; Nixon, interview with Jonathan Aitken, July 1989 (cited by [[w.aitken-nixon]], ch. 13 n.83); Richard Norton Smith, *On His Own Terms* (2014) (cited by [[w.farrell-richard-nixon]], 274). Names: Nixon, Rockefeller, Kissinger. Check: Gifford, 52, has the meeting "the Saturday before the convention opened"; 76, July 22, a Friday. Check: White, 22, puts Nixon''s visit on "Saturday, July 23," and a seven-hour meeting. Check: in *Six Crises*, 314, Nixon does not offer Rockefeller second place, and Rockefeller says he does not want it; [[w.nixon-rn]], 215, has the offer.'
+        from: git merge lists/cal/196007.yaml
+      - field: src
+        ours:
+          c: fabd8bb1
+          rows:
+            - 'w.perlstein-before-the-storm 81–84: 1, 2'
+            - 'via w.perlstein-before-the-storm 84 n.1: 2'
+            - 'w.young-two-suns-of-the 27: 1'
+            - 'w.kallina-kennedy-v-nixon 91–92: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27a: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27b: 1, 2'
+            - 'w.gifford-center-cannot-hold 52–53: 1, 2'
+            - 'w.gifford-center-cannot-hold 76: 1'
+            - 'w.gifford-center-cannot-hold 154–55: 2'
+            - 'w.nixon-rn 215: 1, 5, 6'
+            - 'w.kabaservice-rule-and-ruin 28–29: 1, 2, 6'
+            - 'w.nixon-six-crises 314–16: 1, 6'
+            - 'w.white-making-of-the-president 196–99, 388–90: 1, 2, 5, 6'
+            - 'w.goldberg-barry-goldwater 145: 1, 2, 5, 6'
+            - 'w.smith-on-his-own-terms 343–45: 1, 2, 5, 6'
+            - 'w.novak-agony-of-the-g 22–23: 1, 2'
+            - 'w.smith-on-his-own-terms 345: 7'
+            - 'w.smith-on-his-own-terms 344–45: 8'
+            - 'w.ambrose-nixon-1987 551: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report July 29, 1960, 1337: 11'
+            - 'w.cq-weekly-report July 29, 1960, 1344: 10, 12'
+            - 'w.cq-weekly-report July 29, 1960, 1335: 13'
+            - 'w.buchanan-greatest-comeback 22: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report Sept. 16, 1960, 1580: 14'
+            - 'w.gellman-campaign-of-the-century 121: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.aitken-nixon ch. 13 at n.83: ?'
+            - 'w.farrell-richard-nixon 274, 280: ?'
+            - 'w.black-richard-m-nixon 396: ?'
+            - 'w.wicker-one-of-us 224: ?'
+            - 'via w.ambrose-nixon-1987 552 n.61: 1, 7, 15, 16, 17'
+            - 'via w.gellman-campaign-of-the-century 121 n.10a: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.10b: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.10c: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.10d: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.10e: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.11a: 6, 16, 11'
+            - 'via w.gellman-campaign-of-the-century 121 n.11b: 6, 16, 11'
+        theirs:
+          c: fabd8bb1
+          rows:
+            - 'w.perlstein-before-the-storm 81–84: 1, 2'
+            - 'via w.perlstein-before-the-storm 84 n.1: 2'
+            - 'w.young-two-suns-of-the 27: 1'
+            - 'w.kallina-kennedy-v-nixon 91–92: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27a: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27b: 1, 2'
+            - 'w.gifford-center-cannot-hold 52–53: 1, 2'
+            - 'w.gifford-center-cannot-hold 76: 1'
+            - 'w.gifford-center-cannot-hold 154–55: 2'
+            - 'w.nixon-rn 215: 1, 5, 6'
+            - 'w.kabaservice-rule-and-ruin 28–29: 1, 2, 6'
+            - 'w.nixon-six-crises 314–16: 1, 6'
+            - 'w.white-making-of-the-president 196–99, 388–90: 1, 2, 5, 6'
+            - 'w.goldberg-barry-goldwater 145: 1, 2, 5, 6'
+            - 'w.smith-on-his-own-terms 343–45: 1, 2, 5, 6'
+            - 'w.novak-agony-of-the-g 22–23: 1, 2'
+            - 'w.smith-on-his-own-terms 345: 7'
+            - 'w.smith-on-his-own-terms 344–45: 8'
+            - 'w.ambrose-nixon-1987 551: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report July 29, 1960, 1337: 11'
+            - 'w.cq-weekly-report July 29, 1960, 1344: 10, 12'
+            - 'w.cq-weekly-report July 29, 1960, 1335: 13'
+            - 'w.buchanan-greatest-comeback 22: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report Sept. 16, 1960, 1580: 14'
+            - 'w.gellman-campaign-of-the-century 121: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.aitken-nixon ch. 13 at n.83: ?'
+            - 'w.farrell-richard-nixon 274, 280: ?'
+            - 'w.black-richard-m-nixon 396: ?'
+            - 'w.wicker-one-of-us 224: ?'
+            - 'via w.gellman-campaign-of-the-century 122 n.13: 5'
+            - 'via w.ambrose-nixon-1987 552 n.61: 1, 7, 15, 16, 17'
+            - 'via w.gellman-campaign-of-the-century 121 n.10: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.11: 6, 16, 11'
+            - 'w.beschloss-mayday 327: 1'
+        base:
+          c: fabd8bb1
+          rows:
+            - 'w.perlstein-before-the-storm 81–84: 1, 2'
+            - 'via w.perlstein-before-the-storm 84 n.1: 2'
+            - 'w.young-two-suns-of-the 27: 1'
+            - 'w.kallina-kennedy-v-nixon 91–92: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27a: 1, 2'
+            - 'via w.kallina-kennedy-v-nixon 92 n.27b: 1, 2'
+            - 'w.gifford-center-cannot-hold 52–53: 1, 2'
+            - 'w.gifford-center-cannot-hold 76: 1'
+            - 'w.gifford-center-cannot-hold 154–55: 2'
+            - 'w.nixon-rn 215: 1, 5, 6'
+            - 'w.kabaservice-rule-and-ruin 28–29: 1, 2, 6'
+            - 'w.nixon-six-crises 314–16: 1, 6'
+            - 'w.white-making-of-the-president 196–99, 388–90: 1, 2, 5, 6'
+            - 'w.goldberg-barry-goldwater 145: 1, 2, 5, 6'
+            - 'w.smith-on-his-own-terms 343–45: 1, 2, 5, 6'
+            - 'w.novak-agony-of-the-g 22–23: 1, 2'
+            - 'w.smith-on-his-own-terms 345: 7'
+            - 'w.smith-on-his-own-terms 344–45: 8'
+            - 'w.ambrose-nixon-1987 551: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report July 29, 1960, 1337: 11'
+            - 'w.cq-weekly-report July 29, 1960, 1344: 10, 12'
+            - 'w.cq-weekly-report July 29, 1960, 1335: 13'
+            - 'w.buchanan-greatest-comeback 22: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.cq-weekly-report Sept. 16, 1960, 1580: 14'
+            - 'w.gellman-campaign-of-the-century 121: 1, 2, 7, 5, 6, 8, 15, 16, 17'
+            - 'w.aitken-nixon ch. 13 at n.83: ?'
+            - 'w.farrell-richard-nixon 274, 280: ?'
+            - 'w.black-richard-m-nixon 396: ?'
+            - 'w.wicker-one-of-us 224: ?'
+            - 'via w.gellman-campaign-of-the-century 122 n.13: 5'
+            - 'via w.ambrose-nixon-1987 552 n.61: 1, 7, 15, 16, 17'
+            - 'via w.gellman-campaign-of-the-century 121 n.10: 1, 2, 10'
+            - 'via w.gellman-campaign-of-the-century 121 n.11: 6, 16, 11'
+        from: git merge lists/cal/196007.yaml
     short: the Treaty of Fifth Avenue
   - id: cal.1960-07-22.elections-1960-2
     when: July 22
@@ -28365,8 +28923,17 @@ entries:
     also: [elections-1960-rockefeller]
     follows:
       - cal.1960-07-22.elections-1960-4
-    c: New York. Nixon arrives secretly at 7:30 in the evening with his one aide, Major Donald Hughes, and drives directly to Rockefeller's triplex apartment at 810 Fifth Avenue.
-    n: '[[w.white-making-of-the-president]], 197 ("at 7:30 in the evening"); [[w.perlstein-before-the-storm]], 81 (Perlstein has the arrival "Friday, July 23"; July 22 was the Friday); [[w.nixon-six-crises]], 314 (the flight, Friday afternoon, July 22; dinner at the apartment); [[w.kallina-kennedy-v-nixon]], 91 (straight to the apartment); [[w.buchanan-greatest-comeback]], 100 (the Fifth Avenue compact). See [[cal.1960-07-22.elections-1960-2]]. Names: Nixon, Rockefeller. Check: the day, Perlstein 81 against White and *Six Crises*.'
+    c: New York. Nixon arrives secretly at 7:30 in the evening with his one aide, Major Donald Hughes, and drives directly to Rockefeller's triplex apartment at 810 Fifth Avenue.{1}
+    n: '[[w.white-making-of-the-president]], 197 ("at 7:30 in the evening"); [[w.perlstein-before-the-storm]], 81 (Perlstein has the arrival "Friday, July 23"; July 22 was the Friday); [[w.nixon-six-crises]], 314 (the flight, Friday afternoon, July 22; dinner at the apartment); [[w.kallina-kennedy-v-nixon]], 91 (straight to the apartment); [[w.buchanan-greatest-comeback]], 100 (the Fifth Avenue compact); [[w.beschloss-mayday]], 327. See [[cal.1960-07-22.elections-1960-2]]. Names: Nixon, Rockefeller. Check: the day, Perlstein 81 against White and *Six Crises*.'
+    src:
+      c: ca6769f0
+      rows:
+        - 'w.white-making-of-the-president 197: ?'
+        - 'w.perlstein-before-the-storm 81: ?'
+        - 'w.nixon-six-crises 314: ?'
+        - 'w.kallina-kennedy-v-nixon 91: ?'
+        - 'w.buchanan-greatest-comeback 100: ?'
+        - 'w.beschloss-mayday 327: 1'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, city:new-york, state:ny, a:place:new-york-city]
     time_zone: America/New_York
   - id: cal.1960-07-22.china
@@ -29056,7 +29623,7 @@ entries:
       '5': '3'
       '6': '5'
       '7': '5'
-    n: 'Telegrams to Senators Kennedy and Johnson Offering Them Briefings by the Central Intelligence Agency, [1960–61 Pub. Papers 582](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=634) (July 18). [[w.nixon-six-crises]], 354 n. (the briefing, July 23, at Hyannis Port). [[w.white-making-of-the-president]], 249 (Dulles sent by Eisenhower; "any good news in that black bag"); [[w.pfeiffer-official-history-of-the]], III, 269–70, and 270 n.24 (Dulles briefs Kennedy July 23 at Eisenhower''s direction; the memorandum to the President reports each briefing, two hours, on relations with the Soviet Union, Berlin, the Congo and Cuba); [[w.jackson-allen-welsh-dulles-vol-5]], 126; [[w.ambrose-nixon-1987]], 591 (the briefing); [[w.gellman-campaign-of-the-century]], 132; [[w.gellman-president-and-the-apprentice]], 551 (the briefing of more than two hours, the Congo and Cuba among the trouble spots); [[w.wicker-one-of-us]], 232, 255 (the briefing at Hyannis Port, on Cuba; Wicker dates the question of the missile gap Aug. 3 and has Dulles answer evasively); [[w.beschloss-crisis-years]], 26. Check: Wicker, 255, has Kennedy ask Dulles about the missile gap on Aug. 3 and get an evasive reply, the day of Dulles''s report to Eisenhower ([[cal.1960-08-03.cuba-bay-of-pigs]]). Check: Wicker, 232, has the July 23 briefing cover Cuban affairs. To check: [[w.helgerson-getting-to-know-the]]; [*New York Times*, July 24, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/24/issue.html) (cited by [[w.nixon-six-crises]], 354 n.); Memorandum for the President, Aug. 3, 1960, Dulles papers, box 13 (cited by [[w.gellman-campaign-of-the-century]], 132 n.5); [[w.bay-of-pigs-declassified]], 273–74 (cited by [[w.gellman-president-and-the-apprentice]], 551 n.34). Names: Dulles, Kennedy, Eisenhower.'
+    n: 'Telegrams to Senators Kennedy and Johnson Offering Them Briefings by the Central Intelligence Agency, [1960–61 Pub. Papers 582](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=634) (July 18). [[w.nixon-six-crises]], 354 n. (the briefing, July 23, at Hyannis Port). [[w.white-making-of-the-president]], 249 (Dulles sent by Eisenhower; "any good news in that black bag"); [[w.pfeiffer-official-history-of-the]], III, 269–70, and 270 n.24 (Dulles briefs Kennedy July 23 at Eisenhower''s direction; the memorandum to the President reports each briefing, two hours, on relations with the Soviet Union, Berlin, the Congo and Cuba); [[w.jackson-allen-welsh-dulles-vol-5]], 126; [[w.ambrose-nixon-1987]], 591 (the briefing); [[w.gellman-campaign-of-the-century]], 132; [[w.gellman-president-and-the-apprentice]], 551 (the briefing of more than two hours, the Congo and Cuba among the trouble spots); [[w.wicker-one-of-us]], 232, 255 (the briefing at Hyannis Port, on Cuba; Wicker dates the question of the missile gap Aug. 3 and has Dulles answer evasively); [[w.beschloss-crisis-years]], 26; [[w.beschloss-mayday]], 339. Check: Wicker, 255, has Kennedy ask Dulles about the missile gap on Aug. 3 and get an evasive reply, the day of Dulles''s report to Eisenhower ([[cal.1960-08-03.cuba-bay-of-pigs]]). Check: Wicker, 232, has the July 23 briefing cover Cuban affairs. Check: Beschloss, *Mayday*, 339, puts Dulles''s flight to Hyannis Port in August. Check: Beschloss, 26, puts the briefing in August. To check: [[w.helgerson-getting-to-know-the]]; [*New York Times*, July 24, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/24/issue.html) (cited by [[w.nixon-six-crises]], 354 n.); Memorandum for the President, Aug. 3, 1960, Dulles papers, box 13 (cited by [[w.gellman-campaign-of-the-century]], 132 n.5); [[w.bay-of-pigs-declassified]], 273–74 (cited by [[w.gellman-president-and-the-apprentice]], 551 n.34). Names: Dulles, Kennedy, Eisenhower.'
     src:
       c: daffc89a
       rows:
@@ -29077,6 +29644,55 @@ entries:
       text:
         - 'Pfeiffer (1979): WH/4 prepared a detailed Cuban briefing paper for this briefing, but there is no sign that Dulles went into any specifics of the Agency''s anti-Castro plans ([[w.pfeiffer-official-history-of-the]], III, 102–03, and 103 n.85).'
     tags: [name:dulles-allen-w, name:kennedy-john-f, name:eisenhower-dwight-d, name:johnson-lyndon-b, a:place:hyannis-port, a:place:washington, a:polity:prc, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: daffc89a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=634: 1'
+            - 'w.nixon-six-crises 354: 1'
+            - 'via w.nixon-six-crises 354 n.star-a: 1'
+            - 'w.white-making-of-the-president 249: 1'
+            - 'w.pfeiffer-official-history-of-the III, 269–70, and 270 n.24: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-5 126: 2'
+            - 'w.ambrose-nixon-1987 591: ?'
+            - 'w.gellman-campaign-of-the-century 132: 4, 6, 7'
+            - 'w.gellman-president-and-the-apprentice 551: ?'
+            - 'w.wicker-one-of-us 232, 255: ?'
+            - 'w.beschloss-crisis-years 26: 1, 2, 4, 6, 7'
+            - 'via w.gellman-campaign-of-the-century 132 n.5a: 1, 4, 6, 7'
+        theirs:
+          c: daffc89a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=634: 1'
+            - 'w.nixon-six-crises 354: 1'
+            - 'via w.nixon-six-crises 354 n.star-a: 1'
+            - 'w.white-making-of-the-president 249: 1'
+            - 'w.pfeiffer-official-history-of-the III, 269–70, and 270 n.24: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-5 126: 2'
+            - 'w.ambrose-nixon-1987 591: ?'
+            - 'w.gellman-campaign-of-the-century 132: 4, 6, 7'
+            - 'w.gellman-president-and-the-apprentice 551: ?'
+            - 'w.wicker-one-of-us 232, 255: ?'
+            - 'via w.gellman-campaign-of-the-century 132 n.5: 4, 7, 6'
+            - 'w.beschloss-crisis-years 26: 1, 4'
+            - 'w.beschloss-mayday 339: 1'
+        base:
+          c: daffc89a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=634: 1'
+            - 'w.nixon-six-crises 354: 1'
+            - 'via w.nixon-six-crises 354 n.star-a: 1'
+            - 'w.white-making-of-the-president 249: 1'
+            - 'w.pfeiffer-official-history-of-the III, 269–70, and 270 n.24: ?'
+            - 'w.jackson-allen-welsh-dulles-vol-5 126: 2'
+            - 'w.ambrose-nixon-1987 591: ?'
+            - 'w.gellman-campaign-of-the-century 132: 4, 6, 7'
+            - 'w.gellman-president-and-the-apprentice 551: ?'
+            - 'w.wicker-one-of-us 232, 255: ?'
+            - 'via w.gellman-campaign-of-the-century 132 n.5: 4, 7, 6'
+            - 'w.beschloss-crisis-years 26: 1, 2, 4, 6, 7'
+        from: git merge lists/cal/196007.yaml
     time_range:
       - 1960-07-23T13:00Z
       - 1960-07-23T21:00Z
@@ -29164,15 +29780,19 @@ entries:
     also: [republican-party]
     follows:
       - cal.1960-07-23.elections-1960-rockefeller-6
-    c: 'Newport, R.I. Eisenhower, in private, of Rockefeller: "personal treachery." At his direction Hagerty telephones Percy in Chicago: the revised defense plank unacceptable to the White House.{1} Late in the afternoon he tells Hagerty that he will take no part in choosing the vice presidential nominee unless asked, nor try to influence the platform. Reporters asking about the Nixon–Rockefeller agreement get Hagerty''s "No comment."{2} By Lucius Clay''s description of Eisenhower that weekend, rockets with the thrust the President developed on Saturday morning would leave no worry about Khrushchev.{3}'
-    n: '[[w.smith-on-his-own-terms]], 346; [[w.gellman-campaign-of-the-century]], 123; [[w.aitken-nixon]], ch. 13 at n.84. The order: after [[cal.1960-07-23.elections-1960-rockefeller-6]], [[w.gellman-campaign-of-the-century]], 123 (the call at 12:30, the word to Hagerty late in the afternoon). To check: [[w.rorabaugh-real-making-of-the]], 111 (cited by [[w.smith-on-his-own-terms]], 346); David, *Presidential Election and Transition*, 30 (cited by [[w.gellman-campaign-of-the-century]], 123 n.17); British Embassy telegram 417, Aug. 6, 1960, PRO FO 371/148578 (cited by [[w.aitken-nixon]], ch. 13 n.84). See [[cal.1960-07-22.elections-1960]]. Names: Eisenhower, Hagerty, Percy, Rockefeller, Clay.'
+    c: 'Newport, R.I. Eisenhower, in private, of Rockefeller: "personal treachery."{4} At his direction Hagerty telephones Percy in Chicago: the revised defense plank unacceptable to the White House.{5} Late in the afternoon he tells Hagerty that he will take no part in choosing the vice presidential nominee unless asked, nor try to influence the platform. Reporters asking about the Nixon–Rockefeller agreement get Hagerty''s "No comment."{2} By Lucius Clay''s description of Eisenhower that weekend, rockets with the thrust the President developed on Saturday morning would leave no worry about Khrushchev.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.smith-on-his-own-terms]], 346; [[w.gellman-campaign-of-the-century]], 123; [[w.aitken-nixon]], ch. 13 at n.84. [[w.beschloss-mayday]], 328. The order: after [[cal.1960-07-23.elections-1960-rockefeller-6]], [[w.gellman-campaign-of-the-century]], 123 (the call at 12:30, the word to Hagerty late in the afternoon). To check: [[w.rorabaugh-real-making-of-the]], 111 (cited by [[w.smith-on-his-own-terms]], 346); David, *Presidential Election and Transition*, 30 (cited by [[w.gellman-campaign-of-the-century]], 123 n.17); British Embassy telegram 417, Aug. 6, 1960, PRO FO 371/148578 (cited by [[w.aitken-nixon]], ch. 13 n.84). See [[cal.1960-07-22.elections-1960]]. Names: Eisenhower, Hagerty, Percy, Rockefeller, Clay.'
     src:
       c: 398ae6e8
       rows:
-        - 'w.smith-on-his-own-terms 346: 1'
+        - 'w.smith-on-his-own-terms 346: 4, 5'
         - 'w.gellman-campaign-of-the-century 123: 2'
         - 'w.aitken-nixon ch. 13 at n.84: 3'
         - 'via w.gellman-campaign-of-the-century 123 n.17: 2'
+        - 'w.beschloss-mayday 328: 4'
     tags: [name:eisenhower-dwight-d, name:hagerty-james-c, name:percy-charles-h, name:rockefeller-nelson, a:place:newport, a:place:chicago, name:clay-lucius-d]
     time_range:
       - 1960-07-23T13:00Z
@@ -29492,7 +30112,10 @@ entries:
     also: [elections-1960-rockefeller, republican-party]
     follows:
       - cal.1960-07-23.elections-1960-5
-    c: 'New York, Chicago and Washington. The Rockefeller statement, edited and mimeographed at the apartment, goes to the national press by five in the morning: "The Vice-President and I met today at my home in New York City. The meeting took place at the Vice-President''s request." The Associated Press is first into print with the news.{1} Nixon releases a short statement of his own: all agree on the platform''s "basic philosophy," and he and the Governor concur on the "important issues." Rockefeller telephones Percy at 4:30 a.m. with the changes.{2} The press calls it "The Compact of Fifth Avenue."{3}'
+    c: 'New York, Chicago and Washington.{4} The Rockefeller statement, edited and mimeographed at the apartment, goes to the national press by five in the morning: "The Vice-President and I met today at my home in New York City. The meeting took place at the Vice-President''s request." The Associated Press is first into print with the news.{5} Nixon releases a short statement of his own: all agree on the platform''s "basic philosophy," and he and the Governor concur on the "important issues." Rockefeller telephones Percy at 4:30 a.m. with the changes.{2} The press calls it "The Compact of Fifth Avenue."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.white-making-of-the-president]], 198 (the opening words; "By five in the morning"; the text, Appendix B, 388–90); [[w.perlstein-before-the-storm]], 82, 84 ("a 5 a.m. release"; the AP first into print at dawn, in the press room at the Hilton); [[w.kallina-kennedy-v-nixon]], 92 (released early Saturday morning); [[w.gellman-campaign-of-the-century]], 121; [[w.farrell-richard-nixon]], 274. To check: [[w.klein-making-it-perfectly-clear]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10); [[w.scott-come-to-the-party]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10). See [[cal.1960-07-22.elections-1960]]. Names: Rockefeller, Nixon, Percy.'
     src:
       c: 77c2efcc
@@ -29508,6 +30131,46 @@ entries:
         - 'via w.gellman-campaign-of-the-century 121 n.10d: 2, 3'
         - 'via w.gellman-campaign-of-the-century 121 n.10e: 2, 3'
     tags: [name:rockefeller-nelson, name:nixon-richard-m, city:new-york, state:ny, a:place:new-york-city, a:place:chicago, a:place:washington, name:percy-charles-h]
+    conflict:
+      - field: n
+        ours: '[[w.white-making-of-the-president]], 198 (the opening words; "By five in the morning"; the text, Appendix B, 388–90); [[w.perlstein-before-the-storm]], 82, 84 ("a 5 a.m. release"; the AP first into print at dawn, in the press room at the Hilton); [[w.kallina-kennedy-v-nixon]], 92 (released early Saturday morning); [[w.gellman-campaign-of-the-century]], 121; [[w.farrell-richard-nixon]], 274. To check: [[w.klein-making-it-perfectly-clear]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10); [[w.scott-come-to-the-party]] (cited by [[w.gellman-campaign-of-the-century]], 121 n.10). See [[cal.1960-07-22.elections-1960]]. Names: Rockefeller, Nixon, Percy.'
+        theirs: '[[w.white-making-of-the-president]], 198 (the opening words; "By five in the morning"; the text, Appendix B, 388–90); [[w.perlstein-before-the-storm]], 82, 84 ("a 5 a.m. release"; the AP first into print at dawn, in the press room at the Hilton); [[w.kallina-kennedy-v-nixon]], 92 (released early Saturday morning); [[w.gellman-campaign-of-the-century]], 121; [[w.farrell-richard-nixon]], 274; [[w.beschloss-mayday]], 327. See [[cal.1960-07-22.elections-1960]]. Names: Rockefeller, Nixon, Percy.'
+        base: '[[w.white-making-of-the-president]], 198 (the opening words; "By five in the morning"; the text, Appendix B, 388–90); [[w.perlstein-before-the-storm]], 82, 84 ("a 5 a.m. release"; the AP first into print at dawn, in the press room at the Hilton); [[w.kallina-kennedy-v-nixon]], 92 (released early Saturday morning); [[w.gellman-campaign-of-the-century]], 121; [[w.farrell-richard-nixon]], 274. See [[cal.1960-07-22.elections-1960]]. Names: Rockefeller, Nixon, Percy.'
+        from: git merge lists/cal/196007.yaml
+      - field: src
+        ours:
+          c: 77c2efcc
+          rows:
+            - 'w.white-making-of-the-president 198: ?'
+            - 'w.perlstein-before-the-storm 82, 84: ?'
+            - 'w.kallina-kennedy-v-nixon 92: ?'
+            - 'w.gellman-campaign-of-the-century 121: 2'
+            - 'w.farrell-richard-nixon 274: 3'
+            - 'via w.gellman-campaign-of-the-century 121 n.10a: 2'
+            - 'via w.gellman-campaign-of-the-century 121 n.10b: 2'
+            - 'via w.gellman-campaign-of-the-century 121 n.10c: 2'
+            - 'via w.gellman-campaign-of-the-century 121 n.10d: 2, 3'
+            - 'via w.gellman-campaign-of-the-century 121 n.10e: 2, 3'
+        theirs:
+          c: 77c2efcc
+          rows:
+            - 'w.white-making-of-the-president 198: ?'
+            - 'w.perlstein-before-the-storm 82, 84: ?'
+            - 'w.kallina-kennedy-v-nixon 92: ?'
+            - 'w.gellman-campaign-of-the-century 121: 2'
+            - 'w.farrell-richard-nixon 274: 3'
+            - 'via w.gellman-campaign-of-the-century 121 n.10: 2'
+            - 'w.beschloss-mayday 327: 5'
+        base:
+          c: 77c2efcc
+          rows:
+            - 'w.white-making-of-the-president 198: ?'
+            - 'w.perlstein-before-the-storm 82, 84: ?'
+            - 'w.kallina-kennedy-v-nixon 92: ?'
+            - 'w.gellman-campaign-of-the-century 121: 2'
+            - 'w.farrell-richard-nixon 274: 3'
+            - 'via w.gellman-campaign-of-the-century 121 n.10: 2'
+        from: git merge lists/cal/196007.yaml
     time_zone: America/New_York
   - id: cal.1960-07-23.elections-1960-chicago
     when: July 23
@@ -29559,10 +30222,13 @@ entries:
     follows:
       - cal.1960-07-23.elections-1960-chicago-2
       - cal.1960-07-23.elections-1960-rockefeller-3
-    c: 'Chicago, 10 a.m. Goldwater, at the press conference called to release his Arizona and South Carolina delegates to Nixon, tears up his statement and speaks from notes: Nixon''s "overtures and concessions to the liberals" are "a sell-out on nearly every point"; "I believe this to be immoral politics." If Nixon folds before "a spokesman for the ultra-liberals," he will fight Rockefeller''s platform changes on the floor. The Fourteen Points "will live in history as the Munich of the Republican Party," a surrender that guarantees "Republican defeat in November."{1} Edna Coerver prepares his remarks for release, toning them down slightly.{2} Of his plan to withdraw and release his delegates before the convention opened, he says "that could wait."{3}'
-    n: '[[w.perlstein-before-the-storm]], 85 ("scheduled for a 10 a.m. press conference"); [[w.white-making-of-the-president]], 199 (the "surrender," the "Munich of the Republican Party," the guarantee of defeat); [[w.young-two-suns-of-the]], 27 (Goldwater''s "Munich"); [[w.white-suite-3505]], 22 (Goldwater''s "Munich"); [[w.goldberg-barry-goldwater]], 145 (Goldwater: "surrender to Rockefeller," "immoral politics," "the Munich of the Republican Party"); [[w.smith-on-his-own-terms]], 346 (Goldwater: "the Munich of the Republican Party," dictated by "a spokesman for the ultra-liberals"); [[w.gifford-center-cannot-hold]], 154–55 (Goldwater''s press conference); [[w.kabaservice-rule-and-ruin]], 28–29 (Goldwater''s "Republican Munich"); [[w.perlstein-before-the-storm]], 85 (Coerver); [[w.goldberg-barry-goldwater]], 145 (the plan; "that could wait"); [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.buchanan-greatest-comeback]], 22 (''the Munich of the Republican Party''); [[w.aitken-nixon]], ch. 13 at n.82 ("The Munich of the Republican Party"; "Surrender on Fifth Avenue" the conservatives'' label). [[w.farrell-richard-nixon]], 274 ("Munich"). Check: Goldberg, 145, gives "that could wait" without saying where Goldwater said it. Check: Gellman, 122, calls it a press conference "on the twenty-third" without the hour. The order: after [[cal.1960-07-23.elections-1960-rockefeller-5]], [[w.cq-weekly-report]], July 29, 1960, 1344. To check: Nixon private archives, Woodcliff Lake, Box 38, 2 (cited by [[w.aitken-nixon]], ch. 13 n.81); [[w.parmet-richard-nixon-and-his]], 386 (n.82). See [[cal.1960-07-22.elections-1960]], which holds the Fifth Avenue statement''s bibliography. Names: Goldwater, Nixon, Rockefeller.'
+    c: 'Chicago, 10 a.m. Goldwater, at the press conference called to release his Arizona and South Carolina delegates to Nixon, tears up his statement and speaks from notes: Nixon''s "overtures and concessions to the liberals" are "a sell-out on nearly every point"; "I believe this to be immoral politics." If Nixon folds before "a spokesman for the ultra-liberals," he will fight Rockefeller''s platform changes on the floor.{4} The Fourteen Points "will live in history as the Munich of the Republican Party," a surrender that guarantees "Republican defeat in November." His remarks are readied for release.{5}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.perlstein-before-the-storm]], 85 ("scheduled for a 10 a.m. press conference"); [[w.white-making-of-the-president]], 199 (the "surrender," the "Munich of the Republican Party," the guarantee of defeat); [[w.young-two-suns-of-the]], 27 (Goldwater''s "Munich"); [[w.white-suite-3505]], 22 (Goldwater''s "Munich"); [[w.goldberg-barry-goldwater]], 145 (Goldwater: "surrender to Rockefeller," "immoral politics," "the Munich of the Republican Party"); [[w.smith-on-his-own-terms]], 346 (Goldwater: "the Munich of the Republican Party," dictated by "a spokesman for the ultra-liberals"); [[w.gifford-center-cannot-hold]], 154–55 (Goldwater''s press conference); [[w.kabaservice-rule-and-ruin]], 28–29 (Goldwater''s "Republican Munich"); [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.buchanan-greatest-comeback]], 22 (''the Munich of the Republican Party''); [[w.aitken-nixon]], ch. 13 at n.82 ("The Munich of the Republican Party"; "Surrender on Fifth Avenue" the conservatives'' label). [[w.farrell-richard-nixon]], 274 ("Munich"); [[w.beschloss-mayday]], 328. Check: Gellman, 122, calls it a press conference "on the twenty-third" without the hour. The order: after [[cal.1960-07-23.elections-1960-rockefeller-5]], [[w.cq-weekly-report]], July 29, 1960, 1344. To check: Nixon private archives, Woodcliff Lake, Box 38, 2 (cited by [[w.aitken-nixon]], ch. 13 n.81); [[w.parmet-richard-nixon-and-his]], 386 (n.82). See [[cal.1960-07-22.elections-1960]], which holds the Fifth Avenue statement''s bibliography. Names: Goldwater, Nixon, Rockefeller.'
     src:
-      c: 8afb8f3c
+      c: f07d77ff
       rows:
         - 'w.white-making-of-the-president 199: ?'
         - 'w.young-two-suns-of-the 27: ?'
@@ -29570,16 +30236,27 @@ entries:
         - 'w.smith-on-his-own-terms 346: ?'
         - 'w.gifford-center-cannot-hold 154–55: ?'
         - 'w.kabaservice-rule-and-ruin 28–29: ?'
-        - 'via w.perlstein-before-the-storm 85 n.2: 1'
-        - 'via w.perlstein-before-the-storm 85 n.3: 1'
-        - 'via w.goldberg-barry-goldwater 145 n.149: 1'
-        - 'w.perlstein-before-the-storm 85: 2'
-        - 'w.goldberg-barry-goldwater 145: 3'
+        - 'via w.perlstein-before-the-storm 85 n.2: 4, 5'
+        - 'via w.perlstein-before-the-storm 85 n.3: 4, 5'
+        - 'via w.goldberg-barry-goldwater 145 n.149: 4, 5'
         - 'w.cq-weekly-report July 29, 1960, 1344: date'
         - 'w.buchanan-greatest-comeback 22: ?'
         - 'w.aitken-nixon ch. 13 at n.82: ?'
         - 'w.farrell-richard-nixon 274: ?'
+        - 'w.beschloss-mayday 328: 5'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:rockefeller-nelson, city:chicago, state:il, a:place:chicago, a:place:arizona, a:place:south-carolina, a:place:munich]
+    time_zone: America/Chicago
+  - id: cal.1960-07-23.elections-1960-chicago-5
+    when: July 23
+    date: '1960-07-23'
+    time: 1960-07-23T15:00Z
+    place: chicago
+    thread: elections-1960-chicago
+    also: [goldwater, elections-1960]
+    part_of: cal.1960-07-23.elections-1960-chicago-3
+    c: Chicago. Edna Coerver prepares Goldwater's press-conference remarks for release, toning them down slightly. Of his plan to withdraw and release his delegates before the convention opened, he says "that could wait."
+    n: '[[w.perlstein-before-the-storm]], 85 (Coerver); [[w.goldberg-barry-goldwater]], 145 (the plan; "that could wait"). Names: Coerver, Goldwater. Check: Goldberg, 145, gives "that could wait" without saying where Goldwater said it.'
+    tags: [name:goldwater-barry-m]
     time_zone: America/Chicago
   - id: cal.1960-07-23.elections-1960-chicago-4
     when: July 23
@@ -30168,6 +30845,21 @@ entries:
     c: The Shah announces that Iran recognized Israel de facto about ten years before, and has had no mission at Tel Aviv only for budgetary reasons. The U.A.R. breaks diplomatic relations with Tehran over it, and a violent religious campaign against the Shah follows.
     n: '[[w.ddf-1960]], II, no. 149, 423 n.2. Names: the Shah. Check: the day of the break; the place.'
     tags: [name:pahlavi-mohammed-reza, polity:ir, polity:il, polity:uar, a:polity:ir, a:polity:il, a:place:tel-aviv, a:place:tehran]
+  - id: cal.1960-07-23.elections-1960-rockefeller-7
+    when: July 23
+    date: '1960-07-23'
+    place: newport
+    thread: elections-1960-rockefeller
+    also: [republican-party]
+    part_of: cal.1960-07-23.elections-1960-rockefeller-6
+    c: Newport. Eisenhower calls Nixon to say it would be hard for him to support a platform that did not show "respect for the record of the Republican administration".
+    n: '[[w.beschloss-mayday]], 328. To check: [[w.eisenhower-white-house-years]], 595; [[w.ambrose-eisenhower]], II, 597–98 (cited by [[w.beschloss-mayday]], 328, n.). Names: Nixon, Eisenhower. Check: whether this is the call of 12:30 (the page gives no hour).'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+    time_range:
+      - 1960-07-23T13:00Z
+      - 1960-07-23T21:00Z
+    time_band: workday daytime
+    time_zone: America/New_York
   - id: cal.1960-07-24.elections-1960
     when: July 24
     date: '1960-07-24'
@@ -33142,7 +33834,7 @@ entries:
     place: nyc
     thread: soviet-union
     c: 'Security Council on the RB-47: the Soviet complaint rejected, 2–9;{1} the American resolution for an inquiry, and an Italian one for the Red Cross, vetoed.{2} Lodge''s resolution asks an investigation of Soviet conduct in the incident, denying any American "aggression" and charging Soviet hypocrisy, since its planes and ships have spied off Alaska and the East Coast for years.{3}'
-    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (editorial note), [161](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d161) (Eisenhower, July 19). The Council met at 3 p.m. and rose at 9.25 p.m.: [S/PV.883](https://undocs.org/S/PV.883). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. [[w.gellman-campaign-of-the-century]], 127–28; [[w.ddf-1960]], II, no. 55, 180 n.3. Check: the day; FRUS 1958–60, II, doc. 196 n.4 puts the votes on the U.S. and Italian resolutions, and the Soviet vetoes, on July 29 (S/PV.883 and Add.1). To check: *Boston Globe*, July 27, 1960 (cited by [[w.gellman-campaign-of-the-century]], 128 n.39); [[w.scott-come-to-the-party]], 173 (cited by [[w.gellman-campaign-of-the-century]], 128 n.39). See [[cal.1960-07-11.soviet-union]]. Names: Lodge.'
+    n: 'FRUS 1958–60, X, pt. 1, docs. [157](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157) (editorial note), [161](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d161) (Eisenhower, July 19). The Council met at 3 p.m. and rose at 9.25 p.m.: [S/PV.883](https://undocs.org/S/PV.883). [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. [[w.gellman-campaign-of-the-century]], 127–28; [[w.ddf-1960]], II, no. 55, 180 n.3. [[w.beschloss-mayday]], 322. Check: the day; FRUS 1958–60, II, doc. 196 n.4 puts the votes on the U.S. and Italian resolutions, and the Soviet vetoes, on July 29 (S/PV.883 and Add.1). To check: *Boston Globe*, July 27, 1960 (cited by [[w.gellman-campaign-of-the-century]], 128 n.39); [[w.scott-come-to-the-party]], 173 (cited by [[w.gellman-campaign-of-the-century]], 128 n.39). See [[cal.1960-07-11.soviet-union]]. Names: Lodge.'
     src:
       c: 13556d0d
       rows:
@@ -33153,6 +33845,37 @@ entries:
         - 'w.ddf-1960 II, no. 55, 180 n.3: 1, 2, 3'
         - 'via w.gellman-campaign-of-the-century 128 n.39a: 1, 3'
     tags: [name:lodge-henry-cabot, a:place:alaska, a:polity:ussr, a:polity:it]
+    conflict:
+      - field: src
+        ours:
+          c: 13556d0d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 1, 2'
+            - 'https://undocs.org/S/PV.883: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 1'
+            - 'w.gellman-campaign-of-the-century 127–28: 3'
+            - 'w.ddf-1960 II, no. 55, 180 n.3: 1, 2, 3'
+            - 'via w.gellman-campaign-of-the-century 128 n.39a: 1, 3'
+        theirs:
+          c: 13556d0d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 1, 2'
+            - 'https://undocs.org/S/PV.883: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 1'
+            - 'w.gellman-campaign-of-the-century 127–28: 3'
+            - 'via w.gellman-campaign-of-the-century 128 n.39: 3'
+            - 'w.ddf-1960 II, no. 55, 180 n.3: 1, 2, 3'
+            - 'w.beschloss-mayday 322: 1'
+        base:
+          c: 13556d0d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d157: 1, 2'
+            - 'https://undocs.org/S/PV.883: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 1'
+            - 'w.gellman-campaign-of-the-century 127–28: 3'
+            - 'via w.gellman-campaign-of-the-century 128 n.39: 3'
+            - 'w.ddf-1960 II, no. 55, 180 n.3: 1, 2, 3'
+        from: git merge lists/cal/196007.yaml
     time_range:
       - 1960-07-26T19:00Z
       - 1960-07-27T01:25Z
@@ -40710,7 +41433,7 @@ entries:
     thread: soviet-union-leadership
     also: [china]
     c: 'The CPSU Central Committee''s plenum.{1} Kozlov''s report "on the results" of the Bucharest meeting "and on the erroneous positions" of the Chinese leadership: the Chinese must be brought along if socialism is to expand abroad, in Europe and Asia above all, and to escape an American nuclear attack during the "final shift in the global correlation of forces";{2} the Chinese turn from their international obligations and from Marxism–Leninism.{3} It sums up Khrushchev''s reasons for withdrawing the experts from China.{4} The plenum adopts unanimously a resolution ratifying the Soviet delegation''s stand, on peaceful coexistence, war not inevitable and disputes settled by negotiation; aimed at the Chinese, it condemns with revisionism “left dogmatist and sectarian deviations” and narrow national tendencies, and calls for developing Marxism–Leninism creatively.{5}'
-    n: '[[w.westad-sino-soviet-alliance-and]], 178–79 (Kozlov''s speech "to the CPSU Central Committee in July"); [[w.westad-introduction]], 26 n.89 (the report to the July plenum, its title, the draft of July 13, 1960; the reasons for the recall); [[w.friedman-shadow-cold-war]], 52 (Kozlov''s speech at the plenum soon after Bucharest: China harms communism in Africa and Asia, drags the USSR toward conflict with India against the Indian Communist Party''s advice, poisons "nationalist" regimes against the socialist camp, Indonesia and Burma above all; the Soviet aid to China set out; the note dates the report July 7, 1960); [[w.lin-yunhui-wutuobang-yundong]], 578–79 and 579 n.131 (Kozlov''s report to the plenum, dated July 13); [[w.lin-yunhui-wutuobang-yundong]], 582 and 582 n.134 (the report, July 13); [[w.ddf-1960]], II, no. 30, 103. [[w.luthi-sino-soviet-split]], 173. Made public: 1998. Check: Lin Yunhui, 579 n.131 and 582 n.134, dates Kozlov''s report July 13. To check: Kozlov, report to the plenum (draft), July 13, 1960, TsKhSD, CPSU Central Committee Plenum Collection, Twenty-first Party Congress, esp. pp. 62–74 (cited by [[w.westad-introduction]], 26 n.89; [[w.westad-sino-soviet-alliance-and]], 179 n.39); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 12 (cited by [[w.friedman-shadow-cold-war]], 52 n.104); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 13 (cited by [[w.friedman-shadow-cold-war]], 52 n.105); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106). Names: Kozlov, Khrushchev. Check: the day; [[cal.1960-07.china]] has Wu Lengxi''s plenum of July 13–16.'
+    n: '[[w.westad-sino-soviet-alliance-and]], 178–79 (Kozlov''s speech "to the CPSU Central Committee in July"); [[w.westad-introduction]], 26 n.89 (the report to the July plenum, its title, the draft of July 13, 1960; the reasons for the recall); [[w.friedman-shadow-cold-war]], 52 (Kozlov''s speech at the plenum soon after Bucharest: China harms communism in Africa and Asia, drags the USSR toward conflict with India against the Indian Communist Party''s advice, poisons "nationalist" regimes against the socialist camp, Indonesia and Burma above all; the Soviet aid to China set out; the note dates the report July 7, 1960); [[w.lin-yunhui-wutuobang-yundong]], 578–79 and 579 n.131 (Kozlov''s report to the plenum, dated July 13); [[w.lin-yunhui-wutuobang-yundong]], 582 and 582 n.134 (the report, July 13); [[w.ddf-1960]], II, no. 30, 103. [[w.luthi-sino-soviet-split]], 173; [[w.beschloss-mayday]], 324. Made public: 1998. Check: Lin Yunhui, 579 n.131 and 582 n.134, dates Kozlov''s report July 13. To check: Kozlov, report to the plenum (draft), July 13, 1960, TsKhSD, CPSU Central Committee Plenum Collection, Twenty-first Party Congress, esp. pp. 62–74 (cited by [[w.westad-introduction]], 26 n.89; [[w.westad-sino-soviet-alliance-and]], 179 n.39); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 12 (cited by [[w.friedman-shadow-cold-war]], 52 n.104); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 13 (cited by [[w.friedman-shadow-cold-war]], 52 n.105); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106). Names: Kozlov, Khrushchev. Check: the day; [[cal.1960-07.china]] has Wu Lengxi''s plenum of July 13–16.'
     src:
       c: c7eaf38f
       rows:
@@ -40724,6 +41447,46 @@ entries:
         - 'w.ddf-1960 II, no. 30, 103: 5'
         - 'w.luthi-sino-soviet-split 173: 1, 2, 3, 4, 5'
     tags: [polity:ussr, vis:only:ussr, name:kozlov-frol-r, name:khrushchev-nikita-s, a:place:bucharest, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: c7eaf38f
+          rows:
+            - 'w.westad-sino-soviet-alliance-and 178–79: 2, 3'
+            - 'w.westad-introduction 26 n.89: 1, 2, 4'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: 1, 2, 3, 4'
+            - 'w.friedman-shadow-cold-war 52: ?'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 578–79 and 579 n.131: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 582 and 582 n.134: 1, 2, 3, 4'
+            - 'w.ddf-1960 II, no. 30, 103: 5'
+            - 'w.luthi-sino-soviet-split 173: 1, 2, 3, 4, 5'
+        theirs:
+          c: c7eaf38f
+          rows:
+            - 'w.westad-sino-soviet-alliance-and 178–79: 2, 3'
+            - 'w.westad-introduction 26 n.89: 1, 2, 4'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: 1, 2, 3, 4'
+            - 'w.friedman-shadow-cold-war 52: ?'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 578–79 and 579 n.131: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 582 and 582 n.134: ?'
+            - 'w.ddf-1960 II, no. 30, 103: 5'
+            - 'w.luthi-sino-soviet-split 173: 1, 2'
+            - 'w.beschloss-mayday 324: 1'
+        base:
+          c: c7eaf38f
+          rows:
+            - 'w.westad-sino-soviet-alliance-and 178–79: 2, 3'
+            - 'w.westad-introduction 26 n.89: 1, 2, 4'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: 1, 2, 3, 4'
+            - 'w.friedman-shadow-cold-war 52: ?'
+            - 'via x.1960-07-13.kozlov-report-plenum-draft: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 578–79 and 579 n.131: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 582 and 582 n.134: ?'
+            - 'w.ddf-1960 II, no. 30, 103: 5'
+            - 'w.luthi-sino-soviet-split 173: 1, 2, 3, 4, 5'
+        from: git merge lists/cal/196007.yaml
   - id: cal.1960-07.soviet-union
     when: July, after the 10th
     date: 1960-07
@@ -42117,6 +42880,51 @@ entries:
     c: Beidaihe. Mao calls China's debt to the Soviet Union "the money of the Soviet people," whom China will not let down.
     n: '[[w.luthi-sino-soviet-split]], 178. Made public: [[w.luthi-sino-soviet-split]], 178 (2008). See [[cal.1960-07.china-leadership]]. Names: Mao Zedong.'
     tags: [polity:prc, name:mao-zedong, a:place:beidaihe, a:polity:prc, a:polity:ussr]
+  - id: cal.1960-07.soviet-union-u2
+    when: July
+    date: 1960-07
+    at: after 1960-07-12
+    thread: soviet-union-u2
+    also: [defense]
+    c: Eisenhower tells aides that if the Russians keep shooting at Western planes in international airspace he will retaliate, and it might start a world war.
+    n: '[[w.beschloss-mayday]], 322. To check: [[w.eisenhower-white-house-years]], 571 (cited by [[w.beschloss-mayday]], 322, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-07.soviet-union-u2-2
+    when: July
+    date: 1960-07
+    at: after 1960-07-12
+    thread: soviet-union-u2
+    also: [soviet-union]
+    c: With the UN debate on the RB-47 under way, an American C-47 strays over the Kurile Islands; the Soviets try to shoot it down and miss.
+    n: '[[w.beschloss-mayday]], 322. To check: [[w.ambrose-eisenhower]], II, 586 (cited by [[w.beschloss-mayday]], 322, n.).'
+  - id: cal.1960-07.soviet-union-leadership-2
+    when: July, middle
+    date: 1960-07
+    at: after 1960-07-10
+    place: moscow
+    thread: soviet-union-leadership
+    also: [china-moscow-1960]
+    part_of: cal.1960-07.soviet-union-leadership
+    c: 'Western analysts are intrigued: at the Central Committee on Bucharest it is Kozlov, who was not there, who reports; as members discuss the economy Khrushchev is uncharacteristically silent, reportedly heckling some speakers from his seat.'
+    n: '[[w.beschloss-mayday]], 324. To check: Michel Tatu, *Power in the Kremlin* (1969), 110–11 (cited by [[w.beschloss-mayday]], 324, n.). Names: Khrushchev, Kozlov.'
+    tags: [name:khrushchev-nikita-s, name:kozlov-frol-r]
+  - id: cal.1960-07.soviet-union-u2-3
+    when: July
+    date: 1960-07
+    place: moscow
+    thread: soviet-union-u2
+    c: 'Lubyanka. His sixty-one days of interrogation over, Powers is visited by the defense counsel newly appointed for him, Mikhail Griniev, who tells him his sentence may depend on whether he is sorry; he decides he is: sorry he flew, was shot down, is a prisoner and that the summit collapsed, and ready to say so so long as he need not define it.'
+    n: '[[w.beschloss-mayday]], 328. To check: [[w.powers-operation-overflight]], 148–57 (cited by [[w.beschloss-mayday]], 328, n.). Names: Powers, Griniev.'
+    tags: [name:powers-francis-gary, name:mikhail-griniev]
+  - id: cal.1960-07.elections-1960-chicago
+    when: July
+    date: 1960-07
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960, republican-party]
+    c: Platform words are found to satisfy all sides; after addressing the delegates in Chicago, Eisenhower leaves town without waiting for Nixon's nomination.
+    n: '[[w.beschloss-mayday]], 328. To check: [[w.white-making-of-the-president]], 199, 308 (cited by [[w.beschloss-mayday]], 328, n.). Names: Eisenhower, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-07.civil-rights-organizations
     when: July
     date: 1960-07

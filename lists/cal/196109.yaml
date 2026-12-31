@@ -13908,6 +13908,42 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 258–59: ?'
         - 'w.luthi-sino-soviet-split 206: ?'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:lushan]
+    conflict:
+      - field: src
+        ours:
+          c: 55ff2381
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Sept. 15, 1961: 1, 2, 3'
+            - 'w.zhou-enlai-nianpu-1949 II, 431, Sept. 15, 1961: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 459–67: 2'
+            - 'w.yang-jisheng-mubei II, 1033 n.40: 3'
+            - 'w.peng-zhen-nianpu-1902 IV, 151: 2'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 258–59: ?'
+            - 'w.luthi-sino-soviet-split 206: ?'
+        theirs:
+          c: 55ff2381
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Sept. 15, 1961: 1, 2, 3'
+            - 'w.zhou-enlai-nianpu-1949 II, 431, Sept. 15, 1961: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 459–67: 2'
+            - 'w.yang-jisheng-mubei II, 1033 n.40: 3'
+            - 'w.peng-zhen-nianpu-1902 IV, 151: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 258–59: ?'
+            - 'w.luthi-sino-soviet-split 206: 5'
+        base:
+          c: 55ff2381
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Sept. 15, 1961: 1, 2, 3'
+            - 'w.zhou-enlai-nianpu-1949 II, 431, Sept. 15, 1961: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 459–67: 2'
+            - 'w.yang-jisheng-mubei II, 1033 n.40: 3'
+            - 'w.peng-zhen-nianpu-1902 IV, 151: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 258–59: ?'
+            - 'w.luthi-sino-soviet-split 206: ?'
+        from: git merge lists/cal/196109.yaml
     time_range:
       - 1961-09-15T04:00Z
       - 1961-09-15T10:00Z
@@ -23070,7 +23106,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 28–29 and nn.12–13: 6'
         - 'w.mao-zedong-waijiao-wenxuan 472–75: 7'
         - 'w.zhisui-private-life-of-chairman 642: 8'
-        - 'w.luthi-sino-soviet-split 198: ?'
+        - 'w.luthi-sino-soviet-split 198: 2'
     tags: [polity:prc, polity:uk, name:mao-zedong, name:montgomery-of-alamein-bernard-l, vis:only:prc+uk, name:pu-shouchang, name:wang-renzhong, name:xiong-xianghui, name:zhou-enlai, name:chen-yi, name:gromyko-andrei, name:khrushchev-nikita-s, a:place:wuchang, a:polity:prc, a:place:yangtze, a:place:sichuan, a:place:hubei, a:place:anhui, a:place:hankou, a:place:toronto, a:place:london, a:polity:ussr]
     time_range:
       - 1961-09-23T09:00Z
@@ -30419,7 +30455,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 322: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 3'
         - 'w.chen-yi-nianpu 892–93: ?'
-        - 'w.luthi-sino-soviet-split 198: ?'
+        - 'w.luthi-sino-soviet-split 198: 2'
     tags: [polity:prc, polity:np, name:mao-zedong, name:mahendra-bir-bikram-shah-deva, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:he-long, name:chen-yi, vis:only:prc+np, name:deng-yingchao, name:wang-guangmei, a:polity:np]
     time_zone: Asia/Shanghai
   - id: cal.1961-09-30.china-leadership-2
@@ -30488,7 +30524,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 322: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 205: 2'
         - 'w.chen-yi-nianpu 892: ?'
-        - 'w.luthi-sino-soviet-split 198: ?'
+        - 'w.luthi-sino-soviet-split 198: 2'
     tags: [polity:prc, polity:be, name:zhou-enlai, a:place:peking, a:polity:prc]
     time_range:
       - 1961-09-30T04:00Z
@@ -32004,6 +32040,14 @@ entries:
     c: By the Senate's adjournment Goldwater, fed up, books a passage to Europe on a cargo ship. He drafts his next book, on foreign policy, *Why Not Victory?*
     n: '[[w.perlstein-before-the-storm]], 161. Names: Goldwater. Check: the days.'
     tags: [name:goldwater-barry-m]
+  - id: cal.1961-09.soviet-union-u2
+    when: Sept.
+    date: 1961-09
+    place: atlanta
+    thread: soviet-union-u2
+    c: Barbara Powers's mother, brother and sister have her legally declared incompetent and committed to a psychiatric clinic in Atlanta, under Dr. Corbett Thigpen, author of *The Three Faces of Eve*. Her mother and sister write Powers at Vladimir that it "pained" them to report it; he writes in his diary that he grows "more and more afraid of what the future holds for me."
+    n: '[[w.beschloss-mayday]], 345. To check: Houston interview; Barbara Powers, *Spy Wife*, 124–27; Powers, *Operation Overflight*, 266–68, 276 (cited by [[w.beschloss-mayday]], 345, n.). Names: Barbara Powers, Thigpen, Powers. Check: the days.'
+    tags: [name:barbara-powers, name:corbett-thigpen, name:powers-francis-gary]
   - id: cal.1961-09.civil-rights-organizations
     when: Sept.
     date: 1961-09

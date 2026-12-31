@@ -545,6 +545,48 @@ entries:
         - 'w.kang-sheng-nianpu 336: 2'
         - 'w.luthi-sino-soviet-split 280: ?'
     tags: [name:mao-zedong, name:maurer-ion-gheorghe, name:ceausescu-nicolae, name:gheorghiu-dej-gheorghe, name:bodnaras-emil, polity:prc, polity:ro, vis:only:prc+ro, name:stoica, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 97a073d0
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d140: 3'
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 2 and 3, 1964: 1'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 589: ?'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 688, 723: 1'
+            - 'w.yang-shangkun-riji II, 357: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1802: 1'
+            - 'w.peng-zhen-nianpu-1902 IV, 322: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 362–63: 1'
+            - 'w.kang-sheng-nianpu 336: 2'
+            - 'w.luthi-sino-soviet-split 280: ?'
+        theirs:
+          c: 97a073d0
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d140: 3'
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 2 and 3, 1964: 1'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 589: ?'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 688, 723: 1'
+            - 'w.yang-shangkun-riji II, 357: ?'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1802: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 322: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 362–63: ?'
+            - 'w.kang-sheng-nianpu 336: 2'
+            - 'w.luthi-sino-soviet-split 280: 1'
+        base:
+          c: 97a073d0
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d140: 3'
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 2 and 3, 1964: 1'
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 589: ?'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 688, 723: 1'
+            - 'w.yang-shangkun-riji II, 357: ?'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1802: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 322: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 362–63: ?'
+            - 'w.kang-sheng-nianpu 336: 2'
+            - 'w.luthi-sino-soviet-split 280: ?'
+        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-02.china-leadership-2
     when: Mar. 2
     date: '1964-03-02'
@@ -8663,6 +8705,33 @@ entries:
         - 'w.kang-sheng-nianpu 337: 2'
         - 'w.luthi-sino-soviet-split 280: ?'
     tags: [polity:prc, polity:ro, vis:only:prc+ro, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, a:polity:prc, a:polity:dprk]
+    conflict:
+      - field: src
+        ours:
+          c: f7047a3e
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 723: 1'
+            - 'w.yang-shangkun-riji II, 359: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 323: 2'
+            - 'w.kang-sheng-nianpu 337: 2'
+            - 'w.luthi-sino-soviet-split 280: ?'
+        theirs:
+          c: f7047a3e
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 723: 1'
+            - 'w.yang-shangkun-riji II, 359: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 323: ?'
+            - 'w.kang-sheng-nianpu 337: 2'
+            - 'w.luthi-sino-soviet-split 280: 1'
+        base:
+          c: f7047a3e
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 723: 1'
+            - 'w.yang-shangkun-riji II, 359: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 323: ?'
+            - 'w.kang-sheng-nianpu 337: 2'
+            - 'w.luthi-sino-soviet-split 280: ?'
+        from: git merge lists/cal/196403.yaml
     time_range:
       - 1964-03-11T22:00Z
       - 1964-03-12T04:00Z
@@ -20031,7 +20100,7 @@ entries:
     thread: china-polemic
     also: [soviet-union]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the eighth commentary, "Proletarian revolution and Khrushchev's revisionism."{2} It argues the principles of proletarian revolution against the parliamentary road and peaceful transition, sets Khrushchev in the line of Kautsky and Browder, and ends, on Mao's lines, with the sunk ship passed by a thousand sails.{3} It calls for armed struggle, to smash the state machine; the revisionists to "the rubbish heap of history."{4}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 22, 1964 (published Mar. 31 in the People''s Daily and Red Flag, no. 6). [[w.lengxi-shinian-lunzhan-1956-1966]], 739–40 (Mar. 31, "a few days" after Mao left; the closing lines added on his instruction); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the eighth group''s topic, the proletarian revolution and Khrushchev''s revisionism); [[w.jianguo-yilai-mao-zedong]], XVII, 209–10 (Mar. 1964; note 1: printed in *Renmin ribao* Mar. 31 and [[w.hongqi]], no. 6 (1964) as "Proletarian revolution and Khrushchev''s revisionism"); [[w.yang-shangkun-riji]], II, 364 (Mar. 30, 1964; broadcast 8:30 to 11 p.m. Mar. 30; the printing not named); [[w.mao-zedong-zhuan]], V, ch. 71 (Mar. 31 the eighth commentary, "Proletarian revolution and Khrushchev''s revisionism"; "peaceful transition"; the first to name Khrushchev as a revisionist). [[w.qian-xiangli-lishi-de-bianju]], 359, 363; [[w.qian-xiangli-lishi-de-bianju]], 363; [[w.kang-sheng-nianpu]], 338 (the printing); [[w.luthi-sino-soviet-split]], 281 (the eighth polemic, published two days after the Romanian plea, with more vicious attacks on Khrushchev). To check: the commentary, [[w.renmin-ribao]], Mar. 31, 1964 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82); [[w.shaoqi-jianguo-yilai-liu-shaoqi]], XII, 17–18 (cited by [[w.kang-sheng-nianpu]], 338 n.1602). See [[cal.1964-03.china-leadership-3]]. Names: Khrushchev, Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 22, 1964 (published Mar. 31 in the People''s Daily and Red Flag, no. 6). [[w.lengxi-shinian-lunzhan-1956-1966]], 739–40 (Mar. 31, "a few days" after Mao left; the closing lines added on his instruction); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the eighth group''s topic, the proletarian revolution and Khrushchev''s revisionism); [[w.jianguo-yilai-mao-zedong]], XVII, 209–10 (Mar. 1964; note 1: printed in *Renmin ribao* Mar. 31 and [[w.hongqi]], no. 6 (1964) as "Proletarian revolution and Khrushchev''s revisionism"); [[w.yang-shangkun-riji]], II, 364 (Mar. 30, 1964; broadcast 8:30 to 11 p.m. Mar. 30; the printing not named); [[w.mao-zedong-zhuan]], V, ch. 71 (Mar. 31 the eighth commentary, "Proletarian revolution and Khrushchev''s revisionism"; "peaceful transition"; the first to name Khrushchev as a revisionist). [[w.qian-xiangli-lishi-de-bianju]], 359, 363; [[w.qian-xiangli-lishi-de-bianju]], 363; [[w.kang-sheng-nianpu]], 338 (the printing); [[w.luthi-sino-soviet-split]], 281 (the eighth polemic, published two days after the Romanian plea, with more vicious attacks on Khrushchev). Check: Lüthi, 281, has it published two days after Mar. 28. To check: the commentary, [[w.renmin-ribao]], Mar. 31, 1964 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82); [[w.shaoqi-jianguo-yilai-liu-shaoqi]], XII, 17–18 (cited by [[w.kang-sheng-nianpu]], 338 n.1602). See [[cal.1964-03.china-leadership-3]]. Names: Khrushchev, Mao Zedong.'
     src:
       c: 1485f145
       rows:
@@ -20047,6 +20116,51 @@ entries:
         - 'w.kang-sheng-nianpu 338: 2'
         - 'w.luthi-sino-soviet-split 281: ?'
     tags: [polity:prc, name:khrushchev-nikita-s, name:mao-zedong, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 1485f145
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 22, 1964: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 739–40: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
+            - 'w.jianguo-yilai-mao-zedong XVII, 209–10: 2'
+            - 'w.yang-shangkun-riji II, 364: ?'
+            - 'w.mao-zedong-zhuan V, ch. 71: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 359, 363: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 363: 4'
+            - 'w.kang-sheng-nianpu 338: 2'
+            - 'w.luthi-sino-soviet-split 281: ?'
+        theirs:
+          c: 1485f145
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 22, 1964: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 739–40: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
+            - 'w.jianguo-yilai-mao-zedong XVII, 209–10: 2'
+            - 'w.yang-shangkun-riji II, 364: ?'
+            - 'w.mao-zedong-zhuan V, ch. 71: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 359, 363: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 363: 4'
+            - 'w.kang-sheng-nianpu 338: ?'
+            - 'w.luthi-sino-soviet-split 281: 2'
+        base:
+          c: 1485f145
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Mar. 22, 1964: 2'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 739–40: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
+            - 'w.jianguo-yilai-mao-zedong XVII, 209–10: 2'
+            - 'w.yang-shangkun-riji II, 364: ?'
+            - 'w.mao-zedong-zhuan V, ch. 71: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 359, 363: 2'
+            - 'w.qian-xiangli-lishi-de-bianju 363: 4'
+            - 'w.kang-sheng-nianpu 338: ?'
+            - 'w.luthi-sino-soviet-split 281: ?'
+        from: git merge lists/cal/196403.yaml
   - id: cal.1964-03-31.china-leadership-2
     when: Mar. 31
     date: '1964-03-31'

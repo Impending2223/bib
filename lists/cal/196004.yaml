@@ -115,7 +115,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d94: 1, 2, 3, 4, 5, 6, 7, 8, 10'
         - 'w.watson-into-the-missile-age 370–71: 1, 5, 9, 10'
         - 'via x.1960-04-01.memorandum-of-discussion-439th-nsc: 1, 3, 5, 10'
-        - 'w.beschloss-crisis-years 344: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10'
+        - 'w.beschloss-crisis-years 344: 1, 9'
     tags: [name:douglas-james-h-jr, name:eisenhower-dwight-d, name:kistiakowsky-george-b, name:gray-gordon]
     time_range:
       - 1960-04-01T14:00Z
@@ -1296,14 +1296,36 @@ entries:
     place: rambouillet
     thread: testing
     also: [france]
-    c: 'Rambouillet. De Gaulle tells Khrushchev the second French bomb, a small one, went off in the Sahara at 6 a.m.; an American correspondent had asked Khrushchev of it on Mar. 30, too soon; he had said he knew nothing. Neither Russians, Americans nor British rejoice, nor in part the French; France wants disarmament to end the dangers and the spending, its means being limited. Khrushchev understands the joy, but the test talks forbid congratulating; offers cooperation in the peaceful atom, if some NATO body pooling test results does not bar it. De Gaulle is ready and to publish it; there is no such NATO body; Euratom has so far been of no use and cannot stop it, and France does not want Germany atomically armed. Khrushchev: joining in this would give both countries great advantages.{1} Authoritative sources say Khrushchev likely was unsurprised, having known in Moscow of a possible test.{2}'
-    n: '[[w.ddf-1960]], I, no. 146, 371–72 (10 a.m.–12:15 p.m.). [[w.cankao-xiaoxi]], [Apr. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/) (AFP, Paris, Apr. 1). Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, Khrushchev, Kosygin, Debré.'
+    c: Rambouillet. De Gaulle tells Khrushchev the second French bomb, a small one, went off in the Sahara at 6 a.m.; an American correspondent had asked Khrushchev of it on Mar. 30, too soon;{3} he had said he knew nothing. Neither Russians, Americans nor British rejoice, nor in part the French; France wants disarmament to end the dangers and the spending, its means being limited.{4} Authoritative sources say Khrushchev likely was unsurprised, having known in Moscow of a possible test.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.ddf-1960]], I, no. 146, 371–72 (10 a.m.–12:15 p.m.). [[w.cankao-xiaoxi]], [Apr. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/) (AFP, Paris, Apr. 1). [[w.beschloss-mayday]], 276. Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, Khrushchev, Kosygin, Debré.'
     src:
       c: 396a3c62
       rows:
         - 'w.ddf-1960 I, no. 146, 371–72: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 2'
     tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:kosygin-aleksei, name:debre-michel, a:place:rambouillet, a:place:sahara, a:polity:fr, a:place:moscow, a:polity:uk]
+    conflict:
+      - field: src
+        ours:
+          c: 396a3c62
+          rows:
+            - 'w.ddf-1960 I, no. 146, 371–72: 1'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 2'
+        theirs:
+          c: b19b256e
+          rows:
+            - 'w.ddf-1960 I, no. 146, 371–72: ?'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 2'
+            - 'w.beschloss-mayday 276: 3'
+        base:
+          c: 396a3c62
+          rows:
+            - 'w.ddf-1960 I, no. 146, 371–72: ?'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 2'
+        from: git merge lists/cal/196004.yaml
     time_range:
       - 1960-04-01T09:00Z
       - 1960-04-01T11:15Z
@@ -1905,6 +1927,24 @@ entries:
     c: 'At Rambouillet de Gaulle and Khrushchev hold two secret talks on a warm spring day, with Kosygin and Debré, part of them outdoors: a short walk, then an hour and a half in the garden, and in the afternoon boating on the lake. The talks are understood to take in disarmament, Germany and Berlin, East–West coexistence in Africa, aid to less developed countries and French–Soviet cultural and trade relations; it is generally believed de Gaulle raised France''s second bomb in the morning.'
     n: '"Heluxiaofu tong Daigaole zai lang Buyi ai huitan" 赫鲁晓夫同戴高乐在郎布依埃会谈 ("Khrushchev Talks with de Gaulle at Rambouillet"), [[w.cankao-xiaoxi]], [Apr. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/) (AFP, Paris, Apr. 1). Names: de Gaulle, Khrushchev, Kosygin, Debré.'
     tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:kosygin-aleksei, name:debre-michel, ok:fields-time, a:place:rambouillet, a:place:berlin, a:polity:fr]
+  - id: cal.1960-04-01.testing-9
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: testing
+    also: [france]
+    c: 'At Rambouillet Khrushchev tells de Gaulle he understands the joy over the French test, but the test talks forbid congratulating; he offers cooperation in the peaceful atom, if some NATO body pooling test results does not bar it. De Gaulle is ready, and to publish it: there is no such NATO body, Euratom has so far been of no use and cannot stop it, and France does not want Germany atomically armed. Khrushchev: joining in this would give both countries great advantages.'
+    n: '[[w.ddf-1960]], I, no. 146, 371–72. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-01.testing-3]]. Names: de Gaulle, Khrushchev.'
+    src:
+      c: 3d27c75c
+      rows:
+        - 'w.ddf-1960 I, no. 146, 371–72: all'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_zone: Europe/Paris
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
   - id: cal.1960-04-02.china-leadership
     when: Apr. 2
     date: '1960-04-02'
@@ -2373,6 +2413,15 @@ entries:
     c: 'UPI, Washington: diplomats hold Khrushchev''s visit to France worthwhile in the long run though neither side gains even briefly; general satisfaction that France showed strength with Khrushchev and in its second atomic blast, proving to Khrushchev that the West holds to its principles and is not weak or easily split, which should help stability and peace if it deters Kremlin ventures. Some think Khrushchev wants to enjoy travel and see what publicity gains, so may grow better informed, perhaps unawares swaying later decisions; France was not moved by bids to part it from a rearmed Germany, and many leaders think Franco-German cooperation the most hopeful trend of coming decades.'
     n: '"Hezhong Guojishe litu biandi Heluxiaofu fang Fa yingxiang" 合众国际社力图贬低赫鲁晓夫访法影响 ("UPI Tries to Belittle the Effect of Khrushchev''s Visit to France"), [[w.cankao-xiaoxi]], [Apr. 5, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/04/05/3/) (UPI, Washington, Apr. 3). Names: Khrushchev, de Gaulle.'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, ok:fields-place, a:place:washington, a:polity:fr]
+  - id: cal.1960-04-03.france-3
+    when: Apr. 3
+    date: '1960-04-03'
+    place: paris
+    thread: france
+    also: [soviet-union]
+    c: Ending his French visit, Khrushchev pledges his "enthusiastic presence" at the May summit. De Gaulle had found him in their March talks "friendly, alert and nimble."
+    n: '[[w.beschloss-mayday]], 276. To check: Charles de Gaulle, *Memoirs of Hope* (1971), 224–34 (cited by [[w.beschloss-mayday]], 276). Check: the day. Names: Khrushchev, de Gaulle.'
+    tags: [name:khrushchev-nikita-s, name:de-gaulle-charles]
   - id: cal.1960-04-02.africa
     when: Apr. 4
     date: '1960-04-04'
@@ -3168,7 +3217,7 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna]
     c: 'Herter, in a speech: Soviet threats against West Berlin could ruin the chances of arms control agreements, and the summit should "de-fuse" the Berlin threat.{1} The speech, to the National Association of Broadcasters at Chicago, also repudiates Soviet charges against Adenauer and praises the Federal Republic as a worthy and respected ally.{2} Berlin''s division, he holds, only reflects Germany''s; the December 1959 decision to defend West Berlin stands, and he would negotiate to settle it within the German problem.{3}'
-    n: '[FRUS 1958–60, IX, doc. 107](https://history.state.gov/historicaldocuments/frus1958-60v09/d107) n.2 (Berding''s memorandum to Herter, Mar. 31; Central Files 762.00/3–3160); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.2 (the position Herter''s and Nixon''s speeches share). [[w.ddf-1960]], I, no. 204, 568 n.3 (Washington telegram 1899–1900 of Apr. 5, not printed). [[w.ddf-1960]], I, no. 217, 623 (Herter''s statements). [[w.taubman-khrushchev]], 454 (the free-city line on Germany reiterated). To check: [[w.department-of-state-bulletin]], Apr. 25, 1960, 635–40 (cited by FRUS 1958–60, IX, doc. 195 n.2). Names: Herter, Adenauer.'
+    n: '[FRUS 1958–60, IX, doc. 107](https://history.state.gov/historicaldocuments/frus1958-60v09/d107) n.2 (Berding''s memorandum to Herter, Mar. 31; Central Files 762.00/3–3160); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.2 (the position Herter''s and Nixon''s speeches share). [[w.ddf-1960]], I, no. 204, 568 n.3 (Washington telegram 1899–1900 of Apr. 5, not printed). [[w.ddf-1960]], I, no. 217, 623 (Herter''s statements). [[w.taubman-khrushchev]], 454 (the free-city line on Germany reiterated); [[w.beschloss-mayday]], 240. To check: [[w.department-of-state-bulletin]], Apr. 25, 1960, 635–40 (cited by FRUS 1958–60, IX, doc. 195 n.2). Names: Herter, Adenauer.'
     src:
       c: 3d2ca0a9
       rows:
@@ -3176,7 +3225,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d107: 2'
         - 'w.ddf-1960 I, no. 204, 568 n.3: 3'
         - 'w.ddf-1960 I, no. 217, 623: ?'
-        - 'w.taubman-khrushchev 454: ?'
+        - 'w.beschloss-mayday 240: 1'
+        - 'w.taubman-khrushchev 454: 1'
     tags: [name:herter-christian-a, ok:fields-place, name:adenauer-konrad, a:place:west-berlin, a:place:berlin, a:place:chicago, a:polity:de, a:polity:ussr]
   - id: cal.1960-04-04.vietnam
     when: Apr. 4
@@ -4064,6 +4114,106 @@ entries:
         - 'via w.gellman-campaign-of-the-century 67 n.34d: 3, 9, 12'
         - 'via w.gellman-campaign-of-the-century 68 n.34b: 3, 6'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin, a:place:minnesota]
+    conflict:
+      - field: src
+        ours:
+          c: 12a76df0
+          rows:
+            - '"CQ Guide 6th (2010)": 1, 2, 3'
+            - 'w.humphrey-education-of-a-public-1976 209, 211: 3'
+            - 'w.solberg-hubert-humphrey 207: 3, 6'
+            - 'w.sorensen-kennedy 137: 1, 3'
+            - 'w.mann-walls-of-jericho 266: 3'
+            - 'w.white-making-of-the-president 94–95: 1, 3'
+            - 'w.caro-passage-of-power 84: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: ?'
+            - 'w.obrien-no-final-victories 65: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+            - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
+            - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+            - 'w.cq-weekly-report Apr. 8, 1960, 610: 6'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 13: 2, 3, 7'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1959, 1961: 1, 2, 3, 4, 7'
+            - 'w.gellman-campaign-of-the-century 66–67: 3, 7, 8, 9, 12, 13'
+            - 'w.gellman-campaign-of-the-century 174: 11'
+            - 'w.black-richard-m-nixon 394: 3'
+            - 'via w.gellman-campaign-of-the-century 66 n.28a: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28b: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28c: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 67 n.34e: 9, 12'
+            - 'via w.gellman-campaign-of-the-century 174 n.14: 11'
+            - 'w.beschloss-crisis-years 21: 1, 2, 3, 4, 6, 7, 8, 9, 12, 13, 11'
+            - 'via w.gellman-campaign-of-the-century 67 n.34a: 3, 6'
+            - 'via w.gellman-campaign-of-the-century 67 n.34b: 3, 6, 9, 12'
+            - 'via w.gellman-campaign-of-the-century 67 n.34c: 3, 9, 12'
+            - 'via w.gellman-campaign-of-the-century 67 n.34d: 3, 9, 12'
+            - 'via w.gellman-campaign-of-the-century 68 n.34b: 3, 6'
+        theirs:
+          c: 12a76df0
+          rows:
+            - '"CQ Guide 6th (2010)": 1, 2, 3'
+            - 'w.humphrey-education-of-a-public-1976 209, 211: 3'
+            - 'w.solberg-hubert-humphrey 207: ?'
+            - 'w.sorensen-kennedy 137: 1, 3'
+            - 'w.mann-walls-of-jericho 266: 3'
+            - 'w.white-making-of-the-president 94–95: 1, 3'
+            - 'w.caro-passage-of-power 84: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: ?'
+            - 'w.obrien-no-final-victories 65: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+            - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
+            - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+            - 'w.cq-weekly-report Apr. 8, 1960, 610: 6'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 13: 2, 3, 7'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1959, 1961: 1, 2, 3, 4, 7'
+            - 'w.gellman-campaign-of-the-century 66–67: 3, 7, 8, 9, 12, 13'
+            - 'w.gellman-campaign-of-the-century 174: 11'
+            - 'w.black-richard-m-nixon 394: ?'
+            - 'via w.gellman-campaign-of-the-century 66 n.28a: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28b: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28c: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 67 n.34e: 9, 12'
+            - 'via w.gellman-campaign-of-the-century 174 n.14: 11'
+            - 'via w.black-richard-m-nixon 395 n.21: B'
+            - 'w.beschloss-crisis-years 21: 1, 3'
+        base:
+          c: 12a76df0
+          rows:
+            - '"CQ Guide 6th (2010)": 1, 2, 3'
+            - 'w.humphrey-education-of-a-public-1976 209, 211: 3'
+            - 'w.solberg-hubert-humphrey 207: ?'
+            - 'w.sorensen-kennedy 137: 1, 3'
+            - 'w.mann-walls-of-jericho 266: 3'
+            - 'w.white-making-of-the-president 94–95: 1, 3'
+            - 'w.caro-passage-of-power 84: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: ?'
+            - 'w.obrien-no-final-victories 65: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+            - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
+            - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+            - 'w.cq-weekly-report Apr. 8, 1960, 610: 6'
+            - 'w.cq-weekly-report Apr. 22, 1960, 681: 1'
+            - 'w.cq-weekly-report May 13, 1960, 845: 1'
+            - 'w.cq-weekly-report June 24, 1960, 13: 2, 3, 7'
+            - 'w.cq-weekly-report Nov. 15, 1963, ii, 1959, 1961: 1, 2, 3, 4, 7'
+            - 'w.gellman-campaign-of-the-century 66–67: 3, 7, 8, 9, 12, 13'
+            - 'w.gellman-campaign-of-the-century 174: 11'
+            - 'w.black-richard-m-nixon 394: ?'
+            - 'via w.gellman-campaign-of-the-century 66 n.28a: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28b: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 66 n.28c: 8, 13'
+            - 'via w.gellman-campaign-of-the-century 67 n.34e: 9, 12'
+            - 'via w.gellman-campaign-of-the-century 174 n.14: 11'
+            - 'via w.black-richard-m-nixon 395 n.21: B'
+            - 'w.beschloss-crisis-years 21: 1, 2, 3, 4, 6, 7, 8, 9, 12, 13, 11'
+        from: git merge lists/cal/196004.yaml
     time_range:
       - 1960-04-06T02:00Z
       - 1960-04-06T08:00Z
@@ -10189,9 +10339,25 @@ entries:
     when: Apr. 9
     date: '1960-04-09'
     thread: soviet-union-u2
-    c: 'Khrushchev, at his Crimean dacha with military and industrial officials, gets word of a U-2; afterwards he walks gloomily with Sergei and curses: he must swallow the "bitter pill", as a protest would confirm that "the weak complain against the strong". Unable to tell who ordered the flight, he supposes Allen Dulles did, to rub in American superiority before Paris, and orders Malinovsky to see the next intruder shot down and several generals and other officers severely punished.'
-    n: '[[w.taubman-khrushchev]], 444–45. Made public: [[w.taubman-khrushchev]], 444–45 (2003). To check: [[w.khrushchev-nikita-khrushchev-and-the]], 365–67; G. A. Mikhailov and A. S. Orlov, "Tainy ''zakrytogo neba''", *Novaya i noveishaya istoriya*, no. 6 (1992), 105–06; [[w.khrushchev-nikita-khrushchev]], II, 8–10 (cited by [[w.taubman-khrushchev]], 444–45 nn.5, 7). See [[cal.1960-04.soviet-union]]. Names: Khrushchev, Sergei Khrushchev, Dulles, Malinovsky.'
+    c: 'Khrushchev, at his Crimean dacha with military and industrial officials, gets word of a U-2; afterwards he walks gloomily with Sergei and curses: he must swallow the "bitter pill", as a protest would confirm that "the weak complain against the strong".{2} Unable to tell who ordered the flight, he supposes Allen Dulles did, to rub in American superiority before Paris, and orders Malinovsky to see the next intruder shot down and several generals and other officers severely punished.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.taubman-khrushchev]], 444–45; [[w.beschloss-mayday]], 238–39. Made public: [[w.taubman-khrushchev]], 444–45 (2003). To check: [[w.khrushchev-nikita-khrushchev-and-the]], 365–67; G. A. Mikhailov and A. S. Orlov, "Tainy ''zakrytogo neba''", *Novaya i noveishaya istoriya*, no. 6 (1992), 105–06; [[w.khrushchev-nikita-khrushchev]], II, 8–10 (cited by [[w.taubman-khrushchev]], 444–45 nn.5, 7). See [[cal.1960-04.soviet-union]]. Names: Khrushchev, Sergei Khrushchev, Dulles, Malinovsky.'
+    src:
+      c: 9a44a746
+      rows:
+        - 'w.taubman-khrushchev 444–45: 2, 3'
+        - 'w.beschloss-mayday 238–39: 2'
     tags: [name:khrushchev-nikita-s, name:sergei-khrushchev, name:dulles-allen-w, name:malinovsky-rodion-y, ok:fields-place, a:place:paris]
+  - id: cal.1960-04-09.soviet-union-leadership-3
+    when: Apr. 9–25
+    date: '1960-04-09'
+    thread: soviet-union-leadership
+    also: [soviet-union-u2]
+    c: For eleven days after the April 9 flight Khrushchev is out of public view, said to be resting in the Caucasus, and does not appear in Moscow for Lenin's ninetieth birthday celebration on Apr. 22, a command performance for Communist leaders.
+    n: '[[w.beschloss-mayday]], 239. To check: Michel Tatu, 51; *New York Times*, Apr. 23, 1960 (cited there, n.). Names: Khrushchev. Check: the Caucasus, where Sergei Khrushchev places him in the Crimea.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-04-10.china-leadership
     when: Apr. 10
     date: '1960-04-10'
@@ -16132,12 +16298,13 @@ entries:
     thread: soviet-union-u2
     also: [europe-and-the-alliance]
     c: 'Eisenhower''s letter to Khrushchev goes to Moscow by telegram for delivery: after the summit he goes to Lisbon; should the conference run on, Nixon to take his place in Paris.'
-    n: '[FRUS 1958–60, IX, doc. 127](https://history.state.gov/historicaldocuments/frus1958-60v09/d127) (Herter to Couve de Murville, Apr. 15: the letter; n.2, sent in telegram 2102, Apr. 16). [[w.fursenko-khrushchevs-cold-war]], 271 (Eisenhower alerts Khrushchev in April; Nixon to head the delegation). To check: Eisenhower to Khrushchev, telegram 2102, Apr. 16, 1960, Presidential Correspondence, Lot 66 D 204 (cited by FRUS 1958–60, IX, doc. 127 n.2). Names: Eisenhower, Khrushchev, Nixon.'
+    n: '[FRUS 1958–60, IX, doc. 127](https://history.state.gov/historicaldocuments/frus1958-60v09/d127) (Herter to Couve de Murville, Apr. 15: the letter; n.2, sent in telegram 2102, Apr. 16). [[w.fursenko-khrushchevs-cold-war]], 271 (Eisenhower alerts Khrushchev in April; Nixon to head the delegation); [[w.beschloss-mayday]], 240. To check: Eisenhower to Khrushchev, telegram 2102, Apr. 16, 1960, Presidential Correspondence, Lot 66 D 204 (cited by FRUS 1958–60, IX, doc. 127 n.2). Names: Eisenhower, Khrushchev, Nixon.'
     src:
       c: 1fcf70c7
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d127: all'
         - 'w.fursenko-khrushchevs-cold-war 271: all'
+        - 'w.beschloss-mayday 240: all'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:nixon-richard-m, a:place:moscow, a:place:lisbon, a:place:paris]
     time_range:
       - 1960-04-16T14:00Z
@@ -16151,7 +16318,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union]
     c: '*Hongqi* (No. 8) prints "Long Live Leninism," its editors'' article for Lenin''s ninetieth anniversary.{1} The article holds the era unchanged and Leninism not outdated; it quotes no Khrushchev and no Soviet press.{2}'
-    n: 'FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25, n.7: "Long Live Leninism," one of two articles obliquely critical of Soviet foreign policy). [[w.zedong-mao-zedong-nianpu]], IV, mid-Apr. 1960. [[w.lengxi-shinian-lunzhan-1956-1966]], 263–64 (the *Hongqi* editors'' article: the era unchanged, Leninism not outdated; no Khrushchev or Soviet press quoted); [[w.yang-jisheng-mubei]], II, 1150 (April 1960, for Lenin''s ninetieth anniversary the Center has three articles published, the *Hongqi* editors'' "Long Live Leninism," the *Renmin ribao* editorial "Forward along the path of the great Lenin," and Lu Dingyi''s report "Unite under Lenin''s revolutionary banner," setting out the Center''s views on peaceful coexistence and transition, revolution, war and peace and the nature of imperialism, aimed in fact at the Soviet party); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (April 1960: the Sino-Soviet polemic begins); [[w.jian-zhou-enlai]], 451–52 (April 1960, Lenin''s ninetieth anniversary: several long essays on imperialism, peace and war and revolution, criticizing the "modern revisionists" without naming them; translated into many languages); [[w.yang-jisheng-tiandi-fanfu]], I, 95 (the three articles for Lenin''s ninetieth anniversary); [[w.westad-introduction]], 24 ("Long Live Leninism," [[w.hongqi]], Apr. 16, 1960, the first article to make the split plain to a general audience; 24 n.84); [[w.pleshakov-nikita-khrushchev-and-sino]], 238 (by April 1960, after "Long Live Leninism!", Soviet foreign-policy opinion holds that the Chinese deviations go too far, to be answered in the Soviet press); [[w.brothers-in-arms]], 380 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: "three articles ''Long Live Leninism!'' and others," aimed at imperialism and Yugoslav revisionism, not openly at the CPSU); [[w.friedman-shadow-cold-war]], 51 (Mao has propaganda workers write three polemics for Lenin''s ninetieth birthday; the Soviets refuse to reply openly before the Paris summit); [[w.chang-friends-and-enemies]], 213–14 (in April 1960, for Lenin''s ninetieth anniversary, the CCP''s essays against "modern revisionism," the CPSU and Khrushchev not named; as printed in *Long Live Leninism*, 3d ed., 1960, 1–55, 214 n.22); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 252–302 ("Long Live Leninism" 列宁主义万岁, by the *Hongqi* 红旗 editors, dated Apr. 16, 1960, in full, printed from [[w.hongqi]], no. 8 (1960)); [[w.lengxi-shinian-lunzhan-1956-1966]], 263; [[w.lin-yunhui-wutuobang-yundong]], 574 (Hongqi, Apr. 16: "Long Live Leninism"); [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.aapd-1961]], no. 20, 84 n.9. [[w.luthi-sino-soviet-split]], 163, 349. Check: the Yang Shangkun riji''s editors date the article''s publication in [[w.hongqi]], Apr. 22, 1960 ([[w.yang-shangkun-riji]], I, 498 n.1). Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) n.7 gives Red Flag, April 19. Check: Dommen (136) quotes a Red Flag article of April 1960 telling Leninists to support colonial revolutions "without the slightest reservations"; whether this Hongqi No. 8 article is that one. Check: Lüthi dates the article Apr. 19. To check: [[w.sino-soviet-dispute]], 78–112 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.16); Chinese Embassy in Moscow to Foreign Ministry, "An Unfriendly Note from the Soviet Foreign Ministry," July 21, 1960 (cited by [[w.jian-zhou-enlai]], 452 n.38); Interviews in China, 1985 (cited by [[w.chang-friends-and-enemies]], 214 n.23). See [[cal.1960-04.china-leadership-3]]. Names: Khrushchev.'
+    n: 'FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25, n.7: "Long Live Leninism," one of two articles obliquely critical of Soviet foreign policy). [[w.zedong-mao-zedong-nianpu]], IV, mid-Apr. 1960. [[w.lengxi-shinian-lunzhan-1956-1966]], 263–64 (the *Hongqi* editors'' article: the era unchanged, Leninism not outdated; no Khrushchev or Soviet press quoted); [[w.yang-jisheng-mubei]], II, 1150 (April 1960, for Lenin''s ninetieth anniversary the Center has three articles published, the *Hongqi* editors'' "Long Live Leninism," the *Renmin ribao* editorial "Forward along the path of the great Lenin," and Lu Dingyi''s report "Unite under Lenin''s revolutionary banner," setting out the Center''s views on peaceful coexistence and transition, revolution, war and peace and the nature of imperialism, aimed in fact at the Soviet party); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (April 1960: the Sino-Soviet polemic begins); [[w.jian-zhou-enlai]], 451–52 (April 1960, Lenin''s ninetieth anniversary: several long essays on imperialism, peace and war and revolution, criticizing the "modern revisionists" without naming them; translated into many languages); [[w.yang-jisheng-tiandi-fanfu]], I, 95 (the three articles for Lenin''s ninetieth anniversary); [[w.westad-introduction]], 24 ("Long Live Leninism," [[w.hongqi]], Apr. 16, 1960, the first article to make the split plain to a general audience; 24 n.84); [[w.pleshakov-nikita-khrushchev-and-sino]], 238 (by April 1960, after "Long Live Leninism!", Soviet foreign-policy opinion holds that the Chinese deviations go too far, to be answered in the Soviet press); [[w.brothers-in-arms]], 380 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: "three articles ''Long Live Leninism!'' and others," aimed at imperialism and Yugoslav revisionism, not openly at the CPSU); [[w.friedman-shadow-cold-war]], 51 (Mao has propaganda workers write three polemics for Lenin''s ninetieth birthday; the Soviets refuse to reply openly before the Paris summit); [[w.chang-friends-and-enemies]], 213–14 (in April 1960, for Lenin''s ninetieth anniversary, the CCP''s essays against "modern revisionism," the CPSU and Khrushchev not named; as printed in *Long Live Leninism*, 3d ed., 1960, 1–55, 214 n.22); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 252–302 ("Long Live Leninism" 列宁主义万岁, by the *Hongqi* 红旗 editors, dated Apr. 16, 1960, in full, printed from [[w.hongqi]], no. 8 (1960)); [[w.lengxi-shinian-lunzhan-1956-1966]], 263; [[w.lin-yunhui-wutuobang-yundong]], 574 (Hongqi, Apr. 16: "Long Live Leninism"); [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.aapd-1961]], no. 20, 84 n.9. [[w.luthi-sino-soviet-split]], 163, 349; [[w.beschloss-mayday]], 240. Check: the Yang Shangkun riji''s editors date the article''s publication in [[w.hongqi]], Apr. 22, 1960 ([[w.yang-shangkun-riji]], I, 498 n.1). Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) n.7 gives Red Flag, April 19. Check: Dommen (136) quotes a Red Flag article of April 1960 telling Leninists to support colonial revolutions "without the slightest reservations"; whether this Hongqi No. 8 article is that one. Check: Lüthi dates the article Apr. 19. To check: [[w.sino-soviet-dispute]], 78–112 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.16); Chinese Embassy in Moscow to Foreign Ministry, "An Unfriendly Note from the Soviet Foreign Ministry," July 21, 1960 (cited by [[w.jian-zhou-enlai]], 452 n.38); Interviews in China, 1985 (cited by [[w.chang-friends-and-enemies]], 214 n.23). See [[cal.1960-04.china-leadership-3]]. Names: Khrushchev.'
     src:
       c: 987b1caa
       rows:
@@ -16181,6 +16348,82 @@ entries:
       text:
         - 'Qian Xiangli (2008): with "Long Live Leninism" and two other articles the Chinese party turned its point against modern revisionism, and the ideological dispute between the two parties began to sharpen ([[w.qian-xiangli-lishi-de-bianju]], 245).'
     tags: [polity:prc, name:khrushchev-nikita-s, ok:note-substance]
+    conflict:
+      - field: src
+        ours:
+          c: 987b1caa
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, mid-Apr. 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263–64: 1'
+            - 'w.yang-jisheng-mubei II, 1150: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1142: ?'
+            - 'w.jian-zhou-enlai 451–52: 1'
+            - 'via x.1960-07-21.chinese-embassy-moscow-unfriendly-note: ?'
+            - 'w.yang-jisheng-tiandi-fanfu I, 95: 1'
+            - 'w.westad-introduction 24: 1'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 238: 1'
+            - 'w.brothers-in-arms 380: 1'
+            - 'via x.1960-04-16.hongqi-no-8-long-live-leninism: 1'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 51: 1'
+            - 'w.chang-friends-and-enemies 213–14: 1'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 252–302: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263: 2'
+            - 'w.lin-yunhui-wutuobang-yundong 574: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.aapd-1961 no. 20, 84 n.9: 1, 2'
+            - 'w.luthi-sino-soviet-split 163: 1, 2'
+            - 'w.luthi-sino-soviet-split 349: 1, 2'
+        theirs:
+          c: 987b1caa
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, mid-Apr. 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263–64: 1'
+            - 'w.yang-jisheng-mubei II, 1150: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1142: ?'
+            - 'w.jian-zhou-enlai 451–52: ?'
+            - 'via x.1960-07-21.chinese-embassy-moscow-unfriendly-note: ?'
+            - 'w.yang-jisheng-tiandi-fanfu I, 95: ?'
+            - 'w.westad-introduction 24: ?'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 238: ?'
+            - 'w.brothers-in-arms 380: ?'
+            - 'via x.1960-04-16.hongqi-no-8-long-live-leninism: 1'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 51: ?'
+            - 'w.chang-friends-and-enemies 213–14: ?'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 252–302: ?'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263: 2'
+            - 'w.lin-yunhui-wutuobang-yundong 574: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.aapd-1961 no. 20, 84 n.9: 1, 2'
+            - 'w.luthi-sino-soviet-split 163: 1, 2'
+            - 'w.luthi-sino-soviet-split 349: 1, 2'
+            - 'w.beschloss-mayday 240: 1'
+        base:
+          c: 987b1caa
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, mid-Apr. 1960: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263–64: 1'
+            - 'w.yang-jisheng-mubei II, 1150: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1142: ?'
+            - 'w.jian-zhou-enlai 451–52: ?'
+            - 'via x.1960-07-21.chinese-embassy-moscow-unfriendly-note: ?'
+            - 'w.yang-jisheng-tiandi-fanfu I, 95: ?'
+            - 'w.westad-introduction 24: ?'
+            - 'w.pleshakov-nikita-khrushchev-and-sino 238: ?'
+            - 'w.brothers-in-arms 380: ?'
+            - 'via x.1960-04-16.hongqi-no-8-long-live-leninism: 1'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 51: ?'
+            - 'w.chang-friends-and-enemies 213–14: ?'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 252–302: ?'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 263: 2'
+            - 'w.lin-yunhui-wutuobang-yundong 574: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+            - 'w.aapd-1961 no. 20, 84 n.9: 1, 2'
+            - 'w.luthi-sino-soviet-split 163: 1, 2'
+            - 'w.luthi-sino-soviet-split 349: 1, 2'
+        from: git merge lists/cal/196004.yaml
     variants:
       - unit: '1'
         witness: w.macfarquhar-maos-last-revolution
@@ -19288,19 +19531,21 @@ entries:
     place: new-york-city
     thread: soviet-union
     also: [berlin-and-vienna, labor]
-    c: Dillon, in a foreign policy speech, discusses the summit issues in firm tones, though "we are willing to consider interim arrangements."{1} He speaks to the AFL–CIO Conference on World Affairs in New York, explains the U.S. position on Germany and Berlin and repeats that the U.S. will not negotiate under duress.{2} The United States is ready to take steps to ease tension in Berlin but determined to stay there.{3} He warns Moscow gravely against force.{4} West German Foreign Minister Brentano, in a separate talk that day, likewise suggests the West will seek an interim Berlin solution at the summit.{5}
-    n: '[FRUS 1958–60, IX, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v09/d130) (editorial note) (Dillon at the AFL–CIO Conference on World Affairs, New York, Apr. 20); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.3. [[w.ddf-1960]], I, no. 201, 563 n.2. [[w.ddf-1960]], I, no. 204, 568 n.4 (Washington telegram 2213–16 of Apr. 21, not printed). [[w.ddf-1960]], I, no. 217, 623 (Dillon''s statements). [[w.cq-weekly-report]], May 13, 1960, 837; [[w.taubman-khrushchev]], 454 (the warnings that Khrushchev skates on thin ice and the summit is unlikely to bring dramatic achievements). To check: [[w.department-of-state-bulletin]], May 9, 1960, 723–29 (cited by FRUS 1958–60, IX, doc. 195 n.3). FRUS 1958–60, IX, doc. 130, places the speech in New York. Names: Dillon, Brentano.'
+    c: Dillon, in a foreign policy speech, discusses the summit issues in firm tones, though "we are willing to consider interim arrangements."{1} He speaks to the AFL–CIO Conference on World Affairs in New York, explains the U.S. position on Germany and Berlin and repeats that the U.S. will not negotiate under duress.{2} The United States is ready to take steps to ease tension in Berlin but determined to stay there.{3} He warns Moscow gravely against force; by threatening Berlin, Khrushchev is "skating on very thin ice".{4}
+    n: '[FRUS 1958–60, IX, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v09/d130) (editorial note) (Dillon at the AFL–CIO Conference on World Affairs, New York, Apr. 20); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.3. [[w.ddf-1960]], I, no. 201, 563 n.2. [[w.ddf-1960]], I, no. 204, 568 n.4 (Washington telegram 2213–16 of Apr. 21, not printed). [[w.ddf-1960]], I, no. 217, 623 (Dillon''s statements). [[w.taubman-khrushchev]], 454 (the warnings that Khrushchev skates on thin ice and the summit is unlikely to bring dramatic achievements); [[w.beschloss-mayday]], 240; [[w.beschloss-mayday]], 371. To check: [[w.department-of-state-bulletin]], May 9, 1960, 723–29 (cited by FRUS 1958–60, IX, doc. 195 n.3). FRUS 1958–60, IX, doc. 130, places the speech in New York. Names: Dillon, Khrushchev.'
     src:
-      c: ff8f703e
+      c: adea1ff6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d130: 2, place'
         - 'w.ddf-1960 I, no. 201, 563 n.2: 3'
         - 'w.ddf-1960 I, no. 204, 568 n.4: 4'
         - 'w.ddf-1960 I, no. 217, 623: ?'
-        - 'w.cq-weekly-report May 13, 1960, 837: 5'
-        - 'w.taubman-khrushchev 454: ?'
-    tags: [name:dillon-c-douglas, name:brentano-heinrich-von, a:place:new-york-city, a:place:berlin, a:polity:us, a:place:moscow, a:polity:de]
+        - 'w.taubman-khrushchev 454: 2, 4'
+        - 'w.beschloss-mayday 240: 1, 2, 3, 4'
+        - 'w.beschloss-mayday 371: 1'
+    tags: [name:dillon-c-douglas, a:place:new-york-city, a:place:berlin, a:polity:us, a:place:moscow, a:polity:de, name:khrushchev-nikita-s]
+    aliases: [cal.1960-04-20.soviet-union-2]
   - id: cal.1960-04-20.european-community
     when: Apr. 20
     date: '1960-04-20'
@@ -20061,6 +20306,18 @@ entries:
     c: Senate Foreign Relations rejects Mansfield's amendment to the mutual security authorization, abolishing the International Cooperation Administration as a separate agency and bringing it within the State Department.
     n: '[[w.cq-weekly-report]], Nov. 11, 1960, 1868. [[w.cq-weekly-report]], Jan. 6, 1961, 24. To check: the committee''s report. Names: Mansfield.'
     tags: [name:mansfield-mike, i:place:washington]
+  - id: cal.1960-04-20.berlin-and-vienna
+    when: Apr. 20
+    date: '1960-04-20'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: West German Foreign Minister Brentano suggests that the West will seek an interim Berlin solution at the summit.
+    n: '[[w.cq-weekly-report]], May 13, 1960, 837. See [[cal.1960-04-20.soviet-union]]. Names: Brentano.'
+    src:
+      c: df3e8866
+      rows:
+        - 'w.cq-weekly-report May 13, 1960, 837: all'
+    tags: [name:brentano-heinrich-von]
   - id: cal.1960-04-21.voting-rights
     when: Apr. 21
     date: '1960-04-21'
@@ -21027,8 +21284,13 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [congress, testing]
-    c: Herter reports to the Senate Foreign Relations Committee, in executive session, on Western preparations for the summit. He reviews the work of the three working groups (Germany and Berlin, disarmament, East–West relations), speculates on the Soviet position and tactics and states the Western position on Berlin.
-    n: '[FRUS 1958–60, IX, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v09/d130) (editorial note) (*Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (Washington, 1982), pp. 225–43). Made public: *Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (1982). Names: Herter.'
+    c: Herter reports to the Senate Foreign Relations Committee, in executive session, on Western preparations for the summit. He reviews the work of the three working groups (Germany and Berlin, disarmament, East–West relations), speculates on the Soviet position and tactics and states the Western position on Berlin.{1} He says Khrushchev "might be willing to accept a temporary solution" on Berlin "or even let it ride" if he sees headway on nuclear tests.{2}
+    n: '[FRUS 1958–60, IX, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v09/d130) (editorial note) (*Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (Washington, 1982), pp. 225–43). [[w.beschloss-mayday]], 230, n.. Made public: *Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (1982). Names: Herter.'
+    src:
+      c: 36edf06e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d130: 1'
+        - 'w.beschloss-mayday 230, n.: 2'
     tags: [name:herter-christian-a, a:place:berlin, a:polity:de, a:polity:ussr]
   - id: cal.1960-04-21.china-liu
     when: Apr. 21
@@ -21795,6 +22057,51 @@ entries:
         - 'via w.kang-sheng-nianpu 272 n.1130: 7'
         - 'w.luthi-sino-soviet-split 163: 1, 2, 3, 4, 5, 6, 7'
     tags: [polity:prc, name:lu-dingyi, name:peng-zhen, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:lin-boqu, name:dong-biwu, name:yang-shangkun, name:li-bozhao, name:luo-ronghuan, name:li-fuchun, name:he-long, name:kang-sheng, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 1c026373
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 262–64: 1, 2, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1543: 2'
+            - 'w.yang-jisheng-mubei II, 1150: 2'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 335–54: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 20: 4'
+            - 'w.yang-shangkun-riji I, 501: 1, 2, 5'
+            - 'w.zhu-de-nianpu-xinbian III, 1772–73: 6'
+            - 'w.lin-yunhui-wutuobang-yundong 574: 2'
+            - 'w.kang-sheng-nianpu 272: 7'
+            - 'via w.kang-sheng-nianpu 272 n.1130: 7'
+            - 'w.luthi-sino-soviet-split 163: 1, 2, 3, 4, 5, 6, 7'
+        theirs:
+          c: 1c026373
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 262–64: 1, 2, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1543: ?'
+            - 'w.yang-jisheng-mubei II, 1150: 2'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 335–54: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 20: 4'
+            - 'w.yang-shangkun-riji I, 501: 1, 2, 5'
+            - 'w.zhu-de-nianpu-xinbian III, 1772–73: 6'
+            - 'w.lin-yunhui-wutuobang-yundong 574: ?'
+            - 'w.kang-sheng-nianpu 272: 7'
+            - 'via w.kang-sheng-nianpu 272 n.1130: 7'
+            - 'w.luthi-sino-soviet-split 163: 2'
+        base:
+          c: 1c026373
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 262–64: 1, 2, 3'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1543: ?'
+            - 'w.yang-jisheng-mubei II, 1150: 2'
+            - 'w.jianguo-yilai-zhongyao-wenxian XIII, 335–54: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 20: 4'
+            - 'w.yang-shangkun-riji I, 501: 1, 2, 5'
+            - 'w.zhu-de-nianpu-xinbian III, 1772–73: 6'
+            - 'w.lin-yunhui-wutuobang-yundong 574: ?'
+            - 'w.kang-sheng-nianpu 272: 7'
+            - 'via w.kang-sheng-nianpu 272 n.1130: 7'
+            - 'w.luthi-sino-soviet-split 163: 1, 2, 3, 4, 5, 6, 7'
+        from: git merge lists/cal/196004.yaml
     time_zone: Asia/Shanghai
   - id: cal.1960-04-22.china-leadership-9
     when: Apr. 22
@@ -21811,7 +22118,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 20: ?'
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 307–34: ?'
         - 'w.lin-yunhui-wutuobang-yundong 574: ?'
-        - 'w.taubman-khrushchev 454: ?'
+        - 'w.taubman-khrushchev 454: all'
         - 'w.luthi-sino-soviet-split 163: all'
     tags: [polity:prc, a:place:camp-david, ok:fields-place]
   - id: cal.1960-04-22.china-leadership-5
@@ -23418,7 +23725,7 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna, elections-1960]
     c: 'Nixon, in a speech: Soviet threats against West Berlin could ruin the chances of arms control agreements, and the summit should "de-fuse" the Berlin threat.'
-    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.2. To check: [*New York Times*, Apr. 24, 1960](https://timesmachine.nytimes.com/timesmachine/1960/04/24/issue.html), at 58 (cited by FRUS 1958–60, IX, doc. 195 n.2). Names: Nixon. Check: the place.'
+    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.2. [[w.beschloss-mayday]], 240. To check: [*New York Times*, Apr. 24, 1960](https://timesmachine.nytimes.com/timesmachine/1960/04/24/issue.html), at 58 (cited by FRUS 1958–60, IX, doc. 195 n.2). Names: Nixon. Check: the place.'
     tags: [name:nixon-richard-m, ok:fields-place, a:place:west-berlin, a:place:berlin, a:polity:ussr]
   - id: cal.1960-04-23.china-economy
     when: Apr. 23
@@ -24948,7 +25255,7 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna]
     c: Khrushchev, in a speech at Baku, reacts vigorously to the Western statements on Berlin before the summit.{1} If the West refuses a German peace treaty and a free city of West Berlin, Moscow will sign with the GDR a treaty ending Western rights, access by land, water and air included; force would meet a forced passage; a plebiscite in Berlin or Germany is out of the question; a world war would strike hardest the states that would not see the need of coexistence.{2} The speech, at the fortieth anniversary of Soviet power in Azerbaijan, opens with criticism of the republic's farming.{3} He also takes up general disarmament and the Committee of Ten.{4} "If the Western powers will not sign a peace treaty with the German Democratic Republic," he says, "they will not be able to maintain the rights on which they insist. They quite naturally will not be able to reach Berlin by land, water, or air."{5}
-    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.4. [[w.ddf-1960]], I, no. 188, 535 n.1 (the note dates the speech Apr. 24). [[w.ddf-1960]], I, no. 217, 623 (the Baku speech). [[w.ddf-1960]], I, no. 276, 827 n.3. [[w.ddf-1960]], I, no. 189, 537. Check: DDF''s note to no. 188 dates the Baku speech Apr. 24; its telegrams Apr. 25. [[w.prezidium-tsk-kpss-1954]], I, 1074–75 n.2 (the editors); [[w.taubman-khrushchev]], 455 (the obstacles to summit agreements). [[w.cq-weekly-report]], May 13, 1960, 837. To check: *American Foreign Policy: Current Documents, 1960*, 404–06 (extracts, cited by FRUS 1958–60, IX, doc. 195 n.4). Names: Khrushchev.'
+    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.4. [[w.ddf-1960]], I, no. 188, 535 n.1 (the note dates the speech Apr. 24). [[w.ddf-1960]], I, no. 217, 623 (the Baku speech). [[w.ddf-1960]], I, no. 276, 827 n.3. [[w.ddf-1960]], I, no. 189, 537. Check: DDF''s note to no. 188 dates the Baku speech Apr. 24; its telegrams Apr. 25. [[w.prezidium-tsk-kpss-1954]], I, 1074–75 n.2 (the editors); [[w.taubman-khrushchev]], 455 (the obstacles to summit agreements); [[w.beschloss-mayday]], 241. [[w.cq-weekly-report]], May 13, 1960, 837. To check: *American Foreign Policy: Current Documents, 1960*, 404–06 (extracts, cited by FRUS 1958–60, IX, doc. 195 n.4). Names: Khrushchev.'
     src:
       c: 9e787ae9
       rows:
@@ -24961,6 +25268,43 @@ entries:
         - 'w.cq-weekly-report May 13, 1960, 837: 5'
         - 'w.taubman-khrushchev 455: ?'
     tags: [name:khrushchev-nikita-s, a:place:baku, a:place:berlin, a:place:west-berlin, a:place:moscow, a:polity:ddr]
+    conflict:
+      - field: src
+        ours:
+          c: 9e787ae9
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: 1'
+            - 'w.ddf-1960 I, no. 188, 535 n.1: 2'
+            - 'w.ddf-1960 I, no. 217, 623: 1'
+            - 'w.ddf-1960 I, no. 276, 827 n.3: 1, 2'
+            - 'w.ddf-1960 I, no. 189, 537: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1074–75 n.2: 3, 4'
+            - 'w.cq-weekly-report May 13, 1960, 837: 5'
+            - 'w.taubman-khrushchev 455: ?'
+        theirs:
+          c: 9e787ae9
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: 1'
+            - 'w.ddf-1960 I, no. 188, 535 n.1: 2'
+            - 'w.ddf-1960 I, no. 217, 623: ?'
+            - 'w.ddf-1960 I, no. 276, 827 n.3: 1, 2'
+            - 'w.ddf-1960 I, no. 189, 537: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1074–75 n.2: 3, 4'
+            - 'w.cq-weekly-report May 13, 1960, 837: 5'
+            - 'w.taubman-khrushchev 455: 1'
+            - 'w.beschloss-mayday 241: 1, 2'
+        base:
+          c: 9e787ae9
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: 1'
+            - 'w.ddf-1960 I, no. 188, 535 n.1: 2'
+            - 'w.ddf-1960 I, no. 217, 623: ?'
+            - 'w.ddf-1960 I, no. 276, 827 n.3: 1, 2'
+            - 'w.ddf-1960 I, no. 189, 537: 3'
+            - 'w.prezidium-tsk-kpss-1954 I, 1074–75 n.2: 3, 4'
+            - 'w.cq-weekly-report May 13, 1960, 837: 5'
+            - 'w.taubman-khrushchev 455: ?'
+        from: git merge lists/cal/196004.yaml
   - id: cal.1960-04-25.china-economy
     when: Apr. 25
     date: '1960-04-25'
@@ -26029,6 +26373,15 @@ entries:
     c: Dr. Walter Tkach, the White House physician who has attended Nixon since he became Vice President, reports him in excellent condition, 166 pounds, "ideal" for his 5 ft. 10 in.; his only ailment hay fever, in spring, hard on the eyes; reports of high blood pressure or a nervous stomach denied; no serious childhood disease; an occasional dinner cigar, little drink.
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1395. Names: Tkach, Nixon.'
     tags: [name:tkach-walter-r, name:nixon-richard-m]
+  - id: cal.1960-04-25.soviet-union-12
+    when: Apr. 25
+    date: '1960-04-25'
+    place: baku
+    thread: soviet-union
+    part_of: cal.1960-04-25.soviet-union-2
+    c: 'At Baku, under a large portrait of himself, Khrushchev says the government finds the international situation "good" and trusts that relations will be better after Paris; but Dillon''s speech "reeks of the spirit of the Cold War", the West seems to drag its feet on disarmament and some hope to make the summit "an ineffectual exchange of opinions": "Our might is indomitable!"'
+    n: '[[w.beschloss-mayday]], 241. See [[cal.1960-04-25.soviet-union-2]]. Names: Dillon, Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:dillon-c-douglas]
   - id: cal.1960-04-26.japan-and-korea
     when: Apr. 26–28
     date: '1960-04-26'
@@ -27144,16 +27497,17 @@ entries:
     when: Apr. 27–May 1
     date: '1960-04-27'
     thread: soviet-union-u2
-    c: Powers flies from Turkey to Peshawar, Pakistan, for the mission, a Quickmove deployment; Beerli to Bodø, Norway, Apr. 28, to meet him.{1} Weather puts the flight off day after day, the aircraft shuttled back and forth, the team waiting at Peshawar;{2} by Beerli, security compromised. The go-ahead May 1. By Bissell's account.{3}
-    n: '[[w.bissell-reflections-of-a-cold]], 126; [[w.fursenko-khrushchevs-cold-war]], 261–62 (the flight to be made before Apr. 19, put off by weather; then "prior to May 1"). To check: [[w.powers-operation-overflight]], 74–75; [[w.tamnes-united-states-and-the]], 135; Beerli, interview by Jonathan E. Lewis, Feb. 25, 1994 (cited by [[w.bissell-reflections-of-a-cold]], 126 nn.37–38). See [[cal.1960-04.soviet-union]]. Names: Powers.'
+    c: Powers flies from Turkey to Peshawar, Pakistan, for the mission, a Quickmove deployment; Beerli to Bodø, Norway, Apr. 28, to meet him.{1} Weather puts the flight off day after day, the aircraft shuttled back and forth, the team waiting at Peshawar;{2} by Beerli, security compromised. The go-ahead May 1. By Bissell's account.{3} Before leaving Adana Powers asks his wife Barbara for "a good-sized lunch"; he flies with two dozen U-2 pilots, officers and technicians. At Peshawar, the flight scrubbed Thursday, Friday and Saturday, he reads and plays poker.{4}
+    n: '[[w.bissell-reflections-of-a-cold]], 126; [[w.fursenko-khrushchevs-cold-war]], 261–62 (the flight to be made before Apr. 19, put off by weather; then "prior to May 1"); [[w.beschloss-mayday]], 13–14. To check: [[w.powers-operation-overflight]], 74–75; [[w.tamnes-united-states-and-the]], 135; Beerli, interview by Jonathan E. Lewis, Feb. 25, 1994 (cited by [[w.bissell-reflections-of-a-cold]], 126 nn.37–38). See [[cal.1960-04.soviet-union]]. Names: Powers.'
     src:
-      c: 401b9f38
+      c: 18804a35
       rows:
         - 'w.bissell-reflections-of-a-cold 126: 1, 2, 3'
         - 'via w.bissell-reflections-of-a-cold 126 n.37a: 1, 2, 3'
         - 'via w.bissell-reflections-of-a-cold 126 n.37c: 1'
         - 'w.fursenko-khrushchevs-cold-war 261–62: 2'
-    tags: [name:powers-francis-gary, name:beerli-stanley-w, a:polity:tr, a:place:peshawar, a:polity:pk, a:place:bodo, a:polity:no, a:polity:ussr]
+        - 'w.beschloss-mayday 13–14: 1, 4'
+    tags: [name:powers-francis-gary, name:beerli-stanley-w, a:polity:tr, a:place:peshawar, a:polity:pk, a:place:bodo, a:polity:no, a:polity:ussr, name:barbara-powers]
   - id: cal.1960-04-27.china-leadership
     when: Apr. 27
     date: '1960-04-27'
@@ -28491,15 +28845,19 @@ entries:
     date: 1960-04
     thread: soviet-union
     also: [soviet-union-u2]
-    c: A U-2 over the Soviet Union, tracked from early in its flight;{1} the interceptions fail.{2} Its photographs show an ICBM site going in at Plesetsk, some 600 miles north of Moscow. By Bissell's account.{3} The Soviet government did not make the Apr. 9 flight public, meaning, Khrushchev says May 7, to unmask the aggressors.{4}
-    n: '[[w.bissell-reflections-of-a-cold]], 123–24; [[w.fursenko-khrushchevs-cold-war]], 261 (a U-2 over Kazakhstan and part of the Urals, Apr. 9; no Soviet protest); [[w.ddf-1960]], I, no. 221, 645 n.2. Check: the day: Fursenko and Naftali give Apr. 9 (261). Check: the day: Khrushchev told Thompson, Sept. 8, 1960, that the Soviets had followed the plane on April 9 ([FRUS 1958–60, X, pt. 1, doc. 162](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d162)). To check: [[w.beschloss-mayday]], 241–42 (cited by [[w.bissell-reflections-of-a-cold]], 124 n.34); Moscow telegram 1870, May 8, the full speech of May 7 (cited by [[w.ddf-1960]], I, 645 n.2). Bibliography: [[cal.1960-05-01.soviet-union]]. Check: the day: Bissell gives "the beginning of April 1960." Names: Khrushchev, Dejean.'
+    c: A U-2 over the Soviet Union, tracked from early in its flight;{1} the interceptions fail.{2} Its photographs show an ICBM site going in at Plesetsk, some 600 miles north of Moscow.{5} By Bissell's account.{6} The Soviet government did not make the Apr. 9 flight public, meaning, Khrushchev says May 7, to unmask the aggressors.{4}
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: '[[w.bissell-reflections-of-a-cold]], 123–24; [[w.fursenko-khrushchevs-cold-war]], 261 (a U-2 over Kazakhstan and part of the Urals, Apr. 9; no Soviet protest); [[w.ddf-1960]], I, no. 221, 645 n.2. [[w.beschloss-mayday]], 241. Check: the day: Fursenko and Naftali give Apr. 9 (261). Check: the day: Khrushchev told Thompson, Sept. 8, 1960, that the Soviets had followed the plane on April 9 ([FRUS 1958–60, X, pt. 1, doc. 162](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d162)). To check: Moscow telegram 1870, May 8, the full speech of May 7 (cited by [[w.ddf-1960]], I, 645 n.2). Bibliography: [[cal.1960-05-01.soviet-union]]. Check: the day: Bissell gives "the beginning of April 1960." Names: Khrushchev, Dejean.'
     src:
       c: 8f4bd454
       rows:
-        - 'w.bissell-reflections-of-a-cold 123–24: 1, 2, 3'
+        - 'w.bissell-reflections-of-a-cold 123–24: 1, 2, 5, 6'
         - 'via w.bissell-reflections-of-a-cold 124 n.34a: 2'
         - 'w.fursenko-khrushchevs-cold-war 261: 1'
-        - 'w.ddf-1960 I, no. 221, 645 n.2: 1, 2, 3, 4'
+        - 'w.ddf-1960 I, no. 221, 645 n.2: 1, 2, 5, 6, 4'
+        - 'w.beschloss-mayday 241: 5'
     tags: [a:polity:ussr, a:place:plesetsk, a:place:moscow, name:khrushchev-nikita-s, name:dejean-maurice]
   - id: cal.1960-04.soviet-union-5
     when: Apr.
@@ -33201,16 +33559,30 @@ entries:
     thread: soviet-union-u2
     follows:
       - cal.1960-04.soviet-union-u2
-    c: 'Eisenhower, hesitating, authorizes one more U-2 flight by Apr. 25, and on bad weather extends the cutoff to May 1. Allen Dulles and Richard Bissell want photographs of Tyura-Tam, of military-industrial sites near Sverdlovsk and of Plesetsk, before the sun''s angle shuts the north for a year: Operation Grandslam, from Pakistan to Bodø, deeper than any U-2 before.'
-    n: '[[w.taubman-khrushchev]], 445. Made public: [[w.taubman-khrushchev]], 445 (2003). To check: [[w.beschloss-mayday]], 241–42; [[w.bissell-reflections-of-a-cold]], 125–26 (both cited by [[w.taubman-khrushchev]], 445 n.8). See [[cal.1960-05-01.soviet-union]]. Names: Eisenhower, Dulles, Bissell.'
-    tags: [name:eisenhower-dwight-d, name:dulles-allen-w, name:bissell-richard-m-jr, ok:fields-place, a:place:sverdlovsk, a:place:plesetsk, a:polity:pk, a:place:bodo]
+    c: 'Eisenhower, hesitating, authorizes one more U-2 flight by Apr. 25, and on bad weather extends the cutoff to May 1. Allen Dulles and Richard Bissell want photographs of Tyura-Tam, of military-industrial sites near Sverdlovsk and of Plesetsk, before the sun''s angle shuts the north for a year: Operation Grandslam, from Pakistan to Bodø, deeper than any U-2 before.{1} Keener than Herter, Allen Dulles or Gates for détente, he sends the plane once more, a halt just before Paris perhaps caution enough.{2}'
+    n: '[[w.taubman-khrushchev]], 445; [[w.beschloss-mayday]], 241–42; [[w.beschloss-mayday]], 242. Made public: [[w.taubman-khrushchev]], 445 (2003). To check: [[w.bissell-reflections-of-a-cold]], 125–26 (both cited by [[w.taubman-khrushchev]], 445 n.8). See [[cal.1960-05-01.soviet-union]]. Names: Eisenhower, Dulles, Bissell.'
+    src:
+      c: cfe52739
+      rows:
+        - 'w.taubman-khrushchev 445: 1'
+        - 'w.beschloss-mayday 241–42: 1'
+        - 'w.beschloss-mayday 242: 2'
+    tags: [name:eisenhower-dwight-d, name:dulles-allen-w, name:bissell-richard-m-jr, ok:fields-place, a:place:sverdlovsk, a:place:plesetsk, a:polity:pk, a:place:bodo, ok:fields-at]
   - id: cal.1960-04.testing-5
     when: Apr.
     date: 1960-04
     thread: testing
     also: [europe-and-the-alliance]
-    c: 'Macmillan, who had found all the test-ban omens good, believes by April that the world is "on the eve of a great step forward": differences remain on on-site inspections, the makeup of control commissions and peaceful explosions. De Gaulle expects "few positive results" from the Paris meeting.'
-    n: '[[w.taubman-khrushchev]], 448. To check: [[w.macmillan-pointing-the-way-1959]], 179, 191, 195; de Gaulle''s memoirs, 243 (both cited by [[w.taubman-khrushchev]], 448 nn.20–21). Names: Macmillan, de Gaulle. Check: the day of de Gaulle''s expectation.'
+    c: 'Macmillan, who had found all the test-ban omens good, believes by April that the world is "on the eve of a great step forward": differences remain on on-site inspections, the makeup of control commissions and peaceful explosions.{2} De Gaulle expects "few positive results" from the Paris meeting.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.taubman-khrushchev]], 448; [[w.beschloss-mayday]], 232. To check: [[w.macmillan-pointing-the-way-1959]], 179, 191, 195; de Gaulle''s memoirs, 243 (both cited by [[w.taubman-khrushchev]], 448 nn.20–21). Names: Macmillan, de Gaulle. Check: the day of de Gaulle''s expectation.'
+    src:
+      c: 4e0fd815
+      rows:
+        - 'w.taubman-khrushchev 448: 2, 3'
+        - 'w.beschloss-mayday 232: 2'
     tags: [name:macmillan-harold, name:de-gaulle-charles, ok:fields-at, ok:fields-place, a:place:paris]
   - id: cal.1960-04.soviet-union-leadership-2
     when: Apr.
@@ -33271,6 +33643,163 @@ entries:
     c: 'West Virginia. O''Brien negotiates the Kennedy organization''s payments to local politicians for places on county slates, a quasilegal cover for money in the guise of campaign expenses; neither Kennedy brother knows what agreements he makes, by his account: "that was my responsibility." Robert Kennedy decides which county slate to put John Kennedy on, by Franklin D. Roosevelt Jr.''s account.'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 200. To check: [[w.obrien-no-final-victories]], 68; Franklin D. Roosevelt Jr., interview by Jean Stein, Dec. 9, 1969, 3–5 (both cited by [[w.schlesinger-robert-kennedy-and-his]], 200 n.39–41). See [[cal.1960-04.elections-1960]]. Names: O''Brien, Kennedy, Robert Kennedy, Roosevelt. Check: the day.'
     tags: [name:obrien-lawrence-f, name:kennedy-john-f, name:kennedy-robert-f, name:roosevelt-franklin-d-jr, state:wv, a:place:west-virginia]
+  - id: cal.1960-04.elections-1960-nomination
+    when: Apr., late
+    date: 1960-04
+    at: after 1960-04-20
+    thread: elections-1960-nomination
+    also: [elections-1960-rockefeller]
+    c: Late in April, Eisenhower, suspecting Rockefeller on the ticket may be the Republicans' only chance, toys with urging Nixon and Rockefeller to agree that Rockefeller run for Vice President and that Nixon, if elected, retire in 1964 and endorse Rockefeller.
+    n: '[[w.beschloss-mayday]], 3. To check: William Bragg Ewald Jr., pp. 236–38 (cited by [[w.beschloss-mayday]], 3, n.). Names: Eisenhower, Nixon, Rockefeller.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:rockefeller-nelson]
+  - id: cal.1960-04-30.soviet-union-u2
+    when: Apr. 30
+    date: '1960-04-30'
+    place: washington
+    thread: soviet-union-u2
+    also: [turkey]
+    c: 'Oval Office. Goodpaster''s morning briefing: no major overnight developments; Turkey''s friendly government still teetering amid riots and strikes, police firing into crowds; a Soviet trawler off Long Island spying on the submarine *George Washington*; and a CIA pilot waiting in West Pakistan to fly nine hours to Norway across the Soviet Union.'
+    n: '[[w.beschloss-mayday]], 4. To check: Andrew Goodpaster interview; [[w.eisenhower-white-house-years]], 571 (on the trawler; both cited by [[w.beschloss-mayday]], 4, n.). Names: Eisenhower, Goodpaster.'
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j]
+    time_range:
+      - 1960-04-30T10:00Z
+      - 1960-04-30T16:00Z
+    time_band: morning
+    time_zone: America/New_York
+  - id: cal.1960-04-30.white-house
+    when: Apr. 30
+    date: '1960-04-30'
+    place: gettysburg
+    thread: white-house
+    c: Eisenhower flies on *Marine One* with his son John and George Allen to Gettysburg, 39 minutes, Mamie to follow by car; plays 18 holes with them and his grandson David; fishes at Camp David with Allen that afternoon; watches the film *April Showers* that evening with family and the Allens.
+    n: '[[w.beschloss-mayday]], 10. To check: the President''s Appointments Schedule, Eisenhower Library; *Washington Post*, May 1, 1960 (cited by [[w.beschloss-mayday]], 10, n.). Names: Allen, Eisenhower.'
+    tags: [name:george-e-allen, name:eisenhower-david, name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:mamie-eisenhower, ok:fields-time]
+  - id: cal.1960-04-30.intelligence
+    when: Apr. 30–May 1
+    date: '1960-04-30'
+    place: chequers
+    thread: intelligence
+    also: [soviet-union-u2, britain]
+    c: Chequers, over the weekend. Sir Patrick Dean, Macmillan's intelligence briefer at the Foreign Office, tells him the U-2 pilot is waiting to fly from Peshawar.
+    n: '[[w.beschloss-mayday]], 62. To check: Philip de Zulueta interview (cited by [[w.beschloss-mayday]], 62, n.). Names: Dean, Macmillan.'
+    tags: [name:dean-patrick, name:macmillan-harold]
+  - id: cal.1960-04.elections-1960-nomination-2
+    when: Apr.
+    date: 1960-04
+    thread: elections-1960-nomination
+    c: Eisenhower thinks Kennedy an unserious man, his reputation inflated by his father's wealth and his own public relations, and cannot believe the country would turn the government over to him.
+    n: '[[w.beschloss-mayday]], 2. Names: Eisenhower, Kennedy. Check: the day.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
+  - id: cal.1960-04.soviet-union-9
+    when: Apr.
+    date: 1960-04
+    place: moscow
+    thread: soviet-union
+    also: [soviet-union-u2]
+    c: Moscow. Khrushchev has party officials trim the May Day parade's military trappings, the thaw since Camp David calling for peaceful coexistence too; floats and uniforms carry doves of peace.
+    n: '[[w.beschloss-mayday]], 23. To check: *New York Times*, May 1, 1960 (cited by [[w.beschloss-mayday]], 23, n.). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1960-04.soviet-union-6
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union
+    also: [europe-and-the-alliance, testing]
+    c: Eisenhower, meaning to knit Washington and Moscow closer, plans to propose at Paris Open Skies again and other measures against mutual "secrecy and suspicions", annual East–West summits, ministerial meetings, and technical and cultural accords.
+    n: '[[w.beschloss-mayday]], 230. To check: memoranda of conversation with the President, Apr. 25 and 26, 1960 (cited there, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-04.soviet-union-7
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union
+    also: [soviet-union-leadership, soviet-union-defense]
+    c: Two pillars of the Soviet military are replaced by men whom Western intelligence thinks more hard-line; Mikoyan, a Khrushchev ally and a partisan of détente, is said to be in sudden decline.
+    n: '[[w.beschloss-mayday]], 240. To check: Michel Tatu, 41–45, 70–83 (cited there, n.). Names: Khrushchev, Mikoyan. Check: who was replaced.'
+    tags: [name:mikoyan-anastas, name:khrushchev-nikita-s]
+  - id: cal.1960-04.soviet-union-8
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union
+    also: [press]
+    c: The Soviet press attacks Herter, Dillon, Allen Dulles and other "Cold War circles", sparing the President; *Pravda* reprints Stevenson's rebuke of the Administration's "fruitless anti-Communism and self-deception".
+    n: '[[w.beschloss-mayday]], 240. To check: Alexander Werth, 243 (cited there, n.). Names: Dillon, Allen Dulles, Herter, Stevenson.'
+    tags: [name:herter-christian-a, name:dillon-c-douglas, name:dulles-allen-w, name:stevenson-adlai-e]
+  - id: cal.1960-04.china-moscow-1960-5
+    when: Apr.
+    date: 1960-04
+    thread: china-moscow-1960
+    also: [soviet-union]
+    c: 'The *People''s Daily* counts thirty-seven "aggressive" acts of the United States since Camp David: "We see no substantive change in the imperialists'' war policy or of Eisenhower himself."'
+    n: '[[w.beschloss-mayday]], 240. To check: Michel Tatu, 47–48 (cited there, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-04.soviet-union-u2-3
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Eisenhower is struck that Khrushchev, "for his own reasons", does not protest the April 9 flight; Kistiakowsky later: "This was virtually inviting us to repeat the sortie."'
+    n: '[[w.beschloss-mayday]], 241. To check: [[w.eisenhower-white-house-years]], 547; [[w.kistiakowsky-scientist-at-the-white]], 328 (cited there, n.). Names: Eisenhower, Khrushchev, Kistiakowsky.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:kistiakowsky-george-b]
+  - id: cal.1960-04.soviet-union-u2-4
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union-u2
+    also: [soviet-union-leadership]
+    c: By Khrushchev's later account the April flight was "terrible headaches" again, espionage as war "by other means"; Gromyko suggested a protest, but Khrushchev says protests did no good and that "we weren't impotent any longer".
+    n: '[[w.beschloss-mayday]], 238–39. To check: [[w.khrushchev-khrushchev-remembers-1974]], 505–7; Bohlen oral history, Columbia University Oral History Project (cited there, n.). Names: Eisenhower, Gromyko, Khrushchev.'
+    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:eisenhower-dwight-d]
+  - id: cal.1960-04.soviet-union-u2-5
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Bissell argues that waiting risks missing the Plesetsk missiles under construction, camouflaged later, with the sun right for photographs only April to July. Herter later: the summit was on everyone''s mind, but with Russia still to visit the diplomatic difficulty was the same later. Allen Dulles notes that by the logic of tension or "honeymoon" one would never fly; Gates: "There is always some international conference."'
+    n: '[[w.beschloss-mayday]], 242. To check: Bissell to Beschloss, Oct. 9, 1985; Senate Foreign Relations Committee, *Events Incident to the Summit Conference* (1960), 57–58; DFR (a short title Beschloss does not expand here), 287, 317 (cited there, n.). Names: Bissell, Allen Dulles, Gates, Herter.'
+    tags: [name:bissell-richard-m-jr, name:herter-christian-a, name:dulles-allen-w, name:gates-thomas-s-jr]
+  - id: cal.1960-04.soviet-union-u2-6
+    when: Apr., late
+    date: 1960-04
+    at: before 1960-04-21
+    place: peshawar
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: By what Powers's colleagues at Peshawar later told Daniel Williams, a photointerpreter, there were parties during the wait for good weather, and with four days of false starts Powers slept irregularly; Williams holds this helped Powers nod off nearing Sverdlovsk and drop into missile range.
+    n: '[[w.beschloss-mayday]], 361. To check: Williams interview (cited by [[w.beschloss-mayday]], 361, n.). Names: Williams, Powers. Check: the days; the account is at second hand.'
+    tags: [name:daniel-williams, name:powers-francis-gary]
+  - id: cal.1960-04.soviet-union-u2-7
+    when: Apr.
+    date: 1960-04
+    place: washington
+    thread: soviet-union-u2
+    also: [white-house]
+    c: By Eisenhower's later account, approving the spring flights Eisenhower had become "a bit careless with success" and perhaps "lulled into overconfidence"; the Soviets had not complained for over two years, and Eisenhower did not feel able to "oppose the combined opinion" of associates that the U-2 go back into Russia, though convinced that a downing would bring a backlash that would "sweep the world."
+    n: '[[w.beschloss-mayday]], 370. To check: Merriman Smith, *A President''s Odyssey*, 259; Merriman Smith oral history, Eisenhower Library; memorandum of conversation with the President, July 7, 1960, Eisenhower Papers, Eisenhower Library (cited by [[w.beschloss-mayday]], 370, n.). Names: Eisenhower. Check: the memoir''s date and occasion.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-04.soviet-union-u2-8
+    when: Apr.
+    date: 1960-04
+    place: washington
+    thread: soviet-union-u2
+    also: [white-house]
+    c: 'Eisenhower, knowing from FBI reports that the Soviets have not stopped spying since Camp David, forbids U-2 flights in the fortnight before the summit, to avoid provocation: two more missions should not have "any possible bearing upon the Summit meeting or my forthcoming trip to Moscow."'
+    n: '[[w.beschloss-mayday]], 370–71. To check: Adams, *Firsthand Report*, 455–56 (cited by [[w.beschloss-mayday]], 370–71, n.). Names: Eisenhower. Check: the day; the quotation is Eisenhower''s later.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-04.soviet-union-u2-9
+    when: Apr.
+    date: 1960-04
+    place: moscow
+    thread: soviet-union-u2
+    also: [soviet-union]
+    c: Khrushchev takes the April intrusion, by his later account, as "a unilateral, unprovoked demonstration of their supposed superiority and outrageous treachery."
+    n: '[[w.beschloss-mayday]], 371. To check: *Khrushchev Remembers: The Last Testament*, 511 (cited by [[w.beschloss-mayday]], 371, n.). Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1960-04.china-3
+    when: Apr.
+    date: 1960-04
+    place: peking
+    thread: china
+    also: [testing]
+    c: Peking announces that it will not obey any accord reached in talks in which it did not take part.
+    n: '[[w.beschloss-mayday]], 376. Names: none. Check: the day; the statement of Jan. 21 said as much.'
   - id: cal.1960-04.intelligence
     when: Apr.
     date: 1960-04

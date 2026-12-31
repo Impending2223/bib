@@ -8590,3 +8590,21 @@ Points to settle:
 ## From the reader of Freedman, *Kennedy's Wars* (the third session, Dec. 31, 2026)
 
 - FRUS 1961–63, XXII, docs. 87–122: Taiwan in 1962 (the return to the mainland, Kennedy and Chiang). Not read whole; worth a reader's job.
+
+## Beschloss, Mayday, pp. 1-296 (Dec. 31, 2026; notes/book-checks/maydaya-sonnet.md, maydayb-sonnet.md, maydayc-sonnet.md)
+
+- `cal.1960-06-07.intelligence` and `cal.1960-06-11.soviet-union-u2-2` rest on notes; the Economist's text page (about 157) is inferred from note order: check the page.
+- A May 1960 letter of Eisenhower to Macmillan and de Gaulle on detente (page not fixed) and Eisenhower to Macmillan on the test ban, Mar. 18, 1960 (p. 7 notes).
+- The test-ban, "splendid exit" and 1960-campaign entries of pp. 6-7 are dated by the book's context only.
+- French intelligence's use of U-2 photographs (p. 276): no date; look in the Pedlow history.
+- The Barbara Powers quotation stands in `cal.1960-08.soviet-union-u2-3`; the plate caption's words are also expected from pp. 297-406 (`cal.1960-08.soviet-union-u2-6`): combine if one.
+- Short titles in witness rows not expanded ("DFR", "Trial"): see the bibliography, PDF p. 496 on. No source is named for the Soviet media of May 16 (p. 291) or the Garde Républicaine salute (p. 276).
+
+## Beschloss, Mayday, pp. 297-406 (Dec. 31, 2026; notes/book-checks/maydayd-sonnet.md, maydaye-sonnet.md)
+
+- By-work edges' pages and word labels were set by hand from the notes: a second reader should spot-check the page each note item falls on. Several periodical witness rows carry only the title and date the note prints.
+- `cal.1960.soviet-union-u2-9` (Sulzberger, p. 335; his p. 699) and `cal.1960-06.soviet-union-u2-5` (p. 356; his p. 678) stand as two talks of Allen Dulles: settle from Sulzberger.
+- `cal.1960-07-23.elections-1960-rockefeller-7` (Eisenhower calls Nixon) may be the 12:30 call of `-rockefeller-6` (Nixon calls): marked `perhaps`.
+- No source is named by the notes for the Macmillan ejection seat (p. 369), Peking in April 1960 (p. 376) or Thompson's hypothesis (p. 375).
+- p. 325: Khrushchev scrapped the army reduction within a year (`cal.1961-07-08.berlin-and-vienna-2`).
+- pp. 335-336: the Red River Dave song of the Powers trial.

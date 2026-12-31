@@ -7320,7 +7320,7 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 229: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 162: 9'
         - 'w.zhisui-private-life-of-chairman 457: 2'
-        - 'w.luthi-sino-soviet-split 298: ?'
+        - 'w.luthi-sino-soviet-split 298: 2, 7, 8'
     tags: [name:chen-boda, name:mao-zedong, polity:prc, vis:only:prc, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:qi-benyu, ok:note-substance, a:place:peking]
     variants:
       - unit: '3'
@@ -11719,6 +11719,69 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 57: 4'
         - 'w.luthi-sino-soviet-split 298: ?'
     tags: [name:zhou-enlai, name:kang-sheng, polity:prc, vis:only:prc, name:cao-yiou, name:nie-yuanzi, name:song-shuo, name:lu-ping, name:peng-peiyun, name:yang-keming, name:zhang-yan, name:li-xuefeng, name:chen-boda, ok:note-substance, a:place:peking, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: 405abe9e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 31–32: 1, 2'
+            - 'w.macfarquhar-maos-last-revolution 55–57: 1, 2'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.19: 1'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.22: 1'
+            - 'via w.macfarquhar-maos-last-revolution 57 n.26: 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 461: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1b: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1915: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1143: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 487: ?'
+            - 'w.dikotter-cultural-revolution 57 n.12: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 129: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: 3'
+            - 'w.macfarquhar-maos-last-revolution 57: 4'
+            - 'w.luthi-sino-soviet-split 298: ?'
+        theirs:
+          c: 405abe9e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 31–32: ?'
+            - 'w.macfarquhar-maos-last-revolution 55–57: 1, 2'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.19: 1'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.22: 1'
+            - 'via w.macfarquhar-maos-last-revolution 57 n.26: 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 461: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1b: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1915: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1143: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 487: ?'
+            - 'w.dikotter-cultural-revolution 57 n.12: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 129: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: 3'
+            - 'w.macfarquhar-maos-last-revolution 57: 4'
+            - 'w.luthi-sino-soviet-split 298: 1'
+        base:
+          c: 405abe9e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 31–32: ?'
+            - 'w.macfarquhar-maos-last-revolution 55–57: 1, 2'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.19: 1'
+            - 'via w.macfarquhar-maos-last-revolution 56 n.22: 1'
+            - 'via w.macfarquhar-maos-last-revolution 57 n.26: 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 461: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 461 n.1b: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1915: 1'
+            - 'w.yang-jisheng-tiandi-fanfu II, 1143: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 487: ?'
+            - 'w.dikotter-cultural-revolution 57 n.12: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 129: ?'
+            - 'w.pu-weihua-zalan-jiu-shijie 125–26: 3'
+            - 'w.macfarquhar-maos-last-revolution 57: 4'
+            - 'w.luthi-sino-soviet-split 298: ?'
+        from: git merge lists/cal/196605.yaml
     variants:
       - unit: '2'
         witness: w.macfarquhar-maos-last-revolution

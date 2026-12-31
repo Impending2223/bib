@@ -682,7 +682,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 335–36: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 335 n.1: all'
         - 'w.qian-xiangli-lishi-de-bianju 272: ?'
-        - 'w.luthi-sino-soviet-split 220: ?'
+        - 'w.luthi-sino-soviet-split 220: all'
     tags: [polity:prc, name:mao-zedong, name:tito-josip-broz, vis:only:prc, a:polity:yu]
   - id: cal.1962-08-02.china-leadership-5
     when: Aug. 2
@@ -3544,7 +3544,7 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 147, 161–66: 1, 2, 4'
         - 'w.thomas-robert-kennedy 159: 1, 4, 5'
         - 'w.jones-bay-of-pigs 159–60: 1, 4, 6'
-        - 'w.beschloss-crisis-years 411–12: 1, 2, 3, 4, 5, 6'
+        - 'w.beschloss-crisis-years 411–12: 1, 4, 5, 6'
     gloss:
       title: Commentary
       text:
@@ -9505,6 +9505,36 @@ entries:
         - 'w.beschloss-crisis-years 425: 1, 3, 4'
         - 'w.luthi-sino-soviet-split 251: ?'
     tags: [a:place:geneva, a:polity:uk]
+    conflict:
+      - field: src
+        ours:
+          c: efc0636c
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 100: 1, 3, 4'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 340: 1'
+            - 'w.chang-friends-and-enemies 234: ?'
+            - 'https://cn.govopendata.com/renminribao/1963/09/11/5/: 3'
+            - 'w.beschloss-crisis-years 425: 1, 3, 4'
+            - 'w.luthi-sino-soviet-split 251: ?'
+        theirs:
+          c: efc0636c
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 100: 1, 3, 4'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 340: 1'
+            - 'w.chang-friends-and-enemies 234: ?'
+            - 'w.renmin-ribao [Sept. 11, 1963, 5]: 3'
+            - 'w.beschloss-crisis-years 425: 1, 3, 4'
+            - 'w.luthi-sino-soviet-split 251: 1, 3'
+        base:
+          c: efc0636c
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 100: 1, 3, 4'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 340: 1'
+            - 'w.chang-friends-and-enemies 234: ?'
+            - 'w.renmin-ribao [Sept. 11, 1963, 5]: 3'
+            - 'w.beschloss-crisis-years 425: 1, 3, 4'
+            - 'w.luthi-sino-soviet-split 251: ?'
+        from: git merge lists/cal/196208.yaml
     time_range:
       - 1962-08-27T08:00Z
       - 1962-08-27T16:00Z
@@ -10610,12 +10640,13 @@ entries:
     thread: soviet-union
     also: [missile-crisis, defense]
     c: A U-2 strays into Soviet airspace.{1} The U-2 crosses the southern tip of Sakhalin for nine minutes, the Pentagon telling Rusk it was blown off course; he and Kennedy decide to tell the truth and issue a statement.{2}
-    n: '[[w.fursenko-one-hell-of-a]], 214; [[w.beschloss-crisis-years]], 412. Check: where; the work gives no note. See [[cal.1962-09-10.missile-crisis]]. Names: Rusk, Kennedy.'
+    n: '[[w.fursenko-one-hell-of-a]], 214; [[w.beschloss-crisis-years]], 412; [[w.beschloss-mayday]], 391. Check: where; the work gives no note. See [[cal.1962-09-10.missile-crisis]]. Names: Rusk, Kennedy.'
     src:
       c: db750f1d
       rows:
         - 'w.fursenko-one-hell-of-a 214: 1'
         - 'w.beschloss-crisis-years 412: 1, 2'
+        - 'w.beschloss-mayday 391: 1'
     tags: [a:polity:ussr, name:rusk-dean, name:kennedy-john-f]
   - id: cal.1962-08-30.missile-crisis-3
     when: Aug. 30

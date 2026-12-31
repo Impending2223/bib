@@ -1021,7 +1021,7 @@ entries:
         - 'via x.1962.documents-soviet-cuban-relations-after-soviet-removal: ?'
         - 'via x.1962-12-07.documents-cuban-reaction-soviet-military-retreat: ?'
         - 'w.akten-zur-auswartigen-politik no. 435, 1854 n.14: 3'
-        - 'w.taubman-khrushchev 580: ?'
+        - 'w.taubman-khrushchev 580: 2, 5'
         - 'w.beschloss-crisis-years 552: 5'
     gloss:
       - Sergo Mikoyan (1989), who emphatically criticized other shortcomings of Soviet foreign policy, would not concede that Castro's thirty years in power had not been good for Cuba ([[w.beschloss-crisis-years]], 552 n.†).
@@ -1531,7 +1531,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 317 n.113: 2'
         - 'w.chang-friends-and-enemies 235: ?'
         - 'w.ddf-1962 II, no. 158, 429 n.1 and 430 n.1: 3'
-        - 'w.luthi-sino-soviet-split 228: ?'
+        - 'w.luthi-sino-soviet-split 228: 1, 2'
     tags: [name:dejean-maurice, a:place:peking, a:polity:in, a:place:new-delhi, a:polity:ussr, ok:fields-place]
     time_range:
       - 1962-11-05T02:00Z
@@ -13246,6 +13246,33 @@ entries:
         - 'w.chen-yi-nianpu 942: ?'
         - 'w.luthi-sino-soviet-split 224: ?'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+in, a:polity:in, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: 83a2bd3a
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
+            - 'w.zhou-enlai-waijiao-huodong 341: 1'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
+            - 'w.chen-yi-nianpu 942: ?'
+            - 'w.luthi-sino-soviet-split 224: ?'
+        theirs:
+          c: 83a2bd3a
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
+            - 'w.zhou-enlai-waijiao-huodong 341: 1'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
+            - 'w.chen-yi-nianpu 942: ?'
+            - 'w.luthi-sino-soviet-split 224: 1'
+        base:
+          c: 83a2bd3a
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
+            - 'w.zhou-enlai-waijiao-huodong 341: 1'
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
+            - 'w.chen-yi-nianpu 942: ?'
+            - 'w.luthi-sino-soviet-split 224: ?'
+        from: git merge lists/cal/196211.yaml
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
@@ -14022,9 +14049,9 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 994 n.4: 3'
         - 'w.prezidium-tsk-kpss-1954 I, 1180 n.4: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 III, 1020 n.3: 3, 4'
-        - 'w.taubman-khrushchev 579: ?'
-        - 'w.taubman-khrushchev 588: ?'
-        - 'w.luthi-sino-soviet-split 227: ?'
+        - 'w.taubman-khrushchev 579: 3, 4'
+        - 'w.taubman-khrushchev 588: 4'
+        - 'w.luthi-sino-soviet-split 227: 3'
     tags: [name:khrushchev-nikita-s, a:polity:tr, a:polity:cu, a:polity:prc]
   - id: cal.1962-11-23.soviet-union-3
     when: Nov. 23
@@ -17602,7 +17629,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 497: all'
         - 'via w.fursenko-khrushchevs-cold-war 497 n.23: all'
-        - 'w.luthi-sino-soviet-split 228: ?'
+        - 'w.luthi-sino-soviet-split 228: all'
     tags: [name:khrushchev-nikita-s, name:nehru-jawaharlal, a:place:moscow, a:polity:prc, ok:fields-place]
   - id: cal.1962-11.robert-kennedy
     when: Nov., mid

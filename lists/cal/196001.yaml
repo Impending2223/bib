@@ -345,15 +345,24 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union, france, communist-parties-abroad, east-germany]
-    c: 'After the Kremlin''s New Year dinner Khrushchev takes Thompson, the French Ambassador and the Italian Communist Longo aside; Kozlov and Mikoyan join. Eisenhower overwhelmed him; he likes Herter, not Nixon. Thirty bombs are earmarked for France, perhaps 50 for Britain or Germany. Agreement at the May 16 summit is essential: if Adenauer leads the West astray, a separate peace treaty with East Germany will end Western rights in Berlin, the East Germans denying access with Soviet support.{1}'
-    n: '[FRUS 1958–60, IX, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v09/d63) (Thompson''s telegram 1773, Jan. 1, 1 p.m.; the dinner broke up "shortly before 2 a.m.", the talk ended "shortly before 6 a.m."); [[w.ddf-1962]], I, no. 25, 57 (the three hours with the American ambassador and Dejean a year before, recalled); [[w.taubman-khrushchev]], 449. [[w.beschloss-crisis-years]], 52 (other numbers of bombs). Made public: FRUS 1958–60, IX (1993). Check: the numbers; Beschloss gives 50 bombs for France and 30 each for West Germany and Britain. Names: Khrushchev, Thompson, Longo, Kozlov, Mikoyan, Eisenhower, Herter, Nixon, Adenauer, de Gaulle, Dejean.'
+    c: 'After the Kremlin''s New Year dinner Khrushchev takes Thompson, the French Ambassador and the Italian Communist Longo aside; Kozlov and Mikoyan join.{2} Eisenhower overwhelmed him; he likes Herter, not Nixon.{4} Thirty bombs are earmarked for France, perhaps 50 for Britain or Germany.{6} Agreement at the May 16 summit is essential: if Adenauer leads the West astray, a separate peace treaty with East Germany will end Western rights in Berlin, the East Germans denying access with Soviet support.{7}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
+    n: '[FRUS 1958–60, IX, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v09/d63) (Thompson''s telegram 1773, Jan. 1, 1 p.m.; the dinner broke up "shortly before 2 a.m.", the talk ended "shortly before 6 a.m."); [[w.ddf-1962]], I, no. 25, 57 (the three hours with the American ambassador and Dejean a year before, recalled); [[w.taubman-khrushchev]], 449. [[w.beschloss-crisis-years]], 52 (other numbers of bombs); [[w.beschloss-mayday]], 223; [[w.beschloss-mayday]], 225. Made public: FRUS 1958–60, IX (1993). Check: the numbers; Beschloss gives 50 bombs for France and 30 each for West Germany and Britain. Names: Khrushchev, Thompson, Longo, Kozlov, Mikoyan, Eisenhower, Herter, Nixon, Adenauer, de Gaulle, Dejean.'
     src:
       c: 783abb56
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d63: 1'
-        - 'w.ddf-1962 I, no. 25, 57: ?'
-        - 'w.taubman-khrushchev 449: 1'
-        - 'w.beschloss-crisis-years 52: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d63: 2, 4, 6, 7'
+        - 'w.taubman-khrushchev 449: 2, 4, 6, 7'
+        - 'w.beschloss-mayday 223: 2, 4, 6'
+        - 'w.beschloss-mayday 225: 4'
+        - 'w.ddf-1962 I, no. 25, 57: 2'
+        - 'w.beschloss-crisis-years 52: 6'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:longo, name:kozlov-frol-r, name:mikoyan-anastas, name:eisenhower-dwight-d, name:herter-christian-a, name:nixon-richard-m, name:adenauer-konrad, name:de-gaulle-charles, name:dejean-maurice, a:polity:fr, a:polity:uk, a:polity:ddr, a:place:berlin, a:polity:de, a:polity:it]
     time_range:
       - 1959-12-31T23:00Z
@@ -368,14 +377,18 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, france, communist-parties-abroad, east-germany]
     part_of: cal.1960-01-01.berlin-and-vienna
-    c: 'To the French Ambassador: the Soviets will never attack. Thompson, privately: the U.S. will keep its word to West Berlin. Khrushchev will have the Thompsons to his house once his wife recovers.{1} Asked by Jane Thompson how many bombs are meant for the United States, he says that is a secret.{3}'
-    n: '[FRUS 1958–60, IX, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v09/d63) (Thompson''s telegram 1773, Jan. 1, 1 p.m.; the dinner broke up "shortly before 2 a.m.", the talk ended "shortly before 6 a.m."); [[w.taubman-khrushchev]], 449. Made public: FRUS 1958–60, IX (1993). Names: Khrushchev, Thompson.'
+    c: 'To the French Ambassador: the Soviets will never attack. Thompson, privately: the U.S. will keep its word to West Berlin.{4} Khrushchev will have the Thompsons to his house once his wife recovers.{5} Asked by Jane Thompson how many bombs are meant for the United States, he says that is a secret.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[FRUS 1958–60, IX, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v09/d63) (Thompson''s telegram 1773, Jan. 1, 1 p.m.; the dinner broke up "shortly before 2 a.m.", the talk ended "shortly before 6 a.m."); [[w.taubman-khrushchev]], 449. [[w.beschloss-mayday]], 223. Made public: FRUS 1958–60, IX (1993). Names: Khrushchev, Thompson.'
     src:
       c: 0355f211
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d63: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d63: 4, 5'
         - 'w.taubman-khrushchev 449: 3'
-        - 'w.taubman-khrushchev 449: 1, 3'
+        - 'w.taubman-khrushchev 449: 4, 5, 3'
+        - 'w.beschloss-mayday 223: 5'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:us, a:polity:fr]
     time_range:
       - 1959-12-31T23:00Z
@@ -1582,7 +1595,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: 'Before dawn Khrushchev takes the Thompsons into an anteroom; Thompson recalls his having "pushed the booze at us". Jane Thompson asks how many bombs are meant for the Americans; Khrushchev: "That is a secret."'
-    n: '[[w.beschloss-crisis-years]], 52. See [[cal.1960-01-01.berlin-and-vienna]]. Names: Khrushchev, Thompson, Jane Thompson.'
+    n: '[[w.beschloss-crisis-years]], 52; [[w.beschloss-mayday]], 223. See [[cal.1960-01-01.berlin-and-vienna]]. Names: Khrushchev, Thompson, Jane Thompson.'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:jane-thompson]
     time_range:
       - 1959-12-31T21:00Z
@@ -22178,6 +22191,13 @@ entries:
     c: Nixon meets at home with Robert King, then writes Pawley of "a very satisfactory conversation with the President on Monday morning," Pawley's name well mentioned, and no word yet from "our West Coast inquiries."
     n: '[[w.beschloss-crisis-years]], 136. To check: Nixon, note, Jan. 12, 1960, Nixon Papers (cited by [[w.beschloss-crisis-years]], 136). Names: Nixon, King, Pawley, Eisenhower. Check: that King is the CIA man of the Dec. 1959 memorandum or Maheu''s later partner; the note does not say.'
     tags: [name:nixon-richard-m, name:bob-king, name:pawley-william, name:eisenhower-dwight-d, a:polity:cu]
+  - id: cal.1960-01-12.soviet-union-4
+    when: Jan. 12
+    date: '1960-01-12'
+    thread: soviet-union
+    c: Eisenhower writes Khrushchev asking to use his own plane within the Soviet Union.
+    n: '[[w.beschloss-mayday]], 228. To check: Eisenhower to Khrushchev, Nov. 28, 1959, and Jan. 12, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Khrushchev. The notes give letters of Nov. 28, 1959, and Jan. 12, 1960.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
   - id: cal.1960-01-13.cuba-bay-of-pigs
     when: Jan. 13
     date: '1960-01-13'
@@ -23861,6 +23881,14 @@ entries:
     c: A book on the Tibet question, *Tibet Without Mystery*, is out in Chile, by the Araucanía bookshop's notice in the Communist *El Siglo*; its author, Marius Magnien, is a specialist on the East who has written two books on postwar Manchuria and the Korean War.
     n: '"Zhili chuban '' bing bu shenmi de Xizang ''" 智利出版''并不神秘的西藏'' ("Chile Publishes ''Tibet without Mystery''"), [[w.cankao-xiaoxi]], [Mar. 8, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/08/4/) (*El Siglo*, Jan. 13). Names: Magnien. Check: the day of publication; the Spanish title; the spelling of Magnien.'
     tags: [name:marius-magnien, a:place:tibet, a:polity:cl, a:place:manchuria]
+  - id: cal.1960-01-13.soviet-union-4
+    when: Jan. 13
+    date: '1960-01-13'
+    thread: soviet-union
+    also: [soviet-union-defense]
+    c: Khrushchev tells Thompson that the President's request puts him in "difficulty" with the military, who fear that the plane will use "secret means of photographing Soviet territory"; Thompson answers that the pilot would be accompanied by a Soviet navigator. Khrushchev then writes Eisenhower that he has "finally succeeded" in winning military consent.
+    n: '[[w.beschloss-mayday]], 228. To check: Thompson to Herter, Jan. 13, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.); Khrushchev to Eisenhower, Jan. 13, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Khrushchev, Thompson.'
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:eisenhower-dwight-d]
   - id: cal.1960-01-14.soviet-union
     when: Jan. 14
     date: '1960-01-14'
@@ -23868,7 +23896,7 @@ entries:
     thread: soviet-union
     also: [defense]
     c: 'Khrushchev to the Supreme Soviet: the armed forces cut by 1.2 million men, to 2,423,000.{1} Rockets to replace the air force; bomber production stopped.{2} He renews boasts of missile capability.{3} He charges West Germany with seeking to revise the frontiers and refusing to end the war''s leftovers and sign a peace treaty, wonders that the West helps rearm it toward a leading place in Europe, and says a cut of a third leaves Soviet strength whole, with "a new and terrifying weapon".{4}'
-    n: '[FRUS 1958–60, X, pt. 1, doc. 140](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d140) (NSC, Jan. 14); [[w.current-digest-of-the-soviet-press]], Feb. 10, 1960, 3–16, 23, for the text; [[w.fursenko-khrushchevs-cold-war]], 252–53 (the cut, 1.2 million); [[w.jackson-allen-welsh-dulles-vol-5]], 92 (the cutback in ground forces and bombers; the rocket forces the most important arm); [[w.jackson-allen-welsh-dulles-vol-5]], 92; [[w.ddf-1960]], I, no. 20, 39 n.2; [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 9, the 1960 military reorganization plan). Dulles''s report to the NSC that morning (FRUS 1958–60, X, pt. 1, doc. 140) is entered on its own. [[w.ddf-1960]], I, no. 44, 114 n.1. [[w.prezidium-tsk-kpss-1954]], I, 1071 n.3 (the editors); [[w.prezidium-tsk-kpss-1954]], III, 979 n.15 (the troop cut); [[w.prezidium-tsk-kpss-1954]], I, 1153 n.12; [[w.taubman-khrushchev]], 449; [[w.zubok-failed-empire]], 135. Check: whether Khrushchev''s statement on the obsolescence of bombers under present conditions, which FRUS 1961–63, VII, doc. 354, 859 has him name to Harriman on July 26, 1963, is this speech. Check: [[w.zubok-failed-empire]], 135, dates the speech Jan. 12. To check: Vladislav M. Zubok, "Khrushchev''s 1960 Troop Cut: New Russian Evidence", *CWIHP Bulletin*, nos. 8–9 (Winter 1996–97); Thomas M. Nichols, *The Sacred Cause: Civil-Military Conflict over Soviet National Security, 1917–1992* (1993); James Hansen, *Correlation of Forces: Four Decades of Soviet Military Development* (1987) (cited by [[w.zubok-failed-empire]], 135 n.42). Names: Khrushchev.'
+    n: '[FRUS 1958–60, X, pt. 1, doc. 140](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d140) (NSC, Jan. 14); [[w.current-digest-of-the-soviet-press]], Feb. 10, 1960, 3–16, 23, for the text; [[w.fursenko-khrushchevs-cold-war]], 252–53 (the cut, 1.2 million); [[w.jackson-allen-welsh-dulles-vol-5]], 92 (the cutback in ground forces and bombers; the rocket forces the most important arm); [[w.jackson-allen-welsh-dulles-vol-5]], 92; [[w.ddf-1960]], I, no. 20, 39 n.2; [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 9, the 1960 military reorganization plan). Dulles''s report to the NSC that morning (FRUS 1958–60, X, pt. 1, doc. 140) is entered on its own. [[w.ddf-1960]], I, no. 44, 114 n.1. [[w.prezidium-tsk-kpss-1954]], I, 1071 n.3 (the editors); [[w.prezidium-tsk-kpss-1954]], III, 979 n.15 (the troop cut); [[w.prezidium-tsk-kpss-1954]], I, 1153 n.12; [[w.taubman-khrushchev]], 449; [[w.zubok-failed-empire]], 135; [[w.beschloss-mayday]], 223. Check: whether Khrushchev''s statement on the obsolescence of bombers under present conditions, which FRUS 1961–63, VII, doc. 354, 859 has him name to Harriman on July 26, 1963, is this speech. Check: [[w.zubok-failed-empire]], 135, dates the speech Jan. 12. To check: Vladislav M. Zubok, "Khrushchev''s 1960 Troop Cut: New Russian Evidence", *CWIHP Bulletin*, nos. 8–9 (Winter 1996–97); Thomas M. Nichols, *The Sacred Cause: Civil-Military Conflict over Soviet National Security, 1917–1992* (1993); James Hansen, *Correlation of Forces: Four Decades of Soviet Military Development* (1987) (cited by [[w.zubok-failed-empire]], 135 n.42). Names: Khrushchev.'
     src:
       c: 7e31b541
       rows:
@@ -23881,6 +23909,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1153 n.12: 1, 2, 3, 4'
         - 'w.taubman-khrushchev 449: 1, 2, 3, 4'
         - 'w.zubok-failed-empire 135: 1'
+        - 'w.beschloss-mayday 223: 1'
     tags: [name:khrushchev-nikita-s, a:polity:de]
     short: Khrushchev's troop cut
   - id: cal.1960-01-14.soviet-union-17
@@ -25256,6 +25285,15 @@ entries:
     c: 'Taiwan''s provincial health department says trials of iodized salt against goitre in Hsinchu county have had early success: given since 1958 to children at six primary schools in Chupei and Chiunglin, at one part in 20,000, after a year grade-one goitre fell 20 percent and grade-two 70 percent.'
     n: '"Taiwan ''Xinsheng bao'' baodao: dianhuayan zhi jiazhuangxianzhong" 台湾‘新生报’报道：碘化盐治甲状腺肿 ("Taiwan''s Xinsheng bao: Iodized Salt Treats Goitre"), [[w.cankao-xiaoxi]], [Mar. 26, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/26/4/) (*Xinsheng bao*, Jan. 14).'
     tags: [a:polity:roc, a:place:hsinchu]
+  - id: cal.1960-01-14.soviet-union-defense
+    when: Jan. 14
+    date: '1960-01-14'
+    place: moscow
+    thread: soviet-union-defense
+    part_of: cal.1960-01-14.soviet-union
+    c: 'Khrushchev jokes to the Supreme Soviet that the Red Army will be the first in history to "voluntarily liquidate itself": large armies, surface fleets and bombers grow obsolete, missiles can hit a "fly in outer space" and cost less than millions of soldiers, and the savings will give workers apartments and television sets; with the visit to America "the clouds of war have begun to disperse".'
+    n: '[[w.beschloss-mayday]], 223–24. See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-01-15.china-leadership
     when: Jan. 15
     date: '1960-01-15'
@@ -27503,13 +27541,14 @@ entries:
     thread: elections-1960-nomination
     also: [soviet-union]
     c: 'Menshikov receives Stevenson at the Soviet embassy: Khrushchev "voted for you in his heart in 1956"; he and the Presidium think Stevenson the best candidate for better relations, knowing his views on disarmament, testing and coexistence; Menshikov asks how Moscow can help his campaign.'
-    n: '[[w.gellman-campaign-of-the-century]], 65. Names: Menshikov, Stevenson, Khrushchev.'
+    n: '[[w.gellman-campaign-of-the-century]], 65; [[w.beschloss-mayday]], 225. Names: Menshikov, Stevenson, Khrushchev.'
     src:
       c: 1d2e2c83
       rows:
         - 'w.gellman-campaign-of-the-century 65: all'
         - 'via w.gellman-campaign-of-the-century 65 n.21a: all'
         - 'via w.gellman-campaign-of-the-century 65 n.21b: all'
+        - 'w.beschloss-mayday 225: all'
     tags: [name:menshikov-mikhail, name:stevenson-adlai-e, name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1960-01-16.elections-1960-nixon-2
     when: Jan. 16
@@ -30434,7 +30473,7 @@ entries:
       '10': '2'
       '11': '2'
       '12': '2'
-    n: 'Joint Statement Following Discussions With Prime Minister Kishi of Japan, [1960–61 Pub. Papers 113](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=165); Remarks at the Signing, [1960–61 Pub. Papers 113](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=165) (Jan. 19, 1960). FRUS 1958–60, XVIII, docs. [132](https://history.state.gov/historicaldocuments/frus1958-60v18/d132)–[146](https://history.state.gov/historicaldocuments/frus1958-60v18/d146). After [[cal.1960-01-19.soviet-union|the morning''s talk]]: the joint statement has the two confer "prior to the formal signing," and the note to the remarks puts the ceremony in the East Room after the luncheon, which began at 2:06 p.m. (1960–61 Pub. Papers 112–13); the joint statement has Kishi confer with Herter "later" (114), and those talks began at 3:30 p.m. (FRUS 1958–60, XVIII, doc. 139). The status of forces agreement signed the same day, [11 U.S.T. 1652](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-11-2/lltreaties-11-2.pdf#page=360). The announcement of Jan. 20 that Eisenhower would visit Japan (1960–61 Pub. Papers 113, note) is entered on its own. [[w.cankao-xiaoxi]], [Jan. 21, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/2/) (UPI, AP and Reuters, Washington, Jan. 19; AP has the signing on Tuesday afternoon, 星期二下午). [[w.cq-weekly-report]], Jan. 22, 1960, 121–22. [[w.cq-weekly-report]], Jan. 22, 1960, 134. [[w.cq-weekly-report]], Jan. 29, 1960, 155. [[w.ddf-1960]], I, no. 269, 814 n.2. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 5. [[w.cq-weekly-report]], Apr. 22, 1960, 662. [[w.cq-weekly-report]], May 20, 1960, 878; [[w.cq-weekly-report]], June 10, 1960, 1020. The order: after [[cal.1960-01-19.japan-and-korea-treaty]], the Public Papers note puts the ceremony "following the luncheon" (1960–61 Pub. Papers 113). To check: [[w.packard-protest-in-tokyo]]; [[w.kapur-japan-at-the-crossroads]]; [[w.schaller-altered-states]]; [[w.lafeber-clash]]; [[w.eisenhower-white-house-years]]. See [[cal.1960-01-02.japan]]. Names: Eisenhower, Herter, Kishi, Fujiyama, MacArthur, Parsons.'
+    n: 'Joint Statement Following Discussions With Prime Minister Kishi of Japan, [1960–61 Pub. Papers 113](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=165); Remarks at the Signing, [1960–61 Pub. Papers 113](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=165) (Jan. 19, 1960). FRUS 1958–60, XVIII, docs. [132](https://history.state.gov/historicaldocuments/frus1958-60v18/d132)–[146](https://history.state.gov/historicaldocuments/frus1958-60v18/d146). After [[cal.1960-01-19.soviet-union|the morning''s talk]]: the joint statement has the two confer "prior to the formal signing," and the note to the remarks puts the ceremony in the East Room after the luncheon, which began at 2:06 p.m. (1960–61 Pub. Papers 112–13); the joint statement has Kishi confer with Herter "later" (114), and those talks began at 3:30 p.m. (FRUS 1958–60, XVIII, doc. 139). The status of forces agreement signed the same day, [11 U.S.T. 1652](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-11-2/lltreaties-11-2.pdf#page=360). The announcement of Jan. 20 that Eisenhower would visit Japan (1960–61 Pub. Papers 113, note) is entered on its own. [[w.cankao-xiaoxi]], [Jan. 21, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/2/) (UPI, AP and Reuters, Washington, Jan. 19; AP has the signing on Tuesday afternoon, 星期二下午). [[w.cq-weekly-report]], Jan. 22, 1960, 121–22. [[w.cq-weekly-report]], Jan. 22, 1960, 134. [[w.cq-weekly-report]], Jan. 29, 1960, 155. [[w.ddf-1960]], I, no. 269, 814 n.2. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 5. [[w.cq-weekly-report]], Apr. 22, 1960, 662. [[w.cq-weekly-report]], May 20, 1960, 878; [[w.cq-weekly-report]], June 10, 1960, 1020; [[w.beschloss-mayday]], 269. The order: after [[cal.1960-01-19.japan-and-korea-treaty]], the Public Papers note puts the ceremony "following the luncheon" (1960–61 Pub. Papers 113). To check: [[w.packard-protest-in-tokyo]]; [[w.kapur-japan-at-the-crossroads]]; [[w.schaller-altered-states]]; [[w.lafeber-clash]]; [[w.eisenhower-white-house-years]]. See [[cal.1960-01-02.japan]]. Names: Eisenhower, Herter, Kishi, Fujiyama, MacArthur, Parsons.'
     src:
       c: d823f1a9
       rows:
@@ -30452,6 +30491,7 @@ entries:
         - 'w.cq-weekly-report Apr. 22, 1960, 662: 11'
         - 'w.cq-weekly-report May 20, 1960, 878: 13'
         - 'w.cq-weekly-report June 10, 1960, 1020: date'
+        - 'w.beschloss-mayday 269: 1'
     tags: [name:eisenhower-dwight-d, name:kishi-nobusuke, name:herter-christian-a, name:macarthur-douglas-ii, name:fujiyama-aiichiro, name:parsons-j-graham, a:polity:jp, a:polity:us]
     short: the security treaty signed
     time_range:
@@ -34063,6 +34103,39 @@ entries:
         - 'w.luthi-sino-soviet-split 161: 1, 2, 3'
         - 'w.luthi-sino-soviet-split 250: ?'
     tags: [polity:prc, polity:ussr, polity:us, name:chen-yi, a:polity:prc, a:polity:jp, a:polity:ussr]
+    conflict:
+      - field: src
+        ours:
+          c: e2088c1f
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 130: 1'
+            - 'w.chen-yi-nianpu 801: 1'
+            - 'https://weburn.kb.se/handskrifter/555/004351555,7000020.pdf#page=10: 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (UPI, Tokyo): 3'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (AP, Tokyo): 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 161: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 250: ?'
+        theirs:
+          c: e2088c1f
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 130: 1'
+            - 'w.chen-yi-nianpu 801: ?'
+            - 'https://weburn.kb.se/handskrifter/555/004351555,7000020.pdf#page=10: 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (UPI, Tokyo): 3'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (AP, Tokyo): 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 161: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 250: 1'
+        base:
+          c: e2088c1f
+          rows:
+            - 'w.zhonghua-renmin-gongheguo-waijiao-2001 130: 1'
+            - 'w.chen-yi-nianpu 801: ?'
+            - 'https://weburn.kb.se/handskrifter/555/004351555,7000020.pdf#page=10: 2'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (UPI, Tokyo): 3'
+            - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/1/ (AP, Tokyo): 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 161: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 250: ?'
+        from: git merge lists/cal/196001.yaml
     time_range:
       - 1960-01-21T04:00Z
       - 1960-01-21T10:00Z
@@ -35726,6 +35799,13 @@ entries:
     c: 'Taiwan''s provincial documents committee, on the Koxinga (Zheng Chenggong) landing date on which the island''s spring rite has been set, finds reliable Yang Ying''s veritable record of the Yanping Prince: the lunar 1st of the 4th month, Apr. 29, 1661, and orders it the standard.'
     n: '"Zheng Chenggong deng Tai riqi Taiwan wei wenxianhui you xin kaozheng" 郑成功登台日期台湾伪文献会有新考证 ("Taiwan''s So-Called Documents Committee Re-examines the Date of Zheng Chenggong''s Landing"), [[w.cankao-xiaoxi]], [Mar. 26, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/26/4/) (*Xinsheng bao*, Jan. 21). Names: Zheng Chenggong 郑成功.'
     tags: [name:zheng-chenggong, ok:name-untagged, a:polity:roc]
+  - id: cal.1960-01-21.soviet-union-9
+    when: Jan. 21
+    date: '1960-01-21'
+    thread: soviet-union
+    c: 'Eisenhower answers Khrushchev on the plane: "This must have presented some problems for you, and I am grateful for your efforts to accommodate my request."'
+    n: '[[w.beschloss-mayday]], 228. To check: Eisenhower to Khrushchev, Jan. 21, 1960, Dwight D. Eisenhower Presidential Papers (cited there, n.). Names: Eisenhower, Khrushchev.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
   - id: cal.1960-01-22.voting-rights
     when: Jan. 22
     date: '1960-01-22'
@@ -38614,13 +38694,14 @@ entries:
     follows:
       - cal.1960-01-16.elections-1960-nomination
     c: Stevenson writes to Menshikov that he will accept no Soviet help and advises Khrushchev not to interfere in the presidential race.
-    n: '[[w.gellman-campaign-of-the-century]], 65. Names: Stevenson, Menshikov, Khrushchev. The book: "A week later" than Jan. 16. Check: the day.'
+    n: '[[w.gellman-campaign-of-the-century]], 65; [[w.beschloss-mayday]], 225. Names: Stevenson, Menshikov, Khrushchev. The book: "A week later" than Jan. 16. Check: the day.'
     src:
       c: f3d2bdd5
       rows:
         - 'w.gellman-campaign-of-the-century 65: all'
         - 'via w.gellman-campaign-of-the-century 65 n.21a: all'
         - 'via w.gellman-campaign-of-the-century 65 n.21b: all'
+        - 'w.beschloss-mayday 225: all'
     tags: [name:stevenson-adlai-e, name:menshikov-mikhail, name:khrushchev-nikita-s]
   - id: cal.1960-01-23.elections-1960-kennedy
     when: Jan. 23
@@ -46334,13 +46415,14 @@ entries:
     date: '1960-01-29'
     place: moscow
     thread: soviet-union
-    c: Thompson reports from Moscow on current strains within the Soviet system.{1} Thompson reports that month that Sino-Soviet friction is "profound" and will "probably worsen", though he expects no "complete break in the foreseeable future."{2}
-    n: '[FRUS 1961–63, V, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v05/d20) n.1 (despatch 412 from Moscow, Jan. 29, 1960; Department of State, Central Files, 761.00/1–2960); a year later Thompson would make little change in the views it expressed ([[cal.1961-02-01.soviet-union]]). [[w.beschloss-crisis-years]], 43 n.. Made public: FRUS 1961–63, V (1998) (the citation). To check: despatch 412 from Moscow, Jan. 29, 1960 (cited by FRUS 1961–63, V, doc. 20 n.1). Names: Thompson. Check: the place; the despatch''s text.'
+    c: Thompson reports from Moscow on current strains within the Soviet system.{1} Thompson reports that month that Sino-Soviet friction is "profound" and will "probably worsen", though he expects no "complete break in the foreseeable future."{2} Thompson also advises Herter that Khrushchev's hold on power is not absolute.{3}
+    n: '[FRUS 1961–63, V, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v05/d20) n.1 (despatch 412 from Moscow, Jan. 29, 1960; Department of State, Central Files, 761.00/1–2960); a year later Thompson would make little change in the views it expressed ([[cal.1961-02-01.soviet-union]]). [[w.beschloss-crisis-years]], 43 n.. [[w.beschloss-mayday]], 472. Made public: FRUS 1961–63, V (1998) (the citation). To check: despatch 412 from Moscow, Jan. 29, 1960 (cited by FRUS 1961–63, V, doc. 20 n.1). Names: Thompson. Check: the place; the despatch''s text.'
     src:
-      c: 7dd01d59
+      c: 9a25909f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d20: 1'
         - 'w.beschloss-crisis-years 43 n.: 2'
+        - 'w.beschloss-mayday 472: 3'
     tags: [name:thompson-llewellyn-e, a:place:moscow]
   - id: cal.1960-01-29.defense
     when: Jan. 29
@@ -47631,7 +47713,7 @@ entries:
     place: moscow
     thread: soviet-union
     c: 'Lodge, US representative at the UN, arrives in Moscow with Mrs. Lodge for about two weeks; diplomats: the visit lets him prepare Eisenhower''s.'
-    n: '"Luoqi di Mosike" 洛奇抵莫斯科 ("Lodge Arrives in Moscow"), [[w.cankao-xiaoxi]], [Feb. 2, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/02/3/) (AFP, Moscow, Jan. 30). Names: Lodge, Eisenhower, Mrs. Lodge.'
+    n: '"Luoqi di Mosike" 洛奇抵莫斯科 ("Lodge Arrives in Moscow"), [[w.cankao-xiaoxi]], [Feb. 2, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/02/3/) (AFP, Moscow, Jan. 30). [[w.beschloss-mayday]], 225. Names: Lodge, Eisenhower, Mrs. Lodge.'
     tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, name:emily-sears-lodge, a:place:moscow]
   - id: cal.1960-01-30.africa-tunisia
     when: Jan. 30
@@ -57519,8 +57601,13 @@ entries:
     when: '1960'
     date: '1960'
     thread: elections-1960-nixon
-    c: In the campaign, Nixon, boasting of talks with thirty-five presidents, nine prime ministers, two emperors and a shah, calls Kennedy "rash and immature", a man "Mr. Khrushchev would make mincemeat of"; the campaign's slogan is "It's Experience That Counts".
-    n: '[[w.beschloss-crisis-years]], 23. To check: *Speeches of Vice President Richard M. Nixon* (U.S. Senate), 194–95; [[w.brodie-richard-nixon]], 421 (cited there, n.). Names: Nixon, Kennedy, Khrushchev. Check: the day of each.'
+    c: In the campaign, Nixon, boasting of talks with thirty-five presidents, nine prime ministers, two emperors and a shah, calls Kennedy "rash and immature", a man "Mr. Khrushchev would make mincemeat of"; the campaign's slogan is "It's Experience That Counts".{1} Before May Day he expected to exploit Eisenhower's foreign-policy record; asked again and again to defend the handling of the U-2, he says "Any of us as Sunday morning quarterbacks might have done things differently."{2}
+    n: '[[w.beschloss-crisis-years]], 23; [[w.beschloss-mayday]], 340. To check: *Speeches of Vice President Richard M. Nixon* (U.S. Senate), 194–95; [[w.brodie-richard-nixon]], 421 (cited there, n.). Names: Nixon, Kennedy, Khrushchev. Check: the day of each.'
+    src:
+      c: 8f1e7f31
+      rows:
+        - 'w.beschloss-crisis-years 23: 1'
+        - 'w.beschloss-mayday 340: 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1960.elections-1960-55
     when: '1960'
@@ -57528,23 +57615,33 @@ entries:
     thread: elections-1960
     also: [defense-missiles]
     c: Eisenhower, though Nixon wants the facts of American nuclear superiority shared to end the missile-gap issue, declines, to spare intelligence sources and the tacit understanding with Khrushchev; asked about Khrushchev's boasts, he answers that American strength is awesome and sufficient.
-    n: '[[w.beschloss-crisis-years]], 25–26. To check: Alsop interview with Nixon; Bissell and Goodpaster interviews; [[w.beschloss-mayday]], 153–54, 237; [[w.ambrose-eisenhower]], 561–63, 487 (cited there, n.). Names: Eisenhower, Nixon, Khrushchev.'
+    n: '[[w.beschloss-crisis-years]], 25–26. To check: Alsop interview with Nixon; Bissell and Goodpaster interviews; [[w.beschloss-mayday]], 237; [[w.ambrose-eisenhower]], 561–63, 487 (cited there, n.). Names: Eisenhower, Nixon, Khrushchev.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:khrushchev-nikita-s]
   - id: cal.1960.defense-missiles
     when: '1960'
     date: '1960'
     thread: defense-missiles
     also: [elections-1960]
-    c: Eisenhower approves the request of Jerome Wiesner, a science adviser who has seen the intelligence showing American superiority, to advise Kennedy; Wiesner, "astounded", thinks the President means Kennedy to learn the truth about the missile gap.
-    n: '[[w.beschloss-crisis-years]], 26. To check: Herken, *Counsels of War*, 133 (cited there, n.). Names: Eisenhower, Wiesner, Kennedy. Check: the day of the approval.'
+    c: Eisenhower approves the request of Jerome Wiesner, a science adviser who has seen the intelligence showing American superiority, to advise Kennedy; Wiesner, "astounded", thinks the President means Kennedy to learn the truth about the missile gap.{1} Eisenhower asks him to divulge nothing classified.{2}
+    n: '[[w.beschloss-crisis-years]], 26; [[w.beschloss-mayday]], 465. To check: Herken, *Counsels of War*, 133 (cited there, n.). Names: Eisenhower, Wiesner, Kennedy. Check: the day of the approval.'
+    src:
+      c: 8d12b493
+      rows:
+        - 'w.beschloss-crisis-years 26: 1'
+        - 'w.beschloss-mayday 465: 2'
     tags: [name:eisenhower-dwight-d, name:wiesner-jerome-b, name:kennedy-john-f]
   - id: cal.1960.elections-1960-kennedy-34
     when: '1960'
     date: '1960'
     thread: elections-1960-kennedy
     also: [defense-missiles]
-    c: 'In the campaign, Kennedy, though Eisenhower, the Joint Chiefs and SAC have said any missile gap favors the United States, keeps the charge, naming no numbers or dates and citing nonpartisan experts: Republicans are "the party which gave us the missile gap".'
-    n: '[[w.beschloss-crisis-years]], 26–27. To check: *Wilson Quarterly*, Winter 1980 (cited there, n.). Names: Kennedy, Eisenhower.'
+    c: 'In the campaign, Kennedy, though Eisenhower, the Joint Chiefs and SAC have said any missile gap favors the United States, keeps the charge, naming no numbers or dates and citing nonpartisan experts: Republicans are "the party which gave us the missile gap".{1} "I say only that the evidence is strong . . . that we cannot be certain of our security in the future any more than we can be certain of disaster," he says.{2}'
+    n: '[[w.beschloss-crisis-years]], 26–27; [[w.beschloss-mayday]], 340. To check: *Wilson Quarterly*, Winter 1980 (cited there, n.). Names: Kennedy, Eisenhower.'
+    src:
+      c: aa9d82a2
+      rows:
+        - 'w.beschloss-crisis-years 26–27: 1'
+        - 'w.beschloss-mayday 340: 2'
     tags: [name:kennedy-john-f, name:eisenhower-dwight-d, a:polity:us]
   - id: cal.1960.berlin-and-vienna-5
     when: '1960'
@@ -57588,8 +57685,16 @@ entries:
     at: before 1960-09-22
     thread: soviet-union
     also: [elections-1960]
-    c: 'The Eisenhower government quietly presses Moscow to free Powers and the RB-47 fliers. By Khrushchev''s recollection, a high Republican he got on with on his American trip asks Menshikov for the airmen: if Nixon became President, the Eisenhower policies would be reviewed. Khrushchev to colleagues: "We would never give Nixon such a present." He keeps them in prison, his early ballot against "that son of a bitch Richard Nixon."'
-    n: '[[w.beschloss-crisis-years]], 35–36. To check: Salinger, *With Kennedy*, 230; Shevchenko, *Breaking with Moscow*, 109; *Khrushchev Remembers*, 458; *Khrushchev Remembers: The Last Testament*, 490–91 (cited by [[w.beschloss-crisis-years]], 729). Names: Khrushchev, Menshikov, Nixon, Powers, Eisenhower. Check: who the Republican was.'
+    c: 'The Eisenhower government quietly presses Moscow to free Powers and the RB-47 fliers. By Khrushchev''s recollection, a high Republican he got on with on his American trip asks Menshikov for the airmen: if Nixon became President, the Eisenhower policies would be reviewed. Khrushchev to colleagues: "We would never give Nixon such a present."{2} "If we release Powers now," he tells them, "it will be to Nixon''s advantage"; the candidates, by the press, are at a stalemate.{4} He keeps them in prison, his early ballot against "that son of a bitch Richard Nixon."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.beschloss-crisis-years]], 35–36; [[w.beschloss-mayday]], 341. To check: Salinger, *With Kennedy*, 230; Shevchenko, *Breaking with Moscow*, 109; *Khrushchev Remembers*, 458; *Khrushchev Remembers: The Last Testament*, 490–91 (cited by [[w.beschloss-crisis-years]], 729). Names: Khrushchev, Menshikov, Nixon, Powers, Eisenhower. Check: who the Republican was.'
+    src:
+      c: 2d57dce3
+      rows:
+        - 'w.beschloss-crisis-years 35–36: 2, 3'
+        - 'w.beschloss-mayday 341: 4, 3'
     tags: [name:khrushchev-nikita-s, name:menshikov-mikhail, name:nixon-richard-m, name:powers-francis-gary, name:eisenhower-dwight-d, ok:fields-place, a:place:moscow]
   - id: cal.1960.soviet-union-21
     when: 1960, early
@@ -57605,8 +57710,16 @@ entries:
     date: '1960'
     thread: soviet-union
     also: [elections-1960]
-    c: 'Khrushchev tells colleagues they must "make a choice in our own minds": "We can influence the American election." Nixon, to him a "puppet" of the Cold War establishment, an "unprincipled careerist" and ally of "that devil of darkness McCarthy," is no longer quite the anti-Communist of old, but "We''ll never be able to find a common language with him."'
-    n: '[[w.beschloss-crisis-years]], 33. To check: Shevchenko, *Breaking with Moscow*, 108–9; *Khrushchev Remembers: The Last Testament*, 488–89; Harriman''s memorandum of conversation with Menshikov, Dec. 14, 1960 (cited by [[w.beschloss-crisis-years]], 729). Names: Khrushchev, Nixon, McCarthy. Check: which of the words were said in 1960.'
+    c: 'Khrushchev tells colleagues they must "make a choice in our own minds": "We can influence the American election."{2} Nixon, to him a "puppet" of the Cold War establishment, an "unprincipled careerist" and ally of "that devil of darkness McCarthy," is no longer quite the anti-Communist of old, but "We''ll never be able to find a common language with him."{3} He calls Nixon "a typical product of McCarthyism, a puppet of the most reactionary circles in the United States."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.beschloss-crisis-years]], 33; [[w.beschloss-mayday]], 340–41. To check: Shevchenko, *Breaking with Moscow*, 108–9; *Khrushchev Remembers: The Last Testament*, 488–89; Harriman''s memorandum of conversation with Menshikov, Dec. 14, 1960 (cited by [[w.beschloss-crisis-years]], 729). Names: Khrushchev, Nixon, McCarthy. Check: which of the words were said in 1960.'
+    src:
+      c: e211f75f
+      rows:
+        - 'w.beschloss-crisis-years 33: 2, 3'
+        - 'w.beschloss-mayday 340–41: 3, 4'
     tags: [name:khrushchev-nikita-s, name:nixon-richard-m, name:mccarthy-joseph-r, ok:fields-at]
   - id: cal.1960.soviet-union-17
     when: '1960'
@@ -57656,8 +57769,13 @@ entries:
     date: 1960-01
     thread: elections-1960-nomination
     also: [soviet-union]
-    c: Menshikov asks Stevenson whether the Soviet press should praise or criticize him, and for what; Stevenson writes a friend that he is "more and more indignant" at being "propositioned" and will politely and decisively reject the proposal.
-    n: '[[w.beschloss-crisis-years]], 32, 43 n.. See [[cal.1960-01-16.elections-1960-nomination]]. Names: Menshikov, Stevenson. Check: the days of the question and the letter.'
+    c: Menshikov asks Stevenson whether the Soviet press should praise or criticize him, and for what; Stevenson writes a friend that he is "more and more indignant" at being "propositioned" and will politely and decisively reject the proposal.{1} Stevenson later tells a friend that Menshikov seemed "quite aware" a successful summit and the President's Soviet visit would help Nixon, "which seems to leave them in some dilemma".{2}
+    n: '[[w.beschloss-crisis-years]], 32, 43 n.. [[w.beschloss-mayday]], 225. See [[cal.1960-01-16.elections-1960-nomination]]. Names: Menshikov, Stevenson. Check: the days of the question and the letter.'
+    src:
+      c: f07b5e3b
+      rows:
+        - 'w.beschloss-crisis-years 32, 43 n.: 1'
+        - 'w.beschloss-mayday 225: 1, 2'
     tags: [name:menshikov-mikhail, name:stevenson-adlai-e]
   - id: cal.1960-01.elections-1960-nomination-6
     when: Jan.
@@ -57801,8 +57919,13 @@ entries:
     date: '1960'
     thread: intelligence
     also: [soviet-union]
-    c: The CIA secretly convenes more than a dozen internists, psychiatrists and psychologists to assess Khrushchev from films, intercepts, letters, speeches and debriefings; they conclude that he is a "chronic optimistic opportunist."
-    n: '[[w.beschloss-crisis-years]], 168. To check: Bryant Wedge, in *Transaction*, October 1968 (cited by [[w.beschloss-crisis-years]], 168). Names: Khrushchev. Check: the month.'
+    c: The CIA secretly convenes more than a dozen internists, psychiatrists and psychologists to assess Khrushchev from films, intercepts, letters, speeches and debriefings; they conclude that he is a "chronic optimistic opportunist."{1} They find his health "superb" and call him "a product of a gratified infancy".{2}
+    n: '[[w.beschloss-crisis-years]], 168; [[w.beschloss-mayday]], 206, n.. Check: Beschloss, *Mayday*, 206 n., counts twenty physicians, psychologists and psychiatrists. To check: Bryant Wedge, in *Transaction*, October 1968 (cited by [[w.beschloss-crisis-years]], 168); *New York Times*, Sept. 8, 1968 (cited by [[w.beschloss-mayday]], 206 n.). Names: Khrushchev. Check: the month.'
+    src:
+      c: aef5a518
+      rows:
+        - 'w.beschloss-crisis-years 168: 1'
+        - 'w.beschloss-mayday 206, n.: 2'
     tags: [name:khrushchev-nikita-s]
   - id: cal.1960.elections-1960-nixon-48
     when: '1960'
@@ -58103,7 +58226,7 @@ entries:
     thread: soviet-union-defense
     also: [soviet-union]
     c: In the event of the troop cut a quarter of a million Soviet officers are forced to retire, many without adequate pay, retraining, pension or housing.
-    n: '[[w.zubok-failed-empire]], 135. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Vladislav M. Zubok, "Khrushchev''s 1960 Troop Cut: New Russian Evidence", *CWIHP Bulletin*, nos. 8–9 (Winter 1996–97); Thomas M. Nichols, *The Sacred Cause: Civil-Military Conflict over Soviet National Security, 1917–1992* (1993); James Hansen, *Correlation of Forces: Four Decades of Soviet Military Development* (1987) (cited by [[w.zubok-failed-empire]], 135 n.42). See [[cal.1960-01-14.soviet-union]].'
+    n: '[[w.zubok-failed-empire]], 135; [[w.beschloss-mayday]], 224. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Vladislav M. Zubok, "Khrushchev''s 1960 Troop Cut: New Russian Evidence", *CWIHP Bulletin*, nos. 8–9 (Winter 1996–97); Thomas M. Nichols, *The Sacred Cause: Civil-Military Conflict over Soviet National Security, 1917–1992* (1993); James Hansen, *Correlation of Forces: Four Decades of Soviet Military Development* (1987) (cited by [[w.zubok-failed-empire]], 135 n.42). See [[cal.1960-01-14.soviet-union]].'
     tags: [ok:fields-place, a:polity:ussr]
   - id: cal.1960.east-germany
     when: 1960, early
@@ -59062,6 +59185,372 @@ entries:
     also: [federal-taxes]
     c: Between 1957 and 1972 the CIA gets tax return information on at least 13 occasions informally, from IRS Compliance employees with other CIA liaison duties, and no record is kept. One employee says his superior authorized it and the superior recalls none; another says he gave it to a CIA agent carrying another agency's credentials. Nothing authorizes it in writing.
     n: '[[w.sen-church-final-report-book-iii]], 857–58 & nn.68–72. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: IRS Inspection Report, OIA access to tax related information (cited by [[w.sen-church-final-report-book-iii]], 858 n.71); Letter from CIA General Counsel to IRS Assistant Commissioner, Inspection, Aug. 4, 1975 (cited by [[w.sen-church-final-report-book-iii]], 858 n.73). Check: the place. Check: the dates of the occasions.'
+  - id: cal.1960.white-house-2
+    when: 1960, spring
+    date: '1960'
+    at: before 1960-06-21
+    thread: white-house
+    c: Eisenhower, on the diet his doctor set after the 1955 heart attack, is down to 173 pounds, his West Point football weight, by spring.
+    n: '[[w.beschloss-mayday]], 1–2. To check: *Today''s Health*, April 1960 (cited by [[w.beschloss-mayday]], 1–2, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960.elections-1960-nomination-5
+    when: '1960'
+    date: '1960'
+    thread: elections-1960-nomination
+    c: John Eisenhower privately agrees with others of the White House staff that, but for the Twenty-second Amendment, his father would probably have run again.
+    n: '[[w.beschloss-mayday]], 3. To check: John Eisenhower interview (cited by [[w.beschloss-mayday]], 3, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
+  - id: cal.1960.soviet-union-u2
+    when: 1960, spring
+    date: '1960'
+    at: before 1960-05
+    place: adana
+    thread: soviet-union-u2
+    c: Adana. U-2 pilots guess, as two flights are set for spring, that the CIA is trying to fly as many as it can before the Russians shoot one down.
+    n: '[[w.beschloss-mayday]], 14. To check: [[w.powers-operation-overflight]], 69–76 (cited by [[w.beschloss-mayday]], 14, n.). Names: Powers.'
+    tags: [name:powers-francis-gary]
+  - id: cal.1960.soviet-union-u2-5
+    when: 1960, early
+    date: '1960'
+    at: before 1960-05
+    thread: soviet-union-u2
+    c: Powers asks an intelligence officer how much to tell if downed in Russia and is told, "You may as well tell them everything, because they're going to get it out of you anyway."
+    n: '[[w.beschloss-mayday]], 28. To check: [[w.powers-operation-overflight]], 70–71 (cited by [[w.beschloss-mayday]], 28, n.). Names: Powers. Check: the day; the book says a few months before the flight.'
+    tags: [name:powers-francis-gary]
+  - id: cal.1960.elections-1960-rockefeller-4
+    when: 1960, spring
+    date: '1960'
+    at: before 1960-05
+    thread: elections-1960-rockefeller
+    c: Rockefeller has been charging that the President, too budget-conscious, shortchanges the Pentagon and the country's capacity to defend itself.
+    n: '[[w.beschloss-mayday]], 3. Names: Eisenhower, Rockefeller.'
+    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d]
+  - id: cal.1960.soviet-union-u2-7
+    when: 1960, spring
+    date: '1960'
+    at: before 1960-05
+    place: washington
+    thread: soviet-union-u2
+    c: Oval Office. John Eisenhower sits with the President and Goodpaster as the CIA pleads for more U-2 flights into Russia; more than once he and Goodpaster have heard Allen Dulles assure the President that no downed pilot would escape alive.
+    n: '[[w.beschloss-mayday]], 36. To check: John Eisenhower and Goodpaster interviews; [[w.eisenhower-strictly-personal]], 270 (cited by [[w.beschloss-mayday]], 36, n.). Names: Dulles, Eisenhower, Goodpaster.'
+    tags: [name:eisenhower-john-s-d, name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:dulles-allen-w]
+  - id: cal.1960.soviet-union-u2-8
+    when: 1960, early
+    date: '1960'
+    at: before 1960-05
+    thread: soviet-union-u2
+    c: Eisenhower is more reluctant than ever to sanction additional U-2 flights, for the greater risk of downing and because relations with the Soviet Union are growing warmer.
+    n: '[[w.beschloss-mayday]], 6. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960.testing-7
+    when: 1960, spring
+    date: '1960'
+    at: before 1960-05
+    thread: testing
+    c: Eisenhower privately tells aides he is "determined" to achieve a limited nuclear test ban.
+    n: '[[w.beschloss-mayday]], 7. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960.elections-1960-nomination-6
+    when: '1960'
+    date: '1960'
+    thread: elections-1960-nomination
+    c: Eisenhower expects the 1960 presidential candidates to compete largely on who can best expand his opening to the Russians, his own party with the advantage.
+    n: '[[w.beschloss-mayday]], 7. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960.white-house-3
+    when: '1960'
+    date: '1960'
+    thread: white-house
+    c: 'Eisenhower to de Gaulle: "What a splendid exit it would be for me to end up . . . with an agreement between East and West!"'
+    n: '[[w.beschloss-mayday]], 7. To check: Charles de Gaulle, *Memoirs of Hope*, 243–44 (cited by [[w.beschloss-mayday]], 7, n.). Names: de Gaulle, Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:de-gaulle-charles]
+  - id: cal.1960.soviet-union-defense-6
+    when: '1960'
+    date: '1960'
+    place: leningrad
+    thread: soviet-union-defense
+    also: [soviet-union-leadership]
+    c: Leningrad naval officers reputedly weep as nearly built cruisers and destroyers are cut up for scrap under the January force cut. Officers who had backed Khrushchev in the Anti-Party Coup warn that his "recklessness" would harm security; others charge that the cut undercuts aid to liberation movements and Third World allies.
+    n: '[[w.beschloss-mayday]], 224. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1960.soviet-union-40
+    when: '1960'
+    date: '1960'
+    thread: soviet-union
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1960-01-14.soviet-union
+    c: Allen Dulles tells a private session of the Senate Foreign Relations Committee that Khrushchev is "undoubtedly stepping on many toes" and "probably disgruntled many of the military by his recent reductions". Herter says Khrushchev has certainly "changed his tune", but only the Paris summit will show "whether he is still the same intransigent individual" of the past.
+    n: '[[w.beschloss-mayday]], 224. Names: Allen Dulles, Herter, Khrushchev.'
+    tags: [name:dulles-allen-w, name:herter-christian-a, name:khrushchev-nikita-s]
+  - id: cal.1960.soviet-union-34
+    when: '1960'
+    date: '1960'
+    thread: soviet-union
+    follows:
+      - cal.1960-01-14.soviet-union
+    c: 'Thompson to Herter, by pouch: Khrushchev has committed himself to a course on which retreat grows costly and further changes follow toward a more normal society; the pace is developing rapidly, partly because Khrushchev, at 65, is "a man in a hurry". Sound policy: ease the evolution in every practicable way.'
+    n: '[[w.beschloss-mayday]], 224. Names: Herter, Khrushchev, Thompson.'
+    tags: [name:thompson-llewellyn-e, name:herter-christian-a, name:khrushchev-nikita-s]
+  - id: cal.1960.elections-1960-59
+    when: '1960'
+    date: '1960'
+    thread: elections-1960
+    also: [soviet-union]
+    c: Khrushchev, watching the American campaign, is convinced that Nixon's election would be a disaster; Rockefeller seems little more promising, though a Rockefeller in the White House would display the rule of Rockefellers, du Ponts and Morgans; Kennedy is a question mark. Stevenson is Khrushchev's choice.
+    n: '[[w.beschloss-mayday]], 225. Names: Kennedy, Khrushchev, Nixon, Rockefeller, Stevenson. Check: the Rockefeller meant.'
+    tags: [name:khrushchev-nikita-s, name:nixon-richard-m, name:rockefeller-nelson, name:kennedy-john-f, name:stevenson-adlai-e]
+  - id: cal.1960-01.soviet-union-5
+    when: Jan.
+    date: 1960-01
+    place: moscow
+    thread: soviet-union
+    c: 'Khrushchev, smiling, tells Thompson the President may go "anyplace in the Soviet Union", Vladivostok and the Sevastopol naval base included, "despite the fact that as a military man, the President is an especially dangerous person": a reception "friendly in the extreme", no security precautions needed, a stay twice as long as Khrushchev''s in America, and the grandchildren too.'
+    n: '[[w.beschloss-mayday]], 226. To check: Thompson to Herter, Jan. 1, 1960, Dwight D. Eisenhower Presidential Papers. Names: Eisenhower, Khrushchev, Thompson.'
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:eisenhower-dwight-d]
+  - id: cal.1960.soviet-union-35
+    when: '1960'
+    date: '1960'
+    thread: soviet-union
+    c: 'Eisenhower writes Khrushchev that it will probably be impossible to bring the grandchildren: taking some and not others might cause "a real family upheaval". His wife, son and daughter-in-law will come. He would have liked to stay more than ten days, but Congress will still be in session in June; he hopes formalities can be kept down so as to know the country and its people.'
+    n: '[[w.beschloss-mayday]], 226–27. Names: Eisenhower, Khrushchev.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960.soviet-union-36
+    when: '1960'
+    date: '1960'
+    thread: soviet-union
+    also: [soviet-union-leadership]
+    c: 'Khrushchev supervises the plans: he is improbably said to be building a Khrushchevland of Russian history outside Moscow; Soviet engineers grade an eighteen-hole golf course, Thompson having told Khrushchev that the lack of one hurt Soviet prestige; Khrushchev is said to be taking golf lessons; a house for the President goes up on a pine bluff over Lake Baikal.'
+    n: '[[w.beschloss-mayday]], 227. Names: Eisenhower, Khrushchev, Thompson.'
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:eisenhower-dwight-d]
+  - id: cal.1960.soviet-union-37
+    when: '1960'
+    date: '1960'
+    place: moscow
+    thread: soviet-union
+    c: Hagerty leads an American advance party to the Soviet Union. An airport guard accosts him for taking pictures, then begs pardon on learning that Khrushchev gave him the camera; thereafter Hagerty photographs what he likes. At Radio Moscow his escorts are mortified to find they have brought him into the room where Voice of America broadcasts had been jammed. He arranges a press plane to precede the President.
+    n: '[[w.beschloss-mayday]], 227–28. To check: Hagerty oral history, Columbia University Oral History Project (cited there, n.). Names: Eisenhower, Hagerty, Khrushchev.'
+    tags: [name:hagerty-james-c, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+  - id: cal.1960.intelligence-76
+    when: '1960'
+    date: '1960'
+    thread: intelligence
+    also: [soviet-union]
+    c: With Eisenhower's approval, Air Force One is secretly fitted at Andrews Air Force Base as a spy plane, high-resolution cameras welded into its belly, a switch disguised as an air valve, lights only the pilot can see. By Bissell's later account, Eisenhower would have accepted the equipment but not a change of the flight path, lest the trip seem conditioned by intelligence.
+    n: '[[w.beschloss-mayday]], 228–29. To check: Bissell interview; terHorst and Albertazzie, 202–5 (cited there, n.). Names: Bissell, Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:bissell-richard-m-jr]
+  - id: cal.1960.soviet-union-38
+    when: '1960'
+    date: '1960'
+    place: moscow
+    thread: soviet-union
+    c: Thompson notes that Russians are "extremely excited" at the coming visit. A village official tells a passing American diplomat that the town is being facelifted in case the President comes; Muscovites who had feared tapped lines telephone Americans; Soviet diplomats accept Embassy invitations hours ahead; Muscovites ask why "Ike" cannot run again. Vladimir Toumanoff of the Embassy feels the Soviet people already "stampeding out of the corral".
+    n: '[[w.beschloss-mayday]], 229–30. To check: Toumanoff interview; C. L. Sulzberger, diary, 667 (cited there, n.). Names: Eisenhower, Thompson, Toumanoff.'
+    tags: [name:thompson-llewellyn-e, name:eisenhower-dwight-d, name:vladimir-toumanoff]
+  - id: cal.1960.berlin-and-vienna-7
+    when: '1960'
+    date: '1960'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: At his press conferences Eisenhower gives a sense of near-intransigence on Berlin, while reminding aides in private of his promise at Camp David to bargain seriously.
+    n: '[[w.beschloss-mayday]], 230. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960.testing-6
+    when: '1960'
+    date: '1960'
+    thread: testing
+    also: [soviet-union, elections-1960]
+    c: Eisenhower, for whom arms control is the main aspiration of the summit, is convinced, though a treaty in an election year might prove a lightning rod, that he has a better chance than Nixon or a Democrat of negotiating one and carrying it through the Senate.
+    n: '[[w.beschloss-mayday]], 230–31. Names: Eisenhower, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1960.soviet-union-39
+    when: '1960'
+    date: '1960'
+    thread: soviet-union
+    c: Khrushchev, by his later account, feels that the months since Camp David have shown the Americans "recognized the failure of their past efforts to discredit us, to humiliate us and to eliminate us".
+    n: '[[w.beschloss-mayday]], 233. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1960.soviet-union-u2-4
+    when: '1960'
+    date: '1960'
+    thread: soviet-union-u2
+    also: [cuba, france]
+    c: With snow covering much of the Soviet Union, the U-2 is evidently sent to gather intelligence on French nuclear test sites in the Sahara, and over Castro's Cuba; Allen Dulles shows Eisenhower at the White House aerial pictures of a sugar refinery the Agency wishes to sabotage.
+    n: '[[w.beschloss-mayday]], 233. To check: Johnson interview (on the Sahara) and Stephen E. Ambrose, 557 (on Cuba) (cited there, n.). Names: Castro, Allen Dulles, Eisenhower.'
+    tags: [name:dulles-allen-w, name:eisenhower-dwight-d, name:castro-fidel]
+  - id: cal.1960.defense-missiles-2
+    when: '1960'
+    date: '1960'
+    place: washington
+    thread: defense-missiles
+    also: [defense, congress]
+    c: 'Gates, defending the President in Congress against charges that Soviet missiles are underestimated to balance the budget, is asked up to the family quarters for a Scotch: "I know you''re having a tough time." Gates warns that Johnson''s Preparedness Committee will be roughest, under oath; Eisenhower tells him to refuse the oath; "some nights it''s easy to be President", Gates says.'
+    n: '[[w.beschloss-mayday]], 237. To check: Gates oral history, Columbia University Oral History Project (cited there, n.). Names: Eisenhower, Gates, Johnson.'
+    tags: [name:gates-thomas-s-jr, name:eisenhower-dwight-d, name:johnson-lyndon-b]
+  - id: cal.1960-01.soviet-union-defense-missiles
+    when: Jan.
+    date: 1960-01
+    thread: soviet-union-defense-missiles
+    also: [intelligence, defense-missiles]
+    c: 'Allen Dulles tells Eisenhower that U-2 coverage is incomplete, but a crash Soviet missile effort could not have escaped detection, and none has been found: no operational ICBMs yet, perhaps thirty-five by mid-1960 and 140 to 200 by mid-1961. Kistiakowsky writes that mid-1961 is the point of maximum threat, "the missile gap doesn''t look to be very serious".'
+    n: '[[w.beschloss-mayday]], 237. To check: Dulles to Eisenhower, Jan. 7, 1960 (cited there, in [[w.prados-soviet-estimate]], 87–88); [[w.kistiakowsky-scientist-at-the-white]], 219 (cited there, n.). Names: Allen Dulles, Eisenhower, Kistiakowsky.'
+    tags: [name:dulles-allen-w, name:eisenhower-dwight-d, name:kistiakowsky-george-b]
+  - id: cal.1960.soviet-union-u2-13
+    when: '1960'
+    date: '1960'
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: Late in the winter Allen Dulles and Bissell ask Eisenhower to resume U-2 flights into the Soviet Union, to see ICBM launch sites in the northern Urals and near the White Sea, bomber fields, factories and other targets. Goodpaster, later, says Eisenhower knew resumption might be "prejudicial to the kind of improvement we were working toward with the Soviets". By Bissell's later account they had not been allowed to fly deep into Russia since Camp David.
+    n: '[[w.beschloss-mayday]], 237–38. To check: Bissell, Goodpaster, Dillon, John Eisenhower and Lundahl interviews (cited there, n.). Names: Bissell, Allen Dulles, Eisenhower.'
+    tags: [name:dulles-allen-w, name:bissell-richard-m-jr, name:eisenhower-dwight-d, ok:fields-at]
+  - id: cal.1960.soviet-union-u2-2
+    when: '1960'
+    date: '1960'
+    thread: soviet-union-u2
+    also: [intelligence, soviet-union-defense-missiles]
+    c: The Russians are installing SA-2 missiles; the CIA feels they reach 70,000 feet but, by Bissell's later account, counts on their not maneuvering well above 60,000, a near miss likelier than a hit. Missions are routed away from known sites; Goodpaster recalls assurances that Soviet anti-aircraft is no grave threat and no pilot or equipment would survive a downing intact.
+    n: '[[w.beschloss-mayday]], 238. To check: Bissell and Goodpaster interviews (cited there, n.). Names: Bissell, Goodpaster.'
+    tags: [name:bissell-richard-m-jr, name:goodpaster-andrew-j]
+  - id: cal.1960.soviet-union-u2-12
+    when: '1960'
+    date: '1960'
+    place: washington
+    thread: soviet-union-u2
+    also: [white-house]
+    follows:
+      - cal.1960-05-14.soviet-union-u2-10
+    c: Eisenhower tells Goodpaster and Gordon Gray that he never wants to see Allen Dulles alone again.
+    n: '[[w.beschloss-mayday]], 272. Names: Allen Dulles, Eisenhower, Goodpaster, Gray.'
+    tags: [name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:gray-gordon, name:dulles-allen-w]
+  - id: cal.1960.white-house
+    when: '1960'
+    date: '1960'
+    place: washington
+    thread: white-house
+    c: Herter, by Hagerty's later account, has an easier working relationship with the President than Dulles had, being less arbitrary in his beliefs. Goodpaster and John Eisenhower sit in and take notes when Herter comes, as they never did with Dulles; Eisenhower uses him less as tactician than as spokesman and liaison with Congress.
+    n: '[[w.beschloss-mayday]], 245–46. To check: Hagerty oral history, Columbia University Oral History Project (cited there, n.). Names: Dulles, John Eisenhower, Eisenhower, Goodpaster, Hagerty, Herter.'
+    tags: [name:herter-christian-a, name:hagerty-james-c, name:goodpaster-andrew-j, name:eisenhower-john-s-d, name:dulles-john-foster, name:eisenhower-dwight-d]
+  - id: cal.1960.soviet-union-u2-3
+    when: '1960'
+    date: '1960'
+    thread: soviet-union-u2
+    c: Donovan publicly criticizes Powers's cooperation with the Russians at the Moscow trial.
+    n: '[[w.beschloss-mayday]], 350. To check: Donovan, *Strangers on a Bridge*, 421 (cited by [[w.beschloss-mayday]], 350, n.). Names: Donovan, Powers. Check: the day.'
+    tags: [name:donovan-james-b, name:powers-francis-gary, ok:fields-place]
+  - id: cal.1960.soviet-union-u2-6
+    when: '1960'
+    date: '1960'
+    place: washington
+    thread: soviet-union-u2
+    also: [congress, intelligence]
+    c: Cabell tells members of the Senate Foreign Relations Committee that the two U-2 missions of spring 1960 were not considered supremely urgent, only "well above average."
+    n: '[[w.beschloss-mayday]], 370. To check: *Executive Sessions of the Senate Foreign Relations Committee*, XII, 336 (cited by [[w.beschloss-mayday]], 370, n.). Names: Cabell. Check: the day.'
+    tags: [name:cabell-charles-p]
+  - id: cal.1960.soviet-union-u2-10
+    when: 1960, fall
+    date: '1960'
+    at: before 1960-09-22
+    place: moscow
+    thread: soviet-union-u2
+    also: [space, soviet-union]
+    c: Moscow announces that any foreign spy satellite will be "paralyzed and rebuffed" as the U-2 was.
+    n: '[[w.beschloss-mayday]], 393. To check: McDougall, *The Heavens and the Earth*, 258–75; Zhukov, "Space Espionage Plans and International Law," *International Affairs*, Oct. 1960 (cited by [[w.beschloss-mayday]], 393, n.). Names: none.'
+    tags: [ok:fields-at]
+  - id: cal.1960.soviet-union-u2-11
+    when: 1960, after May
+    date: '1960'
+    thread: soviet-union-u2
+    c: For years after, Thomas Gates has nightmares about the U-2.
+    n: '[[w.beschloss-mayday]], 397. To check: Gates oral history, Columbia University (cited by [[w.beschloss-mayday]], 397, n.). Names: Gates.'
+    tags: [name:gates-thomas-s-jr, ok:fields-at]
+  - id: cal.1960-06.soviet-union-u2-9
+    when: '1960'
+    date: '1960'
+    at: after 1960-05-26
+    place: milledgeville
+    thread: soviet-union-u2
+    c: Milledgeville. Barbara Powers reads the letter, weeps and, as instructed, sends it to the home of a CIA man.
+    n: '[[w.beschloss-mayday]], 318. To check: Barbara Powers, *Spy Wife*, 87 (cited by [[w.beschloss-mayday]], 318, n.). Names: Barbara Powers.'
+    tags: [name:barbara-powers]
+  - id: cal.1960-06.soviet-union-u2-11
+    when: '1960'
+    date: '1960'
+    at: after 1960-05-28
+    thread: soviet-union-u2
+    also: [white-house]
+    c: Khrushchev's "vituperation and false charges" now remind Eisenhower of Stalin.
+    n: '[[w.beschloss-mayday]], 325. To check: [[w.eisenhower-white-house-years]], 560 (cited by [[w.beschloss-mayday]], 325, n.). Names: Eisenhower, Khrushchev.'
+    tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-06.soviet-union-u2-12
+    when: 1960, summer
+    date: '1960'
+    at: after 1960-06-01
+    thread: soviet-union-u2
+    also: [white-house]
+    c: Eisenhower tells Kistiakowsky that he had spent years trying to end the Cold War and felt he was making big progress; then the "stupid U-2 mess" ruined it, and there was "nothing worthwhile" left for him to do before the end of his Presidency.
+    n: '[[w.beschloss-mayday]], 326. To check: [[w.kistiakowsky-scientist-at-the-white]], 375 (cited by [[w.beschloss-mayday]], 326, n.). Names: Eisenhower, Kistiakowsky.'
+    tags: [name:eisenhower-dwight-d, name:kistiakowsky-george-b]
+  - id: cal.1960-07.soviet-union-u2-4
+    when: 1960, summer
+    date: '1960'
+    at: after 1960-07-09
+    place:
+      - washington
+      - moscow
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: The State Department still presses the Soviets to let the Embassy see Powers; Moscow answers that he might give away intelligence. So the CIA secretly hires two Virginia lawyers, Alexander Parker and Frank Rogers, sent as if by the Virginia Bar Association, to "aid" Griniev and try to get information from Powers.
+    n: '[[w.beschloss-mayday]], 328. To check: [[w.wise-u-2-affair]], 181–88; an interview with Houston (cited by [[w.beschloss-mayday]], 328, n.). Names: Powers, Griniev, Parker, Rogers.'
+    tags: [name:powers-francis-gary, name:mikhail-griniev, name:alexander-parker, name:frank-rogers]
+  - id: cal.1960-07.soviet-union-u2-5
+    when: 1960, summer
+    date: '1960'
+    at: after 1960-07-09
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence]
+    part_of: cal.1960-07.soviet-union-u2-4
+    c: 'In Washington hotels and restaurants CIA and State Department operatives brief the two lawyers on what to learn from Powers: what he saw over the southern Soviet Union, what brought down his plane, why he had not destroyed it.'
+    n: '[[w.beschloss-mayday]], 329. To check: [[w.wise-u-2-affair]], 181–88 (cited by [[w.beschloss-mayday]], 329, n.). Names: Powers.'
+    tags: [name:powers-francis-gary]
+  - id: cal.1960-07.soviet-union-u2-6
+    when: 1960, summer
+    date: '1960'
+    at: after 1960-07-09
+    place: milledgeville
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'It is a bad summer for Barbara Powers in Milledgeville: when the press reveals her husband''s handsome salary, her mother runs up large bills and demands that she pay. She is eager to go to Moscow; the CIA, not delighted, secretly pays, with Parker and his wife as chaperones.'
+    n: '[[w.beschloss-mayday]], 329. To check: Barbara Powers, *Spy Wife*, 87–94 (cited by [[w.beschloss-mayday]], 329, n.). Names: Barbara Powers, Powers, Parker.'
+    tags: [name:barbara-powers, name:powers-francis-gary, name:alexander-parker]
+  - id: cal.1960-07.soviet-union-u2-7
+    when: 1960, summer
+    date: '1960'
+    at: after 1960-07-09
+    thread: soviet-union-u2
+    also: [press]
+    c: The CIA offers to fly Oliver and Ida Powers to Moscow; they decline. Oliver takes *Life*'s $5,000 and expenses for the exclusive story of their adventures there. Relations with Barbara, chilly before May Day, have since been glacial, and the two camps refuse to fly on one plane.
+    n: '[[w.beschloss-mayday]], 329. To check: [[w.wise-u-2-affair]], 183; Barbara Powers, *Spy Wife*, 93; [[w.powers-operation-overflight]], 197 (cited by [[w.beschloss-mayday]], 329, n.). Names: Oliver Powers, Ida Powers, Barbara Powers.'
+    tags: [name:oliver-powers, name:ida-powers, name:barbara-powers, ok:fields-place]
+  - id: cal.1960-07.press-and-broadcasting
+    when: '1960'
+    date: '1960'
+    at: before 1960-08-12
+    place: nyc
+    thread: broadcasting
+    also: [soviet-union-u2, intelligence]
+    c: A CBS assignment editor in New York tells Sam Jaffe, "You're going to the Powers trial", a prize as the Russians give the American press few visas; Jaffe tells the FBI office in New York that he is going.
+    n: '[[w.beschloss-mayday]], 329. To check: an interview with Sam Jaffe (cited by [[w.beschloss-mayday]], 329, n.). Names: Jaffe.'
+    tags: [name:sam-jaffe]
+  - id: cal.1960.soviet-union-u2-9
+    when: 1960, after Aug. 19
+    date: '1960'
+    at: after 1960-08-19
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: C. L. Sulzberger records that Allen Dulles left him with the impression that Powers should somehow have knocked himself off, that Dulles said he had been brainwashed or conditioned before the trial, and that Dulles is unhappy with his behavior but does not like to say so.
+    n: '[[w.beschloss-mayday]], 335. To check: [[w.sulzberger-last-of-the-giants]], 699 (cited by [[w.beschloss-mayday]], 335, n.). Names: Sulzberger, Allen Dulles, Powers.'
+    tags: [name:sulzberger-c-l, name:dulles-allen-w, name:powers-francis-gary]
   - id: cal.1960.cuba-14
     when: '1960'
     date: '1960'

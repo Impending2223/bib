@@ -1069,7 +1069,7 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 430–31: 1, 2, 3, 5, 6'
         - 'w.yang-shangkun-riji I, 637: 1'
         - 'w.kang-sheng-nianpu 288–89: 6'
-        - 'w.luthi-sino-soviet-split 191: 1, 2, 3, 5, 6'
+        - 'w.luthi-sino-soviet-split 191: 1, 2, 3'
     tags: [polity:prc, name:liu-shaoqi, name:li-jingquan, name:lu-dingyi, name:qiao-guanhua, name:brezhnev-leonid, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, name:hu-qiaomu, name:liao-chengzhi, name:liu-ningyi, name:liu-xiao, name:wu-lengxi, name:yang-shangkun, a:place:moscow, a:place:leningrad]
     time_zone: Europe/Moscow
     variants:
@@ -6143,7 +6143,7 @@ entries:
         - 'w.mcnamara-in-retrospect ch. 1: 1, 3, 4'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 5: 1'
         - 'w.odonnell-johnny-we-hardly-knew 267–68: ?'
-        - 'w.beschloss-crisis-years 404: 1, 2, 3, 4, 5'
+        - 'w.beschloss-crisis-years 404: 1, 5'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f]
     time_range:
       - 1960-12-08T14:00Z
@@ -28009,8 +28009,17 @@ entries:
     thread: soviet-union
     perhaps:
       - cal.1961-01-01.west-germany
-    c: At the Kremlin New Year reception, 2,000 guests, Jane Thompson goes without her ailing husband. At midnight Khrushchev cries that the new year will be better still, then says the Soviet Union attaches great importance to better relations and hopes "with the coming of a new President, a fresh wind will blow." Kennedy said in the campaign he would have expressed regret over the U-2. "For peaceful coexistence among all peoples!"
-    n: '[[w.beschloss-crisis-years]], 46–47. To check: *Pravda*, Jan. 2, 1961; *New York Times*, Jan. 2, 1961; Jane Thompson, interview with Beschloss (cited by [[w.beschloss-crisis-years]], 730). Names: Khrushchev, Jane Thompson, Thompson, Kennedy.'
+    c: At the Kremlin New Year reception, 2,000 guests, Jane Thompson goes without her ailing husband.{2} At midnight Khrushchev cries that the new year will be better still, then says the Soviet Union attaches great importance to better relations and hopes "with the coming of a new President, a fresh wind will blow."{3} Kennedy said in the campaign he would have expressed regret over the U-2. "For peaceful coexistence among all peoples!"{4} Relations, he says, are damaged, above all by the spy plane and Eisenhower's declared policy of flights; may bad relations pass with the old year and the old President.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.beschloss-crisis-years]], 46–47; [[w.beschloss-mayday]], 343. To check: *Pravda*, Jan. 2, 1961; *New York Times*, Jan. 2, 1961; Jane Thompson, interview with Beschloss (cited by [[w.beschloss-crisis-years]], 730). Names: Khrushchev, Jane Thompson, Thompson, Kennedy.'
+    src:
+      c: 11df1bee
+      rows:
+        - 'w.beschloss-crisis-years 46–47: 2, 3, 4'
+        - 'w.beschloss-mayday 343: 3, 5'
     tags: [name:khrushchev-nikita-s, name:jane-thompson, name:thompson-llewellyn-e, name:kennedy-john-f, a:polity:ussr]
     time_zone: Europe/Moscow
   - id: cal.1960-12.transition-and-staff-cabinet-14
@@ -28050,6 +28059,25 @@ entries:
     c: Johnson tells a friend that Richard Russell is "absolutely shittin' a squealin' worm. He thinks it's a disgrace for a kid who's never practiced law to be appointed."
     n: '[[w.beschloss-crisis-years]], 302–03. Made public: [[w.beschloss-crisis-years]] (1991). Names: Johnson, Russell. Check: the day.'
     tags: [name:johnson-lyndon-b, name:russell-richard-b]
+  - id: cal.1960-12.press
+    when: Dec.
+    date: 1960-12
+    place: washington
+    thread: press
+    also: [soviet-union-u2, white-house]
+    c: Eisenhower, angry at *The U-2 Affair*, watched in the family quarters, complains to David Sarnoff, NBC's founder and chairman. Sarnoff answers that he did not know of the program until it aired, that his son, the network's president, will be called on the carpet, and that he will do all in his power "to correct any unpleasantness or embarrassment"; he orders NBC News to run a television tribute to Eisenhower in January.
+    n: '[[w.beschloss-mayday]], 342. To check: Robert Gray, memorandum, Dec. 19, 1960, Eisenhower Papers, Eisenhower Library; Scherer interview (cited by [[w.beschloss-mayday]], 342, n.). Names: Eisenhower, David Sarnoff. Check: the days.'
+    tags: [name:eisenhower-dwight-d, name:david-sarnoff]
+  - id: cal.1960-12.press-2
+    when: Dec., late
+    date: 1960-12
+    at: before 1960-12-21
+    place: washington
+    thread: press
+    also: [elections-1960-nixon]
+    c: Nixon, asked to join the NBC tribute to Eisenhower, says he does not wish to be in the public eye and is "furious about the U-2 show"; he tells his staff the "only way" to change the press is "not to cooperate with them." Leonard Hall finds him "completely irrational" about it; told that absence would insult Eisenhower, Nixon says he would "do anything."
+    n: '[[w.beschloss-mayday]], 342. To check: Ann Whitman diary, Dec. 27 and 31, 1960 (cited by [[w.beschloss-mayday]], 342, n.). Names: Nixon, Hall, Eisenhower. Check: the days.'
+    tags: [name:nixon-richard-m, name:hall-leonard-w, name:eisenhower-dwight-d]
   - id: cal.1960-12.antisubversion-2
     when: Dec.
     date: 1960-12

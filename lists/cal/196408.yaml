@@ -5271,8 +5271,8 @@ entries:
         - 'w.jian-zhou-enlai 497 n.20: time'
         - 'w.qian-xiangli-lishi-de-bianju 469 and n.77: 5'
         - 'w.kang-sheng-nianpu 351: 6'
-        - 'w.luthi-sino-soviet-split 284: ?'
-        - 'w.luthi-sino-soviet-split 307 n.25: 1, 2, 3, 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 284: 1, 6'
+        - 'w.luthi-sino-soviet-split 307 n.25: 1, 3'
     tags: [name:mao-zedong, name:le-duan, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, polity:prc, polity:drv, vis:only:prc+drv, name:wu-xiuquan, a:place:beidaihe, a:polity:prc, a:place:washington, a:place:hanoi, a:place:peking]
     time_range:
       - 1964-08-13T08:00Z
@@ -5335,12 +5335,11 @@ entries:
     thread: soviet-union-agriculture
     also: [britain]
     c: Roy Thomson, the British newspaper owner, on the virgin lands with Khrushchev, asks where the people live and, by Khrushchev's account, calls the sea of wheat Khrushchev's "failure" the West writes of. A young British correspondent with him fears dismissal if he writes the truth. Khrushchev reserves a right to correct distortions in his own press; Thomson wants to write as he likes.{1} *Pravda* on Aug. 17 carries the *Sunday Times* account of the talk.{2}
-    n: '[[w.khrushchev-1964-stenogrammy]], 90 (Khrushchev to the Presidium, Aug. 19; he spells him Thompson), 454 n.56 (the day, Aug. 13). [[w.prezidium-tsk-kpss-1954]], I, 1166 n.9; [[w.taubman-khrushchev]], plates after 588 (caption). Made public: 2003. To check: Pravda, Aug. 17, 1964, the Sunday Times account of the talk (cited by [[w.khrushchev-1964-stenogrammy]], 454 n.56). See [[cal.1964-08-19.soviet-union-leadership]]. Names: Khrushchev, Thomson.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 90 (Khrushchev to the Presidium, Aug. 19; he spells him Thompson), 454 n.56 (the day, Aug. 13). [[w.prezidium-tsk-kpss-1954]], I, 1166 n.9. Made public: 2003. To check: Pravda, Aug. 17, 1964, the Sunday Times account of the talk (cited by [[w.khrushchev-1964-stenogrammy]], 454 n.56). See [[cal.1964-08-19.soviet-union-leadership]]. Names: Khrushchev, Thomson.'
     src:
       c: a3e49dc2
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 1166 n.9: 1, 2'
-        - 'w.taubman-khrushchev plates after 588: ?'
     tags: [name:khrushchev-nikita-s, name:roy-thomson, polity:ussr, ok:fields-place, a:polity:uk]
   - id: cal.1964-08-13.california
     when: By Aug. 13
@@ -5376,6 +5375,37 @@ entries:
     c: Lê Duẩn complains that "the Soviet revisionists want to use us as a bargaining chip."
     n: '[[w.luthi-sino-soviet-split]], 309 n.45. Made public: [[w.luthi-sino-soviet-split]], 309 (2008). To check: Chen Jian, "Personal-Historical Puzzles about China and the Vietnam War," Westad, "77 Conversations," 30 (cited by [[w.luthi-sino-soviet-split]], 309 n.45). See [[cal.1964-08-13.china-leadership]]. Names: Lê Duẩn.'
     tags: [polity:prc, polity:drv, name:le-duan, a:polity:ussr]
+  - id: cal.1964-08-13.intelligence
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    c: 'Eisenhower, near the end of *Waging Peace*, telephones McCone, 10:10 a.m.: McCone says Powers''s report was pretty well made public, that Powers felt a burst astern and a wing came off, that the plane was not destroyed, and offers to send the sequence of events.'
+    n: '[[w.beschloss-mayday]], 403–5 (the CIA''s transcript; source: Richard Bissell Private Papers). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 403–5, n.). Names: Eisenhower, McCone, Powers.'
+    tags: [name:eisenhower-dwight-d, name:mccone-john-a, name:powers-francis-gary]
+  - id: cal.1964-08-13.intelligence-2
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1964-08-13.intelligence
+    c: Eisenhower tells McCone that Bissell and Allen Dulles assured him no live pilot would ever come back and the cover story was built on that; McCone answers that it was absolutely wrong, three other pilots having lived after like failures.
+    n: '[[w.beschloss-mayday]], 404. The order: after [[cal.1964-08-13.intelligence]], the printed order alone ([[w.beschloss-mayday]], 403–4). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 404, n.). Names: Eisenhower, McCone, Bissell, Allen Dulles.'
+    tags: [name:eisenhower-dwight-d, name:mccone-john-a, name:bissell-richard-m-jr, name:dulles-allen-w]
+  - id: cal.1964-08-13.intelligence-3
+    when: Aug. 13
+    date: '1964-08-13'
+    time: 1964-08-13T14:10Z
+    thread: intelligence
+    also: [white-house]
+    follows:
+      - cal.1964-08-13.intelligence-2
+    c: McCone tells Eisenhower the destruct mechanism would have wrecked camera and film, not the plane; the switch was not pushed, and experts felt Powers could not reach the button from his spinning plane.
+    n: '[[w.beschloss-mayday]], 404. The order: after [[cal.1964-08-13.intelligence-2]], the printed order alone ([[w.beschloss-mayday]], 404). To check: Richard Bissell Private Papers (the transcript) (cited by [[w.beschloss-mayday]], 404, n.). Names: McCone, Eisenhower, Powers.'
+    tags: [name:mccone-john-a, name:eisenhower-dwight-d, name:powers-francis-gary]
   - id: cal.1964-08-14.congress
     when: Aug. 14
     date: '1964-08-14'

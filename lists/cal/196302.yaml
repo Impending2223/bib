@@ -677,6 +677,27 @@ entries:
         - 'w.kang-sheng-nianpu 313 n.1433: 2'
         - 'w.luthi-sino-soviet-split 237: ?'
     tags: [polity:prc, polity:uk, name:liu-shaoqi, vis:only:prc, a:polity:uk, a:polity:prc, a:polity:ussr, name:kang-sheng]
+    conflict:
+      - field: src
+        ours:
+          c: 05a1a303
+          rows:
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 570: 1'
+            - 'w.kang-sheng-nianpu 313 n.1433: 2'
+            - 'w.luthi-sino-soviet-split 237: ?'
+        theirs:
+          c: 05a1a303
+          rows:
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 570: ?'
+            - 'w.kang-sheng-nianpu 313 n.1433: 2'
+            - 'w.luthi-sino-soviet-split 237: 1'
+        base:
+          c: 05a1a303
+          rows:
+            - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 570: ?'
+            - 'w.kang-sheng-nianpu 313 n.1433: 2'
+            - 'w.luthi-sino-soviet-split 237: ?'
+        from: git merge lists/cal/196302.yaml
   - id: cal.1963-02-04.china-leadership-4
     when: Feb. 4
     date: '1963-02-04'
@@ -2952,6 +2973,27 @@ entries:
         - 'w.taubman-khrushchev 584: ?'
         - 'w.beschloss-crisis-years 577: 2'
     tags: [polity:ussr, polity:us, ok:fields-place, name:foster-william-c, name:kuznetsov-vasily-v, a:polity:ussr, a:place:moscow, a:place:geneva, a:polity:us]
+    conflict:
+      - field: src
+        ours:
+          c: 2ea076b0
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 I, 1132–33 n.1: 1'
+            - 'w.taubman-khrushchev 584: ?'
+            - 'w.beschloss-crisis-years 577: 2'
+        theirs:
+          c: 2ea076b0
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 I, 1132–33 n.1: ?'
+            - 'w.taubman-khrushchev 584: 1'
+            - 'w.beschloss-crisis-years 577: 2'
+        base:
+          c: 2ea076b0
+          rows:
+            - 'w.prezidium-tsk-kpss-1954 I, 1132–33 n.1: ?'
+            - 'w.taubman-khrushchev 584: ?'
+            - 'w.beschloss-crisis-years 577: 2'
+        from: git merge lists/cal/196302.yaml
   - id: cal.1963-02-13.opinion
     when: Feb. 13
     date: '1963-02-13'
@@ -4975,6 +5017,48 @@ entries:
         - 'w.luthi-sino-soviet-split 238–39: ?'
         - 'w.luthi-sino-soviet-split 255: ?'
     tags: [polity:ussr, polity:prc, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kosygin-aleksei, name:mikoyan-anastas, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:khrushchev-nikita-s, name:shvernik-nikolai-m, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, a:polity:prc]
+    conflict:
+      - field: src
+        ours:
+          c: 9458904a
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 542: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 347: 1'
+            - 'w.mao-zedong-zhuan V, ch. 71: 1'
+            - 'w.prezidium-tsk-kpss-1954 I, 1119 n.5, 1129 n.2: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 2, 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 1, 2, 3'
+            - 'w.beschloss-crisis-years 579–80: 4'
+            - 'w.beschloss-crisis-years 579–80: 1, 2, 3, 4'
+            - 'w.luthi-sino-soviet-split 238–39: ?'
+            - 'w.luthi-sino-soviet-split 255: ?'
+        theirs:
+          c: 9458904a
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 542: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 347: ?'
+            - 'w.mao-zedong-zhuan V, ch. 71: ?'
+            - 'w.prezidium-tsk-kpss-1954 I, 1119 n.5, 1129 n.2: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 2, 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 1, 2, 3'
+            - 'w.beschloss-crisis-years 579–80: 4'
+            - 'w.beschloss-crisis-years 579–80: 1, 2, 3, 4'
+            - 'w.luthi-sino-soviet-split 238–39: 1'
+            - 'w.luthi-sino-soviet-split 255: 1'
+        base:
+          c: 9458904a
+          rows:
+            - 'w.lengxi-shinian-lunzhan-1956-1966 542: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 347: ?'
+            - 'w.mao-zedong-zhuan V, ch. 71: ?'
+            - 'w.prezidium-tsk-kpss-1954 I, 1119 n.5, 1129 n.2: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 2, 3'
+            - 'w.prezidium-tsk-kpss-1954 III, 1022 n.3: 1, 2, 3'
+            - 'w.beschloss-crisis-years 579–80: 4'
+            - 'w.beschloss-crisis-years 579–80: 1, 2, 3, 4'
+            - 'w.luthi-sino-soviet-split 238–39: ?'
+            - 'w.luthi-sino-soviet-split 255: ?'
+        from: git merge lists/cal/196302.yaml
     see_as: dated
   - id: cal.1963-02-21.west-germany
     when: Feb. 21
@@ -7149,7 +7233,7 @@ entries:
       '5': '1'
       '6': '3'
       '7': '3'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 540–41 (the group''s work from Nov. 1962; the writers together at the Diaoyutai from Dec. 1962; named at the Standing Committee after Mao''s return, Feb. 1963; it kept at work until the start of the Cultural Revolution in May 1966, when it broke up; Qiao Mu (Hu Qiaomu) had been wholly on leave since the summer of 1961 by Mao''s order); [[w.deng-xiaoping-nianpu-1904]], III, 1746–47 (Feb. 1963; the conference decides to set up the Central Anti-Revisionist Documents Drafting Group 中央反修文件起草小组 under the Politburo Standing Committee: head Kang Sheng, deputy head Wu Lengxi, members Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan and others; Deng presides over the meeting that discusses and revises each draft, which then goes to the Standing Committee); [[w.qian-xiangli-lishi-de-bianju]], 344 (the drafting group named); [[w.qian-xiangli-lishi-de-bianju]], 344 (the Standing Committee names the group; Kang Sheng head, Wu Lengxi deputy; members; Chen Boda an irregular member); [[w.kang-sheng-nianpu]], 314; [[w.luthi-sino-soviet-split]], 237 (the drafting group). Made public: 1999. Names: Kang Sheng, Qiao Guanhua, Chen Boda, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Mao Zedong, Wu Lengxi, Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan, Xu Liqun, Yao Zhen, Wang Li, Fan Ruoyu, Hu Sheng. Check: the day: Wu gives Feb. 1963, after Mao''s return to Peking; the session is not dated.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 540–41 (the group''s work from Nov. 1962; the writers together at the Diaoyutai from Dec. 1962; named at the Standing Committee after Mao''s return, Feb. 1963; it kept at work until the start of the Cultural Revolution in May 1966, when it broke up; Qiao Mu (Hu Qiaomu) had been wholly on leave since the summer of 1961 by Mao''s order); [[w.deng-xiaoping-nianpu-1904]], III, 1746–47 (Feb. 1963; the conference decides to set up the Central Anti-Revisionist Documents Drafting Group 中央反修文件起草小组 under the Politburo Standing Committee: head Kang Sheng, deputy head Wu Lengxi, members Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan and others; Deng presides over the meeting that discusses and revises each draft, which then goes to the Standing Committee); [[w.qian-xiangli-lishi-de-bianju]], 344 (the drafting group named); [[w.qian-xiangli-lishi-de-bianju]], 344 (the Standing Committee names the group; Kang Sheng head, Wu Lengxi deputy; members; Chen Boda an irregular member); [[w.kang-sheng-nianpu]], 314; [[w.luthi-sino-soviet-split]], 237 (the drafting group). Made public: 1999. Check: Lüthi, 237, has Chen Boda drive the group. Names: Kang Sheng, Qiao Guanhua, Chen Boda, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Mao Zedong, Wu Lengxi, Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan, Xu Liqun, Yao Zhen, Wang Li, Fan Ruoyu, Hu Sheng. Check: the day: Wu gives Feb. 1963, after Mao''s return to Peking; the session is not dated.'
     src:
       c: '46039431'
       rows:
@@ -7158,7 +7242,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 344: 5, 2, 6'
         - 'w.qian-xiangli-lishi-de-bianju 344: ?'
         - 'w.kang-sheng-nianpu 314: 4, 5, 2, 6, 8, 7'
-        - 'w.luthi-sino-soviet-split 237: ?'
+        - 'w.luthi-sino-soviet-split 237: 4, 5, 2'
     tags: [polity:prc, name:kang-sheng, name:qiao-guanhua, name:chen-boda, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, name:luo-ruiqing, name:mao-zedong, vis:only:prc, name:fan-ruoyu, name:hu-sheng, name:kong-yuan, name:liao-chengzhi, name:liu-ningyi, name:wang-li, name:wu-lengxi, name:wu-xiuquan, name:xu-liqun, name:yao-zhen, name:zhang-hanfu, a:place:peking]
   - id: cal.1963-02-28.china-leadership-3
     when: Feb. 28

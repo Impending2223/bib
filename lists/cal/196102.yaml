@@ -4533,6 +4533,42 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 62 and n.13: ?'
         - 'w.luthi-sino-soviet-split 196: ?'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:jiang-hua, name:tian-jiaying, a:place:hangzhou, a:place:jiaxing, a:place:zhejiang]
+    conflict:
+      - field: src
+        ours:
+          c: 40f73df3
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, Feb. 5, 1961: 1, 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 40: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8b: 1'
+            - 'w.lin-yunhui-wutuobang-yundong 654, 686: 1'
+            - 'w.lin-yunhui-wutuobang-yundong 686: 3'
+            - 'w.qian-xiangli-lishi-de-bianju 62 and n.13: ?'
+            - 'w.luthi-sino-soviet-split 196: ?'
+        theirs:
+          c: 40f73df3
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, Feb. 5, 1961: 1, 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 40: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8b: 1'
+            - 'w.lin-yunhui-wutuobang-yundong 654, 686: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 686: 3'
+            - 'w.qian-xiangli-lishi-de-bianju 62 and n.13: ?'
+            - 'w.luthi-sino-soviet-split 196: 1, 3'
+        base:
+          c: 40f73df3
+          rows:
+            - 'w.zedong-mao-zedong-nianpu IV, Feb. 5, 1961: 1, 2'
+            - 'w.macfarquhar-origins-of-the-cultural III, 40: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8a: 1'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 40 n.8b: 1'
+            - 'w.lin-yunhui-wutuobang-yundong 654, 686: ?'
+            - 'w.lin-yunhui-wutuobang-yundong 686: 3'
+            - 'w.qian-xiangli-lishi-de-bianju 62 and n.13: ?'
+            - 'w.luthi-sino-soviet-split 196: ?'
+        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-05T11:00Z
       - 1961-02-05T14:00Z
@@ -4832,6 +4868,83 @@ entries:
         - 'Schlesinger (1965), as Jackson quotes it: new intelligence methods and sources cast doubt on the estimate in the winter of 1960–61 ([[w.jackson-allen-welsh-dulles-vol-5]], 126).'
         - 'Jackson (1973): there was no persuasive evidence that winter casting doubt on the previous estimates; what had changed was on the American side, the first Polaris patrol and ICBM deployment ([[w.jackson-allen-welsh-dulles-vol-5]], 127).'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f]
+    conflict:
+      - field: src
+        ours:
+          c: e71106b3
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124: 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 299–300: 1, 2, 3'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 4'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.12: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13a: 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13b: 3'
+            - 'w.poole-joint-chiefs-of-staff 36: 1'
+            - 'via w.poole-joint-chiefs-of-staff 36 n.4a: 1'
+            - 'w.reeves-president-kennedy 58–59: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 58 n.kennedy-defense-study: 1, 2'
+            - 'via w.reeves-president-kennedy 58 n.what-the-hell-is-this: 1'
+            - 'w.sorensen-kennedy 407: 4'
+            - 'w.mcnamara-in-retrospect ch. 1: 1, 2'
+            - 'w.jackson-allen-welsh-dulles-vol-5 124: 1'
+            - 'w.gellman-campaign-of-the-century 206: 1, 2, 3, 4'
+            - 'w.akten-zur-auswartigen-politik no. 4, 35 n.40: 4'
+            - 'w.gellman-president-and-the-apprentice 489: 5'
+            - 'w.taubman-khrushchev 488: ?'
+            - 'w.beschloss-crisis-years 65–66: 1, 2, 3, 4, 5'
+            - 'via w.gellman-campaign-of-the-century 206 n.61b: 1'
+            - 'via w.gellman-campaign-of-the-century 206 n.61d: 1'
+            - 'via w.gellman-campaign-of-the-century 206 n.61e: 1'
+            - 'via w.gellman-campaign-of-the-century 206 n.61f: 1'
+        theirs:
+          c: e71106b3
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124: 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 299–300: 1, 2, 3'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 4'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.12: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13a: 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13b: 3'
+            - 'w.poole-joint-chiefs-of-staff 36: 1'
+            - 'via w.poole-joint-chiefs-of-staff 36 n.4a: 1'
+            - 'w.reeves-president-kennedy 58–59: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 58 n.kennedy-defense-study: 1, 2'
+            - 'via w.reeves-president-kennedy 58 n.what-the-hell-is-this: 1'
+            - 'w.sorensen-kennedy 407: 4'
+            - 'w.mcnamara-in-retrospect ch. 1: 1, 2'
+            - 'w.jackson-allen-welsh-dulles-vol-5 124: ?'
+            - 'w.gellman-campaign-of-the-century 206: 1, 2, 3, 4'
+            - 'w.akten-zur-auswartigen-politik no. 4, 35 n.40: 4'
+            - 'w.gellman-president-and-the-apprentice 489: 5'
+            - 'via w.gellman-campaign-of-the-century 207 n.63: 1'
+            - 'w.taubman-khrushchev 488: 1'
+            - 'w.beschloss-crisis-years 65–66: 1, 2'
+            - 'via w.gellman-campaign-of-the-century 206 n.61: 1'
+        base:
+          c: e71106b3
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124: 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 299–300: 1, 2, 3'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 4'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.12: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13a: 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 299 n.13b: 3'
+            - 'w.poole-joint-chiefs-of-staff 36: 1'
+            - 'via w.poole-joint-chiefs-of-staff 36 n.4a: 1'
+            - 'w.reeves-president-kennedy 58–59: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 58 n.kennedy-defense-study: 1, 2'
+            - 'via w.reeves-president-kennedy 58 n.what-the-hell-is-this: 1'
+            - 'w.sorensen-kennedy 407: 4'
+            - 'w.mcnamara-in-retrospect ch. 1: 1, 2'
+            - 'w.jackson-allen-welsh-dulles-vol-5 124: ?'
+            - 'w.gellman-campaign-of-the-century 206: 1, 2, 3, 4'
+            - 'w.akten-zur-auswartigen-politik no. 4, 35 n.40: 4'
+            - 'w.gellman-president-and-the-apprentice 489: 5'
+            - 'via w.gellman-campaign-of-the-century 207 n.63: 1'
+            - 'w.taubman-khrushchev 488: ?'
+            - 'w.beschloss-crisis-years 65–66: 1, 2, 3, 4, 5'
+            - 'via w.gellman-campaign-of-the-century 206 n.61: 1'
+        from: git merge lists/cal/196102.yaml
     short: McNamara's no missile gap
     time_range:
       - 1961-02-06T14:00Z
@@ -7831,8 +7944,8 @@ entries:
         - 'w.jackson-allen-welsh-dulles-vol-5 124–25: 3'
         - 'w.aapd-1961 no. 53, 221 n.24: 4'
         - 'w.cq-weekly-report Feb. 10, 1961, 215: 5, 7'
-        - 'w.taubman-khrushchev 488 n.34: 1, 5, 6, 3, 4, 7'
-        - 'w.beschloss-crisis-years 66: 1, 5, 6, 3, 4, 7'
+        - 'w.taubman-khrushchev 488 n.34: 1, 5'
+        - 'w.beschloss-crisis-years 66: 1, 5'
         - 'w.ddf-1961 I, no. 83, 224 n.1: 1, 5, 6, 3, 4, 7'
     tags: [name:kennedy-john-f, a:place:new-orleans]
   - id: cal.1961-02-08.civil-rights-the-executive
@@ -13833,6 +13946,36 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 248: 1, 2'
         - 'w.luthi-sino-soviet-split 197: ?'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:wu-yuzhang, name:guo-moruo, name:peng-zhen, name:chen-yi, name:tan-zhenlin, name:bo-yibo, name:luo-ruiqing, name:xi-zhongxun]
+    conflict:
+      - field: src
+        ours:
+          c: dfb0a58e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 391: 1'
+            - 'w.zhou-enlai-waijiao-huodong 304: 1'
+            - 'w.chen-yi-nianpu 859: 1, 2'
+            - 'w.peng-zhen-nianpu-1902 IV, 102: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 248: 1, 2'
+            - 'w.luthi-sino-soviet-split 197: ?'
+        theirs:
+          c: dfb0a58e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 391: ?'
+            - 'w.zhou-enlai-waijiao-huodong 304: 1'
+            - 'w.chen-yi-nianpu 859: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 102: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 248: 1, 2'
+            - 'w.luthi-sino-soviet-split 197: 1'
+        base:
+          c: dfb0a58e
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 391: ?'
+            - 'w.zhou-enlai-waijiao-huodong 304: 1'
+            - 'w.chen-yi-nianpu 859: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 102: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 248: 1, 2'
+            - 'w.luthi-sino-soviet-split 197: ?'
+        from: git merge lists/cal/196102.yaml
     time_zone: Asia/Shanghai
   - id: cal.1961-02-13.china-leadership-3
     when: Feb. 13
@@ -16755,7 +16898,7 @@ entries:
         - 'w.aapd-1961 no. 61, 276 n.34: 1, 2, 3, 5, 6'
         - 'w.cq-weekly-report Feb. 17, 1961, 260: 1, 7'
         - 'w.cq-weekly-report Feb. 17, 1961, ii, 293: date'
-        - 'w.beschloss-crisis-years 79–80: 1, 2, 3, 5, 6, 7'
+        - 'w.beschloss-crisis-years 79–80: 3'
         - 'w.ddf-1961 I, no. 80, 219 n.1: 1, 2, 3, 5, 6, 7'
         - 'w.ddf-1961 I, no. 78, 214 n.2: 1, 2, 3, 5, 6, 7'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:kasavubu-joseph, name:nehru-jawaharlal, a:polity:zr, a:polity:us]
@@ -21047,8 +21190,13 @@ entries:
     date: '1961-02-17'
     place: washington
     thread: soviet-union
-    c: The Soviet Embassy informally asks the Department to release Igor Melekh, held on espionage charges, as a gesture to help relations.
-    n: 'Department to Moscow, telegram 1786, Apr. 20, [FRUS 1961–63, V, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v05/d59) (Secret; to Thompson; drafted by McSweeney and Boster, approved by Bowles), recounting. Made public: FRUS 1961–63, V (1998). To check: telegram 1431 to Moscow, Mar. 4 (711.6261/3–461; cited by FRUS 1961–63, V, doc. 59 n.2). See [[cal.1960-10-27.soviet-union-un]]. Names: Melekh. Check: the place.'
+    c: The Soviet Embassy informally asks the Department to release Igor Melekh, held on espionage charges, as a gesture to help relations.{1} Bowles says it might be granted if Powers were released; Menshikov argues that Melekh should go without condition, like the RB-47 fliers.{2}
+    n: 'Department to Moscow, telegram 1786, Apr. 20, [FRUS 1961–63, V, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v05/d59) (Secret; to Thompson; drafted by McSweeney and Boster, approved by Bowles), recounting. [[w.beschloss-mayday]], 344. Made public: FRUS 1961–63, V (1998). To check: telegram 1431 to Moscow, Mar. 4 (711.6261/3–461; cited by FRUS 1961–63, V, doc. 59 n.2). See [[cal.1960-10-27.soviet-union-un]]. Names: Melekh. Check: the place.'
+    src:
+      c: 9ae689de
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d59: 1'
+        - 'w.beschloss-mayday 344: 1, 2'
     tags: [name:igor-y-melekh, polity:ussr]
   - id: cal.1961-02-17.cuba-bay-of-pigs
     when: Feb. 17
@@ -24885,6 +25033,45 @@ entries:
         - 'w.taubman-khrushchev 488: 1, 4, 5, 3'
         - 'w.beschloss-crisis-years 77–78: 1, 4, 5, 3, 7'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:thompson-llewellyn-e, name:harriman-w-averell, name:bohlen-charles-e, name:kohler-foy-d, name:bundy-mcgeorge, a:place:novosibirsk, a:place:vienna, a:place:stockholm]
+    conflict:
+      - field: src
+        ours:
+          c: 4b64a7e1
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 3, 4, 5'
+            - 'w.reeves-president-kennedy 67–68: 4, 5'
+            - 'w.sorensen-kennedy 542: 4, 5'
+            - 'w.aapd-1961 no. 72, 326 n.23: 1, 3, 4, 5'
+            - 'w.prezidium-tsk-kpss-1954 I, 1088 n.5: 1, 4'
+            - 'w.cq-weekly-report Mar. 3, 1961, 372: 1'
+            - 'w.taubman-khrushchev 488: 1, 4, 5, 3'
+            - 'w.beschloss-crisis-years 77–78: 1, 4, 5, 3, 7'
+        theirs:
+          c: e487f1fd
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 3, 4, 5'
+            - 'w.reeves-president-kennedy 67–68: 4, 5'
+            - 'w.sorensen-kennedy 542: 4, 5'
+            - 'w.aapd-1961 no. 72, 326 n.23: 1, 3, 4, 5'
+            - 'w.prezidium-tsk-kpss-1954 I, 1088 n.5: 1, 4'
+            - 'w.cq-weekly-report Mar. 3, 1961, 372: 1'
+            - 'w.taubman-khrushchev 488: 1, 4, 5, 3'
+            - 'w.beschloss-crisis-years 77–78: 1, 4, 5, 7'
+        base:
+          c: e487f1fd
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d7: 1, 3, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d41: 1, 3, 4, 5'
+            - 'w.reeves-president-kennedy 67–68: 4, 5'
+            - 'w.sorensen-kennedy 542: 4, 5'
+            - 'w.aapd-1961 no. 72, 326 n.23: 1, 3, 4, 5'
+            - 'w.prezidium-tsk-kpss-1954 I, 1088 n.5: 1, 4'
+            - 'w.cq-weekly-report Mar. 3, 1961, 372: 1'
+            - 'w.taubman-khrushchev 488: 1, 4, 5, 3'
+            - 'w.beschloss-crisis-years 77–78: 1, 4, 5, 3, 7'
+        from: git merge lists/cal/196102.yaml
     time_range:
       - 1961-02-22T14:00Z
       - 1961-02-22T22:00Z
@@ -31851,7 +32038,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 125 n.36a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 125 n.36b: 2'
         - 'w.ddf-1962 II, no. 172, 459 n.1: 4'
-        - 'w.luthi-sino-soviet-split 204: ?'
+        - 'w.luthi-sino-soviet-split 204: 1, 3'
     tags: [polity:prc, polity:al, polity:ussr, name:li-xiannian, name:kozlov-frol-r, vis:only:prc+ussr, name:enver-hoxha, a:place:moscow, a:place:tirana, a:polity:yu]
   - id: cal.1961-02-28.china
     when: Feb. 28
@@ -31881,7 +32068,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 489: all'
         - 'w.qian-xiangli-lishi-de-bianju 251: all'
-        - 'w.luthi-sino-soviet-split 198: ?'
+        - 'w.luthi-sino-soviet-split 198: all'
     tags: [polity:prc, name:mao-zedong, name:he-qifang]
   - id: cal.1961-02.china-leadership-7
     when: Feb.
@@ -34714,3 +34901,11 @@ entries:
     c: Moscow names a university for the murdered Lumumba.
     n: '[[w.buchanan-greatest-comeback]], 174. Check: the day. Names: Lumumba.'
     tags: [name:lumumba-patrice, a:place:moscow]
+  - id: cal.1961-02.soviet-union-u2
+    when: Feb.
+    date: 1961-02
+    place: vladimir
+    thread: soviet-union-u2
+    c: 'Powers, depressed by the few and diffident letters from Barbara Powers, writes in his diary: "I can never have a future with her, because the past will always be between us. There seems no other way than a divorce when I return to the States. . . . I am at my wit''s end as to what to do."'
+    n: '[[w.beschloss-mayday]], 344. To check: Powers, *Operation Overflight*, 250 (cited by [[w.beschloss-mayday]], 344, n.). Names: Powers, Barbara Powers.'
+    tags: [name:powers-francis-gary, name:barbara-powers]

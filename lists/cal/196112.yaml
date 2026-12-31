@@ -1335,6 +1335,39 @@ entries:
         - 'w.ddf-1962 II, no. 172, 459 n.1: all'
         - 'w.luthi-sino-soviet-split 208: ?'
     tags: [polity:ussr, name:yang-shangkun, a:polity:ussr, a:polity:al, a:place:moscow]
+    conflict:
+      - field: src
+        ours:
+          c: f64d9f77
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: 1'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
+            - 'w.luthi-sino-soviet-split 208: ?'
+        theirs:
+          c: f64d9f77
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
+            - 'w.luthi-sino-soviet-split 208: 1, 2'
+        base:
+          c: f64d9f77
+          rows:
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.akten-zur-auswartigen-politik no. 18, 120 n.6: all'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: ?'
+            - 'w.yang-shangkun-riji II, 96: 1'
+            - 'w.prezidium-tsk-kpss-1954 III, 989 n.12: 2'
+            - 'w.ddf-1962 II, no. 172, 459 n.1: all'
+            - 'w.luthi-sino-soviet-split 208: ?'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-04.china-leadership-4
     when: Dec. 4
     date: '1961-12-04'
@@ -9004,7 +9037,7 @@ entries:
     c: 'Honolulu.{1} McNamara''s first conference on Vietnam, nine hours, with Lemnitzer, Felt and men from Washington and Saigon;{2} one a month to follow.{3} "Money is no object";{4} the one restriction "that combat troops will not be introduced."{5} Results to show in thirty days.{6} On Diệm: "we are stuck with him and must make the best of it."{7} With them William Bundy, Nolting and McGarr. An agenda, from Viet Cong operations to specific military measures, takes a sitting ending at 6:15 p.m.{8} McNamara''s principal statement besides.{9} Also: a smaller operation; the command question; Nolting on command.{11} A decision there calls for a defoliant operation plan, Felt says on Dec. 28.{12} McNamara suggests clearing a "test province", any the Vietnamese government accepts and resources can be had for. McGarr briefs him on preliminary plans for an operation in Zone D.{13}'
     n: '[FRUS 1961–63, II, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v02/d13) (McGarr to Diệm, Jan. 11, 1962). [FRUS 1961–63, I, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v01/d343). [FRUS 1961–63, I, doc. 337](https://history.state.gov/historicaldocuments/frus1961-63v01/d337). [FRUS 1961–63, I, doc. 329](https://history.state.gov/historicaldocuments/frus1961-63v01/d329). [FRUS 1961–63, I, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v01/d324) (editorial note). [FRUS 1961–63, I, doc. 325](https://history.state.gov/historicaldocuments/frus1961-63v01/d325); [doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v01/d326) (Martin to Cottrell, Dec. 18: "last Saturday," nine hours). [[w.selverstone-kennedy-withdrawal]], 48–49 (the conference, monthly; the restriction; thirty days); [[w.mcnamara-in-retrospect]], ch. 2 at n.16 (the first conference in Hawaii: no American combat troops to South Vietnam). [[w.futrell-united-states-air-force]], 119; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 274 ("Money, he said, would pose no problem"); [[w.ddf-1962]], I, no. 31, 73 n.3. Made public: FRUS 1961–63, I (1988). To check: Felt to McNamara, Dec. 18, 1961, with the 54-page summary record of the conference, RG 84, Saigon Embassy Files FRC 68 A 5159 (cited by FRUS 1961–63, I, doc. 324); Heinz, memorandum for the record, Dec. 20, 1961, RG 330, OASD/ISA Files FRC 64 A 2382 (cited by FRUS 1961–63, I, doc. 324). See [[cal.1961-11-22.vietnam]]. Names: McNamara, Lemnitzer, Felt, Ngô Đình Diệm, William Bundy, Nolting, McGarr.'
     src:
-      c: 95878082
+      c: '95878082'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d325: 1, 3, 4, 5, 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d326: 1, 2, 6'
@@ -12536,6 +12569,57 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
         - 'w.beschloss-crisis-years 349: 1, 2, 3, 5, 6'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles, name:thompson-llewellyn-e, name:frank-k-roberts, a:place:bermuda, a:place:berlin, a:polity:uk, a:polity:zr, a:place:moscow, a:place:west-new-guinea, a:place:goa]
+    conflict:
+      - field: src
+        ours:
+          c: 9cdbb670
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: 3'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
+            - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
+            - 'w.beschloss-crisis-years 349: 1, 2, 3, 5, 6'
+        theirs:
+          c: 9cdbb670
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
+            - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
+            - 'w.beschloss-crisis-years 349: 1'
+        base:
+          c: 9cdbb670
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d111: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d243: 1, 2'
+            - 'w.reeves-president-kennedy 272–73: 1'
+            - 'w.akten-zur-auswartigen-politik no. 3, 16–17 nn.2, 10: 3'
+            - 'w.ddf-1962 I, no. 55, 161 n.1: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 55, 266 and n.9: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 539 n.24: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d95: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d214: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d387: 6'
+            - 'w.akten-zur-auswartigen-politik no. 61, 290 n.8: 1, 2, 3'
+            - 'w.beschloss-crisis-years 349: 1, 2, 3, 5, 6'
+        from: git merge lists/cal/196112.yaml
     short: Bermuda
   - id: cal.1961-12-21.robert-kennedy
     when: Dec. 21
@@ -14248,8 +14332,16 @@ entries:
     when: By Dec. 25, 1961
     date: '1961-12-25'
     thread: soviet-union
-    c: 'Menshikov has been inclined to cable Khrushchev what he wants to hear, as that millions of Americans are out of work and a workers'' revolution is near; after seeing America in 1959 Khrushchev discounts him. One of Menshikov''s own staff calls him "*Nash Durak*," "Our Fool." He often checks Menshikov''s reports from Washington with Thompson: "I wonder if what I''m hearing is true."'
-    n: '[[w.beschloss-crisis-years]], 40, 50. To check: *Newsweek*, Dec. 25, 1961; Shevchenko, *Breaking with Moscow*, 196–97; Beschloss, *Mayday*, 203–4 (cited by [[w.beschloss-crisis-years]], 730). Names: Menshikov, Khrushchev. Check: the day of the remark; the date is *Newsweek*''s.'
+    c: 'Menshikov has been inclined to cable Khrushchev what he wants to hear, as that millions of Americans are out of work and a workers'' revolution is near; after seeing America in 1959 Khrushchev discounts him.{2} One of Menshikov''s own staff calls him "*Nash Durak*," "Our Fool." He often checks Menshikov''s reports from Washington with Thompson: "I wonder if what I''m hearing is true."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.beschloss-crisis-years]], 40, 50; [[w.beschloss-mayday]], 203. To check: *Newsweek*, Dec. 25, 1961; Shevchenko, *Breaking with Moscow*, 196–97; Beschloss, *Mayday*, 203–4 (cited by [[w.beschloss-crisis-years]], 730). Names: Menshikov, Khrushchev. Check: the day of the remark; the date is *Newsweek*''s.'
+    src:
+      c: 5c100b63
+      rows:
+        - 'w.beschloss-crisis-years 40, 50: 2, 3'
+        - 'w.beschloss-mayday 203: 2'
     tags: [name:menshikov-mikhail, name:khrushchev-nikita-s, ok:fields-place, a:place:washington]
   - id: cal.1961-12-26.robert-kennedy
     when: Dec. 26

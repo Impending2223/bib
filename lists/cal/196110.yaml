@@ -1169,6 +1169,33 @@ entries:
         - 'w.kang-sheng-nianpu 297: 1, 2'
         - 'w.luthi-sino-soviet-split 206: ?'
     tags: [polity:prc, name:zhou-enlai, name:peng-zhen, name:kang-sheng, name:tao-zhu, vis:only:prc, name:liu-xiao]
+    conflict:
+      - field: src
+        ours:
+          c: d7d8cbf3
+          rows:
+            - 'w.yang-shangkun-riji II, 74–75: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1661: 1'
+            - 'w.peng-zhen-nianpu-1902 IV, 155: 1'
+            - 'w.kang-sheng-nianpu 297: 1, 2'
+            - 'w.luthi-sino-soviet-split 206: ?'
+        theirs:
+          c: d7d8cbf3
+          rows:
+            - 'w.yang-shangkun-riji II, 74–75: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1661: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 155: ?'
+            - 'w.kang-sheng-nianpu 297: 1, 2'
+            - 'w.luthi-sino-soviet-split 206: 1, 2'
+        base:
+          c: d7d8cbf3
+          rows:
+            - 'w.yang-shangkun-riji II, 74–75: 1'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1661: ?'
+            - 'w.peng-zhen-nianpu-1902 IV, 155: ?'
+            - 'w.kang-sheng-nianpu 297: 1, 2'
+            - 'w.luthi-sino-soviet-split 206: ?'
+        from: git merge lists/cal/196110.yaml
   - id: cal.1961-10-03.china-agriculture
     when: Oct. 3
     date: '1961-10-03'
@@ -4415,7 +4442,7 @@ entries:
         - 'w.ddf-1962 I, no. 1, 1–2 and n.2: ?'
         - 'w.aapd-1961 no. 392, 1559 n.4: 1, 2, 3, 5'
         - 'w.aapd-1961 no. 410, 1626 n.8: 1, 2, 3, 5'
-        - 'w.beschloss-crisis-years 321: 1, 2, 3, 5, 8'
+        - 'w.beschloss-crisis-years 321: 1'
     tags: [name:gromyko-andrei, name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:kohler-foy-d, name:akalovsky-alexander, name:menshikov-mikhail, name:semenov-vladimir-s, name:sukhodrev-viktor-m, name:thompson-llewellyn-e, a:place:berlin, a:place:west-berlin, a:polity:la]
   - id: cal.1961-10-06.berlin-and-vienna-16
     when: Oct. 6
@@ -5776,6 +5803,15 @@ entries:
     c: In the First Committee Zorin calls America's zeal for a test-ban agreement hard to understand, Washington not long since having voted against such a resolution, and the sudden change raising doubts of its sincerity.
     n: '[[w.aapd-1961]], no. 425, 1700 n.14. Made public: [[w.aapd-1961]] (2018). To check: UN General Assembly, 16th session, First Committee, summary records, 4 (cited by [[w.aapd-1961]], no. 425, 1700 n.14). Names: Zorin.'
     tags: [name:zorin-valerian, a:place:washington]
+  - id: cal.1961-10-06.intelligence
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: intelligence
+    also: [cuba-bay-of-pigs]
+    c: Nixon writes Dulles that the part he and Bissell played in the U-2 incident was "magnificent", and that after Murphy's *Fortune* story Nixon holds Dulles did everything possible to avert the failure in Cuba.
+    n: '[[w.beschloss-mayday]], 390. To check: Nixon to Allen Dulles, Oct. 6, 1961, Nixon Papers (cited by [[w.beschloss-mayday]], 390, n.). Names: Nixon, Allen Dulles, Bissell.'
+    tags: [name:nixon-richard-m, name:dulles-allen-w, name:bissell-richard-m-jr]
   - id: cal.1961-10-07.middle-east
     when: Oct. 7
     date: '1961-10-07'
@@ -5800,16 +5836,20 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [china, comecon, albania]
-    c: 'The Presidium, out of the protocol.{1} Albania: the congress report a little softer, a hope of better relations. Molotov''s note: without naming it, he is to be taken apart at the congress; perhaps recalled from Vienna and, if he persists, expelled from the party;{2} no decision.{3}'
+    c: 'The Presidium, out of the protocol.{1} Albania: the congress report a little softer, a hope of better relations.{4} Molotov''s note: without naming it, he is to be taken apart at the congress;{5} perhaps recalled from Vienna and, if he persists, expelled from the party;{6} no decision.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 529 (Protocol 349, Malin''s notes); [[w.prezidium-tsk-kpss-1954]], III, 220 (doc. 239.1: out of the protocol, Molotov''s note, "Состоялся обмен мнениями" (an exchange of views took place); I, 1092 n.2, the editors: Molotov expelled by his primary organization, February 1962); [[w.taubman-khrushchev]], 515 (Molotov''s letter); [[w.luthi-sino-soviet-split]], 207 (Molotov''s note). Made public: 2003. See [[cal.1961-05-17.soviet-union]].'
     src:
       c: 78aed9d0
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 529: 1, 2, 3'
-        - 'via x.1961-10-07.presidium-protocol-349: 1, 2, 3'
+        - 'w.prezidium-tsk-kpss-1954 I, 529: 1, 4, 5, 6, 3'
+        - 'via x.1961-10-07.presidium-protocol-349: 1, 4, 5, 6, 3'
         - 'w.prezidium-tsk-kpss-1954 III, 220: 1, 3'
-        - 'w.taubman-khrushchev 515: ?'
-        - 'w.luthi-sino-soviet-split 207: ?'
+        - 'w.taubman-khrushchev 515: 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 207: 5'
     tags: [a:polity:al, a:place:vienna]
     time_range:
       - 1961-10-07T06:00Z
@@ -11532,6 +11572,13 @@ entries:
     c: On logistics the estimate suggests that, given Geneva and Laos, adding to MAAG might serve better; U.S. units would better distribute and maintain military aid equipment and ease any landing of combat forces, but might slow Vietnam's own logistics unless its forces get such units to replace them.
     n: '[FRUS 1961–63, I, doc. 168](https://history.state.gov/historicaldocuments/frus1961-63v01/d168) (suggestion 4). Made public: FRUS 1961–63, I (1988). Check: the place, taken from the government.'
     tags: [a:place:geneva, a:polity:la]
+  - id: cal.1961-10-15.intelligence
+    when: Oct. 15
+    date: '1961-10-15'
+    thread: intelligence
+    c: Allen Dulles writes Nixon that leaving the CIA was "quite a wrench."
+    n: '[[w.beschloss-mayday]], 390, 473. To check: Allen Dulles to Nixon, Oct. 15, 1961, Nixon Papers (cited by [[w.beschloss-mayday]], 390, 473, n.). Names: Allen Dulles, Nixon.'
+    tags: [name:dulles-allen-w, name:nixon-richard-m]
   - id: cal.1961-10-16.right-and-the-military
     when: Oct. 16
     date: '1961-10-16'
@@ -12375,6 +12422,147 @@ entries:
         - 'w.beschloss-crisis-years 326–27: 1, 2, 3, 4, 5, 6, 7'
         - 'w.luthi-sino-soviet-split 206–7: ?'
     tags: [name:khrushchev-nikita-s, a:place:moscow, a:polity:al, name:molotov-vyacheslav-mikhailovich, name:enver-hoxha]
+    conflict:
+      - field: src
+        ours:
+          c: 9f681b87
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=732: 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 164–65: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93a: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93b: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 157: 1, 2'
+            - 'via w.poole-joint-chiefs-of-staff 157 n.68: 1, 2'
+            - 'w.schulimson-joint-chiefs-of-staff 120: 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 1, 2'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.fursenko-khrushchevs-cold-war 399–400: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41a: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41b: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41c: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42a: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42b: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42c: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42d: 4'
+            - 'w.yang-shangkun-riji II, 78: 1'
+            - 'w.friedman-shadow-cold-war 77, 87: ?'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: 4'
+            - 'w.qian-xiangli-lishi-de-bianju 254: ?'
+            - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 3, 4'
+            - 'w.aapd-1961 no. 140, 624 n.13: 1, 2, 3, 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: 1, 2, 3, 4'
+            - 'w.aapd-1961 no. 170, 765 n.41: 1, 2, 3, 4'
+            - 'w.khrushchev-dva-tsveta-vremeni II, 771: 1, 2, 3, 4'
+            - 'w.hsca-final-report 26: 1, 2, 3, 4, 5'
+            - 'w.akten-zur-auswartigen-politik no. 270, 1193 n.13: 6'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
+            - 'w.ddf-1962 I, no. 46, 129 n.3: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 301 n.67, 323 n.138: 1, 2, 3, 4, 5, 6'
+            - 'w.akten-zur-auswartigen-politik no. 98, 496–97 n.42: 1, 2, 3, 4, 5, 6'
+            - 'w.ddf-1962 I, no. 161, 520: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 I, 1092 n.1: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 1141 n.4, 1162 n.6: 1, 2, 3, 4'
+            - 'w.taubman-khrushchev 511: 1'
+            - 'w.taubman-khrushchev 538: 1, 2, 3, 4, 5, 6'
+            - 'w.taubman-khrushchev 513: 7'
+            - 'w.beschloss-crisis-years 326–27: 1, 2, 3, 4, 5, 6, 7'
+            - 'w.luthi-sino-soviet-split 206–7: ?'
+        theirs:
+          c: 9f681b87
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=732: 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 164–65: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93a: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93b: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 157: 1, 2'
+            - 'via w.poole-joint-chiefs-of-staff 157 n.68: 1, 2'
+            - 'w.schulimson-joint-chiefs-of-staff 120: 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 1, 2'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.fursenko-khrushchevs-cold-war 399–400: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41a: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41b: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41c: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42a: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42b: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42c: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42d: 4'
+            - 'w.yang-shangkun-riji II, 78: 1'
+            - 'w.friedman-shadow-cold-war 77, 87: ?'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: 4'
+            - 'w.qian-xiangli-lishi-de-bianju 254: ?'
+            - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 3, 4'
+            - 'w.aapd-1961 no. 140, 624 n.13: 1, 2, 3, 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.aapd-1961 no. 170, 765 n.41: 1, 2, 3, 4'
+            - 'w.khrushchev-dva-tsveta-vremeni II, 771: ?'
+            - 'w.hsca-final-report 26: 1, 2, 3, 4, 5'
+            - 'w.akten-zur-auswartigen-politik no. 270, 1193 n.13: 6'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
+            - 'w.ddf-1962 I, no. 46, 129 n.3: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 301 n.67, 323 n.138: 1, 2, 3, 4, 5, 6'
+            - 'w.akten-zur-auswartigen-politik no. 98, 496–97 n.42: 1, 2, 3, 4, 5, 6'
+            - 'w.ddf-1962 I, no. 161, 520: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 I, 1092 n.1: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 1141 n.4, 1162 n.6: 1, 2, 3, 4'
+            - 'w.taubman-khrushchev 511: 1'
+            - 'w.taubman-khrushchev 538: 2'
+            - 'w.taubman-khrushchev 513: 7'
+            - 'w.beschloss-crisis-years 326–27: 1, 3, 5, 6, 7'
+            - 'w.luthi-sino-soviet-split 206–7: 1, 4'
+        base:
+          c: 9f681b87
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=732: 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 164–65: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93a: 1, 2'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 165 n.93b: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 157: 1, 2'
+            - 'via w.poole-joint-chiefs-of-staff 157 n.68: 1, 2'
+            - 'w.schulimson-joint-chiefs-of-staff 120: 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 1, 2'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.fursenko-khrushchevs-cold-war 399–400: 1, 2, 3'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: 4'
+            - 'w.macfarquhar-origins-of-the-cultural III, 126: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41a: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41b: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.41c: 1, 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42a: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42b: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42c: 4'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42d: 4'
+            - 'w.yang-shangkun-riji II, 78: 1'
+            - 'w.friedman-shadow-cold-war 77, 87: ?'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: 4'
+            - 'w.qian-xiangli-lishi-de-bianju 254: ?'
+            - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 3, 4'
+            - 'w.aapd-1961 no. 140, 624 n.13: 1, 2, 3, 4'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.aapd-1961 no. 170, 765 n.41: 1, 2, 3, 4'
+            - 'w.khrushchev-dva-tsveta-vremeni II, 771: ?'
+            - 'w.hsca-final-report 26: 1, 2, 3, 4, 5'
+            - 'w.akten-zur-auswartigen-politik no. 270, 1193 n.13: 6'
+            - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
+            - 'w.ddf-1962 I, no. 46, 129 n.3: ?'
+            - 'w.akten-zur-auswartigen-politik no. 61, 301 n.67, 323 n.138: 1, 2, 3, 4, 5, 6'
+            - 'w.akten-zur-auswartigen-politik no. 98, 496–97 n.42: 1, 2, 3, 4, 5, 6'
+            - 'w.ddf-1962 I, no. 161, 520: 1, 2, 3, 4, 5, 6'
+            - 'w.prezidium-tsk-kpss-1954 I, 1092 n.1: 4'
+            - 'w.prezidium-tsk-kpss-1954 I, 1141 n.4, 1162 n.6: 1, 2, 3, 4'
+            - 'w.taubman-khrushchev 511: 1'
+            - 'w.taubman-khrushchev 538: 1, 2, 3, 4, 5, 6'
+            - 'w.taubman-khrushchev 513: 7'
+            - 'w.beschloss-crisis-years 326–27: 1, 2, 3, 4, 5, 6, 7'
+            - 'w.luthi-sino-soviet-split 206–7: ?'
+        from: git merge lists/cal/196110.yaml
   - id: cal.1961-10-17.berlin-and-vienna-4
     when: Oct. 17
     date: '1961-10-17'
@@ -14577,7 +14765,7 @@ entries:
       c: 7df1669f
       rows:
         - 'w.yang-shangkun-riji II, 80: all'
-        - 'w.luthi-sino-soviet-split 208: ?'
+        - 'w.luthi-sino-soviet-split 208: all'
     tags: [polity:prc, name:khrushchev-nikita-s, a:polity:al]
   - id: cal.1961-10-20.china-leadership-6
     when: Oct. 20
@@ -14942,9 +15130,9 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 409: 4'
         - 'w.fursenko-khrushchevs-cold-war 409–10: 1, 2, 3, 5'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 162: 1, 2, 6'
-        - 'w.taubman-khrushchev 536: 1, 2, 3, 4, 5, 6'
-        - 'w.taubman-khrushchev 488 n.34: 1, 2, 3, 4, 5, 6'
-        - 'w.beschloss-crisis-years 329–30: 1, 2, 3, 4, 5, 6'
+        - 'w.taubman-khrushchev 536: 1, 2, 3'
+        - 'w.taubman-khrushchev 488 n.34: 1, 3'
+        - 'w.beschloss-crisis-years 329–30: 1, 2, 3, 5, 6'
         - 'w.zubok-failed-empire 140: 2'
     gloss:
       title: Commentary
@@ -15007,6 +15195,42 @@ entries:
         - 'w.taubman-khrushchev 540: 1, 2, 3'
         - 'w.luthi-sino-soviet-split 207: ?'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kang-sheng, name:stalin-joseph]
+    conflict:
+      - field: src
+        ours:
+          c: 4a5a623d
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: 1'
+            - 'w.zhou-enlai-waijiao-huodong 325: 1'
+            - 'w.yang-jisheng-tiandi-fanfu I, 96: 1'
+            - 'w.friedman-shadow-cold-war 87: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1, 2'
+            - 'w.kang-sheng-nianpu 298: 1, 2, 3'
+            - 'w.taubman-khrushchev 540: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 207: ?'
+        theirs:
+          c: 4a5a623d
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 325: 1'
+            - 'w.yang-jisheng-tiandi-fanfu I, 96: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1, 2'
+            - 'w.kang-sheng-nianpu 298: 1, 2, 3'
+            - 'w.taubman-khrushchev 540: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 207: 1'
+        base:
+          c: 4a5a623d
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 325: 1'
+            - 'w.yang-jisheng-tiandi-fanfu I, 96: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1, 2'
+            - 'w.kang-sheng-nianpu 298: 1, 2, 3'
+            - 'w.taubman-khrushchev 540: 1, 2, 3'
+            - 'w.luthi-sino-soviet-split 207: ?'
+        from: git merge lists/cal/196110.yaml
     time_zone: Europe/Moscow
   - id: cal.1961-10-21.china-leadership-3
     when: Oct. 21
@@ -15357,6 +15581,57 @@ entries:
         - 'w.luthi-sino-soviet-split 208: 3'
         - 'w.luthi-sino-soviet-split 350: 1, 2, 3'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:khrushchev-nikita-s, name:kozlov-frol-r, name:mikoyan-anastas, name:andropov-yuriy-vladimirovich, vis:only:prc+ussr, name:kang-sheng, a:polity:al]
+    conflict:
+      - field: src
+        ours:
+          c: 08435efc
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: 1'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 473–74: 1'
+            - 'w.yang-shangkun-riji II, 80: 1'
+            - 'w.brothers-in-arms 379: 1'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 87: 1'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1'
+            - 'w.kang-sheng-nianpu 298: 1, 2'
+            - 'w.luthi-sino-soviet-split 207–8: ?'
+            - 'w.luthi-sino-soviet-split 208: 3'
+            - 'w.luthi-sino-soviet-split 350: 1, 2, 3'
+        theirs:
+          c: 08435efc
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 473–74: 1'
+            - 'w.yang-shangkun-riji II, 80: 1'
+            - 'w.brothers-in-arms 379: ?'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1'
+            - 'w.kang-sheng-nianpu 298: 1, 2'
+            - 'w.luthi-sino-soviet-split 207–8: 1, 3'
+            - 'w.luthi-sino-soviet-split 208: 3'
+            - 'w.luthi-sino-soviet-split 350: 1, 2, 3'
+        base:
+          c: 08435efc
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.lengxi-shinian-lunzhan-1956-1966 473–74: 1'
+            - 'w.yang-shangkun-riji II, 80: 1'
+            - 'w.brothers-in-arms 379: ?'
+            - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
+            - 'w.friedman-shadow-cold-war 87: ?'
+            - 'w.guan-vietnamese-communists-relations-with 206: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 255: 1'
+            - 'w.kang-sheng-nianpu 298: 1, 2'
+            - 'w.luthi-sino-soviet-split 207–8: ?'
+            - 'w.luthi-sino-soviet-split 208: 3'
+            - 'w.luthi-sino-soviet-split 350: 1, 2, 3'
+        from: git merge lists/cal/196110.yaml
     time_zone: Europe/Moscow
     variants:
       - unit: '1'
@@ -15583,6 +15858,39 @@ entries:
         - 'w.beschloss-crisis-years 330: 5'
         - 'w.luthi-sino-soviet-split 208: ?'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:peng-zhen, vis:only:prc, name:khrushchev-nikita-s, a:place:moscow, a:polity:prc, name:kang-sheng]
+    conflict:
+      - field: src
+        ours:
+          c: 2342dc32
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: 1, 2'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.yang-shangkun-riji II, 81: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 255–56: 1, 2, 3'
+            - 'w.kang-sheng-nianpu 298: 4'
+            - 'w.beschloss-crisis-years 330: 5'
+            - 'w.luthi-sino-soviet-split 208: ?'
+        theirs:
+          c: 2342dc32
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.yang-shangkun-riji II, 81: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 255–56: 1, 2, 3'
+            - 'w.kang-sheng-nianpu 298: 4'
+            - 'w.beschloss-crisis-years 330: 5'
+            - 'w.luthi-sino-soviet-split 208: 1'
+        base:
+          c: 2342dc32
+          rows:
+            - 'w.zhou-enlai-nianpu-1949 II, 441: ?'
+            - 'w.zhou-enlai-waijiao-huodong 326: 1'
+            - 'w.yang-shangkun-riji II, 81: 1'
+            - 'w.qian-xiangli-lishi-de-bianju 255–56: 1, 2, 3'
+            - 'w.kang-sheng-nianpu 298: 4'
+            - 'w.beschloss-crisis-years 330: 5'
+            - 'w.luthi-sino-soviet-split 208: ?'
+        from: git merge lists/cal/196110.yaml
     time_zone: Europe/Moscow
   - id: cal.1961-10-23.china-leadership-2
     when: Oct. 23
@@ -17767,15 +18075,14 @@ entries:
     thread: soviet-union
     also: [comecon, albania]
     c: 'Khrushchev, in his second speech to the Twenty-second Congress, with Zhou Enlai gone: the Chinese delegation''s "anxiety" over the open discussion of Soviet-Albanian relations is shared, and no one could do more to normalize them than the Communist Party of China.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129; [[w.taubman-khrushchev]], 514 (the second speech); [[w.luthi-sino-soviet-split]], 208 (the closing remarks). Made public: [[w.griffith-albania-and-the-sino]], 98 (1963). To check: [[w.floyd-mao-against-khrushchev]], 319 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58a); [[w.griffith-albania-and-the-sino]], 98 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58b). Names: Khrushchev, Zhou Enlai. Check: whether [[w.griffith-albania-and-the-sino]] prints the act; if not, the next in line is [[w.floyd-mao-against-khrushchev]], 319 (1964).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129; [[w.luthi-sino-soviet-split]], 208 (the closing remarks). Made public: [[w.griffith-albania-and-the-sino]], 98 (1963). To check: [[w.floyd-mao-against-khrushchev]], 319 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58a); [[w.griffith-albania-and-the-sino]], 98 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.58b). Names: Khrushchev, Zhou Enlai. Check: whether [[w.griffith-albania-and-the-sino]] prints the act; if not, the next in line is [[w.floyd-mao-against-khrushchev]], 319 (1964).'
     src:
       c: '28057920'
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 129: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.58a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.58b: all'
-        - 'w.taubman-khrushchev 514: ?'
-        - 'w.luthi-sino-soviet-split 208: ?'
+        - 'w.luthi-sino-soviet-split 208: all'
     tags: [polity:ussr, polity:al, name:khrushchev-nikita-s, name:zhou-enlai, a:polity:prc]
   - id: cal.1961-10-27.china-leadership
     when: Oct. 27
@@ -19768,6 +20075,63 @@ entries:
         - 'w.zubok-failed-empire 178: 8'
         - 'w.luthi-sino-soviet-split 207: ?'
     tags: [name:khrushchev-nikita-s, ok:fields-time, name:molotov-vyacheslav-mikhailovich, name:brezhnev-leonid, name:stalin-joseph, a:polity:al]
+    conflict:
+      - field: src
+        ours:
+          c: '48354983'
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d127: 1, 8, 9, 10'
+            - 'w.fursenko-khrushchevs-cold-war 410: 1'
+            - 'w.friedman-shadow-cold-war 71, 87: ?'
+            - 'via x.1963.v-i-pavlov-i-b-redko-gosudarstvo: ?'
+            - 'via x.1961.proekt-programmy-kpss-i-nekotorye-problemy-natsionalno: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: 9, 10'
+            - 'w.akten-zur-auswartigen-politik no. 11, 88 n.87: 1, 8, 9, 10'
+            - 'w.ideologicheskiye-komissii-tsk-kpss 256 n.9: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.kang-sheng-nianpu 298 n.1340: ?'
+            - 'w.ddf-1962 II, no. 198, 529: 9'
+            - 'w.taubman-khrushchev 514–15: 9'
+            - 'w.taubman-khrushchev 515: 11'
+            - 'w.zubok-failed-empire 178: 8'
+            - 'w.luthi-sino-soviet-split 207: ?'
+        theirs:
+          c: '48354983'
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d127: 1, 8, 9, 10'
+            - 'w.fursenko-khrushchevs-cold-war 410: 1'
+            - 'w.friedman-shadow-cold-war 71, 87: ?'
+            - 'via x.1963.v-i-pavlov-i-b-redko-gosudarstvo: ?'
+            - 'via x.1961.proekt-programmy-kpss-i-nekotorye-problemy-natsionalno: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: ?'
+            - 'w.akten-zur-auswartigen-politik no. 11, 88 n.87: 1, 8, 9, 10'
+            - 'w.ideologicheskiye-komissii-tsk-kpss 256 n.9: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.kang-sheng-nianpu 298 n.1340: ?'
+            - 'w.ddf-1962 II, no. 198, 529: 9'
+            - 'w.taubman-khrushchev 514–15: 9'
+            - 'w.taubman-khrushchev 515: 11'
+            - 'w.zubok-failed-empire 178: 8'
+            - 'w.luthi-sino-soviet-split 207: 9, 10'
+        base:
+          c: '48354983'
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d127: 1, 8, 9, 10'
+            - 'w.fursenko-khrushchevs-cold-war 410: 1'
+            - 'w.friedman-shadow-cold-war 71, 87: ?'
+            - 'via x.1963.v-i-pavlov-i-b-redko-gosudarstvo: ?'
+            - 'via x.1961.proekt-programmy-kpss-i-nekotorye-problemy-natsionalno: ?'
+            - 'w.qian-xiangli-lishi-de-bianju 254: ?'
+            - 'w.akten-zur-auswartigen-politik no. 11, 88 n.87: 1, 8, 9, 10'
+            - 'w.ideologicheskiye-komissii-tsk-kpss 256 n.9: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
+            - 'w.kang-sheng-nianpu 298 n.1340: ?'
+            - 'w.ddf-1962 II, no. 198, 529: 9'
+            - 'w.taubman-khrushchev 514–15: 9'
+            - 'w.taubman-khrushchev 515: 11'
+            - 'w.zubok-failed-empire 178: 8'
+            - 'w.luthi-sino-soviet-split 207: ?'
+        from: git merge lists/cal/196110.yaml
     short: the Twenty-Second Congress
   - id: cal.1961-10-31.soviet-union-7
     when: Oct. 31
