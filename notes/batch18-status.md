@@ -86,3 +86,7 @@ To do:
 6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
 7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.
 8. The passed-over lists of the other books were made before the owner settled what commentary is (C16): look there for later statements passed over only for their date, as was done for *The President and the Apprentice* on Dec. 31, 2026. Not to start without the owner's word.
+
+## Dec. 31, 2026: the week's last reading
+
+The owner approved it that day (`rules/owner-words/2026-12.md`): Wicker, *One of Us*, pp. 307-386, one reader and one merger, their sheets from `./bib assign` with nothing added; to start at 5 p.m. Pacific. Then stop: nothing else of Batch 18, and no lettering of notes, this week. The queue's branch (58bf0951d) is in this one.
