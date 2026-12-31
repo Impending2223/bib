@@ -16017,9 +16017,8 @@ entries:
       c: ccc55c3f
       rows:
         - 'w.gellman-president-and-the-apprentice 434: 1, 2, 3'
-        - 'via w.gellman-president-and-the-apprentice 434 n.45c: 1, 3'
+        - 'via w.gellman-president-and-the-apprentice 434 n.45c: 3'
         - 'via w.gellman-president-and-the-apprentice 434 n.45a: 1, 2, 3'
-        - 'via w.gellman-president-and-the-apprentice 434 n.45b: 1, 2, 3'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:murphy-robert-d, a:polity:lb]
   - id: cal.1961-08-16.consumers
     when: Aug. 16
@@ -16725,7 +16724,7 @@ entries:
       c: 6918baf3
       rows:
         - 'w.gellman-president-and-the-apprentice 495: all'
-        - 'via w.gellman-president-and-the-apprentice 495 n.4: all'
+        - 'via w.gellman-president-and-the-apprentice 495 n.4b: all'
     tags: [name:nixon-richard-m]
   - id: cal.1961-08-17.latin-america
     when: Aug. 17
@@ -29327,12 +29326,13 @@ entries:
     thread: intelligence
     follows:
       - cal.1961-08-04.intelligence-2
-    c: 'New York''s FBI office describes the mail-opening Survey No. 1 for the four new cities: a locked room at Idlewild, closed to postal employees; seven agents posing as Postal Inspectors, seven days a week in 8-hour shifts; a courier taking suspect letters to the office to be opened and photographed, then returned to the mail.'
-    n: '[[w.sen-church-final-report-book-iii]], 645–46. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: New York Field Office to FBI headquarters, memorandum, Aug. 29, 1961 (cited by [[w.sen-church-final-report-book-iii]], 646 n.402).'
-    gloss:
-      title: Commentary
-      text:
-        - 'The Church Committee (1976): the FBI''s device opened a letter in a second or two, the CIA''s kettle and stick in five to fifteen seconds; training was at the field office, one or two days ([[w.sen-church-final-report-book-iii]], 646).'
+    c: 'New York''s FBI office describes the mail-opening Survey No. 1 for the four new cities: a locked room at Idlewild, closed to postal employees; seven agents posing as Postal Inspectors, seven days a week in 8-hour shifts; a courier taking suspect letters to the office to be opened and photographed, then returned to the mail.{1} The FBI''s device opens a letter in a second or two; the CIA''s kettle and stick takes five to fifteen. Agents are trained at the field office in one or two days.{2}'
+    n: '[[w.sen-church-final-report-book-iii]], 645–46; [[w.sen-church-final-report-book-iii]], 646. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: New York Field Office to FBI headquarters, memorandum, Aug. 29, 1961 (cited by [[w.sen-church-final-report-book-iii]], 646 n.402).'
+    src:
+      c: 3bf5fbca
+      rows:
+        - 'w.sen-church-final-report-book-iii 645–46: 1'
+        - 'w.sen-church-final-report-book-iii 646: 2'
     tags: [a:place:new-york-city]
   - id: cal.1961-08-30.states-and-cities
     when: Aug. 30

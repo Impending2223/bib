@@ -243,6 +243,21 @@ def test_replan_names_keeps_ranges_within_budget(monkeypatch, tmp_path):
     pages.reset()
 
 
+def test_a_plan_cuts_a_page_nearly_at_its_budget_too(monkeypatch, tmp_path):
+    """STYLE 8: ./bib pages lets it pass; a plan (measure with ROOM) cuts it, and leaves a page with room alone."""
+    c = {"budget": 10000, "fill": 0.7, "names": {"m": [
+        {"page": "names-ma-mb", "from": "m", "label": "Ma–Mb"}, {"page": "names-mc-mz", "from": "mc", "label": "Mc–Mz"}]}}
+    conf_(monkeypatch, c)
+    names_built(tmp_path, "names-ma-mb", [("macarthur-douglas", 3000), ("mansfield-mike", 3000)])
+    names_built(tmp_path, "names-mc-mz", [("mccarthy-eugene-j", 3000), ("mcnamara-robert-s", 3000), ("mills-wilbur", 3000)])
+    size = {r["page"]: r["bytes"] for r in pages.measure(str(tmp_path))}
+    assert 9300 < size["names-mc-mz.html"] <= 10000
+    assert not any(r["over"] for r in pages.measure(str(tmp_path)))
+    got = pages.propose(str(tmp_path), pages.measure(str(tmp_path), pages.ROOM))["names"]["m"]
+    assert got[0] == c["names"]["m"][0] and len(got) > 2
+    pages.reset()
+
+
 EXEC_PIECE = ('<html><head><title>Exec</title></head><body><main id="doc"><h1>E</h1>'
               '<h2 class="pgcont" id="pgc-t196501-departments" data-of="t196501" '
               'data-short="Jan. 20, 1965, Departments">Jan. 20, 1965, continued</h2>'

@@ -1,5 +1,7 @@
 # Where the foreign figures would stand: a proposal (Dec. 30, 2026)
 
+Decided Dec. 30, 2026: choice 1, shown now with today's figures, the *Bulletin* read after (`rules/owner-words/2026-12.md`). Built: `tools/bib/abroad.py`, whose STYLE governs.
+
 For the owner to decide. Nothing here shows on the site yet. The figures cover the United Kingdom, West Germany, France, Japan, Italy and Canada, month by month, January 1960 to January 1970. They are kept in `sources/foreign-indicators/`.
 
 ## The place
