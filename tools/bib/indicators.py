@@ -99,7 +99,8 @@ STYLE (settled; keep it, and fix anything that drifts from it):
     the indicators' four columns, as each has a figure then and today, "Real rates" (the real rates, the Taylor and r*
     gaps and the yield spread: tools/indicators/make_derived.py) and "Money stock and reserves" (the money stock and
     free reserves: tools/bib/finance.py, STYLE 1), each under its group's line (MC_BLOCK); Exchange rates and gold
-    (17); Oil (15); Presidential approval (1). ORDER and GROUP follow it, so the servants of the concepts
+    (17); Oil (15); Economic indicators abroad (the owner's choice, Dec. 30, 2026: tools/bib/abroad.py, its STYLE);
+    Presidential approval (1). ORDER and GROUP follow it, so the servants of the concepts
     (tools/bib/concepts.py) and the master page take their groups in the same order; the tints and charts
     (tools/bib/indchart.py) go with the rows wherever they stand.
 """
@@ -111,6 +112,7 @@ import re
 
 from . import store
 from .markup import to_html
+from . import abroad
 from . import oil
 from . import war
 from . import finance
@@ -127,6 +129,7 @@ ORDER = ["cpi", "wpi", "deflator", "unemployment", "payrolls", "industrial-produ
          # then the real rates, then the money stock and reserves: _place below), Exchange rates and gold, Oil
          "discount-rate", "federal-funds", "prime-rate", "treasury-bill", "treasury-10-year",
          "oil-production", "oil-supplied", "oil-trade", "oil-trade-year", "oil-reserves",
+         *abroad.SERIES,                      # abroad, after Oil (tools/bib/abroad.py)
          # Southeast Asia, forces above casualties (tools/bib/wartable.py, STYLE 5)
          "war-strength", "war-enemy-ob", "war-enemy-ob-old", "war-enemy-snie", "war-enemy-strength-q", "war-infiltration",
          "war-rvnaf-strength", "war-fwmaf-strength", "war-air-attack", "war-air-nvn-rp",
@@ -149,6 +152,7 @@ GROUP = {"cpi": "Prices", "wpi": "Prices", "deflator": "Prices",
          "gold-stock": "International",
          "oil-production": "Oil", "oil-supplied": "Oil", "oil-trade": "Oil", "oil-trade-year": "Oil",
          "oil-reserves": "Oil",
+         **{x: "Economic indicators abroad" for x in abroad.SERIES},
          "war-deaths": "The war", "war-strength": "The war",
          **{x: "The war" for x in ("war-enemy-ob", "war-enemy-ob-old", "war-enemy-snie", "war-enemy-strength-q", "war-infiltration", "war-enemy-kia", "war-rvnaf-kia", "war-rvnaf-strength", "war-fwmaf-strength", "war-air-attack", "war-air-nvn-rp")},
          "approval": "Opinion"}
@@ -194,6 +198,7 @@ def load():
         if f.endswith(".yaml") and f != "concepts.yaml":      # concepts.yaml: the master text (tools/bib/concepts.py)
             d = store.load_yaml(os.path.join(DIR, f))
             out[d["id"]] = d
+    out.update(abroad.load())
     return out
 
 
@@ -524,7 +529,7 @@ def cells(sid, s, r, year):
 
 # The standard tables (STYLE 18): the month's tables, each kind with its caption, in the order block sets them.
 TABLES = {"econ": "Economic indicators", "rates": "Money and credit", "fx": "Exchange rates and gold", "oil": "Oil",
-          "approval": "Presidential approval, Gallup"}
+          "abroad": abroad.TITLE, "approval": "Presidential approval, Gallup"}
 
 
 def table_of(sid, s):
@@ -532,6 +537,8 @@ def table_of(sid, s):
     rate) and, after them, the real rates and the money stock and reserves (MC_BLOCK; STYLE 19)."""
     if sid in oil.SERIES:
         return "oil"
+    if sid in abroad.SERIES:
+        return "abroad"
     if sid in finance.FX:
         return "fx"
     if s.get("kind") == "poll":
@@ -597,11 +604,14 @@ def block(data, sec_from, sec_to, prev_to, year, next_from=None, href=None, sec_
 
     def aid(kind):
         return f' id="{anchor(sec_id)}"' if sec_id and capped == [kind] else ""
-    trs, shown, polls, rates, mcs, oils, fxs = [], set(), [], [], [], [], []
+    trs, shown, polls, rates, mcs, oils, fxs, abr = [], set(), [], [], [], [], [], []
     for sid, s, r in rows:
         kind = table_of(sid, s)
         if kind == "oil":                # Oil apart, in a table of its own (STYLE 15; tools/bib/oil.py)
             oils.append((sid, s, r))
+            continue
+        if kind == "abroad":             # the six countries, in a table of their own (tools/bib/abroad.py)
+            abr.append((sid, s, r))
             continue
         if kind == "fx":                 # exchange rates and gold apart, one figure (STYLE 17; tools/bib/finance.py)
             fxs.append((sid, s, r))
@@ -642,6 +652,9 @@ def block(data, sec_from, sec_to, prev_to, year, next_from=None, href=None, sec_
     if oils:                             # Oil apart: no vacant columns (STYLE 15; tools/bib/oil.py)
         c = cap("oil")
         out += oil.table(oils, year, lambda sid, s, r: name_cell(sid, s, r, href), cells, aid("oil"), c)
+    if abr:                              # the six countries (tools/bib/abroad.py)
+        c = cap("abroad")
+        out += abroad.table(abr, year, href, aid("abroad"), c)
     if polls:                            # opinion apart: a reading has its field dates and no revision
         c = cap("approval")
         out += (f'<div class="ind ind-sep ind-op"{aid("approval")}>{c}<table><thead><tr><th>Reading</th><th>As published</th>'
@@ -684,6 +697,9 @@ div.ind.ind-sep{margin-top:1.1rem}
 div.ind.ind-sep::before{content:"";display:block;width:75%;margin:0 auto .7rem;border-top:3px double var(--muted)}
 div.ind.ind-rt td.iname{width:42%}
 div.ind.ind-rt table + table{margin-top:.6rem}
+div.ind.ind-ab table + table{margin-top:.6rem}
+div.ind.ind-ab td.iname{width:42%}
+div.ind.ind-ab tr.g a{color:inherit;text-decoration-color:var(--rule)}
 div.ind.ind-op td.rel,div.ind.ind-op .per{white-space:nowrap}
 div.ind-defs{font-family:var(--sans);font-size:.85rem;line-height:1.45;margin:1rem 0 1.5rem}
 div.ind-defs dt{font-weight:600;margin-top:.6rem}
@@ -736,7 +752,7 @@ def inject(page, series, mode):
 
 def problems():
     """For ./bib check: malformed periods, rows without a source, unknown series, missing definitions."""
-    out = list(indchart.problems())
+    out = list(indchart.problems()) + abroad.problems(load())
     for sid, s in load().items():
         if sid not in ORDER:
             out.append((sid, f"indicator series {sid!r} not in ORDER (tools/bib/indicators.py)"))

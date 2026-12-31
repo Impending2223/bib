@@ -133,7 +133,7 @@ def tint(sid, s, r, which):
 
 
 def chartable(sid, s):
-    if sid in SKIP or not s or s.get("kind") in ("war", "poll") or s.get("fields"):
+    if sid in SKIP or not s or s.get("kind") in ("war", "poll", "abroad") or s.get("fields"):
         return False
     return any(_num(r.get("first")) or _num(r.get("now")) for r in s.get("rows", []))
 
