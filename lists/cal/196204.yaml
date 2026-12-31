@@ -3841,9 +3841,15 @@ entries:
     place: washington
     thread: cuba
     also: [intelligence]
-    c: 'Sherman Kent sends McCone an estimate, "Probable Reactions to a US Military Intervention in Cuba": the USSR could not intervene effectively with its own forces and almost certainly would not go to general war for Castro; it would use every political and psychological pressure to win universal condemnation and, if possible, restoration, perhaps hinting at missile power, China and the bloc backing it; a first-class war scare likely, with neutralists panicked and NATO highly alarmed.'
-    n: '[FRUS 1961–63, V, doc. 172](https://history.state.gov/historicaldocuments/frus1961-63v05/d172) (editorial note, quoting the estimate). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, X, 783–85 (cited by FRUS 1961–63, V, doc. 172). Names: Kent, McCone, Castro.'
+    c: 'Sherman Kent sends McCone an estimate, "Probable Reactions to a US Military Intervention in Cuba": the USSR could not intervene effectively with its own forces and almost certainly would not go to general war for Castro; it would use every political and psychological pressure to win universal condemnation and, if possible, restoration, perhaps hinting at missile power, China and the bloc backing it; a first-class war scare likely, with neutralists panicked and NATO highly alarmed.{1} "A prolonged US military occupation of Cuba would probably be necessary."{2}'
+    n: '[FRUS 1961–63, V, doc. 172](https://history.state.gov/historicaldocuments/frus1961-63v05/d172) (editorial note, quoting the estimate); [[w.schoultz-that-infernal-little-cuban]], 181 (the occupation). Made public: FRUS 1961–63, X (1997); FRUS 1961–63, V (1998). To check: FRUS 1961–63, X, 783–85 (cited by FRUS 1961–63, V, doc. 172, and by [[w.schoultz-that-infernal-little-cuban]], 181 n.33). Names: Sherman Kent, McCone, Castro. Check: Schoultz calls the sentence the NIE''s warning.'
+    src:
+      c: 'a5877833'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d172: 1'
+        - 'w.schoultz-that-infernal-little-cuban 181: 2'
     tags: [name:kent-sherman, name:mccone-john-a, name:castro-fidel, a:polity:cu, a:polity:prc]
+    aliases: [cal.1962-04-10.cuba-5]
   - id: cal.1962-04-10.morocco
     when: Apr. 10
     date: '1962-04-10'
@@ -3854,13 +3860,6 @@ entries:
     c: Bonsal is told to inform Hassan II that Kennedy would be pleased to receive him on a state visit at a date to be agreed.
     n: 'Memorandum from George W. Ball to John F. Kennedy (Mar. 15, 1962), [FRUS 1961–63, XXI, doc. 132](https://history.state.gov/historicaldocuments/frus1961-63v21/d132) (words withheld) (n.1). Made public: FRUS 1961–63, XXI (1995). The order: after [[cal.1962-03-23.morocco-2]], the note: the instruction after the approval. Names: Bonsal, Hassan II, Kennedy. Check: the place.'
     tags: [name:bonsal-philip-w, name:hassan-ii, name:kennedy-john-f]
-  - id: cal.1962-04-10.cuba-5
-    when: Apr. 10
-    date: '1962-04-10'
-    thread: cuba
-    c: 'Kent to McCone: "A prolonged US military occupation of Cuba would probably be necessary" after an invasion.'
-    n: '[[w.schoultz-that-infernal-little-cuban]], 181. Made public: FRUS 1961–63, X (1997). Check: Schoultz calls it the NIE''s warning. To check: Kent to McCone, Apr. 10, 1962, FRUS 1961–63, X (cited by [[w.schoultz-that-infernal-little-cuban]], 181 n.33). Names: Sherman Kent, McCone.'
-    tags: [name:kent-sherman, name:mccone-john-a, a:polity:cu]
   - id: cal.1962-04-11.steel
     when: Apr. 11
     date: '1962-04-11'
@@ -6513,58 +6512,18 @@ entries:
     place: geneva
     thread: testing
     also: [india]
-    c: 'Geneva: India and the other neutral members table a memorandum on a test ban.{1} The eight delegations of neither NATO nor the Warsaw Pact would rest a ban on nationally run seismic stations; their words on on-site inspection can be read as obligatory or invitational.{2}'
-    n: 'Memorandum from Foster to Kennedy (July 30, 1962), [FRUS 1961–63, VII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v07/d205). Made public: FRUS 1961–63, VII (1995). [[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
+    c: 'Geneva: India and the other neutral members table a memorandum on a test ban.{1} The eight are Brazil, Burma, Ethiopia, India, Mexico, Nigeria, Sweden and the United Arab Republic;{3} members of neither NATO nor the Warsaw Pact, they would rest a ban on nationally run seismic stations, and their words on on-site inspection can be read as obligatory or invitational.{2}'
+    cut_from:
+      '3': '2'
+    n: 'Memorandum from Foster to Kennedy (July 30, 1962), [FRUS 1961–63, VII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v07/d205). Made public: FRUS 1961–63, VII (1995). [[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure); [[w.foreign-relations-of-the]], [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153) (U.N. doc. ENDC/28). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
     src:
-      c: 82da6232
+      c: ab82c7c4
       rows:
         - 'w.akten-zur-auswartigen-politik no. 191, 866 n.21: 1'
         - 'w.luthi-sino-soviet-split 249: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d205: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d153: 3'
     tags: [a:place:geneva, a:polity:in, a:polity:br, a:polity:bu, a:polity:et, a:polity:mx, a:polity:ng, a:polity:se, a:polity:uar]
-    conflict:
-      - field: c
-        ours: 'Geneva: India and the other neutral members table a memorandum on a test ban. The eight delegations of neither NATO nor the Warsaw Pact would rest a ban on nationally run seismic stations; their words on on-site inspection can be read as obligatory or invitational.'
-        theirs: 'Geneva: India and the other neutral members table a memorandum on a test ban. The eight are Brazil, Burma, Ethiopia, India, Mexico, Nigeria, Sweden and the United Arab Republic.'
-        base: 'Geneva: India and the other neutral members table a memorandum on a test ban.'
-        from: git merge lists/cal/196204.yaml
-      - field: cuts
-        ours:
-          -
-            - 77
-            - '1'
-          -
-            - 265
-            - '2'
-        theirs:
-          -
-            - 77
-            - '1'
-          -
-            - 177
-            - '2'
-        base: null
-        from: git merge lists/cal/196204.yaml
-      - field: n
-        ours: 'Memorandum from Foster to Kennedy (July 30, 1962), [FRUS 1961–63, VII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v07/d205). Made public: FRUS 1961–63, VII (1995). [[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
-        theirs: '[[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure); [[w.foreign-relations-of-the]], [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153) (U.N. doc. ENDC/28). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
-        base: '[[w.akten-zur-auswartigen-politik]], no. 191, 866 n.21. [[w.luthi-sino-soviet-split]], 249 (eight nonaligned nations voice dissatisfaction with the slow negotiation, adding pressure). To check: *Documents on Disarmament 1962*, 334–36 (cited by AAPD, no. 191 n.21).'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: 82da6232
-          rows:
-            - 'w.akten-zur-auswartigen-politik no. 191, 866 n.21: 1'
-            - 'w.luthi-sino-soviet-split 249: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d205: 2'
-        theirs:
-          c: 689beff7
-          rows:
-            - 'w.akten-zur-auswartigen-politik no. 191, 866 n.21: 1'
-            - 'w.luthi-sino-soviet-split 249: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d153: 2'
-        base: null
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-16.austria
     when: Apr. 16
     date: '1962-04-16'
