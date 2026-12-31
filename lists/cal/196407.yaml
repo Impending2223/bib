@@ -3015,13 +3015,14 @@ entries:
     c: 'Baumgardner to Sullivan, at FBI headquarters: four new wiretaps on King''s office proposed, beside the three in place.{1} The FBI''s microphone in King''s hotel room that week.{2} The Los Angeles wiretap is meant to learn King''s plans for the Republican convention; the microphone is asked for to gather material to discredit him.{3}'
     n: '[[w.branch-pillar-of-fire]], 397; [[w.sen-church-final-report-book-iii]], 122; [[w.garrow-fbi-and-martin-luther]], 117–18. To check: Baumgardner to Sullivan, July 7, 1964, Folder 24, FHOC (cited by [[w.branch-pillar-of-fire]], 397); FBI microphone surveillance summary dated Oct. 28, 1976, FSC-107 (cited by [[w.branch-pillar-of-fire]], 397). Names: King, Seymour Phillips.'
     src:
-      c: '78e0c562'
+      c: 78e0c562
       rows:
         - 'w.branch-pillar-of-fire 397: 1, 2'
         - 'via w.branch-pillar-of-fire 397 n.adding-four-new-wiretaps: 1, 2'
         - 'via w.branch-pillar-of-fire 397 n.bugged-king-s-hotel.b: 2'
         - 'w.sen-church-final-report-book-iii 122: 3'
         - 'w.garrow-fbi-and-martin-luther 117–18: 1, 2, 3'
+        - 'via w.garrow-fbi-and-martin-luther 117 n.28c: 1'
     tags: [name:king-martin-luther-jr, a:place:los-angeles, name:seymour-f-phillips]
     time_range:
       - 1964-07-07T13:00Z
@@ -3036,7 +3037,7 @@ entries:
     thread: king
     also: [civil-rights-the-executive]
     part_of: cal.1964-07-07.king
-    c: 'The FBI had not listened in on King''s hotel rooms in May and June. Supervisor Seymour Phillips writes that it "would be most desirable . . . to effect as much technical-type coverage as can be safely done to cover King''s activities" "to gain further evidence of the activities of this moral degenerate." Recommending that month that more be gathered on King''s personal life, Phillips adds by hand "in view of his association with Communists."'
+    c: The FBI had not listened in on King's hotel rooms in May and June. Supervisor Seymour Phillips writes that it "would be most desirable . . . to effect as much technical-type coverage as can be safely done to cover King's activities" "to gain further evidence of the activities of this moral degenerate." Recommending that month that more be gathered on King's personal life, Phillips adds by hand "in view of his association with Communists."
     n: '[[w.garrow-fbi-and-martin-luther]], 117; [[w.garrow-fbi-and-martin-luther]], 160. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Martin Luther King, Seymour Phillips.'
     tags: [name:king-martin-luther-jr]
   - id: cal.1964-07-07.medicare
@@ -4965,7 +4966,7 @@ entries:
     also: [intelligence, elections-1964]
     c: Hoover writes Jenkins on King from the FBI's watch on him on July 12, 29 and 30 and Aug. 8 and 19, and earlier in August, on Aug. 7, 10, 14 and 18, on matters touching the Atlantic City challenge.
     n: '[[w.garrow-fbi-and-martin-luther]], 118–19. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Jenkins, July 12, 29 and 30 and Aug. 7, 8, 10, 14, 18 and 19, 1964 (cited by [[w.garrow-fbi-and-martin-luther]], 266–67 nn.30–31). Names: Hoover, Walter Jenkins, King.'
-    tags: [name:hoover-j-edgar, name:jenkins-walter-w, name:king-martin-luther-jr, ok:fields-place]
+    tags: [name:hoover-j-edgar, name:jenkins-walter-w, name:king-martin-luther-jr, ok:fields-place, a:place:atlantic-city]
   - id: cal.1964-07-13.elections-1964
     when: July 13
     date: '1964-07-13'
@@ -6269,8 +6270,15 @@ entries:
     place: washington
     thread: king
     also: [intelligence, civil-rights-the-executive]
-    c: 'Sullivan sends Hoover a memorandum on the July coverage in Los Angeles, advising against giving it to the White House or the Attorney General as "merely repetitious," the FBI to weigh every chance of like coverage so that King "might be discredited" and lose his great stature among Negroes. Hoover: "Send to Jenkins"; it goes July 17 with a letter, the third memorandum from microphone surveillance of King to reach the White House.'
+    c: 'Sullivan sends Hoover a memorandum on the July coverage in Los Angeles, advising against giving it to the White House or the Attorney General as "merely repetitious," the FBI to weigh every chance of like coverage so that King "might be discredited" and lose his great stature among Negroes.{1} Hoover: "Send to Jenkins";{2} it goes July 17 with a letter, the third memorandum from microphone surveillance of King to reach the White House.{3}'
     n: '[[w.sen-church-final-report-book-iii]], 122; [[w.sen-church-final-report-book-iii]], 140 (the third to the White House, referring to its Chapter IV, n.252); [[w.garrow-fbi-and-martin-luther]], 118. Made public: the Church Committee''s final report, bk. III, Apr. 1976. To check: Baumgardner to Sullivan, memorandum, July 15, 1964 (cited by [[w.sen-church-final-report-book-iii]], 122; [[w.sen-church-final-report-book-iii]], 140); J. Edgar Hoover to Walter Jenkins, July 17, 1964 (cited by [[w.sen-church-final-report-book-iii]], 122; [[w.sen-church-final-report-book-iii]], 140). Names: Sullivan, Hoover, Jenkins, King, Robert Kennedy. Check: that the third memorandum, of July with no day on p. 140, is this one.'
+    src:
+      c: a6e3b457
+      rows:
+        - 'w.sen-church-final-report-book-iii 122: 1, 2, 3'
+        - 'w.sen-church-final-report-book-iii 140: ?'
+        - 'w.garrow-fbi-and-martin-luther 118: 1, 2, 3'
+        - 'via w.garrow-fbi-and-martin-luther 118 n.29c: 1, 3'
     tags: [name:sullivan-william-c, name:hoover-j-edgar, name:jenkins-walter-w, name:king-martin-luther-jr, a:place:los-angeles, ok:fields-place, name:kennedy-robert-f]
     aliases: [cal.1964-07.king-2]
   - id: cal.1964-07-15.elections-1964-san-francisco
@@ -6317,7 +6325,7 @@ entries:
     also: [mississippi, king, intelligence]
     c: Jenkins asks the FBI for reports on the large delegation the Mississippi Freedom Democratic Party is expected to send to the Democratic convention in Atlantic City, Aug. 22–28. Johnson and his aides are worried by its plan to challenge the seating of the all-white regular delegation, and fear a Deep South electoral backlash if the regulars are thrown out.
     n: '[[w.garrow-fbi-and-martin-luther]], 118. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Jenkins, July 1964 (cited by [[w.garrow-fbi-and-martin-luther]], 266–67 n.30). Names: Walter Jenkins, Johnson.'
-    tags: [name:jenkins-walter-w, name:johnson-lyndon-b]
+    tags: [name:jenkins-walter-w, name:johnson-lyndon-b, a:place:mississippi, a:place:atlantic-city]
   - id: cal.1964-07-16.elections-1964
     when: July 16
     date: '1964-07-16'
