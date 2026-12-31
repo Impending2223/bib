@@ -204,3 +204,8 @@ def test_pin_pages():
     from bib import patchcheck
     assert patchcheck.pin_pages("123–25, 131") == ["123", "124", "125", "131"]
     assert patchcheck.pin_pages("IV, no. 5, 98-101 (the vote, 7)") == ["IV, 98", "IV, 99", "IV, 100", "IV, 101"]
+
+
+def test_the_day_is_pacific():
+    now = datetime.datetime.now(datetime.timezone.utc)
+    assert A.today() in ((now - datetime.timedelta(hours=8)).date(), (now - datetime.timedelta(hours=7)).date())

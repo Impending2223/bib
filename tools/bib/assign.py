@@ -38,6 +38,7 @@ import os
 import re
 import subprocess
 import sys
+import zoneinfo
 
 from . import store
 
@@ -81,6 +82,11 @@ def behind(root, commit="HEAD"):
 def number(text):
     """The number of a sheet, whether it bears it yet or not (STYLE 5)."""
     return hashlib.sha1(re.sub(r"\bsheet (?:[0-9a-f]{8}|_{8})", BLANK, text).encode("utf-8")).hexdigest()[:8]
+
+
+def today():
+    """The owner's day, Pacific time, whatever the machine's clock keeps."""
+    return datetime.datetime.now(zoneinfo.ZoneInfo("America/Los_Angeles")).date()
 
 
 def short_day(d):
@@ -200,7 +206,7 @@ def reader(root, d, name, sources, others="", words=None, tree=None, day=None, c
     late = behind(tree or root, "HEAD" if tree else commit)
     if late:
         raise ValueError(f"{', '.join(late)}: not as on origin/main; take main in first (S16)")
-    day = day or datetime.date.today()
+    day = day or today()
     lines = [source_line(root, s) for s in sources]
     if not lines:
         raise ValueError("a reader has a source: --source CARD COPY PAGES")
