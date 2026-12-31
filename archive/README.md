@@ -47,18 +47,18 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R15, R15a | C6 [286c] |
 | R17, R25b | C7 [d548] |
 | R8a | C9 [e0be] |
-| R18 | C10 [544e] |
-| R18a | C11 [41d2] |
+| R18 | C10 [956b] |
+| R18a | N2 [41d2] |
 | R19, R57 | C12 [7e7d] |
 | R20, R21 | C13 [4834], C20 [89b9]; `notes/guide/reading.md`, "People rows" |
 | R19a | C14 [09ca]; `rules/languages.md`, L1 [73fa] to L8 [8b73] |
-| R25, R25a, R25c | C15 [e64a]; `notes/guide/reading.md`, "Times and the day's order" |
-| R19b | C16 [89cb] |
+| R25, R25a, R25c | C15 [6595]; `notes/guide/reading.md`, "Times and the day's order" |
+| R19b | C16 [2a6e] |
 | R22 | C17 [8f12] |
 | R33a, R33b | C18 [e53f] |
 | R23 | C19 [9e06] |
 | R26, R26a | C20 [89b9]; `notes/guide/reading.md`, "The press" |
-| R26b | C10 [544e]; `notes/guide/reading.md`, "*Renmin ribao*" |
+| R26b | N1 [17be]; `notes/guide/reading.md`, "*Renmin ribao*" |
 | R28 | C21 [34cf]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C22 [86a4] |
 | R30 | C23 [47b0] |
