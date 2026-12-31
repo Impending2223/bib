@@ -26,12 +26,13 @@ entries:
     date: '1962-03-01'
     place: washington
     thread: transition-and-staff
-    c: 'At the White House, Kennedy gives Bissell the National Security Medal, Bundy present: "In vital areas of scientific intelligence collection, his achievements have been unique."'
-    n: '[[w.bissell-reflections-of-a-cold]], 203–4 (the citation). See [[cal.1961-11-28.transition-and-staff]]. Names: Kennedy, Bissell, McGeorge Bundy.'
+    c: 'At the White House, Kennedy gives Bissell the National Security Medal, Bundy present: "In vital areas of scientific intelligence collection, his achievements have been unique."{1} The medal is given him in secret.{2}'
+    n: '[[w.bissell-reflections-of-a-cold]], 203–4 (the citation); [[w.beschloss-mayday]], 390. See [[cal.1961-11-28.transition-and-staff]]. Names: Kennedy, Bissell, McGeorge Bundy.'
     src:
-      c: c9a1ce39
+      c: 1f8ab683
       rows:
-        - 'w.bissell-reflections-of-a-cold 203–4: all'
+        - 'w.bissell-reflections-of-a-cold 203–4: 1'
+        - 'w.beschloss-mayday 390: 2'
     tags: [name:kennedy-john-f, name:bissell-richard-m-jr, name:bundy-mcgeorge]
     time_range:
       - 1962-03-01T14:00Z
@@ -2479,6 +2480,15 @@ entries:
     c: 'Rusk: country by country most nations share basic values, the UN Charter expressing them. Hilsman: elites as in Ceylon criticize the U.S. but choose Western values; a matter of emphasis. Cleveland, to Hilsman''s amazement, backs INR, consent having other forms than parliamentary; Rusk distinguishes dictatorship from monopoly of power, citing Pakistan, where no democratic process would replace Ayub yet streets do not feel a dictatorship. McGhee objects, having worked to get Nitze''s paper into the Draper report; Hilsman, its co-author, would not junk the idea, only oversell it less; Rusk suggests INR sponsor research on "Forms of Consent".'
     n: '[FRUS 1961–63, VIII, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v08/d73) (Hilsman''s memorandum for the record; Top Secret). Made public: FRUS 1961–63, VIII (1996). Names: Ayub, Cleveland, Hilsman, McGhee, Nitze, Rusk.'
     tags: [name:rusk-dean, name:hilsman-roger, name:cleveland-j-harlan, name:mcghee-george-c, name:ayub-khan-mohammad, name:nitze-paul, a:polity:lk, a:polity:pk]
+  - id: cal.1962-03-03.soviet-union-u2
+    when: Mar. 3
+    date: '1962-03-03'
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'McCone gives Kennedy the Board of Inquiry''s fourteen-page report: resting mainly on Powers''s own testimony, it finds that if true he acted by the terms of his employment and briefings, is "inherently and by practice a truthful man", was not brainwashed, made "reasonable" efforts to destroy the plane and complied with orders to tell the full truth about the mission if captured, save certain specifics of the plane; his public repentance was "trial tactics"; back pay is due.'
+    n: '[[w.beschloss-mayday]], 352–53. See [[cal.1962-02.soviet-union-u2]]. To check: CIA Board of Inquiry to McCone, Feb. 27, 1962, John F. Kennedy Library; Powers, *Operation Overflight*, 314–19 (cited by [[w.beschloss-mayday]], 352–53, n.). Names: McCone, Kennedy, Powers. Check: the date; the report is dated Feb. 27 in the notes.'
+    tags: [name:mccone-john-a, name:kennedy-john-f, name:powers-francis-gary]
   - id: cal.1962-03-04.opinion-5
     when: Mar. 4
     date: '1962-03-04'
@@ -4340,8 +4350,14 @@ entries:
     date: '1962-03-06'
     place: washington
     thread: intelligence
-    c: Francis Gary Powers speaks about the May 1960 U-2 incident at a hearing of the Senate Armed Services Committee, after his release by the Soviets.
-    n: '[FRUS 1964–68, XXXII, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v32/d265) (n.5). [[w.beschloss-mayday]], plates after 174. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Powers.'
+    c: Francis Gary Powers speaks about the May 1960 U-2 incident at a hearing of the Senate Armed Services Committee, after his release by the Soviets.{1} He tells of the orange light, the spinning plane and unreachable destruct switches, and says he apologized on counsel's advice. Saltonstall calls him "courageous"; Stennis says he is exonerated; Goldwater pencils him thanks but doubts the account. Asked about the back pay, he cries "Spend it!"{2}
+    n: '[FRUS 1964–68, XXXII, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v32/d265) (n.5). [[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 353–54. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Powers.'
+    src:
+      c: a357f883
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d265: 1'
+        - 'w.beschloss-mayday plates after 174: 1'
+        - 'w.beschloss-mayday 353–54: 1, 2'
     tags: [name:powers-francis-gary, a:polity:ussr]
   - id: cal.1962-03-06.trade
     when: Mar. 6
@@ -4505,6 +4521,20 @@ entries:
     c: The French legation in Bucharest reports on the Galați steel combine.
     n: '[[w.ddf-1962]], II, no. 26, 92 n.4. To check: Bucharest telegrams 190–191, Mar. 6, 1962 (cited by [[w.ddf-1962]], II, 92 n.4).'
     tags: [a:place:bucharest, a:polity:fr]
+  - id: cal.1962-03-06.soviet-union-u2
+    when: Mar. 6
+    date: '1962-03-06'
+    place: washington
+    thread: soviet-union-u2
+    also: [white-house]
+    c: Powers is told that Kennedy wishes to see him; as he waits for his limousine to the Senate hearing, the White House calls and cancels the appointment, by Powers's account.
+    n: '[[w.beschloss-mayday]], 353. See [[cal.1962-03-06.intelligence]]. To check: Powers, *Operation Overflight*, 311–12 (cited by [[w.beschloss-mayday]], 353, n.). Names: Powers, Kennedy.'
+    tags: [name:powers-francis-gary, name:kennedy-john-f]
+    time_range:
+      - 1962-03-06T11:00Z
+      - 1962-03-06T17:00Z
+    time_band: morning
+    time_zone: America/New_York
   - id: cal.1962-03-07.opinion-5
     when: Mar. 7
     date: '1962-03-07'
@@ -11048,6 +11078,14 @@ entries:
     c: Bowles's tour ends after Bowles takes part in the meetings of the U.N. Economic Commission for Asia and the Far East in Tokyo.
     n: '[FRUS 1961–63, XIX, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v19/d104) (n.1). Made public: FRUS 1961–63, XIX (1996). Names: Bowles.'
     tags: [name:bowles-chester, a:place:tokyo, a:polity:in]
+  - id: cal.1962-03-19.press
+    when: Mar. 19
+    date: '1962-03-19'
+    thread: press
+    also: [soviet-union-u2]
+    c: 'Richard Strout in the *New Republic* on the Powers hearing: "One of the finest pieces of theater we''ve ever seen," its center "a calm, young man fresh from Soviet prison and CIA hideaway who wrecked a Summit, colored a campaign and shook the world."'
+    n: '[[w.beschloss-mayday]], 353 (New Republic, Mar. 19, 1962). See [[cal.1962-03-06.intelligence]]. To check: *New Republic*, Mar. 19, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: Strout, Powers.'
+    tags: [name:richard-strout, name:powers-francis-gary]
   - id: cal.1962-03-20.soviet-union-space
     when: Mar. 20
     date: '1962-03-20'
@@ -18619,3 +18657,25 @@ entries:
     c: The first groups of refugees leave Xinjiang for Kazakhstan.
     n: '[[w.luthi-sino-soviet-split]], 215. Made public: [[w.luthi-sino-soviet-split]], 215 (2008). To check: [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 247 (cited by [[w.luthi-sino-soviet-split]], 215 n.173). Check: the day.'
     tags: [ok:fields-place, a:place:xinjiang, a:place:kazakhstan]
+  - id: cal.1962-03.soviet-union-u2
+    when: Mar.
+    date: 1962-03
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: An expurgated version of the Board's report is issued to the press. Powers thinks it equivocal and evasive, silent on the vital information he withheld from the Russians.{1} The public version says the information behind stories that Powers came down gradually and was shot by a fighter "was erroneous or susceptible of varying interpretations", and rejects them.{2}
+    n: '[[w.beschloss-mayday]], 353; [[w.beschloss-mayday]], 357. To check: Powers, *Operation Overflight*, 314–19; *New York Times*, Mar. 7, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: Powers. Check: the day.'
+    src:
+      c: 075cb691
+      rows:
+        - 'w.beschloss-mayday 353: 1'
+        - 'w.beschloss-mayday 357: 2'
+    tags: [name:powers-francis-gary]
+  - id: cal.1962-03.soviet-union-u2-2
+    when: Mar.
+    date: 1962-03
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence, congress]
+    c: McCone privately tells members of Congress that CIA experts have concluded the U-2 was disabled at 68,000 feet by the near-miss of a Soviet missile; the finding soon reaches the newspapers, *Aviation Week* among them.
+    n: '[[w.beschloss-mayday]], 353. To check: *Aviation Week*, Mar. 12, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: McCone. Check: the day.'
+    tags: [name:mccone-john-a]

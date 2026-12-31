@@ -2179,6 +2179,15 @@ entries:
     c: Wright draws up a memorandum on British ideas for a test ban.
     n: '[FRUS 1961–63, VII, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v07/d142) (the letter; n.4, not found). Made public: FRUS 1961–63, VII (1995). Names: Wright. Check: the place.'
     tags: [name:wright-michael-robert]
+  - id: cal.1962-02-03.soviet-union-u2
+    when: Feb. 3
+    date: '1962-02-03'
+    place: berlin
+    thread: soviet-union-u2
+    also: [east-germany]
+    c: East Berlin, the Soviet Embassy. A woman calling herself Mrs. Abel, sobbing, asks Donovan about Abel's prison life. Ivan Schischkin, second secretary and, the CIA knows, chief of Soviet espionage in Western Europe, says the Abels, East Germans, came to him over a year ago and Moscow later approved Powers for Abel. He has never heard of Pryor or Makinen, whom Vogel, Mrs. Abel's attorney, had said she was confident would be freed; Donovan says he will go home unless Schischkin discusses them, adding that Kennedy has signed Abel's commutation and Abel could be in East Berlin within forty-eight hours.
+    n: '[[w.beschloss-mayday]], 347–48. To check: Donovan, *Strangers on a Bridge*, 371–417; Wise and Ross, *The U-2 Affair*, 248–57 (cited by [[w.beschloss-mayday]], 347–48, n.). Names: Donovan, Schischkin, Abel, Vogel, Pryor, Makinen, Kennedy, Powers. Check: the date is the meeting proposed; the threat to go home is as told.'
+    tags: [name:donovan-james-b, name:ivan-schischkin, name:abel-rudolf, name:wolfgang-vogel, name:frederick-pryor, name:marvin-makinen, name:kennedy-john-f, name:powers-francis-gary]
   - id: cal.1962-02-04.china-leadership
     when: Feb. 4
     date: '1962-02-04'
@@ -7300,6 +7309,34 @@ entries:
     c: U. Alexis Johnson informs Trimble of the Special Group (Counter-Insurgency), set up Jan. 18, and asks for an assessment of the Communist threat and suggestions.
     n: '[FRUS 1961–63, XXIII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v23/d83) (n.1). Made public: FRUS 1961–63, XXIII (1994). Names: Johnson, Trimble. Check: the place, the capital for a government paper.'
     tags: [name:johnson-u-alexis, name:trimble-william-c, a:polity:kh]
+  - id: cal.1962-02-09.soviet-union-u2
+    when: Feb. 9
+    date: '1962-02-09'
+    place: berlin
+    thread: soviet-union-u2
+    also: [east-germany]
+    c: 'After four days of talks, each evening Donovan reporting from West Berlin to a CIA contact and by cable to the White House, Donovan and Schischkin agree: Powers for Abel, Pryor freed by the East Germans at the same moment elsewhere, Makinen freed with "every expectation" if relations improve, and Abel not publicly tied to the Soviet government.'
+    n: '[[w.beschloss-mayday]], 348. To check: Donovan, *Strangers on a Bridge*, 371–417; Wise and Ross, *The U-2 Affair*, 248–57 (cited by [[w.beschloss-mayday]], 348, n.). Names: Donovan, Schischkin, Powers, Abel, Pryor, Makinen. Check: the book says Thursday, Feb. 9; that day was a Friday. Check: the page gives "Thursday, February 9"; Feb. 9, 1962, was a Friday.'
+    tags: [name:donovan-james-b, name:ivan-schischkin, name:powers-francis-gary, name:abel-rudolf, name:frederick-pryor, name:marvin-makinen, ok:fields-time]
+  - id: cal.1962-02-09.soviet-union-u2-2
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence, white-house]
+    c: Kennedy, concerned about Hoover's obstinacy, asks aides to make sure the FBI Director is "fully informed and in agreement with what is going on."
+    n: '[[w.beschloss-mayday]], 348. To check: John Kennedy''s order on briefing Hoover, Feb. 9, 1962, in the Francis Gary Powers file, FBI declassified documents (cited by [[w.beschloss-mayday]], 348, n.). Names: Kennedy, Hoover.'
+    tags: [name:kennedy-john-f, name:hoover-j-edgar]
+  - id: cal.1962-02-09.white-house
+    when: Feb. 9–10
+    date: '1962-02-09'
+    time: 1962-02-10T04:30Z
+    place: washington
+    thread: white-house
+    also: [press, soviet-union-u2]
+    c: The Kennedys give a White House dinner for the Stephen Smiths, Smith leaving a State Department post. At 11:30 p.m. Kennedy learns from Bradlee of *Newsweek* that it is too late to change the next cover; an hour later he tells Bradlee of Powers and Abel, and Bradlee calls the news in to the *Washington Post*. Bradlee later marvels at a reporter dictating an exclusive from the best of sources to a dance orchestra inside the White House. At 2 a.m. Kennedy learns on an open line from Berlin that the exchange has been made.
+    n: '[[w.beschloss-mayday]], 349. See [[cal.1962-02-10.berlin-and-vienna-2]]. To check: Bradlee, *Conversations with Kennedy*, 49–52, 55–56; Mohr to DeLoach, Feb. 10, 1962, FBI declassified documents (cited by [[w.beschloss-mayday]], 349, n.). Names: Kennedy, Smith, Bradlee, Powers, Abel. Check: the dinner is the evening of Feb. 9, running past midnight. Check: the page has Kennedy learn at 2 a.m. of an exchange made; 8:20 a.m. in Berlin, when it began, was 2:20 a.m. in Washington.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:smith-stephen-e, name:bradlee-benjamin-c, name:powers-francis-gary, name:abel-rudolf, ok:fields-time]
   - id: cal.1962-02-10.berlin-and-vienna
     when: Feb. 10
     date: '1962-02-10'
@@ -7307,19 +7344,22 @@ entries:
     place: berlin
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: Powers exchanged for Abel on the Glienicke Bridge;{1} Pryor freed at Checkpoint Charlie.{3} Donovan negotiated.{4} J. Edgar Hoover is disgusted that Abel is freed.{5}
+    follows:
+      - cal.1962-02-10.soviet-union-u2
+    c: Powers exchanged for Abel on the Glienicke Bridge;{1} Pryor freed at Checkpoint Charlie.{3} Donovan negotiated.{4} At 8:20 a.m., in a chilly mist, Donovan, with a diplomat and Joseph Murphy, meets Schischkin at the center of the bridge; a KGB man identifies Abel, and Murphy identifies Powers. Schischkin tells Powers, shackled, to "come as a friend" next time; on word that Pryor is freed, Kennedy's pardon is countersigned and handed to Abel. Powers had not been told he was traded.{6} J. Edgar Hoover is disgusted that Abel is freed.{5}
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[FRUS 1961–63, V, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v05/d153). [[w.salinger-with-kennedy]], 122 (the exchange of Abel for Powers on the Glienicker Bridge, 8:16 a.m. in Berlin; not Pryor or Donovan); [[w.akten-zur-auswartigen-politik]], no. 66, 350 n.20 (the exchange, as the press reported on Feb. 12); [[w.prezidium-tsk-kpss-1954]], III, 980 n.36 (Powers exchanged for Abel two years on). [[w.beschloss-mayday]], plates after 174. To check: [[w.donovan-strangers-on-a-bridge]]. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Powers, Abel, Pryor, Donovan.'
+    n: '[FRUS 1961–63, V, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v05/d153). [[w.salinger-with-kennedy]], 122 (the exchange of Abel for Powers on the Glienicker Bridge, 8:16 a.m. in Berlin; not Pryor or Donovan); [[w.akten-zur-auswartigen-politik]], no. 66, 350 n.20 (the exchange, as the press reported on Feb. 12); [[w.prezidium-tsk-kpss-1954]], III, 980 n.36 (Powers exchanged for Abel two years on). [[w.beschloss-mayday]], plates after 174; [[w.beschloss-mayday]], 348–49. The order: after [[cal.1962-02-10.soviet-union-u2]], the printed order alone ([[w.beschloss-mayday]], 348). To check: [[w.donovan-strangers-on-a-bridge]]. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Powers, Abel, Pryor, Donovan.'
     src:
-      c: '34314247'
+      c: d7c4dadd
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d153: 1, 3, 4'
         - 'w.salinger-with-kennedy 122: 1'
         - 'w.akten-zur-auswartigen-politik no. 66, 350 n.20: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 980 n.36: ?'
         - 'w.beschloss-mayday plates after 174: 1, 3, 5'
+        - 'w.beschloss-mayday 348–49: 1, 6'
     tags: [name:powers-francis-gary, name:abel-rudolf, name:pryor-frederic-l, name:donovan-james-b]
   - id: cal.1962-02-10.governors-mi
     when: Feb. 10
@@ -7355,10 +7395,16 @@ entries:
     when: Feb. 10
     date: '1962-02-10'
     time: 1962-02-10T08:16Z
+    place: washington
     thread: berlin-and-vienna
     also: [press]
-    c: 3:16 a.m. Salinger's press conference, the White House regulars called in within forty minutes by his office's automatic dialing. He announces the exchange of Abel for Powers, made at 8:16 a.m. in Berlin on the Glienicker Bridge. By Salinger's account.
-    n: '[[w.salinger-with-kennedy]], 122. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Salinger, Abel, Powers.'
+    c: 3:16 a.m. Salinger's press conference, the White House regulars called in within forty minutes by his office's automatic dialing. He announces the exchange of Abel for Powers, made at 8:16 a.m. in Berlin on the Glienicker Bridge. By Salinger's account.{1} By Bradlee's account, Salinger is flustered to find the *Washington Post* has had the story for two hours.{2}
+    n: '[[w.salinger-with-kennedy]], 122; [[w.beschloss-mayday]], 350. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Salinger, Abel, Powers.'
+    src:
+      c: 6ff87e75
+      rows:
+        - 'w.salinger-with-kennedy 122: 1'
+        - 'w.beschloss-mayday 350: 2'
     tags: [name:salinger-pierre, name:abel-rudolf, name:powers-francis-gary, a:place:berlin]
   - id: cal.1962-02-10.vietnam-hanoi
     when: Feb. 10
@@ -7855,6 +7901,42 @@ entries:
     c: Gardiner replaces Linnér as officer in charge of the U.N. Operation in the Congo.
     n: '[FRUS 1961–63, XX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v20/d209) (n.2). Made public: FRUS 1961–63, XX (1994). Names: Gardiner, Linnér. Check: the place.'
     tags: [name:gardiner-robert-k-a, name:linner-sture-c, a:polity:zr]
+  - id: cal.1962-02-10.soviet-union-u2
+    when: Feb. 10
+    date: '1962-02-10'
+    place: berlin
+    thread: soviet-union-u2
+    c: Before the exchange Abel is held in a maximum-security cell in the U.S. compound in West Berlin, Powers in a guarded house in East Berlin. Schischkin tells Powers that if anything goes wrong at the bridge he must return to the East; Powers, by a later account, has silently resolved to run for it even if it means dodging bullets.
+    n: '[[w.beschloss-mayday]], 348. See [[cal.1962-02-10.berlin-and-vienna]]. To check: Donovan, *Strangers on a Bridge*, 418–20; Powers, *Operation Overflight*, 281–84; Bernikow, *Abel*, 247–50 (cited by [[w.beschloss-mayday]], 348, n.). Names: Abel, Powers, Schischkin.'
+    tags: [name:abel-rudolf, name:powers-francis-gary, name:ivan-schischkin]
+  - id: cal.1962-02-10.soviet-union-u2-2
+    when: Feb. 10
+    date: '1962-02-10'
+    place: wiesbaden
+    thread: soviet-union-u2
+    follows:
+      - cal.1962-02-10.berlin-and-vienna
+    c: On the flight from West Berlin a doctor examines Powers and draws blood to establish the Russians have not drugged him. At Wiesbaden Powers, Donovan and Murphy board the Constellation of the Air Force's commanding general in Europe; over steak Donovan tells Powers how the release came, and Powers says, "a couple of weeks ago in my cell, I dreamed one night about a martini."
+    n: '[[w.beschloss-mayday]], 350. The order: after [[cal.1962-02-10.berlin-and-vienna]], the printed order alone ([[w.beschloss-mayday]], 348–50). To check: Powers, *Operation Overflight*, 284–92; Donovan, *Strangers on a Bridge*, 420–23 (cited by [[w.beschloss-mayday]], 350, n.). Names: Powers, Donovan, Murphy.'
+    tags: [name:powers-francis-gary, name:donovan-james-b, name:joseph-murphy]
+  - id: cal.1962-02-10.soviet-union-u2-4
+    when: Feb. 10
+    date: '1962-02-10'
+    thread: soviet-union-u2
+    follows:
+      - cal.1962-02-10.soviet-union-u2-2
+    c: 'On the flight home Donovan concludes that Powers is just the kind of man the CIA would want to sail a shaky espionage glider over Russia: "Powers was a man who, for adequate pay, would do it and as he passed over Minsk, would calmly reach for a salami sandwich."'
+    n: '[[w.beschloss-mayday]], 350. The order: after [[cal.1962-02-10.soviet-union-u2-2]], the printed order alone ([[w.beschloss-mayday]], 350). To check: Donovan, *Strangers on a Bridge*, 421 (cited by [[w.beschloss-mayday]], 350, n.). Names: Donovan, Powers. Check: the date; the remark is from the flight home, Donovan''s later writing.'
+    tags: [name:donovan-james-b, name:powers-francis-gary, ok:fields-place]
+  - id: cal.1962-02-10.soviet-union-u2-3
+    when: Feb. 10
+    date: '1962-02-10'
+    thread: soviet-union-u2
+    follows:
+      - cal.1962-02-10.soviet-union-u2-4
+    c: 'The plane lands secretly in Delaware. Powers is taken to a fourteen-room CIA house on a hundred acres at Oxford, Maryland: breakfast, a CIA psychiatrist, and a reunion with Ida and Oliver Powers. Barbara Powers, three months out of the Atlanta clinic and thirty pounds heavier, bursts into tears; Powers says, "I swore in prison that the first tree I saw after I was released I would name after you."'
+    n: '[[w.beschloss-mayday]], 350. The order: after [[cal.1962-02-10.soviet-union-u2-4]], the printed order alone ([[w.beschloss-mayday]], 350). To check: Powers, *Operation Overflight*, 292–93; Barbara Powers, *Spy Wife*, 136–37 (cited by [[w.beschloss-mayday]], 350, n.). Names: Powers, Ida Powers, Oliver Powers, Barbara Powers.'
+    tags: [name:powers-francis-gary, name:ida-powers, name:oliver-powers, name:barbara-powers, ok:fields-place]
   - id: cal.1962-02-11.vietnam
     when: Feb. 11
     date: '1962-02-11'
@@ -21600,26 +21682,35 @@ entries:
     when: Feb.
     date: 1962-02
     thread: transition-and-staff
-    c: Bissell leaves the CIA. By his account he declined McCone's offer of the new deputy directorship for science and technology, which the Kennedys had approved. Helms deputy director for plans.{1} Bissell's resignation takes effect Feb. 17.{2} Helms succeeds Bissell as deputy director for plans on Feb. 19.{3}
-    n: '[[w.bissell-reflections-of-a-cold]], 202–3; [[w.jackson-allen-welsh-dulles-vol-1]], 78 n.*; [[w.sen-church-alleged-assassination-plots]], 293. See [[cal.1961-11-28.transition-and-staff]]. Names: Bissell, McCone, Helms. Check: the day: Bissell gives "February 1962."'
+    c: Bissell leaves the CIA.{4} By his account he declined McCone's offer of the new deputy directorship for science and technology, which the Kennedys had approved. Helms deputy director for plans.{5} Bissell's resignation takes effect Feb. 17.{2} Helms succeeds Bissell as deputy director for plans on Feb. 19.{3} By his own account Bissell lingers at the Agency to the end of February, mainly to help write a new budget.{6}
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.bissell-reflections-of-a-cold]], 202–3; [[w.jackson-allen-welsh-dulles-vol-1]], 78 n.*; [[w.sen-church-alleged-assassination-plots]], 293; [[w.beschloss-mayday]], 362; [[w.beschloss-mayday]], 470. See [[cal.1961-11-28.transition-and-staff]]. Names: Bissell, McCone, Helms. Check: the day: Bissell gives "February 1962."'
     src:
-      c: 2b87612f
+      c: a9cbf144
       rows:
-        - 'w.bissell-reflections-of-a-cold 202–3: 1'
+        - 'w.bissell-reflections-of-a-cold 202–3: 4, 5'
         - 'w.jackson-allen-welsh-dulles-vol-1 78 n.*: 2'
         - 'w.sen-church-alleged-assassination-plots 293: 3'
-    tags: [name:bissell-richard-m-jr, name:mccone-john-a, name:helms-richard, name:kennedy-john-f, name:kennedy-robert-f]
+        - 'w.beschloss-mayday 362: 4'
+        - 'w.beschloss-mayday 470: 6'
+    tags: [name:bissell-richard-m-jr, name:mccone-john-a, name:helms-richard, name:kennedy-john-f, name:kennedy-robert-f, ok:fields-at]
   - id: cal.1962-02.soviet-union-u2
     when: Feb.
     date: 1962-02
     thread: soviet-union-u2
-    c: 'Powers home, a board of inquiry: Barrett Prettyman, a retired federal judge; John Bross of the CIA; General Harold Bull; Geary its technical adviser. Powers cleared. By Bissell''s account.'
-    n: '[[w.bissell-reflections-of-a-cold]], 129. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Powers. Check: the days.'
+    c: 'Powers home, a board of inquiry: Barrett Prettyman, a retired federal judge;{2} John Bross of the CIA; General Harold Bull; Geary its technical adviser. Powers cleared. By Bissell''s account.{3} McCone, unsure, sets up the board on Houston''s suggestion; it sees a Soviet film of the trial and questions U-2 men, an NSA analyst, a CIA counterintelligence man and Powers, who, nettled by Prettyman, offers to take a lie test.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.bissell-reflections-of-a-cold]], 129; [[w.beschloss-mayday]], 352. See [[cal.1962-02-10.berlin-and-vienna]]. Names: Powers. Check: the days.'
     src:
-      c: f8cc9ed7
+      c: 50c7108f
       rows:
-        - 'w.bissell-reflections-of-a-cold 129: all'
-    tags: [name:powers-francis-gary, a:polity:ussr]
+        - 'w.bissell-reflections-of-a-cold 129: 2, 3'
+        - 'w.beschloss-mayday 352: 2, 4'
+    tags: [name:powers-francis-gary, a:polity:ussr, ok:fields-place]
   - id: cal.1962-02-27.cuba
     when: Feb. 27
     date: '1962-02-27'
@@ -24638,3 +24729,94 @@ entries:
     c: The FBI ends its mail-opening Survey No. 2, judged unsuccessful, in Detroit and San Francisco. San Francisco opened about 85 new cases from it, all resolved without finding any illegal agent.
     n: '[[w.sen-church-final-report-book-iii]], 642, 653. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: W. A. Branigan to W. C. Sullivan, memorandum, Aug. 3, 1962 (cited by [[w.sen-church-final-report-book-iii]], 653 n.446).'
     tags: [a:place:detroit, a:place:san-francisco]
+  - id: cal.1962-02.soviet-union-u2-2
+    when: Feb.
+    date: 1962-02
+    thread: soviet-union-u2
+    c: Rusk, answering reporters' questions, minimizes the diplomatic importance of the exchange.
+    n: '[[w.beschloss-mayday]], 349 n. (New York Herald Tribune, Feb. 1962). To check: *New York Herald Tribune*, Feb. 1962, a clipping in the FBI declassified documents (cited by [[w.beschloss-mayday]], 349, n.). Names: Rusk. Check: the day.'
+    tags: [name:rusk-dean]
+  - id: cal.1962-02.soviet-union-u2-4
+    when: Feb., after the 10th
+    date: 1962-02
+    at: after 1962-02-10
+    place: gettysburg
+    thread: soviet-union-u2
+    c: Reporters find the house; a convoy moves the Powerses to one near Eisenhower's farm at Gettysburg. Kelly Johnson arrives by helicopter in a snowstorm and tells Powers that whatever the investigation finds, a job awaits him at Lockheed, then asks, "What happened to my plane?"
+    n: '[[w.beschloss-mayday]], 350. To check: Johnson interview; Clarence L. Johnson, *Kelly*, 128–29; Powers, *Operation Overflight*, 298 (cited by [[w.beschloss-mayday]], 350, n.). Names: Powers, Johnson. Check: the day.'
+    tags: [name:powers-francis-gary, name:kelly-johnson]
+  - id: cal.1962-02.soviet-union-u2-5
+    when: Feb., after the 10th
+    date: 1962-02
+    at: after 1962-02-10
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'CIA men debrief Powers for eight days; the press learns where, and they move to a safe house near the Agency''s new headquarters at Langley. Powers is dissatisfied with the questions; years later: "the Agency was not really interested in what I had to tell them. Their primary concern was to get the CIA off the hook."'
+    n: '[[w.beschloss-mayday]], 350. To check: Powers, *Operation Overflight*, 297–99, 303–4; Barbara Powers, *Spy Wife*, 136–37; Houston interview (cited by [[w.beschloss-mayday]], 350, n.). Names: Powers. Check: the days.'
+    tags: [name:powers-francis-gary]
+  - id: cal.1962-02.press
+    when: Feb.
+    date: 1962-02
+    thread: press
+    also: [soviet-union-u2]
+    c: 'On Powers''s return the *New York Herald Tribune* asks "A HERO OR A MAN WHO FAILED HIS MISSION?" and *Newsday* says Powers should be denied the $52,500 in back pay: "He was hired to do a job and he flopped."'
+    n: '[[w.beschloss-mayday]], 351. To check: Powers, *Operation Overflight*, 294 (the *Herald Tribune* headline), 299–300 (*Newsday*) (cited by [[w.beschloss-mayday]], 351, n.). Names: Powers. Check: the days.'
+    tags: [name:powers-francis-gary]
+  - id: cal.1962-02.soviet-union-u2-6
+    when: Feb.
+    date: 1962-02
+    thread: soviet-union-u2
+    c: John Wickers of the American Legion tells reporters Powers was "a cowardly American who evidently valued his own skin far more than the welfare of the nation that was paying him so handsomely."
+    n: '[[w.beschloss-mayday]], 351. To check: Powers, *Operation Overflight*, 299–300 (cited by [[w.beschloss-mayday]], 351, n.). Names: Wickers, Powers. Check: the day.'
+    tags: [name:john-wickers, name:powers-francis-gary]
+  - id: cal.1962-02.soviet-union-u2-7
+    when: Feb.
+    date: 1962-02
+    thread: soviet-union-u2
+    c: 'Senator Stephen Young: "I wish that this pilot who was being paid thirty thousand dollars a year had shown only ten percent of the spirit and courage of Nathan Hale."'
+    n: '[[w.beschloss-mayday]], 351. To check: Powers, *Operation Overflight*, 299–300 (cited by [[w.beschloss-mayday]], 351, n.). Names: Young. Check: the day.'
+    tags: [name:young-stephen-m, name:powers-francis-gary]
+  - id: cal.1962-02.soviet-union-u2-8
+    when: Feb., after the debriefing
+    date: 1962-02
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Powers is taken to meet Allen Dulles, packing at the old CIA headquarters in Foggy Bottom, who has been reading the debriefing reports: "We are proud of what you have done."'
+    n: '[[w.beschloss-mayday]], 351–52. To check: Powers, *Operation Overflight*, 307 (cited by [[w.beschloss-mayday]], 351–52, n.). Names: Powers, Dulles. Check: the day.'
+    tags: [name:powers-francis-gary, name:dulles-allen-w, ok:fields-at]
+  - id: cal.1962-02.soviet-union-u2-9
+    when: Feb.
+    date: 1962-02
+    place: washington
+    thread: soviet-union-u2
+    also: [congress]
+    c: Fulbright bids to reopen the Foreign Relations Committee's U-2 hearings; CIA officials, recalling what they considered Fulbright's harsh treatment in 1960, prefer Russell's friendlier Armed Services Committee.
+    n: '[[w.beschloss-mayday]], 353. To check: *New York Times*, Feb. 13, 1962; *Economist*, Mar. 10, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: Fulbright, Russell. Check: the day.'
+    tags: [name:fulbright-j-william, name:russell-richard-b]
+  - id: cal.1962-02.soviet-union-u2-10
+    when: Feb.
+    date: 1962-02
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: 'Kelly Johnson, having simulated the flight and studied *Life*''s Gorky Park pictures, proposes to the Board of Inquiry that an SA-2 downed the U-2 at high altitude: "it blew off the right-hand stabilizer. . . . it wasn''t a direct hit." He speculates that the U-2''s granger box, meant to throw off radar, may have let the Soviets fix the plane.'
+    n: '[[w.beschloss-mayday]], 356. To check: Johnson interview; Clarence L. Johnson, *Kelly*, 128–29; Johnson to James Cunningham, Feb. 21, 1962, Johnson Private Papers (cited by [[w.beschloss-mayday]], 356, n.). Names: Johnson. Check: the day.'
+    tags: [name:kelly-johnson, ok:fields-place]
+  - id: cal.1962-02.soviet-union-u2-11
+    when: Feb.
+    date: 1962-02
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence]
+    c: The National Security Agency protests that communications intelligence shows the U-2 gliding slowly down to 30,000 or 40,000 feet; McCone suspects that Powers flew lower on purpose and defected by parachute. Bross argues against the NSA; Prettyman tells McCone that such hearsay would never enter his court. The secret report argues the NSA material must not undo the showing that Powers's testimony had "no substantial deviations" from most other evidence.
+    n: '[[w.beschloss-mayday]], 356–57. To check: Thomas Powers, *The Man Who Kept the Secrets*, 328; Houston interview; CIA Board of Inquiry to McCone, Feb. 27, 1962, John F. Kennedy Library (cited by [[w.beschloss-mayday]], 356–57, n.). Names: McCone, Powers, Bross, Prettyman.'
+    tags: [name:mccone-john-a, name:powers-francis-gary, name:bross-john-a, name:e-barrett-prettyman]
+  - id: cal.1962-02.soviet-union-u2-12
+    when: Feb., two days after the debriefing began
+    date: 1962-02
+    place: washington
+    thread: soviet-union-u2
+    also: [white-house, press]
+    c: Kennedy tells Bradlee he does not know how high Powers was flying when hit. Bradlee says Time-Life has "sewn up" the memoirs; Kennedy answers that his government would have "a hell of a lot to say" about what Powers wrote for anybody, and no back pay without clearing what Powers said and wrote.
+    n: '[[w.beschloss-mayday]], 360. To check: Bradlee, *Conversations with Kennedy*, 58–59 (cited by [[w.beschloss-mayday]], 360, n.). Names: Kennedy, Bradlee, Powers. Check: the day.'
+    tags: [name:kennedy-john-f, name:bradlee-benjamin-c, name:powers-francis-gary, ok:fields-at]
