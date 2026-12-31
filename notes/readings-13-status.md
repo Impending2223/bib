@@ -5,7 +5,7 @@ The Sino-Soviet split, batch A2 of the Drive reading plan. The works and their o
 - **Dec. 30, 2026, afternoon:** set up. No reader started, nothing read. The Drive answers here, and the copies of works 1 to 3 are fetched. The first reader starts after 5 p.m. Pacific.
 - **Merging is open** (the queue session's word, Dec. 30, evening; `main` at 254994baa, with Lüthi, is in this branch). One merger at a time.
 - **Rules:** `origin/main` at d53a9350f merged on Dec. 30 (C25 and the briefs on naming the part each older source supports; L2 on citing *Cankao xiaoxi* and FBIS; Zubok; the new C10, C16, C27, C31, the reader's brief, S14 and S17). In `tools/readrun/assign.py` leave `hist` off: its line on glosses is older than C16 [89cb], and an assignment has only the brief's fields (S12).
-- **With the merger:** lixiaa, lixiab, lixiac. All of Li and Xia is read; lixiad, lixiae, lixiaf are waiting, to be merged in that order. Safe copies in `notes/readings-13-waiting/`.
+- **Li and Xia:** all read. Chapters 1 to 3 are merged and pushed (184 entries net); lixiad, lixiae, lixiaf are with the merger, in that order. Safe copies in `notes/readings-13-waiting/`.
 - **STOP, Dec. 30, 7:02 p.m. Pacific (the queue session; the weekly budget):** start no new reader, chapter or book until it writes again. This goes before the 5:12 p.m. resume. Finish Li and Xia: merge, one full check, push.
 - **Next, on the word:** work 2, Yang, in three spans: 400-434, 435-458 with the foreword, 459-511.
 - **Yang's cites:** the 38 second-hand cites stay on the 1999 card until the reader has found the passage in the 2008 text. 
