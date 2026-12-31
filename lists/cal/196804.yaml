@@ -1660,38 +1660,17 @@ entries:
     src:
       c: 9dd5467d
       rows:
-        - 'w.branch-at-canaans-edge 753: 1'
-        - 'w.report-of-the-department 19: 1, 2'
+        - 'w.branch-at-canaans-edge 753: 4, 5'
+        - 'w.report-of-the-department 19: 4, 5, 2'
         - 'w.hsca-final-report 417: 3'
+        - 'w.garrow-fbi-and-martin-luther 198: 4, 5, 2, 3'
+        - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 4'
+        - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 4, 3'
     gloss:
       title: Commentary
       text:
         - 'HSCA (1979): Memphis FBI agents swore that no effort was made to monitor King, physically or electronically, after he reached the city on Apr. 3 ([[w.hsca-final-report]], 413).'
     tags: [name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis]
-    conflict:
-      - field: src
-        ours:
-          c: 9dd5467d
-          rows:
-            - 'w.branch-at-canaans-edge 753: 1'
-            - 'w.report-of-the-department 19: 1, 2'
-            - 'w.hsca-final-report 417: 3'
-        theirs:
-          c: 9dd5467d
-          rows:
-            - 'w.branch-at-canaans-edge 753: ?'
-            - 'w.report-of-the-department 19: 4, 5, 2'
-            - 'w.hsca-final-report 417: 3'
-            - 'w.garrow-fbi-and-martin-luther 198: 4, 5, 2, 3'
-            - 'via w.garrow-fbi-and-martin-luther 199 n.33c: 4'
-            - 'via w.garrow-fbi-and-martin-luther 199 n.33d: 4, 3'
-        base:
-          c: 9dd5467d
-          rows:
-            - 'w.branch-at-canaans-edge 753: ?'
-            - 'w.report-of-the-department 19: 1, 2'
-            - 'w.hsca-final-report 417: 3'
-        from: git merge lists/cal/196804.yaml
     time_range:
       - 1968-04-03T18:00Z
       - 1968-04-03T20:15Z
