@@ -1,5 +1,6 @@
 """documents.py: a document cited from its row, by the template of notes/guide/documents.md (first form, later form), and
 what is found in a note; the parts of the register's records read by tools/witnesses/parts.py."""
+import importlib.util
 import os
 import sys
 
@@ -132,7 +133,9 @@ class Names:
     ("Forrestal to Kennedy, February 1, 1963", "memorandum", "1963-02-02", None),
 ])
 def test_parts(what, kind, date, want):
-    import parts
+    spec = importlib.util.spec_from_file_location("witness_parts", os.path.join(ROOT, "tools", "witnesses", "parts.py"))
+    parts = importlib.util.module_from_spec(spec)      # by its path: tools/sittings/ has a parts.py too
+    spec.loader.exec_module(parts)
     x = parts.row(Names(), {"id": "x.1963.a", "what": what, "kind": kind, "date": date})
     assert (D.head(x) if x else None) == want
 
