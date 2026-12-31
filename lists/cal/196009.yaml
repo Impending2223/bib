@@ -22860,41 +22860,14 @@ entries:
     thread: cuba
     also: [soviet-union-un]
     c: Castro comes to New York for the United Nations session, his antics competing with the campaign for headlines; he publicly embraces Khrushchev.
-    n: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407; [[w.leogrande-back-channel-to-cuba]], 37. Names: Castro, Khrushchev.'
+    n: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407; [[w.leogrande-back-channel-to-cuba]], 37. To check: [[w.nixon-six-crises]], 336–37 (cited by [[w.ambrose-nixon-1987]], 570 n.44). Names: Castro, Khrushchev.'
     src:
       c: 1ae223c1
       rows:
         - 'w.ambrose-nixon-1987 570: all'
         - 'w.black-richard-m-nixon 407: all'
-        - 'via w.ambrose-nixon-1987 571 n.46: all'
         - 'w.leogrande-back-channel-to-cuba 37: all'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, a:place:new-york-city]
-    conflict:
-      - field: n
-        ours: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407; [[w.leogrande-back-channel-to-cuba]], 37. Names: Castro, Khrushchev.'
-        theirs: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407. To check: [[w.nixon-six-crises]], 336–37 (cited by [[w.ambrose-nixon-1987]], 570 n.44). Names: Castro, Khrushchev.'
-        base: '[[w.ambrose-nixon-1987]], 570; [[w.black-richard-m-nixon]], 407. Names: Castro, Khrushchev.'
-        from: git merge lists/cal/196009.yaml
-      - field: src
-        ours:
-          c: 1ae223c1
-          rows:
-            - 'w.ambrose-nixon-1987 570: all'
-            - 'w.black-richard-m-nixon 407: all'
-            - 'via w.ambrose-nixon-1987 571 n.46: all'
-            - 'w.leogrande-back-channel-to-cuba 37: all'
-        theirs:
-          c: 1ae223c1
-          rows:
-            - 'w.ambrose-nixon-1987 570: all'
-            - 'w.black-richard-m-nixon 407: all'
-        base:
-          c: 1ae223c1
-          rows:
-            - 'w.ambrose-nixon-1987 570: all'
-            - 'w.black-richard-m-nixon 407: all'
-            - 'via w.ambrose-nixon-1987 571 n.46: all'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-18.elections-1960
     when: Sept. 18
     date: '1960-09-18'
@@ -32842,42 +32815,12 @@ entries:
         - 'w.beschloss-crisis-years 31: 2, 7'
         - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
         - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
+        - 'via x.1962.kraus-the-great-debates: 3, 4'
     gloss:
       title: Commentary
       text:
         - 'Ambrose (1987): not a debate but a press conference, each candidate giving answers already given a hundred times; the two did not differ on how to stop Communist expansion ([[w.ambrose-nixon-1987]], 572).'
     tags: [name:kennedy-john-f, a:place:west-virginia, a:place:new-york-city, a:polity:ussr, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'w.beschloss-crisis-years 31: 2, 7'
-            - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
-        theirs:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
-            - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
-            - 'via x.1962.kraus-the-great-debates: 3, 4'
-        base:
-          c: ae0a0f3e
-          rows:
-            - 'w.ambrose-nixon-1987 572: 3, 4'
-            - 'w.cq-weekly-report Sept. 30, 1960, 1647: 3, 2'
-            - 'w.gellman-campaign-of-the-century 199, 218: 7, 9, 10, 12, 13, 14'
-            - 'w.beschloss-crisis-years 31: 3, 4, 2, 7, 9, 10, 12, 13, 14, 6'
-            - 'via w.gellman-campaign-of-the-century 199 n.24a: 4, 2, 7, 9, 10, 12, 13, 14'
-            - 'via w.gellman-campaign-of-the-century 218 n.6a: 3'
-        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-26.elections-1960-debates-10
     when: Sept. 26
     date: '1960-09-26'
