@@ -924,6 +924,9 @@ entries:
     place: washington
     thread: cuba
     c: 'Bundy to the President on the government''s handling of Cuba in 1963, worked out with Vance, Katzenbach, Carter, Johnson and Martin: Mongoose "at a dead end";{4} final policy with the President and the Executive Committee.{5} By the Church report, he proposes exploring communication with Castro.{2} He also recommends that "we should intensify our investigation of ways and means of communicating with possibly dissident members of the Castro regime, perhaps including even Fidel himself"; Donovan has an invitation to be Castro''s guest at the beach.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[FRUS 1961–63, XI, doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v11/d261); [S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) (communication with Castro). [[w.schlesinger-robert-kennedy-and-his]], 538; [[w.freedman-kennedys-wars]], 227; [[w.freedman-kennedys-wars]], 234; [[w.leogrande-back-channel-to-cuba]], 59; [[w.schoultz-that-infernal-little-cuban]], 209; [[w.schoultz-that-infernal-little-cuban]], 188. NSAM 213: [[cal.1963-01-08.cuba]]. Names: Bundy, Kennedy, Vance, Katzenbach, Johnson, Castro, Donovan.'
     src:
       c: 9234f794
@@ -944,9 +947,6 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
-    cut_from:
-      '4': '1'
-      '5': '1'
   - id: cal.1963-01-04.cuba-2
     when: Jan. 4
     date: '1963-01-04'
@@ -6857,19 +6857,6 @@ entries:
         - 'w.beschloss-crisis-years 576: 5'
         - 'w.luthi-sino-soviet-split 254: 6'
     tags: [polity:us, vis:only:us, name:kennedy-john-f, name:hilsman-roger, a:polity:us, a:polity:ussr, a:polity:prc]
-  - id: cal.1963-01-22.testing-3
-    when: Jan. 22
-    date: '1963-01-22'
-    place: washington
-    thread: cuba
-    part_of: cal.1963-01-22.testing
-    c: 'Kennedy to the NSC on Cuba: "The time will probably come when we have to act again on Cuba"; Cuba might be the response in some future situation, "the same way the Russians have used Berlin."'
-    n: '[[w.freedman-kennedys-wars]], 227. Made public: 1990 ([[w.chang-friends-and-enemies]], 237). See [[cal.1963-01-22.testing]]. Names: Kennedy.'
-    src:
-      c: f59e0042
-      rows:
-        - 'w.freedman-kennedys-wars 227: all'
-    tags: [vis:only:us, name:kennedy-john-f]
   - id: cal.1963-01-22.china-leadership-6
     when: Jan. 22
     date: '1963-01-22'
@@ -6939,10 +6926,18 @@ entries:
   - id: cal.1963-01-22.cuba-2
     when: Jan. 22
     date: '1963-01-22'
+    place: washington
     thread: cuba
-    c: 'Kennedy to the NSC: "The time will probably come when we will have to act again on Cuba."'
-    n: '[[w.schoultz-that-infernal-little-cuban]], 187. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 669 (cited by [[w.schoultz-that-infernal-little-cuban]], 187 n.59). Names: Kennedy.'
-    tags: [name:kennedy-john-f, a:polity:cu]
+    part_of: cal.1963-01-22.testing
+    c: 'Kennedy to the NSC: "The time will probably come when we will have to act again on Cuba";{1} Cuba might be the response in some future situation, "the same way the Russians have used Berlin."{2}'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 187; [[w.freedman-kennedys-wars]], 227. Made public: FRUS 1961–63, XI (1996). See [[cal.1963-01-22.testing]]. To check: FRUS 1961–63, XI, 669 (cited by [[w.schoultz-that-infernal-little-cuban]], 187 n.59). Names: Kennedy.'
+    src:
+      c: ed12bf4b
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 187: 1'
+        - 'w.freedman-kennedys-wars 227: all'
+    tags: [name:kennedy-john-f, a:polity:cu, vis:only:us]
+    aliases: [cal.1963-01-22.testing-3]
   - id: cal.1963-01-23.european-community
     when: Jan. 23
     date: '1963-01-23'
@@ -7716,14 +7711,6 @@ entries:
     c: NSAM 217 on official visits to South Vietnam, which NSAM 284 supersedes in 1964.
     n: '[FRUS 1964–68, I, doc. 40](https://history.state.gov/historicaldocuments/frus1964-68v01/d40). Recounted in the editorial note; printed in FRUS 1961–63, III, 63. Made public: FRUS 1964–68, I (1992). To check: FRUS 1961–63, III, 63 (cited by FRUS 1964–68, I, doc. 40). Check: its terms, not given here.'
     tags: [i:polity:us, a:polity:rvn]
-  - id: cal.1963-01-25.cuba-2
-    when: Jan. 25
-    date: '1963-01-25'
-    place: havana
-    thread: cuba
-    c: 'Donovan spends most of the day with Castro, Vallejo interpreting: Castro agrees to release the imprisoned Americans after a short "rehabilitation"; Donovan tells him his difficulties lie in his dependence on the Soviets, and Castro only grunts; Vallejo, at the airport, broaches restoring diplomatic relations; Castro asks Donovan back for a week.'
-    n: '[FRUS 1961–63, XI, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v11/d275); [[w.freedman-kennedys-wars]], 234 (Castro released the Americans; Donovan on dependence; Vallejo and relations). Made public: FRUS 1961–63, XI (1996). Names: Donovan, Castro, Vallejo.'
-    tags: [name:donovan-james-b, name:castro-fidel, name:rene-vallejo]
   - id: cal.1963-01-25.king
     when: Jan. 25
     date: '1963-01-25'
@@ -7742,9 +7729,16 @@ entries:
     date: '1963-01-25'
     place: havana
     thread: cuba
-    c: Donovan returns for "the most cordial and intimate meeting to date"; Castro has 300 medical students chant "viva Donovan," they agree to free the Americans for four Cubans held in the United States, and René Vallejo raises renewing diplomatic relations. Castro asks Donovan back in March, and says reform in Latin America may come without revolution between now and 1970.
-    n: '[[w.leogrande-back-channel-to-cuba]], 62. Made public: FRUS 1961–63, XI (1996). Check: the day of the talk with Vallejo. To check: FRUS 1961–63, XI, doc. 275 (cited by [[w.leogrande-back-channel-to-cuba]], 62). Names: Donovan, Castro, Vallejo.'
+    c: 'Donovan spends most of the day with Castro, Vallejo interpreting, "the most cordial and intimate meeting to date": Castro agrees to release the imprisoned Americans after a short "rehabilitation."{1} They go for four Cubans held in the United States; Castro has 300 medical students chant "viva Donovan" and says reform in Latin America may come without revolution between now and 1970.{2} Donovan tells him his difficulties lie in his dependence on the Soviets, and Castro only grunts.{3} Vallejo, at the airport, broaches restoring diplomatic relations; Castro asks Donovan back in March for a week.{4}'
+    n: '[FRUS 1961–63, XI, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v11/d275); [[w.leogrande-back-channel-to-cuba]], 62; [[w.freedman-kennedys-wars]], 234 (Castro released the Americans; Donovan on dependence; Vallejo and relations). Made public: FRUS 1961–63, XI (1996). Names: Donovan, Castro, Vallejo.'
+    src:
+      c: 14f6c19c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d275: 1, 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 62: 1, 2, 4'
+        - 'w.freedman-kennedys-wars 234: 1, 3, 4'
     tags: [name:donovan-james-b, name:castro-fidel, name:rene-vallejo, a:polity:us]
+    aliases: [cal.1963-01-25.cuba-2]
   - id: cal.1963-01-26.testing
     when: Jan. 26
     date: '1963-01-26'

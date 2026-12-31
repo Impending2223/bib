@@ -3004,9 +3004,16 @@ entries:
     date: '1963-04-11'
     place: washington
     thread: cuba
-    c: 'The Special Group on Cuba: agent infiltration approved; sabotage put to a searching review; McCone very skeptical of sabotage until a policy on the Soviet troops and Castro is set, Cuban agents ineffective and sure to talk if caught; no sabotage to disturb Donovan''s talks.'
-    n: '[FRUS 1961–63, XI, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v11/d311); [[w.freedman-kennedys-wars]], 232 (McCone on Cuban agents). Made public: FRUS 1961–63, XI (1996). Names: McCone, Donovan, Castro.'
-    tags: [name:mccone-john-a, name:donovan-james-b, name:castro-fidel]
+    c: 'The Special Group on Cuba: agent infiltration approved; sabotage put to a searching review.{1} McCone voices "great skepticism about the desirability of proceeding with sabotage operations" until a policy on the Soviet troops and Castro is set.{2} Cuban agents are ineffective and sure to talk if caught; no sabotage to disturb Donovan''s talks.{3}'
+    n: '[FRUS 1961–63, XI, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v11/d311); [[w.freedman-kennedys-wars]], 232 (McCone on Cuban agents); [[w.schoultz-that-infernal-little-cuban]], 189. Made public: FRUS 1961–63, XI (1996). Names: McCone, Donovan, Castro.'
+    src:
+      c: 355d3a04
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d311: all'
+        - 'w.schoultz-that-infernal-little-cuban 189: 2'
+        - 'w.freedman-kennedys-wars 232: 3'
+    tags: [name:mccone-john-a, name:donovan-james-b, name:castro-fidel, a:polity:cu]
+    aliases: [cal.1963-04-11.cuba-3]
   - id: cal.1963-04-11.taiwan
     when: Apr. 11
     date: '1963-04-11'
@@ -3032,13 +3039,6 @@ entries:
         - 'w.leogrande-back-channel-to-cuba 70–71: 2, 3'
         - 'w.schoultz-that-infernal-little-cuban 209: 2'
     tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel]
-  - id: cal.1963-04-11.cuba-3
-    when: Apr. 11
-    date: '1963-04-11'
-    thread: cuba
-    c: In the Special Group McCone voices "great skepticism about the desirability of proceeding with sabotage operations."
-    n: '[[w.schoultz-that-infernal-little-cuban]], 189. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 758 (cited by [[w.schoultz-that-infernal-little-cuban]], 189 n.66). Names: McCone.'
-    tags: [name:mccone-john-a, a:polity:cu]
   - id: cal.1963-04-12.alabama
     when: Apr. 12
     date: '1963-04-12'
@@ -6104,6 +6104,9 @@ entries:
     time: 1963-04-22T05:45Z
     thread: cuba
     c: 'Lisa Howard interviews Castro, 12:45 to 5:30 a.m., about ten hours in all.{4} Castro seems to seek a rapprochement, aware, it appears to Howard, of economic chaos that the October blockade worsened: Kennedy must move first;{6} perhaps he, Kennedy and Khrushchev should discuss a return to the revolution''s aims; steps already under way, the curb on exile raids one. He asks what kind of man Kennedy and Robert Kennedy are and what weight Stevenson has, calls Donovan good, and nods at Howard''s saying the Soviets will discard him.{5} Donovan got her the interview, telling Castro of a beautiful blonde reporter.{2} Castro ignores her for several weeks first.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: 'Memorandum from Helms to McCone, May 1, [FRUS 1961–63, X–XII, microfiche supplement, doc. 671](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d671) (paragraphs 1–3, 9; the date of her return to Miami and her affiliation not declassified); memorandum from Cottrell to Martin, May 2, [FRUS 1961–63, X–XII, microfiche supplement, doc. 672](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d672). [[w.beschloss-crisis-years]], 638; [[w.freedman-kennedys-wars]], 235; [[w.leogrande-back-channel-to-cuba]], 68; [[w.schoultz-that-infernal-little-cuban]], 210. Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Howard, Castro, Kennedy, Khrushchev, Robert Kennedy, Stevenson, Donovan. Check: the place.'
     src:
       c: 361554a2
@@ -6116,9 +6119,6 @@ entries:
         - 'w.freedman-kennedys-wars 235: 6'
     tags: [name:howard-lisa, name:castro-fidel, name:kennedy-john-f, name:khrushchev-nikita-s, name:kennedy-robert-f, name:stevenson-adlai-e, name:donovan-james-b]
     time_zone: America/Havana
-    cut_from:
-      '4': '1'
-      '5': '1'
   - id: cal.1963-04-22.cuba-3
     when: Apr. 22
     date: '1963-04-22'
@@ -8334,6 +8334,9 @@ entries:
     thread: cuba
     also: [soviet-union, missile-crisis]
     c: Castro leaves Havana on an unannounced nonstop flight to Murmansk;{5} his itinerary a state secret.{3} More than a month in the Soviet Union.{4} The official visit runs from Apr. 27 to May 24, unofficially to June 3; besides Moscow he sees Leningrad, Kiev, Tashkent, Samarkand, Volgograd, Sverdlovsk, Irkutsk, Bratsk, Tbilisi and Murmansk, rests near Moscow in early May and on the Black Sea at the end of May, and visits strategic military installations. Khrushchev fetes him and talks of the missiles. Khrushchev's slip and the crowds too.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.fursenko-one-hell-of-a]], 330; [[w.prezidium-tsk-kpss-1954]], I, 1137 n.1, 1138 nn.6, 11; [[w.zubok-failed-empire]], 183; [[w.freedman-kennedys-wars]], 236; [[w.schoultz-that-infernal-little-cuban]], 185. To check: American Embassy Moscow, WEEKA no. 18, May 3, 1963, RG 59, POL 2-1, National Archives (cited by [[w.fursenko-one-hell-of-a]], 330 n.51); Andrei Konchalovsky, *Nizkiye istiny* (Low Truths) (1998) (cited by [[w.zubok-failed-empire]], 183 n.84). See [[cal.1963-05-05.cuba]]. Names: Castro, Khrushchev, Kennedy, Stalin, Lenin.'
     src:
       c: d209ec4d
@@ -8345,9 +8348,6 @@ entries:
         - 'w.schoultz-that-infernal-little-cuban 185: 4'
         - 'w.freedman-kennedys-wars 236: 5'
     tags: [name:castro-fidel, a:place:havana, a:place:murmansk, a:polity:ussr, a:place:moscow, a:place:leningrad, a:place:kiev, a:place:tashkent, a:place:volgograd, a:place:sverdlovsk, a:place:irkutsk, a:place:tbilisi, a:place:black-sea, name:khrushchev-nikita-s]
-    cut_from:
-      '3': '1'
-      '4': '1'
   - id: cal.1963-04-26.cuba-3
     when: Apr. 26
     date: '1963-04-26'

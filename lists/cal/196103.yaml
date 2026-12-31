@@ -9413,6 +9413,9 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     c: 'The Joint Chiefs to McNamara, JCSM-146-61, with their team''s report on the force, from its visit of Feb. 24–27: initial success likely;{1} ultimate success on the assault''s setting off action across Cuba.{4} The team: the odds 85 to 15 against surprise;{5} without it one Castro aircraft with .50-caliber guns could sink the force.{3} They recommend a decision to proceed at the earliest practicable date.{6}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[FRUS 1961–63, X, doc. 56](https://history.state.gov/historicaldocuments/frus1961-63v10/d56). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 54–55; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 178 (the team''s visit; surprise at 15 percent; the Chiefs'' memorandum of Mar. 10); [[w.poole-joint-chiefs-of-staff]], 111 (the evaluations found generally valid); [[w.freedman-kennedys-wars]], 135; [[w.schoultz-that-infernal-little-cuban]], 151–52; [[w.schoultz-that-infernal-little-cuban]], 162; [[w.schoultz-that-infernal-little-cuban]], 151. Check: Freedman gives 84 percent against surprise (135), citing McClintock. To check: the third meeting of the Green Study Group, Apr. 25, 1961, [[w.operation-zapata]], 134 (cited by [[w.jones-bay-of-pigs]], 54 n.24). See [[cal.1961-02-03.cuba]]. Names: McNamara, Castro.'
     src:
       c: d8b8ccc3
@@ -9434,9 +9437,6 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
-    cut_from:
-      '4': '2'
-      '5': '2'
   - id: cal.1961-03-10.laos
     when: Mar. 10
     date: '1961-03-10'
@@ -10496,6 +10496,9 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     c: The White House, 10:05 a.m.{1} The CIA presents the Trinidad plan.{2} Kennedy willing to go ahead, not with a plan so "spectacular";{11} he wants one where American help is less obvious.{12} By the CIA's internal history, Kennedy vetoes Trinidad, the site the JCS prefer, on the State Department's recommendation.{8}
+    cut_from:
+      '11': '3'
+      '12': '3'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1961–63, X, docs. [58](https://history.state.gov/historicaldocuments/frus1961-63v10/d58) (the CIA''s paper), [59](https://history.state.gov/historicaldocuments/frus1961-63v10/d59) (Gray''s notes), [60](https://history.state.gov/historicaldocuments/frus1961-63v10/d60) (NSAM 31); [231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 24. [[w.reeves-president-kennedy]], 70–72 (the meeting; Trinidad; "too spectacular"; NSAM 31); [[w.jones-bay-of-pigs]], 55 (Bissell''s case; "too much like a military operation"); [[w.bissell-reflections-of-a-cold]], 168–69 (the plans; "too noisy"); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 179 (Bissell''s refinement of Mar. 11: a diversionary landing by 160 men); [[w.jones-bay-of-pigs]], 55; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 179; [[w.jackson-allen-welsh-dulles-as]], 121; [[w.beschloss-crisis-years]], 106; [[w.freedman-kennedys-wars]], 133; [[w.freedman-kennedys-wars]], 134; [[w.schoultz-that-infernal-little-cuban]], 154. [[w.fursenko-one-hell-of-a]], 85 (Kennedy''s conditions, a landing at night, an airfield in the area seized). Made public: FRUS 1961–63, X (1997). [[w.schlesinger-thousand-days-1965]], 240–43. See [[cal.1961-02-03.cuba]]. Names: Kennedy.'
     src:
       c: 72bb08f7
@@ -10521,9 +10524,6 @@ entries:
         - 'w.freedman-kennedys-wars 133: 2'
         - 'w.freedman-kennedys-wars 134: 11, 12'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge, a:polity:cu, a:polity:us, a:polity:gt]
-    cut_from:
-      '11': '3'
-      '12': '3'
   - id: cal.1961-03-11.cuba-bay-of-pigs-6
     when: Mar. 11
     date: '1961-03-11'
@@ -14591,14 +14591,6 @@ entries:
     c: The great revolt of the Bakongo in northern Angola breaks out.
     n: '[[w.ddf-1962]], II, no. 102, 287 n.3. Made public: [[w.ddf-1962]] (1999).'
     tags: [a:place:angola]
-  - id: cal.1961-03-15.cuba-bay-of-pigs-8
-    when: Mar. 15
-    date: '1961-03-15'
-    place: washington
-    thread: cuba-bay-of-pigs
-    c: 'Bundy to Kennedy, before the meeting on the revised plan: the CIA has "done a remarkable job of reframing the landing plan so as to make it unspectacular and quiet, and plausibly Cuban in its essentials"; the air battle is the one major problem left. "I have been a skeptic about Bissell''s operation, but now I think we are on the edge of a good answer."'
-    n: '[FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v10/d64). [[w.freedman-kennedys-wars]], 136. Made public: FRUS 1961–63, X (1997). See [[cal.1961-03-15.cuba]]. Names: Bundy, Bissell.'
-    tags: [name:bundy-mcgeorge, name:bissell-richard-m-jr]
   - id: cal.1961-03-15.laos-4
     when: Mar. 15
     date: '1961-03-15'
@@ -14643,9 +14635,16 @@ entries:
     date: '1961-03-15'
     place: washington
     thread: cuba-bay-of-pigs
-    c: 'Bundy to Kennedy: the CIA has done "a remarkable job of reframing the landing plan" to make it unspectacular, quiet and plausibly Cuban; the air battle the one major problem. A skeptic about Bissell''s operation, he now thinks them on the edge of a good answer, Bissell and Hawkins having met State''s proper criticisms.'
-    n: 'Memorandum from Bundy to Kennedy, [FRUS 1961–63, X, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v10/d64). Made public: FRUS 1961–63, X (1997). [[w.schoultz-that-infernal-little-cuban]], 154–55. Names: Bundy, Bissell, Hawkins, Kennedy.'
+    c: 'Bundy to Kennedy, before the meeting on the revised plan: the CIA has "done a remarkable job of reframing the landing plan so as to make it unspectacular and quiet, and plausibly Cuban in its essentials"; the air battle is the one major problem left.{1} "I have been a skeptic about Bissell''s operation, but now I think we are on the edge of a good answer," Bissell and Hawkins having met State''s proper criticisms.{2}'
+    n: 'Memorandum from Bundy to Kennedy, [FRUS 1961–63, X, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v10/d64). [[w.schoultz-that-infernal-little-cuban]], 154–55; [[w.freedman-kennedys-wars]], 136. Made public: FRUS 1961–63, X (1997). See [[cal.1961-03-15.cuba]]. Names: Bundy, Bissell, Hawkins, Kennedy.'
+    src:
+      c: 95fc0832
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d64: all'
+        - 'w.schoultz-that-infernal-little-cuban 154–55: all'
+        - 'w.freedman-kennedys-wars 136: all'
     tags: [name:bundy-mcgeorge, name:bissell-richard-m-jr, name:hawkins-jack, name:kennedy-john-f, a:polity:cu]
+    aliases: [cal.1961-03-15.cuba-bay-of-pigs-8]
   - id: cal.1961-03-16.middle-east
     when: Mar. 16
     date: '1961-03-16'
