@@ -3238,7 +3238,6 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 658: all'
         - 'via w.ambrose-nixon-1987 658 n.29: A'
-        - 'via w.ambrose-nixon-1987 659 n.30: B'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:welch-robert]
   - id: cal.1962-03-05.elections-1962-3
     when: Mar. 5
@@ -3252,6 +3251,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 659: all'
         - 'via w.ambrose-nixon-1987 659 n.30: A'
+        - 'via x.1962-05-07.nixon-to-hagerty: B'
     tags: [name:hillings-patrick-j, name:nixon-richard-m, name:brown-edmund-g]
   - id: cal.1962-03-05.africa-algeria-morocco-2
     when: Mar. 5
@@ -11105,9 +11105,9 @@ entries:
         - 'w.pfeiffer-official-history-of-the III, 273–74, and 274 n.31: 1'
         - 'w.ambrose-nixon-1987 640–42: 3'
         - 'w.ambrose-nixon-1987 641: 4'
-        - 'w.gellman-president-and-the-apprentice 558: ?'
-        - 'w.farrell-richard-nixon 303: ?'
-        - 'w.black-richard-m-nixon 432: ?'
+        - 'w.gellman-president-and-the-apprentice 558: 3'
+        - 'w.farrell-richard-nixon 303: 1'
+        - 'w.black-richard-m-nixon 432: 1'
         - 'via w.ambrose-nixon-1987 641 n.66: 4'
         - 'via w.ambrose-nixon-1987 641 n.65: 3'
         - 'via x.1962-03-20.salinger-statement-mar-20-1962: 1'
@@ -11441,8 +11441,7 @@ entries:
       c: 94a6ffa2
       rows:
         - 'w.pfeiffer-official-history-of-the III, 273–74: all'
-        - 'w.ambrose-nixon-1987 642: ?'
-        - 'via w.ambrose-nixon-1987 643 n.68: B'
+        - 'w.ambrose-nixon-1987 642: E'
     tags: [name:dulles-allen-w, name:mccone-john-a, name:nixon-richard-m, name:kennedy-john-f, a:polity:cu]
   - id: cal.1962-03-20.congress
     when: Mar. 20
@@ -11467,6 +11466,7 @@ entries:
         - 'w.ambrose-nixon-1987 641: all'
         - 'via w.ambrose-nixon-1987 641 n.66: C, D, E'
         - 'w.beschloss-crisis-years 29: all'
+        - 'via x.1962-03-20.nixon-eisenhower-telephone: A, B'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:robert-j-donovan, name:dulles-allen-w, name:mccone-john-a, name:luce-henry-r, name:kennedy-john-f, ok:fields-place, a:polity:cu]
   - id: cal.1962-03-20.africa-algeria-morocco
     when: Mar. 20
@@ -16819,6 +16819,7 @@ entries:
         - 'w.cq-weekly-report Nov. 15, 1963, 1936: 2, 3'
         - 'w.rarick-california-rising 234–35: 1, 2, 3, 4'
         - 'w.black-richard-m-nixon 434: 5'
+        - 'via x.1962-03-01.statement-nixon-cra-mar-1-1962: 4'
     tags: [name:nixon-richard-m, name:kuchel-thomas-h, name:welch-robert, state:ca, a:place:california, name:hoover-j-edgar, name:eisenhower-dwight-d, name:chotiner-murray-m]
   - id: cal.1962-03.king
     when: Mar., after the 6th
@@ -18620,3 +18621,15 @@ entries:
     c: The first groups of refugees leave Xinjiang for Kazakhstan.
     n: '[[w.luthi-sino-soviet-split]], 215. Made public: [[w.luthi-sino-soviet-split]], 215 (2008). To check: [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], II, 247 (cited by [[w.luthi-sino-soviet-split]], 215 n.173). Check: the day.'
     tags: [ok:fields-place, a:place:xinjiang, a:place:kazakhstan]
+  - id: cal.1962.elections-1962-6
+    when: By Mar.
+    date: 1962-03
+    thread: elections-1962
+    also: [conservative-movement, republican-party]
+    c: The John Birch Society is at the peak of its strength in California, Congressmen John Rousselot and Edgar Hiestand and many Republican legislators members; its targets are John Foster Dulles, Eisenhower and Chief Justice Warren, the State plastered with billboards saying "IMPEACH EARL WARREN!" Nixon defends Dulles and Eisenhower, says nothing of Warren, and is pressed by reporters to take a stand on the Society. He has friends in Rousselot and Hiestand, many supporters in the Society, and agrees with it on a number of issues.
+    n: '[[w.ambrose-nixon-1987]], 657. Names: Dulles, Rousselot, Hiestand, Eisenhower, Warren, Nixon. Check: the days.'
+    src:
+      c: 1e8cb384
+      rows:
+        - 'w.ambrose-nixon-1987 657: all'
+    tags: [name:rousselot-john-h, name:hiestand-edgar-w, name:eisenhower-dwight-d, name:warren-earl, name:nixon-richard-m, state:ca, ok:fields-place, name:dulles-john-foster, a:place:california]
