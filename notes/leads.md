@@ -8562,3 +8562,12 @@ Points to settle:
 - The documents the notes of pp. 246-301 name are unread: rows in the witnesses.
 - FRUS 1964-68, II, 353: the Bundy draft paper the book dates Feb. 23, 1963 (p. 308 n. 38), apparently a misprint.
 - The note of Apr. 2 on the ambassadors' talk at the Soviet embassy (p. 319 n. 118) is printed with the year 1964.
+
+## Beschloss, Mayday, pp. 1-296 (Dec. 31, 2026; notes/book-checks/maydaya-sonnet.md, maydayb-sonnet.md, maydayc-sonnet.md)
+
+- `cal.1960-06-07.intelligence` and `cal.1960-06-11.soviet-union-u2-2` rest on notes; the Economist's text page (about 157) is inferred from note order: check the page.
+- A May 1960 letter of Eisenhower to Macmillan and de Gaulle on detente (page not fixed) and Eisenhower to Macmillan on the test ban, Mar. 18, 1960 (p. 7 notes).
+- The test-ban, "splendid exit" and 1960-campaign entries of pp. 6-7 are dated by the book's context only.
+- French intelligence's use of U-2 photographs (p. 276): no date; look in the Pedlow history.
+- The Barbara Powers quotation stands in `cal.1960-08.soviet-union-u2-3`; the plate caption's words are also expected from pp. 297-406 (`cal.1960-08.soviet-union-u2-6`): combine if one.
+- Short titles in witness rows not expanded ("DFR", "Trial"): see the bibliography, PDF p. 496 on. No source is named for the Soviet media of May 16 (p. 291) or the Garde Républicaine salute (p. 276).
