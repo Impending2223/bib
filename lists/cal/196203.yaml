@@ -4911,8 +4911,13 @@ entries:
     also: [white-house]
     follows:
       - cal.1962-02-23.laos-2
-    c: The White House message is delivered to Phoumi.
-    n: '[FRUS 1961–63, XXIV, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v24/d298) (n.0). To check: FRUS 1961–63, XXIV, doc. 304 (cited by FRUS 1961–63, XXIV, doc. 298 n.0). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1962-02-23.laos-2]], [FRUS 1961–63, XXIV, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v24/d298) (n.0). Names: Phoumi, Kennedy. Check: the place.'
+    c: The White House message is delivered to Phoumi.{1}
+    n: '[FRUS 1961–63, XXIV, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v24/d298) (n.0). [[w.freedman-kennedys-wars]], 346. To check: FRUS 1961–63, XXIV, doc. 304 (cited by FRUS 1961–63, XXIV, doc. 298 n.0). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1962-02-23.laos-2]], [FRUS 1961–63, XXIV, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v24/d298) (n.0). Names: Phoumi, Kennedy. Check: the place.'
+    src:
+      c: 99f3206f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d298: 1'
+        - 'w.freedman-kennedys-wars 346: 1'
     tags: [name:phoumi-nosavan, name:kennedy-john-f]
   - id: cal.1962-03-06.soviet-union-space-cooperation
     when: Mar. 6
@@ -5477,6 +5482,15 @@ entries:
       - 1962-03-06T17:00Z
     time_band: morning
     time_zone: America/New_York
+  - id: cal.1962-03-06.taiwan-5
+    when: Mar. 6
+    date: '1962-03-06'
+    place: washington
+    thread: taiwan
+    also: [china]
+    c: 'Bundy to Cline at Taipei: tell the Chinese, indicating without saying so that this is the highest authorities'' view, that any use of force is "a matter of joint agreement" under the 1954 exchange of notes; intelligence casts grave doubt on the proposals'' timing; Harriman will speak for the President.'
+    n: '[FRUS 1961–63, XXII, doc. 89](https://history.state.gov/historicaldocuments/frus1961-63v22/d89); [[w.freedman-kennedys-wars]], 252 (the Bundy–Cline channel). Made public: FRUS 1961–63, XXII (1996). Names: Bundy, Cline, Harriman, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:cline-ray-s, name:harriman-w-averell, name:kennedy-john-f]
   - id: cal.1962-03-07.opinion-5
     when: Mar. 7
     date: '1962-03-07'
@@ -7467,6 +7481,34 @@ entries:
         - 'via x.1962-03-09.kennedy-to-rusk-gromyko-talks: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d169: 3'
     tags: [name:kennedy-john-f, name:rusk-dean, name:gromyko-andrei, a:place:geneva, a:place:bonn, a:place:west-berlin, a:polity:de]
+    conflict:
+      - field: n
+        ours: 'Memorandum from President Kennedy to Secretary of State Rusk, [FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v15/d1). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 (the approval for Rusk''s talks). [FRUS 1961–63, V, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v05/d169) (editorial note). See [[cal.1962-03-06.berlin-and-vienna]]. Names: Kennedy, Rusk, Gromyko.'
+        theirs: 'Memorandum from President Kennedy to Secretary of State Rusk, [FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v15/d1) (Mar. 9, 1962). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 (the approval for Rusk''s talks); [[w.freedman-kennedys-wars]], 114. See [[cal.1962-03-06.berlin-and-vienna]]. Names: Kennedy, Rusk, Gromyko.'
+        base: 'Memorandum from President Kennedy to Secretary of State Rusk, [FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v15/d1) (Mar. 9, 1962). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 (the approval for Rusk''s talks). See [[cal.1962-03-06.berlin-and-vienna]]. Names: Kennedy, Rusk, Gromyko.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 2eb5c2af
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d1: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
+            - 'via x.1962-03-09.kennedy-to-rusk-gromyko-talks: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d169: 3'
+        theirs:
+          c: e18d9ebb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d1: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
+            - 'via x.1962-03-09.kennedy-to-rusk-gromyko-talks: 1, 2'
+            - 'w.freedman-kennedys-wars 114: 1, 2'
+        base:
+          c: e18d9ebb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d1: 1, 2'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
+            - 'via x.1962-03-09.kennedy-to-rusk-gromyko-talks: 1, 2'
+        from: git merge lists/cal/196203.yaml
     time_range:
       - 1962-03-09T14:00Z
       - 1962-03-09T22:00Z
@@ -8004,6 +8046,14 @@ entries:
     c: Ambassador Martin presents credentials at Santo Domingo.
     n: '[FRUS 1961–63, XII, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v12/d339) (n.1). Made public: FRUS 1961–63, XII (1996). Names: Martin.'
     tags: [name:martin-john-bartlow, a:place:santo-domingo]
+  - id: cal.1962-03-09.taiwan-3
+    when: Mar. 9
+    date: '1962-03-09'
+    place: washington
+    thread: taiwan
+    c: 'A draft of Kennedy''s instructions to Harriman for Chiang, approved by the President: use of force by joint agreement; intelligence and planning to be studied; "the Cuban misadventure" as proof of the danger of bad intelligence; 200-man drops with U.S. air support a major shift needing compelling evidence; smaller actions preferred.'
+    n: '[FRUS 1961–63, XXII, doc. 90](https://history.state.gov/historicaldocuments/frus1961-63v22/d90); [[w.freedman-kennedys-wars]], 252 (the Cuban misadventure, and the downfall wished). The draft was not sent through State Department channels and bears no transmission time. Made public: FRUS 1961–63, XXII (1996). Names: Kennedy, Harriman, Chiang Kai-shek.'
+    tags: [name:kennedy-john-f, name:harriman-w-averell, name:chiang-kai-shek]
   - id: cal.1962-03-09.testing-3
     when: Mar. 9
     date: '1962-03-09'
@@ -8708,6 +8758,34 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d169: 3'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place, a:place:west-berlin, a:polity:ddr, a:place:berlin]
     aliases: [cal.1962-03-10.soviet-union]
+    conflict:
+      - field: n
+        ours: 'Letter from Nikita Khrushchev to John F. Kennedy (Mar. 10, 1962), [FRUS 1961–63, XV, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v15/d3). Letter from Nikita Khrushchev to John F. Kennedy (Mar. 10, 1962), [FRUS 1961–63, VI, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v06/d42). [FRUS 1961–63, V, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v05/d169) (editorial note). [[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13. [[w.akten-zur-auswartigen-politik]], no. 264, 1171 and n.32. [[w.beschloss-crisis-years]], 366. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 12–13 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13). Names: Khrushchev, Kennedy.'
+        theirs: '[[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13. [[w.akten-zur-auswartigen-politik]], no. 264, 1171 and n.32. [[w.beschloss-crisis-years]], 366; [[w.freedman-kennedys-wars]], 115. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 12–13 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13). Names: Khrushchev, Kennedy.'
+        base: '[[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13. [[w.akten-zur-auswartigen-politik]], no. 264, 1171 and n.32. [[w.beschloss-crisis-years]], 366. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 12–13 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 669 n.13). Names: Khrushchev, Kennedy.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: dfbbf846
+          rows:
+            - 'w.akten-zur-auswartigen-politik no. 140, 669 n.13: 1'
+            - 'w.akten-zur-auswartigen-politik no. 264, 1171 and n.32: 1'
+            - 'w.beschloss-crisis-years 366: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d169: 3'
+        theirs:
+          c: 73fc4747
+          rows:
+            - 'w.akten-zur-auswartigen-politik no. 140, 669 n.13: 1'
+            - 'w.akten-zur-auswartigen-politik no. 264, 1171 and n.32: 1'
+            - 'w.beschloss-crisis-years 366: 2'
+            - 'w.freedman-kennedys-wars 115: 1'
+        base:
+          c: 73fc4747
+          rows:
+            - 'w.akten-zur-auswartigen-politik no. 140, 669 n.13: 1'
+            - 'w.akten-zur-auswartigen-politik no. 264, 1171 and n.32: 1'
+            - 'w.beschloss-crisis-years 366: 2'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-10.west-germany
     when: Mar. 10
     date: '1962-03-10'
@@ -8784,6 +8862,14 @@ entries:
     c: 'Of Bundy''s wide role Kennedy jokes: "I only hope he leaves a few residual functions to me."'
     n: '[[w.beschloss-crisis-years]], 249. To check: *Saturday Evening Post*, Mar. 10, 1962 (cited by [[w.beschloss-crisis-years]], 249). Names: Kennedy, Bundy. Check: the day of the remark.'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge]
+  - id: cal.1962-03-10.berlin-and-vienna-14
+    when: Mar. 10
+    date: '1962-03-10'
+    thread: berlin-and-vienna
+    part_of: cal.1962-03-10.berlin-and-vienna-3
+    c: In the letter Khrushchev calls West Berlin a "NATO beachhead and military base against us inside the GDR", finds the paper Thompson gave Gromyko on Mar. 6 too vague, and says that "one way or another we will sign a German peace treaty."
+    n: '[[w.freedman-kennedys-wars]], 115. Made public: [[w.freedman-kennedys-wars]] (2000). See [[cal.1962-03-10.berlin-and-vienna-3]]. Names: Khrushchev, Thompson, Gromyko.'
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:gromyko-andrei, ok:fields-place]
   - id: cal.1962-03-10.west-new-guinea
     when: Mar. 10
     date: '1962-03-10'
@@ -10131,6 +10217,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d169: 2'
     tags: [name:rusk-dean, name:gromyko-andrei, a:place:geneva, a:place:berlin]
     aliases: [cal.1962-03-12.berlin-and-vienna-2]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, V, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v05/d169) (editorial note). [[w.ddf-1962]], I, no. 113, 370 n.3; [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk.'
+        theirs: '[[w.ddf-1962]], I, no. 113, 370 n.3; [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16. [[w.ddf-1962]], II, no. 194, 521 n.2. [[w.freedman-kennedys-wars]], 115. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk.'
+        base: '[[w.ddf-1962]], I, no. 113, 370 n.3; [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk.'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-12.west-germany-5
     when: By Mar. 12
     date: '1962-03-12'
@@ -14200,6 +14292,46 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d113: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d117: 1'
     tags: [name:ngo-dinh-diem]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 139
+            - '1'
+          -
+            - 534
+            - '2'
+        theirs:
+          -
+            - 139
+            - '1'
+        base: null
+        from: git merge lists/cal/196203.yaml
+      - field: n
+        ours: 'Decree No. 1/QP by Ngô Đình Diệm, Special Instructions on the plan to restore security in the Third Tactical Zone (Mar. 16, 1962), [FRUS 1961–63, II, doc. 113](https://history.state.gov/historicaldocuments/frus1961-63v02/d113) (from Department of State, Central Files, 751K.5/4-1662). [[w.schulimson-joint-chiefs-of-staff]], 190; [[w.guan-vietnamese-communists-relations-with]], 216 ("mid-March," formally adopted); [[w.foreign-relations-of-the]], [FRUS 1961–63, II, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v02/d117) (Diệm''s signature of the Delta Planning decree). Names: Diệm.'
+        theirs: '[[w.schulimson-joint-chiefs-of-staff]], 190; [[w.guan-vietnamese-communists-relations-with]], 216 ("mid-March," formally adopted); [[w.freedman-kennedys-wars]], 337. Names: Diệm.'
+        base: '[[w.schulimson-joint-chiefs-of-staff]], 190; [[w.guan-vietnamese-communists-relations-with]], 216 ("mid-March," formally adopted). Names: Diệm.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 21fe7ff8
+          rows:
+            - 'w.schulimson-joint-chiefs-of-staff 190: 1'
+            - 'w.guan-vietnamese-communists-relations-with 216: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d113: 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d117: 1'
+        theirs:
+          c: 092a8174
+          rows:
+            - 'w.schulimson-joint-chiefs-of-staff 190: 1'
+            - 'w.guan-vietnamese-communists-relations-with 216: ?'
+            - 'w.freedman-kennedys-wars 337: 1'
+        base:
+          c: 092a8174
+          rows:
+            - 'w.schulimson-joint-chiefs-of-staff 190: all'
+            - 'w.guan-vietnamese-communists-relations-with 216: ?'
+        from: git merge lists/cal/196203.yaml
     time_range:
       - 1962-03-16T01:00Z
       - 1962-03-16T09:00Z
@@ -14223,6 +14355,38 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 145 n.1: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d359: 4'
     tags: [name:kennedy-john-f, name:lemnitzer-lyman-l, name:kennedy-robert-f, name:lansdale-edward-g, a:polity:cu, a:place:berlin, name:mccone-john-a]
+    conflict:
+      - field: n
+        ours: '[[w.poole-joint-chiefs-of-staff]], 160; [[w.jones-bay-of-pigs]], 159 (the White House meeting, Mar. 16); [[w.sen-church-alleged-assassination-plots]], 145 n.1 (SGA Memo for the Record, Mar. 16, 1962, "Discussion of Operation MONGOOSE with the President": in the presence of the Special Group (Augmented) he was given a progress report, the Guidelines of Mar. 14 used as its basis; the Group and Lansdale "given tacit authorization to proceed in accordance with the Guidelines"; the Group''s note of Mar. 22 on the minute; not A–C); [[w.schoultz-that-infernal-little-cuban]], 180. Memorandum from William K. Harvey to Lansdale (July 24, 1962), [FRUS 1961–63, X, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v10/d359) (Kennedy Library, NSF, Special Group (Augmented), Mongoose). Check: Jones (159) has the President give Mongoose''s aim "tacit authorization" at the meeting, no limit put on the means. To check: Taylor memo, Mar. 16, 1962, Exhibit No. 3, Taylor testimony, July 9, 1975, Church Committee (cited by [[w.jones-bay-of-pigs]], 159 n.16). Names: Kennedy, Lemnitzer, Robert Kennedy, Lansdale, McCone.'
+        theirs: '[[w.poole-joint-chiefs-of-staff]], 160; [[w.jones-bay-of-pigs]], 159 (the White House meeting, Mar. 16); [[w.sen-church-alleged-assassination-plots]], 145 n.1 (SGA Memo for the Record, Mar. 16, 1962, "Discussion of Operation MONGOOSE with the President": in the presence of the Special Group (Augmented) he was given a progress report, the Guidelines of Mar. 14 used as its basis; the Group and Lansdale "given tacit authorization to proceed in accordance with the Guidelines"; the Group''s note of Mar. 22 on the minute; not A–C); [[w.freedman-kennedys-wars]], 157. Check: Jones (159) has the President give Mongoose''s aim "tacit authorization" at the meeting, no limit put on the means. To check: Taylor memo, Mar. 16, 1962, Exhibit No. 3, Taylor testimony, July 9, 1975, Church Committee (cited by [[w.jones-bay-of-pigs]], 159 n.16). Names: Kennedy, Lemnitzer, Robert Kennedy, Lansdale.'
+        base: '[[w.poole-joint-chiefs-of-staff]], 160; [[w.jones-bay-of-pigs]], 159 (the White House meeting, Mar. 16); [[w.sen-church-alleged-assassination-plots]], 145 n.1 (SGA Memo for the Record, Mar. 16, 1962, "Discussion of Operation MONGOOSE with the President": in the presence of the Special Group (Augmented) he was given a progress report, the Guidelines of Mar. 14 used as its basis; the Group and Lansdale "given tacit authorization to proceed in accordance with the Guidelines"; the Group''s note of Mar. 22 on the minute; not A–C). Check: Jones (159) has the President give Mongoose''s aim "tacit authorization" at the meeting, no limit put on the means. To check: Taylor memo, Mar. 16, 1962, Exhibit No. 3, Taylor testimony, July 9, 1975, Church Committee (cited by [[w.jones-bay-of-pigs]], 159 n.16). Names: Kennedy, Lemnitzer, Robert Kennedy, Lansdale.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: f707f3e1
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 160: 1, 2'
+            - 'w.jones-bay-of-pigs 159: 1'
+            - 'via w.jones-bay-of-pigs 159 n.16a: 1'
+            - 'w.schoultz-that-infernal-little-cuban 180: 3'
+            - 'w.sen-church-alleged-assassination-plots 145 n.1: 1, 2'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d359: 4'
+        theirs:
+          c: 5f0ca512
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 160: 1, 2'
+            - 'w.jones-bay-of-pigs 159: 1'
+            - 'via w.jones-bay-of-pigs 159 n.16a: 1'
+            - 'w.sen-church-alleged-assassination-plots 145 n.1: ?'
+            - 'w.freedman-kennedys-wars 157: 1'
+        base:
+          c: 5f0ca512
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 160: 1, 2'
+            - 'w.jones-bay-of-pigs 159: 1'
+            - 'via w.jones-bay-of-pigs 159 n.16a: 1'
+            - 'w.sen-church-alleged-assassination-plots 145 n.1: ?'
+        from: git merge lists/cal/196203.yaml
     time_range:
       - 1962-03-16T14:00Z
       - 1962-03-16T22:00Z
@@ -15171,6 +15335,14 @@ entries:
     c: Vienna. At the preparatory committee of the World Council of Peace the Chinese are courteous toward the Soviets, a first sign of thaw; the resolutions, adopted unanimously, give each side's views their share without reconciling them.
     n: '[[w.ddf-1962]], I, no. 161, 526. Made public: [[w.ddf-1962]] (1998).'
     tags: [a:place:vienna, a:polity:prc, a:polity:ussr]
+  - id: cal.1962-03-17.latin-america-british-guiana-7
+    when: Mar. 17
+    date: '1962-03-17'
+    place: washington
+    thread: latin-america-british-guiana
+    c: 'Hugh Fraser, Britain''s Colonial Under Secretary, to U. Alexis Johnson, McGhee and Schlesinger on British Guiana: Jagan desperate for money, no clear alternative to him, Britain to leave quickly; he asks for the American economic mission. Johnson wants surer signs independence will not bring chaos and communism: Castro first came presented as a reformer, and "We do not intend to be taken in twice."'
+    n: '[FRUS 1961–63, XII, doc. 273](https://history.state.gov/historicaldocuments/frus1961-63v12/d273); [[w.freedman-kennedys-wars]], 229 (the warning against being taken in twice). Made public: FRUS 1961–63, XII (1996). Names: Fraser, Alexis Johnson, McGhee, Schlesinger, Jagan, Castro. Check: Freedman gives the remark as Kennedy''s.'
+    tags: [name:fraser-hugh, name:johnson-u-alexis, name:mcghee-george-c, name:schlesinger-arthur-m-jr, name:jagan-cheddi-b, name:castro-fidel]
   - id: cal.1962-03-17.iran
     when: Mar. 17
     date: '1962-03-17'
@@ -17798,6 +17970,35 @@ entries:
         - 'w.schoultz-that-infernal-little-cuban 180: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d172: 7'
     tags: [name:castro-fidel, a:polity:cu, a:polity:ussr]
+    conflict:
+      - field: n
+        ours: 'National Intelligence Estimate, [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 315](https://history.state.gov/historicaldocuments/frus1961-63v10/d315) (Mar. 21, 1962). [[w.thomas-robert-kennedy]], 176 (an internal uprising highly unlikely; Kennedy refused to believe it); [[w.beschloss-crisis-years]], 374; [[w.schoultz-that-infernal-little-cuban]], 180. [FRUS 1961–63, V, doc. 172](https://history.state.gov/historicaldocuments/frus1961-63v05/d172) (editorial note, quoting the estimate). Check: Beschloss dates Bundy''s giving Kennedy the estimate to April; the note cites Bundy''s memorandum of Mar. 31. Names: Castro.'
+        theirs: 'National Intelligence Estimate, [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 315](https://history.state.gov/historicaldocuments/frus1961-63v10/d315) (Mar. 21, 1962). [[w.thomas-robert-kennedy]], 176 (an internal uprising highly unlikely; Kennedy refused to believe it); [[w.beschloss-crisis-years]], 374; [[w.freedman-kennedys-wars]], 157. Check: Beschloss dates Bundy''s giving Kennedy the estimate to April; the note cites Bundy''s memorandum of Mar. 31. Names: Castro.'
+        base: 'National Intelligence Estimate, [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 315](https://history.state.gov/historicaldocuments/frus1961-63v10/d315) (Mar. 21, 1962). [[w.thomas-robert-kennedy]], 176 (an internal uprising highly unlikely; Kennedy refused to believe it); [[w.beschloss-crisis-years]], 374. Check: Beschloss dates Bundy''s giving Kennedy the estimate to April; the note cites Bundy''s memorandum of Mar. 31. Names: Castro.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 31786a5d
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d315: 1, 5, 6, 3'
+            - 'w.thomas-robert-kennedy 176: 5, 6'
+            - 'w.beschloss-crisis-years 374: 4'
+            - 'w.schoultz-that-infernal-little-cuban 180: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d172: 7'
+        theirs:
+          c: c455120b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d315: 1, 2, 3'
+            - 'w.thomas-robert-kennedy 176: 2'
+            - 'w.beschloss-crisis-years 374: 4'
+            - 'w.freedman-kennedys-wars 157: 2'
+        base:
+          c: c455120b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d315: 1, 2, 3'
+            - 'w.thomas-robert-kennedy 176: 2'
+            - 'w.beschloss-crisis-years 374: 4'
+        from: git merge lists/cal/196203.yaml
     time_range:
       - 1962-03-21T14:00Z
       - 1962-03-21T22:00Z
@@ -18401,7 +18602,7 @@ entries:
     thread: transition-and-staff
     also: [crime-and-hijacking]
     c: Hoover lunches alone with Kennedy, prepared by a memorandum on Campbell, Rosselli and Giancana.{1} No record of what passed.{2} A few hours later, by the White House logs, the last telephone contact between the White House and Campbell.{3} Mar. 23, Hoover asks Edwards whether the CIA objects to prosecution in the wiretap case.{4} It does.{5} Within a few months Hoover finds that the relationship has ceased.{6}
-    n: '[S. Rep. No. 94-465, 129–30 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=140). [[w.reeves-president-kennedy]], 289–90 (the lunch and the memorandum; the last call; Hoover and Edwards); [[w.branch-parting-the-waters]], 568–69; [[w.thomas-robert-kennedy]], 169 (the private lunch; Robert Kennedy squeezed in just before; no record); [[w.beschloss-crisis-years]], 367. Check: Kotz, 80, has Hoover warn the President to break off the liaison with Campbell, whom he shared with Giancana, no date given (Powers, *Secrecy and Power*, 360, cited 80 n.61). To check: [[w.gage-g-man]]; Evans to Belmont, Mar. 20, 1962, J. Edgar Hoover Official and Confidential File 96 (John F. Kennedy), FBI (cited by [[w.reeves-president-kennedy]], 289). See [[cal.1962-02-27.transition-and-staff]]; [[cal.1962-02-07.crime-and-hijacking]]. Made public: the Church Committee''s interim report, Nov. 20, 1975. Names: Hoover, Campbell, Giancana, Edwards, Rosselli.'
+    n: '[S. Rep. No. 94-465, 129–30 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=140). [[w.reeves-president-kennedy]], 289–90 (the lunch and the memorandum; the last call; Hoover and Edwards); [[w.branch-parting-the-waters]], 568–69; [[w.thomas-robert-kennedy]], 169 (the private lunch; Robert Kennedy squeezed in just before; no record); [[w.beschloss-crisis-years]], 367; [[w.freedman-kennedys-wars]], 158. Check: Kotz, 80, has Hoover warn the President to break off the liaison with Campbell, whom he shared with Giancana, no date given (Powers, *Secrecy and Power*, 360, cited 80 n.61). To check: [[w.gage-g-man]]; Evans to Belmont, Mar. 20, 1962, J. Edgar Hoover Official and Confidential File 96 (John F. Kennedy), FBI (cited by [[w.reeves-president-kennedy]], 289). See [[cal.1962-02-27.transition-and-staff]]; [[cal.1962-02-07.crime-and-hijacking]]. Made public: the Church Committee''s interim report, Nov. 20, 1975. Names: Hoover, Campbell, Giancana, Edwards, Rosselli.'
     src:
       c: effd19bd
       rows:
@@ -18411,6 +18612,7 @@ entries:
         - 'w.branch-parting-the-waters 568–69: 1, 2, 3'
         - 'w.thomas-robert-kennedy 169: 1, 2'
         - 'w.beschloss-crisis-years 367: 6'
+        - 'w.freedman-kennedys-wars 158: 1'
     tags: [name:hoover-j-edgar, name:kennedy-john-f, name:campbell-judith, name:giancana-sam, name:rosselli-john, name:edwards-sheffield]
     short: Hoover's lunch
     time_range:
@@ -18453,13 +18655,20 @@ entries:
     when: Mar. 22
     date: '1962-03-22'
     thread: vietnam
-    c: Diệm having asked jet interceptors after unknown tracks from Cambodia Mar. 20, a detachment of the 509th Fighter Interceptor Squadron, three F-102s and a TF-102, from Clark to Tan Son Nhut; the Chiefs authorize Americans to engage hostile aircraft over South Vietnam.
+    c: Diệm having asked jet interceptors after unknown tracks from Cambodia Mar. 20, a detachment of the 509th Fighter Interceptor Squadron, three F-102s and a TF-102, from Clark to Tan Son Nhut; the Chiefs authorize Americans to engage hostile aircraft over South Vietnam.{1} Kennedy is anxious that no publicity go to the American part if a Communist plane crashes.{2}
     n: '[[w.futrell-united-states-air-force]], 129, 131. Check: Trueheart, Mar. 21, reports radar tracks on the night of Mar. 19–20, and more under check for Mar. 20–21 ([FRUS 1961–63, II, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v02/d120)). Names: Ngô Đình Diệm.'
     src:
-      c: 6c4135c1
+      c: 91741db9
       rows:
-        - 'w.futrell-united-states-air-force 129, 131: all'
+        - 'w.futrell-united-states-air-force 129, 131: 1'
+        - 'w.freedman-kennedys-wars 360: 2'
     tags: [name:ngo-dinh-diem, a:polity:kh, a:polity:rvn]
+    conflict:
+      - field: n
+        ours: '[[w.futrell-united-states-air-force]], 129, 131. Check: Trueheart, Mar. 21, reports radar tracks on the night of Mar. 19–20, and more under check for Mar. 20–21 ([FRUS 1961–63, II, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v02/d120)). Names: Ngô Đình Diệm.'
+        theirs: '[[w.futrell-united-states-air-force]], 129, 131; [[w.freedman-kennedys-wars]], 360. Names: Ngô Đình Diệm.'
+        base: '[[w.futrell-united-states-air-force]], 129, 131. Names: Ngô Đình Diệm.'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-22.cuba
     when: Mar. 22
     date: '1962-03-22'
@@ -18754,7 +18963,23 @@ entries:
     also: [soviet-union, testing]
     follows:
       - cal.1962-03-20.berlin-and-vienna
-    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps.{4} Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn.{6} Hase finds little to object to.{5} By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.{2} By the French Direction of Political Affairs'' note of June 19, the written paper has Rusk accept that commitments on the German frontiers, non-distribution of nuclear weapons and non-aggression between the western and eastern alliances may be considered, in return for internationalized access to Berlin with the three powers'' troops staying.{3}'
+    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps. Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn. Hase finds little to object to.'
+    cuts:
+      -
+        - 234
+        - '4'
+      -
+        - 404
+        - '6'
+      -
+        - 436
+        - '5'
+      -
+        - 717
+        - '2'
+      -
+        - 1060
+        - '3'
     cut_from:
       '4': '1'
       '5': '1'
@@ -18776,7 +19001,121 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d51: 4'
     tags: [name:rusk-dean, name:gromyko-andrei, name:kohler-foy-d, name:karl-gunther-von-hase, polity:us, polity:ussr, a:place:geneva, a:place:berlin, a:polity:fr, a:polity:uk, a:place:bonn, a:place:west-berlin]
     aliases: [cal.1962-03-22.berlin-and-vienna-2, cal.1962-03-22.berlin-and-vienna-3, cal.1962-03-22.berlin-and-vienna-4, cal.1962-03-22.berlin-and-vienna-5, cal.1962-03-22.berlin-and-vienna-6]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 234
+            - '4'
+          -
+            - 404
+            - '6'
+          -
+            - 436
+            - '5'
+          -
+            - 717
+            - '2'
+          -
+            - 1060
+            - '3'
+        theirs:
+          -
+            - 234
+            - '4'
+          -
+            - 436
+            - '5'
+        base:
+          -
+            - 436
+            - '1'
+          -
+            - 717
+            - '2'
+          -
+            - 1060
+            - '3'
+        from: git merge lists/cal/196203.yaml
+      - field: cut_from
+        ours:
+          '4': '1'
+          '5': '1'
+          '6': '1'
+        theirs: null
+        base: null
+        from: git merge lists/cal/196203.yaml
+      - field: n
+        ours: 'Letter, Kennedy to Khrushchev, [FRUS 1961–63, VI, doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v06/d51). [[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it); [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.6 (the paper handed). [[w.ddf-1962]], I, no. 140, 455 and n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). [[w.ddf-1962]], I, no. 183, 595 and 595 n.2. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). [FRUS 1961–63, XV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v15/d20) (the paper). [FRUS 1961–63, XV, doc. 19](https://history.state.gov/historicaldocuments/frus1961-63v15/d19) (the paper handed, the talk at 3 p.m.). Names: Gromyko, Rusk, Kohler, Hase.'
+        theirs: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it); [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.6 (the paper handed). [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). [[w.ddf-1962]], II, no. 194, 521 n.2. [[w.freedman-kennedys-wars]], 115. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
+        base: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it); [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.6 (the paper handed). [[w.ddf-1962]], I, no. 140, 455 and n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). [[w.ddf-1962]], I, no. 183, 595 and 595 n.2. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 097c2d45
+          rows:
+            - 'w.ddf-1962 I, no. 140, 455 and n.3: 2'
+            - 'w.ddf-1962 I, no. 183, 595 and 595 n.2: 3'
+            - 'w.ddf-1962 II, no. 194, 521 n.2: 4, 6, 5, 2, 3'
+            - 'w.ddf-1962 I, no. 113, 370 n.3, 372 n.3: 4'
+            - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: 4'
+            - 'w.ddf-1962 I, no. 172, 569 n.7: 4'
+            - 'w.akten-zur-auswartigen-politik no. 140, 666 n.4: 5'
+            - 'w.akten-zur-auswartigen-politik no. 302, 1338 n.6: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d19: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d20: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d51: 4'
+        theirs:
+          c: c2473f57
+          rows:
+            - 'w.ddf-1962 I, no. 113, 370 n.3, 372 n.3: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: ?'
+            - 'w.akten-zur-auswartigen-politik no. 140, 666 n.4: ?'
+            - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+            - 'w.ddf-1962 II, no. 194, 521 n.2: 4, 5'
+            - 'w.freedman-kennedys-wars 115: 4'
+        base:
+          c: 097c2d45
+          rows:
+            - 'w.ddf-1962 I, no. 113, 370 n.3, 372 n.3: ?'
+            - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: ?'
+            - 'w.akten-zur-auswartigen-politik no. 140, 666 n.4: ?'
+            - 'w.ddf-1962 I, no. 140, 455 and n.3: 2'
+            - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+            - 'w.ddf-1962 I, no. 183, 595 and 595 n.2: 3'
+            - 'w.ddf-1962 II, no. 194, 521 n.2: 1, 2, 3'
+        from: git merge lists/cal/196203.yaml
     time_zone: Europe/Zurich
+  - id: cal.1962-03-22.berlin-and-vienna-17
+    when: Mar. 22
+    date: '1962-03-22'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union, testing]
+    part_of: cal.1962-03-22.berlin-and-vienna
+    c: 'By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.'
+    n: '[[w.ddf-1962]], I, no. 140, 455 and n.3; [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-03-22.berlin-and-vienna]]. Names: Rusk.'
+    src:
+      c: 2c401ee8
+      rows:
+        - 'w.ddf-1962 I, no. 140, 455 and n.3: all'
+        - 'w.ddf-1962 II, no. 194, 521 n.2: all'
+    tags: [name:rusk-dean]
+  - id: cal.1962-03-22.berlin-and-vienna-18
+    when: Mar. 22
+    date: '1962-03-22'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union, testing]
+    part_of: cal.1962-03-22.berlin-and-vienna
+    c: By the French Direction of Political Affairs' note of June 19, the written paper of Mar. 22 has Rusk accept that commitments on the German frontiers, non-distribution of nuclear weapons and non-aggression between the western and eastern alliances may be considered, in return for internationalized access to Berlin with the three powers' troops staying.
+    n: '[[w.ddf-1962]], I, no. 183, 595 and 595 n.2; [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-03-22.berlin-and-vienna]]. Names: Rusk.'
+    src:
+      c: 1ad7ebf6
+      rows:
+        - 'w.ddf-1962 I, no. 183, 595 and 595 n.2: all'
+        - 'w.ddf-1962 II, no. 194, 521 n.2: all'
+    tags: [name:rusk-dean]
   - id: cal.1962-03-22.west-germany
     when: Mar. 22
     date: '1962-03-22'
@@ -22485,6 +22824,15 @@ entries:
     c: 'State tells its missions they may inform their governments that the United States, after study, will not seek ratification of the Single Convention: its material defects would, if it came into effect, seriously weaken controls on narcotic production and distribution and increase illicit traffic and enforcement problems.'
     n: '[FRUS 1961–63, XXV, doc. 336](https://history.state.gov/historicaldocuments/frus1961-63v25/d336). Made public: FRUS 1961–63, XXV (2001). Check: the place.'
     tags: [a:polity:us]
+  - id: cal.1962-03-28.taiwan
+    when: Mar. 28
+    date: '1962-03-28'
+    place: washington
+    thread: taiwan
+    also: [china, intelligence]
+    c: 'SNIE 13-3-62: discontent is widespread on the mainland but the regime''s control apparatus intact; Nationalist teams landed would almost certainly be destroyed quickly, success is impossible without large U.S. support; Taipei might act without approval; Peking and Moscow would answer with propaganda, Peking perhaps with action in the Taiwan Strait.'
+    n: '[FRUS 1961–63, XXII, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v22/d95); [[w.freedman-kennedys-wars]], 252 (the control apparatus intact). Made public: FRUS 1961–63, XXII (1996). Names: Chiang Kai-shek.'
+    tags: [name:chiang-kai-shek]
   - id: cal.1962-03-28.testing-8
     when: Mar. 28
     date: '1962-03-28'
@@ -22533,12 +22881,13 @@ entries:
     place: washington
     thread: cuba
     c: 'Miró Cardona, Varona and two others of the Council with Bundy and Hurwitch: the President unable to see them. Miró and Varona want the means to invade.{1} Bundy: any action must be decisive and complete; that would take open American forces, open war, not advisable now.{2}'
-    n: '[FRUS 1961–63, X, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v10/d317). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 158 (Varona; Bundy present). See [[cal.1962-02-27.cuba]]. Names: Miró Cardona, Varona, McGeorge Bundy, Hurwitch, Kennedy.'
+    n: '[FRUS 1961–63, X, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v10/d317). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 158 (Varona; Bundy present); [[w.freedman-kennedys-wars]], 157. See [[cal.1962-02-27.cuba]]. Names: Miró Cardona, Varona, McGeorge Bundy, Hurwitch, Kennedy.'
     src:
       c: 90b081ce
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d317: 1, 2'
         - 'w.jones-bay-of-pigs 158: 1'
+        - 'w.freedman-kennedys-wars 157: 2'
     tags: [name:miro-cardona-jose, name:varona-manuel-antonio-de, name:bundy-mcgeorge, name:hurwitch-robert-a, name:kennedy-john-f]
     time_range:
       - 1962-03-29T14:00Z
@@ -23089,13 +23438,14 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: Three days after the Rusk–Gromyko talks on Berlin end without agreement, the Soviet flights at the disputed altitudes in the air corridors stop.{1}
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 167; [[w.ddf-1962]], I, no. 172, 569 n.3 (the March talks). To check: Minutes of the NSC meeting, Mar. 28, 1962, FRUS 1961–63, XV, 93–94 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 n.106). See [[cal.1962-02-14.berlin-and-vienna]]. Names: Rusk, Gromyko.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 167; [[w.ddf-1962]], I, no. 172, 569 n.3 (the March talks). [[w.freedman-kennedys-wars]], 115. To check: Minutes of the NSC meeting, Mar. 28, 1962, FRUS 1961–63, XV, 93–94 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 167 n.106). See [[cal.1962-02-14.berlin-and-vienna]]. Names: Rusk, Gromyko.'
     src:
       c: f2f89626
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 167: 1'
         - 'via x.1962-03-28.minutes-of-the-nsc-meeting-mar-28: 1'
         - 'w.ddf-1962 I, no. 172, 569 n.3: ?'
+        - 'w.freedman-kennedys-wars 115: 1'
     tags: [name:rusk-dean, name:gromyko-andrei, a:place:berlin]
   - id: cal.1962-03-30.defense
     when: Mar. 30
@@ -23403,6 +23753,16 @@ entries:
     c: Raab tells Blankenhorn that, though with considerable reservations, a grade A 14 post is being moved from another embassy to Paris within days to handle UNESCO.
     n: '[[w.akten-zur-auswartigen-politik]], no. 387, 1671 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Raab, Blankenhorn. Check: the place.'
     tags: [name:paul-raab, name:blankenhorn-herbert, a:place:paris]
+  - id: cal.1962-03-30.taiwan
+    when: Mar. 30
+    date: '1962-03-30'
+    time: 1962-03-30T07:00Z
+    place: taipei
+    thread: taiwan
+    c: 'Clough, from Taipei: attack preparations go on; flat opposition to Chiang''s proposals would risk a "unilateral desperate lunge"; he is not reckless. Recommended: restrain press talk, study Chiang''s plans with a clear disclaimer of commitment, and step up intelligence probes.'
+    n: '[FRUS 1961–63, XXII, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v22/d96) (Telegram from the Embassy in Taipei to the Department, for Harriman); [[w.freedman-kennedys-wars]], 252 (the lunge warning). The time: Taipei, 3 p.m. Made public: FRUS 1961–63, XXII (1996). Names: Clough, Chiang Kai-shek, Harriman.'
+    tags: [name:clough-ralph-n, name:chiang-kai-shek, name:harriman-w-averell]
+    time_zone: Asia/Taipei
   - id: cal.1962-03-30.transition-and-staff-2
     when: Mar. 30
     date: '1962-03-30'
@@ -24809,17 +25169,21 @@ entries:
     place: washington
     thread: defense
     also: [press, europe-and-the-alliance]
-    c: 'The Saturday Evening Post prints Stewart Alsop''s "Kennedy''s Grand Strategy": Kennedy: "Under some circumstances we must be prepared to use nuclear weapons at the start", for example against a clear attack on Western Europe. Alsop reports that Kennedy has "quietly discarded" the doctrine that the United States would never strike first.{1} Khrushchev, he says, knows as well as he that if the United States is pushed to intervene in Laos, it might lead to the use of nuclear weapons.{2}'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 151, 719 and n.13 (Schröder gives the words in German). [[w.akten-zur-auswartigen-politik]], no. 246, 1105–06 and n.7. [[w.akten-zur-auswartigen-politik]], no. 500, 2122 n.25. [[w.taubman-khrushchev]], 536; [[w.beschloss-crisis-years]], 371 ("quietly discarded"); [[w.beschloss-crisis-years]], 396. Check: [[w.akten-zur-auswartigen-politik]], no. 246, 1105–06, gives the words as "We must be prepared to use the nuclear weapons at the start, come what may". To check: Saturday Evening Post, Mar. 31, 1962, 11. Names: Alsop, Kennedy, Khrushchev.'
+    c: 'The Saturday Evening Post prints Stewart Alsop''s "Kennedy''s Grand Strategy": Kennedy: "Under some circumstances we must be prepared to use nuclear weapons at the start", for example against a clear attack on Western Europe.{3} Alsop reports that Kennedy has "quietly discarded" the doctrine that the United States would never strike first.{4} Khrushchev, he says, knows as well as he that if the United States is pushed to intervene in Laos, it might lead to the use of nuclear weapons.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 151, 719 and n.13 (Schröder gives the words in German). [[w.akten-zur-auswartigen-politik]], no. 246, 1105–06 and n.7. [[w.akten-zur-auswartigen-politik]], no. 500, 2122 n.25. [[w.taubman-khrushchev]], 536; [[w.beschloss-crisis-years]], 371 ("quietly discarded"); [[w.beschloss-crisis-years]], 396; [[w.freedman-kennedys-wars]], 109. Check: [[w.akten-zur-auswartigen-politik]], no. 246, 1105–06, gives the words as "We must be prepared to use the nuclear weapons at the start, come what may". To check: Saturday Evening Post, Mar. 31, 1962, 11. Names: Alsop, Kennedy, Khrushchev.'
     src:
       c: ffb8a27e
       rows:
         - 'w.akten-zur-auswartigen-politik no. 151, 719 and n.13: ?'
-        - 'w.akten-zur-auswartigen-politik no. 246, 1105–06 and n.7: 1'
-        - 'w.akten-zur-auswartigen-politik no. 500, 2122 n.25: 1'
-        - 'w.taubman-khrushchev 536: 1'
-        - 'w.beschloss-crisis-years 371: 1'
-        - 'w.beschloss-crisis-years 396: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 246, 1105–06 and n.7: 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 500, 2122 n.25: 3, 4'
+        - 'w.taubman-khrushchev 536: 3, 4'
+        - 'w.beschloss-crisis-years 371: 3, 4'
+        - 'w.beschloss-crisis-years 396: 3, 4, 2'
+        - 'w.freedman-kennedys-wars 109: 3'
     tags: [name:alsop-stewart, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:us, a:polity:la]
     aliases: [cal.1962-03-31.europe-and-the-alliance-4]
   - id: cal.1962-03.spain
@@ -24897,8 +25261,10 @@ entries:
     when: Mar. 31
     date: '1962-03-31'
     thread: taiwan
-    c: A memorandum to Cline sets out seven points that Kennedy makes to Chiang Kai-shek in the spring.
-    n: '[FRUS 1964–68, XXX, doc. 28 n.2](https://history.state.gov/historicaldocuments/frus1964-68v30/d28). Made public: FRUS 1964–68, XXX (1998). To check: FRUS 1961–63, XXII, 206–07 (cited by FRUS 1964–68, XXX, doc. 28 n.2). Names: Cline, Kennedy, Chiang Kai-shek. Check: whose memorandum, and the seven points.'
+    follows:
+      - cal.1962-03-31.taiwan-2
+    c: 'A memorandum to Cline sets out seven points to put in Taipei: freedom for the mainland would be welcome, but hard evidence for action on the scale discussed is lacking; more joint study; probing teams and seaborne raids; planning, on contingency, for up to 200 men in one airdrop; two C-123s and crews readied in the United States over about six months, with no decision to proceed; secrecy.'
+    n: '[FRUS 1961–63, XXII, doc. 98](https://history.state.gov/historicaldocuments/frus1961-63v22/d98) (the memorandum). [[w.freedman-kennedys-wars]], 253. [FRUS 1964–68, XXX, doc. 28 n.2](https://history.state.gov/historicaldocuments/frus1964-68v30/d28). Made public: 1996 (FRUS). The order: after [[cal.1962-03-31.taiwan-2]], [[w.freedman-kennedys-wars]], 253 (the meeting, then the paper given to Cline). Names: Cline, Kennedy, Chiang Kai-shek.'
     tags: [name:cline-ray-s, name:kennedy-john-f, name:chiang-kai-shek]
   - id: cal.1962-03-31.albania
     when: Mar. 31
@@ -25245,8 +25611,13 @@ entries:
     place: moscow
     thread: soviet-union-defense
     also: [defense]
-    c: Immediately after the Alsop article appears, the Kremlin orders a special military alert.
-    n: '[[w.beschloss-crisis-years]], 371. Made public: [[w.beschloss-crisis-years]] (1991). To check: Michel Tatu, 218–19 (cited by [[w.beschloss-crisis-years]], 371). Names: Khrushchev. Check: the day.'
+    c: Immediately after the Alsop article appears, the Kremlin orders a special military alert.{1} Malinovsky alleges that Kennedy is prepared to start a preventive nuclear war against the Soviet bloc.{2}
+    n: '[[w.beschloss-crisis-years]], 371; [[w.freedman-kennedys-wars]], 109. Made public: [[w.beschloss-crisis-years]] (1991). To check: Michel Tatu, 218–19 (cited by [[w.beschloss-crisis-years]], 371); Beschloss, *The Crisis Years*, 371 (cited by [[w.freedman-kennedys-wars]], 436 n.57). Names: Khrushchev. Check: the day.'
+    src:
+      c: 4bc80708
+      rows:
+        - 'w.beschloss-crisis-years 371: 1'
+        - 'w.freedman-kennedys-wars 109: 1, 2'
     tags: [name:khrushchev-nikita-s, ok:fields-at]
   - id: cal.1962-03-31.soviet-union-2
     when: Mar. 31
@@ -25380,6 +25751,17 @@ entries:
     c: McCone privately tells members of Congress that CIA experts have concluded the U-2 was disabled at 68,000 feet by the near-miss of a Soviet missile; the finding soon reaches the newspapers, *Aviation Week* among them.
     n: '[[w.beschloss-mayday]], 353. To check: *Aviation Week*, Mar. 12, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: McCone. Check: the day.'
     tags: [name:mccone-john-a, a:polity:ussr]
+  - id: cal.1962-03-31.taiwan-2
+    when: Mar. 31
+    date: '1962-03-31'
+    time: 1962-03-31T15:30Z
+    place: washington
+    thread: taiwan
+    also: [china]
+    c: 'The Cabinet Room, 10:30 to 11:25 a.m.: Kennedy, Rusk, Bundy, Cline, Carter, Forrestal, Hilsman. Rusk calls the mainland plan nonsense, secrecy too. Hilsman fears rejection would rouse the China lobby, temporizing commit Washington as in Indonesia and Cuba. Kennedy proposes preparing two C-123s here and training crews; no commitment.'
+    n: '[FRUS 1961–63, XXII, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v22/d97) (Hilsman''s memorandum, initialed RH); [[w.freedman-kennedys-wars]], 252–53 (the nonsense, the temporizing). The time: by Kennedy''s Appointment Book. Made public: FRUS 1961–63, XXII (1996). Names: Kennedy, Rusk, Bundy, Cline, Carter, Forrestal, Hilsman.'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:bundy-mcgeorge, name:cline-ray-s, name:carter-marshall-s, name:forrestal-michael-v, name:hilsman-roger]
+    time_zone: America/New_York
   - id: cal.1962-03.intelligence
     when: Mar.
     date: 1962-03
