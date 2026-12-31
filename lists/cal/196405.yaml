@@ -4193,32 +4193,8 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
         - 'w.qian-xiangli-lishi-de-bianju 363–64: 5'
         - 'w.luthi-sino-soviet-split 282: 1, 2, 4'
+        - 'w.danhui-1959-1973 192: 1, 2, 3, 4, 5'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr, name:mao-zedong, a:polity:prc]
-    conflict:
-      - field: src
-        ours:
-          c: fdcc4f98
-          rows:
-            - 'w.lengxi-shinian-lunzhan-1956-1966 772–74: 1, 2, 3, 4'
-            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
-            - 'w.qian-xiangli-lishi-de-bianju 363–64: 5'
-            - 'w.luthi-sino-soviet-split 282: 1, 2, 4'
-        theirs:
-          c: fdcc4f98
-          rows:
-            - 'w.lengxi-shinian-lunzhan-1956-1966 772–74: 1, 2, 3, 4'
-            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
-            - 'w.qian-xiangli-lishi-de-bianju 363–64: 5'
-            - 'w.luthi-sino-soviet-split 282: ?'
-            - 'w.danhui-1959-1973 192: 1, 2, 3, 4, 5'
-        base:
-          c: fdcc4f98
-          rows:
-            - 'w.lengxi-shinian-lunzhan-1956-1966 772–74: 1, 2, 3, 4'
-            - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
-            - 'w.qian-xiangli-lishi-de-bianju 363–64: 5'
-            - 'w.luthi-sino-soviet-split 282: ?'
-        from: git merge lists/cal/196405.yaml
   - id: cal.1964-05-07.china-leadership-3
     when: May 7
     date: '1964-05-07'
@@ -5354,38 +5330,8 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 244–47: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'w.kang-sheng-nianpu 335–36: ?'
+        - 'w.danhui-1959-1973 192 n.3: 1, 2'
     tags: [polity:prc, polity:ussr, a:place:peking]
-    conflict:
-      - field: src
-        ours:
-          c: 6b594b6d
-          rows:
-            - 'w.zedong-mao-zedong-nianpu V, Feb. 29, 1964: 3'
-            - 'w.zedong-mao-zedong-nianpu V, Apr. 30, 1964: 3'
-            - 'w.lengxi-shinian-lunzhan-1956-1966 774–76: 1, 2, 3'
-            - 'w.jianguo-yilai-mao-zedong XVII, 244–47: 2, 3'
-            - 'w.mao-zedong-zhuan V, ch. 71: 2'
-            - 'w.kang-sheng-nianpu 335–36: ?'
-        theirs:
-          c: 6b594b6d
-          rows:
-            - 'w.zedong-mao-zedong-nianpu V, Feb. 29, 1964: 3'
-            - 'w.zedong-mao-zedong-nianpu V, Apr. 30, 1964: 3'
-            - 'w.lengxi-shinian-lunzhan-1956-1966 774–76: 1, 2, 3'
-            - 'w.jianguo-yilai-mao-zedong XVII, 244–47: 2, 3'
-            - 'w.mao-zedong-zhuan V, ch. 71: ?'
-            - 'w.kang-sheng-nianpu 335–36: ?'
-            - 'w.danhui-1959-1973 192 n.3: 1, 2'
-        base:
-          c: 6b594b6d
-          rows:
-            - 'w.zedong-mao-zedong-nianpu V, Feb. 29, 1964: 3'
-            - 'w.zedong-mao-zedong-nianpu V, Apr. 30, 1964: 3'
-            - 'w.lengxi-shinian-lunzhan-1956-1966 774–76: 1, 2, 3'
-            - 'w.jianguo-yilai-mao-zedong XVII, 244–47: 2, 3'
-            - 'w.mao-zedong-zhuan V, ch. 71: ?'
-            - 'w.kang-sheng-nianpu 335–36: ?'
-        from: git merge lists/cal/196405.yaml
   - id: cal.1964-05-09.china-leadership-2
     when: May 9
     date: '1964-05-09'

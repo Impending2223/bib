@@ -1686,38 +1686,14 @@ entries:
     c: 'Mao receives Pakistan''s Foreign Minister Arshad Husain and wife, Great Hall;{1} Zhou Enlai, Kang Sheng, Jiang Qing and Han Nianlong present.{2} China, India and Pakistan discussed. Disarmament: "general expansion of arms"; China''s UN seat: the UN has branded China an aggressor; in Vietnam the Americans are not the aggressors in the UN''s eyes, Hồ Chí Minh is.{3} Mao says Pakistan must withstand India''s pressure and promises China''s aid in a conflict; his target is the Soviet Union behind India.{4}'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 5, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 246 (Aug. 5, 1968; Zhou receives the minister, then with Mao); [[w.zhou-enlai-waijiao-huodong]], 528 (Aug. 5, 1968; 5 p.m., Great Hall of the People; Zhou accompanies Mao in receiving Arshad Husain); [[w.chen-yi-nianpu]], 1206 (Aug. 5, 1968; Chen Yi with Mao receives Arshad Husain and his wife); [[w.danhui-1959-1973]], 219. Made public: 1993. Names: Mao Zedong, Zhou Enlai, Kang Sheng, Jiang Qing, Arshad Husain, Han Nianlong, Hồ Chí Minh. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
     src:
-      c: cf8623b4
+      c: d116ac4d
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Aug. 5, 1968: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
         - 'w.chen-yi-nianpu 1206: 1'
+        - 'w.danhui-1959-1973 219: 4'
     tags: [polity:prc, polity:pk, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:jiang-qing, name:husain-m-arshad, name:ho-chi-minh, vis:only:prc+pk@3, name:han-nianlong, a:polity:pk, a:polity:prc, a:polity:in, a:polity:ussr]
-    conflict:
-      - field: src
-        ours:
-          c: cf8623b4
-          rows:
-            - 'w.zedong-mao-zedong-nianpu VI, Aug. 5, 1968: 1, 2, 3'
-            - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
-            - 'w.zhou-enlai-waijiao-huodong 528: 1'
-            - 'w.chen-yi-nianpu 1206: 1'
-        theirs:
-          c: d116ac4d
-          rows:
-            - 'w.zedong-mao-zedong-nianpu VI, Aug. 5, 1968: 1, 2, 3'
-            - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
-            - 'w.zhou-enlai-waijiao-huodong 528: 1'
-            - 'w.chen-yi-nianpu 1206: ?'
-            - 'w.danhui-1959-1973 219: 4'
-        base:
-          c: cf8623b4
-          rows:
-            - 'w.zedong-mao-zedong-nianpu VI, Aug. 5, 1968: 1, 2, 3'
-            - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
-            - 'w.zhou-enlai-waijiao-huodong 528: 1'
-            - 'w.chen-yi-nianpu 1206: ?'
-        from: git merge lists/cal/196808.yaml
     time_zone: Asia/Shanghai
   - id: cal.1968-08-05.china-leadership-2
     when: Aug. 5
