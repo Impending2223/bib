@@ -34,7 +34,7 @@ The list was made from each document's text, source note and footnotes, taking w
 
 - The test-ban memoranda of McNamara (drafts without date) and Haworth (not found) for the July 30 meeting: Kennedy Library, NSF, ACDA, Disarmament, General, 7/29-31/62. Entry: the July 30 agenda (testing).
 - McCone's memorandum of Aug. 2 on the meeting: the Supplement, or CIA, Meetings with President. Entry: cal.1962-08-02.testing.
-- The Air Force generals Rodenhauser and Breitweiser of the Northrup memorandum: full names not given by the record. Entry: cal.1962-07-27.testing-2.
+- The Air Force generals Rodenhauser and Breitweiser of the Northrup memorandum: full names not given by the record. Entry: cal.1962-07-27.testing-14.
 
 ## Foreign
 

@@ -8613,3 +8613,16 @@ Points to settle:
 
 - FRUS XXIV, docs. 412 and 415: the passages on the CIA's dealings with Souvanna are undeclassified (`cal.1962-07-27.laos`, `cal.1962-07-28.laos-2`).
 - The Aug. 15 and Aug. 31 answers to NSAM 174 (`cal.1962-08-15.testing`, `cal.1962-08-31.testing-2`): not read; Department of State, S/S-NSC Files, Lot 72 D 316.
+
+## FRUS July 29-31, 1962 (frus-1962-07-10, Sonnet reader, merged Dec. 31, 2026; notes/book-checks/frus-1962-07-10-sonnet.md)
+
+### National
+
+- The McNamara and Haworth memoranda for the July 30 meeting with Kennedy (`cal.1962-07-30.testing-6`): Kennedy Library, NSF, ACDA, Disarmament, General, 7/29-31/62.
+- McCone's memorandum of Aug. 2 on that meeting: the FRUS supplement, or CIA, Meetings with President.
+- Generals Rodenhauser and Breitweiser of Northrup's account (`cal.1962-07-27.testing-14`): full names not given.
+
+### Foreign
+
+- González del Solar of the Inter-American Bank's Paris office (`cal.1962-07-31.foreign-aid-3`): given name not given.
+- Colonels Vinh, Thanh, Huyen, Khien, Thong, Tranh and Lt. Col. Dung of the July 18 Gia Long meeting: full names not given.
