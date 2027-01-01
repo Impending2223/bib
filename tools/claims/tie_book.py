@@ -1,23 +1,30 @@
-"""The sources of one book that no sentence of their line is tied to (./bib claims untied), laid out for a reader to tie
-cheaply, and the reader's answers made a patch. The owner's and the queue's order, Jan. 1, 2027: the entries of one book in page
-order, the page's text given by the script, the reader only saying which sentence each source bears.
+"""The sources that no sentence of their line is tied to (./bib claims untied), laid out for a reader to tie cheaply, and the
+reader's answers made a patch. The owner's and the queue's order, Jan. 1, 2027: the reader only says which sentence each source
+bears.
 
-    python3 tools/claims/tie_book.py sheet CARD --pages DIR --out DIR [--per 75]
-    python3 tools/claims/tie_book.py patch CARD --out DIR --name NAME [--check]
+    python3 tools/claims/tie_book.py sheet --out DIR [--size 60000]               every such source, from the notes' words
+    python3 tools/claims/tie_book.py sheet --card CARD --pages DIR --out DIR      one book's, from its pages' text
+    python3 tools/claims/tie_book.py patch --out DIR --name NAME [--sheets 1-20] [--check]
 
 STYLE
- 1. sheet: a job for each row `CARD PAGE: ?`, in page order, numbered, `--per` to a file (sheet-1.txt ...): the entry's id and
-    when, its line by its units (claims.py, STYLE 1) with their letters, and the text of the page. DIR of the pages holds
-    one text a printed page (123.txt), from OCR or the copy's own text layer. Of a chronology (a page whose paragraphs open
-    on a month and day, in Chinese) only the entry's day is given, with the one before it where the page opens in its middle;
-    the whole page where no paragraph is of that day. A page is given once to a run of entries that ask the same of it.
- 2. The reader writes answers-N.tsv: number, units ("A", "A, C", "all"; `place`, `date` or `time` for a fact with no words
-    in the line; `none`: the page does not bear the line; `look`: the text given does not settle it), and for `none` and `look`
-    a few words why; for any other number a few words only where the page contradicts the line.
- 3. patch: a `src` op for each run of units, by the units' words (cuts.py, STYLE 9), or `all`. `none`, `look` and every
-    contradiction are listed in left.tsv for the session, which settles each by hand; `none` and `look` stay as they are. --check: counts alone.
+ 1. sheet: the entries in the calendar's order, whole entries to a file (sheet-1.txt ...) until it holds `--size` characters. An
+    entry: its id and when, its line by its units (claims.py, STYLE 1) with their letters; then its sources, numbered through,
+    each with what the note's item says after the page (its parentheses). With --pages, the text of the page instead: DIR
+    holds one text a printed page (123.txt), from OCR or the copy's own text layer, and of a chronology in Chinese (a page
+    whose paragraphs open on a month and day) only the entry's day is given, with the paragraph before it where the page
+    opens in its middle; the whole page where no paragraph is of that day. index.json keeps each number's entry, source and
+    the line's hash. A source whose item has no parenthesis is not given: it goes in left.tsv as `bare`.
+ 2. The reader writes answers-N.tsv: number, units ("A", "A, C", "B-D", "all"; `place`, `date` or `time` for a fact with no
+    words in the line; `none`: it bears nothing in the line; `look`: what is given does not settle it), and a third column
+    for `none` and `look` (why, a few words) or where the note plainly says another fact than a unit ("B: Mao presides":
+    the unit, a colon, the other fact), which becomes a variant.
+ 3. patch: a `src` op for each run of units, by the units' words (cuts.py, STYLE 9), or `all`; a `variant` op for the third
+    column, unless the entry has a variant by that work at that unit. It stops, naming the sheet and the number, at a number
+    missing, twice or not the sheet's, a unit the line has not, or a line changed since the sheet. `none`, `look` and `bare`
+    stay as they are and are listed in left.tsv (entry, source, which, why, what the note says). --check: the checks and counts.
 """
 import argparse
+import json
 import os
 import re
 import sys
@@ -30,21 +37,25 @@ from bib import claims, store  # noqa: E402
 DAY = re.compile(r"^\s*(?:(\d{1,2})\s*月\s*(?:(\d{1,2})\s*日)?|(同日|△|本月|[春夏秋冬]))")
 
 
-def rows(series, card):
-    """[(first page, page as written, entry)] of the book's rows at `?` in entries that tie some of their sources."""
+def rows(series, card=None):
+    """[(entry, row without its `: ?`, the note's item)] of the sources tied to nothing, in the calendar's order."""
     out = []
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
         for _, e in lst.entries():
-            if "when" not in e or not claims.untied(e):
+            if "when" not in e:
                 continue
-            for r in (e.get("src") or {}).get("rows") or []:
-                m = re.match(rf"{re.escape(card)} (.*): \?$", str(r))
-                if m:
-                    n = re.search(r"(\d+)(?:–\d+)?$", m.group(1))
-                    out.append((int(n.group(1)) if n else 0, m.group(1), e))
-    return sorted(out, key=lambda x: (x[0], str(x[2].get("date")), x[2]["id"]))
+            loose = claims.untied(e)
+            if loose:
+                items = {r[0]: r[6] for r in claims.resolve(e)}
+                out += [(e, r[:-3], items.get(r) or "") for r in loose if not card or r.startswith(card + " ")]
+    return sorted(out, key=lambda x: str(x[0].get("date")))
+
+
+def says(item):
+    """What a note's item says of its source: its parentheses, the work and its page left off; empty where it has none."""
+    return "; ".join(x for _, x in claims._top_parens(claims.LINK.sub(r"\1", item)))
 
 
 def span(pin):
@@ -87,88 +98,148 @@ def units(e):
     return claims.units(str(e["c"]))
 
 
+def text_of(a, e, row, item):
+    """What the sheet gives of a source: the note's words, or its page's."""
+    if not a.pages:
+        return says(item)
+    texts = []
+    for p in span(row):
+        f = os.path.join(a.pages, f"{p}.txt")
+        texts.append(open(f, encoding="utf-8").read() if os.path.exists(f) else "")
+    return given(texts, e)
+
+
 def sheets(a):
-    got, files = rows(store.Series(), a.card), []
+    got = rows(store.Series(), a.card)
     os.makedirs(a.out, exist_ok=True)
-    for k in range(0, len(got), a.per):
-        out, before = [], None
-        for n, (_, pin, e) in enumerate(got[k:k + a.per], k + 1):
-            texts = []
-            for p in span(pin):
-                f = os.path.join(a.pages, f"{p}.txt")
-                texts.append(open(f, encoding="utf-8").read() if os.path.exists(f) else "")
-            page = given(texts, e) or "(no text)"
-            out.append(f"#{n} {e['id']} | {e['when']} | p. {pin}")
-            out += [f"  {x}. {u}" for x, u in zip(claims.letters(len(units(e))), units(e))]
-            out.append("  TEXT: as above" if page == before else f"  TEXT: {page}")
-            before = page
-        f = os.path.join(a.out, f"sheet-{k // a.per + 1}.txt")
-        open(f, "w", encoding="utf-8").write("\n".join(out) + "\n")
-        files.append((f, len("\n".join(out))))
-    for f, n in files:
-        print(f, n, "characters")
-    print(len(got), "sources")
+    index, bare, files, sheet, size, n, last = {}, [], [], [], 0, 0, None
+    for e, row, item in got:
+        text = text_of(a, e, row, item)
+        if not text:
+            bare.append([e["id"], row])
+            continue
+        if e["id"] != last:
+            if size > a.size:
+                files.append(sheet)
+                sheet, size = [], 0
+            sheet.append(f"== {e['id']} | {e['when']}")
+            sheet += [f"  {x}. {u}" for x, u in zip(claims.letters(len(units(e))), units(e))]
+            size += len(e["c"]) + 60
+            last = e["id"]
+        n += 1
+        index[n] = {"sheet": len(files) + 1, "id": e["id"], "row": row, "c": claims.chash(e["c"]), "says": text}
+        sheet.append(f"  #{n} {row}: {text}")
+        size += len(sheet[-1])
+    files.append(sheet)
+    for k, x in enumerate(files, 1):
+        open(os.path.join(a.out, f"sheet-{k}.txt"), "w", encoding="utf-8").write("\n".join(x) + "\n")
+    json.dump({"sources": index, "bare": bare}, open(os.path.join(a.out, "index.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    print(len(files), "sheets,", n, "sources,", len(bare), "with nothing said of them")
+
+
+def answers(a, index):
+    """{number: (units, third column)} of the sheets asked for, each number of each sheet once; stops at a fault."""
+    lo, _, hi = (a.sheets or f"1-{max(x['sheet'] for x in index.values())}").partition("-")
+    out = {}
+    for k in range(int(lo), int(hi or lo) + 1):
+        want = {n for n, x in index.items() if x["sheet"] == k}
+        for line in open(os.path.join(a.out, f"answers-{k}.tsv"), encoding="utf-8"):
+            p = [x.strip() for x in line.rstrip("\n").split("\t")] + ["", ""]
+            n = p[0].lstrip("#")
+            if not n.isdigit():
+                continue
+            if n not in want or n in out:
+                sys.exit(f"sheet {k}: #{n} {'twice' if n in out else 'is not on the sheet'}")
+            out[n] = (p[1], p[2])
+        if want - set(out):
+            sys.exit(f"sheet {k}: unanswered: {', '.join(sorted(want - set(out), key=int))}")
+    return out
+
+
+def letters_of(spec, n):
+    """The places of the units a reader named, or None where one is not the line's."""
+    if spec == "all":
+        return list(range(n))
+    got = claims.parse_units(re.sub(r"\s*,\s*", ", ", spec), n)
+    at = sorted(claims.LETTERS.index(x) if x in claims.LETTERS else n for x in got or ["?"])
+    return at if at[-1] < n else None
+
+
+def runs(at):
+    out = [[at[0]]]
+    for x in at[1:]:
+        out[-1].append(x) if x == out[-1][-1] + 1 else out.append([x])
+    return out
+
+
+def ops_for(e, x, spec, why):
+    """The ops of one answer, or a fault in words."""
+    us, row = units(e), x["row"]
+    if claims.chash(e["c"]) != x["c"]:
+        return "the line has changed since the sheet"
+    if spec in claims.FIELDS:
+        return [{"src": {"id": e["id"], "row": row, "on": spec}}]
+    at = letters_of(spec, len(us))
+    if at is None:
+        return f"{spec!r} names no unit of the line"
+    out = [{"src": {"id": e["id"], "rows": [f"{row}: all"]}}] if len(at) == len(us) else \
+        [{"src": {"id": e["id"], "row": row, "on": " ".join(us[i] for i in r)}} for r in runs(at)]
+    m = re.match(r"([A-Z]{1,2}): (.+)", why)
+    kind, key, pin = (claims.parse_row(row + ": ?") or (None,) * 3)[:3]
+    if m and kind == "card":
+        u = letters_of(m.group(1), len(us))
+        if not u:
+            return f"{m.group(1)!r} names no unit of the line"
+        if not any(v.get("witness") == key for v in e.get("variants") or []):
+            out.append({"variant": {"id": e["id"], "on": us[u[0]], "witness": key, "reads": m.group(2), **({"at": pin} if pin else {})}})
+    return out
 
 
 def patch(a):
-    series, ops, left, tally = store.Series(), [], [], {}
-    got = rows(series, a.card)
-    seen = set()
-    for f in sorted(x for x in os.listdir(a.out) if re.fullmatch(r"answers-\d+\.tsv", x)):
-        for line in open(os.path.join(a.out, f), encoding="utf-8"):
-            if not line.strip() or line.startswith("number"):
+    d = json.load(open(os.path.join(a.out, "index.json"), encoding="utf-8"))
+    index, series = d["sources"], store.Series()
+    ops, left, tally, faults = [], [[i, r, "bare", "", ""] for i, r in d["bare"]], {}, []
+    for n, (spec, why) in answers(a, index).items():
+        x = index[n]
+        if spec in ("none", "look"):
+            left.append([x["id"], x["row"], spec, why, x["says"]])
+            kind = spec
+        else:
+            got = ops_for(series.get(x["id"])[2], x, spec, why)
+            if isinstance(got, str):
+                faults.append(f"sheet {x['sheet']}: #{n}: {got}")
                 continue
-            n, spec, why = (line.rstrip("\n").split("\t") + ["", ""])[:3]
-            n, spec = int(n.lstrip("#")), spec.strip()
-            _, pin, e = got[n - 1]
-            if n in seen:
-                sys.exit(f"{f}: #{n} twice")
-            seen.add(n)
-            if spec in ("none", "look"):
-                tally[spec] = tally.get(spec, 0) + 1
-                left.append(f"{e['id']}\t{pin}\t{spec}\t{why}")
-                continue
-            if why.strip():
-                left.append(f"{e['id']}\t{pin}\t{spec}\t{why}")
-            us, row = units(e), f"{a.card} {pin}"
-            if spec in claims.FIELDS:
-                ops.append({"src": {"id": e["id"], "row": row, "on": spec}})
-            else:
-                at = sorted(claims.LETTERS.index(x) if x in claims.LETTERS else len(us) for x in claims.parse_units(spec, len(us)) or ["?"])
-                if at[-1] >= len(us):
-                    sys.exit(f"{f}: #{n}: {spec!r} names no unit of the line")
-                if len(at) == len(us):
-                    ops.append({"src": {"id": e["id"], "rows": [f"{row}: all"]}})
-                    spec = "all"
-                else:
-                    runs = [[at[0]]]
-                    for x in at[1:]:
-                        runs[-1].append(x) if x == runs[-1][-1] + 1 else runs.append([x])
-                    ops += [{"src": {"id": e["id"], "row": row, "on": " ".join(us[x] for x in r)}} for r in runs]
-            tally["whole line" if spec == "all" else "a field" if spec in claims.FIELDS else "sentences"] = \
-                tally.get("whole line" if spec == "all" else "a field" if spec in claims.FIELDS else "sentences", 0) + 1
-    print(tally, "unanswered:", len(got) - len(seen))
-    open(os.path.join(a.out, "left.tsv"), "w", encoding="utf-8").write("\n".join(left) + "\n")
+            ops += got
+            kind = "whole line" if "rows" in got[0]["src"] else "a field" if spec in claims.FIELDS else "sentences"
+            tally["variants"] = tally.get("variants", 0) + sum("variant" in o for o in got)
+        tally[kind] = tally.get(kind, 0) + 1
+    print(tally, "bare:", len(d["bare"]))
+    if faults:
+        sys.exit("\n".join(faults))
+    with open(os.path.join(a.out, "left.tsv"), "w", encoding="utf-8") as f:
+        f.writelines("\t".join(x) + "\n" for x in left)
     if not a.check:
         p = os.path.join(store.ROOT, "inbox", a.name + ".yaml")
         with open(p, "w", encoding="utf-8") as f:
-            yaml.safe_dump({"patch": re.sub(r"^\d{4}-\d\d-\d\d-", "", a.name), "by": f"tie_book.py, a reader's answers; {a.card}", "ops": ops}, f, allow_unicode=True, sort_keys=False, width=10 ** 6)
+            yaml.safe_dump({"patch": re.sub(r"^\d{4}-\d\d-\d\d-", "", a.name), "by": a.by, "ops": ops}, f,
+                           allow_unicode=True, sort_keys=False, width=10 ** 6)
         print(p, len(ops), "ops")
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     s = p.add_subparsers(dest="do", required=True)
-    for k in ("sheet", "patch"):
-        q = s.add_parser(k)
-        q.add_argument("card")
-        q.add_argument("--out", required=True)
-        if k == "sheet":
-            q.add_argument("--pages", required=True)
-            q.add_argument("--per", type=int, default=75)
-        else:
-            q.add_argument("--name", required=True)
-            q.add_argument("--check", action="store_true")
+    q = s.add_parser("sheet")
+    q.add_argument("--card")
+    q.add_argument("--pages")
+    q.add_argument("--out", required=True)
+    q.add_argument("--size", type=int, default=60000)
+    q = s.add_parser("patch")
+    q.add_argument("--out", required=True)
+    q.add_argument("--name", required=True)
+    q.add_argument("--by", default="tools/claims/tie_book.py", help="the readers and their sheets' numbers (S12)")
+    q.add_argument("--sheets", help="1-20; all, where none")
+    q.add_argument("--check", action="store_true")
     a = p.parse_args()
     (sheets if a.do == "sheet" else patch)(a)
 

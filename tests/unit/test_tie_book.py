@@ -22,3 +22,34 @@ def test_given_is_the_day():
 
 def test_span():
     assert T.span("IV, 118–19") == [118, 119] and T.span("IV, 3") == [3]
+
+
+LINE = "Mao presides. Zhou speaks; Deng leaves."
+E1 = {"id": "cal.x", "c": LINE, "n": "[[w.a]], 5 (Zhou's speech; Liu presiding)."}
+
+
+def ask(spec, why="", e=E1):
+    return T.ops_for(e, {"id": "cal.x", "row": "w.a 5", "c": T.claims.chash(LINE)}, spec, why)
+
+
+def test_says():
+    assert T.says("[[w.a]], 5 (Zhou's speech (in full); Liu presiding)") == "Zhou's speech (in full); Liu presiding"
+    assert T.says("[[w.a]], 5") == ""
+
+
+def test_ops():
+    assert ask("B") == [{"src": {"id": "cal.x", "row": "w.a 5", "on": "Zhou speaks;"}}]
+    assert [o["src"]["on"] for o in ask("A, C")] == ["Mao presides.", "Deng leaves."]
+    assert ask("A-C") == ask("all") == [{"src": {"id": "cal.x", "rows": ["w.a 5: all"]}}]
+    assert ask("date")[0]["src"]["on"] == "date"
+
+
+def test_a_difference_is_a_variant_once():
+    got = ask("B", "A: Liu presides")
+    assert got[1]["variant"] == {"id": "cal.x", "on": "Mao presides.", "witness": "w.a", "reads": "Liu presides", "at": "5"}
+    assert len(ask("B", "A: Liu presides", dict(E1, variants=[{"witness": "w.a", "reads": "Liu presides"}]))) == 1
+
+
+def test_faults():
+    assert "names no unit" in ask("D") and "names no unit" in ask("B", "F: Liu presides")
+    assert "changed" in ask("A", e=dict(E1, c="Mao presides."))
