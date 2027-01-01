@@ -22,6 +22,7 @@ Every file in `rules/` and `work/` must be listed here; `./bib rules` fails on a
 | `rules/briefs/job.md` | The brief for any other agent: a script, code, an inventory, a survey. | those agents | see "Role briefs" below |
 | `rules/owner-words/*.md` | The owner's messages, verbatim and dated, one file a month (`2026-12.md`); `before-2026-12-16.md` has the earlier record. Append only. | nobody whole; the session searches it with grep | the session, appending only |
 | `work/queue.md` | The one queue: what is running and what comes next. | the session | the session |
+| `work/asks.tsv` | Every request of the owner, with "done? Y / N / part / other" and the proof: a test that counts the cases left, or the commit (`tools/bib/asks.py`). It sets no order. | the session | `./bib asks` |
 | `work/shelf.md` | Items taken off the queue on the owner's word, kept for later; not a queue. | the session, and the owner | the queue session, on the owner's word |
 | `work/questions.md` | Questions for the owner, each with the default taken meanwhile. | the session, and the owner | the session; the owner's answers |
 | `work/proposals/*.md` | Designs and proposals for the owner, one file each, until the owner rules. | the owner | the session |
