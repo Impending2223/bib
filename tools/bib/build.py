@@ -108,9 +108,12 @@ def sort_title(lst, slug):
     return got if got != thread_name(lst, slug) else None
 
 
-def sort_title_html(lst, slug):
-    """It, in grey brackets, beside the name: on the lists of the threads and a thread's own page, nowhere else."""
+def sort_title_html(lst, slug, head=False):
+    """It, in light grey brackets: beside the name on the lists of the threads; head: a line of its own under the title
+    of a thread's page (the owner, Jan. 1, 2027); nowhere else."""
     got = sort_title(lst, slug)
+    if got and head:
+        return f'<p class="srt">[{esc(got)}]</p>'
     return f' <span class="srt">[{esc(got)}]</span>' if got else ""
 
 

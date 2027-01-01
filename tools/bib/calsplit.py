@@ -767,8 +767,8 @@ def nav_data(page, lst):
 
 
 # the title a thread is filed by, where its name is another (build.sort_title); the Threads pages take it too
-SRT = """.srt{color:var(--muted)}
-h1 .srt{font-size:.6em}"""
+SRT = """.srt{color:var(--muted);opacity:.7}
+p.srt{font:600 1rem/1.4 var(--sans);margin:-.35em 0 .7em}"""
 
 STYLE = """<style>
 /* the thread index's years and the links across the calendar's halves (tools/bib/calsplit.py) */

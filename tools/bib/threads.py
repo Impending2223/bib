@@ -72,7 +72,7 @@ STYLE
     names them. The entries themselves take the national thread alone; the calendar's index dates each thread by its
     own entries, as before.
 12. The title a thread is filed by, where its name is another ("Ghana [Africa: Ghana]", "Defense [U.S.: Defense]"; the
-    owner, Jan. 1, 2027), in grey brackets in threads.html and at the head of its page (build.sort_title).
+    owner, Jan. 1, 2027), in light grey brackets beside it in threads.html and on a line under its page's title (build.sort_title).
 """
 import datetime
 import html
@@ -572,7 +572,7 @@ def _wrap(series, template, title, main, scripts="", src="threads"):
     pg = pg.replace("<head>", "<head>\n" + build.source_note(series, f"lists/cal/ ({src})"), 1)
     pg = daybook.inject(pg)                  # the day's style, the footnotes', the dateline's
     pg = permalink.inject(pg)                # the permalink mark's style
-    if 'class="srt"' in pg:                  # the title a thread is filed by, in grey (STYLE 12)
+    if ' class="srt"' in pg:                  # the title a thread is filed by, in grey (STYLE 12)
         from . import calsplit
         pg = pg.replace("</head>", f"<style>{calsplit.SRT}</style>\n</head>", 1)
     pg = vispage.inject(pg)                  # the visibility panel's assets
@@ -595,7 +595,7 @@ def thread_page(series, linker, template, lst, slug, ents, part=None, ps=None):
         if part + 1 < len(ps):
             hi = datetime.date.fromisoformat(_pad(ps[part + 1]["from"])) - datetime.timedelta(days=1)
     title = f"Threads: {name}" + (f", {ps[part]['label']}" if ps else "")
-    main = [f"<h1>{esc(name)}" + (f", {esc(ps[part]['label'])}" if ps else "") + f"{build.sort_title_html(lst, slug)}</h1>"]
+    main = [f"<h1>{esc(name)}" + (f", {esc(ps[part]['label'])}" if ps else "") + "</h1>" + build.sort_title_html(lst, slug, head=True)]
     main += _head(series, lst, slug, text_html, lo, hi, len(ents), not ps)
     if not ents and not ps:                  # entries only under it: the head alone (STYLE 9)
         return _wrap(series, template, title, main, onward(lst.key))
@@ -621,7 +621,7 @@ def thread_index(series, linker, template, lst, slug, ps, counts):
     name = build.thread_name(lst, slug)
     from . import calsplit
     lo, hi = calsplit.part_range(lst, None)
-    main = [f"<h1>{esc(name)}{build.sort_title_html(lst, slug)}</h1>"] + _head(series, lst, slug, text_html, lo, hi, sum(counts), True)
+    main = [f"<h1>{esc(name)}</h1>" + build.sort_title_html(lst, slug, head=True)] + _head(series, lst, slug, text_html, lo, hi, sum(counts), True)
     from . import maps
     main += [f for f in [maps.thread_figure(series, lst, slug, lo, hi)] if f]   # the thread's map (STYLE 5)
     main.append('<ul class="pgl">' + "".join(
