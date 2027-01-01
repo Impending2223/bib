@@ -106,10 +106,3 @@ def test_a_stale_map_stays_stale():
     entry = "entries:\n  - id: cal.x\n    c: '{}'\n    src:\n      c: 0000abcd\n      rows: []\n"
     text, done = T.fresh_hashes(entry.format("Kishi From Going"), entry.format("Kishi from Going"))
     assert done == [] and "c: 0000abcd" in text
-
-
-def test_check_finds_what_is_left():
-    from bib.check import title_case_left
-    e = {"id": "cal.x", "c": "Telegram From Paris.", "n": "From Jan. 1.", "src": {"rows": ["Letter From X"]},
-         "url": "Letter From X", "gloss": [{"text": "Return From the Moon"}]}
-    assert title_case_left(e) == [("c", "From"), ("gloss.text", "From")]

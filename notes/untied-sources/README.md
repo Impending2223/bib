@@ -1,0 +1,7 @@
+# The sources tied to no sentence, Jan. 1, 2027
+
+`./bib claims untied` counted 5,416 sources in 3,401 calendar entries that stood beside sources tied to a sentence and were tied to none. They were read against their lines: *Peng Zhen nianpu* (298) from its pages, the rest, with 18 of Peng Zhen's left from the first reading (5,120, and 16 of which the note says nothing), from what each note says of its source (`tools/claims/tie_book.py`; patches `inbox/2027-01-01-peng-zhen-ties.yaml` and `inbox/2027-01-01-untied-sources.yaml`). What a note plainly says otherwise than its line is a variant on the entry.
+
+- The 258 sources whose note told another act than the line's were read on Jan. 1, 2027 (C1, C7): 39 are told in 38 new entries, 139 went into an entry that stood or were told there with the cite (105 of them in the entry where the source stood), 72 were told elsewhere already, 4 bore a sentence after all, 3 went into a gloss, 1 came out (C16). Patches `inbox/merged/2027-01-01-bears-nothing-1.yaml` to `-5.yaml`.
+- `not-settled.tsv`: 674 sources, by work, whose note does not settle which sentence they bear (`look`), or says nothing of them (`bare`). They stay untied until someone reads the page.
+- `variants-to-look-at.tsv`: 90 of the 326 variants written from the notes, those whose other fact holds no number, day or name that the line lacks. Most are plain differences of act; a few only say the same thing more vaguely, or another part of it, and can come out.

@@ -435,3 +435,7 @@ Rulings: 2 right (the follows; the Somalia part, its n and a name tag apart), 4 
 None of the three edited entries held a claim map (`claims show`: map none or mechanical): nothing to drop.
 
 For the owner and the merger: the parent cal.1963-12-23.soviet-union-leadership-2 and the schools part cite the stenogram as I, 783–819; doc. 305 ends on 816 (III, 1045 n.3 and 1046 n.1: 783–816). Novikov of Gosplan (V. N.) is not FRUS's K. V. Novikov: untagged.
+
+## Cites tied to the whole line, Jan. 1, 2027 (`tools/claims/tie_book.py`)
+
+The note's parenthesis only numbers the document, which sets no limit: `cal.1962-06-21.soviet-union-leadership` (I, 568–69: doc. 253, Malin's notes); `cal.1962-07-01.soviet-union-leadership` (I, 570: doc. 254, Malin's notes); `cal.1962-07-26.soviet-union-leadership` (I, 573–74: doc. 257, Malin's notes); `cal.1962-10-11.middle-east-yemen` (I, 596: doc. 261, Protocol 58, item 37, Malin's notes).

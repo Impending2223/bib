@@ -14,7 +14,8 @@ STYLE
     or a label) becomes the document's: in full at its first on the page (firsts.py), short after. The stored note
     is not changed: the link or the volume and number are what finds the row. A citation a reader typed before the
     link ("Memorandum of Conversation, [FRUS ...]") gives way to the row's. Any other cite, one inside a sentence or
-    after "cited by", is the volume's, as written.
+    after "cited by", is the volume's, as written. A paper that hangs on the document (an attachment, a message sent in a
+    telegram) is typed before it, "... (Apr. 24, 1967), attached to [FRUS ...]": the words stay, and the document follows.
  4. The editors' own words are no document: a cite of a note ("doc. 163](...) n.4", "no. 154, 742 n.30") or of a source
     note stays the volume alone, and an editorial note says that it is one.
  5. "[doc. 442](...)", "[64](...)": a second document of the volume just cited is a citation of its own, the volume named.
@@ -51,8 +52,8 @@ EDITORS = re.compile(r"^,? ?\(?(?:at )?(?:nn?\. ?\d|source note|note \d|editors'
 TYPED = re.compile(r"(?:^|(?<=[.;:] )|(?<=" + SEP + r"))(?P<head>(?:(?:Circular |Information |Action |Draft |Summary |Intelligence |Briefing )?(?:[Mm]emorand|[Tt]elegram|[Ll]etter|[Mm]essage|"
                    r"[Aa]irgram|[Dd]espatch|[Mm]inutes|[Rr]ecord|[Nn]otes|[Pp]aper|[Tt]elephone|National Security Action|Special National|National Intelligence)|NSAM|S?NIE|"
                    r"[A-Z][\w'’-]+ to (?:the )?[A-Z][\w'’-]+(?=, ))[^;\[\]" + SEP + r"]{0,240}?,? (?:in )?)$")
-OTHER = re.compile(r"\b(?:cited|quoted|summari[sz]ed|described|mentioned|named|see|as)\b")
-OPENS = re.compile(r"(?:^|[;.:?!)\"”] |" + SEP + r"|\*Id\*\. |\bSee |\bsee )$")
+OTHER = re.compile(r"\b(?:cited|quoted|summari[sz]ed|described|mentioned|named|see|as|printed in)\b")
+OPENS = re.compile(r"(?:^|[;.:?!)\"”] |" + SEP + r"|\*Id\*\. |\bSee |\bsee |\battached to |\btransmitted in )$")
 CONT = re.compile(r"(?:,|;| and|,? and| to|–|-)? ?(?:docs?\. )?$")
 SERIES = re.compile(r"^w\.(aapd|ddf)-(\d{4})$")
 
@@ -362,7 +363,8 @@ def _head(text, start):
     at = TYPED.search(tail)
     while at:                       # the nearest head: "(n.1: memorandum in Lot 66 D 149). Memorandum from A to B, " has two
         m, at = at, TYPED.search(tail, at.start() + 1)
-    return m.group("head") if m and not OTHER.search(m.group("head")) else None
+    h = m.group("head") if m else ")"
+    return h if h.count(")") <= h.count("(") and not OTHER.search(h) else None      # "... not printed) and": the end of a parenthesis
 
 
 def found(series, text):

@@ -30,7 +30,7 @@ TITLES = ("Mrs", "Ms", "Mme", "Mlle", "Messrs", "Col", "Lt", "Maj", "Capt", "Bri
           "Gov", "Govs", "Sen", "Sens", "Reps", "Rev", "Msgr", "Prof")
 ABBR = re.compile(r"(?:\b(?:v|Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec|Pub|Rec|Cong|Res|Rep|Doc|No|Nos|no|nos|Stat|Op|Att|Gen|Sess|Mr|"
                   r"Dr|St|Jr|Sr|Ft|Mt|vol|vols|ed|eds|pt|doc|docs|supp|p|pp|n|nn|ch|sec|art|cl|U\.S|D\.C|N\.Y|"
-                  + "|".join(TITLES) + r"|[A-Z]))$")
+                  + "|".join(TITLES) + r"|[A-Z])|[.,:] Y[aeu])$")         # "I. Ye. Klimenko": the Russian letters' initials
 
 
 # "4 p.m." ends no sentence unless a note's own sentence follows it ("... at 4 p.m. Names: ..."): a time inside an item

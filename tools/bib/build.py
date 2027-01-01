@@ -21,6 +21,7 @@ from . import chron, dayorder, documents
 from . import permalink
 from . import conventions
 from . import oilworld
+from . import plaintable
 from . import religion
 from . import scores
 from . import boxscores
@@ -76,6 +77,8 @@ def thread_name(lst, slug):
     if not t:
         return slug
     par = t.get("parent")
+    if t.get("whole"):                       # its whole name, its parent's not said in full ("Kennedy: health")
+        return thread_label(t["whole"], t.get("us"))
     return f"{thread_name(lst, par)}: {thread_label(t['s'], t.get('us'))}" if par and par != slug \
         else thread_label(t["s"], t.get("us"))
 
@@ -470,6 +473,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     footed = lst.kind == "calendar" and not is_thread and isinstance(statement, str)
     pl = lst.kind == "calendar" and not is_thread   # its permalink mark (tools/bib/permalink.py, STYLE 1)
     pl_inlined = False
+    from . import initials
+    ini_c, ini_n = set(), set()         # the initials its line and its citation block have given (initials.py)
     statements = store.as_list(statement)
     for i, c in enumerate(statements):
         lead = rubric if (rubric and i == 0) else ""
@@ -486,6 +491,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             if footed:                    # the marks, after each run's last claim (footnotes.py, STYLE 1, 2, 6)
                 from . import footnotes
                 body, fns = footnotes.apply(series, e, c, body, _unit_renderer(series, text_html, year, later), anchor)
+        if pl:                                # initials at the page's first line with them: spelled out (initials.py)
+            body = initials.spell(series, e, body, "_first_ini_c", ini_c)
         if pl and i == len(statements) - 1:   # inline: after the text, outside its claims and footnote marks
             body2 = permalink.in_text(body, e["id"], site)
             pl_inlined, body = body2 != body, body2
@@ -512,10 +519,11 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
     if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
-        n = dayorder.with_see(lst, e, n or "")
-        if not fns:                     # the Code of the day, for a law the line cites (publaw.py, STYLE 7)
+        from . import perhaps           # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
+        n = perhaps.with_line(lst, e, dayorder.with_see(lst, e, n or ""))
+        if not fns:                     # the laws the line names, after the sources (publaw.py, STYLE 7)
             from . import publaw
-            n = publaw.with_code(e, n)
+            n = publaw.with_laws(e, n)
     n = year_qualified(series, n, year)
     fn_html = None
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)
@@ -528,7 +536,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         joined = works.with_first_cites(series, e, documents.cited(series, e, bare, docs_done))    # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, note_html)
-        n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
+        n = year_qualified(series, perhaps.with_line(lst, e, dayorder.with_see(lst, e, fns[2] or "")) if lst.kind == "calendar"
+                           else fns[2] or "", year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
         bare = (works.ordered(series, n) if fns or is_thread else n) if n else ""
@@ -550,19 +559,15 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         parts.append(see_also_html(lst, e))
     else:
         if fn_html:
-            parts.append(fn_html)
+            parts.append(initials.spell(series, e, fn_html, "_first_ini_n", ini_n) if pl else fn_html)
         where = ""
         if lst.kind == "calendar":          # "Places:", before "Names:" (tools/bib/placepages.py, STYLE 7)
             from . import placepages
             where = placepages.line(e)
         if n or where:
-            parts.append(f'<span class="n">{placepages.into_note(note_html(n) if n else "", where)}</span>'
-                         if where else f'<span class="n">{note_html(n)}</span>')
-        if lst.kind == "calendar":          # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
-            from . import perhaps
-            maybe = perhaps.line(lst, e)
-            if maybe:
-                parts.append(f'<span class="n">{text_html(year_qualified(series, maybe, year), "n")}</span>')
+            h = note_html(n) if n else ""
+            h = initials.spell(series, e, h, "_first_ini_n", ini_n) if pl else h
+            parts.append(f'<span class="n">{placepages.into_note(h, where) if where else h}</span>')
     if rubric is not None and lst.kind == "calendar" and e.get("thread"):   # the Names pages too (lives.py, STYLE 9)
         prog = program_html(series, lst, e, year, text_html)
         if prog:
@@ -896,14 +901,20 @@ def source_note(series, path):
 
 # ---------------------------------------------------------------- the compiled reader
 
+# The full stop that ends a "Names:" line: not an initial's ("V. V. Kuznetsov", "N. Ye. Titov"), nor an abbreviation's.
+NAMES_STOP = re.compile(r"\.\s+(?=(?:Check|See|Made public|Also|Characters)\b)|"
+                        r"(?<!(?<![^\W_])[^\W\d_a-z])(?<!^Y[aeu])(?<![.,] Y[aeu])(?<!(?<![^\W_])(?:Jr|Sr|Mr|Dr|St|Lt))"
+                        r"(?<!(?<![^\W_])(?:Mrs|Ste|Gen|Col|Adm))\.\s+(?=\S)|(?<=Mohammed V)\.\s+|(?<=Mohamed V)\.\s+")
+
+
 def names_line(text):
-    """A note's 'Names:' line parted: (where its names begin, the names, what follows them: the closing stop, or a
-    sentence after the line, 'Check: the hotel.'), or None."""
+    """A note's 'Names:' line parted: (where its names begin, the names, what follows them: the closing stop, or the
+    sentences after the line, 'Check: the hotel.', 'The order: after [[...]].'), or None."""
     m = re.search(r"Names: (.*)$", text, re.S)
     if not m:
         return None
     body = m.group(1)
-    cut = re.search(r"\.\s+(?=(?:Check|See|Made public|Also|Characters)\b)", body)
+    cut = NAMES_STOP.search(body)
     if not cut:
         cut = re.search(r"[.\s']*$", body)
     return m.start(1), body[:cut.start()], body[cut.start():]
@@ -920,6 +931,73 @@ def names_tokens(body):
             if tok.strip():
                 out.append((tok.strip(), ref))
     return out
+
+
+# a title a 'Names:' line writes for a name, where the entry tags its bearer
+TITLED = {"shah": "pahlavi-mohammed-reza", "harlech": "ormsby-gore-david", "caradon": "foot-hugh",
+          "home": "douglas-home-alec", "avon": "eden-anthony"}
+
+
+def loose_fit(token, key, names):
+    """Whether a 'Names:' token is a tagged person written otherwise than his name entry is, asked only of a token
+    nothing else settles and of a tag no other token of the line has taken: a State after a member's name ('Teague of
+    Texas'), a middle name or initial left out on either side ('Clarence Jones' of Clarence B. Jones, 'Alexis Johnson'
+    of U. Alexis Johnson), a suffix ('Herbst' of William Herbst Jr.), a surname of several words, a given name alone
+    ('Farah'), a title (TITLED). Every word of the token must be a word of the name, or an initial of one, and one of
+    them more than an initial."""
+    tok = re.sub(r"\s+of\s+(?:New |North |South |West |Rhode )?[A-Z][a-z]+$", "", HONOR.sub("", token).strip())
+    def cut(x):
+        return store.fold(re.sub(r"['’]", "", x)).replace("-", " ").split()
+    words = [w for w in cut(re.sub(r"^[Tt]he\s+", "", tok))
+             if w.rstrip(".") not in ("jr", "sr", "ii", "iii", "iv")]
+    words = [w.rstrip(".") for w in words]
+    if not words:
+        return False
+    if len(words) == 1 and TITLED.get(words[0]) == key:
+        return True
+    for n in names:
+        have = [w.rstrip(".") for w in cut(n.replace(",", " "))]
+        if len(have) == 1 and have == words[-1:] and all(len(w) < 3 for w in words[:-1]):
+            return True                                    # an entry under the surname alone, the line giving initials
+        if any(len(w) > 2 and w in have for w in words) and all(
+                w in have or len(w) == 1 and any(x.startswith(w) for x in have)
+                or any(len(x) == 1 and w.startswith(x) for x in have) for w in words):
+            return True
+    return False
+
+
+def _spelling(w):
+    """A surname less what its romanizations differ in: Strauß and Strauss, Michałowski, Churayev and Churaev,
+    Semyonov and Semenov, D'Aguiar."""
+    w = store.fold(w.replace("ß", "ss").replace("ł", "l").replace("Ł", "L").replace("Đ", "D").replace("đ", "d"))
+    w = re.sub(r"[^a-z]", "", w)
+    w = re.sub(r"y(?=[eo])|(?<=[aeiou])y(?=a)", "", w.replace("yo", "e"))
+    return re.sub(r"(.)\1", r"\1", w)
+
+
+def spelled_fit(token, names):
+    """Whether a token that fits no one in the series is a tagged person's surname otherwise romanized, asked as
+    loose_fit is: the surnames alike by _spelling, or but one letter in eight apart, and no given name or initial of
+    the token against the name's."""
+    import difflib
+    words = HONOR.sub("", re.sub(r"^[Tt]he\s+", "", token.strip())).split()
+    if not words:
+        return False
+    sur, lead = _spelling(words[-1]), [store.fold(w).strip(".") for w in words[:-1]]
+    if len(sur) < 4:
+        return False
+    for n in names:
+        last, _, given = n.partition(",")
+        if not given:
+            last, given = n.split()[-1], " ".join(n.split()[:-1])
+        has = _spelling(last)
+        if not (sur == has or len(has) > 4 and sur[:1] == has[:1]
+                and difflib.SequenceMatcher(None, sur, has).ratio() >= 0.875):
+            continue
+        g = [store.fold(x).strip(".") for x in given.split()]
+        if all(not g or any(x[:1] == y[:1] for y in g) for x in lead):
+            return True
+    return False
 
 
 @functools.lru_cache(maxsize=None)
@@ -1256,10 +1334,26 @@ class Linker:
         return list(memo[key])
 
     def _names_resolved(self, tokens, tags=()):
+        if tags:                                           # a tag's key that is a form joined in another entry: his
+            self._tag_names()
+            from . import lives as L
+            alias = L._CACHE.get("frus-alias", {})
+            tags = {alias.get(k, k) for k in tags}
         out = [self.who_named(t, tags) for t in tokens]
         for _ in range(2):
             taken = {h[1] for h in out if h}
             out = [h or self.who_named(t, tags, taken) for t, h in zip(tokens, out)]
+        if tags and not all(out):
+            tn, used = self._tag_names(), {h[1].rsplit("#", 1)[-1] for h in out if h}
+            free = [k for k in tags if k in tn and k not in used]
+            for i, h in enumerate(out):                    # a name the line lists and the entry tags, written otherwise
+                fits = [] if h else [k for k in free if loose_fit(tokens[i], k, tn[k][1])]
+                if not h and not fits:
+                    fits = [k for k in free if spelled_fit(tokens[i], tn[k][1])]
+                    if fits and self._named_hits(tokens[i]):        # the series has the name as it is written: his, or no one's
+                        fits = []
+                if len(fits) == 1:
+                    out[i] = (None, tn[fits[0]][0])
         return out
 
     def names_markup(self, chunk, key, internal=True, tags=None, entry=None):
@@ -1873,6 +1967,7 @@ def _run(series, which=None, state=None):
                 page = governors.inject(page, series)
                 page = legislatures.inject(page, series)
                 page = oilworld.inject(page, series)
+                page = plaintable.inject(page, series)
                 page = religion.inject(page, series)
                 page = scores.inject(page, series)
                 page = boxscores.inject(page, series)

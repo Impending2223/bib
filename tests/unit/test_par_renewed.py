@@ -45,3 +45,24 @@ def test_a_renewed_worker_killed_at_once_is_an_error():
 def test_a_worker_killed_is_an_error():
     with pytest.raises(RuntimeError, match="killed"):
         par.spread(lambda x: os.kill(os.getpid(), 9) if x == 3 else x, range(10))
+
+
+def test_a_worker_that_leaves_without_a_word_is_an_error():
+    with pytest.raises(RuntimeError, match="never done"):
+        par.spread(lambda x: os._exit(0) if x == 3 else x, range(10))
+
+
+def test_what_cannot_be_sent_is_an_error():
+    with pytest.raises(RuntimeError, match="par: "):
+        par.spread(lambda x: (lambda: x), range(10))
+
+
+def test_no_threads_and_nothing_left_behind():
+    """STYLE 7, and a generator left before its end takes its workers with it."""
+    import multiprocessing
+    import threading
+    threads = threading.active_count()
+    got = par.each(lambda x: x, range(60))
+    assert next(got) == 0 and threading.active_count() == threads and multiprocessing.active_children()
+    got.close()
+    assert not multiprocessing.active_children() and not par._ENDS

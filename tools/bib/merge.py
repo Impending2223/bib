@@ -454,7 +454,8 @@ def op_add(series, body, source, report, touched):
     if sec is None:
         report.add("error", eid, "say which section (section: II.D, or a date in range)")
         return
-    dups = find_duplicates(series, lst, e)
+    known = {str(i) for i in store.as_list(body.get("distinct"))}     # the reader compared them (patchcheck STYLE 29)
+    dups = [i for i in find_duplicates(series, lst, e) if i not in known]
     if dups:
         e.setdefault("conflict", []).append({"kind": "duplicate", "of": dups, "from": source})
     if body.get("after") and series.get(body["after"]) and series.get(body["after"])[1] is sec:
@@ -745,7 +746,13 @@ def combine(series, keep_id, drop_id, source, report, touched):
         a, b = keep.get(f), drop.get(f)
         if b is None or a == b or (f == "part_of" and str(b) == keep_id):      # a part folded into its own whole
             continue
-        if a is None:
+        if f == "us_laws":                                # the laws the line kept names (publaw.py, STYLE 7)
+            from . import publaw
+            lines = " ".join([str(new.get("c") or "")] + [str(x["theirs"]) for x in conflicts if x.get("field") == "c"])
+            both = {**{pl: w for pl, w in b.items() if publaw.stands(w, lines)}, **(a or {})}
+            if both:
+                new[f] = both
+        elif a is None:
             new[f] = b
         elif f == "n" and store.fold(plain(b)) in store.fold(plain(a)):
             continue

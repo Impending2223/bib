@@ -40,7 +40,7 @@ Under 400 words, a source at a time: the copy and its offset; cites held up, by 
 ## The faults found most often
 
 Check your patch against each before you report.
-1. Passing an item over on a ground C10 does not give ("no day", "a lead", "adds nothing", "family matters"). An item dated however loosely (a year, a season, "by" a report's day) is dated (C6).
+1. Passing an item over on a ground C10 does not give ("no day", "a lead", "adds nothing", "family matters"), or dating it by the year alone without the four steps of C6.
 2. Calling a unit "not found" without a search by date, name and thread.
 3. Words the page does not give: a guessed reading of a foreign name, a place, an hour, a figure, the author's judgment.
 4. "No name entry" or "no card" without a search in pinyin and in characters.
