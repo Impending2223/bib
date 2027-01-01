@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The nations' threads under their regions (the owner, Jan. 1, 2027: "bring them back for the top-level nations, but
 *suppress* their inline display"). Writes `region:` on each thread below in lists/cal/th.yaml, moves North Africa's
-threads from Africa's to the Middle East's, and puts the file in the order of check.thread_key. Run again after a new
+threads from Africa's to the Middle East's, and puts the file in the order of check.thread_key (the United States' threads first). Run again after a new
 nation's thread is added to REGIONS: it changes nothing that is already right.
 
     python3 tools/threads/regions.py [--dry]

@@ -94,8 +94,11 @@ def sort_title(lst, slug):
     def full(s):
         t = T[s]
         name = thread_label(t["s"], t.get("us"))
+        us = US_PREFIX if plain(str(t["s"])).startswith(US_PREFIX) else ""
         if t.get("sort"):
-            return plain(str(t["sort"]))
+            return us + plain(str(t["sort"])).removesuffix(" (U.S.)")
+        if us:
+            return us + thread_label(t["s"])
         if t.get("region"):
             return f"{t['region']}: {name}"
         return f"{full(t['parent'])}: {name}" if t.get("parent") in T and t["parent"] != s else name
