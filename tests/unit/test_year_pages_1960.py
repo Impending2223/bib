@@ -28,6 +28,15 @@ def test_loose_fit_refuses_another(token, key, names):
     assert not build.loose_fit(token, key, names)
 
 
+@pytest.mark.parametrize("token,names,fits", [
+    ("Strauß", ["Strauss, Franz Josef"], True), ("Churayev", ["Churaev"], True), ("Semyonov", ["Semenov, Vladimir S."], True),
+    ("D'Aguiar", ["D'Aguiar, Peter S."], True), ("Michałowski", ["Michalowski, Jerzy"], True),
+    ("Novikov", ["A. E. Biryukov"], False), ("Hill", ["Hall, Leonard W."], False), ("V. Semyonov", ["Semenov, Nikolai"], False),
+])
+def test_spelled_fit(token, names, fits):
+    assert build.spelled_fit(token, names) is fits
+
+
 def test_plain_table(tmp_path, monkeypatch):
     (tmp_path / "cities.yaml").write_text(
         "title: Cities\ngroups: [['', 1], [Change, 2]]\ncolumns: [City, White, Nonwhite]\n"

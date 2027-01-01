@@ -961,6 +961,40 @@ def loose_fit(token, key, names):
     return False
 
 
+def _spelling(w):
+    """A surname less what its romanizations differ in: Strauß and Strauss, Michałowski, Churayev and Churaev,
+    Semyonov and Semenov, D'Aguiar."""
+    w = store.fold(w.replace("ß", "ss").replace("ł", "l").replace("Ł", "L").replace("Đ", "D").replace("đ", "d"))
+    w = re.sub(r"[^a-z]", "", w)
+    w = re.sub(r"y(?=[eo])|(?<=[aeiou])y(?=a)", "", w.replace("yo", "e"))
+    return re.sub(r"(.)\1", r"\1", w)
+
+
+def spelled_fit(token, names):
+    """Whether a token that fits no one in the series is a tagged person's surname otherwise romanized, asked as
+    loose_fit is: the surnames alike by _spelling, or but one letter in eight apart, and no given name or initial of
+    the token against the name's."""
+    import difflib
+    words = HONOR.sub("", re.sub(r"^[Tt]he\s+", "", token.strip())).split()
+    if not words:
+        return False
+    sur, lead = _spelling(words[-1]), [store.fold(w).strip(".") for w in words[:-1]]
+    if len(sur) < 4:
+        return False
+    for n in names:
+        last, _, given = n.partition(",")
+        if not given:
+            last, given = n.split()[-1], " ".join(n.split()[:-1])
+        has = _spelling(last)
+        if not (sur == has or len(has) > 4 and sur[:1] == has[:1]
+                and difflib.SequenceMatcher(None, sur, has).ratio() >= 0.875):
+            continue
+        g = [store.fold(x).strip(".") for x in given.split()]
+        if all(not g or any(x[:1] == y[:1] for y in g) for x in lead):
+            return True
+    return False
+
+
 @functools.lru_cache(maxsize=None)
 def token_words(token):
     """A 'Names:' token's words, folded, a part in parentheses dropped (Linker._token_fits). Not to be changed."""
@@ -1295,6 +1329,11 @@ class Linker:
         return list(memo[key])
 
     def _names_resolved(self, tokens, tags=()):
+        if tags:                                           # a tag's key that is a form joined in another entry: his
+            self._tag_names()
+            from . import lives as L
+            alias = L._CACHE.get("frus-alias", {})
+            tags = {alias.get(k, k) for k in tags}
         out = [self.who_named(t, tags) for t in tokens]
         for _ in range(2):
             taken = {h[1] for h in out if h}
@@ -1304,6 +1343,10 @@ class Linker:
             free = [k for k in tags if k in tn and k not in used]
             for i, h in enumerate(out):                    # a name the line lists and the entry tags, written otherwise
                 fits = [] if h else [k for k in free if loose_fit(tokens[i], k, tn[k][1])]
+                if not h and not fits:
+                    fits = [k for k in free if spelled_fit(tokens[i], tn[k][1])]
+                    if fits and self._named_hits(tokens[i]):        # the series has the name as it is written: his, or no one's
+                        fits = []
                 if len(fits) == 1:
                     out[i] = (None, tn[fits[0]][0])
         return out
