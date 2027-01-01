@@ -43,7 +43,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R2 | C4 [23f0] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [082f] |
-| R5 to R16, R13 | C5 [f2e4]; the press list: `notes/guide/reading.md`, "The press" |
+| R5 to R16, R13 | C5 [bf02]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [49ee] |
 | R17, R25b | C7 [d548] |
 | R8a | C9 [e0be] |
@@ -65,7 +65,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R31 | C24 [28c5] |
 | R32, R34 | C25 [05f5]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
-| R24 | C27 [9ea0] |
+| R24 | C27 [aca6] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
 | R35 to R43 | C30 [d046]; `notes/guide/reading.md`, "Witnesses" |
