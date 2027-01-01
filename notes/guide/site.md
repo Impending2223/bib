@@ -25,6 +25,7 @@ Decisions on the site's layout the owner approved, and the code that carries the
 
 ## Thread pages
 
+- The order of the threads, in their lists and in a day's entries: the United States' threads, then the world's, a nation under its region (the owner, Jan. 1, 2027). The title a thread is filed by ("Africa: Ghana", "U.S.: Defense") stands in grey brackets beside its name on the lists of threads and on its own page. It is not shown in the navigator or in an entry. Code: `build.sort_title`, `check.thread_key`; the regions: `tools/threads/regions.py`.
 - A parent thread's page lists only its own entries. Code: `tools/bib/threads.py` STYLE 1 and 9.
 - At its head the parent's page names every thread under it that has a page. Each is linked, with its count and the span of its dates. A subthread is named after the page's thread ("Split with Moscow: Polemic" on the page of "China: Foreign affairs").
 - Where the two numbers differ, a count gives both: the thread's own entries, and the entries of the thread and every thread under it, each entry counted once.

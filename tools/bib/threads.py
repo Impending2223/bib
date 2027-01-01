@@ -71,6 +71,8 @@ STYLE
     (the owner, Dec. 29, 2026: "global; with its own thread page to 'inherit' the national X threads"), and its head
     names them. The entries themselves take the national thread alone; the calendar's index dates each thread by its
     own entries, as before.
+12. The title a thread is filed by, where its name is another ("Ghana [Africa: Ghana]", "Defense [U.S.: Defense]"; the
+    owner, Jan. 1, 2027), in grey brackets in threads.html and at the head of its page (build.sort_title).
 """
 import datetime
 import html
