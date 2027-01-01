@@ -33,3 +33,5 @@ Of 1,366 pairs, 37 were struck and 40 given another leader; some 96 in 100 were 
 ## Cost
 
 January: $0.38 for 100 entries, about half of it the agents.
+
+February $15.50, March $18.30 ($0.40 for 100), April $12.20 ($0.34), May $13.60 ($0.38).
