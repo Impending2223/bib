@@ -99,3 +99,13 @@ By `tools/readrun/leftovers.py`, over the entries that cite the House report, S.
 | No place | 684 |
 
 The sentences without a verb were not recounted. The counts are a script's; some entries will prove to need nothing. Paused by the queue session on the owner's word, before any agent began. The plan: sheets of each printed page's text with its registered notes, and the entries that rest on it by sentences; an agent says which sentence each note bears, looking at the page's image where the mark is garbled (Garrow); `via` rows written from the answers by `join_notes.py`'s `put`.
+
+## Jan. 1, 2027: what goes after what, September to December 1960
+
+The job from the queue session on the owner's word ("Yes, with the same care as January."). Steps: `notes/sequence/2027/README.md`. One record a month there (`1960-09.md` ...), one log of what was struck (`struck-1960-09.tsv` ...), the leading events in `leading-1960-09.txt` to `-12.txt`.
+
+- September: merged.
+- October: thirteen sheets; the 1st to the 8th read, not applied.
+- November, December: eleven and nine sheets made, no agent begun.
+
+The recount's mending above waits until this is done; *Bearing the Cross* and the readings after it stay on hold.
