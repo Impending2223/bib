@@ -565,8 +565,7 @@ ol.e .n{font-size:.88rem;line-height:1.42}
 # "Names:" and "Check:", where the note has none), in the footnotes' layout and the one block's alike: 'what, where
 # (cited by [[card]], 257 n.4)', through the edge from a work the note cites, at a page the note cites it at where
 # one is (its `at`, the note's letter dropped: "n.4f" is the book's note 4; a note keyed by its words, the page alone);
-# the record's own "cited by", "as X cites it", "repository not given", "published" go where the edge supplies the
-# cited-by; a passage of a work with a card is that card at its page. Never a double (DOUBLES): a record is left out
+# the rows say who cites a record by their edges alone (witnesses.py, STYLE 5b), and nothing is hidden here; a passage of a work with a card is that card at its page. Never a double (DOUBLES): a record is left out
 # when the note already holds it in its own words (its numbers and most of its words; its head; the note's shorter
 # form of it; its title; its parties and day; its file's or message's number), or by its place (the same card at that
 # page and note, as many items as records, else the item's closest record), or as a card the note cites; when the
