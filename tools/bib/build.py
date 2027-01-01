@@ -507,7 +507,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
 
     def note_html(t):                   # "De Gaulle" where a citation opens its sentence (citeform.py, STYLE 6)
         t = documents.named(series, e, t, arch_done)
-        h = documents.one_stop(text_html(t, "n"))
+        h = dayorder.folded_runs(documents.one_stop(text_html(t, "n")))
         if lst.kind != "calendar":
             return h
         from . import citeform

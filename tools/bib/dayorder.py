@@ -80,6 +80,9 @@ STYLE
    `see_as: delivered` on the entry of the handing-over, so the letter's entry reads "See Mar. 4 (delivered)", and
    `see_as: dated` on the letter's. Nothing is written into the data: the build makes the sentence. check
    [day-order]: `see_as` a few plain words (at most six; no brackets, links, parentheses or full stop).
+9. Many followers (Jan. 1, 2027: Bonn's statement of Jan. 2, 1960, has 59): where more than MANY entries follow one, its
+   "See" gives the entries it follows, then "59 entries that follow", which opens the run on a tap (folded_runs). Each
+   follower's own note still points back to it.
 """
 import datetime
 import re
@@ -334,6 +337,10 @@ def see_as_ok(v):
     return isinstance(v, str) and bool(SEE_AS.match(v.strip())) and v == v.strip() and len(v.split()) <= 6
 
 
+MANY = 6                                            # STYLE 9
+OPEN, MID, CLOSE = "\ue0f0", "\ue0f1", "\ue0f2"      # a folded run, until folded_runs() makes its HTML
+
+
 _SEE = {}
 
 
@@ -372,14 +379,24 @@ def see_sentence(lst, e, text=""):
     if not others:
         return ""
     linked = {x.strip() for x in re.findall(r"\[\[([^\]|]+)", text or "")}
+    later = {o for o in others if {e["id"], *(e.get("aliases") or [])} & set(store.as_list(idx[o].get("follows")))}
     items = []
     for o in others:
         g = idx[o]
         if o in linked or linked & set(g.get("aliases") or []):
             continue
         words = g.get("see_as")
-        items.append(f"[[{o}]] ({words})" if see_as_ok(words) else f"[[{o}]]")
-    return f"See {'; '.join(items)}." if items else ""
+        items.append((o in later, f"[[{o}]] ({words})" if see_as_ok(words) else f"[[{o}]]"))
+    after = [x for late, x in items if late]
+    if len(after) <= MANY:
+        return f"See {'; '.join(x for _, x in items)}." if items else ""
+    run = f"{OPEN}{len(after)} entries that follow{MID}{'; '.join(after)}{CLOSE}"
+    return f"See {'; '.join([x for late, x in items if not late] + [run])}."
+
+
+def folded_runs(html):
+    """A note's HTML with each long run of followers (STYLE 9) folded: its count, and the run on a tap."""
+    return (html.replace(OPEN, '<details class="seel"><summary>').replace(MID, "</summary> ").replace(CLOSE, "</details>"))
 
 
 def with_see(lst, e, text):
