@@ -18,6 +18,6 @@ Since the owner's words of Jan. 1 (the place before the day): first `tools/dates
 | 83 whose page would settle them | pages-1, -2, -3 | all read: 32 placed, 45 stay by the year, 6 need a source not at hand (`pages-3.tsv`, "book") |
 | 1,482 dated by a month, with a word of time in the line | months-01 to -12 | 1,482 read, 559 placed or linked; the doubles and splits found, `year-lists/places/left-months.tsv`, are not yet settled |
 
-Of 2,601 with nothing but the year, 1,726 are left, most of them conditions that held all year, or acts no source dates more closely.
+Of 2,601 with nothing but the year, 1,643 are left, most of them conditions that held all year, or acts no source dates more closely.
 
 The lists already looked at page by page: `year-lists/`. A plain "early", "mid", "late" or season with another day than the ruling's: `tools/dates/ruled_at.py` (527 set; 309 with readers, ruled-1 and -2).
