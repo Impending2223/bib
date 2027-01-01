@@ -19,6 +19,12 @@ def test_the_first_work_before_made_public():
     assert y.book("The paper. Made public: [[w.one]], 5.") == "-"
 
 
+def test_frus_goes_by_its_documents():
+    n = "[FRUS 1961–63, XIV, doc. 18](https://x) (recalled). See [FRUS 1961–63, XIV, doc. 20](https://y)."
+    assert y.book(n) == "FRUS"
+    assert y.pages(n, "FRUS") == "1961–63, XIV, doc. 18; 1961–63, XIV, doc. 20"
+
+
 def test_pages():
     assert y.pages("[[w.one]], 5–7, 9; x (cited by [[w.one]], 120).", "one") == "5–7, 9, 120"
     assert y.pages("[[w.one]], plates.", "one") == ""

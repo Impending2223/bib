@@ -8,8 +8,8 @@ Dec. 31, 2026, and Jan. 1, 2027, rules/owner-words/; the pilot: notes/book-check
 STYLE
 1. In scope: a calendar entry whose `date` is a year and whose `when` is that year and nothing more ("1960"). A
    `when` that bounds it ("1960, by spring"), an `at:` and a span ("1960–61") are out: they were looked at once.
-2. An entry goes to the first work its note cites by card, before "Made public:"; one that cites none goes to "-".
-   It is listed once.
+2. An entry goes to the first work its note cites by card, before "Made public:"; one that cites none, to FRUS if it
+   cites a document there (its pages are then the volume and document), else to "-". It is listed once.
 3. A list's columns: the entry, its year, the pages of the book its note gives, and the dates its line and note
    hold (HINT), which may be another matter's: they are for the reader to weigh, and nothing is dated from them
    here. Few entries could be: of 323 with a date in the line or note, most were the date of a source, not of the act.
@@ -26,6 +26,7 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 CARD = re.compile(r"\[\[w\.([\w.-]+)\]\]")
+FRUS = re.compile(r"\[FRUS ([^\]]+)\]")
 MONTH = r"(?:Jan\.|Feb\.|Mar\.|Apr\.|May|June|July|Aug\.|Sept\.|Oct\.|Nov\.|Dec\.)"
 HINT = re.compile(rf"(?:(?:[Bb]y|[Bb]efore|[Aa]fter|[Ee]arly|[Mm]id-|[Ll]ate)[ ]?)?\b{MONTH}(?: \d{{1,2}})?(?:, \d{{4}}|(?= \d{{4}}) \d{{4}})?"
                   r"|\b(?:spring|summer|autumn|winter)\b(?: of \d{4})?")
@@ -44,12 +45,14 @@ def own(note):
 
 def book(note):
     m = CARD.search(own(note))
-    return m.group(1) if m else "-"
+    return m.group(1) if m else "FRUS" if FRUS.search(own(note)) else "-"
 
 
 def pages(note, card):
     out = []
     n = own(note)
+    if card == "FRUS":
+        return "; ".join(dict.fromkeys(FRUS.findall(n)))
     for m in re.finditer(re.escape(f"[[w.{card}]]"), n):
         p = PAGES.match(n[m.end():])
         if p and p.group(1) not in out:
@@ -85,7 +88,7 @@ def parts(rows, n):
     out, i = [], 0
     for k in range(n, 0, -1):
         j = i + -(-(len(rows) - i) // k)
-        while 0 < j < len(rows) and first_page(rows[j][2]) == first_page(rows[j - 1][2]):
+        while 0 < j < len(rows) and rows[j][2] == rows[j - 1][2]:
             j += 1
         out.append(rows[i:j])
         i = j
@@ -113,11 +116,13 @@ def main(argv=None):
         if c not in L:
             print(f"{c}: no entry dated by a bare year", file=sys.stderr)
             return 1
+        if c == "FRUS":
+            L[c].sort(key=lambda r: r[2])
         ps = parts(L[c], a.parts)
         for k, rows in enumerate(ps, 1):
             p = os.path.join(a.dir, f"{c}{'-' + str(k) if len(ps) > 1 else ''}.tsv")
             with open(p, "w", encoding="utf-8") as f:
-                f.write(f"entry\tyear\tpages of w.{c} it cites\tdates in its line and note\n")
+                f.write(f"entry\tyear\t{'documents' if c == 'FRUS' else f'pages of w.{c}'} it cites\tdates in its line and note\n")
                 f.writelines("\t".join(r) + "\n" for r in rows)
             print(p, len(rows))
     return 0
