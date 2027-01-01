@@ -41,7 +41,8 @@ STYLE
     an error. Letters stay the labels of the units as computed (the mechanical map, `claims show`).
  5. The mechanical map, from the note as written under the owner's rule "omission implies" (CLAUDE.md, "What each
     source stands for"): a work read (with its pinpoint, a number or a link: is_pin) and no parenthetical, `all`; with one, `?`; a link in the
-    note's sources, `all`; a link in `c` (a statute, a case), the unit holding it; an unlinked item, no row (in the notes it is nearly always
+    note's sources, `all`; a link in `c` (a vote, a case), the unit holding it; a law the line names (`us_laws`: publaw.py,
+    STYLE 7), by its address, the unit that names it; an unlinked item, no row (in the notes it is nearly always
     prose, a work's version of the event; a reader's map names an unlinked source by its first words). The note's
     sources are its sentences other than "To check:", "See ...", "Names:", "Check:", "Made public:" and the pointers
     ("Reply:", "The order:", "Bibliography:", "Statute (", "Opinion (").
@@ -563,6 +564,22 @@ def item_key(item):
     return ("text", " ".join(item.split()[:4]))
 
 
+def laws(e, us=None):
+    """[(its address, the unit that names it)]: the public laws the entry cites (publaw.py, STYLE 7)."""
+    if not e.get("us_laws"):
+        return []
+    from . import publaw
+    us, out = us if us is not None else units(e.get("c") or ""), []
+    ends, at = [], 0
+    for u in us:
+        at = max(at, (e["c"].find(u, at)) + len(u))
+        ends.append(at)
+    for pl, _, k, _ in publaw.named(e):
+        if us and publaw.url(pl):
+            out.append((publaw.url(pl), next((i for i, x in enumerate(ends) if k < x), len(us) - 1)))
+    return out
+
+
 def mechanical(e):
     """The mechanical map (STYLE 5): {c, rows} or None where the note names no source."""
     c, rows = e.get("c") or "", []
@@ -582,6 +599,8 @@ def mechanical(e):
     for i, u in enumerate(us):
         for lk in LINK.finditer(u):
             rows.append(f"{lk.group(2)}: {LETTERS[i]}")
+    for url, i in laws(e, us):               # a law the line names, cited by its page in the Statutes (publaw.py, STYLE 7)
+        rows.append(f"{url}: {LETTERS[i]}")
     seen, out = set(), []
     for r in rows:
         if r not in seen:
@@ -694,7 +713,7 @@ def resolve(e, cards=None):
             item = next((it for it in srcs if any(m.group(2) == key for m in LINK.finditer(it))), None)
         if kind == "url" and item is None:
             lk = next((m for m in LINK.finditer(e.get("c") or "") if m.group(2) == key), None)
-            item = lk.group(0) if lk else None
+            item = lk.group(0) if lk else next((f"[{key}]({key})" for x, _ in laws(e) if x == key), None)
         out.append((r, kind, key, pin, note, u, item))
     return out
 

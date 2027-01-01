@@ -6,7 +6,8 @@ STYLE
     quoted attribute value does not end the tag), and not
     the contents of <script>, <style>, <pre>, <code> or <textarea>. Entities that stand for a quotation mark in text
     (&quot; &#34; &#39; &#x27; &apos;) are curled as the characters are.
- 2. A double quotation mark opens at the start of the text or after a space, an opening bracket, a dash, or an
+ 2. A double quotation mark opens at the start of the text or after a space (an entity's too: a footnote's number and its
+    &ensp;), an opening bracket, a dash, or an
     opening mark; it closes elsewhere. A single mark is an apostrophe (’) unless it opens a quotation by the same rule
     and is followed by a letter; an elision written with an apostrophe first stays ’ ('60s, '64, 'n', 'em, 'tis,
     'twas, 'til, 'cause).
@@ -24,6 +25,7 @@ import re
 SKIP = ("script", "style", "pre", "code", "textarea")
 OPENERS = set(" \t\n\r ([{—–-/“‘")
 ELISIONS = re.compile(r"(?:\d\d(?:s|\b)|n'|em\b|tis\b|twas\b|til\b|cause\b)", re.I)
+SPACE = re.compile(r"&(?:ensp|emsp|thinsp|nbsp|#160);$")
 ENT = re.compile(r"&(?:quot|#34|#x22|#39|#x27|apos);", re.I)
 # a tag runs to the first '>' outside a quoted attribute value (onclick="...forEach(d=>d.open=true)")
 TAG = r"<(/?)([a-zA-Z][a-zA-Z0-9]*)\b(?:[^>\"']|\"[^\"]*\"|'[^']*')*>"
@@ -38,6 +40,8 @@ def _curl(text, prev, fresh=False):
     out = []
     for i, ch in enumerate(text):
         before = out[-1] if out else prev
+        if before == ";" and ch in "\"'" and SPACE.search("".join(out[-8:])):
+            before = " "
         if i == 0 and fresh and text[1:2].isalnum() and (ch == '"' or fresh == "open" and not (prev or " ").isalnum()):
             before = ""
         if ch == '"':
@@ -50,7 +54,11 @@ def _curl(text, prev, fresh=False):
             ch = "‘" if opening else "’"
         out.append(ch)
     s = "".join(out)
-    return s, (s[-1] if s else prev)
+    return s, (_last(s) if s else prev)
+
+
+def _last(s):
+    return " " if SPACE.search(s[-8:]) else s[-1]
 
 
 def smarten(page):
@@ -74,7 +82,7 @@ def smarten(page):
         if "'" in tok or '"' in tok or "&" in tok:
             tok, prev = _curl(tok, prev, fresh)
         elif tok:
-            prev = tok[-1]
+            prev = _last(tok)
         fresh = False
         out.append(tok)
     return "".join(out)

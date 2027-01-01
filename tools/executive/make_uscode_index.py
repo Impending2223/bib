@@ -43,14 +43,27 @@ def sec_key(s):
     return (int(m.group(1)), m.group(2)) if m else (0, s)
 
 
+NAME = re.compile(r'(\d+) U\.S\.C\. (§§?) (\w[\w\-–() ]*?)\s*\((?:Suppl?\. (\d+)|\d{4}\b)')
+
+
+def parse(name):
+    """(title, first section, last, supplement) of an item's name, or None. The Library writes "133z-15" as "133z(15)":
+    "5 U.S.C. §§ 1-133z(15) (Suppl. 4 1958)" is §§ 1 to 133z-15 of Supplement IV."""
+    m = NAME.search(name)
+    if not m:
+        return None
+    secs = re.sub(r'\s*[-–]\s*', '-', re.sub(r'\((\w+)\)', r'~\1', m[3]))      # ~: the dash within a section
+    return int(m[1]), *(x.replace('~', '-') for x in split_range(secs, m[2] == '§§')), int(m[4] or 0)
+
+
 def resplit():
     """Redo the ranges of an existing index from its item names, without the network."""
     d = json.load(open(OUT, encoding='utf-8'))
-    for ed, items in d.items():
+    for items in d.values():
         for it in items:
-            m = re.search(r'U\.S\.C\. (§§?) ([\w\-]+)(?:\s*[-–]\s*([\w\-]+))?', it['name'])
-            if m:
-                it['from'], it['to'] = (m.group(2), m.group(3)) if m.group(3) else split_range(m.group(2), m.group(1) == '§§')
+            if p := parse(it['name']):
+                it['from'], it['to'], it['supp'] = p[1:]
+        items.sort(key=lambda x: (x['supp'], x['title'], sec_key(x['from'])))
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(d, f, ensure_ascii=False, indent=0)
 
@@ -68,14 +81,10 @@ def main():
                 if f'/uscode{ed}-' not in iid:
                     continue
                 t = r.get('title', '')
-                m = re.search(r'(\d+) U\.S\.C\. §§? ([\w\-]+)(?:\s*[-–]\s*([\w\-]+))?\s*\(([^)]*)\)', t)
-                if not m:
-                    continue
-                sup = re.search(r'Suppl?\. (\d+)', m.group(4))
-                lo_, hi_ = split_range(m.group(2), m.group(2) and '§§' in t) if not m.group(3) else (m.group(2), m.group(3))
-                items.append({'title': int(m.group(1)), 'from': lo_, 'to': hi_,
-                              'supp': int(sup.group(1)) if sup else 0, 'url': r.get('url') or iid,
-                              'name': t.replace('United States Code: ', '')})
+                p = parse(t)
+                if p:
+                    items.append({'title': p[0], 'from': p[1], 'to': p[2], 'supp': p[3], 'url': r.get('url') or iid,
+                                  'name': t.replace('United States Code: ', '')})
             pg = d.get('pagination', {})
             if not pg.get('next'):
                 break

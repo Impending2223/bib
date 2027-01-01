@@ -359,7 +359,7 @@ def text_problems(text, bound=True):
         if before and (before.isalnum() or before in ":,"):
             out.append(("error", f"a quotation inside an item's title in double marks, so that only \"{m.group('py')}\" "
                                  "reads as the title: single marks inside it, in the English too (C24; the owner, "
-                                 "Dec. 20, 2026)"))
+                                 "Dec. 20, 2026); by hand, in the entry: no script mends it"))
         if not m.group("tr"):
             out.append(("warn", f"no English for the item \"{m.group('py')}\": a reader adds it"))
     return out

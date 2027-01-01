@@ -7,7 +7,7 @@ Read a section when your task touches it.
 ## The records
 
 Cite the primary record, read and linked (C21), in these forms and from these places:
-- The statute, "[77 Stat. 56](…)"; the session laws; a treaty by U.S.T. and U.N.T.S.
+- The session laws; a treaty by U.S.T. and U.N.T.S. A public law is only named: a script adds its cite (`entries.md`, "House style").
 - The Public Papers, "Title, [1961 Pub. Papers 1](…) (Jan. 20, 1961)" (`notes/guide/public-papers.md`). APP, linked, only where the Papers do not print the document (orders, proclamations, platforms, the campaign of 1960).
 - The Federal Register. The Congressional Record by chamber and day, "[106 Cong. Rec. 13,819](…) (1960)".
 - A hearing: govinfo; the Daily Digest's rows (`daybook/committees/`) give its day and page.
@@ -105,7 +105,7 @@ The run of cites. A semicolon within a run of cites. A period ends the run: befo
 
 A work is its card with its pinpoint after it: `[[w.gibbons-u-s-government-and]], II, 84–85`. Pinpoints in Bluebook's form ("123–25"; "45, 211"). A work cited for the event as a whole goes at the end of the run; the build orders the run.
 
-Titles. Inside a title the word "from" is written in lower case, as the Bluebook's rule 8(a) has it, unless it is the title's first word or follows a colon: "Telegram from the Embassy in Saigon to the Department of State", "Return from the Moon", a headline, ours in English included (the owner, Dec. 19, 2026; `tools/cites/title_case.py`; `./bib check` warns [title-case]).
+Titles. Inside a title the word "from" is written in lower case, as the Bluebook's rule 8(a) has it, unless it is the title's first word or follows a colon: "Telegram from the Embassy in Saigon to the Department of State", "Return from the Moon", a headline, ours in English included (the owner, Dec. 19, 2026; `./bib tidy` writes it, by `tools/cites/title_case.py`).
 
 FRUS. A single document, linked whole: "[FRUS 1958–60, XIV, doc. 127](…)". Several documents in one cite, the numbers alone linked: "FRUS 1958–60, XII, docs. [297](…), [298](…)".
 

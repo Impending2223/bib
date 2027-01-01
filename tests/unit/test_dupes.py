@@ -56,10 +56,12 @@ def test_meets_other_span():
 
 
 @pytest.mark.parametrize("date,when,other,loose,width,want", [
+    ("1961", "1961", "1961-06-03", False, 1, False),
+    ("1961", "1961", "1961-06-03", True, 1, True),         # loose: every day of its year (Dec. 31, 2026)
+    ("1961", "1961", "1960-12-31", True, 1, False),
     ("1961", "1961", "1961", False, 1, True),              # year-dated with year-dated
     ("1961", "1961", "1961-06", False, 1, False),
     ("1961", "1961", "1961-06", True, 1, True),            # loose: the months of its year
-    ("1961", "1961", "1961-06-03", True, 1, False),        # never the days of a year
     ("1961-06", "June", "1961", True, 1, True),
     ("1961-06", "June", "1961-06-30", True, 1, True),      # loose: the days of its month
     ("1961-06", "June", "1961-07-01", True, 1, False),
@@ -119,14 +121,14 @@ def test_shared_thread_also():
     a = it("a", "1961-06-03", thread="berlin", c="one two three")
     b = it("b", "1961-06-04", thread="vienna", also=["berlin"], c="four five six")
     score, keys = dupes.shared(a, b)
-    assert keys == ["thread:berlin"] and score == 3
+    assert keys == ["thread:berlin"] and score == 1.65              # 0.33 times a thread's weight
 
 
 def test_shared_name_and_place():
     a = it("a", "1961-06-03", thread="x", tags=["name:rusk-dean"], place="vienna")
     b = it("b", "1961-06-03", thread="y", tags=["name:rusk-dean", "topic:z"], place=["vienna", "paris"])
     score, keys = dupes.shared(a, b)
-    assert keys == ["name:rusk-dean", "place:vienna"] and score == 2 + 1 + 1
+    assert keys == ["name:rusk-dean", "place:vienna"] and score == pytest.approx(0.085 * 7 + 0.05 * 5 + 2.5, abs=0.01)
 
 
 def test_nothing_shared():
@@ -171,7 +173,7 @@ def test_president_with_another_name_counts():
     a = it("a", "1964-03-02", thread="x", tags=["name:johnson-lyndon-b", "name:rusk-dean"])
     b = it("b", "1964-03-03", thread="y", tags=["name:johnson-lyndon-b", "name:rusk-dean"])
     score, keys = dupes.shared(a, b)
-    assert keys == ["name:johnson-lyndon-b", "name:rusk-dean"] and score == 1 + 2
+    assert keys == ["name:johnson-lyndon-b", "name:rusk-dean"] and score == pytest.approx(0.085 * 14, abs=0.01)
 
 
 # ---------------------------------------------------------------- the rank and the pool
@@ -181,15 +183,15 @@ def test_rank_order_and_skips():
     pool = dupes.Pool([
         it("n", "1961-06-03", thread="berlin"),                              # itself
         it("old", "1961-06-03", thread="berlin"),                            # its alias
-        it("b", "1961-06-04", thread="berlin"),                              # 3
-        it("a", "1961-06-03", thread="berlin"),                              # 3 + 1, the same day
-        it("c", "1961-06-03", thread="berlin", c=TEXT, tags=["name:x"]),     # 3 + 4 + 1
+        it("b", "1961-06-04", thread="berlin"),                              # its thread
+        it("a", "1961-06-03", thread="berlin"),                              # its thread, the same day
+        it("c", "1961-06-03", thread="berlin", c=TEXT, tags=["name:x"]),     # its thread, the same words, the same day
         it("d", "1961-06-05", thread="berlin"),                              # two days on
         it("e", "1961-06-03", thread="other"),                               # nothing shared
     ])
     got = dupes.rank(new, pool)
     assert [x["id"] for _, x, _ in got] == ["c", "a", "b"]
-    assert [s for s, _, _ in got] == [8.0, 4.0, 3.0]
+    assert [s for s, _, _ in got] == [21.15, 4.15, 1.65]
 
 
 def test_pool_first_kept_and_remove():
@@ -204,6 +206,76 @@ def test_pool_first_kept_and_remove():
     m = it("m", "1961-06")
     p.add(m)
     assert p.near(it("q", "1961-06")) == [m] and p.remove("m") is m and p.near(it("q", "1961-06")) == []
+
+
+# ---------------------------------------------------------------- the weights, the marks, the tally (STYLE 5, 9, 10)
+
+def test_rare_words_count_for_more():
+    many = [it(f"m{i}", "1961-01-01", c=f"The committee reports the bill number{i}x to the chamber") for i in range(40)]
+    w = dupes.Weights(many + [it("q", "1961-01-01", c="Winnipesaukee")])
+    assert w.of("words", "winnipesaukee") > w.of("words", "committee")
+    a = it("a", "1961-06-03", c="The committee hears of Winnipesaukee dredging")
+    common = it("b", "1961-06-03", c="The committee reports the bill to another chamber")
+    rare = it("c", "1961-06-03", c="Dredging at Winnipesaukee begins in earnest today")
+    assert w.likeness(a, rare) > w.likeness(a, common)
+
+
+def test_year_entry_keeps_the_nearest_days(monkeypatch):
+    monkeypatch.setattr(dupes, "LOOSE", True)
+    year = it("y", "1961", thread="berlin", c=TEXT)
+    days = [it(f"d{i:02}", f"1961-03-{i:02}", thread="berlin") for i in range(1, 29)]
+    got = dupes.rank(year, dupes.Pool(days + [it("same", "1961-06-03", thread="other", c=TEXT)]))
+    assert len(got) == dupes.YEAR_BEST and got[0][1]["id"] == "same"
+
+
+def test_marks_leave_parts_out():
+    new = it("n", "1961-06-03", thread="berlin", c=TEXT, part_of="p")
+    pool = dupes.Pool([it("p", "1961-06-03", thread="berlin", c=TEXT), it("s", "1961-06-03", thread="berlin", c=TEXT, part_of="p"),
+                       it("x", "1961-06-03", thread="berlin", c=TEXT), it("z", "1961-06-03", thread="berlin", c="Other words wholly")])
+    assert [g[1]["id"] for g in dupes.marks(new, pool)] == ["x"]
+
+
+def test_marks_kept_and_tallied(tmp_path):
+    (tmp_path / "inbox").mkdir()
+    patch = tmp_path / "inbox" / "p.yaml"
+    dupes.keep_marks(str(patch), [("cal.gone", "cal.1961-04-17.cuba", 12.3), ("cal.1961-04-17.court", "cal.1961-04-17.cuba", 12.9)],
+                     str(tmp_path))
+    dupes.keep_marks(str(patch), [("cal.gone", "cal.1961-04-17.cuba", 14.0)], str(tmp_path))      # a pair once, as first marked
+    assert (tmp_path / "inbox/marked/p.tsv").read_text().count("\n") == 2
+    dupes.keep_marks(str(tmp_path / "q.yaml"), [("a", "b", 12)], str(tmp_path))                     # not of the inbox
+    assert not (tmp_path / "inbox/marked/q.tsv").exists()
+    series = store.Series()
+    assert dupes.tally(series, str(tmp_path)) == [(12, 1, 1, 0)]
+    patch.write_text("ops: []")
+    assert dupes.tally(series, str(tmp_path)) == [(12, 0, 0, 2)]
+
+
+def test_patch_check_warns_of_a_repeat_and_of_a_year(fixture_series, monkeypatch):
+    monkeypatch.setattr(dupes, "LOOSE", True)
+    from bib import patchcheck
+    series, _ = fixture_series
+    old = series.get("cal.1961-04-17.cuba")[2]
+    e = {"id": "cal.1961-04-17.cuba-99", "date": "1961-04-17", "when": "Apr. 17", "thread": old["thread"], "c": old["c"], "n": "x"}
+    got = patchcheck.repeats(series, "p.yaml", [{"add": {"entry": e}}])
+    assert len(got) == 1 and "cal.1961-04-17.cuba (" in got[0] and "[repeat]" in got[0]
+    assert patchcheck.repeats(series, "p.yaml", [{"add": {"entry": e, "distinct": "cal.1961-04-17.cuba"}}]) == []
+    y = dict(e, id="cal.1961.cuba-99", date="1961", when="1961")
+    likely, year = patchcheck.repeats(series, "p.yaml", [{"add": {"entry": y}}])
+    assert "cal.1961-04-17.cuba (" in likely and "year_only" in year and "[year-only]" in year
+    year = patchcheck.repeats(series, "p.yaml", [{"add": {"entry": y, "year_only": "no day in the book"}}])[-1]
+    assert "because: no day in the book" in year
+    assert "check C6" in patchcheck.repeats(series, "p.yaml", [{"add": {"entry": dict(y, when="Early 1961")}}])[-1]
+
+
+def test_a_pair_named_distinct_is_not_flagged_at_the_merge(fixture_series):
+    from bib import merge
+    series, _ = fixture_series
+    old = series.get("cal.1961-04-17.cuba")[2]
+    e = {"id": "cal.1961-04-17.cuba-99", "date": "1961-04-17", "when": "Apr. 17", "thread": old["thread"], "c": old["c"], "n": "x"}
+    assert "cal.1961-04-17.cuba" in merge.find_duplicates(series, series.lists["cal"], dict(e))
+    merge.op_add(series, {"entry": e, "distinct": merge.find_duplicates(series, series.lists["cal"], dict(e))}, "t", merge.Report(), set())
+    new, = [x for _, x in series.lists["cal"].entries() if x["id"] == "cal.1961-04-17.cuba-99"]
+    assert "conflict" not in new and "distinct" not in new
 
 
 # ---------------------------------------------------------------- the command on the fixture

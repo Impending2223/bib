@@ -40,14 +40,10 @@ STYLE
     footnote"; of four footnotes each repeating the note): where COMMON (3) or more of them stand under every mark,
     REPEAT "block" shows the entry as one block, as STYLE 2 does (shared()); "first" gives them once, in note 1, the
     later notes opening "Sources cited *supra* note 1"; None repeats them, as before.
- 9. A link the line itself carries (a vote, a statute, a case: claims.py, STYLE 5) is the line's own citation; in a
+ 9. A link the line itself carries (a vote, a case: claims.py, STYLE 5) is the line's own citation; in a
     footnote it is given in its citation form, not as the bare link text (_line): a roll call "[S. Roll Call No. 144,
-    88th Cong. (1963)](…) (Voteview)"; a statute as the Statutes list (K–J Cong. II.J.2) and Bluebook 12 write it, at
-    its first on the page in full, "Act of Oct. 17, 1963, Pub. L. No. 88-152, [77 Stat. 271](…)" (its name where the
-    list has one, "Area Redevelopment Act, Pub. L. No. 87-27, [75 Stat. 47](…) (1961)") and what it was codified as in the Code of the
-    day ("(codified at [42 U.S.C. §§ 2501–2525](…) (1958 Supp. III))", publaw.py; the owner, Dec. 23, 2026), short after, "Pub. L. No.
-    88-152, [77 Stat. at 271](…)" (_line_firsts); a case or treaty with the name the line gives it and its year,
-    "*Baker v. Carr*, [369 U.S. 186](…) (1962)".
+    88th Cong. (1963)](…) (Voteview)"; a case or treaty with the name the line gives it and its year, "*Baker v. Carr*,
+    [369 U.S. 186](…) (1962)". The year is the cited thing's, not the entry's, where they differ (_year).
 10. The other pages that show a calendar entry's line and note (the owner, Nov. 21, 2026: "Could the Names and Threads
     entries also get the full footnote treatment?") set them by apply() and notes_html(), the calendar's own: the
     Threads pages through the calendar's renderer (threads.py), the Names' Life paragraphs (lives.py), whose anchors
@@ -72,6 +68,11 @@ STYLE
     that cite. A line whose tied sources all stand under one mark keeps that mark where the mark
     does not close the line, so that what is tied still shows. ./bib claims untied counts what is left (claims.py,
     STYLE 12).
+15. The public laws the line names (the owner, Dec. 31, 2026; publaw.py, STYLE 7): each is cited once, in a sentence of
+    its own at the end of the nearest footnote, after its other sources: '"PL 480": Pub. L. No. 83-480, [68 Stat.
+    454](…) (1954) (codified at …)'. The nearest is the one whose mark first follows the words, else the last. A law
+    makes no footnote of its own where the words' unit has another source; where it has none, the law is its source, and
+    its footnote is that sentence. In one block: publaw.with_laws.
 """
 import collections
 import datetime
@@ -121,44 +122,27 @@ def _ord(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
-_STATS = {}
+# A treaty's year is its signing's, whatever the entry tells (the Senate's consent, the ratification). Those of the lines'
+# treaties signed in another year than an entry citing them tells: read on the treaty (the Antarctic Treaty, done Dec. 1,
+# 1959) and in the calendar (the Consular Convention, signed June 1, 1964: cal.1967-03-16.soviet-union).
+SIGNED = {"12 U.S.T. 794": "1959", "402 U.N.T.S. 71": "1959", "19 U.S.T. 5018": "1964", "655 U.N.T.S. 214": "1964"}
 
 
-def _statutes(series):
-    """{(vol, page): (name, Pub. L. number, year)}: the Statutes list's entries (K–J Cong. II.J.2, "Area Redevelopment
-    Act, [Pub. L. No. 87-27, 75 Stat. 47](…) (1961)"), and sources/statute-links.json's public-law numbers."""
-    if _STATS.get("series") is series:
-        return _STATS["idx"]
-    import json
-    import os
-    from . import store
-    idx = {}
-    p = os.path.join(store.ROOT, "sources", "statute-links.json")
-    try:
-        for k in json.load(open(p, encoding="utf-8")):
-            v, pg, _, pl = (k.split("|") + ["", "", "", ""])[:4]
-            m = re.match(r"Pub\. L\. (\d+-\d+)", pl)
-            if m:
-                idx[(v, pg)] = (None, m.group(1), None)
-    except (OSError, ValueError):
-        pass
-    for lst in series.lists.values():
-        if lst.kind == "calendar":
-            continue
-        for _, e in lst.entries():
-            m = re.match(r"^(.+?),\s*\[Pub\. L\. No\. (\d+-\d+), (\d+) Stat\. (\d+)[^\]]*\]\([^)]*\)(?:\s*\((\d{4})\))?",
-                         str(e.get("c") or ""))
-            if m:
-                idx[(m.group(3), m.group(4))] = (m.group(1), m.group(2), m.group(5))
-    _STATS.update(series=series, idx=idx)
-    return idx
+VOLUME = re.compile(r"\b\d+ [A-Z][\w.]*(?: [\w.]+)*? \d+")      # "19 U.S.T. 5018": its page is no year
+
+
+def _year(text):
+    """The year of what a bare cite names, where the cite itself tells it: a treaty of SIGNED; a volume that is one
+    year's (the Statutes, the Federal Register, the *Congressional Record*). None: the entry's own, as for a case, told
+    on the day it is decided."""
+    m = re.match(r"(\d+) (Stat\.|Fed\. Reg\.|Cong\. Rec\.) ", text)
+    return SIGNED.get(text) or (str(int(m[1]) + {"Stat.": 1886, "Fed. Reg.": 1935, "Cong. Rec.": 1854}[m[2]]) if m else None)
 
 
 def _line(series, e, unit, lk):
     """A link the line carries, as a footnote cites it (STYLE 9): a roll call, "[S. Roll Call No. 144, 88th Cong.
-    (1963)](…) (Voteview)"; a statute in full, "Act of Oct. 17, 1963, Pub. L. No. 88-152, [77 Stat. 271](…)", and
-    short, "Pub. L. No. 88-152, [77 Stat. at 271](…)"; a case or other cite with the name the line gives it before and
-    its year, "*Gideon v. Wainwright*, [372 U.S. 335](…) (1963)"."""
+    (1963)](…) (Voteview)"; a case or other cite with the name the line gives it before and its year, "*Gideon v.
+    Wainwright*, [372 U.S. 335](…) (1963)"."""
     text, url = lk.group(1), lk.group(2)
     year = str(e.get("date") or "")[:4]
     before, after = unit[:lk.start()], unit[lk.end():]
@@ -167,40 +151,12 @@ def _line(series, e, unit, lk):
     v = re.search(r"voteview\.com/rollcall/R([HS])(\d{3})(\d{4})", url)
     if v:
         full = f"[{v.group(1)}. Roll Call No. {int(v.group(3))}, {_ord(int(v.group(2)))} Cong. ({year})]({url}) (Voteview)"
-        return dict(kind="line", key=url, pin="", paren="", text=full, full=full, short=full, stat=None)
-    s = re.match(r"^(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)((?:, \d+)?)$", text)
-    if s and "STATUTE" in url:
-        vol, page = s.group(2), s.group(3)
-        name, pl, y = _statutes(series).get((vol, page), (None, None, None))
-        pl = pl or s.group(1) or publaw.at(vol, page, url)
-        d = re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*?\b(" + MONTHS + r" \d{1,2})(?:, (\d{4}))?[^.;]*$",
-                      before)
-        if not d and re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*$", before) and e.get("when"):
-            w = re.match(r"^(" + MONTHS + r" \d{1,2})$", str(e["when"]).strip())
-            d = w and re.match(r"(.*)()", w.group(1))
-        y = y or (d.group(2) if d and d.group(2) else year)
-        pls = f"Pub. L. No. {pl}, " if pl else ""
-        if name:
-            head = f"{name}, "
-        elif d:
-            head = f"Act of {d.group(1)}, {y}, "
-        else:
-            head = ""
-        pin = s.group(4)
-        full = f"{head}{pls}[{vol} Stat. {page}{pin}]({url})" + ("" if y in head else f" ({y})")
-        law = publaw.at(vol, page, url)
-        code = publaw.code(law, publaw.section_at(before) if pin else None) if law else None
-        if code:
-            code = publaw.held(code)
-            full += f" (codified at {code})" if not code.startswith("scattered") else f" (codified in {code})"
-        short = f"{pls}[{vol} Stat. at {pin[2:] or page}]({url})"
-        return dict(kind="line", key=f"stat:{vol}:{page}", pin="", paren="", text=full, full=full, short=short,
-                    stat=(vol, page))
+        return dict(kind="line", key=url, pin="", paren="", text=full)
     nm = re.search(r"\*([^*]+)\*,?\s*$", before)
     pr = re.match(r"^,?\s*(\([^()]*\b\d{4}\))", after)
-    tail = f" {pr.group(1)}" if pr else ("" if re.search(r"\b\d{4}\b", text) else f" ({year})")
+    tail = f" {pr.group(1)}" if pr else ("" if re.search(r"\b1[89]\d\d\b", VOLUME.sub("", text)) else f" ({_year(text) or year})")
     full = (f"*{nm.group(1)}*, " if nm else "") + lk.group(0) + tail
-    return dict(kind="line", key=url, pin="", paren="", text=full, full=full, short=full, stat=None)
+    return dict(kind="line", key=url, pin="", paren="", text=full)
 
 
 def _citing(rec, cited):
@@ -235,6 +191,7 @@ def _cites(series, e):
     labels = claims.note_labels(e.get("n"))
     cited = Cited(e)
     used = set()
+    by_url = {publaw.url(r[0]): publaw.sentences_of([r])[0] for r in publaw.named(e) if publaw.url(r[0])}
 
     def lab(item, d):
         """An item's label (STYLE 7): kept as the head of its sentence, the item without it."""
@@ -315,6 +272,9 @@ def _cites(series, e):
             else:
                 if item:
                     used.add(item)
+                if k == "url" and key in by_url and item not in srcs:       # a law the line names (STYLE 15)
+                    out.append(dict(kind="law", key=key, pin="", paren="", text=by_url[key]))
+                    continue
                 lk = next((m for m in claims.LINK.finditer(unit) if m.group(2) == key), None) if k == "url" else None
                 if lk and item not in srcs:      # the line's own link (STYLE 9)
                     out.append(_line(series, e, unit, lk))
@@ -392,7 +352,7 @@ def _join(parts):
     return out
 
 
-def _footnote(cites, prev_note, stat_first, printed):
+def _footnote(cites, prev_note):
     """One footnote's text (STYLE 3, 4, 7): its cites in order, a label's items a sentence of their own under the label,
     the rest citation sentences, each closed with a full stop."""
     sents = []
@@ -412,10 +372,6 @@ def _footnote(cites, prev_note, stat_first, printed):
     for L, xs in sents:
         parts = []
         for j, x in enumerate(xs):
-            if x["kind"] == "line" and x.get("stat"):
-                full = stat_first(x["stat"]) and x["stat"] not in printed
-                printed.add(x["stat"])
-                x = dict(x, text=x["full"] if full else x["short"])
             parts.append(x["text"] if L else _id(x, prev, j == 0))
             prev = None if L else x
         body = _join(parts)
@@ -492,7 +448,7 @@ def _tail(e, tail):
     return loose, [t if re.search(r"[.?!][\"”’)]*$", t) else t + "." for _, t in said]
 
 
-def build(series, e, _probe=False):
+def build(series, e):
     """None where the entry is shown as before (STYLE 2); else (groups, notes, rest): groups, the index of each run's
     last unit and its footnote's number; notes, each footnote's markup, and after them the untied sources', opening
     UNTIED, with no group (STYLE 14); rest, the note's other sentences."""
@@ -503,6 +459,8 @@ def build(series, e, _probe=False):
     if isinstance(src, dict) and src.get("c") and src.get("c") != claims.chash(c):
         return None                       # a stale map: its letters may not fit (claims.py, STYLE 4)
     us, per, tail, head, unread = _cites(series, e)
+    for i, xs in enumerate(per):           # a law is a unit's source only where it has no other (STYLE 15)
+        per[i] = [x for x in xs if x["kind"] != "law"] or xs
     runs = []
     for i in range(len(us)):
         key = [(x["kind"], x["key"], x["pin"]) for x in per[i]]
@@ -519,21 +477,19 @@ def build(series, e, _probe=False):
     runs = shared(runs, REPEAT, COMMON)    # the sources every footnote shares (STYLE 8)
     if runs is None:
         return None
-    firsts = set() if _probe else _line_firsts(series)
-    printed = set()
-    groups, notes, prev_note, stats = [], [], None, set()
-    for key, last, cites in runs:
-        cites = _in_order(series, cites)
-        stats |= {x["stat"] for x in cites if x.get("stat")}
-        notes.append(_footnote(cites, prev_note, lambda st: _probe or (e["id"], st) in firsts, printed))
+    laws = [[] for _ in runs]              # each once, at the end of the nearest footnote (STYLE 15)
+    for url, i in claims.laws(e, us):
+        k = next((j for j, r in enumerate(runs) if url in [x["key"] for x in r[2] if x["kind"] == "law"]), None)
+        laws[next((j for j, r in enumerate(runs) if r[1] >= i), len(runs) - 1) if k is None else k].append(url)
+    of = {publaw.url(r[0]): r for r in publaw.named(e)}
+    groups, notes, prev_note = [], [], None
+    for (key, last, cites), named in zip(runs, laws):
+        cites = _in_order(series, [x for x in cites if x["kind"] != "law"])
+        notes.append(" ".join(x for x in ([_footnote(cites, prev_note)] if cites else []) + publaw.sentences_of([of[u] for u in named]) if x))
         groups.append((last, len(notes)))
-        prev_note = cites
+        prev_note = cites if not named else None        # no "id." for a work with a law's cite after it
     if loose:                              # the sources tied to no sentence: apart, with no mark (STYLE 14)
-        loose = _in_order(series, loose)
-        stats |= {x["stat"] for x in loose if x.get("stat")}
-        notes.append(UNTIED + _footnote(loose, None, lambda st: _probe or (e["id"], st) in firsts, printed))
-    if _probe:
-        return stats
+        notes.append(UNTIED + _footnote(_in_order(series, loose), None))
     return groups, notes, with_unread(series, e, " ".join(rest))
 
 
@@ -551,20 +507,6 @@ def apply(series, e, c, body, render, anchor=None):
         return body, None
     marked = place(body, render, us, fns[0], anchor or e["id"])
     return (body, None) if marked is None else (marked, fns)
-
-
-def held(series, e):
-    """The statutes an entry's footnotes cite from its line, (vol, page) each (firsts.py, STYLE 1)."""
-    if "STATUTE-" not in str(e.get("c") or ""):
-        return ()
-    return sorted(build(series, e, _probe=True) or (), key=str)
-
-
-def _line_firsts(series):
-    """{(entry id, (vol, page))}: each statute the footnotes cite from the line, at its first on the page (each half of
-    the calendar, in the pages' order, as works.first_cites): printed there in full, short after (STYLE 9)."""
-    from . import firsts
-    return firsts.table(series, "_stat_firsts")
 
 
 def place(whole, render, units, groups, eid):

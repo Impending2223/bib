@@ -10,7 +10,7 @@ STYLE
     is read back as the rev (merge._base), and accepted where it is one, with a warning to quote it. An `edit` that only adds to `n`, `src`, `tags` or `also` is a warning:
     write it as additive ops (addops), which need no base and do not collide.
  3. `add`: the entry's id, date, thread, `c` and `n`; not in the tree; claimed in the ledger (tools/bib/ledger.py) by
-    this patch. A new entry on a day and thread the tree or the ledger already holds is a warning (the same event?).
+    this patch. Whether it tells an event already entered: 29.
  4. Additive ops: each tried on the entry as it stands (addops.FNS): an op the entry refuses is an error. An op on an id
     the tree lacks is an error, unless the ledger claims it (then deferred at the merge, addops STYLE 7).
  5. A patch written before the ledger (`--legacy`): an add the ledger does not claim is a warning, not an error.
@@ -125,6 +125,19 @@ STYLE
 28. The pages opened again (S11; tools/bib/reopened.py): of a reader's run made on this machine, the pages its log shows
     opened once and not again, [not-reopened], and, of a scan, the cited pages whose image was never looked at (C2),
     [image-not-seen], for the reader to check before the merge.
+29. The likely repeats (proposal F, which the owner adopted on Dec. 31, 2026; dupes.py, STYLE 9): each calendar entry the
+    patch adds that scores dupes.MARK or over with another, in the tree, the ledger, the inbox or the patch itself, is a
+    warning, [repeat], with the likeliest (at most NEAREST of them) and their scores. The reader compares them: one
+    unit, and the patch adds to the entry that is there; two, and the `add` says so beside `entry`, `distinct: ID` (one
+    id or a list), which silences that pair here and at the merge. An id so named that nothing holds is an error.
+    It takes the place of the warning that the day and thread held another entry ("one event?"), which was true of
+    nearly every entry of a busy thread. Warned of, not refused, until the tally (`./bib dupes --tally`) shows a score
+    at which half are true.
+30. An entry dated by the year alone (C6; the owner, Dec. 31, 2026): each calendar `add` whose `date` is a year is a
+    warning, [year-only], with the entries of that year nearest to it, for many of them repeat one that is dated. Where
+    `when` too gives only the year, the `add` says beside `entry` why no closer date can be had, `year_only: 'the book
+    gives none, and its note cites an undated interview'`; the warning then prints the reason, for the merger to judge.
+    The merge reads neither key into the entry.
 """
 import collections
 import os
@@ -133,6 +146,42 @@ import re
 from . import store
 
 EDIT_KEYS = frozenset(("id", "base", "set", "unset", "kind", "settles", "note"))
+
+
+NEAREST = 3
+
+
+def repeats(series, path, ops):
+    """STYLE 29, 30: the warnings of the likely repeats and of the entries dated by the year alone."""
+    from . import dupes
+    adds = [op["add"] for op in ops if isinstance(op, dict) and isinstance(op.get("add"), dict)]
+    adds = [b for b in adds if str((b.get("entry") or {}).get("id", "")).startswith("cal.") and b["entry"].get("date")
+            and not str(b["entry"]["id"]).startswith("cal.thread.")]
+    if not adds:
+        return []
+    items = [dupes.item(b["entry"], "this patch") for b in adds]
+    everyone, out, kept, done = dupes.pool(series, items), [], [], set()
+    tell = lambda g: f"{g[1]['id']} ({g[0]:.1f}{'' if g[1]['where'] == 'tree' else ', ' + g[1]['where']}) \"{g[1]['show']}\""
+    for b, it in zip(adds, items):
+        known = {str(i) for i in store.as_list(b.get("distinct"))}
+        got = [g for g in dupes.rank(it, everyone) if g[1]["id"] not in known and not dupes.related(it, g[1])]
+        likely = [g for g in got if g[0] >= dupes.MARK and (g[1]["id"], it["id"]) not in done]
+        done |= {(it["id"], g[1]["id"]) for g in likely}
+        kept += [(it["id"], g[1]["id"], g[0]) for g in likely]
+        if likely:
+            out.append(f"add {it['id']}: likely told already: {'; '.join(map(tell, likely[:NEAREST]))}"
+                       + (f"; and {len(likely) - NEAREST} more" if len(likely) > NEAREST else "")
+                       + ". Compare them: one unit, add to that entry; two, `distinct: ID` beside `entry` [repeat]")
+        if it["year"]:
+            why = str(b.get("year_only") or "").strip()
+            bare = re.fullmatch(r"\d{4}", str(b["entry"].get("when") or it["year"]).strip())
+            near = [g for g in got if g not in likely][:NEAREST]
+            say = (f"because: {why}" if why else "give the closest date the source gives, states or implies (C6), or "
+                   "say why there is none, `year_only: '...'` beside `entry`") if bare else "check C6's four steps"
+            out.append(f"add {it['id']}: dated by the year{' alone' if bare else ''}; {say}"
+                       + (f". Nearest in the year: {'; '.join(map(tell, near))}" if near else "") + " [year-only]")
+    dupes.keep_marks(path, kept)
+    return out
 
 
 def check(series, path, legacy=False, tags=None):
@@ -158,17 +207,10 @@ def check(series, path, legacy=False, tags=None):
         for body in op.values() if isinstance(op, dict) else []:
             if isinstance(body, dict) and True in body:
                 body["on"] = body.pop(True)
+    warnings += repeats(series, path, ops)               # STYLE 29, 30: on the tree as it stands, before the dry run
     added = set()
-    from .merge import patch_parts
-    parts = patch_parts(ops)
-    by_day = collections.defaultdict(list)
+    new_ids = {str(((op.get("add") or {}).get("entry") or {}).get("id")) for op in ops if isinstance(op, dict)}
     lst = series.lists.get("cal")
-    if lst:
-        for _, e in lst.entries():
-            by_day[(str(e.get("date")), e.get("thread"))].append(e["id"])
-    for r in claimed.values():
-        if not series.get(r["id"]):
-            by_day[(r["date"], r["thread"])].append(r["id"])
     from . import places
     places.PENDING.clear()
     for op in ops:                       # the patch's gazetteer rows, for its place ops (places.py, STYLE 3)
@@ -231,10 +273,9 @@ def check(series, path, legacy=False, tags=None):
                 (warnings if legacy else errors).append(f"add {eid}: not claimed in the ledger (./bib ledger add ...)")
             elif claimed[eid]["patch"] not in (name, os.path.basename(path)):
                 errors.append(f"add {eid}: claimed by {claimed[eid]['patch']}, not this patch")
-            others = [i for i in by_day.get((str(e.get("date")), e.get("thread")), []) if i != eid
-                      and (i, eid) not in parts and (eid, i) not in parts]   # a parent and its subentries: no duplicate
-            if others:
-                warnings.append(f"add {eid}: {e.get('date')} {e.get('thread')} also holds {', '.join(others)} (one event?)")
+            for i in store.as_list(body.get("distinct")):
+                if not series.get(str(i)) and str(i) not in claimed and str(i) not in new_ids:
+                    errors.append(f"add {eid}: distinct: {i}: no such entry in the tree, the ledger or the patch")
             if forced is not None and eid not in forced and str(eid).startswith("cal."):
                 errors.append(f"add {eid}: `./bib dupes {eid}` not run on it (this worktree requires it: STYLE 17)")
             added.add(eid)
