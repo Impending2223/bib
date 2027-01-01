@@ -1930,6 +1930,12 @@
   name: Camp Êsépic
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: camp-fuji
+  name: Camp Fuji
+  zone: Asia/Tokyo
+  in: jp
+  region: gotenba
+  authority: recalled
 - key: camp-springs
   name: Camp Springs, Md.
   zone: America/New_York
@@ -3375,6 +3381,13 @@
   name: Doumen
   zone: Asia/Shanghai
   in: prc
+- key: downers-grove-township-il
+  name: Downers Grove Township
+  zone: America/Chicago
+  st: IL
+  kind: region
+  region: dupage-county-il
+  authority: recalled
 - key: downey
   name: Downey, Calif.
   zone: America/Los_Angeles
@@ -3449,6 +3462,12 @@
   name: Dương Minh Châu
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: dupage-county-il
+  name: DuPage County
+  zone: America/Chicago
+  st: IL
+  kind: region
+  authority: recalled
 - key: durban
   name: Durban
   zone: Africa/Johannesburg
@@ -3914,6 +3933,13 @@
   name: Fort Sheridan, Ill.
   zone: America/Chicago
   st: IL
+- key: fort-sherman
+  name: Fort Sherman
+  zone: America/Panama
+  in:
+    - us
+    - pa
+  authority: recalled
 - key: fort-smith
   name: Fort Smith, Ark.
   zone: America/Chicago
@@ -3959,6 +3985,11 @@
   name: Fredonia, Ariz.
   zone: America/Phoenix
   st: AZ
+- key: freeport-tx
+  name: Freeport, Tex.
+  zone: America/Chicago
+  st: TX
+  authority: recalled
 - key: french-lick
   name: French Lick, Ind.
   zone: America/Indiana/Indianapolis
@@ -4308,6 +4339,13 @@
   name: Gorky
   zone: Europe/Moscow
   in: ussr
+- key: gotenba
+  name: Gotenba
+  zone: Asia/Tokyo
+  in: jp
+  kind: region
+  region: shizuoka-prefecture
+  authority: recalled
 - key: gothenburg
   name: Gothenburg
   zone: Europe/Stockholm
@@ -4639,6 +4677,11 @@
   name: Hamburg
   zone: Europe/Berlin
   in: de
+- key: hamden-ct
+  name: Hamden, Conn.
+  zone: America/New_York
+  st: CT
+  authority: recalled
 - key: hamhung
   name: Hamhung
   zone: Asia/Pyongyang
@@ -6783,6 +6826,13 @@
   name: Leishan
   zone: Asia/Shanghai
   in: prc
+- key: lemont-il
+  name: Lemont, Ill.
+  aliases: [Argonne National Laboratory]
+  zone: America/Chicago
+  st: IL
+  region: downers-grove-township-il
+  authority: recalled
 - key: leningrad
   name: Leningrad
   zone: Europe/Moscow
@@ -7478,6 +7528,11 @@
   name: Managua
   zone: America/Managua
   in: ni
+- key: managua-cu
+  name: Managua, Cuba
+  zone: America/Havana
+  in: cu
+  authority: https://es.wikipedia.org/wiki/Managua_(Cuba)
 - key: mancheng
   name: Mancheng
   zone: Asia/Shanghai
@@ -9876,7 +9931,7 @@
   zone: Asia/Damascus
   in: uar
 - key: qattara-depression
-  name: the Qattara Depression
+  name: Qattara Depression
   zone: Africa/Cairo
   in: uar
   authority: recalled
@@ -10432,6 +10487,12 @@
   in: be
   kind: region
   authority: recalled
+- key: ruhr
+  name: Ruhr
+  zone: Europe/Berlin
+  in: de
+  region: north-rhine-westphalia
+  authority: recalled
 - key: ruian
   name: Rui'an
   zone: Asia/Shanghai
@@ -10620,7 +10681,7 @@
   zone: America/Los_Angeles
   st: CA
 - key: san-fernando-valley
-  name: the San Fernando Valley
+  name: San Fernando Valley
   zone: America/Los_Angeles
   st: CA
   authority: recalled
@@ -11088,6 +11149,12 @@
   name: Shizuoka
   zone: Asia/Tokyo
   in: jp
+- key: shizuoka-prefecture
+  name: Shizuoka
+  zone: Asia/Tokyo
+  in: jp
+  kind: region
+  authority: recalled
 - key: shkoder
   name: Shkodër
   zone: Europe/Tirane
@@ -13434,7 +13501,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: yangtze
-  name: the Yangtze
+  name: Yangtze River
+  aliases: [the Yangtze]
   zone: Asia/Shanghai
   in: prc
   authority: recalled

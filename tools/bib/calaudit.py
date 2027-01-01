@@ -59,7 +59,7 @@ PRIMARY_NAMES = re.compile(r"\bStat\.|Fed\. Reg\.|Cong\. Rec\.|\bFRUS\b|Public P
 GOVDOC = re.compile(r"Manual|Statistics|Journal|Laws|Acts|Yearbook|Report|Bulletin|Register|Returns|Canvass|Abstract|"
                     r"Hearings?|Proceedings|Digest|Record|Systems Analysis|Statistical|Minerals|Census|Session")
 TABLE_TAGS = {"primary", "primaries", "election", "governors", "special", "legislatures", "statefin", "budget", "bill",
-              "appropriations", "debt-limits", "oilworld", "oilprice", "conventions", "rollcall", "congress",
+              "appropriations", "debt-limits", "oilworld", "oilprice", "table", "conventions", "rollcall", "congress",
               "committees", "executive", "wardead", "religion", "scores", "boxscore"}
 LISTREF = re.compile(r"\b(?:K–J Adm\.|K–J Cong\.|Opp\.|1968|Adm\.|Cong\.|Wg\.|Viet\.)\s+II\b")
 # words that are surnames in Part III but also places or things; a hit on one is marked "?"

@@ -111,7 +111,7 @@ CALLED = re.compile(r"^(?:['’]s)? ?(?:\d{4} )?(?:[Aa]greements?|[Aa]ccords?|[P
                     r"[Ss]pirit|[Ff]ormula|Conferences?|Conventions?|[Cc]ommuniqu[eé]|[Pp]rogram(?:me)?|Club|"
                     r"Post|Evening|Star|Monument|Daily|News|Times|Herald|Tribune|Street|Avenue|[Ss]ettlement)\b")
 PART_OF_AFTER = {"Independence": ("Day", "Palace", "Hall", "Square", "Avenue", "Party"),
-                 "Madison": ("Square", "Avenue"), "Riverside": ("Church", "Drive"), "Mobile": ("Riverine",)}
+                 "Madison": ("Square", "Avenue"), "Riverside": ("Church", "Drive"), "Mobile": ("Riverine",), "Ruhr": ("Zeitung",)}
 PART_OF_ANY_AFTER = ("County", "Parish", "Hall", "Street", "Road")
 
 
@@ -119,6 +119,16 @@ PART_OF_ANY_AFTER = ("County", "Parish", "Hall", "Street", "Road")
 STATES = (r"Ala\.|Ariz\.|Ark\.|Cal(?:if)?\.|Colo\.|Conn\.|Del\.|Fla\.|Ga\.|Ill\.|Ind\.|Kans?\.|Ky\.|La\.|Me\.|Md\.|Mass\.|Mich\.|Minn\.|Miss\.|Mo\.|Mont\.|"
           r"Neb\.|Nev\.|N\.H\.|N\.J\.|N\.M\.|N\.Y\.|N\.C\.|N\.D\.|Okla\.|Oreg?\.|Pa\.|R\.I\.|S\.C\.|S\.D\.|Tenn\.|Tex\.|Vt\.|Va\.|Wash\.|W\. ?Va\.|Wisc?\.|Wyo\.|"
           r"Ohio|Iowa|Utah|Texas|Oregon|Idaho|Maine|Hawaii|Alaska")
+SPELLED = {"Ala.": "Alabama", "Ariz.": "Arizona", "Ark.": "Arkansas", "Cal.": "California", "Calif.": "California",
+           "Colo.": "Colorado", "Conn.": "Connecticut", "Del.": "Delaware", "Fla.": "Florida", "Ga.": "Georgia",
+           "Ill.": "Illinois", "Ind.": "Indiana", "Kan.": "Kansas", "Kans.": "Kansas", "Ky.": "Kentucky",
+           "La.": "Louisiana", "Me.": "Maine", "Md.": "Maryland", "Mass.": "Massachusetts", "Mich.": "Michigan",
+           "Minn.": "Minnesota", "Miss.": "Mississippi", "Mo.": "Missouri", "Mont.": "Montana", "Neb.": "Nebraska",
+           "Nev.": "Nevada", "N.H.": "New Hampshire", "N.J.": "New Jersey", "N.M.": "New Mexico", "N.Y.": "New York",
+           "N.C.": "North Carolina", "N.D.": "North Dakota", "Okla.": "Oklahoma", "Or.": "Oregon", "Ore.": "Oregon",
+           "Pa.": "Pennsylvania", "R.I.": "Rhode Island", "S.C.": "South Carolina", "S.D.": "South Dakota",
+           "Tenn.": "Tennessee", "Tex.": "Texas", "Vt.": "Vermont", "Va.": "Virginia", "Wash.": "Washington",
+           "W. Va.": "West Virginia", "Wis.": "Wisconsin", "Wisc.": "Wisconsin", "Wyo.": "Wyoming"}
 STATE_AFTER = re.compile(rf"^, (?:{STATES})(?=\W|$)")
 AFTER_AT = re.compile(r"^(?:[.,;:)]|$| (?!and\b|[A-Z(]))")
 ABROAD = {"Jordan", "Chad", "Aden", "Goa", "Oran", "Colombo", "Holland"}
@@ -205,6 +215,9 @@ def _gazetteer_names():
             f = re.sub(r"^the ", "", str(f or "")).strip()
             if f:
                 out.setdefault(f, str(r["key"]))
+                head, _, st = f.rpartition(", ")          # "Freeport, Tex." where the line writes "Freeport, Texas"
+                if head and st in SPELLED:
+                    out.setdefault(f"{head}, {SPELLED[st]}", str(r["key"]))
     return out
 
 

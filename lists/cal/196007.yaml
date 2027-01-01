@@ -6227,6 +6227,7 @@ entries:
     date: '1960-07-05'
     place: columbus
     thread: elections-1960-nomination
+    also: [elections-1960-ohio]
     c: John W. Brown, Republican State Representative, once Ohio's interim Governor, accuses DiSalle of backing Kennedy for the promise of a Cabinet post; Truman, he says, recognizes DiSalle "among the riggers."
     n: '"Di Salle Is Challenged," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 18. The *Times* gives "among the riggers" as Brown''s words, not Truman''s. Names: DiSalle, Kennedy, Truman.'
     tags: [name:disalle-michael-v, name:kennedy-john-f, name:truman-harry-s, state:oh, a:place:ohio]
@@ -24233,6 +24234,14 @@ entries:
     c: 'Paris: no wish to be associated with the United Nations undertaking in the Congo; "shocked" that Hammarskjöld has systematically kept the French off the secretariat he proposes for Léopoldville.'
     n: '[[w.ddf-1960]], II, no. 76, 220 n.1 (the editors: a telegram of July 16, not printed). Made public: [[w.ddf-1960]] (1996). Names: Hammarskjöld.'
     tags: [name:hammarskjold-dag, a:place:paris, a:polity:zr, a:place:leopoldville]
+  - id: cal.1960.china-moscow-2
+    when: By July 16
+    date: '1960-07-16'
+    place: moscow
+    thread: china-moscow
+    c: 'Lev Delyusin of the Central Committee staff persuades Andropov, in charge of relations with the other Communist parties, that pulling the advisers would be a grave error; Andropov asks him for a memorandum, but before he starts Khrushchev''s secretariat calls: he has just signed the order.'
+    n: '[[w.taubman-khrushchev]], 471. Made public: [[w.taubman-khrushchev]], 471 (2003). To check: [[w.taubman-khrushchev]]''s interview with Lev Delyusin (cited by [[w.taubman-khrushchev]], 471 n.118). See [[cal.1960-07.china]]. Names: Delyusin, Andropov, Khrushchev.'
+    tags: [name:lev-delyusin, name:andropov-yuriy-vladimirovich, name:khrushchev-nikita-s, ok:fields-at, a:polity:prc]
   - id: cal.1960-07-18.cuba
     when: July 17–18
     date: '1960-07-17'
@@ -42927,3 +42936,14 @@ entries:
     c: Khrushchev compares the United States to a vulture that "snatches the last crumb out of the mouths of the dying children and old folk just to grow fat and rich."
     n: '[[w.schoultz-that-infernal-little-cuban]], 126. To check: AFP, 1960, 207, 208, 210 (cited by [[w.schoultz-that-infernal-little-cuban]], 126 n.54). Names: Khrushchev. Check: the day and occasion.'
     tags: [name:khrushchev-nikita-s, a:polity:us, a:polity:cu]
+  - id: cal.1960.china-moscow
+    when: July, after the 16th
+    date: 1960-07
+    at: after 1960-07-16
+    place: peking
+    thread: china-moscow
+    follows:
+      - cal.1960-07.china
+    c: Chervonenko, the Soviet Ambassador, "amazed" at the withdrawal of the advisers, telegraphs Moscow that it would break international law and asks that they stay until their contracts end, hoping things will be patched up at the top.
+    n: '[[w.taubman-khrushchev]], 471. Made public: [[w.taubman-khrushchev]], 471 (2003). To check: [[w.taubman-khrushchev]]''s interview with S. V. Chervonenko (cited by [[w.taubman-khrushchev]], 471 n.116). Names: Chervonenko, Khrushchev.'
+    tags: [name:chervonenko-stepan-v, name:khrushchev-nikita-s, ok:fields-at, a:place:moscow]

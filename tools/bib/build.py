@@ -21,6 +21,7 @@ from . import chron, dayorder, documents
 from . import permalink
 from . import conventions
 from . import oilworld
+from . import plaintable
 from . import religion
 from . import scores
 from . import boxscores
@@ -76,6 +77,8 @@ def thread_name(lst, slug):
     if not t:
         return slug
     par = t.get("parent")
+    if t.get("whole"):                       # its whole name, its parent's not said in full ("Kennedy: health")
+        return thread_label(t["whole"], t.get("us"))
     return f"{thread_name(lst, par)}: {thread_label(t['s'], t.get('us'))}" if par and par != slug \
         else thread_label(t["s"], t.get("us"))
 
@@ -925,6 +928,39 @@ def names_tokens(body):
     return out
 
 
+# a title a 'Names:' line writes for a name, where the entry tags its bearer
+TITLED = {"shah": "pahlavi-mohammed-reza", "harlech": "ormsby-gore-david", "caradon": "foot-hugh",
+          "home": "douglas-home-alec", "avon": "eden-anthony"}
+
+
+def loose_fit(token, key, names):
+    """Whether a 'Names:' token is a tagged person written otherwise than his name entry is, asked only of a token
+    nothing else settles and of a tag no other token of the line has taken: a State after a member's name ('Teague of
+    Texas'), a middle name or initial left out on either side ('Clarence Jones' of Clarence B. Jones, 'Alexis Johnson'
+    of U. Alexis Johnson), a suffix ('Herbst' of William Herbst Jr.), a surname of several words, a given name alone
+    ('Farah'), a title (TITLED). Every word of the token must be a word of the name, or an initial of one, and one of
+    them more than an initial."""
+    tok = re.sub(r"\s+of\s+(?:New |North |South |West |Rhode )?[A-Z][a-z]+$", "", HONOR.sub("", token).strip())
+    def cut(x):
+        return store.fold(re.sub(r"['’]", "", x)).replace("-", " ").split()
+    words = [w for w in cut(re.sub(r"^[Tt]he\s+", "", tok))
+             if w.rstrip(".") not in ("jr", "sr", "ii", "iii", "iv")]
+    words = [w.rstrip(".") for w in words]
+    if not words:
+        return False
+    if len(words) == 1 and TITLED.get(words[0]) == key:
+        return True
+    for n in names:
+        have = [w.rstrip(".") for w in cut(n.replace(",", " "))]
+        if len(have) == 1 and have == words[-1:] and all(len(w) < 3 for w in words[:-1]):
+            return True                                    # an entry under the surname alone, the line giving initials
+        if any(len(w) > 2 and w in have for w in words) and all(
+                w in have or len(w) == 1 and any(x.startswith(w) for x in have)
+                or any(len(x) == 1 and w.startswith(x) for x in have) for w in words):
+            return True
+    return False
+
+
 @functools.lru_cache(maxsize=None)
 def token_words(token):
     """A 'Names:' token's words, folded, a part in parentheses dropped (Linker._token_fits). Not to be changed."""
@@ -1263,6 +1299,13 @@ class Linker:
         for _ in range(2):
             taken = {h[1] for h in out if h}
             out = [h or self.who_named(t, tags, taken) for t, h in zip(tokens, out)]
+        if tags and not all(out):
+            tn, used = self._tag_names(), {h[1].rsplit("#", 1)[-1] for h in out if h}
+            free = [k for k in tags if k in tn and k not in used]
+            for i, h in enumerate(out):                    # a name the line lists and the entry tags, written otherwise
+                fits = [] if h else [k for k in free if loose_fit(tokens[i], k, tn[k][1])]
+                if len(fits) == 1:
+                    out[i] = (None, tn[fits[0]][0])
         return out
 
     def names_markup(self, chunk, key, internal=True, tags=None, entry=None):
@@ -1876,6 +1919,7 @@ def _run(series, which=None, state=None):
                 page = governors.inject(page, series)
                 page = legislatures.inject(page, series)
                 page = oilworld.inject(page, series)
+                page = plaintable.inject(page, series)
                 page = religion.inject(page, series)
                 page = scores.inject(page, series)
                 page = boxscores.inject(page, series)
