@@ -225,7 +225,9 @@ def apply(by, answers):
                     ch = {"when": w, "at": a} | ({"date": d} if len(d) > 4 else {})
             for x in filter(None, (x.strip() for x in links.split(";"))):
                 f = re.match(r"follows (cal\.\S+)$", x)
-                if f and f.group(1) in by and f.group(1) != i:
+                if f and e.get("part_of") and by.get(f.group(1), {}).get("part_of") != e["part_of"]:
+                    left.append((i, x + " (a part follows only its siblings)", why))
+                elif f and f.group(1) in by and f.group(1) != i:
                     ch["follows"] = f.group(1)
                 elif re.match(r"check the (month|part of the year)$", x):
                     ch["check"] = x[6:]
@@ -239,6 +241,19 @@ def apply(by, answers):
         if ch:
             sets[i] = ch
     return sets, left, bad
+
+
+def with_parts(by, sets):
+    """A part is of its whole's date (./bib check): a whole given a day or a month takes its parts with it."""
+    for i, e in by.items():
+        w = e.get("part_of")
+        if w in sets and "date" in sets[w] and str(e.get("date")) == str(by[w].get("date")):
+            sets[i] = {k: v for k, v in sets.get(i, {}).items() if k not in ("when", "date", "at")} | {
+                k: sets[w][k] for k in ("when", "date", "at") if k in sets[w]}
+    for i in [i for i, ch in sets.items() if "date" in ch and by[i].get("part_of") in by]:
+        w = by[i]["part_of"]
+        if str(sets.get(w, {}).get("date") or by[w].get("date")) != sets[i]["date"]:
+            sets[i] = {k: v for k, v in sets[i].items() if k not in ("when", "date", "at")}
 
 
 def main(argv=None):
@@ -268,6 +283,7 @@ def main(argv=None):
             with open(a.left, "w", encoding="utf-8") as f:
                 f.writelines("\t".join(x) + "\n" for x in left)
         if a.write:
+            with_parts(by, sets)
             for i, ch in sets.items():
                 e = by[i]
                 want = ch.pop("check", None)

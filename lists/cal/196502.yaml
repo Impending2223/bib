@@ -2554,9 +2554,9 @@ entries:
     place: washington
     thread: domestic-intelligence
     also: [king, civil-rights-organizations, students]
-    tags: [name:f-j-baumgardner]
     c: FBI headquarters has field offices look for potential subversives among the hundreds of college-age volunteers in SCLC's summer SCOPE program, the Summer Community Organization and Political Education project. Agents find very few twenty-year-olds with past ties to "old left" organizations.
     n: '[[w.garrow-fbi-and-martin-luther]], 146. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Director (by J. F. Martin) to SAC, Springfield, Feb. 4 and Apr. 14, to SAC, Albany, Apr. 8, and Baumgardner (by Martin) to Sullivan, Apr. 8, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 278 n.59). Names: Baumgardner.'
+    tags: [name:f-j-baumgardner]
   - id: cal.1965-02-05.civil-rights-the-executive
     when: Feb. 5
     date: '1965-02-05'
@@ -17932,6 +17932,8 @@ entries:
     date: 1965-02
     place: washington
     thread: congress
+    follows:
+      - cal.1965-02.transition-and-staff
     c: 'McPherson before Rooney''s House Appropriations subcommittee on the exchange program, some $50 million, Rusk having cut his requests the day before. Rooney: "Are you bringing politics into this?" McPherson: "Mr. Chairman, it was already here." By McPherson''s account.'
     n: '[[w.mcpherson-political-education]], 233–36. Check: the day. To check: the subcommittee''s hearings on the Department of State''s appropriation for fiscal 1966. Names: McPherson, Rooney, Rusk.'
     src:
@@ -17939,18 +17941,6 @@ entries:
       rows:
         - 'w.mcpherson-political-education 233–36: all'
     tags: [name:mcpherson-harry, name:rooney-john-j, name:rusk-dean]
-  - id: cal.1965-02.transition-and-staff
-    when: Feb.
-    date: 1965-02
-    place: washington
-    thread: transition-and-staff
-    c: 'Moyers to McPherson at the White House: Feldman leaving, Lee White to be special counsel; would McPherson understudy White? He agrees, asks time for his hearing before Rooney, and leaves State at the end of February. By McPherson''s account.'
-    n: '[[w.mcpherson-political-education]], 235–36. Check: the day; "a few weeks before the hearing." Check: the Executive roster has his special assistantship from Aug. 1965. Names: Moyers, McPherson, Feldman, Lee White.'
-    src:
-      c: 5146ba37
-      rows:
-        - 'w.mcpherson-political-education 235–36: all'
-    tags: [name:moyers-bill, name:mcpherson-harry, name:feldman-myer, name:white-lee-c]
   - id: cal.1965-02.legislatures-ny
     when: Feb., early
     date: 1965-02
@@ -18675,13 +18665,6 @@ entries:
     c: 'Bell agrees on almost all procedure: he will strengthen Thorp''s chairmanship with Kristensen in Paris, one of the DAC''s few strengths, its weakness members'' effort; fewer priorities, advance talks in donor capitals; the best replacement for Fine, the post better as deputy to Giretti, Leddy to say more. On representation, he and Chenery talked with Seers; perhaps coordinate with the British, then more with the Germans and others.'
     n: '[FRUS 1964–68, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1964-68v09/d103). Made public: FRUS 1964–68, IX (1997). Names: Bell, Thorp, Kristensen, Fine, Giretti, Leddy, Chenery, Seers.'
     tags: [name:bell-david-e, name:thorp-willard-l, name:kristensen-thorkil, name:fine, name:giretti, name:leddy-john-m, name:chenery-hollis-b, name:dudley-seers, a:place:paris]
-  - id: cal.1965-02.republican-party-2
-    when: Feb.
-    date: 1965-02
-    thread: republican-party
-    c: Goldwater, instead of touring for Lincoln Day, stays in Arizona to speak to a small local group. By his later account he is not invited by the national committee to speak at a fund-raiser after 1964, "mostly due to Bliss or imposed on him" by those who think him "the kiss of death"; nobody, he says, ever believes "that 'titular head' stuff."
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 110. Names: Goldwater, Bliss.'
-    tags: [name:goldwater-barry-m, name:bliss-ray-c, ok:fields-place, a:place:arizona]
   - id: cal.1965-02.robert-kennedy
     when: Feb.
     date: 1965-02
@@ -18965,3 +18948,24 @@ entries:
     c: 'Clarence Jones and Levison talk of Wachtel''s standing with King: Jones says people are concerned over King''s "over-dependence" on Wachtel, who has an "assertive and take-charge attitude," and that he has promised to give King''s business more time. Levison says Wachtel finds it hard to work with others and consults no one but Rustin.'
     n: '[[w.garrow-fbi-and-martin-luther]], 137. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director, COMINFIL SCLC, Apr. 23, 1965, 23–28 (cited by [[w.garrow-fbi-and-martin-luther]], 275 n.51). Names: Clarence B. Jones, Levison, Wachtel, King, Rustin.'
     tags: [name:clarence-b-jones, name:levison-stanley-d, name:wachtel, name:king-martin-luther-jr, name:rustin-bayard]
+  - id: cal.1965-02.republican-party-2
+    when: Feb., mid-month
+    date: 1965-02
+    at: before 1965-02-10
+    thread: republican-party
+    c: Goldwater, instead of touring for Lincoln Day, stays in Arizona to speak to a small local group. By his later account he is not invited by the national committee to speak at a fund-raiser after 1964, "mostly due to Bliss or imposed on him" by those who think him "the kiss of death"; nobody, he says, ever believes "that 'titular head' stuff."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 110. Names: Goldwater, Bliss.'
+    tags: [name:goldwater-barry-m, name:bliss-ray-c, ok:fields-place, a:place:arizona]
+  - id: cal.1965-02.transition-and-staff
+    when: Feb., early
+    date: 1965-02
+    at: before 1965-02-01
+    place: washington
+    thread: transition-and-staff
+    c: 'Moyers to McPherson at the White House: Feldman leaving, Lee White to be special counsel; would McPherson understudy White? He agrees, asks time for his hearing before Rooney, and leaves State at the end of February. By McPherson''s account.'
+    n: '[[w.mcpherson-political-education]], 235–36. Check: the day; "a few weeks before the hearing." Check: the Executive roster has his special assistantship from Aug. 1965. Names: Moyers, McPherson, Feldman, Lee White.'
+    src:
+      c: 5146ba37
+      rows:
+        - 'w.mcpherson-political-education 235–36: all'
+    tags: [name:moyers-bill, name:mcpherson-harry, name:feldman-myer, name:white-lee-c]

@@ -12186,19 +12186,6 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
-  - id: cal.1966-02.robert-kennedy
-    when: Feb.
-    date: 1966-02
-    thread: robert-kennedy
-    also: [civil-rights-the-executive]
-    c: 'Days after Roger Wilkins''s swearing in, by Wilkins''s account: Johnson summons Thurgood Marshall, Solicitor General, Wilkins''s mentor, to the Oval Office. "Do you know Roger Wilkins?" "Yes, sir." "Well, goose him in the ass, then!"'
-    n: '[[w.shesol-mutual-contempt]], 323; [[w.schlesinger-robert-kennedy-and-his]], 686 (by Wilkins: "The President later sent a message to me through [Thurgood Marshall, now Solicitor General]. It said, you''d better get on the straight and narrow"; not Johnson''s words to Marshall, the Oval Office or the day). Check: the day. To check: Wilkins''s interview with Shesol (cited by [[w.shesol-mutual-contempt]], 323). Names: Johnson, Thurgood Marshall, Wilkins.'
-    src:
-      c: cf31a045
-      rows:
-        - 'w.shesol-mutual-contempt 323: all'
-        - 'w.schlesinger-robert-kennedy-and-his 686: ?'
-    tags: [name:johnson-lyndon-b, name:marshall-thurgood, name:wilkins-roger-w]
   - id: cal.1966-02.jobs-and-wages
     when: Feb.
     date: 1966-02
@@ -12444,19 +12431,6 @@ entries:
       rows:
         - 'w.debenedetti-american-ordeal 146: all'
     tags: [a:polity:la]
-  - id: cal.1966-02.war-opposition-4
-    when: Feb.
-    date: 1966-02
-    place: california
-    thread: war-opposition
-    also: [women]
-    c: Berkeley. Women at a rally ask the men not to join them; then they protest at the Oakland induction center, four days after two Army nurses die in a helicopter crash in Vietnam, the first American women killed there.
-    n: '[[w.debenedetti-american-ordeal]], 146. Check: the days.'
-    src:
-      c: 3c88b856
-      rows:
-        - 'w.debenedetti-american-ordeal 146: all'
-    tags: [a:place:berkeley, a:place:oakland]
   - id: cal.1966-02.assassination
     when: Feb.
     date: 1966-02
@@ -12553,18 +12527,6 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 435: all'
     tags: [name:johnson-lyndon-b]
-  - id: cal.1966-02.transition-and-staff-3
-    when: Feb.
-    date: 1966-02
-    thread: transition-and-staff
-    c: McGeorge Bundy leaves the White House.{1} The resignation takes effect Feb. 28; Komer acts in Bundy's place until Rostow's appointment on Apr. 1.{2}
-    n: '[FRUS 1964–68, XXXIII, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v33/d162) (the editorial note). [[w.schlesinger-robert-kennedy-and-his]], 741. Check: the day. Names: Bundy, Komer.'
-    src:
-      c: db15647f
-      rows:
-        - 'w.schlesinger-robert-kennedy-and-his 741: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d162: 2'
-    tags: [name:bundy-mcgeorge, name:komer-robert-w]
   - id: cal.1966-02.transition-and-staff-2
     when: Feb., late
     date: 1966-02
@@ -13004,13 +12966,6 @@ entries:
     c: Martin cables Rusk at Honolulu, the conference having caused concern in Bangkok, asking that U. Alexis Johnson come to Bangkok to put it in perspective. Instead the Vice-President comes, with fifty-odd newsmen.
     n: '[FRUS 1964–68, XXVII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v27/d312). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1966-02-14.vietnam-humphrey]]. Names: Martin, Rusk, Johnson. Check: the day.'
     tags: [name:martin-graham-a, name:rusk-dean, name:johnson-u-alexis, a:place:honolulu, a:place:bangkok]
-  - id: cal.1966-02.transition-and-staff-4
-    when: Feb.
-    date: 1966-02
-    thread: transition-and-staff
-    c: A clause of the Feb. 11 draft, having the Senior Interdepartmental Group assure the best allocation of manpower and resources between regions by comprehensive planning and programming, is deleted, to the concern of programming's advocates at State.
-    n: '[FRUS 1964–68, XXXIII, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v33/d53). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-02-01.transition-and-staff]]. See [[cal.1966-03-02.transition-and-staff]]. Names: Taylor. Check: the day of the deletion, after Feb. 11. Check: the place; the source gives none.'
-    tags: [name:taylor-maxwell]
   - id: cal.1966-02-05.latin-america-peru
     when: Feb., after the 4th
     date: 1966-02
@@ -13485,3 +13440,53 @@ entries:
     c: The FBI's Atlanta office twice asks headquarters to restore a wiretap on King's home. Headquarters refuses.
     n: '[[w.garrow-fbi-and-martin-luther]], 177. To check: SAC Atlanta to Director, "CIRM, IS-C," Feb. 18 and Apr. 11, 1966, 100-442529-1686, -1735; Director to SAC Atlanta, Apr. 15, 1966, 100-442529-1734 (cited by [[w.garrow-fbi-and-martin-luther]], 177 n.4). Names: Martin Luther King.'
     tags: [name:king-martin-luther-jr, a:place:atlanta]
+  - id: cal.1966-02.robert-kennedy
+    when: Feb., after the 4th
+    date: 1966-02
+    at: after 1966-02-04
+    thread: robert-kennedy
+    also: [civil-rights-the-executive]
+    follows:
+      - cal.1966-02-04.civil-rights-the-executive
+    c: 'Days after Roger Wilkins''s swearing in, by Wilkins''s account: Johnson summons Thurgood Marshall, Solicitor General, Wilkins''s mentor, to the Oval Office. "Do you know Roger Wilkins?" "Yes, sir." "Well, goose him in the ass, then!"'
+    n: '[[w.shesol-mutual-contempt]], 323; [[w.schlesinger-robert-kennedy-and-his]], 686 (by Wilkins: "The President later sent a message to me through [Thurgood Marshall, now Solicitor General]. It said, you''d better get on the straight and narrow"; not Johnson''s words to Marshall, the Oval Office or the day). Check: the day. To check: Wilkins''s interview with Shesol (cited by [[w.shesol-mutual-contempt]], 323). Names: Johnson, Thurgood Marshall, Wilkins.'
+    src:
+      c: cf31a045
+      rows:
+        - 'w.shesol-mutual-contempt 323: all'
+        - 'w.schlesinger-robert-kennedy-and-his 686: ?'
+    tags: [name:johnson-lyndon-b, name:marshall-thurgood, name:wilkins-roger-w]
+  - id: cal.1966-02.transition-and-staff-3
+    when: Feb. 28
+    date: '1966-02-28'
+    thread: transition-and-staff
+    c: McGeorge Bundy leaves the White House.{1} The resignation takes effect Feb. 28; Komer acts in Bundy's place until Rostow's appointment on Apr. 1.{2}
+    n: '[FRUS 1964–68, XXXIII, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v33/d162) (the editorial note). [[w.schlesinger-robert-kennedy-and-his]], 741. Check: the day. Names: Bundy, Komer.'
+    src:
+      c: db15647f
+      rows:
+        - 'w.schlesinger-robert-kennedy-and-his 741: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d162: 2'
+    tags: [name:bundy-mcgeorge, name:komer-robert-w]
+  - id: cal.1966-02.transition-and-staff-4
+    when: Feb., after the 11th
+    date: 1966-02
+    at: after 1966-02-11
+    thread: transition-and-staff
+    c: A clause of the Feb. 11 draft, having the Senior Interdepartmental Group assure the best allocation of manpower and resources between regions by comprehensive planning and programming, is deleted, to the concern of programming's advocates at State.
+    n: '[FRUS 1964–68, XXXIII, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v33/d53). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1966-02-01.transition-and-staff]]. See [[cal.1966-03-02.transition-and-staff]]. Names: Taylor. Check: the day of the deletion, after Feb. 11. Check: the place; the source gives none.'
+    tags: [name:taylor-maxwell]
+  - id: cal.1966-02.war-opposition-4
+    when: Feb., late
+    date: 1966-02
+    at: before 1966-02-19
+    place: california
+    thread: war-opposition
+    also: [women]
+    c: Berkeley. Women at a rally ask the men not to join them; then they protest at the Oakland induction center, four days after two Army nurses die in a helicopter crash in Vietnam, the first American women killed there.
+    n: '[[w.debenedetti-american-ordeal]], 146. Check: the days. Check: the part of the year.'
+    src:
+      c: 3c88b856
+      rows:
+        - 'w.debenedetti-american-ordeal 146: all'
+    tags: [a:place:berkeley, a:place:oakland]

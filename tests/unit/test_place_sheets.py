@@ -65,3 +65,11 @@ def test_months():
     es = [e("cal.1960-05-01.b", "[[w.one]], 12.", "May 1", "1960-05-01"), e("cal.1960-09-01.c", "[[w.one]], 12.", "Sept. 1", "1960-09-01"), m]
     assert [x.split(" ")[0] for x in p.near(es)(m)] == ["cal.1960-05-01.b"]
     assert "(May 1960)" in p.sheet(m, p.near(es))
+
+
+def test_parts_go_with_their_whole():
+    by = {"w": e("w", date="1960-04", when="Apr."), "x": e("x", date="1960-04", when="Apr.", part_of="w"), "y": e("y", date="1960", part_of="z"), "z": e("z")}
+    sets = {"w": {"when": "Apr. 9", "at": "", "date": "1960-04-09"}, "y": {"when": "May", "at": "", "date": "1960-05", "follows": "w"}}
+    p.with_parts(by, sets)
+    assert sets["x"]["date"] == "1960-04-09" and sets["x"]["when"] == "Apr. 9"
+    assert sets["y"] == {"follows": "w"}

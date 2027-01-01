@@ -23739,33 +23739,6 @@ entries:
         - 'w.graham-uncertain-triumph 32: 1'
         - 'w.civil-rights-commission-hearings-1963 262: 3'
     tags: [name:ribicoff-abraham, name:marshall-burke]
-  - id: cal.1962-03.cuba
-    when: Mar.
-    date: 1962-03
-    place: havana
-    thread: cuba
-    c: Havana. The Bay of Pigs prisoners before a five-man tribunal on charges of treason, four days. One man praises Castro; the rest, more than a thousand, do not. Robert Kennedy and Goodwin ask Latin American governments to press Castro to spare them; Goulart, at Goodwin's asking, warns Castro.{1} At Robert Kennedy's behest Goodwin persuades Brazil's President Goulart to tell Castro that executing the prisoners would force Washington to strong action.{2}
-    n: '[[w.guthman-we-band-of-brothers]], 129–30; [[w.beschloss-crisis-years]], 427. The sentence: [[cal.1962-04-08.cuba]]. See [[cal.1961-04-15.cuba]]. Names: Castro, Robert Kennedy, Goodwin, Goulart. Check: the days.'
-    src:
-      c: cd05980c
-      rows:
-        - 'w.guthman-we-band-of-brothers 129–30: 1'
-        - 'w.beschloss-crisis-years 427: 2'
-    tags: [name:castro-fidel, name:kennedy-robert-f, name:goodwin-richard-n, name:goulart-joao, a:place:havana, a:place:bay-of-pigs, a:polity:br, a:place:washington]
-  - id: cal.1962-03.soviet-union-2
-    when: Mar.
-    date: 1962-03
-    place: moscow
-    thread: soviet-union
-    c: 'Moscow, before Dobrynin leaves for Washington. Gromyko: no new instructions;{1} not to judge the Americans hastily;{2} "serious, solid, and sensible information," without sensations. Khrushchev: "resist temptation when provoked," "Don''t ask for trouble," war with the United States inadmissible; Germany and West Berlin the chief issue; American superiority makes them "particularly arrogant," the missiles in Turkey "under the very nose of the Soviet Union"; "It''s high time their long arms were cut shorter." Kennedy "a man of character." Gromyko has Dobrynin take over Bolshakov''s contacts gradually. By Dobrynin''s account.{3}'
-    n: '[[w.dobrynin-in-confidence]], 53–55; [[w.taubman-khrushchev]], 536, 540. [[w.fursenko-khrushchevs-cold-war]], 424, 433 (Khrushchev''s anger; "particularly arrogant"; the long arms). Made public: [[w.dobrynin-in-confidence]], 53–55 (1995). See [[cal.1962-03-30.soviet-union]]. Names: Dobrynin, Gromyko, Khrushchev, Kennedy, Bolshakov.'
-    src:
-      c: ebd3c005
-      rows:
-        - 'w.dobrynin-in-confidence 53–55: 1, 2, 3'
-        - 'w.fursenko-khrushchevs-cold-war 424, 433: 2'
-        - 'w.taubman-khrushchev 536, 540: 1, 2, 3'
-    tags: [name:dobrynin-anatoly, name:gromyko-andrei, name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, vis:only:ussr, a:place:moscow, a:place:washington, a:polity:us, a:place:west-berlin, a:polity:tr, a:polity:ussr, a:polity:de]
   - id: cal.1962-03.vietnam
     when: Mar.
     date: 1962-03
@@ -23779,6 +23752,8 @@ entries:
     date: 1962-03
     place: washington
     thread: vietnam
+    follows:
+      - cal.1962-03.vietnam
     c: 'McNamara in the *Washington Post*, eleven days after the Advertising Council: "the application of military force alone will not automatically defeat the Communists unless there is internal economic and social reform."'
     n: '[[w.mcnamara-in-retrospect]], ch. 2 at nn.19–20. Check: the day. See [[cal.1962-03.vietnam]]. Names: McNamara.'
     tags: [name:mcnamara-robert-s]
@@ -23957,20 +23932,6 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 204: all'
     tags: [name:kennedy-robert-f, a:polity:cu, a:polity:ussr]
-  - id: cal.1962-03.republican-party
-    when: Mar.
-    date: 1962-03
-    place: albany
-    thread: republican-party
-    also: [elections-1964]
-    c: 'Albany, N.Y., Morhouse''s hotel suite, a few weeks after his memorandum.{1} To a reporter: the national committee''s seats by population, or the big-city States to boycott it for a council of their own; medical care for the aged, schools and automation the people''s concerns;{2} "The Republican Party is the party that says ''no'' before it hears the question." The *Wall Street Journal* prints the memorandum and his views; Rockefeller furious.{3}'
-    n: '[[w.novak-agony-of-the-g]], 58–60, 65 (Nixon''s opposition to medical care under Social Security the final factor in 1960, 59). See [[cal.1962-02-27.republican-party]]. Names: Morhouse, Rockefeller. Check: the day; the *Journal*''s issue.'
-    src:
-      c: ae5443af
-      rows:
-        - 'w.novak-agony-of-the-g 58–60, 65: 1, 2, 3'
-        - 'via x.1962-03.morhouse-wall-street-journal: 2'
-    tags: [name:morhouse-l-judson, name:rockefeller-nelson, city:albany, a:place:albany]
   - id: cal.1962-03.china
     when: Mar., early
     date: 1962-03
@@ -24159,6 +24120,8 @@ entries:
     when: Mar.
     date: 1962-03
     thread: latin-america-chile
+    follows:
+      - cal.1962-03.latin-america-chile
     c: 'Chile. Moscoso, of the Alliance for Progress, and Goodwin, on a special mission to the Alessandri government in its economic crisis: 140 million dollars, only on a promise to begin the reforms pledged at Punta del Este, land redistribution among them. Goodwin: "if you don''t do something about these changes soon, Allende ... will win the next election." The young minister of finance: "The problem is that you just don''t understand Chile."'
     n: '[[w.goodwin-remembering-america]], 215 (Goodwin''s account). Names: Goodwin, Alessandri, Allende, Moscoso. Check: the day; "In March of 1962" (215).'
     tags: [name:goodwin-richard-n, name:alessandri-rodriguez-jorge, name:allende-gossens-salvador, a:polity:cl, a:place:punta-del-este, name:moscoso-teodoro]
@@ -24802,14 +24765,6 @@ entries:
     c: Some violence against former auxiliaries is recorded; the relative restraint of the A.L.N. lets transfers to France be confined to urgent cases.
     n: '[[w.ddf-1962]], II, no. 184, 484 and 484 n.1.'
     tags: [a:polity:fr]
-  - id: cal.1962-03.west-germany
-    when: Mar.
-    date: 1962-03
-    thread: west-germany
-    also: [europe-and-the-alliance, france]
-    c: Leusse tells Taylor, the evening before he writes it on a Bonn telegram, why the Germans want the Americans bound by a text like paragraph 13, probably also the reason for Finletter's hesitations; he had told the Minister himself.
-    n: '[[w.ddf-1962]], I, no. 95, 311 n.2. A handwritten note at the head of the telegram of Mar. 20, undated. "c''est ce que Leusse a exposé hier soir au général Taylor". Made public: [[w.ddf-1962]] (1998). Names: Leusse, Taylor, Finletter. Check: the day. Check: who wrote the note. Check: which Leusse; Pierre de Leusse, at NATO, is taken.'
-    tags: [name:taylor-maxwell, name:finletter-thomas-k, ok:fields-place, ok:fields-time, name:leusse-pierre-de, a:place:bonn]
   - id: cal.1962-03-31.berlin-and-vienna
     when: Mar. 31
     date: '1962-03-31'
@@ -24897,15 +24852,6 @@ entries:
     c: De Leusse puts Finletter's suggestion to Couve de Murville; no telegram, for secrecy. De Leusse thinks the Germans, facing invasion or destruction, very anxious, but the Americans at no price willing to favor a German atomic force, and that the plan, with four vetoes, does not run against American proposals to the disarmament bodies, which pledge not to relinquish control. Couve has him see Finletter again to draw it out; aid to ask might be buying delivery vehicles such as Polaris and help with thermonuclear warheads and miniaturization.
     n: '[[w.ddf-1962]], I, no. 115, 376–77. [[w.akten-zur-auswartigen-politik]], no. 135, 645 n.7. Made public: [[w.ddf-1962]] (1998). Names: de Leusse, Finletter, Couve de Murville.'
     tags: [name:finletter-thomas-k, name:couve-de-murville-maurice, name:leusse-pierre-de]
-  - id: cal.1962-03.egypt
-    when: Mar.
-    date: 1962-03
-    place: cairo
-    thread: egypt
-    also: [france, africa-algeria-morocco]
-    c: The Cairo government, on learning of the Evian accords, declares that they make possible a peaceful rapprochement between "the Arab revolution" and France.
-    n: '[[w.ddf-1962]], I, no. 116, 378. Check: the day, on or soon after Mar. 18.'
-    tags: [a:place:cairo, a:polity:fr]
   - id: cal.1962-03.angola
     when: Mar.
     date: 1962-03
@@ -25414,16 +25360,6 @@ entries:
     c: Kennedy, frustrated by Thompson's and Gromyko's want of progress, writes Khrushchev complaining of the harassment of planes to West Berlin and reminding him that their "essential interests" do not collide over the city.
     n: '[[w.beschloss-crisis-years]], 366. Made public: [[w.beschloss-crisis-years]] (1991). To check: Kennedy to Khrushchev, Feb. 6, 13, 15, 21 and 24 and Mar. 5 and 7, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 366). Names: Kennedy, Khrushchev, Thompson, Gromyko. Check: the day.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:gromyko-andrei, ok:fields-at, a:place:west-berlin]
-  - id: cal.1962-03.testing-4
-    when: Mar.
-    date: 1962-03
-    place:
-      - geneva
-      - washington
-    thread: testing
-    c: Rusk, after discussing a test ban with Gromyko at Geneva, reports to Kennedy that Gromyko left "no room for maneuver . . . by declaring that there should be zero inspections," and advises him to "continue to prepare for a test series to start late in April, barring any diplomatic miracle."
-    n: '[[w.beschloss-crisis-years]], 369. Made public: [[w.beschloss-crisis-years]] (1991). To check: [[w.seaborg-kennedy-khrushchev-and-the]], 146 (cited by [[w.beschloss-crisis-years]], 369). Names: Rusk, Gromyko, Kennedy. Check: the day.'
-    tags: [name:rusk-dean, name:gromyko-andrei, name:kennedy-john-f, a:place:geneva]
   - id: cal.1962-03.defense
     when: Mar., late
     date: 1962-03
@@ -25572,15 +25508,6 @@ entries:
         - 'w.beschloss-mayday 353: 1'
         - 'w.beschloss-mayday 357: 2'
     tags: [name:powers-francis-gary, a:polity:ussr]
-  - id: cal.1962-03.soviet-union-u2-2
-    when: Mar.
-    date: 1962-03
-    place: washington
-    thread: soviet-union-u2
-    also: [intelligence, congress]
-    c: McCone privately tells members of Congress that CIA experts have concluded the U-2 was disabled at 68,000 feet by the near-miss of a Soviet missile; the finding soon reaches the newspapers, *Aviation Week* among them.
-    n: '[[w.beschloss-mayday]], 353. To check: *Aviation Week*, Mar. 12, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: McCone. Check: the day.'
-    tags: [name:mccone-john-a, a:polity:ussr]
   - id: cal.1962-03-31.taiwan-2
     when: Mar. 31
     date: '1962-03-31'
@@ -25627,3 +25554,91 @@ entries:
     c: The Cuban Families Committee, through a contact of Celia Sánchez, Castro's chief of staff, makes a last effort to persuade him that an exchange is still possible before the prisoners, tried for treason, are shot.
     n: '[[w.leogrande-back-channel-to-cuba]], 50. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 50. Check: the date. Names: Sánchez, Castro.'
     tags: [name:castro-fidel, name:celia-sanchez, ok:fields-at]
+  - id: cal.1962-03.cuba
+    when: Mar., late
+    date: 1962-03
+    at: before 1962-03-21
+    place: havana
+    thread: cuba
+    c: Havana. The Bay of Pigs prisoners before a five-man tribunal on charges of treason, four days. One man praises Castro; the rest, more than a thousand, do not. Robert Kennedy and Goodwin ask Latin American governments to press Castro to spare them; Goulart, at Goodwin's asking, warns Castro.{1} At Robert Kennedy's behest Goodwin persuades Brazil's President Goulart to tell Castro that executing the prisoners would force Washington to strong action.{2}
+    n: '[[w.guthman-we-band-of-brothers]], 129–30; [[w.beschloss-crisis-years]], 427. The sentence: [[cal.1962-04-08.cuba]]. See [[cal.1961-04-15.cuba]]. Names: Castro, Robert Kennedy, Goodwin, Goulart. Check: the days. Check: the part of the year.'
+    src:
+      c: cd05980c
+      rows:
+        - 'w.guthman-we-band-of-brothers 129–30: 1'
+        - 'w.beschloss-crisis-years 427: 2'
+    tags: [name:castro-fidel, name:kennedy-robert-f, name:goodwin-richard-n, name:goulart-joao, a:place:havana, a:place:bay-of-pigs, a:polity:br, a:place:washington]
+  - id: cal.1962-03.egypt
+    when: Mar., after the 17th
+    date: 1962-03
+    at: after 1962-03-17
+    place: cairo
+    thread: egypt
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1962-03-18.africa-algeria-morocco-3
+    c: The Cairo government, on learning of the Evian accords, declares that they make possible a peaceful rapprochement between "the Arab revolution" and France.
+    n: '[[w.ddf-1962]], I, no. 116, 378. Check: the day, on or soon after Mar. 18.'
+    tags: [a:place:cairo, a:polity:fr]
+  - id: cal.1962-03.republican-party
+    when: Mar., after the 12th
+    date: 1962-03
+    at: after 1962-03-12
+    place: albany
+    thread: republican-party
+    also: [elections-1964]
+    follows:
+      - cal.1962-02-27.republican-party
+    c: 'Albany, N.Y., Morhouse''s hotel suite, a few weeks after his memorandum.{1} To a reporter: the national committee''s seats by population, or the big-city States to boycott it for a council of their own; medical care for the aged, schools and automation the people''s concerns;{2} "The Republican Party is the party that says ''no'' before it hears the question." The *Wall Street Journal* prints the memorandum and his views; Rockefeller furious.{3}'
+    n: '[[w.novak-agony-of-the-g]], 58–60, 65 (Nixon''s opposition to medical care under Social Security the final factor in 1960, 59). See [[cal.1962-02-27.republican-party]]. Names: Morhouse, Rockefeller. Check: the day; the *Journal*''s issue.'
+    src:
+      c: ae5443af
+      rows:
+        - 'w.novak-agony-of-the-g 58–60, 65: 1, 2, 3'
+        - 'via x.1962-03.morhouse-wall-street-journal: 2'
+    tags: [name:morhouse-l-judson, name:rockefeller-nelson, city:albany, a:place:albany]
+  - id: cal.1962-03.soviet-union-2
+    when: Mar., before the 29th
+    date: 1962-03
+    at: before 1962-03-29
+    place: moscow
+    thread: soviet-union
+    c: 'Moscow, before Dobrynin leaves for Washington. Gromyko: no new instructions;{1} not to judge the Americans hastily;{2} "serious, solid, and sensible information," without sensations. Khrushchev: "resist temptation when provoked," "Don''t ask for trouble," war with the United States inadmissible; Germany and West Berlin the chief issue; American superiority makes them "particularly arrogant," the missiles in Turkey "under the very nose of the Soviet Union"; "It''s high time their long arms were cut shorter." Kennedy "a man of character." Gromyko has Dobrynin take over Bolshakov''s contacts gradually. By Dobrynin''s account.{3}'
+    n: '[[w.dobrynin-in-confidence]], 53–55; [[w.taubman-khrushchev]], 536, 540. [[w.fursenko-khrushchevs-cold-war]], 424, 433 (Khrushchev''s anger; "particularly arrogant"; the long arms). Made public: [[w.dobrynin-in-confidence]], 53–55 (1995). See [[cal.1962-03-30.soviet-union]]. Names: Dobrynin, Gromyko, Khrushchev, Kennedy, Bolshakov.'
+    src:
+      c: ebd3c005
+      rows:
+        - 'w.dobrynin-in-confidence 53–55: 1, 2, 3'
+        - 'w.fursenko-khrushchevs-cold-war 424, 433: 2'
+        - 'w.taubman-khrushchev 536, 540: 1, 2, 3'
+    tags: [name:dobrynin-anatoly, name:gromyko-andrei, name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, vis:only:ussr, a:place:moscow, a:place:washington, a:polity:us, a:place:west-berlin, a:polity:tr, a:polity:ussr, a:polity:de]
+  - id: cal.1962-03.soviet-union-u2-2
+    when: Mar., early
+    date: 1962-03
+    at: before 1962-03-01
+    place: washington
+    thread: soviet-union-u2
+    also: [intelligence, congress]
+    c: McCone privately tells members of Congress that CIA experts have concluded the U-2 was disabled at 68,000 feet by the near-miss of a Soviet missile; the finding soon reaches the newspapers, *Aviation Week* among them.
+    n: '[[w.beschloss-mayday]], 353. To check: *Aviation Week*, Mar. 12, 1962 (cited by [[w.beschloss-mayday]], 353, n.). Names: McCone. Check: the day.'
+    tags: [name:mccone-john-a, a:polity:ussr]
+  - id: cal.1962-03.testing-4
+    when: Mar., after the 11th
+    date: 1962-03
+    at: after 1962-03-11
+    place:
+      - geneva
+      - washington
+    thread: testing
+    c: Rusk, after discussing a test ban with Gromyko at Geneva, reports to Kennedy that Gromyko left "no room for maneuver . . . by declaring that there should be zero inspections," and advises him to "continue to prepare for a test series to start late in April, barring any diplomatic miracle."
+    n: '[[w.beschloss-crisis-years]], 369. Made public: [[w.beschloss-crisis-years]] (1991). To check: [[w.seaborg-kennedy-khrushchev-and-the]], 146 (cited by [[w.beschloss-crisis-years]], 369). Names: Rusk, Gromyko, Kennedy. Check: the day.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:kennedy-john-f, a:place:geneva]
+  - id: cal.1962-03.west-germany
+    when: Mar., after the 18th
+    date: 1962-03
+    at: after 1962-03-18
+    thread: west-germany
+    also: [europe-and-the-alliance, france]
+    c: Leusse tells Taylor, the evening before he writes it on a Bonn telegram, why the Germans want the Americans bound by a text like paragraph 13, probably also the reason for Finletter's hesitations; he had told the Minister himself.
+    n: '[[w.ddf-1962]], I, no. 95, 311 n.2. A handwritten note at the head of the telegram of Mar. 20, undated. "c''est ce que Leusse a exposé hier soir au général Taylor". Made public: [[w.ddf-1962]] (1998). Names: Leusse, Taylor, Finletter. Check: the day. Check: who wrote the note. Check: which Leusse; Pierre de Leusse, at NATO, is taken.'
+    tags: [name:taylor-maxwell, name:finletter-thomas-k, ok:fields-place, ok:fields-time, name:leusse-pierre-de, a:place:bonn]

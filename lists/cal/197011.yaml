@@ -378,6 +378,8 @@ entries:
     when: Nov.
     date: 1970-11
     thread: china-leadership
+    follows:
+      - cal.1970-11.china-leadership
     c: By Li Zhisui's account, Ye Qun 叶群 telephones Li 李志绥, asks after Mao's 毛泽东 health and says her husband Lin Biao 林彪 welcomes a nationwide research project on a cure for bronchitis. Li writes that Zhou Enlai 周恩来 was the only person he had told.
     n: '[[w.zhisui-private-life-of-chairman]], 538–39 ("Barely a week later" than Li''s word with Zhou). Made public: 1994. See [[cal.1970-11.china-mao-3]]. Names: Ye Qun, Li Zhisui, Mao Zedong, Lin Biao, Zhou Enlai. Check: the day, not given; the month, as the entry of Mao''s order.'
     tags: [polity:prc, name:ye-qun, name:li-zhisui, name:mao-zedong, name:lin-biao, name:zhou-enlai, vis:only:prc]
@@ -441,16 +443,6 @@ entries:
     c: 'To the playwright Shatrov, asking what he regrets, Khrushchev says: "Most of all the blood. My arms are up to the elbows in blood."'
     n: '[[w.taubman-khrushchev]], 639. To check: *N. S. Khrushchev (1894–1971)*, 39 (cited by [[w.taubman-khrushchev]], 639 n.54). See [[cal.1970-11-10.soviet-union-leadership]]. Names: Shatrov, Khrushchev. Check: the date, given only as about this time.'
     tags: [name:khrushchev-nikita-s, name:m-f-shatrov]
-  - id: cal.1970-11.soviet-union-leadership-5
-    when: Nov.
-    date: 1970-11
-    place: moscow
-    thread: soviet-union-leadership
-    follows:
-      - cal.1970-11-10.soviet-union-leadership
-    c: 'Shortly afterward Khrushchev suffers another heart attack and is kept in hospital until just before the New Year, in an emptied neurological ward. To his doctor, Moshentseva, reading *Pravda*, he calls socialism water, with a joke about a party lecturer; at the nurses'' station, entertaining the nurses, he asks her to punish none, the order being his: "Now I''m no one."'
-    n: '[[w.taubman-khrushchev]], 640. To check: P. Moshentseva, *Tainy kremlevskoi bol''nitsy* (Secrets of the Kremlin hospital) (1998), 190–96 (cited by [[w.taubman-khrushchev]], 640 n.55). Names: Khrushchev, Moshentseva.'
-    tags: [name:khrushchev-nikita-s, name:praskovia-moshentseva, ok:fields-at]
   - id: cal.1970-11-14.court
     when: Nov. 14
     date: '1970-11-14'
@@ -520,14 +512,6 @@ entries:
       rows:
         - 'w.carter-politics-of-rage-1995 416: all'
     tags: [state:al, name:wallace-george-c, name:cornelia-wallace, name:gerald-wallace]
-  - id: cal.1970-11.alabama-3
-    when: Nov.
-    date: 1970-11
-    place: montgomery
-    thread: alabama
-    c: Gerald Wallace and Oscar Harper, fearing her influence, try to persuade the governor-elect to put off his wedding until after the January inauguration; Cornelia has it as scheduled.
-    n: '[[w.carter-politics-of-rage-1995]], 417. Made public: Carter, *The Politics of Rage* (1995). To check: Tom Turnipseed, Carter''s interview, July 7, 1988; Cornelia Wallace, Carter''s interview (cited by [[w.carter-politics-of-rage-1995]], 417 n.7). Names: Gerald Wallace, Harper, Wallace, Cornelia Wallace. Check: the day.'
-    tags: [state:al, name:gerald-wallace, name:oscar-harper, name:wallace-george-c, name:cornelia-wallace]
   - id: cal.1970-11-24.intelligence
     when: Nov. 24
     date: '1970-11-24'
@@ -617,3 +601,25 @@ entries:
     c: Allende, newly President of Chile, renews diplomatic relations with Cuba.
     n: '[[w.leogrande-back-channel-to-cuba]], 127. Names: Allende. Check: the day.'
     tags: [name:allende-gossens-salvador, ok:fields-place, a:polity:cl, a:polity:cu]
+  - id: cal.1970-11.alabama-3
+    when: Nov., after the 3rd
+    date: 1970-11
+    at: after 1970-11-03
+    place: montgomery
+    thread: alabama
+    follows:
+      - cal.1970-11.alabama-2
+    c: Gerald Wallace and Oscar Harper, fearing her influence, try to persuade the governor-elect to put off his wedding until after the January inauguration; Cornelia has it as scheduled.
+    n: '[[w.carter-politics-of-rage-1995]], 417. Made public: Carter, *The Politics of Rage* (1995). To check: Tom Turnipseed, Carter''s interview, July 7, 1988; Cornelia Wallace, Carter''s interview (cited by [[w.carter-politics-of-rage-1995]], 417 n.7). Names: Gerald Wallace, Harper, Wallace, Cornelia Wallace. Check: the day.'
+    tags: [state:al, name:gerald-wallace, name:oscar-harper, name:wallace-george-c, name:cornelia-wallace]
+  - id: cal.1970-11.soviet-union-leadership-5
+    when: Nov., after the 10th
+    date: 1970-11
+    at: after 1970-11-10
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1970-11-10.soviet-union-leadership
+    c: 'Shortly afterward Khrushchev suffers another heart attack and is kept in hospital until just before the New Year, in an emptied neurological ward. To his doctor, Moshentseva, reading *Pravda*, he calls socialism water, with a joke about a party lecturer; at the nurses'' station, entertaining the nurses, he asks her to punish none, the order being his: "Now I''m no one."'
+    n: '[[w.taubman-khrushchev]], 640. To check: P. Moshentseva, *Tainy kremlevskoi bol''nitsy* (Secrets of the Kremlin hospital) (1998), 190–96 (cited by [[w.taubman-khrushchev]], 640 n.55). Names: Khrushchev, Moshentseva.'
+    tags: [name:khrushchev-nikita-s, name:praskovia-moshentseva, ok:fields-at]

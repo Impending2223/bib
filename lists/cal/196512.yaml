@@ -7807,19 +7807,6 @@ entries:
         - 'w.bernstein-guns-or-butter 288: 1, 2'
         - 'via x.1965-12.ackley-to-califano-further-report-pollution-abatement: 1'
     tags: [name:ackley-gardner]
-  - id: cal.1965-12.jobs-and-wages
-    when: Dec.
-    date: 1965-12
-    thread: jobs-and-wages
-    c: 'Two proposals on the minimum wage. Ackley and Connor, the 3.2 percent guidepost: the 26 million covered before 1961 from $1.25 to $1.40 in 1966, $1.50 in 1968, $1.60 in 1970;{1} those covered in 1961 and the 4.6 million to be covered to $1.60 by 1972.{2} Wirtz: $1.40 in 1966, $1.60 in 1967 for the first; $1.60 within four years for the others; the Council''s 1963 Economic Report for "faster increases in wage rates" where pay is exceptionally low.{3}'
-    n: '[[w.bernstein-guns-or-butter]], 428–29. To check: Wirtz to Califano, Dec. 14, 1965, Legislative Background, Minimum Wage, LBJ Library (cited by [[w.bernstein-guns-or-butter]], 431 n.2); Economic Report of the President, 1963, 86 (cited by [[w.bernstein-guns-or-butter]], 431 n.2). Check: the days. See [[cal.1965-12-01.jobs-and-wages]]. Names: Ackley, Connor, Wirtz.'
-    src:
-      c: e4b7209e
-      rows:
-        - 'w.bernstein-guns-or-butter 428–29: 1, 2, 3'
-        - 'via x.1965-12-14.wirtz-to-califano-minimum-wage-file: 2'
-        - 'via x.1963-01.economic-report-of-the-president-1963: 2'
-    tags: [name:ackley-gardner, name:connor-john-t, name:wirtz-w-willard]
   - id: cal.1965-12.laos
     when: Dec., first week
     date: 1965-12
@@ -8028,33 +8015,6 @@ entries:
       rows:
         - 'w.smith-on-his-own-terms 469: all'
     tags: [state:ny]
-  - id: cal.1965-12.transition-and-staff-3
-    when: Dec.
-    date: 1965-12
-    thread: transition-and-staff
-    also: [opinion]
-    c: 'After Gallup''s poll on the Vice President, 56 percent preferring he never be President: Johnson, an arm round Humphrey''s shoulder, has never had a press secretary as Vice President, and Humphrey needs none; be a good, loyal Vice President, never mind the image. Humphrey goes home and fires his press secretary.'
-    n: '[[w.solberg-hubert-humphrey]], 284. Check: the day. To check: Gallup, "Humphrey, His Public Image," *Washington Post*, Dec. 12, 1965; Humphrey press release, Dec. 23, 1965, Humphrey Papers, Minnesota Historical Society (cited by [[w.solberg-hubert-humphrey]], 284, its note). Names: Johnson, Humphrey.'
-    src:
-      c: 3f9709b7
-      rows:
-        - 'w.solberg-hubert-humphrey 284: all'
-        - 'via w.solberg-hubert-humphrey 284 n.gallup: all'
-        - 'via w.solberg-hubert-humphrey 284 n.press-release: all'
-    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h]
-  - id: cal.1965-12.congress
-    when: Dec.
-    date: 1965-12
-    thread: congress
-    also: [press]
-    c: 'Marcy, after Johnson sends Mansfield abroad on Air Force One while Fulbright crosses the South Pacific, prompts E. W. Kenworthy''s article in the *New York Times* on the White House''s pettiness. Bundy to Marcy: such cases not to be "tried in the newspaper."'
-    n: '[[w.woods-fulbright]], 390. Check: the day; Woods cites Bundy to Johnson, Dec. 21, 1965 (390 n.53). Names: Marcy, Johnson, Mansfield, Fulbright, Bundy.'
-    src:
-      c: 95c0927b
-      rows:
-        - 'w.woods-fulbright 390: all'
-        - 'via x.1965-12-21.bundy-to-johnson-fulbright-press: all'
-    tags: [name:marcy-carl, name:johnson-lyndon-b, name:mansfield-mike, name:fulbright-j-william, name:bundy-mcgeorge]
   - id: cal.1965-12.congress-3
     when: Dec., late
     date: 1965-12
@@ -8951,3 +8911,50 @@ entries:
     c: The FBI's Chicago office is told to watch SCLC's first activities there closely. From January 1966, when the Chicago campaign begins, it sends headquarters almost daily dispatches.
     n: '[[w.garrow-fbi-and-martin-luther]], 176. Names: Martin Luther King.'
     tags: [name:king-martin-luther-jr, a:place:chicago]
+  - id: cal.1965-12.congress
+    when: Dec., by the 21st
+    date: 1965-12
+    at: before 1965-12-22
+    thread: congress
+    also: [press]
+    c: 'Marcy, after Johnson sends Mansfield abroad on Air Force One while Fulbright crosses the South Pacific, prompts E. W. Kenworthy''s article in the *New York Times* on the White House''s pettiness. Bundy to Marcy: such cases not to be "tried in the newspaper."'
+    n: '[[w.woods-fulbright]], 390. Check: the day; Woods cites Bundy to Johnson, Dec. 21, 1965 (390 n.53). Names: Marcy, Johnson, Mansfield, Fulbright, Bundy.'
+    src:
+      c: 95c0927b
+      rows:
+        - 'w.woods-fulbright 390: all'
+        - 'via x.1965-12-21.bundy-to-johnson-fulbright-press: all'
+    tags: [name:marcy-carl, name:johnson-lyndon-b, name:mansfield-mike, name:fulbright-j-william, name:bundy-mcgeorge]
+  - id: cal.1965-12.jobs-and-wages
+    when: Dec., after the 1st
+    date: 1965-12
+    at: after 1965-12-01
+    thread: jobs-and-wages
+    follows:
+      - cal.1965-12-01.jobs-and-wages
+    c: 'Two proposals on the minimum wage. Ackley and Connor, the 3.2 percent guidepost: the 26 million covered before 1961 from $1.25 to $1.40 in 1966, $1.50 in 1968, $1.60 in 1970;{1} those covered in 1961 and the 4.6 million to be covered to $1.60 by 1972.{2} Wirtz: $1.40 in 1966, $1.60 in 1967 for the first; $1.60 within four years for the others; the Council''s 1963 Economic Report for "faster increases in wage rates" where pay is exceptionally low.{3}'
+    n: '[[w.bernstein-guns-or-butter]], 428–29. To check: Wirtz to Califano, Dec. 14, 1965, Legislative Background, Minimum Wage, LBJ Library (cited by [[w.bernstein-guns-or-butter]], 431 n.2); Economic Report of the President, 1963, 86 (cited by [[w.bernstein-guns-or-butter]], 431 n.2). Check: the days. See [[cal.1965-12-01.jobs-and-wages]]. Names: Ackley, Connor, Wirtz.'
+    src:
+      c: e4b7209e
+      rows:
+        - 'w.bernstein-guns-or-butter 428–29: 1, 2, 3'
+        - 'via x.1965-12-14.wirtz-to-califano-minimum-wage-file: 2'
+        - 'via x.1963-01.economic-report-of-the-president-1963: 2'
+    tags: [name:ackley-gardner, name:connor-john-t, name:wirtz-w-willard]
+  - id: cal.1965-12.transition-and-staff-3
+    when: Dec., after the 12th
+    date: 1965-12
+    at: after 1965-12-12
+    thread: transition-and-staff
+    also: [opinion]
+    follows:
+      - cal.1965-12-12.opinion
+    c: 'After Gallup''s poll on the Vice President, 56 percent preferring he never be President: Johnson, an arm round Humphrey''s shoulder, has never had a press secretary as Vice President, and Humphrey needs none; be a good, loyal Vice President, never mind the image. Humphrey goes home and fires his press secretary.'
+    n: '[[w.solberg-hubert-humphrey]], 284. Check: the day. To check: Gallup, "Humphrey, His Public Image," *Washington Post*, Dec. 12, 1965; Humphrey press release, Dec. 23, 1965, Humphrey Papers, Minnesota Historical Society (cited by [[w.solberg-hubert-humphrey]], 284, its note). Names: Johnson, Humphrey.'
+    src:
+      c: 3f9709b7
+      rows:
+        - 'w.solberg-hubert-humphrey 284: all'
+        - 'via w.solberg-hubert-humphrey 284 n.gallup: all'
+        - 'via w.solberg-hubert-humphrey 284 n.press-release: all'
+    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h]
