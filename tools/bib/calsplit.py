@@ -767,7 +767,7 @@ def nav_data(page, lst):
 
 
 # the title a thread is filed by, where its name is another (build.sort_title); the Threads pages take it too
-SRT = """.srt{color:var(--muted);font-weight:400}
+SRT = """.srt{color:var(--muted)}
 h1 .srt{font-size:.6em}"""
 
 STYLE = """<style>
