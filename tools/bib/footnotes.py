@@ -36,6 +36,10 @@ STYLE
     joined to the note's "To check:" as the page shows it, in the footnotes' layout and the one block's alike, unless
     the note holds it already (below, "what the note already cites"; the owner, the same day: "I don't want to drop
     the unread works. Can you check and fix the doubles instead?").
+ 7a. So is a record that a FRUS note names, where the entry cites that note by its number (the owner, Jan. 1, 2027: "Yes,
+    please do.") and the record is the entry's: two telling words of it in the line, three where it bears another day;
+    or it is the note's only record, of the entry's own day. Not one made before the event, or that the editors did not
+    find, or whose telegram number the entry's "To check:" has; and none where that sentence cites the document already.
  8. Sources every footnote shares (the owner: "Citation blocks with only one citation should be rendered without the
     footnote"; of four footnotes each repeating the note): where COMMON (3) or more of them stand under every mark,
     REPEAT "block" shows the entry as one block, as STYLE 2 does (shared()); "first" gives them once, in note 1, the
@@ -1077,8 +1081,89 @@ def by_note(series, e):
     return out
 
 
+_FRUS_AT = re.compile(r"/historicaldocuments/(frus\d{4}-\d\dv[\w-]+)/(d\d+a?)\b")
+_FRUS_TYPED = re.compile(r"FRUS,? (\d{4})[–-](\d\d), (?:vol\. )?([IVXL]+)\b[^()]*?\bdocs?\. ?(\d+)")
+_NOTE_NOS = re.compile(r"\bnn?\. ?(\d+(?:(?:[–-]|, (?:and )?| and )\d+)*)")
+_LOST = re.compile(r"\bnot found\b|\bno record\b|\bnot further identified\b", re.I)
+
+
+def frus_cites(item):
+    """[(volume, document, note)] an item of a note cites: "[FRUS 1961–63, XIII, doc. 326](…/frus1961-63v13/d326) n.4"."""
+    links, out = list(claims.LINK.finditer(item)), []
+    for i, m in enumerate(links):
+        k = _FRUS_AT.search(m.group(2))
+        if not k:
+            continue
+        after = item[m.end():links[i + 1].start() if i + 1 < len(links) else len(item)]
+        for g in _NOTE_NOS.findall(m.group(1) + " ; " + after):
+            for part in re.split(r", (?:and )?| and ", g):
+                a = [int(x) for x in re.split(r"[–-]", part)]
+                out += [(k[1], k[2], n) for n in range(a[0], min(a[-1], a[0] + 30) + 1)]
+    return list(dict.fromkeys(out))
+
+
+def _frus_edges(series):
+    """{(volume, document, note): [witness id]} of the FRUS volumes' edges (witnesses.py, by-work/frus….yaml)."""
+    edges = _load(series)[1]
+    if _ANCHORS.get("frus_of") is not edges:
+        idx = collections.defaultdict(list)
+        for c, es in edges.items():
+            if not c.startswith("w.frus"):
+                continue
+            for ed in es or []:
+                m = re.match(r"(d\d+a?) n\.(\d+)[a-z]?$", str(ed.get("at") or ""))
+                if m and ed.get("of") not in idx[(c[2:], m[1], int(m[2]))]:
+                    idx[(c[2:], m[1], int(m[2]))].append(ed["of"])
+        _ANCHORS["frus_of"], _ANCHORS["frus"] = edges, idx
+    return _ANCHORS["frus"]
+
+
+def by_frus_note(series, e):
+    """[(witness id, FRUS volume, document, number)]: the records of the FRUS notes the entry cites by number, those that
+    are the entry's (STYLE 7a)."""
+    n = str(e.get("n") or "")
+    if "/frus" not in n or "n." not in n:
+        return []
+    idx, rows = _frus_edges(series), _load(series)[0]
+    told, off = set(), {str(t)[6:] for t in e.get("tags") or [] if str(t).startswith("x:via:")}
+    typed = " ".join(re.findall(r"To check: .*?(?= See \[\[| Names: | Check: | Made public: |$)", n, re.S))
+    told |= {(m[1][4:14], m[2][1:]) for m in _FRUS_AT.finditer(typed)}
+    told |= {(f"{m[1]}-{m[2]}v{witnesses._roman(m[3]):02d}", m[4]) for m in _FRUS_TYPED.finditer(re.sub(r"\]\([^)]*\)", "", typed))}
+    day, out = str(e.get("date") or ""), []
+    tell = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
+    line = tell(str(e.get("c") or ""))
+    for it in claims.note_parts(n)[0]:
+        for vol, doc, num in frus_cites(it):
+            if (vol[4:14], doc[1:]) in told:
+                continue
+            ids = [x for x in idx.get((vol, doc, num)) or [] if x in rows and x not in off]
+            for x in ids:
+                w, what = rows[x], str(rows[x].get("what") or "")
+                its = str(w.get("date") or "")
+                tel = re.search(r"\b[Tt]el(?:egram|\.)s?\b[^,;]*?\b(\d{2,})\b", what)
+                if _before(w, e) or _LOST.search(what + " ; " + str(w.get("where") or "")) or \
+                        tel and re.search(rf"\b{tel[1]}\b", typed):
+                    continue
+                k, apart = len(tell(what) & line), len(its) == 10 and len(day) == 10 and its != day
+                if k >= (3 if apart else 2) or len(ids) == 1 and len(its) == 10 and its == day:
+                    out.append((x, vol, doc, num))
+    return out
+
+
+def _frus_label(vol, doc):
+    """"[FRUS 1961–63, XXV, doc. 30](…)" of frus1961-63v25, d30."""
+    from .executive_sources import frus_label
+    return f"[{frus_label(vol)}, doc. {doc[1:]}](https://history.state.gov/historicaldocuments/{vol}/{doc})"
+
+
 _UNREAD = {}
 _IBID = re.compile(r"(?:^|[,;] )ibid\b\.?(?:, (?:pp?\. )?\d[\d–-]*)?(?=$|[,;])", re.I)
+
+
+def _cited_by(edge):
+    """"cited by [[w.nixon-memoirs]], 24 n.3", "cited by [FRUS 1961–63, XXV, doc. 30](…) n.2"."""
+    m = re.match(r"(d\d+a?) n\.(\d+)$", edge[1]) if edge[0].startswith("w.frus") else None
+    return f"cited by {_frus_label(edge[0][2:], m[1])} n.{m[2]}" if m else f"cited by [[{edge[0]}]], {_at(edge[1])}"
 
 
 def unread(series, e):
@@ -1114,6 +1199,8 @@ def _unread(series, e):
     for x, c, page, num, fit in by_note(series, e):
         if fit:
             own.setdefault(x, (c, f"{page} n.{num}"))
+    for x, vol, doc, num in by_frus_note(series, e):
+        own.setdefault(x, (f"w.{vol}", f"{doc} n.{num}"))
     ids += [x for x in own if x not in ids]
     ids = [x for x in ids if x in rows and not rows[x].get("read")]
     if not ids:
@@ -1172,13 +1259,13 @@ def _unread(series, e):
             seen.append(x)                  # a passage of a work with a card: the card, at its page
             text = f"[[{part}]]" + (f", {w.get('pin')}" if w.get("pin") else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
         elif cid:                           # a work with a card, registered as a record: its card
             seen.append(x)
             text = f"[[{cid}]]" + (f", {cm.group(2).strip()}" if cm.group(2) else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
         else:
             seen.append(x)
@@ -1202,7 +1289,7 @@ def _unread(series, e):
             form, wh = documents.unread(series, dict(w, id=x), wh)
             text = (form or what) + (f", {wh}" if wh else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
     return added, left
 

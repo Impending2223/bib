@@ -82,3 +82,49 @@ def test_where_notes_restart_within_a_page_the_record_must_fit(series):
 def test_the_owners_tag_puts_one_off(series):
     assert added(series, c="The talks open.", n="[[w.aapd]], 1377 n.5.", tags=["x:via:x.cable"]) == []
 
+
+URL = "https://history.state.gov/historicaldocuments/frus1961-63v13/d326"
+FRUS = f"[FRUS 1961–63, XIII, doc. 326]({URL})"
+
+
+@pytest.fixture
+def frus(series):
+    ROWS2 = {"x.lisbon": {"id": "x.lisbon", "what": "Embassy Lisbon, telegram 677, Mar. 27, 1961 (the demonstration)",
+                          "where": "Central Files", "date": "1961-03-27", "read": False},
+             "x.later": {"id": "x.later", "what": "Elbrick to Rusk, letter on the crowd, Apr. 9, 1961", "date": "1961-04-09"},
+             "x.lost": {"id": "x.lost", "what": "Elbrick's notes of the crowd at the embassy, not found", "date": "1961-03-27"}}
+    rows, edges, _ = footnotes._REG["load"]
+    footnotes._REG["load"] = (dict(rows, **ROWS2), dict(edges, **{"w.frus1961-63v13": [
+        {"at": "d326 n.4", "of": "x.lisbon", "kind": "citation"}, {"at": "d326 n.5", "of": "x.later", "kind": "citation"},
+        {"at": "d326 n.6", "of": "x.lost", "kind": "citation"}]}), None)
+    return series
+
+
+def told(series, n, c="A crowd stones the embassy.", date="1961-03-27", **e):
+    return added(series, c=c, n=n, date=date, **e)
+
+
+def test_a_frus_note_cited_by_number_brings_its_record(frus):
+    assert told(frus, FRUS + " n.4.") == [
+        f"Embassy Lisbon, telegram 677, Mar. 27, 1961 (the demonstration), Central Files (cited by {FRUS} n.4)"]
+    assert told(frus, FRUS + " (n.4, telegram 677).") != []
+    assert told(frus, FRUS + ".") == []
+
+
+def test_not_where_to_check_has_the_document_or_the_telegram(frus):
+    assert told(frus, FRUS + " n.4. To check: the cable, Vol. II (cited by FRUS 1961–63, XIII, doc. 326 n.4).") == []
+    assert told(frus, FRUS + " n.4. To check: telegram 677 from Lisbon (cited there).") == []
+    assert told(frus, FRUS + " n.4. To check: a letter (cited by FRUS 1961–63, XIV, doc. 326 n.4).") != []
+
+
+def test_a_frus_record_of_another_day_needs_three_words(frus):
+    assert told(frus, FRUS + " n.5.") == []
+    assert told(frus, FRUS + " n.5.", c="A crowd; Elbrick writes Rusk a letter.") != []
+
+
+def test_a_record_the_editors_did_not_find_is_left(frus):
+    assert told(frus, FRUS + " n.6.", c="Elbrick and the crowd at the embassy.") == []
+
+
+def test_the_tag_puts_a_frus_record_off(frus):
+    assert told(frus, FRUS + " n.4.", tags=["x:via:x.lisbon"]) == []
