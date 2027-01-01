@@ -15,7 +15,7 @@ Since the owner's words of Jan. 1 (the place before the day): first `tools/dates
 | Beschloss, *Mayday*, 42 | mayday-years | 26 dated; merged |
 | 1960, the rest, 284 | place-1960-1, -2, -3 | merged: 66 placed or mended |
 | 1961 to 1972, 1,952 | place-01 to -17 | merged: 617 placed or linked; 31 repeats folded; 9 entries divided |
-| 83 whose page would settle them | pages-1, -2, -3 | 60 read from the page or document: 25 placed, 35 stay; 23 with a reader |
+| 83 whose page would settle them | pages-1, -2, -3 | all read: 32 placed, 45 stay by the year, 6 need a source not at hand (`pages-3.tsv`, "book") |
 | 1,482 dated by a month, with a word of time in the line | months-01 to -12 | 1,482 read, 559 placed or linked; the doubles and splits found, `year-lists/places/left-months.tsv`, are not yet settled |
 
 Of 2,601 with nothing but the year, 1,726 are left, most of them conditions that held all year, or acts no source dates more closely.
