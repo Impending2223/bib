@@ -30,6 +30,11 @@ import re
 import subprocess
 import sys
 
+try:
+    from . import asks
+except ImportError:               # run as a file
+    import asks
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RULE_FILES = {"C": "rules/content.md", "L": "rules/languages.md", "N": "rules/newspapers.md",
               "T": "rules/territory.md", "S": "rules/running.md"}
@@ -350,6 +355,10 @@ def check():
                 errors.append("work/questions.md: \"%s\" has no \"Asked: YYYY-MM-DD\"" % title)
             elif (today - d).days > 30:
                 warnings.append("work/questions.md: \"%s\" asked %s: ask once more, then the default stands" % (title, d))
+
+    # every request of the owner has its row: done? Y / N / part / other (asks.py)
+    asks.ROOT = ROOT
+    errors += asks.check()
 
     for w in warnings:
         print("warning: " + w)

@@ -450,6 +450,12 @@ def _with_parent():
         pass
 
 
+def _asks_test():
+    """The owner's requests called done: each one's count of cases left is run again (asks.py)."""
+    from . import asks
+    return asks.test()
+
+
 def cmd_prcheck(series, a):
     """The steps before a pull request (rules/running.md, S17): `./bib tidy --check`, `./bib readme --check`, `./bib check`,
     `./bib build`, the whole test suite, `./bib pages`, `./bib links`, in that order, stopping at the first that fails.
@@ -514,7 +520,7 @@ def cmd_prcheck(series, a):
                     say("prcheck: tidy wrote a record of its own: commit it (git status)")
                 return rc
             run = {"tidy": tidied,
-                   "readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
+                   "readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)) or _asks_test(),
                    "check": lambda: cmd_check(the_series(), ap.Namespace(list=None, quiet=True, limit=None,
                                                                          fingerprint=fp,
                                                                          context=getattr(a, "context", None))),
