@@ -56,6 +56,19 @@ def test_told_apart_goes_out_of_the_line():
     assert s is None or "told apart" not in s
 
 
+def test_pointers_that_open_a_sentence_are_refused_and_source_senses_reworded():
+    from tools.bib import check
+    for bad in ("They meet. Told apart: cotton; new exchanges.", "It asks aid. In parts: the terms; the reply.",
+                "They agree. In part: the reply.", "He writes (in part: the terms).", "He calls. The parts give the rest.",
+                "War and peace are to be told apart."):
+        assert check.POINTER.search(bad), bad
+    for good in ("He sends a message, in part: the evidence is indisputable.", "It is in part a matter of law.",
+                 "They stand far apart."):
+        assert not check.POINTER.search(good), good
+    assert A.uses("Liu and Deng are to be told apart.") == "Liu and Deng are to be distinguished."
+    assert A.uses("Who could tell us apart?") == "Who could tell us apart?"
+
+
 def test_a_volume_in_a_page_cite_is_the_registrys_volume():
     from tools.bib import notescov
     assert notescov._pages("vol. 2, 186") == [("II", 186)]
@@ -173,3 +186,20 @@ def test_a_stored_map_keeps_its_rows_and_a_stale_one_is_left():
     n, left = J.collections.Counter(), []
     assert J.put(e, [VIA + "C"], n, left) is None and n == {"not written": 1} and "stale" in left[0]
     assert e["src"]["rows"] == ["w.a 5: A-B", "w.gellman-campaign-of-the-century 101: ?"]
+
+
+def test_join_notes_writes_only_what_a_reader_checked():
+    said = "Joins checked: {} of {}, wrong: {}, by farrell-3".format
+    assert J.check_problem(said(100, "1,139", 2), 1139) is None
+    assert J.check_problem(said(40, 40, 1), 38) is None
+    assert "no line" in J.check_problem("All looked right.", 5)
+    assert "a sample is 100" in J.check_problem(said(60, 176, 0), 176)
+    assert "every join" in J.check_problem(said(100, 176, 3), 176)
+    assert J.check_problem(said(176, 176, 3), 173) is None
+    assert "would write 200" in J.check_problem(said(100, 176, 0), 200)
+    J.may_write(["w.x", "x.txt"], 0)
+    try:
+        J.may_write(["w.x", "x.txt", "--write"], 5)
+        assert False
+    except SystemExit as x:
+        assert "nothing written: no --checked" in str(x)

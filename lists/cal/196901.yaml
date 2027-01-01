@@ -101,18 +101,21 @@ entries:
     place: washington
     thread: congress
     also: [rules, democratic-party]
-    c: 'The 91st Congress convenes. Senate 57 D–43 R; House 243 D–192 R. Jan. 2, the House Democratic caucus: McCormack over Udall for Speaker, 178–58.{1} McCormack Speaker over Ford, [241–187](https://voteview.com/rollcall/RH0910001).{2} Powell, re-elected in November: the previous question on seating him without conditions refused, [176–248](https://voteview.com/rollcall/RH0910002);{3} a special committee refused, [131–291](https://voteview.com/rollcall/RH0910004);{4} H. Res. 2 adopted, [254–158](https://voteview.com/rollcall/RH0910006): sworn, fined $25,000, $1,150 a month taken from his salary until it is paid, his seniority from the oath.{5}'
+    c: 'The 91st Congress convenes. Senate 57 D–43 R;{6} House 243 D–192 R. Jan. 2, the House Democratic caucus: McCormack over Udall for Speaker, 178–58.{7} McCormack Speaker over Ford, [241–187](https://voteview.com/rollcall/RH0910001).{2} Powell, re-elected in November: the previous question on seating him without conditions refused, [176–248](https://voteview.com/rollcall/RH0910002);{3} a special committee refused, [131–291](https://voteview.com/rollcall/RH0910004);{4} H. Res. 2 adopted, [254–158](https://voteview.com/rollcall/RH0910006): sworn, fined $25,000, $1,150 a month taken from his salary until it is paid, his seniority from the oath.{5}'
+    cut_from:
+      '6': '1'
+      '7': '1'
     n: '[115 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf) (1969); [115 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf) (1969). [[w.albert-little-giant-1990]], 310 (at the organizational caucus Udall challenges McCormack''s reelection as Speaker; McCormack wins 178 to 58; the page has only "In 1969"). To check: [[w.nelson-john-william-mccormack]]; [[w.udall-too-funny-to-be]]; [[w.hamilton-adam-clayton-powell-jr]]; [[w.haygood-king-of-the-cats]]. See [[cal.1967-01-10.congress-4]]; [[cal.1967-04-11.specials]]. Names: McCormack, Udall, Ford, Powell. Check: the pages.'
     src:
       c: 7402c8bc
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf: 1, 2, 3, 4, 5'
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf: 1, 2, 3, 4, 5'
-        - 'w.albert-little-giant-1990 310: ?'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf: 6, 7, 2, 3, 4, 5'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf: 6, 7, 2, 3, 4, 5'
         - 'https://voteview.com/rollcall/RH0910001: 2'
         - 'https://voteview.com/rollcall/RH0910002: 3'
         - 'https://voteview.com/rollcall/RH0910004: 4'
         - 'https://voteview.com/rollcall/RH0910006: 5'
+        - 'w.albert-little-giant-1990 310: 7'
     tags: [congress:91, name:mccormack-john-w, name:udall-morris-k, name:ford-gerald-r, name:powell-adam-clayton-jr, committees:91]
     time_range:
       - 1969-01-03T17:00Z
@@ -161,9 +164,14 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XIX, 391 n.1: 1, 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.58: 3'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.58: 3'
-        - 'w.chen-yi-nianpu 1212: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 980: ?'
+        - 'w.chen-yi-nianpu 1212: 2, 3'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 980: 2, 3'
     tags: [polity:prc, name:mao-zedong, name:xu-xiangqian, name:huang-yongsheng, vis:only:prc, a:place:peking]
+    variants:
+      - unit: '2'
+        witness: w.chen-yi-nianpu
+        reads: marked to Lin Biao and Zhou Enlai
+        at: '1212'
   - id: cal.1969-01-03.china
     when: Jan. 3
     date: '1969-01-03'
@@ -532,7 +540,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d275: 1'
         - 'w.clifford-counsel-to-the-president-2 605–06: 2'
-        - 'w.dallek-flawed-giant 597: ?'
+        - 'w.dallek-flawed-giant 597: 2'
     tags: [name:rusk-dean, name:clifford-clark, name:johnson-lyndon-b, name:nguyen-van-thieu, a:place:hanoi]
     time_range:
       - 1969-01-07T17:00Z
@@ -731,7 +739,8 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 242: all'
         - 'via w.ambrose-nixon II, 242 n.56: A'
-        - 'w.black-richard-m-nixon 566: ?'
+        - 'w.black-richard-m-nixon 566: A'
+        - 'via x.1969-01-10.nyt-nixon-ambrose-1969-01-10: B, C'
     tags: [name:nixon-richard-m, name:nixon-pat, name:rebozo-charles-g, name:eisenhower-david, name:eisenhower-julie-nixon, name:tricia-nixon, a:place:new-york-city]
   - id: cal.1969-01-10.economy-surcharge
     when: Jan. 10
@@ -776,8 +785,8 @@ entries:
     place: washington
     thread: transition-and-staff
     c: 'The White House, evening. The Johnsons'' farewell dinner for the Cabinet, honoring Hubert and Muriel Humphrey; every Cabinet member there. Johnson''s toasts to Humphrey, to Rusk, to all the Cabinet; Rusk responds. Humphrey speaks, "cheerful, looking ahead." Mrs. Johnson, from Dickens: "It was the best of times, it was the worst of times," and "a once-in-a-lifetime thing, and we are fortunate to have known it." Luci Nugent toasts the Cabinet "for our generation and for those that are coming on."'
-    n: '[[w.johnson-white-house-diary]], 762 (Lady Bird Johnson''s account). The toasts as Mrs. Johnson gives them. Names: Johnson, Humphrey, Rusk, Lady Bird Johnson.'
-    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:rusk-dean, name:johnson-lady-bird, city:washington]
+    n: '[[w.johnson-white-house-diary]], 762 (Lady Bird Johnson''s account). The toasts as Mrs. Johnson gives them. Names: Johnson, Humphrey, Rusk, Lady Bird Johnson, Muriel Humphrey.'
+    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:rusk-dean, name:johnson-lady-bird, city:washington, name:muriel-humphrey]
   - id: cal.1969-01-10.vietnam-hanoi
     when: Jan. 10
     date: '1969-01-10'
@@ -839,7 +848,7 @@ entries:
         - 'w.sen-church-final-report-book-ii 218 & n.48: 1, 2'
         - 'w.sen-church-final-report-book-ii 271–72 n.20: 1, 2'
         - 'w.sen-church-final-report-book-iii 197: 1, 2'
-    tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il, a:place:chicago]
+    tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il, a:place:chicago, x:via:x.1969-01-12.memorandum-from-chicago-field-office-to-fbi-he, x:via:x.1969-01-18.memorandum-from-chicago-to-headquarters]
   - id: cal.1969-01-11.transition-and-staff
     when: Jan. 11–12
     date: '1969-01-11'
@@ -894,13 +903,13 @@ entries:
     place: camp-david
     thread: robert-kennedy
     c: Johnson tells the Budget Bureau to ask $431,000 for Robert Kennedy's grave at Arlington in the 1970 contingency fund, by Clifford's account.
-    n: '[[w.clifford-counsel-to-the-president-2]], 546; [[w.shesol-mutual-contempt]], 461 (Camp David, his last weekend; to the contingency fund for 1970, the grave not named in the budget). See [[cal.1968-06-06.robert-kennedy]]. Names: Johnson, Robert Kennedy.'
+    n: '[[w.clifford-counsel-to-the-president-2]], 546; [[w.shesol-mutual-contempt]], 461 (Camp David, his last weekend; to the contingency fund for 1970, the grave not named in the budget). See [[cal.1968-06-06.robert-kennedy]]. Names: Johnson, Robert Kennedy, Clifford.'
     src:
       c: 7ca694c9
       rows:
         - 'w.clifford-counsel-to-the-president-2 546: all'
         - 'w.shesol-mutual-contempt 461: ?'
-    tags: [name:johnson-lyndon-b, name:kennedy-robert-f]
+    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:clifford-clark]
     time_range:
       - 1969-01-12T14:00Z
       - 1969-01-12T22:00Z
@@ -1033,12 +1042,12 @@ entries:
         - 'w.mann-walls-of-jericho 498–99: 9'
         - 'w.bernstein-guns-or-butter 305: 1'
         - 'w.graham-uncertain-triumph 200–01: 1, 3, 4, 6'
-        - 'w.schwartz-lyndon-johnson-and-europe 223: ?'
         - 'w.johnson-white-house-diary 764–68: 8'
-        - 'w.schlesinger-journals 305: ?'
         - 'w.obrien-no-final-victories 210: 4'
         - 'w.califano-triumph-and-tragedy-of 333–34: 10'
         - 'w.longley-lbjs-1968 259–60: 1, 8, 10'
+        - 'w.schwartz-lyndon-johnson-and-europe 223: 1, 8'
+        - 'w.schlesinger-journals 305: 1'
     tags: [name:johnson-lyndon-b, name:kappel-frederick-r, name:nixon-richard-m, name:russell-richard-b, name:christian-george, ok:note-substance]
     short: State of the Union
     to:
@@ -1046,6 +1055,11 @@ entries:
       - vietnam-paris
       - congress
       - cities-and-housing
+    variants:
+      - unit: '8'
+        witness: w.schwartz-lyndon-johnson-and-europe
+        reads: '"I believe", not "At least"'
+        at: '223'
   - id: cal.1969-01-14.transition-and-staff
     when: Jan. 14
     date: '1969-01-14'
@@ -1068,7 +1082,7 @@ entries:
       - cal.1969-01-14.program
     c: 'A National Educational Television commentary on Johnson''s last State of the Union message, that night: Moyers, Valenti, Eric Goldman, Sorensen (from Kansas City) and Schlesinger. By Schlesinger''s journal.'
     n: '[[w.schlesinger-journals]], 305 (the journal''s "National Education Television"). The order: after [[cal.1969-01-14.program]], a reception after its transmission (the commentary on the address "tonight") and the diary''s order alone ([[w.schlesinger-journals]], 305, its order in the entry). See [[cal.1969-01-14.program]]. Names: Moyers, Valenti, Goldman, Sorensen, Schlesinger, Johnson.'
-    tags: [name:moyers-bill, name:valenti-jack, name:goldman-eric-f, name:sorensen-theodore-c, name:schlesinger-arthur-m-jr, name:johnson-lyndon-b, a:place:kansas]
+    tags: [name:moyers-bill, name:valenti-jack, name:goldman-eric-f, name:sorensen-theodore-c, name:schlesinger-arthur-m-jr, name:johnson-lyndon-b, a:place:kansas-city]
   - id: cal.1969-01-14.china-leadership
     when: Jan. 14
     date: '1969-01-14'
@@ -1144,6 +1158,15 @@ entries:
     c: Two Army intelligence agents join an FBI search of the evacuated premises of a Washington underground newspaper, entered with a key from the landlord; documents the FBI takes are turned over to them.
     n: '[[w.sen-church-final-report-book-iii]], 824. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: "Break-In by FBI Alleged Before 1969 Inauguration," *New York Times*, May 31, 1973 (cited by [[w.sen-church-final-report-book-iii]], 824 n.250-251).'
     tags: [a:place:washington]
+  - id: cal.1969-01-14.program-2
+    when: Jan. 14
+    date: '1969-01-14'
+    place: washington
+    thread: program
+    part_of: cal.1969-01-14.program
+    c: Johnson's last State of the Union does not mention Cuba.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 240. Names: Johnson, Castro.'
+    tags: [name:johnson-lyndon-b, name:castro-fidel, a:polity:cu]
   - id: cal.1969-01-15.economy
     when: Jan. 15–16
     date: '1969-01-15'
@@ -1163,8 +1186,17 @@ entries:
     date: '1969-01-15'
     place: paris
     thread: vietnam-paris
-    c: 'Paris. Vance and Hà Văn Lâu agree on procedures, Saigon concurring: the Soviet proposal, a round table, no nameplates or flags, two rectangular tables for secretaries.'
-    n: 'FRUS 1964–68, VII, doc. [282](https://history.state.gov/historicaldocuments/frus1964-68v07/d282). [[w.ambrose-nixon]], vol. 2, 241. To check: [[w.herring-secret-diplomacy-of-the]]; [[w.asselin-bitter-peace]]; [[w.kimball-nixons-vietnam-war]]. See [[cal.1968-12-03.vietnam]]. Names: Vance, Hà Văn Lâu.'
+    c: 'Paris.{2} Vance and Hà Văn Lâu agree on procedures, Saigon concurring: the Soviet proposal, a round table, no nameplates or flags, two rectangular tables for secretaries.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'FRUS 1964–68, VII, doc. [282](https://history.state.gov/historicaldocuments/frus1964-68v07/d282). [[w.ambrose-nixon]], vol. 2, 241. [[w.zaroulis-who-spoke-up]], 203 n. (a circular table for four sides, without flags or nameplates). Check: Zaroulis, 203 n., dates the agreement on the table Jan. 16. To check: [[w.herring-secret-diplomacy-of-the]]; [[w.asselin-bitter-peace]]; [[w.kimball-nixons-vietnam-war]]. See [[cal.1968-12-03.vietnam]]. Names: Vance, Hà Văn Lâu.'
+    src:
+      c: a759bbed
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d282: 2, 3'
+        - 'w.ambrose-nixon vol. 2, 241: 2, 3'
+        - 'w.zaroulis-who-spoke-up 203 n.: 3'
     tags: [name:vance-cyrus, name:ha-van-lau, a:place:paris, a:place:saigon, a:polity:ussr]
     time_range:
       - 1969-01-15T08:00Z
@@ -1278,7 +1310,7 @@ entries:
     place: paris
     thread: vietnam-paris
     c: 'Paris. The order of speaking, on Lâu''s offer: Saigon or the United States first, then reversed and rotated.{1} Johnson: the third crisis of the negotiations solved, after the site and the bombing''s terms.{2}'
-    n: 'Statement by the President on the Peace Talks in Paris, [1968–69 Pub. Papers 1308](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=618) (Jan. 16, 1969); The President''s News Conference at the National Press Club, [1968–69 Pub. Papers 1350](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660) (Jan. 17, 1969). FRUS 1964–68, VII, doc. [284](https://history.state.gov/historicaldocuments/frus1964-68v07/d284). [[w.clifford-counsel-to-the-president-2]], 606 (the table settled Jan. 16; Saigon delays the talks to Jan. 25); [[w.zaroulis-who-spoke-up]], 203 n. (Jan. 16, 1969: a circular table agreed upon for four sides). See [[cal.1969-01-15.vietnam]]. Names: Hà Văn Lâu, Johnson.'
+    n: 'Statement by the President on the Peace Talks in Paris, [1968–69 Pub. Papers 1308](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=618) (Jan. 16, 1969); The President''s News Conference at the National Press Club, [1968–69 Pub. Papers 1350](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660) (Jan. 17, 1969). FRUS 1964–68, VII, doc. [284](https://history.state.gov/historicaldocuments/frus1964-68v07/d284). [[w.clifford-counsel-to-the-president-2]], 606 (the table settled Jan. 16; Saigon delays the talks to Jan. 25). See [[cal.1969-01-15.vietnam]]. Names: Hà Văn Lâu, Johnson.'
     src:
       c: 55f7507c
       rows:
@@ -1286,7 +1318,6 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d284: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 606: 1'
-        - 'w.zaroulis-who-spoke-up 203 n.: ?'
     tags: [name:ha-van-lau, name:johnson-lyndon-b, a:place:paris, a:place:saigon, a:polity:us]
     time_range:
       - 1969-01-16T08:00Z
@@ -1657,8 +1688,8 @@ entries:
       c: 42e159bc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d286: 1'
-        - 'w.zaroulis-who-spoke-up 203 n.: ?'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 18, 1969: ?'
+        - 'w.zaroulis-who-spoke-up 203 n.: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 18, 1969: 2'
         - 'w.gaulle-discours-et-messages-5 chronology, 1969: 2'
     tags: [name:nguyen-xuan-phong, name:vance-cyrus, name:nguyen-thi-binh, name:ha-van-lau, name:lodge-henry-cabot, a:place:paris, a:place:saigon, a:polity:us, a:polity:drv, a:polity:rvn]
     short: the first procedural meeting
@@ -1762,7 +1793,7 @@ entries:
     src:
       c: b231f474
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 270–71: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 270–71: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 533: 1'
     tags: [polity:prc, polity:nz, name:zhou-enlai, vis:only:prc+nz, a:polity:nz]
   - id: cal.1969-01-18.soviet-union-leadership
@@ -1859,12 +1890,12 @@ entries:
     place: washington
     thread: transition-and-staff
     c: 'The White House, the last evening. Johnson to Califano, in the corner of the living room by the elevator: of Califano''s memoranda for new programs, "It''s too late to get them back"; "Nixon''s going to accuse you of being the socialist in the White House." Of Nixon in the McCarthy years and Helen Gahagan Douglas: "She was a fine person ... and he destroyed her." Advice: invest in land, "This Nixon knows nothing about the economy and it''s going to go to hell"; pay $500 more in income tax: "It''s not enough for Nixon to win. He''s going to have to put some people in jail."'
-    n: '[[w.califano-triumph-and-tragedy-of]], 337–38. See [[cal.1969-01-19.transition-and-staff]]. Names: Johnson, Califano, Nixon.'
+    n: '[[w.califano-triumph-and-tragedy-of]], 337–38. See [[cal.1969-01-19.transition-and-staff]]. Names: Johnson, Califano, Nixon, Helen Gahagan Douglas.'
     src:
       c: d2db6c4c
       rows:
         - 'w.califano-triumph-and-tragedy-of 337–38: all'
-    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr, name:nixon-richard-m]
+    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr, name:nixon-richard-m, name:helen-gahagan-douglas]
   - id: cal.1969-01-19.transition-and-staff-5
     when: Jan. 19
     date: '1969-01-19'
@@ -2048,10 +2079,10 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3888-enlarging-the-capitol-reef-national-monument-utah: 1, 2, 3'
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3890-enlarging-the-katmai-national-monument-alaska: 1, 2, 3'
         - 'w.longley-lbjs-1968 260–62: 1, 3'
-        - 'w.shesol-mutual-contempt 463: ?'
         - 'w.bernstein-guns-or-butter 305: 3'
         - 'w.dallek-flawed-giant 599: ?'
-        - 'w.johnson-white-house-diary 771–72: ?'
+        - 'w.shesol-mutual-contempt 463: 3'
+        - 'w.johnson-white-house-diary 771–72: 3'
     tags: [name:johnson-lyndon-b, name:udall-stewart-l, state:az, state:ut, state:ak, a:place:arizona, a:place:utah, a:place:alaska]
     short: Johnson's last proclamations
     time_range:
@@ -2087,7 +2118,7 @@ entries:
       '17': '11'
       '18': '12'
       '19': '12'
-    n: '[Inaugural Address](https://www.presidency.ucsb.edu/documents/inaugural-address-1) (Jan. 20, 1969); [Oath of Office Administered by Chief Justice Earl Warren](https://www.presidency.ucsb.edu/documents/oath-office-administered-chief-justice-earl-warren) (Jan. 20, 1969). [[w.johnson-vantage-point]], 565–67 (the oath; Johnson''s leaving); [[w.johnson-white-house-diary]], 775–79 (Jan. 20: the Nixons arrive at the North Portico for coffee in the Red Room; the Red Room gathers the Agnews, Dirksen, Speaker McCormack, Mansfield, Gerald Ford, Senator Jordan and Carl Albert; the motorcade down Pennsylvania Avenue with "very few people"; the Capitol, Mrs. Eisenhower in Senator Margaret Chase Smith''s office; the ceremony "only about forty-five minutes"; the inaugural address, which the papers said was "seventeen minutes long," Nixon "rather quickly, in an even voice"; "no high trumpet calls to action"; Warren and the oath are not described; "Hail to the Chief" played for Johnson "the last time"); [[w.schlesinger-journals]], 306 (the journal of Jan. 22: "The Age of Nixon began two days ago"; the inaugural address "a collection of unimpeachable banalities," one notable line, "The American dream does not come to those who fall asleep"; nothing on law and order or the Communist conspiracy; not the oath, its lines quoted here, the Senate or Johnson); [[w.johnson-white-house-diary]], 776–77; [[w.johnson-white-house-diary]], 779; [[w.witcover-resurrection-of-richard-nixon]], 457–58; [[w.buchanan-greatest-comeback]], 192–93 (the peacemaker passage); [[w.ambrose-nixon]], vol. 2, 243–44. [[w.longley-lbjs-1968]], 261–66 (Nixon at the White House; the oath; the address); [[w.aitken-nixon]], ch. 16 at n.60 ("We cannot learn from one another until we stop shouting at one another"). [[w.farrell-richard-nixon]], 348; [[w.black-richard-m-nixon]], 565–68 (Warren''s oath; the Bibles; Kissinger and Moynihan; the address). To check: [[w.reeves-president-nixon]]; [[w.small-presidency-of-richard-nixon]]; [[w.safire-before-the-fall]]; [[w.christian-president-steps-down]]. See [[cal.1968-12-11.transition-and-staff]]. Names: Warren, Nixon, Hickel, Johnson, Agnew, Dirksen, McCormack, Mansfield, Gerald Ford, Albert, Clifford, Humphrey, Eisenhower.'
+    n: '[Inaugural Address](https://www.presidency.ucsb.edu/documents/inaugural-address-1) (Jan. 20, 1969); [Oath of Office Administered by Chief Justice Earl Warren](https://www.presidency.ucsb.edu/documents/oath-office-administered-chief-justice-earl-warren) (Jan. 20, 1969). [[w.johnson-vantage-point]], 565–67 (the oath; Johnson''s leaving); [[w.johnson-white-house-diary]], 775–79 (Jan. 20: the Nixons arrive at the North Portico for coffee in the Red Room; the Red Room gathers the Agnews, Dirksen, Speaker McCormack, Mansfield, Gerald Ford, Senator Jordan and Carl Albert; the motorcade down Pennsylvania Avenue with "very few people"; the Capitol, Mrs. Eisenhower in Senator Margaret Chase Smith''s office; the ceremony "only about forty-five minutes"; the inaugural address, which the papers said was "seventeen minutes long," Nixon "rather quickly, in an even voice"; "no high trumpet calls to action"; Warren and the oath are not described; "Hail to the Chief" played for Johnson "the last time"); [[w.schlesinger-journals]], 306 (the journal of Jan. 22: "The Age of Nixon began two days ago"; the inaugural address "a collection of unimpeachable banalities," one notable line, "The American dream does not come to those who fall asleep"; nothing on law and order or the Communist conspiracy; not the oath, its lines quoted here, the Senate or Johnson); [[w.johnson-white-house-diary]], 776–77; [[w.johnson-white-house-diary]], 779; [[w.witcover-resurrection-of-richard-nixon]], 457–58; [[w.buchanan-greatest-comeback]], 192–93 (the peacemaker passage); [[w.ambrose-nixon]], vol. 2, 243–44. [[w.longley-lbjs-1968]], 261–66 (Nixon at the White House; the oath; the address); [[w.aitken-nixon]], ch. 16 at n.60 ("We cannot learn from one another until we stop shouting at one another"). [[w.farrell-richard-nixon]], 348; [[w.black-richard-m-nixon]], 565–68 (Warren''s oath; the Bibles; Kissinger and Moynihan; the address). To check: [[w.reeves-president-nixon]]; [[w.small-presidency-of-richard-nixon]]; [[w.safire-before-the-fall]]; [[w.christian-president-steps-down]]; [[w.nixon-rn]], 365–66 (cited by [[w.ambrose-nixon]], II, 243 n.58). See [[cal.1968-12-11.transition-and-staff]]. Names: Warren, Nixon, Hickel, Johnson, Agnew, Dirksen, McCormack, Mansfield, Gerald Ford, Albert, Clifford, Humphrey, Eisenhower, Pat Nixon, Mamie Eisenhower.'
     src:
       c: 49fe26a6
       rows:
@@ -2100,14 +2131,16 @@ entries:
         - 'w.johnson-white-house-diary 776–77: 8'
         - 'w.johnson-white-house-diary 779: 9, 10'
         - 'w.witcover-resurrection-of-richard-nixon 457–58: 1, 8, 2, 3, 4, 5, 9, 6, 7, 10, 16, 17'
-        - 'w.buchanan-greatest-comeback 192–93: ?'
+        - 'w.buchanan-greatest-comeback 192–93: 3'
         - 'w.ambrose-nixon vol. 2, 243–44: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 17, 18, 19, 13, 14'
-        - 'w.aitken-nixon ch. 16 at n.60: ?'
+        - 'w.aitken-nixon ch. 16 at n.60: 5'
         - 'w.farrell-richard-nixon 348: 15'
         - 'via w.ambrose-nixon II, 244 n.60: 5, 17'
         - 'via x.1969-01-20.nixon-inaugural-address-ppp: 3, 4, 5, 16, 17, 13, 15'
         - 'via x.1986.julie-nixon-eisenhower-pat-nixon: 19'
-        - 'w.black-richard-m-nixon 565–68: ?'
+        - 'w.black-richard-m-nixon 565–68: 2, 3, 19'
+        - 'via x.1969-01-21.nyt-nixon-ambrose-1969-01-21: 3, 13, 15, 14'
+        - 'via x.1969-01-21.new-york-times: 5, 17, 3'
     gloss:
       title: Commentary
       text:
@@ -2118,7 +2151,7 @@ entries:
         - 'Black (2007): the Kennedy and Johnson years were eight of unbroken prosperity, a better record than the Eisenhower years, with greater tax cuts, and the economy Nixon took over was good ([[w.black-richard-m-nixon]], 565–66).'
         - 'Black (2007): Nixon promptly turned Kennedy''s pledge to bear any burden into help for an endangered country to bear it, and mutual assured destruction into "nuclear sufficiency" with arms control from strength; the pledge of an all-volunteer army, later redeemed, might owe something to the war ([[w.black-richard-m-nixon]], 571–72).'
         - 'Johnson, in memoirs quoted by Black (2007): Nixon was "a much-maligned and misunderstood man," "a tough, unyielding partisan and a shrewd politician, but always a man trying to do the best for his country as he saw it" ([[w.black-richard-m-nixon]], 566).'
-    tags: [executive:1969-01-20, name:warren-earl, name:nixon-richard-m, name:hickel-walter-j, name:johnson-lyndon-b, name:agnew-spiro-t, name:dirksen-everett, name:mccormack-john-w, name:mansfield-mike, name:ford-gerald-r, name:albert-carl, name:clifford-clark, a:place:pennsylvania, a:place:texas, name:humphrey-hubert-h, name:eisenhower-dwight-d]
+    tags: [executive:1969-01-20, name:warren-earl, name:nixon-richard-m, name:hickel-walter-j, name:johnson-lyndon-b, name:agnew-spiro-t, name:dirksen-everett, name:mccormack-john-w, name:mansfield-mike, name:ford-gerald-r, name:albert-carl, name:clifford-clark, a:place:pennsylvania, a:place:texas, name:humphrey-hubert-h, name:eisenhower-dwight-d, name:nixon-pat, name:mamie-eisenhower]
     short: Nixon's inauguration
   - id: cal.1969-01-20.transition-and-staff-nsc
     when: Jan. 20
@@ -2156,7 +2189,7 @@ entries:
     follows:
       - cal.1969-01-20.transition-and-staff
     c: 'Bethesda, Md., after the inauguration: lunch at Clark and Marny Clifford''s.{1} Johnson gives five Medals of Freedom, signed that day: Rusk, Clifford, Harriman, Rostow, William S. White.{2} Then to Andrews, Md., and home on Air Force One.{3} Upstairs Johnson tells Clifford, Harriman and Bill White that early that morning he had conferred the Medal of Freedom on them and seventeen others; he reads Clifford''s and Harriman''s citations and gives them to them; White''s is to be sent.{4} On the porch he says into Ray Scherer''s microphone that he had been part of Washington for more than thirty years, loved it, and would come back to visit.{5}'
-    n: '[[w.johnson-vantage-point]], 567, by Johnson''s account; [[w.mcpherson-political-education]], 452 (the staff see him off at an air base); [[w.dallek-flawed-giant]], 599 (the Cliffords'' lunch for the Johnsons, at their Georgetown home, after the transfer of power; Johnson gives medals of freedom that day to Clifford, Rusk, Rostow, Arthur Krim and William S. White; the drive and helicopter ride to Andrews for the trip home); [[w.johnson-white-house-diary]], 776, 779–81 (Jan. 20: the Cliffords'' lunch for about sixty, the crowd on the lawn with signs; "Lyndon told us that early this morning he had conferred the Medal of Freedom on Clark and Averell and Bill White and seventeen others. He read Clark''s citation and Harriman''s and gave them to them"; Bill White''s would be sent to him; on the porch Johnson said into Ray Scherer''s microphone that he had been part of Washington for more than thirty years and would come back to visit; then Andrews and Air Force One; that morning Johnson showed her citations for Mary Lasker and Laurance Rockefeller, of "a list of about twenty names": twenty medals that day in all, three of them named at the lunch; not Rusk or Rostow, not Bethesda for the house). [[w.longley-lbjs-1968]], 267–69 (the lunch; the Medals of Freedom, by Johnson''s and Lady Bird Johnson''s accounts; Andrews). [[w.clifford-counsel-to-the-president-2]], 606–07 (the lunch asked in July; the crowd on the lawn; the medals upstairs; Andrews). Order: after the inauguration. See [[cal.1969-01-20.transition-and-staff]]. Names: Johnson, Clifford, Rusk, Harriman, Rostow. Check: Longley puts the Cliffords'' house in Georgetown (266) and in northwest Washington (267).'
+    n: '[[w.johnson-vantage-point]], 567, by Johnson''s account; [[w.mcpherson-political-education]], 452 (the staff see him off at an air base); [[w.dallek-flawed-giant]], 599 (the Cliffords'' lunch for the Johnsons, at their Georgetown home, after the transfer of power; Johnson gives medals of freedom that day to Clifford, Rusk, Rostow, Arthur Krim and William S. White; the drive and helicopter ride to Andrews for the trip home); [[w.johnson-white-house-diary]], 776, 779–81 (Jan. 20: the Cliffords'' lunch for about sixty, the crowd on the lawn with signs; "Lyndon told us that early this morning he had conferred the Medal of Freedom on Clark and Averell and Bill White and seventeen others. He read Clark''s citation and Harriman''s and gave them to them"; Bill White''s would be sent to him; on the porch Johnson said into Ray Scherer''s microphone that he had been part of Washington for more than thirty years and would come back to visit; then Andrews and Air Force One; that morning Johnson showed her citations for Mary Lasker and Laurance Rockefeller, of "a list of about twenty names": twenty medals that day in all, three of them named at the lunch; not Rusk or Rostow, not Bethesda for the house). [[w.longley-lbjs-1968]], 267–69 (the lunch; the Medals of Freedom, by Johnson''s and Lady Bird Johnson''s accounts; Andrews). [[w.clifford-counsel-to-the-president-2]], 606–07 (the lunch asked in July; the crowd on the lawn; the medals upstairs; Andrews). Order: after the inauguration. See [[cal.1969-01-20.transition-and-staff]]. Names: Johnson, Clifford, Rusk, Harriman, Rostow, William S. White, Ray Scherer. Check: Longley puts the Cliffords'' house in Georgetown (266) and in northwest Washington (267).'
     src:
       c: d2cd53f9
       rows:
@@ -2164,9 +2197,9 @@ entries:
         - 'w.longley-lbjs-1968 267–69: 1, 2, 3'
         - 'w.clifford-counsel-to-the-president-2 606–07: 1, 2, 3'
         - 'w.mcpherson-political-education 452: 3'
-        - 'w.dallek-flawed-giant 599: ?'
         - 'w.johnson-white-house-diary 776, 779–81: 4, 5'
-    tags: [name:johnson-lyndon-b, name:clifford-clark, name:rusk-dean, name:harriman-w-averell, name:rostow-walt-w, ok:note-substance, a:place:bethesda, a:place:andrews, a:place:washington]
+        - 'w.dallek-flawed-giant 599: 1, 2, 3'
+    tags: [name:johnson-lyndon-b, name:clifford-clark, name:rusk-dean, name:harriman-w-averell, name:rostow-walt-w, ok:note-substance, a:place:bethesda, a:place:andrews, a:place:washington, name:william-s-white, name:ray-scherer]
     time_range:
       - 1969-01-20T16:00Z
       - 1969-01-20T21:00Z
@@ -2188,16 +2221,17 @@ entries:
     follows:
       - cal.1969-01-20.transition-and-staff
     c: Washington, the inaugural parade. Sticks, stones, bottles and cans thrown at Nixon's car; 81 arrested, two for mutilating the flag. Irwin Bock of Chicago, a police agent, among the crowd.{1} The Secret Service insists on raising the limousine's top against the demonstrators, who chant "Four more years of death!" and "Ho, Ho, Ho Chi Minh, the NLF is going to win," carry a poster "Nixon's the One--The No. 1 War Criminal," burn the small flags Boy Scouts hand out and spit at police; others shout back, "Communist swine!" The barrage is worst at 13th Street; past the turn at 15th a cheer goes up and Nixon has the sun roof opened and stands with Pat Nixon.{2} It is the first disruption of an inauguration in 180 years. Russell Baker writes of a gray, ugly day when the only happy person in town is Lady Bird Johnson, and hears a Black man and a white man trade racial epithets in the crush.{3} Smoke bombs are lit too; Nixon, furious, makes defiant V-for-Victory signs to the crowd.{4}
-    n: '[[w.zaroulis-who-spoke-up]], 209–10; [[w.ambrose-nixon]], vol. 2, 245. After the oath at noon (U.S. Const. amend. XX, § 1). Order: the parade after the oath. [[w.aitken-nixon]], ch. 16 at n.60. [[w.farrell-richard-nixon]], 350 (the protesters); [[w.black-richard-m-nixon]], 568 (the placards, flags, bottles and the opened sunroof). Names: Nixon, Pat Nixon.'
+    n: '[[w.zaroulis-who-spoke-up]], 209–10; [[w.ambrose-nixon]], vol. 2, 245. After the oath at noon (U.S. Const. amend. XX, § 1). Order: the parade after the oath. [[w.aitken-nixon]], ch. 16 at n.60. [[w.farrell-richard-nixon]], 350 (the protesters); [[w.black-richard-m-nixon]], 568 (the placards, flags, bottles and the opened sunroof). Names: Nixon, Pat Nixon, Ho Chi Minh, Russell Baker, Lady Bird Johnson.'
     src:
       c: e07e439b
       rows:
         - 'w.zaroulis-who-spoke-up 209–10: 1'
         - 'w.ambrose-nixon vol. 2, 245: 1, 2, 3'
         - 'w.aitken-nixon ch. 16 at n.60: 4'
-        - 'w.farrell-richard-nixon 350: ?'
-        - 'w.black-richard-m-nixon 568: ?'
-    tags: [name:nixon-richard-m, city:washington, a:place:washington, a:place:chicago, name:nixon-pat]
+        - 'w.farrell-richard-nixon 350: 2'
+        - 'w.black-richard-m-nixon 568: 1, 2'
+        - 'via x.1969-01-21.nyt-nixon-ambrose-1969-01-21: 2, 3'
+    tags: [name:nixon-richard-m, city:washington, a:place:washington, a:place:chicago, name:nixon-pat, name:ho-chi-minh, name:russell-baker, name:johnson-lady-bird]
     time_range:
       - 1969-01-20T17:00Z
       - 1969-01-20T23:00Z
@@ -2293,13 +2327,13 @@ entries:
     date: '1969-01-20'
     thread: transition-and-staff
     c: The inauguration. In the Arkansas section, Governor Winthrop Rockefeller, Fulbright beside him, shows H. L. Hunt out of the box; Hunt had called Rockefeller a fellow traveler.
-    n: '[[w.woods-fulbright]], 501. Made public: "H. L. Hunt Unseated, WR Recalls," *Arkansas Gazette*, Apr. 8, 1969 (Woods, 501 n.5). Names: Winthrop Rockefeller, Fulbright.'
+    n: '[[w.woods-fulbright]], 501. Made public: "H. L. Hunt Unseated, WR Recalls," *Arkansas Gazette*, Apr. 8, 1969 (Woods, 501 n.5). Names: Winthrop Rockefeller, Fulbright, H. L. Hunt.'
     src:
       c: 670900ec
       rows:
         - 'w.woods-fulbright 501: all'
         - 'via x.1969-04-08.arkansas-gazette-hunt-unseated: all'
-    tags: [name:rockefeller-winthrop, name:fulbright-j-william, state:ar, a:place:arkansas]
+    tags: [name:rockefeller-winthrop, name:fulbright-j-william, state:ar, a:place:arkansas, name:h-l-hunt]
   - id: cal.1969-01-20.transition-and-staff-5
     when: Jan. 20
     date: '1969-01-20'
@@ -2409,7 +2443,6 @@ entries:
       c: 3ef1adca
       rows:
         - 'w.ambrose-nixon vol. 2, 243: all'
-        - 'via w.ambrose-nixon II, 244 n.60: all'
         - 'w.black-richard-m-nixon 567: ?'
     tags: [name:johnson-lyndon-b, name:muskie-edmund-s, name:agnew-spiro-t, name:nixon-richard-m, ok:fields-time, a:place:maine]
   - id: cal.1969-01-20.transition-and-staff-9
@@ -2430,6 +2463,11 @@ entries:
     thread: transition-and-staff
     c: 'Remembering a Vice President''s car and facilities withdrawn at midnight, Nixon personally supervises Humphrey''s last hours in Washington: an Air Force jet at Humphrey''s disposal, a bouquet of Muriel Humphrey''s favourite flowers handed to her boarding it, and a handwritten note of thanks for the couple''s twenty-five years of public service.'
     n: '[[w.aitken-nixon]], ch. 16 at n.59. Made public: Aitken, 1993. To check: James D. Hughes, interview with Aitken, Mar. 1990 (cited by [[w.aitken-nixon]], ch. 16 n.59). Names: Nixon, Humphrey, Muriel Humphrey.'
+    src:
+      c: 44b63a7f
+      rows:
+        - 'w.aitken-nixon ch. 16 at n.59: all'
+        - 'via x.1990-03.james-d-hughes-interview-aitken: A'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:muriel-humphrey, ok:fields-time, a:place:washington]
     time_zone: America/New_York
   - id: cal.1969-01-20.transition-and-staff-11
@@ -2469,7 +2507,7 @@ entries:
     follows:
       - cal.1969-01-20.transition-and-staff
     c: Jan. 20. Nixon tells Johnson that Nixon will consult Johnson regularly and wants such a relation as Johnson had with Eisenhower, having already said that Nixon means to see Vietnam through to a satisfactory end and will give Johnson a share of the credit. Nixon jokingly asks Humphrey to give the inaugural address; Humphrey replies that that had been the intention, but Nixon spoiled the plan.
-    n: '[[w.black-richard-m-nixon]], 567. Names: Nixon, Johnson, Eisenhower, Humphrey.'
+    n: '[[w.black-richard-m-nixon]], 567. To check: [[w.nixon-rn]], 365–66 (cited by [[w.black-richard-m-nixon]], 567 n.44). Names: Nixon, Johnson, Eisenhower, Humphrey.'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:humphrey-hubert-h]
   - id: cal.1969-01-20.transition-and-staff-13
     when: Jan. 20
@@ -2479,7 +2517,7 @@ entries:
     follows:
       - cal.1969-01-20.transition-and-staff
     c: Kissinger writes that Nixon's trousers are slightly too short and that, jaw thrust out, Nixon seems "uncertain." The address, chiefly by Moynihan, Price and Nixon, says the country has "suffered from a fever of words" and decries "inflated . . . angry . . . and bombastic rhetoric." Comment on it is uniformly positive, and Eisenhower states admiration as "one who has grown old in the service of the Republic."
-    n: '[[w.black-richard-m-nixon]], 567–68. Names: Kissinger, Nixon, Moynihan, Price, Eisenhower.'
+    n: '[[w.black-richard-m-nixon]], 567–68. To check: [[w.kissinger-white-house-years]], 3 (cited by [[w.black-richard-m-nixon]], 567 n.45). Names: Kissinger, Nixon, Moynihan, Price, Eisenhower.'
     tags: [name:kissinger-henry-a, name:nixon-richard-m, name:moynihan-daniel-patrick, name:price-raymond-k-jr, name:eisenhower-dwight-d]
   - id: cal.1969-01-20.vietnam
     when: Jan. 20
@@ -2498,8 +2536,14 @@ entries:
     thread: transition-and-staff
     follows:
       - cal.1969-01-20.transition-and-staff
-    c: By Nixon's later memory, "I was a happy man." Kissinger writes of a time of "charmed innocence," Nixon "exultant, as if he could hardly wait for the ceremony to be over." Harlow recalls that Nixon "sailed joyously off," as most new presidents do, "loving the world and reaching out for the whole world to love him."
-    n: '[[w.farrell-richard-nixon]], 348–49. Names: Nixon, Kissinger, Harlow.'
+    c: Kissinger writes of a time of "charmed innocence," Nixon seeming "exultant, as if he could hardly wait for the ceremony to be over." Harlow recalls that Nixon "sailed joyously off," as most new presidents do, "loving the world and reaching out for the whole world to love him."
+    n: '[[w.farrell-richard-nixon]], 348–49. Nixon, RN, 361, has "I was a happy man" of the close of 1968; see [[cal.1968-12-26.transition-and-staff]]. Names: Nixon, Kissinger, Harlow.'
+    src:
+      c: 0a468852
+      rows:
+        - 'w.farrell-richard-nixon 348–49: all'
+        - 'via x.1979.kissinger-white-house-years: A'
+        - 'via x.undated.harlow-interview-thompson: B'
     tags: [name:nixon-richard-m, name:kissinger-henry-a, name:harlow-bryce-n]
   - id: cal.1969-01-20.transition-and-staff-15
     when: Jan. 20
@@ -2772,6 +2816,15 @@ entries:
     c: 'Calls to Brezhnev''s reception room: Rudnev, Kochinyan and Bugayev.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 312 (Jan. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 312 (2016). Names: Brezhnev, Rudnev, Kochinyan, Bugayev.'
     tags: [polity:ussr, name:brezhnev-leonid, name:rudnev, name:a-ye-kochinyan, name:b-p-bugayev, vis:only:ussr, ok:fields-time]
+  - id: cal.1969-01-23.king
+    when: Jan. 23
+    date: '1969-01-23'
+    place: washington
+    thread: king
+    also: [intelligence]
+    c: Hoover sends Attorney General Mitchell a detailed report of what the FBI's investigation of King uncovered. President Nixon gets such reports too.
+    n: '[[w.garrow-fbi-and-martin-luther]], 202; [[w.garrow-fbi-and-martin-luther]], 300 n.38. To check: Hoover to Mitchell, "Martin Luther King, Jr.," Jan. 23, 1969, 100-106670-3559 (cited by [[w.garrow-fbi-and-martin-luther]], 202 n.38). Names: Hoover, Mitchell, Nixon, Martin Luther King.'
+    tags: [name:hoover-j-edgar, name:mitchell-john-n, name:nixon-richard-m, name:king-martin-luther-jr]
   - id: cal.1969-01-24.china-leadership
     when: Jan. 24
     date: '1969-01-24'
@@ -2873,7 +2926,7 @@ entries:
     src:
       c: 9941d273
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 271: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 271: 1'
         - 'w.chen-yi-nianpu 1212: 2'
         - 'w.liu-jixian-ye-jianying-nianpu II, 980: 3'
         - 'w.chen-yun-nianpu-xiuding III, 167: 4'
@@ -4124,8 +4177,8 @@ entries:
     date: '1969'
     thread: china-ninth-congress
     c: Xu Jiatun 許家屯, a secretary of the Jiangsu 江蘇 committee's secretariat before the Cultural Revolution, felled at its start, returns as a vice-chairman of the Jiangsu revolutionary committee, without real power.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 883 n.24. Made public: [[w.yang-jisheng-tiandi-fanfu]], II, 883 n.24 (2016; marking not seen).'
-    tags: [polity:prc, a:place:jiangsu]
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 883 n.24. Made public: [[w.yang-jisheng-tiandi-fanfu]], II, 883 n.24 (2016; marking not seen). Names: Xu Jiatun.'
+    tags: [polity:prc, a:place:jiangsu, name:xu-jiatun]
   - id: cal.1969.china-4
     when: '1969'
     date: '1969'
@@ -4179,12 +4232,12 @@ entries:
     thread: soviet-union
     also: [latin-america]
     c: The journal *Latinskaya Amerika* founded; on its editorial board Nikolai Leonov, head of the KGB's Latin American division.
-    n: '[[w.friedman-shadow-cold-war]], 48.'
+    n: '[[w.friedman-shadow-cold-war]], 48. Names: Nikolai Leonov.'
     src:
       c: dab6865e
       rows:
         - 'w.friedman-shadow-cold-war 48: all'
-    tags: [polity:ussr]
+    tags: [polity:ussr, name:nikolai-leonov]
   - id: cal.1969.africa
     when: '1969'
     date: '1969'
@@ -4660,9 +4713,9 @@ entries:
     src:
       c: d9571f0b
       rows:
-        - 'w.zhisui-private-life-of-chairman 23: ?'
         - 'w.zhisui-private-life-of-chairman 514: 3, 4'
         - 'w.luthi-sino-soviet-split 344 n.47: 2, 3, 4'
+        - 'w.zhisui-private-life-of-chairman 23: 2, 3'
     tags: [polity:prc, vis:only:prc, a:polity:prc, a:place:peking, a:polity:ussr]
   - id: cal.1969.china-mao
     when: '1969'
@@ -4777,8 +4830,8 @@ entries:
     date: '1969'
     thread: china-army
     c: The air force collects Lin Liguo's speeches and sends them to Mao. In the air force Lin Liguo's name is mentioned right after his father's, and calls for loyalty to the air force include calls for loyalty to him. By Li Zhisui's account.
-    n: '[[w.zhisui-private-life-of-chairman]], 512. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 492) has the speeches reach Mao through one of his women friends whose husband worked at Air Force headquarters. Names: Lin Biao, Mao Zedong, Li Zhisui. Check: the day; Li has it not long after the Ninth Congress.'
-    tags: [polity:prc, vis:only:prc, name:lin-biao, name:mao-zedong, name:li-zhisui]
+    n: '[[w.zhisui-private-life-of-chairman]], 512. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 492) has the speeches reach Mao through one of his women friends whose husband worked at Air Force headquarters. Names: Lin Biao, Mao Zedong, Li Zhisui, Lin Liguo. Check: the day; Li has it not long after the Ninth Congress.'
+    tags: [polity:prc, vis:only:prc, name:lin-biao, name:mao-zedong, name:li-zhisui, name:lin-liguo]
   - id: cal.1969.china-mao-5
     when: 1969, after Mar. 2
     date: '1969'
@@ -5008,9 +5061,9 @@ entries:
     date: '1969'
     at: before 1969-01
     thread: elections-1968-nixon
-    c: Within a year, in the new administration's first months, the Dixie chairmen howl over patronage. LaRue, at the White House, busies himself soothing them; Dent is moved in as the chief political contact, taking over from Sears. Callaway fails to get a job in the administration.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 311, 320. Names: LaRue, Dent, Sears, Callaway.'
-    tags: [name:larue-frederick-c, name:dent-harry-s, name:sears-john-p, name:callaway-howard-h]
+    c: Within a year, in the new administration's first months, the Dixie chairmen howl over patronage. LaRue, at the White House, busies himself soothing them; Dent is eventually moved in as the chief political contact, taking over from Sears.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 311 (Dent moved in "eventually"). See [[cal.1969.elections-1968-nixon-4]]. Names: LaRue, Dent, Sears.'
+    tags: [name:larue-frederick-c, name:dent-harry-s, name:sears-john-p]
   - id: cal.1969.vietnam
     when: '1969'
     date: '1969'
@@ -5018,11 +5071,16 @@ entries:
     also: [press-world]
     c: Hoopes, a former Under Secretary of the Air Force, one of the Pentagon's "hidden doves," publishes *The Limitations of Intervention*, an inside account of March 1968.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 277. Names: Hoopes.'
+    src:
+      c: c2dfb06e
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 277: all'
+        - 'via x.1969.hoopes-limitations-of-intervention: A'
     tags: [name:hoopes-townsend-w]
   - id: cal.1969.press-and-broadcasting
-    when: '1969'
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-04
+    at: after 1969-01-20
     thread: broadcasting
     c: Nixon, on first reaching the White House, telephones Howard K. Smith to compliment him on a broadcast.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 39. Names: Nixon, Smith.'
@@ -5115,8 +5173,8 @@ entries:
     thread: czechoslovakia
     also: [soviet-union-czechoslovakia]
     c: In Prague a Soviet delegation under the deputy defence minister S. L. Sokolov negotiates the agreements and protocols on the status of the Soviet troops.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 436 n.19 (the editors: talks of January–February in Prague). Names: Sokolov.'
-    tags: [polity:cs, ok:fields-place, name:sokolov, a:place:prague]
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 436 n.19 (the editors: talks of January–February in Prague). Names: Sokolov, S. L. Sokolov.'
+    tags: [polity:cs, ok:fields-place, name:sokolov, a:place:prague, name:s-l-sokolov]
   - id: cal.1969.soviet-union-space
     when: '1969'
     date: '1969'
@@ -5165,9 +5223,9 @@ entries:
     tags: [polity:ussr, name:brezhnev-leonid, name:shelest-petro-y, name:chervonenko-stepan-v, vis:only:ussr, a:place:barvikha, a:place:zavidovo, a:place:prague]
     time_zone: Europe/Moscow
   - id: cal.1969.republican-party-2
-    when: 1969, early
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-01
+    at: after 1969-01-20
     thread: republican-party
     also: [transition-and-staff]
     c: Chotiner asks to be the new Republican national chairman. Mitchell, organizing the administration's political structure, and Haldeman agree instead to move him into the national committee to run it behind the scenes, Nixon being unable to have him "out front."
@@ -5195,20 +5253,25 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 366 n.. Names: Whalen.'
     tags: [name:whalen-richard-j]
   - id: cal.1969.vietnam-2
-    when: '1969'
+    when: 1969, by October
     date: '1969'
+    at: before 1969-10
     thread: vietnam
     also: [war-opposition]
-    c: Nixon asks "the great silent majority" to raise its voice to drown out the clamor; the "forgotten Americans" of the campaign take that name, and Agnew calls for "positive polarization."
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 462–63. Names: Nixon, Agnew. Check: the days.'
+    c: Agnew, Nixon's newly assigned surrogate, encourages the campaign's "forgotten Americans," by then "the great silent majority," to raise their voices, through what Agnew himself calls "positive polarization."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 462–63. See [[cal.1969-11-03.vietnam]]. Names: Nixon, Agnew. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1970): Agnew was to help not bring Americans together but drive them more clearly apart ([[w.witcover-resurrection-of-richard-nixon]], 462).'
     tags: [name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1969.war-opposition
     when: '1969'
     date: '1969'
     thread: war-opposition
     also: [press]
-    c: Agnew speaks of the "effete corps of impudent snobs"; a fortress mentality and a persecution complex about protesters, the Eastern press and "the shouters and the demonstrators" grows in the administration.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 460. Names: Agnew, Nixon. Check: the day.'
+    c: 'Within the first year of the new administration, the campaign''s fortress mentality grows into a collective persecution complex about "them": the protesters, the Eastern press, "the shouters and the demonstrators" and, in Agnew''s phrase, the "effete corps of impudent snobs."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 460 (the complex in the administration''s first year; Agnew''s words). Names: Agnew, Nixon. Check: the day.'
     tags: [name:agnew-spiro-t, name:nixon-richard-m]
   - id: cal.1969.civil-rights-the-executive
     when: 1969, early
@@ -5468,7 +5531,7 @@ entries:
     also: [intelligence]
     c: 'George Moore''s results for the year to May 1970: a spurious letter to Cleaver in Algiers leads him to fire most of the Panthers'' international staff; a call to a landlord gets US evicted in San Diego; news articles close a Panther chapter in Cleveland, Miss.; a Florida station is helped to expose the Nation of Islam. Hoover gives Bureau men incentive awards for the Cleaver letter.'
     n: '[[w.churchill-cointelpro-papers]], 149. Made public: [[w.churchill-cointelpro-papers]] (1990). Names: Moore, Cleaver, Hoover. Check: the report runs to May 1970, so some of these may fall after Jan. 19, 1970; the facsimile gives no days.'
-    tags: [name:moore-george-c, name:cleaver-eldridge, name:hoover-j-edgar, ok:fields-place, a:place:algiers, a:place:san-diego, a:place:cleveland, a:place:florida]
+    tags: [name:moore-george-c, name:cleaver-eldridge, name:hoover-j-edgar, ok:fields-place, a:place:algiers, a:place:san-diego, a:place:mississippi, a:place:florida]
   - id: cal.1969.black-nationalism-10
     when: '1969'
     date: '1969'
@@ -5576,19 +5639,31 @@ entries:
       - 'A White House aide who worked closely with him: Colson was "tougher than hell, smarter than hell, meaner than hell" ([[w.carter-politics-of-rage-1995]], 439).'
     tags: [name:colson-charles-w, name:nixon-richard-m]
   - id: cal.1969.white-house-5
-    when: 1969, from Jan. 20
-    date: '1969'
+    when: Jan.–Feb.
+    date: 1969-01
     at: after 1969-01-20
     place: washington
     thread: white-house
-    c: 'The first weeks'' troubles in the White House: fireplaces that will not draw (Nixon likes a fire, with air conditioning in warm weather), and the Irish setter King Timahoe will not lie by the desk ("Dog biscuits are starting to work," Haldeman notes Feb. 3); Johnson''s shower of jets and heads "nearly flung me out of the stall," Nixon recalls.'
-    n: '[[w.farrell-richard-nixon]], 349. To check: [[w.nixon-rn]] (cited by [[w.farrell-richard-nixon]], 349). Names: Nixon, Haldeman, Johnson.'
+    c: 'The first weeks'' troubles in the White House: fireplaces that will not draw (Nixon likes a fire, with air conditioning in warm weather), and the Irish setter King Timahoe will not lie by the desk ("Dog biscuits are starting to work," Haldeman notes Feb. 3);{1} Johnson''s shower of jets and heads "nearly flung me out of the stall," Nixon recalls.{2}'
+    n: '[[w.farrell-richard-nixon]], 349; [[w.nixon-rn]], 369. Names: Nixon, Haldeman, Johnson.'
     src:
       c: bb2848fd
       rows:
-        - 'w.farrell-richard-nixon 349: all'
-        - 'via x.1969.haldeman-diaries-1969: A'
+        - 'w.farrell-richard-nixon 349: 1, 2'
+        - 'via x.1969.haldeman-diaries-1969: 1'
+        - 'w.nixon-rn 369: 2'
     tags: [name:nixon-richard-m, name:haldeman-h-r, name:johnson-lyndon-b, ok:name-untagged, a:polity:ie]
+  - id: cal.1969.elections-1968-nixon-4
+    when: '1969'
+    date: '1969'
+    thread: elections-1968-nixon
+    c: Callaway, Nixon's Southern coordinator in 1968, regarded after his flaps as a lightweight in the inner circle, later fails to get a job in the administration; in the campaign Mitchell at one point wanted to fire him, and Nixon demurred.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 320 n. See [[cal.1969.elections-1968-nixon]]. Names: Callaway, Nixon, Mitchell.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1970): Callaway''s shortcomings were key factors in that failure ([[w.witcover-resurrection-of-richard-nixon]], 320).'
+    tags: [name:callaway-howard-h, name:nixon-richard-m, name:mitchell-john-n]
   - id: cal.1969-01.white-house
     when: Jan.
     date: 1969-01
@@ -5661,19 +5736,12 @@ entries:
     thread: students
     also: [intelligence]
     c: Richard Kleindienst, Deputy Attorney General, calls an "epidemic" of like talk across the country "a national subversive activity"; SDS and other New Left activists "should be rounded up and put in a detention camp," and that if SDS "or any group was organized on a national basis to subvert our society," Congress should pass laws to suppress that activity.
-    n: '[[w.churchill-cointelpro-papers]], 165 (the epigraph). Names: Kleindienst Richard G.'
+    n: '[[w.churchill-cointelpro-papers]], 165 (the epigraph). Names: Richard G. Kleindienst.'
     tags: [name:kleindienst-richard-g]
-  - id: cal.1969.governors
-    when: '1969'
-    date: '1969'
-    thread: governors
-    c: Holton becomes the first Republican governor of Virginia in the twentieth century; Nixon, now President, pays another campaign visit.
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 116. Names: Holton, Nixon.'
-    tags: [name:holton-linwood, name:nixon-richard-m, state:va, a:place:virginia]
   - id: cal.1969.elections-1968-nixon-2
-    when: 1969, early
+    when: 1969, after Jan. 20
     date: '1969'
-    at: before 1969-01
+    at: after 1969-01-20
     place: new-hampshire
     thread: elections-1968-nixon
     c: David Sterling, Nixon's 1968 New Hampshire leader, dies in an auto accident in New Hampshire, shortly after Nixon's inauguration.
@@ -5957,6 +6025,11 @@ entries:
     also: [opinion, crime-and-hijacking]
     c: California support for capital punishment is 65 percent and rising by 1969, against 50 to 55 percent in the late 1950s and early 1960s.
     n: '[[w.rarick-california-rising]], 163–64 and n. 26. To check: [[w.hamm-rebel-and-a-cause]] (cited by [[w.rarick-california-rising]], 164 n.26a); California Poll summary, Sept. 22, 1966 (cited by [[w.rarick-california-rising]], 164 n.26b). Check: the month.'
+    src:
+      c: c943eb39
+      rows:
+        - 'w.rarick-california-rising 163–64 and n. 26: all'
+        - 'via x.undated.california-poll-1966: A'
     tags: [state:ca, a:place:california]
   - id: cal.1969.vietnam-3
     when: '1969'
@@ -5980,7 +6053,6 @@ entries:
       rows:
         - 'w.ambrose-nixon vol. 2, 140: all'
         - 'w.aitken-nixon ch. 16 at n.13: ?'
-        - 'via w.ambrose-nixon II, 141 n.15: all'
     tags: [name:nixon-richard-m, name:mcginniss-joe]
   - id: cal.1969-01.transition-and-staff-8
     when: Jan.
@@ -5990,12 +6062,11 @@ entries:
     follows:
       - cal.1968-11.transition-and-staff-22
     c: 'Haldeman has Nixon''s order carried out: Johnson''s bugging system is taken out of the White House.'
-    n: '[[w.ambrose-nixon]], vol. 2, 236. Names: Haldeman, Nixon, Johnson. Check: the day.'
+    n: '[[w.ambrose-nixon]], vol. 2, 236. To check: [[w.haldeman-ends-of-power]], 81 (cited by [[w.ambrose-nixon]], II, 236 n.33). Names: Haldeman, Nixon, Johnson. Check: the day.'
     src:
       c: 9d9ee977
       rows:
         - 'w.ambrose-nixon vol. 2, 236: all'
-        - 'via w.ambrose-nixon II, 237 n.36: all'
     tags: [name:haldeman-h-r, name:nixon-richard-m, name:johnson-lyndon-b]
   - id: cal.1969-01.vietnam
     when: Jan., early
@@ -6005,6 +6076,11 @@ entries:
     also: [transition-and-staff]
     c: 'Nixon, ready to consider extending the bombing, writes Kissinger: in studying Vietnam, "I want a precise report on what the enemy has in Cambodia and what, if anything, we are doing to destroy the buildup there. I think a very definite change of policy toward Cambodia probably should be one of the first orders of business when we get in."'
     n: '[[w.ambrose-nixon]], vol. 2, 242. To check: [[w.kissinger-white-house-years]], 241 (cited by [[w.ambrose-nixon]], vol. 2, 675 n.52). Names: Nixon, Kissinger.'
+    src:
+      c: 0b27a023
+      rows:
+        - 'w.ambrose-nixon vol. 2, 242: all'
+        - 'via x.undated.nixon-to-kissinger-cambodia: A'
     tags: [name:nixon-richard-m, name:kissinger-henry-a, a:polity:kh]
   - id: cal.1969-01.transition-and-staff-7
     when: Jan., before the inauguration
@@ -6017,26 +6093,31 @@ entries:
       c: 9ab24160
       rows:
         - 'w.ambrose-nixon vol. 2, 243: all'
-        - 'via w.ambrose-nixon II, 244 n.60: all'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:kissinger-henry-a, name:moynihan-daniel-patrick, name:price-raymond-k-jr]
   - id: cal.1969.california-2
     when: '1969'
     date: '1969'
     place: los-angeles
     thread: california
-    c: 'Jerry Brown is elected to the Los Angeles community college board.{1} In 1970, oddsmakers giving him with his name and family a good chance, he wins election as secretary of state, helped by the name he shares with his father. Ed Hills, Pat Brown''s friend since boyhood, who managed his early campaigns and stood by him as he filed for attorney general, backs a rival; Pat Brown stops speaking to Hills: "I turned his picture to the wall."{2}'
-    n: '[[w.rarick-california-rising]], 369, 371, 372 and nn. 12, 19; Names: Jerry Brown, Brown, Hills.'
+    c: Jerry Brown is elected to the Los Angeles community college board.{1}
+    n: '[[w.rarick-california-rising]], 369 and n. 7. Names: Jerry Brown. Check: the day. Rarick dates the race for secretary of state 1970.'
     src:
-      c: 42b5ed55
+      c: 1f13ced1
       rows:
-        - 'w.rarick-california-rising 369, 371, 372 and nn. 12, 19: 1, 2'
-    tags: [state:ca, city:los-angeles, name:jerry-brown, name:brown-edmund-g, name:ed-hills, a:place:los-angeles]
+        - 'via x.undated.pack-jerry-brown: all'
+    tags: [state:ca, city:los-angeles, name:jerry-brown, a:place:los-angeles]
   - id: cal.1969-01.transition-and-staff-70
-    when: Jan.
+    when: Jan., before the 20th
     date: 1969-01
+    at: before 1969-01-20
     thread: transition-and-staff
     c: A few days before the inauguration Robert Smith, chief counsel of a key Senate committee on government operations, tells James Humes over lunch that Nixon's Presidency will end in impeachment, "not such a difficult thing to do"; showing the Judiciary Committee's votes on Fortas, Smith says they will one day be turned round against Nixon, the new Congress having large majorities of the other party. Humes, finding the talk ridiculous, takes a 50-to-1 bet, one dollar, that Nixon lasts the first term.
     n: '[[w.aitken-nixon]], ch. 16 at n.57 (Humes''s account). Made public: Aitken, 1993. Names: Smith, Humes, Nixon, Fortas. Check: the year and the Judiciary Committee vote; the Fortas motion is dated by the account only.'
+    src:
+      c: a5c08eaa
+      rows:
+        - 'w.aitken-nixon ch. 16 at n.57: ?'
+        - 'via x.1991-07.james-humes-interview-aitken: A, B'
     tags: [name:robert-smith, name:james-c-humes, name:nixon-richard-m, ok:fields-time, ok:fields-at, name:fortas-abe]
   - id: cal.1969.soviet-union-leadership-2
     when: 1969, spring
@@ -6391,12 +6472,13 @@ entries:
     follows:
       - cal.1969-09.intelligence-2
     c: 'The CIA''s Operation CHAOS begins to develop two sources: collection by the Domestic Contact Service, and its own agents trained here. Over 40 recruits are evaluated, about half from the FBI. Agents work in radical circles here, their reports going into CHAOS files.{1} The officer who debriefs them, called "Charles Marcules," seeks a complete account of their activities and associates, "like a vacuum cleaner" by Ober''s later testimony.{2}'
-    n: '[[w.sen-church-final-report-book-iii]], 701, 703–04; [[w.sen-church-final-report-book-iii]], 704, 712. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: "Charles Marcules," testimony, President''s Commission on CIA Activities, Mar. 10, 1975 (cited by [[w.sen-church-final-report-book-iii]], 703 n.84); Richard Ober testimony, Oct. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 704).'
+    n: '[[w.sen-church-final-report-book-iii]], 701, 703–04; [[w.sen-church-final-report-book-iii]], 704, 712. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: "Charles Marcules," testimony, President''s Commission on CIA Activities, Mar. 10, 1975 (cited by [[w.sen-church-final-report-book-iii]], 703 n.84); Richard Ober testimony, Oct. 28, 1975 (cited by [[w.sen-church-final-report-book-iii]], 704). Names: Ober.'
     src:
       c: 49a51d27
       rows:
         - 'w.sen-church-final-report-book-iii 701, 703–04: 1'
         - 'w.sen-church-final-report-book-iii 704, 712: 2'
+    tags: [name:ober-richard]
   - id: cal.1969.intelligence-41
     when: '1969'
     date: '1969'
@@ -6576,7 +6658,7 @@ entries:
     follows:
       - cal.1969-01-20.transition-and-staff
     c: As President, Nixon's chief concern is Vietnam, then rebuilding the Western alliance, arms control, a possible relationship with China and a Middle East peace process, and at home crime, inflation, desegregation and welfare reform. From the start Nixon means to show that, unlike Johnson, Nixon goes where Nixon wishes and is well received.{1} By another account he makes withdrawal from Vietnam a top priority and sees better relations with China as one of the best chances to end the war.{2}
-    n: '[[w.black-richard-m-nixon]], 568; [[w.danhui-1959-1973]], 257. Names: Nixon, Johnson.'
+    n: '[[w.black-richard-m-nixon]], 568; [[w.danhui-1959-1973]], 257. Check: the day. Names: Nixon, Johnson.'
     src:
       c: 91e434c4
       rows:
@@ -6593,6 +6675,91 @@ entries:
     c: The parallel-span site is selected and the bridge begun, after Agnew has disposed of his share of the land.
     n: '[[w.witcover-white-knight]], 154; [Wikipedia, "Chesapeake Bay Bridge"](https://en.wikipedia.org/wiki/Chesapeake_Bay_Bridge) (construction began in 1969). Names: Agnew.'
     tags: [name:agnew-spiro-t]
+  - id: cal.1969.press
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: press
+    also: [intelligence]
+    c: Jaffe, back from a stint in Hong Kong, is called to the FBI, where agents press him on his years abroad and accuse him of being a sleeper agent. By his recollection, "They didn't believe a word I told them. I left there crying." ABC demotes him; he quits, unable to find another job in journalism.
+    n: '[[w.beschloss-mayday]], 337. To check: Jaffe interview; *Washington Post*, Sept. 9, 1979 (cited by [[w.beschloss-mayday]], 337, n.). Names: Jaffe. Check: the place of the questioning.'
+    tags: [name:sam-jaffe, a:place:hong-kong]
+  - id: cal.1969.soviet-union-7
+    when: '1969'
+    date: '1969'
+    place: washington
+    thread: soviet-union
+    c: 'Dobrynin tells Kissinger at their first meeting that great opportunities in Soviet-American affairs were lost, "especially between 1959 and 1963": as head of the Foreign Ministry''s American department then, Dobrynin says he knew Khrushchev "seriously wanted an accommodation with the United States."'
+    n: '[[w.beschloss-mayday]], 379. To check: Kissinger, *White House Years*, 113 (cited by [[w.beschloss-mayday]], 379, n.). Names: Dobrynin, Kissinger, Khrushchev. Check: the day of the meeting.'
+    tags: [name:dobrynin-anatoly, name:kissinger-henry-a, name:khrushchev-nikita-s, a:polity:us]
+  - id: cal.1969.white-house-6
+    when: 1969, early
+    date: '1969'
+    at: before 1969-01
+    place: washington
+    thread: white-house
+    c: Near death Eisenhower tells an old friend, "I had longed to give the United States and the world a lasting peace. I was able only to contribute to a stalemate"; and, of the peace kept, "by God, it didn't just happen."
+    n: '[[w.beschloss-mayday]], 388. To check: Lyon, *Eisenhower: Portrait of the Hero*, 851; Pinkley, *Eisenhower Declassified*, 373 (cited by [[w.beschloss-mayday]], 388, n.). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, a:polity:us]
+  - id: cal.1969.intelligence-54
+    when: 1969, early
+    date: '1969'
+    at: before 1969-01
+    place: washington
+    thread: intelligence
+    c: Asked by Mary Bancroft shortly before his death which of his Presidential superiors was his favorite, Allen Dulles answers that Truman always did his homework and was awfully nice to him.
+    n: '[[w.beschloss-mayday]], 390. To check: Bancroft, *Autobiography of a Spy*, 141 (cited by [[w.beschloss-mayday]], 390, n.). Names: Mary Bancroft, Allen Dulles.'
+    tags: [name:mary-bancroft, name:dulles-allen-w]
+  - id: cal.1969.intelligence-55
+    when: '1969'
+    date: '1969'
+    thread: intelligence
+    c: Allen Dulles dies, by Howard Hunt's recollection "a very tragic, sad and unfulfilled figure of a man."
+    n: '[[w.beschloss-mayday]], 390. To check: Ambrose, *Ike''s Spies*, 313 (cited by [[w.beschloss-mayday]], 390, n.). Names: Allen Dulles, E. Howard Hunt.'
+    tags: [name:dulles-allen-w, name:hunt-e-howard]
+  - id: cal.1969.missile-crisis-settlement
+    when: '1969'
+    date: '1969'
+    thread: missile-crisis-settlement
+    also: [turkey]
+    part_of: cal.1969.missile-crisis
+    c: Robert Kennedy's account of the crisis, *Thirteen Days*, published posthumously, reveals the understanding on the Turkish missiles, to some indignation.
+    n: '[[w.freedman-kennedys-wars]], 221. To check: Kennedy, *Thirteen Days*, 109 (cited by [[w.freedman-kennedys-wars]], 221 n.19). See [[cal.1969.missile-crisis]]. Names: Robert Kennedy.'
+    tags: [name:kennedy-robert-f, a:polity:tr]
+  - id: cal.1969-01-31.cuba
+    when: Jan. 31
+    date: '1969-01-31'
+    place: washington
+    thread: cuba
+    also: [white-house]
+    c: 'Kissinger advises Nixon to send requests from Cuban exiles, one prominent and "highly opportunistic" figure already among them, to State. Nixon: "I disagree. State has handled this with disgusting incompetence. The careerists are Pro Castro for the most part"; perhaps Allen could handle them discreetly, showing some sympathy.'
+    n: '[FRUS 1969–76, E-10, doc. 195](https://history.state.gov/historicaldocuments/frus1969-76ve10/d195); [[w.leogrande-back-channel-to-cuba]], 120. Made public: FRUS 1969–76, E-10 (2009). Names: Kissinger, Nixon, Castro.'
+    tags: [name:kissinger-henry-a, name:nixon-richard-m, name:castro-fidel]
+  - id: cal.1969.cuba
+    when: 1969, early
+    date: '1969'
+    at: before 1969-05
+    thread: cuba
+    also: [intelligence]
+    c: Early in his first term Nixon directs the CIA to plan new "paramilitary pressure" on Cuba. The Agency calls such operations unfeasible; Nixon would unleash the violent exiles, writing on an article about the Coast Guard's arresting Alpha 66 members, "We should not inhibit Cuban exile activity against their homeland."
+    n: '[[w.leogrande-back-channel-to-cuba]], 120. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: Haig to Kissinger, "Cuba, Items to Discuss with the President," Oct. 3, 1971, quoted in Lars Schoultz, That Infernal Little Cuban Republic, 248 (cited by [[w.leogrande-back-channel-to-cuba]], 120 n.7). Names: Nixon. Check: the days; the note cited is of 1971.'
+    tags: [name:nixon-richard-m, a:polity:cu]
+  - id: cal.1969.crime-and-hijacking-3
+    when: '1969'
+    date: '1969'
+    at: before 1969-09
+    thread: crime-and-hijacking
+    also: [cuba]
+    c: With a dozen hijackings to Cuba in January and February, the Nixon administration secretly approaches Cuba about returning the hijackers; Cuba quietly begins to expel some to third countries and press others to leave. State sends secret notes through the Swiss for a "neutral" solution; Nixon will not give up his objection to Cuba's demand that Cuban hijackers be returned, and the effort ends unresolved.
+    n: '[[w.leogrande-back-channel-to-cuba]], 124. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place, a:polity:cu, a:polity:ch]
+  - id: cal.1969.africa-2
+    when: '1969'
+    date: '1969'
+    thread: africa
+    c: David Newsom becomes Assistant Secretary of State for African Affairs, to serve to 1974.
+    n: '[[w.leogrande-back-channel-to-cuba]], 185. Names: Newsom. Check: the day.'
+    tags: [name:newsom-david-d, ok:fields-place]
   - id: cal.1969.intelligence-52
     when: 1969–73
     date: '1969'
@@ -6651,3 +6818,36 @@ entries:
     c: 'After the Aug. 28 directive China enters a period of high-level war preparedness, while seeking to lower tension on the Soviet border: by the book the leaders wish to avoid a two-front war and keep Soviet-American collusion down, and Zhou Enlai 周恩来 means to use the occasion to stir American interest in rapprochement. China accepts the Soviet proposal of a high-level meeting.'
     n: '[[w.danhui-1959-1973]], 254. Made public: [[w.danhui-1959-1973]], 254 (2018). Names: Zhou Enlai.'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, a:polity:prc]
+  - id: cal.1969.intelligence-53
+    when: 1969–70
+    date: '1969'
+    at: after 1969-01-20
+    place: washington
+    thread: intelligence
+    also: [soviet-union]
+    c: Morris Childs may brief President Richard Nixon on some of his foreign travels and contacts. The indications are suggestive but far from conclusive.
+    n: '[[w.garrow-fbi-and-martin-luther]], 38. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Childs, Nixon. Check: whether he did.'
+    tags: [name:morris-childs, name:nixon-richard-m]
+  - id: cal.1969.king-8
+    when: '1969'
+    date: '1969'
+    place: atlanta
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1968-05-01.king-2
+    c: Harrison leaves SCLC's staff but stays a paid FBI informant, supplying information on Atlanta's black community into the early 1970s.
+    n: '[[w.garrow-fbi-and-martin-luther]], 201. The order: after [[cal.1968-05-01.king-2]], [[w.garrow-fbi-and-martin-luther]], 201. Names: James A. Harrison.'
+    tags: [name:james-a-harrison, a:place:atlanta]
+  - id: cal.1969.king-memphis
+    when: 1969, early
+    date: '1969'
+    at: before 1969-01
+    place: memphis
+    thread: king-memphis
+    also: [intelligence]
+    follows:
+      - cal.1968.king-memphis
+    c: Marrell McCullough remains undercover in the Invaders until early 1969. Memphis's public safety director, Frank Holloman, later says McCullough was the police's only informant in the group.
+    n: '[[w.garrow-fbi-and-martin-luther]], 299 n.33. The order: after [[cal.1968.king-memphis]], [[w.garrow-fbi-and-martin-luther]], 299 n.33. Names: Marrell McCullough, Frank Holloman.'
+    tags: [name:marrell-mccullough, name:frank-holloman, a:place:memphis]

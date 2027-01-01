@@ -4,6 +4,7 @@ Dec. 29, 2026). The subentries print under the entry, and "See" links print from
 
     python3 -I tools/told_apart.py            what it would change
     python3 -I tools/told_apart.py --write    change it
+    python3 -I tools/told_apart.py --table F  the pointers that open a sentence, from a table: number, id, new words (STYLE 4)
 
 A one-time repair, done on Dec. 29, 2026: `./bib patch-check` refuses the words now (patchcheck.py, STYLE 22). It took the
 only mention of a matter from 114 lines (notes/told-apart-lost-2026-12-29.tsv): read what it would change before running it.
@@ -17,7 +18,10 @@ STYLE
 2. Keeps its facts: a sentence that tells something and only adds the phrase loses the phrase (", told apart"). Those
    that need other words are in HAND.
 3. The words in a source's sense (Mao: two kinds of borders "are to be told apart") are left: no `are told apart` form
-   with "to be", "must", "can", "should", or in a quotation.
+   with "to be", "must", "can", "should", or in a quotation. Since Dec. 31, 2026 these say "distinguished" (USES).
+4. The table (Dec. 31, 2026: 378 lines of "Told apart: cotton; wheat.", "In parts: the terms.", "The parts give the
+   rest."): F.tsv has the new words, written from the entry and its parts by a job agent, and F.json the old. "-" takes
+   the old words out, by STYLE 1's way with the claim map. A line that no longer has its old words is listed.
 """
 import collections
 import os
@@ -122,7 +126,85 @@ def rows(e, moved):
     src["rows"] = list(dict.fromkeys(out))
 
 
+USES = [(re.compile(a), b) for a, b in (
+    (r"\btold Barrel Roll apart as escalation", "recognized Barrel Roll as escalation"),
+    (r", told apart from these words", ""),
+    (r"; their meeting told apart from the welcome, its own report, n\.75", "; its report of their meeting separate from that of the welcome, n.75"),
+    (r" His readying for the cameras is told apart\.", " He is made ready for the cameras."),
+    (r"(?:Their talk on the drive and Sorensen's record of the choices|His words on a summit|The telegram's wheat exchange) (?:are|is) told apart\. ?", ""),
+    (r"\btold apart\b", "distinguished"), (r"\btells apart\b", "distinguishes"), (r"\btell apart\b", "distinguish"),
+    (r"\btelling apart\b", "distinguishing"), (r"\btell (them|him|her) apart\b", r"distinguish \1"),
+    (r"\btelling (them|the regimes|the two) apart\b", r"distinguishing \1"))]
+
+
+def uses(s):
+    for a, b in USES:
+        s = a.sub(b, s)
+    return s
+
+
+def table(path):
+    """STYLE 4, and USES over every line and note."""
+    import json
+    rows_ = [ln.rstrip("\n").split("\t") for ln in open(path + ".tsv") if ln.strip()]
+    old = json.load(open(path + ".json"))
+    todo = collections.defaultdict(list)
+    for k, i, new in rows_:
+        assert old[int(k)]["id"] == i, (k, i)
+        todo[i].append((old[int(k)]["old"], old[int(k)]["kind"], new.strip()))
+    series, changed, n, left = store.Series(ROOT), {}, collections.Counter(), []
+    for sec, e in series.lists["cal"].entries():
+        c, note = e.get("c") or "", e.get("n") or ""
+        if e["id"] not in todo and " apart" not in c + note:
+            continue
+        s = was_s = cuts.insert(c, e.get("cuts") or [])
+        moved = {}
+        for a, kind, new in todo.pop(e["id"], []):
+            if s.count(a) != 1:
+                left.append(f"{e['id']}: {s.count(a)} of {a[:60]!r}")
+                continue
+            at = s.index(a)
+            head, tail = s[:at], s[at + len(a):]
+            if new != "-":
+                s = (head.rstrip() if new[0] == ";" else head) + new + tail
+                n["named"] += 1
+                continue
+            head = head.rstrip()
+            m = re.match(r"\{(\d+)\}", tail)
+            if m and head.endswith("}"):               # a part of its own: STYLE 1
+                order = [int(x) for x in re.findall(r"\{(\d+)\}", s)]
+                if order.index(int(m[1])) == 0:
+                    left.append(f"{e['id']}: first part")
+                    continue
+                moved[int(m[1])] = order[order.index(int(m[1])) - 1]
+                tail = tail[m.end():]
+            s = head + tail if head else tail.lstrip()
+            n["gone"] += 1
+        s, nn = re.sub(r" +(?=\{\d+\}|$)", "", uses(s)), uses(note).strip()
+        if s == was_s and nn == note:
+            continue
+        if s != was_s:
+            was = (e.get("src") or {}).get("c") == claims.chash(c)
+            rows(e, moved)
+            if moved and e.get("cut_from"):
+                left.append(f"{e['id']}: cut_from {e['cut_from']} with {moved}, look")
+            cuts.set_line(e, s)
+            if was:
+                e["src"]["c"] = claims.chash(e["c"])
+            n["lines"] += 1
+        if nn != note:
+            e["n"] = nn
+            n["notes"] += 1
+        changed[id(sec)] = sec
+    if "--write" in sys.argv:
+        for sec in changed.values():
+            series.save_section(sec)
+    print(dict(n), "left:", *left, *[f"{i}: no such entry" for i in todo], sep="\n")
+
+
 def main():
+    if "--table" in sys.argv:
+        return table(sys.argv[sys.argv.index("--table") + 1])
     write, n, left = "--write" in sys.argv, collections.Counter(), []
     series = store.Series(ROOT)
     changed = {}

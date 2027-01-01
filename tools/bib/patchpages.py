@@ -23,6 +23,9 @@ STYLE
  4. Which marks an entry takes is told from its data, so that a citation the page reprints (a full form gone to another
     footnote, an "id." come or gone, a new number) is not by itself a word added or deleted; the marks then go on the
     rendered words.
+ 5. A row of the claim map that joins a record no reader has read prints that record behind "To check:" (footnotes.py,
+    STYLE 7): those words count as the entry's, so an entry whose only change is such a record is shown. Both versions are read
+    against today's records (STYLE 2): a record found by its note's number alone, with no row, counts as there before.
 """
 import argparse
 import calendar
@@ -238,7 +241,6 @@ class Today:
         firsts.warm(s)                               # what each entry holds, over the processors (firsts.py, par.py)
         for attr, make in (("_first_cites", works.first_cites), ("_first_cjk", cjk.firsts),
                            ("_first_terms", cjk.term_firsts), ("_first_zh", zhcite.firsts),
-                           ("_stat_firsts", footnotes._line_firsts),
                            ("_first_full", lambda s: firsts.table(s, "_first_full"))):
             s.__dict__[attr] = Firsts(self, make(s), self.pos)
             say(attr[1:])
@@ -343,8 +345,8 @@ def source_words(text):
     return WORD.findall(re.sub(r"\{\d+\}", "", text))
 
 
-def fields(e):
-    """(the words of the text, {what else is printed: its words})."""
+def fields(e, series=None):
+    """(the words of the text, {what else is printed: its words}); with the series, the records its rows bring (STYLE 5)."""
     gl = e.get("gloss") or {}
     gl = gl if isinstance(gl, dict) else {"text": gl}
     note = str(e.get("n") or "")
@@ -357,6 +359,8 @@ def fields(e):
         text += [f"{k}:{x}" for x in store.as_list(e.get(k))]
     if e.get("conflict"):
         text.append("conflict")
+    for _, item in footnotes.unread(series, e)[0] if series is not None else []:
+        text += source_words(item) + ["¶"]
     other = {"names": source_words(names),
              "place": [str(x) for x in store.as_list(e.get("place"))],
              "time": [f"{k}:{e[k]}" for k in ("date", "time", "time_range", "time_zone", "time_band") if e.get(k)],
@@ -370,11 +374,11 @@ def added_deleted(a, b):
     return bool(ops & {"insert", "replace"}), bool(ops & {"delete", "replace"})
 
 
-def modes(before, after):
+def modes(before, after, series=None):
     """None where nothing printed changed; else what is marked."""
     if before is None or after is None:
         return {"new": before is None, "gone": after is None, "underline": False, "grey": False, "strike": after is None}
-    (ta, oa), (tb, ob) = fields(before), fields(after)
+    (ta, oa), (tb, ob) = fields(before, series), fields(after, series)
     added, deleted = added_deleted(ta, tb)
     text = added or deleted
     other = False
@@ -641,7 +645,7 @@ def entry_row(versions, was, now):
     """{h, html} for one entry's change, from its text before and after, or None where nothing printed changed; `sort`
     for the calendar's order."""
     today, before, after = versions.today, versions.read(was), versions.read(now)
-    mode = modes(before, after)
+    mode = modes(before, after, today.series)
     if mode is None:
         return None
     e = after or before

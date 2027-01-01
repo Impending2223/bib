@@ -1,0 +1,173 @@
+patch: b18-far-1-sonnet
+by: b18-far-1 (Sonnet reader), Dec. 30, 2026
+ops:
+- src:
+    id: cal.1960.conservative-movement-2
+    base: ebbc903f
+    rows:
+    - 'via x.undated.nixon-to-dunham: A'
+- src:
+    id: cal.1960-05.elections-1960-11
+    base: c0a35222
+    rows:
+    - 'via x.1975-02-12.schlesinger-diary-fdr-jr: 2'
+- src:
+    id: cal.1960-07-23.elections-1960-chicago-2
+    base: 1f87ec81
+    rows:
+    - 'via x.undated.hall-interview-fmb: 2'
+- src:
+    id: cal.1960-09-13.elections-1960-religion-8
+    base: dc9032d4
+    rows:
+    - 'via x.1960-09-13.unruh-to-ball: A'
+    - 'via x.1960-09-14.ball-to-unruh: B'
+- src:
+    id: cal.1960-07-22.elections-1960-nixon-11
+    base: 5d2a3b8f
+    rows:
+    - 'via x.undated.finch-oral-history-columbia: A'
+- src:
+    id: cal.1960-11-04.elections-1960-nixon-10
+    base: 8593ea66
+    rows:
+    - 'via x.undated.hughes-interview-aitken: 2'
+- src:
+    id: cal.1961-01-29.elections-1960-religion
+    base: df564dbe
+    rows:
+    - 'via x.1961-01-29.peale-to-nixon: A'
+- src:
+    id: cal.1960-09-26.elections-1960-nixon-2
+    base: 2fdb6b89
+    rows:
+    - 'via x.undated.rogers-memorandum-first-debate: 11'
+- src:
+    id: cal.1960-09-26.elections-1960-nixon-3
+    base: 252e4fd8
+    rows:
+    - 'via x.1960-10-25.rogers-to-hall-finch-oct-25: B'
+- src:
+    id: cal.1960-07-08.elections-1960-nixon-2
+    base: 3332bf41
+    rows:
+    - 'via x.1960-07-08.burns-to-nixon-july-8: B'
+- src:
+    id: cal.1960-10-31.elections-1960-nixon-3
+    base: 8acd6e7c
+    rows:
+    - 'via x.undated.hall-interview-halberstam: A'
+- add-words:
+    id: cal.1960-10-31.elections-1960-nixon-3
+    after: end
+    words: In another telling the words are that Nixon "doesn't look like a winner to me."
+    item: '[[w.farrell-richard-nixon]], 290'
+- src:
+    id: cal.1960-10-31.elections-1960-nixon-3
+    row: via x.undated.hall-interview-halberstam
+    'on': In another telling the words are that Nixon "doesn't look like a winner to me."
+- src:
+    id: cal.1961.elections-1960-nixon-2
+    base: 734fb7f2
+    rows:
+    - 'w.farrell-richard-nixon 299: B, C'
+- add-words:
+    id: cal.1961.elections-1960-nixon-2
+    after: end
+    words: '"I could have become president. I needed only 5 percent more votes in the Negro areas," Nixon says; the party had only a handful of Negro Republicans and no organization there, and Nixon might have campaigned harder in Negro neighborhoods.'
+    item: '[[w.farrell-richard-nixon]], 288–89'
+- src:
+    id: cal.1961.elections-1960-nixon-2
+    row: via x.1962-04.ebony-april-1962
+    'on': '"I could have become president. I needed only 5 percent more votes in the Negro areas," Nixon says;'
+- to-check:
+    id: cal.1960-09-26.elections-1960-10
+    add:
+    - '[[w.white-making-of-the-president]] (cited by [[w.farrell-richard-nixon]], 283)'
+- edit:
+    id: cal.1960.elections-1960-religion-11
+    base: de6513dd
+    kind: correct
+    set:
+      c: 'Al Smith Jr., a Nixon supporter: "I don''t believe there is such a thing as a ''Catholic vote,'' but I think there is a concerted campaign going on right now to create one." Nixon declines to drive up the Protestant turnout by stirring fear of Kennedy''s faith; Nixon to the journalist Earl Mazo: "I know what those cocksuckers are doing to me. But how do you answer that stuff?"'
+      gloss:
+        title: Commentary
+        text:
+        - 'Farrell (2017): stirring fear of Kennedy''s faith went against the lessons of religious tolerance Nixon was taught at Whittier College and in the Quaker meetinghouse, and could revive memories of Tricky Dick ([[w.farrell-richard-nixon]], 279).'
+      n: '[[w.farrell-richard-nixon]], 279–80 (the reason for declining is the book''s own, given in the commentary). Names: Smith, Nixon, Kennedy, Mazo.'
+- check:
+    id: cal.1960.elections-1960-religion-11
+    text: 'Check: the day.'
+- edit:
+    id: cal.1960-07-08.elections-1960-nixon-3
+    base: f422b84e
+    kind: correct
+    set:
+      c: 'Nixon directs Finch, Haldeman and others to end receptions, photographs and rope-line handshaking after speeches: no greeting workers at factory gates, meals with supporters, state-fair contests, donor meetings (unless "really big money is involved and essential") or nights in private homes. Television coverage is to matter more than the live audience, and "we will work the good areas . . . not go across the tracks."'
+      n: '[[w.farrell-richard-nixon]], 282 (the words are "really big money is involved and essential"). Check: the day; the book''s note to p. 280 lists confidential notes on a schedule meeting of July 8, 1960. Names: Nixon, Finch, Haldeman.'
+- edit:
+    id: cal.1960-09.elections-1960-debates-2
+    base: ca211862
+    kind: correct
+    settles:
+    - 'Check: the day.'
+    set:
+      when: Aug. 1
+      date: '1960-08-01'
+      c: Before the debates begin, Claude Robinson assures Nixon that Nixon will make Kennedy seem like a valedictorian "at Podunk College," and forecasts a "demonstration through visual contrast."
+      n: '[[w.farrell-richard-nixon]], 285. Check: whether the assurance is in the memorandum of Aug. 1. Names: Robinson, Nixon, Kennedy.'
+    unset:
+    - at
+- edit:
+    id: cal.1960-09.elections-1960-nixon-7
+    base: ff17abd6
+    set:
+      when: By Sept. 22
+      date: '1960-09-22'
+- edit:
+    id: cal.1960.elections-1960-nixon-41
+    base: 3060deb3
+    set:
+      when: 1960, spring
+      at: before 1960-03-20
+- edit:
+    id: cal.1960-10.elections-1960-religion-11
+    base: 4dc9f00d
+    set:
+      when: By Oct. 28
+      date: '1960-10-28'
+- edit:
+    id: cal.1960.elections-1960-nixon-42
+    base: 3122220a
+    set:
+      when: By May 27
+      date: '1960-05-27'
+- edit:
+    id: cal.1960-10.elections-1960-nixon-23
+    base: e0d5e486
+    set:
+      when: Oct. 25–Nov. 7
+      date: '1960-10-25'
+    unset:
+    - at
+- check:
+    id: cal.1960.elections-1960-nixon-39
+    text: 'Check: the date of the analysis, which speaks of the 1960 candidate in the past tense.'
+- check:
+    id: cal.1960.elections-1960-nixon-41
+    text: 'Check: the days of the polls.'
+- check:
+    id: cal.1960.elections-1960-nixon-40
+    text: 'Check: the day.'
+- check:
+    id: cal.1960.elections-1960-kennedy-29
+    text: 'Check: the day.'
+- check:
+    id: cal.1960.conservative-movement-3
+    text: 'Check: the day.'
+- check:
+    id: cal.1960-11.elections-1960-religion-2
+    text: 'Check: the date of Nixon''s memorandum.'
+- check:
+    id: cal.1960-10.opinion-5
+    text: 'Check: the days of the two surveys.'

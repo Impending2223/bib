@@ -108,7 +108,7 @@ entries:
     src:
       c: 54c79378
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 509: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 509: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
     tags: [polity:prc, polity:jp, name:zhou-enlai, vis:only:prc+jp, name:takasaki-tatsunosuke, a:polity:prc]
     time_range:
@@ -224,7 +224,6 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 665: 1'
         - 'w.rarick-california-rising 245: 2'
-        - 'via w.ambrose-nixon-1987 666 n.54: 1'
     tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-11-01.missile-crisis-settlement-3
     when: Nov. 1
@@ -421,6 +420,26 @@ entries:
     c: 'New Delhi asks Bonn to help equip the army for the coming winter fighting in the mountains: 25,000 winter combat suits with boots, woollens, underclothes and blankets.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 444, 1898. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
     tags: [polity:de, polity:in, a:place:new-delhi, a:place:bonn]
+  - id: cal.1962-11-01.defense
+    when: Nov. 1
+    date: '1962-11-01'
+    place: washington
+    thread: defense
+    also: [missile-crisis]
+    c: 'A group headed by Rostow, on the lessons of Cuba: neither U.S. nuclear superiority nor local conventional strength deterred enough; one firm hand on the valve wheel is needed for graduated menacing pressure.'
+    n: '[[w.freedman-kennedys-wars]], 280–81. To check: Some Lessons from the First Two Weeks of the Cuban Crisis, Nov. 1, 1962, National Security Archive, Cuba, 01806 (cited by [[w.freedman-kennedys-wars]], 281 n.15). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Rostow.'
+    tags: [name:rostow-walt-w, a:polity:cu]
+  - id: cal.1962-11-01.king
+    when: Nov. 1
+    date: '1962-11-01'
+    place: atlanta
+    thread: king
+    also: [antisubversion, press]
+    follows:
+      - cal.1962-10-26.king
+    c: King issues a statement on the O'Dell stories. O'Dell was not acting executive director of SCLC, "has functioned purely as a technician, with 90 per cent of his work taking place in the North," on the mailing procedures, and briefly in voter registration. O'Dell rejects the charges' implications and has tendered a resignation, which SCLC accepts "pending further inquiry and clarification."
+    n: '[[w.garrow-fbi-and-martin-luther]], 54. To check: "King Reports Alleged Red Has Quit Post," *Birmingham News*, Nov. 2, 1962, 1, and "Communist Resigns from Rev. King''s Group," *Long Island Star-Journal*, Nov. 2, 1962, 1–2 (cited by [[w.garrow-fbi-and-martin-luther]], 54 n.75). See [[cal.1962-10-26.king]]. Names: Martin Luther King, O''Dell. Check: the place.'
+    tags: [name:king-martin-luther-jr, name:odell-jack-h]
   - id: cal.1962-11-02.missile-crisis
     when: Nov. 2
     date: '1962-11-02'
@@ -437,12 +456,12 @@ entries:
         - 'w.fursenko-one-hell-of-a 290–315: 2'
         - 'w.fursenko-khrushchevs-cold-war 495: 2'
         - 'w.sorensen-kennedy 720: 1, 2'
-        - 'w.rusk-as-i-saw-it-1990 245: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 525: ?'
         - 'w.ddf-1962 II, no. 137, 364 n.4: 3'
         - 'w.ddf-1962 II, no. 156, 424 n.4: 1, 2, 3'
         - 'w.ddf-1962 II, no. 192, 505 n.3: 1, 2, 3'
         - 'w.beschloss-crisis-years 557: 4'
+        - 'w.rusk-as-i-saw-it-1990 245: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 525: 2'
     tags: [name:kennedy-john-f, name:mikoyan-anastas, a:place:havana, ok:fields-place]
     variants:
       - unit: '2'
@@ -863,7 +882,7 @@ entries:
     place: brussels
     thread: european-community
     c: Harkort reports that the permanent representatives will take up rationalizing the Community institutions on Nov. 5 and settle whether the Commissions take part.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 414, 1781 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Harkort, telegram 1270 of Nov. 2 (cited there). Names: Harkort.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 414, 1781 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Harkort.'
     tags: [name:gunther-harkort]
   - id: cal.1962-11-02.west-germany-6
     when: Nov. 2
@@ -965,6 +984,13 @@ entries:
     c: Stechow notes that Brigadier General Becker of the Defense Ministry has the impression India wants the weapons free or almost free and is not seriously interested in commercial offers, has handed in no list, and is uninterested in his offer to fly them to Turkey to be collected.
     n: '[[w.akten-zur-auswartigen-politik]], no. 444, 1901 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow, Becker. Check: the place.'
     tags: [name:johann-von-stechow, name:herbert-becker, polity:de, polity:in, a:polity:in, a:polity:tr]
+  - id: cal.1962-11-02.missile-crisis-5
+    when: Nov. 2
+    date: '1962-11-02'
+    thread: missile-crisis
+    c: The New York Times reports, from Albino, that his Brazilian mission to Castro was a "complete success" that saved Cuba from intervention.
+    n: '[[w.leogrande-back-channel-to-cuba]], 58. Check: the date of the article. To check: "Brazilian Reports Success in Cuban Conciliation Talks," *New York Times*, Nov. 2, 1962 (cited by [[w.leogrande-back-channel-to-cuba]], 58). Names: Albino, Castro.'
+    tags: [name:jose-albino-da-silva, name:castro-fidel, ok:fields-place, a:polity:cu, a:polity:br]
   - id: cal.1962-11-03.missile-crisis
     when: Nov. 3
     date: '1962-11-03'
@@ -996,15 +1022,15 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 496: 2, 3, 4'
         - 'via x.2006.kcw-p496-mikoyan: 2, 3, 4'
-        - 'w.friedman-shadow-cold-war 95: ?'
         - 'via x.1962-11-06.prc-embassy-cuba-mfa-november-6-1962: ?'
         - 'via x.1962-12-04.prc-embassy-cuba-mfa-zhonglianbu-december-4: ?'
         - 'via x.1962-11-12.prc-embassy-cuba-mfa-november-12-1962: ?'
         - 'via x.1962.documents-soviet-cuban-relations-after-soviet-removal: ?'
         - 'via x.1962-12-07.documents-cuban-reaction-soviet-military-retreat: ?'
         - 'w.akten-zur-auswartigen-politik no. 435, 1854 n.14: 3'
-        - 'w.taubman-khrushchev 580: ?'
+        - 'w.taubman-khrushchev 580: 2, 5'
         - 'w.beschloss-crisis-years 552: 5'
+        - 'w.friedman-shadow-cold-war 95: place'
     gloss:
       - Sergo Mikoyan (1989), who emphatically criticized other shortcomings of Soviet foreign policy, would not concede that Castro's thirty years in power had not been good for Cuba ([[w.beschloss-crisis-years]], 552 n.†).
     tags: [name:mikoyan-anastas, name:castro-fidel, vis:only:ussr+cu, a:place:havana, a:polity:cu, a:place:moscow]
@@ -1021,7 +1047,7 @@ entries:
     thread: china
     also: [cuba]
     c: Peking.{1} The first of four days of marches on the Cuban Embassy, tens of thousands a day by Reuters' count, three hundred thousand by the official one; Zhou Enlai reaffirms support of Cuba.{2} Over Nov. 3–6 more than five million join demonstrations; Zhou, Deng, Peng Zhen and others speak at mass rallies.{3}
-    n: '[[w.fursenko-khrushchevs-cold-war]], 496; [[w.macfarquhar-origins-of-the-cultural]], III, 318 (massive rallies, none held in connection with the border war, and Chinese leaders speak in support of the Russians and Cubans, though Beijing''s leaders disapprove of Khrushchev''s placing of missiles in Cuba as unnecessary and "adventurist" and of his agreement to pull them out as "capitulationist"); [[w.danhui-1959-1973]], 64 n.101. Check: the "adventurist" and "capitulationist" labels are, by the book, from later Chinese revelations. To check: "Chinese Marchers Back Cuba" (Reuters) and "Chou Reaffirms Support of Cuba," [*New York Times*, Nov. 4, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/04/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 496 n.12); [[w.gittings-survey-of-the-sino]], 181–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 318 n.114). Names: Zhou Enlai.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 496; [[w.macfarquhar-origins-of-the-cultural]], III, 318 (massive rallies, none held in connection with the border war, and Chinese leaders speak in support of the Russians and Cubans, though Beijing''s leaders disapprove of Khrushchev''s placing of missiles in Cuba as unnecessary and "adventurist" and of his agreement to pull them out as "capitulationist"); [[w.danhui-1959-1973]], 64 n.101. Check: the "adventurist" and "capitulationist" labels are, by the book, from later Chinese revelations. To check: "Chinese Marchers Back Cuba" (Reuters) and "Chou Reaffirms Support of Cuba," [*New York Times*, Nov. 4, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/04/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 496 n.12); [[w.gittings-survey-of-the-sino]], 181–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 318 n.114). Names: Zhou Enlai, Peng Zhen.'
     src:
       c: bc14a726
       rows:
@@ -1031,7 +1057,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 318 n.114: 2'
         - 'w.danhui-1959-1973 64 n.101: 3'
         - 'w.danhui-1959-1973 64 n.101: 1, 2, 3'
-    tags: [name:zhou-enlai, a:place:peking, a:polity:cu]
+    tags: [name:zhou-enlai, a:place:peking, a:polity:cu, name:peng-zhen]
   - id: cal.1962-11-03.india-and-china
     when: Nov. 3
     date: '1962-11-03'
@@ -1080,7 +1106,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 510: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 428–29: 1, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1731: 1, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 11: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 11: 1'
     tags: [name:mao-zedong, name:luo-ruiqing, polity:prc, name:zhou-enlai, name:he-long, name:li-fuchun, name:zhang-aiping, name:li-xiannian, name:bo-yibo, name:lu-dingyi, name:nie-rongzhen, name:zhao-erlu, name:liu-jie, name:sun-zhiyuan, name:duan-junyi, name:gao-yang, name:wang-heshou]
   - id: cal.1962-11-03.missile-crisis-settlement
     when: Nov. 3
@@ -1338,6 +1364,24 @@ entries:
     c: Mueller-Graaf, Bonn's ambassador to the OECD, reports that the EEC states still differ, above all over a joint Community contribution or bilateral ones, the key of division, the total and whether aid is tied to projects or a program.
     n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1925 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Telegram 244. Names: Mueller-Graaf.'
     tags: [name:carl-hermann-mueller-graaf, polity:tr, polity:de, a:place:bonn]
+  - id: cal.1962-11-03.missile-crisis-settlement-4
+    when: Nov. 3
+    date: '1962-11-03'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [cuba]
+    c: 'Robert Kennedy argues against conceding Khrushchev anything, saving even an informal assurance against invasion as a bargaining chip; the President: "We do not want to convey to him that we are going back on what he considers to be our bargain."'
+    n: '[[w.freedman-kennedys-wars]], 223. To check: Executive Committee meeting of Nov. 3, FRUS 1961–63, XI, 358 (cited by [[w.freedman-kennedys-wars]], 223 n.27). Names: Robert Kennedy, John Kennedy, Khrushchev. Check: the day by the record.'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1962-11-03.latin-america-brazil
+    when: Nov. 3
+    date: '1962-11-03'
+    place: washington
+    thread: latin-america-brazil
+    also: [foreign-aid]
+    c: The survey team on Brazil, which the Special Group (Counterinsurgency) approved under NSAM 173 and Draper heads, reports to Kennedy.
+    n: 'Editorial Note, [FRUS 1961–63, XXV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v25/d20). Made public: FRUS 1961–63, XXV (2001). To check: report of the Survey Team on Brazil, Nov. 3, 1962, FRUS 1961–63, XII, doc. 228 (cited by FRUS 1961–63, XXV, doc. 20). Names: Draper, Kennedy. Check: the day of the Group''s approval.'
+    tags: [name:draper-william-h-jr, name:kennedy-john-f, a:polity:br]
   - id: cal.1962-11-04.missile-crisis
     when: Nov. 4
     date: '1962-11-04'
@@ -1369,7 +1413,7 @@ entries:
       c: 32cbc0bf
       rows:
         - 'w.smith-on-his-own-terms 384: all'
-    tags: [name:rockefeller-nelson, name:morgenthau-robert-m, state:ny, a:place:new-york-city]
+    tags: [name:rockefeller-nelson, name:morgenthau-robert-m, state:ny, a:place:new-york-state]
   - id: cal.1962-11-04.south-asia
     when: Nov. 4
     date: '1962-11-04'
@@ -1398,7 +1442,7 @@ entries:
       c: 3a4cac6e
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
-        - 'w.chen-yi-nianpu 940: ?'
+        - 'w.chen-yi-nianpu 940: 1'
         - 'w.renmin-ribao [Nov. 5, 1962, 1]: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, a:place:peking, a:place:zhejiang]
     time_zone: Asia/Shanghai
@@ -1408,15 +1452,18 @@ entries:
     place: peking
     thread: china-india-war
     also: [korea, south-asia, china-zhou-foreign]
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Peng Zhen 彭真, Zhang Zhizhong 张治中 and Chen Shutong 陈叔通 attend. Zhou also backs Castro's five demands. Ri Ju-yon 李周渊, the delegation's head, says the treaty of trade and navigation and the supply agreements are to be signed the next day, and condemns the U.S. hold on south Korea and the Park–Japan talks; he backs China's fight to liberate Taiwan.{3}
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Peng Zhen 彭真, Zhang Zhizhong 张治中 and Chen Shutong 陈叔通 attend.{4} Zhou also backs Castro's five demands. Ri Ju-yon 李周渊, the delegation's head, says the treaty of trade and navigation and the supply agreements are to be signed the next day, and condemns the U.S. hold on south Korea and the Park–Japan talks; he backs China's fight to liberate Taiwan.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 252 (Nov. 4, 1962; Zhou, at the banquet welcoming the DPRK government''s trade delegation: China will never give up its efforts for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force; the Chinese government and people firmly support Castro''s five demands and the Cuban people''s just struggle); [[w.peng-zhen-nianpu-1902]], IV, 224 (Nov. 4, 1962, evening; Peng Zhen, with He Long, Chen Yi, Li Xiannian, Luo Ruiqing and others, at Zhou Enlai''s meeting with and dinner for the Korean government trade delegation under Ri Ju-yon, Vice-Premier); [[w.renmin-ribao]], [Nov. 5, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/05/1/). The words: 今晚 (Nov. 5, 1962, 1). Korean Wikipedia gives 李周渊 as 리주연 (Ri Ju-yon). Names: Zhou Enlai, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Peng Zhen, Zhang Zhizhong, Chen Shutong, Ri Ju-yon.'
     src:
       c: 1ec5c9b3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 252: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
-        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 3'
+        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 4'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:peng-zhen, name:zhang-zhizhong, name:chen-shutong, a:place:peking, a:polity:prc, a:polity:jp, a:polity:roc, name:ri-ju-yon]
     time_range:
       - 1962-11-04T11:00Z
@@ -1513,10 +1560,10 @@ entries:
         - 'via x.2006.kcw-p497-south-asia: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 317: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 317 n.113: 2'
-        - 'w.chang-friends-and-enemies 235: ?'
         - 'w.ddf-1962 II, no. 158, 429 n.1 and 430 n.1: 3'
-        - 'w.luthi-sino-soviet-split 228: ?'
+        - 'w.luthi-sino-soviet-split 228: 1, 2'
         - 'w.danhui-1959-1973 67 n.125: 1, 2, 3'
+        - 'w.chang-friends-and-enemies 235: 1'
     tags: [name:dejean-maurice, a:place:peking, a:polity:in, a:place:new-delhi, a:polity:ussr, ok:fields-place]
     time_range:
       - 1962-11-05T02:00Z
@@ -1530,13 +1577,13 @@ entries:
     thread: missile-crisis-anadyr
     also: [soviet-union]
     c: 'The *Aleksandrovsk* leaves port with the warheads. Malinovsky to Pliyev: keep all the tactical charges on the island.'
-    n: '[[w.fursenko-one-hell-of-a]], 311. To check: Gribkov''s address, 1994 (cited by [[w.fursenko-one-hell-of-a]], 311 n.94). See [[cal.1962-10-30.missile-crisis-4]]. Names: Malinovsky.'
+    n: '[[w.fursenko-one-hell-of-a]], 311. To check: Gribkov''s address, 1994 (cited by [[w.fursenko-one-hell-of-a]], 311 n.94). See [[cal.1962-10-30.missile-crisis-4]]. Names: Malinovsky, Pliyev.'
     src:
       c: 287e9f93
       rows:
         - 'w.fursenko-one-hell-of-a 311: all'
         - 'via w.fursenko-one-hell-of-a 311 n.94: all'
-    tags: [name:malinovsky-rodion-y]
+    tags: [name:malinovsky-rodion-y, name:pliyev-issa-a]
   - id: cal.1962-11-05.governors-ny
     when: Nov. 5
     date: '1962-11-05'
@@ -1669,8 +1716,8 @@ entries:
     thread: china-zhou-foreign
     also: [japan, china-foreign]
     c: Zhou Enlai hears Liao Chengzhi, Ye Jizhuang and Lu Xuzhang, Nov. 5–8, on their talks with Takasaki on Sino-Japanese private trade.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 510 (Nov. 5–8, 1962). Made public: 1997. Names: Zhou Enlai, Liao Chengzhi, Ye Jizhuang, Lu Xuzhang.'
-    tags: [polity:prc, polity:jp, name:zhou-enlai, vis:only:prc, name:liao-chengzhi, name:lu-xuzhang, name:ye-jizhuang]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 510 (Nov. 5–8, 1962). Made public: 1997. Names: Zhou Enlai, Liao Chengzhi, Ye Jizhuang, Lu Xuzhang, Takasaki.'
+    tags: [polity:prc, polity:jp, name:zhou-enlai, vis:only:prc, name:liao-chengzhi, name:lu-xuzhang, name:ye-jizhuang, name:takasaki-tatsunosuke]
   - id: cal.1962-11-05.china-leadership-3
     when: Nov. 5
     date: '1962-11-05'
@@ -1679,7 +1726,12 @@ entries:
     also: [korea, trade-world, china-foreign, china-economy]
     follows:
       - cal.1962-11-05.china
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2} Li Xiannian 李先念 and the DPRK Vice-Premier sign the treaty and the agreement on supplies of goods for 1963–67; Ye Jizhuang 叶季壮 and the DPRK trade minister sign three more documents. He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 attend.{3}
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2} Li Xiannian 李先念 and the DPRK Vice-Premier sign the treaty and the agreement on supplies of goods for 1963–67;{4} Ye Jizhuang 叶季壮 and the DPRK trade minister sign three more documents.{6} He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 attend.{7}
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
     n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Nov. 5: the treaty of commerce and navigation, the agreement on the main goods each supplies, 1963–67, and the protocol for 1963). [[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Nov. 5, 1962; the two sides sign four documents, among them the China–DPRK treaty of trade and navigation and the agreement on the main goods each is to supply to the other in 1963–67); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962; Chen Yi at the signing in the Great Hall of the People of the treaty of commerce and navigation, the agreement on goods for 1963–67 and the 1963 protocol); [[w.renmin-ribao]], [Nov. 6, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/06/1/). The order: after [[cal.1962-11-05.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250, its order in the item). Names: Zhou Enlai, Li Xiannian, Ye Jizhuang, He Long, Chen Yi, Luo Ruiqing.'
     src:
       c: 0dee7167
@@ -1687,8 +1739,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 250: 2'
         - 'https://digitalarchive.umd.edu/document/121759: 2'
-        - 'w.chen-yi-nianpu 940: ?'
-        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 3'
+        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 4, 6, 7'
+        - 'w.chen-yi-nianpu 940: 1, 4, 7'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:li-xiannian, name:ye-jizhuang, name:he-long, name:chen-yi, name:luo-ruiqing, a:place:peking, a:polity:prc]
     time_range:
       - 1962-11-05T11:00Z
@@ -1709,7 +1761,7 @@ entries:
       c: 6343ddf0
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
-        - 'w.chen-yi-nianpu 940: ?'
+        - 'w.chen-yi-nianpu 940: 1'
         - 'w.renmin-ribao [Nov. 6, 1962, 1]: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, a:place:peking, a:polity:cu, a:polity:prc, a:polity:in]
     time_range:
@@ -1730,10 +1782,10 @@ entries:
     src:
       c: 4c9f35de
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 565: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 565: 1'
         - 'w.yang-shangkun-riji II, 222: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1853: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1853: 1'
         - 'w.kang-sheng-nianpu 309: 1, 2'
     tags: [polity:prc, polity:no, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:emil-l-vlien, name:peng-zhen, name:lu-dingyi, name:kang-sheng, a:polity:no]
     time_range:
@@ -1754,13 +1806,13 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 505, 507–08: 1, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 318: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 318 n.115: 2'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 339: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1'
         - 'w.qian-xiangli-lishi-de-bianju 7: 1'
         - 'w.ddf-1962 II, no. 146, 402 n.3: 4'
         - 'w.ddf-1962 II, no. 145, 398 n.2: 1'
         - 'w.luthi-sino-soviet-split 229: 5'
         - 'w.danhui-1959-1973 69 n.138: 1, 2, 3, 4, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 339: 1'
     tags: [polity:prc, name:zhivkov-todor, name:suslov-mikhail-a, name:wu-xiuquan, a:polity:al, a:polity:ussr, a:polity:cu, name:yugov, ok:fields-place, a:polity:bg, a:place:caribbean]
   - id: cal.1962-11-05.china
     when: Nov. 5
@@ -1924,6 +1976,8 @@ entries:
         - 'w.rarick-california-rising 245: 1, 3, 5, 6'
         - 'w.black-richard-m-nixon 440: 3, 5, 6, 2, 4'
         - 'via w.ambrose-nixon-1987 667 n.60: 3, 6'
+        - 'via x.1962-11-06.los-angeles-times: 5'
+        - 'via x.1962-11-06.election-papers-slips: 5'
     tags: [name:nixon-richard-m, name:nixon-pat, name:brown-edmund-g, name:kuchel-thomas-h, name:richard-richards, state:ca, a:polity:us]
     aliases: [cal.1962-11-05.elections-1962-4]
   - id: cal.1962-11-05.missile-crisis-settlement
@@ -1974,8 +2028,8 @@ entries:
       - cal.1962-11-05.trade
     part_of: cal.1962-11-05.missile-crisis-settlement
     c: 'Ikeda: Sino-Soviet relations have worsened markedly in two years, over Outer Mongolia and ideology, many Soviet consulates closed at China''s wish, the Lenin and Stalin posters gone; hunger may now make China open to realism, and the West should offer help.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1832–33. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ikeda.'
-    tags: [name:ikeda-hayato, polity:jp, polity:prc, polity:ussr, polity:mn, a:polity:mn, a:polity:prc]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1832–33. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ikeda, Stalin.'
+    tags: [name:ikeda-hayato, polity:jp, polity:prc, polity:ussr, polity:mn, a:polity:mn, a:polity:prc, name:stalin-joseph]
   - id: cal.1962-11-05.trade-2
     when: Nov. 5
     date: '1962-11-05'
@@ -2348,6 +2402,20 @@ entries:
     c: 'Becker points out to Stechow how supplying military vehicles would help civilian car sales: a uniform army fleet shows the authorities the drawback of the many types common in developing countries and the need to back imports with spares and repair shops.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2066 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5036 (III A 4) (cited there). Names: Becker, Stechow.'
     tags: [name:herbert-becker, name:johann-von-stechow, a:polity:so]
+  - id: cal.1962-11-05.missile-crisis-settlement-2
+    when: Nov. 5
+    date: '1962-11-05'
+    thread: missile-crisis-settlement
+    c: A Pentagon paper concludes that the President has promised to forgo only an "armed seizure by U.S. forces"; a "Bay of Pigs–type operation" is not ruled out.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 186. To check: McNaughton to Nitze, Nov. 5, 1962 (cited by [[w.schoultz-that-infernal-little-cuban]], 186 n.54). Names: Kennedy.'
+    tags: [name:kennedy-john-f, a:place:bay-of-pigs]
+  - id: cal.1962-11-05.cuba-2
+    when: Nov. 5
+    date: '1962-11-05'
+    thread: cuba
+    c: 'McManus of the CIA: "hindsight must now reveal" that a chief of operations was "never actually needed"; end Mongoose gently, with no attempt to unseat Lansdale, whom the Attorney General defended two weeks ago. Practically everyone at the operating level agrees Lansdale has lost his value; Bundy and Taylor are not impressed, though McNamara and Gilpatric still see "something of a mystic." With a political solution in hand, the A.G. "will drop Lansdale like a hot brick."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 188. Made public: FRUS 1961–63, X–XII microfiche supplement (1998). To check: McManus, "Demise of Operation Mongoose," Nov. 5, 1962, FRUS 1961–63, X–XII, microfiche supplement, doc. 493 (cited by [[w.schoultz-that-infernal-little-cuban]], 188 n.62). Names: McManus, Lansdale, Robert Kennedy, McNamara, Gilpatric, Bundy, Taylor.'
+    tags: [name:mcmanus-george-b, name:lansdale-edward-g, name:kennedy-robert-f, name:mcnamara-robert-s, name:gilpatric-roswell-l, name:bundy-mcgeorge, name:taylor-maxwell, a:polity:cu]
   - id: cal.1962-11-06.elections-1962
     when: Nov. 6
     date: '1962-11-06'
@@ -2413,7 +2481,7 @@ entries:
         - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n782: 1, 2, 3'
         - 'w.goldberg-barry-goldwater 166: 1'
         - 'w.young-two-suns-of-the 61–62: 2'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1955: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1955: 2'
     tags: [state:al, name:hill-lister, name:martin-james-d, name:wallace-george-c, a:place:alabama]
     time_range:
       - 1962-11-07T00:30Z
@@ -2463,7 +2531,7 @@ entries:
         - 'w.novak-agony-of-the-g 84 & n.2: 1, 2, 4'
         - 'w.white-making-of-the-president-1965 77: 2, 3'
         - 'w.cq-weekly-report Nov. 15, 1963, 1937, 1947: 2, 4'
-    tags: [state:ny, name:rockefeller-nelson, name:morgenthau-robert-m, name:jaquith-david-h, name:javits-jacob-k, name:donovan-james-b, name:odoherty-kieran, a:place:new-york-city]
+    tags: [state:ny, name:rockefeller-nelson, name:morgenthau-robert-m, name:jaquith-david-h, name:javits-jacob-k, name:donovan-james-b, name:odoherty-kieran, a:place:new-york-state]
     time_range:
       - 1962-11-07T00:00Z
       - 1962-11-07T07:00Z
@@ -2623,7 +2691,7 @@ entries:
       rows:
         - 'https://oklahoma.gov/content/dam/ok/en/elections/election-results/results-prior-to-1980/1958-1966-results.pdf#page=35: 1, 2'
         - 'w.peirce-great-plains-states-of 258: 2'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1945: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1945: 2'
     tags: [state:ok, name:bellmon-henry, name:atkinson-w-p-bill, a:place:oklahoma]
     short: Bellmon, Oklahoma's first Republican
     time_range:
@@ -2657,7 +2725,7 @@ entries:
     also: [legislatures]
     c: Washington. Initiative 211, the League of Women Voters', redistricting the legislature by population, refused, 396,419 to 441,085, 47.3 percent.
     n: '[Wash. Legislature, Oral History Program, "Redistricting: 1962"](https://app.leg.wa.gov/oralhistory/redistricting2/1960s/1962/); [the voters'' pamphlet](https://www.sos.wa.gov/_assets/elections/voters''%20pamphlet%201962.pdf). Votes: Wash. Secretary of State, [Election Results Archive](https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/washington-state-election-results-archive) ("1962 General", Initiative Measure 211), and [Wikipedia, "List of Washington (state) ballot measures"](https://en.wikipedia.org/wiki/List_of_Washington_(state)_ballot_measures), alike; Check: Wash. *Abstract of Votes*, Nov. 6, 1962. To check: [[w.politics-of-reapportionment]]; [[w.dixon-democratic-representation]]. See [[cal.1962-03-26.court]].'
-    tags: [state:wa, a:place:washington]
+    tags: [state:wa, a:place:washington-state]
     short: the apportionment initiatives in Washington, Oregon and Colorado
     time_range:
       - 1962-11-07T04:00Z
@@ -2835,7 +2903,6 @@ entries:
         - 'w.ambrose-nixon-1987 668: 3'
         - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1'
         - 'w.rarick-california-rising 3: 1, 2, 3'
-        - 'via w.ambrose-nixon-1987 669 n.67: 3'
     tags: [state:ca, name:brown-edmund-g, name:nixon-richard-m, a:place:california, name:kuchel-thomas-h]
     short: Brown over Nixon
     time_range:
@@ -3105,7 +3172,7 @@ entries:
     place: washington
     thread: missile-crisis-settlement
     c: 'Kennedy''s reply: one item on the list beyond the missiles and their equipment, the light bombers, and that of great importance.{1} He holds to the pledge not to invade Cuba if the offensive weapons go.{2} Dobrynin brings Khrushchev''s refusal of the Il-28 demand. Kennedy answers that he is "surprised" at the charge of using the bombers to "complicate" things, that the missiles were a "deep and dangerous shock" and that verification is an "explicit condition"; an earlier draft threatened "renewed action on our side." He tells the Executive Committee the situation is "capable of becoming dangerous very quickly."{3}'
-    n: 'FRUS 1961–63, VI, doc. [74](https://history.state.gov/historicaldocuments/frus1961-63v06/d74). [[w.fursenko-khrushchevs-cold-war]], 495 ("this matter of the Il-28s is not a minor matter for us at all"); [[w.akten-zur-auswartigen-politik]], no. 455, 1962 n.21. [[w.akten-zur-auswartigen-politik]], no. 455, 1964 n.28. [[w.beschloss-crisis-years]], 555. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev.'
+    n: 'FRUS 1961–63, VI, doc. [74](https://history.state.gov/historicaldocuments/frus1961-63v06/d74). [[w.fursenko-khrushchevs-cold-war]], 495 ("this matter of the Il-28s is not a minor matter for us at all"); [[w.akten-zur-auswartigen-politik]], no. 455, 1962 n.21. [[w.akten-zur-auswartigen-politik]], no. 455, 1964 n.28. [[w.beschloss-crisis-years]], 555. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev, Dobrynin.'
     src:
       c: 32e1890a
       rows:
@@ -3114,7 +3181,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 455, 1962 n.21: 1'
         - 'w.akten-zur-auswartigen-politik no. 455, 1964 n.28: 2'
         - 'w.beschloss-crisis-years 555: 3'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:cu]
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:cu, name:dobrynin-anatoly]
     time_range:
       - 1962-11-06T14:00Z
       - 1962-11-06T22:00Z
@@ -3133,9 +3200,9 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 496: 1'
         - 'via x.2006.kcw-p496-china: 1'
-        - 'w.chang-friends-and-enemies 235: ?'
         - 'w.luthi-sino-soviet-split 227: 2'
         - 'w.danhui-1959-1973 64 n.100: 1, 2'
+        - 'w.chang-friends-and-enemies 235: 2'
     tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:munich, a:place:moscow, a:polity:prc, a:polity:cu]
     time_range:
       - 1962-11-05T21:00Z
@@ -3299,7 +3366,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 222: 1, 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1732: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 2'
     tags: [polity:prc, vis:only:prc+id, name:jusuf-adjitorop, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1962-11-06.china-leadership-5
@@ -3422,14 +3489,13 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[[w.ambrose-nixon-1987]], 667–68; [[w.rarick-california-rising]], 246; [[w.black-richard-m-nixon]], 440 (the Nixons'' early vote and his calls). To check: [[w.klein-making-it-perfectly-clear]], 53 (cited by [[w.ambrose-nixon-1987]], 667–68 nn.61–62). Names: Nixon, Pat Nixon, Brown. The call to Hess: [[cal.1962-11-06.elections-1962-4]].'
+    n: '[[w.ambrose-nixon-1987]], 667–68; [[w.rarick-california-rising]], 246; [[w.black-richard-m-nixon]], 440 (the Nixons'' early vote and his calls). To check: [[w.klein-making-it-perfectly-clear]], 53 (cited by [[w.ambrose-nixon-1987]], 667–68 nn.61–62); [[w.witcover-resurrection-of-richard-nixon]], 31 (cited by [[w.ambrose-nixon-1987]], 667 n.61). Names: Nixon, Pat Nixon, Brown. The call to Hess: [[cal.1962-11-06.elections-1962-4]].'
     src:
       c: 216c37c1
       rows:
         - 'w.ambrose-nixon-1987 667–68: 3, 4'
         - 'w.rarick-california-rising 246: 2'
-        - 'w.black-richard-m-nixon 440: ?'
-        - 'via w.ambrose-nixon-1987 669 n.67: 4'
+        - 'w.black-richard-m-nixon 440: 3'
     tags: [name:nixon-richard-m, name:nixon-pat, name:hess-stephen, name:brown-edmund-g, state:ca, ok:fields-time, a:place:los-angeles, a:place:san-diego]
   - id: cal.1962-11-06.missile-crisis-diplomacy
     when: Nov. 6
@@ -3699,6 +3765,15 @@ entries:
     c: Stechow asks Becker what Somalia wants in equipment aid, a clear yes or no having to be given Prime Minister Shermarke on the visit planned for Dec. 5–16. The Foreign Office cannot agree to military equipment aid with regard to Ethiopia, and in any case demands coordination with the Addis Ababa embassy.
     n: '[[w.akten-zur-auswartigen-politik]], no. 485, 2064 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2291 (I B 3) (cited there). Names: Stechow, Becker, Shermarke.'
     tags: [name:johann-von-stechow, name:herbert-becker, name:abdirashid-ali-shermarke, a:polity:so, a:polity:et, a:place:addis-ababa]
+  - id: cal.1962.elections-1962-21
+    when: By Nov. 6
+    date: '1962-11-06'
+    place: california
+    thread: elections-1962
+    also: [california, open-housing]
+    c: California. Brown, running for re-election against Nixon, openly backs further civil rights laws, open housing among them, with little apparent backlash from voters.
+    n: '[[w.hosang-racial-propositions]], 64. Check: the day. Names: Brown, Nixon.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, state:ca, a:place:california]
   - id: cal.1962-11-07.middle-east-yemen
     when: Nov. 7
     date: '1962-11-07'
@@ -3734,15 +3809,16 @@ entries:
         - 'w.cq-weekly-report Nov. 15, 1963, 1936: 1'
         - 'w.carter-politics-of-rage-1995 324–25: 1, 2, 4, 3, 5'
         - 'w.rarick-california-rising 247–49: 1, 2, 4, 3, 5'
-        - 'w.aitken-nixon ch. 14 at n.102: ?'
+        - 'w.aitken-nixon ch. 14 at n.102: 1, 3, 5, 8'
         - 'w.farrell-richard-nixon 310: 6, 7'
-        - 'w.black-richard-m-nixon 441: ?'
+        - 'w.black-richard-m-nixon 441: 3'
         - 'via w.ambrose-nixon-1987 671 n.68: 4, 3'
         - 'w.ambrose-nixon-1987 669–71, 674: 8'
         - 'via w.ambrose-nixon-1987 671 n.68: 8'
         - 'via x.1962-11.nyt-nov-8-9-1962: 1, 2, 4, 5, 6, 8'
         - 'via x.undated.hitt-oral-history-berkeley: 7'
         - 'via x.undated.drown-west-eisenhower-oral-histories: 7'
+        - 'via x.1962-11-08.los-angeles-times: 1, 4, 5, 6, 8, 2'
     gloss:
       title: Commentary
       text:
@@ -3771,6 +3847,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 16–22: 1'
         - 'w.ambrose-nixon-1987 670–71: 2, 3'
+        - 'via x.1962-11-08.nyt: 2, 3'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:alger-hiss, name:klein-herbert-g, name:brown-edmund-g, name:kuchel-thomas-h, name:khrushchev-nikita-s, a:polity:cu, a:polity:us]
     time_range:
       - 1962-11-07T17:00Z
@@ -3854,10 +3931,10 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 253: 1'
         - 'w.yang-shangkun-riji II, 222–23: 1'
-        - 'w.chen-yi-nianpu 941: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
         - 'w.danhui-1959-1973 64 n.101: 3'
         - 'w.danhui-1959-1973 64 n.101: 1, 2, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 1'
+        - 'w.chen-yi-nianpu 941: 1, 3'
     tags: [name:khrushchev-nikita-s, a:place:peking]
     time_range:
       - 1962-11-07T09:00Z
@@ -4315,8 +4392,8 @@ entries:
       - cal.1962-11-07.west-germany-4
     part_of: cal.1962-11-07.europe-and-the-alliance-federal-republic
     c: 'Arndt (SPD) admires Döring''s civic courage. The Chancellor''s "whether Ahlers is held at Málaga or Hamburg" against Döring''s "he is my friend, and until convicted has the full rights of a citizen" shows the difference: that the method does not matter. The *Times* and the French press got their impression from the Government''s own conduct. Stammberger, the ill Justice Minister, said he could not bear the responsibility given how he was informed. The one interference in a pending proceeding is treating Augstein as a traitor and slandering those who advertised in the *Spiegel*. The Federal Prosecutor is under the Justice Minister''s supervision, and the Government answers to the Bundestag for what its offices did.'
-    n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1996 B–1998 A. Names: Arndt, Döring, Stammberger.'
-    tags: [polity:de, name:arndt-adolf, name:adenauer-konrad, name:stammberger-wolfgang, name:abgeordneter-doring, a:place:malaga, a:place:hamburg, a:polity:fr]
+    n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1996 B–1998 A. Names: Arndt, Döring, Stammberger, Ahlers.'
+    tags: [polity:de, name:arndt-adolf, name:adenauer-konrad, name:stammberger-wolfgang, name:abgeordneter-doring, a:place:malaga, a:place:hamburg, a:polity:fr, name:ahlers-conrad]
   - id: cal.1962-11-07.west-germany-6
     when: Nov. 7
     date: '1962-11-07'
@@ -4423,8 +4500,8 @@ entries:
     thread: west-germany
     part_of: cal.1962-11-07.europe-and-the-alliance-federal-republic
     c: 'The annex, deputies on leave. To Nov. 7: Arendt (Wattenscheid), Bergmann, Burgbacher, Jaeger, Lenz (Brühl), Lücker (München), Margulies, Mauk, Müller (Ravensburg), Nissen, Opitz, Philipp, Schneider (Saarbrücken), Schütz, Toussaint, Weinkamm, Wischnewski. To Nov. 8: Illerhaus, Probst. To Nov. 9: Bucher, Ehnes, Gleissner, Hahn (Bielefeld), Höhmann (Hessisch Lichtenau), Klee, Kühlmann-Stumm, Kühn (Hildesheim), Löhr, Rademacher, Seidl (München), Walter. To Nov. 10: Biegler. To Nov. 12: Altmaier. To Nov. 15: Wahl. To Nov. 19: Auge. To Nov. 28: Friedensburg. To Dec. 31: Kühn (Bonn), Kuntscher. Leave asked: Albertz to Nov. 30, Harm to Dec. 1, Richarts to Nov. 16.'
-    n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2011. Check: the names, which the list gives by surname alone.'
-    tags: [polity:de, ok:fields-place, a:place:bruhl, a:place:bonn]
+    n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2011. Check: the names, which the list gives by surname alone. Names: Schütz.'
+    tags: [polity:de, ok:fields-place, a:place:bruhl, a:place:bonn, name:klaus-schutz]
   - id: cal.1962-11-07.west-germany-15
     when: Nov. 7
     date: '1962-11-07'
@@ -4454,7 +4531,7 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 13–16; [[w.ambrose-nixon-1987]], 668–69 (the remark "like being bitten"); [[w.black-richard-m-nixon]], 441 (the morning in the suite; from "Earlier he has said that"). Nixon had held off conceding, hoping for Orange and San Diego county returns. Names: Nixon, Klein, Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot, Drown, Pat Nixon, Stevenson.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 13–16; [[w.ambrose-nixon-1987]], 668–69 (the remark "like being bitten"); [[w.black-richard-m-nixon]], 441 (the morning in the suite; from "Earlier he has said that"). Nixon had held off conceding, hoping for Orange and San Diego county returns. To check: [[w.klein-making-it-perfectly-clear]], 56 (cited by [[w.ambrose-nixon-1987]], 668 n.63); [[w.nixon-rn]], 244 (cited by [[w.ambrose-nixon-1987]], 668 n.63). Names: Nixon, Klein, Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot, Drown, Pat Nixon, Stevenson.'
     src:
       c: 7ddb44c8
       rows:
@@ -4507,7 +4584,6 @@ entries:
         - 'w.ambrose-nixon-1987 668: 2, 4, 5, 6'
         - 'w.rarick-california-rising 246: 2, 4, 5, 6'
         - 'w.black-richard-m-nixon 441: 4'
-        - 'via w.ambrose-nixon-1987 669 n.67: 2, 4, 6'
     tags: [name:nixon-richard-m, name:klein-herbert-g, name:brown-edmund-g, name:finch-robert-h, name:haldeman-h-r, state:ca, ok:fields-time]
   - id: cal.1962-11-07.elections-1962-11
     when: Nov. 7
@@ -4516,13 +4592,13 @@ entries:
     thread: elections-1962
     follows:
       - cal.1962-11-07.elections-1962-10
-    c: 'Why Nixon faces the reporters is told three ways. By Nixon, he hears them on television ask insultingly "Where''s Nixon?" and says "I''m going down there." By Klein, Ray Arbuthnot and Jack Drown say, "You can''t let the press chase you out the back door." By a third, Haldeman, angered by reporters'' snickers, bursts into a diatribe against "the liberal press." In the elevator Nixon: "We fought hard. We fought clean."'
-    n: '[[w.ambrose-nixon-1987]], 668–69. To check: [[w.nixon-rn]], 244–45; [[w.klein-making-it-perfectly-clear]], 56; [[w.brodie-richard-nixon]], 461–62; *Los Angeles Times*, Nov. 8, 1982 (cited by [[w.ambrose-nixon-1987]], 668–69 nn.64–67). Names: Nixon, Klein, Arbuthnot, Drown, Haldeman, Finch. Check: the three accounts differ.'
+    c: 'Why Nixon faces the reporters is told three ways. By Nixon, he hears them on television ask insultingly "Where''s Nixon?" and says "I''m going down there." By Klein, Ray Arbuthnot and Jack Drown come to take him home, and one of them says, "You can''t let the press chase you out the back door." By a third, Haldeman, angered by reporters'' snickers, bursts into a diatribe against "the liberal press." In the elevator Nixon: "We fought hard. We fought clean."'
+    n: '[[w.ambrose-nixon-1987]], 668–69. To check: [[w.nixon-rn]], 244–45; [[w.klein-making-it-perfectly-clear]], 56; [[w.brodie-richard-nixon]], 461–62; *Los Angeles Times*, Nov. 8, 1982 (cited by [[w.ambrose-nixon-1987]], 668–69 nn.64–67). Klein has one of the two, unnamed, say it ([[w.ambrose-nixon-1987]], 669). Names: Nixon, Klein, Arbuthnot, Drown, Haldeman, Finch. Check: the three accounts differ.'
     src:
-      c: 96da5e72
+      c: f2806167
       rows:
         - 'w.ambrose-nixon-1987 668–69: all'
-        - 'via w.ambrose-nixon-1987 669 n.67: C, D, E'
+        - 'via x.1982-11-08.los-angeles-times: E'
     tags: [name:nixon-richard-m, name:klein-herbert-g, name:ray-arbuthnot, name:jack-drown, name:haldeman-h-r, name:finch-robert-h, state:ca]
   - id: cal.1962-11-07.elections-1962-6
     when: Nov. 7
@@ -4533,6 +4609,11 @@ entries:
     part_of: cal.1962-11-07.elections-1962
     c: 'He thanks volunteers, outspent two to one; calls the victories of Rockefeller, Scranton, Rhodes and Romney "the most significant result" and a "revitalization"; says the economy must "get going again," and that "A lot of defense contracts have come into California," which is "the way the political game is played." He goes home to his family: "We didn''t win. And I take the responsibility for any mistakes."'
     n: '[[w.ambrose-nixon-1987]], 669–71 and n.68. Names: Nixon, Rockefeller, Scranton, Rhodes, Romney.'
+    src:
+      c: 9ffbd4c8
+      rows:
+        - 'w.ambrose-nixon-1987 669–71 and n.68: all'
+        - 'via x.1962-11-08.nyt: A, B, C, D'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:scranton-william-w, name:rhodes-james-a, name:romney-george-w, state:ca, ok:fields-place, a:place:california]
   - id: cal.1962-11-07.press-and-broadcasting
     when: Nov. 7
@@ -4550,6 +4631,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 671: all'
         - 'via w.ambrose-nixon-1987 671 n.68: C'
+        - 'via x.1962-11-08.nyt: A, B, D'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:kuchel-thomas-h, name:carl-greenberg, state:ca, ok:fields-place]
   - id: cal.1962-11-07.press-and-broadcasting-2
     when: Nov. 7
@@ -4559,12 +4641,14 @@ entries:
     follows:
       - cal.1962-11-07.elections-1962
     c: Mary McGrory of the *Washington Star* calls it "exit snarling." Most present think Nixon looked pale and exhausted; reporters write that he babbled, stumbled and wandered; the *Herald Examiner* heads it "nixon says bias cost him election," a reading repeated across the State and nation. Democrats take it as his swan song and are joyful.{1} Photographs and newsreels show him freshly shaven, in a well-pressed suit and erect, though he writes later of no time to shave.{2}
-    n: '[[w.ambrose-nixon-1987]], 671–72; [[w.aitken-nixon]], ch. 14 at n.103 ("Exit snarling"). [[w.ambrose-nixon-1987]], 671–72. Names: McGrory, Nixon. Check: the days of the reports.'
+    n: '[[w.ambrose-nixon-1987]], 671–72; [[w.aitken-nixon]], ch. 14 at n.103 ("Exit snarling"). To check: [[w.wills-nixon-agonistes]], 416 (cited by [[w.ambrose-nixon-1987]], 672 n.69). Names: McGrory, Nixon. Check: the days of the reports.'
     src:
       c: b8f0e1a3
       rows:
-        - 'w.aitken-nixon ch. 14 at n.103: ?'
+        - 'w.aitken-nixon ch. 14 at n.103: 1'
         - 'w.ambrose-nixon-1987 671–72: 1, 2'
+        - 'via x.undated.mcgrory: 1'
+        - 'via x.1962-11-09.washington-star: 1'
     gloss:
       title: Commentary
       text:
@@ -5973,6 +6057,15 @@ entries:
     c: The Tanganyika government asks Ambassador Schroeder for support against Eastern infiltration on the coast, and asks Bonn to give two coastal patrol boats free and train their crews.
     n: '[[w.akten-zur-auswartigen-politik]], no. 486, 2068 and n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5058 (III A 4) (cited there). Names: Schroeder. Check: the days.'
     tags: [name:herbert-schroeder, a:place:bonn]
+  - id: cal.1962-11-08.soviet-union-3
+    when: Nov. 8
+    date: '1962-11-08'
+    place: washington
+    thread: soviet-union
+    also: [intelligence, missile-crisis]
+    c: The first intelligence assessment of the Soviet reaction to the missile crisis, from Kent to McCone, expects "a period of reconsolidation masked by verbal activity and propagandistic initiatives."
+    n: '[[w.freedman-kennedys-wars]], 261. To check: Kent to McCone, Nov. 8, 1962, FRUS 1961–63, V, 556 (cited by [[w.freedman-kennedys-wars]], 261 n.1). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Kent, McCone.'
+    tags: [name:kent-sherman, name:mccone-john-a, a:polity:ussr]
   - id: cal.1962-11-08.china-polemic
     when: Nov. 8
     date: '1962-11-08'
@@ -6111,10 +6204,10 @@ entries:
       c: bc79a757
       rows:
         - 'w.jian-zhou-enlai 505: 1'
-        - 'w.zhou-enlai-nianpu-1949 II, 510: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 510: 1'
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 251: 1'
-        - 'w.chen-yi-nianpu 942: ?'
+        - 'w.chen-yi-nianpu 942: 1'
         - 'w.akten-zur-auswartigen-politik no. 431, 1831 n.16: 2'
         - 'w.ddf-1962 II, no. 144, 390 n.2: 1, 2'
     tags: [polity:prc, polity:jp, name:takasaki-tatsunosuke, name:liao-chengzhi, a:polity:prc]
@@ -6130,16 +6223,21 @@ entries:
     src:
       c: 47f3d2d7
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 511: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 511: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 253–54: 1'
-        - 'w.chen-yi-nianpu 941: ?'
+        - 'w.chen-yi-nianpu 941: 1'
     tags: [polity:prc, polity:kh, polity:in, name:zhou-enlai, a:polity:in, a:polity:prc]
     time_range:
       - 1962-11-09T11:00Z
       - 1962-11-09T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '1'
+        witness: w.chen-yi-nianpu
+        reads: Chen Yi is the speaker, not Zhou Enlai
+        at: '941'
   - id: cal.1962-11-09.china-leadership-3
     when: Nov. 9
     date: '1962-11-09'
@@ -6156,7 +6254,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 251: 2'
-        - 'w.chen-yi-nianpu 942: ?'
+        - 'w.chen-yi-nianpu 942: 1, 2'
     tags: [polity:prc, polity:jp, name:zhou-enlai, name:takasaki-tatsunosuke, a:place:peking]
     time_range:
       - 1962-11-09T11:00Z
@@ -6989,7 +7087,7 @@ entries:
     follows:
       - cal.1962-11-09.japan-8
     part_of: cal.1962-11-09.japan-2
-    c: Asked about the Chinese, Ikeda says Soviet communism has matured in 45 years, while China's, ten years old, is more aggressive and radical; Russian, Yugoslav and "Sino-Albanian" forms can be told apart, yet Peking and Moscow seem to act together abroad. Travellers told him the portraits of Lenin and Stalin and the pro-Soviet banners are gone; the technicians have been leaving for three years, the five consulates are closed and trade is halved.
+    c: Asked about the Chinese, Ikeda says Soviet communism has matured in 45 years, while China's, ten years old, is more aggressive and radical; Russian, Yugoslav and "Sino-Albanian" forms can be distinguished, yet Peking and Moscow seem to act together abroad. Travellers told him the portraits of Lenin and Stalin and the pro-Soviet banners are gone; the technicians have been leaving for three years, the five consulates are closed and trade is halved.
     n: '[[w.ddf-1962]], II, no. 144, 394–95. Made public: [[w.ddf-1962]] (1999). Names: Ikeda, de Gaulle, Stalin. The order: after [[cal.1962-11-09.japan-8]], the printed order alone ([[w.ddf-1962]], II, no. 144, 394–95).'
     tags: [name:ikeda-hayato, name:de-gaulle-charles, name:stalin-joseph, a:polity:prc, a:place:peking, a:place:moscow, a:polity:yu]
     time_range:
@@ -7285,6 +7383,15 @@ entries:
     c: Müller-Roschach hopes South Africa's situation does not sharpen, doubtful that this is possible while apartheid and the Bantustan plans stand. A change of course would surely calm southern Africa.
     n: '[[w.akten-zur-auswartigen-politik]], no. 441, 1886–87. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-09.africa]]. Names: Müller-Roschach. Check: the place.'
     tags: [name:herbert-muller-roschach, polity:de, polity:za, a:polity:za]
+  - id: cal.1962-11-09.latin-america
+    when: Nov. 9
+    date: '1962-11-09'
+    place: washington
+    thread: latin-america
+    also: [cuba, intelligence]
+    c: 'Special National Intelligence Estimate 85-4-62, "Castro''s Subversive Capabilities in Latin America": the region''s instability comes of inequities and history, not of Castro and the Soviets; his subversion has not produced significant results; his influence had waned by the missile crisis and fell further; a U.S. pledge not to invade would leave him freer to subvert, the Soviets likely to help.'
+    n: '[FRUS 1961–63, XII, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v12/d102); [[w.freedman-kennedys-wars]], 228–29 (the causes of instability and the lack of results). Made public: FRUS 1961–63, XII (1996). Names: Castro.'
+    tags: [name:castro-fidel, a:polity:ussr]
   - id: cal.1962-11-10.middle-east-yemen
     when: Nov. 10
     date: '1962-11-10'
@@ -7392,7 +7499,7 @@ entries:
     place: hyde-park-ny
     thread: democratic-party
     c: Hyde Park, N.Y., the funeral of Eleanor Roosevelt, who died Nov. 7. In the church, Truman, Eisenhower and Kennedy, with Henry Wallace, James Farley, Henry Morgenthau and Frances Perkins; Truman, in Schlesinger's words, anguished as never before. Burial in a gentle rain. By Schlesinger's journal.{1} On the flight back to Washington Kennedy and Chief Justice Warren joke about Nixon's political end; Kennedy has acknowledged to Ben Bradlee and others that he would have lost to Rockefeller.{2}
-    n: '[[w.schlesinger-journals]], 180–81; [[w.black-richard-m-nixon]], 443. See [[cal.1962-11-10.economy]]. Names: Roosevelt, Truman, Eisenhower, Kennedy, Schlesinger, Perkins, Warren, Bradlee, Rockefeller, Nixon.'
+    n: '[[w.schlesinger-journals]], 180–81; [[w.black-richard-m-nixon]], 443. To check: [[w.reeves-president-kennedy]], 435 (cited by [[w.black-richard-m-nixon]], 443 n.70). See [[cal.1962-11-10.economy]]. Names: Roosevelt, Truman, Eisenhower, Kennedy, Schlesinger, Perkins, Warren, Bradlee, Rockefeller, Nixon.'
     src:
       c: 886b9155
       rows:
@@ -7559,12 +7666,12 @@ entries:
     thread: broadcasting
     also: [elections-1962]
     c: 'ABC, Howard K. Smith''s half hour, "The Political Obituary of Richard Nixon": Chotiner and Ford for him; Voorhis; Alger Hiss. Hiss: Nixon "less interested in developing the facts objectively than in seeking ways of making a preconceived plan appear plausible." By Nixon''s account, eighty thousand letters and telegrams of protest.{1} Hiss, on the show, says "political motivation played a very real part" in Nixon''s conduct of his case; nearly 80,000 telegrams and letters pour in on the network; Nixon: "What does an attack by one convicted perjurer mean" against the thousands of wires from patriotic Americans; Smith writes to Nixon and gets no reply.{2} Ford regrets the defeat and apparent retirement; Voorhis complains of the 1946 campaign; Hiss says he is bitter at Nixon''s use of him to advance a career at the expense of the truth. Before the program ends the ABC switchboard is jammed with callers protesting a convicted perjurer on television; some eighty thousand letters and telegrams pour in, nearly all critical.{3} Voorhis: Nixon "a ruthless opponent." Smith, twice, a "savage political fighter," who had accused Stevenson and others of things they cannot forgive, and an "un-subtle mind." Four ABC stations refuse the program; tens of thousands of telegrams reach ABC.{4}'
-    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss); [[w.witcover-resurrection-of-richard-nixon]], 39; [[w.ambrose-nixon-1987]], 673–74; [[w.buchanan-greatest-comeback]], 12–13; [[w.aitken-nixon]], ch. 14 at n.104 (the program, Hiss, and the more than 80,000 letters and telegrams of protest). Check: the day: Witcover, 39, has the program "only five days after" the defeat, which is Nov. 12. Check: Buchanan, 13, gives Hiss''s words as "less interested in developing facts than in presenting some kind of preconceived case.". See [[cal.1962-11-07.elections-1962]]. Names: Howard K, Hiss, Ford, Voorhis. Smith, Chotiner, Ford, Nixon.'
+    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss); [[w.witcover-resurrection-of-richard-nixon]], 39; [[w.ambrose-nixon-1987]], 673–74; [[w.buchanan-greatest-comeback]], 12–13; [[w.aitken-nixon]], ch. 14 at n.104 (the program, Hiss, and the more than 80,000 letters and telegrams of protest). Check: the day: Witcover, 39, has the program "only five days after" the defeat, which is Nov. 12. Check: Buchanan, 13, gives Hiss''s words as "less interested in developing facts than in presenting some kind of preconceived case.". To check: [[w.eisenhower-pat-nixon]], 215 (cited by [[w.aitken-nixon]], ch. 14 n.104). See [[cal.1962-11-07.elections-1962]]. Names: Howard K. Smith, Chotiner, Ford, Nixon, Hiss, Voorhis.'
     src:
       c: 254962ab
       rows:
         - 'w.nixon-rn 246: 1'
-        - 'w.white-making-of-the-president-1969 42: ?'
+        - 'w.white-making-of-the-president-1969 42: date, 1'
         - 'w.witcover-resurrection-of-richard-nixon 39: 1, 2'
         - 'w.ambrose-nixon-1987 673–74: 3'
         - 'w.buchanan-greatest-comeback 12–13: 1, 2, 3, 4'
@@ -7611,12 +7718,12 @@ entries:
     place: peking
     thread: china-political-legal
     c: The Juren Tang 居仁堂, Zhongnanhai 中南海, Peking. Peng Zhen 彭真 with Xie Fuzhi 谢富治, Zhang Dingcheng 张鼎丞, Xie Juezai 谢觉哉, Xu Zirong 徐子荣, Zhang Su 张苏 and others on political and legal work and his speech to the national political and legal work conference.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 225. The words: 下午 (IV, 225). Made public: 2012. See [[cal.1962-10-19.china-leadership-4]]. Names: Peng Zhen, Xie Fuzhi, Zhang Dingcheng, Xie Juezai, Xu Zirong.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 225. The words: 下午 (IV, 225). Made public: 2012. See [[cal.1962-10-19.china-leadership-4]]. Names: Peng Zhen, Xie Fuzhi, Zhang Dingcheng, Xie Juezai, Xu Zirong, Zhang Su.'
     src:
       c: c2559e68
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 225: all'
-    tags: [polity:prc, name:peng-zhen, name:xie-fuzhi, vis:only:prc, name:xie-juezai, name:xu-zirong, name:zhang-dingcheng, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, name:xie-fuzhi, vis:only:prc, name:xie-juezai, name:xu-zirong, name:zhang-dingcheng, a:place:peking, name:zhang-su]
     time_range:
       - 1962-11-11T04:00Z
       - 1962-11-11T10:00Z
@@ -7707,6 +7814,14 @@ entries:
     c: Schröder writes on Keller's note on India's credit, "carry on cautiously".
     n: '[[w.akten-zur-auswartigen-politik]], no. 444, 1902 n.21. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Keller. Check: the place.'
     tags: [name:schroder-gerhard, name:dietrich-w-keller, polity:de, polity:in, a:polity:in]
+  - id: cal.1962-11-11.defense
+    when: Nov. 11
+    date: '1962-11-11'
+    thread: defense
+    also: [missile-crisis]
+    c: 'McNamara, at Arlington on Veterans Day: Cuba''s third lesson is restraint: "We must constrain ourselves to employ the least amount of force that is effective."'
+    n: '[[w.freedman-kennedys-wars]], 281. To check: McNamara, remarks at Arlington, Nov. 11, 1962, in Kaufman, *The McNamara Strategy*, 298 (cited by [[w.freedman-kennedys-wars]], 281 n.19). Names: McNamara.'
+    tags: [name:mcnamara-robert-s, ok:fields-place, a:polity:cu]
   - id: cal.1962-11-12.missile-crisis
     when: Nov. 12
     date: '1962-11-12'
@@ -7715,7 +7830,7 @@ entries:
     thread: missile-crisis-settlement
     also: [robert-kennedy]
     c: '8:30 p.m., the Soviet Embassy''s reception for the Bolshoi Ballet.{1} Robert Kennedy, by the President''s instruction, to Dobrynin: if the IL-28s start out at once and are gone in thirty days, the quarantine lifted at once.{2} Dobrynin introduces him to the ballerina Maya Plisetskaya, born, she says, on the same day and year, Nov. 20, 1925; he kisses her and promises a present.{3}'
-    n: '[FRUS 1961–63, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1961-63v11/d173) (editorial note: Bromley Smith''s note of the message; the Soviet Foreign Ministry''s version). [[w.schlesinger-robert-kennedy-and-his]], 526; [[w.fursenko-khrushchevs-cold-war]], 501 (the bombers out within thirty days; the quarantine lifted without the UN''s confirmation); [[w.beschloss-crisis-years]], 554. [[w.fursenko-one-hell-of-a]], 303. Check: Beschloss, 554, puts Robert Kennedy''s visit to the embassy, the ballerina and the offer on Saturday, Nov. 3. To check: Robert Kennedy, memorandum dictated Nov. 14, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 526 n.125). See [[cal.1962-10-16.missile-crisis]]. Names: Robert Kennedy, Kennedy, Dobrynin.'
+    n: '[FRUS 1961–63, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1961-63v11/d173) (editorial note: Bromley Smith''s note of the message; the Soviet Foreign Ministry''s version). [[w.schlesinger-robert-kennedy-and-his]], 526; [[w.fursenko-khrushchevs-cold-war]], 501 (the bombers out within thirty days; the quarantine lifted without the UN''s confirmation); [[w.beschloss-crisis-years]], 554. [[w.fursenko-one-hell-of-a]], 303. Check: Beschloss, 554, puts Robert Kennedy''s visit to the embassy, the ballerina and the offer on Saturday, Nov. 3. To check: Robert Kennedy, memorandum dictated Nov. 14, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 526 n.125). See [[cal.1962-10-16.missile-crisis]]. Names: Robert Kennedy, Kennedy, Dobrynin, Maya Plisetskaya.'
     src:
       c: bf3a2830
       rows:
@@ -7726,7 +7841,7 @@ entries:
         - 'via w.fursenko-one-hell-of-a 303 n.60: 2'
         - 'w.fursenko-khrushchevs-cold-war 501: 2'
         - 'w.beschloss-crisis-years 554: 3'
-    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:dobrynin-anatoly]
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, name:dobrynin-anatoly, name:maya-plisetskaya]
   - id: cal.1962-11-12.missile-crisis-2
     when: Nov. 12
     date: '1962-11-12'
@@ -7890,14 +8005,14 @@ entries:
     thread: berlin-and-vienna
     also: [west-germany]
     c: Carstens, ahead of Adenauer in the United States, gives Tyler a two-page paper on Berlin dated Nov. 11.{1}
-    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 436 n.2 (Central Files 762.00/11–1362). [[w.akten-zur-auswartigen-politik]], no. 430, 1827 n.3 (the English text of Nov. 11). [[w.akten-zur-auswartigen-politik]], no. 447, 1919 and n.13 (Carstens says he handed Tyler the plan some days before). To check: the paper. Names: Carstens, Tyler. Check: where and at what hour it was given.'
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 436 n.2 (Central Files 762.00/11–1362). [[w.akten-zur-auswartigen-politik]], no. 430, 1827 n.3 (the English text of Nov. 11). [[w.akten-zur-auswartigen-politik]], no. 447, 1919 and n.13 (Carstens says he handed Tyler the plan some days before). To check: the paper. Names: Carstens, Tyler, Adenauer. Check: where and at what hour it was given.'
     src:
       c: c7628f27
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d154: 1'
         - 'w.akten-zur-auswartigen-politik no. 430, 1827 n.3: ?'
         - 'w.akten-zur-auswartigen-politik no. 447, 1919 and n.13: 1'
-    tags: [polity:de, name:carstens-karl, name:tyler-william-r, a:polity:us, a:place:berlin]
+    tags: [polity:de, name:carstens-karl, name:tyler-william-r, a:polity:us, a:place:berlin, name:adenauer-konrad]
   - id: cal.1962-11-12.berlin-and-vienna-2
     when: Nov. 12
     date: '1962-11-12'
@@ -8727,14 +8842,14 @@ entries:
     thread: european-community
     also: [west-germany, trade, poland]
     c: The EEC Council meets in Brussels, Nov. 13–14, its 84th session. It extends to Dec. 20 the standstill that bars members from new quota agreements with East bloc countries, puts off the question of continuing farm quotas for them, and takes up association for Turkey and the African states. The German government voices the strongest reservations about the Commission's action program.{1} The quota question goes to the Council of Dec. 3–4. The Council notes that the Federal Republic is opening trade talks with Poland.{2} Lahr states Bonn's position on associated states that recognize East Germany.{3}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1923 n.2. [[w.akten-zur-auswartigen-politik]], no. 490, 2079 n.4 (Allardt''s cable). [[w.akten-zur-auswartigen-politik]], no. 499, 2111–12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Drahterlaß 2269.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1923 n.2. [[w.akten-zur-auswartigen-politik]], no. 490, 2079 n.4 (Allardt''s cable). [[w.akten-zur-auswartigen-politik]], no. 499, 2111–12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Drahterlaß 2269. Names: Lahr.'
     src:
       c: '42165002'
       rows:
         - 'w.akten-zur-auswartigen-politik no. 448, 1923 n.2: 1'
         - 'w.akten-zur-auswartigen-politik no. 490, 2079 n.4: 2'
         - 'w.akten-zur-auswartigen-politik no. 499, 2111–12: 3'
-    tags: [polity:eec, polity:de, a:place:brussels, a:polity:tr, a:polity:de, a:polity:pl, a:place:bonn, a:polity:ddr]
+    tags: [polity:eec, polity:de, a:place:brussels, a:polity:tr, a:polity:de, a:polity:pl, a:place:bonn, a:polity:ddr, name:lahr-rolf]
     aliases: [cal.1962-11-14.european-community]
   - id: cal.1962-11-13.turkey-4
     when: Nov. 13
@@ -8813,6 +8928,18 @@ entries:
     c: 'Chen Yi to a foreign-affairs work conference: only Chairman Mao can develop Marxism-Leninism, which China''s revolution fully proves and the revisionists cannot match; the center of world revolution has moved to China; the world''s struggle with revisionism is to be guided by Mao Zedong Thought as well as Marxism.'
     n: '[[w.danhui-1959-1973]], 74 n.169, 79 n.192. Made public: 2018 ([[w.danhui-1959-1973]]). Names: Chen Yi, Mao Zedong.'
     tags: [name:chen-yi, name:mao-zedong, polity:prc, polity:ussr, ok:polity-tag, a:polity:prc]
+  - id: cal.1962-11-13.cuba
+    when: Nov. 13
+    date: '1962-11-13'
+    thread: cuba
+    c: Bonsal writes Schlesinger, who passes the letter to Kennedy, that he never believed Castro contemplated meaningful relations with the United States, equating his revolution's success with the destruction of American interests in Cuba.{1} For his first nine months he sought to convince Castro of U.S. goodwill; only from November 1959 did he think no understanding possible, still favoring contacts.{2}
+    n: '[[w.leogrande-back-channel-to-cuba]], 40; [[w.leogrande-back-channel-to-cuba]], 6 (Bonsal''s letter); [[w.leogrande-back-channel-to-cuba]], 6. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 40. To check: Bonsal to Schlesinger, Nov. 13, 1962, Bonsal Papers (cited by [[w.leogrande-back-channel-to-cuba]], 40). Names: Bonsal, Schlesinger, Kennedy, Castro.'
+    src:
+      c: 9f902c67
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 40: 1'
+        - 'w.leogrande-back-channel-to-cuba 6: 2'
+    tags: [name:bonsal-philip-w, name:schlesinger-arthur-m-jr, name:kennedy-john-f, name:castro-fidel, a:polity:us, a:polity:cu]
   - id: cal.1962-11-14.opinion
     when: Nov. 14
     date: '1962-11-14'
@@ -9051,13 +9178,13 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[FRUS 1961–63, XV, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v15/d153), 427–33 (the memorandum of conversation; Kennedy, Mrs. Lejins of the State Department, Adenauer, the interpreter Weber; the smallest of circles, 428; the bombers and Khrushchev, 428; Adenauer on resuming talks, 429; "a real criminal", the OECD-like body, Gromyko''s proposals and the offer for "several hundred million DM", 429–33). [[w.akten-zur-auswartigen-politik]], no. 445, 1903–08 (the German record of the talk). The order: after [[cal.1962-11-14.europe-and-the-alliance]], doc. 153, 427 (Adenauer on "today''s reception"; the talk held walking to Kennedy''s office). Names: Kennedy, Adenauer, Khrushchev, Lejins. Check: whether Weber is Heinz Weber, the German interpreter.'
+    n: '[FRUS 1961–63, XV, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v15/d153), 427–33 (the memorandum of conversation; Kennedy, Mrs. Lejins of the State Department, Adenauer, the interpreter Weber; the smallest of circles, 428; the bombers and Khrushchev, 428; Adenauer on resuming talks, 429; "a real criminal", the OECD-like body, Gromyko''s proposals and the offer for "several hundred million DM", 429–33). [[w.akten-zur-auswartigen-politik]], no. 445, 1903–08 (the German record of the talk). The order: after [[cal.1962-11-14.europe-and-the-alliance]], doc. 153, 427 (Adenauer on "today''s reception"; the talk held walking to Kennedy''s office). Names: Kennedy, Adenauer, Khrushchev, Lejins, Gromyko. Check: whether Weber is Heinz Weber, the German interpreter.'
     src:
       c: 31bb88b3
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d153: 3, 4, 5, 2'
         - 'w.akten-zur-auswartigen-politik no. 445, 1903–08: 4'
-    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:khrushchev-nikita-s, name:lejins-nora-m, a:place:washington, a:polity:cu, a:place:berlin, a:polity:prc, a:polity:br, a:polity:ddr]
+    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:khrushchev-nikita-s, name:lejins-nora-m, a:place:washington, a:polity:cu, a:place:berlin, a:polity:prc, a:polity:br, a:polity:ddr, name:gromyko-andrei]
     time_zone: America/New_York
   - id: cal.1962-11-14.europe-and-the-alliance-3
     when: Nov. 14
@@ -9080,20 +9207,26 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [west-germany, east-germany]
-    c: 'Washington, the White House, 4:30 p.m.{3} The second plenary, Rusk and Schröder present.{4} Kennedy, after talking with Taylor, tells Adenauer of the Davy Crocketts; asks that the Strauss–Gilpatric orders, $250 million a year, be kept, and promises a one-page memorandum. No Western initiative on Berlin until Cuba is settled. Carstens sets out an eight-point German proposal: a ten-year standstill on Berlin and Germany; an international access authority; two mixed German commissions; a NATO–Warsaw Pact declaration against force; then a plebiscite, two Germanies recognized if the East votes no; meanwhile a four-power committee of deputy foreign ministers. Kennedy: it gives the Soviets little; Western troops in Berlin are the key.{5} Rusk suggests taking the eight points to the four-power Ambassadorial Group. A ten-year cooling-off is not revolutionary, since the Soviets spoke of four or five years, and might lead to a Deputy Foreign Ministers meeting as with Austria. Kennedy: keep it from the press, bring in allies only at the details, no "new plan", and do not put it forward until the Soviets depart from their October proposals. Carstens says Alphand asked to see him next day; Adenauer: tell him nothing is discussed until Cuba is solved, and Carstens adds, until the presence of Western troops in West Berlin is clarified. Kennedy: consult France and Britain first. Adenauer suggests breaking up the meeting to avoid press suspicion; Kennedy sums up that the visit must not seem to have produced a Berlin initiative. Adenauer proposes one sentence on Berlin and Germany for the communiqué. Schröder asks about a new German memorandum on a peace treaty; Adenauer and Kennedy decline. Rusk: Moscow and Ulbricht were quiet on Berlin throughout Cuba. Rusk warns the Germans against formal recognition of two Germanys, "a major trump to be played at the very end". Kennedy closes: the Soviets tried to add topics to the Kuznetsov–McCloy talks and were refused.{2}'
+    c: 'Washington, the White House, 4:30 p.m.{3} The second plenary, Rusk and Schröder present.{4} Kennedy, after talking with Taylor, tells Adenauer of the Davy Crocketts;{9} asks that the Strauss–Gilpatric orders, $250 million a year, be kept, and promises a one-page memorandum.{10} No Western initiative on Berlin until Cuba is settled.{11} Carstens sets out an eight-point German proposal: a ten-year standstill on Berlin and Germany;{7} an international access authority; two mixed German commissions; a NATO–Warsaw Pact declaration against force; then a plebiscite, two Germanies recognized if the East votes no; meanwhile a four-power committee of deputy foreign ministers. Kennedy: it gives the Soviets little; Western troops in Berlin are the key.{8} Rusk suggests taking the eight points to the four-power Ambassadorial Group. A ten-year cooling-off is not revolutionary, since the Soviets spoke of four or five years, and might lead to a Deputy Foreign Ministers meeting as with Austria. Kennedy: keep it from the press, bring in allies only at the details, no "new plan", and do not put it forward until the Soviets depart from their October proposals. Carstens says Alphand asked to see him next day; Adenauer: tell him nothing is discussed until Cuba is solved, and Carstens adds, until the presence of Western troops in West Berlin is clarified. Kennedy: consult France and Britain first. Adenauer suggests breaking up the meeting to avoid press suspicion; Kennedy sums up that the visit must not seem to have produced a Berlin initiative. Adenauer proposes one sentence on Berlin and Germany for the communiqué. Schröder asks about a new German memorandum on a peace treaty; Adenauer and Kennedy decline. Rusk: Moscow and Ulbricht were quiet on Berlin throughout Cuba. Rusk warns the Germans against formal recognition of two Germanys, "a major trump to be played at the very end". Kennedy closes: the Soviets tried to add topics to the Kuznetsov–McCloy talks and were refused.{2}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 433–43 (the memorandum of conversation; Kennedy, Rusk, Tyler and Mrs. Lejins; Adenauer, Schröder, Carstens and Weber; the Davy Crocketts, 434; overseas defense about $3 billion a year and the Strauss–Gilpatric orders, 435–36; no initiative until Cuba, 436; the eight points, 436–37; Kennedy on them, 438; Schröder on Khrushchev''s "temporarily" and the UN flag, 439; Rusk on the eight points, the Ambassadorial Group and the Kuznetsov–McCloy talks, 441–43). [[w.akten-zur-auswartigen-politik]], no. 430, 1827 n.3 (Carstens explains the plan orally). [[w.akten-zur-auswartigen-politik]], no. 447, 1917–22 (Carstens''s record of the talk). [[w.akten-zur-auswartigen-politik]], no. 451, 1938 and n.3 (the orders to be kept; the memorandum). Names: Kennedy, Adenauer, Rusk, Schröder, Taylor, Carstens.'
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '6'
+      '10': '6'
+      '11': '6'
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 433–43 (the memorandum of conversation; Kennedy, Rusk, Tyler and Mrs. Lejins; Adenauer, Schröder, Carstens and Weber; the Davy Crocketts, 434; overseas defense about $3 billion a year and the Strauss–Gilpatric orders, 435–36; no initiative until Cuba, 436; the eight points, 436–37; Kennedy on them, 438; Schröder on Khrushchev''s "temporarily" and the UN flag, 439; Rusk on the eight points, the Ambassadorial Group and the Kuznetsov–McCloy talks, 441–43). [[w.akten-zur-auswartigen-politik]], no. 430, 1827 n.3 (Carstens explains the plan orally). [[w.akten-zur-auswartigen-politik]], no. 447, 1917–22 (Carstens''s record of the talk). [[w.akten-zur-auswartigen-politik]], no. 451, 1938 and n.3 (the orders to be kept; the memorandum). Names: Kennedy, Adenauer, Rusk, Schröder, Taylor, Carstens, Alphand, Ulbricht.'
     src:
       c: edc002ae
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d154: 3, 4, 5, 2'
-        - 'w.akten-zur-auswartigen-politik no. 430, 1827 n.3: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d154: 3, 4, 9, 10, 11, 7, 8, 2'
         - 'w.akten-zur-auswartigen-politik no. 447, 1917–22: 4'
-        - 'w.akten-zur-auswartigen-politik no. 451, 1938 and n.3: ?'
-    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:rusk-dean, name:schroder-gerhard, name:taylor-maxwell, name:carstens-karl, a:place:washington, a:place:berlin, a:polity:cu, a:polity:de, a:polity:at, a:place:west-berlin, a:polity:fr, a:polity:uk, a:place:moscow]
+        - 'w.akten-zur-auswartigen-politik no. 430, 1827 n.3: 7'
+        - 'w.akten-zur-auswartigen-politik no. 451, 1938 and n.3: 10'
+    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:rusk-dean, name:schroder-gerhard, name:taylor-maxwell, name:carstens-karl, a:place:washington, a:place:berlin, a:polity:cu, a:polity:de, a:polity:at, a:place:west-berlin, a:polity:fr, a:polity:uk, a:place:moscow, name:alphand-herve, name:ulbricht-walter]
     time_zone: America/New_York
   - id: cal.1962-11-14.berlin-and-vienna
     when: Nov. 14
@@ -9722,15 +9855,19 @@ entries:
     date: '1962-11-15'
     thread: georgia-albany
     also: [civil-rights-the-executive, press]
-    c: 'The Southern Regional Council''s study of Albany, for the movement''s first anniversary. Sitton in the *New York Times*, on the front page: "President Chided Over Albany, Ga.: Fails to Guard Negro Rights." The government "has hovered about Albany from the beginning. Incredibly, in this whole time, it has not acted"; it "will not move in racial controversies unless there is uncontrolled violence."{1} It finds Negroes distrust the FBI''s local agents and, of dozens of affidavits on official violations, no action in eight months; the Bureau is best at ordinary crimes, "and perhaps it should stick to that."{2}'
-    n: '[[w.branch-parting-the-waters]], 680–81, 683; [[w.sen-church-final-report-book-iii]], 90; [[w.sen-church-final-report-book-iii]], 89. Check: the Church Committee''s report (bk. III, 90) dates the study "November 1962" in its text and Nov. 14 in its footnote. To check: Sitton, [*New York Times*, Nov. 15, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/15/issue.html) (cited by [[w.branch-parting-the-waters]], 680 n.5); interviews: Leslie Dunbar, May 12, 1986 (cited by [[w.branch-parting-the-waters]], 683 n.1). See [[cal.1962-08-10.albany]]. Names: Kennedy, Sitton.'
+    c: 'The Southern Regional Council''s study of Albany, for the movement''s first anniversary. Sitton in the *New York Times*, on the front page: "President Chided Over Albany, Ga.: Fails to Guard Negro Rights." The government "has hovered about Albany from the beginning. Incredibly, in this whole time, it has not acted"; it "will not move in racial controversies unless there is uncontrolled violence."{1} It finds Negroes distrust the FBI''s local agents and, of dozens of affidavits on official violations, no action in eight months;{3} the Bureau is best at ordinary crimes, "and perhaps it should stick to that."{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.branch-parting-the-waters]], 680–81, 683; [[w.sen-church-final-report-book-iii]], 90; [[w.sen-church-final-report-book-iii]], 89; [[w.garrow-fbi-and-martin-luther]], 54–55. Check: the Church Committee''s report (bk. III, 90) dates the study "November 1962" in its text and Nov. 14 in its footnote. To check: Sitton, [*New York Times*, Nov. 15, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/15/issue.html) (cited by [[w.branch-parting-the-waters]], 680 n.5); interviews: Leslie Dunbar, May 12, 1986 (cited by [[w.branch-parting-the-waters]], 683 n.1). See [[cal.1962-08-10.albany]]. Names: Kennedy, Sitton.'
     src:
       c: 6d510c5a
       rows:
         - 'w.branch-parting-the-waters 680–81, 683: 1'
         - 'via w.branch-parting-the-waters 680 n.5: 1'
-        - 'w.sen-church-final-report-book-iii 90: 2'
-        - 'w.sen-church-final-report-book-iii 89: 1, 2'
+        - 'w.sen-church-final-report-book-iii 90: 3, 4'
+        - 'w.sen-church-final-report-book-iii 89: 1, 3, 4'
+        - 'w.garrow-fbi-and-martin-luther 54–55: 3'
     tags: [name:kennedy-john-f, state:ga, city:albany-ga, name:sitton-claude, a:place:albany-ga]
   - id: cal.1962-11-15.missile-crisis-2
     when: Nov. 15
@@ -9831,7 +9968,7 @@ entries:
     src:
       c: cfb4059e
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 512: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 512: 1, 2, 3, 4, 5'
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 254: 1, 2, 4'
     tags: [polity:prc, name:zhou-enlai, a:polity:in, a:polity:prc]
@@ -10077,7 +10214,7 @@ entries:
     follows:
       - cal.1962-11-15.europe-and-the-alliance-3
     c: 'Kennedy to Adenauer, memorandum, handed to him at their talk: gravely disturbed that the German defense budgets for 1962 and 1963 will not finance the NATO force goals or the payments under the Strauss–Gilpatric agreement. The United States spends about $700 million a year of balance of payments in Germany. He asks a supplemental two billion marks in the 1962 budget and a comparable sum in 1963.{1} He holds that defending Berlin needs NATO forces at high readiness, above all those in Germany: there is no speaking with firmness without acting with it.{2}'
-    n: '[FRUS 1961–63, XV, doc. 156](https://history.state.gov/historicaldocuments/frus1961-63v15/d156), 444–45; [FRUS 1961–63, XIII, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v13/d52), 127–28 (the handing over). [[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP 3a and n.9 (the Cabinet hears Kennedy''s two memoranda). [[w.akten-zur-auswartigen-politik]], no. 451, 1938 n.5. See [[cal.1962-11-14.europe-and-the-alliance-4]]. The order: after [[cal.1962-11-15.europe-and-the-alliance-3]], doc. 52, 127–28 (Kennedy "handed the Chancellor the memorandum on the Strauss–Gilpatric arrangement which he had promised him earlier", toward the end of the talk). Names: Kennedy, Adenauer. Check: that the memorandum handed over is the one of doc. 156.'
+    n: '[FRUS 1961–63, XV, doc. 156](https://history.state.gov/historicaldocuments/frus1961-63v15/d156), 444–45; [FRUS 1961–63, XIII, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v13/d52), 127–28 (the handing over). [[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP 3a and n.9 (the Cabinet hears Kennedy''s two memoranda). [[w.akten-zur-auswartigen-politik]], no. 451, 1938 n.5. See [[cal.1962-11-14.europe-and-the-alliance-4]]. The order: after [[cal.1962-11-15.europe-and-the-alliance-3]], doc. 52, 127–28 (Kennedy "handed the Chancellor the memorandum on the Strauss–Gilpatric arrangement which he had promised him earlier", toward the end of the talk). Names: Kennedy, Adenauer, Gilpatric. Check: that the memorandum handed over is the one of doc. 156.'
     src:
       c: a4f3bbe6
       rows:
@@ -10085,7 +10222,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d52: 1'
         - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf: 1'
         - 'w.akten-zur-auswartigen-politik no. 451, 1938 n.5: 2'
-    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, a:polity:us, a:polity:de, a:place:berlin]
+    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, a:polity:us, a:polity:de, a:place:berlin, name:gilpatric-roswell-l]
   - id: cal.1962-11-15.europe-and-the-alliance-5
     when: Nov. 15
     date: '1962-11-15'
@@ -10133,6 +10270,7 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 673–74: all'
         - 'via w.ambrose-nixon-1987 674 n.75: B'
+        - 'via x.1962-11-15.dewey-to-nixon: A'
     tags: [name:dewey-thomas-e, name:nixon-richard-m, name:smith-howard-k, ok:fields-place]
   - id: cal.1962-11-15.yugoslavia
     when: Nov. 15
@@ -10567,6 +10705,15 @@ entries:
     c: Voigt of the Foreign Office notes for Section 200 that the telegram should go to Ankara, and with it what the Turkish chargé d''affaires in Bonn has said of a changed Turkish attitude.
     n: '[[w.akten-zur-auswartigen-politik]], no. 448, 1923 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Voigt. Check: the day and what changed.'
     tags: [name:heinz-voigt, polity:de, polity:tr, a:place:ankara, a:place:bonn]
+  - id: cal.1962-11-15.defense
+    when: Nov. 15
+    date: '1962-11-15'
+    place: washington
+    thread: defense
+    also: [missile-crisis]
+    c: 'A longer paper goes to Ball: the blockade gave Moscow an impossible local military problem and uncertainty about escalation; the risk of nuclear war, which influenced Soviet conduct, was exaggerated in American public statements.'
+    n: '[[w.freedman-kennedys-wars]], 281. To check: Rostow to Ball, Some Lessons from Cuba, Nov. 15, 1962, National Security Archive, Cuba, 02296 (cited by [[w.freedman-kennedys-wars]], 281 n.16). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Rostow, Ball.'
+    tags: [name:rostow-walt-w, name:ball-george-w, a:place:moscow]
   - id: cal.1962-11-16.economy
     when: Nov. 16
     date: '1962-11-16'
@@ -10682,8 +10829,7 @@ entries:
       c: 4dfbf60e
       rows:
         - 'w.poole-joint-chiefs-of-staff 267: 1, 2'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.jian-zhou-enlai 482: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 311: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.83a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.83b: 1'
@@ -10691,7 +10837,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.84a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.84b: 1'
         - 'w.yang-shangkun-riji II, 226: 1'
-        - 'w.westad-introduction 28: ?'
+        - 'w.jian-zhou-enlai 482: 1'
+        - 'w.westad-introduction 28: 1'
     tags: [a:place:assam, a:polity:prc]
     variants:
       - unit: '1'
@@ -10838,6 +10985,7 @@ entries:
         - 'w.buchanan-greatest-comeback 1, 14: 1'
         - 'w.witcover-resurrection-of-richard-nixon 25: 1'
         - 'w.aitken-nixon ch. 14 at n.105: 2'
+        - 'via x.1962-11-16.time: 1'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j]
     aliases: [cal.1962-11.press-and-broadcasting-2]
   - id: cal.1962-11-16.missile-crisis-settlement-2
@@ -10925,8 +11073,17 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [missile-crisis]
-    c: 'Paris. Ball to the NATO Parliamentarians'' Conference on what follows from Cuba: strengthen the alliance''s conventional defense, whose weight the crisis showed; NATO a main element of the Atlantic partnership.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 455, 1958 and n.6. To check: Department of State Bulletin, vol. 47 (1962), 831–35; Europa-Archiv 1962, D 604–11 (the texts, cited there). Names: Ball.'
+    c: 'Paris.{2} Ball to the NATO Parliamentarians'' Conference on what follows from Cuba: strengthen the alliance''s conventional defense, whose weight the crisis showed;{3} NATO a main element of the Atlantic partnership.{4} He offers the "wisdom—indeed the necessity—of the measured response": a quarantine gave time to consult and seek a political solution.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 455, 1958 and n.6. [[w.freedman-kennedys-wars]], 281 (the measured response); [[w.freedman-kennedys-wars]], 281. To check: Department of State Bulletin, vol. 47 (1962), 831–35; Europa-Archiv 1962, D 604–11 (the texts, cited there). Names: Ball.'
+    src:
+      c: d9063970
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 455, 1958 and n.6: 2, 3, 4'
+        - 'w.freedman-kennedys-wars 281: 3, 5'
     tags: [polity:us, name:ball-george-w, a:place:paris, a:polity:cu]
   - id: cal.1962-11-16.africa-algeria-morocco
     when: Nov. 16
@@ -11091,7 +11248,7 @@ entries:
     place: washington
     thread: vietnam
     c: 'Taylor to McNamara, CM-117-62, "Viet Cong Attacks on Strategic Hamlets": the hamlets spread "with little planning and less coordination," a national plan only in August; 10,971 designated, 3,353 reported completed, perhaps 600 meeting the requirements.{1} The program''s strength "still more in prospect than in reality."{2}'
-    n: 'Memorandum from the Chairman of the Joint Chiefs of Staff (Taylor) to the Secretary of Defense (McNamara), [FRUS 1961–63, II: Vietnam, 1962, doc. 319](https://history.state.gov/historicaldocuments/frus1961-63v02/d319) (Nov. 17, 1962). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 279 (the figures). See [[cal.1962-06-27.vietnam]]. Names: Taylor, McNamara.'
+    n: '[FRUS 1961–63, II: Vietnam, 1962, doc. 319](https://history.state.gov/historicaldocuments/frus1961-63v02/d319). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 279 (the figures). See [[cal.1962-06-27.vietnam]]. Names: Taylor, McNamara.'
     src:
       c: 81775c1b
       rows:
@@ -11122,15 +11279,14 @@ entries:
     date: '1962-11-17'
     thread: china-bomb
     c: The special committee on the atomic industry formally established, Zhou Enlai at its head.{1} Fifteen members, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 among them, to lead the making of the atomic bomb and the missile.{2}
-    n: '[[w.jian-zhou-enlai]], 516 (it meets three times before the month is out); [[w.zhou-enlai-nianpu-1949]], II, 512 (Nov. 17, 1962: Zhou Enlai presides at the first meeting of the Central Special Committee, set up under the Central Committee''s direct leadership with Zhou chairman and fifteen members; to Oct. 16, 1964 he held nine meetings of it and several small ones and settled over a hundred major problems of production, research and construction); [[w.qian-xiangli-lishi-de-bianju]], 357–58 (the fifteen-man ''two bombs'' commission under Zhou: seven vice-premiers and seven ministers; formed Nov. 1962); [[w.qian-xiangli-lishi-de-bianju]], 485 (the book gives the month only); [[w.qian-xiangli-lishi-de-bianju]], 358 (fifteen members: Zhou Enlai director; the vice-premiers He Long, Li Fuchun, Li Xiannian, Nie Rongzhen, Bo Yibo, Lu Dingyi and Luo Ruiqing; the ministers Zhao Erlu, Zhang Aiping, Wang Heshou, Liu Jie, Sun Zhiyuan, Duan Junyi and Gao Yangwen; nuclear research and manufacture advancing). Made public: [[w.zhou-enlai-nianpu-1949]], II, 512 (1997; marking not seen). To check: [[w.zhonggong-zhongyang-wenjian-xuanji]], XLI, 426–27 (cited by [[w.jian-zhou-enlai]], 516 n.101). See [[cal.1962-11-03.china-2]]. Names: Zhou Enlai, Nie Rongzhen, Luo Ruiqing.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 512 (Nov. 17, 1962: Zhou Enlai presides at the first meeting of the Central Special Committee, set up under the Central Committee''s direct leadership with Zhou chairman and fifteen members; to Oct. 16, 1964 he held nine meetings of it and several small ones and settled over a hundred major problems of production, research and construction); [[w.qian-xiangli-lishi-de-bianju]], 357–58 (the fifteen-man ''two bombs'' commission under Zhou: seven vice-premiers and seven ministers; formed Nov. 1962); [[w.qian-xiangli-lishi-de-bianju]], 485 (the book gives the month only); [[w.qian-xiangli-lishi-de-bianju]], 358 (fifteen members: Zhou Enlai director; the vice-premiers He Long, Li Fuchun, Li Xiannian, Nie Rongzhen, Bo Yibo, Lu Dingyi and Luo Ruiqing; the ministers Zhao Erlu, Zhang Aiping, Wang Heshou, Liu Jie, Sun Zhiyuan, Duan Junyi and Gao Yangwen; nuclear research and manufacture advancing). Made public: [[w.zhou-enlai-nianpu-1949]], II, 512 (1997; marking not seen). To check: [[w.zhonggong-zhongyang-wenjian-xuanji]], XLI, 426–27 (cited by [[w.jian-zhou-enlai]], 516 n.101). See [[cal.1962-11-03.china-2]]. Names: Zhou Enlai, Nie Rongzhen, Luo Ruiqing.'
     src:
       c: bbb9933f
       rows:
-        - 'w.jian-zhou-enlai 516: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 512: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 357–58: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 512: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 357–58: 1'
         - 'w.qian-xiangli-lishi-de-bianju 485: 2'
-        - 'w.qian-xiangli-lishi-de-bianju 358: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 358: 1'
     tags: [name:zhou-enlai, polity:prc, name:nie-rongzhen, name:luo-ruiqing]
   - id: cal.1962-11-17.vietnam-hanoi
     when: Nov. 17
@@ -11420,6 +11576,13 @@ entries:
     c: Sallal tells Steffen at Sanaa that Saudi and Jordanian intervention for the old regime forced war in the north and east instead of reconstruction, and that Yemen cannot afford frontier conflicts. Steffen, reporting on Nov. 20, calls the European press's talk of a peninsula government a distortion and concludes that Sallal does not mean to retake Saudi land now.
     n: '[[w.akten-zur-auswartigen-politik]], no. 454, 1956–57 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Sallal, Steffen.'
     tags: [name:sallal-abdullah-al, name:willi-georg-steffen, polity:ye, polity:de, a:place:sanaa, a:polity:ye, a:polity:sa, a:polity:jo]
+  - id: cal.1962-11-17.missile-crisis-settlement-2
+    when: Nov. 17
+    date: '1962-11-17'
+    thread: missile-crisis-settlement
+    c: 'State''s intelligence bureau advises against tying up the crisis''s loose ends in one written document: by not being explicit, "the US would preserve its freedom for future action to force the downfall of Castro."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 186. To check: Hilsman, "Advantages of Stalemate," Nov. 17, 1962 (cited by [[w.schoultz-that-infernal-little-cuban]], 187 n.55). Names: Castro.'
+    tags: [name:castro-fidel]
   - id: cal.1962-11-18.missile-crisis
     when: Nov. 18
     date: '1962-11-18'
@@ -11481,7 +11644,7 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.branch-parting-the-waters]], 681; [[w.report-of-the-department]], 125; [[w.hsca-final-report]], 433–34; [[w.sen-church-final-report-book-iii]], 90. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1); FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 125); FBI file HQ 157-6-2 (printed "AQ 157-6-2-965") (cited by [[w.report-of-the-department]], 125). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
+    n: '[[w.branch-parting-the-waters]], 681; [[w.report-of-the-department]], 125; [[w.hsca-final-report]], 433–34; [[w.sen-church-final-report-book-iii]], 90; [[w.garrow-fbi-and-martin-luther]], 54–55. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1); FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 125); FBI file HQ 157-6-2 (printed "AQ 157-6-2-965") (cited by [[w.report-of-the-department]], 125). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
     src:
       c: 07b854ce
       rows:
@@ -11490,6 +11653,7 @@ entries:
         - 'w.report-of-the-department 125: 3, 5'
         - 'w.hsca-final-report 433–34: 2, 3, 4, 5'
         - 'w.sen-church-final-report-book-iii 90: 6'
+        - 'w.garrow-fbi-and-martin-luther 54–55: 2, 3, 4, 5, 6'
     tags: [name:king-martin-luther-jr, city:nyc, a:place:new-york-city, a:place:albany-ga]
   - id: cal.1962-11-18.china-leadership
     when: Nov. 18
@@ -11529,14 +11693,17 @@ entries:
     date: '1962-11-18'
     thread: india
     also: [china]
-    c: India's Prime Minister Nehru 尼赫鲁 says in a speech that India hopes to settle the border conflict with China by peaceful talks.{1} The speech is for National Defense Volunteers' Day 国防义勇军日; by the *Cankao ziliao*'s quotation, India has tried hard to settle the China-India question by peaceful methods and friendly talks.{2}
+    c: India's Prime Minister Nehru 尼赫鲁 says in a speech that India hopes to settle the border conflict with China by peaceful talks.{1} The speech is for National Defense Volunteers' Day 国防义勇军日;{3} by the *Cankao ziliao*'s quotation, India has tried hard to settle the China-India question by peaceful methods and friendly talks.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 18: the speeches of India''s Prime Minister and President, each for a peaceful settlement, as Mao reads them in *Cankao ziliao* 参考资料 the next day; the book gives neither occasion, place nor words). [[w.jianguo-yilai-mao-zedong]], XVI, 435 and 436 n.2 (the occasion and the quoted words are the report Mao read the next day, in no. 5406; not the place or hour); [[w.jianguo-yilai-mao-zedong]], XVI, 436 nn.1–2 (the Prime Minister: Nehru 尼赫鲁, "then Prime Minister of India", n.1; his speech on National Defense Volunteers'' Day, as the *Cankao ziliao* quotes it, n.2). Names: Nehru.'
     src:
       c: 5dd3b8fb
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.jianguo-yilai-mao-zedong XVI, 435 and 436 n.2: 2'
-        - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1'
+        - 'w.jianguo-yilai-mao-zedong XVI, 435 and 436 n.2: 3, 4'
+        - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: 3'
     tags: [polity:in, polity:prc, name:nehru-jawaharlal, ok:fields-time, ok:fields-place, a:polity:in, a:polity:prc]
   - id: cal.1962-11-18.south-asia-2
     when: Nov. 18
@@ -11548,7 +11715,7 @@ entries:
     src:
       c: bfb22f58
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1'
         - 'w.jianguo-yilai-mao-zedong XVI, 436 n.2: 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 435 and 436 n.2: 1'
     tags: [polity:in, polity:prc, name:radhakrishnan-sarvepalli, ok:fields-time, ok:fields-place, a:polity:in, a:polity:prc]
@@ -11567,13 +11734,18 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xviii, 46–47: 4, 5'
         - 'w.gaulle-discours-et-messages-vol 46–47: 2'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.12: 3'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 421: ?'
         - 'w.gaulle-discours-et-messages-vol 165 n.1: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 396, 1707 n.15: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 431, 1830 n.15: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 447, 1918 n.6: 4'
         - 'w.ddf-1962 II, no. 192, 504 n.3 and 511 n.1: 4, 5, 2, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 421: 5'
     tags: [a:polity:fr]
+    variants:
+      - unit: '5'
+        witness: w.gaulle-lettres-notes-et-carnets-1986
+        reads: 229 of 465 seats for the Gaullists, not 233
+        at: '421'
   - id: cal.1962-11-18.britain
     when: Nov. 18
     date: '1962-11-18'
@@ -11692,28 +11864,41 @@ entries:
     c: Asked by Nabih off the record, Gnodtke suggests that the Western powers may doubt the republic's full control, or hold back over Sallal's proclamation of a Republic of the Arabian Peninsula claiming Saudi land. Nabih says such statements are propaganda by both sides, not to be taken too seriously.
     n: '[[w.akten-zur-auswartigen-politik]], no. 454, 1956–57. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-18.middle-east]]. Names: Gnodtke, Nabih Abdel Hamid, Sallal.'
     tags: [name:gunter-gnodtke, polity:de, polity:uar, name:el-sayed-nabih-abdel-hamid, name:sallal-abdullah-al, a:polity:sa]
+  - id: cal.1962-11-18.king-2
+    when: Nov. 18
+    date: '1962-11-18'
+    place: new-york-city
+    thread: king
+    also: [civil-rights-the-executive, press]
+    part_of: cal.1962-11-18.king
+    c: 'King also recommends that the FBI assign non-Southerners to its Deep South offices: "If an FBI man agrees with segregation, he can''t honestly and objectively investigate."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 55. Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr]
   - id: cal.1962-11-19.india-and-china
     when: Nov. 19–21
     date: '1962-11-19'
     thread: india
     also: [china]
-    c: 'Nehru asks for American air squadrons.{1} Arms already flying; Harriman''s mission to New Delhi.{2} Nov. 21: China''s cease-fire and withdrawal.{3}'
+    c: 'Nehru asks for American air squadrons.{1} Arms already flying;{4} Harriman''s mission to New Delhi.{5} Nov. 21: China''s cease-fire and withdrawal.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: 'FRUS 1961–63, XIX, docs. [203](https://history.state.gov/historicaldocuments/frus1961-63v19/d203), [205](https://history.state.gov/historicaldocuments/frus1961-63v19/d205). News Conference, [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890) (Nov. 20, 1962). [[w.sorensen-kennedy]], 663; [[w.poole-joint-chiefs-of-staff]], 267–68 (Kennedy announces Harriman''s mission, Nov. 20; the Chinese announce at midnight Nov. 20–21 a cease-fire 24 hours later and a withdrawal from Dec. 1); [[w.mao-zedong-zhuan]], V, ch. 71, and n.4 (the government''s statement, 0:00, Nov. 21: a cease-fire along the whole line from 0:00, Nov. 22; from Dec. 1 a withdrawal twenty kilometers behind the line of actual control of Nov. 7, 1959; checkpoints with civil police on China''s side; the right of self-defense kept). [[w.jian-zhou-enlai]], 482 (announced Nov. 21: the fighting to stop from 12:00 a.m., Nov. 22; from Dec. 1 a withdrawal twenty kilometers behind the line of Nov. 7, 1959); [[w.macfarquhar-origins-of-the-cultural]], III, 311 (Nehru appeals privately to Kennedy for American warplanes; a US carrier force steams towards the Bay of Bengal and a squadron of transport planes arrives). Made public: [[w.sorensen-kennedy]], 663 (1965), for Nehru''s appeal; Harriman''s mission and the cease-fire were announced Nov. 20–21. To check: [[w.galbraith-ambassadors-journal]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.renmin-ribao]], Nov. 22, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.4); [[w.palit-war-in-high-himalaya]], 304–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.85a); [[w.maxwell-indias-china-war]], 442–53 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.86a). See [[cal.1961-12-18.india-and-china]]. Names: Nehru, Harriman, Galbraith. Check: whether Sorensen, 663, names the request for air squadrons.'
     src:
       c: 026a4da5
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d203: 1, 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1, 2, 3'
-        - 'w.sorensen-kennedy 663: 2'
-        - 'w.poole-joint-chiefs-of-staff 267–68: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d203: 1, 4, 5, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1, 4, 5, 3'
+        - 'w.sorensen-kennedy 663: 4, 5'
         - 'w.mao-zedong-zhuan V, ch. 71, and n.4: 3'
         - 'w.jian-zhou-enlai 482: 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 311: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.85a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.85b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86c: ?'
+        - 'w.poole-joint-chiefs-of-staff 267–68: 5, 3'
+        - 'w.macfarquhar-origins-of-the-cultural III, 311: 1'
     tags: [name:harriman-w-averell, name:nehru-jawaharlal, name:galbraith-john-kenneth, a:place:new-delhi, a:polity:prc]
     short: Nehru's request, Harriman's mission, China's cease-fire
   - id: cal.1962-11-19.oil
@@ -11757,16 +11942,20 @@ entries:
     date: '1962-11-19'
     thread: missile-crisis-settlement
     also: [robert-kennedy]
-    c: 'Afternoon.{1} Robert Kennedy to Bolshakov: unless the IL-28s go, low-level reconnaissance of Cuba resumes; the President wants an answer before his press conference the next day.{2} He says low-level flights have ceased but will resume, and asks who could tell how a confrontation would escalate if Castro downed a plane.{3}'
-    n: '[FRUS 1961–63, XI, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v11/d194) (editorial note, from Schlesinger). [[w.schlesinger-robert-kennedy-and-his]], 526; [[w.beschloss-crisis-years]], 559. [[w.fursenko-one-hell-of-a]], 307. To check: Robert Kennedy, memorandum dictated Nov. 30, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 526 n.128). See [[cal.1962-10-16.missile-crisis]]. Names: Robert Kennedy, Bolshakov, Kennedy. Check: Fursenko and Naftali have Robert Kennedy put it to Bolshakov at the ballet the evening of Nov. 18, after asking Dobrynin at breakfast (307).'
+    c: 'Afternoon.{1} Robert Kennedy to Bolshakov: unless the IL-28s go, low-level reconnaissance of Cuba resumes;{4} the President wants an answer before his press conference the next day.{5} He says low-level flights have ceased but will resume, and asks who could tell how a confrontation would escalate if Castro downed a plane.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: '[FRUS 1961–63, XI, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v11/d194) (editorial note, from Schlesinger). [[w.schlesinger-robert-kennedy-and-his]], 526; [[w.beschloss-crisis-years]], 559; [[w.freedman-kennedys-wars]], 220. [[w.fursenko-one-hell-of-a]], 307. To check: Robert Kennedy, memorandum dictated Nov. 30, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 526 n.128). See [[cal.1962-10-16.missile-crisis]]. Names: Robert Kennedy, Bolshakov, Kennedy. Check: Fursenko and Naftali have Robert Kennedy put it to Bolshakov at the ballet the evening of Nov. 18, after asking Dobrynin at breakfast (307).'
     src:
       c: d30e4d3c
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d194: 1, 2'
-        - 'w.schlesinger-robert-kennedy-and-his 526: 1, 2'
-        - 'via w.schlesinger-robert-kennedy-and-his 526 n.128: 1, 2'
-        - 'w.fursenko-one-hell-of-a 307: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d194: 1, 4, 5'
+        - 'w.schlesinger-robert-kennedy-and-his 526: 1, 4, 5'
+        - 'via w.schlesinger-robert-kennedy-and-his 526 n.128: 1, 4, 5'
+        - 'w.fursenko-one-hell-of-a 307: 4, 5'
         - 'w.beschloss-crisis-years 559: 3'
+        - 'w.freedman-kennedys-wars 220: 4'
     tags: [name:kennedy-robert-f, name:bolshakov-georgi, name:kennedy-john-f, a:polity:cu]
     time_range:
       - 1962-11-19T17:00Z
@@ -11870,14 +12059,14 @@ entries:
     src:
       c: 3448ec4a
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.jian-zhou-enlai 482: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 435–36: 1, 2, 3'
         - 'via w.jianguo-yilai-mao-zedong XVI, 436 n.1: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71 n.3: 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.71 n.3: 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: 4'
         - 'w.jianguo-yilai-mao-zedong XVI, 435, 436 n.3: 5'
+        - 'w.jian-zhou-enlai 482: 2, 3'
     tags: [name:mao-zedong, polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli, a:polity:in, a:polity:ussr]
     variants:
       - unit: '2'
@@ -11898,11 +12087,11 @@ entries:
     src:
       c: 05b1e950
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.jian-zhou-enlai 482: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1'
+        - 'w.mao-zedong-zhuan V, ch. 71: time'
+        - 'w.jian-zhou-enlai 482: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:in, a:polity:in, a:polity:prc, a:place:new-delhi]
     time_zone: Asia/Shanghai
     variants:
@@ -12257,6 +12446,17 @@ entries:
     c: 'Haeften objects to adding to Bonn''s draft with Hungary a sentence hoping that relations can gradually be normalized: though not binding, Hungary and the other satellites would use it to press for diplomatic relations, and non-aligned states, developing ones above all, would take the agreement as the measure of how far they can go with East Germany and copy it with that state, which could later demand recognition on it.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 487, 2070–71 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5652 (V 2) (cited there). Names: Haeften. Check: the place.'
     tags: [name:gerrit-von-haeften, a:place:bonn, a:polity:hu, a:polity:ddr]
+  - id: cal.1962-11-19.intelligence
+    when: Nov. 19
+    date: '1962-11-19'
+    place: atlanta
+    thread: intelligence
+    also: [king, georgia-albany]
+    follows:
+      - cal.1962-11-18.king
+    c: 'The FBI''s Atlanta office sends headquarters the *Atlanta Constitution*''s story of King''s comments, with a memorandum: only one of the five agents of the Albany office, which reports to Atlanta, is a native Southerner. The other four come from Boston, Minneapolis, Indiana and Kingston, N.Y.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 55. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, Atlanta, to Director, "Racial Situation, Albany, Georgia, RM," Nov. 19, 1962, House Committee on Assassinations, *Hearings—King*, vol. 6, 95 (cited by [[w.garrow-fbi-and-martin-luther]], 55 n.79). Names: Martin Luther King.'
+    tags: [name:king-martin-luther-jr, a:place:atlanta, a:place:boston, a:place:minneapolis, a:place:indiana]
   - id: cal.1962-11-20.missile-crisis-2
     when: Nov. 20
     date: '1962-11-20'
@@ -12296,7 +12496,7 @@ entries:
       '6': '3'
       '7': '4'
       '8': '4'
-    n: '[FRUS 1964–68, XXXII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v32/d272) n.3 (the news conference words). [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins). The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). [[w.beschloss-crisis-years]], 560; [[w.zubok-failed-empire]], 151. See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
+    n: '[FRUS 1964–68, XXXII, doc. 272](https://history.state.gov/historicaldocuments/frus1964-68v32/d272) n.3 (the news conference words). [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 830 (the quarantine). [[w.fursenko-one-hell-of-a]], 310 (the quarantine); [[w.fursenko-khrushchevs-cold-war]], 503 (the quarantine); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 217 (the quarantine lifted at once); [[w.khrushchev-dva-tsveta-vremeni]], II, 773 (VII, n.86); [[w.hsca-final-report]], 106; [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.16. [[w.sorensen-kennedy]], 321–22 (the answer on Collins); [[w.freedman-kennedys-wars]], 221. The answer on Collins (question 7, 1962 Pub. Papers 834) is entered on its own. After [[cal.1962-11-20.missile-crisis-3|Robert Kennedy''s talk with Dobrynin]], four hours before. After [[cal.1962-11-20.missile-crisis-2]], four hours before the press conference (the sources above). [[w.beschloss-crisis-years]], 560; [[w.zubok-failed-empire]], 151. See [[cal.1962-05-24.missile-crisis]], [[cal.1962-10-22.missile-crisis]].'
     src:
       c: 580b1912
       rows:
@@ -12304,7 +12504,7 @@ entries:
         - 'w.fursenko-one-hell-of-a 310: 1'
         - 'w.fursenko-khrushchevs-cold-war 503: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 217: 1'
-        - 'w.khrushchev-dva-tsveta-vremeni II, 773: ?'
+        - 'w.khrushchev-dva-tsveta-vremeni II, 773: 1'
         - 'w.hsca-final-report 106: 2, 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.16: 1, 7, 8'
         - 'via w.hsca-final-report 106 n.28: 1, 2, 5'
@@ -12312,6 +12512,7 @@ entries:
         - 'via w.hsca-final-report 106 n.27: 6, 7'
         - 'w.beschloss-crisis-years 560: 9'
         - 'w.zubok-failed-empire 151: 1'
+        - 'w.freedman-kennedys-wars 221: 1'
     tags: [name:kennedy-john-f]
     aliases: [cal.1962-11-20.press-and-broadcasting]
   - id: cal.1962-11-20.missile-crisis-6
@@ -12526,17 +12727,20 @@ entries:
     date: '1962-11-20'
     thread: hungary
     also: [soviet-union, china-leadership, comecon]
-    c: The Hungarian Socialist Workers' Party's Eighth Congress opens. From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{1} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    c: The Hungarian Socialist Workers' Party's Eighth Congress opens.{3} From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{4} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 508–09 (the Hungarian congress "from Nov. 20"; Peking had told the delegation beforehand, after the Bulgarian congress, to be ready to answer attacks on China as well as on Albania; the delegation set down to speak the next day); [[w.mao-zedong-zhuan]], V, ch. 71 (the Hungarian Socialist Workers'' Party''s Eighth Congress, its attacks on the CCP louder). [[w.qian-xiangli-lishi-de-bianju]], 339 (Hungarian congress Nov. 20–24; the delegates attacking Albania rise to thirty; six name the CCP; the Mexican delegate''s words); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.luthi-sino-soviet-split]], 230 (the congress); [[w.luthi-sino-soviet-split]], 230; [[w.danhui-1959-1973]], 69 n.138. To check: *Pravda*, Nov. 21, 1962, 6–7; *Pravda*, Nov. 22, 6 (cited by [[w.luthi-sino-soviet-split]], 230 n.80, n.81). See [[cal.1962-11-08.soviet-union]]. Names: Kádár, Kuusinen.'
     src:
       c: 8653a79c
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 1'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 339: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 7: ?'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 3, 4'
         - 'w.luthi-sino-soviet-split 230: 2'
-        - 'w.danhui-1959-1973 69 n.138: 1, 2'
+        - 'w.danhui-1959-1973 69 n.138: 3, 4, 2'
+        - 'w.mao-zedong-zhuan V, ch. 71: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 339: 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 7: 4'
     tags: [polity:prc, name:kadar-janos, name:kuusinen-otto-v, a:polity:prc, a:polity:al, a:polity:bg]
   - id: cal.1962-11-20.china-leadership-2
     when: Nov. 20
@@ -12608,10 +12812,10 @@ entries:
     date: '1962-11-20'
     thread: king
     also: [robert-kennedy]
-    c: Robert Kennedy authorizes a wiretap on Levison's home telephone, on Hoover's memorandum of Nov. 20.{1} The microphone in his office had been taken out in August.{2} The office microphone was discontinued on Aug. 16.{3}
-    n: '[[w.sen-church-final-report-book-iii]], 89. [[w.schlesinger-robert-kennedy-and-his]], 355; [[w.branch-parting-the-waters]], 679; [[w.thomas-robert-kennedy]], 252 (the FBI reports King still meeting Levison and O''Dell; another tap on Levison, at his home); [[w.sen-church-final-report-book-iii]], 89. Made public: S. Rep. No. 94-755, Book III (1976). Check: Branch, 679 n.2, has the home wiretap installed Nov. 29, 1962 (FBI New York Levison file, serial 9–77), and Robert Kennedy signing it the day the President signed the housing order. See [[cal.1962-03.king]]. Names: Robert Kennedy, Levison, Hoover. Check: the day.'
+    c: Robert Kennedy authorizes a wiretap on Levison's home telephone, on Hoover's memorandum of Nov. 20.{1} The microphone in his office had been taken out in August.{2} The office microphone was discontinued on Aug. 16.{3} The order to install the home tap goes to the New York office Nov. 23. It brings no change in the talk the FBI hears, as innocuous as before.{4}
+    n: '[[w.sen-church-final-report-book-iii]], 89; [[w.garrow-fbi-and-martin-luther]], 52 n.69; [[w.garrow-fbi-and-martin-luther]], 57. [[w.schlesinger-robert-kennedy-and-his]], 355; [[w.branch-parting-the-waters]], 679; [[w.thomas-robert-kennedy]], 252 (the FBI reports King still meeting Levison and O''Dell; another tap on Levison, at his home); [[w.sen-church-final-report-book-iii]], 89. Made public: S. Rep. No. 94-755, Book III (1976). Check: Branch, 679 n.2, has the home wiretap installed Nov. 29, 1962 (FBI New York Levison file, serial 9–77), and Robert Kennedy signing it the day the President signed the housing order. See [[cal.1962-03.king]]. Names: Robert Kennedy, Levison, Hoover. Check: the day.'
     src:
-      c: 29a60e7d
+      c: fc203263
       rows:
         - 'w.sen-church-final-report-book-iii: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 355: 1'
@@ -12619,7 +12823,9 @@ entries:
         - 'via w.branch-parting-the-waters 679 n.2b: 1'
         - 'w.thomas-robert-kennedy 252: 1'
         - 'w.sen-church-final-report-book-iii 89: 3'
-    tags: [name:kennedy-robert-f, name:levison-stanley-d, name:hoover-j-edgar]
+        - 'w.garrow-fbi-and-martin-luther 52 n.69: 3'
+        - 'w.garrow-fbi-and-martin-luther 57: 4'
+    tags: [name:kennedy-robert-f, name:levison-stanley-d, name:hoover-j-edgar, a:place:new-york-city]
   - id: cal.1962-11-20.china-leadership-6
     when: Nov. 20
     date: '1962-11-20'
@@ -12680,7 +12886,7 @@ entries:
     src:
       c: eb109c3b
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 526: ?'
+        - 'w.schlesinger-robert-kennedy-and-his 526: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 1114 n.1: 1'
         - 'w.beschloss-crisis-years 560–61: 2'
     tags: [name:dobrynin-anatoly, name:kennedy-robert-f]
@@ -13035,6 +13241,32 @@ entries:
     c: Foster recommends to Kennedy positions for the resumed Geneva disarmament talks; Kennedy approves them Nov. 21.
     n: '[FRUS 1964–68, XI, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v11/d33) n.3. Made public: FRUS 1964–68, XI (1997). To check: FRUS 1961–63, VII, doc. 246 (cited by [FRUS 1964–68, XI, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v11/d33) n.3). Names: Foster, Kennedy.'
     tags: [name:foster-william-c, name:kennedy-john-f, a:place:geneva]
+  - id: cal.1962-11-20.intelligence
+    when: Nov. 20
+    date: '1962-11-20'
+    place: washington
+    thread: intelligence
+    also: [king, antisubversion]
+    follows:
+      - cal.1962-11-19.intelligence
+    c: Alex Rosen, Assistant Director over the FBI's civil rights section, reports King's criticisms to Alan H. Belmont, the Bureau's number-three man. The attitude ties in with the information "that King's advisors are Communist Party (CP) members and he is under the domination of the CP." Rosen recommends that King be contacted and the errors pointed out.
+    n: '[[w.garrow-fbi-and-martin-luther]], 55. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Alex Rosen to Alan H. Belmont, Nov. 20, 1962, unreleased (cited by [[w.garrow-fbi-and-martin-luther]], 55 n.79). Names: Rosen, Belmont, Martin Luther King.'
+    tags: [name:rosen-alex, name:belmont-alan-h, name:king-martin-luther-jr]
+  - id: cal.1962-11-20.cuba
+    when: Nov. 20
+    date: '1962-11-20'
+    place: washington
+    thread: cuba
+    c: Donovan reports to Robert Kennedy that Castro is anxious to conclude; Kennedy puts government and business behind the talks, assigns John Nolan to help and asks Donovan to have the prisoners home by Christmas.
+    n: '[[w.leogrande-back-channel-to-cuba]], 59. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 59. To check: Donovan to Robert Kennedy, Nov. 20, 1962 (cited by [[w.leogrande-back-channel-to-cuba]], 59). Names: Donovan, Robert Kennedy, Nolan, Castro.'
+    tags: [name:donovan-james-b, name:kennedy-robert-f, name:john-nolan, name:castro-fidel]
+  - id: cal.1962-11-20.missile-crisis-8
+    when: Nov. 20
+    date: '1962-11-20'
+    thread: missile-crisis
+    c: 'Kennedy, to reporters: "We will not, of course, abandon the political, economic, and other efforts of this hemisphere to halt subversion from Cuba nor our purpose and hope that the Cuban people shall some day be truly free. But these policies are very different from any intent to launch a military invasion of the island."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 186. To check: Kennedy, news conference, Nov. 20, 1962 (cited by [[w.schoultz-that-infernal-little-cuban]], 187 n.55). See [[cal.1962-11-20.missile-crisis]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f, a:polity:cu]
   - id: cal.1962-11-21.space
     when: Nov. 21
     date: '1962-11-21'
@@ -13059,8 +13291,8 @@ entries:
     src:
       c: 6c3491ab
       rows:
-        - 'w.gallup-poll III, 1793: ?'
         - 'w.beschloss-crisis-years 555: 2'
+        - 'w.gallup-poll III, 1793: 1, 2'
     tags: [name:kennedy-john-f, ok:fields-at]
   - id: cal.1962-11-21.opinion
     when: Nov. 21
@@ -13074,15 +13306,19 @@ entries:
     date: '1962-11-21'
     place: washington
     thread: missile-crisis-settlement
-    c: 'Kennedy''s reply: the quarantine lifted on Khrushchev''s assurance; the negotiators in New York to settle the rest. Castro not persuaded to accept verification, so the United States to rely on its own means of information.{1} He says there need be no fear of invasion while matters take their "present favorable course"; at the press conference he had said only that there would be peace in the Caribbean if offensive weapons stayed out under verification and Cuba was not used to export aggression.{2}'
-    n: 'FRUS 1961–63, VI, doc. [81](https://history.state.gov/historicaldocuments/frus1961-63v06/d81). [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (the blockade lifted Nov. 20, air surveillance kept); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.15. [[w.beschloss-crisis-years]], 561. Check: the 1986 chronology of the *Lettres, notes et carnets* dates the lifting Nov. 20. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev, Castro.'
+    c: 'Kennedy''s reply: the quarantine lifted on Khrushchev''s assurance; the negotiators in New York to settle the rest. Castro not persuaded to accept verification, so the United States to rely on its own means of information.{1} He says there need be no fear of invasion while matters take their "present favorable course";{3} at the press conference he had said only that there would be peace in the Caribbean if offensive weapons stayed out under verification and Cuba was not used to export aggression.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: 'FRUS 1961–63, VI, doc. [81](https://history.state.gov/historicaldocuments/frus1961-63v06/d81). [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (the blockade lifted Nov. 20, air surveillance kept); [[w.akten-zur-auswartigen-politik]], no. 456, 1967 n.15. [[w.beschloss-crisis-years]], 561; [[w.freedman-kennedys-wars]], 223. Check: the 1986 chronology of the *Lettres, notes et carnets* dates the lifting Nov. 20. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev, Castro.'
     src:
       c: f8cf4850
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d81: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 421: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 421: 1'
         - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.15: 1'
-        - 'w.beschloss-crisis-years 561: 2'
+        - 'w.beschloss-crisis-years 561: 3, 4'
+        - 'w.freedman-kennedys-wars 223: 3'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, a:place:new-york-city, a:polity:us, a:place:caribbean, a:polity:cu]
     time_range:
       - 1962-11-21T14:00Z
@@ -13097,17 +13333,21 @@ entries:
     thread: laos
     also: [soviet-union]
     part_of: cal.1962-11-21.soviet-union-leadership-2
-    c: 'The Presidium, on the Pathet Lao''s request for arms: Khrushchev ends the Soviet airlift. "What is most important now is peace"; "If they want a war, it will be their own affair."{1} Khrushchev: the same policy would be to the left forces'' disadvantage.{2}'
-    n: '[[w.fursenko-one-hell-of-a]], 323; [[w.fursenko-khrushchevs-cold-war]], 504–05 ("We will not do it!"; "Peace has been made without winners and losers"; "We did everything we could"); [[w.prezidium-tsk-kpss-1954]], I, 646 (Protocol 68, item II, Nov. 21, 1962, Malin''s notes, "On instructions to the Soviet ambassador in Laos," Khrushchev: "Не будем делать: летать, поставлять секретным порядком оружие" (we will not fly or supply arms secretly); "Главное мир. Мир заключен без побежденных и победителей"; "Если хотите вести войну это ваше внутреннее дело"; the Pathet Lao "shows no flexibility"). Made public: [[w.fursenko-one-hell-of-a]], 323 (1997). Check: the protocol (I, 646) and its note (I, 1115 n.2) give the ambassador''s instructions and the coalition government''s request for economic aid, not a Pathet Lao request for arms. Names: Khrushchev.'
+    c: 'The Presidium, on the Pathet Lao''s request for arms: Khrushchev ends the Soviet airlift. "What is most important now is peace";{3} "If they want a war, it will be their own affair."{4} Khrushchev: the same policy would be to the left forces'' disadvantage.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.fursenko-one-hell-of-a]], 323; [[w.fursenko-khrushchevs-cold-war]], 504–05 ("We will not do it!"; "Peace has been made without winners and losers"; "We did everything we could"); [[w.prezidium-tsk-kpss-1954]], I, 646 (Protocol 68, item II, Nov. 21, 1962, Malin''s notes, "On instructions to the Soviet ambassador in Laos," Khrushchev: "Не будем делать: летать, поставлять секретным порядком оружие" (we will not fly or supply arms secretly); "Главное мир. Мир заключен без побежденных и победителей"; "Если хотите вести войну это ваше внутреннее дело"; the Pathet Lao "shows no flexibility"); [[w.freedman-kennedys-wars]], 353. Made public: [[w.fursenko-one-hell-of-a]], 323 (1997). Check: the protocol (I, 646) and its note (I, 1115 n.2) give the ambassador''s instructions and the coalition government''s request for economic aid, not a Pathet Lao request for arms. Names: Khrushchev.'
     src:
       c: 796a3164
       rows:
-        - 'w.fursenko-one-hell-of-a 323: 1'
-        - 'via w.fursenko-one-hell-of-a 323 n.19: 1'
-        - 'w.fursenko-khrushchevs-cold-war 504–05: 1'
-        - 'via x.2006.kcw-p504-05: 1'
-        - 'via x.1962-11-21.malins-notes-regarding-instructions-to-the: 1'
-        - 'w.prezidium-tsk-kpss-1954 I, 646: 1, 2'
+        - 'w.fursenko-one-hell-of-a 323: 3, 4'
+        - 'via w.fursenko-one-hell-of-a 323 n.19: 3, 4'
+        - 'w.fursenko-khrushchevs-cold-war 504–05: 3, 4'
+        - 'via x.2006.kcw-p504-05: 3, 4'
+        - 'via x.1962-11-21.malins-notes-regarding-instructions-to-the: 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 646: 3, 4, 2'
+        - 'w.freedman-kennedys-wars 353: 4'
     tags: [name:khrushchev-nikita-s, a:polity:pathet-lao]
     time_range:
       - 1962-11-21T06:00Z
@@ -13146,7 +13386,7 @@ entries:
     src:
       c: 8354048c
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 399–403: ?'
+        - 'w.prezidium-tsk-kpss-1954 III, 399–403: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 399: 2'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kennedy-john-f, name:kuznetsov-vasily-v, name:zorin-valerian, name:u-thant, name:mccloy-john-j, name:stevenson-adlai-e, polity:ussr, polity:cu, polity:us, name:gromyko-andrei, a:polity:la, a:place:havana, a:place:new-york-city, a:place:washington, a:polity:cu]
   - id: cal.1962-11-21.soviet-union-leadership-2
@@ -13155,8 +13395,8 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     c: 'The Presidium in session, Protocol 68, Khrushchev presiding. Present: Brezhnev, Voronov, Kirilenko, Kozlov, Kosygin, Podgorny, Polyansky, Suslov, Grishin, Mazurov, Mzhavanadze, Rashidov, Shcherbitsky; the secretaries Demichev, Ilyichev, Shelepin.'
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 646–47 (Protocol 68, Malin''s notes, headed "item II": the instructions to the ambassador in Laos, unnumbered; V, the instructions to Mikoyan, Gromyko reading); I, 1115 n.1 (those present); III, 399–403 (P 68/II, Nov. 21; P 68/V, Nov. 22); III, 1015 nn.1–3 (those present; the Laos decision not in the protocol). Made public: [[w.prezidium-tsk-kpss-1954]], I, 646–47 (2003). Names: Khrushchev, Brezhnev, Voronov, Kirilenko, Kozlov, Kosygin, Podgorny, Polyansky, Suslov, Mazurov, Demichev, Shelepin, Grishin, Mzhavanadze, Rashidov, Ilyichev.'
-    tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kozlov-frol-r, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:mazurov-kirill-t, name:demichev-pyotr-n, name:shelepin-aleksandr-n, name:grishin, name:ilyichev, name:mzhavanadze, name:rashidov]
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 646–47 (Protocol 68, Malin''s notes, headed "item II": the instructions to the ambassador in Laos, unnumbered; V, the instructions to Mikoyan, Gromyko reading); I, 1115 n.1 (those present); III, 399–403 (P 68/II, Nov. 21; P 68/V, Nov. 22); III, 1015 nn.1–3 (those present; the Laos decision not in the protocol). Made public: [[w.prezidium-tsk-kpss-1954]], I, 646–47 (2003). Names: Khrushchev, Brezhnev, Voronov, Kirilenko, Kozlov, Kosygin, Podgorny, Polyansky, Suslov, Mazurov, Demichev, Shelepin, Grishin, Mzhavanadze, Rashidov, Ilyichev, Shcherbitsky.'
+    tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kozlov-frol-r, name:kosygin-aleksei, name:podgorny-nikolai-v, name:polyansky-dmitri-s, name:suslov-mikhail-a, name:mazurov-kirill-t, name:demichev-pyotr-n, name:shelepin-aleksandr-n, name:grishin, name:ilyichev, name:mzhavanadze, name:rashidov, name:v-v-shcherbitsky]
     time_range:
       - 1962-11-21T06:00Z
       - 1962-11-21T14:00Z
@@ -13174,8 +13414,8 @@ entries:
     src:
       c: a1e6dc76
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Nov. 21, 1962: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Nov. 21, 1962: 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 514: 4'
         - 'w.lengxi-shinian-lunzhan-1956-1966 499: 2, 4'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 4, 5'
         - 'w.macfarquhar-origins-of-the-cultural III, 311: 2, 4'
@@ -13183,15 +13423,15 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86b: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86c: 2, 4'
         - 'w.yang-shangkun-riji II, 226–27: 1'
-        - 'w.jian-zhou-enlai 482: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1854: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 335, 517: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1854: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 335, 517: 4'
         - 'w.mao-zedong-zhuan V, ch. 71: 4, 5, 6, time'
         - 'w.qian-xiangli-lishi-de-bianju 3: 4'
         - 'w.ddf-1962 II, no. 162, 441 n.2: 1, 2, 3, 4, 5, 6'
         - 'w.ddf-1962 II, no. 168, 453 n.1: 1, 2, 3, 4, 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.17: 1, 2, 3, 4, 5, 6'
-        - 'w.ddf-1962 II, no. 179, 472 n.3: ?'
+        - 'w.ddf-1962 II, no. 179, 472 n.3: 4'
+        - 'w.jian-zhou-enlai 482: 4'
     tags: [polity:prc, polity:in, name:mao-zedong, a:polity:in, a:polity:prc]
   - id: cal.1962-11-21.china-leadership-2
     when: Nov. 21
@@ -13214,11 +13454,11 @@ entries:
     src:
       c: 83a2bd3a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
-        - 'w.chen-yi-nianpu 942: ?'
-        - 'w.luthi-sino-soviet-split 224: ?'
+        - 'w.luthi-sino-soviet-split 224: 1'
+        - 'w.chen-yi-nianpu 942: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+in, a:polity:in, a:polity:prc]
     time_zone: Asia/Shanghai
     variants:
@@ -13238,10 +13478,10 @@ entries:
     src:
       c: 52556a2f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 341–42: 1'
         - 'w.zhou-enlai-waijiao-huodong 342: 1'
-        - 'w.chen-yi-nianpu 942: ?'
+        - 'w.chen-yi-nianpu 942: 1'
     tags: [polity:prc, polity:id, polity:bu, polity:in, name:zhou-enlai, name:chen-yi, name:sukarno, vis:only:prc+id+bu, name:kyaw-win, name:sukarni, a:polity:id, a:polity:bu, a:polity:in, a:polity:prc]
     time_zone: Asia/Shanghai
     variants:
@@ -13513,13 +13753,50 @@ entries:
     c: A Ceylonese communiqué announces that Bandaranaike has written to the heads of state of the UAR, Ghana, Burma, Cambodia and Indonesia, proposing an immediate round table of the six non-aligned states at Colombo on the Sino-Indian conflict and a joint approach to India and China.
     n: '[[w.ddf-1962]], II, no. 176, 466 n.3. Names: Bandaranaike. Check: the place.'
     tags: [name:bandaranaike-srimavo, a:polity:gh, a:polity:bu, a:polity:kh, a:polity:id, a:place:colombo, a:polity:in, a:polity:prc]
+  - id: cal.1962-11-21.missile-crisis-settlement-6
+    when: Nov. 21
+    date: '1962-11-21'
+    time: '1962-11-21T21:00:00Z'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [cuba]
+    c: 'The Executive Committee, 4 p.m.: Ball reports Kuznetsov''s threat to return to Moscow over the missile sites'' inclusion. Kennedy: insistence on ground inspection can be dropped, the no-invasion assurances proposed are too hard; the aim to keep the right to invade in civil war, guerrilla activity elsewhere or a return of offensive weapons, not to build up Castro by a guarantee. McNamara: low-level flights only with the President''s approval.'
+    n: '[FRUS 1961–63, XI, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v11/d201); [[w.freedman-kennedys-wars]], 226 (the right to invade). Made public: FRUS 1961–63, XI (1996). Names: Ball, Kuznetsov, Kennedy, McNamara, Castro.'
+    tags: [name:ball-george-w, name:kuznetsov-vasily-v, name:kennedy-john-f, name:mcnamara-robert-s, name:castro-fidel, a:place:moscow]
+    time_zone: America/New_York
+  - id: cal.1962-11-21.missile-crisis-settlement-5
+    when: Nov. 21
+    date: '1962-11-21'
+    thread: missile-crisis-settlement
+    c: 'Kennedy to his closest advisers: "our objective is to preserve our right to invade Cuba."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 187. Made public: FRUS 1961–63, XI (1996). To check: FRUS 1961–63, XI, 509 (cited by [[w.schoultz-that-infernal-little-cuban]], 187 n.56). Names: Kennedy.'
+    tags: [name:kennedy-john-f, a:polity:cu]
+  - id: cal.1962-11-21.civil-rights-organizations
+    when: Nov. 21
+    date: '1962-11-21'
+    place: atlanta
+    thread: civil-rights-organizations
+    also: [king]
+    follows:
+      - cal.1962-11-01.king
+    c: 'O''Dell''s resignation is more fiction than fact: King''s message books show calls from O''Dell on Nov. 21 and 23 and Dec. 18, 1962, Jan. 28, Mar. 12 and June 6, 7 and 10, 1963, and O''Dell writes King on May 14, 1963.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 54. To check: King''s message books and O''Dell to King, May 14, 1963, King Papers, Boston University (cited by [[w.garrow-fbi-and-martin-luther]], 54 n.76). Names: O''Dell, Martin Luther King.'
+    tags: [name:odell-jack-h, name:king-martin-luther-jr]
   - id: cal.1962-11-22.missile-crisis
     when: Nov. 22
     date: '1962-11-22'
     place: moscow
     thread: missile-crisis-settlement
-    c: Khrushchev trusts the pledge against invasion. On his failure to persuade Castro, Kennedy "partly right."
-    n: 'FRUS 1961–63, VI, doc. [82](https://history.state.gov/historicaldocuments/frus1961-63v06/d82). See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Khrushchev, Kennedy, Castro.'
+    c: Khrushchev trusts the pledge against invasion.{2} On his failure to persuade Castro, Kennedy "partly right."{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'FRUS 1961–63, VI, doc. [82](https://history.state.gov/historicaldocuments/frus1961-63v06/d82). [[w.freedman-kennedys-wars]], 223. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Khrushchev, Kennedy, Castro.'
+    src:
+      c: 2898c0e7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d82: 2, 3'
+        - 'w.freedman-kennedys-wars 223: 2'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel]
     time_range:
       - 1962-11-22T06:00Z
@@ -13970,25 +14247,27 @@ entries:
     place: moscow
     thread: soviet-union
     also: [missile-crisis]
-    c: 'The Central Committee''s plenum, Nov. 19–23.{3} Khrushchev on the crisis, the trade of the Jupiters in Turkey left out, the letters of Oct. 28 on it withheld: "It was not necessary to act like the czarist officer who farted at the ball and then shot himself"; "If a government has the misfortune to lose its head in difficult times, then this could threaten a tragedy for all people." A pledge not to invade Cuba: "Not bad!" The plenum reorganizes the party, and Khrushchev mocks China''s aid as corridors grumble.{4}'
+    c: 'The Central Committee''s plenum, Nov. 19–23.{3} Khrushchev on the crisis, the trade of the Jupiters in Turkey left out, the letters of Oct. 28 on it withheld: "It was not necessary to act like the czarist officer who farted at the ball and then shot himself"; "If a government has the misfortune to lose its head in difficult times, then this could threaten a tragedy for all people." A pledge not to invade Cuba: "Not bad!"{5} The plenum reorganizes the party, and Khrushchev mocks China''s aid as corridors grumble.{6}'
     cut_from:
       '3': '1'
       '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.fursenko-one-hell-of-a]], 324–25; [[w.friedman-shadow-cold-war]], 96, 105 (Khrushchev at the plenum rues the "cheap" propaganda victory the crisis has handed the Chinese, by Luthi, 227; on the Chinese and Cuba: "the Chinese demonstrated for three days in Beijing. If this is their way of fighting imperialism, the imperialists could not give a damn," by Radchenko, 35); [[w.prezidium-tsk-kpss-1954]], I, 1114 n.5, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36, III, 994 n.4, 1180 n.4, III, 1020 n.3 (I, 1114 n.5, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36, III, 994 n.4: the party split into industrial and agricultural organizations from the proposals of the commissions of Mar. 22); [[w.luthi-sino-soviet-split]], 227 (the plenum). [[w.taubman-khrushchev]], 579; [[w.taubman-khrushchev]], 579 (the czarist officer and the pledge not to invade); [[w.taubman-khrushchev]], 588 (Khrushchev reveals to the plenum his support for publishing *One Day in the Life of Ivan Denisovich*). Made public: [[w.fursenko-one-hell-of-a]], 324–25 (1997). To check: stenographic record of the plenum of Nov. 19–23, 1962, f. 2, op. 2, d. 231, 134–36, APRF (cited by [[w.fursenko-one-hell-of-a]], 324 n.20); Stenographic record of the plenum of the CC, Nov. 19–23, 1962, RGANI f.2 o.1 d.632, 103 (cited by [[w.friedman-shadow-cold-war]], 96 n.177a); [[w.radchenko-two-suns-in-the]], 35 (cited by [[w.friedman-shadow-cold-war]], 105 n.13); N. A. Barsukov, "Rise to Power", 62 (cited by [[w.taubman-khrushchev]], 587 n.39). Names: Khrushchev.'
     src:
       c: fbff8a05
       rows:
-        - 'w.fursenko-one-hell-of-a 324–25: 3, 4'
-        - 'via w.fursenko-one-hell-of-a 324 n.20: 3, 4'
-        - 'w.friedman-shadow-cold-war 96, 105: ?'
+        - 'w.fursenko-one-hell-of-a 324–25: 3, 5, 6'
+        - 'via w.fursenko-one-hell-of-a 324 n.20: 3, 5, 6'
         - 'via x.1962-11-23.plenum-stenogram: ?'
-        - 'w.prezidium-tsk-kpss-1954 I, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36: 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36: 3, 5, 6'
         - 'w.prezidium-tsk-kpss-1954 III, 994 n.4: 3'
-        - 'w.prezidium-tsk-kpss-1954 I, 1180 n.4: 3, 4'
-        - 'w.prezidium-tsk-kpss-1954 III, 1020 n.3: 3, 4'
-        - 'w.taubman-khrushchev 579: ?'
-        - 'w.taubman-khrushchev 588: ?'
-        - 'w.luthi-sino-soviet-split 227: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1180 n.4: 3, 5, 6'
+        - 'w.prezidium-tsk-kpss-1954 III, 1020 n.3: 3, 5, 6'
+        - 'w.taubman-khrushchev 579: 3, 5, 6'
+        - 'w.taubman-khrushchev 588: 5, 6'
+        - 'w.luthi-sino-soviet-split 227: 3'
+        - 'w.friedman-shadow-cold-war 96, 105: 6'
     tags: [name:khrushchev-nikita-s, a:polity:tr, a:polity:cu, a:polity:prc]
   - id: cal.1962-11-23.soviet-union-3
     when: Nov. 23
@@ -14339,7 +14618,7 @@ entries:
     thread: europe-and-the-alliance
     also: [britain, defense-missiles]
     c: 'Rusk to McNamara: any talk with the British of alternatives to Skybolt to mention three, a British Skybolt program, Hound Dog, or a sea-based MRBM force "under multilateral manning and ownership." "No possibility of our helping them set up a nationally manned and owned MRBM force."'
-    n: 'Letter from Secretary of State Rusk to Secretary of Defense McNamara, [FRUS 1961–63, XIII: Western Europe and Canada, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v13/d400) (Nov. 24, 1962). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 381. See [[cal.1962-08-24.defense-2]]. Names: Rusk, McNamara.'
+    n: '[FRUS 1961–63, XIII: Western Europe and Canada, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v13/d400). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 381. See [[cal.1962-08-24.defense-2]]. Names: Rusk, McNamara.'
     src:
       c: 4e13a9b8
       rows:
@@ -14366,9 +14645,9 @@ entries:
       c: 2bbdcf5b
       rows:
         - 'w.jian-zhou-enlai 484: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 515: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1854: 3'
         - 'w.yang-shangkun-riji II, 227: 1, 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 515: 1, 3'
     tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:in, name:zhu-de, name:ye-jizhuang, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1962-11-24.china-leadership-3
@@ -14521,8 +14800,16 @@ entries:
     date: '1962-11-24'
     thread: west-germany
     also: [europe-and-the-alliance, foreign-aid]
-    c: Kennedy writes Adenauer a second memorandum on defense and exchange. By the note, both memoranda point to the strained military situation, the need for more arms effort and the exchange shortage that the American military commitment also causes, and urge Bonn to meet its financial obligations to the United States; by Hopf's account, the second says the Defense Minister has halted all procurement over DM 1 million. The letter warns that failure in the German build-up would sway the allies and Moscow, and asks Bonn to lift the ban on new orders.
-    n: '[[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP 3 a, nn.8–9. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: Kennedy to Adenauer, Nov. 24, 1962, PA AA B 130, vol. 5052 (cited there). See [[cal.1962-12-05.europe-and-the-alliance-federal-republic]], [[cal.1962-11-15.europe-and-the-alliance-4]]. Names: Kennedy, Adenauer, Hopf. Check: the place, which the note does not give; the second memorandum''s words, which the minutes give through Hopf.'
+    c: Kennedy writes Adenauer a second memorandum on defense and exchange.{2} By the note, both memoranda point to the strained military situation, the need for more arms effort and the exchange shortage that the American military commitment also causes, and urge Bonn to meet its financial obligations to the United States; by Hopf's account, the second says the Defense Minister has halted all procurement over DM 1 million. The letter warns that failure in the German build-up would sway the allies and Moscow, and asks Bonn to lift the ban on new orders.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP 3 a, nn.8–9. [[w.freedman-kennedys-wars]], 280 (Kennedy to Adenauer). Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: Kennedy to Adenauer, Nov. 24, 1962, PA AA B 130, vol. 5052 (cited there). See [[cal.1962-12-05.europe-and-the-alliance-federal-republic]], [[cal.1962-11-15.europe-and-the-alliance-4]]. Names: Kennedy, Adenauer, Hopf. Check: the place, which the note does not give; the second memorandum''s words, which the minutes give through Hopf.'
+    src:
+      c: fc52ac07
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf: 2, 3'
+        - 'w.freedman-kennedys-wars 280: 2'
     tags: [polity:de, polity:us, name:kennedy-john-f, name:adenauer-konrad, name:hopf-volkmar, a:place:bonn, a:polity:us, a:place:moscow]
   - id: cal.1962-11-24.west-germany-3
     when: By Nov. 24
@@ -14847,14 +15134,14 @@ entries:
     src:
       c: 556b1cea
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 515: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 515: 1, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 280: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 280 n.107a: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 280 n.108: 1, 3'
-        - 'w.yang-shangkun-riji II, 228: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1734: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 228: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 766, 766 n.90: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 228: 1'
+        - 'w.yang-shangkun-riji II, 228: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1734: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 766, 766 n.90: 1, 3'
     tags: [polity:prc, name:zhou-enlai, name:lu-dingyi, name:li-fuchun, name:li-xiannian, name:deng-xiaoping, vis:only:prc]
   - id: cal.1962-11-26.china-leadership-2
     when: Nov. 26
@@ -14979,8 +15266,14 @@ entries:
     date: '1962-11-26'
     thread: missile-crisis-settlement
     also: [cuba]
-    c: Mikoyan leaves Cuba, where he had stayed since Nov. 2 and held several talks with Castro, and goes on to Washington.
-    n: '[[w.ddf-1962]], II, no. 146, 402 n.2; [[w.ddf-1962]], II, no. 192, 505 n.3 (to Nov. 26; then Washington). Names: Mikoyan, Castro.'
+    c: Mikoyan leaves Cuba, where he had stayed since Nov. 2 and held several talks with Castro, and goes on to Washington.{1}
+    n: '[[w.ddf-1962]], II, no. 146, 402 n.2; [[w.ddf-1962]], II, no. 192, 505 n.3 (to Nov. 26; then Washington). [[w.schoultz-that-infernal-little-cuban]], 185. Names: Mikoyan, Castro.'
+    src:
+      c: 04e8e944
+      rows:
+        - 'w.ddf-1962 II, no. 146, 402 n.2: 1'
+        - 'w.ddf-1962 II, no. 192, 505 n.3: ?'
+        - 'w.schoultz-that-infernal-little-cuban 185: 1'
     tags: [name:mikoyan-anastas, name:castro-fidel, ok:fields-place, a:polity:cu, a:place:washington]
     aliases: [cal.1962-11-26.missile-crisis-settlement-4]
   - id: cal.1962-11-26.france
@@ -15204,6 +15497,24 @@ entries:
     c: Lahr sends the missions his statement, not meant for the public but reported, wrongly, by the press as prompted by fears that Mali and Chad meant to recognize East Germany, and asks them to explain Bonn's position and first wire whether and how to tell their governments of it.
     n: '[[w.akten-zur-auswartigen-politik]], no. 499, 2112 nn.10–11 (circular 4092). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 2112 (I A 2) (cited there). By Stempel''s summary no associated state means to recognize East Germany, and most missions thought the step inopportune, those for a demarche being authorized to make it. Names: Lahr. Check: the place.'
     tags: [name:lahr-rolf, a:polity:ml, a:polity:td, a:polity:ddr, a:place:bonn]
+  - id: cal.1962-11-26.testing
+    when: Nov. 26
+    date: '1962-11-26'
+    place: geneva
+    thread: testing
+    c: The Eighteen-Nation Disarmament Committee opens its third session of the year, sitting to Dec. 20.
+    n: 'Editorial note, [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153). Made public: FRUS 1961–63, VII (1995).'
+  - id: cal.1962-11-26.intelligence
+    when: Nov. 26
+    date: '1962-11-26'
+    place: washington
+    thread: intelligence
+    also: [king]
+    follows:
+      - cal.1962-11-20.intelligence
+    c: Belmont, having approved Rosen's suggestion, passes it to Associate Director Clyde Tolson. Tolson and Hoover approve, and Assistant Director Cartha DeLoach and the Atlanta office are told to telephone King and arrange a meeting.
+    n: '[[w.garrow-fbi-and-martin-luther]], 55. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Belmont to Clyde Tolson, Nov. 26, 1962, unreleased, and Rosen to Belmont, "Racial Situation, Albany, Georgia, RM," Dec. 3, 1962, FBI file 157-6-2-932 (cited by [[w.garrow-fbi-and-martin-luther]], 55 n.79). Names: Belmont, Tolson, Hoover, DeLoach, Martin Luther King, Rosen. Check: that Belmont passed it on Nov. 26; the book gives "several days later" and cites a memorandum of that date.'
+    tags: [name:belmont-alan-h, name:tolson-clyde-a, name:hoover-j-edgar, name:deloach-cartha, name:king-martin-luther-jr, name:rosen-alex, a:place:atlanta]
   - id: cal.1962-11-27.states-and-cities
     when: Nov. 27
     date: '1962-11-27'
@@ -15252,7 +15563,7 @@ entries:
       c: 1010036a
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Nov. 27, 1962: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949 II, 515: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 515: 1'
         - 'w.jianguo-yilai-mao-zedong XVI, 443: 2'
         - 'via w.jianguo-yilai-mao-zedong XVI, 443 n.1: 1, 2'
     tags: [polity:prc, polity:id, polity:bu, name:mao-zedong, name:zhou-enlai, name:sukarno, name:ne-win, vis:only:prc, a:polity:prc, a:place:jakarta, a:polity:in, a:polity:bu]
@@ -15283,10 +15594,10 @@ entries:
     src:
       c: ca6c7822
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 566: ?'
-        - 'w.yang-shangkun-riji II, 228: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 566: 1, 2'
+        - 'w.yang-shangkun-riji II, 228: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1734: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1854: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1854: 1'
     tags: [polity:prc, name:liu-shaoqi, name:li-fuchun, name:li-xiannian, vis:only:prc]
   - id: cal.1962-11-27.china-leadership-4
     when: Nov. 27
@@ -15604,8 +15915,8 @@ entries:
       - cal.1962-11-27.west-germany-5
     part_of: cal.1962-11-27.west-germany-4
     c: Hilgard would admit no Soviet entertainment troupe before the German circus plays in the Soviet Union. The exchange office and Department 5 look for ways to stop the ice ballets the agent Mattner has booked for 1963 without giving him grounds to sue. Beside the circus passage Lahr notes "Russian ice ballet against German ice ballet and circus".
-    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1974–75 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-27.west-germany-4]]. Names: Hilgard, Mattner.'
-    tags: [name:hanns-herbert-hilgard, name:j-hellmut-mattner, polity:de, polity:ussr, a:polity:ussr]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1974–75 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-27.west-germany-4]]. Names: Hilgard, Mattner, Lahr.'
+    tags: [name:hanns-herbert-hilgard, name:j-hellmut-mattner, polity:de, polity:ussr, a:polity:ussr, name:lahr-rolf]
   - id: cal.1962-11-27.west-germany-7
     when: Nov. 27
     date: '1962-11-27'
@@ -15628,8 +15939,8 @@ entries:
       - cal.1962-11-27.west-germany-7
     part_of: cal.1962-11-27.west-germany-4
     c: Department 5 finds the visa the only means to stop unwanted guest performances, and unequal treatment open to suits by impresarios. It will ask the Justice Ministry's opinion on damages, while the exchange office, cut to one senior official, can steer little now. Lahr marks the visa point "right" and the point on equal treatment "no".
-    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1975–76 and nn.9–10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-27.west-germany-4]].'
-    tags: [polity:de, polity:ussr]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 459, 1975–76 and nn.9–10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-11-27.west-germany-4]]. Names: Lahr.'
+    tags: [polity:de, polity:ussr, name:lahr-rolf]
   - id: cal.1962-11-27.africa
     when: Nov. 27
     date: '1962-11-27'
@@ -15832,8 +16143,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 343: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 257: 2'
-        - 'w.yang-shangkun-riji II, 228: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 229: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 229: 1, 2'
+        - 'w.yang-shangkun-riji II, 228: 2'
     tags: [polity:prc, polity:al, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, a:place:peking, a:polity:al]
     time_range:
       - 1962-11-28T11:00Z
@@ -16234,7 +16545,7 @@ entries:
       c: ebb19de3
       rows:
         - 'w.ddf-1962 II, no. 187, 493 n.3 and 494 n.1: 1'
-        - 'w.akten-zur-auswartigen-politik no. 498, 2108 and n.7: ?'
+        - 'w.akten-zur-auswartigen-politik no. 498, 2108 and n.7: 1'
         - 'w.ddf-1962 II, no. 198, 529, 530: 2'
     tags: [name:khrushchev-nikita-s, name:arnold-smith, ok:fields-place, a:place:berlin, a:place:west-berlin, a:polity:cu]
     aliases: [cal.1962-11-28.berlin-and-vienna-6, cal.1962-11-28.soviet-union-2]
@@ -16415,7 +16726,7 @@ entries:
     place: washington
     thread: missile-crisis-settlement
     c: 'Kennedy with Mikoyan, Rusk, Thompson and Dobrynin, 4:40 to 7:55 p.m., on Cuba: the declarations to close the affair;{1} failing them, the President would state the American position at a press conference.{2} By Sorensen''s account, Mikoyan reports that Khrushchev liked the spirit of the President''s statements.{3} Thompson later says neither side gave way in the two days'' talks, the United States refusing the joint protocol and, if the New York talks failed, any formal pledge not to invade; Rusk told Mikoyan that Guantanamo could be in the inspection zone, but not Puerto Rico or the Canal Zone. Mikoyan presses Berlin.{4}'
-    n: '[FRUS 1961–63, XI, doc. 218](https://history.state.gov/historicaldocuments/frus1961-63v11/d218). [[w.sorensen-kennedy]], 725; [[w.dobrynin-in-confidence]], 94–96 (three and a half hours, on Cuba; "As soon as the first spark of revolution appears any place, so you appear saying, ''Here we are!''"; Mikoyan: "Even you may one day find yourself in Castro''s shoes"; "Not I, but my younger brother may indeed"; by Mikoyan''s report); [[w.fursenko-khrushchevs-cold-war]], 505–06 (Kennedy: the Soviet troops to go; Mikoyan: "We will do what we promised, nothing more and nothing less," in both records); [[w.akten-zur-auswartigen-politik]], no. 469, 2018 n.16. Check: Ball (308) has Mikoyan''s talk with Kennedy on Nov. 30, and Ball dining with him at Udall''s that night. See [[cal.1962-10-16.missile-crisis]]. Names: Kennedy, Mikoyan, Rusk, Thompson, Dobrynin, Khrushchev.'
+    n: '[FRUS 1961–63, XI, doc. 218](https://history.state.gov/historicaldocuments/frus1961-63v11/d218). [[w.sorensen-kennedy]], 725; [[w.dobrynin-in-confidence]], 94–96 (three and a half hours, on Cuba; "As soon as the first spark of revolution appears any place, so you appear saying, ''Here we are!''"; Mikoyan: "Even you may one day find yourself in Castro''s shoes"; "Not I, but my younger brother may indeed"; by Mikoyan''s report); [[w.fursenko-khrushchevs-cold-war]], 505–06 (Kennedy: the Soviet troops to go; Mikoyan: "We will do what we promised, nothing more and nothing less," in both records); [[w.akten-zur-auswartigen-politik]], no. 469, 2018 n.16. [[w.freedman-kennedys-wars]], 223. Check: Ball (308) has Mikoyan''s talk with Kennedy on Nov. 30, and Ball dining with him at Udall''s that night. See [[cal.1962-10-16.missile-crisis]]. Names: Kennedy, Mikoyan, Rusk, Thompson, Dobrynin, Khrushchev.'
     src:
       c: 58625a66
       rows:
@@ -16424,7 +16735,23 @@ entries:
         - 'w.dobrynin-in-confidence 94–96: 1'
         - 'w.fursenko-khrushchevs-cold-war 505–06: 1'
         - 'w.akten-zur-auswartigen-politik no. 469, 2018 n.16: 4'
+        - 'w.freedman-kennedys-wars 223: 1'
     tags: [name:kennedy-john-f, name:mikoyan-anastas, name:rusk-dean, name:thompson-llewellyn-e, name:dobrynin-anatoly, name:khrushchev-nikita-s, a:polity:cu, a:polity:us, a:place:new-york-city, a:place:puerto-rico, a:place:canal-zone, a:place:berlin]
+  - id: cal.1962-11-29.missile-crisis-settlement-5
+    when: Nov. 29
+    date: '1962-11-29'
+    time: 1962-11-29T21:40Z
+    place: washington
+    thread: vietnam
+    also: [laos, missile-crisis-settlement]
+    part_of: cal.1962-11-29.missile-crisis
+    c: Kennedy complains to Mikoyan of some 500 infiltrators a month reaching South Vietnam through Laos; Mikoyan says Moscow is meeting its obligations and quickly changes the subject.
+    n: '[[w.freedman-kennedys-wars]], 353. See [[cal.1962-11-29.missile-crisis]]. Names: Kennedy, Mikoyan.'
+    src:
+      c: 116193f0
+      rows:
+        - 'w.freedman-kennedys-wars 353: all'
+    tags: [name:kennedy-john-f, name:mikoyan-anastas, a:polity:rvn, a:polity:la, a:place:moscow]
   - id: cal.1962-11-29.missile-crisis-settlement-3
     when: Nov. 29
     date: '1962-11-29'
@@ -16448,13 +16775,13 @@ entries:
     place: washington
     thread: program
     c: Kennedy on closed-circuit television to groups in 75 cities for the National Cultural Center's $30 million campaign, Stevens's; Eisenhower a guest from Augusta.{1} Two hours, Leonard Bernstein master of ceremonies; Casals, Marian Anderson, Van Cliburn, Frost, Danny Kaye among the performers. National Cultural Center Week, Nov. 26–Dec. 2, by proclamation.{2}
-    n: 'Remarks at a Closed-Circuit Television Broadcast on Behalf of the National Cultural Center, [1962 Pub. Papers 846](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=906) (Nov. 29, 1962) (the occasion; Eisenhower). [[w.bernstein-guns-or-butter]], 441. Check: the proclamation''s day and text. See [[cal.1961-11-14.program]]. Names: Kennedy, Eisenhower, Frost, Van Cliburn.'
+    n: 'Remarks at a Closed-Circuit Television Broadcast on Behalf of the National Cultural Center, [1962 Pub. Papers 846](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=906) (Nov. 29, 1962) (the occasion; Eisenhower). [[w.bernstein-guns-or-butter]], 441. Check: the proclamation''s day and text. See [[cal.1961-11-14.program]]. Names: Kennedy, Eisenhower, Frost, Van Cliburn, Danny Kaye.'
     src:
       c: 3e18edca
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=906: 1'
         - 'w.bernstein-guns-or-butter 441: 1, 2'
-    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:frost-robert, name:van-cliburn]
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:frost-robert, name:van-cliburn, name:danny-kaye]
   - id: cal.1962-11-29.congo
     when: Nov. 29
     date: '1962-11-29'
@@ -16521,7 +16848,7 @@ entries:
     thread: china-bomb
     also: [china-zhou]
     c: 'Zhou Enlai presides at the second meeting of the Central Special Committee: the office''s working rules and several problems the Second Ministry of Machine Building asks help on. To strengthen its science and technology and its Party and administrative leadership, the departments, the forces, the colleges and the research bodies are ordered to pick 500 of their best people for it and assign over 1,100 instruments and sets of equipment by the end of December; some technical equipment may be imported from capitalist countries. Many of the persons were named or approved by Zhou himself.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 516 (Nov. 29, 1962); [[w.jian-zhou-enlai]], 516 (three meetings before the month is out; Zhou''s principles: respect facts, go step by step, persist, stay modest). Footnote at 516. Made public: 1997. To check: [[w.zhou-enlai-zhuan-1949]], 796 (cited by [[w.jian-zhou-enlai]], 516 n.102). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 516 (Nov. 29, 1962); [[w.jian-zhou-enlai]], 516 (three meetings before the month is out; Zhou''s principles: respect facts, go step by step, persist, stay modest); [[w.jian-zhou-enlai]], 516 (the committee''s meetings of the month). Footnote at 516. Made public: 1997. Check: [[w.jian-zhou-enlai]], 516, has the committee meet three times before November is out; the third meeting is entered under Dec. 4. To check: [[w.zhou-enlai-zhuan-1949]], 796 (cited by [[w.jian-zhou-enlai]], 516 n.102). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-11-29.china-leadership-2
     when: Nov. 29
@@ -16963,7 +17290,7 @@ entries:
     src:
       c: 56b5f35f
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 404–05: ?'
+        - 'w.prezidium-tsk-kpss-1954 III, 404–05: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 404: 2'
     tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kozlov-frol-r, name:mzhavanadze, name:polyansky-dmitri-s, name:voronov-gennady-i, name:shelepin-aleksandr-n, name:a-p-rudakov, name:brezhnev-leonid, name:titov, name:mazurov-kirill-t, name:kirilenko-andrei-p]
   - id: cal.1962-11-29.alabama-schools
@@ -16972,10 +17299,10 @@ entries:
     thread: alabama-schools
     also: [robert-kennedy]
     c: 'Frank Rose, the University of Alabama''s president, telephones Burke Marshall: a court order is imminent, likely before fall 1963; the trustees will delay but not defy; the "problem" is Wallace''s pledge. Rose wants secret touch with the Attorney General, lest the governor "destroy the university." With Wallace, Rose plays segregation''s defender. Marshall and Robert Kennedy guard the contact: cryptic notes through Rose''s assistant Jeff Bennett, furtive meetings in Washington.'
-    n: '[[w.carter-politics-of-rage-1995]], 110, 112. Made public: Carter, *The Politics of Rage* (1995). To check: Burke Marshall memorandum, Nov. 30, 1962, Box 17, Burke Marshall Papers, JFK Library (cited by [[w.carter-politics-of-rage-1995]], 110 n.1, 112 n.8). Names: Rose, Marshall, Robert Kennedy, Wallace, Bennett. Check: the secrecy was agreed in the late fall of 1962, perhaps after the call.'
+    n: '[[w.carter-politics-of-rage-1995]], 110, 112. Made public: Carter, *The Politics of Rage* (1995). To check: Burke Marshall memorandum, Nov. 30, 1962, Box 17, Burke Marshall Papers, JFK Library (cited by [[w.carter-politics-of-rage-1995]], 110 n.1, 112 n.8). Names: Rose, Marshall, Robert Kennedy, Wallace, Bennett, Jeff Bennett. Check: the secrecy was agreed in the late fall of 1962, perhaps after the call.'
     gloss:
       - 'Frank Rose (by 1988): had single-handedly persuaded the Kennedys, despite their misgivings, to press on with the University''s integration ([[w.carter-politics-of-rage-1995]], 111–12).'
-    tags: [name:frank-rose, name:marshall-burke, name:kennedy-robert-f, name:wallace-george-c, name:j-jefferson-bennett, state:al, ok:fields-place, a:place:alabama, a:place:washington]
+    tags: [name:frank-rose, name:marshall-burke, name:kennedy-robert-f, name:wallace-george-c, name:j-jefferson-bennett, state:al, ok:fields-place, a:place:alabama, a:place:washington, name:jeff-bennett]
   - id: cal.1962-11-29.africa-algeria-morocco
     when: Nov. 29
     date: '1962-11-29'
@@ -17195,6 +17522,25 @@ entries:
     c: Back from Israel, Gerstenmaier again speaks for diplomatic relations with Israel in a television interview at Frankfurt airport.
     n: '[[w.akten-zur-auswartigen-politik]], no. 479, 2053 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gerstenmaier. Check: the day; the note gives only the return, the visit ending Nov. 29.'
     tags: [name:gerstenmaier-eugen-k-a, a:polity:il, a:place:frankfurt]
+  - id: cal.1962-11-29.missile-crisis-settlement-4
+    when: Nov. 29
+    date: '1962-11-29'
+    place: washington
+    thread: missile-crisis-settlement
+    also: [turkey]
+    part_of: cal.1962-11-29.missile-crisis
+    c: Kennedy, with Mikoyan, voices disdain for the American bases in Turkey and returns to the need to avoid misjudgment; Mikoyan is more sympathetic than before.
+    n: '[[w.freedman-kennedys-wars]], 261. To check: the memorandum of conversation. See [[cal.1962-11-29.missile-crisis]]. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Kennedy, Mikoyan.'
+    tags: [name:kennedy-john-f, name:mikoyan-anastas, a:polity:tr]
+  - id: cal.1962-11-29.china
+    when: Nov. 29
+    date: '1962-11-29'
+    place: washington
+    thread: china
+    also: [soviet-union, intelligence]
+    c: 'The CIA: the myth of monolithic communist unity is shattered; Cuba has made the Chinese more suspicious of Soviet–American talks, a net plus for the West, above all if it seeks to isolate China.'
+    n: '[[w.freedman-kennedys-wars]], 258. To check: CIA, *Soviet Policy in the Aftermath of the Cuban Crisis*, Nov. 29, 1962, FRUS 1961–63, V, 583–87 (cited by [[w.freedman-kennedys-wars]], 259 n.23). Made public: [[w.freedman-kennedys-wars]] (2000).'
+    tags: [a:polity:cu, a:polity:prc, a:polity:ussr]
   - id: cal.1962-11-30.governors-nm
     when: Nov. 30
     date: '1962-11-30'
@@ -17322,16 +17668,20 @@ entries:
     date: '1962-11-30'
     place: saigon
     thread: vietnam-congress
-    c: 'Mansfield in Saigon, with Pell, Boggs and Benjamin Smith, on a trip of forty-five days.{1} Nolting and Harkins hopeful;{2} Trueheart: the government "essentially a dictatorship."{3} Diệm talks two and a half hours of the strategic hamlets;{4} Trần Lệ Xuân takes Mansfield to task for the Michigan State speech. Mansfield hears the American correspondents, Halberstam, Sheehan, Browne and Arnett among them, and at the airport declines the embassy''s statement, praising Diệm alone.{5}'
-    n: '[[w.mann-grand-delusion]], 270–73. To check: the briefing''s summary, Nov. 30, 1962; Mansfield''s memorandum, Dec. 2, 1962; the memorandum of conversation with Nhu, Dec. 1, 1962; the proposed statement, Dec. 2, 1962, XXII, 53, 95, 96, Mansfield Papers (cited by [[w.mann-grand-delusion]], 270 n.1, 271 nn.3, 6, 272 nn.7, 10); [[w.gibbons-u-s-government-and]], II, 131. Report: [[cal.1962-12-18.vietnam-congress]]. Names: Mansfield, Pell, Boggs, Benjamin Smith, Nolting, Harkins, Trueheart, Ngô Đình Diệm, Trần Lệ Xuân, Halberstam, Sheehan, Browne, Arnett.'
+    c: 'Mansfield in Saigon, with Pell, Boggs and Benjamin Smith, on a trip of forty-five days.{1} Nolting and Harkins hopeful;{2} Trueheart: the government "essentially a dictatorship."{3} Diệm talks two and a half hours of the strategic hamlets;{4} Trần Lệ Xuân takes Mansfield to task for the Michigan State speech.{6} Mansfield hears the American correspondents, Halberstam, Sheehan, Browne and Arnett among them, and at the airport declines the embassy''s statement, praising Diệm alone.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
+    n: '[[w.mann-grand-delusion]], 270–73; [[w.freedman-kennedys-wars]], 361. To check: the briefing''s summary, Nov. 30, 1962; Mansfield''s memorandum, Dec. 2, 1962; the memorandum of conversation with Nhu, Dec. 1, 1962; the proposed statement, Dec. 2, 1962, XXII, 53, 95, 96, Mansfield Papers (cited by [[w.mann-grand-delusion]], 270 n.1, 271 nn.3, 6, 272 nn.7, 10); [[w.gibbons-u-s-government-and]], II, 131. Report: [[cal.1962-12-18.vietnam-congress]]. Names: Mansfield, Pell, Boggs, Benjamin Smith, Nolting, Harkins, Trueheart, Ngô Đình Diệm, Trần Lệ Xuân, Halberstam, Sheehan, Browne, Arnett.'
     src:
       c: b1553967
       rows:
-        - 'w.mann-grand-delusion 270–73: 1, 2, 3, 4, 5'
+        - 'w.mann-grand-delusion 270–73: 1, 2, 3, 4, 6, 7'
         - 'via w.mann-grand-delusion 270 n.1: 2'
         - 'via w.mann-grand-delusion 271 n.3: 3'
         - 'via w.mann-grand-delusion 272 n.7: 3'
         - 'via w.mann-grand-delusion 272 n.10: 4'
+        - 'w.freedman-kennedys-wars 361: 7'
     tags: [name:mansfield-mike, name:pell-claiborne-d, name:boggs-james-c, name:smith-benjamin-a-ii, name:nolting-frederick-e-jr, name:harkins-paul-d, name:trueheart-william-c, name:ngo-dinh-diem, name:tran-le-xuan, name:halberstam-david, name:sheehan-neil, name:browne-malcolm-w, name:arnett-peter, place:saigon, a:place:saigon, a:place:michigan]
     short: Mansfield in Saigon
   - id: cal.1962-11.elections-1964
@@ -17561,7 +17911,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 497: all'
         - 'via w.fursenko-khrushchevs-cold-war 497 n.23: all'
-        - 'w.luthi-sino-soviet-split 228: ?'
+        - 'w.luthi-sino-soviet-split 228: all'
     tags: [name:khrushchev-nikita-s, name:nehru-jawaharlal, a:place:moscow, a:polity:prc, ok:fields-place]
   - id: cal.1962-11.robert-kennedy
     when: Nov., mid
@@ -17613,7 +17963,7 @@ entries:
       '5': '2'
       '6': '5'
       '7': '5'
-    n: '[[w.nixon-rn]], 247–48; [[w.witcover-resurrection-of-richard-nixon]], 39; [[w.ambrose-nixon]], vol. 2, 17. The move: [[cal.1963-05.republican-party-2]]. [[w.farrell-richard-nixon]], 310. Check: the days. Names: Nixon, Rebozo, Bobst.'
+    n: '[[w.nixon-rn]], 247–48; [[w.witcover-resurrection-of-richard-nixon]], 39; [[w.ambrose-nixon]], vol. 2, 17. The move: [[cal.1963-05.republican-party-2]]. [[w.farrell-richard-nixon]], 310. Check: the days. To check: [[w.eisenhower-pat-nixon]], 216 (cited by [[w.ambrose-nixon]], II, 17 n.12). Names: Nixon, Rebozo, Bobst.'
     src:
       c: fee61bf0
       rows:
@@ -17621,7 +17971,6 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 39: 1'
         - 'w.ambrose-nixon vol. 2, 17: 4, 6, 7'
         - 'w.farrell-richard-nixon 310: 3'
-        - 'via w.ambrose-nixon II, 18 n.14: 4, 7'
     tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:loose-at, name:elmer-bobst, a:place:nassau, a:place:miami, a:place:california, a:place:new-york-city, a:place:bahamas]
   - id: cal.1962-11.missile-crisis-settlement-2
     when: Nov.
@@ -17658,8 +18007,8 @@ entries:
     src:
       c: d7f17a3e
       rows:
-        - 'w.rusk-as-i-saw-it-1990 245: ?'
-        - 'w.khrushchev-dva-tsveta-vremeni II, 772: ?'
+        - 'w.rusk-as-i-saw-it-1990 245: 1'
+        - 'w.khrushchev-dva-tsveta-vremeni II, 772: 1'
         - 'w.beschloss-crisis-years 551: 2'
     tags: [name:mikoyan-anastas, name:castro-fidel, a:place:washington, a:polity:cu]
   - id: cal.1962-11-30.china-leadership
@@ -17674,7 +18023,7 @@ entries:
     src:
       c: e8fd6777
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Nov. 30, 1962: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Nov. 30, 1962: 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1735: 2'
         - 'w.mao-zedong-zhuan V, ch. 71 and n.6: 4'
     tags: [polity:prc, polity:yu, name:mao-zedong, vis:only:prc, polity:it, name:deng-xiaoping, a:polity:yu, a:polity:prc, a:place:peking, a:place:hong-kong, a:polity:es]
@@ -18082,7 +18431,7 @@ entries:
     thread: republican-party
     also: [press]
     c: 'Caspar Weinberger, the Republican State chairman: "I don''t think anybody with the record, the accomplishments and the experience Nixon has had can ever be washed up." Brown and Truman are sure the Democrats will face Nixon again. Millions of Republicans, long feeling the press gave their candidates the shaft, are glad the man who had been their spokesman told the reporters off, and Nixon gets thousands of letters of approval.'
-    n: '[[w.ambrose-nixon-1987]], 672–73 and n.73. To check: *New York Times*, Nov. 8, 1962 (cited by [[w.ambrose-nixon-1987]], 673 n.73). Names: Weinberger, Nixon, Brown, Truman. Check: the days.'
+    n: '[[w.ambrose-nixon-1987]], 672–73 and n.73. To check: *New York Times*, Nov. 8, 1962 (cited by [[w.ambrose-nixon-1987]], 673 n.73). The thousands of letters are of approval of the press conference ([[w.ambrose-nixon-1987]], 673). Names: Weinberger, Nixon, Brown, Truman. Check: the days.'
     src:
       c: 6a7206f3
       rows:
@@ -18809,7 +19158,7 @@ entries:
     thread: cuba
     also: [soviet-union]
     c: Castro, angered by the withdrawal, refuses to thank Moscow for getting Washington's pledge not to act militarily against Cuba.
-    n: '[[w.luthi-sino-soviet-split]], 226. Made public: [[w.luthi-sino-soviet-split]], 226 (2008). To check: [[w.fursenko-one-hell-of-a]], 288–89 (cited by [[w.luthi-sino-soviet-split]], 226 n.52); [[w.khrushchev-nikita-khrushchev-and-the]], 641–51 (cited by [[w.luthi-sino-soviet-split]], 226 n.52). Names: Castro, F..'
+    n: '[[w.luthi-sino-soviet-split]], 226. Made public: [[w.luthi-sino-soviet-split]], 226 (2008). To check: [[w.fursenko-one-hell-of-a]], 288–89 (cited by [[w.luthi-sino-soviet-split]], 226 n.52); [[w.khrushchev-nikita-khrushchev-and-the]], 641–51 (cited by [[w.luthi-sino-soviet-split]], 226 n.52). Names: Castro.'
     tags: [name:castro-fidel, ok:fields-place, a:place:moscow, a:place:washington, a:polity:cu]
   - id: cal.1962-11.soviet-union-8
     when: Nov., early
@@ -19001,9 +19350,58 @@ entries:
     date: 1962-11
     thread: missile-crisis-settlement
     c: 'Kennedy: "The first advice I''m going to give my successor is to watch the generals and to avoid feeling that just because they were military men their opinions on military matters were worth a damn."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 524. To check: Benjamin Bradlee, *Conversations with Kennedy*, 122 (cited by [[w.schlesinger-robert-kennedy-and-his]], 524 n.117). Names: Kennedy, Bradlee. The book: two weeks after Oct. 29. Check: the day.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 524; [[w.freedman-kennedys-wars]], 219. To check: Benjamin Bradlee, *Conversations with Kennedy*, 122 (cited by [[w.schlesinger-robert-kennedy-and-his]], 524 n.117). Names: Kennedy, Bradlee. The book: two weeks after Oct. 29. Check: the day.'
     tags: [name:kennedy-john-f, name:bradlee-benjamin-c, ok:fields-place]
-  - id: cal.1962-11.missile-crisis-4
+  - id: cal.1962-11.missile-crisis-settlement-6
+    when: Nov.
+    date: 1962-11
+    thread: missile-crisis-settlement
+    also: [cuba]
+    c: 'Kennedy to McNamara, reviewing invasion plans: given the size of the problem and the nationalist fervor, "we should end up bogged down"; keep in mind the British in the Boer War, the Russians against Finland and the Americans in Korea.'
+    n: '[[w.freedman-kennedys-wars]], 176. To check: Michael C. Desch, "That Deep Mud in Cuba", 339–40 (cited by [[w.freedman-kennedys-wars]], 176 n.22). Names: Kennedy, McNamara. Check: the day of the letter.'
+    tags: [name:kennedy-john-f, name:mcnamara-robert-s, a:polity:fi, a:polity:uk, a:polity:ussr]
+  - id: cal.1962-11.testing-6
+    when: Nov., early
+    date: 1962-11
+    at: before 1962-11-10
+    thread: testing
+    c: A week after seeing Kuznetsov, Dean names eight to ten inspections, only two where there is normally no seismic activity, exceeding his instructions.
+    n: '[[w.freedman-kennedys-wars]], 263. To check: FRUS 1961–63, VII, 623–25; Seaborg, *Kennedy, Khrushchev, and the Test Ban*, 178–81 (cited by [[w.freedman-kennedys-wars]], 263 n.8). See [[cal.1962-10-30.testing]]. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Dean, Kuznetsov.'
+    tags: [name:dean-arthur-h, name:kuznetsov-vasily-v]
+  - id: cal.1962-11.europe-and-the-alliance-2
+    when: Nov., late
+    date: 1962-11
+    at: after 1962-11-20
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: Kennedy complains to Adenauer that Germany is not doing its share in meeting NATO commitments.
+    n: '[[w.freedman-kennedys-wars]], 280. To check: Kennedy to Adenauer, Nov. 15, 1962, FRUS 1961–63, VI, 445 (cited by [[w.freedman-kennedys-wars]], 280 n.12). Check: the day; the book says the end of November, its note Nov. 15. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Kennedy, Adenauer.'
+    tags: [name:kennedy-john-f, name:adenauer-konrad]
+  - id: cal.1962-11.berlin-and-vienna-2
+    when: Nov., late
+    date: 1962-11
+    at: after 1962-11-20
+    thread: berlin-and-vienna
+    c: Soviet and East German statements show less interest in a German peace treaty; Gromyko proposes new, less loaded talks on Berlin, and relations then harden again with Moscow's turns on China.
+    n: '[[w.freedman-kennedys-wars]], 261. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Gromyko.'
+    tags: [name:gromyko-andrei, a:place:berlin, a:place:moscow, a:polity:prc, a:polity:ddr]
+  - id: cal.1962-11.testing-5
+    when: Nov.
+    date: 1962-11
+    place: washington
+    thread: testing
+    c: The latest American atmospheric test series ends early in November; experts judge its results to have been of marginal strategic importance.
+    n: '[[w.freedman-kennedys-wars]], 262. To check: Editorial note, FRUS 1961–63, VII, 599–601 (cited by [[w.freedman-kennedys-wars]], 262 n.6). Made public: [[w.freedman-kennedys-wars]] (2000).'
+    tags: [ok:fields-at]
+  - id: cal.1962-11.europe-and-the-alliance-3
+    when: Nov.
+    date: 1962-11
+    thread: europe-and-the-alliance
+    also: [missile-crisis]
+    c: Europe's first reaction to Cuba is relief, and a sense that pressure to raise forces might ease. It is reminded that in Cuba the United States held "virtually all military chips", and is asked to accept flexible response.
+    n: '[[w.freedman-kennedys-wars]], 276. To check: FRUS 1961–63, XIII, 449–50, 455 (cited by [[w.freedman-kennedys-wars]], 276 n.2). Made public: [[w.freedman-kennedys-wars]] (2000).'
+    tags: [a:polity:cu, a:polity:us]
+  - id: cal.1962-11.missile-crisis-6
     when: Nov.
     date: 1962-11
     thread: missile-crisis
@@ -19054,3 +19452,71 @@ entries:
     c: Mao, on the united front and mobilizing the peasants, tells the Indonesian delegation that whoever can resolve the peasant issue will win and the capitalists cannot, and urges it "to struggle continuously! To overcome all difficulties! To be successful in revolution!"; they pledge to live up to his expectations.
     n: '[[w.danhui-1959-1973]], 166, 166 n.184. Made public: [[w.danhui-1959-1973]], 166 (2018). To check: Minutes of Mao''s talk with the delegation under Jusuf Adjitorop, Nov. 30, 1962 (cited by [[w.danhui-1959-1973]], 166 n.184). Names: Mao.'
     tags: [name:mao-zedong, a:polity:id]
+  - id: cal.1962-11-30.intelligence
+    when: Nov. 30
+    date: '1962-11-30'
+    place: atlanta
+    thread: intelligence
+    also: [king]
+    follows:
+      - cal.1962-11-26.intelligence
+    c: 'King''s message book records two calls that do not reach King: DeLoach, from Washington, and Chuck Harding of the Atlanta office. King does not return them and neither calls again. To King the matter seems minor. DeLoach later tells the House Committee on Assassinations that "Dr. King would not return my calls."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 55–56. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: King''s message books, Boston University; C. D. DeLoach to John P. Mohr, Dec. 3, 1962, FBI file 100-106670-104; ASAC Hitt to SAC, Dec. 4, 1962, Atlanta serial 100-5586-441; DeLoach testimony, *Hearings—King*, vol. 7, 41–43 (cited by [[w.garrow-fbi-and-martin-luther]], 56 nn.80, 82). Names: DeLoach, Harding, Martin Luther King.'
+    tags: [name:deloach-cartha, name:chuck-harding, name:king-martin-luther-jr, a:place:washington, a:place:atlanta]
+  - id: cal.1962-11.king-3
+    when: Nov.
+    date: 1962-11
+    at: after 1962-11-18
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1962-11-18.king
+    c: Katzenbach later testifies that it is "almost impossible to overestimate" Hoover's sensitivity to criticism, that "there was no greater crime" in his eyes than public criticism of the FBI, and that "the only thing unique about Dr. King" was the intensity of the feeling and the apparent extremes to which the FBI went to destroy the critic. Katzenbach holds that King's remarks on Albany drove the conflict and that "color didn't make a difference."
+    n: '[[w.garrow-fbi-and-martin-luther]], 80. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Katzenbach, testimony, Senate Select Committee, Hearings, vol. 6, pp. 198, 209; the author''s conversations with Katzenbach (cited by [[w.garrow-fbi-and-martin-luther]], 80 n.2). Names: Katzenbach, Hoover, Martin Luther King.'
+    tags: [name:katzenbach-nicholas, name:hoover-j-edgar, name:king-martin-luther-jr]
+  - id: cal.1962-11.king-4
+    when: Nov.
+    date: 1962-11
+    at: after 1962-11-18
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1962-11-18.king
+    c: 'DeLoach later testifies that King''s 1962 criticism made Hoover "very resentful" and "touched off a feud": Hoover "was incensed that Dr. King would cast aspersions upon the integrity of FBI agents" and of an organization to which Hoover had devoted his life, and, with "somewhat of a towering ego," "overreacted to any allegations that concerned the organization."'
+    n: '[[w.garrow-fbi-and-martin-luther]], 80. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: DeLoach, testimony, Senate Select Committee, Hearings, vol. 6, p. 173; House Select Committee on Assassinations, Hearings, vol. 7, pp. 41–44, 55 (cited by [[w.garrow-fbi-and-martin-luther]], 80 n.3). Names: DeLoach, Hoover, Martin Luther King.'
+    tags: [name:deloach-cartha, name:hoover-j-edgar, name:king-martin-luther-jr]
+  - id: cal.1962-11.king-5
+    when: Nov.
+    date: 1962-11
+    at: after 1962-11-18
+    thread: king
+    also: [intelligence]
+    follows:
+      - cal.1962-11-18.king
+    c: Sullivan later writes that Hoover greatly resented King's criticism, never forgave King for it, and "at bottom" was concerned about King's repeated criticism of the FBI and of its alleged lack of interest in civil rights. Arthur L. Murtagh, an Atlanta agent who holds the criticisms justified, later says there was "a 'get King' movement in the Bureau," triggered by Hoover's hatred of King for the criticism of 1962.
+    n: '[[w.garrow-fbi-and-martin-luther]], 80–81. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: William C. Sullivan, *The Bureau* (1979), 135, 139, 142; Arthur L. Murtagh, statements (cited by [[w.garrow-fbi-and-martin-luther]], 81 n.4). Names: Sullivan, Hoover, Arthur L. Murtagh, Martin Luther King.'
+    tags: [name:sullivan-william-c, name:hoover-j-edgar, name:king-martin-luther-jr, name:arthur-l-murtagh, ok:fields-place, a:place:atlanta]
+  - id: cal.1962-11.civil-rights-the-executive
+    when: Nov.–Dec.
+    date: 1962-11
+    thread: civil-rights-the-executive
+    also: [press]
+    c: Jack Levine, a former FBI agent, writes of racism in the FBI in the *Liberator*.
+    n: '[[w.garrow-fbi-and-martin-luther]], 153; [[w.garrow-fbi-and-martin-luther]], 280 n.4. Check: the article, not read. To check: Levine, "Racism in the FBI," *Liberator*, Nov.–Dec. 1962, 10 (cited by [[w.garrow-fbi-and-martin-luther]], 153 n.4). Names: Jack Levine.'
+    tags: [name:jack-levine]
+  - id: cal.1962-11.missile-crisis-4
+    when: Nov.
+    date: 1962-11
+    place: rio-de-janeiro
+    thread: missile-crisis
+    c: 'Gordon protests to Premier Lima that Brazil broke its promise of secrecy: publicity can only add to Castro''s prestige and stiffen him. Washington''s trust in Brazil as intermediary sours.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 58–59. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 58–59. Check: the day. To check: Hershberg, "The United States, Brazil," part 2, 51–52 (cited by [[w.leogrande-back-channel-to-cuba]], 58–59). Names: Gordon, Lima, Castro.'
+    tags: [name:gordon-lincoln, name:lima, name:castro-fidel, ok:fields-at, a:polity:br, a:place:washington]
+  - id: cal.1962-11.missile-crisis-5
+    when: Nov.
+    date: 1962-11
+    place: washington
+    thread: missile-crisis
+    c: McCone and others lobby, with success, against signing a UN agreement that would formalize the pledge not to invade, keeping the way open to overthrow Castro.
+    n: '[[w.leogrande-back-channel-to-cuba]], 59. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 59. To check: McCone memoranda, 1962 (cited by [[w.leogrande-back-channel-to-cuba]], 59). Names: McCone, Castro.'
+    tags: [name:mccone-john-a, name:castro-fidel]

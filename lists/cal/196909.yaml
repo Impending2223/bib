@@ -153,14 +153,18 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Sept. 3, 1969: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 312: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XIX, 467 n.1: 3'
-        - 'w.jian-zhou-enlai 621: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1988 chronology, Sept. 3, 1969: 1'
+        - 'w.jian-zhou-enlai 621: 1, 3'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:ho-chi-minh, a:place:hanoi, a:place:peking]
     variants:
       - unit: '1'
         witness: w.jianguo-yilai-mao-zedong
         reads: The book dates Hồ Chí Minh's death in Hanoi Sept. 2, 1969, at 79 (XIX, 467 n.1).
         at: 467 n.1
+      - unit: '1'
+        witness: w.jian-zhou-enlai
+        reads: Zhou learns of the death Sept. 2
+        at: '621'
   - id: cal.1969-09-03.vietnam-hanoi
     when: Sept. 3
     date: '1969-09-03'
@@ -266,17 +270,21 @@ entries:
     place: hanoi
     thread: china-zhou-foreign
     also: [vietnam-hanoi, vietnam, china-foreign]
-    c: 'Zhou Enlai, reaching Hanoi in the morning, talks that afternoon with Lê Duẩn, Trường Chinh, Phạm Văn Đồng and Võ Nguyên Giáp on the condolences: "we came in haste but were still late";{1} the news of Hồ''s death brought deep grief to China''s Party, government, army and people; Hồ''s lifelong struggle won an immortal service for the Vietnamese people and a great one for the international proletariat; his tie to the Chinese revolution and Party was specially close, and as for himself he was Hồ''s oldest comrade in arms. He asks that a farewell ceremony before Hồ''s portrait be arranged, and says the Party will send another delegation to the formal memorial service.{2}'
+    c: 'Zhou Enlai, reaching Hanoi in the morning, talks that afternoon with Lê Duẩn, Trường Chinh, Phạm Văn Đồng and Võ Nguyên Giáp on the condolences: "we came in haste but were still late";{1} the news of Hồ''s death brought deep grief to China''s Party, government, army and people; Hồ''s lifelong struggle won an immortal service for the Vietnamese people and a great one for the international proletariat;{3} his tie to the Chinese revolution and Party was specially close, and as for himself he was Hồ''s oldest comrade in arms.{4} He asks that a farewell ceremony before Hồ''s portrait be arranged, and says the Party will send another delegation to the formal memorial service.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 312–13 (Sept. 4, 1969); [[w.zhou-enlai-waijiao-huodong]], 538 (Sept. 4, 1969; morning, by special plane with the Chinese Party delegation to Hanoi to condole on Hồ Chí Minh''s death, met at the airport by Trường Chinh, Phạm Văn Đồng, Võ Nguyên Giáp and Nguyễn Duy Trinh; 3 p.m., the Presidential Palace, Zhou saying to the Vietnamese Party, government and army leaders that China came hurriedly yet late); [[w.zhonghua-renmin-gongheguo-waijiao]], 221 (Sept. 4, 1969; Zhou, leading the Chinese party delegation to Hanoi for Hồ Chí Minh''s death, and his talk with the Vietnamese party, government and army leaders: "we came in haste but still late"; Hồ''s tie to the Chinese revolution and Party); [[w.khoo-collateral-damage]], 58 (Zhou and Ye Jianying go at once to Hanoi and do not stay the night); [[w.jian-zhou-enlai]], 621 (Zhou justifies the visit by "the intimate relationships between China and Vietnam, as well as between Ho and me," perhaps also to avoid meeting the Soviet leaders at the funeral); [[w.liu-jixian-ye-jianying-nianpu]], II, 984 (Sept. 4, 1969; morning, at Hanoi; afternoon, Ye Jianying 叶剑英 with Zhou in the talks with Lê Duẩn 黎笋, Trường Chinh 长征, Phạm Văn Đồng 范文同 and Võ Nguyên Giáp 武元甲 on the mourning). Made public: 1993. Names: Zhou Enlai, Lê Duẩn, Trường Chinh, Phạm Văn Đồng, Võ Nguyên Giáp.'
     src:
       c: 1ba0bb2f
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 312–13: ?'
-        - 'w.zhou-enlai-waijiao-huodong 538: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 312–13: 1, 3, 4, 5'
+        - 'w.zhou-enlai-waijiao-huodong 538: 1, 3, 4, 5'
         - 'w.zhonghua-renmin-gongheguo-waijiao 221: 1'
-        - 'w.khoo-collateral-damage 58: ?'
-        - 'w.jian-zhou-enlai 621: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 984: ?'
+        - 'w.khoo-collateral-damage 58: 1'
+        - 'w.jian-zhou-enlai 621: 4'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 984: 1'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:le-duan, name:truong-chinh, name:pham-van-dong, name:vo-nguyen-giap, vis:only:prc+drv, a:place:hanoi, a:polity:prc]
     time_range:
       - 1969-09-04T05:00Z
@@ -466,15 +474,19 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-paris, china-foreign, comecon, romania]
-    c: 'Zhou Enlai at night meets Ion Gheorghe Maurer, chairman of Romania''s Council of Ministers, passing through Peking to Hanoi for Hồ Chí Minh''s funeral.{1} Though they differ, exchange of views is useful. Whether Vietnam goes on with the war or with the Paris talks is wholly the Vietnamese Party''s own business; China''s exchanges with the Vietnamese comrades are chiefly on the war against the Americans, to support them and learn from their experience of people''s war.{2} On Sino-American relations: the key is Taiwan and the United Nations, which will one day be settled; China owes them no debt, they owe China. On Sino-Soviet relations: China agrees to reasonable negotiation, and before the questions are settled to keep the border as it is and avoid armed conflict.{3}'
+    c: 'Zhou Enlai at night meets Ion Gheorghe Maurer, chairman of Romania''s Council of Ministers, passing through Peking to Hanoi for Hồ Chí Minh''s funeral.{1} Though they differ, exchange of views is useful.{4} Whether Vietnam goes on with the war or with the Paris talks is wholly the Vietnamese Party''s own business;{5} China''s exchanges with the Vietnamese comrades are chiefly on the war against the Americans, to support them and learn from their experience of people''s war.{6} On Sino-American relations: the key is Taiwan and the United Nations, which will one day be settled; China owes them no debt, they owe China. On Sino-Soviet relations: China agrees to reasonable negotiation, and before the questions are settled to keep the border as it is and avoid armed conflict.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 313 (Sept. 7, 1969); [[w.zhou-enlai-waijiao-huodong]], 538–39 (Sept. 7, 1969; 11:40 p.m., Building 2, Xinliusuo (新六所) guesthouse, Zhou with Li Xiannian meeting Maurer''s delegation on its way to Hanoi for Hồ Chí Minh''s funeral; the book adds that Zhou says the Paris talks have never concerned China, Vietnam being the host and the Soviet Union having a hand, that the Soviet Union treats Vietnam, the Middle East, West Berlin and China as trumps against the U.S., that the key to Sino-American relations is Taiwan and the U.N., and that the border clashes of recent months were deliberately provoked by the Soviet Union to turn people''s eyes from its troubles, China agreeing to reasonable negotiation and, until settlement, to maintain the status quo of the border); [[w.zhonghua-renmin-gongheguo-waijiao]], 222 (Sept. 7, 1969; Zhou''s talk with Maurer on his way to Hanoi: differing views, exchange useful; Vietnam''s war or the Paris talks is Vietnam''s own affair; the U.S.–Soviet bargaining; U.S.–China ties turn on Taiwan and the U.N.; the border clashes the Soviet side''s deliberate provocation; talks agreed, status quo before settlement); [[w.khoo-collateral-damage]], 64 (Zhou to Maurer, Sept. 7: China has never intervened in the Paris talks, Hanoi deciding for itself and the Soviets having intervened; Moscow uses Vietnam, the Middle East, West Berlin and China as trump cards with the Americans). Made public: 1993. To check: [[w.qu-xing-zhongguo-waijiao-wushinian]], 426 (cited by [[w.khoo-collateral-damage]], 64 nn.159–160). Names: Zhou Enlai, Ion Gheorghe Maurer, Hồ Chí Minh.'
     src:
       c: 0f29b7f5
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 313: ?'
-        - 'w.zhou-enlai-waijiao-huodong 538–39: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 313: 1, 4, 5, 6, 3'
+        - 'w.zhou-enlai-waijiao-huodong 538–39: 1, 4, 5, 6'
         - 'w.zhonghua-renmin-gongheguo-waijiao 222: 1'
-        - 'w.khoo-collateral-damage 64: ?'
+        - 'w.khoo-collateral-damage 64: 1, 5'
     tags: [polity:prc, polity:ro, name:zhou-enlai, name:maurer-ion-gheorghe, name:ho-chi-minh, vis:only:prc+ro, a:polity:ro, a:place:peking, a:place:hanoi, a:place:paris, a:polity:prc, a:polity:roc]
     time_zone: Asia/Shanghai
   - id: cal.1969-09-07.china-leadership-2
@@ -691,7 +703,7 @@ entries:
     src:
       c: 0ccea2aa
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 314: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 314: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 540: 1'
         - 'w.zhou-enlai-waijiao-huodong 539: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 222: 1'
@@ -808,31 +820,41 @@ entries:
     place: peking
     thread: china-border-war
     also: [soviet-union, china-zhou-foreign]
-    c: 'Peking airport VIP lounge.{1} Zhou Enlai with Kosygin, who passes through on his way home from Hồ Chí Minh''s funeral.{2} Zhou: theoretical and principled disputes should not hinder state relations; talks can find a way on the boundary; until then three interim measures: keep the border as it is, avoid armed clashes, disengage forces in disputed places. Kosygin adds a fourth: border authorities may consult beforehand.{3} Agreed on the four;{4} each to send a delegation for boundary talks soon. A Soviet diplomat recalls the opening.{5} Zhou also declares that China has no territorial pretensions against the Soviet Union, raises the talk of a surgical strike on its nuclear facilities, which would be invasion and China would fight to the end, and hears Kosygin propose railway, air and high-frequency telephone links, economic ties, a trade protocol, cooperation in the 1971–75 plan and an exchange of ambassadors; Zhou will report to the Politburo, and Kosygin asks him to convey to Mao the wish for normal relations, which Zhou takes without warmth, having the American rapprochement in mind.{6}'
+    c: 'Peking airport VIP lounge.{1} Zhou Enlai with Kosygin, who passes through on his way home from Hồ Chí Minh''s funeral.{2} Zhou: theoretical and principled disputes should not hinder state relations;{14} talks can find a way on the boundary;{15} until then three interim measures: keep the border as it is, avoid armed clashes, disengage forces in disputed places.{8} Kosygin adds a fourth: border authorities may consult beforehand.{9} Agreed on the four;{4} each to send a delegation for boundary talks soon.{12} A Soviet diplomat recalls the opening.{13} Zhou also declares that China has no territorial pretensions against the Soviet Union, raises the talk of a surgical strike on its nuclear facilities, which would be invasion and China would fight to the end, and hears Kosygin propose railway, air and high-frequency telephone links, economic ties, a trade protocol, cooperation in the 1971–75 plan and an exchange of ambassadors;{10} Zhou will report to the Politburo, and Kosygin asks him to convey to Mao the wish for normal relations, which Zhou takes without warmth, having the American rapprochement in mind.{11}'
+    cut_from:
+      '7': '3'
+      '8': '3'
+      '9': '3'
+      '10': '6'
+      '11': '6'
+      '12': '5'
+      '13': '5'
+      '14': '7'
+      '15': '7'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 11, 1969. [[w.zhou-enlai-nianpu-1949-2020]], III, 314 (Sept. 11, 1969; the airport talks); [[w.zhou-enlai-waijiao-huodong]], 539 (Sept. 11, 1969; 10:50 a.m., VIP lounge of the capital airport, Kosygin returning through Peking from Hồ Chí Minh''s funeral); [[w.zhonghua-renmin-gongheguo-waijiao]], 223 (Sept. 11, 1969; Zhou and Kosygin at the Beijing airport, on the way back from Hồ''s funeral: the border, trade and other matters; agreement that the boundary be settled by peaceful talks, with interim measures to end contact of armed forces in disputed areas, avoid clashes and hold the status quo; an agreement to be signed first; principled disputes not to bar normal relations); [[w.jianguo-yilai-mao-zedong]], XIX, 470 n.1 (Sept. 11, 1969; the editors'' account of the talk in the VIP lounge of the capital airport); [[w.macfarquhar-maos-last-revolution]], 313 (Kosygin meets Zhou Enlai at the Peking airport; border talks agreed); [[w.mao-zedong-zhuan]], VI, ch. 78 n.16 (Sept. 11 Zhou Enlai and Kosygin, the chairman of the Soviet Council of Ministers, hold talks at Peking airport; they reach a provisional understanding to ''maintain the status quo of the border and avoid armed clashes''; in the talks Zhou sternly questions Kosygin on the recent Soviet nuclear threats and Kosygin has no answer; the book gives no ''VIP lounge'' and no four points, n.16). [[w.yang-jisheng-tiandi-fanfu]], II, 736 (the airport''s VIP room, a long talk); [[w.khoo-collateral-damage]], 58 (Zhou and Kosygin at the Peking airport, Sept. 11: conflict-reduction measures and a return to border talks; no date set); [[w.teiwes-tragedy-of-lin-biao]], 111–12 (Zhou and Kosygin at Peking airport on Sept. 11, followed by agreement in early October to revive the border talks broken off in 1964); [[w.jian-zhou-enlai]], 621–22 (Zhou conveys Mao''s greetings to "Comrade Kosygin"; Kosygin those of Brezhnev and the Politburo; Zhou: a preemptive strike on the nuclear bases would be war, resisted "to the end," but China wants no war and favors normal relations; his three proposals, Kosygin''s addition of consultation by the border agencies; letters to confirm them, ambassadors to be exchanged, trade expanded, border talks soon); [[w.chen-yun-nianpu-xiuding]], III, 170 (Sept. 11: Zhou at the capital airport with Kosygin, chairman of the Soviet Council of Ministers, passing through Peking on his way home from Hồ Chí Minh''s funeral; four points agreed, chiefly that the Sino-Soviet disputes of theory and principle should not affect state relations and that until a solution is found the status quo on the border be kept and armed clashes avoided); [[w.gaulle-lettres-notes-et-carnets-1988]], chronology, Sept. 11, 1969. [[w.zubok-failed-empire]], 210; [[w.luthi-sino-soviet-split]], 343 n.34; [[w.danhui-1959-1973]], 254–55. Made public: 1993. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 314 (Sept. 11, 1969), has Zhou''s first point, that disputes of theory and principle are not to hinder state relations, and adds that the two also discussed keeping and developing trade and restoring the exchange of ambassadors, Zhou ending that a good beginning had been made and the frank talk was useful to both. To check: the record of the talk (cited by [[w.zedong-mao-zedong-nianpu]], VI, Sept. 11, 1969, as the Chinese government''s account); Record of the talk of Zhou Enlai and Kosygin at the Peking airport, Sept. 11, 1969, sent to Mao Sept. 13 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 470 n.1b); [[w.zhou-enlai-nianpu-1949]], III, 320–21 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26a); [[w.chengwen-zhou-enlai-yu-zhong]], II, 659–71 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26b); [[w.kuisong-mao-zedong-yu-mosikede]], 499 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26c); [[w.galenovich-rossia-i-kitai-v]], 125–47 (cited by [[w.macfarquhar-maos-last-revolution]], 320 n.59b); [[w.lewis-imagined-enemies]], 57 (cited by [[w.khoo-collateral-damage]], 58 n.100); [[w.robinson-china-confronts-the-soviet]], 254–78 (cited by [[w.teiwes-tragedy-of-lin-biao]], 112 n.19); Information about A. N. Kosygin''s Conversation with Zhou Enlai on September 11, 1969, Wilson Center Digital Archive, no. 116973 (https://digitalarchive.wilsoncenter.org/document/116973) (cited by [[w.jian-zhou-enlai]], 622 n.27a); Zhou''s letter to Kosygin, Sept. 18, 1969, in [[w.zhou-enlai-waijiao-wenxuan]], 462–64 (cited by [[w.jian-zhou-enlai]], 622 n.27b); [[w.zhou-enlai-zhuan-1949]], 1840 (cited by [[w.jian-zhou-enlai]], 622 n.27c); Sergei N. Goncharov and Viktor Usov, eds., "Peregovory A. N. Kosygina i Chou En''laya v Pekinskom aeroportu" (The Talks of A. N. Kosygin and Zhou Enlai at Beijing Airport), *Problemy Dal''nego Vostoka*, 5 (1992); The continuation of A. Yelizavetin''s recollections, *Problemy Dal''nego Vostoka*, 1 (1993): 118 (cited by [[w.zubok-failed-empire]], 210 n.75). Names: Zhou Enlai, Kosygin, Hồ Chí Minh. Check: the Soviet record of the talk; the meeting announced the same day. Mao approves the record Sept. 13 (the chronology, under Sept. 11).'
     src:
       c: 14c53557
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Sept. 11, 1969: 1, 2, 3, 4, 5'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 314: 1, 2, 3, 5'
+        - 'w.zedong-mao-zedong-nianpu VI, Sept. 11, 1969: 1, 2, 14, 15, 8, 9, 4, 12, 13'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 314: 1, 2, 14, 15, 8, 9, 12, 13'
         - 'w.zhou-enlai-waijiao-huodong 539: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 223: 1'
-        - 'w.jianguo-yilai-mao-zedong XIX, 470 n.1: 1, 2, 3, 4, 5'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 470 n.1b: 1, 2, 3, 4, 5'
-        - 'w.macfarquhar-maos-last-revolution 313: 1, 2, 5'
-        - 'w.mao-zedong-zhuan VI, ch. 78 n.16: ?'
-        - 'w.yang-jisheng-tiandi-fanfu II, 736: ?'
-        - 'w.khoo-collateral-damage 58: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 111–12: ?'
-        - 'w.jian-zhou-enlai 621–22: ?'
+        - 'w.jianguo-yilai-mao-zedong XIX, 470 n.1: 1, 2, 14, 15, 8, 9, 4, 12, 13'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 470 n.1b: 1, 2, 14, 15, 8, 9, 4, 12, 13'
+        - 'w.macfarquhar-maos-last-revolution 313: 1, 2, 12, 13'
         - 'via x.1969-09-11.information-kosygin-conversation-zhou-wilson-116973: ?'
         - 'via x.1969-09-18.zhou-enlai-letter-to-kosygin-sep-18-1969: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 170: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1988 chronology, Sept. 11, 1969: 2'
         - 'w.zubok-failed-empire 210: 2'
-        - 'w.luthi-sino-soviet-split 343 n.34: 1, 2, 3, 4, 5'
-        - 'w.danhui-1959-1973 254–55: 6'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kosygin-aleksei, name:ho-chi-minh, vis:only:prc+ussr@3.4.5, a:place:peking, a:polity:prc, a:polity:ussr]
+        - 'w.luthi-sino-soviet-split 343 n.34: 1, 2, 12, 13'
+        - 'w.danhui-1959-1973 254–55: 10, 11'
+        - 'w.mao-zedong-zhuan VI, ch. 78 n.16: 1, 2, 8, 10'
+        - 'w.yang-jisheng-tiandi-fanfu II, 736: 1'
+        - 'w.khoo-collateral-damage 58: 1, 2, 8, 12'
+        - 'w.teiwes-tragedy-of-lin-biao 111–12: 1, 2'
+        - 'w.jian-zhou-enlai 621–22: 2, 8, 9, 4, 12, 10'
+        - 'w.chen-yun-nianpu-xiuding III, 170: 1, 2, 14, 8, 4'
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kosygin-aleksei, name:ho-chi-minh, vis:only:prc+ussr@14.15.8.9.4.12.13, a:place:peking, a:polity:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1969-09-11.china-leadership-2
     when: Sept. 11
@@ -1034,17 +1056,20 @@ entries:
     date: '1969-09-13'
     thread: china-zhou-foreign
     also: [soviet-union]
-    c: 'Zhou Enlai reports the content of the Sino-Soviet talks to Mao and holds that it is the first contact of this kind between the two governments; China is to try for the four-point agreement on the border situation to be realized, to publish a diplomatic document and to promote the boundary negotiations.{1} Mao: "agreed."{2} Zhou starts to draft a letter of concrete proposals to ease the situation.{3}'
+    c: 'Zhou Enlai reports the content of the Sino-Soviet talks to Mao and holds that it is the first contact of this kind between the two governments;{4} China is to try for the four-point agreement on the border situation to be realized, to publish a diplomatic document and to promote the boundary negotiations.{5} Mao: "agreed."{2} Zhou starts to draft a letter of concrete proposals to ease the situation.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 314–15 (Sept. 13, 1969); [[w.jianguo-yilai-mao-zedong]], XIX, 470 (Sept. 1969; Mao''s "Agreed" on Zhou Enlai''s report of Sept. 13 sending the record of his talk with Kosygin; the book gives no day for the note); [[w.mao-zedong-zhuan]], VI, ch. 78 (two days after, Zhou Enlai reports the talks to Mao, who is away from Peking; the book does not give Zhou''s view that this was a first contact, nor Mao''s ''agreed''). [[w.jian-zhou-enlai]], 622 (Mao approves Zhou''s handling of the meeting; not the day); [[w.luthi-sino-soviet-split]], 343 n.36. Made public: 2020. To check: Zhou Enlai, report of Sept. 13, 1969 sending the record of his talk with Kosygin of Sept. 11 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 470 n.1a); [[w.zedong-mao-zedong-nianpu]], VI, 266 (cited by [[w.jian-zhou-enlai]], 622 n.28). Names: Zhou Enlai, Mao Zedong.'
     src:
       c: 50a04723
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 314–15: ?'
-        - 'w.jianguo-yilai-mao-zedong XIX, 470: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 470 n.1a: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 78: ?'
-        - 'w.jian-zhou-enlai 622: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 314–15: 4, 5, 2'
+        - 'w.jianguo-yilai-mao-zedong XIX, 470: 4, 5, 2'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 470 n.1a: 4, 5'
         - 'w.luthi-sino-soviet-split 343 n.36: 3'
+        - 'w.mao-zedong-zhuan VI, ch. 78: 4'
+        - 'w.jian-zhou-enlai 622: 2'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, a:polity:prc]
   - id: cal.1969-09-13.china-leadership-2
     when: Sept. 13
@@ -1053,12 +1078,12 @@ entries:
     thread: china-zhou-foreign
     also: [china-foreign, comecon, albania]
     c: Zhou receives and gives a banquet in Building 5 of the Diaoyutai guesthouse for the Albanian party and government delegation led by Rita Marko (里塔·马尔科), Politburo member and deputy chairman of the Presidium of the People's Assembly.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 540 (Sept. 13, 1969; evening; Building 5, Diaoyutai guesthouse). Made public: [[w.zhou-enlai-waijiao-huodong]], 540 (1993; marking not seen). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 540 (Sept. 13, 1969; evening; Building 5, Diaoyutai guesthouse). Made public: [[w.zhou-enlai-waijiao-huodong]], 540 (1993; marking not seen). Names: Zhou Enlai, Rita Marko.'
     src:
       c: 7c2e0d85
       rows:
         - 'w.zhou-enlai-waijiao-huodong 540: all'
-    tags: [polity:prc, name:zhou-enlai, a:polity:al]
+    tags: [polity:prc, name:zhou-enlai, a:polity:al, name:rita-marko]
     time_range:
       - 1969-09-13T11:00Z
       - 1969-09-13T14:00Z
@@ -1253,7 +1278,7 @@ entries:
         - 'w.khoo-collateral-damage 58: 1'
         - 'w.luthi-sino-soviet-split 343 nn.38–39: 2'
         - 'w.danhui-1959-1973 255: 3'
-    tags: [polity:ussr, ok:fields-place, name:mao-zedong, name:zhou-enlai, name:victor-louis, a:place:moscow, a:place:lop-nur, a:polity:jp, a:place:pearl-harbor, a:polity:prc, a:polity:cs]
+    tags: [polity:ussr, ok:fields-place, name:mao-zedong, name:zhou-enlai, a:place:moscow, a:place:lop-nur, a:polity:jp, a:place:pearl-harbor, name:victor-louis, a:polity:prc, a:polity:cs]
   - id: cal.1969-09-16.soviet-union-leadership
     when: Sept. 16 or 17
     date: '1969-09-16'
@@ -1459,15 +1484,15 @@ entries:
     src:
       c: '52610277'
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 315: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 315: 1, 2, 3, 4, 5'
         - 'w.zhonghua-renmin-gongheguo-waijiao 223: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XIX, 471 n.1: 1, 4'
         - 'via w.jianguo-yilai-mao-zedong XIX, 471 n.1b: 1, 4'
-        - 'w.yang-jisheng-tiandi-fanfu II, 736: ?'
-        - 'w.khoo-collateral-damage 58: ?'
         - 'via x.1969-09-18.zhou-enlai-letter-to-kosygin-sep-18-1969: ?'
-        - 'w.jian-zhou-enlai 622: ?'
         - 'w.danhui-1959-1973 255: 6'
+        - 'w.yang-jisheng-tiandi-fanfu II, 736: 2'
+        - 'w.khoo-collateral-damage 58: 1, 6'
+        - 'w.jian-zhou-enlai 622: 1, 2'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kosygin-aleksei, vis:only:prc+ussr, a:place:peking]
   - id: cal.1969-09-18.china-leadership-3
     when: Sept. 18–19
@@ -1620,6 +1645,15 @@ entries:
     c: 'Calling at Brezhnev''s reception room: Ryzhov, Kulichenko, V. P. Orlov and Ustinov. Telephoning him: Masherov (Minsk), Yeshtokin, Alekseyevsky, Mzhavanadze, Shibayev (Saratov), Dymshits, Polyansky, Konotop and Nazarova.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 360 (Sept. 19). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 360 (2016). Names: Brezhnev, Ryzhov, Kulichenko, Orlov, Ustinov, Masherov, Yeshtokin, Alekseyevsky, Mzhavanadze, Shibayev, Dymshits, Polyansky, Konotop, Nazarova.'
     tags: [polity:ussr, name:brezhnev-leonid, name:n-s-ryzhov, name:kulichenko, name:v-p-orlov, name:ustinov-dmitriy-f, name:masherov, name:a-f-yeshtokin, name:alekseevsky, name:mzhavanadze, name:shibayev, name:dymshits-veniamin-e, name:polyansky-dmitri-s, name:konotop, name:khally-nazarova, vis:only:ussr, name:e-ye-alekseyevsky, a:place:minsk]
+  - id: cal.1969-09-19.crime-and-hijacking
+    when: Sept. 19
+    date: '1969-09-19'
+    place: havana
+    thread: crime-and-hijacking
+    also: [cuba]
+    c: Cuba announces a law to prosecute or extradite all hijackers of aircraft and ships, extradition only with countries that have a bilateral treaty, asylum reserved to Cuba.
+    n: '[FRUS 1969–76, E-10, doc. 208](https://history.state.gov/historicaldocuments/frus1969-76ve10/d208); [[w.leogrande-back-channel-to-cuba]], 124. Made public: FRUS 1969–76, E-10 (2009). To check: "Antihijacking Law Enacted by Havana," New York Times, Sept. 20, 1969 (cited by [[w.leogrande-back-channel-to-cuba]], 124 n.22). Names: none.'
+    tags: [ok:fields-place, a:polity:cu]
   - id: cal.1969-09-20.china-leadership
     when: Sept. 20
     date: '1969-09-20'
@@ -1673,7 +1707,7 @@ entries:
     src:
       c: '37469767'
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 316: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 316: 1, 2'
         - 'w.macfarquhar-maos-last-revolution 314: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:polity:prc]
   - id: cal.1969-09-22.china
@@ -1818,6 +1852,26 @@ entries:
       - 1969-09-23T12:30Z
       - 1969-09-23T14:20Z
     time_zone: Europe/Moscow
+  - id: cal.1969-09-23.cuba
+    when: Sept. 23
+    date: '1969-09-23'
+    place: washington
+    thread: cuba
+    also: [crime-and-hijacking]
+    c: 'Vaky to Kissinger: the law looks like a major gambit, perhaps on relations too; it concedes little in fact; Rodríguez, quoted in the St. Louis Post-Dispatch, calls it an opportunity for a new modus vivendi. Probably a probe; State to send a memorandum for Nixon.'
+    n: '[FRUS 1969–76, E-10, doc. 208](https://history.state.gov/historicaldocuments/frus1969-76ve10/d208); [[w.leogrande-back-channel-to-cuba]], 124 (the quid pro quo Castro would exact: Cuban hijackers returned). Made public: FRUS 1969–76, E-10 (2009). See [[cal.1969-09-19.crime-and-hijacking]]. Names: Vaky, Kissinger, Rodríguez, Castro, Nixon.'
+    tags: [name:vaky-viron-p, name:kissinger-henry-a, name:carlos-rafael-rodriguez, name:castro-fidel, name:nixon-richard-m]
+  - id: cal.1969-09-23.cuba-2
+    when: Sept. 23
+    date: '1969-09-23'
+    time: 1969-09-23T18:10Z
+    place: washington
+    thread: cuba
+    also: [crime-and-hijacking, white-house]
+    c: 'NSC Review Group on NSSM 32, Kissinger in the chair: the options force, isolation, carrot and stick, normalization. Kissinger asks whether present policy''s benefits are declining enough to change it (Cargo: not for three to five years); the President is for isolation, leaning toward force; hijacking might be a test; he recalls the Swiss overture the President stopped. The paper to be revised on outcomes, consequences, "constructive change", para-military operations, Soviet value.'
+    n: '[FRUS 1969–76, E-10, doc. 209](https://history.state.gov/historicaldocuments/frus1969-76ve10/d209); [[w.leogrande-back-channel-to-cuba]], 122 (the September task force; normalization ruled out at once); [[w.leogrande-back-channel-to-cuba]], 126 (skepticism in 1969 that the benefits are declining). Made public: FRUS 1969–76, E-10 (2009). See [[cal.1969-02-01.cuba]]. Names: Kissinger, Cargo, Nixon. Check: the minutes have Kissinger ask; [[w.leogrande-back-channel-to-cuba]], 126, has him skeptical.'
+    tags: [name:kissinger-henry-a, name:cargo-william-i, name:nixon-richard-m, a:polity:cu, a:polity:ch, a:polity:ussr]
+    time_zone: America/New_York
   - id: cal.1969-09-24.china-leadership
     when: Sept. 24
     date: '1969-09-24'
@@ -1846,7 +1900,7 @@ entries:
     src:
       c: 6f997b7b
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 316–17: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 316–17: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XIX, 472 n.1: 1'
         - 'via w.jianguo-yilai-mao-zedong XIX, 472 n.1: 1'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:lin-biao, vis:only:prc, a:polity:prc, a:polity:ussr]
@@ -2305,6 +2359,14 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 362 (Sept. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 362 (2016). Names: Brezhnev, Husák, Ustinov, Mishin.'
     tags: [polity:ussr, name:brezhnev-leonid, name:husak-gustav, name:ustinov-dmitriy-f, name:v-p-mishin, vis:only:ussr, a:place:zavidovo]
     time_zone: Europe/Moscow
+  - id: cal.1969-09-27.cuba
+    when: Sept. 27
+    date: '1969-09-27'
+    thread: cuba
+    also: [white-house]
+    c: 'Nixon, with his top aides at Camp David, again: a very tough line on Cuba, and no press speculation that a new policy is under consideration.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 122. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: memorandum of conversation, "Cuba," Sept. 27, 1969, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 122 n.15). Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place, a:place:camp-david, a:polity:cu]
   - id: cal.1969-09-28.china-leadership
     when: Sept. 28
     date: '1969-09-28'
@@ -2316,8 +2378,8 @@ entries:
     src:
       c: 2af62def
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 318: ?'
         - 'w.zhou-enlai-waijiao-huodong 540: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 318: date'
     tags: [polity:prc, polity:cg, name:zhou-enlai, vis:only:prc+cg, name:nkrumah-kwame, name:toure-ahmed-sekou, name:keita-modibo, polity:gh, a:polity:cg, a:place:brazzaville, a:polity:prc, a:place:peking, a:polity:gh, a:place:conakry]
     time_zone: Asia/Shanghai
     variants:
@@ -2605,7 +2667,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XIX, 468–69: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 468 n.1a: 1, 2'
         - 'w.macfarquhar-maos-last-revolution 314: 1'
-        - 'w.chen-yun-nianpu-xiuding III, 170: ?'
+        - 'w.chen-yun-nianpu-xiuding III, 170: 1, 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:peking]
   - id: cal.1969-09-30.china-leadership
     when: Sept. 30
@@ -2626,7 +2688,7 @@ entries:
     src:
       c: 3bd057f3
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 318: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 318: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 542: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 227: 1'
         - 'w.mao-zedong-zhuan VI, ch. 78 n.19: ?'
@@ -2758,14 +2820,17 @@ entries:
     place: hanoi
     thread: china-foreign
     also: [soviet-union, vietnam-hanoi]
-    c: Hanoi. A member of Kosygin's party, there for Hồ Chí Minh's memorial service, suggests a meeting with the Chinese leaders.{1} Kosygin moves under pressure from the Romanian, North Vietnamese and Italian parties for a negotiated solution, as the Romanians later tell the Americans.{2}
+    c: Hanoi.{3} A member of Kosygin's party, there for Hồ Chí Minh's memorial service, suggests a meeting with the Chinese leaders.{4} Kosygin moves under pressure from the Romanian, North Vietnamese and Italian parties for a negotiated solution, as the Romanians later tell the Americans.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.macfarquhar-maos-last-revolution]], 313 (by Chinese sources); [[w.jian-zhou-enlai]], 621 (Kosygin asks through Hanoi whether he may "stop over in Beijing to meet with Premier Zhou"); [[w.luthi-sino-soviet-split]], 343 n.31. Made public: 1997 ([[w.zhou-enlai-nianpu-1949]], III, 320–21). To check: [[w.zhou-enlai-nianpu-1949]], III, 320–21 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26a); [[w.chengwen-zhou-enlai-yu-zhong]], II, 659–71 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26b); [[w.kuisong-mao-zedong-yu-mosikede]], 499 (cited by [[w.macfarquhar-maos-last-revolution]], 313 n.26c); [[w.li-xiannian-nianpu]], IV, 620 (cited by [[w.jian-zhou-enlai]], 621 n.25). Names: Kosygin, Hồ Chí Minh. Check: the day; the book (313) gives none.'
     src:
       c: 1c7646a9
       rows:
-        - 'w.macfarquhar-maos-last-revolution 313: 1'
-        - 'w.jian-zhou-enlai 621: ?'
+        - 'w.macfarquhar-maos-last-revolution 313: 3, 4'
         - 'w.luthi-sino-soviet-split 343 n.31: 2'
+        - 'w.jian-zhou-enlai 621: 4'
     tags: [polity:prc, name:kosygin-aleksei, name:ho-chi-minh, vis:only:prc+ussr, a:place:hanoi, a:polity:it]
   - id: cal.1969-09.china-leadership-6
     when: Sept., before the 11th
@@ -2901,8 +2966,8 @@ entries:
     thread: china-mao-foreign
     also: [soviet-union]
     c: Mao, fearing Kosygin's plane a "Trojan horse," has Zhou Enlai put military units on high alert and several specialist battalions secure the Peking airport.
-    n: '[[w.khoo-collateral-damage]], 58. Made public: 2006 ([[w.lewis-imagined-enemies]], 58, the earliest printing the note names). To check: [[w.lewis-imagined-enemies]], 58 (cited by [[w.khoo-collateral-damage]], 58 n.99). See [[cal.1969-09.china-leadership-6]]. Check: the day. Names: Mao Zedong, Zhou Enlai.'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, ok:fields-place, a:place:peking]
+    n: '[[w.khoo-collateral-damage]], 58. Made public: 2006 ([[w.lewis-imagined-enemies]], 58, the earliest printing the note names). To check: [[w.lewis-imagined-enemies]], 58 (cited by [[w.khoo-collateral-damage]], 58 n.99). See [[cal.1969-09.china-leadership-6]]. Check: the day. Names: Mao Zedong, Zhou Enlai, Kosygin.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, ok:fields-place, a:place:peking, name:kosygin-aleksei]
   - id: cal.1969-09-30.china-leadership-8
     when: Sept. 30
     date: '1969-09-30'

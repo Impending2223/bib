@@ -292,3 +292,9 @@ The calendar's notes said these things about the copy read; by the rule against 
 
 - [w.peng-zhen-nianpu-1902] `cal.1964-02-21.china-leadership-4`: ", read on the image".
 - [w.peng-zhen-nianpu-1902] `cal.1967-11-27.china-leadership-2`: "; no copyright page in the scan" became "; marking not seen" (the audit, Nov. 29, 2026; R27).
+
+## The sources tied to no sentence, Jan. 1, 2027 (patches `inbox/2027-01-01-peng-zhen-ties.yaml` and `-variants.yaml`; `tools/claims/tie_book.py`)
+
+298 cites of this volume, in 293 entries, stood beside sources tied to a sentence and were tied to none. Four Sonnet readers (one sheet each, 75 cites a sheet) were given each line by its units and the day's text of the page, machine-read, and named the units it bears. 280 are tied: 229 to sentences, 51 to the whole line. The session settled the nine the text given did not reach, from the rest of the page, and wrote nine differences as variants. Every one of the 298 has in its note a parenthesis that says what the page gives: the next book can be tied from the parentheses, without its pages.
+
+18 were left at `?` by those readers, as another act of the day or the occasion alone. The reading of all untied sources took them up again from the notes' own words (`notes/untied-sources/README.md`): 13 tell the occasion the line tells (Mao receives Goulart, Zhou leaves for the UAR) and are tied to it; 2 bear nothing (`cal.1960-09-21.soviet-union`, IV, 60; `cal.1963-07-13.china-leadership-2`, IV, 283); 3 are not settled (`cal.1961-08-28.china-leadership-2`, IV, 150; `cal.1962-08-09.china-leadership`, IV, 210; `cal.1962-08-20.china-leadership`, IV, 212–13).

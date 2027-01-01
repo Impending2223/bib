@@ -24,6 +24,7 @@ b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 376-48
 b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: 207-264 merged Dec. 24 (27 added); -2, 265-386: reading from Dec. 29
 b18-price | `w.price-with-nixon` | 1-66, and the rest searched | 18 | stopped at the start, Dec. 24; nothing entered
 (Reading stopped Dec. 24, begun again Dec. 29, 10 p.m., on the owner's word to the queue session.)
+(Dec. 30: Ambrose, Farrell, Black, Aitken, HoSang, *Resurrection* and Rarick gone over for facts taken as commentary, year-dated entries and script-made ties, and merged; f693023e8 checks with 0 errors. The tables are `notes/book-checks/b18-*-sonnet.md`. No new reader until the queue session writes. Not read: Wicker 307-386 and all below.)
 then | Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
 b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 added; the thread `maryland`)
@@ -84,3 +85,4 @@ To do:
 5. Quotations not found on the page cited: `notes/leftovers/nixon-quotations-2026-12-29.md` (173 of 3,242, by `tools/witnesses/quotes.py`), book by book.
 6. Lines still far over 100 words, to divide: `cal.1968-08-08.elections-1968-miami-16` and `-miami-2`, `cal.1966-11-04.elections-1966`, `cal.1963-11-23.elections-1964-3`, others by `./bib check`.
 7. After any `./bib tidy`: it tags Michael Birmingham of Maryland as the city (`a:place:birmingham`) and "Dutch" Moore as the Netherlands (`a:polity:nl`); take them off again until the script knows them.
+8. The passed-over lists of the other books were made before the owner settled what commentary is (C16): look there for later statements passed over only for their date, as was done for *The President and the Apprentice* on Dec. 31, 2026. Not to start without the owner's word.

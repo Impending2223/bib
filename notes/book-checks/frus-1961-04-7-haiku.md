@@ -22,7 +22,7 @@ Checked against the FRUS text and its notes, by outcome:
 
 41 adds and 1 edit (cal.1961-04.africa, the JCS memorandum on Africa, now dated Apr. 28 from FRUS XXI doc. 191; base ccc086f9), 2 names ops (cal.1961-04-27.laos: Nitze; cal.1961-04-29.vietnam: Rusk), and one person row (`hosein-qods-nakhai` in sources/people.yaml). The ledger holds the 41 new ids (`inbox/new-entries.tsv`, unmerged).
 
-Chief new entries: the Apr. 27 Thompson–Gromyko talk (cal.1961-04-27.laos-8, 4:30 p.m. Moscow); Bowles's talk with Menshikov (cal.1961-04-26.laos-4, 9:15 p.m. Washington); Achilles's Plan for Cuba (cal.1961-04-27.cuba-6); the Macmillan letter on the test talks (cal.1961-04-27.testing-3); the Rusk–Qods-Nakhai call at Ankara (cal.1961-04-28.middle-east-3); the Timberlake telegram on the Congo's leaders (cal.1961-04-28.congo-4); the SNIE draft on Castro (cal.1961-04-28.cuba-7); Nolting on the Gilpatric talk (cal.1961-04-29.vietnam-3); the Apr. 29 Rusk telegram to Harriman and Brown (cal.1961-04-29.laos-7); the NSC 482 on the test ban (cal.1961-05-02.testing-3).
+Chief new entries: the Apr. 27 Thompson–Gromyko talk (cal.1961-04-27.laos-8, 4:30 p.m. Moscow); Bowles's talk with Menshikov (cal.1961-04-26.laos-4, 9:15 p.m. Washington); Achilles's Plan for Cuba (cal.1961-04-27.cuba-7); the Macmillan letter on the test talks (cal.1961-04-27.testing-3); the Rusk–Qods-Nakhai call at Ankara (cal.1961-04-28.middle-east-3); the Timberlake telegram on the Congo's leaders (cal.1961-04-28.congo-4); the SNIE draft on Castro (cal.1961-04-28.cuba-7); Nolting on the Gilpatric talk (cal.1961-04-29.vietnam-3); the Apr. 29 Rusk telegram to Harriman and Brown (cal.1961-04-29.laos-7); the NSC 482 on the test ban (cal.1961-05-02.testing-3).
 
 Every unit of the 26 documents has a line. The overlaps with existing lines are already entered and are listed below.
 
@@ -47,7 +47,7 @@ Each unit here is already entered, or not printed in its source.
 - The Khrushchev message of Apr. 30 (cal.1961-04-30.soviet-union-space-2): whether the Soviet press printed it at the time.
 - The Public Papers for May 2 (cal.1961-05-02.trade-2): pp. 345–46, not read here.
 - Who is meant by "Johnson" in cal.1961-04-28.cuba-6, and by "Young" in cal.1961-04-29.vietnam-3 (Ken Young or Kenneth T. Young, Jr.), and "Abubakar" (cal.1961-04-28.africa-4): to be identified from the Department's lists.
-- NSC Actions 2413 and 2415 (FRUS X doc. 183; FRUS XXIV doc. 68 editorial notes) are a lead for the owner: the add-words op takes a work card, and FRUS volumes have none, so the two NSC lines carry the decision through their links to cal.1961-04-27.cuba-6 and cal.1961-04-29.laos-7. The owner may decide whether the two lines should carry the numbers.
+- NSC Actions 2413 and 2415 (FRUS X doc. 183; FRUS XXIV doc. 68 editorial notes) are a lead for the owner: the add-words op takes a work card, and FRUS volumes have none, so the two NSC lines carry the decision through their links to cal.1961-04-27.cuba-7 and cal.1961-04-29.laos-7. The owner may decide whether the two lines should carry the numbers.
 
 ## Witnesses
 

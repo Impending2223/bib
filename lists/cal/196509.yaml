@@ -79,7 +79,7 @@ entries:
         - 'via w.macv-command-history-1965 43 n.91: 1, 2'
         - 'w.mcnamara-in-retrospect ch. 8 at n.5: 1'
         - 'via x.1965-09-01.macv-concept-of-operations-in-the: 1'
-        - 'w.gibbons-u-s-government-and IV, 44: ?'
+        - 'w.gibbons-u-s-government-and IV, 44: 1, 2, 3'
     tags: [name:westmoreland-william, a:polity:rvn, a:place:hanoi]
     time_range:
       - 1965-09-01T01:00Z
@@ -190,11 +190,11 @@ entries:
     src:
       c: 5ebc3aab
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 754: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 754: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 476: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1874: 1, 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 434: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1938: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 434: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1938: 1, 2'
     tags: [name:zhou-enlai, name:zhu-de, name:dong-biwu, name:deng-xiaoping, polity:prc, polity:drv, a:polity:prc, a:polity:drv]
     time_range:
       - 1965-09-01T04:00Z
@@ -626,7 +626,7 @@ entries:
     src:
       c: 63088b45
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 754: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 754: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 48: 1'
     tags: [name:zhou-enlai, polity:prc, polity:drv, name:tran-tu-binh, a:polity:prc]
   - id: cal.1965-09-02.china-leadership
@@ -875,9 +875,9 @@ entries:
         - 'https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1814_1974.pdf: 1, 2, 3, 4'
         - 'w.califano-triumph-and-tragedy-of 93–94: 2, 4'
         - 'via w.califano-triumph-and-tragedy-of 94 n.27: 2'
-        - 'w.bernstein-guns-or-butter 361–62: ?'
-        - 'w.dallek-flawed-giant 305: ?'
-        - 'w.johnson-white-house-diary 315–16: ?'
+        - 'w.bernstein-guns-or-butter 361–62: 2'
+        - 'w.dallek-flawed-giant 305: 2'
+        - 'w.johnson-white-house-diary 315–16: 2'
     tags: [name:johnson-lyndon-b, name:abel-i-w, name:cooper-r-conrad, a:place:washington]
     short: the steel settlement
   - id: cal.1965-09-03.states-and-cities
@@ -888,16 +888,19 @@ entries:
     also: [congress]
     follows:
       - cal.1965-09-03.states-and-cities-3
-    c: Home rule for the District. A discharge petition to bring the District charter bill, H.R. 4644, out of McMillan's District Committee reaches 218 names, a majority of the House.{1} The Senate had passed its bill, S. 1118, July 22, [63–29](https://voteview.com/rollcall/RS0890172).{3}
+    c: Home rule for the District.{4} A discharge petition to bring the District charter bill, H.R. 4644, out of McMillan's District Committee reaches 218 names, a majority of the House.{5} The Senate had passed its bill, S. 1118, July 22, [63–29](https://voteview.com/rollcall/RS0890172).{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: 'Letter to the Chairman, House Committee on the District of Columbia, [1965 Pub. Papers 971](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=445) (Sept. 4, 1965). [[w.califano-triumph-and-tragedy-of]], 229 (favors for signers; "a birthday present"); [[w.bernstein-guns-or-butter]], 313 (169 Northern Democrats, 23 Southern, 26 Republicans; the Senate''s vote July 22); [[w.johnson-white-house-diary]], 316 (the week''s "near victory for Home Rule": a House vote "assured," Sept. 27, the bill held for years in the District Committee; not the petition, the broadcast or the Senate). The order: after [[cal.1965-09-03.states-and-cities-3]], [[w.califano-triumph-and-tragedy-of]], 229 (the call at 7:45 a.m. that Shipley was flying in to sign, then the petition''s majority). To check: [[w.jaffe-dream-city]]; [[w.asch-chocolate-city]]. Califano, 229, gives the Usher''s call its own hour, 7:45 a.m., and the Public Papers'' note to 966 the broadcast its own, 2 p.m. Names: McMillan, Johnson.'
     src:
       c: dabd0a20
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=445: 1, 3'
-        - 'w.califano-triumph-and-tragedy-of 229: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=445: 4, 5, 3'
         - 'https://voteview.com/rollcall/RS0890172: 3'
-        - 'w.bernstein-guns-or-butter 313: 1, 3'
+        - 'w.bernstein-guns-or-butter 313: 4, 5, 3'
         - 'w.johnson-white-house-diary 316: ?'
+        - 'w.califano-triumph-and-tragedy-of 229: 5'
     tags: [name:johnson-lyndon-b, name:mcmillan-john-l, state:dc, city:washington]
   - id: cal.1965-09-03.china
     when: Sept. 3
@@ -905,23 +908,23 @@ entries:
     place: peking
     thread: china
     also: [vietnam]
-    c: '*Peking Review* prints Lin Biao''s "Long Live the Victory of People''s War": the world''s cities, the industrial nations, to be surrounded by its countryside, the developing countries, through local revolutions.{1} By the Chinese accounts, written by Luo Ruiqing''s group in the General Staff, Kang Sheng''s team adding to it, and approved by the leadership;{2} Lin had no hand in it.{3}'
+    c: '*Peking Review* prints Lin Biao''s "Long Live the Victory of People''s War": the world''s cities, the industrial nations, to be surrounded by its countryside, the developing countries, through local revolutions.{1} By the Chinese accounts, written by Luo Ruiqing''s group in the General Staff, Kang Sheng''s team adding to it, and approved by the leadership;{2} Lin had no hand in it.{3} Its theme is self-reliance: revolutionary forces are to rely on their own strength and be ready to fight on even if all outside aid is cut off.{4}'
     n: '[[w.zhai-china-and-the-vietnam]], 145–46 (the article and its writers; Washington''s reading); [[w.mcnamara-in-retrospect]], ch. 8 (Lin Biao''s words of Sept. 2; read in Washington, McNamara among them, as "bellicose and aggressive," the basis of the domino theory). Washington''s knowledge: [FRUS 1964–68, XXXIII, doc. 367](https://history.state.gov/historicaldocuments/frus1964-68v33/d367) (Chase to McGeorge Bundy, Sept. 13: at State''s strategy session for the General Assembly, Goldberg would "hit it hard"). [[w.khoo-collateral-damage]], 37 (Lin Biao''s "Long Live the Victory of People''s War"); [[w.dikotter-cultural-revolution]], 44 n.5 (self-reliance: revolutionary forces to rely on their own strength, ready to fight on even if all outside aid is cut off); [[w.chang-friends-and-enemies]], 269 (Lin Biao''s essay; the "rural areas" of Asia, Africa and Latin America to encircle the "cities" of North America and Europe; Rusk repeatedly likens it to *Mein Kampf*); [[w.pu-weihua-zalan-jiu-shijie]], 86 n.14 (the *Renmin ribao* of Sept. 3, 1965; North America and Western Europe "the world''s cities", Asia, Africa and Latin America "the world''s countryside"); [[w.teiwes-tragedy-of-lin-biao]], 208 (in the *Renmin ribao* under Lin''s name; drafted from May by a writing group of the Military Commission, Kang Sheng''s group redrafting it; Lin''s part minimal, Luo''s central); [[w.teiwes-tragedy-of-lin-biao]], 27 (written chiefly by Wu Lengxi of the Propaganda Department, the project organized by Luo Ruiqing); [[w.qian-xiangli-lishi-de-bianju]], 525 (the article and its thesis; the book has the *Renmin ribao*). Check: McNamara dates Lin Biao''s words Sept. 2, 1965 (ch. 8). To check: Lin Biao 林彪, "Renmin zhanzheng shengli wansui" 人民战争胜利万岁 ("Long Live the Victory of People''s War"), [[w.renmin-ribao]], [Sept. 3, 1965, 1](https://cn.govopendata.com/renminribao/1965/09/03/1/); the article, *Peking Review*, Sept. 3, 1965, 9–30 (cited by [[w.zhai-china-and-the-vietnam]], 145 n.74); Lin Biao, "Long Live the Victory of People''s War!," *Peking Review*, Sept. 3, 1965, 9–30 (cited by [[w.khoo-collateral-damage]], 37 n.189a); [[w.zagoria-vietnam-triangle]], 78; [[w.cohen-dean-rusk]], 285–86 (cited by [[w.chang-friends-and-enemies]], 269 n.33); [[w.d-p-mozingo-and]] (cited by [[w.chang-friends-and-enemies]], 270 n.34c); [[w.yao-luo-ruiqing]], 263, 270–71 (cited by [[w.teiwes-tragedy-of-lin-biao]], 208 n.100); [[w.ye-yonglie-zhonggong-shenmi-zhangquanzhe]], 198 (cited by [[w.teiwes-tragedy-of-lin-biao]], 27 n.45). Names: Lin Biao, Luo Ruiqing, Kang Sheng. Check: the day the article first appeared; Zhai''s bibliography (285) gives the *Peking Review* of Sept. 3.'
     src:
-      c: 50fbd436
+      c: b5aab543
       rows:
         - 'w.zhai-china-and-the-vietnam 145–46: 1, 2, 3'
         - 'via w.zhai-china-and-the-vietnam 145 n.74: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d367: 1'
         - 'w.mcnamara-in-retrospect ch. 8: 1'
-        - 'w.khoo-collateral-damage 37: ?'
+        - 'w.khoo-collateral-damage 37: 1'
         - 'via x.1965-09-03.lin-biao-long-live-the-victory: ?'
-        - 'w.dikotter-cultural-revolution 44 n.5: ?'
-        - 'w.chang-friends-and-enemies 269: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 86 n.14: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 208: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 27: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 525: ?'
+        - 'w.chang-friends-and-enemies 269: 1'
+        - 'w.pu-weihua-zalan-jiu-shijie 86 n.14: 1'
+        - 'w.teiwes-tragedy-of-lin-biao 208: 1, 2, 3'
+        - 'w.teiwes-tragedy-of-lin-biao 27: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 525: 1'
+        - 'w.dikotter-cultural-revolution 44 n.5: 4'
     tags: [name:lin-biao, name:luo-ruiqing, name:kang-sheng, ok:note-substance]
     short: Lin Biao's "people's war"
     variants:
@@ -960,7 +963,7 @@ entries:
     src:
       c: cde69910
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 754: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 754: 1, 2, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 476: 1'
         - 'https://digitalarchive.umd.edu/document/165482: 3'
     tags: [name:zhou-enlai, polity:prc, polity:gn, vis:only:prc+gn, name:diop, a:polity:prc, a:polity:ussr]
@@ -977,12 +980,12 @@ entries:
       c: c76eb887
       rows:
         - 'w.zhou-enlai-waijiao-huodong 476: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 624: ?'
-        - 'w.yang-shangkun-riji II, 667: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1874: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 435: ?'
-        - 'w.dikotter-cultural-revolution 44 n.6: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1938: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 624: 1'
+        - 'w.yang-shangkun-riji II, 667: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1874: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 435: 1'
+        - 'w.dikotter-cultural-revolution 44 n.6: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1938: 1'
         - 'w.kang-sheng-nianpu 372: 2'
         - 'w.kang-sheng-nianpu 372: ?'
         - 'via w.kang-sheng-nianpu 372 n.1854: 1, 2'
@@ -1147,13 +1150,13 @@ entries:
     thread: alabama
     also: [voting-rights]
     c: 'Jack Minnis, SNCC''s research director, to the Alabama staff, at Carmichael''s asking: under the Alabama Code a new party may be organized county by county; one whose nominee for county office polls 20 percent at the general election "would become a political party, in Lowndes County." Every participant to have proof of registration.'
-    n: '[[w.branch-at-canaans-edge]], 315–17. To check: Minnis to SNCC staff in Alabama, Sept. 4, 1965, SNCC Papers, King Library and Archives (cited by [[w.branch-at-canaans-edge]], 316); [[w.carson-in-struggle]], 165 (cited by [[w.branch-at-canaans-edge]], 315). See [[cal.1965-03-28.voting-rights-selma]]. Names: Carmichael.'
+    n: '[[w.branch-at-canaans-edge]], 315–17. To check: Minnis to SNCC staff in Alabama, Sept. 4, 1965, SNCC Papers, King Library and Archives (cited by [[w.branch-at-canaans-edge]], 316); [[w.carson-in-struggle]], 165 (cited by [[w.branch-at-canaans-edge]], 315). See [[cal.1965-03-28.voting-rights-selma]]. Names: Carmichael, Jack Minnis.'
     src:
       c: d58011c4
       rows:
         - 'w.branch-at-canaans-edge 315–17: all'
         - 'via w.branch-at-canaans-edge 316 n.heres-what-ive: all'
-    tags: [name:carmichael-stokely, ok:result-form, a:place:alabama]
+    tags: [name:carmichael-stokely, ok:result-form, a:place:alabama, name:jack-minnis]
   - id: cal.1965-09-04.vietnam-air-war
     when: Sept. 4
     date: '1965-09-04'
@@ -1563,7 +1566,9 @@ entries:
     when: Sept. 6
     date: '1965-09-06'
     thread: foreign-aid
-    c: 'Foreign Assistance Act of 1965 signed, [79 Stat. 653](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg653.pdf): economic and military aid for fiscal 1966, one year''s authority. The conferees and their chairmen, Fulbright and Morgan, ask a review of the program; Johnson promises studies this fall.'
+    c: 'Foreign Assistance Act of 1965 signed: economic and military aid for fiscal 1966, one year''s authority. The conferees and their chairmen, Fulbright and Morgan, ask a review of the program; Johnson promises studies this fall.'
+    us_laws:
+      89-171: Foreign Assistance Act of 1965
     n: 'Statement by the President Upon Signing the Foreign Assistance Act, [1965 Pub. Papers 978](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=452) (Sept. 6, 1965). To check: [[w.ruttan-united-states-development-assistance]]. See [[cal.1964-10-07.foreign-aid]]. Names: Fulbright, Morgan, Johnson.'
     tags: [name:johnson-lyndon-b, name:fulbright-j-william, name:morgan-thomas-e]
     short: the Foreign Assistance Act of 1965
@@ -1641,12 +1646,12 @@ entries:
     src:
       c: 4e1bbb4e
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 755: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 755: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: 1, 2'
-        - 'w.yang-shangkun-riji II, 668: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1874: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 435: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1938: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 435: 1, 2'
+        - 'w.yang-shangkun-riji II, 668: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1938: 2'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:xiao-wangdong]
     time_range:
       - 1965-09-06T04:00Z
@@ -1915,7 +1920,7 @@ entries:
     src:
       c: af20b66b
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 755: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 755: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 476–77: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 49: 1'
     tags: [name:zhou-enlai, polity:prc, polity:pk, vis:only:prc+pk, name:raza-nawabzada-agha-mohammad, a:polity:in, a:polity:pk]
@@ -2157,7 +2162,7 @@ entries:
     thread: conservation
     c: Jackson Hole, Wyo., about 2:30. Lady Bird Johnson lands at Jackson Airport, by way of Kansas City with the press plane, Lynda Bird with her; Governor Clifford Hansen, Representative Teno Roncalio and Laurance and Mary Rockefeller meet her.
     n: '[[w.johnson-white-house-diary]], 317 (Mrs. Johnson''s account: Kansas City, the press plane; "about 2:30 we came in for a beautiful landing at Jackson Airport"; Hansen, Roncalio, the Rockefellers). The words: about 2:30 (317), Jackson Hole''s clock. Made public: 1970. Names: Lady Bird Johnson, Hansen, Roncalio, Rockefeller.'
-    tags: [name:johnson-lady-bird, name:hansen-clifford-p, name:rockefeller-laurance-s, state:wy, name:roncalio-teno, a:place:jackson-hole, a:place:kansas]
+    tags: [name:johnson-lady-bird, name:hansen-clifford-p, name:rockefeller-laurance-s, state:wy, name:roncalio-teno, a:place:jackson-hole, a:place:kansas-city]
     time_zone: America/Denver
   - id: cal.1965-09-07.czechoslovakia
     when: Sept. 7
@@ -2185,7 +2190,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev telephones Kosygin, Ustinov, Pigalev, Kulakov, Gromyko, Andropov, Dobrynin, Fedorenko and others. Callers: Tsinev, Tikhonov, N. A. Mikhailov, Grushevoi, Vorobyev (Krasnodar), Kovalenko (Orenburg), Usubaliyev (Frunze), Gimmel''farb and others.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 61 (Sept. 7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 61 (2016). Names: Brezhnev, Kosygin, Ustinov, Pigalev, Kulakov, Gromyko, Andropov, Dobrynin, Fedorenko, Tsinev, Tikhonov, N. A. Mikhailov, Grushevoi, Vorobyev, Kovalenko, Usubaliyev, Gimmel''farb.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:ustinov-dmitriy-f, name:p-f-pigalev, name:kulakov, name:gromyko-andrei, name:andropov-yuriy-vladimirovich, name:dobrynin-anatoly, name:fedorenko-nikolai-t, name:g-k-tsinev, name:tikhonov, name:mikhailov, name:k-s-grushevoi, name:vorobyev, name:kovalenko, name:t-u-usubaliyev, name:ya-m-gimmelfarb, vis:only:ussr, ok:fields-place, a:place:krasnodar]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:ustinov-dmitriy-f, name:p-f-pigalev, name:kulakov, name:gromyko-andrei, name:andropov-yuriy-vladimirovich, name:dobrynin-anatoly, name:fedorenko-nikolai-t, name:g-k-tsinev, name:tikhonov, name:mikhailov, name:k-s-grushevoi, name:vorobyev, name:kovalenko, name:t-u-usubaliyev, name:ya-m-gimmelfarb, vis:only:ussr, ok:fields-place, a:place:krasnodar, name:n-a-mikhailov]
   - id: cal.1965-09-07.china-leadership-14
     when: Sept. 7
     date: '1965-09-07'
@@ -2213,7 +2218,9 @@ entries:
     place: washington
     thread: transportation
     also: [cities-and-housing]
-    c: 'National Capital Transportation Act signed, [79 Stat. 663](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg663.pdf): rail rapid transit for Washington, mostly within the District, on the Agency''s plan of January 1965, not over $431 million, to be extended to Maryland and Virginia under a compact Maryland has approved.'
+    c: 'National Capital Transportation Act signed: rail rapid transit for Washington, mostly within the District, on the Agency''s plan of January 1965, not over $431 million, to be extended to Maryland and Virginia under a compact Maryland has approved.'
+    us_laws:
+      89-173: National Capital Transportation Act
     n: Letter to the President of the Senate and to the Speaker of the House on a Rapid Transit Program for the Nation's Capital, [1965 Pub. Papers 178](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=254) (Feb. 10, 1965); Remarks at the Signing of the National Capital Transportation Act, [1965 Pub. Papers 981](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=455) (Sept. 8, 1965). See [[cal.1963-05-27.transportation]].
     tags: [name:johnson-lyndon-b, a:place:washington, a:place:maryland, a:place:virginia]
     short: the National Capital Transportation Act
@@ -2295,7 +2302,7 @@ entries:
     src:
       c: 1b1e79d6
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 755: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 755: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 477: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 50: 1'
     tags: [name:zhou-enlai, polity:prc, polity:uar, name:kamal-amer, a:polity:prc, a:polity:ussr]
@@ -2454,7 +2461,9 @@ entries:
     time: 1965-09-09T14:06Z
     place: washington
     thread: cities-and-housing
-    c: 'Department of Housing and Urban Development Act signed in the Rose Garden, [79 Stat. 667](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg667.pdf): the eleventh executive department. The Housing and Home Finance Agency, the FHA, the Public Housing Administration, and the Federal National Mortgage Association go into it; in force in sixty days. No Secretary named.'
+    c: 'Department of Housing and Urban Development Act signed in the Rose Garden: the eleventh executive department. The Housing and Home Finance Agency, the FHA, the Public Housing Administration, and the Federal National Mortgage Association go into it; in force in sixty days. No Secretary named.'
+    us_laws:
+      89-174: Department of Housing and Urban Development Act
     n: 'Remarks at the Signing of Bill Establishing a Department of Housing and Urban Development, [1965 Pub. Papers 985](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=459) (Sept. 9, 1965). Opinion: [42 Op. Att''y Gen. 311](https://archive.org/details/op-atty-gen/042/page/n335/mode/1up) (1965), Katzenbach to the President, Nov. 23: documents the department''s personnel signed from Nov. 9, before a Secretary was appointed, bind the United States. [[w.califano-triumph-and-tragedy-of]], 126–27 (signed Sept. 9; Weaver expected). To check: [[w.gelfand-nation-of-cities]]; [[w.pritchett-robert-clifton-weaver-and]]. See [[cal.1962-02-21.program]]; [[cal.1965-06-16.cities-and-housing]]; [[cal.1965-08-10.cities-and-housing]].'
     tags: [name:johnson-lyndon-b]
   - id: cal.1965-09-09.european-community
@@ -2591,7 +2600,7 @@ entries:
     src:
       c: 3a463d39
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 62–63: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 62–63: 1, 2'
         - 'https://digitalarchive.umd.edu/document/122581: 1'
     tags: [name:brezhnev-leonid, name:ceausescu-nicolae, polity:ussr, polity:ro, a:place:moscow]
     time_range:
@@ -2696,12 +2705,12 @@ entries:
     place: peking
     thread: china-economy
     c: Peking 北京. Peng Zhen 彭真, with Zheng Tianxiang 郑天翔, Wan Li 万里, Chen Kehan 陈克寒, Zhao Fan 赵凡 and others, meets delegates from commerce to the Peking People's Congress, model units and workers invited to sit in, and hears their views.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 436. The words: 下午 (IV, 436). Made public: [[w.peng-zhen-nianpu-1902]], IV, 436 (2012; marking not seen). Names: Peng Zhen, Wan Li.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 436. The words: 下午 (IV, 436). Made public: [[w.peng-zhen-nianpu-1902]], IV, 436 (2012; marking not seen). Names: Peng Zhen, Wan Li, Chen Kehan.'
     src:
       c: 91a23abd
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 436: all'
-    tags: [polity:prc, name:peng-zhen, name:wan-li, a:place:peking]
+    tags: [polity:prc, name:peng-zhen, name:wan-li, a:place:peking, name:chen-kehan]
     time_range:
       - 1965-09-09T04:00Z
       - 1965-09-09T10:00Z
@@ -2832,7 +2841,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev receives Shelepin and Demichev, works on the speech for the Soviet–Romanian friendship rally, negotiates with Ceaușescu''s delegation and attends the reception at the Romanian embassy from 5 to 6:30. Callers: Podgorny (Minsk), Dement''yeva, G. V. Zimin, N. S. Ryzhov, Tsinev and Kulakov.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 62–63 (Sept. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 62–63 (2016). Names: Brezhnev, Shelepin, Demichev, Ceaușescu, Podgorny, Dement''yeva, G. V. Zimin, N. S. Ryzhov, Tsinev, Kulakov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:ceausescu-nicolae, name:podgorny-nikolai-v, name:r-f-dementyeva, name:zimin, name:ryzhov, name:g-k-tsinev, name:kulakov, vis:only:ussr, a:place:minsk]
+    tags: [polity:ussr, name:brezhnev-leonid, name:shelepin-aleksandr-n, name:demichev-pyotr-n, name:ceausescu-nicolae, name:podgorny-nikolai-v, name:r-f-dementyeva, name:zimin, name:ryzhov, name:g-k-tsinev, name:kulakov, vis:only:ussr, a:place:minsk, name:n-s-ryzhov]
     time_range:
       - 1965-09-09T11:00Z
       - 1965-09-09T19:30Z
@@ -2872,7 +2881,7 @@ entries:
     thread: economy
     also: [britain, france]
     c: 'Sterling.{1} London, late Sept. 9: the Bank of England and the Chancellor of the Exchequer complete a multilateral package of $900 million to $1 billion, from ten countries and the Bank for International Settlements;{2} the United States about $400 million, the Federal Reserve and the Exchange Stabilization Fund.{3} The Bank of France withdraws. The Federal Reserve Bank of New York buys sterling from the morning of Sept. 10.{4}'
-    n: '[FRUS 1964–68, XII, doc. 249](https://history.state.gov/historicaldocuments/frus1964-68v12/d249) (Barr to Johnson, Sept. 10). [[w.schwartz-lyndon-johnson-and-europe]], 81 (the package). [[w.gavin-gold-dollars-and-power]], 132 (the package, by Martin and the Bank of England). See [[cal.1965-08-05.economy]]. Check: Schwartz, 81, gives $925 million in all. Check: Gavin, 132, gives a $2.5 billion package, the "Cromer-Martin plan."'
+    n: '[FRUS 1964–68, XII, doc. 249](https://history.state.gov/historicaldocuments/frus1964-68v12/d249). [[w.schwartz-lyndon-johnson-and-europe]], 81 (the package). [[w.gavin-gold-dollars-and-power]], 132 (the package, by Martin and the Bank of England). See [[cal.1965-08-05.economy]]. Check: Schwartz, 81, gives $925 million in all. Check: Gavin, 132, gives a $2.5 billion package, the "Cromer-Martin plan."'
     src:
       c: cabc3bf0
       rows:
@@ -3123,7 +3132,7 @@ entries:
       c: f396b7c4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 51–52: 1, 2'
-        - 'w.chen-yi-nianpu 1120: ?'
+        - 'w.chen-yi-nianpu 1120: 1, 2'
     tags: [polity:prc, polity:ml, name:chen-yi, a:place:bamako]
     variants:
       - unit: '1'
@@ -3140,7 +3149,7 @@ entries:
     src:
       c: 4218e6f3
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1874: 1'
     tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, vis:only:prc, name:yuan-baohua]
   - id: cal.1965-09-10.china-leadership-5
@@ -3316,7 +3325,7 @@ entries:
     thread: vietnam
     also: [defense]
     c: 'McNamara to Wheeler on the Chiefs'' concept: recommendations for future operations "should be submitted for individual consideration as they are developed."{1} McNaughton, Sept. 8, had advised against approving it as a whole: blockade, mining, the Thai buildup "clearly controversial."{2} The same day Rusk, McNamara, McGeorge Bundy and Ball meet on the war; Rusk asks whether 200,000 men are needed.{3}'
-    n: '[FRUS 1964–68, III, doc. 136](https://history.state.gov/historicaldocuments/frus1964-68v03/d136) (McNaughton); [FRUS 1964–68, III, doc. 139](https://history.state.gov/historicaldocuments/frus1964-68v03/d139) (McGeorge Bundy to Johnson, Sept. 12, on the meeting). [[w.gibbons-u-s-government-and]], IV, 47–48, 72–73. To check: McNamara to the Chairman of the Joint Chiefs, "Concept for Vietnam," Sept. 11, 1965, National Archives, RG 330, JS ISA/EAP, Vietnam 381 (cited by [[w.gibbons-u-s-government-and]], IV, 48 n.11). Made public: FRUS 1964–68, III (1996). See [[cal.1965-08-27.vietnam]]. Names: McNamara, Wheeler, McNaughton, Rusk, McGeorge Bundy, Ball.'
+    n: '[FRUS 1964–68, III, doc. 136](https://history.state.gov/historicaldocuments/frus1964-68v03/d136); [FRUS 1964–68, III, doc. 139](https://history.state.gov/historicaldocuments/frus1964-68v03/d139) (McGeorge Bundy to Johnson, Sept. 12, on the meeting). [[w.gibbons-u-s-government-and]], IV, 47–48, 72–73. To check: McNamara to the Chairman of the Joint Chiefs, "Concept for Vietnam," Sept. 11, 1965, National Archives, RG 330, JS ISA/EAP, Vietnam 381 (cited by [[w.gibbons-u-s-government-and]], IV, 48 n.11). Made public: FRUS 1964–68, III (1996). See [[cal.1965-08-27.vietnam]]. Names: McNamara, Wheeler, McNaughton, Rusk, McGeorge Bundy, Ball.'
     src:
       c: 729c1aac
       rows:
@@ -3423,11 +3432,11 @@ entries:
     src:
       c: 1eb8f772
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: ?'
-        - 'w.yang-shangkun-riji II, 669: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1875: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 436–37: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1939: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: 1'
+        - 'w.yang-shangkun-riji II, 669: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1875: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 436–37: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1939: 1'
         - 'w.kang-sheng-nianpu 373: 2'
         - 'w.kang-sheng-nianpu 373: ?'
         - 'via w.kang-sheng-nianpu 373 n.1860: 1, 2'
@@ -3442,18 +3451,23 @@ entries:
     date: '1965-09-11'
     place: peking
     thread: china-third-front
-    c: 'Peking, the Great Hall. Peng Zhen tells Peng Dehuai, brought from house arrest outside the city, that Mao and the Center will send him to the third front as deputy to Li Jingquan. Peng Dehuai objects, and says he will do what the Party decides.{1} The morning, in the Jiangsu Hall, Peng Zhen speaking for the Center; Qiao Mingfu and Jia Zhen, deputy head of the Higher Party School, present.{2} Peng Dehuai: a Communist, he obeys; but he has erred and no one heeds him; he had asked to investigate in the villages, and asks not to go to the third front, having no experience of it. The Military Commission''s enlarged meeting charged him with "mountain-stronghold" sectarianism, Liu Shaoqi at the meeting of ten thousand with illicit relations with foreign countries. Peng Zhen: the verdict cannot be reversed; go and work in peace. Peng Dehuai: let the Ninth Congress next year remove him from the Politburo.{3}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 441; [[w.peng-zhen-nianpu-1902]], IV, 436 (Sept. 11, 1965, morning; the Jiangsu Hall of the Great Hall of the People; Peng Zhen, for the Center, tells Peng Dehuai he is to go to Sichuan as deputy commander of the third-front construction committee; Qiao Mingfu 乔明甫 and Jia Zhen 贾震, deputy head of the Higher Party School, there; Peng then reports the talk to Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Lin Biao, Deng Xiaoping, He Long, Kang Sheng, Luo Ruiqing, Li Jingquan and others); [[w.peng-dehuai-nianpu]], 786–87 (Sept. 11, 1965, morning: to the Great Hall of the People 人民大会堂 with Jia Zhen 贾震; Peng Zhen 彭真, for the Center: he is to go to the third front 三线 as deputy commander, Li Jingquan 李井泉 commander; Peng Dehuai 彭德怀: a Communist, he will go where sent, but no one heeds an erring man; he asks to investigate in the villages instead, having no experience; on the forty days of criticism at Yan''an 延安 and the Korean War; on the Military Commission''s charge of "mountain-stronghold" sectarianism and Liu Shaoqi''s 刘少奇 "illicit relations with foreign countries" at the conference of seven thousand; Peng Zhen: the verdict cannot be reversed; go and work in peace; Peng Dehuai: after his removal as vice-premier this is natural; let the Ninth Congress next year remove him from the Politburo); [[w.peng-zhen-nianpu-1902]], IV, 436; [[w.peng-dehuai-nianpu]], 786–87; [[w.kang-sheng-nianpu]], 373 (the talk). Made public: 1993 ([[w.yanjiushi-zhonggong-dangshi-zhongda-shijian]]). Check: the note''s "conference of seven thousand": the Peng Dehuai chronology, 787, has Liu Shaoqi''s charge made at "the meeting of ten thousand.". To check: [[w.macfarquhar-origins-of-the-cultural]], II, 234–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.72); [[w.yanjiushi-zhonggong-dangshi-zhongda-shijian]], 320–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.73). Names: Peng Zhen, Peng Dehuai, Mao Zedong, Li Jingquan, Qiao Mingfu, Liu Shaoqi, Jia Zhen.'
+    c: 'Peking, the Great Hall.{4} Peng Zhen tells Peng Dehuai, brought from house arrest outside the city, that Mao and the Center will send him to the third front as deputy to Li Jingquan.{5} Peng Dehuai objects, and says he will do what the Party decides.{6} The morning, in the Jiangsu Hall, Peng Zhen speaking for the Center; Qiao Mingfu and Jia Zhen, deputy head of the Higher Party School, present.{2} Peng Dehuai: a Communist, he obeys; but he has erred and no one heeds him; he had asked to investigate in the villages, and asks not to go to the third front, having no experience of it. The Military Commission''s enlarged meeting charged him with "mountain-stronghold" sectarianism, Liu Shaoqi at the meeting of ten thousand with illicit relations with foreign countries. Peng Zhen: the verdict cannot be reversed; go and work in peace. Peng Dehuai: let the Ninth Congress next year remove him from the Politburo.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 441; [[w.peng-zhen-nianpu-1902]], IV, 436 (Sept. 11, 1965, morning; the Jiangsu Hall of the Great Hall of the People; Peng Zhen, for the Center, tells Peng Dehuai he is to go to Sichuan as deputy commander of the third-front construction committee; Qiao Mingfu 乔明甫 and Jia Zhen 贾震, deputy head of the Higher Party School, there; Peng then reports the talk to Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Lin Biao, Deng Xiaoping, He Long, Kang Sheng, Luo Ruiqing, Li Jingquan and others); [[w.peng-dehuai-nianpu]], 786–87 (Sept. 11, 1965, morning: to the Great Hall of the People 人民大会堂 with Jia Zhen 贾震; Peng Zhen 彭真, for the Center: he is to go to the third front 三线 as deputy commander, Li Jingquan 李井泉 commander; Peng Dehuai 彭德怀: a Communist, he will go where sent, but no one heeds an erring man; he asks to investigate in the villages instead, having no experience; on the forty days of criticism at Yan''an 延安 and the Korean War; on the Military Commission''s charge of "mountain-stronghold" sectarianism and Liu Shaoqi''s 刘少奇 "illicit relations with foreign countries" at the conference of seven thousand; Peng Zhen: the verdict cannot be reversed; go and work in peace; Peng Dehuai: after his removal as vice-premier this is natural; let the Ninth Congress next year remove him from the Politburo); [[w.peng-zhen-nianpu-1902]], IV, 436; [[w.peng-dehuai-nianpu]], 786–87; [[w.kang-sheng-nianpu]], 373 (the talk); [[w.qian-xiangli-lishi-de-bianju]], 478 (Peng sent to the Southwest as a deputy for the third front). Made public: 1993 ([[w.yanjiushi-zhonggong-dangshi-zhongda-shijian]]). Check: the note''s "conference of seven thousand": the Peng Dehuai chronology, 787, has Liu Shaoqi''s charge made at "the meeting of ten thousand.". To check: [[w.macfarquhar-origins-of-the-cultural]], II, 234–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.72); [[w.yanjiushi-zhonggong-dangshi-zhongda-shijian]], 320–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.73). Names: Peng Zhen, Peng Dehuai, Mao Zedong, Li Jingquan, Qiao Mingfu, Liu Shaoqi, Jia Zhen.'
     src:
       c: 44ce6f45
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 441: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.72: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.73: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 441: 4, 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.72: 4, 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.73: 4, 5, 6'
         - 'w.peng-dehuai-nianpu 786–87: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 436: 2'
         - 'w.peng-dehuai-nianpu 786–87: 3'
         - 'w.kang-sheng-nianpu 373: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 478: 5'
     tags: [polity:prc, name:peng-zhen, name:peng-dehuai, name:mao-zedong, name:li-jingquan, vis:only:prc, name:qiao-mingfu, name:liu-shaoqi, ok:note-substance, name:jia-zhen, a:place:peking, a:place:jiangsu]
     time_range:
       - 1965-09-10T22:00Z
@@ -3637,7 +3651,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev sees off the Romanian delegation at 11 a.m. and at 11:30 flies to Lanskoye; he telephones Kosygin. Callers: Podgorny (from Yerevan), Ponomarev, Kulakov, Chernenko, Murav''yeva, Lubennikov, Rudenko, N. S. Ryzhov, General Zimin, Admiral Kholostyakov, Dobrovol''sky (Moldavian mission) and Kolodyazhny.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 63 (Sept. 11). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 63 (2016). Names: Brezhnev, Kosygin, Podgorny, Ponomarev, Kulakov, Chernenko, Murav''yeva, Lubennikov, Rudenko, N. S. Ryzhov, Zimin, Kholostyakov, Dobrovol''sky, Kolodyazhny. Check: the place of Lanskoye.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:ponomarev-boris-n, name:kulakov, name:chernenko-konstantin-u, name:muravyeva, name:lubennikov, name:rudenko, name:ryzhov, name:zimin, name:kholostyakov, name:n-n-dobrovolsky, name:kolodyazhny, vis:only:ussr, a:polity:ro]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:ponomarev-boris-n, name:kulakov, name:chernenko-konstantin-u, name:muravyeva, name:lubennikov, name:rudenko, name:ryzhov, name:zimin, name:kholostyakov, name:n-n-dobrovolsky, name:kolodyazhny, vis:only:ussr, a:polity:ro, name:n-s-ryzhov]
     time_range:
       - 1965-09-11T08:00Z
       - 1965-09-11T08:30Z
@@ -3809,8 +3823,8 @@ entries:
     date: '1965-09-12'
     thread: china-economy
     c: 'Zhu De 朱德 hears Lin Haiyun 林海云, acting Minister of Foreign Trade 外贸部. His remarks: the foreign trade departments are to work with the supply and marketing cooperatives 供销社, which are the ones truly close to the masses; some export goods must be bought through them.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1939. Made public: 2016. Names: Zhu De.'
-    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1939. Made public: 2016. Names: Zhu De, Lin Haiyun.'
+    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:lin-haiyun]
   - id: cal.1965-09-12.soviet-union-leadership
     when: Sept. 12
     date: '1965-09-12'
@@ -3848,7 +3862,7 @@ entries:
     thread: vietnam
     also: [defense]
     c: 'Johnson''s luncheon, 1:16 to 2:20 p.m., with Rusk, McNamara, McGeorge Bundy, Raborn, Ball, Moyers and Califano. McNamara: the Chiefs'' program of Sept. 2, the SAM sites, the airfields with IL-28s, targets near Hanoi, Haiphong and China, a "significant escalation," premature; Rusk agrees.{1} Two bridges toward China, one day each; Johnson approves.{2}'
-    n: '[FRUS 1964–68, III, doc. 140](https://history.state.gov/historicaldocuments/frus1964-68v03/d140) (Califano''s notes). [[w.gibbons-u-s-government-and]], IV, 73. Made public: FRUS 1964–68, III (1996). Names: Johnson, Rusk, McNamara, McGeorge Bundy, Raborn, Ball, Moyers, Califano.'
+    n: '[FRUS 1964–68, III, doc. 140](https://history.state.gov/historicaldocuments/frus1964-68v03/d140). [[w.gibbons-u-s-government-and]], IV, 73. Made public: FRUS 1964–68, III (1996). Names: Johnson, Rusk, McNamara, McGeorge Bundy, Raborn, Ball, Moyers, Califano.'
     src:
       c: 2012cfad
       rows:
@@ -3903,7 +3917,7 @@ entries:
     src:
       c: 2cf19529
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1873: 1'
         - 'w.kang-sheng-nianpu 373: 2'
         - 'w.kang-sheng-nianpu 373: ?'
@@ -4098,7 +4112,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 368: 1'
         - 'via w.branch-at-canaans-edge 368 n.as-a-consequence: 1'
-        - 'w.churchill-cointelpro-papers 366 n.5: ?'
+        - 'w.churchill-cointelpro-papers 366 n.5: 1'
         - 'w.sen-church-final-report-book-ii 109: 2'
         - 'w.sen-church-final-report-book-iii 286–87, 299: 1, 2'
         - 'w.sen-church-final-report-book-iii 287: 3'
@@ -4249,7 +4263,7 @@ entries:
     src:
       c: 478cad6a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 755: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 755: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 477: 1'
     tags: [name:zhou-enlai, polity:prc, polity:ml, name:kouyate, a:polity:ml]
     time_zone: Asia/Shanghai
@@ -4429,10 +4443,10 @@ entries:
         - 'w.mann-grand-delusion 473–74: 1, 2, 6, 7, 5'
         - 'via w.mann-grand-delusion 474 n.46: 1, 2, 6, 7'
         - 'via w.mann-grand-delusion 474 n.45: 5'
-        - 'w.woods-fulbright 384–85: ?'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-1.pdf#page=22: 1, 2, 6, 7'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-1.pdf#page=21: 1, 2, 6, 7'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v09/d51: 3'
+        - 'w.woods-fulbright 384–85: 1, 6'
     tags: [name:fulbright-j-william, name:selden-armistead-i-jr, a:polity:do]
     short: Fulbright's speech
     time_range:
@@ -4492,13 +4506,13 @@ entries:
     follows:
       - cal.1965-09-15.latin-america
     c: 'The Senate, after Fulbright''s speech. Long: "I thank the merciful Lord that our President possesses a sense of urgency and that he possesses initiative." Smathers: "What is wrong with trying to save a country from communism?"'
-    n: '[111 Cong. Rec. 23,862, 23,865](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-1.pdf#page=28) (1965). [[w.mann-grand-delusion]], 474–75. After the speech: [[cal.1965-09-15.latin-america]]. See [[cal.1965-09-15.latin-america]]. Names: Long, Smathers.'
+    n: '[111 Cong. Rec. 23,862, 23,865](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-1.pdf#page=28) (1965). [[w.mann-grand-delusion]], 474–75. After the speech: [[cal.1965-09-15.latin-america]]. See [[cal.1965-09-15.latin-america]]. Names: Long, Smathers, Fulbright.'
     src:
       c: de0e4e25
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-1.pdf#page=28: all'
         - 'w.mann-grand-delusion 474–75: all'
-    tags: [name:long-russell-b, name:smathers-george-a, a:polity:do]
+    tags: [name:long-russell-b, name:smathers-george-a, a:polity:do, name:fulbright-j-william]
     time_range:
       - 1965-09-15T18:00Z
       - 1965-09-15T21:00Z
@@ -4705,8 +4719,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 15, 1965: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 755: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1875: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1939: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1875: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1939: 1'
     tags: [name:mao-zedong, polity:prc, vis:only:prc]
     time_band: morning
     time_range:
@@ -4756,13 +4770,13 @@ entries:
     follows:
       - cal.1965-09-15.china-leadership-13
     c: Chen Yi visits Guinea. President Sékou Touré receives him; Foreign Minister Lansana Béavogui holds talks with him.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 53 (Sept. 15–17, 1965); [[w.chen-yi-nianpu]], 1121–22 (Sept. 15, 1965, Chen Yi reaches Conakry; in the afternoon Sékou Touré 塞古·杜尔 receives him, and talks follow; the talks with Touré continue on Sept. 16, morning and afternoon, and end that evening). Names: Chen Yi.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 53 (Sept. 15–17, 1965); [[w.chen-yi-nianpu]], 1121–22 (Sept. 15, 1965, Chen Yi reaches Conakry; in the afternoon Sékou Touré 塞古·杜尔 receives him, and talks follow; the talks with Touré continue on Sept. 16, morning and afternoon, and end that evening). Names: Chen Yi, Lansana Béavogui.'
     src:
       c: e312f79a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 53: all'
         - 'w.chen-yi-nianpu 1121–22: ?'
-    tags: [polity:prc, polity:gn, name:chen-yi, a:polity:gn, name:toure-ahmed-sekou]
+    tags: [polity:prc, polity:gn, name:chen-yi, a:polity:gn, name:toure-ahmed-sekou, name:lansana-beavogui]
   - id: cal.1965-09-15.china-leadership-5
     when: Sept. 15
     date: '1965-09-15'
@@ -5249,7 +5263,7 @@ entries:
     place: geneva
     thread: trade
     c: The United States tables its Kennedy Round agricultural offers, canned pork's duty cut among them, on the headnote that other principal countries table offers of equal coverage and liberalization, or it withdraws them in whole or part.
-    n: Memorandum from Roth to Johnson, Aug. 2, 1966, [FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316) (the headnote); memorandum from Freeman to Johnson, Aug. 1, 1966, [FRUS 1964–68, VIII, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v08/d315) ("last September", canned pork).
+    n: '[FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316) (the headnote); [FRUS 1964–68, VIII, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v08/d315) ("last September", canned pork).'
     tags: [a:polity:us]
   - id: cal.1965-09-16.soviet-union-publishing
     when: Sept. 16
@@ -5417,7 +5431,7 @@ entries:
     src:
       c: 24516aca
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 756: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 756: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 477–78: 1'
     tags: [name:zhou-enlai, polity:prc, polity:id, vis:only:prc+id, name:dani-omar, name:sukarno, name:subandrio, a:polity:id]
     time_zone: Asia/Shanghai
@@ -5431,11 +5445,11 @@ entries:
     src:
       c: a461b77a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 756: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 756: 1'
         - 'w.zhou-enlai-waijiao-huodong 478: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1873: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 438: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 438: 1'
         - 'w.kang-sheng-nianpu 373: 2'
         - 'w.kang-sheng-nianpu 373: ?'
         - 'via w.kang-sheng-nianpu 373 n.1862: 1, 2'
@@ -5479,8 +5493,8 @@ entries:
     thread: china-foreign
     also: [guinea]
     c: Chen Yi 陈毅 leaves Conakry 科纳克里 for home, cabling Lansana Béavogui 朗萨纳·贝阿沃吉, Guinea's Foreign Minister, his thanks for the welcome.
-    n: '[[w.chen-yi-nianpu]], 1122. The words: 上午 (1122). Names: Chen Yi.'
-    tags: [polity:prc, polity:gn, name:chen-yi, a:place:conakry, a:polity:gn]
+    n: '[[w.chen-yi-nianpu]], 1122. The words: 上午 (1122). Names: Chen Yi, Lansana Béavogui.'
+    tags: [polity:prc, polity:gn, name:chen-yi, a:place:conakry, a:polity:gn, name:lansana-beavogui]
     time_range:
       - 1965-09-17T06:00Z
       - 1965-09-17T12:00Z
@@ -5517,8 +5531,13 @@ entries:
     when: Sept. 17
     date: '1965-09-17'
     thread: elections-1968-nixon
-    c: At the Bedford Golf Club, Nixon speaks to the Advanced Donors of the United Funds of Northern Westchester, business chiefs and editors among them, on voluntary action for community problems, lacklustre and muddling figures; asked then by Hobart Lewis of *Reader's Digest* to give observations on a recent trip to Vietnam, Nixon speaks without notes of talks with world leaders, commanders and frontline troops. The audience, transfixed, stands and applauds at length.
-    n: '[[w.aitken-nixon]], ch. 15 at n.35 (Tom Evans''s account; Evans drafted the speech and drove up with Nixon). Made public: Aitken, 1993. To check: Evans, *Nixon Mudge Rose* (unpublished ms), 138–9 (cited by [[w.aitken-nixon]], ch. 15 n.35). Names: Nixon, Evans, Lewis.'
+    c: At the Bedford Golf Club, Nixon speaks to the Advanced Donors of the United Funds of Northern Westchester, business chiefs and editors among them, on voluntary action for community problems, lacklustre and muddling figures; when Hobart Lewis of *Reader's Digest* then invites those present to stay for observations on a recent trip to Vietnam, Nixon speaks without notes of talks with world leaders, commanders and frontline troops. The audience, transfixed, stands and applauds at length.
+    n: '[[w.aitken-nixon]], ch. 15 at n.35 (Tom Evans''s account; Evans drafted the speech and drove up with Nixon). Made public: Aitken, 1993. To check: Evans, *Nixon Mudge Rose* (unpublished ms), 138–9 (cited by [[w.aitken-nixon]], ch. 15 n.35). Names: Nixon, Evans, Lewis. Aitken, ch. 15 at n.35, has Lewis invite those present to stay.'
+    src:
+      c: f88470b7
+      rows:
+        - 'w.aitken-nixon ch. 15 at n.35: ?'
+        - 'via x.undated.tom-evans-nixon-mudge-rose-ms: A, B, C'
     tags: [name:nixon-richard-m, name:tom-evans, name:hobart-lewis]
   - id: cal.1965-09-17.soviet-union-leadership-2
     when: Sept. 17
@@ -5538,7 +5557,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev telephones Kosygin, Mikoyan, Andropov, Demichev, Gromyko, Ponomarev, Zimyanin and Ustinov. Callers: Kirilenko (Gagra), Kulakov, Savinkin, Kapitonov, Karlov, L. N. Yefremov, Georgiyev (Barnaul), Yunak (Tula), Lavrent''yev (Novosibirsk), Tabeyev (Kazan), Shurygin (Volgograd), Kolomiets, Etmekdzhiyan, N. S. Ryzhov, V. V. Kuznetsov, Tsinev, Kirichenko, Petukhov (Kirov) and Sizov (Kurgan).'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 66 (Sept. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 66 (2016). Names: Brezhnev, Kosygin, Mikoyan, Andropov, Demichev, Gromyko, Ponomarev, Zimyanin, Ustinov, Kirilenko, Kulakov, Savinkin, Kapitonov, Karlov, L. N. Yefremov, Georgiyev, Yunak, Lavrent''yev, Tabeyev, Shurygin, Kolomiets, Etmekdzhiyan, N. S. Ryzhov, V. V. Kuznetsov, Tsinev, Kirichenko, Petukhov, Sizov.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:mikoyan-anastas, name:andropov-yuriy-vladimirovich, name:demichev-pyotr-n, name:gromyko-andrei, name:ponomarev-boris-n, name:zimyanin-mikhail-v, name:ustinov-dmitriy-f, name:kirilenko-andrei-p, name:kulakov, name:savinkin, name:kapitonov, name:karlov, name:l-n-yefremov, name:georgiyev, name:i-kh-yunak, name:m-a-lavrentyev, name:f-a-tabeyev, name:v-a-shurygin, name:kolomiets, name:etmekdzhiyan, name:ryzhov, name:kuznetsov-vasily-v, name:g-k-tsinev, name:kirichenko-aleksei-i, name:petukhov, name:g-f-sizov, vis:only:ussr, ok:fields-place, a:place:gagra, a:place:novosibirsk, a:place:volgograd]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:mikoyan-anastas, name:andropov-yuriy-vladimirovich, name:demichev-pyotr-n, name:gromyko-andrei, name:ponomarev-boris-n, name:zimyanin-mikhail-v, name:ustinov-dmitriy-f, name:kirilenko-andrei-p, name:kulakov, name:savinkin, name:kapitonov, name:karlov, name:l-n-yefremov, name:georgiyev, name:i-kh-yunak, name:m-a-lavrentyev, name:f-a-tabeyev, name:v-a-shurygin, name:kolomiets, name:etmekdzhiyan, name:ryzhov, name:kuznetsov-vasily-v, name:g-k-tsinev, name:kirichenko-aleksei-i, name:petukhov, name:g-f-sizov, vis:only:ussr, ok:fields-place, a:place:gagra, a:place:novosibirsk, a:place:volgograd, name:n-s-ryzhov]
   - id: cal.1965-09-18.vietnam
     when: Sept. 18
     date: '1965-09-18'
@@ -5722,10 +5741,10 @@ entries:
     place: peking
     thread: china-third-front
     also: [china-liu]
-    c: The Central Work Conference opens, Beijing (to Oct. 12);{1} Mao attends the opening plenary in the Henan Hall, Liu Shaoqi presiding, Deng Xiaoping on the order of business, Yu Qiuli on the Third Plan and 1966.{2} By the chronology's account of the whole conference, it approves the 1966 plan outline (agriculture first, a campaign to produce and save);{3} the Third Plan's guiding idea of "defense first, the third front quickened, industry gradually redistributed";{4} fixed grain purchases for three years, "grain stored with the people"; 20 billion yuan to adjust prices over the plan; Party members to be recruited, with care, where the four-cleans are done.{5} Mao on war (below).{8}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 18, 1965 (the session), and Sept. 18–Oct. 12, 1965 (the conference). [[w.zhou-enlai-nianpu-1949]], II, 756 (Sept. 18–Oct. 12, 1965: Zhou attends the Central Work Conference, which takes up the 1966 plan and the long-term plan, approves the Planning Commission''s 1966 outline, stresses that provincial, prefectural, county and commune committees put farming first, and agrees the Third Plan''s line: national defense first, speed third-front building, change industrial layout by degrees); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 625–26 (Sept. 18–Oct. 12, 1965; Liu presides at the opening session, Sept. 18, which hears Yu Qiuli report on the Third Five-Year Plan and the 1966 plan; he takes no part in the later stage of the conference, being engaged with Sihanouk and other foreign guests); [[w.macfarquhar-maos-last-revolution]], 308–09 (at a Central Work Conference in the autumn of 1965 national defense, the Third Front with it, is made the first priority of the Third Five-Year Plan, 1966–70); [[w.yang-shangkun-riji]], II, 671 (Sept. 18, 1965; the work conference''s first plenary that afternoon: Liu presides, Deng explains the agenda, Yu Qiuli the plan; adjourned at 6; Mao and the Henan Hall not named; the words: 下午中央工作会议开第一次大会，由少奇同志主持); [[w.deng-xiaoping-nianpu-1904]], III, 1875 (Sept. 18–Oct. 12, 1965; Deng attends the Central Work Conference 中央工作会议; on the afternoon of the 18th at the plenary he explains the agenda; the conference approves the State Planning Commission''s outline of the 1966 plan and agrees to the Third Five-Year Plan''s guideline ''national defense first, speed up the third front, gradually change the industrial layout'', and decides to recruit Party members actively and prudently where the ''four clean-ups'' have been done, so that each production team of the rural communes has a Party group or a member); [[w.mao-zedong-zhuan]], VI, ch. 74 (Sept. 18–Oct. 12 the Central Work Conference at Peking: the Third Plan and the 1966 plan; the outline of the 1966 plan approved). [[w.peng-zhen-nianpu-1902]], IV, 438–39 (Sept. 18–Oct. 12, 1965; Peng Zhen at the work conference: the 1966 plan and the long-term plan; the State Planning Commission''s outline for 1966 approved; agriculture first for the province, prefecture, county and commune committees; a mass campaign to raise output and save; the Third Plan''s line, defense first, the third front quickened, industry''s layout changed by stages; procurement fixed for three years, grain stored with the people; 20 billion yuan in the Third Plan to adjust prices, farm inputs and some consumer goods cheaper; Party members admitted, actively and carefully, where the four clean-ups are done, a Party group or member in every production team); [[w.jian-zhou-enlai]], 529 (a series of meetings in Peking from Sept. 18, for nearly a month; Mao''s words at them: "Before long I will depart to see Marx. How may I report to him? You make me carry a capitalist tail with me; I will not accept that! ... If the Central Committee becomes revisionist, I will rebel!"; not the day of the words); [[w.pu-weihua-zalan-jiu-shijie]], 20 (at the September conference Mao proposes, given the danger of war, that Peng Dehuai, Huang Kecheng and Xi Zhongxun not stay in the capital but be sent out to posts in the provinces); [[w.liu-jixian-ye-jianying-nianpu]], II, 931 (Sept. 18–Oct. 12, 1965; Ye Jianying 叶剑英 at the Central Work Conference 中共中央工作会议 in Peking 北京, chiefly on the 1966 economic plan and the long-term plan; it approves the State Planning Commission''s outline of the 1966 plan); [[w.chen-yun-nianpu-xiuding]], III, 150 (Sept. 18–Oct. 12, on the 1966 plan and the long-term plans; Mao, during it, raises again revisionism at the Center: if the Center goes revisionist the provinces may rebel, and wrong orders from the Center, the bureaus or the provincial committees need not be carried out; Chen Yun absent, ill); [[w.zhu-de-nianpu-xinbian]], III, 1939 (Sept. 18–Oct. 12, 1965; Zhu De 朱德 attends the Central Work Conference 中共中央工作会议 in Peking 北京, chiefly on the Third Five-Year Plan 第三个五年计划 and the 1966 plan, and on finance and trade and Party building; Mao Zedong 毛泽东 in his talks during it: the Center 中共中央 may go revisionist, and if it does the provinces may rebel; what is wrong need not be carried out, whoever says it); [[w.qian-xiangli-lishi-de-bianju]], 410, 525–26; [[w.qian-xiangli-lishi-de-bianju]], 410. Made public: 1996. To check: Zheng Qian, "60 niandai mo Zhongguo beizhan miwen", in [[w.gongheguo-zhongda-shijian-he]], II, 625–58 (cited by [[w.macfarquhar-maos-last-revolution]], 309 n.7); [[w.xianzhi-mao-zedong-zhuan-1949]], 1396 (cited by [[w.jian-zhou-enlai]], 529 n.45). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Yu Qiuli.'
+    c: The Central Work Conference opens, Beijing (to Oct. 12);{1} Mao attends the opening plenary in the Henan Hall, Liu Shaoqi presiding, Deng Xiaoping on the order of business, Yu Qiuli on the Third Plan and 1966.{2} By the chronology's account of the whole conference, it approves the 1966 plan outline (agriculture first, a campaign to produce and save);{3} the Third Plan's guiding idea of "defense first, the third front quickened, industry gradually redistributed";{4} fixed grain purchases for three years, "grain stored with the people"; 20 billion yuan to adjust prices over the plan; Party members to be recruited, with care, where the four-cleans are done.{5} Mao on war (below).{8} At the conference Mao proposes that, with war a danger, Peng Dehuai, Huang Kecheng and Xi Zhongxun not stay in the capital but be sent to posts in the provinces.{9}
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 18, 1965 (the session), and Sept. 18–Oct. 12, 1965 (the conference). [[w.zhou-enlai-nianpu-1949]], II, 756 (Sept. 18–Oct. 12, 1965: Zhou attends the Central Work Conference, which takes up the 1966 plan and the long-term plan, approves the Planning Commission''s 1966 outline, stresses that provincial, prefectural, county and commune committees put farming first, and agrees the Third Plan''s line: national defense first, speed third-front building, change industrial layout by degrees); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 625–26 (Sept. 18–Oct. 12, 1965; Liu presides at the opening session, Sept. 18, which hears Yu Qiuli report on the Third Five-Year Plan and the 1966 plan; he takes no part in the later stage of the conference, being engaged with Sihanouk and other foreign guests); [[w.macfarquhar-maos-last-revolution]], 308–09 (at a Central Work Conference in the autumn of 1965 national defense, the Third Front with it, is made the first priority of the Third Five-Year Plan, 1966–70); [[w.yang-shangkun-riji]], II, 671 (Sept. 18, 1965; the work conference''s first plenary that afternoon: Liu presides, Deng explains the agenda, Yu Qiuli the plan; adjourned at 6; Mao and the Henan Hall not named; the words: 下午中央工作会议开第一次大会，由少奇同志主持); [[w.deng-xiaoping-nianpu-1904]], III, 1875 (Sept. 18–Oct. 12, 1965; Deng attends the Central Work Conference 中央工作会议; on the afternoon of the 18th at the plenary he explains the agenda; the conference approves the State Planning Commission''s outline of the 1966 plan and agrees to the Third Five-Year Plan''s guideline ''national defense first, speed up the third front, gradually change the industrial layout'', and decides to recruit Party members actively and prudently where the ''four clean-ups'' have been done, so that each production team of the rural communes has a Party group or a member); [[w.mao-zedong-zhuan]], VI, ch. 74 (Sept. 18–Oct. 12 the Central Work Conference at Peking: the Third Plan and the 1966 plan; the outline of the 1966 plan approved). [[w.peng-zhen-nianpu-1902]], IV, 438–39 (Sept. 18–Oct. 12, 1965; Peng Zhen at the work conference: the 1966 plan and the long-term plan; the State Planning Commission''s outline for 1966 approved; agriculture first for the province, prefecture, county and commune committees; a mass campaign to raise output and save; the Third Plan''s line, defense first, the third front quickened, industry''s layout changed by stages; procurement fixed for three years, grain stored with the people; 20 billion yuan in the Third Plan to adjust prices, farm inputs and some consumer goods cheaper; Party members admitted, actively and carefully, where the four clean-ups are done, a Party group or member in every production team); [[w.jian-zhou-enlai]], 529 (a series of meetings in Peking from Sept. 18, for nearly a month; Mao''s words at them: "Before long I will depart to see Marx. How may I report to him? You make me carry a capitalist tail with me; I will not accept that! ... If the Central Committee becomes revisionist, I will rebel!"; not the day of the words); [[w.pu-weihua-zalan-jiu-shijie]], 20 (at the September conference Mao proposes, given the danger of war, that Peng Dehuai, Huang Kecheng and Xi Zhongxun not stay in the capital but be sent out to posts in the provinces); [[w.liu-jixian-ye-jianying-nianpu]], II, 931 (Sept. 18–Oct. 12, 1965; Ye Jianying 叶剑英 at the Central Work Conference 中共中央工作会议 in Peking 北京, chiefly on the 1966 economic plan and the long-term plan; it approves the State Planning Commission''s outline of the 1966 plan); [[w.chen-yun-nianpu-xiuding]], III, 150 (Sept. 18–Oct. 12, on the 1966 plan and the long-term plans; Mao, during it, raises again revisionism at the Center: if the Center goes revisionist the provinces may rebel, and wrong orders from the Center, the bureaus or the provincial committees need not be carried out; Chen Yun absent, ill); [[w.zhu-de-nianpu-xinbian]], III, 1939 (Sept. 18–Oct. 12, 1965; Zhu De 朱德 attends the Central Work Conference 中共中央工作会议 in Peking 北京, chiefly on the Third Five-Year Plan 第三个五年计划 and the 1966 plan, and on finance and trade and Party building; Mao Zedong 毛泽东 in his talks during it: the Center 中共中央 may go revisionist, and if it does the provinces may rebel; what is wrong need not be carried out, whoever says it); [[w.qian-xiangli-lishi-de-bianju]], 410, 525–26; [[w.qian-xiangli-lishi-de-bianju]], 410. Made public: 1996. To check: Zheng Qian, "60 niandai mo Zhongguo beizhan miwen", in [[w.gongheguo-zhongda-shijian-he]], II, 625–58 (cited by [[w.macfarquhar-maos-last-revolution]], 309 n.7); [[w.xianzhi-mao-zedong-zhuan-1949]], 1396 (cited by [[w.jian-zhou-enlai]], 529 n.45). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Yu Qiuli, Peng Dehuai, Huang Kecheng, Xi Zhongxun.'
     src:
-      c: e4da8140
+      c: 20aece66
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 756: 1, 3, 4'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 625–26: 1, 2'
@@ -5733,18 +5752,18 @@ entries:
         - 'w.yang-shangkun-riji II, 671: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1875: 1'
         - 'w.mao-zedong-zhuan VI, ch. 74: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 438–39: ?'
-        - 'w.jian-zhou-enlai 529: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 20: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 931: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 150: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1939: ?'
         - 'w.qian-xiangli-lishi-de-bianju 410, 525–26: 1, 2, 3, 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 438–39: 1, 3, 4, 5'
+        - 'w.jian-zhou-enlai 529: 1'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 931: 1, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 150: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1939: 1'
+        - 'w.pu-weihua-zalan-jiu-shijie 20: 9'
     gloss:
       title: Estimates
       text:
         - Bu Weihua, after Wu Li's economic history, puts China's gross output value of industry and agriculture in 1965, at the end of the readjustment of 1961–65, at 59 percent above 1957's, agriculture's at 10 percent above, industry's at 98 percent ([[w.pu-weihua-zalan-jiu-shijie]], 1, citing [[w.zhonghua-renmin-gongheguo-jingji-1999]], I, 613).
-    tags: [name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, polity:prc, vis:only:prc, name:yu-qiuli, a:place:peking, a:place:henan]
+    tags: [name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, polity:prc, vis:only:prc, name:yu-qiuli, a:place:peking, a:place:henan, name:peng-dehuai, name:huang-kecheng, name:xi-zhongxun]
   - id: cal.1965-09-18.china-mao
     when: Sept. 18
     date: '1965-09-18'
@@ -5753,12 +5772,12 @@ entries:
     also: [china-army, vietnam]
     part_of: cal.1965-09-18.china-leadership
     c: 'At the opening of the Central Work Conference: Mao on war: prepare for a big war and an atomic bomb; "lure the enemy in deep"; "shut the door and beat the dog."{6} Mao: U.S. imperialism and the Soviet revisionists still mean to destroy China; Chiang Kai-shek calls for a counterattack; war in Vietnam has in fact begun; a great voluntary retreat, the whole people soldiers.{7}'
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 410, 525–26. Made public: 1996. See [[cal.1965-09-18.china-leadership]]. Names: Mao Zedong.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 410, 525–26. Made public: 1996. See [[cal.1965-09-18.china-leadership]]. Names: Mao Zedong, Chiang Kai-shek.'
     src:
       c: bb5666a1
       rows:
         - 'w.qian-xiangli-lishi-de-bianju 410: 6, 7'
-    tags: [name:mao-zedong, polity:prc, vis:only:prc, a:polity:prc, a:polity:ussr]
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, a:polity:prc, a:polity:ussr, name:chiang-kai-shek]
   - id: cal.1965-09-18.china-leadership-2
     when: Sept. 18
     date: '1965-09-18'
@@ -6102,9 +6121,14 @@ entries:
       c: 3b03b2ee
       rows:
         - 'w.cosmas-joint-chiefs-of-staff-2012 373: 1, 2'
-        - 'w.staaveren-gradual-failure 173: ?'
         - 'w.lich-su-khang-chien-chong-my IV, 388: 1'
+        - 'w.staaveren-gradual-failure 173: 1'
     tags: [a:place:hanoi]
+    variants:
+      - unit: '1'
+        witness: w.staaveren-gradual-failure
+        reads: ten SAMs
+        at: '173'
   - id: cal.1965-09-20.laos
     when: Sept. 20
     date: '1965-09-20'
@@ -6129,7 +6153,7 @@ entries:
     thread: vietnam-air-war
     also: [china]
     c: The Chinese shoot down an Air Force F-104 over Hainan and capture its pilot, Philip E. Smith, escorting four Silver Dawn C-130Bs of the 6091st Reconnaissance Squadron on intercept missions;{1} he had reported navigational trouble.{2} The New China News Agency reports the shooting down and capture that day.{3}
-    n: '[FRUS 1964–68, XXX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v30/d137) n.4. [[w.staaveren-gradual-failure]], 182; [[w.drea-mcnamara-clifford-and-the-2011]], 63 (an F-104 lost near Hainan); [[w.macfarquhar-origins-of-the-cultural]], III, 375 (the PLA shoots down the first of nine or more American planes in September 1965; the book names no plane and no day). Check: whether the F-104 is the first of the nine or more American planes the book has the PLA shoot down in September 1965 (III, 375 n.177, Whiting, 179); Huang Yuchong, as the book cites him, has 25 shot down and 3 damaged over Chinese territory, Aug. 1964 to Aug. 1968 (n.177b). To check: *Washington Post*, Sept. 21 at 1 and Sept. 22, 1965, at A16 (cited by [[w.staaveren-gradual-failure]], 182 n.54); [[w.whiting-chinese-calculus-of-deterrence]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 375 n.177a).'
+    n: '[FRUS 1964–68, XXX, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v30/d137) n.4. [[w.staaveren-gradual-failure]], 182; [[w.drea-mcnamara-clifford-and-the-2011]], 63 (an F-104 lost near Hainan); [[w.macfarquhar-origins-of-the-cultural]], III, 375 (the PLA shoots down the first of nine or more American planes in September 1965; the book names no plane and no day). Check: whether the F-104 is the first of the nine or more American planes the book has the PLA shoot down in September 1965 (III, 375 n.177, Whiting, 179); Huang Yuchong, as the book cites him, has 25 shot down and 3 damaged over Chinese territory, Aug. 1964 to Aug. 1968 (n.177b). To check: *Washington Post*, Sept. 21 at 1 and Sept. 22, 1965, at A16 (cited by [[w.staaveren-gradual-failure]], 182 n.54); [[w.whiting-chinese-calculus-of-deterrence]], 179 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 375 n.177a). Names: Philip E. Smith.'
     src:
       c: da182e7e
       rows:
@@ -6139,7 +6163,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 375: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 375 n.177a: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d137: 3'
-    tags: [a:place:hainan, a:polity:prc]
+    tags: [a:place:hainan, a:polity:prc, name:philip-e-smith]
     time_range:
       - 1965-09-19T20:00Z
       - 1965-09-20T00:00Z
@@ -6149,12 +6173,13 @@ entries:
     date: '1965-09-20'
     thread: opinion
     c: 'Harris in *Newsweek*: 67 percent approve Johnson''s handling of the war; 25 percent for negotiations, as many for carrying the ground war into the North.'
-    n: '[[w.debenedetti-american-ordeal]], 123.'
+    n: '[[w.debenedetti-american-ordeal]], 123. Names: Johnson.'
     src:
       c: bc0a0cc5
       rows:
         - 'w.debenedetti-american-ordeal 123: all'
         - 'via w.debenedetti-american-ordeal 123 n.92: all'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1965-09-20.china-leadership
     when: Sept. 20
     date: '1965-09-20'
@@ -6167,7 +6192,7 @@ entries:
       c: c4e96597
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 54: 1, 2'
-        - 'w.chen-yi-nianpu 1122: ?'
+        - 'w.chen-yi-nianpu 1122: 1'
     tags: [polity:prc, polity:af, polity:pk, polity:in, name:chen-yi, vis:only:prc+af@2, a:polity:af, a:place:kabul, a:polity:in, a:polity:pk, a:polity:prc, a:polity:uk, a:polity:ussr]
     time_range:
       - 1965-09-20T01:30Z
@@ -6626,7 +6651,9 @@ entries:
     when: Sept. 22
     date: '1965-09-22'
     thread: crime-and-hijacking
-    c: 'Law Enforcement Assistance Act signed, [79 Stat. 828](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg828.pdf): the Attorney General to make grants to States, cities, and others for training police and for new methods against crime. The day before, $1.5 million for the President''s crime commission and the District''s.'
+    c: 'Law Enforcement Assistance Act signed: the Attorney General to make grants to States, cities, and others for training police and for new methods against crime. The day before, $1.5 million for the President''s crime commission and the District''s.'
+    us_laws:
+      89-197: Law Enforcement Assistance Act
     n: 'Statement by the President Following the Signing of Law Enforcement Assistance Bills, [1965 Pub. Papers 1011](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=485) (Sept. 22, 1965); Remarks to the Members of the President''s Commission on Law Enforcement and Administration of Justice, [1965 Pub. Papers 982](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=456) (Sept. 8, 1965). To check: [[w.flamm-law-and-order]]. See [[cal.1965-07-23.crime-and-hijacking]]. Names: Katzenbach.'
     tags: [name:johnson-lyndon-b, name:katzenbach-nicholas]
     time_range:
@@ -6792,7 +6819,7 @@ entries:
     src:
       c: ced4c376
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 756–57: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 756–57: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 478: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 53: 1'
     tags: [name:zhou-enlai, polity:prc, polity:id]
@@ -6954,7 +6981,7 @@ entries:
     thread: soviet-union-leadership
     c: 'Brezhnev telephones Kosygin, Podgorny, Shelest (Kiev, three times), L. N. Yefremov (Stavropol), V. V. Kuznetsov, Kulakov (twice), Tikhonov, Savinkin, Churayev, Tereshkova and Ponomarev. Callers: Dymshits, Nesterov, Kozyrev, Lavrent''yev, Pervukhin, Kirichenko, Sych, Tsinev, Kholostyakov, N. S. Ryzhov and Pigalev.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 68–69 (Sept. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 68–69 (2016). Names: Brezhnev, Kosygin, Podgorny, Shelest, L. N. Yefremov, V. V. Kuznetsov, Kulakov, Tikhonov, Savinkin, Churayev, Tereshkova, Ponomarev, Dymshits, Nesterov, Kozyrev, Lavrent''yev, Pervukhin, Kirichenko, Sych, Tsinev, Kholostyakov, N. S. Ryzhov, Pigalev.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:shelest-petro-y, name:l-n-yefremov, name:kuznetsov-vasily-v, name:kulakov, name:tikhonov, name:savinkin, name:churaev, name:tereshkova, name:ponomarev-boris-n, name:dymshits-veniamin-e, name:m-v-nesterov, name:kozyrev-semen-p, name:m-a-lavrentyev, name:pervukhin-mikhail-georgievich, name:kirichenko-aleksei-i, name:a-i-sych, name:g-k-tsinev, name:kholostyakov, name:ryzhov, name:p-f-pigalev, vis:only:ussr, ok:fields-place, a:place:kiev, a:place:stavropol]
+    tags: [polity:ussr, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:shelest-petro-y, name:l-n-yefremov, name:kuznetsov-vasily-v, name:kulakov, name:tikhonov, name:savinkin, name:churaev, name:tereshkova, name:ponomarev-boris-n, name:dymshits-veniamin-e, name:m-v-nesterov, name:kozyrev-semen-p, name:m-a-lavrentyev, name:pervukhin-mikhail-georgievich, name:kirichenko-aleksei-i, name:a-i-sych, name:g-k-tsinev, name:kholostyakov, name:ryzhov, name:p-f-pigalev, vis:only:ussr, ok:fields-place, a:place:kiev, a:place:stavropol, name:n-s-ryzhov]
   - id: cal.1965-09-23.vietnam-congress
     when: Sept. 23
     date: '1965-09-23'
@@ -7087,27 +7114,37 @@ entries:
     also: [china-mao]
     follows:
       - cal.1965-09-23.china-leadership-3
-    c: 'Mao, Yinian Tang, morning: talks five and a half hours with Peng Dehuai, with Liu Shaoqi, Deng Xiaoping, Peng Zhen joining.{1} Peng writes after years; he asks to go to the countryside, not to the third front. Mao: the third front is now to be built, the southwest most investment; go to the southwest; "you may lead troops again, to recover your name";{2} "perhaps the truth is on your side"; Peng to be deputy to Li Jingquan in a general command post for third-front building, with Cheng Zihua.{3} Liu and Deng to meet the southwest comrades.{4} Lunch with Peng.{5}'
+    c: 'Mao, Yinian Tang, morning: talks five and a half hours with Peng Dehuai, with Liu Shaoqi, Deng Xiaoping, Peng Zhen joining.{1} Peng writes after years;{11} he asks to go to the countryside, not to the third front.{13} Mao: the third front is now to be built, the southwest most investment;{14} go to the southwest;{7} "you may lead troops again, to recover your name";{8} "perhaps the truth is on your side";{9} Peng to be deputy to Li Jingquan in a general command post for third-front building, with Cheng Zihua.{10} Liu and Deng to meet the southwest comrades.{4} Lunch with Peng.{5}'
+    cut_from:
+      '6': '2'
+      '7': '2'
+      '8': '2'
+      '9': '3'
+      '10': '3'
+      '11': '6'
+      '12': '6'
+      '13': '12'
+      '14': '12'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 23, 1965. [[w.macfarquhar-origins-of-the-cultural]], III, 441–42 (Mao, joined by Liu Shaoqi, Deng Xiaoping and Peng Zhen, receives Peng Dehuai at the Yi Nian Tang for five hours, a meal included; time will tell who was right at Lushan; Peng accepts); [[w.deng-xiaoping-nianpu-1904]], III, 1876 (Sept. 23, 1965; Deng with Liu Shaoqi and Peng Zhen takes part in Mao''s talk with Peng Dehuai 彭德怀; agrees with Mao''s proposal to set up a general command of third-front construction in the southwest, Li Jingquan 李井泉 to head it and Peng Dehuai to be his deputy); [[w.yang-jisheng-tiandi-fanfu]], I, 110 (Mao sends Peng to Sichuan as third deputy head of the Southwest Bureau''s third-front committee); [[w.peng-zhen-nianpu-1902]], IV, 439–40 (Sept. 23, 1965, morning; Peng Zhen, with Liu Shaoqi and Deng Xiaoping, in Mao''s talk with Peng Dehuai, urging him to accept Mao''s appointment as deputy commander of the southwest third-front construction headquarters; Mao keeps Peng Dehuai and those there to lunch); [[w.pu-weihua-zalan-jiu-shijie]], 20 (to persuade Peng Dehuai to go to Sichuan as deputy commander of the third front''s building); [[w.zhu-de-nianpu-xinbian]], III, 1939 (Sept. 23, 1965, morning; Zhu De 朱德 to a meeting at the Yinian Tang 颐年堂); [[w.peng-dehuai-nianpu]], 789–90 (Sept. 23, 1965: at 7:30 a.m. Mao''s 毛泽东 secretary telephones that the Chairman will see him at 8:30, and Peng Dehuai 彭德怀 drives to the Yinian Tang 颐年堂, Zhongnanhai 中南海; by Peng''s own record of the talk, 《毛主席谈话纪要》: Mao had not slept, glad of his letter received the afternoon before; the southwest, with the most investment and the strategic rear, is fit for him, and he may yet lead troops and recover his name; Peng''s three pledges at Lushan 庐山; Mao: "Perhaps the truth is on your side"; Deng Xiaoping 邓小平 and Peng Zhen 彭真 come, then Liu Shaoqi 刘少奇, by 8:40; Mao: a third-front headquarters under the Party''s single lead, Li Jingquan 李井泉 first, Peng second, and Cheng Zihua 程子华; Mao''s past opposition to Peng was in earnest, his support now sincere; Peng to be seen as one divided into two; his deeds from the Li Lisan line to the Northwest; Zhou Enlai 周恩来 away to meet Sihanouk 西哈努克, and no one else named; it ends at 1:30 p.m., after five and a half hours, Mao not yet having lunched or rested, and Peng takes his leave); [[w.qian-xiangli-lishi-de-bianju]], 411 (Peng Dehuai posted deputy commander of the Southwest Third Front; the book gives no day); [[w.qian-xiangli-lishi-de-bianju]], 225 (the book gives only 1965). Made public: 1982 ([[w.xizhen-zai-peng-zong-shenbian]]). Check: [[w.pu-weihua-zalan-jiu-shijie]], 20 n.37, doubts that Mao told Peng "perhaps the truth is on your side," as books on Peng''s life have it: Mao''s purpose in sending him from the capital, and the article against *Hai Rui* then being organized, make it unlikely. Check: whether Zhu De 朱德 was there: the *Zhu De nianpu* has him go to a meeting at the Yinian Tang 颐年堂 that morning ([[w.zhu-de-nianpu-xinbian]], III, 1939); the accounts cited name only Liu Shaoqi, Deng Xiaoping and Peng Zhen as joining the talk. The order: after [[cal.1965-09-23.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 439, 439–40, its order on the pages). To check: [[w.yanjiushi-zhonggong-dangshi-zhongda-shijian]], 321–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.74); [[w.dehuai-peng-dehuai-zishu-memoirs]], 521 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 442 n.75); [[w.xizhen-zai-peng-zong-shenbian]], 112, 114 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 442 n.76a); [[w.chuncai-peng-dehuai-zai-san]], 17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 442 n.76b); [[w.peng-dehuai-zhuan]], 696–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 442 n.76c); [[w.larina-this-i-cannot-forget]], 65–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 442 n.76d); [[w.lin-mao-zedong-wei-shenme]], IV, 1922–25 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 20 n.37b). Names: Mao Zedong, Peng Dehuai, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Li Jingquan, Cheng Zihua. Check: the letter of Sept. 22 and the "three guarantees" at Lushan (the nianpu''s notes 71 and 72).'
     src:
       c: 51b8a625
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Sept. 23, 1965: 1, 2, 3, 4, 5'
-        - 'w.macfarquhar-origins-of-the-cultural III, 441–42: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.74: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.75: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76a: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76b: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76c: 1, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76d: 1, 3, 5'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1876: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 110: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 439–40: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 20: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Sept. 23, 1965: 1, 11, 13, 14, 7, 8, 9, 10, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 441–42: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.74: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.75: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76a: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76b: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76c: 1, 9, 10, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 442 n.76d: 1, 9, 10, 5'
         - 'w.zhu-de-nianpu-xinbian III, 1939: ?'
-        - 'w.peng-dehuai-nianpu 789–90: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 411: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 225: 3'
+        - 'w.qian-xiangli-lishi-de-bianju 225: 9, 10'
+        - 'w.peng-zhen-nianpu-1902 IV, 439–40: 1, 7, 10, 5'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1876: 1, 10'
+        - 'w.yang-jisheng-tiandi-fanfu I, 110: 7, 10'
+        - 'w.pu-weihua-zalan-jiu-shijie 20: 7, 10'
+        - 'w.peng-dehuai-nianpu 789–90: 1, 11, 14, 7, 8, 9, 10'
+        - 'w.qian-xiangli-lishi-de-bianju 411: 10'
     tags: [name:mao-zedong, name:peng-dehuai, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:li-jingquan, polity:prc, vis:only:prc, name:cheng-zihua]
     variants:
       - unit: '1'
@@ -7118,6 +7155,10 @@ entries:
         witness: w.peng-dehuai-nianpu
         reads: 'Peng Dehuai''s own record: at 1:30 p.m., Mao not yet having had his lunch or his nap, Peng takes his leave'
         at: '790'
+      - unit: '10'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: third deputy head of the Southwest Bureau's third-front committee
+        at: I, 110
     time_range:
       - 1965-09-23T00:30Z
       - 1965-09-23T05:30Z
@@ -7383,13 +7424,13 @@ entries:
         - 'w.branch-at-canaans-edge 333: 4'
         - 'via w.branch-at-canaans-edge 333 n.president-johnson-stripped: 4'
         - 'w.humphrey-education-of-a-public-1976 408–09: 4'
-        - 'w.solberg-hubert-humphrey 277: ?'
         - 'w.mann-walls-of-jericho 484: 4'
         - 'w.califano-triumph-and-tragedy-of 68–69: 4'
         - 'via w.califano-triumph-and-tragedy-of 68 n.33: 4'
         - 'via w.califano-triumph-and-tragedy-of 69 n.35: 4'
         - 'w.legislative-history-of-titles 5: 1'
         - 'w.buchanan-greatest-comeback 23: 1, 2, 3, 4'
+        - 'w.solberg-hubert-humphrey 277: 4'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:katzenbach-nicholas]
     time_range:
       - 1965-09-24T13:00Z
@@ -7602,22 +7643,25 @@ entries:
     date: '1965-09-24'
     thread: china-mao
     also: [china-organization]
-    c: 'Mao to Peng Zhen 彭真, on the Central Party School committee''s report on Yang Xianzhen''s 杨献珍 case: all read; the report''s last page (16) lists four attachments, two (Hou Weiyu''s 侯维煜 and Sun Dingguo''s 孙定国) to be struck, leaving two, and Yang''s own statement is missing and should be added.{1} The report, of Mar. 1 with a covering report of June 9, would remove Yang as vice-president of the school; the Center issued it to the whole Party as Zhongfa 中发 [65] 592.{2} The same day the Center agrees to remove Yang as vice president of the Central Party School and member of its committee, for other work, and passes on the school''s report.{3}'
+    c: 'Mao to Peng Zhen 彭真, on the Central Party School committee''s report on Yang Xianzhen''s 杨献珍 case: all read; the report''s last page (16) lists four attachments, two (Hou Weiyu''s 侯维煜 and Sun Dingguo''s 孙定国) to be struck, leaving two, and Yang''s own statement is missing and should be added.{1} The report, of Mar. 1 with a covering report of June 9, would remove Yang as vice-president of the school;{4} the Center issued it to the whole Party as Zhongfa 中发 [65] 592.{5} The same day the Center agrees to remove Yang as vice president of the Central Party School and member of its committee, for other work, and passes on the school''s report.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 153–54 (Sept. 24, 1965; Mao''s note; printed from the manuscript); [[w.macfarquhar-origins-of-the-cultural]], III, 396 (the Central Committee approves the Party School''s report and its proposal on Sept. 24); [[w.peng-zhen-nianpu-1902]], IV, 440 (Sept. 24, 1965; Mao to Peng Zhen on the Higher Party School committee''s report of June 9 on Yang Xianzhen 杨献珍: "all read"; the same day the Center agrees to remove Yang as vice-president and committee member of the school and forwards the report (the editors: fully rehabilitated by the Central Party School in November 1980)); [[w.qian-xiangli-lishi-de-bianju]], 394 (the Center approves and transmits the report and removes Yang from his post); [[w.kang-sheng-nianpu]], 373 (Mao''s note and the removal, 373–74). Made public: the Center''s approval, [[w.jin-1949-1989-niande-zhongguo]], 568–70 (1989; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 396 n.92b); Mao''s note to Peng Zhen, [[w.peng-zhen-nianpu-1902]], IV, 440 (2012; marking not seen). Printed for internal circulation: the report, as the Center issued it, Zhongfa [65] 592 (1965); [[w.zedong-jianguo-yilai-mao-zedong]], 11, 463–4 (1987–98; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 396 n.92a; Check: the year of vol. 11). To check: Central Party School committee, covering report to the Center and Mao Zedong of June 9, 1965 on the question of Yang Xianzhen and proposals for dealing with it (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 153 n.1a); Central Party School committee, report to the Center on the question of Yang Xianzhen, Mar. 1, 1965 (ten alleged main errors; four attachments, one his written self-criticism), issued as Zhongfa [65] 592 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 154 n.3); [[w.zedong-jianguo-yilai-mao-zedong]], 11, 463–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 396 n.92a); [[w.jin-1949-1989-niande-zhongguo]], 568–70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 396 n.92b). Names: Mao Zedong, Peng Zhen, Yang Xianzhen, Hou Weiyu.'
     src:
       c: 055b8151
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVIII, 153–54: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 153 n.1a: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 154 n.3: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 153 n.1b: 1, 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 396: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 396 n.92a: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 396 n.92b: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 440: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 394: ?'
+        - 'w.jianguo-yilai-mao-zedong XVIII, 153–54: 1, 4, 5'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 153 n.1a: 1, 4, 5'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 154 n.3: 1, 4, 5'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 153 n.1b: 1, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 396: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 396 n.92a: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 396 n.92b: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 440: 1, 3'
         - 'w.kang-sheng-nianpu 373: 3'
         - 'w.kang-sheng-nianpu 373: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 394: 5, 3'
     tags: [polity:prc, name:mao-zedong, name:peng-zhen, vis:only:prc, name:hou-weiyu, name:yang-xianzhen]
   - id: cal.1965-09-24.china-leadership-6
     when: Sept. 24
@@ -7630,7 +7674,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 441: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 441 n.74: 1, 2'
-        - 'w.peng-dehuai-nianpu 788–89: ?'
+        - 'w.peng-dehuai-nianpu 788–89: 1, 2'
     tags: [polity:prc, name:peng-dehuai, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, vis:only:prc]
     variants:
       - unit: '1'
@@ -7797,9 +7841,9 @@ entries:
     src:
       c: e15cb12f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 757: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 757: 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 478–79: 2'
-        - 'w.chen-yi-nianpu 1123: ?'
+        - 'w.chen-yi-nianpu 1123: 2'
     tags: [name:zhou-enlai, name:chen-yi, name:norodom-sihanouk, polity:prc, polity:kh, vis:only:prc+kh, a:place:chongqing, a:place:wuhan, a:place:peking]
     time_range:
       - 1965-09-24T22:00Z
@@ -8031,28 +8075,36 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt19/pdf/GPO-CRECB-1965-pt19-2-1.pdf: 1, 2, 3, 4, 5, 6'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt19/pdf/GPO-CRECB-1965-pt19-4-1.pdf: 1, 2, 3, 4, 5, 6'
-        - 'w.califano-triumph-and-tragedy-of 229–30: ?'
         - 'https://voteview.com/rollcall/RH0890170: 2'
         - 'https://voteview.com/rollcall/RH0890171: 2'
         - 'https://voteview.com/rollcall/RH0890173: 3'
         - 'https://voteview.com/rollcall/RH0890174: 4'
         - 'https://voteview.com/rollcall/RH0890176: 5'
         - 'w.bernstein-guns-or-butter 314: 1, 4'
+        - 'w.califano-triumph-and-tragedy-of 229–30: 4'
     tags: [name:multer-abraham-j, name:sisk-bernice-f, state:dc, city:washington]
+    variants:
+      - unit: '4'
+        witness: w.califano-triumph-and-tragedy-of
+        reads: passed by 59 votes
+        at: 229–30
   - id: cal.1965-09-27.soviet-union-leadership
     when: Sept. 27
     date: '1965-09-27'
     place: moscow
     thread: soviet-union-leadership
-    c: 'Moscow.{1} The plenum of the Central Committee (Sept. 27–29), the first day: Kosygin''s report on the management of industry, planning and incentives. Brezhnev''s notes: a gradual transition; Gosplan an organ of the government and the Central Committee, its chairman in the Presidium; a committee for military industry under the Council of Ministers; the cross-branch enterprises to the ministries; the editor of *Pravda*.{2}'
+    c: 'Moscow.{1} The plenum of the Central Committee (Sept. 27–29), the first day: Kosygin''s report on the management of industry, planning and incentives.{3} Brezhnev''s notes: a gradual transition; Gosplan an organ of the government and the Central Committee, its chairman in the Presidium; a committee for military industry under the Council of Ministers; the cross-branch enterprises to the ministries; the editor of *Pravda*.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 114–16 (№ 21, Brezhnev''s notes, "вероятно, сделанные во время доклада А.Н. Косыгина" (probably made during Kosygin''s report)), 130 nn.135–140 (the editors: Kosygin''s proposals on Gosplan, the military-industrial commission of 1957, the bonuses); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 71 (the secretaries'' record, Sept. 27–29: Brezhnev at the plenum Sept. 27, 9 to 7:20; presides Sept. 28, 10 to 3; at the plenum Sept. 29, 9 to 3); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 177 n.90 (the reform of Sept.–Dec. 1965); [[w.schattenberg-brezhnev]], 221–22 (Kosygin''s report on the economy; 221 nn.171, 175–77); [[w.schattenberg-brezhnev]], 175 (Ustinov and Kulakov made Secretaries; 175 n.29). Made public: 2016. To check: the Plenum''s stenogram and the report as printed in Pravda, Sept. 28; RGANI, f. 2, op. 1, d. 787 (Protocol no. 12, Sept. 27–29, 1965), l. 17; d. 797 (stenogram of the first session, Sept. 27, 1965), l. 16 ff.; d. 789, l. 72 (cited by [[w.schattenberg-brezhnev]], 175 n.29, 221 nn.171, 175–77; 226 n.221 for the first session''s date). Names: Kosygin, Brezhnev.'
     src:
       c: 56fa0506
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 71: ?'
         - 'w.schattenberg-brezhnev 221–22: 1'
         - 'w.schattenberg-brezhnev 175: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 177 n.90: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 71: 3'
     tags: [polity:ussr, name:kosygin-aleksei, name:brezhnev-leonid, ok:note-substance, a:place:moscow]
   - id: cal.1965-09-27.soviet-union-leadership-3
     when: Sept. 27–29
@@ -8322,8 +8374,17 @@ entries:
     when: Sept. 28
     date: '1965-09-28'
     thread: cuba
-    c: 'Castro: Cubans who wish may go to the United States; exiles may come for their relatives at the port of Camarioca after Oct. 10.'
-    n: '[FRUS 1964–68, XXXII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v32/d308) (editorial note). To check: [[w.garcia-havana-usa]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.leogrande-back-channel-to-cuba]]. See [[cal.1964-02-02.cuba]]. Names: Castro.'
+    c: 'Castro: Cubans who wish may go to the United States;{3} exiles may come for their relatives at the port of Camarioca after Oct. 10.{4} Castro: "Now the imperialists have the word. We are going to see what they do or say."{2} He attacks the U.S. press for "an incessant propaganda campaign against the Revolution," and adds: "Now the imperialists have the floor."{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1964–68, XXXII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v32/d308) (editorial note). [[w.leogrande-back-channel-to-cuba]], 105 (the announcement); [[w.leogrande-back-channel-to-cuba]], 105; [[w.schoultz-that-infernal-little-cuban]], 238. To check: [[w.garcia-havana-usa]]. See [[cal.1964-02-02.cuba]]. Names: Castro.'
+    src:
+      c: a6212de4
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d308: 3, 4'
+        - 'w.leogrande-back-channel-to-cuba 105: 2'
+        - 'w.schoultz-that-infernal-little-cuban 238: 4, 5'
     tags: [name:castro-fidel, a:polity:us]
   - id: cal.1965-09-28.vietnam-force-levels
     when: Sept. 28
@@ -8533,10 +8594,12 @@ entries:
     time: 1965-09-29T13:50Z
     place: washington
     thread: program
-    c: 'National Foundation on the Arts and the Humanities Act signed in the Rose Garden, [79 Stat. 845](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg845.pdf): a National Endowment for the Arts and one for the Humanities, $10 million a year for three years between them, and money to match gifts.{1} The House passed it Sept. 15, a motion to recommit lost, [128–251](https://voteview.com/rollcall/RH0890154);{2} the Senate took the House''s text Sept. 16.{3} Johnson promises a National Theater, a National Opera, a National Ballet and an American Film Institute: "What this bill really does is to bring active support to this great national asset, to make fresher the winds of art in this land of ours." The arts endowment gets matching grants of $50,000 to each State for a State arts program, the humanities an equal amount to match private gifts.{4}'
+    c: 'National Foundation on the Arts and the Humanities Act signed in the Rose Garden: a National Endowment for the Arts and one for the Humanities, $10 million a year for three years between them, and money to match gifts.{1} The House passed it Sept. 15, a motion to recommit lost, [128–251](https://voteview.com/rollcall/RH0890154);{2} the Senate took the House''s text Sept. 16.{3} Johnson promises a National Theater, a National Opera, a National Ballet and an American Film Institute: "What this bill really does is to bring active support to this great national asset, to make fresher the winds of art in this land of ours." The arts endowment gets matching grants of $50,000 to each State for a State arts program, the humanities an equal amount to match private gifts.{4}'
+    us_laws:
+      89-209: National Foundation on the Arts and the Humanities Act
     n: 'Remarks at the Signing of the Arts and Humanities Bill, [1965 Pub. Papers 1022](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=496) (Sept. 29, 1965). [111 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-2.pdf) (1965); [111 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-3-2.pdf) (1965). [[w.bernstein-guns-or-butter]], 443–44 ("What this bill really does is to bring active support to this great national asset"; the House''s amendments taken by the Senate "immediately"; $5 million a year for each endowment, $50,000 to each State); [[w.bernstein-guns-or-butter]], 443–44; [[w.buchanan-greatest-comeback]], 23 (the two endowments). To check: [[w.binkiewicz-federalizing-the-muse]]. See [[cal.1965-01-04.program]]. Check: the pages.'
     src:
-      c: 481a0e8a
+      c: f77b83eb
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=496: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt18/pdf/GPO-CRECB-1965-pt18-2-2.pdf: 1, 2, 3'
@@ -8544,7 +8607,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg845.pdf: 1'
         - 'https://voteview.com/rollcall/RH0890154: 2'
         - 'w.bernstein-guns-or-butter 443–44: 4'
-        - 'w.buchanan-greatest-comeback 23: ?'
+        - 'w.buchanan-greatest-comeback 23: 1'
     tags: [name:johnson-lyndon-b, ok:note-substance]
     short: the arts and humanities foundation
   - id: cal.1965-09-29.opinion
@@ -8569,11 +8632,11 @@ entries:
         - 'w.drea-mcnamara-clifford-and-the-2011 115: 5'
         - 'via w.drea-mcnamara-clifford-and-the-2011 47 n.90c: 2, 4, 5, 6'
         - 'via w.drea-mcnamara-clifford-and-the-2011 115 n.7f: 5'
-        - 'w.drea-mcnamara-clifford-and-the-2011 47, 115: ?'
         - 'w.gibbons-u-s-government-and IV, 77–78: 2, 4, 5, 8'
         - 'via w.gibbons-u-s-government-and IV, 77 n.2: 2, 4, 5, 8'
-        - 'w.preston-war-council 210–12: ?'
         - 'via w.preston-war-council 211 n.4: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 47, 115: 2, 4, 5'
+        - 'w.preston-war-council 210–12: 7'
     tags: [name:ball-george-w, name:mcnamara-robert-s, name:bundy-mcgeorge, name:raborn-william-f-jr, name:moyers-bill, name:califano-joseph-a-jr, name:johnson-lyndon-b, a:place:saigon, a:polity:rvn]
     time_range:
       - 1965-09-29T15:00Z
@@ -8771,9 +8834,9 @@ entries:
       c: 3de7537b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 58: 2, 3'
-        - 'w.chen-yi-nianpu 1123–25: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 1: ?'
         - 'w.qian-xiangli-lishi-de-bianju 526: 2, 4'
+        - 'w.chen-yi-nianpu 1123–25: 2, 4'
+        - 'w.pu-weihua-zalan-jiu-shijie 1: 2, 4'
     tags: [polity:prc, polity:us, name:chen-yi, a:polity:prc]
     time_range:
       - 1965-09-29T04:00Z
@@ -8969,7 +9032,9 @@ entries:
     time: 1965-09-30T13:45Z
     place: washington
     thread: transportation
-    c: 'High-Speed Ground Transportation Act signed, [79 Stat. 893](https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg893.pdf): research and development by the Secretary of Commerce, $20 million for fiscal 1966 and $35 million in each of the next two. Johnson thanks Pell, "who harassed me week after week." The House passed it Sept. 2, [318–23](https://voteview.com/rollcall/RH0890131).'
+    c: 'High-Speed Ground Transportation Act signed: research and development by the Secretary of Commerce, $20 million for fiscal 1966 and $35 million in each of the next two. Johnson thanks Pell, "who harassed me week after week." The House passed it Sept. 2, [318–23](https://voteview.com/rollcall/RH0890131).'
+    us_laws:
+      89-220: High-Speed Ground Transportation Act
     n: 'Remarks at the Signing of the High-Speed Ground Transportation Act, [1965 Pub. Papers 1024](https://www.govinfo.gov/content/pkg/PPP-1965-book2/pdf/PPP-1965-book2.pdf#page=498) (Sept. 30, 1965). See [[cal.1965-03-04.transportation]]. Names: Johnson, Pell.'
     tags: [name:johnson-lyndon-b, name:pell-claiborne-d]
   - id: cal.1965-09-30.immigration
@@ -9004,7 +9069,7 @@ entries:
       c: 55d77361
       rows:
         - 'w.hess-republican-establishment 383–84: all'
-    tags: [name:evans-daniel-j, state:wa, a:place:washington]
+    tags: [name:evans-daniel-j, state:wa, a:place:washington-state]
     short: the Birch Society disowned
   - id: cal.1965-09-30.vietnam
     when: Sept. 30
@@ -9372,13 +9437,13 @@ entries:
     thread: congress
     also: [program]
     c: 'Mansfield to the historian William Leuchtenburg: Johnson has outstripped Roosevelt, done more than FDR ever did.'
-    n: '[[w.dallek-flawed-giant]], 231. Check: the day; Dallek: "later that month," after the American Political Science Association''s convention of September. To check: Leuchtenburg, *American Heritage*, May/June 1990, 49–50 (cited by [[w.dallek-flawed-giant]], 231 n.120). Names: Mansfield, Johnson.'
+    n: '[[w.dallek-flawed-giant]], 231. Check: the day; Dallek: "later that month," after the American Political Science Association''s convention of September. To check: Leuchtenburg, *American Heritage*, May/June 1990, 49–50 (cited by [[w.dallek-flawed-giant]], 231 n.120). Names: Mansfield, Johnson, William Leuchtenburg.'
     src:
       c: ce46537f
       rows:
         - 'w.dallek-flawed-giant 231: all'
         - 'via w.dallek-flawed-giant 231 n.120: all'
-    tags: [name:mansfield-mike, name:johnson-lyndon-b]
+    tags: [name:mansfield-mike, name:johnson-lyndon-b, name:william-leuchtenburg]
   - id: cal.1965-09.robert-kennedy
     when: Sept.
     date: 1965-09
@@ -9441,7 +9506,7 @@ entries:
     src:
       c: 040115fa
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 758: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 758: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 479: 1'
     tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:kh, a:place:peking]
     time_range:
@@ -9478,25 +9543,28 @@ entries:
       - cal.1965-09-30.china-leadership-2
       - cal.1965-09-30.china-leadership-4
       - cal.1965-09-30.china-leadership-19
-    c: 'Zhou speaks at the National Day reception in the Great Hall: in international affairs distinguish right from wrong;{1} support the just, oppose the unjust; deadly enemies of aggressors and oppressors, good friends of peoples who resist aggression and oppression.{2} The reception is at 7 p.m.; Mao, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De and Deng Xiaoping attend.{3} Peng Zhen attends.{4} Hosting it, Zhou learns that "something very big" has happened in Indonesia.{5} Kang Sheng 康生 attends.{6}'
+    c: 'Zhou speaks at the National Day reception in the Great Hall: in international affairs distinguish right from wrong;{1} support the just, oppose the unjust; deadly enemies of aggressors and oppressors, good friends of peoples who resist aggression and oppression.{2} The reception is at 7 p.m.;{7} Mao, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De and Deng Xiaoping attend.{8} Peng Zhen attends.{4} Hosting it, Zhou learns that "something very big" has happened in Indonesia.{5} Kang Sheng 康生 attends.{6}'
+    cut_from:
+      '7': '3'
+      '8': '3'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 758 (Sept. 30, 1965); [[w.zhou-enlai-waijiao-huodong]], 480 (Sept. 30, 1965; 7 p.m., the National Day reception in the Great Hall of the People, with Mao, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De and Deng Xiaoping attending); [[w.zhonghua-renmin-gongheguo-waijiao]], 58–59 (Sept. 30, 1965; the speech: the Five Principles and the ten of Bandung; against imperialist aggression); [[w.yang-shangkun-riji]], II, 675 (Sept. 30, 1965; Yang at the National Day banquet that evening; Zhou''s speech not named; the words: 晚间参加了国庆的大宴会); [[w.deng-xiaoping-nianpu-1904]], III, 1876 (Sept. 30, 1965; 晚; Deng attends the reception Zhou Enlai 周恩来 gives for the sixteenth anniversary of the People''s Republic); [[w.peng-zhen-nianpu-1902]], IV, 441 (Sept. 30, 1965, evening; Peng Zhen at Zhou''s National Day reception); [[w.jian-zhou-enlai]], 527–28 (hosting the National Day reception the evening of Sept. 30, Zhou learns that "something very big" has happened in Indonesia); [[w.chen-yi-nianpu]], 1125–26 (Sept. 30, 1965, evening; Chen Yi at Zhou''s National Day reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 931 (Sept. 30, 1965, evening; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception); [[w.zhu-de-nianpu-xinbian]], III, 1940 (Sept. 30, 1965; Zhu De 朱德 at Zhou Enlai''s 周恩来 reception in the Great Hall of the People 人民大会堂 for the sixteenth anniversary of the People''s Republic); [[w.zhou-enlai-waijiao-huodong]], 480; [[w.peng-zhen-nianpu-1902]], IV, 441; [[w.jian-zhou-enlai]], 527–28; [[w.kang-sheng-nianpu]], 374 (the reception). The order: after [[cal.1965-09-30.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1876, its order on the page). The order: after [[cal.1965-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 479–80, its order on the page). The order: after [[cal.1965-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 758, its order on the page; the page gives the reception "in the evening" (晚)). The order: after [[cal.1965-09-30.china-leadership-4]], the parts of the day on the page ([[w.chen-yi-nianpu]], 1125, 1125–26: the afternoon, then the evening). The order: after [[cal.1965-09-30.china-leadership-19]], the printed order alone ([[w.liu-jixian-ye-jianying-nianpu]], II, 931, its order on the page), the second item opening "晚" (evening). To check: Xinhua report of 1965-09-30 (新华社讯), cited by [[w.kang-sheng-nianpu]], 374 n.1864. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De, Deng Xiaoping, Peng Zhen, Kang Sheng.'
     src:
       c: 80a3470e
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 758: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 758: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 58–59: 1'
         - 'w.yang-shangkun-riji II, 675: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1876: ?'
         - 'w.jian-zhou-enlai 527–28: ?'
-        - 'w.chen-yi-nianpu 1125–26: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 931: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1940: ?'
-        - 'w.zhou-enlai-waijiao-huodong 480: 1, 2, 3'
+        - 'w.chen-yi-nianpu 1125–26: 1'
+        - 'w.zhou-enlai-waijiao-huodong 480: 1, 2, 7, 8'
         - 'w.peng-zhen-nianpu-1902 IV, 441: 4'
         - 'w.jian-zhou-enlai 527–28: 5'
         - 'w.kang-sheng-nianpu 374: 6'
         - 'w.kang-sheng-nianpu 374: ?'
-        - 'via w.kang-sheng-nianpu 374 n.1864: 1, 2, 3, 4, 5, 6'
+        - 'via w.kang-sheng-nianpu 374 n.1864: 1, 2, 7, 8, 4, 5, 6'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1876: 8'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 931: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1940: 8'
     tags: [name:zhou-enlai, polity:prc, name:mao-zedong, name:liu-shaoqi, name:song-qingling, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:peng-zhen, ok:note-substance, name:kang-sheng, a:polity:id]
     time_zone: Asia/Shanghai
   - id: cal.1965-09-30.china-leadership-4
@@ -9508,20 +9576,23 @@ entries:
     also: [indonesia, africa, soviet-union, china-zhou-foreign]
     follows:
       - cal.1965-09-30.china-leadership-18
-    c: 'Zhou receives Chaerul Saleh, head of Indonesia''s provisional People''s Consultative Congress, Sept. 30 and Oct. 1.{1} China still wants the Asian-African conference to meet and succeed; but obstacles stand: U.S.–Soviet cooperation, and use of the U.N., from outside and inside, to wreck it and lower its anti-imperialist, anti-colonial key. The Bandung spirit cannot fail;{2} if no second conference, it will be raised higher.{3} With him Ali Sastroamidjojo, the Congress''s vice-chairman, and Subamia, vice-chairman of the Gotong Royong parliament, with his wife. Sept. 30, 5:30 p.m., the Fujian Hall of the Great Hall of the People; Oct. 1, 5:45 p.m., Building 17 of the Diaoyutai guesthouse.{4} Chen Yi present at both.{5}'
+    c: 'Zhou receives Chaerul Saleh, head of Indonesia''s provisional People''s Consultative Congress, Sept. 30 and Oct. 1.{1} China still wants the Asian-African conference to meet and succeed; but obstacles stand: U.S.–Soviet cooperation, and use of the U.N., from outside and inside, to wreck it and lower its anti-imperialist, anti-colonial key. The Bandung spirit cannot fail;{2} if no second conference, it will be raised higher.{3} With him Ali Sastroamidjojo, the Congress''s vice-chairman, and Subamia, vice-chairman of the Gotong Royong parliament, with his wife.{6} Sept. 30, 5:30 p.m., the Fujian Hall of the Great Hall of the People; Oct. 1, 5:45 p.m., Building 17 of the Diaoyutai guesthouse.{7} Chen Yi present at both.{5}'
+    cut_from:
+      '6': '4'
+      '7': '4'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 758 (Sept. 30–Oct. 1, 1965); [[w.zhou-enlai-waijiao-huodong]], 480 (Sept. 30, 1965; 5:30 p.m., Fujian Hall, Great Hall of the People; the delegation of Indonesia''s provisional People''s Consultative Congress under Chaerul Saleh (哈鲁尔·萨勒) and its vice-chairman Ali Sastroamidjojo, and the vice-chairman of the Gotong Royong parliament Subamia (苏巴米亚) and his wife); [[w.zhou-enlai-waijiao-huodong]], 480–81 (Oct. 1, 1965; 5:45 p.m., Building 17, Diaoyutai guesthouse; talks with Chaerul Saleh, chairman of Indonesia''s provisional People''s Consultative Congress, and vice-chairman Ali Sastroamidjojo); [[w.zhonghua-renmin-gongheguo-waijiao]], 57 (Sept. 27–Oct. 4, 1965; Chaerul Saleh''s delegation, Sept. 27 to Oct. 4; Mao, Liu Shaoqi and Zhou each receive it; Zhou on the obstacles to the conference); [[w.jian-zhou-enlai]], 528 (Zhou''s second conversation with the delegation, Oct. 1 by the record the note names, "October 2" in the text: by the foreign news "the coup by a committee of right-wing generals had failed" in Jakarta, and Sukarno''s "guards had organized a revolutionary committee to control the situation"); [[w.chen-yi-nianpu]], 1125 (Sept. 30, 1965, afternoon; Chen Yi present at Zhou''s reception of the delegation of the provisional People''s Consultative Congress led by Chaerul Saleh 哈鲁尔·萨勒, Ali Sastroamidjojo and 威路约·普斯波尤多, and of Subamia 苏巴米亚, Vice-Chairman of the Gotong Royong parliament, and his wife); [[w.chen-yi-nianpu]], 1126 (Oct. 1, 1965, afternoon; Chen Yi in Zhou''s talks with Chaerul Saleh, Ali Sastroamidjojo and 威路约·普斯波尤多); [[w.zhou-enlai-waijiao-huodong]], 480–81; [[w.chen-yi-nianpu]], 1125–26. Made public: 1993. The time is the first day''s. The *Waijiao dashiji*, III, 57, and the Chen Yi chronology, 1125, name him Chaerul Saleh (哈鲁尔·萨勒). Check: Jian, 528, dates the second talk Oct. 2 and has Zhou tell the delegation that he learned from foreign news reports that "the coup by a committee of right-wing generals had failed" in Jakarta; its note (n.36) gives the record of the second conversation as Oct. 1. The order: after [[cal.1965-09-30.china-leadership-18]], the parts of the day on the page ([[w.chen-yi-nianpu]], 1125: noon, then the afternoon). To check: Premier Zhou''s second conversation with delegation of Indonesian Provisional People''s Consultative Conference, October 1, 1965, 105-01687-02, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 528 n.36). Names: Zhou Enlai, Chaerul Saleh, Ali Sastroamidjojo, Chen Yi.'
     src:
       c: e8a2dd98
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 758: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 758: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 480: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 57: 1'
-        - 'w.jian-zhou-enlai 528: ?'
         - 'via x.1965-10-01.zhou-second-conversation-mprs-delegation: ?'
-        - 'w.chen-yi-nianpu 1125: ?'
-        - 'w.chen-yi-nianpu 1126: ?'
-        - 'w.zhou-enlai-waijiao-huodong 480–81: 1, 2, 3, 4'
+        - 'w.zhou-enlai-waijiao-huodong 480–81: 1, 2, 3, 6, 7'
         - 'w.chen-yi-nianpu 1125–26: 5'
+        - 'w.jian-zhou-enlai 528: 1'
+        - 'w.chen-yi-nianpu 1125: 1, 6, 5'
+        - 'w.chen-yi-nianpu 1126: 1, 6, 5'
     tags: [name:zhou-enlai, polity:prc, polity:id, vis:only:prc+id, name:haji-saleh, name:ali-sastroamidjojo, name:chen-yi, name:saleh-chaerul, ok:note-substance, a:polity:id, a:polity:prc, a:place:fujian, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1965-09-30.china-leadership-5
@@ -9771,13 +9842,13 @@ entries:
     thread: china-foreign
     also: [indonesia, communist-parties-abroad]
     c: By Zhu Liang's account, Aidit tells Yao Zhongmin that the PKI will make the "decisive move" on Sept. 30.
-    n: '[[w.jian-zhou-enlai]], 528 ("Then"). Made public: 2000 ([[w.zhu-liang-indonesias-september-30-movement]]). To check: [[w.zhu-liang-indonesias-september-30-movement]], 144–46 (cited by [[w.jian-zhou-enlai]], 528 n.35a); interview with Zhu Liang, January 2009 (cited by [[w.jian-zhou-enlai]], 528 n.35b). See [[cal.1965-08.china-leadership-5]]. Check: the day.'
+    n: '[[w.jian-zhou-enlai]], 528 ("Then"). Made public: 2000 ([[w.zhu-liang-indonesias-september-30-movement]]). To check: [[w.zhu-liang-indonesias-september-30-movement]], 144–46 (cited by [[w.jian-zhou-enlai]], 528 n.35a); interview with Zhu Liang, January 2009 (cited by [[w.jian-zhou-enlai]], 528 n.35b). See [[cal.1965-08.china-leadership-5]]. Check: the day. Names: Aidit.'
     src:
       c: edcf5122
       rows:
         - 'w.jian-zhou-enlai 528: all'
         - 'via x.2009-01.chen-jian-interview-zhu-liang: all'
-    tags: [polity:prc, polity:id, vis:only:prc+id, ok:fields-place]
+    tags: [polity:prc, polity:id, vis:only:prc+id, ok:fields-place, name:aidit-dipa-nusantara]
   - id: cal.1965-09.china-leadership-8
     when: Sept., a few days after Aidit's word
     date: 1965-09
@@ -9785,13 +9856,13 @@ entries:
     thread: china-foreign
     also: [indonesia, communist-parties-abroad]
     c: 'By Zhu Liang''s account, Zhou cables Aidit in support of the PKI''s decision: after the uprising succeeds, keep Sukarno as president and maintain "Nasakom," which may be useful abroad.'
-    n: '[[w.jian-zhou-enlai]], 528 ("a few days later"). Made public: 2000 ([[w.zhu-liang-indonesias-september-30-movement]]). To check: [[w.zhu-liang-indonesias-september-30-movement]], 144–46 (cited by [[w.jian-zhou-enlai]], 528 n.35a); interview with Zhu Liang, January 2009 (cited by [[w.jian-zhou-enlai]], 528 n.35b). See [[cal.1965-08.china-leadership-5]]. Names: Zhou Enlai, Sukarno. Check: the day; whether before Sept. 30.'
+    n: '[[w.jian-zhou-enlai]], 528 ("a few days later"). Made public: 2000 ([[w.zhu-liang-indonesias-september-30-movement]]). To check: [[w.zhu-liang-indonesias-september-30-movement]], 144–46 (cited by [[w.jian-zhou-enlai]], 528 n.35a); interview with Zhu Liang, January 2009 (cited by [[w.jian-zhou-enlai]], 528 n.35b). See [[cal.1965-08.china-leadership-5]]. Names: Zhou Enlai, Sukarno, Aidit. Check: the day; whether before Sept. 30.'
     src:
       c: 31c9efba
       rows:
         - 'w.jian-zhou-enlai 528: all'
         - 'via x.2009-01.chen-jian-interview-zhu-liang: all'
-    tags: [polity:prc, polity:id, vis:only:prc+id, name:zhou-enlai, name:sukarno]
+    tags: [polity:prc, polity:id, vis:only:prc+id, name:zhou-enlai, name:sukarno, name:aidit-dipa-nusantara]
   - id: cal.1965-09.intelligence
     when: Sept.
     date: 1965-09
@@ -9866,7 +9937,7 @@ entries:
       c: 4583414e
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 25: 1, 2'
-        - 'w.teiwes-tragedy-of-lin-biao 208: ?'
+        - 'w.teiwes-tragedy-of-lin-biao 208: 2'
     tags: [polity:prc, vis:only:prc, name:lin-biao, name:luo-ruiqing, a:place:suzhou, a:place:peking]
     variants:
       - unit: '1'
@@ -9964,7 +10035,7 @@ entries:
     date: 1965-09
     thread: trade
     c: 'Johnson approves the Kennedy Round''s agricultural strategy: 50% initial offers, those of chief interest to the Common Market held back until the Community can table, the Vice President brought in. Freeman: table nothing until the Community is ready; the Vice President and the rest against.'
-    n: 'Memorandum from Bator to Johnson, Aug. 2, 1966, [FRUS 1964–68, VIII, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v08/d317) ("last September"); [FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316). Names: Johnson, Freeman, Humphrey. Made public: FRUS 1964–68, VIII (1998). Check: Roth has Johnson''s approval at a meeting "last August."'
+    n: '[FRUS 1964–68, VIII, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v08/d317) ("last September"); [FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316). Names: Johnson, Freeman, Humphrey. Made public: FRUS 1964–68, VIII (1998). Check: Roth has Johnson''s approval at a meeting "last August."'
     tags: [name:johnson-lyndon-b, name:freeman-orville-l, name:humphrey-hubert-h]
   - id: cal.1965-09.latin-america-colombia
     when: Sept.
@@ -9989,7 +10060,7 @@ entries:
     thread: mongolia
     also: [taiwan]
     c: On Chiang Ching-kuo's visit to Washington, the U.S. interest in considering recognition of Outer Mongolia is mentioned to him.
-    n: 'McConaughy to Bundy, Mar. 30, 1967, [FRUS 1964–68, XXX, doc. 346](https://history.state.gov/historicaldocuments/frus1964-68v30/d346) (para. 8, as Chiang recalls it). Made public: FRUS 1964–68, XXX (1998). Names: Chiang Ching-kuo. Check: who told him, the day.'
+    n: '[FRUS 1964–68, XXX, doc. 346](https://history.state.gov/historicaldocuments/frus1964-68v30/d346) (para. 8, as Chiang recalls it). Made public: FRUS 1964–68, XXX (1998). Names: Chiang Ching-kuo. Check: who told him, the day.'
     tags: [name:chiang-ching-kuo, a:place:washington, a:polity:mn]
   - id: cal.1965-09.soviet-union-leadership-2
     when: Sept.
@@ -10251,3 +10322,20 @@ entries:
     c: 'China''s Ministry of Railways sets out how to ship aid from the Soviet Union, eastern Europe, Korea and others to Vietnam: no shipping charges, the accounts settled between the Railway and Foreign ministries.'
     n: '[[w.danhui-1959-1973]], 206, 206 n.69. Made public: [[w.danhui-1959-1973]], 206 (2018). Check: the place.'
     tags: [polity:prc, a:polity:prc, a:polity:ussr]
+  - id: cal.1965-09.latin-america-honduras
+    when: Sept.
+    date: 1965-09
+    place: washington
+    thread: latin-america-honduras
+    c: The Latin American Policy Committee approves a new plan of action for Honduras, keeping the policy to "reduce the influence of Ricardo Zuniga".
+    n: '[FRUS 1964–68, XXXI, doc. 74](https://history.state.gov/historicaldocuments/frus1964-68v31/d74). Sent as airgram CA-2964 to Tegucigalpa, Sept. 14. Made public: FRUS 1964–68, XXXI (2004). To check: Airgram CA–2964 to Tegucigalpa, Sept. 14, 1965, POL 1 HOND–US (cited by FRUS 1964–68, XXXI, doc. 74). Names: Zúñiga.'
+    tags: [name:ricardo-zuniga-a, a:polity:hn]
+  - id: cal.1965-09-30.cuba
+    when: Sept. 30
+    date: '1965-09-30'
+    place: washington
+    thread: cuba
+    also: [immigration]
+    c: 'The State Department: if Castro "has any serious proposal to make, there are diplomatic channels readily available."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 105. To check: Associated Press, "No ''Serious'' Offer from Cuba," Chicago Tribune, Oct. 1, 1965 (cited by [[w.leogrande-back-channel-to-cuba]], 105 n.85). See [[cal.1965-09-28.cuba]]. Names: Castro.'
+    tags: [name:castro-fidel]

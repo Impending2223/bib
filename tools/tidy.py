@@ -17,6 +17,8 @@ STYLE
  4. The order: the text's form first (forms, dashes, titles), then what is read from the text (laws, names, places). The
     first three are made as an entry is written, too (citeform.py, STYLE 2); here they reach the other lists, the cards,
     and entries no save has touched since a form was added.
+ 5. What a pass mends, `./bib check` does not warn of (proposal G, adopted by the owner on Dec. 31, 2026). On that day no
+    pass found work, and check had 28,574 warnings: none of those is a pass's to mend.
 """
 import glob
 import hashlib
@@ -31,6 +33,7 @@ PASSES = [
     ("dashes", ["tools/works/endash.py"], "en dashes in ranges"),
     ("titles", ["tools/cites/title_case.py", "--write"], "titles in title case"),
     ("citeblocks", ["tools/citeblocks.py"], "\"as in\" cites, other lists' references, the Church reports by card"),
+    ("repeats", ["tools/docreads/doc_repeats.py", "--write"], "parentheses that repeat the document's citation"),
     ("laws", ["tools/statutes/cite_laws.py", "--write"], "public laws' pages in the Statutes"),
     ("offices", ["tools/names/offices.py", "--write"], "a person named by the office alone"),
     ("places", ["tools/places/about.py"], "the places a line names, implies or addresses"),

@@ -21,6 +21,7 @@ def test_other_where_kept():
     assert cw(s) == s
     assert cw("RGANI f.5 o.55 d.116; cited by Friedman (2015), 31 n.18") == "RGANI f.5 o.55 d.116; cited by Friedman (2015), 31 n.18"
     assert cw(None) == ""
+    assert cw("not given") == ""
 
 
 def test_no_is_an_abbreviation():

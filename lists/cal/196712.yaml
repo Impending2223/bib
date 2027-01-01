@@ -19,13 +19,13 @@ entries:
     place: bermuda
     thread: vietnam
     c: 'Bermuda. A meeting of 24 prominent Americans sponsored by the Carnegie Endowment for International Peace, Ridgway, Gilpatric, Kistiakowsky, John Cowles and Hedley Donovan among them. Their statement: "a serious danger that the momentum of the Vietnam conflict may carry hostilities to disproportionate and even perilous levels"; ground probes into Laos and Cambodia would lead to an invasion of the North; policy should aim at moderating the level of hostilities.'
-    n: '[[w.gibbons-u-s-government-and]], IV, 893 n.110. To check: the "Bermuda paper," [*New York Times*, Jan. 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/17/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 893 n.110). Names: Ridgway, Gilpatric, Kistiakowsky.'
+    n: '[[w.gibbons-u-s-government-and]], IV, 893 n.110. To check: the "Bermuda paper," [*New York Times*, Jan. 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/17/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 893 n.110). Names: Ridgway, Gilpatric, Kistiakowsky, John Cowles.'
     src:
       c: 29d00cbd
       rows:
         - 'w.gibbons-u-s-government-and IV, 893 n.110: all'
         - 'via x.1968-01-17.the-bermuda-paper-new-york-times: all'
-    tags: [name:ridgway-matthew-b, name:gilpatric-roswell-l, name:kistiakowsky-george-b, a:place:bermuda, a:polity:la, a:polity:kh]
+    tags: [name:ridgway-matthew-b, name:gilpatric-roswell-l, name:kistiakowsky-george-b, a:place:bermuda, a:polity:la, a:polity:kh, name:john-cowles]
   - id: cal.1967-12-01.vietnam-barrier
     when: Dec. 1
     date: '1967-12-01'
@@ -40,10 +40,12 @@ entries:
     when: Dec. 1
     date: '1967-12-01'
     thread: defense
-    c: Reserve Forces Bill of Rights and Vitalization Act signed, [81 Stat. 521](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg521.pdf).
+    c: Reserve Forces Bill of Rights and Vitalization Act signed.
+    us_laws:
+      90-168: Reserve Forces Bill of Rights and Vitalization Act
     n: '[[w.drea-mcnamara-clifford-and-the-2011]], 264.'
     src:
-      c: 294ee8d9
+      c: 551a0b7c
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg521.pdf: all'
         - 'w.drea-mcnamara-clifford-and-the-2011 264: all'
@@ -156,7 +158,7 @@ entries:
     thread: draft
     also: [war-opposition, students]
     c: From Dec. 1, 1967, to Dec. 1, 1968, the period of the Spock trial, 537 students who had turned in their draft cards lose their deferments and are declared eligible for immediate induction by Hershey; an SDS member at the University of Oklahoma is reclassified, his board finding SDS not in the government's interest.
-    n: '[[w.churchill-cointelpro-papers]], 372 n.66. To check: *Civil Liberties*, June 1969; Sale, *SDS*, 407 (cited by [[w.churchill-cointelpro-papers]], 372 n.66). Names: Hershey Lewis B.'
+    n: '[[w.churchill-cointelpro-papers]], 372 n.66. To check: *Civil Liberties*, June 1969; Sale, *SDS*, 407 (cited by [[w.churchill-cointelpro-papers]], 372 n.66). Names: Lewis B. Hershey.'
     tags: [name:hershey-lewis-b, a:place:oklahoma]
   - id: cal.1967-12-01.soviet-union-leadership-3
     when: Dec. 1
@@ -409,21 +411,24 @@ entries:
     place: atlanta
     thread: king
     also: [poverty]
-    c: 'Atlanta, Ebenezer Baptist Church. King announces the Poor People''s Campaign: the poor, black and white, to Washington from April, to stay until Congress and the President act on jobs and income;{1} civil disobedience if need be.{2} The SCLC''s staff had agreed on it at Frogmore, S.C., late November (Check).{3}'
+    c: 'Atlanta, Ebenezer Baptist Church.{4} King announces the Poor People''s Campaign: the poor, black and white, to Washington from April, to stay until Congress and the President act on jobs and income;{5} civil disobedience if need be.{2} The SCLC''s staff had agreed on it at Frogmore, S.C., late November (Check).{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.garrow-bearing-the-cross]], 580–83; [[w.branch-at-canaans-edge]], 655–56 ("waves of the nation''s poor and disinherited"; three thousand to begin; "Dr. King Planning to Disrupt Capital in Drive for Jobs"); [[w.young-easy-burden]], 444 (announced at an Ebenezer press conference, Dec. 4); [[w.hsca-final-report]], 277–78 (December, the plan for a campaign of civil disobedience in Washington for jobs and income); [[w.sen-church-final-report-book-iii]], 180. To check: [[w.mcknight-last-crusade]]; [[w.fairclough-to-redeem-the-soul]]; "Tentative Schedule, SCLC Staff Retreat, 11/27-12/1/67", Gary Massoni Papers; King, "The State of the Movement," Nov. 28, 1967, King Papers, King Center (cited by [[w.garrow-bearing-the-cross]], 580 n.11); SCLC Staff Workshop transcript, Nov. 29, 1967, King Center (cited by [[w.garrow-bearing-the-cross]], 581 n.12); King, press conference, Dec. 4, 1967, King Papers, King Center; [*New York Times*, Dec. 5, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/05/issue.html), at 1; *Atlanta Constitution*, Dec. 5, 1967, at 1; *Washington Post*, Dec. 5, 1967, at A2 (cited by [[w.garrow-bearing-the-cross]], 582 n.13). See [[cal.1966-08-26.open-housing]]. Check: Garrow, 580, 582, has the Frogmore retreat Nov. 27–Dec. 1 and the press conference two days after. Names: King.'
     src:
       c: d43d00fd
       rows:
-        - 'w.garrow-bearing-the-cross 580–83: 1, 2, 3'
+        - 'w.garrow-bearing-the-cross 580–83: 4, 5, 2, 3'
         - 'via w.garrow-bearing-the-cross 580 n.11a: 3'
         - 'via w.garrow-bearing-the-cross 580 n.11b: 3'
         - 'via w.garrow-bearing-the-cross 581 n.12: 3'
-        - 'via w.garrow-bearing-the-cross 582 n.13a: 1, 2'
-        - 'via w.garrow-bearing-the-cross 582 n.13b: 1, 2'
-        - 'w.branch-at-canaans-edge 655–56: ?'
-        - 'w.young-easy-burden 444: 1'
-        - 'w.hsca-final-report 277–78: ?'
-        - 'w.sen-church-final-report-book-iii 180: 1, 2, 3'
+        - 'via w.garrow-bearing-the-cross 582 n.13a: 4, 5, 2'
+        - 'via w.garrow-bearing-the-cross 582 n.13b: 4, 5, 2'
+        - 'w.young-easy-burden 444: 4, 5'
+        - 'w.sen-church-final-report-book-iii 180: 4, 5, 2, 3'
+        - 'w.branch-at-canaans-edge 655–56: 5, 2'
+        - 'w.hsca-final-report 277–78: 5, 2'
     gloss:
       title: Commentary
       text:
@@ -577,8 +582,8 @@ entries:
     place: washington
     thread: health
     c: 'East Room, 11:30 a.m.: Johnson signs the Mental Retardation Amendments. His Committee on Mental Retardation sits in the front row, Muriel Humphrey and Eunice Shriver among them; Senator Lister Hill leads the Congressmen standing behind him; Johnson bestows pens.'
-    n: '[[w.johnson-white-house-diary]], 593. To check: the statute and the Public Papers, 1967, Dec. 4. Names: Johnson, Lady Bird Johnson, Hill.'
-    tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:hill-lister]
+    n: '[[w.johnson-white-house-diary]], 593. To check: the statute and the Public Papers, 1967, Dec. 4. Names: Johnson, Lady Bird Johnson, Hill, Muriel Humphrey.'
+    tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:hill-lister, name:muriel-humphrey]
   - id: cal.1967-12-04.vietnam-support
     when: Dec. 4
     date: '1967-12-04'
@@ -1133,7 +1138,7 @@ entries:
     date: '1967-12-07'
     thread: vietnam-congress-mansfield
     c: 'McPherson to Mansfield: support the President on the procedural question of Rusk''s testimony. Mansfield: "I think he''s wrong, but I''ll try to support him. But you ought to be aware that this could develop into a Constitutional crisis."{1}'
-    n: 'McPherson to Johnson, Dec. 7, [FRUS 1964–68, V: Vietnam, 1967, doc. 431](https://history.state.gov/historicaldocuments/frus1964-68v05/d431). [[w.gibbons-u-s-government-and]], IV, 915. [[w.mann-grand-delusion]], 565. See [[cal.1967-11-30.vietnam-congress]]. Names: McPherson, Mansfield, Rusk. Check: Mann, 565, has it "in late November."'
+    n: '[FRUS 1964–68, V: Vietnam, 1967, doc. 431](https://history.state.gov/historicaldocuments/frus1964-68v05/d431). [[w.gibbons-u-s-government-and]], IV, 915. [[w.mann-grand-delusion]], 565. See [[cal.1967-11-30.vietnam-congress]]. Names: McPherson, Mansfield, Rusk. Check: Mann, 565, has it "in late November."'
     src:
       c: 705ffe48
       rows:
@@ -1409,7 +1414,7 @@ entries:
     src:
       c: ba208c1a
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 226: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 226: 1, 2'
         - 'w.schattenberg-brezhnev 271–72: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 336 n.6: 3'
     tags: [name:brezhnev-leonid, polity:ussr, polity:cs, vis:only:ussr+cs, name:novotny-antonin, a:place:prague, a:polity:cs, a:place:moscow]
@@ -1600,22 +1605,24 @@ entries:
     place: nyc
     thread: robert-kennedy-campaign
     also: [elections-1968, democratic-party]
-    c: 'New York, a Sunday lunch at vanden Heuvel''s: Robert Kennedy''s council on 1968, with Edward Kennedy, Sorensen, Goodwin, Dutton, Salinger, Schlesinger.{1} Schlesinger and Goodwin for running;{2} Edward Kennedy and Sorensen for waiting until 1972.{3} Robert Kennedy: Johnson "would die and make Hubert President rather than let me get it";{4} he supposes he will do nothing; no decision for some weeks. By Schlesinger''s journal.{5}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 832–33; [[w.white-making-of-the-president-1969]], 158 ("We haven''t decided anything—so I guess I''m not running"); [[w.shesol-mutual-contempt]], 469 (by Schlesinger''s journal, Kennedy weighs "the country. He was not sure whether the country or the world could survive five more years of Johnson"); [[w.shesol-mutual-contempt]], 407 (O''Donnell for a symbolic candidacy; Schlesinger''s journal: "It seemed evident that Bobby is sorely tempted"); [[w.thomas-robert-kennedy]], 351 (December, a larger cast, Kennedy there: no course; Schlesinger''s diary: "He supposed he would do nothing, and nothing would happen"); [[w.goodwin-remembering-america]], 479 (Goodwin sets forth his arguments for the candidacy "at still another meeting in New York on December 10, 1967"; "I made little impression on anyone"; not the lunch, those present, or the others'' views); [[w.sorensen-counselor]], 453–54 (at a meeting "nearly two months" after Oct. 8 at Bill vanden Heuvel''s home Sorensen argues that a run would be futile; Ethel Kennedy, in Schlesinger''s journal: "Why, Ted, after all those high-flown phrases you wrote for President Kennedy!"; Ted Kennedy, Steve Smith and Sorensen all opposed a run; not the lunch or the day); [[w.schlesinger-journals]], 268–70 (a Sunday luncheon at vanden Heuvel''s; those present; Schlesinger and Goodwin for running in 1968; Edward Kennedy and Sorensen for waiting, 1972; "He would die and make Hubert President rather than let me get it"; "he supposed he would do nothing, and nothing would happen"; no final decisions for a few more weeks; not the city); [[w.witcover-85-days]], 37–38 (about two weeks after McCarthy announced, a late Sunday morning brunch in New York at vanden Heuvel''s on Central Park West with Edward Kennedy, Salinger, Sorensen, Schlesinger, Dolan, Dutton and Goodwin, Robert Kennedy present, and a second session at a shipping firm near Madison Avenue; Schlesinger and Goodwin for running, Sorensen against; Kennedy: "My future is not the issue"). [[w.chester-american-melodrama]], 114–15 (the meeting at vanden Heuvel''s; Goodwin and Schlesinger for running, Edward Kennedy and Sorensen against). To check: Schlesinger, journal, Dec. 10, 1967 (cited by [[w.schlesinger-robert-kennedy-and-his]], 833 n.46). Names: Robert Kennedy, vanden Heuvel, Edward Kennedy, Sorensen, Goodwin, Dutton, Salinger, Schlesinger, Johnson, Humphrey.'
+    c: 'New York, a Sunday lunch at vanden Heuvel''s: Robert Kennedy''s council on 1968, with Edward Kennedy, Sorensen, Goodwin, Dutton, Salinger, Schlesinger.{1} Schlesinger and Goodwin for running;{2} Edward Kennedy and Sorensen for waiting until 1972.{3} Robert Kennedy: Johnson "would die and make Hubert President rather than let me get it";{4} he supposes he will do nothing; no decision for some weeks.{6} By Schlesinger''s journal.{7} Kennedy would weigh the country too: he is not sure it or the world "could survive five more years of Johnson."{8} He is "sorely tempted," Schlesinger writes.{9}'
+    cut_from:
+      '6': '5'
+      '7': '5'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 832–33; [[w.white-making-of-the-president-1969]], 158 ("We haven''t decided anything—so I guess I''m not running"); [[w.shesol-mutual-contempt]], 469 (by Schlesinger''s journal, Kennedy weighs "the country. He was not sure whether the country or the world could survive five more years of Johnson"); [[w.thomas-robert-kennedy]], 351 (December, a larger cast, Kennedy there: no course; Schlesinger''s diary: "He supposed he would do nothing, and nothing would happen"); [[w.goodwin-remembering-america]], 479 (Goodwin sets forth his arguments for the candidacy "at still another meeting in New York on December 10, 1967"; "I made little impression on anyone"; not the lunch, those present, or the others'' views); [[w.sorensen-counselor]], 453–54 (at a meeting "nearly two months" after Oct. 8 at Bill vanden Heuvel''s home Sorensen argues that a run would be futile; Ethel Kennedy, in Schlesinger''s journal: "Why, Ted, after all those high-flown phrases you wrote for President Kennedy!"; Ted Kennedy, Steve Smith and Sorensen all opposed a run; not the lunch or the day); [[w.schlesinger-journals]], 268–70 (a Sunday luncheon at vanden Heuvel''s; those present; Schlesinger and Goodwin for running in 1968; Edward Kennedy and Sorensen for waiting, 1972; "He would die and make Hubert President rather than let me get it"; "he supposed he would do nothing, and nothing would happen"; no final decisions for a few more weeks; not the city); [[w.witcover-85-days]], 37–38 (about two weeks after McCarthy announced, a late Sunday morning brunch in New York at vanden Heuvel''s on Central Park West with Edward Kennedy, Salinger, Sorensen, Schlesinger, Dolan, Dutton and Goodwin, Robert Kennedy present, and a second session at a shipping firm near Madison Avenue; Schlesinger and Goodwin for running, Sorensen against; Kennedy: "My future is not the issue"); [[w.shesol-mutual-contempt]], 407. [[w.chester-american-melodrama]], 114–15 (the meeting at vanden Heuvel''s; Goodwin and Schlesinger for running, Edward Kennedy and Sorensen against). To check: Schlesinger, journal, Dec. 10, 1967 (cited by [[w.schlesinger-robert-kennedy-and-his]], 833 n.46). Names: Robert Kennedy, vanden Heuvel, Edward Kennedy, Sorensen, Goodwin, Dutton, Salinger, Schlesinger, Johnson, Humphrey.'
     src:
-      c: e0b904d6
+      c: 16bc466d
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 832–33: 1, 2, 3, 4, 5'
-        - 'via w.schlesinger-robert-kennedy-and-his 833 n.46: 1, 2, 3, 4, 5'
+        - 'w.schlesinger-robert-kennedy-and-his 832–33: 1, 2, 3, 4, 6, 7'
+        - 'via w.schlesinger-robert-kennedy-and-his 833 n.46: 1, 2, 3, 4, 6, 7'
         - 'w.chester-american-melodrama 114–15: 1, 2, 3'
-        - 'w.white-making-of-the-president-1969 158: ?'
-        - 'w.shesol-mutual-contempt 469: ?'
-        - 'w.shesol-mutual-contempt 407: ?'
-        - 'w.thomas-robert-kennedy 351: 5'
-        - 'w.goodwin-remembering-america 479: ?'
-        - 'w.sorensen-counselor 453–54: ?'
-        - 'w.schlesinger-journals 268–70: 2, 3, 4, 5'
+        - 'w.thomas-robert-kennedy 351: 6, 7'
+        - 'w.schlesinger-journals 268–70: 2, 3, 4, 6, 7'
         - 'w.witcover-85-days 37–38: 1, 2'
+        - 'w.white-making-of-the-president-1969 158: 6'
+        - 'w.goodwin-remembering-america 479: 1, 2'
+        - 'w.sorensen-counselor 453–54: 1, 3'
+        - 'w.shesol-mutual-contempt 469: 8'
     tags: [name:kennedy-robert-f, name:vanden-heuvel-william-j, name:kennedy-edward-m, name:sorensen-theodore-c, name:goodwin-richard-n, name:dutton-frederick-g, name:salinger-pierre, name:schlesinger-arthur-m-jr, name:johnson-lyndon-b, name:humphrey-hubert-h, state:ny, city:nyc, a:place:new-york-city]
     time_range:
       - 1967-12-10T16:00Z
@@ -1628,17 +1635,18 @@ entries:
     place: montgomery
     thread: king
     also: [alabama]
-    c: Montgomery, Dexter Avenue Baptist's ninetieth anniversary. King on hope, "You may desire sex, but you hope for peace." Outside, a Klan rally at the foot of the Capitol, Grand Dragon James Spears against "Martin Lucifer King."
-    n: '[[w.branch-at-canaans-edge]], 660–61. To check: I Corinthians 13 (cited by [[w.branch-at-canaans-edge]], 660); MLK sermon in Montgomery, Alabama, Dec. 10, 1967, Tape 45, A/KS (cited by [[w.branch-at-canaans-edge]], 660); *Southern Courier*, Dec. 16–17, 1967, pp. 1,4 (cited by [[w.branch-at-canaans-edge]], 661); [*New York Times*, Dec. 11, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/11/issue.html), at 32 (cited by [[w.branch-at-canaans-edge]], 661); Mobile LHM dated Dec. 12, 1967, FK-NR (cited by [[w.branch-at-canaans-edge]], 661). Names: King.'
+    c: Montgomery, Dexter Avenue Baptist's ninetieth anniversary. King on hope, "You may desire sex, but you hope for peace." Outside, a Klan rally at the foot of the Capitol, Grand Dragon James Spears against "Martin Lucifer King."{1} The sermon closes on the refrain that God "promised never to leave me, never to leave me alone."{2}
+    n: '[[w.branch-at-canaans-edge]], 660–61; [[w.garrow-fbi-and-martin-luther]], 218. To check: I Corinthians 13 (cited by [[w.branch-at-canaans-edge]], 660); MLK sermon in Montgomery, Alabama, Dec. 10, 1967, Tape 45, A/KS (cited by [[w.branch-at-canaans-edge]], 660); *Southern Courier*, Dec. 16–17, 1967, pp. 1,4 (cited by [[w.branch-at-canaans-edge]], 661); [*New York Times*, Dec. 11, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/11/issue.html), at 32 (cited by [[w.branch-at-canaans-edge]], 661); Mobile LHM dated Dec. 12, 1967, FK-NR (cited by [[w.branch-at-canaans-edge]], 661). Names: King.'
     src:
-      c: bb1252cf
+      c: 317363a7
       rows:
-        - 'w.branch-at-canaans-edge 660–61: all'
-        - 'via x.undated.i-corinthians-13: all'
-        - 'via x.1967-12-10.mlk-sermon-in-montgomery-alabama-dec: all'
-        - 'via x.1967.southern-courier-dec-16-17-1967: all'
-        - 'via x.1967-12-11.new-york-times-dec-11-1967: all'
-        - 'via x.1967-12-12.mobile-lhm-dated-dec-12-1967: all'
+        - 'w.branch-at-canaans-edge 660–61: 1'
+        - 'via x.undated.i-corinthians-13: 1'
+        - 'via x.1967-12-10.mlk-sermon-in-montgomery-alabama-dec: 1'
+        - 'via x.1967.southern-courier-dec-16-17-1967: 1'
+        - 'via x.1967-12-11.new-york-times-dec-11-1967: 1'
+        - 'via x.1967-12-12.mobile-lhm-dated-dec-12-1967: 1'
+        - 'w.garrow-fbi-and-martin-luther 218: 2'
     tags: [name:king-martin-luther-jr, a:place:montgomery]
   - id: cal.1967-12-10.democratic-party
     when: Dec. 10
@@ -1750,6 +1758,11 @@ entries:
     also: [press]
     c: 'Reston takes it for granted that 1968 will pit Nixon against Johnson and asks "Why Johnson and why Nixon?": the two "inspire more distrust among more people in this country than any other two men in American political life"; Johnson might win but not muster support to govern, and "this is also Nixon''s problem," the two likely nominees lacking what is most essential to gain consent for the hard politics of 1969–73.'
     n: '[[w.ambrose-nixon]], vol. 2, 130–31. To check: New York Times, Dec. 10, 1967 (cited by [[w.ambrose-nixon]], vol. 2, 130 n.31). Names: Reston, Nixon, Johnson. Check: the day, from the note.'
+    src:
+      c: 4146159a
+      rows:
+        - 'w.ambrose-nixon vol. 2, 130–31: all'
+        - 'via x.1967-12-10.new-york-times-nixon: A, B'
     tags: [name:reston-james, name:nixon-richard-m, name:johnson-lyndon-b]
   - id: cal.1967-12-10.congo
     when: Dec. 10
@@ -2063,7 +2076,7 @@ entries:
     place: washington
     thread: foreign-aid
     c: 'The Task Force on Foreign Aid finds two problems: resources for minimum policy objectives and a presentation Congress will support. FY 1969 needs about $2.6 billion in AID appropriations, about the FY 1968 request and far more than will be voted. Without significantly more than in FY 1968, major foreign policy interests would be seriously threatened. No substitutes will do, though more Export-Import Bank lending, debt rescheduling, PL-480 and a U.S. guarantee promise modest additions.'
-    n: '[FRUS 1964–68, IX, doc. 70](https://history.state.gov/historicaldocuments/frus1964-68v09/d70) (undated; transmitted Dec. 11). Made public: FRUS 1964–68, IX (1997). Check: the day of the report; FRUS places it at Nov. 20.'
+    n: '[FRUS 1964–68, IX, doc. 70](https://history.state.gov/historicaldocuments/frus1964-68v09/d70) (transmitted Dec. 11). Made public: FRUS 1964–68, IX (1997). Check: the day of the report; FRUS places it at Nov. 20.'
   - id: cal.1967-12-11.foreign-aid-2
     when: By Dec. 11
     date: '1967-12-11'
@@ -2467,7 +2480,9 @@ entries:
     place: washington
     thread: antisubversion
     also: [congress]
-    c: 'The House adopts the conference report on the Subversive Activities Control Act amendments, [276–114](https://voteview.com/rollcall/RH0900240): registration, which the courts had struck down, dropped; the Board, on the Attorney General''s petition, to determine and publish which organizations are Communist-action or Communist-front and who are their members. Proxmire''s amendment, modified: the Board to expire unless proceedings are under way and reported to Congress by Jan. 10, 1969. Signed Jan. 2, 1968, [81 Stat. 765](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg765.pdf), without a statement (Check).'
+    c: 'The House adopts the conference report on the Subversive Activities Control Act amendments, [276–114](https://voteview.com/rollcall/RH0900240): registration, which the courts had struck down, dropped; the Board, on the Attorney General''s petition, to determine and publish which organizations are Communist-action or Communist-front and who are their members. Proxmire''s amendment, modified: the Board to expire unless proceedings are under way and reported to Congress by Jan. 10, 1969. Signed Jan. 2, 1968, without a statement (Check).'
+    us_laws:
+      90-237: Subversive Activities Control Act amendments
     n: 'The House sat from noon to 5:59 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=3), [D643](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=641). To check: [[w.goldstein-political-repression-in-modern]]. See [[cal.1967-10-23.antisubversion]]; [[cal.1965-11-15.court]]. Names: Proxmire.'
     tags: [name:proxmire-william]
     time_range:
@@ -2742,20 +2757,31 @@ entries:
     thread: china-mao-foreign
     also: [india, communist-parties-abroad]
     c: Mao urges a study group of the Indian Communist Party (Left) from Darjeeling to seize power by armed revolution, promising weapons and equipment for peasant risings and help to the tribal peoples to break from Indian rule.{1} Mao also discusses with Kang Sheng and Zhou Enlai an exchange of visits between Soviet and East European leaders, the West German question and the reshuffle of Romania's government and its relations with Moscow; Zhou says the Soviet bloc is beset with difficulties.{2}
-    n: '[[w.danhui-1959-1973]], 219; [[w.danhui-1959-1973]], 246. Made public: [[w.danhui-1959-1973]], 219 (2018). Names: Mao Zedong.'
+    n: '[[w.danhui-1959-1973]], 219; [[w.danhui-1959-1973]], 246. Made public: [[w.danhui-1959-1973]], 219 (2018). Names: Mao Zedong, Kang Sheng, Zhou Enlai.'
     src:
       c: '22816249'
       rows:
         - 'w.danhui-1959-1973 219: 1'
         - 'w.danhui-1959-1973 246: 2'
-    tags: [polity:prc, polity:in, name:mao-zedong, ok:fields-place, a:polity:ro, a:place:moscow, a:polity:de]
+    tags: [polity:prc, polity:in, name:mao-zedong, ok:fields-place, a:polity:ro, a:place:moscow, a:polity:de, name:kang-sheng, name:zhou-enlai]
+  - id: cal.1967-12-13.king-poor-peoples-2
+    when: Dec. 13
+    date: '1967-12-13'
+    place: washington
+    thread: king-poor-peoples
+    also: [intelligence]
+    c: Growing concerned at the plans for the Poor People's Campaign, heightened by Harrison's reports on a November retreat, the FBI's racial intelligence section asks that wiretaps on SCLC's Atlanta headquarters be restored. Atlanta, told to survey the office, soon reports that all ten lines can be tapped. The request states that its purpose is "to obtain racial intelligence information concerning their plans."
+    n: '[[w.garrow-fbi-and-martin-luther]], 183–84; [[w.garrow-fbi-and-martin-luther]], 207. Names: James A. Harrison.'
+    tags: [name:james-a-harrison, a:place:atlanta]
   - id: cal.1967-12-14.consumers
     when: Dec. 14
     date: '1967-12-14'
     time: 1967-12-14T16:43Z
     place: washington
     thread: consumers
-    c: 'Flammable Fabrics Act amendments signed, [81 Stat. 568](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg568.pdf): standards extended from wearing apparel to household furnishings and other fabrics, set by Commerce; a study of burn injuries.'
+    c: 'Flammable Fabrics Act amendments signed: standards extended from wearing apparel to household furnishings and other fabrics, set by Commerce; a study of burn injuries.'
+    us_laws:
+      90-189: Flammable Fabrics Act amendments
     n: 'Remarks Upon Signing Bill Amending the Flammable Fabrics Act, [1967 Pub. Papers 1135](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=527) (Dec. 14, 1967). To check: [[w.nadel-politics-of-consumer-protection]]. See [[cal.1967-11-20.consumers]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
   - id: cal.1967-12-14.foreign-aid
@@ -2763,10 +2789,12 @@ entries:
     date: '1967-12-14'
     place: washington
     thread: foreign-aid
-    c: 'Foreign aid appropriations.{1} The House recommits the conference report, [196–185](https://voteview.com/rollcall/RH0900241), Dec. 14;{2} adopts the second, [197–158](https://voteview.com/rollcall/RH0900242), Dec. 15: $2.296 billion (Check).{3} Signed Jan. 2, 1968, [81 Stat. 936](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg936.pdf).{4} The act carries the Conte–Long amendment. It directs the President to withhold economic aid equal to what an underdeveloped country spends on sophisticated weapons, such as missile systems and jet aircraft, unless he finds the purchase vital to U.S. security, with Greece, Turkey, Iran, Israel, Taiwan, the Philippines and Korea excepted.{5}'
+    c: 'Foreign aid appropriations.{1} The House recommits the conference report, [196–185](https://voteview.com/rollcall/RH0900241), Dec. 14;{2} adopts the second, [197–158](https://voteview.com/rollcall/RH0900242), Dec. 15: $2.296 billion (Check).{3} Signed Jan. 2, 1968.{4} The act carries the Conte–Long amendment. It directs the President to withhold economic aid equal to what an underdeveloped country spends on sophisticated weapons, such as missile systems and jet aircraft, unless he finds the purchase vital to U.S. security, with Greece, Turkey, Iran, Israel, Taiwan, the Philippines and Korea excepted.{5}'
+    us_laws:
+      90-249: Foreign aid appropriations
     n: '[FRUS 1964–68, XXXI, doc. 495](https://history.state.gov/historicaldocuments/frus1964-68v31/d495) (n.4). See [[cal.1967-11-08.foreign-aid]]. Names: Conte, Long.'
     src:
-      c: 167890a1
+      c: bafff1f2
       rows:
         - 'https://voteview.com/rollcall/RH0900241: 2'
         - 'https://voteview.com/rollcall/RH0900242: 3'
@@ -2896,7 +2924,7 @@ entries:
         - 'w.friedman-shadow-cold-war 163: 1'
         - 'via x.1967-11-30.gdr-sed-department-international-ties-aiv-proposal-politburo: ?'
         - 'w.danhui-1959-1973 242: 2'
-    tags: [polity:ussr, polity:ddr, polity:bg, polity:hu, polity:cs, polity:pl, polity:mn, vis:only:ussr+ddr+bg+hu+cs+pl+mn, name:o-b-rakhmanin, a:place:moscow, a:polity:mn, a:polity:ro, a:polity:prc]
+    tags: [polity:ussr, polity:ddr, polity:bg, polity:hu, polity:cs, polity:pl, polity:mn, vis:only:ussr+ddr+bg+hu+cs+pl+mn, a:place:moscow, a:polity:mn, a:polity:ro, name:o-b-rakhmanin, a:polity:prc]
   - id: cal.1967-12-14.china-leadership-2
     when: Dec. 14
     date: '1967-12-14'
@@ -2979,7 +3007,9 @@ entries:
     place: washington
     thread: consumers
     also: [farm]
-    c: 'Wholesome Meat Act signed, [81 Stat. 584](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg584.pdf): the States to inspect meat sold within their borders by standards "at least equal" to the federal within two years, the federal government paying up to half; failing that, federal inspection. The Senate had passed the stronger bill, [89–2](https://voteview.com/rollcall/RS0900276), Nov. 28; the House adopts the conference report, [336–28](https://voteview.com/rollcall/RH0900231), Dec. 6. Johnson reads an inspector''s report of July 1967 on a packing plant. Upton Sinclair, of *The Jungle*, at the signing.'
+    c: 'Wholesome Meat Act signed: the States to inspect meat sold within their borders by standards "at least equal" to the federal within two years, the federal government paying up to half; failing that, federal inspection. The Senate had passed the stronger bill, [89–2](https://voteview.com/rollcall/RS0900276), Nov. 28; the House adopts the conference report, [336–28](https://voteview.com/rollcall/RH0900231), Dec. 6. Johnson reads an inspector''s report of July 1967 on a packing plant. Upton Sinclair, of *The Jungle*, at the signing.'
+    us_laws:
+      90-201: Wholesome Meat Act
     n: 'Remarks Upon Signing Bill Amending the Meat Inspection Act, [1967 Pub. Papers 1143](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=535) (Dec. 15, 1967); Statement by the President on the Meat Inspection Bill, [1967 Pub. Papers 1101](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=493) (Dec. 5, 1967). To check: [[w.nadel-politics-of-consumer-protection]]; [[w.mccarry-citizen-nader]]. Names: Sinclair, Johnson.'
     tags: [name:johnson-lyndon-b, name:sinclair-upton]
     short: the Wholesome Meat Act
@@ -2987,7 +3017,9 @@ entries:
     when: Dec. 15
     date: '1967-12-15'
     thread: jobs-and-wages
-    c: 'Age Discrimination in Employment Act signed, [81 Stat. 602](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg602.pdf): no discrimination against workers 40 to 65 in hiring, discharge or terms of employment by employers of 25 or more, employment agencies and unions; enforced by Labor; in effect in 180 days.'
+    c: 'Age Discrimination in Employment Act signed: no discrimination against workers 40 to 65 in hiring, discharge or terms of employment by employers of 25 or more, employment agencies and unions; enforced by Labor; in effect in 180 days.'
+    us_laws:
+      90-202: Age Discrimination in Employment Act
     n: 'Statement by the President After Signing the Age Discrimination in Employment Act of 1967, [1967 Pub. Papers 1154](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=546) (Dec. 16, 1967). To check: [[w.friedman-your-time-will-come]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
     short: the Age Discrimination in Employment Act
@@ -3153,15 +3185,20 @@ entries:
     date: '1967-12-15'
     place: new-orleans
     thread: king
-    c: Ray drives to New Orleans with Charles J. Stein, arriving Dec. 17 and staying at the Provincial Hotel ($24); on Dec. 19 he starts back with Stein and two children. On Dec. 15 he leaves laundry in Hollywood before setting out; back in Los Angeles, he pays $364 for lessons and takes the first on Dec. 21, collects his laundry on Dec. 22 and has four more lessons from Dec. 25.{1} By his statement to William Bradford Huie, he leaves New Orleans with $2,500 cash and the promise of $12,000 more for one last big job.{2}
-    n: '[[w.report-of-the-department]], 73–74, 158; [[w.hsca-final-report]], 387 (also the Provincial Motel, Dec. 17–19); [[w.hsca-final-report]], 334–35, 353 (the drive with Stein; the dance fee). (Stein''s cousin Marie Martin was a barmaid in Los Angeles. Ray made a condition of the ride that Stein, Rita Stein and Martin join Wallace''s American Independent Party, and each did, p. 57.) Made public: [[w.report-of-the-department]] (1977). Check: the House committee, 353, has Ray pay $365, the balance on a 50-hour course, on Dec. 21. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 73–74); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 74). Names: Ray, Stein.'
+    c: Ray drives to New Orleans with Charles J. Stein, arriving Dec. 17 and staying at the Provincial Hotel ($24); on Dec. 19 he starts back with Stein and two children.{3} On Dec. 15 he leaves laundry in Hollywood before setting out;{5} back in Los Angeles, he pays $364 for lessons and takes the first on Dec. 21, collects his laundry on Dec. 22 and has four more lessons from Dec. 25.{6} By his statement to William Bradford Huie, he leaves New Orleans with $2,500 cash and the promise of $12,000 more for one last big job.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+    n: '[[w.report-of-the-department]], 73–74, 158; [[w.hsca-final-report]], 387 (also the Provincial Motel, Dec. 17–19); [[w.hsca-final-report]], 334–35, 353 (the drive with Stein; the dance fee). (Stein''s cousin Marie Martin was a barmaid in Los Angeles. Ray made a condition of the ride that Stein, Rita Stein and Martin join Wallace''s American Independent Party, and each did, p. 57.) Made public: [[w.report-of-the-department]] (1977). Check: the House committee, 353, has Ray pay $365, the balance on a 50-hour course, on Dec. 21. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 73–74); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 74). Names: Ray, Stein, William Bradford Huie.'
     src:
       c: 3fe6ab24
       rows:
-        - 'w.report-of-the-department 73–74, 158: 1'
+        - 'w.report-of-the-department 73–74, 158: 3, 5, 6'
         - 'w.hsca-final-report 387: 2'
-        - 'w.hsca-final-report 334–35, 353: ?'
-    tags: [name:ray-james-earl, name:charles-j-stein, a:place:new-orleans, a:place:los-angeles]
+        - 'w.hsca-final-report 334–35, 353: 3, 6'
+    tags: [name:ray-james-earl, name:charles-j-stein, a:place:new-orleans, a:place:los-angeles, name:william-bradford-huie]
   - id: cal.1967-12-15.france
     when: Dec. 15
     date: '1967-12-15'
@@ -3434,32 +3471,38 @@ entries:
     thread: vietnam
     also: [australia-new-zealand]
     c: '11:35 a.m., Johnson to Cross, his pilot, on word of Holt''s death: he may fly to Australia the next day. The big 707 under repair in New York; Johnson takes a backup 707.'
-    n: '[[w.longley-lbjs-1968]], 1–2 (by Cross''s account). To check: [[w.cross-around-the-world-with]], 134–35 (cited by [[w.longley-lbjs-1968]], 2 n.1). See [[cal.1967-12-17.vietnam-2]]. Names: Johnson.'
+    n: '[[w.longley-lbjs-1968]], 1–2 (by Cross''s account). To check: [[w.cross-around-the-world-with]], 134–35 (cited by [[w.longley-lbjs-1968]], 2 n.1). See [[cal.1967-12-17.vietnam-2]]. Names: Johnson, Holt.'
     src:
       c: 8b15d1a6
       rows:
         - 'w.longley-lbjs-1968 1–2: all'
-    tags: [name:johnson-lyndon-b, a:polity:au, a:place:new-york-city]
+    tags: [name:johnson-lyndon-b, a:polity:au, a:place:new-york-city, name:holt-harold-e]
   - id: cal.1967-12-17.china-leadership
     when: Dec. 17
     date: '1967-12-17'
     thread: china-mao
-    c: 'Mao reads Hunan preparatory group''s request of Dec. 13: the statue of Mao at Shaoshan and the railway to Shaoshan are nearly done, the people want a grand opening on Dec. 26, his 74th birthday; they ask him to inscribe "Shaoshan station," Lin Biao and Zhou to write for the statue. The meeting''s title: "completion of the statue and opening of the railway" or "birthday celebration"?{1} Mao''s reply is not given.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 17, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 17–18, 1967; Mao''s note to Lin Biao, Zhou and the Group on the Hunan preparatory groups request to hold a birthday celebration for Mao and ceremonies for his statue and the Xiangshan railway: no "absolute authority", no "plant and plant great", birthday celebrations long banned and the ban to be restated, the Hunan meeting set for another day; Zhou''s note of the 18th stops its circulation by 5 p.m. and asks recipients to bring it to the meeting); [[w.jianguo-yilai-mao-zedong]], XIX, 203–04 (Dec. 17, 1967; the request of Dec. 13; Mao''s note to Lin Biao, Zhou Enlai and the Group: ''absolute authority'' and ''raise to the full'' are wrong; the Center forbade birthday celebrations long ago, the ban to be restated; the Hunan meeting another day; no inscriptions; the first plan for the meeting''s name); [[w.teiwes-tragedy-of-lin-biao]], 100 (in December Mao criticizes the theory of his "absolute authority": in Marxism everything develops and all authority is relative, as Lin gives it on Mar. 24, 1968). Made public: 2013. To check: Hunan Provincial Revolutionary Committee preparatory group, request for instructions of Dec. 13, 1967 on celebrating the completion of the Mao statue at Shaoshan and the opening of the Shaoshan railway (Guanyu qingzhu Mao zhuxi suxiang luocheng, Shaoshan tielu tongche wenti xiang Zhongyang de qingshi baogao 关于庆祝毛主席塑像落成、韶山铁路通车问题向中央的请示报告): a grand opening Dec. 26; ''Shaoshan station'' to be inscribed by Mao; the meeting''s name; a rally of about 50,000 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 204 n.1); [[w.kau-lin-piao-affair]], 489, 497–99 (cited by [[w.teiwes-tragedy-of-lin-biao]], 100 n.93). Names: Mao Zedong, Lin Biao, Zhou Enlai. Check: the nianpu does not give Mao''s answer.'
+    c: 'Mao reads Hunan preparatory group''s request of Dec. 13: the statue of Mao at Shaoshan and the railway to Shaoshan are nearly done, the people want a grand opening on Dec. 26, his 74th birthday;{3} they ask him to inscribe "Shaoshan station," Lin Biao and Zhou to write for the statue. The meeting''s title: "completion of the statue and opening of the railway" or "birthday celebration"?{4} Mao''s reply is not given.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 17, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 17–18, 1967; Mao''s note to Lin Biao, Zhou and the Group on the Hunan preparatory groups request to hold a birthday celebration for Mao and ceremonies for his statue and the Xiangshan railway: no "absolute authority", no "plant and plant great", birthday celebrations long banned and the ban to be restated, the Hunan meeting set for another day; Zhou''s note of the 18th stops its circulation by 5 p.m. and asks recipients to bring it to the meeting); [[w.jianguo-yilai-mao-zedong]], XIX, 203–04 (Dec. 17, 1967; the request of Dec. 13; Mao''s note to Lin Biao, Zhou Enlai and the Group: ''absolute authority'' and ''raise to the full'' are wrong; the Center forbade birthday celebrations long ago, the ban to be restated; the Hunan meeting another day; no inscriptions; the first plan for the meeting''s name). Made public: 2013. To check: Hunan Provincial Revolutionary Committee preparatory group, request for instructions of Dec. 13, 1967 on celebrating the completion of the Mao statue at Shaoshan and the opening of the Shaoshan railway (Guanyu qingzhu Mao zhuxi suxiang luocheng, Shaoshan tielu tongche wenti xiang Zhongyang de qingshi baogao 关于庆祝毛主席塑像落成、韶山铁路通车问题向中央的请示报告): a grand opening Dec. 26; ''Shaoshan station'' to be inscribed by Mao; the meeting''s name; a rally of about 50,000 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 204 n.1); [[w.kau-lin-piao-affair]], 489, 497–99 (cited by [[w.teiwes-tragedy-of-lin-biao]], 100 n.93). Names: Mao Zedong, Lin Biao, Zhou Enlai. Check: the nianpu does not give Mao''s answer.'
     src:
       c: e2ff19a6
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Dec. 17, 1967: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 202: ?'
-        - 'w.jianguo-yilai-mao-zedong XIX, 203–04: 1'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 204 n.1: 1'
-        - 'w.teiwes-tragedy-of-lin-biao 100: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, Dec. 17, 1967: 3, 4, 2'
+        - 'w.jianguo-yilai-mao-zedong XIX, 203–04: 3, 4'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 204 n.1: 3, 4'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 202: 3, 2'
     tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, polity:prc, vis:only:prc, a:place:hunan, a:place:shaoshan]
     variants:
       - unit: '2'
         witness: w.jianguo-yilai-mao-zedong
         reads: The book prints Mao's reply, six points of Dec. 17 on the request, and the Center's forwarding of it Dec. 21 (XIX, 203–204 n.1).
         at: 203–204
+      - unit: '2'
+        witness: w.zhou-enlai-nianpu-1949-2020
+        reads: Mao's reply is given
+        at: III, 202
   - id: cal.1967-12-17.china-leadership-2
     when: Dec. 17
     date: '1967-12-17'
@@ -3632,25 +3675,30 @@ entries:
     time: 1967-12-18T18:40Z
     place: washington
     thread: vietnam
-    c: 'Johnson''s memorandum for the file on McNamara''s of Nov. 1, after the written views of Rostow, Taylor, Fortas, Clifford, Rusk and McGeorge Bundy, and his talks with Bunker and Westmoreland. The bombing: strike the remaining targets of military worth, without excessive civilian casualties or American losses or a greater risk of drawing in the Soviet Union or China;{1} restrikes;{2} less drama. "A unilateral and unrequited bombing stand-down would be read in both Hanoi and the United States as a sign of weakening will."{3} No announced stabilization; no increase above the approved level. Operations in the South reviewed to cut American casualties and turn over responsibility to the South Vietnamese.{4}'
+    c: 'Johnson''s memorandum for the file on McNamara''s of Nov. 1, after the written views of Rostow, Taylor, Fortas, Clifford, Rusk and McGeorge Bundy, and his talks with Bunker and Westmoreland.{5} The bombing: strike the remaining targets of military worth, without excessive civilian casualties or American losses or a greater risk of drawing in the Soviet Union or China;{6} restrikes;{2} less drama. "A unilateral and unrequited bombing stand-down would be read in both Hanoi and the United States as a sign of weakening will."{3} No announced stabilization; no increase above the approved level. Operations in the South reviewed to cut American casualties and turn over responsibility to the South Vietnamese.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: 'FRUS 1964–68, V, doc. [441](https://history.state.gov/historicaldocuments/frus1964-68v05/d441). [[w.johnson-vantage-point]], 377–78; [[w.branch-at-canaans-edge]], 664 (the memorandum; the note to Rostow, "read the attached very carefully"). Made public: [[w.johnson-vantage-point]], 600–01; FRUS 1964–68, V (2002). [[w.gibbons-u-s-government-and]], IV, 892–93. See [[cal.1967-11-01.vietnam]]. Names: McNamara, Rostow, Taylor, Fortas, Clifford, Rusk, Bundy, Bunker, Westmoreland, Johnson.'
     src:
       c: c0dc0bb0
       rows:
-        - 'w.gibbons-u-s-government-and IV, 892: 1, 2, 3'
+        - 'w.gibbons-u-s-government-and IV, 892: 5, 6, 2, 3'
         - 'w.gibbons-u-s-government-and IV, 893: 4'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d441: 1, 2, 3, 4'
-        - 'w.johnson-vantage-point 377–78: 1, 3, 4'
-        - 'via w.johnson-vantage-point 377 n.star: 1, 2, 3, 4'
-        - 'w.branch-at-canaans-edge 664: ?'
-        - 'via x.1967-12-18.johnson-memorandum-for-the-file-on: 1, 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d441: 5, 6, 2, 3, 4'
+        - 'w.johnson-vantage-point 377–78: 5, 6, 3, 4'
+        - 'via w.johnson-vantage-point 377 n.star: 5, 6, 2, 3, 4'
+        - 'via x.1967-12-18.johnson-memorandum-for-the-file-on: 5, 6, 2, 3, 4'
+        - 'w.branch-at-canaans-edge 664: 5'
     tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:rostow-walt-w, name:taylor-maxwell, name:fortas-abe, name:clifford-clark, name:rusk-dean, name:bundy-mcgeorge, name:bunker-ellsworth, name:westmoreland-william, a:polity:ussr, a:polity:prc, a:place:hanoi, a:polity:us]
   - id: cal.1967-12-18.economy-surcharge
     when: Dec. 18
     date: '1967-12-18'
     thread: economy-surcharge
     also: [vietnam]
-    c: 'The continuing resolution signed, [81 Stat. 662](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg662-2.pdf): each civilian agency''s obligations cut by a percent of payroll and 10 percent of other controllable obligations; Defense 10 percent of non-Vietnam programs. Johnson, Dec. 19: $4.3 billion in all, $2.5 billion more than Congress''s own cuts. No tax bill in the session.'
+    c: 'The continuing resolution signed: each civilian agency''s obligations cut by a percent of payroll and 10 percent of other controllable obligations; Defense 10 percent of non-Vietnam programs. Johnson, Dec. 19: $4.3 billion in all, $2.5 billion more than Congress''s own cuts. No tax bill in the session.'
+    us_laws:
+      90-218: continuing resolution
     n: 'Statement by the President After Signing Joint Resolution Providing for Continuing Appropriations, Fiscal Year 1968, [1967 Pub. Papers 1174](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=566) (Dec. 19, 1967). See [[cal.1967-11-29.economy]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
     time_range:
@@ -3772,7 +3820,7 @@ entries:
       c: 05b3ca1a
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Dec. 18, 1967: 1, 2, 3, 4, 5'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 202: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 202: 2'
         - 'w.zhou-enlai-waijiao-huodong 521: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 185: 1'
         - 'w.mao-zedong-zhuan VI, ch. 76 nn.13, 46, 80: 3, 4'
@@ -3807,8 +3855,8 @@ entries:
     date: '1967-12-18'
     thread: china-wuhan
     c: 'The case group 专案组 relays the instruction of the Center''s special case leading group 中央专案领导小组 naming each office''s leaders and targets: the Peng Dehuai case office''s 彭德怀专案办公室 seventeen are Peng Dehuai 彭德怀, Huang Kecheng 黄克诚, Tan Zheng 谭政, Li Rui 李锐, Zhang Wentian 张闻天, Wang Ping 王平, Su Zhenhua 苏振华, Li Zhimin 李志民, Yang Yong 杨勇, Liu Zhen 刘震, Zhong Qiguang 钟期光, Rao Zhengxi 饶正锡, Hong Xuezhi 洪学智, Deng Hua 邓华, Wan Yi 万毅, Wu Zili 吴自立 and Pu Anxiu 浦安修.'
-    n: '[[w.peng-dehuai-nianpu]], 814. Made public: 1998. Names: Peng Dehuai, Huang Kecheng, Tan Zheng, Zhang Wentian, Su Zhenhua, Yang Yong, Zhong Qiguang, Pu Anxiu.'
-    tags: [polity:prc, vis:only:prc, name:peng-dehuai, ok:fields-place, name:huang-kecheng, name:pu-anxiu, name:su-zhenhua, name:tan-zheng, name:yang-yong, name:zhang-wentian, name:zhong-qiguang]
+    n: '[[w.peng-dehuai-nianpu]], 814. Made public: 1998. Names: Peng Dehuai, Huang Kecheng, Tan Zheng, Zhang Wentian, Su Zhenhua, Yang Yong, Zhong Qiguang, Pu Anxiu, Li Zhimin.'
+    tags: [polity:prc, vis:only:prc, name:peng-dehuai, ok:fields-place, name:huang-kecheng, name:pu-anxiu, name:su-zhenhua, name:tan-zheng, name:yang-yong, name:zhang-wentian, name:zhong-qiguang, name:li-zhimin]
   - id: cal.1967-12-18.soviet-union-leadership
     when: Dec. 18
     date: '1967-12-18'
@@ -3870,6 +3918,14 @@ entries:
     c: The Interdivision Information Unit is placed under a committee of the Community Relations Service director and the Civil Rights, Criminal and Internal Security Division heads. It takes over the Summer Project and is to collate facts, write summaries, report at once any plans to foment disorder and recommend means of getting more intelligence.
     n: '[[w.sen-church-final-report-book-iii]], 498–500 n.478-480. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Ramsey Clark to John Doar, Fred M. Vinson Jr., Roger W. Wilkins and J. Walter Yeagley, memorandum, Dec. 18, 1967 (cited by [[w.sen-church-final-report-book-iii]], 498–99 n.478). The order: after [[cal.1967-12-18.intelligence]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 498–500). Names: Ramsey Clark, Attorney General, John Doar, Fred M. Vinson Jr., Roger W. Wilkins, J. Walter Yeagley. Check: the place.'
     tags: [name:yeagley-j-walter, name:clark-ramsey, name:doar-john, name:vinson-fred-m-jr, name:wilkins-roger-w]
+  - id: cal.1967-12-18.cuba
+    when: Dec. 18
+    date: '1967-12-18'
+    place: washington
+    thread: cuba
+    c: Bowdler to Rostow on Cuba; the printing in FRUS leaves out Radio Americas on Swan Island.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 239 n.90. Made public: FRUS 1964–68, XXXII (2005). To check: Bowdler to Rostow, "Cuba," Dec. 18, 1967, FRUS 1964–68, XXXII, 747–48 (cited by [[w.schoultz-that-infernal-little-cuban]], 239 n.90). Names: Bowdler, Rostow. Check: the place; what the paper says.'
+    tags: [name:bowdler-william-g, name:rostow-walt-w, a:polity:cu]
   - id: cal.1967-12-19.vietnam-3
     when: Dec. 19
     date: '1967-12-19'
@@ -3957,15 +4013,15 @@ entries:
         - 'via w.dallek-flawed-giant 501 n.21: 10'
         - 'w.longley-lbjs-1968 1–3: 1, 2, 3, 8, 9, 11'
         - 'w.mcpherson-political-education 322–26: 4, 7, 8, 9, 10, 11'
-        - 'w.branch-at-canaans-edge 664–66: ?'
         - 'via x.1967-12-18.memorandum-for-the-file-by-president: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'via x.1967-12-21.new-york-times-dec-21-1967: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'via x.1967-12-23.new-york-times-dec-23-1967: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'via x.undated.valenti-jack-avery-human-president-norton: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'w.berman-lyndon-johnsons-war 123: 3, 5, 7, 8'
-        - 'w.johnson-white-house-diary 605–06: ?'
         - 'w.valenti-very-human-president 281, 284: 1, 2, 8, 9, 11'
+        - 'w.branch-at-canaans-edge 664–66: 7, 9, 10, 11'
+        - 'w.johnson-white-house-diary 605–06: 1, 7, 8, 9, 10, 11'
     tags: [name:johnson-lyndon-b, name:holt-harold-e, name:nguyen-van-thieu, name:park-chung-hee, name:mcewen-john, name:holyoake-keith, name:ayub-khan-mohammad, name:saragat-giuseppe, name:paul-vi, place:cam-ranh-bay, name:moro-aldo, name:fanfani-amintore, a:place:honolulu, a:place:canberra, a:polity:th, a:place:cam-ranh-bay, a:place:karachi, a:place:rome, a:polity:va, a:place:melbourne]
     variants:
       - unit: '4'
@@ -4084,7 +4140,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 185: 1'
         - 'w.jianguo-yilai-mao-zedong XIX, 206–07: 1, 2, 3'
         - 'https://digitalarchive.umd.edu/document/240266: 1, 2'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1094 n.10: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1094 n.10: 3'
     tags: [name:mao-zedong, name:nguyen-huu-tho, polity:prc, polity:drv]
     variants:
       - unit: '3'
@@ -4482,8 +4538,8 @@ entries:
       c: 017b092d
       rows:
         - 'w.white-making-of-the-president-1969 9–10: 1, 2'
-        - 'w.berman-lyndon-johnsons-war 124: ?'
         - 'w.westmoreland-soldier-reports 239, 314: 2'
+        - 'w.berman-lyndon-johnsons-war 124: 2'
     tags: [name:johnson-lyndon-b, a:place:canberra, a:polity:au]
     time_range:
       - 1967-12-20T23:00Z
@@ -4566,9 +4622,9 @@ entries:
     src:
       c: 6e0f83c6
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 203: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 203: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 521: 1'
-        - 'w.chen-yi-nianpu 1197: ?'
+        - 'w.chen-yi-nianpu 1197: date'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc+pk, name:ahmad-m-m, a:polity:pk, a:polity:prc]
   - id: cal.1967-12-21.china-leadership-2
     when: Dec. 21
@@ -4750,8 +4806,8 @@ entries:
     src:
       c: fbf58ae4
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 203–04: ?'
         - 'w.zhou-enlai-waijiao-huodong 521: 1'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 203–04: date'
     tags: [name:zhou-enlai, polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1967-12-22.china-leadership-5
@@ -4816,11 +4872,31 @@ entries:
     c: 'Hornig to Califano: Atomic Energy Commission material for the State of the Union saying "food factories" were being studied is too optimistic; he offers, if the matter is to go in, to draft language putting the "dream for the future" in perspective and saying food and population efforts must meanwhile be pressed, there being no panacea.'
     n: '[FRUS 1964–68, XXXIV, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v34/d168) (Editorial Note). Made public: FRUS 1964–68, XXXIV (1999). To check: Hornig to Califano, Dec. 22, 1967 (cited by FRUS 1964–68, XXXIV, doc. 168). Names: Hornig, Califano.'
     tags: [name:hornig-donald-f, name:califano-joseph-a-jr]
+  - id: cal.1967-12-22.cuba
+    when: Dec. 22
+    date: '1967-12-22'
+    place: washington
+    thread: cuba
+    also: [spain]
+    c: 'Rostow to Johnson, with the memorandum the Spanish ambassador gave Rusk on Dec. 21: Spain, eager to be a bridge, has made Rusk''s low-key reminder, for self-serving reasons, a special message by a special envoy;{2} with no leaks it may be useful; if it got out that the U.S. made the feelers, embarrassment in Latin America and at home. State is asked to handle it most restrictively.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1964–68, XXXII, doc. 318](https://history.state.gov/historicaldocuments/frus1964-68v32/d318); [[w.leogrande-back-channel-to-cuba]], 111. [[w.schoultz-that-infernal-little-cuban]], 226 n.47. Made public: FRUS 1964–68, XXXII (2005). See [[cal.1967-11.cuba-3]]. Names: Rostow, Johnson, Rusk, Castro.'
+    src:
+      c: c277b2fe
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d318: 2, 3'
+        - 'w.leogrande-back-channel-to-cuba 111: 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 226 n.47: 2'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:castro-fidel, a:polity:es]
   - id: cal.1967-12-23.poverty
     when: Dec. 23
     date: '1967-12-23'
     thread: poverty
-    c: 'Economic Opportunity Amendments signed, [81 Stat. 672](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg672.pdf): $1.98 billion authorized for fiscal 1968, $2.18 billion for 1969.'
+    c: 'Economic Opportunity Amendments signed: $1.98 billion authorized for fiscal 1968, $2.18 billion for 1969.'
+    us_laws:
+      90-222: Economic Opportunity Amendments
     n: 'See [[cal.1967-11-15.poverty]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
     short: the Economic Opportunity Amendments
@@ -4874,7 +4950,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=575: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=576: 1, 3'
         - 'w.westmoreland-soldier-reports 236: 1, 3'
-        - 'w.berman-lyndon-johnsons-war 123–24: ?'
+        - 'w.berman-lyndon-johnsons-war 123–24: 2, 3'
     tags: [name:johnson-lyndon-b, name:nguyen-cao-ky, name:westmoreland-william, name:bunker-ellsworth, name:abrams-creighton, name:cushman-robert-e-jr, name:komer-robert-w, place:cam-ranh-bay, a:place:cam-ranh-bay, a:place:rome]
   - id: cal.1967-12-23.vietnam-2
     when: Dec. 23
@@ -5173,7 +5249,7 @@ entries:
       c: 5ef9c6e1
       rows:
         - 'w.ambrose-nixon vol. 2, 131: all'
-        - 'w.farrell-richard-nixon 324: ?'
+        - 'w.farrell-richard-nixon 324: A'
         - 'via x.1986.julie-eisenhower-pat: all'
     tags: [name:nixon-richard-m, name:tricia-nixon, name:eisenhower-julie-nixon, name:nixon-pat]
   - id: cal.1967-12-26.crime-and-hijacking-miami
@@ -5265,10 +5341,12 @@ entries:
     date: '1967-12-27'
     thread: crime-and-hijacking
     also: [states-and-cities, district-of-columbia]
-    c: 'District of Columbia crime act signed, [81 Stat. 734](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg734.pdf), the Senate having passed it [67–9](https://voteview.com/rollcall/RS0900305): citations for misdemeanors;{1} an antiriot law; a review of the District''s criminal code. Johnson objects to two provisions: minimum sentences, "a backward step"; three hours of questioning before an arrested person is taken to a judicial officer.{2}'
+    c: 'District of Columbia crime act signed, the Senate having passed it [67–9](https://voteview.com/rollcall/RS0900305): citations for misdemeanors;{1} an antiriot law; a review of the District''s criminal code. Johnson objects to two provisions: minimum sentences, "a backward step"; three hours of questioning before an arrested person is taken to a judicial officer.{2}'
+    us_laws:
+      90-226: District of Columbia crime act
     n: '[Statement by the President Upon Signing the District of Columbia Crime Bill](https://www.presidency.ucsb.edu/documents/statement-the-president-upon-signing-the-district-columbia-crime-bill) (Dec. 27, 1967). [[w.mcpherson-political-education]], 279 ("A better bill passed the next year and Johnson signed it," after the pocket veto of 1966). To check: [[w.clark-crime-in-america]]. See [[cal.1966-11-13.crime-and-hijacking]]. Names: Johnson.'
     src:
-      c: 3970d2e1
+      c: ed493005
       rows:
         - 'https://www.presidency.ucsb.edu/documents/statement-the-president-upon-signing-the-district-columbia-crime-bill: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg734.pdf: 1'
@@ -5462,8 +5540,8 @@ entries:
     date: '1967-12-28'
     thread: china-foreign
     c: Chen Yi 陈毅 receives Lucien Paye 吕西恩·佩耶, France's Ambassador.
-    n: '[[w.chen-yi-nianpu]], 1198 (printed under Nov. 28, 1967, one of the items of 1195–98 printed a month early, as their anniversaries and the other records show). Made public: [[w.chen-yi-nianpu]], 1198 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:fr, name:chen-yi, ok:fields-place, a:polity:fr]
+    n: '[[w.chen-yi-nianpu]], 1198 (printed under Nov. 28, 1967, one of the items of 1195–98 printed a month early, as their anniversaries and the other records show). Made public: [[w.chen-yi-nianpu]], 1198 (1995; marking not seen). Names: Chen Yi, Lucien Paye.'
+    tags: [polity:prc, polity:fr, name:chen-yi, ok:fields-place, a:polity:fr, name:lucien-paye]
   - id: cal.1967-12-28.king
     when: Dec. 28
     date: '1967-12-28'
@@ -5493,6 +5571,7 @@ entries:
         - 'w.ambrose-nixon vol. 2, 131: 1'
         - 'w.aitken-nixon ch. 15 at n.105: 2'
         - 'w.black-richard-m-nixon 505: 2'
+        - 'via x.1983.nixon-historic-video-transcripts-folio-12: 2, 1'
     tags: [name:nixon-richard-m, name:graham-billy, state:fl, a:place:key-biscayne, a:polity:us, a:polity:es]
   - id: cal.1967-12-28.soviet-union-leadership
     when: Dec. 28
@@ -5880,12 +5959,12 @@ entries:
     place: boston
     thread: robert-kennedy-campaign
     c: 'Boston, the first week of the month. O''Donnell, John Kennedy''s appointments secretary, to Pete Hamill: "Bob had better get out and run in sixty-eight or he can forget about seventy-two."'
-    n: '[[w.chester-american-melodrama]], 115. Names: O''Donnell, Robert Kennedy. Check: the day.'
+    n: '[[w.chester-american-melodrama]], 115. Names: O''Donnell, Robert Kennedy, Pete Hamill. Check: the day.'
     src:
       c: 534543a8
       rows:
         - 'w.chester-american-melodrama 115: all'
-    tags: [name:odonnell-kenneth-p, name:kennedy-robert-f, a:place:boston]
+    tags: [name:odonnell-kenneth-p, name:kennedy-robert-f, a:place:boston, name:pete-hamill]
   - id: cal.1967-12-31.elections-1968-chicago
     when: Dec. 31
     date: '1967-12-31'
@@ -6029,8 +6108,8 @@ entries:
     place: nyc
     thread: elections-1968
     c: 'Nixon to his delegate men in Washington, from New York: no muscle tactics; the nomination to come in good will, not by Goldwater''s way of 1964; scout and be ready.'
-    n: '[[w.white-making-of-the-president-1969]], 135 (Sears''s and Ellsworth''s charts of convention strength at the end of 1967). Check: the day. Names: Nixon.'
-    tags: [name:nixon-richard-m, a:place:washington, a:place:new-york-city]
+    n: '[[w.white-making-of-the-president-1969]], 135 (Sears''s and Ellsworth''s charts of convention strength at the end of 1967). Check: the day. Names: Nixon, Goldwater.'
+    tags: [name:nixon-richard-m, a:place:washington, a:place:new-york-city, name:goldwater-barry-m]
   - id: cal.1967-12.robert-kennedy-campaign-2
     when: Dec., late
     date: 1967-12
@@ -6082,13 +6161,13 @@ entries:
     at: before 1967-12-10
     thread: vietnam-congress-foreign-relations
     c: 'Lt. (j.g.) John White, in 1964 aboard the *Pine Island*, to the Associated Press: no North Vietnamese torpedoes fired in the second attack; the *Maddox*''s sonarman reported none.'
-    n: '[[w.woods-j-william-fulbright-vietnam]], 166. Check: the day; Woods: mid-December; the *Arkansas Gazette* of Dec. 10. To check: "Red Boats Fired No Shots in Tonkin, Ex-officer Says," *Arkansas Gazette*, Dec. 10, 1967 (cited by [[w.woods-j-william-fulbright-vietnam]], 166 n.21).'
+    n: '[[w.woods-j-william-fulbright-vietnam]], 166. Check: the day; Woods: mid-December; the *Arkansas Gazette* of Dec. 10. To check: "Red Boats Fired No Shots in Tonkin, Ex-officer Says," *Arkansas Gazette*, Dec. 10, 1967 (cited by [[w.woods-j-william-fulbright-vietnam]], 166 n.21). Names: John White.'
     src:
       c: 8ceb2dc7
       rows:
         - 'w.woods-j-william-fulbright-vietnam 166: all'
         - 'via x.1967-12-10.red-boats-fired-no-shots-gazette: all'
-    tags: [a:polity:drv]
+    tags: [a:polity:drv, name:white-john]
   - id: cal.1967-12.vietnam-congress-2
     when: Dec., mid-month
     date: 1967-12
@@ -6502,8 +6581,8 @@ entries:
     place: peking
     thread: china-economy
     c: 'Peking 北京. Chen Yun 陈云 to his son Chen Yuan 陈元: the Center 中央, it seems, will not let him work again, and he will give his time to reading, on a five-year plan: Lenin''s 列宁 *Collected Works* 列宁全集 from the volume of the February Revolution on, then the earlier ones. From then, but for his "squatting" in a works, he reads Marx, Engels, Lenin, Stalin and Mao Zedong 毛泽东 piece by piece by his plan.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 162. Made public: 2015. Names: Chen Yun, Mao Zedong.'
-    tags: [polity:prc, name:chen-yun, name:mao-zedong, vis:only:prc, a:place:peking]
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 162. Made public: 2015. Names: Chen Yun, Mao Zedong, Chen Yuan.'
+    tags: [polity:prc, name:chen-yun, name:mao-zedong, vis:only:prc, a:place:peking, name:chen-yuan]
   - id: cal.1967-12-31.france
     when: Dec. 31
     date: '1967-12-31'
@@ -6554,7 +6633,7 @@ entries:
     thread: elections-1968-nixon
     c: 'The campaign moves out of Nixon''s law offices to temporary headquarters at 421 Fifth Avenue. Khachigian, a Columbia law student, asks to join; Buchanan sends him on to the other staffers with a warning: "This guy looks like a Rockefeller plant."'
     n: '[[w.buchanan-greatest-comeback]], 161. Made public: 2014 ([[w.buchanan-greatest-comeback]], 161). Names: Buchanan, Khachigian. Check: Buchanan calls the headquarters of late December the Park Avenue one (201). The line is set to the page, Buchanan, 161.'
-    tags: [name:buchanan-patrick-j, name:ken-khachigian, a:place:columbia]
+    tags: [name:buchanan-patrick-j, name:ken-khachigian]
   - id: cal.1967-12.elections-1968-nixon-5
     when: Dec., late
     date: 1967-12
@@ -6779,7 +6858,7 @@ entries:
     follows:
       - cal.1967-12.elections-1968-9
     c: 'Babcock of Montana, a conservative thought for Reagan but secretly committed to Nixon for at least two months, tells reporters he will go along with Nixon if he wins the first two primaries, and join no stop-Nixon drive. Rockefeller tries to hold the line: Romney "one of the great campaigners" who could pull an upset in New Hampshire; most liberals and moderates do not buy it.{1} Sears and Ellsworth persuade him to say so, and other governors concur.{2} Nixon has arranged for Love of Colorado, who favors Rockefeller, to say the same: Nixon is acceptable if Nixon wins "the first two or three primaries."{3}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 223; [[w.witcover-white-knight]], 188–89; [[w.wicker-one-of-us]], 301 (Babcock, a few primary victories); [[w.black-richard-m-nixon]], 504 (Babcock, to accept Nixon on winning the first primaries; Nixon has arranged for Love of …). Check: Black, 504, has the Republican governors'' meeting at Palm Beach in October 1967. Names: Babcock, Nixon, Reagan, Rockefeller, Romney, Love.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 223; [[w.witcover-white-knight]], 188–89; [[w.wicker-one-of-us]], 301 (Babcock, a few primary victories); [[w.black-richard-m-nixon]], 504 (Babcock, to accept Nixon on winning the first primaries; Nixon has arranged for Love of …). Check: Black, 504, has the Republican governors'' meeting at Palm Beach in October 1967. Names: Babcock, Nixon, Reagan, Rockefeller, Romney, Love, Sears, Ellsworth.'
     src:
       c: cc13417b
       rows:
@@ -6788,7 +6867,7 @@ entries:
         - 'w.witcover-white-knight 188: 2'
         - 'w.wicker-one-of-us 301: 2, 3'
         - 'w.black-richard-m-nixon 504: 3'
-    tags: [name:babcock-tim-m, name:nixon-richard-m, name:reagan-ronald, name:rockefeller-nelson, name:romney-george-w, name:love-john-a, a:place:montana, a:place:new-hampshire, a:place:colorado]
+    tags: [name:babcock-tim-m, name:nixon-richard-m, name:reagan-ronald, name:rockefeller-nelson, name:romney-george-w, name:love-john-a, a:place:montana, a:place:new-hampshire, a:place:colorado, name:sears-john-p, name:ellsworth-robert]
   - id: cal.1967-12.elections-1968-11
     when: Dec., early
     date: 1967-12
@@ -6844,8 +6923,7 @@ entries:
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 224–25: 4, 5, 2'
         - 'w.ambrose-nixon vol. 2, 126: 4, 5, 2, 6, 7'
-        - 'via w.ambrose-nixon II, 126 n.18: 4, 6'
-        - 'via w.ambrose-nixon II, 126 n.19: 7'
+        - 'via x.1967-12-09.new-york-times-nixon: 4, 6, 7'
     tags: [name:nixon-richard-m, a:place:new-york-city]
   - id: cal.1967-12.elections-1968-nixon-10
     when: Dec., at Palm Beach
@@ -6877,8 +6955,8 @@ entries:
     n: '[[w.witcover-white-knight]], 189. Names: Agnew, Rockefeller.'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson]
   - id: cal.1967-12-20.elections-1968-nixon
-    when: Dec.
-    date: 1967-12
+    when: By Dec. 20
+    date: '1967-12-20'
     thread: elections-1968-nixon
     also: [open-housing, jobs-and-wages]
     c: 'Nixon to a reporter: break down the barriers, but "the fellow who spends all his time talking about open housing is pursuing a will-o''-the-wisp"; Negroes to stay where they are and improve from within; busing''s damage "would far outweigh the benefits"; the ghetto needs jobs, not more Great Society, handouts or buses: "Jobs is the gut issue." "Some people are terrified," he goes on: sooner or later the white community will retaliate, and the law-abiding Negroes "are going to take the heat."'
@@ -6891,8 +6969,8 @@ entries:
         - 'via w.ambrose-nixon II, 125 n.16: D'
     tags: [name:nixon-richard-m]
   - id: cal.1967-12.elections-1968-13
-    when: Dec.
-    date: 1967-12
+    when: By Dec. 25
+    date: '1967-12-25'
     thread: elections-1968
     c: Eisenhower, pleased at his grandson's engagement, tells reporters who suggest family ties should bring an endorsement of Nixon that he will make none before the convention in Miami in August.
     n: '[[w.ambrose-nixon]], vol. 2, 130. To check: New York Times, Dec. 25, 1967 (cited by [[w.ambrose-nixon]], vol. 2, 130 n.30). Names: Eisenhower, Nixon. Check: the day.'
@@ -6945,3 +7023,28 @@ entries:
     c: Clark, by later testimony, probably does not read Hoover's memorandum on the Klan, having asked for it for someone else, and its phrases do not put him on notice of COINTELPRO. Clark denies that DeLoach briefed him on the program.
     n: '[[w.sen-church-final-report-book-iii]], 68–69. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Ramsey Clark testimony, Dec. 3, 1975 (cited by [[w.sen-church-final-report-book-iii]], 68). Names: Clark, Hoover, DeLoach.'
     tags: [name:clark-ramsey, name:hoover-j-edgar, name:deloach-cartha]
+  - id: cal.1967-12.intelligence-4
+    when: Dec.
+    date: 1967-12
+    place: washington
+    thread: intelligence
+    also: [king]
+    c: The FBI reclassifies Harrison from a "security" to a "racial" informant, as AT-1387-R. He still reports under it in July 1971.
+    n: '[[w.garrow-fbi-and-martin-luther]], 299 n.35. Names: James A. Harrison.'
+    tags: [name:james-a-harrison]
+  - id: cal.1967-12.china-mao
+    when: Dec.
+    date: 1967-12
+    thread: china-mao
+    also: [china-mao-cr]
+    c: 'Mao criticizes the theory of his "absolute authority": in Marxism everything develops, and all authority is relative. So Lin Biao gives it on Mar. 24, 1968.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 100. Names: Mao Zedong, Lin Biao. Check: the day and the occasion.'
+    tags: [polity:prc, name:mao-zedong, name:lin-biao]
+  - id: cal.1967-12.robert-kennedy-campaign-3
+    when: Dec.
+    date: 1967-12
+    thread: robert-kennedy-campaign
+    also: [elections-1968]
+    c: O'Donnell calls for a symbolic antiwar candidacy as Robert Kennedy weighs running.
+    n: '[[w.shesol-mutual-contempt]], 407. See [[cal.1967-12-10.robert-kennedy]]. Names: O''Donnell, Robert Kennedy. Check: the day; Shesol sets it with the lunch of Dec. 10, where Schlesinger''s list of those present has no O''Donnell.'
+    tags: [name:odonnell-kenneth-p, name:kennedy-robert-f]

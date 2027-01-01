@@ -26,10 +26,10 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 344: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.dobrynin-in-confidence 153: 1, 2'
-        - 'w.schwartz-lyndon-johnson-and-europe 209: ?'
-        - 'w.johnson-white-house-diary 692–93: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 173 n.40: 9'
         - 'w.prezidium-tsk-kpss-1954 III, 1025 n.6: 1, 2, 3, 4, 5, 6, 9, 10'
+        - 'w.schwartz-lyndon-johnson-and-europe 209: date'
+        - 'w.johnson-white-house-diary 692–93: 1, 2, 10'
     tags: [name:johnson-lyndon-b, name:rusk-dean, i:polity:ussr, a:place:washington, a:place:london, a:place:moscow, a:polity:us, a:polity:fr, a:polity:prc, a:polity:in, a:polity:pk, a:polity:cu, a:polity:br, a:polity:il, a:polity:za]
   - id: cal.1968-07-01.testing-missile-talks
     when: July 1
@@ -50,7 +50,7 @@ entries:
         - 'w.drea-mcnamara-clifford-and-the-2011 338: 7'
         - 'via w.drea-mcnamara-clifford-and-the-2011 338 n.67b: 7'
         - 'w.dobrynin-in-confidence 153, 182: 7, 8'
-        - 'w.johnson-white-house-diary 692–93: ?'
+        - 'w.johnson-white-house-diary 692–93: 7'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:dobrynin-anatoly, name:kosygin-aleksei, a:polity:ussr, i:place:washington, i:polity:us]
   - id: cal.1968-07-01.immigration
     when: July 1
@@ -78,14 +78,17 @@ entries:
     date: '1968-07-01'
     thread: european-community
     also: [trade]
-    c: 'The European Economic Community''s customs union complete, eighteen months ahead of the Treaty of Rome''s schedule: the last duties on trade among the Six removed; the common external tariff in force. Johnson''s message to Rey.{1} France did not ask to put off the opening of the frontiers despite the May–June crisis.{2}'
+    c: 'The European Economic Community''s customs union complete, eighteen months ahead of the Treaty of Rome''s schedule: the last duties on trade among the Six removed;{3} the common external tariff in force. Johnson''s message to Rey.{4} France did not ask to put off the opening of the frontiers despite the May–June crisis.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: 'Message to Jean Rey, President of the Commission of the European Communities, on the Occasion of the Completion of the European Customs Union, [1968–69 Pub. Papers 763](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=73) (July 1, 1968). [[w.gaulle-discours-et-messages-5]], September 9, 1968, headnote; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1968 (the opening of the Community''s frontiers). See [[cal.1967-11-27.european-community]]. Names: Rey, Johnson.'
     src:
       c: 4203fcfd
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=73: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=73: 3, 4'
         - 'w.gaulle-discours-et-messages-5 September 9, 1968, headnote: 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 1, 1968: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 1, 1968: 3'
     tags: [name:johnson-lyndon-b, name:rey-jean, a:polity:fr, a:place:rome]
     short: the customs union complete
   - id: cal.1968-07-01.court-fortas
@@ -105,7 +108,7 @@ entries:
         - 'via w.longley-lbjs-1968 171 n.45: 1'
         - 'w.mann-walls-of-jericho 496–97: 1, 2'
         - 'via w.mann-walls-of-jericho 496 n.an-unusually-spiteful-letter.a: 1, 2'
-        - 'w.califano-triumph-and-tragedy-of 311–12: ?'
+        - 'w.califano-triumph-and-tragedy-of 311–12: 1'
     tags: [name:russell-richard-b, name:johnson-lyndon-b, name:fortas-abe, name:thornberry-william-h, a:place:georgia]
     time_range:
       - 1968-07-01T13:00Z
@@ -496,7 +499,7 @@ entries:
     src:
       c: '62932668'
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 342 n.87: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 342 n.87: 1'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 269: 2'
     tags: [polity:ussr, polity:cs, vis:only:ussr, name:brezhnev-leonid, a:polity:cs]
     time_zone: Europe/Moscow
@@ -973,7 +976,9 @@ entries:
     when: July 5
     date: '1968-07-05'
     thread: war-opposition
-    c: 'Flag desecration act signed, [82 Stat. 291](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg291-2.pdf): up to a year in prison and a $1,000 fine for whoever "knowingly casts contempt" on a flag of the United States by publicly mutilating, defacing, defiling, burning or trampling it. Introduced after the burning of flags in Central Park, Apr. 15, 1967.'
+    c: 'Flag desecration act signed: up to a year in prison and a $1,000 fine for whoever "knowingly casts contempt" on a flag of the United States by publicly mutilating, defacing, defiling, burning or trampling it. Introduced after the burning of flags in Central Park, Apr. 15, 1967.'
+    us_laws:
+      90-381: Flag desecration act
     n: 'To check: [[w.goldstein-saving-old-glory]]. See [[cal.1967-04-15.war-opposition]].'
     tags: [a:polity:us]
     short: the flag desecration act
@@ -1551,7 +1556,7 @@ entries:
       c: 5e0479e0
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 500–01: all'
-    tags: [polity:prc, name:kang-sheng, name:peng-zhen, name:bo-yibo, vis:only:prc, ok:fields-place, name:an-ziwen, name:liu-ren, name:nie-yuanzi, a:place:peking]
+    tags: [polity:prc, name:kang-sheng, name:peng-zhen, name:bo-yibo, vis:only:prc, ok:fields-place, name:an-ziwen, name:liu-ren, name:nie-yuanzi]
   - id: cal.1968-07-09.civil-rights-the-executive
     when: July 9
     date: '1968-07-09'
@@ -1712,7 +1717,7 @@ entries:
       rows:
         - 'w.solberg-hubert-humphrey 346–47: all'
         - 'via w.solberg-hubert-humphrey 347 n.california: all'
-    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, a:place:california]
+    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, a:place:california, name:mccarthy-eugene-j]
   - id: cal.1968-07-10.vietnam-clifford-trip
     when: July 10
     date: '1968-07-10'
@@ -1941,8 +1946,8 @@ entries:
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
         - 'w.buchanan-greatest-comeback 286, 292, 304: 5'
         - 'w.ambrose-nixon vol. 2, 164: 1, 2, 3, 4, 5'
-        - 'via w.ambrose-nixon II, 164 n.23: 3'
         - 'w.buchanan-greatest-comeback 286: 6'
+        - 'via x.1968-07-25.nyt-nixon-ambrose-1968-07-25: 1'
     tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson, name:mccarthy-eugene-j]
   - id: cal.1968-07-11.conservation
     when: July 11
@@ -2002,8 +2007,8 @@ entries:
     date: '1968-07-11'
     thread: elections-1968-state-conventions
     c: 'New Jersey''s Democratic delegation, 82, to stay uncommitted at Richard Hughes''s and Burkhardt''s request: 63 uncommitted and 19 for McCarthy elected June 4.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1997. Names: Hughes, Burkhardt.'
-    tags: [name:hughes-richard-j, name:burkhardt-robert-j, state:nj, a:place:new-jersey]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1997. Names: Hughes, Burkhardt, McCarthy.'
+    tags: [name:hughes-richard-j, name:burkhardt-robert-j, state:nj, a:place:new-jersey, name:mccarthy-eugene-j]
   - id: cal.1968-07-11.elections-1968-state-conventions-2
     when: July 11
     date: '1968-07-11'
@@ -2182,7 +2187,7 @@ entries:
         - 'via w.dallek-flawed-giant 587 n.105a: 1, 2, 3, 4'
         - 'w.longley-lbjs-1968 234–35: 2, 3, 4'
         - 'w.clifford-counsel-to-the-president-2 581: 1, 2, 4, 5'
-        - 'w.bernstein-guns-or-butter 519: ?'
+        - 'w.bernstein-guns-or-butter 519: 2, 4, date'
         - 'w.solberg-hubert-humphrey 394: 2, 3, 4'
         - 'w.ambrose-nixon vol. 2, 208: 6'
         - 'w.farrell-richard-nixon 342: 6'
@@ -2216,7 +2221,6 @@ entries:
         - 'w.gallup-poll III, 2143–47: 1, 5, 6, 3, 4'
         - 'w.cq-weekly-report July 26, 1968, 1994: 1, 3'
         - 'w.ambrose-nixon vol. 2, 164: 1, 5, 6, 3, 4'
-        - 'via w.ambrose-nixon II, 164 n.23: 5, 3'
     tags: [name:mccarthy-eugene-j, name:nixon-richard-m, name:wallace-george-c, name:rockefeller-nelson]
   - id: cal.1968-07-12.health
     when: July 12
@@ -2317,17 +2321,17 @@ entries:
     also: [china-mao-cr, china-propaganda]
     follows:
       - cal.1968-07-12.china-leadership-3
-    c: 'Mao with Lin Biao, Great Hall, with the Cultural Revolution Group: on stopping armed fighting, talk to both sides until they give up their guns;{1} universities to be kept, drawing students from workers after three or four years'' work and shortening the course (as at the Shanghai machine tool plant). Printed July 22 in the *Renmin ribao* editor''s note.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 12, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 240 (July 12, 1968; the meeting, Mao on a Shaanxi notice); [[w.jianguo-yilai-mao-zedong]], XIX, 262, 267 (July 12, 1968; Mao''s talk of July 12 in the Great Hall to members of the Group''s liaison meeting: the universities, above all those of science and engineering, are to be kept, with a shorter course, proletarian politics in command, and students picked from workers and peasants of practical experience who return to production; printed from the *Renmin ribao* of July 22, where Mao revised the quotation in the editors'' note); [[w.mao-zedong-zhuan]], VI, ch. 77 nn.14, 21 (July 12 by the notes, Mao''s talk with the members of the Cultural Revolution Group''s liaison meeting, on Shaanxi: how were these provinces ''liberated'', by sweeping away Hu Zongnan 胡宗南; the Northeast was put in a sack and not one escaped; without the Cultural Revolution these bad men would not have come out; those inside our ranks cannot be made out at once, a factory needs months; the Cultural Revolution has the spirit of socialist revolution, a mass movement from below, n.14; the same record, n.21: most are ''free and easy'' men, ''you want to fight, go and fight, I won''t come''; none of this is among the entry''s units). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 240 (July 12, 1968), has Zhou at the meeting and Mao say Shaanxi too should have a notice. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. The order: after [[cal.1968-07-12.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 4, 12, 262, 267). To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), July 12, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.14). Names: Mao Zedong, Lin Biao.'
+    c: 'Mao with Lin Biao, Great Hall, with the Cultural Revolution Group: on stopping armed fighting, talk to both sides until they give up their guns;{1} universities to be kept, drawing students from workers after three or four years'' work and shortening the course (as at the Shanghai machine tool plant). Printed July 22 in the *Renmin ribao* editor''s note.{2} On Shaanxi: such provinces were "liberated" by sweeping away Hu Zongnan, while the Northeast was put in a sack and not one escaped; without the Cultural Revolution these bad men would not have come out, and those inside the ranks cannot be made out at once, a factory needing months; the Cultural Revolution has the spirit of socialist revolution, a mass movement from below. Most are "free and easy": "you want to fight, go and fight, I won''t come".{3}'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 12, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 240 (July 12, 1968; the meeting, Mao on a Shaanxi notice); [[w.jianguo-yilai-mao-zedong]], XIX, 262, 267 (July 12, 1968; Mao''s talk of July 12 in the Great Hall to members of the Group''s liaison meeting: the universities, above all those of science and engineering, are to be kept, with a shorter course, proletarian politics in command, and students picked from workers and peasants of practical experience who return to production; printed from the *Renmin ribao* of July 22, where Mao revised the quotation in the editors'' note); [[w.mao-zedong-zhuan]], VI, ch. 77 nn.14, 21 (July 12 by the notes, Mao''s talk with the members of the Cultural Revolution Group''s liaison meeting, on Shaanxi: how were these provinces ''liberated'', by sweeping away Hu Zongnan 胡宗南; the Northeast was put in a sack and not one escaped; without the Cultural Revolution these bad men would not have come out; those inside our ranks cannot be made out at once, a factory needs months; the Cultural Revolution has the spirit of socialist revolution, a mass movement from below, n.14; the same record, n.21: most are ''free and easy'' men, ''you want to fight, go and fight, I won''t come''; none of this is among the entry''s units). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 240 (July 12, 1968), has Zhou at the meeting and Mao say Shaanxi too should have a notice. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. The order: after [[cal.1968-07-12.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 4, 12, 262, 267). To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), July 12, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.14). Names: Mao Zedong, Lin Biao, Hu Zongnan.'
     src:
-      c: 4d1b9cb3
+      c: adfb3b99
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, July 12, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 240: 1'
         - 'w.jianguo-yilai-mao-zedong XIX, 262, 267: 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 262 n.1: 1, 2'
-        - 'w.mao-zedong-zhuan VI, ch. 77 nn.14, 21: ?'
-    tags: [polity:prc, name:mao-zedong, name:lin-biao, vis:only:prc, a:place:shanghai]
+        - 'w.mao-zedong-zhuan VI, ch. 77 nn.14, 21: 3'
+    tags: [polity:prc, name:mao-zedong, name:lin-biao, vis:only:prc, name:hu-zongnan, a:place:shanghai, a:place:shaanxi]
   - id: cal.1968-07-12.china-leadership-3
     when: July 12
     date: '1968-07-12'
@@ -2410,7 +2414,7 @@ entries:
       c: 35db5f95
       rows:
         - 'w.buchanan-greatest-comeback 278–79: 1, 2'
-    tags: [name:drummond-roscoe, name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:pueblo, a:place:columbia, a:polity:ussr]
+    tags: [name:drummond-roscoe, name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place, a:place:pueblo, a:polity:ussr]
   - id: cal.1968-07-12.elections-1968-nixon
     when: July 12
     date: '1968-07-12'
@@ -2553,13 +2557,13 @@ entries:
     thread: elections-1968-nixon
     also: [elections-1968-wallace]
     c: 'Buchanan to Nixon: talk of losing without the Negro and Jewish vote is "a pile of crap"; win the Wallace Protestants and Humphrey Catholics; the Catholic vote is two and a half times the Negro, eight times the Jewish, and easier; from 27 to 35 percent of Catholics equals 20 points of the black vote or 60 of the Jewish.{1} "We have let ourselves be sold a bill of goods"; the Humphrey Catholics "have half of our victory" and the Wallace Protestants "have the other half." Huston finds the memo too raw.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 283–87; [[w.buchanan-greatest-comeback]], 286. Names: Buchanan, Nixon, Wallace, Humphrey. The line is set to the page, Buchanan, 283–87.'
+    n: '[[w.buchanan-greatest-comeback]], 283–87; [[w.buchanan-greatest-comeback]], 286. Names: Buchanan, Nixon, Wallace, Humphrey, Huston. The line is set to the page, Buchanan, 283–87.'
     src:
       c: f13c4ca3
       rows:
         - 'w.buchanan-greatest-comeback 283–87: 1, 2'
-        - 'w.buchanan-greatest-comeback 286: ?'
-    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
+        - 'w.buchanan-greatest-comeback 286: 1, 2'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h, name:huston-tom-charles]
     aliases: [cal.1968-07.elections-1968-nixon-14]
   - id: cal.1968-07-13.elections-1968-nixon-2
     when: July 13
@@ -2603,8 +2607,8 @@ entries:
     place: washington-state
     thread: elections-1968-chicago
     c: 'Washington. Pedersen, McCarthy''s State chairman: a "good chance" of a challenge to the delegation, Humphrey''s 32½ of 47 votes.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1997. See [[cal.1968-07-13.elections-1968-state-conventions-2]].'
-    tags: [state:wa, a:place:washington]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1997. See [[cal.1968-07-13.elections-1968-state-conventions-2]]. Names: McCarthy, Humphrey.'
+    tags: [state:wa, name:mccarthy-eugene-j, name:humphrey-hubert-h, a:place:washington-state]
   - id: cal.1968-07-14.soviet-union-czechoslovakia
     when: July 14
     date: '1968-07-14'
@@ -2629,17 +2633,19 @@ entries:
     thread: black-nationalism
     also: [crime-and-hijacking]
     c: Oakland, the Alameda County courthouse. Newton's trial opens for the death of Officer John Frey, Oct. 28, 1967; Charles Garry for the defense. Panthers and "Free Huey" demonstrators outside (Check the date). The verdict in September.
-    n: 'To check: [[w.bloom-black-against-empire]]; [[w.newton-revolutionary-suicide]]; [[w.seale-seize-the-time]]. See [[cal.1967-10-28.black-nationalism-oakland]]. Names: Newton.'
-    tags: [name:newton-huey-p, state:ca, city:oakland, a:place:oakland]
+    n: 'To check: [[w.bloom-black-against-empire]]; [[w.newton-revolutionary-suicide]]; [[w.seale-seize-the-time]]. See [[cal.1967-10-28.black-nationalism-oakland]]. Names: Newton, Charles Garry.'
+    tags: [name:newton-huey-p, state:ca, city:oakland, a:place:oakland, name:charles-garry]
   - id: cal.1968-07-15.conservation
     when: July 15
     date: '1968-07-15'
     place: washington
     thread: conservation
-    c: 'Signed, [82 Stat. 354](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg354-2.pdf): the Land and Water Conservation Fund raised to $200 million a year for five years, revenues under the Outer Continental Shelf Lands Act to make up what other receipts lack.{1} The same day the House passes the Redwood National Park bill, S. 2515, [389–15](https://voteview.com/rollcall/RH0900382), and the national trails bill, H.R. 4865, [378–18](https://voteview.com/rollcall/RH0900386).{2}'
+    c: 'Signed: the Land and Water Conservation Fund raised to $200 million a year for five years, revenues under the Outer Continental Shelf Lands Act to make up what other receipts lack.{1} The same day the House passes the Redwood National Park bill, S. 2515, [389–15](https://voteview.com/rollcall/RH0900382), and the national trails bill, H.R. 4865, [378–18](https://voteview.com/rollcall/RH0900386).{2}'
+    us_laws:
+      90-401: Land and Water Conservation Fund
     n: 'Remarks Upon Signing Bill To Enlarge the Land and Water Conservation Fund, [1968–69 Pub. Papers 808](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=118) (July 15, 1968). [[w.bernstein-guns-or-butter]], 273 ($200 million a year for 1969–73, oil and gas leases on the outer continental shelf). See [[cal.1964-09-03.conservation]]. Names: Johnson.'
     src:
-      c: 160059f5
+      c: b69e2c34
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=118: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg354-2.pdf: 1'
@@ -2660,15 +2666,13 @@ entries:
     thread: soviet-union-czechoslovakia
     also: [czechoslovakia, east-germany]
     c: 'Czechoslovakia.{1} The Warsaw letter of the Soviet, Polish, East German, Hungarian and Bulgarian parties to the Czechoslovak party: the danger of counterrevolution.{2}'
-    n: 'FRUS 1964–68, XVII, docs. [65](https://history.state.gov/historicaldocuments/frus1964-68v17/d65), [67](https://history.state.gov/historicaldocuments/frus1964-68v17/d67). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 271 (the secretaries'' record, July 13–15: Brezhnev leads the party delegation to Warsaw, with Kosygin, Podgorny, Katushev and Shelest, for the meeting with the leaders of the socialist countries; the talks July 14 and 15 with the delegations of Bulgaria, Hungary, Poland and the GDR; the delegation leaves by train July 15, 8 p.m. Moscow time, and is back July 16, 5 p.m.; nothing of the letter); [[w.schattenberg-brezhnev]], 275 (the letter of the five at Warsaw, July 14–15, the Czechoslovaks absent; its demands); [[w.khoo-collateral-damage]], 47 (the Warsaw meeting of July 14–15, a turning point; the "Warsaw Letter," at Brezhnev''s suggestion); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15, 1968 (the Warsaw Pact meeting on the Czechoslovak ''deviation''). Made public: FRUS 1964–68, XVII (1996). Check: [[w.schattenberg-brezhnev]], 275, dates the "Two Thousand Words," to which it calls the letter an answer, July 27, after the letter; it appeared June 27. To check: [[w.williams-prague-spring-and-its]]; [[w.dawisha-kremlin-and-the-prague]]; [[w.kramer-czechoslovak-crisis-and-the]], 145 (cited by [[w.khoo-collateral-damage]], 47 n.11). See [[cal.1968-03-22.soviet-union]].'
+    n: 'FRUS 1964–68, XVII, docs. [65](https://history.state.gov/historicaldocuments/frus1964-68v17/d65), [67](https://history.state.gov/historicaldocuments/frus1964-68v17/d67). [[w.schattenberg-brezhnev]], 275 (the letter of the five at Warsaw, July 14–15, the Czechoslovaks absent; its demands); [[w.khoo-collateral-damage]], 47 (the Warsaw meeting of July 14–15, a turning point; the "Warsaw Letter," at Brezhnev''s suggestion). Made public: FRUS 1964–68, XVII (1996). Check: [[w.schattenberg-brezhnev]], 275, dates the "Two Thousand Words," to which it calls the letter an answer, July 27, after the letter; it appeared June 27. To check: [[w.williams-prague-spring-and-its]]; [[w.dawisha-kremlin-and-the-prague]]; [[w.kramer-czechoslovak-crisis-and-the]], 145 (cited by [[w.khoo-collateral-damage]], 47 n.11). See [[cal.1968-03-22.soviet-union]].'
     src:
       c: 6b58f725
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d65: 1, 2'
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 271: ?'
         - 'w.schattenberg-brezhnev 275: 2'
-        - 'w.khoo-collateral-damage 47: ?'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15, 1968: ?'
+        - 'w.khoo-collateral-damage 47: 2'
     tags: [a:polity:cs, a:place:warsaw, a:polity:ussr, a:polity:ddr, a:polity:hu, a:polity:bg]
     time_range:
       - 1968-07-15T08:00Z
@@ -2690,10 +2694,10 @@ entries:
       c: 1fa0ac37
       rows:
         - 'w.nixon-rn 307: 3, 4'
-        - 'w.witcover-resurrection-of-richard-nixon 322: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 322: 3, 4'
         - 'w.ambrose-nixon vol. 2, 160: 3, 4, 2'
-        - 'via w.ambrose-nixon II, 161 n.13: 4, 2'
         - 'w.black-richard-m-nixon 532: 5'
+        - 'via x.1968-07-15.nixon-to-eisenhower: 2'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
     time_range:
       - 1968-07-15T13:00Z
@@ -2913,7 +2917,7 @@ entries:
     thread: soviet-union-czechoslovakia
     also: [czechoslovakia, poland]
     c: Brezhnev goes on with the talks with the party delegations of Bulgaria, Hungary, Poland and the GDR in Warsaw; the Soviet delegation leaves by train at 8 p.m. Moscow time, and at 0:30 a.m. he speaks from Brest by the high-frequency line with Suslov.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 271–72 (July 15). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 271–72 (2016). Names: Brezhnev, Suslov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 271–72 (July 15); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15, 1968. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 271–72 (2016). Names: Brezhnev, Suslov.'
     tags: [polity:ussr, polity:pl, name:brezhnev-leonid, name:suslov-mikhail-a, a:polity:bg, a:polity:hu, a:polity:pl, a:place:warsaw, a:place:moscow, a:place:brest]
     time_zone: Europe/Moscow
   - id: cal.1968-07-15.africa
@@ -2940,6 +2944,60 @@ entries:
         - 'via w.ambrose-nixon II, 161 n.13: 1'
         - 'w.black-richard-m-nixon 532: 2'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:agnew-spiro-t, name:rhodes-james-a, name:percy-charles-h]
+  - id: cal.1968-07-15.cuba
+    when: July 15
+    date: '1968-07-15'
+    thread: cuba
+    also: [spain]
+    follows:
+      - cal.1967-11.cuba-3
+    c: 'Castiella and Martín-Gamero brief Rusk: Castro was pleased with the information but would wait for some signs from the U.S., none specified; nothing since. Rusk suggests Spain find out whether the Cubans "consider this issue still alive."'
+    n: '[[w.leogrande-back-channel-to-cuba]], 111. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: memorandum of conversation, "Cuba (Part 7 of 9)," July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 111 n.112). Names: Castiella, Martín-Gamero, Rusk, Castro.'
+    tags: [name:castiella-y-maiz-fernando-maria, name:adolfo-martin-gamero, name:rusk-dean, name:castro-fidel, a:polity:es]
+  - id: cal.1968-07-15.cuba-2
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    c: 'The Policy Planning Council''s final draft National Policy Paper on Cuba, from the group under Vaky: Castro in full control, a one-man show; little public interest in exporting revolution since Guevara''s failure; Soviet relations poor, Castro rejecting Soviet discipline; his fear of the U.S. ties him to Moscow. Preconditions that Cuba cut those ties and end revolutionary support have no chance; short of force, punishment should give way to a better policy.'
+    n: '[FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322) (editorial note: the draft of July 15); [[w.leogrande-back-channel-to-cuba]], 113 (the analysis; the working group of State, CIA, NSC and Defense, chaired by Vaky). Made public: FRUS 1964–68, XXXII (2005). To check: "National Policy Paper—Cuba: United States Policy," July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 113 n.119). See [[cal.1967-05-15.cuba]]. Names: Vaky, Castro, Guevara.'
+    tags: [name:vaky-viron-p, name:castro-fidel, name:guevara-ernesto, a:polity:cu, a:place:moscow]
+  - id: cal.1968-07-15.cuba-3
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'The paper asks five questions and answers: Castro''s overthrow is "not indispensible" to U.S. interests, Cuba no mortal threat; forcing him out is self-evidently unwise, sabotage risking war and a confrontation with the Soviets, the Cubans rallying to the revolution. That leaves perpetual hostility or a modus vivendi; U.S. power to isolate Cuba has diminished and will further, the political cost of discouraging trade growing.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 114–15; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: Castro.'
+    tags: [name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-4
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'The paper recommends "positive containment" over "passive containment": lower the threat, engage and offer carrots, keep the embargo as a bargaining chip and the effort against subversion, add controlled relaxation and people-to-people contact; drop the preconditions on Soviet ties and Latin revolution, which become longer goals reached by quid pro quos, parallel steps each side takes on its own.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 115–16; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: none.'
+    tags: [ok:fields-place, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-5
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: 'Steps the paper offers: Cuba to repatriate Americans, tone down propaganda, release political prisoners, stop backing insurgents and training guerrillas, talk on compensation and break the Soviet military tie; the U.S. to license drugs, tone down its own, relax travel, allow subsidiary and drug trade, pledge nonintervention, then consumer trade, renewed OAS relations, unfrozen assets, a nonaggression pact and arms.'
+    n: '[[w.leogrande-back-channel-to-cuba]], 115–16; [FRUS 1964–68, XXXII, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v32/d322) (the example of repatriation and pharmaceuticals). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1968-07-15.cuba-2]]. Names: none.'
+    tags: [ok:fields-place, a:polity:cu, a:polity:ussr]
+  - id: cal.1968-07-15.cuba-6
+    when: July 15
+    date: '1968-07-15'
+    place: washington
+    thread: cuba
+    part_of: cal.1968-07-15.cuba-2
+    c: The paper tasks CIA, Defense, State and AID to create the atmosphere for probes and avoid abrasiveness, to carry by subtle propaganda that Washington opposes only Cuba's external conduct, to assure Castro through foreign channels of a reasonable accommodation, and to plan for lifting the embargo and bringing Cuba back into the OAS; to reach, if needed, top men around him with the thaw's terms.
+    n: '[[w.leogrande-back-channel-to-cuba]], 116–17. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). See [[cal.1968-07-15.cuba-2]]. Names: Castro.'
+    tags: [name:castro-fidel, a:place:washington, a:polity:cu]
   - id: cal.1968-07-16.court-fortas
     when: July 16–20
     date: '1968-07-16'
@@ -3020,7 +3078,7 @@ entries:
     date: '1968-07-16'
     thread: elections-1968-nixon
     c: Nixon in Philadelphia, July 16; Baltimore, July 17; Los Angeles, July 18–22; then Laguna Beach, Calif., no appearances before the convention. He will not bargain with Wallace.{1} "Under no circumstances would I negotiate with Mr. Wallace, nor would Hubert Humphrey"; Wallace is "cultivating a myth" that he can force the election into the House.{2}
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1998; [[w.witcover-resurrection-of-richard-nixon]], 320–22; [[w.ambrose-nixon]], vol. 2, 166. Names: Nixon, Wallace.'
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1998; [[w.witcover-resurrection-of-richard-nixon]], 320–22; [[w.ambrose-nixon]], vol. 2, 166. Check: Ambrose, vol. 2, 166, has Nixon fly to Los Angeles on July 21 and stay at Newport Beach. Names: Nixon, Wallace.'
     src:
       c: b2c062b1
       rows:
@@ -3125,8 +3183,8 @@ entries:
     place: washington
     thread: conservation
     c: 'The White House, Yellow Oval Room, about 1:30 p.m. Mary Lasker, Postmaster General Marvin Watson, Nash Castro and Mrs. Johnson on a new series of stamps for beautification: Mrs. Lasker asks that some be larger, some photographic rather than engraved, and one or two more on beautification, environment and conservation before the Administration ends. Watson "met us more than half-way," with a series on conservation already planned, one on urban conservation and one on highway beautification. Mrs. Lasker accepts a seat on the Stamp Advisory Committee.'
-    n: '[[w.johnson-white-house-diary]], 694 (Lady Bird Johnson''s account). Names: Lady Bird Johnson, Watson.'
-    tags: [name:johnson-lady-bird, name:watson-w-marvin, city:washington]
+    n: '[[w.johnson-white-house-diary]], 694 (Lady Bird Johnson''s account). Names: Lady Bird Johnson, Watson, Mary Lasker.'
+    tags: [name:johnson-lady-bird, name:watson-w-marvin, city:washington, name:mary-lasker]
   - id: cal.1968-07-16.middle-east
     when: July 16
     date: '1968-07-16'
@@ -3257,6 +3315,16 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (July 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272 (2016). Names: Brezhnev, Puzanov, Rusakov, Kunayev, Mukhamedzhanov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:puzanov, name:rusakov, name:kunaev, name:m-v-mukhamedzhanov, vis:only:ussr, a:place:sofia, a:place:alma-ata]
     time_zone: Europe/Moscow
+  - id: cal.1968-07-16.cuba
+    when: July 16
+    date: '1968-07-16'
+    thread: cuba
+    also: [spain]
+    follows:
+      - cal.1968-07-15.cuba
+    c: Sayre, an aide to Rusk, tells the Spanish official Aguirre de Cárcer that the United States does not believe further Spanish conversations or approaches to Cuba would be useful at this time.
+    n: '[[w.leogrande-back-channel-to-cuba]], 111. Made public: [[w.leogrande-back-channel-to-cuba]] (2014). To check: memorandum of conversation, July 15, 1968, DDRS (cited by [[w.leogrande-back-channel-to-cuba]], 111 n.113). Names: Sayre, Rusk, Aguirre de Cárcer.'
+    tags: [name:sayre-robert-m, name:nuno-aguirre-de-carcer, name:rusk-dean, a:polity:us, a:polity:cu]
   - id: cal.1968-07-17.foreign-aid
     when: July 17
     date: '1968-07-17'
@@ -3387,16 +3455,16 @@ entries:
     thread: elections-1968-mccarthy
     also: [elections-1968-chicago]
     c: 'McCarthy: "highly inequitable and very dangerous" to deny his delegates 11 or 12 seats on each convention committee, enough for a minority report. Murphy, his press secretary, resigns. The New York Secretary of State: McCarthy''s backers spent nearly $1 million in the June 18 primary for 61 delegates, the Coalition for a Democratic Alternative $677,013; United Democrats for Humphrey, $141,583.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1996. Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j, state:ny, a:place:new-york-city]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1991, 1996. Names: McCarthy, Humphrey.'
+    tags: [name:mccarthy-eugene-j, state:ny, a:place:new-york-city, name:humphrey-hubert-h]
   - id: cal.1968-07-17.elections-1968-chicago
     when: July 17
     date: '1968-07-17'
     place: alabama
     thread: elections-1968-chicago-credentials
     c: 'Alabama. Vance, the Democratic State chairman, challenges the seating of McCarthy and more than 300 delegates from 23 States, on loyalty: McCarthy will not say he would back Humphrey. The same standard asked as for Wallace''s men in his delegation.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1996. Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j, state:al, a:place:alabama]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1996. Names: McCarthy, Humphrey.'
+    tags: [name:mccarthy-eugene-j, state:al, a:place:alabama, name:humphrey-hubert-h]
   - id: cal.1968-07-17.electoral-college
     when: July 17
     date: '1968-07-17'
@@ -3510,7 +3578,7 @@ entries:
     src:
       c: 0b0cf1cf
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: 1, 2'
         - 'w.schattenberg-brezhnev 275: 2'
     tags: [name:brezhnev-leonid, polity:ussr, a:place:moscow]
     time_range:
@@ -3659,24 +3727,24 @@ entries:
     date: '1968-07-18'
     place: washington
     thread: elections-1968-nixon
-    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness";{7} a cameraman films it.{8} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4} He reads it in a bathrobe in a wheelchair: his "admiration of his personal qualities: his intellect, acuity, decisiveness, warmth, and above all, his integrity"; that he never particularly admired Nixon "a mere misapprehension". Did David and Julie sway him: "I think they tried to." Nixon: it will give his preconvention drive a "great lift."{5} Eisenhower thinks a half-dozen men better qualified for the Presidency than Nixon, none with a chance of the nomination; among the real choices Nixon is far and away his first.{6}'
+    c: 'Walter Reed Army Hospital.{1} Eisenhower, a patient since his heart attack of April, endorses Nixon, breaking "personal precedent" to speak before the convention: "I support Richard M. Nixon as my party''s nominee for the presidency of the United States."{2} From his bed: Nixon "a man of great reading, a man of great intelligence, a man of great decisiveness";{7} a cameraman films it.{8} "He''s had great experience over the years and he''s still quite a young man." Rockefeller: an embarrassment for Nixon not to get it, Eisenhower''s grandson about to marry Nixon''s daughter: "If my grandson was marrying Dick''s daughter, I think I''d endorse him myself."{4} He reads it in a bathrobe in a wheelchair: his "admiration of his personal qualities: his intellect, acuity, decisiveness, warmth, and above all, his integrity"; that he never particularly admired Nixon "a mere misapprehension". Did David and Julie sway him: "I think they tried to." Nixon: it will give his preconvention drive a "great lift."{5} Eisenhower thinks a half-dozen men better qualified for the Presidency than Nixon, none with a chance of the nomination; among the real choices Nixon is far and away his first.{9}'
     cut_from:
       '7': '3'
       '8': '3'
-    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller.'
+    n: '[[w.nixon-rn]], 307 (the statement, released July 18; its words); [[w.cq-weekly-report]], July 26, 1968, 1991 (the endorsement, at Walter Reed); [[w.cq-weekly-report]], Aug. 16, 1968, 2189 (Eisenhower endorses Nixon from his suite at Walter Reed). [[w.witcover-resurrection-of-richard-nixon]], 321–22; [[w.buchanan-greatest-comeback]], 299; [[w.ambrose-nixon]], vol. 2, 161, 162. [[w.black-richard-m-nixon]], 532 (the endorsement; "intellect, acuity"). To check: [[w.frank-ike-and-dick]]; [[w.eisenhower-going-home-to-glory]]; Eisenhower''s statement, July 18, 1968 (quoted by [[w.nixon-rn]], 307). See [[cal.1967-10.elections-1968]]; [[cal.1968-07-15.elections-1968]]. Names: Eisenhower, Nixon, Rockefeller. The half-dozen men thought better qualified are Ambrose''s judgment, not Eisenhower''s word of the day.'
     src:
       c: 56f3f7d6
       rows:
         - 'w.nixon-rn 307: 1, 2'
         - 'via w.nixon-rn 307 n.text: 2'
         - 'w.cq-weekly-report July 26, 1968, 1991: 1, 2'
-        - 'w.cq-weekly-report Aug. 16, 1968, 2189: ?'
+        - 'w.cq-weekly-report Aug. 16, 1968, 2189: 1, 2'
         - 'w.witcover-resurrection-of-richard-nixon 321–22: 7, 8'
         - 'w.buchanan-greatest-comeback 299: 4'
-        - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 6'
+        - 'w.ambrose-nixon vol. 2, 161, 162: 1, 2, 7, 8, 4, 5, 9'
         - 'via w.ambrose-nixon II, 161 n.14: 7, 5'
-        - 'via w.ambrose-nixon II, 163 n.19: 6'
-        - 'w.black-richard-m-nixon 532: 7, 8, 4, 5, 6, 3'
+        - 'w.black-richard-m-nixon 532: 7, 8, 4, 5, 3'
+        - 'via w.black-richard-m-nixon 532 n.18: 1, 2, 5'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, a:polity:us, name:rockefeller-nelson]
     time_range:
       - 1968-07-18T13:00Z
@@ -3774,8 +3842,8 @@ entries:
     date: '1968-07-18'
     thread: elections-1968-chicago-credentials
     c: 'Stephen Mitchell, McCarthy''s convention strategist: the unit rule the main target; 14 States use it. Louis Martin, the same day: 139 Negro delegates and 89 alternates elected to Chicago.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1996–97. Names: Mitchell.'
-    tags: [name:mitchell-stephen-a, a:place:chicago]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1996–97. Names: Mitchell, McCarthy.'
+    tags: [name:mitchell-stephen-a, a:place:chicago, name:mccarthy-eugene-j]
   - id: cal.1968-07-18.economy
     when: July 18
     date: '1968-07-18'
@@ -3887,7 +3955,7 @@ entries:
       c: 3e790b53
       rows:
         - 'w.gaulle-discours-et-messages-5 July 18, 1968, allocution at the Butte Chalmont: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 18, 1968: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 18, 1968: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 the year''s introduction, 1968: 2'
     tags: [name:de-gaulle-charles, name:ferdinand-foch, name:charles-mangin, name:philippe-petain, name:georges-clemenceau, name:raymond-poincare, a:place:butte-chalmont, a:polity:fr]
   - id: cal.1968-07-18.soviet-union-leadership
@@ -3945,8 +4013,8 @@ entries:
         - 'w.cosmas-joint-chiefs-of-staff 191, 214: 1'
         - 'w.cq-weekly-report July 26, 1968, 1977, 2007: 1, 4'
         - 'w.clifford-counsel-to-the-president-2 551–53: 1'
-        - 'w.johnson-white-house-diary 696–97: ?'
         - 'w.clifford-counsel-to-the-president-2 552: 6'
+        - 'w.johnson-white-house-diary 696–97: 1'
     tags: [name:johnson-lyndon-b, name:nguyen-van-thieu, state:hi, city:honolulu, name:clifford-clark, a:place:honolulu, a:place:hanoi]
   - id: cal.1968-07-19.vietnam-6
     when: July 19–20
@@ -4089,8 +4157,8 @@ entries:
     thread: elections-1968-miami
     also: [republican-party]
     c: 'Ike Williams, of the Concerned Negro Republicans of Florida: a challenge to Florida''s all-white delegation, and pickets at the convention. The Ripon Society: three Negroes among the South''s 310 delegates.'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1993.'
-    tags: [state:fl, a:place:florida]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1993. Names: Ike Williams.'
+    tags: [state:fl, a:place:florida, name:ike-williams]
   - id: cal.1968-07-19.consumers
     when: July 19
     date: '1968-07-19'
@@ -4158,15 +4226,15 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.schattenberg-brezhnev]], 276 (n.74–77); [[w.khoo-collateral-damage]], 47 (the Politburo, at meetings of July 19, 22 and 26–27 (printed "26–26"), decides tentatively on invasion in mid- to late August unless events turn); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272; [[w.zubok-failed-empire]], 208. To check: Politburo resolution "Voprosy Chekhoslovakii," July 19, 1968, in Tomilina ed., *Chekhoslovatskiy krizis* (2010), 137–38; [[w.pikhoya-moskva-kreml-vlast]], 70 (cited by [[w.schattenberg-brezhnev]], 276 nn.74, 77, 83); [[w.kramer-czechoslovak-crisis-and-the]], 151 (cited by [[w.khoo-collateral-damage]], 47 n.13); Minutes of the Politburo session, July 19, 1968, cited in Pikhoia, *Sovetsky Soyuz*, 327 (cited by [[w.zubok-failed-empire]], 208 n.63). Made public: 2021 at the latest. Names: Brezhnev.'
+    n: '[[w.schattenberg-brezhnev]], 276 (n.74–77); [[w.khoo-collateral-damage]], 47 (the Politburo, at meetings of July 19, 22 and 26–27 (printed "26–26"), decides tentatively on invasion in mid- to late August unless events turn); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 272; [[w.zubok-failed-empire]], 208. To check: Politburo resolution "Voprosy Chekhoslovakii," July 19, 1968, in Tomilina ed., *Chekhoslovatskiy krizis* (2010), 137–38; [[w.pikhoya-moskva-kreml-vlast]], 70 (cited by [[w.schattenberg-brezhnev]], 276 nn.74, 77, 83); [[w.kramer-czechoslovak-crisis-and-the]], 151 (cited by [[w.khoo-collateral-damage]], 47 n.13); Minutes of the Politburo session, July 19, 1968, cited in Pikhoia, *Sovetsky Soyuz*, 327 (cited by [[w.zubok-failed-empire]], 208 n.63). Made public: 2021 at the latest. Names: Brezhnev, Gromyko.'
     src:
       c: 7592bd06
       rows:
-        - 'w.schattenberg-brezhnev 276: ?'
-        - 'w.khoo-collateral-damage 47: ?'
+        - 'w.schattenberg-brezhnev 276: 2, 3'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 272: 4'
         - 'w.zubok-failed-empire 208: 2, 5'
-    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:cs]
+        - 'w.khoo-collateral-damage 47: 2'
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:polity:cs, name:gromyko-andrei]
     time_range:
       - 1968-07-19T12:00Z
       - 1968-07-19T17:30Z
@@ -4190,10 +4258,10 @@ entries:
     src:
       c: 0e5d8b0f
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 241–42: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 241–42: 1'
         - 'w.zhou-enlai-waijiao-huodong 526–27: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 198–99: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 1'
     tags: [polity:prc, polity:uar, name:zhou-enlai, name:chen-yi, vis:only:prc+uar, name:nehru-jawaharlal, a:place:peking, a:polity:prc, a:place:new-delhi, a:polity:in, a:polity:il, a:polity:uk, a:polity:ussr]
     time_range:
       - 1968-07-19T04:00Z
@@ -4485,16 +4553,20 @@ entries:
     place: cincinnati
     thread: states-and-cities
     also: [civil-rights-the-executive]
-    c: Cincinnati. The National Governors' Conference, its 60th meeting. July 23, Johnson to the governors.{1} July 24, Romney's "Declaration of Conscience," against racism, human rights and property rights "interlinked," adopted by a show of hands, 21–5, the governors of Alabama and Georgia speaking against.{2} Ellington elected chairman.{3}
+    c: Cincinnati.{4} The National Governors' Conference, its 60th meeting.{5} July 23, Johnson to the governors.{6} July 24, Romney's "Declaration of Conscience," against racism, human rights and property rights "interlinked," adopted by a show of hands, 21–5, the governors of Alabama and Georgia speaking against.{2} Ellington elected chairman.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
     n: '*Proceedings of the National Governors'' Conference, 1968*, [89–92](https://www.nga.org/wp-content/uploads/2021/03/1968NGAAnnualMeeting.pdf#page=104), 105. Remarks Before the National Governors'' Conference in Cincinnati, [1968–69 Pub. Papers 833](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=143) (July 23, 1968). [[w.cq-weekly-report]], July 26, 1968, 1994–96 (July 21–24; Johnson, July 23); [[w.cq-weekly-report]], Aug. 2, 1968, 2072, 2082 (Johnson''s remarks, July 23, in part; Romney''s declaration, July 24). [[w.witcover-resurrection-of-richard-nixon]], 323 (the Governors'' Conference; the gun in the lobby). Check: CQ names Brewer, Reagan, Kirk, Godwin, Maddox and Moore against Romney''s declaration, Reagan and Kirk then "present but not voting" (2072). To check: [[w.sparacino-democratic-and-republican-governors]]. See [[cal.1968-02-28.states-and-cities-us]]. Names: Johnson, Romney, Maddox, Ellington.'
     src:
       c: e27fc53d
       rows:
-        - 'https://www.nga.org/wp-content/uploads/2021/03/1968NGAAnnualMeeting.pdf#page=104: 1, 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=143: 1, 2, 3'
-        - 'w.cq-weekly-report July 26, 1968, 1994–96: 1'
-        - 'w.cq-weekly-report Aug. 2, 1968, 2072, 2082: 1, 2'
-        - 'w.witcover-resurrection-of-richard-nixon 323: ?'
+        - 'https://www.nga.org/wp-content/uploads/2021/03/1968NGAAnnualMeeting.pdf#page=104: 4, 5, 6, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=143: 4, 5, 6, 2, 3'
+        - 'w.cq-weekly-report July 26, 1968, 1994–96: 4, 5, 6'
+        - 'w.cq-weekly-report Aug. 2, 1968, 2072, 2082: 4, 5, 6, 2'
+        - 'w.witcover-resurrection-of-richard-nixon 323: 5'
     tags: [name:johnson-lyndon-b, name:romney-george-w, name:maddox-lester, name:ellington-buford, a:place:cincinnati, a:place:alabama, a:place:georgia]
   - id: cal.1968-07-21.opinion
     when: July 21
@@ -5071,7 +5143,11 @@ entries:
     also: [black-nationalism]
     follows:
       - cal.1968-07-22.civil-disorders
-    c: 'Cleveland, Glenville, the night of July 23–24: gunfire for some four hours between the police and Ahmed Evans''s Black Nationalists of New Libya.{1} Three policemen killed, three of the gunmen, a bystander;{2} at least fifteen wounded.{3} Stokes keeps white policemen out of the area, Negro leaders and Negro police to patrol it; looting and burning go on; the National Guard and the rest of the police sent in (Check the days). Over July 27.{4}'
+    c: 'Cleveland, Glenville, the night of July 23–24: gunfire for some four hours between the police and Ahmed Evans''s Black Nationalists of New Libya.{1} Three policemen killed, three of the gunmen, a bystander;{2} at least fifteen wounded.{3} Stokes keeps white policemen out of the area, Negro leaders and Negro police to patrol it;{5} looting and burning go on;{6} the National Guard and the rest of the police sent in (Check the days). Over July 27.{7}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+      '7': '4'
     n: '[[w.masotti-shoot-out-in-cleveland]], [56–57](https://archive.org/details/shootoutinclevel00masorich/page/56/mode/1up) (the casualties of July 23, by the Mayor''s office''s chronology of Aug. 9: 3 police, 3 suspects and 1 civilian killed, 15 wounded); [68–69](https://archive.org/details/shootoutinclevel00masorich/page/68/mode/1up) (the cordon, July 24: the Guard and the police on its perimeter, Negro police within); [76](https://archive.org/details/shootoutinclevel00masorich/page/76/mode/1up) (400 Guardsmen into the area, July 25) (the report to the National Commission on the Causes and Prevention of Violence). [[w.cq-weekly-report]], Aug. 2, 1968, 2079 (Glenville, July 23). [[w.drea-mcnamara-clifford-and-the-2011]], 287 (the shootout between armed militants and the police, late July, seven dead; widespread rioting). Check: CQ has seven Negro civilians and three white policemen killed July 23, twelve policemen wounded; Evans charged with first-degree murder (2079). To check: [[w.stokes-promises-of-power]]. See [[cal.1966-07-18.states-and-cities]]. Names: Evans, Stokes.'
     src:
       c: 623c70bb
@@ -5080,7 +5156,7 @@ entries:
         - 'https://archive.org/details/shootoutinclevel00masorich/page/68/mode/1up: 3'
         - 'https://archive.org/details/shootoutinclevel00masorich/page/76/mode/1up: 3'
         - 'w.cq-weekly-report Aug. 2, 1968, 2079: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 287: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 287: 1, 2, 6'
     tags: [name:evans-fred, name:stokes-carl-b, state:oh, city:cleveland, a:place:cleveland, a:polity:ly]
   - id: cal.1968-07-23.economy
     when: July 23
@@ -5135,8 +5211,8 @@ entries:
     place: cincinnati
     thread: elections-1968-republican-nomination
     c: 'Cincinnati, a news conference at the governors'' conference. Rockefeller: under present circumstances Nixon or Reagan could not beat Humphrey, Wallace taking their votes in the South; Nixon about 100 short of 667 delegates, himself "over 300."'
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1988; [[w.witcover-resurrection-of-richard-nixon]], 322–23 (the governors at Cincinnati; the Governors'' Conference at Cincinnati; Rockefeller under scrutiny; Reagan''s stop there). Names: Rockefeller, Nixon, Reagan.'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:reagan-ronald, a:place:cincinnati]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1988; [[w.witcover-resurrection-of-richard-nixon]], 322–23 (the governors at Cincinnati; the Governors'' Conference at Cincinnati; Rockefeller under scrutiny; Reagan''s stop there). Names: Rockefeller, Nixon, Reagan, Humphrey.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:reagan-ronald, a:place:cincinnati, name:humphrey-hubert-h]
     time_range:
       - 1968-07-23T13:00Z
       - 1968-07-23T21:00Z
@@ -5158,8 +5234,8 @@ entries:
     place: nyc
     thread: democratic-party
     c: Margaret Price, vice chairman of the Democratic National Committee since 1960, dies in New York.
-    n: '[[w.cq-weekly-report]], July 26, 1968, 1999.'
-    tags: [a:place:new-york-city]
+    n: '[[w.cq-weekly-report]], July 26, 1968, 1999. Names: Margaret Price.'
+    tags: [a:place:new-york-city, name:margaret-price]
   - id: cal.1968-07-23.elections-1968-2
     when: July 23
     date: '1968-07-23'
@@ -5292,7 +5368,7 @@ entries:
         - 'via w.macv-command-history-1968 54 n.38: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 243: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 198: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 2'
     tags: [name:zhou-enlai, name:chen-yi, name:le-thanh-nghi, a:place:peking, a:place:hanoi, a:polity:prc]
     time_range:
       - 1968-07-23T01:00Z
@@ -5330,9 +5406,9 @@ entries:
     src:
       c: 92d8ee27
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 243: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 243: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 527: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 1'
     tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:le-thanh-nghi, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1968-07-23.china-2
@@ -5488,18 +5564,21 @@ entries:
     place: washington
     thread: elections-1968
     also: [soviet-union-czechoslovakia]
-    c: 'Lunch, 1:30 p.m.: Johnson with Rusk, Clifford, Taylor, Helms, Wheeler and Rostow. "I want to sit down with Mr. Nixon to see what kind of world he really wants. When he gets the nomination he may be more responsible. He says he is for our position in Vietnam."{1} Then the Democratic platform on Vietnam.{2} Czechoslovakia, Rostow: the Soviets will not move militarily.{3}'
+    c: 'Lunch, 1:30 p.m.: Johnson with Rusk, Clifford, Taylor, Helms, Wheeler and Rostow.{4} "I want to sit down with Mr. Nixon to see what kind of world he really wants. When he gets the nomination he may be more responsible. He says he is for our position in Vietnam."{5} Then the Democratic platform on Vietnam.{2} Czechoslovakia, Rostow: the Soviets will not move militarily.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[FRUS 1964–68, VI, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v06/d308). [[w.dallek-flawed-giant]], 571 (the meeting; Johnson on Nixon, in other words); [[w.bernstein-guns-or-butter]], 518 ("I want to sit down with Mr. Nixon ... The GOP may be of more help to us than the Democrats"). FRUS 1964–68, XVII, doc. [72](https://history.state.gov/historicaldocuments/frus1964-68v17/d72) (Czechoslovakia). Made public: FRUS 1964–68, VI (2002); XVII (1996). [[w.clifford-counsel-to-the-president-2]], 563 (the words, as Clifford prints them from Tom Johnson''s notes). See [[cal.1968-07-09.elections-1968]]; [[cal.1968-07-15.soviet-union]]. Names: Johnson, Nixon, Rusk, Clifford, Taylor, Helms, Wheeler, Rostow.'
     src:
       c: d72d4efc
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d308: 1, 2'
-        - 'w.dallek-flawed-giant 571: 1'
-        - 'via w.dallek-flawed-giant 571 n.61a: 1'
-        - 'w.clifford-counsel-to-the-president-2 563: 1'
-        - 'via w.clifford-counsel-to-the-president-2 563 n.5: 1'
-        - 'w.bernstein-guns-or-butter 518: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d308: 4, 5, 2'
+        - 'w.dallek-flawed-giant 571: 4, 5'
+        - 'via w.dallek-flawed-giant 571 n.61a: 4, 5'
+        - 'w.clifford-counsel-to-the-president-2 563: 4, 5'
+        - 'via w.clifford-counsel-to-the-president-2 563 n.5: 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d72: 3'
+        - 'w.bernstein-guns-or-butter 518: 5'
     tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:rusk-dean, name:clifford-clark, name:taylor-maxwell, name:helms-richard, name:wheeler-earle, name:rostow-walt-w, a:polity:cs, a:polity:ussr]
     aliases: [cal.1968-07-24.soviet-union-czechoslovakia]
   - id: cal.1968-07-24.crime-and-hijacking-guns
@@ -5528,14 +5607,17 @@ entries:
     date: '1968-07-24'
     thread: elections-1968-chicago-kennedy
     also: [democratic-party, elections-1968-chicago]
-    c: 'Daley endorses Edward Kennedy for Vice President;{1} no choice yet for President. At his news conference: security forces adequate for the convention.{2} At a July news conference, by Criswell''s report to Johnson, Daley is asked whether he agrees with Bailey that Edward Kennedy would help the ticket; he says he does and, almost under his breath: "I hope the convention drafts him."{3}'
+    c: 'Daley endorses Edward Kennedy for Vice President;{1} no choice yet for President.{4} At his news conference: security forces adequate for the convention.{5} At a July news conference, by Criswell''s report to Johnson, Daley is asked whether he agrees with Bailey that Edward Kennedy would help the ticket; he says he does and, almost under his breath: "I hope the convention drafts him."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.cq-weekly-report]], July 26, 1968, 1995 (the endorsement); [[w.cq-weekly-report]], Aug. 2, 1968, 2069 (the news conference, security). [[w.cohen-american-pharaoh]], 470 (at a press conference in July, by Criswell''s report to Johnson: "I hope the convention drafts him"). Check: CQ adds a police spokesman''s "substantial number" of the city''s 11,900 police for the convention, and some 5,500 Guardsmen at "drills" in five armories (2069). Check: Cohen, 470, gives the news conference only as "in July"; that it is this one, of July 24, is not shown. Names: Daley, Kennedy, Criswell, Johnson.'
     src:
       c: d8e30811
       rows:
-        - 'w.cq-weekly-report July 26, 1968, 1995: ?'
-        - 'w.cq-weekly-report Aug. 2, 1968, 2069: ?'
         - 'w.cohen-american-pharaoh 470: 1, 3'
+        - 'w.cq-weekly-report July 26, 1968, 1995: 1'
+        - 'w.cq-weekly-report Aug. 2, 1968, 2069: 5'
     tags: [name:daley-richard-j, name:kennedy-edward-m, name:criswell-john, name:johnson-lyndon-b, ok:note-substance]
     time_range:
       - 1968-07-24T14:00Z
@@ -5756,8 +5838,8 @@ entries:
     thread: vietnam-hanoi
     also: [vietnam, vietnam-operations]
     c: 'The Standing Military Party Committee, Lê Duẩn, Võ Nguyên Giáp, Văn Tiến Dũng, Song Hào and Trần Quý Hai, meets with Hoàng Anh, Lê Trọng Tấn, Trần Sâm, Đinh Đức Thiện and Nguyễn Đôn on the winter–spring plan of 1968–69. Văn Tiến Dũng reports on the field after the first two waves. Lê Duẩn: every effort to attack Saigon and push the countryside; take Saigon and the countryside movement will grow; military action to start and push the political, "which will decide victory", three times the May wave; destroy 70 to 80 percent of the enemy''s strategic reserve; Đà Nẵng as the means allow; the strategic reserve to stand in the Western Highlands for the moment. Giáp: put the expected opening into the plan beforehand.'
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 227–28. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012). Names: Lê Duẩn, Võ Nguyên Giáp, Văn Tiến Dũng, Song Hào, Hoàng Anh, Đinh Đức Thiện, Nguyễn Đôn. Check: the place; the history says "họp bàn" only. The history notes some fronts wanted a pause to refill and Region 5 asked for a third wave (V, 227).'
-    tags: [polity:drv, vis:only:drv, name:le-duan, name:vo-nguyen-giap, name:van-tien-dung, ok:fields-place, name:dinh-duc-thien, name:hoang-anh, name:nguyen-don, name:song-hao, a:place:saigon, a:place:da-nang]
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 227–28. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012). Names: Lê Duẩn, Võ Nguyên Giáp, Văn Tiến Dũng, Song Hào, Hoàng Anh, Đinh Đức Thiện, Nguyễn Đôn, Lê Trọng Tấn. Check: the place; the history says "họp bàn" only. The history notes some fronts wanted a pause to refill and Region 5 asked for a third wave (V, 227).'
+    tags: [polity:drv, vis:only:drv, name:le-duan, name:vo-nguyen-giap, name:van-tien-dung, ok:fields-place, name:dinh-duc-thien, name:hoang-anh, name:nguyen-don, name:song-hao, a:place:saigon, a:place:da-nang, name:le-trong-tan]
   - id: cal.1968-07-24.vietnam-hanoi-2
     when: July 24
     date: '1968-07-24'
@@ -6056,9 +6138,9 @@ entries:
       rows:
         - 'w.chester-american-melodrama 422: 1, 2'
         - 'w.solberg-hubert-humphrey 347–48: 1, 2'
-        - 'w.bernstein-guns-or-butter 510: ?'
         - 'via x.1968-07.huntingtons-task-force-white-paper-on-vietnam-fo: 1'
         - 'via x.1968-07.john-reilly-draft-statement-on-vietnam-for-humph: 1'
+        - 'w.bernstein-guns-or-butter 510: 1'
     tags: [name:van-dyk-ted, name:freeman-orville-l, name:ginsburg-david, name:huntington-samuel, name:humphrey-hubert-h, name:johnson-lyndon-b, name:rusk-dean]
   - id: cal.1968-07-25.china-leadership
     when: July 25
@@ -6072,10 +6154,10 @@ entries:
     src:
       c: 1f4281b1
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 243–44: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 243–44: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 199: 1'
-        - 'w.chen-yi-nianpu 1206: ?'
+        - 'w.chen-yi-nianpu 1206: 1'
     tags: [polity:prc, polity:ml, name:zhou-enlai, vis:only:prc+ml, a:polity:ml, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1968-07-25.china-leadership-2
@@ -6216,7 +6298,6 @@ entries:
         - 'w.nixon-rn 307–8: 1, 3, 5'
         - 'w.ambrose-nixon vol. 2, 166: 1, 2, 3, 4, 5, 8, 9, 7'
         - 'via w.ambrose-nixon II, 166 n.24: 9'
-        - 'via w.ambrose-nixon II, 167 n.26: 7'
         - 'w.black-richard-m-nixon 535: 8, 9, 7, 6'
     tags: [name:rusk-dean, name:wallace-george-c, name:nixon-richard-m, name:rostow-walt-w, name:johnson-lyndon-b, a:place:paris, a:place:hanoi, a:polity:prc, a:polity:ussr]
     time_range:
@@ -6526,7 +6607,7 @@ entries:
     src:
       c: b9e2e540
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274: 2, 3, 4'
         - 'w.zubok-failed-empire 208: 3, 5'
     tags: [polity:ussr, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:s-n-antonov, name:tsukanov, name:chernenko-konstantin-u, name:ye-m-samoteikin, name:katushev-konstantin-f, name:chervonenko-stepan-v, name:konev-ivan-stepanovich, name:ye-f-loginov, name:tolstikov, name:v-a-liventsov, name:matskevich-vladimir-v, name:shelest-petro-y, vis:only:ussr, a:polity:cs]
     time_range:
@@ -6594,8 +6675,8 @@ entries:
     thread: elections-1968-humphrey
     also: [labor]
     c: 'David J. McDonald, once president of the Steelworkers, endorses Nixon: "his guts."'
-    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2075. Names: Nixon.'
-    tags: [name:nixon-richard-m]
+    n: '[[w.cq-weekly-report]], Aug. 2, 1968, 2075. Names: Nixon, David J. McDonald.'
+    tags: [name:nixon-richard-m, name:david-j-mcdonald]
   - id: cal.1968-07-27.elections-1968-5
     when: July 27
     date: '1968-07-27'
@@ -6675,22 +6756,26 @@ entries:
     place: peking
     thread: china-class-ranks
     also: [china-propaganda]
-    c: 'At Mao''s decision the Capital Workers'' Mao Zedong Thought Propaganda Team goes into Tsinghua University to enforce policy, collect arms and clear barricades;{1} some 28,000–29,000 workers.{2} Kuai Dafu and others order armed "counterattack": five workers killed, several hundred wounded.{3} Mao, hearing, is very angry.{4} Yang Dezhong, political commissar of the Central Garrison Corps, commands at the gates; the Beijing Textile Factory sends 150 under Sun Yi, Li Zhisui among them. At the physics building, barricades; then a bomb and a rain of stones; three bodies carried off. By Li Zhisui''s account.{5}'
+    c: 'At Mao''s decision the Capital Workers'' Mao Zedong Thought Propaganda Team goes into Tsinghua University to enforce policy, collect arms and clear barricades;{1} some 28,000–29,000 workers.{2} Kuai Dafu and others order armed "counterattack": five workers killed, several hundred wounded.{3} Mao, hearing, is very angry.{4} Yang Dezhong, political commissar of the Central Garrison Corps, commands at the gates; the Beijing Textile Factory sends 150 under Sun Yi, Li Zhisui among them. At the physics building, barricades;{6} then a bomb and a rain of stones;{7} three bodies carried off. By Li Zhisui''s account.{8}'
+    cut_from:
+      '6': '5'
+      '7': '5'
+      '8': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, July 27, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 244 (July 27, 1968); [[w.macfarquhar-maos-last-revolution]], 249–50 (Mao agrees to send in work teams; some 30,000 employees of sixty Peking factories formed into Capital Mao Zedong Thought Worker Propaganda Teams; the team at Tsinghua met with shots and stones on Kuai Dafu''s orders; five killed, many hurt); [[w.yang-jisheng-tiandi-fanfu]], I, 325–26 (July 27, 1968 Mao sends 30,000 workers and army men as the Capital Workers'' and Army Mao Zedong Thought Propaganda Team into Tsinghua, ending the fighting; the two student groups perish together; the "hundred-day great armed fight" began Apr. 23, 1968, and eleven students died in it); [[w.yang-jisheng-tiandi-fanfu]], II, 1146 (over 30,000 in the "Capital Workers'' Mao Zedong Thought Propaganda Team"); [[w.yang-jisheng-tiandi-fanfu]], I, 323, 325–26 (30,000 of the "Capital Workers'' and PLA Mao Zedong Thought Propaganda Team," the Central Guard Unit 8341 and workers of the Peking Knitwear Mill and the Xinhua Printing Works it backed, by surprise; the end of the fighting); [[w.jian-zhou-enlai]], 586 (that morning thousands of the "Workers'' Mao Thought Propaganda Team," on Mao''s orders, enter Tsinghua; the Mount Jinggang faction refuses to obey and opens fire; five dead, hundreds wounded); [[w.dikotter-cultural-revolution]], 177 n.36 (some 30,000 workers from more than sixty factories approach Tsinghua waving the July 3 directive: "fight with words, not with weapons"; the hard core of the Red Guards, reinforced by rebels from other provinces and with sub-machine guns, rifles and a makeshift tank, fire, killing five workers; Kuai Dafu: a "black hand" sent the workers); [[w.zhisui-private-life-of-chairman]], 499–500; [[w.zhisui-private-life-of-chairman]], 500. Made public: 2013. Check: Li Zhisui (501) has three hit by the bomb, one of them killed and two expected to recover, by Wang Dongxing''s report to Mao that night; the entry has five workers killed. To check: [[w.nianyi-da-dongluande-niandai]], 301–02 (cited by [[w.jian-zhou-enlai]], 586 n.81); [[w.qinghua-daxue-zhi]], 758–59 (cited by [[w.dikotter-cultural-revolution]], 177 n.36a); [[w.milton-wind-will-not-subside]], 319 (cited by [[w.dikotter-cultural-revolution]], 177 n.36b). Names: Mao Zedong, Kuai Dafu, Yang Dezhong, Li Zhisui.'
     src:
       c: de234b74
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, July 27, 1968: 1, 2, 3, 4'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 244: 1, 3'
-        - 'w.macfarquhar-maos-last-revolution 249–50: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 325–26: ?'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1146: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 323, 325–26: ?'
-        - 'w.jian-zhou-enlai 586: ?'
-        - 'w.dikotter-cultural-revolution 177 n.36: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1146: 1'
         - 'via w.dikotter-cultural-revolution 177 n.36a: ?'
         - 'w.zhisui-private-life-of-chairman 499–500: 1'
-        - 'w.zhisui-private-life-of-chairman 500: 5'
+        - 'w.zhisui-private-life-of-chairman 500: 6, 7, 8'
+        - 'w.macfarquhar-maos-last-revolution 249–50: 1, 2, 3, 7'
+        - 'w.yang-jisheng-tiandi-fanfu I, 325–26: 1, 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 323, 325–26: 1, 2'
+        - 'w.jian-zhou-enlai 586: 1, 3'
+        - 'w.dikotter-cultural-revolution 177 n.36: 1, 2, 3'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:kuai-dafu, name:yang-dezhong, name:li-zhisui, a:place:peking]
     time_range:
       - 1968-07-26T22:00Z
@@ -6707,6 +6792,22 @@ entries:
         witness: w.zhisui-private-life-of-chairman
         reads: three hit by the bomb, one of them killed, the other two expected to recover, by Wang Dongxing's report to Mao that night
         at: '501'
+      - unit: '2'
+        witness: w.macfarquhar-maos-last-revolution
+        reads: some 30,000 workers
+        at: 249–50
+      - unit: '2'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: 30,000 workers and army men
+        at: I, 325–26
+      - unit: '2'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: 30,000
+        at: I, 323, 325–26
+      - unit: '2'
+        witness: w.dikotter-cultural-revolution
+        reads: some 30,000 workers
+        at: 177 n.36
   - id: cal.1968-07-27.china-leadership-2
     when: July 27
     date: '1968-07-27'
@@ -6815,21 +6916,24 @@ entries:
     date: '1968-07-28'
     thread: china-class-ranks
     also: [china-mao-cr]
-    c: 'Mao, 3:30–8:30 a.m., receives Nie Yuanzi (Peking University), Kuai Dafu (Tsinghua), Tan Houlan (Peking Normal), Han Aijing (Peking Aeronautics), Wang Dabin (Peking Geology);{1} Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yao Wenyuan, Xie Fuzhi, Huang Yongsheng, Wu Faxian, Ye Qun, Wen Yucheng, Wu De present.{2} On a "black hand" behind the workers: it is he.{3} The students no longer fight, criticize or reform;{4} four ways offered: military control, split in two, "struggle, criticize, leave", fight on. Workers will intervene.{5} Li Zhisui, fetched from the Tsinghua march at about 4 a.m. by Mao''s driver, attends at Mao''s invitation. Han Aijing asks what is to be done about conflicting readings of Mao''s words when he is no longer there to settle them; Kang Sheng and Jiang Qing object; Mao welcomes the question: his words will be read differently, as every great doctrine has been. By Li Zhisui''s account.{6}'
+    c: 'Mao, 3:30–8:30 a.m., receives Nie Yuanzi (Peking University), Kuai Dafu (Tsinghua), Tan Houlan (Peking Normal), Han Aijing (Peking Aeronautics), Wang Dabin (Peking Geology);{1} Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yao Wenyuan, Xie Fuzhi, Huang Yongsheng, Wu Faxian, Ye Qun, Wen Yucheng, Wu De present.{2} On a "black hand" behind the workers: it is he.{3} The students no longer fight, criticize or reform;{4} four ways offered: military control, split in two, "struggle, criticize, leave", fight on.{7} Workers will intervene.{8} Li Zhisui, fetched from the Tsinghua march at about 4 a.m. by Mao''s driver, attends at Mao''s invitation. Han Aijing asks what is to be done about conflicting readings of Mao''s words when he is no longer there to settle them; Kang Sheng and Jiang Qing object; Mao welcomes the question: his words will be read differently, as every great doctrine has been. By Li Zhisui''s account.{6}'
+    cut_from:
+      '7': '5'
+      '8': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, July 28, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 244 (July 28, 1968; Mao with Lin Biao, Zhou and the Group); [[w.macfarquhar-maos-last-revolution]], 250–51 (Mao "summons" the leaders, who are frisked on arrival; he is the "black hand"; five hours; "we''re so bureaucratic, not having called you to a meeting before"; their 200 or 300 hard-core followers against his 30,000 workers and Lin Biao''s troops; Mao and Lin on the violence; military control, or "struggle-criticism-quit"); [[w.mao-zedong-zhuan]], VI, ch. 77 n.22 (before dawn on July 28 Mao summons the five, Nie Yuanzi 聂元梓 of Peking University, Kuai Dafu 蒯大富 of Tsinghua, Tan Houlan 谭厚兰 of Peking Normal, Han Aijing 韩爱晶 of Peking Aeronautics and Wang Dabin 王大宾 of Peking Geology; Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing and others present; the talk from 3:30 to 8:30 in the morning, five hours; to Kuai''s talk of a ''black hand'' behind the workers: ''the black hand is I''; two years and no struggle, no criticism, no reform, ''struggle yes, but you do armed fighting''; four ways, military control, split in two (one side a city each), all go out and ''struggle, criticize, leave'', or the workers withdraw and the students may fight on ''ten thousand years''; he made a recording that day against their taking from it what suits them; the workers will intervene, dictatorship of the proletariat; when Kuai came late, Han said Kuai could not control his side and Mao: ''first kill this tiger''; Jiang Qing, Lin Biao and the five speak; the book names no other person present, n.22). [[w.yang-jisheng-tiandi-fanfu]], I, 326–27 (Mao to the five rebel leaders: "some say the Guangxi notice applies only to Guangxi and the Shaanxi notice only to Shaanxi; now a notice will go out for the whole country: whoever goes on attacking the army, robbing army stores, wrecking communications, killing and burning is committing a crime; if a few will not heed advice, they are bandits, Kuomintang, and are to be surrounded and encircled and, if they hold out, annihilated"; Han Aijing''s record notes that at the end both Mao and the rebels wept; Mao also says that the half year of suspended classes announced became a year, then two, and "I said three years, so three years"; Yang adds that after this the Guangxi "4·22" suffered a massacre of 100,000); [[w.yang-jisheng-tiandi-fanfu]], II, 684–85 (Mao''s warning to the "five great leaders": "if they will not change, they are bandits, Kuomintang; to be surrounded, and if they still resist, wiped out"); [[w.yang-jisheng-tiandi-fanfu]], I, 326–27 (Mao''s warning: a nationwide notice like Guangxi''s and Shaanxi''s; whoever fights the army, seizes arms, cuts communications, kills and burns, is a criminal, a bandit, to be encircled and wiped out; after taking leave Mao comes back through the black curtain: "do not turn round and fix Kuai Dafu"; Mao against the "414"''s "those who conquer the realm cannot rule it"; Mao and the rebels weep); [[w.jian-zhou-enlai]], 586 (early on July 28 Mao summons the "five big leaders" of the Red Guards, Nie Yuanzi and Kuai Dafu among them, Zhou present: the July 3 Order and July 24 Notice concern all China; violators "are bandits; they are Guomindang," to be rounded up, wiped out if they resist); [[w.dikotter-cultural-revolution]], 178 n.38 (Mao, with Jiang Qing, Lin Biao, Zhou, Ye Qun, Kang Sheng and Xie Fuzhi, faces five Red Guard commanders, Nie Yuanzi among them, Kuai Dafu late: "I am the black hand!"; whoever goes on rebelling, attacking the army, sabotaging transport, killing or burning is a criminal, to be exterminated if he persists); [[w.zhisui-private-life-of-chairman]], 501–02. Made public: 1974 ([[w.tse-tung-miscellany-of-mao-tse]], II, 469–97, cited by [[w.macfarquhar-maos-last-revolution]], 251 n.47). To check: [[w.yuanzi-nie-yuanzi-huiyilu]], 282–83 (cited by [[w.macfarquhar-maos-last-revolution]], 250 n.44); Mao''s talk with the Red Guard leaders, July 28, 1968, in [[w.tse-tung-miscellany-of-mao-tse]], II, 469–97 (cited by [[w.macfarquhar-maos-last-revolution]], 251 n.47); Han Aijing 韓愛晶, record of Mao''s five-and-a-half-hour talk, in [[w.shuimu-fengyu]], 157 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 324 n.21); [[w.zedong-jianguo-yilai-mao-zedong]], 6:175–177 (cited by [[w.jian-zhou-enlai]], 586 n.82). Names: Mao Zedong, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yao Wenyuan, Xie Fuzhi, Huang Yongsheng, Wu Faxian, Ye Qun, Nie Yuanzi, Kuai Dafu, Tan Houlan, Han Aijing, Wang Dabin, Wen Yucheng, Wu De, Li Zhisui.'
     src:
       c: 0ed4ad9c
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, July 28, 1968: 1, 2, 3, 4, 5'
+        - 'w.zedong-mao-zedong-nianpu VI, July 28, 1968: 1, 2, 3, 4, 7, 8'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 244: 1, 2, 4'
-        - 'w.macfarquhar-maos-last-revolution 250–51: ?'
-        - 'w.mao-zedong-zhuan VI, ch. 77 n.22: 1, 3, 4, 5'
-        - 'via w.mao-zedong-zhuan VI, ch.77 n.22: 1, 3, 4, 5'
-        - 'w.yang-jisheng-tiandi-fanfu I, 326–27: ?'
-        - 'w.yang-jisheng-tiandi-fanfu II, 684–85: ?'
-        - 'w.jian-zhou-enlai 586: ?'
-        - 'w.dikotter-cultural-revolution 178 n.38: ?'
+        - 'w.mao-zedong-zhuan VI, ch. 77 n.22: 1, 3, 4, 7, 8'
+        - 'via w.mao-zedong-zhuan VI, ch.77 n.22: 1, 3, 4, 7, 8'
         - 'w.zhisui-private-life-of-chairman 501–02: 1, 6'
+        - 'w.macfarquhar-maos-last-revolution 250–51: 1, 2, 3, 7'
+        - 'w.yang-jisheng-tiandi-fanfu I, 326–27: 1'
+        - 'w.yang-jisheng-tiandi-fanfu II, 684–85: 1'
+        - 'w.jian-zhou-enlai 586: 1, 2'
+        - 'w.dikotter-cultural-revolution 178 n.38: 1, 2, 3'
     gloss:
       title: Commentary
       text:
@@ -6971,18 +7075,26 @@ entries:
     date: '1968-07-29'
     thread: soviet-union-czechoslovakia
     also: [czechoslovakia]
-    c: 'Čierna nad Tisou: the Soviet and Czechoslovak Presidiums.{1} The Soviet delegation, July 29: Brezhnev, with Politburo members Voronov, Kosygin, Mazurov, Pelshe, Podgorny, Suslov, Shelepin and Shelest, candidates Demichev and Masherov, secretaries Katushev and Ponomarev. The Czechoslovak: Dubček, with Barbírek, Biľak, Černík, Kolder, Kriegel, Piller, Rigo, Smrkovský, Špaček, Švestka, candidates Kapek, Lenárt and Šimon, and Jakeš of the Control Commission; President Svoboda takes part. The talks run July 29, 30 and 31 and end Aug. 2.{3} On July 30 they go on late into the evening, to resume July 31 at noon Moscow time.{5}'
+    c: 'Čierna nad Tisou: the Soviet and Czechoslovak Presidiums.{1} The Soviet delegation, July 29: Brezhnev, with Politburo members Voronov, Kosygin, Mazurov, Pelshe, Podgorny, Suslov, Shelepin and Shelest, candidates Demichev and Masherov, secretaries Katushev and Ponomarev. The Czechoslovak: Dubček, with Barbírek, Biľak, Černík, Kolder, Kriegel, Piller, Rigo, Smrkovský, Špaček, Švestka, candidates Kapek, Lenárt and Šimon, and Jakeš of the Control Commission; President Svoboda takes part.{6} The talks run July 29, 30 and 31 and end Aug. 2.{7} On July 30 they go on late into the evening, to resume July 31 at noon Moscow time.{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
     n: 'FRUS 1964–68, XVII, doc. [75](https://history.state.gov/historicaldocuments/frus1964-68v17/d75). Made public: FRUS 1964–68, XVII (1996). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 274–75 (the secretaries'' record, July 28–Aug. 2: the delegation flies out July 28, 4 p.m.; the Soviet Politburo''s delegation named July 29 (Brezhnev, Voronov, Kosygin, Mazurov, Pelshe, Podgorny, Suslov, Shelepin, Shelest, the candidates Demichev and Masherov, the secretaries Katushev and Ponomarev) and the Czechoslovak Presidium''s (Dubček, Barbírek, Biľak, Černík, Kolder, Kriegel, Piller, Rigo, Smrkovský, Špaček, Švestka, the candidates Kapek, Lenárt and Šimon, Jakeš of the Control Commission), President Svoboda present; the talks July 29–31 at Čierna nad Tisou, resumed July 31 at noon Moscow time, ended Aug. 2); [[w.schattenberg-brezhnev]], 276–78 (Čierna, from July 29: the two Presidiums; Brezhnev''s opening; his illness); [[w.khoo-collateral-damage]], 47 (no convincing reassurance from the Czechoslovaks at Čierna nad Tisou, end of July); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 274–75; [[w.brezhnev-rabochie-i-dnevnikovye]], I, 345 n.123 (the editors: the Čierna nad Tisou meeting, July 29–Aug. 1); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 275. To check: [[w.kramer-czechoslovak-crisis-and-the]], 148–50 (cited by [[w.khoo-collateral-damage]], 47 n.14). See [[cal.1968-07-15.soviet-union]]. Names: Kosygin, Brezhnev, Voronov, Mazurov, Pelshe, Podgorny, Suslov, Shelepin, Shelest, Demichev, Masherov, Katushev, Ponomarev, Dubček, Svoboda, Biľak, Černík, Kolder, Piller, Smrkovský, Švestka, Lenárt.'
     src:
       c: 6ccee43f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d75: 1'
         - 'w.schattenberg-brezhnev 276–78: 1'
-        - 'w.khoo-collateral-damage 47: ?'
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274–75: 3'
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.123: ?'
+        - 'w.khoo-collateral-damage 47: 1'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 274–75: 6, 7'
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 275: 5'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.123: 1, 7'
     tags: [name:kosygin-aleksei, name:brezhnev-leonid, name:voronov-gennady-i, name:mazurov-kirill-t, name:pelshe-arvid-y, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:shelepin-aleksandr-n, name:shelest-pyotr-y, name:demichev-pyotr-n, name:masherov, name:katushev-konstantin-f, name:ponomarev-boris-n, name:dubcek-alexander, name:svoboda-ludvik, name:bilak, name:cernik, name:kolder, name:piller, name:smrkovsky, name:svestka, name:lenart, ok:fields-time, ok:fields-place, i:polity:cs, a:place:moscow]
+    variants:
+      - unit: '7'
+        witness: w.brezhnev-rabochie-i-dnevnikovye
+        reads: meeting ends Aug. 1
+        at: I, 345 n.123
   - id: cal.1968-07-29.testing-missile-talks
     when: July 29
     date: '1968-07-29'
@@ -7018,7 +7130,9 @@ entries:
     place: washington
     thread: foreign-aid
     also: [farm, balance-of-payments]
-    c: 'Food for Freedom extended two years, [82 Stat. 450](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg450.pdf): amended to help the balance of payments, to give more for family planning and education, to let local currencies pay for public works. Johnson: self-help, required since 1966, the condition of food aid.'
+    c: 'Food for Freedom extended two years: amended to help the balance of payments, to give more for family planning and education, to let local currencies pay for public works. Johnson: self-help, required since 1966, the condition of food aid.'
+    us_laws:
+      90-436: Food for Freedom extended two years
     n: 'Remarks Upon Signing Bill Extending the Food for Freedom Program, [1968–69 Pub. Papers 847](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=157) (July 29, 1968). See [[cal.1966-11-11.foreign-aid]]. Names: Freeman, Johnson.'
     tags: [name:johnson-lyndon-b, name:freeman-orville-l]
   - id: cal.1968-07-29.consumers
@@ -7028,7 +7142,11 @@ entries:
     place: washington
     thread: consumers
     also: [economy]
-    c: 'Three securities bills signed. The Williams Act, [82 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg454.pdf): disclosure in tender offers for a company''s shares. Margin credit on stocks sold over the counter, under the Federal Reserve''s rules, [82 Stat. 452](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg452.pdf). A study of institutional investors by the SEC, [82 Stat. 453](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg453.pdf). Johnson: the mutual fund bill, asked Feb. 16, 1967, still before Congress.'
+    c: 'Three securities bills signed. The Williams Act: disclosure in tender offers for a company''s shares. Margin credit on stocks sold over the counter, under the Federal Reserve''s rules. A study of institutional investors by the SEC. Johnson: the mutual fund bill, asked Feb. 16, 1967, still before Congress.'
+    us_laws:
+      90-439: Williams Act
+      90-437: Margin credit on stocks sold over the counter
+      90-438: study of institutional investors by the SEC
     n: 'Remarks Upon Signing Bills for the Protection of Investors in Securities, [1968–69 Pub. Papers 848](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=158) (July 29, 1968). To check: [[w.seligman-transformation-of-wall-street]]. Names: Cohen, Johnson.'
     tags: [name:johnson-lyndon-b, name:cohen-manuel-f]
     short: the Williams Act
@@ -7062,7 +7180,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Aug. 9, 1968, 2097: 1, 2'
         - 'w.cq-weekly-report Aug. 2, 1968, 2066–67: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 325: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 325: 1'
     tags: [name:dirksen-everett, state:fl, a:place:miami-beach, a:place:washington]
     time_range:
       - 1968-07-29T13:00Z
@@ -7424,8 +7542,8 @@ entries:
         - 'w.cq-weekly-report Aug. 2, 1968, 2073–74: 2'
         - 'w.woods-j-william-fulbright-vietnam 177–78: 2'
         - 'via x.1968-08-12.grinage-to-williams: 2'
-        - 'w.woods-fulbright 493: ?'
         - 'via x.1968-08-12.grinage-to-williams: ?'
+        - 'w.woods-fulbright 493: 2'
     tags: [state:ar, name:rockefeller-winthrop, name:crank-marion-h, name:johnson-virginia, name:johnson-james-d, name:boswell-ted, name:bennett-bruce, name:fulbright-j-william, a:place:arkansas, a:place:virginia]
     time_range:
       - 1968-07-31T01:00Z
@@ -7898,10 +8016,12 @@ entries:
     place: washington
     thread: crime-and-hijacking
     also: [poverty]
-    c: 'Juvenile Delinquency Prevention and Control Act signed, [82 Stat. 462](https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg462.pdf): grants through HEW to the States and cities for programs of prevention, rehabilitation and training.{1} Johnson: "Criminals are made and not born."{2} The Senate had refused block grants to the States, [34–38](https://voteview.com/rollcall/RS0900485), July 8.{3}'
+    c: 'Juvenile Delinquency Prevention and Control Act signed: grants through HEW to the States and cities for programs of prevention, rehabilitation and training.{1} Johnson: "Criminals are made and not born."{2} The Senate had refused block grants to the States, [34–38](https://voteview.com/rollcall/RS0900485), July 8.{3}'
+    us_laws:
+      90-445: Juvenile Delinquency Prevention and Control Act
     n: 'Remarks Upon Signing the Juvenile Delinquency Prevention and Control Act of 1968, [1968–69 Pub. Papers 855](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=165) (July 31, 1968). [[w.cq-weekly-report]], July 26, 1968, 1960 (cleared July 18; the act). See [[cal.1967-02-18.crime-and-hijacking]]. Names: Johnson.'
     src:
-      c: 49455ae4
+      c: 87cfc19c
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=165: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg462.pdf: 1'
@@ -8433,10 +8553,19 @@ entries:
   - id: cal.1968-07.elections-1968-3
     when: July
     date: 1968-07
+    place: miami-beach
     thread: elections-1968-nixon
-    c: 'Nixon to Finch by telephone, several weeks before the convention: the Vice Presidency. Finch declines, not ready, and suggests John Gardner; Nixon thinks of Franklin Murphy, of UCLA. Nixon''s private polls: no name adds or takes more than a point or two.'
-    n: '[[w.white-making-of-the-president-1969]], 249–50 (Bob Wilson''s poll of House Republicans, Lindsay three to one); [[w.witcover-resurrection-of-richard-nixon]], 351–52 (John Gardner). Check: the day. Names: Nixon, Finch, Gardner.'
-    tags: [name:nixon-richard-m, name:finch-robert-h, name:gardner-john-w]
+    also: [republican-party]
+    c: 'Nixon to Finch by telephone, several weeks before the convention: the Vice Presidency. Finch declines, not ready, and suggests John Gardner; Nixon thinks of Franklin Murphy, of UCLA. Nixon''s private polls: no name adds or takes more than a point or two.{1} Nixon presses Finch two or three times in the weeks before the convention; Finch later gives the loss of family privacy and the look of nepotism as reasons.{2} William F. Buckley, Jr., recommends Gardner too, through Buchanan; Nixon: "Gardner? Buckley said that?"{3}'
+    n: '[[w.white-making-of-the-president-1969]], 249–50 (Bob Wilson''s poll of House Republicans, Lindsay three to one); [[w.witcover-resurrection-of-richard-nixon]], 351–52 (John Gardner); [[w.aitken-nixon]], ch. 16 at n.18. [[w.witcover-resurrection-of-richard-nixon]], 351–52. Check: the day. Names: Nixon, Finch, Gardner, William F. Buckley, Jr..'
+    src:
+      c: bafee0d3
+      rows:
+        - 'w.white-making-of-the-president-1969 249–50: 1'
+        - 'w.aitken-nixon ch. 16 at n.18: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 351–52: 3'
+    tags: [name:nixon-richard-m, name:finch-robert-h, name:gardner-john-w, name:buckley-william-f-jr]
+    aliases: [cal.1968-08-08.elections-1968-miami-39]
   - id: cal.1968-07.elections-1968-chicago
     when: July, early
     date: 1968-07
@@ -9164,7 +9293,7 @@ entries:
     cut_from:
       '5': '1'
       '6': '1'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220; [[w.black-richard-m-nixon]], 534 (Mitchell asks Agnew to nominate; Agnew, irritated at Rockefeller, agrees). [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. Names: Nixon, Agnew, Jones, John Mitchell.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 321; [[w.witcover-white-knight]], 220; [[w.black-richard-m-nixon]], 534 (Mitchell asks Agnew to nominate; Agnew, irritated at Rockefeller, agrees). [[w.carter-politics-of-rage-1995]], 330; [[w.ambrose-nixon]], vol. 2, 162–63. Check: the day of the dinner. Check: Ambrose, vol. 2, 162–63, has the dinner the evening of Eisenhower''s endorsement, July 18, and Nixon''s "That guy Agnew" said earlier, on Buchanan''s report of the April meeting. To check: [[w.nixon-rn]], 311–12 (cited by [[w.ambrose-nixon]], II, 163 n.18). Names: Nixon, Agnew, Jones, John Mitchell.'
     src:
       c: 38c2c0b7
       rows:
@@ -9172,7 +9301,6 @@ entries:
         - 'w.witcover-white-knight 220: 5, 6, 2'
         - 'w.carter-politics-of-rage-1995 330: 3'
         - 'w.ambrose-nixon vol. 2, 162–63: 5, 6, 2, 4'
-        - 'via w.ambrose-nixon II, 163 n.19: 6, 4'
         - 'w.black-richard-m-nixon 534: 2, 3, 4'
     tags: [name:nixon-richard-m, name:agnew-spiro-t, name:j-walter-jones, name:mitchell-john-n, a:place:maryland]
   - id: cal.1968-07.elections-1968-nixon-4
@@ -9185,20 +9313,19 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 322; [[w.ambrose-nixon]], vol. 2, 166. Check: the days. See [[cal.1968-07-16.elections-1968-2]]; [[cal.1968-08-01.elections-1968-nixon]]. Names: Nixon, Thurmond Clarke.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 322; [[w.ambrose-nixon]], vol. 2, 166. Check: the days. See [[cal.1968-07-16.elections-1968-2]]; [[cal.1968-08-01.elections-1968-nixon]]. Names: Nixon, Thurmond Clarke, Haldeman.'
     src:
       c: '80466340'
       rows:
         - 'w.witcover-resurrection-of-richard-nixon 322: 1'
         - 'w.ambrose-nixon vol. 2, 166: 3, 4'
-        - 'via w.ambrose-nixon II, 166 n.24: 4'
-    tags: [name:nixon-richard-m, name:thurmond-clarke, a:place:los-angeles, a:place:newport-beach, a:place:paris, a:place:hanoi]
+    tags: [name:nixon-richard-m, name:thurmond-clarke, a:place:los-angeles, a:place:newport-beach, a:place:paris, a:place:hanoi, name:haldeman-h-r]
   - id: cal.1968-07.elections-1968-nixon-5
     when: July
     date: 1968-07
     thread: elections-1968-nixon
     c: 'Nixon writes some 300 Republican leaders for "advice" on a running mate: who would give geographic and philosophic balance; who would campaign best in person and on television; who is best qualified to be President.'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 322. Check: the day. Names: Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 322; [[w.ambrose-nixon]], vol. 2, 158. Check: the day. Names: Nixon.'
     gloss:
       title: Commentary
       text:
@@ -9310,7 +9437,7 @@ entries:
       title: Commentary
       text:
         - 'Buchanan (2014): Nixon often seemed to conclude that the best way to win was as the man in the middle, running out the clock, and seemed of two minds; *Courage and Hesitation*, Drury''s title of 1972, fits the candidate of 1968 ([[w.buchanan-greatest-comeback]], 281–282).'
-    tags: [name:nixon-richard-m, name:jeffrey-bell, name:whalen-richard-j, name:ellsworth-robert, name:haldeman-h-r, name:dick-moore, name:price-raymond-k-jr, name:garment-leonard, name:buchanan-patrick-j, name:allen-richard-v, name:anderson-martin, name:ken-khachigian, name:huston-tom-charles, name:safire-william, ok:fields-place, a:place:columbia]
+    tags: [name:nixon-richard-m, name:jeffrey-bell, name:whalen-richard-j, name:ellsworth-robert, name:haldeman-h-r, name:dick-moore, name:price-raymond-k-jr, name:garment-leonard, name:buchanan-patrick-j, name:allen-richard-v, name:anderson-martin, name:ken-khachigian, name:huston-tom-charles, name:safire-william, ok:fields-place]
   - id: cal.1968-07.elections-1968-nixon-10
     when: July
     date: 1968-07
@@ -9385,11 +9512,11 @@ entries:
         - 'via w.carter-politics-of-rage-1995 342 n.66c: 3'
     tags: [name:wallace-george-c, name:seymore-trammell, name:cecil-jackson, a:place:montgomery]
   - id: cal.1968-07.elections-1968-nixon-25
-    when: July
-    date: 1968-07
+    when: July 3
+    date: '1968-07-03'
     thread: elections-1968-nixon
     c: 'Nixon, as Haldeman notes his private thoughts at a meeting: "RN has emotional access to lower middle class white—not fair [to call them] racist—but concerned re crime & violence, law & order"; the Irish, Italian, Polish and Mexican Catholics, "afraid of Negroes," to be targeted after the convention: "Must dry up Wallace vote."'
-    n: '[[w.farrell-richard-nixon]], 330. To check: Haldeman notes, July 3, 1968, White House Special Files, Returned, Nixon Library (cited by [[w.farrell-richard-nixon]], 635 n.). Check: the day of the meeting. Names: Nixon, Haldeman.'
+    n: '[[w.farrell-richard-nixon]], 330. To check: Haldeman notes, July 3, 1968, White House Special Files, Returned, Nixon Library (cited by [[w.farrell-richard-nixon]], 635 n.). Names: Nixon, Haldeman.'
     src:
       c: 848c059e
       rows:
@@ -9397,16 +9524,17 @@ entries:
         - 'via x.1968-07-03.haldeman-notes-july-3-1968: A, B'
     tags: [name:nixon-richard-m, name:haldeman-h-r, a:polity:it, a:polity:pl]
   - id: cal.1968-07.elections-1968-wallace-3
-    when: July
-    date: 1968-07
+    when: By July 25
+    date: '1968-07-25'
     thread: elections-1968-wallace
     c: The July polls give Wallace 20 percent of the vote whoever the major parties nominate; Nixon trails Humphrey, 35 percent to 40, and McCarthy by four points.
-    n: '[[w.ambrose-nixon]], vol. 2, 164. To check: *New York Times*, July 21 and 25, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 671 nn.22–23). Names: Wallace, Nixon, Humphrey, McCarthy. Check: the polls and their days.'
+    n: '[[w.ambrose-nixon]], vol. 2, 164. Check: which polls; Gallup of June 26–July 1 has Humphrey 40 and Nixon 35, but McCarthy 39 to Nixon''s 36 ([[cal.1968-07-11.opinion]], [[cal.1968-07-12.opinion]]). To check: *New York Times*, July 21 and 25, 1968 (cited by [[w.ambrose-nixon]], vol. 2, 671 nn.22–23). Names: Wallace, Nixon, Humphrey, McCarthy. Check: the polls and their days.'
     src:
       c: d8a412ac
       rows:
         - 'w.ambrose-nixon vol. 2, 164: all'
-        - 'via w.ambrose-nixon II, 164 n.23: all'
+        - 'via x.1968-07-21.nyt-nixon-ambrose-1968-07-21: A'
+        - 'via x.1968-07-25.nyt-nixon-ambrose-1968-07-25: B'
     tags: [name:wallace-george-c, name:nixon-richard-m, name:humphrey-hubert-h, name:mccarthy-eugene-j]
   - id: cal.1968-07.elections-1968-wallace-2
     when: July, mid
@@ -9443,6 +9571,7 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 302: 1'
         - 'w.ambrose-nixon vol. 2, 167: 1, 2'
+        - 'via x.1968-08-04.nyt-nixon-ambrose-1968-08-04: 2'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, ok:fields-place, a:place:miami-beach]
   - id: cal.1968-07.maryland
     when: July, early
@@ -9495,15 +9624,14 @@ entries:
     cut_from:
       '4': '2'
       '5': '2'
-    n: '[[w.witcover-white-knight]], 219; [[w.ambrose-nixon]], vol. 2, 162, 163. Names: Nixon.'
+    n: '[[w.witcover-white-knight]], 219; [[w.ambrose-nixon]], vol. 2, 162, 163. To check: [[w.witcover-resurrection-of-richard-nixon]], 351 (cited by [[w.ambrose-nixon]], II, 163 n.20). Names: Nixon, Haldeman.'
     src:
       c: 30bd76d8
       rows:
         - 'w.witcover-white-knight 219: 1'
         - 'w.ambrose-nixon vol. 2, 162, 163: 1, 4, 5, 3'
         - 'via w.ambrose-nixon II, 163 n.19: 4'
-        - 'via w.ambrose-nixon II, 164 n.22: 5'
-    tags: [name:nixon-richard-m]
+    tags: [name:nixon-richard-m, name:haldeman-h-r]
   - id: cal.1968-07.elections-1968-nixon-20
     when: July
     date: 1968-07

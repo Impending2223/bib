@@ -3,6 +3,10 @@
 Each problem is (level, where, rule, message), where `where` is an entry id or a
 file. A warning that is deliberate can be silenced on its entry with the tag
 `ok:<rule>`, e.g. `tags: [ok:thread-first]`.
+
+What a pass of `./bib tidy` mends is no warning here (proposal G, which the owner adopted on Dec. 31, 2026): the stored
+citation forms, en dashes in ranges, and the title case of entries and cards. `./bib prcheck` runs tidy first and fails
+where it still finds work.
 """
 import functools
 import glob
@@ -84,25 +88,6 @@ def section_fix(lst, d):
     return ": no section holds that date"
 
 
-def title_case_left(d, path=""):
-    """[(field, word)]: each short word (title_case.SHORT) left capitalized inside a title, in any text field of an
-    entry or a card (never an id, an address, a tag, the claim map or a conflict's record) [title-case]."""
-    from .markup import title_case_module
-    tc = title_case_module()
-    out = []
-    if isinstance(d, dict):
-        for k, v in d.items():
-            if k in tc.SKIP_KEYS or k in ("src", "conflict"):
-                continue
-            out += title_case_left(v, f"{path}.{k}" if path else str(k))
-    elif isinstance(d, list):
-        for v in d:
-            out += title_case_left(v, path)
-    elif isinstance(d, str):
-        out += [(path, w) for _, w in tc.places(d)]
-    return out
-
-
 # "The risks are told apart.": words on where our own entries tell a thing (the owner, Dec. 29, 2026; told_apart.py)
 POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )?parts?)\b|"
                      r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])|"
@@ -110,18 +95,21 @@ POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )
                      r"(?:^|(?<=[.;!?”\"}]) )(?:(?:The|Its|His|Her|Their|Other)\b(?![^.;:]*\b(?:far|poles|yards|miles|fall\w*|fell|"
                      r"gr[eo]w\w*|drift\w*|c[ao]m\w+|sta(?:y|nd)\w*|keeps?|kept|pull\w*|t[eo]r[en]\w*)\b)[^.;:]{2,90}?,? apart\.|Parts: |"
                      r"Those present\.|[^.;:]{2,100}(?:, in a part|set out in the parts|\b(?:is|are) in (?:a|the|its|their) "
-                     r"(?:own )?(?:parts?|entry|entries))[.;])")
+                     r"(?:own )?(?:parts?|entry|entries))[.;])|"
+                     # "Told apart: cotton; wheat.", "In parts: the terms.", "(in part: the reply)", "The parts give the rest."
+                     # (the owner, Dec. 31, 2026); "says, in part: ..." before words quoted is no pointer
+                     r"\b[Tt]old apart\b|\b[Tt]old (?:separately|in (?:a |the )?parts?):|\b[Ii]n parts: |(?:(?<=[.!?”\"}]) |^)In part: |"
+                     r"\(in part: |\b[Tt]he parts give\b")
 
 
 def text_findings(lst, e):
-    """What entry_problems reads in the entry alone, its words and tags, the dear part (sheets.py keeps it): (the short
-    words left capitalized in its titles, its place tags that name nothing; for a dated entry, those nothing in it
-    supports, docnumber's finding, and the fields not in citeform's stored forms). None where there is nothing, as
-    mostly."""
-    from . import citeform, docnumber, placepages
+    """What entry_problems reads in the entry alone, its words and tags, the dear part (sheets.py keeps it): (its
+    place tags that name nothing; for a dated entry, those nothing in it supports, and docnumber's finding). None where
+    there is nothing, as mostly."""
+    from . import docnumber, placepages
     dated = lst.kind == "calendar" and not e.get("id", "?").startswith(f"{lst.key}.thread.")
-    got = (title_case_left(e), placepages.tag_errors(e), placepages.tag_findings(lst, e) if dated else [],
-           docnumber.finding(e) if dated else None, [f for f, _ in citeform.problems(e)] if dated else [])
+    got = (placepages.tag_errors(e), placepages.tag_findings(lst, e) if dated else [],
+           docnumber.finding(e) if dated else None)
     return got if any(got) else None
 
 
@@ -132,8 +120,7 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     idx = series.index() if idx is None else idx
     threads = lst.threads() if threads is None else threads
     eid = e.get("id", "?")
-    titled, tag_errs, tag_finds, number, unformed = (text_findings(lst, e) if text is False else text) or \
-        ([], [], [], None, [])
+    tag_errs, tag_finds, number = (text_findings(lst, e) if text is False else text) or ([], [], None)
     out = []
     if e.get("conflict"):
         out.append((ERROR, "unresolved merge conflict (./bib conflicts)", "general"))
@@ -147,9 +134,6 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
                 out.append((ERROR, f"[[{r}]] points to no entry{ref_fix(r, idx)}", "general"))
         if t and t.count("*") % 2:
             out.append((WARN, "odd number of '*': an italic span is not closed", "italics"))
-    for f, word in titled:                        # Bluebook 8(a): "from" in lower case inside a title
-        out.append((WARN, f"{f}: {word!r} inside a title, in lower case by the Bluebook's rule 8(a) "
-                          "(python3 -I tools/cites/title_case.py --write)", "title-case"))
     is_thread =lst.kind == "calendar" and eid.startswith(f"{lst.key}.thread.")
     if not is_thread and not e.get("c") and not (e.get("s") and (e.get("r") or e.get("n"))):
         out.append((ERROR, "needs a 'c' line (or, for a person, 's' with 'r' or 'n')", "general"))
@@ -169,13 +153,13 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     from . import docnumber                        # C9: a document's form and number go in the cite (docnumber.py)
     if number:
         out.append((WARN, number, docnumber.RULE))
-    if unformed:                                   # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
-        out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f in unformed)
-                          + " not in the stored forms (page ranges, day spans, bill numbers, title case): "
-                          "python3 -I tools/calforms.py", "cite-form"))
+    from . import documents                        # what the template needs of a cited document (documents.py, STYLE 1)
+    for key, what in documents.lacking(series, e):
+        out.append((WARN, f"{key}: its row lacks {' and '.join(what)} (notes/guide/documents.md; put right in "
+                          "sources/printed-docs/rows-fixed.tsv)", "doc-row"))
     if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
-        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already "
-                          "(python3 -I tools/told_apart.py --write)", "told-apart"))
+        out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already; name "
+                          "the matters in a plain sentence (where a source sets two things apart: \"distinguished\")", "told-apart"))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))
@@ -452,9 +436,8 @@ def steps(series, only=None):
         ("subentry", "days", errors("subentry", lambda: M("subentries").problems(s))),
         # perhaps: two entries that may tell one unit (tools/bib/perhaps.py, STYLE 3)
         ("perhaps", "days", errors("perhaps", lambda: M("perhaps").problems(s))),
-        # the works catalogue (works/*.yaml); a card's title, as an entry's (title_case_left)
+        # the works catalogue (works/*.yaml)
         ("works", "works", either("works", lambda: M("works").problems(s))),
-        ("card-titles", "works", card_titles),
         # economic indicators (indicators/*.yaml)
         ("indicators", "indicators", errors("indicators", lambda: M("indicators").problems(), "indicators/{}.yaml")),
         # the war's rows (indicators/war-*.yaml) and the dead by home State (sources/war-dead-states.yaml)
@@ -465,6 +448,8 @@ def steps(series, only=None):
         ("war-table", "indicators", either("war-table", lambda: M("wartable").problems(s))),
         # the world's oil a year and the posted prices (sources/oil-world.yaml; tools/bib/oilworld.py)
         ("oilworld", "indicators", errors("oilworld", lambda: M("oilworld").problems(s))),
+        # a source's own table, at the entry tagged for it (sources/tables/; tools/bib/plaintable.py)
+        ("plaintable", "tables", errors("plaintable", lambda: M("plaintable").problems(s))),
         # a Congress's maps and rosters, printed at the entry tagged congress:<NN> (congress.py): one entry a Congress
         # (Dec. 24, 2026: 32 entries of January 1961 so tagged made a page of 62 MB)
         ("congress-tag", "tables", errors("congress-tag", lambda: [
@@ -548,6 +533,7 @@ def steps(series, only=None):
                                             M("notesub").problems(s, [r for p in w.wides for r in p["notes"]])]),
         # a calendar line's cuts: the stored numbers of its parts (tools/bib/cuts.py, STYLE 1-3)
         ("cuts", "days", cuts_step),
+        ("us-laws", "days", us_laws),
         # each claim's visibility: whose record, who knew, from when (sources/provenance.yaml, sources/polities.yaml;
         # tools/bib/vis.py): warnings only, never an error, so the site still deploys (the spec, §9.1)
         ("vis", LAST, visibility),
@@ -593,12 +579,11 @@ def steps(series, only=None):
         ("straight-quotes", "texts", warns("straight-quotes", lambda: [
             (path, f"{n} curly quotation mark{'s' if n > 1 else ''}; write ' and \" (the build curls them)")
             for path, n in curly_files()])),
-        # ranges with an en dash, not a hyphen (the owner, Nov. 5, 2026; tools/works/endash.py fixes them)
-        ("en-dash", "dashes", en_dashes),
         # the Chinese periodicals' items in the long form of L7 (tools/bib/zhcite.py, STYLE 4; tools/works/zh_cites.py)
         ("zh-cite", "zh", lambda w: [
             (ERROR if level == "error" else WARN, where, "zh-cite", msg + (
                 " (notes/cjk/zh-cites-for-reader.tsv)" if level == "warn"
+                else "" if "by hand" in msg
                 else " (python3 tools/works/zh_cites.py --write)"))
             for level, where, msg in M("zhcite").problems(s)]),
         ("zh-authors", "zh", lambda w: [
@@ -747,13 +732,6 @@ def cited_step(w):
     return out
 
 
-def card_titles(w):
-    cat = w.series.works
-    return [(WARN, cid, "title-case", f"works/{cat.file_of.get(cid)}: {f}: {word!r} inside a title, in lower case by "
-             "the Bluebook's rule 8(a) (python3 -I tools/cites/title_case.py --write)")
-            for cid, card in cat.cards.items() for f, word in title_case_left(card)]
-
-
 def untagged(w):
     from . import nametags
     return [(WARN, where, nametags.RULE, msg) for where, msg in
@@ -791,6 +769,27 @@ def cuts_step(w):
     return out
 
 
+def us_laws(w):
+    """An entry's `us_laws` (publaw.py, STYLE 7): each a law the register has, by words the line holds."""
+    from . import claims, publaw
+    out = []
+    for _, e in claims.calendar(w.series):
+        rows = e.get("us_laws")
+        if rows is None:
+            continue
+        if not isinstance(rows, dict):
+            out.append((ERROR, e["id"], "us-laws", "us_laws: {number: the line's words for it}, written by tools/statutes/cite_laws.py"))
+            continue
+        for pl, said in rows.items():
+            if str(pl) not in publaw.data()["laws"]:
+                out.append((ERROR, e["id"], "us-laws", f"us_laws: {pl} is no law of sources/public-laws.json"))
+            elif not publaw.stands(said, e["c"]):
+                out.append((ERROR, e["id"], "us-laws", f'us_laws: "{said}" is not in the line, so the footnote would cite Pub. L. {pl} by '
+                            f"words the reader cannot see: give {pl} the line's words for the law now, or take its row out "
+                            "if the line no longer names it"))
+    return out
+
+
 def unlinked(w):
     from . import executive, executive_sources
     un = executive_sources.unlinked(executive.load())
@@ -809,17 +808,6 @@ def thread_order(w):
         if keys != sorted(keys):
             bad = next(n for n, k, x in zip(names, keys, sorted(keys)) if k != x)
             out.append((WARN, f"lists/{lst.key}/th.yaml", "thread-order", f"threads out of alphabetical order at {bad!r}"))
-    return out
-
-
-def en_dashes(w):
-    ed, out = tool("works", "endash.py"), []
-    for lst in w.series.lists.values():
-        for sec in lst.walk():
-            k = sum(ed.fix_text(str(e.get(f) or ""))[1] for e in sec.entries for f in ("c", "n", "r"))
-            if k:
-                out.append((WARN, f"lists/{lst.key}/{sec.file}", "en-dash", f"{k} range{'s' if k > 1 else ''} with a "
-                            "hyphen; an en dash (python3 -I tools/works/endash.py FILE)"))
     return out
 
 

@@ -7,10 +7,12 @@ entries:
     when: Aug. 1
     date: '1962-08-01'
     thread: foreign-aid
-    c: 'Foreign Assistance Act of 1962 signed, [76 Stat. 255](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg255.pdf).{1} Hickenlooper amendment: no aid to a country that expropriates without compensation.{2} By AID in 1966, the Alliance for Progress is authorized for four years.{3}'
-    n: '[FRUS 1964–68, XXXI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v31/d121) (n.3). Memorandum from Rostow to Johnson, June 1, 1966, [FRUS 1964–68, IX, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v09/d50) (AID''s paper). [FRUS 1964–68, XXXI, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v31/d470) (n.3: the Hickenlooper amendment, sponsored by Hickenlooper and Adair: suspend aid to a country expropriating U.S. property without proper compensation; first approved August 1962, revised December 1963). See [[cal.1961-03-22.foreign-aid]]. Names: Hickenlooper.'
+    c: 'Foreign Assistance Act of 1962 signed.{1} Hickenlooper amendment: no aid to a country that expropriates without compensation.{2} By AID in 1966, the Alliance for Progress is authorized for four years.{3}'
+    us_laws:
+      87-565: Foreign Assistance Act of 1962
+    n: '[FRUS 1964–68, XXXI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v31/d121) (n.3). [FRUS 1964–68, IX, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v09/d50) (AID''s paper). [FRUS 1964–68, XXXI, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v31/d470) (n.3: the Hickenlooper amendment, sponsored by Hickenlooper and Adair: suspend aid to a country expropriating U.S. property without proper compensation; first approved August 1962, revised December 1963). See [[cal.1961-03-22.foreign-aid]]. Names: Hickenlooper.'
     src:
-      c: 768a9e8a
+      c: 4ac854e1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d470: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg255.pdf: 1'
@@ -181,14 +183,14 @@ entries:
     src:
       c: b6744d4f
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: ?'
-        - 'w.macfarquhar-origins-of-the-cultural III, 262: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 262 n.8a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 262 n.8b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 262 n.9a: ?'
-        - 'w.dikotter-cultural-revolution 17 n.11: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 283: ?'
         - 'w.luthi-sino-soviet-split 212: 3'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: date'
+        - 'w.macfarquhar-origins-of-the-cultural III, 262: 1, 2, 3'
+        - 'w.dikotter-cultural-revolution 17 n.11: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 283: 1, 2'
     tags: [polity:prc, name:liu-shaoqi, a:place:yanan, ok:fields-place]
     variants:
       - unit: '1'
@@ -498,6 +500,77 @@ entries:
     c: The House passes the Philippine war damage bill, 194 to 35.
     n: '[FRUS 1961–63, XXIII, doc. 375](https://history.state.gov/historicaldocuments/frus1961-63v23/d375).'
     tags: [a:polity:ph]
+  - id: cal.1962-08-01.testing-3
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: testing
+    c: Meeting with Kennedy, Dean warns that an atmospheric ban would bring enormous pressure for a moratorium underground; Kennedy sees no pressure that would oblige him to accept one uninspected.
+    n: '[[w.freedman-kennedys-wars]], 271. To check: Meeting, Aug. 1, 1962, Kastner transcript (cited by [[w.freedman-kennedys-wars]], 271 n.2). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Dean, Kennedy.'
+    tags: [name:dean-arthur-h, name:kennedy-john-f]
+  - id: cal.1962-08-01.testing
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: testing
+    c: 'Kennedy meets a small group on a test ban. McCone records: McCloy and Lovett urge no detailed negotiation until the Soviets leave zero on-site inspections and a climate permits it; McCone strongly agrees; agreed.'
+    n: '[FRUS 1961–63, V, doc. 216](https://history.state.gov/historicaldocuments/frus1961-63v05/d216) (editorial note, quoting McCone''s memorandum). Made public: FRUS 1961–63, V (1998). To check: the memorandum, FRUS 1961–63, VII, 531–33 (cited by FRUS 1961–63, V, doc. 216). Names: Kennedy, McCone, McCloy, Lovett. Check: the place.'
+    tags: [name:kennedy-john-f, name:mccone-john-a, name:mccloy-john-j, name:lovett-robert-a, a:polity:ussr]
+  - id: cal.1962-08-01.testing-2
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: testing
+    follows:
+      - cal.1962-08-01.testing
+    c: 'A larger advisory meeting the same day ratifies the decision, but Arthur Dean and Rusk differ: Rusk for accepting an atmospheric ban at once, Dean holding it a fallback until a comprehensive ban is exhausted.'
+    n: '[FRUS 1961–63, V, doc. 216](https://history.state.gov/historicaldocuments/frus1961-63v05/d216) (editorial note, quoting McCone''s memorandum). Made public: FRUS 1961–63, V (1998). To check: the memorandum, FRUS 1961–63, VII, 531–33 (cited by FRUS 1961–63, V, doc. 216). Names: Dean, Rusk. Check: the place.'
+    tags: [name:dean-arthur-h, name:rusk-dean]
+  - id: cal.1962-08-01.defense-abm
+    when: Aug. 1
+    date: '1962-08-01'
+    time: 1962-08-01T19:30Z
+    place: washington
+    thread: defense-abm
+    c: The meeting Johnson proposed on the report's disputed ABM paragraphs, 3:30, in his office, also to approve a final draft for the Principals.
+    n: '[FRUS 1961–63, VIII, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v08/d100) (Department of State, S/S-NSC Files, Lot 70 D 265; Top Secret; the memorandum''s proposal, and n.4). Made public: FRUS 1961–63, VIII (1996). Names: Johnson. Check: whether it met; no record found.'
+    tags: [name:johnson-u-alexis]
+    time_zone: America/New_York
+  - id: cal.1962-08-01.defense-abm-2
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: defense-abm
+    also: [defense-soviet-forces]
+    c: 'Smith to Taylor: Nitze''s argument rests mainly on an assumption that Nike Zeus has not solved the technical problems of missile defense; he should detail it, so the committee can weigh them against the political gain of early deployment.'
+    n: '[FRUS 1961–63, VIII, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v08/d100) (Department of State, S/S-NSC Files, Lot 70 D 265; Top Secret; n.4: attachment to an Aug. 1 memorandum to Taylor). Made public: FRUS 1961–63, VIII (1996). To check: Smith''s attachment to an Aug. 1, 1962, memorandum to Taylor, National Defense University, Taylor Papers (cited by FRUS 1961–63, VIII, doc. 100 n.4). Names: Smith, Taylor, Nitze. Check: which Smith: the file is Taylor''s "WYS" chronological file, W.Y. Smith''s, though the volume''s list of persons gives Bromley Smith.'
+    tags: [name:smith-william-y, name:taylor-maxwell, name:nitze-paul]
+  - id: cal.1962-08-01.vietnam-2
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: vietnam
+    also: [laos]
+    follows:
+      - cal.1962-07-30.vietnam
+    c: 'Harriman to Rice: the Bowles trip has no value without a wholly new approach; make no commitment without clearing it with him, and tell Bowles''s staff a special trip now would be counterproductive.'
+    n: 'Memorandum from Harriman to Rusk (July 30, 1962), [FRUS 1961–63, II, doc. 253](https://history.state.gov/historicaldocuments/frus1961-63v02/d253) (n.3). Made public: FRUS 1961–63, II (1990). See [[cal.1962-07-12.vietnam]]. Names: Harriman, Rice, Bowles.'
+    tags: [name:harriman-w-averell, name:rice-edward-e, name:bowles-chester]
+  - id: cal.1962-08-01.cuba
+    when: Aug. 1
+    date: '1962-08-01'
+    place: washington
+    thread: cuba
+    also: [soviet-union, intelligence]
+    c: 'NIE 85-2-62: "on balance, Castro is in a stronger position now than appeared likely a few months ago." Cuba could easily repel another landing, with 45 Soviet MiG jets and 60 bloc-trained pilots; an anti-Castro military revolt is out of the question.{1} The USSR is ever more committed to Castro''s regime but has avoided a formal pledge to defend it; Cuban forces are essentially defensive; unlikely that the bloc will give Cuba means for major operations abroad or station its own combat units there within the estimate''s period.{2}'
+    n: 'Editorial note on National Intelligence Estimate 85-2-62, [FRUS 1961–63, V, doc. 218](https://history.state.gov/historicaldocuments/frus1961-63v05/d218). [[w.schoultz-that-infernal-little-cuban]], 183. Made public: FRUS 1961–63, V (1998); FRUS 1961–63, X–XII microfiche supplement (1998). To check: NIE 85-2-62, "The Situation and Prospects in Cuba," Aug. 1, 1962, FRUS 1961–63, X–XII, microfiche supplement, doc. 288 (cited by [[w.schoultz-that-infernal-little-cuban]], 183 n.41); Conclusions of NIE 85-2-62, FRUS 1961–63, X, 893–94 (cited by FRUS 1961–63, V, doc. 218). Names: Castro.'
+    src:
+      c: a92adb3b
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 183: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d218: 2'
+    tags: [name:castro-fidel, a:polity:cu, a:polity:ussr]
+    aliases: [cal.1962-08-01.cuba-2]
   - id: cal.1962-08-02.governors-tn
     when: Aug. 2
     date: '1962-08-02'
@@ -609,7 +682,7 @@ entries:
     src:
       c: c9d47743
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 574: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 574: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 574, 1105 n.2: 2'
     tags: [name:mikoyan-anastas, polity:ussr, name:ishkov, a:place:arkhangelsk, a:place:black-sea, a:place:riga, a:place:astrakhan]
   - id: cal.1962-08-02.antisubversion
@@ -649,7 +722,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 331–32 n.2: 4'
         - 'w.nongye-jitihua-zhongyao-wenjian 599: 1'
         - 'w.qian-xiangli-lishi-de-bianju 272: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 182–84: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 182–84: 1, 2, 3, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:qian-rangneng, a:place:beidaihe]
   - id: cal.1962-08-02.china-leadership-3
     when: Aug. 2
@@ -682,7 +755,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 335–36: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 335 n.1: all'
         - 'w.qian-xiangli-lishi-de-bianju 272: ?'
-        - 'w.luthi-sino-soviet-split 220: ?'
+        - 'w.luthi-sino-soviet-split 220: all'
     tags: [polity:prc, name:mao-zedong, name:tito-josip-broz, vis:only:prc, a:polity:yu]
   - id: cal.1962-08-02.china-leadership-5
     when: Aug. 2
@@ -1084,6 +1157,24 @@ entries:
     c: The SPD press service reports that Yugoslavia has in mind a minimum settlement of about 400 million marks, the sum paid to France, though it puts its real losses higher.
     n: '[[w.akten-zur-auswartigen-politik]], no. 366, 1568 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
     tags: [a:polity:yu, a:polity:fr]
+  - id: cal.1962-08-02.congo-2
+    when: Aug. 2
+    date: '1962-08-02'
+    place: leopoldville
+    thread: congo
+    follows:
+      - cal.1962-07-30.congo-2
+    c: 'Léopoldville: Godley delivers Kennedy''s letter to Adoula.'
+    n: '[FRUS 1961–63, XX, doc. 264](https://history.state.gov/historicaldocuments/frus1961-63v20/d264) (Kennedy Library, NSF, Congo, in State''s translation) (n.2). Made public: FRUS 1961–63, XX (1994). To check: telegram 288 from Léopoldville, Aug. 2, 1962, Central Files, 770G.00/8–262 (cited by FRUS 1961–63, XX, doc. 264 n.2). Names: Godley, Kennedy, Adoula.'
+    tags: [name:godley-g-mcmurtrie-ii, name:kennedy-john-f, name:adoula-cyrille, a:place:leopoldville]
+  - id: cal.1962-08-02.congo-3
+    when: Aug. 2
+    date: '1962-08-02'
+    place: washington
+    thread: congo
+    c: Brubeck sends McGeorge Bundy a "Progress Report on the Congo" covering developments since July 25, with a detailed report for the President promised next day.
+    n: '[FRUS 1961–63, XX, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v20/d267) (n.1: the memorandum, to which the July 25 record is attached). Made public: FRUS 1961–63, XX (1994). To check: Brubeck to Bundy, Aug. 2, 1962, JFKL, National Security Files, Brubeck Files, Congo, August 1962 (cited by FRUS 1961–63, XX, doc. 267 n.1). Names: Brubeck, Bundy.'
+    tags: [name:brubeck-william-h, name:bundy-mcgeorge, a:polity:zr]
   - id: cal.1962-08-03.legislatures-ok
     when: Aug. 3
     date: '1962-08-03'
@@ -1336,6 +1427,34 @@ entries:
     c: A second letter passes between Macmillan and Adenauer on Britain's entry to the Common Market.
     n: '[[w.ddf-1962]], II, no. 59, 153 n.2. Made public: the London press, by Aug. 28. See [[cal.1962-07-25.european-community-6]]. Names: Macmillan, Adenauer. Check: which of the two wrote it.'
     tags: [name:macmillan-harold, name:adenauer-konrad, a:polity:uk]
+  - id: cal.1962-08-03.europe-and-the-alliance-3
+    when: Aug. 3
+    date: '1962-08-03'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense, berlin-and-vienna]
+    c: 'Kennedy, told that a West German forward strategy would press France for more forces: "We''re not going to be up for six divisions while the Germans don''t do what they should do, and the French do nothing."'
+    n: '[[w.freedman-kennedys-wars]], 280. To check: Berlin meeting, Aug. 3, 1962, Kastner transcript (cited by [[w.freedman-kennedys-wars]], 280 n.11). Made public: [[w.freedman-kennedys-wars]] (2000). Names: Kennedy.'
+    tags: [name:kennedy-john-f, a:polity:fr, a:polity:de]
+  - id: cal.1962-08-03.testing
+    when: Aug. 3
+    date: '1962-08-03'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'State instructs the Geneva delegation: declare willingness to discuss a comprehensive ban with internationally supervised national control posts, some on Soviet soil, and possibly fewer on-site inspections, but no details of supervision until the Soviets accept inspection in principle; should they refuse, discuss an atmospheric, outer-space and underwater ban, perhaps in late August.'
+    n: '[FRUS 1961–63, V, doc. 216](https://history.state.gov/historicaldocuments/frus1961-63v05/d216) (editorial note: telegram Todis 469, Aug. 3). Made public: FRUS 1961–63, V (1998). To check: telegram Todis 469, FRUS 1961–63, VII, 534–35 (cited by FRUS 1961–63, V, doc. 216). Check: the place.'
+    tags: [a:place:geneva, a:polity:ussr]
+  - id: cal.1962-08-03.finland
+    when: Aug. 3
+    date: '1962-08-03'
+    place: helsinki
+    thread: finland
+    follows:
+      - cal.1962-07-30.finland-2
+    c: Jakobson summons Gufler to the Foreign Office and repeats what he told O'Neill.
+    n: 'Telegram from the Embassy in Finland to the Department of State (July 30, 1962), [FRUS 1961–63, XVI, doc. 229](https://history.state.gov/historicaldocuments/frus1961-63v16/d229) (n.2). Made public: FRUS 1961–63, XVI (1994). To check: telegram 53 from Helsinki, Aug. 3, 1962, Central Files 760E.5612/8-362 (cited by FRUS 1961–63, XVI, doc. 229 n.2). Names: Jakobson, Gufler, O''Neill.'
+    tags: [name:max-jakobson, name:gufler-bernard, name:con-oneill]
   - id: cal.1962-08-04.georgia-albany
     when: Aug. 4
     date: '1962-08-04'
@@ -1653,6 +1772,33 @@ entries:
     c: At Bonn Henckel of the Economics Ministry and Lall, India's representative to the EEC, initial an agreement on German capital aid for the second year of India''s third five-year plan, DM 470 million in all, to be signed shortly at New Delhi.
     n: '[[w.akten-zur-auswartigen-politik]], no. 444, 1898 and n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Henckel, Lall.'
     tags: [name:hans-henckel, name:lall-k-b, polity:de, polity:in, a:place:bonn, a:polity:in, a:place:new-delhi]
+  - id: cal.1962-08-04.india-2
+    when: Aug. 4
+    date: '1962-08-04'
+    thread: india
+    also: [britain]
+    c: 'Macmillan to Kennedy: Britain too concludes that India has decided on the MiG and that the Lightnings are not worth pursuing.'
+    n: '[FRUS 1961–63, XIX, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v19/d160) (Department of State, Central Files, 791.5622/7-2562; Secret; n.4). Made public: FRUS 1961–63, XIX (1996). To check: Telegram 735 to London, Aug. 6, 1962, Department of State, Central Files, 791.5622/8-662 (cited by FRUS 1961–63, XIX, doc. 160 n.4). Names: Macmillan, Kennedy.'
+    tags: [name:macmillan-harold, name:kennedy-john-f, a:polity:uk, a:polity:in]
+  - id: cal.1962-08-04.middle-east-johnson-plan
+    when: Aug. 4
+    date: '1962-08-04'
+    place: washington
+    thread: middle-east-johnson-plan
+    c: Talbot and Cleveland send Rusk a suggested memorandum for the President setting out the Johnson Plan; State gives its comments on Johnson's compensation memorandum.
+    n: '[FRUS 1961–63, XVIII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v18/d9) (Department of State, Central Files, 886B.411/8-662; Confidential; nn.4, 6). Made public: FRUS 1961–63, XVIII (1995). To check: Talbot-Cleveland memorandum of Aug. 4, 1962, Department of State, Central Files, 886.411/8-462 (cited by FRUS 1961–63, XVIII, doc. 9 n.4). Names: Talbot, Cleveland, Rusk, Johnson.'
+    tags: [name:talbot-phillips, name:cleveland-j-harlan, name:rusk-dean, name:johnson-joseph-e]
+  - id: cal.1962-08-04.vietnam-montagnards
+    when: Aug. 4
+    date: '1962-08-04'
+    place: washington
+    thread: vietnam-montagnards
+    also: [vietnam]
+    follows:
+      - cal.1962-07-30.vietnam-montagnards
+    c: McNamara, on Krulak's memorandum, asks William Bundy to talk with Krulak and see what can be done to make better use of the Montagnards.
+    n: 'Memorandum from Krulak to McNamara (July 30, 1962), [FRUS 1961–63, II, doc. 252](https://history.state.gov/historicaldocuments/frus1961-63v02/d252) (n.1). Made public: FRUS 1961–63, II (1990). Names: McNamara, William Bundy, Krulak. Check: the place, taken from the government.'
+    tags: [name:mcnamara-robert-s, name:bundy-william, name:krulak-victor-h]
   - id: cal.1962-08-05.china-leadership
     when: Aug. 5
     date: '1962-08-05'
@@ -1660,16 +1806,15 @@ entries:
     thread: china-tenth-plenum
     also: [china-mao]
     c: 'Beidaihe.{1} Mao on the conference''s "core group": approves Deng Xiaoping''s list of 22: Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Deng, Peng Zhen, Li Fuchun, Li Xiannian, Tan Zhenlin, Chen Yi, Chen Boda, Luo Ruiqing, Xie Fuzhi, Gu Mu, Lu Dingyi, Yang Shangkun, Ke Qingshi, Li Jingquan, Tao Zhu, Song Renqiong, Li Xuefeng, Liu Lantao.{2} "Do as proposed." At noon he had told Deng Zihui, Chen Boda, Ke Qingshi, Tao Zhu and others: he had been round the country and every province said last year better than the year before;{3} it is not all dark nor all light as in 1958;{4} "I am a centrist";{5} a few percent to a dozen percent of go-it-alone may be allowed, the already-divided not to be forced back.{6} At the talk are Ke Qingshi, Li Baohua, Tao Zhu, Wang Renzhong, Deng Zihui, Chen Boda, Chen Zhengren, Liao Luyan and Wang Guanlan. Mao: the Southwest said the afternoon before that within half a year of household contracting classes divide sharply.{7} On Peng Dehuai, below.{10}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 5, 1962. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 559 (July 25–Aug. 24, 1962; Liu attends the Central Work Conference at Beidaihe; planned chiefly for agriculture, grain, commerce and the state''s support of agriculture, with groups on the draft documents for more than ten days; Aug. 6 Mao speaks to the plenary on "classes, the situation and contradictions," and six times after in the central group, criticizing the "wind of going it alone," the "wind of reversing verdicts" and the "dark wind"); [[w.macfarquhar-origins-of-the-cultural]], III, 274 (Mao agrees at once, at the opening on Aug. 6, to Liu Shaoqi''s proposal for a core group of twenty-two senior leaders to discuss six sensitive issues); [[w.deng-xiaoping-nianpu-1904]], III, 1720 (Aug. 4, 1962; the list Deng reviewed and sent to Mao); [[w.mao-zedong-zhuan]], V, ch. 70 n.40 (Aug. 5: Mao with Ke Qingshi, Li Baohua, Tao Zhu and Wang Renzhong, Deng Zihui, Chen Boda, Chen Zhengren, Liao Luyan and Wang Guanlan present; the Southwest said the day before that within half a year of household contracting classes divide sharply; are there classes? he thinks so; he is not as gloomy as some, nor as bright as in 1958, "I am the middle"; three dictatorships, the proletariat''s, the bourgeoisie''s or the petty bourgeoisie''s: which road? Peng Dehuai wants rehabilitation, the 1959 campaign against rightism not to be blown away). [[w.yang-jisheng-mubei]], II, 1128–30 n.35–37 (Aug. 5: some comrades judge the situation too dark; with household contracting and going it alone, in six months the countryside''s class divisions show badly, with sales and purchases of land, usury, second wives; and on Peng: the anti-Right struggle of 1959 mostly wrongly done, but not to be blown away at one stroke, his demand for reversal refused); [[w.mao-zedong-zhuan]], V, ch. 70. The range is the midday talk''s (中午, [[w.zedong-mao-zedong-nianpu]], V, Aug. 5, 1962); the approval''s hour is not given. [[w.qian-xiangli-lishi-de-bianju]], 273; [[w.qian-xiangli-lishi-de-bianju]], 272 (Mao at the East China and Central-South groups); [[w.qian-xiangli-lishi-de-bianju]], 274. Made public: abroad, [[w.schram-new-texts-by-mao]], 152 (1983; Mao''s remark of Aug. 6 on the 22, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80a; not read); in China, [[w.deng-xiaoping-nianpu-1904]], III, 1720 (2009; the list Deng sent to Mao). The midday talk: in Hong Kong, [[w.yang-jisheng-mubei]], II, 1128–30 n.35–37 (first ed. 2008, by the card); on the mainland, [[w.mao-zedong-zhuan]], V, ch. 70 (2011). Circulated in China: [[w.zedong-ziliao-xuanbian-selection-of]], 269 (a Red Guard compilation of Mao''s talks, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80b). Check: the book has Mao say 23, miscounting or omitting a name, and counts the 22 as five Standing Committee members, four secretaries, six regional first secretaries and others (III, 274 n.80); it places his agreement at the Aug. 6 opening. Check: Qian Xiangli, 273, names 24 members of the core group, the entry''s 22 with Chen Yun and Lin Biao added; Lin Biao did not come and Chen Yun had leave. To check: [[w.schram-new-texts-by-mao]], 152 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80a); [[w.zedong-ziliao-xuanbian-selection-of]], 269 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80b); Record of Mao Zedong''s 毛泽东 talk with the heads of East China and Central-South China 华东和中南地区负责人, Aug. 5, 1962 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.40). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Li Fuchun, Li Xiannian, Tan Zhenlin, Chen Yi, Chen Boda, Luo Ruiqing, Xie Fuzhi, Lu Dingyi, Ke Qingshi, Li Jingquan, Tao Zhu, Gu Mu, Yang Shangkun, Song Renqiong, Li Xuefeng, Liu Lantao, Deng Zihui, Li Baohua, Wang Renzhong, Chen Zhengren, Liao Luyan, Peng Dehuai. Check: whether Schram, 152, or the Deng nianpu prints Mao''s approval of Aug. 5 or only the group named on Aug. 6. Check: whether the first edition of the *Mao Zedong zhuan* (2003), not cited here, prints the midday talk. Check: the year the Center for Chinese Research Materials distributed the *Ziliao xuanbian* abroad (MacFarquhar''s bibliography, III, 679); if earlier than the year given, Made public: abroad, that printing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 5, 1962. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 559 (July 25–Aug. 24, 1962; Liu attends the Central Work Conference at Beidaihe; planned chiefly for agriculture, grain, commerce and the state''s support of agriculture, with groups on the draft documents for more than ten days; Aug. 6 Mao speaks to the plenary on "classes, the situation and contradictions," and six times after in the central group, criticizing the "wind of going it alone," the "wind of reversing verdicts" and the "dark wind"); [[w.macfarquhar-origins-of-the-cultural]], III, 274 (Mao agrees at once, at the opening on Aug. 6, to Liu Shaoqi''s proposal for a core group of twenty-two senior leaders to discuss six sensitive issues); [[w.deng-xiaoping-nianpu-1904]], III, 1720 (Aug. 4, 1962; the list Deng reviewed and sent to Mao); [[w.mao-zedong-zhuan]], V, ch. 70 n.40 (Aug. 5: Mao with Ke Qingshi, Li Baohua, Tao Zhu and Wang Renzhong, Deng Zihui, Chen Boda, Chen Zhengren, Liao Luyan and Wang Guanlan present; the Southwest said the day before that within half a year of household contracting classes divide sharply; are there classes? he thinks so; he is not as gloomy as some, nor as bright as in 1958, "I am the middle"; three dictatorships, the proletariat''s, the bourgeoisie''s or the petty bourgeoisie''s: which road? Peng Dehuai wants rehabilitation, the 1959 campaign against rightism not to be blown away). [[w.yang-jisheng-mubei]], II, 1128–30 n.35–37 (Aug. 5: some comrades judge the situation too dark; with household contracting and going it alone, in six months the countryside''s class divisions show badly, with sales and purchases of land, usury, second wives; and on Peng: the anti-Right struggle of 1959 mostly wrongly done, but not to be blown away at one stroke, his demand for reversal refused); [[w.mao-zedong-zhuan]], V, ch. 70. The range is the midday talk''s (中午, [[w.zedong-mao-zedong-nianpu]], V, Aug. 5, 1962); the approval''s hour is not given. [[w.qian-xiangli-lishi-de-bianju]], 273; [[w.qian-xiangli-lishi-de-bianju]], 272 (Mao at the East China and Central-South groups); [[w.qian-xiangli-lishi-de-bianju]], 274. Made public: abroad, [[w.schram-new-texts-by-mao]], 152 (1983; Mao''s remark of Aug. 6 on the 22, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80a; not read); in China, [[w.deng-xiaoping-nianpu-1904]], III, 1720 (2009; the list Deng sent to Mao). The midday talk: in Hong Kong, [[w.yang-jisheng-mubei]], II, 1128–30 n.35–37 (first ed. 2008, by the card); on the mainland, [[w.mao-zedong-zhuan]], V, ch. 70 (2011). Circulated in China: [[w.zedong-ziliao-xuanbian-selection-of]], 269 (a Red Guard compilation of Mao''s talks, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80b). Check: the book has Mao say 23, miscounting or omitting a name, and counts the 22 as five Standing Committee members, four secretaries, six regional first secretaries and others (III, 274 n.80); it places his agreement at the Aug. 6 opening. Check: Qian Xiangli, 273, names 24 members of the core group, the entry''s 22 with Chen Yun and Lin Biao added; Lin Biao did not come and Chen Yun had leave. To check: [[w.schram-new-texts-by-mao]], 152 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80a); [[w.zedong-ziliao-xuanbian-selection-of]], 269 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 274 n.80b); Record of Mao Zedong''s 毛泽东 talk with the heads of East China and Central-South China 华东和中南地区负责人, Aug. 5, 1962 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.40). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Li Fuchun, Li Xiannian, Tan Zhenlin, Chen Yi, Chen Boda, Luo Ruiqing, Xie Fuzhi, Lu Dingyi, Ke Qingshi, Li Jingquan, Tao Zhu, Gu Mu, Yang Shangkun, Song Renqiong, Li Xuefeng, Liu Lantao, Deng Zihui, Li Baohua, Wang Renzhong, Chen Zhengren, Liao Luyan, Peng Dehuai, Wang Guanlan. Check: whether Schram, 152, or the Deng nianpu prints Mao''s approval of Aug. 5 or only the group named on Aug. 6. Check: whether the first edition of the *Mao Zedong zhuan* (2003), not cited here, prints the midday talk. Check: the year the Center for Chinese Research Materials distributed the *Ziliao xuanbian* abroad (MacFarquhar''s bibliography, III, 679); if earlier than the year given, Made public: abroad, that printing.'
     src:
       c: 68e49670
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 5, 1962: 1, 2, 3, 4, 5, 6'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 274: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 274 n.80a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 274 n.80b: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1720: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1720: 2'
         - 'w.mao-zedong-zhuan V, ch. 70 n.40: 4, 5'
         - 'via w.mao-zedong-zhuan V, ch.70 n.40: 4, 5'
         - 'w.yang-jisheng-mubei II, 1128–30 n.35–37: 4'
@@ -1677,7 +1822,8 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 273: 2'
         - 'w.qian-xiangli-lishi-de-bianju 272: 3'
         - 'w.qian-xiangli-lishi-de-bianju 274: 7'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:chen-yi, name:chen-boda, name:luo-ruiqing, name:xie-fuzhi, name:lu-dingyi, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:deng-zihui, name:gu-mu, name:li-xuefeng, name:liu-lantao, name:song-renqiong, name:yang-shangkun, name:li-baohua, name:wang-renzhong, name:chen-zhengren, name:liao-luyan, name:peng-dehuai, a:place:beidaihe]
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: place'
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:chen-yi, name:chen-boda, name:luo-ruiqing, name:xie-fuzhi, name:lu-dingyi, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:deng-zihui, name:gu-mu, name:li-xuefeng, name:liu-lantao, name:song-renqiong, name:yang-shangkun, name:li-baohua, name:wang-renzhong, name:chen-zhengren, name:liao-luyan, name:peng-dehuai, a:place:beidaihe, name:wang-guanlan]
     time_range:
       - 1962-08-05T04:00Z
       - 1962-08-05T06:00Z
@@ -1704,13 +1850,13 @@ entries:
     thread: china
     also: [jamaica]
     c: 'Zhou Enlai and Chen Yi each cable Sir Alexander Bustamante, Prime Minister of Jamaica, congratulating it on its independence: the Chinese government decides to recognize Jamaica.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 239 (Aug. 5, 1962); [[w.chen-yi-nianpu]], 928 (Aug. 5, 1962; Chen Yi''s cable to Bustamante: China recognizes Jamaica). Made public: [[w.chen-yi-nianpu]], 928 (1995; marking not seen). Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 239 (Aug. 5, 1962); [[w.chen-yi-nianpu]], 928 (Aug. 5, 1962; Chen Yi''s cable to Bustamante: China recognizes Jamaica). Made public: [[w.chen-yi-nianpu]], 928 (1995; marking not seen). Names: Zhou Enlai, Chen Yi, Alexander Bustamante.'
     src:
       c: 361c05eb
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 239: all'
         - 'w.chen-yi-nianpu 928: ?'
-    tags: [polity:prc, name:zhou-enlai, name:chen-yi, a:polity:jm]
+    tags: [polity:prc, name:zhou-enlai, name:chen-yi, a:polity:jm, name:alexander-bustamante]
   - id: cal.1962-08-05.china-leadership-2
     when: Aug. 5
     date: '1962-08-05'
@@ -1749,7 +1895,7 @@ entries:
     follows:
       - cal.1962-07-22.testing
     c: The Soviet Union resumes atmospheric nuclear tests.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 202, 913 n.20.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 202, 913 n.20. [[w.freedman-kennedys-wars]], 117.'
     tags: [a:polity:ussr]
   - id: cal.1962-08-05.africa-algeria-morocco
     when: Aug. 5
@@ -1905,13 +2051,13 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1846–47: 2, 5, 6, 9, 11'
         - 'w.chen-yun-nianpu-xiuding III, 137–38: 2, 6'
         - 'w.jian-zhou-enlai 469: 5, 10'
-        - 'w.zhisui-private-life-of-chairman 394: ?'
         - 'w.qian-xiangli-lishi-de-bianju 272–73: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
         - 'w.qian-xiangli-lishi-de-bianju 189: 6'
         - 'w.kang-sheng-nianpu 304: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14'
         - 'w.luthi-sino-soviet-split 220: 2, 6'
         - 'w.luthi-sino-soviet-split 348: 6'
         - 'w.danhui-1959-1973 61 n.82: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15'
+        - 'w.zhisui-private-life-of-chairman 394: 1, 2, 5'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:peng-zhen, name:kang-sheng, a:place:beidaihe]
     variants:
       - unit: '2'
@@ -1954,10 +2100,10 @@ entries:
     place: beidaihe
     thread: china-tenth-plenum
     also: [china-zhou, china-agriculture]
-    c: 'Zhou Enlai, on Mao''s three questions at the Beidaihe conference: sharp, important and timely; class struggle is long, and classes run through every period. Peasants: the question is mainly going it alone, which they mostly did in the past, but few now argue for it; contracting output to households must be told apart, it is not all going it alone, and some of it has done well. The countryside: difficulties were at first estimated a little high, and are not pitch dark.'
+    c: 'Zhou Enlai, on Mao''s three questions at the Beidaihe conference: sharp, important and timely; class struggle is long, and classes run through every period. Peasants: the question is mainly going it alone, which they mostly did in the past, but few now argue for it; contracting output to households must be distinguished, it is not all going it alone, and some of it has done well. The countryside: difficulties were at first estimated a little high, and are not pitch dark.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 492 (Aug. 6–24, 1962); [[w.jian-zhou-enlai]], 469 (Zhou''s speech of Aug. 17). Made public: 1997. Check: the day; the chronology gives it as his talk in the discussion of the three questions. To check: Zhou''s speech at the Beidaihe Conference, August 17, 1962 (cited by [[w.jian-zhou-enlai]], 469 n.21a); [[w.zhou-enlai-zhuan-1949]], 691 (cited by [[w.jian-zhou-enlai]], 469 n.21b). Names: Zhou Enlai, Mao Zedong.'
     src:
-      c: 8753a338
+      c: 61bb4e4b
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 492: ?'
         - 'w.jian-zhou-enlai 469: ?'
@@ -2012,6 +2158,11 @@ entries:
     thread: republican-party
     c: George Fuller of Washington writes Rose Woods that "the Boss' good friend Judge John Sirica will be in San Francisco," one of the "strong Republicans" of the District before Eisenhower made him a judge and who "has always been a real admirer of Dick"; Nixon, who still makes time for Republican leaders in California and keeps up a correspondence that detracts from his campaign, cannot arrange a meeting.
     n: '[[w.ambrose-nixon-1987]], 655 (its words: "has always been"). To check: Fuller to Woods, Aug. 6, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 655 n.18). Names: Fuller, Woods, Sirica, Eisenhower, Nixon.'
+    src:
+      c: 317f4c55
+      rows:
+        - 'w.ambrose-nixon-1987 655: all'
+        - 'via x.1962-08-06.fuller-to-woods: A, B'
     tags: [name:george-fuller, name:woods-rose-mary, name:sirica-john-j, name:eisenhower-dwight-d, name:nixon-richard-m, state:ca, ok:fields-place, ok:fields-time, a:place:washington, a:place:san-francisco, a:place:california]
   - id: cal.1962-08-06.soviet-union
     when: Aug. 6
@@ -2182,6 +2333,31 @@ entries:
     c: Schlesinger records shock and sorrow at Marilyn Monroe's death, recalling how Robert Kennedy and he competed in play for her attention at the Krim party after the May birthday rally. The afternoon before, at the Rauhs', Olie Rauh had told of her fear of facing people.
     n: '[[w.schlesinger-journals]], 162–63. Names: Schlesinger, Robert Kennedy, Marilyn Monroe.'
     tags: [name:schlesinger-arthur-m-jr, name:kennedy-robert-f, name:marilyn-monroe]
+  - id: cal.1962-08-06.testing
+    when: Aug. 6–8
+    date: '1962-08-06'
+    place: geneva
+    thread: testing
+    c: The United States adds to its treaty outline at Geneva, a second addendum following on Aug. 8.
+    n: 'Editorial note, [FRUS 1961–63, VII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v07/d153). Made public: FRUS 1961–63, VII (1995). To check: U.N. doc. ENDC/30/Add.1 and Add.2 (cited by FRUS 1961–63, VII, doc. 153).'
+    tags: [a:polity:us, a:place:geneva]
+  - id: cal.1962-08-06.middle-east-johnson-plan
+    when: Aug. 6
+    date: '1962-08-06'
+    place: washington
+    thread: middle-east-johnson-plan
+    follows:
+      - cal.1962-07-28.middle-east-johnson-plan
+    c: 'The last meeting: Johnson''s revisions, giving built-in controls of pace, a trial character to the first year, limits on UN responsibility for compensation and a returning refugee''s right to a fair, prompt hearing in Israel, meet his and State''s concerns; Rusk agrees to send the proposals to the President.'
+    n: '[FRUS 1961–63, XVIII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v18/d9) (Department of State, Central Files, 886B.411/8-662; Confidential). Made public: FRUS 1961–63, XVIII (1995). Names: Johnson, Rusk.'
+    tags: [name:johnson-joseph-e, name:rusk-dean, a:polity:il]
+  - id: cal.1962-08-06.cuba
+    when: Aug. 6
+    date: '1962-08-06'
+    thread: cuba
+    c: 'Lansdale tells Harvey to put up or shut up: produce a provocation that justifies invasion, or "give careful consideration" to whether, with other demands, the Clandestine Service can long keep up its present effort against Cuba.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 181. Made public: FRUS 1961–63, X (1997). To check: Lansdale to Harvey, Aug. 6, 1962, FRUS 1961–63, X (cited by [[w.schoultz-that-infernal-little-cuban]], 181 n.34). Names: Lansdale, Harvey.'
+    tags: [name:lansdale-edward-g, name:harvey-william-k, a:polity:cu]
   - id: cal.1962-08-07.program
     when: Aug. 7
     date: '1962-08-07'
@@ -2233,8 +2409,10 @@ entries:
     place: washington
     thread: middle-east-johnson-plan
     also: [migration]
+    follows:
+      - cal.1962-08-06.middle-east-johnson-plan
     c: 'The Johnson Plan, Joseph E. Johnson''s for the PCC, drafted with State from July 17; Rusk sends it to Kennedy.{1} Each refugee to state in confidence a preference: repatriation to Israel as a law-abiding resident, or compensation and resettlement in the Arab countries or elsewhere.{2} Governments to decide whom they admit. UN compensation only to those resettled; $250 a head to every refugee on taking either course. Expected: one repatriated for nine resettled. The first year up to $100 million: Israel $40 million, the United States $30 million, others $30 million; some $1.2 billion over five to ten years for 1,100,000 refugees.{3}'
-    n: 'FRUS 1961–63, XVIII, doc. [15](https://history.state.gov/historicaldocuments/frus1961-63v18/d15) (the plan and its explanation printed there). [[w.rusk-as-i-saw-it-1990]], 382–83 (the free choice; Rusk''s part, by Rusk''s account). See [[cal.1961-08-21.middle-east-johnson-plan]]. Names: Johnson, Rusk, Kennedy.'
+    n: 'FRUS 1961–63, XVIII, doc. [15](https://history.state.gov/historicaldocuments/frus1961-63v18/d15) (the plan and its explanation printed there). [[w.rusk-as-i-saw-it-1990]], 382–83 (the free choice; Rusk''s part, by Rusk''s account). The order: after [[cal.1962-08-06.middle-east-johnson-plan]], Memorandum of conversations (July 28 and after, 1962), drafted by Crawford Sept. 5, [FRUS 1961–63, XVIII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v18/d9) (the Secretary agreed on Aug. 6 to forward the proposals). See [[cal.1961-08-21.middle-east-johnson-plan]]. Names: Johnson, Rusk, Kennedy.'
     src:
       c: e9b6d0a5
       rows:
@@ -2309,7 +2487,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 7, 1962: 1, 2, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 333: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 239: 1, 3'
-        - 'w.chen-yi-nianpu 928: ?'
+        - 'w.chen-yi-nianpu 928: 2'
     tags: [polity:prc, polity:mx, polity:ve, polity:cu, polity:br, name:mao-zedong, name:zhou-enlai, name:chen-yi, polity:py, vis:only:prc+mx+ve+cu+py+br, name:guo-moruo, a:polity:mx, a:polity:ve, a:polity:cu, a:polity:py, a:polity:br, a:polity:prc, a:polity:us]
     time_range:
       - 1962-08-07T04:00Z
@@ -2566,6 +2744,36 @@ entries:
     c: Schröder writes to Schwarz that last week's talks between Britain and the EEC grew critical when the French delegation said Britain and France agreed on the future price level, the French one, which would help the talks if fixed now; the German delegation firmly rejected the proposal.
     n: '[[w.akten-zur-auswartigen-politik]], no. 339, 1477 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schröder to Schwarz, Aug. 7, 1962 (B 2, Bd. 74, cited by [[w.akten-zur-auswartigen-politik]], no. 339, 1477 n.11). Names: Schröder, Schwarz. Check: the place.'
     tags: [name:schroder-gerhard, name:werner-schwarz, a:polity:uk, a:polity:fr]
+  - id: cal.1962-08-07.foreign-aid-2
+    when: Aug. 7
+    date: '1962-08-07'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america, latin-america-dominican-republic, latin-america-colombia, latin-america-brazil]
+    follows:
+      - cal.1962-08.foreign-aid-2
+    c: 'Orrick''s paper, approved by Rusk: teams of at most four, State chairing, to judge whether country plans are adequate and reliably based, pushed by officials under the ambassador, contacts with youth, labor, opposition included, whether the ambassador leads and knows directives, and the mission''s standing locally. First teams: the Dominican Republic and Colombia soon, then Brazil and Argentina. Defense, AID, USIA and CIA join as fit, sometimes a public member; reports go through the Secretary to Kennedy.'
+    n: 'Editorial Note, [FRUS 1961–63, XXV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v25/d20). Made public: FRUS 1961–63, XXV (2001). To check: the Aug. 7 paper and Orrick to Rusk, Aug. 7, 1962, National Archives, RG 59, S/S-NSC Files, Lot 72 D 316, NSAM No. 173 (cited by FRUS 1961–63, XXV, doc. 20). Names: Orrick, Rusk.'
+    tags: [name:orrick-william-h-jr, name:rusk-dean, a:polity:do, a:polity:co, a:polity:br, a:polity:ar]
+  - id: cal.1962-08-07.middle-east-johnson-plan-2
+    when: Aug. 7
+    date: '1962-08-07'
+    place: washington
+    thread: middle-east-johnson-plan
+    follows:
+      - cal.1962-08-06.middle-east-johnson-plan
+    c: Johnson thanks State for changes made at his request, but does not agree with its July 27 memorandum on compensation.
+    n: '[FRUS 1961–63, XVIII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v18/d9) (Department of State, Central Files, 886B.411/8-662; Confidential; n.7). Made public: FRUS 1961–63, XVIII (1995). To check: Johnson''s memorandum of Aug. 7, 1962, Department of State, Central Files, 325.84/8-762 (cited by FRUS 1961–63, XVIII, doc. 9 n.7). Names: Johnson.'
+    tags: [name:johnson-joseph-e]
+  - id: cal.1962-08-07.intelligence
+    when: Aug. 7
+    date: '1962-08-07'
+    place: washington
+    thread: intelligence
+    also: [antisubversion, civil-rights-organizations]
+    c: 'Rampton, for FBI headquarters, reprimands the New York office for twice captioning its communications COMINFIL (Communist infiltration) without approval for such a case on SCLC: SCLC''s "activities are in the racial field and as yet we have not received evidence of communist infiltration." Headquarters is waiting to hear from Atlanta.'
+    n: '[[w.garrow-fbi-and-martin-luther]], 51. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director, "COMINFIL SCLC, IS-C," Aug. 3, 1962, two, FBI files 100-438794-2 and -3; Director to SAC, New York, Aug. 7, 1962, -3 (cited by [[w.garrow-fbi-and-martin-luther]], 52 n.69). Names: Rampton.'
+    tags: [name:r-j-rampton, a:place:new-york-city, a:place:atlanta]
   - id: cal.1962-08-08.georgia-albany
     when: Aug. 8
     date: '1962-08-08'
@@ -2986,6 +3194,31 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 457, 1968–69 and n.5: 2'
     tags: [a:polity:it, a:polity:ussr]
     aliases: [cal.1962-08-08.west-germany-5]
+  - id: cal.1962-08-08.balance-of-payments
+    when: Aug. 8
+    date: '1962-08-08'
+    place: washington
+    thread: balance-of-payments
+    also: [europe-and-the-alliance, foreign-aid]
+    c: The State Department instructs Paris (for the mission to NATO and the OECD), Bonn, Rome and Brussels to put military offset ahead of more development aid.
+    n: 'Report of the Cabinet Committee on Balance of Payments to John F. Kennedy (July 27, 1962), [FRUS 1961–63, IX, doc. 17](https://history.state.gov/historicaldocuments/frus1961-63v09/d17) (Kennedy Library, NSF, Kaysen Series; Confidential; n.5). Made public: FRUS 1961–63, IX (1995). Check: the wording of the instruction.'
+    tags: [a:place:paris, a:place:bonn, a:place:rome, a:place:brussels]
+  - id: cal.1962-08-08.cuba
+    when: Aug. 8
+    date: '1962-08-08'
+    thread: cuba
+    c: 'Harvey gives McCone four options, from ending Mongoose to a straight U.S. invasion, and urges the harder form, "triggering of a planned revolt in Cuba to be supported immediately by US military forces": it "has an excellent chance of succeeding," but the overthrow is now promised only by late 1963.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 181. Made public: FRUS 1961–63, X (1997). To check: Harvey to McCone, Aug. 8, 1962, FRUS 1961–63, X (cited by [[w.schoultz-that-infernal-little-cuban]], 181 n.34). Names: Harvey, McCone.'
+    tags: [name:harvey-william-k, name:mccone-john-a, a:polity:cu]
+  - id: cal.1962-08-08.intelligence
+    when: Aug. 8
+    date: '1962-08-08'
+    place: washington
+    thread: intelligence
+    also: [king, robert-kennedy]
+    c: Hoover reports to Robert Kennedy, apparently on a telephone conversation the Attorney General has had with King.
+    n: '[[w.garrow-fbi-and-martin-luther]], 52 n.69. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Robert Kennedy, Aug. 8, 1962, FBI file 100-106670-87 (cited by [[w.garrow-fbi-and-martin-luther]], 52 n.69). Names: Hoover, Robert Kennedy, Martin Luther King. Check: what the memorandum says; it was not yet released.'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:king-martin-luther-jr]
   - id: cal.1962-08-09.cuba
     when: Aug. 9
     date: '1962-08-09'
@@ -3006,7 +3239,7 @@ entries:
     place: washington
     thread: economy
     c: '"An Interim International Monetary Arrangement," for the President from State, the Treasury and the Council: a two-year standstill, the Paris Club''s ten and Switzerland not to turn into gold the dollars they hold; $10 billion to be found, $1 billion of it in American gold, $5 billion from the Fund, $2.5 billion in swaps and borrowing, $1.5 billion in forward operations.{1} Heller to Kennedy, "Why we need an interim international monetary agreement": to counter speculation; to "eliminate the whims and prejudices of currency speculators and bankers from the making of U.S. policy."{2}'
-    n: '[FRUS 1961–63, IX, doc. 57](https://history.state.gov/historicaldocuments/frus1961-63v09/d57) (Heller). [[w.gavin-gold-dollars-and-power]], 83–84. To check: "An Interim International Monetary Arrangement," Aug. 9, 1962, Acheson Papers, Truman Library (cited by [[w.gavin-gold-dollars-and-power]], 83 n.84). See [[cal.1962-07-24.economy]]. Names: Heller, Kennedy.'
+    n: '[FRUS 1961–63, IX, doc. 57](https://history.state.gov/historicaldocuments/frus1961-63v09/d57). [[w.gavin-gold-dollars-and-power]], 83–84. To check: "An Interim International Monetary Arrangement," Aug. 9, 1962, Acheson Papers, Truman Library (cited by [[w.gavin-gold-dollars-and-power]], 83 n.84). See [[cal.1962-07-24.economy]]. Names: Heller, Kennedy.'
     src:
       c: e7cb3c63
       rows:
@@ -3061,10 +3294,12 @@ entries:
     date: '1962-08-09'
     thread: defense
     also: [congress]
-    c: Department of Defense Appropriation Act, 1963, signed, [76 Stat. 318](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg318.pdf).
+    c: Department of Defense Appropriation Act, 1963, signed.
+    us_laws:
+      87-577: Department of Defense Appropriation Act, 1963
     n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 113. See [[cal.1962-07-26.defense]].'
     src:
-      c: 1f6a486b
+      c: 053eccaa
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg318.pdf: all'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 113: all'
@@ -3081,7 +3316,7 @@ entries:
     place: washington
     thread: defense
     c: 'The Senate Armed Services Committee hears nominees: Maxwell Taylor, Chairman of the Joint Chiefs of Staff;{1} Earle Wheeler, Army Chief of Staff.{2} Taylor tells the committee that the United States will defend the European NATO area with all necessary means, nuclear weapons included.{3} In his prepared statement he calls himself an advocate of a mighty strategic atomic force and of tactical nuclear weapons in support of ground operations: defending Western Europe needs a rich stock of nuclear weapons of many kinds beside strong modern conventional forces, and against a major attack today the shortage of conventional forces would force early resort to them. He also told the committee that his former post as the President''s military adviser will not be filled.{4}'
-    n: '*Nominations of Gen. Maxwell D. Taylor and Gen. Earle G. Wheeler: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1962) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg88290)), 4 (Taylor), 22 (Wheeler). [[w.taylor-swords-and-plowshares]], 256 (the hearing: Massive Retaliation and the single Chief of Staff; the vote unanimous); [[w.akten-zur-auswartigen-politik]], no. 344, 1487 n.6. [[w.akten-zur-auswartigen-politik]], no. 331, 1446–47. Names: Taylor, Wheeler.'
+    n: '*Nominations of Gen. Maxwell D. Taylor and Gen. Earle G. Wheeler: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1962) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg88290)), 4 (Taylor), 22 (Wheeler). [[w.taylor-swords-and-plowshares]], 256 (the hearing: Massive Retaliation and the single Chief of Staff; the vote unanimous); [[w.akten-zur-auswartigen-politik]], no. 344, 1487 n.6. [[w.akten-zur-auswartigen-politik]], no. 331, 1446–47. [[w.freedman-kennedys-wars]], 40 (Wheeler brought in). Check: Freedman, 40, sets Wheeler''s appointment with McDonald''s, in 1963. Names: Taylor, Wheeler.'
     src:
       c: 18ba2127
       rows:
@@ -3089,6 +3324,7 @@ entries:
         - 'w.taylor-swords-and-plowshares 256: 1'
         - 'w.akten-zur-auswartigen-politik no. 344, 1487 n.6: 3'
         - 'w.akten-zur-auswartigen-politik no. 331, 1446–47: 4'
+        - 'w.freedman-kennedys-wars 40: 2'
     tags: [name:taylor-maxwell, name:wheeler-earle, a:polity:us]
     time_range:
       - 1962-08-09T13:00Z
@@ -3104,13 +3340,15 @@ entries:
     also: [china-mao]
     follows:
       - cal.1962-08-09.china-leadership-2
-    c: 'Beidaihe.{1} Mao at the core group: the groups'' discussion of concrete things only, heavy and dull; "the need now is to take the question to principle."{2} Two kinds of men, those who see only darkness and those who see mostly dark with a little light; if all is dark, socialism has failed and all must go it alone; in a year or so go-it-alone makes class division, with branch secretaries taking more, keeping concubines, lending at interest, buying land, and the poor ruined, among them the households of soldiers'' kin and the "five guaranteed."{3} Mao opens the first of six speeches to the core group on whether the CCP could fall: the KMT lasted twenty-three years, the CCP has a few more. In these speeches: Deng Zihui, Wang Jiaxiang, Kang Sheng, Wu Lengxi and Hu Sheng to be co-opted into the group; forty percent of peasant households on baochan daohu; the finance and economic offices "independent kingdoms"; Zhou Enlai and Chen Yi questioned on bourgeois intellectuals.{4} The core group sits 11 a.m. to 2 p.m. and 3:30 to 6 p.m.{5} Mao names Hu Kaiming of Hebei, a vice-governor, as having pressed him two years with the "all dark" view.{6} Mao on pressure: they pressed him first, for years, with talk of darkness and of no future; to say the collective has no advantage is to press him.{7} Mao: go-it-alone comes from the Party''s many petty-bourgeois members, peasants above all; some, branch secretaries among them, have gone bad.{8} Mao on the 20 million sent down from the towns: "our people are good"; called, tens of millions came; waved off, they went.{9} Asked whether it is right to take off the hat of "bourgeois intellectual," Mao: some bourgeois intellectuals'' yang souls have come over, but their yin souls have not scattered, and some have not even got their yang souls back.{10}'
+    c: 'Beidaihe.{1} Mao at the core group: the groups'' discussion of concrete things only, heavy and dull; "the need now is to take the question to principle."{2} Two kinds of men, those who see only darkness and those who see mostly dark with a little light; if all is dark, socialism has failed and all must go it alone; in a year or so go-it-alone makes class division, with branch secretaries taking more, keeping concubines, lending at interest, buying land, and the poor ruined, among them the households of soldiers'' kin and the "five guaranteed."{3} Mao opens the first of six speeches to the core group on whether the CCP could fall: the KMT lasted twenty-three years, the CCP has a few more. In these speeches: Deng Zihui, Wang Jiaxiang, Kang Sheng, Wu Lengxi and Hu Sheng to be co-opted into the group; forty percent of peasant households on baochan daohu; the finance and economic offices "independent kingdoms"; Zhou Enlai and Chen Yi questioned on bourgeois intellectuals.{4} The core group sits 11 a.m. to 2 p.m. and 3:30 to 6 p.m.{5} Mao names Hu Kaiming of Hebei, a vice-governor, as having pressed him two years with the "all dark" view.{6} Mao on pressure: they pressed him first, for years, with talk of darkness and of no future;{11} to say the collective has no advantage is to press him.{12} Mao: go-it-alone comes from the Party''s many petty-bourgeois members, peasants above all; some, branch secretaries among them, have gone bad.{8} Mao on the 20 million sent down from the towns: "our people are good"; called, tens of millions came; waved off, they went.{9} Asked whether it is right to take off the hat of "bourgeois intellectual," Mao: some bourgeois intellectuals'' yang souls have come over, but their yin souls have not scattered, and some have not even got their yang souls back.{10}'
+    cut_from:
+      '11': '7'
+      '12': '7'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 9, 1962. [[w.macfarquhar-origins-of-the-cultural]], III, 276–80 (Mao''s first of six speeches to the central group: whether the CCP could fall ("The KMT lasted twenty-three years; we still have a few years"); the Soviet Union revisionist, the capitalist class able to be reborn; Deng Zihui, Wang Jiaxiang, Kang Sheng, Wu Lengxi and Hu Sheng to be co-opted into the group; forty percent of peasant households on baochan daohu; the Planning Commission, Economic Commission and the State Council offices for finance and trade and for agriculture are ''independent kingdoms''; he spares military and foreign affairs; Zhou and Chen Yi questioned on bourgeois intellectuals); [[w.yang-shangkun-riji]], II, 202–03 (Aug. 9, 1962; the core group 中心小组, 11 a.m. to 2 p.m. and 3:30 to 6 p.m.; the groups report; Mao not named); [[w.deng-xiaoping-nianpu-1904]], III, 1721 (Aug. 9, 1962; Deng at Mao''s core group hearing the regional bureaus); [[w.mao-zedong-zhuan]], V, ch. 70 n.43 (Aug. 9, the core group''s first meeting, of twelve days and eight meetings: Xie Fuzhi on contradictions, Luo Ruiqing on the army''s view of go-it-alone, Chen Boda on the history of cooperation, Kang Sheng on Soviet collectivization; Mao, the groups not grasping the principle; Li Jingquan: two years of go-it-alone and the division is plain; Mao: one year and a bit). [[w.yang-jisheng-mubei]], I, 555–56 n.45 (the day after Mao received Hu Kaiming''s report: at the core group of the Beidaihe conference he speaks of go-it-alone and the poor, names Hu Kaiming of Hebei, a vice-governor, and says Hu had pressed on him for two years with the "all dark" view and he may press back); [[w.yang-jisheng-mubei]], II, 1128–29 n.35–36 (Aug. 9: ''You press me; you have talked of the dark for years''; and on where go-it-alone comes from: the Party holds many petty bourgeois, rich-peasant sons, men gone bad, concubines, branch secretaries treating the masses as slaves); [[w.peng-zhen-nianpu-1902]], IV, 210 (Aug. 9, 1962; Peng Zhen at the core group, Mao presiding, hearing the regional bureaus on the groups'' discussion); [[w.macfarquhar-origins-of-the-cultural]], III, 277–80; [[w.yang-shangkun-riji]], II, 202–03; [[w.yang-jisheng-mubei]], I, 555–56; [[w.qian-xiangli-lishi-de-bianju]], 273 (the meeting; Mao on two years of talk only of darkness); [[w.qian-xiangli-lishi-de-bianju]], 270; [[w.qian-xiangli-lishi-de-bianju]], 274–75; [[w.qian-xiangli-lishi-de-bianju]], 281 (the question of the intellectuals'' hats); [[w.qian-xiangli-lishi-de-bianju]], 189 (Hu Kaiming named); [[w.lin-yunhui-wutuobang-yundong]], 723, 723 n.27; [[w.lin-yunhui-wutuobang-yundong]], 765–66, 766 n.90; [[w.qian-xiangli-lishi-de-bianju]], 194 (Mao on Hu Kaiming, "the day after" Hu''s letter). Made public: [[w.jiaoyanshi-zhonggong-dangshi-zhuanti-jiangyi]], 149 (1988, by MacFarquhar''s bibliography, III, 695, a Central Party School press book; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.92, for the first of the six speeches to the central group); the speech itself, [[w.macfarquhar-origins-of-the-cultural]], III, 276–80 (1997). Circulated in China: [[w.zedong-ziliao-xuanbian-selection-of]], 270–73 (a Red Guard compilation of Mao''s talks, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.93, 95a, 96, 97a, 278 n.98, 279 n.100, 104a, 280 n.106a). Check: the book calls Aug. 9 the day of the first of six speeches to the central group, opening ''Today I will only talk about whether or not the CCP could fall''; this entry''s text records other parts of the day''s remarks. Check: whether the Central Party School lectures of 1988 were printed for internal circulation (then Ma Qibin et al., 221, of 1989, cited at n.105a for Mao''s blame of Deng Zihui and others, if it names the talk of Aug. 9, or else the book of 1997). The order: after [[cal.1962-08-09.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 202, 202–03, its order on the pages). Check: Bo Yibo (Lin Yunhui, 765–66) puts Mao''s remark on the hat at the Beidaihe Central Work Conference on Aug. 9, 1962, without naming the session. To check: [[w.jiaoyanshi-zhonggong-dangshi-zhuanti-jiangyi]], 149 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.92); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.93); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.95a); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.96); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270, 271, 272 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 277 n.97a); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 278 n.98); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 270–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 279 n.100); [[w.zhonghua-renmin-gongheguo-shangye]], 55–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 279 n.102a); [[w.macfarquhar-secret-speeches-of-chairman]], 443–79 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 279 n.102b); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 135 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 279 n.103); Mao Zedong, speech of Aug. 9, 1962, to the central small group at Beidaihe, in [[w.zedong-ziliao-xuanbian-selection-of]], 273 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 279 n.104a); [[w.al-zhongguo-gongchan-dang-zhizheng]], 221 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.105a); [[w.weiyuanhui-deng-zihui-wenji-collected]], 613–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.105b); [[w.zedong-ziliao-xuanbian-selection-of]], 271 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.106a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1006–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.106b); Record of the core group 中心小组会议记录, Central Work Conference, Aug. 9, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.43). See [[cal.1962-08-06.china-leadership]]. Names: Mao Zedong, Deng Zihui, Wang Jiaxiang, Kang Sheng, Wu Lengxi, Hu Sheng, Zhou Enlai, Chen Yi, Hu Kaiming.'
     src:
       c: 53f29bfa
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 9, 1962: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 276–80: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 277 n.92: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 277 n.93: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 277 n.95a: ?'
@@ -3136,14 +3374,15 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 277–80: 4'
         - 'w.yang-shangkun-riji II, 202–03: 1, 5'
         - 'w.yang-jisheng-mubei I, 555–56: 6'
-        - 'w.qian-xiangli-lishi-de-bianju 273: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 270: 7'
+        - 'w.qian-xiangli-lishi-de-bianju 270: 11, 12'
         - 'w.qian-xiangli-lishi-de-bianju 274–75: 8'
         - 'w.qian-xiangli-lishi-de-bianju 281: 4'
         - 'w.qian-xiangli-lishi-de-bianju 189: 6'
         - 'w.lin-yunhui-wutuobang-yundong 723, 723 n.27: 9'
         - 'w.lin-yunhui-wutuobang-yundong 765–66, 766 n.90: 10'
         - 'w.qian-xiangli-lishi-de-bianju 194: 6'
+        - 'w.macfarquhar-origins-of-the-cultural III, 276–80: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 273: 11'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui, name:wang-jiaxiang, name:kang-sheng, name:wu-lengxi, name:hu-sheng, name:zhou-enlai, name:chen-yi, name:hu-kaiming, a:place:beidaihe, a:place:hebei]
   - id: cal.1962-08-09.china-leadership-2
     when: Aug. 9
@@ -3480,14 +3719,26 @@ entries:
     c: Stechow notes that the arrangement bars the vehicles from use for attack, gives Somalia an interest-free six-year credit for its share, and that the Defense Ministry, moved mainly by strategy, expects it to advertise German industry too.
     n: '[[w.akten-zur-auswartigen-politik]], no. 384, 1658 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow. Check: the place.'
     tags: [name:johann-von-stechow, a:polity:so]
+  - id: cal.1962-08-09.berlin-and-vienna-8
+    when: Aug. 9
+    date: '1962-08-09'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, defense]
+    c: 'At a briefing on the Berlin plans McNamara calls the allies wrong: they overrate Soviet strength, misjudge tactical nuclear weapons and seek an excuse not to build up conventional forces. Kennedy wonders how much the two positions differ, the argument being "theoretical," and "no one ever gives in on these."'
+    n: '[[w.freedman-kennedys-wars]], 111. To check: Smith to Taylor, "Briefing for the President on Berlin," Aug. 9, 1962, FRUS 1961–63, XV, doc. 93 (cited by [[w.freedman-kennedys-wars]], 437 n.65). Names: McNamara, Kennedy.'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f, a:place:berlin, a:polity:ussr]
   - id: cal.1962-08-10.albany
     when: Aug. 10
     date: '1962-08-10'
     place: albany-ga
     thread: georgia-albany
     also: [desegregation-public-places, king]
-    c: 'King leaves Albany.{1} Parks and library closed rather than integrated.{2} King later: the mistake was attacking segregation in general.{3} Over the whole campaign the city arrests more than 1,100 demonstrators, King and Abernathy among them; by September 1962 its public parks, pools and libraries are closed or sold to white business groups.{4}'
-    n: '[[w.garrow-bearing-the-cross]], 214–15, 226 (King''s later account); [[w.branch-parting-the-waters]], 628–29; [[w.hsca-final-report]], 270 (parks and libraries closed; the lesson drawn from the defeat); [[w.hsca-final-report]], 269–70. Check: Branch, 629, has the library and the white parks closed Saturday, Aug. 11, as the movement''s teams tested them, the nets cut at Carver Park ([*New York Times*, Aug. 12, 1962](https://timesmachine.nytimes.com/timesmachine/1962/08/12/issue.html), at 1); the Herald, Aug. 11: "King or No King, City Avows No Compromise.". To check: [[w.king-why-we-cant-wait]]; *New York Times*, [Aug. 11 at 1](https://timesmachine.nytimes.com/timesmachine/1962/08/11/issue.html) and [Aug. 12, 1962, at 1](https://timesmachine.nytimes.com/timesmachine/1962/08/12/issue.html); *Albany Herald*, Aug. 11 at 1 and Aug. 12, 1962, at 1; *Atlanta Constitution*, Aug. 11, 1962, at 1; Director to Attorney General, Aug. 11, 1962, FBI file 157-6-2-617; Anderson et al. to City Commission, Aug. 10, 1962, Albany City Files, Albany, Ga. (cited by [[w.garrow-bearing-the-cross]], 215 n.42). See [[cal.1961-11-17.albany]]. Names: King.'
+    c: 'King leaves Albany.{1} Parks and library closed rather than integrated.{2} King later: the mistake was attacking segregation in general.{3} Over the whole campaign the city arrests more than 1,100 demonstrators, King and Abernathy among them;{5} by September 1962 its public parks, pools and libraries are closed or sold to white business groups.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+    n: '[[w.garrow-bearing-the-cross]], 214–15, 226 (King''s later account); [[w.branch-parting-the-waters]], 628–29; [[w.hsca-final-report]], 270 (parks and libraries closed; the lesson drawn from the defeat); [[w.hsca-final-report]], 269–70. Check: Branch, 629, has the library and the white parks closed Saturday, Aug. 11, as the movement''s teams tested them, the nets cut at Carver Park ([*New York Times*, Aug. 12, 1962](https://timesmachine.nytimes.com/timesmachine/1962/08/12/issue.html), at 1); the Herald, Aug. 11: "King or No King, City Avows No Compromise.". To check: [[w.king-why-we-cant-wait]]; *New York Times*, [Aug. 11 at 1](https://timesmachine.nytimes.com/timesmachine/1962/08/11/issue.html) and [Aug. 12, 1962, at 1](https://timesmachine.nytimes.com/timesmachine/1962/08/12/issue.html); *Albany Herald*, Aug. 11 at 1 and Aug. 12, 1962, at 1; *Atlanta Constitution*, Aug. 11, 1962, at 1; Director to Attorney General, Aug. 11, 1962, FBI file 157-6-2-617; Anderson et al. to City Commission, Aug. 10, 1962, Albany City Files, Albany, Ga. (cited by [[w.garrow-bearing-the-cross]], 215 n.42). See [[cal.1961-11-17.albany]]. Names: King, Abernathy.'
     src:
       c: ec0c9ab6
       rows:
@@ -3500,16 +3751,16 @@ entries:
         - 'w.branch-parting-the-waters 628–29: 1, 2'
         - 'via w.branch-parting-the-waters 629 n.2: 2'
         - 'via w.branch-parting-the-waters 628 n.3: 1'
-        - 'w.hsca-final-report 270: ?'
-        - 'w.hsca-final-report 269–70: 4'
-    tags: [name:king-martin-luther-jr]
+        - 'w.hsca-final-report 269–70: 5, 6'
+        - 'w.hsca-final-report 270: 2, 3, 6'
+    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david]
     short: King leaves Albany
   - id: cal.1962-08-10.cuba
     when: Aug. 10
     date: '1962-08-10'
     thread: cuba
     c: 'The Special Group (Augmented), Rusk in the chair, McNamara present.{1} Against the stepped-up Course B Plus, for McCone''s "CIA variant."{2} By McCone''s chronology, he expects Soviet medium-range missiles in Cuba.{3} The killing of Cuba''s leaders raised and kept out of the record, by Harvey''s memorandum of Aug. 14 and McCone''s of 1967.{4} McNamara suggests Mongoose consider the "liquidation of leaders"; Lansdale puts it on paper; Harvey and McCone object.{5} By Goodwin''s account McNamara says the only way to get rid of Castro is to kill him; Harvey: "Oh, you mean Executive Action."{6}'
-    n: '[FRUS 1961–63, X, doc. 371](https://history.state.gov/historicaldocuments/frus1961-63v10/d371) (editorial note); [S. Rep. No. 94-465, 147 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=158) (B Plus and the CIA variant). [[w.reeves-president-kennedy]], 336–37 (the meeting; "liquidation of leaders"); [[w.thomas-robert-kennedy]], 159 (McNamara for the "liquidation of leaders"; Lansdale''s memorandum; Harvey and McCone object); [[w.jones-bay-of-pigs]], 159–60 (Goodwin''s account of the August meeting: McNamara, "The only way to get rid of Castro" was "to kill him"; Harvey: "Oh, you mean Executive Action"); [[w.sen-church-alleged-assassination-plots]], 147, 161–66 (the meeting chaired by Rusk with McNamara, McCone and Murrow present; the Group decides against Lansdale''s "stepped-up Course B" for a plan advanced by McCone; assassination raised, by Harvey''s recollection by McNamara, and kept out of the record (Harvey''s memorandum of Aug. 14, McCone''s of Apr. 14, 1967, the minutes of Aug. 10 with no reference to assassination); not C); [[w.thomas-robert-kennedy]], 159; [[w.jones-bay-of-pigs]], 159–60; [[w.beschloss-crisis-years]], 411–12. [[w.fursenko-one-hell-of-a]], 200–01 (McCone''s warning; McNamara''s remark, by Harvey''s testimony). To check: Lansdale to Harvey et al., Aug. 13, 1962, Cuba papers, National Security Archive; Harvey to Helms, Aug. 14, 1962, Cuba papers, National Security Archive (cited by [[w.reeves-president-kennedy]], 336); Goodwin testimony, July 18, 1975, 5; Goodwin in McNamara testimony, July 11, 1975, 70, Church Committee; [[w.goodwin-remembering-america]], 189 (cited by [[w.jones-bay-of-pigs]], 160 n.17). See [[cal.1961-11-30.cuba]]. Made public: the Church Committee''s interim report, Nov. 20, 1975 (B Plus, the CIA variant). Names: Rusk, McNamara, McCone, Harvey, Lansdale, Goodwin, Castro.'
+    n: '[FRUS 1961–63, X, doc. 371](https://history.state.gov/historicaldocuments/frus1961-63v10/d371) (editorial note); [S. Rep. No. 94-465, 147 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=158) (B Plus and the CIA variant). [[w.reeves-president-kennedy]], 336–37 (the meeting; "liquidation of leaders"); [[w.thomas-robert-kennedy]], 159 (McNamara for the "liquidation of leaders"; Lansdale''s memorandum; Harvey and McCone object); [[w.jones-bay-of-pigs]], 159–60 (Goodwin''s account of the August meeting: McNamara, "The only way to get rid of Castro" was "to kill him"; Harvey: "Oh, you mean Executive Action"); [[w.sen-church-alleged-assassination-plots]], 147, 161–66 (the meeting chaired by Rusk with McNamara, McCone and Murrow present; the Group decides against Lansdale''s "stepped-up Course B" for a plan advanced by McCone; assassination raised, by Harvey''s recollection by McNamara, and kept out of the record (Harvey''s memorandum of Aug. 14, McCone''s of Apr. 14, 1967, the minutes of Aug. 10 with no reference to assassination); not C); [[w.thomas-robert-kennedy]], 159; [[w.jones-bay-of-pigs]], 159–60; [[w.beschloss-crisis-years]], 411–12; [[w.freedman-kennedys-wars]], 158; [[w.freedman-kennedys-wars]], 164; [[w.schoultz-that-infernal-little-cuban]], 196. [[w.fursenko-one-hell-of-a]], 200–01 (McCone''s warning; McNamara''s remark, by Harvey''s testimony). To check: Lansdale to Harvey et al., Aug. 13, 1962, Cuba papers, National Security Archive; Harvey to Helms, Aug. 14, 1962, Cuba papers, National Security Archive (cited by [[w.reeves-president-kennedy]], 336); Goodwin testimony, July 18, 1975, 5; Goodwin in McNamara testimony, July 11, 1975, 70, Church Committee; [[w.goodwin-remembering-america]], 189 (cited by [[w.jones-bay-of-pigs]], 160 n.17). See [[cal.1961-11-30.cuba]]. Made public: the Church Committee''s interim report, Nov. 20, 1975 (B Plus, the CIA variant). Names: Rusk, McNamara, McCone, Harvey, Lansdale, Goodwin, Castro.'
     src:
       c: e60df797
       rows:
@@ -3527,7 +3778,10 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 147, 161–66: 1, 2, 4'
         - 'w.thomas-robert-kennedy 159: 1, 4, 5'
         - 'w.jones-bay-of-pigs 159–60: 1, 4, 6'
-        - 'w.beschloss-crisis-years 411–12: 1, 2, 3, 4, 5, 6'
+        - 'w.beschloss-crisis-years 411–12: 1, 4, 5, 6'
+        - 'w.schoultz-that-infernal-little-cuban 196: 4'
+        - 'w.freedman-kennedys-wars 158: 5'
+        - 'w.freedman-kennedys-wars 164: 3'
     gloss:
       title: Commentary
       text:
@@ -3592,13 +3846,13 @@ entries:
     place: albany-ga
     thread: georgia-albany
     c: 'Recorder''s court, Judge Durden. C. B. King, bandaged: the charges a cover for segregation. The city attorney: Albany no longer enforces segregation laws against federal rulings. King, Abernathy, Anderson and Slater King guilty, each $200 and sixty days, suspended so long as they break no law; the segregation ordinances, Durden says, overruled by the Supreme Court. Kelley: "I think the Attorney General''s intervention ... has given Dr. King plenty of reason to leave."'
-    n: '[[w.branch-parting-the-waters]], 628–29. To check: [*New York Times*, Aug. 11, 1962](https://timesmachine.nytimes.com/timesmachine/1962/08/11/issue.html), at 1 (cited by [[w.branch-parting-the-waters]], 628 n.3). See [[cal.1962-07-27.albany]]. Names: Martin Luther King, Abernathy, Anderson.'
+    n: '[[w.branch-parting-the-waters]], 628–29. To check: [*New York Times*, Aug. 11, 1962](https://timesmachine.nytimes.com/timesmachine/1962/08/11/issue.html), at 1 (cited by [[w.branch-parting-the-waters]], 628 n.3). See [[cal.1962-07-27.albany]]. Names: Martin Luther King, Abernathy, Anderson, C. B. King.'
     src:
       c: 0cb6aac6
       rows:
         - 'w.branch-parting-the-waters 628–29: all'
         - 'via w.branch-parting-the-waters 628 n.3: all'
-    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, name:anderson-william-g, state:ga, city:albany-ga]
+    tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, name:anderson-william-g, state:ga, city:albany-ga, name:c-b-king]
     time_range:
       - 1962-08-10T13:00Z
       - 1962-08-10T22:00Z
@@ -3630,7 +3884,7 @@ entries:
     src:
       c: dbbf9554
       rows:
-        - 'w.sen-church-alleged-assassination-plots 105, 165–66 and 166 n.1: ?'
+        - 'w.sen-church-alleged-assassination-plots 105, 165–66 and 166 n.1: 1'
         - 'w.beschloss-crisis-years 418: 2'
     tags: [name:mccone-john-a, name:mcnamara-robert-s, a:polity:cu]
   - id: cal.1962-08-10.china-leadership
@@ -3720,6 +3974,11 @@ entries:
     also: [governors]
     c: Haldeman telegraphs the Fair Campaign Practices Committee.
     n: '[[w.ambrose-nixon-1987]], 661 n.45. Check: the substance; Ambrose cites the telegram on the Democrats'' deed leaflet. To check: Haldeman to the Fair Campaign Practices Committee, Aug. 10, 1962, Nixon Vice-Presidential Papers (cited by [[w.ambrose-nixon-1987]], 661 n.45). Names: Haldeman.'
+    src:
+      c: c6d048f0
+      rows:
+        - 'w.ambrose-nixon-1987 661 n.45: all'
+        - 'via x.1962-08-10.haldeman-to-fair-campaign-practices-committee: A'
     tags: [name:haldeman-h-r]
   - id: cal.1962-08-10.china-liu
     when: Aug. 10
@@ -3970,6 +4229,31 @@ entries:
     c: Gislason tells Lahr that Iceland will wait a while longer, watching the Community and its talks with the applicants, and get in touch again once Brussels is clearer.
     n: '[[w.akten-zur-auswartigen-politik]], no. 368, 1575 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gislason, Lahr. Check: the place.'
     tags: [name:gylfi-gislason, name:lahr-rolf, a:polity:is, a:place:brussels]
+  - id: cal.1962-08-10.testing
+    when: Aug. 10
+    date: '1962-08-10'
+    place: washington
+    thread: testing
+    c: Conger of the disarmament agency notes to Brubeck that Seaborg's remarks at the July 26 meeting, involving atomic restricted data, were summarized in a separate memorandum, and that Rusk asked that references to his talk with Gromyko be closely held.
+    n: '[FRUS 1961–63, VII, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v07/d201) (nn.5–6). Made public: FRUS 1961–63, VII (1995). Names: Conger, Brubeck, Seaborg, Rusk, Gromyko. Check: that C. E. Conger of the agency is Clement E. Conger; the place.'
+    tags: [name:conger-clement-e, name:brubeck-william-h, name:seaborg-glenn-t, name:rusk-dean, name:gromyko-andrei]
+  - id: cal.1962-08-10.congo-4
+    when: Aug. 10
+    date: '1962-08-10'
+    place: washington
+    thread: congo
+    also: [intelligence]
+    c: Tweedy sends Bissell the Leopoldville station chief's comments on overt Congo policy, asked for in writing by Bissell, noting that a station chief in the field cannot always know other agencies' plans, so the Africa Division has added comments.
+    n: '[FRUS 1964–68, XXIII, doc. 119](https://history.state.gov/historicaldocuments/frus1964-68v23/d119) (n.1; a condensed version of a paper prepared at headquarters). Made public: FRUS 1964–68, XXIII (2013). Names: Tweedy, Bissell, Devlin. Check: the place.'
+    tags: [name:tweedy-bronson, name:bissell-richard-m-jr, name:devlin-lawrence-r, a:polity:zr]
+  - id: cal.1962-08-10.cuba-4
+    when: Aug. 10
+    date: '1962-08-10'
+    thread: cuba
+    part_of: cal.1962-08-10.cuba
+    c: 'An aide preparing Rusk for the meeting on Cuba notes that Lansdale telephoned to ask for a paper on policy toward a Soviet base in Cuba: "I told him not yet," recalling that it had been decided "the possibility was too remote to waste time on."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 183. Made public: FRUS 1961–63, X (1997). To check: "Thoughts for 2:30 Meeting," Aug. 10, 1962, FRUS 1961–63, X, 921–23 (cited by [[w.schoultz-that-infernal-little-cuban]], 183 n.42). See [[cal.1962-08-10.cuba]]. Names: Rusk, Lansdale.'
+    tags: [name:rusk-dean, name:lansdale-edward-g, a:polity:cu, a:polity:ussr]
   - id: cal.1962-08-11.mississippi
     when: Aug. 11
     date: '1962-08-11'
@@ -3999,7 +4283,7 @@ entries:
     thread: china-tenth-plenum
     also: [china-mao]
     c: 'Beidaihe.{1} Mao at the core group.{2} Hearing that the groups have taken up questions of principle: good. A letter from a Shaanxi commune holds that household contracting shows autumn in a leaf: "I say it can show winter; and winter ends in spring."{3} Not all darkness: the novels of exposure, such as *Guanchang xianxing ji*, Lu Xun called "reproach novels" and no one likes them.{4} Liu Shaoqi, Deng Xiaoping, Chen Yi and Deng Zihui speak;{5} Deng Zihui''s self-criticism.{6} Mao: the January conference''s estimate of the situation was right;{7} those who say eight years to recover should not say so many.{8} Liu says the May conference overrated single farming at 20 percent; nationwide it is 10 percent at most. Mao is harsh with Deng Zihui and raises the old account of cutting 200,000 co-ops. Mao adds a contradiction: copying from abroad against self-reliance.{9} Deng Xiaoping: educating cadres is a great matter, and building the Party''s leading core; some cores have problems.{10} Peng Zhen attends.{11} Mao names Tian Jiaying for criticism, who would have 40 percent collective and 60 percent household contracting.{12} Mao, at the core group: "Either the east wind overpowers the west wind or the west wind the east wind"; Peng Dehuai writes a letter to overturn all that was said before.{13}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 11, 1962. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 559 (Aug. 11, 1962; Liu, in the central group, makes a self-criticism on the assessment of the situation at the May conference and admits that he overestimated the difficulties); [[w.macfarquhar-origins-of-the-cultural]], III, 282, 284 (Liu, defensive, admits that one of his two errors at the May work conference was to state as a foregone conclusion that the 1962 summer harvest would be smaller than the previous year''s; the other, putting private farming at 20 percent of the total); [[w.jianguo-yilai-mao-zedong]], XVI, 343 (Aug. 11, 1962; Mao''s note of Aug. 12: Deng Zihui''s statement at the core group meeting of Aug. 11, that in the last few days he had come to see his go-it-alone views as wrong); [[w.yang-shangkun-riji]], II, 203 (Aug. 11, 1962; the core group, afternoon; the groups to go on meeting the next day; Mao not named); [[w.deng-xiaoping-nianpu-1904]], III, 1721 (Aug. 11, 1962; afternoon; Deng speaks at Mao''s core group: educating cadres a great matter, leading cores too, some cores with problems); [[w.mao-zedong-zhuan]], V, ch. 70 n.45 (Aug. 11: Liu Shaoqi, Deng Xiaoping, Chen Yi and Deng Zihui speak; Mao on the Shaanxi commune letter that household contracting is "autumn from a leaf"; Mao: the January conference''s estimate was right; those who say eight years for recovery should not name so many; Deng Zihui''s self-criticism, harshly met, and the old account of the 200,000 co-ops; Mao adds a contradiction, copying from abroad against self-reliance). [[w.yang-jisheng-mubei]], II, 1128–29 n.35 (Aug. 11: those who do not back the general line and the red banners paint the situation black); [[w.peng-zhen-nianpu-1902]], IV, 210 (Aug. 11, 1962, afternoon; Peng Zhen at the core group, Mao presiding, hearing the groups and on other questions); [[w.mao-zedong-zhuan]], V, ch. 70 n.45. [[w.deng-xiaoping-nianpu-1904]], III, 1721; [[w.peng-zhen-nianpu-1902]], IV, 210; [[w.mao-zedong-zhuan]], V, ch. 70 n.44. [[w.qian-xiangli-lishi-de-bianju]], 270, 273 (Liu''s self-criticism; Mao''s reply); [[w.qian-xiangli-lishi-de-bianju]], 275 (Deng Zihui''s statement); [[w.qian-xiangli-lishi-de-bianju]], 276 (Tian Jiaying named; the book gives no day); [[w.qian-xiangli-lishi-de-bianju]], 276. Made public: 1996. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1074–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 282 n.124); Record of the core group 中心小组会议记录, Central Work Conference, Aug. 11, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.45). See [[cal.1962-08-09.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Chen Yi, Deng Zihui, Lu Xun, Peng Zhen, Tian Jiaying.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 11, 1962. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 559 (Aug. 11, 1962; Liu, in the central group, makes a self-criticism on the assessment of the situation at the May conference and admits that he overestimated the difficulties); [[w.macfarquhar-origins-of-the-cultural]], III, 282, 284 (Liu, defensive, admits that one of his two errors at the May work conference was to state as a foregone conclusion that the 1962 summer harvest would be smaller than the previous year''s; the other, putting private farming at 20 percent of the total); [[w.jianguo-yilai-mao-zedong]], XVI, 343 (Aug. 11, 1962; Mao''s note of Aug. 12: Deng Zihui''s statement at the core group meeting of Aug. 11, that in the last few days he had come to see his go-it-alone views as wrong); [[w.yang-shangkun-riji]], II, 203 (Aug. 11, 1962; the core group, afternoon; the groups to go on meeting the next day; Mao not named); [[w.deng-xiaoping-nianpu-1904]], III, 1721 (Aug. 11, 1962; afternoon; Deng speaks at Mao''s core group: educating cadres a great matter, leading cores too, some cores with problems); [[w.mao-zedong-zhuan]], V, ch. 70 n.45 (Aug. 11: Liu Shaoqi, Deng Xiaoping, Chen Yi and Deng Zihui speak; Mao on the Shaanxi commune letter that household contracting is "autumn from a leaf"; Mao: the January conference''s estimate was right; those who say eight years for recovery should not name so many; Deng Zihui''s self-criticism, harshly met, and the old account of the 200,000 co-ops; Mao adds a contradiction, copying from abroad against self-reliance). [[w.yang-jisheng-mubei]], II, 1128–29 n.35 (Aug. 11: those who do not back the general line and the red banners paint the situation black); [[w.peng-zhen-nianpu-1902]], IV, 210 (Aug. 11, 1962, afternoon; Peng Zhen at the core group, Mao presiding, hearing the groups and on other questions); [[w.mao-zedong-zhuan]], V, ch. 70 n.45. [[w.deng-xiaoping-nianpu-1904]], III, 1721; [[w.peng-zhen-nianpu-1902]], IV, 210; [[w.mao-zedong-zhuan]], V, ch. 70 n.44. [[w.qian-xiangli-lishi-de-bianju]], 270, 273 (Liu''s self-criticism; Mao''s reply); [[w.qian-xiangli-lishi-de-bianju]], 275 (Deng Zihui''s statement); [[w.qian-xiangli-lishi-de-bianju]], 276 (Tian Jiaying named; the book gives no day); [[w.qian-xiangli-lishi-de-bianju]], 276. Made public: 1996. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1074–5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 282 n.124); Record of the core group 中心小组会议记录, Central Work Conference, Aug. 11, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.45). See [[cal.1962-08-09.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Chen Yi, Deng Zihui, Lu Xun, Peng Zhen, Tian Jiaying, Peng Dehuai.'
     src:
       c: 8660ab1a
       rows:
@@ -4019,7 +4303,7 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 270, 273: ?'
         - 'w.qian-xiangli-lishi-de-bianju 275: 6'
         - 'w.qian-xiangli-lishi-de-bianju 276: 12, 13'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:chen-yi, vis:only:prc, name:deng-zihui, name:lu-xun, name:peng-zhen, name:tian-jiaying, a:place:beidaihe, a:place:shaanxi]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:chen-yi, vis:only:prc, name:deng-zihui, name:lu-xun, name:peng-zhen, name:tian-jiaying, a:place:beidaihe, a:place:shaanxi, name:peng-dehuai]
     time_range:
       - 1962-08-11T04:00Z
       - 1962-08-11T10:00Z
@@ -4323,8 +4607,8 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVI, 345 n.6b: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 70: 1'
         - 'w.yang-jisheng-mubei II, 1129 n.36: 1'
-        - 'w.yang-jisheng-tiandi-fanfu I, 77: ?'
         - 'w.qian-xiangli-lishi-de-bianju 275: 1, 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 77: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui, a:place:lushan]
   - id: cal.1962-08-12.china-leadership-3
     when: Aug. 12
@@ -4439,7 +4723,7 @@ entries:
         - 'w.sorensen-kennedy 426–27: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 41: 1, 2, 3'
         - 'w.reeves-president-kennedy 334–35: 1, 2, 3'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1886: ?'
+        - 'w.cq-weekly-report Nov. 1, 1963, 1886: 2'
     tags: [name:kennedy-john-f, name:heller-walter-w, name:dillon-c-douglas]
   - id: cal.1962-08-13.crime-and-hijacking
     when: Aug. 13
@@ -4463,8 +4747,18 @@ entries:
     when: Aug. 13
     date: '1962-08-13'
     thread: cuba
-    c: 'Lansdale to Harvey and the working group, after the meeting of Aug. 10: an outline of an alternate Course B, by objectives and activities under Intelligence, Political, Economic, Psychological, Paramilitary and Military. Harvey to prepare "Intelligence, Political, [words deleted], Economic, (sabotage, limited deception), and Paramilitary." The words deleted, by Harvey''s memorandum of Aug. 14: "including liquidation of leaders."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 161–62 (Lansdale memorandum, Aug. 13, 1962; copies to Hurwitch of State, Harris of Defense and Wilson of USIA); [[w.schlesinger-robert-kennedy-and-his]], 497. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Lansdale to Harvey and members of the working group, Aug. 13, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 161–62). See [[cal.1962-08-10.cuba]]. Names: Lansdale, Harvey.'
+    c: 'Lansdale to Harvey and the working group, after the meeting of Aug. 10: an outline of an alternate Course B, by objectives and activities under Intelligence, Political, Economic, Psychological, Paramilitary and Military.{4} Harvey to prepare "Intelligence, Political, [words deleted], Economic, (sabotage, limited deception), and Paramilitary."{2} The words deleted, by Harvey''s memorandum of Aug. 14: "including liquidation of leaders."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-alleged-assassination-plots]], 161–62 (Lansdale memorandum, Aug. 13, 1962; copies to Hurwitch of State, Harris of Defense and Wilson of USIA); [[w.schlesinger-robert-kennedy-and-his]], 497; [[w.freedman-kennedys-wars]], 158; [[w.schoultz-that-infernal-little-cuban]], 197. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Lansdale to Harvey and members of the working group, Aug. 13, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 161–62). See [[cal.1962-08-10.cuba]]. Names: Lansdale, Harvey.'
+    src:
+      c: 6e6c0f49
+      rows:
+        - 'w.schlesinger-robert-kennedy-and-his 497: 4, 2, 3'
+        - 'w.schoultz-that-infernal-little-cuban 197: 3'
+        - 'w.sen-church-alleged-assassination-plots 161–62: 4, 2, 3'
+        - 'w.freedman-kennedys-wars 158: 4'
     tags: [name:lansdale-edward-g, name:harvey-william-k, a:polity:cu]
   - id: cal.1962-08-13.antisubversion
     when: Aug. 13
@@ -4552,8 +4846,8 @@ entries:
       c: c5ab322c
       rows:
         - 'w.yang-shangkun-riji II, 203: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1722: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 274, 276, 281, 282: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1722: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 274, 276, 281, 282: 1'
         - 'w.qian-xiangli-lishi-de-bianju 274: 2'
         - 'w.qian-xiangli-lishi-de-bianju 276: 3'
         - 'w.qian-xiangli-lishi-de-bianju 281: 4'
@@ -4589,8 +4883,8 @@ entries:
       rows:
         - 'w.mao-zedong-zhuan V, ch. 70: 1'
         - 'via w.mao-zedong-zhuan V, ch.70 n.46: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 211–12: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 766: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 211–12: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 766: 1'
         - 'w.qian-xiangli-lishi-de-bianju 276: 2'
     tags: [polity:prc, name:mao-zedong, name:luo-ruiqing, name:peng-zhen, vis:only:prc, name:deng-zihui, name:zhou-xing, name:qian-rangneng, a:place:beidaihe, a:polity:prc, a:place:jiangxi, a:place:shandong, a:place:henan, a:place:peking]
     time_range:
@@ -4630,8 +4924,17 @@ entries:
     thread: cuba
     follows:
       - cal.1962-08-13.cuba
-    c: 'McCone, having Lansdale''s memorandum, tells Harvey before Elder that assassination cannot be condoned, and Harvey says nothing of the plot against Castro. Shortly after, Elder tells Helms of McCone''s opposition; Helms: "I understand." McCone has called McNamara to have the memorandum withdrawn, and McNamara agrees.'
-    n: '[[w.sen-church-alleged-assassination-plots]], 165–66; [[w.schlesinger-robert-kennedy-and-his]], 497. Helms testifies to no recollection. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Elder, testimony, Aug. 13, 1975, 25, and affidavit, Aug. 26, 1975 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66); McCone, testimony, June 6, 1975, 39 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66); Helms, testimony, Sept. 16, 1975 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66). The order: after [[cal.1962-08-13.cuba]], [[w.sen-church-alleged-assassination-plots]], 165–66 (McCone''s call after receiving Lansdale''s August 13 memorandum). See [[cal.1962-08-14.cuba]]. Names: McCone, Harvey, Elder, Helms, McNamara, Lansdale, Castro. Check: the days: "after receiving Lansdale''s August 13 memorandum."'
+    c: 'McCone, having Lansdale''s memorandum, tells Harvey before Elder that assassination cannot be condoned, and Harvey says nothing of the plot against Castro. Shortly after, Elder tells Helms of McCone''s opposition; Helms: "I understand."{2} McCone has called McNamara to have the memorandum withdrawn, and McNamara agrees.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-alleged-assassination-plots]], 165–66; [[w.schlesinger-robert-kennedy-and-his]], 497; [[w.freedman-kennedys-wars]], 158. Helms testifies to no recollection. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Elder, testimony, Aug. 13, 1975, 25, and affidavit, Aug. 26, 1975 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66); McCone, testimony, June 6, 1975, 39 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66); Helms, testimony, Sept. 16, 1975 (cited by [[w.sen-church-alleged-assassination-plots]], 165–66). The order: after [[cal.1962-08-13.cuba]], [[w.sen-church-alleged-assassination-plots]], 165–66 (McCone''s call after receiving Lansdale''s August 13 memorandum). See [[cal.1962-08-14.cuba]]. Names: McCone, Harvey, Elder, Helms, McNamara, Lansdale, Castro. Check: the days: "after receiving Lansdale''s August 13 memorandum."'
+    src:
+      c: 3abf7034
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 165–66: 2, 3'
+        - 'w.schlesinger-robert-kennedy-and-his 497: 2, 3'
+        - 'w.freedman-kennedys-wars 158: 3'
     tags: [name:mccone-john-a, name:harvey-william-k, name:elder-walter, name:helms-richard, name:mcnamara-robert-s, name:lansdale-edward-g, name:castro-fidel]
   - id: cal.1962-08-13.cuba-3
     when: Aug. 13
@@ -4744,21 +5047,39 @@ entries:
     c: 'French embassies telegraph on a four-power Western foreign ministers'' meeting in New York: Washington on Aug. 13 and 17, London on Aug. 13, Bonn on Aug. 15.'
     n: '[[w.ddf-1962]], II, no. 55, 147 n.4. Made public: [[w.ddf-1962]] (1999). To check: Washington''s telegrams 4450–4451 and 4550–51, London''s 3129, Bonn''s 3871–72 (cited by [[w.ddf-1962]], II, 147 n.4).'
     tags: [a:place:new-york-city, a:place:washington, a:place:london, a:place:bonn, a:polity:fr]
+  - id: cal.1962-08-13.berlin-and-vienna-6
+    when: Aug. 13
+    date: '1962-08-13'
+    place: west-berlin
+    thread: berlin-and-vienna
+    c: The first anniversary of the Wall, a particularly tense day, passes, in a time of anger at East German police firing on would-be refugees, of abuse and shots across no-man's-land and explosions set off against the Wall.
+    n: '[[w.freedman-kennedys-wars]], 118. To check: Memorandum, Aug. 31, 1962, FRUS 1961–63, XV, 290–95 (cited by [[w.freedman-kennedys-wars]], 118 n.17).'
+    tags: [a:polity:ddr]
+  - id: cal.1962-08-13.testing
+    when: Aug. 13
+    date: '1962-08-13'
+    place: washington
+    thread: testing
+    c: Brubeck notes to Swank that the Secretariat will get a copy of the memorandum with Seaborg's remarks if Rusk wants to read it.
+    n: '[FRUS 1961–63, VII, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v07/d201) (n.5: no answer from Rusk has been found). Made public: FRUS 1961–63, VII (1995). Names: Brubeck, Swank, Seaborg, Rusk. Check: the place.'
+    tags: [name:brubeck-william-h, name:swank-emory-c, name:seaborg-glenn-t, name:rusk-dean]
   - id: cal.1962-08-14.rules
     when: Aug. 14
     date: '1962-08-14'
     place: washington
     thread: rules
-    c: Senate invokes cloture on the communications satellite bill, [63–27](https://voteview.com/rollcall/RS0870318), against a liberal filibuster.{1} The first since 1927.{2} Signed Aug. 31, [76 Stat. 419](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg419.pdf).{3}
+    c: Senate invokes cloture on the communications satellite bill, [63–27](https://voteview.com/rollcall/RS0870318), against a liberal filibuster.{1} The first since 1927.{2} Signed Aug. 31.{3}
+    us_laws:
+      87-624: communications satellite bill
     n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the Communication Satellite Act of 1962 as a basis of American objectives). [FRUS 1964–68, XXXIV, doc. 79](https://history.state.gov/historicaldocuments/frus1964-68v34/d79) (Marks in 1966: the premise of the Act, a worldwide system with the United States taking the lead). Senate cloture table (see [[cal.1961-09-19.rules]]). [[w.mann-walls-of-jericho]], 327 (the footnote: 63–27, the first since 1927); [[w.obrien-no-final-victories]], 133 (Aug. 14: cloture 63 to 27, three votes to spare, the first time since 1927 and the fifth in history; of the twenty-two senators of the eleven Confederate States, fifteen against, two for, five not voting; the five who stayed away gave the margin; not the signing); [[w.cq-weekly-report]], Nov. 8, 1963, 1911 (the cloture, 63-27). The Senate sat from noon to 4:56 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D461](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=459). Names: Kefauver, Morse, Gore.'
     src:
-      c: 299ac7bf
+      c: 05c08049
       rows:
         - 'https://voteview.com/rollcall/RS0870318: 1'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg419.pdf: 3'
         - 'w.mann-walls-of-jericho 327: 1, 2'
         - 'w.obrien-no-final-victories 133: 1, 2'
-        - 'w.cq-weekly-report Nov. 8, 1963, 1911: ?'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1911: 1'
     tags: [name:kennedy-john-f, name:kefauver-estes, name:morse-wayne, name:gore-albert-sr]
     short: cloture invoked on the satellite bill
     time_range:
@@ -4804,7 +5125,7 @@ entries:
       rows:
         - 'w.perlstein-before-the-storm 183: all'
         - 'via w.perlstein-before-the-storm 183 n.3: all'
-    tags: [name:goldwater-barry-m, state:wa]
+    tags: [name:goldwater-barry-m, state:wa, a:place:washington-state]
   - id: cal.1962-08-14.republican-party-2
     when: Aug. 14
     date: '1962-08-14'
@@ -4842,8 +5163,16 @@ entries:
     when: Aug. 14
     date: '1962-08-14'
     thread: cuba
-    c: 'Harvey to Helms, with Lansdale''s memorandum, "including liquidation of leaders" excised: "The question of assassination, particularly of Fidel Castro, was brought up by Secretary McNamara at the meeting of the Special Group (Augmented) in Secretary Rusk''s office on 10 August. It was the obvious consensus at that meeting, in answer to a comment by Mr. Ed Murrow, that this is not a subject which has been made a matter of official record." He has told Lansdale''s office "the inadmissability and stupidity of putting this type of comment in writing in such a document," and that the CIA "would write no document pertaining to this and would participate in no open meeting discussing it."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 162 (Memo, Harvey to Helms, Aug. 14, 1962). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to Helms, Aug. 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 162). See [[cal.1962-08-10.cuba]]; [[cal.1962-08-13.cuba]]. Names: Harvey, Helms, Castro, McNamara, Rusk, Murrow, Lansdale.'
+    c: 'Harvey to Helms, with Lansdale''s memorandum, "including liquidation of leaders" excised: "The question of assassination, particularly of Fidel Castro, was brought up by Secretary McNamara at the meeting of the Special Group (Augmented) in Secretary Rusk''s office on 10 August. It was the obvious consensus at that meeting, in answer to a comment by Mr. Ed Murrow, that this is not a subject which has been made a matter of official record."{2} He has told Lansdale''s office "the inadmissability and stupidity of putting this type of comment in writing in such a document," and that the CIA "would write no document pertaining to this and would participate in no open meeting discussing it."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.sen-church-alleged-assassination-plots]], 162 (Memo, Harvey to Helms, Aug. 14, 1962); [[w.schoultz-that-infernal-little-cuban]], 197. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Harvey to Helms, Aug. 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 162). See [[cal.1962-08-10.cuba]]; [[cal.1962-08-13.cuba]]. Names: Harvey, Helms, Castro, McNamara, Rusk, Murrow, Lansdale.'
+    src:
+      c: c5cc106c
+      rows:
+        - 'w.schoultz-that-infernal-little-cuban 197: 2'
+        - 'w.sen-church-alleged-assassination-plots 162: 2, 3'
     tags: [name:harvey-william-k, name:helms-richard, name:castro-fidel, name:mcnamara-robert-s, name:rusk-dean, name:murrow-edward-r, name:lansdale-edward-g]
   - id: cal.1962-08-14.china-leadership
     when: Aug. 14
@@ -5197,7 +5526,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 276 n.88a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 276 n.88b: ?'
         - 'w.yang-shangkun-riji II, 204: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1722: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1722: 2'
         - 'w.mao-zedong-zhuan V, ch. 70 n.47: 2, 4'
         - 'via w.mao-zedong-zhuan V, ch.70 n.47: 2, 4'
         - 'w.yang-jisheng-mubei II, 1128–29 n.35: 2'
@@ -5627,15 +5956,28 @@ entries:
     c: Harriman agrees that Stevenson should come to Washington for consultations.
     n: '[FRUS 1961–63, XXIII, doc. 374](https://history.state.gov/historicaldocuments/frus1961-63v23/d374) (n.10). Made public: FRUS 1961–63, XXIII (1994). To check: State to Manila, Aug. 15, 1962, telegram 210, Central Files, 211.9641/8–1562 (cited by FRUS 1961–63, XXIII, doc. 374 n.10). Names: Harriman, Stevenson.'
     tags: [name:harriman-w-averell, name:stevenson-william-e, a:place:washington, a:polity:ph]
+  - id: cal.1962-08-15.testing
+    when: Aug. 15
+    date: '1962-08-15'
+    place: washington
+    thread: testing
+    also: [intelligence]
+    follows:
+      - cal.1962-07-21.testing-2
+    c: Rusk answers NSAM 174 in a memorandum to the President.
+    n: '[FRUS 1961–63, VII, doc. 204](https://history.state.gov/historicaldocuments/frus1961-63v07/d204) (Kennedy Library, NSF, Kaysen Series, Nuclear Testing; Secret; n.1). Made public: FRUS 1961–63, VII (1995). To check: Rusk''s Aug. 15 memorandum, Department of State, S/S-NSC Files, Lot 72 D 316 (cited by FRUS 1961–63, VII, doc. 204 n.1). Names: Rusk, Kennedy.'
+    tags: [name:rusk-dean, name:kennedy-john-f]
   - id: cal.1962-08-16.conservation
     when: Aug. 16–18
     date: '1962-08-16'
     time: 1962-08-16T13:30Z
     thread: conservation
-    c: Fryingpan–Arkansas project signed, [76 Stat. 389](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg389.pdf).{1} Aug. 17, Kennedy at Pueblo and at the dedication of the Oahe Dam on the Missouri at Pierre, S.D.; Aug. 18, at the ground-breaking for the San Luis Dam at Los Banos, Cal., with Brown, and at Fresno, after inspecting the western projects.{2}
+    c: Fryingpan–Arkansas project signed.{1} Aug. 17, Kennedy at Pueblo and at the dedication of the Oahe Dam on the Missouri at Pierre, S.D.; Aug. 18, at the ground-breaking for the San Luis Dam at Los Banos, Cal., with Brown, and at Fresno, after inspecting the western projects.{2}
+    us_laws:
+      87-590: Fryingpan–Arkansas project
     n: 'Remarks Upon Signing Bill Authorizing the Fryingpan-Arkansas Project, [1962 Pub. Papers 620](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=680) (Aug. 16, 1962); Remarks in Pueblo, Colorado Following Approval of the Fryingpan-Arkansas Project, [1962 Pub. Papers 625](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=685); Remarks at the Dedication of the Oahe Dam, Pierre, South Dakota, [1962 Pub. Papers 621](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=681) (Aug. 17, 1962); Remarks in Los Banos, California, at the Ground-Breaking Ceremonies for the San Luis Dam, [1962 Pub. Papers 627](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=687); Remarks at the Air Terminal in Fresno, California, After Inspecting Western Conservation Projects, [1962 Pub. Papers 630](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=690) (Aug. 18, 1962). [[w.peirce-mountain-states-of-america]], 55 (the project authorized, 1962: $202 million, 70,000 acre-feet a year under the Divide to the Arkansas). The time is the first day''s. To check: [[w.smith-john-kennedy-stewart-udall]]. See [[cal.1961-02-23.conservation]]. Names: Brown.'
     src:
-      c: 27a71063
+      c: b95388c0
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=680: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=685: 1, 2'
@@ -5677,15 +6019,16 @@ entries:
     date: '1962-08-16'
     place: washington
     thread: cuba
-    c: 'The Special Group (Augmented) on Mongoose, by McCone''s memorandum: Guantánamo not to be used; Bundy''s "strong reservations" on Navy submarines, some on overflights;{1} Bundy raises the "noise level," McCone that the planned operations would raise it a great deal.{2} "In general the meeting was unsatisfactory."{3}'
-    n: '[FRUS 1961–63, X, doc. 378](https://history.state.gov/historicaldocuments/frus1961-63v10/d378). [[w.preston-war-council]], 64 (the "noise level"). Names: McCone, Bundy, Lemnitzer.'
+    c: 'The Special Group (Augmented) on Mongoose, by McCone''s memorandum: Guantánamo not to be used; Bundy''s "strong reservations" on Navy submarines, some on overflights;{1} Bundy raises the "noise level," McCone that the planned operations would raise it a great deal.{2} "In general the meeting was unsatisfactory."{3} U. Alexis Johnson opposes any violent sabotage and Taylor worries that junior officers have seized too much control; McCone writes that "very considerable reservation exists as to just where we are going."{4}'
+    n: '[FRUS 1961–63, X, doc. 378](https://history.state.gov/historicaldocuments/frus1961-63v10/d378). [[w.preston-war-council]], 64 (the "noise level"); [[w.schoultz-that-infernal-little-cuban]], 181. Names: McCone, Bundy, Lemnitzer, U. Alexis Johnson, Taylor.'
     src:
-      c: c7431fbb
+      c: 850b52a9
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d378: 1, 2, 3'
         - 'w.preston-war-council 64: 2'
         - 'via w.preston-war-council 64 n.32d: 1, 2, 3'
-    tags: [name:mccone-john-a, name:bundy-mcgeorge, name:lemnitzer-lyman-l, a:place:guantanamo, a:polity:cu]
+        - 'w.schoultz-that-infernal-little-cuban 181: 4'
+    tags: [name:mccone-john-a, name:bundy-mcgeorge, name:lemnitzer-lyman-l, a:place:guantanamo, a:polity:cu, name:johnson-u-alexis, name:taylor-maxwell]
     time_range:
       - 1962-08-16T13:00Z
       - 1962-08-16T21:00Z
@@ -6029,19 +6372,31 @@ entries:
     c: Simson sends a list of permanent delegates and staff at UNESCO, adding that the Executive Board holds, besides himself, seven ambassadors, four former ministers, a state secretary, a ministry department head, an envoy and three professors, among them Morocco's university rector, France's Bibliothèque Nationale director, George Shuster for the United States, Indira Gandhi for India and a former woman senator for the Philippines.
     n: '[[w.akten-zur-auswartigen-politik]], no. 387, 1672 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Simson, Shuster, Gandhi.'
     tags: [name:otto-georg-von-simson, name:gandhi-indira, name:george-n-shuster, a:polity:ma, a:polity:fr, a:polity:us, a:polity:in, a:polity:ph]
+  - id: cal.1962-08-16.vietnam
+    when: Aug. 16
+    date: '1962-08-16'
+    thread: vietnam
+    also: [vietnam-saigon]
+    c: 'Mendenhall writes that "we cannot win the war with the Diem-Nhu methods, and we cannot change those methods no matter how much pressure we put on them": recommendation, "get rid of Diem, Mr. and Mrs. Nhu and the rest of the Ngo family."'
+    n: '[[w.freedman-kennedys-wars]], 378. To check: Mendenhall, "Vietnam—Assessments and Recommendations," Aug. 16, 1962, FRUS 1961–63, II, 598 (cited by [[w.freedman-kennedys-wars]], 483 n.28). Names: Mendenhall, Diệm, Nhu.'
+    tags: [name:mendenhall-joseph-a, name:ngo-dinh-diem, name:ngo-dinh-nhu]
   - id: cal.1962-08-17.berlin-and-vienna
     when: Aug. 17
     date: '1962-08-17'
     place: berlin
     thread: berlin-and-vienna
-    c: Peter Fechter, eighteen, shot at the wall. Dies unaided in sight of the West. Riots in West Berlin.{1} He lies there in agony an hour. The West Berlin demonstrators turn against Soviet soldiers and in some measure against the American troops, criticized for passivity.{2} A building worker, he is shot trying to escape from East Berlin with a friend of the same age and bleeds to death on the death strip.{3}
-    n: 'FRUS 1961–63, XV, docs. [95](https://history.state.gov/historicaldocuments/frus1961-63v15/d95), [96](https://history.state.gov/historicaldocuments/frus1961-63v15/d96). [[w.ddf-1962]], II, no. 64, 164 and 164 n.2. [[w.akten-zur-auswartigen-politik]], no. 332, 1451 n.18. See [[cal.1961-08-13.berlin-and-vienna]]. Names: Fechter.'
+    c: Peter Fechter, eighteen, shot at the wall.{4} Dies unaided in sight of the West. Riots in West Berlin.{5} He lies there in agony an hour. The West Berlin demonstrators turn against Soviet soldiers and in some measure against the American troops, criticized for passivity.{2} A building worker, he is shot trying to escape from East Berlin with a friend of the same age and bleeds to death on the death strip.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: 'FRUS 1961–63, XV, docs. [95](https://history.state.gov/historicaldocuments/frus1961-63v15/d95), [96](https://history.state.gov/historicaldocuments/frus1961-63v15/d96). [[w.ddf-1962]], II, no. 64, 164 and 164 n.2. [[w.akten-zur-auswartigen-politik]], no. 332, 1451 n.18. [[w.freedman-kennedys-wars]], 118. See [[cal.1961-08-13.berlin-and-vienna]]. Names: Fechter.'
     src:
       c: d25c11cd
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d95: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d95: 4, 5'
         - 'w.ddf-1962 II, no. 64, 164 and 164 n.2: 2'
         - 'w.akten-zur-auswartigen-politik no. 332, 1451 n.18: 3'
+        - 'w.freedman-kennedys-wars 118: 4'
     tags: [name:fechter-peter, a:place:west-berlin, a:place:east-berlin, a:polity:ussr]
   - id: cal.1962-08-17.economy
     when: Aug. 17
@@ -6095,17 +6450,22 @@ entries:
     date: '1962-08-17'
     thread: china-tenth-plenum
     also: [china-famine]
-    c: 'The Central Work Conference''s center group, Aug. 17: Peng Zhen attends.{2} Mao presides. Li Xiannian: grain imports 5.4 million tons last year, 4.7 this; free-market prices halved, porks by half, grains further. On whether grain, cotton and oil may enter the free market, Mao: "Better let it come out in the open"; Liu agrees. To Li: "For the situation let Tan Zhenlin speak; for the difficulties, you."{3} Zhou Enlai speaks to the center group (below).{5}'
+    c: 'The Central Work Conference''s center group, Aug. 17: Peng Zhen attends.{2} Mao presides. Li Xiannian: grain imports 5.4 million tons last year, 4.7 this; free-market prices halved, porks by half, grains further.{6} On whether grain, cotton and oil may enter the free market, Mao: "Better let it come out in the open"; Liu agrees.{8} To Li: "For the situation let Tan Zhenlin speak; for the difficulties, you."{9} Zhou Enlai speaks to the center group (below).{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
+      '8': '7'
+      '9': '7'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 493 (Aug. 17, 1962); [[w.yang-shangkun-riji]], II, 204 (Aug. 17, 1962; 2 to 5 p.m.; Zhou Enlai not named); [[w.mao-zedong-zhuan]], V, ch. 70 n.48 (Aug. 17, the core group, Mao present, the conference turning to commerce, prices and grain; Li Xiannian and Zhou Enlai speak; Mao: a lifetime of war and he forgot the class struggle, now not bloody as then; Li: purchases less, imports 5.4 million tons last year, 4.7 this; free-market prices halved, grain''s to a quarter; Mao: supply and demand; have Tan Zhenlin speak of the situation and Li of the difficulties, an occupational disease). Continues 494. [[w.peng-zhen-nianpu-1902]], IV, 212 (Aug. 17, 1962, afternoon; Peng Zhen at the core group, Mao presiding, hearing the groups; Li Xiannian asks whether grain, cotton and oil may enter the free market; Mao: better let it, since the free market exists and trades, let it come into the open and move grain); [[w.peng-zhen-nianpu-1902]], IV, 212; [[w.mao-zedong-zhuan]], V, ch. 70 at n.48. [[w.peng-zhen-nianpu-1902]], IV, 212 (Mao on the free market); [[w.jian-zhou-enlai]], 469. Made public: 1997. To check: Record of the core group 中心小组会议记录, Central Work Conference, Aug. 17, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.48); Zhou''s speech at the Beidaihe Conference, August 17, 1962 (cited by [[w.jian-zhou-enlai]], 469 n.21a); [[w.zhou-enlai-zhuan-1949]], 691 (cited by [[w.jian-zhou-enlai]], 469 n.21b). Names: Zhou Enlai, Peng Zhen, Li Xiannian, Tan Zhenlin, Liu Shaoqi.'
     src:
       c: 7a2fb2b7
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 493: ?'
-        - 'w.yang-shangkun-riji II, 204: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70 n.48: ?'
         - 'via x.1962-08-17.zhou-speech-beidaihe: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70 at n.48: 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 212: 2, 3'
+        - 'w.mao-zedong-zhuan V, ch. 70 at n.48: 6, 8, 9'
+        - 'w.peng-zhen-nianpu-1902 IV, 212: 2, 6, 8, 9'
+        - 'w.zhou-enlai-nianpu-1949 II, 493: date'
+        - 'w.yang-shangkun-riji II, 204: date'
+        - 'w.mao-zedong-zhuan V, ch. 70 n.48: 6, 9, 5'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liu-shaoqi, name:peng-zhen, name:li-xiannian, name:tan-zhenlin, ok:note-substance]
     time_range:
       - 1962-08-17T04:00Z
@@ -6442,6 +6802,20 @@ entries:
     c: Kayibanda, with his chief ministers, receives Barbey's credentials. They have looked to France for years, he says, and are glad that France decided by July 1 to open an embassy. The people are poor and the country needs much technical aid, in which he hopes France will share. He hopes Rwanda will soon join the family of states of the Community, for joint work of collaboration and mutual aid.
     n: '[[w.ddf-1962]], II, no. 53, 145. Made public: [[w.ddf-1962]] (1999). Names: Kayibanda, Barbey.'
     tags: [name:kayibanda-gregoire, name:marc-barbey, a:polity:fr, a:polity:rw]
+  - id: cal.1962-08-17.cuba
+    when: Aug. 17
+    date: '1962-08-17'
+    thread: cuba
+    c: 'Lansdale apologizes to Bundy by hand: "It''s no easy thing to make the big organizations come up with practical answers, although I''ll keep trying."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 181. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Lansdale to McGeorge Bundy, Aug. 17, 1962 (cited by [[w.schoultz-that-infernal-little-cuban]], 181 n.35). Names: Lansdale, Bundy.'
+    tags: [name:lansdale-edward-g, name:bundy-mcgeorge, a:polity:cu]
+  - id: cal.1962-08-17.cuba-2
+    when: Aug. 17
+    date: '1962-08-17'
+    thread: cuba
+    c: Harvey warns Lansdale that Moscow might use Cuba as a military base.
+    n: '[[w.schoultz-that-infernal-little-cuban]], 183. Made public: FRUS 1961–63, X (1997). To check: Harvey to Lansdale, Aug. 17, 1962, FRUS 1961–63, X, 942 (cited by [[w.schoultz-that-infernal-little-cuban]], 184 n.43). Names: Harvey, Lansdale.'
+    tags: [name:harvey-william-k, name:lansdale-edward-g, a:place:moscow, a:polity:cu]
   - id: cal.1962-08-18.vietnam
     when: Aug. 18
     date: '1962-08-18'
@@ -6526,7 +6900,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 18, 1962: 1'
         - 'w.jianguo-yilai-mao-zedong XVI, 361: 1'
         - 'via w.jianguo-yilai-mao-zedong XVI, 361 n.1: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 212: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 212: 1'
         - 'w.jian-zhou-enlai 479: 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 361 n.2: 3'
     tags: [polity:prc, polity:roc, polity:in, name:mao-zedong, vis:only:prc, name:peng-zhen, name:yang-shangkun, a:polity:in, a:place:beidaihe]
@@ -6614,7 +6988,7 @@ entries:
     thread: berlin-and-vienna
     also: [west-germany]
     c: West Berlin demonstrations over Fechter's death, American soldiers abused too; demonstrators stone a bus carrying the Soviet relief for the Red Army memorial on the Strasse des 17. Juni.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 332, 1451–52 n.20 ("Empörung über die Bluttat in Berlin", *Süddeutsche Zeitung*, Aug. 20, 1962, 1–2). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Süddeutsche Zeitung*, Aug. 20, 1962 (cited there). See [[cal.1962-08-17.berlin-and-vienna]]. Names: Fechter.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 332, 1451–52 n.20 ("Empörung über die Bluttat in Berlin", *Süddeutsche Zeitung*, Aug. 20, 1962, 1–2). [[w.freedman-kennedys-wars]], 118. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Süddeutsche Zeitung*, Aug. 20, 1962 (cited there). See [[cal.1962-08-17.berlin-and-vienna]]. Names: Fechter.'
     tags: [name:fechter-peter, a:place:west-berlin, a:polity:ussr]
   - id: cal.1962-08-18.europe-and-the-alliance
     when: Aug. 18
@@ -6849,13 +7223,13 @@ entries:
     thread: robert-kennedy
     also: [crime-and-hijacking]
     c: Evans to Robert Kennedy, for Hoover, of an allegation of an affair in El Paso. Kennedy has never been to El Paso; the allegations about him and Marilyn Monroe, a friend of his sister's, "had a way of growing beyond any semblance of the truth." By Evans's memorandum.
-    n: '[[w.thomas-robert-kennedy]], 193–94. To check: Evans to Belmont, Aug. 20, 1962, Hoover Official and Confidential files, FBI (cited by [[w.thomas-robert-kennedy]], 193 n.). Names: Evans, Hoover, Robert Kennedy.'
+    n: '[[w.thomas-robert-kennedy]], 193–94. To check: Evans to Belmont, Aug. 20, 1962, Hoover Official and Confidential files, FBI (cited by [[w.thomas-robert-kennedy]], 193 n.). Names: Evans, Hoover, Robert Kennedy, Marilyn Monroe.'
     src:
       c: 46039c81
       rows:
         - 'w.thomas-robert-kennedy 193–94: all'
         - 'via x.1962-08-20.evans-to-belmont-el-paso: all'
-    tags: [name:evans-courtney-a, name:hoover-j-edgar, name:kennedy-robert-f, a:place:el-paso]
+    tags: [name:evans-courtney-a, name:hoover-j-edgar, name:kennedy-robert-f, a:place:el-paso, name:marilyn-monroe]
     time_range:
       - 1962-08-20T13:00Z
       - 1962-08-20T21:00Z
@@ -6905,13 +7279,15 @@ entries:
     when: Aug. 20
     date: '1962-08-20'
     thread: cuba
-    c: 'Taylor to the President: the Special Group (Augmented) sees no likelihood that Castro''s government will be overturned by internal means without direct United States military intervention, and favors a more aggressive Mongoose program.{1} The aim, he tells him, should be to make the Castro regime fail rather than to overthrow it.{2}'
-    n: '[[w.sen-church-alleged-assassination-plots]], 147 (Memo, Taylor to the President, Aug. 20, 1962); [[w.beschloss-crisis-years]], 412. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo, Taylor to the President, Aug. 20, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 147). See [[cal.1962-08-10.cuba]]. Names: Taylor, Castro.'
+    c: 'Taylor to the President: the Special Group (Augmented) sees no likelihood that Castro''s government will be overturned by internal means without direct United States military intervention, and favors a more aggressive Mongoose program.{1} The aim, he tells him, should be to make the Castro regime fail rather than to overthrow it.{2} The group would now further contain, undermine and discredit the regime and isolate it from other Hemisphere nations, with intelligence first.{3}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 147 (Memo, Taylor to the President, Aug. 20, 1962); [[w.beschloss-crisis-years]], 412; [[w.freedman-kennedys-wars]], 160; [[w.schoultz-that-infernal-little-cuban]], 182. Made public: the Church Committee''s interim report, Nov. 20, 1975. Check: FRUS 1961–63, X, doc. 380, and Freedman (160) date Taylor''s memorandum Aug. 17. To check: Memo, Taylor to the President, Aug. 20, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 147). See [[cal.1962-08-10.cuba]]. Names: Taylor, Castro.'
     src:
-      c: 46ca8af5
+      c: 6bd12565
       rows:
-        - 'w.sen-church-alleged-assassination-plots 147: ?'
+        - 'w.sen-church-alleged-assassination-plots 147: 1'
         - 'w.beschloss-crisis-years 412: 1, 2'
+        - 'w.schoultz-that-infernal-little-cuban 182: 1'
+        - 'w.freedman-kennedys-wars 160: 1, 3'
     tags: [name:taylor-maxwell, name:castro-fidel, a:polity:us]
   - id: cal.1962-08-20.soviet-union-leadership
     when: Aug. 20
@@ -6938,19 +7314,19 @@ entries:
     place: beidaihe
     thread: china-tenth-plenum
     also: [china-liu]
-    c: Beidaihe.{1} Liu Shaoqi asks in the central group how the conference is to be conveyed.{2} The conference discussed class and class struggle; to speak of them touches very many matters and in conveying it the education of cadres must be linked, to good effect; but in practice it is a complicated question, and linking everything to class struggle, as with private plots, the responsibility system and contracting output to households, can cause a reaction. Class analysis cannot easily be applied to all; the question needs study, and the scope of conveyance should be fixed.{3} Mao agrees with Liu's view.{4}
+    c: 'Beidaihe.{1} Liu Shaoqi asks in the central group how the conference is to be conveyed.{2} The conference discussed class and class struggle; to speak of them touches very many matters and in conveying it the education of cadres must be linked, to good effect; but in practice it is a complicated question, and linking everything to class struggle, as with private plots, the responsibility system and contracting output to households, can cause a reaction. Class analysis cannot easily be applied to all; the question needs study, and the scope of conveyance should be fixed.{3} Mao agrees with Liu''s view.{4} Deng Xiaoping, on private plots: hills and flat land are to be cleared with care for forests and soil.{5}'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 559 (Aug. 20, 1962); [[w.yang-shangkun-riji]], II, 205 (Aug. 20, 1962; the core group, 3 to 6 p.m.; the regions report their views on commerce); [[w.deng-xiaoping-nianpu-1904]], III, 1722 (Aug. 20, 1962; afternoon; Deng at Mao''s core group: on private plots, hills and plains to be cleared with care for forests and soil); [[w.mao-zedong-zhuan]], V, ch. 70 n.50 (Aug. 20, the last core-group meeting: Liu Shaoqi on how to convey the conference, wide or narrow; Mao: the questions must be made clear without hurting people, and by reasoning; he agrees). [[w.yang-jisheng-mubei]], II, 1129 n.35 (Aug. 20: two years and more of talk of difficulty and darkness; to speak of the bright is no longer lawful; Mao''s words at the core group); [[w.peng-zhen-nianpu-1902]], IV, 212–13 (Aug. 20, 1962, afternoon; Peng Zhen at the last core group, Mao presiding, hearing the groups on finance and trade); [[w.qian-xiangli-lishi-de-bianju]], 273 (a core group meeting that day). Made public: 1996. To check: Record of the core group 中心小组会议记录, Central Work Conference, Aug. 20, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.50). Names: Liu Shaoqi, Mao Zedong.'
     src:
-      c: 6eeb0868
+      c: 7eb04ba4
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 559: 1, 2, 3, 4'
         - 'w.yang-shangkun-riji II, 205: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1722: ?'
         - 'w.mao-zedong-zhuan V, ch. 70 n.50: 2, 4'
         - 'via w.mao-zedong-zhuan V, ch.70 n.50: 2, 4'
         - 'w.yang-jisheng-mubei II, 1129 n.35: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 212–13: ?'
         - 'w.qian-xiangli-lishi-de-bianju 273: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1722: 5'
     tags: [polity:prc, name:liu-shaoqi, name:mao-zedong, vis:only:prc, a:place:beidaihe]
     time_range:
       - 1962-08-20T04:00Z
@@ -7277,8 +7653,19 @@ entries:
     thread: east-germany
     also: [europe-and-the-alliance, west-germany]
     c: Walther reports that the American representative on NATO's political committee is told to show sympathy for Italy's request for travel documents for East German professors, Washington leaning to more contact with the Zone's scholars, and the rules perhaps being eased as for athletes.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 405, 1748 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, telegram 836 of Aug. 20 (cited there). Names: Walther.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 405, 1748 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Walther.'
     tags: [name:gebhard-von-walther, a:polity:it, a:place:washington, a:polity:ddr]
+  - id: cal.1962-08-20.foreign-aid
+    when: Aug. 20
+    date: '1962-08-20'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america-venezuela, latin-america-guatemala]
+    follows:
+      - cal.1962-08.foreign-aid-3
+    c: Rusk writes Ambassadors Bell in Guatemala and Stewart in Venezuela of the first team's visits.
+    n: 'Editorial Note, [FRUS 1961–63, XXV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v25/d20). Made public: FRUS 1961–63, XXV (2001). To check: letters from Rusk to Bell and to Stewart, Aug. 20, 1962, National Archives, RG 59, S/S-NSC Files, Lot 72 D 316, NSAM No. 173 (cited by FRUS 1961–63, XXV, doc. 20). Names: Rusk, Bell, Stewart.'
+    tags: [name:rusk-dean, name:bell-john-o, name:stewart-c-allen, a:polity:gt, a:polity:ve]
   - id: cal.1962-08-21.economy
     when: Aug. 21
     date: '1962-08-21'
@@ -7324,15 +7711,17 @@ entries:
     place: washington
     thread: cuba
     also: [berlin-and-vienna]
-    c: 'Rusk''s office, noon: Rusk, McNamara, U. Alexis Johnson, Robert Kennedy, McCone, Taylor, Lemnitzer and Bundy on the latest intelligence from Cuba, by McCone''s memorandum for the file.{1} Blockades discussed;{2} State and Bundy for the White House see Cuba tied to Berlin: "a blockade of Cuba would automatically bring about a blockade of Berlin."{3}'
-    n: '[FRUS 1961–63, X, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v10/d382). [[w.preston-war-council]], 64; [[w.thomas-robert-kennedy]], 204–05 (McCone''s notes: "the Attorney General queried the meeting as to what other aggressive steps could be taken"; an action against Guantánamo to permit retaliation). Names: Rusk, McNamara, U. Alexis Johnson, Robert Kennedy, McCone, Taylor, Lemnitzer, Bundy.'
+    c: 'Rusk''s office, noon: Rusk, McNamara, U. Alexis Johnson, Robert Kennedy, McCone, Taylor, Lemnitzer and Bundy on the latest intelligence from Cuba, by McCone''s memorandum for the file.{1} Blockades discussed;{2} State and Bundy for the White House see Cuba tied to Berlin: "a blockade of Cuba would automatically bring about a blockade of Berlin."{3} McNamara: "every possible aggressive action" in intelligence, sabotage and guerrilla warfare, "utilizing Cubans"; McCone agrees it can be done but finds results disappointing; Bundy weighs an invasion''s costs elsewhere. The meeting, by McCone''s minutes, is "inconclusive."{4}'
+    n: '[FRUS 1961–63, X, doc. 382](https://history.state.gov/historicaldocuments/frus1961-63v10/d382). [[w.preston-war-council]], 64; [[w.thomas-robert-kennedy]], 204–05 (McCone''s notes: "the Attorney General queried the meeting as to what other aggressive steps could be taken"; an action against Guantánamo to permit retaliation); [[w.freedman-kennedys-wars]], 164; [[w.schoultz-that-infernal-little-cuban]], 181. Names: Rusk, McNamara, U. Alexis Johnson, Robert Kennedy, McCone, Taylor, Lemnitzer, Bundy.'
     src:
-      c: 7f18e381
+      c: 6bef1f90
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d382: 1, 2, 3'
         - 'w.preston-war-council 64: 2'
         - 'via w.preston-war-council 64 n.32e: 2'
         - 'w.thomas-robert-kennedy 204–05: 1'
+        - 'w.schoultz-that-infernal-little-cuban 181: 4'
+        - 'w.freedman-kennedys-wars 164: 1, 2, 3'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-u-alexis, name:kennedy-robert-f, name:mccone-john-a, name:taylor-maxwell, name:lemnitzer-lyman-l, name:bundy-mcgeorge, a:polity:cu, a:place:berlin]
   - id: cal.1962-08-21.china-leadership
     when: Aug. 21
@@ -7624,14 +8013,25 @@ entries:
     c: 'Carstens tells the NATO delegation Bonn sees no reason to back a loosening of the travel-document bar: with the West weighing countermeasures to a separate peace and a GDR passport and visa requirement, it is a particularly bad time to ask whether the bar on East German scholars can be lifted.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 405, 1748–49 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Carstens, instruction 562 of Aug. 21 (cited there). Names: Carstens. Check: the place.'
     tags: [name:carstens-karl, a:place:bonn, a:polity:ddr]
+  - id: cal.1962-08-21.intelligence
+    when: Aug. 21
+    date: '1962-08-21'
+    place: new-york-city
+    thread: intelligence
+    also: [antisubversion, civil-rights-organizations]
+    follows:
+      - cal.1962-08-07.intelligence
+    c: The FBI's New York office, shrugging off headquarters' rebuke, reports that "a COMINFIL investigation of the NY Chapter of the SCLC is warranted, due to the dominant CP influence on the executives of the NY Chapter of the SCLC."
+    n: '[[w.garrow-fbi-and-martin-luther]], 51–52. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director, "COMINFIL SCLC, IS-C," Aug. 21, 1962, FBI file 100-438794-4 (cited by [[w.garrow-fbi-and-martin-luther]], 52 n.69).'
+    tags: [a:place:new-york-city]
   - id: cal.1962-08-22.missile-crisis
     when: Aug. 22–23
     date: '1962-08-22'
     thread: missile-crisis-warnings
-    c: 'McCone warns Kennedy the shipments may include offensive missiles.{1} Aug. 23: NSAM 181, contingency planning.{2} Kennedy approves a top-secret order for Mongoose "Phase B" at once: heavy propaganda and other provocations to damage the Cuban economy and set Soviets against Cubans.{3} At the White House Kennedy, Rusk and McNamara doubt that Khrushchev would take such a risk.{4}'
-    n: '[NSAM No. 181](https://history.state.gov/historicaldocuments/frus1961-63v10/d386) (Aug. 23, 1962); [FRUS vol. 10](https://history.state.gov/historicaldocuments/frus1961-63v10). [[w.reeves-president-kennedy]], 338–43; [[w.taubman-khrushchev]], 554; [[w.beschloss-crisis-years]], 412; [[w.beschloss-crisis-years]], 414. [[w.fursenko-one-hell-of-a]], 201–02 (McCone''s memorandum of Aug. 21; with the President, Aug. 22). Check: FRUS prints McCone''s "Proposed Plan of Action for Cuba," Aug. 21, attached to the memorandum of the meeting with the President of Aug. 23 (X, doc. 385): Cuba a possible location for MRBMs; at that meeting McCone, surface-to-air and 350-mile offensive missiles probably not to be told apart. FRUS has no record of a meeting of Aug. 22. Check: FRUS X, doc. 385, its source note, records that on Aug. 22 McCone briefed the President on the meeting of Aug. 21 (doc. 382) and that the President expressed concern; it says nothing of offensive missiles at that briefing. To check: [[w.robarge-john-mccone-as-director]]; CIA, "Chronology of John McCone''s Suspicions on the Military Build-Up in Cuba Prior to President Kennedy''s October 22 Address," Nov. 30, 1962 (cited by [[w.reeves-president-kennedy]], 339); McCone, "Proposed Plan of Action for Cuba," Aug. 21, 1962, [[w.cia-documents-on-the]], doc. 9; McCone, "Memorandum of the Meeting with the President at 6:00 P.M., on August 22, 1962," ibid., doc. 7 (cited by [[w.fursenko-one-hell-of-a]], 201 n.16, 202 n.20). See [[cal.1962-05-24.missile-crisis]]. Names: McCone, Kennedy.'
+    c: 'McCone warns Kennedy the shipments may include offensive missiles.{1} Aug. 23: NSAM 181, contingency planning.{2} NSAM 181 orders a way found to get the Jupiters out of Turkey and Mongoose stepped up, and has pinpoint attack, counterforce attack and invasion studied.{6} Kennedy approves a top-secret order for Mongoose "Phase B" at once: heavy propaganda and other provocations to damage the Cuban economy and set Soviets against Cubans.{3} At the White House Kennedy, Rusk and McNamara doubt that Khrushchev would take such a risk.{4} Mongoose is to be stepped up "with all possible speed."{5}'
+    n: '[NSAM No. 181](https://history.state.gov/historicaldocuments/frus1961-63v10/d386) (Aug. 23, 1962); [FRUS vol. 10](https://history.state.gov/historicaldocuments/frus1961-63v10). [[w.reeves-president-kennedy]], 338–43; [[w.taubman-khrushchev]], 554; [[w.beschloss-crisis-years]], 412; [[w.beschloss-crisis-years]], 414; [[w.freedman-kennedys-wars]], 164–65; [[w.schoultz-that-infernal-little-cuban]], 182. [[w.fursenko-one-hell-of-a]], 201–02 (McCone''s memorandum of Aug. 21; with the President, Aug. 22). Check: FRUS prints McCone''s "Proposed Plan of Action for Cuba," Aug. 21, attached to the memorandum of the meeting with the President of Aug. 23 (X, doc. 385): Cuba a possible location for MRBMs; at that meeting McCone, surface-to-air and 350-mile offensive missiles probably not to be distinguished. FRUS has no record of a meeting of Aug. 22. Check: FRUS X, doc. 385, its source note, records that on Aug. 22 McCone briefed the President on the meeting of Aug. 21 (doc. 382) and that the President expressed concern; it says nothing of offensive missiles at that briefing. To check: [[w.robarge-john-mccone-as-director]]; CIA, "Chronology of John McCone''s Suspicions on the Military Build-Up in Cuba Prior to President Kennedy''s October 22 Address," Nov. 30, 1962 (cited by [[w.reeves-president-kennedy]], 339); McCone, "Proposed Plan of Action for Cuba," Aug. 21, 1962, [[w.cia-documents-on-the]], doc. 9; McCone, "Memorandum of the Meeting with the President at 6:00 P.M., on August 22, 1962," ibid., doc. 7 (cited by [[w.fursenko-one-hell-of-a]], 201 n.16, 202 n.20); National Security Action Memorandum 181, Aug. 23, 1962 (cited by [[w.freedman-kennedys-wars]], 164–65). See [[cal.1962-05-24.missile-crisis]]. Names: McCone, Kennedy, Rusk.'
     src:
-      c: 6aaf07e2
+      c: 072c273e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d386: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10: 1, 2'
@@ -7644,7 +8044,9 @@ entries:
         - 'w.taubman-khrushchev 554: 1, 2'
         - 'w.beschloss-crisis-years 412: 1, 2, 3'
         - 'w.beschloss-crisis-years 414: 4'
-    tags: [name:mccone-john-a, name:kennedy-john-f, a:polity:cu, a:polity:ussr]
+        - 'w.schoultz-that-infernal-little-cuban 182: 2, 5'
+        - 'w.freedman-kennedys-wars 164–65: 6'
+    tags: [name:mccone-john-a, name:kennedy-john-f, a:polity:tr, a:polity:cu, a:polity:ussr, name:rusk-dean]
   - id: cal.1962-08-22.opinion
     when: Aug. 22
     date: '1962-08-22'
@@ -7678,7 +8080,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: 'The Soviets abolish the post of Soviet commandant in Berlin.{1} The American mission: "long step in direction in which they have been moving for some time."{2} Yakubovsky tells the Allied mission chiefs at Potsdam; the Soviets pass to him, "provisionally", their powers over Allied access; East Germany at once names General Poppe to command its East Berlin garrison and by Aug. 23 announces the abolition of the East Berlin Kommandantur.{3}'
-    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v15/d100) (the Mission at Berlin, Aug. 23, 4 p.m.); [V: Soviet Union, doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v05/d226) (the day). [[w.fursenko-one-hell-of-a]], 202 (citing the mission''s telegram as Hulick''s); [[w.ddf-1962]], II, no. 54, 146 n.2. [[w.ddf-1962]], II, no. 64, 165. [[w.ddf-1962]], II, no. 75, 198 nn.4–5. [[w.akten-zur-auswartigen-politik]], no. 337, 1467 n.2 and 1470 (Poppe a major general, named by the defense ministry city commandant of "the capital of the GDR"). To check: the press statement, *DzD* IV/8, 962 (cited by [[w.akten-zur-auswartigen-politik]], no. 337). Names: Yakubovsky, Poppe.'
+    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v15/d100) (the Mission at Berlin, Aug. 23, 4 p.m.); [V: Soviet Union, doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v05/d226) (the day). [[w.fursenko-one-hell-of-a]], 202 (citing the mission''s telegram as Hulick''s); [[w.ddf-1962]], II, no. 54, 146 n.2. [[w.ddf-1962]], II, no. 64, 165. [[w.ddf-1962]], II, no. 75, 198 nn.4–5. [[w.akten-zur-auswartigen-politik]], no. 337, 1467 n.2 and 1470 (Poppe a major general, named by the defense ministry city commandant of "the capital of the GDR"). [[w.freedman-kennedys-wars]], 118. To check: the press statement, *DzD* IV/8, 962 (cited by [[w.akten-zur-auswartigen-politik]], no. 337). Names: Yakubovsky, Poppe.'
     src:
       c: 7d178b3e
       rows:
@@ -7690,6 +8092,7 @@ entries:
         - 'w.ddf-1962 II, no. 64, 165: 1, 2, 3'
         - 'w.ddf-1962 II, no. 75, 198 nn.4–5: 1, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 337, 1467 n.2 and 1470: 3'
+        - 'w.freedman-kennedys-wars 118: 1'
     tags: [name:yakubovsky, name:helmut-poppe, a:place:berlin, a:place:potsdam, a:polity:ddr, a:place:east-berlin]
     aliases: [cal.1962-08-22.east-germany]
   - id: cal.1962-08-22.berlin-and-vienna-9
@@ -8040,7 +8443,7 @@ entries:
     part_of: cal.1962-08-22.vatican
     c: 'On the law, the draft says the Basic Law takes over Weimar''s church articles: no state church; religious bodies self-governing public corporations that may tax and receive state payments; the two great churches equal, bound to mutual tolerance and in practice more independent than the text provides. The Catholic concordats stand, some Reich Concordat provisions weakened by the Federal Constitutional Court in 1957; almost all Länder have treaties with the Protestant churches. Religious instruction is a regular school subject except in Bremen, and private schools are guaranteed. Churches enjoy independence and state support as in hardly another country.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 336, 1463–65. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-22.vatican]]. The order: after [[cal.1962-08-22.vatican-2]], the record''s sequence. Names: Scherpenberg.'
-    tags: [name:scherpenberg-albert-h-van]
+    tags: [name:scherpenberg-albert-h-van, a:place:bremen]
   - id: cal.1962-08-22.vatican-4
     when: Aug. 22
     date: '1962-08-22'
@@ -8116,6 +8519,22 @@ entries:
     c: 'Lahr: West Germany trades most within the EEC, but from 1957 to 1961 its exports to the other members grew less than theirs, Italy''s by 108 percent, France''s by 89.7; imports from the Community grew much faster. The shrinking surplus is even welcome, but the view that Germany skimmed the cream is wrong: France and Italy gain most.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 368, 1574 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
     tags: [name:lahr-rolf, a:polity:de, a:polity:it, a:polity:fr]
+  - id: cal.1962-08-22.missile-crisis-warnings-2
+    when: Aug. 22
+    date: '1962-08-22'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: 'Schlesinger to Bundy: the "striking change in Soviet policy" in Cuba; construction presumably defensive, as "a launching pad directed against the U.S. would be too blatant a provocation." The CIA reports unusually many Soviet ships with military cargo, military construction at several sites and, unconfirmed, as many as 5,000 bloc personnel, the likely aim air defense.'
+    n: '[[w.freedman-kennedys-wars]], 165. To check: Schlesinger to Bundy, Aug. 22, 1962, FRUS 1961–63, X, 950–53 (cited by [[w.freedman-kennedys-wars]], 165 n.13). Names: McGeorge Bundy, Schlesinger. Check: the place. Check: the note prints 1961.'
+    tags: [name:schlesinger-arthur-m-jr, name:bundy-mcgeorge, a:polity:cu, a:polity:ussr]
+  - id: cal.1962-08-22.indonesia
+    when: Aug. 22
+    date: '1962-08-22'
+    thread: indonesia
+    c: Indonesia releases Allen L. Pope.
+    n: '[FRUS 1961–63, XXIII, doc. 277](https://history.state.gov/historicaldocuments/frus1961-63v23/d277) (Kennedy Library, NSF, Countries Series, Indonesia) (n.2). Names: Pope. Check: the day.'
+    tags: [name:allen-l-pope, a:polity:id]
   - id: cal.1962-08-23.middle-east
     when: Aug. 23–26
     date: '1962-08-23'
@@ -8151,14 +8570,20 @@ entries:
     place: washington
     thread: missile-crisis-warnings
     also: [cuba]
-    c: 'The President with Rusk, McNamara, Gilpatric, Taylor, Bundy and McCone on Cuba. McCone: probably no telling a surface-to-air site from a 350-mile ground-to-ground missile; McNamara: portable missiles could not be found at all. Kennedy asks whether to state the American position in advance, and whether missile sites could be taken out by air.{1} McCone questions the Jupiters in Turkey and Italy; McNamara: useless, but hard to remove.{2}'
-    n: '[FRUS 1961–63, X, doc. 385](https://history.state.gov/historicaldocuments/frus1961-63v10/d385), McCone''s memorandum. [[w.fursenko-one-hell-of-a]], 203. See [[cal.1962-08-22.missile-crisis]]. Names: Kennedy, Rusk, McNamara, Gilpatric, Taylor, McGeorge Bundy, McCone.'
+    c: 'The President with Rusk, McNamara, Gilpatric, Taylor, Bundy and McCone on Cuba.{3} McCone: probably no telling a surface-to-air site from a 350-mile ground-to-ground missile; McNamara: portable missiles could not be found at all.{5} Kennedy asks whether to state the American position in advance, and whether missile sites could be taken out by air.{6} McCone questions the Jupiters in Turkey and Italy; McNamara: useless, but hard to remove.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+    n: '[FRUS 1961–63, X, doc. 385](https://history.state.gov/historicaldocuments/frus1961-63v10/d385), McCone''s memorandum. [[w.fursenko-one-hell-of-a]], 203; [[w.freedman-kennedys-wars]], 164. See [[cal.1962-08-22.missile-crisis]]. Names: Kennedy, Rusk, McNamara, Gilpatric, Taylor, McGeorge Bundy, McCone.'
     src:
       c: 956cdd9e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d385: 1, 2'
-        - 'w.fursenko-one-hell-of-a 203: 1'
-        - 'via w.fursenko-one-hell-of-a 203 n.24: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d385: 3, 5, 6, 2'
+        - 'w.fursenko-one-hell-of-a 203: 3, 5, 6'
+        - 'via w.fursenko-one-hell-of-a 203 n.24: 3, 5, 6'
+        - 'w.freedman-kennedys-wars 164: 3, 6, 2'
     tags: [name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:gilpatric-roswell-l, name:taylor-maxwell, name:bundy-mcgeorge, name:mccone-john-a, a:polity:cu, a:polity:tr, a:polity:it]
     time_range:
       - 1962-08-23T13:00Z
@@ -8172,14 +8597,15 @@ entries:
     thread: berlin-and-vienna
     follows:
       - cal.1962-08-23.berlin-and-vienna
-    c: 'Sorensen at lunch with Dobrynin, one of the ambassador''s get-acquainted luncheons: the congressional campaign will not inhibit the President''s answer to new pressure on Berlin.{1}'
-    n: '[[w.sorensen-kennedy]], 667–68; [[w.dobrynin-in-confidence]], 70 (late August, Sorensen: pressure on Berlin would help the Republicans; Kennedy would like the Soviet Union neutral through the elections); [[w.beschloss-crisis-years]], 420. The brief: Bundy to Sorensen, Aug. 23, FRUS 1961–63, XV, doc. 103. Bundy''s brief before the lunch: FRUS 1961–63, XV, doc. [103](https://history.state.gov/historicaldocuments/frus1961-63v15/d103). Names: Sorensen, Dobrynin, Bundy.'
+    c: 'Sorensen at lunch with Dobrynin, one of the ambassador''s get-acquainted luncheons: the congressional campaign will not inhibit the President''s answer to new pressure on Berlin.{1} He says Kennedy "could not possibly lay himself open to Republican charges of appeasement" in answering any new pressure before Nov. 6.{2}'
+    n: '[[w.sorensen-kennedy]], 667–68; [[w.dobrynin-in-confidence]], 70 (late August, Sorensen: pressure on Berlin would help the Republicans; Kennedy would like the Soviet Union neutral through the elections); [[w.beschloss-crisis-years]], 420; [[w.freedman-kennedys-wars]], 119. The brief: Bundy to Sorensen, Aug. 23, FRUS 1961–63, XV, doc. 103. Bundy''s brief before the lunch: FRUS 1961–63, XV, doc. [103](https://history.state.gov/historicaldocuments/frus1961-63v15/d103). Names: Sorensen, Dobrynin, Bundy.'
     src:
-      c: 3496d9da
+      c: c287724c
       rows:
         - 'w.sorensen-kennedy 667–68: 1'
         - 'w.dobrynin-in-confidence 70: 1'
         - 'w.beschloss-crisis-years 420: 1'
+        - 'w.freedman-kennedys-wars 119: 2'
     tags: [name:sorensen-theodore-c, name:dobrynin-anatoly, name:bundy-mcgeorge, a:place:berlin]
     time_range:
       - 1962-08-23T15:00Z
@@ -8191,15 +8617,16 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: 'Bundy to Sorensen, before his meeting with Dobrynin: say "it would be a most dangerous business to confuse our calmness and good manners with any weakening of determination whatsoever";{1} any move against vital interests in Berlin "met by appropriate, prompt, and energetic responses." Not in tones of threat.{2}'
-    n: '[FRUS 1961–63, XV, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v15/d103). [[w.preston-war-council]], 68; [[w.sorensen-kennedy]], 667–68 (Bundy''s brief to Sorensen). Names: Bundy, Sorensen, Dobrynin.'
+    c: 'Bundy to Sorensen, before his meeting with Dobrynin: say "it would be a most dangerous business to confuse our calmness and good manners with any weakening of determination whatsoever";{1} any move against vital interests in Berlin "met by appropriate, prompt, and energetic responses." Not in tones of threat.{2} He writes that the crisis "has warmed up a lot", the constant increase in Soviet noises unmatched by angry American statements, owing to the President''s temper and Soviet crying wolf since 1958.{3}'
+    n: '[FRUS 1961–63, XV, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v15/d103). [[w.preston-war-council]], 68; [[w.sorensen-kennedy]], 667–68 (Bundy''s brief to Sorensen); [[w.freedman-kennedys-wars]], 118. Names: Bundy, Sorensen, Dobrynin.'
     src:
-      c: ef27be14
+      c: 7372c9c5
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d103: 1, 2'
         - 'w.preston-war-council 68: 1'
         - 'w.sorensen-kennedy 667–68: 1, 2'
         - 'via w.preston-war-council 68 n.39c: 1'
+        - 'w.freedman-kennedys-wars 118: 3'
     tags: [name:bundy-mcgeorge, name:sorensen-theodore-c, name:dobrynin-anatoly, a:place:berlin]
     time_range:
       - 1962-08-23T13:00Z
@@ -8450,7 +8877,7 @@ entries:
     place: west-berlin
     thread: berlin-and-vienna
     c: Three Soviet armored carriers, the soldiers visibly armed, reach Checkpoint Charlie at 1.15 p.m.; the American sentry demands the weapons be put inside and an escort, which the Soviet convoy leader refuses; by 5.45 they drive to the Soviet memorial under American escort.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 337, 1468–69 n.12 (Kidd''s account to Ritter; Watson''s standing order: armored vehicles in the American sector need an escort). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 12 (AB 7), Bd. 1682 (cited there). Names: Watson, Kidd, Ritter.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 337, 1468–69 n.12 (Kidd''s account to Ritter; Watson''s standing order: armored vehicles in the American sector need an escort). [[w.freedman-kennedys-wars]], 118. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 12 (AB 7), Bd. 1682 (cited there). Names: Watson, Kidd, Ritter.'
     tags: [name:albert-watson, name:coburn-b-kidd, name:joachim-friedrich-ritter, a:polity:ussr]
     time_zone: Europe/Berlin
   - id: cal.1962-08-23.berlin-and-vienna-9
@@ -8534,13 +8961,21 @@ entries:
     c: The report of the Special Inter-Departmental Committee on the implications of NIE 11-8-62 and related intelligence goes to Kennedy.
     n: 'Editorial note, [FRUS 1961–63, V, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v05/d208). Made public: FRUS 1961–63, V (1998). To check: the report, FRUS 1961–63, VIII, 359–78 (cited by FRUS 1961–63, V, doc. 208). Names: Kennedy.'
     tags: [name:kennedy-john-f]
+  - id: cal.1962-08-23.cuba
+    when: Aug. 23
+    date: '1962-08-23'
+    thread: cuba
+    also: [robert-kennedy]
+    c: 'McCone seeks out Robert Kennedy to say the CIA wholly agrees that Cuba is the most serious problem, the key to all Latin America: if Cuba succeeds, most of Latin America can be expected to fall.'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 181. Made public: FRUS 1961–63, X (1997). To check: McCone''s memorandum, Aug. 23, 1962, FRUS 1961–63, X, 955 (cited by [[w.schoultz-that-infernal-little-cuban]], 182 n.36). Names: McCone, Robert Kennedy.'
+    tags: [name:mccone-john-a, name:kennedy-robert-f, a:polity:cu]
   - id: cal.1962-08-24.defense
     when: Aug. 24
     date: '1962-08-24'
     thread: defense
     also: [robert-kennedy]
     c: 'NSAM 182: the President approves "U.S. Overseas Internal Defense Policy," a national counterinsurgency doctrine for the missions, commands and agencies.{1} The Special Group (CI)''s document: the United States "does not wish to assume a stance against revolution, per se"; a change by force by non-Communist elements may be preferable to a situation where "increasing discontent and repression interact."{2} The policy is distributed to all departments, agencies and field posts in September 1962.{3}'
-    n: '[FRUS 1964–68, X, doc. 19](https://history.state.gov/historicaldocuments/frus1964-68v10/d19) (section B). [NSAM No. 182](https://history.state.gov/historicaldocuments/frus1961-63v08/d105) (Aug. 24, 1962). [FRUS 1964–68, XXXIII, doc. 105](https://history.state.gov/historicaldocuments/frus1964-68v33/d105) (NSAM 182 and the policy it promulgated, as the draft recounts them). [[w.schlesinger-robert-kennedy-and-his]], 463 (the document); [[w.poole-joint-chiefs-of-staff]], 26. To check: Special Group (CI), "U.S. Overseas Internal Defense Policy," Sept. 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 463 n.66). Check: Schlesinger dates the copy Sept. 1962. Names: Kennedy, Bundy.'
+    n: '[FRUS 1964–68, X, doc. 19](https://history.state.gov/historicaldocuments/frus1964-68v10/d19) (section B). [NSAM No. 182](https://history.state.gov/historicaldocuments/frus1961-63v08/d105) (Aug. 24, 1962). [FRUS 1964–68, XXXIII, doc. 105](https://history.state.gov/historicaldocuments/frus1964-68v33/d105) (NSAM 182 and the policy it promulgated, as the draft recounts them). [[w.schlesinger-robert-kennedy-and-his]], 463 (the document); [[w.poole-joint-chiefs-of-staff]], 26; [[w.freedman-kennedys-wars]], 289. To check: Special Group (CI), "U.S. Overseas Internal Defense Policy," Sept. 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 463 n.66). Check: Schlesinger dates the copy Sept. 1962. Names: Kennedy, Bundy.'
     src:
       c: 5211a6c7
       rows:
@@ -8549,6 +8984,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 463 n.66: 2'
         - 'w.poole-joint-chiefs-of-staff 26: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d19: 3'
+        - 'w.freedman-kennedys-wars 289: 1'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge, a:polity:us]
     time_range:
       - 1962-08-24T13:00Z
@@ -8660,17 +9096,20 @@ entries:
     also: [laos, china-mao-foreign]
     follows:
       - cal.1962-08-24.china-leadership-2
-    c: Beidaihe.{1} Mao presides at the closing plenary of the Central Work Conference, which hears Chen Yi's report on the Geneva conference and related matters. Mao returns to Peking.{2} Same day he has the Aug. 17 revised draft of the decision on the communes' collective economy circulated; it, and the revised "Work Regulations" of Aug. 6, are later adopted at the Tenth Plenum.{3}
+    c: Beidaihe.{1} Mao presides at the closing plenary of the Central Work Conference, which hears Chen Yi's report on the Geneva conference and related matters.{4} Mao returns to Peking.{5} Same day he has the Aug. 17 revised draft of the decision on the communes' collective economy circulated; it, and the revised "Work Regulations" of Aug. 6, are later adopted at the Tenth Plenum.{3}
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 24, 1962. [[w.yang-shangkun-riji]], II, 206 (Aug. 24, 1962; the plenary, 3 to 6 p.m., Mao presiding, Chen Yi on international questions; Mao leaves for Peking that evening); [[w.deng-xiaoping-nianpu-1904]], III, 1722 (Aug. 24, 1962; Deng at the closing plenary; Chen Yi on international questions); [[w.mao-zedong-zhuan]], V, ch. 70 (Aug. 24, afternoon: Mao presides over the closing plenary, which hears Chen Yi on the international situation, and returns that night to Peking for the Tenth Plenum). [[w.peng-zhen-nianpu-1902]], IV, 213 (Aug. 24, 1962, afternoon; Peng Zhen at the closing plenary, Mao presiding, hearing Chen Yi on international questions; the conference prepares the Tenth Plenum in thought, theory and policy); [[w.qian-xiangli-lishi-de-bianju]], 271 (the conference ends Aug. 24). Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 206) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 70). The order: after [[cal.1962-08-24.china-leadership-2]], [[w.yang-shangkun-riji]], II, 206 (the cities'' views of the paper 上午; the plenary from 3 p.m.). See [[cal.1962-08-06.china-leadership]]. Names: Mao Zedong, Chen Yi.'
     src:
       c: 3279ce0b
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Aug. 24, 1962: 1, 2, 3'
-        - 'w.yang-shangkun-riji II, 206: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1722: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 213: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 271: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Aug. 24, 1962: 1, 4, 5, 3'
+        - 'w.yang-shangkun-riji II, 206: 1, 4, 5'
+        - 'w.mao-zedong-zhuan V, ch. 70: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 213: 1, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1722: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 271: 4'
     tags: [polity:prc, name:mao-zedong, name:chen-yi, vis:only:prc, a:place:beidaihe, a:place:geneva, a:place:peking]
     time_range:
       - 1962-08-24T04:00Z
@@ -8792,8 +9231,13 @@ entries:
     date: '1962-08-24'
     place: havana
     thread: cuba
-    c: Havana is shelled from a ship, the fire laid by some to Cuban émigrés.
-    n: '[[w.prezidium-tsk-kpss-1954]], III, 375 (doc. 268.1.1); III, 1013 n.6. The editors give the evening.'
+    c: 'Havana is shelled from a ship, the fire laid by some to Cuban émigrés.{1} José Basulto''s account: from a boat with a 20mm cannon off Havana he shelled the Hornedo de Rosita hotel, where his group believed Castro would be dining.{2}'
+    n: '[[w.prezidium-tsk-kpss-1954]], III, 375 (doc. 268.1.1); III, 1013 n.6. The editors give the evening. [[w.leogrande-back-channel-to-cuba]], 306.'
+    src:
+      c: 68016e91
+      rows:
+        - 'w.prezidium-tsk-kpss-1954 III, 375: 1'
+        - 'w.leogrande-back-channel-to-cuba 306: 2'
     tags: [a:place:havana]
   - id: cal.1962-08-24.berlin-and-vienna-2
     when: Aug. 24
@@ -9008,6 +9452,23 @@ entries:
     c: The Senate passes the Philippine war damage bill unanimously.
     n: '[FRUS 1961–63, XXIII, doc. 375](https://history.state.gov/historicaldocuments/frus1961-63v23/d375).'
     tags: [a:polity:ph]
+  - id: cal.1962-08-24.canada
+    when: Aug. 24
+    date: '1962-08-24'
+    time: 1962-08-24T14:15Z
+    place: ottawa
+    thread: canada
+    also: [defense, congo, laos]
+    c: 'Ottawa: Rusk with Diefenbaker at 11 a.m. on Berlin, Cuba and disarmament; with Green at 10:15 a.m. and 2:20 p.m. on the coming General Assembly, U.S.-Canadian defense sharing, the Middle East, the Congo, NATO, Laos and West New Guinea. The visit ran Aug. 24–25.'
+    n: 'Editorial Note, [FRUS 1961–63, XIII, doc. 440](https://history.state.gov/historicaldocuments/frus1961-63v13/d440). Made public: FRUS 1961–63, XIII (1994). To check: memoranda of Rusk''s conversations, Aug. 24, 1962, Department of State, Conference Files, Lot 65 D 533, CF 2146 (cited by FRUS 1961–63, XIII, doc. 440). Names: Rusk, Diefenbaker, Green.'
+    tags: [name:rusk-dean, name:diefenbaker-john-g, name:green-howard-c, a:place:ottawa, a:place:berlin, a:polity:cu, a:polity:zr, a:polity:la, a:place:west-new-guinea]
+  - id: cal.1962-08-24.missile-crisis
+    when: Aug. 24
+    date: '1962-08-24'
+    thread: missile-crisis
+    c: 'Admiral Anderson, Chief of Naval Operations, sends State reports of military building at eight sites in Cuba: new missiles "20ft–21ft in length and 18 inch in diameter, red in color with yellow nose cones," and Russian troops who "can be seen frequently swimming in the nude."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 183. Made public: FRUS 1961–63, X (1997). To check: Anderson to the Department of State, Aug. 24, 1962, FRUS 1961–63, X, 962 (cited by [[w.schoultz-that-infernal-little-cuban]], 184 n.43). Names: Anderson.'
+    tags: [name:anderson-george-w-jr, a:polity:cu, a:polity:ussr]
   - id: cal.1962-08-25.china-leadership
     when: Aug. 25–26
     date: '1962-08-25'
@@ -9104,15 +9565,15 @@ entries:
     thread: china-nuclear-diplomacy
     also: [soviet-union, testing]
     c: 'The Soviet government informs China that it is ready to conclude an agreement with the United States on preventing the spread of nuclear weapons.{1} By the *Malayan Monitor* 马来亚箴言 article''s account the notice says the Soviet government has taken on, on a proposal of Rusk''s, two commitments: the nuclear states are not to pass nuclear weapons or the technical information for making them to states without them; those states are not to make such weapons, seek them from the nuclear states or accept such information.{2}'
-    n: '[[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record); [[w.westad-introduction]], 28 n.102 (in August 1962 the Soviets informed China that they accepted the American proposal in general); [[w.westad-sino-soviet-alliance-and]], 179 (Moscow''s word of its intention to negotiate a nonproliferation treaty with the United States, before Chen Yi''s reply in September); [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). Made public: 1998. Check: "Made public: 1998" against the press of 1963: the "Malaiya zhenyan" article in [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/), gives the notice''s terms, citing the Chinese government''s statement of Aug. 15, 1963.'
+    n: '[[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record); [[w.westad-introduction]], 28 n.102 (in August 1962 the Soviets informed China that they accepted the American proposal in general); [[w.westad-sino-soviet-alliance-and]], 179 (Moscow''s word of its intention to negotiate a nonproliferation treaty with the United States, before Chen Yi''s reply in September); "Malaiya Zhenyan jielu sanguo tiaoyue shi dui renlei anzhi de xianjing" 《马来亚箴言》揭露三国条约是对人类安置的陷阱 ("The Malayan Monitor exposes the three-power treaty as a trap set for mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). Made public: 1998. Check: "Made public: 1998" against the press of 1963: the "Malaiya zhenyan" article in "Malaiya Zhenyan jielu sanguo tiaoyue shi dui renlei anzhi de xianjing" 《马来亚箴言》揭露三国条约是对人类安置的陷阱 ("The Malayan Monitor exposes the three-power treaty as a trap set for mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/), gives the notice''s terms, citing the Chinese government''s statement of Aug. 15, 1963.'
     src:
       c: 78f60de8
       rows:
         - 'w.brothers-in-arms 381: 1'
         - 'via x.1963-07-05.records-cpsu-ccp-delegations: 1'
-        - 'w.westad-introduction 28 n.102: ?'
-        - 'w.westad-sino-soviet-alliance-and 179: ?'
-        - 'w.renmin-ribao [Sept. 11, 1963, 5]: 2'
+        - 'w.westad-introduction 28 n.102: 1'
+        - 'w.westad-sino-soviet-alliance-and 179: 1'
+        - 'https://cn.govopendata.com/renminribao/1963/09/11/5/: 2'
     tags: [polity:ussr, polity:prc, vis:only:ussr+prc, a:polity:prc, a:polity:us]
   - id: cal.1962-08-25.china-leadership-8
     when: Aug. 25
@@ -9230,6 +9691,22 @@ entries:
     c: The French embassy in Belgrade reports on a peace treaty with Germany.
     n: '[[w.ddf-1962]], II, no. 145, 398 n.1. Telegrams 692–95, not printed: the subject only. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-08-15.west-germany-2]].'
     tags: [a:place:belgrade, a:polity:fr]
+  - id: cal.1962-08-25.missile-crisis-warnings
+    when: Aug. 25
+    date: '1962-08-25'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: 'Hilsman to Ball: the State Department concurs that the buildup in Cuba is largely defensive, reflecting fear of threats to Cuba.'
+    n: '[[w.freedman-kennedys-wars]], 165. To check: Hilsman to Ball, Aug. 25, 1962, FRUS 1961–63, X, 963–66 (cited by [[w.freedman-kennedys-wars]], 165 n.13). Names: Ball, Hilsman. Check: the place. Check: the note prints 1963.'
+    tags: [name:hilsman-roger, name:ball-george-w, a:polity:cu]
+  - id: cal.1962-08-25.missile-crisis
+    when: Aug. 25
+    date: '1962-08-25'
+    thread: missile-crisis
+    c: 'Hilsman to the Acting Secretary: Soviet shipments are "unusually heavy," but "the most likely explanation of Moscow''s stepped up military assistance is that it is designed to enhance the Cuban regime''s defense capabilities."'
+    n: '[[w.schoultz-that-infernal-little-cuban]], 183. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: Hilsman to the Acting Secretary, "Soviet Military Shipments to Cuba," Aug. 25, 1962, Box 115, President''s Office Files (cited by [[w.schoultz-that-infernal-little-cuban]], 184 n.43). Names: Hilsman.'
+    tags: [name:hilsman-roger, a:place:moscow, a:polity:cu]
   - id: cal.1962-08-26.china-leadership
     when: Aug. 26
     date: '1962-08-26'
@@ -9466,17 +9943,17 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.poole-joint-chiefs-of-staff]], 100; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 340; [[w.chang-friends-and-enemies]], 234 (Dean tables a comprehensive ban and a backup ban in the atmosphere, outer space and under water, the second almost the treaty of a year later; the Soviets reject both); [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). [[w.beschloss-crisis-years]], 425; [[w.luthi-sino-soviet-split]], 251 (a comprehensive ban and a limited one, both with a clause allowing withdrawal if a third party explodes nuclear devices; put by Rusk to Kuznetsov); [[w.danhui-1959-1973]], 64. Check: Li and Xia, 64, date the two American proposals to Moscow Aug. 28. To check: [[w.dean-test-ban-and-disarmament]], 90–91; [[w.jacobson-diplomats-scientists-and-politicians]], 397–413 (cited by [[w.chang-friends-and-enemies]], 234 n.11).'
+    n: '[[w.poole-joint-chiefs-of-staff]], 100; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 340; [[w.chang-friends-and-enemies]], 234 (Dean tables a comprehensive ban and a backup ban in the atmosphere, outer space and under water, the second almost the treaty of a year later; the Soviets reject both); "Malaiya Zhenyan jielu sanguo tiaoyue shi dui renlei anzhi de xianjing" 《马来亚箴言》揭露三国条约是对人类安置的陷阱 ("The Malayan Monitor exposes the three-power treaty as a trap set for mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). [[w.beschloss-crisis-years]], 425; [[w.luthi-sino-soviet-split]], 251 (a comprehensive ban and a limited one, both with a clause allowing withdrawal if a third party explodes nuclear devices; put by Rusk to Kuznetsov); [[w.danhui-1959-1973]], 64. Check: Li and Xia, 64, date the two American proposals to Moscow Aug. 28. To check: [[w.dean-test-ban-and-disarmament]], 90–91; [[w.jacobson-diplomats-scientists-and-politicians]], 397–413 (cited by [[w.chang-friends-and-enemies]], 234 n.11).'
     src:
       c: efc0636c
       rows:
         - 'w.poole-joint-chiefs-of-staff 100: 1, 3, 4'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 340: 1'
-        - 'w.chang-friends-and-enemies 234: ?'
-        - 'w.renmin-ribao [Sept. 11, 1963, 5]: 3'
+        - 'https://cn.govopendata.com/renminribao/1963/09/11/5/: 3'
         - 'w.beschloss-crisis-years 425: 1, 3, 4'
-        - 'w.luthi-sino-soviet-split 251: ?'
+        - 'w.luthi-sino-soviet-split 251: 1, 3'
         - 'w.danhui-1959-1973 64: 1, 3, 4'
+        - 'w.chang-friends-and-enemies 234: 1, 3'
     tags: [a:place:geneva, a:polity:uk]
     time_range:
       - 1962-08-27T08:00Z
@@ -10117,12 +10594,20 @@ entries:
     c: The Foreign Office press service and the London papers play down the Macmillan–Adenauer exchange of letters.
     n: '[[w.ddf-1962]], II, no. 59, 153 n.2. To check: London''s telegram 3240–43 of Aug. 28 (cited by [[w.ddf-1962]], II, 153 n.2). Names: Macmillan, Adenauer.'
     tags: [name:macmillan-harold, name:adenauer-konrad, a:place:london]
+  - id: cal.1962-08-28.berlin-and-vienna-4
+    when: Aug. 28
+    date: '1962-08-28'
+    place: washington
+    thread: berlin-and-vienna
+    c: 'Kennedy answers Mansfield''s memorandum of Aug. 25: East Berlin is not an issue of war and peace, West Berlin the crucial question; allies and the UN matter for West Berlin, not "the remnants of our role" in a section of the city "under effective Soviet control for a decade and a half."'
+    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v15/d106). [[w.freedman-kennedys-wars]], 118. Made public: FRUS 1961–63, XV (1994). Names: Kennedy, Mansfield.'
+    tags: [name:kennedy-john-f, name:mansfield-mike, a:place:east-berlin, a:place:west-berlin, a:polity:ussr]
   - id: cal.1962-08-29.missile-crisis
     when: Aug. 29
     date: '1962-08-29'
     thread: missile-crisis-warnings
     c: A U-2 photographs SAM sites in western Cuba.{1} It finds two sites and six other places where more might go, a "substantial" number of Soviet personnel and missile-equipped torpedo boats.{2}
-    n: '[FRUS 1961–63, X, doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v10/d395). [[w.fursenko-one-hell-of-a]], 204; [[w.sorensen-kennedy]], 670; [[w.fursenko-khrushchevs-cold-war]], 452 (the White House told of the SAMs that day); [[w.reeves-president-kennedy]], 344–45 (the flight over Cuba, Aug. 29; the photographs studied Aug. 31, SA-2 sites near Mariel); [[w.beschloss-crisis-years]], 414. See [[cal.1962-05-24.missile-crisis]]. Check: Fursenko and Naftali give eight SAM sites a week or two from ready, the President''s "put it back in the box" when he had the readout two days later (204).'
+    n: '[FRUS 1961–63, X, doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v10/d395). [[w.fursenko-one-hell-of-a]], 204; [[w.sorensen-kennedy]], 670; [[w.fursenko-khrushchevs-cold-war]], 452 (the White House told of the SAMs that day); [[w.reeves-president-kennedy]], 344–45 (the flight over Cuba, Aug. 29; the photographs studied Aug. 31, SA-2 sites near Mariel); [[w.beschloss-crisis-years]], 414; [[w.freedman-kennedys-wars]], 163. See [[cal.1962-05-24.missile-crisis]]. Check: Fursenko and Naftali give eight SAM sites a week or two from ready, the President''s "put it back in the box" when he had the readout two days later (204).'
     src:
       c: eaabdabd
       rows:
@@ -10132,6 +10617,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 452: 1'
         - 'w.reeves-president-kennedy 344–45: 1'
         - 'w.beschloss-crisis-years 414: 2'
+        - 'w.freedman-kennedys-wars 163: 1'
     tags: [a:polity:cu, a:polity:ussr]
   - id: cal.1962-08-29.conservation
     when: Aug. 29
@@ -10175,13 +10661,14 @@ entries:
     place: savannah
     thread: king
     also: [antisubversion, georgia-albany]
-    c: 'The FBI''s Savannah office: the Albany demonstrators "were all trained" at Septima Clark''s Dorchester school, O''Dell in charge of it.'
-    n: '[[w.branch-parting-the-waters]], 646. To check: Savannah office report, Aug. 29, 1962, as cited in [[w.garrow-fbi-and-martin-luther]] (cited by [[w.branch-parting-the-waters]], 646 n.1). Names: O''Dell.'
+    c: 'The FBI''s Savannah office: the Albany demonstrators "were all trained" at Septima Clark''s Dorchester school, O''Dell in charge of it.{1} Savannah asks headquarters to approve an active probe of Dorchester, the community center in McIntosh County.{2}'
+    n: '[[w.branch-parting-the-waters]], 646; [[w.garrow-fbi-and-martin-luther]], 52. To check: Savannah office report, Aug. 29, 1962, as cited in [[w.garrow-fbi-and-martin-luther]] (cited by [[w.branch-parting-the-waters]], 646 n.1). Names: O''Dell.'
     src:
-      c: c29e56a1
+      c: d49f8d58
       rows:
-        - 'w.branch-parting-the-waters 646: all'
-        - 'via w.branch-parting-the-waters 646 n.1: all'
+        - 'w.branch-parting-the-waters 646: 1'
+        - 'via w.branch-parting-the-waters 646 n.1: 1'
+        - 'w.garrow-fbi-and-martin-luther 52: 2'
     tags: [name:odell-jack-h, a:place:savannah]
     time_range:
       - 1962-08-29T13:00Z
@@ -10223,7 +10710,7 @@ entries:
     follows:
       - cal.1962-08-29.china-leadership-2
     c: 'Mao, on the letter of July 1 to him and Liu Shaoqi 刘少奇 from Xiang Ming 向明 (Ju Renwu 巨任吾), once acting secretary of the Shandong 山东 sub-bureau, stripped of his Party posts in 1955 for his part in the so-called Gao Gang–Rao Shushi 高岗、饶漱石 anti-Party alliance: let him be treated, then given suitable work; his case to be settled on the facts, "neither wronging nor sparing."'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 370–71 (Aug. 29, 1962; Mao''s note of Aug. 29; printed from the manuscript; note 1: the letter (isolated for self-examination Oct. 6, 1955, released Dec. 28, 1961, no verdict given, now to be sent to an economic institute; asks a verdict and treatment); in May 1963 the Shandong committee''s review report withdrew its reports of Sept. 1955 and June 1957 and restored his Party life; in 1980 the Center withdrew the Gao–Rao verdict). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). The order: after [[cal.1962-08-29.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 366–67, 370–71). To check: Xiang Ming (Ju Renwu), letter to Mao Zedong and Liu Shaoqi, July 1, 1962, asking a verdict on his case and medical treatment (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 370 n.1a); Shandong provincial Party committee, report on the review (zhenbie) of Xiang Ming''s case, May 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 371 n.1b). Names: Mao Zedong, Liu Shaoqi, Xiang Ming, Gao Gang. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 370–71 (Aug. 29, 1962; Mao''s note of Aug. 29; printed from the manuscript; note 1: the letter (isolated for self-examination Oct. 6, 1955, released Dec. 28, 1961, no verdict given, now to be sent to an economic institute; asks a verdict and treatment); in May 1963 the Shandong committee''s review report withdrew its reports of Sept. 1955 and June 1957 and restored his Party life; in 1980 the Center withdrew the Gao–Rao verdict). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). The order: after [[cal.1962-08-29.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 366–67, 370–71). To check: Xiang Ming (Ju Renwu), letter to Mao Zedong and Liu Shaoqi, July 1, 1962, asking a verdict on his case and medical treatment (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 370 n.1a); Shandong provincial Party committee, report on the review (zhenbie) of Xiang Ming''s case, May 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 371 n.1b). Names: Mao Zedong, Liu Shaoqi, Xiang Ming, Gao Gang, Rao Shushi. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: 71867c7b
       rows:
@@ -10232,7 +10719,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVI, 371 n.1b: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 371 n.1c: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 371 n.1d: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, vis:only:prc, name:xiang-ming, name:gao-gang, a:place:shandong]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, vis:only:prc, name:xiang-ming, name:gao-gang, a:place:shandong, name:rao-shushi]
   - id: cal.1962-08-29.china-leadership-3
     when: Aug. 29
     date: '1962-08-29'
@@ -10489,6 +10976,25 @@ entries:
     c: Bourguiba hears Sauvagnargues without ill humor and agrees on Bizerte, but says he must reckon with Tunisian opinion and foreign reactions, the Communists already charging him with learning nothing from Bizerte and persisting in rapprochement with France. French gestures would help, such as visible preparations to leave, as in the south zone.
     n: '[[w.ddf-1962]], II, no. 61, 158. Made public: [[w.ddf-1962]] (1999). Names: Bourguiba, Sauvagnargues.'
     tags: [name:bourguiba-habib-ben-ali, name:jean-sauvagnargues, a:place:bizerte, a:polity:fr]
+  - id: cal.1962-08-29.berlin-and-vienna-5
+    when: Aug. 29
+    date: '1962-08-29'
+    place: washington
+    thread: berlin-and-vienna
+    c: 'Kennedy meets Rusk, Ball, Nitze, Taylor and Bundy in the Cabinet Room on Berlin contingency planning. Rusk: the Soviets are pushing the West out of East Berlin while seeking a Four-Power West Berlin. Kennedy twice calls the Soviet war memorial a sensitive point, barring the Soviets from it an affront.'
+    n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–63, doc. 107](https://history.state.gov/historicaldocuments/frus1961-63v15/d107). [[w.freedman-kennedys-wars]], 118. Made public: FRUS 1961–63, XV (1994). Names: Kennedy, Rusk, Ball, Nitze, Taylor, Bundy.'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:ball-george-w, name:nitze-paul, name:taylor-maxwell, name:bundy-mcgeorge, a:place:berlin, a:place:east-berlin, a:place:west-berlin, a:polity:ussr]
+  - id: cal.1962-08-29.intelligence
+    when: Aug. 29
+    date: '1962-08-29'
+    place: washington
+    thread: intelligence
+    also: [antisubversion, civil-rights-organizations]
+    follows:
+      - cal.1962-08-21.intelligence
+    c: FBI headquarters acknowledges New York's comments, passing over its confusion whether SCLC has an office or a "chapter" there, and says it is still waiting to hear from Atlanta, to which it pointedly sends a copy.
+    n: '[[w.garrow-fbi-and-martin-luther]], 52. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Director to SAC, New York, "COMINFIL SCLC, IS-C," Aug. 29, 1962, FBI file 100-438794-4 (cited by [[w.garrow-fbi-and-martin-luther]], 52 n.69).'
+    tags: [a:place:new-york-city, a:place:atlanta]
   - id: cal.1962-08-30.middle-east-johnson-trip
     when: Aug. 30–31
     date: '1962-08-30'
@@ -10535,7 +11041,7 @@ entries:
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
     c: 'Khrushchev with Guevara and Aragonés, Castro''s envoys, at the end of August: against publishing the newly renegotiated defense pact.{1} Moscow''s view: even if found out, the missiles would stand;{2} Kennedy would swallow them.{3} Khrushchev tells Guevara there will be no big American reaction, and if there is, "we will send the Baltic Fleet."{4}'
-    n: '[[w.fursenko-one-hell-of-a]], 196; [[w.fursenko-khrushchevs-cold-war]], 455 (Castro''s proposal in August to announce the treaty; Moscow demurs); [[w.prezidium-tsk-kpss-1954]], III, 1009 n.6; [[w.taubman-khrushchev]], 552–53; [[w.taubman-khrushchev]], 553. To check: Washington to the Center, July 9, 1962, SVR (cited by [[w.fursenko-one-hell-of-a]], 196 n.59, the source of the view of Kennedy); Semichastny''s and Alekseyev''s interviews with the authors, 1994 (196 n.57–58). Names: Khrushchev, Guevara, Castro.'
+    n: '[[w.fursenko-one-hell-of-a]], 196; [[w.fursenko-khrushchevs-cold-war]], 455 (Castro''s proposal in August to announce the treaty; Moscow demurs); [[w.prezidium-tsk-kpss-1954]], III, 1009 n.6; [[w.taubman-khrushchev]], 552–53; [[w.taubman-khrushchev]], 553. To check: Washington to the Center, July 9, 1962, SVR (cited by [[w.fursenko-one-hell-of-a]], 196 n.59, the source of the view of Kennedy); Semichastny''s and Alekseyev''s interviews with the authors, 1994 (196 n.57–58). Names: Khrushchev, Guevara, Castro, Aragonés.'
     src:
       c: a1222f37
       rows:
@@ -10545,7 +11051,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 III, 1009 n.6: 1, 2, 3'
         - 'w.taubman-khrushchev 552–53: 1, 2, 3'
         - 'w.taubman-khrushchev 553: 4'
-    tags: [name:khrushchev-nikita-s, name:guevara-ernesto, name:castro-fidel, vis:only:ussr+cu, a:place:moscow, ok:fields-place]
+    tags: [name:khrushchev-nikita-s, name:guevara-ernesto, name:castro-fidel, vis:only:ussr+cu, a:place:moscow, ok:fields-place, name:emilio-aragones]
     time_range:
       - 1962-08-30T06:00Z
       - 1962-08-30T14:00Z
@@ -10571,12 +11077,13 @@ entries:
     thread: soviet-union
     also: [missile-crisis, defense]
     c: A U-2 strays into Soviet airspace.{1} The U-2 crosses the southern tip of Sakhalin for nine minutes, the Pentagon telling Rusk it was blown off course; he and Kennedy decide to tell the truth and issue a statement.{2}
-    n: '[[w.fursenko-one-hell-of-a]], 214; [[w.beschloss-crisis-years]], 412. Check: where; the work gives no note. See [[cal.1962-09-10.missile-crisis]]. Names: Rusk, Kennedy.'
+    n: '[[w.fursenko-one-hell-of-a]], 214; [[w.beschloss-crisis-years]], 412; [[w.beschloss-mayday]], 391. Check: where; the work gives no note. See [[cal.1962-09-10.missile-crisis]]. Names: Rusk, Kennedy.'
     src:
       c: db750f1d
       rows:
         - 'w.fursenko-one-hell-of-a 214: 1'
         - 'w.beschloss-crisis-years 412: 1, 2'
+        - 'w.beschloss-mayday 391: 1'
     tags: [a:polity:ussr, name:rusk-dean, name:kennedy-john-f]
   - id: cal.1962-08-30.missile-crisis-3
     when: Aug. 30
@@ -10585,14 +11092,15 @@ entries:
     place: washington
     thread: missile-crisis
     also: [europe-and-the-alliance]
-    c: 'State to the embassies in Europe, 1205 to London: since late July at least 26 Soviet ship arrivals in Cuba and some 5,500 passengers, at least 1,500 of them economic technicians;{1} transportation, electronic and construction equipment, cranes, trailers and fuel tanks; probably a sophisticated communications and radar net, possibly surface-to-air missile sites;{2} no bloc combat units.{3}'
-    n: '[FRUS 1961–63, X: Cuba, 1961–62, doc. 396](https://history.state.gov/historicaldocuments/frus1961-63v10/d396). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 201 (the equipment; the surface-to-air missiles). See [[cal.1962-08-29.missile-crisis]].'
+    c: 'State to the embassies in Europe, 1205 to London: since late July at least 26 Soviet ship arrivals in Cuba and some 5,500 passengers, at least 1,500 of them economic technicians;{1} transportation, electronic and construction equipment, cranes, trailers and fuel tanks; probably a sophisticated communications and radar net, possibly surface-to-air missile sites;{2} no bloc combat units.{3} Castro is "an emotional, irresponsible and dynamic leader," Rusk''s telegram says.{4}'
+    n: '[FRUS 1961–63, X: Cuba, 1961–62, doc. 396](https://history.state.gov/historicaldocuments/frus1961-63v10/d396). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 201 (the equipment; the surface-to-air missiles); [[w.schoultz-that-infernal-little-cuban]], 144 n.8. See [[cal.1962-08-29.missile-crisis]]. Names: Rusk.'
     src:
-      c: 916bd54d
+      c: 9775df63
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d396: 1, 2, 3'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 201: 2'
-    tags: [a:place:london, a:polity:cu, a:polity:ussr]
+        - 'w.schoultz-that-infernal-little-cuban 144 n.8: 4'
+    tags: [a:place:london, a:polity:cu, a:polity:ussr, name:rusk-dean]
   - id: cal.1962-08-30.cuba-2
     when: Aug. 30
     date: '1962-08-30'
@@ -10602,7 +11110,7 @@ entries:
     src:
       c: 72903e45
       rows:
-        - 'w.sen-church-alleged-assassination-plots 147: ?'
+        - 'w.sen-church-alleged-assassination-plots 147: 1'
         - 'w.sen-church-alleged-assassination-plots 337: 2'
     tags: [a:polity:cu]
   - id: cal.1962-08-30.china
@@ -11197,13 +11705,14 @@ entries:
     when: Aug. 31
     date: '1962-08-31'
     thread: cuba
-    c: Lansdale, in a proposed projection of actions for Phase II of Mongoose, includes a task "to provoke incidents between Cubans and Bloc personnel to exacerbate tensions."{1} The same day a Lansdale memorandum picks sabotage targets, "the Matahambre Mine and various refineries, nickel plants," and suggests destroying crops by fire, chemicals and weeds, slowing the harvest and destroying shipping containers.{2}
-    n: '[[w.sen-church-alleged-assassination-plots]], 147 n.1 (Memo to SGA, Action No. 47, Aug. 31, 1962); [[w.sen-church-alleged-assassination-plots]], 337. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo to the SGA, Action No. 47, Aug. 31, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 147 n.1). See [[cal.1962-08-30.cuba-2]]. Names: Lansdale.'
+    c: 'Lansdale, in a proposed projection of actions for Phase II of Mongoose, includes a task "to provoke incidents between Cubans and Bloc personnel to exacerbate tensions."{1} The same day a Lansdale memorandum picks sabotage targets, "the Matahambre Mine and various refineries, nickel plants," and suggests destroying crops by fire, chemicals and weeds, slowing the harvest and destroying shipping containers.{2} The plan has fifty-six items: Item 27 major sabotage, Item 20 propaganda balloons.{3}'
+    n: '[[w.sen-church-alleged-assassination-plots]], 147 n.1 (Memo to SGA, Action No. 47, Aug. 31, 1962); [[w.sen-church-alleged-assassination-plots]], 337; [[w.schoultz-that-infernal-little-cuban]], 182. Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memo to the SGA, Action No. 47, Aug. 31, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 147 n.1). See [[cal.1962-08-30.cuba-2]]. Names: Lansdale.'
     src:
-      c: 487aac59
+      c: 9e158642
       rows:
-        - 'w.sen-church-alleged-assassination-plots 147 n.1: ?'
         - 'w.sen-church-alleged-assassination-plots 337: 2'
+        - 'w.schoultz-that-infernal-little-cuban 182: 3'
+        - 'w.sen-church-alleged-assassination-plots 147 n.1: 1, 2'
     tags: [name:lansdale-edward-g, a:polity:cu]
   - id: cal.1962-08-31.china-leadership
     when: Aug. 31
@@ -11430,7 +11939,7 @@ entries:
       c: 95fe5c11
       rows:
         - 'w.jian-zhou-enlai 516: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 446: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 446: 1'
         - 'w.beschloss-crisis-years 411: 1, 2'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1962-08.china-2
@@ -11453,7 +11962,7 @@ entries:
     thread: china-tenth-plenum
     also: [china-mao-foreign]
     c: 'Beidaihe, the leaders'' summer conference. Mao takes the offensive: his colleagues have "capitulated to the bourgeoisie" with the adjustments of the past year and a half. He condemns Wang Jiaxiang, who had called in the spring for less tension with the Soviet Union and the United States.'
-    n: '[[w.westad-introduction]], 27; [[w.jian-chinese-politics-and-the]], 276 (Mao calls Wang''s ideas conciliation toward the imperialists, revisionists and reactionaries, with less support for those fighting them, "three reconciliations and one reduction"; no day or place); [[w.qian-xiangli-lishi-de-bianju]], 266 (Wang summed up as practising "three reconciliations and one reduction"; from then he no longer runs the Liaison Department). Made public: [[w.jin-1949-1989-niande-zhongguo]], 576–77, 579 (1989; copyright page seen: no 内部 mark; cited by [[w.jian-chinese-politics-and-the]], 276 n.152). To check: [[w.teiwes-politics-and-purges-in]], 375 (cited by [[w.westad-introduction]], 27 n.98); Zhang Baijia, Looking at Sino-American Relations during the Cold War from the Chinese Perspective, paper, Hong Kong, Jan. 1996, 15 (cited by [[w.westad-introduction]], 27 n.98); [[w.jin-1949-1989-niande-zhongguo]], 576–77, 579 (cited by [[w.jian-chinese-politics-and-the]], 276 n.152; the note prints the title *Quzhe qianjin de suiyue*). Names: Mao Zedong, Wang Jiaxiang. Check: the day: Westad gives the summer conference at Beidaihe; the calendar has the Central Work Conference there Aug. 6–24, 1962. Check: whether those pages give Mao''s charge against Wang Jiaxiang; if not, Made public: [[w.teiwes-politics-and-purges-in]], 375 (1993; cited by [[w.westad-introduction]], 27 n.98).'
+    n: '[[w.westad-introduction]], 27; [[w.jian-chinese-politics-and-the]], 276 (Mao calls Wang''s ideas conciliation toward the imperialists, revisionists and reactionaries, with less support for those fighting them, "three reconciliations and one reduction"; no day or place); [[w.qian-xiangli-lishi-de-bianju]], 266 (Wang summed up as practising "three reconciliations and one reduction"; from then he no longer runs the Liaison Department); [[w.qian-xiangli-lishi-de-bianju]], 266 (Wang Jiaxiang criticized at Beidaihe). Made public: [[w.jin-1949-1989-niande-zhongguo]], 576–77, 579 (1989; copyright page seen: no 内部 mark; cited by [[w.jian-chinese-politics-and-the]], 276 n.152). To check: [[w.teiwes-politics-and-purges-in]], 375 (cited by [[w.westad-introduction]], 27 n.98); Zhang Baijia, Looking at Sino-American Relations during the Cold War from the Chinese Perspective, paper, Hong Kong, Jan. 1996, 15 (cited by [[w.westad-introduction]], 27 n.98); [[w.jin-1949-1989-niande-zhongguo]], 576–77, 579 (cited by [[w.jian-chinese-politics-and-the]], 276 n.152; the note prints the title *Quzhe qianjin de suiyue*). Names: Mao Zedong, Wang Jiaxiang. Check: the day: Westad gives the summer conference at Beidaihe; the calendar has the Central Work Conference there Aug. 6–24, 1962. Check: whether those pages give Mao''s charge against Wang Jiaxiang; if not, Made public: [[w.teiwes-politics-and-purges-in]], 375 (1993; cited by [[w.westad-introduction]], 27 n.98).'
     src:
       c: '54222274'
       rows:
@@ -11533,8 +12042,8 @@ entries:
     src:
       c: f355cf70
       rows:
-        - 'w.lin-yunhui-wutuobang-yundong 520 and 520 n.119: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 755: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 520 and 520 n.119: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 755: 1'
         - 'w.qian-xiangli-lishi-de-bianju 212: 1, 2'
     tags: [polity:prc]
   - id: cal.1962-08.china-economy
@@ -11648,7 +12157,7 @@ entries:
     thread: republican-party
     also: [elections-1962]
     c: Pat Nixon persuades Nixon to take a family vacation to Seattle and Victoria with no aides; Rose Woods hopes "they can have a good time away from all of us for a change!" Nixon autographs *Six Crises* in a Seattle department store, talks "for hours" with John Ehrlichman on a San Juan Islands cruise about urban blight, land-use planning and school finance, and quizzes him on Victoria's restored neighborhoods and parks, interested, by Ehrlichman's account, only as campaign issues.
-    n: '[[w.ambrose-nixon-1987]], 654–55 and nn.14–15. To check: Woods to George Fuller, Aug. 10, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 654 n.14); [[w.ehrlichman-witness-to-power]], 29 (cited by [[w.ambrose-nixon-1987]], 654 n.15). Names: Pat Nixon, Nixon, Woods, Ehrlichman.'
+    n: '[[w.ambrose-nixon-1987]], 654–55 and nn.14–15. Check: the day. To check: Woods to George Fuller, Aug. 10, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 654 n.14); [[w.ehrlichman-witness-to-power]], 29 (cited by [[w.ambrose-nixon-1987]], 654 n.15). Names: Pat Nixon, Nixon, Woods, Ehrlichman.'
     src:
       c: 3c6ec8d3
       rows:
@@ -11863,8 +12372,16 @@ entries:
     thread: berlin-and-vienna
     also: [united-nations]
     part_of: cal.1962-08-31.west-germany
-    c: 'Kennedy asks about the armored carriers taking the Soviet guard to the memorial and what the UN will bring. Grewe: Moscow, ending its occupier''s functions in East Berlin, means to be a fourth power in West Berlin, which the West must not accept, access east and west being reciprocal; no Soviet UN motion can pass a blocking minority, but a propaganda debate on a treaty and two German states is likely.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 344, 1488. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-31.west-germany]]. Names: Kennedy, Grewe.'
+    c: 'Kennedy asks about the armored carriers taking the Soviet guard to the memorial and what the UN will bring.{2} Grewe: Moscow, ending its occupier''s functions in East Berlin, means to be a fourth power in West Berlin, which the West must not accept, access east and west being reciprocal; no Soviet UN motion can pass a blocking minority, but a propaganda debate on a treaty and two German states is likely.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 344, 1488. [[w.freedman-kennedys-wars]], 118. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-31.west-germany]]. Names: Kennedy, Grewe.'
+    src:
+      c: c61857ae
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 344, 1488: 2, 3'
+        - 'w.freedman-kennedys-wars 118: 2'
     tags: [name:kennedy-john-f, name:grewe-wilhelm, a:place:moscow, a:place:east-berlin, a:place:west-berlin]
   - id: cal.1962-08-31.berlin-and-vienna-9
     when: Aug. 31
@@ -12155,6 +12672,80 @@ entries:
     date: 1962-08
     at: before 1962-08-21
     thread: cuba
-    c: Reports from the prisons give an alarming picture of hunger, sickness and degradation. James Donovan goes to Cuba. Castro asks about the $2.9 million due for the prisoners released in April, and Donovan assures him it will be paid; they agree in effect that Castro may call the ransom indemnification and take it in medicine and food. Soviet arms shipments to Cuba are alarming some Americans.
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("At the end of August"). To check: James B. Donovan, *Challenges*, 91 (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.10). See [[cal.1962-04-08.cuba]]. Names: Donovan, Castro. Check: the day.'
+    c: Reports from the prisons give an alarming picture of hunger, sickness and degradation. James Donovan goes to Cuba. Castro asks about the $2.9 million due for the prisoners released in April, and Donovan assures him it will be paid; they agree in effect that Castro may call the ransom indemnification and take it in medicine and food. Soviet arms shipments to Cuba are alarming some Americans.{1} On Aug. 30 Donovan agrees at once to call the payment an "indemnity" and offers $5 million in cash or $20 to $25 million in food; Castro calls that humiliating, far below the $62 million of the fines, and will take only the $2.9 million owed in cash.{2}
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 470 ("At the end of August"); [[w.leogrande-back-channel-to-cuba]], 52. To check: James B. Donovan, *Challenges*, 91 (cited by [[w.schlesinger-robert-kennedy-and-his]], 470 n.10). See [[cal.1962-04-08.cuba]]. Names: Donovan, Castro. Check: the day.'
+    src:
+      c: b9487c08
+      rows:
+        - 'w.leogrande-back-channel-to-cuba 52: 1, 2'
+        - 'w.schlesinger-robert-kennedy-and-his 470: 1'
     tags: [name:donovan-james-b, name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1962-08-31.missile-crisis-warnings
+    when: Aug. 31
+    date: '1962-08-31'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: 'Bundy to Kennedy, on a statement to draw a line: call the new activity a "Cuban sell-out to the Soviets", no new threat, and say what would bring action. Air defenses do not much trouble him; a missile base would be a matter of "elemental national security", unacceptable on military grounds alone, with profound political effect.'
+    n: '[[w.freedman-kennedys-wars]], 165. To check: Rostow to Bundy and Bundy to Kennedy, Aug. 31, 1962, FRUS 1961–63, X, 1001–3 (cited by [[w.freedman-kennedys-wars]], 165 n.14). Names: McGeorge Bundy, Kennedy. Check: the place. Check: the note prints 1961.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, a:polity:cu, a:polity:ussr]
+  - id: cal.1962-08.missile-crisis-warnings
+    when: Aug., late
+    date: 1962-08
+    at: before 1962-08-21
+    thread: missile-crisis-warnings
+    also: [cuba]
+    c: A member of Robert Kennedy's staff at Justice develops a "visit and search" blockade, lawful as a proportionate answer to an offensive missile base; he revises it when the crisis breaks.
+    n: '[[w.freedman-kennedys-wars]], 183. To check: Norbert Schlei in Strober and Strober, *Let Us Begin Anew*, 373–74, 377 (cited by [[w.freedman-kennedys-wars]], 183 n.5). Names: Robert Kennedy, Schlei. Check: the name, Schlei by the note.'
+    tags: [name:kennedy-robert-f, name:schlei-norbert-a]
+  - id: cal.1962-08.foreign-aid-2
+    when: Aug., early
+    date: 1962-08
+    at: before 1962-08-10
+    place: washington
+    thread: foreign-aid
+    follows:
+      - cal.1962-07-18.foreign-aid-7
+    c: Rusk discusses the field visits again with Taylor and Robert Kennedy.
+    n: 'Editorial Note, [FRUS 1961–63, XXV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v25/d20). Made public: FRUS 1961–63, XXV (2001). To check: Orrick to Rusk, Aug. 7, 1962, National Archives, RG 59, S/S-NSC Files, Lot 72 D 316, NSAM No. 173 (cited by FRUS 1961–63, XXV, doc. 20). Names: Rusk, Taylor, Robert Kennedy. Check: the place.'
+    tags: [name:rusk-dean, name:taylor-maxwell, name:kennedy-robert-f]
+  - id: cal.1962-08.foreign-aid-3
+    when: Aug., late
+    date: 1962-08
+    at: after 1962-08-15
+    place: washington
+    thread: foreign-aid
+    also: [latin-america-venezuela, latin-america-guatemala]
+    follows:
+      - cal.1962-08-07.foreign-aid-2
+    c: The Special Group (Counterinsurgency), Taylor chairing, decides the first team goes to Venezuela and Guatemala.
+    n: 'Editorial Note, [FRUS 1961–63, XXV, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v25/d20). The note dates the meeting later in August. Made public: FRUS 1961–63, XXV (2001). Names: Taylor. Check: the day.'
+    tags: [name:taylor-maxwell, a:polity:ve, a:polity:gt]
+  - id: cal.1962-08-31.testing-2
+    when: Aug. 31
+    date: '1962-08-31'
+    place: washington
+    thread: testing
+    also: [intelligence]
+    follows:
+      - cal.1962-07-21.testing-2
+    c: Marshall Carter, Acting Director of Central Intelligence, answers NSAM 174 in a memorandum to the President.
+    n: '[FRUS 1961–63, VII, doc. 204](https://history.state.gov/historicaldocuments/frus1961-63v07/d204) (Kennedy Library, NSF, Kaysen Series, Nuclear Testing; Secret; n.1). Made public: FRUS 1961–63, VII (1995). To check: Carter''s Aug. 31 memorandum, Department of State, S/S-NSC Files, Lot 72 D 316 (cited by FRUS 1961–63, VII, doc. 204 n.1). Names: Carter, Kennedy.'
+    tags: [name:carter-marshall-s, name:kennedy-john-f]
+  - id: cal.1962-08.cuba-8
+    when: Aug.
+    date: 1962-08
+    place: washington
+    thread: cuba
+    c: Donovan, not yet gone to Havana, meets Robert Kennedy twice and McCone once; McCone judges he should open talks at once to lower Castro's figure and have much of it paid in food and medicine. The CIA gives him a Miami safe house, a telephone code and the name "Project Mercy."
+    n: '[[w.leogrande-back-channel-to-cuba]], 51–52. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 51–52. Check: the days. To check: Donovan notes on his instructions (cited by [[w.leogrande-back-channel-to-cuba]], 51–52). Names: Donovan, Robert Kennedy, McCone.'
+    tags: [name:donovan-james-b, name:kennedy-robert-f, name:mccone-john-a, ok:fields-at, a:place:havana, a:place:miami]
+  - id: cal.1962-08-31.missile-crisis-2
+    when: Aug. 31
+    date: '1962-08-31'
+    place: moscow
+    thread: missile-crisis
+    also: [cuba]
+    c: Thompson, from Moscow, with no unmistakably clear and official sign of how seriously the arms shipments to Cuba are viewed, sees no reason for the Soviets to stop; absent clarification, assume the Soviet Government is arming "an unstable dictator."
+    n: '[FRUS 1961–63, X, doc. 398](https://history.state.gov/historicaldocuments/frus1961-63v10/d398). Made public: FRUS 1961–63, X (1997). [[w.schoultz-that-infernal-little-cuban]], 144 n.8. Names: Thompson, Castro.'
+    tags: [name:thompson-llewellyn-e, name:castro-fidel, a:place:moscow, a:polity:cu]

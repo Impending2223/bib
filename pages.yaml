@@ -68,16 +68,22 @@ names:
   - page: names-arch-aristot
     from: arch
     label: Arch–Aristot
-  - page: names-aristov-az
+  - page: names-aristov-ayt
     from: aristov
-    label: Aristov–Az
+    label: Aristov–Ayt
+  - page: names-ayu-az
+    from: ayu
+    label: Ayu–Az
   b:
   - page: names-ba-bale
     from: b
     label: Ba–Bale
-  - page: names-ball-barbourr
+  - page: names-ball-ballg
     from: ball
-    label: Ball–Barbour, R
+    label: Ball–Ball, G
+  - page: names-balln-barbourr
+    from: ball-n
+    label: Ball, N–Barbour, R
   - page: names-barbourw-barnettrob
     from: barbour-w
     label: Barbour, W–Barnett, Rob
@@ -87,9 +93,12 @@ names:
   - page: names-bax-begg
     from: bax
     label: Bax–Begg
-  - page: names-begi-ben
+  - page: names-begi-bennett
     from: begi
-    label: Begi–Ben
+    label: Begi–Bennett
+  - page: names-bennett-ben
+    from: bennett-
+    label: Bennett–Ben
   - page: names-beq-bettse
     from: beq
     label: Beq–Betts, E
@@ -145,10 +154,14 @@ names:
     label: Bundy, McGeorge
     only: bundy-mcgeorge
     years:
-    - page: names-bundymcgeorge-1960-64
+    - page: names-bundymcgeorge-1960-63
       from: 1960
+      to: 1963
+      label: Bundy, McGeorge, 1960–63
+    - page: names-bundymcgeorge-1964
+      from: 1964
       to: 1964
-      label: Bundy, McGeorge, 1960–64
+      label: Bundy, McGeorge, 1964
     - page: names-bundymcgeorge-1965-68
       from: 1965
       to: 1968
@@ -230,25 +243,35 @@ names:
   - page: names-cooperjohns-cout
     from: cooper-john-s
     label: Cooper, John S–Cout
-  - page: names-couv-cronin
+  - page: names-couv-coy
     from: couv
-    label: Couv–Cronin
+    label: Couv–Coy
+  - page: names-coya-cronin
+    from: coya
+    label: Coya–Cronin
   - page: names-cronin-cz
     from: cronin-
     label: Cronin–Cz
   d:
-  - page: names-da-degas
+  - page: names-da-davisji
     from: d
-    label: Da–De, Gas
+    label: Da–Davis, Ji
+  - page: names-davisjo-degas
+    from: davis-jo
+    label: Davis, Jo–De, Gas
   - page: names-degau-dega
     from: de-gau
     label: de Gaulle, Charles
     only: de-gaulle-charles
     years:
-    - page: names-degaullecharles-1960-61
+    - page: names-degaullecharles-1960
       from: 1960
+      to: 1960
+      label: de Gaulle, Charles, 1960
+    - page: names-degaullecharles-1961
+      from: 1961
       to: 1961
-      label: de Gaulle, Charles, 1960–61
+      label: de Gaulle, Charles, 1961
     - page: names-degaullecharles-1962
       from: 1962
       to: 1962
@@ -353,9 +376,12 @@ names:
   - page: names-flemingj-fort
     from: fleming-j
     label: Fleming, J–Fort
-  - page: names-forta-frederic
+  - page: names-forta-frankj
     from: forta
-    label: Forta–Frederic
+    label: Forta–Frank, J
+  - page: names-frankk-frederic
+    from: frank-k
+    label: Frank, K–Frederic
   - page: names-frederick-fuk
     from: frederick
     label: Frederick–Fuk
@@ -431,9 +457,12 @@ names:
   - page: names-harrim-harrish
     from: harrim
     label: Harrim–Harris, H
-  - page: names-harrisl-hayer
+  - page: names-harrisl-hastingse
     from: harris-l
-    label: Harris, L–Hayer
+    label: Harris, L–Hastings, E
+  - page: names-hastingsj-hayer
+    from: hastings-j
+    label: Hastings, J–Hayer
   - page: names-hayes-head
     from: hayes
     label: Hayes–Head
@@ -659,10 +688,14 @@ names:
       from: 1961
       to: 1961
       label: Khrushchev, Nikita S., 1961
-    - page: names-khrushchevnikitas-1962-63
+    - page: names-khrushchevnikitas-1962
       from: 1962
+      to: 1962
+      label: Khrushchev, Nikita S., 1962
+    - page: names-khrushchevnikitas-1963
+      from: 1963
       to: 1963
-      label: Khrushchev, Nikita S., 1962–63
+      label: Khrushchev, Nikita S., 1963
     - page: names-khrushchevnikitas-1964-70
       from: 1964
       to: 1970
@@ -676,9 +709,22 @@ names:
   - page: names-killi-kingmari
     from: killi
     label: Killi–King, Mari
-  - page: names-kingmart-kingm
+  - page: names-kingmart-kingmartinlutherj
     from: king-mart
-    label: King, Mart–King, M
+    label: King, Martin Luther, Jr.
+    only: king-martin-luther-jr
+    years:
+    - page: names-kingmartinlutherjr-1960-65
+      from: 1960
+      to: 1965
+      label: King, Martin Luther, Jr., 1960–65
+    - page: names-kingmartinlutherjr-1966-72
+      from: 1966
+      to: 1972
+      label: King, Martin Luther, Jr., 1966–72
+  - page: names-kingmartinluthers-kingm
+    from: king-martin-luther-s
+    label: King, Martin Luther S–King, M
   - page: names-kingn-kirilenkoandreip
     from: king-n
     label: King, N–Kirilenko, Andrei P
@@ -783,9 +829,12 @@ names:
   - page: names-ma-macl
     from: m
     label: Ma–Macl
-  - page: names-macm-mahd
+  - page: names-macm-mada
     from: macm
-    label: Macm–Mahd
+    label: Macm–Mada
+  - page: names-madd-mahd
+    from: madd
+    label: Madd–Mahd
   - page: names-mahe-mannm
     from: mahe
     label: Mahe–Mann, M
@@ -863,9 +912,12 @@ names:
   - page: names-mcnar-med
     from: mcnar
     label: Mcnar–Med
-  - page: names-mee-mex
+  - page: names-mee-merce
     from: mee
-    label: Mee–Mex
+    label: Mee–Merce
+  - page: names-merch-mex
+    from: merch
+    label: Merch–Mex
   - page: names-mey-millss
     from: mey
     label: Mey–Mills, S
@@ -891,9 +943,12 @@ names:
   - page: names-na-nassera
     from: n
     label: Na–Nasser, A
-  - page: names-nasserg-nehrub
+  - page: names-nasserg-nasserg
     from: nasser-g
-    label: Nasser, G–Nehru, B
+    label: Nasser, G–Nasser, G
+  - page: names-nasserm-nehrub
+    from: nasser-m
+    label: Nasser, M–Nehru, B
   - page: names-nehruj-ngodinhc
     from: nehru-j
     label: Nehru, J–Ngo, Dinh C
@@ -943,9 +998,12 @@ names:
     from: nors
     label: Nors–Nz
   o:
-  - page: names-oa-ong
+  - page: names-oa-okita
     from: o
-    label: Oa–Ong
+    label: Oa–Okita
+  - page: names-okito-ong
+    from: okito
+    label: Okito–Ong
   - page: names-oni-oz
     from: oni
     label: Oni–Oz
@@ -1120,15 +1178,21 @@ names:
   - page: names-songr-sout
     from: song-r
     label: Song, R–Sout
-  - page: names-souv-span
+  - page: names-souv-souvann
     from: souv
-    label: Souv–Span
+    label: Souv–Souvann
+  - page: names-souvant-span
+    from: souvant
+    label: Souvant–Span
   - page: names-spar-stend
     from: spar
     label: Spar–Stend
-  - page: names-stenn-stoe
+  - page: names-stenn-stewartl
     from: stenn
-    label: Stenn–Stoe
+    label: Stenn–Stewart, L
+  - page: names-stewartm-stoe
+    from: stewart-m
+    label: Stewart, M–Stoe
   - page: names-stoi-sua
     from: stoi
     label: Stoi–Sua
@@ -1154,9 +1218,12 @@ names:
   - page: names-teague-theodorec
     from: teague-
     label: Teague–Theodore, C
-  - page: names-theodoref-thomsong
+  - page: names-theodoref-thompsonh
     from: theodore-f
-    label: Theodore, F–Thomson, G
+    label: Theodore, F–Thompson, H
+  - page: names-thompsonl-thomsong
+    from: thompson-l
+    label: Thompson, L–Thomson, G
   - page: names-thomsonj-tir
     from: thomson-j
     label: Thomson, J–Tir
@@ -1472,7 +1539,10 @@ threads:
   africa:
   - page: threads-africa-1960
     from: '1960-01-01'
-    label: 1960–1963
+    label: '1960'
+  - page: threads-africa-1961
+    from: '1961-01-01'
+    label: 1961–1963
   - page: threads-africa-1964
     from: '1964-01-01'
     label: 1964–1969
@@ -1495,7 +1565,10 @@ threads:
     label: Aug.–Sept. 1961
   - page: threads-berlin-and-vienna-1961Q4
     from: '1961-10-01'
-    label: Oct. 1961–Mar. 1962
+    label: Oct.–Dec. 1961
+  - page: threads-berlin-and-vienna-1962
+    from: '1962-01-01'
+    label: Jan.–Mar. 1962
   - page: threads-berlin-and-vienna-1962Q2
     from: '1962-04-01'
     label: Apr. 1962–Dec. 1968
@@ -1511,7 +1584,10 @@ threads:
     label: '1961'
   - page: threads-britain-1962
     from: '1962-01-01'
-    label: 1962–1965
+    label: '1962'
+  - page: threads-britain-1963
+    from: '1963-01-01'
+    label: 1963–1965
   - page: threads-britain-1966
     from: '1966-01-01'
     label: 1966–1969
@@ -1715,6 +1791,13 @@ threads:
   - page: threads-civil-rights-bill-1964
     from: '1964-01-01'
     label: 1964–1968
+  comecon:
+  - page: threads-comecon-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: threads-comecon-1966
+    from: '1966-01-01'
+    label: 1966–1970
   congo:
   - page: threads-congo-1960
     from: '1960-01-01'
@@ -1803,7 +1886,10 @@ threads:
     label: '1962'
   - page: threads-europe-and-the-alliance-1963
     from: '1963-01-01'
-    label: 1963–1969
+    label: 1963–1966
+  - page: threads-europe-and-the-alliance-1967
+    from: '1967-01-01'
+    label: 1967–1969
   european-community:
   - page: threads-european-community-1960
     from: '1960-01-01'
@@ -1841,9 +1927,15 @@ threads:
   - page: threads-france-1960Q3
     from: '1960-07-01'
     label: July–Dec. 1960
-  - page: threads-france-1961
+  - page: threads-france-1961Q1
     from: '1961-01-01'
-    label: '1961'
+    label: Jan.–Mar. 1961
+  - page: threads-france-1961Q2
+    from: '1961-04-01'
+    label: Apr.–Sept. 1961
+  - page: threads-france-1961Q4
+    from: '1961-10-01'
+    label: Oct.–Dec. 1961
   - page: threads-france-1962Q1
     from: '1962-01-01'
     label: Jan.–June 1962
@@ -1876,7 +1968,10 @@ threads:
   intelligence:
   - page: threads-intelligence-1960
     from: '1960-01-01'
-    label: 1960–1965
+    label: 1960–1962
+  - page: threads-intelligence-1963
+    from: '1963-01-01'
+    label: 1963–1965
   - page: threads-intelligence-1966
     from: '1966-01-01'
     label: 1966–1976
@@ -1887,6 +1982,13 @@ threads:
   - page: threads-israel-1967
     from: '1967-01-01'
     label: 1967–1969
+  king:
+  - page: threads-king-1960
+    from: '1960-01-01'
+    label: 1960–1964
+  - page: threads-king-1965
+    from: '1965-01-01'
+    label: 1965–1972
   laos:
   - page: threads-laos-1960Q1
     from: '1960-01-01'
@@ -2021,7 +2123,10 @@ threads:
     label: 1960–1961
   - page: threads-vietnam-1962
     from: '1962-01-01'
-    label: 1962–1964
+    label: 1962–1963
+  - page: threads-vietnam-1964
+    from: '1964-01-01'
+    label: '1964'
   - page: threads-vietnam-1965
     from: '1965-01-01'
     label: '1965'
@@ -2047,10 +2152,16 @@ threads:
   west-germany:
   - page: threads-west-germany-1960
     from: '1960-01-01'
-    label: Jan. 1960–Mar. 1961
+    label: '1960'
+  - page: threads-west-germany-1961
+    from: '1961-01-01'
+    label: Jan.–Mar. 1961
   - page: threads-west-germany-1961Q2
     from: '1961-04-01'
-    label: Apr.–Sept. 1961
+    label: Apr.–June 1961
+  - page: threads-west-germany-1961Q3
+    from: '1961-07-01'
+    label: July–Sept. 1961
   - page: threads-west-germany-1961Q4
     from: '1961-10-01'
     label: Oct.–Dec. 1961
@@ -2091,9 +2202,12 @@ places:
   - from: '1961-07-01'
     label: July–Dec. 1961
     page: places-berlin-1961Q3
-  - from: '1962-01-01'
-    label: 1962–1966
-    page: places-berlin-1962
+  - page: places-berlin-1962Q1
+    from: '1962-01-01'
+    label: Jan.–Sept. 1962
+  - page: places-berlin-1962Q4
+    from: '1962-10-01'
+    label: Oct. 1962–Dec. 1966
   - from: '1967-01-01'
     label: 1967–1969
     page: places-berlin-1967
@@ -2140,9 +2254,12 @@ places:
   - from: '1961-01-01'
     label: '1961'
     page: places-ch-1961
-  - from: '1962-01-01'
-    label: 1962–1969
-    page: places-ch-1962
+  - page: places-ch-1962
+    from: '1962-01-01'
+    label: 1962–1965
+  - page: places-ch-1966
+    from: '1966-01-01'
+    label: 1966–1969
   chicago:
   - page: places-chicago-1960
     from: '1960-01-01'
@@ -2171,7 +2288,10 @@ places:
     label: '1962'
   - page: places-cu-1963
     from: '1963-01-01'
-    label: 1963–1967
+    label: '1963'
+  - page: places-cu-1964
+    from: '1964-01-01'
+    label: 1964–1967
   - from: '1968-01-01'
     label: 1968–1969
     page: places-cu-1968
@@ -2183,9 +2303,12 @@ places:
     label: 1962–1969
     page: places-ddr-1962
   de:
-  - page: places-de-1960
+  - page: places-de-1960Q1
     from: '1960-01-01'
-    label: '1960'
+    label: Jan.–June 1960
+  - page: places-de-1960Q3
+    from: '1960-07-01'
+    label: July–Dec. 1960
   - page: places-de-1961Q1
     from: '1961-01-01'
     label: Jan.–Mar. 1961
@@ -2275,7 +2398,10 @@ places:
     label: Apr.–June 1962
   - page: places-fr-1962Q3
     from: '1962-07-01'
-    label: July–Dec. 1962
+    label: July–Sept. 1962
+  - page: places-fr-1962Q4
+    from: '1962-10-01'
+    label: Oct.–Dec. 1962
   - page: places-fr-1963
     from: '1963-01-01'
     label: '1963'
@@ -2309,9 +2435,12 @@ places:
     label: 1967–1970
     page: places-hanoi-1967
   id:
-  - from: '1960-01-01'
-    label: 1960–1963
-    page: places-id-1960
+  - page: places-id-1960
+    from: '1960-01-01'
+    label: '1960'
+  - page: places-id-1961
+    from: '1961-01-01'
+    label: 1961–1963
   - from: '1964-01-01'
     label: 1964–1967
     page: places-id-1964
@@ -2414,9 +2543,12 @@ places:
   - page: places-moscow-1961Q3
     from: '1961-07-01'
     label: July–Dec. 1961
-  - page: places-moscow-1962
+  - page: places-moscow-1962Q1
     from: '1962-01-01'
-    label: '1962'
+    label: Jan.–Sept. 1962
+  - page: places-moscow-1962Q4
+    from: '1962-10-01'
+    label: Oct.–Dec. 1962
   - page: places-moscow-1963
     from: '1963-01-01'
     label: '1963'
@@ -2441,7 +2573,10 @@ places:
     label: Oct.–Dec. 1960
   - page: places-new-york-city-1961
     from: '1961-01-01'
-    label: 1961–1963
+    label: '1961'
+  - page: places-new-york-city-1962
+    from: '1962-01-01'
+    label: 1962–1963
   - page: places-new-york-city-1964
     from: '1964-01-01'
     label: 1964–1966
@@ -2481,12 +2616,18 @@ places:
   - page: places-paris-1960Q3
     from: '1960-07-01'
     label: July–Dec. 1960
-  - page: places-paris-1961
+  - page: places-paris-1961Q1
     from: '1961-01-01'
-    label: '1961'
-  - page: places-paris-1962
+    label: Jan.–June 1961
+  - page: places-paris-1961Q3
+    from: '1961-07-01'
+    label: July–Dec. 1961
+  - page: places-paris-1962Q1
     from: '1962-01-01'
-    label: '1962'
+    label: Jan.–June 1962
+  - page: places-paris-1962Q3
+    from: '1962-07-01'
+    label: July–Dec. 1962
   - page: places-paris-1963
     from: '1963-01-01'
     label: 1963–1966
@@ -2741,7 +2882,10 @@ places:
     label: '1960'
   - page: places-rvn-1961
     from: '1961-01-01'
-    label: 1961–1962
+    label: '1961'
+  - page: places-rvn-1962
+    from: '1962-01-01'
+    label: '1962'
   - page: places-rvn-1963
     from: '1963-01-01'
     label: '1963'
@@ -2777,6 +2921,13 @@ places:
   - from: '1962-01-01'
     label: 1962–1969
     page: places-th-1962
+  tr:
+  - page: places-tr-1960
+    from: '1960-01-01'
+    label: 1960–1963
+  - page: places-tr-1964
+    from: '1964-01-01'
+    label: 1964–1969
   uar:
   - page: places-uar-1960
     from: '1960-01-01'
@@ -2796,7 +2947,10 @@ places:
     label: Jan.–Mar. 1960
   - page: places-uk-1960Q2
     from: '1960-04-01'
-    label: Apr.–Dec. 1960
+    label: Apr.–June 1960
+  - page: places-uk-1960Q3
+    from: '1960-07-01'
+    label: July–Dec. 1960
   - page: places-uk-1961Q1
     from: '1961-01-01'
     label: Jan.–June 1961
@@ -2843,9 +2997,15 @@ places:
   - page: places-us-1960-03-late
     from: '1960-03-21'
     label: Late Mar. 1960
-  - page: places-us-1960-04
+  - page: places-us-1960-04-early
     from: '1960-04-01'
-    label: Apr. 1960
+    label: Early Apr. 1960
+  - page: places-us-1960-04-mid
+    from: '1960-04-11'
+    label: Mid-Apr. 1960
+  - page: places-us-1960-04-late
+    from: '1960-04-21'
+    label: Late Apr. 1960
   - page: places-us-1960-05-early
     from: '1960-05-01'
     label: Early May 1960
@@ -2888,9 +3048,15 @@ places:
   - page: places-us-1960-10-late
     from: '1960-10-21'
     label: Late Oct. 1960
-  - page: places-us-1960-11
+  - page: places-us-1960-11-early
     from: '1960-11-01'
-    label: Nov. 1960
+    label: Early Nov. 1960
+  - page: places-us-1960-11-mid
+    from: '1960-11-11'
+    label: Mid-Nov. 1960
+  - page: places-us-1960-11-late
+    from: '1960-11-21'
+    label: Late Nov. 1960
   - page: places-us-1960-12
     from: '1960-12-01'
     label: Dec. 1960
@@ -2903,9 +3069,15 @@ places:
   - page: places-us-1961-01-late
     from: '1961-01-21'
     label: Late Jan. 1961
-  - page: places-us-1961-02
+  - page: places-us-1961-02-early
     from: '1961-02-01'
-    label: Feb. 1961
+    label: Early Feb. 1961
+  - page: places-us-1961-02-mid
+    from: '1961-02-10'
+    label: Mid-Feb. 1961
+  - page: places-us-1961-02-late
+    from: '1961-02-19'
+    label: Late Feb. 1961
   - page: places-us-1961-03
     from: '1961-03-01'
     label: Mar. 1961
@@ -2930,9 +3102,15 @@ places:
   - page: places-us-1961-08-late
     from: '1961-08-21'
     label: Late Aug. 1961
-  - page: places-us-1961-09
+  - page: places-us-1961-09-early
     from: '1961-09-01'
-    label: Sept. 1961
+    label: Early Sept. 1961
+  - page: places-us-1961-09-mid
+    from: '1961-09-11'
+    label: Mid-Sept. 1961
+  - page: places-us-1961-09-late
+    from: '1961-09-21'
+    label: Late Sept. 1961
   - page: places-us-1961-10
     from: '1961-10-01'
     label: Oct. 1961
@@ -2960,9 +3138,12 @@ places:
   - page: places-us-1962Q2
     from: '1962-04-01'
     label: Apr.–June 1962
-  - from: '1962-07-01'
-    label: July–Sept. 1962
-    page: places-us-1962Q3
+  - page: places-us-1962-07
+    from: '1962-07-01'
+    label: July 1962
+  - page: places-us-1962-08
+    from: '1962-08-01'
+    label: Aug.–Sept. 1962
   - page: places-us-1962-10
     from: '1962-10-01'
     label: Oct. 1962
@@ -3023,9 +3204,12 @@ places:
   - from: '1964-08-01'
     label: Aug.–Sept. 1964
     page: places-us-1964-08
-  - from: '1964-10-01'
-    label: Oct. 1964–Jan. 1965
-    page: places-us-1964Q4
+  - page: places-us-1964Q4
+    from: '1964-10-01'
+    label: Oct.–Dec. 1964
+  - page: places-us-1965
+    from: '1965-01-01'
+    label: Jan. 1965
   - from: '1965-02-01'
     label: Feb.–Mar. 1965
     page: places-us-1965-02
@@ -3147,9 +3331,12 @@ places:
   - page: places-ussr-1961Q4
     from: '1961-10-01'
     label: Oct.–Dec. 1961
-  - page: places-ussr-1962Q1
+  - page: places-ussr-1962-01
     from: '1962-01-01'
-    label: Jan.–Mar. 1962
+    label: Jan. 1962
+  - page: places-ussr-1962-02
+    from: '1962-02-01'
+    label: Feb.–Mar. 1962
   - page: places-ussr-1962Q2
     from: '1962-04-01'
     label: Apr.–Sept. 1962
@@ -3224,9 +3411,12 @@ places:
   - page: places-washington-1960-09
     from: '1960-09-01'
     label: Sept. 1960
-  - page: places-washington-1960Q4
+  - page: places-washington-1960-10
     from: '1960-10-01'
-    label: Oct.–Dec. 1960
+    label: Oct.–Nov. 1960
+  - page: places-washington-1960-12
+    from: '1960-12-01'
+    label: Dec. 1960
   - page: places-washington-1961-01
     from: '1961-01-01'
     label: Jan. 1961
@@ -3262,10 +3452,16 @@ places:
     label: Mar.–June 1962
   - page: places-washington-1962Q3
     from: '1962-07-01'
-    label: July–Dec. 1962
+    label: July–Sept. 1962
+  - page: places-washington-1962Q4
+    from: '1962-10-01'
+    label: Oct.–Dec. 1962
   - page: places-washington-1963Q1
     from: '1963-01-01'
-    label: Jan.–Sept. 1963
+    label: Jan.–June 1963
+  - page: places-washington-1963Q3
+    from: '1963-07-01'
+    label: July–Sept. 1963
   - page: places-washington-1963Q4
     from: '1963-10-01'
     label: Oct.–Dec. 1963
@@ -3347,10 +3543,13 @@ retired:
 - names-alia-aristot
 - names-alia-az
 - names-andersonrobert-aristot
+- names-aristov-az
 - names-ba-barnettrob
 - names-ba-begg
 - names-ba-blanch
+- names-ball-barbourr
 - names-barnettros-begg
+- names-begi-ben
 - names-begi-bettse
 - names-begi-blanch
 - names-blanck-boum
@@ -3362,6 +3561,7 @@ retired:
 - names-breat-buckleyo
 - names-buckleyw-bung
 - names-buckleyw-bz
+- names-bundymcgeorge-1960-64
 - names-bunk-bz
 - names-ca-carol
 - names-ca-castl
@@ -3377,10 +3577,13 @@ retired:
 - names-christo-cliff
 - names-collinsjl-cout
 - names-collinsjl-cz
+- names-couv-cronin
 - names-couv-cz
+- names-da-degas
 - names-da-dengf
 - names-da-deo
 - names-degau-deo
+- names-degaullecharles-1960-61
 - names-degaullecharles-1960-62
 - names-dengi-dip
 - names-dengx-deng
@@ -3396,6 +3599,7 @@ retired:
 - names-eisenhowerj-ez
 - names-fa-fleminga
 - names-fa-fort
+- names-forta-frederic
 - names-forta-fuk
 - names-ga-gauc
 - names-ga-gibbonsh
@@ -3412,6 +3616,7 @@ retired:
 - names-ha-harrish
 - names-ha-henn
 - names-hare-harrish
+- names-harrisl-hayer
 - names-harrisl-head
 - names-harrisl-henn
 - names-henr-hofe
@@ -3439,7 +3644,9 @@ retired:
 - names-khr-killh
 - names-khr-kissic
 - names-khrushchevnikitas-1960-61
+- names-khrushchevnikitas-1962-63
 - names-khrushchevnikitas-1962-70
+- names-kingmart-kingm
 - names-kingmart-kirilenkoandreip
 - names-kissin-koma
 - names-kissin-kost
@@ -3459,11 +3666,13 @@ retired:
 - names-ma-mahd
 - names-ma-man
 - names-ma-mannm
+- names-macm-mahd
 - names-mar-mccarthyc
 - names-mar-mcgi
 - names-mccarthye-mcelroyn
 - names-mcgo-med
 - names-mcnamararoberts-1960-65
+- names-mee-mex
 - names-mee-millss
 - names-mee-mono
 - names-mee-mossf
@@ -3473,12 +3682,14 @@ retired:
 - names-na-ngodinhc
 - names-na-nguyenkhang
 - names-na-nis
+- names-nasserg-nehrub
 - names-ngodinhd-nguyenkhang
 - names-nguyenkhanh-nis
 - names-nit-nz
 - names-nixonr-nolte
 - names-nixonrichardm-1913-66
 - names-nolti-nz
+- names-oa-ong
 - names-pa-pearsonj
 - names-pa-pengm
 - names-pengz-perri
@@ -3511,6 +3722,8 @@ retired:
 - names-shor-stend
 - names-songr-span
 - names-songr-stend
+- names-souv-span
+- names-stenn-stoe
 - names-stenn-sua
 - names-stenn-sullivanwilliamc
 - names-stenn-sz
@@ -3519,6 +3732,7 @@ retired:
 - names-ta-thomsong
 - names-taylorm-theodorec
 - names-taylorm-thomsong
+- names-theodoref-thomsong
 - names-thomsonj-tomc
 - names-thomsonj-tranvand
 - names-thomsonj-tz
@@ -3536,9 +3750,11 @@ retired:
 - names-za-zhangqia
 - names-za-zhi
 - names-zhous-zz
+- places-berlin-1962
 - places-bonn-1962
 - places-cu-1960
 - places-cu-1961
+- places-de-1960
 - places-de-1962
 - places-fr-1960
 - places-fr-1960Q2
@@ -3547,9 +3763,12 @@ retired:
 - places-fr-1965x
 - places-la-1961
 - places-moscow-1960
+- places-moscow-1962
 - places-new-york-city-1960
 - places-new-york-state-1960
 - places-paris-1960
+- places-paris-1961
+- places-paris-1962
 - places-peking-1960
 - places-uk-1960
 - places-uk-1961
@@ -3557,19 +3776,24 @@ retired:
 - places-us-1960-01
 - places-us-1960-02
 - places-us-1960-03
+- places-us-1960-04
 - places-us-1960-05
 - places-us-1960-07
 - places-us-1960-09
+- places-us-1960-11
 - places-us-1960Q1
 - places-us-1960Q1x
 - places-us-1960Q4
 - places-us-1961-01
+- places-us-1961-02
 - places-us-1961-08
+- places-us-1961-09
 - places-us-1961Q1x
 - places-us-1961Q2
 - places-us-1961Q3
 - places-us-1961Q4
 - places-us-1962Q1
+- places-us-1962Q3
 - places-us-1962Q4
 - places-us-1963Q2
 - places-us-1964-06
@@ -3587,6 +3811,7 @@ retired:
 - places-ussr-1961
 - places-ussr-1961Q3
 - places-ussr-1962
+- places-ussr-1962Q1
 - places-ussr-1962x
 - places-ussr-1963
 - places-ussr-1964
@@ -3595,6 +3820,7 @@ retired:
 - places-washington-1960Q1
 - places-washington-1960Q2
 - places-washington-1960Q3
+- places-washington-1960Q4
 - places-washington-1961Q1
 - places-washington-1961Q3
 - places-washington-1962
@@ -3609,6 +3835,7 @@ retired:
 - threads-berlin-and-vienna-1961
 - threads-europe-and-the-alliance-1961
 - threads-france-1960
+- threads-france-1961
 - threads-france-1962
 - threads-laos-1960Q4
 - threads-laos-1961

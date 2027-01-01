@@ -1,5 +1,5 @@
 # The archives, and the collections often cited in them: one name and one abbreviation each (the owner, Dec. 29, 2026;
-# notes/guide/documents.md, "The archive's name", in the rules session's PR). Data; no page prints from it yet. Hand edits
+# notes/guide/documents.md, "The archive's name", in the rules session's PR). Data; tools/bib/documents.py prints from it. Hand edits
 # are welcome.
 #
 #   name    the full name, in the archive's own language, by rules/languages.md
@@ -47,7 +47,7 @@ archives:
     found: National Archives, General Information Leaflet 17
   nixon:
     name: Richard Nixon Library
-    forms: [Nixon Library, Nixon Presidential Library, Richard Nixon Presidential Library]
+    forms: [RNL, Nixon Library, Nixon Presidential Library, Richard Nixon Presidential Library]
     found: "Gellman, The President and the Apprentice (2015), 578, abbreviates it RNyl, a form met nowhere else"
     check: an abbreviation in wider published use
   reagan:
@@ -210,10 +210,9 @@ archives:
   # Britain, France, Canada
   tna:
     name: The National Archives (United Kingdom)
-    abbr: NAUK
-    forms: ['Foreign Office, The National Archives', The National Archives (UK), National Archives of the United Kingdom, 'The National Archives, Kew', National Archives-UK, United Kingdom National Archive, The National Archives]
-    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes to ch. 1"
-    check: the archive's own form is TNA (recalled); its guide to citation could not be opened
+    abbr: TNA
+    forms: [NAUK, 'Foreign Office, The National Archives', The National Archives (UK), National Archives of the United Kingdom, 'The National Archives, Kew', National Archives-UK, United Kingdom National Archive, The National Archives]
+    found: "the abbreviation: the owner's choice, Dec. 30, 2026 (the archive's own form, recalled). Asselin, Hanoi's Road to the Vietnam War (2013), notes to ch. 1, has NAUK"
   pro:
     name: Public Record Office
     abbr: PRO
@@ -262,20 +261,19 @@ archives:
     check: the Romanian, which Friedman prints as "Arhive Diplomatice ale Ministerul Afacerilor Externe"
 
   # Vietnam
-  ttltqg2:
+  vnac2:
     name: Trung tâm Lưu trữ Quốc gia II
     en: National Archives Center II
-    abbr: TTLTQG2
-    forms: [TTLT2]
-    found: the registry's rows
-    check: the work those rows are from
+    abbr: VNAC2
+    forms: [TTLTQG2, TTLT2]
+    found: "the abbreviation: the owner's choice, Dec. 30, 2026, for both centers. The registry's rows have TTLTQG2"
   vnac3:
     name: Trung tâm Lưu trữ Quốc gia III
     en: National Archives Center III
     abbr: VNAC3
-    forms: ['Vietnam National Archives Center 3, Hanoi', Vietnam National Archives Center 3]
-    found: "Asselin, Hanoi's Road to the Vietnam War (2013), notes; the Vietnamese name recalled"
-    check: a Vietnamese abbreviation in published use (TTLTQG3)
+    forms: [TTLTQG3, TTLT3, 'Vietnam National Archives Center 3, Hanoi', Vietnam National Archives Center 3]
+    found: "the abbreviation: Asselin, Hanoi's Road to the Vietnam War (2013), notes, and the owner's choice, Dec. 30, 2026"
+    check: the Vietnamese name (recalled)
 
 collections:
   nsf:
