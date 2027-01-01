@@ -3707,7 +3707,7 @@ entries:
     thread: china-industry-power
     c: '*Renmin ribao* reports that the Liulangdong 六郎洞 hydroelectric station, China''s first to use underground water, has begun generating.'
     n: '"Dixiashui zen neng fadian?" 地下水怎能发电？ ("How Can Underground Water Make Power?"), [[w.renmin-ribao]], [Jan. 9, 1960, 8](https://cn.govopendata.com/renminribao/1960/01/09/8/). Check: the day; the page says only "*Renmin ribao* reported Jan. 4."'
-    tags: [i:place:liulangdong, i:place:qiubei, a:place:liulangdong, a:polity:prc]
+    tags: [a:polity:prc, i:place:liulangdong, i:place:qiubei, a:place:liulangdong]
   - id: cal.1960-01-04.china-foreign-3
     when: By Jan. 4
     date: '1960-01-04'
@@ -12302,19 +12302,6 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Moscow
     range_basis: kind
-  - id: cal.1960-01-08.china
-    when: Jan. 8–Dec. 24
-    date: '1960-01-08'
-    place: peking
-    thread: china
-    also: [law-of-the-sea]
-    c: The Foreign Ministry spokesman, on instruction, issues the 78th to the 130th serious warnings at U.S. military aircraft and warships entering Chinese airspace and waters off Fujian, Guangdong and the Xisha Islands.{1} The chronology gives the run as Jan. 8 to Dec. 24.{2}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 129 (Jan. 8–Dec. 24, 1960). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 129 (2001; marking not seen).'
-    src:
-      c: 8a813dbd
-      rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 129: 1'
-    tags: [polity:prc, polity:us, a:place:fujian, a:place:guangdong]
   - id: cal.1960-01-08.china-leadership
     when: Jan. 8
     date: '1960-01-08'
@@ -16373,6 +16360,19 @@ entries:
     c: At the State–Joint Chiefs meeting Rubottom says that for all practical purposes Castro could be in the employ of the Soviet government, and that State must approach Cuba so.
     n: '[FRUS 1958–60, VI, doc. 419](https://history.state.gov/historicaldocuments/frus1958-60v06/d419) (Memorandum of discussion); [[w.schoultz-that-infernal-little-cuban]], 114. Made public: FRUS 1958–60, VI (1991). Names: Rubottom, Castro.'
     tags: [name:rubottom-roy-r-jr, name:castro-fidel, a:polity:cu, a:polity:ussr]
+  - id: cal.1960-01-08.china
+    when: Jan. 8–Dec. 24
+    date: '1960-01-08'
+    place: peking
+    thread: china
+    also: [law-of-the-sea]
+    c: The Foreign Ministry spokesman, on instruction, issues the 78th to the 130th serious warnings at U.S. military aircraft and warships entering Chinese airspace and waters off Fujian, Guangdong and the Xisha Islands.{1} The chronology gives the run as Jan. 8 to Dec. 24.{2}
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 129 (Jan. 8–Dec. 24, 1960). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 129 (2001; marking not seen).'
+    src:
+      c: 8a813dbd
+      rows:
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 129: 1'
+    tags: [polity:prc, polity:us, a:place:fujian, a:place:guangdong]
   - id: cal.1960-01-09.elections-1960
     when: Jan. 9
     date: '1960-01-09'
@@ -31363,7 +31363,7 @@ entries:
     date: '1960-01-18'
     place: washington
     thread: defense
-    also: [congress, defense]
+    also: [congress]
     c: 'The House Armed Services Special Investigations Subcommittee releases a unanimous report on retired officers hired by defense contractors, and Hebert, its chairman, brings in H.R. 9682: two years in which Defense personnel may not be paid to help a firm get a contract, on pain of $10,000 and two years in prison; no retired pay while selling to the government; registration and publication of officers contractors employ.{3} Hebert means to "outlaw the ''salesman''"; the report finds "obvious inconsistencies" in testimony. Vinson had ordered the hearings after Eisenhower said June 3, 1959, that "something besides" military needs might be steering decisions.{4} The same penalty would fall on a former Defense employee helping a firm on a project he had handled; the policies would apply to retired officers of every service; the Secretary of Defense would have more leave to hire retired officers at competitive salaries; government employees who aid anyone in a contract, claim or other matter before an agency where the government is a party would be punished. The subcommittee asks the services for a code of conduct. Retired officers could still serve as employees or directors of contractors.{2}'
     cut_from:
       '3': '1'
@@ -47708,7 +47708,7 @@ entries:
       - cal.1960-01-27.japan-and-korea-treaty
     c: 'Kyodo''s correspondent at Moscow: the memorandum means no peace treaty and no return of Habomai and Shikotan while the security system and US troops stay; if Japan ratifies, neither for some time. Observers, he reports, think it aimed at checking the Diet debate and aiding the treaty''s opponents; some may call that interference, though Moscow seems to hold it only answers a treaty that affects other states. It puts Japan''s relations with the whole Communist camp at a turning point, though trade may not suffer much unless the political relation hardens.'
     n: '"Gongtongshe zhu Mosike jizhe renwei: Riben tong shehuizhuyi guojia guanxi yi dao da zhuanzhe de lukou" 共同社驻莫斯科记者认为：日本同社会主义国家关系已到‘大转折的路口’ ("Kyodo at Moscow: Japan''s Relations With the Socialist States at a Turning Point"), [[w.cankao-xiaoxi]], [Feb. 1, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/2/) (Kyodo, Moscow, Jan. 28).'
-    tags: [a:place:moscow, a:place:habomai, a:place:shikotan, a:polity:jp]
+    tags: [a:place:moscow, a:polity:jp, a:place:habomai, a:place:shikotan]
   - id: cal.1960-01-28.japan
     when: Jan. 28
     date: '1960-01-28'
@@ -48466,30 +48466,6 @@ entries:
         - 'w.asselin-hanois-road-to-the 73: all'
         - 'via x.1995.lich-su-dang-cong-san-viet-nam-tap-2: all'
     tags: [a:place:hanoi]
-  - id: cal.1960-01.states-and-cities
-    when: Jan.
-    date: 1960-01
-    place: chicago
-    thread: states-and-cities
-    c: 'Chicago, the Summerdale scandal.{3} Richard Morrison, a burglar of 23 in custody, in a confession of seventy-seven pages: twelve officers of the Summerdale district his partners for almost two years, the goods carried off in squad cars; four truckloads of stolen goods in their homes. Daley, back early from Florida: "the most shocking and disgraceful incident in the history of the Chicago Police Department."{7} O''Connor, the commissioner, takes charge;{8} 130 of the district''s police questioned.{9} By AP of Jan. 16, the burglar, whose age it gives as 20, says police always protected him;{5} the State''s Attorney says seven of the homes burgled were police officers''.{6}'
-    cut_from:
-      '3': '1'
-      '4': '1'
-      '5': '2'
-      '6': '2'
-      '7': '4'
-      '8': '4'
-      '9': '4'
-    n: '[[w.cohen-american-pharaoh]], 252–53; "Zhijiage yipi jingcha yin goujie daoqie beibu" 芝加哥一批警察因勾结盗窃被捕 ("A Group of Chicago Police Arrested for Burglary"), [[w.cankao-xiaoxi]], [Jan. 23, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/4/) (AP, Chicago, Jan. 16). [[w.gellman-campaign-of-the-century]], 276. Check: the day. Check: AP gives the burglar''s age as 20 and eight officers arrested, against 23 and twelve. To check: [[w.kallina-courthouse-over-white-house]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.biles-richard-j-daley]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.royko-boss]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.cohen-american-pharaoh]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33). Names: Daley, Richard Morrison.'
-    src:
-      c: 84c355ea
-      rows:
-        - 'w.cohen-american-pharaoh 252–53: 3, 7, 8, 9'
-        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/4/ (AP, Chicago, Jan. 16): 5, 6'
-        - 'w.gellman-campaign-of-the-century 276: 3, 7, 8, 9, 5, 6'
-        - 'via w.gellman-campaign-of-the-century 276 n.33a: 3'
-        - 'via w.gellman-campaign-of-the-century 276 n.33f: 3'
-    tags: [state:il, city:chicago, name:daley-richard-j, a:place:chicago, a:place:florida, name:richard-morrison]
   - id: cal.1960-01.states-and-cities-2
     when: Jan.
     date: 1960-01
@@ -52622,23 +52598,6 @@ entries:
       rows:
         - 'w.goncharenko-sino-soviet-military-cooperation 160: all'
     tags: [polity:ussr]
-  - id: cal.1960-01.africa
-    when: Jan.
-    date: 1960-01
-    place: tunis
-    thread: africa
-    also: [africa-algeria-morocco, somalia, tunisia, testing, france]
-    c: 'Tunis. The second All-African People''s Conference, successor to the Accra meeting of a year before. No word of peace or disarmament in its resolutions; it endorses the armed struggle in Algeria.{1} The Somalis obtain a resolution supporting Greater Somalia.{2} The Algerian Provisional Government is represented.{3} By Jan. 31, when it closes, it has adopted eighteen resolutions by acclamation: the general one condemns France''s Algerian policy and "criminal obstinacy" in testing nuclear arms in the Sahara, calls the French Community a new form of imperialist domination, demands the withdrawal of foreign forces from Africa, binds independent states to back peoples fighting for independence and proposes a body to coordinate help (African volunteers for Algeria at the GPRA''s request, funds); the Algerian one takes the FLN''s positions and asks states to recognize the Provisional Government, finance it and raise a volunteer corps. Others attack the Community and the Cameroon.{4}'
-    n: '[FRUS 1958–60, XIV, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v14/d55) (paragraph 24: "the 1960 All-African Peoples Conference held in Tunis"). [[w.friedman-shadow-cold-war]], 44; [[w.ddf-1962]], I, no. 2, 5–6. [[w.ddf-1960]], I, no. 50, 126 n.3. To check: Report from Zhu Ziqi, Chinese representative at AAPSO secretariat in Cairo to Chinese Peace Committee, March 24, 1960, CFMA doc. 108-00106-01, 21 (cited by [[w.friedman-shadow-cold-war]], 44 n.68a); [[w.documents-on-international-affairs-1964]] (cited by [[w.friedman-shadow-cold-war]], 44 n.68b).'
-    src:
-      c: 76b7d04d
-      rows:
-        - 'w.friedman-shadow-cold-war 44: 1'
-        - 'via x.1960-03-24.zhu-ziqi-chinese-peace-committee-march-24: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d55: 2'
-        - 'w.ddf-1962 I, no. 2, 5–6: 3'
-        - 'w.ddf-1960 I, no. 50, 126 n.3: 4'
-    tags: [polity:tn, polity:dz, a:place:tunis, a:place:accra, a:polity:dz, a:polity:so, a:polity:fr, a:place:sahara, a:polity:cm]
   - id: cal.1960.africa
     when: '1960'
     date: '1960'
@@ -53205,19 +53164,6 @@ entries:
     c: The Lijiaping 黎家坪 commune, Qiyang 祁阳 county, Hunan 湖南, has remade all its 22,000 mu of low-yield fields, 30 percent of its land.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 327 (the Hunan committee''s report on thirteen aspects of farm production, undated, printed with the Center''s note of Mar. 18, 1960; "by the middle of January"; printed from the Central Archives'' holdings). Made public: 2013.'
     tags: [polity:prc, vis:only:prc, a:place:hunan]
-  - id: cal.1960-01.latin-america-dominican-republic-2
-    when: Jan.
-    date: 1960-01
-    thread: latin-america-dominican-republic
-    c: A conspiracy to assassinate Trujillo and seize power is exposed.{1} Large numbers of Dominicans are arrested in January on charges of conspiring to overthrow his regime.{2} Diplomats at Washington say on Jan. 28 that the plot, by middle- and upper-class people, was to kill Trujillo, that about a thousand are arrested, many from noted families, and that a rising was set for more than a week before; American officials will not comment but are surprised at an intellectuals' attempt on power.{3} The arrests are made in the capital and other cities.{4}
-    n: '[FRUS 1958–60, V, microfiche supp., doc. DR–11](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d11) (editorial note: the arrests of January 1960); [FRUS 1958–60, V, microfiche supp., doc. DR–18](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d18) (INR intelligence note, Mar. 25); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (Reuters, Washington, Jan. 28). Names: Trujillo. Check: the day. Check: the title of the *Cankao xiaoxi*''s item.'
-    src:
-      c: b8b905cd
-      rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d18: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d11: 1, 2'
-        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/ (Reuters, Washington, Jan. 28): 3, 4'
-    tags: [name:trujillo-rafael, a:place:washington]
   - id: cal.1960-01-31.latin-america-dominican-republic
     when: Jan. 31
     date: '1960-01-31'
@@ -53379,15 +53325,6 @@ entries:
     c: U.S., French and Moroccan officials, in Washington, Paris and Rabat, hold numerous discussions on evacuating U.S. bases in Morocco.
     n: '[FRUS 1958–60, XIII, doc. 366](https://history.state.gov/historicaldocuments/frus1958-60v13/d366) (editorial note) (Department of State, Central File 771.56311). Made public: FRUS 1958–60, XIII (1992).'
     tags: [ok:fields-place, a:place:washington, a:place:paris, a:place:rabat, a:polity:ma]
-  - id: cal.1960-01.europe-and-the-alliance-2
-    when: Jan.
-    date: 1960-01
-    place: washington
-    thread: europe-and-the-alliance
-    also: [berlin-and-vienna, testing]
-    c: 'Following the Heads of Government meeting at Paris, Dec. 19–21, 1959, the U.S., Britain and France keep consulting on a summit. The Washington Steering Committee, the Group of Four, sets up three working groups in January: on Germany including Berlin, on East–West relations, on disarmament.'
-    n: '[FRUS 1958–60, IX, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v09/d111) (editorial note). Made public: FRUS 1958–60, IX (1993). Check: the day: FRUS says "in January 1960".'
-    tags: [ok:fields-at, a:place:paris, a:polity:uk, a:polity:fr, a:place:washington, a:place:berlin, a:polity:de]
   - id: cal.1960-01.latin-america-dominican-republic-3
     when: Jan., after the 25th
     date: 1960-01
@@ -54406,18 +54343,14 @@ entries:
     c: Hunt asks Barnes about his recommendation and is told it is "in the hands of a special group," by Hunt's later account.
     n: '[[w.pfeiffer-official-history-of-the]], III, 283 n.*, and 283 n.8. Made public: [[w.hunt-give-us-this-day]], as Pfeiffer cites it. See [[cal.1960.cuba-bay-of-pigs-7]]. Names: Hunt, Barnes. Check: the day and the year; Hunt gives neither.'
     tags: [name:hunt-e-howard, name:barnes-c-tracy, ok:fields-place, a:polity:cu]
-  - id: cal.1960.cuba-bay-of-pigs-8
-    when: '1960'
-    date: '1960'
-    thread: cuba-bay-of-pigs
-    c: 'A Cuban exile agent, his name withheld, is checked out on a firing range: a Special .38 Airweight pistol; two British Welrods with silencers, 9 mm and 7.65 mm; a carbine with folding stock. A sporting rifle with telescopic sight to follow that week.'
-    n: '[[w.pfeiffer-official-history-of-the]], III, 283, and 283 n.9. Made public: [[w.pfeiffer-official-history-of-the]], III, 283 (released 1998, under the JFK Act). To check: Daily Log, WH/4 PM Section, July 18 and Oct. 14, 1960; "Key to Map of Potential Paramilitary Assets" (after Aug. 6, 1960) (cited by [[w.pfeiffer-official-history-of-the]], III, 283 n.9). Check: the day, perhaps July 18 or Oct. 14, the days of the log Pfeiffer cites; the place of the range; whether he was in training for an assassination, which Pfeiffer says only appeared possible.'
-    tags: [ok:fields-place, a:polity:cu, a:polity:uk]
   - id: cal.1960.cuba-bay-of-pigs-20
-    when: '1960'
+    when: 1960, by Oct. 14
     date: '1960'
+    at: before 1960-10-15
     place: havana
     thread: cuba-bay-of-pigs
+    follows:
+      - cal.1960.cuba-bay-of-pigs-8
     c: 'The agent, reinfiltrated into Havana, has two principal sabotage missions: the Esso refinery and the Havana Electric Company.'
     n: '[[w.pfeiffer-official-history-of-the]], III, 283, and 283 n.9. Made public: [[w.pfeiffer-official-history-of-the]], III, 283 (released 1998, under the JFK Act). See [[cal.1960.cuba-bay-of-pigs-8]]. Check: the day and the year; Pfeiffer says only "subsequently."'
     tags: [a:place:havana]
@@ -54477,8 +54410,9 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 222, 222 n.23a. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Check: the day; the note lists Esterline''s progress report of May 6, 1960 and WH/4 Prop Notes of Oct. 20 and 21, 1960.'
     tags: [ok:fields-time, a:place:miami, a:polity:cu]
   - id: cal.1960.cuba-bay-of-pigs-14
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     thread: cuba-bay-of-pigs
     c: WH/4/PP proposes that the Office of Medical Services' psychiatric study of Fidel Castro be surfaced, the profile not being flattering to him.
     n: '[[w.pfeiffer-official-history-of-the]], III, 229, 229 n.32 (the proposal; the note lists WH/4 Prop Notes of Oct. 21 and Nov. 1, 2 and 1? 1960 and Dec. 1, 1960, King''s memorandum for the DCI of Feb. 29, 1960, a cable of Dec. 2, 1960, and the Senate Select Committee''s report, 94–465, 72). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Names: Castro. Check: the day; Pfeiffer gives none, and the note''s items are for this passage and the three that follow.'
@@ -56048,23 +55982,6 @@ entries:
         - 'via w.gellman-campaign-of-the-century 101 n.44e: A'
         - 'via w.gellman-campaign-of-the-century 101 n.44f: all'
     tags: [name:scranton-william-w, name:nixon-richard-m, a:place:pennsylvania]
-  - id: cal.1960-01.elections-1960-rockefeller-2
-    when: Jan.
-    date: 1960-01
-    thread: elections-1960-rockefeller
-    c: After Rockefeller's end-of-1959 announcement that he will not challenge Nixon shocks his followers, rumors by the New Year have him accepting a draft, boycotting the convention or about to challenge after all;{1} he will not endorse Nixon.{2} The seventy or eighty researchers hired for his primary campaign stay on the payroll, and California businessmen organize a draft.{3}
-    n: '[[w.gellman-campaign-of-the-century]], 106. To check: [[w.smith-on-his-own-terms]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1f); [[w.nixon-six-crises]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1g). Names: Rockefeller, Nixon.'
-    src:
-      c: 5cb65eb0
-      rows:
-        - 'w.gellman-campaign-of-the-century 106: 1, 2, 3'
-        - 'via w.gellman-campaign-of-the-century 106 n.2b: 3'
-        - 'via w.gellman-campaign-of-the-century 106 n.2c: 3'
-        - 'via w.gellman-campaign-of-the-century 106 n.1a: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 106 n.1c: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 106 n.1d: 1, 2'
-        - 'via w.gellman-campaign-of-the-century 106 n.1e: 1, 2'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m, ok:fields-at, a:place:california]
   - id: cal.1960-01-31.elections-1960-nixon
     when: Jan. 31
     date: '1960-01-31'
@@ -57307,15 +57224,6 @@ entries:
         - 'via x.undated.highway-problems-report: A'
         - 'via x.undated.highway-statistical-reports: B'
     tags: [state:ca, name:brown-edmund-g, a:place:california]
-  - id: cal.1960-01.democratic-party-2
-    when: Jan.
-    date: 1960-01
-    place: washington
-    thread: democratic-party
-    also: [elections-1960, california]
-    c: After the holidays, Brown spends several days in Washington meeting national Democrats.
-    n: '[[w.rarick-california-rising]], 168. Names: Brown.'
-    tags: [name:brown-edmund-g, ok:fields-at, a:place:washington]
   - id: cal.1960.california-2
     when: 1960, after May 2
     date: '1960'
@@ -57786,8 +57694,9 @@ entries:
     n: '[[w.black-richard-m-nixon]], 401–02. Names: Nixon, John Kennedy, Robert Kennedy, Edward Kennedy, Jacqueline Kennedy. Check: the views are Black''s summary, undated.'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:kennedy-robert-f, name:kennedy-edward-m, name:kennedy-jacqueline]
   - id: cal.1960.elections-1960-nixon-61
-    when: '1960'
+    when: 1960, by Jan. 29
     date: '1960'
+    at: before 1960-01-30
     thread: elections-1960-nixon
     c: 'Stewart Alsop, in a book on Nixon and Rockefeller: team debaters score points, presenting, not necessarily having, the best case; debating made Nixon a big man at Whittier, and Alsop''s anti-Nixon dossier is 98 percent examples of tricky debating techniques, used, Alsop suspects, simply because Nixon was trained in them.'
     n: '[[w.wicker-one-of-us]], 231 (quoting Alsop). Check: the month of the book''s publication. To check: Stewart Alsop, *Nixon and Rockefeller: A Double Portrait* (Doubleday, 1960), 148–49 (cited by [[w.wicker-one-of-us]], 231, n.12). Names: Alsop, Nixon, Rockefeller.'
@@ -57974,13 +57883,14 @@ entries:
     n: '[[w.sen-church-final-report-book-iii]], 11. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Check: the place.'
     tags: [city:washington]
   - id: cal.1960.intelligence-12
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     place: washington
     thread: domestic-intelligence-counterintelligence
     also: [congress]
     c: A briefing paper for Hoover's top-secret, off-the-record testimony to the House Appropriations subcommittee, "FBI's Counterintelligence Program," says it was devised "to promote dissension, factionalism and defections within the communist cause," and dwells on anonymous propaganda mailings, which it says "appear to be the greatest danger to the Communist Party, USA."
-    n: '[[w.sen-church-final-report-book-iii]], 71, 71 nn.292–93. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1961, pp. 80–81 (cited by [[w.sen-church-final-report-book-iii]], 71 nn.292–93). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 71, 71 nn.292–93. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1961, pp. 80–81 (cited by [[w.sen-church-final-report-book-iii]], 71 nn.292–93). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place. Check: the month.'
     tags: [name:hoover-j-edgar]
   - id: cal.1960.intelligence-13
     when: 1960–71
@@ -58306,8 +58216,9 @@ entries:
         - 'via x.undated.nicolaides-my-blue-heaven: A, B'
     tags: [state:ca, ok:fields-at, a:place:south-gate, a:place:watts, i:place:los-angeles, i:place:california]
   - id: cal.1960.elections-1960-nixon-32
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     c: 'Nixon tells the staff he will have to give a speech on "all that welfare crap"; Klein notes that Flemming, Secretary of Health, Education, and Welfare, calls such things "meeting human needs." Nixon, irritably: "I don''t care. It is crap."'
     n: '[[w.ambrose-nixon]], vol. 2, 124. Names: Nixon, Klein, Flemming. Check: the day.'
@@ -58318,8 +58229,9 @@ entries:
         - 'via x.undated.ewald-eisenhower-the-president: A, B, C'
     tags: [name:nixon-richard-m, name:klein-herbert-g, name:flemming-arthur-s]
   - id: cal.1960.elections-1960-nixon-33
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     c: 'Hannah Nixon, asked whether she would campaign for her son: "It''s been a campaign since the day he was born. All his life I''ve been his campaigner."'
     n: '[[w.ambrose-nixon]], vol. 2, 128. To check: the Associated Press obituary, 1967 (quoted by [[w.ambrose-nixon]], vol. 2, 128). Names: Hannah Nixon, Nixon.'
@@ -58506,14 +58418,6 @@ entries:
     c: American warships join South African and British ships in maneuvers off South Africa.
     n: '[FRUS 1961–63, XXI, doc. 386](https://history.state.gov/historicaldocuments/frus1961-63v21/d386) (item 1, the maneuvers of 1959 and 1960). Check: the days and Portuguese part.'
     tags: [a:polity:za, a:polity:uk, i:polity:us]
-  - id: cal.1960.south-africa
-    when: '1960'
-    date: '1960'
-    thread: south-africa
-    also: [ethiopia, united-nations]
-    c: Ethiopia and Liberia bring a case in the International Court of Justice charging South Africa with violating the South West Africa mandate on several counts.
-    n: '[FRUS 1964–68, XXIV, doc. 577](https://history.state.gov/historicaldocuments/frus1964-68v24/d577). The note is its footnote 5. Check: the day.'
-    tags: [a:polity:et, a:polity:lr, a:polity:za, a:place:south-west-africa]
   - id: cal.1960.latin-america-venezuela
     when: 1960–62
     date: '1960'
@@ -59311,20 +59215,6 @@ entries:
     c: 'The Congressional Directory lists the Civil Rights Commission: Hannah, chairman; Storey, vice chairman; Battle, Hesburgh, Doyle E. Carlton and George M. Johnson.'
     n: '[[w.civil-rights-commission-hearings-1963]], 319 (Bloch reading the Directory of January 1960). To check: *Congressional Directory*, January 1960. Names: Hannah, Storey, Battle, Hesburgh, Carlton, Johnson. Check: the place.'
     tags: [name:hannah-john-a, name:storey-robert-g, name:battle-john-s, name:hesburgh-theodore-m, name:doyle-e-carlton, name:johnson-george-m]
-  - id: cal.1960.court
-    when: '1960'
-    date: '1960'
-    thread: court
-    also: [civil-rights-bill]
-    c: 'In Slack v. Atlantic White Tower System, a federal appeals court reaffirms the Civil Rights Cases: the Fourteenth Amendment reaches action by a State, not the private conduct of individuals in their places of business.'
-    n: '[[w.hr-rep-88-914]], 100. Check: the day and the holding. To check: 284 F.2d 746 (cited by [[w.hr-rep-88-914]], 100).'
-  - id: cal.1960.court-2
-    when: '1960'
-    date: '1960'
-    thread: court
-    also: [civil-rights-bill]
-    c: In NLRB v. Combined Century Theaters, the Second Circuit upholds federal labor law's reach to theaters.
-    n: '[[w.hr-rep-88-914]], pt. 2, 14. Check: the day. To check: 278 F.2d 306 (cited by [[w.hr-rep-88-914]], pt. 2, 14).'
   - id: cal.1960.cuba-bay-of-pigs-29
     when: 1960, to summer
     date: '1960'
@@ -59967,14 +59857,6 @@ entries:
     c: Messadi travels to the United States, Micaud of the American aid mission accompanying him.
     n: '[[w.ddf-1960]], II, no. 25, 91. Made public: [[w.ddf-1960]] (1996). Names: Messadi, Micaud.'
     tags: [name:messadi, name:micaud, a:polity:us]
-  - id: cal.1960-01.west-germany-2
-    when: Jan.
-    date: 1960-01
-    thread: west-germany
-    also: [israel]
-    c: In the weeks after the Christmas Eve 1959 daubing of the Cologne synagogue with swastikas and antisemitic slogans, like incidents occur in other West German towns and other European states.
-    n: '[[w.aapd-1961]], no. 70, 316 n.3. To check: General-Anzeiger, Dec. 28, 1959, "Empörung über Schändung der Kölner Synagoge", General-Anzeiger, Dec. 28, 1959, 1 (cited by [[w.aapd-1961]], no. 70, 316 n.3); Neue Zürcher Zeitung, Jan. 7, 1960, "Die Hakenkreuzepidemie in Europa", Neue Zürcher Zeitung, Fernausgabe, Jan. 7, 1960, 2 (cited by [[w.aapd-1961]], no. 70, 316 n.3).'
-    tags: [ok:fields-at, ok:fields-place, a:place:cologne]
   - id: cal.1960-01.nepal
     when: Jan.
     date: 1960-01
@@ -60874,11 +60756,12 @@ entries:
     n: '[[w.luthi-sino-soviet-split]], 191. Made public: [[w.luthi-sino-soviet-split]], 191 (2008). To check: [[w.xiao-donglian-qiusuo-zhongguo]], II, 919; Oleg Troyanovskii, *Cherez gody i rasstoyaniya* (1997), 348–49; [[w.xiao-chushi-sulian-banian-ambassador]], 127; Ding Ming, ed., "Huigu ge sikao," *Dangdai Zhongguo shi yanjiu*, no. 2 (1998), 25 (cited by [[w.luthi-sino-soviet-split]], 191 n.278); [[w.lengxi-shinian-lunzhan-1956-1966]], 445; "Material on China," Rossiiskii Gosudarstvennyi Arkhiv Sotsialno-politicheskoi Istorii [Russian State Archive of Socio-Political History] (RGASPI), f. 522, op. 3, d. 12, 169–72 (cited by [[w.luthi-sino-soviet-split]], 191 n.279).'
     tags: [ok:fields-place, ok:fields-at, a:place:moscow, a:place:peking]
   - id: cal.1960.china-mao-24
-    when: '1960'
+    when: 1960, summer
     date: '1960'
+    at: before 1960-06-21
     thread: china-mao
     c: Mao frets that "Khrushchev did not give us any advanced technology."
-    n: '[[w.luthi-sino-soviet-split]], 177. Made public: [[w.luthi-sino-soviet-split]], 177 (2008). To check: Mao Zedong, *Mao Zedong daguan* (Mao Zedong''s Grand Sight) (1993), 637–38 (cited by [[w.luthi-sino-soviet-split]], 177 n.169). Names: Mao, Khrushchev.'
+    n: '[[w.luthi-sino-soviet-split]], 177. Made public: [[w.luthi-sino-soviet-split]], 177 (2008). To check: Mao Zedong, *Mao Zedong daguan* (Mao Zedong''s Grand Sight) (1993), 637–38 (cited by [[w.luthi-sino-soviet-split]], 177 n.169). Names: Mao, Khrushchev. Check: the month.'
     tags: [name:mao-zedong, name:khrushchev-nikita-s]
   - id: cal.1960.albania-2
     when: 1960, late summer
@@ -60976,14 +60859,6 @@ entries:
     c: 'The New World Review: the Library of Congress and other government libraries take over 200 Chinese scientific journals, mostly untranslated and shelved; Adkinson, head of the National Science Foundation''s new office of science information, says it is like the neglect of Soviet literature before Sputnik, and that unless translation starts now the country will be caught as it was five years ago. If funded, the Foundation plans to translate more Soviet journals and two or three Chinese ones as a small trial for a larger effort in 1961; staff want to start on a Chinese abstracts program at once; the gravest problem is the lack of able translators, and it is looking into translating in Nationalist China, Japan, India and elsewhere.'
     n: '"Wo guo keji feisu fazhan zhenjing Shanmu dashu" 我国科技飞速发展震惊山姆大叔 ("Our Fast Progress in Science and Technology Startles Uncle Sam"), [[w.cankao-xiaoxi]], [Apr. 2, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/02/4/) (the *New World Review*, January). Names: Adkinson. Check: the day.'
     tags: [name:burton-w-adkinson, a:polity:roc, a:polity:jp, a:polity:in, a:polity:prc, a:polity:ussr]
-  - id: cal.1960.iran
-    when: '1960'
-    date: '1960'
-    place: tehran
-    thread: iran
-    c: A son is born to the Shah and Queen Farah, assuring the succession.
-    n: '[FRUS 1964–68, XXII, doc. 239](https://history.state.gov/historicaldocuments/frus1964-68v22/d239). Hughes to Rusk, Oct. 9, 1967. His first two marriages had produced no male heir. Names: the Shah, Farah. Check: the day and the place.'
-    tags: [name:pahlavi-mohammed-reza, name:pahlavi-farah-diba]
   - id: cal.1960.elections-1960-51
     when: 1960, before the convention
     date: '1960'
@@ -61218,13 +61093,6 @@ entries:
     c: The Justice Department decides to indict Hoffa for mail fraud over Sun Valley. At the last minute, while James Dowd, its lawyer, is making the case in a Florida grand jury room, it changes its mind and summons him back to Washington. Some think Hoffa's support of Nixon in the campaign lies behind the cancellation.
     n: '[[w.schlesinger-robert-kennedy-and-his]], 278–79. See [[cal.1960-12-07.labor]]. Names: Hoffa, Dowd, Nixon. Check: the day.'
     tags: [name:hoffa-james-r, name:james-dowd, name:nixon-richard-m, state:fl, ok:fields-place, a:place:florida, a:place:washington]
-  - id: cal.1960.republican-party-8
-    when: '1960'
-    date: '1960'
-    thread: republican-party
-    c: 'Senator Jenner of Indiana to the State''s Republican convention: "The Republican Party is just a little bit pregnant with New Dealism, and you ladies know you can''t be just a little bit pregnant."'
-    n: '[[w.perlstein-before-the-storm]], 160. Names: Jenner. Check: the day.'
-    tags: [name:william-e-jenner, state:in, a:place:indiana]
   - id: cal.1960.intelligence-25
     when: '1960'
     date: '1960'
@@ -61713,12 +61581,13 @@ entries:
     n: '[[w.aapd-1961]], no. 157, 707 n.6. Made public: [[w.aapd-1961]] (2018).'
     tags: [a:polity:de, a:polity:id]
   - id: cal.1960.gabon
-    when: '1960'
+    when: 1960, summer
     date: '1960'
+    at: before 1960-06-21
     thread: gabon
     also: [france, congo-brazzaville]
     c: Gabon refuses to join the three other states of French Equatorial Africa in signing common cooperation accords with France, over frontier and other grievances.
-    n: '[[w.ddf-1961]], I, no. 160, 405 n.3 and 406 n.1. Made public: [[w.ddf-1961]] (1997). The editors: Gabon''s sense of having been neglected, its money drawn to Brazzaville; the Franceville dispute with Youlou, the bauxite at Divénié.'
+    n: '[[w.ddf-1961]], I, no. 160, 405 n.3 and 406 n.1. Made public: [[w.ddf-1961]] (1997). The editors: Gabon''s sense of having been neglected, its money drawn to Brazzaville; the Franceville dispute with Youlou, the bauxite at Divénié. Check: the month.'
     tags: [a:polity:ga, a:polity:fr]
   - id: cal.1960.nigeria
     when: 1960, the year's end
@@ -61779,15 +61648,6 @@ entries:
     c: 'Cuba''s *Hoy*, reviewing 1959: the economy reached the highest level in the island''s history. National income perhaps 2,500 million pesos, 17 percent over 1958; private wages perhaps 880 million, up 22 percent, and, living costs cut about 10 percent, real wages 668 million, up 34; taxes about 454 million, up 23 percent (19 over 1957); usable bank deposits January–September 1,018 million, up 6; private bank loans 569 million, 24 percent over all of 1958; 12,800 houses built, more than in the previous 57 years; cheaper living, banned gambling and lower rents, medicine and electricity may save the people 244 million pesos a year.'
     n: '"Guba ''Jinri bao'' baodao: Guba geming hou diyi nian jingji dadao le lishi shang zuigao shuiping" 古巴“今日报”报道：古巴革命后第一年经济达到了历史上最高水平 ("Cuba''s ''Hoy'' Reports the Economy Reached Its Highest Level in the First Year after the Revolution"), [[w.cankao-xiaoxi]], [Apr. 10, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/10/4/) (*Hoy*). Check: the month: a New Year special of *Hoy*; units of the figures.'
     tags: [a:polity:cu]
-  - id: cal.1960-01.cuba-10
-    when: Jan.
-    date: 1960-01
-    thread: cuba
-    follows:
-      - cal.1960-01.cuba-9
-    c: '*Hoy* on 1959 output: first-quarter use of cigars, soft drinks, beer and coffee rose 13.5 to 47 percent; land reform spurred farming from its first season; rice 1–1.5 million hundredweight, sweet potatoes a record 300,000, coffee about a million, second highest ever; cane kept and widened, 6.5 million tons of sugar expected in 1960; tobacco, peanuts, soybeans up, cotton several times over; farm imports from the United States July–October down $20 million; twelve textile mills in production, pure alcohol and domestic hydrocarbons begun. Cooperatives in farming, stock, coal and fishing organized in the second quarter bear fruit only in 1960; at the late-1959 pace 1960 will be faster still.'
-    n: '"Guba ''Jinri bao'' baodao: Guba geming hou diyi nian jingji dadao le lishi shang zuigao shuiping" 古巴“今日报”报道：古巴革命后第一年经济达到了历史上最高水平 ("Cuba''s ''Hoy'' Reports the Economy Reached Its Highest Level in the First Year after the Revolution"), [[w.cankao-xiaoxi]], [Apr. 10, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/10/4/) (*Hoy*). Check: the month: a New Year special of *Hoy*; units of the figures.'
-    tags: [a:polity:us, a:polity:cu]
   - id: cal.1960-01.china-3
     when: Jan.
     date: 1960-01
@@ -62199,8 +62059,9 @@ entries:
     n: '[[w.beschloss-mayday]], 335. To check: [[w.sulzberger-last-of-the-giants]], 699 (cited by [[w.beschloss-mayday]], 335, n.). Names: Sulzberger, Allen Dulles, Powers.'
     tags: [name:sulzberger-c-l, name:dulles-allen-w, name:powers-francis-gary, a:polity:ussr]
   - id: cal.1960.testing-8
-    when: '1960'
+    when: 1960, by fall
     date: '1960'
+    at: before 1960-09-22
     thread: testing
     also: [defense]
     c: Proposals on arms control, distinct from disarmament in looking to how forces are structured and whether politicians can control them, are put to a major conference attended by many later Kennedy administration figures.
@@ -62307,8 +62168,9 @@ entries:
     n: '[[w.schoultz-that-infernal-little-cuban]], 119. To check: [[w.department-of-state-bulletin]], May 2, 1960, 704–8; June 13, 1960, 962; June 20, 1960, 994–95 (cited by [[w.schoultz-that-infernal-little-cuban]], 119 n.32). Check: the days.'
     tags: [a:polity:cu]
   - id: cal.1960.cuba-20
-    when: '1960'
+    when: 1960, before Sept. 15
     date: '1960'
+    at: before 1960-09-15
     thread: cuba
     also: [antisubversion]
     c: Eastland's Internal Security Subcommittee hears Earl Smith point at Wieland as responsible for the Cuban debacle, and Arthur Gardner say Wieland was "leaning much too far to the left."
@@ -62685,3 +62547,117 @@ entries:
     c: Huzhu 互助 county, Qinghai 青海, Danma 丹麻 commune. Qi Yuanfa 戚元法, head of the Hongshan 紅山 team, where 51 of 117 have starved, takes seven members by night to steal several hundred jin of the brigade's barley, cooks it and carries it from house to house. Police seize him as a "bad element" for three months in the county training team; members see him off, one over 60 asking that he not be harmed. He dies there after a month; only 18 of the team survive.
     n: '[[w.yang-jisheng-mubei]], I, 594. Made public: 2010 (Yin Shusheng''s article; see [[cal.1960.china-leadership-112]]). Check: the year; the book sets the case among the county''s arrests of 1959 and 1960. Names: Qi Yuanfa.'
     tags: [polity:prc, vis:only:prc, name:qi-yuanfa, a:place:huzhu, a:place:qinghai]
+  - id: cal.1960-01.africa
+    when: Jan., late
+    date: 1960-01
+    at: before 1960-01-21
+    place: tunis
+    thread: africa
+    also: [africa-algeria-morocco, somalia, tunisia, testing, france]
+    c: 'Tunis. The second All-African People''s Conference, successor to the Accra meeting of a year before. No word of peace or disarmament in its resolutions; it endorses the armed struggle in Algeria.{1} The Somalis obtain a resolution supporting Greater Somalia.{2} The Algerian Provisional Government is represented.{3} By Jan. 31, when it closes, it has adopted eighteen resolutions by acclamation: the general one condemns France''s Algerian policy and "criminal obstinacy" in testing nuclear arms in the Sahara, calls the French Community a new form of imperialist domination, demands the withdrawal of foreign forces from Africa, binds independent states to back peoples fighting for independence and proposes a body to coordinate help (African volunteers for Algeria at the GPRA''s request, funds); the Algerian one takes the FLN''s positions and asks states to recognize the Provisional Government, finance it and raise a volunteer corps. Others attack the Community and the Cameroon.{4}'
+    n: '[FRUS 1958–60, XIV, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v14/d55) (paragraph 24: "the 1960 All-African Peoples Conference held in Tunis"). [[w.friedman-shadow-cold-war]], 44; [[w.ddf-1962]], I, no. 2, 5–6. [[w.ddf-1960]], I, no. 50, 126 n.3. To check: Report from Zhu Ziqi, Chinese representative at AAPSO secretariat in Cairo to Chinese Peace Committee, March 24, 1960, CFMA doc. 108-00106-01, 21 (cited by [[w.friedman-shadow-cold-war]], 44 n.68a); [[w.documents-on-international-affairs-1964]] (cited by [[w.friedman-shadow-cold-war]], 44 n.68b).'
+    src:
+      c: 76b7d04d
+      rows:
+        - 'w.friedman-shadow-cold-war 44: 1'
+        - 'via x.1960-03-24.zhu-ziqi-chinese-peace-committee-march-24: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d55: 2'
+        - 'w.ddf-1962 I, no. 2, 5–6: 3'
+        - 'w.ddf-1960 I, no. 50, 126 n.3: 4'
+    tags: [polity:tn, polity:dz, a:place:tunis, a:place:accra, a:polity:dz, a:polity:so, a:polity:fr, a:place:sahara, a:polity:cm]
+  - id: cal.1960-01.cuba-10
+    when: Jan., early
+    date: 1960-01
+    at: before 1960-01-01
+    thread: cuba
+    follows:
+      - cal.1960-01.cuba-9
+    c: '*Hoy* on 1959 output: first-quarter use of cigars, soft drinks, beer and coffee rose 13.5 to 47 percent; land reform spurred farming from its first season; rice 1–1.5 million hundredweight, sweet potatoes a record 300,000, coffee about a million, second highest ever; cane kept and widened, 6.5 million tons of sugar expected in 1960; tobacco, peanuts, soybeans up, cotton several times over; farm imports from the United States July–October down $20 million; twelve textile mills in production, pure alcohol and domestic hydrocarbons begun. Cooperatives in farming, stock, coal and fishing organized in the second quarter bear fruit only in 1960; at the late-1959 pace 1960 will be faster still.'
+    n: '"Guba ''Jinri bao'' baodao: Guba geming hou diyi nian jingji dadao le lishi shang zuigao shuiping" 古巴“今日报”报道：古巴革命后第一年经济达到了历史上最高水平 ("Cuba''s ''Hoy'' Reports the Economy Reached Its Highest Level in the First Year after the Revolution"), [[w.cankao-xiaoxi]], [Apr. 10, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/10/4/) (*Hoy*). Check: the month: a New Year special of *Hoy*; units of the figures. Check: the part of the year.'
+    tags: [a:polity:us, a:polity:cu]
+  - id: cal.1960-01.democratic-party-2
+    when: Jan., early
+    date: 1960-01
+    at: before 1960-01-01
+    place: washington
+    thread: democratic-party
+    also: [elections-1960, california]
+    c: After the holidays, Brown spends several days in Washington meeting national Democrats.
+    n: '[[w.rarick-california-rising]], 168. Names: Brown.'
+    tags: [name:brown-edmund-g, ok:fields-at, a:place:washington]
+  - id: cal.1960-01.elections-1960-rockefeller-2
+    when: Jan., early
+    date: 1960-01
+    at: before 1960-01-01
+    thread: elections-1960-rockefeller
+    c: After Rockefeller's end-of-1959 announcement that he will not challenge Nixon shocks his followers, rumors by the New Year have him accepting a draft, boycotting the convention or about to challenge after all;{1} he will not endorse Nixon.{2} The seventy or eighty researchers hired for his primary campaign stay on the payroll, and California businessmen organize a draft.{3}
+    n: '[[w.gellman-campaign-of-the-century]], 106. To check: [[w.smith-on-his-own-terms]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1f); [[w.nixon-six-crises]] (cited by [[w.gellman-campaign-of-the-century]], 106 n.1g). Names: Rockefeller, Nixon.'
+    src:
+      c: 5cb65eb0
+      rows:
+        - 'w.gellman-campaign-of-the-century 106: 1, 2, 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2b: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.2c: 3'
+        - 'via w.gellman-campaign-of-the-century 106 n.1a: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1c: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1d: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 106 n.1e: 1, 2'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, ok:fields-at, a:place:california]
+  - id: cal.1960-01.europe-and-the-alliance-2
+    when: Jan., by the 18th
+    date: 1960-01
+    at: before 1960-01-19
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna, testing]
+    c: 'Following the Heads of Government meeting at Paris, Dec. 19–21, 1959, the U.S., Britain and France keep consulting on a summit. The Washington Steering Committee, the Group of Four, sets up three working groups in January: on Germany including Berlin, on East–West relations, on disarmament.'
+    n: '[FRUS 1958–60, IX, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v09/d111) (editorial note). Made public: FRUS 1958–60, IX (1993). Check: the day: FRUS says "in January 1960".'
+    tags: [ok:fields-at, a:place:paris, a:polity:uk, a:polity:fr, a:place:washington, a:place:berlin, a:polity:de]
+  - id: cal.1960-01.latin-america-dominican-republic-2
+    when: Jan., by the 28th
+    date: 1960-01
+    at: before 1960-01-29
+    thread: latin-america-dominican-republic
+    c: A conspiracy to assassinate Trujillo and seize power is exposed.{1} Large numbers of Dominicans are arrested in January on charges of conspiring to overthrow his regime.{2} Diplomats at Washington say on Jan. 28 that the plot, by middle- and upper-class people, was to kill Trujillo, that about a thousand are arrested, many from noted families, and that a rising was set for more than a week before; American officials will not comment but are surprised at an intellectuals' attempt on power.{3} The arrests are made in the capital and other cities.{4}
+    n: '[FRUS 1958–60, V, microfiche supp., doc. DR–11](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d11) (editorial note: the arrests of January 1960); [FRUS 1958–60, V, microfiche supp., doc. DR–18](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d18) (INR intelligence note, Mar. 25); [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (Reuters, Washington, Jan. 28). Names: Trujillo. Check: the day. Check: the title of the *Cankao xiaoxi*''s item.'
+    src:
+      c: b8b905cd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d18: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d11: 1, 2'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/ (Reuters, Washington, Jan. 28): 3, 4'
+    tags: [name:trujillo-rafael, a:place:washington]
+  - id: cal.1960-01.states-and-cities
+    when: Jan., mid-month
+    date: 1960-01
+    at: before 1960-01-11
+    place: chicago
+    thread: states-and-cities
+    c: 'Chicago, the Summerdale scandal.{3} Richard Morrison, a burglar of 23 in custody, in a confession of seventy-seven pages: twelve officers of the Summerdale district his partners for almost two years, the goods carried off in squad cars; four truckloads of stolen goods in their homes. Daley, back early from Florida: "the most shocking and disgraceful incident in the history of the Chicago Police Department."{7} O''Connor, the commissioner, takes charge;{8} 130 of the district''s police questioned.{9} By AP of Jan. 16, the burglar, whose age it gives as 20, says police always protected him;{5} the State''s Attorney says seven of the homes burgled were police officers''.{6}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '4'
+      '8': '4'
+      '9': '4'
+    n: '[[w.cohen-american-pharaoh]], 252–53; "Zhijiage yipi jingcha yin goujie daoqie beibu" 芝加哥一批警察因勾结盗窃被捕 ("A Group of Chicago Police Arrested for Burglary"), [[w.cankao-xiaoxi]], [Jan. 23, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/4/) (AP, Chicago, Jan. 16). [[w.gellman-campaign-of-the-century]], 276. Check: the day. Check: AP gives the burglar''s age as 20 and eight officers arrested, against 23 and twelve. To check: [[w.kallina-courthouse-over-white-house]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.biles-richard-j-daley]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.royko-boss]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33); [[w.cohen-american-pharaoh]] (cited by [[w.gellman-campaign-of-the-century]], 276 n.33). Names: Daley, Richard Morrison.'
+    src:
+      c: 84c355ea
+      rows:
+        - 'w.cohen-american-pharaoh 252–53: 3, 7, 8, 9'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/23/4/ (AP, Chicago, Jan. 16): 5, 6'
+        - 'w.gellman-campaign-of-the-century 276: 3, 7, 8, 9, 5, 6'
+        - 'via w.gellman-campaign-of-the-century 276 n.33a: 3'
+        - 'via w.gellman-campaign-of-the-century 276 n.33f: 3'
+    tags: [state:il, city:chicago, name:daley-richard-j, a:place:chicago, a:place:florida, name:richard-morrison]
+  - id: cal.1960-01.west-germany-2
+    when: Jan., early
+    date: 1960-01
+    at: before 1960-01-01
+    thread: west-germany
+    also: [israel]
+    c: In the weeks after the Christmas Eve 1959 daubing of the Cologne synagogue with swastikas and antisemitic slogans, like incidents occur in other West German towns and other European states.
+    n: '[[w.aapd-1961]], no. 70, 316 n.3. To check: General-Anzeiger, Dec. 28, 1959, "Empörung über Schändung der Kölner Synagoge", General-Anzeiger, Dec. 28, 1959, 1 (cited by [[w.aapd-1961]], no. 70, 316 n.3); Neue Zürcher Zeitung, Jan. 7, 1960, "Die Hakenkreuzepidemie in Europa", Neue Zürcher Zeitung, Fernausgabe, Jan. 7, 1960, 2 (cited by [[w.aapd-1961]], no. 70, 316 n.3).'
+    tags: [ok:fields-at, ok:fields-place, a:place:cologne]

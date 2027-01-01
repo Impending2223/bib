@@ -13737,6 +13737,8 @@ entries:
     when: Sept.
     date: 1967-09
     thread: vietnam-congress
+    follows:
+      - cal.1967-09.vietnam-congress
     c: 'The Oval Office, after O''Neill breaks with the administration on the war, by O''Neill''s account. Johnson: "Tip, what kind of a son-of-a-bitch are you?" "I thought you did this for political reasons. ... You''re doing this because you really believe it." O''Neill agrees to keep quiet on the war.'
     n: '[[w.shesol-mutual-contempt]], 465–66. Check: the day. To check: [[w.oneill-man-of-the-house-1987]], 196–99 (cited by [[w.shesol-mutual-contempt]], 465). See [[cal.1967-09.vietnam-congress]]. Names: O''Neill, Johnson.'
     src:
@@ -14400,20 +14402,6 @@ entries:
     c: '*Newsweek*: Romney "brazened it out," insisting, "Yes, I was brainwashed. We''re all brainwashed. The administration simply does not tell us the truth about Vietnam... I''m glad I used that word. It woke up the country." *Newsweek* praises his tour of the slums but heads the story "The Bell Tolls for a Galloping Ghost."'
     n: '[[w.buchanan-greatest-comeback]], 132–33. Names: Romney. The line is set to the page, Buchanan, 132–33.'
     tags: [name:romney-george-w]
-  - id: cal.1967-09.opinion
-    when: Sept.
-    date: 1967-09
-    thread: opinion
-    also: [elections-1968-polls]
-    c: 'Harris: after the "brainwashing," Romney falls to fourth among Republicans, behind Rockefeller, Nixon and Reagan, and from 4 points behind Johnson to 16.{1} Romney vows to continue the race.{2}'
-    n: '[[w.buchanan-greatest-comeback]], 133; [[w.witcover-resurrection-of-richard-nixon]], 214 (the drop); [[w.wicker-one-of-us]], 298 (Romney''s fall in the Harris poll; Romney stays in). Check: Witcover, 214, has Romney drop 16 points in the Harris Survey. Check: Wicker, 298, has Romney drop sixteen points in the Harris poll. Names: Romney, Rockefeller, Nixon, Reagan, Johnson. Check: the release day.'
-    src:
-      c: 3083a6b3
-      rows:
-        - 'w.buchanan-greatest-comeback 133: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 214: 1'
-        - 'w.wicker-one-of-us 298: 2'
-    tags: [name:romney-george-w, name:rockefeller-nelson, name:nixon-richard-m, name:reagan-ronald, name:johnson-lyndon-b]
   - id: cal.1967-09.elections-1968-3
     when: Sept.
     date: 1967-09
@@ -14599,15 +14587,6 @@ entries:
     c: 'New York. Nixon''s first major foreign-policy speech of the year: the administration''s credibility gap exists abroad as well as at home, and the nation should "speak with a new candor."'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 217. Names: Nixon.'
     tags: [name:nixon-richard-m, a:place:new-york-city]
-  - id: cal.1967-09.elections-1968-republican-nomination
-    when: Sept.
-    date: 1967-09
-    place: asheville
-    thread: elections-1968-republican-nomination
-    also: [governors]
-    c: 'Asheville, the Southern Governors'' Conference. Agnew urges a Rockefeller-Reagan unity ticket: after Romney''s "brainwashing" remark Rockefeller "cannot help but be impressed" by the clamor for another candidate; Reagan, inexperienced for President, would be a strong "copilot." To the professionals, Nixon''s operatives among them, a pipe dream.'
-    n: '[[w.witcover-white-knight]], 187. Names: Agnew, Rockefeller, Reagan, Nixon, Romney. Check: the month.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:reagan-ronald, name:nixon-richard-m, a:place:asheville, name:romney-george-w]
   - id: cal.1967-09.korea
     when: Sept.–Oct.
     date: 1967-09
@@ -14909,3 +14888,32 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 235: all'
     tags: [polity:prc, vis:only:prc, name:lin-jie]
+  - id: cal.1967-09.elections-1968-republican-nomination
+    when: Sept., after the 4th
+    date: 1967-09
+    at: after 1967-09-04
+    place: asheville
+    thread: elections-1968-republican-nomination
+    also: [governors]
+    follows:
+      - cal.1967-09-04.elections-1968
+    c: 'Asheville, the Southern Governors'' Conference. Agnew urges a Rockefeller-Reagan unity ticket: after Romney''s "brainwashing" remark Rockefeller "cannot help but be impressed" by the clamor for another candidate; Reagan, inexperienced for President, would be a strong "copilot." To the professionals, Nixon''s operatives among them, a pipe dream.'
+    n: '[[w.witcover-white-knight]], 187. Names: Agnew, Rockefeller, Reagan, Nixon, Romney. Check: the month.'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:reagan-ronald, name:nixon-richard-m, a:place:asheville, name:romney-george-w]
+  - id: cal.1967-09.opinion
+    when: Sept., after the 4th
+    date: 1967-09
+    at: after 1967-09-04
+    thread: opinion
+    also: [elections-1968-polls]
+    follows:
+      - cal.1967-09-04.elections-1968
+    c: 'Harris: after the "brainwashing," Romney falls to fourth among Republicans, behind Rockefeller, Nixon and Reagan, and from 4 points behind Johnson to 16.{1} Romney vows to continue the race.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 133; [[w.witcover-resurrection-of-richard-nixon]], 214 (the drop); [[w.wicker-one-of-us]], 298 (Romney''s fall in the Harris poll; Romney stays in). Check: Witcover, 214, has Romney drop 16 points in the Harris Survey. Check: Wicker, 298, has Romney drop sixteen points in the Harris poll. Names: Romney, Rockefeller, Nixon, Reagan, Johnson. Check: the release day.'
+    src:
+      c: 3083a6b3
+      rows:
+        - 'w.buchanan-greatest-comeback 133: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 214: 1'
+        - 'w.wicker-one-of-us 298: 2'
+    tags: [name:romney-george-w, name:rockefeller-nelson, name:nixon-richard-m, name:reagan-ronald, name:johnson-lyndon-b]

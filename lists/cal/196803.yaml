@@ -5516,7 +5516,7 @@ entries:
       c: 6c68f044
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 649: all'
-    tags: [polity:prc, x:place:gannan, a:place:jiangxi]
+    tags: [polity:prc, a:place:jiangxi, x:place:gannan]
   - id: cal.1968-03-16.elections-1968-johnson
     when: Mar. 16
     date: '1968-03-16'
@@ -9828,7 +9828,7 @@ entries:
     date: '1968-03-27'
     place: bowie-md
     thread: maryland
-    also: [students, maryland]
+    also: [students]
     follows:
       - cal.1968-03-15.maryland
     c: 'Bowie State. Refused tenure for history professor Virginius B. Thornton III, a favorite, with no reason given, stirs the campus: Roland Smith leads more than 200 students in a boycott of classes, sit-ins in the libraries, then the halls. Attendance drops about 90 percent; about 90 students come from Howard to support them.{1} By Smith, later, the students who came early from Howard are thanked for their concern and asked to leave, which they do.{2}'
@@ -10351,7 +10351,7 @@ entries:
     date: '1968-03-28'
     place: annapolis
     thread: maryland
-    also: [students, maryland]
+    also: [students]
     c: 'As Bresler looks into Bowie State''s complaints, Agnew: the State will help; students always object to how colleges are run; assess their objections and make changes where warranted, "but don''t overreact."{1} At the same regular press conference he has no intention of "overreactioning" to the boycott: the students'' recourse, he says, lies with the State colleges'' board of trustees.{2}'
     n: '[[w.witcover-white-knight]], 157; [[w.witcover-white-knight]], 165. Names: Agnew, Bresler.'
     src:
@@ -12191,6 +12191,8 @@ entries:
     when: Mar.
     date: 1968-03
     thread: civil-disorders-kerner
+    follows:
+      - cal.1968-02-29.civil-disorders
     c: 'Johnson to McPherson on the Kerner report''s charge of white racism, after an officer of the American Jewish Committee in the *New York Times*: "There aren''t that many of us that we can afford to set some of us against the rest of us."'
     n: '[[w.mcpherson-political-education]], 376. Check: the day, and the *Times* piece. See [[cal.1968-02-29.civil-disorders]]. Names: Johnson, McPherson.'
     src:
@@ -13054,17 +13056,6 @@ entries:
         - 'w.zhisui-private-life-of-chairman 647: 1'
         - 'w.zhisui-mao-zedong-siren-yisheng 449 n.1: 1'
     tags: [polity:prc, vis:only:prc, name:fu-lianzhang, name:li-zhisui]
-  - id: cal.1968-03.china-leadership-4
-    when: Mar.
-    date: 1968-03
-    thread: china-class-ranks
-    c: After the fall of Yang Chengwu, Yu Lijin and Fu Chongbi, it is decided that they, and Xiao Hua, had links with the "May 16."
-    n: '[[w.macfarquhar-maos-last-revolution]], 222, 236–37. Made public: 1989. To check: "Zongli guanyu qingcha ''5.16'' de zhishi (zhailu)," Nov. 4, 1970, handwritten copy, Fairbank Center Library (cited by [[w.macfarquhar-maos-last-revolution]], 222 n.10); [[w.chunming-wenge-shiqi-guaishi-guaiyu]], 313 (cited by [[w.macfarquhar-maos-last-revolution]], 237 n.64). Check: the day and by whom; the book (237) gives March 1968, after the dismissals. Names: Yang Chengwu, Yu Lijin, Fu Chongbi, Xiao Hua.'
-    src:
-      c: 94bbea88
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 222, 236–37: all'
-    tags: [polity:prc, vis:only:prc, name:fu-chongbi, name:xiao-hua, name:yang-chengwu, name:yu-lijin]
   - id: cal.1968-03.china-leadership-5
     when: Mar., by the 6th
     date: 1968-03
@@ -13369,19 +13360,6 @@ entries:
         - 'w.hsca-final-report 298: 2'
         - 'w.hsca-final-report 298: ?'
     tags: [name:ray-james-earl, name:jimmy-delton-garner, a:place:atlanta]
-  - id: cal.1968-03.elections-1968-republican-nomination
-    when: Mar.
-    date: 1968-03
-    thread: elections-1968-republican-nomination
-    also: [elections-1968]
-    c: 'Rockefeller''s plan: skip Nebraska''s primary, run in Oregon, announcing after Nebraska''s deadline of Mar. 15 and before Oregon''s of Mar. 22. Nixon aides press Nebraska''s officials to extend the deadline and list Rockefeller; they refuse. Robert Kennedy''s lieutenants persuade them it does not apply to Presidential candidates, putting Kennedy on the ballot; under Nixon camp pressure they then hold the Republican list open for Rockefeller.{1} Nixon''s side has Governor Tiemann''s and his secretary of state''s assurances that if Rockefeller delays past the deadline they will open the ballot and put his name on it.{2}'
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 264; [[w.buchanan-greatest-comeback]], 223 (Tiemann''s assurances). Names: Rockefeller, Nixon, Robert Kennedy, Tiemann.'
-    src:
-      c: 79f55ad5
-      rows:
-        - 'w.witcover-resurrection-of-richard-nixon 264: 1'
-        - 'w.buchanan-greatest-comeback 223: 2'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:kennedy-robert-f, name:tiemann-norbert-t, a:place:nebraska, a:place:oregon]
   - id: cal.1968-03.elections-1968-6
     when: Mar., late
     date: 1968-03
@@ -14164,3 +14142,31 @@ entries:
       90-267: Public Law 90-267
     n: '[FRUS 1964–68, XVII, doc. 157](https://history.state.gov/historicaldocuments/frus1964-68v17/d157) (n.3). Check: the month.'
     tags: [i:place:washington]
+  - id: cal.1968-03.china-leadership-4
+    when: Mar., after the 22nd
+    date: 1968-03
+    at: after 1968-03-22
+    thread: china-class-ranks
+    follows:
+      - cal.1968-03-22.china-leadership
+    c: After the fall of Yang Chengwu, Yu Lijin and Fu Chongbi, it is decided that they, and Xiao Hua, had links with the "May 16."
+    n: '[[w.macfarquhar-maos-last-revolution]], 222, 236–37. Made public: 1989. To check: "Zongli guanyu qingcha ''5.16'' de zhishi (zhailu)," Nov. 4, 1970, handwritten copy, Fairbank Center Library (cited by [[w.macfarquhar-maos-last-revolution]], 222 n.10); [[w.chunming-wenge-shiqi-guaishi-guaiyu]], 313 (cited by [[w.macfarquhar-maos-last-revolution]], 237 n.64). Check: the day and by whom; the book (237) gives March 1968, after the dismissals. Names: Yang Chengwu, Yu Lijin, Fu Chongbi, Xiao Hua.'
+    src:
+      c: 94bbea88
+      rows:
+        - 'w.macfarquhar-maos-last-revolution 222, 236–37: all'
+    tags: [polity:prc, vis:only:prc, name:fu-chongbi, name:xiao-hua, name:yang-chengwu, name:yu-lijin]
+  - id: cal.1968-03.elections-1968-republican-nomination
+    when: Mar., before the 21st
+    date: 1968-03
+    at: before 1968-03-21
+    thread: elections-1968-republican-nomination
+    also: [elections-1968]
+    c: 'Rockefeller''s plan: skip Nebraska''s primary, run in Oregon, announcing after Nebraska''s deadline of Mar. 15 and before Oregon''s of Mar. 22. Nixon aides press Nebraska''s officials to extend the deadline and list Rockefeller; they refuse. Robert Kennedy''s lieutenants persuade them it does not apply to Presidential candidates, putting Kennedy on the ballot; under Nixon camp pressure they then hold the Republican list open for Rockefeller.{1} Nixon''s side has Governor Tiemann''s and his secretary of state''s assurances that if Rockefeller delays past the deadline they will open the ballot and put his name on it.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 264; [[w.buchanan-greatest-comeback]], 223 (Tiemann''s assurances). Names: Rockefeller, Nixon, Robert Kennedy, Tiemann.'
+    src:
+      c: 79f55ad5
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 264: 1'
+        - 'w.buchanan-greatest-comeback 223: 2'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:kennedy-robert-f, name:tiemann-norbert-t, a:place:nebraska, a:place:oregon]

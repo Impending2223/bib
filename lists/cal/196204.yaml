@@ -11104,6 +11104,8 @@ entries:
     place: washington
     thread: civil-rights-the-executive
     also: [peace-corps]
+    follows:
+      - cal.1962-03.civil-rights-the-executive-2
     c: 'The President to Wofford, in his office: would he rather be ambassador to an African country, if he must leave? Addis Ababa after a year or two, if he likes. Lee White of Sorensen''s staff to take civil rights. Kennedy circles in Wofford''s memorandum the steps it lists, the housing order, the National Guard''s integration, an order on aid to higher education, and assures him he will take them all in time. By Wofford''s account.'
     n: '[[w.wofford-of-kennedys-and-kings]], 167. Check: the day. Check: Wofford also gives the assurance as of his leaving in August 1962: "You will see, with time I''m going to do them all" (125). Names: Kennedy, Wofford, Lee White.'
     src:
@@ -11765,28 +11767,6 @@ entries:
         - 'via x.1962-04-02.nixon-to-jameson: A, B'
         - 'via x.1962-04-02.nixon-to-abplanalp: A, B'
     tags: [name:nixon-richard-m, name:nixon-pat, state:ca]
-  - id: cal.1962-04.elections-1962-2
-    when: Apr.
-    date: 1962-04
-    thread: elections-1962
-    also: [republican-party, conservative-movement, california]
-    c: 'Jarvis attacks Wright and Reagan, lately Democrats, calling Reagan a member of the United World Federalists, which he no longer is, and faulting the "pro-communist people" on his General Electric show.{4} Chotiner, Nixon''s informant in the Wright camp, reports it;{5} Nixon prepares a defense of Reagan, who asks him to withhold it: he is "staying out of the primary fight between Nixon and Shell" to help Nixon more in the fall, believes he has "quite a following among the conservative element" and can lead his conservatives back, and will pin Shell to "unite to beat Brown."{6} Al Moscow reports Reagan''s answer by memorandum of Apr. 18.{2} Murray Chotiner manages Wright''s campaign, and Reagan is its chief advocate.{3}'
-    cut_from:
-      '4': '1'
-      '5': '1'
-      '6': '1'
-    n: '[[w.ambrose-nixon-1987]], 656–57; [[w.black-richard-m-nixon]], 434. To check: the Chotiner file, April 1962, and Al Moscow to RN, Apr. 18, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 657 nn.24–25). Names: Jarvis, Wright, Reagan, Chotiner, Woods, Nixon, Moscow, Shell, Brown.'
-    src:
-      c: a27f0238
-      rows:
-        - 'w.ambrose-nixon-1987 656–57: 4, 5, 6'
-        - 'w.ambrose-nixon-1987 657: 2'
-        - 'w.black-richard-m-nixon 434: 3'
-        - 'via w.ambrose-nixon-1987 657 n.24: 5'
-        - 'via w.ambrose-nixon-1987 657 n.25: 6'
-        - 'via x.1962-04.chotiner-file: 4'
-        - 'via x.1962-04-18.moscow-to-nixon: 2'
-    tags: [name:howard-jarvis, name:lloyd-wright, name:reagan-ronald, name:chotiner-murray-m, name:woods-rose-mary, name:nixon-richard-m, name:alvin-moscow, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-04.soviet-union-2
     when: Apr.
     date: 1962-04
@@ -12122,14 +12102,6 @@ entries:
     c: Kennedy assures business that "this administration harbors no ill will against any individual, any industry, corporation, or segment of the American economy"; business leaders complain of Government interference and hostility.
     n: '[[w.hsca-final-report]], 33. Names: Kennedy. Check: the day and occasion.'
     tags: [name:kennedy-john-f]
-  - id: cal.1962-04.cuba-3
-    when: Apr.
-    date: 1962-04
-    place: havana
-    thread: cuba
-    c: Castro orders a three-day celebration of the first anniversary of the defeat of the Americans at the Bay of Pigs. In Havana, after a performance of Copland's A Lincoln Portrait, he warns in a speech of two and a half hours that if more American "mercenaries" plan an attack, "let them write their wills first. . . . The new aggressors will have to fight against a force better organized and trained . . . and the revolution is more invincible!"
-    n: '[[w.beschloss-crisis-years]], 374. To check: *Newsweek*, Mar. 19 and 26 and Apr. 30, 1962 (cited by [[w.beschloss-crisis-years]], 374). Names: Castro.'
-    tags: [name:castro-fidel, a:place:bay-of-pigs, a:place:havana]
   - id: cal.1962-04.cuba-4
     when: Apr.
     date: 1962-04
@@ -12307,3 +12279,35 @@ entries:
     c: Kerbel receives the Lenin Prize for the monument to Karl Marx.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.97). Made public: 2009. Names: Kerbel, Marx. Check: the day. Check: the month.'
     tags: [name:l-e-kerbel, name:karl-marx, polity:ussr]
+  - id: cal.1962-04.cuba-3
+    when: Apr., mid-month
+    date: 1962-04
+    at: before 1962-04-11
+    place: havana
+    thread: cuba
+    c: Castro orders a three-day celebration of the first anniversary of the defeat of the Americans at the Bay of Pigs. In Havana, after a performance of Copland's A Lincoln Portrait, he warns in a speech of two and a half hours that if more American "mercenaries" plan an attack, "let them write their wills first. . . . The new aggressors will have to fight against a force better organized and trained . . . and the revolution is more invincible!"
+    n: '[[w.beschloss-crisis-years]], 374. To check: *Newsweek*, Mar. 19 and 26 and Apr. 30, 1962 (cited by [[w.beschloss-crisis-years]], 374). Names: Castro.'
+    tags: [name:castro-fidel, a:place:bay-of-pigs, a:place:havana]
+  - id: cal.1962-04.elections-1962-2
+    when: Apr., by the 18th
+    date: 1962-04
+    at: before 1962-04-19
+    thread: elections-1962
+    also: [republican-party, conservative-movement, california]
+    c: 'Jarvis attacks Wright and Reagan, lately Democrats, calling Reagan a member of the United World Federalists, which he no longer is, and faulting the "pro-communist people" on his General Electric show.{4} Chotiner, Nixon''s informant in the Wright camp, reports it;{5} Nixon prepares a defense of Reagan, who asks him to withhold it: he is "staying out of the primary fight between Nixon and Shell" to help Nixon more in the fall, believes he has "quite a following among the conservative element" and can lead his conservatives back, and will pin Shell to "unite to beat Brown."{6} Al Moscow reports Reagan''s answer by memorandum of Apr. 18.{2} Murray Chotiner manages Wright''s campaign, and Reagan is its chief advocate.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+    n: '[[w.ambrose-nixon-1987]], 656–57; [[w.black-richard-m-nixon]], 434. To check: the Chotiner file, April 1962, and Al Moscow to RN, Apr. 18, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 657 nn.24–25). Names: Jarvis, Wright, Reagan, Chotiner, Woods, Nixon, Moscow, Shell, Brown.'
+    src:
+      c: a27f0238
+      rows:
+        - 'w.ambrose-nixon-1987 656–57: 4, 5, 6'
+        - 'w.ambrose-nixon-1987 657: 2'
+        - 'w.black-richard-m-nixon 434: 3'
+        - 'via w.ambrose-nixon-1987 657 n.24: 5'
+        - 'via w.ambrose-nixon-1987 657 n.25: 6'
+        - 'via x.1962-04.chotiner-file: 4'
+        - 'via x.1962-04-18.moscow-to-nixon: 2'
+    tags: [name:howard-jarvis, name:lloyd-wright, name:reagan-ronald, name:chotiner-murray-m, name:woods-rose-mary, name:nixon-richard-m, name:alvin-moscow, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]

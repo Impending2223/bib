@@ -8994,6 +8994,8 @@ entries:
     when: Sept.
     date: 1964-09
     thread: elections-1964
+    follows:
+      - cal.1964-09.elections-1964-7
     c: 'Humphrey, the morning after Doland: a stop at Rapid City, S.D., by Ellsworth Air Force Base; over Mount Rushmore; to Denver, where he answers the newsmen on beef imports, the drought, the bomb, the income tax, rioting in the streets, the John Birch Society and Vietnam.'
     n: '[[w.white-making-of-the-president-1965]], 310–13. Check: the day. See [[cal.1964-09.elections-1964-7]]. Names: Humphrey.'
     tags: [name:humphrey-hubert-h, state:sd, state:co, a:place:rapid-city, a:place:denver]
@@ -9316,18 +9318,6 @@ entries:
         - 'w.perlstein-before-the-storm 448: 1'
         - 'w.rarick-california-rising 300 n.24: 2'
     tags: [name:savio-mario, city:berkeley, state:ca, a:place:berkeley]
-  - id: cal.1964-09.elections-1964-johnson-7
-    when: Sept.
-    date: 1964-09
-    thread: elections-1964-johnson
-    also: [press]
-    c: The week after, Heller gets Sylvia Porter, the syndicated columnist, to write against a Goldwater tax-cut plan; Lippmann agrees to consider a column; the *Washington Post* prepares an editorial against Goldwater.
-    n: '[[w.dallek-flawed-giant]], 173. Check: the days; Dallek: "The following week." Names: Heller, Lippmann, Goldwater.'
-    src:
-      c: 5803aaba
-      rows:
-        - 'w.dallek-flawed-giant 173: all'
-    tags: [name:heller-walter-w, name:lippmann-walter, name:goldwater-barry-m]
   - id: cal.1964-09-30.laos
     when: Sept. 30
     date: '1964-09-30'
@@ -10112,15 +10102,6 @@ entries:
     c: At Kubinka, after a display of tanks, artillery and helicopters, Khrushchev berates the marshals for waste, "Are we planning to conquer anyone?", wanting only a minimum of missiles; the joke that "we'll all lose our pants because of you," with a poke in Malinovsky's ribs, falls flat, and Malinovsky forces a sour smile.
     n: '[[w.taubman-khrushchev]], 618. Made public: [[w.taubman-khrushchev]], 618 (2003). To check: [[w.khrushchev-nikita-khrushchev-and-the]], 719–20 (cited by [[w.taubman-khrushchev]], 618 n.177). Names: Khrushchev, Malinovsky, Sergei Khrushchev. Check: the day.'
     tags: [name:khrushchev-nikita-s, name:malinovsky-rodion-y, name:sergei-khrushchev, a:place:kubinka]
-  - id: cal.1964-09.soviet-union-leadership-3
-    when: Sept.
-    date: 1964-09
-    place: simferopol
-    thread: soviet-union-leadership
-    also: [soviet-union-defense-missiles, soviet-union]
-    c: After ten days at the Tyura-Tam missile range and a stop in Moscow to receive Sukarno, Khrushchev lands at Simferopol and inspects the Crimea for a couple of days; Shelest finds him pressured and anxious, complaining of Suslov and dismissing Mikoyan as "a big mouth and a dandy"; calling the Crimea cold and gloomy, he leaves for Pitsunda, his vacation officially beginning Oct. 3.
-    n: '[[w.taubman-khrushchev]], 618–19. Made public: [[w.taubman-khrushchev]], 618–19 (2003). To check: [[w.shelest-da-ne-sudimy-budete]], 219 (cited by [[w.taubman-khrushchev]], 619 n.178). See [[cal.1964-09-29.soviet-union-leadership]]. See [[cal.1964-10.soviet-union-2]]. Names: Khrushchev, Shelest, Suslov, Mikoyan, Sukarno. Check: the days.'
-    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:shelest-petro-y, name:sukarno, name:suslov-mikhail-a, ok:fields-at, a:place:moscow, a:place:simferopol, a:place:crimea, a:place:pitsunda]
   - id: cal.1964-09.china-moscow
     when: Sept.
     date: 1964-09
@@ -10213,13 +10194,14 @@ entries:
     date: '1964-09-30'
     place: washington
     thread: domestic-intelligence-mail
-    c: Hoover prohibits mail covers and trash covers in all cases, criminal and counterintelligence alike.{1}
-    n: '[[w.sen-church-final-report-book-ii]], 111; [[w.sen-church-final-report-book-iii]], 669. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: W. C. Sullivan to Belmont, memorandum, Sept. 30, 1964 (cited by [[w.sen-church-final-report-book-ii]], 111). See [[cal.1964.intelligence-12]]. Names: Hoover, Sullivan, Belmont. Check: the place.'
+    c: Hoover prohibits mail covers and trash covers in all cases, criminal and counterintelligence alike.{1} The Bureau ends its own mail-cover program this year, largely as duplicating the CIA's.{2}
+    n: '[[w.sen-church-final-report-book-ii]], 111; [[w.sen-church-final-report-book-iii]], 669; [[w.churchill-cointelpro-papers]], 166, 366 n.8. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: W. C. Sullivan to Belmont, memorandum, Sept. 30, 1964 (cited by [[w.sen-church-final-report-book-ii]], 111). See [[cal.1964.intelligence-12]]. Names: Hoover, Sullivan, Belmont. Check: the place.'
     src:
-      c: 6b325cbb
+      c: 165ab829
       rows:
         - 'w.sen-church-final-report-book-ii 111: 1'
         - 'w.sen-church-final-report-book-iii 669: 1'
+        - 'w.churchill-cointelpro-papers 166, 366 n.8: 2'
     gloss:
       title: Commentary
       text:
@@ -10310,3 +10292,26 @@ entries:
     c: A West German technician, Horst Schwirkmann, checking the Moscow embassy for bugs, sends a high-voltage jolt down the lines that shocks KGB listeners; the secret police, to sabotage the rapprochement, shoot him in the buttocks with nitrogen mustard gas while he tours the Zagorsk Monastery. Bonn says Khrushchev cannot visit until the case is resolved.
     n: '[[w.beschloss-crisis-years]], 696. The order: after [[cal.1964-07.west-germany]], the page ([[w.beschloss-crisis-years]], 696). To check: Tatu, 388–91; Linden, 201; Barron, 10–11, 120 (cited by [[w.beschloss-crisis-years]], 696). Names: Schwirkmann, Khrushchev. Two months after Adzhubei''s July visit ([[cal.1964-07.west-germany]]). Check: the day.'
     tags: [name:horst-schwirkmann, name:khrushchev-nikita-s, a:place:moscow, a:place:bonn]
+  - id: cal.1964-09.elections-1964-johnson-7
+    when: Sept., after the 4th
+    date: 1964-09
+    at: after 1964-09-04
+    thread: elections-1964-johnson
+    also: [press]
+    c: The week after, Heller gets Sylvia Porter, the syndicated columnist, to write against a Goldwater tax-cut plan; Lippmann agrees to consider a column; the *Washington Post* prepares an editorial against Goldwater.
+    n: '[[w.dallek-flawed-giant]], 173. Check: the days; Dallek: "The following week." Names: Heller, Lippmann, Goldwater.'
+    src:
+      c: 5803aaba
+      rows:
+        - 'w.dallek-flawed-giant 173: all'
+    tags: [name:heller-walter-w, name:lippmann-walter, name:goldwater-barry-m]
+  - id: cal.1964-09.soviet-union-leadership-3
+    when: Sept., late
+    date: 1964-09
+    at: before 1964-09-21
+    place: simferopol
+    thread: soviet-union-leadership
+    also: [soviet-union-defense-missiles, soviet-union]
+    c: After ten days at the Tyura-Tam missile range and a stop in Moscow to receive Sukarno, Khrushchev lands at Simferopol and inspects the Crimea for a couple of days; Shelest finds him pressured and anxious, complaining of Suslov and dismissing Mikoyan as "a big mouth and a dandy"; calling the Crimea cold and gloomy, he leaves for Pitsunda, his vacation officially beginning Oct. 3.
+    n: '[[w.taubman-khrushchev]], 618–19. Made public: [[w.taubman-khrushchev]], 618–19 (2003). To check: [[w.shelest-da-ne-sudimy-budete]], 219 (cited by [[w.taubman-khrushchev]], 619 n.178). See [[cal.1964-09-29.soviet-union-leadership]]. See [[cal.1964-10.soviet-union-2]]. Names: Khrushchev, Shelest, Suslov, Mikoyan, Sukarno. Check: the days.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:shelest-petro-y, name:sukarno, name:suslov-mikhail-a, ok:fields-at, a:place:moscow, a:place:simferopol, a:place:crimea, a:place:pitsunda]

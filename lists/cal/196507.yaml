@@ -7698,15 +7698,20 @@ entries:
     date: '1965-07-25'
     place: minneapolis
     thread: republican-party
-    also: [elections-1968]
-    c: 'Minneapolis, the Governors'' Conference. Rockefeller will not seek the presidency in 1968: the campaign of 1964 "crystallized the party around two figures," Goldwater''s extreme and a moderate; "my withdrawing from the scene will be a real asset" to unite it.'
+    also: [elections-1968, state-and-city-finance, republican-party]
+    c: 'Minneapolis, the Governors'' Conference. Rockefeller will not seek the presidency in 1968: the campaign of 1964 "crystallized the party around two figures," Goldwater''s extreme and a moderate; "my withdrawing from the scene will be a real asset" to unite it.{1} Rated a near-certain loser for a third term, heavy taxes and presidential ambition against him, Rockefeller has been told by advisers to pledge not to seek the Presidency again.{2}'
     n: '[[w.hess-republican-establishment]], 316; [[w.witcover-white-knight]], 182. Names: Rockefeller, Goldwater.'
     src:
-      c: 61e51610
+      c: a58cf5f5
       rows:
-        - 'w.hess-republican-establishment 316: all'
-        - 'w.witcover-white-knight 182: all'
+        - 'w.hess-republican-establishment 316: 1'
+        - 'w.witcover-white-knight 182: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Witcover (1972): 1960 and 1964, the latter especially, soured Rockefeller on presidential politics, though he wanted the office; having fought Goldwater in divisive primaries and then declined to campaign for him, he was saddled with a large share of the blame for Goldwater''s loss ([[w.witcover-white-knight]], 182).'
     tags: [name:rockefeller-nelson, name:goldwater-barry-m, a:place:minneapolis]
+    aliases: [cal.1965.elections-1968-republican-nomination-3, cal.1965.elections-1965]
     time_range:
       - 1965-07-25T14:00Z
       - 1965-07-25T23:00Z
@@ -10204,24 +10209,6 @@ entries:
       - 1965-07-30T19:55Z
       - 1965-07-30T20:55Z
     time_zone: America/Chicago
-  - id: cal.1965-07.war-opposition
-    when: July
-    date: 1965-07
-    place: mccomb
-    thread: war-opposition
-    also: [mississippi]
-    c: 'McComb, Miss.{1} After John Shaw of the town is killed in Vietnam, a leaflet by Joe Martin and Clint Hopson, "five reasons why Negroes should not be in any war fighting for America," printed in the Freedom Democrats'' newsletter: "Mothers should encourage their sons not to go."{2} Guyot and Ed King: not the party''s policy.{3}'
-    n: '[[w.dittmer-local-people]], 349–51 (the quotations, 350); [[w.debenedetti-american-ordeal]], 120 (SNCC''s activists in McComb against the draft). To check: *MFDP Newsletter*, July 28, 1965, SNCC Papers, reel 69 (cited by [[w.dittmer-local-people]], 350 n.28); MFDP news release, "MFDP and Vietnam," July 31, 1965, Hillegas Collection; [*New York Times*, Aug. 4, 1965](https://timesmachine.nytimes.com/timesmachine/1965/08/04/issue.html) (cited by [[w.dittmer-local-people]], 350 n.29). Names: Ed King, Shaw, Martin, Hopson, Guyot.'
-    src:
-      c: ea415c5e
-      rows:
-        - 'w.dittmer-local-people 349–51: 1, 2, 3'
-        - 'via w.dittmer-local-people 350 n.28: 2'
-        - 'via w.dittmer-local-people 350 n.29a: 3'
-        - 'via w.dittmer-local-people 350 n.29b: 3'
-        - 'w.debenedetti-american-ordeal 120: 1, 2'
-    tags: [state:ms, name:king-edwin, name:shaw-john, name:martin-joe, name:hopson-clint, name:guyot-lawrence, a:place:mccomb, name:ed-king]
-    short: the McComb leaflet
   - id: cal.1965-07-30.economy
     when: July 30–31
     date: '1965-07-30'
@@ -10299,19 +10286,6 @@ entries:
       rows:
         - 'w.clifford-counsel-to-the-president-2 438: all'
     tags: [name:stevenson-adlai-e, name:johnson-lyndon-b, name:clifford-clark]
-  - id: cal.1965-07.vietnam-july-decision
-    when: July
-    date: 1965-07
-    place: washington
-    thread: vietnam-july-decision
-    c: 'The Marine barracks in Washington, after the evening parade. Greene, the Commandant, to Humphrey: "no less than five hundred thousand troops on the ground." Humphrey: "My God, general, you can''t really mean that." By Beckington''s account.'
-    n: '[[w.solberg-hubert-humphrey]], 282. To check: Herbert Beckington, interview (cited by [[w.solberg-hubert-humphrey]], 282, its note). Names: Greene, Humphrey. Check: the day; Solberg has it a week before Greene said the same to Johnson.'
-    src:
-      c: 25b93356
-      rows:
-        - 'w.solberg-hubert-humphrey 282: all'
-        - 'via w.solberg-hubert-humphrey 282 n.greene: all'
-    tags: [name:greene-wallace-m-jr, name:humphrey-hubert-h, a:place:washington]
   - id: cal.1965-07.voting-rights
     when: July, after Johnson's statement of the 10th
     date: 1965-07
@@ -10635,17 +10609,6 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 58: all'
         - 'via x.undated.the-paper-nsf-country-file-vietnam-2: all'
     tags: [name:lodge-henry-cabot, name:lansdale-edward-g, name:mcnaughton-john-t]
-  - id: cal.1965-07.vietnam-supplemental
-    when: July
-    date: 1965-07
-    thread: vietnam-supplemental
-    c: 'Stennis: add $1 billion to the defense appropriation for 1966, still before Senate Appropriations; the war''s other needs for the year to be asked early in 1966. Johnson balks.'
-    n: '[[w.gibbons-u-s-government-and]], III, 389. Check: the day. See [[cal.1965-07-19.vietnam-july-decision]]. Names: Stennis, Johnson.'
-    src:
-      c: 8c17c23e
-      rows:
-        - 'w.gibbons-u-s-government-and III, 389: all'
-    tags: [name:stennis-john-c, name:johnson-lyndon-b]
   - id: cal.1965-07.vietnam-support
     when: July, late
     date: 1965-07
@@ -11443,3 +11406,48 @@ entries:
     c: Kosygin tells Harriman, as Kohler recalls it, that the Vietnamese comrades do not exclude a peaceful settlement, naturally on the 17th parallel.
     n: '[FRUS 1964–68, XIV, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v14/d185). Telegram 2238 from Moscow, para. 7: Kohler recalls it to Kosygin on Nov. 14, 1966, who answers that settlement would be on the basis of the Geneva Agreements. Made public: FRUS 1964–68, XIV (2001). Names: Kosygin, Harriman, Kohler. Check: the month and the place.'
     tags: [name:kosygin-aleksei, name:harriman-w-averell, name:kohler-foy-d]
+  - id: cal.1965-07.vietnam-july-decision
+    when: July, mid-month
+    date: 1965-07
+    at: before 1965-07-11
+    place: washington
+    thread: vietnam-july-decision
+    c: 'The Marine barracks in Washington, after the evening parade. Greene, the Commandant, to Humphrey: "no less than five hundred thousand troops on the ground." Humphrey: "My God, general, you can''t really mean that." By Beckington''s account.'
+    n: '[[w.solberg-hubert-humphrey]], 282. To check: Herbert Beckington, interview (cited by [[w.solberg-hubert-humphrey]], 282, its note). Names: Greene, Humphrey. Check: the day; Solberg has it a week before Greene said the same to Johnson.'
+    src:
+      c: 25b93356
+      rows:
+        - 'w.solberg-hubert-humphrey 282: all'
+        - 'via w.solberg-hubert-humphrey 282 n.greene: all'
+    tags: [name:greene-wallace-m-jr, name:humphrey-hubert-h, a:place:washington]
+  - id: cal.1965-07.vietnam-supplemental
+    when: July, by the 19th
+    date: 1965-07
+    at: before 1965-07-20
+    thread: vietnam-supplemental
+    c: 'Stennis: add $1 billion to the defense appropriation for 1966, still before Senate Appropriations; the war''s other needs for the year to be asked early in 1966. Johnson balks.'
+    n: '[[w.gibbons-u-s-government-and]], III, 389. Check: the day. See [[cal.1965-07-19.vietnam-july-decision]]. Names: Stennis, Johnson.'
+    src:
+      c: 8c17c23e
+      rows:
+        - 'w.gibbons-u-s-government-and III, 389: all'
+    tags: [name:stennis-john-c, name:johnson-lyndon-b]
+  - id: cal.1965-07.war-opposition
+    when: July, late
+    date: 1965-07
+    at: before 1965-07-21
+    place: mccomb
+    thread: war-opposition
+    also: [mississippi]
+    c: 'McComb, Miss.{1} After John Shaw of the town is killed in Vietnam, a leaflet by Joe Martin and Clint Hopson, "five reasons why Negroes should not be in any war fighting for America," printed in the Freedom Democrats'' newsletter: "Mothers should encourage their sons not to go."{2} Guyot and Ed King: not the party''s policy.{3}'
+    n: '[[w.dittmer-local-people]], 349–51 (the quotations, 350); [[w.debenedetti-american-ordeal]], 120 (SNCC''s activists in McComb against the draft). To check: *MFDP Newsletter*, July 28, 1965, SNCC Papers, reel 69 (cited by [[w.dittmer-local-people]], 350 n.28); MFDP news release, "MFDP and Vietnam," July 31, 1965, Hillegas Collection; [*New York Times*, Aug. 4, 1965](https://timesmachine.nytimes.com/timesmachine/1965/08/04/issue.html) (cited by [[w.dittmer-local-people]], 350 n.29). Names: Ed King, Shaw, Martin, Hopson, Guyot.'
+    src:
+      c: ea415c5e
+      rows:
+        - 'w.dittmer-local-people 349–51: 1, 2, 3'
+        - 'via w.dittmer-local-people 350 n.28: 2'
+        - 'via w.dittmer-local-people 350 n.29a: 3'
+        - 'via w.dittmer-local-people 350 n.29b: 3'
+        - 'w.debenedetti-american-ordeal 120: 1, 2'
+    tags: [state:ms, name:king-edwin, name:shaw-john, name:martin-joe, name:hopson-clint, name:guyot-lawrence, a:place:mccomb, name:ed-king]
+    short: the McComb leaflet

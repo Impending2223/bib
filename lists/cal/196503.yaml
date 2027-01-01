@@ -15302,19 +15302,6 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
-  - id: cal.1965-03.school-aid
-    when: Mar.
-    date: 1965-03
-    thread: school-aid
-    also: [republican-party-congress]
-    c: 'Goodell and Curtis, of the House Republicans'' Young Turks, a plan of their own for federal aid to education, school support raised locally: by the *Wall Street Journal*''s estimate $5 billion a year, to the administration bill''s $1.5 billion. A Young Turk: "The only way we''re going to get back on top as a party is to get completely away from our stereotype as ''aginners'' and ''me-tooers.''"'
-    n: '[[w.kabaservice-rule-and-ruin]], 144. Check the day; the *Journal* reports it Mar. 9. To check: Joseph W. Sullivan, "GOP Turnabout: Republicans in Congress Try to Outdo Democrats with Broad New Plans," *Wall Street Journal*, Mar. 9, 1965 (cited by [[w.kabaservice-rule-and-ruin]], 144 n.106). See [[cal.1965-01-12.school-aid]]. Names: Goodell, Curtis.'
-    src:
-      c: 04fe1fd8
-      rows:
-        - 'w.kabaservice-rule-and-ruin 144: all'
-        - 'via w.kabaservice-rule-and-ruin 144 n.106: all'
-    tags: [name:goodell-charles-e, name:curtis-thomas-b]
   - id: cal.1965-03-31.vietnam-congress
     when: Mar. 31
     date: '1965-03-31'
@@ -15338,6 +15325,8 @@ entries:
     when: Mar.
     date: 1965-03
     thread: vietnam-macv
+    follows:
+      - cal.1965-02-24.vietnam
     c: 'Westmoreland, after the strikes near the Mang Yang pass, asks broad authority to use the American aircraft in the South "as I judge prudent."{1} Told that beyond emergencies he needs the Joint Chiefs'' approval for each mission, he answers that it is "impractical and operationally unsound": "I urge that I be given my head."{2} A return cable lifts almost all the restrictions, by his account.{3}'
     n: '[[w.westmoreland-soldier-reports]], 111. Check: the dates of the messages. See [[cal.1965-02-24.vietnam]]. Names: Westmoreland.'
     src:
@@ -15348,20 +15337,6 @@ entries:
         - 'via x.1965-03.westmoreland-cable-given-my-head: 2'
         - 'via x.1965-03.return-cable-air-restrictions-lifted: 3'
     tags: [name:westmoreland-william, a:place:mang-yang-pass]
-  - id: cal.1965-03.vietnam-force-levels
-    when: Mar. 26
-    date: '1965-03-26'
-    thread: vietnam-force-levels
-    c: 'Westmoreland''s estimate of the situation, begun the day after Harold K. Johnson leaves Saigon, Mar. 12: an American Army division for the highlands, an Army brigade for Biên Hòa and Vũng Tàu, more Marines, some seventeen battalions in all, to be used offensively; Taylor''s enclaves "an inglorious, static use of U.S. forces in overpopulated areas." DePuy carries it to Washington with Taylor at the end of March.'
-    n: '[[w.westmoreland-soldier-reports]], 126–30; [[w.macv-command-history-1965]], 38–39 (the Commander''s Estimate of Mar. 26: RVNAF built up to the maximum, a division on the Qui Nhơn–Pleiku axis, a brigade at Biên Hòa–Vũng Tàu, a MEB in I Corps, some 33,000 men, by June 1965; the force ratios). To check: Commander''s Estimate of the Situation in South Vietnam, 26 Mar 65 (cited by [[w.macv-command-history-1965]], 39 n.58). Names: Westmoreland, Harold K. Johnson, Taylor, DePuy.'
-    src:
-      c: 9dc7dee3
-      rows:
-        - 'w.westmoreland-soldier-reports 126–30: all'
-        - 'w.macv-command-history-1965 38–39: all'
-        - 'via x.1965-03.westmoreland-estimate-of-the-situation: all'
-        - 'via w.macv-command-history-1965 39 n.58: all'
-    tags: [name:westmoreland-william, name:johnson-harold-k, name:taylor-maxwell, name:depuy-william-e, a:place:saigon, a:place:bien-hoa, a:place:vung-tau, a:place:washington]
   - id: cal.1965-03.vietnam-2
     when: Mar.
     date: 1965-03
@@ -15736,19 +15711,6 @@ entries:
       rows:
         - 'w.kotz-judgment-days 320: all'
     tags: [name:king-martin-luther-jr, name:rustin-bayard, name:harry-belafonte]
-  - id: cal.1965-03.school-aid-3
-    when: Mar.
-    date: 1965-03
-    place: washington
-    thread: school-aid
-    also: [waters]
-    c: Edith Green wins a caucus motion to amend the Appalachia bill, and holds up Public Works on water pollution until northwest flood control goes first; she votes against Appalachia.
-    n: '[[w.bernstein-guns-or-butter]], 196. Check: the days. Names: Green.'
-    src:
-      c: b4c9f0ac
-      rows:
-        - 'w.bernstein-guns-or-butter 196: all'
-    tags: [name:green-edith]
   - id: cal.1965-03.school-aid-4
     when: Mar., June
     date: 1965-03
@@ -16530,14 +16492,6 @@ entries:
         - 'w.carter-politics-of-rage-1995 258: all'
         - 'via w.carter-politics-of-rage-1995 259 n.127: all'
     tags: [name:clark-james-g-jr, name:ralph-roton, name:marvin-g-lane, name:liuzzo-viola, a:place:alabama, a:place:warren-mi, a:place:detroit]
-  - id: cal.1965-03-25.press-and-broadcasting
-    when: Mar.
-    date: 1965-03
-    thread: press
-    also: [alabama, voting-rights-selma]
-    c: The Selma paper first tells of "depravity"; then Alabama's chief newspapers fill with accounts of "petting and lovemaking between white and Negro demonstrators" and of beatniks "kissing and loving and drinking."
-    n: '[[w.carter-politics-of-rage-1995]], 260. To check: "The Story of Selma: or ''The Other Side of the Coin,''" a compilation (cited by [[w.carter-politics-of-rage-1995]], 260 n.131). Check: the day; the book says by the end of the march.'
-    tags: [a:place:selma, a:place:alabama]
   - id: cal.1965-03.voting-rights-selma-11
     when: Mar.
     date: 1965-03
@@ -16622,14 +16576,6 @@ entries:
     c: China's vice foreign minister tells East European diplomats that "we still have to talk [about air transport] and formalize it in a protocol."
     n: '[[w.luthi-sino-soviet-split]], 319. Made public: 2008 ([[w.luthi-sino-soviet-split]], 319). To check: Soviet record of conversation with Kohrt, Halasz and Stachowjak, Apr. 11, 1965, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.0100, o.58, d.5, p.516, 80 (cited by [[w.luthi-sino-soviet-split]], 319 n.116).'
     tags: [a:polity:prc]
-  - id: cal.1965-03.soviet-union-2
-    when: Mar.
-    date: 1965-03
-    thread: soviet-union
-    also: [vietnam-hanoi]
-    c: Brezhnev proposes at once to meet the Front's request for foreign volunteers. Hanoi answers that Vietnam has people enough but needs weapons.
-    n: '[[w.luthi-sino-soviet-split]], 321. Made public: 1996 ([[w.gaiduk-soviet-union-and-the]], 62). To check: [[w.gaiduk-soviet-union-and-the]], 62 (cited by [[w.luthi-sino-soviet-split]], 321 n.134); [[w.gaiduk-soviet-union-and-the]], 63 (cited by [[w.luthi-sino-soviet-split]], 321 n.136). Names: Brezhnev. Check: the day.'
-    tags: [name:brezhnev-leonid, ok:fields-place, a:place:hanoi]
   - id: cal.1965-03.china-mao-foreign-2
     when: Mar.
     date: 1965-03
@@ -16696,14 +16642,6 @@ entries:
         - 'w.sen-church-final-report-book-ii 188: 1'
         - 'w.sen-church-final-report-book-ii 190: 2'
     tags: [name:katzenbach-nicholas, name:hoover-j-edgar]
-  - id: cal.1965-03.soviet-union-defense
-    when: Mar.
-    date: 1965-03
-    thread: soviet-union-defense
-    also: [vietnam-hanoi, china-foreign]
-    c: During the March meeting Moscow asks China to let Soviet transport planes with military technology and experts overfly it, to shield the North's cities at once. China refuses, fearing discovery and losses, and days later calls the request a bid to "control China and Vietnam." Moscow answers that the equipment, chiefly antiaircraft, must go far slower by rail.
-    n: '[[w.danhui-1959-1973]], 204–05. Made public: [[w.danhui-1959-1973]], 204–05 (2018).'
-    tags: [polity:ussr, polity:prc, ok:fields-place, a:place:moscow, a:polity:prc]
   - id: cal.1965-03.china-transport
     when: Mar.–June
     date: 1965-03
@@ -16782,3 +16720,77 @@ entries:
     c: Hoover tells the House Appropriations Committee that the FBI follows "the racial situation from an intelligence viewpoint." The Justice Department reports that this has let its Civil Rights Division keep watch on civil rights demonstrations, 2,422 of them in the year ending April 1964.
     n: '[[w.sen-church-final-report-book-iii]], 476 n.396. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Department of Justice Appropriation for Fiscal Year 1966, House Appropriations Committee hearings (1965), 175, 342–48 (cited by [[w.sen-church-final-report-book-iii]], 476 n.396). Names: J. Edgar Hoover. Check: the place. Check: the month.'
     tags: [name:hoover-j-edgar]
+  - id: cal.1965-03-25.press-and-broadcasting
+    when: Mar., by the 25th
+    date: 1965-03
+    at: before 1965-03-26
+    thread: press
+    also: [alabama, voting-rights-selma]
+    c: The Selma paper first tells of "depravity"; then Alabama's chief newspapers fill with accounts of "petting and lovemaking between white and Negro demonstrators" and of beatniks "kissing and loving and drinking."
+    n: '[[w.carter-politics-of-rage-1995]], 260. To check: "The Story of Selma: or ''The Other Side of the Coin,''" a compilation (cited by [[w.carter-politics-of-rage-1995]], 260 n.131). Check: the day; the book says by the end of the march.'
+    tags: [a:place:selma, a:place:alabama]
+  - id: cal.1965-03.school-aid
+    when: Mar., by the 9th
+    date: 1965-03
+    at: before 1965-03-10
+    thread: school-aid
+    also: [republican-party-congress]
+    c: 'Goodell and Curtis, of the House Republicans'' Young Turks, a plan of their own for federal aid to education, school support raised locally: by the *Wall Street Journal*''s estimate $5 billion a year, to the administration bill''s $1.5 billion. A Young Turk: "The only way we''re going to get back on top as a party is to get completely away from our stereotype as ''aginners'' and ''me-tooers.''"'
+    n: '[[w.kabaservice-rule-and-ruin]], 144. Check the day; the *Journal* reports it Mar. 9. To check: Joseph W. Sullivan, "GOP Turnabout: Republicans in Congress Try to Outdo Democrats with Broad New Plans," *Wall Street Journal*, Mar. 9, 1965 (cited by [[w.kabaservice-rule-and-ruin]], 144 n.106). See [[cal.1965-01-12.school-aid]]. Names: Goodell, Curtis.'
+    src:
+      c: 04fe1fd8
+      rows:
+        - 'w.kabaservice-rule-and-ruin 144: all'
+        - 'via w.kabaservice-rule-and-ruin 144 n.106: all'
+    tags: [name:goodell-charles-e, name:curtis-thomas-b]
+  - id: cal.1965-03.school-aid-3
+    when: Mar., early
+    date: 1965-03
+    at: before 1965-03-01
+    place: washington
+    thread: school-aid
+    also: [waters]
+    c: Edith Green wins a caucus motion to amend the Appalachia bill, and holds up Public Works on water pollution until northwest flood control goes first; she votes against Appalachia.
+    n: '[[w.bernstein-guns-or-butter]], 196. Check: the days. Names: Green.'
+    src:
+      c: b4c9f0ac
+      rows:
+        - 'w.bernstein-guns-or-butter 196: all'
+    tags: [name:green-edith]
+  - id: cal.1965-03.soviet-union-2
+    when: Mar., after the 22nd
+    date: 1965-03
+    at: after 1965-03-22
+    thread: soviet-union
+    also: [vietnam-hanoi]
+    follows:
+      - cal.1965-03-22.vietnam-diplomacy
+    c: Brezhnev proposes at once to meet the Front's request for foreign volunteers. Hanoi answers that Vietnam has people enough but needs weapons.
+    n: '[[w.luthi-sino-soviet-split]], 321. Made public: 1996 ([[w.gaiduk-soviet-union-and-the]], 62). To check: [[w.gaiduk-soviet-union-and-the]], 62 (cited by [[w.luthi-sino-soviet-split]], 321 n.134); [[w.gaiduk-soviet-union-and-the]], 63 (cited by [[w.luthi-sino-soviet-split]], 321 n.136). Names: Brezhnev. Check: the day.'
+    tags: [name:brezhnev-leonid, ok:fields-place, a:place:hanoi]
+  - id: cal.1965-03.soviet-union-defense
+    when: Mar., early
+    date: 1965-03
+    at: before 1965-03-01
+    thread: soviet-union-defense
+    also: [vietnam-hanoi, china-foreign]
+    c: During the March meeting Moscow asks China to let Soviet transport planes with military technology and experts overfly it, to shield the North's cities at once. China refuses, fearing discovery and losses, and days later calls the request a bid to "control China and Vietnam." Moscow answers that the equipment, chiefly antiaircraft, must go far slower by rail.
+    n: '[[w.danhui-1959-1973]], 204–05. Made public: [[w.danhui-1959-1973]], 204–05 (2018).'
+    tags: [polity:ussr, polity:prc, ok:fields-place, a:place:moscow, a:polity:prc]
+  - id: cal.1965-03.vietnam-force-levels
+    when: Mar., after the 12th
+    date: 1965-03
+    at: after 1965-03-12
+    thread: vietnam-force-levels
+    follows:
+      - cal.1965-03-07.vietnam-force-levels
+    c: 'Westmoreland''s estimate of the situation, begun the day after Harold K. Johnson leaves Saigon, Mar. 12: an American Army division for the highlands, an Army brigade for Biên Hòa and Vũng Tàu, more Marines, some seventeen battalions in all, to be used offensively; Taylor''s enclaves "an inglorious, static use of U.S. forces in overpopulated areas." DePuy carries it to Washington with Taylor at the end of March.'
+    n: '[[w.westmoreland-soldier-reports]], 126–30; [[w.macv-command-history-1965]], 38–39 (the Commander''s Estimate of Mar. 26: RVNAF built up to the maximum, a division on the Qui Nhơn–Pleiku axis, a brigade at Biên Hòa–Vũng Tàu, a MEB in I Corps, some 33,000 men, by June 1965; the force ratios). To check: Commander''s Estimate of the Situation in South Vietnam, 26 Mar 65 (cited by [[w.macv-command-history-1965]], 39 n.58). Names: Westmoreland, Harold K. Johnson, Taylor, DePuy.'
+    src:
+      c: 9dc7dee3
+      rows:
+        - 'w.westmoreland-soldier-reports 126–30: all'
+        - 'w.macv-command-history-1965 38–39: all'
+        - 'via x.1965-03.westmoreland-estimate-of-the-situation: all'
+        - 'via w.macv-command-history-1965 39 n.58: all'
+    tags: [name:westmoreland-william, name:johnson-harold-k, name:taylor-maxwell, name:depuy-william-e, a:place:saigon, a:place:bien-hoa, a:place:vung-tau, a:place:washington]

@@ -11134,9 +11134,6 @@ entries:
     place: shanghai
     thread: china-mao-foreign
     also: [china-foreign, communist-parties-abroad]
-    time_range: ['1966-03-28T04:00Z', '1966-03-28T06:00Z']
-    time_band: workday midday
-    time_zone: Asia/Shanghai
     c: Shanghai. Mao receives the JCP delegation under General Secretary Miyamoto Kenji and lunches with it, Kang Sheng, Zhao Yimin, Wei Wenbo and Zhao Anbo present.{2} Communism cannot be built while imperialism stands; even with it down, the dead bourgeoisie corrupts Communists. China has many revisionists and many dogmatists, who worship foreign and Chinese dead; do not fear isolation or war.{3} To Miyamoto he says, "The CPSU welcomes your attitude, but we don't," rejecting joint action even with mass organizations under its leadership.{4} Mao tells the delegation that China is prepared for U.S. attacks on Shanghai, Guangzhou, Qingdao and Tianjin and for revisionist invasions of Manchuria, Xinjiang and Beijing.{5}
     cut_from:
       '2': '1'
@@ -11152,6 +11149,11 @@ entries:
         - 'w.khoo-collateral-damage 36: 2, 3'
         - 'w.danhui-1959-1973 248: 5'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, vis:only:prc, name:miyamoto-kenji, name:wei-wenbo, name:zhao-anbo, name:zhao-yimin, a:place:shanghai, a:polity:prc, a:place:canton, a:place:qingdao, a:place:tianjin, a:place:manchuria, a:place:xinjiang, a:place:peking]
+    time_range:
+      - 1966-03-28T04:00Z
+      - 1966-03-28T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai
   - id: cal.1966-03-28.china-leadership-2
     when: Mar. 28–29
     date: '1966-03-28'
@@ -12832,17 +12834,6 @@ entries:
         - 'w.kabaservice-rule-and-ruin 179: all'
         - 'via w.kabaservice-rule-and-ruin 179 n.86: all'
     tags: [name:dawson-william-l, state:il, city:chicago, ok:result-form, a:place:chicago]
-  - id: cal.1966-03.vietnam-struggle
-    when: Mar.
-    date: 1966-03
-    thread: vietnam-struggle
-    c: Westmoreland, with Lodge's blessing, confers often with Thiệu and keeps in touch with Walt at Đà Nẵng. American advisers and all American support to be withdrawn from any South Vietnamese unit that stops following the government's orders and helps the dissidents. Walt puts Huế and Đà Nẵng off limits to the American military.
-    n: '[[w.westmoreland-soldier-reports]], 169–70. Check: the days. See [[cal.1966-03-10.vietnam]]. Names: Westmoreland, Lodge, Nguyễn Văn Thiệu, Walt.'
-    src:
-      c: 2daf3807
-      rows:
-        - 'w.westmoreland-soldier-reports 169–70: all'
-    tags: [name:westmoreland-william, name:lodge-henry-cabot, name:nguyen-van-thieu, name:walt-lewis-w, place:da-nang, place:hue, a:place:da-nang, a:place:hue]
   - id: cal.1966-03.opinion
     when: Mar.
     date: 1966-03
@@ -13313,18 +13304,6 @@ entries:
       rows:
         - 'w.cohen-american-pharaoh 375: all'
     tags: [state:il, city:chicago, name:daley-richard-j, a:place:chicago, a:place:illinois]
-  - id: cal.1966-03.war-opposition
-    when: Mar.
-    date: 1966-03
-    place: greenwood-ms
-    thread: war-opposition
-    c: Greenwood, Miss. A church burned to the ground after an antiwar prayer service, three weeks after the bombing of the Du Bois Clubs.
-    n: '[[w.debenedetti-american-ordeal]], 152. Check: the day.'
-    src:
-      c: e342c623
-      rows:
-        - 'w.debenedetti-american-ordeal 152: all'
-    tags: [a:place:greenwood-ms]
   - id: cal.1966-03.open-housing-4
     when: Mar., early
     date: 1966-03
@@ -14364,3 +14343,32 @@ entries:
     c: The Soviet leaders, trying to better relations, are a bit embarrassed by the CCP's refusal and take it as a formal step to set itself apart in the Communist movement, a new stage of struggle for its nationalist agenda, the coming Cultural Revolution in essence to strengthen anti-Sovietism. The CPSU Central Committee tries to take an uncompromising line, uniting with most of the world's parties against Chinese influence.
     n: '[[w.danhui-1959-1973]], 234. Made public: [[w.danhui-1959-1973]], 234 (2018). Check: the day; the book gives none after the letter of Mar. 22.'
     tags: [polity:ussr, polity:prc]
+  - id: cal.1966-03.vietnam-struggle
+    when: Mar., after the 10th
+    date: 1966-03
+    at: after 1966-03-10
+    thread: vietnam-struggle
+    follows:
+      - cal.1966-03-10.vietnam
+    c: Westmoreland, with Lodge's blessing, confers often with Thiệu and keeps in touch with Walt at Đà Nẵng. American advisers and all American support to be withdrawn from any South Vietnamese unit that stops following the government's orders and helps the dissidents. Walt puts Huế and Đà Nẵng off limits to the American military.
+    n: '[[w.westmoreland-soldier-reports]], 169–70. Check: the days. See [[cal.1966-03-10.vietnam]]. Names: Westmoreland, Lodge, Nguyễn Văn Thiệu, Walt.'
+    src:
+      c: 2daf3807
+      rows:
+        - 'w.westmoreland-soldier-reports 169–70: all'
+    tags: [name:westmoreland-william, name:lodge-henry-cabot, name:nguyen-van-thieu, name:walt-lewis-w, place:da-nang, place:hue, a:place:da-nang, a:place:hue]
+  - id: cal.1966-03.war-opposition
+    when: Mar., late
+    date: 1966-03
+    at: before 1966-03-21
+    place: greenwood-ms
+    thread: war-opposition
+    follows:
+      - cal.1966-03-06.war-opposition
+    c: Greenwood, Miss. A church burned to the ground after an antiwar prayer service, three weeks after the bombing of the Du Bois Clubs.
+    n: '[[w.debenedetti-american-ordeal]], 152. Check: the day.'
+    src:
+      c: e342c623
+      rows:
+        - 'w.debenedetti-american-ordeal 152: all'
+    tags: [a:place:greenwood-ms]

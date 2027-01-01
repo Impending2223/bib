@@ -23523,17 +23523,6 @@ entries:
       rows:
         - 'w.clifford-counsel-to-the-president-2 319: all'
     tags: [name:kennedy-john-f, name:clifford-clark]
-  - id: cal.1960-08.transition-and-staff-2
-    when: Aug.
-    date: 1960-08
-    thread: transition-and-staff
-    c: 'A week after the breakfast, by Clifford''s account. Kennedy to Clifford by telephone: represent him on the Brookings Institution''s group on the transition.'
-    n: '[[w.clifford-counsel-to-the-president-2]], 319–20. Names: Kennedy, Clifford.'
-    src:
-      c: b89474d3
-      rows:
-        - 'w.clifford-counsel-to-the-president-2 319–20: all'
-    tags: [name:kennedy-john-f, name:clifford-clark]
   - id: cal.1960-08-30.jobs-and-wages
     when: Aug. 30
     date: '1960-08-30'
@@ -24785,20 +24774,6 @@ entries:
         - 'w.white-making-of-the-president 250: all'
         - 'w.obrien-no-final-victories 91: ?'
     tags: [name:kennedy-robert-f, name:obrien-lawrence-f, name:dungan-ralph-a, a:place:connecticut]
-  - id: cal.1960-08.elections-1960-9
-    when: Aug.
-    date: 1960-08
-    thread: elections-1960-debates
-    c: 'The networks'' concrete offer of joint appearances, after Nixon''s nomination. Kennedy accepts at once, with a challenge to Nixon; Nixon four days later. The original proposal: four hours of straight debate and four of joint panel interviews; Nixon for three confrontations or fewer, no prepared texts. Reinsch and Sorensen negotiate for Kennedy.{1} Nixon accepts by telegrams of July 31 to the heads of the three networks, taking their offer of prime evening time; the pressure for debates, Nixon notes, is "irresistible," and Nixon, a debater since grade school, is confident of besting the inexperienced Kennedy.{2} Nixon also fears looking craven by declining, though Nixon learned in 1946 that unknown challengers gain most from such face-offs.{3}'
-    n: '[[w.sorensen-kennedy]], 196; [[w.ambrose-nixon-1987]], 559; [[w.farrell-richard-nixon]], 278. To check: the telegrams of July 31, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 559 n.9). See [[cal.1960-08-24.press-and-broadcasting]]. Names: Kennedy, Nixon, Sorensen. Check: the day; Sorensen has the offer "in August, immediately after" Nixon''s nomination of July 27.'
-    src:
-      c: 3b2e6184
-      rows:
-        - 'w.sorensen-kennedy 196: 1'
-        - 'w.ambrose-nixon-1987 559: 2'
-        - 'w.farrell-richard-nixon 278: 3'
-        - 'via w.ambrose-nixon-1987 559 n.9: 2'
-    tags: [name:kennedy-john-f, name:nixon-richard-m, name:sorensen-theodore-c]
   - id: cal.1960-08.elections-1960-7
     when: Aug.
     date: 1960-08
@@ -26805,6 +26780,8 @@ entries:
     when: Aug.
     date: 1960-08
     thread: elections-1960-debates
+    follows:
+      - cal.1960-08.elections-1960-9
     c: Eisenhower, learning of Nixon's acceptance of the debates, offers him Robert Montgomery, the television producer who staged Eisenhower's appearances, for lighting and makeup; Nixon declines.{1} Eisenhower had warned Nixon against televised debates, which he thought contests of glibness that would gain the better-known Nixon nothing; Kennedy is at once for them.{2}
     n: '[[w.ambrose-nixon-1987]], 559; [[w.black-richard-m-nixon]], 400, 401. To check: [[w.ambrose-eisenhower]], II, 604 (cited by [[w.ambrose-nixon-1987]], 559 n.10); [[w.slater-ike-i-knew]], 230–31 (cited by [[w.black-richard-m-nixon]], 401 n.26). Names: Eisenhower, Nixon, Montgomery, Kennedy. Check: the day.'
     src:
@@ -27414,9 +27391,9 @@ entries:
     date: '1960-08-31'
     place: washington
     thread: united-nations
-    tags: [name:connally-tom]
     c: American Bar Association House of Delegates, its 249-member policy-making body, after a stormy debate, votes 114–107 to call on the Senate to repeal the Connally amendment.
     n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1574. Names: Connally.'
+    tags: [name:connally-tom]
   - id: cal.1960-08-31.health-2
     when: Aug. 31
     date: '1960-08-31'
@@ -27709,13 +27686,6 @@ entries:
     c: Governor J. Lindsay Almond Jr. of Virginia has no doubt the Republican leadership is subtly using religious feeling for political ends; Nixon, by ostensibly deprecating the matter, keeps calling it to people's attention.
     n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1582. Names: Almond, Nixon.'
     tags: [name:j-lindsay-almond, name:nixon-richard-m, state:va, a:place:virginia]
-  - id: cal.1960-08.medicare
-    when: Aug.
-    date: 1960-08
-    place: washington
-    thread: medicare
-    c: HEW estimates, released by the Senate Finance Committee before the Senate debate, put the program's federal cost at $202 million and States' at $60 million, without noting the money States would get without new funds.
-    n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1588–89. Check: the day. Check: the place.'
   - id: cal.1960-08-31.confirmations-2
     when: Aug. 31
     date: '1960-08-31'
@@ -27851,14 +27821,6 @@ entries:
     thread: economy
     c: The Federal Reserve cuts the discount rate again, to 3 percent, two months after June's cut.
     n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 9. Check: the day and the banks.'
-  - id: cal.1960-08.medicare-2
-    when: Aug.
-    date: 1960-08
-    thread: medicare
-    also: [congress]
-    c: 'Senate Finance, after rejecting three plans built on social security, votes 12–4 for a grant program akin to the Administration''s: federal payments of 50 to 80 percent for medical benefits to people on public assistance and a new class of the ''medically indigent.'''
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12. Check: the day; CQ dates the report to the Senate Aug. 19.'
-    tags: [i:place:washington]
   - id: cal.1960-08-31.europe-and-the-alliance-4
     when: Aug. 31
     date: '1960-08-31'
@@ -27949,6 +27911,7 @@ entries:
     also: [france, africa-algeria-morocco]
     follows:
       - cal.1960-08.morocco
+      - cal.1960-06.morocco-3
     c: Talks resume at Rabat, hard all month. Moulay Hassan and his circle favor agreement; other ministers push the King to break; the opposition National Union of Popular Forces, citing the Belgians' withdrawal from the Congo in two months, wants all French forces out at once and a blockade of the bases' supplies and signals.
     n: '[[w.ddf-1960]], II, no. 118, 329. Made public: [[w.ddf-1960]] (1996). The order: after [[cal.1960-08.morocco]], the note''s sequence ([[w.ddf-1960]], II, no. 118, 329). Names: Moulay Hassan, Mohammed V.'
     tags: [name:hassan-ii, name:mohammed-v, a:place:rabat, a:polity:zr, a:polity:fr]
@@ -28023,14 +27986,6 @@ entries:
     c: Stevenson privately advises Kennedy to avoid "extended discussion" of Berlin, too hard to treat without embarrassing later negotiations, recalling having kept silent on Suez in September 1956.
     n: '[[w.beschloss-crisis-years]], 30. To check: Stevenson to Kennedy, Aug. 1960 (cited there, n.). Names: Stevenson, Kennedy.'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f, ok:fields-place, a:place:berlin, a:place:suez]
-  - id: cal.1960-08.middle-east-4
-    when: Aug.
-    date: 1960-08
-    thread: middle-east
-    also: [elections-1960-kennedy]
-    c: After Kennedy speaks to a Zionist group for Israel, Fulbright calls the United Arab Republic's ambassador, apologizes for the speech and explains it as political expediency, an FBI wiretap on the ambassador's telephone reveals.
-    n: '[[w.beschloss-crisis-years]], 76. To check: S. B. Donahue to A. H. Belmont, Sept. 23, 1960, FBI (cited by [[w.beschloss-crisis-years]], 76). Names: Fulbright, Kennedy. Check: the day.'
-    tags: [name:fulbright-j-william, name:kennedy-john-f, polity:uar, ok:fields-at, a:polity:il, a:polity:uar]
   - id: cal.1960-08.crime-and-hijacking
     when: Aug.
     date: 1960-08
@@ -28239,3 +28194,45 @@ entries:
     c: Trujillo lets the pro-Communist exile Maximo Lopez Molina return and set up the MPD, organized in Cuba, probably to show both tolerance and a Castro threat; it is soon suppressed.
     n: '[FRUS 1961–63, XII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v12/d317) (para. 4: "At the time of the San Jose Conference"; reactivated lately). Made public: FRUS 1961–63, XII (1996). Names: Trujillo, Lopez Molina. Check: the month.'
     tags: [name:trujillo-molina-rafael-l, name:lopez-molina, a:polity:cu]
+  - id: cal.1960-08.medicare
+    when: Aug., before the 23rd
+    date: 1960-08
+    at: before 1960-08-23
+    place: washington
+    thread: medicare
+    c: HEW estimates, released by the Senate Finance Committee before the Senate debate, put the program's federal cost at $202 million and States' at $60 million, without noting the money States would get without new funds.
+    n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1588–89. Check: the day. Check: the place.'
+  - id: cal.1960-08.medicare-2
+    when: Aug., by the 19th
+    date: 1960-08
+    at: before 1960-08-20
+    thread: medicare
+    also: [congress]
+    c: 'Senate Finance, after rejecting three plans built on social security, votes 12–4 for a grant program akin to the Administration''s: federal payments of 50 to 80 percent for medical benefits to people on public assistance and a new class of the ''medically indigent.'''
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12. Check: the day; CQ dates the report to the Senate Aug. 19.'
+    tags: [i:place:washington]
+  - id: cal.1960-08.middle-east-4
+    when: Aug., after the 26th
+    date: 1960-08
+    at: after 1960-08-26
+    thread: middle-east
+    also: [elections-1960-kennedy]
+    follows:
+      - cal.1960-08-26.middle-east
+    c: After Kennedy speaks to a Zionist group for Israel, Fulbright calls the United Arab Republic's ambassador, apologizes for the speech and explains it as political expediency, an FBI wiretap on the ambassador's telephone reveals.
+    n: '[[w.beschloss-crisis-years]], 76. To check: S. B. Donahue to A. H. Belmont, Sept. 23, 1960, FBI (cited by [[w.beschloss-crisis-years]], 76). Names: Fulbright, Kennedy. Check: the day.'
+    tags: [name:fulbright-j-william, name:kennedy-john-f, polity:uar, ok:fields-at, a:polity:il, a:polity:uar]
+  - id: cal.1960-08.transition-and-staff-2
+    when: Aug., mid-month
+    date: 1960-08
+    at: before 1960-08-11
+    thread: transition-and-staff
+    follows:
+      - cal.1960-08.transition-and-staff
+    c: 'A week after the breakfast, by Clifford''s account. Kennedy to Clifford by telephone: represent him on the Brookings Institution''s group on the transition.'
+    n: '[[w.clifford-counsel-to-the-president-2]], 319–20. Names: Kennedy, Clifford.'
+    src:
+      c: b89474d3
+      rows:
+        - 'w.clifford-counsel-to-the-president-2 319–20: all'
+    tags: [name:kennedy-john-f, name:clifford-clark]

@@ -2975,10 +2975,16 @@ entries:
     date: '1961-12-06'
     place: salisbury
     thread: africa-rhodesia
-    also: [africa]
-    c: Southern Rhodesia's new constitution is promulgated, providing elections in October 1962 with a joint vote.
-    n: '[[w.ddf-1962]], I, no. 43, 109.'
-    tags: [a:polity:rh]
+    also: [africa, britain]
+    c: Southern Rhodesia's new constitution is promulgated, providing elections in October 1962 with a joint vote.{1} Britain grants it; a predominantly European electorate has approved it; it removes most of the few legal controls Britain kept, and has a bill of rights and a second electoral roll with a lower franchise. African leaders refuse to work it as a device for minority rule, and few Africans register.{2}
+    n: '[FRUS 1964–68, XXIV, doc. 553](https://history.state.gov/historicaldocuments/frus1964-68v24/d553) (paras. 1 and 3). [[w.ddf-1962]], I, no. 43, 109.'
+    src:
+      c: d7f7c376
+      rows:
+        - 'w.ddf-1962 I, no. 43, 109: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d553: 2'
+    tags: [a:polity:rh, a:polity:uk]
+    aliases: [cal.1961.africa-rhodesia]
   - id: cal.1961-12-06.europe-and-the-alliance
     when: Dec. 6
     date: '1961-12-06'
@@ -6488,7 +6494,7 @@ entries:
     date: '1961-12-12'
     place: stockholm
     thread: sweden
-    also: [european-community, sweden]
+    also: [european-community]
     c: Sweden asks by letter, much as Austria, for negotiations with the EEC.
     n: '[[w.akten-zur-auswartigen-politik]], no. 21, 141 n.20 (DoDiS, 22, 76–77). [[w.ddf-1962]], I, no. 89, 255 (Sweden among those filing). [[w.akten-zur-auswartigen-politik]], no. 136, 646 n.3. [[w.akten-zur-auswartigen-politik]], no. 291, 1295 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Check: DDF gives Dec. 15 for the three neutrals'' requests, printing the year 1962 ([[w.ddf-1962]], I, no. 89, 255). Check: [[w.ddf-1962]], I, no. 124, 412 n.5, dates the neutrals'' requests Dec. 15, 1961.'
     tags: [a:polity:se, a:polity:at]
@@ -9081,6 +9087,34 @@ entries:
     c: Mendenhall writes Nolting various changes to the counterinsurgency plan from earlier drafts.
     n: '[FRUS 1961–63, II, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v02/d11) (n.1: a handwritten note of Dec. 15). Made public: FRUS 1961–63, II (1990). To check: handwritten note from Mendenhall to Nolting, Dec. 15, 1961, same files (cited by FRUS 1961–63, II, doc. 11 n.1). Names: Mendenhall, Nolting.'
     tags: [name:mendenhall-joseph-a, name:nolting-frederick-e-jr]
+  - id: cal.1961-12.china
+    when: Dec. 15–31
+    date: '1961-12-15'
+    place: hanoi
+    thread: china
+    also: [vietnam-hanoi]
+    follows:
+      - cal.1961-12-06.vietnam-diplomacy
+    c: 'Hanoi.{1} Marshal Ye Jianying heads a Chinese military delegation.{2} In public, the North an "outpost" of the camp in Southeast Asia, the Americans aggressors;{3} no word of the Soviet Union.{4} By Bùi Tín''s account the mission came to urge caution: attacks in the South at section or company level only.{6} Giáp, during the visit: the key to victory the camp''s solidarity "with the great Soviet Union as the nucleus."{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
+    n: '[[w.asselin-hanois-road-to-the]], 114–15; [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212 (Dec. 15–31, 1961; Ye Jianying leads a Chinese military friendship delegation to Vietnam on invitation; Hồ Chí Minh and Phạm Văn Đồng receive all its members); [[w.guan-vietnamese-communists-relations-with]], 210–13 (Dec. 15–31; by Bùi Tín, the Chinese urge guerrilla war in the mountains, the southerners to fight only by sections or companies so as not to draw American counterattack). Made public: [[w.tin-following-ho-chi-minh]], 45 (1995). Check: the dashiji gives the visit as Dec. 15–31, 1961 ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212). To check: the British Consulate General at Hanoi, "Visit of Chinese Military Delegation to North Vietnam," Jan. 3, 1962, FO 371/166713 (cited by [[w.asselin-hanois-road-to-the]], 114–15 nn.155, 158–59); [[w.tin-following-ho-chi-minh]], 45 (cited by [[w.asselin-hanois-road-to-the]], 115 n.156); [[w.zhai-china-and-the-vietnam]], 113 (cited by [[w.asselin-hanois-road-to-the]], 115 n.157); Peking Review IV, no. 51, Dec. 22, 1961, 16–17 (cited by [[w.guan-vietnamese-communists-relations-with]], 210 n.29a); FO 371/166713, DV 103110/2, 3 January 1962, from Hanoi to Foreign Office: visit of the Chinese military delegation to North Vietnam (cited by [[w.guan-vietnamese-communists-relations-with]], 210 n.29b). Names: Yeh, Bùi Tín, Võ Nguyên Giáp. Check: the days. Check: whether [[w.tin-following-ho-chi-minh]] prints the act; if not, the next in line is [[w.guan-vietnamese-communists-relations-with]], 210–13 (1997).'
+    src:
+      c: e062d46f
+      rows:
+        - 'w.asselin-hanois-road-to-the 114–15: 1, 2, 3, 4, 6, 7'
+        - 'via x.1962-01-03.bcgh-visit-of-chinese-military-delegation: 2'
+        - 'via x.1995.tin-following-ho-chi-minh-45: 3'
+        - 'via x.1962-01-03.bcgh-visit-of-chinese-military-delegation: 4'
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 212: 1, 2'
+        - 'w.guan-vietnamese-communists-relations-with 210–13: 6'
+    tags: [name:ye-jianying, name:bui-tin, name:vo-nguyen-giap, place:hanoi, a:place:hanoi, a:polity:ussr]
+    variants:
+      - unit: '2'
+        witness: w.macfarquhar-origins-of-the-cultural
+        reads: a Chinese friendship delegation under Marshal Ye Jianying visiting Hanoi the year before March 1963 (1962)
+        at: III, 368 n.121
   - id: cal.1961-12-16.latin-america
     when: Dec. 16–17
     date: '1961-12-16'
@@ -9221,20 +9255,24 @@ entries:
     date: '1961-12-16'
     place: stockholm
     thread: china
-    c: 'Stockholm.{2} Liao Chengzhi, head of the Chinese delegation, speaking at the World Peace Council''s meeting: the national liberation movements of Asia, Africa and Latin America are a vast force in opposing imperialism and defending world peace.{3} Defending peace depends on the broad popular masses, on the head-on struggle against imperialism, and on the unity of every peaceful force.{4}'
+    also: [soviet-union, china]
+    c: 'Stockholm.{2} Liao Chengzhi, head of the Chinese delegation, speaking at the World Peace Council''s meeting: the national liberation movements of Asia, Africa and Latin America are a vast force in opposing imperialism and defending world peace.{3} Defending peace depends on the broad popular masses, on the head-on struggle against imperialism, and on the unity of every peaceful force.{4} At the meeting Soviet delegates put disarmament and the "world without arms" first, and meet opposition. The Chinese argue that for peace the peoples'' national independence and national economies must be settled and workers in Europe and America supported against monopoly capital; most delegates agree, even many pacifists, who also do not accept omitting the fight against old and new colonialism.{5}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212 (Dec. 16, 1961); [[w.friedman-shadow-cold-war]], 89 (at the World Peace Council at Stockholm, after Gaza, the Chinese with East Asian and African delegations loudly accuse the USSR and the council of betraying the cause of national liberation); [[w.prezidium-tsk-kpss-1954]], III, 999 n.24 (the Stockholm session, Dec. 16–19). To check: Report of Safronov on AAPSO session in Gaza to SCSCAA Presidium, January 8, 1962, GARF f.9540 o.1 d.109, 103 (cited by [[w.friedman-shadow-cold-war]], 89 n.132). Names: Liao Chengzhi.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212 (Dec. 16, 1961); [[w.friedman-shadow-cold-war]], 89 (at the World Peace Council at Stockholm, after Gaza, the Chinese with East Asian and African delegations loudly accuse the USSR and the council of betraying the cause of national liberation); [[w.prezidium-tsk-kpss-1954]], III, 999 n.24 (the Stockholm session, Dec. 16–19); [[w.lengxi-shinian-lunzhan-1956-1966]], 454–56; [[w.qian-xiangli-lishi-de-bianju]], 253. To check: Report of Safronov on AAPSO session in Gaza to SCSCAA Presidium, January 8, 1962, GARF f.9540 o.1 d.109, 103 (cited by [[w.friedman-shadow-cold-war]], 89 n.132). Names: Liao Chengzhi.'
     src:
-      c: 9d6bd5cb
+      c: a6807861
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 212: 2, 3, 4'
         - 'via x.1962-01-08.scscaa-presidium-session-january-8-1962: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 999 n.24: 3'
         - 'w.friedman-shadow-cold-war 89: 2'
-    tags: [polity:prc, name:liao-chengzhi, a:place:stockholm]
+        - 'w.lengxi-shinian-lunzhan-1956-1966 454–56: 5'
+        - 'w.qian-xiangli-lishi-de-bianju 253: 2, 3, 4, 5'
+    tags: [polity:prc, name:liao-chengzhi, a:place:stockholm, a:polity:ussr]
+    aliases: [cal.1961.soviet-union-3]
   - id: cal.1961-12-16.china-leadership-5
     when: Dec. 16
     date: '1961-12-16'
@@ -9898,6 +9936,19 @@ entries:
     c: Honolulu. Nolting discusses command organization with McNamara, William Bundy and Felt; Bundy shows him State's draft reply to McNamara's Dec. 7 letter.
     n: '[FRUS 1961–63, I, doc. 330](https://history.state.gov/historicaldocuments/frus1961-63v01/d330). Made public: FRUS 1961–63, I (1988). See [[cal.1961-12-16.vietnam]]. Names: Nolting, McNamara, William Bundy, Felt.'
     tags: [name:nolting-frederick-e-jr, name:mcnamara-robert-s, name:bundy-william, name:felt-harry-d, a:place:honolulu]
+  - id: cal.1961-12.africa-2
+    when: Dec. 16–20
+    date: '1961-12-16'
+    thread: guinea
+    also: [soviet-union]
+    c: Guinea's secretary of state for foreign affairs is sent to Moscow to ask that the Guinean students in the Soviet Union be sent home at once.{1} Abdoulaye Diallo, there Dec. 16–20, sees Khrushchev and Gromyko among others.{2}
+    n: '[[w.ddf-1962]], I, no. 11, 25 n.3. [[w.ddf-1962]], I, no. 43, 120 n.3. Check: the day. See [[cal.1961-12-13.africa]]. Names: Diallo, Khrushchev, Gromyko.'
+    src:
+      c: ae8521f4
+      rows:
+        - 'w.ddf-1962 I, no. 11, 25 n.3: 1'
+        - 'w.ddf-1962 I, no. 43, 120 n.3: 2'
+    tags: [ok:fields-place, name:abdoulaye-diallo, name:khrushchev-nikita-s, name:gromyko-andrei, a:polity:gn, a:place:moscow, a:polity:ussr]
   - id: cal.1961-12-17.opinion
     when: Dec. 17
     date: '1961-12-17'
@@ -14628,8 +14679,16 @@ entries:
     place: new-york
     thread: space
     also: [united-nations]
-    c: The General Assembly unanimously adopts an amended version of the U.S. outer-space resolution as 1721 B (XVI).
-    n: '[FRUS 1961–63, XXV, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v25/d186) (n.4). [[w.ddf-1962]], I, no. 63, 194 (the committee on the peaceful uses of outer space set up). Check: the date and the resolution''s letter, from the footnote.'
+    c: The General Assembly unanimously adopts an amended version of the U.S. outer-space resolution as 1721 B (XVI).{1} Part D of Resolution 1721 (XVI) is on satellite communication.{2}
+    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section I). [FRUS 1961–63, XXV, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v25/d186) (n.4). [[w.ddf-1962]], I, no. 63, 194 (the committee on the peaceful uses of outer space set up). [[w.akten-zur-auswartigen-politik]], no. 488, 2072 n.3. Check: the date and the resolution''s letter, from the footnote.'
+    src:
+      c: 6e5e5e41
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d186: 1'
+        - 'w.ddf-1962 I, no. 63, 194: 1'
+        - 'w.akten-zur-auswartigen-politik no. 488, 2072 n.3: 2'
+    tags: [a:polity:us]
+    aliases: [cal.1961.space-4]
   - id: cal.1961-12-26.china-foreign
     when: Dec. 26
     date: '1961-12-26'
@@ -16928,32 +16987,6 @@ entries:
         - 'via x.1961.calendar-of-events-in-north-vietnam: 1'
         - 'via x.1997.ang-vietnamese-communists-relations-with-china: 2'
     tags: [name:ho-chi-minh, a:place:moscow, a:place:peking, a:polity:al]
-  - id: cal.1961-12.china
-    when: Dec.
-    date: 1961-12
-    place: hanoi
-    thread: china
-    also: [vietnam-hanoi]
-    c: 'Hanoi.{1} Marshal Ye Jianying heads a Chinese military delegation.{2} In public, the North an "outpost" of the camp in Southeast Asia, the Americans aggressors;{3} no word of the Soviet Union.{4} By Bùi Tín''s account the mission came to urge caution: attacks in the South at section or company level only.{6} Giáp, during the visit: the key to victory the camp''s solidarity "with the great Soviet Union as the nucleus."{7}'
-    cut_from:
-      '6': '5'
-      '7': '5'
-    n: '[[w.asselin-hanois-road-to-the]], 114–15; [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212 (Dec. 15–31, 1961; Ye Jianying leads a Chinese military friendship delegation to Vietnam on invitation; Hồ Chí Minh and Phạm Văn Đồng receive all its members); [[w.guan-vietnamese-communists-relations-with]], 210–13 (Dec. 15–31; by Bùi Tín, the Chinese urge guerrilla war in the mountains, the southerners to fight only by sections or companies so as not to draw American counterattack). Made public: [[w.tin-following-ho-chi-minh]], 45 (1995). Check: the dashiji gives the visit as Dec. 15–31, 1961 ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 212). To check: the British Consulate General at Hanoi, "Visit of Chinese Military Delegation to North Vietnam," Jan. 3, 1962, FO 371/166713 (cited by [[w.asselin-hanois-road-to-the]], 114–15 nn.155, 158–59); [[w.tin-following-ho-chi-minh]], 45 (cited by [[w.asselin-hanois-road-to-the]], 115 n.156); [[w.zhai-china-and-the-vietnam]], 113 (cited by [[w.asselin-hanois-road-to-the]], 115 n.157); Peking Review IV, no. 51, Dec. 22, 1961, 16–17 (cited by [[w.guan-vietnamese-communists-relations-with]], 210 n.29a); FO 371/166713, DV 103110/2, 3 January 1962, from Hanoi to Foreign Office: visit of the Chinese military delegation to North Vietnam (cited by [[w.guan-vietnamese-communists-relations-with]], 210 n.29b). Names: Yeh, Bùi Tín, Võ Nguyên Giáp. Check: the days. Check: whether [[w.tin-following-ho-chi-minh]] prints the act; if not, the next in line is [[w.guan-vietnamese-communists-relations-with]], 210–13 (1997).'
-    src:
-      c: e062d46f
-      rows:
-        - 'w.asselin-hanois-road-to-the 114–15: 1, 2, 3, 4, 6, 7'
-        - 'via x.1962-01-03.bcgh-visit-of-chinese-military-delegation: 2'
-        - 'via x.1995.tin-following-ho-chi-minh-45: 3'
-        - 'via x.1962-01-03.bcgh-visit-of-chinese-military-delegation: 4'
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 212: 1, 2'
-        - 'w.guan-vietnamese-communists-relations-with 210–13: 6'
-    tags: [name:ye-jianying, name:bui-tin, name:vo-nguyen-giap, place:hanoi, a:place:hanoi, a:polity:ussr]
-    variants:
-      - unit: '2'
-        witness: w.macfarquhar-origins-of-the-cultural
-        reads: a Chinese friendship delegation under Marshal Ye Jianying visiting Hanoi the year before March 1963 (1962)
-        at: III, 368 n.121
   - id: cal.1961-12.vietnam-hanoi-2
     when: Dec.
     date: 1961-12
@@ -17347,19 +17380,23 @@ entries:
   - id: cal.1961-12.china-leadership-3
     when: Dec.
     date: 1961-12
+    place: moscow
     thread: china-polemic
-    also: [soviet-union]
-    c: At the World Peace Council and the World Federation of Trade Unions, Chinese delegates dispute the Soviet positions on international affairs, as in 1960;{1} they attack Tito and the Yugoslavs, not the CPSU or Khrushchev by name.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129. Made public: [[w.dallin-diversity-in-international-communism]], 222–34 (1963). To check: [[w.dallin-diversity-in-international-communism]], 222–34 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64a); [[w.griffith-albania-and-the-sino]], 122–29 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64b); [[w.macfarquhar-origins-of-the-cultural]], II, 274–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64c); [[w.dallin-diversity-in-international-communism]], 213–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.65). Names: Khrushchev, Tito. Check: the days. Check: whether [[w.dallin-diversity-in-international-communism]] prints the act; if not, the next in line is [[w.griffith-albania-and-the-sino]], 122–29 (1963).'
+    also: [soviet-union, china]
+    c: 'At the World Peace Council and the World Federation of Trade Unions, Chinese delegates dispute the Soviet positions on international affairs, as in 1960;{1} they attack Tito and the Yugoslavs, not the CPSU or Khrushchev by name.{2} At the World Federation of Trade Unions'' meeting in Moscow, Soviet delegates put disarmament and the "world without arms, armies or wars" above everything; delegates of Asia, Africa and Latin America, under old and new colonial rule, oppose it. The Chinese say disarmament is not above everything: national independence, national economies and workers'' struggles in Europe and America against monopoly must have support. The Soviet delegates are isolated even in Moscow.{3}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 129; [[w.lengxi-shinian-lunzhan-1956-1966]], 454–55; [[w.qian-xiangli-lishi-de-bianju]], 253. Made public: [[w.dallin-diversity-in-international-communism]], 222–34 (1963). To check: [[w.dallin-diversity-in-international-communism]], 222–34 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64a); [[w.griffith-albania-and-the-sino]], 122–29 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64b); [[w.macfarquhar-origins-of-the-cultural]], II, 274–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.64c); [[w.dallin-diversity-in-international-communism]], 213–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 129 n.65). Names: Khrushchev, Tito. Check: the days. Check: whether [[w.dallin-diversity-in-international-communism]] prints the act; if not, the next in line is [[w.griffith-albania-and-the-sino]], 122–29 (1963).'
     src:
-      c: c4d62117
+      c: 1d531412
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 129: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.64a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.64b: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.64c: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.65: 2'
-    tags: [polity:prc, polity:ussr, name:khrushchev-nikita-s, name:tito-josip-broz]
+        - 'w.lengxi-shinian-lunzhan-1956-1966 454–55: 3'
+        - 'w.qian-xiangli-lishi-de-bianju 253: 1, 2, 3'
+    tags: [polity:prc, polity:ussr, name:khrushchev-nikita-s, name:tito-josip-broz, a:place:moscow]
+    aliases: [cal.1961.soviet-union]
   - id: cal.1961-12-31.china
     when: Dec. 31
     date: '1961-12-31'
@@ -17785,19 +17822,6 @@ entries:
       text:
         - 'Ambrose (1987): Nixon got through a year most defeated candidates find hard, learned to smile a bit more and gave constructive and responsible criticism of the Kennedy administration; 1961 was not such a bad year after all ([[w.ambrose-nixon-1987]], 649).'
     tags: [name:nixon-richard-m, state:ca, ok:fields-place]
-  - id: cal.1961-12.africa-2
-    when: Dec.
-    date: 1961-12
-    thread: guinea
-    also: [soviet-union]
-    c: Guinea's secretary of state for foreign affairs is sent to Moscow to ask that the Guinean students in the Soviet Union be sent home at once.{1} Abdoulaye Diallo, there Dec. 16–20, sees Khrushchev and Gromyko among others.{2}
-    n: '[[w.ddf-1962]], I, no. 11, 25 n.3. [[w.ddf-1962]], I, no. 43, 120 n.3. Check: the day. See [[cal.1961-12-13.africa]]. Names: Diallo, Khrushchev, Gromyko.'
-    src:
-      c: ae8521f4
-      rows:
-        - 'w.ddf-1962 I, no. 11, 25 n.3: 1'
-        - 'w.ddf-1962 I, no. 43, 120 n.3: 2'
-    tags: [ok:fields-place, name:abdoulaye-diallo, name:khrushchev-nikita-s, name:gromyko-andrei, a:polity:gn, a:place:moscow, a:polity:ussr]
   - id: cal.1961-12.vietnam-2
     when: Dec.
     date: 1961-12
@@ -18166,16 +18190,6 @@ entries:
     c: 'Italian Central Committee. Longo discloses that the first causes of the quarrel and of the struggle for supremacy are economic: the pace of China''s development. Peking, Longo holds, wants the developed socialist states to put their lead at the others'' disposal, at their own cost if need be, so all pass to communism together, as its Eighth Congress held that their internationalist duty is massive material aid.'
     n: '[[w.ddf-1962]], I, no. 161, 522–23. Made public: [[w.ddf-1962]] (1998). Names: Longo. Check: the place.'
     tags: [name:longo, a:polity:prc, a:place:peking]
-  - id: cal.1961-12.communist-parties-abroad-6
-    when: Dec.
-    date: 1961-12
-    place: stockholm
-    thread: communist-parties-abroad
-    also: [italy, china-moscow]
-    part_of: cal.1961-12.communist-parties-abroad-4
-    c: 'On the priority of disarmament or the struggle against imperialism, to come up again at the July peace congress in Moscow, Chang Chih and Liu Ningyi bring in their theses with many hints at Khrushchev; the Chinese take the opposite line to the Soviets openly, in commissions and plenary, until, as the Italian Velio Spano puts it, a fundamental contrast separates the two lines. The Soviets give up a facade of unanimity: the Chinese, with some African and Asian delegations and a few Europeans, vote 24 against the Soviet-backed motion, which has 170.'
-    n: '[[w.ddf-1962]], I, no. 161, 524–25. Made public: [[w.ddf-1962]] (1998). Liu Ningyi 刘宁一. Check: the days; Chang Chih, as the French note prints the name. Names: Chang Chih, Liu Ningyi, Spano, Khrushchev.'
-    tags: [name:liu-ningyi, name:velio-spano, name:chang-chih, name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1961-12.yugoslavia-2
     when: Dec.
     date: 1961-12
@@ -18210,15 +18224,6 @@ entries:
     c: 'McGhee, in a television interview on Union Minière: the United States wishes the company to play a helpful part in the Congo, toward Belgium and the company alike a conciliatory, constructive line.'
     n: '[FRUS 1961–63, XX, doc. 184](https://history.state.gov/historicaldocuments/frus1961-63v20/d184) (McGhee’s account of the interview, and n.3). Made public: FRUS 1961–63, XX (1994). Names: McGhee. Check: the words of the interview, known by McGhee''s account of Jan. 2.'
     tags: [name:mcghee-george-c, ok:fields-place, a:polity:us, a:polity:zr, a:polity:be]
-  - id: cal.1961-12.vietnam-3
-    when: Dec.
-    date: 1961-12
-    place: saigon
-    thread: vietnam
-    also: [press-world]
-    c: Saigon. Nolting, after his talks with Diệm, briefs American correspondents alone at his home, against Anspacher's advice, and gives them the Jorden report well before next morning's release to all the press. Non-American correspondents protest; one returns the report, wanting no more American propaganda from a source that keeps its outlets to its own people.
-    n: '[FRUS 1961–63, II, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v02/d5). Made public: FRUS 1961–63, II (1990). Names: Nolting, Diệm, Anspacher. Check: the day, a few weeks before Jan. 4.'
-    tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, name:anspacher-john-m, a:place:saigon]
   - id: cal.1961-12.berlin-and-vienna-3
     when: Dec.
     date: 1961-12
@@ -18393,3 +18398,24 @@ entries:
     c: The Chinese State Council directs that, as North Korea urgently needs 100,000 spindles and there is no reserve, the premier has approved dismantling the equipment of the new textile mills at Handan, Shijiazhuang and Zhengzhou; China, with its own difficulty, cannot meet the Korean needs.
     n: '[[w.danhui-1959-1973]], 151, 151 nn.105, 106. Made public: [[w.danhui-1959-1973]], 151 (2018). To check: Hebei Provincial Archives, 907–78, 31–33 (cited by [[w.danhui-1959-1973]], 151 n.106). Names: Zhou Enlai. Check: the day; the premier is taken to be Zhou Enlai. Check: the place.'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, a:polity:dprk, a:place:handan, a:place:shijiazhuang, a:place:zhengzhou, a:polity:prc]
+  - id: cal.1961-12.communist-parties-abroad-6
+    when: Dec., mid-month
+    date: 1961-12
+    at: before 1961-12-11
+    place: stockholm
+    thread: communist-parties-abroad
+    also: [italy, china-moscow]
+    part_of: cal.1961-12.communist-parties-abroad-4
+    c: 'On the priority of disarmament or the struggle against imperialism, to come up again at the July peace congress in Moscow, Chang Chih and Liu Ningyi bring in their theses with many hints at Khrushchev; the Chinese take the opposite line to the Soviets openly, in commissions and plenary, until, as the Italian Velio Spano puts it, a fundamental contrast separates the two lines. The Soviets give up a facade of unanimity: the Chinese, with some African and Asian delegations and a few Europeans, vote 24 against the Soviet-backed motion, which has 170.'
+    n: '[[w.ddf-1962]], I, no. 161, 524–25. Made public: [[w.ddf-1962]] (1998). Liu Ningyi 刘宁一. Check: the days; Chang Chih, as the French note prints the name. Names: Chang Chih, Liu Ningyi, Spano, Khrushchev.'
+    tags: [name:liu-ningyi, name:velio-spano, name:chang-chih, name:khrushchev-nikita-s, a:place:moscow]
+  - id: cal.1961-12.vietnam-3
+    when: Dec., early
+    date: 1961-12
+    at: before 1961-12-01
+    place: saigon
+    thread: vietnam
+    also: [press-world]
+    c: Saigon. Nolting, after his talks with Diệm, briefs American correspondents alone at his home, against Anspacher's advice, and gives them the Jorden report well before next morning's release to all the press. Non-American correspondents protest; one returns the report, wanting no more American propaganda from a source that keeps its outlets to its own people.
+    n: '[FRUS 1961–63, II, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v02/d5). Made public: FRUS 1961–63, II (1990). Names: Nolting, Diệm, Anspacher. Check: the day, a few weeks before Jan. 4.'
+    tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, name:anspacher-john-m, a:place:saigon]

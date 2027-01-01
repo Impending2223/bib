@@ -11226,17 +11226,6 @@ entries:
       - 1965-04-30T16:00Z
       - 1965-04-30T21:55Z
     time_zone: America/New_York
-  - id: cal.1965-04.vietnam-operations
-    when: Apr.
-    date: 1965-04
-    thread: vietnam-operations
-    c: After the Honolulu conference, McNamara approves buying 20 Swift patrol boats for the coastal patrol, to be manned by Navy crews.
-    n: '[[w.macv-command-history-1965]], 55. Names: McNamara. Check: the day; the History has it shortly after the conference of Apr. 10–13.'
-    src:
-      c: 891f3bfc
-      rows:
-        - 'w.macv-command-history-1965 55: all'
-    tags: [name:mcnamara-robert-s, a:place:honolulu]
   - id: cal.1965-04-30.vietnam-operations
     when: Apr. 30
     date: '1965-04-30'
@@ -11400,18 +11389,6 @@ entries:
       rows:
         - 'w.macv-command-history-1965 89: all'
     tags: [name:westmoreland-william, a:polity:rvn]
-  - id: cal.1965-04.vietnam-force-levels
-    when: Apr.
-    date: 1965-04
-    place: chu-lai
-    thread: vietnam-force-levels
-    c: 'Chu Lai, ten days before the Marines land. Two Army captains of MACV negotiate on the spot with 1,800 owners for 24 sq km, "each fruit tree, each banana tree, rice paddy, thatched hut and grave": some $620,000, in Assistance-in-Kind piasters.'
-    n: '[[w.macv-command-history-1965]], 124. Check: the day (ten days before May 7). See [[cal.1965-05-05.vietnam]].'
-    src:
-      c: 74c14c13
-      rows:
-        - 'w.macv-command-history-1965 124: all'
-    tags: [a:place:chu-lai]
   - id: cal.1965-04.robert-kennedy-2
     when: Apr., after the visits were put off
     date: 1965-04
@@ -12161,6 +12138,8 @@ entries:
     date: 1965-04
     thread: soviet-union
     also: [press-world]
+    follows:
+      - cal.1965-04.soviet-union-6
     c: '*Komsomolskaya Pravda*, after Nixon leaves: "conceited," the former Vice President took to advertising himself "even if it was scandalous, if only they wrote and talked about him," accosted a policeman with stupid questions and started arguments with strangers, "as in a real clown''s act." The visit is widely reported in the United States, recalling the 1959 debate with Khrushchev.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 111–12; [[w.ambrose-nixon]], vol. 2, 65. Check: Ambrose (vol. 2, 65) gives the story to *Pravda*, not *Komsomolskaya Pravda*. Names: Nixon, Khrushchev. Check: the day.'
     src:
@@ -12352,22 +12331,6 @@ entries:
     c: '*Esquire*, "Robert''s Character", by Patrick Anderson, once information officer of the delinquency committee: Robert Kennedy applying guerrilla warfare''s techniques to intergovernmental relations; at the Dunbar High pool, curt to a city recreation official over a shallow end too deep for small children, then moving among hundreds of black children who run after him, no reporters along: "I saw him, within the space of ten minutes, at his very best and very worst."'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 414–15, 434. To check: Patrick Anderson, ''Robert’s Character'', *Esquire*, Apr. 1965 (cited by [[w.schlesinger-robert-kennedy-and-his]], 414 n.112). Names: Anderson, Robert Kennedy.'
     tags: [name:patrick-anderson, name:kennedy-robert-f]
-  - id: cal.1965-04.intelligence-3
-    when: Apr.
-    date: 1965-04
-    place: washington
-    thread: domestic-intelligence
-    also: [war-opposition, students]
-    c: In a meeting before Apr. 28, Johnson tells Hoover of his "concern over the anti-Vietnam situation" and says, by Hoover's account, that he has "no doubt" that Communists are "behind the disturbances";{1} Hoover agrees, telling him that SDS, planning demonstrations in eighty-five cities, is "largely infiltrated by communists."{2} By that account Johnson cites a McCone letter on Hanoi's and Peking's hopes for American agitation and asks Hoover to brief at least two Senators and two Congressmen; Hoover dates the planned demonstrations May 3–9 and promises a memorandum on SDS.{3}
-    n: '[[w.sen-church-final-report-book-ii]], 251 & nn.152-153; [[w.sen-church-final-report-book-iii]], 484 n.439. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memoranda, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & nn.152-153). Names: Johnson, Hoover. Check: the day of the meeting, in April.'
-    src:
-      c: 72c32cc3
-      rows:
-        - 'w.sen-church-final-report-book-ii 251 & nn.152-153: 1, 2'
-        - 'via w.sen-church-final-report-book-ii 251 n.153: 2'
-        - 'w.sen-church-final-report-book-iii 484 n.439: 3'
-        - 'via w.sen-church-final-report-book-iii 485 n.439: 3'
-    tags: [name:johnson-lyndon-b, name:hoover-j-edgar, a:place:hanoi, a:place:peking]
   - id: cal.1965-04-30.intelligence-2
     when: By Apr. 30
     date: '1965-04-30'
@@ -12482,3 +12445,45 @@ entries:
     c: Pedro Albizu Campos, the Puerto Rican Nationalist leader, dies after serving more than 18 years behind federal bars.
     n: '[[w.churchill-cointelpro-papers]], 66. Churchill and Vander Wall give the cause as radiation-induced cancer. To check: the source of the cancer account (cited by [[w.churchill-cointelpro-papers]], 346 n.22). Names: Albizu. Check: the day, and the cause (Churchill and Vander Wall, 66). Check: the month.'
     tags: [name:pedro-albizu-campos]
+  - id: cal.1965-04.intelligence-3
+    when: Apr., before the 28th
+    date: 1965-04
+    at: before 1965-04-28
+    place: washington
+    thread: domestic-intelligence
+    also: [war-opposition, students]
+    c: In a meeting before Apr. 28, Johnson tells Hoover of his "concern over the anti-Vietnam situation" and says, by Hoover's account, that he has "no doubt" that Communists are "behind the disturbances";{1} Hoover agrees, telling him that SDS, planning demonstrations in eighty-five cities, is "largely infiltrated by communists."{2} By that account Johnson cites a McCone letter on Hanoi's and Peking's hopes for American agitation and asks Hoover to brief at least two Senators and two Congressmen; Hoover dates the planned demonstrations May 3–9 and promises a memorandum on SDS.{3}
+    n: '[[w.sen-church-final-report-book-ii]], 251 & nn.152-153; [[w.sen-church-final-report-book-iii]], 484 n.439. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. Edgar Hoover, memoranda, Apr. 28, 1965 (cited by [[w.sen-church-final-report-book-ii]], 251 & nn.152-153). Names: Johnson, Hoover. Check: the day of the meeting, in April.'
+    src:
+      c: 72c32cc3
+      rows:
+        - 'w.sen-church-final-report-book-ii 251 & nn.152-153: 1, 2'
+        - 'via w.sen-church-final-report-book-ii 251 n.153: 2'
+        - 'w.sen-church-final-report-book-iii 484 n.439: 3'
+        - 'via w.sen-church-final-report-book-iii 485 n.439: 3'
+    tags: [name:johnson-lyndon-b, name:hoover-j-edgar, a:place:hanoi, a:place:peking]
+  - id: cal.1965-04.vietnam-force-levels
+    when: Apr., late
+    date: 1965-04
+    at: before 1965-04-21
+    place: chu-lai
+    thread: vietnam-force-levels
+    c: 'Chu Lai, ten days before the Marines land. Two Army captains of MACV negotiate on the spot with 1,800 owners for 24 sq km, "each fruit tree, each banana tree, rice paddy, thatched hut and grave": some $620,000, in Assistance-in-Kind piasters.'
+    n: '[[w.macv-command-history-1965]], 124. Check: the day (ten days before May 7). See [[cal.1965-05-05.vietnam]].'
+    src:
+      c: 74c14c13
+      rows:
+        - 'w.macv-command-history-1965 124: all'
+    tags: [a:place:chu-lai]
+  - id: cal.1965-04.vietnam-operations
+    when: Apr., after the 13th
+    date: 1965-04
+    at: after 1965-04-13
+    thread: vietnam-operations
+    c: After the Honolulu conference, McNamara approves buying 20 Swift patrol boats for the coastal patrol, to be manned by Navy crews.
+    n: '[[w.macv-command-history-1965]], 55. Names: McNamara. Check: the day; the History has it shortly after the conference of Apr. 10–13.'
+    src:
+      c: 891f3bfc
+      rows:
+        - 'w.macv-command-history-1965 55: all'
+    tags: [name:mcnamara-robert-s, a:place:honolulu]

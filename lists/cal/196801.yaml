@@ -9230,6 +9230,8 @@ entries:
     when: Jan.
     date: 1968-01
     thread: china-zhou
+    follows:
+      - cal.1968-01.china-leadership-11
     c: By Zhou Bingde's account, Zhou Enlai has the PLA's Peking Garrison arrest his brother Zhou Enshou and hold him in "protective detention." Enshou is not freed until May 1975.
     n: '[[w.jian-zhou-enlai]], 590 ("In January 1968"). Made public: 2000 ([[w.zhou-bingde-wo-de-bofu-zhou-enlai]], the work the note names; not seen). To check: [[w.zhou-bingde-wo-de-bofu-zhou-enlai]], 263–81 (cited by [[w.jian-zhou-enlai]], 590 n.94). See [[cal.1968-01.china-leadership-11]]. Names: Zhou Enlai. Check: the day.'
     src:
@@ -9578,8 +9580,9 @@ entries:
         - 'w.dikotter-cultural-revolution 237: all'
     tags: [polity:prc, name:mao-zedong, a:place:wuhan, a:place:hubei]
   - id: cal.1968.china-leadership-120
-    when: '1968'
+    when: 1968, after May 18
     date: '1968'
+    at: after 1968-05-18
     place: peking
     thread: china-class-ranks
     also: [china-ninth-congress]
@@ -10197,13 +10200,6 @@ entries:
       - 1968-02-01T03:00Z
     time_band: evening
     time_zone: America/New_York
-  - id: cal.1968-01.vietnam-tet-2
-    when: Jan.
-    date: 1968-01
-    thread: vietnam-tet
-    c: Buchanan's brother Jim, a dentist, who asked for Vietnam and the 101st Airborne, broke his foot on his first jump and missed December's deployment, arrives and is assigned to a village between Saigon and Cambodia; the attackers of Saigon pass him by.
-    n: '[[w.buchanan-greatest-comeback]], 202–03. Made public: 2014 ([[w.buchanan-greatest-comeback]], 202). Names: Jim Buchanan.'
-    tags: [name:jim-buchanan, ok:fields-place, a:place:saigon, a:polity:kh]
   - id: cal.1968-01.robert-kennedy-3
     when: Jan.
     date: 1968-01
@@ -12757,3 +12753,11 @@ entries:
       - 1968-01-31T22:00Z
       - 1968-02-01T04:00Z
     time_zone: America/New_York
+  - id: cal.1968-01.vietnam-tet-2
+    when: Jan., before the 31st
+    date: 1968-01
+    at: before 1968-01-31
+    thread: vietnam-tet
+    c: Buchanan's brother Jim, a dentist, who asked for Vietnam and the 101st Airborne, broke his foot on his first jump and missed December's deployment, arrives and is assigned to a village between Saigon and Cambodia; the attackers of Saigon pass him by.
+    n: '[[w.buchanan-greatest-comeback]], 202–03. Made public: 2014 ([[w.buchanan-greatest-comeback]], 202). Names: Jim Buchanan.'
+    tags: [name:jim-buchanan, ok:fields-place, a:place:saigon, a:polity:kh]

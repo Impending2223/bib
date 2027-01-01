@@ -7860,22 +7860,12 @@ entries:
         - 'w.westmoreland-soldier-reports 303–04: 1, 2'
         - 'via x.1965-10.edward-kennedy-press-conference-refugee-camp: 2'
     tags: [name:kennedy-edward-m, name:westmoreland-william, a:polity:rvn]
-  - id: cal.1965-10.conservation
-    when: Oct.
-    date: 1965-10
-    thread: conservation
-    c: 'Johnson to Califano: no more talk of closing veterans hospitals, no controversial action anywhere in the government "until we get our beauty bill";{1} a special Cabinet meeting to round up votes. "You know I love that woman and she wants that highway beauty bill."{2}'
-    n: '[[w.califano-triumph-and-tragedy-of]], 84. Check: the days, Oct. 1–7. Names: Johnson, Califano.'
-    src:
-      c: 5287dfe9
-      rows:
-        - 'w.califano-triumph-and-tragedy-of 84: 1, 2'
-        - 'via w.califano-triumph-and-tragedy-of 84 n.11: 1'
-    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr]
   - id: cal.1965-10.states-and-cities
     when: Oct.
     date: 1965-10
     thread: district-of-columbia
+    follows:
+      - cal.1965-09-27.states-and-cities
     c: 'After home rule''s defeat, Johnson to McPherson: "I agreed before I started. But I wanted to pass it"; "You''ve got just one year when they treat you right ... The fourth year''s all politics." By McPherson''s account.'
     n: '[[w.mcpherson-political-education]], 267–68. Check: the day. See [[cal.1965-09-27.states-and-cities]]. Names: Johnson, McPherson.'
     src:
@@ -8222,6 +8212,8 @@ entries:
     date: 1965-10
     thread: congress
     also: [latin-america-dominican-republic]
+    follows:
+      - cal.1965-09-15.latin-america
     c: 'Fulbright to a friend, his wife ill with a heart attack, after the attacks on his Dominican speech: in this country one is not supposed to speak out.'
     n: '[[w.woods-fulbright]], 388. Check: the day; Woods: "at the height of the Dominican controversy," quoting Johnson and Gwertzman (388 n.49). To check: [[w.johnson-fulbright-the-dissenter]], 260. Names: Fulbright.'
     src:
@@ -8649,14 +8641,6 @@ entries:
     c: 'In the midst of the succession debates Lurleen Wallace asks her Montgomery gynecologist, Dr. Joe Perry, for an appointment: her cycle erratic, bleeding abnormal; he reassures her but begins tests.'
     n: '[[w.carter-politics-of-rage-1995]], 277. Made public: Carter, *The Politics of Rage* (1995). To check: summary of medical information from Anita Smith, Jack House and Peggy Sue Kennedy, reviewed by Perry (cited by [[w.carter-politics-of-rage-1995]], 278 n.51). Names: Lurleen Wallace, Perry. Check: the month.'
     tags: [state:al, name:wallace-lurleen-b, name:joe-perry, a:place:montgomery]
-  - id: cal.1965-10.alabama-13
-    when: Oct.
-    date: 1965-10
-    thread: alabama
-    also: [state-legislatures]
-    c: Charles Montgomery, senator from Eutaw, announces early that he cannot back succession, lest Wallace become a "dictator, answerable to no one"; neighbors turn away and demand he resign.
-    n: '[[w.carter-politics-of-rage-1995]], 292. Made public: Carter, *The Politics of Rage* (1995). To check: Frady, *Wallace*, 184–85 (cited by [[w.carter-politics-of-rage-1995]], 292 n.102). Names: Charles Montgomery, Wallace. Check: the day.'
-    tags: [state:al, name:charles-montgomery, name:wallace-george-c]
   - id: cal.1965-10.elections-1965
     when: Oct.
     date: 1965-10
@@ -8792,3 +8776,25 @@ entries:
     c: Wisner, never fully recovered from his breakdown of 1957, takes his own life.
     n: '[[w.jackson-allen-welsh-dulles-vol-1]], 76–77. Names: Wisner. Check: the month.'
     tags: [name:wisner-frank-g]
+  - id: cal.1965-10.alabama-13
+    when: Oct., before the 22nd
+    date: 1965-10
+    at: before 1965-10-22
+    thread: alabama
+    also: [state-legislatures]
+    c: Charles Montgomery, senator from Eutaw, announces early that he cannot back succession, lest Wallace become a "dictator, answerable to no one"; neighbors turn away and demand he resign.
+    n: '[[w.carter-politics-of-rage-1995]], 292. Made public: Carter, *The Politics of Rage* (1995). To check: Frady, *Wallace*, 184–85 (cited by [[w.carter-politics-of-rage-1995]], 292 n.102). Names: Charles Montgomery, Wallace. Check: the day.'
+    tags: [state:al, name:charles-montgomery, name:wallace-george-c]
+  - id: cal.1965-10.conservation
+    when: Oct., early
+    date: 1965-10
+    at: before 1965-10-01
+    thread: conservation
+    c: 'Johnson to Califano: no more talk of closing veterans hospitals, no controversial action anywhere in the government "until we get our beauty bill";{1} a special Cabinet meeting to round up votes. "You know I love that woman and she wants that highway beauty bill."{2}'
+    n: '[[w.califano-triumph-and-tragedy-of]], 84. Check: the days, Oct. 1–7. Names: Johnson, Califano.'
+    src:
+      c: 5287dfe9
+      rows:
+        - 'w.califano-triumph-and-tragedy-of 84: 1, 2'
+        - 'via w.califano-triumph-and-tragedy-of 84 n.11: 1'
+    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr]

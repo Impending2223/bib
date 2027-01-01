@@ -13312,6 +13312,39 @@ entries:
     c: The *New York Times* reports praise for Johnson's work on the civil-rights law and says his campaign for the Democratic nomination "is expected to benefit from the result."
     n: '[[w.dallek-lone-star-rising]], 564. To check: *New York Times*, Apr. 9, 1960 (cited by [[w.dallek-lone-star-rising]], 564 n.51). Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1960-04.soviet-union
+    when: Apr. 9
+    date: '1960-04-09'
+    thread: soviet-union
+    also: [soviet-union-u2]
+    c: A U-2 over the Soviet Union, tracked from early in its flight;{1} the interceptions fail.{2} Its photographs show an ICBM site going in at Plesetsk, some 600 miles north of Moscow.{5} By Bissell's account.{6} The Soviet government did not make the Apr. 9 flight public, meaning, Khrushchev says May 7, to unmask the aggressors.{4}
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: '[[w.bissell-reflections-of-a-cold]], 123–24; [[w.fursenko-khrushchevs-cold-war]], 261 (a U-2 over Kazakhstan and part of the Urals, Apr. 9; no Soviet protest); [[w.ddf-1960]], I, no. 221, 645 n.2. [[w.beschloss-mayday]], 241. Check: the day: Fursenko and Naftali give Apr. 9 (261). Check: the day: Khrushchev told Thompson, Sept. 8, 1960, that the Soviets had followed the plane on April 9 ([FRUS 1958–60, X, pt. 1, doc. 162](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d162)). To check: Moscow telegram 1870, May 8, the full speech of May 7 (cited by [[w.ddf-1960]], I, 645 n.2). Bibliography: [[cal.1960-05-01.soviet-union]]. Check: the day: Bissell gives "the beginning of April 1960." Names: Khrushchev, Dejean.'
+    src:
+      c: 8f4bd454
+      rows:
+        - 'w.bissell-reflections-of-a-cold 123–24: 1, 2, 5, 6'
+        - 'via w.bissell-reflections-of-a-cold 124 n.34a: 2'
+        - 'w.fursenko-khrushchevs-cold-war 261: 1'
+        - 'w.ddf-1960 I, no. 221, 645 n.2: 1, 2, 5, 6, 4'
+        - 'w.beschloss-mayday 241: 5'
+    tags: [a:polity:ussr, a:place:plesetsk, a:place:moscow, name:khrushchev-nikita-s, name:dejean-maurice]
+  - id: cal.1960-04.soviet-union-5
+    when: Apr. 9
+    date: '1960-04-09'
+    thread: soviet-union
+    also: [soviet-union-u2]
+    part_of: cal.1960-04.soviet-union
+    c: By Soviet indications, Dejean reports, the Apr. 9 flight reached north of the Aral Sea, where intercontinental missile bases are generally thought to lie.{5} The Apr. 9 flight, out of Peshawar, passes the nuclear test site near Semipalatinsk, the air-defense range at Sary Shagan and Tyura-Tam; a MiG-19 crashes near Semipalatinsk, T-3s lack leave to use a secret airfield there, Sary Shagan has no missile ready, and two T-3s at Tyura-Tam cannot reach it.{6}
+    n: '[[w.ddf-1960]], I, no. 217, 622; [[w.taubman-khrushchev]], 444. Names: Dejean.'
+    src:
+      c: 96249c06
+      rows:
+        - 'w.ddf-1960 I, no. 217, 622: 5'
+        - 'w.taubman-khrushchev 444: 6'
+    tags: [name:dejean-maurice, ok:fields-place, a:place:peshawar, a:polity:ussr]
   - id: cal.1960-04-10.china-leadership
     when: Apr. 10
     date: '1960-04-10'
@@ -16345,11 +16378,18 @@ entries:
   - id: cal.1960-04-12.alabama-birmingham
     when: Apr. 12
     date: '1960-04-12'
+    place: birmingham
     thread: alabama-birmingham
     also: [press]
-    c: 'The *New York Times* prints Harrison Salisbury''s profile of Birmingham: well-meaning whites call mild criticism "Communist sympathies"; white supremacy rests on "the whip, the razor, the gun, the bomb," the mob and police.'
-    n: '[[w.carter-politics-of-rage-1995]], 114–15. To check: *New York Times*, Apr. 12, 1960 (cited by [[w.carter-politics-of-rage-1995]], 115 n.23). Names: Salisbury.'
-    tags: [name:salisbury-harrison-e, state:al, ok:fields-place, a:place:birmingham]
+    c: 'The *New York Times* prints Harrison Salisbury''s profile of Birmingham: well-meaning whites call mild criticism "Communist sympathies"; white supremacy rests on "the whip, the razor, the gun, the bomb," the mob and police.{1} Connor''s men tape Salisbury''s calls.{2}'
+    n: '[[w.carter-politics-of-rage-1995]], 114–15; [[w.carter-politics-of-rage-1995]], 229. To check: *New York Times*, Apr. 12, 1960 (cited by [[w.carter-politics-of-rage-1995]], 115 n.23); Harrison Salisbury to Carter, July 20, 1991 (cited by [[w.carter-politics-of-rage-1995]], 229 n.12); Salisbury, *A Time of Change*, 50 (cited by [[w.carter-politics-of-rage-1995]], 229 n.12). Names: Salisbury, Connor.'
+    src:
+      c: 19b84827
+      rows:
+        - 'w.carter-politics-of-rage-1995 114–15: 1'
+        - 'w.carter-politics-of-rage-1995 229: 2'
+    tags: [name:salisbury-harrison-e, state:al, ok:fields-place, a:place:birmingham, name:connor-eugene, a:place:alabama]
+    aliases: [cal.1960.press-and-broadcasting-2]
   - id: cal.1960-04-12.elections-1960-2
     when: Apr. 12
     date: '1960-04-12'
@@ -25754,7 +25794,7 @@ entries:
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 3, 4'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.gaulle-memoires-despoir I, ch. 6: 6'
-    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:camp-david, a:place:baku, a:place:berlin, a:place:new-york-city, a:place:san-francisco, a:place:new-orleans, a:polity:fr, a:polity:de]
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:camp-david, a:place:baku, a:place:berlin, a:place:new-york-city, a:place:san-francisco, a:place:new-orleans, a:polity:de, a:polity:fr]
     short: de Gaulle's visit
   - id: cal.1960-04-22.vietnam-hanoi
     when: Apr. 22
@@ -28089,7 +28129,7 @@ entries:
     date: '1960-04-23'
     place: arizona
     thread: elections-1960
-    also: [republican-party, elections-1960]
+    also: [republican-party]
     c: 'Arizona Republicans'' State committee is to choose delegates.{1} Arizona''s Republican State convention votes to back Goldwater for President with its 14 votes; accepting, he urges scrapping a party platform for a one-page statement of principles like Arizona Republicans'' of 1958: freedom with minimal government, free enterprise, lower taxes, States'' rights in natural resources, against centralization.{2}'
     n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 722. [[w.cq-weekly-report]], June 24, 1960, 33 (the endorsement). Check: that it took place as announced. Names: Goldwater.'
     src:
@@ -28235,6 +28275,19 @@ entries:
     c: Bombs fall on several centrals around Bauta.
     n: '[[w.schoultz-that-infernal-little-cuban]], 112. To check: Escalante, *Secret War* (1994), 159–61, the Cuban government''s list of bombings (cited by [[w.schoultz-that-infernal-little-cuban]], 112 n.6).'
     tags: [a:polity:cu]
+  - id: cal.1960-04.economy-gold
+    when: Apr. 23
+    date: '1960-04-23'
+    thread: economy-gold
+    also: [trade]
+    c: The staff of the Senate Interstate and Foreign Commerce Committee, under Magnuson, takes a strong position in a report for a separate Commerce Department Foreign Service.{1} Released April 23 after an eight-month survey, it finds U.S. exports rising "generally" but unpredictably while other industrial countries' surge, and also recommends export credit guarantees and a U.S. office of travel and tourism.{2}
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 435](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d435) ("a staff report of last April"). [[w.cq-weekly-report]], Apr. 29, 1960, 741. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Magnuson. Check: the day and the report''s title; whether April 1960 is meant.'
+    src:
+      c: c19295a1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d435: 1'
+        - 'w.cq-weekly-report Apr. 29, 1960, 741: 2'
+    tags: [name:magnuson-warren-g]
   - id: cal.1960-04-24.laos
     when: Apr. 24–26
     date: '1960-04-24'
@@ -32683,39 +32736,6 @@ entries:
         - 'via w.gellman-campaign-of-the-century 69 n.41i: 1, 2, 3, 4'
     tags: [name:humphrey-hubert-h, state:wv, a:place:west-virginia, name:kennedy-john-f, name:kennedy-robert-f]
     aliases: [cal.1960-05.elections-1960-primaries-3, cal.1960-05.elections-1960-primaries-5]
-  - id: cal.1960-04.soviet-union
-    when: Apr.
-    date: 1960-04
-    thread: soviet-union
-    also: [soviet-union-u2]
-    c: A U-2 over the Soviet Union, tracked from early in its flight;{1} the interceptions fail.{2} Its photographs show an ICBM site going in at Plesetsk, some 600 miles north of Moscow.{5} By Bissell's account.{6} The Soviet government did not make the Apr. 9 flight public, meaning, Khrushchev says May 7, to unmask the aggressors.{4}
-    cut_from:
-      '5': '3'
-      '6': '3'
-    n: '[[w.bissell-reflections-of-a-cold]], 123–24; [[w.fursenko-khrushchevs-cold-war]], 261 (a U-2 over Kazakhstan and part of the Urals, Apr. 9; no Soviet protest); [[w.ddf-1960]], I, no. 221, 645 n.2. [[w.beschloss-mayday]], 241. Check: the day: Fursenko and Naftali give Apr. 9 (261). Check: the day: Khrushchev told Thompson, Sept. 8, 1960, that the Soviets had followed the plane on April 9 ([FRUS 1958–60, X, pt. 1, doc. 162](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d162)). To check: Moscow telegram 1870, May 8, the full speech of May 7 (cited by [[w.ddf-1960]], I, 645 n.2). Bibliography: [[cal.1960-05-01.soviet-union]]. Check: the day: Bissell gives "the beginning of April 1960." Names: Khrushchev, Dejean.'
-    src:
-      c: 8f4bd454
-      rows:
-        - 'w.bissell-reflections-of-a-cold 123–24: 1, 2, 5, 6'
-        - 'via w.bissell-reflections-of-a-cold 124 n.34a: 2'
-        - 'w.fursenko-khrushchevs-cold-war 261: 1'
-        - 'w.ddf-1960 I, no. 221, 645 n.2: 1, 2, 5, 6, 4'
-        - 'w.beschloss-mayday 241: 5'
-    tags: [a:polity:ussr, a:place:plesetsk, a:place:moscow, name:khrushchev-nikita-s, name:dejean-maurice]
-  - id: cal.1960-04.soviet-union-5
-    when: Apr.
-    date: 1960-04
-    thread: soviet-union
-    also: [soviet-union-u2]
-    part_of: cal.1960-04.soviet-union
-    c: By Soviet indications, Dejean reports, the Apr. 9 flight reached north of the Aral Sea, where intercontinental missile bases are generally thought to lie.{5} The Apr. 9 flight, out of Peshawar, passes the nuclear test site near Semipalatinsk, the air-defense range at Sary Shagan and Tyura-Tam; a MiG-19 crashes near Semipalatinsk, T-3s lack leave to use a secret airfield there, Sary Shagan has no missile ready, and two T-3s at Tyura-Tam cannot reach it.{6}
-    n: '[[w.ddf-1960]], I, no. 217, 622; [[w.taubman-khrushchev]], 444. Names: Dejean.'
-    src:
-      c: 96249c06
-      rows:
-        - 'w.ddf-1960 I, no. 217, 622: 5'
-        - 'w.taubman-khrushchev 444: 6'
-    tags: [name:dejean-maurice, ok:fields-place, a:place:peshawar, a:polity:ussr]
   - id: cal.1960-04.elections-1960-8
     when: Apr., early
     date: 1960-04
@@ -36700,19 +36720,6 @@ entries:
     c: Windhoek Municipality reissues the registration certificate of Feb. 29 again, a fee stamp no. 961 for the month of April.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 58 (the reverse of the form). To check: the municipal register. See [[cal.1960-02-29.africa-2]]. Check: the day, read as 8 from a poor copy.'
     tags: [ok:fields-time, ok:fields-place, a:place:windhoek]
-  - id: cal.1960-04.economy-gold
-    when: Apr.
-    date: 1960-04
-    thread: economy-gold
-    also: [trade]
-    c: The staff of the Senate Interstate and Foreign Commerce Committee, under Magnuson, takes a strong position in a report for a separate Commerce Department Foreign Service.{1} Released April 23 after an eight-month survey, it finds U.S. exports rising "generally" but unpredictably while other industrial countries' surge, and also recommends export credit guarantees and a U.S. office of travel and tourism.{2}
-    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 435](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d435) ("a staff report of last April"). [[w.cq-weekly-report]], Apr. 29, 1960, 741. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Magnuson. Check: the day and the report''s title; whether April 1960 is meant.'
-    src:
-      c: c19295a1
-      rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d435: 1'
-        - 'w.cq-weekly-report Apr. 29, 1960, 741: 2'
-    tags: [name:magnuson-warren-g]
   - id: cal.1960-04.cuba-4
     when: Apr.
     date: 1960-04
@@ -36739,15 +36746,6 @@ entries:
     c: Royal Army units concentrated in the north last summer are sent south for mopping-up operations against the Pathet Lao, to make the countryside safe for balloting. Discipline is meted out as a warning; not infrequently a whole village is set afire. Pathet Lao cadres arrange anonymous denunciations of villagers.
     n: '[[w.dommen-conflict-in-laos-1964]], 132 (the dispatch "as the 1960 election campaign approached its climax"; Pathet Lao cadres arrange anonymous denunciations of villagers, 132). Check: the month; the text dates the dispatch only to the campaign''s approach to its climax, before the balloting.'
     tags: [i:polity:la, a:polity:pathet-lao]
-  - id: cal.1960-04.laos-2
-    when: Apr.
-    date: 1960-04
-    thread: laos
-    c: A Foreign Service officer tells an observer at Savannakhet that, before the voting, he saw CIA agents hand bagfuls of money to village headmen.
-    n: '[[w.dommen-conflict-in-laos-1964]], 133 (the officer and the observer are not named; "prior to the voting"). Check: the day; the text gives only the month, before the balloting.'
-    gloss:
-      - 'Dommen (1964): the "inescapable conclusion" is that the United States bought votes ([[w.dommen-conflict-in-laos-1964]], 133).'
-    tags: [ok:fields-place, i:polity:la, a:place:savannakhet]
   - id: cal.1960-04.laos-3
     when: Apr.–June, undated
     date: 1960-04
@@ -37287,15 +37285,6 @@ entries:
     c: Nitze speaks to the National Strategy Seminar at Asilomar, California, suggesting the United States turn over military forces to international organizations such as the United Nations and NATO.
     n: '[[w.cq-weekly-report]], Dec. 6, 1963, 2117. As Thurmond put it in 1963. Names: Nitze.'
     tags: [name:nitze-paul, state:ca, a:place:california, a:polity:us]
-  - id: cal.1960-04.california
-    when: Apr.
-    date: 1960-04
-    place: sacramento
-    thread: california
-    also: [crime-and-hijacking-chessman]
-    c: California. As Chessman's new execution date nears, Brown and Poole quietly approach the state supreme court once more; Brown hopes Thomas White, his latest appointee and an opponent of clemency, will change his vote; White refuses and the governor stays one vote short.
-    n: '[[w.rarick-california-rising]], 174 and n. 72. To check: Cecil Poole oral history #2, "Civil Rights, Law and the Federal Courts," Regional Oral History Office, Berkeley (cited by [[w.rarick-california-rising]], 174 n.72). Names: Brown, Poole, White, Chessman. Check: the day.'
-    tags: [state:ca, name:brown-edmund-g, name:cecil-poole, name:thomas-p-white, name:chessman-caryl, a:place:california]
   - id: cal.1960-04.california-2
     when: Apr.
     date: 1960-04
@@ -37444,21 +37433,6 @@ entries:
     c: Eisenhower authorizes a U-2 flight for Apr. 9. He has allowed none for seven months since Khrushchev's American trip, fearing to derail the summit, the more if Moscow had meanwhile gained the means to shoot planes down; U.S. intelligence presses, with new engines to fly higher and devices against Soviet radar, and the point that Khrushchev did not complain at Camp David or since.
     n: '[[w.taubman-khrushchev]], 443–44. Made public: [[w.taubman-khrushchev]], 443–44 (2003). See [[cal.1960-05-01.soviet-union]]. Names: Eisenhower, Khrushchev.'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, ok:fields-place, a:place:moscow, a:place:camp-david]
-  - id: cal.1960-04.soviet-union-u2-2
-    when: Apr.
-    date: 1960-04
-    thread: soviet-union-u2
-    follows:
-      - cal.1960-04.soviet-union-u2
-    c: 'Eisenhower, hesitating, authorizes one more U-2 flight by Apr. 25, and on bad weather extends the cutoff to May 1. Allen Dulles and Richard Bissell want photographs of Tyura-Tam, of military-industrial sites near Sverdlovsk and of Plesetsk, before the sun''s angle shuts the north for a year: Operation Grandslam, from Pakistan to Bodø, deeper than any U-2 before.{1} Keener than Herter, Allen Dulles or Gates for détente, he sends the plane once more, a halt just before Paris perhaps caution enough.{2}'
-    n: '[[w.taubman-khrushchev]], 445; [[w.beschloss-mayday]], 241–42; [[w.beschloss-mayday]], 242. Made public: [[w.taubman-khrushchev]], 445 (2003). To check: [[w.bissell-reflections-of-a-cold]], 125–26 (both cited by [[w.taubman-khrushchev]], 445 n.8). See [[cal.1960-05-01.soviet-union]]. Names: Eisenhower, Dulles, Bissell, Herter.'
-    src:
-      c: cfe52739
-      rows:
-        - 'w.taubman-khrushchev 445: 1'
-        - 'w.beschloss-mayday 241–42: 1'
-        - 'w.beschloss-mayday 242: 2'
-    tags: [name:eisenhower-dwight-d, name:dulles-allen-w, name:bissell-richard-m-jr, ok:fields-place, ok:fields-at, a:place:sverdlovsk, a:place:plesetsk, a:polity:pk, a:place:bodo, a:place:paris, name:herter-christian-a]
   - id: cal.1960-04.testing-5
     when: Apr.
     date: 1960-04
@@ -37726,11 +37700,76 @@ entries:
     c: Bonsal holds that Cuba's economic ties to the United States limit how far Castro can stray and that breaking them in a fit of pique would throw away the best lever on the revolution.
     n: '[[w.leogrande-back-channel-to-cuba]], 36. Made public: Bonsal, *Cuba, Castro, and the United States* (1971). Check: the date of the view. To check: Bonsal, *Cuba, Castro, and the United States*, 29, 39–42 (cited by [[w.leogrande-back-channel-to-cuba]], 36). Names: Bonsal, Castro.'
     tags: [name:bonsal-philip-w, name:castro-fidel, a:polity:cu, a:polity:us]
-  - id: cal.1960.press-and-broadcasting-2
-    when: Apr.–Sept.
+  - id: cal.1960-04.california
+    when: Apr., late
     date: 1960-04
-    place: birmingham
-    thread: press
-    c: Harrison Salisbury writes on Alabama for the *New York Times* while Connor's men tape his calls; those he calls go before a grand jury, and officials sue him and the *Times*.
-    n: '[[w.carter-politics-of-rage-1995]], 229. To check: Harrison Salisbury to Carter, July 20, 1991; Salisbury, *A Time of Change*, 50 (cited by [[w.carter-politics-of-rage-1995]], 229 n.12). Made public: Carter, *The Politics of Rage* (1995). Names: Salisbury, Connor.'
-    tags: [name:salisbury-harrison-e, name:connor-eugene, a:place:alabama]
+    at: before 1960-04-21
+    place: sacramento
+    thread: california
+    also: [crime-and-hijacking-chessman]
+    c: California. As Chessman's new execution date nears, Brown and Poole quietly approach the state supreme court once more; Brown hopes Thomas White, his latest appointee and an opponent of clemency, will change his vote; White refuses and the governor stays one vote short.
+    n: '[[w.rarick-california-rising]], 174 and n. 72. To check: Cecil Poole oral history #2, "Civil Rights, Law and the Federal Courts," Regional Oral History Office, Berkeley (cited by [[w.rarick-california-rising]], 174 n.72). Names: Brown, Poole, White, Chessman. Check: the day.'
+    tags: [state:ca, name:brown-edmund-g, name:cecil-poole, name:thomas-p-white, name:chessman-caryl, a:place:california]
+  - id: cal.1960-04.laos-2
+    when: Apr., before the 24th
+    date: 1960-04
+    at: before 1960-04-24
+    thread: laos
+    c: A Foreign Service officer tells an observer at Savannakhet that, before the voting, he saw CIA agents hand bagfuls of money to village headmen.
+    n: '[[w.dommen-conflict-in-laos-1964]], 133 (the officer and the observer are not named; "prior to the voting"). Check: the day; the text gives only the month, before the balloting.'
+    gloss:
+      - 'Dommen (1964): the "inescapable conclusion" is that the United States bought votes ([[w.dommen-conflict-in-laos-1964]], 133).'
+    tags: [ok:fields-place, i:polity:la, a:place:savannakhet]
+  - id: cal.1960-04.soviet-union-u2-2
+    when: Apr., after the 9th
+    date: 1960-04
+    at: after 1960-04-09
+    thread: soviet-union-u2
+    follows:
+      - cal.1960-04.soviet-union-u2
+      - cal.1960-04.soviet-union
+    c: 'Eisenhower, hesitating, authorizes one more U-2 flight by Apr. 25, and on bad weather extends the cutoff to May 1. Allen Dulles and Richard Bissell want photographs of Tyura-Tam, of military-industrial sites near Sverdlovsk and of Plesetsk, before the sun''s angle shuts the north for a year: Operation Grandslam, from Pakistan to Bodø, deeper than any U-2 before.{1} Keener than Herter, Allen Dulles or Gates for détente, he sends the plane once more, a halt just before Paris perhaps caution enough.{2}'
+    n: '[[w.taubman-khrushchev]], 445; [[w.beschloss-mayday]], 241–42; [[w.beschloss-mayday]], 242. Made public: [[w.taubman-khrushchev]], 445 (2003). To check: [[w.bissell-reflections-of-a-cold]], 125–26 (both cited by [[w.taubman-khrushchev]], 445 n.8). See [[cal.1960-05-01.soviet-union]]. Names: Eisenhower, Dulles, Bissell, Herter.'
+    src:
+      c: cfe52739
+      rows:
+        - 'w.taubman-khrushchev 445: 1'
+        - 'w.beschloss-mayday 241–42: 1'
+        - 'w.beschloss-mayday 242: 2'
+    tags: [name:eisenhower-dwight-d, name:dulles-allen-w, name:bissell-richard-m-jr, ok:fields-place, ok:fields-at, a:place:sverdlovsk, a:place:plesetsk, a:polity:pk, a:place:bodo, a:place:paris, name:herter-christian-a]
+  - id: cal.1960-05.elections-1960-11
+    when: Apr., by the 27th
+    date: 1960-04
+    at: before 1960-04-28
+    place: west-virginia
+    thread: elections-1960-primaries
+    c: 'West Virginia.{1} Franklin D. Roosevelt Jr., driving through the State, to an interviewer: Humphrey "a good Democrat, but I don''t know where he was in World War II."{2} Headlined.{3} Kennedy and Roosevelt later apologize to Humphrey.{4} Kennedy and Robert Kennedy disavow the charge, leaving Roosevelt alone with it; Humphrey was in fact twice deferred on medical grounds.{5} By O''Brien, material calling Humphrey a draft dodger reaches him anonymously from a Minnesotan and is held back unless Humphrey strikes an extremely low blow, for Roosevelt to use; Roosevelt says Robert Kennedy pressed him, O''Brien that he raised it on his own. Kennedy, to Theodore White, angry: "Something always happens at the end of a good day. I didn''t want that." He praises Roosevelt''s part in the campaign and keeps him on; Roosevelt, by his later account, feels used, by Robert Kennedy''s determination to win at any cost.{6}'
+    n: '[[w.sorensen-kennedy]], 141–42; [[w.thomas-robert-kennedy]], 95 (Roosevelt insinuates that Humphrey dodged the draft; his records mailed anonymously to the Kennedy staff; Roosevelt says Robert Kennedy goaded him); [[w.mann-walls-of-jericho]], 267 (Roosevelt charges that Humphrey avoided service in the war); [[w.solberg-hubert-humphrey]], 209 (Roosevelt at Kennedy''s side: "I don''t know where he was in World War II"; papers from Robert Kennedy charging Humphrey a draft dodger; much later, Roosevelt''s written apology and retraction); [[w.goodwin-remembering-america]], 88 (Roosevelt''s charge that Humphrey sought a deferment, "a ''draft dodger,''" with documents to prove it, at the Kennedy camp''s decision; Kennedy at once disavows it: "Any discussion of the war record of Senator Hubert Humphrey was done without my knowledge and consent, and I strongly disapprove the injection of this issue into the campaign"; not the interview, the headlines or an apology); [[w.obrien-no-final-victories]], 73 (Roosevelt, driving with Forbes and a reporter, angered by Humphrey''s remarks about him, hands the reporter the draft-board papers; the story published; Humphrey''s camp demands retractions; Roosevelt apologizes and offers to leave the campaign; Kennedy, introducing him at a Charleston rally that evening, speaks warmly of him; not the words to the interviewer or Kennedy''s apology); [[w.buchanan-greatest-comeback]], 7 (Roosevelt and Humphrey''s war record); [[w.gellman-campaign-of-the-century]], 70; [[w.farrell-richard-nixon]], 273 (Roosevelt''s charge); [[w.black-richard-m-nixon]], 394 (Franklin D. Roosevelt Jr. on Humphrey''s war record); [[w.schlesinger-robert-kennedy-and-his]], 201. Check: Solberg''s note cites the *Washington Post* of Apr. 27, 1960, for Roosevelt''s words (209): so April. To check: *Washington Post*, Apr. 27, 1960 (cited by [[w.solberg-hubert-humphrey]], 209, its note). See [[cal.1960-04-21.elections-1960]]. Names: Franklin D. Roosevelt Jr., Humphrey, Kennedy, Robert Kennedy, O''Brien, White. Check: the day, before the primary of May 10.'
+    src:
+      c: ea630227
+      rows:
+        - 'w.sorensen-kennedy 141–42: 1, 2, 3, 4'
+        - 'w.thomas-robert-kennedy 95: 2'
+        - 'via w.thomas-robert-kennedy 95 n.fdr-jr: 2'
+        - 'w.mann-walls-of-jericho 267: 1, 2'
+        - 'w.solberg-hubert-humphrey 209: 1, 2'
+        - 'via x.1960-04-27.washington-post-apr-27-1960: 2'
+        - 'w.goodwin-remembering-america 88: 1'
+        - 'w.obrien-no-final-victories 73: 3, 4'
+        - 'w.buchanan-greatest-comeback 7: 2'
+        - 'w.gellman-campaign-of-the-century 70: 5'
+        - 'w.farrell-richard-nixon 273: 1, 2'
+        - 'w.black-richard-m-nixon 394: 2'
+        - 'via w.gellman-campaign-of-the-century 70 n.45b: 2, 5'
+        - 'via w.gellman-campaign-of-the-century 70 n.45c: 2, 5'
+        - 'via w.gellman-campaign-of-the-century 70 n.45f: 2, 5'
+        - 'via x.1975-02-12.schlesinger-diary-fdr-jr: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 201: 6'
+        - 'via w.gellman-campaign-of-the-century 70 n.45h: 2, 5'
+        - 'via x.1975-02-12.schlesinger-diary-fdr-jr: 2'
+    tags: [name:roosevelt-franklin-d-jr, name:humphrey-hubert-h, name:kennedy-john-f, state:wv, a:place:west-virginia, name:kennedy-robert-f, name:obrien-lawrence-f, name:white-theodore-h]
+    variants:
+      - unit: '4'
+        witness: w.solberg-hubert-humphrey
+        reads: Much later, Roosevelt gave Humphrey a written apology and retraction
+        at: '209'
