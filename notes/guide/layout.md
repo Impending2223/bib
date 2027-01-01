@@ -100,6 +100,8 @@ sources/claims-ceiling.yaml  the most entries that may tie some of their sources
                           ./bib claims untied --lower (tools/bib/claims.py, STYLE 12)
 sources/archives.yaml     the archives: the full name, the English, one abbreviation in published use, the forms sources use, where
                           each was found (kept by hand; the pages' citations and their abbreviations come from it: notes/guide/documents.md)
+sources/initials.yaml     the initials spelled out at their first on each calendar page (two rows: SWP, YSA), and their names; kept by
+                          hand, printed by tools/bib/initials.py
 tools/tidy.py             ./bib tidy: every permanent cleanup script over the calendar, run before a pull request
 notes/toolkit-2026-12-30.md  the scripts of Dec. 29-30, 2026: permanent or one-time, what each depends on, its errors, when to run it
 tools/held.py             the series held in memory for a session's questions: an entry as its page draws it, or a script

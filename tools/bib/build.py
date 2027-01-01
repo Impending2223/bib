@@ -473,6 +473,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     footed = lst.kind == "calendar" and not is_thread and isinstance(statement, str)
     pl = lst.kind == "calendar" and not is_thread   # its permalink mark (tools/bib/permalink.py, STYLE 1)
     pl_inlined = False
+    from . import initials
+    ini_c, ini_n = set(), set()         # the initials its line and its citation block have given (initials.py)
     statements = store.as_list(statement)
     for i, c in enumerate(statements):
         lead = rubric if (rubric and i == 0) else ""
@@ -489,6 +491,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
             if footed:                    # the marks, after each run's last claim (footnotes.py, STYLE 1, 2, 6)
                 from . import footnotes
                 body, fns = footnotes.apply(series, e, c, body, _unit_renderer(series, text_html, year, later), anchor)
+        if pl:                                # initials at the page's first line with them: spelled out (initials.py)
+            body = initials.spell(series, e, body, "_first_ini_c", ini_c)
         if pl and i == len(statements) - 1:   # inline: after the text, outside its claims and footnote marks
             body2 = permalink.in_text(body, e["id"], site)
             pl_inlined, body = body2 != body, body2
@@ -555,14 +559,15 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         parts.append(see_also_html(lst, e))
     else:
         if fn_html:
-            parts.append(fn_html)
+            parts.append(initials.spell(series, e, fn_html, "_first_ini_n", ini_n) if pl else fn_html)
         where = ""
         if lst.kind == "calendar":          # "Places:", before "Names:" (tools/bib/placepages.py, STYLE 7)
             from . import placepages
             where = placepages.line(e)
         if n or where:
-            parts.append(f'<span class="n">{placepages.into_note(note_html(n) if n else "", where)}</span>'
-                         if where else f'<span class="n">{note_html(n)}</span>')
+            h = note_html(n) if n else ""
+            h = initials.spell(series, e, h, "_first_ini_n", ini_n) if pl else h
+            parts.append(f'<span class="n">{placepages.into_note(h, where) if where else h}</span>')
     if rubric is not None and lst.kind == "calendar" and e.get("thread"):   # the Names pages too (lives.py, STYLE 9)
         prog = program_html(series, lst, e, year, text_html)
         if prog:

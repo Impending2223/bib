@@ -828,7 +828,7 @@ def page_rows(series, lst):
 
 
 _FIRSTS = ("_page_rows", "_first_cites", "_first_cjk", "_first_zh", "_first_terms", "_first_full",
-           "_first_docs", "_first_archives")
+           "_first_docs", "_first_archives", "_first_ini_c", "_first_ini_n")
 
 
 @contextlib.contextmanager
