@@ -136,6 +136,9 @@ def test_names_resolved_kept_per_line_and_tags():
         def who_named(self, t, tags=(), taken=()):
             calls.append((t, frozenset(tags)))
             return (None, "#" + t) if t in tags else None
+
+        def _tag_names(self):
+            return {}
     lk = L()
     first = lk.names_resolved(["a", "b"], ["a"])
     first.append("changed")

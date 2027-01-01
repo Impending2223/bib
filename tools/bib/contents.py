@@ -193,10 +193,16 @@ KINDS = {
     "forces": lambda k: f"Armed forces {k}",                                    # afday.py via dayblocks.py
     "oilworld": lambda k: f"World oil {k}",                                     # oilworld.py
     "oilprice": lambda k: "Posted prices of crude oil",                         # oilworld.py
+    "table": lambda k: _table(k),                                              # plaintable.py: a source's own table
     "special": None,                                                           # specials.py: one-off races
     "primary": None,                                                           # primaries.py: one primary day
     "see": None,                                         # a pointer to a table set in another entry (governors.py)
 }
+
+
+def _table(k):
+    from . import plaintable
+    return plaintable.title(k)
 
 
 def label(kind, key):

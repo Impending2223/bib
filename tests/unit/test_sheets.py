@@ -84,7 +84,7 @@ def test_the_steps_of_the_congress_tables(series, monkeypatch):
     from bib import boxscores, religion, scores
     names = [n for n, _, _ in check.steps(series)]
     at = names.index("oilworld")
-    assert names[at:at + 6] == ["oilworld", "congress-tag", "religion", "scores", "boxscore", "oil"]
+    assert names[at:at + 7] == ["oilworld", "plaintable", "congress-tag", "religion", "scores", "boxscore", "oil"]
     for name, mod in (("religion", religion), ("scores", scores), ("boxscore", boxscores)):
         monkeypatch.setattr(mod, "problems", lambda s: [("there", "wrong")])
         assert rules_of(series, name) == [(check.ERROR, "there", name, "wrong")]
