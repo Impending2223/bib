@@ -171,9 +171,6 @@ def _citing(rec, cited):
     what = str(rec.get("record") or rec.get("what") or "")
     keep = []
     for seg in witnesses._split_top(witnesses.cite_where(rec.get("where"))):
-        if _PROV.match(seg):                 # "repository not given in the note", "as cited": the registry's own words
-            continue
-        seg = _PROV_TAIL.sub("", seg).strip()
         body = re.sub(r"^(?:printed|published|reprinted)(?:,| in)?\s*", "", seg)
         if body != seg and (cited.printed(rec) or (fold(body).split()[:1] and fold(body).split()[0] in fold(what).split())):
             continue
@@ -920,41 +917,11 @@ _LABEL = re.compile(r"^(?:To check|Check|Names|Made public|See|Also|Reply|The or
 _CITED_BY = re.compile(r"\s*\((?:(?:cited|quoted|given|described|named|printed) (?:by|at|in)|as cited)\b[^()]*(?:\([^()]*\)[^()]*)*\)")
 
 
-# A `where` clause on the record's provenance, which the note's own cited-by gives instead
-_PROV = re.compile(r"^(?:cited by\b|cited in\b|named (?:by|in)\b|as (?:cited|quoted)\b|as [^;]{0,60}\bcites?\b|"
-                   r"quoted (?:by|in)\b|printed in the work cited|repository not given|not given\b|year not given|"
-                   r"no note\b|given with the book|the newspaper or magazine named|(?:the )?newspaper$|published$|"
-                   r"original not seen|not deposited$|listed in\b)", re.I)
-_REG_WORDS = re.compile(r"^(?:published|printed|(?:the )?newspaper|original not seen|not deposited|"
-                        r"repository not given\b.*|year not given|no note|not given)$", re.I)   # the registry's words
-_PROV_PAREN = re.compile(r"\s*\((?:as cited|[^()]*\bcites?\b[^()]*|[^()]*\bnot given\b[^()]*|"
-                         r"[A-Z][\w'’-]+, \d[^()]*)\)")
-
-
-_PROV_TAIL = re.compile(r",\s*(?:as [^,;]{0,60}\bcites?(?: (?:it|them))?|as cited|cited by [^;]*|named in [^;]*)\s*$", re.I)
-
-
-# The record's own words on where it was met ("(described by Sorensen, Kennedy, 238)", ", as Westmoreland quotes it"),
-# which the cited-by gives instead
-_PROV_WHAT = re.compile(r"\s*\((?:described|given|quoted|named|cited|printed|reported) (?:by|in|at)\b[^()]*\)|"
-                        r",\s*as [A-Z][\w'’-]+ (?:quotes|gives|cites|prints|reports) it\b")
-
-
-def _where(w, edge):
-    wh = "; ".join(x for x in witnesses._split_top(witnesses.cite_where(w.get("where"))) if not _REG_WORDS.match(x))
-    if edge:
-        keep = []
-        for seg in witnesses._split_top(wh):
-            if _PROV.match(seg):
-                continue
-            seg = _PROV_PAREN.sub("", _PROV_TAIL.sub("", seg)).strip()
-            if seg:
-                keep.append(seg)
-        wh = "; ".join(keep)
+def _where(w):
     keep = []
-    for seg in witnesses._split_top(wh):            # "printed, Hanoi, 1995" where the record already says so
-        body = re.sub(r"^(?:printed|published)(?:,| in)?\s*", "", seg)
-        if seg in ("published", "printed") or (body != seg and fold(body) and fold(body) in fold(w.get("what"))):
+    for seg in witnesses._split_top(witnesses.cite_where(w.get("where"))):
+        body = re.sub(r"^(?:printed|published)(?:,| in)?\s*", "", seg)      # "printed, Hanoi, 1995" where the record already says so
+        if body != seg and fold(body) and fold(body) in fold(w.get("what")):
             continue
         keep.append(seg)
     wh = "; ".join(keep)
@@ -1269,9 +1236,8 @@ def _unread(series, e):
             added.append((x, text))
         else:
             seen.append(x)
-            wh = _where(w, edge)
+            wh = _where(w)
             if edge:
-                what = _PROV_WHAT.sub("", what).strip()
                 what = re.sub(r"\s*\(([^()]*)\)", lambda m: "" if any(
                     t and len(t.split()) >= 2 and f" {t} " in f" {fold(m.group(1))} " for t in cited.titles.values())
                     else m.group(0), what).strip()
@@ -1323,7 +1289,7 @@ def _titled(series, cited, text):
     """Whether the record is a passage of a work the note cites as read: its main title (two words or more) and a page
     in the record's own words, outside their parentheticals and its cited-by ("McPherson's account, A Political
     Education, 410-11")."""
-    plain = re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)", " ", _PROV_WHAT.sub("", text))
+    plain = re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)", " ", text)
     plain = fold(re.split(r"\b(?:cited|quoted|named|given) (?:by|in)\b", plain)[0])
     for c in dict.fromkeys(cited.read_cards):
         t = fold(str((series.works.fields(c) or {}).get("title") or "").split(":")[0])

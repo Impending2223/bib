@@ -69,7 +69,8 @@ STYLE
 5a. A witness that disputes a unit is no support for it: it goes in the entry's `variants`, never in a `via` row.
 5b. `where` is the repository and file, never who cites the record: a FRUS note that cites it is an edge of the volume.
     Check stops a new row (inbox/witnesses/) that writes "cited by FRUS …, doc. 326 n.4", "cited by w.…" or "not held"
-    there.
+    there. So with "published", "repository not given in the note", "as cited": where the note names no place, `where: not
+    given`, which no citation prints.
 6. check [witnesses]: an error on an id malformed or repeated, a kind, form, edge kind or `made` outside its list, an
    edge to nothing, to itself, or round in a cycle, a by-work file naming no card and no FRUS volume, a `via` to a witness no item of the
    note leads to, a variant's unit not in `c` or its witness unknown; a warning (one line, a count) on the roots that
@@ -91,7 +92,7 @@ KINDS = {"memorandum", "letter", "telegram", "minutes", "notes", "diary", "recor
 EDGES = {"copy", "print", "edition", "transcription", "translation", "quotation", "citation", "recollection", "report"}
 FORMS = {"original", "copy", "print", "translation", "transcription", "account", "study"}
 MADE = {"contemporaneous", "later"}
-OPEN = {"closed archive", "not found", "not held", "none known", "not recorded"}
+OPEN = {"closed archive", "not found", "not held", "not deposited", "none known", "not recorded"}
 DISPOSITIVE = {"statute", "session law", "treaty", "order", "proclamation", "regulation", "decision", "canvass",
                "release", "journal"}
 ID = re.compile(r"^x\.(\d{4}(-\d\d(-\d\d)?)?|undated)\.[a-z0-9][a-z0-9-]*$")
@@ -100,6 +101,15 @@ AT = re.compile(r"^(?P<page>(?:[IVXL]+, )?\S+) n\.(?P<note>\S+)$")
 VOLUME = re.compile(r"^frus\d{4}-\d\dv\d\d(p\d|(-\d\d)?mSupp)?$")     # a by-work file of a FRUS volume, by its id at history.state.gov
 TOLD = re.compile(r"\b(?:cited|quoted) (?:by|in|at) (?:\[\[)?w\.[a-z]|(?:^|; )not (?:held|read)(?=;|$)", re.I)
 BY_FRUS = re.compile(r"\b(?:cited|quoted|described|mentioned|named) (?:by|in) (?:the )?FRUS,? [^();]*?\bdocs?\. ?\d")
+NOT_GIVEN = "not given"      # the one value of `where` that prints nothing: the citing note names no place
+# Words on the row and not on where the record is (STYLE 5b; tools/witnesses/own_words.py takes them out): its form, that no
+# place is named, that it is given as cited.
+OWN_FORM = re.compile(r"(?:published|printed|(?:the )?newspaper(?: or magazine named)?|original not seen|"
+                      r"printed in the work cited|year not given|article)$", re.I)
+OWN_NONE = re.compile(r"(?:no )?(?:repository |file |place )?(?:not|none) (?:given|named|stated)"
+                      r"(?: (?:by|in) (?:the (?:source )?(?:note|volume|text)|FRUS))?$|no repository given$|given as ibid$|no note$", re.I)
+OWN_CITED = re.compile(r"as (?:the )?(?:FRUS |source |author's |volume'?s? )?(?:note |volume )?cite[sd](?: (?:it|them))?"
+                       r"(?: \([^()]*\d n\.\w+\))?$|as cited$", re.I)
 _cache = {}
 
 
@@ -206,14 +216,14 @@ def _split_top(s):
 
 
 def cite_where(where):
-    """`where` as a citation shows it: its clauses on the series' holding struck, the rest kept as written."""
+    """`where` as a citation shows it: its clauses on the series' holding and "not given" struck, the rest kept as written."""
     keep = []
     for seg in _split_top(str(where or "")):
         m = _HELD_SEG.match(seg)
         if m and re.search(r"\bheld\b", m.group(0), re.I):
             seg = seg[m.end():].strip()
         seg = _HELD_TAIL.sub("", seg).strip()
-        if seg:
+        if seg and seg != NOT_GIVEN:
             keep.append(seg)
     return "; ".join(keep)
 
@@ -302,6 +312,12 @@ def problems(series):
         elif where.get(wid, "").startswith("inbox/") and TOLD.search(str(r.get("where") or "")):
             errors.append((at, "`where` says who cites the record, or that it is not held or read: the edge, `open` and "
                                "`read` say it; python3 tools/witnesses/where_words.py --write takes the words out"))
+        elif where.get(wid, "").startswith("inbox/") and any(
+                x != NOT_GIVEN and (OWN_FORM.match(x) or OWN_NONE.match(x) or OWN_CITED.match(x))
+                for x in _split_top(str(r.get("where") or ""))):
+            errors.append((at, f"`where` {r['where']!r}: the repository and file, or for a print the publication; "
+                               "`where: not given` where the note names no place, nothing where `what` names the print; "
+                               "python3 tools/witnesses/own_words.py --write takes the words out"))
         if r.get("kind") not in KINDS:
             errors.append((at, f"kind {r.get('kind')!r} not in KINDS"))
         if r.get("date") is not None and not DATE.match(str(r["date"])):

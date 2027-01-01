@@ -28,6 +28,10 @@ STYLE
  6. Rerunnable: a row with its edge already, and no such words, is passed by.
  7. --eye: the ids of rows a person or session has read against the note and found right where the test fails (a note that
     says "Not found." of the letter its text names): their own number is taken, if the note exists.
+ 7a. The same words in `what` ("Telegram 2623 from Taipei (cited by FRUS 1964–68, XXX, doc. 245 n.2)") are read the same way, and
+    so are "(FRUS 1964–68, XVI, doc. 268 n.3)", a note's number given, and "as FRUS 1964–68, XVI, doc. 221 n.2 cites it"
+    (ASIS). A volume without its years ("FRUS XVII, doc. 75 n.2") takes them from the record's date. What stays of
+    `what` is never empty. "(as FRUS cites it)" goes from `where` with them.
  8. A source note stands on the document's heading, which names the document itself: the heading is no proof. A row whose
     `copies` has the very document loses the words and gets no edge: the document is its print, not a note citing it.
 """
@@ -55,6 +59,21 @@ BEFORE = 320                                     # so much of the text before a 
 DULL = set("from with that this state department telegram memorandum letter message conversation embassy secretary president "
            "meeting report paper note cable airgram January February March April June July August September October "
            "November December undated national security council record central files library johnson kennedy".lower().split())
+
+ASIS = re.compile(r"\bas ((?:the )?FRUS,? [^()]*?docs?\. \d+[^()]*?) cites (?:it|them)\b")
+BARE = re.compile(r"\((?=" + VOL + r",\s*doc\.\s*\d+,? n\.)")
+YEARLESS = re.compile(r"\bFRUS,?\s+(?:vol\. )?(?=[IVXL]+,)")
+SPAN = {1958: "1958–60", 1959: "1958–60", 1960: "1958–60", 1961: "1961–63", 1962: "1961–63", 1963: "1961–63",
+        **{y: "1964–68" for y in range(1964, 1969)}}
+VAGUE = re.compile(r"\s*\(as (?:the )?(?:FRUS|volume)(?: \d{4}[–-]\d\d| note)? cites(?: (?:it|them))?\)|, as the (?:FRUS )?note cites it$|^as the (?:FRUS )?note cites it$")
+
+
+def set_out(s, date=""):
+    """The ways of saying it, made the one CITE reads (STYLE 7a)."""
+    y = SPAN.get(int(date[:4])) if re.match(r"\d{4}", date or "") else None
+    if y:
+        s = YEARLESS.sub(f"FRUS {y}, ", s)
+    return BARE.sub("(cited by ", ASIS.sub(r"cited by \1", s))
 
 
 def words(s):
@@ -155,9 +174,9 @@ def holds(note, nums, ws):
     return any(re.search(rf"(?<![\d]){re.escape(n)}(?![\d])", note) for n in nums), len(ws & words(note))
 
 
-def one(w, docs, eye=False):
-    """([(volume, 'd119 n.3')], `where` without the links) or (None, why)."""
-    wh, was = str(w["where"]), None
+def one(w, docs, eye=False, field="where"):
+    """([(volume, 'd119 n.3')], the field without the links) or (None, why)."""
+    wh, was = set_out(str(w[field]), str(w.get("date") or "")), None
     while wh != was:                              # "doc. 97 n.2 and doc. 106 n.5": two links
         was, wh = wh, MORE.sub(lambda m: f"{m[1]}; cited by FRUS {m[2]}–{m[3]}, {m[7] or m[4]}"
                                + (f", {m[6]}" if m[6] and not m[7] else "") + f", doc. {m[8]}", wh, count=1)
@@ -170,6 +189,10 @@ def one(w, docs, eye=False):
     rest = re.sub(r"\(\s*[;,]\s*", "(", re.sub(r"\s{2,}", " ", rest)).strip(" ;,")
     rest = re.sub(r"\(\s+", "(", re.sub(r"\s+([;,)])", r"\1", rest))
     rest = rest[1:-1] if re.fullmatch(r"\([^()]*\)", rest) else rest
+    if field == "what":
+        if not rest:
+            return None, "nothing but the link"
+        w, rest = dict(w, what=rest), str(w.get("where") or "")
     nums, ws = marks(w, rest)
     out = []
     for m in ms:
@@ -218,7 +241,7 @@ def one(w, docs, eye=False):
             return None, f"two parts answer: {m[0]}"
         kind = "quotation" if "quoted" in m[0].lower()[:12] else "citation"
         out += [(f"frus{v}", f"d{m[6]}" + (f" n.{n}" if n is not None else ""), kind) for v, n in found]
-    return list(dict.fromkeys(out)), rest
+    return list(dict.fromkeys(out)), w["what"] if field == "what" else rest
 
 
 def main():
@@ -231,21 +254,29 @@ def main():
     docs, rows = documents(), witnesses.load()[0]
     done, left = {}, []
     for wid, w in rows.items():
-        if CITE.search(str(w.get("where") or "")):
-            at, rest = one(w, docs, wid in eye)
-            if at is not None:
-                done[wid] = (at, rest)
-            else:
-                left.append((wid, rest))
+        at, new = [], {}
+        for field in ("where", "what"):
+            if CITE.search(set_out(str(w.get(field) or ""), str(w.get("date") or ""))):
+                got, rest = one(w, docs, wid in eye, field)
+                if got is None:
+                    left.append((wid, rest))
+                else:
+                    at += got
+                    new[field] = rest
+        if new and VAGUE.search(new.get("where", str(w.get("where") or ""))):
+            new["where"] = VAGUE.sub("", new.get("where", str(w.get("where"))))
+        if new:
+            done[wid] = (list(dict.fromkeys(at)), new)
     print(f"{len(done)} rows, {sum(len(x[0]) for x in done.values())} edges; {len(left)} left:",
           dict(collections.Counter(y.split(":")[0] for _, y in left)))
     if a.out:
         with open(os.path.join(a.out, "frus-edges.tsv"), "w") as f:
             for x, (at, rest) in done.items():
-                f.write("\t".join([x, rows[x]["what"], rows[x]["where"], "; ".join(f"{v} {p}" for v, p, _ in at), rest]) + "\n")
+                f.write("\t".join([x, rows[x]["what"], str(rows[x].get("where")), "; ".join(f"{v} {p}" for v, p, _ in at),
+                                   str(rest.get("what")), str(rest.get("where"))]) + "\n")
         with open(os.path.join(a.out, "frus-left.tsv"), "w") as f:
             for x, why in left:
-                f.write("\t".join([x, rows[x]["what"], rows[x]["where"], why]) + "\n")
+                f.write("\t".join([x, rows[x]["what"], str(rows[x].get("where")), why]) + "\n")
     if a.write:
         write(done)
 
@@ -267,11 +298,12 @@ def write(done):
         rs, hit = store.load_yaml(path), False
         for r in rs:
             if r.get("id") in done:
-                hit, rest = True, done[r["id"]][1]
-                if rest:
-                    r["where"] = rest
-                else:
-                    del r["where"]
+                hit = True
+                for field, rest in done[r["id"]][1].items():
+                    if rest:
+                        r[field] = rest
+                    else:
+                        r.pop(field, None)
         if hit:
             store.dump_yaml(rs, path, header=head(path))
     print(f"{len(new)} volumes' files written")

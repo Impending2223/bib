@@ -62,3 +62,15 @@ def test_check_takes_a_volume_and_stops_the_words():
     assert W.VOLUME.match("frus1961-63v13") and W.VOLUME.match("frus1961-63v10-12mSupp") and not W.VOLUME.match("frus-vietnam")
     assert W.BY_FRUS.search("Central Files (cited by FRUS 1961–63, XIII, doc. 326 n.4)")
     assert not W.BY_FRUS.search("printed, FRUS 1961–63, XIII, doc. 326")
+
+
+def test_the_words_in_what():
+    w = {"what": "Athens telegram 1337 (cited by FRUS XVI, doc. 5 n.1)", "where": "Central Files", "date": "1961-03-02"}
+    assert F.one(w, DOCS, field="what") == ([("frus1961-63v16", "d5 n.1", "citation")], "Athens telegram 1337")
+
+
+def test_the_other_ways_of_saying_it():
+    assert F.set_out("telegram 2 (FRUS 1964–68, XVI, doc. 268 n.3)") == "telegram 2 (cited by FRUS 1964–68, XVI, doc. 268 n.3)"
+    assert F.set_out("telegram 2 (FRUS 1964–68, XVI, doc. 268)") == "telegram 2 (FRUS 1964–68, XVI, doc. 268)"
+    assert F.set_out("as FRUS 1964–68, XVI, doc. 221 n.2 cites it") == "cited by FRUS 1964–68, XVI, doc. 221 n.2"
+    assert F.set_out("cited by FRUS XVI, doc. 2", "1967-02") == "cited by FRUS 1964–68, XVI, doc. 2"

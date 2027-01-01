@@ -20,7 +20,7 @@ STYLE
     "not read": where `read` is not true.
  4a. "cited by X, II, 653 n.40 (p. 315)": the page is the file's own, and stays ("p. 315").
  5. "printed in FRUS 1961–63, XII, doc. 88", or the print alone: where `copies` has that very document.
- 6. An empty `where` goes. "Repository not given in the note", "published" and the like are for another step.
+ 6. An empty `where` goes. "Repository not given in the note", "published" and the like: own_words.py.
  7. Rerunnable: nothing more to take out, nothing changed.
 """
 import argparse
