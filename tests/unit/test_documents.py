@@ -76,6 +76,8 @@ def test_found():
     assert keys(f"{a}; [doc. 61]({F}d61)") == ["frus1961-63v06/d60", "frus1961-63v06/d61"]      # STYLE 5
     m = D.found(S, f"Kennedy to Khrushchev, Oct. 22, {a}")
     assert m and m[0][2] == "Kennedy to Khrushchev, Oct. 22, "        # the typed head gives way
+    m = D.found(S, f"Memorandum from A to B (Apr. 24, 1967), attached to {a}")
+    assert m and m[0][2] == ""                                        # a paper that hangs on it stays, and the document follows
 
 
 def test_prior(monkeypatch):

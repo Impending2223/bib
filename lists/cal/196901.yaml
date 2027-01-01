@@ -848,7 +848,7 @@ entries:
         - 'w.sen-church-final-report-book-ii 218 & n.48: 1, 2'
         - 'w.sen-church-final-report-book-ii 271–72 n.20: 1, 2'
         - 'w.sen-church-final-report-book-iii 197: 1, 2'
-    tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il, a:place:chicago]
+    tags: [name:hoover-j-edgar, name:marlin-johnson, name:fort-jeff, state:il, a:place:chicago, x:via:x.1969-01-12.memorandum-from-chicago-field-office-to-fbi-he, x:via:x.1969-01-18.memorandum-from-chicago-to-headquarters]
   - id: cal.1969-01-11.transition-and-staff
     when: Jan. 11–12
     date: '1969-01-11'
@@ -1186,8 +1186,17 @@ entries:
     date: '1969-01-15'
     place: paris
     thread: vietnam-paris
-    c: 'Paris. Vance and Hà Văn Lâu agree on procedures, Saigon concurring: the Soviet proposal, a round table, no nameplates or flags, two rectangular tables for secretaries.'
-    n: 'FRUS 1964–68, VII, doc. [282](https://history.state.gov/historicaldocuments/frus1964-68v07/d282). [[w.ambrose-nixon]], vol. 2, 241. To check: [[w.herring-secret-diplomacy-of-the]]; [[w.asselin-bitter-peace]]; [[w.kimball-nixons-vietnam-war]]. See [[cal.1968-12-03.vietnam]]. Names: Vance, Hà Văn Lâu.'
+    c: 'Paris.{2} Vance and Hà Văn Lâu agree on procedures, Saigon concurring: the Soviet proposal, a round table, no nameplates or flags, two rectangular tables for secretaries.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'FRUS 1964–68, VII, doc. [282](https://history.state.gov/historicaldocuments/frus1964-68v07/d282). [[w.ambrose-nixon]], vol. 2, 241. [[w.zaroulis-who-spoke-up]], 203 n. (a circular table for four sides, without flags or nameplates). Check: Zaroulis, 203 n., dates the agreement on the table Jan. 16. To check: [[w.herring-secret-diplomacy-of-the]]; [[w.asselin-bitter-peace]]; [[w.kimball-nixons-vietnam-war]]. See [[cal.1968-12-03.vietnam]]. Names: Vance, Hà Văn Lâu.'
+    src:
+      c: a759bbed
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d282: 2, 3'
+        - 'w.ambrose-nixon vol. 2, 241: 2, 3'
+        - 'w.zaroulis-who-spoke-up 203 n.: 3'
     tags: [name:vance-cyrus, name:ha-van-lau, a:place:paris, a:place:saigon, a:polity:ussr]
     time_range:
       - 1969-01-15T08:00Z
@@ -1301,7 +1310,7 @@ entries:
     place: paris
     thread: vietnam-paris
     c: 'Paris. The order of speaking, on Lâu''s offer: Saigon or the United States first, then reversed and rotated.{1} Johnson: the third crisis of the negotiations solved, after the site and the bombing''s terms.{2}'
-    n: 'Statement by the President on the Peace Talks in Paris, [1968–69 Pub. Papers 1308](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=618) (Jan. 16, 1969); The President''s News Conference at the National Press Club, [1968–69 Pub. Papers 1350](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660) (Jan. 17, 1969). FRUS 1964–68, VII, doc. [284](https://history.state.gov/historicaldocuments/frus1964-68v07/d284). [[w.clifford-counsel-to-the-president-2]], 606 (the table settled Jan. 16; Saigon delays the talks to Jan. 25); [[w.zaroulis-who-spoke-up]], 203 n. (Jan. 16, 1969: a circular table agreed upon for four sides). See [[cal.1969-01-15.vietnam]]. Names: Hà Văn Lâu, Johnson.'
+    n: 'Statement by the President on the Peace Talks in Paris, [1968–69 Pub. Papers 1308](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=618) (Jan. 16, 1969); The President''s News Conference at the National Press Club, [1968–69 Pub. Papers 1350](https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660) (Jan. 17, 1969). FRUS 1964–68, VII, doc. [284](https://history.state.gov/historicaldocuments/frus1964-68v07/d284). [[w.clifford-counsel-to-the-president-2]], 606 (the table settled Jan. 16; Saigon delays the talks to Jan. 25). See [[cal.1969-01-15.vietnam]]. Names: Hà Văn Lâu, Johnson.'
     src:
       c: 55f7507c
       rows:
@@ -1309,7 +1318,6 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=660: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d284: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 606: 1'
-        - 'w.zaroulis-who-spoke-up 203 n.: ?'
     tags: [name:ha-van-lau, name:johnson-lyndon-b, a:place:paris, a:place:saigon, a:polity:us]
     time_range:
       - 1969-01-16T08:00Z
