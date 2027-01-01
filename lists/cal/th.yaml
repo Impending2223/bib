@@ -167,7 +167,7 @@ entries:
     c: 'Antarctica: the Antarctic Treaty, the stations, and the dealings of governments about them.'
   - id: cal.thread.antisubversion
     s: 'U.S.: Antisubversion'
-    c: 'The committees, laws, oaths and prosecutions against subversion: the States'' committees and acts, the Subversive Activities Control Board, the Bureau''s lists. {{1960-06|Mississippi''s Sovereignty Commission and the Citizens'' Council.}} {{1961-05|The Burns committee''s report.}} {{1962-05..1962-10|King on the Bureau''s emergency list; its investigation of King and the SCLC.}} {{1963-05-21..1963-10|Alabama''s Commission to Preserve the Peace; Alabama''s Sovereignty Commission.}} {{1964-01|The Johns Committee''s report.}} {{1965-07-01..1965-11-17|The Johns Committee''s end; the Speaker Ban amended.}} {{1967-10-17..1967-12-21|Robert Kennedy against the Board; the Board kept, registration dropped; California''s disclaimer oath struck.}} {{1968-01-16..1968-10-01|*Schneider v. Smith*; the Ichord subcommittee on the Chicago convention.}}'
+    c: 'The committees, laws, oaths and prosecutions against subversion: the States'' committees and acts, the Subversive Activities Control Board. The agencies'' own watch and acts are in Domestic intelligence. {{1960-06|Mississippi''s Sovereignty Commission and the Citizens'' Council.}} {{1961-05|The Burns committee''s report.}} {{1963-05-21..1963-10|Alabama''s Commission to Preserve the Peace; Alabama''s Sovereignty Commission.}} {{1964-01|The Johns Committee''s report.}} {{1965-07-01..1965-11-17|The Johns Committee''s end; the Speaker Ban amended.}} {{1967-10-17..1967-12-21|Robert Kennedy against the Board; the Board kept, registration dropped; California''s disclaimer oath struck.}} {{1968-01-16..1968-10-01|*Schneider v. Smith*; the Ichord subcommittee on the Chicago convention.}}'
   - id: cal.thread.antitrust
     s: 'U.S.: Antitrust'
     c: 'The antitrust laws and their enforcement: mergers, price-fixing, the Department of Justice and the Federal Trade Commission.'
@@ -177,6 +177,48 @@ entries:
   - id: cal.thread.district-of-columbia
     s: 'U.S.: District of Columbia'
     c: 'The District of Columbia: its government, its bills and budget in Congress, home rule and its vote for President. {{1964-11-03|The District''s first presidential vote.}}'
+  - id: cal.thread.domestic-intelligence
+    s: 'U.S.: Domestic intelligence'
+    c: 'The agencies'' watch on Americans and their acts against them: the Bureau''s investigations and reports on groups and persons, its lists, policy and organization, and the Huston plan. {{1962-05..1962-10|King on the Bureau''s emergency list; its investigation of King and the SCLC.}} {{1967-11|The Bureau on the New Politics conference.}} {{1968-04..1968-12|The Bureau on Robert Kennedy''s campaign.}} {{1970-06..1970-07|The Huston plan.}}'
+  - id: cal.thread.domestic-intelligence-army
+    s: Army
+    c: 'The Army''s agents and files on civilians at home, its civil disturbance collection and radio monitoring.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-break-ins
+    s: Break-ins
+    c: 'The Bureau''s entries without a warrant, for papers or to plant a microphone: how they were approved, recorded and, from 1966, stopped.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-cia
+    s: CIA at home
+    c: 'The CIA''s work on Americans: CHAOS, Resistance and Merrimac, the Office of Security''s and the Domestic Contact Service''s files and sources.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-counterintelligence
+    s: Counterintelligence programs
+    c: 'The Bureau''s programs to disrupt, divide and discredit: the Communist Party, the Socialist Workers, Puerto Rico, the Klan, the Black nationalists, the New Left; and like acts outside a program, the campaign against King above all.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-informants
+    s: Informants
+    c: 'The Bureau''s and the other agencies'' informants: their recruiting, pay, orders and acts, Gary Thomas Rowe''s among them.'
+    parent: domestic-intelligence
+  - id: cal.thread.crime-and-hijacking-maheu
+    s: Las Vegas wiretap
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-mail
+    s: Mail opening
+    c: 'The CIA''s and the FBI''s opening of mail, and mail covers: the New York project, the Bureau''s surveys.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-nsa
+    s: NSA
+    c: 'The National Security Agency''s watch on Americans'' messages: Shamrock, the watch lists, Minaret.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-taxes
+    s: Tax inquiries
+    c: 'The Internal Revenue Service''s inquiries into groups and persons for their politics, the Ideological Organizations Project and the Special Service Staff, and returns given to other agencies.'
+    parent: domestic-intelligence
+  - id: cal.thread.domestic-intelligence-wiretaps
+    s: Wiretaps and bugs
+    c: 'Taps and microphones without a warrant: who asked, who approved, what they gave, and the rules on them.'
+    parent: domestic-intelligence
   - id: cal.thread.franco-german-relations
     s: Franco-German relations
     c: 'The dealings of France and West Germany with each other: the meetings of their leaders, the consultations and the Treaty of 1963.'
@@ -764,6 +806,10 @@ entries:
     c: The 1960 election, from the announcements to the count. {{1960-10-19..1960-10-25|King's arrest.}} {{1960-12-09..1960-12-28|Illinois's recount; the electors; Hawaii's recount.}} {{1961-01-06|The count, Jan. 6.}}
     tags: [ok:statements]
     sort: Elections of 1960
+  - id: cal.thread.elections-1960-black-voters
+    s: Black voters
+    c: 'The appeal to Black voters and their choice: Jackie Robinson, Morrow and Dawson, the Negro press, Lodge''s promise of a Cabinet member and the answers to it, registration, the vote by ward and poll.'
+    parent: elections-1960
   - id: cal.thread.elections-1960-chicago
     s: Chicago
     c: 'The Republican convention: the platform, Eisenhower''s address, Nixon''s nomination, Lodge for second place.'
@@ -778,7 +824,7 @@ entries:
     parent: elections-1960
   - id: cal.thread.elections-1960-nomination
     s: Democratic nomination
-    c: 'The race for the Democratic nomination outside the primaries: Johnson, Symington, the Stevenson draft, Truman, the delegations and their counts, the talk of second place, to Los Angeles.'
+    c: 'The race for the Democratic nomination outside the primaries: Johnson, Symington, the Stevenson draft, Truman, the delegations and their counts, the talk of second place, to Los Angeles. The Republican contest is Nixon''s and Rockefeller''s.'
     parent: elections-1960
   - id: cal.thread.elections-1960-kennedy
     s: Kennedy's campaign
@@ -786,7 +832,7 @@ entries:
     parent: elections-1960
   - id: cal.thread.elections-1960-king
     s: King's arrest
-    c: King's arrest in Atlanta and his sentence, the calls to Coretta King and the judge, his release, the campaign's pamphlet.
+    c: 'King''s arrest in Atlanta and his sentence, the calls to Coretta King and the judge, his release, the campaign''s pamphlet. The vote is in Black voters.'
     parent: elections-1960
   - id: cal.thread.elections-1960-los-angeles
     s: Los Angeles
@@ -1086,10 +1132,7 @@ entries:
     parent: indonesia
   - id: cal.thread.intelligence
     s: 'U.S.: Intelligence'
-    c: 'Intelligence at home: the agencies'' oversight and organization, the CIA''s domestic ties, the Bureau''s reports on politics. {{1967-03..1967-11|Nixon''s briefing refused; the Bureau on the New Politics conference.}} {{1968-04..1968-12|The Bureau on Robert Kennedy''s campaign; the King wiretap papers to the press.}}'
-  - id: cal.thread.crime-and-hijacking-maheu
-    s: Las Vegas wiretap
-    parent: intelligence
+    c: 'The intelligence agencies: how they were run and overseen, the CIA''s director and its money to private groups, estimates, collection and covert action in general, spies and defectors. The watch on Americans is in Domestic intelligence. {{1967-03|Nixon''s briefing refused.}}'
   - id: cal.thread.ireland
     s: Ireland
     c: 'Ireland: its governments and parties, and its relations with the United States.'

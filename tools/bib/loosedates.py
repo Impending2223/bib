@@ -17,10 +17,14 @@ Unambiguous, and set (loose.at_for):
     "1962, second half"                   before 1962-07         before "July"
     "1962, late"                          before 1962-09         before "September"
     "1962, spring" ...                    before 1962-03-20      the day the season opens
+    "1962, before the fall"               before 1962-09-23      the day it opens, above "Fall"
+    "1962, after May", "1962, before May" before 1962-06, before 1962-05
+    "1962, end", "1962, year's end"       before 1962-12
+    "1960, after the conventions"         after 1960-07-28       the events of loose.EVENTS, and no others
 A month or a year alone, or a span of them ("Oct.–Dec.", "1964–65"), needs none. Everything else whose `when` says
 more than its month or year is left for a reader and listed (--list): a season in a month it does not open in ("Apr.,
 spring": the month is the source's, or the season is), "by the 15th", "early in the year" on a month's entry, a
-festival or a lunar date (notes/proposals/loose-dates-days.md), "after the convention", and the rest. An entry that
+festival or a lunar date (notes/proposals/loose-dates-days.md), "after his return", and the rest. An entry that
 has an `at` already is not touched.
 
 The default is a dry run: the counts by pattern. --apply writes the files (only the `at` line is added).

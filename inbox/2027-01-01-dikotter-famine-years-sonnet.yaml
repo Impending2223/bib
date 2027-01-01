@@ -1,0 +1,219 @@
+patch: dikotter-famine-years-sonnet
+by: dikotter-famine-years (Sonnet reader), Jan. 1, 2027, sheet 46546f3b; w.dikotter-maos-great-famine
+ops:
+- edit:
+    id: cal.1961.china-leadership-62
+    base: a5f67c9f
+    set:
+      when: By June 2
+      date: '1961-06-02'
+- edit:
+    id: cal.1961.china-leadership-44
+    base: dd8896ad
+    set:
+      when: By July 1
+      date: '1961-07-01'
+- edit:
+    id: cal.1961.china-leadership-46
+    base: cda1a799
+    set:
+      when: By Sept. 16
+      date: '1961-09-16'
+- edit:
+    id: cal.1961.china-leadership-58
+    base: '12054126'
+    set:
+      when: By Sept. 20
+      date: '1961-09-20'
+- edit:
+    id: cal.1961.china-leadership-48
+    base: 684f3d58
+    set:
+      when: By July 6
+      date: '1961-07-06'
+- edit:
+    id: cal.1962.china-leadership-49
+    base: caed99f0
+    set:
+      when: By Mar. 15
+      date: '1962-03-15'
+- edit:
+    id: cal.1962.china-4
+    base: 33c54d6b
+    set:
+      when: By Sept. 12
+      date: '1962-09-12'
+- edit:
+    id: cal.1962.china-7
+    base: b57b9e40
+    set:
+      when: By Sept. 12
+      date: '1962-09-12'
+- edit:
+    id: cal.1962.china-8
+    base: 83aa5eb3
+    set:
+      when: By Sept. 12
+      date: '1962-09-12'
+- edit:
+    id: cal.1961.china-leadership-43
+    base: ac9f0e1e
+    set:
+      when: By June 25
+      date: '1961-06-25'
+- edit:
+    id: cal.1961.china-leadership-49
+    base: 23cd3a68
+    set:
+      when: By Apr. 16
+      date: '1961-04-16'
+- edit:
+    id: cal.1961.china-leadership-64
+    base: 06d2bdbf
+    set:
+      when: By Apr. 16
+      date: '1961-04-16'
+- edit:
+    id: cal.1960.china-leadership-109
+    base: 2046d1a2
+    set:
+      when: By July 16
+      date: '1960-07-16'
+- edit:
+    id: cal.1961.china-leadership-78
+    base: 1689b46c
+    set:
+      when: 1960, summer
+      date: '1960'
+      at: before 1960-06-20
+- edit:
+    id: cal.1961.china-leadership-42
+    base: f90adf4b
+    set:
+      when: 1961, by the end of the year
+      date: '1961'
+      at: before 1961-12
+- edit:
+    id: cal.1961.china-leadership-41
+    base: 9fb32b87
+    set:
+      when: 1961, first quarter
+      date: '1961'
+      at: before 1961-01
+- edit:
+    id: cal.1964.china-leadership-37
+    base: '96980606'
+    set:
+      when: '1962'
+      date: '1962'
+- edit:
+    id: cal.1964.china-leadership-38
+    base: b2f3ed0b
+    set:
+      when: '1962'
+      date: '1962'
+- edit:
+    id: cal.1962.china-leadership-63
+    base: da76fd46
+    set:
+      when: '1961'
+      date: '1961'
+- edit:
+    id: cal.1962.china-leadership-59
+    base: 3d31aa34
+    set:
+      when: '1961'
+      date: '1961'
+- edit:
+    id: cal.1962.china-10
+    base: 09df63f9
+    set:
+      when: '1960'
+      date: '1960'
+- edit:
+    id: cal.1961.china-leadership-75
+    base: ce6b17c1
+    set:
+      when: '1960'
+      date: '1960'
+- edit:
+    id: cal.1961.china-leadership-76
+    base: e0b3f65b
+    set:
+      when: '1960'
+      date: '1960'
+- follows:
+    id: cal.1961.china
+    add:
+    - cal.1961-04-18.china
+    basis: '[[w.dikotter-maos-great-famine]], 238 ("A month later", after the Wuhu escape)'
+- tag:
+    id: cal.1961.china-leadership-42
+    remove:
+    - ok:fields-at
+- check:
+    id: cal.1961.china-leadership-43
+    text: 'Check: the file of June 25 is a week after the order of June 18; whether the 600,000 had moved by then.'
+- check:
+    id: cal.1961.china-leadership-48
+    text: 'Check: the note''s second file, 60-1-1, bears no date.'
+- edit:
+    id: cal.1962.china-leadership-58
+    base: 0e13b94c
+    kind: correct
+    set:
+      c: Some 172 million rubles are returned to Moscow in 1962 against the debt; the figure for 1961 is missing.
+      n: '[[w.dikotter-maos-great-famine]], 106. Made public: 2010. [[w.dikotter-maos-great-famine]], 106, puts the 160 million in 1960 and the 172 million in 1962. To check: Ministry of Foreign Affairs, Beijing, Mar. 28, 1960, 109-2061-1, p. 3 (cited by [[w.dikotter-maos-great-famine]], 106 n.11a); Ministry of Foreign Affairs, Beijing, 1962, 109-3191-6, p. 5 (cited by [[w.dikotter-maos-great-famine]], 106 n.11b). See [[cal.1960.china-famine-31]]. Check: the day; the note gives two files, of Mar. 28, 1960 and of 1962, and does not divide the passage between them.'
+- add:
+    entry:
+      id: cal.1960.china-famine-31
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      also:
+      - soviet-union
+      c: Some 160 million rubles are sent to Moscow in 1960 to clear part of the debt.
+      n: '[[w.dikotter-maos-great-famine]], 106. Made public: 2010. To check: Ministry of Foreign Affairs, Beijing, Mar. 28, 1960, 109-2061-1, p. 3; Ministry of Foreign Affairs, Beijing, 1962, 109-3191-6, p. 5 (cited by [[w.dikotter-maos-great-famine]], 106 n.11a, n.11b). Check: the day; the note''s two files, of Mar. 28, 1960 and of 1962, are not divided between this sum and that of 1962.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-place
+    distinct:
+    - cal.1960.africa
+    - cal.1960.vietnam-hanoi-5
+    - cal.1960.china-leadership-109
+    - cal.1960.china-leadership-125
+    - cal.1960.soviet-union-6
+    - cal.1960.soviet-union-10
+    - cal.1960.berlin-and-vienna-6
+    - cal.1960.berlin-and-vienna-4
+    - cal.1960.cuba-9
+    - cal.1960.soviet-union-16
+    - cal.1960.soviet-union-culture-2
+    - cal.1960.soviet-union-20
+    - cal.1960.soviet-union-26
+    - cal.1960.china-moscow-1960-2
+    - cal.1960.china-economy-9
+    - cal.1960.china-economy-10
+    - cal.1960.china-moscow-1960-4
+    - cal.1960.soviet-union-36
+    - cal.1960.soviet-union-37
+    - cal.1960.soviet-union-u2-3
+    - cal.1960.soviet-union-u2-10
+    - cal.1960-07.soviet-union-u2-4
+    - cal.1960-07.soviet-union-u2-6
+    - cal.1960-07.soviet-union-u2-7
+    - cal.1960.china-moscow-1960-6
+    - cal.1960.china-moscow-1960-8
+    - cal.1960.vietnam-diplomacy
+    - cal.1960.china-polemic
+    - cal.1960.intelligence-72
+    - cal.1960.intelligence-73
+    - cal.1960.intelligence-74
+    year_only: 'the book gives the year alone (106: ''In 1960''); its note cites a file of Mar. 28, 1960, too early to report the year''s payments, and one of 1962'
+- edit:
+    id: cal.1962.china-9
+    base: 4cb5c830
+    kind: correct
+    set:
+      n: '[[w.dikotter-maos-great-famine]], 206. Made public: [[w.dikotter-maos-great-famine]], 206 (2010, the first edition). To check: Sichuan Provincial Archives, 1962, JC1-3047, pp. 1–2 (cited by [[w.dikotter-maos-great-famine]], 206 n.47). Check: the day.'

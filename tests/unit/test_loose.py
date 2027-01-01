@@ -47,16 +47,15 @@ AT_FOR = [
     (("1964-03", "Mar., by mid-month"), None),
     (("1968-06", "June, last two weeks"), None),
     # event-relative and named days: a reader's
-    (("1960-07", "July, after the convention"), None),
+    (("1960-07", "July, after the convention"), None),          # two in the month: a reader's
+    (("1960-05", "May, after his return"), None),
     (("1965-12", "Dec., Christmas"), None),
     (("1961-11", "Nov., Thanksgiving"), None),
     # a year's parts, by months
     (("1961", "1961, early"), "before 1961-01"),
     (("1961", "1961, first half"), "before 1961-01"),
     (("1962-10", "Oct., first half"), None),
-    # a year's weeks, days and end: a reader's (the lead's audit, Nov. 19)
-    (("1962", "1962, end"), None),
-    (("1967", "1967, end"), None),
+    # a year's weeks and days: a reader's (the lead's audit, Nov. 19)
     (("1962", "1962, last week"), None),
     (("1962", "1962, mid-month"), None),
     (("1962", "1962, the last days"), None),
@@ -75,7 +74,63 @@ AT_FOR = [
     (("1960", "1960, Spring Festival"), None),
     (("1960", "1960, 11th lunar month, 7th day"), None),
     (("1964", "1964–65"), None),
+    # before and after (STYLE 3b; the owner, Jan. 1, 2027, on "1960, before the fall")
+    (("1960", "1960, before the fall"), "before 1960-09-22"),
+    (("1960", "1960, before summer"), "before 1960-06-21"),
+    (("1960", "1960, after the summer"), "before 1960-09-22"),
+    (("1960", "1960, after the winter"), None),
+    (("1960", "1960, before May"), "before 1960-05"),
+    (("1960", "1960, after May"), "before 1960-06"),
+    (("1960", "1960, after Apr."), "before 1960-05"),
+    (("1960", "1960, after December"), None),
+    (("1960", "1960, before July 1"), "before 1960-07"),
+    (("1960", "1960, before Mar. 10"), "before 1960-03-10"),
+    (("1960", "1960, after Aug. 30"), "after 1960-08-30"),
+    (("1961", "1961, after Feb. 30"), None),
+    (("1962", "1962, end"), "before 1962-12"),
+    (("1967", "1967, end"), "before 1967-12"),
+    (("1966", "1966, year's end"), "before 1966-12"),
+    (("1966", "1966, by the end"), None),
+    (("1960", "1960, after the conventions"), "after 1960-07-28"),
+    (("1968", "1968, before the conventions"), "before 1968-08-05"),
+    (("1964", "1964, after the conventions"), "after 1964-08-27"),
+    (("1961", "1961, after the conventions"), None),
+    (("1960", "1960, after the convention"), None),
+    (("1960", "1960, after the Democratic convention"), "after 1960-07-15"),
+    (("1960", "1960, before the Republican convention"), "before 1960-07-25"),
+    (("1964-07", "July, after the convention"), "after 1964-07-16"),
+    (("1968-08", "Aug., after the convention"), None),
+    (("1964-09", "Sept., after the convention"), None),
+    (("1963", "1963, after the assassination"), "after 1963-11-22"),
+    (("1963-12", "Dec., after the assassination"), None),
+    (("1968", "1968, after the assassination"), None),
+    (("1962", "1962, after the Missile Crisis"), "after 1962-10-28"),
+    (("1962", "1962, before the Tenth Plenum"), "before 1962-09-24"),
+    (("1968-11", "Nov., the transition"), "after 1968-11-05"),
+    (("1968-12", "Dec., the transition"), None),
+    (("1960-10", "Oct., before the vote"), None),
+    (("1966", "1966, Mar.–Nov."), "before 1966-03"),
+    (("1963", "1963, from June"), "before 1963-06"),
+    (("1963", "1963–64, winter"), "before 1963-12-22"),
+    (("1963", "1963, the campaign"), None),
 ]
+
+
+def test_before_the_fall_stands_above_fall():
+    a = E("1960", "1960, before the fall", at="before 1960-09-22")
+    b = E("1960", "1960, fall", at="before 1960-09-22")
+    assert loose.order_key(a) < loose.order_key(b)
+
+
+@pytest.mark.parametrize("when,at,want", [
+    ("1964, after October", "after 1964-10-13", True),      # a reader's finer day
+    ("1964, after October", "before 1964-12", False),       # a block, not a day
+    ("1964, after Oct. 20", "after 1964-10-13", False),     # the words name the day
+    ("1964, late", "before 1964-10-13", False),             # not a before or an after
+    ("1964–65, winter", "after 1964-11-03", True),
+])
+def test_finer(when, at, want):
+    assert loose.finer(E("1964", when, at=at)) is want
 
 
 @pytest.mark.parametrize("args,want", AT_FOR)

@@ -1,0 +1,335 @@
+patch: mayday-years-sonnet
+by: mayday-years (Sonnet reader), Jan. 1, 2027, sheet f6c85e0f; w.beschloss-mayday
+ops:
+- add:
+    entry:
+      id: cal.1969-01-30.intelligence
+      when: Jan. 30
+      date: '1969-01-30'
+      place: washington
+      thread: intelligence
+      c: 'Nixon on Allen Dulles''s death: America has lost a most valued public servant and the world a courageous
+        defender of freedom, when his qualities of deliberation, integrity and intelligence are more than ever those
+        free men must rely on. He served in the great tradition of his family; as Director of Central Intelligence
+        Nixon often met him, a man of civility, intelligence and great dedication, whose achievements were known
+        to only a few, but because of him the world is a safer place. Nixon extends sympathy to his family, with
+        Director Helms and Mrs. Nixon.'
+      n: '[1969 Pub. Papers 36](https://www.govinfo.gov/content/pkg/PPP-1969-book1/pdf/PPP-1969-book1.pdf#page=96)
+        (Jan. 30, 1969). Names: Allen Dulles, Helms, Nixon.'
+      tags:
+      - name:dulles-allen-w
+      - name:nixon-richard-m
+      - name:helms-richard
+    distinct:
+    - cal.1969.intelligence-54
+    - cal.1969.intelligence-55
+- edit:
+    id: cal.1960.soviet-union-37
+    base: 6a8f4eb4
+    kind: correct
+    set:
+      c: On his advance visit Hagerty is brought by escorts at Radio Moscow, to their mortification, into the room
+        where Voice of America broadcasts had been jammed before Camp David. He arranges a press plane to precede
+        the President to Moscow.
+      when: 1960, after Apr. 6
+      at: after 1960-04-06
+      place: moscow
+      n: '[[w.beschloss-mayday]], 227–28 (the airport incident of the same visit is told under [[cal.1960-04-06.soviet-union]]).
+        Names: Hagerty.'
+- src:
+    id: cal.1960.soviet-union-37
+    row: via w.beschloss-mayday 227 n.hagerty
+    'on': On his advance visit Hagerty is brought by escorts at Radio Moscow, to their mortification, into the room
+      where Voice of America broadcasts had been jammed before Camp David. He arranges a press plane to precede
+      the President to Moscow.
+- follows:
+    id: cal.1960.soviet-union-37
+    add:
+    - cal.1960-04-06.soviet-union
+    basis: '[[w.beschloss-mayday]], 227–28'
+- add-words:
+    id: cal.1960-04-06.soviet-union
+    words: At the airport a guard accosts him for taking pictures as he comes down the ramp, then begs pardon on
+      learning that Khrushchev gave him the camera; from then on he photographs what he likes.
+    item: '[[w.beschloss-mayday]], 227'
+- src:
+    id: cal.1960-04-06.soviet-union
+    row: via w.beschloss-mayday 227 n.hagerty
+    'on': At the airport a guard accosts him for taking pictures as he comes down the ramp, then begs pardon on
+      learning that Khrushchev gave him the camera; from then on he photographs what he likes.
+- names:
+    id: cal.1960-04-06.soviet-union
+    add:
+    - Khrushchev
+    tags:
+    - name:khrushchev-nikita-s
+- edit:
+    id: cal.1960.elections-1960-nomination-5
+    base: 154768ad
+    set:
+      thread: elections-1960
+- edit:
+    id: cal.1960.elections-1960-nomination-6
+    base: a7275f13
+    set:
+      when: 1960, before the summit
+      at: before 1960-05
+      thread: elections-1960
+- edit:
+    id: cal.1960.white-house-3
+    base: b906d209
+    set:
+      when: Apr. 22–26
+      date: '1960-04-22'
+      place: washington
+      thread: soviet-union
+      also:
+      - france
+      - europe-and-the-alliance
+- add-words:
+    id: cal.1960.white-house-3
+    words: 'He holds much to the summit, he says, his term ending with the year and he not running again. De Gaulle
+      answers that he will leave office in general esteem whatever the conference brings, but, by his account, expects
+      little of it: coexistence is too recent and limited, the German problem not ripe; whatever its outcome he
+      will work for détente and two-sided cooperation with Russia and try to carry them to a European plane, drawing
+      in, outside the blocs, all that borders the Rhine, the Danube and the Vistula.'
+    item: '[[w.gaulle-memoires-despoir]], I, ch. 6 ("Le monde")'
+- add-words:
+    id: cal.1960-04-22.europe-and-the-alliance
+    words: By de Gaulle's memoir, Eisenhower agrees that America should not do everything, that Europe should settle
+      its own questions if it can, that France has the right of initiative and that her recovery matters to Europe,
+      the West and the world, but warns that an America wearied by those who need it might turn isolationist; de
+      Gaulle, that America is indispensable but should not set itself up as the world's judge and policeman, and
+      that he thinks an American withdrawal unlikely.
+    item: '[[w.gaulle-memoires-despoir]], I, ch. 6 ("Le monde")'
+- edit:
+    id: cal.1960.soviet-union-defense-6
+    base: d8edefdf
+    set:
+      when: 1960, after Jan. 14
+      at: after 1960-01-14
+- follows:
+    id: cal.1960.soviet-union-defense-6
+    add:
+    - cal.1960-01-14.soviet-union
+    basis: '[[w.beschloss-mayday]], 223–24'
+- edit:
+    id: cal.1960.soviet-union-40
+    base: 0aaa3b34
+    set:
+      when: 1960, after Jan. 14
+      at: after 1960-01-14
+- edit:
+    id: cal.1960.soviet-union-34
+    base: 75f5e210
+    kind: correct
+    set:
+      when: 1960, after Jan. 14
+      at: after 1960-01-14
+      c: 'Thompson to Herter, by pouch: Khrushchev has committed himself to a course on which retreat grows costly
+        and the changes already made, if successful, tend to bring further ones toward a more normal society; the
+        pace is hard to judge but, Thompson believes, rapid, partly because Khrushchev, at 65, is "a man in a hurry".
+        Sound policy: ease the evolution in every practicable way.'
+      n: '[[w.beschloss-mayday]], 224 (the despatch''s words, with "if successful" and "I believe"). Names: Herter,
+        Khrushchev, Thompson.'
+- edit:
+    id: cal.1960.elections-1960-59
+    base: 3e4bb69d
+    set:
+      when: 1960, early
+      at: before 1960-01
+- add-words:
+    id: cal.1960-01-01.berlin-and-vienna
+    words: Thompson tries and fails, then and on other occasions, to persuade him that a Nixon election would not
+      be a disaster.
+    item: '[[w.beschloss-mayday]], 225'
+- edit:
+    id: cal.1960.soviet-union-35
+    base: 0887d8bc
+    set:
+      when: 1960, after Jan. 1
+      at: after 1960-01-01
+- follows:
+    id: cal.1960.soviet-union-35
+    add:
+    - cal.1960-01.soviet-union-5
+    basis: '[[w.beschloss-mayday]], 226'
+- edit:
+    id: cal.1960.soviet-union-36
+    base: 93c301eb
+    set:
+      when: 1960, winter
+      at: before 1960-01
+- edit:
+    id: cal.1960.intelligence-76
+    base: 3a8ee21e
+    set:
+      when: 1960, before the summit
+      at: before 1960-05
+- edit:
+    id: cal.1960.berlin-and-vienna-7
+    base: d3b1ae10
+    set:
+      when: 1960, spring
+      at: before 1960-03-20
+- edit:
+    id: cal.1960.testing-6
+    base: b395f2cc
+    set:
+      when: 1960, spring
+      at: before 1960-03-20
+- edit:
+    id: cal.1960.soviet-union-39
+    base: fa446388
+    set:
+      when: 1960, before the summit
+      at: before 1960-05
+- edit:
+    id: cal.1960.soviet-union-u2-4
+    base: f3678fd0
+    set:
+      when: 1960, winter
+      at: before 1960-01
+      perhaps:
+      - cal.1960-01.cuba-bay-of-pigs-2
+- edit:
+    id: cal.1961.press-and-broadcasting-15
+    base: df727d5a
+    set:
+      when: 1961, after the Bay of Pigs
+      at: after 1961-04-17
+- check:
+    id: cal.1961.press-and-broadcasting-15
+    text: 'Check: the year; Beschloss says only after the Bay of Pigs.'
+- edit:
+    id: cal.1960.defense-missiles-2
+    base: 7b76c3e1
+    set:
+      when: 1960, early
+      at: before 1960-01
+- add-words:
+    id: cal.1960.defense-missiles-2
+    words: The President tells him, "I'm trying to help you in my press conferences."
+    item: '[[w.beschloss-mayday]], 237'
+- edit:
+    id: cal.1960.soviet-union-u2-2
+    base: 81b7fb9b
+    set:
+      when: 1960, before May
+      at: before 1960-05
+- edit:
+    id: cal.1960.white-house
+    base: b9947b33
+    set:
+      thread: transition-and-staff
+- add-words:
+    id: cal.1960.white-house
+    words: Loy Henderson of the State Department thinks Eisenhower would have preferred "a stronger man as his Secretary".
+    item: '[[w.beschloss-mayday]], 246'
+- src:
+    id: cal.1960.white-house
+    row: via w.beschloss-mayday 246 n.hagerty
+    'on': Loy Henderson of the State Department thinks Eisenhower would have preferred "a stronger man as his Secretary".
+- names:
+    id: cal.1960.white-house
+    add:
+    - Henderson
+    tags:
+    - name:henderson-loy-w
+- edit:
+    id: cal.1960.soviet-union-u2-12
+    base: 1b1889be
+    set:
+      when: 1960, after May 14
+      at: after 1960-05-14
+      also: []
+- edit:
+    id: cal.1960.soviet-union-u2-3
+    base: ffce8b25
+    set:
+      when: 1960, after Aug. 17
+      at: after 1960-08-17
+- edit:
+    id: cal.1962.soviet-union-u2
+    base: 0af226b7
+    set:
+      when: 1962, after Feb. 10
+      at: after 1962-02-10
+- follows:
+    id: cal.1962.soviet-union-u2
+    add:
+    - cal.1962-02-10.soviet-union-u2
+    basis: '[[w.beschloss-mayday]], 349'
+- add-words:
+    id: cal.1962.soviet-union-u2
+    words: Few in the West really believe he is an East German.
+    item: '[[w.beschloss-mayday]], 349'
+- edit:
+    id: cal.1962.soviet-union-u2-2
+    base: 838e2699
+    set:
+      when: 1962, after Feb. 10
+      at: after 1962-02-10
+- edit:
+    id: cal.1962.soviet-union-u2-3
+    base: 24c70e1f
+    set:
+      when: 1962, after Feb. 10
+      at: after 1962-02-10
+- add-words:
+    id: cal.1962.soviet-union-u2-3
+    words: Goldwater holds that the plane was fragile, stressed for no more than three G's, and that the other U-2s
+      lost had failed structurally.
+    item: '[[w.beschloss-mayday]], 361'
+- edit:
+    id: cal.1962.intelligence-30
+    base: b30d4738
+    set:
+      when: 1962, after Feb. 10
+      at: after 1962-02-10
+- edit:
+    id: cal.1965.soviet-union-u2-2
+    base: 3845a3bb
+    set:
+      also: []
+- edit:
+    id: cal.1968.elections-1968-7
+    base: beb252d5
+    set:
+      when: 1968, the campaign
+      at: before 1968-11-05
+- edit:
+    id: cal.1963.space-6
+    base: 665f417c
+    set:
+      when: Dec. 13
+      date: '1963-12-13'
+      n: '[[w.beschloss-mayday]], 393. To check: McDougall, *The Heavens and the Earth*, 134, 185–87, 258–75 (cited
+        by [[w.beschloss-mayday]], 393, n.). Names: none.'
+    settles:
+    - 'Check: the date and number of the resolution.'
+- primary:
+    id: cal.1963.space-6
+    text: '[G.A. Res. 1962 (XVIII)](https://www.unoosa.org/oosa/en/ourwork/spacelaw/principles/legal-principles.html)
+      (Dec. 13, 1963; principle 3, no national appropriation by claim of sovereignty)'
+    'on': date
+- edit:
+    id: cal.1969.intelligence-55
+    base: e5e14ebe
+    kind: expand
+    set:
+      when: Jan. 29
+      date: '1969-01-29'
+      place: washington
+      time: 1969-01-30T04:00Z
+      c: Allen Dulles dies at eleven at night at Georgetown University Hospital, Washington, aged 75; by Howard
+        Hunt's recollection, "a very tragic, sad and unfulfilled figure of a man."
+      n: '[1969 Pub. Papers 36](https://www.govinfo.gov/content/pkg/PPP-1969-book1/pdf/PPP-1969-book1.pdf#page=96)
+        (Jan. 30, 1969) (the death, its hour and place, the age); [[w.beschloss-mayday]], 390 (Hunt''s words). To
+        check: Ambrose, *Ike''s Spies*, 313 (cited by [[w.beschloss-mayday]], 390, n.). Names: Allen Dulles, E.
+        Howard Hunt.'
+- follows:
+    id: cal.1969-01-30.intelligence
+    add:
+    - cal.1969.intelligence-55
+    basis: '[1969 Pub. Papers 36](https://www.govinfo.gov/content/pkg/PPP-1969-book1/pdf/PPP-1969-book1.pdf#page=96)'
