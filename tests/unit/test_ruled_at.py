@@ -38,3 +38,14 @@ def test_answers():
     assert not r.answer(x, "=")
     with pytest.raises(ValueError):
         r.answer(e(), "maybe")
+
+
+def test_a_part_with_a_closer_bound():                 # loose.py, STYLE 3c
+    from tools.bib import loose
+    at = lambda w, d: loose.at_for({"id": "x", "when": w, "date": d})
+    assert at("Jan., early, after the 5th", "1960-01") == "after 1960-01-05"
+    assert at("Nov., late, after Nov. 24", "1963-11") == "after 1963-11-24"
+    assert at("1967, autumn, before Nov. 10", "1967") == "before 1967-11-10"
+    assert at("Jan., early, at home", "1960-01") == "before 1960-01-01"
+    x = {"id": "x", "when": "Dec., late, after the Shanghai meeting", "date": "1965-12", "at": "after 1965-12-15"}
+    assert loose.finer(x) and not r.given(x)
