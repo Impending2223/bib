@@ -1,6 +1,6 @@
 # The sources tied to no sentence, Jan. 1, 2027
 
-`./bib claims untied` counted 5,416 sources in 3,401 calendar entries that stood beside sources tied to a sentence and were tied to none. They were read against their lines: *Peng Zhen nianpu* (298) from its pages, the rest, with the 18 of Peng Zhen's that bore nothing (5,120, and 16 of which the note says nothing), from what each note says of its source (`tools/claims/tie_book.py`; patches `inbox/2027-01-01-peng-zhen-ties.yaml` and `inbox/2027-01-01-untied-sources.yaml`). What a note plainly says otherwise than its line is a variant on the entry.
+`./bib claims untied` counted 5,416 sources in 3,401 calendar entries that stood beside sources tied to a sentence and were tied to none. They were read against their lines: *Peng Zhen nianpu* (298) from its pages, the rest, with 18 of Peng Zhen's left from the first reading (5,120, and 16 of which the note says nothing), from what each note says of its source (`tools/claims/tie_book.py`; patches `inbox/2027-01-01-peng-zhen-ties.yaml` and `inbox/2027-01-01-untied-sources.yaml`). What a note plainly says otherwise than its line is a variant on the entry.
 
 - `bears-nothing.tsv`: 258 sources whose note tells another act than the line's. Each is an act to be told, or a cite to come out. The owner decides.
 - `not-settled.tsv`: 674 sources, by work, whose note does not settle which sentence they bear (`look`), or says nothing of them (`bare`). They stay untied until someone reads the page.
