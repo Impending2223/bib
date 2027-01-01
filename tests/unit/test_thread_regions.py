@@ -1,7 +1,6 @@
 """A nation's thread is filed under its region and shows its own name (the owner, Jan. 1, 2027)."""
 import importlib.util
 import os
-import re
 
 import pytest
 from bib import build, check, store
@@ -65,7 +64,8 @@ def test_the_script_and_the_file_agree(lst):
 def test_the_brackets_are_grey_and_bare_names_have_none(lst):
     assert build.sort_title_html(lst, "congo") == ' <span class="srt">[Africa: Congo]</span>'
     assert build.sort_title_html(lst, "soviet-union") == ""
-    assert re.search(r"\.srt\{color:var\(--muted\)", open(os.path.join(ROOT, "tools", "bib", "calsplit.py")).read())
+    from bib import calsplit
+    assert calsplit.SRT in calsplit.STYLE and ".srt{color:var(--muted)" in calsplit.SRT
 
 
 def test_the_united_states_comes_first(lst):

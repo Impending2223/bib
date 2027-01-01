@@ -572,6 +572,9 @@ def _wrap(series, template, title, main, scripts="", src="threads"):
     pg = pg.replace("<head>", "<head>\n" + build.source_note(series, f"lists/cal/ ({src})"), 1)
     pg = daybook.inject(pg)                  # the day's style, the footnotes', the dateline's
     pg = permalink.inject(pg)                # the permalink mark's style
+    if 'class="srt"' in pg:                  # the title a thread is filed by, in grey (STYLE 12)
+        from . import calsplit
+        pg = pg.replace("</head>", f"<style>{calsplit.SRT}</style>\n</head>", 1)
     pg = vispage.inject(pg)                  # the visibility panel's assets
     if scripts:
         pg = pg.replace("</body>", scripts + "\n</body>", 1)
