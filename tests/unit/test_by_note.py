@@ -45,6 +45,8 @@ def added(series, **e):
     ("II, no. 214, 595 and n.2", [("II, 595", 2)]),
     ("I, 521–22 (stenogram), 1092 n.8", [("I, 1092", 8)]),
     ("12 nn.3–5, 7 and 9", [("12", 3), ("12", 4), ("12", 5), ("12", 7), ("12", 9)]),
+    ("II, no. 186, 489 n.2 and 490 n.1", [("II, 489", 2), ("II, 490", 1)]),      # the next page is no note
+    ("10 nn.3, 5, 11 & n.2", [("10", 3), ("10", 5), ("11", 2)]),
     ("489 (n.1)", [("489", 1)]), ("137–41", [])])
 def test_the_notes_a_pinpoint_names(pin, want):
     assert footnotes.anchors(pin) == want

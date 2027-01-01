@@ -40,6 +40,9 @@ STYLE
     please do.") and the record is the entry's: two telling words of it in the line, three where it bears another day;
     or it is the note's only record, of the entry's own day. Not one made before the event, or that the editors did not
     find, or whose telegram number the entry's "To check:" has; and none where that sentence cites the document already.
+    The notes of the French and German volumes keep the looser test, their only record given (the owner, Dec. 29, 2026:
+    "I am troubled by how frequently the records underlying the AAPD, DDF, and CPSU series don't make it into our
+    citation block"): this one would have kept 1,299 of their records off the pages.
  8. Sources every footnote shares (the owner: "Citation blocks with only one citation should be rendered without the
     footnote"; of four footnotes each repeating the note): where COMMON (3) or more of them stand under every mark,
     REPEAT "block" shows the entry as one block, as STYLE 2 does (shared()); "first" gives them once, in note 1, the
@@ -958,8 +961,9 @@ _DULL = {x[:6] for x in """soviet union central committee presidium foreign mini
          meeting conversation printed reproduced french france german germany american united states moscow paris bonn
          washington london khrushchev kennedy adenauer gaulle johnson""".split()}
 _PIN = re.compile(r"\b(?P<vol>[IVXL]+), |\b(?:nos?|docs?|vols?|pts?|chs?)\. \d+(?:[–-]\d+)?"
-                  r"|\bnn?\.\s?(?P<n>\d+)(?:[a-z](?![a-z]))?(?:[–-](?P<to>\d+))?(?P<more>(?:, \d+(?![\d–-])(?= |,|;|$|\)))*"
-                  r"(?:,? and \d+)?)|(?P<page>\d+)(?:[–-]\d+)?")
+                  r"|\bnn?\.\s?(?P<n>\d+)(?:[a-z](?![a-z]))?(?:[–-](?P<to>\d+))?"
+                  r"(?P<more>(?:, \d+(?![\d–-])(?! (?:& )?nn?\.)(?= |,|;|$|\)))*"       # never the next page: "1 n.2, 3 n.4"
+                  r"(?:,? and \d+(?![\d–-])(?! (?:& )?nn?\.))?)|(?P<page>\d+)(?:[–-]\d+)?")
 _ANCHORS = {}
 
 
@@ -1004,6 +1008,16 @@ def _fits(w, e):
         return True
     words = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
     return len(words(str(w.get("what") or "")) & words(str(e.get("c") or ""))) > 1
+
+
+def _told(w, e, alone):
+    """Whether a record an editor's note names is the entry's (STYLE 7a): two telling words of it in the line, three
+    where it bears another day; or it is the note's only record, of the entry's own day."""
+    its, day = str(w.get("date") or ""), str(e.get("date") or "")
+    same = len(its) == 10 and its == day
+    words = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
+    k = len(words(str(w.get("what") or "")) & words(str(e.get("c") or "")))
+    return k >= (3 if len(its) == 10 and len(day) == 10 and not same else 2) or alone and same
 
 
 def _before(w, e):
@@ -1084,6 +1098,17 @@ def _frus_edges(series):
     return _ANCHORS["frus"]
 
 
+def _typed(n):
+    """The note's own "To check:" sentences."""
+    return " ".join(re.findall(r"To check: .*?(?= See \[\[| Names: | Check: | Made public: |$)", n, re.S))
+
+
+def _wired(what, typed):
+    """Whether the record is a telegram whose number the entry's "To check:" has."""
+    m = re.search(r"\b[Tt]el(?:egram|\.)s?\b[^,;]*?\b(\d{2,})\b", what)
+    return bool(m and re.search(rf"\b{m[1]}\b", typed))
+
+
 def by_frus_note(series, e):
     """[(witness id, FRUS volume, document, number)]: the records of the FRUS notes the entry cites by number, those that
     are the entry's (STYLE 7a)."""
@@ -1092,12 +1117,10 @@ def by_frus_note(series, e):
         return []
     idx, rows = _frus_edges(series), _load(series)[0]
     told, off = set(), {str(t)[6:] for t in e.get("tags") or [] if str(t).startswith("x:via:")}
-    typed = " ".join(re.findall(r"To check: .*?(?= See \[\[| Names: | Check: | Made public: |$)", n, re.S))
+    typed = _typed(n)
     told |= {(m[1][4:14], m[2][1:]) for m in _FRUS_AT.finditer(typed)}
     told |= {(f"{m[1]}-{m[2]}v{witnesses._roman(m[3]):02d}", m[4]) for m in _FRUS_TYPED.finditer(re.sub(r"\]\([^)]*\)", "", typed))}
-    day, out = str(e.get("date") or ""), []
-    tell = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
-    line = tell(str(e.get("c") or ""))
+    out = []
     for it in claims.note_parts(n)[0]:
         for vol, doc, num in frus_cites(it):
             if (vol[4:14], doc[1:]) in told:
@@ -1105,13 +1128,10 @@ def by_frus_note(series, e):
             ids = [x for x in idx.get((vol, doc, num)) or [] if x in rows and x not in off]
             for x in ids:
                 w, what = rows[x], str(rows[x].get("what") or "")
-                its = str(w.get("date") or "")
-                tel = re.search(r"\b[Tt]el(?:egram|\.)s?\b[^,;]*?\b(\d{2,})\b", what)
                 if _before(w, e) or _LOST.search(what + " ; " + str(w.get("where") or "")) or \
-                        tel and re.search(rf"\b{tel[1]}\b", typed):
+                        _wired(what, typed):
                     continue
-                k, apart = len(tell(what) & line), len(its) == 10 and len(day) == 10 and its != day
-                if k >= (3 if apart else 2) or len(ids) == 1 and len(its) == 10 and its == day:
+                if _told(w, e, len(ids) == 1):
                     out.append((x, vol, doc, num))
     return out
 
@@ -1207,9 +1227,6 @@ def _unread(series, e):
         elif _titled(series, cited, what) or _printed_in(series, cited, what + " ; " + wh0):
             left.append((x, "passage"))
         elif part and (part in cited.cards or (rows.get(part) or {}).get("part_of") in cited.cards):
-            left.append((x, "passage"))
-        elif edge and re.search(r"printed in the work cited", str(w.get("where") or ""), re.I) and \
-                edge[0] in cited.read_cards:
             left.append((x, "passage"))
         elif cited.printed(w):
             left.append((x, "printed"))
