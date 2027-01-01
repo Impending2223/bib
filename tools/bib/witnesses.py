@@ -6,6 +6,10 @@ witnesses.md (the terms §2, the record that is the act §2a, the readers' rules
     sources/witnesses/undated.yaml      those with no date
     sources/witnesses/by-work/<card>.yaml   a work's edges: [{at: '251 n.14', of: x.…, kind: citation}], its page and
                                         note pointing to the witness its text rests on (the card is the work's node)
+    sources/witnesses/by-work/frus1961-63v13.yaml   a FRUS volume's edges, which has no card: [{at: 'd326 n.4', of: x.…}],
+                                        the document and the note of it, as printed (the source note is n.0 in the volumes
+                                        of 1961-63, n.1 in those of 1964-68); `d326` alone where the document's own text
+                                        names the record (an editorial note's, as a rule)
 
 A witness:
 
@@ -63,8 +67,10 @@ STYLE
    from the link's address (STATUTE, the Federal Register, the U.S. Reports, govinfo's PPP for a proclamation).
 5. Independence is counted by roots and agents, never by works (memo §2).
 5a. A witness that disputes a unit is no support for it: it goes in the entry's `variants`, never in a `via` row.
+5b. `where` is the repository and file, never who cites the record: a FRUS note that cites it is an edge of the volume.
+    Check stops a new row (inbox/witnesses/) that writes "cited by FRUS …, doc. 326 n.4" there.
 6. check [witnesses]: an error on an id malformed or repeated, a kind, form, edge kind or `made` outside its list, an
-   edge to nothing, to itself, or round in a cycle, a by-work file naming no card, a `via` to a witness no item of the
+   edge to nothing, to itself, or round in a cycle, a by-work file naming no card and no FRUS volume, a `via` to a witness no item of the
    note leads to, a variant's unit not in `c` or its witness unknown; a warning (one line, a count) on the roots that
    do not say why (`open` blank: the conversion left them so, memo §5).
 """
@@ -90,6 +96,8 @@ DISPOSITIVE = {"statute", "session law", "treaty", "order", "proclamation", "reg
 ID = re.compile(r"^x\.(\d{4}(-\d\d(-\d\d)?)?|undated)\.[a-z0-9][a-z0-9-]*$")
 DATE = re.compile(r"^\d{4}(-\d\d(-\d\d)?)?$")
 AT = re.compile(r"^(?P<page>(?:[IVXL]+, )?\S+) n\.(?P<note>\S+)$")
+VOLUME = re.compile(r"^frus\d{4}-\d\dv\d\d(p\d|(-\d\d)?mSupp)?$")     # a by-work file of a FRUS volume, by its id at history.state.gov
+BY_FRUS = re.compile(r"\b(?:cited|quoted|described|mentioned|named) (?:by|in) (?:the )?FRUS,? [^();]*?\bdocs?\. ?\d")
 _cache = {}
 
 
@@ -285,6 +293,10 @@ def problems(series):
             errors.append((at, f"filed in {where.get(wid)}, its year's file is {os.path.relpath(file_for(wid), store.ROOT)}"))
         if not r.get("what"):
             errors.append((at, "no `what`"))
+        if where.get(wid, "").startswith("inbox/") and BY_FRUS.search(str(r.get("where") or "")):
+            errors.append((at, "`where` says which FRUS note cites it: that is an edge, {at: 'd326 n.4', of: "
+                               f"{wid}, kind: citation}}, in by-work/frus<years>v<volume>.yaml; `where` keeps the "
+                               "repository and file"))
         if r.get("kind") not in KINDS:
             errors.append((at, f"kind {r.get('kind')!r} not in KINDS"))
         if r.get("date") is not None and not DATE.match(str(r["date"])):
@@ -334,10 +346,11 @@ def problems(series):
             visit(n, [n])
     for card, es in edges.items():
         w = f"sources/witnesses/by-work/{card[2:]}.yaml"
-        if series.works.get(card) is None:
+        if series.works.get(card) is None and not VOLUME.match(card[2:]):
             errors.append((w, f"names no card: {card}"))
         for i, ed in enumerate(es):
-            if not isinstance(ed, dict) or not AT.match(str(ed.get("at", ""))):
+            if not isinstance(ed, dict) or not (AT.match(str(ed.get("at", ""))) or VOLUME.match(card[2:])
+                                                and re.fullmatch(r"d\d+[a-z]?", str(ed.get("at", "")))):
                 errors.append((f"{w}[{i}]", "at: 'PAGE n.NOTE'"))
             elif ed.get("of") not in rows and not (str(ed.get("of", "")).startswith("w.") and series.works.get(ed["of"])):
                 errors.append((f"{w}[{i}]", f"of {ed.get('of')!r}: no such witness or card"))
