@@ -16,7 +16,7 @@ STYLE
    is no order.
 3. An answer is a line: later id, earlier id, the words that show it, tab-separated. apply refuses: an id not in the
    calendar; a pair already linked, straight or through others; a leader dated after its follower; one whose recorded
-   times contradict it; one that closes a circle. A chain's needless link (A after C, where A is after B and B after C)
+   times contradict it; one that closes a circle; two entries tied by `perhaps:`. A chain's needless link (A after C, where A is after B and B after C)
    is dropped. A subentry follows only its siblings (the calendar's rule): a pair that ties it to its parent is needless,
    one that ties it to an outside entry is refused, and a pair whose leader is a subentry is given the parent. Every pair refused is printed with why. Nothing is written but the patch.
 """
@@ -163,6 +163,8 @@ def apply(ents, name, by, files):
             why = None
             if not DAY.match(da):
                 why = "the follower is loose: not in this trial"
+            elif b in map(str, store.as_list(A.get("perhaps"))) or a in map(str, store.as_list(B.get("perhaps"))):
+                why = "perhaps the same thing: not settled"
             elif b in up(a):
                 why = "already after it"
             elif a in up(b):
