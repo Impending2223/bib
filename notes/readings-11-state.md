@@ -105,6 +105,6 @@ The sentences without a verb were not recounted. The counts are a script's; some
 The job from the queue session on the owner's word ("Yes, with the same care as January."). Steps: `notes/sequence/2027/README.md`. One record a month there (`1960-09.md` ...), one log of what was struck (`struck-1960-09.tsv` ...), the leading events in `leading-1960-09.txt` to `-12.txt`.
 
 - September, October, November: merged.
-- December: nine sheets made, no agent begun.
+- December: nine sheets. The 1st to the 11th merged. Not begun: 12-14, 15-16, 17-20, 21-25, 26-29, 30-31.
 
 The recount's mending above waits until this is done; *Bearing the Cross* and the readings after it stay on hold.
