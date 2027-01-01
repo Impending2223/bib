@@ -58,6 +58,13 @@ STYLE
     thread is congo-brazzaville, or the line marks the one Congo and not the other, or names Youlou, or the entry's own
     tags hold that Congo alone, but never in a thread of the other Congo. Else they are the register's Congo
     (Léopoldville); outside its threads, where the line names Brazzaville with none of these, "Congo" is exempt.
+11. A town of another State than the gazetteer's town of the name ("Cleveland, Miss.", "Cairo, Ill.", "Lima, Ohio"), or
+    a fort, a camp or a new town of it ("Fort Reno", "New Rockford"), is not that town (elsewhere): the line names the
+    State, and the town where it has a row of its own (the queue session, Jan. 1, 2027). Where the entry's place field
+    holds another town of the name (manchester-uk), that is the one the line names; else its thread's State or nation, its
+    `state:` tags or its place's State choose ("Oxford" in a thread of Mississippi's), but for the great cities
+    (namesake, regions, FAMOUS). "Columbia" is a town only
+    with its State or where the entry's own place says so; else it is exempt (NEEDS_STATE).
 """
 import re
 
@@ -112,7 +119,10 @@ CALLED = re.compile(r"^(?:['’]s)? ?(?:\d{4} )?(?:[Aa]greements?|[Aa]ccords?|[P
                     r"Post|Evening|Star|Monument|Daily|News|Times|Herald|Tribune|Street|Avenue|[Ss]ettlement)\b")
 PART_OF_AFTER = {"Independence": ("Day", "Palace", "Hall", "Square", "Avenue", "Party"),
                  "Madison": ("Square", "Avenue"), "Riverside": ("Church", "Drive"), "Mobile": ("Riverine",), "Ruhr": ("Zeitung",)}
-PART_OF_ANY_AFTER = ("County", "Parish", "Hall", "Street", "Road")
+PART_OF_ANY_AFTER = ("County", "Parish", "Hall", "Street", "Road", "House", "Room", "Angus")
+# A town whose bare name is nearly always another thing's (Columbia: the university, the river, the network; STYLE 11)
+NEEDS_STATE = {"Columbia"}
+BARE_WHY = "a town's name that, without its State, is nearly always another thing's"
 
 
 # An exempt name the words beside it settle (STYLE 8).
@@ -413,7 +423,83 @@ def held(e):
     return out
 
 
-def about(e, idx, us=None):
+def elsewhere(name, k, before, after):
+    """(another town of the name?, its State's gazetteer key or None): the words beside a town's name give a State that is
+    not its own ("Cleveland, Miss.", "Lima, Ohio, insurance"), or make it a fort's, a camp's or a new town's ("Fort
+    Reno", "New Rockford") (STYLE 11). A State written in full counts only where it closes the phrase and no list runs
+    there ("Minnesota, New York, Ohio and")."""
+    from . import placepages, places
+    row = places.get(k) or {}
+    if row.get("kind") in ("state", "region") or "," in name:
+        return False, None
+    m = STATE_AFTER.match(after)
+    st = m.group(0)[2:].strip() if m else ""
+    if st and not st.endswith(".") and (not re.match(r"[,.:;)]|$", after[m.end():]) or re.search(r",\s*$", before)):
+        st = ""
+    if st:
+        full = SPELLED.get(st.replace("W.Va.", "W. Va."), st)
+        rows = {r["name"]: c for c, r in placepages.states().items()}
+        code = next((c for n, c in rows.items() if n.split(",")[0] in (full, f"{full} State")), None)
+        two = re.match(rf"^, (?:{STATES})[-–](?:{STATES})", after)           # "Bristol, Va.-Tenn.": a town of both
+        if code and not two and str(row.get("st") or "").upper() != code:
+            return True, str(placepages.states()[code]["key"])
+    return bool(re.search(r"\b(?:Fort|Camp|New) $", before)), None
+
+
+# Cities no thread turns into a lesser town of the name: London, Ohio, is written with its State (STYLE 11)
+FAMOUS = {"amsterdam", "athens", "berlin", "cairo", "geneva", "london", "rome", "stuttgart", "venice"}
+_SAME = {}
+
+
+def namesakes(name):
+    """The gazetteer's towns of a name ("Oxford": oxford, oxford-ms, oxford-oh), no State or region among them."""
+    from . import places
+    rows, _ = places._load()
+    if _SAME.get("of") is not rows:
+        by = {}
+        for r in rows:
+            if r.get("kind") not in ("state", "region"):
+                by.setdefault(re.sub(r",.*", "", str(r.get("name"))), []).append(r)
+        _SAME.update(of=rows, by=by)
+    return _SAME["by"].get(name, [])
+
+
+def regions(e, nation=None):
+    """The States and nations an entry is about by its thread's name, its other threads', its `state:` tags and its place
+    field: {"ms", "uk"} (STYLE 11)."""
+    from . import placepages, places
+    slug = {c.lower(): re.sub(r",.*", "", r["name"]).replace(" State", "").lower().replace(" ", "-") for c, r in placepages.states().items()}
+    out = {nation} if nation else set()
+    for t in [e.get("thread"), *(e.get("also") or [])]:
+        ws = "-" + str(t) + "-"
+        hit = {c for c, n in slug.items() if f"-{n}-" in ws}
+        out |= hit - ({"va"} if "wv" in hit else set()) - ({"ks"} if "ar" in hit else set())
+    out |= {str(g)[6:].lower() for g in e.get("tags") or [] if str(g).startswith("state:")}
+    for k in places.keys(e):
+        r = places.get(k) or {}
+        out |= {str(r.get(f)).lower() for f in ("st", "in") if r.get(f)}
+    return out
+
+
+def namesake(e, name, k, nation=None):
+    """The gazetteer key of the town of this name that the entry means, where it is not `k`: the one its place field holds
+    (an entry at Manchester, England, that writes "Manchester"), else the one town of the name in the States and nations
+    the entry is about, where `k` is in none of them ("Oxford" in a thread of Mississippi's; STYLE 11); or None."""
+    from . import places
+    if "," in name:
+        return None
+    rows, mine = namesakes(name), [places.get(x) for x in places.keys(e)]
+    held = [str(r["key"]) for r in mine if r and re.sub(r",.*", "", str(r.get("name"))) == name]      # New York State too
+    if held:
+        return held[0] if k not in held else None
+    if k in FAMOUS:
+        return None
+    here = regions(e, nation)
+    near = [str(r["key"]) for r in rows if str(r.get("st") or r.get("in")).lower() in here]
+    return near[0] if len(near) == 1 and k not in near else None
+
+
+def about(e, idx, us=None, nation=None):
     """(tags, exempt): the `a:` tags an entry's line gives, in the order met (STYLE 1, 2, 4), and the exempt names it
     holds that its own places do not settle, [(name, tag, reason, the words around it)]."""
     from . import placepages
@@ -423,6 +509,11 @@ def about(e, idx, us=None):
         name = m.group(0)
         ns, k = idx.of[name]
         which = congo(e, text, m) if name == "Congo" else k
+        if ns == NS_PLACE:
+            other, state = elsewhere(name, k, text[:m.start()], text[m.end():])
+            if other and not state:
+                continue
+            which = state or namesake(e, name, k, nation) or which
         tag = ns + (which or k)
         if tag in tags or "x:" + tag[2:] in (e.get("tags") or []):
             continue
@@ -443,6 +534,8 @@ def about(e, idx, us=None):
         if why is None and name in idx.common and (re.search(r'(?:^|[.!?]["\']?\s+|["(]\s*)$', text[:m.start()])
                                                    or text[:m.start()].count('"') % 2):
             why = "a word of the language, at a sentence's head or in a quotation"
+        if why is None and name in NEEDS_STATE and not STATE_AFTER.match(text[m.end():]):
+            why = BARE_WHY
         if why in SETTLES and settled(name, text[:m.start()], text[m.end():], us):
             why = None
         if why:

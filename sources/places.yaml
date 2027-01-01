@@ -2129,10 +2129,7 @@
   in: ph
 - key: cedar-rapids
   name: Cedar Rapids
-  zone: America/Chicago
-  st: ia
-- key: cedar-rapids-ia
-  name: Cedar Rapids
+  aliases: [cedar-rapids-ia]
   zone: America/Chicago
   st: IA
 - key: central-highlands
@@ -3478,6 +3475,11 @@
   name: Durham
   zone: America/New_York
   st: NC
+- key: durham-uk
+  name: Durham
+  zone: Europe/London
+  in: uk
+  authority: recalled
 - key: durres
   name: Durrës
   zone: Europe/Tirane
@@ -4781,13 +4783,9 @@
   in: se
 - key: harriman
   name: Harriman, N.Y.
+  aliases: [harriman-ny]
   zone: America/New_York
   st: NY
-- key: harriman-ny
-  name: Harriman, N.Y.
-  zone: America/New_York
-  in: us
-  authority: recalled
 - key: harrington-lake
   name: Harrington Lake, Que.
   zone: America/Toronto
@@ -5442,6 +5440,7 @@
     - America/Los_Angeles
 - key: idaho-falls
   name: Idaho Falls, Idaho
+  aliases: [Idaho Falls]
   zone: America/Boise
   st: ID
 - key: idlewild
@@ -5528,6 +5527,7 @@
   kind: state
 - key: iowa-city
   name: Iowa City, Iowa
+  aliases: [Iowa City]
   zone: America/Chicago
   st: IA
 - key: irkutsk
@@ -6064,6 +6064,7 @@
     - America/Denver
 - key: kansas-city
   name: Kansas City, Mo.
+  aliases: [Kansas City]
   zone: America/Chicago
   st: MO
 - key: kaohsiung
@@ -10363,6 +10364,7 @@
   authority: recalled
 - key: rio-grande-city
   name: Rio Grande City, Tex.
+  aliases: [Rio Grande City]
   zone: America/Chicago
   st: TX
 - key: ripon
@@ -10724,6 +10726,7 @@
   in: ar
 - key: san-juan-capistrano
   name: San Juan Capistrano, Cal.
+  aliases: [San Juan Capistrano]
   zone: America/Los_Angeles
   st: CA
 - key: san-marcos
@@ -11552,12 +11555,9 @@
   st: MN
 - key: st-petersburg
   name: St. Petersburg
+  aliases: [st-petersburg-fl]
   zone: America/New_York
   st: fl
-- key: st-petersburg-fl
-  name: St. Petersburg
-  zone: America/New_York
-  st: FL
 - key: st-thomas
   name: St. Thomas, V.I.
   zone: America/St_Thomas

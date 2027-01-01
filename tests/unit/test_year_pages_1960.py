@@ -58,3 +58,34 @@ def test_whole_name():
             return {"k": {"s": "Kennedy"}, "h": {"s": "Health", "parent": "k", "whole": "Kennedy: health"},
                     "c": {"s": "Court", "parent": "k"}}
     assert build.thread_name(L(), "h") == "Kennedy: health" and build.thread_name(L(), "c") == "Kennedy: Court"
+
+
+@pytest.mark.parametrize("line,places", [
+    ("Moore's house at Cleveland, Miss., in the Delta.", ["mississippi"]),
+    ("A Lima, Ohio, insurance executive.", ["ohio"]),
+    ("The cemetery at Fort Reno, Okla.", ["oklahoma"]),
+    ("Minnesota, Chicago, Ohio, Pennsylvania.", ["minnesota", "chicago", "ohio", "pennsylvania"]),
+    ("In London, Washington and Paris.", ["london", "washington", "paris"]),
+    ("Chicago, Ill.", ["chicago"]),
+])
+def test_a_town_of_another_state_is_not_the_famous_one(line, places):
+    from tools.bib import about
+    idx = about.Index(people=set(), common=set())
+    got, _ = about.about({"id": "x", "c": line, "thread": "congress"}, idx, True)
+    assert [t[len("a:place:"):] for t in got] == places
+
+
+@pytest.mark.parametrize("line,thread,place,places", [
+    ("Meredith will register at Oxford.", "mississippi-ole-miss", None, ["oxford-ms"]),
+    ("Macmillan speaks at Oxford.", "britain", None, ["oxford"]),
+    ("The Birmingham jail.", "alabama-birmingham", None, ["birmingham"]),
+    ("New York's primary.", "elections-1968-ny", "new-york-state", ["new-york-state"]),
+    ("Talks on the Columbia River.", "canada", "washington", []),
+    ("Ceremonies at Columbia, S.C.", "states-and-cities", None, ["columbia"]),
+])
+def test_the_entry_chooses_among_towns_of_one_name(line, thread, place, places):
+    from tools.bib import about
+    idx = about.Index(people=set(), common=set())
+    e = {"id": "x", "c": line, "thread": thread, **({"place": place} if place else {})}
+    got, _ = about.about(e, idx, None, {"britain": "uk", "canada": "ca"}.get(thread))
+    assert [t[len("a:place:"):] for t in got if t.startswith("a:place:")] == places
