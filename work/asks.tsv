@@ -1,5 +1,5 @@
 key	asked	who	done	test	proof	words
-f8ca6	2026-12-29	fixes	part	grep -rhoE 'S\. Rep\. (No\. )?94-(465|755)' lists/cal | wc -l	899b589ed mended No. 94-755 in one form; 75 cites of No. 94-465 and 21 of No. 94-755 left, with the fixes session	the long citations to Church Committee reports need to follow the prescribed Bluebook form for Congressional reports; the nonconforming Church Committee long ci
+f8ca6	2026-12-29	fixes	Y	grep -rhoE 'S\. Rep\. (No\. )?94-(465|755)' lists/cal | wc -l	every citation is by the report's card (aba7b16aa)	the long citations to Church Committee reports need to follow the prescribed Bluebook form for Congressional reports; the nonconforming Church Committee long ci
 bf04c	2027-01-01		other		a question, answered; the 455 lines followed (bca63)	Why does our register contain some but not all documents cited in FRUS?
 bca63	2027-01-01		Y		453 lines, on main by pull request 330 (7ae13e567)	Yes, please do.
 2ad6c	2027-01-01		other		its rule is d81b7	Claude. We've hit the ceiling many times. It's not the end of the world. We don't need any in reserve for my late fixes. Those can come in on or after the reset
@@ -7,21 +7,21 @@ bca63	2027-01-01		Y		453 lines, on main by pull request 330 (7ae13e567)	Yes, ple
 d81b7	2027-01-01		other		standing for this week: sessions stop at 99 per cent	Cut the reserve to 1%.
 33698	2027-01-01		other		a question, answered: the fifth session holds both	I thought that one of the other reader sessions had fix runs pending. The Nixon session? Or is that the Wicker?
 d7cc2	2027-01-01	queue	part		held lists counted in the fifth, eleventh and thirteenth sessions; placing and follows: put first by the owner; the records behind books wait	I thought we had more fix work we were putting off until Tuesday? That's the higher priority work. Weren't we leaving other items on the table?
-8ba37	2027-01-01	queue	part		this list and its check made; the 96 citations are with the fixes session	(I thought I asked someone to fix those S. Rep. No. 94-465 references? Wasn't that in the fix session's work? (Was the fix session given more than it could hand
-1015f	2027-01-01		N			Did we lose "Kennedy: health"?
-aaab1	2027-01-01		N			Do we know why this is tagged "Democratic nomination"?
-900c9	2027-01-01		N			Do we know why this is still placed in "1960" and not "after the Los Angeles convention"? Why is the latter in the notes?
-91daa	2027-01-01		N			This one is dated to an intercalary day but isn't placed under it:
-7e29e	2027-01-01		N			This is tagged "1960 elections: King's arrest"?
-96d90	2027-01-01		N			I mean, these items aren't "civil rights" so much as they are "black voters". (some of the "1960 elections: Chicago" entries should come in here too.)
-eb97e	2027-01-01		N			"1960 elections: Ohio" should be the primary thread here:
-9fedc	2027-01-01		N			Is there a way we can better organize the threads on the domestic surveillance programs? By modality? By program name? By agency responsible?
-262d5	2027-01-01		N			I'm not even sure "intelligence" is the right top-level thread for the domestic side. "internal security"? (I was tempted to say "surveillance" or "domestic sur
-05b51	2027-01-01		N			Immediate.
-701e6	2027-01-01		N			We're at 89% now. I'm more concerned about the sorting and dating (viz., the placement in the calendar more than the precise day-dating) and the "follows:" flow
-4d982	2027-01-01		N			Well, has anyone tried looking at "after," "before," "during," "by," "between," or "early" or "late"?
-21557	2027-01-01		N			Or doing "logical necessity" tests on loosely-dated items? These might be less susceptible of a word search, but the loosely-dated items might get a better loos
-75966	2027-01-01		N			This is another bad one; hopefully the "1960" patch cleans it up: https://impending2223.github.io/bib/e.html#cal.1960.civil-rights-bill-2
-bd81f	2027-01-01		N			I thought we were dating things to "by" the date of the report? Can we not do that by dating items to the latest precisely-dated contemporaneous underlying docu
-55dae	2027-01-01		N			Can we check for entries or claim sentences whose ultimate sources are the same underlying item, or nearby pages thereof, for a loose matching?
-d5135	2027-01-01		N			"Assassination Plots (Church Committee, 1975), 92" must be one of the Church Committee reports we have under another name, right? Is that page used somewhere el
+8ba37	2027-01-01	fixes	Y	grep -rhoE 'S\. Rep\. (No\. )?94-(465|755)' lists/cal | wc -l	all done by card (aba7b16aa); the list asked for is work/asks.tsv	(I thought I asked someone to fix those S. Rep. No. 94-465 references? Wasn't that in the fix session's work? (Was the fix session given more than it could hand
+1015f	2027-01-01	fixes	Y		424abd2ac: also: john-kennedy-health on cal.1960.elections-1960-kennedy-18	Did we lose "Kennedy: health"?
+aaab1	2027-01-01	fixes	Y		424abd2ac: the Republican contest's entries under the Nixon and Republican threads; the entry is elections-1960-nixon	Do we know why this is tagged "Democratic nomination"?
+900c9	2027-01-01	fixes	Y		424abd2ac: 1960, after the convention, at after 1960-07-15	Do we know why this is still placed in "1960" and not "after the Los Angeles convention"? Why is the latter in the notes?
+91daa	2027-01-01	fixes	Y		424abd2ac: 1960, before the fall, at before 1960-09-22	This one is dated to an intercalary day but isn't placed under it:
+7e29e	2027-01-01	fixes	Y		e60dc70d1: now elections-1960-black-voters	This is tagged "1960 elections: King's arrest"?
+96d90	2027-01-01	fixes	Y		e60dc70d1: thread elections-1960-black-voters, 68 entries; King's arrest keeps 30	I mean, these items aren't "civil rights" so much as they are "black voters". (some of the "1960 elections: Chicago" entries should come in here too.)
+eb97e	2027-01-01	fixes	Y		e60dc70d1: elections-1960-ohio first on Ohio's entries, 28	"1960 elections: Ohio" should be the primary thread here:
+9fedc	2027-01-01	fixes	Y		ed460fa08: U.S.: Domestic intelligence and its subthreads, 2,092 entries	Is there a way we can better organize the threads on the domestic surveillance programs? By modality? By program name? By agency responsible?
+262d5	2027-01-01	fixes	Y		ed460fa08: the top thread is Domestic intelligence	I'm not even sure "intelligence" is the right top-level thread for the domestic side. "internal security"? (I was tempted to say "surveillance" or "domestic sur
+05b51	2027-01-01	fixes	Y		ed460fa08, the same day	Immediate.
+701e6	2027-01-01	fixes	part		da681f873: 2,236 year-dated entries of 1960-72 read for place; 1,747 still have only the year, 83 of them need their page; the 1,809 month-dated entries and the follows: pass on day-dated ones are left	We're at 89% now. I'm more concerned about the sorting and dating (viz., the placement in the calendar more than the precise day-dating) and the "follows:" flow
+4d982	2027-01-01	fixes	part		aba7b16aa, da681f873: early, middle, late and the bounding words placed on year-dated entries; 1,809 month-dated entries with such words left	Well, has anyone tried looking at "after," "before," "during," "by," "between," or "early" or "late"?
+21557	2027-01-01	fixes	part		da681f873: asked of every year-dated entry of 1960-72; the month-dated ones left	Or doing "logical necessity" tests on loosely-dated items? These might be less susceptible of a word search, but the loosely-dated items might get a better loos
+75966	2027-01-01	fixes	Y		da681f873: cal.1960.civil-rights-bill-2 is 1960, after May 6, and its sentence of September stands on cal.1960-09-01.civil-rights-bill	This is another bad one; hopefully the "1960" patch cleans it up: https://impending2223.github.io/bib/e.html#cal.1960.civil-rights-bill-2
+bd81f	2027-01-01	fixes	part		da681f873: done for the year-dated entries of 1960-72 (by the report's date, where contemporaneous); the month-dated ones left	I thought we were dating things to "by" the date of the report? Can we not do that by dating items to the latest precisely-dated contemporaneous underlying docu
+55dae	2027-01-01	fixes	part		da681f873: each year-dated entry was shown its dated neighbours on the same page or record; 75 doubles and splits found are being settled; the month-dated ones left	Can we check for entries or claim sentences whose ultimate sources are the same underlying item, or nearby pages thereof, for a loose matching?
+d5135	2027-01-01	fixes	Y		da681f873: the Church Committee's interim report, by its card; page 92 and the pages beside it are on cal.1960-06.intelligence-2, into which cal.1960.cuba-13 was folded	"Assassination Plots (Church Committee, 1975), 92" must be one of the Church Committee reports we have under another name, right? Is that page used somewhere el
