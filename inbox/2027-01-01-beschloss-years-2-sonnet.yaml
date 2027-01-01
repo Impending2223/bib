@@ -1,0 +1,601 @@
+patch: beschloss-years-2-sonnet
+by: beschloss-years-2 (Sonnet reader), Jan. 1, 2027, sheet beb41412; w.beschloss-crisis-years
+ops:
+- to-check:
+    id: cal.1962.transition-and-staff-cabinet-4
+    add: Joseph Alsop to Kennedy, undated, John F. Kennedy Library (cited by [[w.beschloss-crisis-years]],
+      403)
+- check:
+    id: cal.1962.defense-3
+    text: 'Check: [[w.hilsman-to-move-a-nation]], 43 (1967), quotes the words as written "much later"
+      than McNamara''s coming to the Pentagon, with no date; the year 1962 may be too early.'
+- cite:
+    id: cal.1962.defense-3
+    item: '[[w.hilsman-to-move-a-nation]], 43'
+- edit:
+    id: cal.1961.europe-and-the-alliance-jupiters
+    base: 840260a8
+    set:
+      when: 1961, after June 4
+      at: after 1961-06-04
+      n: '[[w.beschloss-crisis-years]], 440. Made public: [[w.beschloss-crisis-years]] (1991). Names:
+        Kennedy, Norstad. Check: the day. The page sets Norstad''s warning with the June advice after
+        Vienna that withdrawal might seem weakness.'
+- follows:
+    id: cal.1961.europe-and-the-alliance-jupiters
+    add:
+    - cal.1961-06-22.europe-and-the-alliance-jupiters
+    basis: the page's order ([[w.beschloss-crisis-years]], 439)
+- add-words:
+    id: cal.1962-09.latin-america-2
+    after: 'Told in private by a Justice Department official that the Monroe Doctrine gives the United
+      States special hemispheric rights, Kennedy snaps: "The Monroe Doctrine—what the hell is that?"'
+    words: Privately he holds that the doctrine lacks meaning in international law, but will not be the
+      first President to say publicly that it has little value.
+    item: '[[w.beschloss-crisis-years]], 447'
+- combine:
+    keep: cal.1962-09.latin-america-2
+    drop: cal.1962.latin-america
+- add-words:
+    id: cal.1962-10.missile-crisis-7
+    after: 'Robert Kennedy to the President: had he not acted, "you would have been impeached".'
+    words: 'The President, later, to Robert: had he not acted, "I would have been impeached."'
+    item: '[[w.beschloss-crisis-years]], 448'
+- combine:
+    keep: cal.1962-10.missile-crisis-7
+    drop: cal.1962.missile-crisis-6
+- edit:
+    id: cal.1962.soviet-union-defense-2
+    base: f5c1a7d4
+    set:
+      when: By June 10
+      date: '1962-06-10'
+      n: '[[w.beschloss-crisis-years]], 461 n.. Made public: [[w.beschloss-crisis-years]] (1991). To check:
+        Volkogonov, remarks of 1989 (cited by [[w.beschloss-crisis-years]], 461 n.). Dated before the
+        Presidium hears Malinovsky''s memorandum on June 10 with its forty-two Il-28s; the page gives
+        no day.'
+      perhaps:
+      - cal.1962-06-10.missile-crisis
+- edit:
+    id: cal.1965.vietnam-5
+    base: a1cba0e7
+    set:
+      when: By July 14
+      date: '1965-07-14'
+      n: '[[w.beschloss-crisis-years]], 463 n.. Made public: [[w.beschloss-crisis-years]] (1991). Names:
+        Stevenson, Johnson. Check: Beschloss names no source. Dated by Stevenson''s death, July 14 ([[cal.1965-07-14.transition-and-staff]]).'
+- edit:
+    id: cal.1963.white-house-5
+    base: c6925bb7
+    set:
+      when: By Apr. 30
+      date: '1963-04-30'
+      n: '[[w.beschloss-crisis-years]], 472. Dated before the Grand Duchess''s visit of Apr. 30 ([[cal.1963-04-30.european-community]]).
+        Check: the day. To check: C. David Heymann, *A Woman Named Jackie*, 377–78 (cited by [[w.beschloss-crisis-years]],
+        472). Names: Jacqueline Kennedy, Rathbone, Charlotte, Kennedy.'
+    settles:
+    - 'Check: the month; the visit, Apr. 30, 1963, is the calendar''s.'
+- edit:
+    id: cal.1962.berlin-and-vienna-4
+    base: 11a18fc4
+    set:
+      when: Nov. 27
+      date: '1962-11-27'
+      c: 'At dinner with the Bradlees the President reflects on Cuba: the inevitability of it so discouraging,
+        the stakes too high for it. The question that haunts him is why Khrushchev did not liquidate Berlin
+        as he said at Vienna he would: "He said it over and over and over again. And why didn''t he do
+        it?" Bradlee recalls Llewellyn Thompson''s reservations then; Kennedy: Thompson predicted Khrushchev
+        would back down.'
+      n: '[[w.beschloss-crisis-years]], 489. Bradlee dates the dinner Nov. 27. Made public: [[w.bradlee-conversations-with-kennedy]]
+        (1975). To check: [[w.bradlee-conversations-with-kennedy]], 124–25 (cited by [[w.beschloss-crisis-years]],
+        489); [[w.sulzberger-last-of-the-giants]], 926–27 (cited by [[w.beschloss-crisis-years]], 489).
+        Names: Kennedy, Khrushchev, Bradlee.'
+    kind: correct
+    settles:
+    - 'Check: how many weeks later.'
+- cite:
+    id: cal.1962.berlin-and-vienna-4
+    item: '[[w.bradlee-conversations-with-kennedy]], 124–25'
+- names:
+    id: cal.1962.berlin-and-vienna-4
+    add:
+    - Thompson
+    tags:
+    - name:thompson-llewellyn-e
+- edit:
+    id: cal.1961.white-house-12
+    base: 034e90b9
+    set:
+      when: 1961, early
+      at: before 1961-01
+      n: '[[w.beschloss-crisis-years]], 512. To check: Evelyn Lincoln, *Kennedy and Johnson* (1968) (cited
+        by [[w.beschloss-crisis-years]], 512). Names: Kennedy, Johnson, Lincoln. Check: the days. The
+        page has the announcement beginning the relationship and the habit the new Vice President''s.'
+- edit:
+    id: cal.1962.white-house-5
+    base: 8cbca266
+    set:
+      n: '[[w.beschloss-crisis-years]], 513. To check: Charles Bartlett, oral history, JFK Library (cited
+        by [[w.beschloss-crisis-years]], 513). Names: Kennedy, Bartlett, Johnson. Check: the year; the
+        page gives the remark no date, the sentence on "his second year in office" following it.'
+    settles:
+    - 'Check: the year, the book placing it with "his second year in office."'
+- edit:
+    id: cal.1964.soviet-union-7
+    base: 581d59a9
+    set:
+      when: Oct., late
+      date: 1964-10
+      at: after 1964-10-25
+      n: '[[w.beschloss-crisis-years]], 515. To check: Charles Bartlett, interview and oral history (cited
+        by [[w.beschloss-crisis-years]], 515). Names: Zinchuk, Bartlett, Scali, Feklisov. Check: the day;
+        the place. Dated after Scali''s article in *Family Weekly* ([[cal.1964-10-25.press]]). Made public:
+        [[w.beschloss-crisis-years]] (1991).'
+- follows:
+    id: cal.1964.soviet-union-7
+    add:
+    - cal.1964-10-25.press
+    basis: 'the page ([[w.beschloss-crisis-years]], 515: after the article)'
+- edit:
+    id: cal.1968.robert-kennedy-campaign-3
+    base: 4f2f1667
+    set:
+      when: 1968, spring
+      at: before 1968-03-20
+      n: '[[w.beschloss-crisis-years]], 528 n.*. Names: Robert Kennedy, McNamara, Bundy. Dated by the
+        campaign, Mar. 16 to June 5.'
+- edit:
+    id: cal.1962.soviet-union-19
+    base: 508d2aa2
+    set:
+      when: Jan., early
+      date: 1963-01
+      at: before 1963-01-01
+      c: Over lunch at the Soviet Embassy Dobrynin tells Norman Cousins that the prospects for better
+        relations with the United States are genuinely brighter than at any time since early 1960, just
+        before the U-2.
+      n: '[[w.beschloss-crisis-years]], 575. Made public: [[w.cousins-improbable-triumvirate]] (1972).
+        To check: [[w.cousins-improbable-triumvirate]], 68–73 (cited by [[w.beschloss-crisis-years]],
+        575). Names: Dobrynin. Cousins dates the lunch early in January 1963. See [[cal.1963.soviet-union-leadership-3]].
+        Check: the day; [[w.beschloss-crisis-years]], 575, has "springtime of 1960".'
+    kind: correct
+    settles:
+    - 'Check: the day, to whom, and where.'
+- cite:
+    id: cal.1962.soviet-union-19
+    item: '[[w.cousins-improbable-triumvirate]], 69'
+- add-words:
+    id: cal.1962.soviet-union-19
+    after: Over lunch at the Soviet Embassy Dobrynin tells Norman Cousins that the prospects for better
+      relations with the United States are genuinely brighter than at any time since early 1960, just
+      before the U-2.
+    words: He brings word from Khrushchev that Archbishop Slipyj will be released, as Cousins had suggested,
+      asks how the Vatican wants it done, and says Khrushchev is willing to pursue Cousins's other suggestions
+      on religion in the USSR; some events since Cuba disappoint, he says, but positive forces are in
+      motion.
+    item: '[[w.cousins-improbable-triumvirate]], 67–69'
+- names:
+    id: cal.1962.soviet-union-19
+    add:
+    - Cousins
+    - Khrushchev
+    - Slipyj
+    tags:
+    - name:cousins-norman
+    - name:khrushchev-nikita-s
+    - name:josyf-slipyj
+- edit:
+    id: cal.1962.confirmations
+    base: d53ccc19
+    set:
+      when: 1962, after July 5
+      at: after 1962-07-05
+      n: '[[w.beschloss-crisis-years]], 578–79. To check: the *New York Times*, Oct. 21, 1964 (cited by
+        [[w.beschloss-crisis-years]], 578–79); Foy D. Kohler, interview (cited by [[w.beschloss-crisis-years]],
+        578–79); Foy D. Kohler, *Understanding the Russians*, 128–31 (cited by [[w.beschloss-crisis-years]],
+        578–79). Names: Kohler, Khrushchev, Kennedy, Rusk, Dulles, Stalin. Check: the day of the hearing
+        and the vote. Dated after Kohler''s appointment of July 5.'
+- follows:
+    id: cal.1962.confirmations
+    add:
+    - cal.1962-07-05.soviet-union
+    basis: Kohler named ambassador July 5
+- edit:
+    id: cal.1962.soviet-union-21
+    base: e43183ed
+    set:
+      when: 1962, after July 5
+      at: after 1962-07-05
+      n: '[[w.beschloss-crisis-years]], 577, 579. Made public: [[w.beschloss-crisis-years]] (1991). To
+        check: Foy D. Kohler, interview (cited by [[w.beschloss-crisis-years]], 579). See [[cal.1962-10-16.soviet-union-3]].
+        Names: Kennedy, Kohler, Rusk, Khrushchev. Check: the days. Dated after Kohler''s appointment of
+        July 5.'
+- follows:
+    id: cal.1962.soviet-union-21
+    add:
+    - cal.1962-07-05.soviet-union
+    basis: Kohler named ambassador July 5
+- edit:
+    id: cal.1962.soviet-union-22
+    base: 07ed7949
+    set:
+      when: 1962, after July 5
+      at: after 1962-07-05
+      n: '[[w.beschloss-crisis-years]], 579. Made public: [[w.beschloss-crisis-years]] (1991). To check:
+        Foy D. Kohler, interview (cited by [[w.beschloss-crisis-years]], 579). Names: Kohler, Stalin.
+        Check: the day. Dated after Kohler''s appointment of July 5.'
+- follows:
+    id: cal.1962.soviet-union-22
+    add:
+    - cal.1962-07-05.soviet-union
+    basis: Kohler named ambassador July 5
+- edit:
+    id: cal.1962.intelligence-23
+    base: 0f39a510
+    set:
+      when: 1962, after July 5
+      at: after 1962-07-05
+      n: '[[w.beschloss-crisis-years]], 579. Made public: [[w.beschloss-crisis-years]] (1991). To check:
+        Foy D. Kohler, interview (cited by [[w.beschloss-crisis-years]], 579). Names: Kohler, Khrushchev.
+        Check: the day. Dated after Kohler''s appointment of July 5.'
+- follows:
+    id: cal.1962.intelligence-23
+    add:
+    - cal.1962-07-05.soviet-union
+    basis: Kohler named ambassador July 5
+- edit:
+    id: cal.1963.soviet-union-leadership-11
+    base: 819fca4f
+    set:
+      when: 1963, early
+      at: before 1963-01
+      n: '[[w.beschloss-crisis-years]], 580. To check: Michel Tatu, *Power in the Kremlin*, 298–314 (cited
+        by [[w.beschloss-crisis-years]], 580). Names: Khrushchev, Tatu. Dated by the page''s place among
+        the events of February. Check: the months.'
+    settles:
+    - 'Check: the months.'
+- edit:
+    id: cal.1963.cuba-8
+    base: 5ee7e38a
+    set:
+      when: 1963, early
+      at: before 1963-01
+      n: '[[w.beschloss-crisis-years]], 581. To check: the *Boston Globe*, June 12, 1988 (cited by [[w.beschloss-crisis-years]],
+        581). Names: Bush, Kennedy. Dated by the page''s place at the Gallup poll on Cuba of early 1963.
+        Check: the day.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1963.cuba-11
+    base: c1e4f381
+    set:
+      when: By Feb. 6
+      date: '1963-02-06'
+      n: '[[w.beschloss-crisis-years]], 581. Names: Keating, Kennedy. Dated before McNamara''s broadcast
+        of Feb. 6 answering him ([[cal.1963-02-06.missile-crisis]]). Made public: at the time. Check:
+        the day.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1963.cuba-9
+    base: d081d621
+    set:
+      when: Feb., after the 6th
+      date: 1963-02
+      at: after 1963-02-06
+      n: '[[w.beschloss-crisis-years]], 581. Names: Goldwater, Kennedy. Dated by the page''s order, after
+        McNamara''s broadcast. Check: the day.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1963.cuba-10
+    base: b981e99a
+    set:
+      when: Feb.
+      date: 1963-02
+      n: '[[w.beschloss-crisis-years]], 582. Made public: [[w.beschloss-crisis-years]] (1991). To check:
+        Robert Kennedy, oral history (cited by [[w.beschloss-crisis-years]], 582). Names: Robert Kennedy.
+        Dated by the page''s place in the February talk of Soviet troops. Check: the day.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1963.china-nuclear-diplomacy
+    base: 1d4a3628
+    set:
+      when: By July 14
+      date: '1963-07-14'
+      n: '[[w.beschloss-crisis-years]], 619. Made public: 1991 ([[w.beschloss-crisis-years]]). Names:
+        Thompson, Kennedy, Harriman. Check: the day and the place. Dated before Harriman''s talks in Moscow.'
+- edit:
+    id: cal.1963.testing-8
+    base: b9a990d4
+    set:
+      when: 1963, after July 25
+      at: after 1963-07-25
+      n: '[[w.beschloss-crisis-years]], 625. Check: the day. Dated after the initialing of July 25, which
+        the page has it follow.'
+- add-words:
+    id: cal.1963-07-29.france
+    after: Élysée. De Gaulle's press conference, on the economy and social cooperation, amnesty, the United
+      States, the Moscow test-ban agreement, Europe and Germany, and Greece.
+    words: While the Soviet Union and America can still destroy the world, France, he says, will not be
+      diverted "from equipping herself with the same sources of strength."
+    item: '[[w.beschloss-crisis-years]], 626'
+- edit:
+    id: cal.1963.france-6
+    base: b7e01999
+    set:
+      when: Aug., early
+      date: 1963-08
+      at: before 1963-08-01
+      n: '[[w.beschloss-crisis-years]], 626. To check: Schlesinger, *A Thousand Days*, 914 (cited by [[w.beschloss-crisis-years]],
+        626). Names: de Gaulle, Kennedy. Dated several days after the press conference of July 29 ([[cal.1963-07-29.france]]).
+        Check: the day.'
+    settles:
+    - 'Check: the day.'
+- follows:
+    id: cal.1963.france-6
+    add:
+    - cal.1963-07-29.france
+    basis: the page ([[w.beschloss-crisis-years]], 626)
+- edit:
+    id: cal.1963.testing-4
+    base: cec0ed5a
+    set:
+      when: 1963, summer
+      n: '[[w.beschloss-crisis-years]], 629. Made public: 1991 ([[w.beschloss-crisis-years]]). To check:
+        Bartlow Martin, *Adlai Stevenson and the World*, 770; Sorensen interview with John Barlow Martin
+        (cited by [[w.beschloss-crisis-years]], 629). Names: Stevenson, Kennedy, Steinbeck. Check: the
+        day. Kennedy and Rusk settle on July 30 that Stevenson goes to Moscow ([[w.beschloss-crisis-years]],
+        629). Check: the day of Steinbeck''s letter.'
+- edit:
+    id: cal.1963.testing-9
+    base: bfb5f9a5
+    set:
+      when: By Aug. 12
+      date: '1963-08-12'
+      n: '[[w.beschloss-crisis-years]], 631–32. Made public: 1991 ([[w.beschloss-crisis-years]]). To check:
+        Kennedy memorandum of conversation, July 18, 1963, JFK Library; Chang, *Journal of American History*,
+        Mar. 1988 (cited by [[w.beschloss-crisis-years]], 631). Names: McNamara, LeMay, Kennedy. Dated
+        before the Chiefs approve the treaty on Aug. 12 ([[cal.1963-08-12.testing-3]]). Check: the days.'
+    settles:
+    - 'Check: the days.'
+- edit:
+    id: cal.1963.testing-11
+    base: 92fc5c33
+    set:
+      when: By Sept. 24
+      date: '1963-09-24'
+      n: '[[w.beschloss-crisis-years]], 632–33. Made public: 1991 ([[w.beschloss-crisis-years]]). To check:
+        Halberstam, *The Best and the Brightest*, 153–54; Robert Kennedy oral history; Thomas Powers,
+        162; Helms interview (cited by [[w.beschloss-crisis-years]], 632). Names: Kennedy, Robert Kennedy,
+        McCone, Bundy. Check: the days; Robert Kennedy''s and Bundy''s remarks are undated. Dated before
+        the Senate''s vote of Sept. 24 ([[cal.1963-09-24.testing]]).'
+- edit:
+    id: cal.1963.testing-12
+    base: 81aef5c6
+    set:
+      when: By Sept. 24
+      date: '1963-09-24'
+      n: '[[w.beschloss-crisis-years]], 633. To check: Seaborg, *Kennedy, Khrushchev and the Test Ban*,
+        274–75 (cited by [[w.beschloss-crisis-years]], 633). Names: Dean. Check: the day. Dated before
+        the Senate''s vote of Sept. 24 ([[cal.1963-09-24.testing]]).'
+- edit:
+    id: cal.1963.testing-13
+    base: c6172783
+    set:
+      when: By Sept. 24
+      date: '1963-09-24'
+      n: '[[w.beschloss-crisis-years]], 633. To check: Earl Leonard oral history, Russell Papers (cited
+        by [[w.beschloss-crisis-years]], 633). Names: Russell. Check: the day. Dated before the Senate''s
+        vote of Sept. 24 ([[cal.1963-09-24.testing]]).'
+- edit:
+    id: cal.1963.testing-14
+    base: '46344485'
+    set:
+      when: By Sept. 11
+      date: '1963-09-11'
+      n: '[[w.beschloss-crisis-years]], 635. To check: Baker, *Wheeling and Dealing*, 97–99 (cited by
+        [[w.beschloss-crisis-years]], 635). Names: Baker, Kennedy, Dirksen, Eisenhower. Check: the day.
+        Dated before Dirksen comes out for the treaty on Sept. 11 ([[cal.1963-09-11.testing]]).'
+      perhaps:
+      - cal.1963-09-09.testing
+- add-words:
+    id: cal.1963-08-07.testing
+    after: 'Kennedy: "If there were a vote now, we would not get close to the two-thirds we need."'
+    words: O'Brien puts congressional mail at fifteen to one against a test ban. Reading the White House
+      mail's tabulation, Kennedy notes that requests to the Kennedy family for money lead again, that
+      letters on the White House pets outnumber those on the United Nations' financial crisis, and that
+      most who write on testing are against the ban. He says he could name fifteen senators who would
+      vote against anything linked to his name, "and not all of them are Republicans."
+    item: '[[w.cousins-improbable-triumvirate]], 128–29'
+- add-words:
+    id: cal.1963-08-07.testing
+    after: He says he could name fifteen senators who would vote against anything linked to his name,
+      "and not all of them are Republicans."
+    words: The *New York Times* reports that Pushinka, Khrushchev's gift dog, and Charley, Caroline's
+      terrier, have had puppies, which many have written offering to adopt. Kennedy tells aides that if
+      necessary he would "gladly" forfeit reelection for the treaty.
+    item: '[[w.beschloss-crisis-years]], 632'
+- edit:
+    id: cal.1963.testing-10
+    base: 1daf992a
+    set:
+      when: Aug. 7
+      date: '1963-08-07'
+      n: '[[w.beschloss-crisis-years]], 632. To check: Cousins, *The Improbable Triumvirate*, 129; *New
+        York Times* (cited by [[w.beschloss-crisis-years]], 632). Names: Kennedy, Khrushchev. Check: the
+        day. Dated by Cousins: the meeting of Aug. 7.'
+- edit:
+    id: cal.1963-08.testing-4
+    base: 74b5f944
+    set:
+      when: Aug. 7
+      date: '1963-08-07'
+      n: '[[w.beschloss-crisis-years]], 632. To check: Sorensen oral history; Cousins, *The Improbable
+        Triumvirate*, 128–35 (cited by [[w.beschloss-crisis-years]], 632). Names: Kennedy. Dated by Cousins:
+        the meeting of Aug. 7.'
+    unset:
+    - at
+- combine:
+    keep: cal.1963-08-07.testing
+    drop: cal.1963.testing-10
+- combine:
+    keep: cal.1963-08-07.testing
+    drop: cal.1963-08.testing-4
+- edit:
+    id: cal.1963.cuba-14
+    base: d76ff079
+    set:
+      when: Aug.–Oct.
+      date: 1963-08
+      n: '[[w.beschloss-crisis-years]], 639; [[w.freedman-kennedys-wars]], 239. To check: Robert Kennedy
+        oral history, JFK Library (cited by [[w.beschloss-crisis-years]], 639). Names: Robert Kennedy,
+        FitzGerald. Dated by Robert Kennedy''s months, August, September and October. Check: the time
+        the words refer to.'
+    settles:
+    - 'Check: the time the words refer to.'
+- edit:
+    id: cal.1963.elections-1964-23
+    base: 6b178662
+    set:
+      when: 1963, fall
+      at: before 1963-09-23
+      n: '[[w.beschloss-crisis-years]], 642. To check: Robert Kennedy oral history; O''Donnell and Powers,
+        13; Fay, 259 (cited by [[w.beschloss-crisis-years]], 642). Names: Kennedy, Robert Kennedy, Goldwater,
+        Romney. Check: the days. Dated by the chapter''s autumn.'
+- edit:
+    id: cal.1963.transition-and-staff-2
+    base: 5055bc71
+    set:
+      when: 1963, after July 25
+      at: after 1963-07-25
+      n: '[[w.beschloss-crisis-years]], 643. To check: Galbraith, *A Life in Our Times*, 406; Robert Kennedy
+        oral history (cited by [[w.beschloss-crisis-years]], 643). Names: Kennedy, McNamara, Rusk, Harriman,
+        Bundy. Check: the day. Dated after the test ban, Harriman''s claim resting on it.'
+- edit:
+    id: cal.1963.robert-kennedy-2
+    base: ed0413b3
+    set:
+      c: Robert Kennedy tells Justice Douglas of his interest in State; Douglas recalls raising it with
+        the President, who "indicated a great interest," knowing it might help his brother to the 1968
+        nomination.
+      n: '[[w.beschloss-crisis-years]], 643. To check: Douglas, 308; Ralph Martin, 565 (cited by [[w.beschloss-crisis-years]],
+        643). Names: Robert Kennedy, Kennedy, Douglas. Check: the days. See [[cal.1963-03-06.robert-kennedy]].
+        [[w.bradlee-conversations-with-kennedy]], 146, gives the Mar. 6 remark as the President''s.'
+    kind: correct
+- tag:
+    id: cal.1963.robert-kennedy-2
+    remove:
+    - name:bradlee-benjamin-c
+- add:
+    distinct: cal.1963.robert-kennedy-2
+    entry:
+      id: cal.1963-03-06.robert-kennedy
+      when: Mar. 6
+      date: '1963-03-06'
+      place: washington
+      thread: robert-kennedy
+      also:
+      - white-house
+      - press
+      c: 'At dinner with the Bradlees Kennedy sees no contradictions in Robert; Jacqueline Kennedy: there
+        are. He asks whether he is to say the dead American fliers worked for the CIA; says he had Clark
+        Clifford get Philip Graham''s *Post* attack on Comsat pulled back; finds Goldwater nicer and more
+        attractive than Rockefeller; and says Robert might run for President some day, "but certainly
+        not in 1968."'
+      n: '[[w.bradlee-conversations-with-kennedy]], 144–46; [[w.beschloss-crisis-years]], 643 (the remark
+        on 1968). Made public: [[w.bradlee-conversations-with-kennedy]] (1975). Names: Kennedy, Bradlee,
+        Robert Kennedy, Jacqueline Kennedy, Clifford, Graham, Goldwater, Rockefeller.'
+      time_range:
+      - 1963-03-07T00:00Z
+      - 1963-03-07T03:00Z
+      time_band: evening
+      time_zone: America/New_York
+      range_basis: record
+      tags:
+      - name:kennedy-john-f
+      - name:bradlee-benjamin-c
+      - name:kennedy-robert-f
+      - name:kennedy-jacqueline
+      - name:clifford-clark
+      - name:phillip-graham
+      - name:goldwater-barry-m
+      - name:rockefeller-nelson
+- edit:
+    id: cal.1962.laos-2
+    base: 6f68840c
+    set:
+      when: 1962, after Oct. 6
+      at: after 1962-10-06
+      n: '[[w.beschloss-crisis-years]], 650; [[w.freedman-kennedys-wars]], 353. Check: [[w.freedman-kennedys-wars]],
+        353, has U.S. intelligence count 1,500 of 9,000 North Vietnamese troops withdrawn. To check: Rust,
+        77 (cited by [[w.beschloss-crisis-years]], 650). Names: Harriman. Check: the day of Harriman''s
+        words. Dated after the withdrawal deadline ([[cal.1962-10-06.laos]]).'
+- follows:
+    id: cal.1962.laos-2
+    add:
+    - cal.1962-10-06.laos
+    basis: the withdrawal deadline
+- edit:
+    id: cal.1964.vietnam-hanoi-10
+    base: 1cef7e72
+    set:
+      when: 1964, after Aug. 5
+      at: after 1964-08-05
+      n: '[[w.beschloss-crisis-years]], 694. To check: Karnow, 328 (cited by [[w.beschloss-crisis-years]],
+        694). Names: Khrushchev. Check: Beschloss writes "evidently"; the day. Dated by the page''s order
+        after the Tonkin Gulf; Khrushchev is ousted in October.'
+- edit:
+    id: cal.1964.west-germany
+    base: 594d2e6b
+    set:
+      when: Sept.
+      date: 1964-09
+      n: '[[w.beschloss-crisis-years]], 696. To check: Tatu, 388–91; Linden, 201; Barron, 10–11, 120 (cited
+        by [[w.beschloss-crisis-years]], 696). Names: Schwirkmann, Khrushchev. Two months after Adzhubei''s
+        July visit ([[cal.1964-07.west-germany]]). Check: the day.'
+    settles:
+    - 'Check: the day.'
+- follows:
+    id: cal.1964.west-germany
+    add:
+    - cal.1964-07.west-germany
+    basis: the page ([[w.beschloss-crisis-years]], 696)
+- edit:
+    id: cal.1964.elections-1964-22
+    base: 420c5297
+    set:
+      when: 1964, before Oct. 12
+      at: before 1964-10-12
+      n: '[[w.beschloss-crisis-years]], 696. To check: Cousins, as cited by Beschloss (cited by [[w.beschloss-crisis-years]],
+        696). Names: Johnson, Cousins, Khrushchev, Goldwater. Check: the day. Dated before Khrushchev''s
+        fall, which begins Oct. 12 ([[cal.1964-10-12.soviet-union-leadership]]).'
+- edit:
+    id: cal.1964.soviet-union-8
+    base: 11d4742f
+    set:
+      when: 1964, before Oct. 12
+      at: before 1964-10-12
+      n: '[[w.beschloss-crisis-years]], 696–97. To check: Finder, 182–89 (cited by [[w.beschloss-crisis-years]],
+        696). Names: Rockefeller, Khrushchev, Johnson, Kennedy. Check: the day. Dated before Khrushchev''s
+        fall, which begins Oct. 12 ([[cal.1964-10-12.soviet-union-leadership]]).'
+- edit:
+    id: cal.1964.soviet-union-9
+    base: 01f8bd3b
+    set:
+      when: 1964, before Oct. 12
+      at: before 1964-10-12
+      n: '[[w.beschloss-crisis-years]], 697. To check: Khrushchev, *Khrushchev Remembers: The Last Testament*,
+        181 (cited by [[w.beschloss-crisis-years]], 697). Names: Khrushchev, Johnson, Goldwater, Kennedy.
+        Check: the day. Dated before Khrushchev''s fall, which begins Oct. 12 ([[cal.1964-10-12.soviet-union-leadership]]).'
+- edit:
+    id: cal.1964.soviet-union-leadership-14
+    base: 83f65d16
+    set:
+      when: 1964, before Oct. 12
+      at: before 1964-10-12
+      n: '[[w.beschloss-crisis-years]], 697. To check: Tatu, 394–423; Medvedev, *Khrushchev*, 235–45 (cited
+        by [[w.beschloss-crisis-years]], 697). Names: Khrushchev, Sergei Khrushchev, Adzhubei, Kharlamov,
+        Andropov. Check: the day; the page prints the second name "Kharmalov." Dated before Khrushchev''s
+        fall, which begins Oct. 12 ([[cal.1964-10-12.soviet-union-leadership]]).'
