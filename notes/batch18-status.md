@@ -96,3 +96,5 @@ The queue's branch is merged again at 6c30066d6, before any sheet is written. `.
 **HELD, Dec. 31, 2026, 1:05 p.m. Pacific.** The owner, by the queue session: "The fixes take priority over all the readings." Wicker does not start at 5 p.m.; nothing starts until the queue session writes that the fixes are done. The instructions above stand for then.
 
 **Hold lifted, Jan. 1, 2027** (the queue session; no weekday pause that day, a federal holiday). The queue's branch (a78dbb4d9) is merged here. Running from about 8:30 a.m. Pacific: `b18-wicker-3-sonnet`, Wicker, 307-386, patch `inbox/2027-01-01-b18-wicker-3-sonnet-sonnet.yaml` in its own tree; then its merger; then nothing else.
+
+**STOPPED, Jan. 1, 2027, about 8:30 a.m. Pacific**, on the owner's word by the queue session ("Don't start the other readers."). The reader had opened all of 307-386 and had begun to look entries up; it had written nothing (no patch, no note, no ledger claim), so there is no unfinished work to keep. Wicker 307-386 stands as unread. Nothing starts until the queue session writes.
