@@ -45,7 +45,7 @@ def rows(directory):
         seen = list(turns.values())
         out, fresh, again = (sum(turn[k] for turn in seen) for k in range(3))
         lapses = [turn[1] for turn in seen[1:] if turn[1] > 60000 and turn[1] > turn[2]]
-        name = re.search(r'assign/([\w.-]+)\.md', first)
+        name = re.search(r'(?:assign|sheets)/([\w.-]+)\.md', first)
         yield (name[1] if name else ' '.join(first.split())[:44], model.replace('claude-', ''), len(seen), out, fresh,
                again, len(lapses), sum(dollars.values()))
 
