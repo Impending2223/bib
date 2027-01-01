@@ -102,7 +102,8 @@ STYLE
     province of Vietnam, a region) is written in the "Places:" sentence as plain text in its tier (STYLE 7;
     _no_page), whether the line, the place field or a tag gives it.
 12. Regions (the owner, Dec. 16, 2026). A place's region (regions_of): its province of China (the map's
-    unit), its gazetteer `region:` (a Land, a Bezirk, a State of India, Viet Bac: places.py, STYLE 7), its province
+    unit), its gazetteer `region:` (a Land, a Bezirk, a State of India, Viet Bac: places.py, STYLE 7) and that region's
+    own ("Lemont, Downers Grove Township, DuPage County, Illinois": the owner, Dec. 31, 2026), its province
     of Vietnam (the map of Indochina's, where it is no city of that name). A region is of the province tier, and is in
     the entry beside its place.
 13. Dated parents (T1; the owner, Dec. 20-21, 2026: "places inherit the "place:" tags of their de facto sovereigns"):
@@ -440,9 +441,11 @@ def regions_of(r, date, prov=None, G=None):
     p = G.get(r["key"])
     if p and p.get("unit") in prov:
         out.add(p["unit"])
+    from . import places
     rg = region_of(r, date)
-    if rg:
+    while rg and rg not in out:                  # a township, its county
         out.add(rg)
+        rg = region_of(places.get(rg) or {}, date)
     v = vnmap.gazetteer().get(r["key"])
     vu = _vn_units()
     if v and v.get("province") in vu and v["province"] != r["key"] and \
@@ -1001,8 +1004,10 @@ def _parent(k, allp, date):
     if r is None:
         return None
     ps = _row_polities(r, date)
-    if kind == "city":
-        regs = [("state", str(r["st"]).upper())] if r.get("st") else []
+    if kind in ("city", "province"):
+        near = region_of(r, date)                     # the nearest first: its township, its county, its State
+        regs = [("province", near)] if near else []
+        regs += [("state", str(r["st"]).upper())] if r.get("st") else []
         regs += [("province", x) for x in sorted(regions_of(r, date))]
         region = next((x for x in regs if x in allp and x != k), None)
         if region is not None:

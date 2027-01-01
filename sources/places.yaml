@@ -16,7 +16,7 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: a-shau-valley
-  name: the A Shau Valley
+  name: A Shau Valley
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: abadan
@@ -705,7 +705,7 @@
   zone: Asia/Manila
   in: ph
 - key: bahamas
-  name: the Bahamas
+  name: Bahamas
   zone: America/Nassau
   in: uk
   authority: recalled
@@ -943,7 +943,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: batangan-peninsula
-  name: the Batangan peninsula
+  name: Batangan Peninsula
+  aliases: [the Batangan peninsula]
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: batavia-il
@@ -1013,7 +1014,7 @@
   zone: America/Chicago
   st: FL
 - key: bay-of-pigs
-  name: the Bay of Pigs
+  name: Bay of Pigs
   zone: America/Havana
   in: cu
 - key: bayt-al-suraym
@@ -1121,7 +1122,7 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: ben-hai-river
-  name: the Bến Hải River
+  name: Bến Hải River
   zone: Asia/Ho_Chi_Minh
   in:
     - rvn
@@ -1472,7 +1473,7 @@
   zone: Africa/Tunis
   in: tn
 - key: black-sea
-  name: the Black Sea
+  name: Black Sea
   zone: Europe/Moscow
   kind: region
   authority: recalled
@@ -1558,7 +1559,7 @@
   zone: America/Bogota
   in: co
 - key: bohemian-grove
-  name: the Bohemian Grove
+  name: Bohemian Grove
   zone: America/Los_Angeles
   st: CA
 - key: boise
@@ -1717,7 +1718,7 @@
   in: cs
   authority: recalled
 - key: bronx
-  name: the Bronx
+  name: Bronx
   zone: America/New_York
   st: NY
   authority: recalled
@@ -1930,6 +1931,12 @@
   name: Camp Êsépic
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: camp-fuji
+  name: Camp Fuji
+  zone: Asia/Tokyo
+  in: jp
+  region: gotenba
+  authority: recalled
 - key: camp-springs
   name: Camp Springs, Md.
   zone: America/New_York
@@ -2028,7 +2035,7 @@
   zone: America/New_York
   st: PA
 - key: caribbean
-  name: the Caribbean
+  name: Caribbean
   zone: America/Puerto_Rico
   kind: region
   authority: recalled
@@ -2122,14 +2129,11 @@
   in: ph
 - key: cedar-rapids
   name: Cedar Rapids
-  zone: America/Chicago
-  st: ia
-- key: cedar-rapids-ia
-  name: Cedar Rapids
+  aliases: [cedar-rapids-ia]
   zone: America/Chicago
   st: IA
 - key: central-highlands
-  name: the Central Highlands
+  name: Central Highlands
   zone: Asia/Ho_Chi_Minh
   in: rvn
   kind: region
@@ -2631,7 +2635,7 @@
   st: CO
   kind: state
 - key: colorado-river
-  name: the Colorado River
+  name: Colorado River
   zone: America/Denver
   in: us
   authority: recalled
@@ -2820,7 +2824,7 @@
   zone: America/Chicago
   st: NE
 - key: crimea
-  name: the Crimea
+  name: Crimea
   zone: Europe/Simferopol
   in: ussr
   kind: region
@@ -2834,7 +2838,8 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: cu-chi-tunnels
-  name: the Cu Chi tunnels
+  name: Cu Chi Tunnels
+  aliases: [the Cu Chi tunnels]
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: cua-viet
@@ -3087,7 +3092,7 @@
   zone: America/New_York
   st: PA
 - key: dembos
-  name: the Dembos
+  name: Dembos
   zone: Africa/Luanda
   in: angola
   authority: recalled
@@ -3227,7 +3232,7 @@
   zone: Africa/Djibouti
   in: fr
 - key: dmz
-  name: the DMZ
+  name: DMZ
   zone: Asia/Ho_Chi_Minh
   in:
     - rvn
@@ -3375,6 +3380,13 @@
   name: Doumen
   zone: Asia/Shanghai
   in: prc
+- key: downers-grove-township-il
+  name: Downers Grove Township
+  zone: America/Chicago
+  st: IL
+  kind: region
+  region: dupage-county-il
+  authority: recalled
 - key: downey
   name: Downey, Calif.
   zone: America/Los_Angeles
@@ -3386,7 +3398,7 @@
   in: ddr
   region: bezirk-dresden
 - key: dry-tortugas
-  name: the Dry Tortugas
+  name: Dry Tortugas
   zone: America/New_York
   st: FL
 - key: dublin
@@ -3449,6 +3461,12 @@
   name: Dương Minh Châu
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: dupage-county-il
+  name: DuPage County
+  zone: America/Chicago
+  st: IL
+  kind: region
+  authority: recalled
 - key: durban
   name: Durban
   zone: Africa/Johannesburg
@@ -3457,6 +3475,11 @@
   name: Durham
   zone: America/New_York
   st: NC
+- key: durham-uk
+  name: Durham
+  zone: Europe/London
+  in: uk
+  authority: recalled
 - key: durres
   name: Durrës
   zone: Europe/Tirane
@@ -3646,7 +3669,7 @@
   in: in
   region: kerala
 - key: escambray
-  name: the Escambray
+  name: Escambray
   zone: America/Havana
   in: cu
   authority: recalled
@@ -3914,6 +3937,13 @@
   name: Fort Sheridan, Ill.
   zone: America/Chicago
   st: IL
+- key: fort-sherman
+  name: Fort Sherman
+  zone: America/Panama
+  in:
+    - us
+    - pa
+  authority: recalled
 - key: fort-smith
   name: Fort Smith, Ark.
   zone: America/Chicago
@@ -3959,6 +3989,11 @@
   name: Fredonia, Ariz.
   zone: America/Phoenix
   st: AZ
+- key: freeport-tx
+  name: Freeport, Tex.
+  zone: America/Chicago
+  st: TX
+  authority: recalled
 - key: french-lick
   name: French Lick, Ind.
   zone: America/Indiana/Indianapolis
@@ -4175,7 +4210,7 @@
   st: GA
   kind: state
 - key: georgian-ssr
-  name: the Georgian SSR
+  name: Georgian SSR
   zone: Asia/Tbilisi
   in: ussr
   kind: region
@@ -4308,6 +4343,13 @@
   name: Gorky
   zone: Europe/Moscow
   in: ussr
+- key: gotenba
+  name: Gotenba
+  zone: Asia/Tokyo
+  in: jp
+  kind: region
+  region: shizuoka-prefecture
+  authority: recalled
 - key: gothenburg
   name: Gothenburg
   zone: Europe/Stockholm
@@ -4323,7 +4365,7 @@
   region: south-sulawesi
   authority: region recalled
 - key: grand-canyon
-  name: the Grand Canyon
+  name: Grand Canyon
   zone: America/Phoenix
   st: AZ
 - key: grand-forks-nd
@@ -4525,7 +4567,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: gulf-of-tonkin
-  name: the Gulf of Tonkin
+  name: Gulf of Tonkin
   zone: Asia/Bangkok
   in:
     - drv
@@ -4639,6 +4681,11 @@
   name: Hamburg
   zone: Europe/Berlin
   in: de
+- key: hamden-ct
+  name: Hamden, Conn.
+  zone: America/New_York
+  st: CT
+  authority: recalled
 - key: hamhung
   name: Hamhung
   zone: Asia/Pyongyang
@@ -4736,13 +4783,9 @@
   in: se
 - key: harriman
   name: Harriman, N.Y.
+  aliases: [harriman-ny]
   zone: America/New_York
   st: NY
-- key: harriman-ny
-  name: Harriman, N.Y.
-  zone: America/New_York
-  in: us
-  authority: recalled
 - key: harrington-lake
   name: Harrington Lake, Que.
   zone: America/Toronto
@@ -4965,7 +5008,7 @@
   zone: America/Chicago
   st: IL
 - key: highlander-folk-school
-  name: the Highlander Folk School, Tenn.
+  name: Highlander Folk School, Tenn.
   zone: America/Chicago
   st: TN
 - key: hill-300
@@ -4990,7 +5033,7 @@
   in: in
   kind: region
 - key: himalayas
-  name: the Himalayas
+  name: Himalayas
   zone: Asia/Kathmandu
   kind: region
   authority: recalled
@@ -5210,7 +5253,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: huangcai-reservoir
-  name: the Huangcai Reservoir
+  name: Huangcai Reservoir
   zone: Asia/Shanghai
   in: prc
   authority: recalled
@@ -5384,7 +5427,7 @@
   zone: America/Chicago
   st: TX
 - key: ia-drang
-  name: the Ia Drang
+  name: Ia Drang
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: idaho
@@ -5397,6 +5440,7 @@
     - America/Los_Angeles
 - key: idaho-falls
   name: Idaho Falls, Idaho
+  aliases: [Idaho Falls]
   zone: America/Boise
   st: ID
 - key: idlewild
@@ -5430,7 +5474,7 @@
   zone: America/Chicago
   st: MO
 - key: indian-ocean
-  name: the Indian Ocean
+  name: Indian Ocean
   zone: Indian/Maldives
   kind: region
   authority: recalled
@@ -5483,6 +5527,7 @@
   kind: state
 - key: iowa-city
   name: Iowa City, Iowa
+  aliases: [Iowa City]
   zone: America/Chicago
   st: IA
 - key: irkutsk
@@ -5490,7 +5535,7 @@
   zone: Asia/Irkutsk
   in: ussr
 - key: iron-triangle
-  name: the Iron Triangle
+  name: Iron Triangle
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: irvine
@@ -5565,7 +5610,7 @@
   in: id
   aliases: [djakarta]
 - key: jakarta-special-capital-region
-  name: the Jakarta Special Capital Region
+  name: Jakarta Special Capital Region
   zone: Asia/Jakarta
   in: id
   kind: region
@@ -6019,6 +6064,7 @@
     - America/Denver
 - key: kansas-city
   name: Kansas City, Mo.
+  aliases: [Kansas City]
   zone: America/Chicago
   st: MO
 - key: kaohsiung
@@ -6034,7 +6080,7 @@
   zone: Asia/Karachi
   in: pk
 - key: karakoram
-  name: the Karakoram
+  name: Karakoram
   zone: Asia/Kolkata
   in:
     - in
@@ -6431,7 +6477,7 @@
   zone: Asia/Kuala_Lumpur
   in: my
 - key: kuban
-  name: the Kuban
+  name: Kuban
   zone: Europe/Moscow
   in: ussr
   kind: region
@@ -6741,7 +6787,7 @@
   zone: America/Chicago
   st: IL
 - key: lbj-ranch
-  name: the LBJ Ranch
+  name: LBJ Ranch
   zone: America/Chicago
   st: TX
 - key: le-havre
@@ -6783,6 +6829,13 @@
   name: Leishan
   zone: Asia/Shanghai
   in: prc
+- key: lemont-il
+  name: Lemont, Ill.
+  aliases: [Argonne National Laboratory]
+  zone: America/Chicago
+  st: IL
+  region: downers-grove-township-il
+  authority: recalled
 - key: leningrad
   name: Leningrad
   zone: Europe/Moscow
@@ -7478,6 +7531,11 @@
   name: Managua
   zone: America/Managua
   in: ni
+- key: managua-cu
+  name: Managua, Cuba
+  zone: America/Havana
+  in: cu
+  authority: https://es.wikipedia.org/wiki/Managua_(Cuba)
 - key: mancheng
   name: Mancheng
   zone: Asia/Shanghai
@@ -7730,7 +7788,7 @@
   zone: Africa/Algiers
   in: dz
 - key: mediterranean
-  name: the Mediterranean
+  name: Mediterranean
   zone: Europe/Rome
   kind: region
   authority: recalled
@@ -7748,7 +7806,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: mekong
-  name: the Mekong
+  name: Mekong River
+  aliases: [the Mekong]
   zone: Asia/Vientiane
   in:
     - la
@@ -7757,7 +7816,7 @@
     - rvn
   authority: recalled
 - key: mekong-delta
-  name: the Mekong Delta
+  name: Mekong Delta
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: melbourne
@@ -7963,7 +8022,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: miyun-reservoir
-  name: the Miyun reservoir
+  name: Miyun Reservoir
+  aliases: [the Miyun reservoir]
   zone: Asia/Shanghai
   in: prc
 - key: mobile
@@ -8248,7 +8308,8 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: na-kay
-  name: the Na Kay plateau
+  name: Na Kay Plateau
+  aliases: [the Na Kay plateau]
   zone: Asia/Vientiane
   in: la
 - key: na-khang
@@ -8285,7 +8346,7 @@
   zone: Asia/Vientiane
   in: la
 - key: nam-ca-dinh
-  name: the Nam Ca Dinh
+  name: Nam Ca Dinh
   zone: Asia/Vientiane
   in: la
   authority: recalled
@@ -8315,7 +8376,7 @@
   zone: America/Boise
   st: ID
 - key: namwan-tract
-  name: the Namwan Assigned Tract
+  name: Namwan Assigned Tract
   zone: Asia/Yangon
   in: bu
   authority: recalled
@@ -8453,12 +8514,12 @@
   st: CA
   authority: recalled
 - key: nefa
-  name: the North-East Frontier Agency
+  name: North-East Frontier Agency
   zone: Asia/Kolkata
   in: in
   kind: region
 - key: negev
-  name: the Negev
+  name: Negev
   zone: Asia/Jerusalem
   in: il
   kind: region
@@ -9249,7 +9310,7 @@
   zone: Pacific/Honolulu
   st: HI
 - key: pearl-river
-  name: the Pearl River
+  name: Pearl River
   zone: Asia/Shanghai
   in: prc
   authority: recalled
@@ -9305,7 +9366,7 @@
   zone: America/Chicago
   st: IL
 - key: persian-gulf
-  name: the Persian Gulf
+  name: Persian Gulf
   zone: Asia/Bahrain
   kind: region
   authority: recalled
@@ -9395,7 +9456,8 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: phu-cu-pass
-  name: the Phù Cũ pass
+  name: Phù Cũ Pass
+  aliases: [the Phù Cũ pass]
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: phu-cuong
@@ -9547,7 +9609,7 @@
   zone: America/New_York
   st: NH
 - key: plain-of-jars
-  name: the Plain of Jars
+  name: Plain of Jars
   zone: Asia/Vientiane
   in: la
 - key: plainfield-il
@@ -9876,7 +9938,7 @@
   zone: Asia/Damascus
   in: uar
 - key: qattara-depression
-  name: the Qattara Depression
+  name: Qattara Depression
   zone: Africa/Cairo
   in: uar
   authority: recalled
@@ -9955,7 +10017,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: qinling
-  name: the Qinling
+  name: Qinling
   zone: Asia/Shanghai
   in: prc
 - key: qionghai
@@ -10009,7 +10071,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: que-son-basin
-  name: the Quế Sơn basin
+  name: Quế Sơn Basin
+  aliases: [the Quế Sơn basin]
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: queais
@@ -10077,7 +10140,7 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: rach-ruong
-  name: the Rạch Ruộng
+  name: Rạch Ruộng
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: racine
@@ -10147,7 +10210,7 @@
   zone: America/Los_Angeles
   st: CA
 - key: red-sea
-  name: the Red Sea
+  name: Red Sea
   zone: Asia/Riyadh
   kind: region
   authority: recalled
@@ -10220,7 +10283,8 @@
   zone: Atlantic/Reykjavik
   in: is
 - key: rhine
-  name: the Rhine
+  name: Rhine River
+  aliases: [the Rhine]
   zone: Europe/Berlin
   in:
     - de
@@ -10292,7 +10356,7 @@
   zone: America/Sao_Paulo
   in: br
 - key: rio-grande
-  name: the Rio Grande
+  name: Rio Grande
   zone: America/Chicago
   in:
     - us
@@ -10300,6 +10364,7 @@
   authority: recalled
 - key: rio-grande-city
   name: Rio Grande City, Tex.
+  aliases: [Rio Grande City]
   zone: America/Chicago
   st: TX
 - key: ripon
@@ -10343,7 +10408,7 @@
   zone: America/Chicago
   st: IL
 - key: rockpile
-  name: the Rockpile
+  name: Rockpile
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: rocky-mount-nc
@@ -10432,6 +10497,12 @@
   in: be
   kind: region
   authority: recalled
+- key: ruhr
+  name: Ruhr
+  zone: Europe/Berlin
+  in: de
+  region: north-rhine-westphalia
+  authority: recalled
 - key: ruian
   name: Rui'an
   zone: Asia/Shanghai
@@ -10458,7 +10529,7 @@
   in: uk
   part: Great Britain
 - key: ryukyus
-  name: the Ryukyus
+  name: Ryukyus
   zone: Asia/Tokyo
   in: us
   kind: region
@@ -10476,7 +10547,7 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: saarland
-  name: the Saarland
+  name: Saarland
   zone: Europe/Berlin
   in: de
   kind: region
@@ -10510,7 +10581,7 @@
   zone: America/Detroit
   st: MI
 - key: sahara
-  name: the Sahara
+  name: Sahara
   zone: Africa/Algiers
   kind: region
   authority: recalled
@@ -10620,7 +10691,7 @@
   zone: America/Los_Angeles
   st: CA
 - key: san-fernando-valley
-  name: the San Fernando Valley
+  name: San Fernando Valley
   zone: America/Los_Angeles
   st: CA
   authority: recalled
@@ -10655,6 +10726,7 @@
   in: ar
 - key: san-juan-capistrano
   name: San Juan Capistrano, Cal.
+  aliases: [San Juan Capistrano]
   zone: America/Los_Angeles
   st: CA
 - key: san-marcos
@@ -10812,7 +10884,7 @@
   in: uk
   authority: wikidata:Q743521
 - key: scharnhorst-ranch
-  name: the Scharnhorst Ranch
+  name: Scharnhorst Ranch
   zone: America/Chicago
   st: TX
 - key: schenectady
@@ -10838,7 +10910,7 @@
   in: uk
   part: Great Britain
 - key: sea-of-japan
-  name: the Sea of Japan
+  name: Sea of Japan
   zone: Asia/Tokyo
   authority: recalled
 - key: sea-point
@@ -10913,7 +10985,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: shaksgam-valley
-  name: the Shaksgam Valley
+  name: Shaksgam Valley
   zone: Asia/Shanghai
   in: pk
   kind: region
@@ -11012,7 +11084,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: shatt-al-arab
-  name: the Shatt al-Arab
+  name: Shatt al-Arab
   zone: Asia/Baghdad
   in:
     - iq
@@ -11088,6 +11160,12 @@
   name: Shizuoka
   zone: Asia/Tokyo
   in: jp
+- key: shizuoka-prefecture
+  name: Shizuoka
+  zone: Asia/Tokyo
+  in: jp
+  kind: region
+  authority: recalled
 - key: shkoder
   name: Shkodër
   zone: Europe/Tirane
@@ -11135,7 +11213,7 @@
   zone: Asia/Phnom_Penh
   in: kh
 - key: sierra-maestra
-  name: the Sierra Maestra
+  name: Sierra Maestra
   zone: America/Havana
   in: cu
   authority: recalled
@@ -11320,7 +11398,7 @@
   st: SC
   kind: state
 - key: south-china-sea
-  name: the South China Sea
+  name: South China Sea
   zone: Asia/Manila
   kind: region
   authority: recalled
@@ -11477,12 +11555,9 @@
   st: MN
 - key: st-petersburg
   name: St. Petersburg
+  aliases: [st-petersburg-fl]
   zone: America/New_York
   st: fl
-- key: st-petersburg-fl
-  name: St. Petersburg
-  zone: America/New_York
-  st: FL
 - key: st-thomas
   name: St. Thomas, V.I.
   zone: America/St_Thomas
@@ -11530,7 +11605,7 @@
   zone: Europe/London
   in: uk
 - key: stone-forest
-  name: the Stone Forest
+  name: Stone Forest
   zone: Asia/Shanghai
   in: prc
 - key: stonewall-tx
@@ -11658,7 +11733,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: sutlej-river
-  name: the Sutlej River
+  name: Sutlej River
   zone: Asia/Kolkata
   in:
     - in
@@ -11747,7 +11822,7 @@
   zone: Asia/Taipei
   in: roc
 - key: taiwan-strait
-  name: the Taiwan Strait
+  name: Taiwan Strait
   zone: Asia/Taipei
   in:
     - prc
@@ -12044,7 +12119,7 @@
   zone: Asia/Vientiane
   in: la
 - key: thag-la
-  name: the Thag La
+  name: Thag La
   zone: Asia/Kolkata
   in: in
   region: nefa
@@ -12365,7 +12440,8 @@
   zone: Asia/Ho_Chi_Minh
   in: rvn
 - key: truong-son-range
-  name: the Trường Sơn range
+  name: Trường Sơn Range
+  aliases: [the Trường Sơn range]
   zone: Asia/Vientiane
   in:
     - la
@@ -12490,7 +12566,7 @@
   zone: America/New_York
   st: PA
 - key: urals
-  name: the Urals
+  name: Urals
   zone: Asia/Yekaterinburg
   in: ussr
   kind: region
@@ -12504,7 +12580,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: us-virgin-islands
-  name: the Virgin Islands
+  name: Virgin Islands
   zone: America/Port_of_Spain
   in: us
   authority: recalled
@@ -12977,7 +13053,7 @@
   zone: America/New_York
   st: NY
 - key: western-hills
-  name: the Western Hills
+  name: Western Hills
   zone: Asia/Shanghai
   in: prc
   authority: recalled
@@ -13285,7 +13361,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: xinan-river
-  name: the Xin'an River
+  name: Xin'an River
   zone: Asia/Shanghai
   in: prc
   authority: recalled
@@ -13434,7 +13510,8 @@
   zone: Asia/Shanghai
   in: prc
 - key: yangtze
-  name: the Yangtze
+  name: Yangtze River
+  aliases: [the Yangtze]
   zone: Asia/Shanghai
   in: prc
   authority: recalled
@@ -13553,7 +13630,7 @@
   zone: Asia/Jakarta
   in: id
 - key: yogyakarta-special-region
-  name: the Yogyakarta Special Region
+  name: Yogyakarta Special Region
   zone: Asia/Jakarta
   in: id
   kind: region
@@ -13616,7 +13693,7 @@
   zone: Asia/Shanghai
   in: prc
 - key: yuecheng-reservoir
-  name: the Yuecheng Reservoir
+  name: Yuecheng Reservoir
   zone: Asia/Shanghai
   in: prc
 - key: yueyang

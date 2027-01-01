@@ -137,8 +137,9 @@ def test_a_word_of_a_longer_name(small):
                    ("Marchers in Dallas County, Ala.", "a:place:dallas")]:
         t, ex = tags(small, c)
         assert t == [] and [x[1:3] for x in ex] == [(tag, "a word of a longer name that names another thing")]
-    assert tags(small, "Kennedy at Columbia and Madison; then Dallas.")[0] == [
-        "a:place:columbia", "a:place:madison", "a:place:dallas"]
+    t, ex = tags(small, "Kennedy at Columbia and Madison; then Dallas.")
+    assert t == ["a:place:madison", "a:place:dallas"] and ex[0][2] == about.BARE_WHY      # the university, or a town: to the eye
+    assert tags(small, "Kennedy at Columbia, S.C.")[0] == ["a:place:columbia"]
 
 
 def test_apply_is_idempotent_and_keeps_other_tags(small):

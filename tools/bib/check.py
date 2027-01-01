@@ -448,6 +448,8 @@ def steps(series, only=None):
         ("war-table", "indicators", either("war-table", lambda: M("wartable").problems(s))),
         # the world's oil a year and the posted prices (sources/oil-world.yaml; tools/bib/oilworld.py)
         ("oilworld", "indicators", errors("oilworld", lambda: M("oilworld").problems(s))),
+        # a source's own table, at the entry tagged for it (sources/tables/; tools/bib/plaintable.py)
+        ("plaintable", "tables", errors("plaintable", lambda: M("plaintable").problems(s))),
         # a Congress's maps and rosters, printed at the entry tagged congress:<NN> (congress.py): one entry a Congress
         # (Dec. 24, 2026: 32 entries of January 1961 so tagged made a page of 62 MB)
         ("congress-tag", "tables", errors("congress-tag", lambda: [
