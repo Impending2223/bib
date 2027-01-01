@@ -4,7 +4,17 @@ calendar as written than naming and itemizing documents.").
 
     python3 tools/sequence/follow_sheets.py sheet FROM UNTIL OUT [LEADING [KEEP]]   days '1960-01-01' '1960-01-03': the sheet;
         LEADING a file of the month's leading events' ids; KEEP a pattern of the short ids, where a day is divided
+    python3 tools/sequence/follow_sheets.py days MONTH [N]                the month's days in sheets of about N entries (300)
+    python3 tools/sequence/follow_sheets.py leading MONTH [PATTERN]...    candidates for LEADING: earlier months' entries with
+        eight followers or more; with patterns, the month's own entries whose first 200 letters hold them, five each
+    python3 tools/sequence/follow_sheets.py pairs ANSWERS [WIDTH]         the pairs with both lines, for the session to read
+    python3 tools/sequence/follow_sheets.py strike ANSWERS LOG [-LATER[:EARLIER]] [LATER:OLD=NEW] [+LATER:EARLIER:WORDS]...
+        ANSWERS less the pairs struck, with those given another leader and those added, to ANSWERS's name in .ok.tsv;
+        what was struck or changed is added to LOG
     python3 tools/sequence/follow_sheets.py apply NAME BY ANSWERS...      inbox/NAME.yaml, and the pairs refused
+
+An answers file is named for its days, `1960-02-01-03.tsv`: the month is read from the name. How a month is done, from
+the sheets to the merge: notes/sequence/2027/README.md.
 
 STYLE
 1. The sheet: the entries dated to a day, each by its id less "cal.1960-01-" ("04.laos-9"), its time if it has one (in
@@ -44,6 +54,10 @@ Write the pairs where the later entry must come after the earlier one, by what t
 4. Support of a bill, or a vote on it, after its introduction or first appearance; an act after the decision or meeting that ordered it; a signing after its talks; an arrival after the departure.
 
 An entry marked "(part of X)" already stands under X: never pair it with X, nor as the later entry with anything outside X; only with another part of X. Where an entry answers or reports a part of X, give X as the earlier.
+
+Look above all for these, which are often left unlinked: an entry that only goes on with the one before it (its line names no new occasion, or begins "He adds", "Asked", "The same", "Also", "On Berlin, Dulles:", or takes for granted a name or thing the other has just told); and every entry that depends on the Forand bill (H.R. 4700, health insurance for the aged through Social Security), which follows `cal.1960-01-01.medicare-2`, the bill's first appearance, or a nearer entry that tells the stage it speaks of.
+
+Where several entries tell of one event, the earlier of your pair is the entry that tells the event itself, not another reaction to it or report of it.
 
 Never because two entries are on the same subject, or because one is likely to be first. If the lines give no logical order, write nothing. A list beside another list (the chairmen; the ranking members) has no order, nor have a news service's separate forecasts on separate subjects. Two articles in one day's newspaper have no order unless one speaks of the other. Do not repeat a pair already given by "<-", nor one a chain already gives. The later entry cannot be dated before the earlier. Where no "earlier:" line names the thing an entry clearly answers or reports, you may look for it once with `./bib find WORDS` (add `-l cal --until 1960-01`); do not look for more than about ten in all, and read no source.
 
@@ -96,7 +110,7 @@ def sheet(ents, a, b, out, leading=None, keep=None):
         for i in (open(leading, encoding="utf-8").read().split() if leading else []):
             e = idx.get(pre + i) or idx[i]
             if str(e["date"]) < a:
-                f.write(f"  {i} | {line(e)[:160]}\n")
+                f.write(f"  {short(e['id'])} | {line(e)[:160]}\n")
         last = None
         for e in days:
             d = str(e["date"])
@@ -118,9 +132,106 @@ def sheet(ents, a, b, out, leading=None, keep=None):
     print(out, len(days), "entries", os.path.getsize(out), "bytes")
 
 
-def apply(ents, name, by, files):
+NAMED = re.compile(r"(\d{4}-\d\d)-\d\d-\d\d")
+
+
+def month_of(fn):
+    m = NAMED.match(os.path.basename(fn))
+    if not m:
+        sys.exit(f"{fn}: an answers file is named for its days, 1960-02-01-03.tsv")
+    return m[1]
+
+
+def finder(ents):
     idx = {e["id"]: e for e in ents}
     alias = {a: e["id"] for e in ents for a in store.as_list(e.get("aliases"))}
+
+    def full(x, month):
+        x = x.strip()
+        for i in (x, f"cal.{x}", f"cal.{month}-{x}"):
+            if i in idx or i in alias:
+                return alias.get(i, i)
+        return None
+    return idx, full
+
+
+def days(ents, month, n=300):
+    c = collections.Counter(str(e["date"]) for e in ents if DAY.match(str(e.get("date"))) and str(e["date"])[:7] == month)
+    run, had = [], 0
+    for d in sorted(c) + [None]:
+        if run and (d is None or had + c[d] > int(n) * 1.15):
+            print(run[0], run[-1], f"{run[0]}-{run[-1][8:]}", had)
+            run, had = [], 0
+        if d:
+            run.append(d)
+            had += c[d]
+
+
+def leading(ents, month, *patterns):
+    """The entries of earlier months with eight followers or more; with patterns, the month's entries whose lines hold them."""
+    idx = {e["id"]: e for e in ents}
+    if patterns:
+        for p in patterns:
+            hits = [e for e in ents if DAY.match(str(e.get("date"))) and str(e["date"])[:7] == month and not e.get("part_of") and re.search(p, line(e)[:200])]
+            print("==", p, len(hits))
+            for e in sorted(hits, key=lambda e: (str(e["date"]), natural(e["id"])))[:5]:
+                print(f"{e['id'][5 + len(month):]} | {line(e)[:130]}")
+        return
+    fol = collections.Counter(f for e in ents if str(e.get("date"))[:7] < month for f in map(str, store.as_list(e.get("follows"))))
+    for i, n in fol.most_common():
+        if n >= 8 and i in idx and DAY.match(str(idx[i].get("date"))) and str(idx[i]["date"])[:7] < month:
+            print(f"{i} | {n} | {line(idx[i])[:120]}")
+
+
+def pairs(ents, fn, width=95):
+    """Each later entry once, its leaders under it; a leader's line is printed the first time only."""
+    idx, full = finder(ents)
+    w, month, seen, last = int(width), month_of(fn), set(), None
+    for ln in open(fn, encoding="utf-8"):
+        p = ln.rstrip("\n").split("\t")
+        if len(p) < 3:
+            print("??", ln.rstrip())
+            continue
+        a, b = full(p[0], month), full(p[1], month)
+        if p[0] != last:
+            print(f"{p[0]}: {line(idx[a])[:w] if a else '???'}")
+        last = p[0]
+        print(f"  <- {p[1]}{'' if b in seen else ': ' + (line(idx[b])[:w - 15] if b else '???')}  ({p[2][:80]})")
+        seen.add(b)
+
+
+def strike(fn, log, *args):
+    out, used, done = [], set(), []
+    st = [a[1:] for a in args if a[0] == "-"]
+    mv = dict(a.split("=", 1) for a in args if a[0] not in "-+")
+    for ln in open(fn, encoding="utf-8"):
+        p = ln.rstrip("\n").split("\t")
+        if len(p) < 3:
+            continue
+        k = p[0] + ":" + p[1]
+        h = next((x for x in st if x in (p[0], k)), None)
+        if h:
+            used.add(h)
+            done.append(p[:3] + ["struck"])
+            continue
+        if k in mv:
+            used.add(k)
+            done.append(p[:3] + ["re-pointed to " + mv[k]])
+            p[1] = mv[k]
+        out.append(p[:3])
+    for a in args:
+        if a[0] == "+":
+            out.append(a[1:].split(":", 2))
+            done.append(out[-1] + ["added by the session"])
+    with open(fn[:-4] + ".ok.tsv", "w", encoding="utf-8") as f:
+        f.write("".join("\t".join(p) + "\n" for p in out))
+    with open(log, "a", encoding="utf-8") as f:
+        f.write("".join("\t".join(p) + "\n" for p in done))
+    print(len(out), "kept;", len(done), "struck, changed or added; not found:", sorted((set(st) | set(mv)) - used) or "none")
+
+
+def apply(ents, name, by, files):
+    idx, full = finder(ents)
     lead = {i: set(map(str, store.as_list(e.get("follows")))) for i, e in idx.items()}
 
     def up(i, skip=None):
@@ -132,20 +243,13 @@ def apply(ents, name, by, files):
                 todo += lead.get(x, ())
         return seen
 
-    def full(x, month):
-        x = x.strip()
-        for i in (x, f"cal.{x}", f"cal.{month}-{x}"):
-            if i in idx or i in alias:
-                return alias.get(i, i)
-        return None
-
     new, no = {}, []
     for fn in files:
         for ln in open(fn, encoding="utf-8"):
             p = ln.rstrip("\n").split("\t")
             if len(p) < 3 or p[0].startswith("#"):
                 continue
-            a, b = full(p[0], "1960-01"), full(p[1], "1960-01")
+            a, b = full(p[0], month_of(fn)), full(p[1], month_of(fn))
             if not a or not b or a == b:
                 no.append((p, "no such entry"))
                 continue
@@ -197,8 +301,9 @@ def apply(ents, name, by, files):
 
 
 if __name__ == "__main__":
-    E = [e for _, e in store.Series(ROOT).lists["cal"].entries()]
-    if sys.argv[1] == "sheet":
-        sheet(E, *sys.argv[2:7])
+    what, rest = sys.argv[1], sys.argv[2:]
+    if what == "strike":
+        strike(*rest)
     else:
-        apply(E, sys.argv[2], sys.argv[3], sys.argv[4:])
+        E = [e for _, e in store.Series(ROOT).lists["cal"].entries()]
+        {"sheet": sheet, "days": days, "leading": leading, "pairs": pairs, "apply": lambda E, n, by, *f: apply(E, n, by, f)}[what](E, *rest)
