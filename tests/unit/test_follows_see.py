@@ -101,3 +101,22 @@ def test_the_page_shows_it(cal):
     _, sec, b = series.get(B)
     li = build.entry_html(series, lst, sec, b, build.list_text_html(series, "cal"), rubric="")
     assert f'href="#{A}">Aug. 4</a>' in li
+
+
+def test_many_followers_are_folded(cal):
+    series, lst = cal
+    a = entry(series, A)
+    a["follows"] = ["cal.1961-08-03.soviet-union"]
+    others = [e for _, e in lst.entries() if e["id"] not in (A, B) and str(e.get("date")) > "1961-08-04"
+              and len(str(e.get("date"))) == 10 and not e.get("follows")][:dayorder.MANY]
+    for e in others[:-1]:
+        e["follows"] = [A]
+    dayorder._SEE.clear()
+    assert "entries that follow" not in dayorder.see_sentence(lst, a)      # MANY of them, with B: all shown
+    others[-1]["follows"] = [A]
+    dayorder._SEE.clear()
+    html = dayorder.folded_runs(dayorder.see_sentence(lst, a))
+    assert html.startswith("See [[cal.1961-08-03.soviet-union]]; <details class=\"seel\"><summary>"
+                           f"{dayorder.MANY + 1} entries that follow</summary> [[")
+    assert html.endswith("]]</details>.") and html.count("[[") == dayorder.MANY + 2
+    assert dayorder.see_sentence(lst, others[-1]).startswith(f"See [[{A}]]")      # and back, in full

@@ -791,6 +791,11 @@ entries:
     c: Budapest. Tito, breaking his journey the same evening, dines with Kádár; the meeting is described as "cordial and friendly".
     n: '[[w.keesings-contemporary-archives]], 19207 (item A). Names: Tito, Kádár. Check: the hour.'
     tags: [name:tito-josip-broz, name:kadar-janos, ok:fields-time, a:place:budapest]
+    time_range:
+      - 1962-12-02T18:00Z
+      - 1962-12-02T21:00Z
+    time_band: evening
+    time_zone: Europe/Budapest
   - id: cal.1962-12-02.france
     when: Dec. 2
     date: '1962-12-02'
@@ -1750,13 +1755,13 @@ entries:
         - 'w.danhui-1959-1973 69 n.139, 70 n.140: 6, 7, 4, 5, 3'
         - 'w.mao-zedong-zhuan V, ch. 71: 5'
         - 'w.qian-xiangli-lishi-de-bianju 341: 7, 5'
-    tags: [polity:prc, name:novotny-antonin, name:brezhnev-leonid, a:place:prague, a:polity:al, a:polity:cu, a:polity:yu]
+    tags: [polity:prc, name:novotny-antonin, name:brezhnev-leonid, a:place:prague, a:polity:al, a:polity:cu, a:polity:yu, i:polity:in]
   - id: cal.1962-12-04.soviet-union-2
     when: Dec. 4–8
     date: '1962-12-04'
     place: prague
     thread: soviet-union
-    also: [china-leadership, comecon, czechoslovakia]
+    also: [china-leadership, comecon, czechoslovakia, korea]
     c: 'Prague.{1} The head of the Korean delegation to the Czechoslovak congress will not join in the attack on China: if a party''s attitude to the CPSU is a measure of its internationalism, he says, so is its attitude to the CCP.{2} Some delegates reprove him for it.{3}'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 511 ("stepped forward" (挺身而出) in his greeting and did not agree to the attacks on the CCP, which he said greatly harmed the common cause of the working class of every country); [[w.luthi-sino-soviet-split]], 231 (the Koreans); [[w.danhui-1959-1973]], 69, 70 n.140. Made public: [[w.lengxi-shinian-lunzhan-1956-1966]], 511 (1999; marking not seen). See [[cal.1962-12-04.soviet-union]]. Check: the day: Wu gives none; during the congress, Dec. 4–8. The head''s name is not given.'
     src:
@@ -3775,7 +3780,7 @@ entries:
     thread: berlin-and-vienna
     c: 'Bundy to Kennedy, on Mikoyan''s word that the Russians await "constructive proposals from the U.S." on Berlin: "I suspect he may have to wait quite a while."'
     n: '[[w.beschloss-crisis-years]], 570. Made public: [[w.beschloss-crisis-years]] (1991). To check: Bundy to Kennedy, Dec. 7, 1962, JFK Library (cited by [[w.beschloss-crisis-years]], 570). See [[cal.1962-11-29.missile-crisis]]. Names: Bundy, Kennedy, Mikoyan.'
-    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:mikoyan-anastas, a:place:berlin]
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:mikoyan-anastas, a:place:berlin, i:polity:ussr]
   - id: cal.1962-12-07.middle-east-yemen
     when: Dec. 7
     date: '1962-12-07'
@@ -4280,7 +4285,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 518: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 344–45: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: 1'
-    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+lk, a:place:colombo, a:polity:prc]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+lk, a:place:colombo, a:polity:prc, i:polity:in]
   - id: cal.1962-12-09.china
     when: Dec. 9
     date: '1962-12-09'
@@ -4931,7 +4936,7 @@ entries:
     date: '1962-12-10'
     place: london
     thread: berlin-and-vienna
-    also: [britain, soviet-union]
+    also: [britain, soviet-union, united-nations]
     c: 'London. Soldatov puts to Home Khrushchev''s proposal: West Berlin a free demilitarized city under the UN flag; peace treaties with both German states ruling out border changes; Western troops replaced by UN police of American, British, French and other contingents, cut by a quarter yearly to none in four years; UN duties toward West Berlin, its headquarters moved there. Cuba ended peacefully, other crises need not. Home reads it as meant to discourage hope of better terms since Cuba.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 498, 2108–09 n.8 (Ritter''s note, Dec. 10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter''s note, VS-Bd. 3501 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 498, 2108 n.8). Names: Soldatov, Home, Khrushchev. Check: the day of the proposal.'
     tags: [name:soldatov-aleksandr-andreevich, name:douglas-home-alec, name:khrushchev-nikita-s, a:place:london, a:place:west-berlin, a:polity:cu, a:polity:fr]
@@ -5160,7 +5165,7 @@ entries:
     also: [south-asia, china-zhou-foreign]
     c: Zhou Enlai at the Central Newsreel Studio views the documentary *The Truth About the Sino-Indian Boundary Question*.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 519 (Dec. 11, 1962). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, i:polity:in]
   - id: cal.1962-12-11.china-leadership-2
     when: Dec. 11
     date: '1962-12-11'
@@ -5299,6 +5304,7 @@ entries:
   - id: cal.1962-12-11.latin-america
     when: Dec. 11
     date: '1962-12-11'
+    time: 1962-12-11T15:45Z
     place: paris
     thread: latin-america-argentina
     also: [france]
@@ -5310,6 +5316,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 421: 1'
         - 'w.ddf-1962 II, no. 190, 501–02: 2'
     tags: [name:de-gaulle-charles, name:aramburu-pedro-eugenio, name:peron-juan-domingo, a:polity:ar]
+    time_zone: Europe/Paris
   - id: cal.1962-12-11.soviet-union
     when: Dec. 11
     date: '1962-12-11'
@@ -5383,7 +5390,7 @@ entries:
     part_of: cal.1962-12-11.europe-and-the-alliance-2
     c: 'Laloy: the other camp is shaken deeper; its unity, built on authority and discipline, crumbles; China has moved, and the Indian war may push Russia the desired way, or upset non-communist Asia against the West.'
     n: '[[w.ddf-1962]], II, no. 189, 499. Made public: [[w.ddf-1962]] (1999). Names: Laloy.'
-    tags: [name:laloy-jean-leonard, a:polity:prc, a:polity:ussr]
+    tags: [name:laloy-jean-leonard, a:polity:prc, a:polity:ussr, i:polity:in]
   - id: cal.1962-12-11.europe-and-the-alliance-6
     when: Dec. 11
     date: '1962-12-11'
@@ -5793,7 +5800,7 @@ entries:
     part_of: cal.1962-12-12.soviet-union
     c: Khrushchev, to the Supreme Soviet, asks of the Sino-Indian conflict why China's army, now withdrawn, had advanced from its positions at the start.
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 499, 504 (Khrushchev''s speech to the Supreme Soviet, Dec. 12; Wu reads it as a reversal of his stand of Oct. 13 and of the *Pravda* editorial of Oct. 25, which had backed China, and as the start of a new wave against China); [[w.mao-zedong-zhuan]], V, ch. 71 (Dec. 12: Khrushchev at the Supreme Soviet blames China for its stand in the Sino-Indian conflict and the Caribbean crisis, the signal for another round of attacks on the CCP). Names: Khrushchev.'
-    tags: [polity:prc, name:khrushchev-nikita-s, a:polity:prc]
+    tags: [polity:prc, name:khrushchev-nikita-s, a:polity:prc, i:polity:in]
   - id: cal.1962-12-12.china-leadership
     when: Dec. 12
     date: '1962-12-12'
@@ -6003,6 +6010,7 @@ entries:
     date: '1962-12-12'
     place: paris
     thread: france
+    also: [united-nations]
     c: 'Paris. De Gaulle''s message to Carneiro, president of UNESCO''s twelfth General Conference, at its close: France salutes the work of 113 states'' delegations for research and education, above all for developing peoples.'
     n: '[[w.gaulle-discours-et-messages-vol]], 50; [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (the message). Names: de Gaulle, Carneiro.'
     tags: [name:de-gaulle-charles, name:paulo-carneiro, a:place:paris, a:polity:fr]
@@ -6029,6 +6037,10 @@ entries:
         - 'w.ddf-1962 II, no. 192, 511: 2'
         - 'w.ddf-1962 II, no. 192, 511–17: 3'
     tags: [name:de-gaulle-charles, name:rusk-dean, a:polity:fr, a:polity:cu, a:place:berlin, a:polity:ussr]
+    time_range:
+      - 1962-12-12T14:30Z
+      - 1962-12-12T15:35Z
+    time_zone: Europe/Paris
   - id: cal.1962-12-12.ghana
     when: By Dec. 12
     date: '1962-12-12'
@@ -6081,7 +6093,7 @@ entries:
     part_of: cal.1962-12-12.france-3
     c: 'Rusk on the U.S. plane lost over Cuba: unsure whether a ground-to-air weapon or another plane, a large explosion nearby having destroyed it, the plane, unlike the one downed over the U.S.S.R. in May 1960, not hit directly; even without the arms Castro remains; Mikoyan was affable but vague at Washington; his talks with Castro were bitter, the Russians having to take back bombers already handed over, and the two reportedly did not speak for ten days.'
     n: '[[w.ddf-1962]], II, no. 192, 505 and 505 n.3. Made public: [[w.ddf-1962]] (1999). Names: Castro, Couve de Murville, Mikoyan, Rusk.'
-    tags: [name:rusk-dean, name:couve-de-murville-maurice, name:mikoyan-anastas, name:castro-fidel, a:polity:cu, a:place:washington]
+    tags: [name:rusk-dean, name:couve-de-murville-maurice, name:mikoyan-anastas, name:castro-fidel, a:polity:cu, a:place:washington, i:polity:ussr]
   - id: cal.1962-12-12.missile-crisis-settlement-3
     when: Dec. 12
     date: '1962-12-12'
@@ -6119,7 +6131,7 @@ entries:
     part_of: cal.1962-12-12.france-3
     c: Rusk has raised it only in general terms with Dobrynin and wants no doubt about indirect aid, caring more for the annex than the declaration; the Russians give their satellites no arms, he says, and no aid to China, Bohlen thinking they do help the satellites.
     n: '[[w.ddf-1962]], II, no. 192, 507. Made public: [[w.ddf-1962]] (1999). Names: Alphand, Bohlen, Couve de Murville, Dobrynin, Rusk.'
-    tags: [name:rusk-dean, name:dobrynin-anatoly, name:bohlen-charles-e, name:couve-de-murville-maurice, name:alphand-herve, a:polity:prc]
+    tags: [name:rusk-dean, name:dobrynin-anatoly, name:bohlen-charles-e, name:couve-de-murville-maurice, name:alphand-herve, a:polity:prc, i:polity:ussr]
   - id: cal.1962-12-12.european-community
     when: Dec. 12
     date: '1962-12-12'
@@ -6175,7 +6187,7 @@ entries:
     part_of: cal.1962-12-12.france-3
     c: Neither expects much of the NATO meeting; Rusk will speak of Cuba the next day, deny that talks with the Russians there have spread to Berlin or disarmament, and awaits Khrushchev's Supreme Soviet speech; Bohlen expects the China quarrel aired; Rusk will raise Berlin contingency plans among the Four and expects the Russians to stop testing on Jan. 1.
     n: '[[w.ddf-1962]], II, no. 192, 510–11. Made public: [[w.ddf-1962]] (1999). Names: Bohlen, Couve de Murville, Khrushchev, Rusk.'
-    tags: [name:couve-de-murville-maurice, name:rusk-dean, name:bohlen-charles-e, name:khrushchev-nikita-s, a:polity:cu, a:place:berlin, a:polity:prc]
+    tags: [name:couve-de-murville-maurice, name:rusk-dean, name:bohlen-charles-e, name:khrushchev-nikita-s, a:polity:cu, a:place:berlin, a:polity:prc, i:polity:ussr]
   - id: cal.1962-12-12.missile-crisis-settlement-4
     when: Dec. 12
     date: '1962-12-12'
@@ -6602,7 +6614,7 @@ entries:
     part_of: cal.1962-12-13.berlin-and-vienna
     c: 'Rusk wants the Four to look again at their negotiating positions on Berlin and Germany, to present them publicly: a lasting German settlement, the 1959 Geneva peace plan to be reviewed; a Berlin arrangement on the 1959 lines, or on present facts (access, forces, all Berlin), with offers covering the whole city so the Russians do not confine talk to West Berlin, or a modus vivendi like that put to Gromyko in spring and July; the ambassadorial group is to take it up.'
     n: '[[w.ddf-1962]], II, no. 194, 520–21. [[w.akten-zur-auswartigen-politik]], no. 482, 2058–59. Made public: [[w.ddf-1962]] (1999). Names: Gromyko, Rusk.'
-    tags: [name:rusk-dean, name:gromyko-andrei, a:place:berlin, a:place:geneva, a:place:west-berlin]
+    tags: [name:rusk-dean, name:gromyko-andrei, a:place:berlin, a:place:geneva, a:place:west-berlin, i:polity:ussr]
   - id: cal.1962-12-13.africa-algeria-morocco-4
     when: Dec. 13
     date: '1962-12-13'
@@ -7713,7 +7725,7 @@ entries:
         - 'w.westad-introduction 28: 2'
         - 'w.qian-xiangli-lishi-de-bianju 344: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 422: 2'
-    tags: [polity:prc, a:place:peking, a:polity:al, a:polity:prc, a:polity:cu, a:polity:hu, a:polity:cs, ok:fields-time]
+    tags: [polity:prc, a:place:peking, a:polity:al, a:polity:prc, a:polity:cu, a:polity:hu, a:polity:cs, ok:fields-time, i:polity:in]
   - id: cal.1962-12-15.china-four-cleanups
     when: Dec. 15
     date: '1962-12-15'
@@ -7821,7 +7833,7 @@ entries:
     part_of: cal.1962-12-15.france
     c: 'Macmillan: after Cuba, the Sino-Indian war and the quarrel with China, Khrushchev is a new Neville Chamberlain and speaks only of peace; de Gaulle was right to wait and to aim at Westernizing the Soviet Union; a detente with Europe is possible in the long run and Europe''s task. Khrushchev nearly succeeded in Cuba, three or four weeks short, and gave way only because the Americans could take the island with conventional arms; Berlin is the reverse. Kennedy showed his qualities; use the respite for an accord.'
     n: '[[w.ddf-1962]], II, no. 200, 536–37. Macmillan: America had three minutes, not fifteen, to learn of launches against Washington; the Russo-American nuclear balance may be restored and the world be at the brink again. Made public: [[w.ddf-1962]] (1999). Names: Macmillan, Khrushchev, Kennedy, de Gaulle, Chamberlain.'
-    tags: [name:macmillan-harold, name:khrushchev-nikita-s, name:kennedy-john-f, name:de-gaulle-charles, name:chamberlain-neville, a:polity:cu, a:polity:prc, a:polity:ussr, a:place:berlin]
+    tags: [name:macmillan-harold, name:khrushchev-nikita-s, name:kennedy-john-f, name:de-gaulle-charles, name:chamberlain-neville, a:polity:cu, a:polity:prc, a:polity:ussr, a:place:berlin, i:polity:in]
   - id: cal.1962-12-15.europe-and-the-alliance-2
     when: Dec. 15
     date: '1962-12-15'
@@ -7833,7 +7845,7 @@ entries:
     part_of: cal.1962-12-15.france
     c: 'De Gaulle: Cuba surprised him, Khrushchev''s temerity, American ignorance, the quick response, the quick retreat; Khrushchev wanted no war but blackmail, chiefly over Berlin, and failed; now it is plain the Russians will not start a war and the United States will not, so none for some time. Britain and France can organize. A general negotiation stays impossible; if Khrushchev showed new intentions, they might propose something on Germany.'
     n: '[[w.ddf-1962]], II, no. 200, 536–37. Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Khrushchev.'
-    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, a:polity:cu, a:place:berlin, a:polity:us, a:polity:uk, a:polity:fr]
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, a:polity:cu, a:place:berlin, a:polity:us, a:polity:uk, a:polity:fr, i:polity:ussr]
   - id: cal.1962-12-15.europe-and-the-alliance-3
     when: Dec. 15
     date: '1962-12-15'
@@ -8134,7 +8146,7 @@ entries:
     also: [britain, europe-and-the-alliance, european-community]
     c: 'Rambouillet, second sitting, 10 to 11:30 a.m.: de Gaulle and Macmillan on defense, NATO, Europe''s political organization, Britain''s entry and agriculture, the Congo and the British nuclear force; then briefly on the Sino-Indian dispute, Cambodia''s neutrality, the danger of Chinese expansion in Southeast Asia, Latin America, the Red Sea, the Arab world and North Africa.'
     n: '[[w.ddf-1962]], II, no. 200, 545–49. Very secret. The brief review is listed by title only (549, N.B.). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-12-15.france]]. Names: de Gaulle, Macmillan.'
-    tags: [name:de-gaulle-charles, name:macmillan-harold, a:place:rambouillet, a:polity:uk, a:polity:zr, a:polity:kh, a:place:red-sea, a:polity:prc]
+    tags: [name:de-gaulle-charles, name:macmillan-harold, a:place:rambouillet, a:polity:uk, a:polity:zr, a:polity:kh, a:place:red-sea, a:polity:prc, i:polity:in]
     time_zone: Europe/Paris
   - id: cal.1962-12-16.europe-and-the-alliance-3
     when: Dec. 16
@@ -8453,7 +8465,7 @@ entries:
         - 'w.beschloss-crisis-years 560: 4'
         - 'w.odonnell-johnny-we-hardly-knew 391: 2'
         - 'w.chang-friends-and-enemies 235 n.12: 5'
-    tags: [name:kennedy-john-f, a:polity:ussr, a:polity:cu, a:polity:prc]
+    tags: [name:kennedy-john-f, a:polity:ussr, a:polity:cu, a:polity:prc, i:polity:in]
     short: '"After Two Years"'
   - id: cal.1962-12-17.georgia-atlanta
     when: Dec. 17–18
@@ -9764,7 +9776,7 @@ entries:
     when: Dec. 18
     date: '1962-12-18'
     thread: west-germany
-    also: [grains]
+    also: [grains, european-community]
     c: The Common Market's management committee for grain fixes a marketing amount of up to DM 32 a ton for flour exports to third countries, for the first half of 1963.
     n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.18. See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-5]].'
     tags: [polity:de, polity:eec]
@@ -9987,7 +9999,7 @@ entries:
     date: '1962-12-18'
     place: moscow
     thread: trade
-    also: [soviet-union, west-germany]
+    also: [soviet-union, west-germany, europe-and-the-alliance]
     c: Borisov, Soviet Deputy Foreign Trade Minister, asks Ambassador Groepper on a courtesy call whether Bonn means to go on trading and keep the trade agreement, German pipe suppliers having said Bonn will ban welded pipe on NATO's demand. The Soviet Union had not meant to buy many pipes and took them only on Scherpenberg's urging; worse economic relations would add to bad political ones, German workers would be laid off and others would deliver. Borisov cannot think the Germans will bow to a NATO dictate. Groepper says he is not informed on the pipes.
     n: '[[w.akten-zur-auswartigen-politik]], no. 493, 2088–89. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Scherpenberg denies it (see [[cal.1962-12-21.trade]]). Names: Borisov, Groepper, Scherpenberg.'
     tags: [name:borisov-sergei-a, name:groepper-horst, name:scherpenberg-albert-h-van, a:place:bonn, a:polity:ussr]
@@ -10507,6 +10519,7 @@ entries:
     date: '1962-12-20'
     place: nyc
     thread: middle-east-johnson-plan
+    also: [united-nations]
     c: 'General Assembly Resolution 1856 (XVII): thanks to the PCC for its efforts under paragraph 11 of Resolution 194 (III), and a request to continue them with the states concerned. UNRWA''s mandate extended to June 30, 1965.'
     n: '[A/RES/1856 (XVII)](https://documents.un.org/doc/RESOLUTION/GEN/NR0/193/64/PDF/NR019364.PDF) (1200th plenary meeting). See [[cal.1961-08-21.middle-east-johnson-plan]].'
     short: Resolution 1856
@@ -11084,7 +11097,7 @@ entries:
     date: '1962-12-21'
     place: bonn
     thread: west-germany
-    also: [defense]
+    also: [defense, europe-and-the-alliance]
     c: Scheske writes into the draft circular that the NATO requirements exceed West Germany's means in money and men; Müller-Roschach strikes it out.
     n: '[[w.akten-zur-auswartigen-politik]], no. 496, 2101 n.32. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Scheske, Müller-Roschach. Check: the place; the day, within the drafting.'
     tags: [name:ulrich-scheske, name:herbert-muller-roschach, a:polity:de]
@@ -13235,7 +13248,7 @@ entries:
     thread: congo
     c: General Truman, chief of the American military mission in the Congo, spends some hours at Elisabethville, inspecting UN positions with the Indian generals Prem Chand and Noronha, Mathu and the American consul Dean; secret talks follow at UN headquarters. After Truman's visit and under Sherry's pressure, Mathu takes a step de Beauvais calls regrettable.
     n: '[[w.ddf-1962]], II, no. 213, 592–93 ("hier matin"). Made public: [[w.ddf-1962]] (1999). Names: Truman, Prem Chand, Noronha, Mathu, Dean, Sherry, de Beauvais. Check: what Mathu''s step was (reported by a telegram not printed here).'
-    tags: [name:truman-louis-w, name:prem-chand-dewan, name:r-c-v-noronha, name:mathu-eliud-w, name:dean-jonathan, name:sherry, name:de-beauvais, a:polity:zr, a:place:elisabethville]
+    tags: [name:truman-louis-w, name:prem-chand-dewan, name:r-c-v-noronha, name:mathu-eliud-w, name:dean-jonathan, name:sherry, name:de-beauvais, a:polity:zr, a:place:elisabethville, i:polity:in]
     time_band: morning
     time_range:
       - 1962-12-26T04:00Z
@@ -13393,7 +13406,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 346: all'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal, a:place:peking, a:polity:prc]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal, a:place:peking, a:polity:prc, i:polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-27.china-leadership-4
     when: Dec. 27
@@ -13763,6 +13776,7 @@ entries:
     date: '1962-12-28'
     place: peking
     thread: china-foreign
+    also: [korea]
     c: The CPPCC auditorium 政协礼堂, Peking 北京. Peng Zhen 彭真 at the capital's meeting against the U.S.-directed "Korea–Japan talks" and the plot of a northeast Asian aggressive bloc, in support of the Korean people's struggle against U.S. aggression and for peaceful reunification.
     n: '[[w.peng-zhen-nianpu-1902]], IV, 234–35; [[w.chen-yi-nianpu]], 947 (Dec. 28, 1962, afternoon; Chen Yi at the meeting against the American plot of a Northeast Asian bloc and for Korea''s struggle against the "ROK–Japan talks"). The words: 下午 (IV, 234–35). Made public: [[w.chen-yi-nianpu]], 947 (1995; marking not seen). Names: Peng Zhen.'
     src:
@@ -13808,7 +13822,7 @@ entries:
     date: '1962-12-28'
     place: nyc
     thread: missile-crisis-settlement
-    also: [soviet-union]
+    also: [soviet-union, united-nations]
     part_of: cal.1962-12-28.missile-crisis-settlement
     c: 'McCloy''s draft covering letter told U Thant of progress on the "offensive weapons" brought to Cuba, enclosed Kennedy''s two messages, referred to the Oct. 27 statement and Nov. 20 remarks, and asked the Council to drop the question. Kuznetsov rejected it: the reservations were not in the Oct. 27–28 agreement, and Rusk''s and Bundy''s remarks and the returned invaders'' press campaign only heated matters. McCloy: an unconditional no-invasion pledge would free Havana to commit aggression against Latin states. Washington would likely send nothing without agreement, so he offered a short joint letter closing the talks.'
     n: 'Kuznetsov to Moscow, the cipher telegram. [[w.prezidium-tsk-kpss-1954]], III, 422–25 (doc. 276.4.2). Made public: 2008. Names: U Thant, McCloy, Kuznetsov, Rusk, Bundy.'
@@ -14284,6 +14298,7 @@ entries:
     when: Dec. 29
     date: '1962-12-29'
     thread: china-foreign
+    also: [korea]
     c: Chen Yi 陈毅, with Dong Biwu 董必武 and Lu Dingyi 陆定一, receives the Korean cultural and art delegation led by "Han Zhenmin" 韩镇民.
     n: '[[w.chen-yi-nianpu]], 948. Made public: [[w.chen-yi-nianpu]], 948 (1995; marking not seen). See [[cal.1962-12-28.china-leadership-2]]. Names: Chen Yi, Dong Biwu, Lu Dingyi.'
     tags: [polity:prc, polity:dprk, name:chen-yi, name:dong-biwu, name:lu-dingyi, ok:fields-place]
@@ -14307,7 +14322,7 @@ entries:
     date: '1962-12-29'
     place: peking
     thread: china-foreign
-    also: [china-propaganda]
+    also: [china-propaganda, korea]
     follows:
       - cal.1962-12-29.china-leadership-8
     c: Chen Yi 陈毅 at the Peking People's Art Theater's 北京人民艺术剧院 opening night of the Korean play *The Red Propagandist* 红色宣传员 in the Capital Theater 首都剧场; on the stage after with Dong Biwu 董必武 and Lu Dingyi 陆定一.
@@ -14705,7 +14720,7 @@ entries:
       c: 875149b0
       rows:
         - 'w.zhou-enlai-waijiao-huodong 346–47: all'
-    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc+lk, a:place:peking, a:place:colombo, a:polity:prc, name:a-b-perera]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc+lk, a:place:peking, a:place:colombo, a:polity:prc, name:a-b-perera, i:polity:in]
     time_range:
       - 1962-12-30T04:00Z
       - 1962-12-30T10:00Z
@@ -14878,7 +14893,7 @@ entries:
     date: '1962-12-30'
     place: moscow
     thread: missile-crisis-settlement
-    also: [soviet-union, cuba]
+    also: [soviet-union, cuba, united-nations]
     part_of: cal.1962-12-30.soviet-union
     c: Kuznetsov is to press McCloy to drop from any covering letter the White House statement of Oct. 27 and Kennedy's of Nov. 20, which would weaken the agreement of the exchanged letters, else refuse; failing that, to offer a short joint letter to U Thant confirming the agreement without reservations, thanking him and hoping for further efforts, its text given; to agree it with Lechuga; the item may leave the Security Council's agenda but be raised again.{1} Prepared by Gromyko, Khrushchev and Mikoyan.{2}
     n: '[[w.prezidium-tsk-kpss-1954]], III, 419–21 (doc. 276.4.1); [[w.prezidium-tsk-kpss-1954]], III, 419 (P 75/IV, note а). Made public: 2008. Names: Kuznetsov, McCloy, Kennedy, U Thant, Lechuga, Gromyko, Khrushchev, Mikoyan.'
@@ -15142,7 +15157,7 @@ entries:
       c: a2b9c24c
       rows:
         - 'w.poole-joint-chiefs-of-staff 262: all'
-    tags: [name:u-thant, a:place:kamina, a:place:jadotville]
+    tags: [name:u-thant, a:place:kamina, a:place:jadotville, i:polity:in]
     time_range:
       - 1962-12-31T14:00Z
       - 1962-12-31T22:00Z
@@ -15441,7 +15456,7 @@ entries:
         - 'w.chen-yi-nianpu 948: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 236: 1'
         - 'w.renmin-ribao [Jan. 1, 1963, 1]: 2'
-    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, name:he-long, name:chen-yi, name:luo-ruiqing, a:place:peking, a:polity:prc]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, name:he-long, name:chen-yi, name:luo-ruiqing, a:place:peking, a:polity:prc, i:polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1962-12.soviet-union
     when: Dec.
@@ -15812,7 +15827,7 @@ entries:
       - cal.1962-12-02.china-polemic
     c: Rome. Kozlov praises the "creative Marxism" of the party's Theses, repeats the Soviet line on Cuba and the Sino-Indian clash, and rebukes the Albanians again, without naming the Chinese.
     n: '[[w.watt-survey-of-international-affairs]], 316. Names: Kozlov. Check: the day of the speech.'
-    tags: [name:kozlov-frol-r, a:place:rome, a:polity:cu]
+    tags: [name:kozlov-frol-r, a:place:rome, a:polity:cu, i:polity:in]
   - id: cal.1962-12.italy-2
     when: Dec., at the congress, after Pajetta
     date: 1962-12

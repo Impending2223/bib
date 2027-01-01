@@ -378,7 +378,7 @@ entries:
     also: [china]
     c: 'Chiang''s New Year''s Day message mutes the military side of "national recovery": the return to the mainland is chiefly political, not military.'
     n: '[FRUS 1964–68, XXX, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v30/d233) (paras. 3–4). Made public: FRUS 1964–68, XXX (1998). Names: Chiang Kai-shek.'
-    tags: [name:chiang-kai-shek]
+    tags: [name:chiang-kai-shek, i:polity:prc]
   - id: cal.1967-01-01.east-germany
     when: Jan. 1
     date: '1967-01-01'
@@ -672,7 +672,7 @@ entries:
     part_of: cal.1967-01-02.india-and-china-food
     c: Rostow favors the second option, if quiet congressional consultations meet Johnson's criteria; the third would fall between two stools, too thin to impress and too substantive not to seem to force Japanese and European hands. Recommends an early session with Freeman, Rusk, E. V. Rostow, Gaud and Macomber; Johnson's handling of Indian food, smoking out Canada, Australia and the USSR, has proved popular at home and educational abroad. The bureaucracy will likely press for more than 3 million tons once matching is negotiated; no recommendation.
     n: '[FRUS 1964–68, XXV, doc. 408](https://history.state.gov/historicaldocuments/frus1964-68v25/d408). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-01-02.india-and-china-food]]. Names: Rostow, Johnson, Freeman, Rusk, Gaud, Macomber.'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:freeman-orville-l, name:rusk-dean, name:rostow-eugene, name:gaud-william-s, name:macomber-william-b-jr, a:polity:ca, a:polity:au, a:polity:jp]
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:freeman-orville-l, name:rusk-dean, name:rostow-eugene, name:gaud-william-s, name:macomber-william-b-jr, a:polity:ca, a:polity:au, a:polity:jp, i:polity:in]
   - id: cal.1967-01-02.india-and-china-food-5
     when: Jan. 2
     date: '1967-01-02'
@@ -1027,6 +1027,19 @@ entries:
         - 'w.liu-jixian-ye-jianying-nianpu II, 954: 1'
         - 'w.chen-yi-nianpu 1180: 2'
     tags: [name:zhou-enlai, name:ye-jianying, name:chen-yi, polity:prc, vis:only:prc, name:jiang-qing, name:guan-feng, a:place:peking]
+  - id: cal.1967-01-03.china
+    when: Jan. 3–Dec. 24
+    date: '1967-01-03'
+    place: peking
+    thread: china
+    also: [law-of-the-sea]
+    c: The Foreign Ministry spokesman, on orders, makes the 420th to the 447th serious warnings against U.S. military aircraft and ships entering Chinese airspace and waters again and again.{1} The chronology gives the run as Jan. 3 to Dec. 24.{2}
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 142 (Jan. 3–Dec. 24, 1967). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 142 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
+    src:
+      c: dc2a8517
+      rows:
+        - 'w.zhonghua-renmin-gongheguo-waijiao 142: 1, 2'
+    tags: [polity:prc, polity:us]
   - id: cal.1967-01-03.china-leadership-4
     when: Jan. 3
     date: '1967-01-03'
@@ -1144,7 +1157,7 @@ entries:
     date: '1967-01-03'
     place: washington
     thread: vietnam-marigold
-    also: [vietnam-diplomacy, canada]
+    also: [vietnam-diplomacy, canada, india]
     follows:
       - cal.1967-01-03.vietnam-marigold-4
     part_of: cal.1967-01-03.vietnam-marigold-2
@@ -1246,19 +1259,6 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 167 (Jan. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 167 (2016). Names: Brezhnev, Trapeznikov, Petrovsky, Chazov, Chernenko, Kosygin, Kirilenko, Podgorny, Ustinov, M. T. Yefremov, Polyansky, Degtyarev, Shcherbitsky, Kunayev, G. S. Pavlov, Yegorychev, Kapitonov, I. T. Novikov, Shkolnikov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:s-p-trapeznikov, name:b-v-petrovsky, name:e-i-chazov, name:chernenko-konstantin-u, name:kosygin-aleksei, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:ustinov-dmitriy-f, name:m-t-yefremov, name:polyansky-dmitri-s, name:degtyarev, name:v-v-shcherbitsky, name:kunaev, name:g-s-pavlov, name:egorychev, name:kapitonov, name:i-t-novikov, name:shkolnikov, vis:only:ussr, a:place:kiev, a:place:alma-ata]
     time_zone: Europe/Moscow
-  - id: cal.1967-01-03.china
-    when: Jan. 3–Dec. 24
-    date: '1967-01-03'
-    place: peking
-    thread: china
-    also: [law-of-the-sea]
-    c: The Foreign Ministry spokesman, on orders, makes the 420th to the 447th serious warnings against U.S. military aircraft and ships entering Chinese airspace and waters again and again.{1} The chronology gives the run as Jan. 3 to Dec. 24.{2}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 142 (Jan. 3–Dec. 24, 1967). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 142 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
-    src:
-      c: dc2a8517
-      rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 142: 1, 2'
-    tags: [polity:prc, polity:us]
   - id: cal.1967-01-04.defense
     when: Jan. 4
     date: '1967-01-04'
@@ -1881,7 +1881,7 @@ entries:
     when: Jan. 5
     date: '1967-01-05'
     thread: africa-rhodesia
-    also: [iron-and-steel]
+    also: [iron-and-steel, united-nations]
     c: 'Rhodesia. Executive Order 11322, under the United Nations Participation Act, carrying out Resolution 232: imports of Rhodesia''s asbestos, iron ore, chrome, pig iron, sugar, tobacco, copper, meat, hides and leather exported after Dec. 16 forbidden; and the supply to it of arms, aircraft, motor vehicles and oil. Enforcement to State, Commerce and the Treasury. Feb. 27, reported to Congress.'
     n: '[FRUS 1964–68, XXIV, doc. 553](https://history.state.gov/historicaldocuments/frus1964-68v24/d553) (para. 18). [Executive Order 11322—Relating to Trade and Other Transactions Involving Southern Rhodesia](https://www.presidency.ucsb.edu/documents/executive-order-11322-relating-trade-and-other-transactions-involving-southern-rhodesia) (Jan. 5, 1967); Letter to the President of the Senate and to the Speaker of the House on Executive Order 11322, [1967 Pub. Papers 242](https://www.govinfo.gov/content/pkg/PPP-1967-book1/pdf/PPP-1967-book1.pdf#page=310) (Feb. 27, 1967). To check: [[w.deroche-black-white-and-chrome]]. See [[cal.1966-12-02.europe-and-the-alliance]].'
     tags: [name:johnson-lyndon-b, a:polity:rh]
@@ -4409,7 +4409,7 @@ entries:
     part_of: cal.1967-01-10.vietnam-diplomacy
     c: 'Cooper to Shenstone: much in favor of an ICC meeting, but a report on the Indian lines could hardly help; Hanoi''s recent statements were hardly forthcoming, and even some Communist states denied they changed its position; to build on them would destroy the report''s credibility, and a one-sided call for a bombing stop would be counter-productive.'
     n: '[FRUS 1964–68, V, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v05/d14). Made public: FRUS 1964–68, V (2002). See [[cal.1967-01-10.vietnam-diplomacy]]. Names: Shenstone, Cooper.'
-    tags: [name:shenstone-michael, name:cooper-chester-l, a:place:hanoi]
+    tags: [name:shenstone-michael, name:cooper-chester-l, a:place:hanoi, i:polity:in]
   - id: cal.1967-01-10.vietnam-marigold
     when: Jan. 10
     date: '1967-01-10'
@@ -5123,7 +5123,7 @@ entries:
     date: '1967-01-11'
     place: washington
     thread: testing-npt
-    also: [europe-and-the-alliance, west-germany, soviet-union, india, sweden, egypt]
+    also: [europe-and-the-alliance, west-germany, soviet-union, india, sweden, egypt, european-community]
     part_of: cal.1967-01-11.testing-npt
     c: 'Foster: the Soviets will not yield, most signatories backing them; they would rather have no clause, expecting Euratom safeguards to stay on West Germany, with India, Sweden and Egypt, loath to take IAEA safeguards while others are inspected only by allies. Take this unique chance of safeguards on every non-nuclear state, or defer to some Euratom members and abandon a major arms control aim; the treaty is the best, probably only, chance of one worldwide system.'
     n: '[FRUS 1964–68, XI, doc. 172](https://history.state.gov/historicaldocuments/frus1964-68v11/d172). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-01-11.testing-npt]]. Names: Foster.'
@@ -5143,7 +5143,7 @@ entries:
     date: '1967-01-11'
     place: washington
     thread: testing-npt
-    also: [europe-and-the-alliance, west-germany, east-germany, france]
+    also: [europe-and-the-alliance, west-germany, east-germany, france, european-community]
     part_of: cal.1967-01-11.testing-npt
     c: 'Foster: Euratom would stay a corporate partner; France, a weapon state, is not directly touched; the Soviets would not object to Euratom keeping its safeguards too; West Germany suffers no discrimination and would be consulted on East German bids to raise its status. Tell the ENDC allies and Bonn, then Euratom, that the Soviets show no flexibility, and that a meaningful article matters much.'
     n: '[FRUS 1964–68, XI, doc. 172](https://history.state.gov/historicaldocuments/frus1964-68v11/d172). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-01-11.testing-npt]]. Names: Foster.'
@@ -5153,7 +5153,7 @@ entries:
     date: '1967-01-11'
     place: washington
     thread: testing-npt
-    also: [europe-and-the-alliance, israel, india, sweden]
+    also: [europe-and-the-alliance, israel, india, sweden, european-community]
     part_of: cal.1967-01-11.testing-npt
     c: 'Foster proposes exploring with the Soviets, ad referendum, their Article III plus "as soon as practicable" and a declared transition: Euratom and IAEA trade technical data, IAEA safeguards at once on Euratom nuclear exports to non-nuclear states, then on Euratom members once the IAEA covers India, Sweden, Israel and others, maybe with a deadline; work out the proposal with the IAEA representatives and prepare instructions. A checked line approves.'
     n: '[FRUS 1964–68, XI, doc. 172](https://history.state.gov/historicaldocuments/frus1964-68v11/d172). Whose approval line, and its day, are not given (n.4). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-01-11.testing-npt]]. Names: Foster, Rusk.'
@@ -5292,7 +5292,7 @@ entries:
     also: [india, foreign-aid, farm]
     c: Jack Miller, Poage and Dole write Freeman (copy to Rostow) recommending an interim allocation of 1.7 million tons pending Congress, figured on a 10 million ton need and 800,000 tons a month, a public Indian figure; they generally agree on using the consortium.
     n: '[FRUS 1964–68, XXV, doc. 411](https://history.state.gov/historicaldocuments/frus1964-68v25/d411). Made public: FRUS 1964–68, XXV (2000). To check: Miller, Poage and Dole to Freeman, Jan. 11, 1967, not printed (cited by FRUS 1964–68, XXV, doc. 411 n.3). Names: Miller, Poage, Dole, Freeman, Rostow.'
-    tags: [name:miller-jack-r, name:poage-william-r, name:dole-bob, name:freeman-orville-l, name:rostow-walt-w]
+    tags: [name:miller-jack-r, name:poage-william-r, name:dole-bob, name:freeman-orville-l, name:rostow-walt-w, i:polity:in]
   - id: cal.1967-01-11.syria
     when: Jan. 11
     date: '1967-01-11'
@@ -6053,7 +6053,7 @@ entries:
     date: '1967-01-13'
     thread: vietnam-diplomacy
     also: [comecon, west-germany, romania, netherlands]
-    c: 'Maurer receives Joseph Luns, the Dutch foreign minister. Luns: the German question and Vietnam are the great problems; he expects Kiesinger''s government to seek better ties with the East; Dutch relations with Russia cannot grow while the war lasts. Maurer, as the transcript has him: the Americans'' one sensible course is to leave South Vietnam and let its people decide.'
+    c: 'Maurer receives Joseph Luns, the Dutch foreign minister. Luns: the German question and Vietnam are the great problems; he expects Kiesinger''s government to seek better ties with the East; Dutch relations with Russia cannot grow while the war lasts. Maurer: the Americans'' one sensible course is to leave South Vietnam and let its people decide.'
     n: '"[Transcript of Reception by Comrade Ion Gheorghe Maurer of the Foreign Minister of Holland, Joseph Luns](https://digitalarchive.umd.edu/document/122591)" (Jan. 13, 1967), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 2/1967, f. 1–13, trans. Larry L. Watts, Wilson Center Digital Archive. Names: Maurer, Luns. Check: the place and the hour; the transcript gives neither. Check: the year the document was first printed or posted; the Archive page gives none.'
     tags: [polity:ro, polity:nl, name:maurer-ion-gheorghe, name:luns-joseph-m-a-h, vis:only:ro+nl, a:polity:ussr, a:polity:rvn]
   - id: cal.1967-01-13.vietnam-diplomacy-2
@@ -7871,7 +7871,7 @@ entries:
     date: '1967-01-17'
     place: cat-hanh
     thread: vietnam-hanoi
-    also: [vietnam-operations]
+    also: [vietnam-operations, korea]
     c: Cát Hanh commune, Phù Cát. A Korean company sweeps into the village; the guerrilla Nguyễn Đức Cường holds the Vĩnh Tường cave with a carbine from morning to afternoon and by the history's count kills 13. Wounded, out of ammunition, he writes his farewell in blood on a handkerchief and dies by the last grenade as the troops turn him over.
     n: '[[w.lich-su-khang-chien-chong-my]], IV, 309–10. See [[cal.1966-12-17.vietnam-hanoi]]. The figures are the history''s.'
     tags: [polity:drv, polity:rok, a:place:cat-hanh, a:place:phu-cat]
@@ -9171,7 +9171,7 @@ entries:
       - cal.1967-01-10.taiwan
     c: Chou Shu-k'ai takes up Chiang's New Year thesis, that return to the mainland is chiefly political, not military; the government's ambassador at Manila shifts likewise about the same time.
     n: '[FRUS 1964–68, XXX, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v30/d233) (para. 4). Made public: FRUS 1964–68, XXX (1998). See [[cal.1967-01-10.taiwan]]. Names: Chou Shu-k''ai, Chiang Kai-shek.'
-    tags: [name:chow-shu-kai, name:chiang-kai-shek, a:place:manila]
+    tags: [name:chow-shu-kai, name:chiang-kai-shek, a:place:manila, i:polity:prc]
   - id: cal.1967-01-19.latin-america-chile
     when: Jan. 19
     date: '1967-01-19'
@@ -10925,7 +10925,7 @@ entries:
     also: [china]
     c: 'Taipei: no sign of a major move on the mainland, no extra planning, training or stocks, no request for U.S. aid to exploit events; reliable reports that Chiang has ordered no provocation. Today''s Freedom Day message by Chiang too mutes the military side of "national recovery."'
     n: '[FRUS 1964–68, XXX, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v30/d233) (paras. 1–3; 1016Z; also to Hong Kong, Tokyo and others). Made public: FRUS 1964–68, XXX (1998). See [[cal.1966-10.taiwan]]. Names: Hummel, Chiang Kai-shek, Liu.'
-    tags: [name:hummel-arthur-w-jr, name:chiang-kai-shek, name:liu-chieh, a:place:taipei]
+    tags: [name:hummel-arthur-w-jr, name:chiang-kai-shek, name:liu-chieh, a:place:taipei, i:polity:prc]
   - id: cal.1967-01-23.taiwan-2
     when: Jan. 23
     date: '1967-01-23'
@@ -11669,7 +11669,7 @@ entries:
     date: '1967-01-24'
     place: washington
     thread: cyprus
-    also: [turkey, greece]
+    also: [turkey, greece, united-nations]
     follows:
       - cal.1967-01-24.cyprus-3
     part_of: cal.1967-01-24.cyprus-2
@@ -13646,7 +13646,7 @@ entries:
     part_of: cal.1967-01-27.india-and-china-food-4
     c: Freeman, Walt Rostow says, would tell the Indians to start buying grain and booking ships on reimbursable terms if the message is held past early next week. He recommends a Saturday meeting to hear argument and decide; Johnson checks "Set up a Saturday meeting."
     n: '[FRUS 1964–68, XXV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v25/d419) (text and n.7). Made public: FRUS 1964–68, XXV (2000). Names: Freeman, Rostow, Johnson. Check: whether the meeting was held Jan. 28; the place.'
-    tags: [name:freeman-orville-l, name:rostow-walt-w, name:johnson-lyndon-b]
+    tags: [name:freeman-orville-l, name:rostow-walt-w, name:johnson-lyndon-b, i:polity:in]
   - id: cal.1967-01-27.china-nuclear
     when: Jan. 27
     date: '1967-01-27'
@@ -14323,7 +14323,7 @@ entries:
     date: '1967-01-29'
     place: pho-tinh
     thread: vietnam-hanoi
-    also: [vietnam-operations]
+    also: [vietnam-operations, korea]
     c: Phố Tinh, Tịnh Phước, Quảng Ngãi. Battalion 48 attacks a Korean company and hurts it badly.
     n: '[[w.lich-su-khang-chien-chong-my]], IV, 306. The history says the attack backed the people''s political struggle against the Korean killings in Bình Sơn and Sơn Tịnh.'
     tags: [polity:drv, polity:rok, a:place:pho-tinh, a:place:quang-ngai]
@@ -19172,7 +19172,7 @@ entries:
     date: '1967'
     thread: france
     also: [economy]
-    c: 'France in 1967, as the volume''s introduction gives it: industrial and farm prosperity, wages 66 percent above 1958, inflation 3.1 percent, 97,000 unemployed for under four months on average, gross domestic product up 8 percent; the Six lower industrial tariffs 40 percent with the United States, refuse Paris''s revaluation of gold and, like France, find it impossible to admit Britain; the Six also settle the financing of farm products, and France''s motorways and roads are much extended.'
+    c: 'France in 1967: industrial and farm prosperity, wages 66 percent above 1958, inflation 3.1 percent, 97,000 unemployed for under four months on average, gross domestic product up 8 percent; the Six lower industrial tariffs 40 percent with the United States, refuse Paris''s revaluation of gold and, like France, find it impossible to admit Britain; the Six also settle the financing of farm products, and France''s motorways and roads are much extended.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], the year''s introduction.'
     tags: [a:polity:fr, a:polity:us, a:place:paris, a:polity:uk]
   - id: cal.1967.vietnam-marigold

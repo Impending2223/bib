@@ -135,7 +135,7 @@ for x in res:
     out.append([card,cell(pg),cell(dt),cell(m),cell(g),rule(x),'first' if first else '',x['f']+':'+str(x['i_line']) if 'i_line' in x else x['f'],near or ''])
 # rows where one note ruled part entered and part passed over, and the one row the hand-off names that sits outside the tables
 B='notes/book-checks/'
-def add(card,pg,dt,m,g,first,f,near='',r='C5 [f2e4]'):
+def add(card,pg,dt,m,g,first,f,near='',r='C5 [bf02]'):
     out.append([card,pg,dt,m,g,r,'first' if first else '',B+f+'.md',near])
 add('w.bernstein-guns-or-butter','5','1959–60',"Johnson's ambivalence; Reedy on his drinking; Rowe and Corcoran split away",'a lead (the days)',1,'bernstein-guns-or-butter',r='C6 [286c]')
 add('w.branch-at-canaans-edge','435','1966','Johnson gives up alcohol after Jan. 31','the alcohol passed over: a personal matter with no bearing on public business',1,'branch-at-canaans-edge')

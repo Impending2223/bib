@@ -35,7 +35,7 @@ entries:
     time: 1962-08-01T20:00Z
     place: washington
     thread: georgia-albany
-    also: [economy]
+    also: [economy, opinion]
     follows:
       - cal.1962-08-01.opinion
     c: 'Press conference. Albany''s refusal to negotiate "wholly inexplicable."{1} Gallup''s 72 percent against a tax cut that adds to the debt: "we are going to wait until we get the July figures."{2}'
@@ -1926,7 +1926,7 @@ entries:
       - cal.1962-08-04.european-community-2
     c: The tenth ministerial meeting on British entry ends after a 21-hour last session without a full overall view, with agreement on the annual review and guarantee for British farming, the association of Commonwealth states, Indian and Pakistani manufactures and Australian, Canadian and New Zealand farm goods; farm-policy finance, on which France makes its assent to the whole depend, goes to late September or early October.
     n: '[[w.akten-zur-auswartigen-politik]], no. 311, 1381 n.11 (from Jansen''s circular 2752 of Aug. 8, B 31, Bd. 234). [[w.ddf-1962]], II, no. 128, 348 n.2 (Paris''s telegrams to London of Aug. 8 on it). Check: [[w.ddf-1962]], II, 348 n.2 counts August''s session as the eleventh. Names: Jansen. Check: the hour of the end.'
-    tags: [name:josef-jansen, a:polity:nz, a:polity:fr, a:polity:uk, a:polity:pk, a:polity:au, a:polity:ca]
+    tags: [name:josef-jansen, a:polity:nz, a:polity:fr, a:polity:uk, a:polity:pk, a:polity:au, a:polity:ca, i:polity:in]
   - id: cal.1962-08-05.missile-crisis
     when: Aug. 5
     date: '1962-08-05'
@@ -2971,7 +2971,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 226: all'
         - 'via x.1962-08-08.harriman-to-kennedy: ?'
-    tags: [polity:us, polity:roc, vis:only:us, name:harriman-w-averell, name:kennedy-john-f, name:chiang-kai-shek]
+    tags: [polity:us, polity:roc, vis:only:us, name:harriman-w-averell, name:kennedy-john-f, name:chiang-kai-shek, i:polity:prc]
   - id: cal.1962-08-08.china-agriculture
     when: Aug. 8
     date: '1962-08-08'
@@ -3387,6 +3387,10 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 276–80: 4'
         - 'w.qian-xiangli-lishi-de-bianju 273: 11'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui, name:wang-jiaxiang, name:kang-sheng, name:wu-lengxi, name:hu-sheng, name:zhou-enlai, name:chen-yi, name:hu-kaiming, a:place:beidaihe, a:place:hebei]
+    time_range:
+      - 1962-08-09T03:00Z
+      - 1962-08-09T10:00Z
+    time_zone: Asia/Shanghai
   - id: cal.1962-08-09.china-leadership-2
     when: Aug. 9
     date: '1962-08-09'
@@ -4456,7 +4460,7 @@ entries:
     date: '1962-08-11'
     place: washington
     thread: berlin-and-vienna
-    also: [west-germany]
+    also: [west-germany, europe-and-the-alliance]
     follows:
       - cal.1962-08-11.berlin-and-vienna-2
     part_of: cal.1962-08-11.berlin-and-vienna-5
@@ -4468,7 +4472,7 @@ entries:
     date: '1962-08-11'
     place: washington
     thread: berlin-and-vienna
-    also: [west-germany]
+    also: [west-germany, europe-and-the-alliance]
     follows:
       - cal.1962-08-11.berlin-and-vienna-3
     c: Lilienfeld advises Bonn that demanding counter-measures NATO-wide from the start, though the aim, seriously hampers immediate action, and that the four were to go first and draw others in; a statement due on the day of an announcement must allow for NATO's delay. He will need to explain the revoking of delivery licences to East Germany, its main burden on the Germans, and proposes briefing the NATO mission and calling the Council if East Germany announces.
@@ -4899,6 +4903,7 @@ entries:
     when: Aug. 13
     date: '1962-08-13'
     thread: china-center
+    also: [korea]
     follows:
       - cal.1962-08-13.china-leadership-7
     c: Peng Zhen 彭真, as mayor of Peking 北京市市长, gives the people of Pyongyang a gift of animals, among them pheasants, silver pheasants, an orangutan, a bison, a leopard and peacocks, sent from Peking 北京 to Pyongyang the same afternoon.
@@ -4944,7 +4949,7 @@ entries:
     date: '1962-08-13'
     place: bonn
     thread: cuba
-    also: [west-germany]
+    also: [west-germany, europe-and-the-alliance]
     c: 'Allardt, on the NATO decisions on Cuba, finds they fit Bonn''s line: support the Americans against communism in Cuba but, given Germany''s special situation (East Germany, frozen trade debts), avoid spectacular steps. The Economics and Defense ministries are told, and the Havana embassy is to report strategic deliveries or credits by secret telegram.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 323, 1423–24 and nn.1, 4 (drafted by Weiz; laid before Lahr Aug. 16 and Schröder Aug. 21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 8812 (III B 4) (cited there). Names: Allardt, Weiz, Lahr, Schröder.'
     tags: [name:helmut-allardt, name:gerhart-weiz, name:lahr-rolf, name:schroder-gerhard, a:polity:cu, a:place:bonn, a:polity:ddr, a:place:havana]
@@ -5181,7 +5186,7 @@ entries:
     when: Aug. 14
     date: '1962-08-14'
     thread: china-mao-foreign
-    also: [china-liu, china-zhou-foreign, china-foreign]
+    also: [china-liu, china-zhou-foreign, china-foreign, korea]
     c: 'Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 cable Kim Il Sung 金日成 and Choe Yong-gon 崔庸健 on the 17th anniversary of Korea''s liberation: the seven-year plan and the year''s "six heights"; China backs the Korean people until the American troops leave South Korea and the country is unified; the friendship "sealed in blood," lasting as Changbai Mountain 长白山 and the Yalu 鸭绿江.'
     n: '[[w.jianguo-yilai-mao-zedong]], XVI, 349–50 (Aug. 14, 1962; printed from [[w.renmin-ribao]], Aug. 15, 1962). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Kim Il Sung, Choe Yong-gon.'
     src:
@@ -5231,6 +5236,7 @@ entries:
     when: Aug. 14
     date: '1962-08-14'
     thread: china-foreign
+    also: [korea]
     c: Chen Yi 陈毅 cables Pak Song-chol 朴成哲, the Korean Foreign Minister, on the seventeenth anniversary of Korea's liberation.
     n: '[[w.chen-yi-nianpu]], 928. Made public: [[w.chen-yi-nianpu]], 928 (1995; marking not seen). Names: Chen Yi, Pak Song-chol.'
     tags: [polity:prc, polity:dprk, name:chen-yi, name:pak-song-chol]
@@ -5695,6 +5701,7 @@ entries:
     date: '1962-08-15'
     place: peking
     thread: china-foreign
+    also: [korea]
     follows:
       - cal.1962-08-15.china-leadership-11
     c: The Peking Hotel 北京饭店, Peking. Peng Zhen 彭真 at the reception given by the Korean Ambassador, Han Ik-su 韩益洙, for the seventeenth anniversary of Korea's liberation.
@@ -6269,6 +6276,7 @@ entries:
     date: '1962-08-16'
     place: washington
     thread: domestic-intelligence-wiretaps
+    also: [sugar]
     follows:
       - cal.1962-06-26.intelligence
     c: Wannall writes Sullivan that the sugar wiretaps show possibly unlawful influence by the foreign government again, five of them on foreign targets, though none shows a payoff, and that the Bureau has permitted keeping them sixty days past the first thirty.
@@ -9315,7 +9323,7 @@ entries:
     date: '1962-08-24'
     place: bonn
     thread: berlin-and-vienna
-    also: [britain, west-germany]
+    also: [britain, west-germany, europe-and-the-alliance]
     c: 'Ritter tells the NATO mission in Paris that there is now also a British draft of the phase plan: maritime measures without force only in phase II, with force in III; nuclear demonstrations and selective use of nuclear weapons in IV; large conventional land and air operations put in III under strong reservations, with a proposal to drop them or make them an alternative to nuclear operations in IV.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 321, 1418 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter, Drahterlaß 2941, Aug. 24, 1962, VS-Bd. 12310 (201) (cited there). Names: Ritter.'
     tags: [name:joachim-friedrich-ritter, a:place:paris, a:polity:uk]
@@ -10854,7 +10862,7 @@ entries:
     place: bonn
     thread: west-germany
     also: [soviet-union]
-    c: 'As the *Bonner Rundschau* reports it: the Foreign Office asked three and a half weeks ago for agrément for Groepper and has no answer, Kroll''s having come in three days and the new American ambassador Kohler''s in six.'
+    c: The Foreign Office asked three and a half weeks ago for agrément for Groepper and has no answer, Kroll's having come in three days and the new American ambassador Kohler's in six, the *Bonner Rundschau* reports.
     n: '[[w.akten-zur-auswartigen-politik]], no. 353, 1526 n.3. To check: "Agrément für Gröpper läßt auf sich warten," Bonner Rundschau, Aug. 29, 1962, 1. Names: Groepper, Kroll, Kohler. Check: the place.'
     tags: [name:groepper-horst, name:kroll-hans-s, name:kohler-foy-d, polity:de, polity:us]
   - id: cal.1962-08-29.west-germany-2
@@ -12559,7 +12567,7 @@ entries:
     date: 1962-08
     place: san-juan
     thread: cuba
-    also: [soviet-union]
+    also: [soviet-union, sugar]
     c: The CIA contaminates Cuban sugar bound for the Soviet Union while the freighter is docked at San Juan; sabotage teams are sent into Cuba.
     n: '[[w.beschloss-crisis-years]], 412. Made public: [[w.beschloss-crisis-years]] (1991). Check: the day.'
     tags: [a:polity:ussr, a:place:san-juan, a:polity:cu]
@@ -12617,7 +12625,7 @@ entries:
     also: [india, china-india-war]
     c: Leaders of the Indian Communist Party's anti-Chinese majority, high Indian officials and Nehru himself are in frequent contact with the Soviets; Sino-Soviet contacts are rarer, mostly lower in rank and at times only at Soviet request.
     n: '[[w.luthi-sino-soviet-split]], 225. Made public: [[w.luthi-sino-soviet-split]], 225 (2008). To check: National Security Archive, Russian and East European Archive Documents Database (RADD), documents on Soviet-Indian contacts, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f. 090, op. 24, d. 3–6 (cited by [[w.luthi-sino-soviet-split]], 225 n.37–38). Names: Nehru.'
-    tags: [name:nehru-jawaharlal, a:polity:ussr, a:polity:prc]
+    tags: [name:nehru-jawaharlal, a:polity:ussr, a:polity:prc, i:polity:in]
   - id: cal.1962-08.china-agriculture
     when: Aug.
     date: 1962-08
