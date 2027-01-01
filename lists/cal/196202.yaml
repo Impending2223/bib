@@ -663,14 +663,16 @@ entries:
     place: washington
     thread: poland
     also: [textiles-and-fibers, foreign-aid]
-    time_range: ['1962-02-01T17:00Z', '1962-02-01T19:00Z']
-    time_band: workday midday
-    time_zone: America/New_York
     c: 'At Dobrosielski''s request Kaysen lunches with him and Iwaszkiewicz, Poland''s commercial counselor, on PL 480 cotton, after talk of Marxism, Keynes and planning. Withdrawal of the September offer of 40,000 tons brings hardship; Warsaw has grudgingly allowed $2–3 million in cash, but without at least 20,000 tons faces a desperate situation and a short week in cotton. Kaysen: Freeman, Murphy and Martin, already seen, are the channels; he can add nothing.'
     us_laws:
       83-480: PL 480
     n: '[FRUS 1961–63, XVI, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v16/d52). Made public: FRUS 1961–63, XVI (1994). Names: Kaysen, Dobrosielski, Freeman, Murphy, Martin.'
     tags: [name:kaysen-carl, name:dobrosielski, name:freeman-orville-l, name:murphy-charles-s, name:martin-edwin-m, a:polity:pl, a:place:warsaw]
+    time_range:
+      - 1962-02-01T17:00Z
+      - 1962-02-01T19:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1962-02-01.poland-2
     when: Feb. 1
     date: '1962-02-01'
@@ -3606,12 +3608,14 @@ entries:
     place: new-york-city
     thread: congo
     also: [united-nations]
-    time_range: ['1962-02-06T17:00Z', '1962-02-06T19:00Z']
-    time_band: workday midday
-    time_zone: America/New_York
     c: Adoula lunches at U Thant's with Bérard among the guests.
     n: '[[w.ddf-1962]], I, no. 45, 127. Made public: [[w.ddf-1962]] (1998). Names: Adoula, U Thant, Bérard.'
     tags: [name:adoula-cyrille, name:u-thant, name:berard-armand]
+    time_range:
+      - 1962-02-06T17:00Z
+      - 1962-02-06T19:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1962-02-06.european-community
     when: Feb. 6
     date: '1962-02-06'
@@ -11592,10 +11596,9 @@ entries:
   - id: cal.1962-02-15.berlin-and-vienna-7
     when: Feb. 15
     date: '1962-02-15'
+    time: 1962-02-15T07:45Z
     place: berlin
     thread: berlin-and-vienna
-    time: '1962-02-15T07:45Z'
-    time_zone: America/New_York
     c: 'The Soviet representative at the Berlin Air Safety Center demands changes in flight notification: a day''s notice; the time of crossing the "GDR state border" and the actual time reported; the notified altitude strictly kept.{1} Kohler: the demands came at 2:45 a.m. Washington time and might have needed immediate action.{2}'
     n: '[FRUS 1961–63, XIV, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v14/d295). [[w.akten-zur-auswartigen-politik]], no. 107, 530 n.3 (Lilienfeld, Washington, cited there). Check: the place. Names: Kohler.'
     src:
@@ -11604,6 +11607,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 107, 530 n.3: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d295: 2'
     tags: [name:kohler-foy-d, a:place:berlin, a:place:washington, a:polity:ussr]
+    time_zone: America/New_York
   - id: cal.1962-02-15.berlin-and-vienna-8
     when: Feb. 15
     date: '1962-02-15'
@@ -23180,12 +23184,14 @@ entries:
     thread: latin-america-british-guiana
     also: [britain]
     part_of: cal.1962-02-27.latin-america-british-guiana
-    time_range: ['1962-02-27T12:00Z', '1962-02-27T14:00Z']
-    time_band: workday midday
-    time_zone: Europe/London
     c: At the lunch Reginald Maudling is rather silent, Schlesinger thinks not from disagreement but to let Macleod lead; he says jovially that if the Americans care so much about British Guiana they could take it over, and, privately puzzled by Rusk's letter to Home, suggests a talk before Schlesinger goes back to Washington.
     n: 'Memorandum from Arthur M. Schlesinger, Jr., to David K. E. Bruce (Feb. 27, 1962), attached to [FRUS 1961–63, XII, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v12/d267) (attachment). The time: at lunch. Made public: FRUS 1961–63, XII (1996). See [[cal.1962-02-27.latin-america-british-guiana]]. Names: Maudling, Macleod, Schlesinger, Rusk, Home.'
     tags: [name:maudling-reginald, name:macleod-iain-n, name:schlesinger-arthur-m-jr, name:rusk-dean, name:douglas-home-alec, ok:fields-place, ok:fields-time, a:place:washington]
+    time_range:
+      - 1962-02-27T12:00Z
+      - 1962-02-27T14:00Z
+    time_band: workday midday
+    time_zone: Europe/London
   - id: cal.1962-02-27.science-policy
     when: Feb. 27
     date: '1962-02-27'
@@ -24666,7 +24672,7 @@ entries:
   - id: cal.1962-02.congo
     when: Feb., mid
     date: 1962-02
-    at: after 1962-02-14
+    at: before 1962-02-10
     thread: congo
     also: [soviet-union, portugal, west-germany]
     c: Adoula, the Congolese prime minister, talks with Zorin, the Soviet deputy foreign minister; by the German Foreign Office's knowledge of it, the Soviets try to persuade Africans that the Federal Republic, in a capitalist plot against Africa, has been given the task of furnishing Portugal military aid for Angola.
@@ -25410,3 +25416,16 @@ entries:
     c: Late in February supervisors in the FBI's domestic intelligence division recommend that electronic surveillance of Levison be instituted.
     n: '[[w.garrow-fbi-and-martin-luther]], 46. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). Names: Levison. Check: the day.'
     tags: [name:levison-stanley-d]
+  - id: cal.1962.china-3
+    when: Feb.
+    date: 1962-02
+    thread: china
+    also: [soviet-union]
+    c: '*Shijie zhishi*, the Foreign Ministry''s journal, marks the 1950 Sino-Soviet Treaty with a brief article. *Renmin ribao* had commemorated it for the last time in 1961; by 1963 the propagandists have buried it.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 317. To check: [[w.chang-propaganda-and-perceptions]], ch. 5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 317 n.111). Check: the day. Check: the month.'
+    src:
+      c: 05eb4e58
+      rows:
+        - 'w.macfarquhar-origins-of-the-cultural III, 317: all'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 317 n.111: all'
+    tags: [polity:prc, polity:ussr]

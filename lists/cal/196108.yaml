@@ -3855,7 +3855,8 @@ entries:
     date: '1961-08-04'
     place: washington
     thread: crime-and-hijacking
-    follows: cal.1961-08-04.crime-and-hijacking
+    follows:
+      - cal.1961-08-04.crime-and-hijacking
     c: Halaby tells a press conference Kennedy decided against any deal with the hijackers of the Continental 707 and ordered federal and local officers to capture them.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1392. Names: Halaby, Kennedy.'
     tags: [name:halaby-najeeb-e, name:kennedy-john-f]
@@ -7555,7 +7556,8 @@ entries:
     date: '1961-08-08'
     place: washington
     thread: farm
-    follows: cal.1961-08-08.farm
+    follows:
+      - cal.1961-08-08.farm
     c: Agriculture Secretary Freeman, at the signing, is "disappointed" Congress denied the means to adjust production on a long-term basis, but calls the act the most constructive farm law in years; Congress had refused farmer committees' own support programs and national marketing orders.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1386. Names: Freeman.'
     tags: [name:freeman-orville-l]
@@ -8653,7 +8655,8 @@ entries:
     place: washington
     thread: crime-and-hijacking
     also: [cuba, congress]
-    follows: cal.1961-08-09.crime-and-hijacking
+    follows:
+      - cal.1961-08-09.crime-and-hijacking
     c: The Senate, breaking off the foreign aid debate, takes up S. 2268. Commerce chairman Magnuson (D, Wash.) proposes a mandatory death penalty for hijacking; other Senators, convinced the Castro government inspired the seizure, demand the President recover the plane unless Cuba releases it and its passengers within 24 hours. On objections to legislating in an "emotional fit" the vote waits a day.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1380–81. Names: Magnuson.'
     tags: [name:magnuson-warren-g, a:polity:cu]
@@ -11484,12 +11487,14 @@ entries:
     when: Aug. 11
     date: '1961-08-11'
     thread: iran
-    time_range: ['1961-08-11T23:00Z', '1961-08-12T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: At a dinner, Ambassador Zahedi first raises with Rostow a state visit by the Shah to the United States.
     n: '[FRUS 1961–63, XVII, doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v17/d181) (n.1: memorandum of conversation). Made public: FRUS 1961–63, XVII (1994). Names: Zahedi, Rostow, the Shah.'
     tags: [name:zahedi-ardeshir, name:rostow-walt-w, name:pahlavi-mohammed-reza, ok:fields-time, a:polity:us]
+    time_range:
+      - 1961-08-11T23:00Z
+      - 1961-08-12T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1961-08-11.west-germany-9
     when: Aug. 11
     date: '1961-08-11'
@@ -32712,9 +32717,6 @@ entries:
     date: '1961-08-10'
     place: peking
     thread: china-propaganda
-    time_range: ['1961-08-10T04:00Z', '1961-08-10T10:00Z']
-    time_band: afternoon
-    time_zone: Asia/Shanghai
     c: 'Chen Yi tells the graduating seniors of Peking''s colleges that red and expert are not opposed: most of a student''s time should go to professional study;{1} against "thoroughly red and specialized" and the epithet "white specialist."{2} He speaks for himself, not for the organization.{3}'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 100–01; [[w.chen-yi-nianpu]], 884 (Aug. 10, 1961, afternoon; Chen Yi''s report "Guanyu hong yu zhuanji sixiang gaizao he sixiang pipan wenti" 关于红与专及思想改造和思想批判问题 ("On red and expert, ideological remolding and ideological criticism") to more than 20,000 graduating students of the capital''s colleges and specialized schools, at the Peking committee''s meeting in the Great Hall of the People; "there has never been empty politics; politics shows itself through professional work"); [[w.lin-yunhui-wutuobang-yundong]], 761 (the speech of Aug. 10). Made public: [[w.chen-yi-tan-hong]], 13–24 (1979; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.65). Circulated in China: [[w.wenge-fengyun]], no. 5, 1967, 12–13 (a Cultural Revolution paper quoting the speech; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.70). Check: whether the press of August 1961 reported the speech, given to some 20,000 students; if so, it was done in the open and takes no "Made public". To check: [[w.chen-yi-tan-hong]], 13–24 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.65); [[w.chen-yi-tan-hong]], 13–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.66); [[w.chen-yi-tan-hong]], 15–18 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.67); [[w.chen-yi-tan-hong]], 17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.68); [[w.chen-yi-tan-hong]], 18–19 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.69); [[w.wenge-fengyun]], no. 5, 1967, 12–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.70). Names: Chen Yi.'
     src:
@@ -32729,6 +32731,11 @@ entries:
         - 'w.chen-yi-nianpu 884: 1'
         - 'w.lin-yunhui-wutuobang-yundong 761: 1'
     tags: [polity:prc, name:chen-yi, vis:only:prc, a:place:peking]
+    time_range:
+      - 1961-08-10T04:00Z
+      - 1961-08-10T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1961-08.china-leadership-2
     when: Aug., early
     date: 1961-08
@@ -33310,7 +33317,7 @@ entries:
   - id: cal.1961-08.albania
     when: Aug., early
     date: 1961-08
-    at: before 1961-08-10
+    at: before 1961-08-01
     thread: albania
     also: [soviet-union, comecon]
     c: Albania's part in the work of the Warsaw Pact in practice ends.

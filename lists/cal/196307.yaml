@@ -4070,6 +4070,15 @@ entries:
     c: The Chinese delegation has the Soviet open letter only from a Soviet broadcast and, taken aback, holds that Khrushchev repeats "the old trick" of before "Camp David," when he "joined the United States in order to oppose China."
     n: '[[w.luthi-sino-soviet-split]], 264. Made public: [[w.luthi-sino-soviet-split]], 264 (2008). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 608 (cited by [[w.luthi-sino-soviet-split]], 264 n.123). See [[cal.1963-07-14.china-leadership-4]]. Names: Khrushchev.'
     tags: [polity:prc, name:khrushchev-nikita-s, a:place:camp-david, a:polity:us, a:polity:prc]
+  - id: cal.1963.china-nuclear-diplomacy
+    when: By July 14
+    date: '1963-07-14'
+    place: washington
+    thread: china-nuclear-diplomacy
+    also: [testing]
+    c: 'State Department top-secret proposals before Harriman''s mission: ask the Soviets to remove their nuclear umbrella from China in exchange for "a secret undertaking not to support Chiang''s efforts to return to the mainland", or for abandoning the American commitment to German reunification. Thompson tells the President the Soviets might warn the Chinese, "Don''t do this, or else," leaving open a preemptive strike on Chinese nuclear installations.'
+    n: '[[w.beschloss-crisis-years]], 619. Made public: 1991 ([[w.beschloss-crisis-years]]). Names: Thompson, Kennedy, Harriman. Check: the day and the place. Dated before Harriman''s talks in Moscow.'
+    tags: [name:thompson-llewellyn-e, name:kennedy-john-f, name:harriman-w-averell, a:polity:prc, a:polity:ussr]
   - id: cal.1963-07-15.testing
     when: July 15
     date: '1963-07-15'
@@ -7759,7 +7768,8 @@ entries:
     date: '1963-07-23'
     place: moscow
     thread: soviet-union-leadership
-    follows: cal.1963-07-23.testing-4
+    follows:
+      - cal.1963-07-23.testing-4
     c: The Presidium charges Ustinov with chairing the sittings of the Council of Ministers' Presidium.
     n: '[[w.prezidium-tsk-kpss-1954]], I, 734 (Protocol 107, Malin''s notes). Made public: 2003. Names: Ustinov.'
     tags: [polity:ussr, name:ustinov-dmitriy-f]
@@ -10388,8 +10398,14 @@ entries:
     place: paris
     thread: france
     also: [europe-and-the-alliance]
-    c: Élysée. De Gaulle's press conference, on the economy and social cooperation, amnesty, the United States, the Moscow test-ban agreement, Europe and Germany, and Greece.
-    n: '[[w.gaulle-discours-et-messages-vol]], 112–30; [[w.gaulle-lettres-notes-et-carnets-1986]], 425. Names: de Gaulle.'
+    c: Élysée. De Gaulle's press conference, on the economy and social cooperation, amnesty, the United States, the Moscow test-ban agreement, Europe and Germany, and Greece.{1} While the Soviet Union and America can still destroy the world, France, he says, will not be diverted "from equipping herself with the same sources of strength."{2}
+    n: '[[w.gaulle-discours-et-messages-vol]], 112–30; [[w.gaulle-lettres-notes-et-carnets-1986]], 425; [[w.beschloss-crisis-years]], 626. Names: de Gaulle.'
+    src:
+      c: cea6bec5
+      rows:
+        - 'w.gaulle-discours-et-messages-vol 112–30: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 425: 1'
+        - 'w.beschloss-crisis-years 626: 2'
     tags: [name:de-gaulle-charles, a:polity:us, a:place:moscow, a:polity:gr]
   - id: cal.1963-07-29.france-2
     when: July 29
@@ -12024,7 +12040,7 @@ entries:
   - id: cal.1963-07.china-nuclear-diplomacy
     when: July, early
     date: 1963-07
-    at: after 1963-07-01
+    at: before 1963-07-01
     thread: china-nuclear-diplomacy
     c: 'At a Cabinet meeting shortly before Harriman leaves for Moscow, Kennedy proposes study of giving up the multilateral force as the price of a non-proliferation agreement. Some agree; others hold the force too bound up with Europe to give up.{1} Bundy remarks that the force has "had it"; Kennedy: "Where have you been?"{2}'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 447; [[w.beschloss-crisis-years]], 620. Made public: by 2008 ([[w.qian-xiangli-lishi-de-bianju]], 447). To check: the Cabinet record. Names: Kennedy, Harriman. Check: the day; Qian has only "shortly before" Harriman''s mission.'
@@ -12429,7 +12445,7 @@ entries:
   - id: cal.1963-07.alabama
     when: July, early
     date: 1963-07
-    at: after 1963-07-01
+    at: before 1963-07-01
     place: gettysburg
     thread: alabama
     also: [broadcasting, press]
@@ -12449,7 +12465,7 @@ entries:
   - id: cal.1963-07.alabama-birmingham
     when: July, mid
     date: 1963-07
-    at: after 1963-07-14
+    at: before 1963-07-11
     place: birmingham
     thread: alabama-birmingham
     also: [alabama-schools]
@@ -12973,3 +12989,15 @@ entries:
     c: Hoover writes "Yes" beside the last paragraph of Evans's memorandum on wiretaps for Clarence Jones and King, and asks of Jones, "What do our files show."
     n: '[[w.garrow-fbi-and-martin-luther]], 65. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Evans to Belmont, July 16, 1963, 100-106670-166 (cited by [[w.garrow-fbi-and-martin-luther]], 65 n.96). Names: Hoover, Evans, Clarence Jones.'
     tags: [name:hoover-j-edgar, name:evans-courtney-a, name:clarence-b-jones]
+  - id: cal.1963.civil-rights-the-executive-5
+    when: July
+    date: 1963-07
+    at: after 1963-07-20
+    thread: civil-rights-the-executive
+    c: 'David Lawrence, chairman of the President''s Committee on Equal Opportunity in Housing in 1963, serves as a key Administration political contact on civil rights controversies at the 1963 National Governors Conference.{1} By *CQ Weekly*''s 1963 profile: Lawrence, a Catholic, is married, with three children; on the national committee since 1940 and chairman of the President''s Committee on Equal Opportunity in Housing.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1942. Names: Lawrence.'
+    src:
+      c: ec263961
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1942: 1, 2'
+    tags: [name:lawrence-david-l, ok:fields-place]

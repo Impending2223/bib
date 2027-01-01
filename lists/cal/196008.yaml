@@ -2261,7 +2261,8 @@ entries:
     when: Aug. 3
     date: '1960-08-03'
     thread: africa
-    follows: cal.1960-08-03.africa-3
+    follows:
+      - cal.1960-08-03.africa-3
     c: Norland, Consul General at Abidjan, presenting his credentials as chargé d'affaires, delivers Eisenhower's message to Prime Minister Diori on Niger's independence.
     n: '[FRUS 1958–60, XIV, doc. 64](https://history.state.gov/historicaldocuments/frus1958-60v14/d64) (editorial note; Department of State Bulletin, Oct. 31, 1960, p. 702). [[w.department-of-state-bulletin]], [Oct. 31, 1960, 702](https://archive.org/details/departmentofstat4360unit/page/702/mode/1up) (press release 596, Oct. 13: the credentials, on the day of independence; not the message). See [[cal.1960-08-03.africa-3]]. Names: Norland, Eisenhower, Diori. Check: the place.'
     tags: [name:norland-donald-r, name:eisenhower-dwight-d, name:diori-hamani, ok:fields-place, polity:ne, a:place:abidjan, a:polity:ne]
@@ -9668,12 +9669,11 @@ entries:
   - id: cal.1960-08-13.laos
     when: Aug. 13
     date: '1960-08-13'
+    time: 1960-08-13T11:30Z
     place: vientiane
     thread: laos
     follows:
       - cal.1960-08-13.laos-10
-    time: '1960-08-13T11:30Z'
-    time_zone: Asia/Vientiane
     c: The Laotian Assembly censures the Somsanith government.{4} A crowd led by 2d Battalion paratroopers marches on the Assembly in Vientiane; Souvanna Phouma addresses it briefly and returns to preside. The Assembly sends four Deputies to Luang Prabang with the motion and a request that the government resign.{5} With nearly two-thirds of members present, the no-confidence vote passes, and Souvanna Phouma is authorized to report it to the King, who is understood to be asked to name Souvanna or Prince Boun Oum prime minister.{7} That afternoon Gen. Ouan Rattikone flies into Vientiane to learn the coup leaders' intentions.{3} Some carry banners such as "American Imperialists Go Home," but most of the crowd, a CIA report says, "appeared friendly to United States observers."{8} The crowd numbers more than 1,000.{9} At 6:30 p.m. 41 Deputies vote no confidence.{10}
     cut_from:
       '4': '1'
@@ -9694,6 +9694,7 @@ entries:
         - 'w.dommen-conflict-in-laos-1964 146–47: 9'
         - 'w.toye-laos 144: 4, 10'
     tags: [name:souvanna-phouma, name:somsanith, name:boun-oum-na-champassak, name:savang-vatthana, a:place:vientiane, a:place:luang-prabang, a:polity:us]
+    time_zone: Asia/Vientiane
   - id: cal.1960-08-13.china-leadership-4
     when: Aug. 13
     date: '1960-08-13'
@@ -27674,7 +27675,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 166 n.42: all'
     tags: [name:lodge-henry-cabot, name:nixon-richard-m]
   - id: cal.1960-08.elections-1960-nixon-14
-    when: Aug., late
+    when: Aug., late, after the 23rd
     date: 1960-08
     at: after 1960-08-23
     thread: elections-1960-nixon
@@ -27746,7 +27747,7 @@ entries:
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, 1785. Names: Bentley, Castro.'
     tags: [name:alvin-m-bentley, name:castro-fidel, state:mi, a:polity:us, a:polity:cu]
   - id: cal.1960-08.elections-1960-religion-2
-    when: Aug., early
+    when: Aug., early, before the 8th
     date: 1960-08
     at: before 1960-08-08
     thread: elections-1960-religion
@@ -28229,3 +28230,11 @@ entries:
     c: 'Many Americans denounce Powers for his "cooperation" and repentance: "A traitor to his country," one New Yorker tells the *New York Times*; S. L. A. Marshall cannot tell whether he is "a man, a mouse or a long-tailed rat"; Robert Maynard Hutchins is alarmed by the difference from Nathan Hale; Faulkner thinks the Russians might free him at once, as a nation so reduced is worth no respect or fear. Others note he would not denounce his country.'
     n: '[[w.beschloss-mayday]], 335. To check: the *New York Times*, Aug. 20, 1960; the *New York Herald Tribune*, Aug. 31, 1960; [[w.powers-operation-overflight]], 256–57 (cited by [[w.beschloss-mayday]], 335, n.). Names: Powers, Marshall, Hutchins, Faulkner.'
     tags: [name:powers-francis-gary, name:s-l-a-marshall, name:robert-maynard-hutchins, name:william-faulkner, a:polity:ussr]
+  - id: cal.1960.latin-america-dominican-republic
+    when: Aug.
+    date: 1960-08
+    thread: latin-america-dominican-republic
+    also: [cuba]
+    c: Trujillo lets the pro-Communist exile Maximo Lopez Molina return and set up the MPD, organized in Cuba, probably to show both tolerance and a Castro threat; it is soon suppressed.
+    n: '[FRUS 1961–63, XII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v12/d317) (para. 4: "At the time of the San Jose Conference"; reactivated lately). Made public: FRUS 1961–63, XII (1996). Names: Trujillo, Lopez Molina. Check: the month.'
+    tags: [name:trujillo-molina-rafael-l, name:lopez-molina, a:polity:cu]

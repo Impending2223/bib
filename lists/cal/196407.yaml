@@ -13753,7 +13753,7 @@ entries:
   - id: cal.1964-07.elections-1964-wallace
     when: July, early
     date: 1964-07
-    at: before 1964-07-13
+    at: before 1964-07-01
     thread: elections-1964-wallace
     also: [mississippi]
     c: Only in Mississippi have State political leaders been willing to endorse Wallace's plan for a slate of independent electors; he has done little to organize a third party.
@@ -13770,7 +13770,7 @@ entries:
     tags: [name:johnson-lyndon-b, name:goldwater-barry-m]
     aliases: [cal.1964.elections-1964-6]
   - id: cal.1964-07-19.goldwater
-    when: July, after the 18th
+    when: July, after the 18th, after the 19th
     date: 1964-07
     at: after 1964-07-19
     thread: goldwater
@@ -13982,3 +13982,33 @@ entries:
     c: The Johnson administration declares that it will give Malaysia military aid.
     n: '[[w.danhui-1959-1973]], 172. Names: Johnson. Check: the day.'
     tags: [name:johnson-lyndon-b, ok:fields-place, a:polity:my]
+  - id: cal.1964.assassination-2
+    when: July
+    date: 1964-07
+    thread: assassination
+    also: [cuba]
+    c: Odio testifies to the Warren Commission, in a deposition taken by assistant counsel J. Wesley Liebeler, that three men came to her Dallas home late in September 1963;{2} she fixes the visit on Sept. 26 or 27, and is positive it was before Oct. 1.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.hsca-final-report]], 137–38. Made public: [[w.hsca-final-report]] (1979). See [[cal.1963-09-26.assassination-2]]. Names: Odio, Liebeler. Check: the day. Check: the month.'
+    src:
+      c: 1257a0f0
+      rows:
+        - 'w.hsca-final-report 137–38: 2, 3'
+        - 'via w.hsca-final-report 138 n.109: 2'
+        - 'via w.hsca-final-report 137 n.94: 2'
+        - 'via w.hsca-final-report 137 n.103: 3'
+        - 'via w.hsca-final-report 137 n.104: 3'
+    tags: [name:silvia-odio, name:j-wesley-liebeler, ok:fields-at, ok:fields-place]
+  - id: cal.1964.assassination-7
+    when: July
+    date: 1964-07
+    thread: assassination
+    c: Ruby, under arrest, is given a polygraph examination by the FBI, in which he denies acting with anyone in killing Oswald or any part in the President's assassination. The Warren Commission says it does not rely on it, though it publishes a transcript; the FBI is dissatisfied with the test because of the circumstances of its administration.
+    n: '[[w.hsca-final-report]], 159. To check: [[w.report-of-the-presidents-1964]], 807–16; XIV Warren Hearings, 584, 598 (cited by [[w.hsca-final-report]], 159 n.142–44). See [[cal.1964-03-14.assassination]]. Names: Ruby, Oswald. Check: the day of the examination. Check: the month.'
+    gloss:
+      title: Commentary
+      text:
+        - 'HSCA (1979): its panel of polygraph experts holds the examination not validly conducted or interpreted, with many procedural errors ([[w.hsca-final-report]], 159).'
+    tags: [name:ruby-jack, name:oswald-lee-harvey]

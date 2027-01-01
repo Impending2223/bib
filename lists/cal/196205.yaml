@@ -186,9 +186,6 @@ entries:
     date: '1962-05-01'
     place: washington
     thread: soviet-union
-    time_range: ['1962-05-01T16:00Z', '1962-05-01T18:00Z']
-    time_band: workday midday
-    time_zone: America/New_York
     c: 'The Soviet Embassy. Salinger lunches with the new ambassador, Dobrynin, four days before leaving for Moscow. Dobrynin: Khrushchev''s letters to Kennedy will now go through him, not Bolshakov and Salinger; he wants the widest relationship with Americans in and out of government. By Salinger''s account.{1} Dobrynin says he knows all about Bolshakov''s service as middleman: "All that will stop now. All further communications from the Chairman to the President will go directly through me."{2}'
     n: '[[w.salinger-with-kennedy]], 220–21; [[w.beschloss-crisis-years]], 369. Check: the day ("four days before my departure" on May 5). Names: Dobrynin, Salinger, Khrushchev, Kennedy, Bolshakov.'
     src:
@@ -197,6 +194,11 @@ entries:
         - 'w.salinger-with-kennedy 220–21: 1'
         - 'w.beschloss-crisis-years 369: 2'
     tags: [name:salinger-pierre, name:dobrynin-anatoly, name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, a:place:moscow]
+    time_range:
+      - 1962-05-01T16:00Z
+      - 1962-05-01T18:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1962-05-01.china-leadership
     when: May 1
     date: '1962-05-01'
@@ -14459,7 +14461,7 @@ entries:
     n: '[[w.akten-zur-auswartigen-politik]], no. 230, 1035 n.24. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Alphand, Kohler, Zorin, Bohlen, Grewe.'
     tags: [name:alphand-herve, name:kohler-foy-d, name:zorin-valerian, name:bohlen-charles-e, name:grewe-wilhelm, a:place:berlin, a:place:geneva, a:polity:la, a:place:moscow, a:place:peking]
   - id: cal.1962-05.poland
-    when: May, early
+    when: May, early, before the 8th
     date: 1962-05
     at: before 1962-05-08
     place: paris
@@ -14622,7 +14624,7 @@ entries:
   - id: cal.1962-05.missile-crisis-2
     when: May, late
     date: 1962-05
-    at: after 1962-05-21
+    at: before 1962-05-21
     place: moscow
     thread: missile-crisis
     also: [soviet-union]
@@ -14632,7 +14634,7 @@ entries:
   - id: cal.1962-05.missile-crisis-3
     when: May, late
     date: 1962-05
-    at: after 1962-05-21
+    at: before 1962-05-21
     place: moscow
     thread: missile-crisis
     also: [soviet-union]
@@ -14848,3 +14850,25 @@ entries:
     c: 'Khrushchev, in a speech at Sofia: many leaders of the newly independent states talk of socialism, which is good, but what kind? "Only by leaning on the working class," with the peasantry, can they win; they will grasp this "or they will be followed by others."'
     n: '[[w.friedman-shadow-cold-war]], 83 (as the *Current Digest of the Soviet Press* prints it). To check: *Current Digest of the Soviet Press*, XIV, no. 20, 7 (cited by [[w.friedman-shadow-cold-war]], 83 n.98). Names: Khrushchev. Check: the day; whether the same speech as [[cal.1962-05-19.soviet-union]].'
     tags: [name:khrushchev-nikita-s, a:place:sofia]
+  - id: cal.1962.britain-2
+    when: May
+    date: 1962-05
+    thread: britain
+    also: [europe-and-the-alliance]
+    c: Britain and the United States undertake to consult the North Atlantic Council, if time permits, before using nuclear weapons anywhere in the world.
+    n: '[FRUS 1964–68, XII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v12/d226) (n.3). Made public: FRUS 1964–68, XII (2001). Check: the month, and the form of the undertaking.'
+    tags: [a:polity:uk, a:polity:us]
+  - id: cal.1962.china-liu
+    when: May
+    date: 1962-05
+    thread: china-liu
+    c: 'Liu Shaoqi 刘少奇 on cutting the urban population by 20 million: resolve to be great and action quick, but by distinctions and in steps, not a rush. Party and government leaders are to make self-criticism to the masses when they explain it.{2} They are to say that the errors of these years brought too many into the towns, who must now go back; to ask it of them; and to do mass work in depth.{4} The big cities are to be kept free of great disorder, though the Party must be ready for some.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Made public: [[w.qian-xiangli-lishi-de-bianju]], 175 (2008). Names: Liu Shaoqi. Check: the day and the meeting; the book gives neither.'
+    src:
+      c: 9e30da05
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 175: 2, 4, 3'
+    tags: [polity:prc, vis:only:prc, name:liu-shaoqi]

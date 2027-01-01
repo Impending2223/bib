@@ -211,7 +211,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-border-war]
-    follows: cal.1969-03-02.china-leadership-5
+    follows:
+      - cal.1969-03-02.china-leadership-5
     c: The clash at Zhenbao takes Moscow wholly by surprise. It tells its East European allies of "necessary steps to prevent further border violations" and orders border and regular troops to counterattack.
     n: '[[w.luthi-sino-soviet-split]], 341. Made public: 1985 ([[w.shevchenko-breaking-with-moscow]], 164–65). To check: [[w.shevchenko-breaking-with-moscow]], 164–65 (cited by [[w.luthi-sino-soviet-split]], 341 n.11); Soviet report to the GDR leadership, Mar. 2, 1969, in Christian Ostermann, ed., "East German Documents on the Sino-Soviet Border Conflict, 1969," *CWIHP Bulletin*, nos. 6–7, 189–90 (cited by [[w.luthi-sino-soviet-split]], 341 n.12). Check: the day of the word to the allies.'
     gloss:
@@ -1393,11 +1394,13 @@ entries:
     also: [soviet-union-czechoslovakia, czechoslovakia]
     follows:
       - cal.1969-03-13.soviet-union-leadership
-    time_range: ['1969-03-13T18:00Z', '1969-03-13T19:30Z']
-    time_zone: Europe/Moscow
     c: 'Brezhnev receives Biľak after the talks with Černík, 9 to 10:30 p.m. His notes: the Secretariat does not work; cadre policy; exchange party cards and shed the right opportunists; rehabilitation may strike the party a heavy blow; the right danger is named but not explained; a positive programme is needed; whether to bring in advance censorship; by mid-year the congress and elections must be dated; replacing Dubček is impossible today.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 389–90 (№ 86, Brezhnev''s notes, probably during the talk); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 389 n.a, 443 n.128 (the editors: the talk with Biľak, Mar. 13, after the talks with Černík); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 322 (the log, Mar. 13, 21:00 to 22:30). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Biľak, Černík, Dubček.'
     tags: [polity:ussr, name:brezhnev-leonid, name:bilak, name:cernik, name:dubcek-alexander, vis:only:ussr+cs]
+    time_range:
+      - 1969-03-13T18:00Z
+      - 1969-03-13T19:30Z
+    time_zone: Europe/Moscow
   - id: cal.1969-03-13.soviet-union-leadership-9
     when: Mar. 13
     date: '1969-03-13'
@@ -1709,7 +1712,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-border-war, press-world]
-    follows: cal.1969-03-15.china-leadership-3
+    follows:
+      - cal.1969-03-15.china-leadership-3
     c: The failure to retake Zhenbao ([[cal.1969-03-15.china-leadership-3]]) shocks the leadership; that afternoon Soviet radio beams into China, in Chinese, the reach of the Soviet nuclear missiles.{3} No further clashes come on the eastern rivers; both sides go on militarizing the whole border.{4} Moscow radio, reporting the border fighting, keeps proclaiming the power of Soviet nuclear missiles and the ineffectiveness of China's nuclear force, a nuclear threat against China.{2}
     cut_from:
       '3': '1'
@@ -3537,3 +3541,16 @@ entries:
     c: 'Mao 毛泽东, after reading a report on the Zhenbao incident, says the Sino-Soviet conflict poses a new issue for the United States: the split makes it possible for it to shift from fighting two and a half wars to one and a half, and it would modify its foreign and defense policies to the changing relations.'
     n: '[[w.danhui-1959-1973]], 252. Made public: [[w.danhui-1959-1973]], 252 (2018). Names: Mao Zedong. Check: the day.'
     tags: [polity:prc, polity:us, polity:ussr, name:mao-zedong, ok:fields-place, a:place:zhenbao, a:polity:us]
+  - id: cal.1969.assassination-garrison
+    when: Mar.
+    date: 1969-03
+    place: new-orleans
+    thread: assassination-garrison
+    c: Clay L. Shaw is acquitted.{1}
+    n: '[[w.hsca-final-report]], 142. See [[cal.1967-03-01.assassination]]. Names: Shaw. Check: the month.'
+    src:
+      c: a764c543
+      rows:
+        - 'w.hsca-final-report 142: 1'
+        - 'via w.hsca-final-report 142 n.185: 1'
+    tags: [name:shaw-clay, state:la, city:new-orleans]

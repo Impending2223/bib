@@ -345,7 +345,7 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union, france, communist-parties-abroad, east-germany]
-    c: 'After the Kremlin''s New Year dinner Khrushchev takes Thompson, the French Ambassador and the Italian Communist Longo aside; Kozlov and Mikoyan join.{2} Eisenhower overwhelmed him; he likes Herter, not Nixon.{4} Thirty bombs are earmarked for France, perhaps 50 for Britain or Germany.{6} Agreement at the May 16 summit is essential: if Adenauer leads the West astray, a separate peace treaty with East Germany will end Western rights in Berlin, the East Germans denying access with Soviet support.{7}'
+    c: 'After the Kremlin''s New Year dinner Khrushchev takes Thompson, the French Ambassador and the Italian Communist Longo aside; Kozlov and Mikoyan join.{2} Eisenhower overwhelmed him; he likes Herter, not Nixon.{4} Thirty bombs are earmarked for France, perhaps 50 for Britain or Germany.{6} Agreement at the May 16 summit is essential: if Adenauer leads the West astray, a separate peace treaty with East Germany will end Western rights in Berlin, the East Germans denying access with Soviet support.{7} Thompson tries and fails, then and on other occasions, to persuade him that a Nixon election would not be a disaster.{8}'
     cut_from:
       '2': '1'
       '3': '1'
@@ -355,14 +355,14 @@ entries:
       '7': '5'
     n: '[FRUS 1958–60, IX, doc. 63](https://history.state.gov/historicaldocuments/frus1958-60v09/d63) (Thompson''s telegram 1773, Jan. 1, 1 p.m.; the dinner broke up "shortly before 2 a.m.", the talk ended "shortly before 6 a.m."); [[w.ddf-1962]], I, no. 25, 57 (the three hours with the American ambassador and Dejean a year before, recalled); [[w.taubman-khrushchev]], 449. [[w.beschloss-crisis-years]], 52 (other numbers of bombs); [[w.beschloss-mayday]], 223; [[w.beschloss-mayday]], 225. Made public: FRUS 1958–60, IX (1993). Check: the numbers; Beschloss gives 50 bombs for France and 30 each for West Germany and Britain. Names: Khrushchev, Thompson, Longo, Kozlov, Mikoyan, Eisenhower, Herter, Nixon, Adenauer, de Gaulle, Dejean.'
     src:
-      c: 783abb56
+      c: 9dc8967b
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d63: 2, 4, 6, 7'
         - 'w.taubman-khrushchev 449: 2, 4, 6, 7'
         - 'w.beschloss-mayday 223: 2, 4, 6'
-        - 'w.beschloss-mayday 225: 4'
         - 'w.ddf-1962 I, no. 25, 57: 2'
         - 'w.beschloss-crisis-years 52: 6'
+        - 'w.beschloss-mayday 225: 4, 8'
     tags: [name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:longo, name:kozlov-frol-r, name:mikoyan-anastas, name:eisenhower-dwight-d, name:herter-christian-a, name:nixon-richard-m, name:adenauer-konrad, name:de-gaulle-charles, name:dejean-maurice, a:polity:fr, a:polity:uk, a:polity:ddr, a:place:berlin, a:polity:de, a:polity:it]
     time_range:
       - 1959-12-31T23:00Z
@@ -11883,8 +11883,8 @@ entries:
     time_zone: Europe/Moscow
     range_basis: kind
   - id: cal.1960-01-08.china
-    when: '1960'
-    date: '1960'
+    when: Jan. 8–Dec. 24
+    date: '1960-01-08'
     place: peking
     thread: china
     also: [law-of-the-sea]
@@ -13404,12 +13404,14 @@ entries:
     date: '1960-01-08'
     place: accra
     thread: ghana
-    time_range: ['1960-01-08T12:00Z', '1960-01-08T14:00Z']
-    time_band: workday midday
-    time_zone: Africa/Accra
     c: Nkrumah lunches with Macmillan at Accra. UPI.
     n: '"Enkeluma yaoqiu taolun ''Feizhou Hezhongguo'' jihua" 恩克鲁玛要求讨论“非洲合众国”计划 ("Nkrumah Calls for Discussion of the ''United States of Africa'' Plan"), [[w.cankao-xiaoxi]], [Jan. 14, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/14/4/). See [[cal.1960-01-06.africa-2]]. Names: Nkrumah, Macmillan. Check: whether the lunch is the occasion of the talks of [[cal.1960-01-08.africa]].'
     tags: [name:nkrumah-kwame, name:macmillan-harold, polity:gh, polity:uk, a:place:accra]
+    time_range:
+      - 1960-01-08T12:00Z
+      - 1960-01-08T14:00Z
+    time_band: workday midday
+    time_zone: Africa/Accra
   - id: cal.1960-01-08.africa-3
     when: Jan. 8
     date: '1960-01-08'
@@ -19351,6 +19353,7 @@ entries:
     c: Eisenhower receives in the morning Khrushchev's New Year message of friendship and good wishes, which Soviet Ambassador Menshikov 缅希科夫 delivers orally at the White House, staying with him some minutes. They spoke, Menshikov says, of Eisenhower's plan to visit the Soviet Union this year.
     n: '"Mianxikefu huijian Aisenhaoweier" 缅希科夫会见艾森豪威尔 ("Menshikov Meets Eisenhower"), [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). The words: 11日晨 (3). Check: the length of the call, garbled in the copy ("20" minutes?). Names: Menshikov, Khrushchev, Eisenhower.'
     tags: [name:menshikov-mikhail, name:khrushchev-nikita-s, name:eisenhower-dwight-d, polity:ussr, polity:us, a:polity:ussr]
+    aliases: [cal.1960.soviet-union-3]
     time_band: morning
     time_zone: America/New_York
     time_range:
@@ -19396,7 +19399,8 @@ entries:
       - cal.1960-01-11.africa
     c: 'Macmillan, at Balewa''s dinner for him at Lagos: later this year, at Nigeria''s request, the British Government will ask Parliament, "with full confidence and deep pride," for an act to set Nigeria on "the great road of independence."'
     n: '"Maikemilun daoda Niriliya" 麦克米伦到达尼日利亚 ("Macmillan Arrives in Nigeria"), [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). The words: 今晚 (3). See [[cal.1960-01-11.africa]]. Names: Macmillan, Balewa.'
-    tags: [name:macmillan-harold, name:balewa-abubakar-tafawa, polity:uk, polity:ng, a:place:lagos, a:polity:ng]
+    tags: [name:macmillan-harold, name:balewa-abubakar-tafawa, polity:uk, polity:ng, a:place:lagos, a:polity:ng, ok:fields-place]
+    aliases: [cal.1960.africa-2]
     time_band: evening
     time_zone: Africa/Lagos
     time_range:
@@ -20291,7 +20295,8 @@ entries:
     date: '1960-01-11'
     place: washington
     thread: transportation
-    follows: cal.1960-01-11.transportation
+    follows:
+      - cal.1960-01-11.transportation
     c: 'CAB Chairman Durfee testifies that the record calls for "positive action" by the aviation community but "is not a matter for public alarm": 0.68 passenger deaths per 100 million miles in 1959, against 5.20 in 1938. Oscar Bakke of the CAB''s safety bureau says better landing lights or instrument equipment could have averted the Feb. 3, 1959, crash at LaGuardia.{1} In the LaGuardia crash 65 died.{2}'
     n: '[[w.cq-weekly-report]], Jan. 15, 1960, 97. Names: Durfee, Bakke.'
     src:
@@ -20316,7 +20321,8 @@ entries:
     date: '1960-01-11'
     place: washington
     thread: farm
-    follows: cal.1960-01-11.farm-9
+    follows:
+      - cal.1960-01-11.farm-9
     c: Assistant Secretary of Agriculture Clarence Miller testifies that the suspension is in "the hope" the industry can agree new standards; after major lamb producers complained, the department's revisions failed to win all segments.
     n: '[[w.cq-weekly-report]], Jan. 15, 1960, 97. Names: Miller.'
     tags: [name:miller-clarence-l]
@@ -35981,9 +35987,6 @@ entries:
     date: '1960-01-21'
     place: chicago
     thread: elections-1960-nomination
-    time_range: ['1960-01-21T18:00Z', '1960-01-21T20:00Z']
-    time_band: workday midday
-    time_zone: America/Chicago
     c: 'Johnson, at a Chicago luncheon and then in New York at a dinner for Representative John Rooney, says the nation "must quit running away from the problems of bigotry—whether race, creed or section": no soldier in the war asked another''s religion or section; though he a Southerner and Kennedy a Catholic, voters should pick the best qualified to lead against the Communist threat.'
     n: '[[w.gellman-campaign-of-the-century]], 64. Names: Johnson, Rooney, Kennedy.'
     src:
@@ -35992,6 +35995,11 @@ entries:
         - 'w.gellman-campaign-of-the-century 64: all'
         - 'via w.gellman-campaign-of-the-century 64 n.19a: all'
     tags: [name:johnson-lyndon-b, name:rooney-john-j, name:kennedy-john-f, ok:fields-time, a:place:chicago, a:place:new-york-city]
+    time_range:
+      - 1960-01-21T18:00Z
+      - 1960-01-21T20:00Z
+    time_band: workday midday
+    time_zone: America/Chicago
   - id: cal.1960-01-21.elections-1960-nomination-5
     when: Jan. 21
     date: '1960-01-21'
@@ -41464,12 +41472,14 @@ entries:
     thread: china-zhou
     follows:
       - cal.1960-01-26.china-zhou-foreign
-    time_range: ['1960-01-26T11:00Z', '1960-01-26T14:00Z']
-    time_band: evening
-    time_zone: Asia/Shanghai
     c: 'Zhou Enlai receives and gives a dinner for Puyi and his relatives (Zaitao, Zairen and others): Puyi to study and work at a research institute, a three-year plan after a medical check; his book (*My Early Life*) declares war on the old society, the base not yet firm. Soon after, Zhou Enlai and Guo Moruo arrange for him to work at the Academy of Sciences'' botanical garden.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 283 (Jan. 26, 1960). Made public: 1997. The order: after [[cal.1960-01-26.china-zhou-foreign]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 282, 283). Names: Zhou Enlai, Pu Yi, Zaitao, Guo Moruo.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:guo-moruo, name:pu-yi, name:zaitao]
+    time_range:
+      - 1960-01-26T11:00Z
+      - 1960-01-26T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1960-01-26.china-leadership-2
     when: Jan. 26
     date: '1960-01-26'
@@ -42145,7 +42155,8 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union]
-    follows: cal.1960-01-26.testing-4
+    follows:
+      - cal.1960-01-26.testing-4
     part_of: cal.1960-01-26.testing-3
     c: 'Draft stages: four years; a first of 1–1.5 years, a second of 1.5–2 ending foreign bases and troops abroad and conventional arms production, a third of one year destroying nuclear, rocket, chemical and bacteriological weapons; one or two more years possible with Moscow''s leave. Control from the start; a Control Council without a Western-neutral majority, deciding by two thirds; aerial photography only after disarmament.'
     n: '[[w.prezidium-tsk-kpss-1954]], III, 85–86 (the note), 89–92 (the draft, pt. II). Made public: 2008. Check: the place.'
@@ -42156,7 +42167,8 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union, china]
-    follows: cal.1960-01-26.testing-5
+    follows:
+      - cal.1960-01-26.testing-5
     part_of: cal.1960-01-26.testing-3
     c: 'Draft positions: nuclear weapons banned at any stage, first a no-first-use pledge; a test ban without conditions; no fissile-material cutoff alone; no international police force, though the Security Council may use national police; reject Lloyd''s and Moch''s ideas as falling short; China''s obligations only with its government''s consent. The draft principles end pledging no first use.'
     n: '[[w.prezidium-tsk-kpss-1954]], III, 90–96 (the draft, pts. II–IV, and the draft principles). Made public: 2008. Names: Lloyd, Moch. Check: the place.'
@@ -48564,9 +48576,12 @@ entries:
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 476–77 (Jan. 31, 1960). Liu: to take a small loss now for a large gain is the law of opposites (吃小亏，占大便宜, 477). Footnotes 1–3 (476) give the brothers'' posts: Foreign Trade Ministry cadre; Peking Medical College first affiliated hospital professor of dermatology; chairman of the Tianjin Federation of Industry and Commerce. Made public: 1996. Names: Liu Shaoqi, Wang Guangmei.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:wang-guangmei]
   - id: cal.1960.china-leadership-4
-    when: '1960'
+    when: 1960, after Aug. 12
     date: '1960'
+    at: after 1960-08-12
     thread: china-organization
+    follows:
+      - cal.1960-08-12.china-leadership-4
     c: Deng Tuo, secretary of the Peking Party committee for culture and education and editor of *Qianxian* (Front Line), becomes also an alternate secretary of the CCP's new North China Bureau.
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 250. Made public: 1986. To check: [[w.zhonggong-dang-shi-renming]], 50–51 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 250 n.12). Check: the day; the source dates the post 1960, though the bureaus were announced only after the Ninth Plenum, January 1961. Names: Deng Tuo.'
     src:
@@ -48645,8 +48660,9 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XV, 31 n.1a: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1960.china-leadership-6
-    when: '1960'
+    when: 1960, by Apr.
     date: '1960'
+    at: before 1960-05
     thread: china-mao
     c: 'Mao to his second son Mao Anqing, who is being treated for illness at Dalian: glad to hear he is much better; he is to heed the doctors and rest, and not be impatient. His sister-in-law Siqi (Liu Songlin) and her younger sister Shaohua are coming to see him; he asks whether Anqing and Shaohua mean to be friends, calls her a good child and tells him to talk with her. Letters are to go by Siqi and Shaohua, or by Jiaojiao (Li Min); he is to thank the Dalian city committee and the medical teams, to whom the letter may be shown.'
     n: '[[w.jianguo-yilai-mao-zedong]], XV, 200–01 (1960, undated; notes 1–4). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). Check: the day; the editors give only the year. Names: Mao Zedong, Mao Anqing, Li Min.'
@@ -48768,13 +48784,14 @@ entries:
     time_band: evening
     time_zone: Asia/Shanghai
   - id: cal.1960.china-leadership-13
-    when: '1960'
+    when: 1960, May or later
     date: '1960'
+    at: before 1960-06
     place: peking
     thread: china-famine
     also: [china-organization]
     c: 'The Central Control Commission 中央監委 does not send up its report from Li Jian''s 李堅 trip to Henan 河南: Tan Zhenlin 譚震林, secretary of the Secretariat and vice-premier for farming, disagrees with it.'
-    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. To check: Li Jian, interview with Yang Jisheng, Beijing, Mar. 2001 (cited by [[w.yang-jisheng-mubei]], I, 72–74; no note). Check: the day, which the book does not give; after Li''s return from the trip of April and May (I, 74). Names: Tan Zhenlin, Li Jian.'
+    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. Check: "May or later": the report was written after the trip of April and May and Li''s return by Zhengzhou, where Mao received the Henan cadres on May 11 ([[cal.1960-05-11.china-leadership-6]]), and before the second trip of October (I, 72–74). To check: Li Jian, interview with Yang Jisheng, Beijing, Mar. 2001 (cited by [[w.yang-jisheng-mubei]], I, 72–74; no note). Check: the day, which the book does not give; after Li''s return from the trip of April and May (I, 74). Names: Tan Zhenlin, Li Jian.'
     src:
       c: 36d3c42f
       rows:
@@ -48782,12 +48799,15 @@ entries:
         - 'via w.yang-jisheng-mubei I, 74 n.t1: all'
     tags: [polity:prc, name:tan-zhenlin, vis:only:prc, a:place:henan, name:li-jian]
   - id: cal.1960.china-leadership-18
-    when: '1960'
+    when: 1960, May or later
     date: '1960'
+    at: before 1960-06
     thread: china-famine
     also: [china-organization]
+    follows:
+      - cal.1960.china-leadership-13
     c: Liu Lantao 劉瀾濤, standing secretary 常務書記 of the Central Control Commission 中央監委, sends Yu Sang 于桑 and others of the Ministry of Public Security 公安部 to Henan 河南; Yu's count of the Xinyang 信陽 dead is 600,000.
-    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. To check: Li Jian, interview with Yang Jisheng, Beijing, Mar. 2001 (cited by [[w.yang-jisheng-mubei]], I, 72–74; no note). Check: the day, which the book does not give; after Tan Zhenlin''s objection to the Commission''s report ([[cal.1960.china-leadership-13]]); Yu Sang is named with Wu Renwen in the work group''s report of June 18 (I, 38 n.8; [[cal.1960-06-18.china-leadership-6]]). Names: Yu Sang, Liu Lantao.'
+    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. The order: after [[cal.1960.china-leadership-13]], [[w.yang-jisheng-mubei]], I, 74 (the account''s order). To check: Li Jian, interview with Yang Jisheng, Beijing, Mar. 2001 (cited by [[w.yang-jisheng-mubei]], I, 72–74; no note). Check: the day, which the book does not give; after Tan Zhenlin''s objection to the Commission''s report ([[cal.1960.china-leadership-13]]); Yu Sang is named with Wu Renwen in the work group''s report of June 18 (I, 38 n.8; [[cal.1960-06-18.china-leadership-6]]). Names: Yu Sang, Liu Lantao.'
     src:
       c: 3d9d707a
       rows:
@@ -48795,12 +48815,15 @@ entries:
         - 'via w.yang-jisheng-mubei I, 74 n.t1: all'
     tags: [polity:prc, vis:only:prc, name:yu-sang, a:place:henan, a:place:xinyang, name:liu-lantao]
   - id: cal.1960.china-leadership-14
-    when: '1960'
+    when: 1960, May or later
     date: '1960'
+    at: before 1960-06
     thread: china-famine
     also: [china-organization]
+    follows:
+      - cal.1960.china-leadership-18
     c: 'Wang Congwu 王從吾, for the Central Control Commission 中央監委, sends Liu Shaoqi 劉少奇 a report on Xinyang 信陽. Liu comments: rouse the masses and turn the situation around. Sent to Henan 河南, the comment sets the provincial committee to changing Xinyang''s leadership.'
-    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. To check: Central Control Commission (Wang Congwu), report on Xinyang to Liu Shaoqi, 1960, with Liu''s comment (cited by [[w.yang-jisheng-mubei]], I, 74; no note). Check: the day, which the book does not give. Names: Liu Shaoqi, Wang Congwu.'
+    n: '[[w.yang-jisheng-mubei]], I, 74 (Li Jian''s account). Made public: 2008. The order: after [[cal.1960.china-leadership-18]], [[w.yang-jisheng-mubei]], I, 74 (這時, "only then"). To check: Central Control Commission (Wang Congwu), report on Xinyang to Liu Shaoqi, 1960, with Liu''s comment (cited by [[w.yang-jisheng-mubei]], I, 74; no note). Check: the day, which the book does not give. Names: Liu Shaoqi, Wang Congwu.'
     src:
       c: c9ee62ae
       rows:
@@ -48835,11 +48858,12 @@ entries:
         - 'via w.yang-jisheng-mubei I, 77 n.61: all'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, a:place:xinyang]
   - id: cal.1960.china-leadership-17
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     thread: china-famine
     c: Gushi 固始. Wu Zhipu 吳芝圃 and Dai Suli 戴蘇理 attend a ten-thousand-person meeting at which Yang Shouji 楊守績, county first secretary, is declared a counterrevolutionary and arrested on the spot.
-    n: '[[w.yang-jisheng-mubei]], I, 78, 85 (Zhang Shufan''s and Zhang Shenglan''s accounts). Made public: 2008. To check: Zhang Shufan''s recollection (cited by [[w.yang-jisheng-mubei]], I, 71–72; no note); Zhang Shenglan 張生蘭, wife of Shi Shaoju 石紹舉, account to Yang Jisheng, Xinyang, autumn 1999 (cited by [[w.yang-jisheng-mubei]], I, 85–86; no note). Check: the day; Zhang Shenglan tells of the meeting against Yang after the night of the arrests across the prefecture, the seventh of the eleventh lunar month of 1960 (I, 85; [[cal.1960.china-leadership-20]]). Names: Wu Zhipu, Dai Suli, Yang Shouji.'
+    n: '[[w.yang-jisheng-mubei]], I, 78, 85 (Zhang Shufan''s and Zhang Shenglan''s accounts). Made public: 2008. Check: "late": the book tells the meeting within the rectification that followed the Center''s visit of November (I, 78). To check: Zhang Shufan''s recollection (cited by [[w.yang-jisheng-mubei]], I, 71–72; no note); Zhang Shenglan 張生蘭, wife of Shi Shaoju 石紹舉, account to Yang Jisheng, Xinyang, autumn 1999 (cited by [[w.yang-jisheng-mubei]], I, 85–86; no note). Check: the day; Zhang Shenglan tells of the meeting against Yang after the night of the arrests across the prefecture, the seventh of the eleventh lunar month of 1960 (I, 85; [[cal.1960.china-leadership-20]]). Names: Wu Zhipu, Dai Suli, Yang Shouji.'
     src:
       c: b6be310b
       rows:
@@ -48991,11 +49015,12 @@ entries:
         - 'via w.yang-jisheng-mubei I, 578 n.1: all'
     tags: [polity:prc, vis:only:prc, a:place:shanxi]
   - id: cal.1960.china-leadership-29
-    when: '1960'
+    when: 1960, after Mar.
     date: '1960'
+    at: before 1960-04
     thread: china-famine
     c: Qi Piwen 齊丕文, secretary of the Zhongning 中寧 county committee, is sentenced to death and shot.
-    n: '[[w.yang-jisheng-mubei]], I, 587 n.5, 588. Made public: 1998 (the articles of *Ningxia wenshi ziliao* no. 21 from which the book compiles its section on the incident: [[w.yang-jisheng-mubei]], I, 587 n.5). To check: Li Shujie 李樹杰, 《談「中寧事件」》; Su Zhongshen 蘇忠深, 《我在「中寧事件」上接觸到高指標問題》; Ren Shanyi 任善藝, 《「中寧事件」前後的幾點零星回憶》; Ye Guangcai 葉光彩, 《農民蕭漢興上書毛澤東》, all in *Ningxia wenshi ziliao* 寧夏文史資料 no. 21 (Ningxia renmin chubanshe, May 1998) (cited by [[w.yang-jisheng-mubei]], I, 587 n.5). Check: the book says the true reason was that he killed his wife on Dec. 23, 1959, after a divorce was refused for an affair, not the county''s famine; the day of the sentence and of the shooting is not given.'
+    n: '[[w.yang-jisheng-mubei]], I, 587 n.5, 588. Made public: 1998 (the articles of *Ningxia wenshi ziliao* no. 21 from which the book compiles its section on the incident: [[w.yang-jisheng-mubei]], I, 587 n.5). Check: "after Mar.": the book tells the sentence after the region committee''s report of March (I, 588). To check: Li Shujie 李樹杰, 《談「中寧事件」》; Su Zhongshen 蘇忠深, 《我在「中寧事件」上接觸到高指標問題》; Ren Shanyi 任善藝, 《「中寧事件」前後的幾點零星回憶》; Ye Guangcai 葉光彩, 《農民蕭漢興上書毛澤東》, all in *Ningxia wenshi ziliao* 寧夏文史資料 no. 21 (Ningxia renmin chubanshe, May 1998) (cited by [[w.yang-jisheng-mubei]], I, 587 n.5). Check: the book says the true reason was that he killed his wife on Dec. 23, 1959, after a divorce was refused for an affair, not the county''s famine; the day of the sentence and of the shooting is not given.'
     src:
       c: 118c2824
       rows:
@@ -49321,7 +49346,7 @@ entries:
         - 'via w.yang-jisheng-mubei I, 277 n.39: all'
     tags: [polity:prc, vis:only:prc, a:place:fengyang, a:place:anhui]
   - id: cal.1960.china-leadership-48
-    when: '1960'
+    when: 1960, wheat harvest
     date: '1960'
     place: fengyang
     thread: china-famine
@@ -50025,12 +50050,13 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu II, 654 n.41: all'
     tags: [polity:prc]
   - id: cal.1960.china-leadership-98
-    when: '1960'
+    when: 1960, from Aug.
     date: '1960'
+    at: before 1960-08
     place: jinzhou
     thread: china-famine
     c: Jinzhou 錦州, Liaoning 遼寧, Factory 401. After its workers' grain protests 鬧糧, those who protested most are debated in group meetings, and three are arrested as elements carrying out political sabotage 進行政治破壞活動的分子.
-    n: '[[w.yang-jisheng-mubei]], I, 623–24 n.9 (the account of Huang Huoqing 黃火青, first secretary of the Liaoning 遼寧 committee, and Zhou Yang 周揚, deputy head of the Propaganda Department, of how the factory settled the trouble, as the book quotes it). Made public: 2008. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Huang Huoqing and Zhou Yang, report of Jan. 9, 1961 on Jinzhou''s Factory 401 settling its workers'' grain troubles (quoted by [[w.yang-jisheng-mubei]], I, 623–24); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 419 (the note the book cites: Mao''s comment on spreading the experience of Jinzhou''s Factory 401 in settling the workers'' grain troubles). Check: the day; the report of Jan. 9, 1961, as the calendar gives it from Mao''s comment of Jan. 10, has the troubles in May–July 1960 and the education from August.'
+    n: '[[w.yang-jisheng-mubei]], I, 623–24 n.9 (the account of Huang Huoqing 黃火青, first secretary of the Liaoning 遼寧 committee, and Zhou Yang 周揚, deputy head of the Propaganda Department, of how the factory settled the trouble, as the book quotes it). Made public: 2008. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). Check: "from Aug.": the report of Jan. 9, 1961 dates the education that settled the protests from August ([[cal.1961-01-10.china-leadership-3]]); the day of the arrests is not given. To check: Huang Huoqing and Zhou Yang, report of Jan. 9, 1961 on Jinzhou''s Factory 401 settling its workers'' grain troubles (quoted by [[w.yang-jisheng-mubei]], I, 623–24); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 419 (the note the book cites: Mao''s comment on spreading the experience of Jinzhou''s Factory 401 in settling the workers'' grain troubles). Check: the day; the report of Jan. 9, 1961, as the calendar gives it from Mao''s comment of Jan. 10, has the troubles in May–July 1960 and the education from August.'
     src:
       c: d21b995b
       rows:
@@ -50286,19 +50312,6 @@ entries:
         - 'via w.dikotter-maos-great-famine 296 n.40: 1, 2'
         - 'via w.dikotter-maos-great-famine 296 n.43b: 2'
     tags: [polity:prc, vis:only:prc, a:place:guangdong]
-  - id: cal.1960.china-leadership-109
-    when: '1960'
-    date: '1960'
-    thread: china-famine
-    also: [soviet-union]
-    c: Moscow lent Peking some 968.6 million rubles in 1950–55, interest not counted; at the recall of the Soviet experts some 430.3 million rubles are still owed.
-    n: '[[w.dikotter-maos-great-famine]], 105. Made public: 2010. To check: Ministry of Foreign Affairs, Beijing, 1960–1, 109-2248-1, p. 38 (cited by [[w.dikotter-maos-great-famine]], 105 n.9). Check: the day; the file is of 1960–61.'
-    src:
-      c: 6d0f561a
-      rows:
-        - 'w.dikotter-maos-great-famine 105: all'
-        - 'via w.dikotter-maos-great-famine 105 n.9: all'
-    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1960.china-8
     when: '1960'
     date: '1960'
@@ -50358,10 +50371,10 @@ entries:
     place: qinghai
     thread: china-famine
     also: [china-political-legal]
-    c: Qinghai 青海. In 1958–60 the province arrests 63,064 people, 2.82 per cent of its average population of 2.44 million, 3.3 times the 19,077 arrested in 1949–57; its labour reform and labour education system loses 49,304 of its three kinds of inmates in the three years, 30 per cent of the 160,000 held.
-    n: '[[w.yang-jisheng-mubei]], I, 593. Made public: 2010 (Yin Shusheng''s article, which [[w.yang-jisheng-mubei]], I, 593 n.10 cites as *Yanhuang chunqiu* 2009 no. 10 and says the journal set for its 2010 no. 1). To check: [[w.yin-teshu-anjian-de-yuanshi]] (cited by [[w.yang-jisheng-mubei]], I, 593 n.11). Check: the day.'
+    c: Qinghai 青海. In 1958–60 the province arrests 63,064 people, 2.82 per cent of its average population of 2.44 million, 3.3 times the 19,077 arrested in 1949–57; its labour reform and labour education system sees 49,304 of its three kinds of inmates die in the three years, 30 per cent of the 160,000 held.
+    n: '[[w.yang-jisheng-mubei]], I, 593. Made public: 2010 (Yin Shusheng''s article, which [[w.yang-jisheng-mubei]], I, 593 n.10 cites as *Yanhuang chunqiu* 2009 no. 10 and says the journal set for its 2010 no. 1). To check: [[w.yin-teshu-anjian-de-yuanshi]] (cited by [[w.yang-jisheng-mubei]], I, 593 n.11). Check: the day. The page says they die (死亡三類人員), I, 593.'
     src:
-      c: 662a9305
+      c: d9cb8172
       rows:
         - 'w.yang-jisheng-mubei I, 593: all'
         - 'via w.yang-jisheng-mubei I, 593 n.11: all'
@@ -50371,12 +50384,12 @@ entries:
     date: '1960'
     place: minhe
     thread: china-famine
-    c: Minhe 民和 county, Qinghai 青海. In 1958–60 the county arrests 2,680 people, puts 1,091 under control, sends 1,915 to labour education and training and sentences 2,966; 729 die in its jails and lock-ups.
+    c: 'Minhe 民和 county, Qinghai 青海. In 1958–60 the county arrests 2,680 people, puts 1,091 under control, sends 1,915 to labour education and training and sentences 2,966; 729 die in its jails and lock-ups.{1} Of its people 20,984 starve in the three years, 5,721 die outside after fleeing and 7,925 are missing, dead outside in fact; the county loses a net 25 percent of its people. In the Lijiashan 李家山 brigade of Gubu 古鄯 commune 601 of 1,318, 46 percent, starve; 492 households, 1,623 people, die out, and 867 orphans are taken in. There are 33 cases of cannibalism, 46 people eaten: 38 corpses cooked and eaten, and eight who kill their own or others'' children for food, five children harmed.{2}'
     n: '[[w.yang-jisheng-mubei]], I, 594–95. Made public: 2010 (Yin Shusheng''s article; see [[cal.1960.china-leadership-112]]). To check: Yin Shusheng 尹曙生, "Teshu anjian de yuanshi jilu" 特殊案件的原始記錄 ("Original Records of Special Cases"), *Yanhuang chunqiu* 2009 no. 10 (named in the text of [[w.yang-jisheng-mubei]], I, 593, as the source of what follows; the county''s figures are the findings of the provincial committee''s work group sent in under Wang Zhao 王昭, Yin a member, I, 594). Check: the day.'
     src:
-      c: 0710abed
+      c: 993bc877
       rows:
-        - 'w.yang-jisheng-mubei I, 594–95: all'
+        - 'w.yang-jisheng-mubei I, 594–95: 1, 2'
     tags: [polity:prc, vis:only:prc, a:place:minhe, a:place:qinghai]
   - id: cal.1960.china-leadership-114
     when: '1960'
@@ -50595,13 +50608,6 @@ entries:
     c: Guatemala. Agitators use a minor strike of Social Security workers to stir up demonstrations, short-lived.
     n: '[FRUS 1958–60, V, microfiche supp., doc. GT–29](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/gt_d29). Check: the day.'
     tags: [ok:fields-place, a:polity:gt]
-  - id: cal.1960.soviet-union-3
-    when: '1960'
-    date: '1960'
-    thread: soviet-union
-    c: Eisenhower is to visit the Soviet Union.
-    n: '"Mianxikefu huijian Aisenhaoweier" 缅希科夫会见艾森豪威尔, [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). Check: that it took place as announced. See [[cal.1960-01-11.soviet-union-2]]. Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d, polity:us, polity:ussr, a:polity:ussr]
   - id: cal.1960-01-31.africa-algeria-morocco
     when: Jan. 31
     date: '1960-01-31'
@@ -50624,15 +50630,6 @@ entries:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/17/2/: 1, 2'
     tags: [name:voroshilov-kliment-e, polity:in, polity:ussr, a:polity:in, a:place:kerala]
-  - id: cal.1960.africa-2
-    when: '1960'
-    date: '1960'
-    place: london
-    thread: nigeria
-    also: [britain]
-    c: The British Government is to ask Parliament, at Nigeria's request, for an act to take Nigeria to independence, Macmillan says at Lagos.
-    n: '"Maikemilun daoda Niriliya" 麦克米伦到达尼日利亚 ("Macmillan Arrives in Nigeria"), [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). Check: that it took place as announced. Check: the month ("later this year"). See [[cal.1960-01-11.africa-3]]. Names: Macmillan.'
-    tags: [name:macmillan-harold, polity:uk, polity:ng, ok:fields-place, a:polity:ng, a:place:lagos]
   - id: cal.1960-01.cambodia
     when: Jan., after the 8th
     date: 1960-01
@@ -51009,7 +51006,7 @@ entries:
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 50 (the Railway Ministry Party group''s opinion of Aug. 8, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:neijiang, a:place:kunming]
   - id: cal.1960.europe-and-the-alliance
-    when: 1960, summer
+    when: 1960, summer, before Aug. 25
     date: '1960'
     at: before 1960-08-25
     thread: europe-and-the-alliance
@@ -51087,10 +51084,13 @@ entries:
     n: '[FRUS 1958–60, XI, doc. 381](https://history.state.gov/historicaldocuments/frus1958-60v11/d381) (McClintock, Oct. 20: "earlier this year"). Made public: FRUS 1958–60, XI (1992). Check: the day.'
     tags: [a:place:washington, a:polity:lb]
   - id: cal.1960.latin-america-4
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     place: washington
     thread: latin-america-bolivia
+    follows:
+      - cal.1960-11-07.latin-america-5
     c: Faced with the Soviet offer and the risk that anti-American feeling and an economic crisis lead to another Communist government in Latin America, policymakers in Washington change strategy and offer direct loan support for Comibol, Bolivia's state mining company, and for Yacimientos Petrolíferos Fiscales Bolivianos, its state oil company.
     n: '[FRUS 1958–60, V, doc. 229](https://history.state.gov/historicaldocuments/frus1958-60v05/d229) (editorial note; the microfiche supplement''s documents BL–26, 29, 40, 41). Made public: FRUS 1958–60, V (1991). See [[cal.1960-11-07.latin-america-5]]. To check: FRUS 1958–60, V, microfiche supp., docs. BL–26, 29. Check: the day.'
     gloss:
@@ -51221,8 +51221,9 @@ entries:
     n: '[FRUS 1958–60, X, pt. 2, doc. 177](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d177) (text: "In the last year"). Made public: FRUS 1958–60, X, pt. 2 (1993). Check: the days.'
     tags: [a:polity:yu, a:polity:us]
   - id: cal.1960.middle-east-2
-    when: '1960'
+    when: 1960, before Dec. 21
     date: '1960'
+    at: before 1960-12-21
     thread: saudi-arabia
     c: King Saud three times seems on the verge of reasserting his authority and each time draws back; on two of the occasions Faisal offers his resignation and it is refused.
     n: '[FRUS 1958–60, XII, doc. 346](https://history.state.gov/historicaldocuments/frus1958-60v12/d346) ("Reasons": "Thrice earlier this year"). Made public: FRUS 1958–60, XII (1993). Names: Saud, Faisal. Check: the days.'
@@ -51437,18 +51438,24 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account). Made public: 1994. The order: after [[cal.1960-01.china-mao-3]], Li''s "just after we arrived" against "three days after our arrival" ([[w.zhisui-private-life-of-chairman]], 334–35). Names: Li Yinqiao, Li Zhisui. Check: the day; Li''s "three days after our arrival", the arrival Jan. 27 by the calendar.'
     tags: [polity:prc, vis:only:prc, name:li-yinqiao, name:li-zhisui, a:place:canton, a:place:peking]
   - id: cal.1960.china-mao-3
-    when: '1960'
+    when: 1960, after Mar. 9
     date: '1960'
+    at: after 1960-03-09
     place: peking
     thread: china-mao
+    follows:
+      - cal.1960-03-09.china-leadership-8
     c: 'Peking 北京. Li Yinqiao''s 李银桥 friend runs to Li Zhisui''s 李志绥 apartment one afternoon: her husband has swallowed the mercury of a thermometer, saying he has lost too much face. His vital signs are normal; he is not taken to hospital. Li Yinqiao keeps up the friendship.'
     n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account: "about this time", after Guangzhou). Made public: 1994. Names: Li Yinqiao, Li Zhisui. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:li-yinqiao, name:li-zhisui, ok:fields-time, a:place:peking]
   - id: cal.1960.china-mao-4
-    when: '1960'
+    when: 1960, after Mar. 9
     date: '1960'
+    at: after 1960-03-09
     place: peking
     thread: china-mao
+    follows:
+      - cal.1960-03-09.china-leadership-8
     c: Peking 北京. Ye Zilong 叶子龙 tells Li Zhisui 李志绥 that Mao 毛泽东 does not say outright he wants him to leave but lets him do nothing for him, and that the staff speak ill of him.
     n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (after the return to Peking; the staff of Group One say this and that of him). Made public: 1994. Names: Ye Zilong, Li Zhisui, Mao Zedong. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:ye-zilong, name:li-zhisui, a:place:peking]
@@ -51460,10 +51467,13 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account). Made public: 1994. See [[cal.1960.china-mao-4]]. Names: Mao Zedong, Ye Zilong. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:ye-zilong]
   - id: cal.1960.china-mao-5
-    when: '1960'
+    when: 1960, after Mar. 9
     date: '1960'
+    at: after 1960-03-09
     place: peking
     thread: china-mao
+    follows:
+      - cal.1960.china-mao-4
     c: Peking 北京. Ye Zilong 叶子龙 talks with Peng Zhen 彭真, mayor of Peking, about a post with the city; Peng agrees.
     n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account: Ye looks for a way out and talks to Peng Zhen about a job with him); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ye works for a transfer to the Peking municipality, with Peng''s consent). Made public: 1994. Names: Ye Zilong, Peng Zhen. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:ye-zilong, name:peng-zhen, a:place:peking]
@@ -51514,19 +51524,25 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account: among the General Office''s staff); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (Yang''s talk to the organs directly under the Center; three years of hunger to be prepared for). Made public: 1994. Names: Yang Shangkun. Check: the day; the Chinese, 325, has the talk 年前, before the New Year, without naming the year.'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun]
   - id: cal.1960.china-famine-4
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     thread: china-famine
     also: [china-mao]
+    follows:
+      - cal.1960-10.china-leadership-11
     c: Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, afraid Mao's 毛泽东 refusal of meat will harm his health, ask Li Zhisui 李志绥 to change his mind.
     n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (they voice their worry to Wang Dongxing, who has Li sound Mao out). Made public: 1994. See [[cal.1960-10.china-leadership-11]]. Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Li Zhisui. Check: the day; Li gives no month. Check: the English, 340, has Liu and Zhou ask Li; the Chinese, 326, has them tell Wang Dongxing, and Wang ask Li.'
     tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:mao-zedong, name:li-zhisui]
   - id: cal.1960.china-famine-3
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     place: peking
     thread: china-famine
     also: [china-mao]
+    follows:
+      - cal.1960.china-famine-4
     c: Zhongnanhai 中南海. The northeastern provinces send tiger and deer meat as a gift to the leaders. Li Zhisui 李志绥 urges Mao 毛泽东, who is not eating meat, to try it; he refuses and says to send it to the public dining hall for everyone. He will not eat meat for now.
     n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (one morning, 有天上午, just after Wang Dongxing has Li sound Mao out; Mao: tell Wang to put it in the big dining hall). Made public: 1994. See [[cal.1960.china-famine-4]]. Names: Li Zhisui, Mao Zedong. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong, ok:fields-time]
@@ -51569,9 +51585,12 @@ entries:
     n: '[[w.lin-yunhui-wutuobang-yundong]], 518 n.114 (sent to labor in a village "after the anti-Right campaign"; no year given). Made public: 2008. Names: Qin Chuan. Check: the year; the book says only that it followed the campaign of 1959.'
     tags: [name:qin-chuan, polity:prc]
   - id: cal.1960.china-mao-18
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     thread: china-mao
+    follows:
+      - cal.1960-10.china-mao
     c: Wang Dongxing tells Li Zhisui that Mao is getting on in age, and wonders whether fear of death is leading him to take so many young women.
     n: '[[w.zhisui-private-life-of-chairman]], 363; [[w.zhisui-mao-zedong-siren-yisheng]], 348 (年紀老了). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Mao Zedong. Check: the year and the day; the Chinese edition, 348, has it with Mao''s license growing "since 1960" (自一九六〇年以後); the English, 363, tells it after the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]).'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:li-zhisui, name:mao-zedong]
@@ -51734,8 +51753,9 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 42–43 (put beside the decision to form the Branch; no day given). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: proposed agenda, Special Group meeting, Jan. 12, 1960 (cited by [[w.pfeiffer-official-history-of-the]], III, 42 n.12). Names: Dulles, Castro, Guevara, Raúl Castro. Check: the day; Pfeiffer says only that the questions were raised early, as the Branch was created (Jan. 18). Check: how much of this is the Special Group''s meeting of Jan. 13 ([[cal.1960-01-13.cuba-bay-of-pigs]]), which Pfeiffer goes on to quote, and its agenda of Jan. 12.'
     tags: [name:dulles-allen-w, name:castro-fidel, name:guevara-ernesto, name:castro-raul]
   - id: cal.1960.cuba-bay-of-pigs-2
-    when: '1960'
+    when: 1960, after Mar.
     date: '1960'
+    at: before 1960-04
     thread: cuba-bay-of-pigs
     c: Lansdale's office in Defense arranges the use of Fort Sherman for training troops, by his account.
     n: '[[w.operation-zapata]], 194 (Lansdale''s testimony to the Taylor board''s Paramilitary Study Group, Eighth Meeting, May 2, 1961, at the Pentagon: the arrangement named after the first action, of "last March", and before "From then on", to the Willauer Group of December). Made public: [[w.operation-zapata]] (1981). Names: Lansdale. Check: the month, which Lansdale does not give; he names it with the first actions of March. Check: whether the training is the training at Fort Randolph in the Canal Zone that the CIA discussed in January and February ([[w.pfeiffer-official-history-of-the]], III, 45, 47), or the training in Panama Jones has begun in June ([[cal.1960-06.cuba-bay-of-pigs]]).'
@@ -51839,10 +51859,13 @@ entries:
     n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (no note). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). To check: [[w.yang-shenqing-de-huainian]], 115 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.170). Check: the months; the book sets it in the grain crisis of the third quarter (600–02), after the directives of Aug. 15 and Sept. 2, and gives no date.'
     tags: [polity:prc, vis:only:prc, a:place:heilongjiang]
   - id: cal.1960.china-famine-24
-    when: '1960'
+    when: 1960, after Sept. 2
     date: '1960'
+    at: after 1960-09-02
     thread: china-famine
     also: [china-zhou, china-agriculture]
+    follows:
+      - cal.1960.china-famine-23
     c: 'Yang Yichen 楊易辰, secretary of the Heilongjiang 黑龍江 provincial committee, tells Zhou Enlai 周恩來 that if the province''s own grain fails he cannot answer to its people. By Yang''s later account, Zhou hears him out, without breaking in or pressing the order: Heilongjiang has difficulties, other provinces worse, in many of them not a few dead, and the state must bring out grain to help them; every Party cadre, leaders above all, must keep the whole in view.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (the request, no note; Yang''s account, as the book quotes it). Made public: 1990 (Yang''s article, as 602 n.170 cites it). To check: [[w.yang-shenqing-de-huainian]], 115 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.170). See [[cal.1960.china-famine-23]]. Names: Yang Yichen, Zhou Enlai. Check: the months, as on [[cal.1960.china-famine-23]]; the place is not given.'
     gloss:
@@ -51851,11 +51874,14 @@ entries:
         - 'Yang Yichen (1990): the Premier showed a "high democratic style," and his words "deeply educated" Yang ([[w.lin-yunhui-wutuobang-yundong]], 602 and 602 n.170, citing [[w.womende-zhou-zongli]], 115).'
     tags: [name:yang-yichen, name:zhou-enlai, polity:prc, vis:only:prc, a:place:heilongjiang]
   - id: cal.1960.china-famine-25
-    when: '1960'
+    when: 1960, after Sept. 2
     date: '1960'
+    at: after 1960-09-02
     place: heilongjiang
     thread: china-famine
     also: [china-agriculture]
+    follows:
+      - cal.1960.china-famine-24
     c: Heilongjiang 黑龍江, by Yang Yichen's 楊易辰 later account, carries out the Center's transfer plan and delivers 3 billion jin of grain.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (Yang''s account, as the book quotes it). Made public: 1990 (Yang''s article, as 602 n.170 cites it). See [[cal.1960.china-famine-24]]. Names: Yang Yichen. Check: the months, as on [[cal.1960.china-famine-23]].'
     tags: [name:yang-yichen, polity:prc, vis:only:prc, a:place:heilongjiang]
@@ -51909,8 +51935,9 @@ entries:
     n: '[[w.qian-xiangli-lishi-de-bianju]], 212. Made public: [[w.qian-xiangli-lishi-de-bianju]], 212 (2008). Names: Mao Zedong. Check: the day; the book gives the second half of 1960 for the demand and gives no date for Mao''s minute.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong]
   - id: cal.1960.cuba-bay-of-pigs-22
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: cuba-bay-of-pigs
     c: 'By Esterline''s account: Drain, home from a post abroad with no assignment at Headquarters to go into, is put into the operation by Bissell. Droller and Hunt are selected, not by WH/4, and told they are to handle its political side.'
     n: '[[w.pfeiffer-official-history-of-the]], III, 126–27, and 127 n.114. Made public: [[w.pfeiffer-official-history-of-the]], III, 127 (released 1998, under the JFK Act). To check: Esterline–Pfeiffer oral history interview, Tape 1, pp. 3–4 (cited by [[w.pfeiffer-official-history-of-the]], III, 127 n.114). See [[cal.1960-03-17.cuba]]. Names: Drain, Bissell, Hunt, Esterline, Droller. Check: the day; Pfeiffer gives none and places it in the staffing of the project from its approval.'
@@ -51945,6 +51972,8 @@ entries:
     when: '1960'
     date: '1960'
     thread: cuba-bay-of-pigs
+    follows:
+      - cal.1960.cuba-bay-of-pigs-7
     c: Hunt asks Barnes about his recommendation and is told it is "in the hands of a special group," by Hunt's later account.
     n: '[[w.pfeiffer-official-history-of-the]], III, 283 n.*, and 283 n.8. Made public: [[w.hunt-give-us-this-day]], as Pfeiffer cites it. See [[cal.1960.cuba-bay-of-pigs-7]]. Names: Hunt, Barnes. Check: the day and the year; Hunt gives neither.'
     tags: [name:hunt-e-howard, name:barnes-c-tracy, ok:fields-place, a:polity:cu]
@@ -51964,17 +51993,21 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 283, and 283 n.9. Made public: [[w.pfeiffer-official-history-of-the]], III, 283 (released 1998, under the JFK Act). See [[cal.1960.cuba-bay-of-pigs-8]]. Check: the day and the year; Pfeiffer says only "subsequently."'
     tags: [a:place:havana]
   - id: cal.1960.cuba-bay-of-pigs-9
-    when: '1960'
+    when: 1960, after July
     date: '1960'
+    at: before 1960-08
     thread: cuba-bay-of-pigs
     c: Esterline, Chief of WH/4, refuses King a blank check when King will not say what it is for. King gets a FAN number from the Office of Finance, and the money pays the "Mafia-types," by Esterline's later account.
     n: '[[w.pfeiffer-official-history-of-the]], III, 279 n.*, and 279 n.5. Made public: [[w.pfeiffer-official-history-of-the]], III, 279 (released 1998, under the JFK Act). To check: Esterline–Pfeiffer oral-history interview, Nov. 10–11, 1975 (cited by [[w.pfeiffer-official-history-of-the]], III, 279 n.5; no card). Names: Esterline, King. Check: the day and the year; Esterline gives neither, and the account is his alone.'
     tags: [name:esterline-j-d, name:king-j-c, ok:fields-place, a:polity:cu]
   - id: cal.1960.china-industry-oil
-    when: '1960'
+    when: 1960, after Feb. 20
     date: '1960'
+    at: after 1960-02-20
     place: daqing
     thread: china-industry-oil
+    follows:
+      - cal.1960-02-20.china-leadership-8
     c: 'Daqing: in the year after the Center''s decision of 1960 to open the field, the oilfield''s area is proved and trial extraction made.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 484. Made public: [[w.qian-xiangli-lishi-de-bianju]], 484 (2008). See [[cal.1960-02-20.china-leadership-8]]. Check: the dates; Qian gives one year (一年) from the decision of 1960 and no date, so the work ends in 1960 or early 1961; a field record of the proving and the trial is to be found.'
     tags: [polity:prc, a:place:daqing]
@@ -52004,10 +52037,13 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 219–20, 220 n.19 (an interviewer''s account, from Phillips; the record of an interview of July 27, 1972). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). See [[cal.1960-05-17.cuba]]. Check: the day; the account gives none.'
     tags: [ok:fields-time, ok:fields-place, a:polity:nz, a:place:havana]
   - id: cal.1960.cuba-bay-of-pigs-13
-    when: '1960'
+    when: 1960, after Oct. 7
     date: '1960'
+    at: after 1960-10-07
     place: miami
     thread: cuba-bay-of-pigs
+    follows:
+      - cal.1960-10-07.cuba-bay-of-pigs
     c: WH/4's propaganda section supports the exile newspaper *Avance in Exile* and the magazine *Bohemia Libre*, both published in Miami by exile groups. Both are barred in Cuba; selected items are broadcast by Swan or WRUL. *Bohemia Libre* had been, at one time, the most widely circulated Spanish-language weekly in the world, by repute.
     n: '[[w.pfeiffer-official-history-of-the]], III, 222, 222 n.23a. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Check: the day; the note lists Esterline''s progress report of May 6, 1960 and WH/4 Prop Notes of Oct. 20 and 21, 1960.'
     tags: [ok:fields-time, a:place:miami, a:polity:cu]
@@ -52019,8 +52055,9 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 229, 229 n.32 (the proposal; the note lists WH/4 Prop Notes of Oct. 21 and Nov. 1, 2 and 1? 1960 and Dec. 1, 1960, King''s memorandum for the DCI of Feb. 29, 1960, a cable of Dec. 2, 1960, and the Senate Select Committee''s report, 94–465, 72). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Names: Castro. Check: the day; Pfeiffer gives none, and the note''s items are for this passage and the three that follow.'
     tags: [name:castro-fidel, ok:fields-time, ok:fields-place]
   - id: cal.1960.cuba-bay-of-pigs-15
-    when: '1960'
+    when: 1960, by Mar. 2
     date: '1960'
+    at: before 1960-03-03
     thread: cuba-bay-of-pigs
     c: WH/4/PP considers that the Castro "image" would suffer if a disorienting drug could be placed in his food.
     n: '[[w.pfeiffer-official-history-of-the]], III, 229, 229 n.32; see also III, 245–47 (the drug in the briefing of Nixon, Mar. 2, 1960). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). See [[cal.1960-03-02.cuba-bay-of-pigs]]. Names: Castro. Check: the day; Pfeiffer gives none.'
@@ -52035,9 +52072,12 @@ entries:
     n: '[[w.pfeiffer-official-history-of-the]], III, 229–30, 230 n.32. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Check: the day; Pfeiffer gives none.'
     tags: [ok:fields-time, ok:fields-place, a:polity:us, a:polity:cu, a:polity:uk]
   - id: cal.1960.cuba-bay-of-pigs-17
-    when: '1960'
+    when: 1960, after Aug. 29
     date: '1960'
+    at: after 1960-08-29
     thread: cuba-bay-of-pigs
+    follows:
+      - cal.1960-08-29.cuba-bay-of-pigs
     c: For a propaganda campaign to terrorize Castro's militia, apparently at the request of Col. Jack Hawkins, Chief of WH/4/PM, WH/4/PP considers preparing a purported secret order to the militia to form an "elite suicide squad" that would fight on after the other troops are beaten.
     n: '[[w.pfeiffer-official-history-of-the]], III, 230, 230 n.32. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Names: Hawkins. Check: the day; Pfeiffer gives none.'
     tags: [name:hawkins-jack, ok:fields-time, ok:fields-place, a:polity:cu]
@@ -52294,13 +52334,14 @@ entries:
     n: '[FRUS 1961–63, XVII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v17/d6) (Reid, Jan. 31, 1961: Ben-Gurion "now disappointed he did not mention Israel''s African program when they met last year"). Made public: FRUS 1961–63, XVII (1994). Names: Ben-Gurion, Kennedy. Check: the day and the place.'
     tags: [name:ben-gurion-david, name:kennedy-john-f, ok:fields-place, a:polity:il]
   - id: cal.1960.middle-east-5
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: middle-east
-    c: New evidence indicates that Lavon's alleged authorization of the sabotage operation that forced his resignation as Defense Minister in 1955 was a forgery; Lavon asks for an investigation.{1} Early in 1960 one of the officers who had testified against him admits forging documents, and another soon gives him more evidence of a plot; Lavon takes it to Ben-Gurion, who passes the documents to a commission of inquiry. The affair still divides the Council of Ministers at the start of 1961.{2}
+    c: New evidence indicates that Lavon's alleged authorization of the sabotage operation that forced his resignation as Defense Minister in 1955 was a forgery; Lavon asks for an investigation.{1} Early in 1960 one of the officers who had testified against him admits forging documents, and another soon gives him more evidence of a plot; Lavon takes it to Ben-Gurion, who passes the documents to a commission of inquiry.{2}
     n: '[FRUS 1961–63, XVII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v17/d6), n.4. [[w.ddf-1961]], I, no. 29, 76 n.1. Made public: FRUS 1961–63, XVII (1994). Names: Lavon, Ben-Gurion. Check: the days.'
     src:
-      c: 3ccd27b3
+      c: 920361cc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v17/d6: 1'
         - 'w.ddf-1961 I, no. 29, 76 n.1: 2'
@@ -52320,7 +52361,7 @@ entries:
     n: 'Tuomioja to Hammarskjöld, "Report on Economic Conditions in Laos," Dec. 11, 1959, para. 144, at 42 ([file p. 45](https://weburn.kb.se/handskrifter/554/004351554,7000037.pdf#page=45); Hammarskjöld papers, Royal Library, Stockholm). Check: what was done by 1961. Names: Tuomioja, Hammarskjöld.'
     tags: [name:tuomioja-sakari-severi, name:hammarskjold-dag, ok:fields-place, a:polity:la, a:place:vientiane]
   - id: cal.1960-01.south-asia-3
-    when: Jan., last week
+    when: Jan., last week, after the 24th
     date: 1960-01
     at: after 1960-01-24
     place: new-delhi
@@ -52404,8 +52445,9 @@ entries:
     n: '"Su wuge gongheguo zongli jiang fangmei" 苏五个共和国总理将访美 ("Premiers of Five Soviet Republics to Visit the U.S."), [[w.cankao-xiaoxi]], [Jan. 20, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/). See [[cal.1960-01-18.soviet-union]]. Names: Menshikov. Check: that the visit took place as announced, and its days.'
     tags: [name:menshikov-mikhail, a:polity:us]
   - id: cal.1960.trade
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: trade
     also: [economy]
     c: 'Visit USA Year, proclaimed by Eisenhower, to begin within a month of Dec. 4, 1959: the States, resorts, carriers and hotels to draw foreign tourists, State Department posts abroad to speed visas, immigration and customs to ease entry. Six million visitors are expected in 1960, to spend over $1 billion. *Christian Science Monitor*, Dec. 4, 1959.'
@@ -52420,9 +52462,12 @@ entries:
     n: '[FRUS 1961–63, XIII, doc. 279](https://history.state.gov/historicaldocuments/frus1961-63v13/d279) (Horsey, Feb. 1, 1961: "six months of political maneuvering following fall of Segni government early in 1960"; "almost all other possible combinations were tried, and failed"). Made public: FRUS 1961–63, XIII (1994). See [[cal.1960-07-26.europe-and-the-alliance]]. Names: Segni. Check: the day of the fall.'
     tags: [name:segni-antonio]
   - id: cal.1960.europe-and-the-alliance-2
-    when: '1960'
+    when: 1960, after Aug. 16
     date: '1960'
+    at: after 1960-08-16
     thread: europe-and-the-alliance
+    follows:
+      - cal.1960-08-29.europe-and-the-alliance
     c: Extensive press publicity on the Bowie Report; with the U.S. proposals of December 1959 for long-range planning, it partly touches off a growing spirit of questioning of NATO's concepts, by Norstad's account.
     n: '[FRUS 1961–63, XIII, doc. 92](https://history.state.gov/historicaldocuments/frus1961-63v13/d92) (Norstad, Feb. 1, 1961: "partly touched off by the U.S. proposals in December 1959 for long-range planning and by the extensive press publicity on the Bowie Report"). Made public: FRUS 1961–63, XIII (1994). See [[cal.1960-08-16.europe-and-the-alliance-2]]; [[cal.1961-02-01.europe-and-the-alliance]]. Names: Norstad, Bowie. Check: the months of the publicity; the papers.'
     tags: [name:norstad-lauris, name:bowie-robert-r]
@@ -52444,8 +52489,9 @@ entries:
     n: '[FRUS 1961–63, XXII, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v22/d3) (Yeh to Rusk, Feb. 3, 1961: "last fall"). Made public: FRUS 1961–63, XXII (1996). See [[cal.1961-02-03.china-4]]. Names: Yeh, Rusk. Check: the season''s days; the dates; Rusk''s reply that the air-drops of supply continued. Corrected from the page: FRUS 1961–63, XXII, doc. 3.'
     tags: [name:yeh-george-k-c, name:rusk-dean, a:polity:roc, a:polity:bu, a:polity:la]
   - id: cal.1960.comecon-3
-    when: '1960'
+    when: 1960, before July 16
     date: '1960'
+    at: before 1960-07-16
     thread: poland
     also: [foreign-aid, comecon]
     c: The United States extends to ten years the grace period for repayment under the PL 480 agreement with Poland, the Poles having accepted five years in earlier agreements, to ease Poland's balance of payments in view of the nationalization claims agreement then pending; the extension commits nothing for future agreements.
@@ -52607,8 +52653,9 @@ entries:
     n: '[[w.macmillan-pointing-the-way-1959]], 316 (Macmillan''s account). The order: after [[cal.1960.european-community-5]], the experts'' view of the counter-figures. Names: Macmillan. Check: the day and the experts; none is named.'
     tags: [name:macmillan-harold, a:polity:fr]
   - id: cal.1960.africa-4
-    when: '1960'
+    when: 1960, before Nov.
     date: '1960'
+    at: before 1960-11
     thread: africa
     also: [cyprus, britain]
     c: Macmillan, to deal with the special case of Cyprus, in view of her relationship with Greece and Turkey, agrees to canvass the Commonwealth Prime Ministers as to their attitude to her application.
@@ -52697,8 +52744,9 @@ entries:
     n: '[[w.dommen-conflict-in-laos-1964]], 139. Names: Phoui Sananikone.'
     tags: [name:phoui-sananikone, a:polity:th]
   - id: cal.1960.laos-11
-    when: '1960'
+    when: 1960, summer
     date: '1960'
+    at: before 1960-06-21
     place: montgomery
     thread: laos
     c: Horace Smith, whose term at Vientiane ends in June, becomes adviser at the Air War College, Maxwell Air Force Base, Montgomery, Alabama; he never again serves overseas as a Foreign Service officer.
@@ -52731,8 +52779,9 @@ entries:
     n: '[[w.dommen-conflict-in-laos-1964]], 129–31 (the raids "decreased in frequency at the beginning of 1960"). See [[cal.1960.laos-9]]. Check: the day the decline in raids begins; Dommen gives only the beginning of 1960.'
     tags: [ok:fields-place, i:polity:la]
   - id: cal.1960.laos-13
-    when: '1960'
+    when: 1960, before Apr. 24
     date: '1960'
+    at: before 1960-04-24
     thread: laos
     c: The government announces that it has let Prince Souphanouvong, held in his prison barracks, instruct the NLHS candidates from there to contest the election according to the rules.{1} The detained NLHS deputies, still awaiting trial in their barracks, cannot run.{2}
     n: '[[w.dommen-conflict-in-laos-1964]], 129 (the announcement, "do the best they could"; the NLHS deputies still awaiting trial in their barracks and so unable to run). See [[cal.1960-03-15.laos]] (the NLHX asks for access to Souphanouvong for instructions before filing). Check: the day of the announcement; Dommen gives only the preparations for the election. Names: Souphanouvong.'
@@ -52741,14 +52790,6 @@ entries:
       rows:
         - 'w.dommen-conflict-in-laos-1964 129: all'
     tags: [name:souphanouvong, i:polity:la]
-  - id: cal.1960.laos-15
-    when: '1960'
-    date: '1960'
-    place: washington
-    thread: laos
-    c: The Pentagon and the CIA, in Washington, set in motion the building up of General Phoumi, in the presidential campaign then in full swing.
-    n: '[[w.dommen-conflict-in-laos-1964]], 158 (the Pentagon and the CIA "immediately began building up General Phoumi", in the presidential campaign then in full swing). Names: Phoumi Nosavan. Check: the month; Dommen dates the build-up only to the campaign.'
-    tags: [name:phoumi-nosavan, i:polity:la, a:place:washington]
   - id: cal.1960.laos-18
     when: '1960'
     date: '1960'
@@ -52822,8 +52863,9 @@ entries:
         - 'Jackson (1973): no body of such high-powered people could be without friction; insulated from politics, CIA was open to bureaucratic rigidity, which tension between its parts might, Dulles thought, counter ([[w.jackson-allen-welsh-dulles-vol-1]], 87–88).'
     tags: [name:dulles-allen-w, name:cabell-charles-p, name:bissell-richard-m-jr, name:amory-robert-jr, name:scoville-herbert-jr, name:white-lawrence-k, name:kent-sherman, name:houston-lawrence, name:kirkpatrick-lyman-b-jr, name:earman-j-s]
   - id: cal.1960.elections-1960-kennedy
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     also: [defense]
     c: Nitze writes the defense parts of Kennedy's campaign speeches, by his account to Jackson.
@@ -52878,12 +52920,15 @@ entries:
     n: '[[w.dallek-lone-star-rising]], 564–65. To check: oral history of Leslie Carpenter (cited by [[w.dallek-lone-star-rising]], 565 n.54). Names: Carpenter, Kennedy, Johnson. Check: the day; Dallek gives it as shortly after the meeting early in January.'
     tags: [name:leslie-carpenter, name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place, a:place:new-york-city, a:place:washington, a:place:texas, a:place:los-angeles]
   - id: cal.1960.civil-rights-bill-2
-    when: '1960'
+    when: 1960, after May 6
     date: '1960'
+    at: after 1960-05-06
     thread: civil-rights-bill
     also: [voting-rights, congress]
-    c: With the civil-rights law passed, Southerners and "ardent advocates of civil rights" call it a victory for the South; Johnson, Dirksen and the Eisenhower administration call it "a step forward"; some liberals take satisfaction that its main voting-rights provisions have been kept and that it is the first rights law passed over a filibuster. To Russell, a law mainly on voting rights, with an ineffective provision for court registration of Black voters, is an acceptable "compromise." The six-month session enacts only this civil-rights law.
-    n: '[[w.dallek-lone-star-rising]], 564; [[w.dallek-lone-star-rising]], 562 (the session). Names: Russell, Johnson, Dirksen, Eisenhower. Check: the days.'
+    follows:
+      - cal.1960-05-06.voting-rights-3
+    c: With the civil-rights law passed, Southerners and "ardent advocates of civil rights" call it a victory for the South; Johnson, Dirksen and the Eisenhower administration call it "a step forward"; some liberals take satisfaction that its main voting-rights provisions have been kept and that it is the first rights law passed over a filibuster. To Russell, a law mainly on voting rights, with an ineffective provision for court registration of Black voters, is an acceptable "compromise."
+    n: '[[w.dallek-lone-star-rising]], 564. Names: Russell, Johnson, Dirksen, Eisenhower. Check: the days.'
     tags: [name:russell-richard-b, name:johnson-lyndon-b, name:dirksen-everett, name:eisenhower-dwight-d]
   - id: cal.1960.space
     when: '1960'
@@ -52925,8 +52970,9 @@ entries:
     n: '[FRUS 1961–63, XXIII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v23/d153) (enclosure, paragraph 4). Made public: FRUS 1961–63, XXIII (1994). Names: Herter, Jones, Subandrio. Check: the days and places.'
     tags: [name:herter-christian-a, name:jones-howard-p, name:subandrio]
   - id: cal.1960.elections-1960-kennedy-2
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     c: John Bartlow Martin writes speeches for Kennedy in the election campaign.
     n: '[FRUS 1961–63, XII, doc. 323](https://history.state.gov/historicaldocuments/frus1961-63v12/d323) (n.2). Made public: FRUS 1961–63, XII (1996). Names: Martin, Kennedy.'
@@ -52955,8 +53001,9 @@ entries:
     n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 68](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d68) (13th Month Bonus Payment; Embassy despatches 330, June 13, and 685, June 24, 1960). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Echandi.'
     tags: [name:echandi-jimenez-mario, a:place:san-jose-cr, a:place:boston]
   - id: cal.1960.latin-america-5
-    when: '1960'
+    when: 1960, before May 14
     date: '1960'
+    at: before 1960-05-14
     place: washington
     thread: latin-america-bolivia
     c: Assistant Secretary Rubottom tells the House Foreign Affairs Committee that the U.S. told the Bolivian Government it could not put its money into the development program and the U.S. would not put in its own.
@@ -53214,7 +53261,7 @@ entries:
   - id: cal.1960-01.elections-1960-nixon-2
     when: Jan., early
     date: 1960-01
-    at: before 1960-01-10
+    at: before 1960-01-01
     place: washington
     thread: elections-1960-nixon
     c: Nixon tells the staff to avoid committing him to any "cocktail/reception dinner type of thing any more than absolutely necessary." While Congress sits, his schedule keeps him in the capital, most appointments in the Senate Office Building; when Eisenhower returns to the White House from Georgia in early January, Nixon barely has time to shake his hand and welcome him home.
@@ -53475,7 +53522,7 @@ entries:
     date: '1960'
     thread: crime-and-hijacking
     c: By the FBI's figures the violent crime rate is 160.9 per 100,000 this year, 288,460 violent crimes in all; by 1969 they are 328.7 and 661,870.
-    n: '[[w.farrell-richard-nixon]], 637 n.. To check: FBI, *Uniform Crime Reports* (cited by [[w.farrell-richard-nixon]], 637).'
+    n: '[[w.farrell-richard-nixon]], 636 n.. To check: FBI, *Uniform Crime Reports* (cited by [[w.farrell-richard-nixon]], 636).'
   - id: cal.1960.king
     when: '1960'
     date: '1960'
@@ -53539,7 +53586,7 @@ entries:
   - id: cal.1960-01.elections-1960-nixon-6
     when: Jan., mid
     date: 1960-01
-    at: after 1960-01-09
+    at: before 1960-01-11
     thread: elections-1960-nixon
     c: Nixon describes Eisenhower as a strong leader who exercises "cool judgment."
     n: '[[w.gellman-campaign-of-the-century]], 98. Names: Nixon, Eisenhower.'
@@ -53667,8 +53714,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 139 n.35: all'
     tags: [name:stevenson-adlai-e, name:nixon-richard-m]
   - id: cal.1960.press-and-broadcasting
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: press
     also: [elections-1960-kennedy, john-kennedy-health]
     follows:
@@ -53684,14 +53732,6 @@ entries:
         - 'via w.gellman-campaign-of-the-century 140 n.38: 3'
         - 'via w.gellman-campaign-of-the-century 140 n.39: 3'
     tags: [name:kennedy-jacqueline, name:kennedy-john-f, name:campbell-judith]
-  - id: cal.1960.press-and-broadcasting-2
-    when: '1960'
-    date: '1960'
-    place: birmingham
-    thread: press
-    c: Harrison Salisbury writes on Alabama for the *New York Times* while Connor's men tape his calls; those he calls go before a grand jury, and officials sue him and the *Times*.
-    n: '[[w.carter-politics-of-rage-1995]], 229. To check: Harrison Salisbury to Carter, July 20, 1991; Salisbury, *A Time of Change*, 50 (cited by [[w.carter-politics-of-rage-1995]], 229 n.12). Made public: Carter, *The Politics of Rage* (1995). Names: Salisbury, Connor.'
-    tags: [name:salisbury-harrison-e, name:connor-eugene, a:place:alabama]
   - id: cal.1960.health-3
     when: '1960'
     date: '1960'
@@ -53708,12 +53748,13 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 296. To check: Arnold Forster and Benjamin Epstein, *Danger on the Right*, 40–41 (cited by [[w.carter-politics-of-rage-1995]], 296 n.5). Names: Welch, Eisenhower. Check: the year: the book says 1960.'
     tags: [name:welch-robert, name:eisenhower-dwight-d]
   - id: cal.1960.conservative-movement-3
-    when: '1960'
+    when: 1960, after Apr. 7
     date: '1960'
+    at: after 1960-04-07
     thread: conservative-movement
     also: [goldwater]
     c: Goldwater tours the country with *The Conscience of a Conservative*, signalling followers that it is better to lose in a holy cause than to compromise. Justin Dart, a California businessman, tells a writer that next to nothing has been done to start a conservative organization with enough strength and professional backing to do anything but "guarantee another disaster."
-    n: '[[w.farrell-richard-nixon]], 277. Check: the day. Names: Goldwater, Dart.'
+    n: '[[w.farrell-richard-nixon]], 277. Check: the day. Names: Goldwater, Dart. The tour follows the book''s first shipping ([[cal.1960-04-07.conservative-movement]]); Check: whether Dart''s words, from an interview, are of a later day.'
     src:
       c: d5e50c8e
       rows:
@@ -53735,8 +53776,9 @@ entries:
         - 'via x.1959-12-31.robinson-to-nixon-dec-31: B'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:rockefeller-nelson]
   - id: cal.1960.elections-1960-nixon-40
-    when: '1960'
+    when: 1960, before the election
     date: '1960'
+    at: before 1960-11-08
     thread: elections-1960-nixon
     also: [economy]
     c: 'Nixon and Leonard Hall ask Eisenhower to have the Pentagon order military aircraft and help California''s slumping aerospace industry; Eisenhower declines. Nixon to Hall afterward: "That goddamned old fool. . . . If I had been sitting in that chair and wanted to keep my successor there I''d spend the whole goddamned treasury."'
@@ -53748,7 +53790,7 @@ entries:
         - 'via x.undated.unpublished-biography-leonard-hall: all'
     tags: [name:nixon-richard-m, name:hall-leonard-w, name:eisenhower-dwight-d, a:place:california]
   - id: cal.1960.elections-1960-religion-11
-    when: '1960'
+    when: 1960, the fall campaign
     date: '1960'
     thread: elections-1960-religion
     c: 'Al Smith Jr., a Nixon supporter: "I don''t believe there is such a thing as a ''Catholic vote,'' but I think there is a concerted campaign going on right now to create one." Nixon declines to drive up the Protestant turnout by stirring fear of Kennedy''s faith; Nixon to the journalist Earl Mazo: "I know what those cocksuckers are doing to me. But how do you answer that stuff?"'
@@ -54025,17 +54067,6 @@ entries:
         - 'w.gellman-campaign-of-the-century 144: ?'
         - 'via w.gellman-campaign-of-the-century 144 n.7: 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:lodge-henry-cabot]
-  - id: cal.1960.democratic-party-2
-    when: '1960'
-    date: '1960'
-    thread: democratic-party
-    c: 'Mrs. Margaret Price becomes vice chairman of the Democratic National Committee; Boggs House Democratic whip.{1} By *CQ Weekly*''s 1963 profile: Boggs is married, with a son and two daughters; on Ways and Means and the Joint Economic Committee.{2} By *CQ Weekly*''s 1963 profile: Mrs. Price is married to Assistant Commerce Secretary Hickman Price Jr., with two sons; Michigan''s Democratic national committeewoman since 1956.{3}'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–43. Names: Price, Boggs. Check: the calendar has Boggs whip from 1962.'
-    src:
-      c: 1e230a46
-      rows:
-        - 'w.cq-weekly-report Nov. 15, 1963, 1940–43: 1, 2, 3'
-    tags: [ok:name-untagged, name:margaret-price, name:boggs-hale, ok:fields-place, a:place:michigan]
   - id: cal.1960.democratic-party-3
     when: 1960, by July
     date: '1960'
@@ -54142,8 +54173,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 147 n.18: all'
     tags: [name:nixon-richard-m, name:hall-leonard-w]
   - id: cal.1960.elections-1960-nixon-25
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     c: Through the campaign Nixon does not attack Joseph Kennedy for anti-Semitism or for his break with Franklin Roosevelt.{1} Nixon turns down an offer from Jimmy Hoffa, the Teamsters' president, to attack Kennedy in return for favorable treatment by the Justice Department;{4} the Nixon high command knows of Kennedy's womanizing and does not exploit it.{5} Nor does he attack Kennedy's wealth, his father's fascist sympathies, his Senate attendance or private conduct.{3}
     cut_from:
@@ -54184,10 +54216,13 @@ entries:
     c: For fiscal 1961 the AEC asks the Budget Bureau $31.3 million for Rover, the bureau cuts it to $28.5 million, and under Joint Committee prodding the request rises to $39.5 million, which Congress appropriates.
     n: '[[w.cq-weekly-report]], July 21, 1961, 1274. Check: the dates of each step.'
   - id: cal.1960.economy-3
-    when: '1960'
+    when: 1960, after June 30
     date: '1960'
+    at: after 1960-06-30
     place: washington
     thread: economy
+    follows:
+      - cal.1960-06-30.congress-6
     c: The Senate does not pass H.R. 10, the self-employed retirement bill; an identical bill, passed by the House in 1959, had been reported to it.
     n: '[[w.cq-weekly-report]], July 28, 1961, 1313. See [[cal.1960-06-30.congress-6]]. Check: the day; CQ gives no bill number here.'
   - id: cal.1960.economy-5
@@ -54228,8 +54263,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 62 n.6a: all'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:harris-louis, a:place:florida, a:place:michigan, a:place:indiana]
   - id: cal.1960.press-and-broadcasting-3
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: press
     also: [elections-1960-kennedy, broadcasting]
     c: Benjamin Bradlee of *Newsweek*, a neighbor, wants "his friend and neighbor to be president"; Kennedy, by Bradlee, is easy with reporters, "liked the press and spoke the same language."{1} Russell Baker of the *New York Times* finds that "a depressing number of really fine reporters" on Kennedy's campaign have lost their skepticism; Philip Potter of the *Baltimore Sun* calls the Senator "Jack" and "an absolute prince."{2} Reporters, by Bradlee's account, usually keep from print Kennedy's profanity and his unflattering words on Johnson, Symington and others.{3} White finds the newsmen "devoted admirers" of Kennedy, "marching like soldiers of the Lord to the New Frontier."{4}
@@ -54348,8 +54384,9 @@ entries:
     tags: [name:salinger-pierre, name:nixon-richard-m, name:kennedy-john-f, i:place:washington, name:luce-henry-r, name:earl-mazo, name:ralph-de-toledano, i:place:oakland, i:place:los-angeles]
     aliases: [cal.1960.press-and-broadcasting-8, cal.1960.press-and-broadcasting-9]
   - id: cal.1960.press-and-broadcasting-12
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: press
     also: [elections-1960-nixon, broadcasting]
     c: Philip Potter of the Baltimore *Sun* calls Nixon "the scientific pitchman of politics, who coldly tries to figure what will sell, packages his products neatly, and then goes out to peddle them"; so committed to Kennedy that Russell Baker thinks him "brainwashed."{1} The Washington press corps of about one hundred columnists and specialists is mostly liberal and antagonistic to Nixon, who answers in kind, seeming aloof, suspicious and brusque.{2} Benjamin Bradlee describes Nixon to Kennedy as "different, joyless, strangely dull, almost hostile"; Pierre Salinger writes that the press treats Kennedy well and sees Nixon as "aloof and inaccessible."{3}
@@ -54372,8 +54409,9 @@ entries:
     tags: [name:philip-potter, name:nixon-richard-m, name:kennedy-john-f, name:russell-baker, a:place:baltimore, a:place:washington, name:bradlee-benjamin-c, name:salinger-pierre]
     aliases: [cal.1960.press-and-broadcasting-6, cal.1960.press-and-broadcasting-10, cal.1960.press-and-broadcasting-5, cal.1960.press-and-broadcasting-11]
   - id: cal.1960.elections-1960-nixon-29
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     also: [elections-1960-kennedy]
     c: 'Nixon sees the Democrats'' strategy: unable to attack the popular Eisenhower, to part Nixon from him, lay the administration''s failures to Nixon and deny him its successes.{1} He privately agrees with Kennedy''s theme of getting America moving again but cannot say so.{2}'
@@ -54501,8 +54539,9 @@ entries:
     tags: [name:sorensen-theodore-c, name:odonnell-kenneth-p, name:salinger-pierre, name:hatcher-andrew-t, name:hodges-luther-h, name:clifford-clark, name:symington-william-s, name:kennedy-john-f, name:johnson-lyndon-b, state:ca, state:nc, a:place:california]
     aliases: [cal.1960.elections-1960-kennedy-21]
   - id: cal.1960.elections-1960-kennedy-30
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     c: Kennedy, annoyed less by Sevareid's description than at being lumped with Nixon "like two peas in a pod," says of Nixon with contempt, "He has no taste." To John Kenneth Galbraith, Kennedy claims to feel sorry for Nixon, who "does not know who he is, and at each stop he has to decide which Nixon he is at the moment, which must be very exhausting."{1} Lou Guylay later says Nixon grows preoccupied with changing his image, and a "prissiness" comes into his face.{2}
     n: '[[w.wicker-one-of-us]], 257; [[w.farrell-richard-nixon]], 283. To check: [[w.schlesinger-thousand-days-1965]], 64–65 (cited by [[w.wicker-one-of-us]], 257 n.38); [[w.brodie-richard-nixon]], 546 (cited by [[w.wicker-one-of-us]], 257 n.39). Names: Kennedy, Sevareid, Nixon, Galbraith, Guylay. Check: the days.'
@@ -54539,8 +54578,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 62 n.8g: all'
     tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:galbraith-john-kenneth, name:cox-archibald, name:rostow-walt-w]
   - id: cal.1960.elections-1960-kennedy-29
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     also: [elections-1960-nixon]
     c: 'Kennedy to a friend: "Nixon must always be thinking about who he is. That is a strain. I can be myself."'
@@ -54605,8 +54645,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 72 n.58a: 6'
     tags: [name:kennedy-john-f, name:james-macgregor-burns, name:sorensen-theodore-c]
   - id: cal.1960.elections-1960-king-2
-    when: '1960'
+    when: 1960, before the election
     date: '1960'
+    at: before 1960-11-08
     thread: elections-1960-black-voters
     also: [voting-rights]
     c: About 60 percent of the Negroes eligible to vote are southerners, 1,463,000 of them registered; the NAACP and others try to register more, thwarted much by massive resistance and the Klan;{3} Mississippi has registered 22,000 (5.2 percent), Alabama 66,000, Tennessee 58.9 percent of the eligible.{4} Some ten million Negroes are eligible, about half registered, almost three-quarters in cities, mostly segregated; from 1950 to 1960 the twelve largest cities lost 3.6 million whites and gained 4.5 million Negroes.{2}
@@ -54635,8 +54676,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 266 n.75j: 2'
     tags: [a:place:mississippi, a:place:alabama, a:place:tennessee]
   - id: cal.1960.elections-1960-religion-9
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-religion
     also: [jewish-diaspora]
     c: Some Jewish groups at first disapprove of Kennedy over Joseph Kennedy's anti-Semitism; the father stays secluded and the son keeps apart from Catholic dogma, and it ceases to be a major issue. Many Jews hold the Republicans, Eisenhower and Nixon among them, anti-Semitic.
@@ -54728,8 +54770,9 @@ entries:
         - 'John Allswang: Daley was "provincial, insensitive, and unsympathetic" to urban Negroes ([[w.gellman-campaign-of-the-century]], 279).'
     tags: [a:place:chicago, name:daley-richard-j]
   - id: cal.1960.elections-1960-kennedy-23
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     c: Thomas Oliphant, a teenager, campaigns for Kennedy.
     n: '[[w.gellman-campaign-of-the-century]], 292. Names: Oliphant.'
@@ -54767,8 +54810,9 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 212: ?'
     tags: [name:paul-corbin, name:kennedy-robert-f, name:walton-william, name:richard-wade, a:place:new-york-city, a:place:rochester, a:polity:ec]
   - id: cal.1960.elections-1960-kennedy-25
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     also: [elections-1960-nixon]
     c: Kennedy, with a large staff and plenty of literature, is the first presidential candidate to travel the country in his own airplane; Robert Kennedy, managing the money, pays local politicians for their allegiance. Nixon has nothing like the funds.
@@ -54779,8 +54823,9 @@ entries:
         - 'w.gellman-campaign-of-the-century 315–16: all'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:nixon-richard-m]
   - id: cal.1960.elections-1960-nixon-26
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-black-voters
     also: [elections-1960-nixon, king]
     c: 'By Nixon''s recollection twenty-three years later, Negro preachers "greatly influenced" their parishioners'' vote and both parties courted them; Hall, who had long paid preachers for his candidates and had "a pretty good fund," told him: "My God, I''ve never seen anything like it"; the Kennedys "raised me every time. We didn''t get one of ''em."{1} Paying certain Black churches to sway their congregations'' votes is common practice for both parties.{2}'
@@ -54881,8 +54926,9 @@ entries:
         - 'via x.1960.california-master-plan-1960-1975: A, B'
     tags: [state:ca, a:place:california, a:place:berkeley, a:place:los-angeles]
   - id: cal.1960.california-5
-    when: '1960'
+    when: 1960, late
     date: '1960'
+    at: before 1960-09
     place: california
     thread: california
     c: California. Brown gives up the diary he began in the second week of his governorship; he keeps it only two years.{1} It is apparently the only time in his long life that he keeps one with any regularity.{2}
@@ -54919,14 +54965,6 @@ entries:
     c: 'An emissary of the Kennedys reaches Thomas Lynch, San Francisco''s district attorney and Brown''s confidant; at a friend''s cabin near Lake Tahoe Joseph Kennedy tells Lynch his son means to contest and win California and that Brown should consider leaving his own primary. Lynch: a bloody fight, Brown popular, Californians resent Eastern bosses; Brown may secretly lean to Kennedy and bring the delegation.'
     n: '[[w.rarick-california-rising]], 189–90 and n. 34. To check: Thomas Lynch oral history, 169–74 (cited by [[w.rarick-california-rising]], 190 n.34). Names: Lynch, Joseph Kennedy, John Kennedy, Brown. Check: the month.'
     tags: [state:ca, name:thomas-c-lynch, name:kennedy-joseph-p, name:kennedy-john-f, name:brown-edmund-g, a:place:san-francisco, a:place:lake-tahoe, a:place:california]
-  - id: cal.1960.school-aid-3
-    when: '1960'
-    date: '1960'
-    place: washington
-    thread: school-aid
-    c: Pucinski offers on the House floor an amendment for private school loans like Morse's in the Senate; it is ruled not germane.
-    n: '[[w.cq-weekly-report]], Mar. 10, 1961, 394. Names: Pucinski, Morse. Check: the day.'
-    tags: [name:pucinski-roman-c, name:morse-wayne]
   - id: cal.1960.elections-1960-16-2
     when: 1960, the campaign
     date: '1960'
@@ -55269,8 +55307,9 @@ entries:
     n: '[[w.cq-weekly-report]], Dec. 30, 1960, 2004–05. Names: Nixon, Lodge, Eisenhower, Morton, Goldwater, Scott, Javits, Keating, Hruska, Fong, Hall, Rockefeller, Judd, Halleck, Reece, Flemming, Benson, Mitchell, Mueller.'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, name:eisenhower-dwight-d, name:morton-thruston-b, name:goldwater-barry-m, name:scott-hugh-d-jr, name:javits-jacob-k, name:keating-kenneth-b, name:hruska-roman-l, name:fong-hiram-l, name:hall-leonard-w, name:rockefeller-nelson, name:judd-walter-h, name:halleck-charles-a, name:reece-brazilla-c, name:flemming-arthur-s, name:benson-ezra-taft, name:mitchell-james-p, name:mueller-frederick-h, state:oh, a:place:ohio]
   - id: cal.1960.republican-party-3
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-ohio
     also: [republican-party, state-legislatures]
     c: The Ohio Republicans' legislative division, four full-time staff, serves GOP legislators in 1959 and early 1960, then gives every challenger a report on the Democratic incumbent's every vote, "and we furnished the candidates with ways to use those votes", Bliss says after; DiSalle's tax program is a main issue against Democratic legislative candidates.
@@ -55303,8 +55342,9 @@ entries:
     n: '[[w.cq-weekly-report]], Aug. 25, 1961, 1486.'
     tags: [ok:fields-place, state:dc, a:place:washington, a:place:honolulu, a:place:new-orleans, a:place:baltimore, a:place:detroit, a:place:st-louis, a:place:philadelphia, a:place:boston, table:nonwhite-cities-1960]
   - id: cal.1960.elections-1960-nixon-44
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     also: [elections-1960-kennedy]
     c: Nixon sees Kennedy, whom he has liked, as whimsical, pleasant, bright and lazy, with simplistic views, no contribution to the Senate and an unrestrained sexual appetite, basically a charlatan; the Kennedys as a sleazy family of a corrupt, quasi-fascist patriarch, Robert a mad McCarthyite, Edward a friendly lush; he holds Jacqueline in high regard. He believes that the more directly they compete the more the public will see his solidity and Kennedy's superficiality. He knows that many journalists are Kennedy's friends and will favour Kennedy.
@@ -55324,8 +55364,9 @@ entries:
         - 'via x.1960.alsop-nixon-and-rockefeller: A'
     tags: [name:alsop-stewart, name:nixon-richard-m, name:rockefeller-nelson, ok:fields-place, a:place:whittier]
   - id: cal.1960.elections-1960-nixon-62
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     also: [republican-party, elections-1960-ohio]
     c: Ray Bliss, the Ohio Republican chairman, persuades Woody Hayes, Ohio State's football coach, to record a radio commercial for Nixon; Robert Finch regards its effect in Ohio as a master stroke of the campaign.
@@ -55337,8 +55378,9 @@ entries:
         - 'via x.1987-03-27.finch-interview-wicker: A, B'
     tags: [name:bliss-ray-c, name:woody-hayes, name:finch-robert-h, name:nixon-richard-m, a:place:ohio]
   - id: cal.1960.elections-1960-nixon-45
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-nixon
     c: Haldeman, ostensibly only the tour director, knows how to fend off unwanted advice and to stand guard at the door, so shielding Nixon from political give-and-take.
     n: '[[w.wicker-one-of-us]], 245. Names: Haldeman, Nixon.'
@@ -55640,8 +55682,9 @@ entries:
     n: '[[w.cq-weekly-report]], Feb. 17, 1961, 272–73. CQ cites the 1960 Almanac, 676–83, and gives no days. Names: Deane, Meiklejohn. Check: the year, from the Almanac''s volume.'
     tags: [name:michael-b-deane, name:kenneth-a-meiklejohn, ok:name-untagged, a:place:california, i:polity:do, i:place:washington]
   - id: cal.1960.trade-3
-    when: '1960'
+    when: 1960, before Dec. 14
     date: '1960'
+    at: before 1960-12-14
     thread: trade
     also: [european-community]
     c: Dillon, negotiating the OECD, tells OEEC delegates, some wanting a more binding promise to coordinate trade policy, that the Executive cannot infringe the constitutional power of Congress over foreign commerce; the U.S. largely limits the convention's commitments, its negotiators foreseeing that a more binding treaty would be hard to ratify.
@@ -55852,8 +55895,9 @@ entries:
         - 'via x.1967-10-01.chicago-tribune-nixon-oct-1: A'
     tags: [name:hannah-nixon, name:nixon-richard-m]
   - id: cal.1960.elections-1960-48
-    when: '1960'
+    when: 1960, by July 16
     date: '1960'
+    at: before 1960-07-17
     thread: elections-1960
     also: [democratic-party]
     c: Bailey works for Kennedy in the primaries and is Kennedy's floor manager at the Democratic convention. Reportedly considered for national chairman for the campaign but passed over as a Catholic, a Protestant being wanted while Kennedy, a Catholic, headed the ticket; Jackson takes the post.
@@ -55952,7 +55996,7 @@ entries:
     date: '1960'
     thread: elections-1960-nixon
     c: 'A Nixon campaign analysis: "The spectacular non-transferability of the Eisenhower name and ''magic''" was shown in 1956 and 1958; Republican governors are 14, against 30 in 1950, and Republican legislatures 7, against 26; control of state election machinery matters under the Electoral College, and "No Republican candidate since 1936 faced a worse situation." The Democrats have three registered voters to the Republicans'' two, and Republicans find it hard in many areas to find people to distribute literature, police local election procedures and guard the polls.'
-    n: '[[w.farrell-richard-nixon]], 277. Check: the date of the analysis, which speaks of the 1960 candidate in the past tense. Names: Nixon, Eisenhower.'
+    n: '[[w.farrell-richard-nixon]], 277. Check: the date of the analysis, which speaks of the 1960 candidate in the past tense. Check: whether the analysis is that memorandum of 1961, written after the election. To check: Nixon and Lichenstein, "The Odds Against Us," memorandum, Sept. 16, 1961, Six Crises file, Nixon Library (cited by [[w.farrell-richard-nixon]], 623 n.). Names: Nixon, Eisenhower.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1960.farm-6
     when: '1960'
@@ -55997,15 +56041,17 @@ entries:
         - 'w.ddf-1960 II, no. 296, 803 n.1: 2'
     tags: [a:polity:it, a:polity:us, a:polity:uk, a:polity:so, a:place:rome]
   - id: cal.1960.united-nations-3
-    when: '1960'
+    when: 1960, fall
     date: '1960'
+    at: before 1960-09-22
     thread: united-nations
     c: The General Assembly's Third Committee, at the fifteenth session, revises Articles 15 to 18 of the draft Covenant on Civil and Political Rights; the Assembly puts off the rest to the sixteenth.
     n: '[FRUS 1961–63, XXV, doc. 293](https://history.state.gov/historicaldocuments/frus1961-63v25/d293) ("The Problem"). Check: the days.'
     tags: [i:place:new-york-city]
   - id: cal.1960.antisubversion
-    when: '1960'
+    when: 1960, by Dec.
     date: '1960'
+    at: before 1960-12
     thread: antisubversion
     c: King indicates his support for the Committee to Secure Justice for Morton Sobell, a body the House Committee on Un-American Activities cites as a Communist front.
     n: '[[w.report-of-the-department]], 164. (Scatterday to Rosen, May 22, 1961, Exhibit 7.) Made public: [[w.report-of-the-department]] (1977). Names: King, Sobell.'
@@ -56117,8 +56163,9 @@ entries:
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. D, par. 1). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Check: the place.'
     tags: [a:polity:cu]
   - id: cal.1960.congo-2
-    when: '1960'
+    when: 1960, after June 30
     date: '1960'
+    at: after 1960-06-30
     place: leopoldville
     thread: congo
     also: [soviet-union]
@@ -56126,10 +56173,13 @@ entries:
     n: '[[w.ddf-1962]], I, no. 83, 242 n.3. Made public: [[w.ddf-1962]] (1998). Names: Podgornov.'
     tags: [name:leonid-podgornov, polity:ussr, polity:zr, a:place:leopoldville]
   - id: cal.1960.congo-3
-    when: '1960'
+    when: 1960, after July 14
     date: '1960'
+    at: after 1960-07-14
     thread: congo
     also: [france, united-nations]
+    follows:
+      - cal.1960-07-13.congo
     c: France refuses to take part in the United Nations action in the former Belgian Congo, launched at Hammarskjöld's initiative against her wishes.
     n: '[[w.gaulle-discours-et-messages-vol]], 221 n.2. Names: Hammarskjöld.'
     tags: [name:hammarskjold-dag, a:polity:fr, a:polity:zr]
@@ -56352,14 +56402,6 @@ entries:
     c: Ehrenburg's literary portraits *Perechityvaya Chekhova* ("Rereading Chekhov") stir sharp controversy.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.98) (*Perechityvaya Chekhova* Перечитывая Чехова). Made public: 2009. Names: Ehrenburg. Check: the year of the controversy; the note gives the book''s year.'
     tags: [name:ehrenburg, polity:ussr]
-  - id: cal.1960.veterans
-    when: '1960'
-    date: '1960'
-    place: washington
-    thread: veterans
-    also: [congress]
-    c: An amendment reopening National Service Life Insurance, which the Senate attached to a House-passed bill, is blocked in the House.
-    n: '[[w.cq-weekly-report]], July 21, 1961, 1260. Check: the day.'
   - id: cal.1960.veterans-2
     when: 1960, late
     date: '1960'
@@ -56486,8 +56528,9 @@ entries:
     n: '[FRUS 1964–68, XXVII, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v27/d101) (the memorandum and n.2, from a Sept. 6 paper by Ewing). Made public: FRUS 1964–68, XXVII (2000). To check: Ewing''s paper of Sept. 6, 1966, Johnson Library, NSF, Country File, Burma, Ne Win Visit (cited by FRUS 1964–68, XXVII, doc. 101 n.2). Names: Ne Win, Madame Ne Win, Mamie Eisenhower. Check: the dates of the visit.'
     tags: [name:ne-win, name:madame-ne-win, name:mamie-eisenhower, a:polity:us, a:place:minnesota]
   - id: cal.1960.defense-abm
-    when: '1960'
+    when: 1960, after Jan. 18
     date: '1960'
+    at: after 1960-01-18
     thread: defense-abm
     c: The Joint Chiefs, one dissenting, support Eisenhower's holding Nike-Zeus back from production, and Congress agrees to limit the program to research and development.
     n: 'As McNamara recounts in his draft to Johnson, [FRUS 1964–68, X, doc. 160](https://history.state.gov/historicaldocuments/frus1964-68v10/d160). See [[cal.1960-01-18.economy]]. Names: Eisenhower. Check: the days.'
@@ -56847,8 +56890,9 @@ entries:
         - 'w.ambrose-nixon-1987 550: all'
     tags: [name:eisenhower-dwight-d, name:castro-fidel, ok:fields-at, a:polity:cu, a:polity:gt]
   - id: cal.1960.elections-1960-7
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960
     also: [defense-missiles]
     c: Kennedy charges that the administration has neglected defense and let a missile gap grow, and centers his campaign on doing "more" at home and abroad; Kennedy, Humphrey, northern Democrats generally and Johnson call the 1950s the time of the great postponement of race, poverty, schools, growth, arms and the Soviet challenge. Nixon is disconcerted, agreeing with most of the specific points. The Democrats seize on the U-2 affair to show the administration inept with the Russians.
@@ -57260,7 +57304,7 @@ entries:
     n: '"Guba deng guo jiang zancheng huifu wo Lianheguo xiwei" 古巴等国将赞成恢复我联合国席位 ("Cuba and Others Will Favor Restoring Our United Nations Seat"), [[w.cankao-xiaoxi]], [Feb. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/) (Central News Agency, Taipei, Jan. 31). Names: Moreno.'
     tags: [name:moreno-miguel-j-jr, a:place:taipei, a:polity:pa, a:polity:cr, a:polity:gt]
   - id: cal.1960-01.afghanistan
-    when: Jan., late
+    when: Jan., late, after the 24th
     date: 1960-01
     at: after 1960-01-24
     place: kabul
@@ -57272,7 +57316,7 @@ entries:
   - id: cal.1960-01.syria
     when: Jan., early
     date: 1960-01
-    at: before 1960-01-10
+    at: before 1960-01-01
     place: beirut
     thread: syria
     also: [egypt, communist-parties-abroad]
@@ -57389,10 +57433,13 @@ entries:
     n: '[[w.prezidium-tsk-kpss-1954]], III, 985 n.4. See [[cal.1960-12-30.soviet-union]].'
     tags: [ok:fields-place, a:place:vlore, a:polity:ussr]
   - id: cal.1960.africa-algeria-morocco-2
-    when: '1960'
+    when: 1960, after Feb. 1
     date: '1960'
+    at: after 1960-02-01
     thread: africa-algeria-morocco
     also: [france]
+    follows:
+      - cal.1960-02-01.africa-algeria-morocco
     c: By the editors, after the Algiers mutiny is put down de Gaulle, against the ultras' integration, sets out an "Algerian Algeria linked with France" and offers talks on a cease-fire with the FLN and the provisional government.
     n: '[[w.prezidium-tsk-kpss-1954]], III, 976 n.11 of no. 209 (the editors). Names: de Gaulle.'
     tags: [name:de-gaulle-charles, ok:fields-place, a:place:algiers, a:polity:dz, a:polity:fr]
@@ -57509,14 +57556,6 @@ entries:
     c: '*African World*''s January issue: the manager of the Chase Manhattan Bank''s Cape Town branch, opened on Dec. 1, 1959, says the bank hopes to invest heavily in South Africa and that the United States has much capital for it.'
     n: '"Jiajin jingji lüeduo" 加紧经济掠夺 ("Stepping Up Economic Plunder"), [[w.cankao-xiaoxi]], [Mar. 17, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/17/4/) (*African World*).'
     tags: [ok:fields-place, a:place:cape-town, a:polity:za, a:polity:us]
-  - id: cal.1960.latin-america-dominican-republic
-    when: '1960'
-    date: '1960'
-    thread: latin-america-dominican-republic
-    also: [cuba]
-    c: Trujillo lets the pro-Communist exile Maximo Lopez Molina return and set up the MPD, organized in Cuba, probably to show both tolerance and a Castro threat; it is soon suppressed.
-    n: '[FRUS 1961–63, XII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v12/d317) (para. 4: "At the time of the San Jose Conference"; reactivated lately). Made public: FRUS 1961–63, XII (1996). Names: Trujillo, Lopez Molina. Check: the month.'
-    tags: [name:trujillo-molina-rafael-l, name:lopez-molina, a:polity:cu]
   - id: cal.1960.latin-america-dominican-republic-2
     when: 1960, early
     date: '1960'
@@ -57528,7 +57567,7 @@ entries:
     n: '[FRUS 1961–63, XII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v12/d317) (para. 6: "in early 1960"; its remnants lately open, drawing students). Made public: FRUS 1961–63, XII (1996). Names: Trujillo. Check: the month.'
     tags: [name:trujillo-molina-rafael-l]
   - id: cal.1960.berlin-and-vienna-6
-    when: 1960, late
+    when: 1960, late, after Nov. 26
     date: '1960'
     at: after 1960-11-26
     place: moscow
@@ -57928,14 +57967,6 @@ entries:
     c: 'A dozen veterans of the 1954 Guatemala coup gather in J. C. King''s office at the CIA: why not use the Cuban underground to stage "a typical Latin political upheaval," with thirty exiles trained in the Canal Zone as a guerrilla cadre? Dulles shows Eisenhower how a Cuban sugar refinery might be sabotaged; Eisenhower: any move against Castro should not just "fool around with sugar refineries."'
     n: '[[w.beschloss-crisis-years]], 102. To check: Wyden, Bay of Pigs, 19–27; Ambrose, Eisenhower, 555–57; Eisenhower memorandum of conversation, Jan. 25, 1960, Dwight D. Eisenhower Library (cited by [[w.beschloss-crisis-years]], 102). Names: King, Dulles, Eisenhower, Castro. Check: the day of the gathering; the refinery talk perhaps on Jan. 25.'
     tags: [name:king-j-c, name:dulles-allen-w, name:eisenhower-dwight-d, name:castro-fidel, ok:fields-place, a:polity:gt, a:place:canal-zone]
-  - id: cal.1960.cuba-13
-    when: '1960'
-    date: '1960'
-    thread: cuba
-    also: [intelligence]
-    c: Bissell, approving J. C. King's proposal of Dec. 1959 to consider Castro's "elimination," and taking it to mean incapacitating him, murder only "if we can't do anything else," asks Sidney Gottlieb of the Technical Services Division to look into techniques of assassination.
-    n: '[[w.beschloss-crisis-years]], 135. To check: [[w.sen-church-alleged-assassination-plots]], 92; Thomas Powers, *The Man Who Kept the Secrets*, 146 (cited by [[w.beschloss-crisis-years]], 135). Names: Bissell, J. C. King, Castro, Gottlieb. Check: the date; King''s memorandum is of Dec. 1959.'
-    tags: [name:bissell-richard-m-jr, name:castro-fidel, name:gottlieb-sidney, name:king-j-c]
   - id: cal.1960.elections-1960-kennedy-41
     when: 1960, the campaign
     date: '1960'
@@ -57946,7 +57977,7 @@ entries:
     n: '[[w.beschloss-crisis-years]], 138. To check: John Bartlow Martin, as cited in the note (cited by [[w.beschloss-crisis-years]], 138). Names: Kennedy, Martin. Check: the date.'
     tags: [name:kennedy-john-f, name:martin-john-bartlow]
   - id: cal.1960.elections-1960-kennedy-42
-    when: 1960, summer
+    when: 1960, summer, before July 11
     date: '1960'
     at: before 1960-07-11
     place: lake-tahoe
@@ -58161,17 +58192,23 @@ entries:
     n: '[[w.zubok-failed-empire]], 138. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Vladislav M. Zubok and Constantine Pleshakov, *Inside the Kremlin''s Cold War* (1996); William Taubman, *Khrushchev: The Man and His Era* (2003); Viktor Israelyan, *Na frontakh kholodnoi voiny: Zapiski sovetskogo posla* (On the Fronts of the Cold War: Notes of a Soviet Ambassador) (2003) (cited by [[w.zubok-failed-empire]], 138 n.52). Names: Khrushchev, Malinovsky.'
     tags: [name:khrushchev-nikita-s, name:malinovsky-rodion-y, ok:fields-at, ok:fields-place, a:polity:us]
   - id: cal.1960.soviet-union-29
-    when: '1960'
+    when: 1960, after May 17
     date: '1960'
+    at: after 1960-05-17
     thread: soviet-union
     also: [africa]
+    follows:
+      - cal.1960-05-17.soviet-union-u2-5
     c: After Paris, Khrushchev throws himself into promoting decolonization and personally leads the Soviet campaign for the national-liberation movements in Africa, from Algeria to the Congo. The third-world expert Georgy Mirsky recalled the leadership's hope, with revolution frozen in the West, to "use post-colonialist momentum, break into the 'soft underbelly of imperialism'".
     n: '[[w.zubok-failed-empire]], 139. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Apollon Davidson, Sergei Mazov and Georgy Tsypkin, *SSSR i Afrika, 1918–1960: Dokumentirovannaya istoriya vzaimootnosheny* (The USSR and Africa, 1918–60: A Documented History of Relations) (2002); G. I. Mirsky, "Polveka v mire vostokovedeniya" (Half a Century in the World of Oriental Studies), *Vostok*, 6 (1996) (cited by [[w.zubok-failed-empire]], 139 n.53). Names: Khrushchev, Mirsky.'
     tags: [name:khrushchev-nikita-s, name:georgy-mirsky, ok:fields-at, ok:fields-place, a:place:paris, a:polity:dz, a:polity:zr]
   - id: cal.1960.soviet-union-defense
-    when: '1960'
+    when: 1960, after Jan. 14
     date: '1960'
+    at: after 1960-01-14
     thread: soviet-union-defense
+    follows:
+      - cal.1960-01-14.soviet-union
     c: Privately some senior officers are appalled by the troop cut and the reliance on nuclear missiles, grumbling about "Nikita's folly" and resisting by every means; Marshal Vasily Sokolovsky, Chief of the General Staff, resigns in protest over the cuts.
     n: '[[w.zubok-failed-empire]], 135. Made public: 2007 ([[w.zubok-failed-empire]]). To check: *Military Thought*, copied by Penkovsky and passed to the CIA, declassified June 1992, National Security Archive (cited by [[w.zubok-failed-empire]], 135 n.44). Names: Sokolovsky.'
     tags: [name:sokolovsky, ok:fields-place, a:polity:ussr]
@@ -58250,10 +58287,13 @@ entries:
     n: '[[w.zubok-failed-empire]], 188. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Yitzhak Brudny, *Reinventing Russia: Russian Nationalism and the Soviet State, 1953–1991* (1998); Nikolai Mitrokhin, *Russkaya partiya: Dvizheniye russkikh natsionalistov v SSSR, 1953–1985 gody* (The Russian Party: The Movement of Russian Nationalists in the USSR, 1953–85) (2003) (cited by [[w.zubok-failed-empire]], 188 n.106).'
     tags: [ok:fields-at, ok:fields-place, a:polity:ussr]
   - id: cal.1960.soviet-union-defense-5
-    when: '1960'
+    when: 1960, after Jan. 14
     date: '1960'
+    at: after 1960-01-14
     thread: soviet-union-defense
     also: [soviet-union]
+    follows:
+      - cal.1960-01-14.soviet-union
     c: In the event of the troop cut a quarter of a million Soviet officers are forced to retire, many without adequate pay, retraining, pension or housing.
     n: '[[w.zubok-failed-empire]], 135; [[w.beschloss-mayday]], 224. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Vladislav M. Zubok, "Khrushchev''s 1960 Troop Cut: New Russian Evidence", *CWIHP Bulletin*, nos. 8–9 (Winter 1996–97); Thomas M. Nichols, *The Sacred Cause: Civil-Military Conflict over Soviet National Security, 1917–1992* (1993); James Hansen, *Correlation of Forces: Four Decades of Soviet Military Development* (1987) (cited by [[w.zubok-failed-empire]], 135 n.42). See [[cal.1960-01-14.soviet-union]].'
     tags: [ok:fields-place, a:polity:ussr]
@@ -58416,16 +58456,20 @@ entries:
     n: '[[w.luthi-sino-soviet-split]], 214. Made public: [[w.luthi-sino-soviet-split]], 214 (2008). To check: David Wang, "Soviet Citizenship in Xinjiang," *Asian Studies Review* 19, no. 3, 87–97 (cited by [[w.luthi-sino-soviet-split]], 214 n.166–67); [[w.dreyer-pla-and-regionalism-in]], 40–43 (cited by [[w.luthi-sino-soviet-split]], 214 n.166–67).'
     tags: [a:place:peking, a:place:xinjiang, a:polity:ussr]
   - id: cal.1960.china-12
-    when: '1960'
+    when: 1960, after Apr. 16
     date: '1960'
+    at: after 1960-04-16
     thread: china
     also: [china-propaganda, soviet-union]
+    follows:
+      - cal.1960-04-16.china-leadership
     c: The party in Xinjiang begins an anti-Soviet campaign by spreading the Lenin polemics and other anti-revisionist texts; it grows stronger after the Soviet-Albanian split of 1961.
     n: '[[w.luthi-sino-soviet-split]], 214–15. Made public: [[w.luthi-sino-soviet-split]], 214–15 (2008). To check: "Some Facts on Manifestations of Non-Friendly Relations," Feb. 8, 1962, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF) f. 0100, op. 55, d. 24, ll. 23–24; "Note by MID USSR," Sept. 19, 1963, AVPRF f. 0100, op. 55, d. 1, l. 27 (cited by [[w.luthi-sino-soviet-split]], 214 n.170, n.171).'
     tags: [a:place:xinjiang, a:polity:ussr]
   - id: cal.1960.romania-2
-    when: '1960'
+    when: 1960, fall
     date: '1960'
+    at: before 1960-09-22
     place: vienna
     thread: romania
     also: [austria]
@@ -58557,8 +58601,9 @@ entries:
         - 'via x.1991-07.harrison-salisbury-interview-aitken: C'
     tags: [name:mcgrory-mary, name:salisbury-harrison-e, name:nancy-dickerson, name:nixon-richard-m, name:nixon-pat, ok:fields-place, a:place:new-york-city]
   - id: cal.1960.press-2
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: press
     also: [elections-1960-kennedy, broadcasting]
     follows:
@@ -58592,6 +58637,9 @@ entries:
       text:
         - 'Gellman (2021): Wechsler''s checkable charges are without merit: few Hiss scholars now believe Hiss innocent; Voorhis and Douglas ran lackluster campaigns while Nixon worked energetically; Nixon took nothing from the fund ([[w.gellman-campaign-of-the-century]], 248–49).'
     tags: [name:james-a-wechsler, name:nixon-richard-m, name:jerry-voorhis, name:helen-gahagan-douglas, name:alger-hiss, ok:fields-place, a:place:new-york-city]
+    conflict:
+      - kind: deleted-by-theirs
+        from: git merge lists/cal/196001.yaml
   - id: cal.1960.elections-1960-kennedy-45
     when: 1960, after the conventions
     date: '1960'
@@ -58652,8 +58700,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 92 n.81f: all'
     tags: [name:eisenhower-dwight-d, name:johnson-lyndon-b, name:rayburn-sam, name:william-b-ewald, ok:fields-time]
   - id: cal.1960.elections-1960-kennedy-46
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: elections-1960-kennedy
     also: [civil-rights-organizations]
     c: Chester Bowles, who goes with Kennedy to many meetings with civil-rights groups, recalls that on almost every occasion Kennedy "was uneasy and occasionally contentious." Harris Wofford says in an oral history that Kennedy did not "know much about Negroes and Negro issues"; Sargent Shriver later calls his brother-in-law "not a wild pro-black guy."
@@ -58677,8 +58726,9 @@ entries:
         - 'w.gellman-campaign-of-the-century 228: all'
         - 'via x.undated.ward-journalism-ethics-298: A'
   - id: cal.1960.press-and-broadcasting-16
-    when: '1960'
+    when: 1960, the campaign
     date: '1960'
+    at: before 1960-09
     thread: press
     also: [elections-1960-nixon, broadcasting]
     follows:
@@ -59229,9 +59279,9 @@ entries:
     n: '[[w.ddf-1961]], I, no. 160, 405 n.3 and 406 n.1. Made public: [[w.ddf-1961]] (1997). The editors: Gabon''s sense of having been neglected, its money drawn to Brazzaville; the Franceville dispute with Youlou, the bauxite at Divénié.'
     tags: [a:polity:ga, a:polity:fr]
   - id: cal.1960.nigeria
-    when: 1960, late
+    when: 1960, the year's end
     date: '1960'
-    at: before 1960-12-31
+    at: before 1960-12
     thread: nigeria
     also: [france]
     c: Nigeria's finance minister comes to France to negotiate a large private loan just before the break.
@@ -59272,8 +59322,9 @@ entries:
     c: 'In the *Nation* an American pilot analyses the technical causes of the crashes and foretells 1960 will outdo any year, with more air deaths: too few airports fit for jets, runways mostly too short or hemmed by towers, buildings and power lines; airports badly laid out near cities; poor lighting, standardization asked ten years ago still not done, half of 1959''s crashes within half a mile of airports; no proper traffic control, ground radar losing jets so two may collide; and co-pilots poorly trained, some never for emergencies.'
     n: '"Meiji shishi yuelaiyue duo wushu luke wugu sangming" 美机失事越来越多 无数旅客无辜丧命 ("More and More U.S. Air Crashes, Countless Passengers Die Innocently"), [[w.cankao-xiaoxi]], [Apr. 9, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/09/4/) (*Ta Kung Pao*, Mar. 22). Check: the pilot''s name, 劳宾特霍尔, and the *Nation* issue.'
   - id: cal.1960.east-germany-2
-    when: '1960'
+    when: 1960, by Apr. 10
     date: '1960'
+    at: before 1960-04-11
     thread: east-germany
     also: [students]
     c: 'A GDR embassy bulletin tells how Humboldt University''s students, assistants, lecturers and professors have paired with the cooperative farmers of Seelow district in the Oderbruch, by contracts with the district''s state organs, farm cooperatives and machine-tractor stations: the university gives its science, the farmers their practical knowledge. The work at first met professional failures, personal difficulties and disheartened students, who learned that their theory did not hold everywhere; theory and practice must be one. Students go with teachers for days and weeks, study the villages'' economy, culture and politics, and help on the land and in the barns; a professor does soil studies, a veterinary professor checks the herds'' health and breeding, education students work ten weeks under a lecturer, economics students propose crop rotations, law students study new rules of cooperative life. Even the most stubborn sceptics now admit the work has greatly enriched what is learned in class.'
@@ -59306,7 +59357,7 @@ entries:
   - id: cal.1960.white-house-2
     when: 1960, spring
     date: '1960'
-    at: before 1960-06-21
+    at: before 1960-03-20
     thread: white-house
     c: Eisenhower, on the diet his doctor set after the 1955 heart attack, is down to 173 pounds, his West Point football weight, by spring.
     n: '[[w.beschloss-mayday]], 1–2. To check: *Today''s Health*, April 1960 (cited by [[w.beschloss-mayday]], 1–2, n.). Names: Eisenhower.'
@@ -59314,7 +59365,7 @@ entries:
   - id: cal.1960.elections-1960-nomination-5
     when: '1960'
     date: '1960'
-    thread: elections-1960-nomination
+    thread: elections-1960
     c: John Eisenhower privately agrees with others of the White House staff that, but for the Twenty-second Amendment, his father would probably have run again.
     n: '[[w.beschloss-mayday]], 3. To check: John Eisenhower interview (cited by [[w.beschloss-mayday]], 3, n.). Names: Dwight D. Eisenhower, John Eisenhower.'
     tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
@@ -59369,31 +59420,29 @@ entries:
     n: '[[w.beschloss-mayday]], 7. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960.elections-1960-nomination-6
-    when: '1960'
+    when: 1960, before the summit
     date: '1960'
-    thread: elections-1960-nomination
+    at: before 1960-05
+    thread: elections-1960
     c: Eisenhower expects the 1960 presidential candidates to compete largely on who can best expand his opening to the Russians, his own party with the advantage.
     n: '[[w.beschloss-mayday]], 7. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d, a:polity:ussr]
-  - id: cal.1960.white-house-3
-    when: '1960'
-    date: '1960'
-    thread: white-house
-    c: 'Eisenhower to de Gaulle: "What a splendid exit it would be for me to end up . . . with an agreement between East and West!"'
-    n: '[[w.beschloss-mayday]], 7. To check: Charles de Gaulle, *Memoirs of Hope*, 243–44 (cited by [[w.beschloss-mayday]], 7, n.). Names: de Gaulle, Eisenhower.'
-    tags: [name:eisenhower-dwight-d, name:de-gaulle-charles]
   - id: cal.1960.soviet-union-defense-6
-    when: '1960'
+    when: 1960, after Jan. 14
     date: '1960'
+    at: after 1960-01-14
     place: leningrad
     thread: soviet-union-defense
     also: [soviet-union-leadership]
+    follows:
+      - cal.1960-01-14.soviet-union
     c: Leningrad naval officers reputedly weep as nearly built cruisers and destroyers are cut up for scrap under the January force cut. Officers who had backed Khrushchev in the Anti-Party Coup warn that his "recklessness" would harm security; others charge that the cut undercuts aid to liberation movements and Third World allies.
-    n: '[[w.beschloss-mayday]], 224. Names: Khrushchev.'
+    n: '[[w.beschloss-mayday]], 224. The order: after [[cal.1960-01-14.soviet-union]], [[w.beschloss-mayday]], 223–24. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, a:place:leningrad]
   - id: cal.1960.soviet-union-40
-    when: '1960'
+    when: 1960, after Jan. 14
     date: '1960'
+    at: after 1960-01-14
     thread: soviet-union
     also: [soviet-union-leadership]
     follows:
@@ -59402,17 +59451,19 @@ entries:
     n: '[[w.beschloss-mayday]], 224. Names: Allen Dulles, Herter, Khrushchev.'
     tags: [name:dulles-allen-w, name:herter-christian-a, name:khrushchev-nikita-s, a:place:paris]
   - id: cal.1960.soviet-union-34
-    when: '1960'
+    when: 1960, after Jan. 14
     date: '1960'
+    at: after 1960-01-14
     thread: soviet-union
     follows:
       - cal.1960-01-14.soviet-union
-    c: 'Thompson to Herter, by pouch: Khrushchev has committed himself to a course on which retreat grows costly and further changes follow toward a more normal society; the pace is developing rapidly, partly because Khrushchev, at 65, is "a man in a hurry". Sound policy: ease the evolution in every practicable way.'
-    n: '[[w.beschloss-mayday]], 224. Names: Herter, Khrushchev, Thompson.'
+    c: 'Thompson to Herter, by pouch: Khrushchev has committed himself to a course on which retreat grows costly and the changes already made, if successful, tend to bring further ones toward a more normal society; the pace is hard to judge but, Thompson believes, rapid, partly because Khrushchev, at 65, is "a man in a hurry". Sound policy: ease the evolution in every practicable way.'
+    n: '[[w.beschloss-mayday]], 224 (the despatch''s words, with "if successful" and "I believe"). Names: Herter, Khrushchev, Thompson.'
     tags: [name:thompson-llewellyn-e, name:herter-christian-a, name:khrushchev-nikita-s]
   - id: cal.1960.elections-1960-59
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: elections-1960
     also: [soviet-union]
     c: Khrushchev, watching the American campaign, is convinced that Nixon's election would be a disaster; Rockefeller seems little more promising, though a Rockefeller in the White House would display the rule of Rockefellers, du Ponts and Morgans; Kennedy is a question mark. Stevenson is Khrushchev's choice.
@@ -59427,31 +59478,44 @@ entries:
     n: '[[w.beschloss-mayday]], 226. To check: Thompson to Herter, Jan. 1, 1960, Dwight D. Eisenhower Presidential Papers. Names: Eisenhower, Khrushchev, Thompson.'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:eisenhower-dwight-d, a:polity:ussr, a:place:vladivostok]
   - id: cal.1960.soviet-union-35
-    when: '1960'
+    when: 1960, after Jan. 1
     date: '1960'
+    at: after 1960-01-01
     thread: soviet-union
+    follows:
+      - cal.1960-01.soviet-union-5
     c: 'Eisenhower writes Khrushchev that it will probably be impossible to bring the grandchildren: taking some and not others might cause "a real family upheaval". His wife, son and daughter-in-law will come. He would have liked to stay more than ten days, but Congress will still be in session in June; he hopes formalities can be kept down so as to know the country and its people.'
-    n: '[[w.beschloss-mayday]], 226–27. Names: Eisenhower, Khrushchev.'
+    n: '[[w.beschloss-mayday]], 226–27. The order: after [[cal.1960-01.soviet-union-5]], [[w.beschloss-mayday]], 226. Names: Eisenhower, Khrushchev.'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
   - id: cal.1960.soviet-union-36
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: soviet-union
     also: [soviet-union-leadership]
     c: 'Khrushchev supervises the plans: he is improbably said to be building a Khrushchevland of Russian history outside Moscow; Soviet engineers grade an eighteen-hole golf course, Thompson having told Khrushchev that the lack of one hurt Soviet prestige; Khrushchev is said to be taking golf lessons; a house for the President goes up on a pine bluff over Lake Baikal.'
     n: '[[w.beschloss-mayday]], 227. Names: Eisenhower, Khrushchev, Thompson.'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:eisenhower-dwight-d, a:place:moscow]
   - id: cal.1960.soviet-union-37
-    when: '1960'
+    when: 1960, after Apr. 6
     date: '1960'
+    at: after 1960-04-06
     place: moscow
     thread: soviet-union
-    c: Hagerty leads an American advance party to the Soviet Union. An airport guard accosts him for taking pictures, then begs pardon on learning that Khrushchev gave him the camera; thereafter Hagerty photographs what he likes. At Radio Moscow his escorts are mortified to find they have brought him into the room where Voice of America broadcasts had been jammed. He arranges a press plane to precede the President.
-    n: '[[w.beschloss-mayday]], 227–28. To check: Hagerty oral history, Columbia University Oral History Project (cited there, n.). Names: Eisenhower, Hagerty, Khrushchev.'
+    follows:
+      - cal.1960-04-06.soviet-union
+    c: On his advance visit Hagerty is brought by escorts at Radio Moscow, to their mortification, into the room where Voice of America broadcasts had been jammed before Camp David. He arranges a press plane to precede the President to Moscow.{1}
+    n: '[[w.beschloss-mayday]], 227–28 (the airport incident of the same visit is told under [[cal.1960-04-06.soviet-union]]). The order: after [[cal.1960-04-06.soviet-union]], [[w.beschloss-mayday]], 227–28. Names: Hagerty.'
+    src:
+      c: 0376300b
+      rows:
+        - 'via w.beschloss-mayday 227 n.hagerty: 1'
+        - 'w.beschloss-mayday 227–28: 1'
     tags: [name:hagerty-james-c, name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:polity:ussr, a:place:moscow]
   - id: cal.1960.intelligence-76
-    when: '1960'
+    when: 1960, before the summit
     date: '1960'
+    at: before 1960-05
     thread: intelligence
     also: [soviet-union]
     c: With Eisenhower's approval, Air Force One is secretly fitted at Andrews Air Force Base as a spy plane, high-resolution cameras welded into its belly, a switch disguised as an air valve, lights only the pilot can see. By Bissell's later account, Eisenhower would have accepted the equipment but not a change of the flight path, lest the trip seem conditioned by intelligence.
@@ -59467,44 +59531,55 @@ entries:
     n: '[[w.beschloss-mayday]], 229–30. To check: Toumanoff interview; C. L. Sulzberger, diary, 667 (cited there, n.). Names: Eisenhower, Thompson, Toumanoff.'
     tags: [name:thompson-llewellyn-e, name:eisenhower-dwight-d, name:vladimir-toumanoff]
   - id: cal.1960.berlin-and-vienna-7
-    when: '1960'
+    when: 1960, spring
     date: '1960'
+    at: before 1960-03-20
     thread: berlin-and-vienna
     also: [soviet-union]
     c: At his press conferences Eisenhower gives a sense of near-intransigence on Berlin, while reminding aides in private of his promise at Camp David to bargain seriously.
     n: '[[w.beschloss-mayday]], 230. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d, a:place:berlin, a:place:camp-david]
   - id: cal.1960.testing-6
-    when: '1960'
+    when: 1960, spring
     date: '1960'
+    at: before 1960-03-20
     thread: testing
     also: [soviet-union, elections-1960]
     c: Eisenhower, for whom arms control is the main aspiration of the summit, is convinced, though a treaty in an election year might prove a lightning rod, that he has a better chance than Nixon or a Democrat of negotiating one and carrying it through the Senate.
     n: '[[w.beschloss-mayday]], 230–31. Names: Eisenhower, Nixon.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960.soviet-union-39
-    when: '1960'
+    when: 1960, before the summit
     date: '1960'
+    at: before 1960-05
     thread: soviet-union
     c: Khrushchev, by his later account, feels that the months since Camp David have shown the Americans "recognized the failure of their past efforts to discredit us, to humiliate us and to eliminate us".
     n: '[[w.beschloss-mayday]], 233. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, a:place:camp-david]
   - id: cal.1960.soviet-union-u2-4
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     thread: soviet-union-u2
     also: [cuba, france]
+    perhaps:
+      - cal.1960-01.cuba-bay-of-pigs-2
     c: With snow covering much of the Soviet Union, the U-2 is evidently sent to gather intelligence on French nuclear test sites in the Sahara, and over Castro's Cuba; Allen Dulles shows Eisenhower at the White House aerial pictures of a sugar refinery the Agency wishes to sabotage.
     n: '[[w.beschloss-mayday]], 233. To check: Johnson interview (on the Sahara) and Stephen E. Ambrose, 557 (on Cuba) (cited there, n.). Names: Castro, Allen Dulles, Eisenhower.'
     tags: [name:dulles-allen-w, name:eisenhower-dwight-d, name:castro-fidel, a:polity:ussr, a:place:sahara, a:polity:cu, a:polity:fr]
   - id: cal.1960.defense-missiles-2
-    when: '1960'
+    when: 1960, early
     date: '1960'
+    at: before 1960-01
     place: washington
     thread: defense-missiles
     also: [defense, congress]
-    c: 'Gates, defending the President in Congress against charges that Soviet missiles are underestimated to balance the budget, is asked up to the family quarters for a Scotch: "I know you''re having a tough time." Gates warns that Johnson''s Preparedness Committee will be roughest, under oath; Eisenhower tells him to refuse the oath; "some nights it''s easy to be President", Gates says.'
+    c: 'Gates, defending the President in Congress against charges that Soviet missiles are underestimated to balance the budget, is asked up to the family quarters for a Scotch: "I know you''re having a tough time." Gates warns that Johnson''s Preparedness Committee will be roughest, under oath; Eisenhower tells him to refuse the oath; "some nights it''s easy to be President", Gates says.{1} The President tells him, "I''m trying to help you in my press conferences."{2}'
     n: '[[w.beschloss-mayday]], 237. To check: Gates oral history, Columbia University Oral History Project (cited there, n.). Names: Eisenhower, Gates, Johnson.'
+    src:
+      c: d9d04723
+      rows:
+        - 'w.beschloss-mayday 237: 1, 2'
     tags: [name:gates-thomas-s-jr, name:eisenhower-dwight-d, name:johnson-lyndon-b, a:polity:ussr]
   - id: cal.1960-01.soviet-union-defense-missiles
     when: Jan.
@@ -59524,19 +59599,20 @@ entries:
     n: '[[w.beschloss-mayday]], 237–38. To check: Bissell, Goodpaster, Dillon, John Eisenhower and Lundahl interviews (cited there, n.). Names: Bissell, Allen Dulles, Eisenhower, Goodpaster.'
     tags: [name:dulles-allen-w, name:bissell-richard-m-jr, name:eisenhower-dwight-d, ok:fields-at, a:polity:ussr, a:place:urals, a:place:camp-david, name:goodpaster-andrew-j]
   - id: cal.1960.soviet-union-u2-2
-    when: '1960'
+    when: 1960, before May
     date: '1960'
+    at: before 1960-05
     thread: soviet-union-u2
     also: [intelligence, soviet-union-defense-missiles]
     c: The Russians are installing SA-2 missiles; the CIA feels they reach 70,000 feet but, by Bissell's later account, counts on their not maneuvering well above 60,000, a near miss likelier than a hit. Missions are routed away from known sites; Goodpaster recalls assurances that Soviet anti-aircraft is no grave threat and no pilot or equipment would survive a downing intact.
     n: '[[w.beschloss-mayday]], 238. To check: Bissell and Goodpaster interviews (cited there, n.). Names: Bissell, Goodpaster.'
     tags: [name:bissell-richard-m-jr, name:goodpaster-andrew-j, a:polity:ussr]
   - id: cal.1960.soviet-union-u2-12
-    when: '1960'
+    when: 1960, after May 14
     date: '1960'
+    at: after 1960-05-14
     place: washington
     thread: soviet-union-u2
-    also: [white-house]
     follows:
       - cal.1960-05-14.soviet-union-u2-10
     c: Eisenhower tells Goodpaster and Gordon Gray that he never wants to see Allen Dulles alone again.
@@ -59546,13 +59622,20 @@ entries:
     when: '1960'
     date: '1960'
     place: washington
-    thread: white-house
-    c: Herter, by Hagerty's later account, has an easier working relationship with the President than Dulles had, being less arbitrary in his beliefs. Goodpaster and John Eisenhower sit in and take notes when Herter comes, as they never did with Dulles; Eisenhower uses him less as tactician than as spokesman and liaison with Congress.
-    n: '[[w.beschloss-mayday]], 245–46. To check: Hagerty oral history, Columbia University Oral History Project (cited there, n.). Names: Dulles, John Eisenhower, Eisenhower, Goodpaster, Hagerty, Herter.'
-    tags: [name:herter-christian-a, name:hagerty-james-c, name:goodpaster-andrew-j, name:eisenhower-john-s-d, name:dulles-john-foster, name:eisenhower-dwight-d]
+    thread: transition-and-staff
+    c: Herter, by Hagerty's later account, has an easier working relationship with the President than Dulles had, being less arbitrary in his beliefs. Goodpaster and John Eisenhower sit in and take notes when Herter comes, as they never did with Dulles; Eisenhower uses him less as tactician than as spokesman and liaison with Congress.{1} Loy Henderson of the State Department thinks Eisenhower would have preferred "a stronger man as his Secretary".{2}
+    n: '[[w.beschloss-mayday]], 245–46; [[w.beschloss-mayday]], 246. To check: Hagerty oral history, Columbia University Oral History Project (cited there, n.). Names: Dulles, John Eisenhower, Eisenhower, Goodpaster, Hagerty, Herter, Henderson.'
+    src:
+      c: 3c93b5c7
+      rows:
+        - 'w.beschloss-mayday 245–46: 1'
+        - 'w.beschloss-mayday 246: 2'
+        - 'via w.beschloss-mayday 246 n.hagerty: 2'
+    tags: [name:herter-christian-a, name:hagerty-james-c, name:goodpaster-andrew-j, name:eisenhower-john-s-d, name:dulles-john-foster, name:eisenhower-dwight-d, name:henderson-loy-w]
   - id: cal.1960.soviet-union-u2-3
-    when: '1960'
+    when: 1960, after Aug. 17
     date: '1960'
+    at: after 1960-08-17
     thread: soviet-union-u2
     c: Donovan publicly criticizes Powers's cooperation with the Russians at the Moscow trial.
     n: '[[w.beschloss-mayday]], 350. To check: Donovan, *Strangers on a Bridge*, 421 (cited by [[w.beschloss-mayday]], 350, n.). Names: Donovan, Powers. Check: the day.'
@@ -59613,7 +59696,7 @@ entries:
     n: '[[w.beschloss-mayday]], 326. To check: [[w.kistiakowsky-scientist-at-the-white]], 375 (cited by [[w.beschloss-mayday]], 326, n.). Names: Eisenhower, Kistiakowsky.'
     tags: [name:eisenhower-dwight-d, name:kistiakowsky-george-b, a:polity:ussr]
   - id: cal.1960-07.soviet-union-u2-4
-    when: 1960, summer
+    when: 1960, summer, after July 9
     date: '1960'
     at: after 1960-07-09
     place:
@@ -59625,7 +59708,7 @@ entries:
     n: '[[w.beschloss-mayday]], 328. To check: [[w.wise-u-2-affair]], 181–88; an interview with Houston (cited by [[w.beschloss-mayday]], 328, n.). Names: Powers, Griniev, Parker, Rogers.'
     tags: [name:powers-francis-gary, name:mikhail-griniev, name:alexander-parker, name:frank-rogers, a:place:moscow]
   - id: cal.1960-07.soviet-union-u2-5
-    when: 1960, summer
+    when: 1960, summer, after July 9
     date: '1960'
     at: after 1960-07-09
     place: washington
@@ -59636,7 +59719,7 @@ entries:
     n: '[[w.beschloss-mayday]], 329. To check: [[w.wise-u-2-affair]], 181–88 (cited by [[w.beschloss-mayday]], 329, n.). Names: Powers.'
     tags: [name:powers-francis-gary, a:place:washington, a:polity:ussr]
   - id: cal.1960-07.soviet-union-u2-6
-    when: 1960, summer
+    when: 1960, summer, after July 9
     date: '1960'
     at: after 1960-07-09
     place: milledgeville
@@ -59646,7 +59729,7 @@ entries:
     n: '[[w.beschloss-mayday]], 329. To check: Barbara Powers, *Spy Wife*, 87–94 (cited by [[w.beschloss-mayday]], 329, n.). Names: Barbara Powers, Powers, Parker.'
     tags: [name:barbara-powers, name:powers-francis-gary, name:alexander-parker, a:place:milledgeville, a:place:moscow]
   - id: cal.1960-07.soviet-union-u2-7
-    when: 1960, summer
+    when: 1960, summer, after July 9
     date: '1960'
     at: after 1960-07-09
     thread: soviet-union-u2
@@ -59702,15 +59785,17 @@ entries:
     n: '[[w.freedman-kennedys-wars]], 30–31. To check: W. W. Rostow, *The United States in the World Arena* (New York, 1960), 478–80 (cited by [[w.freedman-kennedys-wars]], 426 n.8). Names: Rostow.'
     tags: [name:rostow-walt-w, a:polity:ussr]
   - id: cal.1960.east-germany-3
-    when: '1960'
+    when: 1960, after Apr.
     date: '1960'
+    at: before 1960-05
     thread: east-germany
     c: Food shortages after enforced collectivization add to East Germans' urge to leave.
     n: '[[w.freedman-kennedys-wars]], 59.'
     tags: [a:polity:ddr]
   - id: cal.1960.west-germany-8
-    when: '1960'
+    when: 1960, before Nov. 8
     date: '1960'
+    at: before 1960-11-08
     thread: west-germany
     also: [elections-1960-kennedy]
     c: A headline indicates that the German government would prefer a Nixon victory.
@@ -59788,17 +59873,21 @@ entries:
     n: '[[w.schoultz-that-infernal-little-cuban]], 133. To check: Senate Internal Security Subcommittee, *Communist Threat to the United States through the Caribbean*, pt. 9 (1960), 671, 697 (cited by [[w.schoultz-that-infernal-little-cuban]], 133 n.74). Names: Smith, Gardner, Wieland, Eastland. Check: the day.'
     tags: [name:smith-earl-e-t, name:arthur-gardner, name:wieland-william-a, name:eastland-james-o, a:polity:cu]
   - id: cal.1960.cuba-21
-    when: '1960'
+    when: 1960, after Sept. 20
     date: '1960'
+    at: after 1960-09-20
     thread: cuba
     also: [united-nations]
     c: In the 1960 General Assembly Cuba votes with the Soviet Union 89 times in 102 and with the United States 20, mostly where the two powers agree.
     n: '[[w.schoultz-that-infernal-little-cuban]], 136. To check: Keagle, "Toward an Understanding of U.S. Latin American Policy" (diss., 1982), 180 (cited by [[w.schoultz-that-infernal-little-cuban]], 136 n.87).'
     tags: [a:polity:cu, a:polity:ussr, a:polity:us]
   - id: cal.1960-08.cuba-12
-    when: '1960'
+    when: 1960, after Sept. 19
     date: '1960'
+    at: after 1960-09-19
     thread: cuba
+    follows:
+      - cal.1960-09-19.cuba-bay-of-pigs
     c: A senior CIA officer later finds no record that Dulles briefed Kennedy on covert action plans in either session before the election.
     n: '[[w.schoultz-that-infernal-little-cuban]], 609 n.95. To check: Helgerson, *Getting to Know the President*, 54 (cited by [[w.schoultz-that-infernal-little-cuban]], 609 n.95). Names: Dulles, Kennedy. Check: the days of the two sessions.'
     tags: [name:dulles-allen-w, name:kennedy-john-f, a:polity:cu]
@@ -59813,6 +59902,8 @@ entries:
     when: '1960'
     date: '1960'
     thread: cuba-bay-of-pigs
+    follows:
+      - cal.1960.cuba-bay-of-pigs-22
     c: 'Howard Hunt, assigned to build the exile front, holds its leaders in contempt: "shallow thinkers and opportunists," for "Latin American males" about average, with "most Latin faults and few Latin virtues."'
     n: '[[w.schoultz-that-infernal-little-cuban]], 151. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). Names: Hunt. Check: the year Hunt''s view dates from; he writes of it later.'
     tags: [name:hunt-e-howard, a:polity:cu]
@@ -60000,10 +60091,13 @@ entries:
     n: '[[w.garrow-fbi-and-martin-luther]], 49. Check: [[cal.1962.antisubversion]] gives 11,165 people for 1962.'
     tags: [ok:fields-at]
   - id: cal.1960.king-4
-    when: '1960'
+    when: 1960, after Feb. 17
     date: '1960'
+    at: after 1960-02-17
     thread: king
     also: [alabama]
+    follows:
+      - cal.1960-02-17.king
     c: Levison interviews and hires Clarence Jones, who graduated from Boston University's law school in 1959, to do legal research for King's defense against Alabama's tax charges.
     n: '[[w.garrow-fbi-and-martin-luther]], 33, 63. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: the author''s conversations with Clarence B. Jones (cited by [[w.garrow-fbi-and-martin-luther]], 63 n.95). Names: Levison, Clarence B. Jones, Martin Luther King.'
     tags: [name:levison-stanley-d, name:clarence-b-jones, name:king-martin-luther-jr, ok:fields-place, a:place:boston, a:place:alabama]
@@ -60016,3 +60110,136 @@ entries:
     c: J. Edgar Hoover appears at Archibald Carey's Quinn Chapel AME Church in Chicago. The *Pittsburgh Courier*, Apr. 30, reports "FBI Chief Blasts KKK."
     n: '[[w.garrow-fbi-and-martin-luther]], 282 n.13. Check: the day of the appearance. To check: "FBI Chief Blasts KKK," *Pittsburgh Courier*, Apr. 30, 1960, 9 (cited by [[w.garrow-fbi-and-martin-luther]], 155 n.13). Names: Hoover, Archibald Carey.'
     tags: [name:hoover-j-edgar, name:archibald-j-carey, a:place:chicago]
+  - id: cal.1960.china-famine-34
+    when: '1960'
+    date: '1960'
+    thread: china-famine
+    also: [soviet-union]
+    c: Some 160 million rubles are sent to Moscow in 1960 to clear part of the debt.
+    n: '[[w.dikotter-maos-great-famine]], 106. Made public: 2010. To check: Ministry of Foreign Affairs, Beijing, Mar. 28, 1960, 109-2061-1, p. 3; Ministry of Foreign Affairs, Beijing, 1962, 109-3191-6, p. 5 (cited by [[w.dikotter-maos-great-famine]], 106 n.11a, n.11b). Check: the day; the note''s two files, of Mar. 28, 1960 and of 1962, are not divided between this sum and that of 1962.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1961.china-leadership-78
+    when: 1960, summer
+    date: '1960'
+    at: before 1960-06-21
+    place: wuxi
+    thread: china-famine
+    c: In the summer of 1960 up to a quarter of the villagers in parts of Wuxi 無錫 have malaria.
+    n: '[[w.dikotter-maos-great-famine]], 277. Made public: 2010. To check: Wuxi, 1961, B1-2-164, pp. 58–66 (cited by [[w.dikotter-maos-great-famine]], 277 n.15). Check: the day.'
+    src:
+      c: 408c8726
+      rows:
+        - 'w.dikotter-maos-great-famine 277: all'
+        - 'via w.dikotter-maos-great-famine 277 n.15: all'
+    tags: [polity:prc, vis:only:prc, a:place:wuxi]
+  - id: cal.1962.china-10
+    when: '1960'
+    date: '1960'
+    thread: china-famine
+    c: China's cotton and textiles sent to Hong Kong rise from HK$217.3 million in 1959 to HK$287 million in 1960;{1} its cotton cloth shipped to the Soviet Union, 1 million metres in 1957, 2 million in 1959, 149 million in 1960.{2}
+    n: '[[w.dikotter-maos-great-famine]], 110 (Hong Kong); [[w.dikotter-maos-great-famine]], 139 (the Soviet Union). To check: MfAA, Berlin, 1962, A6792, p. 137 (cited by [[w.dikotter-maos-great-famine]], 110 n.13); MfAA, Berlin, 1962, A6792, p. 136 (cited by [[w.dikotter-maos-great-famine]], 139 n.42). Check: the day.'
+    src:
+      c: 13fc7217
+      rows:
+        - 'w.dikotter-maos-great-famine 110: 1'
+        - 'w.dikotter-maos-great-famine 139: 2'
+        - 'via w.dikotter-maos-great-famine 110 n.13: 1'
+        - 'via w.dikotter-maos-great-famine 139 n.42: 2'
+    tags: [polity:prc, ok:fields-place, a:polity:prc, a:place:hong-kong, a:polity:ussr]
+  - id: cal.1961.china-leadership-75
+    when: '1960'
+    date: '1960'
+    place: shanghai
+    thread: china-famine
+    c: The plan allots each person in Shanghai 上海 4.5 kilos of meat in ration tickets in 1960, against some twenty kilos eaten a head in 1953; much less in fact to be had.
+    n: '[[w.dikotter-maos-great-famine]], 143. Made public: 2010. To check: Shanghai Municipal Archives, 1961, B29-2-980, p. 143 (cited by [[w.dikotter-maos-great-famine]], 143 n.65). Check: the day.'
+    src:
+      c: 25333b89
+      rows:
+        - 'w.dikotter-maos-great-famine 143: all'
+        - 'via w.dikotter-maos-great-famine 143 n.65: all'
+    tags: [polity:prc, vis:only:prc, a:place:shanghai]
+  - id: cal.1961.china-leadership-76
+    when: '1960'
+    date: '1960'
+    place: shanghai
+    thread: china-famine
+    c: Some 50,000 officials came to conferences in Shanghai 上海 in 1958, 100,000 in 1960, lodged in state hotels and fed at state banquets, the Donghu Hotel charging for nothing; roughly one high-level conference a day in 1960, some lasting over a month.
+    n: '[[w.dikotter-maos-great-famine]], 193. Made public: 2010. To check: Shanghai Municipal Archives, 1961, B50-2-324, pp. 15–24 (cited by [[w.dikotter-maos-great-famine]], 193 n.7). Check: the day.'
+    src:
+      c: a088aa47
+      rows:
+        - 'w.dikotter-maos-great-famine 193: all'
+        - 'via w.dikotter-maos-great-famine 193 n.7: all'
+    tags: [polity:prc, vis:only:prc, a:place:shanghai]
+  - id: cal.1960.china-agriculture
+    when: '1960'
+    date: '1960'
+    thread: china-agriculture
+    c: Fujian 福建. Lianjiang 連江 county's Aojiang 鰲江 commune draws 394,332 unpaid workdays from January to October 1960, 31.8 a laborer; in Ningde 寧德 county the Liudu 六都 brigade bears 66,000, 40 percent of its year's workdays, 38 a laborer. Since spring the Chengmen 城門 commune of Minhou 閩侯 county has run four commune-wide drives; team cadres say they go where the brigade flag goes, and Duguo 杜國 brigade members that they now work by telephone and broadcast. In the Leap the Yantian 鹽田 commune of Xiapu 霞浦 county sows 556 dan of spring peanuts and gets back 224.58.
+    n: '[[w.yang-jisheng-mubei]], I, 589. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6). Check: the book gives no year for the Xiapu peanuts beyond the Great Leap.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-political-legal-3
+    when: '1960'
+    date: '1960'
+    place: longyan
+    thread: china-political-legal
+    also: [china-famine]
+    c: Longyan 龍岩, Fujian 福建. In the Leap the Shizhong 適中 commune ties up, hangs, beats, locks up, makes kneel, stops the meals of and struggles against people 1,938 times; 14 of those so treated kill themselves, and 60 die of their injuries and illness.
+    n: '[[w.yang-jisheng-mubei]], I, 590. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6). Check: the year; the book says only during the Great Leap (1958–60).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-agriculture-2
+    when: 1960, first half
+    date: '1960'
+    at: before 1960-01
+    thread: china-agriculture
+    c: Fujian 福建. The Leap goes on and boasting returns. Ningde 寧德 county's Liudu 六都 brigade, Qidu 七都 commune, sows 700 mu of wheat and reports 1,200. In Minqing 閩清 county the Yangtou 洋頭 brigade branch secretary, Dongqiao 東橋 commune, reports a team of 12 laborers piling 2,000 dan of manure in a day, sowing 20 mu of wheat, deep-ploughing 30 mu and cutting 25 dan of sweet potatoes. Members say not even immortals could; well-fed cadres with nothing to do sit at home writing false reports; in the Leap, results cheat superiors, grain cheats peasants, boasting is rewarded and truth criticized.
+    n: '[[w.yang-jisheng-mubei]], I, 589–90. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-organization
+    when: 1960, Jan.–Mar.
+    date: '1960'
+    at: before 1960-01
+    thread: china-organization
+    c: Fujian 福建. In January–March the provincial organs hold 266 meetings with lower cadres (1,519 days, 28,359 people in all), 145 on-the-spot meetings (819 days, 16,015 people), 107 telephone conferences and 25 broadcast rallies. Those above want material much, fast, detailed and complete; those below answer by looking, estimating, inferring and boasting. Nanjing 南靖 county receives in the quarter 2,492 documents from provincial bodies, 3,134 from prefectural ones and 847 telegrams from both, and sends out 784.
+    n: '[[w.yang-jisheng-mubei]], I, 590. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6).'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1960.china-economy-11
+    when: '1960'
+    date: '1960'
+    thread: china-economy
+    c: Fujian 福建. Farm output value is 921 million yuan, 18.7 percent under 1957's; oil crops are 29.3 percent under 1957 and below 1949; sugar cane, 663.3 million kg, is nearly half 1957's. Grain is 850 million kg below 1957 while net state procurement is 140 million kg above, 27.2 percent of output (16.8 in 1957, 31.9 in 1959); the ration a head is 215 kg (294 in 1957, 240 in 1959).
+    n: '[[w.yang-jisheng-mubei]], I, 590–91. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6). Check: the page prints the oil-crop output as 66億公斤, evidently a slip; not given.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-famine-31
+    when: 1960, Jan.–Nov.
+    date: '1960'
+    at: before 1960-01
+    place: longyan
+    thread: china-famine
+    c: Longyan 龍岩 prefecture, Fujian 福建. Of 1.85 million people in nine counties, unnatural deaths from January to November, beyond a normal death rate of 1 percent, number 38,644, 2.08 percent; in Wuping 武平, the worst county, 5.96 percent.
+    n: '[[w.yang-jisheng-mubei]], I, 591. Made public: 2001 (Lin Qiang''s article, from which the book excerpts its section, I, 589 n.6). To check: Lin Qiang 林強, "Tianzai hu? Renhuo hu? Fujian dayuejin yundong zai renshi" 天災乎？人禍乎？——福建「大躍進」運動再認識, *Fujian dangshi yuekan* 2001 no. 1 (cited by [[w.yang-jisheng-mubei]], I, 589 n.6).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-agriculture-3
+    when: '1960'
+    date: '1960'
+    thread: china-agriculture
+    c: Guizhou 貴州. Grain output falls to 6.323 billion jin; state procurement takes 52.1 percent of it, leaving 215 jin of raw grain a head, the lowest since 1949.
+    n: '[[w.yang-jisheng-mubei]], I, 563. Made public: 1992 (the Guizhou grain gazetteer, as the book cites it, I, 563 n.7). To check: Guizhou Provincial Gazetteer Compilation Committee, *Guizhou sheng zhi: liangshi zhi* 貴州省志·糧食志 (Guiyang: Guizhou renmin chubanshe, 1992) (cited by [[w.yang-jisheng-mubei]], I, 563 n.7).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960.china-famine-32
+    when: '1960'
+    date: '1960'
+    thread: china-famine
+    c: 'Anhui 安徽. The household-registration offices'' county figures show 1.92 million unnatural deaths in the year, the highest rates in Taihe 太和, Wuwei 無為, Xuancheng 宣城, Bo 亳, Su 宿, Fengyang 鳳陽, Fuyang 阜陽, Feidong 肥東, Wuhe 五河, Susong 宿松, Suixi 濉溪, Lingbi 靈璧, Guoyang 渦陽 and Quanjiao 全椒. Wang Weizhi 王維志 of the Public Security Ministry, from the provinces'' returns, has eleven counties over 100 deaths per thousand: Wuwei 182.30, Taihe 174.79, Xuancheng 163.10, Bo 162.38, Su 144.32, Fengyang 136.04, Fuyang 125.57, Feidong 124.89, Dingyuan 定遠 118.45, Wuhe 116.70 and Chao 巢 101.23.'
+    n: '[[w.yang-jisheng-mubei]], I, 337–38 (Wang Weizhi''s notebook, and the registration figures). Made public: 2008. To check: Wang Weizhi, notebook of the time, copied by Yang Jisheng with his leave (cited by [[w.yang-jisheng-mubei]], I, 338 n.108). Names: Wang Weizhi.'
+    gloss: 'Commentary. Yang Jisheng (2008): the figures the provinces reported are evidently held down, as Liang Zhiyuan''s inquiry in Bo county shows ([[w.yang-jisheng-mubei]], I, 338).'
+    tags: [polity:prc, vis:only:prc, name:wang-weizhi, ok:fields-place]
+  - id: cal.1960.china-famine-33
+    when: '1960'
+    date: '1960'
+    place: huzhu
+    thread: china-famine
+    c: Huzhu 互助 county, Qinghai 青海, Danma 丹麻 commune. Qi Yuanfa 戚元法, head of the Hongshan 紅山 team, where 51 of 117 have starved, takes seven members by night to steal several hundred jin of the brigade's barley, cooks it and carries it from house to house. Police seize him as a "bad element" for three months in the county training team; members see him off, one over 60 asking that he not be harmed. He dies there after a month; only 18 of the team survive.
+    n: '[[w.yang-jisheng-mubei]], I, 594. Made public: 2010 (Yin Shusheng''s article; see [[cal.1960.china-leadership-112]]). Check: the year; the book sets the case among the county''s arrests of 1959 and 1960. Names: Qi Yuanfa.'
+    tags: [polity:prc, vis:only:prc, name:qi-yuanfa]

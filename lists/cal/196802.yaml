@@ -4276,12 +4276,14 @@ entries:
     place: paris
     thread: west-germany
     also: [france, franco-german-relations]
-    time_range: ['1968-02-15T11:00Z', '1968-02-15T13:00Z']
-    time_band: workday midday
-    time_zone: Europe/Paris
     c: 'Plan of de Gaulle''s toast to Chancellor Kiesinger at lunch: no meeting of two states'' leaders can now be light; the world too tense (Vietnam, the Middle East, two rival hegemonies, Europe''s development, money and trade, Germany split in three, the underdeveloped, federations breaking up); the two now better aware of their solidarity and duty to act together; peace is the chance of both; esteem and friendship.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 15, 1968, plan of a toast to Kiesinger, and 1968 n.12. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Kiesinger. Check: the place; whether the toast was given as planned.'
     tags: [name:de-gaulle-charles, name:kiesinger-kurt-georg, ok:fields-time, a:polity:de]
+    time_range:
+      - 1968-02-15T11:00Z
+      - 1968-02-15T13:00Z
+    time_band: workday midday
+    time_zone: Europe/Paris
   - id: cal.1968-02-16.draft
     when: Feb. 16
     date: '1968-02-16'
@@ -9214,7 +9216,7 @@ entries:
   - id: cal.1968-02.china-leadership-6
     when: Feb., late
     date: 1968-02
-    at: before 1968-02-19
+    at: before 1968-02-20
     thread: china-class-ranks
     c: The Guangxi preparatory group twice in a week issues its "Notice on setting up prefecture, city and county revolutionary committees".
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. Made public: [[w.guangxi-wenge-dashi-nianbiao]] (1990; marking not seen). To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45). Check: whether [[w.guangxi-wenge-dashi-nianbiao]] prints the act; if not, the next in line is [[w.yang-jisheng-tiandi-fanfu]], I, 507 (2016; marking not seen).'
@@ -10024,7 +10026,7 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 210. Names: Nixon, Buchanan.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1968-02.king-poor-peoples-2
-    when: Feb., early
+    when: Feb., early, before the 8th
     date: 1968-02
     at: before 1968-02-08
     place: washington
@@ -10061,3 +10063,10 @@ entries:
     c: Reports of SCLC's troubles do not ease the Johnson Administration's fears, and it begins planning how to meet King's demonstrators when they reach Washington in April.
     n: '[[w.garrow-fbi-and-martin-luther]], 185. Names: Johnson, Martin Luther King.'
     tags: [name:johnson-lyndon-b, name:king-martin-luther-jr, a:place:washington]
+  - id: cal.1968.assassination-3
+    when: Feb.
+    date: 1968-02
+    thread: assassination
+    c: A team of forensic pathologists appointed by Attorney General Ramsey Clark examines the autopsy X-rays and photographs and finds that two bullets struck the President from behind; it does not publish them or explain its basis in a public hearing.
+    n: '[[w.hsca-final-report]], 42. Made public: [[w.hsca-final-report]] (1979). Names: Ramsey Clark, Kennedy. Check: the date of the panel''s report. Check: the month.'
+    tags: [name:clark-ramsey, name:kennedy-john-f]

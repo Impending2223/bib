@@ -8593,12 +8593,14 @@ entries:
     also: [middle-east-six-day-war-aftermath, israel]
     follows:
       - cal.1967-10-16.morocco
-    time_range: ['1967-10-17T23:00Z', '1967-10-18T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: Riad arrives early at Robert Anderson's dinner for Arabs, fresh from a meeting of Moroccans, Kuwaitis, Lebanese, Libyans, Saudis and others. They were astonished to learn through Moroccan channels of Rusk's word on Skyhawks and think U.S. military aid to Israel while it holds Arab land would be "fatal" to relations with the Arabs. The Russian equipment is not as good as Skyhawks nor as plentiful as reported, Riad adds, and Egypt has no one to operate such equipment well. Anderson finds Riad more vehement than ever. Iraq's Pachachi later calls him in the same tone.
     n: '[FRUS 1964–68, XIX, doc. 479](https://history.state.gov/historicaldocuments/frus1964-68v19/d479). Made public: FRUS 1964–68, XIX (2004). Names: Riad, Anderson, Rusk, Pachachi. Check: the place.'
     tags: [name:riad-mahmoud, name:anderson-robert-b, name:rusk-dean, name:pachachi-adnan-m, a:polity:il, a:polity:uar, a:polity:iq, a:polity:lb, a:polity:ma, a:polity:ussr]
+    time_range:
+      - 1967-10-17T23:00Z
+      - 1967-10-18T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1967-10-17.egypt-2
     when: Oct. 17
     date: '1967-10-17'
@@ -15788,11 +15790,10 @@ entries:
   - id: cal.1967-10-29.king
     when: Oct. 29
     date: '1967-10-29'
+    time: 1967-10-30T03:00Z
+    time_approx: true
     place: puerto-vallarta
     thread: king
-    time: '1967-10-30T03:00Z'
-    time_approx: true
-    time_zone: America/Mexico_City
     c: Puerto Vallarta, a bar. Ray goads a group of black men, goes to fetch a pistol and tells Irma Morales that he wants to kill them.{1} It is a Sunday; when the men leave he wants to go after them, and drops it when Morales speaks of the police.{2} He arrives about 9 p.m.; the men are sailors on a private yacht. Morales is reported to tell of it in 1968.{3}
     n: '[[w.report-of-the-department]], 96; [[w.hsca-final-report]], 328; [[w.hsca-final-report]], 328–29 (the Casa Susana). (Morales, whose true name was Manuela Aguirre Medrano, was his companion there.) Made public: [[w.report-of-the-department]] (1977). Check: the House committee, 329, reports Morales telling it that a black sailor stumbled and touched her, that Galt was angered at the touch and not the man''s race, and that he never spoke to her of blacks. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 96). Names: Ray, Irma Morales.'
     src:
@@ -15802,6 +15803,7 @@ entries:
         - 'w.hsca-final-report 328: 3'
         - 'w.hsca-final-report 328–29: 1, 2'
     tags: [name:ray-james-earl, name:irma-morales, a:place:puerto-vallarta]
+    time_zone: America/Mexico_City
   - id: cal.1967-10-29.elections-1968-3
     when: Oct. 29
     date: '1967-10-29'
@@ -17233,7 +17235,7 @@ entries:
     n: '[[w.macv-command-history-1967]], 407. See [[cal.1967-10-14.vietnam-air-war]]. Names: Sharp. Check: the day.'
     tags: [name:sharp-u-s-grant]
   - id: cal.1967-10.thailand
-    when: Oct., early
+    when: Oct., early, before the 4th
     date: 1967-10
     at: before 1967-10-04
     place: bangkok
@@ -18228,7 +18230,7 @@ entries:
   - id: cal.1967-10.latin-america-dominican-republic
     when: Oct., late
     date: 1967-10
-    at: before 1967-10-31
+    at: before 1967-10-21
     place: santo-domingo
     thread: latin-america-dominican-republic
     c: The Wessinista PQD asks the central electoral board for recognition as a political party, asserting that it has presented 125,000–150,000 signatures.
@@ -18289,3 +18291,13 @@ entries:
     c: Harrison reports that SCLC has part in a $60,000 program to train unemployed Atlanta Negroes in grocery stores. The FBI sends Labor Under Secretary James J. Reynolds its April 10 monograph on King. Reynolds says the agreement cannot be nullified but appreciates the information. The FBI tells the White House on Nov. 8.
     n: '[[w.garrow-fbi-and-martin-luther]], 183. To check: Moore (by Phil T. Basher) to Sullivan, "Martin Luther King, Jr., SM-C," Nov. 7, 1967, 100-106670-3138 (cited by [[w.garrow-fbi-and-martin-luther]], 183 n.17). Names: James A. Harrison, James J. Reynolds, Martin Luther King.'
     tags: [name:james-a-harrison, name:reynolds-james-j, name:king-martin-luther-jr, a:place:atlanta]
+  - id: cal.1967.assassination-2
+    when: Oct.
+    date: 1967-10
+    thread: assassination
+    also: [cuba]
+    c: The National Enquirer prints an article by a British freelancer, Comer Clark, which quotes Castro as having heard that Oswald, at the Cuban consulate in Mexico City in September 1963, vowed to kill the President.
+    n: '[[w.hsca-final-report]], 121–22. Made public: [[w.hsca-final-report]] (1979). Check: the day, not given. Castro told the committee in 1978 that there had never been an interview with Clark (122). To check: National Enquirer, 1967 (cited by [[w.hsca-final-report]], 121 n.152). Names: Clark, Castro, Oswald, Kennedy. Check: the month.'
+    gloss:
+      - 'Committee (1979): a reported threat should not have been taken seriously, given how Oswald behaved at the consulate ([[w.hsca-final-report]], 122).'
+    tags: [name:comer-clark, name:castro-fidel, name:oswald-lee-harvey, ok:fields-place, a:place:mexico-city]

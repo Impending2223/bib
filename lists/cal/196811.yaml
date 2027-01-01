@@ -2266,15 +2266,15 @@ entries:
   - id: cal.1968-11-05.elections-1968-nixon-12
     when: Nov. 6
     date: '1968-11-06'
+    time: 1968-11-06T07:30Z
     place: new-york
     thread: elections-1968-nixon
     follows:
       - cal.1968-11-05.elections-1968-nixon-11
-    time: '1968-11-06T07:30Z'
-    time_zone: America/New_York
     c: At 2:30 a.m. Nixon sends for Haldeman, Mitchell, Finch and Chotiner, but does not come out to meet them until three, while the networks and large newspapers still call the election a toss-up.
     n: '[[w.black-richard-m-nixon]], 557. Names: Nixon, Haldeman, Mitchell, Finch, Chotiner.'
     tags: [name:nixon-richard-m, name:haldeman-h-r, name:mitchell-john-n, name:finch-robert-h, name:chotiner-murray-m]
+    time_zone: America/New_York
   - id: cal.1968-11-05.elections-1968-6-2
     when: Nov. 5
     date: '1968-11-05'
@@ -2804,7 +2804,8 @@ entries:
     date: '1968-11-06'
     place: new-york-city
     thread: elections-1968-nixon
-    follows: cal.1968-11-06.elections-1968-nixon-4
+    follows:
+      - cal.1968-11-06.elections-1968-nixon-4
     c: The Nixons go home to a nearly empty refrigerator, Manolo Sanchez out for the afternoon, and celebrate with canned soup and scrambled eggs; Nixon, in his study, plays *Victory at Sea* so loud that, he says later, "everybody on Fifth Avenue" could hear it.{1} The daughters make lunch, the Sanchezes being away taking their oaths as American citizens.{2}
     n: '[[w.farrell-richard-nixon]], 346; [[w.black-richard-m-nixon]], 560 (Victory at Sea; The daughters make lunch, the Sanchezes …); [[w.nixon-rn]], 335. Check: Nixon, RN, 335, has bacon and eggs for the meal. Names: Nixon, Manolo Sanchez, Sanchez.'
     src:
@@ -3478,12 +3479,14 @@ entries:
     thread: conservation
     follows:
       - cal.1968-11-12.conservation
-    time_range: ['1968-11-13T00:00Z', '1968-11-13T03:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: 'The Laurance Rockefellers'' home, evening. The Beautification Committee, thirty at the meeting and dinner, for its last: Laurance Rockefeller shows a watercolor rendering for "The Look Out," a landscaped high place under live oaks on the grounds of the LBJ Library in Austin, with benches, the Committee''s gift to Mrs. Johnson, who is to be its architect. Mrs. Johnson thanks the Committee.'
     n: '[[w.johnson-white-house-diary]], 736–37 (Lady Bird Johnson''s account). The order: after [[cal.1968-11-12.conservation]], the diary''s order alone ([[w.johnson-white-house-diary]], 735–36, 736–37, under the day''s heading). Names: Laurance Rockefeller, Lady Bird Johnson.'
     tags: [name:rockefeller-laurance-s, name:johnson-lady-bird, state:tx, city:austin, a:place:austin]
+    time_range:
+      - 1968-11-13T00:00Z
+      - 1968-11-13T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1968-11-12.china-leadership
     when: Nov. 12
     date: '1968-11-12'
@@ -6067,7 +6070,7 @@ entries:
   - id: cal.1968-11.elections-1968-nixon-6
     when: Nov., early
     date: 1968-11
-    at: after 1968-11-01
+    at: before 1968-11-01
     thread: elections-1968-nixon
     also: [press]
     c: 'Warren Unna, *Washington Post*: "Periodically Agnew refers to the things he learns as he ''talks'' to people around the country. Maybe he does it by lip reading from afar."'
@@ -6514,3 +6517,23 @@ entries:
     c: The CCP Central Committee stipulates that China will no longer congratulate the CPSU on the October Revolution anniversary and will send only 20 cadres of director-general rank or below from ministries to the Soviet embassy's reception, none from its International Liaison Department. By then the two parties have broken off all contacts.
     n: '[[w.danhui-1959-1973]], 243. Made public: [[w.danhui-1959-1973]], 243 (2018). Check: the day.'
     tags: [polity:prc, polity:ussr, a:polity:prc]
+  - id: cal.1968.china-leadership-73
+    when: Nov.
+    date: 1968-11
+    thread: china-class-ranks
+    also: [china-ninth-congress, china-propaganda]
+    c: Li Guangtian 李廣田, the writer, president of Yunnan University 雲南大學, drowns himself.
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 613. Made public: [[w.yang-jisheng-tiandi-fanfu]], II, 613 (2016; marking not seen). Check: the month.'
+    src:
+      c: cfaa8ee7
+      rows:
+        - 'w.yang-jisheng-tiandi-fanfu II, 613: all'
+    tags: [polity:prc, ok:fields-place, a:place:yunnan]
+  - id: cal.1968.soviet-union-leadership-3
+    when: Nov.
+    date: 1968-11
+    place: moscow
+    thread: soviet-union-leadership
+    c: Moscow. The triumphal arch for 1812 is re-erected on Kutuzov Prospect, beside the Battle of Borodino panorama.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 279 n.147 (the editors). Check: the month.'
+    tags: [polity:ussr, a:place:moscow]

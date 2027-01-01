@@ -5655,12 +5655,14 @@ entries:
     date: '1966-05-12'
     thread: china-foreign
     also: [africa]
-    time_range: ['1966-05-12T11:00Z', '1966-05-12T14:00Z']
-    time_band: evening
-    time_zone: Asia/Shanghai
     c: Chen Yi 陈毅 receives Bakary Traoré 巴卡里·特拉奥雷, head of the Malian journalists' delegation, and gives him a dinner.
     n: '[[w.chen-yi-nianpu]], 1149. Names: Chen Yi.'
     tags: [polity:prc, polity:ml, name:chen-yi, ok:fields-place]
+    time_range:
+      - 1966-05-12T11:00Z
+      - 1966-05-12T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1966-05-12.china-leadership-4
     when: May 12
     date: '1966-05-12'
@@ -15726,7 +15728,7 @@ entries:
   - id: cal.1966-05.china-mao-cr-2
     when: May, late
     date: 1966-05
-    at: after 1966-05-16
+    at: before 1966-05-21
     place: hangzhou
     thread: china-mao-cr
     c: 'Mao tells Li Zhisui, a few days after the May 16 Circular is approved: let others stay busy with politics; we are going to take a rest. The party stays at Hangzhou. By Li Zhisui''s account.'
@@ -15982,7 +15984,7 @@ entries:
   - id: cal.1966-05.space
     when: May, early
     date: 1966-05
-    at: before 1966-05-16
+    at: before 1966-05-01
     place: washington
     thread: space
     also: [britain, europe-and-the-alliance]
@@ -16084,7 +16086,7 @@ entries:
   - id: cal.1966-05.romania
     when: May, late
     date: 1966-05
-    at: after 1966-05-13
+    at: before 1966-05-21
     place: bucharest
     thread: romania
     also: [vietnam-diplomacy]
@@ -16208,3 +16210,16 @@ entries:
     c: King spends several days at Miami's International Airport Hotel under Dade County detectives, who apparently bug his room, listen to his calls and get notes and receipts by break-in or "trash cover." The FBI's Miami office knows. Two weeks later FBI headquarters gets a list of what King and Bernard Lee left in their rooms. Copies are later in CIA files.
     n: '[[w.garrow-fbi-and-martin-luther]], 177–78. The order: after [[cal.1966-05-23.king]], [[w.garrow-fbi-and-martin-luther]], 177–78. To check: SAC Miami to Director, "Martin Luther King, Jr., SM-C," May 23 and June 7, 1966, 100-106670-2576 (cited by [[w.garrow-fbi-and-martin-luther]], 178 n.6). Names: Martin Luther King, Bernard Lee.'
     tags: [name:king-martin-luther-jr, name:bernard-lee, a:place:miami]
+  - id: cal.1966-05.republican-party-4
+    when: May
+    date: 1966-05
+    place: south-carolina
+    thread: republican-party
+    also: [elections-1966]
+    c: In Columbia for Thurmond's first campaign as a Republican, Nixon, told that the Dents' dog was run over as the family hurried to the hall, sends them another.{1} He speaks for Thurmond at a large gathering.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 309–10. Check: the day. Names: Nixon, Thurmond, Dent. Check: the month.'
+    src:
+      c: ea25be3d
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 309–10: 1, 2'
+    tags: [name:nixon-richard-m, name:thurmond-strom, name:dent-harry-s]

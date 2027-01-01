@@ -2428,12 +2428,14 @@ entries:
     thread: program
     follows:
       - cal.1964-06-04.white-house
-    time_range: ['1964-06-04T23:00Z', '1964-06-05T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: The home of Max Freedman, Washington. Johnson and Mrs. Johnson at a birthday supper for Bill Moyers, thirty, about twenty present.
     n: '[[w.johnson-white-house-diary]], 153 (Lady Bird Johnson''s account). The order: after [[cal.1964-06-04.white-house]], the diary''s order alone ([[w.johnson-white-house-diary]], 153, the urn, then "Later" the supper). Names: Johnson, Lady Bird Johnson, Moyers, Max Freedman.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:moyers-bill, a:place:washington, name:max-freedman]
+    time_range:
+      - 1964-06-04T23:00Z
+      - 1964-06-05T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1964-06-04.elections-1964-johnson
     when: June 4
     date: '1964-06-04'
@@ -2835,7 +2837,8 @@ entries:
     place: moscow
     thread: japan
     also: [soviet-union]
-    follows: cal.1964-06-04.soviet-union-3
+    follows:
+      - cal.1964-06-04.soviet-union-3
     c: 'Mikoyan on Japan: deal with individual firms; Nosaka warned of trouble, the party being run by its secretaries, not the Presidium of its Central Committee, and wrong to oppose the Moscow treaty and the strike; its friendship society is narrowed by the party, make it national, send literature, keep Novosti apart from TASS. Approved.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 826 (doc. 311, Malin''s notes). See [[cal.1964-06-04.soviet-union]]. Made public: 2003. Names: Mikoyan, Nosaka.'
     tags: [name:mikoyan-anastas, name:nosaka, polity:ussr, a:polity:jp, a:place:moscow]
@@ -2845,7 +2848,8 @@ entries:
     place: moscow
     thread: south-asia
     also: [soviet-union]
-    follows: cal.1964-06-04.japan
+    follows:
+      - cal.1964-06-04.japan
     c: 'Kosygin on India: every speech at the rally was for the Union of states not to break up; meetings friendly; the fight for the premiership sharp, the left at first speaking of Desai; the chief forces for friendship with Moscow. Romania: the press reported the talk with Home wrongly. Approved.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 826–27 (doc. 311, Malin''s notes: the meeting with Shastri; with Rusk on economic questions). See [[cal.1964-06-04.soviet-union]]. Made public: 2003. Names: Kosygin, Desai, Shastri, Rusk, Home.'
     tags: [name:kosygin-aleksei, name:desai-morarji-ranchhodji, name:shastri-lal-bahadur, name:rusk-dean, name:douglas-home-alec, polity:ussr, a:polity:in, a:place:moscow, a:polity:ro]
@@ -3250,12 +3254,14 @@ entries:
     place: washington
     thread: latin-america-argentina
     also: [oil]
-    time_range: ['1964-06-04T23:00Z', '1964-06-05T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: At McNamara's dinner the Argentine Minister of Defense, Suárez, called one of the 'moderates', tells Mann that the annulment is final, that 'renegotiation' cannot be said and 'open bidding' is needed, and speaks of returning the investments with interest; Mann tries to disabuse him, unsure that he did.
     n: '[FRUS 1964–68, XXXI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v31/d121) (and n.5). Made public: FRUS 1964–68, XXXI (2004). To check: telegram 1208 to Buenos Aires, June 5, 1964, and telegram 1267, June 23, 1964 (cited by FRUS 1964–68, XXXI, doc. 121 n.5). Names: McNamara, Suárez, Mann. Check: the place.'
     tags: [name:mcnamara-robert-s, name:suarez, name:mann-thomas-c]
+    time_range:
+      - 1964-06-04T23:00Z
+      - 1964-06-05T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1964-06-04.indonesia
     when: June 4
     date: '1964-06-04'
@@ -7467,9 +7473,6 @@ entries:
     follows:
       - cal.1964-06-09.civil-rights-bill-4
       - cal.1964-06-09.civil-rights-bill-6
-    time_range: ['1964-06-09T23:00Z', '1964-06-10T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: 'Humphrey at dinner at the Monocle with Andrew Glass of the *New York Herald Tribune* while Byrd speaks: one vote to spare for cloture, Engle counted.'
     n: '[[w.whalen-longest-debate]], 196; [[w.risen-bill-of-the-century]], 226 (Humphrey to dinner at the Monocle with Andrew Glass while Byrd speaks; then the telephones through the night; Williams and Curtis pass word for cloture; no word from Edmondson, Yarborough and Cannon by 1 a.m.). The order: after [[cal.1964-06-09.civil-rights-bill-6]], [[w.risen-bill-of-the-century]], 226 ("As Byrd settled into his one-man filibuster, the Senate emptied. Humphrey went off to dinner"). See [[cal.1964-06-09.civil-rights-bill]]. Names: Humphrey, Byrd, Engle.'
     src:
@@ -7479,6 +7482,11 @@ entries:
         - 'via x.undated.whalen-interviews-1981-84: all'
         - 'w.risen-bill-of-the-century 226: ?'
     tags: [name:humphrey-hubert-h, name:byrd-robert-c, name:engle-clair]
+    time_range:
+      - 1964-06-09T23:00Z
+      - 1964-06-10T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1964-06-09.democratic-party
     when: June 9
     date: '1964-06-09'
@@ -19804,12 +19812,14 @@ entries:
     thread: soviet-union-consular
     follows:
       - cal.1964-06-23.soviet-union-consular
-    time_range: ['1964-06-23T16:00Z', '1964-06-23T18:00Z']
-    time_band: workday midday
-    time_zone: America/New_York
     c: Johnson apparently decides at the Tuesday lunch not to press for Senate action on the Consular Convention until early next year.
     n: '[FRUS 1964–68, XIV, doc. 37](https://history.state.gov/historicaldocuments/frus1964-68v14/d37) n.3. Made public: FRUS 1964–68, XIV (2001). Names: Johnson. Check: FRUS says the President apparently decided it there.'
     tags: [name:johnson-lyndon-b, a:polity:ussr]
+    time_range:
+      - 1964-06-23T16:00Z
+      - 1964-06-23T18:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1964-06-23.italy
     when: June 23
     date: '1964-06-23'
@@ -25069,7 +25079,7 @@ entries:
     n: 'As told in Johnson''s letter to Wilson, [FRUS 1964–68, XXVI, doc. 102](https://history.state.gov/historicaldocuments/frus1964-68v26/d102) ("the negotiating track that broke off in Tokyo last June"). Names: none given. Check: the meeting and its parties.'
     tags: [a:polity:my, a:polity:ph, a:place:tokyo, a:polity:id]
   - id: cal.1964-06.civil-rights-bill
-    when: June, middle
+    when: June, middle, before the 18th
     date: 1964-06
     at: before 1964-06-18
     thread: civil-rights-bill
@@ -25078,7 +25088,7 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 218. To check: Charles and Barbara Whalen, *The Longest Debate* (1985), 213 (cited by [[w.carter-politics-of-rage-1995]], 218 n.96). Made public: Carter, *The Politics of Rage* (1995). Names: Goldwater, Curtis.'
     tags: [name:goldwater-barry-m, name:curtis-carl-t]
   - id: cal.1964-06.mississippi-3
-    when: June, late
+    when: June, late, after the 21st
     date: 1964-06
     at: after 1964-06-21
     place: jackson
@@ -25329,7 +25339,7 @@ entries:
   - id: cal.1964-06.elections-1964-scranton-9
     when: June, early
     date: 1964-06
-    at: before 1964-06-10
+    at: before 1964-06-01
     thread: elections-1964-scranton
     c: Harrisburg. Mary Scranton, so strongly against a race all winter, has begun to think a mission against Goldwater a matter of duty.
     n: '[[w.novak-agony-of-the-g]], 420. Names: Mary Scranton, Goldwater.'
@@ -25644,3 +25654,31 @@ entries:
     n: '[FRUS 1964–68, XXXI, doc. 73](https://history.state.gov/historicaldocuments/frus1964-68v31/d73). Made public: FRUS 1964–68, XXXI (2004). The order: after [[cal.1964-06-30.latin-america-costa-rica]], [FRUS 1964–68, XXXI, doc. 73](https://history.state.gov/historicaldocuments/frus1964-68v31/d73) (its order in the memorandum). See [[cal.1964-06-30.latin-america-costa-rica]]. Names: Mann, Kennedy, Artime, Ray, Orlich.'
     tags: [name:mann-thomas-c, name:kennedy-john-f, name:artime-manuel, name:manolo-ray, name:orlich-bolmarcich-francisco-jose, a:polity:cu]
     time_zone: America/New_York
+  - id: cal.1964.assassination-3
+    when: June
+    date: 1964-06
+    thread: assassination
+    c: Banister dies, leaving extensive files;{2} later in the year the Louisiana State Police buy them from his widow.{4} By Joseph Cambre of the State Police, no file is on Oswald, but the Fair Play for Cuba Committee file holds newspaper clippings and the transcript of a radio program Oswald appeared on.{5} The files are later destroyed, the State Police superintendent ordering all files burned that are not public record or pertinent to open criminal inquiries.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '3'
+    n: '[[w.hsca-final-report]], 146. Made public: [[w.hsca-final-report]] (1979). Names: Banister, Cambre, Oswald. Check: the month.'
+    src:
+      c: af3f4a4d
+      rows:
+        - 'w.hsca-final-report 146: 2, 4, 5, 6'
+        - 'via w.hsca-final-report 146 n.238: 2'
+        - 'via w.hsca-final-report 146 n.240: 5'
+        - 'via w.hsca-final-report 146 n.241: 5'
+    tags: [name:guy-banister, name:joseph-cambre, name:oswald-lee-harvey, state:la, ok:fields-place, a:place:louisiana, a:polity:cu]
+  - id: cal.1964.china-army-2
+    when: June
+    date: 1964-06
+    thread: china-army
+    also: [china-mao]
+    c: About June, Lin Biao 林彪, briefed by Yang Chengwu 杨成武, deputy chief of the general staff, on Mao's talk of strategic defense, is much upset, linking it to Mao's other talk of vigilance against people of Khrushchev's kind in the party, and fears he cannot keep pace with Mao in seeing the Soviet Union as a threat.
+    n: '[[w.danhui-1959-1973]], 96. Made public: [[w.danhui-1959-1973]], 96 (2018). To check: [[w.yao-luo-ruiqing-zhuan-a]], 476–77 (cited by [[w.danhui-1959-1973]], 94 n.19, as Wang Yao and Li Mingzhe). Names: Lin Biao, Yang Chengwu, Mao Zedong. Check: the day.'
+    tags: [polity:prc, name:lin-biao, name:yang-chengwu, name:mao-zedong, a:polity:ussr]

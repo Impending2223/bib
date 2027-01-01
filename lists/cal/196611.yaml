@@ -3118,12 +3118,14 @@ entries:
     date: '1966-11-07'
     thread: elections-1966
     also: [california]
-    time_range: ['1966-11-07T14:00Z', '1966-11-07T17:00Z']
-    time_band: pre-work morning
-    time_zone: America/Los_Angeles
     c: California. Brown breakfasts with precinct workers in Los Angeles, speaks at a noon rally in San Francisco, shakes hands at a factory gate in Santa Clara, and, hoarse, at a hastily arranged rally in Sacramento asks whether Reagan has ever done anything for California.
     n: '[[w.rarick-california-rising]], 361 and n. 74. To check: "Brown Presses Late Drive," Sacramento Bee, Nov. 7, 1966, 1 (cited by [[w.rarick-california-rising]], 361 n.74); "Candidates Wait for Results after Furious Finishes," Sacramento Bee, Nov. 8, 1966, 1 (cited by [[w.rarick-california-rising]], 361 n.74). Names: Brown, Reagan.'
     tags: [ok:fields-time, state:ca, name:brown-edmund-g, name:reagan-ronald, a:place:california, a:place:los-angeles, a:place:san-francisco, a:place:santa-clara-cuba, a:place:sacramento]
+    time_range:
+      - 1966-11-07T14:00Z
+      - 1966-11-07T17:00Z
+    time_band: pre-work morning
+    time_zone: America/Los_Angeles
   - id: cal.1966-11-08.elections-1966
     when: Nov. 8
     date: '1966-11-08'
@@ -14775,7 +14777,7 @@ entries:
   - id: cal.1966-11.morocco
     when: Nov., early
     date: 1966-11
-    at: after 1966-11-01
+    at: before 1966-11-01
     thread: morocco
     follows:
       - cal.1966-07-23.morocco
@@ -15129,7 +15131,7 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 216. Check: the date. Names: Goldwater, Nixon, Reagan.'
     tags: [name:goldwater-barry-m, name:nixon-richard-m, name:reagan-ronald]
   - id: cal.1966-11.maryland
-    when: Nov., the last week
+    when: Nov., the campaign's last week
     date: 1966-11
     at: after 1966-11-01
     thread: maryland

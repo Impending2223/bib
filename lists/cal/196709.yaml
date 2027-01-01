@@ -10955,12 +10955,14 @@ entries:
     place: new-york-city
     thread: soviet-union
     also: [testing-npt, testing-missile-talks, middle-east-six-day-war-aftermath]
-    time_range: ['1967-09-25T23:00Z', '1967-09-26T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: Rusk and Gromyko, at their opening dinner in New York, discuss the nonproliferation treaty, ABMs and the Middle East. Gromyko indicates that the two might inaugurate civil air flights in October. Rusk shows him a news-ticker report of a Soviet scientist's remarks in Belgrade on U.S.–Soviet cooperation in exploring other planets.
     n: '[FRUS 1964–68, XIV, doc. 247](https://history.state.gov/historicaldocuments/frus1964-68v14/d247) (the telegram of Sept. 27''s talk; n.2, telegram Secto 5 of Sept. 26 on the dinner); [FRUS 1964–68, XXXIV, doc. 60](https://history.state.gov/historicaldocuments/frus1964-68v34/d60) (the clipping shown "on Monday"). Made public: FRUS 1964–68, XXXIV (1999) and XIV (2001). To check: telegram Secto 5 from New York, Sept. 26 (cited by FRUS 1964–68, XIV, doc. 247 n.2). Names: Rusk, Gromyko.'
     tags: [name:rusk-dean, name:gromyko-andrei, a:place:new-york-city, a:place:belgrade]
+    time_range:
+      - 1967-09-25T23:00Z
+      - 1967-09-26T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1967-09-25.israel
     when: By Sept. 25
     date: '1967-09-25'
@@ -14620,7 +14622,7 @@ entries:
     n: '[FRUS 1964–68, XXIV, doc. 391](https://history.state.gov/historicaldocuments/frus1964-68v24/d391) (n.2). Made public: FRUS 1964–68, XXIV (1999). Check: the days.'
     tags: [a:polity:ng]
   - id: cal.1967-09.intelligence-2
-    when: Sept., late
+    when: Sept., late, after the 27th
     date: 1967-09
     at: after 1967-09-27
     place: washington
@@ -14896,3 +14898,14 @@ entries:
     c: 'The report on China''s parties in 1966–67: Albania its ally, the Belgian party its chief bulwark in western Europe, tiny subsidized splinters in Britain, France, Italy, Spain, Portugal, Australia, the Netherlands, Greece and Sweden; also pro-Chinese, the parties of New Zealand, Malaya, Thailand, Ceylon and Burma, Nepal''s Leftists and Pakistan''s underground party.'
     n: '[[w.danhui-1959-1973]], 191 n.2. Made public: [[w.danhui-1959-1973]], 191 n.2 (2018).'
     tags: [polity:us, polity:prc, ok:fields-place, a:polity:prc, a:polity:al, a:polity:uk, a:polity:fr, a:polity:it, a:polity:es, a:polity:pt, a:polity:au, a:polity:nl, a:polity:gr, a:polity:se, a:polity:nz, a:polity:th, a:polity:lk, a:polity:bu, a:polity:np, a:polity:pk, a:polity:be]
+  - id: cal.1967.china-leadership-103
+    when: Sept.
+    date: 1967-09
+    thread: china-wuhan
+    c: 'A party secretary of the Central Institute of the Nationalities on Lin Jie''s arrest: "a political frame-up."'
+    n: '[[w.macfarquhar-maos-last-revolution]], 235. Made public: [[w.macfarquhar-maos-last-revolution]], 235 (2006). Circulated in China: [[w.bingtuan-pan-zinian-wu-chuanqi]], 7 (a Red Guard compilation of posters, 1967; cited by [[w.macfarquhar-maos-last-revolution]], 235 n.59). To check: [[w.bingtuan-pan-zinian-wu-chuanqi]], 7 (cited by [[w.macfarquhar-maos-last-revolution]], 235 n.59). Names: Lin Jie. Check: the date; the book (235) gives none: after Lin Jie''s arrest (known by Sept. 5), a few days after he was called a revolutionary leftist. Check: the month.'
+    src:
+      c: 758ea411
+      rows:
+        - 'w.macfarquhar-maos-last-revolution 235: all'
+    tags: [polity:prc, vis:only:prc, name:lin-jie]

@@ -2207,7 +2207,8 @@ entries:
     place: washington
     thread: portugal
     also: [angola]
-    follows: cal.1964-03.angola
+    follows:
+      - cal.1964-03.angola
     c: 'Rusk, McNamara, Attorney General Kennedy, McCone, McGeorge Bundy and U. Alexis Johnson on policy toward Portugal''s African territories. Rusk: a course not declassified would break with Africa''s peaceful self-determination, by which most new states came; Portugal is an ally, the Azores base to be held; back a political program with choices, such as a Lusitanian commonwealth with Brazil.'
     n: '[FRUS 1964–68, XXIV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v24/d419) (memorandum for the record; Secret, Eyes Only; prepared by Jessup May 5). 90 percent of new nations non-violently, Algeria and Indonesia excepted. Made public: FRUS 1964–68, XXIV (1999). Names: Rusk, McNamara, Kennedy, McCone, Bundy, Johnson.'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:kennedy-robert-f, name:mccone-john-a, name:bundy-mcgeorge, name:johnson-u-alexis, a:polity:pt, a:polity:br]
@@ -2251,7 +2252,8 @@ entries:
     place: washington
     thread: portugal
     also: [angola, intelligence, congo]
-    follows: cal.1964-05-04.portugal-4
+    follows:
+      - cal.1964-05-04.portugal-4
     part_of: cal.1964-05-04.portugal
     c: 'Decided: approach Adoula, with a non-violent political program for Roberto''s government in exile, letters of instruction to Ambassador Godley and others; consider an OAU statement against Soviet and Chinese intrusion; check Radziwill''s report that Salazar hinted at flexibility, perhaps through Ambassador Anderson; sound Brazil''s new government. Rusk: Spain''s Foreign Minister has long urged Portugal to be realistic, without effect.'
     n: '[FRUS 1964–68, XXIV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v24/d419) (memorandum for the record; Secret, Eyes Only; prepared by Jessup May 5); [doc. 442](https://history.state.gov/historicaldocuments/frus1964-68v24/d442) (INR summary, part not declassified: Rusk, McNamara, Kennedy, McCone, Bundy and U. Alexis Johnson decide to explore the program with Adoula). Made public: FRUS 1964–68, XXIV (1999). Radziwill told Robert Kennedy. Rusk noted conversations of Nogueira with the Committee of Nine. The order: after [[cal.1964-05-04.portugal-4]], the printed order alone (FRUS 1964–68, XXIV, doc. 419). Names: Adoula, Godley, Radziwill, Salazar, Anderson, Rusk, Kennedy, Nogueira, McNamara, McCone, Bundy, U. Alexis Johnson, Roberto.'
@@ -13405,12 +13407,14 @@ entries:
     thread: poverty
     follows:
       - cal.1964-05-21.poverty-2
-    time_range: ['1964-05-21T16:00Z', '1964-05-21T18:00Z']
-    time_band: workday midday
-    time_zone: America/New_York
     c: 'Lick Branch School, Breathitt County. Mrs. Johnson lunches with the 25 children of the one-room school, a hot lunch for ten cents; presents a flag that flew over the Capitol and a set of encyclopedias; throws the switch on the school''s first electric lights. Marie Turner, the county superintendent: a teacher hardly ever stays longer than a year; a meal a day lifts the children.'
     n: '[[w.johnson-white-house-diary]], 142–44 (Lady Bird Johnson''s account). After [[cal.1964-05-21.poverty-2|the Robertsons'' house]]: "We trudged out of the hollow ... up to the highway and then up to Lick Branch School" ([[w.johnson-white-house-diary]], 142). Names: Lady Bird Johnson.'
     tags: [name:johnson-lady-bird]
+    time_range:
+      - 1964-05-21T16:00Z
+      - 1964-05-21T18:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1964-05-21.poverty-4
     when: May 21
     date: '1964-05-21'
@@ -14919,12 +14923,14 @@ entries:
     also: [libya]
     follows:
       - cal.1964-05-21.africa-wheelus
-    time_range: ['1964-05-23T10:00Z', '1964-05-23T12:00Z']
-    time_band: workday midday
-    time_zone: Africa/Tripoli
     c: Lightner lunches with the King and Queen and barely gets the main points in; the King obviously does not wish to discuss the negotiations, dwells on the many services Wheelus provides Libya, which public and officials ought to know more of, and hints strongly that the United States might before long deal with another, more tractable government.
     n: '[FRUS 1964–68, XXIV, doc. 57](https://history.state.gov/historicaldocuments/frus1964-68v24/d57) (n.3, Lightner''s report of May 25). Made public: FRUS 1964–68, XXIV (1999). To check: telegram 570 from Tripoli, May 25, 1964, State, Central Files (cited by FRUS 1964–68, XXIV, doc. 57 n.3). Names: Lightner, King Idris.'
     tags: [name:lightner-e-allan-jr, name:idris-i, ok:fields-place, a:place:wheelus, a:polity:ly, a:polity:us]
+    time_range:
+      - 1964-05-23T10:00Z
+      - 1964-05-23T12:00Z
+    time_band: workday midday
+    time_zone: Africa/Tripoli
   - id: cal.1964-05-23.laos
     when: May 23
     date: '1964-05-23'
@@ -16915,7 +16921,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [egypt, communist-parties-abroad]
-    follows: cal.1964-05-26.soviet-union-2
+    follows:
+      - cal.1964-05-26.soviet-union-2
     c: 'Khrushchev: Moscow often repeats dogmas to the Egyptian, Syrian and Iraqi Communists about religion, Islam, Arab nationalism and the Kurds; study Barzani, perhaps mediate for him as Nasser would for Aref; Bagdash''s slogan against Arab unity must be made flexible, or the Arabs will not be reached.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 823 (doc. 310, Malin''s notes: Nasser wishes both to keep up with Ben Bella and to lead the Arabs). See [[cal.1964-05-26.soviet-union]]. Made public: 2003. Names: Khrushchev, Barzani, Nasser, Bagdash, Ben Bella, Aref.'
     tags: [name:khrushchev-nikita-s, name:barzani-mustafa, name:nasser-gamal-abdel, name:bagdash, name:ben-bella-ahmed, polity:ussr, a:place:moscow, a:polity:sy, name:abdul-salam-aref]
@@ -16925,7 +16932,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [egypt]
-    follows: cal.1964-05-26.soviet-union-3
+    follows:
+      - cal.1964-05-26.soviet-union-3
     c: 'Gromyko: the welcome for Khrushchev had unheard-of enthusiasm, not turned to Nasser, whom Khrushchev says one should not set apart; no quarrels in the talks. Grechko: all Egypt met him, millions chanting; honor guards paraded at his own visit to the army; Nasser, Ben Bella and Aref sat like pupils round a teacher.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 823–24 (doc. 310, Malin''s notes: the Aswan speech on the understanding of revolution). See [[cal.1964-05-26.soviet-union]]. Made public: 2003. Names: Gromyko, Grechko, Khrushchev, Nasser, Ben Bella, Aref.'
     tags: [name:gromyko-andrei, name:grechko-andrei-a, name:khrushchev-nikita-s, name:nasser-gamal-abdel, name:ben-bella-ahmed, name:abdul-salam-aref, polity:ussr, a:polity:uar]
@@ -16935,7 +16943,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [egypt]
-    follows: cal.1964-05-26.soviet-union-4
+    follows:
+      - cal.1964-05-26.soviet-union-4
     c: 'Satyukov: the talks opened on anticommunism, how a country building socialism could pursue it; Ben Bella said the Communists had played no role through sectarianism, Nasser that his had called him a dictator and fought land reform; the visit ranks with the one to the United States. Khrushchev: friendship is not bought with credits.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 824 (doc. 310, Malin''s notes: Aref on the Communists used against nationalists; the address passing from "Mr. President" to "my comrade"). See [[cal.1964-05-26.soviet-union]]. Made public: 2003. Names: Satyukov, Ben Bella, Nasser, Aref, Khrushchev.'
     tags: [name:satyukov, name:ben-bella-ahmed, name:nasser-gamal-abdel, name:abdul-salam-aref, name:khrushchev-nikita-s, polity:ussr, a:polity:us]
@@ -16945,7 +16954,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [egypt]
-    follows: cal.1964-05-26.soviet-union-5
+    follows:
+      - cal.1964-05-26.soviet-union-5
     c: 'Adzhubei: the old slogan was not a rouble, not a dollar; one word of Nasser against Moscow and the Americans would pay a billion; dogmatism is rooted in the Soviet side, and Bagdash says it is he or Nasser. Approved, the Secretariat to draft; a path through communist nationalism, the Chinese''s and Romanians'', may have to be worked through.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 824–25 (doc. 310, Malin''s notes). See [[cal.1964-05-26.soviet-union]]. Made public: 2003. Names: Adzhubei, Khrushchev, Nasser, Bagdash.'
     tags: [name:adzhubei-aleksei, name:khrushchev-nikita-s, name:nasser-gamal-abdel, name:bagdash, polity:ussr, a:place:moscow, a:polity:prc]
@@ -20700,7 +20710,7 @@ entries:
   - id: cal.1964-05.king-2
     when: May, early
     date: 1964-05
-    at: before 1964-05-12
+    at: before 1964-05-01
     place: washington
     thread: king
     also: [press, civil-rights-the-executive]
@@ -20713,7 +20723,7 @@ entries:
         - 'via w.sen-church-final-report-book-iii 156 n.327: all'
     tags: [name:hoover-j-edgar, name:king-martin-luther-jr]
   - id: cal.1964-05.egypt
-    when: May, early
+    when: May, early, before the 10th
     date: 1964-05
     at: before 1964-05-10
     place: moscow
@@ -20776,7 +20786,7 @@ entries:
     n: '[[w.taubman-khrushchev]], 610. Made public: [[w.taubman-khrushchev]], 610 (2003). To check: Heikal, *The Sphinx and the Commissar*, 136–37 (cited by [[w.taubman-khrushchev]], 610 n.144). Names: Khrushchev, Gromyko, Grechko, Farouk. Check: the day.'
     tags: [name:grechko-andrei-a, name:gromyko-andrei, name:khrushchev-nikita-s, ok:fields-time, name:farouk-i]
   - id: cal.1964-05.soviet-union-leadership-3
-    when: May, early
+    when: May, early, before the 10th
     date: 1964-05
     at: before 1964-05-10
     place: yalta
@@ -21143,3 +21153,20 @@ entries:
     c: The Atlanta office learns that SCLC's headquarters has expanded from four telephone lines to seven, and asks and gets headquarters' approval to tap the new ones, a headquarters memorandum saying the existing office taps "are of inestimable value in gaining intelligence not only concerning SCLC affairs, but concerning" King.
     n: '[[w.garrow-fbi-and-martin-luther]], 117. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, Atlanta (by Miller) to Director, May 27, 1964, and Director (by Phillips) to SAC, Atlanta, June 2, 1964 (cited by [[w.garrow-fbi-and-martin-luther]], 266 n.28). Names: King.'
     tags: [name:king-martin-luther-jr, a:place:atlanta]
+  - id: cal.1964.soviet-union-leadership-2
+    when: May
+    date: 1964-05
+    thread: egypt
+    also: [soviet-union]
+    c: The first stage of the Aswan High Dam, built with Soviet help, is finished.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 287 n.265 (the editors). Check: the month.'
+    tags: [polity:ussr, ok:fields-place, a:place:aswan]
+  - id: cal.1964.europe-and-the-alliance
+    when: May
+    date: 1964-05
+    place: cracow
+    thread: poland
+    also: [europe-and-the-alliance, france]
+    c: Cracow's Jagiellonian University celebrates its six hundredth anniversary.
+    n: '[[w.gaulle-discours-et-messages-5]], Sept. 8, 1967, at the University of Cracow. Check: the month.'
+    tags: [a:place:cracow]

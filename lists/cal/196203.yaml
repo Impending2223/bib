@@ -8825,12 +8825,14 @@ entries:
     date: '1962-03-10'
     place: miami-beach
     thread: berlin-and-vienna
-    time_range: ['1962-03-11T00:00Z', '1962-03-11T03:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: At a Miami Beach fund-raising dinner for Senator George Smathers, Kennedy says "the wall in Berlin, to lock people in," is "the obvious manifestation, which can be demonstrated all over the world, of the superiority of our system."
     n: '[[w.beschloss-crisis-years]], 282 (footnote). To check: Kennedy, speech of Mar. 10, 1962 (cited by [[w.beschloss-crisis-years]], 282). Names: Kennedy, Smathers.'
     tags: [name:kennedy-john-f, name:smathers-george-a, a:place:miami-beach, a:place:berlin]
+    time_range:
+      - 1962-03-11T00:00Z
+      - 1962-03-11T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-03-10.transition-and-staff-nsc
     when: By Mar. 10, 1962
     date: '1962-03-10'
@@ -13627,9 +13629,6 @@ entries:
     date: '1962-03-15'
     place: geneva
     thread: berlin-and-vienna
-    time_range: ['1962-03-15T11:00Z', '1962-03-15T13:00Z']
-    time_band: workday midday
-    time_zone: Europe/Zurich
     c: 'Geneva: Kohler talks with Semyonov, the Soviet deputy foreign minister, on Mar. 15 and 18.{1} At a working lunch he gives on Mar. 15, Kohler, noting that the two handle Germany at the working level and should clear up what can be, turns to the harassment in the air corridors, a deliberate attempt, it seems, to interfere with access; Semyonov insists all is legal but, faced with the details, comes close to admitting it. They dwell on reconciling respect for East German sovereignty with free access; Kohler outlines the modus vivendi, and Semyonov thanks him but finds Washington still ignoring the Soviet position on West Berlin.{2}'
     n: '[[w.akten-zur-auswartigen-politik]], no. 140, 665 n.2. [[w.foreign-relations-of-the]], [FRUS 1961–63, XV, doc. 14](https://history.state.gov/historicaldocuments/frus1961-63v15/d14) (editorial note). [[w.foreign-relations-of-the]], [FRUS 1961–63, XV, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v15/d16) (the Mar. 18 talk). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 75 (cited by [[w.akten-zur-auswartigen-politik]], no. 140, 665 n.2); SecDel MC/24, the 17-page memorandum of the conversation, Mar. 17, 1962, Central Files, 762.00/3–1562 (cited by FRUS 1961–63, XV, doc. 14). Names: Kohler, Semyonov.'
     src:
@@ -13639,6 +13638,11 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d14: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d16: 1'
     tags: [name:kohler-foy-d, name:semenov-vladimir-s, a:place:geneva, a:place:washington, a:place:west-berlin, a:polity:ddr]
+    time_range:
+      - 1962-03-15T11:00Z
+      - 1962-03-15T13:00Z
+    time_band: workday midday
+    time_zone: Europe/Zurich
   - id: cal.1962-03-15.israel
     when: Mar. 15
     date: '1962-03-15'
@@ -14210,6 +14214,19 @@ entries:
     c: State authorizes Satterthwaite to express American gratification at South Africa's willingness to cooperate in extending the tracking agreement and to propose a formal exchange of letters.
     n: 'Telegram from the Embassy in South Africa to the Department of State (Mar. 17, 1962), [FRUS 1961–63, XXI, doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v21/d395) n.1. Made public: FRUS 1961–63, XXI (1995). To check: telegram no. 22 from the Department of State, Mar. 15, 1962, Department of State, Central Files, 611.70X7/3-1062 (cited by FRUS 1961–63, XXI, doc. 395 n.1). Names: Satterthwaite. Check: the place.'
     tags: [name:satterthwaite-joseph-c, a:polity:za]
+  - id: cal.1962.china-leadership-49
+    when: By Mar. 15
+    date: '1962-03-15'
+    place: canton
+    thread: china-famine
+    c: 'Guangzhou 廣州 issues cigarettes by rank: cadres of ranks 8 and 9 two cartons of ordinary cigarettes a month, ranks 4 to 7 two of better quality, the three highest ranks three of the finest.'
+    n: '[[w.dikotter-maos-great-famine]], 192. Made public: 2010. To check: Guangdong Provincial Archives, Mar. 15, 1962, 300-1-215, pp. 205–07 (cited by [[w.dikotter-maos-great-famine]], 192 n.3). Check: the day.'
+    src:
+      c: d7b7e943
+      rows:
+        - 'w.dikotter-maos-great-famine 192: all'
+        - 'via w.dikotter-maos-great-famine 192 n.3: all'
+    tags: [polity:prc, vis:only:prc, a:place:canton]
   - id: cal.1962-03-16.japan-and-korea
     when: Mar. 16–17
     date: '1962-03-16'
@@ -25339,7 +25356,7 @@ entries:
   - id: cal.1962-03.alabama-2
     when: Mar., early
     date: 1962-03
-    at: before 1962-03-10
+    at: before 1962-03-01
     thread: alabama
     also: [elections-1962]
     c: 'Wallace promises an "honest, God-fearing finance director", competitive bidding on every state contract to end the "stinking political payoff system", and "Incorruptible state government": "Every dollar wasted on political payoffs in Alabama takes a dollar away from the old people, the school children, the blind and mentally ill."'

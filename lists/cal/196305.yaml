@@ -727,7 +727,8 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [cuba]
-    follows: cal.1963-05-01.soviet-union-leadership-2
+    follows:
+      - cal.1963-05-01.soviet-union-leadership-2
     c: 'After the May Day parade, at an elegant lunch in a Kremlin palace, Khrushchev and Castro shout at each other over who did not consult whom in the Cuban crisis, to the horror of colleagues; Leonov drops a cognac bottle on Suslov, and Khrushchev breaks the tension: "In our country, a breaking glass can only mean happiness."'
     n: '[[w.taubman-khrushchev]], 597. Made public: [[w.taubman-khrushchev]], 597 (2003). To check: Leonov, *Likholet''ye*, 71–73; William Taubman, interview with Nikolai Leonov (cited by [[w.taubman-khrushchev]], 597 n.82). Names: Khrushchev, Castro, Leonov, Suslov.'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, name:nikolai-leonov, name:suslov-mikhail-a]
@@ -17964,7 +17965,7 @@ entries:
   - id: cal.1963-05.japan-2
     when: May, early
     date: 1963-05
-    at: after 1963-05-01
+    at: before 1963-05-01
     thread: japan
     also: [china-economy, trade-world]
     c: Shukutani Eiichi 宿谷荣一 and Oshikawa Toshio 押川俊夫 return to Japan and at once begin to collect exhibits for the Japanese Industrial Exhibition. Entries come in from Hokkaido to Kyushu.
@@ -18159,7 +18160,7 @@ entries:
     n: '[FRUS 1961–63, VII, doc. 289](https://history.state.gov/historicaldocuments/frus1961-63v07/d289) (n.2). Made public: FRUS 1961–63, VII (1995). See [[cal.1963-06-08.testing]]. Names: Kennedy, Macmillan, Khrushchev.'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1963-05.soviet-union-2
-    when: May, late
+    when: May, late, before the 29th
     date: 1963-05
     at: before 1963-05-29
     thread: soviet-union
@@ -18925,3 +18926,18 @@ entries:
     c: Lansdale retires unwillingly, and the post of Assistant Secretary of Defense for special operations is abolished.
     n: '[[w.schoultz-that-infernal-little-cuban]], 188. Check: the day. Names: Lansdale.'
     tags: [name:lansdale-edward-g, a:polity:cu]
+  - id: cal.1963.court-2
+    when: May
+    date: 1963-05
+    thread: court
+    also: [civil-rights-bill]
+    c: 'In Wright v. Georgia, the Supreme Court holds that a city could not arrest and prosecute Negroes peaceably seeking to use its facilities: the "possibility of disorder by others" cannot justify exclusion.'
+    n: '[[w.hr-rep-88-914]], pt. 2, 15. Check: the day. To check: 373 U.S. 284 (cited by [[w.hr-rep-88-914]], pt. 2, 15). Check: the month.'
+  - id: cal.1963.soviet-union-8
+    when: May
+    date: 1963-05
+    thread: soviet-union
+    also: [intelligence]
+    c: The Soviets try and execute Penkovsky, who had given American and British intelligence information on Soviet missile forces and technology since 1961.
+    n: '[FRUS 1964–68, X, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v10/d13) (n.2). See [[cal.1962-10-22.intelligence-2]]. Names: Penkovsky. Check: the days; the note also puts the arrest in 1963, the calendar has it Oct. 22, 1962. Check: the month.'
+    tags: [name:oleg-penkovsky, a:polity:uk]

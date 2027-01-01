@@ -179,8 +179,6 @@ entries:
     date: '1960-02-01'
     thread: south-asia
     also: [communist-parties-abroad]
-    time_range: ['1960-02-01T01:30Z', '1960-02-01T11:30Z']
-    time_zone: Asia/Kolkata
     c: Kerala elects its 126-seat Legislative Assembly in a mid-term election.{1} The polls are open from 7 a.m. to 5 p.m. at 8,719 stations, with 312 candidates, some 8 million electors and 21,000 police; heavy turnout, many women, Muslim women among them; a Communist stabbed to death at a station, by one account a Congress worker the killer; by adviser Rao, a hundred incidents and four dead in the past month; a weekly reports the Church threatening communion to Communist voters; some nonparty observers expect the three-party front to win, a Communist spokesman the party to return; Namboodiripad votes first, at Pattambi.{2} PTI reports the polling quiet across the stations.{3}
     n: '"Yingong huyu juxing heping gongzheng de xuanju" 印共呼吁举行和平公正的选举 ("Indian Communist Party Calls for Peaceful and Fair Elections"), [[w.cankao-xiaoxi]], [Jan. 12, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/01/12/2/). [[w.cankao-xiaoxi]], [Feb. 3, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/2/) (New China News Agency, New Delhi, Feb. 1, and PTI, Trivandrum, Feb. 1). See [[cal.1960-01-09.south-asia-3]]. Names: Rao, Namboodiripad.'
     src:
@@ -189,6 +187,10 @@ entries:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/12/2/: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/2/ (New China News Agency, New Delhi, Feb. 1, and PTI, Trivandrum, Feb. 1): 2, 3'
     tags: [polity:in, name:rao, name:namboodiripad, a:place:kerala, a:place:pattambi]
+    time_range:
+      - 1960-02-01T01:30Z
+      - 1960-02-01T11:30Z
+    time_zone: Asia/Kolkata
   - id: cal.1960-02-01.indonesia
     when: Feb. 1
     date: '1960-02-01'
@@ -3825,9 +3827,6 @@ entries:
     place: havana
     thread: cuba
     also: [soviet-union]
-    time_range: ['1960-02-04T00:00Z', '1960-02-04T03:00Z']
-    time_band: evening
-    time_zone: America/Havana
     c: 'Havana. Castro to Alekseyev of the KGB, a long talk at a private dinner: unlike the Cuban communists, who fear an imminent American invasion, he doubts Eisenhower would risk one; "All U.S. attempts to intervene are condemned to failure." No danger from opponents at home; the one that matters economic strangulation, Cuba weak and dependent on the American economy, sanctions to hurt the Cuban people; in one or two years the United States could indeed destroy the economy. Oil exports and sugar imports what Cuba most needs; if need be, he hopes, the Soviet Union would bail it out.'
     n: '[[w.fursenko-one-hell-of-a]], 38 (the talk of Feb. 3, at a private dinner: oil exports and sugar imports what Cuba most needs; the rest from Alekseyev''s cable of Feb. 7, 38 nn.15–16); [[w.fursenko-khrushchevs-cold-war]], 296–97. Made public: 1997 ([[w.fursenko-one-hell-of-a]]). To check: Alekseyev to the Center, Feb. 7, 1960, File 78825, 108–12, SVR (cited by [[w.fursenko-one-hell-of-a]], 38 n.15; [[w.fursenko-khrushchevs-cold-war]], 297 n.25). Names: Castro, Alekseyev, Eisenhower.'
     src:
@@ -3838,6 +3837,11 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 296–97: ?'
         - 'via w.fursenko-khrushchevs-cold-war 297 n.25: all'
     tags: [name:castro-fidel, name:alekseyev-aleksandr-i, name:eisenhower-dwight-d, vis:only:ussr+cu, a:place:havana, a:polity:cu, a:polity:us, a:polity:ussr]
+    time_range:
+      - 1960-02-04T00:00Z
+      - 1960-02-04T03:00Z
+    time_band: evening
+    time_zone: America/Havana
   - id: cal.1960-02-03.latin-america
     when: Feb. 3
     date: '1960-02-03'
@@ -4323,7 +4327,8 @@ entries:
     place: washington
     thread: elections-1960-nixon
     also: [elections-1960, republican-party]
-    follows: cal.1960-02-03.middle-east
+    follows:
+      - cal.1960-02-03.middle-east
     part_of: cal.1960-02-03.defense
     c: Eisenhower will endorse no one before the convention, though the concern "seems to be a bit academic"; other Republicans could fill the office, he has often voiced his admiration for Nixon, and he is "not dissatisfied with the individual that looks like one."{1} Asked why his Los Angeles speech did not mention Nixon, he says he should not talk too much about an individual before the nominations, and is quite sure Nixon "is not unaware of my sentiments."{2}
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 202–03. [[w.cq-weekly-report]], Feb. 5, 1960, 202. Check: CQ corrects the President''s words to "the individual that looks like he will get it", and drops "be, that could" from the sentence before, which reads "there is a number that could perform the duties of the office with distinction" ([[w.cq-weekly-report]], Apr. 22, 1960, 688, corrections). To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower, Nixon.'
@@ -4338,7 +4343,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: republican-party
-    follows: cal.1960-02-03.elections-1960-nixon
+    follows:
+      - cal.1960-02-03.elections-1960-nixon
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: the Republican party "ought to have a lot more recruits"; he wants it to tell its story more eloquently, often and widely.'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 202. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4348,7 +4354,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: space
-    follows: cal.1960-02-03.republican-party
+    follows:
+      - cal.1960-02-03.republican-party
     part_of: cal.1960-02-03.defense
     c: Asked about USIA Director George Allen's word that the United States is in a space race and its prestige low, Eisenhower cites his long trip against it; space exploration beyond defense is purely scientific, to follow its own plan; the Soviets will lead in deep space for some time for their big booster; another $100 million is recommended for Saturn.
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 202–03. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower, George Allen.'
@@ -4359,7 +4366,8 @@ entries:
     place: washington
     thread: soviet-union
     also: [soviet-union-consular]
-    follows: cal.1960-02-03.space
+    follows:
+      - cal.1960-02-03.space
     part_of: cal.1960-02-03.defense
     c: Eisenhower knows of no "spirit of Camp David" beyond the friendly air of the talks; in the lend-lease talks, which came to nothing, the Soviets tried "a typical maneuver" of adding other problems, but something may yet be done.
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4508,7 +4516,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: berlin-and-vienna
-    follows: cal.1960-02-03.medicare
+    follows:
+      - cal.1960-02-03.medicare
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: Khrushchev never gave up, at Camp David or elsewhere, a claimed right to a separate treaty with East Germany, but cutting West Berlin off from the West by making East Germany sovereign over all of it would make "a very grave situation."'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 204. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower, Khrushchev.'
@@ -4519,7 +4528,8 @@ entries:
     place: washington
     thread: amendments
     also: [states-and-cities, voting-rights, electoral-college]
-    follows: cal.1960-02-03.berlin-and-vienna-4
+    follows:
+      - cal.1960-02-03.berlin-and-vienna-4
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower finds the Senate''s three amendments "pretty good sense": no poll tax in federal elections, a presidential vote for the District, temporary House appointments against war''s catastrophes. He would add four-year House terms with the President''s and an item veto against "pork bills."'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 204. [[w.cq-weekly-report]], Feb. 5, 1960, 181. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4535,7 +4545,8 @@ entries:
     place: washington
     thread: soviet-union-defense-missiles
     also: [economy, space]
-    follows: cal.1960-02-03.amendments
+    follows:
+      - cal.1960-02-03.amendments
     part_of: cal.1960-02-03.defense
     c: 'Asked whether Soviet missiles, growth and engineers breed a dangerous sense of second best, Eisenhower says free enterprise produces more in the long run, dictatorships only seem efficient, the Communist system carries its own seeds of self-destruction, and Americans should be "not alarmed and certainly not hysterical."{1} In a country as big as Russia, he says, the United States is certain to be second best here and there, as at the last Olympics.{2} Headlines that give things a meaning they lack, "like hitting the moon," sometimes alarm people; asked about defeatism, he says not as long as he can keep it: "None in my soul."{3}'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 204–05. [[w.cq-weekly-report]], Feb. 5, 1960, 204. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4671,7 +4682,8 @@ entries:
     place: washington
     thread: defense
     also: [europe-and-the-alliance, testing]
-    follows: cal.1960-02-03.soviet-union
+    follows:
+      - cal.1960-02-03.soviet-union
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: the law bars giving away bombs and names who may have atomic information; allies should be armed for strong defense, and it is hard to see why they are not given what the Soviets already know, so the law would better be made more liberal for allies sure to stand by the United States, partners and not junior members "seen but not heard."'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203–04. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower, May Craig.'
@@ -4692,7 +4704,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: defense
-    follows: cal.1960-02-03.defense-8
+    follows:
+      - cal.1960-02-03.defense-8
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: no one can today destroy enough of the retaliatory force to keep it from retaliating very effectively, and three years on, working as hard, the United States will be in the same relative position.'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4703,7 +4716,8 @@ entries:
     place: washington
     thread: testing
     also: [testing-npt]
-    follows: cal.1960-02-03.defense-9
+    follows:
+      - cal.1960-02-03.defense-9
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: a test ban all could trust would check the spread of weapons, leaving sale or gift as the only way to them, and testing is costly (over $2 billion for the first bomb); the U.S. negotiator stays at Geneva "as long as there is the slightest chance of success."{1} Appropriations for the program, he thinks, have never been under $2 billion a year.{2}'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4717,7 +4731,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: white-house
-    follows: cal.1960-02-03.testing-7
+    follows:
+      - cal.1960-02-03.testing-7
     part_of: cal.1960-02-03.defense
     c: Asked what he will be doing a year on, Eisenhower hopes to be "out in the desert or down shooting quail in Georgia," or perhaps in a rocking chair.
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4727,7 +4742,8 @@ entries:
     date: '1960-02-03'
     place: washington
     thread: latin-america-panama
-    follows: cal.1960-02-03.white-house
+    follows:
+      - cal.1960-02-03.white-house
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower has not decided on a visible sign of Panama''s titular sovereignty over the Canal Zone: not all the difficulties are of Panama''s making, the treaty''s terms have changed with conditions, and those who call a courtesy flag a great abdication go "a little bit beyond the rule of reason."{1} CQ takes him to imply that the House was unduly alarmed; calling a courtesy flag a "very, very great abdication of American rights and responsibility" is "getting a little bit beyond the rules of reason."{2} He served in Panama for over three years from 1921; canal operations are the primary source of Panama''s revenue, and the treaty lets the United States act "as if it were completely sovereign."{3}'
     n: '[[w.cq-weekly-report]], Feb. 5, 1960, 203–04. [[w.cq-weekly-report]], Feb. 5, 1960, 183. [[w.cq-weekly-report]], Feb. 5, 1960, 204. To check: The President''s News Conference, 1960–61 Pub. Papers 144 (Feb. 3, 1960). See [[cal.1960-02-03.defense]]. Names: Eisenhower.'
@@ -4744,7 +4760,8 @@ entries:
     place: washington
     thread: medicare
     also: [welfare]
-    follows: cal.1960-02-03.latin-america-panama-2
+    follows:
+      - cal.1960-02-03.latin-america-panama-2
     part_of: cal.1960-02-03.defense
     c: 'Eisenhower: a quarter-percent rise in Social Security taxes for more care of the aged is under consideration;{2} the Administration has concluded nothing.{3}'
     cut_from:
@@ -19217,7 +19234,8 @@ entries:
     date: '1960-02-14'
     thread: latin-america
     also: [latin-america-brazil, latin-america-argentina, latin-america-chile, latin-america-uruguay, cuba]
-    follows: cal.1960-02-14.latin-america
+    follows:
+      - cal.1960-02-14.latin-america
     c: 'Anderson country by country: Brazil at its lowest with the United States, a $200 million Soviet credit signed last year, inflation and poverty at issue in the election and the press hostile; Argentina in its worst economic storm, Frondizi''s belt-tightening near revolution; Chile pro-U.S. and anti-Castro but uneasy, angry at tariffs on tin and nitrates; Uruguay sore at wool tariffs, Montevideo a center of Communist plotting; Cuba''s Castro a hero to the toilers, Communists in army, air force, police and service, four of seventeen unions run by them and six penetrated; unlike Batista he has popular support, the masses following him blindly, even prisoners giving up cigarette money to his arms call.'
     n: '"Mei bao dui Lading Meizhou minzu minzhu yundong gaozhang chongman jingkong" 美报对拉丁美洲民族民主运动高涨充满惊恐 ("U.S. Press Full of Alarm at Rising National-Democratic Movements in Latin America"), [[w.cankao-xiaoxi]], [Mar. 6, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/06/4/) (*Parade*, Feb. 14). Names: Anderson, Frondizi, Castro, Batista.'
     tags: [name:anderson-jack, name:frondizi-arturo, name:castro-fidel, name:batista-y-zaldivar-fulgencio, ok:fields-place, a:polity:br, a:polity:us, a:polity:ar, a:polity:cl, a:polity:uy, a:place:montevideo, a:polity:cu, a:polity:ussr]
@@ -19226,7 +19244,8 @@ entries:
     date: '1960-02-14'
     thread: latin-america
     also: [latin-america-panama, latin-america-ecuador, latin-america-bolivia, latin-america-peru, latin-america-venezuela, latin-america-mexico]
-    follows: cal.1960-02-14.latin-america
+    follows:
+      - cal.1960-02-14.latin-america
     c: 'Anderson on the rest: Panama''s nationalists want more of the Canal''s revenue and their flag in the Zone; in Ecuador Communists three times last year blew up local incidents into riots with 100 dead, from Guayaquil''s slums; Bolivia is touchy, a U.S. magazine''s proposal to divide it among neighbors having set off a riot; Peru pro-U.S. but Communists in some students and the copper unions; Venezuela''s Caracas slums fed on propaganda; Mexico, after 900,000 at the Soviet fair and Mikoyan''s visit, faces Russia''s new drive, Ambassador Hill warning of real trouble.'
     n: '"Mei bao dui Lading Meizhou minzu minzhu yundong gaozhang chongman jingkong" 美报对拉丁美洲民族民主运动高涨充满惊恐 ("U.S. Press Full of Alarm at Rising National-Democratic Movements in Latin America"), [[w.cankao-xiaoxi]], [Mar. 6, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/06/4/) (*Parade*, Feb. 14). Names: Anderson, Mikoyan, Hill.'
     tags: [name:anderson-jack, name:mikoyan-anastas, name:hill-robert-c, ok:fields-place, a:polity:pa, a:polity:ec, a:place:guayaquil, a:polity:bo, a:polity:pe, a:polity:ve, a:place:caracas, a:polity:mx, a:polity:ussr]
@@ -20684,7 +20703,8 @@ entries:
     place: rome
     thread: italy
     also: [communist-parties-abroad]
-    follows: cal.1960-02-15.italy
+    follows:
+      - cal.1960-02-15.italy
     c: The Italian Communist Party denounces the campaign, film's freedom like other arts' now being in the hands of clerical fascism; *l'Unità* calls on democrats to back the party for free artistic expression. The film lays bare through a gossip columnist the rot of Rome's café society, popular credulity in a Virgin apparition and a despairing intellectual who kills his children and himself; a critic ranks it above all leading directors' work but De Sica's; audiences are enthusiastic and houses full.
     n: '"Yigong qianze fandong shili esha yishu ziyou" 意共谴责反动势力扼杀艺术自由 ("Italian Communists Denounce Reactionaries Strangling Artistic Freedom"), [[w.cankao-xiaoxi]], [Mar. 5, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/05/4/) (*The Times*, Feb. 15). Names: Fellini, De Sica.'
     tags: [name:federico-fellini, name:vittorio-de-sica, a:place:rome]
@@ -23617,12 +23637,14 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1960-02-17.burma
-    time_range: ['1960-02-17T05:30Z', '1960-02-17T07:30Z']
-    time_band: workday midday
-    time_zone: Asia/Yangon
     c: After the talk Ne Win gives a lunch for 14 Soviet guests with 10 Burmese.
     n: '"Heluxiaofu tong Naiwen huitan" 赫鲁晓夫同奈温会谈 ("Khrushchev Talks with Ne Win"), [[w.cankao-xiaoxi]], [Feb. 19, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/19/2/) (Agence France-Presse, Rangoon, Feb. 17). The order: after [[cal.1960-02-17.burma]], the paper''s words. Names: Ne Win, Khrushchev.'
     tags: [name:ne-win, name:khrushchev-nikita-s]
+    time_range:
+      - 1960-02-17T05:30Z
+      - 1960-02-17T07:30Z
+    time_band: workday midday
+    time_zone: Asia/Yangon
   - id: cal.1960-02-17.burma-3
     when: Feb. 17
     date: '1960-02-17'
@@ -27562,7 +27584,8 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [testing]
-    follows: cal.1960-02-19.china-zhou-foreign
+    follows:
+      - cal.1960-02-19.china-zhou-foreign
     c: 'Zhou, to Brooke: welcomes any effort for peace, but peace envoys are of two kinds, those whose deeds match their words and those who talk peace while acting as if preparing war; he warmly backs Khrushchev''s plan for general disarmament, mankind to gain much when free of arms. To Brooke''s view that communist states must drop anti-capitalist and capitalist states anti-communist talk he says nothing. Brooke finds his manner much that of a Western statesman.'
     n: '"Ying ''xinwen jishibao'' baodao: Zhou zongli zai jiejian qian Shalaoyue qinwang shi de tanhua" 英‘新闻纪事报’报道：周总理在接见前沙捞越亲王时的谈话 ("Britain''s ''News Chronicle'' Reports Premier Zhou''s Remarks to the Former Rajah Muda of Sarawak"), [[w.cankao-xiaoxi]], [Mar. 6, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/03/06/1/) (*News Chronicle*, Feb. 19). Names: Zhou Enlai 周恩来, Brooke, Khrushchev.'
     tags: [name:zhou-enlai, name:anthony-brooke, name:khrushchev-nikita-s]
@@ -32990,9 +33013,6 @@ entries:
     when: Feb. 24
     date: '1960-02-24'
     thread: elections-1960-kennedy
-    time_range: ['1960-02-24T20:00Z', '1960-02-24T22:00Z']
-    time_band: workday midday
-    time_zone: America/Los_Angeles
     c: By Judith Campbell's memoir, Kennedy lunches with her at Warner Brothers.
     n: '[[w.gellman-campaign-of-the-century]], 73. Made public: Judith Exner, *My Story* (1977). Names: Kennedy, Campbell.'
     src:
@@ -33002,6 +33022,11 @@ entries:
         - 'via w.gellman-campaign-of-the-century 73 n.62a: all'
         - 'via w.gellman-campaign-of-the-century 73 n.62b: all'
     tags: [name:kennedy-john-f, name:campbell-judith]
+    time_range:
+      - 1960-02-24T20:00Z
+      - 1960-02-24T22:00Z
+    time_band: workday midday
+    time_zone: America/Los_Angeles
   - id: cal.1960-02-24.elections-1960-nomination
     when: Feb. 24
     date: '1960-02-24'
@@ -36674,7 +36699,8 @@ entries:
     place: tokyo
     thread: defense
     also: [japan, vietnam, laos]
-    follows: cal.1960-02-27.defense-3
+    follows:
+      - cal.1960-02-27.defense-3
     c: 'Beech: the allies'' nearly 400 radar stations from the Philippines to northern Japan, with 100 ground-controlled interception stations, cannot track a space rocket or ICBM; U.S. air bases in Japan are under nuclear guns and there are no U.S. missile bases there; the Seventh Fleet can strike back with great force but where it would resupply after firing is another matter, every naval base from Japan to Pearl Harbor being within Soviet missile range. Commanders fear still more a limited or brush-fire war in Red China''s underbelly in Southeast Asia, Laos or Vietnam.'
     n: '"''Huashengdun youbao'' guchui jiajin Yuandong beizhan huodong" ‘华盛顿邮报’鼓吹加紧远东备战活动 ("''Washington Post'' Urges Stepping Up War Preparations in the Far East"), [[w.cankao-xiaoxi]], [Mar. 6, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/06/2/) (*Washington Post*, Feb. 27). Names: Beech.'
     tags: [name:beech-keyes, a:polity:ph, a:polity:jp, a:place:pearl-harbor, a:polity:prc, a:polity:la, a:polity:ussr]
@@ -36735,7 +36761,8 @@ entries:
     place: washington
     thread: latin-america
     also: [foreign-aid, trade, labor]
-    follows: cal.1960-02-27.latin-america
+    follows:
+      - cal.1960-02-27.latin-america
     c: The report recommends much larger student and professor exchanges; an economic policy group for Latin America; strong support of the Inter-American Development Bank, raising its capital as needed for careful expansion; more support of Latin American unions and labor movements, a freer trade policy and better news about the region; strengthening the republics' social and political forces to raise living standards is a common interest.
     n: '"Mei yi yanjiusuo tichu baogao: guchui jiaqiang dui Lading Meizhou de kongzhi" 美一研究所提出报告：鼓吹加强对拉丁美洲的控制 ("An American Institute''s Report Urges Tighter Control over Latin America"), [[w.cankao-xiaoxi]], [Mar. 6, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/03/06/4/) (UPI, Washington).'
   - id: cal.1960-02-27.latin-america-panama
@@ -38957,7 +38984,7 @@ entries:
   - id: cal.1960-02.defense-4
     when: Feb., early
     date: 1960-02
-    at: before 1960-02-09
+    at: before 1960-02-01
     thread: defense
     c: The Air Force, CQ reports, was forced early in February to withdraw a manual instructing enlisted men on household duties in officers' homes.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 284. Check: the day.'
@@ -39879,7 +39906,8 @@ entries:
     date: '1960-02-29'
     place: honolulu
     thread: defense
-    follows: cal.1960-02-29.defense
+    follows:
+      - cal.1960-02-29.defense
     c: 'Felt on the Pacific: threats to friends and to the United States take many forms, and deterring them has so far succeeded; his chief problem is to improve present equipment; the struggle will go on with no end in sight, with a choice between atomic arming and bettering Pacific forces. Alliances with free Asia let the United States keep a "forward" strategy thousands of miles from its coast; he thinks the deterrent forces effective, the main task being to keep them ready and aid friends and allies.'
     n: '"Fei Erte jiaorang jiaqiang Taipingyang ''weishe liliang''" 费耳特叫嚷加强太平洋‘威慑力量’ ("Felt Cries for Strengthening the Pacific ''Deterrent''"), [[w.cankao-xiaoxi]], [Mar. 5, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/03/05/3/) (UPI, Honolulu, Feb. 29). Names: Felt.'
     tags: [name:felt-harry-d, a:polity:us]
@@ -40464,7 +40492,7 @@ entries:
     n: '[[w.luthi-sino-soviet-split]], 192. Made public: [[w.luthi-sino-soviet-split]], 192 (2008). To check: Viktor Grishin, *Ot Khrushcheva do Gorbacheva* (1996), 20 (cited by [[w.luthi-sino-soviet-split]], 192 n.281). Names: Grishin, Khrushchev, Mao Zedong. Check: the month; the account looks back.'
     tags: [name:grishin, name:khrushchev-nikita-s, name:mao-zedong]
   - id: cal.1960-02.albania
-    when: Feb., early
+    when: Feb., early, before the 4th
     date: 1960-02
     at: before 1960-02-04
     thread: albania

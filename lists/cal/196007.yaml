@@ -762,7 +762,8 @@ entries:
     date: '1960-07-01'
     place: mogadishu
     thread: somalia
-    follows: cal.1960-07-01.africa-4
+    follows:
+      - cal.1960-07-01.africa-4
     c: Secretary of Commerce Mueller, the President's representative at the independence ceremonies, delivers Eisenhower's message to President Osman of the Somali Republic.{1}
     n: '[FRUS 1958–60, XIV, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v14/d62) (editorial note). [[w.cq-weekly-report]], July 15, 1960, 1260 (the message of independence greetings to Osman). See [[cal.1960-07-01.africa-4]]. Names: Mueller, Eisenhower, Osman.'
     src:
@@ -948,6 +949,9 @@ entries:
     date: '1960-07-01'
     place: washington
     thread: congress
+    also: [congress]
+    follows:
+      - cal.1960-06-02.veterans
     c: 'A unanimous-consent request by Teague for the House to take up the Senate amendments to H.R. 11045, on veterans'' government life insurance, is blocked by H. Allen Smith''s objection.{1} CQ: the objection blocks final action on a Senate amendment opposed by the administration and Teague.{2}'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1125; [[w.cq-weekly-report]], Aug. 18, 1961, 1453. Check: the day. To check: the *Congressional Record* for the day, By July 1. Names: Teague, Smith.'
     src:
@@ -956,6 +960,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1125: 1'
         - 'w.cq-weekly-report Aug. 18, 1961, 1453: 2'
     tags: [name:teague-olin-e, name:smith-h-allen]
+    aliases: [cal.1960.veterans]
   - id: cal.1960-07-01.elections-1960-nomination
     when: By July 1
     date: '1960-07-01'
@@ -13549,13 +13554,12 @@ entries:
   - id: cal.1960-07-12.elections-1960
     when: July 12
     date: '1960-07-12'
+    time: 1960-07-13T04:43Z
+    place: los-angeles
     thread: elections-1960
     also: [medicare]
     follows:
       - cal.1960-07-12.elections-1960-los-angeles-38
-    place: los-angeles
-    time: '1960-07-13T04:43Z'
-    time_zone: America/Los_Angeles
     c: 'Democratic platform adopted, the civil rights plank as written;{1} the South''s minority report refused.{2} "The peaceful demonstrations for first-class citizenship" a signal. Medical care for the aged "as part of the time-tested Social Security insurance system." Growth at 5 percent a year.{3} CQ: adopted at 9:43 p.m. after 2 hours and 12 minutes of debate.{4} Southern dissatisfaction congeals on the plank.{5} The platform calls for deleting the self-judging reservation on the World Court''s jurisdiction.{6} CQ: the platform, about 20,000 words.{7} By CQ, it also calls for Attorney General suits against any denial of civil rights, first-step school compliance by 1963, aid to districts in transition, a Fair Employment Practices Commission, action against literacy tests and poll taxes and a permanent, stronger Civil Rights Commission.{8}'
     n: '[1960 Democratic Party Platform](https://www.presidency.ucsb.edu/documents/1960-democratic-party-platform). [[w.schlesinger-robert-kennedy-and-his]], 215–16 (the civil rights plank); [[w.mann-walls-of-jericho]], 272–74 (the civil rights plank; the minority report refused by voice vote, the South asking no roll call); [[w.wofford-of-kennedys-and-kings]], 51–52 (the plank the fullest of the drafts Wofford, Hughes and Chayes wrote for Bowles, adopted by the platform committee "with only minor modifications"; not the convention''s vote); [[w.committee-official-report-of-the]], 97–98 (the platform adopted by voice vote after Ervin''s motion to strike the civil rights section was refused; the Proceedings print the proposed platform as Bowles presented it, 64–73, its civil rights section at 72–73); [[w.committee-official-report-of-the]], 79–80, 97 (Ervin''s motion to strike the civil rights portions, for the minority report, refused by voice vote, "the Noes have it"); [[w.gellman-campaign-of-the-century]], 86; [[w.cq-weekly-report]], July 15, 1960, 1226; [[w.cq-weekly-report]], July 15, 1960, 1227; [[w.cq-weekly-report]], Sept. 2, 1960, 1522. The convention: [[w.white-making-of-the-president]]. [[w.kallina-kennedy-v-nixon]], 139–40 (the civil rights plank); [[w.cq-weekly-report]], Sept. 9, 1960, 1574. [[w.branch-parting-the-waters]], 318–19 (the plank pressed by the Kennedy workers; the minority report voted down); [[w.cq-weekly-report]], Jan. 20, 1961, 68–69. Check: Mann, 274, from CQ''s Weekly Report of July 15, 1960, has the minority report refused by voice vote. To check: [[w.mailer-superman-comes-to-the]]; [[w.pietrusza-1960]]; [[w.rorabaugh-real-making-of-the]]; [[w.donaldson-first-modern-campaign]]; [[w.casey-making-of-a-catholic]]; [[w.dallek-lone-star-rising]]; [[w.odonnell-johnny-we-hardly-knew]]; [[w.wofford-of-kennedys-and-kings]] (cited by [[w.gellman-campaign-of-the-century]], 86 n.57f).'
     src:
@@ -13584,6 +13588,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 86 n.57d: 1, 2'
         - 'via w.gellman-campaign-of-the-century 86 n.57e: 1, 2'
         - 'via w.gellman-campaign-of-the-century 86 n.57g: 1, 2'
+    time_zone: America/Los_Angeles
     short: Los Angeles, Johnson second
   - id: cal.1960-07-12.elections-1960-2
     when: July 12
@@ -16784,13 +16789,12 @@ entries:
   - id: cal.1960-07-13.elections-1960-los-angeles-16
     when: July 13
     date: '1960-07-13'
+    time: 1960-07-14T06:50Z
     place: los-angeles
     thread: elections-1960-los-angeles
     follows:
       - cal.1960-07-13.elections-1960-los-angeles-15
       - cal.1960-07-13.elections-1960-los-angeles-55
-    time: '1960-07-14T06:50Z'
-    time_zone: America/Los_Angeles
     c: 'Los Angeles. Kennedy, escorted by the mayors, governors and bosses led by the police of Los Angeles, goes through the crowd from the cottage to the convention hall and speaks to the convention; he returns briefly to the gathering at the cottage.{1} He tells the convention that under its procedures he cannot answer the nomination until Friday night, "but I think you can guess what the answer will be."{2} Collins presents his mother and his sister Mrs. Peter Lawford.{3} He says he moved Kefauver''s nomination to be made unanimous in 1956 and so understands the feelings of Johnson and Symington; he asks their supporters to join him: "We will carry the fight to the people in the fall and we shall win."{4} Kennedy: "This is an important election, in many ways the most important election in the history of this country," and "I will be worthy of your trust."{5} CQ: at 11:50 p.m., introduced by Collins as "your nominee and the next President of the United States," he thanks the Johnson and Symington supporters for making the nomination by acclamation and predicts victory in November.{6}'
     n: '[[w.white-making-of-the-president]], 171–72; [[w.committee-official-report-of-the]], 169; [[w.committee-official-report-of-the]], 170; [[w.committee-official-report-of-the]], 169–70 (Kennedy''s remarks; the 1956 motion, 169; "we shall win," 170); [[w.cq-weekly-report]], July 15, 1960, 1232; [[w.cq-weekly-report]], July 15, 1960, 1232 (the hour: 11:50 p.m. PDT); [[w.cq-weekly-report]], July 15, 1960, 1230. See [[cal.1960-07-13.elections-1960-los-angeles-15]]. Names: Kennedy, Kefauver, Johnson, Symington. Check: the hour.'
     src:
@@ -16803,6 +16807,7 @@ entries:
         - 'w.cq-weekly-report July 15, 1960, 1230: 5'
         - 'w.cq-weekly-report July 15, 1960, 1232: 4, 6, date'
     tags: [name:kennedy-john-f, city:los-angeles, state:ca, name:kefauver-estes, name:johnson-lyndon-b, name:symington-william-s, a:place:los-angeles, a:polity:us]
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-los-angeles-17
     when: July 13
     date: '1960-07-13'
@@ -20047,12 +20052,11 @@ entries:
   - id: cal.1960-07-14.elections-1960-los-angeles-38
     when: July 14
     date: '1960-07-14'
+    time: 1960-07-14T23:05Z
     place: los-angeles
     thread: elections-1960-los-angeles
     follows:
       - cal.1960-07-14.elections-1960-los-angeles-36
-    time: '1960-07-14T23:05Z'
-    time_zone: America/Los_Angeles
     c: 'Los Angeles, Kennedy''s suite. Kennedy clears his room and dictates to one of his press secretaries, Charles Roche, the announcement of Johnson''s selection; he reads the typed draft to Johnson by telephone, passes it for release when approved, and announces a press conference for 4:30.{1} He announces at 4:05 p.m. PDT: "After discussions with all elements of the Democratic party leadership," the best judgment of the convention is to nominate Johnson, four times chosen unanimously for the Senate leadership and endorsed by all 50 states.{2} He cites Johnson''s experience since Franklin Roosevelt''s administrations: the Vice President must be capable of dealing with the grave problems of the nation and the free world; Lawrence is to present Johnson''s name, Jackson and Dawson to second.{3}'
     n: '[[w.white-making-of-the-president]], 177; [[w.cq-weekly-report]], July 15, 1960, 1229–30; [[w.cq-weekly-report]], July 15, 1960, 1230. The order: after the decision, [[cal.1960-07-14.elections-1960-los-angeles-36]]. Names: Kennedy, Johnson, Dawson. Check: the hour of the dictation.'
     src:
@@ -20062,6 +20066,7 @@ entries:
         - 'w.cq-weekly-report July 15, 1960, 1229–30: 2'
         - 'w.cq-weekly-report July 15, 1960, 1230: 3'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, city:los-angeles, state:ca, a:place:los-angeles, name:dawson-william-l]
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles-39
     when: July 14
     date: '1960-07-14'
@@ -23892,20 +23897,22 @@ entries:
     thread: democratic-party
     follows:
       - cal.1960-07-16.democratic-party-18
-    c: 'Los Angeles.{3} On Theis''s motion the National Committee elects its officers: Mrs. Margaret Price vice-chairman;{4} Boggs, Dawson, Mansfield, Meyner and G. Mennen Williams vice-chairmen; Vredenburgh secretary; McCloskey treasurer. Louchheim seconds. Adopted by acclamation; Mrs. Price speaks.{5} Louchheim, replaced as vice chairman for women''s activities: "I think this is a new broom and I think Michigan had to get something. I''m sorry it was my job."{2} Price, 47, of Ann Arbor, a close friend of Governor Williams, has been national committeewoman since 1952 and on the executive committee since 1956, chaired the convention''s Permanent Organization Committee, served on White House conferences under Truman and Eisenhower and sits on the national board of the YWCA.{6} Mrs. Price is elected at Kennedy''s request.{7}'
+    c: 'Los Angeles.{3} On Theis''s motion the National Committee elects its officers: Mrs. Margaret Price vice-chairman;{4} Boggs, Dawson, Mansfield, Meyner and G. Mennen Williams vice-chairmen; Vredenburgh secretary; McCloskey treasurer. Louchheim seconds. Adopted by acclamation; Mrs. Price speaks.{5} Louchheim, replaced as vice chairman for women''s activities: "I think this is a new broom and I think Michigan had to get something. I''m sorry it was my job."{2} Price, 47, of Ann Arbor, a close friend of Governor Williams, has been national committeewoman since 1952 and on the executive committee since 1956, chaired the convention''s Permanent Organization Committee, served on White House conferences under Truman and Eisenhower and sits on the national board of the YWCA.{6} Mrs. Price is elected at Kennedy''s request.{7} By *CQ Weekly*''s 1963 profile, Mrs. Price is married to Assistant Commerce Secretary Hickman Price Jr., with two sons, and has been Michigan''s Democratic national committeewoman since 1956.{8}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.committee-official-report-of-the]], 815–17; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Sept. 23, 1960, 1595 (the vice chairmen). The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). [[w.cq-weekly-report]], Sept. 23, 1960, 1598. The order: after [[cal.1960-07-16.democratic-party-18]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Louchheim, Boggs, Dawson, Mansfield, G. Mennen Williams, McCloskey, Kennedy, Truman, Eisenhower.'
+    n: '[[w.committee-official-report-of-the]], 815–17; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Sept. 23, 1960, 1595 (the vice chairmen). The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). [[w.cq-weekly-report]], Sept. 23, 1960, 1598. [[w.cq-weekly-report]], Nov. 15, 1963, 1940–43. The order: after [[cal.1960-07-16.democratic-party-18]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Louchheim, Boggs, Dawson, Mansfield, G. Mennen Williams, McCloskey, Kennedy, Truman, Eisenhower.'
     src:
-      c: 06a61bfe
+      c: a2f915b9
       rows:
         - 'w.committee-official-report-of-the 815–17: 3, 4, 5'
         - 'w.cq-weekly-report July 22, 1960, 1306: 4, 2, 6'
         - 'w.cq-weekly-report Sept. 23, 1960, 1595: 3, 4, 5'
         - 'w.cq-weekly-report Sept. 23, 1960, 1598: 7'
-    tags: [name:louchheim-katie-s, name:boggs-hale, name:dawson-william-l, name:mansfield-mike, name:williams-g-mennen, name:mccloskey-matthew-h-jr, city:los-angeles, state:ca, name:kennedy-john-f, a:place:los-angeles, a:place:michigan, a:place:ann-arbor, name:truman-harry-s, name:eisenhower-dwight-d]
+        - 'w.cq-weekly-report Nov. 15, 1963, 1940–43: 8'
+    tags: [name:louchheim-katie-s, name:boggs-hale, name:dawson-william-l, name:mansfield-mike, name:williams-g-mennen, name:mccloskey-matthew-h-jr, city:los-angeles, state:ca, name:kennedy-john-f, a:place:los-angeles, a:place:michigan, a:place:ann-arbor, name:truman-harry-s, name:eisenhower-dwight-d, ok:name-untagged, name:margaret-price, ok:fields-place]
+    aliases: [cal.1960.democratic-party-2]
     time_range:
       - 1960-07-16T17:00Z
       - 1960-07-16T20:30Z
@@ -24362,6 +24369,19 @@ entries:
     c: 'Lev Delyusin of the Central Committee staff persuades Andropov, in charge of relations with the other Communist parties, that pulling the advisers would be a grave error; Andropov asks him for a memorandum, but before he starts Khrushchev''s secretariat calls: he has just signed the order.'
     n: '[[w.taubman-khrushchev]], 471. Made public: [[w.taubman-khrushchev]], 471 (2003). To check: [[w.taubman-khrushchev]]''s interview with Lev Delyusin (cited by [[w.taubman-khrushchev]], 471 n.118). See [[cal.1960-07.china]]. Names: Delyusin, Andropov, Khrushchev.'
     tags: [name:lev-delyusin, name:andropov-yuriy-vladimirovich, name:khrushchev-nikita-s, ok:fields-at, a:polity:prc]
+  - id: cal.1960.china-leadership-109
+    when: By July 16
+    date: '1960-07-16'
+    thread: china-famine
+    also: [soviet-union]
+    c: Moscow lent Peking some 968.6 million rubles in 1950–55, interest not counted; at the recall of the Soviet experts some 430.3 million rubles are still owed.
+    n: '[[w.dikotter-maos-great-famine]], 105. Made public: 2010. To check: Ministry of Foreign Affairs, Beijing, 1960–1, 109-2248-1, p. 38 (cited by [[w.dikotter-maos-great-famine]], 105 n.9). Check: the day; the file is of 1960–61.'
+    src:
+      c: 6d0f561a
+      rows:
+        - 'w.dikotter-maos-great-famine 105: all'
+        - 'via w.dikotter-maos-great-famine 105 n.9: all'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1960-07-18.cuba
     when: July 17–18
     date: '1960-07-17'
@@ -38662,11 +38682,10 @@ entries:
   - id: cal.1960-07-29.europe-and-the-alliance-france
     when: July 29–30
     date: '1960-07-29'
+    time: 1960-07-29T10:15Z
     place: rambouillet
     thread: france
     also: [european-community, franco-german-relations, europe-and-the-alliance]
-    time: '1960-07-29T10:15Z'
-    time_zone: Europe/Paris
     c: 'De Gaulle and Adenauer meet at Rambouillet on the future of the European Community.{3} The first afternoon de Gaulle says the European states apart would never have the weight to make Europe count with the Americans, and would organize it in politics, economy, culture and defense, at the highest level.{5} De Gaulle offers a plan for a council of the six heads of the EEC states with a permanent secretariat in Paris, four standing committees on political, economic, cultural and defense policy, and an assembly of deputies from the six parliaments; he puts it later to the Foreign Ministers and Prime Ministers of the Netherlands, Belgium, Luxembourg and Italy.{4} The talks are held at Chartres too.{2} By a later Foreign Office account, they agreed that German applications to lift arms production bans be made known to the French before they go to SACEUR.{6} Sittings: tête-à-tête July 29, 11:15 a.m.–12:55 p.m. (grievances over Debré, NATO, the U.S. election) and 4:10–6:20 p.m. (NATO reform, a European organization, Britain, the Communities, Italy, Berlin); July 30, 11:15 a.m.–12:30 p.m. (de Gaulle''s note, the Alliance, next steps); then a closing meeting with the foreign ministers and ambassadors.{7}'
     cut_from:
       '3': '1'
@@ -38692,6 +38711,7 @@ entries:
         - 'w.ddf-1960 II, no. 241, 663: 3'
         - 'w.akten-zur-auswartigen-politik no. 277, 1237 n.28: 3'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, i:place:luxembourg, a:place:rambouillet, a:place:paris, a:polity:nl, a:polity:be, a:polity:lu, a:polity:it, a:place:chartres, name:debre-michel, a:polity:uk, a:place:berlin]
+    time_zone: Europe/Paris
   - id: cal.1960-07-29.congo-3
     when: July 29
     date: '1960-07-29'
@@ -40431,13 +40451,12 @@ entries:
   - id: cal.1960-07-30.europe-and-the-alliance
     when: July 30
     date: '1960-07-30'
+    time: 1960-07-30T10:00Z
     place: rambouillet
     thread: europe-and-the-alliance
     also: [european-community, france, west-germany]
     follows:
       - cal.1960-07-29.europe-and-the-alliance-france
-    time: '1960-07-30T10:00Z'
-    time_zone: Europe/Paris
     c: 'De Gaulle''s handwritten note at Rambouillet on Europe: organized as cooperation of states from a French-German accord, the others of the Six joining; supranational bodies reformed and subordinated; an end to American "integration" in the Alliance, Europe to propose new bases; regular summits, ministers and four permanent commissions; later a consultative parliamentary assembly and a European referendum.{1} Adenauer, handed it at 11 a.m. on the second day, begs de Gaulle not to make its ideas public, not yet precise and apt to trouble Europe if discussed early.{2}'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 382–83; [[w.aapd-1961]], no. 40, 163 n.12. Also: the president of the French Republic and the German chancellor to take the needed initiatives (383). [[w.akten-zur-auswartigen-politik]], no. 19, 127 n.9. [[w.akten-zur-auswartigen-politik]], no. 214, 965 n.4 (the proposals of July 30). [[w.ddf-1960]], II, no. 54, 174 and n.1. [[w.ddf-1960]], II, no. 162, 482. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). See [[cal.1960-07-29.europe-and-the-alliance-france]]. Names: de Gaulle, Adenauer.'
     src:
@@ -40451,6 +40470,7 @@ entries:
         - 'w.ddf-1960 II, no. 162, 482: 2'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, a:place:rambouillet]
     aliases: [cal.1960-07-30.european-community]
+    time_zone: Europe/Paris
   - id: cal.1960-07-30.france
     when: July 30, 1960
     date: '1960-07-30'
@@ -41846,7 +41866,7 @@ entries:
   - id: cal.1960-07.congo-2
     when: July, early
     date: 1960-07
-    at: before 1960-07-15
+    at: before 1960-07-01
     place: leopoldville
     thread: congo
     c: Rom is appointed Attorney General by the Lumumba government, shortly after independence.
@@ -41990,7 +42010,7 @@ entries:
   - id: cal.1960-07.laos
     when: July, early
     date: 1960-07
-    at: before 1960-07-15
+    at: before 1960-07-01
     place: vientiane
     thread: laos
     c: A Council of Ministers presided over by the King devotes itself early in July to several aspects of neutrality policy. No decision that would change neutrality policy is taken. The Director of the Political Affairs department of the Foreign Ministry goes on with studies of Laos's future foreign policy, and is charged with examining Laos's accession to SEATO and its effects; he intends to show its incompatibility with neutrality.
@@ -42438,7 +42458,7 @@ entries:
   - id: cal.1960-07.elections-1960-nixon-5
     when: July, mid
     date: 1960-07
-    at: after 1960-07-09
+    at: before 1960-07-11
     thread: elections-1960-nixon
     also: [opinion]
     c: 'A Gallup poll asks which party the public would want to win if the congressional elections were held today: Republicans 40 percent, Democrats 60. Democrats outnumber Republicans in registration by 15 to 20 million nationwide.'
@@ -42563,7 +42583,7 @@ entries:
     n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1591. Names: DeSapio. Check: the day; CQ gives only the convention.'
     tags: [name:desapio-carmine, a:place:new-york-city]
   - id: cal.1960-07.economy-3
-    when: July, late
+    when: July, late, before the 31st
     date: 1960-07
     at: before 1960-07-31
     thread: economy
@@ -42752,7 +42772,7 @@ entries:
   - id: cal.1960-07.europe-and-the-alliance-3
     when: July, late
     date: 1960-07
-    at: after 1960-07-22
+    at: before 1960-07-21
     thread: europe-and-the-alliance
     also: [france]
     c: Spaak, NATO Secretary General, talks with the American permanent representative on his Polaris proposal; Nolting is reported to have said the U.S. government would accept it if assured that France would agree to the Gates plan.
@@ -42761,7 +42781,7 @@ entries:
   - id: cal.1960-07.poland
     when: July, early
     date: 1960-07
-    at: before 1960-07-08
+    at: before 1960-07-01
     thread: poland
     also: [comecon]
     c: Gomulka criticizes the "selfish nationalism" of some Comecon members that develop their own economies without helping poorer neighbors.

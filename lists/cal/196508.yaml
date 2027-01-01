@@ -108,9 +108,6 @@ entries:
     when: Aug. 1
     date: '1965-08-01'
     thread: latin-america
-    time_range: ['1965-08-01T23:00Z', '1965-08-02T02:00Z']
-    time_band: evening
-    time_zone: America/New_York
     c: 'The Fulbrights at dinner with the Johnsons, a Sunday. Johnson to Betty Fulbright: Rio next weekend, Air Force One, jewels cheap in Brazil. The next morning Fulbright asks Marcy along.'
     n: '[[w.woods-fulbright]], 382. Check: the day; Woods has Monday of the first week in August for the call to Marcy. To check: Carl Marcy, oral history, 162–63, Senate Historical Office (cited by [[w.woods-fulbright]], 382 n.21). Names: Johnson, Fulbright, Marcy.'
     src:
@@ -119,6 +116,11 @@ entries:
         - 'w.woods-fulbright 382: all'
         - 'via x.undated.ritchie-marcy-oral-history: all'
     tags: [name:johnson-lyndon-b, name:fulbright-j-william, name:marcy-carl, a:polity:br]
+    time_range:
+      - 1965-08-01T23:00Z
+      - 1965-08-02T02:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1965-08-01.desegregation-schools
     when: Aug. 1–2
     date: '1965-08-01'
@@ -935,6 +937,19 @@ entries:
       - 1965-08-03T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965.china-mao-foreign
+    when: Aug. 3
+    date: '1965-08-03'
+    thread: china-mao-foreign
+    perhaps:
+      - cal.1965-08-03.china-leadership
+    c: Mao 毛泽东 tells André Malraux, the French minister of culture, that he does not have long to live. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 106 ("in 1965, when Mao told French culture minister Andre Malraux that he did not have long to live"). Made public: 1994. Names: Mao Zedong, Malraux, Li Zhisui. Check: the day; Li gives the year only; the calendar has Mao receiving Malraux on Aug. 3, 1965 ([[cal.1965-08-03.china-leadership]]).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Mao "really wanted to watch European reaction to the news" ([[w.zhisui-private-life-of-chairman]], 106).'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong, name:malraux-andre]
   - id: cal.1965-08-04.court
     when: Aug. 4
     date: '1965-08-04'
@@ -3351,9 +3366,6 @@ entries:
     date: '1965-08-12'
     place: los-angeles
     thread: civil-disorders-watts
-    time_range: ['1965-08-12T19:00Z', '1965-08-12T21:00Z']
-    time_band: workday midday
-    time_zone: America/Los_Angeles
     c: 'Los Angeles. Finch, Nixon''s campaign director in 1960, now out of politics, at lunch with Theodore White: after the arrest of the night before, Watts on the edge of explosion; no one understands it, Mayor Yorty least of all. White, by his account, dismisses the warning.'
     n: '[[w.white-making-of-the-president-1969]], 23–24. White''s own account. See [[cal.1965-08-11.states-and-cities]]. Names: Finch, Theodore White, Yorty.'
     src:
@@ -3361,6 +3373,11 @@ entries:
         - 'w.white-making-of-the-president-1969 23–24: all'
       c: 338e4463
     tags: [name:finch-robert-h, name:white-theodore-h, name:yorty-sam, a:place:los-angeles]
+    time_range:
+      - 1965-08-12T19:00Z
+      - 1965-08-12T21:00Z
+    time_band: workday midday
+    time_zone: America/Los_Angeles
   - id: cal.1965-08-12.poverty
     when: Aug. 12
     date: '1965-08-12'
@@ -5758,10 +5775,9 @@ entries:
   - id: cal.1965-08-17.civil-disorders-watts-2
     when: Aug. 17
     date: '1965-08-17'
+    time: 1965-08-17T18:15Z
     thread: civil-disorders-watts
     also: [california]
-    time: '1965-08-17T18:15Z'
-    time_zone: America/Los_Angeles
     c: Governor Brown lifts the Los Angeles curfew, Tuesday.{1} It is lifted at 11:15 a.m.; within the hour buses run to and from Watts again, and crews set about restoring service.{2}
     n: '[[w.bernstein-guns-or-butter]], 386 ("Governor Brown lifted the curfew on Tuesday"; the Tuesday after Sunday, Aug. 15); [[w.rarick-california-rising]], 333 and n. 70. See [[cal.1965-08-11.states-and-cities]]. Names: Brown.'
     src:
@@ -5770,6 +5786,7 @@ entries:
         - 'w.bernstein-guns-or-butter 386: 1'
         - 'w.rarick-california-rising 333 and n. 70: 2'
     tags: [name:brown-edmund-g, state:ca, city:los-angeles, ok:fields-place, a:place:los-angeles]
+    time_zone: America/Los_Angeles
   - id: cal.1965-08-17.trade
     when: Aug. 17, 1965
     date: '1965-08-17'
@@ -10656,3 +10673,23 @@ entries:
     c: 'King writes in "The Un-Christian Christian," in *Ebony*: "Southerners are making the Marxist analysis of history more accurate than the Christian hope that men can be persuaded through teaching and preaching to live a new and better life. In the South, businessmen act much more quickly from economic considerations than do churchmen from moral considerations."'
     n: '[[w.garrow-fbi-and-martin-luther]], 305 n.28. To check: King, "The Un-Christian Christian," *Ebony*, Aug. 1965, 79 (cited by [[w.garrow-fbi-and-martin-luther]], 214 n.28). Names: Martin Luther King.'
     tags: [name:king-martin-luther-jr]
+  - id: cal.1965.singapore
+    when: Aug.
+    date: 1965-08
+    thread: singapore
+    c: 'Lee, reputed pro-British and somewhat contemptuous of Americans, is in the first days of Singapore''s independence acidly critical of the United States to the press, revealing a 1961 CIA effort to penetrate the Singapore police. INR thinks family problems probably contributed. The anti-American phase is brief: before the year ends he and his chief ministers are convinced that to survive Singapore must export to the United States and attract its capital.'
+    n: '[FRUS 1964–68, XXVI, doc. 279](https://history.state.gov/historicaldocuments/frus1964-68v26/d279). Hughes''s account of Aug. 9, 1967. Made public: FRUS 1964–68, XXVI (2000). Names: Lee Kuan Yew. Check: the month.'
+    tags: [name:lee-kuan-yew, ok:fields-at, ok:fields-place, a:polity:sg, a:polity:us, a:polity:uk]
+  - id: cal.1965.united-nations-2
+    when: Aug. 31
+    date: '1965-08-31'
+    thread: united-nations
+    follows:
+      - cal.1963-12-17.united-nations
+    c: The UN Charter is amended to enlarge the Security Council and the Economic and Social Council, giving Africa and Asia more representation.{1} The Council's change in composition, voted on Dec. 17, 1963, comes into force on Aug. 31.{2}
+    n: '[FRUS 1964–68, XXXIII, doc. 397](https://history.state.gov/historicaldocuments/frus1964-68v33/d397) (Sept. 16, 1966, recalling "last year"). [[w.ddf-1960]], II, no. 155, 441 n.2 (the Council''s change in force). Made public: FRUS 1964–68, XXXIII (2004). Check: the day the Economic and Social Council''s change took effect.'
+    src:
+      c: 9ec2a030
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d397: 1'
+        - 'w.ddf-1960 II, no. 155, 441 n.2: 2'

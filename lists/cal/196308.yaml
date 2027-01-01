@@ -1650,19 +1650,23 @@ entries:
     date: '1963-08-07'
     place: washington
     thread: testing
-    c: 'The Cabinet Room: Kennedy with Bundy, O''Brien, Dutton, Cousins and Reuther, planning a citizens'' committee to work for the treaty in the Senate.{1} Kennedy: "If there were a vote now, we would not get close to the two-thirds we need."{3} The meeting broken off by the word that his wife is in labor.{4}'
+    also: [democratic-party]
+    c: 'The Cabinet Room: Kennedy with Bundy, O''Brien, Dutton, Cousins and Reuther, planning a citizens'' committee to work for the treaty in the Senate.{1} Kennedy: "If there were a vote now, we would not get close to the two-thirds we need."{3} O''Brien puts congressional mail at fifteen to one against a test ban. Reading the White House mail''s tabulation, Kennedy notes that requests to the Kennedy family for money lead again, that letters on the White House pets outnumber those on the United Nations'' financial crisis, and that most who write on testing are against the ban. He says he could name fifteen senators who would vote against anything linked to his name, "and not all of them are Republicans."{5} The *New York Times* reports that Pushinka, Khrushchev''s gift dog, and Charley, Caroline''s terrier, have had puppies, which many have written offering to adopt. Kennedy tells aides that if necessary he would "gladly" forfeit reelection for the treaty.{6} The meeting broken off by the word that his wife is in labor.{4}'
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[[w.reeves-president-kennedy]], 553; [[w.sorensen-kennedy]], 739 (the off-the-record meeting in the Cabinet Room; the Citizens Committee for a Nuclear Test Ban); [[w.odonnell-johnny-we-hardly-knew]], 427 (on Aug. 7 Kennedy in a meeting with members of the Citizens Committee for a Nuclear Test Ban when O''Donnell has word from Hyannis Port that Jackie is in emergency surgery at Otis Air Base; not the Cabinet Room, the participants, Kennedy''s words or the meeting broken off). Check: the day, by the birth of Patrick Kennedy that day (Reeves). See [[cal.1963-07-25.testing]]. Names: Bundy, O''Brien, Dutton, Cousins, Reuther, Kennedy.'
+    n: '[[w.reeves-president-kennedy]], 553; [[w.sorensen-kennedy]], 739 (the off-the-record meeting in the Cabinet Room; the Citizens Committee for a Nuclear Test Ban); [[w.odonnell-johnny-we-hardly-knew]], 427 (on Aug. 7 Kennedy in a meeting with members of the Citizens Committee for a Nuclear Test Ban when O''Donnell has word from Hyannis Port that Jackie is in emergency surgery at Otis Air Base; not the Cabinet Room, the participants, Kennedy''s words or the meeting broken off); [[w.cousins-improbable-triumvirate]], 128–29; [[w.beschloss-crisis-years]], 632. To check: Sorensen oral history; the *New York Times* (cited by [[w.beschloss-crisis-years]], 632). Check: the day, by the birth of Patrick Kennedy that day (Reeves). See [[cal.1963-07-25.testing]]. Names: Bundy, O''Brien, Dutton, Cousins, Reuther, Kennedy, Khrushchev.'
     src:
-      c: a95d14a8
+      c: 3f799541
       rows:
         - 'w.reeves-president-kennedy 553: 1, 3, 4'
         - 'via w.reeves-president-kennedy 553 n.if-there-were-a-vote-now: 1, 3, 4'
         - 'w.sorensen-kennedy 739: 1'
         - 'w.odonnell-johnny-we-hardly-knew 427: 1'
-    tags: [name:bundy-mcgeorge, name:obrien-lawrence-f, name:dutton-frederick-g, name:cousins-norman, name:reuther-walter, name:kennedy-john-f]
+        - 'w.cousins-improbable-triumvirate 128–29: 5'
+        - 'w.beschloss-crisis-years 632: 5, 6'
+    tags: [name:bundy-mcgeorge, name:obrien-lawrence-f, name:dutton-frederick-g, name:cousins-norman, name:reuther-walter, name:kennedy-john-f, name:khrushchev-nikita-s]
+    aliases: [cal.1963.testing-10, cal.1963-08.testing-4]
     time_range:
       - 1963-08-07T13:00Z
       - 1963-08-07T21:00Z
@@ -3421,6 +3425,15 @@ entries:
     c: Hoover's memorandum on King to Robert Kennedy encloses a four-page account of derogatory information on Rustin.
     n: '[[w.garrow-fbi-and-martin-luther]], 67. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Hoover to Robert Kennedy, "Martin Luther King, Jr., SM-C, RM," Aug. 12, 1963, 100-106670-178 (cited by [[w.garrow-fbi-and-martin-luther]], 67 n.101). Names: Hoover, Robert Kennedy, Rustin, Martin Luther King.'
     tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:rustin-bayard, name:king-martin-luther-jr]
+  - id: cal.1963.testing-9
+    when: By Aug. 12
+    date: '1963-08-12'
+    place: washington
+    thread: testing
+    also: [defense]
+    c: McNamara tells the Joint Chiefs, "If you insist in opposing this treaty, well and good, but I am not going to let anyone oppose it out of emotion or ignorance." In a fortnight of meetings he answers their fears of Soviet cheating, promising better detection, readiness to test in the atmosphere on short notice and more underground tests; LeMay is persuaded the treaty will help divide China and Russia.
+    n: '[[w.beschloss-crisis-years]], 631–32. Made public: 1991 ([[w.beschloss-crisis-years]]). To check: Kennedy memorandum of conversation, July 18, 1963, JFK Library; Chang, *Journal of American History*, Mar. 1988 (cited by [[w.beschloss-crisis-years]], 631). Names: McNamara, LeMay, Kennedy. Dated before the Chiefs approve the treaty on Aug. 12 ([[cal.1963-08-12.testing-3]]). Check: the days.'
+    tags: [name:mcnamara-robert-s, name:lemay-curtis-e, name:kennedy-john-f, ok:fields-time, a:polity:prc, a:polity:ussr]
   - id: cal.1963-08-13.king
     when: Aug. 13
     date: '1963-08-13'
@@ -10474,7 +10487,7 @@ entries:
   - id: cal.1963-08.alabama-birmingham
     when: Aug., early
     date: 1963-08
-    at: before 1963-08-10
+    at: before 1963-08-01
     place: birmingham
     thread: alabama-birmingham
     also: [alabama-schools]
@@ -10484,7 +10497,7 @@ entries:
   - id: cal.1963-08.alabama-schools
     when: Aug., late
     date: 1963-08
-    at: after 1963-08-25
+    at: before 1963-08-21
     thread: alabama-schools
     also: [alabama]
     c: On a round of speeches as the school opening nears, Wallace repeats "We will never surrender!"; asked his plans, he will act in "due course"; the Kennedys will answer for any violence.
@@ -10683,16 +10696,6 @@ entries:
     c: After the Americans leave, Khrushchev learns that Patrick, the Kennedys' prematurely born second son, has died; he telephones Rusk in Moscow and asks him to convey his sympathies.
     n: '[[w.beschloss-crisis-years]], 631. To check: *New York Times*, Aug. 12, 1963 (cited by [[w.beschloss-crisis-years]], 631). Names: Khrushchev, Rusk, Kennedy. Check: the day.'
     tags: [name:khrushchev-nikita-s, name:rusk-dean, name:kennedy-john-f, ok:fields-place, ok:fields-at, a:place:moscow]
-  - id: cal.1963-08.testing-4
-    when: Aug., early
-    date: 1963-08
-    at: before 1963-08-01
-    place: washington
-    thread: testing
-    also: [democratic-party]
-    c: Told that congressional mail runs fifteen to one against the treaty, Kennedy says he would "gladly" forfeit his reelection for it. He says he could name fifteen senators who would oppose anything with his name on it, "and not all of them are Republicans"; if the vote were held that day, he thinks the treaty would be defeated.
-    n: '[[w.beschloss-crisis-years]], 632. To check: Sorensen oral history; Cousins, *The Improbable Triumvirate*, 128–35 (cited by [[w.beschloss-crisis-years]], 632). Names: Kennedy.'
-    tags: [name:kennedy-john-f]
   - id: cal.1963-08.testing-8
     when: Aug.
     date: 1963-08
@@ -10921,3 +10924,44 @@ entries:
     c: Hoover's article "The Role of the FBI in Civil Rights Disputes" appears in *Yale Political*.
     n: '[[w.garrow-fbi-and-martin-luther]], 96. Made public: at the time. To check: *Yale Political* 2 (Aug. 1963): 12, 31–32 (cited by [[w.garrow-fbi-and-martin-luther]], 96 n.29). Names: Hoover.'
     tags: [name:hoover-j-edgar]
+  - id: cal.1963.france-6
+    when: Aug., early
+    date: 1963-08
+    at: before 1963-08-01
+    place: paris
+    thread: france
+    also: [testing]
+    follows:
+      - cal.1963-07-29.france
+    c: 'Several days after declaring in Paris that France would not be diverted "from equipping herself with the same sources of strength," de Gaulle adds that he is not impressed by the adhesion of dozens of Third World nations: "It is rather like asking people to promise not to swim the Channel." He rejects the President''s offer of nuclear cooperation as a violation of French sovereignty.'
+    n: '[[w.beschloss-crisis-years]], 626. The order: after [[cal.1963-07-29.france]], the page ([[w.beschloss-crisis-years]], 626). To check: Schlesinger, *A Thousand Days*, 914 (cited by [[w.beschloss-crisis-years]], 626). Names: de Gaulle, Kennedy. Dated several days after the press conference of July 29 ([[cal.1963-07-29.france]]). Check: the day.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f, ok:fields-at, a:place:paris, a:polity:fr]
+  - id: cal.1963.cuba-14
+    when: Aug.–Oct.
+    date: 1963-08
+    thread: cuba
+    also: [robert-kennedy]
+    c: Robert Kennedy recalls that "there were ten or twenty thousand tons of sugar cane that was being burned every week through internal uprisings."{1} He also says espionage and sabotage were better organized under FitzGerald in August, September and October, and having quite an effect, though there was always reluctance to give final approval.{2}
+    n: '[[w.beschloss-crisis-years]], 639; [[w.freedman-kennedys-wars]], 239. To check: Robert Kennedy oral history, JFK Library (cited by [[w.beschloss-crisis-years]], 639). Names: Robert Kennedy, FitzGerald. Dated by Robert Kennedy''s months, August, September and October. Check: the time the words refer to.'
+    src:
+      c: 76a7e916
+      rows:
+        - 'w.beschloss-crisis-years 639: 1'
+        - 'w.freedman-kennedys-wars 239: 2'
+    tags: [name:kennedy-robert-f, a:polity:cu, name:fitzgerald-desmond]
+  - id: cal.1963.desegregation-schools-2
+    when: Aug.
+    date: 1963-08
+    place: los-angeles
+    thread: desegregation-schools
+    also: [california]
+    c: 'Los Angeles. The ACLU sues to have the South Gate and Jordan High School boundaries redrawn: *Crawford v. Los Angeles School Board*, later widened to the whole district and all Black and Mexican American pupils.'
+    n: '[[w.hosang-racial-propositions]], 95. Check: the month.'
+    tags: [state:ca, city:los-angeles, a:place:los-angeles]
+  - id: cal.1963.india
+    when: Aug.
+    date: 1963-08
+    thread: india
+    c: India chooses the American project for Tarapur and concludes an agreement with the United States to build the plant.
+    n: '[[w.ddf-1962]], I, no. 201, 690 n.1. Check: the month.'
+    tags: [a:polity:in, a:polity:us]

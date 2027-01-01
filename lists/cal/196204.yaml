@@ -10408,9 +10408,6 @@ entries:
     thread: china-zhou
     follows:
       - cal.1962-04-28.china-leadership-4
-    time_range: ['1962-04-28T04:00Z', '1962-04-28T06:00Z']
-    time_band: workday midday
-    time_zone: Asia/Shanghai
     c: Yang Shangkun 杨尚昆 tells Liu Shaoqi 刘少奇 at lunch of the Xinjiang 新疆 meeting at Zhou's.
     n: '[[w.yang-shangkun-riji]], II, 154 (Apr. 28, 1962). The words: 中饭时 (II, 154). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-04-28.china-leadership-4]], [[w.yang-shangkun-riji]], II, 154 (the Streamlining Group 9 to 12:30; Liu told at lunch, 中饭时). See [[cal.1962-04-27.china-leadership-10]]. Names: Yang Shangkun, Liu Shaoqi.'
     src:
@@ -10418,6 +10415,11 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 154: all'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:yang-shangkun, a:place:xinjiang]
+    time_range:
+      - 1962-04-28T04:00Z
+      - 1962-04-28T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai
   - id: cal.1962-04-28.china-leadership-6
     when: Apr. 28
     date: '1962-04-28'
@@ -12290,3 +12292,18 @@ entries:
     c: 'Rusk assures McCone, who leads the opposition to any rapprochement, that Brazil can try without commitment: it may be important some day to be able to reach Castro.'
     n: '[[w.leogrande-back-channel-to-cuba]], 54. Made public: FRUS 1961–63, XII (1996). Check: the date. To check: FRUS 1961–63, XII, doc. 226 (cited by [[w.leogrande-back-channel-to-cuba]], 54). Names: Rusk, McCone, Castro.'
     tags: [name:rusk-dean, name:mccone-john-a, name:castro-fidel, a:polity:br]
+  - id: cal.1962.korea-2
+    when: Apr.
+    date: 1962-04
+    thread: korea
+    also: [soviet-union]
+    c: On Kim Il Sung's fiftieth birthday the Soviet Union publishes a collection of Kim's writings and speeches, with an essay on it in *Kommunist*; Kim promptly writes a foreword, and an article about it appears on the front page of *Rodong Sinmun*.
+    n: '[[w.danhui-1959-1973]], 151, 151 n.108. To check: CFMA, 109-03222-07, 145 (cited by [[w.danhui-1959-1973]], 151 n.108). Names: Kim Il Sung. Check: the days.'
+    tags: [name:kim-il-sung, ok:fields-place, a:polity:ussr]
+  - id: cal.1962.soviet-union-culture
+    when: Apr.
+    date: 1962-04
+    thread: soviet-union-culture
+    c: Kerbel receives the Lenin Prize for the monument to Karl Marx.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.97). Made public: 2009. Names: Kerbel, Marx. Check: the day. Check: the month.'
+    tags: [name:l-e-kerbel, name:karl-marx, polity:ussr]

@@ -746,6 +746,8 @@ def combine(series, keep_id, drop_id, source, report, touched):
         a, b = keep.get(f), drop.get(f)
         if b is None or a == b or (f == "part_of" and str(b) == keep_id):      # a part folded into its own whole
             continue
+        if f == "at" and keep.get("date") != drop.get("date"):        # a place within DROP's year or month, not KEEP's
+            continue
         if f == "us_laws":                                # the laws the line kept names (publaw.py, STYLE 7)
             from . import publaw
             lines = " ".join([str(new.get("c") or "")] + [str(x["theirs"]) for x in conflicts if x.get("field") == "c"])

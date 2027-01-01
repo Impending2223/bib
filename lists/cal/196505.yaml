@@ -9324,12 +9324,14 @@ entries:
     place: paris
     thread: iran
     also: [france]
-    time_range: ['1965-05-28T11:00Z', '1965-05-28T13:00Z']
-    time_band: workday midday
-    time_zone: Europe/Paris
     c: 'De Gaulle''s draft toast to the Shah and Empress of Iran at a lunch at the Élysée: joy at seeing friends again, his talks with the Shah on the two countries and a world full of worries and hopes, and Iran''s progress in development and influence under its head of state.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], May 28, 1965, draft plan of an address for the lunch for the sovereigns of Iran; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 28, 1965. Names: de Gaulle, the Shah, the Empress. Check: the place. Check: as delivered.'
     tags: [name:de-gaulle-charles, name:pahlavi-mohammed-reza, name:pahlavi-farah-diba, ok:fields-time, a:polity:ir]
+    time_range:
+      - 1965-05-28T11:00Z
+      - 1965-05-28T13:00Z
+    time_band: workday midday
+    time_zone: Europe/Paris
   - id: cal.1965-05-28.africa
     when: May 28
     date: '1965-05-28'
@@ -10597,7 +10599,7 @@ entries:
   - id: cal.1965-05.vietnam-force-levels
     when: May, late
     date: 1965-05
-    at: after 1965-05-15
+    at: before 1965-05-21
     place: wellington
     thread: vietnam-force-levels
     also: [australia-new-zealand]
@@ -10663,7 +10665,7 @@ entries:
   - id: cal.1965-05.king-3
     when: May, late
     date: 1965-05
-    at: after 1965-05-19
+    at: before 1965-05-21
     thread: king
     also: [civil-rights-organizations]
     c: Carey tells King after seeing DeLoach that criticizing the FBI is not the movement's best strategy, and asks both him and Hoover not to alienate each other; he says he cared less whether the allegations were true than about ending the dispute.
@@ -10736,9 +10738,9 @@ entries:
     n: '[[w.garrow-fbi-and-martin-luther]], 275–76 n.52. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Sizoo to Sullivan, May 24, 1965, and teletype copy of Kuettner''s story of June 15 (cited by [[w.garrow-fbi-and-martin-luther]], 276 n.52). Names: Al Kuettner, Joseph K. Ponder, Hoover, King.'
     tags: [name:al-kuettner, name:joseph-ponder, name:hoover-j-edgar, name:king-martin-luther-jr, a:place:atlanta]
   - id: cal.1965-05.king-5
-    when: May, mid
+    when: May, mid, after the 13th
     date: 1965-05
-    at: after 1965-05-09
+    at: after 1965-05-13
     place: new-york-city
     thread: king
     also: [war-opposition, civil-rights-the-executive, domestic-intelligence-wiretaps]
@@ -10789,3 +10791,10 @@ entries:
     c: Alan G. Sentinella of the FBI's Atlanta office takes over from Robert R. Nichols the cases on King, SCLC and "Communist Influence in Racial Matters."
     n: '[[w.garrow-fbi-and-martin-luther]], 175. Names: Alan G. Sentinella, Robert R. Nichols.'
     tags: [name:alan-g-sentinella, name:robert-r-nichols, a:place:atlanta]
+  - id: cal.1965.greece
+    when: May
+    date: 1965-05
+    thread: greece
+    c: Another military conspiratorial group, Aspida, is discovered; the rightist colonels believe it inspired by the neutralism of the Center Union deputy Andreas Papandreou.
+    n: 'Field Information Report, [FRUS 1964–68, XVI, doc. 225](https://history.state.gov/historicaldocuments/frus1964-68v16/d225) (para. 5). See [[cal.1966-03-07.greece]]. Names: Andreas Papandreou. Check: the day of the discovery. Check: the month.'
+    tags: [name:papandreou-andreas, a:polity:gr]

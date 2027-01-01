@@ -788,12 +788,14 @@ entries:
     also: [soviet-union, hungary]
     follows:
       - cal.1962-12-02.yugoslavia
-    time_range: ['1962-12-02T18:00Z', '1962-12-02T21:00Z']
-    time_band: evening
-    time_zone: Europe/Budapest
     c: Budapest. Tito, breaking his journey the same evening, dines with Kádár; the meeting is described as "cordial and friendly".
     n: '[[w.keesings-contemporary-archives]], 19207 (item A). Names: Tito, Kádár. Check: the hour.'
     tags: [name:tito-josip-broz, name:kadar-janos, ok:fields-time, a:place:budapest]
+    time_range:
+      - 1962-12-02T18:00Z
+      - 1962-12-02T21:00Z
+    time_band: evening
+    time_zone: Europe/Budapest
   - id: cal.1962-12-02.france
     when: Dec. 2
     date: '1962-12-02'
@@ -5302,11 +5304,10 @@ entries:
   - id: cal.1962-12-11.latin-america
     when: Dec. 11
     date: '1962-12-11'
+    time: 1962-12-11T15:45Z
     place: paris
     thread: latin-america-argentina
     also: [france]
-    time: '1962-12-11T15:45Z'
-    time_zone: Europe/Paris
     c: 'Élysée: de Gaulle with General Aramburu, former President of Argentina.{1} At 4:45 p.m. Aramburu, who by the record plainly sees himself as the next president, asks de Gaulle''s view of Argentina: de Gaulle says its people want development, not political combinations, which had led them to vote for Perón, with much demagogy; the military try to play a part; only a national solution above Perón, the communists, politicians and soldiers, costly and needing austerity, will serve. Aramburu agrees, finds the country precarious and hints he would lead the recovery.{2}'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421; [[w.ddf-1962]], II, no. 190, 501–02. Names: de Gaulle, Aramburu, Perón.'
     src:
@@ -5315,6 +5316,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 421: 1'
         - 'w.ddf-1962 II, no. 190, 501–02: 2'
     tags: [name:de-gaulle-charles, name:aramburu-pedro-eugenio, name:peron-juan-domingo, a:polity:ar]
+    time_zone: Europe/Paris
   - id: cal.1962-12-11.soviet-union
     when: Dec. 11
     date: '1962-12-11'
@@ -6026,8 +6028,6 @@ entries:
     date: '1962-12-12'
     place: paris
     thread: france
-    time_range: ['1962-12-12T14:30Z', '1962-12-12T15:35Z']
-    time_zone: Europe/Paris
     c: 'Élysée: de Gaulle with Rusk.{1} From 3:30 to 4:35 p.m.: de Gaulle repeats France''s admiration for how America handled Cuba and says the essential is a Soviet retreat; Rusk brings Kennedy''s greetings and thanks for France''s support, and welcomes the loan of the *Mona Lisa*, which de Gaulle says would go to no other country.{2} Then on Cuba, Berlin, NATO''s forces and aid to the developing countries.{3}'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421; [[w.ddf-1962]], II, no. 192, 511. [[w.ddf-1962]], II, no. 192, 511–17. Names: de Gaulle, Rusk.'
     src:
@@ -6037,6 +6037,10 @@ entries:
         - 'w.ddf-1962 II, no. 192, 511: 2'
         - 'w.ddf-1962 II, no. 192, 511–17: 3'
     tags: [name:de-gaulle-charles, name:rusk-dean, a:polity:fr, a:polity:cu, a:place:berlin, a:polity:ussr]
+    time_range:
+      - 1962-12-12T14:30Z
+      - 1962-12-12T15:35Z
+    time_zone: Europe/Paris
   - id: cal.1962-12-12.ghana
     when: By Dec. 12
     date: '1962-12-12'
@@ -16091,7 +16095,7 @@ entries:
     n: '[[w.cq-weekly-report]], Dec. 13, 1963, 2165. Names: Wyman.'
     tags: [name:wyman-louis-c]
   - id: cal.1962-12.california
-    when: Dec., late
+    when: Dec., late, after the 28th
     date: 1962-12
     at: after 1962-12-28
     place: california
@@ -16468,3 +16472,9 @@ entries:
     c: 'At parting Castro praises Donovan as an American he can learn from and invites him and his family to a Varadero villa to discuss with him and Vallejo the future of Cuba, Latin America and the United States: "we want the same things."'
     n: '[[w.leogrande-back-channel-to-cuba]], 62. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 62. Check: the day. Names: Castro, Donovan, Vallejo.'
     tags: [name:castro-fidel, name:donovan-james-b, name:rene-vallejo, a:polity:cu, a:polity:us]
+  - id: cal.1962.labor-2
+    when: Dec.
+    date: 1962-12
+    thread: labor
+    c: 'The NLRB, 3–2, in *Miranda Fuel*: the Taft-Hartley Act gives employees the right to be free from "unfair or irrelevant or invidious treatment by their bargaining agent"; a union that breaks it, and an employer who joins in, commit unfair labor practices. No race is at issue, but the principle reaches it.'
+    n: '[[w.legislative-history-of-titles]], 7 (140 NLRB 181). Check: the day. Check: the month.'

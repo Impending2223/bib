@@ -8221,12 +8221,14 @@ entries:
     also: [indonesia]
     follows:
       - cal.1964-09-29.soviet-union-leadership
-    time_range: ['1964-09-29T09:00Z', '1964-09-29T11:00Z']
-    time_band: workday midday
-    time_zone: Europe/Moscow
     c: 'Khrushchev''s toast at the lunch for Sukarno: the Soviet Union armed the Indonesian army and sent pilots and submariners; in the Yemen fighting, he says "by the way, in secret," the bombers wore Egyptian markings but the planes and pilots were Soviet. Nothing of it to be printed.'
     n: '[[w.khrushchev-1964-stenogrammy]], 151–53 (doc. 23, the unedited stenogram). Made public: 2007. The order: after [[cal.1964-09-29.soviet-union-leadership]], the printed order alone ([[w.khrushchev-1964-stenogrammy]], 150–53, docs. 22 and 23). See [[cal.1964-09-29.soviet-union-leadership]]. Names: Khrushchev, Sukarno.'
     tags: [name:khrushchev-nikita-s, name:sukarno, polity:ussr, polity:id, vis:only:ussr+id, a:polity:ussr, a:polity:ye, a:polity:uar]
+    time_range:
+      - 1964-09-29T09:00Z
+      - 1964-09-29T11:00Z
+    time_band: workday midday
+    time_zone: Europe/Moscow
   - id: cal.1964-09-29.china-leadership
     when: Sept. 29
     date: '1964-09-29'
@@ -10014,7 +10016,7 @@ entries:
   - id: cal.1964-09.california
     when: Sept., late
     date: 1964-09
-    at: after 1964-09-15
+    at: before 1964-09-21
     place: los-angeles
     thread: california
     also: [open-housing]
@@ -10104,7 +10106,7 @@ entries:
   - id: cal.1964-09.soviet-union-defense
     when: Sept., early
     date: 1964-09
-    at: before 1964-09-10
+    at: before 1964-09-01
     place: kubinka
     thread: soviet-union-defense
     c: At Kubinka, after a display of tanks, artillery and helicopters, Khrushchev berates the marshals for waste, "Are we planning to conquer anyone?", wanting only a minimum of missiles; the joke that "we'll all lose our pants because of you," with a poke in Malinovsky's ribs, falls flat, and Malinovsky forces a sour smile.
@@ -10297,3 +10299,14 @@ entries:
     c: 'O''Brien to Johnson, of the "Daisy" spot: "It is my candid opinion that this ad did more to crystallize public opinion against Goldwater than any other single tool we are using."'
     n: '[[w.bernstein-guns-or-butter]], 148. See [[cal.1964-09-07.elections-1964-johnson]]. Names: O''Brien, Johnson, Goldwater. Check: the day; Bernstein''s note to the section lists O''Brien to Johnson, Oct. 4 and 9.'
     tags: [name:obrien-lawrence-f, name:johnson-lyndon-b, name:goldwater-barry-m]
+  - id: cal.1964.west-germany
+    when: Sept.
+    date: 1964-09
+    place: moscow
+    thread: west-germany
+    also: [soviet-union, intelligence]
+    follows:
+      - cal.1964-07.west-germany
+    c: A West German technician, Horst Schwirkmann, checking the Moscow embassy for bugs, sends a high-voltage jolt down the lines that shocks KGB listeners; the secret police, to sabotage the rapprochement, shoot him in the buttocks with nitrogen mustard gas while he tours the Zagorsk Monastery. Bonn says Khrushchev cannot visit until the case is resolved.
+    n: '[[w.beschloss-crisis-years]], 696. The order: after [[cal.1964-07.west-germany]], the page ([[w.beschloss-crisis-years]], 696). To check: Tatu, 388–91; Linden, 201; Barron, 10–11, 120 (cited by [[w.beschloss-crisis-years]], 696). Names: Schwirkmann, Khrushchev. Two months after Adzhubei''s July visit ([[cal.1964-07.west-germany]]). Check: the day.'
+    tags: [name:horst-schwirkmann, name:khrushchev-nikita-s, a:place:moscow, a:place:bonn]
