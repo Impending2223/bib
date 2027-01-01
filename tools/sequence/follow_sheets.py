@@ -58,9 +58,9 @@ An entry marked "(part of X)" already stands under X: never pair it with X, nor 
 
 Look above all for these, which are often left unlinked: an entry that only goes on with the one before it (its line names no new occasion, or begins "He adds", "Asked", "The same", "Also", "On Berlin, Dulles:", or takes for granted a name or thing the other has just told); and every entry that depends on the Forand bill (H.R. 4700, health insurance for the aged through Social Security), which follows `cal.1960-01-01.medicare-2`, the bill's first appearance, or a nearer entry that tells the stage it speaks of.
 
-Where several entries tell of one event, the earlier of your pair is the entry that tells the event itself, not another reaction to it or report of it.
+Where several entries tell of one event, the earlier of your pair is the entry that tells the event itself, not another reaction to it or report of it. A report that lists things already done follows each of them; they do not follow it. A bill called "the like of" another follows the entry that has the first bill.
 
-Never because two entries are on the same subject, or because one is likely to be first. If the lines give no logical order, write nothing. A list beside another list (the chairmen; the ranking members) has no order, nor have a news service's separate forecasts on separate subjects. Two articles in one day's newspaper have no order unless one speaks of the other. Do not repeat a pair already given by "<-", nor one a chain already gives. The later entry cannot be dated before the earlier. Where no "earlier:" line names the thing an entry clearly answers or reports, you may look for it once with `./bib find WORDS` (add `-l cal --until 1960-01`); do not look for more than about ten in all, and read no source.
+Never because two entries are on the same subject, or because one is likely to be first. If the lines give no logical order, write nothing. A list beside another list (the chairmen; the ranking members) has no order, nor have a news service's separate forecasts on separate subjects. Two articles in one day's newspaper have no order unless one speaks of the other. Do not repeat a pair already given by "<-", nor one a chain already gives. The later entry cannot be dated before the earlier. Where no "earlier:" line names the thing an entry clearly answers or reports, you may look for it once with `./bib find WORDS` (add `-l cal --until MONTH`); do not look for more than about ten in all, and read no source.
 
 Your answer file has one line a pair, three fields with a tab between: the later id, the earlier id (both short, as here; an id of another month whole), and the few words of the later entry that show it. Nothing else. Go through the sheet in order, writing pairs as you go. Ask of every entry, one by one: does it go on from the entry above it or another of its thread? does it speak of a thing ("the coup", "the speech", "the note", "the visit") that another entry here, or a leading event below, tells first? An entry may follow two or more. Then go through once more for those you passed over, strike any of your pairs that is only likely or only on the same subject, and stop.
 
@@ -107,7 +107,7 @@ def sheet(ents, a, b, out, leading=None, keep=None):
         days = [e for e in days if re.match(keep, short(e["id"]))]
     days.sort(key=lambda e: (str(e["date"]), natural(e["id"])))
     with open(out, "w", encoding="utf-8") as f:
-        f.write(HEAD)
+        f.write(HEAD.replace("MONTH", b[:7]))
         for i in (open(leading, encoding="utf-8").read().split() if leading else []):
             e = idx.get(pre + i) or idx[i]
             if str(e["date"]) < a:
