@@ -514,9 +514,9 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
         from . import perhaps           # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
         n = perhaps.with_line(lst, e, dayorder.with_see(lst, e, n or ""))
-        if not fns:                     # the Code of the day, for a law the line cites (publaw.py, STYLE 7)
+        if not fns:                     # the laws the line names, after the sources (publaw.py, STYLE 7)
             from . import publaw
-            n = publaw.with_code(e, n)
+            n = publaw.with_laws(e, n)
     n = year_qualified(series, n, year)
     fn_html = None
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)

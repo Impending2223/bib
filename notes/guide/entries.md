@@ -29,6 +29,7 @@ Calendar entries have no `s` (the build makes the rubric, "Cuba, Apr. 15–19", 
   to: [economy, {health: cal.1963-02-05.program}]   # each resolving to its next entry, or the entry named
   c: What happened.
   n: Sources. See [[cal.1961-02-20.school-aid]].
+  us_laws: {83-480: PL 480}            # United States public laws the line names, and its words for each; a script writes it (statutes.md)
   gloss: {title: The record, text: [A paragraph., Another.]}   # a note under the entry, not an entry: smaller, the title run in
 ```
 

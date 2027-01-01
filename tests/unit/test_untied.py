@@ -89,7 +89,6 @@ def test_the_ceiling(monkeypatch):
 
 
 def built(e, monkeypatch):
-    monkeypatch.setattr(footnotes, "_line_firsts", lambda s: set())
     monkeypatch.setattr(footnotes, "with_unread", lambda s, e, n: n)
     monkeypatch.setattr(footnotes, "_in_order", lambda s, cites: cites)
     monkeypatch.setattr(footnotes, "_load", lambda s: ({}, {}))
@@ -124,6 +123,28 @@ def test_the_rest_of_a_cite_is_not_left_alone():
     loose, rest = footnotes._tail(e, [d("729 n.a"), d("The hour: noon")])
     assert [x["text"] for x in loose] == ["[[w.a]], 5 (the vote); 729 n.a"]
     assert rest[0] == "The hour: noon."
+
+
+def test_a_laws_cite_ends_the_nearest_footnote(monkeypatch):
+    """footnotes.py, STYLE 15: one sentence a law, last in the footnote whose mark first follows the line's words."""
+    from bib import publaw
+    monkeypatch.setattr(publaw, "url", lambda pl: f"https://x/{pl}")
+    monkeypatch.setattr(publaw, "stat", lambda pl, sec=None: f"[1 Stat. 1](https://x/{pl})")
+    monkeypatch.setattr(publaw, "cite", lambda pl, sec=None: f"Pub. L. No. {pl}")
+    laws = {"86-1": "P.L. 86-1", "83-480": "PL 480"}
+
+    def notes(line, rows, note="[[w.a]], 5. [[w.b]], 6.", laws=laws):
+        return built(entry(line, note, rows) | {"us_laws": laws}, monkeypatch)[:2]
+    A, B, L1, L2 = "[[w.a]], 5.", "[[w.b]], 6.", '"P.L. 86-1": Pub. L. No. 86-1.', '"PL 480": Pub. L. No. 83-480.'
+    assert notes("P.L. 86-1 passed.{1} More PL 480 wheat.{2}", ["w.a 5: 1", "w.b 6: 2"]) == ([(0, 1), (1, 2)], [f"{A} {L1}", f"{B} {L2}"])
+    # a sentence with no source: the next mark's; and after the last mark, the last
+    assert notes("P.L. 86-1 passed.{1} More PL 480 wheat.{2} So it goes.{3} Yes.{4}", ["w.a 5: 1", "w.b 6: 3"])[1] == [f"{A} {L1}", f"{B} {L2}"]
+    assert notes("One.{1} P.L. 86-1 passed.{2} More PL 480 wheat.{3}", ["w.a 5: 1", "w.b 6: 2"])[1] == [A, f"{B} {L1} {L2}"]
+    # the two sentences of one footnote stay one footnote; a law is a footnote of its own only where the map gives it alone
+    assert notes("One.{1} P.L. 86-1 passed.{2} Three.{3}", ["w.a 5: 1, 2", "w.b 6: 3"], laws={"86-1": "P.L. 86-1"}) == \
+        ([(1, 1), (2, 2)], [f"{A} {L1}", B])
+    assert notes("One.{1} P.L. 86-1 passed.{2} Three.{3}", ["w.a 5: 1", "https://x/86-1: 2", "w.b 6: 3"], laws={"86-1": "P.L. 86-1"}) == \
+        ([(0, 1), (1, 2), (2, 3)], [A, L1, B])
 
 
 def _parts(e):

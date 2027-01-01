@@ -2,7 +2,7 @@
 the build's design, step 4).
 
 STYLE
- 1. Eight kinds: a work's long citation (works.py, FIRST CITE), a statute's (footnotes.py, STYLE 9), a person's
+ 1. Seven kinds: a work's long citation (works.py, FIRST CITE), a person's
     characters (cjk.py, STYLE 3), a term's (cjk.py, STYLE 8b), a Chinese paper's item (zhcite.py, STYLE 3),
     a person's full name in "Names:" (nametip.py, STYLE 4), a printed document and an archive (documents.py, STYLE 3, 7). Each module says what of its kind an entry holds (its
     `_held`); keys() keeps the answer, which depends on the entry and not on the page.
@@ -13,13 +13,13 @@ STYLE
 """
 import contextlib
 
-KINDS = ("_first_cites", "_stat_firsts", "_first_cjk", "_first_terms", "_first_zh", "_first_full", "_first_docs",
+KINDS = ("_first_cites", "_first_cjk", "_first_terms", "_first_zh", "_first_full", "_first_docs",
          "_first_archives")
 
 
 def _holders():
-    from . import cjk, documents, footnotes, nametip, works, zhcite
-    return {"_first_cites": works.held, "_stat_firsts": footnotes.held, "_first_cjk": cjk.held_names,
+    from . import cjk, documents, nametip, works, zhcite
+    return {"_first_cites": works.held, "_first_cjk": cjk.held_names,
             "_first_terms": cjk.held_terms, "_first_zh": zhcite.held, "_first_full": nametip.persons,
             "_first_docs": documents.held, "_first_archives": documents.held_archives}
 

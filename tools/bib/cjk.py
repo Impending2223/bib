@@ -827,7 +827,7 @@ def page_rows(series, lst):
     return cache[lst.key]
 
 
-_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh", "_first_terms", "_first_full",
+_FIRSTS = ("_page_rows", "_first_cites", "_first_cjk", "_first_zh", "_first_terms", "_first_full",
            "_first_docs", "_first_archives")
 
 
@@ -835,7 +835,7 @@ _FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_z
 def as_page(series, lst, entries, name):
     """While a page outside the calendar's parts is built from its entries (a thread's, tools/bib/threads.py,
     STYLE 2): the calendar's page rows are that page's entries alone, in their order, so that the firsts on it are its
-    own (a work's full cite, works.first_cites; a statute's, footnotes._line_firsts; a person's characters, firsts).
+    own (a work's full cite, works.first_cites; a person's characters, firsts).
     The calendar's are put back after."""
     saved = {k: series.__dict__[k] for k in _FIRSTS if k in series.__dict__}
     for k in _FIRSTS:

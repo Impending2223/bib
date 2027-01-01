@@ -531,6 +531,7 @@ def steps(series, only=None):
                                             M("notesub").problems(s, [r for p in w.wides for r in p["notes"]])]),
         # a calendar line's cuts: the stored numbers of its parts (tools/bib/cuts.py, STYLE 1-3)
         ("cuts", "days", cuts_step),
+        ("us-laws", "days", us_laws),
         # each claim's visibility: whose record, who knew, from when (sources/provenance.yaml, sources/polities.yaml;
         # tools/bib/vis.py): warnings only, never an error, so the site still deploys (the spec, §9.1)
         ("vis", LAST, visibility),
@@ -763,6 +764,27 @@ def cuts_step(w):
                 out.append((ERROR, e["id"], "cuts", f"cut_from: {new} is said to be cut from {old}, and {old} is still in "
                             "the line, so a row that names it takes in both: take the cut_from line out, once each such "
                             "row names the numbers of its own words (cuts.py, STYLE 4)"))
+    return out
+
+
+def us_laws(w):
+    """An entry's `us_laws` (publaw.py, STYLE 7): each a law the register has, by words the line holds."""
+    from . import claims, publaw
+    out = []
+    for _, e in claims.calendar(w.series):
+        rows = e.get("us_laws")
+        if rows is None:
+            continue
+        if not isinstance(rows, dict):
+            out.append((ERROR, e["id"], "us-laws", "us_laws: {number: the line's words for it}, written by tools/statutes/cite_laws.py"))
+            continue
+        for pl, said in rows.items():
+            if str(pl) not in publaw.data()["laws"]:
+                out.append((ERROR, e["id"], "us-laws", f"us_laws: {pl} is no law of sources/public-laws.json"))
+            elif not publaw.stands(said, e["c"]):
+                out.append((ERROR, e["id"], "us-laws", f'us_laws: "{said}" is not in the line, so the footnote would cite Pub. L. {pl} by '
+                            f"words the reader cannot see: give {pl} the line's words for the law now, or take its row out "
+                            "if the line no longer names it"))
     return out
 
 
