@@ -1,9 +1,9 @@
-"""Entries whose `when` is a year alone, placed from their own words, from what must come before or after them, from
+"""Entries whose `when` is a year alone, or a month alone with a word of time in the line, placed from their own words, from what must come before or after them, from
 what stands on the same page of their source, and from the date of a report (C6; the owner, Jan. 1, 2027, in
 rules/owner-words/2026-12.md, "loosely dated entries, by their own words, by necessity, by their sources").
 
     python3 tools/dates/place_sheets.py                          counts
-    python3 tools/dates/place_sheets.py make DIR [--year 1960] [--size 110]    DIR/place-NN.txt
+    python3 tools/dates/place_sheets.py make DIR [--year 1960] [--size 110] [--months]    DIR/place-NN.txt
     python3 tools/dates/place_sheets.py apply ANSWERS... [--write] [--left FILE]
 
 For the reader of a sheet
@@ -34,10 +34,15 @@ For the reader of a sheet
          "check the month" where the date is remembered, not shown (the note then says "Check: the month.").
          Several are parted by "; ". Else empty.
    why:  the words or the fact that show it, in under fifteen words.
+   An entry dated to a month (its head line gives the month): the same questions, within the month. when: "May, early"; "May,
+         mid-month"; "May, late"; "May, after the 6th"; "May, before the 20th"; "May, by the 19th" (at: before 1960-05-20);
+         or the day ("May 17") where the line, the note or a dated entry of the same act shows it; or another month, where
+         the line plainly tells it. "=" is the common answer: most words of time in these lines date something else.
 4. Don't open the book, and don't hunt for a day. Don't guess: a place no word or fact supports is "=".
 
 STYLE
-5. In scope: `date` a year, `when` that year alone, no `at:`. An entry a reader has answered already, from its page or
+5. In scope: `date` a year, `when` that year alone, no `at:`; with --months, `date` a month, `when` that month alone,
+   no `at:`, and a word in the line that could bound it (BOUNDS). An entry a reader has answered already, from its page or
    from a sheet (notes/book-checks/year-lists/ and its places/), is out.
 6. NEAR: the same card (and volume) and page, or FRUS document, or record after "To check:", in an entry of the same year dated to a day or a
    month; the next page if none shares the page; at most four. Serials are left out: a page of a newspaper binds nothing.
@@ -62,6 +67,8 @@ MN = {m: i for i, m in enumerate("Jan. Feb. Mar. Apr. May June July Aug. Sept. O
 SERIAL = ("cq-weekly-report", "renmin-ribao", "cankao-xiaoxi", "keesings-contemporary-archives", "new-york-times")
 WORDS = re.compile(r"\b(?:after|before|during|by|between|early|late|later|mid-\w*|since|until|once|when|following|soon|"
                    rf"end of|spring|summer|autumn|fall|winter|now|having|{MONTH[3:-1]})(?![\w])[^.;]{{0,45}}", re.I)
+BOUNDS = re.compile(r"\b(?:after|before|during|between|early|late|later in|mid-\w*|(?:at|by|toward) the end of|end of|"
+                    rf"following|soon|once|until|by (?:the |mid|early|late|{MONTH[3:-1]}))(?![\w])", re.I)
 PAGE = re.compile(r"^,? ?(?:(?P<vol>[IVX]+), )?(?:pp?\. )?(?P<pages>\d+(?:[-–]\d+)?(?: n\.)?(?:, \d+(?:[-–]\d+)?(?! [A-Z]))*)")
 DATED = re.compile(rf"({MONTH}) (\d{{1,2}}), (19[67]\d)")
 CARD = re.compile(r"\[\[w\.([\w.-]+)\]\]")
@@ -97,7 +104,7 @@ def keys(note):
 
 def source(e):
     """The latest dated source of the entry's own year its note names, with the words before the date."""
-    n, y, best = own(e.get("n")), str(e["date"]), None
+    n, y, best = own(e.get("n")), str(e["date"])[:4], None
     for m in DATED.finditer(n):
         if m.group(3) == y:
             k = (MN[m.group(1)], int(m.group(2)))
@@ -121,13 +128,14 @@ def near(entries):
                 at[(d[:4],) + k].append(e)
 
     def of(e):
-        y, seen, out = str(e["date"]), set(), []
+        y, seen, out = str(e["date"])[:4], {e["id"]}, []
+        mon = int(str(e["date"])[5:7] or 0)                   # a month's neighbours: of it, or of the one beside it
         ks = sorted(keys(e.get("n")))
         for tag, step in (("", (0,)), ("next ", (-1, 1))):
             for s, p in ks:
                 for d in step:
                     for x in at.get((y, s, p + d), []):
-                        if x["id"] not in seen and (p or not d):
+                        if x["id"] not in seen and (p or not d) and (not mon or abs(int(str(x["date"])[5:7]) - mon) <= 1):
                             seen.add(x["id"])
                             out.append(f"{tag}{x['id']} ({x.get('when')}): {brief(x)}")
             if out:
@@ -139,7 +147,8 @@ def near(entries):
 def sheet(e, of):
     note = own(e.get("n")).strip()
     note = re.sub(r"\]\(http[^)]*\)", "]", note)
-    L = [f"## {e['id']}", "LINE " + re.sub(r"\]\(http[^)]*\)", "]", e.get("c") or ""), "NOTE " + (note if len(note) < 700 else note[:700] + " ...")]
+    head = f"## {e['id']}" + (f"  ({e['when']} {e['date'][:4]})" if len(str(e["date"])) > 4 else "")
+    L = [head, "LINE " + re.sub(r"\]\(http[^)]*\)", "]", e.get("c") or ""), "NOTE " + (note if len(note) < 700 else note[:700] + " ...")]
     w = [m.group(0).strip() for m in WORDS.finditer(e.get("c") or "")]
     L += ["WORDS " + " | ".join(w)] if w else []
     L += ["NEAR " + x for x in of(e)]
@@ -162,6 +171,13 @@ def within(y, years):
     return lo <= y <= (hi or lo)
 
 
+def month(e):
+    """The entry's year, if it is dated by a month alone and its line has a word that could bound it (STYLE 5)."""
+    d = str(e.get("date") or "")
+    ok = re.fullmatch(r"\d{4}-\d\d", d) and re.fullmatch(MONTH, str(e.get("when")).strip()) and not e.get("at")
+    return d[:4] if ok and BOUNDS.search(e.get("c") or "") else None
+
+
 def parse(line):
     f = (line.rstrip("\n").split("\t") + [""] * 5)[:5]
     return [x.strip() for x in f]
@@ -169,7 +185,7 @@ def parse(line):
 
 def place(e, when, at):
     """(when, date, at) of an answer, or a ValueError (STYLE 7)."""
-    y = str(e["date"])
+    y = str(e["date"])[:4]
     d = y
     when = re.sub(rf"^{y}, (?=(?:{MONTH})(?: \\d{{1,2}})?$)", "", when)          # "1962, Nov." is "Nov."
     m = re.match(rf"({MONTH})(?: (\d{{1,2}}))?", when)
@@ -232,6 +248,7 @@ def main(argv=None):
     m.add_argument("dir")
     m.add_argument("--year", help="1961, or 1961-1964")
     m.add_argument("--size", type=int, default=110)
+    m.add_argument("--months", action="store_true", help="the entries dated by a month alone")
     p = sub.add_parser("apply")
     p.add_argument("answers", nargs="+")
     p.add_argument("--write", action="store_true")
@@ -275,7 +292,8 @@ def main(argv=None):
                 s.save_section(sec)
         return 1 if bad else 0
     skip = done()
-    todo = [e for _, e in cal if bare(e) and e["id"] not in skip and within(bare(e), getattr(a, "year", None))]
+    scope = month if getattr(a, "months", None) else bare
+    todo = [e for _, e in cal if scope(e) and e["id"] not in skip and within(scope(e), getattr(a, "year", None))]
     of = near([e for _, e in cal])
     if not a.do:
         c = collections.Counter()

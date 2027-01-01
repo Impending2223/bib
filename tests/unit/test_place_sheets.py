@@ -54,3 +54,14 @@ def test_apply():
 def test_a_remembered_month_is_checked():
     sets, left, bad = p.apply({"cal.1960.a": e()}, [p.parse("cal.1960.a\tSept.\t\tcheck the month\trecalled")])
     assert sets["cal.1960.a"]["check"] == "the month" and not left and not bad
+
+
+def test_months():
+    m = e("cal.1960-05.a", "[[w.one]], 12.", "May", "1960-05", "After the summit Kennedy speaks.")
+    assert p.month(m) == "1960" and not p.month({**m, "c": "Kennedy speaks."}) and not p.month({**m, "when": "May, late"})
+    assert p.place(m, "May, late", "") == ("May, late", "1960-05", "before 1960-05-21")
+    assert p.place(m, "May, by the 19th", "before 1960-05-20") == ("May, by the 19th", "1960-05", "before 1960-05-20")
+    assert p.place(m, "May 17", "") == ("May 17", "1960-05-17", "")
+    es = [e("cal.1960-05-01.b", "[[w.one]], 12.", "May 1", "1960-05-01"), e("cal.1960-09-01.c", "[[w.one]], 12.", "Sept. 1", "1960-09-01"), m]
+    assert [x.split(" ")[0] for x in p.near(es)(m)] == ["cal.1960-05-01.b"]
+    assert "(May 1960)" in p.sheet(m, p.near(es))
