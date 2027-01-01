@@ -1,11 +1,12 @@
-"""The public laws of 1958-1974: each one's page and file in the Statutes at Large, and what the cited ones were codified as.
+"""The public laws of 1935-1974: each one's page and file in the Statutes at Large, and what the cited ones were codified as.
 # Usage: python3 tools/statutes/make_laws.py --cache DIR
 #   Writes sources/public-laws.json. Needs the network (DIR keeps what is fetched); the build does not.
 #   Run it again when entries cite laws it has no Code rows for (tools/statutes/cite_laws.py lists them).
 #
-#   laws: "86-592": [date, volume, first page, last page, govinfo file, title, bill], every public law of volumes 72-88,
+#   laws: "86-592": [date, volume, first page, last page, govinfo file, title, bill], every public law of volumes 49-88 (the
+#         records of volumes 56 and 66 stop short: 77-851 to 77-894 and 82-595 to 82-921 are not in them),
 #         from each volume's package record on govinfo. The record's dates are not always the approval's: a cited law
-#         takes Table III's.
+#         takes Table III's, and a law Table III has no page for, the day in PRINTED, read on the act's own page.
 #   code: "86-592": [[act section, Stat. page, title, sections, status], ...], the laws the series cites, from Table III of
 #         the United States Code (uscode.house.gov/table3), rows with a Stat. page only: a row without one is mostly a
 #         section a later act added. Null: the act has rows, none with a page (it has been rewritten whole since).
@@ -23,7 +24,11 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 OUT = os.path.join(ROOT, 'sources', 'public-laws.json')
 HOUSE = 'https://uscode.house.gov/'
 CHARTS = ('t2/Reclassifications_t2_ch4', 't50a-elim/Title50aERT', 't52/Reclassifications_Title_52')
-VOLS = range(72, 89)
+VOLS = range(49, 89)          # Table III has the laws of volumes 72 on; an earlier one's sections are read by hand (publaw.py, STYLE 9)
+# Read on the page in the Statutes ("Approved June 12, 1960."), Jan. 1, 2027: the record gives each the day of the act above it.
+PRINTED = {'86-515': '1960-06-12', '87-17': '1961-04-07', '87-18': '1961-04-07', '88-194': '1963-12-11'}
+# An act whose file opens on the last page of the act before it: the page it begins on, read there, Jan. 1, 2027.
+FIRST = {'88-423': 397}
 MONTHS = 'Jan Feb Mar Apr May June July Aug Sept Oct Nov Dec'.split()
 PL = re.compile(r'(?:Pub\. ?L\.(?: No\.)?|P\. ?L\.|Public Laws?|\bPL) (\d{2})[-–](\d{1,3})\b(?: (?:to|through) (?:\d{2}[-–])?(\d{1,3})\b)?')
 STAT = re.compile(r'\b(\d{2}) Stat\. (\d+)')
@@ -103,7 +108,7 @@ def cited(laws):
         for m in PL.finditer(t):
             a, b = int(m[2]), int(m[3] or m[2])
             out |= {f'{m[1]}-{i}' for i in range(a, b + 1 if a <= b < a + 60 else a + 1)}
-        out |= set(re.findall(r'\bpl: \'?(\d+-\d+)', t))
+        out |= set(re.findall(r'\bpl: \'?(\d+-\d+)', t)) | set(re.findall(r"^ +'?(\d\d-\d{1,3})'?: \S", t, re.M))    # an entry's `us_laws`
         for m in STAT.finditer(t):
             out |= set(at.get((int(m[1]), int(m[2])), ()))
     return out & set(laws)
@@ -116,7 +121,7 @@ def main():
         laws = {}
         for x in ex.map(lambda v: volume(fetch(f'https://www.govinfo.gov/metadata/pkg/STATUTE-{v}/mods.xml', cache)), VOLS):
             laws.update(x)
-        want = sorted(cited(laws), key=lambda n: [int(x) for x in n.split('-')])
+        want = sorted((n for n in cited(laws) if laws[n][1] >= 72), key=lambda n: [int(x) for x in n.split('-')])
         pages = list(ex.map(lambda n: fetch(f"{HOUSE}table3/{n.replace('-', '_')}.html", cache), want))
         back = {}
         for p in ex.map(lambda c: fetch(f'{HOUSE}editorialreclassification/{c}.html', cache), CHARTS):
@@ -130,6 +135,10 @@ def main():
             laws[n][0] = day or laws[n][0]
         else:
             code[n] = []
+    for n, day in PRINTED.items():
+        laws[n][0] = day
+    for n, page in FIRST.items():
+        laws[n][2] = page
     key = lambda n: [int(x) for x in n.split('-')]
     row = lambda k, v: f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}'
     parts = [f'"{name}": {{\n' + ',\n'.join(row(k, d[k]) for k in sorted(d, key=order)) + '\n}'

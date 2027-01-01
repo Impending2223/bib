@@ -27,10 +27,14 @@ then-current U.S. Code pincites (positive law or otherwise)")
     chapter first appears in that printing of the Code; where it made no new chapter, it has no cite and is named. So
     too one more than a quarter of whose sections the edition of the day does not hold (the Clean Air Amendments).
  6. An act with no row (an appropriation, a private concern, land) has no Code cite: it was not codified.
- 7. On a page, a law the entry's line cites by its Statutes page has its Code cite from the build, stored nowhere: in the
-    statute's footnote ("(codified at …)", footnotes.py, STYLE 9), or, where the note is one block, as the block's first
-    sentence: "Codified at [22 U.S.C. §§ 2151–2406](…) (1958 Supp. III)."; for several laws, each by its page: "82 Stat.
-    906 codified at …; 82 Stat. 919 at …".
+ 7. In the calendar a law is cited at the end of the nearest footnote, in a sentence of its own, led by the line's own
+    words for it (the owner, Dec. 31, 2026; notes/guide/statutes.md): "PL 480": Pub. L. No. 83-480, [68 Stat. 454](…)
+    (1954) (codified at …). The line holds the words alone. The entry's `us_laws` field says which law they name, {number:
+    words} ("83-480: PL 480"), written by tools/statutes/cite_laws.py, never by a reader; the cite is made here, whole
+    each time, so nothing about it is stored. named() finds the words in the line; footnotes.py (STYLE 15) places the
+    sentence, and where the note is one block with_laws() puts it after the sources. The year is the law's own. Laws that
+    share the line's words (a run, "P.L. 88-138 to 88-147", whose matters the line does not give) share the sentence, each
+    with its own cite (the owner, Jan. 1, 2027).
  8. A cite looked up by hand in the edition of the day (sources/public-laws-hand.yaml) stands in place of the script's,
     where no section is named.
 """
@@ -41,13 +45,11 @@ import re
 from . import store
 
 _D = {}
-# STYLE 8. A law before 1958 known by its number alone (the owner, Dec. 29, 2026, on "PL 480"): the row make_laws.py would
-#    make, read from the act's own file on govinfo, and the chapter of the 1958 edition that holds it. BARE: the number
-#    with no Congress, which names this law and no other.
-OLD = {"83-480": ["1954-07-10", 68, 454, 459, "STATUTE-68-Pg454-2", "Agricultural Trade Development and Assistance Act of 1954",
-                  "S. 2475"]}
-OLD_CODE = {"83-480": [["1", "454", "7", "1691-1724", ""]]}
-BARE = {"480": "83-480"}
+# STYLE 9. A law before 1958 (the owner, Dec. 29, 2026, on "PL 480"; Jan. 1, 2027: "a bigger register of all of them"): the
+#    register goes back to 1935. Table III has no page for so early a law, so its sections are read in the source notes of
+#    the 1958 edition and stand as `rows` in sources/public-laws-hand.yaml. BARE: a number with no Congress, which names
+#    this law and no other.
+BARE = {"480": "83-480", "815": "81-815", "874": "81-874", "280": "83-280"}
 SEC = re.compile(r"(\d+)([a-z]*)((?:-\d+)?)([a-z]*)")
 
 
@@ -55,8 +57,10 @@ def data():
     if not _D:
         p = os.path.join(store.ROOT, "sources", "public-laws.json")
         _D.update(json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"laws": {}, "code": {}, "moved": {}})
-        _D["laws"] = {**OLD, **_D["laws"]}
-        _D["code"] = {**OLD_CODE, **_D["code"]}
+        p = os.path.join(store.ROOT, "sources", "public-laws-hand.yaml")
+        byhand = (store.load_yaml(p) or {}) if os.path.exists(p) else {}
+        _D["hand"] = {k: v["code"] for k, v in byhand.items() if v.get("code")}
+        _D["code"] = {**_D["code"], **{k: v["rows"] for k, v in byhand.items() if v.get("rows")}}
         _D["at"] = {}
         for n, a in _D["laws"].items():
             _D["at"].setdefault((a[1], a[2]), []).append(n)
@@ -146,10 +150,7 @@ def section_at(before):
 
 def hand(pl):
     """The cite looked up by hand, or None (STYLE 8)."""
-    if "hand" not in _D:
-        p = os.path.join(store.ROOT, "sources", "public-laws-hand.yaml")
-        data()["hand"] = {k: v["code"] for k, v in (store.load_yaml(p) or {}).items() if v.get("code")} if os.path.exists(p) else {}
-    return _D["hand"].get(pl)
+    return data()["hand"].get(pl)
 
 
 def rewritten(pl):
@@ -190,9 +191,10 @@ def stat(pl, sec=None):
     _, vol, page, last, f = a[:5]
     pin = page_of(pl, sec) if sec else None
     url = f"https://www.govinfo.gov/content/pkg/STATUTE-{vol}/pdf/{f}.pdf"
+    top = int(re.search(r"Pg(\d+)", f)[1])      # the file's first page, which may be the last of the act before
     if pin and page < pin <= last:
-        return f"[{vol} Stat. {page}, {pin}]({url}#page={pin - page + 1})"
-    return f"[{vol} Stat. {page}]({url})"
+        return f"[{vol} Stat. {page}, {pin}]({url}#page={pin - top + 1})"
+    return f"[{vol} Stat. {page}]({url}{f'#page={page - top + 1}' if page > top else ''})"
 
 
 def rows(pl, sec=None):
@@ -329,25 +331,65 @@ def code(pl, sec=None):
     return f"{_and(cites)} {label(*edition(data()['laws'][pl][0]))}"
 
 
-LINE = re.compile(r"\[(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)((?:, \d+)?)\]\((https://www\.govinfo\.gov/[^)]*STATUTE[^)]*)\)")
+def stands(words, c):
+    """Where a law's words stand in the line, whole words, or None."""
+    return re.search(r"(?<!\w)" + re.escape(str(words)) + r"(?!\w)", c)
 
 
-def with_code(e, n):
-    """A note printed as one block, with the Code cites of the laws the entry's line cites first (STYLE 7)."""
-    c = e.get("c")
-    if not isinstance(c, str) or "Stat." not in c or "U.S.C." in (n or ""):
-        return n
-    got = []
-    for m in LINE.finditer(c):
-        pl = at(m[2], m[3], m[5]) or m[1]
-        x = code(pl, section_at(c[:m.start()]) if m[4] else None) if pl else None
-        x = x and ("in " if x.startswith("scattered") else "at ") + x
-        if x and (m[2], m[3], x) not in got:
-            got.append((m[2], m[3], x))
-    if not got:
-        return n
-    if len(got) == 1 and len(LINE.findall(c)) == 1:
-        first = "Codified " + got[0][2]
-    else:
-        first = "; ".join(f"{v} Stat. {p} {'codified ' if not k else ''}{x}" for k, (v, p, x) in enumerate(got))
-    return held(first) + (f". {n}" if n else ".")
+def named(e):
+    """[(number, its words in the line, where they stand, the section named before them)]: the laws the entry cites, in the
+    line's order (STYLE 7). Words the line no longer has stand at its end: cite_laws.py takes them out or puts them right."""
+    c, out = e.get("c"), []
+    if not isinstance(c, str) or not isinstance(e.get("us_laws"), dict):
+        return out
+    for pl, words in e["us_laws"].items():
+        m = stands(words, c)
+        out.append((str(pl), str(words), m.start() if m else len(c), section_at(c[:m.end()]) if m else None))
+    return sorted(out, key=lambda x: x[2])
+
+
+def url(pl):
+    """The act's file on govinfo, or None."""
+    return m[1] if (m := re.search(r"\]\(([^)]*)\)", stat(pl) or "")) else None
+
+
+def cite(pl, sec=None):
+    """'Pub. L. No. 83-480, [68 Stat. 454](…) (1954) (codified at [7 U.S.C. §§ 1691–1724](…) (1958))', or ''."""
+    at_ = stat(pl, sec)
+    if not at_:
+        return ""
+    x = code(pl, sec)
+    x = f" (codified {'in' if x.startswith('scattered') else 'at'} {held(x)})" if x else ""
+    return f'Pub. L. No. {pl}, {at_} ({data()["laws"][pl][0][:4]}){x}'
+
+
+def sentences_of(rows):
+    """named()'s rows as printed (STYLE 7): '"PL 480": Pub. L. No. 83-480, ….', one sentence for each of the line's
+    words; the laws of a run, which share its words ("P.L. 88-138 to 88-147"), one after another in its sentence."""
+    out = {}
+    for pl, words, _, sec in rows:
+        out.setdefault(words, []).append(cite(pl, sec))
+    return ["\"{}\": {}.".format(w.replace('"', "'"), "; ".join(x for x in xs if x)) for w, xs in out.items() if any(xs)]
+
+
+OWN = re.compile(r"(?:To check: |See |Names: |Check: |Made public|Reply: |The order: |Bibliography: |Statute \(|Opinion \(|"
+                 r"Also |Perhaps |Characters: |The words: )")       # the note's sentences that are no source
+
+
+def with_laws(e, n):
+    """A note printed as one block, the laws its line names cited after its sources (STYLE 7)."""
+    from .notemerge import sentences
+    said = " ".join(sentences_of(named(e)))
+    n = (n or "").strip()
+    if not said or not n:
+        return said or n
+    k = 0
+    for s in sentences(n):
+        i = n.find(s, k)
+        if i < 0 or OWN.match(s):
+            break
+        k = i + len(s)
+    head, rest = n[:k].rstrip(), n[k:].strip()
+    if head and not re.search(r"[.?!][\"”')]*$", head):
+        head += "."
+    return " ".join(x for x in (head, said, rest) if x)

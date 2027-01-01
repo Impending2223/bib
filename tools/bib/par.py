@@ -14,10 +14,16 @@ STYLE
     workers share with this process is copied into each as it is used, a gigabyte a worker over a long stage; a new one
     starts with none of it (Dec. 25, 2026: GitHub's machine was lost for want of memory in the Names pages). Not so for
     a short stage whose workers keep what they work out for the next item (renew=None: check.py's).
- 6. A worker killed (the machine out of memory) stops the build with an error; a Pool alone would wait for it for ever.
+ 6. A worker killed (the machine out of memory) stops the build with an error: its pipe closes before it is done.
+ 7. No threads. multiprocessing's Pool renews its workers from a thread of its own, and a process forked while another
+    thread holds a lock starts with that lock held for good: the likeliest cause of two each() at once that stopped for
+    ever (Dec. 30, 2026; not seen again in 4,500 tries). Here the process that takes the results forks the workers, as
+    it comes for the next; each worker takes the number of its next task from a counter they share and sends what it
+    makes down a pipe of its own.
 """
 import gc
 import multiprocessing
+import multiprocessing.connection
 import multiprocessing.pool
 import os
 import zlib
@@ -36,42 +42,48 @@ def jobs():
         return os.cpu_count() or 1
 
 
-def _start(work):
-    global _IN, _WORK
-    _IN, _WORK = True, work
+_ENDS = set()         # this process's ends of its workers' pipes: a worker closes the copies it is forked with
 
 
-class _Pool(multiprocessing.pool.Pool):
-    """A Pool that keeps every worker it starts in `started`: a renewed one may come and be killed between two looks."""
-
-    def __init__(self, *a, **k):
-        self.started = []
-
-        def process(ctx, *args, **kw):
-            p = ctx.Process(*args, **kw)
-            self.started.append(p)
-            return p
-        self.Process = process
-        super().__init__(*a, **k)
-
-
-def _come(pool, it):
-    """The results as they come; an error once a worker has been killed (STYLE 6)."""
-    while True:
-        try:
-            yield it.next(timeout=5)
-        except StopIteration:
-            return
-        except multiprocessing.TimeoutError:
-            for p in list(pool.started):
-                if p._popen is not None and p.exitcode not in (None, 0):
-                    raise RuntimeError(f"par: a worker was killed (exit code {p.exitcode}): the machine was most likely "
-                                       "out of memory (BIB_JOBS=2 needs less)") from None
-
-
-def _some(r):
+def _worker(send, count, tasks, share):
+    """A worker: up to `share` tasks (None: to the end), each (its number, whether it was done, what it made or the error)."""
+    for c in _ENDS:
+        c.close()
     fn, items = _WORK
-    return [fn(x) for x in items[r[0]:r[1]]]
+    while share is None or share > 0:
+        with count.get_lock():
+            i = count.value
+            count.value += 1
+        if i >= len(tasks):
+            break
+        try:
+            made = (i, True, [fn(x) for x in items[tasks[i][0]:tasks[i][1]]])
+        except Exception as err:
+            made = (i, False, multiprocessing.pool.ExceptionWithTraceback(err, err.__traceback__))
+        try:
+            send.send(made)
+        except BrokenPipeError:                # no one is there to take it
+            break
+        except Exception as err:               # what fn made, or its error, cannot be sent
+            send.send((i, False, RuntimeError(f"par: {type(err).__name__}: {err}")))
+        share = share and share - 1
+    send.close()
+
+
+def _fork(ctx, work, *args):
+    """(our end of its pipe, the worker): forked with the work, and told it is a worker, by what it starts with."""
+    global _IN, _WORK
+    take, send = ctx.Pipe(duplex=False)
+    _ENDS.add(take)
+    was = _IN, _WORK
+    _IN, _WORK = True, work
+    try:
+        p = ctx.Process(target=_worker, args=(send, *args), daemon=True)
+        p.start()
+    finally:
+        _IN, _WORK = was
+    send.close()                               # the worker's alone now: it closes when the worker goes, however it goes
+    return take, p
 
 
 def each(fn, items, chunk=1, renew=RENEW):
@@ -83,14 +95,44 @@ def each(fn, items, chunk=1, renew=RENEW):
         yield from map(fn, items)
         return
     tasks = [(i, i + chunk) for i in range(0, len(items), chunk)]
-    share = renew and -(-len(tasks) // (n * renew))
+    share = -(-len(tasks) // (n * renew)) if renew else None
+    ctx = multiprocessing.get_context("fork")
+    count, at_work, ready = ctx.Value("q", 0), {}, {}
     gc.collect()
     gc.freeze()                    # the workers' collector leaves what they share alone: its pages stay shared
     try:                           # the work is handed to each worker at its fork, not sent
-        with _Pool(n, _start, ((fn, items),), share, multiprocessing.get_context("fork")) as pool:
-            for xs in _come(pool, pool.imap(_some, tasks)):
-                yield from xs
+        for want in range(len(tasks)):
+            while True:
+                while len(at_work) < n and count.value < len(tasks):
+                    take, p = _fork(ctx, (fn, items), count, tasks, share)
+                    at_work[take] = p
+                if not at_work and want not in ready:
+                    raise RuntimeError(f"par: task {want} was taken and never done: its worker left without a word")
+                for take in multiprocessing.connection.wait(list(at_work), 0 if want in ready else None):
+                    try:
+                        i, done, made = take.recv()
+                    except (EOFError, OSError):        # gone: its share done, or killed
+                        p = at_work.pop(take)
+                        _ENDS.discard(take)
+                        take.close()
+                        p.join()
+                        if p.exitcode:
+                            raise RuntimeError(f"par: a worker was killed (exit code {p.exitcode}): the machine was most "
+                                               "likely out of memory (BIB_JOBS=2 needs less)") from None
+                        continue
+                    if not done:
+                        raise made
+                    ready[i] = made
+                if want in ready:
+                    break
+            yield from ready.pop(want)
     finally:
+        for p in at_work.values():
+            p.terminate()
+        for take, p in at_work.items():
+            p.join()
+            _ENDS.discard(take)
+            take.close()
         gc.unfreeze()
 
 

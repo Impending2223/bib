@@ -44,13 +44,13 @@ entries:
     thread: king
     also: [antisubversion, georgia]
     c: 'Eugene Cook, Georgia''s attorney general, to King by telegram, under the State''s subversion laws: the names of all who recommended or worked with O''Dell.{1} Eskridge, from Chicago, for King.{2}'
-    n: '[[w.branch-parting-the-waters]], 858. To check: Cook to King, telegram, Aug. 1, 1963, King Papers, KP11, folder 34 (cited by [[w.branch-parting-the-waters]], 858 n.3). Names: Martin Luther King, O''Dell.'
+    n: '[[w.branch-parting-the-waters]], 858. To check: Cook to King, telegram, Aug. 1, 1963, King Papers, KP11, folder 34 (cited by [[w.branch-parting-the-waters]], 858 n.3). Names: Martin Luther King, O''Dell, Eugene Cook.'
     src:
       c: 22bb827b
       rows:
         - 'w.branch-parting-the-waters 858: 1, 2'
         - 'via w.branch-parting-the-waters 858 n.3: 1'
-    tags: [name:king-martin-luther-jr, name:odell-jack-h, state:ga, a:place:georgia, a:place:chicago]
+    tags: [name:king-martin-luther-jr, name:odell-jack-h, state:ga, a:place:georgia, a:place:chicago, name:eugene-cook]
     time_range:
       - 1963-08-01T13:00Z
       - 1963-08-01T22:00Z
@@ -112,17 +112,20 @@ entries:
     date: '1963-08-01'
     place: moscow
     thread: soviet-union-leadership
-    c: 'The Presidium on the Moscow film festival, whose jury gave its main prize to Fellini''s *8½*. Khrushchev, to Romanov, chairman of the cinema committee: Soviet members are not to vote on juries;{1} he is unready for his post, and has betrayed the June plenum''s decision. The prize to be disowned; the Secretariat to look into it.{2} The festival ran July 7–12.{3}'
+    c: 'The Presidium on the Moscow film festival, whose jury gave its main prize to Fellini''s *8½*.{4} Khrushchev, to Romanov, chairman of the cinema committee: Soviet members are not to vote on juries;{5} he is unready for his post, and has betrayed the June plenum''s decision. The prize to be disowned; the Secretariat to look into it.{2} The festival ran July 7–12.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 734–35, 1143–44 nn.2–3, III, 555, I, 1144 nn.1–2, 4, 1145 n.4, III, 1035 n.2 (I, 734–35: Protocol 108, item V, Malin''s notes; I, 1143–44 nn.2–3: the editors: the prize, against the party''s ideological organs; the plenum of June 18–21, 1963; Romanov kept his post; III, 555: Protocol 108: the heading only). Made public: 2003. Names: Khrushchev, Brezhnev, Kirilenko, Andropov, Ilyichev, Polyakov, Ponomarev, Rudakov, Romanov.'
     src:
       c: f353f101
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 1143–44: 1'
-        - 'via x.1963-08-01.presidium-protocol-108: 1, 2'
-        - 'w.prezidium-tsk-kpss-1954 I, 734–35: 1, 2'
-        - 'w.prezidium-tsk-kpss-1954 III, 555: 1, 2'
-        - 'w.prezidium-tsk-kpss-1954 I, 1144 nn.1–2, 4, 1145 n.4: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 1143–44: 4, 5'
+        - 'via x.1963-08-01.presidium-protocol-108: 4, 5, 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 734–35: 4, 5, 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 555: 4, 5, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 1035 n.2: 3'
+        - 'w.prezidium-tsk-kpss-1954 I, 1144 nn.1–2, 4, 1145 n.4: 4'
     tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:andropov-yuriy-vladimirovich, name:ponomarev-boris-n, name:romanov, name:ilyichev, a:place:moscow]
   - id: cal.1963-08-01.soviet-union-leadership-3
     when: Aug. 1
@@ -161,7 +164,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
-        - 'w.chen-yi-nianpu 979: ?'
+        - 'w.chen-yi-nianpu 979: 2'
     tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:peking, a:place:hiroshima]
     time_range:
       - 1963-08-01T04:00Z
@@ -183,7 +186,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
-        - 'w.chen-yi-nianpu 979: ?'
+        - 'w.chen-yi-nianpu 979: 2'
     tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:peking, a:polity:jp]
     time_range:
       - 1963-08-01T04:00Z
@@ -241,8 +244,8 @@ entries:
     follows:
       - cal.1963-08-01.china-leadership-3
     c: Chen Yi 陈毅 speaks at the reception of Hans Keller, the Swiss Ambassador, for Switzerland's national day; Swiss neutrality useful in world affairs.
-    n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). The order: after [[cal.1963-08-01.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Made public: [[w.chen-yi-nianpu]], 979 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place, a:polity:ch]
+    n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). The order: after [[cal.1963-08-01.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Made public: [[w.chen-yi-nianpu]], 979 (1995; marking not seen). Names: Chen Yi, Hans Keller.'
+    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place, a:polity:ch, name:hans-keller]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -563,10 +566,10 @@ entries:
       rows:
         - 'w.whalen-longest-debate 22: 3, 4'
         - 'via x.1963-08-02.subcommittee-5-hearings-close: 3, 4'
-        - 'w.purdum-idea-whose-time-has-2014 124: ?'
         - 'w.hr-rep-88-914 17, 44: 3, 4'
         - 'w.civil-rights-rules-hearings-hr-7152 96: 2'
         - 'w.legislative-history-of-titles 10: 3'
+        - 'w.purdum-idea-whose-time-has-2014 124: 3'
     tags: [name:celler-emanuel]
     time_range:
       - 1963-08-02T13:00Z
@@ -806,7 +809,7 @@ entries:
         - 'w.yang-shangkun-riji II, 303: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1768: 1'
         - 'w.mao-zedong-zhuan V, ch. 71 and n.19: 2'
-    tags: [polity:prc, vis:only:prc, name:kurahara-korehito, name:yang-shangkun, name:deng-xiaoping, a:place:peking, a:place:fujian, a:polity:prc, a:polity:ussr]
+    tags: [polity:prc, vis:only:prc, name:kurahara-korehito, name:yang-shangkun, name:deng-xiaoping, a:place:peking, a:polity:prc, a:place:fujian, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-03.china-leadership-3
     when: Aug. 3
@@ -898,9 +901,9 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 4, 1963: 1, 2, 3, 4'
         - 'w.yang-shangkun-riji II, 303: 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1769: 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 286: ?'
         - 'w.qian-xiangli-lishi-de-bianju 304: 5'
         - 'w.danhui-1959-1973 157: 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 286: 2, 3'
     tags: [polity:prc, polity:ussr, name:mao-zedong, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:kurahara-korehito, name:liao-chengzhi, name:yang-shangkun, a:polity:jp]
     time_range:
       - 1963-08-04T04:00Z
@@ -929,7 +932,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 570: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 366: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293–94: 1, 3'
-        - 'w.chen-yi-nianpu 979–80: ?'
+        - 'w.chen-yi-nianpu 979–80: 1'
     tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirashid-ali-shermarke, vis:only:prc+so, a:polity:so, a:polity:prc]
     time_range:
       - 1963-08-04T11:00Z
@@ -1046,13 +1049,11 @@ entries:
         - 'https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57: 1'
         - 'https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf: 1'
         - 'w.humphrey-education-of-a-public-1976 253: 2'
-        - 'w.solberg-hubert-humphrey 218: ?'
         - 'w.rusk-as-i-saw-it-1990 257: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.dobrynin-in-confidence 108: 1, 2'
         - 'w.sorensen-kennedy 737 & n.2: 2'
         - 'w.reeves-president-kennedy 552: 1, 2'
-        - 'w.friedman-shadow-cold-war 103: ?'
         - 'w.gaulle-discours-et-messages-vol xx, 113 n.1: 1, 2'
         - 'w.gaulle-discours-et-messages-vol xx: 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 425: 1, 2, 3'
@@ -1068,6 +1069,8 @@ entries:
         - 'w.luthi-sino-soviet-split 269: 1, 4'
         - 'w.danhui-1959-1973 156: 1'
         - 'w.freedman-kennedys-wars 274: 2'
+        - 'w.solberg-hubert-humphrey 218: 2'
+        - 'w.friedman-shadow-cold-war 103: 1'
     tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec, a:place:moscow, a:polity:fr, a:polity:prc]
     time_range:
       - 1963-08-05T06:00Z
@@ -1421,7 +1424,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 579: 2'
-        - 'w.chen-yi-nianpu 980: ?'
+        - 'w.chen-yi-nianpu 980: 2'
     tags: [polity:prc, polity:so, name:zhou-enlai, name:liu-shaoqi, name:abdirashid-ali-shermarke, a:place:peking]
     time_range:
       - 1963-08-05T22:00Z
@@ -1646,15 +1649,18 @@ entries:
     date: '1963-08-07'
     place: washington
     thread: testing
-    c: 'The Cabinet Room: Kennedy with Bundy, O''Brien, Dutton, Cousins and Reuther, planning a citizens'' committee to work for the treaty in the Senate.{1} Kennedy: "If there were a vote now, we would not get close to the two-thirds we need." The meeting broken off by the word that his wife is in labor.{2}'
+    c: 'The Cabinet Room: Kennedy with Bundy, O''Brien, Dutton, Cousins and Reuther, planning a citizens'' committee to work for the treaty in the Senate.{1} Kennedy: "If there were a vote now, we would not get close to the two-thirds we need."{3} The meeting broken off by the word that his wife is in labor.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.reeves-president-kennedy]], 553; [[w.sorensen-kennedy]], 739 (the off-the-record meeting in the Cabinet Room; the Citizens Committee for a Nuclear Test Ban); [[w.odonnell-johnny-we-hardly-knew]], 427 (on Aug. 7 Kennedy in a meeting with members of the Citizens Committee for a Nuclear Test Ban when O''Donnell has word from Hyannis Port that Jackie is in emergency surgery at Otis Air Base; not the Cabinet Room, the participants, Kennedy''s words or the meeting broken off). Check: the day, by the birth of Patrick Kennedy that day (Reeves). See [[cal.1963-07-25.testing]]. Names: Bundy, O''Brien, Dutton, Cousins, Reuther, Kennedy.'
     src:
       c: a95d14a8
       rows:
-        - 'w.reeves-president-kennedy 553: 1, 2'
-        - 'via w.reeves-president-kennedy 553 n.if-there-were-a-vote-now: 1, 2'
+        - 'w.reeves-president-kennedy 553: 1, 3, 4'
+        - 'via w.reeves-president-kennedy 553 n.if-there-were-a-vote-now: 1, 3, 4'
         - 'w.sorensen-kennedy 739: 1'
-        - 'w.odonnell-johnny-we-hardly-knew 427: ?'
+        - 'w.odonnell-johnny-we-hardly-knew 427: 1'
     tags: [name:bundy-mcgeorge, name:obrien-lawrence-f, name:dutton-frederick-g, name:cousins-norman, name:reuther-walter, name:kennedy-john-f]
     time_range:
       - 1963-08-07T13:00Z
@@ -1662,6 +1668,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '4'
+        witness: w.odonnell-johnny-we-hardly-knew
+        reads: emergency surgery, not labor
+        at: '427'
   - id: cal.1963-08-07.economy
     when: Aug. 7
     date: '1963-08-07'
@@ -1743,7 +1754,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 570: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 367: 1'
-        - 'w.chen-yi-nianpu 980: ?'
+        - 'w.chen-yi-nianpu 980: 1'
     tags: [polity:prc, polity:so, polity:ussr, name:zhou-enlai, name:abdirashid-ali-shermarke, vis:only:prc+so, a:place:shanghai, a:polity:prc]
     time_range:
       - 1963-08-06T22:00Z
@@ -2176,7 +2187,7 @@ entries:
     date: '1963-08-08'
     thread: philippines
     c: The Philippines promulgates the Agricultural Land Reform Code, redefining the cultivator's relation to the land.
-    n: 'Memorandum from the CIA to the 303 Committee, [FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327). See [[cal.1966-03-02.philippines]]. Check: the place.'
+    n: '[FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327). See [[cal.1966-03-02.philippines]]. Check: the place.'
     tags: [a:polity:ph]
   - id: cal.1963-08-08.civil-rights-bill-2
     when: Aug. 8
@@ -2392,14 +2403,14 @@ entries:
     date: '1963-08-09'
     thread: soviet-union
     c: Khrushchev host to Rusk and Virginia Rusk at his Black Sea villa. Rusk on the defense of Leningrad; Khrushchev in tears. Khrushchev on the old priest who taught him from the Bible; a tour of the villa, the pool under its sliding cover, badminton. By Rusk's account.{1} Khrushchev wins at badminton, four to one, on a large Oriental rug.{2}
-    n: '[[w.rusk-as-i-saw-it-1990]], 258; [[w.beschloss-crisis-years]], 631 (the score, the rug). Check: the day; Rusk gives the visit, not the day. See [[cal.1963-08-09.soviet-union]]. Names: Khrushchev, Rusk.'
+    n: '[[w.rusk-as-i-saw-it-1990]], 258; [[w.beschloss-crisis-years]], 631 (the score, the rug). Check: the day; Rusk gives the visit, not the day. See [[cal.1963-08-09.soviet-union]]. Names: Khrushchev, Rusk, Virginia Rusk.'
     src:
       c: 19017a9f
       rows:
         - 'w.rusk-as-i-saw-it-1990 258: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.beschloss-crisis-years 631: 2'
-    tags: [name:khrushchev-nikita-s, name:rusk-dean, a:place:black-sea, a:place:leningrad, a:place:virginia]
+    tags: [name:khrushchev-nikita-s, name:rusk-dean, a:place:black-sea, a:place:leningrad, a:place:virginia, name:virginia-rusk]
   - id: cal.1963-08-09.china-leadership
     when: Aug. 9
     date: '1963-08-09'
@@ -2466,7 +2477,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367–68: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293: 2'
-        - 'w.chen-yi-nianpu 981: ?'
+        - 'w.chen-yi-nianpu 981: 2'
     tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirashid-ali-shermarke, a:place:peking, a:polity:prc, a:polity:so]
     time_range:
       - 1963-08-09T04:00Z
@@ -3164,14 +3175,14 @@ entries:
     follows:
       - cal.1963-08-12.china-leadership-3
     c: 'Zhou Enlai with Chen Yi receives Pakistan''s Ambassador, Raza (罗查).{1} On Sino-American relations: America''s wish to trade and exchange with China shows two sides of its diplomacy, to use it to press the Soviet Union to yield and to sound China out;{2} whatever America and the Soviet Union change, however small, China will think it over with care.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963; 下午5时, 人民大会堂北京厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 12, 1963; Zhou and Chen Yi receive the Pakistani ambassador, Raza (罗查); Chen Yi on the three powers'' test ban treaty: the treaty''s fraud must be seen through, for after its signing underground tests are made lawful, which in truth is a nuclear monopoly and a political monopoly, and China must stress exposing and opposing it; on Sino-American relations, Zhou says that the U.S. is not truly trying to improve them, and Chen Yi that to improve them the U.S. must settle the Taiwan question, restore China''s lawful rights in the United Nations, lift the economic blockade and withdraw the military bases threatening China, nuclear bases among them). Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-08-12.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 368, its order on the page). Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963; 下午5时, 人民大会堂北京厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 12, 1963; Zhou and Chen Yi receive the Pakistani ambassador, Raza (罗查); Chen Yi on the three powers'' test ban treaty: the treaty''s fraud must be seen through, for after its signing underground tests are made lawful, which in truth is a nuclear monopoly and a political monopoly, and China must stress exposing and opposing it; on Sino-American relations, Zhou says that the U.S. is not truly trying to improve them, and Chen Yi that to improve them the U.S. must settle the Taiwan question, restore China''s lawful rights in the United Nations, lift the economic blockade and withdraw the military bases threatening China, nuclear bases among them). Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-08-12.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 368, its order on the page). Names: Zhou Enlai, Chen Yi, Raza.'
     src:
       c: 00b31c17
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 572: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295: 1, 2'
-    tags: [polity:prc, polity:pk, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pk, a:polity:pk, a:polity:prc, a:polity:ussr]
+    tags: [polity:prc, polity:pk, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pk, a:polity:pk, a:polity:prc, a:polity:ussr, name:raza-nawabzada-agha-mohammad]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-12.china-leadership-2
     when: Aug. 12
@@ -3423,10 +3434,10 @@ entries:
         - 'via w.branch-parting-the-waters 861 n.3: 2'
         - 'w.kotz-judgment-days 79: 2'
         - 'w.thomas-robert-kennedy 263: 2'
-        - 'w.purdum-idea-whose-time-has-2014 105: ?'
         - 'w.sen-church-final-report-book-ii 52 n.173: 2'
         - 'w.sen-church-final-report-book-ii 220 n.56: 1, 2'
         - 'w.garrow-fbi-and-martin-luther 67: 3'
+        - 'w.purdum-idea-whose-time-has-2014 105: 1, 2'
     tags: [name:hoover-j-edgar, name:katzenbach-nicholas, name:king-martin-luther-jr, name:kennedy-robert-f, name:kennedy-john-f]
     time_range:
       - 1963-08-13T13:00Z
@@ -3551,7 +3562,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 573: 1, 2, 3'
         - 'w.yang-shangkun-riji II, 305–06: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1769: 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 286: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 286: 3'
     tags: [polity:prc, name:zhou-enlai, name:bo-yibo, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:li-xiannian, vis:only:prc]
   - id: cal.1963-08-13.china-leadership-3
     when: Aug. 13
@@ -4952,7 +4963,7 @@ entries:
     place: saigon
     thread: vietnam-saigon
     c: 'Saigon.{1} Some twenty thousand at a rally at the Xá Lợi pagoda.{2} That evening, by Trần Văn Đôn''s account to the CIA of Aug. 23, ten generals decide on the action of Aug. 20–21, Nhu not their prompter: Đôn, Tôn Thất Đính, Đỗ Cao Trí, Trần Thiện Khiêm, Nguyễn Khánh, Mai Hữu Xuân, Nguyễn Ngọc Lễ, Lê Văn Kim, Dương Văn Minh and one other.{3}'
-    n: '[FRUS 1961–63, III, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v03/d275), para. 5 (CIA Saigon, Aug. 24; one general''s name withheld); [doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v03/d261) (the embassy, Aug. 21: the impetus from the generals; Sunday''s large crowd at Xá Lợi). [[w.moyar-triumph-forsaken]], 231–32 (the rally; the generals'' meeting and their reasons; their request to Diệm, his consent, no bonze to be harmed). To check: Saigon to State, Aug. 21, 1963, DDRS, 1985, 22 (cited by [[w.moyar-triumph-forsaken]], 231 n.5); [FRUS 1961–63, III, doc. 264](https://history.state.gov/historicaldocuments/frus1961-63v03/d264) (Carroll to McNamara, Aug. 21, 1963; cited by [[w.moyar-triumph-forsaken]], 231 n.5); Ho Son Dai and Tran Phan Chan, Lich Su Saigon-Cho Lon-Gia Dinh Khang Chien (1994), 364 (cited by [[w.moyar-triumph-forsaken]], 231 n.3). See [[cal.1963-05-08.vietnam]]. Names: Trần Văn Đôn, Tôn Thất Đính, Trần Thiện Khiêm, Nguyễn Khánh, Lê Văn Kim, Dương Văn Minh, Ngô Đình Nhu, Đỗ Cao Trí. Check: Moyar''s twenty thousand.'
+    n: '[FRUS 1961–63, III, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v03/d275), para. 5 (CIA Saigon, Aug. 24; one general''s name withheld); [doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v03/d261) (the embassy, Aug. 21: the impetus from the generals; Sunday''s large crowd at Xá Lợi). [[w.moyar-triumph-forsaken]], 231–32 (the rally; the generals'' meeting and their reasons; their request to Diệm, his consent, no bonze to be harmed). To check: Saigon to State, Aug. 21, 1963, DDRS, 1985, 22 (cited by [[w.moyar-triumph-forsaken]], 231 n.5); [FRUS 1961–63, III, doc. 264](https://history.state.gov/historicaldocuments/frus1961-63v03/d264) (Carroll to McNamara, Aug. 21, 1963; cited by [[w.moyar-triumph-forsaken]], 231 n.5); Ho Son Dai and Tran Phan Chan, Lich Su Saigon-Cho Lon-Gia Dinh Khang Chien (1994), 364 (cited by [[w.moyar-triumph-forsaken]], 231 n.3). See [[cal.1963-05-08.vietnam]]. Names: Trần Văn Đôn, Tôn Thất Đính, Trần Thiện Khiêm, Nguyễn Khánh, Lê Văn Kim, Dương Văn Minh, Ngô Đình Nhu, Đỗ Cao Trí, Mai Hữu Xuân. Check: Moyar''s twenty thousand.'
     src:
       c: 0dae46e9
       rows:
@@ -4964,7 +4975,7 @@ entries:
         - 'via w.moyar-triumph-forsaken 231 n.5c: 2'
         - 'via w.moyar-triumph-forsaken 231 n.5d: 2'
         - 'via w.moyar-triumph-forsaken 231 n.3: 1'
-    tags: [name:tran-van-don, name:ton-that-dinh, name:tran-thien-khiem, name:nguyen-khanh, name:le-van-kim, name:duong-van-minh, name:ngo-dinh-nhu, place:saigon, name:do-cao-tri, a:place:saigon, a:place:xa-loi]
+    tags: [name:tran-van-don, name:ton-that-dinh, name:tran-thien-khiem, name:nguyen-khanh, name:le-van-kim, name:duong-van-minh, name:ngo-dinh-nhu, place:saigon, name:do-cao-tri, a:place:saigon, a:place:xa-loi, name:mai-huu-xuan]
   - id: cal.1963-08-18.china-leadership
     when: Aug. 18
     date: '1963-08-18'
@@ -5331,7 +5342,9 @@ entries:
     place: washington
     thread: succession
     also: [congress]
-    c: Kennedy, strongly for the center, signs S. 1652 (P.L. 88-100, [77 Stat. 128](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg128.pdf)), giving the trustees of the National Cultural Center three more years to raise the construction money privately.
+    c: Kennedy, strongly for the center, signs S. 1652 (P.L. 88-100), giving the trustees of the National Cultural Center three more years to raise the construction money privately.
+    us_laws:
+      88-100: P.L. 88-100
     n: '[[w.cq-weekly-report]], Dec. 27, 1963, 2252. Congress gave the land in 1958 (P.L. 85-874, [72 Stat. 1698](https://www.govinfo.gov/content/pkg/STATUTE-72/pdf/STATUTE-72-Pg1698.pdf)), on condition the money be raised within five years. Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1963-08-19.california
@@ -5465,12 +5478,12 @@ entries:
     thread: defense
     also: [congress, testing]
     c: 'Gilpatric and Taylor before Russell''s subcommittee on the reclama, Brown, LeMay and Wheeler with them. Gilpatric: the test ban has not altered "our assessment of the military threat"; McGovern''s $4 billion "would eliminate over one-half" of the strategic forces'' share. Taylor: every strategic weapon has the Chiefs'' "unanimous support."'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 139. Names: Gilpatric, Taylor, Russell, McGovern.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 139. Names: Gilpatric, Taylor, Russell, McGovern, LeMay.'
     src:
       c: 8f5b282c
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 139: all'
-    tags: [name:gilpatric-roswell-l, name:taylor-maxwell, name:russell-richard-b, name:mcgovern-george]
+    tags: [name:gilpatric-roswell-l, name:taylor-maxwell, name:russell-richard-b, name:mcgovern-george, name:lemay-curtis-e]
     time_range:
       - 1963-08-20T13:00Z
       - 1963-08-20T21:00Z
@@ -5483,7 +5496,13 @@ entries:
     time: 1963-08-20T02:00Z
     thread: china-zhou
     also: [china-industry]
-    c: 'Zhou Enlai at the drafting committee for the Central Committee''s decision "On Industrial Development," Aug. 20–24.{1} Aug. 23 he agrees with Deng Xiaoping that "base on reality, look to the future" starts the line, with four additions: sum up fourteen years'' experience, plus and minus; estimate the present rightly, from a few basic figures; set a far aim, the four modernizations within twenty-three years or the twentieth century, not being first in the world; grasp China''s mark: large country, rich resources, many people, heavy task.{2} Chen Boda explains the draft the morning of Aug. 20, Bo Yibo and Deng speaking in the afternoon; Aug. 21 Ke Qingshi, Song Renqiong and Tao Zhu speak; Aug. 22 Li Jingquan, Li Xuefeng and Liu Lantao; Aug. 23 Peng Zhen and Zhou Enlai; Aug. 24 Nie Rongzhen and Cheng Zihua.{3} Peng Zhen, the afternoon of Aug. 23: two steps, after the three years'' transition about ten years to a first independent and fairly complete economic system, steel perhaps 20 million tons; the base first, in farming, industry and science.{4}'
+    c: 'Zhou Enlai at the drafting committee for the Central Committee''s decision "On Industrial Development," Aug. 20–24.{1} Aug. 23 he agrees with Deng Xiaoping that "base on reality, look to the future" starts the line, with four additions: sum up fourteen years'' experience, plus and minus; estimate the present rightly, from a few basic figures; set a far aim, the four modernizations within twenty-three years or the twentieth century, not being first in the world; grasp China''s mark: large country, rich resources, many people, heavy task.{2} Chen Boda explains the draft the morning of Aug. 20, Bo Yibo and Deng speaking in the afternoon;{8} Aug. 21 Ke Qingshi, Song Renqiong and Tao Zhu speak; Aug. 22 Li Jingquan, Li Xuefeng and Liu Lantao;{9} Aug. 23 Peng Zhen and Zhou Enlai;{6} Aug. 24 Nie Rongzhen and Cheng Zihua.{7} Peng Zhen, the afternoon of Aug. 23: two steps, after the three years'' transition about ten years to a first independent and fairly complete economic system, steel perhaps 20 million tons; the base first, in farming, industry and science.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '3'
+      '8': '5'
+      '9': '5'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 574 (Aug. 20–24, 1963); [[w.yang-shangkun-riji]], II, 307 (Aug. 20, 1963; Aug. 20, 10 a.m. to noon, the industrial document''s drafting committee, Chen Boda explaining; Yang there); [[w.yang-shangkun-riji]], II, 308–09 (Aug. 21–24, 1963; the drafting committee: Aug. 21, 3 to 6:30 p.m., Ke Qingshi, Song Renqiong and Tao Zhu speak; Aug. 22, 3 to 6:30 p.m., Li Jingquan, Li Xuefeng and Liu Lantao; Aug. 23, 3 to 6 p.m., Peng Zhen and Zhou Enlai; Aug. 24, 3 to 6 p.m., Nie Rongzhen and Cheng Zihua; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1770 (Aug. 20–24, 1963; Deng presides at the meetings of the Central Committee''s drafting committee on industrial development; on the 20th says that the industrial line and plan must start from reality and consider the base of agriculture, industry and science and technology; urges, as a near goal, within five to seven years an independent industrial system on a national scale; the summary is in the *Selected Works of Deng Xiaoping*, vol. 1, as ''Base on reality, look to the future'' 《立足现实，放眼前途》); [[w.peng-zhen-nianpu-1902]], IV, 287–88 (Aug. 20–24, 1963; Peng Zhen at the drafting committee of the decision on industrial development; Aug. 23, afternoon, he speaks: two steps, after the three years'' transition about ten years to a first independent and fairly complete system, then the long view; steel perhaps 20 million tons; the base first, farming, industry and science; food, clothing and goods, defense, the four modernizations and breakthroughs in advanced technique; industry held back because farming could not feed it; defense industry neglected until Chiang''s threat last year; fuel, materials, precision machines and large equipment; mining the base of heavy industry; balance across and along; enterprises run by economic means; series and standards; thrift, cash crops, light industry, exports; too many middle links; cadres to dig in; prices and wages); [[w.yang-shangkun-riji]], II, 307–09; [[w.peng-zhen-nianpu-1902]], IV, 287. Continues 575. The time is the first day''s. Made public: 1997. Names: Zhou Enlai, Deng Xiaoping, Chen Boda, Bo Yibo, Ke Qingshi, Song Renqiong, Tao Zhu, Li Jingquan, Li Xuefeng, Liu Lantao, Peng Zhen, Nie Rongzhen, Cheng Zihua.'
     src:
       c: 50409fae
@@ -5491,10 +5510,10 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 574: 1, 2'
         - 'w.yang-shangkun-riji II, 307: 1'
         - 'w.yang-shangkun-riji II, 308–09: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1770: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 287–88: ?'
-        - 'w.yang-shangkun-riji II, 307–09: 3'
+        - 'w.yang-shangkun-riji II, 307–09: 8, 9, 6, 7'
         - 'w.peng-zhen-nianpu-1902 IV, 287: 4'
+        - 'w.peng-zhen-nianpu-1902 IV, 287–88: 1, 6, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1770: 1, 8'
     tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, vis:only:prc, name:chen-boda, name:bo-yibo, name:ke-qingshi, name:song-renqiong, name:tao-zhu, name:li-jingquan, name:li-xuefeng, name:liu-lantao, name:peng-zhen, name:nie-rongzhen, name:cheng-zihua, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-20.china-leadership-2
@@ -6976,10 +6995,10 @@ entries:
       c: 721fe4d1
       rows:
         - 'via w.schlesinger-robert-kennedy-and-his 713 n.58: 1, 2'
-        - 'w.robert-kennedy-in-his 8: ?'
         - 'via x.1965-02-27.rfk-recorded-interview-by-the-author: 1'
         - 'w.schlesinger-robert-kennedy-and-his 713: 1, 2'
         - 'w.freedman-kennedys-wars 370–71: 1'
+        - 'w.robert-kennedy-in-his 8: 1'
     tags: [name:kennedy-robert-f, name:mcnamara-robert-s, name:taylor-maxwell]
     time_range:
       - 1963-08-25T13:00Z
@@ -7113,10 +7132,12 @@ entries:
     time: 1963-08-26T16:00Z
     place: washington
     thread: vietnam
-    c: 'White House meetings each day on the cable.{1} Aug. 26, noon: Kennedy meets McNamara, Gilpatric, Taylor, Rusk, Ball, Harriman and Hilsman;{5} Hilsman explains the cable and "direct support"; Taylor has no experience of turning the choice of a head of state over to local generals.{6} Kennedy is against removing Diệm and Nhu for "media pressure." Aug. 27: Colby and Krulak report; Kennedy: no coup unless likely to succeed. Aug. 28, noon: McNamara, not to go on "as if propelled by momentum"; Ball and Harriman for a coup; Nolting against.{3} The advisers divide on a coup.{4}'
+    c: 'White House meetings each day on the cable.{1} Aug. 26, noon: Kennedy meets McNamara, Gilpatric, Taylor, Rusk, Ball, Harriman and Hilsman;{5} Hilsman explains the cable and "direct support"; Taylor has no experience of turning the choice of a head of state over to local generals.{6} Kennedy is against removing Diệm and Nhu for "media pressure." Aug. 27: Colby and Krulak report; Kennedy: no coup unless likely to succeed. Aug. 28, noon: McNamara, not to go on "as if propelled by momentum";{7} Ball and Harriman for a coup; Nolting against.{8} The advisers divide on a coup.{4}'
     cut_from:
       '5': '2'
       '6': '2'
+      '7': '3'
+      '8': '3'
     n: '[FRUS 1961–63, III, doc. 289](https://history.state.gov/historicaldocuments/frus1961-63v03/d289); [doc. 303](https://history.state.gov/historicaldocuments/frus1961-63v03/d303); [FRUS 1961–63, IV, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v04/d1). Kennedy, Oval Office recordings on Vietnam. [[w.miller-misalliance]], 291–93 (six days of meetings from Aug. 26); [[w.gibbons-u-s-government-and]], II, 151–52, 155–56 (the meetings of Aug. 26, 27, 28 and 29); [[w.schulimson-joint-chiefs-of-staff]], 336–44; [[w.moyar-triumph-forsaken]], 239–41 (the noon meeting of Aug. 26: Kennedy''s anger, Taylor''s, McNamara''s and McCone''s; no reversal); [[w.rusk-as-i-saw-it-1990]], 438 (the meeting of Monday, Aug. 26); [[w.preston-war-council]], 124; [[w.mcnamara-in-retrospect]], ch. 3 at nn.8–11 (Aug. 26: Kennedy against removing Diệm and Nhu for "media pressure"; Taylor against a coup; McNamara''s two questions for Lodge; Kennedy to Hilsman on Nolting, "Maybe logically." Aug. 27: Colby, Krulak; Kennedy, no coup unless likely to succeed. Aug. 28, noon: McNamara, not to go on "as if propelled by momentum"; Ball, Harriman for a coup; Nolting against). [[w.reeves-president-kennedy]], 564–68; [[w.taylor-swords-and-plowshares]], 293–95 (Monday at noon, the President with McNamara, Gilpatric, Taylor, Rusk, Ball, Harriman and Hilsman; Hilsman on "direct support"; Taylor: no experience of letting local generals choose a head of state; the next day Nolting asked in, "Maybe properly colored"; noon meetings Aug. 24–31); [[w.schlesinger-robert-kennedy-and-his]], 713–14 ("Stormy meetings followed": Harriman, Ball, Hilsman and Forrestal say the United States "must decide now to go through to a successful overthrow"; Taylor, McNamara, McCone and Johnson strongly oppose a coup; Nolting "brought in on August 27 to give the case for Diem," Gilpatric on the "tongue-lashing" Nolting took from Harriman; not "each day"); [[w.taylor-swords-and-plowshares]], 293–94; [[w.mcnamara-in-retrospect]], ch. 3 at nn.8–11. [[w.ball-past-has-another-pattern]], 372 (Aug. 26: McCone, McNamara and Taylor against the cable; Ball holds to it); [[w.schlesinger-robert-kennedy-and-his]], 713; [[w.beschloss-crisis-years]], 652; [[w.freedman-kennedys-wars]], 369. [FRUS 1961–63, III, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v03/d302) (Forrestal''s points for the President to close the meeting of Aug. 27: "The United States cannot support a government in South Vietnam which is dominated by Counselor Nhu"). The time is the first day''s. To check: [[w.blair-lodge-in-vietnam]]. See [[cal.1963-08-24.vietnam]]. Names: Kennedy, McNamara, Gilpatric, Taylor, Rusk, Ball, Harriman, Hilsman, Colby, Krulak, Nolting, Forrestal, McCone, Johnson, Ngô Đình Diệm, Ngô Đình Nhu.'
     src:
       c: 3d56dfb4
@@ -7149,13 +7170,18 @@ entries:
         - 'via x.1963-08-28.bromley-smith-memorandum-of-conference-with: 1'
         - 'via w.preston-war-council 124 n.64a: 1'
         - 'w.taylor-swords-and-plowshares 293–95: 1'
-        - 'w.schlesinger-robert-kennedy-and-his 713–14: ?'
         - 'w.taylor-swords-and-plowshares 293–94: 5, 6'
-        - 'w.mcnamara-in-retrospect ch. 3 at nn.8–11: 1, 3'
+        - 'w.mcnamara-in-retrospect ch. 3 at nn.8–11: 1, 7, 8'
         - 'w.schlesinger-robert-kennedy-and-his 713: 4'
-        - 'w.beschloss-crisis-years 652: 1, 5, 6, 3, 4'
+        - 'w.beschloss-crisis-years 652: 1, 5, 6, 7, 8, 4'
         - 'w.freedman-kennedys-wars 369: 5'
+        - 'w.schlesinger-robert-kennedy-and-his 713–14: 1, 8, 4'
     tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:gilpatric-roswell-l, name:taylor-maxwell, name:rusk-dean, name:ball-george-w, name:harriman-w-averell, name:hilsman-roger, name:colby-william-e, name:krulak-victor-h, name:nolting-frederick-e-jr, name:forrestal-michael-v, name:mccone-john-a, name:johnson-lyndon-b, name:ngo-dinh-diem, name:ngo-dinh-nhu]
+    variants:
+      - unit: '1'
+        witness: w.schlesinger-robert-kennedy-and-his
+        reads: not each day
+        at: 713–14
   - id: cal.1963-08-26.vietnam-5
     when: Aug. 26
     date: '1963-08-26'
@@ -7185,17 +7211,20 @@ entries:
     date: '1963-08-26'
     place: saigon
     thread: vietnam-saigon
-    c: 'Saigon. Lodge, the morning, with Harkins, Trueheart, Mecklin and the station chief: the American official hand not to show; Harkins to take no initiative with the generals.{1} Conein to Trần Thiện Khiêm, about 12:45 p.m., with the points of the American position; the generals in accord, Khiêm replies;{2} Đôn not to be told yet.{3} Another officer to Nguyễn Khánh at Pleiku.{4}'
+    c: 'Saigon. Lodge, the morning, with Harkins, Trueheart, Mecklin and the station chief: the American official hand not to show; Harkins to take no initiative with the generals.{1} Conein to Trần Thiện Khiêm, about 12:45 p.m., with the points of the American position;{5} the generals in accord, Khiêm replies;{6} Đôn not to be told yet.{3} Another officer to Nguyễn Khánh at Pleiku.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
     n: 'FRUS 1961–63, III, docs. [290](https://history.state.gov/historicaldocuments/frus1961-63v03/d290); [291](https://history.state.gov/historicaldocuments/frus1961-63v03/d291) (the station, Aug. 26). [[w.miller-misalliance]], 291 (Lodge to go "straight to the generals"; Conein to Khiêm, Aug. 26); [[w.miller-misalliance]], 291 n.43 (another CIA officer sent to Khánh); [[w.sen-church-alleged-assassination-plots]], 219 (the Director to Saigon, Aug. 26: Conein and another CIA officer told to see Generals Khiêm and Khánh, "to convey to them the substance of Deptel 243," and to remind them "We cannot be of any help during initial action of assuming power of state. Entirely their own action, win or lose"; not the meetings, the hour, Lodge''s meeting or Pleiku). See [[cal.1963-08-24.vietnam]]. Names: Lodge, Harkins, Trueheart, Mecklin, Conein, Trần Thiện Khiêm, Trần Văn Đôn, Nguyễn Khánh.'
     src:
       c: 687aacc3
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d290: 1, 4'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d291: 2, 3'
-        - 'w.miller-misalliance 291: 2'
-        - 'via w.miller-misalliance 291 n.43: 1, 2, 3, 4'
-        - 'w.sen-church-alleged-assassination-plots 219: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d291: 5, 6, 3'
+        - 'w.miller-misalliance 291: 5, 6'
+        - 'via w.miller-misalliance 291 n.43: 1, 5, 6, 3, 4'
         - 'w.miller-misalliance 291 n.43: 4'
+        - 'w.sen-church-alleged-assassination-plots 219: 5, 4'
     tags: [name:lodge-henry-cabot, name:harkins-paul-d, name:trueheart-william-c, name:mecklin-john, name:conein-lucien, name:tran-thien-khiem, name:tran-van-don, name:nguyen-khanh, place:saigon, a:place:saigon, a:place:pleiku]
     time_range:
       - 1963-08-25T22:00Z
@@ -7314,14 +7343,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.sen-church-alleged-assassination-plots]], 219 (citing the Pentagon Papers, Gravel ed., II, 212); [[w.beschloss-crisis-years]], 653; [[w.freedman-kennedys-wars]], 370. Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1963-08-25.vietnam-3]]. Names: Nhu.'
+    n: '[[w.sen-church-alleged-assassination-plots]], 219 (citing the Pentagon Papers, Gravel ed., II, 212); [[w.beschloss-crisis-years]], 653; [[w.freedman-kennedys-wars]], 370. Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1963-08-25.vietnam-3]]. Names: Nhu, Hilsman.'
     src:
       c: 216a4e96
       rows:
         - 'w.beschloss-crisis-years 653: 2, 3'
         - 'w.freedman-kennedys-wars 370: 3, 4'
         - 'w.sen-church-alleged-assassination-plots 219: 3'
-    tags: [name:ngo-dinh-nhu, a:polity:rvn, a:polity:us]
+    tags: [name:ngo-dinh-nhu, a:polity:rvn, a:polity:us, name:hilsman-roger]
     time_range:
       - 1963-08-25T21:00Z
       - 1963-08-26T00:00Z
@@ -7500,10 +7529,12 @@ entries:
     date: '1963-08-27'
     place: washington
     thread: railroads
-    c: Senate passes S.J. Res. 102, [90–2](https://voteview.com/rollcall/RS0880116), Morse and Tower against;{1} the House, 286–66, standing, Aug. 28.{2} Signed that day, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf), before the strike set for 12:01 a.m.{3} Aug. 29. The firemen and crew-consist issues to a board of seven, two named by each side and three neutral; no strike or lockout meanwhile.{4}
-    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate and House passage, Public Law 88–108, [77 Stat. 132](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf)). The time is the first day''s. [[w.cq-weekly-report]], Dec. 13, 1963, 2167. [[w.cq-weekly-report]], Dec. 20, 1963, 2219. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
+    c: Senate passes S.J. Res. 102, [90–2](https://voteview.com/rollcall/RS0880116), Morse and Tower against;{1} the House, 286–66, standing, Aug. 28.{2} Signed that day, before the strike set for 12:01 a.m.{3} Aug. 29. The firemen and crew-consist issues to a board of seven, two named by each side and three neutral; no strike or lockout meanwhile.{4}
+    us_laws:
+      88-108: S.J. Res. 102
+    n: 'The Senate sat from noon to 8:06 p.m.: [Daily Digest, D416](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=414). [109 Cong. Rec. Senate, Aug. 27, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf); [109 Cong. Rec. House, Aug. 28, 1963](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf). Statement by the President Upon Signing Bill To Avert the Nationwide Railroad Shutdown, [1963 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704) (Aug. 28, 1963). [[w.sorensen-kennedy]], 443 (the law, compulsory arbitration); [[w.cq-weekly-report]], Nov. 1, 1963, ii (Senate and House passage, Public Law 88–108). The time is the first day''s. [[w.cq-weekly-report]], Dec. 13, 1963, 2167. [[w.cq-weekly-report]], Dec. 20, 1963, 2219. To check: [[w.kaufman-railroad-labor-dispute]]; [[w.comment-ad-hoc-compulsory-arbitration]]. See [[cal.1963-07-09.railroads]]. Names: Morse, Tower.'
     src:
-      c: 3c34656e
+      c: f5237ece
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-5-1.pdf: 1, 2, 3, 4'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-6-2.pdf: 1, 2, 3, 4'
@@ -7511,9 +7542,9 @@ entries:
         - 'https://voteview.com/rollcall/RS0880116: 1'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg132.pdf: 3'
         - 'w.sorensen-kennedy 443: 3'
-        - 'w.cq-weekly-report Nov. 1, 1963, ii: ?'
         - 'w.cq-weekly-report Dec. 13, 1963, 2167: 1, 2, 3, 4'
         - 'w.cq-weekly-report Dec. 20, 1963, 2219: 1, 2, 3, 4'
+        - 'w.cq-weekly-report Nov. 1, 1963, ii: 1, 2'
     tags: [name:morse-wayne, name:tower-john-g, name:kennedy-john-f]
     short: arbitration by statute
     time_range:
@@ -7532,7 +7563,7 @@ entries:
       c: c5cedd37
       rows:
         - 'w.gallup-poll III, 1836: 1, 2'
-        - 'w.whalen-longest-debate 24: ?'
+        - 'w.whalen-longest-debate 24: 2'
     tags: [a:place:washington]
     variants:
       - unit: '2'
@@ -7558,7 +7589,9 @@ entries:
     when: Aug. 27
     date: '1963-08-27'
     thread: economy-debt-limit
-    c: The $309 billion debt limit continued to Nov. 30 signed, [77 Stat. 131](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg131.pdf).
+    c: The $309 billion debt limit continued to Nov. 30 signed.
+    us_laws:
+      88-106: $309 billion debt limit continued to Nov. 30
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1881 (the extension). See [[cal.1963-08-07.economy-debt-limit]].'
     tags: [name:kennedy-john-f]
     time_range:
@@ -7818,13 +7851,17 @@ entries:
     place: accra
     thread: africa
     also: [civil-rights-organizations]
-    c: Accra. W. E. B. Du Bois dies at 10:40 p.m. local time, aged 95, by Xinhua's report; he has had pneumonia since Aug. 25.{1} His condition worsens that evening and his breathing weakens.{2}
+    c: Accra.{3} W. E. B. Du Bois dies at 10:40 p.m. local time, aged 95, by Xinhua's report;{4} he has had pneumonia since Aug. 25.{5} His condition worsens that evening and his breathing weakens.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: 'Zhou Erfu 周而复, "Heise de huoyan — dao Duboyisi boshi" 黑色的火焰——悼杜波依斯博士 ("The black flame: mourning Dr. Du Bois"), [[w.renmin-ribao]], [Sept. 11, 1963, 6](https://cn.govopendata.com/renminribao/1963/09/11/6/). The words: 今天在当地时间二十二时四十分在阿克拉因病逝世，享年九十五岁 (Sept. 11, 1963, 6). [[w.renmin-ribao]], [Sept. 11, 1963, 6](https://cn.govopendata.com/renminribao/1963/09/11/6/) (二十七日晚上病况恶化，呼吸渐弱). [[w.buchanan-greatest-comeback]], 50 (Du Bois''s death in Ghana). Check: Buchanan, 50, gives his death as 1961. To check: the Ghanaian and American reports. See [[cal.1963-09-11.china-propaganda-3]]. Names: Du Bois.'
     src:
       c: 9ef488d7
       rows:
-        - 'https://cn.govopendata.com/renminribao/1963/09/11/6/: 1, 2'
-        - 'w.buchanan-greatest-comeback 50: ?'
+        - 'https://cn.govopendata.com/renminribao/1963/09/11/6/: 3, 4, 5, 2'
+        - 'w.buchanan-greatest-comeback 50: 4'
     tags: [polity:gh, polity:us, name:w-e-b-du-bois, a:place:accra]
     time_zone: Africa/Accra
   - id: cal.1963-08-27.china-foreign
@@ -7996,15 +8033,19 @@ entries:
         - 'via x.1963-08-28.memorandum-of-a-conversation-aug-28-1963-6-p-m: 6'
         - 'via w.preston-war-council 124 n.64b: 1'
         - 'w.selverstone-kennedy-withdrawal 143: 2, 3'
-        - 'w.schlesinger-robert-kennedy-and-his 713: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d1: 1, 2, 3, 4, 5, 6, 7, 8, 9'
         - 'w.beschloss-crisis-years 653: 1, 2, 3, 4'
+        - 'w.schlesinger-robert-kennedy-and-his 713: 2, 3'
     tags: [name:ball-george-w, name:harriman-w-averell, name:nolting-frederick-e-jr, name:kennedy-john-f, name:ngo-dinh-diem, name:lodge-henry-cabot, name:harkins-paul-d, name:hilsman-roger, name:forrestal-michael-v, name:mcnamara-robert-s, name:dillon-c-douglas, name:kennedy-robert-f, name:taylor-maxwell, name:gilpatric-roswell-l, name:bundy-mcgeorge, name:colby-william-e, name:johnson-lyndon-b, a:polity:us]
     variants:
       - unit: '9'
         witness: w.selverstone-kennedy-withdrawal
         reads: Ball and Harriman "already beyond the point of no return," the question "how do we make this coup successful"
         at: '143'
+      - unit: '2'
+        witness: w.schlesinger-robert-kennedy-and-his
+        reads: words given to Harriman, Ball, Hilsman and Forrestal, not Ball alone
+        at: '713'
   - id: cal.1963-08-28.economy
     when: Aug. 28
     date: '1963-08-28'
@@ -8618,9 +8659,9 @@ entries:
         - 'w.asselin-hanois-road-to-the 156: 1, 2, 3'
         - 'via x.1963-08-30.british-embassy-paris-to-fo: 1'
         - 'via x.1963-09-18.notes-reactions-declaration-de-gaulle: 2'
-        - 'w.selverstone-kennedy-withdrawal 146–47: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 367: 1, 4'
         - 'w.freedman-kennedys-wars 376: 1'
+        - 'w.selverstone-kennedy-withdrawal 146–47: 1, 4'
     tags: [name:de-gaulle-charles, a:polity:rvn, a:place:hanoi, a:place:algiers, a:polity:fr, ok:fields-place]
   - id: cal.1963-08-29.china-leadership
     when: Aug. 29
@@ -8630,14 +8671,17 @@ entries:
     also: [vietnam-diplomacy, china-foreign]
     follows:
       - cal.1963-08-29.china-leadership-3
-    c: Yinian Tang, afternoon.{1} Mao receives the National Liberation Front's delegation under Nguyễn Thị Bình, with the poet Thanh Hải.{2} Ngô Đình Diệm presses monks, students, teachers and professors; the struggle in the south widens; Hồ Chí Minh has made a statement, a good one; he will echo it with his own, and likes to study the Front's tactics, in which it has invented much, as in the war with Japan.{3}
+    c: Yinian Tang, afternoon.{1} Mao receives the National Liberation Front's delegation under Nguyễn Thị Bình, with the poet Thanh Hải.{2} Ngô Đình Diệm presses monks, students, teachers and professors; the struggle in the south widens; Hồ Chí Minh has made a statement, a good one;{4} he will echo it with his own, and likes to study the Front's tactics, in which it has invented much, as in the war with Japan.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 29, 1963. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297–98 (Aug. 29, 1963; Mao receives the delegation of the National Liberation Front of South Vietnam under Nguyễn Thị Bình (阮氏苹), which has come to take part in the rally of all circles in the capital supporting the patriotic struggle of the South Vietnamese people and Buddhists against the U.S. and the Ngô Đình Diệm clique); "Mao zhuxi jiejian Yuenan nanfang pengyou, fabiao shengming zhichi Hu Zhiming zhuxi shengming, fandui Mei-Wu jituan zuixing" 毛主席接见越南南方朋友 发表声明支持胡志明主席声明，反对美吴集团罪行 ("Chairman Mao receives friends from South Vietnam and issues a statement supporting Chairman Hồ''s, against the crimes of the American–Diệm clique"), [[w.renmin-ribao]], [Aug. 30, 1963, 1](https://cn.govopendata.com/renminribao/1963/08/30/1/); [[w.peking-review]], no. 36, 3 (the reception of Aug. 29, and the statement made at it). Made public: 2001. The order: after [[cal.1963-08-29.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297, 297–98, its order on the pages). To check: Hồ Chí Minh''s statement of Aug. 28, 1963 (n. 63). Names: Mao Zedong, Nguyễn Thị Bình, Hồ Chí Minh, Ngô Đình Diệm, Thanh Hải.'
     src:
       c: 74664ea5
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1963: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1963: 1, 2, 4, 5'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297–98: 2'
-        - 'w.peking-review no. 36, 3: ?'
+        - 'w.peking-review no. 36, 3: 2, 5'
     tags: [polity:prc, polity:nlf, polity:rvn, name:mao-zedong, name:nguyen-thi-binh, name:ho-chi-minh, vis:only:prc+nlf, name:ngo-dinh-diem, name:thanh-hai, a:polity:jp]
   - id: cal.1963-08-29.china-leadership-2
     when: Aug. 29
@@ -8662,8 +8706,8 @@ entries:
         - 'https://digitalarchive.umd.edu/document/240256: 2, 3'
         - 'w.mao-zedong-waijiao-wenxuan 503: 4'
         - 'w.mao-zedong-waijiao-wenxuan 504–05: 6, 7'
-        - 'w.peking-review no. 36, 3: ?'
         - 'w.peking-review no. 36, 6: 7'
+        - 'w.peking-review no. 36, 3: 2'
     tags: [polity:prc, polity:rvn, polity:us, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:ngo-dinh-diem, name:ho-chi-minh, name:rhee-syngman, a:polity:rvn, a:polity:us, a:place:peking]
     variants:
       - unit: '1'
@@ -8937,7 +8981,7 @@ entries:
     follows:
       - cal.1963-08-23.king
     c: 'Sullivan, the FBI''s intelligence chief, to Belmont, two days after the March: King "the most dangerous Negro of the future in this nation."{1} On Hoover''s rebuke: "The Director is correct. We were completely wrong about believing the evidence was not sufficient to determine some years ago that Fidel Castro was not a communist or under communist influence."{2} Therefore, he writes, "it may be unrealistic to limit ourselves" to legalistic proof.{3} In the light of King''s "powerful demagogic speech yesterday," Sullivan writes, he "stands head and shoulders over all other Negro leaders put together" in influencing great masses of Negroes.{4}'
-    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–17, 165; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 96–97; [[w.sen-church-final-report-book-iii]], 107–08; [[w.sen-church-final-report-book-ii]], 11 n.68; [[w.sen-church-final-report-book-ii]], 220 n.55; [[w.sen-church-final-report-book-ii]], 250 & nn.148-150; [[w.sen-church-final-report-book-iii]], 480 n.423; [[w.garrow-fbi-and-martin-luther]], 68–69. Check: [[w.branch-parting-the-waters]], 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King.'
+    n: '[[w.branch-pillar-of-fire]], 150; [[w.branch-parting-the-waters]], 902–4; [[w.kotz-judgment-days]], 76 ("the most dangerous Negro of the future in this Nation"); [[w.purdum-idea-whose-time-has-2014]], 112 (Sullivan''s memorandum, endorsed by Hoover, "we must mark him now," circulated through the government; Purdum''s day the day after the March, and "in this country"; not Belmont); [[w.report-of-the-department]], 116–17, 165; [[w.hsca-final-report]], 435; [[w.churchill-cointelpro-papers]], 96–97; [[w.sen-church-final-report-book-iii]], 107–08; [[w.sen-church-final-report-book-ii]], 11 n.68; [[w.sen-church-final-report-book-ii]], 220 n.55; [[w.sen-church-final-report-book-ii]], 250 & nn.148-150; [[w.sen-church-final-report-book-iii]], 480 n.423; [[w.garrow-fbi-and-martin-luther]], 68–69. Check: [[w.branch-parting-the-waters]], 902–4: before the march Sullivan''s analysis found little Communist part in it; Hoover across it: "This memo reminds me vividly of those I received when Castro took over Cuba"; Sullivan, Aug. 30: "The Director is correct. ... We were completely wrong"; King "head and shoulders over all other Negro leaders"; Hoover on Sullivan''s proposal of COINTELPRO: "I don''t intend to waste time and money until you can make up your minds.". The order: after [[cal.1963-08-23.king]], [[w.report-of-the-department]], 116. To check: Sullivan to Belmont, Aug. 30, 1963, FK-NR (cited by [[w.branch-pillar-of-fire]], 150); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Made public: Check; Branch cites the FBI''s King file. See [[cal.1963-08-28.march-on-washington]]. Names: Sullivan, Martin Luther King, Fidel Castro, Belmont.'
     src:
       c: 17ca2f2f
       rows:
@@ -8946,7 +8990,6 @@ entries:
         - 'w.branch-parting-the-waters 902–4: 1'
         - 'via w.branch-parting-the-waters 903 n.2: 1'
         - 'w.kotz-judgment-days 76: 1'
-        - 'w.purdum-idea-whose-time-has-2014 112: ?'
         - 'w.report-of-the-department 116–17, 165: 1, 2, 3'
         - 'w.hsca-final-report 435: 1, 2, 3'
         - 'w.churchill-cointelpro-papers 96–97: 1, 2, 3'
@@ -8957,12 +9000,13 @@ entries:
         - 'w.sen-church-final-report-book-ii 250 & nn.148-150: 1, 2, 3, 4'
         - 'w.sen-church-final-report-book-iii 480 n.423: 1, 2, 3, 4'
         - 'w.garrow-fbi-and-martin-luther 68–69: 1, 2, 3, 4'
+        - 'w.purdum-idea-whose-time-has-2014 112: 1'
     gloss:
       title: Commentary
       text:
         - 'Sullivan (1975): "I do not apologize for this tactic" ([[w.sen-church-final-report-book-iii]], 107–08).'
         - 'The Church Committee (1976): one of two documents that show the extraordinary nature of the campaign to discredit King ([[w.sen-church-final-report-book-ii]], 11).'
-    tags: [name:sullivan-william-c, name:king-martin-luther-jr]
+    tags: [name:sullivan-william-c, name:king-martin-luther-jr, name:castro-fidel, name:belmont-alan-h]
     time_range:
       - 1963-08-30T13:00Z
       - 1963-08-30T21:00Z
@@ -9057,12 +9101,12 @@ entries:
     thread: europe-and-the-alliance
     also: [britain, defense, italy, turkey, west-germany]
     c: Kennedy authorizes diplomatic approaches for a mixed-manned ship. By the year's end Germany, Greece, Italy, Turkey and Britain agree to take part. The USS Biddle, later Claude V. Ricketts, sails mixed-manned from August 1964 for eighteen months.
-    n: '[[w.poole-joint-chiefs-of-staff]], 205–06. See [[cal.1963-07.europe-and-the-alliance]]. Names: Kennedy.'
+    n: '[[w.poole-joint-chiefs-of-staff]], 205–06. See [[cal.1963-07.europe-and-the-alliance]]. Names: Kennedy, Claude V. Ricketts.'
     src:
       c: faab2106
       rows:
         - 'w.poole-joint-chiefs-of-staff 205–06: all'
-    tags: [name:kennedy-john-f, a:polity:gr, a:polity:it, a:polity:tr, a:polity:uk, a:polity:de]
+    tags: [name:kennedy-john-f, a:polity:gr, a:polity:it, a:polity:tr, a:polity:uk, a:polity:de, name:ricketts-claude-v]
     time_range:
       - 1963-08-30T13:00Z
       - 1963-08-30T21:00Z
@@ -9165,11 +9209,11 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 370: 1, 2'
         - 'w.yang-shangkun-riji II, 310: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: 2'
-        - 'w.chen-yi-nianpu 983: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 289: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1881: ?'
         - 'w.peking-review no. 36, 4: 2'
         - 'w.kang-sheng-nianpu 325: 3'
+        - 'w.chen-yi-nianpu 983: 2, 3'
+        - 'w.zhu-de-nianpu-xinbian III, 1881: 2'
     tags: [polity:prc, polity:id, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara, name:dong-biwu, name:peng-zhen, name:chen-yi, name:kang-sheng, a:place:peking]
     time_range:
       - 1963-08-30T11:00Z
@@ -9456,7 +9500,10 @@ entries:
     time: 1963-08-31T15:00Z
     place: washington
     thread: vietnam
-    c: 'The State Department, 11 a.m.: Rusk, McNamara, Johnson, Taylor, McGeorge Bundy, Hilsman, Nolting and Kattenburg, the coup off.{1} Kattenburg: acquiesce and the United States out within six months to a year;{2} better "to withdraw in a dignified way."{3} Rusk: "we will not pull out of Viet-Nam."{4} Johnson: "Certainly we can''t pull out";{5} ties with Diệm to be restored.{6} Rusk calls Kattenburg''s claims "largely speculative"; McNamara says "we have been winning the war"; Johnson says it would be a "disaster to pull out."{7}'
+    c: 'The State Department, 11 a.m.: Rusk, McNamara, Johnson, Taylor, McGeorge Bundy, Hilsman, Nolting and Kattenburg, the coup off.{1} Kattenburg: acquiesce and the United States out within six months to a year;{2} better "to withdraw in a dignified way."{3} Rusk: "we will not pull out of Viet-Nam."{4} Johnson: "Certainly we can''t pull out";{5} ties with Diệm to be restored.{6} Rusk calls Kattenburg''s claims "largely speculative"; McNamara says "we have been winning the war";{8} Johnson says it would be a "disaster to pull out."{9}'
+    cut_from:
+      '8': '7'
+      '9': '7'
     n: '[FRUS 1961–63, IV, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v04/d37) (Hilsman''s memorandum). [[w.logevall-choosing-war]], 51 (the meeting; Kattenburg for withdrawal; Rusk, McNamara and Johnson against); [[w.mcnamara-in-retrospect]], ch. 3 at n.15 (Rusk: our thinking come full circle; McNamara for restoring communication with Diệm''s government; no instructions to Lodge). [[w.selverstone-kennedy-withdrawal]], 144 (Kattenburg; Rusk; Johnson); [[w.taylor-swords-and-plowshares]], 295 (Harkins''s soundings: the generals without plans; the coup a nonstarter a week after the cable; communications with Diệm reopened); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 287; [[w.schlesinger-robert-kennedy-and-his]], 725–26 (Johnson, "a week after the coup scare of August 1963," tells McNamara and Rusk he "had never really seen a genuine alternative to Diem," that "it would be a disaster to pull out" and that "we should stop playing cops and robbers and get back to . . . winning the war" (n.2: Pentagon Papers, Gravel ed., II, 743); no day, no place); [[w.logevall-choosing-war]], 51; [[w.beschloss-crisis-years]], 654; [[w.freedman-kennedys-wars]], 372. [[w.reeves-president-kennedy]], 576–77 (Kattenburg; Rusk). Made public: the Pentagon Papers (1971), in part; FRUS 1961–63, IV (1991). Check: Logevall, 51, quotes Johnson, "disaster to pull out," and McNamara, "we have been winning the war," words not in Hilsman''s memorandum. Check: Schlesinger, 725–26, from the Pentagon Papers (Gravel ed., II, 743), also has Johnson''s "it would be a disaster to pull out," not "Certainly we can''t pull out.". To check: PP (Gravel), 2:741–43 (cited by [[w.logevall-choosing-war]], 51 n.24); Krulak''s memorandum of the meeting, Aug. 31, 1963, Taylor Papers, box 50-F, National Defense University (cited by [[w.selverstone-kennedy-withdrawal]], 144 n.108); "Meeting at the State Department," Aug. 31, 1963 (Krulak), *U.S.–Vietnam Relations*, bk. 12, 540–44 (cited by [[w.reeves-president-kennedy]], 576). See [[cal.1963-08-31.vietnam]]. Names: Rusk, McNamara, Johnson, Taylor, McGeorge Bundy, Hilsman, Nolting, Kattenburg, Diệm.'
     src:
       c: d6e47a66
@@ -9475,10 +9522,10 @@ entries:
         - 'via x.1963-08-31.hilsman-memorandum-of-conversation-aug-31: 1, 6'
         - 'w.taylor-swords-and-plowshares 295: 1, 6'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 287: 1, 2, 4, 5'
-        - 'w.schlesinger-robert-kennedy-and-his 725–26: ?'
-        - 'w.logevall-choosing-war 51: 1, 2, 3, 4, 7'
+        - 'w.logevall-choosing-war 51: 1, 2, 3, 4, 8, 9'
         - 'w.beschloss-crisis-years 654: 5'
         - 'w.freedman-kennedys-wars 372: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 725–26: 9'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, name:taylor-maxwell, name:bundy-mcgeorge, name:hilsman-roger, name:nolting-frederick-e-jr, name:kattenburg-paul-m, name:ngo-dinh-diem, ok:note-substance, a:polity:us]
   - id: cal.1963-08.war-opposition
     when: Aug.
@@ -9703,7 +9750,7 @@ entries:
     thread: baker
     also: [robert-kennedy]
     c: Robert Kennedy has Ellen Rometsch, a German woman tied to Baker's circle and, by the FBI's finding, to the President, quietly deported.{1} Told of the FBI's inquiry in late July or early August, he demands her immediate expulsion; with less than a week's notice one of his aides rushes her and her husband to West Germany.{2}
-    n: '[[w.branch-parting-the-waters]], 906; [[w.kotz-judgment-days]], 80 (Rometsch sent back to East Germany in August, with the FBI''s and the Justice Department''s help, a Senate inquiry near; the President''s affair); [[w.thomas-robert-kennedy]], 256 (in August, at the Attorney General''s direction; La Vern Duffy goes with her); [[w.beschloss-crisis-years]], 616. Check: Beschloss, 616, has Robert Kennedy informed of the inquiry in late July or early August; [[cal.1963-07-03.baker]] has Hoover send him word on July 3. To check: *Des Moines Register*, Oct. 26, 1963, at 1; [*New York Times*, Oct. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/10/29/issue.html), at 17; *Newsweek*, Nov. 11, 1963, at 32–33 (cited by [[w.branch-parting-the-waters]], 906 n.4); [[w.hersh-dark-side-of-camelot]], 398–400 (cited by [[w.kotz-judgment-days]], 80 n.62). Check: the day. See [[cal.1963-10-28.baker]]. Names: Robert Kennedy, Baker, Kennedy.'
+    n: '[[w.branch-parting-the-waters]], 906; [[w.kotz-judgment-days]], 80 (Rometsch sent back to East Germany in August, with the FBI''s and the Justice Department''s help, a Senate inquiry near; the President''s affair); [[w.thomas-robert-kennedy]], 256 (in August, at the Attorney General''s direction; La Vern Duffy goes with her); [[w.beschloss-crisis-years]], 616. Check: Beschloss, 616, has Robert Kennedy informed of the inquiry in late July or early August; [[cal.1963-07-03.baker]] has Hoover send him word on July 3. To check: *Des Moines Register*, Oct. 26, 1963, at 1; [*New York Times*, Oct. 29, 1963](https://timesmachine.nytimes.com/timesmachine/1963/10/29/issue.html), at 17; *Newsweek*, Nov. 11, 1963, at 32–33 (cited by [[w.branch-parting-the-waters]], 906 n.4); [[w.hersh-dark-side-of-camelot]], 398–400 (cited by [[w.kotz-judgment-days]], 80 n.62). Check: the day. See [[cal.1963-10-28.baker]]. Names: Robert Kennedy, Baker, Kennedy, Ellen Rometsch.'
     src:
       c: 5d132c21
       rows:
@@ -9717,7 +9764,7 @@ entries:
       title: Commentary
       text:
         - 'Rolf Rometsch (later; Beschloss, 1991): "My chief at the Embassy told me I had to go back to Germany because of my wife''s behavior. I was told it was because of security reasons" ([[w.beschloss-crisis-years]], 616).'
-    tags: [name:kennedy-robert-f, name:baker-robert-g, name:kennedy-john-f, ok:fields-at, a:polity:de]
+    tags: [name:kennedy-robert-f, name:baker-robert-g, name:kennedy-john-f, ok:fields-at, a:polity:de, name:ellen-rometsch]
   - id: cal.1963-08.goldwater-4
     when: Aug.
     date: 1963-08
@@ -9951,7 +9998,7 @@ entries:
       c: fbbb0ec4
       rows:
         - 'w.smith-on-his-own-terms 385: all'
-    tags: [name:rockefeller-nelson, state:ny, a:place:new-york-city]
+    tags: [name:rockefeller-nelson, state:ny, a:place:new-york-state]
   - id: cal.1963-08.march-on-washington-5
     when: Aug.
     date: 1963-08
@@ -9998,12 +10045,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
     c: 'Mao presides at the Standing Committee on how to answer the CPSU Open Letter. His five points: the Letter names China, so China names the CPSU; go after the Letter and the Soviet leaders, leave other parties'' attacks for now; aim at Khrushchev, the first to speak and the worst; first print the Soviet leaders'' anti-Chinese words, his last two speeches above all; the replies to argue and to mock, firm and soft together. Other members: follow the Letter''s questions without being led by it; the first reply on the origin of the differences, the second on Stalin, war and peace, peaceful coexistence and peaceful transition each its own. Mao and Liu Shaoqi: the writers to list the Soviet arguments, quote the classics exactly, and finish soon but not carelessly.'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 638–39 (the Standing Committee "in early August" (8月初); the five points in Wu''s numbering; "the wolf is in the road, do not ask the fox"; Mao and Liu on the writers'' work: "better, then faster"). Made public: 1999. See [[cal.1963-07-23.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Khrushchev. Check: the day within early August, and the place; Wu gives neither.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 638–39 (the Standing Committee "in early August" (8月初); the five points in Wu''s numbering; "the wolf is in the road, do not ask the fox"; Mao and Liu on the writers'' work: "better, then faster"). Made public: 1999. See [[cal.1963-07-23.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Khrushchev, Stalin. Check: the day within early August, and the place; Wu gives neither.'
     src:
       c: e5e2c6ba
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 638–39: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:khrushchev-nikita-s, vis:only:prc, a:polity:prc]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:khrushchev-nikita-s, vis:only:prc, a:polity:prc, name:stalin-joseph]
   - id: cal.1963-08-31.china-leadership
     when: Aug. 31
     date: '1963-08-31'
@@ -10011,13 +10058,13 @@ entries:
     thread: china-foreign
     also: [indonesia]
     c: Peking 北京, the Great Hall of the People 人民大会堂. Yang Shangkun 杨尚昆 with the Indonesian comrades at a song-and-dance evening.{1} Peng Zhen and Kang Sheng take Aidit's delegation too, the evening given by the Ministry of Culture.{2}
-    n: '[[w.yang-shangkun-riji]], II, 310 (Aug. 31, 1963); [[w.kang-sheng-nianpu]], 325–26 n.1504. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: Xinhua report of Aug. 31, 1963 (cited by [[w.kang-sheng-nianpu]], 326 n.1504). Names: Yang Shangkun, Peng Zhen, Kang Sheng.'
+    n: '[[w.yang-shangkun-riji]], II, 310 (Aug. 31, 1963); [[w.kang-sheng-nianpu]], 325–26 n.1504. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: Xinhua report of Aug. 31, 1963 (cited by [[w.kang-sheng-nianpu]], 326 n.1504). Names: Yang Shangkun, Peng Zhen, Kang Sheng, Aidit.'
     src:
       c: ba49d043
       rows:
         - 'w.yang-shangkun-riji II, 310: 1'
         - 'w.kang-sheng-nianpu 325–26 n.1504: 2'
-    tags: [polity:prc, vis:only:prc+id, name:yang-shangkun, name:peng-zhen, name:kang-sheng, a:place:peking, a:polity:id]
+    tags: [polity:prc, vis:only:prc+id, name:yang-shangkun, name:peng-zhen, name:kang-sheng, name:aidit-dipa-nusantara, a:place:peking]
     time_range:
       - 1963-08-31T11:00Z
       - 1963-08-31T14:00Z
@@ -10280,7 +10327,7 @@ entries:
     thread: latin-america-peru
     also: [oil, foreign-aid]
     c: Moscoso goes to Lima and discusses with Belaúnde announcing a large aid package to ease a settlement with the International Petroleum Company, negotiations then under way.
-    n: 'Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478). Made public: FRUS 1964–68, XXXI (2004). Names: Moscoso, Belaúnde.'
+    n: '[FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478). Made public: FRUS 1964–68, XXXI (2004). Names: Moscoso, Belaúnde.'
     tags: [name:moscoso-teodoro, name:belaunde-terry-fernando, a:place:lima]
   - id: cal.1963-08.latin-america
     when: Aug.
@@ -10465,7 +10512,7 @@ entries:
     also: [welfare]
     c: 'August, recipients and dollars: New Jersey 4,238, $741,637; Oregon 3,517, $474,413; Arkansas 2,299, $133,678; Utah 2,131, $322,652; Puerto Rico 1,663, $77,128; Idaho 1,654, $215,566; Tennessee 1,281, $81,461; North Dakota 1,040, $222,070; Oklahoma 893, $147,404; Illinois 657, $287,712; Hawaii 587, $163,734; District of Columbia 498, $175,389.'
     n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
-    tags: [ok:fields-place, state:nj, state:or, state:ar, state:ut, state:id, state:tn, state:nd, state:ok, state:il, state:hi, state:dc, a:place:new-jersey, a:place:oregon, a:place:arkansas, a:place:utah, a:place:puerto-rico, a:place:idaho, a:place:tennessee, a:place:north-dakota, a:place:oklahoma, a:place:illinois, a:place:hawaii]
+    tags: [ok:fields-place, state:nj, state:or, state:ar, state:ut, state:id, state:tn, state:nd, state:ok, state:il, state:hi, state:dc, a:place:new-jersey, a:place:oregon-il, a:place:arkansas, a:place:utah, a:place:puerto-rico, a:place:idaho, a:place:tennessee, a:place:north-dakota, a:place:oklahoma, a:place:illinois, a:place:hawaii]
   - id: cal.1963-08.medicare-3
     when: Aug.
     date: 1963-08

@@ -427,3 +427,11 @@ def test_characters_after_a_verb_of_meeting_stay():
 def test_title_in_its_long_form(line, shown):
     assert cjk.drop(line) == shown
     assert cjk.drop(shown) == shown
+
+
+def test_names_line_stops_at_any_sentence():
+    """A sentence of the note's own after the line is no part of its last name; an initial's stop ends nothing."""
+    from bib.build import names_line
+    for body, rest in (("Ye. D. Surkov, Boguslavsky", "The order: after [[cal.x]]."), ("V. V. Kuznetsov, I. Ye. Klimenko", "The place is the book's."),
+                       ("Yost, Mohammed V", "The King."), ("Miller, St. George", "Check: the day."), ("Habib Bourguiba Jr", "")):
+        assert names_line(f"Names: {body}. {rest}".strip())[1] == body

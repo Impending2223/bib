@@ -49,7 +49,7 @@ def test_the_same_output_kept_or_not_and_after_a_change(tmp_path):
     eid, line = an_entry(root, one)
     edit(root, one, line, line.replace("c: '", "c: 'A Telegram From Moscow, Embtel 12: Senator Quibblefluster asks. ", 1))
     changed = bib(root, "check")
-    assert changed != first and f"{eid}: c: 'From' inside a title" in changed and "Quibblefluster" in changed
+    assert changed != first and [x for x in changed.split("\n") if f"  {eid}: " in x and x.endswith("[doc-number]")] and "Quibblefluster" in changed
     now = kept(root)
     name = "cal." + os.path.basename(other)
     assert now[name + ".text.pickle"] == made[name + ".text.pickle"]      # the other month's kept
@@ -61,15 +61,15 @@ def test_the_same_output_kept_or_not_and_after_a_change(tmp_path):
 
 
 def test_the_checks_of_a_line_s_words_kept_with_its_sheet(tmp_path):
-    """[cite-form] is read into the sheet, [told-apart] each time: both the same made afresh and kept, and silenced by
+    """[doc-number] is read into the sheet, [told-apart] each time: both the same made afresh and kept, and silenced by
     their tags."""
     root = fixture_copy(tmp_path / "f")
     one = months(root)[0]
     eid, line = an_entry(root, one)
-    edit(root, one, line, line.replace("c: '", "c: 'H.R. 5 passes, Apr. 3-5. A Telegram From Moscow. The risks are told apart. ", 1))
+    edit(root, one, line, line.replace("c: '", "c: 'The embassy sends Embtel 12. The risks are told apart. ", 1))
     new = bib(root, "check")
-    for rule in ("cite-form", "told-apart"):
-        assert [x for x in new.split("\n") if f"  {eid}: its line" in x and x.endswith(f"[{rule}]")], rule
+    for rule in ("doc-number", "told-apart"):
+        assert [x for x in new.split("\n") if f"  {eid}: " in x and x.endswith(f"[{rule}]")], rule
     made = kept(root)
     assert bib(root, "check") == new and kept(root) == made
 
@@ -84,7 +84,7 @@ def test_the_steps_of_the_congress_tables(series, monkeypatch):
     from bib import boxscores, religion, scores
     names = [n for n, _, _ in check.steps(series)]
     at = names.index("oilworld")
-    assert names[at:at + 6] == ["oilworld", "congress-tag", "religion", "scores", "boxscore", "oil"]
+    assert names[at:at + 7] == ["oilworld", "plaintable", "congress-tag", "religion", "scores", "boxscore", "oil"]
     for name, mod in (("religion", religion), ("scores", scores), ("boxscore", boxscores)):
         monkeypatch.setattr(mod, "problems", lambda s: [("there", "wrong")])
         assert rules_of(series, name) == [(check.ERROR, "there", name, "wrong")]

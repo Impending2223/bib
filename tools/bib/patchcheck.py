@@ -10,7 +10,7 @@ STYLE
     is read back as the rev (merge._base), and accepted where it is one, with a warning to quote it. An `edit` that only adds to `n`, `src`, `tags` or `also` is a warning:
     write it as additive ops (addops), which need no base and do not collide.
  3. `add`: the entry's id, date, thread, `c` and `n`; not in the tree; claimed in the ledger (tools/bib/ledger.py) by
-    this patch. A new entry on a day and thread the tree or the ledger already holds is a warning (the same event?).
+    this patch. Whether it tells an event already entered: 29.
  4. Additive ops: each tried on the entry as it stands (addops.FNS): an op the entry refuses is an error. An op on an id
     the tree lacks is an error, unless the ledger claims it (then deferred at the merge, addops STYLE 7).
  5. A patch written before the ledger (`--legacy`): an add the ledger does not claim is a warning, not an error.
@@ -125,6 +125,24 @@ STYLE
 28. The pages opened again (S11; tools/bib/reopened.py): of a reader's run made on this machine, the pages its log shows
     opened once and not again, [not-reopened], and, of a scan, the cited pages whose image was never looked at (C2),
     [image-not-seen], for the reader to check before the merge.
+29. The likely repeats (proposal F, which the owner adopted on Dec. 31, 2026; dupes.py, STYLE 9): each calendar entry the
+    patch adds that scores dupes.MARK or over with another, in the tree, the ledger, the inbox or the patch itself, is a
+    warning, [repeat], with the likeliest (at most NEAREST of them) and their scores. The reader compares them: one
+    unit, and the patch adds to the entry that is there; two, and the `add` says so beside `entry`, `distinct: ID` (one
+    id or a list), which silences that pair here and at the merge. An id so named that nothing holds is an error.
+    It takes the place of the warning that the day and thread held another entry ("one event?"), which was true of
+    nearly every entry of a busy thread. Warned of, not refused, until the tally (`./bib dupes --tally`) shows a score
+    at which half are true.
+30. An entry dated by the year alone (C6; the owner, Dec. 31, 2026): each calendar `add` whose `date` is a year is a
+    warning, [year-only], with the entries of that year nearest to it, for many of them repeat one that is dated. Where
+    `when` too gives only the year, the `add` says beside `entry` why no closer date can be had, `year_only: 'the book
+    gives none, and its note cites an undated interview'`; the warning then prints the reason, for the merger to judge.
+    The merge reads neither key into the entry.
+31. The records left behind (Jan. 1, 2027, when five cites went to other entries without the row that leads to the
+    record, and the records left the pages; via_left): a `via w.CARD PAGE n.N` row the patch takes out of an entry (an
+    edit, a delete, a combine), that stands in no entry of the calendar after it, while an entry the patch adds or
+    touches cites the work at that page and has no row for the note, is refused, [via-left], with the op that carries
+    it. Not where the first entry keeps its cite, the row alone taken out. Where the record is not the other entry's, the tag `ok:via-left` on that entry passes it.
 """
 import collections
 import os
@@ -133,6 +151,42 @@ import re
 from . import store
 
 EDIT_KEYS = frozenset(("id", "base", "set", "unset", "kind", "settles", "note"))
+
+
+NEAREST = 3
+
+
+def repeats(series, path, ops):
+    """STYLE 29, 30: the warnings of the likely repeats and of the entries dated by the year alone."""
+    from . import dupes
+    adds = [op["add"] for op in ops if isinstance(op, dict) and isinstance(op.get("add"), dict)]
+    adds = [b for b in adds if str((b.get("entry") or {}).get("id", "")).startswith("cal.") and b["entry"].get("date")
+            and not str(b["entry"]["id"]).startswith("cal.thread.")]
+    if not adds:
+        return []
+    items = [dupes.item(b["entry"], "this patch") for b in adds]
+    everyone, out, kept, done = dupes.pool(series, items), [], [], set()
+    tell = lambda g: f"{g[1]['id']} ({g[0]:.1f}{'' if g[1]['where'] == 'tree' else ', ' + g[1]['where']}) \"{g[1]['show']}\""
+    for b, it in zip(adds, items):
+        known = {str(i) for i in store.as_list(b.get("distinct"))}
+        got = [g for g in dupes.rank(it, everyone) if g[1]["id"] not in known and not dupes.related(it, g[1])]
+        likely = [g for g in got if g[0] >= dupes.MARK and (g[1]["id"], it["id"]) not in done]
+        done |= {(it["id"], g[1]["id"]) for g in likely}
+        kept += [(it["id"], g[1]["id"], g[0]) for g in likely]
+        if likely:
+            out.append(f"add {it['id']}: likely told already: {'; '.join(map(tell, likely[:NEAREST]))}"
+                       + (f"; and {len(likely) - NEAREST} more" if len(likely) > NEAREST else "")
+                       + ". Compare them: one unit, add to that entry; two, `distinct: ID` beside `entry` [repeat]")
+        if it["year"]:
+            why = str(b.get("year_only") or "").strip()
+            bare = re.fullmatch(r"\d{4}", str(b["entry"].get("when") or it["year"]).strip())
+            near = [g for g in got if g not in likely][:NEAREST]
+            say = (f"because: {why}" if why else "give the closest date the source gives, states or implies (C6), or "
+                   "say why there is none, `year_only: '...'` beside `entry`") if bare else "check C6's four steps"
+            out.append(f"add {it['id']}: dated by the year{' alone' if bare else ''}; {say}"
+                       + (f". Nearest in the year: {'; '.join(map(tell, near))}" if near else "") + " [year-only]")
+    dupes.keep_marks(path, kept)
+    return out
 
 
 def check(series, path, legacy=False, tags=None):
@@ -158,17 +212,10 @@ def check(series, path, legacy=False, tags=None):
         for body in op.values() if isinstance(op, dict) else []:
             if isinstance(body, dict) and True in body:
                 body["on"] = body.pop(True)
+    warnings += repeats(series, path, ops)               # STYLE 29, 30: on the tree as it stands, before the dry run
     added = set()
-    from .merge import patch_parts
-    parts = patch_parts(ops)
-    by_day = collections.defaultdict(list)
+    new_ids = {str(((op.get("add") or {}).get("entry") or {}).get("id")) for op in ops if isinstance(op, dict)}
     lst = series.lists.get("cal")
-    if lst:
-        for _, e in lst.entries():
-            by_day[(str(e.get("date")), e.get("thread"))].append(e["id"])
-    for r in claimed.values():
-        if not series.get(r["id"]):
-            by_day[(r["date"], r["thread"])].append(r["id"])
     from . import places
     places.PENDING.clear()
     for op in ops:                       # the patch's gazetteer rows, for its place ops (places.py, STYLE 3)
@@ -231,10 +278,9 @@ def check(series, path, legacy=False, tags=None):
                 (warnings if legacy else errors).append(f"add {eid}: not claimed in the ledger (./bib ledger add ...)")
             elif claimed[eid]["patch"] not in (name, os.path.basename(path)):
                 errors.append(f"add {eid}: claimed by {claimed[eid]['patch']}, not this patch")
-            others = [i for i in by_day.get((str(e.get("date")), e.get("thread")), []) if i != eid
-                      and (i, eid) not in parts and (eid, i) not in parts]   # a parent and its subentries: no duplicate
-            if others:
-                warnings.append(f"add {eid}: {e.get('date')} {e.get('thread')} also holds {', '.join(others)} (one event?)")
+            for i in store.as_list(body.get("distinct")):
+                if not series.get(str(i)) and str(i) not in claimed and str(i) not in new_ids:
+                    errors.append(f"add {eid}: distinct: {i}: no such entry in the tree, the ledger or the patch")
             if forced is not None and eid not in forced and str(eid).startswith("cal."):
                 errors.append(f"add {eid}: `./bib dupes {eid}` not run on it (this worktree requires it: STYLE 17)")
             added.add(eid)
@@ -298,6 +344,9 @@ def check(series, path, legacy=False, tags=None):
     dropped = [(b.get("id"), str(series.get(b.get("id"))[2].get("c") or "")) for op in ops if isinstance(op, dict)
                for k, b in op.items() if k == "delete" and isinstance(b, dict) and series.get(b.get("id"))
                and lst is not None and series.get(b.get("id"))[0] is lst]
+    vbefore = [copy.deepcopy(series.get(i)[2]) for i in dict.fromkeys(     # STYLE 31
+        touched + kept + [str(b.get("id") if k == "delete" else b.get("drop")) for op in ops if isinstance(op, dict)
+                          for k, b in op.items() if k in ("delete", "combine") and isinstance(b, dict)]) if series.get(i)]
     held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
@@ -361,6 +410,7 @@ def check(series, path, legacy=False, tags=None):
     warnings += thread_words(series, ops, lst)            # STYLE 23
     warnings += notes_untied(series, path, d.get("by"), touched, lst, sbefore)   # STYLE 26
     warnings += gloss_lines(series, touched, lst, gbefore, dropped)              # STYLE 27
+    errors += via_left(series, vbefore, touched + kept)   # STYLE 31
     from . import reopened
     warnings += reopened.lines(store.ROOT, path, ops)     # STYLE 28
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
@@ -934,6 +984,50 @@ def untied_notes(series, e, old_n, notes):
         if not pages or any((c, p) in via for p in pin_pages(k[2])) or ids & (records | cited - {c}):
             continue
         out += [(c, p, sorted(notes[(c, p)], key=lambda x: (len(x), x))) for p in pages]
+    return out
+
+
+def note_rows(series, e):
+    """{(card, page, note): the row} of an entry's `via w.` rows."""
+    from . import claims
+    canon, out = series.works.alias.get, {}
+    for r in (e.get("src") or {}).get("rows") or [] if isinstance(e.get("src"), dict) else []:
+        p = claims.parse_row(r) if str(r).startswith("via w.") else None
+        if p and p[0] == "via":
+            out[(canon(p[1], p[1]), str(p[2]), str(p[3]))] = r
+    return out
+
+
+def via_left(series, before, touched):
+    """STYLE 31: one error for each note whose row the patch takes out and carries to no entry."""
+    from . import claims
+    lost = {}
+    for e in before:
+        for k, r in note_rows(series, e).items():
+            lost[k] = (e["id"], r)
+    now = [hit[2] for hit in (series.get(i) for i in dict.fromkeys(touched)) if hit and hit[0].kind == "calendar"]
+    for e in now:
+        for k in note_rows(series, e):
+            lost.pop(k, None)
+    if not lost:
+        return []
+    for _, e in claims.calendar(series):
+        for k in note_rows(series, e):
+            lost.pop(k, None)
+    canon, out = series.works.alias.get, []
+
+    def cites(e, card, page):
+        keys = (claims.item_key(it) for it in claims.note_parts(str(e.get("n") or ""))[0])
+        return any(k[0] == "card" and k[2] and canon(k[1], k[1]) == card and page in pin_pages(k[2]) for k in keys)
+    for (card, page, note), (eid, _) in sorted(lost.items()):
+        old = next((e for e in now if e["id"] == eid), None)
+        if old and cites(old, card, page):               # its cite stays: the row alone was taken out, by judgment
+            continue
+        for e in now:
+            if e["id"] != eid and "ok:via-left" not in (e.get("tags") or []) and cites(e, card, page):
+                out.append(f"{e['id']}: cites {card}, {page}, which {eid} cited with the record of its note {note}; the "
+                           f"record stays behind: src: {{id: {e['id']}, row: 'via {card} {page} n.{note}', on: the words "
+                           "it is for} [via-left]")
     return out
 
 

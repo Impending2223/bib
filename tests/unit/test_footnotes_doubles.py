@@ -87,12 +87,6 @@ class _E(dict):
     pass
 
 
-@pytest.fixture
-def statutes(monkeypatch):
-    monkeypatch.setattr(footnotes, "_statutes", lambda series: {("77", "271"): (None, "88-152", None),
-                                                               ("75", "47"): ("Area Redevelopment Act", "87-27", "1961")})
-
-
 def _line(unit, url_part, e=None):
     e = e or {"date": "1963-10-01", "when": "Oct. 1"}
     lk = next(m for m in claims.LINK.finditer(unit) if url_part in m.group(2))
@@ -106,26 +100,19 @@ def test_line_vote():
     assert x["text"].startswith("[H. Roll Call No. 72, 88th Cong. (1963)]")
 
 
-def test_line_statute_full_and_short(statutes):
-    u = "Signed Oct. 17, [77 Stat. 271](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg271-2.pdf)."
-    x = _line(u, "STATUTE")
-    assert x["full"] == ("Act of Oct. 17, 1963, Pub. L. No. 88-152, "
-                         "[77 Stat. 271](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg271-2.pdf)")
-    assert x["short"] == "Pub. L. No. 88-152, [77 Stat. at 271](https://www.govinfo.gov/content/pkg/STATUTE-77/pdf/STATUTE-77-Pg271-2.pdf)"
-    assert x["stat"] == ("77", "271")
-
-
-def test_line_statute_named(statutes):
-    u = "Area Redevelopment Act signed, [75 Stat. 47](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg47-2.pdf)."
-    x = _line(u, "STATUTE", {"date": "1961-05-01", "when": "May 1"})
-    assert x["full"].startswith("Area Redevelopment Act, Pub. L. No. 87-27, [75 Stat. 47](") and x["full"].endswith(" (1961)")
-
-
 def test_line_case():
     u = "*Baker v. Carr*, [369 U.S. 186](https://tile.loc.gov/x.pdf): the Court takes the question."
     assert _line(u, "tile.loc")["text"] == "*Baker v. Carr*, [369 U.S. 186](https://tile.loc.gov/x.pdf) (1963)"
     u = "*Williams v. Wallace*, [240 F. Supp. 100](https://static.case.law/x.pdf) (M.D. Ala. 1965): the plan approved."
     assert _line(u, "case.law")["text"].endswith("(https://static.case.law/x.pdf) (M.D. Ala. 1965)")
+
+
+@pytest.mark.parametrize("cite, want", [
+    ("19 U.S.T. 5018", "1964"), ("402 U.N.T.S. 71", "1959"),       # a treaty's year is its signing's, in an entry of its ratifying
+    ("14 U.S.T. 1313", "1963"), ("372 U.S. 335", "1963"),          # no other year known: the entry's, the day of the thing itself
+    ("76 Stat. 1259", "1962"), ("30 Fed. Reg. 12319", "1965")])    # a volume that is one year's
+def test_line_year_is_the_cited_things(cite, want):
+    assert _line(f"The Senate consents, [{cite}](https://tile.loc.gov/x.pdf).", "tile.loc")["text"].endswith(f" ({want})")
 
 
 # ---------------------------------------------------------------- 3. a label's items, a sentence of their own
@@ -137,7 +124,7 @@ def _c(text, key=None, label=None, kind="url"):
 def test_footnote_label_sentence_then_cites():
     cites = [_c("[Daily Digest, D468](https://dd)", label="The Senate sat from noon to 7:02 p.m."),
              _c("[S. Roll Call No. 144, 88th Cong. (1963)](https://vv) (Voteview)", kind="line")]
-    got = footnotes._footnote(cites, None, lambda st: True, set())
+    got = footnotes._footnote(cites, None)
     assert got == ("The Senate sat from noon to 7:02 p.m.: [Daily Digest, D468](https://dd). "
                    "[S. Roll Call No. 144, 88th Cong. (1963)](https://vv) (Voteview).")
 
@@ -145,17 +132,9 @@ def test_footnote_label_sentence_then_cites():
 def test_footnote_label_items_joined_under_one_label():
     cites = [_c("[11 a.m.](https://p/1), Tape 2", label="The meetings, recorded"), _c("[[w.a]], 12", kind="card"),
              _c("[6:05 p.m.](https://p/2), Tape 4 (PRDE only)", label="The meetings, recorded")]
-    got = footnotes._footnote(cites, None, lambda st: True, set())
+    got = footnotes._footnote(cites, None)
     assert got == ("The meetings, recorded: [11 a.m.](https://p/1), Tape 2; [6:05 p.m.](https://p/2), Tape 4 (PRDE only). "
                    "[[w.a]], 12.")
-
-
-def test_footnote_statute_full_once_then_short():
-    st = dict(kind="line", key="stat:77:271", pin="", paren="", text="F", full="F", short="S", stat=("77", "271"))
-    printed = set()
-    assert footnotes._footnote([st], None, lambda s: True, printed) == "F."
-    assert footnotes._footnote([st], None, lambda s: True, printed) == "S."
-    assert footnotes._footnote([dict(st)], None, lambda s: False, set()) == "S."
 
 
 # ---------------------------------------------------------------- 5. the shared sources

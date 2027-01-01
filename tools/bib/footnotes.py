@@ -36,18 +36,21 @@ STYLE
     joined to the note's "To check:" as the page shows it, in the footnotes' layout and the one block's alike, unless
     the note holds it already (below, "what the note already cites"; the owner, the same day: "I don't want to drop
     the unread works. Can you check and fix the doubles instead?").
+ 7a. So is a record that a FRUS note names, where the entry cites that note by its number (the owner, Jan. 1, 2027: "Yes,
+    please do.") and the record is the entry's: two telling words of it in the line, three where it bears another day;
+    or it is the note's only record, of the entry's own day. Not one made before the event, or that the editors did not
+    find, or whose telegram number the entry's "To check:" has; and none where that sentence cites the document already.
+    The notes of the French and German volumes keep the looser test, their only record given (the owner, Dec. 29, 2026:
+    "I am troubled by how frequently the records underlying the AAPD, DDF, and CPSU series don't make it into our
+    citation block"): this one would have kept 1,299 of their records off the pages.
  8. Sources every footnote shares (the owner: "Citation blocks with only one citation should be rendered without the
     footnote"; of four footnotes each repeating the note): where COMMON (3) or more of them stand under every mark,
     REPEAT "block" shows the entry as one block, as STYLE 2 does (shared()); "first" gives them once, in note 1, the
     later notes opening "Sources cited *supra* note 1"; None repeats them, as before.
- 9. A link the line itself carries (a vote, a statute, a case: claims.py, STYLE 5) is the line's own citation; in a
+ 9. A link the line itself carries (a vote, a case: claims.py, STYLE 5) is the line's own citation; in a
     footnote it is given in its citation form, not as the bare link text (_line): a roll call "[S. Roll Call No. 144,
-    88th Cong. (1963)](…) (Voteview)"; a statute as the Statutes list (K–J Cong. II.J.2) and Bluebook 12 write it, at
-    its first on the page in full, "Act of Oct. 17, 1963, Pub. L. No. 88-152, [77 Stat. 271](…)" (its name where the
-    list has one, "Area Redevelopment Act, Pub. L. No. 87-27, [75 Stat. 47](…) (1961)") and what it was codified as in the Code of the
-    day ("(codified at [42 U.S.C. §§ 2501–2525](…) (1958 Supp. III))", publaw.py; the owner, Dec. 23, 2026), short after, "Pub. L. No.
-    88-152, [77 Stat. at 271](…)" (_line_firsts); a case or treaty with the name the line gives it and its year,
-    "*Baker v. Carr*, [369 U.S. 186](…) (1962)".
+    88th Cong. (1963)](…) (Voteview)"; a case or treaty with the name the line gives it and its year, "*Baker v. Carr*,
+    [369 U.S. 186](…) (1962)". The year is the cited thing's, not the entry's, where they differ (_year).
 10. The other pages that show a calendar entry's line and note (the owner, Nov. 21, 2026: "Could the Names and Threads
     entries also get the full footnote treatment?") set them by apply() and notes_html(), the calendar's own: the
     Threads pages through the calendar's renderer (threads.py), the Names' Life paragraphs (lives.py), whose anchors
@@ -72,6 +75,11 @@ STYLE
     that cite. A line whose tied sources all stand under one mark keeps that mark where the mark
     does not close the line, so that what is tied still shows. ./bib claims untied counts what is left (claims.py,
     STYLE 12).
+15. The public laws the line names (the owner, Dec. 31, 2026; publaw.py, STYLE 7): each is cited once, in a sentence of
+    its own at the end of the nearest footnote, after its other sources: '"PL 480": Pub. L. No. 83-480, [68 Stat.
+    454](…) (1954) (codified at …)'. The nearest is the one whose mark first follows the words, else the last. A law
+    makes no footnote of its own where the words' unit has another source; where it has none, the law is its source, and
+    its footnote is that sentence. In one block: publaw.with_laws.
 """
 import collections
 import datetime
@@ -121,44 +129,27 @@ def _ord(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
-_STATS = {}
+# A treaty's year is its signing's, whatever the entry tells (the Senate's consent, the ratification). Those of the lines'
+# treaties signed in another year than an entry citing them tells: read on the treaty (the Antarctic Treaty, done Dec. 1,
+# 1959) and in the calendar (the Consular Convention, signed June 1, 1964: cal.1967-03-16.soviet-union).
+SIGNED = {"12 U.S.T. 794": "1959", "402 U.N.T.S. 71": "1959", "19 U.S.T. 5018": "1964", "655 U.N.T.S. 214": "1964"}
 
 
-def _statutes(series):
-    """{(vol, page): (name, Pub. L. number, year)}: the Statutes list's entries (K–J Cong. II.J.2, "Area Redevelopment
-    Act, [Pub. L. No. 87-27, 75 Stat. 47](…) (1961)"), and sources/statute-links.json's public-law numbers."""
-    if _STATS.get("series") is series:
-        return _STATS["idx"]
-    import json
-    import os
-    from . import store
-    idx = {}
-    p = os.path.join(store.ROOT, "sources", "statute-links.json")
-    try:
-        for k in json.load(open(p, encoding="utf-8")):
-            v, pg, _, pl = (k.split("|") + ["", "", "", ""])[:4]
-            m = re.match(r"Pub\. L\. (\d+-\d+)", pl)
-            if m:
-                idx[(v, pg)] = (None, m.group(1), None)
-    except (OSError, ValueError):
-        pass
-    for lst in series.lists.values():
-        if lst.kind == "calendar":
-            continue
-        for _, e in lst.entries():
-            m = re.match(r"^(.+?),\s*\[Pub\. L\. No\. (\d+-\d+), (\d+) Stat\. (\d+)[^\]]*\]\([^)]*\)(?:\s*\((\d{4})\))?",
-                         str(e.get("c") or ""))
-            if m:
-                idx[(m.group(3), m.group(4))] = (m.group(1), m.group(2), m.group(5))
-    _STATS.update(series=series, idx=idx)
-    return idx
+VOLUME = re.compile(r"\b\d+ [A-Z][\w.]*(?: [\w.]+)*? \d+")      # "19 U.S.T. 5018": its page is no year
+
+
+def _year(text):
+    """The year of what a bare cite names, where the cite itself tells it: a treaty of SIGNED; a volume that is one
+    year's (the Statutes, the Federal Register, the *Congressional Record*). None: the entry's own, as for a case, told
+    on the day it is decided."""
+    m = re.match(r"(\d+) (Stat\.|Fed\. Reg\.|Cong\. Rec\.) ", text)
+    return SIGNED.get(text) or (str(int(m[1]) + {"Stat.": 1886, "Fed. Reg.": 1935, "Cong. Rec.": 1854}[m[2]]) if m else None)
 
 
 def _line(series, e, unit, lk):
     """A link the line carries, as a footnote cites it (STYLE 9): a roll call, "[S. Roll Call No. 144, 88th Cong.
-    (1963)](…) (Voteview)"; a statute in full, "Act of Oct. 17, 1963, Pub. L. No. 88-152, [77 Stat. 271](…)", and
-    short, "Pub. L. No. 88-152, [77 Stat. at 271](…)"; a case or other cite with the name the line gives it before and
-    its year, "*Gideon v. Wainwright*, [372 U.S. 335](…) (1963)"."""
+    (1963)](…) (Voteview)"; a case or other cite with the name the line gives it before and its year, "*Gideon v.
+    Wainwright*, [372 U.S. 335](…) (1963)"."""
     text, url = lk.group(1), lk.group(2)
     year = str(e.get("date") or "")[:4]
     before, after = unit[:lk.start()], unit[lk.end():]
@@ -167,40 +158,12 @@ def _line(series, e, unit, lk):
     v = re.search(r"voteview\.com/rollcall/R([HS])(\d{3})(\d{4})", url)
     if v:
         full = f"[{v.group(1)}. Roll Call No. {int(v.group(3))}, {_ord(int(v.group(2)))} Cong. ({year})]({url}) (Voteview)"
-        return dict(kind="line", key=url, pin="", paren="", text=full, full=full, short=full, stat=None)
-    s = re.match(r"^(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)((?:, \d+)?)$", text)
-    if s and "STATUTE" in url:
-        vol, page = s.group(2), s.group(3)
-        name, pl, y = _statutes(series).get((vol, page), (None, None, None))
-        pl = pl or s.group(1) or publaw.at(vol, page, url)
-        d = re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*?\b(" + MONTHS + r" \d{1,2})(?:, (\d{4}))?[^.;]*$",
-                      before)
-        if not d and re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*$", before) and e.get("when"):
-            w = re.match(r"^(" + MONTHS + r" \d{1,2})$", str(e["when"]).strip())
-            d = w and re.match(r"(.*)()", w.group(1))
-        y = y or (d.group(2) if d and d.group(2) else year)
-        pls = f"Pub. L. No. {pl}, " if pl else ""
-        if name:
-            head = f"{name}, "
-        elif d:
-            head = f"Act of {d.group(1)}, {y}, "
-        else:
-            head = ""
-        pin = s.group(4)
-        full = f"{head}{pls}[{vol} Stat. {page}{pin}]({url})" + ("" if y in head else f" ({y})")
-        law = publaw.at(vol, page, url)
-        code = publaw.code(law, publaw.section_at(before) if pin else None) if law else None
-        if code:
-            code = publaw.held(code)
-            full += f" (codified at {code})" if not code.startswith("scattered") else f" (codified in {code})"
-        short = f"{pls}[{vol} Stat. at {pin[2:] or page}]({url})"
-        return dict(kind="line", key=f"stat:{vol}:{page}", pin="", paren="", text=full, full=full, short=short,
-                    stat=(vol, page))
+        return dict(kind="line", key=url, pin="", paren="", text=full)
     nm = re.search(r"\*([^*]+)\*,?\s*$", before)
     pr = re.match(r"^,?\s*(\([^()]*\b\d{4}\))", after)
-    tail = f" {pr.group(1)}" if pr else ("" if re.search(r"\b\d{4}\b", text) else f" ({year})")
+    tail = f" {pr.group(1)}" if pr else ("" if re.search(r"\b1[89]\d\d\b", VOLUME.sub("", text)) else f" ({_year(text) or year})")
     full = (f"*{nm.group(1)}*, " if nm else "") + lk.group(0) + tail
-    return dict(kind="line", key=url, pin="", paren="", text=full, full=full, short=full, stat=None)
+    return dict(kind="line", key=url, pin="", paren="", text=full)
 
 
 def _citing(rec, cited):
@@ -211,9 +174,6 @@ def _citing(rec, cited):
     what = str(rec.get("record") or rec.get("what") or "")
     keep = []
     for seg in witnesses._split_top(witnesses.cite_where(rec.get("where"))):
-        if _PROV.match(seg):                 # "repository not given in the note", "as cited": the registry's own words
-            continue
-        seg = _PROV_TAIL.sub("", seg).strip()
         body = re.sub(r"^(?:printed|published|reprinted)(?:,| in)?\s*", "", seg)
         if body != seg and (cited.printed(rec) or (fold(body).split()[:1] and fold(body).split()[0] in fold(what).split())):
             continue
@@ -235,6 +195,7 @@ def _cites(series, e):
     labels = claims.note_labels(e.get("n"))
     cited = Cited(e)
     used = set()
+    by_url = {publaw.url(r[0]): publaw.sentences_of([r])[0] for r in publaw.named(e) if publaw.url(r[0])}
 
     def lab(item, d):
         """An item's label (STYLE 7): kept as the head of its sentence, the item without it."""
@@ -315,6 +276,9 @@ def _cites(series, e):
             else:
                 if item:
                     used.add(item)
+                if k == "url" and key in by_url and item not in srcs:       # a law the line names (STYLE 15)
+                    out.append(dict(kind="law", key=key, pin="", paren="", text=by_url[key]))
+                    continue
                 lk = next((m for m in claims.LINK.finditer(unit) if m.group(2) == key), None) if k == "url" else None
                 if lk and item not in srcs:      # the line's own link (STYLE 9)
                     out.append(_line(series, e, unit, lk))
@@ -392,7 +356,7 @@ def _join(parts):
     return out
 
 
-def _footnote(cites, prev_note, stat_first, printed):
+def _footnote(cites, prev_note):
     """One footnote's text (STYLE 3, 4, 7): its cites in order, a label's items a sentence of their own under the label,
     the rest citation sentences, each closed with a full stop."""
     sents = []
@@ -412,10 +376,6 @@ def _footnote(cites, prev_note, stat_first, printed):
     for L, xs in sents:
         parts = []
         for j, x in enumerate(xs):
-            if x["kind"] == "line" and x.get("stat"):
-                full = stat_first(x["stat"]) and x["stat"] not in printed
-                printed.add(x["stat"])
-                x = dict(x, text=x["full"] if full else x["short"])
             parts.append(x["text"] if L else _id(x, prev, j == 0))
             prev = None if L else x
         body = _join(parts)
@@ -492,7 +452,7 @@ def _tail(e, tail):
     return loose, [t if re.search(r"[.?!][\"”’)]*$", t) else t + "." for _, t in said]
 
 
-def build(series, e, _probe=False):
+def build(series, e):
     """None where the entry is shown as before (STYLE 2); else (groups, notes, rest): groups, the index of each run's
     last unit and its footnote's number; notes, each footnote's markup, and after them the untied sources', opening
     UNTIED, with no group (STYLE 14); rest, the note's other sentences."""
@@ -503,6 +463,8 @@ def build(series, e, _probe=False):
     if isinstance(src, dict) and src.get("c") and src.get("c") != claims.chash(c):
         return None                       # a stale map: its letters may not fit (claims.py, STYLE 4)
     us, per, tail, head, unread = _cites(series, e)
+    for i, xs in enumerate(per):           # a law is a unit's source only where it has no other (STYLE 15)
+        per[i] = [x for x in xs if x["kind"] != "law"] or xs
     runs = []
     for i in range(len(us)):
         key = [(x["kind"], x["key"], x["pin"]) for x in per[i]]
@@ -519,21 +481,19 @@ def build(series, e, _probe=False):
     runs = shared(runs, REPEAT, COMMON)    # the sources every footnote shares (STYLE 8)
     if runs is None:
         return None
-    firsts = set() if _probe else _line_firsts(series)
-    printed = set()
-    groups, notes, prev_note, stats = [], [], None, set()
-    for key, last, cites in runs:
-        cites = _in_order(series, cites)
-        stats |= {x["stat"] for x in cites if x.get("stat")}
-        notes.append(_footnote(cites, prev_note, lambda st: _probe or (e["id"], st) in firsts, printed))
+    laws = [[] for _ in runs]              # each once, at the end of the nearest footnote (STYLE 15)
+    for url, i in claims.laws(e, us):
+        k = next((j for j, r in enumerate(runs) if url in [x["key"] for x in r[2] if x["kind"] == "law"]), None)
+        laws[next((j for j, r in enumerate(runs) if r[1] >= i), len(runs) - 1) if k is None else k].append(url)
+    of = {publaw.url(r[0]): r for r in publaw.named(e)}
+    groups, notes, prev_note = [], [], None
+    for (key, last, cites), named in zip(runs, laws):
+        cites = _in_order(series, [x for x in cites if x["kind"] != "law"])
+        notes.append(" ".join(x for x in ([_footnote(cites, prev_note)] if cites else []) + publaw.sentences_of([of[u] for u in named]) if x))
         groups.append((last, len(notes)))
-        prev_note = cites
+        prev_note = cites if not named else None        # no "id." for a work with a law's cite after it
     if loose:                              # the sources tied to no sentence: apart, with no mark (STYLE 14)
-        loose = _in_order(series, loose)
-        stats |= {x["stat"] for x in loose if x.get("stat")}
-        notes.append(UNTIED + _footnote(loose, None, lambda st: _probe or (e["id"], st) in firsts, printed))
-    if _probe:
-        return stats
+        notes.append(UNTIED + _footnote(_in_order(series, loose), None))
     return groups, notes, with_unread(series, e, " ".join(rest))
 
 
@@ -551,20 +511,6 @@ def apply(series, e, c, body, render, anchor=None):
         return body, None
     marked = place(body, render, us, fns[0], anchor or e["id"])
     return (body, None) if marked is None else (marked, fns)
-
-
-def held(series, e):
-    """The statutes an entry's footnotes cite from its line, (vol, page) each (firsts.py, STYLE 1)."""
-    if "STATUTE-" not in str(e.get("c") or ""):
-        return ()
-    return sorted(build(series, e, _probe=True) or (), key=str)
-
-
-def _line_firsts(series):
-    """{(entry id, (vol, page))}: each statute the footnotes cite from the line, at its first on the page (each half of
-    the calendar, in the pages' order, as works.first_cites): printed there in full, short after (STYLE 9)."""
-    from . import firsts
-    return firsts.table(series, "_stat_firsts")
 
 
 def place(whole, render, units, groups, eid):
@@ -622,8 +568,7 @@ ol.e .n{font-size:.88rem;line-height:1.42}
 # "Names:" and "Check:", where the note has none), in the footnotes' layout and the one block's alike: 'what, where
 # (cited by [[card]], 257 n.4)', through the edge from a work the note cites, at a page the note cites it at where
 # one is (its `at`, the note's letter dropped: "n.4f" is the book's note 4; a note keyed by its words, the page alone);
-# the record's own "cited by", "as X cites it", "repository not given", "published" go where the edge supplies the
-# cited-by; a passage of a work with a card is that card at its page. Never a double (DOUBLES): a record is left out
+# the rows say who cites a record by their edges alone (witnesses.py, STYLE 5b), and nothing is hidden here; a passage of a work with a card is that card at its page. Never a double (DOUBLES): a record is left out
 # when the note already holds it in its own words (its numbers and most of its words; its head; the note's shorter
 # form of it; its title; its parties and day; its file's or message's number), or by its place (the same card at that
 # page and note, as many items as records, else the item's closest record), or as a card the note cites; when the
@@ -974,41 +919,11 @@ _LABEL = re.compile(r"^(?:To check|Check|Names|Made public|See|Also|Reply|The or
 _CITED_BY = re.compile(r"\s*\((?:(?:cited|quoted|given|described|named|printed) (?:by|at|in)|as cited)\b[^()]*(?:\([^()]*\)[^()]*)*\)")
 
 
-# A `where` clause on the record's provenance, which the note's own cited-by gives instead
-_PROV = re.compile(r"^(?:cited by\b|cited in\b|named (?:by|in)\b|as (?:cited|quoted)\b|as [^;]{0,60}\bcites?\b|"
-                   r"quoted (?:by|in)\b|printed in the work cited|repository not given|not given\b|year not given|"
-                   r"no note\b|given with the book|the newspaper or magazine named|(?:the )?newspaper$|published$|"
-                   r"original not seen|not deposited$|listed in\b)", re.I)
-_REG_WORDS = re.compile(r"^(?:published|printed|(?:the )?newspaper|original not seen|not deposited|"
-                        r"repository not given\b.*|year not given|no note|not given)$", re.I)   # the registry's words
-_PROV_PAREN = re.compile(r"\s*\((?:as cited|[^()]*\bcites?\b[^()]*|[^()]*\bnot given\b[^()]*|"
-                         r"[A-Z][\w'’-]+, \d[^()]*)\)")
-
-
-_PROV_TAIL = re.compile(r",\s*(?:as [^,;]{0,60}\bcites?(?: (?:it|them))?|as cited|cited by [^;]*|named in [^;]*)\s*$", re.I)
-
-
-# The record's own words on where it was met ("(described by Sorensen, Kennedy, 238)", ", as Westmoreland quotes it"),
-# which the cited-by gives instead
-_PROV_WHAT = re.compile(r"\s*\((?:described|given|quoted|named|cited|printed|reported) (?:by|in|at)\b[^()]*\)|"
-                        r",\s*as [A-Z][\w'’-]+ (?:quotes|gives|cites|prints|reports) it\b")
-
-
-def _where(w, edge):
-    wh = "; ".join(x for x in witnesses._split_top(witnesses.cite_where(w.get("where"))) if not _REG_WORDS.match(x))
-    if edge:
-        keep = []
-        for seg in witnesses._split_top(wh):
-            if _PROV.match(seg):
-                continue
-            seg = _PROV_PAREN.sub("", _PROV_TAIL.sub("", seg)).strip()
-            if seg:
-                keep.append(seg)
-        wh = "; ".join(keep)
+def _where(w):
     keep = []
-    for seg in witnesses._split_top(wh):            # "printed, Hanoi, 1995" where the record already says so
-        body = re.sub(r"^(?:printed|published)(?:,| in)?\s*", "", seg)
-        if seg in ("published", "printed") or (body != seg and fold(body) and fold(body) in fold(w.get("what"))):
+    for seg in witnesses._split_top(witnesses.cite_where(w.get("where"))):
+        body = re.sub(r"^(?:printed|published)(?:,| in)?\s*", "", seg)      # "printed, Hanoi, 1995" where the record already says so
+        if body != seg and fold(body) and fold(body) in fold(w.get("what")):
             continue
         keep.append(seg)
     wh = "; ".join(keep)
@@ -1046,8 +961,9 @@ _DULL = {x[:6] for x in """soviet union central committee presidium foreign mini
          meeting conversation printed reproduced french france german germany american united states moscow paris bonn
          washington london khrushchev kennedy adenauer gaulle johnson""".split()}
 _PIN = re.compile(r"\b(?P<vol>[IVXL]+), |\b(?:nos?|docs?|vols?|pts?|chs?)\. \d+(?:[–-]\d+)?"
-                  r"|\bnn?\.\s?(?P<n>\d+)(?:[a-z](?![a-z]))?(?:[–-](?P<to>\d+))?(?P<more>(?:, \d+(?![\d–-])(?= |,|;|$|\)))*"
-                  r"(?:,? and \d+)?)|(?P<page>\d+)(?:[–-]\d+)?")
+                  r"|\bnn?\.\s?(?P<n>\d+)(?:[a-z](?![a-z]))?(?:[–-](?P<to>\d+))?"
+                  r"(?P<more>(?:, \d+(?![\d–-])(?! (?:& )?nn?\.)(?= |,|;|$|\)))*"       # never the next page: "1 n.2, 3 n.4"
+                  r"(?:,? and \d+(?![\d–-])(?! (?:& )?nn?\.))?)|(?P<page>\d+)(?:[–-]\d+)?")
 _ANCHORS = {}
 
 
@@ -1094,6 +1010,16 @@ def _fits(w, e):
     return len(words(str(w.get("what") or "")) & words(str(e.get("c") or ""))) > 1
 
 
+def _told(w, e, alone):
+    """Whether a record an editor's note names is the entry's (STYLE 7a): two telling words of it in the line, three
+    where it bears another day; or it is the note's only record, of the entry's own day."""
+    its, day = str(w.get("date") or ""), str(e.get("date") or "")
+    same = len(its) == 10 and its == day
+    words = lambda s: {t[:6] for t in fold(s).split() if len(t) > 3 and t not in _STOP and not t.isdigit()} - _DULL
+    k = len(words(str(w.get("what") or "")) & words(str(e.get("c") or "")))
+    return k >= (3 if len(its) == 10 and len(day) == 10 and not same else 2) or alone and same
+
+
 def _before(w, e):
     """Whether a record was made before the entry's event, more than a day."""
     a, b = str(w.get("date") or ""), str(e.get("date") or "")
@@ -1135,8 +1061,95 @@ def by_note(series, e):
     return out
 
 
+_FRUS_AT = re.compile(r"/historicaldocuments/(frus\d{4}-\d\dv[\w-]+)/(d\d+a?)\b")
+_FRUS_TYPED = re.compile(r"FRUS,? (\d{4})[–-](\d\d), (?:vol\. )?([IVXL]+)\b[^()]*?\bdocs?\. ?(\d+)")
+_NOTE_NOS = re.compile(r"\bnn?\. ?(\d+(?:(?:[–-]|, (?:and )?| and )\d+)*)")
+_LOST = re.compile(r"\bnot found\b|\bno record\b|\bnot further identified\b", re.I)
+
+
+def frus_cites(item):
+    """[(volume, document, note)] an item of a note cites: "[FRUS 1961–63, XIII, doc. 326](…/frus1961-63v13/d326) n.4"."""
+    links, out = list(claims.LINK.finditer(item)), []
+    for i, m in enumerate(links):
+        k = _FRUS_AT.search(m.group(2))
+        if not k:
+            continue
+        after = item[m.end():links[i + 1].start() if i + 1 < len(links) else len(item)]
+        for g in _NOTE_NOS.findall(m.group(1) + " ; " + after):
+            for part in re.split(r", (?:and )?| and ", g):
+                a = [int(x) for x in re.split(r"[–-]", part)]
+                out += [(k[1], k[2], n) for n in range(a[0], min(a[-1], a[0] + 30) + 1)]
+    return list(dict.fromkeys(out))
+
+
+def _frus_edges(series):
+    """{(volume, document, note): [witness id]} of the FRUS volumes' edges (witnesses.py, by-work/frus….yaml)."""
+    edges = _load(series)[1]
+    if _ANCHORS.get("frus_of") is not edges:
+        idx = collections.defaultdict(list)
+        for c, es in edges.items():
+            if not c.startswith("w.frus"):
+                continue
+            for ed in es or []:
+                m = re.match(r"(d\d+a?) n\.(\d+)[a-z]?$", str(ed.get("at") or ""))
+                if m and ed.get("of") not in idx[(c[2:], m[1], int(m[2]))]:
+                    idx[(c[2:], m[1], int(m[2]))].append(ed["of"])
+        _ANCHORS["frus_of"], _ANCHORS["frus"] = edges, idx
+    return _ANCHORS["frus"]
+
+
+def _typed(n):
+    """The note's own "To check:" sentences."""
+    return " ".join(re.findall(r"To check: .*?(?= See \[\[| Names: | Check: | Made public: |$)", n, re.S))
+
+
+def _wired(what, typed):
+    """Whether the record is a telegram whose number the entry's "To check:" has."""
+    m = re.search(r"\b[Tt]el(?:egram|\.)s?\b[^,;]*?\b(\d{2,})\b", what)
+    return bool(m and re.search(rf"\b{m[1]}\b", typed))
+
+
+def by_frus_note(series, e):
+    """[(witness id, FRUS volume, document, number)]: the records of the FRUS notes the entry cites by number, those that
+    are the entry's (STYLE 7a)."""
+    n = str(e.get("n") or "")
+    if "/frus" not in n or "n." not in n:
+        return []
+    idx, rows = _frus_edges(series), _load(series)[0]
+    told, off = set(), {str(t)[6:] for t in e.get("tags") or [] if str(t).startswith("x:via:")}
+    typed = _typed(n)
+    told |= {(m[1][4:14], m[2][1:]) for m in _FRUS_AT.finditer(typed)}
+    told |= {(f"{m[1]}-{m[2]}v{witnesses._roman(m[3]):02d}", m[4]) for m in _FRUS_TYPED.finditer(re.sub(r"\]\([^)]*\)", "", typed))}
+    out = []
+    for it in claims.note_parts(n)[0]:
+        for vol, doc, num in frus_cites(it):
+            if (vol[4:14], doc[1:]) in told:
+                continue
+            ids = [x for x in idx.get((vol, doc, num)) or [] if x in rows and x not in off]
+            for x in ids:
+                w, what = rows[x], str(rows[x].get("what") or "")
+                if _before(w, e) or _LOST.search(what + " ; " + str(w.get("where") or "")) or \
+                        _wired(what, typed):
+                    continue
+                if _told(w, e, len(ids) == 1):
+                    out.append((x, vol, doc, num))
+    return out
+
+
+def _frus_label(vol, doc):
+    """"[FRUS 1961–63, XXV, doc. 30](…)" of frus1961-63v25, d30."""
+    from .executive_sources import frus_label
+    return f"[{frus_label(vol)}, doc. {doc[1:]}](https://history.state.gov/historicaldocuments/{vol}/{doc})"
+
+
 _UNREAD = {}
 _IBID = re.compile(r"(?:^|[,;] )ibid\b\.?(?:, (?:pp?\. )?\d[\d–-]*)?(?=$|[,;])", re.I)
+
+
+def _cited_by(edge):
+    """"cited by [[w.nixon-memoirs]], 24 n.3", "cited by [FRUS 1961–63, XXV, doc. 30](…) n.2"."""
+    m = re.match(r"(d\d+a?) n\.(\d+)$", edge[1]) if edge[0].startswith("w.frus") else None
+    return f"cited by {_frus_label(edge[0][2:], m[1])} n.{m[2]}" if m else f"cited by [[{edge[0]}]], {_at(edge[1])}"
 
 
 def unread(series, e):
@@ -1172,6 +1185,8 @@ def _unread(series, e):
     for x, c, page, num, fit in by_note(series, e):
         if fit:
             own.setdefault(x, (c, f"{page} n.{num}"))
+    for x, vol, doc, num in by_frus_note(series, e):
+        own.setdefault(x, (f"w.{vol}", f"{doc} n.{num}"))
     ids += [x for x in own if x not in ids]
     ids = [x for x in ids if x in rows and not rows[x].get("read")]
     if not ids:
@@ -1213,9 +1228,6 @@ def _unread(series, e):
             left.append((x, "passage"))
         elif part and (part in cited.cards or (rows.get(part) or {}).get("part_of") in cited.cards):
             left.append((x, "passage"))
-        elif edge and re.search(r"printed in the work cited", str(w.get("where") or ""), re.I) and \
-                edge[0] in cited.read_cards:
-            left.append((x, "passage"))
         elif cited.printed(w):
             left.append((x, "printed"))
         elif cited.recorded(w):
@@ -1230,19 +1242,18 @@ def _unread(series, e):
             seen.append(x)                  # a passage of a work with a card: the card, at its page
             text = f"[[{part}]]" + (f", {w.get('pin')}" if w.get("pin") else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
         elif cid:                           # a work with a card, registered as a record: its card
             seen.append(x)
             text = f"[[{cid}]]" + (f", {cm.group(2).strip()}" if cm.group(2) else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
         else:
             seen.append(x)
-            wh = _where(w, edge)
+            wh = _where(w)
             if edge:
-                what = _PROV_WHAT.sub("", what).strip()
                 what = re.sub(r"\s*\(([^()]*)\)", lambda m: "" if any(
                     t and len(t.split()) >= 2 and f" {t} " in f" {fold(m.group(1))} " for t in cited.titles.values())
                     else m.group(0), what).strip()
@@ -1260,7 +1271,7 @@ def _unread(series, e):
             form, wh = documents.unread(series, dict(w, id=x), wh)
             text = (form or what) + (f", {wh}" if wh else "")
             if edge:
-                text += f" (cited by [[{edge[0]}]], {_at(edge[1])})"
+                text += f" ({_cited_by(edge)})"
             added.append((x, text))
     return added, left
 
@@ -1294,7 +1305,7 @@ def _titled(series, cited, text):
     """Whether the record is a passage of a work the note cites as read: its main title (two words or more) and a page
     in the record's own words, outside their parentheticals and its cited-by ("McPherson's account, A Political
     Education, 410-11")."""
-    plain = re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)", " ", _PROV_WHAT.sub("", text))
+    plain = re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)", " ", text)
     plain = fold(re.split(r"\b(?:cited|quoted|named|given) (?:by|in)\b", plain)[0])
     for c in dict.fromkeys(cited.read_cards):
         t = fold(str((series.works.fields(c) or {}).get("title") or "").split(":")[0])

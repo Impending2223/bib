@@ -184,11 +184,11 @@ entries:
     src:
       c: 44f370df
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 180–81: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 546–47: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 558: 1'
         - 'via w.yang-jisheng-tiandi-fanfu I, 558 n.14: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 546–47: 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 180–81: date'
     tags: [name:zhou-enlai, polity:prc, name:jiang-qing, name:chen-boda, ok:note-substance, a:place:peking]
   - id: cal.1967-09-01.china-leadership-4
     when: Sept. 1
@@ -229,8 +229,8 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: Peking 北京, the Workers' Gymnasium 工人体育馆. The Peking Garrison's 北京卫戍区 troops hold a rally to struggle Peng Dehuai 彭德怀 and Luo Ruiqing 罗瑞卿, with Huang Kecheng 黄克诚, Tan Zheng 谭政, Yang Yong 杨勇, Liao Hansheng 廖汉生, Wu Zili 吴自立, Xiao Xiangrong 萧向荣, Wang Shangrong 王尚荣, Lü Zhan 吕展 and others beside them; a deputy commander of the Garrison strikes Peng in the face.
-    n: '[[w.peng-dehuai-nianpu]], 811–12. The words: 下午 (811–12). Made public: [[w.peng-dehuai-nianpu]], 811–12 (1998; marking not seen). Names: Peng Dehuai, Luo Ruiqing, Xiao Xiangrong, Huang Kecheng, Tan Zheng, Yang Yong, Liao Hansheng, Lü Zhan.'
-    tags: [polity:prc, name:peng-dehuai, name:luo-ruiqing, name:xiao-xiangrong, name:huang-kecheng, name:liao-hansheng, name:lu-zhan, name:tan-zheng, name:yang-yong, a:place:peking]
+    n: '[[w.peng-dehuai-nianpu]], 811–12. The words: 下午 (811–12). Made public: [[w.peng-dehuai-nianpu]], 811–12 (1998; marking not seen). Names: Peng Dehuai, Luo Ruiqing, Xiao Xiangrong, Huang Kecheng, Tan Zheng, Yang Yong, Liao Hansheng, Lü Zhan, Wang Shangrong.'
+    tags: [polity:prc, name:peng-dehuai, name:luo-ruiqing, name:xiao-xiangrong, name:huang-kecheng, name:liao-hansheng, name:lu-zhan, name:tan-zheng, name:yang-yong, a:place:peking, name:wang-shangrong]
     time_range:
       - 1967-09-01T04:00Z
       - 1967-09-01T10:00Z
@@ -849,10 +849,10 @@ entries:
         - 'w.berman-lyndon-johnsons-war 79–80: 5, 7'
         - 'via x.1967-09-04.braestrup-chicago-politics-benefited-thieu: 5'
         - 'via x.1967-09-06.notes-of-meeting-with-vietnam-election-observers: 7'
-        - 'w.dallek-flawed-giant 478–79: ?'
         - 'w.berman-lyndon-johnsons-war 79: 10'
         - 'w.westmoreland-soldier-reports 220: 11'
         - 'w.gaulle-discours-et-messages-5 chronology, 1967: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11'
+        - 'w.dallek-flawed-giant 478–79: 1, 6, 7'
     tags: [name:nguyen-van-thieu, name:nguyen-cao-ky, name:truong-dinh-dzu, name:phan-khac-suu, name:tran-van-huong, name:hickenlooper-bourke-b, name:johnson-lyndon-b, name:hughes-richard-j, name:murphy-george, name:westmoreland-william, ok:note-substance, a:polity:rvn, a:place:saigon]
     short: Thiệu and Kỳ elected
     time_range:
@@ -861,6 +861,11 @@ entries:
     time_band: election night
     time_zone: Asia/Ho_Chi_Minh
     range_basis: kind
+    variants:
+      - unit: '6'
+        witness: w.dallek-flawed-giant
+        reads: 56 percent of the electorate, not 83 percent of registered
+        at: 478–79
   - id: cal.1967-09-03.opinion
     when: Sept. 3
     date: '1967-09-03'
@@ -875,12 +880,12 @@ entries:
     place: paris
     thread: vietnam-pennsylvania
     c: Paris. Marcovich and Aubrac tell Mai Văn Bộ that the Americans extend the suspension of bombing around Hanoi three days beyond the first ten. Later extended indefinitely.
-    n: '[[w.gibbons-u-s-government-and]], IV, 779. See [[cal.1967-08-19.vietnam-pennsylvania]]. Names: Mai Văn Bộ.'
+    n: '[[w.gibbons-u-s-government-and]], IV, 779. See [[cal.1967-08-19.vietnam-pennsylvania]]. Names: Mai Văn Bộ, Marcovich, Aubrac.'
     src:
       c: 8a222dfe
       rows:
         - 'w.gibbons-u-s-government-and IV, 779: all'
-    tags: [name:mai-van-bo, a:place:paris, a:place:hanoi]
+    tags: [name:mai-van-bo, a:place:paris, a:place:hanoi, name:marcovich-hebert, name:aubrac-raymond]
     time_range:
       - 1967-09-03T08:00Z
       - 1967-09-03T16:00Z
@@ -955,7 +960,7 @@ entries:
     thread: elections-1968
     also: [vietnam]
     c: 'Romney, in a Detroit television interview taped Aug. 31 and broadcast Sept. 4: on his return from Vietnam in 1965 he had had "the greatest brainwashing that anybody can get," from the generals and the diplomats.{1} He no longer believes it was necessary for the United States to go into South Vietnam to stop Communist aggression in Southeast Asia.{2} Nixon, who never believes Romney can win the nomination, sees in the floundering campaign one Rockefeller will ultimately have to take over, and a welcome setup that gives him an easy opponent in the early primaries.{3} "Brainwashing," a Korean War word, earns Romney a minor cult approval in the antiwar movement, and sums up for reporters their sense of Romney as a bumbler.{4}'
-    n: 'Lou Gordon''s program, WKBD-TV, Detroit. [[w.white-making-of-the-president-1969]], 58–60; [[w.johns-vietnams-second-front]], 163–64; [[w.califano-triumph-and-tragedy-of]], 222–23 (Roche for both barrels; Bailey to demand an apology for Westmoreland and Lodge; Hoff, Sanders, Burns and Bellmon lined up; Johnson reads their statements aloud at the Ranch, Sept. 7–8); [[w.smith-on-his-own-terms]], 497 (to a Detroit radio host, at the end of August: "the greatest brainwashing that anybody can get"; that day Kissinger leaves Romney''s staff, by Seidman''s account); [[w.debenedetti-american-ordeal]], 194 (''brainwashed''); [[w.zaroulis-who-spoke-up]], 123 (Labor Day weekend: Romney on a Detroit television talk show, "brainwashing" by American generals and diplomats on his 1965 visit to Vietnam; "I no longer believe that it was necessary for us to get involved in Vietnam to stop Communist aggression"); [[w.buchanan-greatest-comeback]], 132; [[w.witcover-resurrection-of-richard-nixon]], 213 (the interview; unnoticed for days); [[w.ambrose-nixon]], vol. 2, 127. [[w.kabaservice-rule-and-ruin]], 220–21 (Lou Gordon''s *Hot Seat*; the words, "the greatest brainwashing that anyone can get"; his changed mind); [[w.aitken-nixon]], ch. 15 at n.66. [[w.wicker-one-of-us]], 297 (the broadcast answer); [[w.black-richard-m-nixon]], 502 ("brainwashing," to a Detroit broadcaster); [[w.wicker-one-of-us]], 298; [[w.wicker-one-of-us]], 297. Check: Kabaservice, 220, puts the interview two days after the *Detroit Free Press*''s editorial of Aug. 28. Check: Smith, 497, has a Detroit radio host. To check: [[w.johns-achilles-heel]]; Romney, interview on WKBD, Aug. 31, 1967, Gubernatorial Series, box 245, Romney Papers (cited by [[w.johns-vietnams-second-front]], 163 n.17); "Republicans: The Brainwashed Candidate," *Time*, Sept. 15, 1967 (cited by [[w.kabaservice-rule-and-ruin]], 221 n.126). Names: Romney.'
+    n: 'Lou Gordon''s program, WKBD-TV, Detroit. [[w.white-making-of-the-president-1969]], 58–60; [[w.johns-vietnams-second-front]], 163–64; [[w.smith-on-his-own-terms]], 497 (to a Detroit radio host, at the end of August: "the greatest brainwashing that anybody can get"; that day Kissinger leaves Romney''s staff, by Seidman''s account); [[w.debenedetti-american-ordeal]], 194 (''brainwashed''); [[w.zaroulis-who-spoke-up]], 123 (Labor Day weekend: Romney on a Detroit television talk show, "brainwashing" by American generals and diplomats on his 1965 visit to Vietnam; "I no longer believe that it was necessary for us to get involved in Vietnam to stop Communist aggression"); [[w.buchanan-greatest-comeback]], 132; [[w.witcover-resurrection-of-richard-nixon]], 213 (the interview; unnoticed for days); [[w.ambrose-nixon]], vol. 2, 127. [[w.kabaservice-rule-and-ruin]], 220–21 (Lou Gordon''s *Hot Seat*; the words, "the greatest brainwashing that anyone can get"; his changed mind); [[w.aitken-nixon]], ch. 15 at n.66. [[w.wicker-one-of-us]], 297 (the broadcast answer); [[w.black-richard-m-nixon]], 502 ("brainwashing," to a Detroit broadcaster); [[w.wicker-one-of-us]], 298; [[w.wicker-one-of-us]], 297. Check: Kabaservice, 220, puts the interview two days after the *Detroit Free Press*''s editorial of Aug. 28. Check: Smith, 497, has a Detroit radio host. To check: [[w.johns-achilles-heel]]; Romney, interview on WKBD, Aug. 31, 1967, Gubernatorial Series, box 245, Romney Papers (cited by [[w.johns-vietnams-second-front]], 163 n.17); "Republicans: The Brainwashed Candidate," *Time*, Sept. 15, 1967 (cited by [[w.kabaservice-rule-and-ruin]], 221 n.126). Names: Romney.'
     src:
       c: c2ebc1e5
       rows:
@@ -964,7 +969,6 @@ entries:
         - 'via w.johns-vietnams-second-front 163 n.17: 1, 2'
         - 'w.kabaservice-rule-and-ruin 220–21: 1, 2'
         - 'via w.kabaservice-rule-and-ruin 221 n.126: 1, 2'
-        - 'w.califano-triumph-and-tragedy-of 222–23: ?'
         - 'w.smith-on-his-own-terms 497: 1'
         - 'w.debenedetti-american-ordeal 194: 1'
         - 'w.zaroulis-who-spoke-up 123: 2'
@@ -1180,6 +1184,13 @@ entries:
     c: Five pilots hired by the CIA to fly for the Congolese government sign contracts to Dec. 4 and agree orally to extend a month if asked.
     n: '[FRUS 1964–68, XXIII, doc. 564](https://history.state.gov/historicaldocuments/frus1964-68v23/d564). Made public: FRUS 1964–68, XXIII (2013).'
     tags: [a:polity:zr]
+  - id: cal.1967-09-04.elections-1968-3
+    when: Sept. 4
+    date: '1967-09-04'
+    thread: elections-1968
+    c: Romney's "brainwashing" on the wires, Roche urges Johnson to let him have both barrels.
+    n: '[[w.califano-triumph-and-tragedy-of]], 222. See [[cal.1967-09-04.elections-1968]]. Names: Romney, Roche, Johnson.'
+    tags: [name:romney-george-w, name:roche-john-p, name:johnson-lyndon-b]
   - id: cal.1967-09-05.vietnam-air-war
     when: Sept. 5
     date: '1967-09-05'
@@ -1199,7 +1210,7 @@ entries:
         - 'w.berman-lyndon-johnsons-war 78: 3'
         - 'w.gibbons-u-s-government-and IV, 775–76: 1'
         - 'via x.1967-09-05.jim-jones-notes-of-meeting-sept: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 217: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 217: 3'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:rostow-walt-w, name:christian-george, name:helms-richard, name:johnson-harold-k, name:jones-jim, a:place:haiphong, a:place:hanoi, a:place:cam-pha, a:place:hon-gai]
   - id: cal.1967-09-05.press-and-broadcasting
     when: Sept. 5
@@ -1287,22 +1298,25 @@ entries:
     date: '1967-09-05'
     thread: china-mao
     also: [china-army]
-    c: 'Mao approves Zhou Enlai''s draft of Sept. 4, an order of the Center, State Council, Military Commission and Group on not seizing the PLA''s arms, equipment and military goods: "seen; do it." Four articles; breakers to be punished as breakers of the national law.{1} Issued that day.{2}'
+    c: 'Mao approves Zhou Enlai''s draft of Sept. 4, an order of the Center, State Council, Military Commission and Group on not seizing the PLA''s arms, equipment and military goods: "seen; do it."{3} Four articles; breakers to be punished as breakers of the national law.{4} Issued that day.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 5, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 3–5, 1967; the order forbidding the seizure of the PLA''s arms, equipment and military supplies, drawn at Zhou''s liaison meeting and sent to Mao); [[w.jianguo-yilai-mao-zedong]], XIX, 150–51 (Sept. 5, 1967; Mao''s note ''Premier: read; do as proposed''; the order is the Center''s, issued Sept. 5); [[w.mao-zedong-zhuan]], VI, ch. 76 (Sept. 5, with Mao''s approval, the Center, State Council, Military Commission and Cultural Revolution Group issue the order against seizing the People''s Liberation Army''s arms, equipment and military supplies of every kind; the book gives the day and not the number of articles or Mao''s words). [[w.yang-jisheng-tiandi-fanfu]], I, 498 (the "Sept. 5 order," Zhongfa [67] 288 中發〔67〕288號, against seizing the PLA''s arms, posted across the country); [[w.teiwes-tragedy-of-lin-biao]], 87 (the central directive of Sept. 5 at last forbidding the seizure of the army''s weapons); [[w.dikotter-cultural-revolution]], 164 n.2 (the same day Mao signs the decree letting the army defend itself against rebel organizations, the army a "peerless people''s army"). Made public: 2013. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 76), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: Central Committee, State Council, Military Commission and Cultural Revolution Group, Order against seizing the PLA''s arms, equipment and military goods (Guanyu bu zhun qiangduo Renmin Jiefangjun wuqi, zhuangbei he ge zhong junyong wuzi de mingling 关于不准抢夺人民解放军武器、装备和各种军用物资的命令), drafted by Zhou Enlai Sept. 4, issued Sept. 5, 1967: four articles (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 150 n.1); Zhongfa [67] 288 中發〔67〕288號, Sept. 5, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 498 n.42); [[w.nianyi-da-dongluande-niandai]], 266–68, 271 (cited by [[w.teiwes-tragedy-of-lin-biao]], 87 n.65a); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," [[w.renmin-ribao]], Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E16 (cited by [[w.teiwes-tragedy-of-lin-biao]], 87 n.65b); [[w.lee-politics-of-the-chinese]], 252–54 (cited by [[w.teiwes-tragedy-of-lin-biao]], 87 n.65c); "Zhonggong zhongyang guowuyuan zhongyang junwei zhongyang wenge xiaozu guanyu buzhun qiangduo renmin jiefangjun wuqi zhuangbei he gezhong junyong wuzi de mingling," Sept. 5, 1967, Cultural Revolution Database (cited by [[w.dikotter-cultural-revolution]], 164 n.2b); [[w.milton-wind-will-not-subside]], 285–88 (cited by [[w.dikotter-cultural-revolution]], 164 n.2c). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: 85ee9c88
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Sept. 5, 1967: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 182: 1'
-        - 'w.jianguo-yilai-mao-zedong XIX, 150–51: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 150 n.1: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu VI, Sept. 5, 1967: 3, 4, 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 182: 3, 4'
+        - 'w.jianguo-yilai-mao-zedong XIX, 150–51: 3, 4, 2'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 150 n.1: 3, 4, 2'
         - 'w.mao-zedong-zhuan VI, ch. 76: 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 498: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 498 n.42: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 87: ?'
         - 'via x.1979-02-26.xi-chen-great-struggle-defend-party-principles-renmin-ribao: ?'
-        - 'w.dikotter-cultural-revolution 164 n.2: ?'
         - 'via w.dikotter-cultural-revolution 164 n.2b: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 498: 2'
+        - 'w.teiwes-tragedy-of-lin-biao 87: 2'
+        - 'w.dikotter-cultural-revolution 164 n.2: 3'
     tags: [name:mao-zedong, name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-05.china-leadership-2
     when: Sept. 5
@@ -1616,9 +1630,9 @@ entries:
     src:
       c: 348007a0
       rows:
-        - 'w.white-making-of-the-president-1969 60: ?'
         - 'w.califano-triumph-and-tragedy-of 222: 1'
         - 'w.buchanan-greatest-comeback 132: 1'
+        - 'w.white-making-of-the-president-1969 60: date'
     tags: [name:romney-george-w, name:westmoreland-william, name:lodge-henry-cabot, name:mcnamara-robert-s, ok:note-substance]
   - id: cal.1967-09-06.elections-1968-2
     when: Sept. 6
@@ -1664,8 +1678,8 @@ entries:
     src:
       c: d16e9557
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 210: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 273 n.70: 2'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 210: date'
     tags: [name:brezhnev-leonid, polity:ussr, polity:hu, a:place:budapest, a:polity:hu, a:place:vnukovo]
   - id: cal.1967-09-06.china-leadership
     when: Sept. 6
@@ -1967,6 +1981,13 @@ entries:
     c: Faisal says the summit has opened the door for the West to reconsider its hardened position, so that its Arab friends can persuade hot-headed peoples the West is not against them. The time is ripe for a prompt solution if the four points are left aside. Delay would bring pressure that makes a solution impracticable, leave the West's friends unable to control the bitterness and let the other side spread anarchy. The U.S. should not turn against the Arabs over some states' attitude to it. He and Nasser reached agreement on Yemen, which he believes final.
     n: '[FRUS 1964–68, XXI, doc. 301](https://history.state.gov/historicaldocuments/frus1964-68v21/d301). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-09-06.middle-east-six-day-war-aftermath]]. Names: Faisal, Nasser.'
     tags: [name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel, a:polity:ye]
+  - id: cal.1967-09-06.elections-1968-3
+    when: Sept. 6
+    date: '1967-09-06'
+    thread: elections-1968
+    c: 'Governors who were with Romney in Vietnam in 1965, lined up by Johnson, answer him. Hoff of Vermont finds Romney''s statements "incredible." Sanders, formerly of Georgia: Romney "may have gone off into a corner somewhere and been brainwashed privately but I don''t know anything about it." Burns of Hawaii: no attempt to control what they said or asked. Bellmon, formerly of Oklahoma, heading Nixon''s organization in Washington: no effort at "brainwashing"; every chance to ask, and full answers.'
+    n: '[[w.califano-triumph-and-tragedy-of]], 222. See [[cal.1967-09-04.elections-1968]]. Names: Johnson, Romney, Hoff, Sanders, Burns, Bellmon, Nixon. Check: the day; Califano has it "the next day" after Sept. 5.'
+    tags: [name:johnson-lyndon-b, name:romney-george-w, name:hoff-philip-h, name:sanders-carl-e, name:burns-john-a, name:bellmon-henry, name:nixon-richard-m, ok:fields-place, a:place:hawaii, a:place:oklahoma, a:place:washington]
   - id: cal.1967-09-07.vietnam
     when: Sept. 7
     date: '1967-09-07'
@@ -2839,7 +2860,9 @@ entries:
     thread: latin-america-ecuador
     follows:
       - cal.1967-09-06.latin-america-ecuador
-    c: Rostow tells Johnson that Covey Oliver, informed of the President's decision on the P.L. 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) loan to Ecuador, is deeply concerned and has been asked to give his reasons. Oliver says the ambassador is active and helpful and that he is working hard to turn President Arosemena's attitude to the Alliance for Progress around. He cannot promise success but has fair hopes, and has spent about three hours on it with the AID director, Oechsli, while the director was in Washington.
+    c: Rostow tells Johnson that Covey Oliver, informed of the President's decision on the P.L. 480 loan to Ecuador, is deeply concerned and has been asked to give his reasons. Oliver says the ambassador is active and helpful and that he is working hard to turn President Arosemena's attitude to the Alliance for Progress around. He cannot promise success but has fair hopes, and has spent about three hours on it with the AID director, Oechsli, while the director was in Washington.
+    us_laws:
+      83-480: P.L. 480
     n: '[FRUS 1964–68, XXXI, doc. 333](https://history.state.gov/historicaldocuments/frus1964-68v31/d333). CAP 67779. Oliver''s memorandum to the President of Sept. 7 is not printed. Made public: FRUS 1964–68, XXXI (2004). To check: Oliver to the President, Sept. 7, 1967, NSF, Memos to the President, Walt W. Rostow, vol. 40 (cited by FRUS 1964–68, XXXI, doc. 333 n.1). Names: Rostow, Johnson, Oliver, Arosemena, Oechsli.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:oliver-covey-t, name:arosemena-gomez-otto, name:l-paul-oechsli, a:polity:ec, a:place:washington]
   - id: cal.1967-09-08.latin-america-ecuador-2
@@ -2923,11 +2946,12 @@ entries:
     date: '1967-09-09'
     thread: vietnam-macv
     c: Westmoreland's deputy briefed on Project 640, a review of the advisory effort, and approves its actions; Dec. 23, Westmoreland puts the logistics advisory effort under one control.
-    n: '[[w.macv-command-history-1967]], 233.'
+    n: '[[w.macv-command-history-1967]], 233. Names: Westmoreland.'
     src:
       c: d42db248
       rows:
         - 'w.macv-command-history-1967 233: all'
+    tags: [name:westmoreland-william]
     time_range:
       - 1967-09-09T01:00Z
       - 1967-09-09T09:00Z
@@ -3437,15 +3461,19 @@ entries:
     date: '1967-09-11'
     place: paris
     thread: vietnam-pennsylvania
-    c: 'Pennsylvania.{1} Hanoi''s ten-mile circle unbombed since late August.{2} Paris: Mai Văn Bộ hands Marcovich Hanoi''s answer to the message of Aug. 25: the bombing illegal; the message, sent while Hanoi was threatened, an ultimatum; rejected.{3}'
-    n: 'FRUS 1964–68, V, docs. [308](https://history.state.gov/historicaldocuments/frus1964-68v05/d308), [315](https://history.state.gov/historicaldocuments/frus1964-68v05/d315). Made public: the Pentagon Papers'' negotiating volumes, [[w.herring-secret-diplomacy-of-the]]; FRUS 1964–68, V (2002). [[w.gibbons-u-s-government-and]], IV, 779–80 (the rejection, dated Sept. 11); [[w.dallek-flawed-giant]], 480 (Hanoi''s response of Sept. 11 to the statement of Aug. 11: heavy raids continue despite reduced attacks on Hanoi; no talks until an unconditional halt to all acts of war; not Bộ, Marcovich or the ultimatum). Check: Gibbons dates Hanoi''s answer Sept. 11 (IV, 780). See [[cal.1967-08-17.vietnam]]. Names: Mai Văn Bộ, Marcovich.'
+    c: 'Pennsylvania.{1} Hanoi''s ten-mile circle unbombed since late August.{2} Paris: Mai Văn Bộ hands Marcovich Hanoi''s answer to the message of Aug. 25: the bombing illegal; the message, sent while Hanoi was threatened, an ultimatum;{4} rejected.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: 'FRUS 1964–68, V, docs. [308](https://history.state.gov/historicaldocuments/frus1964-68v05/d308), [315](https://history.state.gov/historicaldocuments/frus1964-68v05/d315). Made public: the Pentagon Papers'' negotiating volumes, [[w.herring-secret-diplomacy-of-the]]; FRUS 1964–68, V (2002). [[w.gibbons-u-s-government-and]], IV, 779–80 (the rejection, dated Sept. 11); [[w.dallek-flawed-giant]], 480 (Hanoi''s response of Sept. 11 to the statement of Aug. 11: heavy raids continue despite reduced attacks on Hanoi; no talks until an unconditional halt to all acts of war; not Bộ, Marcovich or the ultimatum); [[w.black-richard-m-nixon]], 546 (the rejection). Check: Gibbons dates Hanoi''s answer Sept. 11 (IV, 780). Check: Black, 546, has Marcovich told of the rejection on Sept. 10. See [[cal.1967-08-17.vietnam]]. Names: Mai Văn Bộ, Marcovich.'
     src:
       c: 234d3a54
       rows:
         - 'w.gibbons-u-s-government-and IV, 779: 2'
-        - 'w.gibbons-u-s-government-and IV, 780: 3'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d308: 1, 2, 3'
-        - 'w.dallek-flawed-giant 480: ?'
+        - 'w.gibbons-u-s-government-and IV, 780: 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d308: 1, 2, 4, 5'
+        - 'w.dallek-flawed-giant 480: 5'
+        - 'w.black-richard-m-nixon 546: 5'
     tags: [name:mai-van-bo, name:marcovich-hebert, a:place:hanoi, a:place:paris]
     time_range:
       - 1967-09-11T08:00Z
@@ -3453,6 +3481,11 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Paris
     range_basis: kind
+    variants:
+      - unit: '5'
+        witness: w.dallek-flawed-giant
+        reads: answers the statement of Aug. 11, not Aug. 25
+        at: '480'
   - id: cal.1967-09-11.vietnam
     when: Sept. 11
     date: '1967-09-11'
@@ -4125,7 +4158,10 @@ entries:
     when: Sept. 12
     date: '1967-09-12'
     thread: vietnam
-    c: 'Helms to Johnson, in a sealed envelope, with a paper of Sept. 11 by an analyst of the Office of National Estimates, "Implications of an Unfavorable Outcome in Vietnam": "It has not been given and will not be given to any other official of the Government."{1} McNamara never saw it in office, by his account.{2} The report, by analysts of the Office of National Estimates, takes failure to come not by complete collapse but by the likely compromise of a settlement reached fairly soon to the Vietnamese Communists'' advantage. It finds the risks considerable, with permanent damage to the U.S. abroad, dissension at home and instability in other parts of Southeast Asia, yet "probably more limited and controllable than most previous argument has indicated."{3}'
+    c: 'Helms to Johnson, in a sealed envelope, with a paper of Sept. 11 by an analyst of the Office of National Estimates, "Implications of an Unfavorable Outcome in Vietnam": "It has not been given and will not be given to any other official of the Government."{1} McNamara never saw it in office, by his account.{2} The report, by analysts of the Office of National Estimates, takes failure to come not by complete collapse but by the likely compromise of a settlement reached fairly soon to the Vietnamese Communists'' advantage.{4} It finds the risks considerable, with permanent damage to the U.S. abroad, dissension at home and instability in other parts of Southeast Asia, yet "probably more limited and controllable than most previous argument has indicated."{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[FRUS 1964–68, V, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v05/d316) (editorial note). [[w.mcnamara-in-retrospect]], ch. 10 at nn.22–23. [[w.dallek-flawed-giant]], 478 (a secret memorandum Helms gives only to the President, Sept. 12: the United States could withdraw from Vietnam without lasting injury to its national security; not the envelope, the analyst or B). Check: the editorial note has intelligence analysts, in the plural, write the report. To check: Helms to Johnson, Sept. 12, 1967, and "Implications of an Unfavorable Outcome in Vietnam," Sept. 11, 1967, Country File, Vietnam, box 259/260, NSF, LBJ Library (cited by [[w.mcnamara-in-retrospect]], ch. 10 nn.22–23). Made public: [[w.mcnamara-in-retrospect]] (1995), "only recently" declassified. Names: Helms, Johnson, McNamara.'
     src:
       c: 52bf3816
@@ -4133,8 +4169,8 @@ entries:
         - 'w.mcnamara-in-retrospect ch. 10 at nn.22–23: 1, 2'
         - 'via x.1967-09-12.helms-memorandum-for-the-president-sealed: 1'
         - 'via x.1967-09-11.implications-of-an-unfavorable-outcome-in-vietnam: 1'
-        - 'w.dallek-flawed-giant 478: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d316: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d316: 4, 5'
+        - 'w.dallek-flawed-giant 478: 1, 5'
     tags: [name:helms-richard, name:johnson-lyndon-b, name:mcnamara-robert-s]
     time_range:
       - 1967-09-12T13:00Z
@@ -4142,6 +4178,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '5'
+        witness: w.dallek-flawed-giant
+        reads: withdrawal without lasting injury
+        at: '478'
   - id: cal.1967-09-12.vietnam-force-levels
     when: Sept. 12
     date: '1967-09-12'
@@ -4177,13 +4218,13 @@ entries:
     place: washington
     thread: vietnam-congress
     c: A "stag" dinner at the White House, Johnson with Democratic Senators, one of eight such dinners of the fall; Johnson does the talking, Rusk and McNamara absent.
-    n: '[[w.gibbons-u-s-government-and]], IV, 847. To check: WHCF, Social Entertainment, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 847 n.149). Check: no notes of the dinner known; the Daily Diary not read. See [[cal.1967-09-21.vietnam-congress]]. Names: Johnson.'
+    n: '[[w.gibbons-u-s-government-and]], IV, 847. To check: WHCF, Social Entertainment, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 847 n.149). Check: no notes of the dinner known; the Daily Diary not read. See [[cal.1967-09-21.vietnam-congress]]. Names: Johnson, Rusk.'
     src:
       c: 61893ec6
       rows:
         - 'w.gibbons-u-s-government-and IV, 847: all'
         - 'via x.undated.whcf-social-entertainment-lbj-library: all'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, name:rusk-dean]
     time_range:
       - 1967-09-12T21:00Z
       - 1967-09-13T04:00Z
@@ -4646,17 +4687,19 @@ entries:
     thread: vietnam-pennsylvania
     follows:
       - cal.1967-09-13.vietnam-pennsylvania-2
-    c: 'Pennsylvania.{1} A further message through Kissinger: the proposal of Aug. 25 "contained neither conditions nor threats" and "remains open." Bộ will not meet Kissinger while the threat to bomb Hanoi stands;{2} notes pass through Marcovich and Aubrac.{3}'
-    n: 'FRUS 1964–68, V, docs. [318](https://history.state.gov/historicaldocuments/frus1964-68v05/d318); [322](https://history.state.gov/historicaldocuments/frus1964-68v05/d322) (Kissinger''s message through Marcovich, Sept. 13), [324](https://history.state.gov/historicaldocuments/frus1964-68v05/d324). [[w.gibbons-u-s-government-and]], IV, 781 (the message passed through Marcovich, Sept. 13; not its words); [[w.dallek-flawed-giant]], 481 (the message of Sept. 13: the proposal "contained neither conditions nor threats and should not be rejected on these grounds"; not Kissinger, "remains open" or Bộ); [[w.black-richard-m-nixon]], 546 (Hanoi''s rejection of Sept. 10). The order: after [[cal.1967-09-13.vietnam-pennsylvania-2]], [FRUS 1964–68, V, doc. 321](https://history.state.gov/historicaldocuments/frus1964-68v05/d321), sent before the message was passed. See [[cal.1967-09-08.vietnam]]. Names: Kissinger, Mai Văn Bộ, Marcovich, Aubrac.'
+    c: 'Pennsylvania.{1} A further message through Kissinger: the proposal of Aug. 25 "contained neither conditions nor threats" and "remains open."{4} Bộ will not meet Kissinger while the threat to bomb Hanoi stands;{5} notes pass through Marcovich and Aubrac.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: 'FRUS 1964–68, V, docs. [318](https://history.state.gov/historicaldocuments/frus1964-68v05/d318); [322](https://history.state.gov/historicaldocuments/frus1964-68v05/d322) (Kissinger''s message through Marcovich, Sept. 13), [324](https://history.state.gov/historicaldocuments/frus1964-68v05/d324). [[w.gibbons-u-s-government-and]], IV, 781 (the message passed through Marcovich, Sept. 13; not its words); [[w.dallek-flawed-giant]], 481 (the message of Sept. 13: the proposal "contained neither conditions nor threats and should not be rejected on these grounds"; not Kissinger, "remains open" or Bộ). The order: after [[cal.1967-09-13.vietnam-pennsylvania-2]], [FRUS 1964–68, V, doc. 321](https://history.state.gov/historicaldocuments/frus1964-68v05/d321), sent before the message was passed. See [[cal.1967-09-08.vietnam]]. Names: Kissinger, Mai Văn Bộ, Marcovich, Aubrac.'
     src:
       c: 3ec1bd15
       rows:
         - 'w.gibbons-u-s-government-and IV, 781: 1, 3'
         - 'via w.gibbons-u-s-government-and IV, 781 n.59: 1, 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d322: 1, 3'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d318: 1, 2, 3'
-        - 'w.dallek-flawed-giant 481: ?'
-        - 'w.black-richard-m-nixon 546: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d318: 1, 4, 5, 3'
+        - 'w.dallek-flawed-giant 481: 4'
     tags: [name:kissinger-henry-a, name:mai-van-bo, name:marcovich-hebert, name:aubrac-raymond, a:place:hanoi]
   - id: cal.1967-09-13.vietnam-order-of-battle
     when: Sept. 13
@@ -4685,16 +4728,19 @@ entries:
     place: warrenton-va
     thread: king-poor-peoples
     also: [poverty]
-    c: 'SCLC''s staff retreat, Airlie House, Warrenton, Va. Marian Wright''s plan: the poor, with clergy and labor leaders, to sit in at Wirtz''s office until jobs are given.{1} King: waves of the poor to Washington for "jobs or income," to stay, in civil disobedience, until the government acts;{2} the whole staff on it. Money sought too against Rivers and Stennis.{3}'
+    c: 'SCLC''s staff retreat, Airlie House, Warrenton, Va.{4} Marian Wright''s plan: the poor, with clergy and labor leaders, to sit in at Wirtz''s office until jobs are given.{5} King: waves of the poor to Washington for "jobs or income," to stay, in civil disobedience, until the government acts;{2} the whole staff on it. Money sought too against Rivers and Stennis.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.garrow-bearing-the-cross]], 576–78; [[w.branch-at-canaans-edge]], 640–42 (Sept. 12–17; Baez for resisting the war; Marian Wright for bringing the poor to Washington, after the Bonus Army; Hosea Williams for registration; Bevel for peace; Jackson for Chicago; King: "I want to go back to my little church!"). The announcement: [[cal.1967-12-04.king]]. To check: Tom Offenburger, notes, Airlie House retreat, Sept. 13–17, 1967, Tom Offenburger Files, Washington; SAC Atlanta to Director, Sept. 21, 1967; FBI New York file 100-111180-9-1434, Sept. 21, 1967, FBI file CG 157-953-56; 100-111180-9-1434 (cited by [[w.garrow-bearing-the-cross]], 577 n.6). Names: Wright, Wirtz, King, Rivers, Stennis.'
     src:
       c: 66e74a4d
       rows:
-        - 'w.garrow-bearing-the-cross 576–78: 1, 2, 3'
-        - 'via w.garrow-bearing-the-cross 577 n.6a: 1, 2, 3'
+        - 'w.garrow-bearing-the-cross 576–78: 4, 5, 2, 3'
+        - 'via w.garrow-bearing-the-cross 577 n.6a: 4, 5, 2, 3'
         - 'via w.garrow-bearing-the-cross 577 n.6b: 2'
-        - 'via w.garrow-bearing-the-cross 577 n.6c: 1, 2, 3'
-        - 'w.branch-at-canaans-edge 640–42: ?'
+        - 'via w.garrow-bearing-the-cross 577 n.6c: 4, 5, 2, 3'
+        - 'w.branch-at-canaans-edge 640–42: 5'
     tags: [name:wright-marian, name:wirtz-w-willard, name:king-martin-luther-jr, name:rivers-l-mendel, name:stennis-john-c, state:va, a:place:warrenton-va, a:place:washington]
   - id: cal.1967-09-13.economy-surcharge
     when: Sept. 13
@@ -5269,7 +5315,9 @@ entries:
     place: washington
     thread: jobs-and-wages
     also: [poverty]
-    c: 'House passes the Appalachian Regional Development Act Amendments, S. 602, [189–168](https://voteview.com/rollcall/RH0900130); recommittal refused, [178–184](https://voteview.com/rollcall/RH0900129). Its title II, money for the regional commissions on Appalachia''s model under the Public Works and Economic Development Act, struck, [199–161](https://voteview.com/rollcall/RH0900128). The act signed Oct. 11, [81 Stat. 257](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg257.pdf), title II restored: $715 million for the development highways to June 1971; $170 million for the other programs to June 1969; $5 million to each regional commission to June 1968, $10 million for fiscal 1969.'
+    c: 'House passes the Appalachian Regional Development Act Amendments, S. 602, [189–168](https://voteview.com/rollcall/RH0900130); recommittal refused, [178–184](https://voteview.com/rollcall/RH0900129). Its title II, money for the regional commissions on Appalachia''s model under the Public Works and Economic Development Act, struck, [199–161](https://voteview.com/rollcall/RH0900128). The act signed Oct. 11, title II restored: $715 million for the development highways to June 1971; $170 million for the other programs to June 1969; $5 million to each regional commission to June 1968, $10 million for fiscal 1969.'
+    us_laws:
+      90-103: Appalachian Regional Development Act Amendments
     n: '[113 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt19/pdf/GPO-CRECB-1967-pt19-4-2.pdf) (1967). The House sat from noon to 8:48 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=3), [D467](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=465). To check: [[w.eller-uneven-ground]]. See [[cal.1965-03-09.jobs-and-wages]]. Check: the page.'
     short: the Appalachian amendments
     time_range:
@@ -5291,7 +5339,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=223: all'
         - 'w.mcpherson-political-education 377–79: all'
-    tags: [name:johnson-lyndon-b, name:mcpherson-harry, a:place:kansas]
+    tags: [name:johnson-lyndon-b, name:mcpherson-harry, a:place:kansas-city]
   - id: cal.1967-09-14.vietnam-order-of-battle
     when: Sept. 14
     date: '1967-09-14'
@@ -6445,7 +6493,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1964–68, V, doc. 331](https://history.state.gov/historicaldocuments/frus1964-68v05/d331) (n.4). [[w.cosmas-joint-chiefs-of-staff]], 94–95. To check: COMUSMACV 30673 to CINCPAC, 161208Z Sep 67, JCS IN 82485 (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); CINCPAC to JCS, 180740Z Sep 67, JCS IN 85864 (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); JCSM-517-67 to SecDef, 19 Sep 67 (derived from JCS 2471/41)(not sent), JMF 911/321 (17 Sep 67) (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); Memo, CSAF to Actg CJCS, 22 Sep 67, Att to 1st N/H to JCS 2471/41, 26 Sep 67, JMF 911/321 (17 Sep 67) (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17). See [[cal.1967-01-26.vietnam]]. Names: Westmoreland, Cushman, Sharp, McConnell, McNamara.'
+    n: '[FRUS 1964–68, V, doc. 331](https://history.state.gov/historicaldocuments/frus1964-68v05/d331) (n.4). [[w.cosmas-joint-chiefs-of-staff]], 94–95. To check: COMUSMACV 30673 to CINCPAC, 161208Z Sep 67, JCS IN 82485 (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); CINCPAC to JCS, 180740Z Sep 67, JCS IN 85864 (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); JCSM-517-67 to SecDef, 19 Sep 67 (derived from JCS 2471/41)(not sent), JMF 911/321 (17 Sep 67) (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17); Memo, CSAF to Actg CJCS, 22 Sep 67, Att to 1st N/H to JCS 2471/41, 26 Sep 67, JMF 911/321 (17 Sep 67) (cited by [[w.cosmas-joint-chiefs-of-staff]], 95 n.17). See [[cal.1967-01-26.vietnam]]. Names: Westmoreland, Cushman, Sharp, McConnell, McNamara, Warnke.'
     src:
       c: 45f75362
       rows:
@@ -6455,7 +6503,7 @@ entries:
         - 'via x.1967-09-19.jcsm-517-67-to-secdef-19-sep: 2, 3'
         - 'via x.1967-09-22.memo-csaf-to-actg-cjcs-22-sep: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d331: 4'
-    tags: [name:westmoreland-william, name:cushman-robert-e-jr, name:sharp-u-s-grant, name:mcconnell-john-p, name:mcnamara-robert-s]
+    tags: [name:westmoreland-william, name:cushman-robert-e-jr, name:sharp-u-s-grant, name:mcconnell-john-p, name:mcnamara-robert-s, name:warnke-paul]
   - id: cal.1967-09-16.china-leadership
     when: Sept. 16
     date: '1967-09-16'
@@ -6502,13 +6550,13 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao 毛泽东, on the Shandong 山东 revolutionary committee''s request for instructions of Aug. 21, sent by Lin Biao 林彪, to name Tan Qilong 谭启龙 and Bai Rubing 白如冰 publicly in the province''s papers: criticize them inside, do not name them in public; as for the small papers naming them, they need not be stopped.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 159 (Sept. 16, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. Check: the day Lin Biao sent the request. To check: Shandong Revolutionary Committee, request for instructions of Aug. 21, 1967 to name Tan Qilong and Bai Rubing in the province''s papers (Zai ben sheng baokan shang gongkai dianming pipan Tan Qilong, Bai Rubing 在本省报刊上公开点名批判谭启龙、白如冰), forwarded by Lin Biao (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 159 n.1). Names: Mao Zedong, Lin Biao, Tan Qilong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 159 (Sept. 16, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. Check: the day Lin Biao sent the request. To check: Shandong Revolutionary Committee, request for instructions of Aug. 21, 1967 to name Tan Qilong and Bai Rubing in the province''s papers (Zai ben sheng baokan shang gongkai dianming pipan Tan Qilong, Bai Rubing 在本省报刊上公开点名批判谭启龙、白如冰), forwarded by Lin Biao (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 159 n.1). Names: Mao Zedong, Lin Biao, Tan Qilong, Bai Rubing.'
     src:
       c: e42ac5b5
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 159: all'
         - 'via w.jianguo-yilai-mao-zedong XIX, 159 n.1: all'
-    tags: [polity:prc, name:mao-zedong, name:lin-biao, vis:only:prc, name:tan-qilong, a:place:shandong]
+    tags: [polity:prc, name:mao-zedong, name:lin-biao, vis:only:prc, name:tan-qilong, a:place:shandong, name:bai-rubing]
   - id: cal.1967-09-16.china-leadership-5
     when: Sept. 16
     date: '1967-09-16'
@@ -7551,7 +7599,9 @@ entries:
     date: '1967-09-18'
     thread: indonesia
     also: [foreign-aid]
-    c: Suharto tells Green that unless the U.S. can go above its one-third formula the New Order will be in serious trouble, and says he "hopes" for $100 million in 1968 besides $50 million in PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) goods. His aide Colonel Sutikno separately mentions to Green the government's hope for $150 million in 1968.
+    c: Suharto tells Green that unless the U.S. can go above its one-third formula the New Order will be in serious trouble, and says he "hopes" for $100 million in 1968 besides $50 million in PL 480 goods. His aide Colonel Sutikno separately mentions to Green the government's hope for $150 million in 1968.
+    us_laws:
+      83-480: PL 480
     n: '[FRUS 1964–68, XXVI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v26/d245) (Wright on Sept. 27: "last week"). Made public: FRUS 1964–68, XXVI (2000). Names: Suharto, Green, Sutikno.'
     tags: [name:suharto, name:green-marshall, name:sutikno]
   - id: cal.1967-09-18.indonesia
@@ -8444,13 +8494,18 @@ entries:
       c: ffb491f3
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Sept. 20, 1967: 1, 2, 3'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1940: ?'
         - 'w.mao-zedong-zhuan VI, ch. 76 nn.59, 74: 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1940: 1'
     tags: [name:mao-zedong, polity:prc, vis:only:prc, name:chen-zaidao, name:fang-ming, name:liu-feng, name:wang-li, name:zeng-siyu, name:zhang-chunqing, a:place:hunan]
     time_range:
       - 1967-09-20T09:00Z
       - 1967-09-20T16:00Z
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '2'
+        witness: w.deng-xiaoping-nianpu-1904
+        reads: talk on Central Committee choices and Deng Xiaoping
+        at: III, 1940
   - id: cal.1967-09-20.china-leadership-2
     when: Sept. 20
     date: '1967-09-20'
@@ -9026,7 +9081,9 @@ entries:
     place: washington
     thread: lesotho
     also: [foreign-aid]
-    c: Rostow briefs Johnson for the call of Jonathan, Lesotho's first Prime Minister. Lesotho, a tiny enclave inside South Africa, is firmly aligned with the West and generally votes with the U.S. in the UN except where that would mean trouble with South Africa, which could bankrupt it overnight at will. U.S. help is a few small AID projects ($43,000), about $100,000 in university scholarship grants, and food through the World Food Program. Beyond small amounts of PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)), the U.S. can do no more while Congress keeps enacting strict limits on the number of aided countries.
+    c: Rostow briefs Johnson for the call of Jonathan, Lesotho's first Prime Minister. Lesotho, a tiny enclave inside South Africa, is firmly aligned with the West and generally votes with the U.S. in the UN except where that would mean trouble with South Africa, which could bankrupt it overnight at will. U.S. help is a few small AID projects ($43,000), about $100,000 in university scholarship grants, and food through the World Food Program. Beyond small amounts of PL 480, the U.S. can do no more while Congress keeps enacting strict limits on the number of aided countries.
+    us_laws:
+      83-480: PL 480
     n: '[FRUS 1964–68, XXIV, doc. 644](https://history.state.gov/historicaldocuments/frus1964-68v24/d644). 6:30 p.m. Tabs (Katzenbach''s briefing memorandum, State''s talking points, a biography) are not printed. Made public: FRUS 1964–68, XXIV (1999). Names: Rostow, Johnson, Jonathan.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:jonathan, a:polity:ls, a:polity:za]
     time_zone: America/New_York
@@ -9675,24 +9732,34 @@ entries:
     place: hickory-hill
     thread: robert-kennedy
     also: [elections-1968, democratic-party]
-    c: 'Hickory Hill, late evening.{1} Lowenstein, with Newfield and James Loeb: Johnson can be beaten in the primaries;{2} Kennedy must run. Kennedy: "I think Johnson might quit the night before the convention opens";{3} but someone else must run first: "It can''t be me because of my relationship to Johnson." By Schlesinger''s journal.{4}'
+    c: 'Hickory Hill, late evening.{1} Lowenstein, with Newfield and James Loeb: Johnson can be beaten in the primaries;{2} Kennedy must run.{5} Kennedy: "I think Johnson might quit the night before the convention opens";{6} but someone else must run first: "It can''t be me because of my relationship to Johnson."{7} By Schlesinger''s journal.{8}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '4'
+      '8': '4'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 825; [[w.shesol-mutual-contempt]], 400–01 (Kennedy in a sweater and beads: "Argue it out"; "People would say that I was splitting the party out of ambition and envy"; Lowenstein: "it''s a shame you''re not with us, because you could have been President"); [[w.thomas-robert-kennedy]], 349–50 (Hickory Hill; Lowenstein''s "moral imperative"; Kennedy: Johnson, "a coward," will drop out on the eve of the convention; he cannot run, his motives "ambition and envy," a family vendetta); [[w.schlesinger-journals]], 263 (the journal of Sept. 26: dinner at Hickory Hill "Saturday night," Sept. 23, Lowenstein with Jim Loeb and Jack Newfield: Johnson "could be beaten in a string of primaries"; Kennedy, Schlesinger thinks, attracted by his thesis that Johnson is "more unpopular than the war"; not the hour, "Kennedy must run" or Kennedy''s words); [[w.wicker-one-of-us]], 294 (Lowenstein''s movement and Kennedy). [[w.chester-american-melodrama]], 64–65 (Lowenstein and Newfield for running, Schlesinger and Loeb against). Check: Thomas dates Lowenstein''s visit to Hickory Hill Sept. 26 (349). To check: Schlesinger, journal, Sept. 23, 1967; [[w.newfield-robert-kennedy]], 185–86; James Loeb, oral history interview by L. J. Hackman, May 25, 1972, 5–6, RFK Oral History Program (cited by [[w.schlesinger-robert-kennedy-and-his]], 825 n.14). Check: the day. Names: Lowenstein, Robert Kennedy, Johnson, Schlesinger, Newfield. Check: Chester, 65, has Lowenstein and Newfield for Kennedy''s running, Schlesinger and Loeb against.'
     src:
       c: 2d8a43f7
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 825: 1, 2, 3, 4'
-        - 'via w.schlesinger-robert-kennedy-and-his 825 n.14: 1, 2, 3, 4'
+        - 'w.schlesinger-robert-kennedy-and-his 825: 1, 2, 5, 6, 7, 8'
+        - 'via w.schlesinger-robert-kennedy-and-his 825 n.14: 1, 2, 5, 6, 7, 8'
         - 'w.chester-american-melodrama 64–65: 1, 2'
-        - 'w.shesol-mutual-contempt 400–01: ?'
-        - 'w.thomas-robert-kennedy 349–50: 1, 2, 3'
+        - 'w.thomas-robert-kennedy 349–50: 1, 2, 5, 6'
         - 'w.schlesinger-journals 263: 2'
         - 'w.wicker-one-of-us 294: ?'
+        - 'w.shesol-mutual-contempt 400–01: 5, 7'
     tags: [name:lowenstein-allard, name:kennedy-robert-f, name:johnson-lyndon-b, name:schlesinger-arthur-m-jr, name:newfield-jack, a:place:hickory-hill]
     time_range:
       - 1967-09-24T00:00Z
       - 1967-09-24T04:00Z
     time_zone: America/New_York
     range_basis: record
+    variants:
+      - unit: '7'
+        witness: w.shesol-mutual-contempt
+        reads: people would say he split the party out of ambition
+        at: 400–01
   - id: cal.1967-09-23.vietnam
     when: Sept. 23
     date: '1967-09-23'
@@ -9750,12 +9817,12 @@ entries:
       c: d04b4fea
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Sept. 23, 1967: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 187: ?'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 186: ?'
         - 'w.jianguo-yilai-mao-zedong XIX, 160: 2, 3'
         - 'via w.jianguo-yilai-mao-zedong XIX, 160 n.1: 1, 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 76: 1, 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 435: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 187: 1'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 186: 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 435: 1'
     tags: [name:mao-zedong, polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1967-09-23.china-leadership-2
     when: Sept. 23
@@ -9834,8 +9901,8 @@ entries:
     thread: soviet-union-leadership
     also: [italy]
     c: 'Brezhnev receives N. S. Ryzhov, ambassador to Italy. His notes: settle the gas question; send Novikov to Italy about a works; rubber goods, aircraft construction; use the credit to buy automatic washing machines.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 243–44 (№ 63), 286 nn.241–244 (the editors: the gas treaty was signed in December 1969; washing machines were later made at Kirov under license). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 213 (Sept. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Ryzhov, Novikov. Check: The editors say the sheet perhaps dates to Sept. 23.'
-    tags: [polity:ussr, name:brezhnev-leonid, name:ryzhov, name:v-n-novikov, vis:only:ussr, a:polity:it]
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 243–44 (№ 63), 286 nn.241–244 (the editors: the gas treaty was signed in December 1969; washing machines were later made at Kirov under license). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 213 (Sept. 23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Ryzhov, Novikov, N. S. Ryzhov. Check: The editors say the sheet perhaps dates to Sept. 23.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:ryzhov, name:v-n-novikov, vis:only:ussr, a:polity:it, name:n-s-ryzhov]
   - id: cal.1967-09-23.soviet-union-leadership-2
     when: Sept. 23
     date: '1967-09-23'
@@ -10295,7 +10362,7 @@ entries:
     also: [war-opposition, intelligence]
     c: '*New Left Notes* sets out what SDS chapters have dug up on secret campus contracts: CIA money at Columbia''s School of International Affairs, denied by Dean Andrew Cordier; a Pentagon contract at Michigan for jungle infrared sensing; an ordnance laboratory at Penn State; MIT''s 79 percent government financing; fifty universities in Project Themis.'
     n: '[[w.churchill-cointelpro-papers]], 174, 372 n.64. Names: Andrew Cordier. To check: *New Left Notes*, Sept. 25, 1967.'
-    tags: [name:cordier-andrew-w, a:place:columbia, a:place:michigan]
+    tags: [name:cordier-andrew-w, a:place:michigan]
   - id: cal.1967-09-25.soviet-union-leadership
     when: Sept. 25
     date: '1967-09-25'
@@ -10954,7 +11021,7 @@ entries:
     also: [school-aid, welfare, new-york]
     c: 'New York''s constitutional convention adjourns. Its constitution to go to the voters as one question, as Travia wanted: the Blaine Amendment''s bar on State aid to church schools taken out; the State to take over the cost of welfare and the courts (Check the terms).'
     n: '[Wikipedia, "1967 New York state election"](https://en.wikipedia.org/wiki/1967_New_York_state_election); [WNYC, "The Convention to End All Conventions?"](https://wnyc.org/story/convention-end-all-conventions). See [[cal.1967-04-04.state-constitutions-ny]]. Names: Travia.'
-    tags: [state:ny, name:travia-anthony-j, a:place:new-york-city]
+    tags: [state:ny, name:travia-anthony-j, a:place:new-york-state]
   - id: cal.1967-09-26.mayors-boston
     when: Sept. 26
     date: '1967-09-26'
@@ -10997,7 +11064,7 @@ entries:
     follows:
       - cal.1967-09-26.vietnam-pennsylvania
     c: 'Katzenbach to Johnson, "Negotiation with North Vietnam," as asked at lunch, his own view: Paris "the closest thing we have yet had to establishing a dialogue";{1} keep Hanoi unbombed at least until Bộ refuses to see Kissinger; "test that possibility to the hilt."{2}'
-    n: 'Katzenbach to Johnson, "Negotiations with North Vietnam," Sept. 26, [FRUS 1964–68, V: Vietnam, 1967, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v05/d337). [[w.gibbons-u-s-government-and]], IV, 782–83. See [[cal.1967-09-26.vietnam-pennsylvania]]. Names: Katzenbach, Johnson, Mai Văn Bộ, Kissinger.'
+    n: '[FRUS 1964–68, V: Vietnam, 1967, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v05/d337). [[w.gibbons-u-s-government-and]], IV, 782–83. See [[cal.1967-09-26.vietnam-pennsylvania]]. Names: Katzenbach, Johnson, Mai Văn Bộ, Kissinger.'
     src:
       c: 1a5456bb
       rows:
@@ -11036,13 +11103,13 @@ entries:
     place: washington
     thread: vietnam-congress
     c: A "stag" dinner at the White House, Johnson with Democratic Senators, one of eight such dinners of the fall; Johnson does the talking, Rusk and McNamara absent.
-    n: '[[w.gibbons-u-s-government-and]], IV, 847. To check: WHCF, Social Entertainment, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 847 n.149). Check: no notes of the dinner known; the Daily Diary not read. See [[cal.1967-09-21.vietnam-congress]]. Names: Johnson.'
+    n: '[[w.gibbons-u-s-government-and]], IV, 847. To check: WHCF, Social Entertainment, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 847 n.149). Check: no notes of the dinner known; the Daily Diary not read. See [[cal.1967-09-21.vietnam-congress]]. Names: Johnson, Rusk.'
     src:
       c: 61893ec6
       rows:
         - 'w.gibbons-u-s-government-and IV, 847: all'
         - 'via x.undated.whcf-social-entertainment-lbj-library-2: all'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, name:rusk-dean]
     time_range:
       - 1967-09-26T21:00Z
       - 1967-09-27T04:00Z
@@ -11539,7 +11606,9 @@ entries:
     place: washington
     thread: farm
     also: [poverty]
-    c: 'Food stamp extension signed, [81 Stat. 228](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg228-3.pdf): $200 million for fiscal 1968, $225 million for 1969. The House had receded to the Senate''s two years, Sept. 19, [196–155](https://voteview.com/rollcall/RH0900134). Johnson: the program in 838 areas of 41 States, nearly 2 million fed; the Secretary of Agriculture asked to start commodity distribution in the 300 poorest counties with no food program.'
+    c: 'Food stamp extension signed: $200 million for fiscal 1968, $225 million for 1969. The House had receded to the Senate''s two years, Sept. 19, [196–155](https://voteview.com/rollcall/RH0900134). Johnson: the program in 838 areas of 41 States, nearly 2 million fed; the Secretary of Agriculture asked to start commodity distribution in the 300 poorest counties with no food program.'
+    us_laws:
+      90-91: Food stamp extension
     n: 'Remarks Upon Signing Bill To Extend the Food Stamp Act of 1964, [1967 Pub. Papers 867](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=259) (Sept. 27, 1967). To check: [[w.kotz-let-them-eat-promises]]. See [[cal.1964-08-31.farm]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
     short: food stamps extended
@@ -11962,7 +12031,9 @@ entries:
     thread: indonesia
     also: [foreign-aid]
     part_of: cal.1967-09-27.indonesia
-    c: 'Wright counts what is available: $20 million of development loans in the fiscal 1968 AID budget and a PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) package of 150,000 bales of cotton and 100,000 tons of rice that would be worth about $39 million. It might also be possible to add perhaps $5 million of bulgur and edible oils and some fiscal 1969 funds for calendar 1968. At best, he finds it hard to see a package much above $80 million.'
+    c: 'Wright counts what is available: $20 million of development loans in the fiscal 1968 AID budget and a PL 480 package of 150,000 bales of cotton and 100,000 tons of rice that would be worth about $39 million. It might also be possible to add perhaps $5 million of bulgur and edible oils and some fiscal 1969 funds for calendar 1968. At best, he finds it hard to see a package much above $80 million.'
+    us_laws:
+      83-480: PL 480
     n: '[FRUS 1964–68, XXVI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v26/d245). Made public: FRUS 1964–68, XXVI (2000). Names: Wright.'
     tags: [name:wright-marshall, a:polity:id]
   - id: cal.1967-09-27.latin-america-peru
@@ -12238,7 +12309,7 @@ entries:
         - 'w.cosmas-joint-chiefs-of-staff 94: 1'
         - 'via x.1967-09-28.msg-comusmacv-to-cincpac-281500z-sep-67: 1'
         - 'via x.1967-10.cincpac-to-jcs-0110608z-oct-67: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 174: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 174: 1'
     tags: [name:westmoreland-william, name:sharp-u-s-grant, province:binh-dinh, a:place:phoenix, a:place:war-zone-d]
     time_range:
       - 1967-09-28T01:00Z
@@ -12246,6 +12317,11 @@ entries:
     time_band: workday daytime
     time_zone: Asia/Ho_Chi_Minh
     range_basis: kind
+    variants:
+      - unit: '1'
+        witness: w.drea-mcnamara-clifford-and-the-2011
+        reads: rest of the 525,000 sped to meet the DMZ threat
+        at: '174'
   - id: cal.1967-09-28.vietnam-struggle
     when: Sept. 28
     date: '1967-09-28'
@@ -13097,17 +13173,24 @@ entries:
         - 'w.herring-lbj-and-vietnam 117: 1, 2'
         - 'w.berman-lyndon-johnsons-war 83–84: 1'
         - 'w.zaroulis-who-spoke-up 144: 1'
-        - 'w.clifford-counsel-to-the-president-2 453: ?'
         - 'w.dallek-flawed-giant 481–82: 1'
         - 'w.lich-su-khang-chien-chong-my V, 326: 1'
+        - 'w.clifford-counsel-to-the-president-2 453: 1, 2'
     tags: [name:johnson-lyndon-b, ok:note-substance, a:place:san-antonio, a:polity:us, a:polity:drv, a:place:hanoi, x:place:pennsylvania]
     short: San Antonio
+    variants:
+      - unit: '1'
+        witness: w.clifford-counsel-to-the-president-2
+        reads: speech dated Sept. 27
+        at: '453'
   - id: cal.1967-09-29.defense
     when: Sept. 29–30
     date: '1967-09-29'
     thread: defense
     also: [britain]
-    c: 'The defense appropriation signed, Sept. 29, [81 Stat. 231](https://www.govinfo.gov/content/pkg/STATUTE-81/pdf/STATUTE-81-Pg231-2.pdf): nearly $70 billion, $1.6 billion under the January budget. Johnson''s statement, Sept. 30: the cut "might well create an unavoidable requirement for additional defense funds"; the bar endangers an agreement with Britain on seven minesweepers.'
+    c: 'The defense appropriation signed, Sept. 29: nearly $70 billion, $1.6 billion under the January budget. Johnson''s statement, Sept. 30: the cut "might well create an unavoidable requirement for additional defense funds"; the bar endangers an agreement with Britain on seven minesweepers.'
+    us_laws:
+      90-96: defense appropriation
     n: 'Statement by the President Upon Signing the Department of Defense Appropriation Act, 1968, [1967 Pub. Papers 881](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=273) (Sept. 30, 1967). See [[cal.1967-09-12.defense]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b, a:polity:uk]
   - id: cal.1967-09-29.vietnam-congress
@@ -13722,12 +13805,12 @@ entries:
     place: atlanta
     thread: king-poor-peoples
     c: 'Atlanta, SCLC''s office. Marian Wright, of the Legal Defense Fund in Mississippi, with four men from the Delta out of work since the farm programs paid planters not to plant: a sit-in and fast at Wirtz''s office. After, King and Andrew Young: not a handful but a couple of thousand to Washington, to stay until something is done.'
-    n: '[[w.young-easy-burden]], 437–38. Check: the day; and whether this is the plan Marian Wright put at the Airlie House retreat. See [[cal.1967-09-13.king-poor-peoples]]. Names: Marian Wright, Martin Luther King, Andrew Young.'
+    n: '[[w.young-easy-burden]], 437–38. Check: the day; and whether this is the plan Marian Wright put at the Airlie House retreat. See [[cal.1967-09-13.king-poor-peoples]]. Names: Marian Wright, Martin Luther King, Andrew Young, Wirtz.'
     src:
       c: cea2c47d
       rows:
         - 'w.young-easy-burden 437–38: all'
-    tags: [name:wright-marian, name:king-martin-luther-jr, name:young-andrew-j-jr, a:place:atlanta, a:place:mississippi, a:place:washington]
+    tags: [name:wright-marian, name:king-martin-luther-jr, name:young-andrew-j-jr, a:place:atlanta, a:place:mississippi, a:place:washington, name:wirtz-w-willard]
   - id: cal.1967-09.desegregation-schools
     when: Sept.
     date: 1967-09
@@ -13743,18 +13826,20 @@ entries:
     place: bratislava
     thread: war-opposition
     also: [vietnam-hanoi]
-    c: Bratislava.{2} Some forty American leftists meet twenty Vietnamese of the North and the National Liberation Front; Rennie Davis among them. Jencks reports it for the *New Republic*.{3}
+    c: Bratislava.{2} Some forty American leftists meet twenty Vietnamese of the North and the National Liberation Front;{4} Rennie Davis among them. Jencks reports it for the *New Republic*.{5}
     cut_from:
       '2': '1'
       '3': '1'
+      '4': '3'
+      '5': '3'
     n: '[[w.zaroulis-who-spoke-up]], 130; [[w.debenedetti-american-ordeal]], 192 (forty radicals, the Czechoslovak Peace Committee''s call through Dellinger, Hayden and Egleson; no negotiations before withdrawal; "unquestionable support"); [[w.sen-church-final-report-book-iii]], 689. Check: the days. Check: the days; the *National Guardian* reports it Sept. 23, 1967 (442 n.96). To check: Robert L. Allen, "Vietnamese and Americans Discuss War," *National Guardian*, Sept. 23, 1967, at 1 (cited by [[w.debenedetti-american-ordeal]], 442 n.96). Names: Davis.'
     src:
       c: f2d6a204
       rows:
-        - 'w.zaroulis-who-spoke-up 130: 2, 3'
-        - 'via x.1967-10-07.new-republic-october-7-1967: 2, 3'
-        - 'w.debenedetti-american-ordeal 192: ?'
+        - 'w.zaroulis-who-spoke-up 130: 2, 4, 5'
+        - 'via x.1967-10-07.new-republic-october-7-1967: 2, 4, 5'
         - 'w.sen-church-final-report-book-iii 689: 2'
+        - 'w.debenedetti-american-ordeal 192: 4'
     tags: [name:davis-rennie, a:place:bratislava]
   - id: cal.1967-09.war-opposition-2
     when: Sept., late, three weeks after the convention
@@ -13894,7 +13979,7 @@ entries:
     thread: china-mao-foreign
     also: [china-foreign, comecon, albania]
     c: 'Great Hall.{1} Mao receives the Albanian party and government delegation under Mehmet Shehu, on the Cultural Revolution, Zhou Enlai, Kang Sheng and Liu Ningyi present.{2} From the first half of 1966 to Feb. 1967 he took the outlook more gravely: a first possibility, defeat; a second, victory.{3} Now the first is victory, though prepare for both.{4} Part of China''s work is passable and part bad; were all well, why a Cultural Revolution? There is a dark side to change. Last summer those for the Revolution were the minority; workers were not up; students were pressed, the left could not stand, the Red Guards were just breaking free. Now workers have risen and the revolutionaries are in the majority in most provinces.{5}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 30, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 30, 1967; Zhou with Mao at the reception of the Albanian party and government delegation under Shehu); [[w.zhou-enlai-waijiao-huodong]], 517 (Sept. 30, 1967; 4 p.m., Great Hall of the People; Zhou accompanies Mao in receiving the Albanian delegation under Shehu); [[w.zhonghua-renmin-gongheguo-waijiao]], 176 (Sept. 26–Oct. 14, 1967; Shehu''s visit, Sept. 26–Oct. 14; Mao receives the delegation; Zhou''s talks); [[w.mao-zedong-zhuan]], VI, ch. 76 n.77 (Sept. 30, at Peking, to the Albanian party and government delegation, n.77: ''part of China''s affairs is done tolerably, part not well; if all were done well why a cultural revolution? there is a dark side, which is to be changed''; ''last summer those for what we say, for the cultural revolution, were a minority; the workers had not risen, the students oppressed, the left could not stand, the Red Guards had just broken through''; ''now the workers have risen, the revolutionaries are the majority, in most provinces''; ''from the first half of last year to Feb. this year I put the situation more gravely, I said the first possibility of this struggle was defeat, the second victory; now an outline can be seen, the first possibility is victory, not defeat''; a reflection of the class struggle of society in the Party). [[w.chen-yun-nianpu-xiuding]], III, 162 (evening: Chen Yun at the banquet in the Great Hall of the People for the eighteenth anniversary). Made public: 1993. To check: Mao Zedong 毛泽东, talk with the Albanian party and government delegation 阿尔巴尼亚党政代表团 (record 谈话记录), Sept. 30, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.77). Names: Mao Zedong, Mehmet Shehu, Zhou Enlai, Kang Sheng, Liu Ningyi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 30, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 30, 1967; Zhou with Mao at the reception of the Albanian party and government delegation under Shehu); [[w.zhou-enlai-waijiao-huodong]], 517 (Sept. 30, 1967; 4 p.m., Great Hall of the People; Zhou accompanies Mao in receiving the Albanian delegation under Shehu); [[w.zhonghua-renmin-gongheguo-waijiao]], 176 (Sept. 26–Oct. 14, 1967; Shehu''s visit, Sept. 26–Oct. 14; Mao receives the delegation; Zhou''s talks); [[w.mao-zedong-zhuan]], VI, ch. 76 n.77 (Sept. 30, at Peking, to the Albanian party and government delegation, n.77: ''part of China''s affairs is done tolerably, part not well; if all were done well why a cultural revolution? there is a dark side, which is to be changed''; ''last summer those for what we say, for the cultural revolution, were a minority; the workers had not risen, the students oppressed, the left could not stand, the Red Guards had just broken through''; ''now the workers have risen, the revolutionaries are the majority, in most provinces''; ''from the first half of last year to Feb. this year I put the situation more gravely, I said the first possibility of this struggle was defeat, the second victory; now an outline can be seen, the first possibility is victory, not defeat''; a reflection of the class struggle of society in the Party). Made public: 1993. To check: Mao Zedong 毛泽东, talk with the Albanian party and government delegation 阿尔巴尼亚党政代表团 (record 谈话记录), Sept. 30, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.77). Names: Mao Zedong, Mehmet Shehu, Zhou Enlai, Kang Sheng, Liu Ningyi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
     src:
       c: a4c00435
       rows:
@@ -13904,7 +13989,6 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 176: 1'
         - 'w.mao-zedong-zhuan VI, ch. 76 n.77: 3, 5'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.77: 3, 5'
-        - 'w.chen-yun-nianpu-xiuding III, 162: ?'
     tags: [name:mao-zedong, name:zhou-enlai, name:kang-sheng, polity:prc, polity:al, vis:only:prc+al@3.4.5, name:liu-ningyi, name:mehmet-shehu, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1967-09-30.china-leadership-2
@@ -13947,15 +14031,16 @@ entries:
     date: '1967-09-30'
     place: peking
     thread: china-zhou
-    c: Zhou attends the grand reception in the Great Hall of the People celebrating the eighteenth anniversary of the People's Republic.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 517 (Sept. 30, 1967; evening; Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 177 (Sept. 30, 1967; Zhou''s speech at the reception for the PRC''s 18th anniversary: bear the greatest national sacrifice to back the Vietnamese people''s resistance with all strength); [[w.liu-jixian-ye-jianying-nianpu]], II, 971 (Sept. 30, 1967; evening; Ye Jianying 叶剑英 at the reception for the eighteenth anniversary of the People''s Republic). Made public: [[w.zhou-enlai-waijiao-huodong]], 517 (1993; marking not seen). Names: Zhou Enlai.'
+    c: Zhou attends the grand reception in the Great Hall of the People celebrating the eighteenth anniversary of the People's Republic.{1} Chen Yun is at the banquet, in the evening.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 517 (Sept. 30, 1967; evening; Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 177 (Sept. 30, 1967; Zhou''s speech at the reception for the PRC''s 18th anniversary: bear the greatest national sacrifice to back the Vietnamese people''s resistance with all strength); [[w.liu-jixian-ye-jianying-nianpu]], II, 971 (Sept. 30, 1967; evening; Ye Jianying 叶剑英 at the reception for the eighteenth anniversary of the People''s Republic); [[w.chen-yun-nianpu-xiuding]], III, 162. Made public: [[w.zhou-enlai-waijiao-huodong]], 517 (1993; marking not seen). Names: Zhou Enlai, Chen Yun.'
     src:
-      c: 5ae20ac7
+      c: ed81a25b
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 517: all'
-        - 'w.zhonghua-renmin-gongheguo-waijiao 177: all'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 971: ?'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 517: 1'
+        - 'w.zhonghua-renmin-gongheguo-waijiao 177: 1'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 971: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 162: 2'
+    tags: [polity:prc, name:zhou-enlai, name:chen-yun]
     time_range:
       - 1967-09-30T11:00Z
       - 1967-09-30T14:00Z
@@ -14039,13 +14124,13 @@ entries:
     at: after 1967-09-23
     thread: china-wuhan
     c: Xie Fuzhi 謝富治 tells Yang Chengwu 楊成武, back from the south with Mao, that Jiang Qing 江青 has raged that he is "letting out a long line for a big fish"; Yang reports to Zhou Enlai 周恩來, who orders Xie, Yang and Wang Dongxing 汪東興 to see the materials burned.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 441–42. Made public: 2015. To check: [[w.chen-wo-canjia-rao-shushi]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 442 n.55). See [[cal.1967-07-07.china-leadership-3]]. Names: Xie Fuzhi, Jiang Qing, Zhou Enlai, Mao Zedong, Yang Chengwu.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 441–42. Made public: 2015. To check: [[w.chen-wo-canjia-rao-shushi]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 442 n.55). See [[cal.1967-07-07.china-leadership-3]]. Names: Xie Fuzhi, Jiang Qing, Zhou Enlai, Mao Zedong, Yang Chengwu, Wang Dongxing.'
     src:
       c: 60dbb7d5
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 441–42: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 442 n.55: all'
-    tags: [polity:prc, vis:only:prc, name:xie-fuzhi, name:jiang-qing, name:zhou-enlai, name:mao-zedong, name:yang-chengwu]
+    tags: [polity:prc, vis:only:prc, name:xie-fuzhi, name:jiang-qing, name:zhou-enlai, name:mao-zedong, name:yang-chengwu, name:wang-dongxing]
   - id: cal.1967-09.china-leadership-11
     when: Sept., after the 23rd
     date: 1967-09
@@ -14064,14 +14149,14 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao, talking with Yang Chengwu 楊成武, Zhang Chunqiao 張春橋, Wang Dongxing 汪東興 and Yu Lijin 余立金: "beware the black hands and counter-revolutionaries stirring ultra-left acts"; "the Cultural Revolution to end next spring; it cannot go on"; he agrees with Zhou''s view to steady things quickly. On a Peking report on Peking Normal University ("some rebels bad men, perhaps May 16 elements") he writes "this is good," and criticizes Peking for not catching the "May 16."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 557. Made public: 2004. To check: Mao''s talk with Yang Chengwu, Zhang Chunqiao, Wang Dongxing and Yu Lijin, Sept. 1967, quoted in Zhonggong zhongyang dangshi yanjiushi 中共中央黨史研究室, *Zhongguo gongchandang lishi* 中國共產黨歷史, vol. 2 (1949–78) (Zhonggong dangshi chubanshe 中共黨史出版社, 2011), 795 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 557 n.11); *Wu De koushu* (2004), 68 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 557 n.12). Names: Zhang Chunqiao, Mao Zedong, Yang Chengwu, Yu Lijin.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 557. Made public: 2004. To check: Mao''s talk with Yang Chengwu, Zhang Chunqiao, Wang Dongxing and Yu Lijin, Sept. 1967, quoted in Zhonggong zhongyang dangshi yanjiushi 中共中央黨史研究室, *Zhongguo gongchandang lishi* 中國共產黨歷史, vol. 2 (1949–78) (Zhonggong dangshi chubanshe 中共黨史出版社, 2011), 795 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 557 n.11); *Wu De koushu* (2004), 68 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 557 n.12). Names: Zhang Chunqiao, Mao Zedong, Yang Chengwu, Yu Lijin, Wang Dongxing.'
     src:
       c: f5f0affa
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 557: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 557 n.11: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 557 n.12: all'
-    tags: [polity:prc, vis:only:prc, name:zhang-chunqiao, name:mao-zedong, ok:fields-place, name:yang-chengwu, name:yu-lijin, a:place:peking]
+    tags: [polity:prc, vis:only:prc, name:zhang-chunqiao, name:mao-zedong, ok:fields-place, name:yang-chengwu, name:yu-lijin, a:place:peking, name:wang-dongxing]
   - id: cal.1967-09.china-leadership-9
     when: Sept., early
     date: 1967-09
@@ -14378,8 +14463,8 @@ entries:
     date: 1967-09
     thread: soviet-union-leadership
     c: S. M. Veselov is confirmed second secretary of the Bashkir regional committee.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.295 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
-    tags: [polity:ussr, vis:only:ussr]
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.295 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: S. M. Veselov.'
+    tags: [polity:ussr, vis:only:ussr, name:s-m-veselov]
   - id: cal.1967-09-30.soviet-union-leadership
     when: Sept. 30
     date: '1967-09-30'
@@ -14511,8 +14596,8 @@ entries:
     thread: elections-1968-republican-nomination
     also: [governors]
     c: 'Asheville, the Southern Governors'' Conference. Agnew urges a Rockefeller-Reagan unity ticket: after Romney''s "brainwashing" remark Rockefeller "cannot help but be impressed" by the clamor for another candidate; Reagan, inexperienced for President, would be a strong "copilot." To the professionals, Nixon''s operatives among them, a pipe dream.'
-    n: '[[w.witcover-white-knight]], 187. Names: Agnew, Rockefeller, Reagan, Nixon. Check: the month.'
-    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:reagan-ronald, name:nixon-richard-m, a:place:asheville]
+    n: '[[w.witcover-white-knight]], 187. Names: Agnew, Rockefeller, Reagan, Nixon, Romney. Check: the month.'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:reagan-ronald, name:nixon-richard-m, a:place:asheville, name:romney-george-w]
   - id: cal.1967-09.korea
     when: Sept.–Oct.
     date: 1967-09

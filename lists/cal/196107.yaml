@@ -1344,8 +1344,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 421: 1, 2'
         - 'w.yang-shangkun-riji II, 47: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1647: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 137: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 137: 1, 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1647: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1961-07-03.china-leadership-2
     when: July 3
@@ -1363,7 +1363,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 421: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 315: 1'
-        - 'w.guan-vietnamese-communists-relations-with 199: ?'
+        - 'w.guan-vietnamese-communists-relations-with 199: 1'
     tags: [polity:prc, polity:la, polity:pathet-lao, name:zhou-enlai, name:souphanouvong, vis:only:prc+la+pathet-lao, a:place:peking, a:place:zurich]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-03.china-leadership-3
@@ -1517,8 +1517,13 @@ entries:
     date: '1961-07-03'
     thread: confirmations
     also: [press]
-    c: 'Anthony Lewis in the *New York Times* on Francis X. Morrissey for a federal judgeship: lawyers critical privately, bar association officials expected to speak against the nomination if it is made; Byron White and Robert Kennedy "worried about the nomination," the President wanting to make it.'
-    n: '[[w.navasky-kennedy-justice]], 363. See [[cal.1961-08-01.transition-and-staff]]. Names: Lewis, White, Robert Kennedy.'
+    c: 'Anthony Lewis in the *New York Times* on Francis X. Morrissey for a federal judgeship: lawyers critical privately, bar association officials expected to speak against the nomination if it is made; Byron White and Robert Kennedy "worried about the nomination," the President wanting to make it.{1} Rumors of the nomination have gone round since June, after the omnibus judgeship bill.{2}'
+    n: '[[w.navasky-kennedy-justice]], 363; [[w.navasky-kennedy-justice]], 362–63. See [[cal.1961-08-01.transition-and-staff]]. Names: Lewis, White, Robert Kennedy.'
+    src:
+      c: 870c176b
+      rows:
+        - 'w.navasky-kennedy-justice 363: 1'
+        - 'w.navasky-kennedy-justice 362–63: 2'
     tags: [name:lewis-anthony, name:white-byron-r, name:kennedy-robert-f]
   - id: cal.1961-07-03.soviet-union-2
     when: July 3
@@ -3345,12 +3350,11 @@ entries:
     thread: voting-rights
     also: [mississippi]
     c: The Justice Department sues Forrest County, Miss.'s registrar (*United States v. Lynd*), 14 of about 7,495 voting-age Negroes then registered.{1} It sues Clarke County's registrar the same day, charging both with denying Negroes an equal chance to register and delaying their application forms, and Forrest's with different standards for the two races.{2}
-    n: '[*United States v. Lynd*, 301 F.2d 818](https://static.case.law/f2d/301/case-pdfs/0818-01.pdf) (5th Cir. 1962) (the filing). [[w.civil-rights-presidents-program-1963]], 160–61 (Kennedy and Marshall on July 25, 1963; Marshall: the district court denied a preliminary injunction); [[w.cq-weekly-report]], July 14, 1961, 1237. See [[cal.1962-05.mississippi-ms]]; [[cal.1963-07-15.mississippi]].'
+    n: '[*United States v. Lynd*, 301 F.2d 818](https://static.case.law/f2d/301/case-pdfs/0818-01.pdf) (5th Cir. 1962) (the filing). [[w.cq-weekly-report]], July 14, 1961, 1237. See [[cal.1962-05.mississippi-ms]]; [[cal.1963-07-15.mississippi]].'
     src:
       c: 184120d7
       rows:
         - 'https://static.case.law/f2d/301/case-pdfs/0818-01.pdf: 1'
-        - 'w.civil-rights-presidents-program-1963 160–61: ?'
         - 'w.cq-weekly-report July 14, 1961, 1237: 2, date'
     tags: [state:ms, city:hattiesburg, ok:fields-place, a:place:forrest-county-ms]
   - id: cal.1961-07-06.europe-and-the-alliance
@@ -3615,7 +3619,9 @@ entries:
     date: '1961-07-06'
     place: washington
     thread: congress
-    c: 'Kennedy signs S.J. Res. 106 (P.L. 87-82, [75 Stat. 199](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg199.pdf)), putting the Senate restaurants under the Architect of the Capitol: Mansfield introduced it June 16, reported that day, passed by the Senate June 20 and the House June 28.'
+    c: 'Kennedy signs S.J. Res. 106 (P.L. 87-82), putting the Senate restaurants under the Architect of the Capitol: Mansfield introduced it June 16, reported that day, passed by the Senate June 20 and the House June 28.'
+    us_laws:
+      87-82: P.L. 87-82
     n: '[[w.cq-weekly-report]], July 14, 1961, 1247. Names: Kennedy, Mansfield.'
     tags: [name:mansfield-mike, name:kennedy-john-f]
   - id: cal.1961-07-06.states-and-cities-2
@@ -3623,7 +3629,9 @@ entries:
     date: '1961-07-06'
     place: washington
     thread: states-and-cities
-    c: 'Kennedy signs S. 1342 (P.L. 87-83, [75 Stat. 200](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg200.pdf)) on National Guard part in the reenactment of First Manassas: the Virginians Byrd and Robertson introduced it Mar. 14; reported May 19 and passed by the Senate May 26, reported by House Armed Services June 14 and passed June 21.'
+    c: 'Kennedy signs S. 1342 (P.L. 87-83) on National Guard part in the reenactment of First Manassas: the Virginians Byrd and Robertson introduced it Mar. 14; reported May 19 and passed by the Senate May 26, reported by House Armed Services June 14 and passed June 21.'
+    us_laws:
+      87-83: P.L. 87-83
     n: '[[w.cq-weekly-report]], July 14, 1961, 1247. Names: Kennedy, Byrd, Robertson.'
     tags: [name:byrd-harry-f, name:robertson-absalom-w, name:kennedy-john-f, state:va]
   - id: cal.1961-07-06.veterans
@@ -3631,7 +3639,9 @@ entries:
     date: '1961-07-06'
     place: washington
     thread: veterans
-    c: 'Kennedy signs H.R. 5723 (P.L. 87-84, [75 Stat. 201](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg201.pdf)), extending the veterans'' guaranteed and direct home loans: Teague introduced it Mar. 20; reported Mar. 23, passed by the House Apr. 13, by the Senate amended June 26, the House amending June 27 and the Senate agreeing June 28.'
+    c: 'Kennedy signs H.R. 5723 (P.L. 87-84), extending the veterans'' guaranteed and direct home loans: Teague introduced it Mar. 20; reported Mar. 23, passed by the House Apr. 13, by the Senate amended June 26, the House amending June 27 and the Senate agreeing June 28.'
+    us_laws:
+      87-84: P.L. 87-84
     n: '[[w.cq-weekly-report]], July 14, 1961, 1247. Names: Kennedy, Teague.'
     tags: [name:teague-olin-e, name:kennedy-john-f]
   - id: cal.1961-07-06.antisubversion
@@ -3718,6 +3728,9 @@ entries:
     place: washington
     thread: school-aid
     c: Baldwin (R-Calif.) introduces H.R. 8004, to extend impacted-area school aid (P.L. 815 and 874) a year; Sisk (D-Calif.) introduces H.R. 8012, like H.R. 8004.
+    us_laws:
+      81-815: P.L. 815
+      81-874: '874'
     n: '[[w.cq-weekly-report]], July 14, 1961, 1247. Names: Baldwin, Sisk.'
     tags: [name:baldwin-john-f-jr, name:sisk-bernice-f]
   - id: cal.1961-07-06.social-security
@@ -4023,7 +4036,7 @@ entries:
     part_of: cal.1961-07-07.elections-1962
     c: 'Missouri''s 4th (west central, part of Kansas City): the Kansas City-Independence area and farm counties of corn, wheat and dairying; strong labor at Sedalia. Randall (D); leans Democratic. The new district: 403,217 people, 6.7 percent under the average; the 1960 House vote in its area estimated 54.0 percent Democratic, 46.0 Republican.'
     n: '[[w.cq-weekly-report]], July 7, 1961, 1209–10. Names: Randall.'
-    tags: [name:randall-william-j, state:mo, a:place:missouri, a:place:kansas]
+    tags: [name:randall-william-j, state:mo, a:place:missouri, a:place:kansas-city, a:place:kansas]
   - id: cal.1961-07-07.elections-1962-6
     when: July 7
     date: '1961-07-07'
@@ -4032,7 +4045,7 @@ entries:
     part_of: cal.1961-07-07.elections-1962
     c: 'Missouri''s 5th (Kansas City): downtown, mixed residential areas and the North Side Democratic organization''s "delivery wards"; stockyards, grain elevators, railroading. Bolling (D); safe Democratic. The new district: 394,263 people, 8.7 percent under the average; the 1960 House vote in its area estimated 61.0 percent Democratic, 39.0 Republican.'
     n: '[[w.cq-weekly-report]], July 7, 1961, 1209–10. Names: Bolling.'
-    tags: [name:bolling-richard, state:mo, a:place:missouri, a:place:kansas]
+    tags: [name:bolling-richard, state:mo, a:place:missouri, a:place:kansas-city]
   - id: cal.1961-07-07.elections-1962-7
     when: July 7
     date: '1961-07-07'
@@ -4041,7 +4054,7 @@ entries:
     part_of: cal.1961-07-07.elections-1962
     c: 'Missouri''s 6th (northwest): part of Kansas City and its growing suburbs, St. Joseph, rich farm land where the liberal National Farmers Organization is influential. Hull (D); leaning to safe Democratic. The new district: 388,486 people, 10.1 percent under the average; the 1960 House vote in its area 54.2 percent Democratic, 45.8 Republican.'
     n: '[[w.cq-weekly-report]], July 7, 1961, 1209–10. Names: Hull.'
-    tags: [name:hull-william-r-jr, state:mo, a:place:missouri, a:place:kansas]
+    tags: [name:hull-william-r-jr, state:mo, a:place:missouri, a:place:kansas-city]
   - id: cal.1961-07-07.elections-1962-8
     when: July 7
     date: '1961-07-07'
@@ -4059,7 +4072,7 @@ entries:
     part_of: cal.1961-07-07.elections-1962
     c: 'Missouri''s 8th (central and part of the Ozarks): farming north and center, iron and lead mining, lumber and tourism south; Jefferson City and the university at Columbia. Ichord and Moulder (D); leans Democratic. The new district: 452,385 people, 4.7 percent over the average; the 1960 House vote in its area 54.7 percent Democratic, 45.3 Republican.'
     n: '[[w.cq-weekly-report]], July 7, 1961, 1209–10. Names: Ichord, Moulder.'
-    tags: [name:ichord-richard-h-ii, name:moulder-morgan-m, state:mo, a:place:missouri, a:place:columbia]
+    tags: [name:ichord-richard-h-ii, name:moulder-morgan-m, state:mo, a:place:missouri]
   - id: cal.1961-07-07.elections-1962-10
     when: July 7
     date: '1961-07-07'
@@ -4638,7 +4651,6 @@ entries:
       c: '94146491'
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 8, 1961: 1, 2, 3, 4, 5'
-        - 'w.macfarquhar-origins-of-the-cultural III, 216: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33a: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33b: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33c: 2, 4'
@@ -4647,9 +4659,10 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33f: 2, 4'
         - 'w.yang-jisheng-mubei I, 334: 4'
         - 'w.yang-jisheng-mubei II, 830: 4'
-        - 'w.chen-yun-nianpu-xiuding III, 101: ?'
         - 'w.lin-yunhui-wutuobang-yundong 706: 1, 2, 3, 4, 5'
         - 'w.lin-yunhui-wutuobang-yundong 706, 706 n.122: 1, 2, 3, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 216: 1, 2, 4'
+        - 'w.chen-yun-nianpu-xiuding III, 101: 1, 2, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-zihou, name:zeng-xisheng, a:place:bengbu, a:place:anhui]
   - id: cal.1961-07-08.china-leadership-3
     when: July 8
@@ -5015,13 +5028,14 @@ entries:
     date: '1961-07-09'
     thread: conservative-movement
     c: Whittaker Chambers dies, at sixty.{1}
-    n: '[[w.nixon-six-crises]], 61 (his last years on his farm at Westminster, Md., where he wrote *Witness*); [[w.nixon-rn]], 238 (Rose Woods tells Nixon of the death on the afternoon of July 11); [[w.ambrose-nixon-1987]], 643 (the death).'
+    n: '[[w.nixon-six-crises]], 61 (his last years on his farm at Westminster, Md., where he wrote *Witness*); [[w.nixon-rn]], 238 (Rose Woods tells Nixon of the death on the afternoon of July 11); [[w.ambrose-nixon-1987]], 643 (the death). Names: Whittaker Chambers.'
     src:
       c: c0b798e2
       rows:
         - 'w.nixon-six-crises 61: 1'
         - 'w.nixon-rn 238: 1'
         - 'w.ambrose-nixon-1987 643: ?'
+    tags: [name:whittaker-chambers]
   - id: cal.1961-07-09.vietnam-operations
     when: July 9
     date: '1961-07-09'
@@ -5370,10 +5384,10 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 528–29: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 200: 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1647: 1'
-        - 'w.chen-yi-nianpu 880–81: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 139: ?'
         - 'w.danhui-1959-1973 150: 4'
         - 'w.danhui-1959-1973 149: 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 139: 1, 2, 4'
+        - 'w.chen-yi-nianpu 880–81: 1, 2, 3, 4'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:kim-il-sung, name:liu-shaoqi, vis:only:prc+dprk, a:polity:prc, a:place:peking, a:place:kiev]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-10.china-leadership-3
@@ -5569,7 +5583,7 @@ entries:
       rows:
         - 'w.aapd-1961 no. 227, 970 n.14: 1'
         - 'w.aapd-1961 no. 241, 1030–31 n.3: 2'
-        - 'w.ddf-1962 I, no. 43, 118 n.3: ?'
+        - 'w.ddf-1962 I, no. 43, 118 n.3: 1'
     tags: [name:nkrumah-kwame, a:polity:gh, a:polity:ussr, a:place:west-berlin]
   - id: cal.1961-07-10.cuba
     when: July 10
@@ -5860,7 +5874,9 @@ entries:
     thread: foreign-aid
     also: [farm, congress]
     part_of: cal.1961-07-10.foreign-aid-4
-    c: 'Hays: S. 1720 is needed to keep development projects in Tunisia and elsewhere going while the whole P.L. 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) program is revised in the omnibus farm bill.'
+    c: 'Hays: S. 1720 is needed to keep development projects in Tunisia and elsewhere going while the whole P.L. 480 program is revised in the omnibus farm bill.'
+    us_laws:
+      83-480: P.L. 480
     n: '[[w.cq-weekly-report]], July 21, 1961, 1261. Names: Hays.'
     tags: [name:hays-wayne-l, a:polity:tn]
   - id: cal.1961-07-10.defense-2
@@ -6374,17 +6390,22 @@ entries:
     place: washington
     thread: republican-party-congress
     also: [berlin-and-vienna]
-    c: Senate Republican conference, thirty present, 9:37 to 10:33 a.m. On Schoeppel's motion it assigns Dirksen, Fong and Tower to committees;{2} on the leaders' recommendation it enlarges the Policy Committee to sixteen for the 87th and names Tower to it.{3} He is the first freshman ever put on it. Dirksen leaves Labor and Public Welfare for Interior and Fong leaves Interior for Judiciary. Aiken, chairman of the committee formed in 1960 to reconsider seniority in assignments, tells the conference there is little point in continuing it, senior members showing little interest in yielding top posts.{5} Dirksen reports his and Halleck's visit to Eisenhower the day before; on the U.N., a possible trade of Outer Mongolia's admission for Mauritania's; on Laos "the best judgment was to protect Viet-Nam and Thailand"; on Berlin, firmness. Javits proposes a task force of Senators and outsiders for a Republican statement on Berlin; Kuchel adds nuclear testing.{4}
+    c: Senate Republican conference, thirty present, 9:37 to 10:33 a.m.{6} On Schoeppel's motion it assigns Dirksen, Fong and Tower to committees;{7} on the leaders' recommendation it enlarges the Policy Committee to sixteen for the 87th and names Tower to it.{3} He is the first freshman ever put on it.{8} Dirksen leaves Labor and Public Welfare for Interior and Fong leaves Interior for Judiciary.{9} Aiken, chairman of the committee formed in 1960 to reconsider seniority in assignments, tells the conference there is little point in continuing it, senior members showing little interest in yielding top posts.{10} Dirksen reports his and Halleck's visit to Eisenhower the day before; on the U.N., a possible trade of Outer Mongolia's admission for Mauritania's; on Laos "the best judgment was to protect Viet-Nam and Thailand"; on Berlin, firmness. Javits proposes a task force of Senators and outsiders for a Republican statement on Berlin; Kuchel adds nuclear testing.{4}
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '6': '2'
+      '7': '2'
+      '8': '5'
+      '9': '5'
+      '10': '5'
     n: '[[w.wolff-minutes-of-the-senate]], 888–92 (the assignments, 888–89; Tower and the Policy Committee, 889–90; Dirksen''s report, 890–91; Javits and Kuchel, 891); the minutes'' account of Dirksen, not his words. [[w.cq-weekly-report]], July 14, 1961, 1243. See [[cal.1961-07-10.republican-party-congress]]. Names: Schoeppel, Dirksen, Fong, Tower, Halleck, Eisenhower, Javits, Kuchel, Aiken.'
     src:
       c: 33620f80
       rows:
-        - 'w.wolff-minutes-of-the-senate 888–92: ?'
-        - 'w.cq-weekly-report July 14, 1961, 1243: 3, 5'
+        - 'w.cq-weekly-report July 14, 1961, 1243: 3, 8, 9, 10'
+        - 'w.wolff-minutes-of-the-senate 888–92: 7, 3, 9, 4'
     tags: [name:fong-hiram-l, name:tower-john-g, name:dirksen-everett, name:halleck-charles-a, name:eisenhower-dwight-d, name:javits-jacob-k, name:kuchel-thomas-h, name:schoeppel-andrew-f, polity:mr, a:polity:mn, a:polity:mr, a:polity:la, a:polity:th, a:place:berlin, name:aiken-george-d]
     time_range:
       - 1961-07-11T13:37Z
@@ -6698,7 +6719,9 @@ entries:
     date: '1961-07-11'
     place: washington
     thread: congress
-    c: Kennedy signs P.L. 87-85, [75 Stat. 202](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg202.pdf) (S. 1748, Mansfield's), increasing the Congressional Record's distribution to the federal judiciary; introduced April 27, reported April 27, passed by the Senate May 1, reported and passed by the House June 29.
+    c: Kennedy signs P.L. 87-85 (S. 1748, Mansfield's), increasing the Congressional Record's distribution to the federal judiciary; introduced April 27, reported April 27, passed by the Senate May 1, reported and passed by the House June 29.
+    us_laws:
+      87-85: P.L. 87-85
     n: '[[w.cq-weekly-report]], July 21, 1961, 1295. Names: Kennedy, Mansfield.'
     tags: [name:kennedy-john-f, name:mansfield-mike]
   - id: cal.1961-07-11.court
@@ -6707,7 +6730,10 @@ entries:
     place: washington
     thread: court
     also: [congress]
-    c: Kennedy signs P.L. 87-86, [75 Stat. 203](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg203.pdf) (S. 2083, Eastland's), correcting a technical error in the judgeships law (P.L. 87-36, [75 Stat. 80](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg80.pdf)); introduced June 15, passed by the Senate June 21 and the House June 29.
+    c: Kennedy signs P.L. 87-86 (S. 2083, Eastland's), correcting a technical error in the judgeships law (P.L. 87-36); introduced June 15, passed by the Senate June 21 and the House June 29.
+    us_laws:
+      87-86: P.L. 87-86
+      87-36: P.L. 87-36
     n: '[[w.cq-weekly-report]], July 21, 1961, 1295. Names: Kennedy, Eastland.'
     tags: [name:kennedy-john-f, name:eastland-james-o]
   - id: cal.1961-07-11.atomic-power
@@ -6895,7 +6921,7 @@ entries:
     thread: foreign-aid
     also: [defense]
     c: 'Rostow to U. Alexis Johnson: task forces and the military aid review stress using local forces for civil works (roads, village projects, literacy). Ask the field for U.S. and local government resources so used in fiscal 1961, plans to expand and problems, perhaps before Congress finishes the fiscal 1962 appropriation.'
-    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 389](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d389) (Johnson''s answer). Memorandum, [FRUS 1961–63, VII–IX, microfiche supp., doc. 386](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d386) (Defense expected to help; projects may be run by the missions or embassies). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: Rostow, Johnson.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 389](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d389) (Johnson''s answer). [FRUS 1961–63, VII–IX, microfiche supp., doc. 386](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d386) (Defense expected to help; projects may be run by the missions or embassies). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: Rostow, Johnson.'
     tags: [name:rostow-walt-w, name:johnson-u-alexis]
   - id: cal.1961-07-11.foreign-aid-3
     when: July 11
@@ -7309,8 +7335,8 @@ entries:
       c: 1bc3eb04
       rows:
         - 'w.zhou-enlai-waijiao-huodong 317: 1, 2'
-        - 'w.chen-yi-nianpu 881: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 139: ?'
+        - 'w.chen-yi-nianpu 881: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 139: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:kim-il-sung, a:place:peking]
     time_range:
       - 1961-07-12T11:00Z
@@ -7627,10 +7653,12 @@ entries:
     place: washington
     thread: farm
     also: [grains]
-    c: 'Senate Agriculture orders reported by voice the omnibus farm bill, S. 1643, without Kennedy''s plan for producer committees to draft supports, killed June 27 by Southern Democrats and Republicans, 8–9; it keeps one-year wheat and feed-grain cuts (wheat: mandatory 10 percent of 55 million acres, voluntary 30 more), PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) for three years ($4.5 billion sales), Wool Act to 1965, wider marketing orders and farm loans, and frees cooperative mergers from the Clayton Act, 9 to 8. Ellender predicts passage.'
+    c: 'Senate Agriculture orders reported by voice the omnibus farm bill, S. 1643, without Kennedy''s plan for producer committees to draft supports, killed June 27 by Southern Democrats and Republicans, 8–9; it keeps one-year wheat and feed-grain cuts (wheat: mandatory 10 percent of 55 million acres, voluntary 30 more), PL 480 for three years ($4.5 billion sales), Wool Act to 1965, wider marketing orders and farm loans, and frees cooperative mergers from the Clayton Act, 9 to 8. Ellender predicts passage.'
+    us_laws:
+      83-480: PL 480
     n: '[[w.cq-weekly-report]], July 14, 1961, 1241; [[w.cq-weekly-report]], July 21, 1961, 1268. Names: Kennedy, Ellender. Payment on the 10 percent 40 percent of average yield value, 50 on more (the administration asked 50 and 60). Operating loans up to $40,000 (asked $50,000). Added: turkeys, lambs, New York and New England apples, broom corn, buckwheat, hay, maple syrup, cranberries, cherries, barley to feed grains. Cooperative mergers freed from the Clayton Act, 9–8, over the administration. Donations up to $900 million (asked five years, $7.5 billion sales, $1.5 billion donations). Great Plains contracts to 1971.'
     src:
-      c: 3bdbf7e6
+      c: '71700696'
       rows:
         - 'w.cq-weekly-report July 14, 1961, 1241: all'
         - 'w.cq-weekly-report July 21, 1961, 1268: date'
@@ -7771,10 +7799,12 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'Kennedy sends Speaker Rayburn amendments to the fiscal 1962 Defense budget: $9,568,000 more, which with those of March 28 and May 26 give $34.6 million for 2,000 public quarters and $27 million for missile and space support facilities under the Military Construction Act of June 27 (P.L. 87-57, [75 Stat. 96](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg96.pdf)).{1} The amendments go into H.R. 8302.{2}'
+    c: 'Kennedy sends Speaker Rayburn amendments to the fiscal 1962 Defense budget: $9,568,000 more, which with those of March 28 and May 26 give $34.6 million for 2,000 public quarters and $27 million for missile and space support facilities under the Military Construction Act of June 27 (P.L. 87-57).{1} The amendments go into H.R. 8302.{2}'
+    us_laws:
+      87-57: P.L. 87-57
     n: '[[w.cq-weekly-report]], July 21, 1961, 1294; [[w.cq-weekly-report]], July 28, 1961, 1309. Names: Kennedy, Rayburn.'
     src:
-      c: 97e8f5cb
+      c: 990ebeab
       rows:
         - 'w.cq-weekly-report July 21, 1961, 1294: 1'
         - 'w.cq-weekly-report July 28, 1961, 1309: 2'
@@ -8484,9 +8514,14 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 424, July 13, 1961: 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 317: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 200: 2'
-        - 'w.chen-yi-nianpu 881: ?'
+        - 'w.chen-yi-nianpu 881: 1, 2, 3'
     tags: [polity:prc, polity:dprk, name:mao-zedong, name:kim-il-sung, name:zhou-enlai, name:chen-yi, name:khrushchev-nikita-s, vis:only:prc+dprk, name:jiang-hua, a:place:hangzhou, a:polity:prc]
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '2'
+        witness: w.chen-yi-nianpu
+        reads: morning, not at lunch
+        at: '881'
   - id: cal.1961-07-13.china-leadership-2
     when: July 13
     date: '1961-07-13'
@@ -8622,8 +8657,8 @@ entries:
     thread: intelligence
     also: [berlin-and-vienna]
     c: Allen Dulles tells Kennedy that for some months the CIA and the British have jointly run an agent with insight into the Kremlin's thinking, Oleg Penkovsky, a colonel of the GRU.
-    n: '[[w.fursenko-khrushchevs-cold-war]], 370. See [[cal.1961-06-25.intelligence]]. Names: Dulles, Kennedy.'
-    tags: [name:dulles-allen-w, name:kennedy-john-f, a:polity:uk]
+    n: '[[w.fursenko-khrushchevs-cold-war]], 370. See [[cal.1961-06-25.intelligence]]. Names: Dulles, Kennedy, Oleg Penkovsky.'
+    tags: [name:dulles-allen-w, name:kennedy-john-f, a:polity:uk, name:oleg-penkovsky]
   - id: cal.1961-07-13.berlin-and-vienna-2
     when: July 13
     date: '1961-07-13'
@@ -9489,7 +9524,7 @@ entries:
     thread: vietnam
     also: [vietnam-macv]
     c: 'McGarr, on questions from State''s telegram of July 10: command reforms are real progress, long urged: Civil Guard to Defense, a Field Command, three Corps, logistic commands, clearer chains down to province; after MAAG''s representations Diem took back units given province chiefs in Vinh Binh. Full effect will take time. The Joint Staff turns to broader policy since giving up operational control of combat units. McGarr sees central military planning beyond Diem, better training of the Civil Guard and rangers, and the army''s increase to 170,000 moving after delay.'
-    n: 'Paper, [FRUS 1961–63, I, doc. 89](https://history.state.gov/historicaldocuments/frus1961-63v01/d89) (attached to McGarr''s memorandum of July 13 to Nolting on telegram 38 to Saigon, July 10; Rostow passed them to Taylor: "General Taylor. You will wish to read this. Walt."). Made public: FRUS 1961–63, I (1988). Names: McGarr, Diem.'
+    n: '[FRUS 1961–63, I, doc. 89](https://history.state.gov/historicaldocuments/frus1961-63v01/d89) (attached to McGarr''s memorandum of July 13 to Nolting on telegram 38 to Saigon, July 10; Rostow passed them to Taylor: "General Taylor. You will wish to read this. Walt."). Made public: FRUS 1961–63, I (1988). Names: McGarr, Diem.'
     tags: [name:mcgarr-lionel-c, name:ngo-dinh-diem]
   - id: cal.1961-07-13.vietnam-operations
     when: By July 13
@@ -9529,7 +9564,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Memorandum of conversation, [FRUS 1961–63, X, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v10/d246) (drafted by Hurwitch July 17; the lunch''s day not given). [[w.schoultz-that-infernal-little-cuban]], 208. Made public: FRUS 1961–63, X (1997). Names: Szulc, Hurwitch, Lechuga. Check: the day of the lunch; the place.'
+    n: '[FRUS 1961–63, X, doc. 246](https://history.state.gov/historicaldocuments/frus1961-63v10/d246) (drafted by Hurwitch July 17; the lunch''s day not given). [[w.schoultz-that-infernal-little-cuban]], 208. Made public: FRUS 1961–63, X (1997). Names: Szulc, Hurwitch, Lechuga. Check: the day of the lunch; the place.'
     src:
       c: b4257809
       rows:
@@ -10119,7 +10154,9 @@ entries:
     place: washington
     thread: labor
     also: [congress]
-    c: Kennedy signs P.L. 87-87, [75 Stat. 203](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg203-2.pdf) (H.R. 1258, Zelenko's), raising disability benefits under the Longshoremen's and Harbor Workers' Compensation Act; introduced Jan. 3, passed by the House March 21 and the Senate June 29.
+    c: Kennedy signs P.L. 87-87 (H.R. 1258, Zelenko's), raising disability benefits under the Longshoremen's and Harbor Workers' Compensation Act; introduced Jan. 3, passed by the House March 21 and the Senate June 29.
+    us_laws:
+      87-87: P.L. 87-87
     n: '[[w.cq-weekly-report]], July 21, 1961, 1295. Names: Kennedy, Zelenko.'
     tags: [name:kennedy-john-f, name:zelenko-herbert]
   - id: cal.1961-07-14.congress-5
@@ -10512,10 +10549,12 @@ entries:
     place: washington
     thread: soviet-union-culture
     also: [congress]
-    c: Senate passes S. 1154 79–5, consolidating and expanding the cultural and educational exchange programs and sending it to the House; Goldwater, Tower, Olin Johnston, Thurmond and Robertson vote against. It recodifies the Fulbright, Smith-Mundt, 1956 exchange and trade-fair and Finnish debt acts and parts of the Mutual Security Act and P.L. 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)), lets the U.S. join U.N. and other bodies' programs and sponsor foreigners outside U.S. schools, and lets the President reorganize administration, now split between State (persons) and USIA (books). The Budget Bureau puts fiscal 1962 cost at $49 million against $43 million in 1961. By party, Democrats 50–3 and Republicans 29–2; the President took no position.
+    c: Senate passes S. 1154 79–5, consolidating and expanding the cultural and educational exchange programs and sending it to the House; Goldwater, Tower, Olin Johnston, Thurmond and Robertson vote against. It recodifies the Fulbright, Smith-Mundt, 1956 exchange and trade-fair and Finnish debt acts and parts of the Mutual Security Act and P.L. 480, lets the U.S. join U.N. and other bodies' programs and sponsor foreigners outside U.S. schools, and lets the President reorganize administration, now split between State (persons) and USIA (books). The Budget Bureau puts fiscal 1962 cost at $49 million against $43 million in 1961. By party, Democrats 50–3 and Republicans 29–2; the President took no position.
+    us_laws:
+      83-480: P.L. 480
     n: '[[w.cq-weekly-report]], July 21, 1961, 1261, 1299; [[w.cq-weekly-report]], Sept. 8, 1961, 1550. [[w.cq-weekly-report]], Sept. 22, 1961, 1630. Check: [[w.cq-weekly-report]], Sept. 22, 1961, 1630, says H.R. 8666 "was passed July 14 by the Senate.". Names: Goldwater, Tower, Johnston, Thurmond, Robertson.'
     src:
-      c: a7a3b9ba
+      c: bae875c0
       rows:
         - 'w.cq-weekly-report July 21, 1961, 1261, 1299: all'
         - 'w.cq-weekly-report Sept. 8, 1961, 1550: date'
@@ -10833,8 +10872,8 @@ entries:
     also: [soviet-union, vatican]
     part_of: cal.1961-07-14.italy
     c: 'Fanfani: a visit would spare Italy a demand that Khrushchev return Gronchi''s by coming to Rome, which no Christian Democratic government could accept, recalling the Pope''s reaction to Hitler''s visit, and he doubts Khrushchev would settle for a visit without Rome; the Soviet ambassador, Kozyrev, has pressed to see him, and he will dodge him till next week, hoping to put the visit past Aug. 1; if it is decided, he will ask U.S. advice, never having been in the Soviet Union, Kozyrev being the first Russian he has really talked to.'
-    n: '[FRUS 1961–63, XIII, doc. 288](https://history.state.gov/historicaldocuments/frus1961-63v13/d288). Made public: FRUS 1961–63, XIII (1994). Names: Fanfani, Khrushchev, Gronchi, Kozyrev.'
-    tags: [name:fanfani-amintore, name:khrushchev-nikita-s, name:gronchi-giovanni, name:kozyrev-semen-p, a:polity:it, a:place:rome, a:polity:ussr]
+    n: '[FRUS 1961–63, XIII, doc. 288](https://history.state.gov/historicaldocuments/frus1961-63v13/d288). Made public: FRUS 1961–63, XIII (1994). Names: Fanfani, Khrushchev, Gronchi, Kozyrev, Hitler.'
+    tags: [name:fanfani-amintore, name:khrushchev-nikita-s, name:gronchi-giovanni, name:kozyrev-semen-p, a:polity:it, a:place:rome, a:polity:ussr, name:adolf-hitler]
   - id: cal.1961-07-14.soviet-union-2
     when: July 14
     date: '1961-07-14'
@@ -11771,11 +11810,11 @@ entries:
   - id: cal.1961-07-15.britain-2
     when: July 15
     date: '1961-07-15'
-    place: durham
+    place: durham-uk
     thread: britain
     c: Gaitskell, at the Durham miners' gala, throws down the gauntlet on the economy and will, Bruce expects, turn on the theme 'we never had it so good'.
     n: '[FRUS 1961–63, XIII, doc. 383](https://history.state.gov/historicaldocuments/frus1961-63v13/d383) (telegram 229, Bruce, 6 p.m.). Made public: FRUS 1961–63, XIII (1994). Names: Gaitskell, Bruce. Check: the day, "last Saturday" from a telegram of July 17.'
-    tags: [name:gaitskell-hugh, name:bruce-david-k-e, ok:fields-time, a:place:durham]
+    tags: [name:gaitskell-hugh, name:bruce-david-k-e, ok:fields-time, a:place:durham-uk]
   - id: cal.1961-07-15.laos
     when: July 15
     date: '1961-07-15'
@@ -11816,8 +11855,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 424: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 317: 1'
-        - 'w.chen-yi-nianpu 882: ?'
         - 'w.akten-zur-auswartigen-politik no. 130, 628: ?'
+        - 'w.chen-yi-nianpu 882: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, name:nehru-r-k, vis:only:prc+in, a:polity:in, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-16.china-leadership-2
@@ -12433,6 +12472,8 @@ entries:
     thread: immigration
     also: [congress, soviet-union-culture]
     c: 'House Judiciary''s Immigration Subcommittee reports on the immigration side of international exchange (H. Rept. 721): the program''s purpose is frustrated when students stay in the United States; it recommends stricter enforcement of P.L. 84-555, under which exchange students go home for two years before applying for permanent immigration, and restates that it will report no private bill waiving the two years.'
+    us_laws:
+      84-555: P.L. 84-555
     n: '[[w.cq-weekly-report]], July 21, 1961, 1261.'
     tags: [a:polity:us]
   - id: cal.1961-07-17.farm
@@ -12495,10 +12536,12 @@ entries:
     place: washington
     thread: farm
     also: [congress, trade, grains]
-    c: Senate Agriculture reports S. 1643 (S. Rept. 566), an omnibus farm bill approved July 12, to cut wheat and feed-grain surpluses but stripped of other key Administration programs; Ellender, its chairman, predicts it will pass Congress. It sets a 10 percent mandatory cut in 1962 wheat allotments with 40 percent payment on the diverted land, a further voluntary 30 percent at 50 percent, the 15-acre exemption cut to 13.5 and the 200-bushel exemption repealed; a 20 percent feed-grain cut for price supports, with 20 more at 60 percent in kind; marketing orders extended to more commodities and taken from tobacco and soybeans; the Wool Act to 1965; P.L. 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) to 1964, $4.5 billion more for foreign-currency sales ($2.5 billion a year) and $900 million in donations; FHA farm credit consolidated; cooperatives' mergers cleared absent undue price rises; the Great Plains program to 1971.{1} The cooperative merger clearance is Proxmire's, adopted by a reported 9–8 vote; its proponents say it answers the Supreme Court's decision of May 2, 1960.{2}
+    c: Senate Agriculture reports S. 1643 (S. Rept. 566), an omnibus farm bill approved July 12, to cut wheat and feed-grain surpluses but stripped of other key Administration programs; Ellender, its chairman, predicts it will pass Congress. It sets a 10 percent mandatory cut in 1962 wheat allotments with 40 percent payment on the diverted land, a further voluntary 30 percent at 50 percent, the 15-acre exemption cut to 13.5 and the 200-bushel exemption repealed; a 20 percent feed-grain cut for price supports, with 20 more at 60 percent in kind; marketing orders extended to more commodities and taken from tobacco and soybeans; the Wool Act to 1965; P.L. 480 to 1964, $4.5 billion more for foreign-currency sales ($2.5 billion a year) and $900 million in donations; FHA farm credit consolidated; cooperatives' mergers cleared absent undue price rises; the Great Plains program to 1971.{1} The cooperative merger clearance is Proxmire's, adopted by a reported 9–8 vote; its proponents say it answers the Supreme Court's decision of May 2, 1960.{2}
+    us_laws:
+      83-480: P.L. 480
     n: '[[w.cq-weekly-report]], July 21, 1961, 1268; [[w.cq-weekly-report]], July 28, 1961, 1305; [[w.cq-weekly-report]], Aug. 4, 1961, 1339–40. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, ii. [[w.cq-weekly-report]], Sept. 29, 1961, ii. Names: Ellender, Proxmire.'
     src:
-      c: 87dc8dbe
+      c: f928fa4b
       rows:
         - 'w.cq-weekly-report July 21, 1961, 1268: 1'
         - 'w.cq-weekly-report July 28, 1961, 1305: 2'
@@ -13292,7 +13335,7 @@ entries:
     place: washington
     thread: school-aid
     c: House Rules Committee votes 8–7 to hold the school bills.{1} Delaney, a Catholic Democrat, joins the conservatives over parochial aid.{2} The enlarged committee fails its first test.{3} Smith and Colmer, with Delaney and the five Republicans, hold the public school bill, the NDEA bill and the college bill.{4} Delaney calls the NDEA bill's private-school loans "just a little bit of a sop" for the Catholics and demands a nondiscriminatory grant bill.{5} The bills tabled are H.R. 7300 ($2.5 billion for public school construction and teachers' salaries), H.R. 7904 (the NDEA, with $375 million in loans for private school classrooms) and H.R. 7215 (college facilities and scholarships). For tabling, Republicans Brown, St. George, H. Allen Smith, Hoffman and Avery, and Democrats Chairman Smith, Colmer and Delaney; Delaney calls the public school bill "discriminatory". Colmer moves to table, then to reconsider, and Brown moves to table the reconsideration, carried 8–7, barring the bills' return.{6} Carl Elliott, Homer Thornberry and James Trimble reportedly would have voted to table the NDEA bill had it been taken alone.{7}
-    n: 'News Conference, [1961 Pub. Papers 513](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=571) (July 19, 1961). [[w.sorensen-kennedy]], 361; [[w.sundquist-politics-and-policy]], 192 (the vote; Delaney); [[w.graham-uncertain-triumph]], 22 (Smith, Colmer and Delaney with the five Republicans; the public school bill, the NDEA bill and the college bill); [[w.mcpherson-political-education]], 195–96 (the bishops against the bill, Spellman "would not have it"; Delaney joins Smith and the conservatives in killing it in the Rules Committee); [[w.albert-little-giant-1990]], 245–46 (Delaney, a Catholic Democrat, the eighth and deciding vote; the Rules Committee votes not to report the school bill, eight to seven; Albert, Ribicoff and Kennedy had pressed him; the page has "July" for the bill''s arrival, not the day); [[w.graham-uncertain-triumph]], 22; [[w.sundquist-politics-and-policy]], 192; [[w.cq-weekly-report]], July 21, 1961, 1270; [[w.cq-weekly-report]], Aug. 4, 1961, 1362. [[w.cq-weekly-report]], Aug. 25, 1961, 1477. [[w.cq-weekly-report]], Sept. 15, 1961, 1581. [[w.hsca-final-report]], 30. To check: [[w.mcandrews-broken-ground]]. See [[cal.1961-02-20.school-aid]]. Names: Delaney, Smith, Colmer.'
+    n: 'News Conference, [1961 Pub. Papers 513](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=571) (July 19, 1961). [[w.sorensen-kennedy]], 361; [[w.sundquist-politics-and-policy]], 192 (the vote; Delaney); [[w.graham-uncertain-triumph]], 22 (Smith, Colmer and Delaney with the five Republicans; the public school bill, the NDEA bill and the college bill); [[w.mcpherson-political-education]], 195–96 (the bishops against the bill, Spellman "would not have it"; Delaney joins Smith and the conservatives in killing it in the Rules Committee); [[w.albert-little-giant-1990]], 245–46 (Delaney, a Catholic Democrat, the eighth and deciding vote; the Rules Committee votes not to report the school bill, eight to seven; Albert, Ribicoff and Kennedy had pressed him; the page has "July" for the bill''s arrival, not the day); [[w.graham-uncertain-triumph]], 22; [[w.sundquist-politics-and-policy]], 192; [[w.cq-weekly-report]], July 21, 1961, 1270; [[w.cq-weekly-report]], Aug. 4, 1961, 1362. [[w.cq-weekly-report]], Aug. 25, 1961, 1477. [[w.cq-weekly-report]], Sept. 15, 1961, 1581. [[w.hsca-final-report]], 30. To check: [[w.mcandrews-broken-ground]]. See [[cal.1961-02-20.school-aid]]. Names: Delaney, Smith, Colmer, H. Allen Smith.'
     src:
       c: 41dcb746
       rows:
@@ -13307,7 +13350,7 @@ entries:
         - 'w.cq-weekly-report Aug. 25, 1961, 1477: 4'
         - 'w.cq-weekly-report Sept. 15, 1961, 1581: 7'
         - 'w.hsca-final-report 30: 1'
-    tags: [name:delaney-james-j, name:smith-howard-w, name:colmer-william-m]
+    tags: [name:delaney-james-j, name:smith-howard-w, name:colmer-william-m, name:smith-h-allen]
     short: the Rules Committee's 8–7
     time_range:
       - 1961-07-18T16:00Z
@@ -13581,14 +13624,14 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 55, 265 and n.4: 3'
         - 'w.aapd-1961 no. 138, 612 n.5: 4'
         - 'w.ddf-1962 I, no. 126, 418 n.1: 3'
-        - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.18: ?'
         - 'w.ddf-1962 II, no. 4, 39 n.1: 2, 3, 4'
-        - 'w.ddf-1962 I, no. 17, 38 and n.4: ?'
         - 'w.akten-zur-auswartigen-politik no. 19, 127–28: 2, 3, 4'
         - 'w.akten-zur-auswartigen-politik no. 68, 352 n.4: 2, 3, 4'
-        - 'w.akten-zur-auswartigen-politik no. 222, 1002 n.10: ?'
         - 'w.akten-zur-auswartigen-politik no. 242, 1082 n.5: 2, 3, 4'
         - 'w.ddf-1961 I, no. 204, 510 n.1: 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.18: date'
+        - 'w.ddf-1962 I, no. 17, 38 and n.4: date'
+        - 'w.akten-zur-auswartigen-politik no. 222, 1002 n.10: date'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, a:place:bad-godesberg, a:polity:fr]
     aliases: [cal.1961.european-community]
   - id: cal.1961-07-18.europe-and-the-alliance
@@ -13694,13 +13737,13 @@ entries:
     thread: egypt
     also: [west-germany, israel]
     c: 'Stechow, on an attaché report on Egypt''s aircraft program: the West has an interest that the Soviets get no dominant position in UAR arms, but German part, official or not, in a project aimed chiefly at Israel risks angering Israel and endangering German policy in the Middle East; supplies from Messerschmitt and others can hardly be objected to while Bonn is not formally asked.{1}'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 43 n.73. [[w.aapd-1961]], no. 223, 945–47. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow. Check: the place.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 43 n.73. [[w.aapd-1961]], no. 223, 945–47. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stechow, Messerschmitt. Check: the place.'
     src:
       c: 0b6fe5b7
       rows:
         - 'w.akten-zur-auswartigen-politik no. 4, 43 n.73: 1'
         - 'w.aapd-1961 no. 223, 945–47: 1'
-    tags: [name:johann-von-stechow, a:polity:uar, a:polity:il, a:place:bonn, a:polity:ussr]
+    tags: [name:johann-von-stechow, a:polity:uar, a:polity:il, a:place:bonn, a:polity:ussr, name:willy-messerschmitt]
   - id: cal.1961-07-18.congress
     when: July 18
     date: '1961-07-18'
@@ -13714,7 +13757,9 @@ entries:
     date: '1961-07-18'
     place: washington
     thread: congress
-    c: Until the fiscal 1962 appropriations pass, federal agencies run from July 1 on the emergency law, H.J. Res. 465 (P.L. 87-65, [75 Stat. 144](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg144.pdf)), at fiscal 1961 levels.
+    c: Until the fiscal 1962 appropriations pass, federal agencies run from July 1 on the emergency law, H.J. Res. 465 (P.L. 87-65), at fiscal 1961 levels.
+    us_laws:
+      87-65: P.L. 87-65
     n: '[[w.cq-weekly-report]], July 21, 1961, 1262.'
   - id: cal.1961-07-18.vietnam
     when: July 18
@@ -14817,10 +14862,10 @@ entries:
         - 'w.preston-war-council 67: 1, 2'
         - 'via w.preston-war-council 67 n.38g: 1, 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 153: 1, 4'
-        - 'w.poole-joint-chiefs-of-staff 147: ?'
         - 'w.taubman-khrushchev 501: 7, 8, 5'
         - 'w.beschloss-crisis-years 256–58: 1, 7, 8, 5'
         - 'w.freedman-kennedys-wars 70: 7, 4'
+        - 'w.poole-joint-chiefs-of-staff 147: 1, 7'
     gloss:
       title: Commentary
       text:
@@ -14945,13 +14990,13 @@ entries:
     date: '1961-07-19'
     thread: berlin-and-vienna
     c: David Riesman and Erich Fromm, a letter to the *New York Times* on Germany, unpublished.{1} In July they press Kaysen to change the policy on Germany.{2}
-    n: '[[w.bird-color-of-truth]], 212 n.∗. Names: Kaysen. Check: the letter, unpublished; where Bird read it.'
+    n: '[[w.bird-color-of-truth]], 212 n.∗. Names: Kaysen, David Riesman. Check: the letter, unpublished; where Bird read it.'
     src:
       c: df7f06a4
       rows:
         - 'w.bird-color-of-truth 212 n.*: 1, 2'
         - 'via w.bird-color-of-truth 212 n.*a: 1'
-    tags: [name:kaysen-carl, a:polity:de]
+    tags: [name:kaysen-carl, a:polity:de, name:david-riesman]
   - id: cal.1961-07-19.cuba
     when: July 19
     date: '1961-07-19'
@@ -15674,6 +15719,9 @@ entries:
     thread: school-aid
     also: [congress]
     c: 'Bills introduced: Lankford H.R. 8240, three more years of the temporary provisions of Public Laws 815 and 874; Montoya H.R. 8245, two more years of the temporary provisions of Public Law 874, aid to schools in federally affected areas; Montoya H.R. 8246, two more years of the temporary provisions of Public Law 815, school construction in federally affected areas; Teague H.R. 8254, like H.R. 8004; Henderson H.R. 8261, like H.R. 7459.'
+    us_laws:
+      81-815: Public Laws 815
+      81-874: Public Law 874
     n: '[[w.cq-weekly-report]], July 28, 1961, 1325. CQ prints each bill''s committee beside it. A bill given as like another is identical in nature; CQ does not describe here the earlier bills numbered below this issue''s range. Names: Lankford, Montoya, Teague, Henderson.'
     tags: [name:lankford-richard-e, name:montoya-joseph-m, name:teague-charles-m, name:henderson-david-n]
   - id: cal.1961-07-19.social-security
@@ -15822,7 +15870,9 @@ entries:
     date: '1961-07-19'
     place: washington
     thread: poland
-    c: Polish Ambassador Drozniak calls on Kennedy, who alludes to whether, with the Berlin crisis, further agreements with Poland should go ahead, and asks Rusk to report on the PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) talks.
+    c: Polish Ambassador Drozniak calls on Kennedy, who alludes to whether, with the Berlin crisis, further agreements with Poland should go ahead, and asks Rusk to report on the PL 480 talks.
+    us_laws:
+      83-480: PL 480
     n: '[FRUS 1961–63, XVI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v16/d39) (Rusk''s memorandum of July 27 and n.1; the July 19 memorandum of conversation in Department of State, Central Files, 611.48/7-1961, not printed). Made public: FRUS 1961–63, XVI (1994). Names: Drozniak, Kennedy, Rusk. Check: the place.'
     tags: [name:drozniak-edward, name:kennedy-john-f, name:rusk-dean, a:place:berlin, a:polity:pl]
   - id: cal.1961-07-19.poland-2
@@ -15951,10 +16001,12 @@ entries:
     date: '1961-07-20'
     thread: defense
     also: [conservation, waters]
-    c: Civil defense moved from the Office of Civil and Defense Mobilization to the Pentagon.{1} Water pollution amendments signed, [75 Stat. 204](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg204.pdf).{2} Meader notes that the water pollution amendments let the Attorney General sue to abate pollution.{3} The water pollution act (H.R. 6441, P.L. 87-88) gives $570 million in sewage-plant construction grants through June 30, 1967, with larger annual authorizations.{4} Signing the water pollution act, Kennedy calls pollution a vital national problem that only an intensified attack by communities, States and the national government can meet, and asks governors, mayors and industrial leaders to cooperate.{5} The water pollution law also raises yearly grants to the States for running pollution control programs from $3 million to $5 million, through June 30, 1968.{6}
+    c: Civil defense moved from the Office of Civil and Defense Mobilization to the Pentagon.{1} Water pollution amendments signed.{2} Meader notes that the water pollution amendments let the Attorney General sue to abate pollution.{3} The water pollution act (H.R. 6441, P.L. 87-88) gives $570 million in sewage-plant construction grants through June 30, 1967, with larger annual authorizations.{4} Signing the water pollution act, Kennedy calls pollution a vital national problem that only an intensified attack by communities, States and the national government can meet, and asks governors, mayors and industrial leaders to cooperate.{5} The water pollution law also raises yearly grants to the States for running pollution control programs from $3 million to $5 million, through June 30, 1968.{6}
+    us_laws:
+      87-88: Water pollution amendments
     n: '[Exec. Order No. 10,952](https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and), [26 Fed. Reg. 6577](https://www.govinfo.gov/app/details/FR-1961-07-22). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 30 (the order); [[w.sorensen-kennedy]], 614 (all civil defense functions moved to Defense; the OCDM reorganized); [[w.hr-rep-88-914]], 49; [[w.cq-weekly-report]], July 21, 1961, 1258; [[w.cq-weekly-report]], July 28, 1961, 1303, 1323, 1324; [[w.cq-weekly-report]], July 28, 1961, 1323; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. Check: the FRUS Editorial Note (IX, doc. 341) dates Executive Order 10952 Aug. 9 and cites 26 Fed. Reg. 5918. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, 1609. [[w.cq-weekly-report]], Sept. 22, 1961, ii. To check: [[w.milazzo-unlikely-environmentalists]]. Names: Robert Kennedy.'
     src:
-      c: ef94763b
+      c: f31dbb92
       rows:
         - 'https://www.presidency.ucsb.edu/documents/executive-order-10952-assigning-civil-defense-responsibilities-the-secretary-defense-and: 1'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg204.pdf: 2'
@@ -16119,14 +16171,17 @@ entries:
     time: 1961-07-20T07:30Z
     place: peking
     thread: china-organization
-    c: 'The Huairen Tang 怀仁堂, the back hall, 3:30 to 10:30 p.m. Qian Ying 钱瑛 reports on the Control Commission''s meeting.{1} Peng Zhen, with Yang Shangkun, hears Qian Ying: reviews for cadres who erred in work, not for degenerates; production the center of work in the villages. Peng: the "left" and "right" labels on cadres not off production removed and no more pinned.{2} Then Li Weihan, Xu Bing and Ping Jiesan report on united front work (below).{3}'
+    c: 'The Huairen Tang 怀仁堂, the back hall, 3:30 to 10:30 p.m. Qian Ying 钱瑛 reports on the Control Commission''s meeting.{1} Peng Zhen, with Yang Shangkun, hears Qian Ying: reviews for cadres who erred in work, not for degenerates; production the center of work in the villages.{4} Peng: the "left" and "right" labels on cadres not off production removed and no more pinned.{5} Then Li Weihan, Xu Bing and Ping Jiesan report on united front work (below).{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.yang-shangkun-riji]], II, 51 (July 20, 1961); [[w.peng-zhen-nianpu-1902]], IV, 141–42 (July 20, 1961; Peng Zhen, with Yang Shangkun, hears Qian Ying on the central control work forum; Peng: reviews for cadres who erred in work, not for degenerates (the page''s note: the work conference''s summary on rectifying communes treats landlords, rich peasants, counterrevolutionaries, bad elements and degenerates as enemies); production the center of work in the villages, control work to serve it; the central commission''s cases as models, the rest for the regional bureaus and provinces; laws and rules, not too rigid for so large a country); [[w.peng-zhen-nianpu-1902]], IV, 142 (July 20, 1961, continued; Peng: a few principles rather than rigid rules; reviews to cover the last few years, some cases of 1957 and 1958 among them; the "left" and "right" labels on cadres not off production removed and no more pinned; the chief contradiction now between bourgeoisie and proletariat, without the "three antis" and the anti-rightist struggle the country would be lost; control cadres upright, clear-headed, of strong Party spirit). The words: 下午3时半到10时半 (II, 51). The united front men''s report, heard after Qian Ying''s in the same sitting (the diary, II, 51: 又), is the sitting''s part, [[cal.1961-07-20.china-united-front]]; the nianpu (IV, 141–42) prints the two hearings apart. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Qian Ying, Peng Zhen, Yang Shangkun, Li Weihan, Xu Bing, Ping Jiesan.'
     src:
       c: 349db616
       rows:
         - 'w.yang-shangkun-riji II, 51: 1, 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 142: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 141–42: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 141–42: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 142: 5, 3'
     tags: [polity:prc, vis:only:prc, name:qian-ying, name:peng-zhen, name:yang-shangkun, name:li-weihan, name:xu-bing, name:ping-jiesan]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-20.china-leadership-4
@@ -16369,7 +16424,9 @@ entries:
     thread: farm
     also: [congress, foreign-aid, trade, grains]
     part_of: cal.1961-07-20.farm
-    c: H.R. 8230 requires a 10 percent wheat cut for price supports in 1962, 50 percent payments, 60 percent for a further voluntary 30 percent; extends the 1961 emergency feed-grain program a year, adding barley, support no lower than 65 percent of parity; extends the Wool Act to 1967 and P.L. 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) to 1964, agreements to lie 15 days before the Agriculture Committees; allows foreign currencies for tourists' dollar sales; $300 million a year in donations; FHA land loans to $60,000, operating loans to $30,000, and new conservation and emergency loans. Reportedly 15–13, the committee keeps, against the Administration, a provision letting growers of 15 acres or less retire all their wheat for pay.
+    c: H.R. 8230 requires a 10 percent wheat cut for price supports in 1962, 50 percent payments, 60 percent for a further voluntary 30 percent; extends the 1961 emergency feed-grain program a year, adding barley, support no lower than 65 percent of parity; extends the Wool Act to 1967 and P.L. 480 to 1964, agreements to lie 15 days before the Agriculture Committees; allows foreign currencies for tourists' dollar sales; $300 million a year in donations; FHA land loans to $60,000, operating loans to $30,000, and new conservation and emergency loans. Reportedly 15–13, the committee keeps, against the Administration, a provision letting growers of 15 acres or less retire all their wheat for pay.
+    us_laws:
+      83-480: P.L. 480
     n: '[[w.cq-weekly-report]], July 21, 1961, 1269.'
   - id: cal.1961-07-20.europe-and-the-alliance-2
     when: July 20
@@ -16407,10 +16464,12 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: congress
-    c: 'Senate passes the fiscal 1962 legislative appropriations bill, H.R. 7208, $135,432,065, by voice and sends it to conference: $31,078,730 over the House''s, which leaves out Senate expenses; $400,000 for a Library of Congress PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) book program the House denied; no funds to run the old Senate monorail after adjournment; one staff salary a Senator may raise, to $13,537; staff need no longer travel to the home city for a Senator''s reimbursed trips; and a provision, put in by Senate Appropriations without explanation, to pay Senators'' committee travel, trips since July 12, 1960, included, nullifying a 1960 restriction. The money is for Congress, the Capitol, the Botanic Garden, the Library of Congress and the Government Printing Office, $28,421,840 of it added for the Senate''s own activities.'
+    c: 'Senate passes the fiscal 1962 legislative appropriations bill, H.R. 7208, $135,432,065, by voice and sends it to conference: $31,078,730 over the House''s, which leaves out Senate expenses; $400,000 for a Library of Congress PL 480 book program the House denied; no funds to run the old Senate monorail after adjournment; one staff salary a Senator may raise, to $13,537; staff need no longer travel to the home city for a Senator''s reimbursed trips; and a provision, put in by Senate Appropriations without explanation, to pay Senators'' committee travel, trips since July 12, 1960, included, nullifying a 1960 restriction. The money is for Congress, the Capitol, the Botanic Garden, the Library of Congress and the Government Printing Office, $28,421,840 of it added for the Senate''s own activities.'
+    us_laws:
+      83-480: PL 480
     n: '[[w.cq-weekly-report]], July 28, 1961, 1308; [[w.cq-weekly-report]], Aug. 18, 1961, 1445.'
     src:
-      c: 71666b69
+      c: a83c962a
       rows:
         - 'w.cq-weekly-report July 28, 1961, 1308: all'
         - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
@@ -16695,7 +16754,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: transportation
-    c: Kennedy signs P.L. 87-89, [75 Stat. 210](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg210.pdf) (S. 1931), amending war risk insurance under the Federal Aviation Act. Magnuson introduced it May 22; Senate Commerce reported it June 7 and the Senate passed it June 12; House Commerce reported June 22 and the House passed it July 10.
+    c: Kennedy signs P.L. 87-89 (S. 1931), amending war risk insurance under the Federal Aviation Act. Magnuson introduced it May 22; Senate Commerce reported it June 7 and the Senate passed it June 12; House Commerce reported June 22 and the House passed it July 10.
+    us_laws:
+      87-89: P.L. 87-89
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Magnuson.'
     tags: [name:kennedy-john-f, name:magnuson-warren-g]
   - id: cal.1961-07-20.conservation
@@ -16703,7 +16764,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: conservation
-    c: 'Kennedy signs P.L. 87-90, [75 Stat. 211](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg211.pdf) (S. 537), revising restrictions on surplus land conveyed for historic monuments: McClellan''s bill of Jan. 23; reported May 18, passed the Senate May 26; House committee June 20, passed July 19.'
+    c: 'Kennedy signs P.L. 87-90 (S. 537), revising restrictions on surplus land conveyed for historic monuments: McClellan''s bill of Jan. 23; reported May 18, passed the Senate May 26; House committee June 20, passed July 19.'
+    us_laws:
+      87-90: P.L. 87-90
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, McClellan.'
     tags: [name:kennedy-john-f, name:mcclellan-john-l]
   - id: cal.1961-07-20.transition-and-staff-2
@@ -16711,7 +16774,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: transition-and-staff
-    c: 'Kennedy signs P.L. 87-91, [75 Stat. 211](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg211-2.pdf) (S. 540), letting federal agencies pay in advance for required publications: McClellan''s bill of Jan. 23; reported May 18, passed the Senate May 26; passed the House July 10.'
+    c: 'Kennedy signs P.L. 87-91 (S. 540), letting federal agencies pay in advance for required publications: McClellan''s bill of Jan. 23; reported May 18, passed the Senate May 26; passed the House July 10.'
+    us_laws:
+      87-91: P.L. 87-91
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, McClellan.'
     tags: [name:kennedy-john-f, name:mcclellan-john-l]
   - id: cal.1961-07-20.foreign-aid-2
@@ -16719,10 +16784,13 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: foreign-aid
-    c: 'Kennedy signs P.L. 87-92, [75 Stat. 211](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg211-3.pdf) (S. 1720), extending to Dec. 31, 1961, his authority to grant surplus farm commodities for economic development under PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)): Humphrey''s bill of Apr. 27; reported May 26, passed the Senate June 1; reported June 26, passed the House July 10.{1} The White House announces the signing July 22.{2}'
+    c: 'Kennedy signs P.L. 87-92 (S. 1720), extending to Dec. 31, 1961, his authority to grant surplus farm commodities for economic development under PL 480: Humphrey''s bill of Apr. 27; reported May 26, passed the Senate June 1; reported June 26, passed the House July 10.{1} The White House announces the signing July 22.{2}'
+    us_laws:
+      87-92: P.L. 87-92
+      83-480: PL 480
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324; [[w.cq-weekly-report]], Aug. 11, 1961, 1413. [[w.cq-weekly-report]], Aug. 11, 1961, 1413. See [[cal.1961-07-10.foreign-aid-4]]. Names: Kennedy, Humphrey.'
     src:
-      c: f07f9b5a
+      c: 47d8c6a4
       rows:
         - 'w.cq-weekly-report July 28, 1961, 1324: 1'
         - 'w.cq-weekly-report Aug. 11, 1961, 1413: 2, date'
@@ -16732,7 +16800,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: transportation
-    c: 'Kennedy signs P.L. 87-93, [75 Stat. 212](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg212.pdf) (S. 576), amending the law on the Merchant Marine Academy: Magnuson''s bill of Jan. 23; reported Apr. 20, passed the Senate Apr. 24; reported June 15, passed the House July 10.'
+    c: 'Kennedy signs P.L. 87-93 (S. 576), amending the law on the Merchant Marine Academy: Magnuson''s bill of Jan. 23; reported Apr. 20, passed the Senate Apr. 24; reported June 15, passed the House July 10.'
+    us_laws:
+      87-93: P.L. 87-93
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Magnuson.'
     tags: [name:kennedy-john-f, name:magnuson-warren-g]
   - id: cal.1961-07-20.transition-and-staff-3
@@ -16740,7 +16810,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: transition-and-staff
-    c: 'Kennedy signs P.L. 87-94, [75 Stat. 213](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg213.pdf) (S. 796), on State agencies'' use of surplus personal property: McClellan''s bill of Feb. 6; reported May 18, passed the Senate May 26; reported June 21, passed the House July 10.'
+    c: 'Kennedy signs P.L. 87-94 (S. 796), on State agencies'' use of surplus personal property: McClellan''s bill of Feb. 6; reported May 18, passed the Senate May 26; reported June 21, passed the House July 10.'
+    us_laws:
+      87-94: P.L. 87-94
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, McClellan.'
     tags: [name:kennedy-john-f, name:mcclellan-john-l]
   - id: cal.1961-07-20.health-2
@@ -16748,7 +16820,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: health
-    c: 'Kennedy signs P.L. 87-95, [75 Stat. 214](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg214.pdf) (H.R. 3385), free entry of an electron microscope for Wadley Research Institute, Dallas: Ikard''s bill of Jan. 25; reported June 16, passed June 19; Senate Finance June 29, passed July 7.'
+    c: 'Kennedy signs P.L. 87-95 (H.R. 3385), free entry of an electron microscope for Wadley Research Institute, Dallas: Ikard''s bill of Jan. 25; reported June 16, passed June 19; Senate Finance June 29, passed July 7.'
+    us_laws:
+      87-95: P.L. 87-95
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Ikard.'
     tags: [name:kennedy-john-f, name:ikard-frank-n]
   - id: cal.1961-07-20.transportation-3
@@ -16756,7 +16830,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: transportation
-    c: 'Kennedy signs P.L. 87-96, [75 Stat. 214](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg214-2.pdf) (H.J. Res. 472), apportioning Massachusetts its interstate highway share for fiscal 1963: McCormack introduced it July 10 and the House passed it that day; the Senate passed it July 11.'
+    c: 'Kennedy signs P.L. 87-96 (H.J. Res. 472), apportioning Massachusetts its interstate highway share for fiscal 1963: McCormack introduced it July 10 and the House passed it that day; the Senate passed it July 11.'
+    us_laws:
+      87-96: P.L. 87-96
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, McCormack.'
     tags: [name:kennedy-john-f, name:mccormack-john-w, a:place:massachusetts]
   - id: cal.1961-07-20.veterans
@@ -16764,7 +16840,9 @@ entries:
     date: '1961-07-20'
     place: washington
     thread: veterans
-    c: 'Kennedy signs P.L. 87-97, [75 Stat. 215](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg215.pdf) (H.R. 866), requiring the Board of Veterans'' Appeals to give findings of fact and conclusions of law: Teague''s bill of Jan. 3; reported Feb. 21, passed Mar. 6; reported June 29, passed the Senate July 7.'
+    c: 'Kennedy signs P.L. 87-97 (H.R. 866), requiring the Board of Veterans'' Appeals to give findings of fact and conclusions of law: Teague''s bill of Jan. 3; reported Feb. 21, passed Mar. 6; reported June 29, passed the Senate July 7.'
+    us_laws:
+      87-97: P.L. 87-97
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Teague.'
     tags: [name:kennedy-john-f, name:teague-olin-e]
   - id: cal.1961-07-20.amendments
@@ -17452,10 +17530,10 @@ entries:
     src:
       c: 1f8fe170
       rows:
-        - 'w.survey-of-international-affairs 240: ?'
         - 'w.aapd-1961 no. 229, 979–80: 2'
         - 'w.aapd-1961 no. 239, 1023–24 n.3: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d79: ?'
+        - 'w.survey-of-international-affairs 240: date'
     tags: [name:rusk-dean, name:kennedy-john-f, name:finletter-thomas-k, name:kohler-foy-d, name:hillenbrand-martin-j, name:cash-frank-e-jr, name:nitze-paul, name:percival-leroy-f-jr, name:lampson-edward-t, name:grewe-wilhelm, name:lebel-claude-a, name:hood-samuel, a:place:berlin, a:place:paris]
     time_zone: America/New_York
   - id: cal.1961-07-21.africa
@@ -17813,7 +17891,9 @@ entries:
     date: '1961-07-21'
     place: washington
     thread: defense-sea
-    c: 'Kennedy signs P.L. 87-100, [75 Stat. 218](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg218-2.pdf) (H.R. 4349), putting NROTC Regular graduates on a footing with Naval Academy graduates: Rivers''s bill of Feb. 15; reported Mar. 20, passed Apr. 11; reported June 29, passed the Senate July 7.'
+    c: 'Kennedy signs P.L. 87-100 (H.R. 4349), putting NROTC Regular graduates on a footing with Naval Academy graduates: Rivers''s bill of Feb. 15; reported Mar. 20, passed Apr. 11; reported June 29, passed the Senate July 7.'
+    us_laws:
+      87-100: P.L. 87-100
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Rivers.'
     tags: [name:kennedy-john-f, name:rivers-l-mendel]
   - id: cal.1961-07-21.veterans-3
@@ -17821,7 +17901,9 @@ entries:
     date: '1961-07-21'
     place: washington
     thread: veterans
-    c: 'Kennedy signs P.L. 87-101, [75 Stat. 218](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg218-3.pdf) (H.R. 2953), making certain military service creditable for pensions: Teague''s bill of Jan. 18; reported Feb. 21, passed Mar. 6; reported June 29, passed the Senate July 7.'
+    c: 'Kennedy signs P.L. 87-101 (H.R. 2953), making certain military service creditable for pensions: Teague''s bill of Jan. 18; reported Feb. 21, passed Mar. 6; reported June 29, passed the Senate July 7.'
+    us_laws:
+      87-101: P.L. 87-101
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Teague.'
     tags: [name:kennedy-john-f, name:teague-olin-e]
   - id: cal.1961-07-21.veterans-4
@@ -17829,7 +17911,9 @@ entries:
     date: '1961-07-21'
     place: washington
     thread: veterans
-    c: 'Kennedy signs P.L. 87-102, [75 Stat. 219](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg219.pdf) (H.R. 6269), on veterans'' benefits after discharge: Teague''s bill of Apr. 12; reported May 26, passed June 19; reported June 29, passed the Senate July 7.'
+    c: 'Kennedy signs P.L. 87-102 (H.R. 6269), on veterans'' benefits after discharge: Teague''s bill of Apr. 12; reported May 26, passed June 19; reported June 29, passed the Senate July 7.'
+    us_laws:
+      87-102: P.L. 87-102
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Teague.'
     tags: [name:kennedy-john-f, name:teague-olin-e]
   - id: cal.1961-07-21.congress-3
@@ -17981,7 +18065,9 @@ entries:
     date: '1961-07-21'
     thread: medicare
     also: [social-security, welfare, states-and-cities]
-    c: 'CQ''s study of the first six months of the 1960 Kerr-Mills law (P.L. 86-778, [74 Stat. 924](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg924.pdf)), from HEW figures of July 14 and the Senate Aging Committee staff report: from October 1960 to March 1961 32 states and Puerto Rico cut their own spending on medical care for the aged by $27.7 million and 21 jurisdictions raised it $5.3 million, a net $22.4 million less, while federal matching rose $44.5 million; only 10,229 persons had Medical Assistance for the Aged for the first time, October to April. A major net effect was to shift part of some states'' burden to the federal government.'
+    c: 'CQ''s study of the first six months of the 1960 Kerr-Mills law (P.L. 86-778), from HEW figures of July 14 and the Senate Aging Committee staff report: from October 1960 to March 1961 32 states and Puerto Rico cut their own spending on medical care for the aged by $27.7 million and 21 jurisdictions raised it $5.3 million, a net $22.4 million less, while federal matching rose $44.5 million; only 10,229 persons had Medical Assistance for the Aged for the first time, October to April. A major net effect was to shift part of some states'' burden to the federal government.'
+    us_laws:
+      86-778: P.L. 86-778
     n: '[[w.cq-weekly-report]], July 21, 1961, 1275. Check: the day.'
     tags: [ok:fields-place, a:place:puerto-rico]
   - id: cal.1961-07-21.medicare-2
@@ -18413,7 +18499,9 @@ entries:
     also: [congress]
     follows:
       - cal.1961-07-21.space
-    c: Kennedy signs P.L. 87-98, [75 Stat. 216](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg216.pdf) (H.R. 6874), the fiscal 1962 NASA authorization, saying the program it supports was submitted by the Vice President as chairman of the Space Council, that it falls fittingly on the day of the flight of Grissom, with whom he spoke that morning after it, and that the nation will use space for all mankind and release results freely. Brooks's bill of May 8; reported May 12, passed May 24; reported June 27, passed the Senate amended June 28; conference report agreed by both July 20.
+    c: Kennedy signs P.L. 87-98 (H.R. 6874), the fiscal 1962 NASA authorization, saying the program it supports was submitted by the Vice President as chairman of the Space Council, that it falls fittingly on the day of the flight of Grissom, with whom he spoke that morning after it, and that the nation will use space for all mankind and release results freely. Brooks's bill of May 8; reported May 12, passed May 24; reported June 27, passed the Senate amended June 28; conference report agreed by both July 20.
+    us_laws:
+      87-98: P.L. 87-98
     n: '[[w.cq-weekly-report]], July 28, 1961, 1323, 1324. The remarks: 1323. The order: after [[cal.1961-07-21.space]], [[w.cq-weekly-report]], July 28, 1961, 1323. Names: Kennedy, Brooks, Grissom.'
     tags: [name:kennedy-john-f, name:brooks-overton, name:grissom-virgil-i, ok:fields-time]
   - id: cal.1961-07-21.veterans-2
@@ -18421,7 +18509,9 @@ entries:
     date: '1961-07-21'
     place: washington
     thread: veterans
-    c: 'Kennedy signs P.L. 87-99, [75 Stat. 218](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg218.pdf) (H.R. 7148), on carrying to burial the remains of veterans who die in VA facilities: Teague''s bill of May 17; reported May 26, passed June 19; reported June 29, passed the Senate July 7.'
+    c: 'Kennedy signs P.L. 87-99 (H.R. 7148), on carrying to burial the remains of veterans who die in VA facilities: Teague''s bill of May 17; reported May 26, passed June 19; reported June 29, passed the Senate July 7.'
+    us_laws:
+      87-99: P.L. 87-99
     n: '[[w.cq-weekly-report]], July 28, 1961, 1324. Names: Kennedy, Teague.'
     tags: [name:kennedy-john-f, name:teague-olin-e]
   - id: cal.1961-07-21.berlin-and-vienna-27
@@ -19559,9 +19649,9 @@ entries:
         - 'via w.reeves-president-kennedy 198 n.can-you-come-over-here: 3'
         - 'w.sorensen-kennedy 399–400: 2, 3'
         - 'w.fursenko-khrushchevs-cold-war 371–72: 1, 2, 3, 4'
-        - 'w.odonnell-johnny-we-hardly-knew 315–16, 343: ?'
         - 'w.odonnell-johnny-we-hardly-knew 315: 5'
         - 'w.beschloss-crisis-years 257–58: 1, 2'
+        - 'w.odonnell-johnny-we-hardly-knew 315–16, 343: 1, 5'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:dillon-c-douglas, name:murrow-edward-r, name:sorensen-theodore-c, name:heller-walter-w, name:ribicoff-abraham, name:goldberg-arthur-j, a:place:berlin, name:mills-wilbur-d, name:odonnell-kenneth-p]
     time_range:
       - 1961-07-24T13:00Z
@@ -19656,23 +19746,28 @@ entries:
     when: July 24
     date: '1961-07-24'
     thread: china-leadership
-    c: 'The Anhui party''s written report renames the policy the field management responsibility system with bonuses and stresses the collective: production guaranteed by the team, big jobs by the work group, only field management by the household, a role for the brigade.{1} Of Anhui''s teams, 66.5 percent now use the methods on their own initiative; the share is 70.8 percent by mid-August, 84.4 by mid-October, 90.1 by the end of the year.{2} The report says output is contracted to the team field by field; overproduction is shared by the ratio of big to small work (a field set at 300 jin that yields 340 gives 16 jin to the work group and 24 to the household when big work is 40 percent). It answers that this is not household contracting, polarization or privateering, and lists faults: hidden output of about 10 percent in some teams, fields drawn by lot, officials favoring themselves.{3}'
+    c: 'The Anhui party''s written report renames the policy the field management responsibility system with bonuses and stresses the collective: production guaranteed by the team, big jobs by the work group, only field management by the household, a role for the brigade.{1} Of Anhui''s teams, 66.5 percent now use the methods on their own initiative;{6} the share is 70.8 percent by mid-August, 84.4 by mid-October, 90.1 by the end of the year.{7} The report says output is contracted to the team field by field; overproduction is shared by the ratio of big to small work (a field set at 300 jin that yields 340 gives 16 jin to the work group and 24 to the household when big work is 40 percent).{4} It answers that this is not household contracting, polarization or privateering, and lists faults: hidden output of about 10 percent in some teams, fields drawn by lot, officials favoring themselves.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '2'
+      '7': '2'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 216; [[w.chen-yun-nianpu-xiuding]], III, 101 (July: the Anhui 安徽 provincial committee''s report to the Center 《关于试行田间管理责任制加奖励办法的报告》, stressing that the contract system is neither household contracting nor going it alone); [[w.nongye-jitihua-zhongyao-wenjian]], 503–14 (the report, dated July 24, 1961, to the Center, Mao and the East China Bureau: the method, and the 66.5 percent of teams at 503; the later shares are not in it); [[w.nongye-jitihua-zhongyao-wenjian]], 503–6, 509, 513; [[w.lin-yunhui-wutuobang-yundong]], 705–06, 706 n.121. Made public: [[w.renqiong-fendou-buxide-jianqiang-zhanshi]], 35 (1988; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33c, the note that closes the sentence on the report of July 24 and its figures). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 503–4 (1981; the report, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.34). To check: [[w.kunchi-60-niandai-zeng-xisheng]], 59–60 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1080 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33b); [[w.renqiong-fendou-buxide-jianqiang-zhanshi]], 35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33c); [[w.jin-1949-1989-niande-zhongguo]], 485 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33e); [[w.ren-gongheguo-zhongda-shijian-jishi]], 70–72 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 216 n.33f). Check: if Song, Chen and Ye''s page does not give the report, the next is [[w.jin-1949-1989-niande-zhongguo]], 485 (1989); failing the works of n.33, abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 216 (1997), and in China, [[w.chen-yun-nianpu-xiuding]], III, 101 (2015; copyright page seen: no 内部 mark).'
     src:
       c: 7e9050be
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 216: 1, 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33a: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33b: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33c: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33d: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33e: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33f: 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 216: 1, 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33a: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33b: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33c: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33d: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33e: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.33f: 6, 7'
         - 'via w.macfarquhar-origins-of-the-cultural III, 216 n.34: 1'
-        - 'w.chen-yun-nianpu-xiuding III, 101: ?'
-        - 'w.nongye-jitihua-zhongyao-wenjian 503–14: ?'
-        - 'w.nongye-jitihua-zhongyao-wenjian 503–6, 509, 513: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 705–06, 706 n.121: 1, 2, 3'
+        - 'w.nongye-jitihua-zhongyao-wenjian 503–6, 509, 513: 4, 5'
+        - 'w.lin-yunhui-wutuobang-yundong 705–06, 706 n.121: 1, 6, 7, 4, 5'
+        - 'w.chen-yun-nianpu-xiuding III, 101: 1, 5'
+        - 'w.nongye-jitihua-zhongyao-wenjian 503–14: 1, 6'
     tags: [polity:prc, vis:only:prc, a:place:anhui]
   - id: cal.1961-07-24.china-leadership-2
     when: July 24
@@ -20034,7 +20129,7 @@ entries:
     also: [conservative-movement]
     c: 'About 120 conservative Democrats of Littlefield, Texas, announce they are turning Republican; their chairman R. W. Manley: Goldwater''s and Tower''s philosophy has "wide support," and the Democratic party is against everything they stand for.'
     n: '[[w.cq-weekly-report]], July 28, 1961, 1318. Names: Manley, Goldwater, Tower.'
-    tags: [name:r-w-manley, name:goldwater-barry-m, name:tower-john-g, a:place:texas]
+    tags: [name:r-w-manley, name:goldwater-barry-m, name:tower-john-g, a:place:littlefield-tx]
   - id: cal.1961-07-24.foreign-aid
     when: July 24
     date: '1961-07-24'
@@ -20683,7 +20778,6 @@ entries:
         - 'w.sorensen-kennedy 614: 4'
         - 'w.poole-joint-chiefs-of-staff 66: 1'
         - 'w.reeves-president-kennedy 199: 1'
-        - 'w.poole-joint-chiefs-of-staff 147: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d103: 10, 11'
         - 'w.akten-zur-auswartigen-politik no. 146, 692 n.6: ?'
         - 'w.aapd-1961 no. 239, 1024 n.4: 1, 2, 3, 4, 5, 6'
@@ -20698,6 +20792,7 @@ entries:
         - 'w.zubok-failed-empire 140: 2'
         - 'w.freedman-kennedys-wars 71: 10'
         - 'w.freedman-kennedys-wars 93: 1'
+        - 'w.poole-joint-chiefs-of-staff 147: 1'
     gloss:
       title: Commentary
       text:
@@ -20782,8 +20877,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 425: 1, 2'
         - 'w.yang-shangkun-riji II, 53: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1653–54: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 143: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 143: 1, 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1653–54: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1961-07-25.china-leadership-2
     when: July 25
@@ -21223,7 +21318,9 @@ entries:
     place: washington
     thread: economy
     also: [congress, transportation]
-    c: 'Congress clears H.R. 7577, $641,135,800 for the Executive Office, Commerce and related agencies in fiscal 1962, $25,142,200 under the request: the Senate drops its amendment on slack-season cruise ships and accepts the conference report by voice. The Bureau of Public Roads may draw $2,990,600,000 from the Highway Trust Fund. The limit of $345,000 on salaries at the Council of Economic Advisers stays, though a new law (P.L. 87-49, [75 Stat. 93](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg93.pdf)) had removed it. The conference gives the Coast and Geodetic Survey $14,185,000 for an oceanographic vessel and a survey ship, $35 million to build at the National Bureau of Standards and $5,250,000 for Weather Bureau projects.'
+    c: 'Congress clears H.R. 7577, $641,135,800 for the Executive Office, Commerce and related agencies in fiscal 1962, $25,142,200 under the request: the Senate drops its amendment on slack-season cruise ships and accepts the conference report by voice. The Bureau of Public Roads may draw $2,990,600,000 from the Highway Trust Fund. The limit of $345,000 on salaries at the Council of Economic Advisers stays, though a new law (P.L. 87-49) had removed it. The conference gives the Coast and Geodetic Survey $14,185,000 for an oceanographic vessel and a survey ship, $35 million to build at the National Bureau of Standards and $5,250,000 for Weather Bureau projects.'
+    us_laws:
+      87-49: P.L. 87-49
     n: '[[w.cq-weekly-report]], July 28, 1961, 1310.'
     gloss:
       title: The record
@@ -21492,7 +21589,9 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: Kennedy signs Public Law 87-103, [75 Stat. 219](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg219-2.pdf) (H.R. 4324), uniform re-enlistment bonuses.
+    c: Kennedy signs Public Law 87-103 (H.R. 4324), uniform re-enlistment bonuses.
+    us_laws:
+      87-103: Public Law 87-103
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-25.defense-3
@@ -21545,7 +21644,9 @@ entries:
     place: washington
     thread: farm
     also: [congress, grains]
-    c: Kennedy signs Public Law 87-104, [75 Stat. 220](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg220.pdf) (S.J. Res. 116), more time for the wheat quota referendum.
+    c: Kennedy signs Public Law 87-104 (S.J. Res. 116), more time for the wheat quota referendum.
+    us_laws:
+      87-104: Public Law 87-104
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-25.foreign-aid-2
@@ -22142,12 +22243,12 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 377: 1'
         - 'via w.fursenko-khrushchevs-cold-war 377 n.50: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 154: 1, 3'
-        - 'w.survey-of-international-affairs 241–42: ?'
         - 'w.akten-zur-auswartigen-politik no. 3, 16 n.3: 1, 8, 9, 3, 4, 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d44: 6'
         - 'w.taubman-khrushchev 501–02: 1, 8, 9, 3, 7'
         - 'w.beschloss-crisis-years 262–63: 1, 8, 9, 3, 4, 7'
         - 'w.freedman-kennedys-wars 73: 8'
+        - 'w.survey-of-international-affairs 241–42: 1'
     tags: [name:mccloy-john-j, name:khrushchev-nikita-s, name:kennedy-john-f, a:place:black-sea]
   - id: cal.1961-07-26.berlin-and-vienna-23
     when: July 26–27
@@ -22243,8 +22344,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 107 n.92: 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 107 n.93: 4'
         - 'w.yang-shangkun-riji II, 53: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1654: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 145: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 145: 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1654: 2'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1961-07-26.china-leadership-3
@@ -22677,13 +22778,13 @@ entries:
     thread: egypt
     also: [west-germany, spain]
     c: Messerschmitt applies for production and export licenses for parts for three test models of the HA 300 developed in Spain by Hispano Aviación, noting that Hispano has a license agreement with the UAR to build the plane.{1}
-    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 43 n.70. [[w.aapd-1961]], no. 223, 947 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 4, 43 n.70. [[w.aapd-1961]], no. 223, 947 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Messerschmitt.'
     src:
       c: a38691c9
       rows:
         - 'w.akten-zur-auswartigen-politik no. 4, 43 n.70: 1'
         - 'w.aapd-1961 no. 223, 947 n.5: 1'
-    tags: [a:polity:es, a:polity:uar]
+    tags: [a:polity:es, a:polity:uar, name:willy-messerschmitt]
   - id: cal.1961-07-26.vietnam
     when: July 26
     date: '1961-07-26'
@@ -22854,7 +22955,9 @@ entries:
     thread: farm
     also: [congress]
     part_of: cal.1961-07-26.farm
-    c: Also on July 26 the Senate adopts McCarthy's making hatching eggs eligible for marketing orders, Mundt's amendment on PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) dollar payments, Church's exempting honey and Yarborough's exempting lambs from marketing orders, and rejects Kuchel's standards for imported dates.
+    c: Also on July 26 the Senate adopts McCarthy's making hatching eggs eligible for marketing orders, Mundt's amendment on PL 480 dollar payments, Church's exempting honey and Yarborough's exempting lambs from marketing orders, and rejects Kuchel's standards for imported dates.
+    us_laws:
+      83-480: PL 480
     n: '[[w.cq-weekly-report]], July 28, 1961, 1308. Names: McCarthy, Mundt, Church, Yarborough, Kuchel.'
     tags: [name:mccarthy-eugene-j, name:mundt-karl-e, name:church-frank, name:yarborough-ralph, name:kuchel-thomas-h]
   - id: cal.1961-07-26.farm-4
@@ -22873,7 +22976,9 @@ entries:
     thread: farm
     also: [congress]
     part_of: cal.1961-07-26.farm
-    c: 'As passed, S. 1643 opens marketing orders to cherries and cranberries for canning and freezing, turkeys, hatching eggs, New York, New England and Michigan apples and other uncovered commodities, with listed exceptions; drops them for tobacco and soybeans; allows research under milk orders and advertising for all; extends the Wool Act from Mar. 31, 1962, to Mar. 31, 1965; and extends PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) to Dec. 31, 1964: $4.5 billion more than the $11.25 billion for foreign-currency sales, $2.5 billion a year at most, at exchange rates as good as U.S. agencies get; up to $900 million in donations for disaster relief and development; long-term dollar sales no longer confined to development or consumption goods, usual U.S. sales and world prices safeguarded, the President to negotiate; foreign currencies for science, education and audio-visual materials without appropriation.'
+    c: 'As passed, S. 1643 opens marketing orders to cherries and cranberries for canning and freezing, turkeys, hatching eggs, New York, New England and Michigan apples and other uncovered commodities, with listed exceptions; drops them for tobacco and soybeans; allows research under milk orders and advertising for all; extends the Wool Act from Mar. 31, 1962, to Mar. 31, 1965; and extends PL 480 to Dec. 31, 1964: $4.5 billion more than the $11.25 billion for foreign-currency sales, $2.5 billion a year at most, at exchange rates as good as U.S. agencies get; up to $900 million in donations for disaster relief and development; long-term dollar sales no longer confined to development or consumption goods, usual U.S. sales and world prices safeguarded, the President to negotiate; foreign currencies for science, education and audio-visual materials without appropriation.'
+    us_laws:
+      83-480: PL 480
     n: '[[w.cq-weekly-report]], July 28, 1961, 1306–08.'
     tags: [a:place:new-york-city, a:place:michigan]
   - id: cal.1961-07-26.farm-6
@@ -22900,7 +23005,9 @@ entries:
     place: washington
     thread: congress
     also: [congress]
-    c: Kennedy signs Public Law 87-107, [75 Stat. 221](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg221.pdf) (H.J. Res. 392), members' equipment allotment.
+    c: Kennedy signs Public Law 87-107 (H.J. Res. 392), members' equipment allotment.
+    us_laws:
+      87-107: Public Law 87-107
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.congress-2
@@ -22934,7 +23041,9 @@ entries:
     place: washington
     thread: conservation
     also: [congress]
-    c: Kennedy signs Public Law 87-111, [75 Stat. 224](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg224-2.pdf) (H.R. 5548), land added to Cumberland Gap National Historical Park.
+    c: Kennedy signs Public Law 87-111 (H.R. 5548), land added to Cumberland Gap National Historical Park.
+    us_laws:
+      87-111: Public Law 87-111
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.conservation-4
@@ -22979,7 +23088,11 @@ entries:
     place: washington
     thread: farm
     also: [congress]
-    c: Kennedy signs Public Laws 87–105, [75 Stat. 220](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg220-2.pdf) (grape and plum standards), 87–106 (emergency livestock loans) and 87–112 (H.R. 7444, [75 Stat. 225](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg225.pdf), the Agriculture appropriation).
+    c: Kennedy signs Public Laws 87–105 (grape and plum standards), 87–106 (emergency livestock loans) and 87–112 (H.R. 7444, the Agriculture appropriation).
+    us_laws:
+      87-105: Public Laws 87–105
+      87-106: 87–106
+      87-112: H.R. 7444
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.foreign-aid
@@ -23014,7 +23127,9 @@ entries:
     place: washington
     thread: labor
     also: [congress, federal-taxes]
-    c: Kennedy signs Public Law 87-109, [75 Stat. 222](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg222.pdf) (H.R. 929), union dues and income taxes.
+    c: Kennedy signs Public Law 87-109 (H.R. 929), union dues and income taxes.
+    us_laws:
+      87-109: Public Law 87-109
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.labor-2
@@ -23145,7 +23260,9 @@ entries:
     place: washington
     thread: trade
     also: [congress]
-    c: Kennedy signs Public Law 87-110, [75 Stat. 224](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg224.pdf) (H.R. 4591), metal scrap duties suspended to June 30, 1962.
+    c: Kennedy signs Public Law 87-110 (H.R. 4591), metal scrap duties suspended to June 30, 1962.
+    us_laws:
+      87-110: Public Law 87-110
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.transition-and-staff
@@ -23177,7 +23294,9 @@ entries:
     place: washington
     thread: transportation
     also: [congress]
-    c: Kennedy signs Public Law 87-108, [75 Stat. 221](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg221-2.pdf) (H.R. 1986), rail revenue data.
+    c: Kennedy signs Public Law 87-108 (H.R. 1986), rail revenue data.
+    us_laws:
+      87-108: Public Law 87-108
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: John Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1961-07-26.transportation-2
@@ -24097,7 +24216,7 @@ entries:
     also: [defense]
     c: 'Taylor to Kennedy and McNamara, "Considerations of the Desirability of New Berlin Airlift": weighing civilian and military airlifts, a military one could not be mounted fast enough to add to the garrison''s support and can be dropped; a civilian one only "with the utmost reluctance" and for compelling reasons at the time: "An airlift is something like artificial respiration for West Berlin," not for a patient unless in extremis and with no better treatment.'
     n: '[FRUS 1961–63, XIV, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v14/d83) (editorial note; the text in *Declassified Documents*, 1978, 68A). Made public: *Declassified Documents*, 1978, 68A (FRUS''s note); FRUS 1961–63, XIV (1993). Names: Taylor, Kennedy, McNamara. Check: the place.'
-    tags: [name:taylor-maxwell, name:kennedy-john-f, name:mcnamara-robert-s, a:place:berlin, a:place:west-berlin]
+    tags: [name:taylor-maxwell, name:kennedy-john-f, name:mcnamara-robert-s, a:place:west-berlin]
   - id: cal.1961-07-27.berlin-and-vienna-13
     when: July 27
     date: '1961-07-27'
@@ -24205,7 +24324,9 @@ entries:
     place: washington
     thread: poland
     also: [trade, berlin-and-vienna, foreign-aid]
-    c: 'Rusk to Kennedy: since June the talks have been mostly on a one-year PL 480 ([68 Stat. 454](https://www.govinfo.gov/content/pkg/STATUTE-68/pdf/STATUTE-68-Pg454-2.pdf)) agreement; Poland asks $190–200 million; third countries are being consulted on $91–125 million, the offer to be held close to $100 million. With Berlin tensions, to refuse now would have serious consequences, perhaps ending the special relationship under Gomulka; Poland would seek grain from the USSR and others and squeeze consumers and peasants; keep its dependence, which may get Gomulka to restrain Khrushchev somewhat, though that should not be relied on. Explaining $100 million while meeting the Berlin threat is the main problem, but possible; Kennedy''s July 25 speech should say it is undesirable to change policies toward Eastern Europe precipitately. If agreed, the first proposal goes to the Poles early in the week of July 24.'
+    c: 'Rusk to Kennedy: since June the talks have been mostly on a one-year PL 480 agreement; Poland asks $190–200 million; third countries are being consulted on $91–125 million, the offer to be held close to $100 million. With Berlin tensions, to refuse now would have serious consequences, perhaps ending the special relationship under Gomulka; Poland would seek grain from the USSR and others and squeeze consumers and peasants; keep its dependence, which may get Gomulka to restrain Khrushchev somewhat, though that should not be relied on. Explaining $100 million while meeting the Berlin threat is the main problem, but possible; Kennedy''s July 25 speech should say it is undesirable to change policies toward Eastern Europe precipitately. If agreed, the first proposal goes to the Poles early in the week of July 24.'
+    us_laws:
+      83-480: PL 480
     n: '[FRUS 1961–63, XVI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v16/d39) (memorandum; Confidential; Kennedy Library, National Security Files). Made public: FRUS 1961–63, XVI (1994). Names: Rusk, Kennedy, Gomulka, Khrushchev. Check: the place.'
     tags: [name:rusk-dean, name:kennedy-john-f, name:gomulka-wladyslaw, name:khrushchev-nikita-s, a:polity:pl, a:place:berlin]
   - id: cal.1961-07-27.transition-and-staff
@@ -24659,7 +24780,7 @@ entries:
     thread: farm
     also: [congress]
     c: House passes the omnibus farm bill, H.R. 8230.{1} It passes S. 1643 by voice with its own text, after two days of debate, nearly as reported. The House rejects McIntire's motion to drop the feed grains extension and adopts and rejects other amendments.{2}
-    n: '[[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, 1339–40. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, ii. [[w.cq-weekly-report]], Sept. 29, 1961, ii.'
+    n: '[[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, 1339–40. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii. [[w.cq-weekly-report]], Aug. 25, 1961, ii. [[w.cq-weekly-report]], Sept. 1, 1961, ii. [[w.cq-weekly-report]], Sept. 8, 1961, ii. [[w.cq-weekly-report]], Sept. 15, 1961, ii. [[w.cq-weekly-report]], Sept. 22, 1961, ii. [[w.cq-weekly-report]], Sept. 29, 1961, ii. Names: McIntire.'
     src:
       c: 5ef2657a
       rows:
@@ -24673,6 +24794,7 @@ entries:
         - 'w.cq-weekly-report Sept. 15, 1961, ii: date'
         - 'w.cq-weekly-report Sept. 22, 1961, ii: date'
         - 'w.cq-weekly-report Sept. 29, 1961, ii: date'
+    tags: [name:mcintire-clifford-g]
   - id: cal.1961-07-27.american-indians
     when: July 27
     date: '1961-07-27'
@@ -24837,7 +24959,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: '[FRUS 1961–63, VII, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v07/d49) (Brown recalls McNamara''s letter). [FRUS 1961–63, V, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v05/d109) (editorial note). Letter from Secretary of Defense McNamara to the President''s Adviser on Disarmament (McCloy), [FRUS 1961–63, VII: Arms Control and Disarmament, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v07/d47). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 329–30; [[w.freedman-kennedys-wars]], 80. Names: McNamara, McCloy.'
+    n: '[FRUS 1961–63, VII, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v07/d49) (Brown recalls McNamara''s letter). [FRUS 1961–63, V, doc. 109](https://history.state.gov/historicaldocuments/frus1961-63v05/d109) (editorial note). [FRUS 1961–63, VII: Arms Control and Disarmament, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v07/d47). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 329–30; [[w.freedman-kennedys-wars]], 80. Names: McNamara, McCloy.'
     src:
       c: c7f9e1e9
       rows:
@@ -24964,7 +25086,7 @@ entries:
       - cal.1961-07-08.thailand
     c: Young gives Prime Minister Sarit a memorandum proposing a "New Program", which by Young's later account aims to beat the Communists in the countryside.
     n: '[FRUS 1961–63, XXIII, doc. 414](https://history.state.gov/historicaldocuments/frus1961-63v23/d414) (n.1: the memorandum is based on the July 8 telegram). [FRUS 1961–63, XXIII, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v23/d13) (point 5 and n.2). Made public: FRUS 1961–63, XXIII (1994). The order: after [[cal.1961-07-08.thailand]], [FRUS 1961–63, XXIII, doc. 414](https://history.state.gov/historicaldocuments/frus1961-63v23/d414) (n.1). To check: Young to Sarit, July 28, 1961 (FRUS 1961–63, XXIII, doc. 414). Names: Sarit, Young. Check: the place.'
-    tags: [name:sarit-thanarat, name:young-kenneth-t-jr]
+    tags: [name:sarit-thanarat, name:young-kenneth-t-jr, x:via:x.1961-07-28.young-to-sarit]
   - id: cal.1961-07-28.africa-algeria-morocco
     when: July 28
     date: '1961-07-28'
@@ -25308,7 +25430,9 @@ entries:
     place: washington
     thread: economy
     also: [congress]
-    c: 'Bills introduced (as CQ lists them): S. 2332 (Anderson), treating husband and wife as one shareholder under Public Law 86-376, [73 Stat. 699](https://www.govinfo.gov/content/pkg/STATUTE-73/pdf/STATUTE-73-Pg699.pdf).'
+    c: 'Bills introduced (as CQ lists them): S. 2332 (Anderson), treating husband and wife as one shareholder under Public Law 86-376.'
+    us_laws:
+      86-376: Public Law 86-376
     n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1371. Names: Anderson.'
     tags: [name:anderson-clinton-p]
   - id: cal.1961-07-28.foreign-aid-2
@@ -25798,13 +25922,13 @@ entries:
     place: lagos
     thread: transition-and-staff
     c: 'Bowles to Kennedy, as promised: the Department has able officers (Woodward, Thompson, Yost, Reinhardt, Briggs, Tyler Thompson, Martin), but many able careerists who reached senior rank in ten years ill understand Kennedy''s approach; the key is bureau heads and deputies who believe in his aims. Performance in six months uneven, some bureaus fresh, others clinging to "sterile assumptions and negative policies", for differences in leadership and in the making of policy.{1} By Schlesinger''s account of it, New Frontiersmen have done far more than the professionals to revive foreign policy, and able Kennedy-minded men belong in middle-level jobs.{2}'
-    n: '[FRUS 1961–63, XXV, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v25/d35) (datelined Washington; Bowles is at the meeting in Lagos as he writes). [FRUS 1961–63, XXV, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v25/d37) (Schlesinger to Bundy, Aug. 11, and n.2). Made public: FRUS 1961–63, XXV (2001). Names: Bowles, Kennedy, Woodward, Thompson, Yost, Reinhardt, Briggs, Tyler Thompson, Edwin Martin. Check: the place.'
+    n: '[FRUS 1961–63, XXV, doc. 35](https://history.state.gov/historicaldocuments/frus1961-63v25/d35) (datelined Washington; Bowles is at the meeting in Lagos as he writes). [FRUS 1961–63, XXV, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v25/d37) (Schlesinger to Bundy, Aug. 11, and n.2). Made public: FRUS 1961–63, XXV (2001). Names: Bowles, Kennedy, Woodward, Thompson, Yost, Reinhardt, Briggs, Tyler Thompson, Edwin Martin, Schlesinger. Check: the place.'
     src:
       c: 0e1f3c19
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d35: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d37: 2'
-    tags: [name:bowles-chester, name:kennedy-john-f, name:woodward-robert-f, name:thompson-llewellyn-e, name:yost-charles-w, name:reinhardt-g-frederick, name:briggs-ellis-o, name:thompson-tyler, name:martin-edwin-m]
+    tags: [name:bowles-chester, name:kennedy-john-f, name:woodward-robert-f, name:thompson-llewellyn-e, name:yost-charles-w, name:reinhardt-g-frederick, name:briggs-ellis-o, name:thompson-tyler, name:martin-edwin-m, name:schlesinger-arthur-m-jr]
     aliases: [cal.1961-07-28.transition-and-staff-7]
   - id: cal.1961-07-28.transition-and-staff-8
     when: July 28
@@ -26506,7 +26630,7 @@ entries:
     thread: berlin-and-vienna
     also: [east-germany]
     c: 'Fulbright on television: the East Germans have the right to close their border, and he does not know why they have not.{1} Fulbright calls Khrushchev''s free-city proposal for West Berlin "a reasonable one".{2} Asked whether closing West Berlin as an escape hatch might be offered, he says it could be negotiable, there being no treaty right to it.{3} West Berlin papers attack him, and *Neues Deutschland* praises his "realistic understanding".{4} Also, on ABC: the United States has been remiss in not making proposals; disengagement, and Brandt''s suggestion of a peace conference of all 50 or 52 countries on the war settlement, are worth discussing; on Cuba, not to "knock off this fellow" but to concentrate on the rest of Latin America; on China the President has no freedom of action, "Mr. Chiang Kai-shek is involved in this and we more or less take our orders from him."{5}'
-    n: '[107 Cong. Rec. 14,222–14225](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-2-1.pdf#page=28) (1961) (the program''s transcript). [[w.reeves-president-kennedy]], 204; [[w.woods-fulbright]], 315 (the refugees: why the East Germans had not stopped them); [[w.aapd-1961]], no. 261, 1113 n.14. [[w.akten-zur-auswartigen-politik]], no. 212, 959 n.5. [[w.akten-zur-auswartigen-politik]], no. 206, 928 n.19. [[w.cq-weekly-report]], Aug. 4, 1961, 1333. [[w.cq-weekly-report]], Aug. 18, 1961, 1438–39. [[w.taubman-khrushchev]], 505; [[w.beschloss-crisis-years]], 264; [[w.freedman-kennedys-wars]], 75. Check: Woods (315) has the remark at the close of a news conference with reporters, citing the *Arkansas Gazette* of July 30, after Fulbright''s call for talks at the ministerial level. To check: [[w.kempe-berlin-1961]]; [*New York Times*, Aug. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/03/issue.html) (cited by [[w.reeves-president-kennedy]], 204). Names: Fulbright.'
+    n: '[107 Cong. Rec. 14,222–14225](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-2-1.pdf#page=28) (1961) (the program''s transcript). [[w.reeves-president-kennedy]], 204; [[w.woods-fulbright]], 315 (the refugees: why the East Germans had not stopped them); [[w.aapd-1961]], no. 261, 1113 n.14. [[w.akten-zur-auswartigen-politik]], no. 212, 959 n.5. [[w.akten-zur-auswartigen-politik]], no. 206, 928 n.19. [[w.cq-weekly-report]], Aug. 4, 1961, 1333. [[w.cq-weekly-report]], Aug. 18, 1961, 1438–39. [[w.taubman-khrushchev]], 505; [[w.beschloss-crisis-years]], 264; [[w.freedman-kennedys-wars]], 75. Check: Woods (315) has the remark at the close of a news conference with reporters, citing the *Arkansas Gazette* of July 30, after Fulbright''s call for talks at the ministerial level. To check: [[w.kempe-berlin-1961]]; [*New York Times*, Aug. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/03/issue.html) (cited by [[w.reeves-president-kennedy]], 204). Names: Fulbright, Chiang Kai-shek.'
     src:
       c: e066722a
       rows:
@@ -26527,7 +26651,7 @@ entries:
       title: Commentary
       text:
         - 'Beschloss (1991): many wondered whether the President had inspired Fulbright''s suggestion, and Mansfield''s of a free city in June, to signal to Khrushchev a possible compromise that he dared not mention in public ([[w.beschloss-crisis-years]], 264).'
-    tags: [name:fulbright-j-william, a:place:west-berlin, a:polity:us, a:polity:cu, a:polity:prc, ok:fields-place]
+    tags: [name:fulbright-j-william, a:place:west-berlin, a:polity:us, a:polity:cu, a:polity:prc, ok:fields-place, name:chiang-kai-shek]
   - id: cal.1961-07-30.berlin-and-vienna-7
     when: July 30
     date: '1961-07-30'
@@ -26916,20 +27040,20 @@ entries:
     thread: medicare
     also: [democratic-party]
     c: 'The National Council of Senior Citizens formed, for Medicare, from the ad hoc committee of delegates to the White House Conference on Aging: Forand chairman, Blue Carstenson executive director. By the year''s end, by Forand''s count, 525,000 members. The AFL-CIO and the Democratic National Committee each cover about half its deficit.'
-    n: '[[w.sundquist-politics-and-policy]], 308–09; [[w.zelizer-fierce-urgency-of-now]], 188 (the Council founded with the DNC, the AFL-CIO and the UAW; Forand its president). To check: Gary L. Filerman, "The Legislative Campaign for the Passage of a Medical Care for the Aged Bill" (Master''s thesis, University of Minnesota, 1962) (cited by [[w.sundquist-politics-and-policy]], 309 n.63). See [[cal.1961-04-21.cuba]]. Names: Forand.'
+    n: '[[w.sundquist-politics-and-policy]], 308–09; [[w.zelizer-fierce-urgency-of-now]], 188 (the Council founded with the DNC, the AFL-CIO and the UAW; Forand its president). To check: Gary L. Filerman, "The Legislative Campaign for the Passage of a Medical Care for the Aged Bill" (Master''s thesis, University of Minnesota, 1962) (cited by [[w.sundquist-politics-and-policy]], 309 n.63). See [[cal.1961-04-21.cuba]]. Names: Forand, Blue Carstenson.'
     src:
       c: 72cbeede
       rows:
         - 'w.sundquist-politics-and-policy 308–09: all'
         - 'via w.sundquist-politics-and-policy 309 n.63: all'
         - 'w.zelizer-fierce-urgency-of-now 188: ?'
-    tags: [name:forand-aime-j]
+    tags: [name:forand-aime-j, name:blue-carstenson]
   - id: cal.1961-07.cuba-2
     when: July, summer
     date: 1961-07
     thread: cuba
     c: 'The Intelligence Board''s ad hoc committee, "The Military Build-up in Cuba": the Cuban army and militia gaining in combat effectiveness, to be defeated only by a "modern substantial combined arms force"; no hope of deposing Castro by exile landings or guerrillas. By Bissell''s account.{1} The Board approves the report July 11: the Soviet bloc gives considerable aid in equipment, training, technicians and advisers, which with Western purchases has built up Castro''s dictatorship and ground forces probably better equipped than any in Latin America, a better base for subversion and propaganda than the Soviets have had.{2} It finds no evidence of nuclear weapons or guided missiles, of a Bloc "volunteer" force or of Chinese military personnel; the Soviets supply all Cuba''s petroleum, its economy depends on Bloc aid, and the government is in most practical respects Communist. Bloc support serves its effort to isolate and weaken the United States, with Cuba a base for its aims in Latin America.{3}'
-    n: '[FRUS 1961–63, X, doc. 245](https://history.state.gov/historicaldocuments/frus1961-63v10/d245) (conclusions 1–4; MIG-type jets, helicopters, tanks and arms; perhaps jet light bombers). [FRUS 1961–63, V, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v05/d104) (editorial note). [[w.bissell-reflections-of-a-cold]], 199–200 n.53. Check: the month: Bissell gives "the summer of 1961." To check: "The Military Build-up in Cuba: A Report Prepared by an Ad Hoc Committee of the United States Intelligence Board," National Security Archive, *Cuban Missile Crisis, 1962* (microfiche) (cited by [[w.bissell-reflections-of-a-cold]], 200 n.53). To check: the report, FRUS 1961–63, X, 621–24 (cited by FRUS V, doc. 104). Names: Castro.'
+    n: '[FRUS 1961–63, X, doc. 245](https://history.state.gov/historicaldocuments/frus1961-63v10/d245) (conclusions 1–4; MIG-type jets, helicopters, tanks and arms; perhaps jet light bombers). [FRUS 1961–63, V, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v05/d104) (editorial note). [[w.bissell-reflections-of-a-cold]], 199–200 n.53. Check: the month: Bissell gives "the summer of 1961." To check: "The Military Build-up in Cuba: A Report Prepared by an Ad Hoc Committee of the United States Intelligence Board," National Security Archive, *Cuban Missile Crisis, 1962* (microfiche) (cited by [[w.bissell-reflections-of-a-cold]], 200 n.53). To check: the report, FRUS 1961–63, X, 621–24 (cited by FRUS V, doc. 104). Names: Castro, Bissell.'
     src:
       c: 0e6b49f2
       rows:
@@ -26937,7 +27061,7 @@ entries:
         - 'via x.undated.the-military-build-up-in-cuba: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d104: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d245: 3'
-    tags: [name:castro-fidel, a:polity:cu, a:polity:us, a:polity:ussr, a:polity:prc]
+    tags: [name:castro-fidel, a:polity:cu, a:polity:us, a:polity:ussr, a:polity:prc, name:bissell-richard-m-jr]
   - id: cal.1961-07-31.crime-and-hijacking
     when: July 31
     date: '1961-07-31'
@@ -28817,7 +28941,9 @@ entries:
     date: '1961-07-31'
     place: washington
     thread: congress
-    c: 'Kennedy signs S. 1644 (Pub. L. 87-113, [75 Stat. 241](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg241.pdf)), to index and microfilm records of the Russian Orthodox Greek Catholic Church in Alaska: Bartlett (D, Alaska) introduced it Apr. 18; the Senate passed it June 16, the House July 17.'
+    c: 'Kennedy signs S. 1644 (Pub. L. 87-113), to index and microfilm records of the Russian Orthodox Greek Catholic Church in Alaska: Bartlett (D, Alaska) introduced it Apr. 18; the Senate passed it June 16, the House July 17.'
+    us_laws:
+      87-113: Pub. L. 87-113
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1414. Names: Kennedy, Bartlett.'
     tags: [name:kennedy-john-f, name:bartlett-edward-l, a:place:alaska]
   - id: cal.1961-07-31.program
@@ -28826,7 +28952,9 @@ entries:
     place: washington
     thread: program
     also: [congress]
-    c: 'Kennedy signs H.R. 5432 (Pub. L. 87-114, [75 Stat. 241](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg241-2.pdf)), making permanent certain civil service retirement annuity increases: Murray (D, Tenn.) introduced it Mar. 9; the House passed it May 15, the Senate July 17.'
+    c: 'Kennedy signs H.R. 5432 (Pub. L. 87-114), making permanent certain civil service retirement annuity increases: Murray (D, Tenn.) introduced it Mar. 9; the House passed it May 15, the Senate July 17.'
+    us_laws:
+      87-114: Pub. L. 87-114
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1414. Names: Kennedy, Murray.'
     tags: [name:kennedy-john-f, name:murray-thomas-j]
   - id: cal.1961-07-31.states-and-cities
@@ -28835,7 +28963,9 @@ entries:
     place: washington
     thread: states-and-cities
     also: [congress]
-    c: 'Kennedy signs H.R. 7454 (Pub. L. 87-115, [75 Stat. 242](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg242.pdf)), consenting to an amendment of the Pennsylvania-Ohio Pymatuning Lake compact: Cook (D, Ohio) introduced it June 5; the House passed it July 17, the Senate July 20.'
+    c: 'Kennedy signs H.R. 7454 (Pub. L. 87-115), consenting to an amendment of the Pennsylvania-Ohio Pymatuning Lake compact: Cook (D, Ohio) introduced it June 5; the House passed it July 17, the Senate July 20.'
+    us_laws:
+      87-115: Pub. L. 87-115
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1414. Names: Kennedy, Cook.'
     tags: [name:kennedy-john-f, name:cook-robert-e, a:place:ohio]
   - id: cal.1961-07-31.europe-and-the-alliance
@@ -28844,7 +28974,9 @@ entries:
     place: washington
     thread: europe-and-the-alliance
     also: [congress]
-    c: 'Kennedy signs H.J. Res. 463 (Pub. L. 87-116, [75 Stat. 242](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg242-2.pdf)), extending the U.S. Citizens Commission on NATO through June 30, 1962: McCormack introduced it and the House passed it June 22; the Senate July 20.'
+    c: 'Kennedy signs H.J. Res. 463 (Pub. L. 87-116), extending the U.S. Citizens Commission on NATO through June 30, 1962: McCormack introduced it and the House passed it June 22; the Senate July 20.'
+    us_laws:
+      87-116: Pub. L. 87-116
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1414. Names: Kennedy, McCormack.'
     tags: [name:kennedy-john-f, name:mccormack-john-w]
   - id: cal.1961-07-31.china

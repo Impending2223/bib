@@ -53,7 +53,7 @@ Give the page as printed. The box score is often on the inside of the front cove
 - Every bill in "Bills Introduced" is compared with the page image: its sponsor, number, day and matter. Where a public law is listed, the entry of its signing takes the cite, or is made.
 - An edge from *CQ* is anchored by the year, the printed page and a few words of the thing cited: `at: "1960:12 n.few-words"`.
 
-How a line is written, from the owner's notes of Dec. 29, 2026 (`rules/owner-words/2026-12.md`): bills are "H.R. 7" and "S. 7", with periods. No "as listed", "told apart", "told in parts", "by the book's count", or other word about the page or the calendar. Separate facts are separate sentences, not a chain of semicolons.
+How a line is written, from the owner's notes of Dec. 29, 2026 (`rules/owner-words/2026-12.md`): bills are "H.R. 7" and "S. 7", with periods. Separate facts are separate sentences, not a chain of semicolons.
 
 ## Setting out and merging an issue (for the session)
 
