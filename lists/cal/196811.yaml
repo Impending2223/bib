@@ -473,12 +473,12 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Nov. 2, 1968: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XIX, 362: 1'
-        - 'w.macfarquhar-maos-last-revolution 281: ?'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.40: 1'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.40: 1'
         - 'w.jian-zhou-enlai 591: 1'
         - 'via x.1968-11-02.renmin-ribao-nov-2-1968: ?'
-        - 'w.peng-dehuai-nianpu 819–20: ?'
+        - 'w.macfarquhar-maos-last-revolution 281: 1'
+        - 'w.peng-dehuai-nianpu 819–20: 1'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:qu-qiubai, name:trotsky]
   - id: cal.1968-11-02.china-leadership-2
     when: Nov. 2
@@ -1932,14 +1932,17 @@ entries:
     time: 1968-11-05T15:20Z
     place: los-angeles
     thread: elections-1968-nixon
-    c: 'Los Angeles, the Century Plaza, election day.{1} Nixon up at 7:20 by his log, after bed at 1:25.{2} Nearly an hour on the telephone: Mitchell in New York, Norman Chandler of the *Los Angeles Times*, Mrs. Eisenhower, Chotiner, his brother Edward, Stans; Haldeman, Ehrlichman and Garment at intervals.{3}'
+    c: 'Los Angeles, the Century Plaza, election day.{1} Nixon up at 7:20 by his log, after bed at 1:25.{2} Nearly an hour on the telephone: Mitchell in New York, Norman Chandler of the *Los Angeles Times*, Mrs. Eisenhower, Chotiner, his brother Edward, Stans;{4} Haldeman, Ehrlichman and Garment at intervals.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.white-making-of-the-president-1969]], 388; [[w.witcover-resurrection-of-richard-nixon]], 449 (the calls). Names: Nixon, Mitchell, Chotiner, Stans, Haldeman, Garment, Norman Chandler, Ehrlichman.'
     src:
       c: 7bc6c92f
       rows:
-        - 'w.white-making-of-the-president-1969 388: 1, 2, 3'
+        - 'w.white-making-of-the-president-1969 388: 1, 2, 4, 5'
         - 'via x.1968-11-05.nixon-log-election-day: 2'
-        - 'w.witcover-resurrection-of-richard-nixon 449: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 449: 4'
     tags: [name:nixon-richard-m, name:mitchell-john-n, name:chotiner-murray-m, name:stans-maurice-h, name:haldeman-h-r, name:garment-leonard, a:place:los-angeles, a:place:new-york-city, name:norman-chandler, name:ehrlichman-john-d]
   - id: cal.1968-11-05.elections-1968-nixon-2
     when: Nov. 5
@@ -3201,7 +3204,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Nov. 10, 1968: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 531: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 205: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 77 n.55: ?'
+        - 'w.mao-zedong-zhuan VI, ch. 77 n.55: 1'
     tags: [polity:prc, polity:pk, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:huang-yongsheng, name:wu-faxian, name:nixon-richard-m, vis:only:prc+pk@3, name:yahya-khan, a:polity:prc, a:polity:uk, a:polity:pk]
     time_range:
       - 1968-11-10T09:00Z
@@ -3901,7 +3904,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 261: 1, 2'
         - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=135: 3'
         - 'w.khoo-collateral-damage 40: 1'
-        - 'w.khoo-collateral-damage 54–55: ?'
+        - 'w.khoo-collateral-damage 54–55: 1'
     tags: [polity:prc, polity:drv, name:mao-zedong, name:pham-van-dong, name:lin-biao, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:huang-yongsheng, vis:only:prc+drv, name:wen-yucheng, a:polity:us, a:polity:jp, a:polity:fr]
     variants:
       - unit: '1'
@@ -4711,8 +4714,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d331: 1, 2, 3'
         - 'w.jian-maos-china-and-the 245: 2'
         - 'via x.1997.holdridge-crossing-the-divide: 2'
-        - 'w.jian-zhou-enlai 617: ?'
-        - 'w.chang-friends-and-enemies 287: ?'
+        - 'w.jian-zhou-enlai 617: 2'
+        - 'w.chang-friends-and-enemies 287: 1, 2'
     tags: [name:stoessel-walter-j-jr, a:place:warsaw, a:polity:roc, a:polity:prc]
     variants:
       - unit: '2'
@@ -5224,19 +5227,24 @@ entries:
     follows:
       - cal.1968-11-28.china-leadership-3
       - cal.1968-11-28.china-leadership-2
-    c: Mao receives Hill, chairman of the Communist Party of Australia (M-L), Hall 118, evening; Zhou Enlai, Chen Boda, Kang Sheng and Yao Wenyuan present.{1} Will imperialism fight a world war or not yet? After 1945 the defeated stay tied to the victors; only the US and USSR can fight, and Britain, France, Germany, Japan and Italy are the unwilling "second intermediate zone"; the US has 200,000 in Europe and is overextended; Khrushchev's "war not inevitable" is dropped.{2} Kang Sheng reports to Hill on the world's Marxist-Leninist parties and factions, among them the Stalinist group in the Soviet Union and new Marxist-Leninist groups in Czechoslovakia and Poland.{3}
+    c: Mao receives Hill, chairman of the Communist Party of Australia (M-L), Hall 118, evening;{4} Zhou Enlai, Chen Boda, Kang Sheng and Yao Wenyuan present.{5} Will imperialism fight a world war or not yet?{6} After 1945 the defeated stay tied to the victors; only the US and USSR can fight, and Britain, France, Germany, Japan and Italy are the unwilling "second intermediate zone"; the US has 200,000 in Europe and is overextended; Khrushchev's "war not inevitable" is dropped.{7} Kang Sheng reports to Hill on the world's Marxist-Leninist parties and factions, among them the Stalinist group in the Soviet Union and new Marxist-Leninist groups in Czechoslovakia and Poland.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '2'
+      '7': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 28, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 262 (Nov. 28, 1968; Zhou with Mao, and the earlier talks); [[w.zhou-enlai-waijiao-huodong]], 531 (Nov. 28, 1968; evening; Zhou accompanies Mao in receiving Hill); [[w.jianguo-yilai-mao-zedong]], XIX, 425 (Nov. 28, 1968, n.1; Mao to Hill: since the Second World War wars have never stopped; imperialism is war; is it war that brings revolution, or revolution that stops war; the present state, neither war nor revolution, will not last long); [[w.khoo-collateral-damage]], 144 (Mao to E. F. Hill: China "in a sense is still a non-nuclear power"; a war would be fought with conventional weapons); [[w.danhui-1959-1973]], 246. Made public: 1993. The order: after [[cal.1968-11-28.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 369–71, 425). The order: after [[cal.1968-11-28.china-leadership-2]], the page''s own words in one item (此前, earlier, Zhou''s talks with Hill) ([[w.zhou-enlai-nianpu-1949-2020]], III, 262). To check: Conversation between Mao Zedong and E. F. Hill, Nov. 28, 1968, doc. no. 2, printed in [[w.jian-all-under-the-heaven]], 159 (cited by [[w.khoo-collateral-damage]], 144 n.40a); [[w.jian-all-under-the-heaven]], 159 (cited by [[w.khoo-collateral-damage]], 144 n.40b). Names: Mao Zedong, Zhou Enlai, Chen Boda, Kang Sheng, Yao Wenyuan, Hill, E. F. Hill. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
     src:
       c: 8c929f26
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Nov. 28, 1968: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 262: 1'
-        - 'w.zhou-enlai-waijiao-huodong 531: 1'
-        - 'w.jianguo-yilai-mao-zedong XIX, 425: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, Nov. 28, 1968: 4, 5, 6, 7'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 262: 4, 5'
+        - 'w.zhou-enlai-waijiao-huodong 531: 4, 5'
         - 'w.khoo-collateral-damage 144: ?'
         - 'via x.1968-11-28.mao-zedong-conversation-with-e-f-hill: ?'
         - 'w.danhui-1959-1973 246: 3'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:yao-wenyuan, vis:only:prc@2, name:e-f-hill, a:polity:au, a:polity:uk, a:polity:fr, a:polity:jp, a:polity:it, a:polity:ussr, a:polity:cs, a:polity:pl, a:polity:de]
+        - 'w.jianguo-yilai-mao-zedong XIX, 425: 4, 6'
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:yao-wenyuan, vis:only:prc@6.7, name:e-f-hill, a:polity:au, a:polity:uk, a:polity:fr, a:polity:jp, a:polity:it, a:polity:ussr, a:polity:cs, a:polity:pl, a:polity:de]
   - id: cal.1968-11-28.vietnam-hanoi
     when: Nov. 28
     date: '1968-11-28'

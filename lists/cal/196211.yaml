@@ -456,12 +456,12 @@ entries:
         - 'w.fursenko-one-hell-of-a 290–315: 2'
         - 'w.fursenko-khrushchevs-cold-war 495: 2'
         - 'w.sorensen-kennedy 720: 1, 2'
-        - 'w.rusk-as-i-saw-it-1990 245: ?'
-        - 'w.schlesinger-robert-kennedy-and-his 525: ?'
         - 'w.ddf-1962 II, no. 137, 364 n.4: 3'
         - 'w.ddf-1962 II, no. 156, 424 n.4: 1, 2, 3'
         - 'w.ddf-1962 II, no. 192, 505 n.3: 1, 2, 3'
         - 'w.beschloss-crisis-years 557: 4'
+        - 'w.rusk-as-i-saw-it-1990 245: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 525: 2'
     tags: [name:kennedy-john-f, name:mikoyan-anastas, a:place:havana, ok:fields-place]
     variants:
       - unit: '2'
@@ -1022,7 +1022,6 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 496: 2, 3, 4'
         - 'via x.2006.kcw-p496-mikoyan: 2, 3, 4'
-        - 'w.friedman-shadow-cold-war 95: ?'
         - 'via x.1962-11-06.prc-embassy-cuba-mfa-november-6-1962: ?'
         - 'via x.1962-12-04.prc-embassy-cuba-mfa-zhonglianbu-december-4: ?'
         - 'via x.1962-11-12.prc-embassy-cuba-mfa-november-12-1962: ?'
@@ -1031,6 +1030,7 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 435, 1854 n.14: 3'
         - 'w.taubman-khrushchev 580: 2, 5'
         - 'w.beschloss-crisis-years 552: 5'
+        - 'w.friedman-shadow-cold-war 95: place'
     gloss:
       - Sergo Mikoyan (1989), who emphatically criticized other shortcomings of Soviet foreign policy, would not concede that Castro's thirty years in power had not been good for Cuba ([[w.beschloss-crisis-years]], 552 n.†).
     tags: [name:mikoyan-anastas, name:castro-fidel, vis:only:ussr+cu, a:place:havana, a:polity:cu, a:place:moscow]
@@ -1106,7 +1106,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 510: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 428–29: 1, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1731: 1, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 11: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 11: 1'
     tags: [name:mao-zedong, name:luo-ruiqing, polity:prc, name:zhou-enlai, name:he-long, name:li-fuchun, name:zhang-aiping, name:li-xiannian, name:bo-yibo, name:lu-dingyi, name:nie-rongzhen, name:zhao-erlu, name:liu-jie, name:sun-zhiyuan, name:duan-junyi, name:gao-yang, name:wang-heshou]
   - id: cal.1962-11-03.missile-crisis-settlement
     when: Nov. 3
@@ -1452,15 +1452,18 @@ entries:
     place: peking
     thread: china-india-war
     also: [korea, south-asia, china-zhou-foreign]
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Peng Zhen 彭真, Zhang Zhizhong 张治中 and Chen Shutong 陈叔通 attend. Zhou also backs Castro's five demands. Ri Ju-yon 李周渊, the delegation's head, says the treaty of trade and navigation and the supply agreements are to be signed the next day, and condemns the U.S. hold on south Korea and the Park–Japan talks; he backs China's fight to liberate Taiwan.{3}
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Peng Zhen 彭真, Zhang Zhizhong 张治中 and Chen Shutong 陈叔通 attend.{4} Zhou also backs Castro's five demands. Ri Ju-yon 李周渊, the delegation's head, says the treaty of trade and navigation and the supply agreements are to be signed the next day, and condemns the U.S. hold on south Korea and the Park–Japan talks; he backs China's fight to liberate Taiwan.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 252 (Nov. 4, 1962; Zhou, at the banquet welcoming the DPRK government''s trade delegation: China will never give up its efforts for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force; the Chinese government and people firmly support Castro''s five demands and the Cuban people''s just struggle); [[w.peng-zhen-nianpu-1902]], IV, 224 (Nov. 4, 1962, evening; Peng Zhen, with He Long, Chen Yi, Li Xiannian, Luo Ruiqing and others, at Zhou Enlai''s meeting with and dinner for the Korean government trade delegation under Ri Ju-yon, Vice-Premier); [[w.renmin-ribao]], [Nov. 5, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/05/1/). The words: 今晚 (Nov. 5, 1962, 1). Korean Wikipedia gives 李周渊 as 리주연 (Ri Ju-yon). Names: Zhou Enlai, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Peng Zhen, Zhang Zhizhong, Chen Shutong, Ri Ju-yon.'
     src:
       c: 1ec5c9b3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 252: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
-        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 3'
+        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 4'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:peng-zhen, name:zhang-zhizhong, name:chen-shutong, a:place:peking, a:polity:prc, a:polity:jp, a:polity:roc, name:ri-ju-yon]
     time_range:
       - 1962-11-04T11:00Z
@@ -1557,10 +1560,10 @@ entries:
         - 'via x.2006.kcw-p497-south-asia: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 317: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 317 n.113: 2'
-        - 'w.chang-friends-and-enemies 235: ?'
         - 'w.ddf-1962 II, no. 158, 429 n.1 and 430 n.1: 3'
         - 'w.luthi-sino-soviet-split 228: 1, 2'
         - 'w.danhui-1959-1973 67 n.125: 1, 2, 3'
+        - 'w.chang-friends-and-enemies 235: 1'
     tags: [name:dejean-maurice, a:place:peking, a:polity:in, a:place:new-delhi, a:polity:ussr, ok:fields-place]
     time_range:
       - 1962-11-05T02:00Z
@@ -1723,7 +1726,12 @@ entries:
     also: [korea, trade-world, china-foreign, china-economy]
     follows:
       - cal.1962-11-05.china
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2} Li Xiannian 李先念 and the DPRK Vice-Premier sign the treaty and the agreement on supplies of goods for 1963–67; Ye Jizhuang 叶季壮 and the DPRK trade minister sign three more documents. He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 attend.{3}
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2} Li Xiannian 李先念 and the DPRK Vice-Premier sign the treaty and the agreement on supplies of goods for 1963–67;{4} Ye Jizhuang 叶季壮 and the DPRK trade minister sign three more documents.{6} He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 attend.{7}
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
     n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Nov. 5: the treaty of commerce and navigation, the agreement on the main goods each supplies, 1963–67, and the protocol for 1963). [[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Nov. 5, 1962; the two sides sign four documents, among them the China–DPRK treaty of trade and navigation and the agreement on the main goods each is to supply to the other in 1963–67); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962; Chen Yi at the signing in the Great Hall of the People of the treaty of commerce and navigation, the agreement on goods for 1963–67 and the 1963 protocol); [[w.renmin-ribao]], [Nov. 6, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/06/1/). The order: after [[cal.1962-11-05.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250, its order in the item). Names: Zhou Enlai, Li Xiannian, Ye Jizhuang, He Long, Chen Yi, Luo Ruiqing.'
     src:
       c: 0dee7167
@@ -1731,8 +1739,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 250: 2'
         - 'https://digitalarchive.umd.edu/document/121759: 2'
-        - 'w.chen-yi-nianpu 940: ?'
-        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 3'
+        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 4, 6, 7'
+        - 'w.chen-yi-nianpu 940: 1, 4, 7'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:li-xiannian, name:ye-jizhuang, name:he-long, name:chen-yi, name:luo-ruiqing, a:place:peking, a:polity:prc]
     time_range:
       - 1962-11-05T11:00Z
@@ -1799,12 +1807,12 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 318: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 318 n.115: 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 339: ?'
         - 'w.qian-xiangli-lishi-de-bianju 7: 1'
         - 'w.ddf-1962 II, no. 146, 402 n.3: 4'
         - 'w.ddf-1962 II, no. 145, 398 n.2: 1'
         - 'w.luthi-sino-soviet-split 229: 5'
         - 'w.danhui-1959-1973 69 n.138: 1, 2, 3, 4, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 339: 1'
     tags: [polity:prc, name:zhivkov-todor, name:suslov-mikhail-a, name:wu-xiuquan, a:polity:al, a:polity:ussr, a:polity:cu, name:yugov, ok:fields-place, a:polity:bg, a:place:caribbean]
   - id: cal.1962-11-05.china
     when: Nov. 5
@@ -2473,7 +2481,7 @@ entries:
         - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n782: 1, 2, 3'
         - 'w.goldberg-barry-goldwater 166: 1'
         - 'w.young-two-suns-of-the 61–62: 2'
-        - 'w.cq-weekly-report Nov. 15, 1963, 1955: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1955: 2'
     tags: [state:al, name:hill-lister, name:martin-james-d, name:wallace-george-c, a:place:alabama]
     time_range:
       - 1962-11-07T00:30Z
@@ -3192,9 +3200,9 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 496: 1'
         - 'via x.2006.kcw-p496-china: 1'
-        - 'w.chang-friends-and-enemies 235: ?'
         - 'w.luthi-sino-soviet-split 227: 2'
         - 'w.danhui-1959-1973 64 n.100: 1, 2'
+        - 'w.chang-friends-and-enemies 235: 2'
     tags: [name:khrushchev-nikita-s, ok:fields-place, a:place:munich, a:place:moscow, a:polity:prc, a:polity:cu]
     time_range:
       - 1962-11-05T21:00Z
@@ -3358,7 +3366,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 222: 1, 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1732: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 2'
     tags: [polity:prc, vis:only:prc+id, name:jusuf-adjitorop, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1962-11-06.china-leadership-5
@@ -3923,10 +3931,10 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 253: 1'
         - 'w.yang-shangkun-riji II, 222–23: 1'
-        - 'w.chen-yi-nianpu 941: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
         - 'w.danhui-1959-1973 64 n.101: 3'
         - 'w.danhui-1959-1973 64 n.101: 1, 2, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 224: 1'
+        - 'w.chen-yi-nianpu 941: 1, 3'
     tags: [name:khrushchev-nikita-s, a:place:peking]
     time_range:
       - 1962-11-07T09:00Z
@@ -6218,13 +6226,18 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 511: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 253–54: 1'
-        - 'w.chen-yi-nianpu 941: ?'
+        - 'w.chen-yi-nianpu 941: 1'
     tags: [polity:prc, polity:kh, polity:in, name:zhou-enlai, a:polity:in, a:polity:prc]
     time_range:
       - 1962-11-09T11:00Z
       - 1962-11-09T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '1'
+        witness: w.chen-yi-nianpu
+        reads: Chen Yi is the speaker, not Zhou Enlai
+        at: '941'
   - id: cal.1962-11-09.china-leadership-3
     when: Nov. 9
     date: '1962-11-09'
@@ -6241,7 +6254,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 251: 2'
-        - 'w.chen-yi-nianpu 942: ?'
+        - 'w.chen-yi-nianpu 942: 1, 2'
     tags: [polity:prc, polity:jp, name:zhou-enlai, name:takasaki-tatsunosuke, a:place:peking]
     time_range:
       - 1962-11-09T11:00Z
@@ -9194,19 +9207,25 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [west-germany, east-germany]
-    c: 'Washington, the White House, 4:30 p.m.{3} The second plenary, Rusk and Schröder present.{4} Kennedy, after talking with Taylor, tells Adenauer of the Davy Crocketts; asks that the Strauss–Gilpatric orders, $250 million a year, be kept, and promises a one-page memorandum. No Western initiative on Berlin until Cuba is settled. Carstens sets out an eight-point German proposal: a ten-year standstill on Berlin and Germany; an international access authority; two mixed German commissions; a NATO–Warsaw Pact declaration against force; then a plebiscite, two Germanies recognized if the East votes no; meanwhile a four-power committee of deputy foreign ministers. Kennedy: it gives the Soviets little; Western troops in Berlin are the key.{5} Rusk suggests taking the eight points to the four-power Ambassadorial Group. A ten-year cooling-off is not revolutionary, since the Soviets spoke of four or five years, and might lead to a Deputy Foreign Ministers meeting as with Austria. Kennedy: keep it from the press, bring in allies only at the details, no "new plan", and do not put it forward until the Soviets depart from their October proposals. Carstens says Alphand asked to see him next day; Adenauer: tell him nothing is discussed until Cuba is solved, and Carstens adds, until the presence of Western troops in West Berlin is clarified. Kennedy: consult France and Britain first. Adenauer suggests breaking up the meeting to avoid press suspicion; Kennedy sums up that the visit must not seem to have produced a Berlin initiative. Adenauer proposes one sentence on Berlin and Germany for the communiqué. Schröder asks about a new German memorandum on a peace treaty; Adenauer and Kennedy decline. Rusk: Moscow and Ulbricht were quiet on Berlin throughout Cuba. Rusk warns the Germans against formal recognition of two Germanys, "a major trump to be played at the very end". Kennedy closes: the Soviets tried to add topics to the Kuznetsov–McCloy talks and were refused.{2}'
+    c: 'Washington, the White House, 4:30 p.m.{3} The second plenary, Rusk and Schröder present.{4} Kennedy, after talking with Taylor, tells Adenauer of the Davy Crocketts;{9} asks that the Strauss–Gilpatric orders, $250 million a year, be kept, and promises a one-page memorandum.{10} No Western initiative on Berlin until Cuba is settled.{11} Carstens sets out an eight-point German proposal: a ten-year standstill on Berlin and Germany;{7} an international access authority; two mixed German commissions; a NATO–Warsaw Pact declaration against force; then a plebiscite, two Germanies recognized if the East votes no; meanwhile a four-power committee of deputy foreign ministers. Kennedy: it gives the Soviets little; Western troops in Berlin are the key.{8} Rusk suggests taking the eight points to the four-power Ambassadorial Group. A ten-year cooling-off is not revolutionary, since the Soviets spoke of four or five years, and might lead to a Deputy Foreign Ministers meeting as with Austria. Kennedy: keep it from the press, bring in allies only at the details, no "new plan", and do not put it forward until the Soviets depart from their October proposals. Carstens says Alphand asked to see him next day; Adenauer: tell him nothing is discussed until Cuba is solved, and Carstens adds, until the presence of Western troops in West Berlin is clarified. Kennedy: consult France and Britain first. Adenauer suggests breaking up the meeting to avoid press suspicion; Kennedy sums up that the visit must not seem to have produced a Berlin initiative. Adenauer proposes one sentence on Berlin and Germany for the communiqué. Schröder asks about a new German memorandum on a peace treaty; Adenauer and Kennedy decline. Rusk: Moscow and Ulbricht were quiet on Berlin throughout Cuba. Rusk warns the Germans against formal recognition of two Germanys, "a major trump to be played at the very end". Kennedy closes: the Soviets tried to add topics to the Kuznetsov–McCloy talks and were refused.{2}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '6'
+      '10': '6'
+      '11': '6'
     n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 433–43 (the memorandum of conversation; Kennedy, Rusk, Tyler and Mrs. Lejins; Adenauer, Schröder, Carstens and Weber; the Davy Crocketts, 434; overseas defense about $3 billion a year and the Strauss–Gilpatric orders, 435–36; no initiative until Cuba, 436; the eight points, 436–37; Kennedy on them, 438; Schröder on Khrushchev''s "temporarily" and the UN flag, 439; Rusk on the eight points, the Ambassadorial Group and the Kuznetsov–McCloy talks, 441–43). [[w.akten-zur-auswartigen-politik]], no. 430, 1827 n.3 (Carstens explains the plan orally). [[w.akten-zur-auswartigen-politik]], no. 447, 1917–22 (Carstens''s record of the talk). [[w.akten-zur-auswartigen-politik]], no. 451, 1938 and n.3 (the orders to be kept; the memorandum). Names: Kennedy, Adenauer, Rusk, Schröder, Taylor, Carstens, Alphand, Ulbricht.'
     src:
       c: edc002ae
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d154: 3, 4, 5, 2'
-        - 'w.akten-zur-auswartigen-politik no. 430, 1827 n.3: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d154: 3, 4, 9, 10, 11, 7, 8, 2'
         - 'w.akten-zur-auswartigen-politik no. 447, 1917–22: 4'
-        - 'w.akten-zur-auswartigen-politik no. 451, 1938 and n.3: ?'
+        - 'w.akten-zur-auswartigen-politik no. 430, 1827 n.3: 7'
+        - 'w.akten-zur-auswartigen-politik no. 451, 1938 and n.3: 10'
     tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:rusk-dean, name:schroder-gerhard, name:taylor-maxwell, name:carstens-karl, a:place:washington, a:place:berlin, a:polity:cu, a:polity:de, a:polity:at, a:place:west-berlin, a:polity:fr, a:polity:uk, a:place:moscow, name:alphand-herve, name:ulbricht-walter]
     time_zone: America/New_York
   - id: cal.1962-11-14.berlin-and-vienna
@@ -10811,7 +10830,6 @@ entries:
       rows:
         - 'w.poole-joint-chiefs-of-staff 267: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
-        - 'w.jian-zhou-enlai 482: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 311: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.83a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.83b: 1'
@@ -10819,7 +10837,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.84a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.84b: 1'
         - 'w.yang-shangkun-riji II, 226: 1'
-        - 'w.westad-introduction 28: ?'
+        - 'w.jian-zhou-enlai 482: 1'
+        - 'w.westad-introduction 28: 1'
     tags: [a:place:assam, a:polity:prc]
     variants:
       - unit: '1'
@@ -11675,14 +11694,17 @@ entries:
     date: '1962-11-18'
     thread: india
     also: [china]
-    c: India's Prime Minister Nehru 尼赫鲁 says in a speech that India hopes to settle the border conflict with China by peaceful talks.{1} The speech is for National Defense Volunteers' Day 国防义勇军日; by the *Cankao ziliao*'s quotation, India has tried hard to settle the China-India question by peaceful methods and friendly talks.{2}
+    c: India's Prime Minister Nehru 尼赫鲁 says in a speech that India hopes to settle the border conflict with China by peaceful talks.{1} The speech is for National Defense Volunteers' Day 国防义勇军日;{3} by the *Cankao ziliao*'s quotation, India has tried hard to settle the China-India question by peaceful methods and friendly talks.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 18: the speeches of India''s Prime Minister and President, each for a peaceful settlement, as Mao reads them in *Cankao ziliao* 参考资料 the next day; the book gives neither occasion, place nor words). [[w.jianguo-yilai-mao-zedong]], XVI, 435 and 436 n.2 (the occasion and the quoted words are the report Mao read the next day, in no. 5406; not the place or hour); [[w.jianguo-yilai-mao-zedong]], XVI, 436 nn.1–2 (the Prime Minister: Nehru 尼赫鲁, "then Prime Minister of India", n.1; his speech on National Defense Volunteers'' Day, as the *Cankao ziliao* quotes it, n.2). Names: Nehru.'
     src:
       c: 5dd3b8fb
       rows:
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
-        - 'w.jianguo-yilai-mao-zedong XVI, 435 and 436 n.2: 2'
-        - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: ?'
+        - 'w.jianguo-yilai-mao-zedong XVI, 435 and 436 n.2: 3, 4'
+        - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: 3'
     tags: [polity:in, polity:prc, name:nehru-jawaharlal, ok:fields-time, ok:fields-place, a:polity:in, a:polity:prc]
   - id: cal.1962-11-18.south-asia-2
     when: Nov. 18
@@ -11713,13 +11735,18 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xviii, 46–47: 4, 5'
         - 'w.gaulle-discours-et-messages-vol 46–47: 2'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.12: 3'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 421: ?'
         - 'w.gaulle-discours-et-messages-vol 165 n.1: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 396, 1707 n.15: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 431, 1830 n.15: 4, 5, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 447, 1918 n.6: 4'
         - 'w.ddf-1962 II, no. 192, 504 n.3 and 511 n.1: 4, 5, 2, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 421: 5'
     tags: [a:polity:fr]
+    variants:
+      - unit: '5'
+        witness: w.gaulle-lettres-notes-et-carnets-1986
+        reads: 229 of 465 seats for the Gaullists, not 233
+        at: '421'
   - id: cal.1962-11-18.britain
     when: Nov. 18
     date: '1962-11-18'
@@ -11853,23 +11880,26 @@ entries:
     date: '1962-11-19'
     thread: india
     also: [china]
-    c: 'Nehru asks for American air squadrons.{1} Arms already flying; Harriman''s mission to New Delhi.{2} Nov. 21: China''s cease-fire and withdrawal.{3}'
+    c: 'Nehru asks for American air squadrons.{1} Arms already flying;{4} Harriman''s mission to New Delhi.{5} Nov. 21: China''s cease-fire and withdrawal.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: 'FRUS 1961–63, XIX, docs. [203](https://history.state.gov/historicaldocuments/frus1961-63v19/d203), [205](https://history.state.gov/historicaldocuments/frus1961-63v19/d205). News Conference, [1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890) (Nov. 20, 1962). [[w.sorensen-kennedy]], 663; [[w.poole-joint-chiefs-of-staff]], 267–68 (Kennedy announces Harriman''s mission, Nov. 20; the Chinese announce at midnight Nov. 20–21 a cease-fire 24 hours later and a withdrawal from Dec. 1); [[w.mao-zedong-zhuan]], V, ch. 71, and n.4 (the government''s statement, 0:00, Nov. 21: a cease-fire along the whole line from 0:00, Nov. 22; from Dec. 1 a withdrawal twenty kilometers behind the line of actual control of Nov. 7, 1959; checkpoints with civil police on China''s side; the right of self-defense kept). [[w.jian-zhou-enlai]], 482 (announced Nov. 21: the fighting to stop from 12:00 a.m., Nov. 22; from Dec. 1 a withdrawal twenty kilometers behind the line of Nov. 7, 1959); [[w.macfarquhar-origins-of-the-cultural]], III, 311 (Nehru appeals privately to Kennedy for American warplanes; a US carrier force steams towards the Bay of Bengal and a squadron of transport planes arrives). Made public: [[w.sorensen-kennedy]], 663 (1965), for Nehru''s appeal; Harriman''s mission and the cease-fire were announced Nov. 20–21. To check: [[w.galbraith-ambassadors-journal]]; [[w.riedel-jfks-forgotten-crisis]]; [[w.renmin-ribao]], Nov. 22, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.4); [[w.palit-war-in-high-himalaya]], 304–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.85a); [[w.maxwell-indias-china-war]], 442–53 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.86a). See [[cal.1961-12-18.india-and-china]]. Names: Nehru, Harriman, Galbraith. Check: whether Sorensen, 663, names the request for air squadrons.'
     src:
       c: 026a4da5
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d203: 1, 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1, 2, 3'
-        - 'w.sorensen-kennedy 663: 2'
-        - 'w.poole-joint-chiefs-of-staff 267–68: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d203: 1, 4, 5, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890: 1, 4, 5, 3'
+        - 'w.sorensen-kennedy 663: 4, 5'
         - 'w.mao-zedong-zhuan V, ch. 71, and n.4: 3'
         - 'w.jian-zhou-enlai 482: 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 311: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.85a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.85b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86c: ?'
+        - 'w.poole-joint-chiefs-of-staff 267–68: 5, 3'
+        - 'w.macfarquhar-origins-of-the-cultural III, 311: 1'
     tags: [name:harriman-w-averell, name:nehru-jawaharlal, name:galbraith-john-kenneth, a:place:new-delhi, a:polity:prc]
     short: Nehru's request, Harriman's mission, China's cease-fire
   - id: cal.1962-11-19.oil
@@ -12031,13 +12061,13 @@ entries:
       c: 3448ec4a
       rows:
         - 'w.mao-zedong-zhuan V, ch. 71: 3'
-        - 'w.jian-zhou-enlai 482: ?'
         - 'w.jianguo-yilai-mao-zedong XVI, 435–36: 1, 2, 3'
         - 'via w.jianguo-yilai-mao-zedong XVI, 436 n.1: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71 n.3: 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.71 n.3: 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 436 nn.1–2: 4'
         - 'w.jianguo-yilai-mao-zedong XVI, 435, 436 n.3: 5'
+        - 'w.jian-zhou-enlai 482: 2, 3'
     tags: [name:mao-zedong, polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli, a:polity:in, a:polity:ussr]
     variants:
       - unit: '2'
@@ -12058,11 +12088,11 @@ entries:
     src:
       c: 05b1e950
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.jian-zhou-enlai 482: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 514: ?'
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1'
+        - 'w.mao-zedong-zhuan V, ch. 71: time'
+        - 'w.jian-zhou-enlai 482: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:in, a:polity:in, a:polity:prc, a:place:new-delhi]
     time_zone: Asia/Shanghai
     variants:
@@ -12698,17 +12728,20 @@ entries:
     date: '1962-11-20'
     thread: hungary
     also: [soviet-union, china-leadership, comecon]
-    c: The Hungarian Socialist Workers' Party's Eighth Congress opens. From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{1} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    c: The Hungarian Socialist Workers' Party's Eighth Congress opens.{3} From the first speeches Hungarian and other parties' delegates attack the Albanian party and the CCP.{4} The Hungarians, expecting the Bulgarian clapping spectacle again, have forbidden public expressions of support or opposition; Kádár and Kuusinen speak moderately, not naming China.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 508–09 (the Hungarian congress "from Nov. 20"; Peking had told the delegation beforehand, after the Bulgarian congress, to be ready to answer attacks on China as well as on Albania; the delegation set down to speak the next day); [[w.mao-zedong-zhuan]], V, ch. 71 (the Hungarian Socialist Workers'' Party''s Eighth Congress, its attacks on the CCP louder). [[w.qian-xiangli-lishi-de-bianju]], 339 (Hungarian congress Nov. 20–24; the delegates attacking Albania rise to thirty; six name the CCP; the Mexican delegate''s words); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.luthi-sino-soviet-split]], 230 (the congress); [[w.luthi-sino-soviet-split]], 230; [[w.danhui-1959-1973]], 69 n.138. To check: *Pravda*, Nov. 21, 1962, 6–7; *Pravda*, Nov. 22, 6 (cited by [[w.luthi-sino-soviet-split]], 230 n.80, n.81). See [[cal.1962-11-08.soviet-union]]. Names: Kádár, Kuusinen.'
     src:
       c: 8653a79c
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 1'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 339: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 7: ?'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 508–09: 3, 4'
         - 'w.luthi-sino-soviet-split 230: 2'
-        - 'w.danhui-1959-1973 69 n.138: 1, 2'
+        - 'w.danhui-1959-1973 69 n.138: 3, 4, 2'
+        - 'w.mao-zedong-zhuan V, ch. 71: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 339: 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 7: 4'
     tags: [polity:prc, name:kadar-janos, name:kuusinen-otto-v, a:polity:prc, a:polity:al, a:polity:bg]
   - id: cal.1962-11-20.china-leadership-2
     when: Nov. 20
@@ -13259,8 +13292,8 @@ entries:
     src:
       c: 6c3491ab
       rows:
-        - 'w.gallup-poll III, 1793: ?'
         - 'w.beschloss-crisis-years 555: 2'
+        - 'w.gallup-poll III, 1793: 1, 2'
     tags: [name:kennedy-john-f, ok:fields-at]
   - id: cal.1962-11-21.opinion
     when: Nov. 21
@@ -13391,7 +13424,6 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86b: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 311 n.86c: 2, 4'
         - 'w.yang-shangkun-riji II, 226–27: 1'
-        - 'w.jian-zhou-enlai 482: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1854: 4'
         - 'w.qian-xiangli-lishi-de-bianju 335, 517: 4'
         - 'w.mao-zedong-zhuan V, ch. 71: 4, 5, 6, time'
@@ -13400,6 +13432,7 @@ entries:
         - 'w.ddf-1962 II, no. 168, 453 n.1: 1, 2, 3, 4, 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 456, 1967 n.17: 1, 2, 3, 4, 5, 6'
         - 'w.ddf-1962 II, no. 179, 472 n.3: 4'
+        - 'w.jian-zhou-enlai 482: 4'
     tags: [polity:prc, polity:in, name:mao-zedong, a:polity:in, a:polity:prc]
   - id: cal.1962-11-21.china-leadership-2
     when: Nov. 21
@@ -13425,8 +13458,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 341: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 255: 1, 2'
-        - 'w.chen-yi-nianpu 942: ?'
         - 'w.luthi-sino-soviet-split 224: 1'
+        - 'w.chen-yi-nianpu 942: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+in, a:polity:in, a:polity:prc]
     time_zone: Asia/Shanghai
     variants:
@@ -13449,7 +13482,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 514: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 341–42: 1'
         - 'w.zhou-enlai-waijiao-huodong 342: 1'
-        - 'w.chen-yi-nianpu 942: ?'
+        - 'w.chen-yi-nianpu 942: 1'
     tags: [polity:prc, polity:id, polity:bu, polity:in, name:zhou-enlai, name:chen-yi, name:sukarno, vis:only:prc+id+bu, name:kyaw-win, name:sukarni, a:polity:id, a:polity:bu, a:polity:in, a:polity:prc]
     time_zone: Asia/Shanghai
     variants:
@@ -14215,25 +14248,27 @@ entries:
     place: moscow
     thread: soviet-union
     also: [missile-crisis]
-    c: 'The Central Committee''s plenum, Nov. 19–23.{3} Khrushchev on the crisis, the trade of the Jupiters in Turkey left out, the letters of Oct. 28 on it withheld: "It was not necessary to act like the czarist officer who farted at the ball and then shot himself"; "If a government has the misfortune to lose its head in difficult times, then this could threaten a tragedy for all people." A pledge not to invade Cuba: "Not bad!" The plenum reorganizes the party, and Khrushchev mocks China''s aid as corridors grumble.{4}'
+    c: 'The Central Committee''s plenum, Nov. 19–23.{3} Khrushchev on the crisis, the trade of the Jupiters in Turkey left out, the letters of Oct. 28 on it withheld: "It was not necessary to act like the czarist officer who farted at the ball and then shot himself"; "If a government has the misfortune to lose its head in difficult times, then this could threaten a tragedy for all people." A pledge not to invade Cuba: "Not bad!"{5} The plenum reorganizes the party, and Khrushchev mocks China''s aid as corridors grumble.{6}'
     cut_from:
       '3': '1'
       '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.fursenko-one-hell-of-a]], 324–25; [[w.friedman-shadow-cold-war]], 96, 105 (Khrushchev at the plenum rues the "cheap" propaganda victory the crisis has handed the Chinese, by Luthi, 227; on the Chinese and Cuba: "the Chinese demonstrated for three days in Beijing. If this is their way of fighting imperialism, the imperialists could not give a damn," by Radchenko, 35); [[w.prezidium-tsk-kpss-1954]], I, 1114 n.5, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36, III, 994 n.4, 1180 n.4, III, 1020 n.3 (I, 1114 n.5, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36, III, 994 n.4: the party split into industrial and agricultural organizations from the proposals of the commissions of Mar. 22); [[w.luthi-sino-soviet-split]], 227 (the plenum). [[w.taubman-khrushchev]], 579; [[w.taubman-khrushchev]], 579 (the czarist officer and the pledge not to invade); [[w.taubman-khrushchev]], 588 (Khrushchev reveals to the plenum his support for publishing *One Day in the Life of Ivan Denisovich*). Made public: [[w.fursenko-one-hell-of-a]], 324–25 (1997). To check: stenographic record of the plenum of Nov. 19–23, 1962, f. 2, op. 2, d. 231, 134–36, APRF (cited by [[w.fursenko-one-hell-of-a]], 324 n.20); Stenographic record of the plenum of the CC, Nov. 19–23, 1962, RGANI f.2 o.1 d.632, 103 (cited by [[w.friedman-shadow-cold-war]], 96 n.177a); [[w.radchenko-two-suns-in-the]], 35 (cited by [[w.friedman-shadow-cold-war]], 105 n.13); N. A. Barsukov, "Rise to Power", 62 (cited by [[w.taubman-khrushchev]], 587 n.39). Names: Khrushchev.'
     src:
       c: fbff8a05
       rows:
-        - 'w.fursenko-one-hell-of-a 324–25: 3, 4'
-        - 'via w.fursenko-one-hell-of-a 324 n.20: 3, 4'
-        - 'w.friedman-shadow-cold-war 96, 105: ?'
+        - 'w.fursenko-one-hell-of-a 324–25: 3, 5, 6'
+        - 'via w.fursenko-one-hell-of-a 324 n.20: 3, 5, 6'
         - 'via x.1962-11-23.plenum-stenogram: ?'
-        - 'w.prezidium-tsk-kpss-1954 I, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36: 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 1105 n.5, 1123 n.14, 1125 nn.28, 31, 1126 n.36: 3, 5, 6'
         - 'w.prezidium-tsk-kpss-1954 III, 994 n.4: 3'
-        - 'w.prezidium-tsk-kpss-1954 I, 1180 n.4: 3, 4'
-        - 'w.prezidium-tsk-kpss-1954 III, 1020 n.3: 3, 4'
-        - 'w.taubman-khrushchev 579: 3, 4'
-        - 'w.taubman-khrushchev 588: 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 1180 n.4: 3, 5, 6'
+        - 'w.prezidium-tsk-kpss-1954 III, 1020 n.3: 3, 5, 6'
+        - 'w.taubman-khrushchev 579: 3, 5, 6'
+        - 'w.taubman-khrushchev 588: 5, 6'
         - 'w.luthi-sino-soviet-split 227: 3'
+        - 'w.friedman-shadow-cold-war 96, 105: 6'
     tags: [name:khrushchev-nikita-s, a:polity:tr, a:polity:cu, a:polity:prc]
   - id: cal.1962-11-23.soviet-union-3
     when: Nov. 23
@@ -14611,9 +14646,9 @@ entries:
       c: 2bbdcf5b
       rows:
         - 'w.jian-zhou-enlai 484: ?'
-        - 'w.zhou-enlai-nianpu-1949 II, 515: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1854: 3'
         - 'w.yang-shangkun-riji II, 227: 1, 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 515: 1, 3'
     tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:in, name:zhu-de, name:ye-jizhuang, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1962-11-24.china-leadership-3
@@ -15104,10 +15139,10 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 280: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 280 n.107a: 1, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 280 n.108: 1, 3'
-        - 'w.yang-shangkun-riji II, 228: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1734: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 228: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 766, 766 n.90: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 228: 1'
+        - 'w.yang-shangkun-riji II, 228: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1734: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 766, 766 n.90: 1, 3'
     tags: [polity:prc, name:zhou-enlai, name:lu-dingyi, name:li-fuchun, name:li-xiannian, name:deng-xiaoping, vis:only:prc]
   - id: cal.1962-11-26.china-leadership-2
     when: Nov. 26
@@ -15563,7 +15598,7 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 566: 1, 2'
         - 'w.yang-shangkun-riji II, 228: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1734: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1854: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1854: 1'
     tags: [polity:prc, name:liu-shaoqi, name:li-fuchun, name:li-xiannian, vis:only:prc]
   - id: cal.1962-11-27.china-leadership-4
     when: Nov. 27
@@ -16109,8 +16144,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 343: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 257: 2'
-        - 'w.yang-shangkun-riji II, 228: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 229: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 229: 1, 2'
+        - 'w.yang-shangkun-riji II, 228: 2'
     tags: [polity:prc, polity:al, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, a:place:peking, a:polity:al]
     time_range:
       - 1962-11-28T11:00Z

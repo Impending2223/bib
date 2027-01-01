@@ -20,9 +20,9 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 324: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 283: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 487: 3'
-        - 'w.chen-yi-nianpu 820: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 31: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1777: ?'
+        - 'w.chen-yi-nianpu 820: 1, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 31: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1777: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:lin-boqu]
     time_zone: Asia/Shanghai
     variants:
@@ -1447,7 +1447,7 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 487: 1'
         - 'w.chen-yi-nianpu 820: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 31: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1777: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1777: 2'
     tags: [polity:prc, polity:al, name:zhou-enlai, name:liu-shaoqi, a:place:peking, name:haxhi-lleshi]
     time_range:
       - 1960-06-02T11:00Z
@@ -2525,9 +2525,9 @@ entries:
     src:
       c: 2e0a12fe
       rows:
-        - 'w.gaulle-discours-et-messages-3 239: ?'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1'
         - 'w.ddf-1960 I, no. 154, 430 n.1: 2'
+        - 'w.gaulle-discours-et-messages-3 239: time'
     time_range:
       - 1960-06-02T21:00Z
       - 1960-06-02T23:00Z
@@ -3444,16 +3444,24 @@ entries:
     date: '1960-06-03'
     place: vientiane
     thread: laos
-    c: 'Somsanith''s acceptance speech to the National Assembly promises a "realistic policy" of international neutrality, restored internal security and rural development, fiscal conservatism and a balanced budget, and a more favorable trade balance.{1} By Zellweger''s cable, he makes the ministerial declaration that afternoon: neutrality, good neighbourliness and peaceful coexistence ("Oui, nous poursuivrons une politique de neutralité puisqu''elle sied à notre tempérament bouddhique, s''accorde avec notre situation géographique et s''harmonise avec nos conditions d''existence."), the U.N. Charter and all signed obligations, Geneva included; at home to "ramener la paix au pays", not at any price; most of it on finance, economy and trade, reflecting principles urged by the U.N. expert Chafanel.{2}'
+    c: 'Somsanith''s acceptance speech to the National Assembly promises a "realistic policy" of international neutrality, restored internal security and rural development, fiscal conservatism and a balanced budget, and a more favorable trade balance.{1} By Zellweger''s cable, he makes the ministerial declaration that afternoon: neutrality, good neighbourliness and peaceful coexistence ("Oui, nous poursuivrons une politique de neutralité puisqu''elle sied à notre tempérament bouddhique, s''accorde avec notre situation géographique et s''harmonise avec nos conditions d''existence."), the U.N. Charter and all signed obligations, Geneva included;{3} at home to "ramener la paix au pays", not at any price; most of it on finance, economy and trade, reflecting principles urged by the U.N. expert Chafanel.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: 'Zellweger to the Secretary-General, Vientiane, June 6, 1960, incoming code cable no. 222 (dated 0943), [file pp. 115–16](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=115) (Hammarskjöld papers, Royal Library, Stockholm). [FRUS 1958–60, XVI, doc. 351](https://history.state.gov/historicaldocuments/frus1958-60v16/d351). [[w.urquhart-hammarskjold]], 360 (June 3: a grave internal situation and more subversion expected after the escape; neutrality the only possible policy); [[w.urquhart-hammarskjold]], 360 (the policy of neutrality and peaceful coexistence, and the warning to the Assembly on June 3); [[w.ddf-1960]], I, no. 242, 744 n.1 (the editors: June 4, a declaration of neutrality and peace and respect for the Geneva accords). Check: DDF 1960, I, 744 n.1, dates Somsanith''s policy statement June 4. To check: telegram 3168 from Vientiane, June 3, Department of State, Central Files, 751J.00/6–360 (cited by FRUS 1958–60, XVI, doc. 351). Names: Somsanith, Chafanel, Zellweger.'
     src:
       c: bd7d26ab
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d351: 1'
-        - 'https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=115: 2'
-        - 'w.urquhart-hammarskjold 360: ?'
-        - 'w.ddf-1960 I, no. 242, 744 n.1: ?'
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=115: 3, 4'
+        - 'w.urquhart-hammarskjold 360: 1, 3'
+        - 'w.ddf-1960 I, no. 242, 744 n.1: 1, 3'
     tags: [name:somsanith, name:andre-chafanel, a:place:geneva, name:zellweger]
+    variants:
+      - unit: '3'
+        witness: w.ddf-1960
+        reads: June 4, not June 3
+        at: I, no. 242, 744 n.1
   - id: cal.1960-06-03.europe-and-the-alliance-turkey
     when: June 3
     date: '1960-06-03'
@@ -4632,12 +4640,12 @@ entries:
       rows:
         - 'w.ambrose-nixon-1987 539: 1'
         - 'w.ambrose-nixon vol. 2, 84: 1'
-        - 'w.farrell-richard-nixon 627: ?'
-        - 'w.black-richard-m-nixon 391: ?'
         - 'via w.ambrose-nixon-1987 539 n.22: 1'
         - 'via x.1982.ehrlichman-witness-to-power: 1'
         - 'w.beschloss-crisis-years 302 n.*: 2'
-        - 'via x.1960-06-04.ehrlichman-notes-rockefeller-north-dakota: A'
+        - 'via x.1960-06-04.ehrlichman-notes-rockefeller-north-dakota: 1'
+        - 'w.farrell-richard-nixon 627: 2'
+        - 'w.black-richard-m-nixon 391: 1'
     tags: [name:ehrlichman-john-d, name:rockefeller-nelson, name:nixon-richard-m, ok:fields-place, a:place:seattle, a:place:north-dakota, a:place:fargo]
   - id: cal.1960-06-04.soviet-union-u2
     when: June 4
@@ -4821,17 +4829,20 @@ entries:
     follows:
       - cal.1960-06-05.china-leadership-5
       - cal.1960-06-05.china-moscow-1960-5
-    c: Peking.{1} Deng Xiaoping, Liu Shaoqi and Zhou Enlai attend the Central Committee's symposium with the heads of the communist and workers' parties among the delegations to the World Federation of Trade Unions' council.{2} Liu Ningyi, heading the Chinese delegation, states China's views; Grishin, heading the Soviet delegation, objects, refuses Deng's explanation and Liu's and Zhou's plea to stay, and walks out.{3} Over forty trade-union leaders from seventeen parties are at the dinner; Soviets present accuse Deng of "Trotskyism", the East Europeans follow Grishin out, and the meeting is abandoned.{4}
+    c: Peking.{1} Deng Xiaoping, Liu Shaoqi and Zhou Enlai attend the Central Committee's symposium with the heads of the communist and workers' parties among the delegations to the World Federation of Trade Unions' council.{2} Liu Ningyi, heading the Chinese delegation, states China's views;{5} Grishin, heading the Soviet delegation, objects, refuses Deng's explanation and Liu's and Zhou's plea to stay, and walks out.{6} Over forty trade-union leaders from seventeen parties are at the dinner; Soviets present accuse Deng of "Trotskyism", the East Europeans follow Grishin out, and the meeting is abandoned.{4}
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 276; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 487–88 (June 5, 1960; Liu, with Zhou Enlai and Deng Xiaoping, calls together the brother parties'' delegates to the 11th session of the World Federation of Trade Unions'' general council and talks with them, setting out the Central Committee''s view of the disputed questions in the international communist movement); [[w.deng-xiaoping-nianpu-1904]], III, 1556–57 (June 5, 1960; evening; at Liu Shaoqi''s banquet for the Party members of the WFTU Executive Bureau and Secretariat and the heads of the socialist countries'' delegations Deng speaks for the Central Committee: Lenin''s theory of imperialism not outdated; the Moscow Declaration right; the differences come to two questions, whether Leninism and the Moscow Declaration are outdated; the Chinese party wishes to raise them for all to discuss); [[w.mao-zedong-zhuan]], V, ch. 66 (June 5 at Peking: Grishin, head of the Soviet trade union delegation, objects to Liu Ningyi''s address at the symposium, refuses Deng Xiaoping''s explanation and leaves (the book''s n.37)). [[w.lin-yunhui-wutuobang-yundong]], 578 n.127–30 (the Central Committee''s meeting of June 5 with the Party-member heads of delegations at the WFTU session; Deng Xiaoping; Grishin walks out); [[w.danhui-1959-1973]], 17. Made public: 1996. The order: after [[cal.1960-06-05.china-leadership-5]], the chronology''s parts of the day ([[w.deng-xiaoping-nianpu-1904]], III, 1556: 下午, the meeting on the CPSU letter; then 晚, the banquet). The order: after [[cal.1960-06-05.china-moscow-1960-5]], [[w.danhui-1959-1973]], 17 (the opening session, Grishin speaking in the afternoon; the dinner that evening). See [[cal.1960-06.china]]. Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Liu Ningyi, Grishin. Check: Wu has it from Yang Shangkun, not an eyewitness; the Soviet side later made the walkout a ground of complaint (p. 276).'
     src:
       c: 4af38c31
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 276: 1, 2, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 276: 1, 2, 5, 6'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 487–88: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1556–57: ?'
-        - 'w.mao-zedong-zhuan V, ch. 66: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 578 n.127–30: ?'
+        - 'w.mao-zedong-zhuan V, ch. 66: 5, 6'
         - 'w.danhui-1959-1973 17: 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1556–57: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 578 n.127–30: 2, 6'
     tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, vis:only:prc+ussr, name:grishin, name:liu-ningyi, a:place:peking, a:polity:prc, a:polity:ussr]
     time_range:
       - 1960-06-05T09:00Z
@@ -5312,9 +5323,9 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 283–84: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 147: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 33–34: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 578 n.128: ?'
         - 'w.danhui-1959-1973 17: 4'
+        - 'w.peng-zhen-nianpu-1902 IV, 33–34: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 578 n.128: 2'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:grishin, a:place:peking, name:benoit-frachon]
     time_range:
       - 1960-06-06T11:00Z
@@ -7735,18 +7746,18 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, June 8, 1960: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 325, June 8–18, 1960: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 11: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 11 n.2a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 11 n.2b: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 11 n.2c: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 488: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1557: ?'
         - 'w.mao-zedong-zhuan V, ch. 66: 1, 3'
-        - 'w.chen-yi-nianpu 821: ?'
-        - 'w.jian-zhou-enlai 454: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1777: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 38: ?'
         - 'w.luthi-sino-soviet-split 168: 1, 2, 3'
+        - 'w.macfarquhar-origins-of-the-cultural III, 11: 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1557: 2'
+        - 'w.chen-yi-nianpu 821: 1, 2'
+        - 'w.jian-zhou-enlai 454: 1, 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1777: 1, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 38: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:shanghai]
     variants:
       - unit: '2'
@@ -7760,17 +7771,20 @@ entries:
     place: shanghai
     thread: china-moscow-1960
     also: [soviet-union, china-mao-foreign]
-    c: 'Shanghai, the Culture Club. The enlarged Politburo Standing Committee, Mao presiding, on the CPSU''s letter of June 2: a reply to be drafted.{1} Zhou Enlai gives the meeting Mao''s view: no early meeting;{2} in November, sixty-odd parties, a declaration drafted first by the two parties.{3} That evening Yang reports a new letter, June 7: the twelve parties'' meeting put off.{4}'
+    c: 'Shanghai, the Culture Club.{5} The enlarged Politburo Standing Committee, Mao presiding, on the CPSU''s letter of June 2: a reply to be drafted.{6} Zhou Enlai gives the meeting Mao''s view: no early meeting;{2} in November, sixty-odd parties, a declaration drafted first by the two parties.{3} That evening Yang reports a new letter, June 7: the twelve parties'' meeting put off.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, June 8, 1960; [[w.zhou-enlai-nianpu-1949]], II, 325, June 8, 1960 (Zhou at the Standing Committee''s meeting on the reply to the CPSU''s letter); [[w.lengxi-shinian-lunzhan-1956-1966]], 277 (the CPSU letter of June 7; the reply of June 10 sent unchanged, as it already proposed the postponement; the Standing Committee discussed and revised the reply before the Shanghai meeting); [[w.yang-shangkun-riji]], I, 516 (June 8, 1960; 3 p.m., at the club, the heads of the great regions there; the letter of June 2 discussed and a reply to be drafted); [[w.zhu-de-nianpu-xinbian]], III, 1777 (June 8, 1960; Zhu De 朱德, with Liu Shaoqi, Zhou Enlai, Chen Yun, Lin Biao, Deng Xiaoping and others, at the Politburo Standing Committee 中共中央政治局常委 meeting Mao Zedong 毛泽东 presides); [[w.chen-yun-nianpu-xiuding]], III, 38 (June 8: Chen Yun at the meeting Mao calls, with Liu Shaoqi, Zhou Enlai, Zhu De, Lin Biao, Deng Xiaoping and others). Made public: 1997. Names: Mao Zedong, Kang Sheng, Yang Shangkun, Zhou Enlai, Liu Shaoqi, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Ke Qingshi, Li Jingquan, Ulanhu, Tao Zhu.'
     src:
       c: a569d8f1
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, June 8, 1960: 1, 2, 3, 4'
+        - 'w.zedong-mao-zedong-nianpu IV, June 8, 1960: 5, 6, 2, 3, 4'
         - 'w.zhou-enlai-nianpu-1949 II, 325, June 8, 1960: 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 277: 4'
-        - 'w.yang-shangkun-riji I, 516: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1777: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 38: ?'
+        - 'w.yang-shangkun-riji I, 516: 5, 6'
+        - 'w.zhu-de-nianpu-xinbian III, 1777: 6'
+        - 'w.chen-yun-nianpu-xiuding III, 38: 6'
     tags: [polity:prc, name:mao-zedong, name:kang-sheng, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:ulanhu, name:yang-shangkun, a:place:shanghai]
     time_zone: Asia/Shanghai
   - id: cal.1960-06-08.china-leadership-4
@@ -9320,12 +9334,12 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, June 9, 1960: 1, 2, 3'
         - 'w.lengxi-shinian-lunzhan-1956-1966 278: 2'
         - 'w.yang-shangkun-riji I, 516–17: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1557: ?'
         - 'w.mao-zedong-zhuan V, ch. 66 n.38: 3'
-        - 'w.zhu-de-nianpu-xinbian III, 1777: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 38: ?'
         - 'w.kang-sheng-nianpu 275: 4'
         - 'w.kang-sheng-nianpu 275: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1557: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1777: 2'
+        - 'w.chen-yun-nianpu-xiuding III, 38: 2'
     tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:kang-sheng, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:chen-yi, name:li-fuchun, name:he-long, name:li-xiannian, name:luo-ruiqing, vis:only:prc, name:wang-jiaxiang, name:wu-xiuquan, a:place:shanghai, a:polity:prc, a:polity:ro]
     time_zone: Asia/Shanghai
   - id: cal.1960-06-09.china-leadership-2
@@ -10460,9 +10474,9 @@ entries:
         - 'via w.gellman-campaign-of-the-century 83 n.40b: 5, 7'
         - 'via w.gellman-campaign-of-the-century 83 n.40c: 5, 7'
         - 'via w.gellman-campaign-of-the-century 83 n.40d: 5, 7'
-        - 'via w.gellman-campaign-of-the-century 83 n.39a: F'
-        - 'via w.gellman-campaign-of-the-century 83 n.39b: F'
         - 'via w.gellman-campaign-of-the-century 98 n.25f: 8, 4'
+        - 'via w.gellman-campaign-of-the-century 83 n.39a: 3'
+        - 'via w.gellman-campaign-of-the-century 83 n.39b: 3'
     tags: [name:robinson-jackie, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-06-10.soviet-union-u2
     when: June 10
@@ -11921,9 +11935,9 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 278–79: 3, 4'
         - 'w.yang-shangkun-riji I, 517: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1558–59: 3, 4'
-        - 'w.peng-zhen-nianpu-1902 IV, 34–35: ?'
         - 'w.kang-sheng-nianpu 275: 3, 4'
         - 'w.danhui-1959-1973 21: 4'
+        - 'w.peng-zhen-nianpu-1902 IV, 34–35: 1, 3, 4'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, vis:only:prc, name:wang-jiaxiang, name:wu-xiuquan, name:xu-jianguo, a:place:shanghai, a:place:bucharest]
     time_zone: Asia/Shanghai
   - id: cal.1960-06-11.china-leadership-2
@@ -13049,8 +13063,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 326, June 13, 1960: 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 489: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1559: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1777–78: ?'
         - 'w.chen-yun-nianpu-xiuding III, 38: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1777–78: 2, 3'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:he-long, name:chen-yi, name:luo-ruiqing, vis:only:prc, a:place:shanghai, a:place:quemoy]
     time_range:
       - 1960-06-13T04:00Z
@@ -14010,7 +14024,12 @@ entries:
     place: shanghai
     thread: china-mao
     also: [china-industry]
-    c: 'Shanghai, the enlarged Politburo.{1} Mao: the targets to be set again (Li Fuchun: steel 30 million tons, grain 600 billion jin in 1962);{2} set them low and beat them in the year, as the Eighth Congress''s plan of 1956 did, its best part the low targets.{3} Quality now first: 1958 and 1959 years of quantity; sizes and kinds unplanned for ten years; Japan''s and Germany''s steel less but full in range; China needs special steels beside ordinary; kinds and quality first, quantity second.{4}'
+    c: 'Shanghai, the enlarged Politburo.{1} Mao: the targets to be set again (Li Fuchun: steel 30 million tons, grain 600 billion jin in 1962);{2} set them low and beat them in the year, as the Eighth Congress''s plan of 1956 did, its best part the low targets.{3} Quality now first: 1958 and 1959 years of quantity;{5} sizes and kinds unplanned for ten years; Japan''s and Germany''s steel less but full in range; China needs special steels beside ordinary;{7} kinds and quality first, quantity second.{8}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, June 14, 1960; [[w.yang-shangkun-riji]], I, 518 (June 14, 1960; the plenary, 3:30 to 6 p.m.; Mao''s views on planning); [[w.yang-jisheng-mubei]], II, 1170 (the enlarged Politburo at the Jinjiang Hotel, Shanghai, June 10–18; Mao, in his speech of June 14, proposes lowering the plan''s targets, steel''s quality, kinds and scale first and its quantity second); [[w.mao-zedong-zhuan]], V, ch. 66 n.39 (June 14: Mao on the plan, set the targets low and put quality first, the best part of the Eighth Congress''s plan of 1956 its low targets). [[w.jian-zhou-enlai]], 454 ("two days before the meeting ended": Mao, pointing at Zhou, likes Zhou''s speech at the Eighth Congress, which has given room for maneuver); [[w.mao-zedong-sixiang-wansui]], IV, 291; [[w.lin-yunhui-wutuobang-yundong]], 556 (Mao''s talk of June 14: lower the targets, quality first). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 66). Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 518), before the year the note gives. To check: Mao Zedong 毛泽东, speech at the enlarged Politburo meeting 中共中央政治局扩大会议, Shanghai, June 14, 1960 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.39). Names: Mao Zedong, Li Fuchun.'
     src:
       c: bc4367dd
@@ -14020,9 +14039,9 @@ entries:
         - 'w.yang-jisheng-mubei II, 1170: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 66 n.39: 3'
         - 'via w.mao-zedong-zhuan V, ch.66 n.39: 3'
-        - 'w.jian-zhou-enlai 454: ?'
-        - 'w.mao-zedong-sixiang-wansui IV, 291: 4'
-        - 'w.lin-yunhui-wutuobang-yundong 556: ?'
+        - 'w.mao-zedong-sixiang-wansui IV, 291: 5, 7, 8'
+        - 'w.jian-zhou-enlai 454: 3'
+        - 'w.lin-yunhui-wutuobang-yundong 556: 2, 3, 5, 8'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, a:place:shanghai, a:polity:jp, a:polity:prc, a:polity:de]
     time_zone: Asia/Shanghai
   - id: cal.1960-06-14.china-leadership-2
@@ -16107,7 +16126,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, June 16, 1960, and note 90: 1, 2'
         - 'w.yang-shangkun-riji I, 519: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1559: 2'
-        - 'w.chen-yun-nianpu-xiuding III, 39: ?'
+        - 'w.chen-yun-nianpu-xiuding III, 39: 2'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:he-long, name:nie-rongzhen, name:luo-ruiqing, name:eisenhower-dwight-d, vis:only:prc, a:place:shanghai, a:place:quemoy, a:polity:roc]
     range_basis: record
     time_range:
@@ -17368,10 +17387,10 @@ entries:
         - 'w.brothers-in-arms 363: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 35–36: 1, 2, 7'
         - 'w.deng-xiaoping-nianpu-1904 III, 1565 n.1: 2, 7'
-        - 'w.lin-yunhui-wutuobang-yundong 579: ?'
         - 'w.kang-sheng-nianpu 276: 5, 6'
         - 'w.luthi-sino-soviet-split 169–70: 1, 2, 7'
         - 'w.danhui-1959-1973 21: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 579: 2'
     tags: [polity:prc, name:peng-zhen, name:kozlov-frol-r, vis:only:prc+ussr, name:liu-xiao, ok:note-substance, name:kang-sheng, a:place:moscow, a:place:peking]
     range_basis: record
     time_range:
@@ -18156,7 +18175,10 @@ entries:
     place: taipei
     thread: japan-and-korea-far-east
     also: [taiwan]
-    c: 'Eisenhower in Taipei: Chiang.{1} Quemoy shelled during the visit.{2} He speaks at a mass rally, at a state dinner and on leaving.{3} At the Taipei rally: the search for peaceful solutions does not lessen the U.S. determination to stand with Free China against aggression; the U.S. does not recognize the "warlike and tyrannical" Peking regime''s claim to speak for all Chinese, and holds the Republic of China its only rightful representative in the United Nations.{4} On June 17, as he sailed from Manila, mainland batteries fired a record 86,000 shells at Quemoy, which Peking radio called a "gesture of contempt and scorn" for Eisenhower and the U.S. He assures the Nationalists the U.S. stands with Taiwan "against any aggression" and holds them the "only rightful representative of China" at the UN; Hagerty says he told them the U.S. position on Quemoy and Matsu had not "changed an iota".{5}'
+    c: 'Eisenhower in Taipei: Chiang.{1} Quemoy shelled during the visit.{2} He speaks at a mass rally, at a state dinner and on leaving.{3} At the Taipei rally: the search for peaceful solutions does not lessen the U.S. determination to stand with Free China against aggression; the U.S. does not recognize the "warlike and tyrannical" Peking regime''s claim to speak for all Chinese, and holds the Republic of China its only rightful representative in the United Nations.{4} On June 17, as he sailed from Manila, mainland batteries fired a record 86,000 shells at Quemoy, which Peking radio called a "gesture of contempt and scorn" for Eisenhower and the U.S. He assures the Nationalists the U.S. stands with Taiwan "against any aggression" and holds them the "only rightful representative of China" at the UN;{6} Hagerty says he told them the U.S. position on Quemoy and Matsu had not "changed an iota".{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: 'Joint Statement Following Discussions With President Chiang Kai-shek, [1960–61 Pub. Papers 509](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=561) (June 19, 1960). FRUS 1958–60, XIX, docs. [336](https://history.state.gov/historicaldocuments/frus1958-60v19/d336), [337](https://history.state.gov/historicaldocuments/frus1958-60v19/d337). [[w.zedong-mao-zedong-nianpu]], IV, June 16, 1960, note 90 (the shelling, June 17 and 19); [[w.chang-friends-and-enemies]], 227 (Chiang to Eisenhower in Taipei: the theory of a Sino-Soviet split a Soviet trick to make the West believe in Moscow''s wish for détente and get Peking into the United Nations; if Mao opposed the Kremlin he would be overthrown); [[w.cq-weekly-report]], July 8, 1960, 1217; [[w.cq-weekly-report]], June 24, 1960, 1078; [[w.ddf-1960]], II, no. 144, 406 n.3 (the shelling in protest). [[w.beschloss-mayday]], 320. To check: Embassy, Taipei, to SecState, June 19, 1960, Eisenhower Library, WHO, Office of Staff Secretary, International Trips and Meetings, box 12 (cited by [[w.chang-friends-and-enemies]], 227 n.57). See [[cal.1960-06-12.japan-and-korea]]. Names: Eisenhower, Chiang Kai-shek, Hagerty.'
     src:
       c: cd79e9c5
@@ -18164,11 +18186,11 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=561: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v19/d336: 1, 2'
         - 'w.zedong-mao-zedong-nianpu IV, June 16, 1960, note 90: 2'
-        - 'w.chang-friends-and-enemies 227: ?'
         - 'w.cq-weekly-report July 8, 1960, 1217: 3, 4'
-        - 'w.cq-weekly-report June 24, 1960, 1078: 5'
-        - 'w.ddf-1960 II, no. 144, 406 n.3: ?'
+        - 'w.cq-weekly-report June 24, 1960, 1078: 6, 7'
         - 'w.beschloss-mayday 320: 2'
+        - 'w.chang-friends-and-enemies 227: 1'
+        - 'w.ddf-1960 II, no. 144, 406 n.3: 2, 6'
     tags: [name:eisenhower-dwight-d, name:chiang-kai-shek, name:hagerty-james-c, a:place:taipei, a:place:quemoy, a:polity:prc, a:place:peking, a:polity:roc, a:place:manila, a:place:matsu, a:polity:jp, ok:fields-time]
   - id: cal.1960-06-18.china-leadership
     when: June 18
@@ -18215,10 +18237,10 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, June 18, 1960: 1, 2, 6'
         - 'w.lengxi-shinian-lunzhan-1956-1966 278: 2'
         - 'w.yang-shangkun-riji I, 519: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1559: ?'
         - 'w.mao-zedong-zhuan V, ch. 66 n.43: 2'
         - 'via w.mao-zedong-zhuan V, ch.66 n.43: 2'
-        - 'w.lin-yunhui-wutuobang-yundong 556–59 n.95–96: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1559: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 556–59 n.95–96: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, a:place:shanghai, a:polity:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1960-06-18.china-industry
@@ -19153,7 +19175,7 @@ entries:
     place: bucharest
     thread: soviet-union
     also: [china-leadership, comecon, romania]
-    c: 'Bucharest.{1} The Romanian Workers'' Party''s third congress, June 20–25.{7} Khrushchev''s long speech is cheered;{8} Peng Zhen''s greeting, on the views of the three Lenin articles, is applauded by the hall and coldly met on the platform. The Chinese delegation is shut off: other delegations do not call, the Romanian liaison will not say where they stay, visits are not arranged.{9} Delegations of 46 countries'' parties are invited.{3} Kang Sheng is of the delegation.{4} On June 21 Khrushchev reaffirms peaceful coexistence, communism''s final triumph and détente despite Paris''s failure, has a passage on de Gaulle and Macmillan, and does not mention Algeria.{5} By the second tome of the French documents, in a speech of the 23rd he declares capitalism''s last hour struck, but only the mad and maniacs call for a second world war; many phrases imply quarrels among those present.{6}'
+    c: 'Bucharest.{1} The Romanian Workers'' Party''s third congress, June 20–25.{7} Khrushchev''s long speech is cheered;{8} Peng Zhen''s greeting, on the views of the three Lenin articles, is applauded by the hall and coldly met on the platform.{10} The Chinese delegation is shut off: other delegations do not call, the Romanian liaison will not say where they stay, visits are not arranged.{11} Delegations of 46 countries'' parties are invited.{3} Kang Sheng is of the delegation.{4} On June 21 Khrushchev reaffirms peaceful coexistence, communism''s final triumph and détente despite Paris''s failure, has a passage on de Gaulle and Macmillan, and does not mention Algeria.{5} By the second tome of the French documents, in a speech of the 23rd he declares capitalism''s last hour struck, but only the mad and maniacs call for a second world war; many phrases imply quarrels among those present.{6}'
     cut_from:
       '7': '2'
       '8': '2'
@@ -19161,25 +19183,27 @@ entries:
       '3': '2'
       '4': '2'
       '5': '2'
+      '10': '9'
+      '11': '9'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 280; [[w.westad-introduction]], 25 (the Romanian congress at Bucharest, June 20–25, 1960; Khrushchev decides at the last moment to lead the Soviet delegation and defend his line; his words on the two world systems and on Lenin); [[w.peng-zhen-nianpu-1902]], IV, 36 (June 20, 1960, 9 a.m. local time; Peng Zhen leads the delegation at the congress; the delegations or representatives of the parties of forty-six countries invited); [[w.guan-vietnamese-communists-relations-with]], 150 (a routine congress of a minor party at first; Hồ represented by Lê Duẩn. The Soviets circulate an eight-page letter on China''s shortcomings, the first detailed Soviet case against China for the bloc''s senior members: China has reneged on the 1957 Moscow Conference; Peng Zhen rebuts it and turns the charge back); [[w.chang-friends-and-enemies]], 215 (in June Khrushchev assails the Chinese party before the leading parties at the Romanian congress in Bucharest, most falling in line behind him); [[w.lin-yunhui-wutuobang-yundong]], 579–81 (the Romanian congress, June 20–25; the twelve parties'' meeting of June 24); [[w.kang-sheng-nianpu]], 276; [[w.ddf-1960]], I, no. 303, 916 and n.2. [[w.ddf-1960]], I, no. 299, 903 n.1. [[w.ddf-1960]], II, no. 10, 41 n.2; [[w.prezidium-tsk-kpss-1954]], I, 1076 n.2 (the editors); [[w.luthi-sino-soviet-split]], 170. [[w.ddf-1960]], II, no. 39, 133 n.3. Made public (the Chinese delegation''s isolation; the congress''s sittings were open): [[w.lengxi-shinian-lunzhan-1956-1966]], 280 (1999; copyright page seen: no 内部 mark). Check: DDF 1960, II, no. 10, 41 n.2, dates the speech it quotes June 23; the line has Khrushchev speak on June 21; one speech or two. Check: [[w.prezidium-tsk-kpss-1954]], I, 1076 n.2 and 1079 n.14, date the Romanian congress June 18–25; this entry has June 20–25. To check: [[w.china-and-the-soviet]], 19–20 (cited by [[w.westad-introduction]], 25 n.86); [[w.crankshaw-new-cold-war]], ch. 10 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72a); [[w.whiting-sino-soviet-split-in]] (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72b); Central Intelligence Agency, "The Sino-Soviet Dispute and Its Significance," Apr. 1, 1961, TS #142274-b (cited by Whiting) (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.72c); Agerpres in English, 19 June 1960, SWB/EE/C/11 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.73a); Bucharest Home Service, 23 June 1960, SWB/EE/370/C/23 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.73c); [[w.lengxi-shinian-lunzhan-1956-1966]], 280 (cited by [[w.luthi-sino-soviet-split]], 170 n.108). Names: Khrushchev, Peng Zhen, Kang Sheng, Macmillan. Check: the delegation''s account as relayed; Khrushchev''s speech date within the congress. Check: whether [[w.crankshaw-new-cold-war]], ch. 10 (1965), or [[w.china-and-the-soviet]], 19–20 (1985), tells of the Chinese delegation''s isolation; if so, Made public names each country: abroad, that work; in China, Wu Lengxi (1999).'
     src:
       c: f2874b90
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 280: 1, 7, 8, 9'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 280: 1, 7, 8, 10, 11'
         - 'w.westad-introduction 25: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 36: ?'
-        - 'w.guan-vietnamese-communists-relations-with 150: ?'
         - 'via x.1961-04-01.cia-sino-soviet-dispute-and-its-significance: ?'
         - 'via x.1960-06-19.agerpres-in-english-ee-c-11: ?'
-        - 'w.chang-friends-and-enemies 215: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 579–81: ?'
         - 'w.kang-sheng-nianpu 276: 3, 4'
         - 'w.ddf-1960 I, no. 303, 916 and n.2: 5'
-        - 'w.ddf-1960 I, no. 299, 903 n.1: 1, 7, 8, 9, 5'
+        - 'w.ddf-1960 I, no. 299, 903 n.1: 1, 7, 8, 10, 11, 5'
         - 'w.ddf-1960 II, no. 10, 41 n.2: 6'
         - 'w.prezidium-tsk-kpss-1954 I, 1076 n.2: 8'
-        - 'w.ddf-1960 II, no. 39, 133 n.3: 1, 7, 8, 9, 3, 4, 5, 6'
-        - 'w.luthi-sino-soviet-split 170: all'
+        - 'w.ddf-1960 II, no. 39, 133 n.3: 1, 7, 8, 10, 11, 3, 4, 5, 6'
+        - 'w.luthi-sino-soviet-split 170: 1, 7, 8, 10, 11, 3, 4, 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 36: 7, 10, 3'
+        - 'w.guan-vietnamese-communists-relations-with 150: 7'
+        - 'w.chang-friends-and-enemies 215: 1, 7'
+        - 'w.lin-yunhui-wutuobang-yundong 579–81: 7'
     tags: [polity:prc, name:khrushchev-nikita-s, name:peng-zhen, name:kang-sheng, a:place:bucharest, a:place:paris, a:polity:dz, ok:fields-time, name:macmillan-harold]
     aliases: [cal.1960-06-20.soviet-union-4]
   - id: cal.1960-06-20.china-leadership
@@ -21549,22 +21573,25 @@ entries:
     date: '1960-06-22'
     place: washington
     thread: japan-and-korea-treaty
-    c: 'Senate consents to the security treaty with Japan, [11 U.S.T. 1632](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-11-2/lltreaties-11-2.pdf#page=340), [373 U.N.T.S. 179](https://treaties.un.org/doc/Publication/UNTS/Volume%20373/v373.pdf#page=195), [90–2](https://voteview.com/rollcall/RS0860367).{1} In Japan the Diet''s approval complete June 19, the upper house not having voted.{2} June 23: ratifications exchanged in Tokyo, the treaty in force; Kishi announces he will resign.{3} CQ: Herter urged ratification without delay; Russell Long, Democrat of Louisiana, calls it "entirely a one-way street."{4} Richard Russell and Russell Long cast the only votes against; Olin Johnston is paired against. The treaty takes effect late June 22 by U.S. time; had Kishi fallen first, the 1951 pact would have stood until a new government exchanged ratifications.{5}'
+    c: 'Senate consents to the security treaty with Japan, [11 U.S.T. 1632](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-11-2/lltreaties-11-2.pdf#page=340), [373 U.N.T.S. 179](https://treaties.un.org/doc/Publication/UNTS/Volume%20373/v373.pdf#page=195), [90–2](https://voteview.com/rollcall/RS0860367).{1} In Japan the Diet''s approval complete June 19, the upper house not having voted.{2} June 23: ratifications exchanged in Tokyo, the treaty in force;{6} Kishi announces he will resign.{7} CQ: Herter urged ratification without delay; Russell Long, Democrat of Louisiana, calls it "entirely a one-way street."{4} Richard Russell and Russell Long cast the only votes against; Olin Johnston is paired against. The treaty takes effect late June 22 by U.S. time; had Kishi fallen first, the 1951 pact would have stood until a new government exchanged ratifications.{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
     n: '[FRUS 1958–60, XVIII, doc. 185](https://history.state.gov/historicaldocuments/frus1958-60v18/d185) (MacArthur to Herter, June 17: Kishi, the treaty to be "ratified by upper house automatically at midnight of June 18," an affirmative vote possible). Senate Exec. E, 86th Cong., 2d Sess. [FRUS 1958–60, XVIII, doc. 190](https://history.state.gov/historicaldocuments/frus1958-60v18/d190) (MacArthur, June 24). [[w.watson-into-the-missile-age]], 639 (the U.S. Senate "followed suit on 22 June and the treaty took effect the next day"; not the vote, the citations, the exchange of ratifications in Tokyo or Kishi); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 1. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 5. [[w.cq-weekly-report]], June 24, 1960, 1077. [[w.cq-weekly-report]], June 24, 1960, 1113. Check: CQ (Sept. 23, 1960, pt. II, 5) has the instruments exchanged June 22 and Kishi announcing new elections. Check: CQ has Kishi announcing that he would dissolve his government and call an election, probably in the fall, rather than resign. See [[cal.1960-01-19.japan-and-korea]]. Names: Kishi, Herter, Long, Russell, Long, Johnston.'
     src:
       c: 87afd427
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d190: 1, 2, 3'
-        - 'w.watson-into-the-missile-age 639: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d190: 1, 2, 6, 7'
         - 'https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-11-2/lltreaties-11-2.pdf#page=340: 1'
         - 'https://treaties.un.org/doc/Publication/UNTS/Volume%20373/v373.pdf#page=195: 1'
         - 'https://voteview.com/rollcall/RS0860367: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d185: ?'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 1: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 5: 1, 4'
         - 'w.cq-weekly-report June 24, 1960, 1077: 1, 5'
         - 'w.cq-weekly-report June 24, 1960, 1113: 1'
+        - 'w.watson-into-the-missile-age 639: 1, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d185: 2'
     tags: [name:kishi-nobusuke, name:herter-christian-a, name:long-russell-b, name:russell-richard-b, name:johnston-olin-d, a:polity:jp, a:place:tokyo, a:place:louisiana]
     short: the Senate's consent
     variants:
@@ -21684,19 +21711,26 @@ entries:
     place: bucharest
     thread: soviet-union
     also: [china-leadership, india]
-    c: 'Bucharest.{1} Khrushchev receives the Chinese delegation, after delay, for six hours, most of it his reproaches;{2} the delegation, by plan, lets him speak. By its cable: the great leap leaves people without trousers; the hundred flowers; Stalin''s coffin to Peking; "east wind"; Genghis Khan; the India conflict China''s own doing, the Soviet neutral statement a help; Indonesia China''s fault. The delegation concludes the meeting is to attack China.{3} Kang Sheng 康生 attends.{4}'
+    c: 'Bucharest.{1} Khrushchev receives the Chinese delegation, after delay, for six hours, most of it his reproaches;{2} the delegation, by plan, lets him speak.{5} By its cable: the great leap leaves people without trousers; the hundred flowers;{6} Stalin''s coffin to Peking; "east wind"; Genghis Khan;{8} the India conflict China''s own doing, the Soviet neutral statement a help;{9} Indonesia China''s fault. The delegation concludes the meeting is to attack China.{10} Kang Sheng 康生 attends.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '3'
+      '8': '7'
+      '9': '7'
+      '10': '7'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 280–81; [[w.mao-zedong-zhuan]], V, ch. 66 (June 22, six hours with Khrushchev at Bucharest, most of it his reproaches). [[w.peng-zhen-nianpu-1902]], IV, 37 (June 22, 1960, evening; Peng Zhen''s talk with Khrushchev, six hours, most of it Khrushchev''s charges against the Chinese party; asked how the meeting of the 24th is to go, Khrushchev: the Soviet delegation has a paper of views on the Chinese party to hand round there, and will propose a short communiqué or resolution; Peng: too hurried); [[w.lin-yunhui-wutuobang-yundong]], 579–80 (June 22: Khrushchev meets the Chinese delegation); [[w.qian-xiangli-lishi-de-bianju]], 433–34 n.1 (Khrushchev''s six-hour meeting with the Chinese delegation at Bucharest; his charges on the Hundred Flowers, the Great Leap and the Sino-Indian border clash; Wu Lengxi, *Shinian lunzhan*, I, 264–65); [[w.kang-sheng-nianpu]], 276; [[w.luthi-sino-soviet-split]], 170; [[w.danhui-1959-1973]], 22. Made public: 1999. Names: Khrushchev, Peng Zhen, Kang Sheng. Check: the delegation''s account as Wu gives it.'
     src:
       c: 3808de08
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 280–81: 1, 2, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 280–81: 1, 2, 5, 6, 8, 9, 10'
         - 'w.mao-zedong-zhuan V, ch. 66: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 37: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 579–80: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 433–34 n.1: ?'
         - 'w.kang-sheng-nianpu 276: 4'
-        - 'w.luthi-sino-soviet-split 170: 1, 2, 3, 4'
+        - 'w.luthi-sino-soviet-split 170: 1, 2, 5, 6, 8, 9, 10, 4'
         - 'w.danhui-1959-1973 22: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 37: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 579–80: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 433–34 n.1: 1, 2, 6, 9'
     tags: [polity:prc, name:khrushchev-nikita-s, name:peng-zhen, vis:only:prc+ussr, name:kang-sheng, a:place:bucharest, a:place:peking, a:polity:in, a:polity:prc, a:polity:id]
     time_range:
       - 1960-06-22T17:00Z
@@ -22874,20 +22908,23 @@ entries:
     place: bucharest
     thread: soviet-union
     also: [china-leadership]
-    c: Bucharest, morning.{1} The Soviet delegation hands Peng Zhen's delegation the CPSU Central Committee's letter, dated June 21, in seven parts (the era; war and peace; peaceful coexistence; forms of transition; international mass organizations; China's breaches of the Declarations; unity).{2} The same text had gone to the other parties as a "notification" on June 21, before the Chinese had it, by the Vietnamese, Korean and Albanian delegations' word. A draft communique follows, for discussion on the 24th.{3} The delegation cables the points. Andropov delivers the letter, and Peng attacks it.{4}
+    c: Bucharest, morning.{1} The Soviet delegation hands Peng Zhen's delegation the CPSU Central Committee's letter, dated June 21, in seven parts (the era; war and peace; peaceful coexistence; forms of transition; international mass organizations; China's breaches of the Declarations; unity).{2} The same text had gone to the other parties as a "notification" on June 21, before the Chinese had it, by the Vietnamese, Korean and Albanian delegations' word.{5} A draft communique follows, for discussion on the 24th.{6} The delegation cables the points. Andropov delivers the letter, and Peng attacks it.{4}
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 281–83, 285 ("the morning of the 23rd", 285); [[w.yang-jisheng-mubei]], II, 1150 (on the eve of the talks the Soviet delegation suddenly hands round the CPSU''s notification of June 21 to the Chinese Central Committee, a full attack on the Chinese party); [[w.westad-introduction]], 25 (the Soviets circulate among the delegations a letter to the CCP Central Committee setting out the Soviet case and complaining of Chinese factionalism); [[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: the CPSU "disseminated the Informational Note" of its Central Committee against the CCP); [[w.peng-zhen-nianpu-1902]], IV, 37–38; [[w.lin-yunhui-wutuobang-yundong]], 580 (the CPSU delegation''s letter of seven parts criticizing the three Lenin articles); [[w.taubman-khrushchev]], 470; [[w.luthi-sino-soviet-split]], 170; [[w.danhui-1959-1973]], 22. Made public: 1999. Check: the Peng Zhen chronology puts the handing over at 3 p.m., the letter dated June 21 and delivered two days later; the draft communiqué at 7 p.m. ([[w.peng-zhen-nianpu-1902]], IV, 37–38). Check: the Kang Sheng nianpu (276) has Andropov hand the letter over at 3 p.m. To check: [[w.china-and-the-soviet]], 19–20 (cited by [[w.westad-introduction]], 25 n.86). Names: Peng Zhen, Andropov.'
     src:
       c: 554f6163
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 281–83, 285: 1, 2, 3, 4'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 281–83, 285: 1, 2, 5, 6, 4'
         - 'w.yang-jisheng-mubei II, 1150: 2'
-        - 'w.westad-introduction 25: ?'
-        - 'w.brothers-in-arms 381: ?'
         - 'via x.1963-07-05.records-cpsu-ccp-delegations: ?'
         - 'w.lin-yunhui-wutuobang-yundong 580: 2'
-        - 'w.luthi-sino-soviet-split 170: 1, 2, 3, 4'
+        - 'w.luthi-sino-soviet-split 170: 1, 2, 5, 6, 4'
         - 'w.danhui-1959-1973 22: 2'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+ussr, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn@3, vis:only:prc@4, name:andropov-yuriy-vladimirovich, ok:note-substance, a:place:bucharest, a:polity:prc, a:polity:al]
+        - 'w.westad-introduction 25: 2, 5'
+        - 'w.brothers-in-arms 381: 5'
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+ussr, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn@5.6, vis:only:prc@4, name:andropov-yuriy-vladimirovich, ok:note-substance, a:place:bucharest, a:polity:prc, a:polity:al]
     time_range:
       - 1960-06-23T04:00Z
       - 1960-06-23T10:00Z
@@ -23635,15 +23672,18 @@ entries:
     date: '1960-06-23'
     place: washington
     thread: congress
-    c: 'The House, [235–164](https://voteview.com/rollcall/RH0860153), takes Hoffman''s motion to accept the Senate''s removal from the Treasury–Post Office bill, H.R. 10569, of a provision urging delivery of franked mail to "Occupant" in cities.{1} The vote completes the $4,841,914,000 bill; the motion had first failed, 90–112 standing. Passman: the provision only told Summerfield Congress wants a word; Marguerite Church calls it an "exclusive and expensive" privilege.{2} The bill is $55,939,000 under the Administration''s requests, $45.5 million of it cut from the Post Office: $832,849,000 for the Treasury, $4,007,500,000 for the Post Office and $1,565,000 for the Tax Court.{3} Outside the bill the Treasury expects to spend an estimated $9,625,421,245 in fiscal 1961 under permanent appropriations, almost all interest on the debt.{4}'
+    c: 'The House, [235–164](https://voteview.com/rollcall/RH0860153), takes Hoffman''s motion to accept the Senate''s removal from the Treasury–Post Office bill, H.R. 10569, of a provision urging delivery of franked mail to "Occupant" in cities.{1} The vote completes the $4,841,914,000 bill;{5} the motion had first failed, 90–112 standing. Passman: the provision only told Summerfield Congress wants a word; Marguerite Church calls it an "exclusive and expensive" privilege.{6} The bill is $55,939,000 under the Administration''s requests, $45.5 million of it cut from the Post Office: $832,849,000 for the Treasury, $4,007,500,000 for the Post Office and $1,565,000 for the Tax Court.{3} Outside the bill the Treasury expects to spend an estimated $9,625,421,245 in fiscal 1961 under permanent appropriations, almost all interest on the debt.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1174; [[w.cq-weekly-report]], July 1, 1960, 1132 (CQ, 1132, has the motion that failed standing the same one the roll call carried, to accept the Senate''s amendment); [[w.cq-weekly-report]], July 1, 1960, 1132; [[w.cq-weekly-report]], Dec. 6, 1963, 2135 (the clearing, June 23). Names: Hoffman, Passman, Summerfield, Church.'
     src:
       c: a6632dd0
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1174: 1'
         - 'https://voteview.com/rollcall/RH0860153: 1'
-        - 'w.cq-weekly-report July 1, 1960, 1132: 2, 3, 4, date'
-        - 'w.cq-weekly-report Dec. 6, 1963, 2135: ?'
+        - 'w.cq-weekly-report July 1, 1960, 1132: 5, 6, 3, 4, date'
+        - 'w.cq-weekly-report Dec. 6, 1963, 2135: 5'
     tags: [name:hoffman-clare-e, name:passman-otto-e, name:summerfield-arthur-e, name:church-marguerite-s]
   - id: cal.1960-06-23.economy
     when: June 23
@@ -23967,11 +24007,13 @@ entries:
     place: bucharest
     thread: soviet-union
     also: [china-leadership, comecon, romania, east-germany]
-    c: 'Bucharest, morning.{1} The twelve parties'' "talks," Gheorghiu-Dej presiding, turn on China from the CPSU notice;{2} Bulgarian, Czechoslovak and East German delegates the sharpest, the Albanians, Koreans and Vietnamese against such a meeting.{3} Khrushchev''s closing attack.{4} Peng Zhen answers him alone, on Khrushchev''s own words, and objects to a communique not announced beforehand;{9} Khrushchev demands signature;{10} a half-hour recess; Gheorghiu-Dej calls on China for unity.{11} That night the delegation cables Peking, inclined to sign with a statement.{6} Poland''s and Mongolia''s delegates speak mildly.{7} The Chinese delegation''s statement: the two parties have serious differences, one finger of ten but not trifling, chiefly on five matters: the era; war and peace; peaceful transition; the unity of the parties on Marxism–Leninism; the Sino-Indian border and the World Federation of Trade Unions council. It faults the pressure to sign the draft communiqué at once and asks that the meeting be lengthened two or three days, 48 hours at least; the demand is not accepted.{8}'
+    c: 'Bucharest, morning.{1} The twelve parties'' "talks," Gheorghiu-Dej presiding, turn on China from the CPSU notice;{2} Bulgarian, Czechoslovak and East German delegates the sharpest, the Albanians, Koreans and Vietnamese against such a meeting.{3} Khrushchev''s closing attack.{4} Peng Zhen answers him alone, on Khrushchev''s own words, and objects to a communique not announced beforehand;{9} Khrushchev demands signature;{10} a half-hour recess; Gheorghiu-Dej calls on China for unity.{11} That night the delegation cables Peking, inclined to sign with a statement.{6} Poland''s and Mongolia''s delegates speak mildly.{7} The Chinese delegation''s statement: the two parties have serious differences, one finger of ten but not trifling, chiefly on five matters: the era; war and peace; peaceful transition; the unity of the parties on Marxism–Leninism; the Sino-Indian border and the World Federation of Trade Unions council. It faults the pressure to sign the draft communiqué at once and asks that the meeting be lengthened two or three days, 48 hours at least;{12} the demand is not accepted.{13}'
     cut_from:
       '9': '5'
       '10': '5'
       '11': '5'
+      '12': '8'
+      '13': '8'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 285–88 ("the morning of the 24th", 285); [[w.yang-jisheng-mubei]], II, 1150 (June 24, the communist and workers'' parties of the socialist countries in talks at Bucharest, Peng Zhen leading the Chinese delegation; Khrushchev leads the criticism of the Chinese party''s line); [[w.westad-introduction]], 25 (losing his temper at a small session of party heads, Khrushchev calls Mao "an ultra-leftist, an ultra-dogmatist, indeed, a left revisionist"; no day given); [[w.peng-zhen-nianpu-1902]], IV, 38–39 (June 24, 1960; Peng Zhen leads the delegation at the first meeting of the twelve parties'' delegations, Gheorghiu-Dej presiding, Khrushchev leading the Soviet delegation; Peng asks whether it is to exchange views as the CPSU''s letter of June 7 proposed or to condemn the Chinese party; Khrushchev: views; after the Bulgarian and Czech speakers Peng names five differences (the epoch; war and peace, disarmament no line for revolution; peaceful transition; unity on Marxism–Leninism; the Indian border and the WFTU council), "one finger of ten" but not trivial; a surprise attack, the delegation not authorized to sign; when Khrushchev calls the ten others by name, Peng: no vote possible today, not their responsibility; asks two or three days more, at least forty-eight hours, to ask the Center); [[w.guan-vietnamese-communists-relations-with]], 150 (the communiqué of June 24 hides the bloc''s differences, reaffirms the 1957 Moscow declaration and peace manifesto; a conference of all parties at Moscow in November 1960 to settle them); [[w.lin-yunhui-wutuobang-yundong]], 580 (the twelve parties'' meeting, morning of June 24: the attack on China; Peng Zhen''s reply; the Soviet draft communique, whether to sign referred to the Center); [[w.lin-yunhui-wutuobang-yundong]], 580; [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.kang-sheng-nianpu]], 277; [[w.ddf-1962]], I, no. 161, 524; [[w.prezidium-tsk-kpss-1954]], I, 1076 n.2 (the editors); [[w.prezidium-tsk-kpss-1954]], III, 983 n.6 (of no. 218) (the Bucharest meeting and its communiqué). [[w.beschloss-crisis-years]], 43 (the Chinese denounce Khrushchev to his face); [[w.luthi-sino-soviet-split]], 171; [[w.danhui-1959-1973]], 23; [[w.danhui-1959-1973]], 53. Made public: 1999. Check: the Albanians alone: Li and Xia have every party but Albania''s back the CPSU ([[w.danhui-1959-1973]], 22). Check: Li and Xia, 74: only the Albanian, Indonesian and Japanese parties supported the CCP there. Check: Lüthi, 171, has the delegation balk at signing that evening. To check: [[w.china-and-the-soviet]], 20 (cited by [[w.westad-introduction]], 25 n.87); "Zusammenkunft der Delegationen der KPdSU und der KPCh im Juli 1963," raw translation, SAPMO-BArch, DY J IV 2/201, Aktenband 696, 128–30 (cited by [[w.westad-introduction]], 25 n.87). See [[cal.1960-06-23.soviet-union]]. Names: Khrushchev, Peng Zhen. Check: the account is the delegation''s, by cable and later telling.'
     src:
       c: 5ecf4c97
@@ -23980,18 +24022,18 @@ entries:
         - 'w.yang-jisheng-mubei II, 1150: 2, 4'
         - 'w.westad-introduction 25: ?'
         - 'via x.1963-07.cpsu-ccp-meetings-rohuebersetzung-sapmo: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 38–39: ?'
         - 'w.guan-vietnamese-communists-relations-with 150: ?'
         - 'w.lin-yunhui-wutuobang-yundong 580: 7'
         - 'w.qian-xiangli-lishi-de-bianju 245: 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1076 n.2: 2'
         - 'w.prezidium-tsk-kpss-1954 III, 983 n.6: ?'
-        - 'w.kang-sheng-nianpu 277: 8'
-        - 'w.ddf-1962 I, no. 161, 524: 1, 2, 3, 4, 9, 10, 11, 6, 7, 8'
+        - 'w.kang-sheng-nianpu 277: 12, 13'
+        - 'w.ddf-1962 I, no. 161, 524: 1, 2, 3, 4, 9, 10, 11, 6, 7, 12, 13'
         - 'w.beschloss-crisis-years 43: 1, 9, 10, 11'
         - 'w.luthi-sino-soviet-split 171: 1, 2, 3, 6, 9, 10, 11'
         - 'w.danhui-1959-1973 23: 10'
         - 'w.danhui-1959-1973 53: 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 38–39: 1, 2, 9, 10, 12'
     gloss:
       title: Commentary
       text:
@@ -25980,11 +26022,11 @@ entries:
       c: ccc96e61
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 291–93: 5, 6, 7, 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 39: ?'
         - 'w.lin-yunhui-wutuobang-yundong 581: 3'
         - 'w.kang-sheng-nianpu 277: 4'
         - 'w.luthi-sino-soviet-split 171: 5, 6, 7, 2, 3, 4'
         - 'w.danhui-1959-1973 23: 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 39: 5, 6, 7'
     tags: [polity:prc, name:peng-zhen, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn, vis:only:prc@2, name:kang-sheng, a:place:bucharest, a:polity:prc, a:polity:ussr]
     time_range:
       - 1960-06-25T04:00Z
@@ -27050,10 +27092,16 @@ entries:
     thread: testing
     follows:
       - cal.1960-06-27.testing-8
-    c: 'Geneva.{3} The five Communist delegations walk out of the Ten-Nation Disarmament Committee before the American plan is tabled.{4} The Pole in the chair recognizes Zorin, who reads his statement; a satellite delegation follows, and they leave while the West insists the conference go on. Ormsby-Gore, next in order, takes the chair; Eaton files the plan as it came from Washington, the other Western delegations endorsing it. Moch: the conference, convened by the Four Foreign Ministers, cannot be ended by one of them. Adjourned to the next day. The press, called in, hears the Western statements.{2} The same day the Soviet Union asks the United Nations to put disarmament on the General Assembly''s agenda for the session from Sept. 20. CQ: the American plan provides no withdrawal from bases in any early stage and puts off the end of production and destruction of missiles and mass-death weapons to a third stage.{5} The Soviet Union, which leaves the committee with its satellites, demands that it be raised to fifteen, five Western, five communist and five neutral states, on the troika principle.{6} Zorin: the Western powers, presenting control without disarmament, have led the talks to a dead end and do not mean to negotiate seriously; he refers the question to the ordinary General Assembly of September and October.{7}'
+    c: 'Geneva.{3} The five Communist delegations walk out of the Ten-Nation Disarmament Committee before the American plan is tabled.{4} The Pole in the chair recognizes Zorin, who reads his statement;{10} a satellite delegation follows, and they leave while the West insists the conference go on.{12} Ormsby-Gore, next in order, takes the chair; Eaton files the plan as it came from Washington, the other Western delegations endorsing it.{13} Moch: the conference, convened by the Four Foreign Ministers, cannot be ended by one of them. Adjourned to the next day. The press, called in, hears the Western statements.{9} The same day the Soviet Union asks the United Nations to put disarmament on the General Assembly''s agenda for the session from Sept. 20. CQ: the American plan provides no withdrawal from bases in any early stage and puts off the end of production and destruction of missiles and mass-death weapons to a third stage.{5} The Soviet Union, which leaves the committee with its satellites, demands that it be raised to fifteen, five Western, five communist and five neutral states, on the troika principle.{6} Zorin: the Western powers, presenting control without disarmament, have led the talks to a dead end and do not mean to negotiate seriously; he refers the question to the ordinary General Assembly of September and October.{7}'
     cut_from:
       '3': '1'
       '4': '1'
+      '8': '2'
+      '9': '2'
+      '10': '8'
+      '11': '8'
+      '12': '11'
+      '13': '11'
     n: '[FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton to Herter by telephone, 9:15 a.m. Washington time); [FRUS 1958–60, III, microfiche supp., doc. 587](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d587) (the delegation''s report). [[w.watson-into-the-missile-age]], 725; [[w.guan-vietnamese-communists-relations-with]], 147 (the ten-nation disarmament talks at Geneva broken off June 27, 1960; by INR, one sign of a harder Soviet line after the summit); [[w.department-of-state-bulletin]], Nov. 14, 1960, 761 (Wadsworth''s account, Oct. 19: the Polish chairman recognized the five Soviet-bloc delegations in turn, refused the Western delegates the floor, and the five walked out; Ormsby-Gore took the chair and the U.S. proposals were submitted). [[w.department-of-state-bulletin]], Sept. 5, 1960, 380 (Lodge, Aug. 16: the Polish representative in the chair refused the Allied delegates the right to speak; the conference continued under the United Kingdom representative and the U.S. proposal was submitted). [[w.aapd-1961]], no. 29, 119 n.3. [[w.cq-weekly-report]], July 8, 1960, 1197; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3; [[w.ddf-1962]], I, no. 16, 35. [[w.akten-zur-auswartigen-politik]], no. 239, 1070 n.11. [[w.ddf-1960]], I, no. 298, 900–01. [[w.ddf-1960]], II, no. 6, 12 n.2. [[w.prezidium-tsk-kpss-1954]], III, 978 n.4 (the walkout; the committee sat Mar. 15–Apr. 29 and June 7–27); [[w.ddf-1960]], II, no. 143, 403 n.4; [[w.beschloss-crisis-years]], 23; [[w.ddf-1960]], II, no. 295, 793. [[w.beschloss-mayday]], 321. The order: after [[cal.1960-06-27.testing-8]], [FRUS 1958–60, III, microfiche supp., doc. 574](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574) (Eaton spoke to Zorin "before the meeting"). Check: [[w.beschloss-mayday]], 321 calls what the Soviets walked out of on June 27 at Geneva the test ban talks. To check: [[w.divine-eisenhower-and-the-cold]]; [[w.hitchcock-age-of-eisenhower]]; [[w.documents-on-disarmament-1960]], 126–36, and the [*New York Times*, June 28, 1960](https://timesmachine.nytimes.com/timesmachine/1960/06/28/issue.html) (cited by [[w.watson-into-the-missile-age]], 725 n.193); Department of State, Bureau of Intelligence and Research, Intelligence Report no. 8306, July 21, 1960 (cited by [[w.guan-vietnamese-communists-relations-with]], 147 n.60). Names: Moch, Ormsby-Gore, Zorin, Eaton.'
     src:
       c: ac9d5b61
@@ -27062,22 +27110,22 @@ entries:
         - 'w.watson-into-the-missile-age 725: 3, 4'
         - 'via w.watson-into-the-missile-age 725 n.193a: 3, 4'
         - 'via w.watson-into-the-missile-age 725 n.193b: 3, 4'
-        - 'w.guan-vietnamese-communists-relations-with 147: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574: 2'
-        - 'w.department-of-state-bulletin Nov. 14, 1960, 761: ?'
-        - 'w.department-of-state-bulletin Sept. 5, 1960, 380: ?'
-        - 'w.aapd-1961 no. 29, 119 n.3: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d574: 10, 12, 13, 9'
+        - 'w.aapd-1961 no. 29, 119 n.3: 10, 12, 13, 9, 3, 4'
         - 'w.cq-weekly-report July 8, 1960, 1197: 4, 5'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 4'
         - 'w.ddf-1962 I, no. 16, 35: 6'
-        - 'w.akten-zur-auswartigen-politik no. 239, 1070 n.11: 2, 3, 4, 5, 6'
+        - 'w.akten-zur-auswartigen-politik no. 239, 1070 n.11: 10, 12, 13, 9, 3, 4, 5, 6'
         - 'w.ddf-1960 I, no. 298, 900–01: 7'
-        - 'w.ddf-1960 II, no. 6, 12 n.2: 2, 3, 4, 7'
-        - 'w.prezidium-tsk-kpss-1954 III, 978 n.4: ?'
+        - 'w.ddf-1960 II, no. 6, 12 n.2: 10, 12, 13, 9, 3, 4, 7'
         - 'w.beschloss-crisis-years 23: 3, 4'
-        - 'w.ddf-1960 II, no. 143, 403 n.4: 3, 4, 2, 5, 6, 7'
+        - 'w.ddf-1960 II, no. 143, 403 n.4: 3, 4, 10, 12, 13, 9, 5, 6, 7'
         - 'w.beschloss-mayday 321: 4'
-        - 'w.ddf-1960 II, no. 295, 793: 3, 4, 2, 5, 6, 7'
+        - 'w.ddf-1960 II, no. 295, 793: 3, 4, 10, 12, 13, 9, 5, 6, 7'
+        - 'w.guan-vietnamese-communists-relations-with 147: 3, 4'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 761: 4, 10, 12, 13'
+        - 'w.department-of-state-bulletin Sept. 5, 1960, 380: 10, 13'
+        - 'w.prezidium-tsk-kpss-1954 III, 978 n.4: 4'
     tags: [name:moch-jules, name:ormsby-gore-david, name:zorin-valerian, name:eaton-frederick-m, a:place:geneva, a:place:washington, a:polity:ussr]
     time_range:
       - 1960-06-27T08:00Z
@@ -27454,8 +27502,8 @@ entries:
     src:
       c: '52232966'
       rows:
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIV, 363: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 281: 2'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIV, 363: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-06-27.cuba-4
     when: June 27
@@ -28597,13 +28645,13 @@ entries:
         - 'w.gellman-campaign-of-the-century 110, 116: 8, 9, 2, 7'
         - 'via w.gellman-campaign-of-the-century 116 n.48a: 8'
         - 'via w.gellman-campaign-of-the-century 116 n.48b: 8'
-        - 'via w.gellman-campaign-of-the-century 116 n.48c: A, H'
-        - 'via w.gellman-campaign-of-the-century 116 n.48d: A, H'
         - 'via w.gellman-campaign-of-the-century 116 n.51a: 9, 7'
         - 'via w.gellman-campaign-of-the-century 116 n.51b: 9, 7'
         - 'via w.gellman-campaign-of-the-century 116 n.51c: 9, 7'
         - 'via w.gellman-campaign-of-the-century 116 n.51d: 9, 7'
         - 'via w.gellman-campaign-of-the-century 116 n.51e: 9, 7'
+        - 'via w.gellman-campaign-of-the-century 116 n.48c: 8, 5'
+        - 'via w.gellman-campaign-of-the-century 116 n.48d: 8, 5'
     tags: [special:1960-06-28-s-ND-1, name:burdick-quentin-n, name:davis-john-e, a:place:north-dakota, name:benson-ezra-taft, name:langer-william-l]
     short: Burdick for Langer, by 1,118 votes
     time_range:
@@ -28767,11 +28815,11 @@ entries:
       c: 01d9e48b
       rows:
         - 'w.yang-shangkun-riji I, 522: 1, 2, 3'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1562: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 42: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 581: ?'
         - 'via w.kang-sheng-nianpu 277 n.1176: 4'
         - 'w.kang-sheng-nianpu 277: 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 42: 1, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1562: 1, 4'
+        - 'w.lin-yunhui-wutuobang-yundong 581: 1, 2'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, name:yang-shangkun, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:place:bucharest]
     time_zone: Asia/Shanghai
     variants:
@@ -30800,7 +30848,6 @@ entries:
         - 'w.bissell-reflections-of-a-cold 142: 1, 4'
         - 'w.ball-past-has-another-pattern 226–27: 2'
         - 'w.sen-church-alleged-assassination-plots 13–14: 2'
-        - 'w.ddf-1960 I, no. 55, 140 n.2: ?'
         - 'w.cq-weekly-report July 15, 1960, 1260: 6'
         - 'w.akten-zur-auswartigen-politik no. 35, 195 n.11: 1, 2, 3, 4, 5'
         - 'w.gaulle-discours-et-messages-5 1969 n.20: 1, 2, 3, 4, 5'
@@ -30811,6 +30858,7 @@ entries:
         - 'w.ddf-1960 II, no. 17, 57 n.4: 1, 2, 3, 4, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1077 n.5: 1'
         - 'w.ddf-1962 II, no. 200, 548 n.1: 1, 2, 3, 4, 5, 6'
+        - 'w.ddf-1960 I, no. 55, 140 n.2: 1'
     tags: [name:lumumba-patrice, name:kasavubu-joseph, name:tshombe-moise, name:murphy-robert-d, name:eisenhower-dwight-d, name:baudouin, a:polity:zr, a:place:leopoldville, a:place:katanga, a:place:washington]
     short: independence
     variants:
@@ -31379,16 +31427,21 @@ entries:
     thread: republican-party-congress
     follows:
       - cal.1960-06-30.jobs-and-wages-2
-    c: 'Senate Republican conference, 9:22 to 10:55 a.m., twenty-four present, called by Dirksen. The recess: no party position; each on his own. Aiken reports no interest in the committee on assignments by seniority; closed for the session.{2} Dirksen reads excerpts from the veto.{4} On Eisenhower''s veto of the pay bill Dirksen says the President is right but the Senate will not sustain it; put over to August, the vote might go otherwise. The conference concludes it cannot be deferred.{3}'
+    c: 'Senate Republican conference, 9:22 to 10:55 a.m., twenty-four present, called by Dirksen.{5} The recess: no party position;{6} each on his own. Aiken reports no interest in the committee on assignments by seniority; closed for the session.{7} Dirksen reads excerpts from the veto.{4} On Eisenhower''s veto of the pay bill Dirksen says the President is right but the Senate will not sustain it;{8} put over to August, the vote might go otherwise. The conference concludes it cannot be deferred.{9}'
     cut_from:
       '2': '1'
       '3': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+      '8': '3'
+      '9': '3'
     n: '[[w.wolff-minutes-of-the-senate]], 864–66 (the recess, 865; the veto, 866); [[w.wolff-minutes-of-the-senate]], 866. Names: Dirksen, Aiken, Eisenhower.'
     src:
       c: 2bb1a01c
       rows:
-        - 'w.wolff-minutes-of-the-senate 864–66: ?'
         - 'w.wolff-minutes-of-the-senate 866: 4'
+        - 'w.wolff-minutes-of-the-senate 864–66: 6, 4, 8'
     tags: [name:dirksen-everett, name:aiken-george-d, name:eisenhower-dwight-d]
     time_range:
       - 1960-06-30T13:22Z
@@ -31473,10 +31526,10 @@ entries:
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 298–300: 1, 2'
         - 'w.yang-shangkun-riji I, 523: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1563: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 43: ?'
         - 'w.lin-yunhui-wutuobang-yundong 581 n.133: 1, 2'
         - 'w.kang-sheng-nianpu 278: 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 43: 1, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1563: 1, 3'
     tags: [polity:prc, name:mao-zedong, name:peng-zhen, vis:only:prc, name:kang-sheng, name:wu-xiuquan, name:liu-shaoqi, a:place:bucharest, a:polity:prc, a:place:beidaihe, a:polity:ussr]
     variants:
       - unit: '1'
@@ -33160,9 +33213,9 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 1'
         - 'w.gaulle-lettres-notes-et-carnets 371–73: 2'
         - 'w.gaulle-lettres-notes-et-carnets 371: 3'
-        - 'w.ddf-1962 I, no. 60, 182 n.2: ?'
         - 'w.ddf-1960 I, no. 295, 895 n.1: 1, 2, 3'
         - 'w.ddf-1960 II, no. 12, 46 n.3: 1, 2, 3'
+        - 'w.ddf-1962 I, no. 60, 182 n.2: date'
     tags: [ok:fields-place, name:de-gaulle-charles, name:khrushchev-nikita-s, a:polity:fr, a:place:paris, a:place:rambouillet, a:place:geneva]
   - id: cal.1960-06.american-indians
     when: June

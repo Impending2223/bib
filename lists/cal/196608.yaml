@@ -215,9 +215,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 186–89, 187 n.5, 188 n.6, 189 n.7: 1, 2, 3, 4, 5, 8'
         - 'w.peng-dehuai-nianpu 796: 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 647: 2, 5'
-        - 'w.zhisui-private-life-of-chairman 471–72: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.131: 2'
         - 'w.luthi-sino-soviet-split 298: 2'
+        - 'w.zhisui-private-life-of-chairman 471–72: 2'
     tags: [name:mao-zedong, name:deng-xiaoping, name:liu-shaoqi, polity:prc, vis:only:prc, name:zhou-enlai, name:zhu-de, name:ye-jianying, name:nie-yuanzi, ok:note-substance, a:place:peking]
     variants:
       - unit: '8'
@@ -668,14 +668,17 @@ entries:
     place: idaho
     thread: governors
     also: [elections-1966]
-    c: 'Idaho''s primary.{1} Republican, for governor: Samuelson, a State senator, over Smylie, governor since 1955, 52,891 to 33,753, 61.0 percent. Democratic: Herndon over Andrus, 28,926 to 27,649, 40.8 percent; Dee 14,409, 20.3 percent.{2}'
+    c: 'Idaho''s primary.{1} Republican, for governor: Samuelson, a State senator, over Smylie, governor since 1955, 52,891 to 33,753, 61.0 percent.{3} Democratic: Herndon over Andrus, 28,926 to 27,649, 40.8 percent; Dee 14,409, 20.3 percent.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: 'Votes: [Wikipedia, "1966 Idaho gubernatorial election"](https://en.wikipedia.org/wiki/1966_Idaho_gubernatorial_election), from CQ''s *Guide to U.S. Elections*; Check: Idaho''s abstract of votes. [[w.peirce-mountain-states-of-america]], 139–40 (Samuelson, a right-wing State senator, over Smylie, 61 percent; the Democrats'' three-way primary); [[w.hess-republican-establishment]], 2 (Smylie, defeated for renomination to a fourth term by "a Goldwater conservative, Don Samuelson, who was elected in November"; not the votes or the Democratic primary). Check: Hess and Broder, 2, have Smylie defeated for renomination "in July, 1966"; the primary was Aug. 2. See [[cal.1962-06-05.governors-id]]. Names: Samuelson, Smylie, Herndon, Andrus, Dee.'
     src:
       c: 93b616fd
       rows:
-        - 'https://en.wikipedia.org/wiki/1966_Idaho_gubernatorial_election: 1, 2'
-        - 'w.peirce-mountain-states-of-america 139–40: 2'
-        - 'w.hess-republican-establishment 2: ?'
+        - 'https://en.wikipedia.org/wiki/1966_Idaho_gubernatorial_election: 1, 3, 4'
+        - 'w.peirce-mountain-states-of-america 139–40: 3, 4'
+        - 'w.hess-republican-establishment 2: 3'
     tags: [state:id, name:samuelson-don, name:smylie-robert-e, name:herndon-charles, name:andrus-cecil-d, name:dee-william-j, a:place:idaho]
     time_range:
       - 1966-08-03T03:00Z
@@ -990,7 +993,7 @@ entries:
       c: 90f7708a
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 248: 1, 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 210: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 210: 1, 2'
     tags: [polity:prc, vis:only:prc, name:chen-boda, ok:fields-place]
     time_range:
       - 1966-08-01T16:00Z
@@ -2225,24 +2228,43 @@ entries:
     place: peking
     thread: china-red-guards
     also: [china-zhou-cr]
-    c: 'Zhou Enlai speaks that evening at the Tsinghua all-staff-and-student debate meeting, Li Xuefeng presiding.{1} He comes as a Center worker to learn and to support carrying the Cultural Revolution through; Mao and the Standing Committee had him look into it at Tsinghua.{2} He criticizes the work groups "errors" and clears Kuai Dafu;{3} most of the group are old revolutionaries meeting new problems. Forming associations of workers, poor peasants and cadres'' children in the schools is wrong; unite 90 percent of the masses and 95 percent of the cadres.{4} Nearly 20,000 gather at the East Field; Dong Biwu, Deng Xiaoping, Li Fuchun, Chen Boda, Tao Zhu and Wang Renzhong and the Cultural Revolution Group''s members sit on camp stools below the stage; Ye Lin''s self-criticism is found evasive; nine students speak.{5} Deng speaks briefly.{6} Of the three young people from the attached middle school Zhou says: "I salute you."{7}'
+    c: 'Zhou Enlai speaks that evening at the Tsinghua all-staff-and-student debate meeting, Li Xuefeng presiding.{1} He comes as a Center worker to learn and to support carrying the Cultural Revolution through;{8} Mao and the Standing Committee had him look into it at Tsinghua.{9} He criticizes the work groups "errors" and clears Kuai Dafu;{3} most of the group are old revolutionaries meeting new problems.{10} Forming associations of workers, poor peasants and cadres'' children in the schools is wrong;{11} unite 90 percent of the masses and 95 percent of the cadres.{12} Nearly 20,000 gather at the East Field; Dong Biwu, Deng Xiaoping, Li Fuchun, Chen Boda, Tao Zhu and Wang Renzhong and the Cultural Revolution Group''s members sit on camp stools below the stage; Ye Lin''s self-criticism is found evasive; nine students speak.{5} Deng speaks briefly.{6} Of the three young people from the attached middle school Zhou says: "I salute you."{7}'
+    cut_from:
+      '8': '2'
+      '9': '2'
+      '10': '4'
+      '11': '4'
+      '12': '4'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 44–45 (Aug. 4, 1966); [[w.macfarquhar-maos-last-revolution]], 88 (around midnight, at the mobilization rally on the Tsinghua campus where the departing work team''s head has just made a public self-criticism, Zhou says of the three young comrades from the attached middle school: "I salute you"); [[w.deng-xiaoping-nianpu-1904]], III, 1928 (Aug. 4, 1966; 晚八时; Deng, with Zhou Enlai 周恩来, Dong Biwu 董必武, Li Fuchun 李富春, Tao Zhu 陶铸, Chen Boda 陈伯达 and others, goes to Tsinghua University 清华大学 and attends the meeting of the whole university''s teachers, students and staff, hearing criticism of the new Peking 北京 municipal committee and the work team, and makes a short speech); [[w.yang-jisheng-tiandi-fanfu]], I, 221–22 (that evening nearly 20,000 gather at the East Field of Tsinghua; Zhou Enlai, Dong Biwu 董必武, Deng Xiaoping, Li Fuchun, Chen Boda, Li Xuefeng, Tao Zhu, Wang Renzhong and the Cultural Revolution Group''s members attend, on low stools below the stage; Li Xuefeng presides and says the work group erred in direction and line; Ye Lin 葉林 makes a self-criticism that the students find evasive; nine students speak, two views opposed; at 1 a.m. 凌晨1點 Zhou speaks at length: "I come to this meeting at the Party Center''s and Chairman Mao''s wish to look into Tsinghua''s cultural revolution," and "from today a new Tsinghua is born"); [[w.yang-jisheng-tiandi-fanfu]], I, 251 (Zhou, at the meeting of 20,000 at Tsinghua, does not support "poor and lower-middle peasants'' children''s associations" in the universities); [[w.pu-weihua-zalan-jiu-shijie]], 210, 210 n.37 (early on Aug. 5 by Bu, at the mass meeting at Tsinghua: "I hear you at Tsinghua have formed an association of the children of workers, poor and lower-middle peasants and revolutionary cadres and drafted its rules; this morning the Secretariat and the Cultural Revolution Group talked of it; that is not the Party''s policy in the schools"; unite 95 percent of the masses and cadres); [[w.yang-jisheng-tiandi-fanfu]], I, 221; [[w.deng-xiaoping-nianpu-1904]], III, 1928; [[w.macfarquhar-maos-last-revolution]], 88. Check: the day of Zhou''s speech; Yang gives it as 1 a.m., which is Aug. 5 (I, 221). Check: the hour of Zhou''s speech: [[w.yang-jisheng-tiandi-fanfu]], I, 221–22, 1 a.m. Aug. 5; [[w.macfarquhar-maos-last-revolution]], 88, around midnight; [[w.deng-xiaoping-nianpu-1904]], III, 1928, the meeting at 8 p.m. To check: the speech as circulated at Tsinghua; [[w.wuchanjieji-wenhua-dageming-ziliao-1966]], II, 29 (cited by [[w.macfarquhar-maos-last-revolution]], 88 n.10); 李雪峰周恩來陳伯達等在清華大學的講話 (Aug. 5, 1966), in [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (cited by [[w.pu-weihua-zalan-jiu-shijie]], 210 n.37). Names: Zhou Enlai, Li Xuefeng, Kuai Dafu, Dong Biwu, Deng Xiaoping, Li Fuchun, Chen Boda, Tao Zhu, Wang Renzhong, Ye Lin.'
     src:
       c: f65250a8
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 44–45: 1, 2, 3, 4'
-        - 'w.yang-jisheng-tiandi-fanfu I, 221–22: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 251: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 210, 210 n.37: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 44–45: 1, 8, 9, 3, 10, 11, 12'
         - 'w.yang-jisheng-tiandi-fanfu I, 221: 5'
         - 'w.deng-xiaoping-nianpu-1904 III, 1928: 6'
         - 'w.macfarquhar-maos-last-revolution 88: 1, 3, 7'
+        - 'w.yang-jisheng-tiandi-fanfu I, 221–22: 1, 9, 5'
+        - 'w.yang-jisheng-tiandi-fanfu I, 251: 11'
+        - 'w.pu-weihua-zalan-jiu-shijie 210, 210 n.37: 1, 11, 12'
     tags: [name:zhou-enlai, polity:prc, name:kuai-dafu, name:li-xuefeng, name:dong-biwu, name:deng-xiaoping, name:li-fuchun, name:chen-boda, name:tao-zhu, name:wang-renzhong, ok:note-substance, name:ye-lin]
     time_range:
       - 1966-08-04T11:00Z
       - 1966-08-04T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '1'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: Zhou speaks at 1 a.m.
+        at: I, 221–22
+      - unit: '12'
+        witness: w.pu-weihua-zalan-jiu-shijie
+        reads: 95 percent of masses and cadres, no 90 percent
+        at: 210, 210 n.37
+      - unit: '1'
+        witness: w.pu-weihua-zalan-jiu-shijie
+        reads: early on Aug. 5
+        at: 210, 210 n.37
   - id: cal.1966-08-04.china-leadership-5
     when: Aug. 4
     date: '1966-08-04'
@@ -2292,7 +2314,7 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 91: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 464: 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 195: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 195: 2'
     tags: [polity:prc, name:kang-sheng, name:jiang-qing, name:zhang-chunqiao, name:xie-fuzhi, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc]
   - id: cal.1966-08-04.china-leadership-7
     when: Aug. 4
@@ -2624,7 +2646,7 @@ entries:
         - 'via w.anderson-confronting-the-color-line 228 n.53: 1, 3, 4, 5'
         - 'w.cohen-american-pharaoh 395–96: 1, 3, 4'
         - 'w.branch-at-canaans-edge 509–11: 1, 3, 4, 5, 6'
-        - 'w.buchanan-greatest-comeback 141: ?'
+        - 'w.buchanan-greatest-comeback 141: 3'
     tags: [name:king-martin-luther-jr, a:place:chicago]
     time_zone: America/Chicago
     variants:
@@ -2788,7 +2810,6 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 45–46: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 648–49: 1, 2'
         - 'w.macfarquhar-maos-last-revolution 90–91: 1, 2, 3, 5, 7'
-        - 'w.macfarquhar-origins-of-the-cultural III, 281: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 281 n.115: ?'
         - 'w.jianguo-yilai-mao-zedong XVIII, 304–05: 1, 2, 3, 4, 5, 7'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 304 n.1a: 1, 2, 3, 4, 5'
@@ -2801,15 +2822,16 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 222–23: 2, 3, 4, 5, 7'
         - 'w.yang-jisheng-mubei II, 1137: 3'
         - 'w.yang-jisheng-tiandi-fanfu II, 1144: 1'
-        - 'w.jian-zhou-enlai 549–50: ?'
         - 'w.dikotter-cultural-revolution 70 n.11: 1'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 942: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 154–55: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 193–94, 194 n.12: 1, 2, 3, 6, 7'
         - 'w.zhisui-private-life-of-chairman 471: 1'
         - 'w.qian-xiangli-lishi-de-bianju 116: 3'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.131: 1'
         - 'w.luthi-sino-soviet-split 298: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 281: 3'
+        - 'w.jian-zhou-enlai 549–50: 2'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 942: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 154–55: 2, 3'
     gloss:
       title: Commentary
       text:
@@ -2876,8 +2898,8 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 101: 1'
         - 'w.jianguo-yilai-mao-zedong XVIII, 307–10: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 309 n.1: 1, 2, 3'
-        - 'w.pu-weihua-zalan-jiu-shijie 201: ?'
         - 'w.jianguo-yilai-mao-zedong XVIII, 307: 4'
+        - 'w.pu-weihua-zalan-jiu-shijie 201: 1'
     gloss:
       title: Commentary
       text:
@@ -2972,8 +2994,8 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 265–66: 1, 2'
         - 'via w.yang-jisheng-tiandi-fanfu I, 265 n.52: 1, 2'
-        - 'w.dikotter-cultural-revolution 73 n.18: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 240: 1'
+        - 'w.dikotter-cultural-revolution 73 n.18: 2'
     tags: [polity:prc, a:place:peking]
     time_range:
       - 1966-08-05T04:00Z
@@ -3390,15 +3412,18 @@ entries:
     date: '1966-08-06'
     place: washington
     thread: war-opposition
-    c: 'Washington, Luci Johnson''s wedding.{1} Pickets at the Shrine of the Immaculate Conception with two small coffins under the flags of Japan and North Vietnam; others across from the White House at the reception: "Hey, hey, LBJ, how many kids did you kill today?"{2}'
+    c: 'Washington, Luci Johnson''s wedding.{1} Pickets at the Shrine of the Immaculate Conception with two small coffins under the flags of Japan and North Vietnam;{3} others across from the White House at the reception: "Hey, hey, LBJ, how many kids did you kill today?"{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zaroulis-who-spoke-up]], 91–92; [[w.kotz-judgment-days]], 358 n. (SNCC''s antiwar rally at the wedding). [[w.johnson-white-house-diary]], 409 (leaving the church, "I myself did not see the pickets. I understand they were there somewhere"; the press and television on the Portico for the photographs); [[w.wicker-one-of-us]], 294 (the chant). Names: Johnson.'
     src:
       c: 14bdd1aa
       rows:
-        - 'w.zaroulis-who-spoke-up 91–92: 1, 2'
+        - 'w.zaroulis-who-spoke-up 91–92: 1, 3, 4'
         - 'w.kotz-judgment-days 358 n.: 1'
-        - 'w.johnson-white-house-diary 409: ?'
-        - 'w.wicker-one-of-us 294: ?'
+        - 'w.johnson-white-house-diary 409: 1, 3'
+        - 'w.wicker-one-of-us 294: 4'
     tags: [name:johnson-lyndon-b, city:washington, a:place:washington, a:polity:jp, a:polity:drv]
   - id: cal.1966-08-06.transition-and-staff
     when: Aug. 6
@@ -3423,16 +3448,21 @@ entries:
       c: c2a74c79
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 6, 1966: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 45: ?'
         - 'w.macfarquhar-maos-last-revolution 94: 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 464: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 464 n.9a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 464 n.9b: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 74: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 225: 2, 3'
         - 'w.yang-jisheng-tiandi-fanfu I, 225: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 200 n.18: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 45: 1, 2, 3'
+        - 'w.mao-zedong-zhuan VI, ch. 74: 1'
+        - 'w.pu-weihua-zalan-jiu-shijie 200 n.18: 3'
     tags: [name:mao-zedong, name:zhou-enlai, name:tao-zhu, name:chen-boda, polity:prc, vis:only:prc]
+    variants:
+      - unit: '3'
+        witness: w.pu-weihua-zalan-jiu-shijie
+        reads: Tao Zhu first stood last, not seventh
+        at: 200 n.18
   - id: cal.1966-08-06.china-leadership-2
     when: Aug. 6
     date: '1966-08-06'
@@ -3448,12 +3478,12 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 6, 1966: 1, 2'
         - 'w.macfarquhar-maos-last-revolution 91: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 74: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 224: 1'
-        - 'w.jian-zhou-enlai 550: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 63–64: ?'
         - 'via x.undated.teiwes-sun-oral-sources: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 193: 1'
+        - 'w.mao-zedong-zhuan VI, ch. 74: 1, 2'
+        - 'w.jian-zhou-enlai 550: 1, 2'
+        - 'w.teiwes-tragedy-of-lin-biao 63–64: 1, 2'
     tags: [name:mao-zedong, name:lin-biao, polity:prc, vis:only:prc, a:place:dalian, a:place:peking]
     variants:
       - unit: '2'
@@ -3998,7 +4028,7 @@ entries:
         - 'via w.herring-lbj-and-vietnam 50 n.96a: 4'
         - 'via w.herring-lbj-and-vietnam 50 n.96b: 4'
         - 'via w.herring-lbj-and-vietnam 50 n.96c: 4'
-        - 'w.dallek-flawed-giant 376, 379: ?'
+        - 'w.dallek-flawed-giant 376, 379: 1, 2, 3'
     tags: [name:greene-wallace-m-jr, name:johnson-lyndon-b, a:place:saigon]
     time_range:
       - 1966-08-08T09:00Z
@@ -4155,7 +4185,10 @@ entries:
     also: [china-zhou-cr]
     follows:
       - cal.1966-08-08.china-leadership-10
-    c: 'Zhou Enlai presides over the plenary session of the Eleventh Plenum.{1} It adopts the Decision on the Great Proletarian Cultural Revolution, the Sixteen Points.{2} In the discussion Zhou, after consulting Tao Zhu, strikes out "black gang" and "black line" and adds limits: sharply separate the two kinds of contradiction, treat cadres by case, unite over 95 percent of cadres and masses, do not set the movement against production, argument not force, protect scientists and technicians; these were taken in.{3} The text adopted is the thirty-first draft produced by the Cultural Revolution Group; Mao to Chen Boda: "Excellent revisions; please print and distribute."{4} The morning, in the East Hall of the Great Hall of the People. The Decision drafted mainly by Chen Boda and Wang Li, under Mao; Liu Zhijian''s proposal taken in, that the movement in the army follow the Military Commission''s and the General Political Department''s instructions.{5}'
+    c: 'Zhou Enlai presides over the plenary session of the Eleventh Plenum.{1} It adopts the Decision on the Great Proletarian Cultural Revolution, the Sixteen Points.{2} In the discussion Zhou, after consulting Tao Zhu, strikes out "black gang" and "black line" and adds limits: sharply separate the two kinds of contradiction, treat cadres by case, unite over 95 percent of cadres and masses, do not set the movement against production, argument not force, protect scientists and technicians; these were taken in.{3} The text adopted is the thirty-first draft produced by the Cultural Revolution Group;{6} Mao to Chen Boda: "Excellent revisions; please print and distribute."{7} The morning, in the East Hall of the Great Hall of the People. The Decision drafted mainly by Chen Boda and Wang Li, under Mao; Liu Zhijian''s proposal taken in, that the movement in the army follow the Military Commission''s and the General Political Department''s instructions.{5}'
+    cut_from:
+      '6': '4'
+      '7': '4'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 46 (Aug. 8, 1966); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 649 (Aug. 8, 1966; the plenum adopts the Decision of the Central Committee on the Great Proletarian Cultural Revolution (the Sixteen Points)); [[w.macfarquhar-maos-last-revolution]], 92–93 (the text adopted is the thirty-first draft produced by the Cultural Revolution Group, at work on it since at least June; Mao to Chen Boda: "Excellent revisions; please print and distribute"); [[w.deng-xiaoping-nianpu-1904]], III, 1929 (Aug. 8, 1966; morning, 上午; Deng at the plenary session of the Eleventh Plenum Zhou Enlai presides over, which adopts the Decision of the Central Committee on the great proletarian cultural revolution (the ''Sixteen Points'' 十六条), drafted on Mao''s view; its aim is to overthrow those in power taking the capitalist road, criticize bourgeois reactionary academic ''authorities'' and the ideology of the bourgeoisie and all exploiting classes; its emphasis is to set in order those in the Party in power taking the capitalist road); [[w.mao-zedong-zhuan]], VI, ch. 74 (Aug. 8 the plenum adopts the Decision on the Great Proletarian Cultural Revolution 《关于无产阶级文化大革命的决定》, the Sixteen Points: the movement''s aim to bring down those in power in the Party taking the capitalist road, to criticize the reactionary academic ''authorities'' and bourgeois ideology; dare, trust the masses, ''no fear of disorder''; struggle by argument, not force; the key points the cities'' cultural and educational units and the leading Party and government organs; ''grasp revolution, promote production''). [[w.yang-jisheng-tiandi-fanfu]], I, 228 (the text the plenum passes on Aug. 8 is Mao''s approved thirty-first draft of Aug. 7; Tao Zhu and Zhou Enlai have struck out "black gang" and "black line" and added limiting words); [[w.chen-yi-nianpu]], 1159 (Aug. 1–12, 1966; Chen Yi at the Eleventh Plenum, which adopts the Sixteen Points and elects the Standing Committee, Liu Shaoqi falling from second to eighth place, Lin Biao 林彪 raised to second and after it the Center''s only vice-chairman); [[w.chen-yun-nianpu-xiuding]], III, 155 (the Sixteen Points: a revolution that touches the soul; the movement''s stress the power-holders in the Party taking the capitalist road; dare, rouse the masses boldly; big-character posters and great debates); [[w.zhu-de-nianpu-xinbian]], III, 1956 (Aug. 8, 1966; the plenum 八届十一中全会 adopts the Central Committee''s "Zhongguo Gongchandang zhongyang weiyuanhui guanyu wuchan jieji wenhua dageming de jueding" 中国共产党中央委员会关于无产阶级文化大革命的决定 ("Decision on the Great Proletarian Cultural Revolution") (the "Sixteen Points" 十六条): "a great revolution that touches people''s souls"; "the movement''s chief target is those within the Party in authority taking the capitalist road"); [[w.pu-weihua-zalan-jiu-shijie]], 196 (the morning, in the East Hall of the Great Hall, Zhou presiding; the Decision of the Central Committee concerning the Great Proletarian Cultural Revolution 〈中國共產黨中央委員會關於無產階級文化大革命的決定〉; drafted chiefly by Chen Boda and Wang Li under Mao, thirty-one drafts; Tao Zhu and others, with Zhou, strike "black gang" and "black line" and add limits); [[w.pu-weihua-zalan-jiu-shijie]], 229 (the Sixteen Points the first to put "destroy the four olds, build the four news": the old thought, culture, customs and habits of the exploiting classes; the Points do not say what is old and what new); [[w.macfarquhar-maos-last-revolution]], 92–93; [[w.pu-weihua-zalan-jiu-shijie]], 196; [[w.brezhnev-rabochie-i-dnevnikovye]], I, 180 n.137 (the decision of Aug. 8). Made public: 1996. The order: after [[cal.1966-08-08.china-leadership-10]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1929, its order on the page). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 81 (cited by [[w.macfarquhar-maos-last-revolution]], 92 n.26); [[w.zhou-shinian-wenge-dashiji]], 114 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 228 n.31). See [[cal.1966-08-01.china-leadership]]. Names: Zhou Enlai, Tao Zhu, Chen Boda, Wang Li, Liu Zhijian, Mao Zedong.'
     src:
       c: 81c3193f
@@ -4164,14 +4197,14 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 649: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1929: 1, 2'
         - 'w.mao-zedong-zhuan VI, ch. 74: 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 228: ?'
-        - 'w.chen-yi-nianpu 1159: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 155: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1956: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 229: ?'
-        - 'w.macfarquhar-maos-last-revolution 92–93: 2, 4'
+        - 'w.macfarquhar-maos-last-revolution 92–93: 2, 6, 7'
         - 'w.pu-weihua-zalan-jiu-shijie 196: 1, 2, 5'
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.137: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 228: 2, 3, 6'
+        - 'w.chen-yi-nianpu 1159: 2'
+        - 'w.chen-yun-nianpu-xiuding III, 155: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1956: 2'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 180 n.137: 2'
     tags: [name:zhou-enlai, name:tao-zhu, polity:prc, vis:only:prc, name:chen-boda, name:wang-li, name:liu-zhijian, name:mao-zedong, ok:note-substance]
     time_range:
       - 1966-08-07T22:00Z
@@ -4262,9 +4295,9 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 91–92: 1, 2'
         - 'w.mao-zedong-zhuan VI, ch. 74: 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 225: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 185, 185 n.3: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 198–99, 199 n.17: 1, 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 225: 1, 2'
     tags: [polity:prc, name:lin-biao, name:mao-zedong, vis:only:prc]
     time_range:
       - 1966-08-08T11:00Z
@@ -4662,13 +4695,15 @@ entries:
     date: '1966-08-09'
     place: washington
     thread: open-housing
-    c: 'House passes the civil rights bill, H.R. 14765, [259–157](https://voteview.com/rollcall/RH0890293).{1} Title IV, fair housing, kept: recommittal to strike it lost, [190–222](https://voteview.com/rollcall/RH0890292);{2} a broker may follow an exempt owner''s written instruction to discriminate, [237–176](https://voteview.com/rollcall/RH0890289).{3} Added: a federal crime to travel or use the mails to incite a riot, [389–25](https://voteview.com/rollcall/RH0890290);{4} suits to desegregate schools only on a written complaint, [214–201](https://voteview.com/rollcall/RH0890291).{5} The rule taken July 25, [200–180](https://voteview.com/rollcall/RH0890288).{6} Aug. 10, Johnson: the House "has barred bigotry in all new housing and in apartment houses"; the provision "not as comprehensive as that we proposed and sought."{7}'
+    c: 'House passes the civil rights bill, H.R. 14765, [259–157](https://voteview.com/rollcall/RH0890293).{1} Title IV, fair housing, kept: recommittal to strike it lost, [190–222](https://voteview.com/rollcall/RH0890292);{2} a broker may follow an exempt owner''s written instruction to discriminate, [237–176](https://voteview.com/rollcall/RH0890289).{3} Added: a federal crime to travel or use the mails to incite a riot, [389–25](https://voteview.com/rollcall/RH0890290);{4} suits to desegregate schools only on a written complaint, [214–201](https://voteview.com/rollcall/RH0890291).{5} The rule taken July 25, [200–180](https://voteview.com/rollcall/RH0890288).{6} Aug. 10, Johnson: the House "has barred bigotry in all new housing and in apartment houses";{8} the provision "not as comprehensive as that we proposed and sought."{9}'
+    cut_from:
+      '8': '7'
+      '9': '7'
     n: '[112 Cong. Rec. 18,739](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt14/pdf/GPO-CRECB-1966-pt14-5-2.pdf#page=40) (1966) (House, Aug. 9: passage, yeas 259, nays 157). Statement by the President Following House Approval of the Civil Rights Bill, [1966 Pub. Papers 814](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=188) (Aug. 10, 1966). [[w.zelizer-fierce-urgency-of-now]], 245 (259–157; Democrats 183, Republicans 76; the Moore amendment beaten 222–190); [[w.kotz-judgment-days]], 368; [[w.bernstein-guns-or-butter]], 391–92 (259 to 157; the "Mrs. Murphy" exemption); [[w.ralph-northern-protest]], 177, 192 (the House passes the bill Aug. 9, 259–157); [[w.mann-walls-of-jericho]], 481 (the bill passes the House); [[w.dallek-flawed-giant]], 326 (the House approves the bill on Aug. 9 with limits on what constituted housing discrimination; the President''s statement praises the action and puts the best face on the fair housing provision; not the vote or the bill''s number). The House sat from noon to 7:57 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=1), [D417](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=415). Check: Zelizer, 245, dates the passage Aug. 13. See [[cal.1966-04-28.open-housing]]. Names: Johnson.'
     src:
       c: 33c86ff5
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=188: 1, 2, 3, 4, 5, 6, 7'
-        - 'w.zelizer-fierce-urgency-of-now 245: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=188: 1, 2, 3, 4, 5, 6, 8, 9'
         - 'https://voteview.com/rollcall/RH0890293: 1'
         - 'https://voteview.com/rollcall/RH0890292: 2'
         - 'https://voteview.com/rollcall/RH0890289: 3'
@@ -4680,7 +4715,8 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt14/pdf/GPO-CRECB-1966-pt14-5-2.pdf#page=40: 1'
         - 'w.ralph-northern-protest 177, 192: 1'
         - 'w.mann-walls-of-jericho 481: 1'
-        - 'w.dallek-flawed-giant 326: ?'
+        - 'w.zelizer-fierce-urgency-of-now 245: 1, 2'
+        - 'w.dallek-flawed-giant 326: 1, 8'
     tags: [name:johnson-lyndon-b]
     short: the bill through the House
     variants:
@@ -6190,7 +6226,6 @@ entries:
       c: 1e33ffe1
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 12, 1966: 1, 2, 3, 4, 5, 6, 7'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 47–48: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 649: 1, 5, 6'
         - 'w.jianguo-yilai-mao-zedong XVIII, 313–15: 1, 4, 5, 6'
         - 'w.macfarquhar-origins-of-the-cultural III, 462–64: 2, 4, 6'
@@ -6199,13 +6234,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 464 n.9b: 2, 4, 6'
         - 'w.mao-zedong-zhuan VI, ch. 74 n.61: 1, 6'
         - 'w.yang-jisheng-tiandi-fanfu I, 225–26: 2, 5, 6'
-        - 'w.yang-jisheng-tiandi-fanfu II, 688, 1144: ?'
-        - 'w.jian-zhou-enlai 550: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 64: ?'
         - 'via x.undated.teiwes-sun-oral-sources: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 942: ?'
         - 'w.chen-yun-nianpu-xiuding III, 155: 4'
-        - 'w.zhu-de-nianpu-xinbian III, 1956: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 199–201, 200 n.18: 2, 3, 4, 5, 6, 7'
         - 'w.deng-xiaoping-nianpu-1904 III, 1930: 2, 10'
         - 'w.macfarquhar-maos-last-revolution 94: 1, 4, 11, 5, 6'
@@ -6213,6 +6243,12 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 201: 12'
         - 'w.luthi-sino-soviet-split 299: 6'
         - 'w.danhui-1959-1973 235–36: 17'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 47–48: 1, 4, 6'
+        - 'w.yang-jisheng-tiandi-fanfu II, 688, 1144: 4'
+        - 'w.jian-zhou-enlai 550: 4, 6'
+        - 'w.teiwes-tragedy-of-lin-biao 64: 2, 4, 6'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 942: 2, 7'
+        - 'w.zhu-de-nianpu-xinbian III, 1956: 4, 5, 6'
     gloss:
       title: Commentary
       text:
@@ -6599,8 +6635,8 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 381: 1, 3, 4'
         - 'via w.gibbons-u-s-government-and IV, 381 n.92: 3'
         - 'w.westmoreland-soldier-reports 189: 1, 4'
-        - 'w.dallek-flawed-giant 379: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d210: 5'
+        - 'w.dallek-flawed-giant 379: 1'
     tags: [name:westmoreland-william, name:johnson-lyndon-b, a:place:honolulu, a:polity:rvn, name:johnson-tom]
   - id: cal.1966-08-13.vietnam-2
     when: Aug. 13
@@ -6652,12 +6688,12 @@ entries:
       c: 96b25a3d
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 13, 1966: 1, 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 201: ?'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 48: 3'
         - 'w.macfarquhar-maos-last-revolution 98: 1, 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1930: 2, 5'
         - 'w.zhu-de-nianpu-xinbian III, 1956: 6'
         - 'w.liu-jixian-ye-jianying-nianpu II, 942: 7'
+        - 'w.pu-weihua-zalan-jiu-shijie 201: 2'
     tags: [polity:prc, vis:only:prc, name:lin-biao, name:liu-shaoqi, name:deng-xiaoping, name:zhu-de, name:ye-jianying, a:place:peking]
     time_range:
       - 1966-08-12T22:00Z
@@ -6714,9 +6750,9 @@ entries:
       c: 006d4d41
       rows:
         - 'w.macfarquhar-maos-last-revolution 103: 1, 2, 3'
-        - 'w.yang-jisheng-tiandi-fanfu I, 266: ?'
-        - 'w.dikotter-cultural-revolution 74 n.20: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 241, 241 n.83: 1'
+        - 'w.yang-jisheng-tiandi-fanfu I, 266: 1, 2, 3'
+        - 'w.dikotter-cultural-revolution 74 n.20: 2, 3'
     tags: [polity:prc, name:wang-renzhong, a:place:peking]
     variants:
       - unit: '1'
@@ -6727,6 +6763,10 @@ entries:
         witness: w.pu-weihua-zalan-jiu-shijie
         reads: a rally of 100,000 of the middle-school Red Guards against five "hooligans"
         at: '241'
+      - unit: '2'
+        witness: w.dikotter-cultural-revolution
+        reads: five, not about a dozen
+        at: 74 n.20
   - id: cal.1966-08-13.china-leadership-6
     when: Aug. 13
     date: '1966-08-13'
@@ -8160,7 +8200,10 @@ entries:
     date: '1966-08-18'
     place: peking
     thread: india-and-china-cultural-revolution
-    c: Peking.{1} Mao reviews the Red Guards at Tiananmen.{2} A rally of a million of the capital, "celebrating the proletarian Cultural Revolution"; Lin Biao and Zhou Enlai are with Mao.{3} It lasts over six hours.{4} Liu Shaoqi and Deng Xiaoping, with Zhou, go with Mao at his first reception of the Red Guards and delegates of the masses.{5} Zhu De is at the rally.{6} After it Chen Yi, with Zhou and others, goes with Mao to review the march.{7} Ye Jianying is with Mao at the first reception.{8} Chen Yun talks briefly with Mao in the hall of the gate tower.{9} Li Zhisui is with Mao.{10}
+    c: Peking.{1} Mao reviews the Red Guards at Tiananmen.{2} A rally of a million of the capital, "celebrating the proletarian Cultural Revolution";{11} Lin Biao and Zhou Enlai are with Mao.{12} It lasts over six hours.{4} Liu Shaoqi and Deng Xiaoping, with Zhou, go with Mao at his first reception of the Red Guards and delegates of the masses.{5} Zhu De is at the rally.{6} After it Chen Yi, with Zhou and others, goes with Mao to review the march.{7} Ye Jianying is with Mao at the first reception.{8} Chen Yun talks briefly with Mao in the hall of the gate tower.{9} Li Zhisui is with Mao.{10}
+    cut_from:
+      '11': '3'
+      '12': '3'
     n: '[*New York Times*, Aug. 19, 1966](https://timesmachine.nytimes.com/timesmachine/1966/08/19/issue.html). [[w.zedong-mao-zedong-nianpu]], V, Aug. 18, 1966. [[w.zhou-enlai-nianpu-1949-2020]], III, 48–49 (Aug. 18, 1966; Zhou with Mao and Lin Biao at the rally; Lin''s speech; Zhou''s: serve the people, be pupils of the masses before teachers, no doing for them and no commanding from above); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 649 (Aug. 18, 1966; Mao and other Central leaders attend the rally of millions at Tiananmen "celebrating the Great Proletarian Cultural Revolution"; Mao in army uniform with a Red Guard armband receives Red Guards and masses from the whole country; from this to late November he reviews eleven million teachers, students and Red Guards eight times in Peking); [[w.macfarquhar-maos-last-revolution]], 107–08 (from 1 a.m. a million students and teachers are led into the square; at 5 Mao, in army uniform, comes down from the rostrum and shakes hands; the rally lasts over six hours); [[w.macfarquhar-origins-of-the-cultural]], III, 464–65 (the Tiananmen rally of Aug. 18; Mao in uniform, with a Red Guard armband); [[w.deng-xiaoping-nianpu-1904]], III, 1931 (Aug. 18, 1966; morning, 上午; Deng at the rally of a million of the capital''s people in Tiananmen Square 天安门广场 ''celebrating the proletarian cultural revolution'', and with Zhou Enlai, Liu Shaoqi and others accompanies Mao in first receiving the Red Guards 红卫兵 and delegates of the masses from Peking and all the country; the press report announces the changes in the Center''s leadership made by the Eleventh Plenum); [[w.mao-zedong-zhuan]], VI, ch. 75 nn.2, 3 (Aug. 18 at Tiananmen Square, the sixth day after the plenum closed, the rally of a million: Mao in the green uniform walks among the crowd, then stays over six hours and reviews the marchers; the report, n.2, and Mao''s remark, n.3). [[w.dikotter-cultural-revolution]], 74 (over a million students on the square before daybreak; Mao in a baggy army uniform mingles with the crowd; Lin Biao: destroy the "four olds"); [[w.zhu-de-nianpu-xinbian]], III, 1956 (Aug. 18, 1966; Zhu De 朱德 at the rally of a million of the capital in Tiananmen Square 天安门广场 celebrating the Great Proletarian Cultural Revolution; Mao Zedong 毛泽东 receives for the first time the Red Guards 红卫兵, students and teachers from all over the country; after it students everywhere go on the "great revolutionary exchanges" 革命大串连); [[w.zhou-enlai-nianpu-1949-2020]], III, 48–49; [[w.macfarquhar-maos-last-revolution]], 108; [[w.deng-xiaoping-nianpu-1904]], III, 1931; [[w.zhu-de-nianpu-xinbian]], III, 1956; [[w.chen-yi-nianpu]], 1161; [[w.liu-jixian-ye-jianying-nianpu]], II, 942; [[w.chen-yun-nianpu-xiuding]], III, 156; [[w.zhisui-private-life-of-chairman]], 471. Check: Li, English 92, has Mao go eight times to Tiananmen to review millions of Red Guards during the Cultural Revolution; the reviews told in the Aug.-Nov. 1966 entries are not yet counted against eight. To check: [[w.zhenhua-red-flower-of-china]], 84–87 (cited by [[w.macfarquhar-maos-last-revolution]], 108 n.23); [[w.renmin-ribao]], Aug. 19, 1966 (the report of the rally of Aug. 18) (cited by [[w.mao-zedong-zhuan]], VI, ch. 75 n.2). See [[cal.1966-07-28.india-and-china-cultural-revolution]]. Names: Mao Zedong, Lin Biao, Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Zhu De, Chen Yi, Ye Jianying, Chen Yun, Li Zhisui.'
     src:
       c: ba748e02
@@ -8168,12 +8211,10 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1966/08/19/issue.html: 1, 2'
         - 'w.zedong-mao-zedong-nianpu V, Aug. 18, 1966: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 649: 2'
-        - 'w.macfarquhar-maos-last-revolution 107–08: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 464–65: 2'
         - 'w.mao-zedong-zhuan VI, ch. 75 nn.2, 3: 1, 2'
         - 'via w.mao-zedong-zhuan VI, ch.75 n.2: 1, 2'
-        - 'w.dikotter-cultural-revolution 74: ?'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 48–49: 3'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 48–49: 11, 12'
         - 'w.macfarquhar-maos-last-revolution 108: 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1931: 1, 5'
         - 'w.zhu-de-nianpu-xinbian III, 1956: 6'
@@ -8181,6 +8222,8 @@ entries:
         - 'w.liu-jixian-ye-jianying-nianpu II, 942: 8'
         - 'w.chen-yun-nianpu-xiuding III, 156: 9'
         - 'w.zhisui-private-life-of-chairman 471: 10'
+        - 'w.macfarquhar-maos-last-revolution 107–08: 1, 2, 11, 4'
+        - 'w.dikotter-cultural-revolution 74: 1, 2, 11'
     gloss:
       title: Commentary
       text:
@@ -8328,9 +8371,9 @@ entries:
     src:
       c: 37e04a20
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 49: ?'
         - 'w.zhou-enlai-waijiao-huodong 503–04: 1'
-        - 'w.chen-yi-nianpu 1161: ?'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 49: date'
+        - 'w.chen-yi-nianpu 1161: 1'
     tags: [name:zhou-enlai, name:pham-van-dong, polity:prc, vis:only:prc+drv]
     time_zone: Asia/Shanghai
   - id: cal.1966-08-18.china-leadership-3
@@ -8489,7 +8532,6 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 75: 1, 2'
         - 'via w.mao-zedong-zhuan VI, ch.75 n.2: 1, 2'
         - 'w.yang-jisheng-tiandi-fanfu II, 1144: ?'
-        - 'w.jian-zhou-enlai 550–51: ?'
         - 'w.chen-yi-nianpu 1161: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 942: ?'
         - 'w.chen-yun-nianpu-xiuding III, 156: ?'
@@ -8497,6 +8539,7 @@ entries:
         - 'w.peng-dehuai-nianpu 796: ?'
         - 'w.jian-zhou-enlai 551: 3'
         - 'w.yang-jisheng-tiandi-fanfu I, 240: 4'
+        - 'w.jian-zhou-enlai 550–51: 1, 3'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:lin-biao, ok:note-substance]
     time_zone: Asia/Shanghai
     variants:
@@ -8832,11 +8875,11 @@ entries:
       c: 11e64941
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=161: 1, 2, 3'
-        - 'w.califano-triumph-and-tragedy-of 133: ?'
         - 'https://voteview.com/rollcall/RS0890425: 1'
         - 'https://voteview.com/rollcall/RS0890423: 2'
         - 'w.bernstein-guns-or-butter 466: 1'
-        - 'w.dallek-flawed-giant 321: ?'
+        - 'w.califano-triumph-and-tragedy-of 133: 1'
+        - 'w.dallek-flawed-giant 321: 1'
     tags: [name:muskie-edmund-s, name:johnson-lyndon-b]
     time_range:
       - 1966-08-19T16:00Z
@@ -9077,7 +9120,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 49: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 503: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 122–23: 1'
-        - 'w.chen-yi-nianpu 1161: ?'
+        - 'w.chen-yi-nianpu 1161: 1'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc+zm, name:reuben-kamanga, polity:zm, a:polity:zm]
     time_range:
       - 1966-08-19T04:00Z
@@ -9585,8 +9628,8 @@ entries:
       c: 2a4f80bf
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 248: 1, 2'
-        - 'w.dikotter-cultural-revolution 115 n.2: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 214–15, 215 n.45: 1'
+        - 'w.dikotter-cultural-revolution 115 n.2: 2'
     tags: [polity:prc, a:place:peking]
   - id: cal.1966-08-20.china-leadership-6
     when: Aug. 20
@@ -9801,10 +9844,10 @@ entries:
       c: 852616ad
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 21, 1966: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 49: ?'
         - 'w.zhou-enlai-waijiao-huodong 503: 2'
         - 'w.chen-yi-nianpu 1161: 2'
         - 'w.danhui-1959-1973 236: 1, 2, 3'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 49: 2'
     tags: [name:mao-zedong, name:dong-biwu, name:zhou-enlai, name:chen-yi, polity:prc, polity:zm, vis:only:prc+zm@3, name:reuben-kamanga, a:polity:prc, a:place:fujian]
     time_zone: Asia/Shanghai
   - id: cal.1966-08-21.china-leadership-2
@@ -10770,30 +10813,41 @@ entries:
     place: peking
     thread: china-red-guards
     also: [china-foreign]
-    c: Peking.{1} At 3:30 p.m. Red Guards burst into the Peking Federation of Literary and Art Circles 北京市文聯 and the Culture Bureau 文化局, make over forty old writers and cadres stand in the sun with "black gang" placards, and beat them with belts, Lao She 老舍, vice-chairman of the national federation, among them; then take them to the Confucius Temple at the Guozijian 國子監孔廟, make them kneel in a ring and burn the opera costumes and props there.{2}
+    c: Peking.{1} At 3:30 p.m. Red Guards burst into the Peking Federation of Literary and Art Circles 北京市文聯 and the Culture Bureau 文化局, make over forty old writers and cadres stand in the sun with "black gang" placards, and beat them with belts, Lao She 老舍, vice-chairman of the national federation, among them;{3} then take them to the Confucius Temple at the Guozijian 國子監孔廟, make them kneel in a ring and burn the opera costumes and props there.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 267–68; [[w.dikotter-cultural-revolution]], 76 n.25 (Lao She and twenty others taken by lorry to the Temple of Confucius, beaten through a corridor of schoolgirls of the Eighth Middle School, placards hung on them, for hours); [[w.pu-weihua-zalan-jiu-shijie]], 234, 243–44, 244 n.88–89 (Aug. 23, afternoon: Red Guards of the Peking half-work, half-study printing school and other schools pile the opera costumes and props gathered at the city Culture Bureau in the four olds in the courtyard of the Confucius Temple at the Guozijian and burn them (234); the rebels of the city Culture Bureau and the Federation, with rebel students of Peking University and the Girls'' No. 8 Middle School, drag out some twenty or thirty: Zhao Dingxin 赵鼎新, the bureau''s head, Lao She, Xiao Jun 萧军, Luo Binji 骆宾基, Duanmu Hongliang 端木蕻良, the actors Xun Huisheng 荀慧生 and Hou Xirui 侯喜瑞; placarded, taken by two trucks to the Confucius Temple at the Guozijian, made to kneel before the fire of books and costumes and beaten for three hours (Xiao Jun''s account in Wang Youqin, 227); then brought back to the Federation and struggled again, Lao She belted by girl students on the steps (Yang Mo''s diary, written up three months later); a writer denounces him for taking American money (Cao Ming, by Hao Ran)). The words: 下午3點半 (I, 267). Made public: Yang Mo 楊沫, her diary, in [[w.yang-mo-wenji]], II (Beijing shiyue wenyi chubanshe 北京十月文藝出版社, 1994), 5 (marking not seen; cited by [[w.pu-weihua-zalan-jiu-shijie]], 244 n.89), for the belting of Lao She at the Federation. To check: Yang Mo 楊沫, *Yang Mo wenji* 楊沫文集, II, 5 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 244 n.89); [[w.youqin-wenge-shounanzhe]], 227 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 244 n.88); [[w.zhang-zhou-enlai-yu-shoudu]], 167 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 268 n.54). Names: Lao She.'
     src:
       c: 702141f8
       rows:
-        - 'w.yang-jisheng-tiandi-fanfu I, 267–68: 1, 2'
-        - 'via w.yang-jisheng-tiandi-fanfu I, 268 n.54: 1, 2'
-        - 'w.dikotter-cultural-revolution 76 n.25: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 267–68: 1, 3, 4'
+        - 'via w.yang-jisheng-tiandi-fanfu I, 268 n.54: 1, 3, 4'
         - 'w.pu-weihua-zalan-jiu-shijie 234, 243–44, 244 n.88–89: 1'
+        - 'w.dikotter-cultural-revolution 76 n.25: 4'
     tags: [polity:prc, name:lao-she, a:place:peking, a:polity:la]
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '4'
+        witness: w.dikotter-cultural-revolution
+        reads: Lao She and twenty others, not over forty
+        at: 76 n.25
   - id: cal.1966-08-23.china-leadership-9
     when: Aug. 23–24
     date: '1966-08-23'
     place: peking
     thread: china-red-guards
-    c: 'Tsinghua University 清華大學, Peking.{1} After Mao''s poster "Bombard the Headquarters" spreads among the students about Aug. 20, posters "bombarding" Liu Shaoqi 劉少奇 go up: "Reorganize the Party Center, Defend Chairman Mao," "Bombard the Headquarters, Bombard Liu Shaoqi," "Pull Liu Shaoqi off His Horse" and others.{2} Another poster calls Liu''s speech of July 29 a great poisonous weed against Mao Zedong Thought. Many others attack Zhou Enlai, Deng Xiaoping and other Center leaders; by noon they cover the Tsinghua campus, and some old Red Guards call it rightists turning the sky over.{3}'
+    c: 'Tsinghua University 清華大學, Peking.{1} After Mao''s poster "Bombard the Headquarters" spreads among the students about Aug. 20, posters "bombarding" Liu Shaoqi 劉少奇 go up: "Reorganize the Party Center, Defend Chairman Mao," "Bombard the Headquarters, Bombard Liu Shaoqi," "Pull Liu Shaoqi off His Horse" and others.{2} Another poster calls Liu''s speech of July 29 a great poisonous weed against Mao Zedong Thought. Many others attack Zhou Enlai, Deng Xiaoping and other Center leaders;{4} by noon they cover the Tsinghua campus, and some old Red Guards call it rightists turning the sky over.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 252; [[w.pu-weihua-zalan-jiu-shijie]], 242 (Aug. 23: Peking University copies out Mao''s "Bombard the Headquarters: my big-character poster"; it reaches Tsinghua before dawn on Aug. 24, and the rebels put up posters against Liu Shaoqi, "Bombard Liu Shaoqi" and "Liu Shaoqi''s speech of July 29 a great poisonous weed against Mao Zedong Thought," and against Zhou Enlai and Deng Xiaoping); [[w.pu-weihua-zalan-jiu-shijie]], 242–43. Made public: [[w.pu-weihua-zalan-jiu-shijie]], 242 (2008; marking not seen). Names: Liu Shaoqi, Zhou Enlai, Deng Xiaoping.'
     src:
       c: ff11e013
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 252: 1, 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 242: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 242–43: 3'
+        - 'w.pu-weihua-zalan-jiu-shijie 242–43: 4, 5'
+        - 'w.pu-weihua-zalan-jiu-shijie 242: 1, 2, 4'
     tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, a:place:peking]
     variants:
       - unit: '1'
@@ -11973,13 +12027,18 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 25, 1966: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 504: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 124: 1'
-        - 'w.pu-weihua-zalan-jiu-shijie 123–24: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 123–24: 2'
     tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:tz, vis:only:prc+tz@3, name:peng-shaohui, name:yang-chengwu, a:polity:tz]
     time_range:
       - 1966-08-25T04:00Z
       - 1966-08-25T10:00Z
     time_zone: Asia/Shanghai
     time_band: afternoon
+    variants:
+      - unit: '2'
+        witness: w.pu-weihua-zalan-jiu-shijie
+        reads: a military delegation
+        at: 123–24
   - id: cal.1966-08-25.china-leadership-2
     when: Aug. 25
     date: '1966-08-25'
@@ -12006,10 +12065,10 @@ entries:
       c: 05aec755
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 164: 2, 3, 4'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1043: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 34–35: ?'
         - 'via x.undated.red-guard-materials-naming-poster-authors: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 124: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1043: 2'
+        - 'w.teiwes-tragedy-of-lin-biao 34–35: 2, 3, 4'
+        - 'w.pu-weihua-zalan-jiu-shijie 124: 2, 3'
     gloss:
       title: Commentary
       text:
@@ -12020,6 +12079,10 @@ entries:
         witness: w.pu-weihua-zalan-jiu-shijie
         reads: the bureau's poster, "Great Good News" 〈特大喜訊〉, names Yang Chengwu and the deputy chief of staff for foreign affairs; Wang Shangrong and Lei Yingfu sign first the operations department's, "Bombard Yang Chengwu" 〈炮轟楊成武〉, after the bureau's march that afternoon; He Long's office staff post their own
         at: '124'
+      - unit: '3'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: Wang Shangrong and Lei Yingfu are felled, not signers
+        at: II, 1043
   - id: cal.1966-08-25.china-leadership-4
     when: Aug. 25
     date: '1966-08-25'
@@ -12693,8 +12756,8 @@ entries:
       c: 2050e270
       rows:
         - 'w.macfarquhar-maos-last-revolution 128: 1, 2'
-        - 'w.yang-jisheng-tiandi-fanfu II, 664: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 246: 1'
+        - 'w.yang-jisheng-tiandi-fanfu II, 664: 1'
     tags: [polity:prc, name:xie-fuzhi, name:zhou-enlai, vis:only:prc]
   - id: cal.1966-08-26.china-leadership-7
     when: Aug. 26
@@ -14027,10 +14090,10 @@ entries:
       c: a88bb1c2
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1966: 1, 2, 3, 4, 5, 6, 7'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 50: ?'
         - 'w.jianguo-yilai-mao-zedong XVIII, 331: 7'
         - 'w.mao-zedong-zhuan VI, ch. 75 n.8: 2, 4, 6'
         - 'via w.mao-zedong-zhuan VI, ch.75 n.8: 2, 4, 6'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 50: 2, 7'
     tags: [name:mao-zedong, name:li-fuchun, polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1966-08-29.vietnam-hanoi
     when: Aug. 29
@@ -14522,22 +14585,25 @@ entries:
     also: [china-united-front]
     follows:
       - cal.1966-08-30.china-leadership-3
-    c: 'Mao reads Zhang Shizhao''s letter of that morning: his house was searched the night before;{1} to the Premier to deal with; Zhang to be protected.{2} Zhou Enlai orders the goods returned, two soldiers posted and Zhang moved secretly to Hospital 301, and writes out a list of leaders and democratic figures to be protected: Soong Ching Ling, Guo Moruo, Zhang Shizhao, Cheng Qian, He Xiangning, Fu Zuoyi, Zhang Zhizhong, Cai Tingkai, Shao Lizi, Li Zongren and others. Mao answers Zhang Sept. 1.{3} The letter asks Mao to ease matters somewhat "within the possible."{4} The list also has Jiang Guangnai, Sha Qianli and Zhang Xiruo, and the State''s vice-chairman, the vice-chairmen of the People''s Congress and the Consultative Conference, the vice-premiers, ministers and vice-ministers, the heads of the democratic parties and of the Supreme Court and Procuratorate.{5}'
+    c: 'Mao reads Zhang Shizhao''s letter of that morning: his house was searched the night before;{1} to the Premier to deal with; Zhang to be protected.{2} Zhou Enlai orders the goods returned, two soldiers posted and Zhang moved secretly to Hospital 301, and writes out a list of leaders and democratic figures to be protected: Soong Ching Ling, Guo Moruo, Zhang Shizhao, Cheng Qian, He Xiangning, Fu Zuoyi, Zhang Zhizhong, Cai Tingkai, Shao Lizi, Li Zongren and others.{6} Mao answers Zhang Sept. 1.{7} The letter asks Mao to ease matters somewhat "within the possible."{4} The list also has Jiang Guangnai, Sha Qianli and Zhang Xiruo, and the State''s vice-chairman, the vice-chairmen of the People''s Congress and the Consultative Conference, the vice-premiers, ministers and vice-ministers, the heads of the democratic parties and of the Supreme Court and Procuratorate.{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 30, 1966. [[w.zhou-enlai-nianpu-1949-2020]], III, 52 (Aug. 30, 1966; Zhou''s three orders on Zhang Shizhao and the list of persons to be protected); [[w.macfarquhar-maos-last-revolution]], 118 (Zhang complains directly to Mao, and at Mao''s prompting Zhou orders protection for the residences of a number of senior non-Communists, notably Song Qingling, moving some of them to PLA Hospital No. 301); [[w.jianguo-yilai-mao-zedong]], XVIII, 334–35 (Aug. 30, 1966; Mao''s note on Zhang''s letter of Aug. 30; printed from the manuscript; note 1: Mao''s reply of Sept. 1 as Zhang Hanzhi 章含之 gives it in *Fengyu qing* 风雨情; note 2: Zhou wrote "done" on the envelope at 2 p.m. Aug. 30 and listed those to be protected); [[w.mao-zedong-zhuan]], VI, ch. 75 n.9 (Zhang Shizhao writes Mao; Mao''s note on the letter, Aug. 30 by the note: ''to the Premier to deal with; he should be protected''; Zhou Enlai at once takes steps of protection and writes a list of those to be protected, headed by Soong Ching Ling, Guo Moruo and Zhang Shizhao, with Cheng Qian, He Xiangning, Fu Zuoyi, Zhang Zhizhong, Cai Tingkai, Shao Lizi, Jiang Guangnai, Sha Qianli, Zhang Xiruo and Li Zongren, and officers of State, Party and the democratic parties; some still suffered, with the Cultural Revolution Group stirring, n.9). [[w.pu-weihua-zalan-jiu-shijie]], 233–34, 234 n.69 (Zhang''s letter asks Mao to ease matters "within the possible"; Mao''s comment of the 30th, "to the Premier to handle; he should be protected"; Zhou that day writes out in his own hand a list of cadres to be protected); [[w.mao-zedong-zhuan]], VI, ch. 75. [[w.mao-zedong-zhuan]], VI, ch. 75. Made public: [[w.selected-works-of-zhou]], II, 470–71 (1989; cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10, with the Zhou chronology for Zhou''s actions). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 116–17 (1998; Mao''s order to Zhou, as [[w.macfarquhar-maos-last-revolution]], 118 n.10, cites it). The order: after [[cal.1966-08-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 52, its order on the page). To check: [[w.hanzhi-feng-yu-qing]], 51–56 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10a); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 116–17 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10c); [[w.mao-zedong-he-ta]], 356–61 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10d); [[w.mao-zedong-shuxin-xuanji]], 559–61, 601–03 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10e); [[w.macfarquhar-origins-of-the-cultural]], III, 635 n.128 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10f); [[w.zhou-enlai-nianpu-1949]], III, 53–54 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10g); [[w.selected-works-of-zhou]], II, 470–71 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10h); [[w.biographical-dictionary-of-republican]], I, 107 (cited by [[w.macfarquhar-maos-last-revolution]], 118 n.10i); Zhang Shizhao, letter to Mao Zedong of Aug. 30, 1966 on the search of his house the night of Aug. 29 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 334 n.1a); Zhou Enlai, note on the envelope of Zhang Shizhao''s letter, 2 p.m. Aug. 30, 1966: "Done" (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 334 n.2a); Zhou Enlai, handwritten list of leading cadres and noted democrats to be protected (Soong Ching Ling, Guo Moruo, Zhang Shizhao, Cheng Qian, He Xiangning, Fu Zuoyi, Zhang Zhizhong and others), Aug. 30, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 334 n.2b); Mao Zedong 毛泽东, comment on Zhang Shizhao''s 章士钊 letter (manuscript 手稿), Aug. 30, 1966 (cited by [[w.mao-zedong-zhuan]], VI, ch. 75 n.9). Names: Mao Zedong, Zhang Shizhao, Zhou Enlai, Soong Ching Ling, Guo Moruo, Cheng Qian, He Xiangning, Fu Zuoyi, Zhang Zhizhong, Cai Tingkai, Shao Lizi, Li Zongren, Jiang Guangnai, Sha Qianli, Zhang Xiruo. Check: whether Selected Works, II, 470–71 prints Zhou''s orders and the list; if not, the next in line is [[w.hanzhi-feng-yu-qing]], 51–56 (1994; marking not seen; the search of Zhang''s house), then [[w.zhou-enlai-nianpu-1949]], III, 53–54 (1997; marking not seen; as [[w.pu-weihua-zalan-jiu-shijie]], 234 n.69, cites it).'
     src:
       c: 5d3a1254
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Aug. 30, 1966: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 52: 3'
-        - 'w.macfarquhar-maos-last-revolution 118: ?'
-        - 'w.jianguo-yilai-mao-zedong XVIII, 334–35: 1, 2, 3'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.1a: 1, 2, 3'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.2a: 1, 2, 3'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.2b: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu V, Aug. 30, 1966: 1, 2, 6, 7'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 52: 6, 7'
+        - 'w.jianguo-yilai-mao-zedong XVIII, 334–35: 1, 2, 6, 7'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.1a: 1, 2, 6, 7'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.2a: 1, 2, 6, 7'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 334 n.2b: 1, 2, 6, 7'
         - 'w.mao-zedong-zhuan VI, ch. 75 n.9: 2'
         - 'via w.mao-zedong-zhuan VI, ch.75 n.9: 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 233–34, 234 n.69: ?'
         - 'w.mao-zedong-zhuan VI, ch. 75: 4, 5'
+        - 'w.macfarquhar-maos-last-revolution 118: 1, 2, 6'
+        - 'w.pu-weihua-zalan-jiu-shijie 233–34, 234 n.69: 1, 2, 6, 4'
     tags: [name:mao-zedong, name:zhou-enlai, polity:prc, vis:only:prc, name:cai-tingkai, name:cheng-qian, name:fu-zuoyi, name:guo-moruo, name:he-xiangning, name:li-zongren, name:shao-lizi, name:song-qingling, name:zhang-shizhao, name:zhang-zhizhong, name:jiang-guangnai, name:sha-qianli, name:zhang-xiruo]
   - id: cal.1966-08-30.china-leadership-2
     when: Aug. 30
@@ -14548,12 +14614,12 @@ entries:
     src:
       c: ae1702fe
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Aug. 30, 1966: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 638: 1, 2'
         - 'w.macfarquhar-maos-last-revolution 101: 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 175: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 938: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 118: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu V, Aug. 30, 1966: date'
+        - 'w.yang-jisheng-tiandi-fanfu I, 175: 1, 2'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 938: 1, 2'
     tags: [name:chen-boda, name:jiang-qing, polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1966-08-30.china-leadership-3
     when: Aug. 30
@@ -14954,9 +15020,9 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=471: 1, 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d199: 1, 2, 3'
         - 'w.gavin-gold-dollars-and-power 149: 1, 2'
-        - 'w.woods-fulbright 420: ?'
-        - 'w.johnson-white-house-diary 417: ?'
         - 'w.schwartz-lyndon-johnson-and-europe 121–22: 2, 4'
+        - 'w.woods-fulbright 420: 4'
+        - 'w.johnson-white-house-diary 417: 2'
     tags: [name:mansfield-mike, ok:note-substance]
     short: the Mansfield resolution
     time_range:
@@ -15019,8 +15085,8 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 382–83: 1, 2'
         - 'via w.gibbons-u-s-government-and IV, 382 n.95: 1, 2'
         - 'w.gibbons-u-s-government-and IV, 455: 1'
-        - 'w.zaroulis-who-spoke-up 88: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d163: 3'
+        - 'w.zaroulis-who-spoke-up 88: 1'
     tags: [name:mcnamara-robert-s, name:kaysen-carl, name:wiesner-jerome-b, name:kistiakowsky-george-b, a:place:hanoi]
     short: the JASON study
     variants:
@@ -15445,8 +15511,6 @@ entries:
       c: cb4fcb45
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 31, 1966: 1, 2'
-        - 'w.mao-zedong-zhuan VI, ch. 75: ?'
-        - 'w.chen-yi-nianpu 1163–64: ?'
         - 'w.dikotter-cultural-revolution 101 n.3: ?'
         - 'w.macfarquhar-maos-last-revolution 108: 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 53: 4'
@@ -15455,6 +15519,8 @@ entries:
         - 'w.chen-yun-nianpu-xiuding III, 156: 7'
         - 'w.deng-xiaoping-nianpu-1904 III, 1931: 8'
         - 'w.zhisui-private-life-of-chairman 471: 9'
+        - 'w.mao-zedong-zhuan VI, ch. 75: 2'
+        - 'w.chen-yi-nianpu 1163–64: 1, 2'
     tags: [name:mao-zedong, name:chen-yi, polity:prc, name:jiang-qing, name:lin-biao, name:zhou-enlai, name:ye-jianying, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:li-zhisui]
     time_range:
       - 1966-08-31T04:00Z
@@ -15725,7 +15791,7 @@ entries:
       c: 061e88c7
       rows:
         - 'w.macfarquhar-maos-last-revolution 128: 1, 2'
-        - 'w.yang-jisheng-tiandi-fanfu II, 665: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 665: 1, 2'
     tags: [polity:prc, vis:only:prc]
     variants:
       - unit: '2'

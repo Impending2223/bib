@@ -75,8 +75,8 @@ entries:
         - 'via w.gibbons-u-s-government-and IV, 627 n.60: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d155: 1, 2'
         - 'via x.1967-05-01.enthoven-to-mcnamara-increase-of-southeast: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 138: ?'
         - 'w.berman-lyndon-johnsons-war 36–37: 1, 3'
+        - 'w.drea-mcnamara-clifford-and-the-2011 138: 2'
     tags: [name:enthoven-alain-c, name:mcnamara-robert-s, ok:note-substance, a:polity:us, a:place:hanoi, a:polity:rvn]
     time_range:
       - 1967-05-01T13:00Z
@@ -785,19 +785,30 @@ entries:
     place: sacramento
     thread: black-nationalism
     also: [crime-and-hijacking]
-    c: Sacramento. Armed Black Panthers from Oakland, some thirty, led by Seale, at the Capitol against Mulford's bill to forbid carrying loaded guns in public; Seale reads the party's "Executive Mandate Number One" on the steps; the group enters the Assembly's chamber. Seale and others arrested.{1} Seale, entering by the wrong door, ends up on the Assembly floor, shotgun in hand; it costs him a year in jail.{2}
+    c: Sacramento. Armed Black Panthers from Oakland, some thirty, led by Seale, at the Capitol against Mulford's bill to forbid carrying loaded guns in public;{3} Seale reads the party's "Executive Mandate Number One" on the steps;{5} the group enters the Assembly's chamber.{6} Seale and others arrested.{7} Seale, entering by the wrong door, ends up on the Assembly floor, shotgun in hand; it costs him a year in jail.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '4'
     n: 'A.B. 1591 (Mulford), 1967 Regular Session. [[w.branch-at-canaans-edge]], 608–9 (two dozen men with guns and six women; twenty-six arrested near a gas station; Reagan on the lawn with a social studies class); [[w.white-making-of-the-president-1969]], 206 (May 1967, the Black Panthers of Oakland "with guns in hand" invade the galleries of the California Assembly at Sacramento; not the day, the number, Seale or the bill); [[w.churchill-cointelpro-papers]], 356 n.63. To check: [[w.bloom-black-against-empire]]; [[w.seale-seize-the-time]]; [[w.newton-revolutionary-suicide]]; [[w.winkler-gunfight]]; "Armed Negroes Enter California Assembly in Gun Bill Protest," [*New York Times*, May 3, 1967](https://timesmachine.nytimes.com/timesmachine/1967/05/03/issue.html), at 24 (cited by [[w.branch-at-canaans-edge]], 608); [[w.gitlin-sixties]], 348–49 (cited by [[w.branch-at-canaans-edge]], 608); [[w.hilliard-this-side-of-glory]], 122 (cited by [[w.branch-at-canaans-edge]], 609); [*New York Times*, May 21, 1967](https://timesmachine.nytimes.com/timesmachine/1967/05/21/issue.html), at 66 (cited by [[w.branch-at-canaans-edge]], 609); Sol Stern, "The Call of the Black Panthers," *New York Times Magazine*, Aug. 6, 1967, at 10ff (cited by [[w.branch-at-canaans-edge]], 609). See [[cal.1966-10-15.black-nationalism]]. Names: Seale, Mulford. Check: the number and the arrests.'
     src:
       c: 0d3024c7
       rows:
-        - 'w.branch-at-canaans-edge 608–9: 1'
-        - 'via x.1967-05-03.armed-negroes-enter-california-assembly-in: 1'
-        - 'via x.1993.hilliard-david-and-lewis-cole-this: 1'
-        - 'via x.1967-05-21.new-york-times-may-21-1967: 1'
-        - 'via x.1967-08-06.sol-stern-the-call-of-the: 1'
-        - 'w.white-making-of-the-president-1969 206: ?'
+        - 'w.branch-at-canaans-edge 608–9: 3, 5, 6, 7'
+        - 'via x.1967-05-03.armed-negroes-enter-california-assembly-in: 3, 5, 6, 7'
+        - 'via x.1993.hilliard-david-and-lewis-cole-this: 3, 5, 6, 7'
+        - 'via x.1967-05-21.new-york-times-may-21-1967: 3, 5, 6, 7'
+        - 'via x.1967-08-06.sol-stern-the-call-of-the: 3, 5, 6, 7'
         - 'w.churchill-cointelpro-papers 356 n.63: 2'
+        - 'w.white-making-of-the-president-1969 206: 3, 6'
     tags: [state:ca, city:oakland, name:seale-bobby, name:mulford-don, a:place:sacramento, a:place:oakland]
+    variants:
+      - unit: '6'
+        witness: w.white-making-of-the-president-1969
+        reads: the galleries
+        at: '206'
   - id: cal.1967-05-02.mississippi
     when: May 2
     date: '1967-05-02'
@@ -1345,11 +1356,11 @@ entries:
         - 'via w.gibbons-u-s-government-and IV, 623 n.56: 1, 2, 3, 4'
         - 'via w.gibbons-u-s-government-and IV, 631 n.67: 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d157: 1, 2, 3, 4'
-        - 'w.preston-war-council 237: ?'
         - 'via w.preston-war-council 237 n.3a: ?'
-        - 'w.bird-color-of-truth 357: ?'
         - 'w.berman-lyndon-johnsons-war 3–4, 39–41: 1, 2'
         - 'via x.1967-05-03.mcgeorge-bundy-to-johnson-letter-and: 1, 2'
+        - 'w.preston-war-council 237: 4'
+        - 'w.bird-color-of-truth 357: 1, 2'
     tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, name:norstad-lauris, name:bradley-omar-n, name:westmoreland-william]
     time_range:
       - 1967-05-03T13:00Z
@@ -1474,14 +1485,18 @@ entries:
     date: '1967-05-03'
     place: winnetka
     thread: king
-    c: Ray, as John L. Rayns, rooming at 2731 North Sheffield, starts as dishwasher and cook's helper at the Indian Trail restaurant in Winnetka, Ill.; he stays about eight weeks and is paid $664.34 from May 7 to June 25, the only income known after the escape. On Apr. 30 he pays $13.61 for a week's rent.{1} The name, with a social security number, is one John Ray has used; Ray later says the brothers interchanged their numbers.{2}
+    c: Ray, as John L. Rayns, rooming at 2731 North Sheffield, starts as dishwasher and cook's helper at the Indian Trail restaurant in Winnetka, Ill.;{3} he stays about eight weeks and is paid $664.34 from May 7 to June 25, the only income known after the escape.{4} On Apr. 30 he pays $13.61 for a week's rent.{5} The name, with a social security number, is one John Ray has used; Ray later says the brothers interchanged their numbers.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.report-of-the-department]], 66, 99, 156, 160 (Exhibit 5''s payroll checks: $57.69 May 7; $84.89 May 14, 21 and 28; $89.63 June 4 and 11; $95.19 June 18; $77.53 June 25); [[w.hsca-final-report]], 341; [[w.hsca-final-report]], 337, 346 (the job). (Exhibit 5 lists the checks.) Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 66); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 66). Names: Ray, John Ray.'
     src:
       c: d9672822
       rows:
-        - 'w.report-of-the-department 66, 99, 156, 160: ?'
         - 'w.hsca-final-report 341: 2'
-        - 'w.hsca-final-report 337, 346: ?'
+        - 'w.report-of-the-department 66, 99, 156, 160: 4'
+        - 'w.hsca-final-report 337, 346: 3'
     tags: [name:ray-james-earl, name:john-ray, a:place:winnetka]
   - id: cal.1967-05-03.king-2
     when: May 3
@@ -6434,10 +6449,10 @@ entries:
     src:
       c: 1a2930ef
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 149–50: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 429–30: 1, 2'
         - 'via w.yang-jisheng-tiandi-fanfu I, 430 n.32: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 429: 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 149–50: date'
     tags: [name:zhou-enlai, name:li-zuopeng, polity:prc, vis:only:prc, name:chen-boda, name:xiao-hua, ok:note-substance, a:place:yanan, a:place:peking]
   - id: cal.1967-05-13.china-leadership-4
     when: May 13
@@ -7634,12 +7649,12 @@ entries:
         - 'via w.drea-mcnamara-clifford-and-the-2011 428 n.8a: 1'
         - 'w.johnson-vantage-point 290: 1, 2, 3'
         - 'w.poole-joint-chiefs-of-staff-2012 169: 1, 2'
-        - 'w.friedman-shadow-cold-war 158: ?'
         - 'via x.2000.judith-klinghoffer-1967-middle-east-crisis-second-vietnam: ?'
         - 'w.buchanan-greatest-comeback 162: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d340: 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d240: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d297: 5'
+        - 'w.friedman-shadow-cold-war 158: 1'
     tags: [name:fawzi-mohammed, name:rikhye-indar-jit, name:u-thant, name:nasser-gamal-abdel, a:polity:uar, a:place:sinai, a:polity:sy, a:place:gaza, a:polity:ussr, a:polity:il, name:helms-richard]
     short: Egypt's troops into Sinai
   - id: cal.1967-05-16.mayors-philadelphia
@@ -8496,17 +8511,20 @@ entries:
     date: '1967-05-17'
     place: washington
     thread: vietnam-congress
-    c: 'Sixteen Senators led by Church, the text coordinated with State, "A Plea for Realism": for a negotiated settlement, but "steadfastly opposed to any unilateral withdrawal"; no "misconceptions in Hanoi."{1} Cooper and Hatfield the Republicans;{2} eighteen House Democrats with them.{3}'
+    c: 'Sixteen Senators led by Church, the text coordinated with State, "A Plea for Realism": for a negotiated settlement, but "steadfastly opposed to any unilateral withdrawal";{4} no "misconceptions in Hanoi."{5} Cooper and Hatfield the Republicans;{2} eighteen House Democrats with them.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[113 Cong. Rec. 13,011–13](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-3-1.pdf#page=75) (1967) (Senate, May 17, 1967). [[w.gibbons-u-s-government-and]], IV, 686; [[w.woods-fulbright]], 448 (some fifteen, Fulbright among them). [[w.mann-grand-delusion]], 544. To check: *New York Times*, [May 17](https://timesmachine.nytimes.com/timesmachine/1967/05/17/issue.html) and [May 18, 1967](https://timesmachine.nytimes.com/timesmachine/1967/05/18/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 686 n.39). Names: Church, Cooper, Hatfield.'
     src:
       c: 3265f897
       rows:
-        - 'w.gibbons-u-s-government-and IV, 686: 1, 2, 3'
-        - 'via w.gibbons-u-s-government-and IV, 686 n.39a: 1, 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-3-1.pdf#page=75: 1, 2, 3'
-        - 'w.mann-grand-delusion 544: 1, 2'
-        - 'via w.mann-grand-delusion 544 n.8: 1'
-        - 'w.woods-fulbright 448: ?'
+        - 'w.gibbons-u-s-government-and IV, 686: 4, 5, 2, 3'
+        - 'via w.gibbons-u-s-government-and IV, 686 n.39a: 4, 5, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-3-1.pdf#page=75: 4, 5, 2, 3'
+        - 'w.mann-grand-delusion 544: 4, 5, 2'
+        - 'via w.mann-grand-delusion 544 n.8: 4, 5'
+        - 'w.woods-fulbright 448: 4'
     tags: [name:church-frank, name:cooper-john-sherman, name:hatfield-mark-o, a:place:hanoi]
     short: Church's "Plea for Realism"
     time_range:
@@ -8515,6 +8533,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '4'
+        witness: w.woods-fulbright
+        reads: some fifteen Senators
+        at: '448'
   - id: cal.1967-05-17.vietnam-support
     when: May 17
     date: '1967-05-17'
@@ -11932,12 +11955,12 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d49: 1'
         - 'w.drea-mcnamara-clifford-and-the-2011 429: 1'
-        - 'w.dallek-flawed-giant 426: ?'
         - 'w.gaulle-discours-et-messages-5 chronology, 1967, and 1967 n.101: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 22, 1967: 2'
         - 'w.buchanan-greatest-comeback 162: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d35: 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d240: 1'
+        - 'w.dallek-flawed-giant 426: 1, 2'
     tags: [name:nasser-gamal-abdel, a:place:bir-gafgafa, a:place:sinai, a:polity:il, a:polity:uar, a:place:eilat]
     short: the Strait of Tiran closed
     time_range:
@@ -12100,8 +12123,8 @@ entries:
       c: 390cac92
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 154–55: 2, 3'
-        - 'w.chen-yi-nianpu 1190: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d180: 2'
+        - 'w.chen-yi-nianpu 1190: 2'
     tags: [polity:prc, polity:drv, polity:us, name:chen-yi, a:polity:prc, a:place:hanoi]
     time_range:
       - 1967-05-22T04:00Z
@@ -13844,16 +13867,19 @@ entries:
     time: 1967-05-24T16:35Z
     place: washington
     thread: middle-east-six-day-war
-    c: 'The National Security Council, noon, on the Middle East. Rusk: serious, not yet desperate.{1} Johnson, of Symington''s and Fulbright''s statements that the United States cannot manage two crises at once, a choice between Israel and Vietnam: Rusk to tell Mansfield "this kind of music in the Senate is just what Kosygin wants to hear." Rusk: "doves have become hawks, and vice versa."{2} McNamara: no substance to "the Fulbright/Symington notion."{3}'
+    c: 'The National Security Council, noon, on the Middle East.{4} Rusk: serious, not yet desperate.{5} Johnson, of Symington''s and Fulbright''s statements that the United States cannot manage two crises at once, a choice between Israel and Vietnam: Rusk to tell Mansfield "this kind of music in the Senate is just what Kosygin wants to hear." Rusk: "doves have become hawks, and vice versa."{2} McNamara: no substance to "the Fulbright/Symington notion."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[FRUS 1964–68, XIX, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v19/d54). [[w.woods-j-william-fulbright-vietnam]], 151 (the two Senators; Rusk''s remark); [[w.drea-mcnamara-clifford-and-the-2011]], 429–30 (Thomson in Washington May 24 with Eugene Rostow and Rusk; Johnson hears the gist of the British plan at the NSC at midday). Made public: FRUS 1964–68, XIX. Names: Rusk, Johnson, Symington, Fulbright, Mansfield, Kosygin, McNamara. Check: FRUS''s record, by the Daily Diary, has the meeting 12:35 to 1:25 p.m., not noon.'
     src:
       c: b2e2e37b
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d54: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d54: 4, 5, 2, 3'
         - 'w.woods-j-william-fulbright-vietnam 151: ?'
         - 'w.woods-j-william-fulbright-vietnam 151: 2'
         - 'via x.1967-05-24.nsc-middle-east-saunders-record: 2'
-        - 'w.drea-mcnamara-clifford-and-the-2011 429–30: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 429–30: 4'
     tags: [name:rusk-dean, name:johnson-lyndon-b, name:symington-william-s, name:fulbright-j-william, name:mansfield-mike, name:kosygin-aleksei, name:mcnamara-robert-s, a:polity:us, a:polity:il]
   - id: cal.1967-05-24.middle-east-six-day-war-2
     when: May 24
@@ -15765,8 +15791,8 @@ entries:
     src:
       c: d7827f7b
       rows:
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 153: ?'
         - 'w.macfarquhar-maos-last-revolution 182: 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 153: date'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:ulanhu, name:kang-sheng, name:wang-li, ok:note-substance, a:place:hohhot, a:place:inner-mongolia, a:polity:mn]
   - id: cal.1967-05-26.china-leadership-4
     when: May 26
@@ -15825,17 +15851,20 @@ entries:
     thread: middle-east-six-day-war
     follows:
       - cal.1967-05-26.middle-east-six-day-war-2
-    c: 'Eban, with Harman, and Johnson, 7:15 to 8:40 p.m.: what will the United States do to keep the Strait open? Johnson: Israel must not be responsible for starting hostilities; the maritime powers to act, on the British plan;{2} and twice, "Israel will not be alone unless it decides to go it alone."{3}'
+    c: 'Eban, with Harman, and Johnson, 7:15 to 8:40 p.m.: what will the United States do to keep the Strait open?{4} Johnson: Israel must not be responsible for starting hostilities;{5} the maritime powers to act, on the British plan;{6} and twice, "Israel will not be alone unless it decides to go it alone."{3}'
     cut_from:
       '2': '1'
       '3': '1'
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: '[FRUS 1964–68, XIX, doc. 77](https://history.state.gov/historicaldocuments/frus1964-68v19/d77) (memorandum of conversation, 7:15–8:40 p.m.). [[w.rusk-as-i-saw-it-1990]], 386 (restraint urged; "not alone"); [[w.dallek-flawed-giant]], 427 (Eban with Johnson, May 26: the three possibilities, the British plan for the maritime powers, Johnson''s preference for the U.N., "Israel need not be alone unless it chooses to go alone"; not the hours). Johnson speaks from the notes of his meeting with his advisers earlier in the day (doc. 77). See [[cal.1967-05-25.middle-east]]. Names: Eban, Harman, Johnson. Check: Dallek, 427, gives "Israel need not be alone unless it chooses to go alone."'
     src:
       c: 409f583b
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d77: 2, 3'
-        - 'w.rusk-as-i-saw-it-1990 386: ?'
-        - 'w.dallek-flawed-giant 427: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d77: 4, 5, 6, 3'
+        - 'w.rusk-as-i-saw-it-1990 386: 5, 3'
+        - 'w.dallek-flawed-giant 427: 4, 6, 3'
     tags: [name:eban-abba-s, name:johnson-lyndon-b, name:harman-avraham, a:polity:us, a:polity:il, a:polity:uk]
     time_zone: America/New_York
     variants:
@@ -17176,11 +17205,11 @@ entries:
       c: 9d36900f
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, May 28, 1967: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 153: ?'
         - 'w.jianguo-yilai-mao-zedong XIX, 95–96: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 95 n.1: 1, 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 76 n.26: 1'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.26: 1'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 153: 1'
     tags: [name:mao-zedong, name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-28.china-leadership-2
     when: May 28
@@ -18209,9 +18238,14 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d386: 2, 3, 4'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 27, 1967: 3'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 July 29, 1968, note on Biafra, and 1968 n.55: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 July 29, 1968, note on Biafra, and 1968 n.55: 3'
     tags: [name:ojukwu-chukwuemeka-odumegwu, name:gowon-yakubu, polity:ng, a:place:enugu, a:polity:ng, a:place:biafra, a:polity:uk]
     short: Biafra's secession
+    variants:
+      - unit: '3'
+        witness: w.gaulle-lettres-notes-et-carnets-1987
+        reads: May 27
+        at: July 29, 1968, note on Biafra, and 1968 n.55
   - id: cal.1967-05-30.middle-east
     when: May 30
     date: '1967-05-30'
@@ -18225,9 +18259,9 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d103: 1, 2'
         - 'w.drea-mcnamara-clifford-and-the-2011 436: 2'
-        - 'w.dallek-flawed-giant 427: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 31, 1967: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d102: 3'
+        - 'w.dallek-flawed-giant 427: 1'
     tags: [name:hussein-ibn-talal, name:nasser-gamal-abdel, name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, a:place:cairo, a:polity:uar]
   - id: cal.1967-05-30.railroads
     when: May 30
@@ -19336,30 +19370,37 @@ entries:
     date: 1967-05
     thread: china-wuhan
     also: [china-mao-cr, china-foreign]
-    c: 'Mao receives a foreign military delegation and explains the Cultural Revolution, Lin Biao and others present. It began, he says, with Yao Wenyuan''s critique of *Hai Rui* in the winter of 1965;{1} the capital was held by revisionists, "not a drop of water in, not a needle";{2} Jiang Qing had it organized in Shanghai; he read the text three times. By policy and tactics four stages: from Yao''s article to the Eleventh Plenum, launching; from the Plenum to the January storm, turning the course; from the seizure to the great alliance and three-in-one; from Qi Benyu''s *Patriotism or National Betrayal?* and the critique of *Self-Cultivation*, the fourth.{3}'
+    c: 'Mao receives a foreign military delegation and explains the Cultural Revolution, Lin Biao and others present.{4} It began, he says, with Yao Wenyuan''s critique of *Hai Rui* in the winter of 1965;{5} the capital was held by revisionists, "not a drop of water in, not a needle";{2} Jiang Qing had it organized in Shanghai; he read the text three times. By policy and tactics four stages: from Yao''s article to the Eleventh Plenum, launching; from the Plenum to the January storm, turning the course; from the seizure to the great alliance and three-in-one; from Qi Benyu''s *Patriotism or National Betrayal?* and the critique of *Self-Cultivation*, the fourth.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, May 1967 (no day); [[w.macfarquhar-maos-last-revolution]], 170–71 (to visiting Albanian officers: the original idea was to pick some successors from the intellectuals; the Peking Revolutionary Committee was "not necessarily appropriate" and there has to be a reorganization); [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.64 (Mao to an Albanian military delegation: Peking under Peng Zhen let in no needle, no drop of water); [[w.mao-zedong-zhuan]], VI, ch. 76 n.45 (May 1967 by the note, Mao''s talk with a foreign military delegation (the entry''s delegation), of which the book quotes a passage on the intellectuals: he had thought to rear some successors among them and it has turned out far from ideal; the criticism of the bourgeois reactionary line was raised by intellectuals and young students, but the January storm''s seizure of power and thorough revolution must be finished by the workers, peasants and soldiers, the masters of the age; intellectuals change fast and sense things quickly but are limited by their instincts, short of thorough revolutionary spirit and often speculative; the book gives no other point of the entry, n.45). Made public: [[w.jin-1949-1989-niande-zhongguo]], 611 (1989; copyright page seen: priced, ISBN, Xinhua, no 内部 mark). Circulated in China: [[w.zheng-fa-hong-qi]], Oct. 17, 1967, 5 (a Red Guard paper; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.64a). Check: MacFarquhar (50) has Mao tell a visiting Albanian delegation in 1967 that it would have been "unsafe" to walk Peking''s streets before May 1966, and that two divisions were added to the garrison when the reorganization of the Peking committee was announced; whether this talk. Check: the day; the book dates the talk by its audience ("a delegation of visiting Albanian officers") only; the entry has "a foreign military delegation" in May. To check: [[w.nianyi-guanyu-he-long-yuanande]], 3 (cited by [[w.macfarquhar-maos-last-revolution]], 50 n.85); Minutes of Mao Zedong''s conversation with Albanian visitors, transcript in Chinese diary no. 10, in the authors'' possession (cited by [[w.macfarquhar-maos-last-revolution]], 171 n.3); [[w.zheng-fa-hong-qi]], Oct. 17, 1967, 5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.64a); Mao Zedong, remarks to an Albanian military delegation, May 1967, quoted in [[w.jin-1949-1989-niande-zhongguo]], 611 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.64b); Mao Zedong 毛泽东, talk with a foreign military delegation 外国军事代表团 (record 谈话记录), May 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.45). Names: Mao Zedong, Lin Biao, Yao Wenyuan, Jiang Qing, Qi Benyu. Check: the delegation and the day; the nianpu gives only "5月."'
     src:
       c: a8102a9f
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, May 1967: 1, 2, 3'
-        - 'w.macfarquhar-maos-last-revolution 170–71: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, May 1967: 4, 5, 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 440 n.64: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 440 n.64a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 440 n.64b: 2'
-        - 'w.mao-zedong-zhuan VI, ch. 76 n.45: ?'
+        - 'w.macfarquhar-maos-last-revolution 170–71: 4'
+        - 'w.mao-zedong-zhuan VI, ch. 76 n.45: 4'
     tags: [name:mao-zedong, name:lin-biao, name:yao-wenyuan, name:jiang-qing, polity:prc, name:qi-benyu, a:place:shanghai]
   - id: cal.1967-05.china-leadership-2
     when: May
     date: 1967-05
     thread: china-mao
-    c: 'Mao sends Wang Dongxing to see Deng Xiaoping with three points: be patient, do not hurry; Liu and Deng can be separated; if need be, write to him.{1} Deng asks to talk with Mao, saying many poster charges are untrue. One night Mao has Xu Yefu fetch Deng to his home; Deng reports in detail on 1931 (he left the Seventh Red Army for Shanghai to report) and accepts Mao''s criticism of his and Liu''s work groups. If Deng has business, Mao says, go to Wang Dongxing or write him.{2}'
+    c: 'Mao sends Wang Dongxing to see Deng Xiaoping with three points: be patient, do not hurry; Liu and Deng can be separated; if need be, write to him.{1} Deng asks to talk with Mao, saying many poster charges are untrue.{3} One night Mao has Xu Yefu fetch Deng to his home;{4} Deng reports in detail on 1931 (he left the Seventh Red Army for Shanghai to report) and accepts Mao''s criticism of his and Liu''s work groups. If Deng has business, Mao says, go to Wang Dongxing or write him.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, May 1967 (no day); [[w.deng-xiaoping-nianpu-1904]], III, 1937 (May 1967; Deng, at home, receives Wang Dongxing 汪东兴, sent by Mao, who conveys Mao''s three views: first, to endure and not be anxious; second, Liu and Deng can be separated; third, if there is anything he may write to Mao; Deng says that many questions in the big-character posters outside do not accord with fact, and asks to talk with Mao in person; Wang reports the request to Mao; then, one night late, Mao''s secretary Xu Yefu 徐业夫 fetches Deng to Mao, and they talk till near dawn: Deng reports how in the thirties he left the Seventh Red Army for Shanghai to report to the Center, and accepts Mao''s criticism of the work teams; asked whom to report to, Mao says Wang Dongxing or a letter to himself; asked his view of Lin Biao, Deng does not answer; the words: 一天深夜); [[w.yang-jisheng-tiandi-fanfu]], II, 847 (by Mao Mao''s account, Mao just back in Peking from outside; Yang''s note: by the Mao chronology Mao did not leave Peking before July 14, 1967, and Mao Mao may have the time wrong; soon after, Mao sees Deng once). Made public: 2013. Names: Mao Zedong, Wang Dongxing, Deng Xiaoping, Liu Shaoqi, Xu Yefu. Check: the days; the nianpu has only "同月" and "一天深夜."'
     src:
       c: e691e95c
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, May 1967: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu VI, May 1967: 1, 3, 4, 5'
         - 'w.deng-xiaoping-nianpu-1904 III, 1937: 1'
-        - 'w.yang-jisheng-tiandi-fanfu II, 847: ?'
+        - 'w.yang-jisheng-tiandi-fanfu II, 847: 4'
     tags: [name:mao-zedong, name:deng-xiaoping, name:liu-shaoqi, polity:prc, vis:only:prc, name:wang-dongxing, name:xu-yefu, a:place:shanghai]
   - id: cal.1967-05-31.china-leadership
     when: May 31
@@ -19607,7 +19648,7 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 428–29: 1, 2'
         - 'via w.yang-jisheng-tiandi-fanfu I, 429 n.28: 1, 2'
-        - 'w.teiwes-tragedy-of-lin-biao 43: ?'
+        - 'w.teiwes-tragedy-of-lin-biao 43: 1, 2'
     tags: [polity:prc, vis:only:prc, name:ye-qun, name:mao-zedong, ok:fields-place, name:lin-biao, name:xu-yefu, a:place:peking, a:place:yanan]
     variants:
       - unit: '1'
@@ -19619,13 +19660,16 @@ entries:
     date: 1967-05
     at: before 1967-05-13
     thread: china-wuhan
-    c: 'Ye Qun 葉群, on Mao''s word, at once receives Liu Suyuan 劉素媛 and others of the army troupes: Lin Biao shares their view;{1} "do not fear being called conservatives ... be revolutionary royalists"; the army differs from the localities, and even with bad men in it may not be stormed.{2}'
+    c: 'Ye Qun 葉群, on Mao''s word, at once receives Liu Suyuan 劉素媛 and others of the army troupes: Lin Biao shares their view;{1} "do not fear being called conservatives ... be revolutionary royalists";{3} the army differs from the localities, and even with bad men in it may not be stormed.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 429; [[w.teiwes-tragedy-of-lin-biao]], 43 (Ye Qun receives the three dancers, tells them their support of Wu Faxian is right and endorses their show for May 13; seeing their faction a minority, she advises them to join the navy''s and the logistics department''s "royalists"). Made public: 2011. To check: [[w.nianyi-da-dongluande-niandai]], 287, 379–80 (cited by [[w.teiwes-tragedy-of-lin-biao]], 44 n.86a); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 292 (cited by [[w.teiwes-tragedy-of-lin-biao]], 44 n.86b); [[w.barnouin-ten-years-of-turbulence]], 132–34 (cited by [[w.teiwes-tragedy-of-lin-biao]], 44 n.86c). See [[cal.1967-05.china-leadership-17]]. Names: Ye Qun, Lin Biao, Mao Zedong.'
     src:
       c: 4e0dc5be
       rows:
-        - 'w.yang-jisheng-tiandi-fanfu I, 429: 1, 2'
-        - 'w.teiwes-tragedy-of-lin-biao 43: ?'
+        - 'w.yang-jisheng-tiandi-fanfu I, 429: 1, 3, 4'
+        - 'w.teiwes-tragedy-of-lin-biao 43: 1, 3'
     tags: [polity:prc, vis:only:prc, name:ye-qun, name:lin-biao, name:mao-zedong]
     variants:
       - unit: '1'

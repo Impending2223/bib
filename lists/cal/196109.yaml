@@ -18,16 +18,16 @@ entries:
         - 'w.schlesinger-thousand-days-1965 459–60: 1'
         - 'w.rusk-as-i-saw-it-1990 253–54: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
-        - 'w.schlesinger-journals 132–33: ?'
-        - 'w.friedman-shadow-cold-war 67: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d315: 2'
         - 'w.akten-zur-auswartigen-politik no. 11, 83 n.65: 1, 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 412: 2'
         - 'w.aapd-1961 no. 178, 788 n.8: 1, 2'
-        - 'w.akten-zur-auswartigen-politik no. 62, 325 n.7: ?'
         - 'w.aapd-1961 no. 255, 1082 n.19: 2'
         - 'w.akten-zur-auswartigen-politik no. 61, 298 n.49, 313 n.110: 1, 2'
         - 'w.beschloss-crisis-years 306: 3'
+        - 'w.schlesinger-journals 132–33: 1'
+        - 'w.friedman-shadow-cold-war 67: 2'
+        - 'w.akten-zur-auswartigen-politik no. 62, 325 n.7: 1'
     tags: [name:wiesner-jerome-b, a:polity:ussr, a:place:belgrade, ok:fields-time]
     short: the Soviet resumption
   - id: cal.1961-09-01.berlin-and-vienna
@@ -223,8 +223,8 @@ entries:
     src:
       c: e982c50c
       rows:
-        - 'w.schlesinger-journals 132–33: ?'
         - 'w.beschloss-crisis-years 306: 3'
+        - 'w.schlesinger-journals 132–33: time'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge, name:mccloy-john-j, name:dean-arthur-h, name:murrow-edward-r, name:schlesinger-arthur-m-jr, a:place:hyannis-port, a:polity:ussr]
     time_zone: America/New_York
   - id: cal.1961-09-01.china-industry
@@ -2553,18 +2553,21 @@ entries:
     place: belgrade
     thread: yugoslavia
     also: [berlin-and-vienna, testing, east-germany]
-    c: 'Belgrade. Tito to the nonaligned conference: a stable East German state developing under socialism set against a West Germany seething with "Fascist and revanchist conceptions"; on testing, reproaches France and accepts in full the Soviet account of the resumption;{5} a passage on Berlin Kennan finds could be Khrushchev''s.{6} On aid, by Kennan''s quotation: bilateral technical assistance should not be excluded entirely, but it carries "rivalry, interference in internal affairs, the imposing of influence and the like," and should in general be channeled through international organizations.{2} Such aid, he says, sometimes does more harm than good.{3}'
+    c: 'Belgrade.{7} Tito to the nonaligned conference: a stable East German state developing under socialism set against a West Germany seething with "Fascist and revanchist conceptions";{8} on testing, reproaches France and accepts in full the Soviet account of the resumption;{9} a passage on Berlin Kennan finds could be Khrushchev''s.{6} On aid, by Kennan''s quotation: bilateral technical assistance should not be excluded entirely, but it carries "rivalry, interference in internal affairs, the imposing of influence and the like," and should in general be channeled through international organizations.{2} Such aid, he says, sometimes does more harm than good.{3}'
     cut_from:
       '5': '1'
       '6': '1'
+      '7': '5'
+      '8': '5'
+      '9': '5'
     n: '[FRUS 1961–63, XVI, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v16/d97). [FRUS 1961–63, XVI, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v16/d96). [[w.akten-zur-auswartigen-politik]], no. 210, 953 n.4 (Tito taking up the two-state theory, by Allardt). [[w.aapd-1961]], no. 327, 1345 n.15. Names: Tito, Kennan, Khrushchev. To check: the text of Tito''s speech. Check: the day; the telegram of Sept. 3 follows the speech.'
     src:
       c: fa4be5a6
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d96: 7, 8, 9, 6'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 2, 3'
-        - 'w.akten-zur-auswartigen-politik no. 210, 953 n.4: ?'
         - 'w.aapd-1961 no. 327, 1345 n.15: 6'
+        - 'w.akten-zur-auswartigen-politik no. 210, 953 n.4: 8'
     tags: [name:tito-josip-broz, name:kennan-george-f, name:khrushchev-nikita-s, a:place:belgrade, a:polity:de, a:polity:fr, a:place:berlin, a:polity:ddr]
     aliases: [cal.1961-09-03.yugoslavia-3]
   - id: cal.1961-09-03.cyprus
@@ -3537,19 +3540,21 @@ entries:
     place: moscow
     thread: soviet-union
     also: [press, berlin-and-vienna, east-germany]
-    c: 'Moscow.{1} Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26.{2} Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city."{8} Sulzberger mails it Sept. 10.{9} He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. He speaks too of terms, Germany and war.{4}'
+    c: 'Moscow.{1} Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26.{2} Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States";{10} agreement "in principle with the peace treaty and a free city."{11} Sulzberger mails it Sept. 10.{9} He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. He speaks too of terms, Germany and war.{4}'
     cut_from:
       '8': '3'
       '9': '3'
+      '10': '8'
+      '11': '8'
     n: '[FRUS 1961–63, VI, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v06/d20) (the Editorial Note; the message quoted). [FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67) (n.2). [[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin); [[w.beschloss-crisis-years]], 309. Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: [[w.sulzberger-last-of-the-giants]], 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–10) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); [[w.burr-new-sources-on-the]], 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
     src:
       c: f31fb6e6
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 8, 9'
+        - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 10, 11, 9'
         - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
-        - 'w.guan-vietnamese-communists-relations-with 199: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
-        - 'w.beschloss-crisis-years 309: 8'
+        - 'w.beschloss-crisis-years 309: 10, 11'
+        - 'w.guan-vietnamese-communists-relations-with 199: 2, 10'
     tags: [name:khrushchev-nikita-s, name:sulzberger-c-l, name:kennedy-john-f, a:place:moscow, a:polity:us, a:polity:uk]
     time_range:
       - 1961-09-05T06:00Z
@@ -3625,14 +3630,17 @@ entries:
     date: '1961-09-05'
     place: lushan
     thread: china-sixty-articles
-    c: 'Lushan, the work conference.{1} Deng Xiaoping, asked by the Standing Committee Sept. 4 to speak before leaving for the Korean party''s Fourth Congress: the last three years, above all two; the aims of three years'' adjustment; methods; central unity with management by levels; "with one understanding, it is easy."{2}'
+    c: 'Lushan, the work conference.{1} Deng Xiaoping, asked by the Standing Committee Sept. 4 to speak before leaving for the Korean party''s Fourth Congress: the last three years, above all two; the aims of three years'' adjustment; methods; central unity with management by levels;{3} "with one understanding, it is easy."{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 4, 1961 (and Sept. 5). [[w.yang-shangkun-riji]], II, 65 (Sept. 5, 1961; the plenary, 10 a.m. to 12:30, Deng speaks); [[w.deng-xiaoping-nianpu-1904]], III, 1657–58 (Sept. 5, 1961; morning; Deng chairs the plenary and speaks: the three red banners right, but heads too hot, the laws of socialist construction broken, retreat forced; the aims by 1963, no grain imports in a middling year, 20 million dan of cotton, 8–10 chi of cloth a head, 290–300 million tons of coal, 10 million tons of good steel, two thirds of industry working, steady prices; key points, battles of annihilation, coal first; retreat enough, to the line of survival; power centralized in the Center and the bureaus for two or three years, with room below; true speech, responsibility in hard times; first results in three years, great in seven. The speech the conference''s summing-up). Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 65 (2001, the first edition; marking not seen), the day as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 65). Names: Deng Xiaoping, Mao Zedong.'
     src:
       c: a6569cfc
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Sept. 4, 1961: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu V, Sept. 4, 1961: 1, 3, 4'
         - 'w.yang-shangkun-riji II, 65: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1657–58: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1657–58: 1, 3'
     tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, vis:only:prc, a:place:lushan]
     time_range:
       - 1961-09-04T22:00Z
@@ -5074,8 +5082,8 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 98–100: 2, 3'
         - 'via x.1961-08-24.nongcun-jianxun-no-175-conditions-and-problems-in-carrying-out-the-sixty-articles: 2, 3'
         - 'w.mao-zedong-sixiang-wansui V, 11: 3'
-        - 'w.nongye-jitihua-zhongyao-wenjian 492: ?'
         - 'w.lin-yunhui-wutuobang-yundong 709–10: 2, 3'
+        - 'w.nongye-jitihua-zhongyao-wenjian 492: date'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:lushan]
   - id: cal.1961-09-06.china-leadership-2
     when: Sept. 6
@@ -5546,8 +5554,8 @@ entries:
         - 'w.ddf-1962 I, no. 63, 193 n.4: 1, 2'
         - 'w.ddf-1962 I, no. 121, 405 n.2: 1, 2'
         - 'w.ddf-1962 I, no. 151, 491 n.2: 3'
-        - 'w.ddf-1962 I, no. 169, 550 n.1: ?'
         - 'w.ddf-1961 I, no. 180, 451 nn.1-2: 1, 2, 3'
+        - 'w.ddf-1962 I, no. 169, 550 n.1: 1'
     tags: [polity:mg, a:place:tananarive, a:place:ouagadougou]
   - id: cal.1961-09-06.africa-2
     when: Sept. 6
@@ -12671,8 +12679,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 431: 1, 2'
         - 'w.yang-shangkun-riji II, 68: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 150: ?'
         - 'w.lin-yunhui-wutuobang-yundong 741, 727: 1, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 150: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
     time_range:
       - 1961-09-14T04:00Z
@@ -14215,9 +14223,9 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 459–67: 2'
         - 'w.yang-jisheng-mubei II, 1033 n.40: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 151: 2'
-        - 'w.friedman-shadow-cold-war 87: ?'
         - 'w.qian-xiangli-lishi-de-bianju 258–59: ?'
         - 'w.luthi-sino-soviet-split 206: 5'
+        - 'w.friedman-shadow-cold-war 87: 5'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:lushan]
     time_range:
       - 1961-09-15T04:00Z
@@ -15935,8 +15943,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 86 n.78l: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 86 n.78m: 1'
         - 'w.jianguo-yilai-mao-zedong XVI, 116–18: 1'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 636–81: ?'
         - 'w.lin-yunhui-wutuobang-yundong 726–30: 1, 2'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 636–81: 1'
     tags: [polity:prc, vis:only:prc, a:place:lushan]
   - id: cal.1961-09-16.china-leadership-2
     when: Sept. 16
@@ -15972,7 +15980,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 114–15: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 68: 1'
-        - 'w.lin-yunhui-wutuobang-yundong 729: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 729: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:lushan, a:place:yuxi]
   - id: cal.1961-09-16.china-leadership-4
     when: Sept. 16
@@ -17141,10 +17149,10 @@ entries:
         - 'w.ball-past-has-another-pattern 229: 1'
         - 'w.sorensen-kennedy 293: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d116: 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 113: ?'
         - 'w.cq-weekly-report Sept. 29, 1961, 1677: 3'
         - 'w.aapd-1961 no. 378, 1514 n.8: 1, 2, 3'
         - 'w.beschloss-crisis-years 311: 4'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 113: 1'
     tags: [name:hammarskjold-dag, name:tshombe-moise, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:ndola, a:place:leopoldville, a:place:hyannis-port]
   - id: cal.1961-09-18.berlin-and-vienna
     when: Sept. 18
@@ -18900,8 +18908,8 @@ entries:
       c: 030db594
       rows:
         - 'w.khrushchev-dva-tsveta-vremeni II, 771–72 n.71: 2, 4, 5'
-        - 'w.ideologicheskiye-komissii-tsk-kpss 379 n.24: ?'
         - 'w.zubok-failed-empire 187: 2, 5'
+        - 'w.ideologicheskiye-komissii-tsk-kpss 379 n.24: 2'
     tags: [polity:ussr, name:yevtushenko, name:shostakovich]
     aliases: [cal.1961-09-19.soviet-union-culture]
   - id: cal.1961-09-19.united-nations
@@ -19679,12 +19687,12 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 253: 2'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d73: 4'
-        - 'w.akten-zur-auswartigen-politik no. 62, 327–28 and n.19: ?'
         - 'w.ddf-1962 I, no. 113, 371 n.5: 5'
         - 'w.aapd-1963 no. 5, 16 n.2: 1, 2, 3, 4'
         - 'w.ddf-1962 I, no. 63, 194: 5'
         - 'w.prezidium-tsk-kpss-1954 III, 990 n.18 of no. 233: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d9: 5'
+        - 'w.akten-zur-auswartigen-politik no. 62, 327–28 and n.19: 5'
     tags: [name:mccloy-john-j, name:zorin-valerian, name:rusk-dean, a:place:new-york-city, a:polity:us, a:polity:ussr]
     time_range:
       - 1961-09-20T13:00Z
@@ -21075,11 +21083,11 @@ entries:
         - 'w.ddf-1962 I, no. 19, 44 n.3: 1, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 5, 50 n.14: 1, 2, 3'
         - 'w.ddf-1962 I, no. 106, 342: 1, 2, 3'
-        - 'w.ddf-1962 I, no. 1, 1–2 and n.2: ?'
         - 'w.akten-zur-auswartigen-politik no. 61, 296 n.39: 1, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 121, 583 n.7: 1, 2, 3'
         - 'w.aapd-1961 no. 408, 1620–21: 1, 2, 3'
         - 'w.beschloss-crisis-years 311: 3'
+        - 'w.ddf-1962 I, no. 1, 1–2 and n.2: 1'
     tags: [name:rusk-dean, name:gromyko-andrei, a:place:new-york-city, a:place:berlin, a:polity:prc, a:place:peking, a:polity:de]
   - id: cal.1961-09-21.civil-rights-the-executive
     when: Sept. 21
@@ -21166,7 +21174,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 434: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 320: 1'
-        - 'w.chen-yi-nianpu 891: ?'
+        - 'w.chen-yi-nianpu 891: 1'
     tags: [polity:prc, polity:uk, name:zhou-enlai, name:montgomery-of-alamein-bernard-l, vis:only:prc+uk, a:polity:prc, a:polity:roc]
     time_zone: Asia/Shanghai
   - id: cal.1961-09-21.china-leadership-2
@@ -22359,15 +22367,18 @@ entries:
     place: hanoi
     thread: laos
     also: [soviet-union, vietnam, china]
-    c: 'Hanoi, a meeting the North Vietnamese call. The Soviets put the Chinese, the North Vietnamese and the Pathet Lao on notice: the secret policy to stop;{1} plan a coalition with Souvanna Phouma, lower the forces they mean to keep, rework their requests.{2} The Pathet Lao declare 8,100 men in Laos;{3} their secret army 13,324 more. Once Moscow promises some aid, the Chinese side with the Soviets.{4}'
+    c: 'Hanoi, a meeting the North Vietnamese call.{5} The Soviets put the Chinese, the North Vietnamese and the Pathet Lao on notice: the secret policy to stop;{6} plan a coalition with Souvanna Phouma, lower the forces they mean to keep, rework their requests.{2} The Pathet Lao declare 8,100 men in Laos;{3} their secret army 13,324 more. Once Moscow promises some aid, the Chinese side with the Soviets.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.fursenko-khrushchevs-cold-war]], 395; [[w.guan-vietnamese-communists-relations-with]], 201 (by Thee: the consultative conference at Hanoi of China, the Soviet Union, North Vietnam and the NLHX after the Soviet memorandum; all aid to Laos still through Hanoi, better managed; quotas for the neutralists and the NLHX; the Russians'' push for a coalition met coolly, the NLHX fearing a lasting alliance with the neutralists; no day). Made public: [[w.thee-notes-of-a-witness]], 193–94 (1973). To check: Tovmasyan to Moscow, Nov. 14, 1961, AVPRF (cited by [[w.fursenko-khrushchevs-cold-war]], 395 n.38); "Assistance requested by royal government and Pathet Lao" (cited 395 n.36); [[w.thee-notes-of-a-witness]], 193–94 (cited by [[w.guan-vietnamese-communists-relations-with]], 201 n.89). See [[cal.1961-08-31.laos]]. Names: Souvanna Phouma. Check: whether [[w.thee-notes-of-a-witness]] prints the act; if not, the next in line is [[w.guan-vietnamese-communists-relations-with]], 201 (1997).'
     src:
       c: 626a062e
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 395: 1, 2, 3, 4'
-        - 'via w.fursenko-khrushchevs-cold-war 395 n.38: 1, 3'
+        - 'w.fursenko-khrushchevs-cold-war 395: 5, 6, 2, 3, 4'
+        - 'via w.fursenko-khrushchevs-cold-war 395 n.38: 5, 6, 3'
         - 'via w.fursenko-khrushchevs-cold-war 395 n.36: 2'
-        - 'w.guan-vietnamese-communists-relations-with 201: ?'
+        - 'w.guan-vietnamese-communists-relations-with 201: 5, 2'
     tags: [name:souvanna-phouma, place:hanoi, vis:only:ussr+prc+drv+pathet-lao, a:place:hanoi, a:polity:pathet-lao, a:polity:la, a:place:moscow, a:polity:prc]
   - id: cal.1961-09-22.press-and-broadcasting
     when: Sept. 22
@@ -22547,8 +22558,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 321: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 205: 2'
-        - 'w.chen-yi-nianpu 891: ?'
         - 'w.friedman-shadow-cold-war 94: ?'
+        - 'w.chen-yi-nianpu 891: 2'
     tags: [polity:prc, polity:ml, name:zhou-enlai, a:place:peking, a:polity:prc, a:polity:ml]
     time_range:
       - 1961-09-22T04:00Z
@@ -24522,7 +24533,6 @@ entries:
       c: 765266ed
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 24, 1961: 1, 2, 3, 4, 5, 6'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 541: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 433: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 433 n.14a: 2, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 433 n.14b: 2, 4'
@@ -24533,11 +24543,12 @@ entries:
         - 'via w.mao-zedong-zhuan V, ch.68 n.23: 4, 6'
         - 'w.yang-jisheng-tiandi-fanfu II, 717: ?'
         - 'w.qian-xiangli-lishi-de-bianju 152: 4'
-        - 'w.mao-zedong-waijiao-wenxuan 475–76: ?'
         - 'w.qian-xiangli-lishi-de-bianju 476 and n.88: 6'
         - 'w.mao-zedong-waijiao-wenxuan 475–77: 7'
         - 'w.qian-xiangli-lishi-de-bianju 14: 8'
         - 'w.qian-xiangli-lishi-de-bianju 13–14: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 541: 1, 2, 4'
+        - 'w.mao-zedong-waijiao-wenxuan 475–76: 2, 6'
     gloss:
       title: Commentary
       text:
@@ -24818,13 +24829,13 @@ entries:
         - 'w.reeves-president-kennedy 235: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d189: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d73: 5'
-        - 'w.akten-zur-auswartigen-politik no. 62, 328 n.20: ?'
         - 'w.akten-zur-auswartigen-politik no. 119, 575 n.9: 5'
         - 'w.akten-zur-auswartigen-politik no. 146, 693 and n.11: 5'
-        - 'w.ddf-1962 I, no. 63, 187: ?'
         - 'w.beschloss-crisis-years 315: 8'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d92: 5'
         - 'w.freedman-kennedys-wars 88: 10'
+        - 'w.akten-zur-auswartigen-politik no. 62, 328 n.20: 1, 9, 5'
+        - 'w.ddf-1962 I, no. 63, 187: 1'
     tags: [name:kennedy-john-f, name:hammarskjold-dag, a:polity:us, a:place:berlin, a:polity:ussr]
   - id: cal.1961-09-25.testing-3
     when: Sept. 25
@@ -24866,7 +24877,7 @@ entries:
         - 'via w.branch-parting-the-waters 510 n.3e: 1, 2'
         - 'via w.branch-parting-the-waters 510 n.4: 2'
         - 'via w.branch-parting-the-waters 511 n.1: 2'
-        - 'w.churchill-cointelpro-papers 367 n.15: ?'
+        - 'w.churchill-cointelpro-papers 367 n.15: 1'
     tags: [name:moses-robert-p, name:lee-herbert, name:hurst-e-h]
     short: Herbert Lee killed
   - id: cal.1961-09-25.elections-1962
@@ -25862,7 +25873,6 @@ entries:
       c: b33d73ed
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 26, 1961: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 68–69: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 68 n.160a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 68 n.160b: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 68 n.160c: 1, 2'
@@ -25877,6 +25887,7 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 740–43: 3'
         - 'w.nongye-jitihua-zhongyao-wenjian 519–20: 5'
         - 'w.lin-yunhui-wutuobang-yundong 695: 1, 2, 3, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 68–69: 1, 2, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-zihou, name:zhou-xing, name:wang-luming, name:hu-kaiming, name:li-yuenong, a:place:handan, a:place:hebei, a:place:shandong, a:place:baoding, name:kang-xiumin]
     variants:
       - unit: '1'
@@ -28701,7 +28712,10 @@ entries:
     place: moscow
     thread: soviet-union
     also: [berlin-and-vienna]
-    c: 'Khrushchev''s first private letter to Kennedy, dated Sept. 29, handed by Bolshakov to Salinger at the Carlyle Hotel, New York, Sept. 30.{1} Berlin and Germany: a confidant sent to Moscow on some pretext, or Thompson, as Kennedy chose, to discuss them.{2} The letter also treats Germany and West Berlin, disarmament, the approach to Kennedy and the Party Congress, and Kennedy''s U.N. speech. It takes up Laos and a summit too; the delivery follows.{5}'
+    c: 'Khrushchev''s first private letter to Kennedy, dated Sept. 29, handed by Bolshakov to Salinger at the Carlyle Hotel, New York, Sept. 30.{1} Berlin and Germany: a confidant sent to Moscow on some pretext, or Thompson, as Kennedy chose, to discuss them.{2} The letter also treats Germany and West Berlin, disarmament, the approach to Kennedy and the Party Congress, and Kennedy''s U.N. speech. It takes up Laos and a summit too;{6} the delivery follows.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[FRUS 1961–63, XIV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v14/d162). [FRUS 1961–63, VII, doc. 76](https://history.state.gov/historicaldocuments/frus1961-63v07/d76) (extract: disarmament). FRUS 1961–63, VI, doc. [21](https://history.state.gov/historicaldocuments/frus1961-63v06/d21); V, doc. [120](https://history.state.gov/historicaldocuments/frus1961-63v05/d120). [[w.salinger-with-kennedy]], 198; [[w.fursenko-khrushchevs-cold-war]], 398 (a private letter; Kennan or Thompson as a channel; a quick summit in Moscow); [[w.schlesinger-robert-kennedy-and-his]], 501 (Bolshakov delivered to Salinger on Sept. 30, 1961 the first of the letters Khrushchev initiated as the Berlin crisis subsided; passed thereafter at street corners and bars; not the letter''s date, its contents or the Carlyle Hotel); [[w.salinger-with-kennedy]], 198–99 (Bolshakov at the Carlyle, 3:30 the afternoon after Friday, Sept. 29, with a twenty-six-page letter from Khrushchev to Kennedy on Laos and Berlin; only Bolshakov, Gromyko, Kennedy, Rusk and Salinger know; Adzhubei or Sutukov to interview the President; not the letter''s date or an emissary); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the twenty-six-page letter, bypassing the foreign ministry); [[w.akten-zur-auswartigen-politik]], no. 2, 13 n.8. [[w.reeves-president-kennedy]], 238–39 (the letter, by Bolshakov to Salinger); [[w.freedman-kennedys-wars]], 88. [[w.sorensen-kennedy]], 552 (the first private letter). Made public: [[w.sorensen-kennedy]], 552 (1965). Check: the date; the Russian text given with it is dated Sept. 28, a copy handed to Salinger with the English on Sept. 30 (FRUS 1961–63, XIV, doc. 162 n.1). Check: the place: the letter is written on the Black Sea shore by its own words; FRUS gives the dateline "Moscow" (XIV, doc. 162) and "Putsunda?" (VII, doc. 76). See [[cal.1961-05-09.berlin-and-vienna]]. Names: Khrushchev, Bolshakov, Salinger, Thompson.'
     src:
       c: 4e9953ed
@@ -28713,13 +28727,13 @@ entries:
         - 'w.sorensen-kennedy 552: 1'
         - 'w.fursenko-khrushchevs-cold-war 398: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 398 n.49: 1, 2'
-        - 'w.schlesinger-robert-kennedy-and-his 501: ?'
-        - 'w.salinger-with-kennedy 198–99: ?'
-        - 'w.macfarquhar-origins-of-the-cultural III, 130: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 130 n.66: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 5'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d162: 6, 7'
         - 'w.akten-zur-auswartigen-politik no. 2, 13 n.8: 1, 2'
         - 'w.freedman-kennedys-wars 88: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 501: 1'
+        - 'w.salinger-with-kennedy 198–99: 1, 6'
+        - 'w.macfarquhar-origins-of-the-cultural III, 130: 1'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, name:salinger-pierre, name:thompson-llewellyn-e, ok:fields-time, a:place:new-york-city, a:place:berlin, a:place:moscow, a:place:west-berlin, a:polity:la, a:polity:de]
     short: the private letters
   - id: cal.1961-09-29.soviet-union-8
@@ -28941,16 +28955,17 @@ entries:
     time: 1961-09-29T00:00Z
     thread: china-sixty-articles
     also: [china-mao]
-    c: 'Mao to the Standing Committee and others, with Geng Changsuo''s letter and the Shandong, Hubei, Hebei and Handan papers: severe egalitarianism remains, "what the Sixty Articles lack": production with the team, distribution with the brigade.{1} His view: "three-level ownership, the team the base," the team, not the brigade, the accounting unit;{2} to be settled at the December work conference after inquiry by every level.{3} The papers to go out with a Center letter, groups sent down two weeks to ask county, commune, brigade, team and member delegates which is better; six muddled years since the advanced cooperatives of 1956, the seventh to wake.{4}'
+    c: 'Mao to the Standing Committee and others, with Geng Changsuo''s letter and the Shandong, Hubei, Hebei and Handan papers: severe egalitarianism remains, "what the Sixty Articles lack": production with the team, distribution with the brigade.{1} His view: "three-level ownership, the team the base," the team, not the brigade, the accounting unit;{2} to be settled at the December work conference after inquiry by every level.{3} The papers to go out with a Center letter, groups sent down two weeks to ask county, commune, brigade, team and member delegates which is better;{5} six muddled years since the advanced cooperatives of 1956, the seventh to wake.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 29, 1961. [[w.macfarquhar-origins-of-the-cultural]], III, 216–17 (Mao''s letter of Sept. 29 permitting team accounting, his last concession; experiments going beyond it unacceptable); [[w.macfarquhar-origins-of-the-cultural]], III, 69–70 (the letter on team accounting; the six contrary opinions); [[w.jianguo-yilai-mao-zedong]], XVI, 122–23 (Sept. 29, 1961; the letter, written at 8 a.m., with the papers it sends: Geng Changsuo''s letter, the Shandong, Hubei, Hebei and Handan materials; the team as base and the December conference); [[w.mao-zedong-zhuan]], V, ch. 68 n.29 (Sept. 29: Mao''s long letter to the Standing Committee on the basic accounting unit: the team, not the brigade; to be settled at the December conference). [[w.peng-zhen-nianpu-1902]], IV, 155 (Sept. 29, 1961; Mao''s letter: "三级所有、队为基础," the basic accounting unit the team, not the brigade; "六年之久的糊涂日子," time to wake in the seventh); [[w.chen-yun-nianpu-xiuding]], III, 108 (Chen Yun receives Mao''s letter to the Standing Committee and others: the production team, not the brigade, to be the basic accounting unit, "three-level ownership, the team the foundation"; six muddled years since the higher co-operatives; the "three contracts and one bonus" 三包一奖 set brigade and team quarrelling); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 704–11 (the letter printed in full from the manuscript, signed 8 a.m., Sept. 29; the notes give the papers he sent: Geng Changsuo''s letter of Dec. 30, 1960 to Tan Zhenlin; the Shandong rural work department''s forum views on the commune system; the Hubei committee''s report of Sept. 25; the Handan forum record of Sept. 27; five Hebei papers; Tao Zhu''s Lixi brigade report of Mar. 15, on which Mao had commented; the meeting he proposes, held at Peking Dec. 20, 1961–Jan. 10, 1962); [[w.mao-zedong-sixiang-wansui]], V, 11; [[w.lin-yunhui-wutuobang-yundong]], 696; [[w.qian-xiangli-lishi-de-bianju]], 63 and n.15; [[w.qian-xiangli-lishi-de-bianju]], 62 and n.14. Made public: [[w.bian-mao-zedong-he-tade]], 59–60 (1989, the first edition, marking not seen; the 1990 second edition read: open, no marking; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 69 n.162b). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). Check: if [[w.bian-mao-zedong-he-tade]], 59–60 does not name the letter, Made public moves to [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1080 (vol. 2, 1993; marking not seen) if it does, else to [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 704–11 (1997). To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1080 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 217 n.37a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 574–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 217 n.37b); [[w.bian-mao-zedong-he-tade]], 59–60 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 69 n.162b); [[w.mao-zedong-zai-hubei]], 335 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 69 n.162c); [[w.yi-research-note-dangshi-yanjiu]], 36 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 69 n.162e); [[w.liu-shaoqi-yu-1962]], 9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 69 n.162f); Mao Zedong 毛泽东, letter to the members of the Politburo Standing Committee and others on the basic accounting unit, Sept. 29, 1961; in [[w.mao-zedong-wenji]], VIII, 284–85 (cited by [[w.mao-zedong-zhuan]], V, ch. 68 n.29). Names: Mao Zedong, Geng Changsuo.'
     src:
       c: e3a10bb7
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 29, 1961: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 216–17: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 217 n.37a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 217 n.37b: 1, 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 69–70: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 69 n.162a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 69 n.162b: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 69 n.162c: 1, 2'
@@ -28969,13 +28984,15 @@ entries:
         - 'via x.1961-10-07.cc-directive-on-the-basic-accounting-unit-to-bureaus-and-committees: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 68 n.29: 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.68 n.29: 2, 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 155: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 108: ?'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 704–11: 2, 3'
-        - 'w.mao-zedong-sixiang-wansui V, 11: 2, 3, 4'
-        - 'w.lin-yunhui-wutuobang-yundong 696: 1, 2, 3, 4'
-        - 'w.qian-xiangli-lishi-de-bianju 63 and n.15: 1, 2, 3, 4'
-        - 'w.qian-xiangli-lishi-de-bianju 62 and n.14: 1, 2, 3, 4'
+        - 'w.mao-zedong-sixiang-wansui V, 11: 2, 3, 5, 6'
+        - 'w.lin-yunhui-wutuobang-yundong 696: 1, 2, 3, 5, 6'
+        - 'w.qian-xiangli-lishi-de-bianju 63 and n.15: 1, 2, 3, 5, 6'
+        - 'w.qian-xiangli-lishi-de-bianju 62 and n.14: 1, 2, 3, 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 155: 1, 2, 3, 6'
+        - 'w.macfarquhar-origins-of-the-cultural III, 216–17: 1, 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 69–70: 1, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 108: 1, 2, 6'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:geng-changsuo, a:place:shandong, a:place:hubei, a:place:hebei, a:place:handan]
     time_zone: Asia/Shanghai
   - id: cal.1961-09-29.china-leadership-2
@@ -29012,8 +29029,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 322: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 541–42: 2'
         - 'w.chen-yi-nianpu 892: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 154: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1814: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 154: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1814: 2'
     tags: [polity:prc, polity:np, name:zhou-enlai, name:liu-shaoqi, name:mahendra-bir-bikram-shah-deva, a:place:peking]
     time_range:
       - 1961-09-29T04:00Z
@@ -31025,8 +31042,8 @@ entries:
       c: a8be7b3e
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf: 1'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 425: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 2'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 425: 1'
   - id: cal.1961-09.europe-and-the-alliance
     when: Sept., end
     date: 1961-09
@@ -31104,8 +31121,8 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 30, 1961: 1, 2, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 322: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 3'
-        - 'w.chen-yi-nianpu 892–93: ?'
         - 'w.luthi-sino-soviet-split 198: 2'
+        - 'w.chen-yi-nianpu 892–93: 2, 3'
     tags: [polity:prc, polity:np, name:mao-zedong, name:mahendra-bir-bikram-shah-deva, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:he-long, name:chen-yi, vis:only:prc+np, name:deng-yingchao, name:wang-guangmei, a:polity:np]
     time_zone: Asia/Shanghai
   - id: cal.1961-09-30.china-leadership-2
@@ -31120,8 +31137,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 437: 1, 2'
         - 'w.yang-shangkun-riji II, 73: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1661: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 154: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 154: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1661: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1961-09-30.china-leadership-3
     when: Sept. 30
@@ -31173,8 +31190,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 322: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 205: 2'
-        - 'w.chen-yi-nianpu 892: ?'
         - 'w.luthi-sino-soviet-split 198: 2'
+        - 'w.chen-yi-nianpu 892: 2'
     tags: [polity:prc, polity:be, name:zhou-enlai, a:place:peking, a:polity:prc]
     time_range:
       - 1961-09-30T04:00Z
@@ -31266,8 +31283,13 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 254 n.44: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 254 n.47a: 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 254 n.47b: 4'
-        - 'w.lin-yunhui-wutuobang-yundong 774: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 774: 1'
     tags: [polity:prc, vis:only:prc, name:deng-tuo, name:wu-han, name:liao-mosha, a:place:peking, a:place:sichuan]
+    variants:
+      - unit: '1'
+        witness: w.lin-yunhui-wutuobang-yundong
+        reads: about Sept. 20
+        at: '774'
   - id: cal.1961-09.south-asia
     when: Sept.
     date: 1961-09
@@ -31300,11 +31322,11 @@ entries:
       c: 27fb2d05
       rows:
         - 'w.yang-shangkun-riji II, 73: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1661: ?'
         - 'w.luthi-sino-soviet-split 205: 2'
         - 'w.danhui-1959-1973 30: 3'
         - 'w.danhui-1959-1973 48 n.17: 4'
         - 'w.danhui-1959-1973 48 n.17: 1, 2, 3, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1661: 1'
     tags: [polity:prc, name:deng-xiaoping, name:chervonenko-stepan-v, vis:only:prc+ussr, name:yang-shangkun, a:place:moscow, a:polity:al]
     time_zone: Asia/Shanghai
   - id: cal.1961-09.vietnam-hanoi-2

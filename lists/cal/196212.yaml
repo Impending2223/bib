@@ -72,8 +72,8 @@ entries:
       c: 281b0281
       rows:
         - 'w.ideologicheskiye-komissii-tsk-kpss 378 n.3: 1, 2, 3'
-        - 'w.schattenberg-brezhnev 251: ?'
         - 'w.taubman-khrushchev 589: 1, 2, 3'
+        - 'w.schattenberg-brezhnev 251: 1'
     tags: [name:khrushchev-nikita-s, polity:ussr, name:brezhnev-leonid, vis:only:ussr@2, a:place:moscow, name:neizvestny, name:zhutovsky]
   - id: cal.1962-12-01.soviet-union-leadership-3
     when: Dec. 1
@@ -619,11 +619,11 @@ entries:
         - 'w.young-two-suns-of-the 64: 3'
         - 'w.kabaservice-rule-and-ruin 63: 1, 2, 3'
         - 'w.white-suite-3505 92–106: 1, 2, 3, 4'
-        - 'w.white-making-of-the-president-1965 92: ?'
         - 'w.bernstein-guns-or-butter 126: 1, 2, 3, 4'
         - 'via x.1962-12.advance-account-of-chicago-meeting: 1, 2'
         - 'w.goldberg-barry-goldwater 167–68: 1, 2, 6'
         - 'w.novak-agony-of-the-g 127–28: 1, 2, 3, 7'
+        - 'w.white-making-of-the-president-1965 92: 1, 2'
     tags: [name:white-f-clifton, name:rockefeller-nelson, name:goldwater-barry-m, a:place:chicago, a:place:indiana]
     short: the draft's Chicago meeting
     time_range:
@@ -632,6 +632,11 @@ entries:
     time_band: workday daytime
     time_zone: America/Chicago
     range_basis: kind
+    variants:
+      - unit: '2'
+        witness: w.white-making-of-the-president-1965
+        reads: fifty-five, not some forty
+        at: '92'
   - id: cal.1962-12-02.india-and-china
     when: Dec. 2
     date: '1962-12-02'
@@ -1723,23 +1728,28 @@ entries:
     place: prague
     thread: czechoslovakia
     also: [china-leadership, comecon, soviet-union]
-    c: 'Prague. The Czechoslovak Communist Party''s Twelfth Congress opens (to Dec. 8).{1} Novotný''s report attacks Albania sharply and the CCP without naming it, supporting Albania being supporting their dogmatism, sectarianism and nationalism; Brezhnev, heading the CPSU delegation and speaking second, abuses Albania and attacks, unnamed, "those who call themselves Marxists." A few parties apart, the delegations then attack Albania and name the CCP: of sixty-odd foreign delegations, fifty-odd name Albania, twenty-odd of them the CCP.{2} By the Survey, Novotný excoriates the Albanian leadership for its "provocation" during the Cuban crisis, and Brezhnev leaves out all reference to the Sino-Indian war and the Yugoslav question.{3}'
+    c: 'Prague.{6} The Czechoslovak Communist Party''s Twelfth Congress opens (to Dec. 8).{7} Novotný''s report attacks Albania sharply and the CCP without naming it, supporting Albania being supporting their dogmatism, sectarianism and nationalism; Brezhnev, heading the CPSU delegation and speaking second, abuses Albania and attacks, unnamed, "those who call themselves Marxists."{4} A few parties apart, the delegations then attack Albania and name the CCP: of sixty-odd foreign delegations, fifty-odd name Albania, twenty-odd of them the CCP.{5} By the Survey, Novotný excoriates the Albanian leadership for its "provocation" during the Cuban crisis, and Brezhnev leaves out all reference to the Sino-Indian war and the Yugoslav question.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '1'
+      '7': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 510–11 (the congress "from Dec. 4 to Dec. 8"; Novotný''s report "as he began it"; Brezhnev second; the two speeches "a mobilization order"; more than at Bulgaria or Hungary); [[w.macfarquhar-origins-of-the-cultural]], III, 320–21 (Novotný accuses the Albanians, read the Chinese, of egging the Cubans on to a nuclear war and attacks unnamed "dogmatists, sectarians, and nationalists"; Brezhnev, leading the Soviet delegation, expresses concern that people calling themselves Marxists could regret that the Cuban revolution had been saved without war; of over sixty delegations fifty attack the Albanians by name and twenty the CCP; even the North Koreans are attacked for supporting the Chinese; Novotný lists the CCP in eighth place, below all the East European parties, instead of second after the CPSU); [[w.mao-zedong-zhuan]], V, ch. 71 (the Czechoslovak Communist Party''s Twelfth Congress, its attacks on the CCP louder still, more parties drawn in). [[w.qian-xiangli-lishi-de-bianju]], 341 (Wu Xiuquan at the Czechoslovak congress Dec. 4–8: five ''hats'' put on the CCP; on the last day he answers and hands in a letter proposing a consultation of all communist parties); [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.watt-survey-of-international-affairs]], 317; [[w.luthi-sino-soviet-split]], 231 (the congress); [[w.danhui-1959-1973]], 69 n.139, 70 n.140. Check: Qian Xiangli, 7, has the host parties of the autumn congresses criticize the CCP by name; the line has Novotný attack the CCP without naming it. Check: Lüthi, 231, has the Sino-Indian war draw only expressions of regret. To check: [[w.dallin-diversity-in-international-communism]], 663 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.124); [[w.xiuquan-huiyi-yu-huainian]], 353 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.125). See [[cal.1962-11-21.soviet-union]]. Names: Novotný, Brezhnev.'
     src:
       c: db1090e0
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 510–11: 1, 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 320–21: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.124: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.125: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.126: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.129: 2'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 341: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 7: 1'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 510–11: 6, 7, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 320–21: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.124: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.125: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.126: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.129: 4, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 7: 6, 7'
         - 'w.watt-survey-of-international-affairs 317: 3'
-        - 'w.luthi-sino-soviet-split 231: 1, 2'
-        - 'w.danhui-1959-1973 69 n.139, 70 n.140: 1, 2, 3'
+        - 'w.luthi-sino-soviet-split 231: 6, 7, 4, 5'
+        - 'w.danhui-1959-1973 69 n.139, 70 n.140: 6, 7, 4, 5, 3'
+        - 'w.mao-zedong-zhuan V, ch. 71: 5'
+        - 'w.qian-xiangli-lishi-de-bianju 341: 7, 5'
     tags: [polity:prc, name:novotny-antonin, name:brezhnev-leonid, a:place:prague, a:polity:al, a:polity:cu, a:polity:yu]
   - id: cal.1962-12-04.soviet-union-2
     when: Dec. 4–8
@@ -1774,7 +1784,11 @@ entries:
     date: '1962-12-04'
     time: 1962-12-04T07:30Z
     thread: china-center
-    c: 'The Secretariat 书记处, 3:30 to 6 p.m.;{1} Deng Xiaoping 邓小平 relays decisions of the Standing Committee.{2} Deng: the Italian congress, thought to raise few questions, raises many, and the Hungarian congress shows signs of inviting the Yugoslav party too. The struggle ahead is to be studied and will widen; it needs a series of papers and a fitting journal. One article to a question, written for foreign readers; "adventurism" and the paper tiger, which Khrushchev and Togliatti both attack, are to be answered. Mao, Deng says, would have an article headed "Refute Togliatti" 驳陶里亚蒂. One or two articles soon, with extracts of Togliatti''s attacks printed.{3}'
+    c: 'The Secretariat 书记处, 3:30 to 6 p.m.;{1} Deng Xiaoping 邓小平 relays decisions of the Standing Committee.{2} Deng: the Italian congress, thought to raise few questions, raises many, and the Hungarian congress shows signs of inviting the Yugoslav party too.{4} The struggle ahead is to be studied and will widen; it needs a series of papers and a fitting journal.{5} One article to a question, written for foreign readers; "adventurism" and the paper tiger, which Khrushchev and Togliatti both attack, are to be answered. Mao, Deng says, would have an article headed "Refute Togliatti" 驳陶里亚蒂. One or two articles soon, with extracts of Togliatti''s attacks printed.{6}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.yang-shangkun-riji]], II, 230 (Dec. 4, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1735 (Dec. 4, 1962; afternoon; Deng presides and relays the Standing Committee''s decisions of Nov. 30); [[w.mao-zedong-zhuan]], V, ch. 71 n.6 (Dec. 4: at the Secretariat Deng Xiaoping relays what Mao''s Standing Committee meeting of Dec. 2, afternoon, decided on answering the Italian party). The words: 下午3时半到6时 (II, 230). [[w.peng-zhen-nianpu-1902]], IV, 230 (Dec. 4, 1962, afternoon; the Secretariat''s 343rd meeting; Peng Zhen there; Deng Xiaoping relays the Standing Committee''s decisions of Nov. 30: the Central Work Conference put off, the fourth session of the second NPC in 1963, the international struggle against revisionism, the re-registration of members; *Peking Review* 北京周报 to be an international theoretical journal in English, French and Spanish; Lin Feng to head the Higher Party School); [[w.mao-zedong-zhuan]], V, ch. 71 and n.6 (Deng''s words at the relay; not the hour). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: Record of the Secretariat''s meeting 中共中央书记处会议记录, Dec. 4, 1962, Deng Xiaoping relaying the decisions of the Standing Committee meeting of Dec. 2 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.6). Names: Deng Xiaoping, Mao Zedong, Khrushchev, Togliatti.'
     src:
       c: 46b96563
@@ -1783,8 +1797,8 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1735: 2'
         - 'w.mao-zedong-zhuan V, ch. 71 n.6: 2'
         - 'via w.mao-zedong-zhuan V, ch.71 n.6: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 230: ?'
-        - 'w.mao-zedong-zhuan V, ch. 71 and n.6: 3'
+        - 'w.mao-zedong-zhuan V, ch. 71 and n.6: 4, 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 230: 1, 2, 5'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:mao-zedong, name:khrushchev-nikita-s, name:togliatti-palmiro, a:polity:it, a:polity:hu, a:polity:yu]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-04.china-leadership-5
@@ -2268,9 +2282,9 @@ entries:
       c: df846fc8
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 517: 1, 2'
-        - 'w.yang-shangkun-riji II, 230: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1736: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 230: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 230: 1, 2'
+        - 'w.yang-shangkun-riji II, 230: 1'
     tags: [polity:prc, name:zhou-enlai, name:luo-ruiqing, vis:only:prc]
     time_range:
       - 1962-12-05T04:00Z
@@ -2860,7 +2874,7 @@ entries:
         - 'w.moyar-triumph-forsaken 182: 1'
         - 'w.van-kien-dang-toan XXIII, 812–38: 2'
         - 'w.lich-su-khang-chien-chong-my III, 212–13, 243: 1'
-        - 'w.moyar-triumph-forsaken 161 n.42: ?'
+        - 'w.moyar-triumph-forsaken 161 n.42: 1'
     time_range:
       - 1962-12-06T02:00Z
       - 1962-12-06T10:00Z
@@ -3558,22 +3572,30 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-liu, comecon, czechoslovakia]
-    c: 'Peking, morning.{1} Liu Shaoqi presides at the Standing Committee on the delegation''s report from Prague. The congresses'' attacks on Albania and China are growing worse and the Czechoslovak is most abnormal. It decides on a special statement by the delegation, with instructions: hold to principle and struggle, answer after, leave room, never leave the congress; Deng Xiaoping has the writers draft both at once. It decides too to write commentaries answering the attacks in public, the Czechoslovak congress first, the attackers'' words to be printed beforehand, the CPSU and Khrushchev not yet named, as Mao has said more than once; Mao agrees by Yang Shangkun''s telephone call.{2}'
+    c: 'Peking, morning.{1} Liu Shaoqi presides at the Standing Committee on the delegation''s report from Prague.{3} The congresses'' attacks on Albania and China are growing worse and the Czechoslovak is most abnormal. It decides on a special statement by the delegation, with instructions: hold to principle and struggle, answer after, leave room, never leave the congress; Deng Xiaoping has the writers draft both at once. It decides too to write commentaries answering the attacks in public, the Czechoslovak congress first, the attackers'' words to be printed beforehand, the CPSU and Khrushchev not yet named, as Mao has said more than once; Mao agrees by Yang Shangkun''s telephone call.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 512, 514 ("the morning of Dec. 7"; Deng Xiaoping told the writers to draft at once the instruction telegram and the special statement, both to Prague; "in no case leave the congress, stay to the end"); [[w.yang-shangkun-riji]], II, 230–31 (Dec. 7, 1962; by the diary, the Secretariat, 10 a.m. to 12:30 p.m., on Wu Xiuquan''s speech at the Czechoslovak congress and the line to take); [[w.deng-xiaoping-nianpu-1904]], III, 1736 (Dec. 7, 1962; morning (上午); the chronology''s meeting: the Secretariat, Deng presiding, on Wu Xiuquan''s speech to the Czechoslovak congress); [[w.luthi-sino-soviet-split]], 232 (the Standing Committee); [[w.danhui-1959-1973]], 70 n.141. Made public: 1999. Check: the Deng nianpu (III, 1736) has that morning a Secretariat meeting, Deng presiding, on Wu Xiuquan''s speech to the Czechoslovak congress, as Yang Shangkun''s diary has it, not Wu Lengxi''s Standing Committee under Liu: one meeting or two. Check: Lüthi, 232, has Mao convene the Politburo on the reply. See [[cal.1962-12-05.soviet-union]]. Names: Liu Shaoqi, Deng Xiaoping, Mao Zedong, Khrushchev, Yang Shangkun.'
     src:
       c: dc567314
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 512, 514: 1, 2'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 512, 514: 1, 3, 4'
         - 'w.yang-shangkun-riji II, 230–31: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1736: ?'
-        - 'w.luthi-sino-soviet-split 232: 2'
-        - 'w.danhui-1959-1973 70 n.141: 1, 2'
+        - 'w.luthi-sino-soviet-split 232: 3, 4'
+        - 'w.danhui-1959-1973 70 n.141: 1, 3, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1736: 1, 3'
     tags: [polity:prc, name:liu-shaoqi, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc, name:deng-xiaoping, name:yang-shangkun, a:place:peking, a:place:prague, a:polity:al, a:polity:prc]
     time_range:
       - 1962-12-06T22:00Z
       - 1962-12-07T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '3'
+        witness: w.deng-xiaoping-nianpu-1904
+        reads: the Secretariat under Deng, not the Standing Committee under Liu
+        at: III, 1736
   - id: cal.1962-12-07.china-leadership-2
     when: Dec. 7
     date: '1962-12-07'
@@ -3973,19 +3995,27 @@ entries:
     also: [china-leadership, comecon, czechoslovakia]
     follows:
       - cal.1962-12-08.china-leadership-2
-    c: 'Prague.{1} Before Novotný''s closing speech the Chinese delegation hands its statement to the congress''s executive chairman, asking that it go to the delegations, and gives Brezhnev a Russian copy. Novotný breaks off, announces it and reads it through to the congress.{2} Afterward Czechoslovak staff return the Russian and Czech texts, saying the congress has no duty to circulate them; the delegation hands them out itself, in the hall and outside.{3} Wu: "Novotný halted his final speech, looked at our statement, and got very angry. . . . he read our statement from head to tail."{4}'
+    c: 'Prague.{1} Before Novotný''s closing speech the Chinese delegation hands its statement to the congress''s executive chairman, asking that it go to the delegations, and gives Brezhnev a Russian copy.{5} Novotný breaks off, announces it and reads it through to the congress.{6} Afterward Czechoslovak staff return the Russian and Czech texts, saying the congress has no duty to circulate them; the delegation hands them out itself, in the hall and outside.{3} Wu: "Novotný halted his final speech, looked at our statement, and got very angry. . . . he read our statement from head to tail."{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 513–14 (the delegation, having translated the statement into Czech and Russian, took it into the hall "before Novotný''s closing speech ended"; Wu cannot say whether Novotný''s reading it was anger or a wish to give China an account; "all the congress heard China''s answer"); [[w.macfarquhar-origins-of-the-cultural]], III, 321 (Wu, cautioned by Beijing not to retreat, walks to the rostrum while Novotný is delivering his summing-up and asks the chairman for permission to distribute the new Chinese statement; the startled chairman passes it to Novotný, who glances at it, breaks off and, with bad grace, reads it out); [[w.watt-survey-of-international-affairs]], 318 (Wu Hsiu-Ch''uan hands Novotný the statement before his final speech, to be read to the congress; it regrets the "unbridled attacks on the Communist Party of China", proposes an international meeting of all parties, and asks that the party that made the first attack take the initiative; the Survey reads it as laying the onus on the Soviet Union); [[w.luthi-sino-soviet-split]], 232 (the statement handed in); [[w.luthi-sino-soviet-split]], 232; [[w.danhui-1959-1973]], 70 n.141. To check: [[w.xiuquan-huiyi-yu-huainian]], 353–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.127a); Chinese delegation, statement to the Czechoslovak party congress, Dec. 1962, in [[w.dallin-diversity-in-international-communism]], 664–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.127b); [[w.lengxi-shinian-lunzhan-1956-1966]], 513–14; [[w.xiuquan-huiyi-yu-huainian]], 354–55 (cited by [[w.luthi-sino-soviet-split]], 232 n.101, n.102). Names: Novotný, Brezhnev, Wu Xiuquan.'
     src:
       c: 1e860624
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 513–14: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 321: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.127a: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.127b: 2'
-        - 'w.watt-survey-of-international-affairs 318: ?'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 513–14: 1, 5, 6, 3'
+        - 'w.macfarquhar-origins-of-the-cultural III, 321: 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.127a: 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.127b: 5, 6'
         - 'w.luthi-sino-soviet-split 232: 4'
-        - 'w.danhui-1959-1973 70 n.141: 1, 2, 3, 4'
+        - 'w.danhui-1959-1973 70 n.141: 1, 5, 6, 3, 4'
+        - 'w.watt-survey-of-international-affairs 318: 5'
     tags: [polity:prc, name:novotny-antonin, name:brezhnev-leonid, a:place:prague, name:wu-xiuquan]
+    variants:
+      - unit: '5'
+        witness: w.watt-survey-of-international-affairs
+        reads: handed to Novotny to read out, not to the executive chairman
+        at: '318'
   - id: cal.1962-12-08.china
     when: Dec. 8
     date: '1962-12-08'
@@ -4498,14 +4528,17 @@ entries:
     place: peking
     thread: china-india-war
     also: [china-zhou-foreign, pakistan]
-    c: Peking Hotel.{1} Zhou Enlai attends the dinner given by the Pakistani Ambassador, Raza, and his wife for the Chinese leaders; he speaks his warm welcome to the convening of the conference of six Asian and African states and hopes it will help bring about direct India–China talks.{2}
+    c: Peking Hotel.{1} Zhou Enlai attends the dinner given by the Pakistani Ambassador, Raza, and his wife for the Chinese leaders;{3} he speaks his warm welcome to the convening of the conference of six Asian and African states and hopes it will help bring about direct India–China talks.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 10, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259 (Dec. 10, 1962; Zhou, at the banquet given by the new Pakistani ambassador, Raza (罗查), says on behalf of the Chinese government and people that he warmly welcomes the convening of the conference of six Asian and African states, sincerely hopes it will help direct Sino-Indian negotiations, and hopes all Asian and African countries will strengthen their unity so that imperialism''s plot to sow division among them never succeeds); [[w.chen-yi-nianpu]], 945 (Dec. 10, 1962, evening; Chen Yi at the dinner of Raza 罗查 and his wife at the Peking Hotel for Zhou and the leaders). Made public: [[w.zhou-enlai-waijiao-huodong]], 345 (1993; marking not seen). Names: Zhou Enlai.'
     src:
       c: 086646a4
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 345: 1, 2'
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: 2'
-        - 'w.chen-yi-nianpu 945: ?'
+        - 'w.zhou-enlai-waijiao-huodong 345: 1, 3, 4'
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: 3, 4'
+        - 'w.chen-yi-nianpu 945: 1, 3'
     tags: [polity:prc, polity:pk, name:zhou-enlai, a:place:peking, a:polity:in, a:polity:prc]
     time_range:
       - 1962-12-10T11:00Z
@@ -5707,20 +5740,24 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership]
-    c: Moscow.{1} Khrushchev, speaking to the Supreme Soviet, defends his course in the Cuban crisis and attacks China without naming it.{2} By the French editors' note he says the choice is peaceful coexistence or thermonuclear war, criticises the Albanians and Chinese, dogmatism being the chief danger, warns that patience on Berlin is running out and the treaty will be signed even against the West, and presses Kennedy to keep his no-invasion promise, hinting at measures of his own if not. He also asks why China advanced on India and welcomes its initiative. He retorts on China and the crisis.{3}
+    c: Moscow.{1} Khrushchev, speaking to the Supreme Soviet, defends his course in the Cuban crisis and attacks China without naming it.{2} By the French editors' note he says the choice is peaceful coexistence or thermonuclear war, criticises the Albanians and Chinese, dogmatism being the chief danger, warns that patience on Berlin is running out and the treaty will be signed even against the West, and presses Kennedy to keep his no-invasion promise, hinting at measures of his own if not.{4} He also asks why China advanced on India and welcomes its initiative.{5} He retorts on China and the crisis.{6}
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 499, 504 (Khrushchev''s speech to the Supreme Soviet, Dec. 12; Wu reads it as a reversal of his stand of Oct. 13 and of the *Pravda* editorial of Oct. 25, which had backed China, and as the start of a new wave against China); [[w.mao-zedong-zhuan]], V, ch. 71 (Dec. 12: Khrushchev at the Supreme Soviet blames China for its stand in the Sino-Indian conflict and the Caribbean crisis, the signal for another round of attacks on the CCP). [[w.qian-xiangli-lishi-de-bianju]], 341–42 (Khrushchev at the Supreme Soviet, Dec. 12; his hint that China began the Sino-Indian war); [[w.watt-survey-of-international-affairs]], 318 (the first ex cathedra justification of the Cuban venture; Khrushchev "satisfied" with its outcome, a "few score" rockets a defensive move; the sentence runs on to 319, not read); [[w.ddf-1962]], II, no. 197, 526 n.2. [[w.ddf-1962]], II, no. 200, 536 n.4 (Moscow telegrams of Dec. 13, not printed). [[w.taubman-khrushchev]], 578; [[w.taubman-khrushchev]], 578 (the speech: the invasion prevented, the war overcome, "Reason triumphed"); [[w.zubok-failed-empire]], 152; [[w.luthi-sino-soviet-split]], 232 (the speech); [[w.danhui-1959-1973]], 67 n.128, 76 n.178. To check: N. Khrushchev, "Present International Situation and the Foreign Policy of the Soviet Union", report to the Supreme Soviet, Dec. 12, 1962, in *Current Digest of the Soviet Press*, 14, no. 52 (Jan. 23, 1963): 3; Protocol no. 107 of the Presidium, July 23, 1963, in *Prezidium TsK KPSS*, I, 734; Vojtech Mastny, "Documentation on the PPC of Warsaw Treaty Organization in Moscow, July 26, 1963", http://www.isn.ethz.ch/php/documents/collection_3/PCC_texts/ed_note_63.htm; George Bunn, *Arms Control by Committee: Managing Negotiations with the Russians* (1992); John Lewis and Xue Litai, *China Builds the Bomb* (1988) (cited by [[w.zubok-failed-empire]], 152 n.112); *Pravda*, Dec. 13, 1962, 1–5 (cited by [[w.luthi-sino-soviet-split]], 232 n.105). See [[cal.1962-10-13.soviet-union]]. Names: Khrushchev.'
     src:
       c: 8aefead8
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 499, 504: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
-        - 'w.qian-xiangli-lishi-de-bianju 341–42: ?'
-        - 'w.watt-survey-of-international-affairs 318: ?'
-        - 'w.ddf-1962 II, no. 197, 526 n.2: 3'
+        - 'w.ddf-1962 II, no. 197, 526 n.2: 4, 5, 6'
         - 'w.ddf-1962 II, no. 200, 536 n.4: ?'
         - 'w.taubman-khrushchev 578: 1, 2'
         - 'w.zubok-failed-empire 152: 2'
-        - 'w.danhui-1959-1973 67 n.128, 76 n.178: 1, 2, 3'
+        - 'w.danhui-1959-1973 67 n.128, 76 n.178: 1, 2, 4, 5, 6'
+        - 'w.qian-xiangli-lishi-de-bianju 341–42: 2, 5'
+        - 'w.watt-survey-of-international-affairs 318: 2'
     tags: [polity:prc, name:khrushchev-nikita-s, a:place:moscow, a:polity:prc, a:place:berlin, a:polity:in, a:polity:cu, a:polity:fr]
   - id: cal.1962-12-12.soviet-union-4
     when: Dec. 12
@@ -7664,18 +7701,18 @@ entries:
       c: 5732b80d
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 515–17: 1, 2, 3, 4'
-        - 'w.macfarquhar-origins-of-the-cultural III, 321: ?'
         - 'w.jianguo-yilai-mao-zedong XVI, 445: 2'
         - 'w.yang-shangkun-riji II, 233: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1737: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71: 2, 3'
-        - 'w.westad-introduction 28: ?'
         - 'via x.1962-12-15.renmin-ribao-dec-15: ?'
         - 'w.friedman-shadow-cold-war 96: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 344: ?'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
         - 'w.luthi-sino-soviet-split 232–33: 1, 2, 3'
         - 'w.danhui-1959-1973 70, 71 n.144: 1, 2, 3, 4'
+        - 'w.macfarquhar-origins-of-the-cultural III, 321: 2'
+        - 'w.westad-introduction 28: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 344: 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 422: 2'
     tags: [polity:prc, a:place:peking, a:polity:al, a:polity:prc, a:polity:cu, a:polity:hu, a:polity:cs, ok:fields-time]
   - id: cal.1962-12-15.china-four-cleanups
     when: Dec. 15
@@ -8411,11 +8448,11 @@ entries:
         - 'w.sorensen-kennedy 328, 416: 1, 2'
         - 'w.branch-parting-the-waters 684–85: 1, 2'
         - 'w.sorensen-kennedy 600: 1'
-        - 'w.odonnell-johnny-we-hardly-knew 391: ?'
         - 'w.salinger-with-kennedy 114–15: 2'
         - 'w.chang-friends-and-enemies 235 n.12: ?'
         - 'w.akten-zur-auswartigen-politik no. 500, 2118: 3'
         - 'w.beschloss-crisis-years 560: 4'
+        - 'w.odonnell-johnny-we-hardly-knew 391: 2'
     tags: [name:kennedy-john-f]
     short: '"After Two Years"'
   - id: cal.1962-12-17.georgia-atlanta
@@ -9140,8 +9177,8 @@ entries:
     src:
       c: 4d475311
       rows:
-        - 'w.khrushchev-dva-tsveta-vremeni II, 595: ?'
         - 'w.taubman-khrushchev 592: 2'
+        - 'w.khrushchev-dva-tsveta-vremeni II, 595: 1, 2'
     tags: [name:khrushchev-nikita-s, name:neizvestny, name:leo-tolstoy, name:moor, name:yevtushenko, polity:ussr]
   - id: cal.1962-12-17.soviet-union-culture-16
     when: Dec. 17
@@ -9434,11 +9471,9 @@ entries:
         - 'w.sorensen-kennedy 565–67: 1, 2, 3'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 2'
         - 'w.taylor-swords-and-plowshares 283–84: 1, 2, 3'
-        - 'w.schwartz-lyndon-johnson-and-europe 11: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d407: 3'
         - 'w.gaulle-discours-et-messages-vol xix, 71 n.2: 1, 2, 3'
         - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Europe, n.113: 1, 2, 3'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 422: ?'
         - 'w.gaulle-discours-et-messages-vol 229 n.4: 1, 2, 3'
         - 'w.aapd-1963 no. 2, 5 n.2, 6 n.4: 1, 2, 3'
         - 'w.ddf-1962 II, no. 162, 441 n.4: 1, 2, 3'
@@ -9447,6 +9482,8 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 497, 2105 and n.8: 4'
         - 'w.ddf-1962 II, no. 203, 575 n.3: ?'
         - 'w.ddf-1962 II, no. 217, 604 and n.1: 3'
+        - 'w.schwartz-lyndon-johnson-and-europe 11: 2, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 422: date'
     tags: [name:de-gaulle-charles, name:kennedy-john-f, name:macmillan-harold, a:place:nassau, a:polity:uk, a:polity:fr]
     short: Nassau
   - id: cal.1962-12-18.cuba
@@ -11682,13 +11719,13 @@ entries:
         - 'w.fursenko-one-hell-of-a 320: 2'
         - 'w.navasky-kennedy-justice 328–29, 346: 1, 2, 3'
         - 'w.sorensen-kennedy 308 n.4: 2, 3'
-        - 'w.guthman-we-band-of-brothers 135–36: ?'
         - 'w.jones-bay-of-pigs 162: 2, 3'
         - 'via w.jones-bay-of-pigs 162 n.22a: 2, 3'
         - 'w.leogrande-back-channel-to-cuba 60: 1, 2, 3'
         - 'w.leogrande-back-channel-to-cuba 181: 1'
         - 'w.schoultz-that-infernal-little-cuban 169: 1, 2, 3'
         - 'w.freedman-kennedys-wars 234: 1, 2'
+        - 'w.guthman-we-band-of-brothers 135–36: 1'
     tags: [name:donovan-james-b, name:kennedy-robert-f, ok:fields-time, a:place:bay-of-pigs, a:place:homestead]
   - id: cal.1962-12-23.goldwater
     when: Dec. 23
@@ -12468,8 +12505,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 345: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: 2'
-        - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 233: 2'
+        - 'w.chen-yi-nianpu 947: 2'
     tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal, a:place:peking, a:polity:prc, a:polity:mn]
     time_range:
       - 1962-12-24T22:00Z
@@ -12689,10 +12726,10 @@ entries:
     src:
       c: fb13e3ef
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 410–18: ?'
         - 'w.khrushchev-dva-tsveta-vremeni II, 691–94: 1'
         - 'w.prezidium-tsk-kpss-1954 III, 409–10: 3'
         - 'w.prezidium-tsk-kpss-1954 III, 409: 4'
+        - 'w.prezidium-tsk-kpss-1954 III, 410–18: 3'
     tags: [name:khrushchev-nikita-s, name:dymshits-veniamin-e, name:podgorny-nikolai-v, polity:ussr, name:ustinov-dmitriy-f, name:lomako, name:kozlov-frol-r, name:kosygin-aleksei, name:brezhnev-leonid, name:grishin, name:mikoyan-anastas, name:kirilenko-andrei-p, name:voronov-gennady-i, a:place:ukraine]
   - id: cal.1962-12-26.china-leadership
     when: Dec. 26
@@ -14228,7 +14265,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 451 n.3: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1739: 1, 2'
-        - 'w.mao-zedong-zhuan V, ch. 71 and n.8: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71 and n.8: 1, 2'
     tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:togliatti-palmiro, name:liu-shaoqi, vis:only:prc]
   - id: cal.1962-12-29.china-leadership-7
     when: Dec. 29
@@ -15266,8 +15303,8 @@ entries:
         - 'w.jones-bay-of-pigs 163: 1, 2'
         - 'via w.jones-bay-of-pigs 163 n.25a: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 485: 1'
-        - 'w.sen-church-alleged-assassination-plots 85–86: ?'
         - 'w.schoultz-that-infernal-little-cuban 195: 1'
+        - 'w.sen-church-alleged-assassination-plots 85–86: 1'
     tags: [name:castro-fidel, ok:section-ref]
     variants:
       - unit: '1'
@@ -15353,16 +15390,19 @@ entries:
     also: [south-asia, china-foreign]
     follows:
       - cal.1962-12-31.china-leadership-9
-    c: Peking.{1} Zhou Enlai goes to the airport to welcome Mrs. Bandaranaike, Prime Minister of Ceylon.{3} She comes from Guangzhou at noon by special plane; several hundred thousand line the road. He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 meet her with Zhou.{4}
+    c: Peking.{1} Zhou Enlai goes to the airport to welcome Mrs. Bandaranaike, Prime Minister of Ceylon.{3} She comes from Guangzhou at noon by special plane; several hundred thousand line the road.{5} He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 meet her with Zhou.{6}
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zhou-enlai-waijiao-huodong]], 347 (Dec. 31, 1962; 中午); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 263–64 (Dec. 31, 1962–Jan. 9, 1963; Prime Minister Bandaranaike of Ceylon visits China on behalf of the Ceylon government and the Colombo conference of six Asian states; Mao, Liu Shaoqi and Soong Ching Ling receive her, Zhou and Chen Yi hold talks with her and with Subandrio, the Indonesian deputy first minister, then visiting; the book gives the days only of the communiques, Jan. 8); [[w.chen-yi-nianpu]], 948 (Dec. 31, 1962, morning; Chen Yi at the airport); [[w.peng-zhen-nianpu-1902]], IV, 236 (Dec. 31, 1962, at noon; Peng Zhen, with Zhou Enlai and others, at the airport to meet Mrs. Bandaranaike, Prime Minister of Ceylon); [[w.renmin-ribao]], [Jan. 1, 1963, 1](https://cn.govopendata.com/renminribao/1963/01/01/1/). The order: after [[cal.1962-12-31.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 948, its order on the page). See [[cal.1962-12-31.china-leadership]]. The words: 今天中午; 中午十二时 (Jan. 1, 1963, 1). Names: Zhou Enlai, Bandaranaike, He Long, Chen Yi, Luo Ruiqing.'
     src:
       c: 154f5214
       rows:
         - 'w.zhou-enlai-waijiao-huodong 347: 1, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 263–64: 3'
-        - 'w.chen-yi-nianpu 948: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 236: ?'
-        - 'w.renmin-ribao [Jan. 1, 1963, 1]: 4'
+        - 'w.renmin-ribao [Jan. 1, 1963, 1]: 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 236: 3'
+        - 'w.chen-yi-nianpu 948: 3, 6'
     tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, name:he-long, name:chen-yi, name:luo-ruiqing, a:place:peking, a:polity:lk, a:place:canton]
     time_zone: Asia/Shanghai
     variants:
@@ -15395,22 +15435,25 @@ entries:
     date: 1962-12
     thread: italy
     also: [china-leadership, soviet-union, communist-parties-abroad]
-    c: The Italian Communist Party's congress, held, Wu says, at the same time as the Czechoslovak. Togliatti and others attack the CCP in public.{1} The Soviet delegates keep in the background, by Qian's account.{2} Thirty-three parties attend, fifteen of them against both Albania and China and six against Albania alone, by Qian's account.{3} The congress opens in Rome on Dec. 2 before more than 800 delegates; a five-man Soviet delegation under Kozlov attends, and a three-man Chinese delegation under Zhao Yimin, Wu Xiuquan being at the Czechoslovak congress in Prague; a Yugoslav delegation has been invited, the first at a party congress since 1957.{4}
+    c: The Italian Communist Party's congress, held, Wu says, at the same time as the Czechoslovak.{5} Togliatti and others attack the CCP in public.{6} The Soviet delegates keep in the background, by Qian's account.{2} Thirty-three parties attend, fifteen of them against both Albania and China and six against Albania alone, by Qian's account.{3} The congress opens in Rome on Dec. 2 before more than 800 delegates; a five-man Soviet delegation under Kozlov attends, and a three-man Chinese delegation under Zhao Yimin, Wu Xiuquan being at the Czechoslovak congress in Prague; a Yugoslav delegation has been invited, the first at a party congress since 1957.{4}
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 505, 517 (the "Tenth" congress at 505, "the Fourth" at 517, Wu''s slip; "at the same time" as the Czechoslovak congress, "both in December"; Zhao Yimin led the CCP delegation; Togliatti''s speech "with some theoretical coloring"); [[w.macfarquhar-origins-of-the-cultural]], III, 320 (at the Italian congress, a few days before the Czech one, attacks on the Chinese increase and the CCP''s representative is heard in silence; the People''s Daily replies with a criticism of Togliatti; Hoxha calls the Chinese speech to the Italian congress a ''good hard-hitting one''); [[w.mao-zedong-zhuan]], V, ch. 71 (the Italian Communist Party''s congress, early December, a Chinese delegation present; Togliatti names the CCP in his report Dec. 2; the book calls it the Fourth Congress). [[w.qian-xiangli-lishi-de-bianju]], 340–41 (the congress, Dec. 2–8; Togliatti''s report of Dec. 2 names the CCP and Mao; 33 parties there, 15 against both Albania and China); [[w.qian-xiangli-lishi-de-bianju]], 341; [[w.qian-xiangli-lishi-de-bianju]], 7 (autumn 1962: the Bulgarian, Hungarian, Italian and Czechoslovak congresses in turn, at which the hosts name and criticize the CCP and the CCP''s observers answer; no day, no note); [[w.watt-survey-of-international-affairs]], 315–16; [[w.danhui-1959-1973]], 76 n.176. To check: [[w.xiuquan-huiyi-yu-huainian]], 358–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.121a); [[w.dallin-diversity-in-international-communism]], 662 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.121b); [[w.hoxha-reflections-on-china-vol]], 30–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.122). See [[cal.1962-12-04.soviet-union]]. Names: Togliatti, Zhao Yimin, Wu Xiuquan, Kozlov. Check: the days: Wu gives the month and "at the same time"; the congress''s own dates are not read.'
     src:
       c: 3d36e7b1
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 505, 517: 1'
-        - 'w.macfarquhar-origins-of-the-cultural III, 320: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.121a: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.121b: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.122: 1'
-        - 'w.mao-zedong-zhuan V, ch. 71: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 340–41: 1, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 505, 517: 5, 6'
+        - 'w.macfarquhar-origins-of-the-cultural III, 320: 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.121a: 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.121b: 5, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.122: 5, 6'
+        - 'w.mao-zedong-zhuan V, ch. 71: 5, 6'
+        - 'w.qian-xiangli-lishi-de-bianju 340–41: 5, 6, 3'
         - 'w.qian-xiangli-lishi-de-bianju 341: 2, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 7: ?'
         - 'w.watt-survey-of-international-affairs 315–16: 4'
-        - 'w.danhui-1959-1973 76 n.176: 1, 2, 3, 4'
+        - 'w.danhui-1959-1973 76 n.176: 5, 6, 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 7: 6'
     tags: [polity:prc, name:togliatti-palmiro, name:zhao-yimin, name:wu-xiuquan, name:kozlov-frol-r, a:polity:al, a:polity:prc, a:place:rome, a:place:prague, a:polity:yu]
   - id: cal.1962-12.china-leadership-2
     when: Dec., after the 8th
@@ -15441,9 +15484,9 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 451: 2'
         - 'w.yang-shangkun-riji II, 238: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 2, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 345: ?'
         - 'w.luthi-sino-soviet-split 233: 2'
         - 'w.danhui-1959-1973 71 n.146: 1, 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 345: 2'
     tags: [polity:prc, name:togliatti-palmiro, a:place:peking, a:polity:prc, ok:fields-time]
   - id: cal.1962-12.china-2
     when: Dec., after the 14th

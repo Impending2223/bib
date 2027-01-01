@@ -106,8 +106,8 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XV, 464 n.1: 1'
         - 'w.nongye-jitihua-zhongyao-wenjian 418: 3, 4'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 1–2: 5'
-        - 'w.lin-yunhui-wutuobang-yundong 613: ?'
         - 'w.lin-yunhui-wutuobang-yundong 796: 1, 3, 5, 4'
+        - 'w.lin-yunhui-wutuobang-yundong 613: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:xinyang]
   - id: cal.1961-01-01.china-leadership-3
     when: Jan. 1
@@ -181,11 +181,16 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 174: 1'
         - 'w.keesings-contemporary-archives 17978: 2'
         - 'w.dommen-conflict-in-laos-1964 175: 1'
-        - 'w.gaulle-discours-et-messages-5 Aug. 31, 1966, at Phnom Penh: ?'
         - 'w.ddf-1961 I, no. 5, 9 n.1: 4'
         - 'w.ddf-1961 I, no. 154, 394 n.2: 1'
         - 'w.ddf-1961 I, no. 155, 396 n.4: 1'
+        - 'w.gaulle-discours-et-messages-5 Aug. 31, 1966, at Phnom Penh: 1'
     tags: [polity:kh, name:norodom-sihanouk, ok:fields-place, a:place:geneva, a:polity:la, a:polity:th, a:polity:rvn, a:polity:bu, a:polity:in, a:polity:pl, a:polity:ca, a:polity:kh, a:polity:us]
+    variants:
+      - unit: '1'
+        witness: w.gaulle-discours-et-messages-5
+        reads: de Gaulle dates the initiative 1960
+        at: Aug. 31, 1966, at Phnom Penh
   - id: cal.1961-01-01.soviet-union
     when: Jan. 1
     date: '1961-01-01'
@@ -627,8 +632,8 @@ entries:
     src:
       c: 51e5c5f8
       rows:
-        - 'w.albert-little-giant-1990 240: ?'
         - 'w.cq-weekly-report Jan. 6, 1961, 4: 4, 2'
+        - 'w.albert-little-giant-1990 240: date'
     tags: [name:rayburn-sam, name:smith-howard-w, name:colmer-william-m, name:albert-carl, name:holifield-chet, name:thompson-frank-jr, name:blatnik-john-a]
   - id: cal.1961-01-02.china-leadership-2
     when: Jan. 2–9
@@ -644,9 +649,9 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 383: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 299: 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 23 n.7: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 23 n.7: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 181: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 23 n.7: 1'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win, a:polity:bu, a:place:yunnan, a:place:rangoon]
     time_zone: Asia/Yangon
   - id: cal.1961-01-02.china-leadership-3
@@ -676,7 +681,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 299: 1, 2, 3'
         - 'w.yang-shangkun-riji I, 639: 2'
-        - 'w.chen-yi-nianpu 852: ?'
+        - 'w.chen-yi-nianpu 852: 1, 2'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win, a:place:rangoon]
     time_range:
       - 1961-01-02T05:30Z
@@ -1383,13 +1388,13 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, 9: 8'
         - 'w.cq-weekly-report Jan. 6, 1961, 27: 9, 10'
         - 'w.hsca-final-report 25: 1, 2, 3, 6'
-        - 'w.ddf-1961 I, no. 13, 31 n.2: ?'
         - 'w.ddf-1961 I, no. 59, 169 n.3: 1, 9, 2, 10, 8, 3, 6'
         - 'w.leogrande-back-channel-to-cuba 38: 1, 9, 2, 10, 8, 3, 6'
         - 'w.leogrande-back-channel-to-cuba 41: 23'
         - 'w.leogrande-back-channel-to-cuba 130: 2'
         - 'w.schoultz-that-infernal-little-cuban 141: 1'
         - 'w.freedman-kennedys-wars 127: 2'
+        - 'w.ddf-1961 I, no. 13, 31 n.2: 2'
     tags: [name:eisenhower-dwight-d, name:castro-fidel, a:polity:cu, a:polity:us, a:place:havana, a:polity:ch]
     short: the break
     time_range:
@@ -1492,8 +1497,8 @@ entries:
     src:
       c: f78585d7
       rows:
-        - 'w.wolff-minutes-of-the-senate 867–71: ?'
         - 'w.cq-weekly-report Jan. 6, 1961, 3: 5, 4'
+        - 'w.wolff-minutes-of-the-senate 867–71: 5, 3'
     tags: [name:saltonstall-leverett, name:young-milton-r, name:bridges-henry-s, name:dirksen-everett, name:kuchel-thomas-h, name:morton-thruston-b, name:boggs-james-c, name:miller-jack-r, name:javits-jacob-k, name:goldwater-barry-m]
     time_zone: America/New_York
   - id: cal.1961-01-03.vietnam-hanoi
@@ -1783,10 +1788,15 @@ entries:
         - 'via x.1959-07-24.new-york-times: 2'
         - 'w.smith-on-his-own-terms 357: 1'
         - 'w.novak-agony-of-the-g 36–38: 1'
-        - 'w.wolff-minutes-of-the-senate 869–74: ?'
         - 'w.cq-weekly-report Jan. 6, 1961, 2: 1'
+        - 'w.wolff-minutes-of-the-senate 869–74: 2'
     tags: [name:javits-jacob-k, name:goldwater-barry-m]
     short: Javits against Goldwater at the Senatorial Committee
+    variants:
+      - unit: '1'
+        witness: w.wolff-minutes-of-the-senate
+        reads: no motion by Javits is recorded
+        at: 869–74
   - id: cal.1961-01-03.china-leadership-15
     when: Jan. 3
     date: '1961-01-03'
@@ -2861,8 +2871,8 @@ entries:
         - 'w.jones-bay-of-pigs 40–42: 1, 2, 3, 4'
         - 'via w.jones-bay-of-pigs 41 n.25a: 2'
         - 'via w.jones-bay-of-pigs 42 n.29a: 3'
-        - 'w.pfeiffer-official-history-of-the III, 191–93, and 193 n.31: ?'
         - 'w.pfeiffer-official-history-of-the III, 192–93, and 193 n.31: 5'
+        - 'w.pfeiffer-official-history-of-the III, 191–93, and 193 n.31: 1, 3, 4'
     tags: [name:hawkins-jack, name:esterline-j-d, name:castro-fidel, a:place:puerto-cabezas]
     time_range:
       - 1961-01-04T14:00Z
@@ -3403,14 +3413,14 @@ entries:
         - 'https://weburn.kb.se/handskrifter/559/004351559,7000010.pdf#page=8: 1'
         - 'https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-xx-xx-ks-a-JZW.pdf: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d3: 1'
-        - 'w.eisenhower-white-house-years 612: ?'
         - 'w.watson-into-the-missile-age 655: 1'
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092: 1'
         - 'w.dommen-conflict-in-laos-1964 175: 2'
         - 'w.toye-laos 161 n.58: 1'
-        - 'w.rust-before-the-quagmire 254: ?'
-        - 'w.ddf-1961 I, no. 22, 57 n.4: ?'
-        - 'w.ddf-1961 I, no. 4, 8 n.1: ?'
+        - 'w.eisenhower-white-house-years 612: 1'
+        - 'w.rust-before-the-quagmire 254: 1'
+        - 'w.ddf-1961 I, no. 22, 57 n.4: 1'
+        - 'w.ddf-1961 I, no. 4, 8 n.1: 1'
     gloss:
       title: Commentary
       text:
@@ -3476,8 +3486,8 @@ entries:
     src:
       c: 37698e76
       rows:
-        - 'w.aapd-1961 no. 3, 18–19: ?'
         - 'w.aapd-1961 no. 3, 18: 2'
+        - 'w.aapd-1961 no. 3, 18–19: 2'
     tags: [name:von-spreti-karl-graf, name:slavinsky, name:konrad-gracher, ok:fields-time, a:place:havana, a:polity:ussr]
   - id: cal.1961-01-04.berlin-and-vienna-3
     when: Jan. 4
@@ -3989,17 +3999,20 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: Senate Democrats in conference, Mansfield in the chair, 10:10 to 10:50 a.m. Long (La.) offers a resolution that the author of a major amendment in conference be considered in choosing Senate conferees, and that the majority of them be "Senators who voted for the Senate position"; Mansfield promises to consult the committee chairmen; not voted.{2} Long and Clark complain that Senate conferees often drop amendments the Senate added; another conference, on other rules proposals, is set for Jan. 10.{4} Clark puts off his rules proposals to Jan. 10.{3}
+    c: Senate Democrats in conference, Mansfield in the chair, 10:10 to 10:50 a.m.{5} Long (La.) offers a resolution that the author of a major amendment in conference be considered in choosing Senate conferees, and that the majority of them be "Senators who voted for the Senate position";{6} Mansfield promises to consult the committee chairmen; not voted.{7} Long and Clark complain that Senate conferees often drop amendments the Senate added; another conference, on other rules proposals, is set for Jan. 10.{4} Clark puts off his rules proposals to Jan. 10.{3}
     cut_from:
       '2': '1'
       '3': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
     n: '[[w.ritchie-minutes-of-the-senate]], 583–85 (the resolution as printed, 584); [[w.cq-weekly-report]], Jan. 6, 1961, 2, 3. Names: Mansfield, Long, Clark.'
     src:
       c: bfa9f937
       rows:
-        - 'w.ritchie-minutes-of-the-senate 583–85: ?'
-        - 'w.cq-weekly-report Jan. 6, 1961, 2: 2, 3'
+        - 'w.cq-weekly-report Jan. 6, 1961, 2: 5, 6, 7, 3'
         - 'w.cq-weekly-report Jan. 6, 1961, 3: 4'
+        - 'w.ritchie-minutes-of-the-senate 583–85: 6'
     tags: [name:mansfield-mike, name:long-russell-b, name:clark-joseph-s]
     time_range:
       - 1961-01-05T15:10Z
@@ -4891,8 +4904,8 @@ entries:
     src:
       c: 2ab92985
       rows:
-        - 'w.cq-weekly-report Jan. 13, 1961, 46: ?'
         - 'w.cq-weekly-report Jan. 27, 1961, 115: 3'
+        - 'w.cq-weekly-report Jan. 13, 1961, 46: 2'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:freeman-orville-l, name:poage-william-r, name:henry-casso, name:ellender-allen-j, a:place:new-york-city]
   - id: cal.1961-01-05.lobbying
     when: Jan. 5
@@ -5125,11 +5138,8 @@ entries:
         - 'w.sorensen-kennedy 625: 3'
         - 'w.poole-joint-chiefs-of-staff 23: 3'
         - 'w.selverstone-kennedy-withdrawal 20: 1, 2'
-        - 'w.schlesinger-robert-kennedy-and-his 422–23: ?'
         - 'w.friedman-shadow-cold-war 60: ?'
         - 'via x.undated.n-s-khrushchev-za-novye-pobedy-mirovogo: ?'
-        - 'w.guan-vietnamese-communists-relations-with 181: ?'
-        - 'w.akten-zur-auswartigen-politik no. 151, 718 and n.7: ?'
         - 'w.aapd-1961 no. 170, 760 n.24: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v19/d33: 1'
         - 'w.aapd-1961 no. 79, 374 n.7: 1, 2, 3, 4'
@@ -5139,7 +5149,15 @@ entries:
         - 'w.ddf-1961 I, no. 27, 70 n.1: 1, 2, 3, 4'
         - 'w.ddf-1961 I, no. 60, 182 n.2: 1, 2, 3, 4, 5'
         - 'w.freedman-kennedys-wars 287: 3'
+        - 'w.schlesinger-robert-kennedy-and-his 422–23: 3, 4, 7'
+        - 'w.guan-vietnamese-communists-relations-with 181: 1, 3, 5'
+        - 'w.akten-zur-auswartigen-politik no. 151, 718 and n.7: 1'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, ok:fields-place, a:place:moscow, a:polity:dz, a:polity:cu, a:polity:prc]
+    variants:
+      - unit: '4'
+        witness: w.schlesinger-robert-kennedy-and-his
+        reads: he has the National Security Council and the military read it
+        at: 422–23
   - id: cal.1961-01-06.desegregation-schools
     when: Jan. 6
     date: '1961-01-06'
@@ -5304,7 +5322,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Jan. 6, 1961: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 182: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1791: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1791: 2'
     tags: [polity:prc, polity:cu, name:mao-zedong, name:liu-shaoqi, vis:only:prc+cu, name:oscar-pino-santos, a:place:peking]
   - id: cal.1961-01-06.china-leadership-2
     when: Jan. 6
@@ -5626,22 +5644,36 @@ entries:
     date: '1961-01-06'
     thread: africa-algeria-morocco
     also: [france]
-    c: 'The referendum on de Gaulle''s Algerian policy, held in metropolitan France and Algeria. By Merchant''s report to the Joint Chiefs of Jan. 13: de Gaulle won over 75 percent in France, 57 percent of the eligible voters; 16 million yes, 5 million no, 5 million abstaining; in Algeria 70 percent of those voting supported him.{1} By the German figures 74.6 percent voted in France, 75.39 percent of them yes; in Algeria 57.3 percent voted, 66.3 percent of them yes.{2} By the figures in a French note: metropolitan France 15,200,073 yes (75.2 percent), 4,996,474 no; Algeria and the Sahara 1,918,532 yes, 786,536 no; the overseas departments and territories 329,064 yes, 34,785 no.{3}'
+    c: 'The referendum on de Gaulle''s Algerian policy, held in metropolitan France and Algeria.{8} By Merchant''s report to the Joint Chiefs of Jan. 13: de Gaulle won over 75 percent in France, 57 percent of the eligible voters;{9} 16 million yes, 5 million no, 5 million abstaining;{6} in Algeria 70 percent of those voting supported him.{7} By the German figures 74.6 percent voted in France, 75.39 percent of them yes;{10} in Algeria 57.3 percent voted, 66.3 percent of them yes.{11} By the figures in a French note: metropolitan France 15,200,073 yes (75.2 percent), 4,996,474 no; Algeria and the Sahara 1,918,532 yes, 786,536 no; the overseas departments and territories 329,064 yes, 34,785 no.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '4'
+      '9': '4'
+      '10': '2'
+      '11': '2'
     n: '[FRUS 1961–63, XXI, doc. 36](https://history.state.gov/historicaldocuments/frus1961-63v21/d36) (editorial note: the referendum "was held January 6–8, 1961, in metropolitan France and Algeria"; the figures are Merchant''s, from the State-JCS meeting of Jan. 13). [[w.aapd-1961]], no. 25, 106 n.3. [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology: approved by 75.26 percent in France and dependencies, over 70 in Algeria); [[w.gaulle-lettres-notes-et-carnets-1986]], 11 (the year''s introduction); [[w.gaulle-discours-et-messages-5]], 1969 n.28; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.gaulle-discours-et-messages-3]], 296 n.1; [[w.ddf-1961]], I, no. 21, 56 n.1. [[w.ddf-1961]], I, no. 9, 17 n.3 (the referendum of Jan. 8 on self-determination and Algeria''s provisional institutions: yes 74.99 percent of votes cast). Check: the count: the work gives 75.2 percent yes (Jan. 8, 1961). See [[cal.1960-11-16.africa-algeria-morocco]] (the announcement); [[cal.1961-01-13.africa-algeria-morocco-2]] (Merchant''s report). Names: de Gaulle, Merchant. Check: the day of the vote in each of France and Algeria; the note gives only the span of days, and the figures are Merchant''s as reported to the Chiefs, not a count. Check: the place; the note gives none but "metropolitan France and Algeria."'
     src:
       c: 71fda14f
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d36: 1'
-        - 'w.aapd-1961 no. 25, 106 n.3: 2'
-        - 'w.gaulle-discours-et-messages-5 Jan. 8, 1966, at the Élysée, n.6: 1, 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 407: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d36: 8, 9, 6, 7'
+        - 'w.aapd-1961 no. 25, 106 n.3: 10, 11'
+        - 'w.gaulle-discours-et-messages-5 Jan. 8, 1966, at the Élysée, n.6: 8, 9, 6, 7, 10, 11'
         - 'w.gaulle-lettres-notes-et-carnets-1986 11: ?'
-        - 'w.gaulle-discours-et-messages-5 1969 n.28: 1, 2'
-        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
+        - 'w.gaulle-discours-et-messages-5 1969 n.28: 8, 9, 6, 7, 10, 11'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 8, 9, 6, 7, 10, 11'
         - 'w.gaulle-discours-et-messages-3 296 n.1: 3'
-        - 'w.ddf-1961 I, no. 21, 56 n.1: 1, 2, 3'
-        - 'w.ddf-1961 I, no. 9, 17 n.3: ?'
+        - 'w.ddf-1961 I, no. 21, 56 n.1: 8, 9, 6, 7, 10, 11, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 407: 8, 9, 7'
+        - 'w.ddf-1961 I, no. 9, 17 n.3: 8'
     tags: [name:de-gaulle-charles, name:merchant-livingston-t, ok:fields-place, a:polity:fr, a:polity:dz, a:place:sahara]
+    variants:
+      - unit: '10'
+        witness: w.ddf-1961
+        reads: yes 74.99 percent of votes cast
+        at: I, no. 9, 17 n.3
   - id: cal.1961-01-06.africa-2
     when: Jan. 6
     date: '1961-01-06'
@@ -6671,10 +6703,10 @@ entries:
       c: b7cd78e9
       rows:
         - 'via x.1961-01-12.tass-in-english-su-538-a3-3: ?'
-        - 'w.keesings-contemporary-archives 17978: ?'
         - 'w.ddf-1961 I, no. 5, 10 n.1: 2'
         - 'w.ddf-1961 I, no. 49, 142: date'
         - 'w.ddf-1961 I, no. 49, 142 and n.6: 3'
+        - 'w.keesings-contemporary-archives 17978: 1'
     tags: [polity:ussr, name:khrushchev-nikita-s, name:norodom-sihanouk, name:pham-van-dong, name:souvanna-phouma, ok:fields-place, name:nehru-jawaharlal, a:polity:prc, a:polity:la]
   - id: cal.1961-01-07.china-leadership-15
     when: Jan. 7
@@ -7421,11 +7453,11 @@ entries:
         - 'via w.mao-zedong-zhuan V, ch.67 n.7: 2'
         - 'w.yang-jisheng-mubei II, 1138 n.57: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 91: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1791: ?'
         - 'w.chen-yun-nianpu-xiuding III, 67: 2'
         - 'w.mao-zedong-zhuan V, ch. 67: 7'
         - 'w.peng-zhen-nianpu-1902 IV, 90–91: 8'
         - 'w.lin-yunhui-wutuobang-yundong 639, 639 n.27: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'w.zhu-de-nianpu-xinbian III, 1791: 2'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:hu-qiaomu, name:peng-zhen, name:liu-zihou, a:place:hebei]
     time_range:
       - 1961-01-09T04:00Z
@@ -7446,8 +7478,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 383: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 301: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 181: 2'
-        - 'w.chen-yi-nianpu 854: ?'
         - 'w.ddf-1961 I, no. 129, 334: 1, 2, 3'
+        - 'w.chen-yi-nianpu 854: 1'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, a:polity:prc, a:polity:bu, a:place:kunming]
     time_zone: Asia/Yangon
   - id: cal.1961-01-09.china-leadership-3
@@ -7628,11 +7660,11 @@ entries:
       c: 232d7009
       rows:
         - 'w.chen-yun-nianpu-xiuding III, 65–67: 3, 4'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 60–66: ?'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 72–77: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 75–77: 2'
-        - 'w.qian-xiangli-lishi-de-bianju 155: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1242: 3, 5'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 60–66: 3, 4, 2'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 72–77: 3, 4, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 155: 3'
     tags: [polity:prc, name:chen-yun, vis:only:prc, name:mao-zedong]
   - id: cal.1961-01-09.transition-and-staff-2
     when: Jan. 9
@@ -8795,10 +8827,10 @@ entries:
         - 'via w.jones-bay-of-pigs 43 n.31a: 1'
         - 'via w.jones-bay-of-pigs 43 n.31b: 1'
         - 'w.eisenhower-white-house-years 614: 2'
-        - 'w.gellman-president-and-the-apprentice 554: ?'
         - 'via w.gellman-president-and-the-apprentice 555 n.39a: 1'
         - 'w.schoultz-that-infernal-little-cuban 146: 1, 2'
         - 'w.freedman-kennedys-wars 126: 1, 2'
+        - 'w.gellman-president-and-the-apprentice 554: 1'
     gloss:
       title: Commentary
       text:
@@ -8838,17 +8870,21 @@ entries:
     thread: cuba-bay-of-pigs
     follows:
       - cal.1961-01-10.cuba
-    c: 'The White House, the afternoon. Eisenhower with Gates, Douglas, Dulles, Gray, Willauer, Mann, King, Goodpaster and Merchant on the *Times* story: no statement, and no comment. Dulles to brief the Foreign Relations Committee the next day, no record kept.{1} White, at the State Department, denies knowing of any base.{2} Eisenhower questions a committee''s right to ask on foreign policy affecting the nation''s security: when it is demanded as a right, "you are sunk"; the Constitution makes it the Chief Executive''s responsibility.{3} By Eisenhower''s account, he decides to say nothing at all, believing his successor might want some day to help the refugee forces move into Cuba.{4}'
+    c: 'The White House, the afternoon.{5} Eisenhower with Gates, Douglas, Dulles, Gray, Willauer, Mann, King, Goodpaster and Merchant on the *Times* story: no statement, and no comment.{6} Dulles to brief the Foreign Relations Committee the next day, no record kept.{7} White, at the State Department, denies knowing of any base.{2} Eisenhower questions a committee''s right to ask on foreign policy affecting the nation''s security: when it is demanded as a right, "you are sunk"; the Constitution makes it the Chief Executive''s responsibility.{3} By Eisenhower''s account, he decides to say nothing at all, believing his successor might want some day to help the refugee forces move into Cuba.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '1'
     n: '[FRUS 1961–63, X, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v10/d15). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 43 (the denial); [[w.pfeiffer-official-history-of-the]], III, 196 and 196 n.36 (Eisenhower''s decision to say nothing about the article, in his own words); [[w.pfeiffer-official-history-of-the]], III, 196–97, and 197 n.37 (King''s record of Jan. 11); [[w.eisenhower-white-house-years]], 614 (the decision to say nothing about the article); [[w.eisenhower-white-house-years]], 614. On the morning''s *Times* story: FRUS 1961–63, X, doc. [15](https://history.state.gov/historicaldocuments/frus1961-63v10/d15). Check: the day Dulles goes before the Foreign Relations Committee; Pfeiffer has the committee ask for a representative on Jan. 12 ([[w.pfeiffer-official-history-of-the]], III, 196), Merchant''s memorandum the next day. To check: Memorandum for the record from J. C. King, Jan. 11, 1961, "Meeting to Discuss Proposed Release to the Press re NYT Story of 10 Jan 61 on Training of Guerrillas in Guatemala" (cited by [[w.pfeiffer-official-history-of-the]], III, 197 n.37). See [[cal.1961-01-10.cuba]]. Names: Eisenhower, Gates, Dulles, Gordon Gray, Willauer, Mann, Goodpaster, Merchant, Lincoln White, Douglas, King.'
     src:
       c: 7349aced
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d15: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d15: 5, 6, 7, 2'
         - 'w.jones-bay-of-pigs 43: 2'
         - 'via w.jones-bay-of-pigs 43 n.31b: 2'
-        - 'w.pfeiffer-official-history-of-the III, 196 and 196 n.36: ?'
         - 'w.pfeiffer-official-history-of-the III, 196–97, and 197 n.37: 3'
         - 'w.eisenhower-white-house-years 614: 4'
+        - 'w.pfeiffer-official-history-of-the III, 196 and 196 n.36: 6, 4'
     tags: [name:eisenhower-dwight-d, name:gates-thomas-s-jr, name:douglas-james-h-jr, name:dulles-allen-w, name:gray-gordon, name:willauer-whiting, name:mann-thomas-c, name:king-j-c, name:goodpaster-andrew-j, name:merchant-livingston-t, name:white-lincoln-p, a:polity:cu]
     time_range:
       - 1961-01-10T17:00Z
@@ -8918,17 +8954,22 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: 'Senate Democrats in conference, 10:05 to 11:35 a.m.{3} Mansfield names Dodd, Williams (N.J.) and Clark to the Steering Committee; confirmed.{4} Muskie to the Calendar Committee. Clark withdraws his motion to enlarge the Policy Committee''s voting membership, which the law fixes at seven. The President-elect''s letter on his Cabinet nominees read: he hopes the hearings will be quick; Mansfield: the Senate may sit right after the inauguration to receive the nominations. None of Clark''s rules proposals is voted.{5} The conference approves the Democratic committee assignments; Engle stays chairman of the Calendar Committee, with Bartlett and Hart. Whether the six ex officio members of the Policy Committee (Humphrey, Smathers and the Calendar Committee) may vote there is left unresolved; Mansfield: a technicality, the Committee never having held up legislation over some members'' opposition.{2}'
+    c: 'Senate Democrats in conference, 10:05 to 11:35 a.m.{3} Mansfield names Dodd, Williams (N.J.) and Clark to the Steering Committee; confirmed.{4} Muskie to the Calendar Committee.{6} Clark withdraws his motion to enlarge the Policy Committee''s voting membership, which the law fixes at seven. The President-elect''s letter on his Cabinet nominees read: he hopes the hearings will be quick;{7} Mansfield: the Senate may sit right after the inauguration to receive the nominations.{9} None of Clark''s rules proposals is voted.{10} The conference approves the Democratic committee assignments; Engle stays chairman of the Calendar Committee, with Bartlett and Hart. Whether the six ex officio members of the Policy Committee (Humphrey, Smathers and the Calendar Committee) may vote there is left unresolved; Mansfield: a technicality, the Committee never having held up legislation over some members'' opposition.{2}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '8'
+      '10': '8'
     n: '[[w.ritchie-minutes-of-the-senate]], 585–88 (the Steering Committee, 585; the Policy Committee''s number, 585–86; the Cabinet message, 587; Clark''s proposals, 587–88); [[w.cq-weekly-report]], Jan. 13, 1961, 51. Check: CQ, 51, gives Jan. 9 for Clark''s appointment to the Steering Committee. Names: Mansfield, Dodd, Williams, Clark, Muskie, Engle, Bartlett, Hart, Humphrey, Smathers.'
     src:
       c: '79281894'
       rows:
-        - 'w.ritchie-minutes-of-the-senate 585–88: ?'
         - 'w.cq-weekly-report Jan. 13, 1961, 51: 4, 2'
+        - 'w.ritchie-minutes-of-the-senate 585–88: 4, 7, 10'
     tags: [name:mansfield-mike, name:dodd-thomas-j, name:clark-joseph-s, name:muskie-edmund-s, name:williams-harrison-a-jr, name:engle-clair, name:bartlett-edward-l, name:hart-philip-a, name:humphrey-hubert-h, name:smathers-george-a]
     time_range:
       - 1961-01-10T15:05Z
@@ -11083,8 +11124,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 384, Jan. 12, 1961: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1611: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 91: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1792: ?'
         - 'w.chen-yun-nianpu-xiuding III, 67: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1792: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:peng-zhen, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:li-xuefeng, name:liu-lantao, name:song-renqiong, a:polity:bu, a:polity:la]
     time_range:
       - 1961-01-12T11:00Z
@@ -12400,8 +12441,8 @@ entries:
     src:
       c: ef5e5c42
       rows:
-        - 'w.sen-church-alleged-assassination-plots 49: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d55: 1, 2'
+        - 'w.sen-church-alleged-assassination-plots 49: 1, 2'
     tags: [name:devlin-lawrence-r, name:lumumba-patrice, name:mobutu-joseph-d, name:gizenga-antoine, a:polity:us, a:polity:zr, a:place:washington]
   - id: cal.1961-01-13.transition-and-staff
     when: Jan. 13
@@ -12466,12 +12507,12 @@ entries:
       c: c558beef
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Jan. 13, 1961: 3, 4, 5, 6'
-        - 'w.macfarquhar-origins-of-the-cultural III, 13: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 13 n.16: 6'
         - 'via w.macfarquhar-origins-of-the-cultural III, 13 n.17: 3'
         - 'w.mao-zedong-zhuan V, ch. 67 n.8: 3, 4'
         - 'w.mao-zedong-sixiang-wansui V, 1–2: 10'
         - 'w.qian-xiangli-lishi-de-bianju 90: 11'
+        - 'w.macfarquhar-origins-of-the-cultural III, 13: 3'
     tags: [name:mao-zedong, polity:prc, vis:only:prc, a:place:xinyang, a:place:baoding, a:place:tonghaikou]
   - id: cal.1961-01-13.china-industry
     when: Jan. 13
@@ -13261,7 +13302,6 @@ entries:
     src:
       c: 4b26c8dd
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Jan. 14, 1961: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 384–85, Jan. 14–18, 1961: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 442–45: 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 13–17, 19–21: 2, 3, 4, 11'
@@ -13301,20 +13341,11 @@ entries:
         - 'w.yang-shangkun-riji I, 643: 2, 4'
         - 'via w.yang-shangkun-riji I, 643 n.1a: 2, 4'
         - 'via w.yang-shangkun-riji I, 643 n.1b: 2, 4'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1612–13: ?'
         - 'w.mao-zedong-zhuan V, ch. 67: 3, 4'
         - 'w.yang-jisheng-mubei II, 1173: 2, 8'
-        - 'w.dikotter-maos-great-famine 122 n.22: ?'
         - 'via x.1961-01-14.li-fuchun-speech-ninth-plenum-zhongfa-61-52: 4'
         - 'w.yang-jisheng-mubei II, 1032: 8'
-        - 'w.yang-jisheng-tiandi-fanfu I, 63: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 91–92: ?'
-        - 'w.friedman-shadow-cold-war 62: ?'
         - 'via x.undated.kenneth-lieberthal-great-leap-forward-split-yanan: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 67–68: ?'
-        - 'w.peng-dehuai-nianpu 763: ?'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 19–46: ?'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 75–77: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 91: 12'
         - 'w.peng-zhen-nianpu-1902 IV, 92: 13, 17'
         - 'w.zhu-de-nianpu-xinbian III, 1792: 12, 16, 17'
@@ -13326,12 +13357,22 @@ entries:
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 25–49: 4'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 59–63: 2'
         - 'w.zhisui-private-life-of-chairman 351–52: 6'
-        - 'w.lin-yunhui-wutuobang-yundong 796: ?'
         - 'w.lin-yunhui-wutuobang-yundong 642–44: 2'
         - 'w.lin-yunhui-wutuobang-yundong 642: 19'
-        - 'w.qian-xiangli-lishi-de-bianju 246–47: ?'
         - 'w.kang-sheng-nianpu 290: 22'
         - 'w.luthi-sino-soviet-split 195: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 91–92: 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 17'
+        - 'w.zedong-mao-zedong-nianpu IV, Jan. 14, 1961: date'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1612–13: 2, 3, 4, 6, 7, 8, 11, 23'
+        - 'w.dikotter-maos-great-famine 122 n.22: 4'
+        - 'w.yang-jisheng-tiandi-fanfu I, 63: 2, 8'
+        - 'w.friedman-shadow-cold-war 62: 2, 6'
+        - 'w.chen-yun-nianpu-xiuding III, 67–68: 2, 4, 6, 7, 8, 11, 17'
+        - 'w.peng-dehuai-nianpu 763: 2, 8, 17'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 19–46: 4, 23'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 75–77: 11'
+        - 'w.lin-yunhui-wutuobang-yundong 796: date'
+        - 'w.qian-xiangli-lishi-de-bianju 246–47: 3'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:li-fuchun, name:chen-yun, name:liu-shaoqi, vis:only:prc, name:zhu-de, name:peng-zhen, ok:note-substance, name:kang-sheng, a:place:moscow]
     variants:
       - unit: '3'
@@ -13406,7 +13447,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 302: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 182–83: 1, 3'
-        - 'w.guan-vietnamese-communists-relations-with 175: ?'
+        - 'w.guan-vietnamese-communists-relations-with 175: 1, 3'
     tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma, name:norodom-sihanouk, vis:only:prc+la, a:polity:la, a:place:geneva, a:polity:prc]
   - id: cal.1961-01-14.china-leadership-5
     when: Jan. 14
@@ -14150,8 +14191,8 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 59–66: 1, 2'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 71–72: 2'
         - 'w.lin-yunhui-wutuobang-yundong 714, 796: 1, 2'
-        - 'w.qian-xiangli-lishi-de-bianju 155: ?'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1242 and n.1: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 155: 1'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1242 and n.1: 1'
     gloss:
       title: Estimates
       text:
@@ -15755,14 +15796,14 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d59: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d8: 1, 2'
         - 'w.fursenko-khrushchevs-cold-war 336: 1'
-        - 'w.ball-past-has-another-pattern 228: ?'
         - 'w.sen-church-alleged-assassination-plots 50–51: 2'
-        - 'w.friedman-shadow-cold-war 61: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d6: 3'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d44: 4'
         - 'w.gaulle-lettres-notes-et-carnets-1986 407: 1, 3, 2, 4'
-        - 'w.buchanan-greatest-comeback 174: ?'
         - 'w.ddf-1961 I, no. 30, 78 n.3: 1, 3, 2, 4'
+        - 'w.ball-past-has-another-pattern 228: 1'
+        - 'w.friedman-shadow-cold-war 61: 1, 2'
+        - 'w.buchanan-greatest-comeback 174: 1'
     gloss:
       title: Commentary
       text:
@@ -17539,18 +17580,18 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Jan. 18, 1961: 1, 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 448–49: 1'
-        - 'w.macfarquhar-origins-of-the-cultural III, 15–16: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.24: 1, 2'
         - 'w.yang-shangkun-riji I, 644: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1614: ?'
         - 'w.mao-zedong-zhuan V, ch. 67 n.9: 2'
         - 'via w.mao-zedong-zhuan V, ch.67 n.9: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 93: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1792: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 445–48: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 449–51: 2'
         - 'w.luthi-sino-soviet-split 196: 2'
         - 'w.luthi-sino-soviet-split 195: 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 93: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 15–16: 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1614: 1, 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1792: 2'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, name:liu-shaoqi, name:chen-yun, name:khrushchev-nikita-s]
     time_zone: Asia/Shanghai
   - id: cal.1961-01-18.china-twelve-articles
@@ -17566,7 +17607,6 @@ entries:
       c: a7d766ab
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Jan. 18, 1961: 3, 4, 5, 6, 7, 12, 13'
-        - 'w.macfarquhar-origins-of-the-cultural III, 15–16: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.24: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.25a: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.25b: 3'
@@ -17578,6 +17618,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 67 n.9: 3'
         - 'w.mao-zedong-sixiang-wansui V, 4–6: 11'
         - 'w.qian-xiangli-lishi-de-bianju 130 and n.73: 12'
+        - 'w.macfarquhar-origins-of-the-cultural III, 15–16: 3'
     tags: [name:mao-zedong, name:ye-jianying, name:li-weihan, polity:prc, vis:only:prc, a:place:lushan]
   - id: cal.1961-01-18.china-moscow-1960-2
     when: Jan. 18
@@ -17643,11 +17684,11 @@ entries:
         - 'https://digitalarchive.umd.edu/document/122017: 2'
         - 'w.ideologicheskiye-komissii-tsk-kpss 256 n.7: 4'
         - 'w.prezidium-tsk-kpss-1954 I, 1084 n.1: 2, 4, 3, 5'
-        - 'w.prezidium-tsk-kpss-1954 III, 984 n.5 of no. 222: ?'
         - 'w.ddf-1961 I, no. 96, 251 n.2: 4'
         - 'w.taubman-khrushchev 481: 6'
         - 'w.luthi-sino-soviet-split 199: 2'
         - 'w.danhui-1959-1973 47 n.8: 4'
+        - 'w.prezidium-tsk-kpss-1954 III, 984 n.5 of no. 222: date'
     tags: [polity:ussr, a:place:moscow, name:khrushchev-nikita-s]
   - id: cal.1961-01-18.soviet-union-leadership-4
     when: Jan. 18
@@ -19981,14 +20022,17 @@ entries:
     date: '1961-01-19'
     thread: china-zhou
     also: [economy, china-economy]
-    c: 'Zhou Enlai presides at the Central Work Conference, on measures for the first quarter''s plan: in difficulty to share breath and fate, blame neither heaven nor others; to find the facts, take several typical cases; know the facts before resolve; be modest and careful, and where facts are unknown do not blame localities or ministries alone, for "we too are to blame."{1} In the afternoon he presides again, on foreign trade.{2}'
+    c: 'Zhou Enlai presides at the Central Work Conference, on measures for the first quarter''s plan: in difficulty to share breath and fate, blame neither heaven nor others;{3} to find the facts, take several typical cases; know the facts before resolve; be modest and careful, and where facts are unknown do not blame localities or ministries alone, for "we too are to blame."{4} In the afternoon he presides again, on foreign trade.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 386 (Jan. 19, 1961); [[w.yang-shangkun-riji]], I, 644 (Jan. 19, 1961; the work conference after the plenum: grain in the morning, foreign trade in the afternoon; Yang on leave); [[w.deng-xiaoping-nianpu-1904]], III, 1614 (Jan. 19, 1961; Deng at the plenary, Zhou presiding, on the chief measures for the first quarter''s plan and on foreign trade). Made public: 1997. Names: Zhou Enlai.'
     src:
       c: a31269b3
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 386: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 386: 3, 4, 2'
         - 'w.yang-shangkun-riji I, 644: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1614: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1614: 3, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1961-01-19.china-leadership
     when: Jan. 19
@@ -21115,9 +21159,14 @@ entries:
         - 'w.sorensen-kennedy 473: 1, 2'
         - 'w.mann-walls-of-jericho 299–300: 2, 3'
         - 'w.wofford-of-kennedys-and-kings 99: 1, 2'
-        - 'w.odonnell-johnny-we-hardly-knew 280: ?'
         - 'w.goodwin-remembering-america 3–5: 1, 3, 4'
+        - 'w.odonnell-johnny-we-hardly-knew 280: 1, 2'
     tags: [name:kennedy-john-f, name:goodwin-richard-n]
+    variants:
+      - unit: '2'
+        witness: w.odonnell-johnny-we-hardly-knew
+        reads: he orders it corrected; Goodwin not named
+        at: '280'
   - id: cal.1961-01-20.rules
     when: Jan. 20
     date: '1961-01-20'
@@ -21219,7 +21268,6 @@ entries:
       c: 5facaf7b
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Jan. 20, 1961: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 39–40: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 39 n.1: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 39 n.2a: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 39 n.2b: 3'
@@ -21243,6 +21291,7 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 106–07: 1, 2, 3'
         - 'w.lin-yunhui-wutuobang-yundong 653 n.51: 1'
         - 'w.luthi-sino-soviet-split 196: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 39–40: 1'
     tags: [polity:prc, name:mao-zedong, name:chen-boda, vis:only:prc, name:hu-qiaomu, name:tian-jiaying, a:place:guangdong, a:place:hunan, a:place:zhejiang, a:place:canton, ok:fields-place]
     variants:
       - unit: '1'
@@ -22858,7 +22907,7 @@ entries:
         - 'w.yang-jisheng-mubei II, 648: 1'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 83–88: 2'
         - 'w.jianguo-yilai-mao-zedong XV, 482–83 nn.1–3: 1'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 59–63: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 59–63: 1, 2'
     tags: [polity:prc, name:mao-zedong]
   - id: cal.1961-01-21.china-leadership-5
     when: Jan. 21
@@ -23540,7 +23589,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 302: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 183: 2'
-        - 'w.chen-yi-nianpu 855: ?'
+        - 'w.chen-yi-nianpu 855: 2'
     tags: [polity:prc, polity:bu, name:zhou-enlai, a:place:peking]
     time_range:
       - 1961-01-22T04:00Z
@@ -23910,16 +23959,19 @@ entries:
     also: [china-tibet]
     follows:
       - cal.1961-01-23.china-leadership-4
-    c: 'The Yinian Tang. Mao with the Panchen Lama;{1} Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Li Weihan and Zhang Jingwu present.{2} Tibet''s "left" to be corrected: mutual-aid teams, no cooperatives; the three thousand patriotic notables kept, given posts; some thousands of lamas to stay in study; Communists to study the religions.{3}'
+    c: 'The Yinian Tang.{4} Mao with the Panchen Lama;{5} Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Li Weihan and Zhang Jingwu present.{2} Tibet''s "left" to be corrected: mutual-aid teams, no cooperatives; the three thousand patriotic notables kept, given posts; some thousands of lamas to stay in study; Communists to study the religions.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Jan. 23, 1961. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 503 (Jan. 23, 1961; Liu, with Mao, Zhou Enlai, Chen Yi and Deng Xiaoping, meets Panchen Erdeni Qoigyi Gyaincain, acting chairman of the Tibet Autonomous Region preparatory committee); [[w.deng-xiaoping-nianpu-1904]], III, 1614 (Jan. 23, 1961; Deng, with Mao, Liu, Zhou, Chen Yun and others, talks with the Panchen Erdeni Qoigyi Gyaincain); [[w.chen-yun-nianpu-xiuding]], III, 71 (Chen Yun with Mao, Liu Shaoqi, Zhou Enlai and Deng Xiaoping receives the Panchen Erdeni Choekyi Gyaltsen, acting chairman of the Preparatory Committee for the Tibet Autonomous Region); [[w.lin-yunhui-wutuobang-yundong]], 758. Made public: 1996. The order: after [[cal.1961-01-23.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1614, its order on the page). Names: Mao Zedong, Panchen Lama, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Li Weihan, Zhang Jingwu.'
     src:
       c: c2e0a94e
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Jan. 23, 1961: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu IV, Jan. 23, 1961: 4, 5, 2, 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 503: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1614: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 71: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 758: 1, 2, 3'
+        - 'w.lin-yunhui-wutuobang-yundong 758: 4, 5, 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1614: 5, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 71: 5, 2'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:chen-yun, name:deng-xiaoping, vis:only:prc, name:li-weihan, name:panchen-lama, name:zhang-jingwu, a:place:tibet]
   - id: cal.1961-01-23.china-leadership-3
     when: Jan. 23
@@ -25333,10 +25385,10 @@ entries:
       c: 85f39641
       rows:
         - 'w.asselin-hanois-road-to-the 92–93: 1, 2, 3'
-        - 'w.van-kien-dang-toan XXII, 149–69: ?'
         - 'via x.undated.du-thao-de-cuong-tinh-hinh-mien-nam-1962: 2'
         - 'w.lich-su-khang-chien-chong-my III, 32–34: 1, 2'
-        - 'w.guan-vietnamese-communists-relations-with 183–84: ?'
+        - 'w.van-kien-dang-toan XXII, 149–69: 1, 2, 3'
+        - 'w.guan-vietnamese-communists-relations-with 183–84: 1, 2'
     time_range:
       - 1961-01-24T02:00Z
       - 1961-01-24T10:00Z
@@ -25348,6 +25400,14 @@ entries:
         witness: w.lich-su-khang-chien-chong-my
         reads: armed struggle raised to stand beside the political ("song song"); by zone, the military chief in the mountains, the two about equal in the plains, the political in the cities
         at: III, 33
+      - unit: '1'
+        witness: w.guan-vietnamese-communists-relations-with
+        reads: dated Jan. 31
+        at: 183–84
+      - unit: '3'
+        witness: w.guan-vietnamese-communists-relations-with
+        reads: military struggle stepped up to par with the political
+        at: 183–84
   - id: cal.1961-01-24.transition-and-staff-2
     when: Jan. 24
     date: '1961-01-24'
@@ -25408,8 +25468,8 @@ entries:
     src:
       c: 2a4efb91
       rows:
-        - 'w.salinger-with-kennedy 140–41: ?'
         - 'w.beschloss-crisis-years 57: 2'
+        - 'w.salinger-with-kennedy 140–41: date'
     tags: [name:salinger-pierre, name:whitney-john-h, a:polity:ussr, name:david-wise, name:mckone-john-r]
   - id: cal.1961-01-24.rules
     when: Jan. 24
@@ -25666,15 +25726,18 @@ entries:
     place: washington
     thread: transition-and-staff
     also: [berlin-and-vienna, laos]
-    c: Clifford writes Kennedy a memorandum of the conference between Eisenhower and the President-elect on Jan. 19. In it Eisenhower does not mention Berlin.{1} Neither it nor McNamara's memorandum of the same day records any discussion of the Congo.{2}
+    c: Clifford writes Kennedy a memorandum of the conference between Eisenhower and the President-elect on Jan. 19.{3} In it Eisenhower does not mention Berlin.{4} Neither it nor McNamara's memorandum of the same day records any discussion of the Congo.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1961–63, XX, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v20/d7) (n.1: neither Clifford''s nor McNamara''s memorandum of Jan. 24 records a discussion of the Congo). [FRUS 1961–63, IX, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v09/d1) (n.0: "A shorter memorandum of this meeting is in a memorandum from Clark M. Clifford to President Kennedy, January 24"). [FRUS 1961–63, XIV, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v14/d2), n.4 (a "memorandum of conference ... by Clifton, January 24," Rusk Files, Lot 72 D 192, WH Correspondence: Eisenhower "apparently did not use" State''s Berlin paper "or even mention Berlin"). [[w.rust-before-the-quagmire]], 258 (the memorandum, on Laos). Made public: FRUS 1961–63, XIV (1993). To check: the memorandum; FRUS 1961–63, X, doc. 22, IX, doc. 1 n.0, XX, doc. 7, and XXIV, doc. 9 nn.3, 5, which cite or quote it. See [[cal.1961-01-18.berlin-and-vienna]]; [[cal.1961-01-19.laos]]. Names: Clifford, Kennedy, Eisenhower. Check: FRUS gives "Clifton"; read as Clifford, by the file, which FRUS 1961–63, X, doc. 22, and IX, doc. 1, give for Clifford''s memorandum to Kennedy of Jan. 24.'
     src:
       c: d572497f
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d1: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d2: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d1: 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d2: 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d7: 2'
-        - 'w.rust-before-the-quagmire 258: ?'
+        - 'w.rust-before-the-quagmire 258: 3'
     tags: [name:clifford-clark, name:kennedy-john-f, name:eisenhower-dwight-d, a:place:berlin, a:polity:zr]
   - id: cal.1961-01-24.united-nations
     when: Jan. 24
@@ -26288,7 +26351,6 @@ entries:
         - 'w.sorensen-kennedy 636: 5'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 175: 6'
         - 'w.salinger-with-kennedy 138, 140–41: 1, 2'
-        - 'w.albert-little-giant-1990 241: ?'
         - 'w.department-of-state-bulletin [Feb. 13, 1961, 218]: 5, 7'
         - 'w.aapd-1961 no. 53, 223 n.32: 1, 2, 3, 4, 5, 7, 6'
         - 'w.cq-weekly-report Jan. 20, 1961, ii: date'
@@ -26300,6 +26362,7 @@ entries:
         - 'w.cq-weekly-report Jan. 27, 1961, iv: 1'
         - 'w.beschloss-crisis-years 85: 3, 4'
         - 'w.ddf-1961 I, no. 36, 93 n.2: 1, 2, 3, 4, 5, 7, 6, 8, 9, 10'
+        - 'w.albert-little-giant-1990 241: 10'
     tags: [name:kennedy-john-f, name:mccloy-john-j, name:mcgovern-george, name:khrushchev-nikita-s, a:place:geneva, a:polity:zr, a:polity:cu]
     aliases: [cal.1961-01-25.testing, cal.1961-01-25.congo]
     short: the live press conference
@@ -26353,9 +26416,9 @@ entries:
         - 'via w.jones-bay-of-pigs 49 n.9a: 2'
         - 'via w.jones-bay-of-pigs 47 n.4a: 3'
         - 'via w.jones-bay-of-pigs 47 n.4b: 3'
-        - 'w.schlesinger-robert-kennedy-and-his 484–85: ?'
         - 'w.sen-church-alleged-assassination-plots 183: 5'
         - 'w.freedman-kennedys-wars 151: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 484–85: 1, 5'
     tags: [name:harvey-william-k, name:bissell-richard-m-jr, name:bundy-mcgeorge, a:polity:cu]
   - id: cal.1961-01-25.jobs-and-wages
     when: Jan. 25
@@ -26408,16 +26471,19 @@ entries:
     place: peking
     thread: china-foreign
     also: [comecon]
-    c: 'The Juxiang Shuwu, evening. The Politburo Standing Committee (Mao, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping; Peng Zhen and Yang Shangkun attending): the work while Mao is away;{1} Zhou on his talks with the GDR''s trade delegation.{2} Mao leaves by train for the south.{3}'
+    c: 'The Juxiang Shuwu, evening.{4} The Politburo Standing Committee (Mao, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping; Peng Zhen and Yang Shangkun attending): the work while Mao is away;{5} Zhou on his talks with the GDR''s trade delegation.{2} Mao leaves by train for the south.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Jan. 25, 1961. [[w.yang-shangkun-riji]], I, 646 (Jan. 25, 1961; at Mao''s, 9 to 12 p.m., on the arrangement of work; Mao leaves Peking southward that night); [[w.deng-xiaoping-nianpu-1904]], III, 1616 (Jan. 25, 1961; evening; Deng at Mao''s Standing Committee hearing Zhou on the talks with the East German trade delegation and on the work while Mao is away; Mao leaves Peking by train at midnight); [[w.peng-zhen-nianpu-1902]], IV, 95 (Jan. 25, 1961, evening; Peng Zhen sits in at Mao''s Standing Committee on the work while Mao is away and hearing Zhou on the talks with the GDR''s trade delegation; Mao leaves Peking for the south at midnight); [[w.chen-yun-nianpu-xiuding]], III, 72 (evening: Chen Yun at the Standing Committee hearing Zhou Enlai on the trade delegation''s talks with the government of the German Democratic Republic and settling the work for after Mao leaves Peking). Made public: [[w.shangkun-yang-shangkun-riji-2]], I, 646 (2001, the first edition; marking not seen), the day as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], I, 646). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
     src:
       c: ec6a0bc2
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Jan. 25, 1961: 1, 2, 3'
-        - 'w.yang-shangkun-riji I, 646: 1, 3'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1616: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 95: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 72: ?'
+        - 'w.zedong-mao-zedong-nianpu IV, Jan. 25, 1961: 4, 5, 2, 3'
+        - 'w.yang-shangkun-riji I, 646: 4, 5, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 95: 5, 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1616: 4, 5, 2, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 72: 4, 5, 2'
     tags: [polity:prc, polity:ddr, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:chen-yun, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:yang-shangkun]
     time_range:
       - 1961-01-25T11:00Z
@@ -26910,8 +26976,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d12: 1, 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 233: 1'
         - 'via x.1961-01-25.memcon-goodpaster-laos: 1, 2'
-        - 'w.rust-before-the-quagmire 259 and n.9: ?'
         - 'w.rust-before-the-quagmire 259: 3'
+        - 'w.rust-before-the-quagmire 259 and n.9: 3'
     tags: [name:lemnitzer-lyman-l, name:kennedy-john-f, name:thompson-llewellyn-e, a:polity:la]
     time_zone: America/New_York
   - id: cal.1961-01-25.defense
@@ -30481,15 +30547,23 @@ entries:
     place: moscow
     thread: soviet-union-agriculture
     also: [collectivization]
-    c: 'A commission reports that officials are turning collective farms into state farms wholesale: 15,500 have become 2,227 state farms, and proposals for 7,748 more are in; it calls this wrong and offers a draft resolution. Signed by Mikoyan, Ignatov, Kozlov, Aristov, Polyansky, Podgorny, Kosygin and others.{1} It was sent to the Presidium''s members and candidates; on it is written "Обсудить по возвращении т. Хрущева в Москву" (discuss when Khrushchev is back in Moscow).{2} By the table, 2,046 collective farms were converted in 1959 and 5,021 in 1960; 54,596 remained on Jan. 1, 1960.{3}'
+    c: 'A commission reports that officials are turning collective farms into state farms wholesale: 15,500 have become 2,227 state farms, and proposals for 7,748 more are in;{4} it calls this wrong and offers a draft resolution. Signed by Mikoyan, Ignatov, Kozlov, Aristov, Polyansky, Podgorny, Kosygin and others.{5} It was sent to the Presidium''s members and candidates; on it is written "Обсудить по возвращении т. Хрущева в Москву" (discuss when Khrushchev is back in Moscow).{2} By the table, 2,046 collective farms were converted in 1959 and 5,021 in 1960; 54,596 remained on Jan. 1, 1960.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.prezidium-tsk-kpss-1954]], III, 152–54 (the note, signed Jan. 20 and 25, and the table); [[w.prezidium-tsk-kpss-1954]], III, 152–53 (note and mark); [[w.prezidium-tsk-kpss-1954]], III, 154 (the table). Made public: 2008. See [[cal.1961-02-16.soviet-union]]. Names: Mikoyan, Ignatov, F. R. Kozlov, Aristov, Polyansky, Podgorny, Kosygin, Khrushchev. Check: the place.'
     src:
       c: 97718d42
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 152–54: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 152–53: 2'
         - 'w.prezidium-tsk-kpss-1954 III, 154: 3'
+        - 'w.prezidium-tsk-kpss-1954 III, 152–54: 4, 5, 3'
     tags: [name:mikoyan-anastas, name:ignatov-nikolai-g, name:kozlov-frol-r, name:aristov-averky-b, name:polyansky-dmitri-s, name:podgorny-nikolai-v, name:kosygin-aleksei, name:khrushchev-nikita-s, a:place:moscow]
+    variants:
+      - unit: '4'
+        witness: w.prezidium-tsk-kpss-1954
+        reads: signed Jan. 20 and 25, not Jan. 27
+        at: III, 152–54
   - id: cal.1961-01-27.european-community-3
     when: Jan. 27
     date: '1961-01-27'
@@ -30920,11 +30994,11 @@ entries:
         - 'w.jackson-allen-welsh-dulles-as 120: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259: 8'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 9'
-        - 'w.gellman-president-and-the-apprentice 555: ?'
         - 'w.beschloss-crisis-years 104: 1, 2'
         - 'via w.gellman-president-and-the-apprentice 555 n.41: 1'
         - 'w.freedman-kennedys-wars 124: 2'
         - 'w.freedman-kennedys-wars 131: 5'
+        - 'w.gellman-president-and-the-apprentice 555: 1'
     tags: [name:kennedy-john-f, name:dulles-allen-w, name:castro-fidel, name:bundy-mcgeorge, name:johnson-lyndon-b, name:mcnamara-robert-s, name:lemnitzer-lyman-l, a:polity:cu]
     aliases: [cal.1961-01-28.cuba-bay-of-pigs]
     time_range:
@@ -31407,7 +31481,6 @@ entries:
       c: 9b101105
       rows:
         - 'w.aapd-1961 no. 32, 137 n.24, 138 n.27: 2, 3'
-        - 'w.akten-zur-auswartigen-politik no. 11, 75 n.34: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 407: 2, 3'
         - 'w.ddf-1961 I, no. 42, 104: 2'
         - 'w.ddf-1961 I, no. 42, 107: 3'
@@ -31415,6 +31488,7 @@ entries:
         - 'w.ddf-1961 I, no. 46, 136: 2'
         - 'w.ddf-1961 I, no. 42, 107–09: 5'
         - 'w.ddf-1961 I, no. 59, 176 n.1: 2, 3, 4, 5'
+        - 'w.akten-zur-auswartigen-politik no. 11, 75 n.34: 2'
     tags: [name:macmillan-harold, name:de-gaulle-charles, a:place:rambouillet, a:polity:uk, name:couve-de-murville-maurice, a:place:paris, a:polity:la, a:polity:prc, a:polity:zr, a:polity:dz]
     aliases: [cal.1961-01-28.france]
   - id: cal.1961-01-28.congo-7
@@ -33749,8 +33823,8 @@ entries:
         - 'w.sorensen-kennedy 272: 1, 2, 3'
         - 'w.sorensen-kennedy 473: 1, 2, 4'
         - 'w.sorensen-kennedy 603: 2'
-        - 'w.wofford-of-kennedys-and-kings 141: ?'
         - 'w.cq-weekly-report Jan. 27, 1961, 107: 5'
+        - 'w.wofford-of-kennedys-and-kings 141: 2, 4'
     tags: [name:kennedy-john-f, name:dillon-c-douglas, name:rusk-dean, name:mcnamara-robert-s]
   - id: cal.1961-01.goldwater
     when: Jan.
@@ -34804,7 +34878,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 303: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 174: 2'
-        - 'w.guan-vietnamese-communists-relations-with 182–83: ?'
+        - 'w.guan-vietnamese-communists-relations-with 182–83: 2'
     tags: [polity:prc, polity:drv, name:zhou-enlai, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1961-01-31.china-leadership-4
@@ -34821,7 +34895,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 303: 1, 2'
         - 'https://digitalarchive.umd.edu/document/176278: 1, 3'
-        - 'w.guan-vietnamese-communists-relations-with 183: ?'
+        - 'w.guan-vietnamese-communists-relations-with 183: 2'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:nguyen-duy-trinh, vis:only:prc+drv@3, a:place:peking, a:polity:prc, a:polity:la, a:polity:pl, a:polity:drv]
     time_zone: Asia/Shanghai
   - id: cal.1961-01-31.china-leadership-5
@@ -36492,7 +36566,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 61: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d379: 2'
-        - 'w.ddf-1962 I, no. 43, 111: ?'
+        - 'w.ddf-1962 I, no. 43, 111: 1'
     tags: [polity:za, ok:fields-place, a:polity:za, a:place:sharpeville, a:polity:uk]
   - id: cal.1961.indonesia
     when: '1961'
@@ -37267,10 +37341,10 @@ entries:
     src:
       c: b6a40919
       rows:
-        - 'w.zhisui-private-life-of-chairman 345–46: ?'
         - 'w.zhisui-mao-zedong-siren-yisheng 331: 2, 3'
         - 'w.zhisui-private-life-of-chairman 356: 3'
         - 'w.zhisui-mao-zedong-siren-yisheng 342: 3'
+        - 'w.zhisui-private-life-of-chairman 345–46: 2, 3, 4'
     gloss:
       title: Commentary
       text:
@@ -37651,14 +37725,17 @@ entries:
     when: '1961'
     date: '1961'
     thread: china-famine
-    c: 'The area struck by natural disaster in 1961, the third year running of very great disaster, on the figures of the State Statistical Bureau''s fifty-year compilation: 61.75 million hectares, second only to 1960; of it 28.83 million hectares with a harvest down by 30 percent or more, the highest before 1994, and a quarter of that with the crop wholly lost (down 80 percent or more).{1} The 1961 area by kind: drought 37.85 million hectares, flood 8.87 million, wind and hail 4.44 million, other 10.95 million. Drought from winter 1960 to late March, 13 million hectares in the Yellow and Huai basins, spreads in April to June over the Yangtze basin; Hebei, Henan and Shandong, the main grain areas, lose about half their crops; Hubei leaves 670,000 hectares unsown and Henan loses 730,000 hectares outright. Rains in April to June flood the Pearl, Xiang, Gan and Min; floods once in a century in Hebei and Shandong in July and August leave nearly a million hectares without harvest. Drought cuts grain output by 13.23 million tons, 9 percent of the year''s.{2}'
+    c: 'The area struck by natural disaster in 1961, the third year running of very great disaster, on the figures of the State Statistical Bureau''s fifty-year compilation: 61.75 million hectares, second only to 1960;{3} of it 28.83 million hectares with a harvest down by 30 percent or more, the highest before 1994, and a quarter of that with the crop wholly lost (down 80 percent or more).{4} The 1961 area by kind: drought 37.85 million hectares, flood 8.87 million, wind and hail 4.44 million, other 10.95 million. Drought from winter 1960 to late March, 13 million hectares in the Yellow and Huai basins, spreads in April to June over the Yangtze basin; Hebei, Henan and Shandong, the main grain areas, lose about half their crops; Hubei leaves 670,000 hectares unsown and Henan loses 730,000 hectares outright. Rains in April to June flood the Pearl, Xiang, Gan and Min; floods once in a century in Hebei and Shandong in July and August leave nearly a million hectares without harvest. Drought cuts grain output by 13.23 million tons, 9 percent of the year''s.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200 (as for 1960); [[w.qian-xiangli-lishi-de-bianju]], 34 (the total); [[w.qian-xiangli-lishi-de-bianju]], 30–31, 33–36 and nn.18–24. Made public: 1999 ([[w.xin-zhongguo-wushi-nian]], as Chen Donglin quotes it). To check: [[w.xin-zhongguo-wushi-nian]] (cited by Lin Yunhui, 618, from Chen Donglin''s article, 618 n.200). Check: the day of the compilation''s release. See [[cal.1960.china-famine-11]]. Check: the areas for 1961 by kind are Qian Xiangli''s figures.'
     src:
       c: 08683006
       rows:
-        - 'w.lin-yunhui-wutuobang-yundong 618 and 618 n.200: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 34: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 618 and 618 n.200: 3, 4'
         - 'w.qian-xiangli-lishi-de-bianju 30–31, 33–36 and nn.18–24: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 34: 3'
     tags: [polity:prc, vis:only:prc, a:place:yangtze, a:place:hebei, a:place:henan, a:place:shandong, a:place:hubei]
   - id: cal.1961.china-sixty-articles
     when: '1961'
@@ -46455,3 +46532,11 @@ entries:
     c: French censorship bans Claude Autant-Lara's antimilitarist film *Tu ne tueras point* (Thou Shalt Not Kill). The director, close to the French Communist Party in the 1960s.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 465 n.1 (the editors, 1998, who give the film the year 1960); [*Tu ne tueras point* (film, 1961)](https://fr.wikipedia.org/wiki/Tu_ne_tueras_point_(film,_1961)) (French Wikipedia: banned in 1961; shown at Venice Aug. 21, 1961; released in France June 5, 1963). Names: Autant-Lara. Check: the day of the ban.'
     tags: [name:autant-lara]
+  - id: cal.1961.john-kennedy-16
+    when: 1961, after the inauguration
+    date: '1961'
+    at: after 1961-01-20
+    thread: john-kennedy
+    c: After the Inauguration Johnson presents Kennedy the mounted head of the deer shot at the LBJ Ranch and insists it go on the Oval Office wall; Kennedy installs the trophy in a nearby room.
+    n: '[[w.beschloss-crisis-years]], 666. To check: Manchester, *Death of a President*, 118–19 (cited by [[w.beschloss-crisis-years]], 666). See [[cal.1960-11-16.transition-and-staff]]. Names: Kennedy, Johnson. Check: the day.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place, a:place:lbj-ranch]

@@ -98,6 +98,8 @@ sources/printed-docs/     the documents the AAPD, the DDF and FRUS print, a row 
                           tools/docreads/doc_files.py; the AAPD's and the DDF's rows need the volumes' texts, --texts DIR)
 sources/claims-ceiling.yaml  the most entries that may tie some of their sources to a sentence and leave others tied to none; written by
                           ./bib claims untied --lower (tools/bib/claims.py, STYLE 12)
+notes/untied-sources/     the sources still tied to no sentence after the reading of Jan. 1, 2027: those that bear nothing in their
+                          line, and those the note does not settle (its README; tools/claims/tie_book.py)
 sources/archives.yaml     the archives: the full name, the English, one abbreviation in published use, the forms sources use, where
                           each was found (kept by hand; the pages' citations and their abbreviations come from it: notes/guide/documents.md)
 sources/initials.yaml     the initials spelled out at their first on each calendar page (two rows: SWP, YSA), and their names; kept by

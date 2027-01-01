@@ -146,8 +146,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 734: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 459: 1'
-        - 'w.chen-yi-nianpu 1101: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1935: ?'
+        - 'w.chen-yi-nianpu 1101: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1935: 1'
     tags: [name:zhou-enlai, polity:prc, polity:pk, polity:tz, a:place:peking, a:polity:pk, a:polity:tz, a:polity:prc]
     time_range:
       - 1965-05-31T22:00Z
@@ -1194,7 +1194,7 @@ entries:
         - 'w.dallek-flawed-giant 222–23: 1, 5'
         - 'via w.dallek-flawed-giant 223 n.101c: 1, 5'
         - 'w.goodwin-remembering-america 342–48: 2, 4'
-        - 'w.wicker-one-of-us 291: ?'
+        - 'w.wicker-one-of-us 291: 2'
     tags: [name:johnson-lyndon-b, name:goodwin-richard-n, name:moynihan-daniel-patrick]
   - id: cal.1965-06-04.vietnam
     when: June 4
@@ -1571,15 +1571,18 @@ entries:
     place: washington
     thread: vietnam-diplomacy
     also: [china]
-    c: 'William Bundy to Rusk, on Chen Yi''s talk with the British chargé, May 31: "obviously meant to be conveyed to us";{1} the British told yesterday they may tell Chen Yi the message was received. Chen Yi tough on Hanoi''s resolve, mild in that China would not come in unless itself attacked, tough on going all the way if it did.{2} Peking "wants a channel."{3}'
+    c: 'William Bundy to Rusk, on Chen Yi''s talk with the British chargé, May 31: "obviously meant to be conveyed to us";{1} the British told yesterday they may tell Chen Yi the message was received.{4} Chen Yi tough on Hanoi''s resolve, mild in that China would not come in unless itself attacked, tough on going all the way if it did.{5} Peking "wants a channel."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[FRUS 1964–68, II, doc. 335](https://history.state.gov/historicaldocuments/frus1964-68v02/d335), par. 2. [[w.zhai-china-and-the-vietnam]], 138–39 (the line Chen Yi drew; the message received); [[w.drea-mcnamara-clifford-and-the-2011]], 63 (Peking through British channels: North Vietnam supported "unconditionally"; China would enter if its soil were bombed). Check: Drea dates Peking''s message June 1 (63). See [[cal.1965-05-31.vietnam]]. Names: William Bundy, Rusk, Chen Yi, Hopson.'
     src:
       c: 3cb4630d
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d335: 1, 2, 3'
-        - 'w.zhai-china-and-the-vietnam 138–39: 2'
-        - 'via w.zhai-china-and-the-vietnam 139 n.43: 2'
-        - 'w.drea-mcnamara-clifford-and-the-2011 63: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d335: 1, 4, 5, 3'
+        - 'w.zhai-china-and-the-vietnam 138–39: 4, 5'
+        - 'via w.zhai-china-and-the-vietnam 139 n.43: 4, 5'
+        - 'w.drea-mcnamara-clifford-and-the-2011 63: 5'
     tags: [name:bundy-william, name:rusk-dean, name:chen-yi, name:charge-hopson, a:place:hanoi, a:polity:prc, a:place:peking]
     time_range:
       - 1965-06-05T13:00Z
@@ -1918,8 +1921,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 373 n.167a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 373 n.167b: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 373 n.167f: 1'
-        - 'w.khoo-collateral-damage 31: ?'
         - 'w.luthi-sino-soviet-split 307 n.24: 1, 2, 3'
+        - 'w.khoo-collateral-damage 31: 3'
     gloss:
       title: Estimates
       text:
@@ -2172,10 +2175,10 @@ entries:
         - 'w.mcnamara-in-retrospect ch. 7 at n.31: 1, 2, 3'
         - 'via x.1965-06-07.comusmacv-070335z-jun-65: 1, 2, 3'
         - 'w.drea-mcnamara-clifford-and-the-2011 33: 1'
-        - 'w.dallek-flawed-giant 270–71: ?'
-        - 'w.mann-grand-delusion 441: ?'
         - 'w.westmoreland-soldier-reports 140: 1, 2, 3, 6, 4'
         - 'w.graham-uncertain-triumph 130: 4, 7'
+        - 'w.dallek-flawed-giant 270–71: 3, 4, 7'
+        - 'w.mann-grand-delusion 441: 1, 3'
     tags: [name:westmoreland-william, name:sharp-u-s-grant, ok:note-substance, a:place:hanoi]
     short: Westmoreland's forty-four battalions
     time_range:
@@ -3270,7 +3273,7 @@ entries:
         - 'via w.mann-grand-delusion 442 n.17: 1, 5'
         - 'w.mcnamara-in-retrospect ch. 7 at n.33: 1'
         - 'w.drea-mcnamara-clifford-and-the-2011 33: 1'
-        - 'w.johnson-white-house-diary 286: ?'
+        - 'w.johnson-white-house-diary 286: 1'
     tags: [name:johnson-lyndon-b, name:westmoreland-william, name:russell-richard-b, name:mcnamara-robert-s, name:rusk-dean, name:taylor-maxwell, name:bundy-william, name:mcgovern-george, name:mansfield-mike]
   - id: cal.1965-06-10.desegregation-schools
     when: June 10–12
@@ -3391,12 +3394,12 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 736: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 462: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 421: ?'
-        - 'w.chen-yi-nianpu 1102: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1936: ?'
         - 'w.kang-sheng-nianpu 367: 3'
         - 'w.kang-sheng-nianpu 367: ?'
         - 'via w.kang-sheng-nianpu 367 n.1810: 1, 2, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 421: 1, 3'
+        - 'w.chen-yi-nianpu 1102: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1936: 1, 3'
     tags: [name:zhou-enlai, polity:prc, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, a:place:peking]
     time_range:
       - 1965-06-10T04:00Z
@@ -5078,8 +5081,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 737: 1'
         - 'w.mao-zedong-zhuan VI, ch. 73: 2'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.31: 2'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1067: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 422: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 422: 1'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1067: 1'
     tags: [name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:chen-yi, name:li-xiannian, name:bo-yibo, name:luo-ruiqing, polity:prc, vis:only:prc, name:gu-mu, name:jiang-hua, name:yu-qiuli, a:place:hangzhou, a:place:dazhai, a:place:daqing]
   - id: cal.1965-06-16.china-leadership-2
     when: June 16
@@ -5176,18 +5179,21 @@ entries:
     place: washington
     thread: goldwater
     also: [conservative-movement]
-    c: 'Washington.{1} Goldwater announces the Free Society Association, a movement of conservative political education.{2} Kitchel its executive director: 500,000 members expected. June 15, Goldwater will run in 1968 for Hayden''s Senate seat "regardless of who runs."{3}'
+    c: 'Washington.{1} Goldwater announces the Free Society Association, a movement of conservative political education.{2} Kitchel its executive director: 500,000 members expected.{4} June 15, Goldwater will run in 1968 for Hayden''s Senate seat "regardless of who runs."{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: 'The Ripon Society, newsletter, July 1965, [p. 1](https://riponsociety.org/wp-content/uploads/2023/12/1965-07_Vol-1_No-5.pdf). [[w.hess-republican-establishment]], 45 (the founding, Goldwater and Kitchel); [[w.goldberg-barry-goldwater]], 243 (planned with Kitchel in Jamaica early in 1965; a "haven" for conservatives; Klansmen and active Birchers barred; Goldwater honorary chairman, Kitchel president; 150,000 members sought, 38,500 paid; its end announced in 1969). [[w.kabaservice-rule-and-ruin]], 127, 164 (the Association, Goldwater''s, among the new conservative organizations; no day). See [[cal.1965-01-12.elections-1964]]. Names: Goldwater, Kitchel, Hayden.'
     src:
       c: 4138a8f8
       rows:
-        - 'https://riponsociety.org/wp-content/uploads/2023/12/1965-07_Vol-1_No-5.pdf: 1, 2, 3'
+        - 'https://riponsociety.org/wp-content/uploads/2023/12/1965-07_Vol-1_No-5.pdf: 1, 2, 4, 5'
         - 'w.hess-republican-establishment 45: 2'
         - 'w.kabaservice-rule-and-ruin 127: 2'
         - 'w.kabaservice-rule-and-ruin 164: 2'
-        - 'w.goldberg-barry-goldwater 243: ?'
-        - 'via w.goldberg-barry-goldwater 243 n.8: 1, 2, 3'
-        - 'via w.goldberg-barry-goldwater 243 n.11: 1, 2, 3'
+        - 'via w.goldberg-barry-goldwater 243 n.8: 1, 2, 4, 5'
+        - 'via w.goldberg-barry-goldwater 243 n.11: 1, 2, 4, 5'
+        - 'w.goldberg-barry-goldwater 243: 2, 4'
     tags: [name:goldwater-barry-m, name:kitchel-denison, name:hayden-carl, a:place:washington]
     short: the Free Society Association
     time_range:
@@ -5196,6 +5202,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '4'
+        witness: w.goldberg-barry-goldwater
+        reads: 150,000 members sought; Kitchel president
+        at: '243'
   - id: cal.1965-06-17.vietnam-congress
     when: June 17
     date: '1965-06-17'
@@ -5362,14 +5373,18 @@ entries:
     date: '1965-06-17'
     place: washington
     thread: medicare
-    c: 'Finance, before lunch.{1} Long sets out his amendments orally: the bill "a political time bomb." Carried 7 to 6; Anderson casts Fulbright''s proxy, a tie; Long shows a later proxy, 8 to 6. The later proxy for another bill. Anderson and Fulbright demand a new vote; Mansfield denounces Long at the Democratic policy meeting.{2}'
+    c: 'Finance, before lunch.{1} Long sets out his amendments orally: the bill "a political time bomb."{3} Carried 7 to 6;{4} Anderson casts Fulbright''s proxy, a tie; Long shows a later proxy, 8 to 6. The later proxy for another bill. Anderson and Fulbright demand a new vote; Mansfield denounces Long at the Democratic policy meeting.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
     n: 'Daily Digest, [111 Cong. Rec. D321](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=319) (June 17, 1965) (executive session; amendments tentatively adopted). [[w.bernstein-guns-or-butter]], 175; [[w.dallek-flawed-giant]], 209 (Long''s catastrophic insurance amendment carried in the Finance Committee by members who had not read it; reversed after Johnson''s calls; not the day or the votes). To check: [[w.harris-sacred-trust]], chs. 33–40 (cited by [[w.bernstein-guns-or-butter]], 175 n.4). Check: the day of Mansfield''s denunciation. See [[cal.1965-05-05.medicare]]. Names: Long, Anderson, Fulbright, Mansfield.'
     src:
       c: 741ca1b0
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=319: 1'
-        - 'w.bernstein-guns-or-butter 175: 1, 2'
-        - 'w.dallek-flawed-giant 209: ?'
+        - 'w.bernstein-guns-or-butter 175: 1, 3, 4, 5'
+        - 'w.dallek-flawed-giant 209: 4'
     tags: [name:long-russell-b, name:anderson-clinton-p, name:fulbright-j-william, name:mansfield-mike]
     time_range:
       - 1965-06-17T13:00Z
@@ -5845,12 +5860,12 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 462: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 34: 1'
         - 'w.yang-shangkun-riji II, 634: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 422: ?'
         - 'w.chen-yi-nianpu 1103: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1936: ?'
         - 'w.kang-sheng-nianpu 368: 3'
         - 'w.kang-sheng-nianpu 368: ?'
         - 'via w.kang-sheng-nianpu 368 n.1813: 1, 2, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 422: 1, 3'
+        - 'w.zhu-de-nianpu-xinbian III, 1936: 1, 3'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:uar, name:cheng-siyuan, name:li-zongren, name:ping-jiesan, name:tong-xiaopeng, name:xu-bing, name:zhou-rongxin, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng, a:place:peking, a:polity:ch, a:place:zurich]
     variants:
       - unit: '1'
@@ -6049,7 +6064,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 738: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 34: 1'
         - 'https://digitalarchive.umd.edu/document/165427: 1, 2'
-        - 'w.jian-zhou-enlai 527: ?'
+        - 'w.jian-zhou-enlai 527: 1, 2'
     tags: [name:zhou-enlai, name:sabri-ali, polity:prc, polity:uar, vis:only:prc+uar, name:qiao-guanhua, polity:dz, a:place:cairo, a:polity:dz, a:place:algiers, name:ben-bella-ahmed]
     time_zone: Africa/Cairo
   - id: cal.1965-06-19.china-leadership-3
@@ -6672,7 +6687,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 738: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 463: 1, 3'
-        - 'w.chen-yi-nianpu 1103: ?'
+        - 'w.chen-yi-nianpu 1103: 1'
     tags: [name:zhou-enlai, name:nasser-gamal-abdel, polity:prc, polity:uar, vis:only:prc+uar]
     time_zone: Africa/Cairo
   - id: cal.1965-06-21.china-leadership-3
@@ -7127,7 +7142,7 @@ entries:
         - 'w.palermo-in-his-own-right 8: 1, 3'
         - 'w.thomas-robert-kennedy 308: 1'
         - 'via w.thomas-robert-kennedy 308 n.rfk-nuclear-weapons-initiative: 1'
-        - 'w.schwartz-lyndon-johnson-and-europe 55: ?'
+        - 'w.schwartz-lyndon-johnson-and-europe 55: 1, 2'
     tags: [name:kennedy-robert-f, a:polity:do, a:place:berlin, a:polity:ussr]
     short: on nonproliferation
     time_range:
@@ -9800,8 +9815,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d35: 2, 3, 4'
         - 'w.preston-war-council 203–04: 2, 3, 4'
         - 'via w.preston-war-council 204 n.44: 2, 3, 4'
-        - 'w.bird-color-of-truth 330–31: ?'
         - 'w.drea-mcnamara-clifford-and-the-2011 36: 3'
+        - 'w.bird-color-of-truth 330–31: 2'
     tags: [name:bundy-mcgeorge, name:mcnamara-robert-s]
     time_range:
       - 1965-06-30T13:00Z

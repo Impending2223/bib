@@ -504,11 +504,11 @@ entries:
     src:
       c: 32801d1e
       rows:
-        - 'w.gaulle-memoires-de-guerre-et *Mémoires d''espoir*, ch. 2: ?'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/3/ (Reuters, Paris, Feb. 1, and AFP, Algiers, Feb. 1): 2'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 I, 1070 n.4: 3'
+        - 'w.gaulle-memoires-de-guerre-et *Mémoires d''espoir*, ch. 2: 3'
     tags: [name:de-gaulle-charles, a:place:algiers, a:place:paris, a:polity:es, name:pierre-lagaillarde, a:place:constantine, name:alain-de-serigny, name:jean-maurice-demarquet, name:joseph-ortiz]
     time_range:
       - 1960-02-01T11:00Z
@@ -5273,7 +5273,6 @@ entries:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/4/ (United Press International, Havana, Feb. 4–5): 3, 5'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/10/3/ (Agence France-Presse, Havana, Feb. 6): 6'
         - 'w.hsca-final-report 25: 1, 2, 3, 4, 5, 6'
-        - 'w.gellman-president-and-the-apprentice 548: ?'
         - 'w.akten-zur-auswartigen-politik no. 455, 1963 n.23: 1'
         - 'w.zubok-failed-empire 182: 1'
         - 'via w.gellman-president-and-the-apprentice 549 n.21c: 1'
@@ -5281,6 +5280,7 @@ entries:
         - 'via w.gellman-president-and-the-apprentice 549 n.21e: 1'
         - 'w.leogrande-back-channel-to-cuba 33: 1, 2, 3, 4, 5, 6'
         - 'w.schoultz-that-infernal-little-cuban 114: 1'
+        - 'w.gellman-president-and-the-apprentice 548: 1'
     tags: [name:mikoyan-anastas, name:castro-fidel, ok:note-substance, name:roa-y-garcia-raul, name:dorticos-torrado-osvaldo, a:place:havana, a:place:gander, a:place:washington, a:polity:ussr]
     short: Mikoyan in Havana
   - id: cal.1960-02-04.soviet-union
@@ -5299,10 +5299,8 @@ entries:
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 250–51: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 132: 2'
-        - 'w.guan-vietnamese-communists-relations-with 134–35, 140–41: ?'
         - 'via x.1960-02-04.vina-fe-252-a2-1: ?'
         - 'via x.1960-02-04.ncna-fe-252-a2-1: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 572–73: ?'
         - 'w.qian-xiangli-lishi-de-bianju 245: 17, 18'
         - 'w.ddf-1960 I, no. 188, 535 n.3: 5'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/07/1/ (Agence France-Presse, Peking, Feb. 5): 6, 13, 12, 15, 16'
@@ -5317,7 +5315,14 @@ entries:
         - 'via w.kang-sheng-nianpu 271 n.1110: 11'
         - 'w.luthi-sino-soviet-split 161–62: 1, 2, 6, 9, 17, 18'
         - 'w.danhui-1959-1973 5: 17'
+        - 'w.guan-vietnamese-communists-relations-with 134–35, 140–41: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 572–73: 2, 17'
     tags: [polity:prc, name:khrushchev-nikita-s, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro, name:wu-lengxi, name:liu-xiao, name:wu-xiuquan, name:kang-sheng, name:yan-mingfu, name:dalai-lama, a:place:moscow, a:polity:prc, a:place:kerala, a:polity:in, a:polity:de, a:polity:jp, a:polity:id, name:dejean-maurice]
+    variants:
+      - unit: '17'
+        witness: w.lin-yunhui-wutuobang-yundong
+        reads: Kang Sheng's speech dated Feb. 6
+        at: 572–73
   - id: cal.1960-02-04.soviet-union-2
     when: Feb. 4
     date: '1960-02-04'
@@ -6849,9 +6854,9 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 292: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 292 n.1: 1'
-        - 'w.friedman-shadow-cold-war 47–48: ?'
         - 'via x.1960-02-12.stenogram-scscaa-presidium-session-february-12-1960: ?'
         - 'via x.1961.report-deputy-head-ministry-higher-education-measures: ?'
+        - 'w.friedman-shadow-cold-war 47–48: 1'
     tags: [name:khrushchev-nikita-s, a:place:moscow]
     time_range:
       - 1960-02-05T06:00Z
@@ -8110,6 +8115,18 @@ entries:
     time_band: morning
     time_zone: Europe/Moscow
     range_basis: record
+  - id: cal.1960.civil-rights-bill
+    when: By Feb. 5
+    date: '1960-02-05'
+    thread: civil-rights-bill
+    also: [congress, elections-1960-nomination]
+    c: 'In the session Johnson puts forward a program of "responsible moderation": federal aid to education, medical care for the aged, a higher minimum wage, housing, farm income support with surplus food to the needy, depressed areas, water conservation, repeal of the poll tax and a civil-rights law. He wants a narrowly drawn civil-rights bill, a compromise that secures Black voting rights without treating the South as "a conquered outlaw province," and hopes it serves his presidential ambitions. Liberals want an election-year contrast with the Republicans on domestic reform.'
+    n: '[[w.dallek-lone-star-rising]], 562. To check: speech of Johnson, Feb. 5, 1960, LBJ Library (cited by [[w.dallek-lone-star-rising]], 562 n.46); radio broadcast, Apr. 11, 1960, LBJ Library, and the other items of [[w.dallek-lone-star-rising]], 562 n.47. Names: Johnson. Check: the day of the program; Dallek''s note cites a speech of Feb. 5, and the second reader dates the program Feb. 5 by it (562 n.46).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Dallek (1991): Johnson, convinced he could not win the nomination without softening liberal opposition to himself, outlines a program that "seemed unlikely to pass"; in the end the rights act is more an expression of his "responsible moderation" than a major attack on racial discrimination ([[w.dallek-lone-star-rising]], 562).'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1960-02-06.vietnam-hanoi
     when: Feb. 6
     date: '1960-02-06'
@@ -9199,12 +9216,12 @@ entries:
       c: 798bbaf1
       rows:
         - 'w.gellman-campaign-of-the-century 94: 2, 3'
-        - 'w.gellman-president-and-the-apprentice 550: ?'
         - 'via w.gellman-campaign-of-the-century 94 n.9a: 2, 3'
         - 'via w.gellman-campaign-of-the-century 94 n.9b: 2, 3'
         - 'via w.gellman-campaign-of-the-century 94 n.9c: 2, 3'
         - 'via w.gellman-campaign-of-the-century 94 n.9d: 2, 3'
         - 'via w.gellman-president-and-the-apprentice 550 n.27: 2'
+        - 'w.gellman-president-and-the-apprentice 550: 2'
     tags: [name:nixon-richard-m, name:castro-fidel, a:polity:cu, a:polity:us]
   - id: cal.1960-02-06.cuba-4
     when: By Feb. 6
@@ -11560,13 +11577,16 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [india]
-    c: 'The Presidium on Voroshilov, Kozlov and Furtseva''s trip to India and Nepal. Kozlov: misunderstandings; with Nehru Voroshilov broke off the talk; he received the Chinese ambassador without consulting. Furtseva: Voroshilov spat on leaving the mausoleum. Kuznetsov: Voroshilov called him a toady. Gromyko: to the Italians Voroshilov said "никакого германского вопроса нет" (there is no German question). Khrushchev: no treaties with India, credits sympathetically, no sum yet. Voroshilov should himself ask to retire. The delegation''s work approved.{1} Present, by the editors'' list: Aristov, Brezhnev, Voroshilov, Ignatov, Kozlov, Kuusinen, Mukhitdinov, Suslov, Furtseva, Kosygin and Pospelov; Khrushchev in the chair.{2}'
+    c: 'The Presidium on Voroshilov, Kozlov and Furtseva''s trip to India and Nepal.{3} Kozlov: misunderstandings; with Nehru Voroshilov broke off the talk; he received the Chinese ambassador without consulting. Furtseva: Voroshilov spat on leaving the mausoleum. Kuznetsov: Voroshilov called him a toady. Gromyko: to the Italians Voroshilov said "никакого германского вопроса нет" (there is no German question). Khrushchev: no treaties with India, credits sympathetically, no sum yet. Voroshilov should himself ask to retire. The delegation''s work approved.{4} Present, by the editors'' list: Aristov, Brezhnev, Voroshilov, Ignatov, Kozlov, Kuusinen, Mukhitdinov, Suslov, Furtseva, Kosygin and Pospelov; Khrushchev in the chair.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 435–36, 1072 nn.1–5, III, 106, 980 n.2, 980 n.1 (Protocol 263, item VI; I, 435–36: Malin''s notes; I, 1072 nn.1–5: the visit Jan. 20–Feb. 6; the Taj Mahal, Jan. 22; Gronchi in Moscow Feb. 6–11; III, 106: P 263/VI; III, 980 n.2: of no. 212; III, 980 n.2: India Jan. 20–Feb. 6, Nepal Feb. 3–5; III, 980 n.1: of no. 212). Made public: 2003. Names: Voroshilov, Kozlov, Furtseva, Nehru, Kuznetsov, Gromyko, Khrushchev, Aristov, Brezhnev, Ignatov, Kuusinen, Mukhitdinov, Suslov, Kosygin, Pospelov.'
     src:
       c: b34433a0
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 980 n.2: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 980 n.1: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 980 n.2: 3'
     tags: [name:voroshilov-kliment-e, name:kozlov-frol-r, name:furtseva-yekaterina-a, name:nehru-jawaharlal, name:kuznetsov-vasily-v, name:gromyko-andrei, name:khrushchev-nikita-s, polity:ussr, polity:in, polity:it, name:aristov-averky-b, name:brezhnev-leonid, name:ignatov-nikolai-g, name:kuusinen-otto-v, name:mukhitdinov-nuritdin-a, name:suslov-mikhail-a, name:kosygin-aleksei, name:pospelov, a:polity:in, a:polity:np, a:polity:prc]
   - id: cal.1960-02-09.vietnam-hanoi
     when: Feb. 9
@@ -13067,17 +13087,22 @@ entries:
     place: canton
     thread: china-foreign
     also: [soviet-union]
-    c: 'Guangzhou. Kang Sheng reports to Mao on the Warsaw Treaty meeting of Feb. 4 at Moscow, attended with Liu Xiao and Wu Xiuquan as observers (Khrushchev''s new cut in forces, his stand for the summit, the Declaration).{1} Feb. 11, the Xiaodao guesthouse: Kang reports again to Zhou Enlai, Lin Biao, Deng Xiaoping, Peng Zhen, Li Fuchun, He Long, Nie Rongzhen, Luo Ruiqing, Chen Boda and others;{2} the afternoon, the questions it raises discussed.{3} The first report is in the afternoon of Feb. 10 at Jijingkeng; the second, in the morning of Feb. 11, is to Mao too.{4}'
+    c: 'Guangzhou.{5} Kang Sheng reports to Mao on the Warsaw Treaty meeting of Feb. 4 at Moscow, attended with Liu Xiao and Wu Xiuquan as observers (Khrushchev''s new cut in forces, his stand for the summit, the Declaration).{6} Feb. 11, the Xiaodao guesthouse: Kang reports again to Zhou Enlai, Lin Biao, Deng Xiaoping, Peng Zhen, Li Fuchun, He Long, Nie Rongzhen, Luo Ruiqing, Chen Boda and others;{2} the afternoon, the questions it raises discussed.{3} The first report is in the afternoon of Feb. 10 at Jijingkeng;{7} the second, in the morning of Feb. 11, is to Mao too.{8}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '4'
+      '8': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Feb. 10, 1960, and note 12. [[w.zhou-enlai-nianpu-1949]], II, 287–88, Feb. 11, 1960 (Zhou present at Mao''s meeting on Kang Sheng''s report of the Warsaw meeting). [[w.yang-shangkun-riji]], I, 478 (Feb. 11, 1960; Feb. 11: after Zhou''s return at 10:30 a.m., the meeting hears Kang Sheng''s report; 4 to 8 p.m., Mao calls a meeting at Jijingkeng on the questions it raises); [[w.deng-xiaoping-nianpu-1904]], III, 1528 (Feb. 11, 1960; morning, Deng at Mao''s meeting hearing Kang Sheng, observer at the Warsaw Treaty states'' Political Consultative Committee at Moscow on Feb. 4; afternoon, at Mao''s meeting on Kang''s report and the questions it raises); [[w.peng-zhen-nianpu-1902]], IV, 3 (Feb. 11, 1960; Peng Zhen at Mao''s meeting hearing Kang Sheng on the regular session of the Warsaw Treaty''s Political Consultative Committee at Moscow, and on the questions his report raises); [[w.kang-sheng-nianpu]], 271 (Kang reports to Mao on the 10th and again on the 11th, the questions discussed that afternoon); [[w.kang-sheng-nianpu]], 271. Made public: 1997. To check: [[w.zedong-mao-zedong-nianpu]] (cited by [[w.kang-sheng-nianpu]], 271 n.1113). Names: Kang Sheng, Mao Zedong, Liu Xiao, Wu Xiuquan, Khrushchev, Zhou Enlai, Lin Biao, Deng Xiaoping, Peng Zhen, Li Fuchun, He Long, Nie Rongzhen, Tan Zheng, Luo Ruiqing, Chen Boda, Ke Qingshi, Li Jingquan, Tao Zhu, Li Xuefeng, Liu Lantao, Yang Shangkun, Hu Qiaomu.'
     src:
       c: c58d784c
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Feb. 10, 1960, and note 12: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu IV, Feb. 10, 1960, and note 12: 5, 6, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 287–88, Feb. 11, 1960: 2'
         - 'w.yang-shangkun-riji I, 478: 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1528: 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 3: ?'
-        - 'w.kang-sheng-nianpu 271: 4'
+        - 'w.kang-sheng-nianpu 271: 7, 8'
+        - 'w.peng-zhen-nianpu-1902 IV, 3: 6, 3, 8'
     tags: [polity:prc, name:kang-sheng, name:mao-zedong, name:khrushchev-nikita-s, name:zhou-enlai, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:li-fuchun, name:he-long, name:nie-rongzhen, name:luo-ruiqing, name:chen-boda, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:hu-qiaomu, name:li-xuefeng, name:liu-lantao, name:liu-xiao, name:tan-zheng, name:wu-xiuquan, name:yang-shangkun, a:place:canton, a:place:moscow]
   - id: cal.1960-02-10.china-leadership-2
     when: Feb. 10
@@ -14149,13 +14174,13 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=218: 2, 10, 11'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d242: 2, 10, 11'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d568: 2'
-        - 'w.ddf-1960 I, no. 85, 206 and n.3: ?'
         - 'w.cq-weekly-report Feb. 12, 1960, 235: 2, 4, 6'
         - 'w.cq-weekly-report Feb. 12, 1960, 246: 5, 7'
         - 'w.cq-weekly-report Feb. 19, 1960, 278–79: 2, 8'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/13/3/ (United Press International, Washington, Feb. 11): 11, 9'
         - 'w.cq-weekly-report May 13, 1960, 838: 2'
         - 'w.beschloss-mayday 232: 2, 10, 11, 4, 5, 6, 7, 8, 9'
+        - 'w.ddf-1960 I, no. 85, 206 and n.3: 2, 7, 9'
     tags: [name:eisenhower-dwight-d, a:place:geneva, a:polity:us, a:polity:ussr]
     short: the threshold proposal
     time_range:
@@ -15840,7 +15865,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Feb. 12, 1960: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 288, Feb. 12, 1960: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1528–29: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1528–29: 2, 3'
     tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:he-long, name:nie-rongzhen, name:luo-ruiqing, vis:only:prc, name:tan-zheng, a:place:canton]
   - id: cal.1960-02-12.china-leadership-2
     when: Feb. 12
@@ -17404,11 +17429,9 @@ entries:
         - 'via w.watson-into-the-missile-age 577 n.203b: 1'
         - 'via w.watson-into-the-missile-age 718 n.157: 1'
         - 'w.fursenko-khrushchevs-cold-war 259: 1'
-        - 'w.chang-friends-and-enemies 235: ?'
         - 'w.gaulle-lettres-notes-et-carnets 331 n.11: 1, 2'
         - 'w.aapd-1961 no. 13, 54 n.11: 1, 2'
         - 'w.ddf-1960 I, no. 69, 175: 3'
-        - 'w.ddf-1960 I, no. 83, 201 and n.2: ?'
         - 'w.cq-weekly-report Feb. 19, 1960, 252: 4'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2, 3'
         - 'w.gaulle-discours-et-messages-3 318 n.2: 1'
@@ -17416,6 +17439,8 @@ entries:
         - 'w.cq-weekly-report May 13, 1960, 838: 1'
         - 'w.ddf-1962 II, no. 122, 336 n.4: 1'
         - 'w.ddf-1961 I, no. 194, 483 n.1: 1'
+        - 'w.chang-friends-and-enemies 235: 1'
+        - 'w.ddf-1960 I, no. 83, 201 and n.2: 1'
     tags: [name:de-gaulle-charles, name:herter-christian-a, name:debre-michel, name:guiringaud-louis-de, name:nkrumah-kwame, a:polity:fr, a:place:reggane, a:place:sahara]
     short: France's first test
     time_zone: Etc/UTC
@@ -17433,12 +17458,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d456: 1, 2'
         - 'w.fursenko-one-hell-of-a 38–39: 1, 2'
         - 'w.paterson-contesting-castro 258: 1'
-        - 'w.ddf-1960 I, no. 208, 589 n.1: ?'
         - 'w.cq-weekly-report June 3, 1960, 968: 3'
         - 'w.cq-weekly-report Jan. 27, 1961, 126: 1, 3'
         - 'w.beschloss-crisis-years 97–98: 1, 2, 3'
         - 'w.leogrande-back-channel-to-cuba 33: 4'
         - 'w.schoultz-that-infernal-little-cuban 114: 1'
+        - 'w.ddf-1960 I, no. 208, 589 n.1: 1'
     tags: [name:mikoyan-anastas, a:place:havana, name:wayne-smith, name:castro-fidel, a:place:washington]
     time_range:
       - 1960-02-13T14:00Z
@@ -17504,7 +17529,7 @@ entries:
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 479: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XV, 42–43: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1763: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1763: 1, 2'
     tags: [polity:prc, name:liu-shaoqi, name:bo-yibo, name:li-xiannian, name:sun-zhiyuan, vis:only:prc, name:cai-chang, name:hu-yaobang, name:liao-luyan, name:liu-ningyi, name:zhu-de]
     time_range:
       - 1960-02-13T04:00Z
@@ -19260,18 +19285,23 @@ entries:
     also: [democratic-party, economy]
     follows:
       - cal.1960-02-09.congress
-    c: 'Senate Democrats in conference at the freshmen''s request, Muskie speaking for them;{2} Johnson reads a statement on the session''s problems. Douglas leads on the Joint Economic Committee''s report: growth 2.3 percent a year, 1953–59, against 4.6 to 4.7 percent, 1947–53; unemployment 4 percent. Against lifting the 4¼ percent interest ceiling: it would be "unilateral disarmament." Long (La.): the Republicans "want to saddle us with high interest rates for the next twenty years." Adjourned 12:11 p.m.{3} About 30 of the 65 attend; Douglas reportedly wins substantial support for keeping the ceiling until the administration undertakes debt-management reforms.{4} Johnson names fourteen key issues: bond interest rates, civil rights, defense, farm problems, social security increases, the minimum wage, housing, college classroom loans, student loan guarantees, health benefits for the elderly, natural resources, health research, space exploration and spending.{5}'
+    c: 'Senate Democrats in conference at the freshmen''s request, Muskie speaking for them;{2} Johnson reads a statement on the session''s problems. Douglas leads on the Joint Economic Committee''s report: growth 2.3 percent a year, 1953–59, against 4.6 to 4.7 percent, 1947–53;{6} unemployment 4 percent. Against lifting the 4¼ percent interest ceiling: it would be "unilateral disarmament."{8} Long (La.): the Republicans "want to saddle us with high interest rates for the next twenty years."{9} Adjourned 12:11 p.m.{10} About 30 of the 65 attend; Douglas reportedly wins substantial support for keeping the ceiling until the administration undertakes debt-management reforms.{4} Johnson names fourteen key issues: bond interest rates, civil rights, defense, farm problems, social security increases, the minimum wage, housing, college classroom loans, student loan guarantees, health benefits for the elderly, natural resources, health research, space exploration and spending.{5}'
     cut_from:
       '2': '1'
       '3': '1'
+      '6': '3'
+      '7': '3'
+      '8': '7'
+      '9': '7'
+      '10': '7'
     n: '[[w.ritchie-minutes-of-the-senate]], 557–71 (the meeting, 557–60; Johnson''s statement, 561–63; Douglas, 558–59; Long, 560; the interest-rate papers attached, 564–71); [[w.cq-weekly-report]], Feb. 12, 1960, 224. The time is the adjournment''s; the minutes give no hour for the opening. [[w.cq-weekly-report]], Feb. 19, 1960, 253. [[w.cq-weekly-report]], Feb. 26, 1960, 308. The order: after [[cal.1960-02-09.congress]], [[w.cq-weekly-report]], Feb. 12, 1960, 224 ("called a Feb. 15 meeting"). Names: Johnson, Muskie, Douglas, Long.'
     src:
       c: 39a1c0c8
       rows:
-        - 'w.ritchie-minutes-of-the-senate 557–71: ?'
         - 'w.cq-weekly-report Feb. 12, 1960, 224: 2'
         - 'w.cq-weekly-report Feb. 19, 1960, 253: 4'
         - 'w.cq-weekly-report Feb. 26, 1960, 308: 5'
+        - 'w.ritchie-minutes-of-the-senate 557–71: 2, 6, 9'
     tags: [name:johnson-lyndon-b, name:muskie-edmund-s, name:douglas-paul-h, name:long-russell-b]
     time_zone: America/New_York
   - id: cal.1960-02-15.china-leadership
@@ -27941,13 +27971,16 @@ entries:
     place: paris
     thread: tunisia
     also: [france]
-    c: 'The French Foreign Ministry''s note to Tunisia''s embassy on works the La Marsa municipality plans through the French ambassador''s residence: a mission''s premises, gardens included, are inviolable; public works may take covered ground only with the sending state''s consent, which was neither asked nor given, the works merely notified on Feb. 4. France will not consent to cutting away part of the summer reception gardens and running the road up to the house, but would let the embassy seek a layout with the foreign secretariat that would carry out the plans without spoiling the residence; the works may not begin without agreement.{1} The note goes unanswered.{2}'
+    c: 'The French Foreign Ministry''s note to Tunisia''s embassy on works the La Marsa municipality plans through the French ambassador''s residence: a mission''s premises, gardens included, are inviolable;{3} public works may take covered ground only with the sending state''s consent, which was neither asked nor given, the works merely notified on Feb. 4. France will not consent to cutting away part of the summer reception gardens and running the road up to the house, but would let the embassy seek a layout with the foreign secretariat that would carry out the plans without spoiling the residence; the works may not begin without agreement.{4} The note goes unanswered.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.ddf-1960]], I, no. 81, 197–98 (telegram 699–702, Feb. 20, 4:15 p.m., with the note''s text). The note goes to the embassy that day. [[w.ddf-1960]], I, no. 103, 247 n.2. Made public: [[w.ddf-1960]] (1995).'
     src:
       c: 428c9d94
       rows:
-        - 'w.ddf-1960 I, no. 81, 197–98: ?'
         - 'w.ddf-1960 I, no. 103, 247 n.2: 2'
+        - 'w.ddf-1960 I, no. 81, 197–98: 3'
     tags: [ok:fields-time, a:polity:tn, a:place:la-marsa, a:polity:fr]
   - id: cal.1960-02-20.poland
     when: Feb. 20
@@ -32107,8 +32140,8 @@ entries:
         - 'w.yang-jisheng-mubei I, 567: 1, 2'
         - 'via w.yang-jisheng-mubei I, 567 n.t1: 1, 2'
         - 'w.yang-jisheng-mubei II, 1084 n.15: 1'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 45–51: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 286–90: 3'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 45–51: 1'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, a:place:guizhou, a:place:zunyi]
   - id: cal.1960-02-24.vietnam-hanoi-2
     when: Feb. 24
@@ -33678,8 +33711,8 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 34–42: 1'
         - 'w.nongye-jitihua-zhongyao-wenjian 312–17: 1'
         - 'w.nongye-jitihua-zhongyao-wenjian 313–15: 2'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 212–19: ?'
         - 'w.lin-yunhui-wutuobang-yundong 542 n.63: 1'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 212–19: 1'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:tao-zhu, ok:fields-place, name:hu-qiaomu, a:place:guangdong, a:place:canton, a:place:hainan, a:place:shunde]
   - id: cal.1960-02-25.laos
     when: Feb. 25

@@ -89,13 +89,18 @@ entries:
       c: c841cb8c
       rows:
         - 'w.whalen-longest-debate 173: 1, 2'
-        - 'w.risen-bill-of-the-century 212: ?'
         - 'w.purdum-idea-whose-time-has-2014 272: 1'
+        - 'w.risen-bill-of-the-century 212: 1, 2'
     tags: [name:mansfield-mike, name:dirksen-everett, name:russell-richard-b, name:morton-thruston-b, name:talmadge-herman-e]
     time_range:
       - 1964-05-01T14:00Z
       - 1964-05-01T22:12Z
     time_zone: America/New_York
+    variants:
+      - unit: '2'
+        witness: w.risen-bill-of-the-century
+        reads: Dirksen called them in that afternoon, not for Tuesday
+        at: '212'
   - id: cal.1964-05-01.civil-rights-bill-3
     when: May 1
     date: '1964-05-01'
@@ -973,7 +978,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 640: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 404–05: 1'
-        - 'w.chen-yi-nianpu 1025: ?'
+        - 'w.chen-yi-nianpu 1025: 1'
     tags: [name:zhou-enlai, name:chen-yi, name:ayub-khan-mohammad, polity:prc, polity:pk, name:khan-nur, name:raza-nawabzada-agha-mohammad, a:polity:pk, a:place:peking, a:place:shanghai, a:place:canton]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-02.china-leadership-2
@@ -1844,7 +1849,7 @@ entries:
       rows:
         - 'w.whalen-longest-debate 173–74: 1, 2, 3'
         - 'w.risen-bill-of-the-century 214: 1, 3'
-        - 'w.purdum-idea-whose-time-has-2014 273: ?'
+        - 'w.purdum-idea-whose-time-has-2014 273: 1, 2'
     tags: [name:smathers-george-a, a:place:washington]
     time_range:
       - 1964-05-04T16:00Z
@@ -2531,7 +2536,7 @@ entries:
         - 'w.whalen-longest-debate 174–75: 1'
         - 'via x.1964.stewart-diary: 1'
         - 'w.risen-bill-of-the-century 215–16: 1'
-        - 'w.purdum-idea-whose-time-has-2014 273–76: ?'
+        - 'w.purdum-idea-whose-time-has-2014 273–76: 1, 2'
     tags: [name:dirksen-everett, name:mansfield-mike, name:humphrey-hubert-h, name:kennedy-robert-f, name:katzenbach-nicholas, name:magnuson-warren-g, name:kuchel-thomas-h, name:hickenlooper-bourke-b, name:aiken-george-d]
     time_range:
       - 1964-05-05T13:00Z
@@ -2654,9 +2659,9 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 405: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 335: 1, 2'
         - 'https://digitalarchive.umd.edu/document/121188: 1, 2'
-        - 'w.chen-yi-nianpu 1026: ?'
-        - 'w.chen-yi-nianpu 1027: ?'
         - 'w.chen-yi-nianpu 1028: ?'
+        - 'w.chen-yi-nianpu 1026: 2'
+        - 'w.chen-yi-nianpu 1027: 1, 2'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:chen-yi, polity:ke, a:place:peking, a:polity:uk]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-05.china-leadership-2
@@ -3207,7 +3212,10 @@ entries:
     date: '1964-05-06'
     place: washington
     thread: civil-rights-bill
-    c: 'Senate, on jury trials in criminal contempt cases under the civil rights bill.{1} Thruston Morton''s amendment, a jury in every such case, fails on a tie, [45–45](https://voteview.com/rollcall/RS0880291);{2} reconsidered, it fails again, [45–46](https://voteview.com/rollcall/RS0880294).{3} Cooper''s narrower amendment refused, [19–74](https://voteview.com/rollcall/RS0880295).{4} Russell allows no more votes; several Southern Senators leave with Johnson for Appalachia.{5} Dirksen''s motion to table the motion to reconsider fails, 44–47, Moss, who had missed the first vote, voting against it; the motion to reconsider carries, 46–45.{6} John Stewart, Humphrey''s aide, in his diary that day: "somewhat of a minor miracle" if the pro-civil-rights forces "can get themselves back in order."{7}'
+    c: 'Senate, on jury trials in criminal contempt cases under the civil rights bill.{1} Thruston Morton''s amendment, a jury in every such case, fails on a tie, [45–45](https://voteview.com/rollcall/RS0880291);{2} reconsidered, it fails again, [45–46](https://voteview.com/rollcall/RS0880294).{3} Cooper''s narrower amendment refused, [19–74](https://voteview.com/rollcall/RS0880295).{4} Russell allows no more votes; several Southern Senators leave with Johnson for Appalachia.{5} Dirksen''s motion to table the motion to reconsider fails, 44–47, Moss, who had missed the first vote, voting against it;{8} the motion to reconsider carries, 46–45.{9} John Stewart, Humphrey''s aide, in his diary that day: "somewhat of a minor miracle" if the pro-civil-rights forces "can get themselves back in order."{7}'
+    cut_from:
+      '8': '6'
+      '9': '6'
     n: '[110 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-3-1.pdf) (1964). [[w.mann-walls-of-jericho]], 418 (the day''s roll calls; Russell''s halt); [[w.whalen-longest-debate]], 176 (also the motion to table Morton''s amendment, lost 44–47, Moss angry); [[w.risen-bill-of-the-century]], 216 (May 6, the Morton amendment; the first vote 45 to 45; Moss, kept outside on a telephone call, late, lights into Mansfield and votes against tabling out of spite; Mansfield clears the floor of all but senators; Moss placated, the second motion to table carried; Russell objects to moving to the Dirksen-Mansfield amendment); [[w.purdum-idea-whose-time-has-2014]], 278–79 (Wednesday, May 6, Morton''s amendment: four roll calls, 45–45 (failed for want of a majority), 44–47 on the motion to table the motion to reconsider (Moss, in the cloakroom, missed the first vote and voted against tabling out of spite, by Purdum), reconsideration carried 46–45, then 45–46 against, and Cooper''s amendment defeated; the Times'' "hairbreadth victory"; Stewart''s diary (the manuscript Loevy, ed., *Civil Rights Act of 1964*, 116, cites; Purdum, 278 n.); Russell then holds the vote on the Mansfield-Dirksen amendment until the next week for the poverty tour of Appalachia and the South); [[w.purdum-idea-whose-time-has-2014]], 278; [[w.purdum-idea-whose-time-has-2014]], 278–79; [[w.legislative-history-of-titles]], 3440, 3457–61; [[w.legislative-history-of-titles]], App. 11. The Senate sat from noon to 8:36 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=1), [D207](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=205). Check: Risen, 216, has the first vote 45–45 on taking up the Morton amendment, the first motion to table defeated with Moss voting against, and the second carried; the entry has the amendment failing on the tie and, reconsidered, again 45–46. To check: Stewart manuscript, in Loevy, ed., *Civil Rights Act of 1964*, 116 (cited by [[w.purdum-idea-whose-time-has-2014]], 278 n.). See [[cal.1964-02-10.civil-rights-bill]]. Names: Thruston Morton, Cooper, Dirksen, Moss. Check: the page.'
     src:
       c: 185ee7c0
@@ -3219,11 +3227,11 @@ entries:
         - 'w.mann-walls-of-jericho 418: 1, 2, 3, 4'
         - 'w.whalen-longest-debate 176: 1, 2, 3'
         - 'via x.1964.stewart-diary: 1, 2, 3'
-        - 'w.risen-bill-of-the-century 216: ?'
-        - 'w.purdum-idea-whose-time-has-2014 278: 6'
+        - 'w.purdum-idea-whose-time-has-2014 278: 8, 9'
         - 'w.purdum-idea-whose-time-has-2014 278–79: 1, 3, 5, 7'
-        - 'w.legislative-history-of-titles 3440, 3457–61: 1, 2, 3, 4, 5, 6, 7'
-        - 'w.legislative-history-of-titles App. 11: 1, 2, 3, 4, 5, 6, 7'
+        - 'w.legislative-history-of-titles 3440, 3457–61: 1, 2, 3, 4, 5, 8, 9, 7'
+        - 'w.legislative-history-of-titles App. 11: 1, 2, 3, 4, 5, 8, 9, 7'
+        - 'w.risen-bill-of-the-century 216: 1, 2, 8'
     gloss:
       title: Commentary
       text:
@@ -4059,7 +4067,7 @@ entries:
         - 'w.whalen-longest-debate 177–78: 1, 2'
         - 'via x.1964-05-07.udall-to-johnson-may-7-1964: 1, 2'
         - 'w.risen-bill-of-the-century 215 & n.77: 1'
-        - 'w.purdum-idea-whose-time-has-2014 277: ?'
+        - 'w.purdum-idea-whose-time-has-2014 277: 1'
     tags: [name:udall-stewart-l, name:johnson-lyndon-b, name:hayden-carl, a:place:nevada]
     time_range:
       - 1964-05-07T13:00Z
@@ -5335,8 +5343,8 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 774–76: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVII, 244–47: 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
-        - 'w.kang-sheng-nianpu 335–36: ?'
         - 'w.danhui-1959-1973 192 n.3: 1, 2'
+        - 'w.kang-sheng-nianpu 335–36: 2, 3'
     tags: [polity:prc, polity:ussr, a:place:peking]
   - id: cal.1964-05-09.china-leadership-2
     when: May 9
@@ -5794,21 +5802,26 @@ entries:
     place: nanjing
     thread: china-third-front
     also: [china-models, china-four-cleanups, china-mao]
-    c: 'Mao, on his train at Nanjing, Bengbu, Jinan and Tianjin: hears the State Planning Commission''s leading group (Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda) on preliminary ideas for the Third Five-Year Plan. Mao: population 800 million by 1970; industry to serve agriculture;{1} two fists, farming and defense industry, and a backside, basic industry;{2} plan small and complete;{3} keep Jiuquan and Panzhihua;{4} leave margins, no full-up revenue;{5} learn from Dazhai;{6} for class and conduct, conduct counts.{7} May 13: the standards of a good socialist education.{8} On the plan for 400 million-odd mu of stable high-yield fields, Mao says to plant the present 1.6 billion mu well and build on that base, points and areas together.{9} Mao: in war he still puts his hope in the infantry; atom bombs we must have, not many, to frighten people; TNT and artillery count, and the imperialists fear them.{10}'
+    c: 'Mao, on his train at Nanjing, Bengbu, Jinan and Tianjin: hears the State Planning Commission''s leading group (Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda) on preliminary ideas for the Third Five-Year Plan.{11} Mao: population 800 million by 1970;{13} industry to serve agriculture;{14} two fists, farming and defense industry, and a backside, basic industry;{2} plan small and complete;{3} keep Jiuquan and Panzhihua;{4} leave margins, no full-up revenue;{5} learn from Dazhai;{6} for class and conduct, conduct counts.{7} May 13: the standards of a good socialist education.{8} On the plan for 400 million-odd mu of stable high-yield fields, Mao says to plant the present 1.6 billion mu well and build on that base, points and areas together.{9} Mao: in war he still puts his hope in the infantry; atom bombs we must have, not many, to frighten people; TNT and artillery count, and the imperialists fear them.{10}'
+    cut_from:
+      '11': '1'
+      '12': '1'
+      '13': '12'
+      '14': '12'
     n: '[[w.zedong-mao-zedong-nianpu]], V, May 10–13, 1964; [[w.mao-zedong-zhuan]], VI, ch. 72 (May 9 Mao is told by telephone that Li Fuchun, Li Xiannian, Tan Zhenlin and Bo Yibo are to report on the Third Plan; the reports May 10–13 at Nanjing, Bengbu, Jinan and Tianjin; Mao on the four tests of a good socialist education, May 13 (n.26, n.43)). [[w.mao-zedong-zhuan]], VI, ch. 73 (in the reports of May 10–13: farming and defense the two fists, basic industry the backside (n.26); the Jiuquan and Panzhihua works to be built (n.28b); spend what there is, revenue not filled to the brim (n.30)). [[w.chen-yun-nianpu-xiuding]], III, 146 (May 10 and 11: Mao hears the Planning Commission''s leading group on the Third Five-Year Plan: industry to serve farming; do what money allows; not by our life spans but by objective laws; leave room; he misses Comrade Chen Yun, who in the Great Leap, when all heads were hot, argued many times for lower targets; the lessons of high targets, high procurement and boasting never to be forgotten or repeated); [[w.nongye-jitihua-zhongyao-wenjian]], 805 (Mao''s remark, May 10 and 11, as the volume''s extract prints it: when 400 or 500 million mu of stable high-yield fields were spoken of on a base of 1.6 billion, "keep the 1.6 billion well planted," build the 400-odd million on it, "points and areas together, very good"; "self-reliance, like Dazhai, who does not borrow or ask the state for goods"; the days are not separated); [[w.nongye-jitihua-zhongyao-wenjian]], 805; [[w.qian-xiangli-lishi-de-bianju]], 463 and n.54 (May 10 and 11: Jiuquan and Panzhihua; the two fists and a backside); [[w.qian-xiangli-lishi-de-bianju]], 464 and n.56 (Li Fuchun quotes the words on May 18 as the Chairman''s recent ones; Qian puts them on May 10 or 11). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talks on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 10–13, 1964 (records 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.43); Mao Zedong 毛泽东, talk on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 13, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.26). Names: Mao Zedong, Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda.'
     src:
       c: 8aa067ab
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, May 10–13, 1964: 1, 2, 3, 4, 5, 6, 7, 8'
+        - 'w.zedong-mao-zedong-nianpu V, May 10–13, 1964: 11, 13, 14, 2, 3, 4, 5, 6, 7, 8'
         - 'w.mao-zedong-zhuan VI, ch. 72: 7'
         - 'w.mao-zedong-zhuan VI, ch. 73: 2, 4, 5'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.26: 2'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.28b: 4'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.30: 5'
-        - 'w.chen-yun-nianpu-xiuding III, 146: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 805: 6, 9'
-        - 'w.qian-xiangli-lishi-de-bianju 463 and n.54: ?'
         - 'w.qian-xiangli-lishi-de-bianju 464 and n.56: 10'
+        - 'w.chen-yun-nianpu-xiuding III, 146: 11, 14, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 463 and n.54: 2, 4'
     tags: [name:mao-zedong, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, name:chen-boda, polity:prc, vis:only:prc, a:place:nanjing, a:place:bengbu, a:place:jinan, a:place:tianjin, a:place:jiuquan, a:place:dazhai]
   - id: cal.1964-05-10.china-leadership-2
     when: May 10
@@ -6217,9 +6230,9 @@ entries:
       rows:
         - 'https://snccdigital.org/events/demonstrators-tear-gassed-george-wallace-protest-cambridge/: 1, 2, 3, 5, 6'
         - 'w.branch-pillar-of-fire 310: 1, 2'
-        - 'w.kotz-judgment-days 143: ?'
         - 'w.young-two-suns-of-the 119: 2, 3'
         - 'w.carter-politics-of-rage-1995 214: 8, 7'
+        - 'w.kotz-judgment-days 143: 1, 2'
     tags: [state:md, city:cambridge-md, name:wallace-george-c, name:richardson-gloria, a:place:cambridge-md]
     aliases: [cal.1964-05-11.desegregation-public-places-2]
   - id: cal.1964-05-11.poverty
@@ -7908,7 +7921,7 @@ entries:
         - 'w.kotz-judgment-days 141: 1, 2'
         - 'w.taking-charge 353–55: 1, 2'
         - 'w.risen-bill-of-the-century 217: 1'
-        - 'w.purdum-idea-whose-time-has-2014 289–90: ?'
+        - 'w.purdum-idea-whose-time-has-2014 289–90: 1'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, name:dirksen-everett]
     time_zone: America/New_York
   - id: cal.1964-05-13.elections-1964-2
@@ -8766,8 +8779,8 @@ entries:
     src:
       c: 9c1e7813
       rows:
-        - 'w.robert-kennedy-in-his 239: ?'
         - 'w.caro-passage-of-power 242–43: 1'
+        - 'w.robert-kennedy-in-his 239: date'
     tags: [name:kennedy-robert-f, name:martin-john-bartlow, name:lewis-anthony, name:marshall-burke, name:schlesinger-arthur-m-jr]
     time_range:
       - 1964-05-14T13:00Z
@@ -8861,9 +8874,9 @@ entries:
     src:
       c: 9769473d
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 642–43: ?'
         - 'w.zhou-enlai-waijiao-huodong 405–06: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 337–38: 1, 3'
+        - 'w.zhou-enlai-nianpu-1949 II, 642–43: date'
     tags: [name:zhou-enlai, name:butler-richard-a, polity:prc, polity:jp, name:liao-chengzhi, name:matsumura-kenzo, name:kitamura-tokutaro, name:kawasaki-hideji, name:matsumoto-shunichi, name:tokuda-yokichiro, name:takasaki-tatsunosuke, name:chiang-kai-shek, name:okazaki-katsuo, a:polity:prc, a:place:peking, a:polity:roc, a:polity:uk, a:place:tokyo]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-14.china-leadership-3
@@ -9508,18 +9521,18 @@ entries:
     src:
       c: d8653d83
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, May 15, 1964: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 643: 1, 2, 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 590–91: 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 369: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 369 n.132a: 2'
-        - 'w.yang-shangkun-riji II, 376: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1812: 1'
-        - 'w.mao-zedong-zhuan V, ch. 71: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 333: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1908: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 146: ?'
         - 'w.danhui-1959-1973 95: 4'
+        - 'w.peng-zhen-nianpu-1902 IV, 333: 1, 2, 3, 4'
+        - 'w.zedong-mao-zedong-nianpu V, May 15, 1964: date'
+        - 'w.yang-shangkun-riji II, 376: 1'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1, 4'
+        - 'w.zhu-de-nianpu-xinbian III, 1908: 1, 2, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 146: 1, 2'
     tags: [name:mao-zedong, name:liu-shaoqi, polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1964-05-15.china-leadership-2
     when: May 15
@@ -10219,15 +10232,21 @@ entries:
     also: [africa, china-foreign]
     follows:
       - cal.1964-05-16.china-leadership-6
-    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.{1} The plane lands at 6 p.m. Liu Shaoqi 刘少奇, Dong Biwu 董必武 and Zhu De 朱德 also meet him. Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉, Zhang Zhizhong 张治中, Cai Tingkai 蔡廷锴 and Vice Foreign Minister Zeng Yongquan 曾涌泉 are at the airport. The guests ride into the city by open car, and some hundreds of thousands line the way.{2}
+    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.{1} The plane lands at 6 p.m.{3} Liu Shaoqi 刘少奇, Dong Biwu 董必武 and Zhu De 朱德 also meet him.{5} Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉, Zhang Zhizhong 张治中, Cai Tingkai 蔡廷锴 and Vice Foreign Minister Zeng Yongquan 曾涌泉 are at the airport.{6} The guests ride into the city by open car, and some hundreds of thousands line the way.{7}
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
+      '7': '4'
     n: '[[w.zhou-enlai-waijiao-huodong]], 407 (May 16, 1964; 傍晚); [[w.chen-yi-nianpu]], 1029 (May 16, 1964, 6 p.m.; Chen Yi at the airport); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 16, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome General Ibrahim Abboud 易卜拉欣·阿布德); "Sudan Abude zhuxi dao Beijing" 苏丹阿布德主席到北京 ("President Abboud of Sudan arrives in Peking"), [[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The order: after [[cal.1964-05-16.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1029, its order on the page). See [[cal.1964-05-16.china-leadership]]. The words: 今天傍晚; 下午六时 (May 17, 1964, 1). Names: Zhou Enlai, Abboud, Liu Shaoqi, Zhu De, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Zhang Zhizhong, Dong Biwu, Cai Tingkai, Zeng Yongquan.'
     src:
       c: a6d1297f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 407: 1'
-        - 'w.chen-yi-nianpu 1029: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1909: 1'
-        - 'https://cn.govopendata.com/renminribao/1964/05/17/1/: 2'
+        - 'https://cn.govopendata.com/renminribao/1964/05/17/1/: 3, 5, 6, 7'
+        - 'w.chen-yi-nianpu 1029: 3, 6'
     tags: [polity:prc, polity:sd, name:zhou-enlai, name:abboud-ibrahim, name:liu-shaoqi, name:zhu-de, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:zhang-zhizhong, name:dong-biwu, name:cai-tingkai, name:zeng-yongquan, a:place:peking, a:polity:sd]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-16.vietnam-saigon
@@ -10795,20 +10814,23 @@ entries:
     date: '1964-05-17'
     thread: laos
     also: [vietnam-hanoi]
-    c: Laos.{1} Communist attacks on Kong Le's neutralists on the Plain of Jars;{2} their position there "untenable," the Watch Committee reports, May 17.{3} State asks for Souvanna's request of American jet reconnaissance over the Plain. The flights begin May 19 (Yankee Team).{4} Check the date.{5}
+    c: Laos.{1} Communist attacks on Kong Le's neutralists on the Plain of Jars;{2} their position there "untenable," the Watch Committee reports, May 17.{3} State asks for Souvanna's request of American jet reconnaissance over the Plain.{6} The flights begin May 19 (Yankee Team).{7} Check the date.{5}
+    cut_from:
+      '6': '4'
+      '7': '4'
     n: 'FRUS 1964–68, XXVIII, docs. [49](https://history.state.gov/historicaldocuments/frus1964-68v28/d49), [50](https://history.state.gov/historicaldocuments/frus1964-68v28/d50). [[w.marolda-united-states-navy-and]], 378–79 (the attacks on the neutralists; Souvanna''s consent, May 17; the first Air Force mission, May 19, the Navy''s May 21); [[w.anthony-war-in-northern-laos]], 102 (Able Mable''s flights over Laos, May 19); [[w.cosmas-joint-chiefs-of-staff-2012]], 44 (the Joint Chiefs'' order of May 18; the first RF-101 missions, May 19); [[w.lich-su-khang-chien-chong-my]], III, 372 (May 1964, at the Lao side''s request, the Vietnamese volunteer units with the Pathet Lao, an offensive of arms and persuasion). To check: [[w.stevenson-end-of-nowhere]]; [[w.castle-at-war-in-the]]; [[w.conboy-shadow-war]]; [[w.jacobs-universe-unraveling]]; [[w.ahern-undercover-armies]]; CINCPAC, Command History, 1964, p. 269 (cited by [[w.marolda-united-states-navy-and]], 379 n.22a); msg, CNO 171439Z May 1964 (cited by [[w.marolda-united-states-navy-and]], 379 n.22b); memo, OP-60 to CNO, ser BM000584-64 of 18 May (cited by [[w.marolda-united-states-navy-and]], 379 n.22c); JCS 2344/79, May 18, 1964 (cited by [[w.cosmas-joint-chiefs-of-staff-2012]], 44 n.48). See [[cal.1963-04-26.laos]]. Names: Kong Le, Souvanna Phouma.'
     src:
       c: 840bac0e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d49: 1, 2, 3, 4, 5'
-        - 'w.marolda-united-states-navy-and 378–79: 2, 4'
-        - 'via w.marolda-united-states-navy-and 379 n.22a: 4'
-        - 'via w.marolda-united-states-navy-and 379 n.22b: 4'
-        - 'via w.marolda-united-states-navy-and 379 n.22c: 4'
-        - 'w.anthony-war-in-northern-laos 102: ?'
-        - 'w.cosmas-joint-chiefs-of-staff-2012 44: 4'
-        - 'via w.cosmas-joint-chiefs-of-staff-2012 44 n.48: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d49: 1, 2, 3, 6, 7, 5'
+        - 'w.marolda-united-states-navy-and 378–79: 2, 6, 7'
+        - 'via w.marolda-united-states-navy-and 379 n.22a: 6, 7'
+        - 'via w.marolda-united-states-navy-and 379 n.22b: 6, 7'
+        - 'via w.marolda-united-states-navy-and 379 n.22c: 6, 7'
+        - 'w.cosmas-joint-chiefs-of-staff-2012 44: 6, 7'
+        - 'via w.cosmas-joint-chiefs-of-staff-2012 44 n.48: 6, 7'
         - 'w.lich-su-khang-chien-chong-my III, 372: 1, 2'
+        - 'w.anthony-war-in-northern-laos 102: 7'
     tags: [name:kong-le, name:souvanna-phouma, place:plain-of-jars, a:polity:la, a:place:plain-of-jars]
     short: the Plain of Jars and the reconnaissance flights
     variants:
@@ -10816,6 +10838,10 @@ entries:
         witness: w.lich-su-khang-chien-chong-my
         reads: Vietnamese volunteers with the Pathet Lao free the Plain of Jars, Xiêng Khoảng, Mương Xủi and Tha Thơm and open Route 7 to Vietnam; over 2,500 out of action, 30 guns, 2,982 weapons, 19 armored vehicles and 181 trucks taken, 3,000 square kilometers and 30,000 people
         at: III, 372
+      - unit: '7'
+        witness: w.anthony-war-in-northern-laos
+        reads: the flights named Able Mable, not Yankee Team
+        at: '102'
   - id: cal.1964-05-17.goldwater
     when: May 17
     date: '1964-05-17'
@@ -12012,14 +12038,17 @@ entries:
     date: '1964-05-19'
     place: washington
     thread: vietnam-34a
-    c: 'The Joint Chiefs to McNamara, JCSM-426-64: OPLAN 34A has done little, but "the potential of this total program remains high";{1} continue it through June, July and August. The four months'' extension authorized days later.{2}'
+    c: 'The Joint Chiefs to McNamara, JCSM-426-64: OPLAN 34A has done little, but "the potential of this total program remains high";{1} continue it through June, July and August.{3} The four months'' extension authorized days later.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[JCSM-426-64, FRUS 1964–68, I, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v01/d161). [[w.mcnamara-in-retrospect]], ch. 4 at n.34 (the extension beyond May 31). Check: the day of the extension. See [[cal.1963-12-21.vietnam]]. Names: McNamara.'
     src:
       c: 089cf455
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d161: 1, 2'
-        - 'w.mcnamara-in-retrospect ch. 4 at n.34: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d161: 1, 3, 4'
         - 'via x.1964-05-19.jcsm-426-64-the-joint-chiefs-to-mcnamara-may-19-1964: 1'
+        - 'w.mcnamara-in-retrospect ch. 4 at n.34: 4'
     tags: [name:mcnamara-robert-s]
     time_range:
       - 1964-05-19T13:00Z
@@ -12092,7 +12121,7 @@ entries:
         - 'w.whalen-longest-debate 184–86: 1, 2'
         - 'via x.1964-05-20.new-york-times: 1, 2'
         - 'w.risen-bill-of-the-century 219–20: 2'
-        - 'w.purdum-idea-whose-time-has-2014 292–93: ?'
+        - 'w.purdum-idea-whose-time-has-2014 292–93: 1, 2'
     tags: [name:dirksen-everett]
     time_range:
       - 1964-05-19T13:00Z
@@ -12671,7 +12700,7 @@ entries:
         - 'w.whalen-longest-debate 186: 1, 2'
         - 'w.wolff-minutes-of-the-senate 978–79: 1'
         - 'w.risen-bill-of-the-century 221: 1'
-        - 'w.purdum-idea-whose-time-has-2014 293: ?'
+        - 'w.purdum-idea-whose-time-has-2014 293: 1'
     tags: [name:hickenlooper-bourke-b]
     time_zone: America/New_York
   - id: cal.1964-05-20.elections-1964-2
@@ -14165,7 +14194,10 @@ entries:
     thread: program
     follows:
       - cal.1964-05-22.program-2
-    c: 'Commencement at the University of Michigan, Ann Arbor.{1} Goodwin wrote the speech. Johnson comes by helicopter from Detroit to 80,000 in the stadium.{5} "The Great Society rests on abundance and liberty for all."{2} Beyond the rich society and the powerful society, "upward to the Great Society."{6} Three places to begin it: the cities, the countryside, the classrooms.{3} Working groups to prepare White House conferences on each.{4}'
+    c: 'Commencement at the University of Michigan, Ann Arbor.{1} Goodwin wrote the speech.{7} Johnson comes by helicopter from Detroit to 80,000 in the stadium.{8} "The Great Society rests on abundance and liberty for all."{2} Beyond the rich society and the powerful society, "upward to the Great Society."{6} Three places to begin it: the cities, the countryside, the classrooms.{3} Working groups to prepare White House conferences on each.{4}'
+    cut_from:
+      '7': '5'
+      '8': '5'
     n: 'Remarks at the University of Michigan, [1963–64 Pub. Papers 704](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=788) (May 22, 1964). [President''s Daily Diary, May 22, 1964](https://catalog.archives.gov/id/192439), images 1, 4 (LBJ Library; National Archives Catalog). [[w.dallek-flawed-giant]], 81–82; [[w.branch-pillar-of-fire]], 310–11; [[w.zelizer-fierce-urgency-of-now]], 164; [[w.bernstein-guns-or-butter]], 131–32, 185 (Goodwin''s draft finished the night before; Johnson''s penciled notes that morning; Goodwin watching from the White House basement; the working groups to prepare White House conferences on the cities, natural beauty and the quality of education); [[w.white-making-of-the-president-1965]], 390–91 (the speech Goodwin''s; by helicopter from Detroit; 80,000 in the stadium; the address quoted); [[w.graham-uncertain-triumph]], 55; [[w.nixon-rn]], 267 (Johnson to the University of Michigan''s graduates, "May 1964": "upward to the Great Society"); [[w.young-two-suns-of-the]], 116 (Goodwin''s phrase, tried before May 22; "abundance and liberty for all"); [[w.valenti-very-human-president]], 85 and n. (Goodwin the principal author of the Michigan speech; the phrase "Great Society" from his draft for the Eleanor Roosevelt Award of Mar. 4; not the text or the day). [[w.goodwin-remembering-america]], 272, 277–80 (Goodwin''s draft, the deadline May 22; the address quoted at length: the cities, the countryside, the schools; "a series of White House conferences and meetings"; not "abundance and liberty for all" or the working groups); [[w.risen-bill-of-the-century]], 256 (the Michigan commencement, May 1964: a "great society" that "demands an end to poverty and racial injustice"); [[w.white-making-of-the-president-1965]], 390; [[w.white-making-of-the-president-1965]], 391; [[w.black-richard-m-nixon]], 467 (the Great Society at Ann Arbor). Check: the Daily Diary (image 4) has Johnson arrive at the University of Michigan at 9:55 a.m. EST, the address from 10:53 to 11:03, and a crowd of about 85,000; White, 390, has 80,000. Check: Black, 467, has 100,000 in the stadium. To check: [[w.matusow-unraveling-of-america]]; [[w.davies-from-opportunity-to-entitlement]]; [[w.mackenzie-liberal-hour]]; Jack Valenti OH, July 12, 1972, LBJ Library; Goodwin and Moyers to Johnson, May 18, 1964, WHCF: EX/SP3-20, LBJ Library; Moyers to Valenti, May 18, 1964, WHCF: EX/SP3-20, LBJ Library (cited by [[w.dallek-flawed-giant]], 81). See [[cal.1964-01-08.program]]; [[cal.1964-05-07.poverty]]. Names: Johnson, Goodwin.'
     src:
       c: bddf3ba4
@@ -14180,17 +14212,17 @@ entries:
         - 'w.branch-pillar-of-fire 310–11: 1, 2'
         - 'w.zelizer-fierce-urgency-of-now 164: 1, 2'
         - 'w.bernstein-guns-or-butter 131–32, 185: 1, 4'
-        - 'w.white-making-of-the-president-1965 390–91: ?'
         - 'w.graham-uncertain-triumph 55: 1, 4'
         - 'w.nixon-rn 267: 1'
         - 'w.young-two-suns-of-the 116: 1, 2'
-        - 'w.valenti-very-human-president 85 and n.: ?'
         - 'w.goodwin-remembering-america 272, 277–80: 1, 3'
-        - 'w.risen-bill-of-the-century 256: ?'
-        - 'w.white-making-of-the-president-1965 390: 5'
+        - 'w.white-making-of-the-president-1965 390: 7, 8'
         - 'w.white-making-of-the-president-1965 391: 6'
         - 'https://catalog.archives.gov/id/192439: time'
-        - 'w.black-richard-m-nixon 467: ?'
+        - 'w.white-making-of-the-president-1965 390–91: 7, 8'
+        - 'w.valenti-very-human-president 85 and n.: 7'
+        - 'w.risen-bill-of-the-century 256: 1'
+        - 'w.black-richard-m-nixon 467: 1'
     tags: [name:johnson-lyndon-b, name:goodwin-richard-n, a:place:michigan, a:place:ann-arbor, a:place:detroit]
     short: the Great Society, Ann Arbor
     time_zone: America/Detroit
@@ -14710,7 +14742,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=792: 1, 2'
         - 'w.schwartz-lyndon-johnson-and-europe 19: 2'
-        - 'w.johnson-white-house-diary 144–46: ?'
+        - 'w.johnson-white-house-diary 144–46: 1'
     tags: [name:johnson-lyndon-b, ok:section-ref, a:place:lexington-va]
   - id: cal.1964-05-23.goldwater
     when: May 23
@@ -15040,14 +15072,14 @@ entries:
         - 'w.kabaservice-rule-and-ruin 93: 2'
         - 'via w.kabaservice-rule-and-ruin 93 n.86: 2'
         - 'w.white-suite-3505 343–44: 1'
-        - 'w.goldberg-barry-goldwater 191: ?'
         - 'via w.goldberg-barry-goldwater 191 n.64: 1, 2, 3, 4, 5'
         - 'via w.goldberg-barry-goldwater 191 n.65: 1, 2, 3, 4, 5'
         - 'via w.goldberg-barry-goldwater 191 n.66: 1, 2, 3, 4, 5'
         - 'via w.goldberg-barry-goldwater 191 n.67: 1, 2, 3, 4, 5'
         - 'w.smith-on-his-own-terms 443: 1, 2, 3'
-        - 'w.novak-agony-of-the-g 401–2: ?'
         - 'w.mann-grand-delusion 343: 2'
+        - 'w.goldberg-barry-goldwater 191: 2'
+        - 'w.novak-agony-of-the-g 401–2: 2'
     tags: [name:goldwater-barry-m]
   - id: cal.1964-05-24.vietnam-force-levels
     when: May 24
@@ -15072,19 +15104,23 @@ entries:
     place: arlington-va
     thread: republican-party
     also: [elections-1964, goldwater]
-    c: 'Arlington, Va., the Twin Bridges Marriott, the national committee''s last meeting before the convention. Hatfield keynoter and temporary chairman, Thruston Morton permanent chairman; Rockefeller''s men get the chief doorkeeper and the sergeant-at-arms''s assistant.{2} Babcock of Montana, a Goldwater man, had run against Hatfield for keynoter and lost.{5} They are Art Richardson, of the New York Young Republicans, and Sandy Lankler.{4} Miller to White: he has told Goldwater he cannot write a keynote. Goldwater to White, next morning: "Oh, don''t worry about it." By White''s account.{3} Tower, wandering by mistake into a Scranton hospitality suite next to Goldwater''s: "Oh, this isn''t such a bad place to be."{6}'
+    c: 'Arlington, Va., the Twin Bridges Marriott, the national committee''s last meeting before the convention.{7} Hatfield keynoter and temporary chairman, Thruston Morton permanent chairman; Rockefeller''s men get the chief doorkeeper and the sergeant-at-arms''s assistant.{8} Babcock of Montana, a Goldwater man, had run against Hatfield for keynoter and lost.{5} They are Art Richardson, of the New York Young Republicans, and Sandy Lankler.{4} Miller to White: he has told Goldwater he cannot write a keynote.{9} Goldwater to White, next morning: "Oh, don''t worry about it." By White''s account.{10} Tower, wandering by mistake into a Scranton hospitality suite next to Goldwater''s: "Oh, this isn''t such a bad place to be."{6}'
     cut_from:
       '2': '1'
       '3': '1'
+      '7': '2'
+      '8': '2'
+      '9': '3'
+      '10': '3'
     n: '[[w.white-suite-3505]], 344–46; [[w.novak-agony-of-the-g]], 403–7 & nn.12–13 (Miller, Sunday night, bows out as keynoter; Hatfield temporary chairman and keynoter, Babcock beaten; Art Richardson and Lankler given convention posts; Tower in the Scranton suite: "this isn''t such a bad place to be"); [[w.novak-agony-of-the-g]], 407; [[w.novak-agony-of-the-g]], 407 n.13; [[w.novak-agony-of-the-g]], 406. Names: Hatfield, Thruston Morton, Rockefeller, Miller, White, Goldwater, Babcock, Tower.'
     src:
       c: 0620ce99
       rows:
-        - 'w.white-suite-3505 344–46: 2, 3'
-        - 'w.novak-agony-of-the-g 403–7 & nn.12–13: ?'
+        - 'w.white-suite-3505 344–46: 7, 8, 9, 10'
         - 'w.novak-agony-of-the-g 407: 4'
         - 'w.novak-agony-of-the-g 407 n.13: 5'
         - 'w.novak-agony-of-the-g 406: 6'
+        - 'w.novak-agony-of-the-g 403–7 & nn.12–13: 8, 5, 4, 9, 6'
     tags: [name:hatfield-mark-o, name:morton-thruston-b, name:rockefeller-nelson, name:miller-william-e, name:white-f-clifton, name:goldwater-barry-m, state:va, name:babcock-tim-m, name:tower-john-g, a:place:arlington-va, a:place:montana, a:place:new-york-city]
     time_range:
       - 1964-05-24T22:00Z
@@ -15504,7 +15540,7 @@ entries:
       rows:
         - 'w.bernstein-guns-or-butter 72: 1, 2'
         - 'w.whalen-longest-debate 187: 1, 2'
-        - 'w.wolff-minutes-of-the-senate 981–84: ?'
+        - 'w.wolff-minutes-of-the-senate 981–84: 1'
     tags: [name:dirksen-everett]
     time_range:
       - 1964-05-25T16:00Z
@@ -16380,7 +16416,11 @@ entries:
     date: '1964-05-26'
     place: washington
     thread: civil-rights-bill
-    c: 'Mansfield and Dirksen offer a clean bill as a substitute for H.R. 7152, worked out in Dirksen''s office with Humphrey, Kuchel and Katzenbach.{1} The Attorney General to sue on public accommodations and employment only against a "pattern or practice";{2} State and local agencies to act first where States have laws of their own.{3} Check.{4} The 74-page text is called the "Dirksen substitute"; Dirksen: "we have at long last fashioned what we think is a workable bill." Russell: it "stands as purely a sectional bill."{5} A Title VII clause bars preferential treatment or quotas for racial imbalance. Mansfield hopes cloture will be tried before long. Humphrey: a "practical, commonsense approach."{6}'
+    c: 'Mansfield and Dirksen offer a clean bill as a substitute for H.R. 7152, worked out in Dirksen''s office with Humphrey, Kuchel and Katzenbach.{1} The Attorney General to sue on public accommodations and employment only against a "pattern or practice";{2} State and local agencies to act first where States have laws of their own.{3} Check.{4} The 74-page text is called the "Dirksen substitute";{7} Dirksen: "we have at long last fashioned what we think is a workable bill."{8} Russell: it "stands as purely a sectional bill."{9} A Title VII clause bars preferential treatment or quotas for racial imbalance. Mansfield hopes cloture will be tried before long. Humphrey: a "practical, commonsense approach."{6}'
+    cut_from:
+      '7': '5'
+      '8': '5'
+      '9': '5'
     n: 'S. Amend. 656 to H.R. 7152, 88th Cong., [110 Cong. Rec. 11,926–35](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt9/pdf/GPO-CRECB-1964-pt9-6-1.pdf#page=37) (1964) (in the nature of a substitute, submitted May 26 by Dirksen "for himself and other Senators," 11,926: the text; §§ 206(a) and 707(a), the pattern or practice, 11,928, 11,933; §§ 204(c) and 706(b), State and local agencies first, 11,927, 11,932). [110 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt9/pdf/GPO-CRECB-1964-pt9-6-1.pdf) (1964); [Civil Rights Act of 1964: Chronology](https://www.senate.gov/legislative/landmark-legislation/civil-rights-act-of-1964/civil-rights-chronology.htm) (Senate Historical Office). [[w.humphrey-education-of-a-public-1976]], 277–79 (Dirksen''s amendments worked out with Humphrey and the Justice Department, Katzenbach and Marshall, in Dirksen''s office; Humphrey''s account); [[w.solberg-hubert-humphrey]], 224–25 (the negotiations in Dirksen''s office); [[w.mann-walls-of-jericho]], 420, 422 (the substitute, its sponsors, 422; pattern or practice, the States'' agencies first, 420); [[w.zelizer-fierce-urgency-of-now]], 124; [[w.bernstein-guns-or-butter]], 72 (Humphrey has Dirksen introduce the 74-page bill, "the Dirksen substitute"); [[w.whalen-longest-debate]], 182, 188–89 (the 74-page "Dirksen substitute"; "we have at long last fashioned what we think is a workable bill"); [[w.risen-bill-of-the-century]], 222 (May 26, Dirksen, Mansfield, Humphrey and Kuchel present the compromise: "we have at long last fashioned ... a workable bill"; the joint substitute of May 25); [[w.purdum-idea-whose-time-has-2014]], 293–94 (Tuesday, May 26: Dirksen, with Mansfield, offers the package as a substitute for the whole of H.R. 7152, adding a clause in Title VII against preferential treatment and quotas for racial imbalance; "every word, every comma"; Mansfield hoping cloture will be attempted before long; Humphrey: a "practical, commonsense approach"); [[w.whalen-longest-debate]], 188–89; [[w.purdum-idea-whose-time-has-2014]], 293–94; [[w.legislative-history-of-titles]], 10–11. The Senate sat from noon to 3:30 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=1), [D242](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=240). Check: Solberg dates the substitute Mar. 26 (224–25). To check: [[w.macneil-dirksen]]; [[w.hulsey-everett-dirksen-and-his]]. See [[cal.1964-02-10.civil-rights-bill]]. Names: Mansfield, Dirksen, Humphrey, Kuchel, Katzenbach, Russell, Robert Kennedy. Check: the page.'
     src:
       c: 5a08ffae
@@ -16396,10 +16436,10 @@ entries:
         - 'w.whalen-longest-debate 182, 188–89: 1, 2, 3'
         - 'via x.1964-05-26.congressional-record-11917: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt9/pdf/GPO-CRECB-1964-pt9-6-1.pdf#page=37: 2, 3'
-        - 'w.risen-bill-of-the-century 222: ?'
-        - 'w.whalen-longest-debate 188–89: 5'
+        - 'w.whalen-longest-debate 188–89: 7, 8, 9'
         - 'w.purdum-idea-whose-time-has-2014 293–94: 6'
         - 'w.legislative-history-of-titles 10–11: 1'
+        - 'w.risen-bill-of-the-century 222: 1, 8'
     tags: [name:mansfield-mike, name:dirksen-everett, name:humphrey-hubert-h, name:kuchel-thomas-h, name:katzenbach-nicholas, name:russell-richard-b, ok:note-substance, name:kennedy-robert-f]
     time_range:
       - 1964-05-26T16:00Z
@@ -16581,16 +16621,19 @@ entries:
     also: [republican-party-congress, vietnam]
     follows:
       - cal.1964-05-26.vietnam-congress
-    c: 'Johnson, Rusk, McNamara, McCone and Bundy with eight Republican Senators, 4:35–5:23 p.m.: Dirksen, Kuchel, Saltonstall, Young, Mundt, Beall, Carlson and Williams.{1} Bundy''s talking points for the President: Rusk on Laos and Cambodia;{2} McNamara''s report, brought up to date by Forrestal; McCone''s forecast; "what is at stake overall is whether the Communists will take over Southeast Asia."{3}'
+    c: 'Johnson, Rusk, McNamara, McCone and Bundy with eight Republican Senators, 4:35–5:23 p.m.: Dirksen, Kuchel, Saltonstall, Young, Mundt, Beall, Carlson and Williams.{1} Bundy''s talking points for the President: Rusk on Laos and Cambodia;{2} McNamara''s report, brought up to date by Forrestal; McCone''s forecast;{4} "what is at stake overall is whether the Communists will take over Southeast Asia."{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[FRUS 1964–68, I, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v01/d179) (the talking points; the meeting and those at it, n.2; no record of it found). [[w.preston-war-council]], 146 (Bundy''s proposal); [[w.dallek-flawed-giant]], 105 (Bundy urges Johnson to tell them what is at stake: whether the Communists take Southeast Asia by "subversion and terror and general nibbling"). After [[cal.1964-05-26.vietnam-congress]] (the sources above). See [[cal.1964-05-26.vietnam-3]]. Names: Johnson, Rusk, McNamara, McCone, Bundy, Dirksen, Kuchel, Saltonstall, Young, Mundt, Beall, Carlson, Williams, Forrestal.'
     src:
       c: 8d9c130a
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d179: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d179: 1, 2, 4, 5'
         - 'w.preston-war-council 146: 2'
         - 'via w.preston-war-council 146 n.40c: 2'
-        - 'w.dallek-flawed-giant 105: ?'
-        - 'via w.dallek-flawed-giant 105 n.114: 1, 2, 3'
+        - 'via w.dallek-flawed-giant 105 n.114: 1, 2, 4, 5'
+        - 'w.dallek-flawed-giant 105: 5'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:mccone-john-a, name:bundy-mcgeorge, name:dirksen-everett, name:kuchel-thomas-h, name:saltonstall-leverett, name:young-milton-r, name:mundt-karl-e, name:beall-james-g, name:carlson-frank, name:williams-john-j, name:forrestal-michael-v, a:polity:la, a:polity:kh]
   - id: cal.1964-05-26.vietnam-2
     when: May 26
@@ -16610,22 +16653,30 @@ entries:
     date: '1964-05-26'
     place: washington
     thread: civil-rights-bill
-    c: 'Tuesday morning, the White House. Johnson to Cannon, for cloture: the two committee places he gave the freshman as leader;{1} gratitude and patriotism. The filibuster prized in Nevada against threats to gambling. Edmondson''s vote won in secret too.{2}'
+    c: 'Tuesday morning, the White House.{3} Johnson to Cannon, for cloture: the two committee places he gave the freshman as leader;{4} gratitude and patriotism. The filibuster prized in Nevada against threats to gambling. Edmondson''s vote won in secret too.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.kotz-judgment-days]], 149; [[w.whalen-longest-debate]], 187–88 (11:45 a.m.; Armed Services and the Science-Aerospace Committee; "It wasn''t a sell type meeting," Cannon); [[w.risen-bill-of-the-century]], 226 (Cannon at the White House to see the President, "the Johnson treatment"; the steel workers'' pressure; the silver-dollar mint, by Biedler''s account; Risen''s day May 27); [[w.purdum-idea-whose-time-has-2014]], 294–95 (Johnson, Tuesday, May 26, lobbies Cannon of Nevada, his protege since 1959, gently on cloture: "It wasn''t a sell-type meeting" (Cannon, in Whalen, 187); not the committee places). Check: Whalen, 188, has Johnson telephone Edmondson several days later, arguing the merits, no trade, by his aide Criswell''s account; 200–01, the filibuster as Nevada''s protection against antigambling legislation is Bible''s. Check: Risen, 226, has Cannon at the White House May 27; the entry has Tuesday, May 26. Names: Johnson, Cannon, Edmondson.'
     src:
       c: 09f485fb
       rows:
-        - 'w.kotz-judgment-days 149: 1, 2'
-        - 'w.whalen-longest-debate 187–88: 1'
-        - 'via x.1964-05-26.lbj-diary-backup-box-5: 1'
-        - 'w.risen-bill-of-the-century 226: ?'
+        - 'w.kotz-judgment-days 149: 3, 4, 2'
+        - 'w.whalen-longest-debate 187–88: 3, 4'
+        - 'via x.1964-05-26.lbj-diary-backup-box-5: 3, 4'
         - 'w.purdum-idea-whose-time-has-2014 294–95: 2'
+        - 'w.risen-bill-of-the-century 226: 3, 4'
     tags: [name:johnson-lyndon-b, name:cannon-howard-w, name:edmondson-james-h, a:place:nevada]
     time_range:
       - 1964-05-26T10:00Z
       - 1964-05-26T16:00Z
     time_zone: America/New_York
     time_band: morning
+    variants:
+      - unit: '3'
+        witness: w.risen-bill-of-the-century
+        reads: May 27, not May 26
+        at: '226'
   - id: cal.1964-05-26.poverty
     when: May 26
     date: '1964-05-26'
@@ -17085,28 +17136,30 @@ entries:
     date: '1964-05-27'
     place: new-delhi
     thread: india
-    c: Nehru dies at New Delhi.{8} Rusk at the funeral; talks there with Kosygin.{9} William Bundy is in New Delhi with Rusk, May 28–30.{6} June 2, the Congress Party chooses Shastri; sworn June 9.{5} Kosygin meets Douglas-Home too.{2} Kosygin flew to Delhi on May 27 and returned to Moscow on June 1.{3} The Home Affairs Minister, Gulzarilal Nanda, becomes Acting Prime Minister.{7}
+    c: Nehru dies at New Delhi.{8} Rusk at the funeral;{10} talks there with Kosygin.{11} William Bundy is in New Delhi with Rusk, May 28–30.{6} June 2, the Congress Party chooses Shastri; sworn June 9.{5} Kosygin meets Douglas-Home too.{2} Kosygin flew to Delhi on May 27 and returned to Moscow on June 1.{3} The Home Affairs Minister, Gulzarilal Nanda, becomes Acting Prime Minister.{7}
     cut_from:
       '4': '1'
       '5': '1'
       '8': '4'
       '9': '4'
+      '10': '9'
+      '11': '9'
     n: '[FRUS 1964–68, XXV, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v25/d53). [FRUS 1964–68, XXVIII, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v28/d68). [FRUS 1964–68, XXV, doc. 49](https://history.state.gov/historicaldocuments/frus1964-68v25/d49) (n.2). [FRUS 1964–68, XXVIII, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v28/d65) (n.2). Letter to the President of India on the Death of Prime Minister Nehru, [1963–64 Pub. Papers 719](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=803) (May 27, 1964); Message to the New Prime Minister of India, [1963–64 Pub. Papers 741](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=825) (June 2, 1964). [FRUS 1964–68, XIV, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v14/d33) (Rusk and Kosygin). [[w.johnson-white-house-diary]], 148–49 (the news of Nehru''s death at about 6 a.m.; Rusk left at dawn for the funeral; not the place); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 27, 1964; [[w.prezidium-tsk-kpss-1954]], I, 1164 n.11, III, 1050 n.18; [[w.gaulle-discours-et-messages-vol]], 212 n.1. To check: [[w.bowles-promises-to-keep]]. See [[cal.1962-11-19.india-and-china]]. Names: Nehru, Kosygin, Shastri, Rusk, Johnson, William Bundy, Nanda.'
     src:
       c: 6479c39c
       rows:
-        - 'w.johnson-white-house-diary 148–49: ?'
-        - 'w.gaulle-discours-et-messages-vol 212 n.1: 8, 9, 5, 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=803: 8, 9, 5'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=825: 8, 9, 5'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d33: 8, 9, 5'
-        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 27, 1964: 8, 9, 5'
+        - 'w.gaulle-discours-et-messages-vol 212 n.1: 8, 10, 11, 5, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=803: 8, 10, 11, 5'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=825: 8, 10, 11, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d33: 8, 10, 11, 5'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 27, 1964: 8, 10, 11, 5'
         - 'w.prezidium-tsk-kpss-1954 I, 1164 n.11: 2'
         - 'w.prezidium-tsk-kpss-1954 III, 1050 n.18: 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d65: 6'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v25/d49: 7'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d68: 9'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d68: 10, 11'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v25/d53: 8'
+        - 'w.johnson-white-house-diary 148–49: 8, 10'
     tags: [name:nehru-jawaharlal, name:rusk-dean, name:kosygin-aleksei, name:shastri-lal-bahadur, name:johnson-lyndon-b, ok:fields-time, a:place:new-delhi, a:place:moscow, name:bundy-william, name:nanda-gulzarilal]
     short: Nehru's death
   - id: cal.1964-05-27.opinion
@@ -17386,12 +17439,16 @@ entries:
     place: peking
     thread: china-third-front
     also: [china-mao, china-bomb, china-industry-steel]
-    c: 'Mao presides over the Politburo Standing Committee, the Juxiang Shuwu: two things not enough attended to, the third front and basic industry.{1} First line the coast, second line the Baotou to Lanzhou belt, third the southwest;{2} resolved to build the Panzhihua iron mine, even with the leaders'' salaries. In the atomic age no rear is no safety; Beijing flooded, Panzhihua remains. Luo Ruiqing raises the General Staff''s worry that the Miyun and Guanting reservoirs'' spillways are too small.{3} Mao, on the third line in Sichuan: prepare now and start now, for delay will tell later; in the Third Plan and several plans after, war rests on conventional arms, but there must be the most advanced things too, to make the imperialists think before they start a war.{4}'
+    c: 'Mao presides over the Politburo Standing Committee, the Juxiang Shuwu: two things not enough attended to, the third front and basic industry.{1} First line the coast, second line the Baotou to Lanzhou belt, third the southwest;{2} resolved to build the Panzhihua iron mine, even with the leaders'' salaries.{5} In the atomic age no rear is no safety;{6} Beijing flooded, Panzhihua remains. Luo Ruiqing raises the General Staff''s worry that the Miyun and Guanting reservoirs'' spillways are too small.{7} Mao, on the third line in Sichuan: prepare now and start now, for delay will tell later; in the Third Plan and several plans after, war rests on conventional arms, but there must be the most advanced things too, to make the imperialists think before they start a war.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+      '7': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, May 27, 1964; [[w.lengxi-shinian-lunzhan-1956-1966]], 777–78 (the Standing Committee at Mao''s residence: the Third Plan to rest on the third-line defense base, the first line the coast and border, the second the Peking–Guangzhou railway belt, the third Yunnan, Guizhou, Sichuan, Shaanxi, Gansu, Ningxia, Qinghai; to improve conventional arms and press nuclear weapons and missiles; Wu gives the day, May 27); [[w.macfarquhar-origins-of-the-cultural]], III, 369 (Mao proposes the three fronts, the coastal provinces the first, the inland the second, the deep interior the third); [[w.deng-xiaoping-nianpu-1904]], III, 1813 (May 27, 1964; Deng at the Politburo Standing Committee meeting Mao presides over, on building the third line); [[w.mao-zedong-zhuan]], VI, ch. 73 (May 27 Mao holds an enlarged Standing Committee on the Third Front: two things not enough attended to, the Third Front and basic industry (n.28)). [[w.jian-zhou-enlai]], 489 (May 27, Mao: a strategic rear in the nuclear age; the industrial layout in a first, second and third front); [[w.dikotter-cultural-revolution]], 218 n.34 (the Third Front, the main economic policy of the Cultural Revolution: about 1,800 factories in the hinterland); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 27, 1964, afternoon; Zhu De 朱德 at the meeting at Mao Zedong''s 毛泽东); [[w.qian-xiangli-lishi-de-bianju]], 464 and n.57; [[w.qian-xiangli-lishi-de-bianju]], 466. Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 369 (1997), Mao''s three fronts; in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 777–78 (1999; copyright page seen: no 内部 mark), the meeting. To check: Liu Shaoqi''s account of Mao''s talk of May 27, in the meeting of May 28 (named by [[w.zedong-mao-zedong-nianpu]], V, May 27, 1964, note); [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a); [[w.fangming-san-xian-jianshe-shuping]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134a); [[w.naughton-industrial-policy-during-the]], 153–81 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134b); Meeting of the bureaus'' heads on planning problems 各中央局负责人谈计划问题的会议, record 记录, May 28, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28a); Mao Zedong 毛泽东, interjections on hearing Yu Qiuli 余秋里 on the long-term plan at the enlarged Politburo Standing Committee 中共中央政治局常委扩大会议 (record 插话记录), Jan. 23, 1965 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28c); [[w.naughton-third-front]], 378–82 (cited by [[w.dikotter-cultural-revolution]], 218 n.34a); [[w.white-policies-of-chaos]], 184 (cited by [[w.dikotter-cultural-revolution]], 218 n.34b). Names: Mao Zedong, Luo Ruiqing. Check: whether [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a for Mao''s proposal at the conference) names this meeting; if so, Made public: in China, [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen).'
     src:
       c: 3f092534
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, May 27, 1964: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu V, May 27, 1964: 1, 2, 5, 6, 7'
         - 'w.lengxi-shinian-lunzhan-1956-1966 777–78: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 369: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 369 n.132a: 1, 2'
@@ -17401,11 +17458,11 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 369 n.135b: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1813: 1'
         - 'w.mao-zedong-zhuan VI, ch. 73: 1'
-        - 'w.jian-zhou-enlai 489: ?'
         - 'w.dikotter-cultural-revolution 218 n.34: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1909: ?'
         - 'w.qian-xiangli-lishi-de-bianju 464 and n.57: 4'
         - 'w.qian-xiangli-lishi-de-bianju 466: date'
+        - 'w.jian-zhou-enlai 489: 2, 6'
+        - 'w.zhu-de-nianpu-xinbian III, 1909: 1'
     gloss:
       title: Commentary
       text:
@@ -19068,9 +19125,9 @@ entries:
       c: 15059e2c
       rows:
         - 'w.white-making-of-the-president-1965 141: 1, 2, 3'
-        - 'w.novak-agony-of-the-g 404: ?'
         - 'w.goldberg-barry-goldwater 193: 2'
         - 'w.witcover-resurrection-of-richard-nixon 82: 1, 2, 3'
+        - 'w.novak-agony-of-the-g 404: 1, 2'
     tags: [name:nixon-richard-m, name:seaton-fred-a, name:finch-robert-h, name:rockefeller-nelson, city:nyc, a:place:new-york-city, a:place:california, a:place:washington]
     time_range:
       - 1964-05-30T13:00Z

@@ -32,18 +32,21 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, missile-crisis, defense]
     part_of: cal.1962-07-01.soviet-union-leadership-2
-    c: 'The Presidium, Mikoyan absent, before Raúl Castro''s visit.{1} Khrushchev renews the push on West Berlin: on a peace treaty the Western garrisons halved, under the UN flag;{2} in two years replaced by non-Western UN troops;{3} in six, all out; "An international organ is unacceptable"; even by "aggravating things."{4} The UN to take up Germany in a crisis once the missiles are in Cuba in November.{6} The Soviet–Cuban defense agreement approved; Anadyr shipped by Nov. 1.{7} Khrushchev speaks too of McNamara''s Ann Arbor speech.{8}'
+    c: 'The Presidium, Mikoyan absent, before Raúl Castro''s visit.{1} Khrushchev renews the push on West Berlin: on a peace treaty the Western garrisons halved, under the UN flag;{2} in two years replaced by non-Western UN troops;{3} in six, all out; "An international organ is unacceptable"; even by "aggravating things."{4} The UN to take up Germany in a crisis once the missiles are in Cuba in November.{6} The Soviet–Cuban defense agreement approved;{9} Anadyr shipped by Nov. 1.{10} Khrushchev speaks too of McNamara''s Ann Arbor speech.{8}'
+    cut_from:
+      '9': '7'
+      '10': '7'
     n: '[[w.fursenko-khrushchevs-cold-war]], 440–43; [[w.prezidium-tsk-kpss-1954]], I, 569–70, III, 284–85, 1002 n.4, 1026–27 n.3 (I, 569–70: Protocol 39; III, 284–85: P 39/II and III: Khrushchev''s view on further proposals on Berlin agreed; the proposals for the talks with the Cubans approved; not their terms; III, 1002 n.4: in the summer the Soviet side proposes replacing the great powers'' troops in West Berlin, step by step, with small states'', NATO members among them, under the UN). Made public: [[w.prezidium-tsk-kpss-1954]], I, 569–70 (2003). Check: the protocol (I, 569) lists Mikoyan present; it has nothing of the UN taking up Germany once the missiles are in Cuba. Check: the protocol (I, 569) lists Mikoyan among those present at the session of July 1; "Mikoyan absent" is Fursenko and Naftali''s (441). The protocol has the Western troops replaced after two years by UN troops, not by non-Western ones. Check: the protocol''s Berlin item (I, 569) gives the halving and the UN flag as proposals to be prepared, with nothing of a peace treaty. See [[cal.1962-06-10.missile-crisis]]. Names: Mikoyan, Khrushchev, Raúl Castro.'
     src:
       c: 79f45b8e
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 440–43: 1, 2, 3, 4, 6, 7'
+        - 'w.fursenko-khrushchevs-cold-war 440–43: 1, 2, 3, 4, 6, 9, 10'
         - 'via w.fursenko-khrushchevs-cold-war 441 n.6: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 442 n.12: 3'
-        - 'w.prezidium-tsk-kpss-1954 I, 569–70: 2, 3, 4, 7'
-        - 'via x.1962-07-01.presidium-protocol-39: 2, 3, 4, 7'
-        - 'w.prezidium-tsk-kpss-1954 III, 284–85: ?'
+        - 'w.prezidium-tsk-kpss-1954 I, 569–70: 2, 3, 4, 9, 10'
+        - 'via x.1962-07-01.presidium-protocol-39: 2, 3, 4, 9, 10'
         - 'w.prezidium-tsk-kpss-1954 III, 1002 n.4: 3'
+        - 'w.prezidium-tsk-kpss-1954 III, 284–85: 1, 2, 3, 9'
     tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, name:mcnamara-robert-s, name:castro-raul, vis:only:ussr, a:place:west-berlin, a:polity:cu, a:place:ann-arbor, a:polity:de]
     aliases: [cal.1962-07-01.soviet-union]
     time_range:
@@ -52,6 +55,11 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Moscow
     range_basis: kind
+    variants:
+      - unit: '3'
+        witness: w.prezidium-tsk-kpss-1954
+        reads: small states, NATO members among them
+        at: III, 284–85
   - id: cal.1962-07-01.vietnam
     when: July 1
     date: '1962-07-01'
@@ -89,8 +97,8 @@ entries:
     src:
       c: eae15ced
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 570: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 570, 1103 n.5: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 570: 1, 2'
     tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, polity:ussr, name:moskalenko, name:yuferov, a:place:ogarevo, a:place:berlin, a:polity:cu, a:place:leningrad, name:shelepin-aleksandr-n, name:malinovsky-rodion-y]
   - id: cal.1962-07-01.soviet-union-leadership-2
     when: July 1
@@ -612,10 +620,10 @@ entries:
         - 'w.lich-su-khang-chien-chong-my III, 133: 3, 4'
         - 'w.guan-vietnamese-communists-relations-with 226: ?'
         - 'w.ddf-1962 I, no. 198, 685 n.5: 4'
-        - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.17: ?'
         - 'w.ddf-1962 II, no. 22, 80 n.1: 3, 4, 2'
         - 'w.ddf-1962 II, no. 24, 87 n.1: 3, 4, 2'
         - 'w.akten-zur-auswartigen-politik no. 259, 1146 n.14: 3, 4, 2'
+        - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.17: 4'
     tags: [a:place:geneva, a:polity:uk, a:polity:ussr, a:polity:la, a:place:washington, a:place:saigon, a:place:bangkok]
     time_range:
       - 1962-07-02T08:00Z
@@ -1100,18 +1108,18 @@ entries:
       c: eeb28970
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 5, 6'
-        - 'w.friedman-shadow-cold-war 116: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 242: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 3'
-        - 'w.akten-zur-auswartigen-politik no. 271, 1198 n.20: ?'
         - 'w.akten-zur-auswartigen-politik no. 272, 1205 n.5: 4'
         - 'w.ddf-1962 I, no. 149, 483 n.1: 5'
         - 'w.ddf-1962 II, no. 4, 17 n.1: 7'
         - 'w.ddf-1962 II, no. 67, 172 n.2: 8'
-        - 'w.ddf-1962 II, no. 87, 239 n.3: ?'
         - 'w.gaulle-discours-et-messages-3 chronology, 1962: 5, 6, 2, 3'
         - 'w.akten-zur-auswartigen-politik no. 250, 1121 n.3: 5, 6, 2, 3, 4, 7, 8'
         - 'w.ddf-1962 II, no. 150, 412: 5'
+        - 'w.friedman-shadow-cold-war 116: 5'
+        - 'w.akten-zur-auswartigen-politik no. 271, 1198 n.20: 5'
+        - 'w.ddf-1962 II, no. 87, 239 n.3: 5'
     tags: [name:kennedy-john-f, polity:dz, name:de-gaulle-charles, name:fouchet-christian, name:ben-khedda-benyoussef, a:polity:dz, a:polity:fr, a:place:paris, a:place:algiers, a:place:tunis]
   - id: cal.1962-07-03.republican-party
     when: July 3
@@ -1207,7 +1215,7 @@ entries:
         - 'w.yang-shangkun-riji II, 191: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1713: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 204: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1845: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1845: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
     time_range:
       - 1962-07-03T04:00Z
@@ -2255,19 +2263,22 @@ entries:
     time: 1962-07-04T15:40Z
     place: philadelphia
     thread: european-community
-    c: 'Independence Hall. A "Declaration of Interdependence" with a uniting Europe.{1} The address: "We see in such a Europe a partner with whom we can deal on a basis of full equality in all the great and burdensome tasks of building and defending a community of free nations."{2} He declares the United States ready to discuss with a united Europe ways of forming a concrete Atlantic association.{3} He cites Berlin, Vietnam and Laos, and the wish of the countries behind the Iron Curtain for freedom.{4}'
+    c: 'Independence Hall.{5} A "Declaration of Interdependence" with a uniting Europe.{6} The address: "We see in such a Europe a partner with whom we can deal on a basis of full equality in all the great and burdensome tasks of building and defending a community of free nations."{2} He declares the United States ready to discuss with a united Europe ways of forming a concrete Atlantic association.{3} He cites Berlin, Vietnam and Laos, and the wish of the countries behind the Iron Curtain for freedom.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: Address at Independence Hall, Philadelphia, [1962 Pub. Papers 537](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=597) (July 4, 1962). [[w.sorensen-kennedy]], 563; [[w.schwartz-lyndon-johnson-and-europe]], 9 (Kennedy's "Declaration of Interdependence" speech of July 4, 1962, the "Grand Design" and "a true partnership" with Europe; not Independence Hall or a uniting Europe, n.1); [[w.akten-zur-auswartigen-politik]], no. 279, 1248 n.14. [[w.ddf-1962]], II, no. 14, 60 n.3. [[w.ddf-1962]], I, no. 195, 678 n.4 (the Philadelphia speech). [[w.ddf-1962]], II, no. 39, 114 n.1 (Kennedy's examples of Berlin, Vietnam and Laos and the captive countries' wish for freedom). [[w.akten-zur-auswartigen-politik]], no. 374, 1622 and n.6. See [[cal.1961-12-21.europe-and-the-alliance]]. See [[cal.1962-04-09.european-community]].
     src:
       c: c2a836cf
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=597: 1'
-        - 'w.sorensen-kennedy 563: 1'
-        - 'w.schwartz-lyndon-johnson-and-europe 9: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=597: 5, 6'
+        - 'w.sorensen-kennedy 563: 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 279, 1248 n.14: 2'
         - 'w.ddf-1962 II, no. 14, 60 n.3: 3'
-        - 'w.ddf-1962 I, no. 195, 678 n.4: ?'
         - 'w.ddf-1962 II, no. 39, 114 n.1: 4'
-        - 'w.akten-zur-auswartigen-politik no. 374, 1622 and n.6: 1, 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 374, 1622 and n.6: 5, 6, 2, 3, 4'
+        - 'w.schwartz-lyndon-johnson-and-europe 9: 6, 2'
+        - 'w.ddf-1962 I, no. 195, 678 n.4: 6'
     gloss:
       text:
         - 'Black (2007): among the Kennedy style''s failures, "sophistical gimmickry in speechwriting, such as JFK''s ''Declaration of Interdependence''" ([[w.black-richard-m-nixon]], 456).'
@@ -2807,10 +2818,10 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 445: 4, 5, 6, 7'
         - 'via w.fursenko-khrushchevs-cold-war 445 n.21: 4, 5'
-        - 'w.akten-zur-auswartigen-politik no. 288, 1287 n.2: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d49: 3'
         - 'w.beschloss-crisis-years 399: 4, 5, 6, 7'
         - 'w.freedman-kennedys-wars 116: 5, 6'
+        - 'w.akten-zur-auswartigen-politik no. 288, 1287 n.2: 3'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:ulbricht-walter, a:place:berlin, name:dobrynin-anatoly]
     time_range:
       - 1962-07-05T06:00Z
@@ -3772,22 +3783,25 @@ entries:
     also: [china-tenth-plenum]
     follows:
       - cal.1962-07-06.china-leadership-7
-    c: 'Peking, Mao''s pool residence.{1} At Tian Jiaying''s request.{2} Tian: about 30 percent of the peasants over the country already work by household contracting or divided land, and the share is growing;{3} better to lead it than leave it to spontaneity;{4} at the end perhaps 40 percent so, 60 percent collective or semi-collective; a stopgap, to be led back to the collective after recovery.{5}'
+    c: 'Peking, Mao''s pool residence.{1} At Tian Jiaying''s request.{2} Tian: about 30 percent of the peasants over the country already work by household contracting or divided land, and the share is growing;{3} better to lead it than leave it to spontaneity;{4} at the end perhaps 40 percent so, 60 percent collective or semi-collective;{6} a stopgap, to be led back to the collective after recovery.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 6, 1962; [[w.macfarquhar-origins-of-the-cultural]], III, 266–67 (Tian telephones Hebei, where Mao is at Handan; the message not to hurry shows Mao''s impatience; two days later Mao, back in Peking, summons him. Tian: about 30 percent of the peasants farm under baochan daohu or fentian daohu, perhaps 40 percent; collectivism to follow recovery; Mao hears him out in silence, then asks which he advocates as the main form); [[w.mao-zedong-zhuan]], V, ch. 70 n.22 (July 6, at the pool in Zhongnanhai, the day Mao returns: Tian Jiaying puts his case, about 30 percent already contracting or dividing the land, perhaps 40 percent in the end; Mao: collective or individual as the chief? is it your own view? Tian: his own). [[w.jian-zhou-enlai]], 467 (Tian urges household responsibility on Mao, a temporary measure; Mao''s two questions: collective or private economy? his own opinion or others''?); [[w.yang-jisheng-tiandi-fanfu]], I, 74 (Mao back in Peking; Tian Jiaying on dividing the fields and contracting output to households; Mao: is this your own view or others''?); [[w.chen-yun-nianpu-xiuding]], III, 135 (morning, Mao just back to Peking that morning from his inspection: Tian Jiaying, at his own request, puts his view of household contracting and dividing the fields, a temporary expedient, the peasants to be led back to the collective when output recovers; Mao: is your stand chiefly the collective or the individual economy? Your own view, or others''?); [[w.qian-xiangli-lishi-de-bianju]], 204–05 (Tian''s report to Mao at the pool; Mao''s questions); [[w.luthi-sino-soviet-split]], 220 (Tian comes to support the field responsibility system); [[w.luthi-sino-soviet-split]], 220. Made public: [[w.bian-mao-zedong-he-tade]], 67–8 (1989, the first edition; marking not seen; the second edition of 1990 is open; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.27), Tian''s report and Mao''s two questions. Check: Bo Yibo estimates 20 percent of the peasantry on baochan daohu ([[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1078, cited by the book at III, 266 n.26). Check: Qian Xiangli, 204, puts Mao''s receiving Tian at the pool on July 9, after Mao''s return from Handan. Check: Qian Xiangli, 208, puts Mao''s small meeting of July 8 "two days after" his return to Peking, which agrees with July 6, against the book''s own July 9 at 204. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1078 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 266 n.26); [[w.bian-mao-zedong-he-tade]], 67–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.27); [[w.bian-mao-zedong-he-tade-1996]], 91–93 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.22). Names: Mao Zedong, Tian Jiaying.'
     src:
       c: 4acfe739
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, July 6, 1962: 1, 2, 3, 4, 5'
-        - 'w.macfarquhar-origins-of-the-cultural III, 266–67: 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 266 n.26: 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.27: 3, 5'
-        - 'w.mao-zedong-zhuan V, ch. 70 n.22: 3, 4, 5'
-        - 'via w.mao-zedong-zhuan V, ch.70 n.22: 3, 4, 5'
-        - 'w.jian-zhou-enlai 467: ?'
+        - 'w.zedong-mao-zedong-nianpu V, July 6, 1962: 1, 2, 3, 4, 6, 7'
+        - 'w.macfarquhar-origins-of-the-cultural III, 266–67: 3, 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 266 n.26: 3, 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.27: 3, 6, 7'
+        - 'w.mao-zedong-zhuan V, ch. 70 n.22: 3, 4, 6, 7'
+        - 'via w.mao-zedong-zhuan V, ch.70 n.22: 3, 4, 6, 7'
         - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 135: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 204–05: ?'
         - 'w.luthi-sino-soviet-split 220: 4'
+        - 'w.jian-zhou-enlai 467: 7'
+        - 'w.chen-yun-nianpu-xiuding III, 135: 2, 7'
+        - 'w.qian-xiangli-lishi-de-bianju 204–05: place'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:tian-jiaying, a:place:peking]
     variants:
       - unit: '3'
@@ -3839,24 +3853,27 @@ entries:
     time: 1962-07-06T08:00Z
     place: peking
     thread: china-economy
-    c: 4 p.m., Mao's pool residence.{1} Chen Yun, who had written at 1 p.m. asking for an hour, lays before Mao his view for dividing land among households.{2} Mao, after hearing him, gives no sign; Chen later recalls that he "was very angry" afterward.{3}
+    c: 4 p.m., Mao's pool residence.{1} Chen Yun, who had written at 1 p.m. asking for an hour, lays before Mao his view for dividing land among households.{2} Mao, after hearing him, gives no sign;{4} Chen later recalls that he "was very angry" afterward.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 6, 1962 ("同日"); [[w.macfarquhar-origins-of-the-cultural]], III, 233 (Chen Yun advocates baochan daohu to Mao and other senior colleagues in early July); [[w.macfarquhar-origins-of-the-cultural]], III, 267–68 (Chen Yun''s interview, on the night Mao returned to the capital: the collective and individual economies to coexist for a long period; the individual economy to be stressed); [[w.mao-zedong-zhuan]], V, ch. 70 nn.23, 24 (July 6: Chen Yun writes asking for an hour; that afternoon Mao hears him for dividing the land among households; Chen says later that after the talk Mao was very angry). [[w.jian-zhou-enlai]], 467 (Chen proposes to Mao land redistribution to stimulate output; Mao "extremely upset," no rebuke then); [[w.yang-jisheng-tiandi-fanfu]], I, 74 (afternoon; Mao gives no view; Chen Yun later recalls that Mao was very angry); [[w.chen-yun-nianpu-xiuding]], III, 135 (1 p.m., Chen Yun to Mao, just back that morning: better than when he fell ill, but weak, two or three months more to recover; he has thought of ways to restore farming and would talk with Mao, an hour enough; he can walk to Mao''s. Some had urged him not to hurry; he answered that leading the nation''s economic work he must answer to the Party and the people, and with the way found, how could he lose the moment. 4 p.m., at Mao''s, he proposes redividing the fields to rouse the peasants and restore output; Mao says nothing then); [[w.qian-xiangli-lishi-de-bianju]], 204–05; [[w.jin-chongji-chen-yun-zhuan]], III, 1332–33 and 1333 nn.1–2 (Chen''s letter of July 6 asking for an hour to talk on ways to restore farming, saying he can walk; Mao talks with him over an hour and gives no view, by Zhou Taihe''s account; Mao angry the next morning). Made public: [[w.al-zhongguo-gongchan-dang-zhizheng]], 220 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.97a). Check: the book dates Chen Yun''s letter asking for the interview ''early July''; the Mao chronology has Chen write at 1 p.m. July 6. To check: [[w.al-zhongguo-gongchan-dang-zhizheng]], 220 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.97a); [[w.jiefangjun-jiangling-zhuan-2]], 2, 65 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.97b); Chen Yun 陈云, letter to Mao Zedong (manuscript 手稿), July 6, 1962, asking to see him for about an hour (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.23); Chen Yun 陈云, speech at the Politburo meeting 中共中央政治局会议, Nov. 22, 1982 (record 发言记录): after the talk Mao "was very angry" (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.24); [[w.chen-yun-nianpu-1905]], III, 120 (cited by [[w.jian-zhou-enlai]], 467 n.10b); [[w.chen-yun-yu-xin]], 168–69 (cited by [[w.jin-chongji-chen-yun-zhuan]], III, 1333 n.2). See [[cal.1962-07-06.china-leadership]]. Names: Mao Zedong, Chen Yun. Check: whether p. 220 names Chen Yun''s urging the household system on Mao (the book''s note at the interview, III, 267 n.32, points back to that passage); if not, Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 267–68 (1997); in China, [[w.chen-yun-nianpu-1905]], III, 120 (2000; marking not seen; cited by [[w.jian-zhou-enlai]], 467 n.10b).'
     src:
       c: a3ef7db0
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 6, 1962: ?'
-        - 'w.macfarquhar-origins-of-the-cultural III, 233: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 233 n.97a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 233 n.97b: 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 267–68: 2'
-        - 'w.mao-zedong-zhuan V, ch. 70 nn.23, 24: 2, 3'
-        - 'via w.mao-zedong-zhuan V, ch.70 n.23: 2, 3'
-        - 'via w.mao-zedong-zhuan V, ch.70 n.24: 2, 3'
-        - 'w.jian-zhou-enlai 467: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 135: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 204–05: 1, 2, 3'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1332–33 and 1333 nn.1–2: ?'
+        - 'w.mao-zedong-zhuan V, ch. 70 nn.23, 24: 2, 4, 5'
+        - 'via w.mao-zedong-zhuan V, ch.70 n.23: 2, 4, 5'
+        - 'via w.mao-zedong-zhuan V, ch.70 n.24: 2, 4, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 204–05: 1, 2, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 233: 2'
+        - 'w.jian-zhou-enlai 467: 2, 4, 5'
+        - 'w.yang-jisheng-tiandi-fanfu I, 74: 4, 5'
+        - 'w.chen-yun-nianpu-xiuding III, 135: 1, 2, 4'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1332–33 and 1333 nn.1–2: 2, 4'
     tags: [polity:prc, name:mao-zedong, name:chen-yun, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-06.china
@@ -4812,8 +4829,8 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 267: 1'
         - 'w.chen-yun-nianpu-xiuding III, 135–36: 2'
         - 'w.qian-xiangli-lishi-de-bianju 205–06: 3'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1333 and nn.2–3: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1333 n.3: 4'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1333 and nn.2–3: 1, 4'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:chen-yun, name:deng-zihui, name:tian-jiaying, name:yu-ruomu]
   - id: cal.1962-07-07.china-leadership-4
     when: July 7
@@ -4829,17 +4846,22 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 268 n.35a: 1, 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 268 n.35b: 1, 2, 3'
         - 'w.yang-shangkun-riji II, 192: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1713–14: ?'
         - 'w.mao-zedong-zhuan V, ch. 70 n.26: 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.70 n.26: 2, 3'
         - 'w.yang-jisheng-mubei II, 1125 n.28: 3'
-        - 'w.qian-xiangli-lishi-de-bianju 203–04: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1713–14: 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 203–04: 3'
     tags: [polity:prc, vis:only:prc, name:deng-xiaoping]
     time_range:
       - 1962-07-06T22:00Z
       - 1962-07-07T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '3'
+        witness: w.deng-xiaoping-nianpu-1904
+        reads: yellow cat or black cat
+        at: III, 1713–14
   - id: cal.1962-07-07.china-leadership-5
     when: July 7
     date: '1962-07-07'
@@ -5170,26 +5192,31 @@ entries:
     place: peking
     thread: china-retreat-1962
     also: [china-tenth-plenum, china-mao, china-liu, china-zhou]
-    c: 'Noon, Juxiang Shuwu.{1} Mao with Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Chen Boda and Tian Jiaying: summer harvests in Henan and Shandong are not so bad; asks Liu and others to see the Henan, Shandong and Jiangxi comrades;{2} declares against household contracting, and reproaches Tian for working it up in Peking instead of revising the "Sixty Articles." Proposes a draft decision on consolidating the collective economy and developing farm output for a Central Work Conference; Chen Boda to draft it.{3}'
+    c: 'Noon, Juxiang Shuwu.{1} Mao with Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Chen Boda and Tian Jiaying: summer harvests in Henan and Shandong are not so bad;{4} asks Liu and others to see the Henan, Shandong and Jiangxi comrades;{5} declares against household contracting, and reproaches Tian for working it up in Peking instead of revising the "Sixty Articles."{6} Proposes a draft decision on consolidating the collective economy and developing farm output for a Central Work Conference; Chen Boda to draft it.{7}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '3'
+      '7': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 8, 1962; [[w.zhou-enlai-nianpu-1949]], II, 488 (July 8, 1962: Zhou Enlai attends Mao''s meeting); [[w.macfarquhar-origins-of-the-cultural]], III, 267 (after consulting the provincial leaders, Mao calls a staff meeting to which Chen Boda is summoned; he criticizes Tian for advocating baochan daohu instead of working on a revision of the Sixty Articles and, without consulting his Standing Committee colleagues, has Chen draft a central decision to consolidate the collective economy); [[w.deng-xiaoping-nianpu-1904]], III, 1714–15 (July 8, 1962; Deng at Mao''s meeting: the summer harvests of Henan and Shandong, the situation not so bad; Liu, Zhou and Deng to talk with the Henan and Shandong men; Mao against output by household; Chen Boda to draft the decision on consolidating the communes'' collective economy); [[w.mao-zedong-zhuan]], V, ch. 70 n.28 (July 8 at his residence: Mao with Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Chen Boda and Tian Jiaying: the summer harvests of Henan and Shandong not so bad; Liu and others to hear the Henan, Shandong and Jiangxi men; he opposes household contracting, reproaches Tian for pressing it at Peking and not revising the sixty articles, and has Chen Boda draft the decision on consolidating the communes'' collective economy). [[w.jian-zhou-enlai]], 467–68 (two days later: Mao with Liu, Zhou, Chen Boda and Tian: the harvest in Henan and Shandong not so bad; firm against linking output with households; Tian the "main advocate"); [[w.yang-jisheng-tiandi-fanfu]], I, 74 (the Juxiang Shuwu; Mao against contracting to households and dividing the fields); [[w.chen-yun-nianpu-xiuding]], III, 136 (Mao calls Liu, Zhou, Deng, Chen Boda and Tian Jiaying: the summer harvests of Henan and Shandong, things not so bad; he is against household contracting and proposes a Center decision on strengthening the communes'' collective economy and farm output, for the work conference); [[w.qian-xiangli-lishi-de-bianju]], 208. Made public: [[w.bian-mao-zedong-he-tade]], 67–8 (1989, the first edition; marking not seen; the second edition of 1990 is open; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.29a), the meeting with Tian and Chen Boda. Check: the book places the staff meeting after Mao''s talks with the provincial leaders of July 9–11 (III, 267); the Mao chronology has it July 8. To check: [[w.bian-mao-zedong-he-tade]], 67–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.29a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1086 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.29b); [[w.qingshan-kang-sheng-waizhuan]], 196 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 267 n.29c); Record of Zhou Enlai''s 周恩来 talk with the heads of the Heilongjiang Provincial Committee''s secretariat, June 18, 1963, with Zhou''s desk calendar 周恩来台历, on the meeting of July 8, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.28); [[w.chen-yun-nianpu-1905]], III, 120 (cited by [[w.jian-zhou-enlai]], 468 n.12b); [[w.bian-mao-zedong-he-tade-1996]], 93 (cited by [[w.jian-zhou-enlai]], 468 n.12c). See [[cal.1962-07-06.china-leadership-2]]. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Chen Boda, Tian Jiaying. Check: [[w.qingshan-kang-sheng-waizhuan]], 196 (1988) is cited by the book (III, 267 n.29c) for Mao''s circle on Deng Zihui''s report, not for this meeting.'
     src:
       c: cf3d2a72
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, July 8, 1962: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949 II, 488: 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 267: 3'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29a: 3'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29b: 3'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29c: 3'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29d: 3'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.30: 3'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1714–15: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70 n.28: 2, 3'
-        - 'via w.mao-zedong-zhuan V, ch.70 n.28a: 2, 3'
-        - 'w.jian-zhou-enlai 467–68: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 136: 2, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 208: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu V, July 8, 1962: 1, 4, 5, 6, 7'
+        - 'w.zhou-enlai-nianpu-1949 II, 488: 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 267: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29a: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29b: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29c: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.29d: 6, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 267 n.30: 6, 7'
+        - 'w.mao-zedong-zhuan V, ch. 70 n.28: 4, 5, 6, 7'
+        - 'via w.mao-zedong-zhuan V, ch.70 n.28a: 4, 5, 6, 7'
+        - 'w.chen-yun-nianpu-xiuding III, 136: 4, 5, 6, 7'
+        - 'w.qian-xiangli-lishi-de-bianju 208: 1, 4, 5, 6, 7'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1714–15: 4, 5, 6, 7'
+        - 'w.jian-zhou-enlai 467–68: 4, 6'
+        - 'w.yang-jisheng-tiandi-fanfu I, 74: 1, 6'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:chen-boda, vis:only:prc, name:tian-jiaying, a:place:henan, a:place:shandong, a:place:jiangxi, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-08.china
@@ -6292,16 +6319,19 @@ entries:
     place: paris
     thread: european-community
     also: [italy]
-    c: 'De Gaulle to Fanfani, answering his letter of June 28 urging a new effort on political union before the British Common Market talks end: he and Adenauer agree it would be a pity to leave it; if Fanfani will hold the Six heads in Rome, early autumn, he would go, once positions are close enough.{1} Adenauer, by a letter of his own of the same day, proposes Rome likewise.{2} It must first be checked that the positions have come close enough in recent months to conclude; nothing would please France more than agreement at Rome. Fanfani''s letter went to Adenauer too and would not let a prior accord block British accession.{3}'
+    c: 'De Gaulle to Fanfani, answering his letter of June 28 urging a new effort on political union before the British Common Market talks end: he and Adenauer agree it would be a pity to leave it;{4} if Fanfani will hold the Six heads in Rome, early autumn, he would go, once positions are close enough.{5} Adenauer, by a letter of his own of the same day, proposes Rome likewise.{2} It must first be checked that the positions have come close enough in recent months to conclude; nothing would please France more than agreement at Rome. Fanfani''s letter went to Adenauer too and would not let a prior accord block British accession.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 246–47; [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16. [[w.akten-zur-auswartigen-politik]], no. 303, 1346 n.15 (Adenauer''s letter). [[w.ddf-1962]], II, no. 15, 62 and 62 n.1. [[w.ddf-1962]], II, no. 4, 11 n.1. [[w.ddf-1962]], II, no. 25, 91 n.2 (the request to Fanfani). Made public: *Lettres, notes et carnets*, t. 9 (1986). To check: Adenauer, *Briefe 1961–1963*, 125 (cited by [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16). Names: de Gaulle, Fanfani, Adenauer. Check: the place.'
     src:
       c: 1a5872d2
       rows:
-        - 'w.gaulle-lettres-notes-et-carnets-1986 246–47: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 246–47: 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.16: 2'
         - 'w.ddf-1962 II, no. 15, 62 and 62 n.1: 3'
-        - 'w.ddf-1962 II, no. 4, 11 n.1: 1, 2, 3'
-        - 'w.ddf-1962 II, no. 25, 91 n.2: ?'
+        - 'w.ddf-1962 II, no. 4, 11 n.1: 4, 5, 2, 3'
+        - 'w.ddf-1962 II, no. 25, 91 n.2: 5'
     tags: [name:de-gaulle-charles, name:fanfani-amintore, name:adenauer-konrad, a:place:rome, a:polity:fr, a:polity:uk]
     variants:
       - field: date
@@ -7186,11 +7216,11 @@ entries:
       c: 03282983
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 11, 1962: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949 II, 489: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 261: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 261 n.2: 2'
         - 'w.qian-xiangli-lishi-de-bianju 272: 1, 2'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1333–34 and 1334 n.1: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 489: 1'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1333–34 and 1334 n.1: 1, 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1962-07-11.china-leadership-2
     when: July 11
@@ -7220,20 +7250,25 @@ entries:
     date: '1962-07-11'
     thread: china-retreat-1962
     also: [china-agriculture]
-    c: Deng Zihui, in a speech to the Central Party School, urges responsibility systems with household guarantees of output and at least 80 percent of any excess to the household;{1} private plots of up to 10 percent of land, lent land up to five years, all household land under 20 percent;{2} procurement of 32.5 million tons; industrial certificates for peasants;{3} country fairs;{4} a cap on subsidized rural cadres, 150 labor days a year for a brigade cadre, 30 for a team cadre. He warns that otherwise the cadres will make China revisionist in twenty years.{5} Hearers pass up notes asking whether the communes were founded too early, whether the general line is right, and why the errors of these years are so many and so long uncured; Deng answers each plainly and is often applauded.{6}
+    c: Deng Zihui, in a speech to the Central Party School, urges responsibility systems with household guarantees of output and at least 80 percent of any excess to the household;{1} private plots of up to 10 percent of land, lent land up to five years, all household land under 20 percent;{2} procurement of 32.5 million tons;{7} industrial certificates for peasants;{8} country fairs;{4} a cap on subsidized rural cadres, 150 labor days a year for a brigade cadre, 30 for a team cadre.{9} He warns that otherwise the cadres will make China revisionist in twenty years.{10} Hearers pass up notes asking whether the communes were founded too early, whether the general line is right, and why the errors of these years are so many and so long uncured; Deng answers each plainly and is often applauded.{6}
+    cut_from:
+      '7': '3'
+      '8': '3'
+      '9': '5'
+      '10': '5'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 227–32; [[w.nongye-jitihua-zhongyao-wenjian]], 577–89 (the extract of the report at the Central Party School, dated July 11, 1962: the 65 billion jin procurement and the 70 percent in goods at 585, the plots at 582–83, the cadres at 584, the households'' share of any excess at 588); [[w.qian-xiangli-lishi-de-bianju]], 202 (the notes and the applause, at his reports of June and July; the book names no one hall). Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 227–32 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], 577–89 (1981; Deng Zihui''s speech of July 11, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.79). Check: the volume gives the 150 and 30 workday caps for brigade and team cadres in Deng Zihui''s report of May 24, 1962 (571), not in the speech of July 11, which has two team cadres drawing 240 workdays a year (584). Check: which talk; Qian Xiangli, 202, gives the hearers'' notes and the applause for his reports of June and July together, with no hall or day; the school''s bulletin follows them. Names: Deng Zihui.'
     src:
       c: dc6ed8ef
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 227–32: 1, 2, 3, 4, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 227 n.79b: 1, 2, 3, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 227–32: 1, 2, 7, 8, 4, 9, 10'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 227 n.79b: 1, 2, 7, 8, 4, 9, 10'
         - 'via w.macfarquhar-origins-of-the-cultural III, 231 n.89: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 231 n.90b: 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 231 n.91b: 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 231 n.91b: 7, 8'
         - 'via w.macfarquhar-origins-of-the-cultural III, 232 n.92: 4'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 232 n.93b: 5'
-        - 'w.nongye-jitihua-zhongyao-wenjian 577–89: ?'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 232 n.93b: 9, 10'
         - 'w.qian-xiangli-lishi-de-bianju 202: 6'
+        - 'w.nongye-jitihua-zhongyao-wenjian 577–89: 1, 2, 7, 9'
     tags: [polity:prc, vis:only:prc, name:deng-zihui, a:polity:prc]
   - id: cal.1962-07-11.china-leadership-5
     when: July 11
@@ -7825,22 +7860,31 @@ entries:
     date: '1962-07-12'
     place: albany-ga
     thread: georgia-albany
-    c: 'Dawn. Gardner at the jail desk with $356: "Here''s Martin Luther King''s fine. Turn him out."{1} The receipt made out to King and Abernathy.{2} At 7:30 a.m. Pritchett tells them their fines are paid, by "an unidentified, well-dressed Negro male"; they must go.{3}'
+    c: 'Dawn. Gardner at the jail desk with $356: "Here''s Martin Luther King''s fine. Turn him out."{1} The receipt made out to King and Abernathy.{2} At 7:30 a.m.{4} Pritchett tells them their fines are paid, by "an unidentified, well-dressed Negro male";{5} they must go.{6}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '3'
     n: '[[w.branch-parting-the-waters]], 606; [[w.garrow-bearing-the-cross]], 204 (out after three days, the fines paid by an unknown hand; not Gardner, the receipt or the hour); [[w.young-easy-burden]], 178 (out after three days, bonded "by parties unknown"; not Gardner, the receipt or the hour). To check: interviews: B. C. Gardner, July 11, 1985; James Gray, Jan. 24, 1986 (cited by [[w.branch-parting-the-waters]], 606 n.2); [*New York Times*, July 13, 1962](https://timesmachine.nytimes.com/timesmachine/1962/07/13/issue.html), at 10 (cited by [[w.branch-parting-the-waters]], 606 n.3); [*New York Times*, July 12, 1962](https://timesmachine.nytimes.com/timesmachine/1962/07/12/issue.html), at 1; trial transcript, vol. 4, 1144 (King''s testimony, Aug. 8, 1962), Albany''s suit against the movement, M.D. Ga.; *Afro-American*, July 21, 1962, at 1 (cited by [[w.garrow-bearing-the-cross]], 204 n.30). See [[cal.1962-07-10.albany]]. Names: Martin Luther King, Abernathy.'
     src:
       c: e2508e20
       rows:
-        - 'w.branch-parting-the-waters 606: 1, 2, 3'
+        - 'w.branch-parting-the-waters 606: 1, 2, 4, 5, 6'
         - 'via w.branch-parting-the-waters 606 n.2a: 1'
         - 'via w.branch-parting-the-waters 606 n.2b: 1'
         - 'via w.branch-parting-the-waters 606 n.3: 2'
-        - 'w.garrow-bearing-the-cross 204: ?'
-        - 'w.young-easy-burden 178: ?'
+        - 'w.garrow-bearing-the-cross 204: 5'
+        - 'w.young-easy-burden 178: 5'
     tags: [name:king-martin-luther-jr, name:abernathy-ralph-david, state:ga, city:albany-ga]
     time_range:
       - 1962-07-12T08:00Z
       - 1962-07-12T13:00Z
     time_zone: America/New_York
+    variants:
+      - unit: '5'
+        witness: w.young-easy-burden
+        reads: bonded by unknown parties
+        at: '178'
   - id: cal.1962-07-12.georgia-albany-2
     when: July 12
     date: '1962-07-12'
@@ -7955,13 +7999,18 @@ entries:
       c: b1d446fc
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 12, 1962: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949 II, 489: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 300: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.19a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.19b: 2'
         - 'w.mao-zedong-zhuan V, ch. 70: 2'
-        - 'w.jian-zhou-enlai 477: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 489: 2'
+        - 'w.jian-zhou-enlai 477: 1, 2'
     tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, vis:only:prc]
+    variants:
+      - unit: '2'
+        witness: w.zhou-enlai-nianpu-1949
+        reads: dated July 11
+        at: II, 489
   - id: cal.1962-07-12.china-leadership-2
     when: July 12
     date: '1962-07-12'
@@ -7990,8 +8039,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 235–36: 2'
-        - 'w.chen-yi-nianpu 924: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 205: 1, 2'
+        - 'w.chen-yi-nianpu 924: place'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking, name:han-ik-su]
     time_range:
       - 1962-07-12T11:00Z
@@ -11041,8 +11090,8 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 70 nn.31, 32: 1, 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.70 n.32: 1'
         - 'w.yang-jisheng-mubei I, 335: 2'
-        - 'w.chen-yun-nianpu-xiuding III, 136: ?'
         - 'w.qian-xiangli-lishi-de-bianju 206: 1, 2, 3, 4'
+        - 'w.chen-yun-nianpu-xiuding III, 136: 1, 2, 3, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui, a:place:anhui, a:place:suxian]
     variants:
       - unit: '4'
@@ -11951,9 +12000,9 @@ entries:
         - 'w.asselin-hanois-road-to-the 135–36: 2'
         - 'via w.asselin-hanois-road-to-the 134 n.122: 1, 2'
         - 'w.van-kien-dang-toan XXIII, 708: 1'
-        - 'w.van-kien-dang-toan XXIII, 711–12: ?'
-        - 'w.guan-vietnamese-communists-relations-with 229–30: ?'
-        - 'w.moyar-triumph-forsaken 161: ?'
+        - 'w.van-kien-dang-toan XXIII, 711–12: 1, 2'
+        - 'w.guan-vietnamese-communists-relations-with 229–30: 1'
+        - 'w.moyar-triumph-forsaken 161: 1, 2'
     tags: [name:le-duan, place:hanoi, a:polity:la, a:place:saigon]
     time_range:
       - 1962-07-18T02:00Z
@@ -11961,6 +12010,11 @@ entries:
     time_band: workday daytime
     time_zone: Asia/Bangkok
     range_basis: kind
+    variants:
+      - unit: '2'
+        witness: w.van-kien-dang-toan
+        reads: the word method is not there
+        at: XXIII, 711–12
   - id: cal.1962-07-18.africa
     when: July 18
     date: '1962-07-18'
@@ -12031,16 +12085,19 @@ entries:
     also: [china-economy]
     follows:
       - cal.1962-07-18.china-leadership-2
-    c: 'Afternoon.{1} Mao to Yang Shangkun: whether to take the collective road or the individual one; and his dissatisfaction with the State Planning Commission and the Ministry of Commerce; "against dispersionism" again.{2} Yang''s diary that day: "I think the situation grave!! deeply uneasy."{3}'
+    c: 'Afternoon.{1} Mao to Yang Shangkun: whether to take the collective road or the individual one;{4} and his dissatisfaction with the State Planning Commission and the Ministry of Commerce; "against dispersionism" again.{5} Yang''s diary that day: "I think the situation grave!! deeply uneasy."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 18, 1962; [[w.yang-shangkun-riji]], II, 195–96 (July 18, 1962; at the swimming pool, to 6:30 p.m.); [[w.mao-zedong-zhuan]], V, ch. 70 nn.29, 30 (July 18, afternoon, at the pool: Mao to Yang Shangkun: the collective road or the individual one, and against dispersionism, the Planning Commission and the Ministry of Commerce; Yang''s diary: "the situation grave" (II, 196)). [[w.jian-zhou-enlai]], 468 (July 18: Mao to Yang Shangkun on collective or private farming; unhappy with the Planning Commission and the Commerce Ministry under Zhou); [[w.chen-yun-nianpu-xiuding]], III, 136 (Mao to Yang Shangkun: the collective road or the individual economy? Yang''s diary: "I feel the matter is very grave!! Most uneasy!"). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 70). Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 195–96) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. The order: after [[cal.1962-07-18.china-leadership-2]], [[w.yang-shangkun-riji]], II, 195 (Mao''s call came after Yang had heard the fourth point of Liu''s talk: 我听了第四点后). Names: Mao Zedong, Zhou Enlai, Yang Shangkun.'
     src:
       c: 552418db
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, July 18, 1962: 1, 2, 3'
-        - 'w.yang-shangkun-riji II, 195–96: 1, 2, 3'
-        - 'w.mao-zedong-zhuan V, ch. 70 nn.29, 30: 2'
-        - 'w.jian-zhou-enlai 468: 2'
-        - 'w.chen-yun-nianpu-xiuding III, 136: ?'
+        - 'w.zedong-mao-zedong-nianpu V, July 18, 1962: 1, 4, 5, 3'
+        - 'w.yang-shangkun-riji II, 195–96: 1, 4, 5, 3'
+        - 'w.mao-zedong-zhuan V, ch. 70 nn.29, 30: 4, 5'
+        - 'w.jian-zhou-enlai 468: 4, 5'
+        - 'w.chen-yun-nianpu-xiuding III, 136: 4, 3'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:yang-shangkun]
   - id: cal.1962-07-18.china-leadership-2
     when: July 18
@@ -12053,13 +12110,13 @@ entries:
       c: 41d8f923
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 558: 1, 2, 3, 4'
-        - 'w.macfarquhar-origins-of-the-cultural III, 268: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 268 n.37: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 268 n.38: ?'
         - 'w.yang-shangkun-riji II, 195: 1'
         - 'w.mao-zedong-zhuan V, ch. 70 n.29: 3'
         - 'via w.mao-zedong-zhuan V, ch.70 n.29: 3'
         - 'w.qian-xiangli-lishi-de-bianju 207: 1, 2, 3, 4'
+        - 'w.macfarquhar-origins-of-the-cultural III, 268: 1, 3'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1962-07-18.china-leadership-3
     when: July 18
@@ -13225,15 +13282,18 @@ entries:
     also: [china-tenth-plenum, china-foreign, china-army]
     follows:
       - cal.1962-07-19.china-leadership-8
-    c: 'Mao''s pool residence, afternoon.{1} The Standing Committee, Mao presiding.{2} Against dispersionism: the center''s own departments the worst; foreign affairs, the Liaison Department and the Military Commission good; the State Planning Commission, Economic Commission, Organization Department and others report little. Rehabilitation to be done on the facts, not "one wind sweeps all."{3} The delegates to the work conference to be at Beidaihe July 25.{4}'
+    c: 'Mao''s pool residence, afternoon.{1} The Standing Committee, Mao presiding.{2} Against dispersionism: the center''s own departments the worst;{5} foreign affairs, the Liaison Department and the Military Commission good; the State Planning Commission, Economic Commission, Organization Department and others report little. Rehabilitation to be done on the facts, not "one wind sweeps all."{6} The delegates to the work conference to be at Beidaihe July 25.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 19, 1962; [[w.yang-shangkun-riji]], II, 196 (July 19, 1962; at the pool, to 6 p.m.; Mao repeats the two questions he put to Yang the day before, naming no one; the conference''s members to Beidaihe in two parties, July 23 and 24); [[w.deng-xiaoping-nianpu-1904]], III, 1717 (July 19, 1962; afternoon; Deng at Mao''s Standing Committee: some central leaders back output or land by household, the collective or the individual road; against decentralism in the central departments); [[w.mao-zedong-zhuan]], V, ch. 70 n.30 (July 19: Mao presides over the Standing Committee, repeating the two questions of the day before without naming anyone; the delegates to the work conference to go to Beidaihe in two parties, July 23 and 24 (Yang''s diary, II, 196)). [[w.yang-shangkun-riji]], II, 196 (July 19, 1962; 下午3时听了无锡工作组的汇报，约1小时，主席处电话告去游泳池开会 ... 6时结束会议: the Wuxi team heard from 3 p.m. for about an hour, then the call to the pool; the meeting ended at 6 p.m.; the start, about 4 p.m., is inferred). Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 196) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 70). The order: Yang was hearing the Wuxi team, from 3 p.m. for about an hour, when Mao''s office called him to the meeting at the pool ([[w.yang-shangkun-riji]], II, 196). See [[cal.1962-07-18.china-leadership]]. Names: Mao Zedong.'
     src:
       c: f46a3c25
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, July 19, 1962: 1, 2, 3, 4'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1717: ?'
+        - 'w.zedong-mao-zedong-nianpu V, July 19, 1962: 1, 2, 5, 6, 4'
         - 'w.mao-zedong-zhuan V, ch. 70 n.30: 2, 4'
         - 'w.yang-shangkun-riji II, 196: 1, 2, 4, time'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1717: 1, 2, 5'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:beidaihe]
     time_range:
       - 1962-07-19T08:00Z
@@ -15836,19 +15896,22 @@ entries:
     place: geneva
     thread: berlin-and-vienna
     also: [soviet-union, laos]
-    c: 'Rusk and Gromyko at Geneva, late in the afternoon. After about an hour and a half of the known arguments Gromyko reads from a paper he does not hand over: the Soviets'' many proposals have met no reply or only a negative one, the occupation troops are the stumbling block, threats leave them unmoved. Rusk voices keen disappointment: if they fix on the troops no compromise is possible, as Kennedy made clear to Dobrynin; it is the Soviets who keep threatening.{1} Rusk reports that when the apparent threats were sharply rebuffed, Gromyko fell back to saying he had come to Geneva to try for an agreed solution.{2}'
+    c: 'Rusk and Gromyko at Geneva, late in the afternoon.{3} After about an hour and a half of the known arguments Gromyko reads from a paper he does not hand over: the Soviets'' many proposals have met no reply or only a negative one, the occupation troops are the stumbling block, threats leave them unmoved. Rusk voices keen disappointment: if they fix on the troops no compromise is possible, as Kennedy made clear to Dobrynin; it is the Soviets who keep threatening.{4} Rusk reports that when the apparent threats were sharply rebuffed, Gromyko fell back to saying he had come to Geneva to try for an agreed solution.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: 'Telegram, Rusk to State, July 22, 1962, [FRUS 1961–63, XV, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v15/d82) (the first paragraph). [[w.akten-zur-auswartigen-politik]], no. 299, 1328–29 (Rusk''s account at dinner; Schröder''s telegram 467 of July 22, VS-Bd. 8498); [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13. [[w.ddf-1962]], II, no. 24, 83 n.1 (the talk, on Berlin among other matters). [[w.ddf-1962]], II, no. 141, 373, 373 n.3. [[w.akten-zur-auswartigen-politik]], no. 320, 1407 n.7. [[w.akten-zur-auswartigen-politik]], no. 347, 1506 n.15. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: FRUS 1961–63, XV (1994). To check: FRUS 1961–63, XV, 236–37 (cited by [[w.akten-zur-auswartigen-politik]], no. 299, 1328 n.2); the volume''s no. 299 n.10 and no. 302 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13). See [[cal.1962-07-21.berlin-and-vienna-4]], [[cal.1962-07-17.berlin-and-vienna]], [[cal.1962-07-22.berlin-and-vienna]] and [[cal.1962-07-24.berlin-and-vienna]]. Names: Rusk, Gromyko, Kennedy, Dobrynin.'
     src:
       c: 470fd40c
       rows:
-        - 'w.akten-zur-auswartigen-politik no. 299, 1328–29: 1'
-        - 'w.akten-zur-auswartigen-politik no. 274, 1220 n.13: 1'
-        - 'w.ddf-1962 II, no. 24, 83 n.1: ?'
-        - 'w.ddf-1962 II, no. 141, 373, 373 n.3: 1'
-        - 'w.akten-zur-auswartigen-politik no. 320, 1407 n.7: 1'
-        - 'w.akten-zur-auswartigen-politik no. 347, 1506 n.15: 1'
-        - 'w.ddf-1962 II, no. 194, 521 n.2: 1'
+        - 'w.akten-zur-auswartigen-politik no. 299, 1328–29: 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 274, 1220 n.13: 3, 4'
+        - 'w.ddf-1962 II, no. 141, 373, 373 n.3: 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 320, 1407 n.7: 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 347, 1506 n.15: 3, 4'
+        - 'w.ddf-1962 II, no. 194, 521 n.2: 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d82: 2'
+        - 'w.ddf-1962 II, no. 24, 83 n.1: 3'
     tags: [name:rusk-dean, name:gromyko-andrei, name:kennedy-john-f, name:dobrynin-anatoly, polity:us, polity:ussr, a:place:geneva]
     aliases: [cal.1962-07-21.berlin-and-vienna-3, cal.1962-07-21.berlin-and-vienna-14, cal.1962-07-21.berlin-and-vienna-16, cal.1962-07-21.berlin-and-vienna-17]
     time_range:
@@ -16396,12 +16459,12 @@ entries:
       c: 6be82559
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 22, 1962: 1, 2, 3'
-        - 'w.zhou-enlai-nianpu-1949 II, 490: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 497: 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 300: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.20a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.20b: 2'
-        - 'w.jian-zhou-enlai 478: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 490: 1, 2'
+        - 'w.jian-zhou-enlai 478: 1, 2'
     tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:xinjiang]
     variants:
       - unit: '2'
@@ -16577,7 +16640,7 @@ entries:
         - 'via w.yang-jisheng-mubei II, 830 n.45: 1, 3'
         - 'w.peng-zhen-nianpu-1902 IV, 206: 1'
         - 'w.nongye-jitihua-zhongyao-wenjian 590: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 207: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 207: 3'
     tags: [polity:prc, name:mao-zedong, name:tao-zhu, vis:only:prc, name:wang-renzhong, a:place:longsheng, a:place:guilin, a:place:guangxi]
   - id: cal.1962-07-22.china-leadership-13
     when: July 22
@@ -16933,18 +16996,12 @@ entries:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 256: 1, 2, 3'
         - 'via x.2001.dommen-indochinese-experience-of-the-443-54: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 237: 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 273: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 273 n.75a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 273 n.75b: ?'
         - 'w.lich-su-khang-chien-chong-my III, 133: 1, 2'
-        - 'w.khoo-collateral-damage 42: ?'
-        - 'w.guan-vietnamese-communists-relations-with 226: ?'
-        - 'w.moyar-triumph-forsaken 163: ?'
-        - 'w.urquhart-hammarskjold 366: ?'
         - 'w.akten-zur-auswartigen-politik no. 275, 1225–26 n.17: 4'
         - 'w.akten-zur-auswartigen-politik no. 275, 1226 n.17: 1, 2, 3'
         - 'w.ddf-1962 II, no. 4, 27 n.2: 5'
-        - 'w.ddf-1962 II, no. 22, 80 n.1: ?'
         - 'w.ddf-1962 II, no. 101, 285 n.2: 1, 2, 3, 4, 5'
         - 'w.hsca-final-report 28: 6'
         - 'w.prezidium-tsk-kpss-1954 III, 1027 n.6: 1, 2, 3'
@@ -16955,6 +17012,12 @@ entries:
         - 'w.ddf-1962 II, no. 9, 52 n.1: 2, 5'
         - 'w.beschloss-crisis-years 398: 1, 2, 6'
         - 'w.freedman-kennedys-wars 350: 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 273: 2, 5'
+        - 'w.khoo-collateral-damage 42: 2, 5, 6'
+        - 'w.guan-vietnamese-communists-relations-with 226: 2'
+        - 'w.moyar-triumph-forsaken 163: 6'
+        - 'w.urquhart-hammarskjold 366: 2, 5'
+        - 'w.ddf-1962 II, no. 22, 80 n.1: 2'
     tags: [name:harriman-w-averell, a:place:geneva, a:polity:la]
     short: the neutrality declaration
     time_range:
@@ -16969,10 +17032,14 @@ entries:
     place: honolulu
     thread: vietnam
     also: [vietnam-force-levels]
-    c: 'Honolulu.{1} McNamara orders plans for the advisers'' withdrawal by the end of 1965.{2} Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential will be gone a year after the South''s forces are fully operational; some 16,000 advisers.{3} His goal, South Vietnamese forces able to do without American support within three years;{5} military assistance, $101.4 million in fiscal 1961, $177 million in 1962 and $179.4 million in 1963, to be cut early.{6} Kennedy, moved by progress reports and casualty criticism, had urged them; McNamara puts back Harkins''s victory estimate to 1965.{7}'
+    c: 'Honolulu.{1} McNamara orders plans for the advisers'' withdrawal by the end of 1965.{2} Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential will be gone a year after the South''s forces are fully operational;{10} some 16,000 advisers.{11} His goal, South Vietnamese forces able to do without American support within three years;{5} military assistance, $101.4 million in fiscal 1961, $177 million in 1962 and $179.4 million in 1963, to be cut early.{6} Kennedy, moved by progress reports and casualty criticism, had urged them;{8} McNamara puts back Harkins''s victory estimate to 1965.{9}'
     cut_from:
       '5': '4'
       '6': '4'
+      '8': '7'
+      '9': '7'
+      '10': '3'
+      '11': '3'
     n: '[FRUS vol. 2](https://history.state.gov/historicaldocuments/frus1961-63v02), doc. [248](https://history.state.gov/historicaldocuments/frus1961-63v02/d248). [[w.gibbons-u-s-government-and]], II, 125 (Honolulu, July 23; the planning for a reduction ordered); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.schulimson-joint-chiefs-of-staff]], 249–51; [[w.futrell-united-states-air-force]], 147 (the conference, July 23); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25 (Harkins: "There is no doubt we are on the winning side"; the Viet Cong''s military potential gone a year after the South''s forces are fully operational; planning for withdrawal on three years; some 16,000 advisers). [[w.selverstone-kennedy-withdrawal]], 78–82, 87 (the sixth conference; the three-year plan); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 (military assistance $101.4 million in fiscal 1961, $177 million in 1962, $179.4 million in 1963); [[w.schlesinger-robert-kennedy-and-his]], 709 (in July 1962 Kennedy instructs McNamara to start planning for the phased withdrawal of American military personnel, the target date the end of 1965; the military produces an acceptable plan in May 1963; no day, not Honolulu); [[w.guan-vietnamese-communists-relations-with]], 228 (COMUSMACV to McNamara: "tremendous progress" in six months, the Communists in the South to be eliminated in about a year); [[w.mcnamara-in-retrospect]], ch. 2 at nn.23, 25. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277; [[w.ddf-1962]], II, no. 27, 94 n.3 (the conference of American mission chiefs in Thailand and South Vietnam). [[w.freedman-kennedys-wars]], 357. To check: [[w.newman-jfk-and-vietnam]]; [[w.kaiser-american-tragedy]]; the Joint Chiefs to McNamara, JCSM-617-62, Aug. 13, 1962, McNamara to the Chiefs, Aug. 23, 1962, ISA files, and "SecDef Honolulu Decisions of July 1962," *United States-Vietnam Relations*, bk. 3, IV; [[w.pentagon-papers]], II, 164 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 228 n.112). B. 4, 4 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 277 n.64). Check: Gibbons, II, 125, gives the goal as 1,500 men, the MAAG''s headquarters, by fiscal 1968 (from *Pentagon Papers*, Gravel ed., II, 160); FRUS, II, doc. 248, three years to bring the Viet Cong under control. See [[cal.1961-01-28.vietnam]]. Names: McNamara, Harkins.'
     src:
       c: 3fb6af36
@@ -16989,12 +17056,12 @@ entries:
         - 'w.selverstone-kennedy-withdrawal 78–82, 87: 1, 2'
         - 'via w.selverstone-kennedy-withdrawal 79 n.6: 2'
         - 'via x.1962-07-23.record-of-the-sixth-secretary-of: 1, 2'
-        - 'w.schlesinger-robert-kennedy-and-his 709: ?'
-        - 'w.guan-vietnamese-communists-relations-with 228: ?'
-        - 'w.mcnamara-in-retrospect ch. 2 at nn.23, 25: 1, 2, 3'
+        - 'w.mcnamara-in-retrospect ch. 2 at nn.23, 25: 1, 2, 10, 11'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 277: 1, 5, 6'
         - 'w.ddf-1962 II, no. 27, 94 n.3: ?'
-        - 'w.freedman-kennedys-wars 357: 5, 7'
+        - 'w.freedman-kennedys-wars 357: 5, 8, 9'
+        - 'w.schlesinger-robert-kennedy-and-his 709: 2, 8'
+        - 'w.guan-vietnamese-communists-relations-with 228: 10'
     tags: [name:mcnamara-robert-s, name:harkins-paul-d, ok:note-substance, a:place:honolulu, a:polity:rvn]
     time_range:
       - 1962-07-23T19:00Z
@@ -18234,16 +18301,22 @@ entries:
     when: July 24
     date: '1962-07-24'
     thread: china-economy
-    c: Liu Jianxun, Henan first secretary, reports to Tao Zhu and Wang Renzhong, for transmission to Mao, on lending land and donating seed in 22 xian with about 4 million people where there was serious salinity, migration or loss of animals; a million iron spades supplied by Li Fuchun. Lent land and plots reach 28.6 percent of arable land in the worst saline areas, 16.5 percent elsewhere;{1} he announces measures to take back lent land above 15 percent.{2} The first lending, in March, was six to eight fen a head in 22 counties; a second, in May, at the spring dearth, lent early-autumn land for sweet potatoes, later fixed at up to 15 percent of arable land with the plots (20 where land is about a mu a head), for five years, outside procurement. All but 6,000-odd teams in the province borrowed. Peasants call it the "life-saving" policy.{3}
+    c: Liu Jianxun, Henan first secretary, reports to Tao Zhu and Wang Renzhong, for transmission to Mao, on lending land and donating seed in 22 xian with about 4 million people where there was serious salinity, migration or loss of animals;{4} a million iron spades supplied by Li Fuchun. Lent land and plots reach 28.6 percent of arable land in the worst saline areas, 16.5 percent elsewhere;{5} he announces measures to take back lent land above 15 percent.{2} The first lending, in March, was six to eight fen a head in 22 counties;{6} a second, in May, at the spring dearth, lent early-autumn land for sweet potatoes, later fixed at up to 15 percent of arable land with the plots (20 where land is about a mu a head), for five years, outside procurement.{7} All but 6,000-odd teams in the province borrowed. Peasants call it the "life-saving" policy.{8}
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '3'
+      '7': '3'
+      '8': '3'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 223–25; [[w.nongye-jitihua-zhongyao-wenjian]], 596–98 (the report, dated July 24, 1962); [[w.nongye-jitihua-zhongyao-wenjian]], 596–98; [[w.lin-yunhui-wutuobang-yundong]], 707, 707 n.124 (the report of July 24, 1962: the loan of land counted against ration grain, not procurement, for five years; the practice "widespread"). Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 223–25 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 596–97, 598 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 225 nn.71, 73). The report is dated July 24, 1962 in the volume ([[w.nongye-jitihua-zhongyao-wenjian]], xia, 598). Names: Tao Zhu, Li Fuchun, Liu Jianxun, Wang Renzhong, Mao Zedong.'
     src:
       c: 4881ab7d
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 223–25: 1, 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 225 n.71: 1'
+        - 'w.macfarquhar-origins-of-the-cultural III, 223–25: 4, 5, 2'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 225 n.71: 4, 5'
         - 'via w.macfarquhar-origins-of-the-cultural III, 225 n.73: 2'
-        - 'w.nongye-jitihua-zhongyao-wenjian 596–98: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 707, 707 n.124: ?'
+        - 'w.nongye-jitihua-zhongyao-wenjian 596–98: 6, 7, 8'
+        - 'w.lin-yunhui-wutuobang-yundong 707, 707 n.124: 4, 7'
     tags: [polity:prc, name:tao-zhu, name:li-fuchun, vis:only:prc, name:liu-jianxun, name:wang-renzhong, name:mao-zedong, a:place:henan]
   - id: cal.1962-07-24.laos-2
     when: July 24
@@ -18357,15 +18430,19 @@ entries:
     place: geneva
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: 'Gromyko gives Rusk lunch; they talk almost four hours and nothing new comes of it. Rusk offers two ways on: the Soviets make entirely clear that after a separate treaty East Germany will not interfere in West Berlin or free access, as the Western powers kept rights in West Germany; or both face that they cannot agree without letting it come to conflict, for which the draft principles are meant. In the long run the German question must be settled for good if peace is to hold.{1} The American spokesman says of the talks of July 21, 22 and 24 that nothing new came up and positions are unchanged.{2}'
+    c: 'Gromyko gives Rusk lunch;{3} they talk almost four hours and nothing new comes of it.{4} Rusk offers two ways on: the Soviets make entirely clear that after a separate treaty East Germany will not interfere in West Berlin or free access, as the Western powers kept rights in West Germany; or both face that they cannot agree without letting it come to conflict, for which the draft principles are meant. In the long run the German question must be settled for good if peace is to hold.{5} The American spokesman says of the talks of July 21, 22 and 24 that nothing new came up and positions are unchanged.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: 'Telegram from Secretary of State Rusk to the Department of State, Geneva (Secto 50) (July 25, 1962, 1 a.m.), [FRUS 1961–63, XV, doc. 86](https://history.state.gov/historicaldocuments/frus1961-63v15/d86) (Department of State, Central Files, 110.11–RU/7–2562). [[w.akten-zur-auswartigen-politik]], no. 302, 1338–42 (Reinkemeyer''s telegram 477 of July 25, VS-Bd. 8498, from Hillenbrand) and 1338 n.2 (telegram 476 of July 24: almost four hours, no new elements; the delegations to be in touch next morning). [[w.ddf-1962]], II, no. 4, 27 n.2. [[w.ddf-1962]], II, no. 24, 83 n.1 (the talk, on Berlin among other matters). [[w.ddf-1962]], II, no. 75, 200 n.2 (the meeting). [[w.ddf-1962]], II, no. 141, 373, 373 n.3. [[w.ddf-1962]], II, no. 194, 521 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 243–52 (cited by [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.3). See [[cal.1962-07-24.berlin-and-vienna-2]] and [[cal.1962-07-24.berlin-and-vienna-5]]. Names: Rusk, Gromyko.'
     src:
       c: 61e54c35
       rows:
         - 'w.ddf-1962 II, no. 4, 27 n.2: 2'
-        - 'w.ddf-1962 II, no. 24, 83 n.1: ?'
-        - 'w.ddf-1962 II, no. 141, 373, 373 n.3: 1, 2'
-        - 'w.ddf-1962 II, no. 194, 521 n.2: 1, 2'
+        - 'w.ddf-1962 II, no. 141, 373, 373 n.3: 3, 4, 5, 2'
+        - 'w.ddf-1962 II, no. 194, 521 n.2: 3, 4, 5, 2'
+        - 'w.ddf-1962 II, no. 24, 83 n.1: 4'
     tags: [name:rusk-dean, name:gromyko-andrei, name:hillenbrand-martin-j, name:hans-albert-reinkemeyer, polity:us, polity:ussr, polity:de, polity:ddr, ok:fields-place, a:polity:ddr, a:place:west-berlin, a:polity:de]
     aliases: [cal.1962-07-24.berlin-and-vienna-7, cal.1962-07-24.berlin-and-vienna-8]
     time_range:
@@ -20291,9 +20368,9 @@ entries:
     src:
       c: c75b992c
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 573–74: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 1104 n.6: 2'
         - 'w.prezidium-tsk-kpss-1954 I, 1104 n.1: 1, 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 573–74: 1, 2'
     tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, name:mikoyan-anastas, polity:ussr, polity:id, polity:in, polity:bu, name:ilyichev, name:rudnev, a:polity:id, a:polity:bu, a:polity:in]
   - id: cal.1962-07-26.china-leadership
     when: July 26
@@ -22611,19 +22688,22 @@ entries:
     place: beidaihe
     thread: china-tenth-plenum
     also: [soviet-union, china-mao-foreign, china-foreign]
-    c: 'Beidaihe, Building 95.{1} Mao with the Standing Committee, the regional bureaus'' first secretaries, Peng Zhen, Chen Boda, Luo Ruiqing and Wang Renzhong.{2} The problem in the world and at home the same: whether the revolution is led by the proletariat or the bourgeoisie, dictatorship of the one or the other;{3} the national bourgeoisie two-sided, two hands needed; Khrushchev takes them for socialists and wants "peaceful transition";{4} "unique line" is right, and not unique we cannot be; right-leaning signs also in foreign affairs.{5} When Zhou Enlai raises city work, production, prices, workers'' living: do it now, a committee, Zhou to command.{6}'
+    c: 'Beidaihe, Building 95.{1} Mao with the Standing Committee, the regional bureaus'' first secretaries, Peng Zhen, Chen Boda, Luo Ruiqing and Wang Renzhong.{2} The problem in the world and at home the same: whether the revolution is led by the proletariat or the bourgeoisie, dictatorship of the one or the other;{3} the national bourgeoisie two-sided, two hands needed; Khrushchev takes them for socialists and wants "peaceful transition";{4} "unique line" is right, and not unique we cannot be;{7} right-leaning signs also in foreign affairs.{8} When Zhou Enlai raises city work, production, prices, workers'' living: do it now, a committee, Zhou to command.{6}'
+    cut_from:
+      '7': '5'
+      '8': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 28, 1962; [[w.zhou-enlai-nianpu-1949]], II, 492 (July 28, 1962: Zhou Enlai at the Beidaihe conference from July 28 to Aug. 24); [[w.deng-xiaoping-nianpu-1904]], III, 1718–19 (July 28, 1962; 1 p.m.; Deng at Mao''s enlarged Standing Committee: the common question at home and abroad, which class leads the revolution; the venting after January freed thought, but also brought output by household, some right thinking, some "ox-demons and snake-spirits"); [[w.mao-zedong-zhuan]], V, ch. 70 n.38 (July 28, afternoon, Beidaihe, Building 95: Mao with the Standing Committee and the bureaus'' first secretaries: whether the revolution is led by the proletariat or the bourgeoisie; Khrushchev says "unique line", we cannot but be unique; right-leaning signs in foreign affairs, and the Moscow peace congress''s low line to be explained to the other parties; household contracting both right and "ghosts", are the three north regions steady?). [[w.jian-zhou-enlai]], 468–69 (Beidaihe, late July: Mao on whether the revolution is led by the proletariat or the bourgeoisie, a common issue at home and abroad; a struggle for a hundred years and more); [[w.peng-zhen-nianpu-1902]], IV, 208 (July 28, 1962, afternoon; Peng Zhen at the meeting Mao chairs, of the Standing Committee, the regional bureaus'' first secretaries, Wang Renzhong, Chen Boda, Luo Ruiqing and others; Mao: the common question at home and abroad, whether the proletariat or the bourgeoisie leads; after the Seven Thousand, signs of the right in the Party, "output by household" among them, some sound, some "牛鬼蛇神"; signs of the right in foreign work too); [[w.luthi-sino-soviet-split]], 220 (the quotation). Made public: 1997. To check: Mao Zedong 毛泽东, interjections at the enlarged meeting of the Politburo Standing Committee 中共中央政治局常委扩大会议, Beidaihe, July 28, 1962 (record 插话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.38); [[w.xianzhi-mao-zedong-zhuan-1949]], 1235 (cited by [[w.jian-zhou-enlai]], 469 n.18a). Names: Mao Zedong, Zhou Enlai, Peng Zhen, Chen Boda, Luo Ruiqing, Khrushchev, Wang Renzhong.'
     src:
       c: 5ce1464f
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, July 28, 1962: 1, 2, 3, 4, 5, 6'
-        - 'w.zhou-enlai-nianpu-1949 II, 492: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1718–19: ?'
-        - 'w.mao-zedong-zhuan V, ch. 70 n.38: 1, 3, 5'
-        - 'via w.mao-zedong-zhuan V, ch.70 n.38: 1, 3, 5'
-        - 'w.jian-zhou-enlai 468–69: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 208: ?'
+        - 'w.zedong-mao-zedong-nianpu V, July 28, 1962: 1, 2, 3, 4, 7, 8, 6'
+        - 'w.mao-zedong-zhuan V, ch. 70 n.38: 1, 3, 7, 8'
+        - 'via w.mao-zedong-zhuan V, ch.70 n.38: 1, 3, 7, 8'
         - 'w.luthi-sino-soviet-split 220: 1, 3'
+        - 'w.peng-zhen-nianpu-1902 IV, 208: 2, 3, 8'
+        - 'w.zhou-enlai-nianpu-1949 II, 492: place'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1718–19: 2, 3'
+        - 'w.jian-zhou-enlai 468–69: 1, 3'
     tags: [polity:prc, polity:ussr, name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:chen-boda, name:luo-ruiqing, name:khrushchev-nikita-s, vis:only:prc, name:wang-renzhong, a:place:beidaihe]
     time_range:
       - 1962-07-28T04:00Z
@@ -23253,9 +23333,14 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 493: 1, 2'
         - 'w.yang-shangkun-riji II, 200: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 208–09: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 306: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 208–09: 1, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 306: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    variants:
+      - unit: '1'
+        witness: w.peng-zhen-nianpu-1902
+        reads: the Politburo decides to call the conference
+        at: IV, 208
   - id: cal.1962-07-30.china-leadership-3
     when: July 30
     date: '1962-07-30'
@@ -23306,8 +23391,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 221 n.65a: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 221 n.65b: 3'
         - 'w.yang-jisheng-mubei I, 555: 1, 3'
-        - 'w.nongye-jitihua-zhongyao-wenjian 609–16: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 612–13: 4'
+        - 'w.nongye-jitihua-zhongyao-wenjian 609–16: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:hu-kaiming, a:place:hebei, a:polity:prc, a:place:zhangjiakou]
   - id: cal.1962-07-30.vietnam-hanoi
     when: July 30
@@ -24258,8 +24343,8 @@ entries:
         - 'via x.1962-07-16.fgdh-visite-de-bernard-fall: 2'
         - 'via x.1967.fall-ho-chi-minh-on-revolution: 3'
         - 'via x.2002.guan-vietnam-war-from-the-64: 3'
-        - 'w.guan-vietnamese-communists-relations-with 227–28: ?'
         - 'w.moyar-triumph-forsaken 161: 5'
+        - 'w.guan-vietnamese-communists-relations-with 227–28: 2, 4'
     tags: [name:fall-bernard-b, name:pham-van-dong, name:ho-chi-minh, place:hanoi, a:place:hanoi, a:place:saigon, a:polity:fr]
   - id: cal.1962-07-31.transportation
     when: July 31
@@ -24482,8 +24567,8 @@ entries:
         - 'w.dikotter-cultural-revolution 17 n.10: 1'
         - 'via w.dikotter-cultural-revolution 17 n.10b: ?'
         - 'w.yang-jisheng-mubei II, 1175: 1, 3, 4'
-        - 'w.qian-xiangli-lishi-de-bianju 110–11: ?'
         - 'w.qian-xiangli-lishi-de-bianju 116: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 110–11: 1'
     gloss:
       title: Commentary
       text:

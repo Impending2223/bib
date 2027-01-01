@@ -3288,8 +3288,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Mar. 4, 1961: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 396, Mar. 4, 1961: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1619: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 109: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 109: 1, 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1619: 2, 3'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:chen-boda, name:tao-zhu, vis:only:prc, name:hu-qiaomu, a:place:canton, a:polity:ussr, a:polity:cu]
     time_range:
       - 1961-03-04T11:00Z
@@ -3307,10 +3307,10 @@ entries:
     src:
       c: 3cb83450
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 396: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1619: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 109: ?'
         - 'w.yang-shangkun-riji I, 659: 2, time'
+        - 'w.peng-zhen-nianpu-1902 IV, 109: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 396: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1619: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:deng-xiaoping, name:peng-zhen, a:place:canton]
     time_zone: Asia/Shanghai
   - id: cal.1961-03-04.china-leadership-3
@@ -3407,8 +3407,8 @@ entries:
       c: 3ac9b9ec
       rows:
         - 'w.chen-yun-nianpu-xiuding III, 77: 2, 3'
-        - 'w.lin-yunhui-wutuobang-yundong 715: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1255 and n.1: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 715: date'
     tags: [polity:prc, name:chen-yun, vis:only:prc]
   - id: cal.1961-03-04.china-leadership-10
     when: Mar. 4
@@ -4171,20 +4171,23 @@ entries:
     place: canton
     thread: china-mao
     also: [china-industry]
-    c: 'Guangzhou.{1} The enlarged Standing Committee, Mao presiding;{2} Zhou Enlai on industry and supply.{3} Mao on the communes since the second Zhengzhou meeting: before Lushan the facts known, after it the fight on the right silenced the truth (Henan''s 24 billion jin reported as over 40) and brought high estimates, high procurement; the fight on the left, four months, cut off by Peng Dehuai; Anhui, Shandong, Henan, Gansu too late to care for the people''s food.{4}'
+    c: 'Guangzhou.{1} The enlarged Standing Committee, Mao presiding;{2} Zhou Enlai on industry and supply.{3} Mao on the communes since the second Zhengzhou meeting: before Lushan the facts known, after it the fight on the right silenced the truth (Henan''s 24 billion jin reported as over 40) and brought high estimates, high procurement;{5} the fight on the left, four months, cut off by Peng Dehuai; Anhui, Shandong, Henan, Gansu too late to care for the people''s food.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Mar. 5, 1961. [[w.zhou-enlai-nianpu-1949]], II, 396, Mar. 5, 1961 (Zhou on industry and supply). [[w.deng-xiaoping-nianpu-1904]], III, 1619–20 (Mar. 5, 1961; evening; Deng at Mao''s enlarged Standing Committee: regulations for the communes to be drafted, communes and accounting units smaller; meetings at Guangzhou for the three southern bureaus and at Peking for the three northern); [[w.mao-zedong-zhuan]], V, ch. 67 n.23 (Mar. 5, in Building 3 of the Guangdong committee: the enlarged Standing Committee with Zhou Enlai, Zhu De, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Boda, Hu Qiaomu and Tao Zhu; Zhou on industry and supply, Mao on the commune system and the fight on the right and the left since Lushan). [[w.yang-jisheng-mubei]], II, 788 n.37 (the book calls it an enlarged meeting of the Politburo, in Building 3 of the Guangdong committee; Mao there on statistics: always asking for figures of what was sown, produced and how much manure was piled, reported every day, with blind orders and wild reports, so that boasting grew); [[w.peng-zhen-nianpu-1902]], IV, 109 (Mar. 5, 1961, evening; Peng Zhen at Mao''s enlarged Standing Committee hearing Zhou on industry and supply and Mao on the commune system; regulations to be drafted, communes and accounting units made smaller; the three southern bureaus to meet at Guangzhou, the three northern at Peking); [[w.zhu-de-nianpu-xinbian]], III, 1799 (Mar. 5, 1961, 9 p.m.; Zhu De 朱德 at the enlarged Politburo Standing Committee 中共中央政治局常委扩大会议 Mao Zedong 毛泽东 chairs at Guangzhou 广州, which hears Zhou Enlai 周恩来 on industry and farming and Mao on the communes'' system and industrial output; Zhu De: a commune he saw in Fujian 福建 had a good harvest, output contracted to the production team, the brigade doing what the team cannot, the commune the tractors and the like. The words: 晚九时); [[w.lin-yunhui-wutuobang-yundong]], 658–59. Made public: 1997. To check: Mao Zedong 毛泽东, speech at the enlarged meeting of the Politburo Standing Committee 中共中央政治局常委扩大会议, Mar. 5, 1961 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 67 n.23). Names: Mao Zedong, Zhou Enlai, Peng Dehuai, Zhu De, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Boda, Tao Zhu.'
     src:
       c: 22a6eada
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Mar. 5, 1961: 1, 2, 3, 4'
+        - 'w.zedong-mao-zedong-nianpu IV, Mar. 5, 1961: 1, 2, 3, 5, 6'
         - 'w.zhou-enlai-nianpu-1949 II, 396, Mar. 5, 1961: 3'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1619–20: ?'
-        - 'w.mao-zedong-zhuan V, ch. 67 n.23: 2, 3, 4'
-        - 'via w.mao-zedong-zhuan V, ch.67 n.23: 2, 3, 4'
+        - 'w.mao-zedong-zhuan V, ch. 67 n.23: 2, 3, 5, 6'
+        - 'via w.mao-zedong-zhuan V, ch.67 n.23: 2, 3, 5, 6'
         - 'w.yang-jisheng-mubei II, 788 n.37: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 109: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1799: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 658–59: 1, 2, 3, 4'
+        - 'w.lin-yunhui-wutuobang-yundong 658–59: 1, 2, 3, 5, 6'
+        - 'w.peng-zhen-nianpu-1902 IV, 109: 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1619–20: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1799: 1, 2, 3, 5'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:peng-dehuai, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:chen-boda, name:tao-zhu, vis:only:prc, a:place:canton, a:place:zhengzhou, a:place:lushan, a:place:henan, a:place:anhui, a:place:shandong, a:place:gansu]
     variants:
       - unit: '2'
@@ -7736,8 +7739,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 396: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 305: 1'
-        - 'w.westad-introduction 27: ?'
         - 'via x.1961-03-08.zhou-talk-socialist-ambassadors-avprf: ?'
+        - 'w.westad-introduction 27: 1'
     tags: [polity:prc, polity:ussr, polity:hu, polity:ddr, name:zhou-enlai, vis:only:prc+ussr, a:place:peking, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1961-03-08.china-leadership-2
@@ -7753,13 +7756,18 @@ entries:
       c: ac2e4ace
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 397: 1, 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 25–26: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 26 n.22: 1, 2, 3'
         - 'w.yang-jisheng-mubei II, 667: 1, 3'
         - 'via w.yang-jisheng-mubei II, 667 n.29: 1, 3'
-        - 'w.dikotter-maos-great-famine 111 n.19a–b: ?'
-        - 'w.luthi-sino-soviet-split 200: all'
+        - 'w.luthi-sino-soviet-split 200: 1, 2, 3'
+        - 'w.macfarquhar-origins-of-the-cultural III, 25–26: 1, 2, 3'
+        - 'w.dikotter-maos-great-famine 111 n.19a–b: 1, 2, 3'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:chervonenko-stepan-v, name:khrushchev-nikita-s, name:mao-zedong, vis:only:prc+ussr, a:polity:prc, a:polity:cu]
+    variants:
+      - unit: '2'
+        witness: w.dikotter-maos-great-famine
+        reads: grain turned down, not held in reserve
+        at: 111 n.19a–b
   - id: cal.1961-03-08.china-leadership-3
     when: Mar. 8
     date: '1961-03-08'
@@ -10657,10 +10665,10 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 42 n.20b: 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 507–08: 2'
         - 'w.yang-shangkun-riji I, 662: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1621–22: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 111: ?'
         - 'w.chen-yun-nianpu-xiuding III, 78: 2'
         - 'w.lin-yunhui-wutuobang-yundong 660: 1, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 111: 1, 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1621–22: 2'
     tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:chen-yun, name:deng-xiaoping, vis:only:prc, a:place:peking, a:polity:prc]
   - id: cal.1961-03-11.china-leadership
     when: Mar. 11
@@ -12599,8 +12607,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 398, Mar. 14, 1961: 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 508: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1622–23: 2'
-        - 'w.mao-zedong-zhuan V, ch. 67 n.29: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 112: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 112: 1, 2'
+        - 'w.mao-zedong-zhuan V, ch. 67 n.29: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:li-xuefeng, name:liu-lantao, name:song-renqiong, a:place:canton]
     time_range:
       - 1961-03-14T11:00Z
@@ -13657,24 +13665,27 @@ entries:
     place: canton
     thread: china-sixty-articles
     also: [china-mao]
-    c: 'Guangzhou, morning.{1} Zeng Xisheng and Tan Qilong report to Mao on Anhui''s "responsibility fields."{2} Mao: "Try it!"; if it goes wrong, a self-criticism;{3} a billion jin more grain would be a big thing.{4} Zeng telephones Anhui: "it has reached the top."{5} Mao later, through Ke Qingshi: on a small scale.{6}'
+    c: 'Guangzhou, morning.{1} Zeng Xisheng and Tan Qilong report to Mao on Anhui''s "responsibility fields."{2} Mao: "Try it!";{7} if it goes wrong, a self-criticism;{8} a billion jin more grain would be a big thing.{4} Zeng telephones Anhui: "it has reached the top."{5} Mao later, through Ke Qingshi: on a small scale.{6}'
+    cut_from:
+      '7': '3'
+      '8': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Mar. 15, 1961. [[w.macfarquhar-origins-of-the-cultural]], III, 212 (Mar. 15 and 16: Zeng reports to Mao, who says to experiment, with a self-criticism if it goes wrong; Ke Qingshi then relays Mao''s limit to a small-scale experiment); [[w.yang-jisheng-mubei]], I, 333 (Mar. 15 and 16 at the Guangzhou conference: Zeng reports to Mao the method; Mao''s answer; Mao then has Ke Qingshi tell Zeng the fields may be tried in a small area; Zeng has his secretary telegraph Mao''s words to the province: "it has reached the top"); [[w.yang-jisheng-mubei]], II, 830 (Mao to Zeng Xisheng 曾希聖, Mar. 15, 1961: try it; if it goes wrong, check; if it brings a billion jin more grain, a great thing); [[w.chen-yun-nianpu-xiuding]], III, 79 (during the Guangzhou conference, Mar. 15–23, the day not given: Zeng Xisheng reports to Mao on the responsibility fields of some Anhui production teams; Mao: they may be tried on a small scale); [[w.zhisui-private-life-of-chairman]], 376 (Zeng speaks at the Guangzhou meeting on March 15; Mao: a billion jin more grain); [[w.lin-yunhui-wutuobang-yundong]], 702; [[w.lin-yunhui-wutuobang-yundong]], 703 (Zeng telephones the Anhui committee; Yang Jisheng has a telegram); [[w.luthi-sino-soviet-split]], 196 (the Guangzhou conference and Anhui). Made public: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1079–80 (1993; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.17b). Check: if Bo Yibo''s pages do not give the report, the next is [[w.kunchi-60-niandai-zeng-xisheng]], 58 (1994); and [[w.ren-gongheguo-zhongda-shijian-jishi]], 68–69, cited at III, 212 n.18b for Ke Qingshi''s relay of Mao''s limit, has no year on its card: if before 1993, Made public: it (marking not seen). Check: MacFarquhar gives Zeng''s two reports to Mao as Mar. 15 and 16. Check: Lüthi, 196, has Mao reject the field responsibility system at the Guangdong conference, agreeing only to further investigation. To check: [[w.kunchi-60-niandai-zeng-xisheng]], 58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.17a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1079–80 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.17b); [[w.kunchi-60-niandai-zeng-xisheng]], 58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.18a); [[w.ren-gongheguo-zhongda-shijian-jishi]], 68–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.18b). Names: Mao Zedong, Zeng Xisheng, Tan Qilong, Ke Qingshi, Tian Jiaying.'
     src:
       c: 7b93fb44
       rows:
-        - 'w.zedong-mao-zedong-nianpu IV, Mar. 15, 1961: 1, 2, 3, 4, 5, 6'
-        - 'w.macfarquhar-origins-of-the-cultural III, 212: 3, 6'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.17a: 2, 3, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.17b: 2, 3, 5'
+        - 'w.zedong-mao-zedong-nianpu IV, Mar. 15, 1961: 1, 2, 7, 8, 4, 5, 6'
+        - 'w.macfarquhar-origins-of-the-cultural III, 212: 7, 8, 6'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.17a: 2, 7, 8, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.17b: 2, 7, 8, 5'
         - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.18a: 6'
         - 'via w.macfarquhar-origins-of-the-cultural III, 212 n.18b: 6'
-        - 'w.yang-jisheng-mubei I, 333: 2, 3, 4, 5, 6'
-        - 'w.yang-jisheng-mubei II, 830: 3, 4'
-        - 'w.chen-yun-nianpu-xiuding III, 79: ?'
+        - 'w.yang-jisheng-mubei I, 333: 2, 7, 8, 4, 5, 6'
+        - 'w.yang-jisheng-mubei II, 830: 7, 8, 4'
         - 'w.zhisui-private-life-of-chairman 376: 4'
-        - 'w.lin-yunhui-wutuobang-yundong 702: 1, 2, 3, 4, 5, 6'
+        - 'w.lin-yunhui-wutuobang-yundong 702: 1, 2, 7, 8, 4, 5, 6'
         - 'w.lin-yunhui-wutuobang-yundong 703: 5'
         - 'w.luthi-sino-soviet-split 196: 1, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 79: 1, 2, 7, 6'
     tags: [polity:prc, name:mao-zedong, name:ke-qingshi, vis:only:prc, name:tan-qilong, name:tian-jiaying, name:zeng-xisheng, a:place:canton, a:place:anhui]
     time_range:
       - 1961-03-14T22:00Z
@@ -13694,7 +13705,6 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Mar. 15, 1961: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 398–99, Mar. 15–23, 1961: 1'
-        - 'w.macfarquhar-origins-of-the-cultural III, 43–48: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 43 n.25a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 43 n.25b: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 43 n.25c: 1, 2'
@@ -13727,7 +13737,6 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XV, 516: 1, 3'
         - 'via w.jianguo-yilai-mao-zedong XV, 516 n.3: 3'
         - 'w.zhu-de-nianpu-xinbian III, 1800–01: 2, 3'
-        - 'w.chen-yun-nianpu-xiuding III, 78–79: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 508: 2, 3, 6'
         - 'w.zhu-de-nianpu-xinbian III, 1800 n.1: 8'
         - 'w.zhu-de-nianpu-xinbian III, 1800: 9'
@@ -13735,6 +13744,8 @@ entries:
         - 'w.nongye-jitihua-zhongyao-wenjian 455–69: 4'
         - 'w.zhisui-private-life-of-chairman 376–77: 3'
         - 'w.lin-yunhui-wutuobang-yundong 661, 797: 1, 2, 3, 4, 5, 6, 8, 9, 11'
+        - 'w.macfarquhar-origins-of-the-cultural III, 43–48: 1, 2, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 78–79: 1, 2, 3'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:chen-yun, name:zhu-de, name:peng-zhen, a:place:canton, a:place:peking]
     variants:
       - unit: '2'
@@ -17414,7 +17425,10 @@ entries:
     date: '1961-03-20'
     place: canton
     thread: china-sixty-articles
-    c: 'Guangzhou: Zeng Xisheng writes to Mao and other senior leaders to explain Anhui''s system: the province resisted the masses'' wish to fix output quotas by households;{1} collective agriculture remains dominant; fields are fixed by output and work, with five unities, the team distributing grain and collective groups doing the big jobs. He lists advantages: realistic guaranteed outputs, better turnout, more manure, repaired tools.{2} The letter goes also to Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen and Ke Qingshi. At Xuancheng a trial team raised its contracted output 22 percent, and turnout rose from about 55 percent to nearly all.{3}'
+    c: 'Guangzhou: Zeng Xisheng writes to Mao and other senior leaders to explain Anhui''s system: the province resisted the masses'' wish to fix output quotas by households;{1} collective agriculture remains dominant; fields are fixed by output and work, with five unities, the team distributing grain and collective groups doing the big jobs. He lists advantages: realistic guaranteed outputs, better turnout, more manure, repaired tools.{2} The letter goes also to Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen and Ke Qingshi.{4} At Xuancheng a trial team raised its contracted output 22 percent, and turnout rose from about 55 percent to nearly all.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 212–14; [[w.yang-jisheng-mubei]], I, 333 n.103 (Zeng''s letter of Mar. 20, 1961 to Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen and Ke Qingshi, setting out the method and its good effects and its faults); [[w.nongye-jitihua-zhongyao-wenjian]], 498–500 (the letter, dated Mar. 20, 1961 and addressed to Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen and Ke Qingshi); [[w.nongye-jitihua-zhongyao-wenjian]], 498, 499–500; [[w.lin-yunhui-wutuobang-yundong]], 704. Made public: [[w.kunchi-60-niandai-zeng-xisheng]], 58–59 (1994; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.19a). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 498–500 (1981; Zeng''s letter, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.19b, 214 n.26). To check: [[w.kunchi-60-niandai-zeng-xisheng]], 58–59 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 212 n.19a). Names: Mao Zedong, Zeng Xisheng, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Ke Qingshi.'
     src:
       c: bcecc38e
@@ -17425,9 +17439,9 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 214 n.26: 1, 2'
         - 'w.yang-jisheng-mubei I, 333 n.103: 1'
         - 'via w.yang-jisheng-mubei I, 333 n.103: 1'
-        - 'w.nongye-jitihua-zhongyao-wenjian 498–500: ?'
-        - 'w.nongye-jitihua-zhongyao-wenjian 498, 499–500: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 704: 1, 2, 3'
+        - 'w.nongye-jitihua-zhongyao-wenjian 498, 499–500: 4, 5'
+        - 'w.lin-yunhui-wutuobang-yundong 704: 1, 2, 4, 5'
+        - 'w.nongye-jitihua-zhongyao-wenjian 498–500: 1, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zeng-xisheng, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:ke-qingshi, a:place:canton, a:place:anhui]
   - id: cal.1961-03-20.china-leadership
     when: Mar. 20
@@ -18364,17 +18378,19 @@ entries:
     date: '1961-03-21'
     place: new-delhi
     thread: laos
-    c: 'New Delhi.{2} Harriman, the roving ambassador, with Souvanna Phouma: impressed by his sincerity; for a government built around him, the Pathet Lao in minor roles if need be.{3}'
+    c: 'New Delhi.{2} Harriman, the roving ambassador, with Souvanna Phouma: impressed by his sincerity;{4} for a government built around him, the Pathet Lao in minor roles if need be.{5}'
     cut_from:
       '2': '1'
       '3': '1'
+      '4': '3'
+      '5': '3'
     n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 239; [[w.freedman-kennedys-wars]], 299; [[w.ddf-1961]], I, no. 187, 469 n.4 (dates the talk Mar. 20). Check: FRUS XXIV, doc. 37 n.2 puts Harriman''s conversation with Souvanna Phouma in a memorandum of Mar. 22, and XIX, doc. 12 n.2 has Nehru meeting Souvanna that day; see [[cal.1961-03-22.laos-3]]. To check: [[w.schlesinger-thousand-days-1965]], 335–36 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 239 n.38); Memorandum of conversation, Harriman and Souvanna Phouma, Mar. 22, 1961, Kennedy Library, Schlesinger Papers (cited by FRUS XXIV, doc. 37 n.2). Names: Harriman, Souvanna Phouma.'
     src:
       c: 3cb73f03
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 239: 2, 3'
-        - 'w.ddf-1961 I, no. 187, 469 n.4: ?'
-        - 'w.freedman-kennedys-wars 299: 3'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 239: 2, 4, 5'
+        - 'w.freedman-kennedys-wars 299: 4, 5'
+        - 'w.ddf-1961 I, no. 187, 469 n.4: 4'
     tags: [name:harriman-w-averell, name:souvanna-phouma, a:place:new-delhi, a:polity:pathet-lao]
     time_range:
       - 1961-03-21T03:30Z
@@ -18382,6 +18398,11 @@ entries:
     time_band: workday daytime
     time_zone: Asia/Kolkata
     range_basis: kind
+    variants:
+      - unit: '4'
+        witness: w.ddf-1961
+        reads: talk dated Mar. 20
+        at: I, no. 187, 469 n.4
   - id: cal.1961-03-21.civil-rights-the-executive
     when: Mar. 21
     date: '1961-03-21'
@@ -19517,12 +19538,12 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=261: 1, 2, 3'
         - 'w.ball-past-has-another-pattern 183: 1, 2'
-        - 'w.friedman-shadow-cold-war 60: ?'
         - 'w.poole-joint-chiefs-of-staff 218: 1, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d103: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d100: 5'
         - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
         - 'w.ddf-1961 I, no. 198, 489 n.1: 1'
+        - 'w.friedman-shadow-cold-war 60: 1'
     tags: [name:kennedy-john-f, name:bell-david-e, name:fulbright-j-william, name:rooney-john-j, name:sorensen-theodore-c, name:rostow-walt-w, name:hansen-kenneth-r, name:schlesinger-arthur-m-jr]
     short: the March message
     time_range:
@@ -20825,13 +20846,13 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 508: 1'
         - 'w.jianguo-yilai-mao-zedong XV, 526–27: 2'
         - 'w.yang-shangkun-riji I, 666: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1624: ?'
         - 'w.mao-zedong-zhuan V, ch. 67 n.33: 1, 2'
         - 'via w.mao-zedong-zhuan V, ch.67 n.33: 1, 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 113: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 113–14: ?'
         - 'w.mao-zedong-sixiang-wansui V, 7: 3'
         - 'w.lin-yunhui-wutuobang-yundong 665: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 113: 1, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 113–14: 1, 2'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1624: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:hu-qiaomu, a:place:canton]
     time_range:
       - 1961-03-23T04:00Z
@@ -20871,9 +20892,9 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 48: 2'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 225–27: 1'
         - 'w.mao-zedong-sixiang-wansui V, 7: 3'
-        - 'w.nongye-jitihua-zhongyao-wenjian 441–42: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 381–82: 4'
         - 'w.lin-yunhui-wutuobang-yundong 666: 1, 2, 3, 4'
+        - 'w.nongye-jitihua-zhongyao-wenjian 441–42: 1'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
     variants:
       - unit: '1'
@@ -22652,11 +22673,11 @@ entries:
     src:
       c: 5bbc0997
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 399: ?'
         - 'w.yang-shangkun-riji I, 667: ?'
         - 'w.chen-yi-nianpu 862: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 114: ?'
         - 'w.yang-shangkun-riji I, 666: 1, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 114: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 399: 1'
     tags: [polity:prc, name:zhou-enlai, name:chen-geng, name:deng-xiaoping, name:peng-zhen, a:place:peking, a:place:hankou]
     time_range:
       - 1961-03-24T22:00Z
@@ -24368,9 +24389,9 @@ entries:
         - 'w.aapd-1961 no. 150, 671 n.22: 6'
         - 'w.cq-weekly-report Sept. 22, 1961, 1609: date'
         - 'w.akten-zur-auswartigen-politik no. 435, 1852 n.8: 2'
-        - 'w.wicker-one-of-us 269: ?'
         - 'w.beschloss-crisis-years 86: 1, 3'
         - 'w.aapd-1961 no. 85, 404 n.12: 1, 2, 3, 4, 5, 6'
+        - 'w.wicker-one-of-us 269: 2'
     tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:hitch-charles-j, name:enthoven-alain-c, name:vinson-carl]
     short: the March budget
     time_range:
@@ -26802,8 +26823,8 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 270 n.34a: 1, 2, 3, 4'
         - 'via w.schlesinger-robert-kennedy-and-his 270 n.34b: 1, 2, 3, 4'
         - 'via w.schlesinger-robert-kennedy-and-his 270 n.34c: 1, 2, 3, 4'
-        - 'w.navasky-kennedy-justice 74: ?'
         - 'w.thomas-robert-kennedy 118: 2, 4'
+        - 'w.navasky-kennedy-justice 74: 1, 2, 3'
     tags: [name:kennedy-robert-f, name:white-byron-r, name:miller-herbert-j-jr, name:cox-archibald, name:marshall-burke, name:clark-ramsey, name:dolan-joseph-f, name:orrick-william-h-jr, a:place:hickory-hill]
   - id: cal.1961-03.cuba-bay-of-pigs
     when: Mar.
@@ -26844,10 +26865,10 @@ entries:
         - 'via w.jones-bay-of-pigs 91 n.48a: 1, 3'
         - 'via w.jones-bay-of-pigs 91 n.48b: 3'
         - 'via w.jones-bay-of-pigs 91 n.48c: 1'
-        - 'w.schlesinger-robert-kennedy-and-his 484: ?'
         - 'w.beschloss-crisis-years 89: 1, 2, 3'
         - 'w.beschloss-crisis-years 137: 1, 2, 3, 4'
         - 'w.schoultz-that-infernal-little-cuban 193: 1'
+        - 'w.schlesinger-robert-kennedy-and-his 484: 2'
     tags: [name:rosselli-john, name:castro-fidel, name:maheu-robert-a]
   - id: cal.1961-03.conservative-movement
     when: Mar., spring
@@ -28545,7 +28566,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 113 n.126: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 113 n.127: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 114 n.128: 2'
-        - 'w.chen-yi-nianpu 862–63: ?'
+        - 'w.chen-yi-nianpu 862–63: 1, 2'
     tags: [polity:prc, name:chen-yi, name:mao-zedong, vis:only:prc]
   - id: cal.1961-03.china-leadership-3
     when: Mar.
@@ -28654,7 +28675,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 50: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 50 n.77b: 1, 2'
-        - 'w.teiwes-tragedy-of-lin-biao 193: ?'
+        - 'w.teiwes-tragedy-of-lin-biao 193: 1'
     tags: [polity:prc, name:lin-biao, name:mao-zedong, vis:only:prc]
     variants:
       - unit: '1'

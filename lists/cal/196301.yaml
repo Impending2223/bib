@@ -108,8 +108,8 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 348: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 568: 2'
-        - 'w.chen-yi-nianpu 949: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 237: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 237: 2'
+        - 'w.chen-yi-nianpu 949: 2'
     tags: [polity:prc, polity:lk, name:zhou-enlai, name:liu-shaoqi, name:bandaranaike-srimavo, a:place:peking]
     time_range:
       - 1963-01-01T04:00Z
@@ -667,11 +667,11 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 524: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 348: 1'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
-        - 'w.chen-yi-nianpu 950: ?'
         - 'w.jian-zhou-enlai 485: 1'
         - 'via x.1963-01-03.zhou-conversation-bandaranaike-subandrio: ?'
         - 'w.jian-zhou-enlai 499: ?'
         - 'via x.1963-01-05.zhou-conversations-bandaranaike-subandrio: ?'
+        - 'w.chen-yi-nianpu 950: 1'
     tags: [polity:prc, polity:lk, polity:id, polity:in, name:zhou-enlai, name:bandaranaike-srimavo, name:subandrio, vis:only:prc+lk+id, a:place:colombo, a:polity:prc, a:polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-03.china-leadership-2
@@ -1398,8 +1398,8 @@ entries:
     src:
       c: 800d4794
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1963: ?'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1963: date'
     tags: [polity:prc, name:mao-zedong, name:bandaranaike-srimavo, name:zhou-enlai, name:chen-yi, polity:lk, vis:only:prc+lk, name:huo-shilian, a:place:hangzhou, a:place:colombo, a:polity:bu, a:polity:np, a:polity:pk, a:polity:in]
     time_zone: Asia/Shanghai
     variants:
@@ -1418,9 +1418,9 @@ entries:
     src:
       c: d842f85b
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1963: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 525: 2'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 5, 1963: date'
     tags: [polity:prc, polity:id, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:subandrio, vis:only:prc+id, a:place:hangzhou, a:polity:id, a:place:west-new-guinea, a:polity:in]
     time_range:
       - 1963-01-05T11:00Z
@@ -1441,15 +1441,20 @@ entries:
       - hangzhou
     thread: china-india-war
     also: [south-asia, china-zhou-foreign]
-    c: 'Zhou Enlai sees Bandaranaike off from Peking for Hangzhou;{1} his written statement at the airport: he trusts that Ceylon, Indonesia and the other four Afro-Asian states will come to understand that China''s constant stand for a peaceful settlement by direct Sino-Indian talks will not change, and China will always take a positive and cooperative attitude to all the friendly states'' efforts. He reaches Hangzhou that day.{2} They reach the airport at 9:20 a.m., Zhou with Bandaranaike and Chen Yi 陈毅 with Subandrio. He Long 贺龙 and Luo Ruiqing 罗瑞卿 are among those who see them off, and He Long goes with them to the plane.{3}'
+    c: 'Zhou Enlai sees Bandaranaike off from Peking for Hangzhou;{1} his written statement at the airport: he trusts that Ceylon, Indonesia and the other four Afro-Asian states will come to understand that China''s constant stand for a peaceful settlement by direct Sino-Indian talks will not change, and China will always take a positive and cooperative attitude to all the friendly states'' efforts.{4} He reaches Hangzhou that day.{5} They reach the airport at 9:20 a.m., Zhou with Bandaranaike and Chen Yi 陈毅 with Subandrio.{6} He Long 贺龙 and Luo Ruiqing 罗瑞卿 are among those who see them off, and He Long goes with them to the plane.{7}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '3'
+      '7': '3'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 524 (Jan. 5, 1963); [[w.zhou-enlai-waijiao-huodong]], 349 (Jan. 5, 1963; 上午, 与陈毅副总理分别陪同班达拉奈克夫人和苏班德里约博士离京赴杭州); [[w.chen-yi-nianpu]], 950 (Jan. 5, 1963, morning; Chen Yi and Zhou each accompany Subandrio and Mrs. Bandaranaike to Hangzhou 杭州; there at noon); [[w.renmin-ribao]], [Jan. 6, 1963, 1](https://cn.govopendata.com/renminribao/1963/01/06/1/). Continues 525. The words: 今天上午; 九点二十分 (Jan. 6, 1963, 1). Names: Zhou Enlai, Srimavo Bandaranaike, Chen Yi, He Long, Luo Ruiqing, Subandrio.'
     src:
       c: fca0bb37
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 524: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 524: 1, 4, 5'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
-        - 'w.chen-yi-nianpu 950: ?'
-        - 'w.renmin-ribao [Jan. 6, 1963, 1]: 3'
+        - 'w.renmin-ribao [Jan. 6, 1963, 1]: 6, 7'
+        - 'w.chen-yi-nianpu 950: 1, 5, 6'
     tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, name:chen-yi, name:he-long, name:luo-ruiqing, name:subandrio, a:place:peking, a:place:hangzhou, a:polity:lk, a:polity:id, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-05.china-leadership-5
@@ -1460,19 +1465,21 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1963-01-05.china-leadership-7
-    c: 'Peking. The *Renmin ribao* reprints the long editorial of the *Hongqi*, no. 1 of 1963, "Leninism and modern revisionism."{1} It argues from theory the questions of the age: what kind of age it is, whether imperialism''s nature has changed, whether Marxism–Leninism is outdated, and the home and foreign roots of modern revisionism.{3} It also takes up peaceful coexistence between the two camps and the thesis that imperialism and all reactionaries are paper tigers.{5} It likens the present struggle to Lenin''s with the Second International''s opportunists.{4}'
+    c: 'Peking.{6} The *Renmin ribao* reprints the long editorial of the *Hongqi*, no. 1 of 1963, "Leninism and modern revisionism."{7} It argues from theory the questions of the age: what kind of age it is, whether imperialism''s nature has changed, whether Marxism–Leninism is outdated, and the home and foreign roots of modern revisionism.{3} It also takes up peaceful coexistence between the two camps and the thesis that imperialism and all reactionaries are paper tigers.{5} It likens the present struggle to Lenin''s with the Second International''s opportunists.{4}'
     cut_from:
       '3': '2'
       '4': '2'
+      '6': '1'
+      '7': '1'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 518–20 (the *Hongqi* editorial (no. 1 of 1963) and the plate of the *Renmin ribao* of Jan. 5, 1963, which reprinted it (the plate''s caption prints the *Hongqi* year as 1965, a slip); Wu holds that it gave the struggle''s nature and direction from theory); [[w.yang-shangkun-riji]], II, 241 (Jan. 5, 1963; the *Renmin ribao* prints the editorial of *Hongqi* no. 1, "Leninism and modern revisionism"); [[w.qian-xiangli-lishi-de-bianju]], 345 (Hongqi no. 1 editorial approved by Mao, who ordered it broadcast that afternoon and printed the next day); [[w.mao-zedong-zhuan]], V, ch. 71 (the long *Hongqi* editorial of no. 1, 1963, the third reply: it sets out the difference between Leninism and modern revisionism, on the view of the age and whether the basic principles of Marxism–Leninism are out of date; not imperialism''s nature, the roots of revisionism or the reprint). [[w.mao-zedong-zhuan]], V, ch. 71 (peaceful coexistence and the paper tiger). [[w.danhui-1959-1973]], 71 n.146. The order: after [[cal.1963-01-05.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 240–41, its order on the page). See [[cal.1963-01-04.china-leadership]].'
     src:
       c: 70867cce
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 518–20: 1, 3, 4'
-        - 'w.yang-shangkun-riji II, 241: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 345: ?'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 518–20: 6, 7, 3, 4'
+        - 'w.yang-shangkun-riji II, 241: 6, 7'
         - 'w.mao-zedong-zhuan V, ch. 71: 3, 5'
-        - 'w.danhui-1959-1973 71 n.146: 1, 3, 5, 4'
+        - 'w.danhui-1959-1973 71 n.146: 6, 7, 3, 5, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 345: 7'
     tags: [polity:prc, a:place:peking]
   - id: cal.1963-01-05.china
     when: Jan. 5
@@ -1577,16 +1584,19 @@ entries:
     place: hangzhou
     thread: china-mao-foreign
     also: [japan, china-foreign, communist-parties-abroad]
-    c: Hangzhou. Mao receives a Japanese Communist Party delegation under Hakamada Satomi 袴田里见, member of its Politburo and Secretariat;{1} Liao Chengzhi, Wu Xiuquan, Zhao Yimin and Jiang Hua present.{2} Some parties "live on pressure," bribery and subversion, impose lines and bar other parties' own thinking;{3} no revolution succeeds by a foreign-made line, small party or large. The core of Marxism is the theory of class struggle.{4} On "structural reform" he speaks sharply.{5}
+    c: Hangzhou.{6} Mao receives a Japanese Communist Party delegation under Hakamada Satomi 袴田里见, member of its Politburo and Secretariat;{7} Liao Chengzhi, Wu Xiuquan, Zhao Yimin and Jiang Hua present.{2} Some parties "live on pressure," bribery and subversion, impose lines and bar other parties' own thinking;{3} no revolution succeeds by a foreign-made line, small party or large. The core of Marxism is the theory of class struggle.{4} On "structural reform" he speaks sharply.{5}
+    cut_from:
+      '6': '1'
+      '7': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 6, 1963. [[w.jianguo-yilai-mao-zedong]], XVI, 466 (Jan. 6, 1963; note 1 to Mao''s note of Jan. 2: Mao met the delegation at Hangzhou Jan. 6; his note of Jan. 2 had said no news release); [[w.mao-zedong-zhuan]], V, ch. 71 (afternoon; Hakamada and party; Mao on parties that "live on pressure," bribery and subversion; on Italian "structural reform," the chance to criticize it in public, and that Togliatti also did some good). [[w.qian-xiangli-lishi-de-bianju]], 342 (Mao''s words to the Japanese party''s leaders on Togliatti: if he had not attacked openly, no open answer; now it cannot be avoided). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). To check: Mao Zedong 毛泽东, talk with Hakamada Satomi 袴田里见 and others, Hangzhou 杭州, Jan. 6, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.10). Wikidata gives 袴田里见 as Hakamada Satomi (Q11626638). Names: Mao Zedong, Hakamada Satomi, Wu Xiuquan, Zhao Yimin, Liao Chengzhi, Jiang Hua.'
     src:
       c: '50482550'
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 6, 1963: 1, 2, 3, 4, 5'
-        - 'w.jianguo-yilai-mao-zedong XVI, 466: 1'
-        - 'w.mao-zedong-zhuan V, ch. 71: 1, 3, 5'
-        - 'via w.mao-zedong-zhuan V, ch.71 n.10: 1, 3, 5'
-        - 'w.qian-xiangli-lishi-de-bianju 342: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 6, 1963: 6, 7, 2, 3, 4, 5'
+        - 'w.jianguo-yilai-mao-zedong XVI, 466: 6, 7'
+        - 'w.mao-zedong-zhuan V, ch. 71: 6, 7, 3, 5'
+        - 'via w.mao-zedong-zhuan V, ch.71 n.10: 6, 7, 3, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 342: 7'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:hakamada-satomi, name:jiang-hua, name:liao-chengzhi, name:wu-xiuquan, name:zhao-yimin, a:place:hangzhou, a:polity:jp]
     time_range:
       - 1963-01-06T04:00Z
@@ -1606,7 +1616,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 525: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
-        - 'w.chen-yi-nianpu 951: ?'
+        - 'w.chen-yi-nianpu 951: 1'
     tags: [polity:prc, polity:lk, polity:id, name:zhou-enlai, name:bandaranaike-srimavo, name:subandrio, vis:only:prc+lk+id, a:place:shanghai]
     time_range:
       - 1963-01-05T22:00Z
@@ -2254,7 +2264,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 241: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1741: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 238: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 238: 2'
     tags: [polity:prc, vis:only:prc, a:place:peking, a:polity:ddr]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-08.china-leadership-8
@@ -2614,22 +2624,24 @@ entries:
     date: '1963-01-09'
     place: hangzhou
     thread: china-mao
-    c: 'Hangzhou 杭州.{4} Mao writes out for Zhou Enlai 周恩来, then there for treatment, his lyric "Man Jiang Hong" 满江红, "Answering Comrade Guo Moruo 郭沫若": "On this little globe a few flies dash against the wall";{5} "ten thousand years too long; seize the day"; "sweep away all pests."{2} Guo''s lyric is in the *Guangming ribao* of Jan. 1.{3}'
+    c: 'Hangzhou 杭州.{4} Mao writes out for Zhou Enlai 周恩来, then there for treatment, his lyric "Man Jiang Hong" 满江红, "Answering Comrade Guo Moruo 郭沫若": "On this little globe a few flies dash against the wall";{5} "ten thousand years too long; seize the day";{6} "sweep away all pests."{7} Guo''s lyric is in the *Guangming ribao* of Jan. 1.{3}'
     cut_from:
       '4': '1'
       '5': '1'
+      '6': '2'
+      '7': '2'
     n: '[[w.jianguo-yilai-mao-zedong]], XVI, 472–73 (Jan. 9, 1963; the inscription, dated Jan. 9; printed from the manuscript; note 1: Zhou then at Hangzhou for treatment; the printed text of December 1963 differs); [[w.mao-zedong-zhuan]], V, ch. 71 (the lyric composed Jan. 8, before Mao left Hangzhou, written out for Zhou Jan. 9; the lyric in its first text, with the lines later changed for publication; Guo''s lyric printed in the Guangming ribao Jan. 1). [[w.jian-zhou-enlai]], 491 (January 1963: Zhou receives from Mao a poem, the first Mao has sent him; its last line "Away with all pests!"); [[w.qian-xiangli-lishi-de-bianju]], 343 (the lyric written out for Zhou Enlai, Jan. 9); [[w.qian-xiangli-lishi-de-bianju]], 343 (Mao writes out ''Man Jiang Hong'' for Zhou Enlai); [[w.qian-xiangli-lishi-de-bianju]], 454 (Mao reads the lyric and writes his answering one on Jan. 9; the book places him at Guangzhou); [[w.danhui-1959-1973]], 76 n.179. Made public: *Mao zhuxi shici* (December 1963), revised; this text, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71); in the Wengao, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: Qian (454) puts Mao at Guangzhou on Jan. 9, 1963; the entry places him at Hangzhou. To check: Guo Moruo 郭沫若, lyric 《满江红》 (Man Jiang Hong), [[w.guangming-ribao]], Jan. 1, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.11); [[w.zedong-mao-zedong-nianpu]], V, 184 (cited by [[w.jian-zhou-enlai]], 491 n.1b). See [[cal.1963-01-01.china-leadership-6]]. Names: Mao Zedong, Zhou Enlai, Guo Moruo. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: eeff1e9e
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVI, 472–73: 4, 5, 2, 3'
-        - 'w.mao-zedong-zhuan V, ch. 71: 2, 3'
+        - 'w.jianguo-yilai-mao-zedong XVI, 472–73: 4, 5, 6, 7, 3'
+        - 'w.mao-zedong-zhuan V, ch. 71: 6, 7, 3'
         - 'via w.mao-zedong-zhuan V, ch.71 n.11: 3'
-        - 'w.jian-zhou-enlai 491: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 343: 5, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 343: 5, 6, 7'
         - 'w.qian-xiangli-lishi-de-bianju 343: ?'
         - 'w.qian-xiangli-lishi-de-bianju 454: 3'
-        - 'w.danhui-1959-1973 76 n.179: 4, 5, 2, 3'
+        - 'w.danhui-1959-1973 76 n.179: 4, 5, 6, 7, 3'
+        - 'w.jian-zhou-enlai 491: 5, 7'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:guo-moruo, a:place:hangzhou]
     variants:
       - field: place
@@ -4350,9 +4362,9 @@ entries:
       rows:
         - 'w.perlstein-before-the-storm 189–90: 1, 2'
         - 'w.white-suite-3505 115–18: 1, 2'
-        - 'w.white-making-of-the-president-1965 92: ?'
         - 'w.goldberg-barry-goldwater 168: 1'
         - 'w.bernstein-guns-or-butter 126: 1, 2'
+        - 'w.white-making-of-the-president-1965 92: 1'
     tags: [name:white-f-clifton, name:rusher-william-a, name:goldwater-barry-m]
     short: White refused
     time_range:
@@ -4399,7 +4411,7 @@ entries:
       rows:
         - 'w.white-suite-3505 116–17: 1, 2'
         - 'w.perlstein-before-the-storm 189: 1'
-        - 'w.wolff-minutes-of-the-senate 949–52: ?'
+        - 'w.wolff-minutes-of-the-senate 949–52: 1'
     tags: [name:goldwater-barry-m, name:javits-jacob-k]
     time_range:
       - 1963-01-14T14:00Z
@@ -4959,11 +4971,11 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 509–10: 1, 2, 3, 4, 5'
         - 'w.lengxi-shinian-lunzhan-1956-1966 520–21: 1'
         - 'w.qian-xiangli-lishi-de-bianju 346: 1, 6'
-        - 'w.qian-xiangli-lishi-de-bianju 341: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: 6'
         - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 2, 3'
         - 'w.prezidium-tsk-kpss-1954 III, 1018 n.5, 1022 n.7: 1, 6, 2, 3, 4, 5'
         - 'w.danhui-1959-1973 72 n.150: 1, 6, 2, 3, 4, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 341: 6'
     tags: [name:khrushchev-nikita-s, a:place:east-berlin, a:polity:prc, a:place:berlin, a:place:caribbean, name:ulbricht-walter]
   - id: cal.1963-01-16.berlin-and-vienna-4
     when: Jan. 16
@@ -5337,7 +5349,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 526: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 349: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 267: 1'
-        - 'w.chen-yi-nianpu 952: ?'
+        - 'w.chen-yi-nianpu 952: 1'
     tags: [polity:prc, polity:gh, name:zhou-enlai, name:kofi-asante-ofori-atta, a:polity:gh]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-17.china-leadership-2
@@ -5363,9 +5375,9 @@ entries:
       c: 5cae9e0b
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 521–22: 1, 2, 3, 4'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1742–43: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: 3'
         - 'w.kang-sheng-nianpu 312: 1, 2, 3, 4, 5'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1742–43: 2, 3'
     tags: [polity:prc, name:liu-shaoqi, name:khrushchev-nikita-s, vis:only:prc, name:kang-sheng, a:place:peking, a:place:east-berlin, a:place:berlin, name:mao-zedong]
     time_range:
       - 1963-01-16T22:00Z
@@ -5763,24 +5775,31 @@ entries:
     place: east-berlin
     thread: soviet-union
     also: [china-leadership, comecon, east-germany]
-    c: 'East Berlin. Wu Xiuquan speaks for the CCP at the SED''s Sixth Congress, the hosts having set it some days after Ulbricht''s and Khrushchev''s speeches and let only first secretaries and the Chinese and Czechoslovak heads speak. He answers Khrushchev''s call without naming him: to listen to the words of those who offer conciliation and watch their deeds; against false unity and a real split; regret again that a party''s congress is used to attack another party.{2} He welcomes the proposal to stop the attacks and asks for an early world conference of the parties.{4} The chair rings the bell and the hall shouts, whistles and bangs; the delegation stops and goes on, to the end.{3} The chair then protests, "most firmly," his criticism of the Yugoslavs.{5}'
+    c: 'East Berlin.{6} Wu Xiuquan speaks for the CCP at the SED''s Sixth Congress, the hosts having set it some days after Ulbricht''s and Khrushchev''s speeches and let only first secretaries and the Chinese and Czechoslovak heads speak.{7} He answers Khrushchev''s call without naming him: to listen to the words of those who offer conciliation and watch their deeds; against false unity and a real split;{9} regret again that a party''s congress is used to attack another party.{10} He welcomes the proposal to stop the attacks and asks for an early world conference of the parties.{4} The chair rings the bell and the hall shouts, whistles and bangs;{11} the delegation stops and goes on, to the end.{12} The chair then protests, "most firmly," his criticism of the Yugoslavs.{5}'
     cut_from:
       '2': '1'
       '3': '1'
+      '6': '2'
+      '7': '2'
+      '8': '2'
+      '9': '8'
+      '10': '8'
+      '11': '3'
+      '12': '3'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 520–22 (set down for the 18th; the congress closed Jan. 21; Wu: the head said off the text that such conduct showed their "civilization," which the interpreter also voiced aloud; the text circulated by all Chinese in Berlin); [[w.macfarquhar-origins-of-the-cultural]], III, 321–23 (only delegations led by the first secretary may speak; Walter Ulbricht lists the CCP ninth, below Mongolia; Khrushchev, leading the Soviet delegation, justifies Soviet conduct in the missile crisis, derides the Chinese without naming them for their polemics and proposes that public debates cease and the Albanians return to the family; on Jan. 18, with Khrushchev pointedly absent, Wu reads the Chinese greeting, expressing ''extreme regret'' that the host party used its congress to attack a fraternal party, the East Germans ring a bell and drown him out; Wu tells them: ''you''ve let us see your "civilization"''; the delegation takes no further part except the final session, refusing to stand or applaud); [[w.qian-xiangli-lishi-de-bianju]], 346 (the hall drowns Wu Xiuquan out; he holds on); [[w.qian-xiangli-lishi-de-bianju]], 346; [[w.luthi-sino-soviet-split]], 234–35 (Wu''s speech); [[w.danhui-1959-1973]], 72 n.152. Made public: [[w.dallin-diversity-in-international-communism]], 746, 762 (1963). Check: the book places the speeches of Ulbricht and Khrushchev before Wu''s of Jan. 18, as this entry does. To check: [[w.xiuquan-huiyi-yu-huainian]], 360 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131a); [[w.dallin-diversity-in-international-communism]], 746, 762 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131b); "Fourth Day: Friday," Jan. 18, 1963, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch) DY 30/IV 1/VI/4, 856–57; [[w.xiuquan-huiyi-yu-huainian]], 262–63 (cited by [[w.luthi-sino-soviet-split]], 235 n.128, n.129). Names: Ulbricht, Khrushchev, Wu Xiuquan, Tito. Check: whether [[w.dallin-diversity-in-international-communism]] prints the act; if not, the next in line is [[w.macfarquhar-origins-of-the-cultural]], III, 321–23 (1974).'
     src:
       c: c5aa4e17
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 520–22: 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 321–23: ?'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 520–22: 6, 7, 9, 10, 11, 12'
         - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.131a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.131b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 322 n.132: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 323 n.133a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 323 n.133b: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 346: 4, 3, 5'
-        - 'w.luthi-sino-soviet-split 234–35: 2, 3, 5'
-        - 'w.danhui-1959-1973 72 n.152: 2, 4, 3, 5'
+        - 'w.qian-xiangli-lishi-de-bianju 346: 4, 11, 12, 5'
+        - 'w.luthi-sino-soviet-split 234–35: 6, 7, 9, 10, 11, 12, 5'
+        - 'w.danhui-1959-1973 72 n.152: 6, 7, 9, 10, 4, 11, 12, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 321–23: 7, 10, 11'
     tags: [polity:prc, name:ulbricht-walter, name:khrushchev-nikita-s, name:wu-xiuquan, a:place:east-berlin, a:polity:cs, name:tito-josip-broz]
   - id: cal.1963-01-18.china
     when: Jan. 18
@@ -6109,7 +6128,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 245: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1743–44: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 241: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 241: 2'
     tags: [polity:prc, vis:only:prc, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-19.china-leadership-5
@@ -6781,7 +6800,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 527: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 349–50: 1'
         - 'w.zhou-enlai-waijiao-huodong 350: 1'
-        - 'w.chen-yi-nianpu 954: ?'
+        - 'w.chen-yi-nianpu 954: 2'
     tags: [polity:prc, polity:np, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+np, name:tulsi-giri, a:place:shanghai, a:polity:np, a:polity:prc, a:place:colombo]
     time_zone: Asia/Shanghai
   - id: cal.1963-01-22.china-leadership-4
@@ -6849,13 +6868,13 @@ entries:
     src:
       c: de06e96d
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d125: ?'
         - 'w.chang-friends-and-enemies 237: 2, 3, 4'
         - 'via x.1963-01-22.hilsman-remarks-directors-meeting: 2, 3, 4'
         - 'w.qian-xiangli-lishi-de-bianju 355: 3'
         - 'w.qian-xiangli-lishi-de-bianju 446: 3'
         - 'w.beschloss-crisis-years 576: 5'
         - 'w.luthi-sino-soviet-split 254: 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d125: 2, 3, 6'
     tags: [polity:us, vis:only:us, name:kennedy-john-f, name:hilsman-roger, a:polity:us, a:polity:ussr, a:polity:prc]
   - id: cal.1963-01-22.china-leadership-6
     when: Jan. 22
@@ -7956,9 +7975,9 @@ entries:
       rows:
         - 'https://static.case.law/f2d/320/case-pdfs/0611-01.pdf: 1, 2'
         - 'w.sorensen-kennedy 488: 1'
-        - 'w.civil-rights-commission-hearings-1963 173–74: ?'
-        - 'w.civil-rights-commission-hearings-1963 311: ?'
-        - 'w.civil-rights-rules-hearings-hr-7152 442: ?'
+        - 'w.civil-rights-commission-hearings-1963 173–74: 1'
+        - 'w.civil-rights-commission-hearings-1963 311: 1'
+        - 'w.civil-rights-rules-hearings-hr-7152 442: 2'
     tags: [name:gantt-harvey-b]
     short: Gantt at Clemson
     time_range:
@@ -7967,6 +7986,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '1'
+        witness: w.civil-rights-commission-hearings-1963
+        reads: Pollak puts the admission in February, not Jan. 28
+        at: '311'
   - id: cal.1963-01-28.rules
     when: Jan. 28
     date: '1963-01-28'
@@ -8154,16 +8178,21 @@ entries:
     when: Jan. 29
     date: '1963-01-29'
     thread: school-aid
-    c: 'Education message. One omnibus bill, the National Education Improvement Act: college loans, facilities, and fellowships;{1} $1.5 billion over four years for public schools; vocational and adult education, libraries.{2}'
+    c: 'Education message.{3} One omnibus bill, the National Education Improvement Act: college loans, facilities, and fellowships;{4} $1.5 billion over four years for public schools;{5} vocational and adult education, libraries.{6}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
     n: 'Special Message to the Congress on Education, [1963 Pub. Papers 105](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=163) (Jan. 29, 1963). [[w.sundquist-politics-and-policy]], 206–07 (the omnibus bill; $1.5 billion over four years for the public schools); [[w.graham-uncertain-triumph]], 44–45 (the omnibus bill, H.R. 3000 and S. 580; aid "selective, stimulative and, where possible, transitional"); [[w.cq-weekly-report]], Nov. 1, 1963, 1871 (the omnibus request). [[w.cq-weekly-report]], Nov. 8, 1963, 1902 (the library request). To check: [[w.mcandrews-broken-ground]]; [[w.munger-national-politics-and-federal]]. See [[cal.1962-02-06.school-aid]].'
     src:
       c: 1588bcd7
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=163: 1, 2'
-        - 'w.sundquist-politics-and-policy 206–07: 1, 2'
-        - 'w.graham-uncertain-triumph 44–45: 1'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1871: ?'
-        - 'w.cq-weekly-report Nov. 8, 1963, 1902: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=163: 3, 4, 5, 6'
+        - 'w.sundquist-politics-and-policy 206–07: 3, 4, 5, 6'
+        - 'w.graham-uncertain-triumph 44–45: 3, 4'
+        - 'w.cq-weekly-report Nov. 1, 1963, 1871: 4'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1902: 6'
     tags: [name:kennedy-john-f]
     short: the omnibus bill
     time_range:

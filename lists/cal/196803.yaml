@@ -259,16 +259,19 @@ entries:
     date: '1968-03-02'
     thread: vietnam-205000
     also: [defense-clifford]
-    c: 'The Clifford task force''s first meeting, on a draft memorandum from Gelb''s staff in International Security Affairs: more troops alone will not gain the objectives; the enemy will match them;{1} "total Americanization."{2} Clifford''s questions to the military: will 205,000 do it?{3} No assurance.{4}'
+    c: 'The Clifford task force''s first meeting, on a draft memorandum from Gelb''s staff in International Security Affairs: more troops alone will not gain the objectives;{5} the enemy will match them;{6} "total Americanization."{2} Clifford''s questions to the military: will 205,000 do it?{3} No assurance.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[FRUS 1964–68, VI, doc. 100](https://history.state.gov/historicaldocuments/frus1964-68v06/d100) (the editorial note). [[w.clifford-counsel-to-the-president-2]], 493–94 (Clifford''s questions, by his account; no record of them); [[w.bernstein-guns-or-butter]], 479 (Clifford''s questions to Wheeler and their answers); [[w.zaroulis-who-spoke-up]], 159 (Clifford, the new Secretary of Defense, makes his own study of the request for 206,000 more troops; the Pentagon''s "hidden doves"; undated); [[w.witcover-resurrection-of-richard-nixon]], 276–78 (task force; the military''s request, "in the aftermath of Tet"). Check: the figure. Witcover gives 206,000 more troops, bringing the American presence to "more than 714,000" (276); this entry has 205,000. See [[cal.1968-02-28.vietnam-205000]]. Names: Clifford, Gelb.'
     src:
       c: dd334894
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d100: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d100: 5, 6'
         - 'w.clifford-counsel-to-the-president-2 493–94: 2, 3'
         - 'w.bernstein-guns-or-butter 479: 3, 4'
-        - 'w.zaroulis-who-spoke-up 159: ?'
-        - 'w.witcover-resurrection-of-richard-nixon 276–78: ?'
+        - 'w.zaroulis-who-spoke-up 159: 5'
+        - 'w.witcover-resurrection-of-richard-nixon 276–78: 5'
     tags: [name:clifford-clark, name:gelb-leslie-h]
     time_range:
       - 1968-03-02T14:00Z
@@ -276,6 +279,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '3'
+        witness: w.zaroulis-who-spoke-up
+        reads: 206,000 troops
+        at: '159'
   - id: cal.1968-03-02.elections-1968
     when: Mar. 2
     date: '1968-03-02'
@@ -604,7 +612,7 @@ entries:
         - 'w.mann-walls-of-jericho 491: 1'
         - 'w.kotz-judgment-days 391: 1'
         - 'w.bernstein-guns-or-butter 499: 1'
-        - 'w.johnson-white-house-diary 634: ?'
+        - 'w.johnson-white-house-diary 634: 1'
     tags: [name:dirksen-everett]
     short: cloture on the substitute
     time_range:
@@ -617,30 +625,32 @@ entries:
     place: washington
     thread: black-nationalism
     also: [king, intelligence]
-    c: 'The FBI''s counterintelligence program against black nationalist groups widened from twenty-three field offices to forty-one. Goals: to prevent a coalition of the groups, which might, Hoover''s airtel holds, be the first step to a real "Mau Mau";{1} to prevent the rise of a "messiah" who could "unify, and electrify," the movement: Malcolm X might have been one, King could be if he abandoned nonviolence for black nationalism, Carmichael and Elijah Muhammad also named;{2} to prevent violence, the groups'' "respectability" and their growth among the young.{3} All offices to answer within 30 days;{5} headquarters to approve operations.{6}'
+    c: 'The FBI''s counterintelligence program against black nationalist groups widened from twenty-three field offices to forty-one.{7} Goals: to prevent a coalition of the groups, which might, Hoover''s airtel holds, be the first step to a real "Mau Mau";{8} to prevent the rise of a "messiah" who could "unify, and electrify," the movement: Malcolm X might have been one, King could be if he abandoned nonviolence for black nationalism, Carmichael and Elijah Muhammad also named;{2} to prevent violence, the groups'' "respectability" and their growth among the young.{3} All offices to answer within 30 days;{5} headquarters to approve operations.{6}'
     cut_from:
       '5': '4'
       '6': '4'
+      '7': '1'
+      '8': '1'
     n: '[[w.sen-church-final-report-book-iii]], 21–22; [[w.sen-church-final-report-book-ii]], 71, 87–88; [[w.sen-church-final-report-book-ii]], 177; [[w.sen-church-final-report-book-ii]], 12 n.70; [[w.sen-church-final-report-book-ii]], 223 & n.81; [[w.sen-church-final-report-book-iii]], 477 n.402; [[w.garrow-fbi-and-martin-luther]], 187. Director to SAC, Albany, Mar. 4, 1968 (facsimile in [[w.churchill-cointelpro-papers]], 108–11). [[w.branch-at-canaans-edge]], 708–9 (eighteen offices added to the twenty-three; "prevent the rise of a ''messiah''"); [[w.kotz-judgment-days]], 387 (the "messiah," King among those named); [[w.hsca-final-report]], 409; [[w.churchill-cointelpro-papers]], 108–12 (108–11 the airtel in facsimile); [[w.sen-church-final-report-book-iii]], 180; [[w.sen-church-final-report-book-iii]], 21–22. Made public: the Church Committee, *Supplementary Detailed Staff Reports on Intelligence Activities and the Rights of Americans*, Book III (1976). Check: Kotz dates the expansion February 1968 (386–87). Check: the House committee has 44 field offices. Check: [[w.churchill-cointelpro-papers]], 149, facsimile of May 14, 1970, has the program grow from 27 to 42 field divisions. To check: Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 6 (cited by [[w.branch-at-canaans-edge]], 708); Hoover to SAC, Albany, and forty SACs, March 3, 1968, FBNH-17, p. 3 (cited by [[w.branch-at-canaans-edge]], 709); [[w.mcknight-last-crusade]], 96 (cited by [[w.branch-at-canaans-edge]], 709); [[w.carson-in-struggle]], 260–62 (cited by [[w.branch-at-canaans-edge]], 709); [[w.powers-secrecy-and-power]], 425–26 (cited by [[w.branch-at-canaans-edge]], 709); [[w.oreilly-racial-matters-the-fbis]], 80–86 (cited by [[w.branch-at-canaans-edge]], 709); Memorandum, FBI Headquarters to the field offices, Mar. 4, 1968 (cited by [[w.sen-church-final-report-book-iii]], 21–22). See [[cal.1967-08-25.black-nationalism]]. Names: Carmichael, Hoover, King, Malcolm X, Elijah Muhammad.'
     src:
       c: ecb3d135
       rows:
-        - 'w.sen-church-final-report-book-iii: 1, 2, 3'
-        - 'w.branch-at-canaans-edge 708–9: ?'
-        - 'via x.1968-03-03.hoover-to-sac-albany-and-forty: 1, 2, 3'
-        - 'via x.1968-03-03.hoover-to-sac-albany-and-forty-2: 1, 2, 3'
+        - 'w.sen-church-final-report-book-iii: 7, 8, 2, 3'
+        - 'via x.1968-03-03.hoover-to-sac-albany-and-forty: 7, 8, 2, 3'
+        - 'via x.1968-03-03.hoover-to-sac-albany-and-forty-2: 7, 8, 2, 3'
         - 'w.kotz-judgment-days 387: 2'
         - 'w.hsca-final-report 409: 5, 6'
-        - 'w.churchill-cointelpro-papers 108–12: 1, 2'
-        - 'w.sen-church-final-report-book-iii 180: 1, 2, 3, 5, 6'
-        - 'w.sen-church-final-report-book-iii 21–22: 1, 2, 3, 5, 6'
+        - 'w.churchill-cointelpro-papers 108–12: 7, 8, 2'
+        - 'w.sen-church-final-report-book-iii 180: 7, 8, 2, 3, 5, 6'
+        - 'w.sen-church-final-report-book-iii 21–22: 7, 8, 2, 3, 5, 6'
         - 'via w.hsca-final-report 409 n.7: 5'
-        - 'w.sen-church-final-report-book-ii 71, 87–88: 1, 2, 3, 5, 6'
-        - 'w.sen-church-final-report-book-ii 177: 1, 2, 3, 5, 6'
+        - 'w.sen-church-final-report-book-ii 71, 87–88: 7, 8, 2, 3, 5, 6'
+        - 'w.sen-church-final-report-book-ii 177: 7, 8, 2, 3, 5, 6'
         - 'w.sen-church-final-report-book-ii 12 n.70: 2'
-        - 'w.sen-church-final-report-book-ii 223 & n.81: 1, 2, 3, 5, 6'
-        - 'w.sen-church-final-report-book-iii 477 n.402: 1, 2, 3, 5, 6'
-        - 'w.garrow-fbi-and-martin-luther 187: 1, 2, 3, 5, 6'
+        - 'w.sen-church-final-report-book-ii 223 & n.81: 7, 8, 2, 3, 5, 6'
+        - 'w.sen-church-final-report-book-iii 477 n.402: 7, 8, 2, 3, 5, 6'
+        - 'w.garrow-fbi-and-martin-luther 187: 7, 8, 2, 3, 5, 6'
+        - 'w.branch-at-canaans-edge 708–9: 7, 2'
     gloss:
       title: Commentary
       text:
@@ -680,21 +690,24 @@ entries:
     date: '1968-03-04'
     thread: king-poor-peoples
     also: [civil-disorders-kerner]
-    c: 'King on the Kerner report: its finding that white racism is the root of the riots "an important confession of a harsh truth."{1} The campaign''s first phase "a lobby-in against Congress" from its return, Apr. 22; three caravans, from Milwaukee, Boston and Mississippi, by car, foot and mule cart, in Washington early in May.{2} He calls the report "a physician''s warning of approaching death [of American society] with a prescription to life": every American to administer the remedy without regard for cost or delay. Black leaders generally feel vindicated.{3}'
+    c: 'King on the Kerner report: its finding that white racism is the root of the riots "an important confession of a harsh truth."{1} The campaign''s first phase "a lobby-in against Congress" from its return, Apr. 22;{4} three caravans, from Milwaukee, Boston and Mississippi, by car, foot and mule cart, in Washington early in May.{5} He calls the report "a physician''s warning of approaching death [of American society] with a prescription to life": every American to administer the remedy without regard for cost or delay. Black leaders generally feel vindicated.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.garrow-bearing-the-cross]], 600; [[w.branch-at-canaans-edge]], 707 (the "mule train" of three thousand; "in one or two instances we are stronger than they are"); [[w.kotz-judgment-days]], 392 (dissuaded only if the President and Congress adopt the recommendations); [[w.hsca-final-report]], 277; [[w.hsca-final-report]], 277 (Mar. 4, on the report). To check: King, "Statement . . .," Mar. 4, 1968, King Papers, King Center; SCLC Papers, box 122; [*New York Times*, Mar. 5, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/05/issue.html), at 28; *Atlanta Constitution*, Mar. 5, 1968, at 3 (cited by [[w.garrow-bearing-the-cross]], 600 n.29); [*New York Times*, March 5, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/05/issue.html), p (cited by [[w.branch-at-canaans-edge]], 707); [*New York Times*, March 4, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/04/issue.html), p (cited by [[w.branch-at-canaans-edge]], 707). See [[cal.1967-12-04.king]]. Names: King.'
     src:
       c: 5e5e18b6
       rows:
-        - 'w.garrow-bearing-the-cross 600: 1, 2'
-        - 'via w.garrow-bearing-the-cross 600 n.29a: 1, 2'
-        - 'via w.garrow-bearing-the-cross 600 n.29b: 1, 2'
-        - 'w.branch-at-canaans-edge 707: ?'
-        - 'via x.1968-03-05.new-york-times-march-5-1968: 1, 2'
-        - 'via x.1968-03-04.new-york-times-march-4-1968: 1, 2'
+        - 'w.garrow-bearing-the-cross 600: 1, 4, 5'
+        - 'via w.garrow-bearing-the-cross 600 n.29a: 1, 4, 5'
+        - 'via w.garrow-bearing-the-cross 600 n.29b: 1, 4, 5'
+        - 'via x.1968-03-05.new-york-times-march-5-1968: 1, 4, 5'
+        - 'via x.1968-03-04.new-york-times-march-4-1968: 1, 4, 5'
         - 'w.kotz-judgment-days 392: 1'
         - 'via x.1968-03-05.nyt-p28-king-kerner: 1'
         - 'w.hsca-final-report 277: 3'
         - 'w.hsca-final-report 277: ?'
+        - 'w.branch-at-canaans-edge 707: 5'
     tags: [name:king-martin-luther-jr, a:place:milwaukee, a:place:boston, a:place:mississippi, a:place:washington]
   - id: cal.1968-03-04.legislatures
     when: Mar. 4
@@ -1589,9 +1602,9 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt5/pdf/GPO-CRECB-1968-pt5-2-1.pdf#page=14: 1, 2, 3'
         - 'w.mann-grand-delusion 582–85: 1, 2, 3'
         - 'via w.mann-grand-delusion 584 n.34: 1, 2, 3'
-        - 'w.woods-j-william-fulbright-vietnam 164: ?'
-        - 'w.woods-fulbright 472: ?'
         - 'w.zaroulis-who-spoke-up 155: 2'
+        - 'w.woods-j-william-fulbright-vietnam 164: 1'
+        - 'w.woods-fulbright 472: 2'
     tags: [name:fulbright-j-william, name:case-clifford-p, name:church-frank, name:hatfield-mark-o, name:tower-john-g, name:mansfield-mike, a:place:gulf-of-tonkin, a:polity:rvn]
     time_range:
       - 1968-03-07T19:00Z
@@ -2564,11 +2577,16 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 846–47: 1, 2, 3, 4'
         - 'via w.schlesinger-robert-kennedy-and-his 847 n.27: 3'
         - 'w.palermo-in-his-own-right 226: 1'
-        - 'w.guthman-we-band-of-brothers 325–26: ?'
         - 'w.thomas-robert-kennedy 359: 1, 2, 4'
         - 'via w.thomas-robert-kennedy 359 n.im-going-to-do-it: 4'
         - 'w.witcover-85-days 61–62: 1'
+        - 'w.guthman-we-band-of-brothers 325–26: 4'
     tags: [name:kennedy-robert-f, name:chavez-cesar, name:mccarthy-eugene-j, state:ca, a:place:delano]
+    variants:
+      - unit: '4'
+        witness: w.guthman-we-band-of-brothers
+        reads: told Guthman at Los Angeles on the way out
+        at: 325–26
   - id: cal.1968-03-10.robert-kennedy-2
     when: Mar. 10
     date: '1968-03-10'
@@ -2868,23 +2886,26 @@ entries:
     place: washington
     thread: vietnam
     also: [congress]
-    c: 'Rusk before Foreign Relations on the foreign aid bill, televised; questioned on the war, the troop request, and the resolution (Check the hours and the words).{1} Fulbright opens: more than ever convinced that the strategy is wrong.{2} Rusk, on reports of more troops: "it was not right to speculate on new numbers." Asked whether Congress will be consulted, he says Johnson has consulted it more than any President of the century; "appropriate members of Congress" would be consulted on more troops.{3} Church and Symington give their worries; Pell raises the "moral" question, and Rusk shows anger.{4}'
+    c: 'Rusk before Foreign Relations on the foreign aid bill, televised;{5} questioned on the war, the troop request, and the resolution (Check the hours and the words).{6} Fulbright opens: more than ever convinced that the strategy is wrong.{2} Rusk, on reports of more troops: "it was not right to speculate on new numbers." Asked whether Congress will be consulted, he says Johnson has consulted it more than any President of the century; "appropriate members of Congress" would be consulted on more troops.{3} Church and Symington give their worries; Pell raises the "moral" question, and Rusk shows anger.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: 'Daily Digest, [114 Cong. Rec. D90](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=88), [114 Cong. Rec. D92](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=90). [*New York Times*, Mar. 12, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/12/issue.html); [Mar. 13, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html). [[w.longley-lbjs-1968]], 75 (the two days, televised; the question of a partial cessation); [[w.woods-j-william-fulbright-vietnam]], 164–65 (televised; Rusk: "it was not right to speculate on new numbers"; Congress consulted more than by any President of the century); [[w.woods-fulbright]], 473 (Fulbright''s opening; Rusk: "not right to speculate on new numbers"); [[w.zaroulis-who-spoke-up]], 156–57 (Mar. 11–12: Rusk before Foreign Relations for the first time in two years, televised; "appropriate members of Congress" to be consulted on more troops; Church, Symington; Pell on the "moral" question; Fulbright afterward: "He never did answer us"); [[w.clifford-counsel-to-the-president-2]], 501 (Mar. 11, two days of previously scheduled, nationally televised testimony on Vietnam before the Senate Foreign Relations Committee; Rusk, under a heavy barrage from Senators of both parties, "performed superbly"; not the foreign aid bill, the troop request or the resolution). [[w.mann-grand-delusion]], 587–88 (Mundt, Symington, Case; "from A to Z"). [[w.rusk-as-i-saw-it-1990]], 478. See [[cal.1968-03-06.vietnam]]. Names: Rusk, Fulbright, Church, Symington, Pell. Check: Rusk gives nearly twelve hours over the two days, not a word of it on foreign aid ([[w.rusk-as-i-saw-it-1990]], 478). The time is the first day''s: "Monday morning" ([[w.woods-fulbright]], 473).'
     src:
       c: a42a801c
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=88: 1'
-        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/12/issue.html: 1'
-        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html: 1'
-        - 'w.longley-lbjs-1968 75: 1'
-        - 'w.mann-grand-delusion 587–88: 1'
-        - 'w.rusk-as-i-saw-it-1990 478: 1'
-        - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
-        - 'via x.1968-03-11.troop-issue-still-open-star: 1'
-        - 'w.clifford-counsel-to-the-president-2 501: ?'
-        - 'w.woods-j-william-fulbright-vietnam 164–65: 1, 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=88: 5, 6'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/12/issue.html: 5, 6'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html: 5, 6'
+        - 'w.longley-lbjs-1968 75: 5, 6'
+        - 'w.mann-grand-delusion 587–88: 5, 6'
+        - 'w.rusk-as-i-saw-it-1990 478: 5, 6'
+        - 'via x.1984.rusk-interviews-with-richard-rusk: 5, 6'
+        - 'via x.1968-03-11.troop-issue-still-open-star: 5, 6'
+        - 'w.woods-j-william-fulbright-vietnam 164–65: 5, 6, 2, 3'
         - 'w.woods-fulbright 473: 2, 3'
         - 'w.zaroulis-who-spoke-up 156–57: 3, 4'
+        - 'w.clifford-counsel-to-the-president-2 501: 5'
     tags: [name:rusk-dean, name:fulbright-j-william, name:church-frank, name:symington-william-s, name:pell-claiborne-d, ok:note-substance]
     time_range:
       - 1968-03-11T11:00Z
@@ -2925,7 +2946,7 @@ entries:
         - 'via x.1968-03-12.new-york-times-march-12-1968: 1, 2'
         - 'via x.1968-03-05.new-york-times-march-5-1968-2: 1, 2'
         - 'via x.1968-02-28.new-york-times-feb-28-1968-2: 1, 2'
-        - 'w.bernstein-guns-or-butter 499: ?'
+        - 'w.bernstein-guns-or-butter 499: 1'
     tags: [name:johnson-lyndon-b]
     time_range:
       - 1968-03-11T17:00Z
@@ -2986,8 +3007,13 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d120: 1, 2, 3'
         - 'w.johnson-vantage-point 405: 2, 4'
-        - 'w.drea-mcnamara-clifford-and-the-2011 188: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 188: 1, 4'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:clifford-clark, name:nitze-paul, name:wheeler-earle, name:taylor-maxwell, name:helms-richard, name:rostow-walt-w, name:westmoreland-william]
+    variants:
+      - unit: '4'
+        witness: w.drea-mcnamara-clifford-and-the-2011
+        reads: Johnson that evening for 30,000
+        at: '188'
   - id: cal.1968-03-11.elections-1968
     when: Mar. 11
     date: '1968-03-11'
@@ -3041,18 +3067,23 @@ entries:
       c: 686ca234
       rows:
         - 'w.chester-american-melodrama 121: 1, 2, 3'
-        - 'w.white-making-of-the-president-1969 161–62: ?'
-        - 'w.shesol-mutual-contempt 418–19: ?'
         - 'via x.1968-03.robert-kennedys-offices-account-of-the-sorensen: 2'
         - 'via x.1968-03.the-white-house-account-of-the-clifford-meeting: 3'
-        - 'w.sorensen-counselor 455–56: ?'
-        - 'w.obrien-no-final-victories 218: ?'
-        - 'w.witcover-85-days 62–64: ?'
+        - 'w.white-making-of-the-president-1969 161–62: 2'
+        - 'w.shesol-mutual-contempt 418–19: 1, 2'
+        - 'w.sorensen-counselor 455–56: 1, 2'
+        - 'w.obrien-no-final-victories 218: 1, 2'
+        - 'w.witcover-85-days 62–64: 1, 2'
     tags: [name:sorensen-theodore-c, name:johnson-lyndon-b, name:pierson-devier]
     time_range:
       - 1968-03-11T22:00Z
       - 1968-03-12T05:00Z
     time_zone: America/New_York
+    variants:
+      - unit: '1'
+        witness: w.sorensen-counselor
+        reads: in the small study, not the Oval Office
+        at: 455–56
   - id: cal.1968-03-11.elections-1968-2
     when: Mar. 11
     date: '1968-03-11'
@@ -3724,10 +3755,10 @@ entries:
         - 'w.cq-weekly-report Aug. 16, 1968, 2187: 1, 2, 3, 4'
         - 'w.shesol-mutual-contempt 418: 1'
         - 'w.thomas-robert-kennedy 360: 1'
-        - 'w.goodwin-remembering-america 517: ?'
         - 'w.schlesinger-journals 281–82: 4'
         - 'w.witcover-85-days 68, 72: 5, 6'
         - 'w.witcover-resurrection-of-richard-nixon 262: 1'
+        - 'w.goodwin-remembering-america 517: 1, 5'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, name:mccarthy-eugene-j, name:kennedy-edward-m, ok:note-substance, a:place:washington, a:place:wisconsin]
     variants:
       - unit: '1'
@@ -3916,7 +3947,7 @@ entries:
         - 'w.thomas-robert-kennedy 359-60: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 849: 1'
         - 'w.goodwin-remembering-america 516–17: 2'
-        - 'w.witcover-85-days 67: ?'
+        - 'w.witcover-85-days 67: 1'
     tags: [name:kennedy-robert-f, name:mccarthy-eugene-j, name:goodwin-richard-n]
     variants:
       - unit: '1'
@@ -4093,8 +4124,8 @@ entries:
         - 'w.mann-grand-delusion 596: 2'
         - 'via w.mann-grand-delusion 596 n.27: 2'
         - 'w.clifford-counsel-to-the-president-2 502: 1'
-        - 'w.berman-lyndon-johnsons-war 186–87: ?'
         - 'w.barrett-uncertain-warriors 136: 2'
+        - 'w.berman-lyndon-johnsons-war 186–87: 2'
     tags: [name:acheson-dean-g, name:johnson-lyndon-b]
     time_range:
       - 1968-03-14T14:00Z
@@ -4139,10 +4170,10 @@ entries:
         - 'w.humphrey-education-of-a-public-1976 363–64: 1, 2'
         - 'w.barrett-uncertain-warriors 138: 1, 2'
         - 'w.sorensen-counselor 457–58: 2'
-        - 'w.witcover-85-days 76–80: ?'
         - 'w.clifford-counsel-to-the-president-2 503: 3'
         - 'w.witcover-85-days 77: 3'
         - 'w.clifford-counsel-to-the-president-2 504: 4'
+        - 'w.witcover-85-days 76–80: 1, 3, 2'
     tags: [name:kennedy-robert-f, name:sorensen-theodore-c, name:clifford-clark, name:johnson-lyndon-b, name:daley-richard-j]
     short: the commission offer refused
     time_zone: America/New_York
@@ -4569,8 +4600,17 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d130: 1, 2, 3'
         - 'w.johnson-vantage-point 406–7: 2, 4'
-        - 'w.drea-mcnamara-clifford-and-the-2011 188: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 188: 2, 3'
     tags: [name:johnson-lyndon-b, name:clifford-clark, name:rusk-dean, name:wheeler-earle, name:nitze-paul, name:fortas-abe, name:taylor-maxwell, name:rostow-walt-w, name:fowler-henry-h]
+    variants:
+      - unit: '2'
+        witness: w.drea-mcnamara-clifford-and-the-2011
+        reads: about 85,000 reservists
+        at: '188'
+      - unit: '3'
+        witness: w.drea-mcnamara-clifford-and-the-2011
+        reads: 36,600 men
+        at: '188'
   - id: cal.1968-03-15.vietnam-205000-2
     when: Mar. 15
     date: '1968-03-15'
@@ -4584,10 +4624,10 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d131: 1, 2'
         - 'w.johnson-vantage-point 408: 2, 3'
-        - 'w.berman-lyndon-johnsons-war 187–88: ?'
         - 'w.barrett-uncertain-warriors 140–41: 3'
-        - 'w.mann-grand-delusion 596: ?'
-        - 'w.witcover-resurrection-of-richard-nixon 278: ?'
+        - 'w.berman-lyndon-johnsons-war 187–88: 1'
+        - 'w.mann-grand-delusion 596: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 278: 2'
     tags: [name:goldberg-arthur-j, name:rusk-dean, name:johnson-lyndon-b, name:clifford-clark, a:place:new-york-city, a:place:hanoi]
   - id: cal.1968-03-15.economy-surcharge
     when: Mar. 15
@@ -4687,9 +4727,9 @@ entries:
         - 'w.thomas-robert-kennedy 360: 1'
         - 'via w.thomas-robert-kennedy 360 n.drafting-announcement-speech: 1'
         - 'via w.schlesinger-robert-kennedy-and-his 854 n.49: 1, 2, 4, 5, 6, 7'
-        - 'w.witcover-85-days 84–85: ?'
         - 'w.schlesinger-robert-kennedy-and-his 854–57: 1, 2, 4, 5, 6, 7, 8'
         - 'w.schlesinger-journals 282–83: 4, 9'
+        - 'w.witcover-85-days 84–85: 1, 4'
     tags: [name:kennedy-robert-f, name:sorensen-theodore-c, name:dutton-frederick-g, name:schlesinger-arthur-m-jr, name:vanden-heuvel-william-j, name:walinsky-adam, name:greenfield-jeff, name:lowenstein-allard, name:kennedy-edward-m, name:lowell-robert, ok:note-substance, a:place:hickory-hill, a:place:green-bay, name:stevens-george-jr, name:mccarthy-eugene-j]
     variants:
       - unit: '2'
@@ -4992,17 +5032,20 @@ entries:
     date: '1968-03-16'
     place: son-my-my-lai
     thread: vietnam
-    c: Quảng Ngãi Province.{1} Charlie Company, 1st Battalion, 20th Infantry, of the Americal Division's Task Force Barker, in the hamlets of Sơn Mỹ village, Mỹ Lai 4 among them, kills some 350 to 500 unarmed villagers, most of them women, children and old men;{2} Calley's platoon among the first. Thompson, an Army helicopter pilot, lands between the soldiers and a group of villagers.{3} The task force reports 128 of the enemy killed.{4}
+    c: Quảng Ngãi Province.{1} Charlie Company, 1st Battalion, 20th Infantry, of the Americal Division's Task Force Barker, in the hamlets of Sơn Mỹ village, Mỹ Lai 4 among them, kills some 350 to 500 unarmed villagers, most of them women, children and old men;{2} Calley's platoon among the first.{5} Thompson, an Army helicopter pilot, lands between the soldiers and a group of villagers.{6} The task force reports 128 of the enemy killed.{4}
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[[w.peers-report-of-the-dept]], [2-1 to 2–4](https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf#page=29) (the Library of Congress''s copy) (the operation of Mar. 16 by Task Force Barker, of the Americal Division''s 11th Brigade, in Sơn Mỹ; C/1-20 Infantry in Mỹ Lai (4); the dead almost all old men, women and children; Thompson''s complaints). [[w.branch-at-canaans-edge]], 713–15 (Thompson''s helicopter; the *New York Times*, Mar. 17, "128 enemy soldiers"); [[w.macv-command-history-1968]], 1038 (MACV''s chronology records the day as Task Force Barker''s one-day search-and-destroy operation in Muscatine nine kilometers northeast of Quảng Ngãi city: 128 of the enemy killed, six weapons taken; friendly, two killed and ten wounded); [[w.zaroulis-who-spoke-up]], 159 (Mar. 16: a company searching for Viet Cong in the Mekong Delta comes upon Mỹ Lai; the report to Westmoreland''s headquarters: 128 Viet Cong killed, three weapons captured); [[w.witcover-resurrection-of-richard-nixon]], 263 (Mỹ Lai; the day; the killing of old men and women, children and babies). Made public: Ridenhour''s letter to members of Congress, Mar. 29, 1969; the Army''s charge against Calley, Sept. 1969; Hersh''s story for the Dispatch News Service, Nov. 13, 1969. To check: [[w.hersh-my-lai-4]]; [[w.hersh-cover-up]]; [[w.bilton-four-hours-in-my]]; [[w.belknap-vietnam-war-on-trial]]; [[w.angers-forgotten-hero-of-my]]; [[w.allison-my-lai]]; [[w.jones-my-lai]]; [[w.langguth-our-vietnam]], 495–502, 579–80 (cited by [[w.branch-at-canaans-edge]], 714); [[w.appy-patriots]], 343–53 (cited by [[w.branch-at-canaans-edge]], 714); [*New York Times*, March 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/17/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 715). Names: Calley, Thompson. Check: Peers, 2–3, has at least 175–200 killed by C Company in Mỹ Lai (4), the CID''s estimates over 400 in all of Sơn Mỹ.'
     src:
       c: 6a728f8f
       rows:
         - 'https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf#page=29: 1, 2'
-        - 'w.branch-at-canaans-edge 713–15: ?'
-        - 'via x.1968-03-17.new-york-times-march-17-1968: 1, 2, 3, 4'
+        - 'via x.1968-03-17.new-york-times-march-17-1968: 1, 2, 5, 6, 4'
         - 'w.macv-command-history-1968 1038: 1, 4'
-        - 'w.zaroulis-who-spoke-up 159: ?'
         - 'w.witcover-resurrection-of-richard-nixon 263: 2'
+        - 'w.branch-at-canaans-edge 713–15: 6, 4'
+        - 'w.zaroulis-who-spoke-up 159: 4'
     tags: [name:calley-william-l-jr, name:thompson-hugh-jr, place:son-my-my-lai, a:place:quang-ngai]
     short: Mỹ Lai
     variants:
@@ -5010,6 +5053,10 @@ entries:
         witness: w.lich-su-khang-chien-chong-my
         reads: 'Sơn Mỹ village, Tịnh Khê commune, Sơn Tịnh district: from 6 a.m. to noon nearly 200 American soldiers of the 11th Brigade, Americal Division, under Colonel Henderson, landed with air and artillery support, kill 501 people, 182 of them women (17 pregnant), 173 children (56 infants under five months) and 60 over sixty'
         at: V, 172
+      - unit: '1'
+        witness: w.zaroulis-who-spoke-up
+        reads: in the Mekong Delta
+        at: '159'
   - id: cal.1968-03-16.vietnam-2
     when: Mar. 16
     date: '1968-03-16'
@@ -5031,18 +5078,22 @@ entries:
     place: washington
     thread: economy-gold
     also: [trade]
-    c: 'Washington. The central bank governors of the seven gold pool countries: gold to pass only among monetary authorities at $35; none sold to the market, none bought from it;{1} $4 billion in credits for Britain.{2} France has reservations on some of the terms.{3}'
+    c: 'Washington.{4} The central bank governors of the seven gold pool countries: gold to pass only among monetary authorities at $35;{5} none sold to the market, none bought from it;{6} $4 billion in credits for Britain.{2} France has reservations on some of the terms.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
     n: '[Johnson with Fowler and Martin, 3:40 p.m., Mar. 17](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-henry-fowler-and-william-mcc-martin-march-17), Conversation WH6803-02-12819 (Miller Center). [[w.gavin-gold-dollars-and-power]], 180–81; [[w.zelizer-fierce-urgency-of-now]], 288 (the agreement of the weekend; the markets reopened Mar. 18, the outflow slowed); [[w.meltzer-history-of-the-federal]], 536 & n.76 (the meeting in Washington; gold among the monetary authorities from their stocks, the rest at the market''s price); [[w.schwartz-lyndon-johnson-and-europe]], 202–03 (the Washington meeting of the gold pool countries over the weekend, Carli''s two-tier market: central banks supplied at $35, governments not to buy gold for official purposes and sell it on the private market, more support for sterling; not the seven, the governors, the day or the $4 billion); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 17, 1968 (the central banks on the dollar, convertibility and gold speculation). Check: the chronology of the Lettres dates a Washington meeting ending the gold pool to Feb. 16–17. See [[cal.1968-03-14.economy]]. Names: Fowler, Martin, Johnson.'
     src:
       c: 6917b2f1
       rows:
-        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-henry-fowler-and-william-mcc-martin-march-17: 1, 2'
-        - 'w.gavin-gold-dollars-and-power 180–81: 1, 2'
-        - 'via w.gavin-gold-dollars-and-power 181 n.40: 1, 2'
-        - 'w.zelizer-fierce-urgency-of-now 288: ?'
-        - 'w.meltzer-history-of-the-federal 536 & n.76: 1'
-        - 'w.schwartz-lyndon-johnson-and-europe 202–03: ?'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-henry-fowler-and-william-mcc-martin-march-17: 4, 5, 6, 2'
+        - 'w.gavin-gold-dollars-and-power 180–81: 4, 5, 6, 2'
+        - 'via w.gavin-gold-dollars-and-power 181 n.40: 4, 5, 6, 2'
+        - 'w.meltzer-history-of-the-federal 536 & n.76: 4, 5, 6'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 17, 1968: 3'
+        - 'w.zelizer-fierce-urgency-of-now 288: 5'
+        - 'w.schwartz-lyndon-johnson-and-europe 202–03: 4, 5, 6'
     tags: [name:fowler-henry-h, name:martin-william-mcchesney-jr, name:johnson-lyndon-b, a:place:washington, a:polity:uk, a:polity:fr]
   - id: cal.1968-03-16.vietnam-205000
     when: Mar. 16
@@ -5066,18 +5117,23 @@ entries:
     place: green-bay
     thread: elections-1968
     also: [robert-kennedy-campaign]
-    c: Green Bay, Wis., about 2 a.m.{1} Edward Kennedy, through Blair Clark and Goodwin, with McCarthy, to propose a joint campaign; McCarthy wants no help in Wisconsin, will not look at the plan, proposes Robert Kennedy enter Louisiana, Florida and West Virginia.{2} Forty-five minutes. By Abigail McCarthy's and Edward Kennedy's accounts.{3}
+    c: Green Bay, Wis., about 2 a.m.{1} Edward Kennedy, through Blair Clark and Goodwin, with McCarthy, to propose a joint campaign;{4} McCarthy wants no help in Wisconsin, will not look at the plan, proposes Robert Kennedy enter Louisiana, Florida and West Virginia.{5} Forty-five minutes.{6} By Abigail McCarthy's and Edward Kennedy's accounts.{7}
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '3'
+      '7': '3'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 855–56; [[w.palermo-in-his-own-right]], 142–43 (the night flight with Goodwin; at the hotel at three in the morning; McCarthy afterward: "It was a courtesy on the part of Robert Kennedy ... nothing of substance was discussed"); [[w.white-making-of-the-president-1969]], 165 ("Abigail said no"); [[w.witcover-85-days]], 85–86 (Edward Kennedy at McCarthy''s hotel in Green Bay "about a quarter to three in the morning," forty-five minutes to an hour, a courtesy call; McCarthy: "no offer of any deal"). [[w.chester-american-melodrama]], 132–34 (the plan for a common front, McCarthy''s refusal). To check: [[w.mccarthy-private-faces-public-places]], 368–74; Blair Clark, oral history interview by Jean Stein, Nov. 26, 1969, 4–7, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 855 n.52); Schlesinger, journal, Mar. 16, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 854 n.49); Hackler to Jim Jones, Mar. 16, 1968, WHCF, LBJ Library (cited by [[w.palermo-in-his-own-right]], 143 n.56); notes of a conversation with Goodwin, Apr. 28, 1968, vanden Heuvel Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 142 n.55). See [[cal.1968-03-14.robert-kennedy]]. Names: Edward Kennedy, Goodwin, Eugene McCarthy, Robert Kennedy. Check: Palermo, 142, by Goodwin''s account: "only twenty minutes."'
     src:
       c: 3007be4b
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 855–56: 1, 2, 3'
-        - 'via w.schlesinger-robert-kennedy-and-his 855 n.52: 1, 2, 3'
+        - 'w.schlesinger-robert-kennedy-and-his 855–56: 1, 4, 5, 6, 7'
+        - 'via w.schlesinger-robert-kennedy-and-his 855 n.52: 1, 4, 5, 6, 7'
         - 'w.palermo-in-his-own-right 142–43: 1'
         - 'via w.palermo-in-his-own-right 142 n.55: 1'
-        - 'w.chester-american-melodrama 132–34: 2'
-        - 'w.white-making-of-the-president-1969 165: 3'
-        - 'w.witcover-85-days 85–86: ?'
+        - 'w.chester-american-melodrama 132–34: 4, 5'
+        - 'w.white-making-of-the-president-1969 165: 6, 7'
+        - 'w.witcover-85-days 85–86: 1, 4, 6'
     tags: [name:kennedy-edward-m, name:goodwin-richard-n, name:mccarthy-eugene-j, name:kennedy-robert-f, state:wi, a:place:green-bay, a:place:wisconsin, a:place:louisiana, a:place:florida, a:place:west-virginia]
     variants:
       - unit: '1'
@@ -5198,7 +5254,7 @@ entries:
         - 'w.palermo-in-his-own-right 151, 190: 1, 2'
         - 'via w.palermo-in-his-own-right 151 n.104: 1, 2'
         - 'via w.palermo-in-his-own-right 190 n.12b: 1, 2'
-        - 'w.witcover-85-days 91–92: ?'
+        - 'w.witcover-85-days 91–92: 1'
     tags: [name:kennedy-edward-m, name:kennedy-robert-f, name:dolan-joseph-f, a:place:new-jersey, a:place:new-york-city, a:place:kansas, a:place:wisconsin, a:place:california]
     time_range:
       - 1968-03-16T11:00Z
@@ -5274,27 +5330,29 @@ entries:
     place: anaheim
     thread: king
     also: [elections-1968]
-    c: 'Anaheim, Cal., the Disneyland Hotel.{1} King to the California Democratic Council, which has endorsed McCarthy: no candidate named. "The government is emotionally committed to the war. It is emotionally hostile to the needs of the poor."{5} The night before, Burke Marshall for Robert Kennedy: no commitments until they talk.{6} He urges that the Democratic Party block Johnson''s nomination, the war undercutting the civil-rights movement;{7} he endorses neither McCarthy nor Robert Kennedy but praises the civil-rights record of each.{8} By one writer''s account it is his first public call for Johnson''s defeat.{4}'
+    c: 'Anaheim, Cal., the Disneyland Hotel.{1} King to the California Democratic Council, which has endorsed McCarthy: no candidate named.{9} "The government is emotionally committed to the war. It is emotionally hostile to the needs of the poor."{10} The night before, Burke Marshall for Robert Kennedy: no commitments until they talk.{6} He urges that the Democratic Party block Johnson''s nomination, the war undercutting the civil-rights movement;{7} he endorses neither McCarthy nor Robert Kennedy but praises the civil-rights record of each.{8} By one writer''s account it is his first public call for Johnson''s defeat.{4}'
     cut_from:
       '5': '2'
       '6': '2'
       '7': '3'
       '8': '3'
+      '9': '5'
+      '10': '5'
     n: '[[w.branch-at-canaans-edge]], 717; [[w.kotz-judgment-days]], 399 ("there aren''t enough white people in the country who are willing to cherish democratic principles over privilege"); [[w.hsca-final-report]], 278–79 (Mar. 16 to the Council at Anaheim; not the hotel or the words); [[w.hsca-final-report]], 279. Check: Kotz places the speech in Los Angeles (399). To check: [[w.schlesinger-thousand-days-1965]], 930 (cited by [[w.branch-at-canaans-edge]], 717); wiretap transcript of telephone call between Stanley Levison and Harry Wachtel, 11:58 a.m., March 19, 1968, FLNY-9-11614a (cited by [[w.branch-at-canaans-edge]], 717); Burke Marshall oral history by T. H. Baker, Aug. 14, 1983 (cited by [[w.branch-at-canaans-edge]], 717); Int. Burke Marshall, Sept. 26, 1984 (Branch) (cited by [[w.branch-at-canaans-edge]], 717); SAC, Los Angeles, to Director, March 16, 1968, FK-3235 (cited by [[w.branch-at-canaans-edge]], 717); MLK speech to California Democratic Council, March 16, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 717). Names: King, McCarthy, Marshall, Robert Kennedy, Johnson.'
     src:
       c: 7818c2fe
       rows:
-        - 'w.branch-at-canaans-edge 717: 1, 5, 6'
-        - 'via x.1968-03-19.wiretap-transcript-of-telephone-call-between: 1, 5, 6'
-        - 'via x.1983-08-14.burke-marshall-oral-history-by-t: 1, 5, 6'
-        - 'via x.1984-09-26.int-burke-marshall-sept-26-1984: 1, 5, 6'
-        - 'via x.1968-03-16.sac-los-angeles-to-director-march: 1, 5, 6'
-        - 'via x.1968-03-16.mlk-speech-to-california-democratic-council: 1, 5, 6'
+        - 'w.branch-at-canaans-edge 717: 1, 9, 10, 6'
+        - 'via x.1968-03-19.wiretap-transcript-of-telephone-call-between: 1, 9, 10, 6'
+        - 'via x.1983-08-14.burke-marshall-oral-history-by-t: 1, 9, 10, 6'
+        - 'via x.1984-09-26.int-burke-marshall-sept-26-1984: 1, 9, 10, 6'
+        - 'via x.1968-03-16.sac-los-angeles-to-director-march: 1, 9, 10, 6'
+        - 'via x.1968-03-16.mlk-speech-to-california-democratic-council: 1, 9, 10, 6'
         - 'w.kotz-judgment-days 399: 1'
-        - 'w.hsca-final-report 278–79: ?'
         - 'w.hsca-final-report 279: 7, 8, 4'
         - 'via w.hsca-final-report 279 n.8: 6, 7'
         - 'via w.hsca-final-report 279 n.9: 8, 4'
+        - 'w.hsca-final-report 278–79: 1, 9'
     tags: [name:king-martin-luther-jr, name:mccarthy-eugene-j, name:marshall-burke, name:kennedy-robert-f, a:place:anaheim, a:place:california, name:johnson-lyndon-b]
   - id: cal.1968-03-16.elections-1968-6
     when: Mar. 16
@@ -5540,14 +5598,17 @@ entries:
     date: '1968-03-17'
     thread: robert-kennedy-campaign
     also: [elections-1968]
-    c: 'Robert Kennedy on *Meet the Press*: had he come in earlier it would have been taken for a personal struggle with Johnson; McCarthy showed "a deep division and split" in the party.{1} Five times, he will cooperate with McCarthy. "We are more divided now than perhaps we have been in a hundred years."{2}'
+    c: 'Robert Kennedy on *Meet the Press*: had he come in earlier it would have been taken for a personal struggle with Johnson;{3} McCarthy showed "a deep division and split" in the party.{4} Five times, he will cooperate with McCarthy. "We are more divided now than perhaps we have been in a hundred years."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 861–62, 872; [[w.witcover-85-days]], 93–94 (Sunday, Meet the Press, with Broder, Novak, Wicker and Vanocur; Broder on stepping aside in California, "I think we can work that out"; not the quoted lines or the count). To check: *Meet the Press*, Mar. 17, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 862 n.12). See [[cal.1968-03-14.robert-kennedy]]. Names: Robert Kennedy, Johnson, Eugene McCarthy.'
     src:
       c: 9749b7b1
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 861–62, 872: 1, 2'
-        - 'via w.schlesinger-robert-kennedy-and-his 862 n.12: 1'
-        - 'w.witcover-85-days 93–94: ?'
+        - 'w.schlesinger-robert-kennedy-and-his 861–62, 872: 3, 4, 2'
+        - 'via w.schlesinger-robert-kennedy-and-his 862 n.12: 3, 4'
+        - 'w.witcover-85-days 93–94: 3'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, name:mccarthy-eugene-j]
   - id: cal.1968-03-17.robert-kennedy-2
     when: Mar. 17
@@ -5676,9 +5737,9 @@ entries:
         - 'via x.1972.frank-an-american-death: 2, 3'
         - 'w.report-of-the-department 78: 2, 4, 5'
         - 'w.hsca-final-report 297: 6'
-        - 'w.hsca-final-report 296–97: ?'
         - 'w.hsca-final-report 354: ?'
         - 'via w.hsca-final-report 297 n.55: 6'
+        - 'w.hsca-final-report 296–97: 2'
     tags: [name:king-martin-luther-jr, name:ray-james-earl, name:theresa-stone, a:place:missouri, a:place:atlanta, a:place:new-orleans, name:marie-martin]
   - id: cal.1968-03-17.elections-1968-johnson-2
     when: Mar. 17
@@ -5884,8 +5945,8 @@ entries:
         - 'via x.1968-03-19.new-york-times-march-19-1968: 1, 2'
         - 'w.berman-lyndon-johnsons-war 189–90: ?'
         - 'w.shesol-mutual-contempt 427: ?'
-        - 'w.bernstein-guns-or-butter 480: ?'
-        - 'w.dallek-flawed-giant 510: ?'
+        - 'w.bernstein-guns-or-butter 480: 1'
+        - 'w.dallek-flawed-giant 510: 1'
     tags: [name:johnson-lyndon-b, a:place:minneapolis]
   - id: cal.1968-03-18.economy-gold
     when: Mar. 18
@@ -6310,18 +6371,21 @@ entries:
     time: 1968-03-19T18:01Z
     place: washington
     thread: vietnam-205000
-    c: 'The Tuesday lunch, 1:01 p.m.: Goldberg''s proposal of a full halt in the bombing;{1} Rusk for a de facto halt above the panhandle and a de facto response. Clifford: Goldberg''s "fruitless";{2} call in the senior advisers again. Johnson agrees;{3} a draft of the address by Mar. 21.{4}'
+    c: 'The Tuesday lunch, 1:01 p.m.: Goldberg''s proposal of a full halt in the bombing;{1} Rusk for a de facto halt above the panhandle and a de facto response. Clifford: Goldberg''s "fruitless";{2} call in the senior advisers again.{5} Johnson agrees;{6} a draft of the address by Mar. 21.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[FRUS 1964–68, VI, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v06/d142). [[w.johnson-vantage-point]], 409; [[w.berman-lyndon-johnsons-war]], 189 (Clifford: "Do we have anything to offer except new war?"; Johnson: "Let''s make it troops and war"); [[w.bernstein-guns-or-butter]], 480 (Clifford proposes the Wise Men; Fortas and Rusk for it); [[w.drea-mcnamara-clifford-and-the-2011]], 188–89 (Clifford: Russell agrees; reconvene the Wise Men); [[w.mann-grand-delusion]], 597 (Mar. 19: Johnson to Rusk, Clifford and Rostow: stopping the bombs would make "the hawks furious"; Rusk: the "element of hope has been taken away by the Tet offensive"; not the lunch, the hour, Goldberg''s proposal or Clifford''s "fruitless"). Made public: FRUS 1964–68, VI (2002). [[w.clifford-counsel-to-the-president-2]], 507–08 (Clifford''s proposal to call the senior advisers again; Johnson against, Rusk and Fortas for; Mar. 25 set). See [[cal.1968-02-27.vietnam]]. Names: Goldberg, Rusk, Clifford, Johnson.'
     src:
       c: 60dadc1f
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d142: 1, 2, 3, 4'
-        - 'w.johnson-vantage-point 409: 1, 2, 3, 4'
-        - 'w.clifford-counsel-to-the-president-2 507–08: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d142: 1, 2, 5, 6, 4'
+        - 'w.johnson-vantage-point 409: 1, 2, 5, 6, 4'
+        - 'w.clifford-counsel-to-the-president-2 507–08: 5, 6'
         - 'w.berman-lyndon-johnsons-war 189: ?'
         - 'w.bernstein-guns-or-butter 480: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 188–89: ?'
         - 'w.mann-grand-delusion 597: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 188–89: 5'
     tags: [name:goldberg-arthur-j, name:rusk-dean, name:clifford-clark, name:johnson-lyndon-b]
   - id: cal.1968-03-19.vietnam-205000-2
     when: Mar. 19
@@ -6398,7 +6462,7 @@ entries:
         - 'via w.mann-grand-delusion 596 n.28: 2, 3'
         - 'w.white-making-of-the-president-1969 110–11: ?'
         - 'via x.1969.white-1968-p110-mcpherson-rowe: 1, 2, 3'
-        - 'w.barrett-uncertain-warriors 139: ?'
+        - 'w.barrett-uncertain-warriors 139: 1'
     tags: [name:rowe-james-h-jr, name:johnson-lyndon-b, name:mccarthy-eugene-j, name:kennedy-robert-f, a:place:minneapolis, a:place:wisconsin]
     time_range:
       - 1968-03-19T14:00Z
@@ -6643,7 +6707,7 @@ entries:
         - 'via x.1968-03-20.fortas-remarks-in-white-house-meeting: 1, 2, 3, 4'
         - 'w.bernstein-guns-or-butter 480: 1, 2, 3'
         - 'w.barrett-uncertain-warriors 143: 3'
-        - 'w.dallek-flawed-giant 511–12: ?'
+        - 'w.dallek-flawed-giant 511–12: 1, 4'
     tags: [name:humphrey-hubert-h, name:rusk-dean, name:clifford-clark, name:goldberg-arthur-j, name:fortas-abe, name:bundy-mcgeorge, name:bundy-william, name:johnson-lyndon-b, a:place:dmz]
   - id: cal.1968-03-20.vietnam-205000-2
     when: Mar. 20
@@ -6916,10 +6980,10 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 863: 1, 2'
         - 'w.chester-american-melodrama 127: 1'
-        - 'w.shesol-mutual-contempt 425: ?'
         - 'via x.1968-03-21.robert-kennedy-address-at-vanderbilt-university: 2'
         - 'w.witcover-85-days 109–10: 1'
         - 'w.buchanan-greatest-comeback 220: 1, 2'
+        - 'w.shesol-mutual-contempt 425: 2'
     tags: [name:kennedy-robert-f, state:tn, a:place:nashville]
     variants:
       - unit: '2'
@@ -6940,8 +7004,8 @@ entries:
         - 'w.palermo-in-his-own-right 172: 1, 2, 3'
         - 'via w.palermo-in-his-own-right 172 n.55: 2'
         - 'w.shesol-mutual-contempt 425: ?'
-        - 'w.witcover-85-days 109: ?'
         - 'w.witcover-resurrection-of-richard-nixon 268: 1'
+        - 'w.witcover-85-days 109: 1'
     tags: [name:kennedy-robert-f, name:wallace-lurleen-b, state:al, a:place:tuscaloosa, a:place:alabama, a:place:new-york-city, a:place:chicago, a:place:boston]
   - id: cal.1968-03-21.robert-kennedy-3
     when: Mar. 21
@@ -7112,13 +7176,17 @@ entries:
     thread: elections-1968-nixon
     follows:
       - cal.1968-03-21.elections-1968
-    c: 'New York, the Hotel Pierre. Nixon, who had expected Rockefeller to enter, has Buchanan and Chapin watch the telecast. Astonished, he tells aides Rockefeller''s entry would have pinned everything on Oregon, where "we could lose something or win everything." In public: Rockefeller "has set an example for all Republicans to follow"; only "my own mistakes" bar the nomination.{1} To aides also: "Rockefeller could win something or lose everything"; in public, "I believe when we get to Miami, the decision will be in my favor."{2}'
+    c: 'New York, the Hotel Pierre.{3} Nixon, who had expected Rockefeller to enter, has Buchanan and Chapin watch the telecast.{4} Astonished, he tells aides Rockefeller''s entry would have pinned everything on Oregon, where "we could lose something or win everything." In public: Rockefeller "has set an example for all Republicans to follow"; only "my own mistakes" bar the nomination.{5} To aides also: "Rockefeller could win something or lose everything"; in public, "I believe when we get to Miami, the decision will be in my favor."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 266–67; [[w.buchanan-greatest-comeback]], 223–24 (the telecast; "It''s the girl"). The order: after [[cal.1968-03-21.elections-1968]], the telecast ([[w.witcover-resurrection-of-richard-nixon]], 266). Names: Nixon, Rockefeller, Buchanan, Chapin.'
     src:
       c: 42111e45
       rows:
-        - 'w.witcover-resurrection-of-richard-nixon 266–67: 1, 2'
-        - 'w.buchanan-greatest-comeback 223–24: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 266–67: 3, 4, 5, 2'
+        - 'w.buchanan-greatest-comeback 223–24: 4'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j, name:chapin-dwight-l, a:place:new-york-city, a:place:oregon, a:place:miami]
   - id: cal.1968-03-21.soviet-union-leadership-2
     when: Mar. 21
@@ -7272,7 +7340,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d56: 1, 2, 3'
         - 'w.drea-mcnamara-clifford-and-the-2011 495: 1, 2'
         - 'w.schwartz-lyndon-johnson-and-europe 213–14: 1, 2, 3'
-        - 'w.khoo-collateral-damage 46: ?'
+        - 'w.khoo-collateral-damage 46: 2'
     tags: [name:novotny-antonin, name:beam-jacob-d, a:place:prague]
     time_range:
       - 1968-03-22T08:00Z
@@ -7320,9 +7388,9 @@ entries:
         - 'w.mcpherson-political-education 431–32: 1'
         - 'w.clifford-counsel-to-the-president-2 510–11: 1'
         - 'w.white-making-of-the-president-1969 111: 1, 2, 3'
-        - 'w.berman-lyndon-johnsons-war 192–93: ?'
         - 'w.barrett-uncertain-warriors 145: 1'
         - 'w.dallek-flawed-giant 512: ?'
+        - 'w.berman-lyndon-johnsons-war 192–93: 1'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:clifford-clark, name:fowler-henry-h, name:clark-ramsey, name:fortas-abe, name:bundy-mcgeorge, name:bundy-william, name:rostow-walt-w, name:mcpherson-harry, name:christian-george, name:westmoreland-william]
     time_range:
       - 1968-03-22T14:00Z
@@ -7590,15 +7658,18 @@ entries:
     place: dresden
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia, comecon, czechoslovakia, east-germany]
-    c: 'Dresden. Brezhnev leads the delegation (Kosygin, Kirilenko, Shelest, Rusakov; Baibakov on the return) to the East German city, flying out Mar. 22, 1:15 p.m., and back at Vnukovo Mar. 24, 1:55 p.m.{1} The sheet for Mar. 23 is blank.{2} Brezhnev lists the Czechoslovak speakers at Dresden, Saturday the 23rd: Dubček, Biľak, Černík, Lenárt and Kolder.{3}'
+    c: 'Dresden.{4} Brezhnev leads the delegation (Kosygin, Kirilenko, Shelest, Rusakov; Baibakov on the return) to the East German city, flying out Mar. 22, 1:15 p.m., and back at Vnukovo Mar. 24, 1:55 p.m.{5} The sheet for Mar. 23 is blank.{2} Brezhnev lists the Czechoslovak speakers at Dresden, Saturday the 23rd: Dubček, Biľak, Černík, Lenárt and Kolder.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 246–47 (Mar. 22–24); [[w.schattenberg-brezhnev]], 273–74 (Dresden, Mar. 23: the five with Dubček''s delegation; Brezhnev''s "free exchange of opinion"; 273 nn.48–49); [[w.khoo-collateral-damage]], 47 (the Warsaw Pact leaders'' meeting at Dresden, March); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 300 (№ 72; 338 n.34, the editors). Made public: [[w.kramer-czechoslovak-crisis-and-the]], 145 (1998). To check: stenographic record of the Dresden meeting, Mar. 23, 1968, in [[w.prager-fruhling]], II, doc. 75, 411–509, 429 (cited by [[w.schattenberg-brezhnev]], 273 nn.48–49); [[w.kramer-czechoslovak-crisis-and-the]], 145 (cited by [[w.khoo-collateral-damage]], 47 n.11). See [[cal.1968-03-22.soviet-union]]. The secretaries'' log (II, 247) gives 13:55 for the return. Names: Brezhnev, Kosygin, Kirilenko, Shelest, Rusakov, Baibakov, Dubček, Biľak, Černík, Lenárt, Kolder. Check: The record names no meeting or business in Dresden; whether it was the conference of the parties'' leaders, and whether announced at the time, not read. Check: whether [[w.kramer-czechoslovak-crisis-and-the]] prints the act; if not, the next in line is [[w.khoo-collateral-damage]], 47 (2011).'
     src:
       c: 0ed35563
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 246–47: 1, 2'
-        - 'w.schattenberg-brezhnev 273–74: 1'
-        - 'w.khoo-collateral-damage 47: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 246–47: 4, 5, 2'
+        - 'w.schattenberg-brezhnev 273–74: 4, 5'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 300: 3'
+        - 'w.khoo-collateral-damage 47: 4'
     tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:kirilenko-andrei-p, name:shelest-petro-y, name:baibakov-nikolai-k, polity:ussr, polity:ddr, name:rusakov, name:dubcek-alexander, name:bilak, name:cernik, name:lenart, name:kolder, a:place:dresden, a:place:vnukovo]
   - id: cal.1968-03-22.china-leadership
     when: Mar. 22
@@ -7618,17 +7689,17 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Mar. 22, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 221: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XIX, 440 n.15: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 77 n.5: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 90, 101–02: ?'
         - 'via x.undated.teiwes-sun-oral-sources: ?'
-        - 'w.jian-zhou-enlai 584: ?'
-        - 'w.chen-yi-nianpu 1201: ?'
-        - 'w.dikotter-cultural-revolution 172 n.27: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 975: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 163: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1965: ?'
         - 'w.macfarquhar-maos-last-revolution 246: 3'
         - 'w.teiwes-tragedy-of-lin-biao 101: 5, 6'
+        - 'w.mao-zedong-zhuan VI, ch. 77 n.5: 1'
+        - 'w.teiwes-tragedy-of-lin-biao 90, 101–02: 2, 5, 6'
+        - 'w.jian-zhou-enlai 584: 1, 5'
+        - 'w.chen-yi-nianpu 1201: 1, 2, 5'
+        - 'w.dikotter-cultural-revolution 172 n.27: 1, 2'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 975: 1, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 163: 1, 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1965: 1'
     tags: [polity:prc, name:lin-biao, name:huang-yongsheng, vis:only:prc, name:fu-chongbi, name:wen-yucheng, name:yang-chengwu, name:yu-lijin, a:place:peking, a:place:canton]
     variants:
       - unit: '6'
@@ -7795,7 +7866,7 @@ entries:
         - 'w.clifford-counsel-to-the-president-2 511: 1'
         - 'w.westmoreland-soldier-reports 361: 1, 2'
         - 'via x.1968-03-23.johnson-to-westmoreland-chief-of-staff: 1, 2'
-        - 'w.berman-lyndon-johnsons-war 191: ?'
+        - 'w.berman-lyndon-johnsons-war 191: 1'
     tags: [name:johnson-lyndon-b, name:westmoreland-william]
     time_range:
       - 1968-03-23T14:00Z
@@ -7803,6 +7874,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '1'
+        witness: w.berman-lyndon-johnsons-war
+        reads: announced at the news conference
+        at: '191'
   - id: cal.1968-03-23.elections-1968
     when: Mar. 23
     date: '1968-03-23'
@@ -7847,18 +7923,21 @@ entries:
     time: 1968-03-23T17:20Z
     place: washington
     thread: vietnam-205000
-    c: 'McPherson to Johnson, 12:20 p.m.: a sequence.{1} Announce the bombing halted north of the 20th parallel and representatives sent to Geneva and Rangoon; when Hanoi asks a full halt, offer it if they spare the bases, the cities of I Corps and Saigon and stop shelling from the DMZ.{2} "Purpose of the exercise: to show the American people that we are willing to do every reasonable thing." Johnson: "Walt—For Rostow, Rusk, Clifford, comments at once."{3}'
+    c: 'McPherson to Johnson, 12:20 p.m.: a sequence.{1} Announce the bombing halted north of the 20th parallel and representatives sent to Geneva and Rangoon;{4} when Hanoi asks a full halt, offer it if they spare the bases, the cities of I Corps and Saigon and stop shelling from the DMZ.{5} "Purpose of the exercise: to show the American people that we are willing to do every reasonable thing." Johnson: "Walt—For Rostow, Rusk, Clifford, comments at once."{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: 'FRUS 1964–68, VI, doc. [152](https://history.state.gov/historicaldocuments/frus1964-68v06/d152). [[w.mcpherson-political-education]], 432–33 (the memorandum; the President sends for more copies); [[w.white-making-of-the-president-1969]], 111; [[w.drea-mcnamara-clifford-and-the-2011]], 224 (McPherson''s memorandum: all bombing stopped if Hanoi does not attack the cities); [[w.barrett-uncertain-warriors]], 145 (McPherson''s memorandum of Saturday, Mar. 23, a sequence beginning with the halt north of the 20th parallel; Johnson to Rostow: "For Rostow, Rusk, Clifford comments at once"); [[w.witcover-resurrection-of-richard-nixon]], 278 (a halt short of the whole North; the compromise; no day given). Made public: FRUS 1964–68, VI (2002). Check: whether this is the compromise memorandum Witcover describes (278), which cuts the bombing "to an area just north of the demilitarized zone"; this entry has the 20th parallel. See [[cal.1968-03-22.vietnam-205000]]. Names: McPherson, Johnson, Rostow, Rusk, Clifford.'
     src:
       c: a3f1dff0
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d152: 1, 2, 3'
-        - 'w.mcpherson-political-education 432–33: 1, 2'
-        - 'w.white-making-of-the-president-1969 111: 1, 2, 3'
-        - 'via x.1968-03-23.mcpherson-to-johnson-sequence: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d152: 1, 4, 5, 3'
+        - 'w.mcpherson-political-education 432–33: 1, 4, 5'
+        - 'w.white-making-of-the-president-1969 111: 1, 4, 5, 3'
+        - 'via x.1968-03-23.mcpherson-to-johnson-sequence: 1, 4, 5'
         - 'w.drea-mcnamara-clifford-and-the-2011 224: 1'
         - 'w.barrett-uncertain-warriors 145: 1, 3'
-        - 'w.witcover-resurrection-of-richard-nixon 278: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 278: 4'
     tags: [name:mcpherson-harry, name:johnson-lyndon-b, name:rostow-walt-w, name:rusk-dean, name:clifford-clark, a:place:geneva, a:place:rangoon, a:place:hanoi, a:place:saigon, a:place:dmz]
   - id: cal.1968-03-23.robert-kennedy-campaign
     when: Mar. 23
@@ -7882,14 +7961,17 @@ entries:
     place: lake-villa
     thread: war-opposition
     also: [elections-1968-chicago]
-    c: 'Lake Villa, Ill., a YMCA camp. Several hundred from the antiwar, draft-resistance, New Left and black militant groups on the Democratic convention: from ignoring it to "closing" it;{1} the sense of the meeting, a mass "funeral march" on the Amphitheatre. Dellinger to organize it: "We are going to storm the hearts and minds of the American people."{2}'
+    c: 'Lake Villa, Ill., a YMCA camp.{3} Several hundred from the antiwar, draft-resistance, New Left and black militant groups on the Democratic convention: from ignoring it to "closing" it;{4} the sense of the meeting, a mass "funeral march" on the Amphitheatre. Dellinger to organize it: "We are going to storm the hearts and minds of the American people."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.chester-american-melodrama]], 516–17; [[w.white-making-of-the-president-1969]], 265 (the tacticians'' meeting, late March). To check: David Dellinger, Liberation, 1968, after the Lake Villa meeting (cited by [[w.chester-american-melodrama]], 516). Names: Dellinger.'
     src:
       c: cd499a80
       rows:
-        - 'w.chester-american-melodrama 516–17: 1, 2'
-        - 'w.white-making-of-the-president-1969 265: ?'
+        - 'w.chester-american-melodrama 516–17: 3, 4, 2'
         - 'via x.1968.david-dellinger-liberation-1968-after-the-lake-v: 2'
+        - 'w.white-making-of-the-president-1969 265: 4'
     tags: [name:dellinger-david, state:il, a:place:lake-villa]
   - id: cal.1968-03-23.elections-1968-2
     when: Mar. 23
@@ -8172,18 +8254,21 @@ entries:
     place: los-angeles
     thread: robert-kennedy-campaign-california
     also: [elections-1968]
-    c: 'Los Angeles. Robert Kennedy: "The national leadership is calling upon the darker impulses of the American spirit — not, perhaps, deliberately, but through its action and the example it sets."{1} Goodwin, then still on McCarthy''s staff, wrote it.{3} The Greek Theater, Griffith Park, early Sunday night: about 8,000 inside, 3,000 or more outside; before it, at the airport, a crowd pursues him through a tunnel.{2}'
+    c: 'Los Angeles.{4} Robert Kennedy: "The national leadership is calling upon the darker impulses of the American spirit — not, perhaps, deliberately, but through its action and the example it sets."{5} Goodwin, then still on McCarthy''s staff, wrote it.{3} The Greek Theater, Griffith Park, early Sunday night: about 8,000 inside, 3,000 or more outside; before it, at the airport, a crowd pursues him through a tunnel.{2}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 863–64; [[w.white-making-of-the-president-1969]], 167; [[w.shesol-mutual-contempt]], 425 ("calling on the darker impulses of the American spirit"; a line by Goodwin); [[w.thomas-robert-kennedy]], 364 (the "darker impulses" speech, blamed on Walinsky, drafted in secret by Goodwin, still with McCarthy); [[w.witcover-85-days]], 115–16 (Sunday, the Greek Theater, Griffith Park, some 8,000; the sentence on "the darker impulses of the American spirit"; Goodwin, still with McCarthy, wrote it, 118); [[w.witcover-85-days]], 115–16; [[w.witcover-85-days]], 118; [[w.buchanan-greatest-comeback]], 220 (the words; Buchanan puts them the day after Mar. 24; "darker impulses"). Check: Buchanan puts the "darker impulses" words on Mar. 25. To check: [*New York Times*, Mar. 25, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/25/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 864 n.26); Richard Harwood, "Crowd Madness and Kennedy Strategy," *Washington Post*, Mar. 28, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 864 n.22). Check: the day. Names: Robert Kennedy, Goodwin, McCarthy.'
     src:
       c: 2fd0a7eb
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 863–64: 1'
-        - 'w.white-making-of-the-president-1969 167: 1'
-        - 'w.shesol-mutual-contempt 425: 1'
-        - 'w.thomas-robert-kennedy 364: 1'
-        - 'w.witcover-85-days 115–16: 1, 2'
+        - 'w.schlesinger-robert-kennedy-and-his 863–64: 4, 5'
+        - 'w.white-making-of-the-president-1969 167: 4, 5'
+        - 'w.shesol-mutual-contempt 425: 4, 5'
+        - 'w.thomas-robert-kennedy 364: 4, 5'
+        - 'w.witcover-85-days 115–16: 4, 5, 2'
         - 'w.witcover-85-days 118: 3'
-        - 'w.buchanan-greatest-comeback 220: ?'
+        - 'w.buchanan-greatest-comeback 220: 5'
     tags: [name:kennedy-robert-f, state:ca, city:los-angeles, name:goodwin-richard-n, a:place:los-angeles, a:polity:gr, name:mccarthy-eugene-j]
     time_range:
       - 1968-03-25T03:00Z
@@ -8191,6 +8276,11 @@ entries:
     time_band: evening
     time_zone: America/Los_Angeles
     range_basis: record
+    variants:
+      - unit: '5'
+        witness: w.buchanan-greatest-comeback
+        reads: put on the day after Mar. 24
+        at: '220'
   - id: cal.1968-03-24.elections-1968
     when: Mar. 24
     date: '1968-03-24'
@@ -8542,7 +8632,6 @@ entries:
         - 'w.ball-past-has-another-pattern 407–09: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 511–18: 1, 2'
         - 'w.rusk-as-i-saw-it-1990 480–81: 1'
-        - 'w.preston-war-council 238: ?'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.white-making-of-the-president-1969 111–13: 1, 2'
         - 'w.branch-at-canaans-edge 727–28: ?'
@@ -8562,6 +8651,7 @@ entries:
         - 'w.zaroulis-who-spoke-up 159–60: 1, 9'
         - 'w.dallek-flawed-giant 512: ?'
         - 'w.berman-lyndon-johnsons-war 194–95: 11'
+        - 'w.preston-war-council 238: 1'
     tags: [name:rusk-dean, name:clifford-clark, name:depuy-william-e, name:habib-philip-c, name:carver-george-a-jr, name:ball-george-w, name:dillon-c-douglas, name:goldberg-arthur-j]
     short: the Wise Men
     time_range:
@@ -9288,9 +9378,9 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d162: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 518: 1'
-        - 'w.berman-lyndon-johnsons-war 198: ?'
         - 'w.barrett-uncertain-warriors 151: 1'
         - 'via w.barrett-uncertain-warriors 151 n.133c: 1'
+        - 'w.berman-lyndon-johnsons-war 198: 1'
     tags: [name:johnson-lyndon-b, name:depuy-william-e, name:carver-george-a-jr, name:abrams-creighton, name:helms-richard, name:wheeler-earle]
     time_range:
       - 1968-03-27T14:00Z
@@ -9529,15 +9619,18 @@ entries:
     place: peking
     thread: china-class-ranks
     also: [china-mao-cr, china-foreign, communist-parties-abroad]
-    c: 'Mao, Peking: revises the Center''s telegram of congratulation to the Communist Party of Burma on twenty years of armed struggle, drafted by the International Liaison Department.{1} Victory of Marxism-Leninism united with Burma''s conditions, not of Mao Zedong Thought; the Cultural Revolution''s meaning for other peoples "in some respects" only. Note: never again in any foreign document or article push Mao Zedong Thought on others.{2}'
+    c: 'Mao, Peking: revises the Center''s telegram of congratulation to the Communist Party of Burma on twenty years of armed struggle, drafted by the International Liaison Department.{1} Victory of Marxism-Leninism united with Burma''s conditions, not of Mao Zedong Thought; the Cultural Revolution''s meaning for other peoples "in some respects" only.{3} Note: never again in any foreign document or article push Mao Zedong Thought on others.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Mar. 27, 1968. [[w.jianguo-yilai-mao-zedong]], XIX, 3–4, 15 (Mar. 27, 1968; the note''s full text is in n.11); [[w.friedman-shadow-cold-war]], 176 (Mao orders that "from now on" such self-praising terms as "Mao Zedong Thought" be left out of all documents and articles on foreign affairs; dated only "as the year progressed," after Mar. 17). Made public: 2013. To check: International Liaison Department''s draft of the Center''s congratulatory telegram to the Communist Party of Burma on the twentieth anniversary of its armed struggle, Mar. 1968 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 15 n.11); [[w.barnouin-chinese-foreign-policy-during]], 78 (cited by [[w.friedman-shadow-cold-war]], 176 n.135a); [[w.jisen-cultural-revolution-in-the]], 309–13 (cited by [[w.friedman-shadow-cold-war]], 176 n.135b). Names: Mao Zedong.'
     src:
       c: 9230a918
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Mar. 27, 1968: 1, 2'
-        - 'w.jianguo-yilai-mao-zedong XIX, 3–4, 15: 2'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 15 n.11: 1, 2'
-        - 'w.friedman-shadow-cold-war 176: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, Mar. 27, 1968: 1, 3, 4'
+        - 'w.jianguo-yilai-mao-zedong XIX, 3–4, 15: 3, 4'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 15 n.11: 1, 3, 4'
+        - 'w.friedman-shadow-cold-war 176: 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:peking, a:polity:bu]
   - id: cal.1968-03-27.china-leadership-2
     when: Mar. 27
@@ -9677,12 +9770,12 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 481–82: 1, 2'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
         - 'w.white-making-of-the-president-1969 117: 1, 2, 3'
-        - 'w.branch-at-canaans-edge 736: ?'
         - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 2, 3'
         - 'via x.undated.frus-vol-6: 1, 2, 3'
         - 'via x.1968-04-01.new-york-times-april-1-1968: 1, 2, 3'
         - 'w.bernstein-guns-or-butter 481: 1, 2, 3'
         - 'w.barrett-uncertain-warriors 153–54: 1, 3'
+        - 'w.branch-at-canaans-edge 736: 2, 3'
     tags: [name:rusk-dean, name:clifford-clark, name:bundy-william, name:mcpherson-harry]
   - id: cal.1968-03-28.economy-surcharge
     when: Mar. 28
@@ -9705,46 +9798,51 @@ entries:
     also: [civil-disorders]
     follows:
       - cal.1968-03-28.king-memphis-5
-    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets;{5} the police with clubs, tear gas and Mace; a youth of sixteen shot dead by a policeman;{6} some sixty hurt and nearly three hundred arrested (Check the counts); Ellington sends the Guard; Loeb a curfew.{3} King, led away, says he will lead another march.{4}
+    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets;{5} the police with clubs, tear gas and Mace;{7} a youth of sixteen shot dead by a policeman;{8} some sixty hurt and nearly three hundred arrested (Check the counts);{9} Ellington sends the Guard;{10} Loeb a curfew.{11} King, led away, says he will lead another march.{4}
     cut_from:
       '5': '2'
       '6': '2'
+      '7': '6'
+      '8': '6'
+      '9': '3'
+      '10': '3'
+      '11': '3'
     n: '[*New York Times*, Mar. 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html). [[w.garrow-bearing-the-cross]], 609–11 (the march, the windows and the looting on Beale, the police, a young man shot dead, King led away); [[w.branch-at-canaans-edge]], 730–34 (I AM A MAN; King taken to the Rivermont; a youth of sixteen killed; the legislature''s emergency, 3,800 Guardsmen; King to Levison, of calling off the campaign); [[w.kotz-judgment-days]], 401–02 (from Clayborn Temple, more than five thousand; the sticks through the windows; King to the Holiday Inn Rivermont under motorcycle escort; the Invaders; Larry Payne killed, 3,500 Guardsmen, 150 fires, 300 arrested); [[w.bernstein-guns-or-butter]], 493 (the Invaders; one youth dead, 60 clubbed, almost 300 arrested; a curfew); [[w.young-easy-burden]], 451–55 (Young in Washington; the march as he pieced it together later: some twenty thousand at Clayborn Temple); [[w.report-of-the-department]], 17–18; [[w.hsca-final-report]], 280 (the march from Clayborn Temple, the windows on Beale, King led away, tear gas, the youth killed, sixty hurt, curfew and the Guard); [[w.hsca-final-report]], 289 (the march ends in a riot); [[w.hsca-final-report]], 411. The order: after [[cal.1968-03-28.king-memphis-5]], [[w.hsca-final-report]], 412 (the report one or two hours before the march). To check: *Memphis Commercial Appeal*, Mar. 29, 1968, at 1, 10, 25; *Washington Post*, Mar. 31, 1968, at A1; James Turner to Stephen Pollak, "Memphis Disturbance . . .," Apr. 1, 1968, Civil Rights Division, 144-72-658; FBI file 157-9146-45, 47, Mar. 29, 1968 (cited by [[w.garrow-bearing-the-cross]], 610 n.40); [[w.beifuss-at-the-river-i]], 211–42 (cited by [[w.branch-at-canaans-edge]], 730); [[w.frank-american-death]], 22–27 (cited by [[w.branch-at-canaans-edge]], 730); [[w.mcknight-last-crusade]], 53–55 (cited by [[w.branch-at-canaans-edge]], 730); [[w.fairclough-to-redeem-the-soul]], 372–75 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Commercial Appeal*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); *Atlanta Constitution*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Tri-State Defender*, April 6, 1968, at 1, 12 (cited by [[w.branch-at-canaans-edge]], 730, 733); [[w.honey-black-workers-remember]], 307–8 (cited by [[w.branch-at-canaans-edge]], 730); Goulden, *Atheneum, 1982.* (n.d.), 174 (cited by [[w.branch-at-canaans-edge]], 730); [[w.bailey-mine-eyes-have-seen]], 80–81 (cited by [[w.branch-at-canaans-edge]], 730); David Caywood oral history, May 20, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 731); "Day''s Log of Police Calls," MCA, March 29, 1968, p. 25 (cited by [[w.branch-at-canaans-edge]], 731); [[w.abernathy-and-the-walls-came]], 417–18 (cited by [[w.branch-at-canaans-edge]], 731); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, pp. 15—16 (cited by [[w.branch-at-canaans-edge]], 731); *Memphis Commercial Appeal*, March 29, 1968, at 25 (cited by [[w.branch-at-canaans-edge]], 732); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 29 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 66 (cited by [[w.branch-at-canaans-edge]], 732); Lux testimony in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17–18). No. C-68-80, April 4, 1968, p. 106, transcript courtesy of Charles F.Newman (cited by [[w.branch-at-canaans-edge]], 732); Stokes, *Report* (n.d.), 361–62 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 60–61 (cited by [[w.branch-at-canaans-edge]], 732); SAC, Memphis, to Director, 12:56 a.m., March 29, 1968, FBI File 157-1094, Serial 1405 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 68–69 (cited by [[w.branch-at-canaans-edge]], 733); Garrow, Bearing, p611 (cited by [[w.branch-at-canaans-edge]], 733); [[w.frank-american-death]], 27–29 (cited by [[w.branch-at-canaans-edge]], 733); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, p. 16 (cited by [[w.branch-at-canaans-edge]], 733); Wiretap transcript of telephone call between Stanley Levison and Andrew Young, 8:10 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); Wiretap transcript of telephone call between MLK and Stanley Levison, 9:15 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); New York LHM dated March 29, 1968, FK-3272 (cited by [[w.branch-at-canaans-edge]], 734). Check: [[w.garrow-bearing-the-cross]], 611, 613, has the second march resolved that night at the Holiday Inn Rivermont and announced at King''s press conference, Mar. 29. See [[cal.1968-03-18.king]]. Names: King, Ellington, Loeb, Bernard Lee, M. E. Nichols.'
     src:
       c: 98380fcc
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html: 1, 5, 6, 3, 4'
-        - 'w.garrow-bearing-the-cross 609–11: 5, 6, 4'
-        - 'via w.garrow-bearing-the-cross 610 n.40a: 5, 6, 4'
-        - 'via w.garrow-bearing-the-cross 610 n.40b: 5, 6'
-        - 'via w.garrow-bearing-the-cross 610 n.40c: 5, 6'
-        - 'w.branch-at-canaans-edge 730–34: ?'
-        - 'via x.1972.frank-gerold-an-american-death-1972: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.memphis-commercial-appeal-mar-29-1968: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.atlanta-constitution-march-29-1968-p: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.new-york-times-march-29-1968: 1, 5, 6, 3, 4'
-        - 'via x.1968-04-06.memphis-tri-state-defender-april-6: 1, 5, 6, 3, 4'
-        - 'via x.1999.honey-michael-keith-black-workers-remember: 1, 5, 6, 3, 4'
-        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 5, 6, 3, 4'
-        - 'via x.undated.bailey-ddarmy-mine-eyes-have-seen: 1, 5, 6, 3, 4'
-        - 'via x.1968-05-20.david-caywood-oral-history-may-20: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.days-log-of-police-calls-mca: 1, 5, 6, 3, 4'
-        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.new-york-times-march-29-1968-2: 1, 5, 6, 3, 4'
-        - 'via x.1968-04-04.lux-testimony-in-city-ofmemphis-v: 1, 5, 6, 3, 4'
-        - 'via x.undated.stokes-report: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.sac-memphis-to-director-12-56: 1, 5, 6, 3, 4'
-        - 'via x.undated.garrow-bearing-p611: 1, 5, 6, 3, 4'
-        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations-2: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between-2: 1, 5, 6, 3, 4'
-        - 'via x.1968-03-29.new-york-lhm-dated-march-29: 1, 5, 6, 3, 4'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'w.garrow-bearing-the-cross 609–11: 5, 7, 8, 4'
+        - 'via w.garrow-bearing-the-cross 610 n.40a: 5, 7, 8, 4'
+        - 'via w.garrow-bearing-the-cross 610 n.40b: 5, 7, 8'
+        - 'via w.garrow-bearing-the-cross 610 n.40c: 5, 7, 8'
+        - 'via x.1972.frank-gerold-an-american-death-1972: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.memphis-commercial-appeal-mar-29-1968: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.atlanta-constitution-march-29-1968-p: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.new-york-times-march-29-1968: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-04-06.memphis-tri-state-defender-april-6: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1999.honey-michael-keith-black-workers-remember: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.undated.bailey-ddarmy-mine-eyes-have-seen: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-05-20.david-caywood-oral-history-may-20: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.days-log-of-police-calls-mca: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.new-york-times-march-29-1968-2: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-04-04.lux-testimony-in-city-ofmemphis-v: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.undated.stokes-report: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.sac-memphis-to-director-12-56: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.undated.garrow-bearing-p611: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations-2: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between-2: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'via x.1968-03-29.new-york-lhm-dated-march-29: 1, 5, 7, 8, 9, 10, 11, 4'
         - 'w.kotz-judgment-days 401–02: 1'
-        - 'w.bernstein-guns-or-butter 493: ?'
-        - 'w.young-easy-burden 451–55: 1, 5, 6, 4'
+        - 'w.young-easy-burden 451–55: 1, 5, 7, 8, 4'
         - 'w.report-of-the-department 17–18: 1, 5'
-        - 'w.hsca-final-report 289: ?'
-        - 'w.hsca-final-report 411: 1, 5, 6, 3, 4'
+        - 'w.hsca-final-report 411: 1, 5, 7, 8, 9, 10, 11, 4'
+        - 'w.branch-at-canaans-edge 730–34: 8, 10, 4'
+        - 'w.bernstein-guns-or-butter 493: 7, 8, 9, 11'
+        - 'w.hsca-final-report 289: 5'
     gloss:
       title: Commentary
       text:
@@ -10010,17 +10108,20 @@ entries:
     place: peking
     thread: china-mao
     also: [india-and-china-cultural-revolution, china-zhou, china-army]
-    c: 'Mao with Lin Biao and Zhou Enlai, Zhongnanhai (swimming pool), with Huang Yongsheng, Wu Faxian and Wen Yucheng: his own secretaries only handle papers, staffs must be small; the Military Commission is the Office Group, its standing committee need not meet, the Office Group to add Liu Xianquan and answer to Lin directly, the political work group may go;{1} small transfers of commanders first, large later; Nie Fengzhi not suspended, to study as Chen Zaidao does.{2}'
+    c: 'Mao with Lin Biao and Zhou Enlai, Zhongnanhai (swimming pool), with Huang Yongsheng, Wu Faxian and Wen Yucheng: his own secretaries only handle papers, staffs must be small;{3} the Military Commission is the Office Group, its standing committee need not meet, the Office Group to add Liu Xianquan and answer to Lin directly, the political work group may go;{4} small transfers of commanders first, large later; Nie Fengzhi not suspended, to study as Chen Zaidao does.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Mar. 28, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 222–23 (Mar. 28, 1968); [[w.yang-jisheng-tiandi-fanfu]], I, 449 (Mao, with Lin Biao, receiving Huang Yongsheng and others: "the Military Commission is the Administrative Group; its Standing Committee need not meet; from now Vice-Chairman Lin runs the Administrative Group directly"); [[w.jian-zhou-enlai]], 585 (at a meeting on Mar. 28 Mao: no need for the Military Commission to meet any more, its role to be filled by an executive military group headed by Lin Biao); [[w.chen-yi-nianpu]], 1201 (March 1968, "soon after" Mar. 25; on Mao''s view the Military Commission''s Standing Committee is to meet no more, the Office Group in effect replacing it); [[w.liu-jixian-ye-jianying-nianpu]], II, 976 (Mar. 28, 1968; Mao, Lin Biao 林彪 and Zhou Enlai receive Huang Yongsheng 黄永胜, Wu Faxian 吴法宪, Wen Yucheng 温玉成 and others; Mao: the Office Group under Vice-Chairman Lin directly, the Military Commission is the Office Group, its Standing Committee need not meet; after this Ye Jianying 叶剑英 no longer directs the Commission''s daily work). Made public: 2013. To check: [[w.zedong-mao-zedong-nianpu]], VI, 157 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 449 n.69). Names: Mao Zedong, Lin Biao, Zhou Enlai, Huang Yongsheng, Wu Faxian, Wen Yucheng, Liu Xianquan, Nie Fengzhi, Chen Zaidao.'
     src:
       c: a738acc3
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Mar. 28, 1968: 1, 2'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 222–23: 1'
-        - 'w.yang-jisheng-tiandi-fanfu I, 449: ?'
-        - 'w.jian-zhou-enlai 585: 1'
-        - 'w.chen-yi-nianpu 1201: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 976: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, Mar. 28, 1968: 3, 4, 2'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 222–23: 3, 4'
+        - 'w.jian-zhou-enlai 585: 3, 4'
+        - 'w.yang-jisheng-tiandi-fanfu I, 449: 3, 4'
+        - 'w.chen-yi-nianpu 1201: 4'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 976: 3, 4'
     tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:huang-yongsheng, name:wu-faxian, vis:only:prc, name:chen-zaidao, name:liu-xianquan, name:nie-fengzhi, name:wen-yucheng]
   - id: cal.1968-03-28.vietnam-khe-sanh
     when: Mar. 28
@@ -10504,19 +10605,23 @@ entries:
     when: Mar. 29–30
     date: '1968-03-29'
     thread: king
-    c: Ray at the Long-Lewis Hardware Store in Bessemer, Ala.; then buys a Remington .243 at the Aeromarine Supply Company in Birmingham. Mar. 30, he exchanges it for a Remington .30-06.{1} He buys as "Harvey Lowmyer", the .243 with a Redfield scope, and returns it saying that his brother did not like it.{2} He pays $8.48 at the Travelodge in Birmingham on Mar. 29.{3} The .243's breech is caked with cosmoline and it cannot be loaded; the scope goes to the .30-06, for which he exchanges it. The price is $248.59.{4} Randolph Rosenson is in the Birmingham area that March.{5}
+    c: Ray at the Long-Lewis Hardware Store in Bessemer, Ala.;{6} then buys a Remington .243 at the Aeromarine Supply Company in Birmingham.{7} Mar. 30, he exchanges it for a Remington .30-06.{8} He buys as "Harvey Lowmyer", the .243 with a Redfield scope, and returns it saying that his brother did not like it.{2} He pays $8.48 at the Travelodge in Birmingham on Mar. 29.{3} The .243's breech is caked with cosmoline and it cannot be loaded; the scope goes to the .30-06, for which he exchanges it. The price is $248.59.{4} Randolph Rosenson is in the Birmingham area that March.{5}
+    cut_from:
+      '6': '1'
+      '7': '1'
+      '8': '1'
     n: '[[w.bernstein-guns-or-butter]], 494; [[w.report-of-the-department]], 53, 79–80, 159; [[w.hsca-final-report]], 393; [[w.hsca-final-report]], 397 (the purchase at Aeromarine); [[w.hsca-final-report]], 398 (Ray registers at the South Birmingham Travelodge as Galt, Mar. 29); [[w.hsca-final-report]], 293, 297 (the .243 and the exchange for the .30-06); [[w.hsca-final-report]], 335, 354–55 (the purchase and exchange). Check: the House committee calls the first rifle a .243 Remington (335) and a .243 Winchester (355). To check: [[w.frank-american-death]] (cited by [[w.bernstein-guns-or-butter]], 499 n.6); FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 53, 79); FBI file Memphis 44-1987 (cited by [[w.report-of-the-department]], 53). See [[cal.1968-03-17.king]]. Names: Ray.'
     src:
       c: 16a65fb6
       rows:
-        - 'w.bernstein-guns-or-butter 494: 1'
-        - 'via x.1972.frank-an-american-death: 1'
-        - 'w.report-of-the-department 53, 79–80, 159: 1, 2, 3, 4'
+        - 'w.bernstein-guns-or-butter 494: 6, 7, 8'
+        - 'via x.1972.frank-an-american-death: 6, 7, 8'
+        - 'w.report-of-the-department 53, 79–80, 159: 6, 7, 8, 2, 3, 4'
         - 'w.hsca-final-report 393: 5'
-        - 'w.hsca-final-report 397: ?'
-        - 'w.hsca-final-report 398: ?'
-        - 'w.hsca-final-report 293, 297: ?'
-        - 'w.hsca-final-report 335, 354–55: ?'
+        - 'w.hsca-final-report 397: 7'
+        - 'w.hsca-final-report 398: 3'
+        - 'w.hsca-final-report 293, 297: 7, 8'
+        - 'w.hsca-final-report 335, 354–55: 7, 8'
     tags: [a:place:bessemer, a:place:birmingham]
   - id: cal.1968-03-29.vietnam-205000-3
     when: Mar. 29
@@ -11229,9 +11334,9 @@ entries:
       c: 40fd4468
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 232–33: 1, 2'
-        - 'w.macfarquhar-maos-last-revolution 240: ?'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.4: 2'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.4: 2'
+        - 'w.macfarquhar-maos-last-revolution 240: 1'
     tags: [polity:prc, name:mao-zedong]
   - id: cal.1968-03-30.china-leadership-4
     when: Mar. 30
@@ -11579,7 +11684,6 @@ entries:
         - 'via w.garrow-bearing-the-cross 618 n.47b: 1, 2'
         - 'via w.garrow-bearing-the-cross 618 n.47c: 3'
         - 'via w.garrow-bearing-the-cross 618 n.47d: 3'
-        - 'w.branch-at-canaans-edge 745–46: ?'
         - 'via x.1968-04-01.new-york-times-april-1-1968-2: 1, 2, 3'
         - 'via x.1965.blackside-inc-eyes-on-the-prize-3: 1, 2, 3'
         - 'via x.1968-03-31.milk-sermon-listed-as-sleeping-through: 1, 2, 3'
@@ -11587,8 +11691,9 @@ entries:
         - 'via x.1968-03-31.martin-luther-king-at-national-cathedral: 1, 2, 3'
         - 'via x.1968-04-01.atlanta-constitution-april-1-1968-p: 1, 2, 3'
         - 'w.kotz-judgment-days 409: 1'
-        - 'w.hsca-final-report 281: ?'
         - 'w.hsca-final-report 297: 1'
+        - 'w.branch-at-canaans-edge 745–46: 1'
+        - 'w.hsca-final-report 281: 1'
     tags: [name:king-martin-luther-jr, name:johnson-lyndon-b, name:young-andrew-j-jr, name:conyers-john-jr, name:hatcher-richard-g, a:place:washington]
   - id: cal.1968-03-31.robert-kennedy
     when: Mar. 31
@@ -11613,8 +11718,8 @@ entries:
         - 'w.sorensen-counselor 461: 2, 6'
         - 'w.schlesinger-journals 285: 2, 6, 9'
         - 'w.witcover-85-days 126–32: 2, 4, 6, 7'
-        - 'w.witcover-resurrection-of-richard-nixon 279: ?'
-        - 'w.buchanan-greatest-comeback 237: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 279: 1, 4'
+        - 'w.buchanan-greatest-comeback 237: 2, 3'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, state:ny, city:nyc, name:dutton-frederick-g, name:sorensen-theodore-c, name:vanden-heuvel-william-j, name:walinsky-adam, name:kennedy-edward-m, name:smith-stephen-e, name:daley-richard-j, name:obrien-lawrence-f]
     variants:
       - unit: '1'
@@ -11625,6 +11730,10 @@ entries:
         witness: w.witcover-85-days
         reads: 'Witcover: the telegram, calling Johnson''s action "truly magnanimous," "finally was dispatched in the early hours."'
         at: '132'
+      - unit: '1'
+        witness: w.witcover-resurrection-of-richard-nixon
+        reads: at Kennedy Airport, not La Guardia
+        at: '279'
   - id: cal.1968-03.elections-1968
     when: Mar., after the 21st
     date: 1968-03
@@ -11678,19 +11787,25 @@ entries:
     also: [vietnam-205000]
     follows:
       - cal.1968-03-31.elections-1968-johnson-7
-    c: 'The statement withdrawing from the race, by Busby''s account. In the West Hall in the morning, Johnson: "I want out of this cage"; Busby to work the January statement over with Christian; the chances of going through with it "eighty-twenty against." The last line''s "will not accept" changed to "would" ("too presumptuous") and put back in the evening. At lunch the Krims and Luci Nugent argue against it.{1} Connally, asked through Christian: "Tonight is better than tomorrow night."{2} Johnson to Busby, after breakfast: "No, we have heard nothing from Hanoi. Not a whisper, not a wink."{3}'
+    c: 'The statement withdrawing from the race, by Busby''s account. In the West Hall in the morning, Johnson: "I want out of this cage";{4} Busby to work the January statement over with Christian;{5} the chances of going through with it "eighty-twenty against." The last line''s "will not accept" changed to "would" ("too presumptuous") and put back in the evening.{7} At lunch the Krims and Luci Nugent argue against it.{8} Connally, asked through Christian: "Tonight is better than tomorrow night."{2} Johnson to Busby, after breakfast: "No, we have heard nothing from Hanoi. Not a whisper, not a wink."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
+      '7': '6'
+      '8': '6'
     n: '[[w.longley-lbjs-1968]], 85–98 (Busby''s account; Lady Bird Johnson''s); [[w.branch-at-canaans-edge]], 747–48 ("No, we have heard nothing from Hanoi"); [[w.bernstein-guns-or-butter]], 490–91 (Busby, Christian and Mrs. Johnson on the text; the Krims; at 8:40 Rostow and Clifford shown the last paragraphs; Clifford: "you are entitled to make this decision"); [[w.johnson-white-house-diary]], 643–44 (Mar. 31: a little after 2 o''clock lunch for Johnson, Mrs. Johnson, Luci, Pat, Mathilde and Arthur Krim, with Busby called in from the Treaty Room; "Mathilde''s eyes were full of tears, and Luci had obviously been crying"; Johnson "congealing into a calm, quiet state of mind"; "I do not believe I can unite this country," which she has heard "increasingly these last months"; the Krims'' protests, "You can''t mean this!" and "Oh no, no!", come at Johnson''s reading earlier, not at lunch; Busby "cloaked it in its final words," Johnson "the architect and the planner"; the diary has no "eighty-twenty," no "cage," no Connally and no change of "will not accept"). The order: after [[cal.1968-03-31.elections-1968-johnson-7]], the diary''s order alone ([[w.johnson-white-house-diary]], 643, 643–44, its order on the pages, under the day''s heading). To check: [[w.busby-thirty-first-of-march]], 188–225; Christian to Johnson, Mar. 31, 1968, President''s Appointment File (Diary Backup), Box 94, LBJ Library (cited by [[w.longley-lbjs-1968]], 95 n.54); President''s Daily Diary, March 31, 1968, LBJ (cited by [[w.branch-at-canaans-edge]], 746); Johnson, *AWhite House Diary* (1970), 642–43 (cited by [[w.branch-at-canaans-edge]], 746); Int. Lynda Johnson Robb, June 18, 1991 (Branch) (cited by [[w.branch-at-canaans-edge]], 746); [[w.johnson-vantage-point]], 431–37 (cited by [[w.branch-at-canaans-edge]], 746); Johnson, *AWhite House Diary* (1970), 644 (cited by [[w.branch-at-canaans-edge]], 748). See [[cal.1967-10-03.vietnam]]. Names: Johnson, Busby, Christian, Luci Nugent, Connally.'
     src:
       c: 54c34346
       rows:
-        - 'w.longley-lbjs-1968 85–98: 1, 2'
+        - 'w.longley-lbjs-1968 85–98: 4, 5, 7, 8, 2'
         - 'via w.longley-lbjs-1968 95 n.54: 2'
-        - 'via x.1968-03-31.presidents-daily-diary-march-31-1968: 1, 2'
-        - 'via x.1970.johnson-lady-bird-awhite-house-diary: 1, 2'
-        - 'via x.1991-06-18.int-lynda-johnson-robb-june-18: 1, 2'
-        - 'w.bernstein-guns-or-butter 490–91: ?'
-        - 'w.johnson-white-house-diary 643–44: ?'
+        - 'via x.1968-03-31.presidents-daily-diary-march-31-1968: 4, 5, 7, 8, 2'
+        - 'via x.1970.johnson-lady-bird-awhite-house-diary: 4, 5, 7, 8, 2'
+        - 'via x.1991-06-18.int-lynda-johnson-robb-june-18: 4, 5, 7, 8, 2'
         - 'w.branch-at-canaans-edge 747–48: 3'
+        - 'w.bernstein-guns-or-butter 490–91: 5, 8'
+        - 'w.johnson-white-house-diary 643–44: 5, 8'
     tags: [name:johnson-lyndon-b, name:busby-horace, name:christian-george, name:nugent-luci-baines-johnson, name:connally-john, ok:note-substance, a:place:hanoi]
     time_range:
       - 1968-03-31T11:00Z
@@ -11698,6 +11813,11 @@ entries:
     time_band: morning
     time_zone: America/New_York
     range_basis: record
+    variants:
+      - unit: '8'
+        witness: w.johnson-white-house-diary
+        reads: the Krims protest at the earlier reading, not at lunch
+        at: 643–44
   - id: cal.1968-03-31.elections-1968-4
     when: Mar. 31
     date: '1968-03-31'
@@ -11716,8 +11836,8 @@ entries:
         - 'w.white-making-of-the-president-1969 119: 1, 2, 3'
         - 'w.branch-at-canaans-edge 747: ?'
         - 'via x.undated.i-bid-pp205-6-humphrey-education: 1, 2, 3'
-        - 'w.zelizer-fierce-urgency-of-now 292–93: ?'
-        - 'w.johnson-white-house-diary 643: ?'
+        - 'w.zelizer-fierce-urgency-of-now 292–93: 1'
+        - 'w.johnson-white-house-diary 643: 1'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:jones-james-r, a:place:mexico-city]
     time_range:
       - 1968-03-31T11:00Z
@@ -11742,7 +11862,7 @@ entries:
         - 'via w.longley-lbjs-1968 96 n.62: 1'
         - 'via w.longley-lbjs-1968 96 n.64: 2'
         - 'via w.longley-lbjs-1968 96 n.65: 4'
-        - 'w.johnson-white-house-diary 644: ?'
+        - 'w.johnson-white-house-diary 644: 1'
     tags: [name:dobrynin-anatoly, name:harriman-w-averell, name:rostow-walt-w, name:johnson-lyndon-b, a:polity:ussr, a:place:geneva, a:place:hanoi, a:polity:prc]
   - id: cal.1968-03-31.elections-1968-5
     when: Mar. 31
@@ -12216,8 +12336,8 @@ entries:
       rows:
         - 'w.bernstein-guns-or-butter 499–500: 1, 2, 3'
         - 'via x.undated.lawrence-f-obrien-oral-history-interview-lbj: 1, 2, 3'
-        - 'w.obrien-no-final-victories 232: ?'
-        - 'w.witcover-85-days 130–31: ?'
+        - 'w.obrien-no-final-victories 232: 1, 2, 3'
+        - 'w.witcover-85-days 130–31: 1'
     tags: [name:kennedy-robert-f, name:obrien-lawrence-f, name:humphrey-hubert-h, a:polity:mx]
     time_range:
       - 1968-04-01T02:00Z
@@ -12303,7 +12423,7 @@ entries:
       rows:
         - 'w.wofford-of-kennedys-and-kings 442: 1, 2'
         - 'w.nixon-rn 299: 1'
-        - 'w.buchanan-greatest-comeback 219–20: ?'
+        - 'w.buchanan-greatest-comeback 219–20: 1'
     tags: [name:kennedy-robert-f, name:mccarthy-eugene-j, name:kempton-murray, a:place:new-hampshire]
   - id: cal.1968-03.elections-1968-johnson
     when: Mar.

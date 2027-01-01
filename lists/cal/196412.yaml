@@ -513,17 +513,27 @@ entries:
     place: berkeley
     thread: students
     also: [california]
-    c: Berkeley.{1} Savio on the steps of Sproul Hall; the Free Speech Movement occupies the building. On Brown's order the police arrest nearly 800 in the morning.{2}
+    c: Berkeley.{1} Savio on the steps of Sproul Hall;{3} the Free Speech Movement occupies the building.{5} On Brown's order the police arrest nearly 800 in the morning.{6}
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
     n: 'Savio, Sproul Hall steps, Berkeley. [[w.bernstein-guns-or-butter]], 405 (perhaps 5,000; Baez; 773 booked from 3:05 a.m. Dec. 3); [[w.buchanan-greatest-comeback]], 254 (Savio''s speech; Savio''s Sproul Hall speech, quoted; the police car held thirty hours, as Buchanan has it); [[w.churchill-cointelpro-papers]], 171 (814 arrested; a strike of five days). [[w.rarick-california-rising]], 3. Check: [[w.churchill-cointelpro-papers]], 171, gives 814 students arrested. See [[cal.1964-10-01.students]]. Names: Savio, Brown.'
     src:
       c: d106face
       rows:
         - 'w.bernstein-guns-or-butter 405: 1'
-        - 'w.buchanan-greatest-comeback 254: ?'
-        - 'w.churchill-cointelpro-papers 171: ?'
-        - 'w.rarick-california-rising 3: 1, 2'
+        - 'w.rarick-california-rising 3: 1, 3, 5, 6'
+        - 'w.buchanan-greatest-comeback 254: 3'
+        - 'w.churchill-cointelpro-papers 171: 6'
     tags: [name:savio-mario, name:brown-edmund-g, a:place:berkeley, state:ca]
     short: Sproul Hall
+    variants:
+      - unit: '6'
+        witness: w.churchill-cointelpro-papers
+        reads: 814 arrested
+        at: '171'
   - id: cal.1964-12-02.students-7
     when: Dec. 2–3
     date: '1964-12-02'
@@ -2520,7 +2530,7 @@ entries:
         - 'via w.branch-pillar-of-fire 544 n.we-are-told-that: 1, 2'
         - 'via w.branch-pillar-of-fire 544 n.faculty-voted-to-support: 1, 2'
         - 'w.bernstein-guns-or-butter 406: 1'
-        - 'w.buchanan-greatest-comeback 254–55: ?'
+        - 'w.buchanan-greatest-comeback 254–55: 2'
     gloss:
       title: Commentary
       text:
@@ -3127,10 +3137,10 @@ entries:
         - 'via w.staaveren-u-s-air-force 44 n.37e: 2, 3, 4'
         - 'via w.kaplan-mcnamara-ascendancy-1961-1965 257 n.109a: 1, 2, 3'
         - 'via w.kaplan-mcnamara-ascendancy-1961-1965 257 n.109b: 1, 2'
-        - 'w.anthony-war-in-northern-laos 144: ?'
         - 'via w.anthony-war-in-northern-laos 144 n.38: 1, 2, 3, 4, 5'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 257: 1'
         - 'w.lich-su-khang-chien-chong-my III, 369: 2'
+        - 'w.anthony-war-in-northern-laos 144: 2'
     tags: [name:sullivan-william-h, name:souvanna-phouma, place:vientiane, a:place:vientiane]
     time_range:
       - 1964-12-10T05:00Z
@@ -3166,8 +3176,8 @@ entries:
         - 'w.bernstein-guns-or-butter 216: 1'
         - 'w.young-easy-burden 321–22: 1'
         - 'w.purdum-idea-whose-time-has-2014 333: 1'
-        - 'w.hsca-final-report 272–73: ?'
         - 'w.hsca-final-report 273: 2'
+        - 'w.hsca-final-report 272–73: 1'
     gloss:
       title: Commentary
       text:
@@ -3669,12 +3679,12 @@ entries:
       rows:
         - 'w.macv-command-history-1964 113: 1, 2'
         - 'via w.macv-command-history-1964 113 n.167: 1'
-        - 'w.anthony-war-in-northern-laos 144, 146: ?'
         - 'w.cosmas-joint-chiefs-of-staff-2012 189–90: 1, 2'
         - 'via x.1964-12-12.mr-subj-meeting-of-national-security: 1'
         - 'via x.1964-12-12.jcs-2883-to-cincpac-dec-12-1964: 1'
         - 'via x.1964-12-21.nmcc-opsum-217-64-dec-21-1964: 2'
         - 'w.westmoreland-soldier-reports 110: 1'
+        - 'w.anthony-war-in-northern-laos 144, 146: 1'
     tags: [a:polity:la]
     short: Barrel Roll
     variants:
@@ -3682,6 +3692,10 @@ entries:
         witness: w.westmoreland-soldier-reports
         reads: Operations began on December 14, 1964
         at: '110'
+      - unit: '1'
+        witness: w.anthony-war-in-northern-laos
+        reads: first missions Dec. 14
+        at: 144, 146
   - id: cal.1964-12-12.king
     when: Dec. 12–16
     date: '1964-12-12'
@@ -3825,8 +3839,8 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVII, 469 n.1a: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XVII, 469 n.1b: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XVII, 469 n.3: 1, 2'
-        - 'w.mao-zedong-zhuan VI, ch. 74: ?'
         - 'w.qian-xiangli-lishi-de-bianju 398–99 and n.9: 1'
+        - 'w.mao-zedong-zhuan VI, ch. 74: 1'
     tags: [polity:prc, name:mao-zedong, name:bo-yibo, vis:only:prc, name:chen-zhengren]
   - id: cal.1964-12-12.china-leadership-6
     when: Dec. 12
@@ -4033,11 +4047,11 @@ entries:
     src:
       c: b63f866e
       rows:
-        - 'w.risen-bill-of-the-century 249: ?'
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep379/usrep379241/usrep379241.pdf: 1'
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep379/usrep379294/usrep379294.pdf: 1'
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep379/usrep379306/usrep379306.pdf: 3'
-        - 'w.purdum-idea-whose-time-has-2014 329–30: ?'
+        - 'w.risen-bill-of-the-century 249: 1, 2'
+        - 'w.purdum-idea-whose-time-has-2014 329–30: 1'
     tags: [a:place:birmingham]
     short: '*Heart of Atlanta*'
     time_range:
@@ -4058,8 +4072,8 @@ entries:
       rows:
         - 'w.kotz-judgment-days 245: 1, 2'
         - 'via w.kotz-judgment-days 245 n.41: 1, 2'
-        - 'w.zelizer-fierce-urgency-of-now 204: ?'
         - 'w.bernstein-guns-or-butter 223: 1'
+        - 'w.zelizer-fierce-urgency-of-now 204: 1'
     tags: [name:johnson-lyndon-b, name:katzenbach-nicholas]
   - id: cal.1964-12-14.voting-rights-selma
     when: Dec. 14
@@ -4287,7 +4301,10 @@ entries:
     also: [china-liu, china-agriculture]
     follows:
       - cal.1964-12-15.china-leadership-2
-    c: 'The Central Work Conference opens, Beijing, the Hall of the People, Hebei Hall, afternoon, Mao presiding (to Jan. 14, 1965): on the rural socialist education movement, to adopt a document on it.{1} Liu Shaoqi opens the movement''s problems.{3} Liu: leading cadres are to go down, squat at points and investigate, and redo the classification of class status in the villages.{10} Mao interjects: this is a plenum, enlarged; he is for clearing out some millions of Party members;{4} no levy on grain where concealed land is reported.{5} A plenary every afternoon at 3:30.{6} Liu raises Tao Zhu''s letter on a new rich stratum.{7} Deng Xiaoping, Peng Zhen and Zhu De attend;{8} Chen Yun absent, ill.{9} Zhou Enlai on Khrushchev''s fall (below).{11}'
+    c: 'The Central Work Conference opens, Beijing, the Hall of the People, Hebei Hall, afternoon, Mao presiding (to Jan. 14, 1965): on the rural socialist education movement, to adopt a document on it.{1} Liu Shaoqi opens the movement''s problems.{3} Liu: leading cadres are to go down, squat at points and investigate, and redo the classification of class status in the villages.{10} Mao interjects: this is a plenum, enlarged;{12} he is for clearing out some millions of Party members;{13} no levy on grain where concealed land is reported.{5} A plenary every afternoon at 3:30.{6} Liu raises Tao Zhu''s letter on a new rich stratum.{7} Deng Xiaoping, Peng Zhen and Zhu De attend;{8} Chen Yun absent, ill.{9} Zhou Enlai on Khrushchev''s fall (below).{11}'
+    cut_from:
+      '12': '4'
+      '13': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Dec. 15, 1964 (the session), and Dec. 15, 1964–Jan. 14, 1965 (the conference). [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 609 (Dec. 15, 1964–Jan. 14, 1965; Liu attends the national work conference the Politburo calls; Mao criticizes the leadership method of the movement''s first stage); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 610 (Dec. 15, 1964); [[w.macfarquhar-origins-of-the-cultural]], III, 419 (the conference opens on Dec. 15 with Liu Shaoqi''s report on the movement''s problems, then breaks into small groups); [[w.deng-xiaoping-nianpu-1904]], III, 1839 (Dec. 15, 1964–Jan. 14, 1965; Deng attends the Central Work Conference 中央工作会议 Mao presides over; its main subject is the present rural socialist education movement, the adoption of papers on it and the solving of problems of the movement''s former stage; from Mao''s repeated remarks the conference''s minutes, ''Some problems now raised in the rural socialist education movement'', are put together in draft, listing twenty-three problems, later called the ''Twenty-three Articles''; on Dec. 15–19 Deng attends the plenary every afternoon); [[w.mao-zedong-zhuan]], VI, ch. 73 (Dec. 15 the Central Work Conference, Dec. 15–28, from the Standing Committee''s decision of Nov. 25; Mao presides in the afternoon; Liu raises Tao Zhu''s letter on a new rich stratum, the length of the front, landlord families in the organs; Mao: no extra levy on grain; Zhou: none in the whole period (n.34)). [[w.yang-jisheng-mubei]], II, 1144 (the Central Work Conference, Dec. 15, 1964 to Jan. 14, 1965, held to discuss the four cleans and draw up the 23 Articles); [[w.peng-zhen-nianpu-1902]], IV, 378 (Dec. 15, 1964–Jan. 14, 1965; Peng Zhen at the Central Work Conference, chiefly on rural socialist education; Mao criticizes the movement''s leaders for an unclear view of the struggle''s nature, human-sea tactics and no mass line; set to end Dec. 28, it runs into January over Mao''s and Liu Shaoqi''s differences on its nature and methods; at its end Mao revises "Some current problems raised in the rural socialist education movement" (the "Twenty-three Articles"): most cadres good or fairly good, the lightly "unclean" freed soon; teams to rely on the masses and cadres, a three-way union; some "left" deviations corrected; but the stress "整党内那些走资本主义道路的当权派," in front of or behind the scenes, with backers below and above, even in the provinces and central departments; issued Jan. 14, 1965 to the provincial committees, the central ministries'' Party groups and the General Political Department); [[w.jian-zhou-enlai]], 518 (at the conference Liu speaks on the movement and Mao interrupts him again and again: "bourgeois" in "new bourgeois elements" the peasants do not understand; against Liu''s wish to drop "rectifying the Party," Mao supports it, millions of members "not true Communists"; Zhou silent; not the day); [[w.pu-weihua-zalan-jiu-shijie]], 5 (the conference of December 1964 to January 1965: Mao and Liu Shaoqi divided on the movement''s nature, Liu holding to the contradiction of the four cleans and four uncleans, Mao to that of socialism and capitalism, its point to rectify the power holders on the capitalist road); [[w.zhu-de-nianpu-xinbian]], III, 1924 (Dec. 15, 1964–Jan. 14, 1965; Zhu De 朱德 attends the work conference the Politburo calls at Peking 北京 on the socialist education movement: its first part under Liu Shaoqi 刘少奇, which draws up the *Summary of the national work conference called by the Politburo* 中央政治局召集的全国工作会议讨论纪要; its second under Mao Zedong 毛泽东, which takes the adopted summary up again and draws up *Some questions now arising in the rural socialist education movement* 农村社会主义教育运动中目前提出的一些问题, the "Twenty-three Articles" 二十三条); [[w.chen-yun-nianpu-xiuding]], III, 147 (Dec. 15–Jan. 14, 1965, Mao presiding: the Twenty-three Articles, the movement aimed at those in authority in the Party taking the capitalist road; Mao criticizes Liu Shaoqi''s "four clean and four unclean" and the overlapping contradictions, and the two "independent kingdoms" in Peking, the Secretariat and the Planning Commission; Chen Yun absent, ill); [[w.teiwes-tragedy-of-lin-biao]], 202–03 (the national work conference, Dec. 15 to January 1965; no evidence that Lin attended); [[w.qian-xiangli-lishi-de-bianju]], 399, 524 (the conference opens Dec. 15 on the movement; not who presided). Made public: [[w.en-zhou-zongli-shengping-dashiji]], 448 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106f, the note of the passage on the opening with Liu''s report). Check: the conference''s close; some sources end it Dec. 28, with the seventeen articles, others Jan. 14, 1965, with the Twenty-three (III, 419 n.106). The order: after [[cal.1964-12-15.china-leadership-2]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1923–24, 1924). Check: [[w.qian-xiangli-lishi-de-bianju]], 399, has Liu preside, and Deng tell Mao he need not come. To check: [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 508, 507 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106a); [[w.history-of-the-chinese]], 314–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106b); [[w.zhonggong-dangshi-dashi-nianbiao]], 337 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106c); [[w.zhonghua-renmin-gongheguo-fengyun]], 1, 962 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106d); [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 515–16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106e); [[w.en-zhou-zongli-shengping-dashiji]], 448 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106f); [[w.zheng-liu-shaoqi-yi-sheng]], 398 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106g); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1128, 1130, 1132 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.106h); Central Work Conference 中央工作会议, record 记录, Dec. 15, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.34); [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1366–71; [[w.liu-shaoqi-zhuan]], II, 965–67 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 5 n.11). Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Khrushchev, Tao Zhu, Deng Xiaoping, Peng Zhen, Zhu De, Chen Yun. Check: whether Huai En, 448 (1986) dates the opening Dec. 15 and prints the day; if not, the next earliest cited, [[w.zhonggong-dangshi-dashi-nianbiao]], 337 (1987).'
     src:
       c: 7d13f532
@@ -4308,12 +4325,12 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.73 n.34: 3, 5'
         - 'w.yang-jisheng-mubei II, 1144: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 378: 1, 8'
-        - 'w.jian-zhou-enlai 518: ?'
-        - 'w.pu-weihua-zalan-jiu-shijie 5: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1924: 1, 8'
         - 'w.chen-yun-nianpu-xiuding III, 147: 1, 9'
         - 'w.teiwes-tragedy-of-lin-biao 202–03: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 399, 524: ?'
+        - 'w.jian-zhou-enlai 518: 3, 13'
+        - 'w.pu-weihua-zalan-jiu-shijie 5: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 399, 524: 1'
     tags: [name:mao-zedong, name:zhou-enlai, name:liu-shaoqi, name:khrushchev-nikita-s, polity:prc, vis:only:prc, name:tao-zhu, name:deng-xiaoping, name:peng-zhen, name:zhu-de, name:chen-yun, a:place:peking, a:place:hebei]
     aliases: [cal.1964-12-15.china-leadership-4]
     variants:
@@ -4345,15 +4362,20 @@ entries:
     date: '1964-12-15'
     thread: china-four-cleanups
     also: [china-zhou]
-    c: 'Zhou attends the Politburo meeting, which discusses his draft Government Work Report for the Third National People''s Congress, first session.{1} Explains the report in detail and presents the paragraph Mao added to it. Announces the abolition of the State Council''s Premier''s Office and a cut in secretaries. (Mao''s paragraph stresses Marxist theory of knowledge and dialectics: history moves ever from necessity to freedom and never ends; mankind must keep summing up experience, discovering, inventing, creating, advancing; talk of halt, pessimism, inaction and complacency is wrong.){2}'
+    c: 'Zhou attends the Politburo meeting, which discusses his draft Government Work Report for the Third National People''s Congress, first session.{1} Explains the report in detail and presents the paragraph Mao added to it.{3} Announces the abolition of the State Council''s Premier''s Office and a cut in secretaries.{5} (Mao''s paragraph stresses Marxist theory of knowledge and dialectics: history moves ever from necessity to freedom and never ends; mankind must keep summing up experience, discovering, inventing, creating, advancing; talk of halt, pessimism, inaction and complacency is wrong.){6}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 692 (Dec. 15, 1964); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 610 (Dec. 15, 1964; Liu presides at the Politburo meeting, which discusses and adopts Zhou Enlai''s government work report for the First Session of the Third NPC); [[w.peng-zhen-nianpu-1902]], IV, 378 (Dec. 15, 1964; Peng Zhen at the Politburo on Zhou Enlai''s draft Government Work Report for the third NPC''s first session; in the afternoon at the work conference''s plenary, Mao presiding, hearing Zhou on his Soviet visit and the talks of the two parties); [[w.zhu-de-nianpu-xinbian]], III, 1923–24 (Dec. 15, 1964; Zhu De 朱德 at the Politburo meeting 中共中央政治局会议 on the draft *Report on the Work of the Government* 政府工作报告 Zhou Enlai 周恩来 is to give at the first session of the Third NPC 第三届全国人大第一次会议; Zhou explains it and reads the passage Mao Zedong 毛泽东 has added: human history a constant development from the realm of necessity to the realm of freedom, never to end; theories of standstill, pessimism, inaction and complacency all wrong). Made public: 1996. Names: Zhou Enlai, Mao Zedong.'
     src:
       c: d355af40
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 692: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 692: 1, 3, 5, 6'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 610: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 378: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1923–24: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 378: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1923–24: 1, 3, 6'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc]
   - id: cal.1964-12-15.china-leadership-3
     when: Dec. 15
@@ -4598,7 +4620,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 694: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 430: 1'
-        - 'w.chen-yi-nianpu 1073: ?'
+        - 'w.chen-yi-nianpu 1073: 1'
     tags: [name:zhou-enlai, polity:prc, polity:dz, vis:only:prc+dz, name:ammar-ouzegane, a:polity:dz, a:polity:prc, name:ben-bella-ahmed]
     time_zone: Asia/Shanghai
   - id: cal.1964-12-16.china-leadership-3
@@ -5199,8 +5221,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 694: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 610: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 379: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1924: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 379: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1924: 1'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1964-12-18.china-leadership-2
     when: Dec. 18
@@ -5637,7 +5659,18 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-mao, china-agriculture]
-    c: 'Mao presides over an enlarged Politburo Standing Committee, Hebei Hall, afternoon, on the main contradiction in the countryside;{1} 31 present.{2} Liu: Tao Zhu says it is between the better-off peasant stratum and the poor and lower-middle peasants.{3} Mao: the landlords and rich peasants are the backstage bosses, the cadres of the four uncleans the men in power;{4} the center is these brigade and team cadres;{5} mobilize the masses to rectify the Party, the branch, the commune committee;{6} do not say "stratum"; landlords and rich peasants not above 7 or 8 percent of households, about 10 percent of people;{7} "a leftist tide" feared if 20 percent.{8} Liu declines to chair and speaks first. Mao: 20 percent of 700 million would be 140 million. Deng: the target in the end a few percent. Liu: the main contradiction is between the four cleans and the four uncleans; Tao Zhu agrees; Mao: "not subject to man''s will."{9} By Wang Guangmei''s and Liu Yuan''s account, Liu asks who in the Coal or Metallurgy ministry is a capitalist roader in power; Mao: "Zhang Linzhi is!"{10} Bo Yibo: rectify the department''s Party group, the factory''s secretary and director first; Li Xiannian: else the poor and lower-middle peasants are rectified in the end.{11} Peng Zhen attends.{12} Mao: rotten provincial committees, Anhui, Qinghai, Guizhou, Gansu; Wu Zhipu very "left"; at Metallurgy "catch the king first," Wang Heshou.{13}'
+    c: 'Mao presides over an enlarged Politburo Standing Committee, Hebei Hall, afternoon, on the main contradiction in the countryside;{1} 31 present.{2} Liu: Tao Zhu says it is between the better-off peasant stratum and the poor and lower-middle peasants.{3} Mao: the landlords and rich peasants are the backstage bosses, the cadres of the four uncleans the men in power;{4} the center is these brigade and team cadres;{5} mobilize the masses to rectify the Party, the branch, the commune committee;{6} do not say "stratum"; landlords and rich peasants not above 7 or 8 percent of households, about 10 percent of people;{7} "a leftist tide" feared if 20 percent.{8} Liu declines to chair and speaks first.{19} Mao: 20 percent of 700 million would be 140 million.{20} Deng: the target in the end a few percent.{21} Liu: the main contradiction is between the four cleans and the four uncleans;{15} Tao Zhu agrees; Mao: "not subject to man''s will."{16} By Wang Guangmei''s and Liu Yuan''s account, Liu asks who in the Coal or Metallurgy ministry is a capitalist roader in power;{17} Mao: "Zhang Linzhi is!"{18} Bo Yibo: rectify the department''s Party group, the factory''s secretary and director first;{22} Li Xiannian: else the poor and lower-middle peasants are rectified in the end.{23} Peng Zhen attends.{12} Mao: rotten provincial committees, Anhui, Qinghai, Guizhou, Gansu; Wu Zhipu very "left"; at Metallurgy "catch the king first," Wang Heshou.{13}'
+    cut_from:
+      '14': '9'
+      '15': '9'
+      '16': '9'
+      '17': '10'
+      '18': '10'
+      '19': '14'
+      '20': '14'
+      '21': '14'
+      '22': '11'
+      '23': '11'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Dec. 20, 1964. [[w.zhou-enlai-nianpu-1949]], II, 695 (Dec. 20, 1964: Zhou attends the enlarged Politburo Standing Committee, which discusses rural socialist education, the chief contradiction in the countryside, the content of the "four cleanups", the nature of the "four uncleans", the proportion to strike; until early January 1965 he attends the enlarged Standing Committee''s meetings more than once, on drafts on the movement); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 610 (Dec. 20, 1964; Liu attends the enlarged meeting of the Politburo Standing Committee, which takes up further the problems raised in the movement across the country); [[w.macfarquhar-origins-of-the-cultural]], III, 419–22 (the discussion of Dec. 20, perhaps a Standing Committee meeting: Liu arrives after Mao and is told to speak first; the main contradiction; Mao''s 20 percent, some 140 million, and a ceiling of 10 percent of families labeled; going easy on embezzlers; the Party members among the unclean cadres; Bo Yibo and Li Xiannian: strike the power holders first); [[w.deng-xiaoping-nianpu-1904]], III, 1840 (Dec. 20, 1964; afternoon, 下午; Deng at the enlarged Politburo Standing Committee meeting Mao presides over, chiefly on the main contradiction in the countryside at present); [[w.mao-zedong-zhuan]], VI, ch. 73 (Dec. 20, afternoon, the Hebei Hall of the Great Hall: the enlarged Standing Committee; Mao asks Liu to chair, Liu declines and speaks first; Liu raises Tao Zhu''s "stratum"; Mao: the landlords and rich peasants are the backstage bosses, the cadres of the four uncleans the holders of power; the center the brigade and team cadres; the Party to be rectified; no "stratum"; households not above 7–8 percent, persons not above 10 (n.35)). [[w.yang-jisheng-mubei]], II, 1144–45 n.67 (Liu: the main contradiction is between the four cleans and the four uncleans, the nature of it the people''s and the enemy''s interwoven; Mao: the landlords and rich peasants are the backstage bosses, the four-unclean cadres the men in power, the urgent thing the cadres, to rouse the masses to rectify the Party; Liu: each contradiction is to be met by its facts, not all raised to the enemy''s; Mao: this is a socialist education movement, not a "four cleans, four uncleans" movement, the point being to rectify the Party''s men in power taking the capitalist road; Liu asks which ministry''s head is such a one, coal or metallurgy; Mao: Zhang Linzhi 張霖之 is; the book takes the scene from Wang Guangmei''s and Liu Yuan''s book); [[w.yang-jisheng-tiandi-fanfu]], I, 89–90 (the Hebei Hall, afternoon; Liu: the main contradiction between the four cleans and the four uncleans, contradictions among the people and with the enemy interlocked; Mao: the four-unclean cadres are the power-holders; "Zhang Linzhi is one!"; Mao''s "shoot the horse first"); [[w.peng-zhen-nianpu-1902]], IV, 380 (Dec. 20, 1964, afternoon; Peng Zhen at Mao''s enlarged Standing Committee on the chief contradiction in the villages); [[w.jian-zhou-enlai]], 518 (at "another meeting of top leaders in late December," Liu asks whether the essence of the contradictions is a mixture of those among the people and those between us and the enemy; Mao: "anticapitalist in essence"; the day not given, the note citing the Mao chronology, V, 452–53); [[w.mao-zedong-zhuan]], VI, ch. 73 at n.35. [[w.yang-jisheng-tiandi-fanfu]], I, 89; [[w.mao-zedong-zhuan]], VI, ch. 73 at n.35 (a minister named, not by name). [[w.macfarquhar-origins-of-the-cultural]], III, 421; [[w.peng-zhen-nianpu-1902]], IV, 380; [[w.qian-xiangli-lishi-de-bianju]], 400–01 and n.10 (Mao''s and Liu''s exchange, Li Xiannian, Zhang Linzhi, the 20 percent; not the place, the count, Tao Zhu or Deng); [[w.qian-xiangli-lishi-de-bianju]], 400–01; [[w.danhui-1959-1973]], 102. Made public: abroad, [[w.tse-tung-miscellany-of-mao-tse]], 2, 408–26 (1974; a translation of [[w.mao-zedong-sixiang-wan-1969]], 578–96; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.109); in China, [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 610 (1996; copyright page seen: no 内部 mark). Circulated in China: [[w.mao-zedong-xuexi-wenxuan]], 3, 58 and 4, 56–72 (a Cultural Revolution compilation of Mao''s talks, n.p., n.d.; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 nn.108b, 109); [[w.mao-zedong-sixiang-wan-1969]], 578–96 (a Red Guard compilation of Mao''s talks, 1969; the text that first reached the West, n.109). To check: [[w.zhonghua-renmin-gongheguo-fengyun]], 1, 962 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.107); [[w.tse-tung-miscellany-of-mao-tse]], 2, 409 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.108a); [[w.mao-zedong-xuexi-wenxuan]], 3, 58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.108b); [[w.mao-zedong-sixiang-wan-1969]], 578–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.109a); the discussion of Dec. 20, 1964, on the socialist education movement, in [[w.mao-zedong-sixiang-wan-1969]], 578–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.109d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1128 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.110); [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 509 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.111a); [[w.quanxing-mao-zedong-wanniande-lilun]], 308 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 n.111c); Enlarged Politburo Standing Committee 中共中央政治局常委扩大会议, record 记录, Dec. 20, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.35); [[w.wang-ni-suo-bu-zhidao]], 115–18 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 90 n.120); [[w.lin-xiaobo-wenge-de-yuyan]], 171 (cited by [[w.jian-zhou-enlai]], 518 n.2b). Names: Mao Zedong, Liu Shaoqi, Tao Zhu, Deng Xiaoping, Zhang Linzhi, Bo Yibo, Li Xiannian, Peng Zhen, Wu Zhipu, Wang Heshou, Wang Guangmei. Check: whether [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 508–09 (1991; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 419 nn.106, 111a, for Mao''s first attendance on the 20th and the debate from that day), [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1128 (1993; n.110, for the substance of the disagreement) or [[w.zhonghua-renmin-gongheguo-fengyun]], 1, 962 (1994; n.107, for the meeting as a Standing Committee session) prints the discussion of Dec. 20; if so, in China, the earliest of them.'
     src:
       c: 9b9e3875
@@ -5674,15 +5707,15 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.73 n.35: 3, 4, 5, 6, 7'
         - 'w.yang-jisheng-mubei II, 1144–45 n.67: 4, 6'
         - 'via w.yang-jisheng-mubei II, 1145 n.67: 4, 6'
-        - 'w.yang-jisheng-tiandi-fanfu I, 89–90: ?'
-        - 'w.jian-zhou-enlai 518: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 89: 10'
-        - 'w.mao-zedong-zhuan VI, ch. 73 at n.35: 9, 10'
-        - 'w.macfarquhar-origins-of-the-cultural III, 421: 11'
+        - 'w.yang-jisheng-tiandi-fanfu I, 89: 17, 18'
+        - 'w.mao-zedong-zhuan VI, ch. 73 at n.35: 19, 20, 21, 15, 16, 17, 18'
+        - 'w.macfarquhar-origins-of-the-cultural III, 421: 22, 23'
         - 'w.peng-zhen-nianpu-1902 IV, 380: 12'
-        - 'w.qian-xiangli-lishi-de-bianju 400–01 and n.10: ?'
         - 'w.qian-xiangli-lishi-de-bianju 400–01: 13'
-        - 'w.danhui-1959-1973 102: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13'
+        - 'w.danhui-1959-1973 102: 1, 2, 3, 4, 5, 6, 7, 8, 19, 20, 21, 15, 16, 17, 18, 22, 23, 12, 13'
+        - 'w.yang-jisheng-tiandi-fanfu I, 89–90: 1, 4, 15, 18'
+        - 'w.jian-zhou-enlai 518: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 400–01 and n.10: 8, 20, 17, 18, 23'
     tags: [name:mao-zedong, name:liu-shaoqi, name:tao-zhu, polity:prc, vis:only:prc, name:deng-xiaoping, name:zhang-linzhi, name:bo-yibo, name:li-xiannian, name:peng-zhen, ok:note-substance, name:wu-zhipu, name:wang-heshou, a:place:anhui, a:place:qinghai, a:place:guizhou, a:place:gansu, a:place:hebei, name:wang-guangmei]
     time_range:
       - 1964-12-20T04:00Z
@@ -5894,29 +5927,39 @@ entries:
     place: peking
     thread: china-models
     also: [china-four-cleanups, china-zhou, china-political-legal, china-economy]
-    c: 'Zhou, at the first session of the Third National People''s Congress (Dec. 21–Jan. 4), gives the Government Work Report on two successive days.{1} Three parts. First, the economy''s gains and tasks: the readjustment basically done, farm and industry on the rise, the economy turned and about to enter a new period; in 1965 finish the unfinished readjustment and prepare the Third Five-Year Plan from 1966; the main task is to build in a not too long period a socialist power with modern agriculture, industry, defense, science and technology, catching up with and passing the world''s best;{2} two steps from the Third Plan: first a whole independent industrial and economic system, then modernization of all four to put China in front.{3} "We cannot take the old path of other countries'' technical growth, crawling after them; we must break rules and use advanced technique."{4} By Li Zhisui''s account Mao wrote these passages into the report: "This is the idea of the Great Leap"; Sun Yat-sen foresaw a great leap in China.{8} Second, socialist revolution and the people''s democratic united front: classes and class struggle remain; the socialist education movement in town and country is the chief content of the revolution now; revolution on the ideological and cultural front is one of its great sides; offices and cadres to be revolutionized and learn from the army; against the "five too-manys": offices, staff, forms, papers, meetings. Third, the international situation and foreign work.{5} Dec. 21, the afternoon, the opening: Peng Zhen 彭真 among the executive chairmen, with Mao, Liu Shaoqi, Zhu De 朱德, Zhou Enlai, Song Qingling 宋庆龄, Deng Xiaoping 邓小平, Kang Sheng 康生 and Guo Moruo 郭沫若.{6} Among the examples of self-reliance he cites Dazhai brigade, Xiyang county: it joined 4,700-odd plots into 2,900 fields proof against drought and flood, raised grain from 237 jin a mu in 1952 to 774 in 1962 and over 700 in the flood year 1963, borrowed from the state once and repaid in a year, and in 1953–63 sold it 1.758 million jin of grain, 2,000 jin a household a year.{7} He calls on industry to learn from Daqing, agriculture from Dazhai, and the whole country from the People''s Liberation Army; the Dazhai spirit: politics in command and ideas first, self-reliance and hard struggle, love of country and of the collective.{9} Industry and agriculture, and the parts of industry, now better matched; industry''s help to farming stronger; most plants'' capacity filled out and made whole; damaged and neglected equipment repaired.{10}'
+    c: 'Zhou, at the first session of the Third National People''s Congress (Dec. 21–Jan. 4), gives the Government Work Report on two successive days.{1} Three parts.{17} First, the economy''s gains and tasks: the readjustment basically done, farm and industry on the rise, the economy turned and about to enter a new period;{18} in 1965 finish the unfinished readjustment and prepare the Third Five-Year Plan from 1966;{19} the main task is to build in a not too long period a socialist power with modern agriculture, industry, defense, science and technology, catching up with and passing the world''s best;{14} two steps from the Third Plan: first a whole independent industrial and economic system, then modernization of all four to put China in front.{3} "We cannot take the old path of other countries'' technical growth, crawling after them; we must break rules and use advanced technique."{4} By Li Zhisui''s account Mao wrote these passages into the report: "This is the idea of the Great Leap";{15} Sun Yat-sen foresaw a great leap in China.{16} Second, socialist revolution and the people''s democratic united front: classes and class struggle remain; the socialist education movement in town and country is the chief content of the revolution now; revolution on the ideological and cultural front is one of its great sides; offices and cadres to be revolutionized and learn from the army; against the "five too-manys": offices, staff, forms, papers, meetings. Third, the international situation and foreign work.{5} Dec. 21, the afternoon, the opening: Peng Zhen 彭真 among the executive chairmen, with Mao, Liu Shaoqi, Zhu De 朱德, Zhou Enlai, Song Qingling 宋庆龄, Deng Xiaoping 邓小平, Kang Sheng 康生 and Guo Moruo 郭沫若.{6} Among the examples of self-reliance he cites Dazhai brigade, Xiyang county: it joined 4,700-odd plots into 2,900 fields proof against drought and flood, raised grain from 237 jin a mu in 1952 to 774 in 1962 and over 700 in the flood year 1963, borrowed from the state once and repaid in a year, and in 1953–63 sold it 1.758 million jin of grain, 2,000 jin a household a year.{7} He calls on industry to learn from Daqing, agriculture from Dazhai, and the whole country from the People''s Liberation Army;{11} the Dazhai spirit: politics in command and ideas first, self-reliance and hard struggle, love of country and of the collective.{12} Industry and agriculture, and the parts of industry, now better matched; industry''s help to farming stronger; most plants'' capacity filled out and made whole; damaged and neglected equipment repaired.{10}'
+    cut_from:
+      '11': '9'
+      '12': '9'
+      '13': '2'
+      '14': '2'
+      '15': '8'
+      '16': '8'
+      '17': '13'
+      '18': '13'
+      '19': '13'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 695–96 (Dec. 21–22, 1964); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 610 (Dec. 21, 1964–Jan. 4, 1965; Liu attends the First Session of the Third NPC, which adopts the government work report and the work reports of the NPC Standing Committee, the Supreme People''s Court and the Supreme People''s Procuratorate); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 376–77 (Dec. 22, 1964; Zhou gives the Government Work Report at the first session of the Third National People''s Congress; on foreign policy he says China will go on carrying out its line, struggling with the peoples of the world firmly against U.S. imperialism and its running dogs, for new victories in the struggle for world peace, national liberation, people''s democracy and socialism; on the Sino-Indian boundary, China too strives to get India to settle through peaceful negotiation; Zhou denounces the U.S. for long occupying Taiwan, blocking the restoration of China''s lawful rights in the United Nations and plotting "two Chinas" or "one China, one Taiwan"; the People''s Republic is the only legal government representing the whole Chinese people, no other person or group may represent China or a part of its territory in any name or hold its seat in the United Nations; unless the United Nations drives out the Chiang Kai-shek clique''s representatives and fully restores China''s lawful rights, China will have nothing to do with it); [[w.jianguo-yilai-mao-zedong]], XVII, 472–76 (Dec. 13, 1964; the sentence is Mao''s addition to the fourth draft); [[w.deng-xiaoping-nianpu-1904]], III, 1840 (Dec. 21, 1964–Jan. 4, 1965; Deng attends the First Session of the Third National People''s Congress; Zhou Enlai gives the Government Work Report on the afternoons of the 21st and 22nd); [[w.yang-jisheng-tiandi-fanfu]], II, 1073, 1075 (Zhou''s government work report: Daqing''s experience, and the call "industry learn from Daqing, agriculture from Dazhai, the nation from the PLA"; Dazhai an advanced model of self-reliant rural building by the commune''s collective strength; Yang dates the report Jan. 4, 1965 at II, 1073, December 1964 at II, 1075); [[w.peng-zhen-nianpu-1902]], IV, 380–81 (Dec. 21, 1964, afternoon; Peng Zhen at the opening of the third NPC''s first session, an executive chairman with Mao, Liu Shaoqi, Zhu De, Zhou Enlai, Soong Ching-ling, Deng Xiaoping, Kang Sheng, Guo Moruo and others; Zhou''s Government Work Report; on the 22nd at the plenary for its rest: in a not too long time a strong socialist country with modern agriculture, industry, defense and science and technology, catching up with and passing the world''s advanced levels); [[w.chen-yi-nianpu]], 1074–75 (Dec. 21, 1964–Jan. 4, 1965, the Great Hall of the People; Chen Yi at the session; Zhou''s report first raises the four modernizations; Liu Shaoqi elected Chairman, Zhou named Premier, and Chen Yi named Vice-Premier and Foreign Minister and Vice-Chairman of the National Defense Council); [[w.jian-zhou-enlai]], 520 (the report''s highlight, "in not too long a historical period," China "a socialist power, with modern agriculture, modern industry, modern national defense, and modern science and technology"; Mao, reviewing the speech, adds the paragraph: not to repeat other countries'' old path of technical growth, creeping behind; break the norms; "This is what we have called the ''Great Leap Forward''"); [[w.zhu-de-nianpu-xinbian]], III, 1925 (Dec. 21–Jan. 4, 1965; Zhu De 朱德 attends the first session of the Third National People''s Congress 第三届全国人民代表大会第一次会议 at Peking 北京 and presides over its opening; Zhou Enlai''s 周恩来 *Report on the Work of the Government* 政府工作报告 announces that within a not too long historical period China will be built into a strong socialist country with modern agriculture, industry, national defense and science and technology, in two steps; Dec. 22, Zhu De hears the rest of the report); [[w.chen-yun-nianpu-xiuding]], III, 147–48 (Zhou''s Government Work Report: the task of adjusting the economy basically done; from the Third Five-Year Plan two steps, an independent, fairly complete industrial and economic system, then the four modernizations); [[w.peng-zhen-nianpu-1902]], IV, 380–81; [[w.nongye-jitihua-zhongyao-wenjian]], 806 (the extract of the report, dated Dec. 21–22, 1964: Dazhai brigade as a model of self-reliance (806)); [[w.nongye-jitihua-zhongyao-wenjian]], 806; [[w.zhisui-private-life-of-chairman]], 417; [[w.qian-xiangli-lishi-de-bianju]], 490; [[w.qian-xiangli-lishi-de-bianju]], 486; [[w.qian-xiangli-lishi-de-bianju]], 525; [[w.qian-xiangli-lishi-de-bianju]], 487 (the economy about to enter a new period; the Third Five-Year Plan from 1966; the four modernizations "in a not too long historical period"; the passage Mao wrote into the report); [[w.kang-sheng-nianpu]], 359 (Kang Sheng among the executive chairmen). Check: [[w.qian-xiangli-lishi-de-bianju]], 525, has the Congress open Dec. 20. To check: [[w.zhou-enlai-jingji-wenxuan]], 563 (cited by [[w.jian-zhou-enlai]], 520 n.9); [[w.mao-zedong-wenji]], VIII, 325, 341 (cited by [[w.jian-zhou-enlai]], 520 n.10); the Xinhua report on the opening of the Third National People''s Congress (cited by [[w.kang-sheng-nianpu]], 359 n.1734). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Peng Zhen, Zhu De, Song Qingling, Deng Xiaoping, Kang Sheng, Guo Moruo, Sun Yat-sen, Li Zhisui.'
     src:
       c: 70ea2c97
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 695–96: 1, 2, 3, 4, 5'
+        - 'w.zhou-enlai-nianpu-1949 II, 695–96: 1, 17, 18, 19, 14, 3, 4, 5'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 610: 1'
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 376–77: 1, 2'
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 376–77: 1, 17, 18, 19, 14'
         - 'w.jianguo-yilai-mao-zedong XVII, 472–76: 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1840: 1'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1073, 1075: ?'
-        - 'w.chen-yi-nianpu 1074–75: ?'
-        - 'w.jian-zhou-enlai 520: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1925: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 147–48: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 380–81: 6'
         - 'w.nongye-jitihua-zhongyao-wenjian 806: 1, 7'
-        - 'w.zhisui-private-life-of-chairman 417: 8'
-        - 'w.qian-xiangli-lishi-de-bianju 490: 9'
+        - 'w.zhisui-private-life-of-chairman 417: 15, 16'
+        - 'w.qian-xiangli-lishi-de-bianju 490: 11, 12'
         - 'w.qian-xiangli-lishi-de-bianju 486: 10'
-        - 'w.qian-xiangli-lishi-de-bianju 525: 1, 2, 3, 4, 8, 5, 6, 7, 9, 10'
-        - 'w.qian-xiangli-lishi-de-bianju 487: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 525: 1, 17, 18, 19, 14, 3, 4, 15, 16, 5, 6, 7, 11, 12, 10'
         - 'w.kang-sheng-nianpu 359: 6'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1073, 1075: 1, 7, 11'
+        - 'w.chen-yi-nianpu 1074–75: 1, 14'
+        - 'w.jian-zhou-enlai 520: 14, 4, 15'
+        - 'w.zhu-de-nianpu-xinbian III, 1925: 1, 14, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 147–48: 18, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 487: 18, 19, 14, 4, 15'
     tags: [name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, polity:prc, name:peng-zhen, name:zhu-de, name:song-qingling, name:deng-xiaoping, name:kang-sheng, name:guo-moruo, name:sun-yat-sen, a:polity:prc, a:place:dazhai, a:place:daqing, name:li-zhisui]
     time_range:
       - 1964-12-21T04:00Z
@@ -5924,6 +5967,11 @@ entries:
     time_band: afternoon
     time_zone: Asia/Shanghai
     range_basis: record
+    variants:
+      - unit: '1'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: also dated Jan. 4, 1965
+        at: II, 1073, 1075
   - id: cal.1964-12-21.china-leadership-2
     when: Dec. 21–Jan. 4
     date: '1964-12-21'
@@ -6549,7 +6597,6 @@ entries:
         - 'via w.gibbons-u-s-government-and II, 382 n.110: 4, 5'
         - 'w.ball-past-has-another-pattern 392: 1, 3'
         - 'w.macv-command-history-1964 20, 106: 1'
-        - 'w.westmoreland-soldier-reports 89, 113: ?'
         - 'w.rusk-as-i-saw-it-1990 447: 3'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
         - 'w.mcnamara-in-retrospect ch. 6 at n.20: 4, 5'
@@ -6558,9 +6605,10 @@ entries:
         - 'w.taylor-swords-and-plowshares 332–33: 1, 2, 3, 5'
         - 'w.logevall-choosing-war 293–94: 1, 2, 3'
         - 'w.logevall-choosing-war 298–99: 4, 5'
-        - 'w.macv-command-history-1964 193: ?'
-        - 'w.albert-little-giant-1990 297: ?'
         - 'w.lich-su-khang-chien-chong-my III, 382–83: 1'
+        - 'w.westmoreland-soldier-reports 89, 113: 1, 2, 3, 4, 5'
+        - 'w.macv-command-history-1964 193: 1'
+        - 'w.albert-little-giant-1990 297: 1'
     tags: [name:johnson-lyndon-b, name:taylor-maxwell, place:saigon, a:place:saigon]
     variants:
       - unit: '1'
@@ -7063,8 +7111,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 692–93: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 611: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1840: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 381: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 381: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1840: 1'
     tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, vis:only:prc]
   - id: cal.1964-12-26.china-leadership-2
     when: Dec. 26
@@ -7072,24 +7120,29 @@ entries:
     place: peking
     thread: china-models
     also: [china-mao]
-    c: 'Peking, the Great Hall of the People.{1} Mao''s seventy-first birthday: a banquet for central and regional leaders, some ministers, scientists, labor models.{2} At Mao''s table the scientists and labor models, Chen Yonggui of Dazhai among them;{3} the Standing Committee at another.{4} Mao: the movement''s formulations not Marxist; "independent kingdoms" at the center; the Party may yet produce revisionism.{5}'
+    c: 'Peking, the Great Hall of the People.{1} Mao''s seventy-first birthday: a banquet for central and regional leaders, some ministers, scientists, labor models.{2} At Mao''s table the scientists and labor models, Chen Yonggui of Dazhai among them;{3} the Standing Committee at another.{4} Mao: the movement''s formulations not Marxist;{8} "independent kingdoms" at the center;{9} the Party may yet produce revisionism.{7}'
+    cut_from:
+      '6': '5'
+      '7': '5'
+      '8': '6'
+      '9': '6'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 423–24; [[w.mao-zedong-zhuan]], VI, ch. 73 (Dec. 26 Mao''s 71st birthday: that evening 当晚 he gives a dinner at the Great Hall, Old Peking Room, from his royalties, the guests chosen by him; he asks the labor model Chen Yonggui, Xing Yanzi, Dong Jiageng; Bo Yibo''s account of the seating (n.36, n.37)). The book reads the formulations as Liu''s and the kingdoms as Deng''s Secretariat and Li Fuchun''s Planning Commission (III, 423). [[w.yang-jisheng-mubei]], II, 1145–46 n.68 (a few tables paid for from his royalties; the dinner, the children not invited as they have done no work for the revolution; Mao criticizes the formulations of the socialist education movement, "four cleans, four uncleans, the crossing of contradictions in and outside the Party," as not Marxist, charges some central organs with "independent kingdoms," and speaks of the danger of revisionism in the Party); [[w.yang-jisheng-tiandi-fanfu]], I, 90 (Hall 118, at his own expense; Mao stern: some "cock their tails"; "I have not squatted at a point and have no right to speak, yet I will speak"; the "four cleans and four uncleans" non-Marxist; an "independent kingdom" in the Center); [[w.jian-zhou-enlai]], 519 (Jiang Qing arranges the banquet on Mao''s behalf, on his list of three dozen; Qian Xuesheng, Chen Yonggui, Dong Jiageng and Xing Yanzi at Mao''s table, Liu, Deng and Zhou at the other two; Mao: "We should not just eat but should also talk"; the contradictions inside and outside the Party "not Marxism"; "the danger of revisionism emerging within the party," and "dead silence"); [[w.dikotter-cultural-revolution]], 25 n.34 (Mao harps on revisionism and attacks "independent kingdoms" at the center; the atmosphere glacial); [[w.dikotter-cultural-revolution]], 219 (on Mao''s birthday Chen Yonggui invited to share a meal with Mao in Peking, where the slogan "In Agriculture, Learn from Dazhai" is launched); [[w.qian-xiangli-lishi-de-bianju]], 401–02 (the seating: Qian Xuesen, Chen Yonggui, Dong Jiageng and Xing Yanzi beside Mao, Tao Zhu and wife and Luo Ruiqing at his table; Mao rebukes his daughter Li Min, tells Li Fuchun "you do your independent kingdom," and praises Qian for refusing fees and not using official cars for private errands; criticizes work teams alone, mysticism and too wide a target). Made public: [[w.qitai-dazhai-hongqide-shengqi-yu]], 35–69 (1990; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 424 n.133a, the note of the passage on Chen Yonggui at Mao''s table at the dinner). Check: [[w.qian-xiangli-lishi-de-bianju]], 401, has the banquet at Mao''s residence in Zhongnanhai, three tables. To check: [[w.zhisui-private-life-of-chairman]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 423 n.130a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1131 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 423 n.131a); [[w.yao-san-ci-danan-buside]], 235–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 423 n.131b); [[w.qitai-dazhai-hongqide-shengqi-yu]], 35–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 424 n.133a); Mao Zedong 毛泽东, talk with Xing Yanzi 邢燕子, Dong Jiageng 董加耕, Chen Yonggui 陈永贵 and others, Dec. 26, 1964 (key points 谈话要点) (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.36); [[w.yibo-ruogan-zhongda-juece-yu-1997]], II, 1166–67 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.37); [[w.zeng-zhi-yige-geming-de-yingcunzhe]], 433 (cited by [[w.jian-zhou-enlai]], 519 n.3); [[w.xianzhi-mao-zedong-zhuan-1949]], 1371–72 (cited by [[w.jian-zhou-enlai]], 519 n.4a); [[w.zedong-mao-zedong-nianpu]], V, 456 (cited by [[w.jian-zhou-enlai]], 519 n.4b). Names: Mao Zedong, Chen Yonggui. Check: the guests at Mao''s table; Huang Yao adds Peng Zhen, Luo Ruiqing, Yu Qiuli and Zeng Zhi (III, 423 n.131). Check: whether Sun and Xiong, 35–69 (1990) print the banquet (ruling 83(3)); if not, the next in line is [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1131 (1993; marking not seen; III, 423 n.131a).'
     src:
       c: b06cada2
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 423–24: 1, 2, 3, 4, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.130a: 1, 2, 3, 4, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.131a: 1, 2, 3, 4, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.131b: 1, 2, 3, 4, 5'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 424 n.133a: 1, 2, 3, 4, 5'
+        - 'w.macfarquhar-origins-of-the-cultural III, 423–24: 1, 2, 3, 4, 8, 9, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.130a: 1, 2, 3, 4, 8, 9, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.131a: 1, 2, 3, 4, 8, 9, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 423 n.131b: 1, 2, 3, 4, 8, 9, 7'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 424 n.133a: 1, 2, 3, 4, 8, 9, 7'
         - 'w.mao-zedong-zhuan VI, ch. 73: 1, 2, 3'
         - 'via w.mao-zedong-zhuan VI, ch.73 n.36: 2, 3'
-        - 'w.yang-jisheng-mubei II, 1145–46 n.68: 2, 5'
-        - 'w.yang-jisheng-tiandi-fanfu I, 90: ?'
-        - 'w.jian-zhou-enlai 519: ?'
-        - 'w.dikotter-cultural-revolution 25 n.34: ?'
-        - 'w.dikotter-cultural-revolution 219: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 401–02: ?'
+        - 'w.yang-jisheng-mubei II, 1145–46 n.68: 2, 8, 9, 7'
+        - 'w.yang-jisheng-tiandi-fanfu I, 90: 2, 8, 9'
+        - 'w.jian-zhou-enlai 519: 2, 3, 4, 8, 7'
+        - 'w.dikotter-cultural-revolution 25 n.34: 9, 7'
+        - 'w.dikotter-cultural-revolution 219: 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 401–02: 3, 9'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:chen-yonggui, a:place:peking, a:place:dazhai]
     time_range:
       - 1964-12-26T11:00Z
@@ -7158,15 +7211,15 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 482–86: 5, 6'
         - 'via w.jianguo-yilai-mao-zedong XVII, 485 n.1b: 1, 2, 3, 4, 5, 6'
         - 'via w.jianguo-yilai-mao-zedong XVII, 485 n.1c: 1, 2, 3, 4, 5, 6'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1840: ?'
         - 'w.mao-zedong-zhuan VI, ch. 73: 1, 3, 6'
-        - 'w.yang-jisheng-tiandi-fanfu I, 90–91: ?'
-        - 'w.dikotter-cultural-revolution 25 n.35: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 6: 4'
-        - 'w.zhu-de-nianpu-xinbian III, 1925: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 203: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 381–82: 7'
-        - 'w.qian-xiangli-lishi-de-bianju 404: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1840: 1'
+        - 'w.yang-jisheng-tiandi-fanfu I, 90–91: 3, 4'
+        - 'w.dikotter-cultural-revolution 25 n.35: 3, 4'
+        - 'w.zhu-de-nianpu-xinbian III, 1925: 1'
+        - 'w.teiwes-tragedy-of-lin-biao 203: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 404: 2'
     tags: [name:mao-zedong, name:chen-boda, name:zhu-de, name:dong-biwu, name:lu-dingyi, polity:prc, vis:only:prc, name:saifudin, name:peng-zhen, a:place:peking, a:place:hebei]
     time_range:
       - 1964-12-27T04:00Z
@@ -7253,15 +7306,18 @@ entries:
     also: [china-liu, china-zhou]
     follows:
       - cal.1964-12-27.china-leadership-5
-    c: Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, Dong Biwu 董必武 and others, receives the representatives at the national festival of minority nationalities' amateur art and the Central Institute for Nationalities' Xinjiang 新疆 cadre trainees.{1} Kang Sheng is with them.{2}
+    c: Peking 北京.{3} Peng Zhen 彭真, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, Dong Biwu 董必武 and others, receives the representatives at the national festival of minority nationalities' amateur art and the Central Institute for Nationalities' Xinjiang 新疆 cadre trainees.{4} Kang Sheng is with them.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.peng-zhen-nianpu-1902]], IV, 381; [[w.chen-yi-nianpu]], 1076 (Dec. 27, 1964, afternoon; Chen Yi present); [[w.kang-sheng-nianpu]], 359. The words: 下午 (IV, 381). The order: after [[cal.1964-12-27.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 1076; [[w.peng-zhen-nianpu-1902]], IV, 381). Made public: [[w.chen-yi-nianpu]], 1076 (1995; marking not seen). To check: the Xinhua report on the reception of the CPPCC members (cited by [[w.kang-sheng-nianpu]], 359 n.1735). Names: Peng Zhen, Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Dong Biwu, Kang Sheng 康生.'
     src:
       c: d677c856
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 381: 1'
-        - 'w.chen-yi-nianpu 1076: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 381: 3, 4'
         - 'w.kang-sheng-nianpu 359: 2'
         - 'via w.kang-sheng-nianpu 359 n.1735: 2'
+        - 'w.chen-yi-nianpu 1076: 4'
     tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:dong-biwu, name:kang-sheng, a:place:peking, a:place:xinjiang]
     time_range:
       - 1964-12-27T04:00Z
@@ -7823,8 +7879,8 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 520–21: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 449: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 449 n.110: 1'
-        - 'w.pu-weihua-zalan-jiu-shijie 24: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 203: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 24: 1'
+        - 'w.teiwes-tragedy-of-lin-biao 203: 1'
     tags: [polity:prc, name:lin-biao, vis:only:prc, name:liu-zhijian, name:tang-pingzhu]
     variants:
       - field: date
@@ -8676,9 +8732,9 @@ entries:
     src:
       c: 0e53d1d2
       rows:
-        - 'w.logevall-choosing-war 280: ?'
-        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 16, 1964: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d42: 2'
+        - 'w.logevall-choosing-war 280: date'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 16, 1964: date'
     tags: [name:rusk-dean, name:de-gaulle-charles, polity:dz, name:bohlen-charles-e, a:place:paris, a:polity:kh, a:polity:la, a:polity:dz]
   - id: cal.1964-12.vietnam-diplomacy
     when: Dec.

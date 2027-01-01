@@ -1112,14 +1112,17 @@ entries:
     date: '1968-05-06'
     place: washington
     thread: economy-surcharge
-    c: 'Ways and Means, in executive session, adopts Herlong''s motion for the House conferees on H.R. 15414: spending for fiscal 1969 cut by at least $4 billion, the war''s special costs, interest, veterans'' benefits and the Social Security trust funds excepted;{1} new obligational authority cut by at least $10 billion, old rescinded by at least $8 billion; a 10 percent surcharge or a comparable rate.{2}'
+    c: 'Ways and Means, in executive session, adopts Herlong''s motion for the House conferees on H.R. 15414: spending for fiscal 1969 cut by at least $4 billion, the war''s special costs, interest, veterans'' benefits and the Social Security trust funds excepted;{1} new obligational authority cut by at least $10 billion, old rescinded by at least $8 billion;{3} a 10 percent surcharge or a comparable rate.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[114 Cong. Rec. D197](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=195). [[w.johnson-vantage-point]], 454 (after Appropriations); [[w.bernstein-guns-or-butter]], 375 (14-6-6 refused, 15 to 10; the tax and a $4 billion cut, 17 to 6). See [[cal.1967-01-10.economy]].'
     src:
       c: eda5f0f3
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=195: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=195: 1, 3, 4'
         - 'w.johnson-vantage-point 454: 1'
-        - 'w.bernstein-guns-or-butter 375: ?'
+        - 'w.bernstein-guns-or-butter 375: 1, 4'
     time_range:
       - 1968-05-06T13:00Z
       - 1968-05-06T21:00Z
@@ -1399,13 +1402,17 @@ entries:
     when: May 7
     date: '1968-05-07'
     thread: elections-1968
-    c: 'Primaries in the District of Columbia, Indiana and Ohio. Republican: Nixon-Rockefeller in the District; Nixon in Indiana; Rhodes in Ohio.{1} Democratic: Kennedy in the District and Indiana;{2} Young in Ohio.{3}'
+    c: 'Primaries in the District of Columbia, Indiana and Ohio. Republican: Nixon-Rockefeller in the District;{4} Nixon in Indiana;{5} Rhodes in Ohio.{6} Democratic: Kennedy in the District and Indiana;{2} Young in Ohio.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '1'
     n: 'CQ Guide 6th (2010) 409. [[w.witcover-85-days]], 178–79 (Kennedy''s slate won in the District and he won in Indiana); [[w.buchanan-greatest-comeback]], 257–58 (Nixon in Indiana; Nixon swept Indiana; Kennedy over Branigin; McCarthy third). See [[cal.1968-03-12.elections-1968]]. Names: Rhodes, Nixon, Kennedy, Rockefeller, Young.'
     src:
       c: 68e14531
       rows:
         - 'w.witcover-85-days 178–79: 2'
-        - 'w.buchanan-greatest-comeback 257–58: ?'
+        - 'w.buchanan-greatest-comeback 257–58: 5, 2'
     tags: [primary:1968-05-07, name:rhodes-james-a, name:nixon-richard-m, name:kennedy-robert-f, name:young-stephen-m, name:rockefeller-nelson, a:place:indiana, a:place:ohio]
     time_range:
       - 1968-05-08T00:00Z
@@ -2012,7 +2019,7 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=206: 1, 2'
         - 'w.johnson-vantage-point 454: 1'
-        - 'w.bernstein-guns-or-butter 375: ?'
+        - 'w.bernstein-guns-or-butter 375: 1, 2'
     time_range:
       - 1968-05-09T13:00Z
       - 1968-05-09T21:00Z
@@ -2759,12 +2766,12 @@ entries:
         - 'via w.cosmas-joint-chiefs-of-staff 226 n.11: 1, 2, 3, 5, 7'
         - 'w.nguyen-hanois-war 115: 1'
         - 'w.nguyen-hanois-war 121: 2, 3'
-        - 'w.dallek-flawed-giant 540: ?'
         - 'w.lich-su-khang-chien-chong-my V, 333–34: 1, 3, 4'
-        - 'w.khoo-collateral-damage 39: ?'
         - 'w.gaulle-discours-et-messages-5 September 9, 1968, headnote: 9'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.132: ?'
+        - 'w.dallek-flawed-giant 540: 1, 5'
+        - 'w.khoo-collateral-damage 39: 1, 3'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.132: 1'
     tags: [name:harriman-w-averell, name:vance-cyrus, name:xuan-thuy, name:ha-van-lau, a:place:paris, a:polity:us, a:place:hanoi, a:polity:rvn]
     short: the Majestic, Harriman and Vance
   - id: cal.1968-05-13.elections-1968
@@ -2896,15 +2903,18 @@ entries:
     date: '1968-05-13'
     place: washington
     thread: king
-    c: Hoover asks the Attorney General for telephone and microphone surveillance of members of the Ray family; the request is never acted on.{1} He writes that the investigation has turned up nothing new beyond Atlanta, Apr. 5.{2} He argues that the installations could help catch Ray and so ease "the stresses and tension placed on our national security subsequent to the death of Martin Luther King, Jr."{3}
+    c: Hoover asks the Attorney General for telephone and microphone surveillance of members of the Ray family;{4} the request is never acted on.{5} He writes that the investigation has turned up nothing new beyond Atlanta, Apr. 5.{2} He argues that the installations could help catch Ray and so ease "the stresses and tension placed on our national security subsequent to the death of Martin Luther King, Jr."{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.report-of-the-department]], 59–60; [[w.hsca-final-report]], 446; [[w.hsca-final-report]], 454, 456 (the proposed surveillance of John Larry Ray and Carol Pepper illegal). Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 59–60); FBI file Chicago 44-1114 (also printed 44-1144, 44–114) (cited by [[w.report-of-the-department]], 59). Names: Hoover, Ray, King.'
     src:
       c: 53845fd4
       rows:
-        - 'w.report-of-the-department 59–60: 1, 2'
+        - 'w.report-of-the-department 59–60: 4, 5, 2'
         - 'w.hsca-final-report 446: 3'
-        - 'w.hsca-final-report 454, 456: ?'
         - 'via w.hsca-final-report 446 n.114: 3'
+        - 'w.hsca-final-report 454, 456: 4'
     gloss:
       title: Commentary
       text:
@@ -2915,14 +2925,17 @@ entries:
     date: '1968-05-13'
     place: paris
     thread: france
-    c: Paris, a demonstration against "police repression", organized by several union confederations and parties of the left; extremist elements occupy the Sorbonne, just reopened. Talks between the United States and North Vietnam open at Paris.{1} Students then reoccupy the Sorbonne and the Odéon theatre, neither guarded (May 13–16).{2}
+    c: Paris, a demonstration against "police repression", organized by several union confederations and parties of the left;{3} extremist elements occupy the Sorbonne, just reopened. Talks between the United States and North Vietnam open at Paris.{4} Students then reoccupy the Sorbonne and the Odéon theatre, neither guarded (May 13–16).{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.44. The talks: [[cal.1968-05-13.vietnam]]. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, May 13–16, 1968 (the reoccupation of the Sorbonne and the Odéon, neither guarded); [[w.black-richard-m-nixon]], 528 (the unions in the streets). See [[cal.1968-05-22.europe-and-the-alliance]].'
     src:
       c: ccde8736
       rows:
-        - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1968: 3, 4'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, May 13–16, 1968: 2'
-        - 'w.black-richard-m-nixon 528: ?'
+        - 'w.black-richard-m-nixon 528: 3'
     tags: [a:place:paris, a:polity:us, a:polity:drv]
   - id: cal.1968-05-13.soviet-union-leadership
     when: May 13
@@ -3138,7 +3151,7 @@ entries:
       c: 79a28641
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 889: 1, 2'
-        - 'w.witcover-85-days 197–98: ?'
+        - 'w.witcover-85-days 197–98: 1, 2'
     tags: [name:kennedy-robert-f, name:mccarthy-eugene-j, name:johnson-lyndon-b, name:humphrey-hubert-h, a:place:nebraska]
     variants:
       - unit: '2'
@@ -3481,13 +3494,16 @@ entries:
     date: '1968-05-15'
     thread: elections-1968-nixon
     also: [students]
-    c: 'Pendleton, Ore. Nixon calls on Columbia University to "rid the campus now" of revolutionaries: a national drive against force and coercion on campus should begin "with the anarchistic students at Columbia"; academic freedom requires the rationally committed to "resist the dictates of the emotionally committed."{1} The eyes of every potential revolutionary on a campus, he says, are on Morningside Heights.{2}'
+    c: 'Pendleton, Ore. Nixon calls on Columbia University to "rid the campus now" of revolutionaries: a national drive against force and coercion on campus should begin "with the anarchistic students at Columbia";{3} academic freedom requires the rationally committed to "resist the dictates of the emotionally committed."{4} The eyes of every potential revolutionary on a campus, he says, are on Morningside Heights.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 297; [[w.buchanan-greatest-comeback]], 256 (the Pendleton remarks on Columbia, as Buchanan has the advance memo behind them; see [[cal.1968-05.students]]). Names: Nixon.'
     src:
       c: 5ea25449
       rows:
-        - 'w.witcover-resurrection-of-richard-nixon 297: 1, 2'
-        - 'w.buchanan-greatest-comeback 256: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 297: 3, 4, 2'
+        - 'w.buchanan-greatest-comeback 256: 3'
     tags: [name:nixon-richard-m, ok:fields-place]
   - id: cal.1968-05-15.comecon
     when: May 15
@@ -4410,12 +4426,12 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, May 19, 1968: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XIX, 251–52: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 251 n.1: 1, 2'
-        - 'w.macfarquhar-maos-last-revolution 255: ?'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.12: 2'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.12: 2'
-        - 'w.yang-jisheng-tiandi-fanfu II, 595: ?'
-        - 'w.dikotter-cultural-revolution 184 n.3: ?'
         - 'via w.dikotter-cultural-revolution 184 n.3: ?'
+        - 'w.macfarquhar-maos-last-revolution 255: 2'
+        - 'w.yang-jisheng-tiandi-fanfu II, 595: 2'
+        - 'w.dikotter-cultural-revolution 184 n.3: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:yao-wenyuan, vis:only:prc, a:place:peking, a:polity:prc]
   - id: cal.1968-05-19.vietnam-khe-sanh
     when: May 19
@@ -4641,7 +4657,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, May 20, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 231: 1'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.50: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 976–77: ?'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 976–77: 1'
     tags: [polity:prc, name:mao-zedong, name:dong-biwu, name:li-fuchun, name:li-xiannian, name:chen-yi, name:ye-jianying, name:nie-rongzhen, name:xu-xiangqian, name:deng-xiaoping, vis:only:prc, name:chen-zaidao, name:geng-biao, name:peng-shaohui, name:song-shilun, name:su-yu, name:wang-shusheng, name:yang-yong, name:yao-yilin, name:zhong-qiguang, name:huang-chen, a:polity:fr]
     variants:
       - unit: '1'
@@ -4825,7 +4841,7 @@ entries:
         - 'w.palermo-in-his-own-right 212–13: 1, 2'
         - 'via w.palermo-in-his-own-right 212 n.121: 1, 2'
         - 'w.chester-american-melodrama 301: 1, 2'
-        - 'w.witcover-85-days 209: ?'
+        - 'w.witcover-85-days 209: 1'
     tags: [name:mccarthy-eugene-j, name:humphrey-hubert-h, name:kennedy-robert-f, state:or]
   - id: cal.1968-05-21.poverty-2
     when: May 21
@@ -4917,18 +4933,21 @@ entries:
     date: '1968-05-21'
     place: washington
     thread: vietnam-paris
-    c: 'The Tuesday lunch: Rusk, Clifford, Wheeler, Helms, Rostow.{1} Rusk again for bombing up to the 20th parallel.{2} Clifford: "With limitations placed on the military, we have no real plans to win the war"; "Hanoi cannot win the war militarily. ... That doesn''t mean we have won it."{3} Johnson: "I will put it off again against my judgment."{4}'
+    c: 'The Tuesday lunch: Rusk, Clifford, Wheeler, Helms, Rostow.{1} Rusk again for bombing up to the 20th parallel.{2} Clifford: "With limitations placed on the military, we have no real plans to win the war";{5} "Hanoi cannot win the war militarily. ... That doesn''t mean we have won it."{6} Johnson: "I will put it off again against my judgment."{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: '[FRUS 1964–68, VI, doc. 241](https://history.state.gov/historicaldocuments/frus1964-68v06/d241). [[w.clifford-counsel-to-the-president-2]], 540–41 (Johnson to Clifford: "You''re just carrying me along week-to-week"); [[w.drea-mcnamara-clifford-and-the-2011]], 192 (Clifford: the limits on the military, no invasion, no raids, no mining); [[w.drea-mcnamara-clifford-and-the-2011]], 226 (Clifford to his staff: "the grimmest affair we''ve had on V[iet] Nam & the bombing"); [[w.dallek-flawed-giant]], 537, 541 (Rusk presses on May 8, 15 and 21 for resumption of air attacks between the 19th and 20th parallels; Johnson will "put it [expanded bombing] off again against my better judgment," words Dallek does not assign to one meeting; Clifford, May 21: no military solution, "Our hopes must go with Paris"; not the others at the lunch or the words of C and D). Made public: FRUS 1964–68, VI (2002). See [[cal.1968-05-14.vietnam]]. Names: Rusk, Clifford, Wheeler, Helms, Rostow, Johnson. Check: Clifford quotes himself "But we can''t win the war militarily"; the notes have "That doesn''t mean we have won it."'
     src:
       c: da0bc9ff
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d241: 1, 2, 3, 4'
-        - 'w.clifford-counsel-to-the-president-2 540–41: 2, 3'
-        - 'via w.clifford-counsel-to-the-president-2 541 n.7a: 2, 3'
-        - 'via w.clifford-counsel-to-the-president-2 541 n.7b: 2, 3'
-        - 'w.drea-mcnamara-clifford-and-the-2011 192: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d241: 1, 2, 5, 6, 4'
+        - 'w.clifford-counsel-to-the-president-2 540–41: 2, 5, 6'
+        - 'via w.clifford-counsel-to-the-president-2 541 n.7a: 2, 5, 6'
+        - 'via w.clifford-counsel-to-the-president-2 541 n.7b: 2, 5, 6'
         - 'w.drea-mcnamara-clifford-and-the-2011 226: ?'
         - 'w.dallek-flawed-giant 537, 541: 2'
+        - 'w.drea-mcnamara-clifford-and-the-2011 192: 5'
     tags: [name:rusk-dean, name:clifford-clark, name:wheeler-earle, name:helms-richard, name:rostow-walt-w, name:johnson-lyndon-b, a:place:hanoi]
     time_range:
       - 1968-05-21T15:00Z
@@ -5784,18 +5803,33 @@ entries:
     date: '1968-05-24'
     thread: king
     also: [robert-kennedy-campaign, press]
-    c: 'Pearson and Anderson, "Kennedy Ordered King Wiretap": as Attorney General, Robert Kennedy authorized the wiretaps on King, the first time in print;{1} the FBI''s documents shown them. Four days before the Oregon primary.{2} FBI executives are ambivalent, reluctant to see so controversial a story surface but eager for the authorization reports to damage Kennedy''s campaign. Kennedy does not explain his part. After his death in June the press talk ends.{3}'
+    c: 'Pearson and Anderson, "Kennedy Ordered King Wiretap": as Attorney General, Robert Kennedy authorized the wiretaps on King, the first time in print;{1} the FBI''s documents shown them.{4} Four days before the Oregon primary.{5} FBI executives are ambivalent, reluctant to see so controversial a story surface but eager for the authorization reports to damage Kennedy''s campaign.{6} Kennedy does not explain his part.{7} After his death in June the press talk ends.{8}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '3'
+      '7': '3'
+      '8': '3'
     n: '[[w.thomas-robert-kennedy]], 378–79; [[w.navasky-kennedy-justice]], 136 (Pearson''s charge; Kennedy''s answer, only national-security taps; Salinger at Portland, Ore.: "Senator Kennedy has not in the past and will not now discuss individual cases"); [[w.witcover-85-days]], 212 (Pearson''s column, for the next day after May 23, on a wiretap on King ordered by Kennedy as Attorney General in 1963; Witcover does not say it was the first in print or that Pearson was shown FBI documents); [[w.buchanan-greatest-comeback]], 263 (the wiretaps, five days before Oregon; Pearson and Anderson''s column on the King wiretap, five days before the Oregon primary; Kennedy''s denial; Hoover, "absolutely inconceivable"; Reston, 1966); [[w.garrow-fbi-and-martin-luther]], 201. To check: *Washington Post*, May 24, 1968 (cited by [[w.thomas-robert-kennedy]], 378). See [[cal.1963-10-10.king]]. Names: Pearson, Anderson, Robert Kennedy, Martin Luther King. Check: Thomas''s text reads "May 2[?]"; the note, May 24.'
     src:
       c: cb9a1842
       rows:
-        - 'w.thomas-robert-kennedy 378–79: 1, 2'
-        - 'via w.thomas-robert-kennedy 378 n.may-24: 1, 2'
+        - 'w.thomas-robert-kennedy 378–79: 1, 4, 5'
+        - 'via w.thomas-robert-kennedy 378 n.may-24: 1, 4, 5'
         - 'w.navasky-kennedy-justice 136: 1'
-        - 'w.witcover-85-days 212: ?'
-        - 'w.buchanan-greatest-comeback 263: ?'
-        - 'w.garrow-fbi-and-martin-luther 201: 3'
+        - 'w.garrow-fbi-and-martin-luther 201: 6, 7, 8'
+        - 'w.witcover-85-days 212: 1'
+        - 'w.buchanan-greatest-comeback 263: 1, 5, 7'
     tags: [name:pearson-drew, name:anderson-jack, name:kennedy-robert-f, name:king-martin-luther-jr, a:place:oregon]
+    variants:
+      - unit: '5'
+        witness: w.buchanan-greatest-comeback
+        reads: five days before Oregon
+        at: '263'
+      - unit: '7'
+        witness: w.buchanan-greatest-comeback
+        reads: Kennedy denied it
+        at: '263'
   - id: cal.1968-05-24.vietnam-force-levels
     when: May 24
     date: '1968-05-24'
@@ -5845,8 +5879,8 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, May 24, 1968: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 232: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 525: 1'
-        - 'w.chen-yi-nianpu 1203: ?'
         - 'w.danhui-1959-1973 236: 1, 2, 3'
+        - 'w.chen-yi-nianpu 1203: 1, 2'
     tags: [polity:prc, polity:gn, polity:ml, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, name:li-xiannian, a:polity:gn, a:polity:ml, a:polity:prc, vis:only:prc+gn+ml@4.5.6]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-24.china-leadership-2
@@ -6092,17 +6126,25 @@ entries:
     date: '1968-05-25'
     place: portland
     thread: robert-kennedy-campaign-primaries
-    c: 'Portland, late Saturday afternoon.{1} O''Brien, won over by Walinsky, asks Robert Kennedy to debate McCarthy.{2} Salinger, Lucey and vanden Heuvel are for a debate; Mrs. Green, whom he asks twice, says no. Kennedy''s reasons: it gives McCarthy exposure, smacks of desperation and takes a weapon from California. O''Brien, called in, thinks it would not hurt and will go along with Kennedy''s decision.{5} Kennedy: a bad idea; what if McCarthy asks about Pearson''s wiretap column?{3} Finding Walinsky, Edelman and Greenfield laughing in the hall, he tells them to go ring doorbells and slams the door.{4} Dutton gets Kennedy up after six; he orders the room cleared. In the corridor he tells Walinsky and Greenfield, his speechwriters, that they should be writing speeches, not playing the guitar. Later they say they are going back to Washington to write.{6}'
+    c: 'Portland, late Saturday afternoon.{1} O''Brien, won over by Walinsky, asks Robert Kennedy to debate McCarthy.{2} Salinger, Lucey and vanden Heuvel are for a debate; Mrs. Green, whom he asks twice, says no. Kennedy''s reasons: it gives McCarthy exposure, smacks of desperation and takes a weapon from California.{7} O''Brien, called in, thinks it would not hurt and will go along with Kennedy''s decision.{8} Kennedy: a bad idea;{9} what if McCarthy asks about Pearson''s wiretap column?{10} Finding Walinsky, Edelman and Greenfield laughing in the hall, he tells them to go ring doorbells and slams the door.{4} Dutton gets Kennedy up after six;{11} he orders the room cleared.{12} In the corridor he tells Walinsky and Greenfield, his speechwriters, that they should be writing speeches, not playing the guitar. Later they say they are going back to Washington to write.{13}'
+    cut_from:
+      '7': '5'
+      '8': '5'
+      '9': '3'
+      '10': '3'
+      '11': '6'
+      '12': '6'
+      '13': '6'
     n: '[[w.thomas-robert-kennedy]], 381; [[w.obrien-no-final-victories]], 241–42 (the weekend before the Oregon vote: O''Brien, Salinger, Edelman, Walinsky and Oregon people discuss McCarthy''s standing challenge to debate; O''Brien tends to favor it with reservations, some of the younger men opposed; Kennedy sends for O''Brien in his suite; Drew Pearson''s column on the King wiretap; decided no by default; the laughing aides); [[w.witcover-85-days]], 213–15 (Saturday, May 25, the eighth-floor suite at the Benson; Walinsky, Salinger, Lucey and vanden Heuvel for a debate, Mrs. Green against; O''Brien called in by Kennedy and saying it would not hurt; after six o''clock, Kennedy in his shorts orders the room cleared and tells Walinsky and Greenfield in the corridor to "go out and ring doorbells"; not Pearson''s column); [[w.witcover-85-days]], 213–14; [[w.witcover-85-days]], 215. To check: Lawrence O''Brien, oral history, LBJ Library; O''Brien, *No Final Victories*, 241 (cited by [[w.thomas-robert-kennedy]], 475). See [[cal.1968-05-25.robert-kennedy]]. Names: O''Brien, Walinsky, Robert Kennedy, Salinger, Lucey, vanden Heuvel, Green, Dutton, Greenfield, McCarthy.'
     src:
       c: 18e691d6
       rows:
-        - 'w.thomas-robert-kennedy 381: 1, 2, 3, 4'
-        - 'via w.thomas-robert-kennedy 381 n.rfk-and-obrien: 1, 2, 3, 4'
-        - 'w.obrien-no-final-victories 241–42: ?'
-        - 'w.witcover-85-days 213–15: ?'
-        - 'w.witcover-85-days 213–14: 5'
-        - 'w.witcover-85-days 215: 6'
+        - 'w.thomas-robert-kennedy 381: 1, 2, 9, 10, 4'
+        - 'via w.thomas-robert-kennedy 381 n.rfk-and-obrien: 1, 2, 9, 10, 4'
+        - 'w.witcover-85-days 213–14: 7, 8'
+        - 'w.witcover-85-days 215: 11, 12, 13'
+        - 'w.obrien-no-final-victories 241–42: 2, 8, 10, 4'
+        - 'w.witcover-85-days 213–15: 1, 7, 8, 4, 12'
     tags: [name:obrien-lawrence-f, name:walinsky-adam, name:kennedy-robert-f, state:or, name:salinger-pierre, name:lucey-patrick, name:vanden-heuvel-william-j, name:green-edith, name:dutton-frederick-g, name:greenfield-jeff, a:place:portland, a:place:california, a:place:washington, name:mccarthy-eugene-j]
     time_range:
       - 1968-05-25T22:00Z
@@ -6367,7 +6409,7 @@ entries:
       rows:
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep391/usrep391430/usrep391430.pdf: 1'
         - 'w.cq-weekly-report June 7, 1968, 1404: 1'
-        - 'w.buchanan-greatest-comeback 129: ?'
+        - 'w.buchanan-greatest-comeback 129: 1'
     gloss:
       title: Commentary
       text:
@@ -7133,14 +7175,19 @@ entries:
     thread: robert-kennedy-campaign-primaries
     follows:
       - cal.1968-05-28.robert-kennedy-campaign-primaries-2
-    c: 'Portland, a rear room of the hotel suite, after the defeat. Kennedy, O''Brien, vanden Heuvel and a few others prepare the concession to McCarthy. Kennedy: "He beat us, and he beat us fairly. It''s my own fault. I could have done a better job. You might point out that our combined vote is an overwhelming rejection of the war."{1} Kennedy goes first to Edith Green, sorry if he let her down: the loss his, not theirs. The telegram of congratulations to McCarthy is argued for half an hour; Kennedy: "we''ve lost the primary but we ought at least to be able to resolve this."{2}'
+    c: 'Portland, a rear room of the hotel suite, after the defeat.{3} Kennedy, O''Brien, vanden Heuvel and a few others prepare the concession to McCarthy.{5} Kennedy: "He beat us, and he beat us fairly. It''s my own fault. I could have done a better job. You might point out that our combined vote is an overwhelming rejection of the war."{6} Kennedy goes first to Edith Green, sorry if he let her down: the loss his, not theirs. The telegram of congratulations to McCarthy is argued for half an hour; Kennedy: "we''ve lost the primary but we ought at least to be able to resolve this."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
     n: '[[w.goodwin-remembering-america]], 533 (Goodwin''s account; McCarthy 44.7 percent, Kennedy 38.8); [[w.obrien-no-final-victories]], 242 (election night in Oregon: Kennedy goes first to Edith Green, saying the loss was his, not theirs; the telegram of congratulations to McCarthy argued for a half hour; Kennedy: "For Christ''s sake, we''ve lost the primary but we ought at least to be able to resolve this"; the entry''s words for the concession are not on the page); [[w.witcover-85-days]], 223–24 (the seventh-floor suite at the Benson, after the concession; a postmortem in one of the bedrooms, Sorensen, Goodwin, Salinger, Dutton and the newer team, on California and the debate, the decision to be announced the next morning in Los Angeles; Kennedy blames the defeat on himself, on his own deficiencies as a campaigner and an organizer; not O''Brien, vanden Heuvel, the concession or the words); [[w.obrien-no-final-victories]], 242. See [[cal.1968-05-28.robert-kennedy-campaign-primaries-2]]. Names: Robert Kennedy, O''Brien, vanden Heuvel, McCarthy, Edith Green.'
     src:
       c: 12038e97
       rows:
-        - 'w.goodwin-remembering-america 533: 1'
-        - 'w.witcover-85-days 223–24: ?'
+        - 'w.goodwin-remembering-america 533: 3, 5, 6'
         - 'w.obrien-no-final-victories 242: 2'
+        - 'w.witcover-85-days 223–24: 3, 6'
     tags: [name:kennedy-robert-f, name:obrien-lawrence-f, name:vanden-heuvel-william-j, name:mccarthy-eugene-j, state:or, city:portland, name:green-edith, ok:note-substance, a:place:portland]
   - id: cal.1968-05-28.robert-kennedy-campaign-primaries-6
     when: May 28, Mayfair
@@ -7176,7 +7223,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, May 28, 1968: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 232: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 525: 1'
-        - 'w.chen-yi-nianpu 1204: ?'
+        - 'w.chen-yi-nianpu 1204: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, polity:np, vis:only:prc+np@3, name:kirti-nidhi-bista, a:polity:np, a:polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-28.china-leadership-2
@@ -7415,7 +7462,7 @@ entries:
         - 'https://voteview.com/rollcall/RH0900332: 2'
         - 'w.zelizer-taxing-america 273–74: 1'
         - 'w.cq-weekly-report June 7, 1968, 1417: 2'
-        - 'w.bernstein-guns-or-butter 377: ?'
+        - 'w.bernstein-guns-or-butter 377: 2'
     time_range:
       - 1968-05-29T13:00Z
       - 1968-05-29T21:00Z
@@ -8112,7 +8159,7 @@ entries:
       c: fae803ef
       rows:
         - 'w.cq-weekly-report June 7, 1968, 1370: 1, 2'
-        - 'w.witcover-85-days 236: ?'
+        - 'w.witcover-85-days 236: 2'
     tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:ca, a:place:san-diego, a:place:california]
     variants:
       - unit: '1'

@@ -44,11 +44,11 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d8: 1, 2, 3'
         - 'w.schlesinger-robert-kennedy-and-his 461: 1, 2'
         - 'via w.schlesinger-robert-kennedy-and-his 461 n.59: 2'
-        - 'w.futrell-united-states-air-force 63: ?'
         - 'w.poole-joint-chiefs-of-staff 23: 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 75: 1'
         - 'via x.1961-02-01.record-of-action-475th-nsc-meeting: 1'
         - 'w.freedman-kennedys-wars 288: 2'
+        - 'w.futrell-united-states-air-force 63: 2'
     tags: [name:kennedy-john-f, name:mcnamara-robert-s]
     time_range:
       - 1961-02-01T14:00Z
@@ -56,6 +56,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '2'
+        witness: w.futrell-united-states-air-force
+        reads: to expand the forces, not to examine more emphasis
+        at: '63'
   - id: cal.1961-02-01.vietnam
     when: Feb. 1
     date: '1961-02-01'
@@ -6675,15 +6680,18 @@ entries:
     when: Feb. 7
     date: '1961-02-07'
     thread: vietnam-hanoi
-    c: 'Lê Duẩn to "Mười Cúc" and the Nam Bộ comrades: not the Chinese road of a long war from the countryside, but struggle in town and country at once, toward a general uprising;{1} political forces built with the armed; "We are weaker than the enemy"; "We must know to exploit time."{2}'
+    c: 'Lê Duẩn to "Mười Cúc" and the Nam Bộ comrades: not the Chinese road of a long war from the countryside, but struggle in town and country at once, toward a general uprising;{1} political forces built with the armed; "We are weaker than the enemy";{3} "We must know to exploit time."{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.asselin-hanois-road-to-the]], 94; [[w.lich-su-khang-chien-chong-my]], III, 34–35 (the letter, to Nguyễn Văn Linh: base areas, forces, the enemy''s forces to be destroyed); [[w.guan-vietnamese-communists-relations-with]], 184–85 (separate but coordinated risings to make base areas, guerrilla war, a general rising at the last; political struggle backed by armed the leading role now; the armed forces too few, the Central Highlands not held; cities taken could not be kept; the Highlands the pivot, the countryside and deltas around them the objectives, the cities last; in 1961 the Center to help Interzone V and Nam Bộ form twelve battalions and send Nam Bộ cadres for seven). Made public: Lê Duẩn, *Thư vào Nam* (Hanoi), by Asselin''s note (94 n.6; Check: the first printing). To check: Lê Duẩn, *Thư vào Nam* (Hanoi, 2005), 7–15 (cited by [[w.asselin-hanois-road-to-the]], 94 n.6); [[w.duan-thu-vao-nam]], 31–38 (cited by [[w.guan-vietnamese-communists-relations-with]], 185 n.21). See [[cal.1961-01-24.vietnam-hanoi]]. Names: Lê Duẩn.'
     src:
       c: e76224f9
       rows:
-        - 'w.asselin-hanois-road-to-the 94: 1, 2'
-        - 'via x.1961-02-07.le-duan-gui-anh-muoi-cuc: 1, 2'
+        - 'w.asselin-hanois-road-to-the 94: 1, 3, 4'
+        - 'via x.1961-02-07.le-duan-gui-anh-muoi-cuc: 1, 3, 4'
         - 'w.lich-su-khang-chien-chong-my III, 34–35: 1'
-        - 'w.guan-vietnamese-communists-relations-with 184–85: ?'
+        - 'w.guan-vietnamese-communists-relations-with 184–85: 1, 3'
     tags: [name:le-duan, a:polity:prc]
     time_range:
       - 1961-02-07T02:00Z
@@ -6828,17 +6836,20 @@ entries:
     date: '1961-02-07'
     place: peking
     thread: china-propaganda
-    c: 'The Center 中共中央 forwards, to be followed, the Culture and Education Small Group''s report on culture and education for 1961 and after, approved by the Secretariat: rural students over 16 not above 2 per cent of the rural labor force; primary education by differences between town and country; quality the first task in higher education.{1} Enrolment for 1961: higher schools 250,000, 94,000 fewer than in 1960; secondary specialist schools 500,000, 110,000 fewer; ordinary middle schools 3,350,000, 990,000 fewer.{2}'
+    c: 'The Center 中共中央 forwards, to be followed, the Culture and Education Small Group''s report on culture and education for 1961 and after, approved by the Secretariat: rural students over 16 not above 2 per cent of the rural labor force;{3} primary education by differences between town and country; quality the first task in higher education.{4} Enrolment for 1961: higher schools 250,000, 94,000 fewer than in 1960; secondary specialist schools 500,000, 110,000 fewer; ordinary middle schools 3,350,000, 990,000 fewer.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 103–04; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 168–79 (the Center 中共中央 forwards the Central Culture and Education Small Group''s 中央文教小组 report "Guanyu yijiuliuyi nian he jinhou yige shiqi wenhua jiaoyu gongzuo anpai de baogao" 关于一九六一年和今后一个时期文化教育工作安排的报告 ("On the arrangement of culture and education work in 1961 and for a period to come") on Feb. 7, 1961, to be followed: rural students over sixteen held to about 2 percent of the rural labor force for three to five years, 172; quality first in higher education, 173; enrolment for 1961, higher schools 250,000, 94,000 fewer than in 1960; printed from the Central Committee''s document); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 176; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 229 (《中共中央批转中央文教小组关于一九六一年和今后一个时期文化教育工作安排的报告》, Feb. 7, 1961, the Center''s forwarding; printed from the Central Archives'' holdings). Made public: [[w.zhonghua-renmin-gongheguo-jiaoyu]], 285, 288–89 (1983; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 103 n.80a, the note on the report). Printed for internal circulation: the report as the Center forwarded it, Feb. 7, 1961. To check: [[w.zhonghua-renmin-gongheguo-jiaoyu]], 285, 288–89 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 103 n.80a); [[w.zhongguo-jiaoyu-nianjian-1949]], 93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 103 n.80b). Check: whether the 1983 chronicle reports the Center''s forwarding of Feb. 7 or only the report; if neither it nor [[w.zhongguo-jiaoyu-nianjian-1949]], 93 (1984; n.80b) prints the forwarding, Made public: [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 168–79 (1997).'
     src:
       c: 7563412a
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 103–04: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 103 n.80a: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 103 n.80b: 1'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 168–79: 1, 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 103–04: 3, 4'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 103 n.80a: 3, 4'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 103 n.80b: 3, 4'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 168–79: 3, 4, 2'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 176: 2'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 229: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 229: 3'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-02-07.china-propaganda
     when: By Feb. 7
@@ -8112,8 +8123,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.30c: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 15 n.30d: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 185: 2, 4'
-        - 'w.dikotter-maos-great-famine 215 n.3: ?'
         - 'w.ddf-1961 I, no. 99, 258–59: 6'
+        - 'w.dikotter-maos-great-famine 215 n.3: 1, 2'
     tags: [polity:prc, polity:fr, name:mao-zedong, name:mitterrand-francois, name:de-gaulle-charles, vis:only:prc+fr, name:hu-yuzhi, a:place:hangzhou, a:place:nanping, a:polity:fr, a:polity:prc, a:polity:dz, name:souvanna-phouma, name:gaston-soulie, a:polity:la, a:place:hong-kong]
   - id: cal.1961-02-08.china-leadership-2
     when: Feb. 8
@@ -9481,15 +9492,18 @@ entries:
     follows:
       - cal.1961-02-09.china-twelve-articles
       - cal.1961-02-09.china-twelve-articles-20
-    c: 'The Central-South Bureau 中南局 sends the Guangdong 广东, Hunan 湖南, Hubei 湖北 and Henan 河南 committees and the Guangxi 广西 committee, and the Center 中共中央 and the Chairman, its comment on the rectification at Tanzhou 坦洲 commune, Zhongshan 中山 county, "Yige bijiao chenggong de jingyan" 一个比较成功的经验 ("A fairly successful experience"): after Tonghaikou 通海口, the region''s fairly successful experience for communes of the first and second class; rectification to go deep, not in haste; Henan may take a year.{1} The first batch of communes to be done thoroughly, to set a model and gain experience; elsewhere small work teams and mass meetings explaining policy only a stopgap.{2}'
+    c: 'The Central-South Bureau 中南局 sends the Guangdong 广东, Hunan 湖南, Hubei 湖北 and Henan 河南 committees and the Guangxi 广西 committee, and the Center 中共中央 and the Chairman, its comment on the rectification at Tanzhou 坦洲 commune, Zhongshan 中山 county, "Yige bijiao chenggong de jingyan" 一个比较成功的经验 ("A fairly successful experience"): after Tonghaikou 通海口, the region''s fairly successful experience for communes of the first and second class;{3} rectification to go deep, not in haste; Henan may take a year.{4} The first batch of communes to be done thoroughly, to set a model and gain experience; elsewhere small work teams and mass meetings explaining policy only a stopgap.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 189–90; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 316–17 (the Central-South Bureau''s comment, Feb. 9, 1961, printed with the Center''s forwarding of Mar. 1; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 316–17; [[w.lin-yunhui-wutuobang-yundong]], 647; [[w.qian-xiangli-lishi-de-bianju]], 309 (the Tanzhou work group''s summary of early 1961: "rooting and linking" the one way to rouse the masses; the Central-South Bureau and the Center call it "a guiding document", to be followed). Made public: 1997. The order: after [[cal.1961-02-09.china-twelve-articles]] and [[cal.1961-02-09.china-twelve-articles-20]], the Bureau''s comment sends the work team''s report on and gives the five provinces'' progress ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 316).'
     src:
       c: b943489e
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 189–90: 1'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 189–90: 3, 4'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 316–17: 2'
-        - 'w.lin-yunhui-wutuobang-yundong 647: 1, 2'
-        - 'w.qian-xiangli-lishi-de-bianju 309: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 647: 3, 4, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 309: 3'
     tags: [polity:prc, vis:only:prc, a:place:guangdong, a:place:hunan, a:place:hubei, a:place:henan, a:place:guangxi, a:place:tanzhou, a:place:zhongshan, a:place:tonghaikou]
   - id: cal.1961-02-09.china-agriculture
     when: Feb. 9
@@ -10131,8 +10145,8 @@ entries:
         - 'w.aapd-1961 no. 40, 161 and n.1-2: 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 408: 2, 3'
         - 'w.ddf-1961 I, no. 54, 158 n.5: 2'
-        - 'w.ddf-1961 I, no. 59, 168: ?'
         - 'w.ddf-1961 I, no. 59, 168 n.1: 4'
+        - 'w.ddf-1961 I, no. 59, 168: time'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:jean-meyer, name:kennedy-john-f, name:brentano-heinrich-von, a:place:paris]
     time_zone: Europe/Paris
     variants:
@@ -10526,8 +10540,8 @@ entries:
     src:
       c: c8c2faa4
       rows:
-        - 'w.aapd-1961 no. 41, 167–68: ?'
         - 'w.ddf-1961 I, no. 59, 174: 2'
+        - 'w.aapd-1961 no. 41, 167–68: time'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, name:brentano-heinrich-von, name:blankenhorn-herbert, name:debre-michel, name:couve-de-murville-maurice, name:kennedy-john-f, a:polity:fr]
     time_zone: Europe/Paris
     variants:
@@ -12866,17 +12880,21 @@ entries:
     date: '1961-02-11'
     place: washington
     thread: soviet-union
-    c: 'Cabinet Room, on the thinking of the Soviet leadership: Kennedy, Johnson and Rusk with Thompson, home for consultation, Harriman, Bohlen and Kennan.{1} Khrushchev strong at home, agriculture his weakness; he wants a quiet time abroad and progress on disarmament; Berlin not brought to a boil unless talks break down. Feb. 13, Thompson before the Foreign Relations Committee in executive session.{2} Bohlen afterward worries that Kennedy underrates Khrushchev''s determination to expand world communism.{3}'
+    c: 'Cabinet Room, on the thinking of the Soviet leadership: Kennedy, Johnson and Rusk with Thompson, home for consultation, Harriman, Bohlen and Kennan.{1} Khrushchev strong at home, agriculture his weakness;{4} he wants a quiet time abroad and progress on disarmament;{5} Berlin not brought to a boil unless talks break down. Feb. 13, Thompson before the Foreign Relations Committee in executive session.{6} Bohlen afterward worries that Kennedy underrates Khrushchev''s determination to expand world communism.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
     n: 'FRUS 1961–63, V, docs. [26](https://history.state.gov/historicaldocuments/frus1961-63v05/d26) (Bundy''s notes), [27](https://history.state.gov/historicaldocuments/frus1961-63v05/d27). [[w.fursenko-one-hell-of-a]], 87–88 (the meeting on a summit); [[w.sorensen-kennedy]], 541–42; [[w.chang-friends-and-enemies]], 229–30 (Kennedy, Johnson, Rusk, Harriman, Thompson, Bohlen, Kennan and Bundy at the White House on "the thinking of the Soviet leadership": Khrushchev perhaps eager for a success with the West on arms control; after the United States, Germany and China the Soviet Union''s "great long-run worries"; restraining the Chinese "a continuing task of the Soviet government"); [[w.taubman-khrushchev]], 488; [[w.beschloss-crisis-years]], 68–70. To check: [[w.bohlen-witness-to-history-1929]]; Bundy, "Notes on Discussion of the Thinking of the Soviet Leadership, Cabinet Room, Feb. 11, 1961," 1–6, Kennedy Papers, NSF, CF, box 176 (cited by [[w.chang-friends-and-enemies]], 230 n.3a); [[w.bohlen-witness-to-history-1929]], 475 (cited by [[w.chang-friends-and-enemies]], 230 n.3e). See [[cal.1961-01-20.soviet-union]]. Names: Johnson, Rusk, Thompson, Harriman, Bohlen, Kennan, Khrushchev.'
     src:
       c: 1a7fd804
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d26: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d26: 1, 4, 5, 6'
         - 'w.fursenko-one-hell-of-a 87–88: 1'
-        - 'w.sorensen-kennedy 541–42: 1, 2'
-        - 'w.chang-friends-and-enemies 229–30: ?'
+        - 'w.sorensen-kennedy 541–42: 1, 4, 5, 6'
         - 'w.taubman-khrushchev 488: 3'
-        - 'w.beschloss-crisis-years 68–70: 1, 2, 3'
+        - 'w.beschloss-crisis-years 68–70: 1, 4, 5, 6, 3'
+        - 'w.chang-friends-and-enemies 229–30: 1, 5'
     gloss:
       title: Commentary
       text:
@@ -13956,8 +13974,8 @@ entries:
         - 'w.beschloss-crisis-years 79: 1, 3, 2'
         - 'w.ddf-1961 I, no. 52, 151 n.3: 1'
         - 'w.ddf-1961 I, no. 66, 194 n.2: 1, 3, 2'
-        - 'w.ddf-1961 I, no. 78, 213 n.4: ?'
         - 'w.ddf-1961 I, no. 143, 367 n.3: 1'
+        - 'w.ddf-1961 I, no. 78, 213 n.4: 1'
     tags: [name:stevenson-adlai-e, name:lumumba-patrice, name:munongo-godefroid, a:place:katanga]
     short: Lumumba's death
   - id: cal.1961-02-13.vietnam
@@ -14692,8 +14710,8 @@ entries:
     src:
       c: 0172adc8
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 156–57: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 156: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 156–57: 1'
     tags: [name:kosygin-aleksei]
   - id: cal.1961-02-13.transition-and-staff-2
     when: Feb. 13
@@ -18583,14 +18601,18 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 253 n.37a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 253 n.37b: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 253 n.37c: 1, 2'
-        - 'w.pu-weihua-zalan-jiu-shijie 9: ?'
-        - 'w.lin-yunhui-wutuobang-yundong 769: ?'
+        - 'w.pu-weihua-zalan-jiu-shijie 9: 1, 2'
+        - 'w.lin-yunhui-wutuobang-yundong 769: 1'
     tags: [polity:prc, name:wu-han, name:liao-mosha]
     variants:
       - unit: '1'
         witness: w.pu-weihua-zalan-jiu-shijie
         reads: the article printed Feb. 26, 1961
         at: '9'
+      - unit: '1'
+        witness: w.lin-yunhui-wutuobang-yundong
+        reads: article dated Feb. 26
+        at: '769'
   - id: cal.1961-02-16.china-leadership-2
     when: Feb. 16
     date: '1961-02-16'
@@ -21690,8 +21712,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 391: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 304: 1'
-        - 'w.chen-yi-nianpu 860: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 104: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 104: 1, 2'
+        - 'w.chen-yi-nianpu 860: 1, 2'
     tags: [polity:prc, polity:zr, name:zhou-enlai, name:lumumba-patrice, a:place:peking]
     time_zone: Asia/Shanghai
     variants:
@@ -21703,6 +21725,10 @@ entries:
         witness: w.peng-zhen-nianpu-1902
         reads: the capital's 500,000 at several rallies ("首都各界五十万人的分头集会")
         at: IV, 104
+      - unit: '2'
+        witness: w.chen-yi-nianpu
+        reads: rally of more than 500,000
+        at: '860'
   - id: cal.1961-02-18.china-leadership-2
     when: Feb. 18
     date: '1961-02-18'
@@ -28992,7 +29018,7 @@ entries:
         - 'w.lich-su-khang-chien-chong-my III, 102–05: 1'
         - 'w.lich-su-khang-chien-chong-my III, 38–39: 3'
         - 'w.lich-su-khang-chien-chong-my III, 64: 5'
-        - 'w.guan-vietnamese-communists-relations-with 185: ?'
+        - 'w.guan-vietnamese-communists-relations-with 185: 1, 2, 3, 4'
     tags: [name:ho-chi-minh, name:truong-chinh]
   - id: cal.1961-02-25.republican-party
     when: Feb. 25
@@ -31868,9 +31894,14 @@ entries:
         - 'w.bissell-reflections-of-a-cold 149: 1, 3, 4'
         - 'via w.bissell-reflections-of-a-cold 149 n.8a: 1'
         - 'via w.bissell-reflections-of-a-cold 149 n.8b: 1'
-        - 'w.reeves-president-kennedy 68: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d250: 3'
+        - 'w.reeves-president-kennedy 68: 1'
     tags: [name:kennedy-john-f, name:rostow-walt-w, name:bissell-richard-m-jr]
+    variants:
+      - unit: '1'
+        witness: w.reeves-president-kennedy
+        reads: the list in Bundy's draft, not Rostow's
+        at: '68'
   - id: cal.1961-02.transition-and-staff
     when: Feb.
     date: 1961-02
@@ -31943,7 +31974,7 @@ entries:
       rows:
         - 'w.sorensen-kennedy 476: 1, 2, 3'
         - 'via x.1961-02.wilkins-memorandum-executive-action-civil-rights: 1, 3'
-        - 'w.sorensen-counselor 273: ?'
+        - 'w.sorensen-counselor 273: 1, 3'
     tags: [name:wilkins-roy, name:sorensen-theodore-c, name:king-martin-luther-jr]
   - id: cal.1961-02.crime-and-hijacking
     when: Feb.
@@ -32017,10 +32048,10 @@ entries:
         - 'via x.1961-01-07.rn-to-freeman-jan-7-1961-b-274-freeman-b-rnl: 7, 8'
         - 'via x.1961-01-06.pn-to-helene-jan-6-1961-dr-220-rnl: 7, 8'
         - 'via x.1976-04-05.memoirs-april-5-1976-rnl: 7, 8'
-        - 'via w.gellman-campaign-of-the-century 308 n.64a: F'
-        - 'via w.gellman-campaign-of-the-century 308 n.64b: F'
-        - 'via w.gellman-campaign-of-the-century 308 n.64c: F'
         - 'via x.undated.mazo-the-nixons-now: 3'
+        - 'via w.gellman-campaign-of-the-century 308 n.64a: 7'
+        - 'via w.gellman-campaign-of-the-century 308 n.64b: 7'
+        - 'via w.gellman-campaign-of-the-century 308 n.64c: 7'
     tags: [name:nixon-richard-m, name:nixon-pat, name:abplanalp-robert, name:annenberg-walter-h, name:dewey-thomas-e, a:place:washington, a:place:bahamas, a:place:new-york-city, a:place:california, a:place:los-angeles, name:jack-dreyfus]
   - id: cal.1961-02.immigration
     when: Feb.
@@ -33071,8 +33102,8 @@ entries:
     src:
       c: 5ed0a619
       rows:
-        - 'w.zhisui-private-life-of-chairman 353: ?'
         - 'w.zhisui-mao-zedong-siren-yisheng 338: 2'
+        - 'w.zhisui-private-life-of-chairman 353: 1, 2'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:jiang-qing, a:place:canton]
   - id: cal.1961-02.china-leadership-27
     when: Feb., late

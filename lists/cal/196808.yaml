@@ -906,9 +906,9 @@ entries:
       c: dc3886dc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d77: 1, 2'
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 275: ?'
         - 'w.schattenberg-brezhnev 279: 1'
         - 'w.khoo-collateral-damage 47: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 275: 1'
     tags: [name:beam-jacob-d, name:dubcek-alexander, a:place:bratislava, a:place:prague, a:polity:ussr]
     time_range:
       - 1968-08-03T08:00Z
@@ -1110,7 +1110,7 @@ entries:
         - 'w.dallek-flawed-giant 568: 1, 2'
         - 'via w.dallek-flawed-giant 568 n.52: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 568: 1, 4'
-        - 'w.drea-mcnamara-clifford-and-the-2011 230: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 230: 1'
     tags: [name:clifford-clark, name:johnson-lyndon-b, a:place:saigon]
     time_range:
       - 1968-08-04T13:00Z
@@ -2409,14 +2409,22 @@ entries:
     place: miami
     thread: civil-disorders
     also: [elections-1968-miami]
-    c: Miami, Liberty City, during the Republican convention. A rally at the Vote Power League's building, Aug. 7, ends in stoning and burning; Aug. 8, after Kirk and the county's leaders fail to come back to meet the neighborhood's spokesmen, looting and fire-bombing. The police kill three Negroes (Check).{1} The National Guard, a curfew; over by Aug. 9. Kirk and Abernathy had come from Miami Beach.{2}
+    c: Miami, Liberty City, during the Republican convention. A rally at the Vote Power League's building, Aug. 7, ends in stoning and burning; Aug. 8, after Kirk and the county's leaders fail to come back to meet the neighborhood's spokesmen, looting and fire-bombing.{3} The police kill three Negroes (Check).{4} The National Guard, a curfew; over by Aug. 9. Kirk and Abernathy had come from Miami Beach.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2140–41 (the violence of Aug. 7 and 8; three killed, by reports). [[w.white-making-of-the-president-1969]], 247 (four dead). Check: the Miami Study Team''s report to the National Commission on the Causes and Prevention of Violence (1969). Check: CQ has the violence of Aug. 7 begin after white newsmen were put out of a meeting of the Vote Power League; Aug. 7, 10:44 p.m., NBC: 70 policemen with shotguns sent in; Aug. 8, "three persons were killed," by reports, no word of the police ([[w.cq-weekly-report]], Aug. 9, 1968, 2140–41). Check: Smith, 538, records four deaths the night of the roll call. To check: [[w.dunn-black-miami-in-the]]. See [[cal.1967-12-26.crime-and-hijacking-miami]]. Names: Kirk, Abernathy.'
     src:
       c: 2b7a550c
       rows:
-        - 'w.cq-weekly-report Aug. 9, 1968, 2140–41: 1'
-        - 'w.white-making-of-the-president-1969 247: ?'
+        - 'w.cq-weekly-report Aug. 9, 1968, 2140–41: 3, 4'
+        - 'w.white-making-of-the-president-1969 247: 4'
     tags: [name:kirk-claude-r-jr, name:abernathy-ralph-david, state:fl, city:miami, a:place:miami, a:place:miami-beach]
+    variants:
+      - unit: '4'
+        witness: w.white-making-of-the-president-1969
+        reads: four dead
+        at: '247'
   - id: cal.1968-08-07.opinion
     when: Aug. 7
     date: '1968-08-07'
@@ -2712,7 +2720,7 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/republican-party-platform-1968: 1, 2'
         - 'https://archive.org/details/sim_republican-national-convention-proceedings_august-5-8-1968: 1, 2'
         - 'w.cq-weekly-report Aug. 9, 1968, 2095, 2097, 2140: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 327: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 327: 2'
     tags: [state:fl, name:dirksen-everett, a:place:miami-beach]
     time_zone: America/New_York
   - id: cal.1968-08-07.elections-1968-miami-13
@@ -3717,7 +3725,7 @@ entries:
         - 'w.cq-weekly-report Aug. 16, 1968, 2177, 2178: 1, 2'
         - 'w.solberg-hubert-humphrey 349: 1'
         - 'via x.1968-08-09.white-house-daily-diary-vp-at-ranch: 1, 2'
-        - 'w.johnson-white-house-diary 700–01: ?'
+        - 'w.johnson-white-house-diary 700–01: 2'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, state:tx, a:place:johnson-city]
     time_range:
       - 1968-08-09T14:00Z
@@ -3858,9 +3866,9 @@ entries:
       rows:
         - 'w.chester-american-melodrama 423: 1, 2, 3, 4'
         - 'w.solberg-hubert-humphrey 349–50: 1, 2, 3, 4'
-        - 'w.bernstein-guns-or-butter 510: ?'
         - 'via x.1968-08.humphreys-statement-on-vietnam-draft-number-ten: 4'
         - 'via x.undated.someone-who-saw-draft-number-ten-to-chester-hodgson-and-page: 4'
+        - 'w.bernstein-guns-or-butter 510: 2'
     tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, a:place:lbj-ranch]
     time_range:
       - 1968-08-09T15:30Z
@@ -3871,6 +3879,10 @@ entries:
         witness: w.solberg-hubert-humphrey
         reads: With draft eleven of his Vietnam statement in his briefcase, Humphrey flew down
         at: '349'
+      - unit: '2'
+        witness: w.bernstein-guns-or-butter
+        reads: draft No. 11
+        at: '510'
   - id: cal.1968-08-09.congress-2
     when: Aug. 9
     date: '1968-08-09'
@@ -5150,7 +5162,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg771.pdf: 2'
         - 'https://voteview.com/rollcall/RH0900414: 3'
         - 'w.cq-weekly-report Aug. 30, 1968, 2318–19: 2'
-        - 'w.dallek-flawed-giant 552: ?'
+        - 'w.dallek-flawed-giant 552: 1, 2'
     tags: [name:johnson-lyndon-b, i:place:washington]
     short: the Health Manpower Act
     time_range:
@@ -5554,9 +5566,9 @@ entries:
       c: 1c7f1025
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=205: 1, 2, 3'
-        - 'w.dallek-flawed-giant 552: ?'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg791.pdf: 1'
         - 'https://voteview.com/rollcall/RS0900523: 3'
+        - 'w.dallek-flawed-giant 552: 1'
     tags: [name:johnson-lyndon-b]
     time_range:
       - 1968-08-18T14:00Z
@@ -5591,9 +5603,9 @@ entries:
         - 'via w.cosmas-joint-chiefs-of-staff 217 n.48: 1, 2'
         - 'w.macv-command-history-1968 134: 1, 2'
         - 'via w.macv-command-history-1968 134 n.201: 1, 2'
-        - 'w.drea-mcnamara-clifford-and-the-2011 197: ?'
         - 'w.lich-su-khang-chien-chong-my V, 229: 1, 2'
         - 'w.lich-su-khang-chien-chong-my V, 233–35: 1, 2'
+        - 'w.drea-mcnamara-clifford-and-the-2011 197: 1, 2'
     tags: [place:tay-ninh, a:place:tay-ninh, a:place:dau-tieng, a:place:kontum]
     short: the August offensive
   - id: cal.1968-08-18.elections-1968-chicago
@@ -5705,25 +5717,28 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=206: 1, 2'
         - 'w.cq-weekly-report Aug. 30, 1968, 2337: 1, 2'
         - 'w.bernstein-guns-or-butter 511: 1, 2'
-        - 'w.mann-grand-delusion 612: ?'
         - 'w.johnson-white-house-diary 703: 1'
+        - 'w.mann-grand-delusion 612: 2'
     tags: [name:johnson-lyndon-b, state:mi, city:detroit, a:place:detroit]
   - id: cal.1968-08-19.testing
     when: Aug. 19
     date: '1968-08-19'
     thread: testing-missile-talks
     also: [soviet-union]
-    c: 'Dobrynin to Rusk, a handwritten note: Moscow "positive" on Johnson''s wish to meet the Soviet leaders in the Soviet Union, in the first ten days of October;{1} Leningrad acceptable;{2} an announcement soon, a joint text proposed. Rostow cables it to Johnson, flying to Detroit.{3} Back at the White House that night, Johnson agrees with Rusk and Rostow to announce it Aug. 21, by his account.{4}'
+    c: 'Dobrynin to Rusk, a handwritten note: Moscow "positive" on Johnson''s wish to meet the Soviet leaders in the Soviet Union, in the first ten days of October;{1} Leningrad acceptable;{2} an announcement soon, a joint text proposed.{5} Rostow cables it to Johnson, flying to Detroit.{6} Back at the White House that night, Johnson agrees with Rusk and Rostow to announce it Aug. 21, by his account.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: 'FRUS 1964–68, XIV, doc. [286](https://history.state.gov/historicaldocuments/frus1964-68v14/d286) (Rostow''s cable to Johnson, CAP 82080, with the note''s text; n. 3, Johnson back at the White House 11:08 p.m.). Doc. 285, cited here before, is Rusk to Johnson the same day on the consulates; taken out (canvass, Nov. 5, 2026). [[w.johnson-vantage-point]], 487 (the note, the cable, the decision that night); [[w.dobrynin-in-confidence]], 183 (a positive reply, inviting Johnson to Moscow); [[w.drea-mcnamara-clifford-and-the-2011]], 497 (Dobrynin notifies Rusk Aug. 19 that the Soviets are prepared to engage in discussions, Drea has "on peaceful uses of nuclear power"; talks in Moscow on Oct. 15 "or any other date close to that time"; a joint news release planned for Aug. 21 to announce the summit; not the handwritten note, Leningrad or Rostow''s cable); [[w.dallek-flawed-giant]], 555 (Aug. 19, Moscow cables its agreement to a Johnson visit to the Soviet Union in early October; Johnson planned to announce it Aug. 21; not Dobrynin''s note, Leningrad or the joint text). [[w.ball-past-has-another-pattern]], 440 (the visit in the first ten days of October). Made public: FRUS 1964–68, XIV (2001). Check: Dobrynin: the reply two days after Aug. 15 (183). See [[cal.1968-07-25.testing]]. Names: Dobrynin, Rusk, Johnson, Rostow.'
     src:
       c: 60db1368
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d286: 1, 2, 3'
-        - 'w.johnson-vantage-point 487: 1, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d286: 1, 2, 5, 6'
+        - 'w.johnson-vantage-point 487: 1, 5, 6, 4'
         - 'w.ball-past-has-another-pattern 440: 1'
         - 'w.dobrynin-in-confidence 183: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 497: ?'
-        - 'w.dallek-flawed-giant 555: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 497: 1, 5, 4'
+        - 'w.dallek-flawed-giant 555: 1, 4'
     tags: [name:dobrynin-anatoly, name:rusk-dean, name:johnson-lyndon-b, name:rostow-walt-w, a:place:moscow, a:polity:ussr, a:place:leningrad, a:place:detroit]
     aliases: [cal.1968-08-19.soviet-union]
     time_range:
@@ -5962,19 +5977,19 @@ entries:
         - 'w.schwartz-lyndon-johnson-and-europe 216–17: 1'
         - 'w.rusk-as-i-saw-it-1990 350–51: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
-        - 'w.dallek-flawed-giant 555: ?'
-        - 'w.johnson-white-house-diary 704: ?'
         - 'w.schattenberg-brezhnev 281: 1, 3'
         - 'w.macfarquhar-maos-last-revolution 308: 1'
-        - 'w.khoo-collateral-damage 47: ?'
-        - 'w.chang-friends-and-enemies 278: ?'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Aug. 20–21, 1968: ?'
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 340 n.59: 4'
-        - 'w.buchanan-greatest-comeback 319–20: ?'
-        - 'w.wicker-one-of-us 289: ?'
-        - 'w.black-richard-m-nixon 538: ?'
         - 'w.zubok-failed-empire 190, 208: 1, 2, 3, 4'
+        - 'w.dallek-flawed-giant 555: 1'
+        - 'w.johnson-white-house-diary 704: 1'
+        - 'w.khoo-collateral-damage 47: 1'
+        - 'w.chang-friends-and-enemies 278: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Aug. 20–21, 1968: 1'
+        - 'w.buchanan-greatest-comeback 319–20: 1'
+        - 'w.wicker-one-of-us 289: 1'
+        - 'w.black-richard-m-nixon 538: 1'
     tags: [name:dubcek-alexander, a:polity:cs, a:polity:ussr, a:polity:pl, a:polity:hu, a:polity:bg, a:polity:ddr, a:place:moscow]
     short: Czechoslovakia invaded
     variants:
@@ -6112,8 +6127,13 @@ entries:
         - 'w.chester-american-melodrama 532: 1, 2, 3'
         - 'w.woods-j-william-fulbright-vietnam 178: 2'
         - 'via x.1968-08-21.rusk-says-not-to-dictate-el-dorado: 2'
-        - 'w.johnson-white-house-diary 704: ?'
+        - 'w.johnson-white-house-diary 704: 1, 2, 3'
     tags: [name:rusk-dean, name:boggs-hale, a:place:washington, a:polity:cs]
+    variants:
+      - unit: '2'
+        witness: w.johnson-white-house-diary
+        reads: a note handed to Rusk, not a dispatch read by Boggs
+        at: '704'
   - id: cal.1968-08-20.elections-1968-chicago-4
     when: Aug. 20
     date: '1968-08-20'
@@ -6359,12 +6379,12 @@ entries:
       c: 70e2f553
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d289: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 497–98: ?'
-        - 'w.rusk-as-i-saw-it-1990 350–51: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v17/d81: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 561: 3'
         - 'w.clifford-counsel-to-the-president-2 561–62: 4'
-        - 'w.wicker-one-of-us 289: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 497–98: 1'
+        - 'w.rusk-as-i-saw-it-1990 350–51: 1'
+        - 'w.wicker-one-of-us 289: 1'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:rusk-dean, name:clifford-clark, name:wheeler-earle, name:helms-richard, name:ball-george-w, name:rostow-walt-w, name:marks-leonard-h, name:christian-george, name:johnson-tom, name:dobrynin-anatoly, name:kosygin-aleksei, a:polity:ussr, a:place:moscow, a:polity:cs]
     time_zone: America/New_York
   - id: cal.1968-08-20.soviet-union-czechoslovakia-4
@@ -6562,7 +6582,7 @@ entries:
         - 'w.solberg-hubert-humphrey 359: 1, 2'
         - 'via x.1968-08-21.humphrey-to-governor-samuel-h-shapiro-letter-on: 1'
         - 'via x.undated.terry-sanford-to-chester-hodgson-and-page: 2'
-        - 'w.longley-lbjs-1968 217: ?'
+        - 'w.longley-lbjs-1968 217: 1, 2'
     tags: [name:humphrey-hubert-h, name:shapiro-samuel-h, name:connally-john, a:place:illinois]
     time_range:
       - 1968-08-21T13:00Z
@@ -6822,14 +6842,17 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition, civil-disorders]
-    c: Chicago, the streets.{1} The Mobilization's march permits refused;{2} some 12,000 police on twelve-hour shifts, about 6,000 of the Illinois National Guard, some 6,000 Army troops. Police shoot a youth of 17 in Old Town.{3}
+    c: Chicago, the streets.{1} The Mobilization's march permits refused;{2} some 12,000 police on twelve-hour shifts, about 6,000 of the Illinois National Guard, some 6,000 Army troops.{4} Police shoot a youth of 17 in Old Town.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.rights-in-conflict-convention-week]], 3, 67, 116, 133, 211 (the permits refused; the police force, 12,000, on twelve-hour shifts; the Guard, about 6,000 activated, 5,000 mobilized Aug. 23; 6,000 Army troops airlifted Aug. 26; the youth of 17 shot at North Avenue and Wells, the detectives saying he fired first); [[w.cohen-american-pharaoh]], 462–63, 469; [[w.black-richard-m-nixon]], 538, 539 (538: police, Guard and troops; 539: the permit refused). Check: Cohen and Taylor give 11,900 police and 7,500 Army troops (462); Dean Johnson of Sioux Falls, S.D., shot Aug. 22 (469). Check: Black, 538, has Daley''s police, 9,000, on sixteen-hour shifts, with 17,000 Guardsmen and regular paratroopers. To check: [[w.farber-chicago-68]]; [[w.kusch-battleground-chicago]]; [[w.schultz-no-one-was-killed]]; [[w.mailer-miami-and-the-siege-1968]]; [[w.royko-boss]]; [[w.hayden-reunion]]; [[w.gitlin-sixties]]; [[w.conspiracy-trial]]. See [[cal.1968-08-26.elections-1968]]. Names: Daley.'
     src:
       c: aa8490f4
       rows:
-        - 'w.rights-in-conflict-convention-week 3, 67, 116, 133, 211: ?'
-        - 'w.cohen-american-pharaoh 462–63, 469: 1, 3'
-        - 'w.black-richard-m-nixon 538, 539: ?'
+        - 'w.cohen-american-pharaoh 462–63, 469: 1, 4, 5'
+        - 'w.rights-in-conflict-convention-week 3, 67, 116, 133, 211: 2, 4, 5'
+        - 'w.black-richard-m-nixon 538, 539: 2, 4'
     tags: [name:daley-richard-j, name:hayden-tom, name:davis-rennie, name:dellinger-david, name:hoffman-abbie, name:rubin-jerry, state:il, city:chicago, a:place:chicago, a:place:illinois]
   - id: cal.1968-08-22.elections-1968-chicago
     when: Aug. 22
@@ -6998,8 +7021,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Aug. 22, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 248: 1'
-        - 'w.jian-zhou-enlai 587: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 977: ?'
+        - 'w.jian-zhou-enlai 587: 1'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 977: 1'
     tags: [polity:prc, name:mao-zedong, name:chen-yi, name:li-xiannian, name:xu-xiangqian, name:nie-rongzhen, name:ye-jianying, vis:only:prc, name:li-fuchun, a:polity:cs, a:place:daqing, a:place:sichuan, a:place:hubei, a:polity:prc, a:polity:ussr]
     time_range:
       - 1968-08-22T04:00Z
@@ -7021,8 +7044,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 248: 1, 3'
         - 'w.jianguo-yilai-mao-zedong XIX, 289–96: 1, 2, 3'
         - 'via w.jianguo-yilai-mao-zedong XIX, 295 n.2: 1, 2, 3'
-        - 'w.mao-zedong-zhuan VI, ch. 77 n.27: ?'
-        - 'w.dikotter-cultural-revolution 179 n.39: ?'
+        - 'w.mao-zedong-zhuan VI, ch. 77 n.27: 1, 2'
+        - 'w.dikotter-cultural-revolution 179 n.39: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:yao-wenyuan, vis:only:prc, a:place:peking]
   - id: cal.1968-08-22.china-leadership-3
     when: Aug. 22
@@ -7312,8 +7335,8 @@ entries:
         - 'w.chester-american-melodrama 522: 1, 2, 3'
         - 'w.wells-war-within 277: 1'
         - 'w.debenedetti-american-ordeal 226–27: 1'
-        - 'w.zaroulis-who-spoke-up 184: ?'
         - 'w.longley-lbjs-1968 216: 2'
+        - 'w.zaroulis-who-spoke-up 184: 1, 2, 3'
     tags: [name:rubin-jerry, state:il, city:chicago, a:place:chicago]
     aliases: [cal.1968-08-23.elections-1968-chicago-8]
     time_range:
@@ -7758,7 +7781,7 @@ entries:
       rows:
         - 'w.humphrey-education-of-a-public-1976 387–88, 491 n.4: 1, 2, 3, 4, 5'
         - 'w.chester-american-melodrama 536: 2'
-        - 'w.solberg-hubert-humphrey 352: ?'
+        - 'w.solberg-hubert-humphrey 352: 4'
     tags: [name:murphy-charles-s, name:sorensen-theodore-c, name:humphrey-hubert-h, name:rusk-dean, name:rostow-walt-w, name:meany-george, name:johnson-lyndon-b, a:place:chicago, a:place:washington]
     variants:
       - unit: '2'
@@ -7945,7 +7968,7 @@ entries:
         - 'w.rights-in-conflict-convention-week 146–58: 1, 2, 3, 4'
         - 'w.cq-weekly-report Aug. 30, 1968, 2293: 1, 4'
         - 'w.cohen-american-pharaoh 471–72: 1, 2, 4'
-        - 'w.longley-lbjs-1968 217: ?'
+        - 'w.longley-lbjs-1968 217: 1, 4'
     tags: [state:il, city:chicago, a:place:chicago, a:place:michigan]
     time_range:
       - 1968-08-25T23:00Z
@@ -8327,13 +8350,16 @@ entries:
     place: moscow
     thread: soviet-union-czechoslovakia
     also: [czechoslovakia]
-    c: Moscow. Svoboda and Husák, then Dubček and the others, in talks from Aug. 23, sign the Moscow protocol;{1} the troops stay (Check the day).{2}
+    c: Moscow.{3} Svoboda and Husák, then Dubček and the others, in talks from Aug. 23, sign the Moscow protocol;{4} the troops stay (Check the day).{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 279 (the secretaries'' record, Aug. 26: Brezhnev with the Politburo negotiates 4 to 11:50 p.m. with the Czechoslovak government delegation led by Svoboda; the joint communiqué signed after; from midnight to 1:30 the dinner for the delegations of Bulgaria (Zhivkov), Poland (Gomułka), Hungary (Kádár) and the GDR (Ulbricht), Kosygin and Podgorny with him); [[w.schattenberg-brezhnev]], 281–82 (the talks of Aug. 23–26; the text written together; all but Kriegel sign). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 279 (2016). See [[cal.1968-08-20.soviet-union]]. Names: Svoboda, Husák, Dubček.'
     src:
       c: 3a870c09
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 279: ?'
-        - 'w.schattenberg-brezhnev 281–82: 1'
+        - 'w.schattenberg-brezhnev 281–82: 3, 4'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 279: 4'
     tags: [name:svoboda-ludvik, name:husak-gustav, name:dubcek-alexander, a:place:moscow]
     time_range:
       - 1968-08-26T13:00Z
@@ -8387,18 +8413,21 @@ entries:
     also: [vietnam-paris]
     follows:
       - cal.1968-08-26.elections-1968-chicago-24
-    c: 'Chicago, the convention''s first day.{1} Watson, sent by Johnson, to Humphrey: the plank on Vietnam Humphrey''s people worked out "doesn''t meet with the President''s approval";{2} "You must stay the course on Vietnam if you expect to be nominated."{3} Humphrey to Johnson by telephone: Rusk and Rostow approved it.{4} Johnson: "this plank just undercuts our whole policy."{5} By Humphrey''s and Watson''s accounts.{6} Johnson tells Humphrey: "you''ve been part of this policy." When Boggs, the platform chairman, says what is unacceptable to the President is unacceptable to him, Humphrey withdraws his draft.{7}'
+    c: 'Chicago, the convention''s first day.{1} Watson, sent by Johnson, to Humphrey: the plank on Vietnam Humphrey''s people worked out "doesn''t meet with the President''s approval";{2} "You must stay the course on Vietnam if you expect to be nominated."{3} Humphrey to Johnson by telephone: Rusk and Rostow approved it.{4} Johnson: "this plank just undercuts our whole policy."{5} By Humphrey''s and Watson''s accounts.{6} Johnson tells Humphrey: "you''ve been part of this policy."{8} When Boggs, the platform chairman, says what is unacceptable to the President is unacceptable to him, Humphrey withdraws his draft.{9}'
+    cut_from:
+      '8': '7'
+      '9': '7'
     n: '[[w.longley-lbjs-1968]], 212–13; [[w.solberg-hubert-humphrey]], 353–54, 359–60 (Watson: the President absolutely refuses Humphrey''s draft plank; Humphrey to Johnson by telephone: there will be trouble at the convention if it is not put forward; Johnson: "That plank undercuts our whole policy and, by God, the Democratic party ought not to be doing this to me"; not the day, Rusk and Rostow, or Watson''s words); [[w.bernstein-guns-or-butter]], 511 (Watson to Humphrey at the Conrad Hilton; Johnson: "It hasn''t been cleared with me"; the committee for the administration''s plank, 65 to 35); [[w.mann-grand-delusion]], 612 (Johnson to Humphrey on the plank: "this plank just undercuts our whole policy and, by God, the Democratic party ought not to be doing that to me"; Rusk and Rostow had assented; Boggs threatened to oppose; undated; not Watson or the telephone); [[w.obrien-no-final-victories]], 251–52 (O''Brien''s account, undated: Charles Murphy, the President''s spokesman, pronounces the Ginsburg–Sorensen draft unacceptable; Ginsburg and O''Brien urge Humphrey to call the President; Humphrey: "These are just words ... I don''t see that we''ve upset any applecarts"; O''Brien to Ginsburg: "This could blow the whole campaign"; Humphrey accepts the Johnson plank; not Watson, Rusk and Rostow, or the day); [[w.solberg-hubert-humphrey]], 354. [[w.humphrey-education-of-a-public-1976]], 387–90 (the plank cleared with Rusk and Rostow; Watson; the call to Johnson; Humphrey''s account). After [[cal.1968-08-26.elections-1968-chicago-24|Ginsburg''s three hours more with Murphy]], in Solberg''s sequence (353: "Then"). Check: the Miller Center''s summary of Johnson and Watson, Aug. 26, 10:39 a.m., lists the Vietnam plank among its matters; Solberg (353) puts Watson''s word to Humphrey on Monday, after breakfast and three hours more with Murphy. To check: [[w.watson-chief-of-staff]], 296–99; [[w.witcover-year-the-dream-died]], 315; [Johnson and Watson, 10:39 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-marvin-watson-machine-noise-and-office), Conversation WH6808-02-13320 (Miller Center). See [[cal.1968-07-09.elections-1968]]. Names: Watson, Humphrey, Rusk, Rostow, Johnson, Boggs. Check: Humphrey puts Watson''s message on the morning after the Southern governors cleared the plank on Monday, so Tuesday, Aug. 27 (389); "You must stay the course" is not in his account.'
     src:
       c: 09ce72ee
       rows:
         - 'w.longley-lbjs-1968 212–13: 1, 2, 3, 4, 5, 6'
         - 'w.humphrey-education-of-a-public-1976 387–90: 2, 4, 5, 6'
-        - 'w.solberg-hubert-humphrey 353–54, 359–60: ?'
-        - 'w.bernstein-guns-or-butter 511: ?'
         - 'w.mann-grand-delusion 612: 5'
-        - 'w.obrien-no-final-victories 251–52: ?'
-        - 'w.solberg-hubert-humphrey 354: 7'
+        - 'w.solberg-hubert-humphrey 354: 8, 9'
+        - 'w.solberg-hubert-humphrey 353–54, 359–60: 2, 5'
+        - 'w.bernstein-guns-or-butter 511: 2'
+        - 'w.obrien-no-final-victories 251–52: 2, 9'
     tags: [name:watson-w-marvin, name:humphrey-hubert-h, name:rusk-dean, name:rostow-walt-w, name:johnson-lyndon-b, name:boggs-hale, a:place:chicago]
     time_range:
       - 1968-08-26T14:00Z
@@ -8437,13 +8466,16 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition]
-    c: 'Chicago, Lincoln Park, 2:25 p.m.{1} Hayden and Wolfe Lowenthal arrested: obstructing police, resisting arrest, disorderly conduct. Some 400 to 500, Rennie Davis leading, march to police headquarters, then to Grant Park.{2} Hayden out on $1,000 bond that evening.{3}'
+    c: 'Chicago, Lincoln Park, 2:25 p.m.{1} Hayden and Wolfe Lowenthal arrested: obstructing police, resisting arrest, disorderly conduct.{4} Some 400 to 500, Rennie Davis leading, march to police headquarters, then to Grant Park.{5} Hayden out on $1,000 bond that evening.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.rights-in-conflict-convention-week]], 160, 167 (the ABC crew filming the arrest struck, its lens smashed); [[w.zaroulis-who-spoke-up]], 186 (Monday, Aug. 26: Hayden arrested at a Lincoln Park ball field; Rennie Davis leads some five hundred to police headquarters and on to Grant Park; Hayden released on $1,000 bond). See [[cal.1968-08-22.elections-1968]]. Names: Hayden, Davis.'
     src:
       c: 3f0dd12c
       rows:
-        - 'w.rights-in-conflict-convention-week 160, 167: ?'
-        - 'w.zaroulis-who-spoke-up 186: 2'
+        - 'w.zaroulis-who-spoke-up 186: 4, 5'
+        - 'w.rights-in-conflict-convention-week 160, 167: 4'
     tags: [name:hayden-tom, name:davis-rennie, state:il, city:chicago, a:place:chicago]
   - id: cal.1968-08-26.elections-1968-chicago-4
     when: Aug. 26
@@ -9064,9 +9096,9 @@ entries:
         - 'via w.longley-lbjs-1968 221 n.58: 4'
         - 'w.solberg-hubert-humphrey 360–61: 5'
         - 'via w.solberg-hubert-humphrey 360 n.birthday: 5'
-        - 'w.califano-triumph-and-tragedy-of 320–22: ?'
         - 'w.solberg-hubert-humphrey 360: 5'
         - 'w.califano-triumph-and-tragedy-of 321: 7'
+        - 'w.califano-triumph-and-tragedy-of 320–22: 4, 7'
     tags: [name:dirksen-everett, name:daley-richard-j, name:criswell-john, name:humphrey-hubert-h, name:christian-george, name:connally-john, name:johnson-lyndon-b, name:califano-joseph-a-jr, name:jones-jim, a:place:chicago, name:carpenter-liz]
     time_range:
       - 1968-08-27T15:15Z
@@ -9217,8 +9249,8 @@ entries:
       c: b70bc0b7
       rows:
         - 'w.cq-weekly-report Aug. 30, 1968, 2286, 2293: 1, 2'
-        - 'w.longley-lbjs-1968 217–18: ?'
-        - 'w.johnson-white-house-diary 705: ?'
+        - 'w.longley-lbjs-1968 217–18: 2'
+        - 'w.johnson-white-house-diary 705: 2'
     tags: [name:connally-john, name:yarborough-ralph, name:mccarthy-eugene-j, state:tx, state:il, city:chicago, a:place:texas]
     variants:
       - unit: '2'
@@ -9341,13 +9373,15 @@ entries:
     place: chicago
     thread: elections-1968
     also: [elections-1968-chicago]
-    c: 'Chicago, the Conrad Hilton, about 4:30 p.m. Stephen Smith with McCarthy in Goodwin''s room: McCarthy''s delegates for Edward Kennedy?{1} The accounts differ, Goodwin''s and Smith''s.{2} At 8:30 p.m.{3} CBS reports Smith asked McCarthy''s support;{4} Smith, angry, presses Goodwin to deny it.{5} Edward Kennedy had told DiSalle by telephone and telegram not to put his name in nomination.{6}'
+    c: 'Chicago, the Conrad Hilton, about 4:30 p.m.{7} Stephen Smith with McCarthy in Goodwin''s room: McCarthy''s delegates for Edward Kennedy?{8} The accounts differ, Goodwin''s and Smith''s.{2} At 8:30 p.m.{3} CBS reports Smith asked McCarthy''s support;{4} Smith, angry, presses Goodwin to deny it.{5} Edward Kennedy had told DiSalle by telephone and telegram not to put his name in nomination.{6}'
+    cut_from:
+      '7': '1'
+      '8': '1'
     n: '[[w.chester-american-melodrama]], 571–75 (Goodwin''s account in *Look*, Smith''s by Peter Maas in *New York*); [[w.white-making-of-the-president-1969]], 284 ("While I''m willing to do this for Teddy, I never could have done it for Bobby"); [[w.witcover-85-days]], 324–25 (Smith and Dutton for about fifteen minutes with McCarthy and Goodwin on the twenty-third floor of the Conrad Hilton; McCarthy asks Smith into the bedroom alone, would withdraw if Edward Kennedy would enter, wanting his own name put in nomination first, "could not have done it for Robert Kennedy but would do it for Ted"; Edward Kennedy telephones DiSalle to desist; not the hour). To check: Richard Goodwin''s account, *Look*, 1968 (cited by [[w.chester-american-melodrama]], 572); McCarthy, interview with the *Boston Globe*, 1968 (cited by [[w.chester-american-melodrama]], 572); Peter Maas''s account of the Kennedy draft, 1968 (cited by [[w.chester-american-melodrama]], 574); Time, on Smith and McCarthy, 1968 (cited by [[w.chester-american-melodrama]], 573); David Schoumacher, CBS News, report, Aug. 27, 1968, 8:30 p.m. (cited by [[w.chester-american-melodrama]], 575); Edward Kennedy to DiSalle, telegram, Aug. 27, 1968 (cited by [[w.chester-american-melodrama]], 571). Names: Stephen Smith, McCarthy, Goodwin, Edward Kennedy, DiSalle.'
     src:
       c: ebb62a94
       rows:
-        - 'w.chester-american-melodrama 571–75: 1, 2, 3, 4, 5, 6'
-        - 'w.white-making-of-the-president-1969 284: ?'
+        - 'w.chester-american-melodrama 571–75: 7, 8, 2, 3, 4, 5, 6'
         - 'via x.1968.richard-goodwins-account-look-1968: 2'
         - 'via x.1968.mccarthy-interview-with-the-boston-globe-1968: 2'
         - 'via x.undated.stephen-smith-to-chester-hodgson-and-page: 2'
@@ -9355,7 +9389,8 @@ entries:
         - 'via x.1968-09.time-on-smith-and-mccarthy-1968: 2'
         - 'via x.1968-08-27.david-schoumacher-cbs-news-report-aug-27-1968-8: 4'
         - 'via x.1968-08-27.edward-kennedy-to-disalle-telegram-aug-27-1968: 6'
-        - 'w.witcover-85-days 324–25: ?'
+        - 'w.white-making-of-the-president-1969 284: 8'
+        - 'w.witcover-85-days 324–25: 7, 8, 6'
     tags: [name:smith-stephen-e, name:mccarthy-eugene-j, name:goodwin-richard-n, name:kennedy-edward-m, name:disalle-michael-v, a:place:chicago]
   - id: cal.1968-08-27.elections-1968-chicago-16
     when: Aug. 27
@@ -9743,7 +9778,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Aug. 30, 1968, 2283, 2338: 1, 2'
         - 'w.cohen-american-pharaoh 475: 2'
-        - 'w.longley-lbjs-1968 223: ?'
+        - 'w.longley-lbjs-1968 223: 2'
     tags: [name:burton-phillip, name:albert-carl, name:daley-richard-j, state:il, city:chicago]
   - id: cal.1968-08-28.elections-1968-chicago-7
     when: Aug. 28
@@ -10273,15 +10308,18 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition]
-    c: 'Chicago, Grant Park.{1} McCarthy crosses the police and Guard lines in front of the Hilton to more than 2,000: "the government of the people in exile";{2} work within the system, take the party in 1972. After, some 500 march south behind ex-Peace Corps volunteers, Hoffman with them; turned back at 16th Street by police and Guardsmen with fixed bayonets.{3}'
+    c: 'Chicago, Grant Park.{1} McCarthy crosses the police and Guard lines in front of the Hilton to more than 2,000: "the government of the people in exile";{2} work within the system, take the party in 1972.{4} After, some 500 march south behind ex-Peace Corps volunteers, Hoffman with them; turned back at 16th Street by police and Guardsmen with fixed bayonets.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.rights-in-conflict-convention-week]], 341; [[w.solberg-hubert-humphrey]], 370 (McCarthy, after the television film of the Hilton, among the young in Grant Park: a "government in exile"); [[w.zaroulis-who-spoke-up]], 197 (Thursday afternoon: McCarthy to some two thousand in Grant Park, "work within the political system"; the Democratic Party in 1972). See [[cal.1968-08-22.elections-1968]]. Names: McCarthy, Hoffman.'
     src:
       c: 13b1294a
       rows:
-        - 'w.rights-in-conflict-convention-week 341: 1, 2, 3'
+        - 'w.rights-in-conflict-convention-week 341: 1, 2, 4, 5'
         - 'w.solberg-hubert-humphrey 370: 1, 2'
         - 'via x.1968-08-30.new-york-times-aug-30-1968: 2'
-        - 'w.zaroulis-who-spoke-up 197: ?'
+        - 'w.zaroulis-who-spoke-up 197: 1, 2, 4'
     tags: [name:mccarthy-eugene-j, name:hoffman-abbie, state:il, city:chicago, a:place:chicago]
   - id: cal.1968-08-29.elections-1968-chicago-5
     when: Aug. 29
@@ -10289,15 +10327,25 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition]
-    c: Chicago. Gregory leads some 3,000 from Grant Park south on Michigan toward his home, the Guard alongside;{1} at 18th Street the Guard bars the way, by Secret Service instruction. Gregory, Frazier of Oklahoma in his wheelchair, Neuhaus and other delegates walk into arrest; 79 arrested by 9:30.{2} Guardsmen push the crowd back with rifle butts.{3}
+    c: Chicago.{4} Gregory leads some 3,000 from Grant Park south on Michigan toward his home, the Guard alongside;{5} at 18th Street the Guard bars the way, by Secret Service instruction. Gregory, Frazier of Oklahoma in his wheelchair, Neuhaus and other delegates walk into arrest;{6} 79 arrested by 9:30.{7} Guardsmen push the crowd back with rifle butts.{3}
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '2'
+      '7': '2'
     n: '[[w.rights-in-conflict-convention-week]], 341–45; [[w.wofford-of-kennedys-and-kings]], 436 (at Eighteenth and Michigan the Guard''s colonel lets those who choose cross to the police wagons; seventy-nine "with ties and titles" arrested, Wofford among them; tear gas after); [[w.zaroulis-who-spoke-up]], 197 (Gregory''s march of some three thousand turned back at Michigan and Eighteenth; tear gas; several hundred arrested, nine delegates among them). See [[cal.1968-08-22.elections-1968]]. Names: Gregory.'
     src:
       c: fc3f22fd
       rows:
-        - 'w.rights-in-conflict-convention-week 341–45: 1, 2, 3'
-        - 'w.wofford-of-kennedys-and-kings 436: 2'
-        - 'w.zaroulis-who-spoke-up 197: ?'
+        - 'w.rights-in-conflict-convention-week 341–45: 4, 5, 6, 7, 3'
+        - 'w.wofford-of-kennedys-and-kings 436: 6, 7'
+        - 'w.zaroulis-who-spoke-up 197: 5, 6, 7'
     tags: [name:gregory-dick, state:il, city:chicago, a:place:chicago, a:place:michigan, a:place:oklahoma]
+    variants:
+      - unit: '7'
+        witness: w.zaroulis-who-spoke-up
+        reads: several hundred arrested
+        at: '197'
   - id: cal.1968-08-29.elections-1968-chicago-6
     when: Aug. 29
     date: '1968-08-29'
@@ -10335,8 +10383,8 @@ entries:
       rows:
         - 'w.cq-weekly-report Aug. 30, 1968, 2338: 1, 2, 3'
         - 'w.cohen-american-pharaoh 479–80: 1, 2, 3'
-        - 'w.dallek-flawed-giant 572: ?'
         - 'w.witcover-85-days 326–27: 2'
+        - 'w.dallek-flawed-giant 572: 2'
     tags: [name:kennedy-robert-f, name:kennedy-edward-m, name:albert-carl, name:king-martin-luther-jr, state:il, city:chicago]
   - id: cal.1968-08-29.elections-1968-chicago-9
     when: Aug. 29
@@ -10371,8 +10419,8 @@ entries:
         - 'w.chester-american-melodrama 638–39: 1, 2, 3'
         - 'w.chester-american-melodrama 632: 1'
         - 'w.solberg-hubert-humphrey 371, 373: 1, 2, 3'
-        - 'w.white-making-of-the-president-1969 338: ?'
         - 'w.obrien-no-final-victories 253–56: 3'
+        - 'w.white-making-of-the-president-1969 338: 3'
     tags: [name:obrien-lawrence-f, name:humphrey-hubert-h, name:freeman-orville-l, city:chicago, state:il, a:place:chicago]
     time_range:
       - 1968-08-29T14:00Z
@@ -10686,16 +10734,19 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [civil-disorders]
-    c: Chicago, the Conrad Hilton, from about 5 a.m.{1} Police, sent to stop objects thrown from suite 1506-A, McCarthy's staff's, clear it and the 15th floor; a McCarthy worker clubbed;{2} some 40 or 50 taken down to the lobby. McCarthy comes, tells his people to go to their rooms.{3}
+    c: Chicago, the Conrad Hilton, from about 5 a.m.{1} Police, sent to stop objects thrown from suite 1506-A, McCarthy's staff's, clear it and the 15th floor; a McCarthy worker clubbed;{2} some 40 or 50 taken down to the lobby.{4} McCarthy comes, tells his people to go to their rooms.{5}
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.rights-in-conflict-convention-week]], 347–50; [[w.chester-american-melodrama]], 591, 599 (the raid on the fifteenth floor; the tip from the National Guard); [[w.white-making-of-the-president-1969]], 308–10 (about five in the morning; Goodwin; McCarthy down to the lobby: "nobody''s in charge"); [[w.cohen-american-pharaoh]], 480–81. Check: Chester has the police at 4 a.m., staff lined against the wall, rooms entered with pass keys. Check: Cohen and Taylor put the raid at 4 a.m. (480). To check: Richard Goodwin, statement on the raid on the fifteenth floor, Aug. 30, 1968 (cited by [[w.chester-american-melodrama]], 599). See [[cal.1968-08-22.elections-1968]]. Names: McCarthy.'
     src:
       c: bfc77935
       rows:
-        - 'w.rights-in-conflict-convention-week 347–50: 1, 2, 3'
+        - 'w.rights-in-conflict-convention-week 347–50: 1, 2, 4, 5'
         - 'w.chester-american-melodrama 591, 599: 2'
-        - 'w.white-making-of-the-president-1969 308–10: ?'
         - 'via x.1968-08-30.richard-goodwin-statement-on-the-raid-on-the-fif: 2'
         - 'w.cohen-american-pharaoh 480–81: 1, 2'
+        - 'w.white-making-of-the-president-1969 308–10: 1, 5'
     tags: [name:mccarthy-eugene-j, state:il, city:chicago, a:place:chicago]
     aliases: [cal.1968-08-30.elections-1968-chicago-2]
   - id: cal.1968-08.vietnam-paris
@@ -11247,13 +11298,16 @@ entries:
     place: hanoi
     thread: vietnam-hanoi
     also: [vietnam]
-    c: 'The Politburo''s resolution on the general uprising and general offensive in the South, after the Central Military Commission''s and the battlefields'' reports: the offensive, opened at Tết, a great success in a short time, a sudden change in the war;{1} Saigon''s army 180,000 killed and 250,000 disintegrated, by its count. Yet the aims set in January not reached; the attacks and risings in the cities not strong or sustained, Huế not held. The offensive to go on to a decisive victory: an important part of the American forces destroyed, the greater part of Saigon''s army destroyed or broken up, its government overthrown, the American will broken. The war a long one, on the country''s own strength, a decisive victory sought in a relatively short time.{2}'
+    c: 'The Politburo''s resolution on the general uprising and general offensive in the South, after the Central Military Commission''s and the battlefields'' reports: the offensive, opened at Tết, a great success in a short time, a sudden change in the war;{1} Saigon''s army 180,000 killed and 250,000 disintegrated, by its count. Yet the aims set in January not reached; the attacks and risings in the cities not strong or sustained, Huế not held. The offensive to go on to a decisive victory: an important part of the American forces destroyed, the greater part of Saigon''s army destroyed or broken up, its government overthrown, the American will broken.{3} The war a long one, on the country''s own strength, a decisive victory sought in a relatively short time.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '*Nghị quyết của Bộ Chính trị, tháng 8 năm 1968, về tổng khởi nghĩa, tổng công kích ở miền Nam*. [[w.van-kien-dang-toan]], XXIX, 775–76, 863–913 (the figures, 863; the faults, 865–66; the aims, 880–81); [[w.lich-su-khang-chien-chong-my]], V, 228–29 (the Politburo''s meeting of August 1968: a third wave of general attack and uprising on the big cities, the countryside front important; Saigon–Gia Định and Eastern Nam Bộ the main field, Region 5 the supporting one, Quảng Đà the key point; fire to open Aug. 17, the wave to end Sept. 28; the Central Office''s eighth conference to follow). Made public: 2004. See [[cal.1968-01.vietnam-tet]]. Check: the printed page.'
     src:
       c: dc7da9d0
       rows:
-        - 'w.van-kien-dang-toan XXIX, 775–76, 863–913: ?'
         - 'w.lich-su-khang-chien-chong-my V, 228–29: 1'
+        - 'w.van-kien-dang-toan XXIX, 775–76, 863–913: 3'
     tags: [polity:drv, polity:us, polity:rvn, vis:only:drv, a:place:saigon, a:place:hue]
   - id: cal.1968-08.china-leadership
     when: Aug.
