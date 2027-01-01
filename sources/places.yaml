@@ -350,6 +350,7 @@
   name: Angola
   zone: Africa/Luanda
   in: angola
+  kind: region
   authority: recalled
 - key: anguo
   name: Anguo
@@ -908,7 +909,7 @@
   name: Barrackpur
   zone: Asia/Kolkata
   in: in
-  region: west-bengal
+  region: 24-parganas-district
   authority: recalled
 - key: barrington-il
   name: Barrington, Ill.
@@ -1159,7 +1160,7 @@
   name: Benares
   zone: Asia/Kolkata
   in: in
-  region: uttar-pradesh
+  region: varanasi-district
   aliases: [varanasi]
   authority: recalled
 - key: bengbu
@@ -3095,6 +3096,7 @@
   name: Dembos
   zone: Africa/Luanda
   in: angola
+  region: angola
   authority: recalled
 - key: demopolis
   name: Demopolis, Ala.
@@ -3891,7 +3893,7 @@
 - key: fort-dix
   name: Fort Dix
   zone: America/New_York
-  in: new-jersey
+  st: NJ
 - key: fort-dodge
   name: Fort Dodge, Iowa
   zone: America/Chicago
@@ -4112,7 +4114,9 @@
   zone: Asia/Kolkata
   in: in
 - key: gannan
-  name: Gannan
+  name: Gannan Tibetan Autonomous Prefecture
+  aliases: [Gannan]
+  kind: region
   zone: Asia/Shanghai
   in: prc
 - key: gannan-heilongjiang
@@ -4323,7 +4327,7 @@
   name: Gonda
   zone: Asia/Kolkata
   in: in
-  region: uttar-pradesh
+  region: gonda-district
   authority: recalled
 - key: gongtan
   name: Gongtan
@@ -7053,6 +7057,7 @@
   name: Liulangdong
   zone: Asia/Shanghai
   in: prc
+  region: qiubei
   authority: recalled
 - key: liuyang
   name: Liuyang
@@ -7287,6 +7292,7 @@
   name: Luanda
   zone: Africa/Luanda
   in: angola
+  region: angola
 - key: luang-prabang
   name: Luang Prabang
   zone: Asia/Vientiane
@@ -9701,7 +9707,7 @@
 - key: point-mugu
   name: Point Mugu
   zone: America/Los_Angeles
-  in: california
+  st: CA
 - key: point-reyes
   name: Point Reyes, Cal.
   zone: America/Los_Angeles
@@ -10032,6 +10038,7 @@
   name: Qiubei
   zone: Asia/Shanghai
   in: prc
+  kind: region
   authority: recalled
 - key: qom
   name: Qom
@@ -11972,6 +11979,7 @@
   name: Taojiang
   zone: Asia/Shanghai
   in: prc
+  region: gannan
   authority: recalled
 - key: taoyuan-hebei
   name: Taoyuan
@@ -13086,7 +13094,7 @@
 - key: white-sands
   name: White Sands
   zone: America/Denver
-  in: new-mexico
+  st: NM
 - key: white-sulphur-springs
   name: White Sulphur Springs, W. Va.
   zone: America/New_York
@@ -13940,3 +13948,41 @@
   name: Zurich
   zone: Europe/Zurich
   in: ch
+- key: gonda-district
+  name: Gonda District
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  region: uttar-pradesh
+  authority: recalled
+- key: varanasi-district
+  name: Varanasi District
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  region: uttar-pradesh
+  authority: recalled
+- key: presidency-division
+  name: Presidency Division
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  region: west-bengal
+  authority: recalled
+- key: 24-parganas-district
+  name: 24 Parganas District
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  region: presidency-division
+  authority: recalled
+- key: habomai
+  name: Habomai
+  zone: Asia/Sakhalin
+  in: ussr
+  authority: recalled
+- key: shikotan
+  name: Shikotan
+  zone: Asia/Sakhalin
+  in: ussr
+  authority: recalled
