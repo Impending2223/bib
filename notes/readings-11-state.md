@@ -76,3 +76,36 @@ Church Book II's pages: the PDF's less 16 to about printed 160, 15 about 165, 14
 - `join_notes.py --write` on these books again: refuse the ids already refused (168, and 10 never read). Carter puts one note to a paragraph: 57 of the rows the agents had passed were to a neighboring passage and are out. Score the words just before each mark before trusting a match.
 - Still out: one agent on the 24 year-long summaries and the notes that name only a cataloged work (`mend-settle`).
 - Book II: readers a, b, c started 10:07 UTC; d (pp. 211-290) when the settling agent is done, so that no more than four read at once.
+
+## Jan. 1, 2027: *Bearing the Cross* not begun
+
+Stopped by the queue session on the owner's word ("Don't start the other readers.") before any reader ran. Four parts were set out, of the pages no entry cites; printed page = PDF page less 4; the sheets are to be written anew by `./bib assign` when it is allowed:
+
+- a: 127-128, 131-134, 141-142, 146-147, 149-153, 156, 159-162, 164-168, 171-174, 177-178, 181-182, 188-196, 200-201, 205, 207, 210, 217-221, 226-234, 239, 247, 251; notes, 653-677
+- b: 252, 256-257, 263-264, 269, 271, 279, 287-290, 297-299, 302, 305-306, 308-309, 311-316, 319-321, 323-327, 329, 335, 338-340, 351-353, 358, 361-367, 369-370, 375-376, 379-380, 383, 385, 387-390, 393; notes, 668-695
+- c: 396, 398-400, 406-407, 414-424, 428-431, 433-434, 437-439, 441-443, 449-452, 461-466, 468-472, 474, 479-490, 494-498, 501; notes, 687-706
+- d: 502, 508-517, 525, 527-529, 532-535, 537, 543-544, 546-548, 551, 560-564, 567-568, 572, 584-591, 594, 598-599, 602, 606-608, 612-617, 622, 625-632; notes, 702-724
+
+## Jan. 1, 2027: the faults left over in this session's seven books, recounted; the mending paused
+
+By `tools/readrun/leftovers.py`, over the entries that cite the House report, S. Rep. 94-465, the COINTELPRO Papers, Carter, Church Books II and III and Garrow's *FBI* (5,016, of which 914 are dated by the year alone and left to the fixes session). Of the 4,102 dated more closely:
+
+| What is left | Entries |
+|---|---|
+| Cite a page with a registered note and tie no record of it | 1,072 (Garrow 412, Book III 270, the House report 195, Carter 159, the COINTELPRO Papers 81, Book II 62, S. Rep. 94-465 39) |
+| Name no source behind the book at all | 599 (299 of them in the row above; 1,372 in the two rows together) |
+| Testimony or an interview cited before "To check:" | 24 |
+| "As in" | 1 |
+| No place | 684 |
+
+The sentences without a verb were not recounted. The counts are a script's; some entries will prove to need nothing. Paused by the queue session on the owner's word, before any agent began. The plan: sheets of each printed page's text with its registered notes, and the entries that rest on it by sentences; an agent says which sentence each note bears, looking at the page's image where the mark is garbled (Garrow); `via` rows written from the answers by `join_notes.py`'s `put`.
+
+## Jan. 1, 2027: what goes after what, September to December 1960
+
+The job from the queue session on the owner's word ("Yes, with the same care as January."). Steps: `notes/sequence/2027/README.md`. One record a month there (`1960-09.md` ...), one log of what was struck (`struck-1960-09.tsv` ...), the leading events in `leading-1960-09.txt` to `-12.txt`.
+
+- September: merged.
+- October: thirteen sheets; the 1st to the 8th read, not applied.
+- November, December: eleven and nine sheets made, no agent begun.
+
+The recount's mending above waits until this is done; *Bearing the Cross* and the readings after it stay on hold.
