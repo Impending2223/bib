@@ -149,3 +149,10 @@ def test_combine_a_part_into_its_own_whole_leaves_no_part_of_itself(root):
     _mini(root, keep, {"id": DROP, "date": "1961-01-01", "thread": "x", "part_of": KEEP, "c": "The count, told again.", "n": "[[w.b]], 2."})
     now, _ = _combine(root)
     assert "part_of" not in now.get(KEEP)[2]
+
+
+def test_a_place_within_drops_year_is_not_taken(root):
+    """DROP's `at` is a place in DROP's own year or month: KEEP, dated to the day, does not take it (Jan. 1, 2027)."""
+    _mini(root, BARE, {"id": DROP, "date": "1961", "when": "1961, early", "at": "before 1961-01", "c": BARE["c"], "n": "[[w.a]], 1."})
+    series, _ = _combine(root)
+    assert "at" not in series.get(KEEP)[2]

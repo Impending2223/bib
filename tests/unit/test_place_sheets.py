@@ -33,6 +33,7 @@ def test_place():
     assert p.place(e(), "1960, after May 6", "") == ("1960, after May 6", "1960", "after 1960-05-06")
     assert p.place(e(), "1960, by Sept. 8", "before 1960-09-09") == ("1960, by Sept. 8", "1960", "before 1960-09-09")
     assert p.place(e(), "May 17", "")[:2] == ("May 17", "1960-05-17")
+    assert p.place(e(), "1960, Nov.", "")[:2] == ("Nov.", "1960-11")
     for bad in (("sometime", ""), ("1960, by Sept. 8", ""), ("1961, early", "")):
         with pytest.raises(ValueError):
             p.place(e(), *bad)
@@ -43,5 +44,13 @@ def test_apply():
     rows = [p.parse("cal.1960.a\t1960, after May 6\t\tfollows cal.1960-05-06.c; split the last sentence\tthe law passed"),
             p.parse("cal.1960.b\tMay 17\t\t\tthe note"), p.parse("cal.1960.z\t=\t\t\t")]
     sets, left, bad = p.apply(by, rows)
-    assert sets == {"cal.1960.a": {"when": "1960, after May 6", "at": "after 1960-05-06", "follows": "cal.1960-05-06.c"}}
-    assert [x[1] for x in left] == ["split the last sentence", "move May 17 1960-05-17"] and len(bad) == 1
+    assert sets == {"cal.1960.a": {"when": "1960, after May 6", "at": "after 1960-05-06", "follows": "cal.1960-05-06.c"},
+                    "cal.1960.b": {"when": "May 17", "at": "", "date": "1960-05-17"}}
+    assert [x[1] for x in left] == ["split the last sentence"] and len(bad) == 1
+    _, left, _ = p.apply(by, [p.parse("cal.1960.b\tMay 17\t\tdouble cal.1960-05-06.c\tthe note")])
+    assert [x[1] for x in left] == ["move May 17 1960-05-17", "double cal.1960-05-06.c"]
+
+
+def test_a_remembered_month_is_checked():
+    sets, left, bad = p.apply({"cal.1960.a": e()}, [p.parse("cal.1960.a\tSept.\t\tcheck the month\trecalled")])
+    assert sets["cal.1960.a"]["check"] == "the month" and not left and not bad

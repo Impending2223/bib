@@ -761,7 +761,8 @@ entries:
     date: '1960-07-01'
     place: mogadishu
     thread: somalia
-    follows: cal.1960-07-01.africa-4
+    follows:
+      - cal.1960-07-01.africa-4
     c: Secretary of Commerce Mueller, the President's representative at the independence ceremonies, delivers Eisenhower's message to President Osman of the Somali Republic.{1}
     n: '[FRUS 1958–60, XIV, doc. 62](https://history.state.gov/historicaldocuments/frus1958-60v14/d62) (editorial note). [[w.cq-weekly-report]], July 15, 1960, 1260 (the message of independence greetings to Osman). See [[cal.1960-07-01.africa-4]]. Names: Mueller, Eisenhower, Osman.'
     src:
@@ -947,6 +948,9 @@ entries:
     date: '1960-07-01'
     place: washington
     thread: congress
+    also: [congress]
+    follows:
+      - cal.1960-06-02.veterans
     c: 'A unanimous-consent request by Teague for the House to take up the Senate amendments to H.R. 11045, on veterans'' government life insurance, is blocked by H. Allen Smith''s objection.{1} CQ: the objection blocks final action on a Senate amendment opposed by the administration and Teague.{2}'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1125; [[w.cq-weekly-report]], Aug. 18, 1961, 1453. Check: the day. To check: the *Congressional Record* for the day, By July 1. Names: Teague, Smith.'
     src:
@@ -955,6 +959,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1125: 1'
         - 'w.cq-weekly-report Aug. 18, 1961, 1453: 2'
     tags: [name:teague-olin-e, name:smith-h-allen]
+    aliases: [cal.1960.veterans]
   - id: cal.1960-07-01.elections-1960-nomination
     when: By July 1
     date: '1960-07-01'
@@ -23870,20 +23875,22 @@ entries:
     thread: democratic-party
     follows:
       - cal.1960-07-16.democratic-party-18
-    c: 'Los Angeles.{3} On Theis''s motion the National Committee elects its officers: Mrs. Margaret Price vice-chairman;{4} Boggs, Dawson, Mansfield, Meyner and G. Mennen Williams vice-chairmen; Vredenburgh secretary; McCloskey treasurer. Louchheim seconds. Adopted by acclamation; Mrs. Price speaks.{5} Louchheim, replaced as vice chairman for women''s activities: "I think this is a new broom and I think Michigan had to get something. I''m sorry it was my job."{2} Price, 47, of Ann Arbor, a close friend of Governor Williams, has been national committeewoman since 1952 and on the executive committee since 1956, chaired the convention''s Permanent Organization Committee, served on White House conferences under Truman and Eisenhower and sits on the national board of the YWCA.{6} Mrs. Price is elected at Kennedy''s request.{7}'
+    c: 'Los Angeles.{3} On Theis''s motion the National Committee elects its officers: Mrs. Margaret Price vice-chairman;{4} Boggs, Dawson, Mansfield, Meyner and G. Mennen Williams vice-chairmen; Vredenburgh secretary; McCloskey treasurer. Louchheim seconds. Adopted by acclamation; Mrs. Price speaks.{5} Louchheim, replaced as vice chairman for women''s activities: "I think this is a new broom and I think Michigan had to get something. I''m sorry it was my job."{2} Price, 47, of Ann Arbor, a close friend of Governor Williams, has been national committeewoman since 1952 and on the executive committee since 1956, chaired the convention''s Permanent Organization Committee, served on White House conferences under Truman and Eisenhower and sits on the national board of the YWCA.{6} Mrs. Price is elected at Kennedy''s request.{7} By *CQ Weekly*''s 1963 profile, Mrs. Price is married to Assistant Commerce Secretary Hickman Price Jr., with two sons, and has been Michigan''s Democratic national committeewoman since 1956.{8}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[[w.committee-official-report-of-the]], 815–17; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Sept. 23, 1960, 1595 (the vice chairmen). The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). [[w.cq-weekly-report]], Sept. 23, 1960, 1598. The order: after [[cal.1960-07-16.democratic-party-18]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Louchheim, Boggs, Dawson, Mansfield, G. Mennen Williams, McCloskey, Kennedy, Truman, Eisenhower.'
+    n: '[[w.committee-official-report-of-the]], 815–17; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Sept. 23, 1960, 1595 (the vice chairmen). The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). [[w.cq-weekly-report]], Sept. 23, 1960, 1598. [[w.cq-weekly-report]], Nov. 15, 1963, 1940–43. The order: after [[cal.1960-07-16.democratic-party-18]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Louchheim, Boggs, Dawson, Mansfield, G. Mennen Williams, McCloskey, Kennedy, Truman, Eisenhower.'
     src:
-      c: 06a61bfe
+      c: a2f915b9
       rows:
         - 'w.committee-official-report-of-the 815–17: 3, 4, 5'
         - 'w.cq-weekly-report July 22, 1960, 1306: 4, 2, 6'
         - 'w.cq-weekly-report Sept. 23, 1960, 1595: 3, 4, 5'
         - 'w.cq-weekly-report Sept. 23, 1960, 1598: 7'
-    tags: [name:louchheim-katie-s, name:boggs-hale, name:dawson-william-l, name:mansfield-mike, name:williams-g-mennen, name:mccloskey-matthew-h-jr, city:los-angeles, state:ca, name:kennedy-john-f, a:place:los-angeles, a:place:michigan, a:place:ann-arbor, name:truman-harry-s, name:eisenhower-dwight-d]
+        - 'w.cq-weekly-report Nov. 15, 1963, 1940–43: 8'
+    tags: [name:louchheim-katie-s, name:boggs-hale, name:dawson-william-l, name:mansfield-mike, name:williams-g-mennen, name:mccloskey-matthew-h-jr, city:los-angeles, state:ca, name:kennedy-john-f, a:place:los-angeles, a:place:michigan, a:place:ann-arbor, name:truman-harry-s, name:eisenhower-dwight-d, ok:name-untagged, name:margaret-price, ok:fields-place]
+    aliases: [cal.1960.democratic-party-2]
     time_range:
       - 1960-07-16T17:00Z
       - 1960-07-16T20:30Z
@@ -24340,6 +24347,19 @@ entries:
     c: 'Lev Delyusin of the Central Committee staff persuades Andropov, in charge of relations with the other Communist parties, that pulling the advisers would be a grave error; Andropov asks him for a memorandum, but before he starts Khrushchev''s secretariat calls: he has just signed the order.'
     n: '[[w.taubman-khrushchev]], 471. Made public: [[w.taubman-khrushchev]], 471 (2003). To check: [[w.taubman-khrushchev]]''s interview with Lev Delyusin (cited by [[w.taubman-khrushchev]], 471 n.118). See [[cal.1960-07.china]]. Names: Delyusin, Andropov, Khrushchev.'
     tags: [name:lev-delyusin, name:andropov-yuriy-vladimirovich, name:khrushchev-nikita-s, ok:fields-at, a:polity:prc]
+  - id: cal.1960.china-leadership-109
+    when: By July 16
+    date: '1960-07-16'
+    thread: china-famine
+    also: [soviet-union]
+    c: Moscow lent Peking some 968.6 million rubles in 1950–55, interest not counted; at the recall of the Soviet experts some 430.3 million rubles are still owed.
+    n: '[[w.dikotter-maos-great-famine]], 105. Made public: 2010. To check: Ministry of Foreign Affairs, Beijing, 1960–1, 109-2248-1, p. 38 (cited by [[w.dikotter-maos-great-famine]], 105 n.9). Check: the day; the file is of 1960–61.'
+    src:
+      c: 6d0f561a
+      rows:
+        - 'w.dikotter-maos-great-famine 105: all'
+        - 'via w.dikotter-maos-great-famine 105 n.9: all'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:moscow, a:place:peking]
   - id: cal.1960-07-18.cuba
     when: July 17–18
     date: '1960-07-17'
@@ -41817,7 +41837,7 @@ entries:
   - id: cal.1960-07.congo-2
     when: July, early
     date: 1960-07
-    at: before 1960-07-15
+    at: before 1960-07-01
     place: leopoldville
     thread: congo
     c: Rom is appointed Attorney General by the Lumumba government, shortly after independence.
@@ -41961,7 +41981,7 @@ entries:
   - id: cal.1960-07.laos
     when: July, early
     date: 1960-07
-    at: before 1960-07-15
+    at: before 1960-07-01
     place: vientiane
     thread: laos
     c: A Council of Ministers presided over by the King devotes itself early in July to several aspects of neutrality policy. No decision that would change neutrality policy is taken. The Director of the Political Affairs department of the Foreign Ministry goes on with studies of Laos's future foreign policy, and is charged with examining Laos's accession to SEATO and its effects; he intends to show its incompatibility with neutrality.
@@ -42409,7 +42429,7 @@ entries:
   - id: cal.1960-07.elections-1960-nixon-5
     when: July, mid
     date: 1960-07
-    at: after 1960-07-09
+    at: before 1960-07-11
     thread: elections-1960-nixon
     also: [opinion]
     c: 'A Gallup poll asks which party the public would want to win if the congressional elections were held today: Republicans 40 percent, Democrats 60. Democrats outnumber Republicans in registration by 15 to 20 million nationwide.'
@@ -42534,7 +42554,7 @@ entries:
     n: '[[w.cq-weekly-report]], Sept. 15, 1961, 1591. Names: DeSapio. Check: the day; CQ gives only the convention.'
     tags: [name:desapio-carmine, a:place:new-york-city]
   - id: cal.1960-07.economy-3
-    when: July, late
+    when: July, late, before the 31st
     date: 1960-07
     at: before 1960-07-31
     thread: economy
@@ -42723,7 +42743,7 @@ entries:
   - id: cal.1960-07.europe-and-the-alliance-3
     when: July, late
     date: 1960-07
-    at: after 1960-07-22
+    at: before 1960-07-21
     thread: europe-and-the-alliance
     also: [france]
     c: Spaak, NATO Secretary General, talks with the American permanent representative on his Polaris proposal; Nolting is reported to have said the U.S. government would accept it if assured that France would agree to the Gates plan.
@@ -42732,7 +42752,7 @@ entries:
   - id: cal.1960-07.poland
     when: July, early
     date: 1960-07
-    at: before 1960-07-08
+    at: before 1960-07-01
     thread: poland
     also: [comecon]
     c: Gomulka criticizes the "selfish nationalism" of some Comecon members that develop their own economies without helping poorer neighbors.

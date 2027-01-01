@@ -13681,7 +13681,7 @@ entries:
   - id: cal.1968-03.king-3
     when: Mar., late
     date: 1968-03
-    at: before 1968-03-31
+    at: before 1968-03-21
     place: atlanta
     thread: king
     c: Atlanta. By a witness who asks not to be named, Ray photographs King while in the city.
@@ -13715,7 +13715,7 @@ entries:
         - 'w.sen-church-final-report-book-iii 512 n.521: 2'
     tags: [name:hoover-j-edgar, a:polity:ca]
   - id: cal.1968-03.draft
-    when: Mar., late
+    when: Mar., late, after the 26th
     date: 1968-03
     at: after 1968-03-26
     place: columbia
@@ -14049,7 +14049,7 @@ entries:
     n: '[[w.witcover-white-knight]], 202–03. See [[cal.1968-03.elections-1968]]. Names: Buchanan, Nixon, Agnew.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:agnew-spiro-t]
   - id: cal.1968-04.elections-1968-republican-nomination-3
-    when: Mar., after the 21st
+    when: Mar., after the 21st, after the 23rd
     date: 1968-03
     at: after 1968-03-23
     place: new-york
@@ -14116,3 +14116,40 @@ entries:
     c: The Democratic National Committee, moving at emergency speed, appropriates a last $200,000 for the final weekend's media effort in Wisconsin; twenty young men are hastily mobilized to fly there.
     n: '[[w.white-making-of-the-president-1969]], 113–14. See [[cal.1968-03-24.elections-1968-2]].'
     tags: [a:place:wisconsin]
+  - id: cal.1968.china-leadership-40
+    when: Mar.
+    date: 1968-03
+    thread: china-class-ranks
+    also: [china-ninth-congress, china-army]
+    c: 'The PLA promotes the "three loyalties and four boundless loves": loyalty to Chairman Mao, Mao Zedong Thought and his line; boundless love for them and for the Party.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 262; [[w.dikotter-cultural-revolution]], 168 n.15 (the campaign of the Three Loyalties and Four Boundless Loves launched in March 1968: absolute loyalty to the Chairman, his thought and his proletarian revolutionary line; altars to Mao in schools, offices and factories, "The Red Sun in Our Hearts" over his picture; by an office worker''s memory, morning readings from the Little Red Book and the three wishes of long life to Mao and good health to Lin Biao). Made public: [[w.chunming-wenge-shiqi-guaishi-guaiyu]], 34–35 (1989; marking not seen). To check: [[w.chunming-wenge-shiqi-guaishi-guaiyu]], 34–35 (cited by [[w.macfarquhar-maos-last-revolution]], 262 n.39); [[w.tan-chinese-factor]], 131 (cited by [[w.dikotter-cultural-revolution]], 168 n.15). Names: Mao Zedong. Check: the day; the book (262) gives it at about the time of the cleansing. Check: whether [[w.chunming-wenge-shiqi-guaishi-guaiyu]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 262 (2006).'
+    src:
+      c: f97c6d2c
+      rows:
+        - 'w.macfarquhar-maos-last-revolution 262: all'
+        - 'w.dikotter-cultural-revolution 168 n.15: ?'
+        - 'via w.dikotter-cultural-revolution 168 n.15: ?'
+    tags: [polity:prc, name:mao-zedong]
+  - id: cal.1968.soviet-union-3
+    when: Mar.
+    date: 1968-03
+    thread: soviet-union
+    also: [china]
+    c: 'R. Ul''yanovsky, of the International Department, in *Kommunist* no. 4: nationalism leads countries to "absolutize" their experience, as in the "Sinicization" of Marxism; to be prevented by curbing nationalism, not hurrying economic transformation, and tying local movements to the world workers'' movement led by Moscow.'
+    n: '[[w.friedman-shadow-cold-war]], 162. To check: [[w.ulianovskii-nauchnyi-sotsializm-i-osvobodivshiesia]], 93–102 (cited by [[w.friedman-shadow-cold-war]], 162 n.66). Check: the issue''s month. Check: the month.'
+    src:
+      c: 58476da8
+      rows:
+        - 'w.friedman-shadow-cold-war 162: all'
+        - 'via x.1968.r-ul-ianovskii-nauchnyi-sotsializm-i-osvobodivshiesia-strani: ?'
+    tags: [polity:ussr, ok:fields-place, a:place:moscow]
+  - id: cal.1968.trade-2
+    when: Mar.
+    date: 1968-03
+    thread: trade
+    also: [congress]
+    c: Congress approves S. 1155 as Public Law 90-267, extending the Export-Import Bank five years, and fails to act on H.R. 17551, the Trade Expansion Act of 1968.
+    us_laws:
+      90-267: Public Law 90-267
+    n: '[FRUS 1964–68, XVII, doc. 157](https://history.state.gov/historicaldocuments/frus1964-68v17/d157) (n.3). Check: the month.'
+    tags: [i:place:washington]

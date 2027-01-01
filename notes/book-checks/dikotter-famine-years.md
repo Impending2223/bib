@@ -11,7 +11,7 @@ Patch `inbox/2027-01-01-dikotter-famine-years-sonnet.yaml`; witness `inbox/witne
 | Entry | Finding | Ruling |
 |---|---|---|
 | cal.1962.china-9 | To check gave JC1-3047, pp. 37-8; 206 n.47 prints pp. 1-2 (pp. 37-8 is a note of ch. 34) | corrected; new witness row and edge |
-| cal.1962.china-leadership-58 | the line held payments of two years (1960, 1962) under 1962 | parted: 1960 is cal.1960.china-famine-31 |
+| cal.1962.china-leadership-58 | the line held payments of two years (1960, 1962) under 1962 | parted: 1960 is cal.1960.china-famine-34 |
 | cal.1964.china-leadership-37, -38 | dated by the file of 1964; the page gives figures to 1962 | 1962 |
 | cal.1962.china-leadership-59, -63; cal.1962.china-10; cal.1961.china-leadership-75, -76 | dated by the file's year; the page gives 1961, 1961, 1960, 1960, 1960 | redated |
 | cal.1961.china-leadership-78 | the line says summer of 1960, the entry was dated 1961 | 1960, summer |

@@ -718,6 +718,19 @@ entries:
     c: 'West Berlin''s May Day demonstration: Bonn fears the crowd may go through the Brandenburg Gate and start grave incidents, by Brentano at Oslo.'
     n: '[[w.ddf-1961]], I, no. 239, 594 (Brentano''s account of May 9). Names: Brentano.'
     tags: [name:brentano-heinrich-von, a:place:west-berlin, a:place:bonn, a:place:oslo]
+  - id: cal.1961.africa
+    when: May 1
+    date: '1961-05-01'
+    thread: guinea
+    also: [soviet-union]
+    c: Sékou Touré awarded the Lenin Peace Prize.
+    n: '[[w.friedman-shadow-cold-war]], 77; [[w.aapd-1961]], no. 461, 1828 n.12. Names: Touré.'
+    src:
+      c: fb9cda8b
+      rows:
+        - 'w.friedman-shadow-cold-war 77: all'
+        - 'w.aapd-1961 no. 461, 1828 n.12: all'
+    tags: [polity:ussr, polity:gn, name:toure-ahmed-sekou]
   - id: cal.1961-05-02.specials
     when: May 2
     date: '1961-05-02'
@@ -2669,7 +2682,8 @@ entries:
     place: lisbon
     thread: portugal
     also: [west-germany, angola]
-    follows: cal.1961-04-29.portugal
+    follows:
+      - cal.1961-04-29.portugal
     c: Schaffarczyk answers that the West German Defense Ministry says it has no objection to using the six million cartridges in Angola, and has told Portugal's Defense Ministry so directly.
     n: '[[w.aapd-1961]], no. 157, 706 n.3. Made public: [[w.aapd-1961]] (2018). Names: Schaffarczyk.'
     tags: [name:herbert-schaffarczyk, a:place:angola, a:polity:pt]
@@ -7995,6 +8009,13 @@ entries:
     c: The leaders avoid polemic with the Casablanca states, which stay invited to the next meeting at Lagos and will get the resolutions by special envoys, no doubt in hope of detaching some, Mali and perhaps Guinea; no permanent bodies, but an inter-African and Malagasy consultative organization is accepted in principle, experts to prepare it at Dakar in August.
     n: '[[w.ddf-1961]], I, no. 243, 599. See [[cal.1961-05-08.africa]]. The order: after [[cal.1961-05-08.africa-3]], as the document gives it.'
     tags: [a:place:casablanca, a:place:lagos, a:polity:ml, a:polity:gn, a:place:dakar]
+  - id: cal.1961.civil-rights-bill
+    when: May 8
+    date: '1961-05-08'
+    place: washington
+    thread: civil-rights-bill
+    c: Bills carrying the Democratic civil rights platform are introduced "amidst a thundering silence from the White House", which fears a showdown would hurt other measures.
+    n: '[[w.cq-weekly-report]], Sept. 22, 1961, 1613.'
   - id: cal.1961-05-09.press-and-broadcasting
     when: May 9
     date: '1961-05-09'
@@ -9293,7 +9314,8 @@ entries:
     place: damascus
     thread: syria
     also: [east-germany, west-germany, egypt]
-    follows: cal.1961-05-06.syria
+    follows:
+      - cal.1961-05-06.syria
     c: Fechter reports from Damascus that the protocol chief, Werner, has just told him informally of a UAR Foreign Ministry note, arrived three days ago, agreeing to an East German consulate there under Geile.
     n: '[[w.aapd-1961]], no. 148, 662 n.10. Made public: [[w.aapd-1961]] (2018). Names: Fechter, Geile.'
     tags: [name:rudolf-fechter, name:karl-geile, a:place:damascus]
@@ -12150,7 +12172,8 @@ entries:
     place: bonn
     thread: italy
     also: [west-germany, jewish-diaspora]
-    follows: cal.1961-05-13.italy
+    follows:
+      - cal.1961-05-13.italy
     c: Quaroni tells Carstens that France got 400 million marks for 183,000 cases, so the 19,289 Italians would come to 42,169,748. Carstens, having consulted the departments, can agree to 40 million; Quaroni puts his government's consent at 95 percent.
     n: '[[w.aapd-1961]], no. 145, 653 n.11. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Quaroni. Check: the place.'
     tags: [name:carstens-karl, name:quaroni-pietro, a:polity:fr]
@@ -15297,7 +15320,8 @@ entries:
     place: bonn
     thread: west-germany
     also: [east-germany]
-    follows: cal.1961-05-16.west-germany
+    follows:
+      - cal.1961-05-16.west-germany
     c: Hilgard answers Carstens that all experts think East Germany will not get past the qualifying rounds, so it will not appear in Chile; the Cultural Department will keep watching the question.
     n: '[[w.aapd-1961]], no. 146, 655 n.13. Made public: [[w.aapd-1961]] (2018). Names: Hilgard, Carstens. Check: the place.'
     tags: [name:hanns-herbert-hilgard, name:carstens-karl, a:polity:ddr, a:polity:cl]
@@ -18607,7 +18631,8 @@ entries:
     place: bonn
     thread: israel
     also: [west-germany]
-    follows: cal.1961-05-17.israel
+    follows:
+      - cal.1961-05-17.israel
     c: Carstens notes for Haeften that Brentano has decided the Foreign Office will not apply for a procedure to establish Eichmann's nationality.
     n: '[[w.aapd-1961]], no. 144, 650 n.10. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Brentano, Eichmann, Haeften. Check: the place.'
     tags: [name:carstens-karl, name:brentano-heinrich-von, name:adolf-eichmann, name:gerrit-von-haeften, a:polity:il]
@@ -21678,7 +21703,8 @@ entries:
     place: bonn
     thread: portugal
     also: [west-germany, angola]
-    follows: cal.1961-05-23.portugal
+    follows:
+      - cal.1961-05-23.portugal
     c: Carstens, shown Etzdorf's memorandum, asks for a talk about it.
     n: '[[w.aapd-1961]], no. 157, 708 n.9. Made public: [[w.aapd-1961]] (2018). Names: Carstens, Etzdorf. Check: the place.'
     tags: [name:carstens-karl, name:hasse-von-etzdorf, a:polity:pt]
@@ -21778,7 +21804,8 @@ entries:
     place: bonn
     thread: denmark
     also: [european-community, west-germany]
-    follows: cal.1961-05-24.denmark
+    follows:
+      - cal.1961-05-24.denmark
     c: The talk goes on in a larger circle at the Chancellery under Adenauer. After Krag says Denmark is ready in principle to join if Britain does, Adenauer welcomes it but warns that the Six cannot change the Rome Treaties, which would raise enormous diplomatic and parliamentary difficulties. It ends without real result.
     n: '[[w.aapd-1961]], no. 158, 711 n.10. Made public: [[w.aapd-1961]] (2018). Names: Adenauer, Krag. Check: the place.'
     tags: [name:adenauer-konrad, name:krag-jens-otto, a:polity:dk, a:polity:uk]
@@ -22842,7 +22869,8 @@ entries:
     place: bonn
     thread: portugal
     also: [west-germany, angola]
-    follows: cal.1961-05-24.portugal
+    follows:
+      - cal.1961-05-24.portugal
     c: 'Etzdorf notes the result of the talk: Carstens had told the Bundestag, to general applause, that Bonn''s policy is to deliver no German arms to crisis areas, and the Minister should remind Strauss of it in a letter, after it is found what German war material Portugal has been promised and has received.'
     n: '[[w.aapd-1961]], no. 157, 708 n.9. Made public: [[w.aapd-1961]] (2018). Names: Etzdorf, Carstens, Strauss. Check: the place.'
     tags: [name:hasse-von-etzdorf, name:carstens-karl, name:strauss-franz-josef, a:place:bonn, a:polity:pt]
@@ -25985,7 +26013,7 @@ entries:
     place: santo-domingo
     thread: latin-america
     c: Trujillo killed outside Ciudad Trujillo by conspirators the CIA had supplied with weapons.{1} About 10 p.m., three cars stop his limousine some 9 km outside the city on the road to San Cristóbal; eight assailants fire 70 machine-gun rounds.{2}
-    n: '[FRUS 1964–68, XXXII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v32/d171) (paragraph 3: Trujillo''s rule ended with his assassination in 1961). [[w.sen-church-alleged-assassination-plots]]. [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). Fiction: [[w.llosa-la-fiesta-del-chivo]], translated as *The Feast of the Goat* (2001). [[w.sorensen-kennedy]], 293 (May 30, Trujillo assassinated); [[w.sen-church-alleged-assassination-plots]], 191, 213 (Trujillo "ambushed and assassinated" late in the evening of May 30 by members of the action group, "to whom the American carbines had been passed"; "no direct evidence" the weapons passed were used; the killing done by handguns and shotguns); [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology). [FRUS 1961–63, XII, doc. 308](https://history.state.gov/historicaldocuments/frus1961-63v12/d308) (the editorial note: "At approximately 10 p.m. on May 30, 1961"; Joint WEEKA No. 23 from Ciudad Trujillo, June 6). Check: FRUS 1961–63, XII, doc. 308, has machine-gun fire; the Church Committee report''s account, as cited here, handguns and shotguns. To check: Joint WEEKA No. 23, June 6, 1961, Central Files, 739.00(W)/6-661 (cited by FRUS 1961–63, XII, doc. 308); [[w.diederich-trujillo]]; [[w.rabe-most-dangerous-area-in]]. Names: Trujillo.'
+    n: '[FRUS 1964–68, XXXII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v32/d171) (paragraph 3: Trujillo''s rule ended with his assassination in 1961). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). Fiction: [[w.llosa-la-fiesta-del-chivo]], translated as *The Feast of the Goat* (2001). [[w.sorensen-kennedy]], 293 (May 30, Trujillo assassinated); [[w.sen-church-alleged-assassination-plots]], 191, 213 (Trujillo "ambushed and assassinated" late in the evening of May 30 by members of the action group, "to whom the American carbines had been passed"; "no direct evidence" the weapons passed were used; the killing done by handguns and shotguns); [[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology). [FRUS 1961–63, XII, doc. 308](https://history.state.gov/historicaldocuments/frus1961-63v12/d308) (the editorial note: "At approximately 10 p.m. on May 30, 1961"; Joint WEEKA No. 23 from Ciudad Trujillo, June 6). Check: FRUS 1961–63, XII, doc. 308, has machine-gun fire; the Church Committee report''s account, as cited here, handguns and shotguns. To check: Joint WEEKA No. 23, June 6, 1961, Central Files, 739.00(W)/6-661 (cited by FRUS 1961–63, XII, doc. 308); [[w.diederich-trujillo]]; [[w.rabe-most-dangerous-area-in]]. Names: Trujillo.'
     src:
       c: 416ee3ab
       rows:
@@ -28907,3 +28935,62 @@ entries:
     c: 'Milton Eisenhower, who joined the tractor committee with "an odd sense of foreboding," writes the President bitterly and threatens to resign: the public "should have been told from the first, and should even now be told that the foreign policy decision was governmental." He later calls it "the bitterest letter I ever wrote." Castro has named D-8 Super Caterpillars, better suited to airfields and missile bases than to farms; the committee offers farm tractors, and he settles for their dollar value, $28 million.'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 469; [[w.leogrande-back-channel-to-cuba]], 50. To check: Eisenhower, *The Wine Is Bitter*, 287, 290 (cited by [[w.leogrande-back-channel-to-cuba]], 50). Check: the day of the letter. See [[cal.1961-05.cuba]].'
     tags: [name:eisenhower-milton-s, name:kennedy-john-f, name:castro-fidel]
+  - id: cal.1961.china-leadership-26
+    when: May
+    date: 1961-05
+    thread: china-famine
+    c: 'Li Jian 李堅 reports to Wang Congwu 王從吾 on the dropsy sick, the news blockade and the mass punishment of cadres in Anhui 安徽 《安徽省腫病人、封鎖消息、大批懲辦幹部的情況報告》: 3 million have starved in Anhui.{1} Wang sends it to the Central Secretariat 中央書記處 in Li Jian''s name, as the survey group''s.{2}'
+    n: '[[w.yang-jisheng-mubei]], I, 326; [[w.yang-jisheng-mubei]], I, 337 (the report dated May 1961, Li Jian''s, that 3 million starved in Anhui; Li Jian''s talk with the author in 2001: An Ziwen, sent down to Anhui in the Cultural Revolution, told him later it was 5 million, not 3). Made public: 2008. To check: Li Jian, report on the situation of the dropsy sick, the news blockade and the mass punishment of cadres in Anhui, 1961 (named by [[w.yang-jisheng-mubei]], I, 326; no note). See [[cal.1961-04.china-leadership-13]]. Check: the day; Mubei (I, 337) dates the report May 1961, and whether Wang sent it on within the month is not said. Names: Wang Congwu, Li Jian.'
+    src:
+      c: '02266721'
+      rows:
+        - 'w.yang-jisheng-mubei I, 326: 1, 2'
+        - 'via w.yang-jisheng-mubei I, 326 n.t1: 1, 2'
+        - 'w.yang-jisheng-mubei I, 337: 1'
+    tags: [polity:prc, vis:only:prc, name:wang-congwu, a:place:anhui, name:li-jian]
+  - id: cal.1961.china-leadership-21
+    when: May
+    date: 1961-05
+    thread: china-propaganda
+    c: '*Hongqi* 红旗, 1961, nos. 9–10, prints the machine tools and automation teachers of the Harbin Institute of Technology''s 哈尔滨工业大学 mechanical department, ''Again on the law of the inner contradictory motion of machine tools and on making them "building-block"'', over 25,000 characters, written by Hou Zhenbing 侯镇冰 and others after the teachers'' discussion.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 431 (note 3). To check: the article (cited by [[w.jianguo-yilai-mao-zedong]], XV, 431 n.3). Check: the month and day: the volume gives the year and the issues.'
+    src:
+      c: 63c6ee6d
+      rows:
+        - 'w.jianguo-yilai-mao-zedong XV, 431: all'
+        - 'via w.jianguo-yilai-mao-zedong XV, 431 n.3: all'
+    tags: [polity:prc, a:place:harbin]
+  - id: cal.1961.crime-and-hijacking-13
+    when: May
+    date: 1961-05
+    thread: crime-and-hijacking
+    also: [cuba]
+    perhaps:
+      - cal.1961-05-01.crime-and-hijacking
+    c: Antulio Ramirez Ortiz hijacks an aircraft to Cuba.
+    n: '[[w.hsca-final-report]], 121. Made public: [[w.hsca-final-report]] (1979). Check: the report prints "Autulio." He later told of a Cuban intelligence file on Oswald, "Osvaldo-Kennedy"; the committee dismissed it (121). To check: the committee''s executive session with Ramirez (cited by [[w.hsca-final-report]], 121 n.149–150). Names: Ramirez Ortiz. Check: the month.'
+    gloss:
+      - 'Committee (1979): where checkable, Ramirez was accurate on officials he named, but the file story was incredible ([[w.hsca-final-report]], 121).'
+    tags: [name:antulio-ramirez-ortiz, a:polity:cu]
+  - id: cal.1961.laos-5
+    when: May
+    date: 1961-05
+    thread: laos
+    follows:
+      - cal.1961-05-09.vietnam
+    c: Horace Smith, no longer ambassador to Laos, travels to Southeast Asia with Vice President Johnson as an observer and adviser.
+    n: '[[w.rust-before-the-quagmire]], 172. Check: the month; the page gives only the year. Names: Horace Smith, Johnson.'
+    tags: [name:smith-horace-h, name:johnson-lyndon-b, a:polity:la]
+  - id: cal.1961.africa-5
+    when: May 31
+    date: '1961-05-31'
+    thread: south-africa
+    c: South Africa leaves the British Commonwealth and declares itself a republic, a year after Sharpeville, under mounting international condemnation.{1} On May 31 the Union of South Africa becomes the Republic.{2}
+    n: '[FRUS 1961–63, XXI, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v21/d379) (note 1). [[w.friedman-shadow-cold-war]], 61; [[w.ddf-1962]], I, no. 43, 111 (the departure).'
+    src:
+      c: 43e92f6a
+      rows:
+        - 'w.friedman-shadow-cold-war 61: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d379: 2'
+        - 'w.ddf-1962 I, no. 43, 111: 1'
+    tags: [polity:za, ok:fields-place, a:polity:za, a:place:sharpeville, a:polity:uk]

@@ -20265,7 +20265,8 @@ entries:
     date: '1960-10-17'
     place: ubon
     thread: laos
-    follows: cal.1960-10-17.laos-2
+    follows:
+      - cal.1960-10-17.laos-2
     c: 'After the formal talk, Riley takes Phoumi aside: the United States has completely lost confidence in Souvanna and backs Phoumi to go back and clean up the situation. Irwin tells him privately that for now the United States supports only building up his defenses, but in the long run supports him all the way. Phoumi says these words meant more to him than anything else said, by Brown''s informant.'
     n: '[FRUS 1958–60, XVI, doc. 444](https://history.state.gov/historicaldocuments/frus1958-60v16/d444) and n.2 (Brown to Parsons, Nov. 8: "reliably informed"; not exact quotations). [[w.rust-before-the-quagmire]], 224. See [[cal.1960-10-17.laos-2]]. Made public: FRUS 1958–60, XVI (1992). Names: Riley, Phoumi, Souvanna, Irwin. Check: the day and the place: Brown says during the Irwin–Riley visit to Savannakhet; the note points to the meeting at Ubon, Oct. 17.'
     tags: [name:riley-herbert-d, name:irwin-john-n-ii, name:phoumi-nosavan, name:souvanna-phouma, a:polity:us]
@@ -20312,7 +20313,8 @@ entries:
     date: '1960-10-17'
     place: washington
     thread: defense
-    follows: cal.1960-10-17.defense-3
+    follows:
+      - cal.1960-10-17.defense-3
     c: OCDM's Director answers that Defense and HEW research bears on the problem and a special OCDM request for funds would be hard to justify.
     n: '[FRUS 1958–60, III, microfiche supp., doc. 285](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d285) (Dorse''s memorandum of Dec. 28, enclosed: "had indicated"). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-10-17.defense-3]]. Names: Hoegh. Check: the day.'
     tags: [name:hoegh-leo-a]
@@ -39359,7 +39361,7 @@ entries:
   - id: cal.1960-10.testing-2
     when: Oct., first week
     date: 1960-10
-    at: before 1960-10-03
+    at: before 1960-10-01
     place: geneva
     thread: testing
     c: The negotiations on nuclear testing are to start again at Geneva.
@@ -39454,7 +39456,7 @@ entries:
   - id: cal.1960-10.china-twelve-articles
     when: Oct., early
     date: 1960-10
-    at: after 1960-10-01
+    at: before 1960-10-01
     place: lanzhou
     thread: china-twelve-articles
     c: 'Gansu 甘肃: while the "three antis" 三反 are pressed in the provincial organs, the provincial committee''s standing committee meets for several days to examine its own leadership.'
@@ -40204,13 +40206,18 @@ entries:
     date: 1960-10
     place: vientiane
     thread: laos
-    c: The Pentagon and the CIA build up Phoumi; Ambassador Brown lets the American agencies in Vientiane act freely but asks to be told of dissent.
+    c: The Pentagon and the CIA build up Phoumi; Ambassador Brown lets the American agencies in Vientiane act freely but asks to be told of dissent.{1} The presidential campaign in Washington is then in full swing.{2}
     n: '[[w.dommen-conflict-in-laos-1964]], 158. Names: Brown, Phoumi Nosavan.'
+    src:
+      c: 4f342c9b
+      rows:
+        - 'w.dommen-conflict-in-laos-1964 158: 1, 2'
     gloss:
       title: Commentary
       text:
         - 'Dommen (1964): the Pentagon and the CIA showed more decisiveness than the State Department, "possibly" because they were "less subject to the disruptive effects of the Presidential election campaign then in full swing" ([[w.dommen-conflict-in-laos-1964]], 158).'
-    tags: [name:brown-winthrop-g, name:phoumi-nosavan, a:place:vientiane]
+    tags: [name:brown-winthrop-g, name:phoumi-nosavan, a:place:vientiane, i:polity:la, a:place:washington]
+    aliases: [cal.1960.laos-15]
   - id: cal.1960-10.laos-7
     when: Oct.
     date: 1960-10
@@ -40547,7 +40554,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 213 n.93f: all'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:goldwater-barry-m, name:rockefeller-nelson, a:place:california, a:place:arizona, a:place:oklahoma, a:place:illinois, a:place:connecticut, a:place:florida, a:place:delaware, a:place:new-york-city, a:place:quemoy, a:place:matsu]
   - id: cal.1960-10.elections-1960-king-2
-    when: Oct., end
+    when: Oct., end, after the 26th
     date: 1960-10
     at: after 1960-10-26
     thread: elections-1960-king
@@ -40696,7 +40703,7 @@ entries:
   - id: cal.1960-10.elections-1960-religion-7
     when: Oct., second week
     date: 1960-10
-    at: after 1960-10-07
+    at: before 1960-10-08
     thread: elections-1960-religion
     c: Reinhold Niebuhr and John Bennett, Protestant theologians, openly endorse Kennedy; Graham, back from Europe, asks whether he has not the same right, and Henry Luce suggests an article for *Life* on why he favors Nixon.
     n: '[[w.gellman-campaign-of-the-century]], 231. Check: the days. Names: Niebuhr, Bennett, Graham, Luce, Kennedy, Nixon.'
@@ -41349,7 +41356,7 @@ entries:
   - id: cal.1960-10.elections-1960-religion
     when: Oct., mid
     date: 1960-10
-    at: before 1960-10-15
+    at: before 1960-10-11
     thread: elections-1960-religion
     also: [broadcasting]
     c: '*Time* reports the Democratic National Committee putting the Houston speech on eight California television stations in prime time, to local Democrats'' surprise, and in Colorado, Wyoming, Minnesota, Michigan, New York, Vermont and the South; where Catholics are many, as in New York, Seattle and San Francisco, it keeps "the issue bubbling." Republicans, who had agreed to stop, are upset; the Kennedy side grants they are not exploiting religion but cites "crackpot mail . . . flooding mailboxes."'
@@ -41363,7 +41370,7 @@ entries:
   - id: cal.1960-10.elections-1960-religion-2
     when: Oct., early
     date: 1960-10
-    at: before 1960-10-08
+    at: before 1960-10-01
     thread: elections-1960-religion
     also: [opinion]
     c: 'Gallup''s polls of mid-September and the first week of October show religion both helping and hurting Kennedy: about three-fourths of Catholic voters expect to vote for him, and six Protestants in ten for Nixon.'
@@ -41376,7 +41383,7 @@ entries:
   - id: cal.1960-10.elections-1960-religion-3
     when: Oct., second week
     date: 1960-10
-    at: after 1960-10-07
+    at: before 1960-10-08
     thread: elections-1960-religion
     c: 'Truman at Waco gives half of a 30-minute address to religious intolerance and "hate literature": "I bow my head in shame and pray to God to forgive these people." Kennedy is opposed, he suggests, as a Democrat, not a Catholic;{1} Nixon pays "lip service" to toleration while taking "any vote" bigotry brings.{2}'
     n: '[[w.gellman-campaign-of-the-century]], 190. Names: Truman, Kennedy, Nixon.'
@@ -41425,7 +41432,7 @@ entries:
   - id: cal.1960-10.elections-1960-religion-6
     when: Oct., late
     date: 1960-10
-    at: after 1960-10-24
+    at: before 1960-10-21
     thread: elections-1960-religion
     also: [elections-1960-nixon]
     c: Nixon's Catholic staff are outraged that Kennedy supporters suggest voters who do not vote for their candidate are bigots.{1} Nearly all of Nixon's advisers strongly recommend, two and a half weeks before the election, that he take the religious issue "on frontally"; he resists.{2}
@@ -41474,7 +41481,7 @@ entries:
   - id: cal.1960-10.elections-1960-19-2
     when: Oct., early
     date: 1960-10
-    at: after 1960-10-01
+    at: before 1960-10-01
     thread: elections-1960
     also: [elections-1960-nixon]
     c: Johnson, campaigning on the East Coast while Kennedy tours the Midwest, calls Nixon "the greatest misjudger of the decade" on foreign affairs, puts Lodge in the same class, and says the Republicans pit "class against class, race against race and religion against religion." Nixon answers with a line Johnson is said to have spoken at the 1956 Democratic convention, "I am not now and never have been an advocate of civil rights. I don't think I ever will be." Johnson denies saying it, charges "below the belt politics" and McCarthyism, and says Nixon knows it is misleading.
@@ -41647,7 +41654,7 @@ entries:
   - id: cal.1960-10.elections-1960-22
     when: Oct., late
     date: 1960-10
-    at: after 1960-10-15
+    at: before 1960-10-21
     thread: elections-1960
     c: The New York *Daily News* poll points to a Kennedy landslide in New York.
     n: '[[w.novak-agony-of-the-g]], 10. Names: Kennedy. Check: the day of the poll.'

@@ -27268,7 +27268,7 @@ entries:
     n: '[[w.civil-rights-commission-hearings-1963]], 461. Names: Henderson.'
     tags: [name:george-henderson, state:mi, city:detroit, a:place:detroit]
   - id: cal.1962-10.elections-1962-5
-    when: Oct., late
+    when: Oct., late, after the 22nd
     date: 1962-10
     at: after 1962-10-22
     thread: elections-1962
@@ -27322,7 +27322,7 @@ entries:
   - id: cal.1962-10.france-2
     when: Oct., early
     date: 1962-10
-    at: before 1962-10-16
+    at: before 1962-10-01
     place: paris
     thread: france
     also: [radio-and-television]
@@ -27684,14 +27684,14 @@ entries:
   - id: cal.1962-10.africa-algeria-morocco-4
     when: Oct., late
     date: 1962-10
-    at: after 1962-10-21
+    at: before 1962-10-21
     thread: africa-algeria-morocco
     also: [france, migration]
     c: By late October some 610,000 are estimated to have been repatriated from Algeria and about 220,000 to remain. The exodus of the Europeans, massive and quickest from April to August, has seemed to go on much more slowly since.
     n: '[[w.ddf-1962]], II, no. 212, 590 n.2 (the editors'' figures). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-12-27.africa-algeria-morocco]].'
     tags: [ok:fields-place, a:polity:dz]
   - id: cal.1962-10.missile-crisis-6
-    when: Oct., late
+    when: Oct., late, after the 28th
     date: 1962-10
     at: after 1962-10-28
     thread: missile-crisis
@@ -27759,7 +27759,7 @@ entries:
   - id: cal.1962-10.elections-1962-7
     when: Oct., mid
     date: 1962-10
-    at: before 1962-10-16
+    at: before 1962-10-11
     thread: elections-1962
     c: By mid-October the polls show Nixon's gap with Brown closing.
     n: '[[w.aitken-nixon]], ch. 14 at n.93. Check: the day. See [[cal.1962.elections-1962-11]]. Names: Nixon, Brown.'
@@ -27989,7 +27989,7 @@ entries:
         - 'Robert Kennedy, later: Johnson "had the feeling that we were being too weak" but "never made clear what *he* would do" ([[w.beschloss-crisis-years]], 510).'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:johnson-lyndon-b]
   - id: cal.1962-10.white-house-2
-    when: Oct., late
+    when: Oct., late, after the 22nd
     date: 1962-10
     at: after 1962-10-22
     place: washington
@@ -28245,9 +28245,16 @@ entries:
     date: 1962-10
     place: washington
     thread: missile-crisis
-    c: 'Robert Kennedy to the President: had he not acted, "you would have been impeached".'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 512–13. To check: Robert F. Kennedy, *Thirteen Days*, 45 (cited by [[w.schlesinger-robert-kennedy-and-his]], 513 n.64). Names: Robert Kennedy, Kennedy. Check: the day.'
-    tags: [name:kennedy-robert-f, name:kennedy-john-f]
+    also: [robert-kennedy]
+    c: 'Robert Kennedy to the President: had he not acted, "you would have been impeached".{1} The President, later, to Robert: had he not acted, "I would have been impeached."{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 512–13; [[w.beschloss-crisis-years]], 448. To check: Robert F. Kennedy, *Thirteen Days*, 45 (cited by [[w.schlesinger-robert-kennedy-and-his]], 513 n.64; [[w.beschloss-crisis-years]], 448). Made public: [[w.beschloss-crisis-years]] (1991) (the President''s words). Names: Robert Kennedy, Kennedy. Check: the day; [[w.beschloss-crisis-years]], 448, says only "later" of the President''s words.'
+    src:
+      c: 3226f78e
+      rows:
+        - 'w.schlesinger-robert-kennedy-and-his 512–13: 1'
+        - 'w.beschloss-crisis-years 448: 2'
+    tags: [name:kennedy-robert-f, name:kennedy-john-f, ok:fields-at]
+    aliases: [cal.1962.missile-crisis-6]
   - id: cal.1962-10.intelligence
     when: Oct.
     date: 1962-10
@@ -28340,3 +28347,27 @@ entries:
     c: Khrushchev sets about persuading the five East European parties to prepare a new round of struggle with the CCP; Wu Xiuquan of the Liaison Department is to head China's delegations to the Bulgarian, Hungarian, Czechoslovak and East German congresses.
     n: '[[w.danhui-1959-1973]], 69 n.136, 69 n.137. Names: Khrushchev, Wu Xiuquan. Check: the day; Li and Xia have it by Oct. 24.'
     tags: [name:khrushchev-nikita-s, name:wu-xiuquan, polity:ussr, polity:prc, a:polity:prc, a:polity:hu, a:polity:cs, a:polity:ddr]
+  - id: cal.1962.conservation
+    when: Oct.
+    date: 1962-10
+    thread: conservation
+    also: [congress, electric-power, waters]
+    c: 'In the long fight over basin dams, mostly federal power projects private companies oppose, a compromise ends conference deadlock on the omnibus water projects bill: seven Senate-approved projects dropped, and river basin increases cut so as to require a new bill in fiscal 1964.'
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2107. [[w.cq-weekly-report]], Dec. 20, 1963, 2206–07. Check: the month.'
+  - id: cal.1962.korea-3
+    when: Oct.
+    date: 1962-10
+    thread: korea
+    also: [china-foreign]
+    c: China and North Korea sign a border treaty that gives North Korea a large part of Tianchi, the lake on Changbai Mountain, formerly China's. On numerous occasions Mao tells Kim Il Sung that the Northeast is North Korea's great rear and that in war Mao would put its provinces under Kim's command.
+    n: '[[w.danhui-1959-1973]], 152, 152 n.111. Made public: [[w.danhui-1959-1973]], 152 (2018). Names: Mao, Kim Il Sung. Check: the days; Mao''s words are given as said on numerous occasions. Check: the month.'
+    tags: [polity:prc, polity:dprk, name:mao-zedong, name:kim-il-sung, ok:fields-place, a:polity:prc, a:polity:dprk]
+  - id: cal.1962.peace-corps
+    when: Oct.
+    date: 1962-10
+    place: washington
+    thread: peace-corps
+    also: [united-nations]
+    c: The State Department invites countries interested in their own peace corps to a Middle-Level Manpower Conference, out of which comes the International Peace Corps Secretariat, its charter acceded to by 43 nations, the United States paying its first year and the Secretariat independent of the Peace Corps.
+    n: '[[w.cq-weekly-report]], Dec. 20, 1963, 2213. Check: the month.'
+    tags: [a:polity:us]

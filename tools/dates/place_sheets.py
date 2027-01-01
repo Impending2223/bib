@@ -15,7 +15,8 @@ For the reader of a sheet
    1962")? A word may date something else ("after the summer of 1956"): then it is no answer. (b) What must already have
    happened for the line to be true, and what can't have yet? "With the civil-rights law passed": after May 6, 1960. A
    nominee, a President, a candidate, a minister named by the office; a law, a crisis, a visit or a death the line takes
-   as done. Use a date you are sure of: one the sheet gives, or `./bib find` shows. (c) Does a NEAR entry bound it: is it
+   as done. Use a date the sheet gives or `./bib find` shows. One you merely remember may place an entry
+   in a month or a part of the year, never on a day, and "check the month" then goes among the links. (c) Does a NEAR entry bound it: is it
    plainly part of the same matter, just before, just after? Merely standing on the same page is no bound. (d) Does one
    source of SOURCE's date, written at the time, tell the whole line as done? Then "by" that date. Not where the source
    looks forward, tells it for the whole year or as a standing condition, or bears only one sentence.
@@ -29,18 +30,20 @@ For the reader of a sheet
          1960-09" (a month's heading). These give it by themselves: early, mid-, late; a season; before or after a
          month or a day. Leave it empty then. "By Sept. 8" needs "before 1960-09-09".
    links: "follows ID" where the entry necessarily comes after that one (never merely on the same subject); "double ID"
-         where that one tells the same act; "split" and where, if a sentence belongs to another time than the rest.
+         where that one tells the same act; "split" and where, if a sentence belongs to another time than the rest;
+         "check the month" where the date is remembered, not shown (the note then says "Check: the month.").
          Several are parted by "; ". Else empty.
    why:  the words or the fact that show it, in under fifteen words.
 4. Don't open the book, and don't hunt for a day. Don't guess: a place no word or fact supports is "=".
 
 STYLE
-5. In scope: `date` a year, `when` that year alone, no `at:`. An entry whose reader looked at its page already and left
-   it (DONE, the lists of the notes in notes/book-checks/) is out.
+5. In scope: `date` a year, `when` that year alone, no `at:`. An entry a reader has answered already, from its page or
+   from a sheet (notes/book-checks/year-lists/ and its places/), is out.
 6. NEAR: the same card (and volume) and page, or FRUS document, or record after "To check:", in an entry of the same year dated to a day or a
    month; the next page if none shares the page; at most four. Serials are left out: a page of a newspaper binds nothing.
-7. apply sets `when`, `date`, `at` and `follows` only; a double, a split, a "book", and a new date in another section's month (the entry has to be
-   moved) go to --left. It refuses a wording that check would.
+7. apply sets `when`, `date`, `at` and `follows` only, and moves an entry given a month or a day to that month's
+   section (the id stays). A double, a split and a "book" go to --left; an entry told elsewhere in full ("double") is
+   not moved first. It refuses a wording that check would.
 """
 import argparse
 import collections
@@ -145,9 +148,9 @@ def sheet(e, of):
 
 
 def done():
-    """The ids a reader of this work opened the page for and left (STYLE 5)."""
+    """The ids a reader has answered already, from the page or from a sheet (STYLE 5)."""
     out = set()
-    for f in glob.glob(os.path.join(ROOT, "notes", "book-checks", "year-lists", "*.tsv")):
+    for f in glob.glob(os.path.join(ROOT, "notes", "book-checks", "year-lists", "**", "*.tsv"), recursive=True):
         out |= {x.split("\t")[0] for x in open(f, encoding="utf-8")}
     return out
 
@@ -168,6 +171,7 @@ def place(e, when, at):
     """(when, date, at) of an answer, or a ValueError (STYLE 7)."""
     y = str(e["date"])
     d = y
+    when = re.sub(rf"^{y}, (?=(?:{MONTH})(?: \\d{{1,2}})?$)", "", when)          # "1962, Nov." is "Nov."
     m = re.match(rf"({MONTH})(?: (\d{{1,2}}))?", when)
     if m:
         d = f"{y}-{MN[m.group(1)]:02d}" + (f"-{int(m.group(2)):02d}" if m.group(2) else "")
@@ -199,14 +203,16 @@ def apply(by, answers):
                 left.append((i, "book", why))
             elif when != "=":
                 w, d, a = place(e, when, at)
-                if len(d) > 4:
+                if len(d) > 4 and "double " in links:
                     left.append((i, f"move {w} {d} {a}".strip(), why))
                 else:
-                    ch = {"when": w, "at": a}
+                    ch = {"when": w, "at": a} | ({"date": d} if len(d) > 4 else {})
             for x in filter(None, (x.strip() for x in links.split(";"))):
                 f = re.match(r"follows (cal\.\S+)$", x)
                 if f and f.group(1) in by and f.group(1) != i:
                     ch["follows"] = f.group(1)
+                elif re.match(r"check the (month|part of the year)$", x):
+                    ch["check"] = x[6:]
                 elif x.startswith(("double ", "split")):
                     left.append((i, x, why))
                 else:
@@ -231,7 +237,7 @@ def main(argv=None):
     p.add_argument("--write", action="store_true")
     p.add_argument("--left")
     a = ap.parse_args(argv)
-    from tools.bib import store
+    from tools.bib import merge, store
     s = store.Series(ROOT)
     cal = list(s.lists["cal"].entries())
     if a.do == "apply":
@@ -247,12 +253,25 @@ def main(argv=None):
         if a.write:
             for i, ch in sets.items():
                 e = by[i]
+                want = ch.pop("check", None)
+                if want and not re.search(rf"Check: [^.]*\b{want}\b", e.get("n") or ""):
+                    e["n"] = f"{e.get('n') or ''} Check: {want}.".strip()
                 for k, v in ch.items():
-                    if k == "follows" and e.get("follows"):
-                        v = list(dict.fromkeys(([e["follows"]] if isinstance(e["follows"], str) else list(e["follows"])) + [v]))
+                    if k == "follows":
+                        v = list(dict.fromkeys(store.as_list(e.get("follows")) + [v]))
                     if v:
                         e[k] = v
-            for sec in {id(where[i]): where[i] for i in sets}.values():
+            secs = {id(where[i]): where[i] for i in sets}
+            for i in (i for i, ch in sets.items() if "date" in ch):
+                dest = merge.section_for_date(s.lists["cal"], by[i]["date"])
+                if dest is None:                  # past the calendar's last month: it stays under its year (1970)
+                    d = by[i]["date"]
+                    by[i].update(date=d[:4], when=f"{d[:4]}, {by[i]['when']}", at=f"before {d[:7]}")
+                    continue
+                where[i].entries.remove(by[i])
+                dest.entries.insert(merge.auto_position(dest, by[i]), by[i])
+                secs[id(dest)] = dest
+            for sec in secs.values():
                 s.save_section(sec)
         return 1 if bad else 0
     skip = done()

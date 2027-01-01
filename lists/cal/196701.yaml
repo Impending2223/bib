@@ -1027,19 +1027,6 @@ entries:
         - 'w.liu-jixian-ye-jianying-nianpu II, 954: 1'
         - 'w.chen-yi-nianpu 1180: 2'
     tags: [name:zhou-enlai, name:ye-jianying, name:chen-yi, polity:prc, vis:only:prc, name:jiang-qing, name:guan-feng, a:place:peking]
-  - id: cal.1967-01-03.china
-    when: '1967'
-    date: '1967'
-    place: peking
-    thread: china
-    also: [law-of-the-sea]
-    c: The Foreign Ministry spokesman, on orders, makes the 420th to the 447th serious warnings against U.S. military aircraft and ships entering Chinese airspace and waters again and again.{1} The chronology gives the run as Jan. 3 to Dec. 24.{2}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 142 (Jan. 3–Dec. 24, 1967). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 142 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
-    src:
-      c: dc2a8517
-      rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 142: 1, 2'
-    tags: [polity:prc, polity:us]
   - id: cal.1967-01-03.china-leadership-4
     when: Jan. 3
     date: '1967-01-03'
@@ -1259,6 +1246,19 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 167 (Jan. 3). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 167 (2016). Names: Brezhnev, Trapeznikov, Petrovsky, Chazov, Chernenko, Kosygin, Kirilenko, Podgorny, Ustinov, M. T. Yefremov, Polyansky, Degtyarev, Shcherbitsky, Kunayev, G. S. Pavlov, Yegorychev, Kapitonov, I. T. Novikov, Shkolnikov.'
     tags: [polity:ussr, name:brezhnev-leonid, name:s-p-trapeznikov, name:b-v-petrovsky, name:e-i-chazov, name:chernenko-konstantin-u, name:kosygin-aleksei, name:kirilenko-andrei-p, name:podgorny-nikolai-v, name:ustinov-dmitriy-f, name:m-t-yefremov, name:polyansky-dmitri-s, name:degtyarev, name:v-v-shcherbitsky, name:kunaev, name:g-s-pavlov, name:egorychev, name:kapitonov, name:i-t-novikov, name:shkolnikov, vis:only:ussr, a:place:kiev, a:place:alma-ata]
     time_zone: Europe/Moscow
+  - id: cal.1967-01-03.china
+    when: Jan. 3–Dec. 24
+    date: '1967-01-03'
+    place: peking
+    thread: china
+    also: [law-of-the-sea]
+    c: The Foreign Ministry spokesman, on orders, makes the 420th to the 447th serious warnings against U.S. military aircraft and ships entering Chinese airspace and waters again and again.{1} The chronology gives the run as Jan. 3 to Dec. 24.{2}
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 142 (Jan. 3–Dec. 24, 1967). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 142 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
+    src:
+      c: dc2a8517
+      rows:
+        - 'w.zhonghua-renmin-gongheguo-waijiao 142: 1, 2'
+    tags: [polity:prc, polity:us]
   - id: cal.1967-01-04.defense
     when: Jan. 4
     date: '1967-01-04'
@@ -15921,22 +15921,6 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 148–49: all'
     tags: [polity:prc, a:place:peking, a:polity:se]
-  - id: cal.1967.china-leadership-20
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    also: [china-seizures, china-organization]
-    c: Jia Tuofu dies as a result of Cultural Revolution persecution. Ma Wenrui, Minister of Labour, another Shaanxi ex-guerrilla whom the author of *Liu Zhidan* had consulted, is substituted for him as a co-leader of the "anti-party group."
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 296. Made public: 1979. To check: [[w.renminde-hao-zongli]], 3, 25 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 296 n.206a); [[w.kan-kang-sheng-pingzhuan]], 156–61, 381 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 296 n.206b); [[w.qingshan-kang-sheng-waizhuan]], 201–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 296 n.206c); [[w.jiantong-liu-zhidan]], 5–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 296 n.206d). Check: the day. Names: Ma Wenrui, Jia Tuofu.'
-    src:
-      c: 0cca0a29
-      rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 296: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 296 n.206a: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 296 n.206b: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 296 n.206c: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 296 n.206d: all'
-    tags: [polity:prc, vis:only:prc, name:ma-wenrui, name:jia-tuofu, a:place:shaanxi]
   - id: cal.1967.china-leadership-18
     when: 1967, early
     date: '1967'
@@ -16305,9 +16289,12 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 175: all'
     tags: [polity:prc]
   - id: cal.1967.china-leadership-41
-    when: '1967'
+    when: 1967, after Feb. 5
     date: '1967'
+    at: after 1967-02-05
     thread: china-seizures
+    follows:
+      - cal.1967-02-05.china-leadership-2
     c: 'Zhang Chunqiao says that the role of the Central Cultural Revolution Group in Shanghai should not be exaggerated: what decided the issue was that the head of the Shanghai Garrison issued a firm order that anyone trying to smash the sign "Government Offices of the People''s Commune of Shanghai" would be labeled a counterrevolutionary and arrested.'
     n: '[[w.macfarquhar-maos-last-revolution]], 175. Made public: 1987. To check: [[w.shijin-jiangjun-juanjin-xuanwo]], 1–4, 12–14 (cited by [[w.macfarquhar-maos-last-revolution]], 175 n.29). Names: Zhang Chunqiao. Check: the day; the book dates neither the remark nor the garrison order.'
     src:
@@ -16316,10 +16303,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 175: all'
     tags: [polity:prc, name:zhang-chunqiao, vis:only:prc, a:place:shanghai]
   - id: cal.1967.china-leadership-42
-    when: '1967'
+    when: 1967, after Jan. 28
     date: '1967'
+    at: after 1967-01-28
     thread: china-wuhan
     also: [china-seizures, china-zhou-cr, china-army]
+    follows:
+      - cal.1967-01-28.china-leadership
     c: Zhou Enlai later calls the Military Commission order of Jan. 28 one that "protected the army".
     n: '[[w.macfarquhar-maos-last-revolution]], 176. Made public: [[w.macfarquhar-maos-last-revolution]], 176 (2006). Circulated in China: [[w.zhongyang-shouzhang-guanyu-henan]], 112 (a Zhengzhou Red Guard compilation, 1967; cited by [[w.macfarquhar-maos-last-revolution]], 176 n.37). To check: [[w.zhongyang-shouzhang-guanyu-henan]], 112 (cited by [[w.macfarquhar-maos-last-revolution]], 176 n.37). Names: Zhou Enlai. Check: the day.'
     src:
@@ -16377,37 +16367,14 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 177: all'
     tags: [polity:prc, vis:only:prc]
-  - id: cal.1967.china-leadership-46
-    when: '1967'
-    date: '1967'
-    place: peking
-    thread: china-wuhan
-    also: [china-seizures, china-army]
-    c: 'The Center issues Zhongfa [1967] 85: a PLA unit''s turnaround of a junior middle school near Tianjin, partly by drill and military exercises, as an example.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 177. Made public: 1968. To check: Zhongfa [1967] 85, on how a PLA unit turned around a junior middle school in the Tianjin area, in [[w.1966-1967-ccp-documents-of-the]], 351–60 (cited by [[w.macfarquhar-maos-last-revolution]], 177 n.45). Check: the day.'
-    src:
-      c: e6239f2b
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 177: all'
-        - 'via w.macfarquhar-maos-last-revolution 177 n.45: all'
-    tags: [polity:prc, vis:only:prc, a:place:tianjin]
-  - id: cal.1967.china-leadership-47
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    also: [china-seizures, china-organization, china-army]
-    c: The center sets up a military control commission in Guangdong, with Huang Yongsheng, commander of the Guangzhou Military Region, as its chairman.
-    n: '[[w.macfarquhar-maos-last-revolution]], 178. Made public: 1968. To check: [[w.1966-1967-ccp-documents-of-the]], 389–95 (cited by [[w.macfarquhar-maos-last-revolution]], 178 n.49). Check: the day; the Guangdong military control committee is in being by Apr. 13 ([[cal.1967-04-13.china-leadership]]). Names: Huang Yongsheng.'
-    src:
-      c: 946c7510
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 178: all'
-    tags: [polity:prc, vis:only:prc, name:huang-yongsheng, a:place:guangdong, a:place:canton]
   - id: cal.1967.china-leadership-48
-    when: '1967'
+    when: 1967, after Feb.
     date: '1967'
+    at: before 1967-03
     thread: china-wuhan
     also: [china-seizures, china-army]
+    follows:
+      - cal.1967-02.china-leadership-12
     c: The center faults the Chengdu Military Region for having been deceived by conservative mass organizations.
     n: '[[w.macfarquhar-maos-last-revolution]], 178. Made public: 1968. To check: [[w.1966-1967-ccp-documents-of-the]], 389–95, 431–38 (cited by [[w.macfarquhar-maos-last-revolution]], 178 n.50). Check: the day.'
     src:
@@ -16432,6 +16399,8 @@ entries:
     date: '1967'
     thread: china-wuhan
     also: [china-seizures, china-mao-cr, china-army]
+    follows:
+      - cal.1967.china-leadership-50
     c: 'Mao on the Shandong Military District''s self-criticism: "Very good! Correct. Exemplary. To be emulated!"'
     n: '[[w.macfarquhar-maos-last-revolution]], 178. Made public: 1968. To check: [[w.1966-1967-ccp-documents-of-the]], 457–59 (cited by [[w.macfarquhar-maos-last-revolution]], 178 n.51). See [[cal.1967.china-leadership-50]]. Names: Mao Zedong. Check: the day.'
     src:
@@ -16439,20 +16408,6 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 178: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:shandong]
-  - id: cal.1967.china-leadership-51
-    when: '1967'
-    date: '1967'
-    place: hohhot
-    thread: china-wuhan
-    also: [china-seizures, china-army]
-    c: At Huhehot a PLA officer shoots and kills an unarmed student of the regional teachers' college demonstrating outside the headquarters of the Inner Mongolia Military Region.
-    n: '[[w.macfarquhar-maos-last-revolution]], 178. Made public: [[w.woody-cultural-revolution-in-inner]], iii (1993). To check: [[w.woody-cultural-revolution-in-inner]], iii (cited by [[w.macfarquhar-maos-last-revolution]], 178 n.52a); Former member of the "Huhehot Third Headquarters," interview by Michael Schoenhals, December 1991 (cited by [[w.macfarquhar-maos-last-revolution]], 178 n.52b). Check: the day. Check: whether [[w.woody-cultural-revolution-in-inner]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 178 (2006).'
-    src:
-      c: fc273463
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 178: all'
-        - 'via w.macfarquhar-maos-last-revolution 178 n.52b: all'
-    tags: [polity:prc, a:place:inner-mongolia]
   - id: cal.1967.china-leadership-52
     when: '1967'
     date: '1967'
@@ -16479,32 +16434,6 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 178: all'
         - 'via w.macfarquhar-maos-last-revolution 178 n.55: all'
     tags: [polity:prc]
-  - id: cal.1967.china-leadership-54
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    also: [china-seizures, china-army]
-    c: In Inner Mongolia the military leadership is wholly purged and the region is changed from an independent military region to a subordinate part of the neighboring Peking Military Region.
-    n: '[[w.macfarquhar-maos-last-revolution]], 180; [[w.yang-jisheng-tiandi-fanfu]], II, 620–21 (May 1967, after the North China Bureau meeting: the Inner Mongolia Military Region made a provincial military district; Teng Haiqing 滕海清, deputy commander of the Peking Military Region, its acting commander; military control of the region''s and the leagues'' and banners'' public security). Made public: 1988. To check: [[w.nianyi-da-dongluande-niandai]], 203 (cited by [[w.macfarquhar-maos-last-revolution]], 181 n.66). Check: the day.'
-    src:
-      c: 7d43550c
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 180: all'
-        - 'w.yang-jisheng-tiandi-fanfu II, 620–21: ?'
-    tags: [polity:prc, vis:only:prc, a:place:inner-mongolia, a:place:peking]
-  - id: cal.1967.china-leadership-55
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    also: [china-seizures, china-army]
-    c: The center hands down a judgment against the PLA in Sichuan of pursuing a mistaken line, a move that is greatly resented.
-    n: '[[w.macfarquhar-maos-last-revolution]], 180–81. Made public: 1988. To check: [[w.nianyi-da-dongluande-niandai]], 203 (cited by [[w.macfarquhar-maos-last-revolution]], 181 n.66). Check: the day; whether it answers the Yibin report of [[cal.1967-03-27.china-leadership]].'
-    src:
-      c: 6df91744
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 180: all'
-        - 'w.macfarquhar-maos-last-revolution 181: all'
-    tags: [polity:prc, vis:only:prc, a:place:sichuan]
   - id: cal.1967.china-leadership-56
     when: '1967'
     date: '1967'
@@ -16584,10 +16513,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 188: all'
     tags: [polity:prc, name:tao-zhu, vis:only:prc]
   - id: cal.1967.china-leadership-44
-    when: '1967'
+    when: 1967, after Feb. 16
     date: '1967'
+    at: after 1967-02-16
     thread: china-wuhan
     also: [china-seizures, china-foreign]
+    follows:
+      - cal.1967-02-16.china-leadership-6
     c: Chen Yi protests the record's inclusion of remarks comparing Mao to Khrushchev, which he says he never made.
     n: '[[w.macfarquhar-maos-last-revolution]], 196 n.77. Made public: 1994. To check: [[w.li-insiders-account-of-the]], 53 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.77). See [[cal.1967-02.china-leadership-14]]. Names: Chen Yi, Mao Zedong, Khrushchev. Check: the day.'
     src:
@@ -16596,10 +16528,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 196: all'
     tags: [polity:prc, name:chen-yi, name:mao-zedong, name:khrushchev-nikita-s, vis:only:prc]
   - id: cal.1967.china-leadership-49
-    when: '1967'
+    when: 1967, after Feb. 16
     date: '1967'
+    at: after 1967-02-16
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967.china-leadership-44
     c: Zhou Enlai, who with Kang Sheng finalized the record, refuses to take out Chen Yi's remarks on Mao and Khrushchev, saying he made them.
     n: '[[w.macfarquhar-maos-last-revolution]], 196 n.77. Made public: 1994. To check: [[w.li-insiders-account-of-the]], 53 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.77). See [[cal.1967.china-leadership-44]]. Names: Zhou Enlai, Kang Sheng, Chen Yi, Mao Zedong, Khrushchev. Check: the day.'
     src:
@@ -16633,8 +16568,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 196–97: all'
     tags: [polity:prc, name:mao-zedong]
   - id: cal.1967.china-leadership-66
-    when: '1967'
+    when: 1967, after Feb. 16
     date: '1967'
+    at: after 1967-02-16
     thread: china-wuhan
     also: [china-seizures]
     c: 'Qi Benyu to Peking Red Guards, of the "adverse current": "Don''t go overboard in dealing with it."'
@@ -16645,8 +16581,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 197: all'
     tags: [polity:prc, vis:only:prc, name:qi-benyu, a:place:peking]
   - id: cal.1967.china-leadership-67
-    when: '1967'
+    when: 1967, after Feb. 16
     date: '1967'
+    at: after 1967-02-16
     thread: china-wuhan
     c: 'Wang Li to the staff of the *Renmin ribao*, of the "adverse current": nothing extraordinary about it.'
     n: '[[w.macfarquhar-maos-last-revolution]], 197. Made public: [[w.macfarquhar-maos-last-revolution]], 197 (2006). Circulated in China: [[w.zhongyang-shouzhang-jianghua]], III, 43, 110 (a Red Guard compilation of central leaders'' speeches, 1967; cited by [[w.macfarquhar-maos-last-revolution]], 197 n.80). To check: [[w.zhongyang-shouzhang-jianghua]], III, 43, 110 (cited by [[w.macfarquhar-maos-last-revolution]], 197 n.80). Check: the day. Names: Wang Li.'
@@ -16704,9 +16641,12 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 184: all'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, a:place:peking]
   - id: cal.1967.china-leadership-71
-    when: '1967'
+    when: 1967, after Feb. 16
     date: '1967'
+    at: after 1967-02-16
     thread: china-seizures
+    follows:
+      - cal.1967-02-16.china-leadership
     c: Zhang Chunqiao names the Huairen Hall clashes the "February Countercurrent".
     n: '[[w.macfarquhar-maos-last-revolution]], 191. Made public: [[w.macfarquhar-maos-last-revolution]], 191 (2006). Circulated in China: *Dongtai*, no. 62 (May 28, 1967; the sheet of the Tsinghua University Jinggangshan Third Current Intelligence Group, a Red Guard printing, by [[w.macfarquhar-maos-last-revolution]], 620; cited by [[w.macfarquhar-maos-last-revolution]], 191 n.48). To check: Dongtai, no. 62 (May 28, 1967) (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.48). Names: Zhang Chunqiao. Check: the day; the note cites an issue of May 28, 1967. Check: whether the naming was done in public in 1967; if so, an open act, with no Made public.'
     src:
@@ -16790,8 +16730,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 200: all'
     tags: [polity:prc, a:place:wuhan]
   - id: cal.1967.china-leadership-75
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     place: wuhan
     thread: china-wuhan
     also: [china-seizures, china-army]
@@ -16803,8 +16744,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 201: all'
     tags: [polity:prc, vis:only:prc, a:place:wuhan]
   - id: cal.1967.china-leadership-76
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: china-wuhan
     also: [china-army]
     c: Arrests in over a dozen units of the Wuhan Military Region, among them the Xinyang Infantry School and Air Force Unit 005 in Henan.
@@ -16814,20 +16756,6 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 201: all'
     tags: [polity:prc, vis:only:prc, a:place:wuhan, a:place:xinyang, a:place:henan]
-  - id: cal.1967.china-leadership-77
-    when: '1967'
-    date: '1967'
-    place: hubei
-    thread: china-wuhan
-    also: [china-seizures, china-organization]
-    c: Chen Zaidao sets up an "Office for Grasping Revolution and Promoting Production" in Hubei, of the PLA and old cadres, without the rebels.
-    n: '[[w.macfarquhar-maos-last-revolution]], 201–02; [[w.mao-zedong-zhuan]], VI, ch. 76 (Mar. 21, 1967, by the book: with its Notice dissolving the Workers'' General Headquarters the Wuhan Military Region frees a large number of local cadres and sets up provincial and city offices for grasping revolution and promoting production; no note; the members and the rebels'' exclusion not given). To check: [[w.shaoguang-failure-of-charisma]], 125–28 (cited by [[w.macfarquhar-maos-last-revolution]], 202 n.16). Check: the day. Names: Chen Zaidao.'
-    src:
-      c: 684d2b57
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 201–02: all'
-        - 'w.mao-zedong-zhuan VI, ch. 76: ?'
-    tags: [polity:prc, name:chen-zaidao, a:place:hubei]
   - id: cal.1967-01.china-leadership-23
     when: Jan.
     date: 1967-01
@@ -16889,10 +16817,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 206: all'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:wuhan]
   - id: cal.1967.china-leadership-82
-    when: '1967'
+    when: 1967, after July 20
     date: '1967'
+    at: after 1967-07-20
     place: hubei
     thread: china-wuhan
+    follows:
+      - cal.1967-07-20.china-leadership
     c: 'Hubei. Reprisals: over 184,000 said to belong to or back the Million Heroes beaten or killed in the province; in Wuhan 66,000 wounded, over 600 dead.'
     n: '[[w.macfarquhar-maos-last-revolution]], 214 ("In the months that followed" the incident). Made public: [[w.nianyi-da-dongluande-niandai]], 264–66 (1988; marking not seen). To check: [[w.nianyi-da-dongluande-niandai]], 264–66 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55a); [[w.shaoguang-failure-of-charisma]], 159–60 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55b). Check: the months, which may run into 1968. Check: whether [[w.nianyi-da-dongluande-niandai]] prints the act; if not, the next in line is [[w.shaoguang-failure-of-charisma]], 159–60 (1995).'
     src:
@@ -16901,8 +16832,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 214: all'
     tags: [polity:prc, a:place:hubei, a:place:wuhan]
   - id: cal.1967.china-leadership-83
-    when: '1967'
+    when: 1967, after July 20
     date: '1967'
+    at: after 1967-07-20
     place: guangdong
     thread: china-wuhan
     also: [china-seizures]
@@ -16914,8 +16846,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 215: all'
     tags: [polity:prc, a:place:guangdong]
   - id: cal.1967.china-leadership-84
-    when: '1967'
+    when: 1967, after July 20
     date: '1967'
+    at: after 1967-07-20
     thread: china-wuhan
     c: Prisoners in the labor camps begin seizing guns.
     n: '[[w.macfarquhar-maos-last-revolution]], 215. Made public: [[w.li-insiders-account-of-the]], 75–76 (1994). To check: [[w.li-insiders-account-of-the]], 75–76 (cited by [[w.macfarquhar-maos-last-revolution]], 215 n.64). See [[cal.1967-08-04.china-leadership-4]]. Check: the days and the places. Check: whether [[w.li-insiders-account-of-the]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 215 (2006).'
@@ -17170,17 +17103,6 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 235: all'
     tags: [polity:prc, name:guan-feng, name:wang-li]
-  - id: cal.1967.china-leadership-103
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    c: 'A party secretary of the Central Institute of the Nationalities on Lin Jie''s arrest: "a political frame-up."'
-    n: '[[w.macfarquhar-maos-last-revolution]], 235. Made public: [[w.macfarquhar-maos-last-revolution]], 235 (2006). Circulated in China: [[w.bingtuan-pan-zinian-wu-chuanqi]], 7 (a Red Guard compilation of posters, 1967; cited by [[w.macfarquhar-maos-last-revolution]], 235 n.59). To check: [[w.bingtuan-pan-zinian-wu-chuanqi]], 7 (cited by [[w.macfarquhar-maos-last-revolution]], 235 n.59). Names: Lin Jie. Check: the date; the book (235) gives none: after Lin Jie''s arrest (known by Sept. 5), a few days after he was called a revolutionary leftist.'
-    src:
-      c: 758ea411
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 235: all'
-    tags: [polity:prc, vis:only:prc, name:lin-jie]
   - id: cal.1967.china-leadership-122
     when: '1967'
     date: '1967'
@@ -17304,19 +17226,6 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 247–48: all'
         - 'via x.1967.jiaoyu-geming-no-5: all'
     tags: [polity:prc, a:place:peking]
-  - id: cal.1967.china-leadership-112
-    when: '1967'
-    date: '1967'
-    thread: china-wuhan
-    also: [china-seizures]
-    c: 'The Center''s document Zhongfa [1967] 179: pupils, elementary pupils above all, spend too few hours in class and have no homework; some form gangs, carry knives, clubs and belts and lure others into fights; some have been wounded, some killed.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 248 (the document quoted). Made public: 1996. To check: Zhongfa [1967] 179, in [[w.schoenhals-chinas-cultural-revolution-1966]], 176–81 (cited by [[w.macfarquhar-maos-last-revolution]], 248 n.40). Check: the day; the book (248) gives the number only.'
-    src:
-      c: ae2d8310
-      rows:
-        - 'w.macfarquhar-maos-last-revolution 248: all'
-        - 'via x.1967.zhongfa-1967-179: all'
-    tags: [polity:prc, vis:only:prc]
   - id: cal.1967.china-leadership-113
     when: 1967, late
     date: '1967'
@@ -17453,9 +17362,12 @@ entries:
     n: '[[w.lich-su-khang-chien-chong-my]], V, 32–33 (quoting Lê Duẩn, [[w.duan-thu-vao-nam]], 163–64). Made public: 1985 ([[w.duan-thu-vao-nam]]). To check: [[w.duan-thu-vao-nam]], 163–64 (cited by [[w.lich-su-khang-chien-chong-my]], V, 32 n.1, 33 n.1). Names: Lê Duẩn. Check: the day; the history gives the month. The letter is the history''s source for the idea of the 1968 plan.'
     tags: [polity:drv, vis:only:drv, name:le-duan, ok:fields-place, a:place:saigon]
   - id: cal.1967.china-leadership-124
-    when: '1967'
+    when: 1967, after Jan. 25
     date: '1967'
+    at: after 1967-01-25
     thread: china-seizures
+    follows:
+      - cal.1967-01-25.china-leadership-6
     c: 'After the United Action Committee''s arrests some of its members go to Tianjin 天津. Zhou Enlai 周恩來 sends a reporter of the Cultural Revolution Group''s station to Xie Xuegong 解學恭, head of the preparatory group of the Tianjin revolutionary committee 天津革委會籌備組, with an eleven-character instruction given by word of mouth only: "watch the United Action''s movements and take measures."'
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 285. Made public: 2016. To check: [[w.zhang-wo-danren-zhongyang-wenge]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 285 n.82). Names: Zhou Enlai.'
     src:
@@ -18594,6 +18506,8 @@ entries:
     when: '1967'
     date: '1967'
     thread: china-leadership
+    follows:
+      - cal.1967.china-leadership-159
     c: After Su Mei's 苏枚 suicide more than fifty people are arrested and accused of her murder. The Beijing Hospital 北京医院 doctor who tried to save her is accused of putting poison in the stomach pump, and Red Guards are arrested as his fellow conspirators. The doctor is held thirteen years.
     n: '[[w.zhisui-private-life-of-chairman]], 571–72 (arrests, the charge, the thirteen years before he is found innocent); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (more than fifty "examined and criticized" 审查批斗; the doctor jailed thirteen years, freed in 1980). Made public: 1994. See [[cal.1967.china-leadership-159]]. Names: Kang Sheng, Su Mei. Check: the day and month, not given; the English has the fifty arrested and charged with her murder, the Chinese examined and criticized; the Chinese does not give the charge of poison.'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, ok:fields-at, name:su-mei, a:place:peking]
@@ -18618,6 +18532,8 @@ entries:
     date: '1967'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1967.china-may-sixteenth
     c: 'Mao stops the attacks on Wang Dongxing: the public-security system cannot be disrupted. He has Zhou Enlai order that none of the people working closely around Mao take part in rebel activities, and tells his driver Zhang Zhengji that Wang''s position is sacrosanct and that he is to tell others. By Li Zhisui''s account.'
     n: '[[w.zhisui-private-life-of-chairman]], 476–77. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Wang Dongxing, Zhou Enlai, Li Zhisui. Check: the date.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, name:zhou-enlai, name:li-zhisui]
@@ -18633,11 +18549,12 @@ entries:
         - 'Li Zhisui (1994): Li says Wang Dongxing''s organization was the "only one in China" to survive intact ([[w.zhisui-private-life-of-chairman]], 477).'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:pang-xianzhi, name:li-zhisui, a:place:jiangxi]
   - id: cal.1967.china-leadership-158
-    when: '1967'
+    when: 1967, after Feb.
     date: '1967'
+    at: before 1967-03
     thread: china-leadership
     c: With the Politburo no longer functioning, an ad hoc policy committee is formed of the Central Cultural Revolution Group, Zhou Enlai, the minister of public security Xie Fuzhi, Ye Qun and Wang Dongxing. By Li Zhisui's account.
-    n: '[[w.zhisui-private-life-of-chairman]], 477. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Xie Fuzhi, Ye Qun, Wang Dongxing, Li Zhisui. Check: the date; Li gives none.'
+    n: '[[w.zhisui-private-life-of-chairman]], 477. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Xie Fuzhi, Ye Qun, Wang Dongxing, Li Zhisui. Check: the date; Li gives none. Check: the month.'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:xie-fuzhi, name:ye-qun, name:wang-dongxing, name:li-zhisui]
   - id: cal.1967-01.china-mao-cr
     when: Jan., late
@@ -18655,18 +18572,22 @@ entries:
         - 'w.zhisui-private-life-of-chairman 482: 2, 4, 3'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
   - id: cal.1967.china-mao-2
-    when: '1967'
+    when: 1967, by June 26
     date: '1967'
+    at: before 1967-06-27
     place: peking
     thread: china-mao
     c: Mao has Li Zhisui tell Wang Dongxing to send troops of the Central Garrison Corps into several Peking factories, beginning with the Beijing Textile Factory. Wang orders his deputy Yang Dezhong to set up a support-the-left office, which sets up a military-control committee of some eighty men of the Corps. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 483. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Wang Dongxing, Yang Dezhong. Check: the day; Li has it in the spring of 1967, and the calendar''s entries on the Corps and the factories are of June.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:wang-dongxing, name:yang-dezhong, a:place:peking]
   - id: cal.1967.china-mao-3
-    when: '1967'
+    when: 1967, before Sept. 19
     date: '1967'
+    at: before 1967-09-19
     place: peking
     thread: china-mao
+    follows:
+      - cal.1967.china-mao-2
     c: Mao tells Li Zhisui to join the Central Garrison Corps team at the Beijing Textile Factory as an observer and liaison, his eyes and ears, to transform himself in the revolutionary storm. Li proposes to go at the head of a medical team; Mao agrees. Other members of Group One are sent to other model factories. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 483. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day.'
     gloss:
@@ -18675,18 +18596,24 @@ entries:
         - 'Li Zhisui (1994): Li says of the assignment: "I hated the assignment. It was a trap." ([[w.zhisui-private-life-of-chairman]], 483).'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, a:place:peking]
   - id: cal.1967.china-mao-4
-    when: '1967'
+    when: 1967, after June 26
     date: '1967'
+    at: after 1967-06-26
     place: peking
     thread: china-mao
+    follows:
+      - cal.1967-06-26.china-mao
     c: A group led by an attendant from Room 118 of the Great Hall, women attendants of the Great Hall and staff of the Zhongnanhai General Office, joins the Beijing Textile Factory in military costume, welcomed with a rally. Wang Dongxing and Mao approve. *People's Pictorial* and *Liberation Army Pictorial* run photographs of the "women soldiers". By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 485–86. Made public: [[w.zhisui-private-life-of-chairman]], 485–86 (1994). Names: Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day; Li has it after the model committee was set up.'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:mao-zedong, name:li-zhisui, a:place:peking]
   - id: cal.1967.china-mao-5
-    when: '1967'
+    when: 1967, after June 26
     date: '1967'
+    at: after 1967-06-26
     place: peking
     thread: china-mao
+    follows:
+      - cal.1967.china-mao-4
     c: Jiang Qing, distressed by the photographs, charges the Great Hall attendants with disguising themselves as soldiers. Wang Dongxing says Mao himself authorized the team and its uniforms, and she is silenced. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 486. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Jiang Qing, Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day.'
     gloss:
@@ -18743,14 +18670,6 @@ entries:
         - 'w.zhisui-mao-zedong-siren-yisheng 467: ?'
         - 'w.wilkinson-chinese-history-new-manual ch. 39, §39.2, Table 43: date'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:jiang-qing, name:li-zhisui]
-  - id: cal.1967.china-hai-rui
-    when: '1967'
-    date: '1967'
-    thread: china-hai-rui
-    also: [china-mao-cr]
-    c: Mao 毛澤東 says that Yao Wenyuan 姚文元's article was "no more than the signal of the proletarian Cultural Revolution."
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 417. Made public: [[w.qian-xiangli-lishi-de-bianju]], 417 (2008). See [[cal.1965-11-10.china-leadership]]. Names: Mao Zedong, Yao Wenyuan. Check: the day, the place and whom he spoke to; the book dates it only "1967" and gives no source; whether it was said in public, and any printing before 2008; whether it was said in the talk of May 1967 ([[cal.1967-05.china-hai-rui]]), in which case the two are one entry.'
-    tags: [polity:prc, name:mao-zedong, name:yao-wenyuan]
   - id: cal.1967-01.thailand
     when: Jan.
     date: 1967-01
@@ -18769,7 +18688,7 @@ entries:
     n: '[[w.staaveren-u-s-air-force]], 251 (no day). See [[cal.1967-10-14.vietnam-air-war]]; [[cal.1967-11-10.vietnam-air-war]]. Names: McNamara. Check: the day.'
     tags: [name:mcnamara-robert-s]
   - id: cal.1967.vietnam-air-war-2
-    when: 1967, late
+    when: 1967, late, after Nov. 10
     date: '1967'
     at: after 1967-11-10
     thread: vietnam-air-war
@@ -18787,7 +18706,7 @@ entries:
     n: '[[w.staaveren-u-s-air-force]], 251 (no day). See [[cal.1967-12-05.vietnam-air-war-2]]. Names: Martin. Check: the day.'
     tags: [name:martin-graham-a, a:polity:kh, a:polity:la, a:polity:rvn]
   - id: cal.1967.vietnam-program-5
-    when: 1967, spring
+    when: 1967, spring, after Mar. 31
     date: '1967'
     at: after 1967-03-31
     thread: vietnam-program-5
@@ -18852,8 +18771,9 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 100. Buchanan, 100: "Nixon told me to stay in touch with both." Made public: 2014 ([[w.buchanan-greatest-comeback]], 100). Names: O''Doherty, Buchanan, Nixon, Rockefeller.'
     tags: [name:odoherty-kieran, name:buchanan-patrick-j, name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1967.press-and-broadcasting
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: press
     also: [elections-1968-nixon]
     follows:
@@ -19184,8 +19104,9 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 158. Made public: 2014 ([[w.buchanan-greatest-comeback]], 158). Names: Fritchey, Mazo, Hess, Buchanan, Nixon, Mamie Eisenhower. Check: the day.'
     tags: [name:clayton-fritchey, name:earl-mazo, name:hess-stephen, name:buchanan-patrick-j, name:nixon-richard-m, name:mamie-eisenhower]
   - id: cal.1967.elections-1968-nixon-20
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: elections-1968-nixon
     c: 'With Romney struggling, Nixon schedules four trips abroad in 1967, with one aide and no traveling press: Europe, Asia (Japan, Vietnam, Thailand, India, Iran), Latin America, then the Middle East and Africa, with Buchanan.{1} In early March he leaves for Europe with Ellsworth alone: "Do we need somebody along to carry the bags?" Nixon asks him; Ellsworth says no and totes them himself.{2}'
     n: '[[w.buchanan-greatest-comeback]], 162; [[w.witcover-resurrection-of-richard-nixon]], 192 (the European trip with Ellsworth). Made public: 2014 ([[w.buchanan-greatest-comeback]], 162). Names: Nixon, Buchanan, Romney, Ellsworth.'
@@ -19594,7 +19515,7 @@ entries:
     time_zone: Africa/Cairo
     range_basis: record
   - id: cal.1967-01.iraq
-    when: Jan., late
+    when: Jan., late, after the 22nd
     date: 1967-01
     at: after 1967-01-22
     place: baghdad
@@ -19722,13 +19643,14 @@ entries:
     n: 'Bator, draft notes, [FRUS 1964–68, XXXIII, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v33/d118) (n.2). Made public: FRUS 1964–68, XXXIII (2004). Names: Heineman. Check: the days.'
     tags: [name:heineman-ben-w]
   - id: cal.1967.california
-    when: '1967'
+    when: 1967, late
     date: '1967'
+    at: before 1967-09
     place: california
     thread: california
     also: [conservation, waters]
     c: California. The dam on the Feather River, linchpin of the State Water Project voted in 1960, is completed.
-    n: '[[w.rarick-california-rising]], 225 and n. 59. To check: [[w.hundley-great-thirst]], 291–302 (cited by [[w.rarick-california-rising]], 225 n.59).'
+    n: '[[w.rarick-california-rising]], 225 and n. 59. To check: [[w.hundley-great-thirst]], 291–302 (cited by [[w.rarick-california-rising]], 225 n.59). Check: the part of the year.'
     src:
       c: 3ce9ddce
       rows:
@@ -19791,12 +19713,13 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 291 n.322 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Harriman. Check: The editors give only the autumn of 1967.'
     tags: [polity:ussr, name:harriman-w-averell, vis:only:ussr, a:polity:ro]
   - id: cal.1967.soviet-union-leadership-3
-    when: '1967'
+    when: 1967, late
     date: '1967'
+    at: before 1967-09
     thread: space
     also: [broadcasting]
     c: The first twenty stations of the Orbita satellite communications system come into operation, bringing central television to the far north, the Far East and Central Asia.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 280 n.162 (the editors).'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 280 n.162 (the editors). Check: the month.'
     tags: [polity:ussr]
   - id: cal.1967.soviet-union-leadership-4
     when: 1967, summer
@@ -19863,13 +19786,6 @@ entries:
     c: Brezhnev speaks by telephone with J. Kádár (Budapest), A. Novotný (Prague), Podgorny, Suslov, Kosygin, Polyansky, Krakhmalev (Bryansk), Muzhitsky (Poltava), Patolichev, Gromyko, Grechko, Semichastny, G. S. Pavlov, S. P. Pavlov, Mukhitdinov, Zarodov, Tolkunov and others.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 171–72 (Jan. 31). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 171–72 (2016). Names: Brezhnev, J. Kádár, A. Novotný, Podgorny, Suslov, Kosygin, Polyansky, Krakhmalev, Muzhitsky, Patolichev, Gromyko, Grechko, Semichastny, G. S. Pavlov, S. P. Pavlov, Mukhitdinov, Zarodov, Tolkunov. Check: the log has Zimyanin among these, struck through.'
     tags: [polity:ussr, name:brezhnev-leonid, name:kadar-janos, name:novotny-antonin, name:podgorny-nikolai-v, name:suslov-mikhail-a, name:kosygin-aleksei, name:polyansky-dmitri-s, name:m-k-krakhmalev, name:a-m-muzhitsky, name:patolichev-nikolai-s, name:gromyko-andrei, name:grechko-andrei-a, name:semichastny, name:g-s-pavlov, name:s-p-pavlov, name:mukhitdinov-nuritdin-a, name:zarodov, name:l-n-tolkunov, vis:only:ussr, a:place:budapest, a:place:prague]
-  - id: cal.1967.european-community
-    when: '1967'
-    date: '1967'
-    thread: european-community
-    c: Hallstein's presidency of the EEC Commission, held since 1958, ends.
-    n: '[[w.ddf-1962]], I, no. 118, 391 n.1. Names: Hallstein. Check: the day.'
-    tags: [name:hallstein-walter]
   - id: cal.1967.west-germany
     when: '1967'
     date: '1967'
@@ -19880,10 +19796,13 @@ entries:
     n: '[[w.akten-zur-auswartigen-politik]], no. 309, 1371 n.2 (from *Bundesgesetzblatt* 1967, II, 1233–1315). Check: the day.'
     tags: [a:polity:de]
   - id: cal.1967.assassination-garrison
-    when: '1967'
+    when: 1967, after Feb. 17
     date: '1967'
+    at: after 1967-02-17
     place: new-orleans
     thread: assassination-garrison
+    follows:
+      - cal.1967-02-17.assassination
     c: Sightings of Oswald at Clinton first surface publicly, as evidence in District Attorney Jim Garrison's assassination inquiry at New Orleans.
     n: '[[w.hsca-final-report]], 142. See [[cal.1967-02-17.assassination]]. Names: Oswald, Garrison.'
     src:
@@ -19893,8 +19812,9 @@ entries:
         - 'via w.hsca-final-report 142 n.184: all'
     tags: [name:oswald-lee-harvey, name:garrison-jim, state:la, city:new-orleans, ok:fields-place, a:place:new-orleans]
   - id: cal.1967.civil-disorders-2
-    when: '1967'
+    when: 1967, summer
     date: '1967'
+    at: before 1967-06-21
     thread: civil-disorders
     c: Racial violence breaks out in more than 100 cities, sanctioned by some militants and abhorred by moderates; many civil-rights leaders think upheaval inevitable.{1} By the end of the summer riots in 127 cities have left 77 dead, over 4,000 arrested and nearly half a billion dollars in damage.{2}
     n: '[[w.hsca-final-report]], 275–76; [[w.carter-politics-of-rage-1995]], 302. See [[cal.1967.civil-disorders-5]]; [[cal.1967-06.civil-disorders-2]]; [[cal.1967-06-11.civil-disorders]]; [[cal.1967.civil-disorders-6]].'
@@ -19905,9 +19825,12 @@ entries:
         - 'w.carter-politics-of-rage-1995 302: 2'
     tags: [ok:fields-place, ok:fields-at, i:place:nebraska, i:place:kentucky, i:place:ohio, i:place:illinois, i:place:california, i:place:kansas, i:place:tennessee, i:place:texas, i:place:massachusetts, i:place:florida, i:place:michigan, i:place:arizona, i:place:connecticut]
   - id: cal.1967.civil-disorders-kerner
-    when: '1967'
+    when: 1967, after July 29
     date: '1967'
+    at: after 1967-07-29
     thread: civil-disorders-kerner
+    follows:
+      - cal.1967-07-29.civil-disorders-kerner
     c: Kenneth B. Clark testifies to the National Advisory Commission on Civil Disorders that the reports on the riots of 1919, 1935, 1943 and Watts read as "a kind of Alice in Wonderland," the same recommendations and the same inaction.
     n: '[[w.hsca-final-report]], 276–77. Names: Clark. Check: the day of the testimony; the House committee gives it from the Commission''s report.'
     tags: [name:kenneth-clark]
@@ -20113,6 +20036,8 @@ entries:
     when: '1967'
     date: '1967'
     thread: king
+    follows:
+      - cal.1967.king-11
     c: Shortly after Kauffmann's arrest, and after it is disclosed that he is a federal agent, a narcotics agent who worked undercover on the case is ambushed and shot just after talking to an informant about Kauffmann.
     n: '[[w.hsca-final-report]], 364. Names: Kauffmann.'
     tags: [name:john-kauffmann, ok:fields-at]
@@ -20133,9 +20058,12 @@ entries:
     n: '[[w.hsca-final-report]], 365. Made public: [[w.hsca-final-report]] (1979). Names: Sutherland, Sensing.'
     tags: [name:john-sutherland, name:theodore-sensing, a:place:tennessee]
   - id: cal.1967.king-16
-    when: '1967'
+    when: 1967, late
     date: '1967'
+    at: before 1967-09
     thread: king
+    follows:
+      - cal.1967-10-07.king
     c: Witnesses in Mexico and California confirm Ray's interest in marihuana and his occasional use of it; William Bradford Huie writes that he leaves Mexico with "his Mustang loaded" with it, and Ronald Dennino swears, from what Marie Martin told him, that Ray once had a kilo. Martin denies knowing of substantial trafficking.{1} Ray later acknowledges discussing marihuana with some "hippies" and a bartender in Puerto Vallarta, and of smuggling says, "I was thinking about it one time."{2}
     n: '[[w.hsca-final-report]], 342–43. Made public: [[w.hsca-final-report]] (1979). To check: interviews of Irma Morales and others in Mexico, and Sharon Rhodes and Tomas Lau to the FBI, 1968 (cited by [[w.hsca-final-report]], 655 nn.31, 33). Names: Ray, Huie, Dennino, Martin.'
     src:
@@ -20212,16 +20140,6 @@ entries:
         - 'via w.hsca-final-report 54 n.89: 2'
         - 'via w.hsca-final-report 60 n.134: 5'
     tags: [name:sylvia-meagher, name:oswald-lee-harvey, name:walker-edwin-a]
-  - id: cal.1967.assassination-2
-    when: '1967'
-    date: '1967'
-    thread: assassination
-    also: [cuba]
-    c: The National Enquirer prints an article by a British freelancer, Comer Clark, which quotes Castro as having heard that Oswald, at the Cuban consulate in Mexico City in September 1963, vowed to kill the President.
-    n: '[[w.hsca-final-report]], 121–22. Made public: [[w.hsca-final-report]] (1979). Check: the day, not given. Castro told the committee in 1978 that there had never been an interview with Clark (122). To check: National Enquirer, 1967 (cited by [[w.hsca-final-report]], 121 n.152). Names: Clark, Castro, Oswald, Kennedy.'
-    gloss:
-      - 'Committee (1979): a reported threat should not have been taken seriously, given how Oswald behaved at the consulate ([[w.hsca-final-report]], 122).'
-    tags: [name:comer-clark, name:castro-fidel, name:oswald-lee-harvey, ok:fields-place, a:place:mexico-city]
   - id: cal.1967.assassination-3
     when: '1967'
     date: '1967'
@@ -20230,12 +20148,13 @@ entries:
     n: '[[w.hsca-final-report]], 124–25. Made public: [[w.hsca-final-report]] (1979). Check: the CIA confirmed Contreras had been a student in 1963 and a strong Castro supporter; the day, not given. Names: Contreras, Oswald.'
     tags: [name:oscar-contreras, name:oswald-lee-harvey]
   - id: cal.1967.assassination-4
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: assassination
     also: [crime-and-hijacking, cuba]
     c: Chief Justice Warren passes to the FBI John Rosselli's claim to know of Cuban or underworld complicity; the FBI declines to investigate and does nothing until Johnson steps in.
-    n: '[[w.hsca-final-report]], 246. Made public: [[w.hsca-final-report]] (1979). To check: "The Evolution and Implications of CIA-Sponsored Assassination Conspiracies Against Fidel Castro", HSCA-JFK appendix, vol. X, 80–86 (cited by [[w.hsca-final-report]], 246 n.50). See [[cal.1963-11-22.assassination]]. Names: Warren, Rosselli, Johnson. Check: the year and the days; the report gives none here.'
+    n: '[[w.hsca-final-report]], 246. Made public: [[w.hsca-final-report]] (1979). To check: "The Evolution and Implications of CIA-Sponsored Assassination Conspiracies Against Fidel Castro", HSCA-JFK appendix, vol. X, 80–86 (cited by [[w.hsca-final-report]], 246 n.50). See [[cal.1963-11-22.assassination]]. Names: Warren, Rosselli, Johnson. Check: the year and the days; the report gives none here. Check: the part of the year.'
     tags: [name:warren-earl, name:rosselli-john, name:johnson-lyndon-b]
   - id: cal.1967-01.republican-party
     when: Jan., late
@@ -20325,8 +20244,9 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 299–300. Made public: Carter, *The Politics of Rage* (1995). To check: Trammell, interview with Carter, Jan. 18, 1988 (cited by [[w.carter-politics-of-rage-1995]], 300 n.20). Names: Wallace.'
     tags: [state:al, name:wallace-george-c, ok:fields-at]
   - id: cal.1967.elections-1968-wallace-4
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: elections-1968-wallace
     c: In the first months the seed money for the campaign and the new American Independent Party comes, at times grudgingly, from Alabama highway contractors and businessmen; Trammell signs for the first month's rent of a shabby office.
     n: '[[w.carter-politics-of-rage-1995]], 300. Made public: Carter, *The Politics of Rage* (1995). To check: *New York Times*, Apr. 28, June 18, 1967 (cited by [[w.carter-politics-of-rage-1995]], 300 n.21). Names: Wallace, Trammell.'
@@ -20339,8 +20259,9 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 300. To check: Frady, *Wallace*, 215 (cited by [[w.carter-politics-of-rage-1995]], 300 n.23). Names: Wallace, Trammell, Cecil Jackson, Bill Jones.'
     tags: [state:al, name:wallace-george-c, name:seymore-trammell, name:cecil-jackson, name:bill-jones]
   - id: cal.1967.elections-1968-wallace-6
-    when: '1967'
+    when: 1967, by Dec. 11
     date: '1967'
+    at: before 1967-12-12
     thread: elections-1968-wallace
     also: [alabama]
     c: Ed Ewing, Mrs. Wallace's press secretary, gives far more time to the campaign than to the governor's work; on one swing Al Fox of the *Birmingham News* counts 27 state officials.
@@ -20473,8 +20394,9 @@ entries:
     c: The FBI has from 5,000 to 10,000 active cases on matters of race at any time; some 1,246 of its agents receive racial intelligence assignments each month, a number that reaches 1,678 by 1968.
     n: '[[w.churchill-cointelpro-papers]], 112. Made public: [[w.oreilly-racial-matters-the-fbis]] (1989), as [[w.churchill-cointelpro-papers]], 355 n.52, cites it. To check: O''Reilly, *"Racial Matters"*, 275–6; *Intelligence Activities and the Rights of Americans*, Book III, 491–2 (cited by [[w.churchill-cointelpro-papers]], 355 n.52).'
   - id: cal.1967.black-nationalism-4
-    when: '1967'
+    when: 1967, before Nov. 28
     date: '1967'
+    at: before 1967-11-28
     place: washington
     thread: black-nationalism
     also: [domestic-intelligence]
@@ -20565,8 +20487,9 @@ entries:
     n: '[[w.churchill-cointelpro-papers]], 169. To check: Cagin and Dray, *We Are Not Afraid*, 435, 452 (cited by [[w.churchill-cointelpro-papers]], 369 n.31). See [[cal.1967-10-20.mississippi]]. Names: Cox. Check: the day of the sentencing.'
     tags: [name:cox-w-harold]
   - id: cal.1967.intelligence-2
-    when: '1967'
+    when: 1967, by Mar. 15
     date: '1967'
+    at: before 1967-03-16
     thread: antisubversion
     also: [students]
     c: Hoover describes the Du Bois Clubs as "the new blood of international communism"; the clubs are soon banned at the University of Illinois and University of Indiana systems.
@@ -20678,9 +20601,12 @@ entries:
     n: '[[w.aitken-nixon]], ch. 15 at nn.69, 70. Made public: Aitken, 1993. Check: Mitchell''s war record, as Aitken gives it. See [[cal.1967-01-01.elections-1968-nixon]]. Names: Mitchell, Nixon, Tom Evans.'
     tags: [name:mitchell-john-n, name:nixon-richard-m, name:tom-evans]
   - id: cal.1967.elections-1968-nixon-45
-    when: '1967'
+    when: 1967, early
     date: '1967'
+    at: before 1967-01
     thread: elections-1968-nixon
+    follows:
+      - cal.1967-01-01.elections-1968-nixon
     c: Within three months of the 1967 merger Mitchell is testing delegates, then sets up Nixon's organizations in Wisconsin and other Midwestern States; sounded out as campaign manager, Mitchell feigns reluctance, as though Nixon needs Mitchell and not the reverse. Nixon is awed by Mitchell's strength and competence; by one insider, "The Boss virtually fell in love with John . . . and it was a love that was blind."
     n: '[[w.aitken-nixon]], ch. 15 at n.70. Made public: Aitken, 1993. See [[cal.1967-01-01.elections-1968-nixon]]. Names: Mitchell, Nixon.'
     src:
@@ -20850,8 +20776,9 @@ entries:
     n: '[[w.witcover-resurrection-of-richard-nixon]], 208 (the talk of youth was at New Hampshire; the words on plans are another insider''s). A cohort, later: "Parky was a salesman . . . but he came on a little strong for them" (208). Names: Parkinson, Nixon, Reagan.'
     tags: [name:gaylord-parkinson, name:nixon-richard-m, name:reagan-ronald, a:place:new-hampshire]
   - id: cal.1967.elections-1968-nixon-26
-    when: '1967'
+    when: 1967, by July
     date: '1967'
+    at: before 1967-08
     place: wisconsin
     thread: elections-1968-nixon
     also: [elections-1968]
@@ -21310,8 +21237,9 @@ entries:
     n: '[FRUS 1964–68, XXI, doc. 448](https://history.state.gov/historicaldocuments/frus1964-68v21/d448) (para. 3(a)). See [[cal.1967-01-05.middle-east-yemen]]. Names: Lawton.'
     tags: [name:john-lawton, a:place:kitaf]
   - id: cal.1967.greece
-    when: '1967'
+    when: 1967, by July 6
     date: '1967'
+    at: before 1967-07-07
     thread: greece
     c: Before returning to the United States, Talbot meets Prime Minister Kollias, Pattakos, Makarezos, Spandidakis and Papadopoulos.
     n: '[FRUS 1964–68, XVI, doc. 293](https://history.state.gov/historicaldocuments/frus1964-68v16/d293) (n.3). Made public: FRUS 1964–68, XVI (2000). To check: memoranda of the conversations, Greek Desk Files, Lot 69 D 553, Coup Managers (cited by FRUS 1964–68, XVI, doc. 293 n.3). Names: Talbot, Kollias, Pattakos, Makarezos, Spandidakis, Papadopoulos. Check: the days; in Washington by July 21 ([FRUS 1964–68, XVI, doc. 296](https://history.state.gov/historicaldocuments/frus1964-68v16/d296)).'
@@ -21347,10 +21275,13 @@ entries:
     n: '[[w.taubman-khrushchev]], 633. To check: Sergei Khrushchev, draft manuscript for a revised edition of [[w.khrushchev-pensioner-soyuznogo-znacheniya]] (cited by [[w.taubman-khrushchev]], 633 n.39). See [[cal.1966.soviet-union-leadership-10]]. Names: Khrushchev, Lucy Jarvis, Melnikov.'
     tags: [name:khrushchev-nikita-s, name:lucy-jarvis, name:sergei-melnikov, a:polity:cu]
   - id: cal.1967.soviet-union-alliluyeva
-    when: '1967'
+    when: 1967, after Mar. 6
     date: '1967'
+    at: after 1967-03-06
     thread: soviet-union-alliluyeva
     also: [soviet-union-publishing]
+    follows:
+      - cal.1967-03-06.soviet-union
     c: Viktor Louis, Moscow correspondent of London's *Evening Standard* and on KGB assignments, places an abridged version of Svetlana Alliluyeva's memoir with a Western publisher to preempt the full edition due on the eve of the revolution's 50th anniversary.
     n: '[[w.taubman-khrushchev]], 635. To check: Sergei Khrushchev, draft manuscript for a revised edition of [[w.khrushchev-pensioner-soyuznogo-znacheniya]] (cited by [[w.taubman-khrushchev]], 635 n.43); Taubman''s interviews with Sergei Khrushchev and Jerrold Schecter (cited by [[w.taubman-khrushchev]], 635 n.43). Names: Louis, Alliluyeva. Check: the month.'
     tags: [name:alliluyeva-svetlana, name:victor-louis, ok:fields-at, ok:fields-place, a:place:moscow, a:place:london]
@@ -21412,12 +21343,13 @@ entries:
     n: '[[w.zubok-failed-empire]], 204. Made public: 2007 ([[w.zubok-failed-empire]]). To check: Vyacheslav Kevorkov, *Tainy kanal* (The Secret Channel) (1997); A. M. Aleksandrov-Agentov, *Ot Kollontai do Gorbacheva* (From Kollontai to Gorbachev) (1994); Fedor Burlatsky, *Vozhdi i sovetniki: O Khrushcheve, Andropove i ne tol''ko o nikh* (Leaders and Advisers: On Khrushchev, Andropov and Not Only Them) (1990); Yevgeny Chazov, *Zdorov''ye i vlast'': Vospominaniya "kremlyovskogo vracha"* (Health and Power: Memoirs of a "Kremlin Doctor") (1992) (cited by [[w.zubok-failed-empire]], 204 n.45). Names: Brezhnev, Kosygin, Shelepin.'
     tags: [name:brezhnev-leonid, name:shelepin-aleksandr-n, name:kosygin-aleksei, ok:fields-place]
   - id: cal.1967.jewish-diaspora
-    when: '1967'
+    when: 1967, after June 5
     date: '1967'
+    at: after 1967-06-05
     thread: jewish-diaspora
     also: [soviet-union]
     c: Soviet newspapers stir up anti-Zionist feeling and party organizations hold rallies of solidarity with the Arab regimes.
-    n: '[[w.zubok-failed-empire]], 240. To check: Anatoly S. Chernyaev, *Moya zhizn'' i moye vremya* (My Life and My Time) (1995) (cited by [[w.zubok-failed-empire]], 240 n.49).'
+    n: '[[w.zubok-failed-empire]], 240. To check: Anatoly S. Chernyaev, *Moya zhizn'' i moye vremya* (My Life and My Time) (1995) (cited by [[w.zubok-failed-empire]], 240 n.49). Check: the month.'
     tags: [ok:fields-place, a:polity:ussr]
   - id: cal.1967.iraq
     when: 1967, spring
@@ -21811,14 +21743,6 @@ entries:
     c: The Secret Army Organization's literature singles out the San Diego State professor Peter Bohmer, giving address, telephone, car and looks. While Godfrey and an associate watch Bohmer's house, the associate, by Godfrey's account, fires Godfrey's gun into it and hits Paula Tharp. The FBI keeps Godfrey on. Later an associate, William Yakopec, is convicted of bombing the Guild theatre, and Godfrey is surfaced.
     n: '[[w.sen-church-final-report-book-iii]], 269–70. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Howard Berry Godfrey, grand jury testimony (cited by [[w.sen-church-final-report-book-iii]], 270 n.233). Names: Bohmer, Tharp, Godfrey, Yakopec. Check: the days of the shooting and the bombing.'
     tags: [name:peter-bohmer, name:paula-tharp, name:william-yakopec, name:howard-berry-godfrey, state:ca, city:san-diego, a:place:san-diego]
-  - id: cal.1967.intelligence-14
-    when: '1967'
-    date: '1967'
-    place: washington
-    thread: domestic-intelligence-wiretaps
-    also: [crime-and-hijacking, congress]
-    c: A Justice Department bill would specifically authorize the President to use warrantless electronic surveillance for three foreign-related purposes and would bar the information from judicial or administrative proceedings.
-    n: '[[w.sen-church-final-report-book-iii]], 289. To check: Hearings on H.R. 5386 before Subcommittee No. 5 of the House Judiciary Committee (1967), 292 (cited by [[w.sen-church-final-report-book-iii]], 289 n.). Check: the place.'
   - id: cal.1967.black-nationalism-13
     when: '1967'
     date: '1967'
@@ -21935,8 +21859,9 @@ entries:
         - 'The Church Committee (1976): the belief that police could not give enough warning did not enlarge the CIA''s authority to act beyond its statutory limits ([[w.sen-church-final-report-book-iii]], 729).'
     tags: [name:howard-j-osborn, name:ober-richard, a:place:washington]
   - id: cal.1967.intelligence-17
-    when: '1967'
+    when: 1967, fall
     date: '1967'
+    at: before 1967-09-23
     place: washington
     thread: domestic-intelligence-army
     also: [civil-disorders, war-opposition]
@@ -22029,8 +21954,9 @@ entries:
     n: '[[w.sen-church-final-report-book-iii]], 748. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Benson Buffham, testimony, Sept. 12, 1975, 34, 73 (cited by [[w.sen-church-final-report-book-iii]], 748 n.46, n.49). Names: Buffham. The order: after [[cal.1967.intelligence-22]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 748).'
     tags: [name:buffham-benson-k]
   - id: cal.1967.civil-disorders-7
-    when: '1967'
+    when: 1967, fall
     date: '1967'
+    at: before 1967-09-23
     place: washington
     thread: civil-disorders
     also: [domestic-intelligence-army]
@@ -22040,8 +21966,9 @@ entries:
     n: '[[w.sen-church-final-report-book-iii]], 796. Made public: [[w.sen-church-final-report-book-iii]] (1976). The order: after [[cal.1967-09-12.civil-disorders-detroit]], the printed order of the report ([[w.sen-church-final-report-book-iii]], 796).'
     tags: [ok:fields-at]
   - id: cal.1967.intelligence-25
-    when: '1967'
+    when: 1967, late
     date: '1967'
+    at: before 1967-09
     place: washington
     thread: domestic-intelligence-army
     also: [war-opposition]
@@ -22049,8 +21976,9 @@ entries:
     n: '[[w.sen-church-final-report-book-iii]], 796–97. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Jordan to the Under Secretary of the Army, memorandum for record, undated, 1974 *Hearings*, 288 (cited by [[w.sen-church-final-report-book-iii]], 797 n.53).'
     tags: [ok:fields-at]
   - id: cal.1967.intelligence-26
-    when: '1967'
+    when: 1967, late
     date: '1967'
+    at: before 1967-09
     place: washington
     thread: domestic-intelligence-army
     follows:

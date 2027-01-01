@@ -2550,19 +2550,6 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 79: all'
     tags: [polity:prc, polity:cf, a:polity:cf, a:polity:prc]
-  - id: cal.1966-01-07.china-2
-    when: '1966'
-    date: '1966'
-    place: peking
-    thread: china
-    also: [law-of-the-sea]
-    c: The Foreign Ministry spokesman, on orders, makes the 397th to the 419th serious warnings against repeated intrusions of Chinese airspace and territorial waters by U.S. military aircraft and ships.{1} The chronology gives the run as Jan. 7 to Dec. 26.{2}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 80 (Jan. 7–Dec. 26, 1966). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 80 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
-    src:
-      c: f14bbeef
-      rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 80: 1, 2'
-    tags: [polity:prc, polity:us]
   - id: cal.1966-01-07.china-leadership-2
     when: Jan. 7
     date: '1966-01-07'
@@ -2810,6 +2797,19 @@ entries:
     c: Answering Tolson's recommendation to end all microphone surveillance of King, Hoover "reserve[d] final decision" until "DeLoach sees" Senator Edward Long.
     n: '[[w.sen-church-final-report-book-ii]], 286 n.80. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: William C. Sullivan to Cartha DeLoach, memorandum, Jan. 21, 1966 (cited by [[w.sen-church-final-report-book-ii]], 286 n.80). Names: Hoover, Tolson, DeLoach, Long, King.'
     tags: [name:hoover-j-edgar, name:tolson-clyde-a, name:deloach-cartha, name:long-edward-v, name:king-martin-luther-jr]
+  - id: cal.1966-01-07.china-2
+    when: Jan. 7–Dec. 26
+    date: '1966-01-07'
+    place: peking
+    thread: china
+    also: [law-of-the-sea]
+    c: The Foreign Ministry spokesman, on orders, makes the 397th to the 419th serious warnings against repeated intrusions of Chinese airspace and territorial waters by U.S. military aircraft and ships.{1} The chronology gives the run as Jan. 7 to Dec. 26.{2}
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 80 (Jan. 7–Dec. 26, 1966). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 80 (2002; marking not seen). Check: the day of each warning; the chronology gives only the span here.'
+    src:
+      c: f14bbeef
+      rows:
+        - 'w.zhonghua-renmin-gongheguo-waijiao 80: 1, 2'
+    tags: [polity:prc, polity:us]
   - id: cal.1966-01-08.vietnam-operations
     when: Jan. 8
     date: '1966-01-08'
@@ -3748,10 +3748,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 35: all'
     tags: [polity:prc, name:ye-qun, name:lu-dingyi, vis:only:prc]
   - id: cal.1966.china-leadership-2
-    when: '1966'
+    when: 1966, after May 15
     date: '1966'
+    at: after 1966-05-15
     thread: china-may-sixteenth
     also: [china-four-cleanups, china-army]
+    follows:
+      - cal.1966-05-15.china-leadership-2
     c: Major General Fu Chongbi, a deputy commander of the Peking Military Region and a member of the Capital Work Team, replaces Major General Li Jiayi as commander of the Peking Garrison.
     n: '[[w.macfarquhar-maos-last-revolution]], 50. Made public: [[w.zheng-zhongguo-renmin-zhiyuanjun-renwu]], 263–64, 653 (1992; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 50 n.81). To check: [[w.zheng-zhongguo-renmin-zhiyuanjun-renwu]], 263–64, 653 (cited by [[w.macfarquhar-maos-last-revolution]], 50 n.81). Check: the day; MacFarquhar (50) has the change "at this point", after the garrison''s reinforcement of June. Names: Fu Chongbi.'
     src:
@@ -3774,8 +3777,9 @@ entries:
         - 'via w.macfarquhar-maos-last-revolution 16 n.7: all'
     tags: [polity:prc, name:zhang-chunqiao, name:mao-zedong, vis:only:prc+us, a:place:shanghai, a:polity:prc]
   - id: cal.1966.china-leadership-4
-    when: '1966'
+    when: 1966, before July 18
     date: '1966'
+    at: before 1966-07-18
     place: peking
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -3888,8 +3892,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 80–81: all'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1966.china-leadership-13
-    when: '1966'
+    when: 1966, May–July
     date: '1966'
+    at: before 1966-05
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: At the beginning of the Cultural Revolution the director of the Central Committee's United Front Work Department and most of his eight deputies are criticized for "errors" of one kind or another.
@@ -3900,8 +3905,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 96: all'
     tags: [polity:prc]
   - id: cal.1966.china-leadership-14
-    when: '1966'
+    when: 1966, May–July
     date: '1966'
+    at: before 1966-05
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: At the beginning of the Cultural Revolution the director of the Central Investigation Department, Kong Yuan, and several of his deputies come under fire for alleged "revisionist" wrongdoings.
@@ -3951,10 +3957,13 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 103: all'
     tags: [polity:prc, name:zhou-enlai, name:peng-zhen, vis:only:prc]
   - id: cal.1966.china-leadership-18
-    when: '1966'
+    when: 1966, after Aug. 23
     date: '1966'
+    at: after 1966-08-23
     place: shanghai
     thread: china-red-guards
+    follows:
+      - cal.1966-08-23.china-leadership-5
     c: 'Shanghai: the Red Guards'' haul turned over to the Bank of China, besides gold and jewelry, comes to US$3.34 million, 3.3 million yuan in other foreign currency, 2.4 million pre-Communist silver dollars and 370 million yuan in cash and bonds.'
     n: '[[w.macfarquhar-maos-last-revolution]], 117. Made public: [[w.perry-proletarian-power]], 12 (1997). To check: [[w.perry-proletarian-power]], 12 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5a); [[w.shaoguang-failure-of-charisma]], 72 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5b, for the Wuhan figures, not for this). Check: the dates; the figures cover only what was turned over to the Bank of China and are probably a small fraction of the total (117 n.5).'
     src:
@@ -3963,8 +3972,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 117: all'
     tags: [polity:prc, vis:only:prc, a:place:shanghai, a:polity:prc]
   - id: cal.1966.china-leadership-19
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     thread: china-red-guards
     c: A Red Guard leader claims that Zhou Enlai accepted the idea that Red Guards use confiscated money and goods to cover the expenses they incur in carrying out the Cultural Revolution.
     n: '[[w.macfarquhar-maos-last-revolution]], 117. The center''s confirmation, March 1967: [[cal.1967-03.china-leadership-5]]. Made public: [[w.macfarquhar-maos-last-revolution]], 117 (2006). Names: Zhou Enlai. Check: the day; a claim, quoted in a 1967 poster collection (117 n.8), not otherwise sourced.'
@@ -3974,8 +3984,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 117: all'
     tags: [polity:prc, name:zhou-enlai]
   - id: cal.1966.china-leadership-20
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: foshan
     thread: china-red-guards
     c: The Foshan, Guangdong, municipal government annuls its 1962 decision designating the Hall of Scriptures Right Monastery, Emperor Guan's Shrine-on-the-Water, the Southern Springs Right Shrine and the Ancestral Temple of the Prince's Daughter's Husband as key protected cultural relics, and voids their contracts with the municipal Cultural Bureau, to suit the "called-for destruction of the 'four olds.'"
@@ -3986,8 +3997,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 120: all'
     tags: [polity:prc, a:place:foshan, a:place:guangdong]
   - id: cal.1966.china-leadership-22
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: peking
     thread: china-red-guards
     c: At Peking No. 6 Middle School, across the road from Zhongnanhai, Red Guards turn the music classroom into a jail, write on the wall "Long live the red terror" and repaint the characters from time to time with the blood of their victims, by some accounts chickens' blood. They beat to death a student, a janitor and a local resident; a vice dean dies a few weeks after three months' incarceration there.
@@ -3998,8 +4010,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 126: all'
     tags: [polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1966.china-leadership-23
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-red-guards
     also: [china-propaganda]
     c: In each of eighty-five elite colleges, middle schools and elementary schools throughout China later investigated by a Chinese scholar, teachers are tortured by students; at twelve a teacher is beaten to death, at one two are; of the thirteen institutions with killings, eleven are middle schools, four of them girls' schools, and two elementary.
@@ -4010,8 +4023,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 126: all'
     tags: [polity:prc, vis:only:prc, a:polity:prc]
   - id: cal.1966.china-leadership-24
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     thread: china-red-guards
     also: [china-zhou-cr, taiwan]
     c: Zhou Enlai, learning that Red Guards have desecrated the family grave of Chiang Kai-shek in Zhejiang, immediately orders the provincial leadership to repair and restore it, and arranges for photographs of the restored grave to be passed to Chiang through Zhang Shizhao, by way of Hong Kong.
@@ -4051,8 +4065,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 163: all'
     tags: [polity:prc, a:place:shanghai]
   - id: cal.1966.china-leadership-26
-    when: '1966'
+    when: 1966, May–Aug.
     date: '1966'
+    at: before 1966-05
     thread: china-red-guards
     also: [china-may-sixteenth, china-mao-cr]
     c: 'Mao, as widely quoted at the start of the Cultural Revolution: "it''s a mistake when good people beat up on good people, though it may clear up some misunderstandings".'
@@ -4118,12 +4133,13 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 453 n.135: all'
     tags: [polity:prc, vis:only:prc, name:guan-feng, name:wu-han]
   - id: cal.1966.china-leadership-32
-    when: '1966'
+    when: 1966, early
     date: '1966'
+    at: before 1966-01
     thread: china-may-sixteenth
     also: [china-hai-rui, china-four-cleanups]
     c: Wan Li, a Peking secretary, sends Wu Han incognito to the four clean-ups in the suburbs; there he is pressed to join the campaign against himself.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 453. Made public: 1984 ([[w.shuangbi-wu-han-zhuan]]). To check: [[w.shuangbi-wu-han-zhuan]], 322–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 453 n.134). Names: Wan Li, Wu Han.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 453. Made public: 1984 ([[w.shuangbi-wu-han-zhuan]]). To check: [[w.shuangbi-wu-han-zhuan]], 322–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 453 n.134). Names: Wan Li, Wu Han. Check: the part of the year.'
     src:
       c: 7e0b910d
       rows:
@@ -4382,11 +4398,14 @@ entries:
     n: '"[Transcript of Discussions Held On the Occasion of the Visit to the Democratic Republic of Vietnam of the Party and Government Delegation from the Socialist Republic of Romania](https://digitalarchive.umd.edu/document/122568)" (May 20, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 70/1966, f. 1–146, trans. Larry L. Watts, Wilson Center Digital Archive. 2nd Meeting, May 7, 1966. Bodnăraş: ''Just now we had a visit from a parliamentary delegation from Turkey''. Names: Maurer, Bodnăraş. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
     tags: [polity:tr, polity:ro, name:maurer-ion-gheorghe, name:bodnaras-emil, a:polity:ro, a:polity:tr]
   - id: cal.1966.china-leadership-36
-    when: '1966'
+    when: 1966, after Apr. 16
     date: '1966'
+    at: after 1966-04-16
     place: xining
     thread: china-red-guards
     also: [china-may-sixteenth]
+    follows:
+      - cal.1966-04-16.china-leadership
     c: Xining 西寧. The *Qinghai ribao* 青海日報 prints the editorial "Da jingong, da fangong, dageming" 大進攻、大反攻、大革命 ("Great offensive, great counter-offensive, great revolution"), relaying the spirit of Mao's enlarged Standing Committee meeting at Hangzhou of mid-April, and calls the masses to rebel, by its director Cheng Guangyuan 程光遠 and its drafter Chen Yi 陳逸.
     n: '[[w.yang-jisheng-tiandi-fanfu]], I, 395. Names: Mao Zedong.'
     src:
@@ -4605,8 +4624,9 @@ entries:
         - 'w.friedman-shadow-cold-war 151: all'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi, vis:only:prc, ok:fields-place]
   - id: cal.1966.china-leadership-44
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: peking
     thread: china-red-guards
     c: Peking 北京. In the "four olds" raids of 1966, 520,000 rooms of private housing confiscated; owners queue at the housing bureau to hand in their deeds.
@@ -4618,8 +4638,9 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu I, 259 n.23: all'
     tags: [polity:prc, a:place:peking]
   - id: cal.1966.china-leadership-47
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: shanghai
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -4632,8 +4653,9 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu I, 259 n.24: all'
     tags: [polity:prc, a:place:shanghai]
   - id: cal.1966.china-leadership-48
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: wuhan
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -4674,8 +4696,9 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu I, 263 n.46: all'
     tags: [polity:prc, a:place:jinan]
   - id: cal.1966.china-leadership-53
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     thread: china-leadership
     also: [china]
     c: 'Mount Hengshan 衡山, Hunan 湖南: local cadres and Red Guards take down every temple and statue, feeding a fire for three nights.'
@@ -4687,8 +4710,9 @@ entries:
         - 'via w.dikotter-cultural-revolution 84 n.13: all'
     tags: [polity:prc, a:place:hunan]
   - id: cal.1966.china-7
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: hainan
     thread: china-red-guards
     also: [china-may-sixteenth, china-hai-rui]
@@ -4700,8 +4724,9 @@ entries:
         - 'w.dikotter-cultural-revolution 85: all'
     tags: [polity:prc, a:place:hainan, a:place:guangdong]
   - id: cal.1966.china-leadership-54
-    when: '1966'
+    when: 1966, after Aug. 18
     date: '1966'
+    at: after 1966-08-18
     place: canton
     thread: china-red-guards
     c: 'Guangzhou 广州: the city Party committee takes over the Sacred Heart Cathedral, vandalized by Red Guards, as the sorting house for confiscated goods: furniture, books and clothes in the nave, silver and gold bars in the gatekeepers'' rooms, more than a hundred musical boxes.'
@@ -4878,11 +4903,14 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 97: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:jilin, a:place:jilin-province]
   - id: cal.1966.china-leadership-59
-    when: '1966'
+    when: 1966, after June 1
     date: '1966'
+    at: after 1966-06-01
     place: henan
     thread: china-red-guards
     also: [china-may-sixteenth]
+    follows:
+      - cal.1966-06-01.china-leadership-10
     c: The Henan committee 中共河南省委 strips Wang Peiyu 王培育, Party secretary and acting president of Zhengzhou University 郑州大学, of all posts and reorganizes the university's Party committee.
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 98. Made public: 2008.'
     src:
@@ -4891,8 +4919,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 98: all'
     tags: [polity:prc, vis:only:prc, a:place:henan, a:place:zhengzhou]
   - id: cal.1966.china-leadership-60
-    when: '1966'
+    when: 1966, by June 23
     date: '1966'
+    at: before 1966-06-24
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: The *Henan ribao* 河南日报 criticizes by name Guo Xiaotang 郭晓棠, chairman of the province's federation of social sciences 省社联 and vice-president of Zhengzhou University 郑州大学, making him a "three-anti" element.
@@ -4954,11 +4983,14 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, a:place:jiangxi]
   - id: cal.1966.china-leadership-63
-    when: '1966'
+    when: 1966, after June 18
     date: '1966'
+    at: after 1966-06-18
     place: jiangxi
     thread: china-red-guards
     also: [china-may-sixteenth]
+    follows:
+      - cal.1966-06-18.china-leadership-8
     c: Jiangxi 江西. Gu Jiguang 谷霁光, Shi Linghe 石凌鹤 and Li Dingkun 李定坤 are stripped of their posts one after another.
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 99. Made public: 2008.'
     src:
@@ -4967,8 +4999,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, vis:only:prc, a:place:jiangxi]
   - id: cal.1966.china-leadership-64
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: anhui
     thread: china-may-sixteenth
     c: At a meeting it calls of the prefectural and city committees' secretaries 地、市委书记会议, the Anhui committee 中共安徽省委 criticizes Li Fanfu 李凡夫, a standing member and head of its propaganda department, and removes him as deputy head of its Cultural Revolution small group 省委文化革命小组.
@@ -4979,8 +5012,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, vis:only:prc, a:place:anhui]
   - id: cal.1966.china-leadership-65
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: shandong
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -4992,8 +5026,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, vis:only:prc, a:place:shandong]
   - id: cal.1966.china-leadership-66
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: shandong
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5005,8 +5040,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, vis:only:prc, a:place:shandong]
   - id: cal.1966.china-leadership-67
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: shandong
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5031,8 +5067,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, a:place:shandong]
   - id: cal.1966.china-leadership-69
-    when: '1966'
+    when: 1966, after May 10
     date: '1966'
+    at: after 1966-05-10
     place: hubei
     thread: china-may-sixteenth
     also: [china-hai-rui]
@@ -5044,8 +5081,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99: all'
     tags: [polity:prc, vis:only:prc, a:place:hubei, a:place:wuhan]
   - id: cal.1966.china-leadership-70
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: hubei
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5057,8 +5095,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 99–100: all'
     tags: [polity:prc, a:place:hubei, a:place:wuhan]
   - id: cal.1966.china-leadership-71
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: guangxi
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5124,8 +5163,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 100: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:feng-jiping, a:place:shaanxi, a:place:peking]
   - id: cal.1966.china-leadership-76
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: gansu
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5178,8 +5218,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 101: all'
     tags: [polity:prc, a:place:shanxi]
   - id: cal.1966.china-leadership-80
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     place: taiyuan
     thread: china-red-guards
     also: [china-may-sixteenth]
@@ -5191,8 +5232,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 101: all'
     tags: [polity:prc, name:zhou-yang, a:place:shanxi]
   - id: cal.1966.china-leadership-81
-    when: '1966'
+    when: 1966, after May 10
     date: '1966'
+    at: after 1966-05-10
     place: chongqing
     thread: china-may-sixteenth
     c: 'The *Chongqing ribao* 重庆日报 prints an article against the "Xiao–Li–Liao anti-Party clique" 萧、李、廖反党集团 of Chongqing 重庆市: the paper''s column *Bashan manhua* 巴山漫话 was not Zhang Liqun''s 张黎群 alone but planned and run with Xiao Zekuan 萧泽宽, former head of the city committee''s organization department, Li Zhizhou 李止舟, its former deputy secretary-general, and Liao Bokang 廖伯康, former deputy director of its general office and secretary of the city''s Youth League committee 团市委.'
@@ -5273,10 +5315,13 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 104: all'
     tags: [polity:prc, vis:only:prc, a:place:inner-mongolia, name:ulanhu]
   - id: cal.1966.china-leadership-87
-    when: '1966'
+    when: 1966, after June 7
     date: '1966'
+    at: after 1966-06-07
     thread: china-red-guards
     also: [china-may-sixteenth]
+    follows:
+      - cal.1966-06-07.china-leadership-15
     c: The North China Bureau's 华北局 "Guanyu Wulanfu cuowu wenti de baogao" 关于乌兰夫错误问题的报告 ("Report on the question of Ulanfu's errors") to the Center puts on him the three great hats, "anti-Party, anti-socialist, anti-Mao Zedong Thought," and draws him into the contradictions between the enemy and ourselves.
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 104. Made public: 2008.'
     src:
@@ -5530,8 +5575,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 126: all'
     tags: [polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1966.china-leadership-107
-    when: '1966'
+    when: 1966, after May 10
     date: '1966'
+    at: after 1966-05-10
     place: hunan
     thread: china-may-sixteenth
     also: [china-hai-rui]
@@ -5543,8 +5589,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 132: all'
     tags: [polity:prc, vis:only:prc, a:place:hunan]
   - id: cal.1966.china-leadership-84
-    when: '1966'
+    when: 1966, after May 10
     date: '1966'
+    at: after 1966-05-10
     place: shandong
     thread: china-may-sixteenth
     also: [china-hai-rui]
@@ -5556,11 +5603,14 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 132: all'
     tags: [polity:prc, vis:only:prc, name:deng-tuo, name:wu-han, a:place:shandong]
   - id: cal.1966.china-leadership-108
-    when: '1966'
+    when: 1966, after June 1
     date: '1966'
+    at: after 1966-06-01
     place: shaanxi
     thread: china-red-guards
     also: [china-may-sixteenth]
+    follows:
+      - cal.1966.china-leadership-74
     c: Shaanxi 陕西. Zhao Shouyi 赵守一, second secretary of the committee, Li Qiming 李启明, the governor, and a drafter of documents who backed Hu Yaobang 胡耀邦 are held "in isolation for examination" 隔离审查 in a secret prison, moved from place to place.
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 134. Made public: 2008. See [[cal.1966-06-01.china-leadership-13]]. Names: Zhao Shouyi, Li Qiming, Hu Yaobang.'
     src:
@@ -5569,8 +5619,9 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 134: all'
     tags: [polity:prc, vis:only:prc, name:hu-yaobang, name:li-qiming, name:zhao-shouyi, a:place:shaanxi]
   - id: cal.1966.china-leadership-109
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-may-sixteenth
     c: 'The Northwest Bureau 西北局 and the Shaanxi 陕西 committee draw up "Guanyu Hu Yaobang tongzhi he fandang fenzi Zhao Shouyi deng xianghu goujie jinxing fandang huodong de cailiao" 关于胡耀邦同志和反党分子赵守一等相互勾结进行反党活动的材料 ("Material on Comrade Hu Yaobang''s collusion with the anti-Party element Zhao Shouyi and others in anti-Party activity"): Hu, sent to Shaanxi at the end of November 1964, joined with Zhao Shouyi 赵守一 and Li Qiming 李启明, "nails" of Xi Zhongxun''s 习仲勋 anti-Party clique, against socialism, the Bureau and the Center; sixteen "anti-Party crimes," among them Hu''s eight points for reversing the verdict, on which Chen Yuanfang 陈元方, the committee''s secretary-general, and others drafted a report to the Center, Lin Mu''s 林牧 letter to Mao 毛泽东 through Tian Jiaying 田家英 accusing the Bureau, and Hu''s "stealing intelligence"; and Peng (Zhen), Luo (Ruiqing), Lu (Dingyi) and Yang (Shangkun) 彭、罗、陆、杨 backing Hu against the Bureau. It does not mention Hu''s opposition to Liu Shaoqi 刘少奇.'
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 134–35. Made public: 2008. Names: Mao Zedong, Liu Shaoqi, Peng Zhen, Luo Ruiqing, Lu Dingyi, Hu Yaobang, Zhao Shouyi, Li Qiming, Xi Zhongxun, Tian Jiaying.'
@@ -5845,22 +5896,25 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 7 ("During the Cultural Revolution"). Made public: 1994. Names: Jiang Qing. Check: the year: Li says only "During the Cultural Revolution"; entered at its start; the calendar has her living at Diaoyutai by Dec. 1966 ([[cal.1966-12-26.china-leadership-8]]).'
     tags: [polity:prc, name:jiang-qing, vis:only:prc]
   - id: cal.1966.china-mao-2
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao
     c: Ji Suhua 计苏华, who examined Jiang Qing 江青 at Guangzhou in 1961, is held for years in the Cultural Revolution, in a small wooden hut inside his hospital, and so badly beaten that he loses his mind.
     n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account: "imprisoned for years"; released at the Cultural Revolution''s end, he never recovers and dies soon after); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (beaten and shut in a small wooden hut in the hospital; he dies of presenile dementia). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Ji Suhua. Check: the year and place; Li gives "the Cultural Revolution" only.'
     tags: [polity:prc, vis:only:prc, name:jiang-qing, name:ji-suhua, ok:fields-place, a:place:canton]
   - id: cal.1966.china-mao-3
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao
     c: Xue Bangqi 薛邦祺, who examined Jiang Qing 江青 at Guangzhou in 1961, is criticized in many struggle sessions in the Cultural Revolution.
     n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account; he dies of a heart attack at the Cultural Revolution''s end); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (criticized and struggled against; dead of heart disease soon after the Cultural Revolution''s end). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Xue Bangqi. Check: the year and place; Li gives "the Cultural Revolution" only.'
     tags: [polity:prc, vis:only:prc, name:jiang-qing, ok:fields-place, name:xue-bangqi, a:place:canton]
   - id: cal.1966.china-mao-4
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao
     c: Su Zonghua 粟宗华, who examined Jiang Qing 江青 at Guangzhou in 1961, is imprisoned in the Cultural Revolution for alleged anti-party and anti-Jiang Qing activities and badly beaten while held. He writes Li Zhisui 李志绥 several letters from prison.
     n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account: the worst of the three); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (three letters to Li after his persecution). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Li Zhisui, Su Zonghua. Check: the year and place; Li gives "the Cultural Revolution" only.'
@@ -5874,16 +5928,20 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 345 (Li''s account: "some six years later", from the winter of 1960–61; paramilitary units as Mao''s personal representatives); [[w.zhisui-mao-zedong-siren-yisheng]], 331 (six years later; the unit''s number; military control of the main factories and universities, all run by Wang). Made public: 1994. Check: the year; Li Zhisui (483) has Mao send the Corps into the Peking factories, the Beijing Textile Factory first, in the spring of 1967, by word carried through Li to Wang Dongxing. Names: Mao Zedong, Wang Dongxing. Check: the year; Li gives "some six years later" and the opening of the Cultural Revolution.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, ok:fields-place]
   - id: cal.1966.china-political-legal
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-political-legal
     c: 'Zhang Bingchang 張炳常, a research associate in anatomy at the Academy of Medical Sciences 中國醫學科學院, is often called out at night in the Cultural Revolution to fix the cause of death of people murdered or dead by suicide: to sign their death certificates in Li Zhisui''s English edition, to dissect them and run tests in the Chinese. In the Chinese, Zhang says someone kills himself or is killed every two or three days. By Li Zhisui''s account of what Zhang told him.'
     n: '[[w.zhisui-private-life-of-chairman]], 16 ("During the Cultural Revolution"; "often been awakened to sign the death certificates"); [[w.zhisui-mao-zedong-siren-yisheng]], 16 (文化大革命以後, 三天兩頭有人自殺被殺; 常常半夜三更叫我們解剖化驗, 檢定死亡原因). Made public: 1994. Check: the Chinese-edition detail ("someone kills himself or is killed every two or three days") is not on English page 16 ([[w.zhisui-private-life-of-chairman]], 16); the page supports the English part only. Check: the year; Li gives "During the Cultural Revolution.". Names: Li Zhisui, Zhang Bingchang. Check: the year; Li says only "During the Cultural Revolution" (English 16), "after the Cultural Revolution began" (Chinese 16); entered at its start. Check: what Zhang was called to do; the English has death certificates, the Chinese dissection and tests.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, ok:fields-time, name:zhang-bingchang]
   - id: cal.1966.china-political-legal-2
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-political-legal
+    follows:
+      - cal.1966.china-political-legal
     c: Red Guards, who do not want such deaths on record, often "struggle against" Zhang Bingchang 張炳常 and beat him. By Li Zhisui's account of what Zhang told him.
     n: '[[w.zhisui-private-life-of-chairman]], 16 ("struggled against" and beaten; Zhang: "What I feared most was being labeled a counterrevolutionary"); [[w.zhisui-mao-zedong-siren-yisheng]], 16 (if the cause of death he found did not suit the rebel Red Guards 造反派紅衛兵, 我們就要被鬥, 打一頓倒沒有什麼, and he risked the hat of counterrevolutionary 反革命). Made public: 1994. Check: the year. Li gives "During the Cultural Revolution" ([[w.zhisui-private-life-of-chairman]], 16), a span of years, not 1966 alone. See [[cal.1966.china-political-legal]]. Names: Li Zhisui, Zhang Bingchang. Check: the year; Li says only "During the Cultural Revolution"; entered at its start.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:zhang-bingchang]
@@ -5904,16 +5962,22 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 361 ("in 1966, after the Cultural Revolution began"); [[w.zhisui-mao-zedong-siren-yisheng]], 346. Made public: 1994. See [[cal.1961.china-mao-23]]. Names: Mao Zedong. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong]
   - id: cal.1966.china-mao-12
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao
+    follows:
+      - cal.1966.china-mao-4
     c: Li Zhisui 李志綏 writes the Shanghai Psychiatric Hospital 上海精神病防治院 attesting that Su Zonghua 粟宗華 is innocent of the "anti-party, anti-Jiang Qing 江青" charges against him. No reply comes.
     n: '[[w.zhisui-private-life-of-chairman]], 354 (Li''s account: "attesting to his innocence"; "never received a reply"; the charges, 353); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (Su''s three letters, then 我寫證明寄給上海精神病防治院，沒有結果; Li''s own position was difficult then). Made public: 1994. After Su''s letters: [[cal.1966.china-mao-4]] ([[w.zhisui-private-life-of-chairman]], 353–54). See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing, Su Zonghua. Check: the year and the day; both editions say only "the Cultural Revolution".'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:jiang-qing, ok:fields-place, name:su-zonghua, a:place:shanghai]
   - id: cal.1966.china-mao-13
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao
+    follows:
+      - cal.1966.china-mao-12
     c: Su Zonghua 粟宗華, still in jail, kills himself, unable to bear the abuse.
     n: '[[w.zhisui-private-life-of-chairman]], 354 (Li''s account: "committed suicide shortly thereafter, while he was still in jail"); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (最後粟不堪虐待自殺死亡). Made public: 1994. After Li''s letter: [[cal.1966.china-mao-12]] ([[w.zhisui-private-life-of-chairman]], 354, "shortly thereafter"). See [[cal.1961-02.china-leadership-22]]. Names: Su Zonghua. Check: the year and the day; both editions say only that it came in the Cultural Revolution.'
     tags: [polity:prc, vis:only:prc, name:su-zonghua]
@@ -5985,8 +6049,9 @@ entries:
       - 1966-01-09T16:00Z
     time_band: night
   - id: cal.1966.china-mao
-    when: '1966'
+    when: 1966, by May
     date: '1966'
+    at: before 1966-06
     thread: china-mao
     c: 'Mao Yuanxin, then a student at the Harbin Military Engineering College, writes Mao a letter of apology for his long quarrel with Jiang Qing: she is Mao''s most loyal student.{2} He writes that he is joining her.{4} By Li Zhisui''s account.{3}'
     cut_from:
@@ -6000,9 +6065,12 @@ entries:
         - 'w.zhisui-private-life-of-chairman 12: 2, 4'
     tags: [polity:prc, vis:only:prc, name:mao-yuanxin, name:mao-zedong, name:jiang-qing, name:li-zhisui, ok:fields-place, a:place:harbin]
   - id: cal.1966.china-mao-14
-    when: '1966'
+    when: 1966, by May
     date: '1966'
+    at: before 1966-06
     thread: china-mao
+    follows:
+      - cal.1966.china-mao
     c: Mao, pleased with Mao Yuanxin's letter, shows it to Jiang Qing. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 458. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Mao Yuanxin, Jiang Qing, Li Zhisui. Check: the day, as for [[cal.1966.china-mao]].'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:mao-zedong, name:mao-yuanxin, name:jiang-qing, name:li-zhisui]
@@ -6015,10 +6083,13 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 460; [[w.zhisui-mao-zedong-siren-yisheng]], 443 (到一九六六年底，總後勤部革命造反派的一些人，將傅抓到西山，此後音信皆無，屍骨無存). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-09-03.china-leadership]]. Names: Fu Lianzhang, Li Zhisui. Check: the date; Li has "toward the end of 1966", and Mao answers a letter of Fu''s on Dec. 28 ([[cal.1966-12-28.china-leadership-5]]).'
     tags: [polity:prc, vis:only:prc, name:fu-lianzhang, name:li-zhisui, ok:fields-place]
   - id: cal.1966.china-may-sixteenth
-    when: '1966'
+    when: 1966, after May 23
     date: '1966'
+    at: after 1966-05-23
     place: peking
     thread: china-may-sixteenth
+    follows:
+      - cal.1966-05-23.china-leadership-3
     c: Zhou Enlai, fearing traitors in Zhongnanhai and even a plot against Mao's life, orders Wang Dongxing to tighten security and re-examine the staff. Wang puts Yu Gang of the General Office in charge. The suspects go to a "study class"; the staff are to assess their own conduct and report on any who opposed Mao, the party or socialism, friends of Tian Jiaying first. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 474–75. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Wang Dongxing, Tian Jiaying, Mao Zedong, Li Zhisui. Check: the day; Li gives none, after Tian Jiaying''s death.'
     gloss:
@@ -6027,10 +6098,13 @@ entries:
         - 'Li Zhisui (1994): Li calls Yu Gang "a good and reasonable man", and Zhou Enlai "still loyal to Mao" ([[w.zhisui-private-life-of-chairman]], 474). The Chinese edition gives Zhou''s fear of traitors and the study class without these words ([[w.zhisui-mao-zedong-siren-yisheng]], 459).'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:wang-dongxing, name:tian-jiaying, name:mao-zedong, name:li-zhisui]
   - id: cal.1966.china-may-sixteenth-2
-    when: '1966'
+    when: 1966, after May 23
     date: '1966'
+    at: after 1966-05-23
     place: peking
     thread: china-may-sixteenth
+    follows:
+      - cal.1966.china-may-sixteenth
     c: Dong Bian, Tian Jiaying's widow and a member of the study class, accuses Li Zhisui to show her loyalty. She names no act, only that Tian and Li were friends and confided in each other. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 475; [[w.zhisui-mao-zedong-siren-yisheng]], 459 (董為了自保而「揭發」我). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 459) has Dong Bian write her letter in mid-September, 九月中旬; the English gives no month. Names: Tian Jiaying, Li Zhisui, Dong Bian. Check: the day; Li says only "within weeks" of the study class.'
     gloss:
@@ -6039,10 +6113,13 @@ entries:
         - 'Li Zhisui (1994): Li calls Dong Bian "strong on logic but weak in evidence" ([[w.zhisui-private-life-of-chairman]], 475).'
     tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:li-zhisui, name:dong-bian]
   - id: cal.1966.china-may-sixteenth-3
-    when: '1966'
+    when: 1966, after May 23
     date: '1966'
+    at: after 1966-05-23
     place: peking
     thread: china-may-sixteenth
+    follows:
+      - cal.1966.china-may-sixteenth
     c: Pang Xianzhi, Tian Jiaying's secretary, also accuses Li Zhisui, reporting from Lin Ke a talk of 1963 on Mao's train between Li, Wang Dongxing and Lin Ke. Li, he says, had called the new socialist education campaign a stirring-up when the people were starting to be fed, and had said Mao was a philanderer who took young women. Li says Pang had not heard it and the report was accurate. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 475. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Pang Xianzhi, Lin Ke, Wang Dongxing, Mao Zedong, Tian Jiaying, Li Zhisui. Check: the day.'
     gloss:
@@ -6051,10 +6128,13 @@ entries:
         - 'Li Zhisui (1994): Li calls the report "accurate"; he describes a "witch-hunting atmosphere" ([[w.zhisui-private-life-of-chairman]], 475).'
     tags: [polity:prc, vis:only:prc, name:pang-xianzhi, name:lin-ke, name:wang-dongxing, name:mao-zedong, name:tian-jiaying, name:li-zhisui]
   - id: cal.1966.china-may-sixteenth-4
-    when: '1966'
+    when: 1966, after May 23
     date: '1966'
+    at: after 1966-05-23
     place: peking
     thread: china-may-sixteenth
+    follows:
+      - cal.1966.china-may-sixteenth-3
     c: 'Wang Dongxing, who holds the two letters of accusation against Li Zhisui, will not burn them and keeps them in his own apartment. He tells Lin Ke, now at the New China News Agency, to keep Li''s remarks secret, and has Yu Gang, who runs the investigations in Zhongnanhai, warn Pang Xianzhi to stop. To Li he says: at worst they will go to jail together. By Li Zhisui''s account.'
     n: '[[w.zhisui-private-life-of-chairman]], 475–76; [[w.zhisui-mao-zedong-siren-yisheng]], 460 (汪不能把那兩封信燒了; 怕什麼？頂多你同我一起坐牢). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Lin Ke, Pang Xianzhi, Li Zhisui. Check: the day.'
     gloss:
@@ -6117,6 +6197,8 @@ entries:
     date: '1966'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1966.china-mao-8
     c: 'Mao tells Wu Xujun to have Wang Dongxing make sure the armed guards let Jiang Qing in only with his consent: other leaders must ask permission first. From then until his death she has to ask leave to visit. By Li Zhisui''s account.'
     n: '[[w.zhisui-private-life-of-chairman]], 481. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Wang Dongxing, Jiang Qing, Li Zhisui, Wu Xujun. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, name:jiang-qing, name:li-zhisui, name:wu-xujun]
@@ -6167,6 +6249,8 @@ entries:
     when: '1966'
     date: '1966'
     thread: china-mao
+    follows:
+      - cal.1966.china-mao
     c: Jiang Qing, responding well to Mao Yuanxin's apology, takes him under her wing as her leading lieutenant 麾下大將. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 458; [[w.zhisui-mao-zedong-siren-yisheng]], 440 (江青將毛遠新納為麾下大將). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966.china-mao]]. Names: Jiang Qing, Mao Yuanxin, Li Zhisui. Check: the day, as for [[cal.1966.china-mao]].'
     gloss:
@@ -6191,21 +6275,6 @@ entries:
     c: Hu Sheng's 胡繩 selection of Mao Zedong's 毛澤東 talks on the Soviet *Textbook of Political Economy*, made for the State Council's ministries and the provinces in 1960, circulates widely in China and abroad during the Cultural Revolution 文化大革命, by Deng Liqun's 鄧力群 account.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript of Jan. 1998, as the book quotes it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (proof copy 清樣本, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-01.china-propaganda-2]]. Names: Deng Liqun, Hu Sheng, Mao Zedong. Check: the years, the editions and the countries; the book says only "during the Cultural Revolution" (文化大革命期間), and gives no year within it. Check: whether [[w.mao-zedong-sixiang-wansui]], IV, 297–334, which prints the reading notes, prints this selection.'
     tags: [name:deng-liqun, name:hu-sheng, name:mao-zedong, polity:prc, vis:only:prc, ok:fields-at, a:polity:prc, a:polity:ussr]
-  - id: cal.1966.china-border-war
-    when: '1966'
-    date: '1966'
-    thread: china-border-war
-    also: [soviet-union]
-    c: The Soviet Union and Mongolia sign a military agreement under which Soviet troops may lawfully enter and be stationed in the Mongolian People's Republic, near China.{1} The treaty, signed in January 1966, runs for twenty years.{2}
-    n: '[[w.qian-xiangli-lishi-de-bianju]], 373; [[w.luthi-sino-soviet-split]], 340 n.1; [[w.danhui-1959-1973]], 94 n.6, 247. Made public: [[w.qian-xiangli-lishi-de-bianju]], 373 (2008). See [[cal.1966.china-leadership-41]]. Check: the day, and whether this is the treaty of mutual assistance of Brezhnev''s visit to Ulan Bator in January ([[cal.1966-01-07.soviet-union-leadership]], citing Dikötter), which [[cal.1966.china-leadership-41]] calls the Soviet–Mongolian treaty; [[w.qian-xiangli-lishi-de-bianju]], 373, names a military agreement and gives the year only.'
-    src:
-      c: 69fb6310
-      rows:
-        - 'w.qian-xiangli-lishi-de-bianju 373: 1'
-        - 'w.luthi-sino-soviet-split 340 n.1: 1'
-        - 'w.danhui-1959-1973 94 n.6: 1'
-        - 'w.danhui-1959-1973 247: 2'
-    tags: [polity:ussr, polity:prc, polity:mn, a:polity:ussr, a:polity:mn, a:polity:prc]
   - id: cal.1966-01-09.china-hai-rui
     when: By Jan. 9
     date: '1966-01-09'
@@ -6247,8 +6316,9 @@ entries:
         - 'Qian (2008): the figure of over 1,300 Peking operas reviewed an exaggeration ([[w.qian-xiangli-lishi-de-bianju]], 379).'
     tags: [polity:prc, name:jiang-qing, ok:fields-place, ok:fields-at, a:place:peking]
   - id: cal.1966.china-opera-2
-    when: '1966'
+    when: 1966, spring
     date: '1966'
+    at: before 1966-03-20
     thread: china-opera
     also: [china-organization]
     c: The Ministry of Culture's new Party group, formed in May 1965 with Xiao Wangdong 蕭望東 as secretary, is "smashed" a year later.
@@ -6479,8 +6549,9 @@ entries:
     n: '[[w.zhisui-private-life-of-chairman]], 175 ("a decade later her petty jealousies and insecurity would lead to such viciousness and vindictiveness that she would set out to destroy every member of Liu Shaoqi''s family"). Made public: 1994. Names: Li Zhisui, Jiang Qing, Liu Shaoqi. Check: the year and the day; Li gives "a decade later" than the summer of 1956 at Beidaihe; entered at 1966.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:jiang-qing, name:liu-shaoqi]
   - id: cal.1966.china-mao-cr-3
-    when: '1966'
+    when: 1966, after May 16
     date: '1966'
+    at: after 1966-05-16
     thread: china-mao-cr
     c: Mao 毛泽东 tells Li Zhisui 李志绥, and repeats it on many occasions during the Cultural Revolution, that Liu Shaoqi 刘少奇 did not let him see the political report to the Eighth Party Congress in draft. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 182–83 (Mao "repeated the claim on numerous occasions during the Cultural Revolution" that Liu "did not let him see it"; Li "told me"). Made public: 1994. Names: Mao Zedong, Li Zhisui, Liu Shaoqi. Check: the day and the year; Li gives "during the Cultural Revolution" only; entered at its start.'
@@ -6578,8 +6649,9 @@ entries:
     n: '[FRUS 1964–68, XXXIII, doc. 242](https://history.state.gov/historicaldocuments/frus1964-68v33/d242) (n.3, a few days before Jan. 20). Made public: FRUS 1964–68, XXXIII (2004). To check: R. Jack Smith, *The Unknown CIA*, 171 (cited by FRUS 1964–68, XXXIII, doc. 242 n.3). Names: R. Jack Smith, Cline. Check: the day.'
     tags: [name:smith-r-jack, name:cline-ray-s]
   - id: cal.1966.latin-america-peru
-    when: '1966'
+    when: 1966, by Feb. 19
     date: '1966'
+    at: before 1966-02-20
     thread: latin-america-peru
     also: [foreign-aid]
     c: By Feb. 19 the Inter-American Bank makes Peru a $20 million soft loan, almost wholly from U.S. funds.
@@ -6616,19 +6688,6 @@ entries:
         - 'w.report-of-the-department 92–94: 1, 3, 4'
         - 'w.hsca-final-report 328: 3'
     tags: [name:ray-james-earl, a:place:missouri]
-  - id: cal.1966-05.republican-party-4
-    when: '1966'
-    date: '1966'
-    place: south-carolina
-    thread: republican-party
-    also: [elections-1966]
-    c: In Columbia for Thurmond's first campaign as a Republican, Nixon, told that the Dents' dog was run over as the family hurried to the hall, sends them another.{1} He speaks for Thurmond at a large gathering.{2}
-    n: '[[w.witcover-resurrection-of-richard-nixon]], 309–10. Check: the day. Names: Nixon, Thurmond, Dent.'
-    src:
-      c: ea25be3d
-      rows:
-        - 'w.witcover-resurrection-of-richard-nixon 309–10: 1, 2'
-    tags: [name:nixon-richard-m, name:thurmond-strom, name:dent-harry-s]
   - id: cal.1966.cuba-bay-of-pigs
     when: 1966, summer
     date: '1966'
@@ -6658,15 +6717,17 @@ entries:
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], the editor''s note to the letter of May 30, 1965, to Lucie Faure. Names: Faure. Check: the days and the portfolios.'
     tags: [name:faure-edgar-jean]
   - id: cal.1966.france-3
-    when: '1966'
+    when: 1966, after Jan.
     date: '1966'
+    at: before 1966-02
     thread: france
     c: Giscard d'Estaing, out of the Finance Ministry since January, is at times said to mean to back candidates against some sitting majority deputies.
     n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on the elections, n.129. Names: Giscard d''Estaing. Check: the days.'
     tags: [name:giscard-destaing-valery, polity:fr]
   - id: cal.1966.france-4
-    when: '1966'
+    when: 1966, by Oct. 28
     date: '1966'
+    at: before 1966-10-29
     thread: france
     also: [jobs-and-wages]
     c: A French law widens the powers of works committees; another, recent, gives employees in some cases a capitalized share of capital gains.
@@ -6831,12 +6892,15 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 43. Made public: 2014 ([[w.buchanan-greatest-comeback]], 43). Names: Buchanan, McWhorter, Nixon.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:charlie-mcwhorter]
   - id: cal.1966.elections-1968-nixon-4
-    when: '1966'
+    when: 1966, early
     date: '1966'
+    at: before 1966-01
     place: washington
     thread: elections-1968-nixon
+    follows:
+      - cal.1966-01.elections-1966
     c: Buchanan travels with Nixon in the aisle seat to keep him from interruption; on their first trip, to Washington, a passenger reaches across Buchanan to greet Nixon.
-    n: '[[w.buchanan-greatest-comeback]], 36. Made public: 2014 ([[w.buchanan-greatest-comeback]], 36). Check: the day; the page dates the habit from their first trips and no trip in the calendar fixes it. Names: Buchanan, Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 36. Made public: 2014 ([[w.buchanan-greatest-comeback]], 36). Check: the day; the page dates the habit from their first trips and no trip in the calendar fixes it. Names: Buchanan, Nixon. Check: the part of the year.'
     tags: [name:buchanan-patrick-j, name:nixon-richard-m, a:place:washington]
   - id: cal.1966.elections-1968-nixon-5
     when: 1966, after March
@@ -7135,8 +7199,9 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 178–79: 2'
     tags: [name:lodge-john, name:nixon-richard-m, name:buchanan-patrick-j, name:richard-h-amberg]
   - id: cal.1966.elections-1968-nixon-18
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1968-nixon
     c: 'Nixon''s 1966 helpers: Garment, Tom Evans and Sears of the law firm, part-time volunteers; Whitaker schedules; Ruwe and Goodearle train the advance men; Hillings and McWhorter travel to see the politicians Nixon cannot and collect names in each district of those who would join him in 1968. Hillings and McWhorter return to their jobs after the election.{1} Before the campaign the advance men come to New York for an informal school: Ehrlichman, Whitaker, Ruwe, Goodearle, Morgan, Grubb and Chapin among them.{2} Nixon''s staff is advance men, moneymen and speech writers; he seeks no outside advice and takes his own positions, though he had promised Merriam he would open himself to advice; he sets Buchanan to political intelligence, following the opponents.{3} Among the outside volunteers is William Safire, a New York public relations man won to Nixon at the Kitchen Debate.{4}'
     n: '[[w.buchanan-greatest-comeback]], 109; [[w.witcover-resurrection-of-richard-nixon]], 124–25; [[w.witcover-resurrection-of-richard-nixon]], 124; [[w.ambrose-nixon]], vol. 2, 84. [[w.wicker-one-of-us]], 280–81 (the volunteers, advance men and loyalists called back; Garment, Evans and Sears); [[w.aitken-nixon]], ch. 15 at n.43. Made public: 2014 ([[w.buchanan-greatest-comeback]], 109). Names: Garment, Evans, Sears, Whitaker, Ruwe, Goodearle, Hillings, McWhorter, Nixon, Ehrlichman, Morgan, Grubb, Chapin, Merriam, Buchanan, Safire.'
@@ -7163,8 +7228,9 @@ entries:
     n: '[[w.buchanan-greatest-comeback]], 61. See [[cal.1966.elections-1966-3]]. Names: Nixon, Buchanan, Woods, Waldron.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary, name:agnes-waldron, ok:fields-time, ok:fields-place, a:place:washington]
   - id: cal.1966.elections-1966-13
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     place: california
     thread: elections-1966
     c: Ziegler does volunteer work in Finch's race for lieutenant governor of California.
@@ -7179,19 +7245,6 @@ entries:
     c: Nixon, campaigning in 1966, says he has defended Johnson's policies abroad better than many in Johnson's party on Capitol Hill defend them at home.
     n: '[[w.buchanan-greatest-comeback]], 176, 178. Check: the occasions. Names: Nixon, Johnson.'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b]
-  - id: cal.1966.elections-1968-nixon-19
-    when: '1966'
-    date: '1966'
-    thread: elections-1968-nixon
-    also: [republican-party]
-    c: Ellsworth, of the liberal House Republicans' Wednesday Group around Lindsay, meets Nixon on a plane, impresses him and is hired to run the Pennsylvania Avenue campaign office.{1} The plane was in Oct. 1966, as Nixon hurried back to campaigning from his Supreme Court argument; Ellsworth, first elected to the House from Kansas on Nixon's coattails in 1960, was asked to drop by in New York after the elections.{2}
-    n: '[[w.buchanan-greatest-comeback]], 203–04; [[w.witcover-resurrection-of-richard-nixon]], 177–78 (the plane; the drop-by). Made public: 2014 ([[w.buchanan-greatest-comeback]], 203). Names: Ellsworth, Lindsay, Nixon.'
-    src:
-      c: 2f79c2a4
-      rows:
-        - 'w.buchanan-greatest-comeback 203–04: 1'
-        - 'w.witcover-resurrection-of-richard-nixon 177–78: 2'
-    tags: [name:ellsworth-robert, name:lindsay-john-v, name:nixon-richard-m, a:place:pennsylvania, a:place:kansas, a:place:new-york-city]
   - id: cal.1966-01-09.france
     when: Jan. 9
     date: '1966-01-09'
@@ -7275,8 +7328,9 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 171 n.20 (the editors). Made public: 2016. See [[cal.1966-06-02.soviet-union-leadership]]. Names: Nevsky.'
     tags: [polity:ussr, name:ye-n-nevsky, vis:only:ussr]
   - id: cal.1966.soviet-union-leadership
-    when: '1966'
+    when: 1966, after Apr.
     date: '1966'
+    at: before 1966-05
     thread: soviet-union-leadership
     c: Brezhnev notes that Snegov is received everywhere. Snegov, rehabilitated, had defended Nekrich's book on June 22, 1941 at the Institute of Marxism-Leninism, sharply criticizing Stalin.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 136 (№ 30, dated by the editors not before May), 171 n.21 (the editors on Snegov). Made public: 2016. Names: Snegov, Nekrich, Stalin, Brezhnev.'
@@ -7299,8 +7353,9 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 136 (№ 30), 172 nn.26–27 (the editors: the India note probably preparatory material for the talks with Indira Gandhi). Made public: 2016. Names: Benediktov, Ivashutin, Panyushkin, Brezhnev. Check: the reading "6 министр".'
     tags: [polity:ussr, name:benediktov-ivan-a, name:ivashutin, name:panyushkin, name:brezhnev-leonid, vis:only:ussr, a:polity:in]
   - id: cal.1966.soviet-union-5
-    when: '1966'
+    when: 1966, by July 7
     date: '1966'
+    at: before 1966-07-08
     place: krasnodar
     thread: soviet-union
     c: Large floods strike Krasnodar territory and the Kuban.
@@ -7332,8 +7387,9 @@ entries:
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 140 (№ 34), 174 nn.44–45. Made public: 2016. Names: Ceaușescu, Zhivkov, Kádár, Brezhnev.'
     tags: [polity:ussr, name:ceausescu-nicolae, name:zhivkov-todor, name:kadar-janos, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
   - id: cal.1966.czechoslovakia
-    when: '1966'
+    when: 1966, May–June
     date: '1966'
+    at: before 1966-05
     thread: czechoslovakia
     c: At the Czechoslovak party's Thirteenth Congress, Novotný states that the rehabilitation of those unlawfully convicted is finished; after the January 1968 plenum it resumes under a commission headed by Piller of the Presidium.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 346 n.150 (the editors). Names: Novotný, Piller.'
@@ -7347,13 +7403,6 @@ entries:
     c: Rákosi moves to Arzamas early in 1966.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 272 n.63 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Rakosi.'
     tags: [polity:ussr, name:rakosi-matyas, vis:only:ussr]
-  - id: cal.1966.soviet-union-leadership-8
-    when: '1966'
-    date: '1966'
-    thread: oil
-    c: The Urengoi gas field in Western Siberia, the world's second largest, is discovered.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 283 n.200 (the editors).'
-    tags: [polity:ussr, a:place:siberia]
   - id: cal.1966-01.civil-rights-the-executive-3
     when: Jan.
     date: 1966-01
@@ -7363,11 +7412,12 @@ entries:
     n: '[[w.fbi-liuzzo-file]], part 13, PDF p. 10 (second page of a memorandum to Rosen, undated; the first page is not in this part). Check: the date, taken as after Dec. 31, 1965. Made public: [[w.fbi-liuzzo-file]], released on the FBI''s Vault, n.d. Names: McShane, Rosen, Rowe, Katzenbach.'
     tags: [name:gary-thomas-rowe-jr, name:rosen-alex, name:james-mcshane, a:place:san-francisco, name:katzenbach-nicholas]
   - id: cal.1966.soviet-union-7
-    when: '1966'
+    when: 1966, late
     date: '1966'
+    at: before 1966-09
     thread: soviet-union
     c: The school reform begins gradually moving the Union to universal ten-year secondary education, largely complete by 1976; production training is kept only in schools with the means for it.
-    n: '[[w.prezidium-tsk-kpss-1954]], I, 1158 n.33 (the editors'' note).'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1158 n.33 (the editors'' note). Check: the part of the year.'
     tags: [polity:ussr]
   - id: cal.1966-01-09.soviet-union-leadership
     when: Jan. 9
@@ -7399,19 +7449,22 @@ entries:
     c: The INTELSAT Interim Communications Satellite Committee decides to give TRW the contract to build the global system's satellites, after competing proposals from Hughes Aircraft and RCA, and directs Comsat, its manager, to negotiate.
     n: 'Letter from James D. O''Connell to Rosel H. Hyde (June 1, 1966), attached to [FRUS 1964–68, XXXIV, doc. 84](https://history.state.gov/historicaldocuments/frus1964-68v34/d84) (enclosure 1). Made public: FRUS 1964–68, XXXIV (1999). Names: none. Check: the day.'
   - id: cal.1966.foreign-aid
-    when: '1966'
+    when: 1966, by Sept. 19
     date: '1966'
+    at: before 1966-09-20
     place: washington
     thread: foreign-aid
     also: [latin-america]
     follows:
       - cal.1966-07-19.foreign-aid-3
+      - cal.1966-07-13.latin-america-argentina
     c: The Administration defeats Javits's amendment; Congress adopts Fulbright's, a ceiling of $85 million a year on military aid and sales to Latin America, training and the Inter-American Peace Force aside.
     n: '[FRUS 1964–68, XXXI, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v31/d142) (n.3; 80 Stat. 803). See [[cal.1966-09-19.foreign-aid]]. Names: Javits, Fulbright. Check: the days of the two votes and of enactment.'
     tags: [name:javits-jacob-k, name:fulbright-j-william]
   - id: cal.1966.soviet-union-4
-    when: '1966'
+    when: 1966, after July 20
     date: '1966'
+    at: after 1966-07-20
     thread: soviet-union
     follows:
       - cal.1966-07-20.soviet-union
@@ -7496,20 +7549,6 @@ entries:
     also: [congress]
     c: Other committees' briefings fall to eleven from nineteen (Atomic Energy, House Defense appropriations, Foreign Relations and its American Republics subcommittee, House Foreign Affairs, Preparedness), with more for Space Committee seniors, members and staffs. Items surface routinely through Un-American Activities; chairmen of House Education and Labor and of a Government Operations subcommittee claim some jurisdiction, likely to be raised again.
     n: '[FRUS 1964–68, XXXIII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v33/d259) (Warner''s year-end report). Made public: FRUS 1964–68, XXXIII (2004).'
-  - id: cal.1966.defense-abm
-    when: '1966'
-    date: '1966'
-    place: washington
-    thread: defense-abm
-    also: [congress]
-    c: Congress appropriates $614.7 million for Nike-X in fiscal 1967, against $446.8 million asked, $167.9 million of it to prepare production.{1} By McNamara's account the first funds Congress has voted since 1959 to prepare an ABM system.{2}
-    n: '[FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (6). As McNamara reports in his draft to Johnson, [FRUS 1964–68, X, doc. 160](https://history.state.gov/historicaldocuments/frus1964-68v10/d160). Check: the day. Check: the place; a paper of the government, its capital taken. Names: McNamara.'
-    src:
-      c: 20268dd3
-      rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d160: 1'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v11/d173: 2'
-    tags: [name:mcnamara-robert-s]
   - id: cal.1966.japan
     when: 1966, spring
     date: '1966'
@@ -7610,14 +7649,6 @@ entries:
     c: 'The Senate Government Operations Committee''s Subcommittee on Foreign Aid Expenditures publishes *United States Foreign Aid in Action: A Case Study*, on how the funds lent to Chile were used.'
     n: '[FRUS 1964–68, XXXI, doc. 253](https://history.state.gov/historicaldocuments/frus1964-68v31/d253) (n.3: the study, at p. 31). To check: United States Foreign Aid in Action: A Case Study (Washington, 1966), 31.'
     tags: [a:polity:cl]
-  - id: cal.1966.africa-rhodesia
-    when: '1966'
-    date: '1966'
-    thread: africa-rhodesia
-    also: [africa]
-    c: Malawi is made a republic by its constitution of 1966, Dr. Hastings Banda its president.
-    n: '[[w.ddf-1962]], I, no. 43, 108 n.3. Names: Banda.'
-    tags: [name:banda-hastings-k, a:polity:mw, a:polity:rh]
   - id: cal.1966.civil-disorders-2
     when: 1966, by the end of summer
     date: '1966'
@@ -7699,8 +7730,9 @@ entries:
         - 'via x.1966.smith-petition-certiorari: A'
     tags: [name:william-french-smith, a:place:california, a:polity:fr]
   - id: cal.1966.elections-1966-21
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     place: california
     thread: elections-1966
     also: [california, open-housing]
@@ -7763,8 +7795,9 @@ entries:
         - 'HSCA (1979): active planning for the assassination did not begin until early March 1968 ([[w.hsca-final-report]], 367).'
     tags: [name:russell-g-byers, name:john-kauffmann, name:john-sutherland, name:king-martin-luther-jr, ok:fields-time, ok:fields-place]
   - id: cal.1966.elections-1966-17
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [elections-1968-nixon]
     c: 'Evans and Novak report the large givers to the new funds for Congressional candidates, of a conservative tinge: Bobst $5,000, Salvatori $2,000, the oilmen Gordon Reed and John G. Pew $2,000 each, Millbank Sr., a Draft Goldwater founder, $5,000, DeWitt and Lila Wallace of *Reader''s Digest* $8,500, the Milwaukee industrialist Harnischfeger $1,000.'
@@ -7776,8 +7809,9 @@ entries:
         - 'via x.1966.evans-novak-on-nixon-fund-givers: A'
     tags: [name:elmer-bobst, name:henry-salvatori, name:gordon-reed, name:john-g-pew, name:jeremiah-millbank-sr, name:dewitt-wallace, name:lila-wallace, name:walter-harnischfeger, name:evans-rowland-jr, name:novak-robert-d, a:place:milwaukee]
   - id: cal.1966.elections-1966-17-2
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [alabama, desegregation-schools]
     c: Martin blusters against the federal school desegregation guidelines, but Wallace dominates the headlines.
@@ -7855,8 +7889,9 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 309. Made public: Carter, *The Politics of Rage* (1995). To check: Frady, *Wallace*, 202 (cited by [[w.carter-politics-of-rage-1995]], 309 n.51). Names: Lurleen Wallace, Wallace.'
     tags: [state:al, name:wallace-lurleen-b, name:wallace-george-c]
   - id: cal.1966.elections-1966-18
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [elections-1968-nixon]
     c: The Flanigan-Stans group raises $60,000 for Nixon's political travel and Wilson's committee adds $30,000; before November Nixon covers 30,000 miles and 86 Congressional districts in 35 states, Buchanan the only full-time paid political aide, some thirty "Nixon men" of past years ready to help.{1} Nixon chooses for the most part districts traditionally Republican but lost to the Democrats in 1964, so as to appear the maker of the victory; Goldwater, discredited, stays away from the national scene, and Eisenhower and Dewey are in retirement.{2} Stans raises $70,000 from a handful of old supporters, DeWitt Wallace of *Reader's Digest* ($8,500) and Elmer Bobst ($5,000) leading; William Lear lends Nixon a six-seat Lear Jet.{3} Nixon begins campaigning for the most promising Republican candidates in January 1966.{4}
@@ -7875,8 +7910,9 @@ entries:
         - 'Wicker (1991): the campaign so financed gave Nixon all but official status as the top Republican leader, in place of Goldwater, the titular head; Romney, Rockefeller and Reagan were preoccupied with their own State races ([[w.wicker-one-of-us]], 280).'
     tags: [name:flanigan-peter-m, name:stans-maurice-h, name:nixon-richard-m, name:wilson-bob, name:buchanan-patrick-j, name:goldwater-barry-m, name:eisenhower-dwight-d, name:dewey-thomas-e, name:dewitt-wallace, name:elmer-bobst, name:bill-lear, name:william-lear]
   - id: cal.1966.elections-1966-18-2
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [students]
     c: By 1966 most Californians condemn the State universities, Berkeley above all, for radicalism, violence and license; Reagan attacks "the sit-ins, the teach-ins, the walk-outs" and promises a "throw-out" of administrators.
@@ -7995,8 +8031,9 @@ entries:
       text:
         - 'The Church Committee (1976): COMINFIL reports inevitably describe legitimate activities unrelated to any alleged subversion, as those on the NAACP vividly show ([[w.sen-church-final-report-book-ii]], 49).'
   - id: cal.1966.alabama
-    when: '1966'
+    when: 1966, after Feb. 24
     date: '1966'
+    at: after 1966-02-24
     place: alabama
     thread: alabama
     also: [elections-1966]
@@ -8010,22 +8047,6 @@ entries:
     c: 'Mozelle Wallace to Marshall Frady of *Newsweek*: her sons and she do not spend much time together; "I hardly even talk to them on the telephone."'
     n: '[[w.carter-politics-of-rage-1995]], 42. To check: [[w.frady-wallace]] (cited by [[w.carter-politics-of-rage-1995]], 42 n.70). Names: Mozelle Wallace, Frady.'
     tags: [name:mozelle-wallace, name:marshall-frady, state:al]
-  - id: cal.1966.assassination
-    when: '1966'
-    date: '1966'
-    thread: assassination
-    also: [press]
-    c: Mark Lane, in *Rush to Judgment*, suggests that the bullet found on the Parkland stretcher was planted;{2} critics allege the "pristine" bullet could not have wounded both men.{3}
-    cut_from:
-      '2': '1'
-      '3': '1'
-    n: '[[w.hsca-final-report]], 45. Names: Lane.'
-    src:
-      c: a960c8c1
-      rows:
-        - 'w.hsca-final-report 45: 2, 3'
-        - 'via w.hsca-final-report 45 n.35: 2'
-    tags: [name:mark-lane]
   - id: cal.1966.crime-and-hijacking
     when: '1966'
     date: '1966'
@@ -8046,8 +8067,9 @@ entries:
     n: '[[w.hsca-final-report]], 198. Made public: [[w.hsca-final-report]] (1979). To check: executive session testimony of James Wilcott, Mar. 22, 1978, JFK Document 014672, 6–8 (cited by [[w.hsca-final-report]], 198 n.11). Names: Wilcott.'
     tags: [name:james-wilcott]
   - id: cal.1966.alabama-2
-    when: '1966'
+    when: 1966, after Feb. 24
     date: '1966'
+    at: after 1966-02-24
     place: alabama
     thread: alabama
     also: [elections-1966, elections-1968-wallace]
@@ -8095,8 +8117,9 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 287. To check: "Registration of Voters" file, Drawer 412, Wallace Papers, ADAH (cited by [[w.carter-politics-of-rage-1995]], 287 n.85). Names: Wallace.'
     tags: [state:al, name:wallace-george-c, a:place:alabama]
   - id: cal.1966.elections-1968-nixon-24
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1968-nixon
     c: 'Invited by the Birdwatchers to join the team, Ehrlichman insists first on a private talk with Nixon in New York: he is worried about the drinking and does not want to give time to a campaign "that might well be lost because the candidate was not fully in control of himself." Nixon answers that everyone working for him has "a right to expect" that he would keep in the best of condition. Ehrlichman later writes that Nixon kept the promise.{1} Haldeman later says that in all his years with Nixon, as candidate or President, he never saw him intoxicated.{2}'
     n: '[[w.ambrose-nixon]], vol. 2, 84. [[w.ambrose-nixon]], vol. 2, 84–85. Names: Ehrlichman, Nixon, Haldeman. Check: the day.'
@@ -8274,8 +8297,9 @@ entries:
         - 'via x.1989-04-17.garment-the-hill-case: C'
     tags: [name:nixon-richard-m, name:garment-leonard]
   - id: cal.1966.elections-1966-30
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [elections-1968-nixon]
     part_of: cal.1966.elections-1966-18
@@ -8381,8 +8405,9 @@ entries:
     n: '[[w.witcover-white-knight]], 109–10. Names: Agnew.'
     tags: [name:agnew-spiro-t, state:md, a:place:baltimore]
   - id: cal.1966.maryland-2
-    when: '1966'
+    when: 1966, after Jan.
     date: '1966'
+    at: before 1966-02
     place: towson
     thread: maryland
     also: [open-housing]
@@ -8586,17 +8611,19 @@ entries:
     c: The Bureau's counterintelligence specialists take to the phrase "political extremist" for those they target, in place of "subversive."
     n: '[[w.churchill-cointelpro-papers]], 304–06. Check: the years; the book places it in the peak period of COINTELPRO.'
   - id: cal.1966.intelligence-8
-    when: '1966'
+    when: 1966, early
     date: '1966'
+    at: before 1966-01
     place: washington
     thread: domestic-intelligence-counterintelligence
     also: [congress, civil-rights-organizations]
     c: 'A briefing paper for Hoover tells of the Communist program and its 1964 extension to Klan and hate groups: a Bureau leaflet on the DuBois Clubs, "Target... American Youth!", goes out under VFW sponsorship; owners of meeting places are alerted to Communist use; a Klan member''s full-time job is reported to the Veterans Administration to cut his pension, and unfiled returns to Internal Revenue; an insurance kickback is exposed; a Klan business card is copied to widen informant coverage.'
-    n: '[[w.sen-church-final-report-book-iii]], 72–73, 73 n.300; [[w.sen-church-final-report-book-ii]], 279 & n.50. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1967, pp. 71–73 (cited by [[w.sen-church-final-report-book-iii]], 72 n.299, 73 n.300). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place.'
+    n: '[[w.sen-church-final-report-book-iii]], 72–73, 73 n.300; [[w.sen-church-final-report-book-ii]], 279 & n.50. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: Excerpt from FBI Director''s briefing of the House Appropriations Subcommittee, fiscal 1967, pp. 71–73 (cited by [[w.sen-church-final-report-book-iii]], 72 n.299, 73 n.300). Names: Hoover. Check: whether the paper was used; no transcript is available. Check: the place. Check: the part of the year.'
     tags: [name:hoover-j-edgar]
   - id: cal.1966.elections-1966-20-2
-    when: '1966'
+    when: 1966, the campaign
     date: '1966'
+    at: before 1966-11-09
     thread: elections-1966
     also: [alabama]
     c: For Lurleen Wallace's campaign, businessmen and professionals who do business with the State get serially numbered pledge cards with a solicitation letter from the State's purchasing agent, then "on leave".
@@ -8637,16 +8664,20 @@ entries:
     n: '[FRUS 1964–68, XIX, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v19/d78) ("late last year"; no other record found). Made public: FRUS 1964–68, XIX (2004). See [[cal.1966-10-12.egypt]]. Names: Birdsall, Walt Rostow, Nasser, Siddiqui, Ali Hafiz. Check: the day.'
     tags: [name:james-birdsall, name:rostow-walt-w, name:nasser-gamal-abdel, name:siddiqui, name:ali-hafiz, a:polity:uar]
   - id: cal.1966.soviet-union-leadership-9
-    when: '1966'
+    when: 1966, after Feb. 14
     date: '1966'
+    at: after 1966-02-14
     thread: soviet-union-leadership
     also: [soviet-union-culture]
+    follows:
+      - cal.1966-02-14.soviet-union-culture
     c: Khrushchev in retirement condemns the arrest and imprisonment of the writers Sinyavsky and Daniel.
     n: '[[w.taubman-khrushchev]], 631. To check: N. S. Khrushchev, *Khrushchev Remembers: The Glasnost Tapes* (1990), 203 (cited by [[w.taubman-khrushchev]], 631 n.32). Names: Khrushchev, Sinyavsky, Daniel.'
     tags: [name:khrushchev-nikita-s, name:sinyavsky, name:yuli-daniel]
   - id: cal.1966.soviet-union-leadership-10
-    when: '1966'
+    when: 1966, before Aug.
     date: '1966'
+    at: before 1966-08
     thread: soviet-union-leadership
     also: [soviet-union-publishing]
     c: His family begins urging Khrushchev, recovered from the pancreatic illness, to write his memoirs, and weekend guests ask whether he is. He, already reminiscing about the war and Stalin's last years, resists at first, having himself refused a KGB proposal to stop Marshal Zhukov writing and knowing the furor his own could raise; ambition and guilt prevail.
@@ -8749,7 +8780,7 @@ entries:
     n: '[[w.luthi-sino-soviet-split]], 333–34. Made public: 2008 ([[w.luthi-sino-soviet-split]], 333). To check: "Soviet-Chinese Relations (January-June 1966)," Oct. 13, 1966, Arkhiv Vneshnei Politiki Rossiiskoi Federatsii [Archive of Foreign Policy of the Russian Federation] (AVPRF), f.0100, o.59, d.16, p.526, 72 (cited by [[w.luthi-sino-soviet-split]], 333 n.218); *Survey of China Mainland Press*, no. 3615, 33 (cited by [[w.luthi-sino-soviet-split]], 333 n.218); Chinese Central Committee to the CPSU Central Committee, Jan. 1, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3611 (cited by [[w.luthi-sino-soviet-split]], 334 n.219). Names: Shelepin, Li Xiannian. Check: the day.'
     tags: [name:shelepin-aleksandr-n, name:li-xiannian, a:place:hanoi, a:place:peking]
   - id: cal.1966-01.vietnam-diplomacy-6
-    when: Jan., early
+    when: Jan., early, after the 7th
     date: 1966-01
     at: after 1966-01-07
     place: hanoi
@@ -8759,7 +8790,7 @@ entries:
     n: '[[w.luthi-sino-soviet-split]], 334. Made public: 2008 ([[w.luthi-sino-soviet-split]], 334). To check: Winzer to Ulbricht, Stoph, Honecker and Axen, Mar. 8, 1966, Stiftung Archiv der Parteien und Massenorganisationen der DDR im Bundesarchiv [Archive of the Parties and Mass Organizations of the GDR in the Federal Archives] (SAPMO-BArch), DY 30/3667, 197–204 (cited by [[w.luthi-sino-soviet-split]], 334 n.220); "Note on Two Talks with the Minister Counselor of the DRV Embassy, Comrade Huon Muoi," Jan. 26 and 27, 1966, in Pyongyang, Politisches Archiv des Auswärtigen Amtes, Bestand: Ministerium für Auswärtige Angelegenheiten [Political Archive of the Office for Foreign Affairs, Files of the Ministry for Foreign Affairs] (PAAA-MfAA), VS-Hauptstelle, Microfiche G-A 332, 46–47 (cited by [[w.luthi-sino-soviet-split]], 334 n.221). Names: Shelepin, Phạm Văn Đồng, Lê Duẩn, Hồ Chí Minh, Lê Đức Thọ.'
     tags: [name:shelepin-aleksandr-n, name:pham-van-dong, name:le-duan, name:ho-chi-minh, name:le-duc-tho, a:polity:prc, a:place:hanoi]
   - id: cal.1966-01.vietnam-hanoi-2
-    when: Jan., early
+    when: Jan., early, after the 7th
     date: 1966-01
     at: after 1966-01-07
     place: hanoi
@@ -8835,8 +8866,9 @@ entries:
     n: '[FRUS 1964–68, XVII, doc. 17](https://history.state.gov/historicaldocuments/frus1964-68v17/d17) (as summarized by Jessup, Sept. 25, 1967). Made public: FRUS 1964–68, XVII (1996). Names: Bundy, Brzezinski, Griffith, Salant, Hayes. Check: the month.'
     tags: [name:bundy-mcgeorge, name:brzezinski-zbigniew, name:william-griffith, name:richard-salant, name:hayes-john-s, a:polity:ch]
   - id: cal.1966.latin-america-panama
-    when: '1966'
+    when: 1966, fall
     date: '1966'
+    at: before 1966-09-23
     place: washington
     thread: latin-america-panama
     also: [foreign-aid]
@@ -8852,8 +8884,9 @@ entries:
     n: '[FRUS 1964–68, VIII, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v08/d371). Roth, Oct. 9, 1967. Names: Johnson. Check: the proclamation and the day.'
     tags: [name:johnson-lyndon-b]
   - id: cal.1966.transition-and-staff
-    when: '1966'
+    when: 1966, by Mar. 2
     date: '1966'
+    at: before 1966-03-03
     thread: transition-and-staff
     c: Taylor proposes that the President send such a letter to the ambassadors when issuing NSAM 341, and the President indicates that he wants Rusk to draft one.
     n: '[FRUS 1964–68, XXXIII, doc. 130](https://history.state.gov/historicaldocuments/frus1964-68v33/d130). Made public: FRUS 1964–68, XXXIII (2004). See [[cal.1964.transition-and-staff]]. Names: Taylor, Johnson, Rusk. Check: the day.'
@@ -9065,11 +9098,12 @@ entries:
     n: '[FRUS 1964–68, XXII, doc. 222](https://history.state.gov/historicaldocuments/frus1964-68v22/d222). Names: Gudarzian, Pahlavi. Check: the day. Check: the days of the appeal and the dropping of the suit.'
     tags: [name:gudarzian, name:pahlavi-mohammed-reza]
   - id: cal.1966.missile-crisis
-    when: '1966'
+    when: 1966, spring
     date: '1966'
+    at: before 1966-03-20
     thread: missile-crisis
     c: 'I. F. Stone argues that Kennedy set the 48-hour limit to force Khrushchev back before the election of Nov. 6, the missiles sure otherwise to cost the Democrats the House: "Kennedy could not wait. But the country and the world could."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 517. To check: I. F. Stone, "What If Khrushchev Hadn''t Backed Down?", in *In a Time of Torment* (1967), 21–22 (cited by [[w.schlesinger-robert-kennedy-and-his]], 517 n.85). Names: Stone, Kennedy, Khrushchev.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 517. To check: I. F. Stone, "What If Khrushchev Hadn''t Backed Down?", in *In a Time of Torment* (1967), 21–22 (cited by [[w.schlesinger-robert-kennedy-and-his]], 517 n.85). Names: Stone, Kennedy, Khrushchev. Check: the part of the year.'
     tags: [name:stone-i-f, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1966.defense
     when: '1966'
@@ -9092,9 +9126,12 @@ entries:
         - 'w.black-richard-m-nixon 485: all'
     tags: [name:nixon-richard-m, state:ms]
   - id: cal.1966.transition-and-staff-2
-    when: '1966'
+    when: 1966, after May 27
     date: '1966'
+    at: after 1966-05-27
     thread: transition-and-staff
+    follows:
+      - cal.1966-05-27.transition-and-staff-2
     c: Thomas Mann, leaving the State Department, moves to the Automobile Manufacturers Association.
     n: '[[w.schoultz-that-infernal-little-cuban]], 239. See [[cal.1966-05-27.transition-and-staff-2]]. Names: Mann. Check: the date; the book gives none.'
     tags: [name:mann-thomas-c]
@@ -9148,8 +9185,9 @@ entries:
     n: '[[w.danhui-1959-1973]], 209. Made public: [[w.danhui-1959-1973]], 209 (2018).'
     tags: [polity:drv, polity:prc, polity:ussr, ok:fields-place, a:place:hanoi, a:polity:prc, a:polity:ussr, a:polity:drv]
   - id: cal.1966.china-polemic-2
-    when: '1966'
+    when: 1966, May–July
     date: '1966'
+    at: before 1966-05
     thread: china-polemic
     also: [soviet-union]
     c: At the outset of the Cultural Revolution the CCP holds that to fight imperialism one must oppose modern revisionism.
@@ -9274,3 +9312,18 @@ entries:
     c: McGeorge Bundy passes Johnson again, with a new date, his memorandum of January 1965 on who should succeed him, hoping Moyers will replace him that spring.
     n: '[[w.bird-color-of-truth]], 348. See [[cal.1965-01.transition-and-staff-nsc]]. Names: McGeorge Bundy, Johnson, Moyers.'
     tags: [name:bundy-mcgeorge, name:johnson-lyndon-b, name:moyers-bill]
+  - id: cal.1966.china-border-war
+    when: Jan.
+    date: 1966-01
+    thread: china-border-war
+    also: [soviet-union]
+    c: The Soviet Union and Mongolia sign a military agreement under which Soviet troops may lawfully enter and be stationed in the Mongolian People's Republic, near China.{1} The treaty, signed in January 1966, runs for twenty years.{2}
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 373; [[w.luthi-sino-soviet-split]], 340 n.1; [[w.danhui-1959-1973]], 94 n.6, 247. Made public: [[w.qian-xiangli-lishi-de-bianju]], 373 (2008). See [[cal.1966.china-leadership-41]]. Check: the day, and whether this is the treaty of mutual assistance of Brezhnev''s visit to Ulan Bator in January ([[cal.1966-01-07.soviet-union-leadership]], citing Dikötter), which [[cal.1966.china-leadership-41]] calls the Soviet–Mongolian treaty; [[w.qian-xiangli-lishi-de-bianju]], 373, names a military agreement and gives the year only.'
+    src:
+      c: 69fb6310
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 373: 1'
+        - 'w.luthi-sino-soviet-split 340 n.1: 1'
+        - 'w.danhui-1959-1973 94 n.6: 1'
+        - 'w.danhui-1959-1973 247: 2'
+    tags: [polity:ussr, polity:prc, polity:mn, a:polity:ussr, a:polity:mn, a:polity:prc]
