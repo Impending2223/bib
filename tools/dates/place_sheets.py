@@ -152,6 +152,13 @@ def done():
     return out
 
 
+def within(y, years):
+    if not years:
+        return True
+    lo, _, hi = years.partition("-")
+    return lo <= y <= (hi or lo)
+
+
 def parse(line):
     f = (line.rstrip("\n").split("\t") + [""] * 5)[:5]
     return [x.strip() for x in f]
@@ -217,7 +224,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="do")
     m = sub.add_parser("make")
     m.add_argument("dir")
-    m.add_argument("--year")
+    m.add_argument("--year", help="1961, or 1961-1964")
     m.add_argument("--size", type=int, default=110)
     p = sub.add_parser("apply")
     p.add_argument("answers", nargs="+")
@@ -249,7 +256,7 @@ def main(argv=None):
                 s.save_section(sec)
         return 1 if bad else 0
     skip = done()
-    todo = [e for _, e in cal if bare(e) and e["id"] not in skip and (not getattr(a, "year", None) or bare(e) == a.year)]
+    todo = [e for _, e in cal if bare(e) and e["id"] not in skip and within(bare(e), getattr(a, "year", None))]
     of = near([e for _, e in cal])
     if not a.do:
         c = collections.Counter()
