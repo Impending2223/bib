@@ -8,6 +8,7 @@ calendar as written than naming and itemizing documents.").
     python3 tools/sequence/follow_sheets.py leading MONTH [PATTERN]...    candidates for LEADING: earlier months' entries with
         eight followers or more; with patterns, the month's own entries whose first 200 letters hold them, five each
     python3 tools/sequence/follow_sheets.py pairs ANSWERS [WIDTH]         the pairs with both lines, for the session to read
+    python3 tools/sequence/follow_sheets.py lines MONTH ID...             whole lines of entries (an id ending in * takes a run)
     python3 tools/sequence/follow_sheets.py strike ANSWERS LOG [-LATER[:EARLIER]] [LATER:OLD=NEW] [+LATER:EARLIER:WORDS]...
         ANSWERS less the pairs struck, with those given another leader and those added, to ANSWERS's name in .ok.tsv;
         what was struck or changed is added to LOG
@@ -200,6 +201,15 @@ def pairs(ents, fn, width=95):
         seen.add(b)
 
 
+def lines(ents, month, *ids):
+    """Whole lines, with what each follows; an id ending in * takes every entry so begun."""
+    idx, full = finder(ents)
+    for x in ids:
+        for i in [full(x, month)] if x[-1] != "*" else sorted((i for i in idx if i.startswith((x[:-1], f"cal.{month}-{x[:-1]}"))), key=natural):
+            e = idx.get(i)
+            print(f"{i} <- {', '.join(store.as_list(e.get('follows')))} | {line(e)[:400]}" if e else f"{x} none")
+
+
 def strike(fn, log, *args):
     out, used, done = [], set(), []
     st = [a[1:] for a in args if a[0] == "-"]
@@ -306,4 +316,4 @@ if __name__ == "__main__":
         strike(*rest)
     else:
         E = [e for _, e in store.Series(ROOT).lists["cal"].entries()]
-        {"sheet": sheet, "days": days, "leading": leading, "pairs": pairs, "apply": lambda E, n, by, *f: apply(E, n, by, f)}[what](E, *rest)
+        {"sheet": sheet, "days": days, "leading": leading, "pairs": pairs, "lines": lines, "apply": lambda E, n, by, *f: apply(E, n, by, f)}[what](E, *rest)
