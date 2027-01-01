@@ -13,6 +13,7 @@ lists/<key>/<file>.yaml   one section's entries, in display order (II.D.yaml, ap
 works/<letter>.yaml       the works catalogue: one card a work, by the first letter of its id (w.beschloss-crisis-years);
                           shown A to Z on build/works.html
 inbox/                    patch files waiting to be merged
+  marked/                 a patch's entries that `./bib patch-check` marked as likely repeats, one TSV a patch (made; `./bib dupes --tally` counts them)
 congress/<NN>.yaml        each Congress at its opening (87–93), on build/congress.html ("Elections"): House by state and
                           district (0 = at large), Senate by state and class
 congress/religion-1960.yaml  each Member's religion, 86th Congress, from CQ (kept by hand; tools/bib/religion.py)

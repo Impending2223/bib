@@ -512,7 +512,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
     if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
-        n = dayorder.with_see(lst, e, n or "")
+        from . import perhaps           # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
+        n = perhaps.with_line(lst, e, dayorder.with_see(lst, e, n or ""))
         if not fns:                     # the Code of the day, for a law the line cites (publaw.py, STYLE 7)
             from . import publaw
             n = publaw.with_code(e, n)
@@ -528,7 +529,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         joined = works.with_first_cites(series, e, documents.cited(series, e, bare, docs_done))    # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, note_html)
-        n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
+        n = year_qualified(series, perhaps.with_line(lst, e, dayorder.with_see(lst, e, fns[2] or "")) if lst.kind == "calendar"
+                           else fns[2] or "", year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
         bare = (works.ordered(series, n) if fns or is_thread else n) if n else ""
@@ -558,11 +560,6 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         if n or where:
             parts.append(f'<span class="n">{placepages.into_note(note_html(n) if n else "", where)}</span>'
                          if where else f'<span class="n">{note_html(n)}</span>')
-        if lst.kind == "calendar":          # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
-            from . import perhaps
-            maybe = perhaps.line(lst, e)
-            if maybe:
-                parts.append(f'<span class="n">{text_html(year_qualified(series, maybe, year), "n")}</span>')
     if rubric is not None and lst.kind == "calendar" and e.get("thread"):   # the Names pages too (lives.py, STYLE 9)
         prog = program_html(series, lst, e, year, text_html)
         if prog:
@@ -896,14 +893,20 @@ def source_note(series, path):
 
 # ---------------------------------------------------------------- the compiled reader
 
+# The full stop that ends a "Names:" line: not an initial's ("V. V. Kuznetsov", "N. Ye. Titov"), nor an abbreviation's.
+NAMES_STOP = re.compile(r"\.\s+(?=(?:Check|See|Made public|Also|Characters)\b)|"
+                        r"(?<!(?<![^\W_])[^\W\d_a-z])(?<!^Y[aeu])(?<![.,] Y[aeu])(?<!(?<![^\W_])(?:Jr|Sr|Mr|Dr|St|Lt))"
+                        r"(?<!(?<![^\W_])(?:Mrs|Ste|Gen|Col|Adm))\.\s+(?=\S)|(?<=Mohammed V)\.\s+|(?<=Mohamed V)\.\s+")
+
+
 def names_line(text):
-    """A note's 'Names:' line parted: (where its names begin, the names, what follows them: the closing stop, or a
-    sentence after the line, 'Check: the hotel.'), or None."""
+    """A note's 'Names:' line parted: (where its names begin, the names, what follows them: the closing stop, or the
+    sentences after the line, 'Check: the hotel.', 'The order: after [[...]].'), or None."""
     m = re.search(r"Names: (.*)$", text, re.S)
     if not m:
         return None
     body = m.group(1)
-    cut = re.search(r"\.\s+(?=(?:Check|See|Made public|Also|Characters)\b)", body)
+    cut = NAMES_STOP.search(body)
     if not cut:
         cut = re.search(r"[.\s']*$", body)
     return m.start(1), body[:cut.start()], body[cut.start():]

@@ -35,6 +35,20 @@ def test_links_hold_both_ways():
     assert perhaps.linked(A, B) and perhaps.linked(B, A)
 
 
+@pytest.mark.parametrize("note,want", [
+    ("Smith, 12. Names: Nixon. Check: the month.", "Smith, 12. Names: Nixon. Check: the month. P"),      # the owner's example
+    ("Smith, 12. Check: the month. Names: Nixon.", "Smith, 12. Check: the month. P Names: Nixon."),
+    ("Smith, 12. Names: Nixon.", "Smith, 12. P Names: Nixon."),
+    ("Smith, 12.", "Smith, 12. P"),
+    ("", "P"),
+])
+def test_the_line_in_the_note(note, want):
+    lst = Lst([dict(A), dict(B)])
+    p = f"Perhaps [[{B['id']}]]."
+    assert perhaps.with_line(lst, A, note) == want.replace("P", p)
+    assert perhaps.with_line(lst, {"id": "none"}, note) == note
+
+
 def test_line_names_several():
     c = {"id": "cal.1961-03-06.congo", "date": "1961-03-06", "perhaps": [A["id"], B["id"], "x"]}
     lst = Lst([dict(A), dict(B, perhaps=[]), c])

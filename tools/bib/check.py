@@ -3,6 +3,10 @@
 Each problem is (level, where, rule, message), where `where` is an entry id or a
 file. A warning that is deliberate can be silenced on its entry with the tag
 `ok:<rule>`, e.g. `tags: [ok:thread-first]`.
+
+What a pass of `./bib tidy` mends is no warning here (proposal G, which the owner adopted on Dec. 31, 2026): the stored
+citation forms, en dashes in ranges, and the title case of entries and cards. `./bib prcheck` runs tidy first and fails
+where it still finds work.
 """
 import functools
 import glob
@@ -84,25 +88,6 @@ def section_fix(lst, d):
     return ": no section holds that date"
 
 
-def title_case_left(d, path=""):
-    """[(field, word)]: each short word (title_case.SHORT) left capitalized inside a title, in any text field of an
-    entry or a card (never an id, an address, a tag, the claim map or a conflict's record) [title-case]."""
-    from .markup import title_case_module
-    tc = title_case_module()
-    out = []
-    if isinstance(d, dict):
-        for k, v in d.items():
-            if k in tc.SKIP_KEYS or k in ("src", "conflict"):
-                continue
-            out += title_case_left(v, f"{path}.{k}" if path else str(k))
-    elif isinstance(d, list):
-        for v in d:
-            out += title_case_left(v, path)
-    elif isinstance(d, str):
-        out += [(path, w) for _, w in tc.places(d)]
-    return out
-
-
 # "The risks are told apart.": words on where our own entries tell a thing (the owner, Dec. 29, 2026; told_apart.py)
 POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )?parts?)\b|"
                      r"(?<!be )\btold (?:apart|separately|in (?:a |the )?parts?)(?=[.;])|"
@@ -118,14 +103,13 @@ POINTER = re.compile(r"\b(?:is|are|each) told (?:apart|separately|in (?:a |the )
 
 
 def text_findings(lst, e):
-    """What entry_problems reads in the entry alone, its words and tags, the dear part (sheets.py keeps it): (the short
-    words left capitalized in its titles, its place tags that name nothing; for a dated entry, those nothing in it
-    supports, docnumber's finding, and the fields not in citeform's stored forms). None where there is nothing, as
-    mostly."""
-    from . import citeform, docnumber, placepages
+    """What entry_problems reads in the entry alone, its words and tags, the dear part (sheets.py keeps it): (its
+    place tags that name nothing; for a dated entry, those nothing in it supports, and docnumber's finding). None where
+    there is nothing, as mostly."""
+    from . import docnumber, placepages
     dated = lst.kind == "calendar" and not e.get("id", "?").startswith(f"{lst.key}.thread.")
-    got = (title_case_left(e), placepages.tag_errors(e), placepages.tag_findings(lst, e) if dated else [],
-           docnumber.finding(e) if dated else None, [f for f, _ in citeform.problems(e)] if dated else [])
+    got = (placepages.tag_errors(e), placepages.tag_findings(lst, e) if dated else [],
+           docnumber.finding(e) if dated else None)
     return got if any(got) else None
 
 
@@ -136,8 +120,7 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     idx = series.index() if idx is None else idx
     threads = lst.threads() if threads is None else threads
     eid = e.get("id", "?")
-    titled, tag_errs, tag_finds, number, unformed = (text_findings(lst, e) if text is False else text) or \
-        ([], [], [], None, [])
+    tag_errs, tag_finds, number = (text_findings(lst, e) if text is False else text) or ([], [], None)
     out = []
     if e.get("conflict"):
         out.append((ERROR, "unresolved merge conflict (./bib conflicts)", "general"))
@@ -151,9 +134,6 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
                 out.append((ERROR, f"[[{r}]] points to no entry{ref_fix(r, idx)}", "general"))
         if t and t.count("*") % 2:
             out.append((WARN, "odd number of '*': an italic span is not closed", "italics"))
-    for f, word in titled:                        # Bluebook 8(a): "from" in lower case inside a title
-        out.append((WARN, f"{f}: {word!r} inside a title, in lower case by the Bluebook's rule 8(a) "
-                          "(python3 -I tools/cites/title_case.py --write)", "title-case"))
     is_thread =lst.kind == "calendar" and eid.startswith(f"{lst.key}.thread.")
     if not is_thread and not e.get("c") and not (e.get("s") and (e.get("r") or e.get("n"))):
         out.append((ERROR, "needs a 'c' line (or, for a person, 's' with 'r' or 'n')", "general"))
@@ -177,10 +157,6 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     for key, what in documents.lacking(series, e):
         out.append((WARN, f"{key}: its row lacks {' and '.join(what)} (notes/guide/documents.md; put right in "
                           "sources/printed-docs/rows-fixed.tsv)", "doc-row"))
-    if unformed:                                   # page ranges, day spans, "H.R. 5" (citeform.py, STYLE 2)
-        out.append((WARN, "its " + " and ".join({"c": "line", "n": "note"}[f] for f in unformed)
-                          + " not in the stored forms (page ranges, day spans, bill numbers, title case): "
-                          "python3 -I tools/calforms.py", "cite-form"))
     if POINTER.search(e.get("c") or ""):           # the line speaks of our division of it, not of the event
         out.append((WARN, "its line says that other matters are \"told apart\": the entries under it say so already; name "
                           "the matters in a plain sentence (where a source sets two things apart: \"distinguished\")", "told-apart"))
@@ -460,9 +436,8 @@ def steps(series, only=None):
         ("subentry", "days", errors("subentry", lambda: M("subentries").problems(s))),
         # perhaps: two entries that may tell one unit (tools/bib/perhaps.py, STYLE 3)
         ("perhaps", "days", errors("perhaps", lambda: M("perhaps").problems(s))),
-        # the works catalogue (works/*.yaml); a card's title, as an entry's (title_case_left)
+        # the works catalogue (works/*.yaml)
         ("works", "works", either("works", lambda: M("works").problems(s))),
-        ("card-titles", "works", card_titles),
         # economic indicators (indicators/*.yaml)
         ("indicators", "indicators", errors("indicators", lambda: M("indicators").problems(), "indicators/{}.yaml")),
         # the war's rows (indicators/war-*.yaml) and the dead by home State (sources/war-dead-states.yaml)
@@ -601,12 +576,11 @@ def steps(series, only=None):
         ("straight-quotes", "texts", warns("straight-quotes", lambda: [
             (path, f"{n} curly quotation mark{'s' if n > 1 else ''}; write ' and \" (the build curls them)")
             for path, n in curly_files()])),
-        # ranges with an en dash, not a hyphen (the owner, Nov. 5, 2026; tools/works/endash.py fixes them)
-        ("en-dash", "dashes", en_dashes),
         # the Chinese periodicals' items in the long form of L7 (tools/bib/zhcite.py, STYLE 4; tools/works/zh_cites.py)
         ("zh-cite", "zh", lambda w: [
             (ERROR if level == "error" else WARN, where, "zh-cite", msg + (
                 " (notes/cjk/zh-cites-for-reader.tsv)" if level == "warn"
+                else "" if "by hand" in msg
                 else " (python3 tools/works/zh_cites.py --write)"))
             for level, where, msg in M("zhcite").problems(s)]),
         ("zh-authors", "zh", lambda w: [
@@ -755,13 +729,6 @@ def cited_step(w):
     return out
 
 
-def card_titles(w):
-    cat = w.series.works
-    return [(WARN, cid, "title-case", f"works/{cat.file_of.get(cid)}: {f}: {word!r} inside a title, in lower case by "
-             "the Bluebook's rule 8(a) (python3 -I tools/cites/title_case.py --write)")
-            for cid, card in cat.cards.items() for f, word in title_case_left(card)]
-
-
 def untagged(w):
     from . import nametags
     return [(WARN, where, nametags.RULE, msg) for where, msg in
@@ -817,17 +784,6 @@ def thread_order(w):
         if keys != sorted(keys):
             bad = next(n for n, k, x in zip(names, keys, sorted(keys)) if k != x)
             out.append((WARN, f"lists/{lst.key}/th.yaml", "thread-order", f"threads out of alphabetical order at {bad!r}"))
-    return out
-
-
-def en_dashes(w):
-    ed, out = tool("works", "endash.py"), []
-    for lst in w.series.lists.values():
-        for sec in lst.walk():
-            k = sum(ed.fix_text(str(e.get(f) or ""))[1] for e in sec.entries for f in ("c", "n", "r"))
-            if k:
-                out.append((WARN, f"lists/{lst.key}/{sec.file}", "en-dash", f"{k} range{'s' if k > 1 else ''} with a "
-                            "hyphen; an en dash (python3 -I tools/works/endash.py FILE)"))
     return out
 
 

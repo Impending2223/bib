@@ -5,8 +5,10 @@ STYLE
    does not settle it (a bare notice of a talk that may be one the calendar has). Written on one side only; it holds
    both ways. Never a fault: it is written instead of a guess. Whoever reads the other entry's source settles it:
    joins the two (`./bib combine`), links them by `follows:` or `part_of`, or takes the link out.
-2. The pages print it both ways, after the note: "Perhaps Mar. 4." (the other entry's label, as `[[id]]` shows it;
-   two or more joined by "and"). The thread pages and statements do not.
+2. The pages print it both ways, in the note's own run (the owner, Dec. 31, 2026: "keep the "Perhaps" links with the main
+   body of the block, without the line break between them"): "Perhaps Mar. 4." (the other entry's label, as `[[id]]`
+   shows it; two or more joined by "and"), after "Check:" where the note has one ("Check: the month. Perhaps Oct. 7."),
+   else before "Names:", else last; the whole note where there is no other. The thread pages and statements do not.
 3. check [perhaps], an error: a `perhaps` id naming no calendar entry, the entry itself, or an entry it is also linked
    to by `follows:` or `part_of` (the link is settled: take `perhaps` out).
 4. A pair so linked is left alone by `./bib dupes` (dupes.py) and by the merge's duplicate flag (merge.py): it is
@@ -57,6 +59,18 @@ def line(lst, e):
     names = [f"[[{x}]]" for x in ids]
     joined = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
     return f"Perhaps {joined}."
+
+
+def with_line(lst, e, text):
+    """STYLE 2: the note with its "Perhaps" sentence; as it was where there is none."""
+    maybe = line(lst, e)
+    if not maybe:
+        return text
+    from .notemerge import sentences
+    ss = sentences(text) if text else []
+    after = max((i + 1 for i, x in enumerate(ss) if x.startswith("Check: ")), default=0)
+    k = next((i for i in range(after, len(ss)) if ss[i].startswith("Names: ")), len(ss))
+    return " ".join(ss[:k] + [maybe] + ss[k:])
 
 
 def problems(series):

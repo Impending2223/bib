@@ -454,7 +454,8 @@ def op_add(series, body, source, report, touched):
     if sec is None:
         report.add("error", eid, "say which section (section: II.D, or a date in range)")
         return
-    dups = find_duplicates(series, lst, e)
+    known = {str(i) for i in store.as_list(body.get("distinct"))}     # the reader compared them (patchcheck STYLE 29)
+    dups = [i for i in find_duplicates(series, lst, e) if i not in known]
     if dups:
         e.setdefault("conflict", []).append({"kind": "duplicate", "of": dups, "from": source})
     if body.get("after") and series.get(body["after"]) and series.get(body["after"])[1] is sec:
