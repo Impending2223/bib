@@ -85,3 +85,17 @@ Stopped by the queue session on the owner's word ("Don't start the other readers
 - b: 252, 256-257, 263-264, 269, 271, 279, 287-290, 297-299, 302, 305-306, 308-309, 311-316, 319-321, 323-327, 329, 335, 338-340, 351-353, 358, 361-367, 369-370, 375-376, 379-380, 383, 385, 387-390, 393; notes, 668-695
 - c: 396, 398-400, 406-407, 414-424, 428-431, 433-434, 437-439, 441-443, 449-452, 461-466, 468-472, 474, 479-490, 494-498, 501; notes, 687-706
 - d: 502, 508-517, 525, 527-529, 532-535, 537, 543-544, 546-548, 551, 560-564, 567-568, 572, 584-591, 594, 598-599, 602, 606-608, 612-617, 622, 625-632; notes, 702-724
+
+## Jan. 1, 2027: the faults left over in this session's seven books, recounted; the mending paused
+
+By `tools/readrun/leftovers.py`, over the entries that cite the House report, S. Rep. 94-465, the COINTELPRO Papers, Carter, Church Books II and III and Garrow's *FBI* (5,016, of which 914 are dated by the year alone and left to the fixes session). Of the 4,102 dated more closely:
+
+| What is left | Entries |
+|---|---|
+| Cite a page with a registered note and tie no record of it | 1,072 (Garrow 412, Book III 270, the House report 195, Carter 159, the COINTELPRO Papers 81, Book II 62, S. Rep. 94-465 39) |
+| Name no source behind the book at all | 599 (299 of them in the row above; 1,372 in the two rows together) |
+| Testimony or an interview cited before "To check:" | 24 |
+| "As in" | 1 |
+| No place | 684 |
+
+The sentences without a verb were not recounted. The counts are a script's; some entries will prove to need nothing. Paused by the queue session on the owner's word, before any agent began. The plan: sheets of each printed page's text with its registered notes, and the entries that rest on it by sentences; an agent says which sentence each note bears, looking at the page's image where the mark is garbled (Garrow); `via` rows written from the answers by `join_notes.py`'s `put`.
