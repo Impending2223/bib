@@ -774,6 +774,9 @@ a.tx.ty{text-decoration:none}
 a.tx.ty:hover{text-decoration:underline;text-decoration-color:var(--rule)}
 /* a ghost subthread's name, and a thread's old name, in the thread index: muted, not underlined (STYLE 9, 10) */
 li.thg .s,li.thg a.thgl{color:var(--muted);text-decoration:none}
+/* the title a thread is filed by, where its name is another (build.sort_title) */
+.srt{color:var(--muted);font-weight:400}
+h1 .srt{font-size:.6em}
 li.thm .s .tho{color:var(--ink)}
 /* a thread statement's See also line, set right at its foot, in the thread names' type (STYLE 11) */
 .tsa{display:block;text-align:right;font-family:var(--sans);font-weight:700;font-size:.92rem;margin-top:.2rem}
