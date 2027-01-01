@@ -4,8 +4,9 @@ entry's (primary) thread, then by the text of the entry. Anything else is too op
 
 STYLE
 1. The order. A day's entries, and a month's undated block alike, are sorted at build by the primary thread's key, the
-   thread index's own (check.thread_key: th.yaml's hidden `sort:`, "1960 elections" as "Elections of 1960"; a
-   subthread under its parent, "Parent: Sub"), folded, then `c` as plain text, folded (store.fold: no accents, case
+   thread index's own (check.thread_key: th.yaml's hidden `sort:`, "1960 elections" as "Elections of 1960"; its
+   hidden `region:`, a nation under its region, "Africa: Congo" (the owner, Jan. 1, 2027); a subthread under its
+   parent, "Parent: Sub"), folded, then `c` as plain text, folded (store.fold: no accents, case
    or punctuation). No file is reordered: where the merge or a writer places an entry within its month no longer
    matters to the page.
 2. `follows: [<id>, ...]`, optional, hidden: the entry follows the entries named: of the same day, of the same month

@@ -545,6 +545,12 @@ def _head(series, lst, slug, text_html, lo, hi, n, whole):
     if kids and not whole:                  # a part: the subthreads' names; the list is on the thread's own page
         links.append("Subthreads: " + ", ".join(
             f'<a href="{page_of(s)}.html">{esc(build.thread_label(lst.threads()[s].get("s") or s, lst.threads()[s].get("us")))}</a>' for s in kids))
+    mine = set(under(lst, slug))            # the region's nations whose threads stand alone (build.sort_title)
+    near = [s for s in have if s != slug and s not in mine
+            and (lst.threads()[s].get("region") or "").split(": ")[0] == te.get("s")]
+    if near and whole:
+        links.append("Of the region too: " + ", ".join(
+            f'<a href="{page_of(s)}.html">{esc(build.thread_name(lst, s))}</a>' for s in near))
     links.append('<a href="threads.html">All threads</a>')
     out.append(f'<p class="logic">{line} ' + ". ".join(links) + ".</p>")
     if whole:
@@ -584,7 +590,7 @@ def thread_page(series, linker, template, lst, slug, ents, part=None, ps=None):
         if part + 1 < len(ps):
             hi = datetime.date.fromisoformat(_pad(ps[part + 1]["from"])) - datetime.timedelta(days=1)
     title = f"Threads: {name}" + (f", {ps[part]['label']}" if ps else "")
-    main = [f"<h1>{esc(name)}" + (f", {esc(ps[part]['label'])}" if ps else "") + "</h1>"]
+    main = [f"<h1>{esc(name)}" + (f", {esc(ps[part]['label'])}" if ps else "") + f"{build.sort_title_html(lst, slug)}</h1>"]
     main += _head(series, lst, slug, text_html, lo, hi, len(ents), not ps)
     if not ents and not ps:                  # entries only under it: the head alone (STYLE 9)
         return _wrap(series, template, title, main, onward(lst.key))
@@ -610,7 +616,7 @@ def thread_index(series, linker, template, lst, slug, ps, counts):
     name = build.thread_name(lst, slug)
     from . import calsplit
     lo, hi = calsplit.part_range(lst, None)
-    main = [f"<h1>{esc(name)}</h1>"] + _head(series, lst, slug, text_html, lo, hi, sum(counts), True)
+    main = [f"<h1>{esc(name)}{build.sort_title_html(lst, slug)}</h1>"] + _head(series, lst, slug, text_html, lo, hi, sum(counts), True)
     from . import maps
     main += [f for f in [maps.thread_figure(series, lst, slug, lo, hi)] if f]   # the thread's map (STYLE 5)
     main.append('<ul class="pgl">' + "".join(
@@ -641,7 +647,7 @@ def index_page(series, template, lst):
             st.append(f'<span class="c">{build.thread_person(series, body) if i == 0 else body}</span>')
         rows.append(_rewrite(f'<li id="{esc(slug)}"{ghost}><span class="s"><a href="{page_of(slug)}.html" '
                     f'data-rg="th:{esc(slug)}">'
-                    f'{esc(build.thread_name(lst, slug))}</a></span>' + "".join(st)
+                    f'{esc(build.thread_name(lst, slug))}</a>{build.sort_title_html(lst, slug)}</span>' + "".join(st)
                     + f'<span class="n">{count(lst, slug)}{more}.</span></li>', set()))
     main = ["<h1>Threads</h1>",
             '<p class="logic">Each thread of the calendar, a page a thread: its entries, its own and those it holds '

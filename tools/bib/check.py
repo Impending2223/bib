@@ -831,10 +831,12 @@ THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert K
 
 def thread_key(lst, slug):
     """A thread's place in th.yaml: its hidden `sort:` where it has one ("1960 elections" sorts as "Elections of
-    1960", "Special elections" as "Elections, special"); a subthread under its parent's key; else its name's."""
+    1960", "Special elections" as "Elections, special"); a nation under its region (`region:`, "Africa: Congo"); a subthread under its parent's key; else its name's."""
     e = lst.threads()[slug]
     if e.get("sort"):
         return e["sort"].lower()
+    if e.get("region"):                      # a nation under its region: "Africa: Congo" (th.yaml's hidden `region:`)
+        return f"{e['region']}: {e['s']}".lower()
     if e.get("parent") in lst.threads():
         return thread_key(lst, e["parent"]) + ": " + (e.get("s") or "").lower()
     from .build import thread_name
