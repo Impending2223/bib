@@ -58,6 +58,9 @@ STYLE:
     entry, only where the event's day is within the month. A year's span of months ("Mar.–Nov.", "from June") goes
     before the first one's block; its span of winters ("1963–64, winter"), before the winter's day. "By", "about",
     "at" and "during" are a reader's.
+ 3c. A part with a closer bound ("Jan., early, after the 5th"; "1967, autumn, before Nov. 10"): the bound's day, not the
+    part's (the owner's ruling of Nov. 15 gives the part's where nothing bounds it more closely; Jan. 1, 2027). A bound
+    with no day ("late, after the Shanghai meeting") leaves the entry's own `at`.
  4. Seasons: the day of the equinox or solstice that opens each (Meeus, *Astronomical Algorithms*, 2nd ed., ch. 27, the
     mean instant and its 24 periodic terms; ΔT by Espenak and Meeus's polynomials), in SEASON_ZONE (season_starts).
     "Winter" is the winter opening in December of its year; a reader who means the one ending in March sets `at` to the
@@ -406,7 +409,28 @@ def finer(e):
     """Whether an entry's `at` is a reader's finer day under a wording of STYLE 3b that names no day: "1964, after
     October", `after 1964-10-13`, Khrushchev's fall. ./bib check [loose-at-differs] leaves it."""
     q = re.sub(r"^–\d\d", "", _qualifier(e))        # "1966–67, winter"
+    b = BOUND.match(q.strip())
+    if b and not re.search(r"\d", b.group("bound")) and AT.match(str(e.get("at") or "")):
+        return True                     # "Dec., late, after the Shanghai meeting" (STYLE 3c)
     return bool(AT.match(str(e.get("at") or ""))) and not re.search(r"\d", q) and _before_after(_qualifier(e), date_of(e)) is not None
+
+
+BOUND = re.compile(r"(?i)(?:the )?(?:early|mid|mid-|mid-month|middle|late|spring|summer|fall|autumn|winter), (?P<bound>(?:before|after) .+)$")
+
+
+def _bound(q, d):
+    """The place of a part of the month or year with a closer bound, "Jan., early, after the 5th" (STYLE 3c), or None."""
+    b = BOUND.match(q.strip())
+    if not b:
+        return None
+    w = re.sub(r"\bthe (?=\d)", "", b.group("bound").rstrip("."))
+    m = re.fullmatch(rf"(before|after) (?:({_MONTHS})\.? )?(\d{{1,2}})(?:st|nd|rd|th)?", w.lower())
+    if len(d) == 7 and m and (not m.group(2) or MONTH_WORD[m.group(2)] == int(d[5:])):
+        try:
+            return f"{m.group(1)} {datetime.date(int(d[:4]), int(d[5:]), int(m.group(3))).isoformat()}"
+        except ValueError:
+            return None
+    return _before_after(w, d)
 
 
 def _before_after(q, d):
@@ -461,7 +485,7 @@ def at_for(e):
         return None
     q = _qualifier(e)
     k, v = _kind(q)
-    if at := _before_after(q, d):
+    if at := _bound(q, d) or _before_after(q, d):
         return at
     if len(d) == 4:
         y = int(d)

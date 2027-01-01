@@ -1,0 +1,47 @@
+"""tools/dates/place_sheets.py: entries of a bare year placed from their words, neighbours and sources."""
+import pytest
+
+from tools.dates import place_sheets as p
+
+
+def e(i="cal.1960.a", n="", when="1960", date="1960", c="A thing.", **k):
+    return {"id": i, "when": when, "date": date, "c": c, "n": n, **k}
+
+
+def test_keys_are_pages_documents_and_records():
+    k = p.keys("[[w.one]], II, 12–13, 20; [FRUS 1961–63, XIV, doc. 18](https://x). To check: Thompson to Herter, 1960, Dwight D. Eisenhower Library (cited by [[w.one]], 98).")
+    assert {("one II", 12), ("one II", 13), ("one II", 20), ("FRUS 1961–63, XIV, doc. 18", 0)} <= k
+    assert any(s.startswith("record thompson to herter 1960") for s, _ in k)
+    assert not p.keys("[[w.cq-weekly-report]], Sept. 8, 1961, 1540.")
+
+
+def test_near_same_page_before_the_next():
+    es = [e("cal.1960-05-01.b", "[[w.one]], 12.", "May 1", "1960-05-01"), e("cal.1960-06-01.c", "[[w.one]], 13.", "June 1", "1960-06-01"),
+          e("cal.1961-06-01.d", "[[w.one]], 12.", "June 1", "1961-06-01")]
+    of = p.near(es)
+    assert [x.split(" ")[0] for x in of(e(n="[[w.one]], 12."))] == ["cal.1960-05-01.b"]
+    assert [x[:21] for x in of(e(n="[[w.one]], 14."))] == ["next cal.1960-06-01.c"]
+
+
+def test_source_is_the_year_s_latest():
+    assert p.source(e(n="*Times*, Apr. 3, 1960; *Post*, Sept. 8, 1960; *Post*, Jan. 2, 1961.")).endswith("Sept. 8, 1960")
+    assert p.source(e(n="*Times*, Apr. 3, 1961.")) == ""
+
+
+def test_place():
+    assert p.place(e(), "1960, early", "") == ("1960, early", "1960", "before 1960-01")
+    assert p.place(e(), "1960, after May 6", "") == ("1960, after May 6", "1960", "after 1960-05-06")
+    assert p.place(e(), "1960, by Sept. 8", "before 1960-09-09") == ("1960, by Sept. 8", "1960", "before 1960-09-09")
+    assert p.place(e(), "May 17", "")[:2] == ("May 17", "1960-05-17")
+    for bad in (("sometime", ""), ("1960, by Sept. 8", ""), ("1961, early", "")):
+        with pytest.raises(ValueError):
+            p.place(e(), *bad)
+
+
+def test_apply():
+    by = {"cal.1960.a": e(), "cal.1960.b": e("cal.1960.b"), "cal.1960-05-06.c": e("cal.1960-05-06.c")}
+    rows = [p.parse("cal.1960.a\t1960, after May 6\t\tfollows cal.1960-05-06.c; split the last sentence\tthe law passed"),
+            p.parse("cal.1960.b\tMay 17\t\t\tthe note"), p.parse("cal.1960.z\t=\t\t\t")]
+    sets, left, bad = p.apply(by, rows)
+    assert sets == {"cal.1960.a": {"when": "1960, after May 6", "at": "after 1960-05-06", "follows": "cal.1960-05-06.c"}}
+    assert [x[1] for x in left] == ["split the last sentence", "move May 17 1960-05-17"] and len(bad) == 1
