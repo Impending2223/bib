@@ -7,7 +7,7 @@ Read a section when your task touches it.
 ## The records
 
 Cite the primary record, read and linked (C21), in these forms and from these places:
-- The statute, "[77 Stat. 56](…)"; the session laws; a treaty by U.S.T. and U.N.T.S.
+- The session laws; a treaty by U.S.T. and U.N.T.S. A public law is only named: a script adds its cite (`entries.md`, "House style").
 - The Public Papers, "Title, [1961 Pub. Papers 1](…) (Jan. 20, 1961)" (`notes/guide/public-papers.md`). APP, linked, only where the Papers do not print the document (orders, proclamations, platforms, the campaign of 1960).
 - The Federal Register. The Congressional Record by chamber and day, "[106 Cong. Rec. 13,819](…) (1960)".
 - A hearing: govinfo; the Daily Digest's rows (`daybook/committees/`) give its day and page.
