@@ -68,7 +68,8 @@ STYLE
 5. Independence is counted by roots and agents, never by works (memo §2).
 5a. A witness that disputes a unit is no support for it: it goes in the entry's `variants`, never in a `via` row.
 5b. `where` is the repository and file, never who cites the record: a FRUS note that cites it is an edge of the volume.
-    Check stops a new row (inbox/witnesses/) that writes "cited by FRUS …, doc. 326 n.4" there.
+    Check stops a new row (inbox/witnesses/) that writes "cited by FRUS …, doc. 326 n.4", "cited by w.…" or "not held"
+    there.
 6. check [witnesses]: an error on an id malformed or repeated, a kind, form, edge kind or `made` outside its list, an
    edge to nothing, to itself, or round in a cycle, a by-work file naming no card and no FRUS volume, a `via` to a witness no item of the
    note leads to, a variant's unit not in `c` or its witness unknown; a warning (one line, a count) on the roots that
@@ -97,6 +98,7 @@ ID = re.compile(r"^x\.(\d{4}(-\d\d(-\d\d)?)?|undated)\.[a-z0-9][a-z0-9-]*$")
 DATE = re.compile(r"^\d{4}(-\d\d(-\d\d)?)?$")
 AT = re.compile(r"^(?P<page>(?:[IVXL]+, )?\S+) n\.(?P<note>\S+)$")
 VOLUME = re.compile(r"^frus\d{4}-\d\dv\d\d(p\d|(-\d\d)?mSupp)?$")     # a by-work file of a FRUS volume, by its id at history.state.gov
+TOLD = re.compile(r"\b(?:cited|quoted) (?:by|in|at) (?:\[\[)?w\.[a-z]|(?:^|; )not (?:held|read)(?=;|$)", re.I)
 BY_FRUS = re.compile(r"\b(?:cited|quoted|described|mentioned|named) (?:by|in) (?:the )?FRUS,? [^();]*?\bdocs?\. ?\d")
 _cache = {}
 
@@ -297,6 +299,9 @@ def problems(series):
             errors.append((at, "`where` says which FRUS note cites it: that is an edge, {at: 'd326 n.4', of: "
                                f"{wid}, kind: citation}}, in by-work/frus<years>v<volume>.yaml; `where` keeps the "
                                "repository and file"))
+        elif where.get(wid, "").startswith("inbox/") and TOLD.search(str(r.get("where") or "")):
+            errors.append((at, "`where` says who cites the record, or that it is not held or read: the edge, `open` and "
+                               "`read` say it; python3 tools/witnesses/where_words.py --write takes the words out"))
         if r.get("kind") not in KINDS:
             errors.append((at, f"kind {r.get('kind')!r} not in KINDS"))
         if r.get("date") is not None and not DATE.match(str(r["date"])):
